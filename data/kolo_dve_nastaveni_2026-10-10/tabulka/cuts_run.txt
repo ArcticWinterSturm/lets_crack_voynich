@@ -1,0 +1,47 @@
+CUTS INTO EQUAL-COUNT QUARTERS (degrees clockwise from the top; the first cut is the start of the ring)
+  row   cut N: cuts at  304.3,   44.6,  134.1,  219.1   quarters wide 100.3,  89.4,  85.0,  85.2
+  ring1 cut N: cuts at  307.1,   28.5,  121.4,  221.2   quarters wide  81.4,  92.9,  99.8,  85.9
+  ring1 cut B: cuts at  307.1,   21.1,  112.9,  210.5   quarters wide  74.0,  91.7,  97.6,  96.7
+  ring3 cut N: cuts at  300.6,   25.8,  122.1,  221.8   quarters wide  85.2,  96.2,  99.7,  78.8
+  ring3 cut B: cuts at  300.6,   20.9,  100.7,  205.3   quarters wide  80.3,  79.8, 104.6,  95.3
+  ring4 cut N: cuts at  293.6,   12.9,   85.4,  157.4   quarters wide  79.2,  72.6,  71.9, 136.2
+  ring4 cut B: cuts at  293.6,    6.0,   73.0,  150.1   quarters wide  72.4,  67.0,  77.0, 143.6
+
+DO TWO RINGS SHARE THEIR CUTS? Sum of the three distances between matching inner cuts, against rings written in another order.
+  ring1 N with ring3 N: cuts apart   3.9 deg in sum (2.7, 0.6, 0.6); other orders: mean  36.4, as close or closer in 0.0032
+  ring1 B with ring3 B: cuts apart  17.6 deg in sum (0.2, 12.2, 5.2); other orders: mean  38.9, as close or closer in 0.1256
+  ring1 B with ring3 N: cuts apart  25.3 deg in sum (4.7, 9.2, 11.3); other orders: mean  39.0, as close or closer in 0.2828
+  ring1 N with ring3 B: cuts apart  44.3 deg in sum (7.6, 20.8, 15.9); other orders: mean  48.4, as close or closer in 0.5260
+  row   N with ring3 N: cuts apart  33.5 deg in sum (18.8, 12.0, 2.7); other orders: mean  30.4, as close or closer in 0.6352
+  row   N with ring1 N: cuts apart  30.9 deg in sum (16.1, 12.6, 2.1); other orders: mean  26.8, as close or closer in 0.6738
+  row   N with ring3 B: cuts apart  70.9 deg in sum (23.8, 33.4, 13.8); other orders: mean  48.1, as close or closer in 0.8380
+  ring3 B with ring4 N: cuts apart  71.1 deg in sum (8.0, 15.2, 47.9); other orders: mean  47.5, as close or closer in 0.8416
+  row   N with ring1 B: cuts apart  53.4 deg in sum (23.5, 21.2, 8.6); other orders: mean  34.4, as close or closer in 0.8552
+  ring1 B with ring4 N: cuts apart  88.7 deg in sum (8.2, 27.4, 53.1); other orders: mean  45.3, as close or closer in 0.9434
+  ring3 B with ring4 B: cuts apart  97.7 deg in sum (14.9, 27.6, 55.2); other orders: mean  48.4, as close or closer in 0.9512
+  ring1 B with ring4 B: cuts apart 115.3 deg in sum (15.1, 39.8, 60.4); other orders: mean  53.2, as close or closer in 0.9600
+  ring1 N with ring4 B: cuts apart 142.1 deg in sum (22.5, 48.4, 71.2); other orders: mean  65.1, as close or closer in 0.9702
+  ring3 N with ring4 B: cuts apart 140.6 deg in sum (19.8, 49.1, 71.7); other orders: mean  63.7, as close or closer in 0.9730
+  ring1 N with ring4 N: cuts apart 115.5 deg in sum (15.6, 36.0, 63.8); other orders: mean  49.4, as close or closer in 0.9742
+  ring3 N with ring4 N: cuts apart 114.0 deg in sum (12.9, 36.6, 64.4); other orders: mean  49.2, as close or closer in 0.9778
+  row   N with ring4 B: cuts apart 168.7 deg in sum (38.6, 61.1, 69.0); other orders: mean  65.8, as close or closer in 0.9990
+  row   N with ring4 N: cuts apart 142.1 deg in sum (31.8, 48.6, 61.7); other orders: mean  46.5, as close or closer in 0.9994
+  18 pairs compared; lowest share 0.0032, times 18 = 0.058
+
+GAPS THROUGH WHICH ONE STRAIGHT LINE FROM THE CENTRE CUTS BOTH WORD RINGS (cut N)
+  cut 1: ring1 between 'saiin' and 'v': 306.1 .. 308.2; ring3 between 'v' and 'daiin': 295.6 .. 305.6; common gap 306.1 .. 305.6 (-0.5 deg, the two gaps miss each other by that much)
+  cut 2: ring1 between 'okey' and 'defo': 26.9 .. 30.2; ring3 between 'l' and 'o': 25.3 .. 26.4; common gap 26.9 .. 26.4 (-0.5 deg, the two gaps miss each other by that much)
+  cut 3: ring1 between 'otey' and 'dshdy': 119.9 .. 123.0; ring3 between 'chedaiin' and 'k': 120.0 .. 124.2; common gap 120.0 .. 123.0 (+3.0 deg)
+  cut 4: ring1 between 'daram' and 'qokar': 220.1 .. 222.3; ring3 between 'kedar' and 'dal': 220.3 .. 223.3; common gap 220.3 .. 222.3 (+2.0 deg)
+
+WHAT ONE SET OF FOUR LINES GIVES ON EVERY RING (items by their middle)
+  lines of the word rings (cut N of ring1 and ring3, mean): 303.9, 27.2, 121.8, 221.5
+    row  : [14, 18, 20, 16]
+    ring1: [13, 13, 13, 12]
+    ring3: [8, 8, 8, 7]
+    ring4: [10, 12, 7, 6]
+  lines of the row quarters: 304.3, 44.7, 134.1, 219.1
+    row  : [17, 17, 17, 17]
+    ring1: [16, 11, 12, 12]
+    ring3: [10, 7, 7, 7]
+    ring4: [12, 11, 6, 6]

@@ -1,0 +1,6 @@
+all blocks: 6 blocks can be tested, 6 at once, mean spread 0.98 degrees
+   null (b2) signs dealt among usable lines: mean of the mean spread 4.59 over 2686 deals with at least 6 testable blocks; share with a mean spread at most the real one 0.0011; share with all testable blocks at once 0.0052
+   null (c) ring4 marks and row signs dealt: mean of the mean spread 4.45 over 3000 deals with at least 6 testable blocks; share with a mean spread at most the real one 0.0020; share with all testable blocks at once 0.0060
+without rary, fary and qolsa (the blocks the idea came from): 3 blocks can be tested, 3 at once, mean spread 1.13 degrees
+   null (b2) signs dealt among usable lines: mean of the mean spread 4.45 over 2896 deals with at least 3 testable blocks; share with a mean spread at most the real one 0.0439; share with all testable blocks at once 0.0784
+   null (c) ring4 marks and row signs dealt: mean of the mean spread 4.95 over 3000 deals with at least 3 testable blocks; share with a mean spread at most the real one 0.0263; share with all testable blocks at once 0.0657

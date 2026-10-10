@@ -1,0 +1,83 @@
+{
+ "leaf": "plant_autokey",
+ "frozen": "same-A-S1|angle|item|first|any|ends|autokey",
+ "design_excess": 3.7131064684390735,
+ "design_share_best_of_variants": 0.069,
+ "variants": 9072,
+ "held_out": {
+  "pairs": 13,
+  "pairs_with_a_setting": [
+   "salf f/f",
+   "qokal r/t",
+   "qolsa o/x",
+   "qolsa x/f"
+  ],
+  "real": 46.27895496003228,
+  "null_mean": 16.733062945234973,
+  "null_sd": 4.79572711138119,
+  "excess": 4.73118988688115,
+  "share_a": 0.0,
+  "share_a_best_of_variants": 0.001,
+  "best_variant": "same-A-S1|angle|item|first|any|all|autokey",
+  "best_variant_excess": 5.223780132696516,
+  "best_variant_share_best_of_variants": 0.0,
+  "null_best_of_variants_median": 3.3771574146017547,
+  "null_best_of_variants_99th": 4.345947067218608
+ },
+ "held_out_transcript": {
+  "pairs": 4,
+  "pairs_with_a_setting": [],
+  "real": 0.0,
+  "null_mean": 0.0,
+  "null_sd": 0.0,
+  "excess": 0.0,
+  "share_a": 1.0,
+  "share_a_best_of_variants": 1.0,
+  "best_variant": "thru-A-S2|cells|glyph|first|any|all|autokey",
+  "best_variant_excess": 1.8475003103633099,
+  "best_variant_share_best_of_variants": 0.919,
+  "null_best_of_variants_median": 2.175942559270245,
+  "null_best_of_variants_99th": 3.2250277011277197
+ },
+ "held_out_project": {
+  "pairs": 9,
+  "pairs_with_a_setting": [
+   "salf f/f",
+   "qokal r/t",
+   "qolsa o/x",
+   "qolsa x/f"
+  ],
+  "real": 46.27895496003228,
+  "null_mean": 16.733062945234973,
+  "null_sd": 4.79572711138119,
+  "excess": 4.73118988688115,
+  "share_a": 0.0,
+  "share_a_best_of_variants": 0.001,
+  "best_variant": "same-A-S1|angle|item|first|any|all|autokey",
+  "best_variant_excess": 5.223780132696516,
+  "best_variant_share_best_of_variants": 0.0,
+  "null_best_of_variants_median": 3.363968526793538,
+  "null_best_of_variants_99th": 4.333363955154911
+ },
+ "signs_dealt_anew": {
+  "real_count": 46.27895496003228,
+  "real_excess": 5.058168238778801,
+  "count_mean": 29.086438401863866,
+  "excess_mean": -0.026672034490332883,
+  "share_by_count": 0.028,
+  "share_by_excess": 0.0,
+  "share": 0.0
+ },
+ "wheel_dealt_anew": {
+  "real_count": 46.27895496003228,
+  "real_excess": 4.871625215186978,
+  "count_mean": 17.314391290347835,
+  "excess_mean": 0.3617414718655391,
+  "share_by_count": 0.0,
+  "share_by_excess": 0.0,
+  "share": 0.0
+ },
+ "heldout_null_share": 0.0,
+ "corrected_null_share": 0.001,
+ "found": true
+}

@@ -1,0 +1,26 @@
+{
+ "blocks": [
+  "sals",
+  "dary",
+  "ykeol",
+  "saly"
+ ],
+ "draws": 5000,
+ "results": [
+  {
+   "variant": "B/last/out/count",
+   "agree": 0,
+   "usable": 0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 1.706,
+    "c": 0.0
+   }
+  }
+ ]
+}

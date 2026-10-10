@@ -1,0 +1,7 @@
+blocks ['rary', 'qor']; 2000 draws
+D/last/row    columns sharing the commonest shift, summed over 4 pairs:   4 (usable columns 15)   null a: mean  4.68 share 1.000   null c: mean  4.25 share 1.000
+D/first/row    columns sharing the commonest shift, summed over 4 pairs:   3 (usable columns 8)   null a: mean  3.34 share 0.925   null c: mean  3.00 share 1.000
+D/gallows/row    columns sharing the commonest shift, summed over 4 pairs:   7 (usable columns 17)   null a: mean  7.35 share 1.000   null c: mean  7.00 share 1.000
+D/last/ring4  columns sharing the commonest shift, summed over 4 pairs:   6 (usable columns 23)   null a: mean  6.58 share 1.000   null c: mean  6.27 share 1.000
+D/first/ring4  columns sharing the commonest shift, summed over 4 pairs:   3 (usable columns 9)   null a: mean  3.33 share 0.910   null c: mean  3.00 share 1.000
+D/gallows/ring4  columns sharing the commonest shift, summed over 4 pairs:   7 (usable columns 17)   null a: mean  7.35 share 1.000   null c: mean  7.00 share 1.000

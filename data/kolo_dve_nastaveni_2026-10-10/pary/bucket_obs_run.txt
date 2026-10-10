@@ -1,0 +1,56 @@
+ring1, 51 items, start bar as a cell, quarters of 13 cells (* = mark):
+              |          v*      saly      soeos         vs*        ar*     okees          o*         d* soefchees          l*         m*       sos 
+           okey       defo          f*         o*    rkedam         sh*      ofol        sar       ddal        yty          s*         y*     daiir 
+           otey      dshdy      dkals        oty     pchchy          a*         r*    opaiin        dal     karody          v*         r*     okeey 
+          daram      qokar       okal       okal          d*         o*         l*    shkeal      dydas          o*         k*      sher      saiin 
+   marks: 17 at period 13; other periods 5..26: 5:35 6:31 7:29 8:25 9:17 10:15 11:17 12:14 13:17 14:12 15:8 16:10 17:8 18:6 19:8 20:8 21:8 22:7 23:2 24:4 25:5 26:5; block deal: mean 12.47, share of deals with at least as many 0.0528
+   first: 15 at period 13; other periods 5..26: 5:30 6:20 7:27 8:11 9:12 10:12 11:12 12:6 13:15 14:11 15:5 16:8 17:4 18:5 19:6 20:7 21:3 22:6 23:2 24:1 25:4 26:5; block deal: mean 9.37, share of deals with at least as many 0.0380; items dealt within their kind: mean 9.32, share 0.0378
+ring1, 51 items, start bar not counted, quarters of 13 cells (* = mark):
+              v*      saly      soeos         vs*        ar*     okees          o*         d* soefchees          l*         m*       sos       okey 
+           defo          f*         o*    rkedam         sh*      ofol        sar       ddal        yty          s*         y*     daiir       otey 
+          dshdy      dkals        oty     pchchy          a*         r*    opaiin        dal     karody          v*         r*     okeey      daram 
+          qokar       okal       okal          d*         o*         l*    shkeal      dydas          o*         k*      sher      saiin 
+   marks: 17 at period 13; other periods 5..26: 5:35 6:31 7:29 8:25 9:17 10:15 11:17 12:14 13:17 14:12 15:8 16:10 17:8 18:6 19:8 20:8 21:8 22:7 23:2 24:4 25:5 26:5; block deal: mean 12.51, share of deals with at least as many 0.0584
+   first: 15 at period 13; other periods 5..26: 5:30 6:20 7:27 8:11 9:12 10:12 11:12 12:6 13:15 14:11 15:5 16:8 17:4 18:5 19:6 20:7 21:3 22:6 23:2 24:1 25:4 26:5; block deal: mean 9.31, share of deals with at least as many 0.0300; items dealt within their kind: mean 9.25, share 0.0330
+ring3, 31 items, start bar as a cell, quarters of 8 cells (* = mark):
+              |      daiin       otey     ofchey       shes          o*         d*    okeeod 
+              l*         o*    lkeeol     dkedar         yf*      aros          s*         y*
+       chedaiin          k*     eeety          x*   deeodal         vo*     tchor         sh*
+          kedar        dal        172*     daiin       aiin       otal       daro          v*
+   marks: 6 at period 8; other periods 5..26: 5:12 6:11 7:10 8:6 9:8 10:4 11:5 12:4 13:3 14:4 15:2 16:2 17:3 18:2 19:1 20:1 21:1 22:1 23:1 24:0 25:1 26:1; block deal: mean 8.23, share of deals with at least as many 0.9468
+   first: 4 at period 8; other periods 5..26: 5:10 6:4 7:6 8:4 9:2 10:4 11:1 12:3 13:2 14:2 15:1 16:1 17:0 18:0 19:4 20:1 21:1 22:1 23:0 24:3 25:0 26:2; block deal: mean 4.24, share of deals with at least as many 0.6234; items dealt within their kind: mean 3.96, share 0.5670
+ring3, 31 items, start bar not counted, quarters of 8 cells (* = mark):
+          daiin       otey     ofchey       shes          o*         d*    okeeod          l*
+              o*    lkeeol     dkedar         yf*      aros          s*         y*  chedaiin 
+              k*     eeety          x*   deeodal         vo*     tchor         sh*     kedar 
+            dal        172*     daiin       aiin       otal       daro          v*
+   marks: 6 at period 8; other periods 5..26: 5:12 6:11 7:10 8:6 9:8 10:4 11:5 12:4 13:3 14:4 15:2 16:2 17:3 18:2 19:1 20:1 21:1 22:1 23:1 24:0 25:1 26:1; block deal: mean 8.25, share of deals with at least as many 0.9460
+   first: 4 at period 8; other periods 5..26: 5:10 6:4 7:6 8:4 9:2 10:4 11:1 12:3 13:2 14:2 15:1 16:1 17:0 18:0 19:4 20:1 21:1 22:1 23:0 24:3 25:0 26:2; block deal: mean 4.23, share of deals with at least as many 0.6288; items dealt within their kind: mean 4.00, share 0.5790
+ring4, 35 items, start bar as a cell, quarters of 9 cells (* = mark):
+              |          o*         v*         l*         r*         m*      aiin          d*       170*
+              c*         f*         s*         y*         l*         k*         x*         l*         r*
+            171*        ar*         o*        r?*         y*         t*         l*         s*         d*
+              y*       dar     teodar     otodal      sheky    oteeody          x*         s*         l*
+   marks: 33 at period 9; other periods 5..26: 5:70 6:58 7:46 8:43 9:33 10:31 11:28 12:23 13:20 14:17 15:17 16:16 17:13 18:11 19:10 20:9 21:8 22:8 23:7 24:6 25:5 26:4; block deal: mean 33.67, share of deals with at least as many 1.0000
+   first: 2 at period 9; other periods 5..26: 5:5 6:3 7:3 8:2 9:2 10:3 11:3 12:1 13:3 14:1 15:1 16:1 17:0 18:1 19:3 20:0 21:2 22:1 23:1 24:0 25:0 26:0; block deal: mean 2.31, share of deals with at least as many 0.7556; items dealt within their kind: mean 2.46, share 0.7376
+ring4, 35 items, start bar not counted, quarters of 9 cells (* = mark):
+              o*         v*         l*         r*         m*      aiin          d*       170*         c*
+              f*         s*         y*         l*         k*         x*         l*         r*       171*
+             ar*         o*        r?*         y*         t*         l*         s*         d*         y*
+            dar     teodar     otodal      sheky    oteeody          x*         s*         l*
+   marks: 33 at period 9; other periods 5..26: 5:70 6:58 7:46 8:43 9:33 10:31 11:28 12:23 13:20 14:17 15:17 16:16 17:13 18:11 19:10 20:9 21:8 22:8 23:7 24:6 25:5 26:4; block deal: mean 33.66, share of deals with at least as many 1.0000
+   first: 2 at period 9; other periods 5..26: 5:5 6:3 7:3 8:2 9:2 10:3 11:3 12:1 13:3 14:1 15:1 16:1 17:0 18:1 19:3 20:0 21:2 22:1 23:1 24:0 25:0 26:0; block deal: mean 2.32, share of deals with at least as many 0.7480; items dealt within their kind: mean 2.48, share 0.7398
+ring1 by cell of the quarter (bar as cell 0):
+   cell  0: bar | okey | otey | daram
+   cell  1: v* | defo | dshdy | qokar
+   cell  2: saly | f* | dkals | okal
+   cell  3: soeos | o* | oty | okal
+   cell  4: vs* | rkedam | pchchy | d*
+   cell  5: ar* | sh* | a* | o*
+   cell  6: okees | ofol | r* | l*
+   cell  7: o* | sar | opaiin | shkeal
+   cell  8: d* | ddal | dal | dydas
+   cell  9: soefchees | yty | karody | o*
+   cell 10: l* | s* | v* | k*
+   cell 11: m* | y* | r* | sher
+   cell 12: sos | daiir | okeey | saiin

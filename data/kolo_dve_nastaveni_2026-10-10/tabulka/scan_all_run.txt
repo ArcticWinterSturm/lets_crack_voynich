@@ -1,0 +1,25 @@
+15 blocks, 20 pairs of lines, 158 columns; 394 variants, 130 of them read at least ten columns in both lines and have a hit
+  share 0.0400  hits   7 of  61 read in both (90 columns), dealt mean 3.38   B/ring1/cutB/r4cell/turn0/step1/floor0.6/word
+  share 0.0440  hits  17 of  38 read in both (72 columns), dealt mean 12.31   S/ring3/cutB/rowprop/turn0/step-1/floor0.6/word
+  share 0.0480  hits   3 of  56 read in both (83 columns), dealt mean 0.98   I/ring1/cutN/own/turn0/step1/floor0.6/word
+  share 0.0700  hits   3 of  14 read in both (63 columns), dealt mean 1.11   C/ring1/cutB/own/turn1/step1/floor0.6/word
+  share 0.0800  hits  14 of  48 read in both (72 columns), dealt mean 10.09   Q/ring1/cutB/r4/turn0/step0/floor0.6/word
+  share 0.0800  hits   4 of  66 read in both (99 columns), dealt mean 1.87   I/ring1/cutN/r4/turn0/step1/floor0.6/word
+  share 0.1060  hits   6 of  90 read in both (90 columns), dealt mean 4.32   G/ring4/cutN/r4cell/turn0/step1/floor0.0/last
+  share 0.1060  hits   6 of  90 read in both (90 columns), dealt mean 4.32   G/ring4/cutB/r4cell/turn0/step1/floor0.0/last
+  share 0.1200  hits  21 of  66 read in both (99 columns), dealt mean 16.74   S/ring1/cutB/r4/turn0/step-1/floor0.6/word
+  share 0.1240  hits  15 of  38 read in both (72 columns), dealt mean 11.69   S/ring3/cutN/rowprop/turn0/step-1/floor0.6/word
+  share 0.1240  hits   8 of  32 read in both (62 columns), dealt mean 5.60   Q/ring3/cutN/row/turn0/step0/floor0.6/word
+  share 0.1260  hits   3 of  11 read in both (63 columns), dealt mean 1.48   C/ring1/cutB/own/turn3/step-1/floor0.6/word
+  share 0.1320  hits   3 of  56 read in both (83 columns), dealt mean 1.40   I/ring1/cutN/own/turn0/step-1/floor0.6/word
+  share 0.1360  hits   3 of  15 read in both (63 columns), dealt mean 1.31   C/ring1/cutN/own/turn1/step1/floor0.6/word
+  share 0.1520  hits   6 of  61 read in both (90 columns), dealt mean 3.72   B/ring1/cutN/r4cell/turn0/step1/floor0.6/word
+lowest share of a variant: 0.0400; in 0.762 of the draws the best variant of a column-dealt leaf has a share as low
+variants with share at most 0.05: 3 of 130 (chance gives about 6.5)
+  family A: 11 judged, lowest share 0.326, at most 0.05: 0
+  family B: 18 judged, lowest share 0.040, at most 0.05: 1
+  family C: 32 judged, lowest share 0.070, at most 0.05: 0
+  family G: 19 judged, lowest share 0.106, at most 0.05: 0
+  family I: 10 judged, lowest share 0.048, at most 0.05: 1
+  family Q: 16 judged, lowest share 0.080, at most 0.05: 0
+  family S: 24 judged, lowest share 0.044, at most 0.05: 1

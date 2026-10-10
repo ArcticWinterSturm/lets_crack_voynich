@@ -1,0 +1,34 @@
+design pairs: [('rary', 'y', 'o'), ('qor', 'y', 'd'), ('qor', 'd', 'o')]
+scans: 168; draws of null (a): 1000
+
+ excess   bits   mean    sd   share  scan
+   1.65   72.6   60.7   6.0  0.0450  row~|glyph|first|all|relative
+   1.65   72.6   60.7   6.0  0.0450  row~|glyph|any|all|relative
+   1.52   81.7   63.8  11.1  0.0810  row|item|first|all|relative
+   1.52   81.7   63.8  11.1  0.0810  row|item|any|all|relative
+   1.50  211.0  193.1  11.2  0.0860  quarter|glyph|first|all|absolute
+   1.46   94.0   77.9  10.2  0.0860  row|glyph|first|all|relative
+   1.46   94.0   77.9  10.2  0.0860  row|glyph|any|all|relative
+   1.33   60.1   49.8   6.6  0.1010  row~|item|first|all|relative
+   1.33   60.1   49.8   6.6  0.1010  row~|item|any|all|relative
+   1.27  282.4  256.0  20.4  0.1240  cells|glyph|first|all|absolute
+   1.24  283.5  258.0  20.2  0.1360  bar|glyph|first|all|absolute
+   1.22   28.6   21.6   4.1  0.1060  row|glyph|first|gallows|relative
+   1.22   28.6   21.6   4.1  0.1060  row|glyph|any|gallows|relative
+   1.14  159.4  147.4   9.8  0.1230  first17|glyph|any|all|absolute
+   1.11  113.1  107.1   3.7  0.0550  quarter|glyph|any|all|absolute
+   1.05  159.4  148.1  10.0  0.1870  first17|glyph|first|all|absolute
+   1.03   28.6   22.8   4.0  0.1620  first17|glyph|first|gallows|relative
+   0.98   25.9   21.0   2.9  0.0550  cells|item|any|gallows|relative
+   0.91   41.3   34.2   6.8  0.2700  bar|glyph|first|gallows|relative
+   0.91   24.5   19.3   4.1  0.2070  row|item|first|gallows|relative
+
+frozen: row~|glyph|first|all|relative  excess 1.65
+share of draws whose own best of 168 scans reaches that excess: 0.3860
+best of scans under the null: median 1.46, 95th 2.55, 99th 2.99
+
+best distance pair by pair, scan row~|glyph|first|all|relative (period 17):
+     rary    y/o    distance   4  bits   25.0  (all placings of the lower cells, mean at this distance    0.0)
+      qor    y/d    distance  16  bits   42.5  (all placings of the lower cells, mean at this distance    0.0)
+      qor    d/o    distance   6  bits    5.0  (all placings of the lower cells, mean at this distance    0.0)
+seconds: 2

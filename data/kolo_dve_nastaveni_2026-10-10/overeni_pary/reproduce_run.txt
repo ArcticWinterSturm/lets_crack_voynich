@@ -1,0 +1,235 @@
+== design (rary, qor), transcript: pairs 4, columns 23, agree 1, expected 0.222, excess 0.778
+  block rary: t0 sign y turn 277.5 (9 col); t1 sign o turn 89.0 (9 col)
+  block qor: t0 sign y turn 287.4 (8 col); t1 sign d turn 314.5 (8 col); t2 sign o turn 89.0 (3 col)
+  rary ('t0', 't1') turns 277.5/89.0 agree 1 expected 0.222 of 9
+         d    y    f    -    f    -    t    -   r?
+         -    l    -    t    l    -    t    l    -
+  qor ('t0', 't1') turns 287.4/314.5 agree 0 expected 0.000 of 8
+         -    -    -  171 169v    -    m    l
+         v   r?    v    v   r?    -    -  172
+  qor ('t0', 't2') turns 287.4/89.0 agree 0 expected 0.000 of 3
+         -    -    -  171 169v    -    m    l
+         m    f  171
+  qor ('t1', 't2') turns 314.5/89.0 agree 0 expected 0.000 of 3
+         v   r?    v    v   r?    -    -  172
+         m    f  171
+== held-out transcript (sals, dary, ykeol, saly): pairs 0, columns 0, agree 0, expected 0.000, excess 0.000
+  block sals: t0 sign s turn - (9 col); t1 sign sh turn - (9 col)
+  block dary: t0 sign f turn 339.7 (8 col); t1 sign 169 turn - (8 col)
+  block ykeol: t0 sign x turn - (9 col); t1 sign air turn - (9 col)
+  block saly: t0 sign d turn - (9 col); t1 sign sh turn - (7 col)
+== held-out project-only (f66r.63 to f66r.81): pairs 6, columns 50, agree 5, expected 1.729, excess 3.271
+  block f66r.63: f66r.63 sign y turn 357.8 (9 col)
+  block salf: f66r.64 sign f turn 333.1 (9 col); f66r.65 sign f turn 333.1 (10 col)
+  block fary: f66r.66 sign y turn 277.5 (4 col);  sign o turn 89.0 (0 col)
+  block qotesy: f66r.67 sign d turn - (9 col); f66r.68 sign s turn 325.9 (9 col); f66r.69 sign f turn 302.2 (9 col)
+  block ykaly: f66r.70 sign c turn 31.7 (11 col); f66r.71 sign 172 turn - (10 col)
+  block doly: f66r.72 sign x turn 308.8 (8 col);  sign t turn 213.8 (0 col)
+  block saiin: f66r.73 sign o turn - (8 col); f66r.74 sign 195 turn - (8 col); f66r.75 sign l turn 354.1 (9 col)
+  block qokal: f66r.76 sign r turn 40.5 (9 col); f66r.77 sign t turn 203.1 (10 col)
+  block qolsa: f66r.78 sign o turn 34.9 (9 col); f66r.79 sign x turn 295.2 (7 col); f66r.80 sign p turn 292.3 (9 col)
+  block raral: f66r.81 sign d turn 324.4 (5 col)
+  salf ('f66r.64', 'f66r.65') turns 333.1/333.1 agree 1 expected 0.300 of 9
+         -   r?    f    o    d    x    -    -    -
+         -    o    k    o    m    -  171    f    -    -
+  qotesy ('f66r.68', 'f66r.69') turns 325.9/302.2 agree 0 expected 0.000 of 9
+         o  170  170   r?   r?    -   r?   r?    -
+       172  172    -  172    m    -    d    l    -
+  qokal ('f66r.76', 'f66r.77') turns 40.5/203.1 agree 0 expected 0.000 of 9
+         f    m    t    t  170    l    -    l    t
+         k  171    k  171    k    -    - 169v    k    -
+  qolsa ('f66r.78', 'f66r.79') turns 34.9/295.2 agree 1 expected 0.429 of 7
+         -    c    k   r?   r?   r?    - 169v    m
+         x    o    f   r?    o    f    -
+  qolsa ('f66r.78', 'f66r.80') turns 34.9/292.3 agree 1 expected 0.444 of 9
+         -    c    k   r?   r?   r?    - 169v    m
+         k    t    f   r?    t    -    v    y    f
+  qolsa ('f66r.79', 'f66r.80') turns 295.2/292.3 agree 2 expected 0.556 of 7
+         x    o    f   r?    o    f    -
+         k    t    f   r?    t    -    v    y    f
+== word by word, design
+  rary t0 sign y turn 277.5
+     1 pdaiin         daiin     #0  like 0.89 mid  310.2 ->  227.7 reads d
+     2 oteedy         okeeod    #6  like 0.83 mid   14.1 ->  291.6 reads y
+     3 opchedy        ofchey    #2  like 0.91 mid  335.6 ->  253.1 reads f
+     4 chap           -          (best chedaiin 0.44)
+     5 chefchy        ofchey    #2  like 0.60 mid  335.6 ->  253.1 reads f
+     6 shddy          -          (best ofchey 0.44)
+     7 ypches         shes      #3  like 0.75 mid  348.6 ->  266.1 reads t
+     8 cholpchd       -          (best ofchey 0.55)
+     9 okedals        otal      #28 like 0.73 mid  272.9 ->  190.4 reads r?
+  rary t1 sign o turn 89.0
+     1 sair           -          (best aiin 0.57)
+     2 shekey         otey      #1  like 0.67 mid  321.2 ->   50.2 reads l
+     3 qokeedar       kedar     #23 like 0.77 mid  213.8 ->  302.8 reads -
+     4 okal           otal      #28 like 1.00 mid  272.9 ->    1.9 reads t
+     5 okedy          otey      #1  like 0.89 mid  321.2 ->   50.2 reads l
+     6 qokeedy        okeeod    #6  like 0.77 mid   14.1 ->  103.1 reads -
+     7 qokal          otal      #28 like 0.89 mid  272.9 ->    1.9 reads t
+     8 okedy          otey      #1  like 0.89 mid  321.2 ->   50.2 reads l
+     9 qokshd         -          (best okeeod 0.55)
+  qor t0 sign y turn 287.4
+     1 qokeody        okeeod    #6  like 0.77 mid   14.1 ->  301.5 reads -
+     2 qokeody        okeeod    #6  like 0.77 mid   14.1 ->  301.5 reads -
+     3 qokeody        okeeod    #6  like 0.77 mid   14.1 ->  301.5 reads -
+     4 qokar          otal      #28 like 0.67 mid  272.9 ->  200.3 reads 171
+     5 sheky          ofchey    #2  like 0.67 mid  335.6 ->  263.0 reads 169v
+     6 qokeeody       okeeod    #6  like 0.86 mid   14.1 ->  301.5 reads -
+     7 okedy          otey      #1  like 0.89 mid  321.2 ->  248.6 reads m
+     8 kodary         kedar     #23 like 0.73 mid  213.8 ->  141.2 reads l
+  qor t1 sign d turn 314.5
+     1 ykeeody        okeeod    #6  like 0.77 mid   14.1 ->  328.6 reads v
+     2 choekeey       otey      #1  like 0.73 mid  321.2 ->  275.7 reads r?
+     3 okeody         okeeod    #6  like 0.83 mid   14.1 ->  328.6 reads v
+     4 chekeody       okeeod    #6  like 0.62 mid   14.1 ->  328.6 reads v
+     5 qokeey         otey      #1  like 0.80 mid  321.2 ->  275.7 reads r?
+     6 dyky           -          (best otey 0.50)
+     7 chctho         -          (best tchor 0.57)
+     8 rotaiin        aiin      #27 like 0.67 mid  260.4 ->  214.9 reads 172
+  qor t2 sign o turn 89.0
+     1 dsheol         deeodal   #19 like 0.67 mid  161.7 ->  250.7 reads m
+     2 okaiin         aiin      #27 like 0.75 mid  260.4 ->  349.4 reads f
+     3 sheodaiin      chedaiin  #15 like 0.92 mid  111.2 ->  200.2 reads 171
+== word by word, held-out project-only
+  f66r.63 f66r.63 sign y turn 357.8
+     1 pchof          -          (best tchor 0.50)
+     2 sholfordaiin   chedaiin  #15 like 0.62 mid  111.2 ->  109.0 reads -
+     3 qotar          otal      #28 like 0.67 mid  272.9 ->  270.7 reads -
+     4 otalor         otal      #28 like 0.80 mid  272.9 ->  270.7 reads -
+     5 fchedyr        ofchey    #2  like 0.73 mid  335.6 ->  333.4 reads x
+     6 chedy          ofchey    #2  like 0.67 mid  335.6 ->  333.4 reads x
+     7 dar            daro      #29 like 0.86 mid  284.7 ->  282.5 reads 171
+     8 odair          daiin     #0  like 0.67 mid  310.2 ->  308.0 reads o
+     9 ofaram         -          (best aros 0.40)
+  salf f66r.64 sign f turn 333.1
+     1 dalcheeeky     eeety     #17 like 0.71 mid  136.3 ->  109.4 reads -
+     2 sheol          lkeeol    #9  like 0.60 mid   39.0 ->   12.1 reads r?
+     3 dairody        daro      #29 like 0.73 mid  284.7 ->  257.8 reads f
+     4 chekchy        ofchey    #2  like 0.60 mid  335.6 ->  308.7 reads o
+     5 shed           shes      #3  like 0.67 mid  348.6 ->  321.7 reads d
+     6 ykesho         tchor     #21 like 0.67 mid  189.1 ->  162.2 reads x
+     7 l              -          (best dal 0.50)
+     8 lor            -          (best tchor 0.57)
+     9 sheorcheal     -          (best deeodal 0.53)
+  salf f66r.65 sign f turn 333.1
+     1 dor            -          (best tchor 0.57)
+     2 shedy          ofchey    #2  like 0.67 mid  335.6 ->  308.7 reads o
+     3 okar           otal      #28 like 0.75 mid  272.9 ->  246.0 reads k
+     4 shedy          ofchey    #2  like 0.67 mid  335.6 ->  308.7 reads o
+     5 kcheody        okeeod    #6  like 0.67 mid   14.1 ->  347.2 reads m
+     6 chxar          -          (best aros 0.50)
+     7 daly           dal       #24 like 0.86 mid  227.0 ->  200.1 reads 171
+     8 fchdar         daro      #29 like 0.67 mid  284.7 ->  257.8 reads f
+     9 cheoraly       -          (best deeodal 0.57)
+     10 ry             -          (best otey 0.33)
+  fary f66r.66 sign y turn 277.5
+     1 shor           tchor     #21 like 0.86 mid  189.1 ->  106.6 reads 170
+     2 shckheody      -          (best ofchey 0.55)
+     3 dalshedy       dal       #24 like 0.60 mid  227.0 ->  144.5 reads d
+     4 qokoralshes    -          (best otal 0.57)
+  qotesy f66r.68 sign s turn 325.9
+     1 sairol         aros      #12 like 0.60 mid   82.7 ->   48.6 reads o
+     2 daiin          daiin     #0  like 1.00 mid  310.2 ->  276.1 reads 170
+     3 daiin          daiin     #0  like 1.00 mid  310.2 ->  276.1 reads 170
+     4 dal            dal       #24 like 1.00 mid  227.0 ->  192.9 reads r?
+     5 dol            dal       #24 like 0.67 mid  227.0 ->  192.9 reads r?
+     6 cheody         ofchey    #2  like 0.60 mid  335.6 ->  301.5 reads -
+     7 dairaly        dal       #24 like 0.60 mid  227.0 ->  192.9 reads r?
+     8 dairal         dal       #24 like 0.67 mid  227.0 ->  192.9 reads r?
+     9 dolarshydor    -          (best daro 0.57)
+  qotesy f66r.69 sign f turn 302.2
+     1 tosheo         tchor     #21 like 0.67 mid  189.1 ->  131.3 reads 172
+     2 qokaldy        otal      #28 like 0.73 mid  272.9 ->  215.1 reads 172
+     3 oky            otey      #1  like 0.86 mid  321.2 ->  263.4 reads -
+     4 ol             otal      #28 like 0.67 mid  272.9 ->  215.1 reads 172
+     5 kcheeky        eeety     #17 like 0.73 mid  136.3 ->   78.5 reads m
+     6 qoky           otey      #1  like 0.75 mid  321.2 ->  263.4 reads -
+     7 dary           daro      #29 like 0.75 mid  284.7 ->  226.9 reads d
+     8 okees          okeeod    #6  like 0.73 mid   14.1 ->  316.3 reads l
+     9 oly            -          (best otey 0.57)
+  ykaly f66r.70 sign c turn 31.7
+     1 todeeey        eeety     #17 like 0.67 mid  136.3 ->  168.0 reads m
+     2 keody          okeeod    #6  like 0.73 mid   14.1 ->   45.8 reads o
+     3 chdy           -          (best ofchey 0.50)
+     4 keody          okeeod    #6  like 0.73 mid   14.1 ->   45.8 reads o
+     5 shedy          ofchey    #2  like 0.67 mid  335.6 ->    7.3 reads -
+     6 shekeefy       eeety     #17 like 0.67 mid  136.3 ->  168.0 reads m
+     7 chdy           -          (best ofchey 0.50)
+     8 sheol          lkeeol    #9  like 0.60 mid   39.0 ->   70.7 reads x
+     9 shol           -          (best tchor 0.57)
+     10 kedy           otey      #1  like 0.75 mid  321.2 ->  352.9 reads -
+     11 daly           dal       #24 like 0.86 mid  227.0 ->  258.7 reads 169v
+  doly f66r.72 sign x turn 308.8
+     1 sshedy         ofchey    #2  like 0.60 mid  335.6 ->  284.4 reads 171
+     2 oteedy         okeeod    #6  like 0.83 mid   14.1 ->  322.9 reads r
+     3 ykeeody        okeeod    #6  like 0.77 mid   14.1 ->  322.9 reads r
+     4 sheocthy       ofchey    #2  like 0.60 mid  335.6 ->  284.4 reads 171
+     5 olldlshedy     -          (best ofchey 0.57)
+     6 chokeey        otey      #1  like 0.80 mid  321.2 ->  270.0 reads -
+     7 chekey         otey      #1  like 0.67 mid  321.2 ->  270.0 reads -
+     8 chey           ofchey    #2  like 0.75 mid  335.6 ->  284.4 reads 171
+  saiin f66r.75 sign l turn 354.1
+     1 tcheo          tchor     #21 like 0.75 mid  189.1 ->  183.2 reads 169v
+     2 sheor          tchor     #21 like 0.75 mid  189.1 ->  183.2 reads 169v
+     3 oteody         okeeod    #6  like 0.83 mid   14.1 ->    8.2 reads r?
+     4 lpcheesolar    lkeeol    #9  like 0.62 mid   39.0 ->   33.1 reads c
+     5 alkey          otey      #1  like 0.67 mid  321.2 ->  315.3 reads l
+     6 otey           otey      #1  like 1.00 mid  321.2 ->  315.3 reads l
+     7 ltsholy        lkeeol    #9  like 0.67 mid   39.0 ->   33.1 reads c
+     8 shecthy        ofchey    #2  like 0.67 mid  335.6 ->  329.7 reads v
+     9 rol            -          (best aros 0.57)
+  qokal f66r.76 sign r turn 40.5
+     1 daiin          daiin     #0  like 1.00 mid  310.2 ->  350.7 reads f
+     2 sheol          lkeeol    #9  like 0.60 mid   39.0 ->   79.5 reads m
+     3 qocthedy       otey      #1  like 0.60 mid  321.2 ->    1.7 reads t
+     4 qokedy         otey      #1  like 0.80 mid  321.2 ->    1.7 reads t
+     5 lchey          ofchey    #2  like 0.67 mid  335.6 ->   16.1 reads 170
+     6 qokaly         otal      #28 like 0.80 mid  272.9 ->  313.4 reads l
+     7 shcthy         -          (best ofchey 0.50)
+     8 qotal          otal      #28 like 0.89 mid  272.9 ->  313.4 reads l
+     9 otchdy         otey      #1  like 0.67 mid  321.2 ->    1.7 reads t
+  qokal f66r.77 sign t turn 203.1
+     1 qokey          otey      #1  like 0.89 mid  321.2 ->  164.3 reads k
+     2 ar             aros      #12 like 0.67 mid   82.7 ->  285.8 reads 171
+     3 olkeol         lkeeol    #9  like 0.83 mid   39.0 ->  242.1 reads k
+     4 qokal          otal      #28 like 0.89 mid  272.9 ->  116.0 reads 171
+     5 cheoky         otey      #1  like 0.67 mid  321.2 ->  164.3 reads k
+     6 ykchdy         -          (best otey 0.44)
+     7 chody          -          (best otey 0.50)
+     8 sheody         ofchey    #2  like 0.60 mid  335.6 ->  178.7 reads 169v
+     9 qoky           otey      #1  like 0.75 mid  321.2 ->  164.3 reads k
+     10 ldy            -          (best dal 0.33)
+  qolsa f66r.78 sign o turn 34.9
+     1 dor            -          (best tchor 0.57)
+     2 aiin           aiin      #27 like 1.00 mid  260.4 ->  295.3 reads c
+     3 sheeol         lkeeol    #9  like 0.73 mid   39.0 ->   73.9 reads k
+     4 lshedy         ofchey    #2  like 0.60 mid  335.6 ->   10.5 reads r?
+     5 lchedy         ofchey    #2  like 0.60 mid  335.6 ->   10.5 reads r?
+     6 cheedy         ofchey    #2  like 0.60 mid  335.6 ->   10.5 reads r?
+     7 shekol         -          (best lkeeol 0.55)
+     8 dalol          dal       #24 like 0.75 mid  227.0 ->  261.9 reads 169v
+     9 lodaiin        daiin     #0  like 0.80 mid  310.2 ->  345.1 reads m
+  qolsa f66r.79 sign x turn 295.2
+     1 sheol          lkeeol    #9  like 0.60 mid   39.0 ->  334.2 reads x
+     2 oteeyldaiin    okeeod    #6  like 0.62 mid   14.1 ->  309.3 reads o
+     3 okalchedy      otey      #1  like 0.67 mid  321.2 ->  256.4 reads f
+     4 pchedy         ofchey    #2  like 0.80 mid  335.6 ->  270.8 reads r?
+     5 kody           okeeod    #6  like 0.60 mid   14.1 ->  309.3 reads o
+     6 qotchedy       otey      #1  like 0.73 mid  321.2 ->  256.4 reads f
+     7 cphedy         -          (best otey 0.50)
+  qolsa f66r.80 sign p turn 292.3
+     1 daiin          daiin     #0  like 1.00 mid  310.2 ->  242.5 reads k
+     2 shey           ofchey    #2  like 0.75 mid  335.6 ->  267.9 reads t
+     3 qoteoly        otey      #1  like 0.73 mid  321.2 ->  253.5 reads f
+     4 raiin          aiin      #27 like 0.86 mid  260.4 ->  192.7 reads r?
+     5 sheedy         ofchey    #2  like 0.60 mid  335.6 ->  267.9 reads t
+     6 shcthy         -          (best ofchey 0.50)
+     7 lkeol          lkeeol    #9  like 0.91 mid   39.0 ->  331.3 reads v
+     8 qokol          otal      #28 like 0.67 mid  272.9 ->  205.2 reads y
+     9 dkar           dkedar    #10 like 0.80 mid   56.4 ->  348.7 reads f
+  raral f66r.81 sign d turn 324.4
+     1 lchey          ofchey    #2  like 0.67 mid  335.6 ->  300.0 reads 172
+     2 lkeedy         okeeod    #6  like 0.67 mid   14.1 ->  338.5 reads k
+     3 chety          ofchey    #2  like 0.67 mid  335.6 ->  300.0 reads 172
+     4 shekaly        otal      #28 like 0.60 mid  272.9 ->  237.3 reads v
+     5 shckhar        -          (best aros 0.50)

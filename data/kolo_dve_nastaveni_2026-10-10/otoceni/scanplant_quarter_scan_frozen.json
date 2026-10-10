@@ -1,0 +1,14 @@
+{
+ "scan": {
+  "system": "quarter",
+  "tokens": "item",
+  "copy": "any",
+  "unit": "ends",
+  "frame": "absolute"
+ },
+ "label": "quarter|item|any|ends|absolute",
+ "design_excess": 4.0036219072785055,
+ "design_share_uncorrected": 0.0,
+ "design_share_best_of_scans": 0.0,
+ "scans": 168
+}

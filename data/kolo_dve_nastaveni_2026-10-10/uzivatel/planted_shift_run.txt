@@ -1,0 +1,11 @@
+leaf 1: written by the way 159, slips 21, no word fitted 14, cannot be set 71; R/last on held-out: agree 51 of 86, shares a 0.000 b 0.000 c 0.000; D/last/row: 56, null a share 0.036
+leaf 2: written by the way 160, slips 21, no word fitted 13, cannot be set 71; R/last on held-out: agree 55 of 81, shares a 0.000 b 0.000 c 0.000; D/last/row: 64, null a share 0.000
+leaf 3: written by the way 161, slips 36, no word fitted 22, cannot be set 46; R/last on held-out: agree 51 of 86, shares a 0.000 b 0.000 c 0.000; D/last/row: 59, null a share 0.000
+leaf 4: written by the way 147, slips 35, no word fitted 12, cannot be set 71; R/last on held-out: agree 41 of 76, shares a 0.000 b 0.000 c 0.000; D/last/row: 49, null a share 0.000
+leaf 5: written by the way 162, slips 20, no word fitted 12, cannot be set 71; R/last on held-out: agree 50 of 77, shares a 0.000 b 0.000 c 0.000; D/last/row: 54, null a share 0.000
+leaf 6: written by the way 179, slips 21, no word fitted 19, cannot be set 46; R/last on held-out: agree 61 of 83, shares a 0.000 b 0.000 c 0.000; D/last/row: 71, null a share 0.000
+R/last found (all three shares at most 0.01) in 6 of 6; D/last/row at most 0.01 in 5 of 6
+
+real	0m4,553s
+user	0m4,544s
+sys	0m0,008s

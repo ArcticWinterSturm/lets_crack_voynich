@@ -1,0 +1,110 @@
+held-out blocks: [('sals', ['s', 'sh'], [9, 9]), ('dary', ['f', '169'], [8, 8]), ('ykeol', ['x', 'air'], [9, 9]), ('saly', ['d', 'sh'], [9, 7]), ('salf', ['f', 'f'], [9, 10]), ('qotesy', ['d', 's', 'f'], [9, 9, 9]), ('ykaly', ['c', '172'], [11, 10]), ('saiin', ['o', '195', 'l'], [8, 8, 9]), ('qokal', ['r', 't'], [9, 10]), ('qolsa', ['o', 'x', 'p'], [9, 7, 9])]
+column pairs: transcript blocks 33, project-only blocks 102, together 135; by block: sals 9, dary 8, ykeol 9, saly 7, salf 9, qotesy 27, ykaly 10, saiin 24, qokal 9, qolsa 23
+draws for nulls (a, b, c): together (20000, 20000, 5000), parts (5000, 5000, 2000)
+
+FROZEN G4/2 | penult | merge 0 | bench 1
+   together          agreeing columns   6 | (a) shuffle 0.7245 (mean 6.66) | (b) signs 0.3358 (mean 4.61) | (c) wheel 0.4149 (mean 5.35)
+   transcript blocks agreeing columns   1 | (a) shuffle 0.3873 (mean 0.43) | (b) signs 0.4293 (mean 0.61) | (c) wheel 1.0000 (mean 1.66)
+   project-only      agreeing columns   5 | (a) shuffle 0.8370 (mean 6.22) | (b) signs 0.3607 (mean 3.99) | (c) wheel 0.3208 (mean 3.66)
+   by block: sals 0, dary 0, ykeol 0, saly 1, salf 0, qotesy 1, ykaly 3, saiin 0, qokal 0, qolsa 1
+FROZEN PAIR+/R4Q | first | merge 0 | bench 1
+   together          agreeing columns   7 | (a) shuffle 0.4684 (mean 6.42) | (b) signs 0.6242 (mean 7.78) | (c) wheel 0.9396 (mean 10.23)
+   transcript blocks agreeing columns   1 | (a) shuffle 0.4677 (mean 0.56) | (b) signs 0.8976 (mean 1.87) | (c) wheel 0.7631 (mean 1.54)
+   project-only      agreeing columns   6 | (a) shuffle 0.5731 (mean 5.87) | (b) signs 0.5219 (mean 5.87) | (c) wheel 0.9365 (mean 8.71)
+   by block: sals 1, dary 0, ykeol 0, saly 0, salf 4, qotesy 1, ykaly 0, saiin 0, qokal 0, qolsa 1
+FROZEN PAIR+/R4Q | first_in | merge 0 | bench 1
+   together          agreeing columns  10 | (a) shuffle 0.5144 (mean 9.63) | (b) signs 0.6563 (mean 11.30) | (c) wheel 0.8536 (mean 13.26)
+   transcript blocks agreeing columns   4 | (a) shuffle 0.4071 (mean 3.26) | (b) signs 0.3541 (mean 2.91) | (c) wheel 0.3123 (mean 2.67)
+   project-only      agreeing columns   6 | (a) shuffle 0.6855 (mean 6.38) | (b) signs 0.7610 (mean 8.01) | (c) wheel 0.9835 (mean 10.65)
+   by block: sals 1, dary 0, ykeol 3, saly 0, salf 4, qotesy 1, ykaly 0, saiin 0, qokal 0, qolsa 1
+FROZEN SIGN-/R4Q | penult | merge 0 | bench 1
+   together          agreeing columns   8 | (a) shuffle 0.0309 (mean 4.31) | (b) signs 0.2618 (mean 5.79) | (c) wheel 0.1848 (mean 5.38)
+   transcript blocks agreeing columns   3 | (a) shuffle 0.0448 (mean 0.92) | (b) signs 0.1572 (mean 0.98) | (c) wheel 0.1639 (mean 1.85)
+   project-only      agreeing columns   5 | (a) shuffle 0.2208 (mean 3.40) | (b) signs 0.4851 (mean 4.77) | (c) wheel 0.2809 (mean 3.55)
+   by block: sals 0, dary 0, ykeol 1, saly 2, salf 0, qotesy 1, ykaly 0, saiin 1, qokal 0, qolsa 3
+FROZEN A4/3 | after_e | merge 0 | bench 0
+   together          agreeing columns   5 | (a) shuffle 0.0683 (mean 2.65) | (b) signs 0.1675 (mean 2.57) | (c) wheel 0.2370 (mean 3.34)
+   transcript blocks agreeing columns   0 | (a) shuffle 1.0000 (mean 0.00) | (b) signs 1.0000 (mean 0.03) | (c) wheel 1.0000 (mean 0.00)
+   project-only      agreeing columns   5 | (a) shuffle 0.0692 (mean 2.64) | (b) signs 0.2238 (mean 2.99) | (c) wheel 0.2469 (mean 3.38)
+   by block: sals 0, dary 0, ykeol 0, saly 0, salf 1, qotesy 0, ykaly 1, saiin 3, qokal 0, qolsa 0
+FROZEN FREE/R4Q | first | merge 0 | bench 1
+   together          agreeing columns  39 | (a) shuffle 0.3993 (mean 37.84) | (b) signs not used | (c) wheel 0.9482 (mean 42.27)
+   transcript blocks agreeing columns   8 | (a) shuffle 0.8636 (mean 9.11) | (b) signs not used | (c) wheel 1.0000 (mean 9.49)
+   project-only      agreeing columns  31 | (a) shuffle 0.2206 (mean 28.75) | (b) signs not used | (c) wheel 0.8326 (mean 32.81)
+   by block: sals 1, dary 2, ykeol 3, saly 2, salf 4, qotesy 10, ykaly 4, saiin 7, qokal 1, qolsa 5
+FROZEN FREE/R4Q | first_in | merge 0 | bench 1
+   together          agreeing columns  52 | (a) shuffle 0.1225 (mean 47.93) | (b) signs not used | (c) wheel 0.6827 (mean 54.61)
+   transcript blocks agreeing columns  11 | (a) shuffle 0.7564 (mean 11.71) | (b) signs not used | (c) wheel 0.9020 (mean 12.62)
+   project-only      agreeing columns  41 | (a) shuffle 0.0602 (mean 36.22) | (b) signs not used | (c) wheel 0.6192 (mean 42.27)
+   by block: sals 2, dary 3, ykeol 3, saly 3, salf 4, qotesy 12, ykaly 4, saiin 10, qokal 4, qolsa 7
+FROZEN FREE/R4Q | first+last | merge 0 | bench 1
+   together          agreeing columns 117 | (a) shuffle 0.1504 (mean 112.31) | (b) signs not used | (c) wheel 0.0562 (mean 98.37)
+   transcript blocks agreeing columns  23 | (a) shuffle 0.8182 (mean 24.57) | (b) signs not used | (c) wheel 0.3758 (mean 22.44)
+   project-only      agreeing columns  94 | (a) shuffle 0.0494 (mean 87.81) | (b) signs not used | (c) wheel 0.0505 (mean 75.96)
+   by block: sals 6, dary 5, ykeol 7, saly 5, salf 9, qotesy 27, ykaly 13, saiin 18, qokal 8, qolsa 19
+FROZEN ISO | first | merge 0 | bench 0
+   together          agreeing columns  18 | (a) shuffle 0.2477 (mean 15.38) | (b) signs not used | (c) wheel not used
+   transcript blocks agreeing columns   5 | (a) shuffle 0.3447 (mean 3.97) | (b) signs not used | (c) wheel not used
+   project-only      agreeing columns  13 | (a) shuffle 0.3487 (mean 11.55) | (b) signs not used | (c) wheel not used
+   by block: sals 1, dary 1, ykeol 1, saly 2, salf 0, qotesy 10, ykaly 1, saiin 2, qokal 0, qolsa 0
+FROZEN ZERO | after_e | merge 0 | bench 0
+   together          agreeing columns  17 | (a) shuffle 0.0186 (mean 10.82) | (b) signs not used | (c) wheel not used
+   transcript blocks agreeing columns   2 | (a) shuffle 0.4041 (mean 1.37) | (b) signs not used | (c) wheel not used
+   project-only      agreeing columns  15 | (a) shuffle 0.0216 (mean 9.43) | (b) signs not used | (c) wheel not used
+   by block: sals 1, dary 0, ykeol 1, saly 0, salf 1, qotesy 1, ykaly 4, saiin 4, qokal 0, qolsa 5
+FROZEN ISO | first+last | merge 0 | bench 0
+   together          agreeing columns  87 | (a) shuffle 0.1103 (mean 78.06) | (b) signs not used | (c) wheel not used
+   transcript blocks agreeing columns  20 | (a) shuffle 0.3297 (mean 18.31) | (b) signs not used | (c) wheel not used
+   project-only      agreeing columns  67 | (a) shuffle 0.1300 (mean 59.83) | (b) signs not used | (c) wheel not used
+   by block: sals 12, dary 3, ykeol 2, saly 3, salf 4, qotesy 24, ykaly 11, saiin 12, qokal 7, qolsa 9
+
+primary frozen variant (best on design): G4/2 | penult | merge 0 | bench 1: largest null share on the held-out blocks 0.7245
+smallest largest-null-share among the 11 frozen: 0.0186 (ZERO | after_e | merge 0 | bench 0); times 11 = 0.2051
+
+EXPLORATION, not a test: all 5874 variants on the held-out blocks, 2000 column shuffles
+   best-of-variants share, all: 0.1224
+   best-of-variants share, with sign: 0.1059
+   best-of-variants share, without sign: 0.5007
+   best 8 with the sign:
+      G3/3 | first_in | merge 0 | bench 2                             11  mean  4.43  share 0.0010  distance  3.98
+      G3/2 | first_in | merge 0 | bench 2                             13  mean  6.03  share 0.0010  distance  3.82
+      G3/2 | first_in | merge 1 | bench 2                             11  mean  4.96  share 0.0010  distance  3.65
+      A4/2 | second | merge 0 | bench 2                               13  mean  6.62  share 0.0015  distance  3.49
+      G3/1 | first_in | merge 0 | bench 2                             11  mean  5.18  share 0.0015  distance  3.39
+      G4/0 | first_in_after_start | merge 0 | bench 1                 13  mean  6.41  share 0.0015  distance  3.38
+      G4/0 | first_in_after_start | merge 0 | bench 2                 15  mean  7.85  share 0.0015  distance  3.25
+      G3/2 | first_in+last_in | merge 0 | bench 2                     16  mean  9.02  share 0.0015  distance  3.19
+   best 8 without the sign:
+      FREE/R4Q | first_in+last_in | merge 0 | bench 2                132  mean 121.89  share 0.0140  distance  2.39
+      ZERO | after_e | merge 0 | bench 0                              17  mean 10.75  share 0.0165  distance  2.44
+      ZERO | after_e | merge 1 | bench 0                              17  mean 10.86  share 0.0180  distance  2.36
+      FREE/R4Q | first_in | merge 0 | bench 2                         53  mean 46.34  share 0.0240  distance  2.27
+      FREE/R4D | penult | merge 0 | bench 2                           38  mean 32.45  share 0.0255  distance  2.16
+      FREE/R4P35 | first_in | merge 1 | bench 2                       44  mean 38.55  share 0.0465  distance  1.92
+      FREE/R4Q | first_in+last_in | merge 0 | bench 1                131  mean 123.34  share 0.0515  distance  1.78
+      FREE/R4D | first_in | merge 0 | bench 1                         48  mean 42.80  share 0.0520  distance  1.83
+
+EXPLORATION, not a test: all variants on the transcript held-out blocks only
+   best-of-variants share, all: 0.1399
+   best-of-variants share, with sign: 0.1084
+   best-of-variants share, without sign: 0.0940
+   best 8 with the sign:
+      A4/1 | first_in_after_start | merge 0 | bench 0                  6  mean  2.51  share 0.0020  distance  3.28
+      SIGN+/ROW | first+last | merge 0 | bench 1                       4  mean  1.41  share 0.0040  distance  3.37
+      SIGN+/ROW | first_in+last_in | merge 0 | bench 1                 5  mean  1.98  share 0.0055  distance  3.00
+      G4/1 | first_in_after_start | merge 0 | bench 1                  3  mean  0.53  share 0.0060  distance  3.82
+      A4/1 | first_in_after_start | merge 0 | bench 1                  5  mean  1.83  share 0.0060  distance  3.11
+      A4/1 | first_in_after_start | merge 1 | bench 1                  5  mean  2.07  share 0.0100  distance  2.86
+      A4/1 | first_in_after_start | merge 0 | bench 2                  5  mean  2.00  share 0.0105  distance  2.88
+      A2/3 | first_in_after_start | merge 0 | bench 0                  4  mean  2.02  share 0.0115  distance  2.69
+   best 8 without the sign:
+      FREE/R4P35 | penult | merge 0 | bench 0                          9  mean  5.62  share 0.0045  distance  3.47
+      FREE/R4Q | penult | merge 0 | bench 1                           10  mean  6.54  share 0.0135  distance  2.76
+      ISO | penult | merge 0 | bench 0                                 8  mean  3.74  share 0.0160  distance  2.98
+      FREE/R4D | penult | merge 0 | bench 2                           10  mean  6.79  share 0.0180  distance  2.64
+      ISO | penult | merge 1 | bench 0                                 8  mean  3.97  share 0.0235  distance  2.72
+      FREE/R4P36 | second | merge 0 | bench 0                          8  mean  5.53  share 0.0235  distance  2.42
+      FREE/R4P35 | second | merge 0 | bench 0                          8  mean  5.57  share 0.0245  distance  2.38
+      FREE/R4P35 | penult | merge 0 | bench 2                          9  mean  6.19  share 0.0260  distance  2.71
+
+92 s

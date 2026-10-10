@@ -1,0 +1,170 @@
+[
+ {
+  "variant": [
+   [
+    "G4",
+    2
+   ],
+   "penult",
+   0,
+   1
+  ],
+  "design_score": 4,
+  "design_mean": 1.183,
+  "design_share": 0.004799040191961607,
+  "design_distance": 3.2748929254637615
+ },
+ {
+  "variant": [
+   [
+    "PAIR+",
+    "R4Q"
+   ],
+   "first",
+   0,
+   1
+  ],
+  "design_score": 3,
+  "design_mean": 0.628,
+  "design_share": 0.010997800439912017,
+  "design_distance": 3.3996347741554165
+ },
+ {
+  "variant": [
+   [
+    "PAIR+",
+    "R4Q"
+   ],
+   "first_in",
+   0,
+   1
+  ],
+  "design_score": 5,
+  "design_mean": 2.6376,
+  "design_share": 0.019396120775844832,
+  "design_distance": 2.7606981733509777
+ },
+ {
+  "variant": [
+   [
+    "SIGN-",
+    "R4Q"
+   ],
+   "penult",
+   0,
+   1
+  ],
+  "design_score": 3,
+  "design_mean": 1.0668,
+  "design_share": 0.032993401319736056,
+  "design_distance": 2.448977257566185
+ },
+ {
+  "variant": [
+   [
+    "A4",
+    3
+   ],
+   "after_e",
+   0,
+   0
+  ],
+  "design_score": 2,
+  "design_mean": 0.5022,
+  "design_share": 0.03779244151169766,
+  "design_distance": 2.6265265165037808
+ },
+ {
+  "variant": [
+   [
+    "FREE",
+    "R4Q"
+   ],
+   "first",
+   0,
+   1
+  ],
+  "design_score": 7,
+  "design_mean": 4.9156,
+  "design_share": 0.044191161767646474,
+  "design_distance": 2.2817810689282547
+ },
+ {
+  "variant": [
+   [
+    "FREE",
+    "R4Q"
+   ],
+   "first_in",
+   0,
+   1
+  ],
+  "design_score": 11,
+  "design_mean": 9.2684,
+  "design_share": 0.125374925014997,
+  "design_distance": 1.5729074734027737
+ },
+ {
+  "variant": [
+   [
+    "FREE",
+    "R4Q"
+   ],
+   [
+    "first",
+    "last"
+   ],
+   0,
+   1
+  ],
+  "design_score": 17,
+  "design_mean": 15.28,
+  "design_share": 0.15656868626274745,
+  "design_distance": 1.3976812735453823
+ },
+ {
+  "variant": [
+   [
+    "ISO"
+   ],
+   "first",
+   0,
+   0
+  ],
+  "design_score": 5,
+  "design_mean": 2.5868,
+  "design_share": 0.10817836432713457,
+  "design_distance": 1.7153046335906166
+ },
+ {
+  "variant": [
+   [
+    "ZERO"
+   ],
+   "after_e",
+   0,
+   0
+  ],
+  "design_score": 7,
+  "design_mean": 5.0994,
+  "design_share": 0.17336532693461307,
+  "design_distance": 1.3126893849625332
+ },
+ {
+  "variant": [
+   [
+    "ISO"
+   ],
+   [
+    "first",
+    "last"
+   ],
+   0,
+   0
+  ],
+  "design_score": 20,
+  "design_mean": 16.9816,
+  "design_share": 0.21795640871825636,
+  "design_distance": 1.025548337640748
+ }
+]

@@ -1,0 +1,108 @@
+planted leaf plant_step_e60: thru-A-S2|cells|item|first|first|all|step+, errors 0.6, scope all
+     rary    y  pdaiin | oteedy | opchedy | chap | chefchy | shddy | ypches | cholpchd | okedals
+     rary    o  r172x | o171eefl | oyche171o | chax | chedchv | sho170x | yfche172 | chkrrchr | oteyakk
+     sals    s  ykshedy | chady | cthdy | qokees | cheeo | okchody | chekeey | chedy | chcthy
+     sals   sh  shdy | qotedy | chdy chedy | qokedal | chcpheor | ykady | dar | qotey | kolar
+      qor    y  qokeody | qokeody | qokeody | qokar | sheky | qokeeody | okedy | kodary
+      qor    d  qokecc170 | qooertr | qofeor?172 | qo169vd | 169v | qor?ee172ym | ooeox | k169vdk169v
+      qor    o  qo169velxy | qoke170c170 | qofeyr172
+     dary    f  tocpheey | dol | kaody | qokeody | qokshy | qopaiin | dair ako das | okyd
+     dary 169v  r?169vcphee171 | dt171 | dadx171 | qo171e170kr? | qo170shv | qoml | daiif ayc da171 | o172rt
+    ykeol    x  qocheky | shcthy | dalal | shedy | chetar | sheod | shokaiir | chckhey | dard
+    ykeol  air  shor | sheodal | sholdy | qokshedy | qopchy | qoty | chedaiir | chees | kardy
+     saly    d  qokchey | qokaiir | cheky | daly | daiin | dalshedy | chedy | lkarol | okedy
+     saly   sh  ol | cheeky | daiir | chky | axor | akar sh y | daiin
+     salf    f  dalcheeeky | sheol | dairody | chekchy | shed | ykesho | l | lor | sheorcheal
+     salf    f  dar?cheeemf | shef170 | daiic169vvr? | chekchc | shey | y169vesh171 | d | lkr | shekvchea169v | ry
+     fary    y  shor | shckheody | dalshedy | qokoralshes
+     fary    o  
+   qotesy    d  psheody | cfhol | shofol | okeody | qokaldy | ytarody | shedy | shedy | dair
+   qotesy    s  sairol | daiin | daiin | dal | dol | cheody | dairaly | dairal | dolarshydor
+   qotesy    f  saiivr169v | d172 | d172 | da170 | d169vf | cher?oc | daiioa171v | daiila172 | d170olshlf170d
+    ykaly    c  todeeey | keody | chdy | keody | shedy | shekeefy | chdy | sheol | shol | kedy | daly
+    ykaly  172  171t169veeem | texmr? | ch169vt | 170er?lv | she172169v | sheveeor? | chlr? | shem172 | shfd | mexy
+     doly    x  sshedy | oteedy | ykeeody | sheocthy | olldlshedy | chokeey | chekey | chey
+     doly    t  
+    saiin    o  ysheeod | qoteeod | qotolqoky | chckhedy | shey | dcheol | cheky | cheodor
+    saiin  195  ydaiin | shedy | otchedy | oteochey | tolchedy | lsheody | qokydaiin | otam
+    saiin    l  tcheo | sheor | oteody | lpcheesolar | alkey | otey | ltsholy | shecthy | rol
+    qokal    r  daiin | sheol | qocthedy | qokedy | lchey | qokaly | shcthy | qotal | otchdy
+    qokal    t  dy | shel169v | qocthel170 | qoxe172c | dche171 | qoyary | shcthf | qo171ac | okchvc | ldy
+    qolsa    o  dor | aiin | sheeol | lshedy | lchedy | cheedy | shekol | dalol | lodaiin
+    qolsa    x  dmr? | 169v | sheeo171 | tsheo170 | rchecv | cheext | she170170c
+    qolsa    f  dk169v | 169v | sheeo169v | tshely | fcheoo | cheex170 | shedod | qokol | dkar
+    raral    d  lchey | lkeedy | chety | shekaly | shckhar
+  the planted variant on its own leaf, design: 130.8 bits of agreement (cells dealt anew 57.1 +- 16.7; at most 155.3 if every column met its best cell); pairs with a setting: 3 of 3
+  the planted variant on its own leaf, held out: 286.1 bits of agreement (cells dealt anew 123.1 +- 18.2; at most 351.5 if every column met its best cell); pairs with a setting: 7 of 13
+
+held_out: 13 pairs, the frozen variant has a setting in 7: ['dary f/169v', 'salf f/f', 'qotesy s/f', 'ykaly c/172', 'qokal r/t', 'qolsa o/x', 'qolsa x/f']
+  frozen thru-A-S2|cells|item|first|first|ends|step+: bits 139.0, shuffled 32.44 +- 10.48, excess 9.50
+  null (a) share: 0.0000; corrected by the best of 9072 variants: 0.0000
+  best variant on these blocks: thru-A-S2|cells|item|first|first|ends|step+ excess 9.50; share of draws whose best variant is as high: 0.0000
+  best of variants under the null: median 3.36, 99th 4.52
+
+ excess   bits   mean    sd   share  variant
+   9.50  139.0   32.4  10.5  0.0000  thru-A-S2|cells|item|first|first|ends|step+
+   9.16  286.1  121.5  17.5  0.0000  thru-A-S2|cells|item|first|first|all|step+
+   8.95  277.9  118.8  17.3  0.0000  thru-A-S2|cells|item|nearest|first|all|step+
+   8.26  126.7   33.3  10.6  0.0000  thru-A-S2|cells|item|nearest|first|ends|step+
+   7.02  102.2   29.3   9.6  0.0000  thru-A-S2|cells|item|first|nearest|ends|step+
+   6.75  228.9  115.3  16.3  0.0000  thru-A-S2|cells|item|nearest|nearest|all|step+
+   6.75   98.1   28.2   9.5  0.0000  thru-A-S2|cells|item|nearest|nearest|ends|step+
+   6.61  228.9  115.8  16.6  0.0000  thru-A-S2|cells|item|first|nearest|all|step+
+   6.05   81.8   37.8   6.1  0.0000  thru-A-S2|cells|item|first|any|ends|step+
+   5.98   57.2   10.8   6.7  0.0000  thru-A-S2|cells|item|both|first|ends|step+
+   5.94  224.4  152.1  11.5  0.0000  push-ring-|bar|glyph|-|any|all|none
+   5.82  208.5  130.3  12.8  0.0000  same-A-S1|angle|glyph|both|first|all|none
+   5.77  225.5  154.8  11.6  0.0000  push-ring-|cells|glyph|-|any|all|none
+   5.77  206.2  147.8   9.3  0.0000  thru-A-S2|cells|item|first|any|all|step+
+   5.60   80.2   38.0   6.4  0.0000  thru-A-S2|bar|item|first|any|ends|step+
+   5.52  203.2  148.2   9.1  0.0000  thru-A-S2|cells|item|nearest|any|all|step+
+   5.49  171.7   96.9  13.0  0.0000  same-A-S1|cells|glyph|first|nearest|all|none
+   5.43  188.0  114.5  12.9  0.0000  same-A-S2|angle|glyph|both|first|all|none
+   5.42  155.3   88.4  11.7  0.0000  same-A-S1|cells|glyph|first|first|all|none
+   5.39  163.5   89.3  13.2  0.0000  same-A-S1|bar|glyph|both|first|all|none
+   5.38  222.6  157.3  11.5  0.0000  push-ring+|bar|glyph|-|any|all|none
+   5.34  206.7  111.8  17.3  0.0000  push-ring-|bar|glyph|-|first|all|none
+   5.28  132.0   90.2   6.8  0.0000  same-A-S2|angle|glyph|both|any|all|none
+   5.28  188.0  116.6  12.9  0.0000  same-A-S1|cells|glyph|both|nearest|all|none
+   5.26   69.5   21.8   8.1  0.0000  thru-A-S2|bar|item|first|first|ends|step+
+
+the frozen variant pair by pair (agreements on the leaf / mean over all placings of the lower cells):
+     sals    s/sh      0.0 /    0.0   (no setting or no comparable unit)
+     dary    f/169v   16.3 /    5.6
+    ykeol    x/air     0.0 /    0.0   (no setting or no comparable unit)
+     saly    d/sh      0.0 /    0.0   (no setting or no comparable unit)
+     salf    f/f      20.4 /    3.7
+   qotesy    d/s       0.0 /    0.0   (no setting or no comparable unit)
+   qotesy    s/f      24.5 /    5.9
+    ykaly    c/172    20.4 /    4.9
+    saiin    o/195     0.0 /    0.0   (no setting or no comparable unit)
+    saiin  195/l       0.0 /    0.0   (no setting or no comparable unit)
+    qokal    r/t      20.4 /    6.1
+    qolsa    o/x      12.3 /    2.9
+    qolsa    x/f      24.5 /    3.6
+
+held_out_transcript: 4 pairs, the frozen variant has a setting in 1: ['dary f/169v']
+  frozen thru-A-S2|cells|item|first|first|ends|step+: bits 16.3, shuffled 5.59 +- 3.88, excess 1.93
+  null (a) share: 0.0160; corrected by the best of 9072 variants: 0.8910
+  best variant on these blocks: thru-A-S2|cells|item|first|first|all|step+ excess 3.46; share of draws whose best variant is as high: 0.0060
+  best of variants under the null: median 2.29, 99th 3.31
+
+held_out_project: 9 pairs, the frozen variant has a setting in 6: ['salf f/f', 'qotesy s/f', 'ykaly c/172', 'qokal r/t', 'qolsa o/x', 'qolsa x/f']
+  frozen thru-A-S2|cells|item|first|first|ends|step+: bits 122.6, shuffled 26.85 +- 9.83, excess 9.03
+  null (a) share: 0.0000; corrected by the best of 9072 variants: 0.0000
+  best variant on these blocks: thru-A-S2|cells|item|first|first|ends|step+ excess 9.03; share of draws whose best variant is as high: 0.0000
+  best of variants under the null: median 3.35, 99th 4.52
+
+null (b) signs dealt anew among the lines, 500 draws:
+  bits of agreement: real 139.0, draws 21.24 +- 11.98, share at least as high 0.0000
+  excess over shuffled cells: real 9.45, draws 0.22 +- 1.11, share at least as high 0.0000
+
+null (c) wheel dealt anew, 500 draws:
+  bits of agreement: real 139.0, draws 20.44 +- 8.53, share at least as high 0.0000
+  excess over shuffled cells: real 9.89, draws 0.40 +- 0.97, share at least as high 0.0000
+
+worst of the three null shares, uncorrected: 0.0000; with (a) corrected for the grid: 0.0000; found: True
+the planted variant thru-A-S2|cells|item|first|first|all|step+ on the held-out blocks: excess 9.16, rank 2 of 9072, share of draws whose best variant is as high 0.0000
+seconds: 59

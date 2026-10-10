@@ -1,0 +1,38 @@
+{
+ "variant": "I/ring1/cutN/own/turn0/step1/floor0.6/word",
+ "result": {
+  "held-out transcript (sals dary ykeol saly)": {
+   "hits": 0,
+   "both": 11,
+   "columns": 16,
+   "share_columns_dealt": 1.0,
+   "share_signs_dealt": 1.0,
+   "share_ring_dealt": 1.0,
+   "mean_columns_dealt": 0.219,
+   "mean_signs_dealt": 0.3055,
+   "mean_ring_dealt": 0.2285
+  },
+  "held-out project (blocks after the transcript)": {
+   "hits": 1,
+   "both": 28,
+   "columns": 44,
+   "share_columns_dealt": 0.3175,
+   "share_signs_dealt": 0.38,
+   "share_ring_dealt": 0.4055,
+   "mean_columns_dealt": 0.34,
+   "mean_signs_dealt": 0.4845,
+   "mean_ring_dealt": 0.527
+  },
+  "held-out, both together": {
+   "hits": 1,
+   "both": 39,
+   "columns": 60,
+   "share_columns_dealt": 0.452,
+   "share_signs_dealt": 0.4805,
+   "share_ring_dealt": 0.5185,
+   "mean_columns_dealt": 0.5385,
+   "mean_signs_dealt": 0.688,
+   "mean_ring_dealt": 0.732
+  }
+ }
+}

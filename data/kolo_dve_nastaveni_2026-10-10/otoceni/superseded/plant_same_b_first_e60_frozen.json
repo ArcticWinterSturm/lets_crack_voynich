@@ -1,0 +1,25 @@
+{
+ "variant": {
+  "reading": "thru-B-S1",
+  "geometry": "angle",
+  "tokens": "item",
+  "setting": "both",
+  "copy": "any",
+  "unit": "all",
+  "state": "none"
+ },
+ "label": "thru-B-S1|angle|item|both|any|all|none",
+ "design_excess": 3.557943020416289,
+ "design_real": 87.87629400233266,
+ "design_null_mean": 61.751999238991615,
+ "design_null_sd": 6.1573298836042385,
+ "design_share_uncorrected": 0.0,
+ "design_share_best_of_variants": 0.162,
+ "design_top": "same-B-S2|cells|item|both|nearest|all|none",
+ "design_top_excess": 3.92028686902015,
+ "design_top_share_best_of_variants": 0.042,
+ "design_share_dealt_wheels": 0.0,
+ "design_distance_from_dealt_wheels": 3.5302969398796136,
+ "variants": 9072,
+ "draws": 1000
+}

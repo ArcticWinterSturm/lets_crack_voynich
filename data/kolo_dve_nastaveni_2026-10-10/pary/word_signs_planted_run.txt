@@ -1,0 +1,39 @@
+PLANTED A4/pair_own_inner/3/angle: the lines of a block write one row of signs through their own positions, 15 % of words replaced
+  design: best three variants by their worst null share: [('A4/pair_own_inner/3/angle', 11.2, [0.0, 0.0, 0.0, 0.0]), ('A4/pair_own_inner/3/bucket', 1.0, [0.202, 0.084, 0.174, 0.14]), ('A4/index/1/bucket', 0.8, [0.194, 0.174, 0.224, 0.192])]
+  design best-of-12 under null (a) columns: (0.0, 0.0)
+  design best-of-12 under null (b) signs: (0.0, 0.0)
+  design best-of-12 under null (b2) usable signs: (0.0, 0.0)
+  design best-of-12 under null (c) rings: (0.0, 0.0)
+  held-out of the planted leaf, the variant chosen on design
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  A4/pair_own_inner/3/angle              6   17.53   0.000 (mean  -0.10)   0.000 (mean   0.08)   0.000 (mean   0.28)   0.000 (mean   3.08)
+  best-of-1 under null (a) columns: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b) signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b2) usable signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (c) rings: best real share 0.0000, share of draws with a best share as small 0.0000
+PLANTED A4/index/3/angle: the lines of a block write one row of signs through their own positions, 15 % of words replaced
+  design: best three variants by their worst null share: [('A4/index/3/angle', 7.4, [0.0, 0.0, 0.0, 0.0]), ('A4/index/3/bucket', 1.8, [0.068, 0.046, 0.05, 0.018]), ('A4/pair_own_outer/3/angle', 0.8, [0.264, 0.136, 0.22, 0.176])]
+  design best-of-12 under null (a) columns: (0.0, 0.0)
+  design best-of-12 under null (b) signs: (0.0, 0.0)
+  design best-of-12 under null (b2) usable signs: (0.0, 0.0)
+  design best-of-12 under null (c) rings: (0.0, 0.0)
+  held-out of the planted leaf, the variant chosen on design
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  A4/index/3/angle                       9   44.05   0.000 (mean  -0.04)   0.000 (mean   0.23)   0.000 (mean   0.20)   0.000 (mean   2.77)
+  best-of-1 under null (a) columns: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b) signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b2) usable signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (c) rings: best real share 0.0000, share of draws with a best share as small 0.0000
+PLANTED A4/pair_own_outer/1/bucket: the lines of a block write one row of signs through their own positions, 15 % of words replaced
+  design: best three variants by their worst null share: [('A4/pair_own_outer/1/bucket', 11.4, [0.0, 0.0, 0.0, 0.0]), ('A4/pair_own_outer/3/angle', 1.8, [0.014, 0.01, 0.014, 0.002]), ('A4/pair_own_inner/1/bucket', 1.5, [0.152, 0.064, 0.15, 0.098])]
+  design best-of-12 under null (a) columns: (0.0, 0.0)
+  design best-of-12 under null (b) signs: (0.0, 0.0)
+  design best-of-12 under null (b2) usable signs: (0.0, 0.0)
+  design best-of-12 under null (c) rings: (0.0, 0.0)
+  held-out of the planted leaf, the variant chosen on design
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  A4/pair_own_outer/1/bucket             6   31.24   0.000 (mean   0.09)   0.000 (mean   0.16)   0.000 (mean   0.47)   0.000 (mean   3.85)
+  best-of-1 under null (a) columns: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b) signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b2) usable signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (c) rings: best real share 0.0000, share of draws with a best share as small 0.0000

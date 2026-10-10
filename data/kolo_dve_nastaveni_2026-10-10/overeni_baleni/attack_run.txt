@@ -1,0 +1,64 @@
+== 1. and 2. the frozen variants on the held-out blocks, nulls in both forms ==
+G4/2 penult, sign sh skipped (text of the claim): design 4 of 23, held-out 5 of 135
+   (a) every line shuffled: mean 6.59, min 1, share >= real 0.8826
+   (a) every line but the first of its block shuffled: mean 6.38, min 1, share >= real 0.8592
+   (a) only the compared columns shuffled, pair by pair: mean 6.51, min 1, share >= real 0.8606
+   (b) signs dealt anew among the lines: mean 3.76, min 0, share >= real 0.3381
+   (c) ring 4 dealt anew: mean 6.87, min 5, share >= real 1.0000
+   (c) ring 4 and the row dealt anew: mean 4.25, min 0, share >= real 0.4023
+   agreeing columns that read the same CELL of ring 4 (the item written there plays no part): 5 of 5
+G4/2 penult, sign sh read as c (cracker's code): design 4 of 23, held-out 6 of 135
+   (a) every line shuffled: mean 6.91, min 1, share >= real 0.7720
+   (a) every line but the first of its block shuffled: mean 6.67, min 1, share >= real 0.7305
+   (a) only the compared columns shuffled, pair by pair: mean 6.79, min 1, share >= real 0.7469
+   (b) signs dealt anew among the lines: mean 4.57, min 0, share >= real 0.3275
+   (c) ring 4 dealt anew: mean 7.92, min 6, share >= real 1.0000
+   (c) ring 4 and the row dealt anew: mean 5.38, min 1, share >= real 0.4213
+   agreeing columns that read the same CELL of ring 4 (the item written there plays no part): 6 of 6
+ZERO after_e: design 7 of 23, held-out 17 of 135
+   (a) every line shuffled: mean 10.28, min 2, share >= real 0.0128
+   (a) every line but the first of its block shuffled: mean 10.82, min 3, share >= real 0.0186
+   (a) only the compared columns shuffled, pair by pair: mean 11.42, min 3, share >= real 0.0254
+
+== 3. lines of f66r from different blocks ==
+G4/2 penult, sign sh skipped (text of the claim), held-out blocks: inside blocks 5 of 135 = 0.037; lines of different blocks 52 of 1988 = 0.026
+   lines dealt anew among the blocks: mean 3.66, min 0, share >= real 0.3213
+G4/2 penult, sign sh skipped (text of the claim), all twelve blocks: inside blocks 9 of 158 = 0.057; lines of different blocks 84 of 2857 = 0.029
+   lines dealt anew among the blocks: mean 4.99, min 0, share >= real 0.0928
+G4/2 penult, sign sh read as c (cracker's code), held-out blocks: inside blocks 6 of 135 = 0.044; lines of different blocks 59 of 1988 = 0.030
+   lines dealt anew among the blocks: mean 4.16, min 0, share >= real 0.2601
+G4/2 penult, sign sh read as c (cracker's code), all twelve blocks: inside blocks 10 of 158 = 0.063; lines of different blocks 91 of 2857 = 0.032
+   lines dealt anew among the blocks: mean 5.43, min 0, share >= real 0.0680
+ZERO after_e, held-out blocks: inside blocks 17 of 135 = 0.126; lines of different blocks 129 of 1988 = 0.065
+   lines dealt anew among the blocks: mean 9.20, min 2, share >= real 0.0050
+ZERO after_e, all twelve blocks: inside blocks 24 of 158 = 0.152; lines of different blocks 203 of 2857 = 0.071
+   lines dealt anew among the blocks: mean 12.02, min 3, share >= real 0.0006
+
+== 4. line pairs of other pages ==
+reader check on f66r: 32 of 32 lines read as in the pack; different: []
+pages with paragraph text: 203; stretches of at least 135 column pairs outside f66r: 37
+by language and hand: {'A3': 2, 'B2': 12, 'B3': 22, 'B?': 1}
+
+ZERO after_e on stretches of other pages, 500 column shuffles each (every line but the first of its pair shuffled)
+   all: 37 stretches, 5118 column pairs; agreeing 469, shuffle mean 462.0, ratio 1.015
+      share of stretches with a shuffle share of at most 0.0092: 0.0270
+      share of stretches with a shuffle share of at most 0.0186: 0.0270
+      share of stretches with a shuffle share of at most 0.05: 0.0541
+      share of stretches with a shuffle share of at most 0.5: 0.4595
+      share of stretches with agreeing / shuffle mean of at least 17 / 10.82 = 1.571: 0.0811
+   language B: 35 stretches, 4843 column pairs; agreeing 462, shuffle mean 457.2, ratio 1.010
+      share of stretches with a shuffle share of at most 0.0092: 0.0286
+      share of stretches with a shuffle share of at most 0.0186: 0.0286
+      share of stretches with a shuffle share of at most 0.05: 0.0571
+      share of stretches with a shuffle share of at most 0.5: 0.4286
+      share of stretches with agreeing / shuffle mean of at least 17 / 10.82 = 1.571: 0.0571
+   language A: 2 stretches, 275 column pairs; agreeing 7, shuffle mean 4.7, ratio 1.476
+      share of stretches with a shuffle share of at most 0.0092: 0.0000
+      share of stretches with a shuffle share of at most 0.0186: 0.0000
+      share of stretches with a shuffle share of at most 0.05: 0.0000
+      share of stretches with a shuffle share of at most 0.5: 1.0000
+      share of stretches with agreeing / shuffle mean of at least 17 / 10.82 = 1.571: 0.5000
+
+G4/2 penult (sh as c) on stretches of other pages with the signs of f66r dealt onto the lines: 740 trials
+   agreeing columns per column pair 0.0182 = 2.46 per 135; f66r held-out has 6 of 135 = 0.0444
+   share of trials with at least 6 per 135 column pairs: 0.0568

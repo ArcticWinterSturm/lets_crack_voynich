@@ -1,0 +1,31 @@
+{
+ "blocks": [
+  "salf",
+  "fary",
+  "qotesy",
+  "ykaly",
+  "doly",
+  "saiin",
+  "qokal",
+  "qolsa",
+  "raral"
+ ],
+ "draws": 5000,
+ "results": [
+  {
+   "variant": "B/last/out/count",
+   "agree": 5,
+   "usable": 58,
+   "shares": {
+    "a": 0.2638,
+    "b": 0.5136,
+    "c": 0.3182
+   },
+   "means": {
+    "a": 3.7848,
+    "b": 5.3794,
+    "c": 3.7972
+   }
+  }
+ ]
+}

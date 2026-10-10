@@ -1,0 +1,32 @@
+ring words: {'ring1': 30, 'ring3': 18}
+rary    y    score  1.22  null share 0.280  ring3 word 0 clockwise: pdaiin~daiin, oteedy~otey, opchedy~ofchey, ypches~shes, okedals~dkedar
+rary    o    score  1.75  null share 0.750  ring1 word 9 clockwise: sair~daiir, shekey~otey, okal~dkals, okedy~oty, qokeedy~okeey, qokal~okal
+sals    s    score  0.77  null share 1.000  ring1 word 5 counter-clockwise: ykshedy~okey, qokees~okees, okchody~karody
+sals    sh   score  1.85  null share 0.250  ring1 word 14 counter-clockwise: shdy~dshdy, qotedy~otey, qokedal~ddal, dar~sar, qotey~okey
+qor     y    score  0.97  null share 0.840  ring1 word 23 counter-clockwise: qokar~qokar, qokeeody~okeey, okedy~otey
+qor     d    score  1.13  null share 0.590  ring1 word 21 counter-clockwise: choekeey~okeey, okeody~karody, qokeey~otey, dyky~yty
+qor     o    score  0.43  null share 1.000  ring3 word 10 counter-clockwise: dsheol~deeodal, sheodaiin~chedaiin
+dary    f    score  1.67  null share 0.240  ring1 word 21 counter-clockwise: tocpheey~okeey, kaody~karody, qopaiin~opaiin, dair~daiir, das~ddal
+dary    169  score  1.82  null share 0.490  ring1 word 7 clockwise: dalky~ddal, qoky~yty, dar~daiir, okeey~otey, shdy~dshdy, ykol~okal
+ykeol   x    score  0.55  null share 0.900  ring3 word 9 counter-clockwise: qocheky~eeety, chetar~dkedar, sheod~okeeod, dard~daro
+ykeol   air  score  1.17  null share 0.900  ring1 word 17 counter-clockwise: qopchy~pchchy, qoty~oty, chedaiir~daiir, chees~okees
+saly    d    score  1.55  null share 0.490  ring1 word 5 counter-clockwise: qokchey~okey, daly~saly, daiin~saiin, okedy~okeey
+saly    sh   score  1.17  null share 0.810  ring1 word 12 counter-clockwise: daiir~daiir, chky~yty, daiin~saiin
+salf    f    score  0.46  null share 0.450  ring3 word 7 clockwise: dalcheeeky~eeety, dairody~daro, shed~shes, ykesho~okeeod
+salf    f    score  1.25  null share 0.570  ring1 word 13 clockwise: shedy~dshdy, okar~qokar, daly~saly
+fary    y    score  0.25  null share 1.000  ring3 word 5 clockwise: shor~tchor
+qotesy  d    score  1.42  null share 0.240  ring1 word 21 counter-clockwise: okeody~okeey, ytarody~karody, shedy~dshdy, dair~daiir
+qotesy  s    score  1.60  null share 0.920  ring3 word 0 counter-clockwise: sairol~daro, daiin~aiin, daiin~daiin, dal~dal
+qotesy  f    score  1.68  null share 0.250  ring1 word 15 counter-clockwise: qokaldy~dkals, oky~otey, qoky~yty, dary~sar, okees~okees, oly~saly
+ykaly   c    score  1.52  null share 0.230  ring1 word 12 clockwise: keody~otey, chdy~dshdy, keody~karody, kedy~okeey, daly~saly
+ykaly   172  score  1.60  null share 0.760  ring1 word 0 counter-clockwise: saiir~saiin, cheol~shkeal, kal~okal, dal~dal, chody~dshdy
+doly    x    score  0.75  null share 1.000  ring1 word 8 clockwise: sshedy~dshdy, ykeeody~karody, chokeey~okeey
+saiin   o    score  0.92  null share 0.240  ring3 word 4 counter-clockwise: qoteeod~okeeod, shey~ofchey, dcheol~deeodal, cheky~eeety
+saiin   195  score  0.96  null share 0.730  ring1 word 11 clockwise: ydaiin~daiir, shedy~dshdy, oteochey~okeey, otam~okal
+saiin   l    score  1.02  null share 0.380  ring1 word 23 clockwise: sheor~sher, alkey~saly, otey~okey, rol~ofol
+qokal   r    score  1.60  null share 0.300  ring1 word 29 counter-clockwise: daiin~saiin, sheol~shkeal, qokaly~okal, qotal~okal, otchdy~dshdy
+qokal   t    score  2.02  null share 0.250  ring1 word 0 clockwise: qokey~okey, ar~sar, qokal~ddal, ykchdy~yty, chody~dshdy, qoky~oty
+qolsa   o    score  1.03  null share 0.670  ring3 word 0 clockwise: aiin~daiin, sheeol~lkeeol, cheedy~eeety, dalol~dal, lodaiin~daiin
+qolsa   x    score  0.46  null share 0.520  ring3 word 8 counter-clockwise: oteeyldaiin~chedaiin, pchedy~ofchey, qotchedy~otey
+qolsa   p    score  1.43  null share 0.740  ring1 word 0 counter-clockwise: daiin~saiin, shey~sher, lkeol~shkeal, qokol~okal, dkar~qokar
+raral   d    score  0.52  null share 0.180  ring3 word 1 clockwise: lchey~ofchey, lkeedy~lkeeol, chety~eeety

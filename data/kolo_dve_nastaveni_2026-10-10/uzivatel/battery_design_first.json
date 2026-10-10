@@ -1,0 +1,857 @@
+{
+ "blocks": [
+  "rary",
+  "qor"
+ ],
+ "draws": 2000,
+ "results": [
+  {
+   "variant": "B/last/out/count",
+   "agree": 10,
+   "usable": 23,
+   "score": 10.0,
+   "shares": {
+    "a": 0.422,
+    "b": 0.002,
+    "c": 0.001
+   },
+   "means": {
+    "a": 9.4825,
+    "b": 0.885,
+    "c": 0.715
+   }
+  },
+  {
+   "variant": "C/gallows/in/count",
+   "agree": 5,
+   "usable": 17,
+   "score": 5.0,
+   "shares": {
+    "a": 0.635,
+    "b": 0.1745,
+    "c": 0.315
+   },
+   "means": {
+    "a": 5.085,
+    "b": 4.1825,
+    "c": 4.2935
+   }
+  },
+  {
+   "variant": "B/gallows/in/count",
+   "agree": 7,
+   "usable": 17,
+   "score": 7.0,
+   "shares": {
+    "a": 0.9,
+    "b": 0.0165,
+    "c": 0.0295
+   },
+   "means": {
+    "a": 6.9,
+    "b": 0.572,
+    "c": 1.2445
+   }
+  },
+  {
+   "variant": "B/gallows/out/count",
+   "agree": 8,
+   "usable": 17,
+   "score": 8.0,
+   "shares": {
+    "a": 1.0,
+    "b": 0.0315,
+    "c": 0.0115
+   },
+   "means": {
+    "a": 8.0,
+    "b": 0.6225,
+    "c": 0.7295
+   }
+  },
+  {
+   "variant": "C/gallows/in/angle",
+   "agree": 6,
+   "usable": 17,
+   "score": 6.0,
+   "shares": {
+    "a": 0.905,
+    "b": 1.0,
+    "c": 0.247
+   },
+   "means": {
+    "a": 6.608,
+    "b": 6.2525,
+    "c": 4.734
+   }
+  },
+  {
+   "variant": "B/last/in/count",
+   "agree": 5,
+   "usable": 14,
+   "score": 5.0,
+   "shares": {
+    "a": 1.0,
+    "b": 0.043,
+    "c": 0.0565
+   },
+   "means": {
+    "a": 5.2575,
+    "b": 0.7045,
+    "c": 0.919
+   }
+  },
+  {
+   "variant": "C/last/out/angle",
+   "agree": 5,
+   "usable": 23,
+   "score": 5.0,
+   "shares": {
+    "a": 0.7425,
+    "b": 1.0,
+    "c": 0.593
+   },
+   "means": {
+    "a": 5.1595,
+    "b": 5.254,
+    "c": 5.02
+   }
+  },
+  {
+   "variant": "C/gallows/out/count",
+   "agree": 5,
+   "usable": 17,
+   "score": 5.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 0.4185
+   },
+   "means": {
+    "a": 5.687,
+    "b": 5.0975,
+    "c": 4.569
+   }
+  },
+  {
+   "variant": "C/last/out/count",
+   "agree": 4,
+   "usable": 23,
+   "score": 4.0,
+   "shares": {
+    "a": 0.8905,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 4.797,
+    "b": 4.2735,
+    "c": 4.9485
+   }
+  },
+  {
+   "variant": "C/last/in/angle",
+   "agree": 4,
+   "usable": 15,
+   "score": 4.0,
+   "shares": {
+    "a": 0.8055,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 4.304,
+    "b": 4.179,
+    "c": 4.527
+   }
+  },
+  {
+   "variant": "C/last/in/count",
+   "agree": 4,
+   "usable": 14,
+   "score": 4.0,
+   "shares": {
+    "a": 0.829,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 4.4475,
+    "b": 4.269,
+    "c": 4.4055
+   }
+  },
+  {
+   "variant": "C/gallows/out/angle",
+   "agree": 4,
+   "usable": 17,
+   "score": 4.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 4.368,
+    "b": 4.0725,
+    "c": 4.457
+   }
+  },
+  {
+   "variant": "A/last/out/angle",
+   "agree": 0,
+   "usable": 23,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.1045,
+    "b": 1.104,
+    "c": 1.368
+   }
+  },
+  {
+   "variant": "A/last/out/count",
+   "agree": 0,
+   "usable": 23,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 1.088,
+    "c": 0.61
+   }
+  },
+  {
+   "variant": "A/last/in/angle",
+   "agree": 0,
+   "usable": 15,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.807,
+    "c": 0.7305
+   }
+  },
+  {
+   "variant": "A/last/in/count",
+   "agree": 0,
+   "usable": 14,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.7435,
+    "c": 0.719
+   }
+  },
+  {
+   "variant": "A/gallows/out/angle",
+   "agree": 0,
+   "usable": 17,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 1.018,
+    "c": 0.6665
+   }
+  },
+  {
+   "variant": "A/gallows/out/count",
+   "agree": 0,
+   "usable": 17,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 1.108,
+    "c": 0.24
+   }
+  },
+  {
+   "variant": "A/gallows/in/angle",
+   "agree": 0,
+   "usable": 17,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 1.2725,
+    "c": 0.5615
+   }
+  },
+  {
+   "variant": "A/gallows/in/count",
+   "agree": 0,
+   "usable": 17,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 1.245,
+    "c": 0.753
+   }
+  },
+  {
+   "variant": "B/last/out/angle",
+   "agree": 0,
+   "usable": 23,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.8375,
+    "c": 1.326
+   }
+  },
+  {
+   "variant": "B/last/in/angle",
+   "agree": 0,
+   "usable": 15,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.109,
+    "b": 0.4845,
+    "c": 0.883
+   }
+  },
+  {
+   "variant": "B/gallows/out/angle",
+   "agree": 0,
+   "usable": 17,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.4655,
+    "c": 0.997
+   }
+  },
+  {
+   "variant": "B/gallows/in/angle",
+   "agree": 0,
+   "usable": 17,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.4575,
+    "c": 1.0695
+   }
+  },
+  {
+   "variant": "F/last/out/angle",
+   "agree": 0,
+   "usable": 23,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0985,
+    "b": 1.237,
+    "c": 1.391
+   }
+  },
+  {
+   "variant": "F/last/out/count",
+   "agree": 0,
+   "usable": 23,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.2075,
+    "b": 1.0955,
+    "c": 0.6205
+   }
+  },
+  {
+   "variant": "F/last/in/angle",
+   "agree": 0,
+   "usable": 15,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.9135,
+    "b": 0.814,
+    "c": 0.779
+   }
+  },
+  {
+   "variant": "F/gallows/out/angle",
+   "agree": 0,
+   "usable": 17,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.2135,
+    "b": 0.927,
+    "c": 0.6525
+   }
+  },
+  {
+   "variant": "F/gallows/out/count",
+   "agree": 0,
+   "usable": 17,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.9615,
+    "c": 0.2895
+   }
+  },
+  {
+   "variant": "F/gallows/in/angle",
+   "agree": 0,
+   "usable": 14,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 1.388,
+    "c": 0.5795
+   }
+  },
+  {
+   "variant": "F/gallows/in/count",
+   "agree": 0,
+   "usable": 17,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.3195,
+    "b": 1.5285,
+    "c": 0.6435
+   }
+  },
+  {
+   "variant": "R/last/-/-",
+   "agree": 0,
+   "usable": 15,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.719,
+    "c": 0.263
+   }
+  },
+  {
+   "variant": "R/gallows/-/-",
+   "agree": 0,
+   "usable": 17,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.7545,
+    "c": 0.5275
+   }
+  },
+  {
+   "variant": "G/word/out/angle",
+   "agree": 1,
+   "usable": 10,
+   "score": 1.0,
+   "shares": {
+    "a": 0.8415,
+    "b": 0.349,
+    "c": 0.4705
+   },
+   "means": {
+    "a": 1.2215,
+    "b": 0.4595,
+    "c": 0.594
+   }
+  },
+  {
+   "variant": "B/first/in/angle",
+   "agree": 1,
+   "usable": 8,
+   "score": 1.0,
+   "shares": {
+    "a": 0.8735,
+    "b": 0.1795,
+    "c": 0.326
+   },
+   "means": {
+    "a": 0.8735,
+    "b": 0.244,
+    "c": 0.521
+   }
+  },
+  {
+   "variant": "B/first/in/count",
+   "agree": 3,
+   "usable": 8,
+   "score": 3.0,
+   "shares": {
+    "a": 0.9175,
+    "b": 0.0195,
+    "c": 0.054
+   },
+   "means": {
+    "a": 3.399,
+    "b": 0.321,
+    "c": 0.605
+   }
+  },
+  {
+   "variant": "C/first/in/angle",
+   "agree": 3,
+   "usable": 8,
+   "score": 3.0,
+   "shares": {
+    "a": 0.7755,
+    "b": 1.0,
+    "c": 0.1915
+   },
+   "means": {
+    "a": 3.0915,
+    "b": 3.092,
+    "c": 1.45
+   }
+  },
+  {
+   "variant": "B/first/out/count",
+   "agree": 2,
+   "usable": 9,
+   "score": 2.0,
+   "shares": {
+    "a": 1.0,
+    "b": 0.0735,
+    "c": 0.0875
+   },
+   "means": {
+    "a": 2.631,
+    "b": 0.332,
+    "c": 0.3375
+   }
+  },
+  {
+   "variant": "C/first/out/angle",
+   "agree": 1,
+   "usable": 9,
+   "score": 1.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 1.745,
+    "b": 1.1015,
+    "c": 1.276
+   }
+  },
+  {
+   "variant": "C/first/out/count",
+   "agree": 1,
+   "usable": 9,
+   "score": 1.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 2.197,
+    "b": 1.1115,
+    "c": 1.3045
+   }
+  },
+  {
+   "variant": "C/first/in/count",
+   "agree": 1,
+   "usable": 8,
+   "score": 1.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 0.9335
+   },
+   "means": {
+    "a": 1.967,
+    "b": 1.088,
+    "c": 1.179
+   }
+  },
+  {
+   "variant": "A/first/out/angle",
+   "agree": 0,
+   "usable": 9,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.5235,
+    "c": 0.4635
+   }
+  },
+  {
+   "variant": "A/first/out/count",
+   "agree": 0,
+   "usable": 9,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.509,
+    "c": 0.1785
+   }
+  },
+  {
+   "variant": "A/first/in/angle",
+   "agree": 0,
+   "usable": 8,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.6395,
+    "c": 0.2555
+   }
+  },
+  {
+   "variant": "A/first/in/count",
+   "agree": 0,
+   "usable": 8,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.565,
+    "c": 0.3225
+   }
+  },
+  {
+   "variant": "B/first/out/angle",
+   "agree": 0,
+   "usable": 9,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.2955,
+    "c": 0.546
+   }
+  },
+  {
+   "variant": "F/last/in/count",
+   "agree": 0,
+   "usable": 10,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.4625,
+    "b": 0.7865,
+    "c": 0.6795
+   }
+  },
+  {
+   "variant": "F/first/out/angle",
+   "agree": 0,
+   "usable": 9,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.34,
+    "b": 0.459,
+    "c": 0.4615
+   }
+  },
+  {
+   "variant": "F/first/out/count",
+   "agree": 0,
+   "usable": 9,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.245,
+    "b": 0.4635,
+    "c": 0.172
+   }
+  },
+  {
+   "variant": "F/first/in/angle",
+   "agree": 0,
+   "usable": 7,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.6095,
+    "c": 0.2565
+   }
+  },
+  {
+   "variant": "F/first/in/count",
+   "agree": 0,
+   "usable": 7,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.328,
+    "b": 0.7075,
+    "c": 0.351
+   }
+  },
+  {
+   "variant": "R/first/-/-",
+   "agree": 0,
+   "usable": 8,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 0.0,
+    "b": 0.426,
+    "c": 0.3095
+   }
+  },
+  {
+   "variant": "G/word/out/count",
+   "agree": 0,
+   "usable": 10,
+   "score": 0.0,
+   "shares": {
+    "a": 1.0,
+    "b": 1.0,
+    "c": 1.0
+   },
+   "means": {
+    "a": 1.6515,
+    "b": 0.448,
+    "c": 0.3755
+   }
+  }
+ ]
+}

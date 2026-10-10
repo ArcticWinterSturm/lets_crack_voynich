@@ -1,0 +1,8 @@
+  A/ring3/cutN/any/turn1/step0/floor0.6/word: 59 of 62 (78 columns), worst share 0.000; 51 of 55 (78 columns), worst share 0.000; 56 of 60 (78 columns), worst share 0.000
+  A/ring1/cutB/own/turn2/step0/floor0.6/word: 20 of 39 (43 columns), worst share 0.000; 23 of 36 (43 columns), worst share 0.000; 20 of 35 (43 columns), worst share 0.002
+  C/ring3/cutB/any/turn0/step1/floor0.6/word: 50 of 60 (78 columns), worst share 0.000; 43 of 52 (78 columns), worst share 0.000; 50 of 55 (78 columns), worst share 0.000
+  Q/ring1/cutN/r4/turn0/step0/floor0.6/word: 27 of 50 (52 columns), worst share 0.006; 28 of 52 (52 columns), worst share 0.002; 28 of 52 (52 columns), worst share 0.000
+  B/ring1/cutN/rowprop/turn0/step1/floor0.6/word: 31 of 62 (67 columns), worst share 0.000; 26 of 64 (67 columns), worst share 0.000; 30 of 66 (67 columns), worst share 0.000
+  S/ring3/cutN/own/turn0/step1/floor0.6/word: 47 of 67 (74 columns), worst share 0.000; 41 of 68 (74 columns), worst share 0.000; 55 of 69 (74 columns), worst share 0.000
+  I/ring1/cutN/r4/turn0/step1/floor0.6/word: 25 of 68 (76 columns), worst share 0.000; 31 of 74 (76 columns), worst share 0.000; 38 of 74 (76 columns), worst share 0.000
+the planted procedure itself is seen on its held-out blocks in 21 of 21 leaves

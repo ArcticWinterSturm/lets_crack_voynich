@@ -1,0 +1,20 @@
+1. words of f66r in the project reading: 266
+   first sign that stands on ring4 is o and last sign is d (as cholpchd): 4 of 266 = 0.015: cholpchd qokshd okyd qoteeod
+   hold o and later d anywhere: 73 of 266 = 0.274
+   words that end in d (block, sign, locus, word number / words of the line):
+      rary    y    f66r.50  8/9  cholpchd
+      rary    o    f66r.51  9/9  qokshd
+      dary    f    f66r.57  8/8  okyd
+      ykeol   x    f66r.59  4/7  chetarsheod
+      ykeol   x    f66r.59  7/7  dard
+      salf    f    f66r.64  5/9  shed
+      saiin   o    f66r.73  1/8  ysheeod
+      saiin   o    f66r.73  2/8  qoteeod
+   8 of 266 words end in d; items that end in d on ring3: ['d', 'okeeod'], on ring1: ['d', 'd']
+
+2. same sign after the run of e in the same column of two lines of a block, all twelve blocks: 24 of 158 column pairs; shuffle mean 15.90; share 0.0079 (one look, not corrected)
+
+3. column pairs of different groups with the same number of glyphs: 32; of them anagrams or pairs with o and y exchanged both ways: [('dary', 'okyd', 'ykol')]
+
+4. signs before the lines (project reading, 34 signs, two of them without a line): ['y', 'o', 's', 'sh', 'y', 'd', 'o', 'f', '169', 'x', 'air', 'd', 'sh', 'y', 'f', 'f', 'y', 'o', 'd', 's', 'f', 'c', '172', 'x', 't', 'o', '195', 'l', 'r', 't', 'o', 'x', 'p', 'd']
+   not on the row: 6 ['s', 'sh', 'air', 'sh', 's', '195']; not on ring4 (air read as ar): 5 ['sh', '169', 'sh', '172', '195']; on neither: 3 ['sh', 'sh', '195']

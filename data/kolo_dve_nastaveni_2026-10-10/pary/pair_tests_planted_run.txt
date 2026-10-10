@@ -1,0 +1,52 @@
+PLANTED B1/forward: later lines are the first line through this procedure, 15 % of words replaced
+  design: best three variants by their worst null share (over the nulls that apply): [('B1/forward', 4.6, [0.0, 0.0, 0.0, 1.0]), ('B1/swap', 1.3, [0.296, 0.006, 0.008, 1.0]), ('B2/1/forward/all', 0.5, [0.424, 1.0, 1.0, 0.206])]
+  design best-of-29 under null (a) columns: (0.0, 0.0)
+  design best-of-29 under null (b) signs: (0.0, 0.0)
+  design best-of-29 under null (b2) usable signs: (0.0, 0.0)
+  design best-of-29 under null (c) rings: (0.206, 0.836)
+  held-out of the planted leaf, the variant chosen on design
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  B1/forward                            11   19.51   0.000 (mean  -0.08)   0.000 (mean  -7.70)   0.000 (mean  -9.52)   1.000 (mean  19.51)
+  best-of-1 under null (a) columns: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b) signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b2) usable signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (c) rings: best real share 1.0000, share of draws with a best share as small 1.0000
+PLANTED B2/1+3/forward/all: later lines are the first line through this procedure, 15 % of words replaced
+  design: best three variants by their worst null share (over the nulls that apply): [('B2/1+3/forward/all', 28.4, [0.0, 1.0, 1.0, 0.0]), ('B2/1/forward/all', 25.3, [0.0, 1.0, 1.0, 0.0]), ('B2/1+3/either/all', 27.4, [0.0, 1.0, 1.0, 0.002])]
+  design best-of-29 under null (a) columns: (0.0, 0.0)
+  design best-of-29 under null (b) signs: (0.006, 0.032)
+  design best-of-29 under null (b2) usable signs: (0.066, 0.452)
+  design best-of-29 under null (c) rings: (0.0, 0.0)
+  held-out of the planted leaf, the variant chosen on design
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  B2/1+3/forward/all                    16  155.62   0.000 (mean   0.99)   1.000 (mean 155.62)   1.000 (mean 155.62)   0.000 (mean  62.39)
+  best-of-1 under null (a) columns: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b) signs: best real share 1.0000, share of draws with a best share as small 1.0000
+  best-of-1 under null (b2) usable signs: best real share 1.0000, share of draws with a best share as small 1.0000
+  best-of-1 under null (c) rings: best real share 0.0000, share of draws with a best share as small 0.0000
+PLANTED A3/angle/inner/to_row: later lines are the first line through this procedure, 15 % of words replaced
+  design: best three variants by their worst null share (over the nulls that apply): [('A3/angle/inner/to_row', 16.3, [0.0, 0.0, 0.0, 0.0]), ('B2/1/either/all', 15.2, [0.0, 1.0, 1.0, 0.0]), ('B2/1+3/either/all', 15.2, [0.0, 1.0, 1.0, 0.0])]
+  design best-of-29 under null (a) columns: (0.0, 0.0)
+  design best-of-29 under null (b) signs: (0.0, 0.0)
+  design best-of-29 under null (b2) usable signs: (0.0, 0.0)
+  design best-of-29 under null (c) rings: (0.0, 0.0)
+  held-out of the planted leaf, the variant chosen on design
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  A3/angle/inner/to_row                  7   29.53   0.000 (mean   0.46)   0.000 (mean -10.16)   0.000 (mean -12.14)   0.000 (mean  -6.30)
+  best-of-1 under null (a) columns: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b) signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (b2) usable signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (c) rings: best real share 0.0000, share of draws with a best share as small 0.0000
+PLANTED A3/bucket/inner/to_row: later lines are the first line through this procedure, 15 % of words replaced
+  design: best three variants by their worst null share (over the nulls that apply): [('B1/forward', 3.4, [0.0, 0.002, 0.0, 1.0]), ('B1/swap', 3.3, [0.014, 0.002, 0.0, 1.0]), ('A3/bucket/inner/to_row', 5.4, [0.002, 0.006, 0.018, 0.0])]
+  design best-of-29 under null (a) columns: (0.0, 0.0)
+  design best-of-29 under null (b) signs: (0.002, 0.02)
+  design best-of-29 under null (b2) usable signs: (0.0, 0.0)
+  design best-of-29 under null (c) rings: (0.0, 0.0)
+  held-out of the planted leaf, the variant chosen on design
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  B1/forward                            11    5.41   0.014 (mean  -0.05)   0.004 (mean  -1.41)   0.000 (mean  -2.06)   1.000 (mean   5.41)
+  best-of-1 under null (a) columns: best real share 0.0140, share of draws with a best share as small 0.0140
+  best-of-1 under null (b) signs: best real share 0.0040, share of draws with a best share as small 0.0040
+  best-of-1 under null (b2) usable signs: best real share 0.0000, share of draws with a best share as small 0.0000
+  best-of-1 under null (c) rings: best real share 1.0000, share of draws with a best share as small 1.0000

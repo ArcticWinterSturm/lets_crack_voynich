@@ -1,0 +1,68 @@
+planted leaf plant_same_b_first of the grid: same-B-S1|angle|item|first|first|all|none, errors 0.15, scope all
+     rary    y  t170q | otchshr?y | otqch172y | nsht | qshte171 | n170k171 | ytchnq | chtvxe170 | o171sh170sh171e
+     rary    o  sxdsh | xael170 | qovqev170 | oeshx | ochexsh170 | qoshdk170 | qoyqesh | ochx170ved | qo170shke170ch
+     sals    s  ykshedy | chady | cthdy | qokees | cheeo | okchody | chekeey | chedy | chcthy
+     sals   sh  shdy | qotedy | chdy chedy | qokedal | chcpheor | ykady | dar | qotey | kolar
+      qor    y  qove169vrc | qove169vfk | qove169vfo | qo170e | e | qo171qecxf | o170shxm | 171cvshl
+      qor    d  ydekxl | lekdl | ovakod | tii | qoe | d169vchsh171dr | telr | 169v170dshv
+      qor    o  d170efl170 | o170exl170 | 170chml170
+     dary    f  tocpheey | dol | kaody | qokeody | qokshy | qopaiin | dair ako das | okyd
+     dary 169v  dsholdaiir | dalky | shky | qoky | shekair | choty | dar okeey shdy | ykol
+    ykeol    x  qocheky | shcthy | dalal | shedy | chetar | sheod | shokaiir | chckhey | dard
+    ykeol  air  shor | sheodal | sholdy | qokshedy | qopchy | qoty | chedaiir | chees | kardy
+     saly    d  qokchey | qokaiir | cheky | daly | daiin | dalshedy | chedy | lkarol | okedy
+     saly   sh  ol | cheeky | daiir | chky | axor | akar sh y | daiin
+     salf    f  dchleqshe171r? | eiifm | dnacf172c | eqxshr? | chsh172 | ytchchf | o | dfv | eefveeiio
+     salf    f  dchdiiaashxc | chafl | oeshr170172c | aaxqr? | eat | xeaf | do | ofv | eshfvshchchl | vc
+     fary    y  shor | shckheody | dalshedy | qokoralshes
+     fary    o  
+   qotesy    d  psheody | cfhol | shofol | okeody | qokaldy | ytarody | shedy | shedy | dair
+   qotesy    s  sairol | daiin | daiin | dal | dol | cheody | dairaly | dairal | dolarshydor
+   qotesy    f  tosheo | qokaldy | oky | ol | kcheeky | qoky | dary | okees | oly
+    ykaly    c  todeeey | keody | chdy | keody | shedy | shekeefy | chdy | sheol | shol | kedy | daly
+    ykaly  172  saiir | cheol | kal | sheody | chcthedy | dal | shol | qokeody | chody | kechody
+     doly    x  sshedy | oteedy | ykeeody | sheocthy | olldlshedy | chokeey | chekey | chey
+     doly    t  
+    saiin    o  ysheeod | qoteeod | qotolqoky | chckhedy | shey | dcheol | cheky | cheodor
+    saiin  195  ydaiin | shedy | otchedy | oteochey | tolchedy | lsheody | qokydaiin | otam
+    saiin    l  tcheo | sheor | oteody | lpcheesolar | alkey | otey | ltsholy | shecthy | rol
+    qokal    r  dch | aiimm | qochefv | qoxnfv | feax | qo171afx | chex | qofef | ofqfd
+    qokal    t  qoa | shncc | oaac169v | qoviic169v | ceec | y169vqc169v | iichv | cac | qocqc169v | r?ol
+    qolsa    o  d172o | e | eee172o | oachdv | oeiido | sheqlo | eql171o | dchyfc | yr?172sh
+    qolsa    x  l170 | oq | ochqao170 | r?ea171r? | r?che169vr? | qoqcha171170 | shetll
+    qolsa    f  d172r | q | qoeea172169v | rshetr | reqtr | chchiitr | aak172r | qoevmv | dvk172ch
+    raral    d  lchey | lkeedy | chety | shekaly | shckhar
+design pairs: [('rary', 'y', 'o'), ('qor', 'y', 'd'), ('qor', 'd', 'o')]
+scans: 168; draws of null (a): 1000
+
+ excess   bits   mean    sd   share  scan
+   3.09  107.6   89.6   4.3  0.0010  row~|item|first|all|absolute
+   3.09  107.6   89.6   4.3  0.0010  row~|item|any|all|absolute
+   3.09  107.6   89.6   4.3  0.0010  row~|glyph|first|all|absolute
+   3.09  107.6   89.6   4.3  0.0010  row~|glyph|any|all|absolute
+   2.60   35.7   22.9   2.9  0.0000  quarter|item|any|ends|absolute
+   2.52  106.3   88.5   5.8  0.0040  row|item|first|all|absolute
+   2.52  106.3   88.5   5.8  0.0040  row|item|any|all|absolute
+   2.52  106.3   88.5   5.8  0.0040  row|glyph|first|all|absolute
+   2.52  106.3   88.5   5.8  0.0040  row|glyph|any|all|absolute
+   2.32   62.6   47.4   5.1  0.0000  row~|item|first|all|relative
+   2.32   62.6   47.4   5.1  0.0000  row~|item|any|all|relative
+   2.32   62.6   47.4   5.1  0.0000  row~|glyph|first|all|relative
+   2.32   62.6   47.4   5.1  0.0000  row~|glyph|any|all|relative
+   2.32   46.0   33.4   3.7  0.0000  quarter~|item|first|all|relative
+   2.27   42.5   31.3   3.0  0.0020  row~|item|first|ends|absolute
+   2.27   42.5   31.3   3.0  0.0020  row~|item|any|ends|absolute
+   2.27   42.5   31.3   3.0  0.0020  row~|glyph|first|ends|absolute
+   2.27   42.5   31.3   3.0  0.0020  row~|glyph|any|ends|absolute
+   1.99   58.9   46.0   5.1  0.0090  bar|item|any|all|relative
+   1.89   36.9   27.3   3.1  0.0090  cells|item|any|ends|absolute
+
+frozen: row~|item|first|all|absolute  excess 3.09
+share of draws whose own best of 168 scans reaches that excess: 0.0160
+best of scans under the null: median 1.70, 95th 2.57, 99th 3.21
+
+best distance pair by pair, scan row~|item|first|all|absolute (period 17):
+     rary    y/o    distance   6  bits   37.5  (all placings of the lower cells, mean at this distance   31.4)
+      qor    y/d    distance  14  bits   47.5  (all placings of the lower cells, mean at this distance   30.0)
+      qor    d/o    distance  11  bits   22.5  (all placings of the lower cells, mean at this distance   22.5)
+seconds: 2

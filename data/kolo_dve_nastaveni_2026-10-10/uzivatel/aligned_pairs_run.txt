@@ -1,0 +1,21 @@
+the column: y o | s sh | y d o | f 169 | x air d | sh y | f f | y o | d s f | c 172 | x t | o 195 l | r t | o x p | d
+blocks     count first: 5 of 12 usable pairs hold at one turn (10.75 row cells): y|o x|aiin y|o 172|l r|t
+                         null b: mean 4.22 share 0.333   null c: mean 3.95 share 0.220
+blocks     count any  : 5 of 12 usable pairs hold at one turn (9.30 row cells): y|o x|aiin y|o 172|l r|t
+                         null b: mean 5.90 share 0.940   null c: mean 5.49 share 0.920
+blocks     angle first: 4 of 12 usable pairs hold at one turn (86.00 degrees): y|o x|aiin y|o 172|l
+                         null b: mean 4.55 share 0.917   null c: mean 4.30 share 0.873
+blocks     angle any  : 5 of 12 usable pairs hold at one turn (86.00 degrees): y|o x|aiin y|o d|s 172|l
+                         null b: mean 6.66 share 0.983   null c: mean 5.90 share 0.993
+neighbours count first: 8 of 24 usable pairs hold at one turn (10.75 row cells): y|o x|aiin y|f y|o 172|l l|r r|t p|d
+                         null b: mean 6.43 share 0.173   null c: mean 6.09 share 0.063
+neighbours count any  : 8 of 24 usable pairs hold at one turn (10.75 row cells): y|o x|aiin y|f y|o 172|l l|r r|t p|d
+                         null b: mean 8.93 share 0.900   null c: mean 9.06 share 0.940
+neighbours angle first: 6 of 24 usable pairs hold at one turn (87.00 degrees): y|o x|aiin y|o 172|l l|r p|d
+                         null b: mean 6.52 share 0.877   null c: mean 6.46 share 0.910
+neighbours angle any  : 11 of 24 usable pairs hold at one turn (87.00 degrees): y|o o|s 169|x x|aiin y|o d|s t|o 172|l l|r t|o p|d
+                         null b: mean 9.66 share 0.207   null c: mean 9.33 share 0.117
+
+real	1m0,025s
+user	0m59,951s
+sys	0m0,016s

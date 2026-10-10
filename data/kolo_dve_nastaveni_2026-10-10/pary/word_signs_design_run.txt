@@ -1,0 +1,20 @@
+12 variants, 1000 draws per null, design blocks ['qor', 'rary']; 'units' = pairs of lines that both have a position
+DESIGN (rary, qor)
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  A4/pair_own_inner/3/angle              4    0.78   0.214 (mean  -0.01)   0.054 (mean   0.01)   0.100 (mean  -0.03)   0.083 (mean  -0.03)
+  A4/pair_own_inner/3/bucket             4    0.00   1.000 (mean   0.00)   0.607 (mean  -0.06)   0.456 (mean  -0.11)   0.531 (mean  -0.01)
+  A4/pair_own_inner/1/angle              4   -0.38   1.000 (mean   0.01)   0.858 (mean  -0.02)   0.726 (mean  -0.06)   0.837 (mean  -0.02)
+  A4/pair_own_inner/1/bucket             4   -0.14   0.742 (mean   0.01)   0.705 (mean  -0.01)   0.574 (mean   0.02)   0.529 (mean  -0.02)
+  A4/pair_own_outer/3/angle              4   -0.11   1.000 (mean   0.01)   0.706 (mean   0.01)   0.569 (mean  -0.02)   0.569 (mean  -0.05)
+  A4/pair_own_outer/3/bucket             4    0.00   1.000 (mean   0.00)   0.613 (mean  -0.06)   0.465 (mean  -0.08)   0.489 (mean  -0.08)
+  A4/pair_own_outer/1/angle              4    0.28   0.552 (mean  -0.03)   0.134 (mean  -0.06)   0.228 (mean  -0.09)   0.262 (mean   0.00)
+  A4/pair_own_outer/1/bucket             4   -0.44   0.849 (mean   0.05)   0.863 (mean  -0.01)   0.767 (mean   0.05)   0.723 (mean  -0.01)
+  A4/index/3/angle                       4    0.33   0.584 (mean  -0.01)   0.204 (mean  -0.01)   0.261 (mean  -0.00)   0.223 (mean  -0.04)
+  A4/index/3/bucket                      4    0.67   0.416 (mean  -0.00)   0.085 (mean  -0.01)   0.135 (mean  -0.02)   0.126 (mean  -0.05)
+  A4/index/1/angle                       4   -0.22   1.000 (mean   0.01)   0.765 (mean  -0.01)   0.669 (mean  -0.05)   0.685 (mean  -0.04)
+  A4/index/1/bucket                      4    0.28   0.627 (mean   0.01)   0.264 (mean  -0.01)   0.300 (mean  -0.07)   0.304 (mean  -0.04)
+  best-of-12 under null (a) columns: best real share 0.2140, share of draws with a best share as small 0.5820
+  best-of-12 under null (b) signs: best real share 0.0540, share of draws with a best share as small 0.3910
+  best-of-12 under null (b2) usable signs: best real share 0.1000, share of draws with a best share as small 0.6420
+  best-of-12 under null (c) rings: best real share 0.0830, share of draws with a best share as small 0.6200
+  columns in which the two lines give the same sign: {'A4/pair_own_inner/3/angle': 1, 'A4/pair_own_inner/3/bucket': 0, 'A4/pair_own_inner/1/angle': 0, 'A4/pair_own_inner/1/bucket': 1, 'A4/pair_own_outer/3/angle': 0, 'A4/pair_own_outer/3/bucket': 0, 'A4/pair_own_outer/1/angle': 1, 'A4/pair_own_outer/1/bucket': 1, 'A4/index/3/angle': 1, 'A4/index/3/bucket': 2, 'A4/index/1/angle': 0, 'A4/index/1/bucket': 3}

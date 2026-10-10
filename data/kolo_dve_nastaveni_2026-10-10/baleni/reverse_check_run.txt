@@ -1,0 +1,13 @@
+chosen on the held-out blocks, judged on the design blocks (23 column pairs); draws (20000, 2000, 2000)
+   G3/2 | first_in | merge 0 | bench 2                  held-out  13 (mean   5.99, share 0.0005) | design  1 (mean  1.01) a 0.8050 b 0.8731 c 0.5972
+   A4/2 | second | merge 0 | bench 2                    held-out  13 (mean   6.62, share 0.0005) | design  0 (mean  0.00) a 1.0000 b 1.0000 c 1.0000
+   G3/3 | first_in | merge 0 | bench 2                  held-out  11 (mean   4.39, share 0.0010) | design  3 (mean  2.13) a 0.3506 b 0.5042 c 0.1429
+   G3/0 | first_in | merge 0 | bench 2                  held-out   9 (mean   3.52, share 0.0010) | design  3 (mean  2.12) a 0.3389 b 0.6072 c 0.2059
+   G3/3 | first_in+last_in | merge 0 | bench 2          held-out  20 (mean  12.18, share 0.0010) | design  4 (mean  2.87) a 0.2717 b 0.5862 c 0.2309
+   G3/2 | first_in | merge 1 | bench 2                  held-out  11 (mean   4.96, share 0.0015) | design  0 (mean  0.25) a 1.0000 b 1.0000 c 1.0000
+   G3/1 | first_in | merge 0 | bench 2                  held-out  11 (mean   5.15, share 0.0015) | design  1 (mean  1.49) a 0.8621 b 0.7476 c 0.6332
+   G3/2 | first_in+last_in | merge 0 | bench 2          held-out  16 (mean   8.94, share 0.0015) | design  4 (mean  5.09) a 0.9447 b 0.5977 c 0.2024
+   FREE/R4Q | first_in+last_in | merge 0 | bench 2      held-out 132 (mean 122.05, share 0.0175) | design 18 (mean 20.61) a 0.9879 b not used c 0.8396
+   ZERO | after_e | merge 0 | bench 0                   held-out  17 (mean  10.84, share 0.0220) | design  7 (mean  5.08) a 0.1606 b not used c not used
+   ZERO | after_e | merge 1 | bench 0                   held-out  17 (mean  10.95, share 0.0225) | design  7 (mean  5.08) a 0.1617 b not used c not used
+smallest largest-null-share on the design blocks: 0.1606; times 11 = 1.0000

@@ -1,0 +1,52 @@
+
+=== front0, shift from the row of 17 (D1) ===
+  design blocks alone: columns with both signs on the row 23, of them possible for a turned disc 19; the best placing satisfies 8; best placings found 24
+     disc (place 0..16): rok | . | chap | . | chepch | cholpch | yk | chek | . | pch | ch | chckh | k | . | choek | kch | .
+  all blocks: columns with both signs on the row 101, of them possible for a turned disc 81; the best placing satisfies 23; best placings found 11
+     disc (place 0..16): kch | chek | chap | chekeep | kalch | - | cph | chckh | lch | lk | pch | checkh | ak | k | alk | choek | ch
+  block rary, shift 3 (y at place 14, o at place 0 of the row), by the first best placing of the design blocks:
+     daiin      -        -> sair       -         not on the disc; written -: wrong
+     oteedy     k        -> shekey     chek      place 12 + 3 = 15, there stands kch; written chek: wrong
+     opchedy    pch      -> qokeedar   k         place 9 + 3 = 12, there stands k; written k: right
+     chap       chap     -> okal       k         place 2 + 3 = 5, there stands cholpch; written k: wrong
+     chefchy    chepch   -> okedy      k         place 4 + 3 = 7, there stands chek; written k: wrong
+     shddy      ch       -> qokeedy    k         place 10 + 3 = 13, there stands nothing; written k: wrong
+     ypches     pch      -> qokal      k         place 9 + 3 = 12, there stands k; written k: right
+     cholpchd   cholpch  -> okedy      k         place 5 + 3 = 8, there stands nothing; written k: wrong
+     okedals    k        -> qokshd     kch       place 12 + 3 = 15, there stands kch; written kch: right
+
+=== back, shift from the row of 17 (D1) ===
+  design blocks alone: columns with both signs on the row 23, of them possible for a turned disc 20; the best placing satisfies 12; best placings found 8
+     disc (place 0..16): air | d | dy | ol | - | dar | ar | o | ddy | odain | s | ody | odary | al | ain | dals | y
+  all blocks: columns with both signs on the row 101, of them possible for a turned disc 81; the best placing satisfies 22; best placings found 2
+     disc (place 0..16): aldy | ain | dy | y | air | oly | od | o | s | or | rain | al | ar | odain | ol | ody | d
+  block rary, shift 3 (y at place 14, o at place 0 of the row), by the first best placing of the design blocks:
+     daiin      ain      -> sair       air       place 14 + 3 = 0, there stands air; written air: right
+     oteedy     dy       -> shekey     y         place 2 + 3 = 5, there stands dar; written y: wrong
+     opchedy    dy       -> qokeedar   dar       place 2 + 3 = 5, there stands dar; written dar: right
+     chap       -        -> okal       al        place 4 + 3 = 7, there stands o; written al: wrong
+     chefchy    y        -> okedy      dy        place 16 + 3 = 2, there stands dy; written dy: right
+     shddy      ddy      -> qokeedy    dy        place 8 + 3 = 11, there stands ody; written dy: wrong
+     ypches     s        -> qokal      al        place 10 + 3 = 13, there stands al; written al: right
+     cholpchd   d        -> okedy      dy        place 1 + 3 = 4, there stands -; written dy: wrong
+     okedals    dals     -> qokshd     d         place 15 + 3 = 1, there stands d; written d: right
+
+=== same shift, same map? blocks set side by side (D1) ===
+  front0
+     shift 0: 9 columns from salf f>f; pieces of line 1 that come more than once: - -> k x1, - x1, pch x1; ch -> ch x1, kch x1; pairs of columns with the same piece in line 1: 4, of them with the same piece in line 2: 0
+     shift 1: 28 columns from dary f>169, saiin o>l, ykaly c>172; pieces of line 1 that come more than once: ch -> k x3, ch x2, chckh x1, kch x1, alk x1, checkh x1; k -> ch x3, k x2, chk x1, kech x1; - -> alk x1, - x1, ch x1; pairs of columns with the same piece in line 1: 60, of them with the same piece in line 2: 8
+     shift 2: 3 columns from qor o>d; pieces of line 1 that come more than once: ch -> k x2; pairs of columns with the same piece in line 1: 1, of them with the same piece in line 2: 1
+     shift 3: 19 columns from qolsa x>p, qor y>o, rary y>o; pieces of line 1 that come more than once: k -> ch x4, chek x1, kch x1, k x1; pch -> k x2, - x1; ch -> k x1, - x1; pairs of columns with the same piece in line 1: 25, of them with the same piece in line 2: 7
+     shift 5: 15 columns from qolsa o>x, qor y>d; pieces of line 1 that come more than once: k -> k x2, choek x1, chek x1, yk x1, chckh x1, rok x1; chek -> k x1, cph x1; - -> ch x1, k x1; ch -> kalch x1, kch x1; lch -> pch x1, k x1; pairs of columns with the same piece in line 1: 25, of them with the same piece in line 2: 1
+     shift 6: 9 columns from qotesy d>f; pieces of line 1 that come more than once: k -> - x1, kcheek x1, k x1; ch -> - x1, k x1; pairs of columns with the same piece in line 1: 4, of them with the same piece in line 2: 0
+     shift 7: 9 columns from qokal r>t; pieces of line 1 that come more than once: k -> k x1, kch x1, ch x1; pairs of columns with the same piece in line 1: 3, of them with the same piece in line 2: 0
+     shift 8: 9 columns from qolsa o>p; pieces of line 1 that come more than once: - -> k x2, - x1, ch x1; ch -> k x1, chckh x1; lch -> - x1, ch x1; pairs of columns with the same piece in line 1: 8, of them with the same piece in line 2: 1
+  back
+     shift 0: 9 columns from salf f>f; pieces of line 1 that come more than once: y -> or x1, dy x1; pairs of columns with the same piece in line 1: 1, of them with the same piece in line 2: 0
+     shift 1: 28 columns from dary f>169, saiin o>l, ykaly c>172; pieces of line 1 that come more than once: y -> air x2, oldair x1, al x1, ody x1, y x1, oly x1; dy -> al x1, dy x1, ol x1, ody x1, solar x1; ol -> y x2, ody x2; ody -> y x1, ol x1, ody x1; od -> o x1, or x1; pairs of columns with the same piece in line 1: 41, of them with the same piece in line 2: 3
+     shift 2: 3 columns from qor o>d; pieces of line 1 that come more than once: ; pairs of columns with the same piece in line 1: 0, of them with the same piece in line 2: 0
+     shift 3: 19 columns from qolsa x>p, qor y>o, rary y>o; pieces of line 1 that come more than once: dy -> y x2, dar x1, oly x1, rain x1, ol x1; ody -> ol x1, ain x1, odain x1, dy x1; pairs of columns with the same piece in line 1: 21, of them with the same piece in line 2: 1
+     shift 5: 15 columns from qolsa o>x, qor y>d; pieces of line 1 that come more than once: ody -> ody x2, y x2; dy -> dy x2, o x1, ody x1; ol -> dy x2; pairs of columns with the same piece in line 1: 13, of them with the same piece in line 2: 4
+     shift 6: 9 columns from qotesy d>f; pieces of line 1 that come more than once: ody -> o x1, ol x1; ol -> aldy x1, y x1; dy -> ary x1, s x1; pairs of columns with the same piece in line 1: 3, of them with the same piece in line 2: 0
+     shift 7: 9 columns from qokal r>t; pieces of line 1 that come more than once: dy -> ol x1, al x1, y x1; y -> y x1, ody x1; pairs of columns with the same piece in line 1: 4, of them with the same piece in line 2: 0
+     shift 8: 9 columns from qolsa o>p; pieces of line 1 that come more than once: dy -> rain x1, dy x1, y x1; ol -> oly x1, ol x1; pairs of columns with the same piece in line 1: 4, of them with the same piece in line 2: 0

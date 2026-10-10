@@ -1,0 +1,37 @@
+1. neighbouring lines with the same number of words: inside a block 7 of 17, across a block boundary 4 of 14
+   only lines of 7 words and more: inside 7 of 16, across 4 of 10; mean |difference| inside 0.94, across 1.20
+2. turns of neighbouring lines of one block, count geometry, row cells apart modulo a quarter (a quarter is 17 cells, the largest distance 8.5):
+     rary    y over o / o over y: 0.78
+     qor     y over d / d over o: 0.67; d over o / o over y: 5.78; o over y / y over d: 6.44
+     ykeol   d over x / x over air: 3.00
+     fary    y over o / o over y: 0.78
+     qotesy  f over d / d over s: 3.44
+     doly    x over t / t over x: 3.11
+     saiin   195 over l / l over o: 5.78
+     qokal   r over t / t over r: 8.11
+     qolsa   o over x / x over p: 2.56; x over p / p over o: 3.00; p over o / o over x: 0.44
+   pairs within one row cell: 4 of 13; signs dealt anew: share 0.091; ring 4 dealt anew: share 0.066
+3. likeness of words some places apart inside a line, 29 lines of 7 words and more:
+     1 apart: mean likeness 0.332, shuffled 0.315, share at least as high 0.059
+     2 apart: mean likeness 0.317, shuffled 0.315, share at least as high 0.419
+     3 apart: mean likeness 0.332, shuffled 0.315, share at least as high 0.107
+     4 apart: mean likeness 0.318, shuffled 0.314, share at least as high 0.395
+     5 apart: mean likeness 0.303, shuffled 0.314, share at least as high 0.732
+4. block words that end with the first sign of their own group: 4 of 15 (rary y, sals s, salf f, fary y); groups dealt anew among the words: share 0.032
+   the margin read as one text: rary [y o] sals [s sh] qor [y d o] dary [f 169] ykeol [x air d] saly [sh y] salf [f f] fary [y o] qotesy [d s f] ykaly [c 172] doly [x t] saiin [o 195 l] qokal [r t] qolsa [o x p] raral [d]
+5. ring 4, no cell for the start bar (quarters 9/9/9/8):
+     o        v        l        r        m        aiin     d        170      c       
+     f        s        y        l        k        x        l        r        171     
+     ar       o        r?       y        t        l        s        d        y       
+     dar      teodar   otodal   sheky    oteeody  x        s        l        -       
+   words of the last quarter that hold the sign of the same cell of the third quarter: 4; the signs of the third quarter dealt anew among its cells: share 0.079
+5. ring 4, the start bar a cell (quarters 8+bar/9/9/9):
+     |        o        v        l        r        m        aiin     d        170     
+     c        f        s        y        l        k        x        l        r       
+     171      ar       o        r?       y        t        l        s        d       
+     y        dar      teodar   otodal   sheky    oteeody  x        s        l       
+   words of the last quarter that hold the sign of the same cell of the third quarter: 4; the signs of the third quarter dealt anew among its cells: share 0.046
+
+real	0m3,198s
+user	0m3,193s
+sys	0m0,000s

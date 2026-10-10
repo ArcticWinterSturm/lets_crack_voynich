@@ -1,0 +1,150 @@
+FROZEN PROCEDURE: I/ring1/cutN/own/turn0/step1/floor0.6/word
+  on the design blocks: 2 hits of 17 columns read in both lines (23 columns), share 0.038, picked among 394 variants
+WALK THROUGH THE DESIGN BLOCKS
+  block rary
+    sign y: item 23 'y' (quarter 2, cell 10)
+      column 1: pdaiin                 -> opaiin(32; 0.80)         unit 9
+      column 2: oteedy                 -> okeey(37; 0.91)          unit 14
+      column 3: opchedy                -> -                        unit None
+      column 4: chap                   -> -                        unit None
+      column 5: chefchy                -> pchchy(29; 0.67)         unit 6
+      column 6: shddy                  -> dshdy(26; 0.75)          unit 3
+      column 7: ypches                 -> soefchees(8; 0.62)       unit 36
+      column 8: cholpchd               -> -                        unit None
+      column 9: okedals                -> okal(40; 0.73)           unit 17
+    sign o: item 6 'o' (quarter 1, cell 6)
+      column 1: sair                   -> sar(19; 0.86)            unit 13
+      column 2: shekey                 -> okey(12; 0.67)           unit 6
+      column 3: qokeedar               -> qokar(39; 0.77)          unit 33
+      column 4: okal                   -> okal(40; 1.00)           unit 34
+      column 5: okedy                  -> okey(12; 0.89)           unit 6
+      column 6: qokeedy                -> okeey(37; 0.83)          unit 31
+      column 7: qokal                  -> okal(40; 0.89)           unit 34
+      column 8: okedy                  -> okey(12; 0.89)           unit 6
+      column 9: qokshd                 -> -                        unit None
+    lines y and o: same unit in columns [5]
+  block qor
+    sign y: item 23 'y' (quarter 2, cell 10)
+      column 1: qokeody                -> okey(12; 0.73)           unit 40
+      column 2: qokeody                -> okey(12; 0.73)           unit 40
+      column 3: qokeody                -> okey(12; 0.73)           unit 40
+      column 4: qokar                  -> qokar(39; 1.00)          unit 16
+      column 5: sheky                  -> -                        unit None
+      column 6: qokeeody               -> okeey(37; 0.77)          unit 14
+      column 7: okedy                  -> okey(12; 0.89)           unit 40
+      column 8: kodary                 -> karody(34; 0.67)         unit 11
+    sign d: item 7 'd' (quarter 1, cell 7)
+      column 1: ykeeody                -> okeey(37; 0.67)          unit 30
+      column 2: choekeey               -> okeey(37; 0.83)          unit 30
+      column 3: okeody                 -> okey(12; 0.80)           unit 5
+      column 4: chekeody               -> karody(34; 0.62)         unit 27
+      column 5: qokeey                 -> okeey(37; 0.91)          unit 30
+      column 6: dyky                   -> yty(21; 0.86)            unit 14
+      column 7: chctho                 -> -                        unit None
+      column 8: rotaiin                -> opaiin(32; 0.73)         unit 25
+    sign o: item 6 'o' (quarter 1, cell 6)
+      column 1: dsheol                 -> defo(13; 0.67)           unit 7
+      column 2: okaiin                 -> opaiin(32; 0.80)         unit 26
+      column 3: sheodaiin              -> opaiin(32; 0.67)         unit 26
+    lines y and d: same unit in columns [6]
+    lines y and o: same unit in columns none
+    lines d and o: same unit in columns none
+HELD-OUT
+  held-out transcript (sals dary ykeol saly): hits 0 of 11 read in both lines (16 columns compared)
+      (a) columns of the second line dealt anew: mean 0.22, share at least as high 1.000
+      (b) signs dealt anew among the lines:      mean 0.31, share at least as high 1.000
+      (c) ring items dealt anew:                 mean 0.23, share at least as high 1.000
+  held-out project (blocks after the transcript): hits 1 of 28 read in both lines (44 columns compared)
+      (a) columns of the second line dealt anew: mean 0.34, share at least as high 0.318
+      (b) signs dealt anew among the lines:      mean 0.48, share at least as high 0.380
+      (c) ring items dealt anew:                 mean 0.53, share at least as high 0.406
+  held-out, both together: hits 1 of 39 read in both lines (60 columns compared)
+      (a) columns of the second line dealt anew: mean 0.54, share at least as high 0.452
+      (b) signs dealt anew among the lines:      mean 0.69, share at least as high 0.480
+      (c) ring items dealt anew:                 mean 0.73, share at least as high 0.518
+WALK THROUGH THE HELD-OUT BLOCKS OF THE TRANSCRIPT
+  block sals
+    sign s: item 3 'vs' (quarter 1, cell 3)
+      column 1: ykshedy                -> yty(21; 0.67)            unit 18
+      column 2: chady                  -> dshdy(26; 0.75)          unit 23
+      column 3: cthdy                  -> -                        unit None
+      column 4: qokees                 -> okees(5; 0.91)           unit 2
+      column 5: cheeo                  -> -                        unit None
+      column 6: okchody                -> oty(28; 0.67)            unit 25
+      column 7: chekeey                -> okeey(37; 0.73)          unit 34
+      column 8: chedy                  -> dshdy(26; 0.75)          unit 23
+      column 9: chcthy                 -> -                        unit None
+    sign sh: item 17 'sh' (quarter 2, cell 4)
+      column 1: shdy                   -> dshdy(26; 0.86)          unit 9
+      column 2: qotedy                 -> okey(12; 0.80)           unit 46
+      column 3: chdy chedy             -> dshdy(26; 0.86)          unit 9
+      column 4: qokedal                -> okal(40; 0.73)           unit 23
+      column 5: chcpheor               -> sher(49; 0.75)           unit 32
+      column 6: ykady                  -> yty(21; 0.75)            unit 4
+      column 7: dar                    -> daiir(24; 0.86)          unit 7
+      column 8: qotey                  -> okey(12; 0.89)           unit 46
+      column 9: kolar                  -> -                        unit None
+    lines s and sh: same unit in columns none
+  block dary
+    sign f: item 14 'f' (quarter 2, cell 1)
+      column 1: tocpheey               -> okeey(37; 0.73)          unit 23
+      column 2: dol                    -> dal(33; 0.67)            unit 19
+      column 3: kaody                  -> karody(34; 0.91)         unit 20
+      column 4: qokeody                -> okey(12; 0.73)           unit 49
+      column 5: qokshy                 -> oty(28; 0.75)            unit 14
+      column 6: qopaiin                -> opaiin(32; 0.91)         unit 18
+      column 7: dair ako das           -> daiir(24; 1.00)          unit 10
+      column 8: okyd                   -> oty(28; 0.86)            unit 14
+    sign 169: not found
+      column 1: dsholdaiir             -> -                        unit None
+      column 2: dalky                  -> -                        unit None
+      column 3: shky                   -> -                        unit None
+      column 4: qoky                   -> -                        unit None
+      column 5: shekair                -> -                        unit None
+      column 6: choty                  -> -                        unit None
+      column 7: dar okeey shdy         -> -                        unit None
+      column 8: ykol                   -> -                        unit None
+    lines f and 169: same unit in columns none
+  block ykeol
+    sign x: not found
+      column 1: qocheky                -> -                        unit None
+      column 2: shcthy                 -> -                        unit None
+      column 3: dalal                  -> -                        unit None
+      column 4: shedy                  -> -                        unit None
+      column 5: chetar                 -> -                        unit None
+      column 6: sheod                  -> -                        unit None
+      column 7: shokaiir               -> -                        unit None
+      column 8: chckhey                -> -                        unit None
+      column 9: dard                   -> -                        unit None
+    sign air: item 4 'ar' (quarter 1, cell 4)
+      column 1: shor                   -> sher(49; 0.67)           unit 45
+      column 2: sheodal                -> shkeal(45; 0.73)         unit 41
+      column 3: sholdy                 -> dshdy(26; 0.67)          unit 22
+      column 4: qokshedy               -> okey(12; 0.73)           unit 8
+      column 5: qopchy                 -> pchchy(29; 0.67)         unit 25
+      column 6: qoty                   -> oty(28; 0.86)            unit 24
+      column 7: chedaiir               -> daiir(24; 0.80)          unit 20
+      column 8: chees                  -> okees(5; 0.67)           unit 1
+      column 9: kardy                  -> karody(34; 0.91)         unit 30
+    lines x and air: same unit in columns none
+  block saly
+    sign d: item 7 'd' (quarter 1, cell 7)
+      column 1: qokchey                -> okey(12; 0.80)           unit 5
+      column 2: qokaiir                -> qokar(39; 0.91)          unit 32
+      column 3: cheky                  -> -                        unit None
+      column 4: daly                   -> dal(33; 0.86)            unit 26
+      column 5: daiin                  -> daiir(24; 0.75)          unit 17
+      column 6: dalshedy               -> dshdy(26; 0.73)          unit 19
+      column 7: chedy                  -> dshdy(26; 0.75)          unit 19
+      column 8: lkarol                 -> karody(34; 0.67)         unit 27
+      column 9: okedy                  -> okey(12; 0.89)           unit 5
+    sign sh: item 17 'sh' (quarter 2, cell 4)
+      column 1: ol                     -> o(6; 0.67)               unit 40
+      column 2: cheeky                 -> -                        unit None
+      column 3: daiir                  -> daiir(24; 1.00)          unit 7
+      column 4: chky                   -> yty(21; 0.67)            unit 4
+      column 5: axor                   -> ar(4; 0.67)              unit 38
+      column 6: akar sh y              -> ar(4; 0.67)              unit 38
+      column 7: daiin                  -> daiir(24; 0.75)          unit 7
+    lines d and sh: same unit in columns none
+HELD-OUT, both together: hits 1 of 39; worst of the three null shares 0.518

@@ -1,0 +1,56 @@
+
+== design (rary, qor): 4 pairs of lines, 23 columns; 2000 draws
+co-repeats: whole word (start off, variants merged) real    0.00   null a: mean    0.00 share 1.000   null x: mean    0.08 share 1.000
+co-repeats: front piece                    real    2.00   null a: mean    3.02 share 0.872   null x: mean    4.21 share 0.858
+co-repeats: number of e                    real    5.00   null a: mean    7.42 share 1.000   null x: mean   11.00 share 1.000
+co-repeats: back piece                     real    1.00   null a: mean    0.54 share 0.478   null x: mean    1.23 share 0.718
+co-repeats: last sign                      real   15.00   null a: mean   14.82 share 0.401   null x: mean   13.26 share 0.346
+co-repeats: first sign                     real    5.00   null a: mean    3.29 share 0.219   null x: mean    4.94 share 0.533
+co-repeats: first sign after the start     real    8.00   null a: mean    8.56 share 0.806   null x: mean    7.63 share 0.409
+co-repeats: gallows                        real   34.00   null a: mean   35.44 share 1.000   null x: mean   22.21 share 0.059
+co-repeats: bench or not                   real   27.00   null a: mean   22.04 share 0.041   null x: mean   22.21 share 0.124
+co-repeats: front + back                   real    1.00   null a: mean    0.22 share 0.223   null x: mean    0.11 share 0.109
+graded co-repeats (likeness)               real   11.14   null a: mean   10.50 share 0.143   null x: mean    9.35 share 0.127
+column likeness of the two lines           real    8.46   null a: mean    8.08 share 0.297   null x: mean    7.65 share 0.251
+
+== held-out, transcript (sals, dary, ykeol, saly): 4 pairs of lines, 35 columns; 2000 draws
+co-repeats: whole word (start off, variants merged) real    0.00   null a: mean    0.00 share 1.000   null x: mean    0.00 share 1.000
+co-repeats: front piece                    real    4.00   null a: mean    3.50 share 0.467   null x: mean    3.06 share 0.353
+co-repeats: number of e                    real   32.00   null a: mean   33.98 share 0.661   null x: mean   27.51 share 0.185
+co-repeats: back piece                     real    1.00   null a: mean    0.53 share 0.438   null x: mean    0.25 share 0.231
+co-repeats: last sign                      real   15.00   null a: mean   14.25 share 0.416   null x: mean   16.09 share 0.572
+co-repeats: first sign                     real   11.00   null a: mean    9.47 share 0.288   null x: mean    9.99 share 0.403
+co-repeats: first sign after the start     real    9.00   null a: mean    9.79 share 0.701   null x: mean    9.91 share 0.658
+co-repeats: gallows                        real   22.00   null a: mean   20.68 share 0.323   null x: mean   21.26 share 0.443
+co-repeats: bench or not                   real   49.00   null a: mean   45.08 share 0.099   null x: mean   45.70 share 0.236
+co-repeats: front + back                   real    0.00   null a: mean    0.00 share 1.000   null x: mean    0.00 share 1.000
+graded co-repeats (likeness)               real   12.54   null a: mean   11.67 share 0.070   null x: mean   13.12 share 0.614
+column likeness of the two lines           real   11.07   null a: mean   10.26 share 0.225   null x: mean    9.73 share 0.162
+
+== held-out, project blocks: 12 pairs of lines, 102 columns; 2000 draws
+co-repeats: whole word (start off, variants merged) real    0.00   null a: mean    0.08 share 1.000   null x: mean    0.08 share 1.000
+co-repeats: front piece                    real    9.00   null a: mean   13.09 share 0.970   null x: mean   12.93 share 0.846
+co-repeats: number of e                    real   82.00   null a: mean   79.77 share 0.331   null x: mean   70.69 share 0.075
+co-repeats: back piece                     real    4.00   null a: mean    2.99 share 0.341   null x: mean    2.77 share 0.295
+co-repeats: last sign                      real   54.00   null a: mean   50.34 share 0.257   null x: mean   53.90 share 0.495
+co-repeats: first sign                     real   19.00   null a: mean   18.06 share 0.429   null x: mean   22.79 share 0.778
+co-repeats: first sign after the start     real   24.00   null a: mean   25.79 share 0.697   null x: mean   25.33 share 0.580
+co-repeats: gallows                        real   74.00   null a: mean   77.23 share 0.820   null x: mean   80.97 share 0.714
+co-repeats: bench or not                   real   93.00   null a: mean   96.39 share 0.771   null x: mean  100.48 share 0.843
+co-repeats: front + back                   real    0.00   null a: mean    0.08 share 1.000   null x: mean    0.07 share 1.000
+graded co-repeats (likeness)               real   38.80   null a: mean   38.55 share 0.405   null x: mean   39.99 share 0.628
+column likeness of the two lines           real   29.86   null a: mean   29.72 share 0.467   null x: mean   30.94 share 0.693
+
+== all held-out: 16 pairs of lines, 137 columns; 2000 draws
+co-repeats: whole word (start off, variants merged) real    0.00   null a: mean    0.08 share 1.000   null x: mean    0.09 share 1.000
+co-repeats: front piece                    real   13.00   null a: mean   16.59 share 0.909   null x: mean   15.60 share 0.720
+co-repeats: number of e                    real  114.00   null a: mean  113.80 share 0.491   null x: mean   98.12 share 0.050
+co-repeats: back piece                     real    5.00   null a: mean    3.40 share 0.236   null x: mean    3.05 share 0.188
+co-repeats: last sign                      real   69.00   null a: mean   64.47 share 0.225   null x: mean   69.98 share 0.541
+co-repeats: first sign                     real   30.00   null a: mean   27.61 share 0.295   null x: mean   32.92 share 0.684
+co-repeats: first sign after the start     real   33.00   null a: mean   35.78 share 0.741   null x: mean   35.32 share 0.649
+co-repeats: gallows                        real   96.00   null a: mean   97.66 share 0.640   null x: mean  101.92 share 0.673
+co-repeats: bench or not                   real  142.00   null a: mean  141.70 share 0.478   null x: mean  146.40 share 0.689
+co-repeats: front + back                   real    0.00   null a: mean    0.08 share 1.000   null x: mean    0.07 share 1.000
+graded co-repeats (likeness)               real   51.34   null a: mean   50.25 share 0.205   null x: mean   52.93 share 0.656
+column likeness of the two lines           real   40.93   null a: mean   39.90 share 0.319   null x: mean   40.81 share 0.505

@@ -1,0 +1,12 @@
+
+held-out blocks of the transcript (sals, dary, ykeol, saly): 35 columns of pairs of lines; under D1 usable 10
+   SA:front0:D1   score   0   null (a) mean 0.33 share 1.0000  null (b) mean 0.80 share 1.0000  null (c) mean 0.00 share 1.0000
+   SA:back:D1     score   0   null (a) mean 0.00 share 1.0000  null (b) mean 0.14 share 1.0000  null (c) mean 0.20 share 1.0000
+   SA:front0:D0   score   3   null (a) mean 3.20 share 0.6679
+   SA:back:D0     score   1   null (a) mean 0.98 share 0.6675
+
+held-out blocks of the project reading only: 102 columns of pairs of lines; under D1 usable 68
+   SA:front0:D1   score  14   null (a) mean 7.92 share 0.0384  null (b) mean 17.87 share 0.7255  null (c) mean 13.30 share 0.4124
+   SA:back:D1     score   3   null (a) mean 4.19 share 0.8139  null (b) mean 7.73 share 0.9905  null (c) mean 4.34 share 0.8598
+   SA:front0:D0   score  11   null (a) mean 13.44 share 0.8669
+   SA:back:D0     score   5   null (a) mean 4.23 share 0.4036

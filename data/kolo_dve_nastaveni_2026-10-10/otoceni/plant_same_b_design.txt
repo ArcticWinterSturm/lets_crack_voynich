@@ -1,0 +1,99 @@
+planted leaf plant_same_b: same-B-S1|cells|item|nearest|any|all|none, errors 0.15, scope all
+     rary    y  xxe | odeshy170 | ovashxy | chex | ashxch169v | exxf | yvchesh | ar?kxex | oyshxshksh
+     rary    o  stfe | xaef171 | qofeef172 | oeii169v | oshchfqc | qoe169v169vy | qofecha | oekt169viif | qoda169vsh169ve
+     sals    s  ykshedy | chady | cthdy | qokees | cheeo | okchody | chekeey | chedy | chcthy
+     sals   sh  shdy | qotedy | chdy chedy | qokedal | chcpheor | ykady | dar | qotey | kolar
+      qor    y  qoochkfr? | qooayfr? | qolayxx | qorch | a | qoochch171my | olemy | okfchy
+      qor    d  yoshykr? | ker?ky | o172sh171171t | la | qoch | dlea171mt | oshky | lvmet
+      qor    o  dlayf171 | odacfc | lshcfc
+     dary    f  tocpheey | dol | kaody | qokeody | qokshy | qopaiin | dair ako das | okyd
+     dary 169v  dsholdaiir | dalky | shky | qoky | shekair | choty | dar okeey shdy | ykol
+    ykeol    x  qocheky | shcthy | dalal | shedy | chetar | sheod | shokaiir | chckhey | dard
+    ykeol  air  shor | sheodal | sholdy | qokshedy | qopchy | qoty | chedaiir | chees | kardy
+     saly    d  qokchey | qokaiir | cheky | daly | daiin | dalshedy | chedy | lkarol | okedy
+     saly   sh  ol | cheeky | daiir | chky | axor | akar sh y | daiin
+     salf    f  daoaeaa169vd | aex172 | dchqxrck | chqfshd | qac | y169vaa171 | 172 | 172x171 | eex170aaao
+     salf    f  daoeenafd | shqxo | oshe170y172d | shshfed | eev | fshq171 | dy | myr? | iia171169vsheqo | kk
+     fary    y  shor | shckheody | dalshedy | qokoralshes
+     fary    o  
+   qotesy    d  psheody | cfhol | shofol | okeody | qokaldy | ytarody | shedy | shedy | dair
+   qotesy    s  sairol | daiin | daiin | dal | dol | cheody | dairaly | dairal | dolarshydor
+   qotesy    f  tosheo | qokaldy | oky | ol | kcheeky | qoky | dary | okees | oly
+    ykaly    c  todeeey | keody | chdy | keody | shedy | shekeefy | chdy | sheol | shol | kedy | daly
+    ykaly  172  saiir | cheol | kal | sheody | chcthedy | dal | shol | qokeody | chody | kechody
+     doly    x  sshedy | oteedy | ykeeody | sheocthy | olldlshedy | chokeey | chekey | chey
+     doly    t  
+    saiin    o  ysheeod | qoteeod | qotolqoky | chckhedy | shey | dcheol | cheky | cheodor
+    saiin  195  ydaiin | shedy | otchedy | oteochey | tolchedy | lsheody | qokydaiin | otam
+    saiin    l  tcheo | sheor | oteody | lpcheesolar | alkey | otey | ltsholy | shecthy | rol
+    qokal    r  de | iielr | qoshedt | qo170shdl | reax | qo171arf | cha169v | qo172er | oosh170x
+    qokal    t  qoii | qed170 | oee171k | qoke170l | 170ea172 | yke170d | chshc | 169va170 | qo169vexc | mr?c
+    qolsa    o  ddr | ch | aiiary | ceeyv | 171chayr | eee171r | chchmrc | de172ry | yd171e
+    qolsa    x  lr | oe | oqchch169v171 | 171ee170172 | ychch171o | qoeaa170169v | eext171
+    qolsa    f  dd172 | ii | qoqaer?y | r?ea171172 | 171ee171o | chche171r | eexr?171 | qoch171ry | dyr170e
+    raral    d  lchey | lkeedy | chety | shekaly | shckhar
+  the planted variant on its own leaf, design: 101.4 bits of agreement (cells dealt anew 85.3 +- 4.2; at most 116.1 if every column met its best cell); pairs with a setting: 3 of 3
+  the planted variant on its own leaf, held out: 123.7 bits of agreement (cells dealt anew 81.9 +- 6.1; at most 147.3 if every column met its best cell); pairs with a setting: 4 of 13
+design pairs: [('rary', 'y', 'o'), ('qor', 'y', 'd'), ('qor', 'd', 'o')]
+variants: 9072; with any agreement possible here: 8080; draws of null (a): 1000
+
+ excess   bits   mean    sd   share  variant
+   3.06   86.2   67.2   4.8  0.0000  same-B-S1|cells|item|nearest|any|all|autokey
+   3.04   35.3   17.6   4.2  0.0000  same-B-S1|cells|item|nearest|any|ends|autokey
+   2.91   81.7   49.9  10.2  0.0020  thru-A-S1|angle|glyph|both|first|all|ring+
+   2.90   80.9   62.5   4.9  0.0000  same-B-S2|cells|item|nearest|any|all|autokey
+   2.84   73.6   45.1   9.2  0.0010  thru-A-S1|bar|glyph|first|first|all|step+
+   2.77  101.4   85.0   4.4  0.0000  same-B-S1|cells|item|nearest|any|all|none
+   2.73   72.6   52.0   6.4  0.0000  thru-A-S2|angle|item|nearest|any|all|step+
+   2.71   81.7   52.0  10.2  0.0050  thru-A-S2|angle|glyph|both|first|all|ring+
+   2.68   87.4   68.8   5.7  0.0020  same-B-S2|bar|item|nearest|any|all|autokey
+   2.67   33.1   18.3   3.8  0.0000  same-B-S1|bar|glyph|first|any|ends|none
+   2.66   87.8   62.4   8.7  0.0050  thru-B-S2|bar|glyph|nearest|nearest|all|autokey
+   2.64   73.6   51.5   7.4  0.0020  thru-A-S2|cells|item|first|first|all|autokey
+   2.63   24.5    7.9   4.9  0.0040  thru-A-S1|cells|item|nearest|nearest|ends|autokey
+   2.63  104.0   70.3  12.2  0.0070  same-B-S2|bar|item|nearest|first|all|autokey
+   2.61   61.2   45.0   4.7  0.0000  thru-A-S2|bar|item|nearest|any|all|none
+   2.59   77.6   59.8   5.6  0.0000  thru-A-S2|bar|item|both|any|all|ring-
+   2.58   75.2   58.4   5.1  0.0000  thru-A-S2|bar|item|nearest|any|all|autokey
+   2.54   28.7   14.0   4.2  0.0020  same-B-S2|bar|item|nearest|any|ends|autokey
+   2.54   76.9   51.0   9.4  0.0060  same-B-S1|angle|item|nearest|nearest|all|autokey
+   2.53   53.1   33.1   6.9  0.0030  thru-A-S2|cells|glyph|nearest|first|all|none
+   2.52   22.6    8.3   4.0  0.0050  same-B-S1|angle|item|nearest|nearest|ends|autokey
+   2.50   85.8   61.0   9.1  0.0090  thru-A-S1|angle|glyph|nearest|first|all|step+
+   2.50   74.7   47.3  10.2  0.0100  same-B-S1|angle|glyph|nearest|nearest|all|autokey
+   2.49   73.6   48.6   9.2  0.0080  thru-A-S1|cells|glyph|first|nearest|all|step+
+   2.48   57.2   35.8   7.6  0.0100  same-X-S2|bar|item|both|nearest|all|autokey
+
+highest excess: same-B-S1|cells|item|nearest|any|all|autokey  3.06
+share of draws whose own best of 9072 variants reaches that excess: 0.4820
+best of variants under the null: median 3.05, 95th 3.61, 99th 3.95
+
+best excess by field:
+  reading: same-A-S1 2.44, same-A-S2 2.39, same-B-S1 3.06, same-B-S2 2.90, same-X-S1 2.25, same-X-S2 2.48, same-Y-S1 2.41, same-Y-S2 2.19, thru-A-S1 2.91, thru-A-S2 2.73, thru-B-S1 2.21, thru-B-S2 2.66, push-ring+ 2.11, push-ring- 2.15, push-row+ 1.27, push-row- 1.44
+  geometry: angle 2.91, cells 3.06, bar 2.84, first17 2.36, places 1.44
+  tokens: item 3.06, glyph 2.91
+  setting: first 2.84, nearest 3.06, both 2.91, - 2.15
+  copy: first 2.91, nearest 2.66, any 3.06
+  unit: all 3.06, ends 3.04, gallows 2.28
+  state: none 2.77, autokey 3.06, step+ 2.84, step- 2.15, ring+ 2.91, ring- 2.59
+
+the 100 variants with the highest excess against 100 wheels dealt anew; the 15 with the highest smaller number:
+  smaller  3.06  excess  3.06  from dealt wheels  3.06 (share of dealt wheels as high 0.00)  same-B-S1|cells|item|nearest|any|all|autokey
+  smaller  2.87  excess  3.04  from dealt wheels  2.87 (share of dealt wheels as high 0.00)  same-B-S1|cells|item|nearest|any|ends|autokey
+  smaller  2.77  excess  2.77  from dealt wheels  4.75 (share of dealt wheels as high 0.00)  same-B-S1|cells|item|nearest|any|all|none
+  smaller  2.50  excess  2.50  from dealt wheels  2.79 (share of dealt wheels as high 0.00)  thru-A-S1|angle|glyph|nearest|first|all|step+
+  smaller  2.50  excess  2.64  from dealt wheels  2.50 (share of dealt wheels as high 0.01)  thru-A-S2|cells|item|first|first|all|autokey
+  smaller  2.42  excess  2.68  from dealt wheels  2.42 (share of dealt wheels as high 0.00)  same-B-S2|bar|item|nearest|any|all|autokey
+  smaller  2.41  excess  2.41  from dealt wheels  3.08 (share of dealt wheels as high 0.00)  same-Y-S1|cells|glyph|nearest|nearest|ends|autokey
+  smaller  2.36  excess  2.36  from dealt wheels  2.67 (share of dealt wheels as high 0.01)  same-A-S1|first17|item|first|first|ends|none
+  smaller  2.36  excess  2.36  from dealt wheels  2.55 (share of dealt wheels as high 0.02)  same-A-S1|first17|item|first|nearest|ends|none
+  smaller  2.36  excess  2.36  from dealt wheels  2.73 (share of dealt wheels as high 0.01)  same-A-S1|first17|item|nearest|first|ends|none
+  smaller  2.36  excess  2.36  from dealt wheels  2.51 (share of dealt wheels as high 0.03)  same-A-S1|first17|item|nearest|nearest|ends|none
+  smaller  2.36  excess  2.36  from dealt wheels  2.93 (share of dealt wheels as high 0.01)  same-A-S1|first17|item|both|first|ends|none
+  smaller  2.36  excess  2.36  from dealt wheels  2.61 (share of dealt wheels as high 0.03)  same-A-S1|first17|item|both|nearest|ends|none
+  smaller  2.32  excess  2.32  from dealt wheels  3.29 (share of dealt wheels as high 0.00)  same-B-S1|cells|item|nearest|first|all|none
+  smaller  2.28  excess  2.28  from dealt wheels  2.39 (share of dealt wheels as high 0.01)  same-Y-S1|cells|item|first|first|gallows|autokey
+
+frozen: same-B-S1|cells|item|nearest|any|all|autokey  excess 3.06, distance from dealt wheels 3.06
+the planted variant same-B-S1|cells|item|nearest|any|all|none: excess 2.77, rank 6 of 9072
+seconds: 86

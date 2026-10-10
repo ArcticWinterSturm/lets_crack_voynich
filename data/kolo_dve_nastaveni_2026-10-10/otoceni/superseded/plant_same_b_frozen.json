@@ -1,0 +1,25 @@
+{
+ "variant": {
+  "reading": "same-B-S1",
+  "geometry": "bar",
+  "tokens": "item",
+  "setting": "nearest",
+  "copy": "any",
+  "unit": "all",
+  "state": "none"
+ },
+ "label": "same-B-S1|bar|item|nearest|any|all|none",
+ "design_excess": 3.760270109710144,
+ "design_real": 118.98285973583066,
+ "design_null_mean": 92.45991868528506,
+ "design_null_sd": 5.809595202962501,
+ "design_share_uncorrected": 0.0,
+ "design_share_best_of_variants": 0.047,
+ "design_top": "same-A-S1|bar|glyph|nearest|first|all|none",
+ "design_top_excess": 4.500562667593036,
+ "design_top_share_best_of_variants": 0.002,
+ "design_share_dealt_wheels": 0.0,
+ "design_distance_from_dealt_wheels": 4.8638250881600005,
+ "variants": 9072,
+ "draws": 1000
+}

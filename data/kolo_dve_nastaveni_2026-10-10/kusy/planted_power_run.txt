@@ -1,0 +1,20 @@
+error 0.10 seed 1: chosen SA:back:D1 (design share a 0.000); held-out score 57, null means a 7.1 b 23.4 c 32.1; shares a 0.00000 b 0.00015 c 0.00035; corrected 0.0224; found False; 23 s
+error 0.10 seed 2: chosen SA:back:D1 (design share a 0.000); held-out score 52, null means a 6.7 b 21.5 c 32.9; shares a 0.00000 b 0.0 c 0.0004; corrected 0.0256; found False; 23 s
+error 0.10 seed 3: chosen SA:back:D1 (design share a 0.000); held-out score 68, null means a 9.1 b 27.6 c 39.3; shares a 0.00000 b 5e-05 c 0.0003; corrected 0.0192; found False; 23 s
+error 0.10 seed 4: chosen SA:back:D1 (design share a 0.000); held-out score 69, null means a 8.7 b 28.0 c 40.5; shares a 0.00000 b 0.0 c 0.0; corrected 0.0000; found True; 23 s
+error 0.10 seed 5: chosen SA:front0:D0 (design share a 0.000); held-out score 65, null means a 11.3 b 65.0 c 65.0; shares a 0.00000 b None c None; corrected 0.0000; found True; 25 s
+error 0.10 seed 6: chosen SA:back:D1 (design share a 0.000); held-out score 72, null means a 9.5 b 30.0 c 40.6; shares a 0.00000 b 0.0 c 0.0001; corrected 0.0064; found True; 22 s
+error 0.10 seed 7: chosen SA:back:D1 (design share a 0.000); held-out score 68, null means a 8.8 b 27.4 c 39.2; shares a 0.00000 b 0.0 c 0.0; corrected 0.0000; found True; 22 s
+error 0.10 seed 8: chosen SA:front0:D0 (design share a 0.000); held-out score 64, null means a 11.1 b 64.0 c 64.0; shares a 0.00000 b None c None; corrected 0.0000; found True; 25 s
+error 0.10: found 5 of 8
+
+error 0.20 seed 1: chosen SA:group:D1 (design share a 0.000); held-out score 28, null means a 8.4 b 14.1 c 22.7; shares a 0.00000 b 0.00815 c 0.02335; corrected 1.0000; found False; 22 s
+error 0.20 seed 2: chosen SA:back:D1 (design share a 0.000); held-out score 59, null means a 8.7 b 23.8 c 37.5; shares a 0.00000 b 0.0 c 0.001; corrected 0.0640; found False; 22 s
+error 0.20 seed 3: chosen SA:front0:D1 (design share a 0.000); held-out score 67, null means a 14.3 b 33.1 c 44.5; shares a 0.00000 b 0.00215 c 0.002; corrected 0.1376; found False; 26 s
+error 0.20 seed 4: chosen SA:group:D0 (design share a 0.000); held-out score 29, null means a 9.1 b 29.0 c 29.0; shares a 0.00000 b None c None; corrected 0.0000; found True; 22 s
+error 0.20 seed 5: chosen SA:back:D1 (design share a 0.000); held-out score 63, null means a 7.9 b 25.6 c 37.6; shares a 0.00000 b 0.0001 c 0.00095; corrected 0.0608; found False; 22 s
+error 0.20 seed 6: chosen SA:back:D1 (design share a 0.000); held-out score 40, null means a 6.0 b 20.1 c 25.2; shares a 0.00000 b 0.00135 c 0.0; corrected 0.0864; found False; 23 s
+error 0.20 seed 7: chosen SA:front0:D0 (design share a 0.000); held-out score 45, null means a 9.3 b 45.0 c 45.0; shares a 0.00000 b None c None; corrected 0.0000; found True; 25 s
+error 0.20 seed 8: chosen SA:group:D0 (design share a 0.000); held-out score 39, null means a 11.7 b 39.0 c 39.0; shares a 0.00000 b None c None; corrected 0.0000; found True; 22 s
+error 0.20: found 3 of 8
+

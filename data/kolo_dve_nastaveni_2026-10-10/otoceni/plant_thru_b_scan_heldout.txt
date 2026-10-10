@@ -1,0 +1,96 @@
+planted leaf plant_thru_b of the grid: thru-B-S1|bar|item|first|first|all|none, errors 0.15, scope all
+     rary    y  pdaiin | oteedy | opchedy | chap | chefchy | shddy | ypches | cholpchd | okedals
+     rary    o  ssshe | kesheo | qosshqcho | oeqs | oeaseo | qoansho | qoschesh | oechesae | qoxeeeaa
+     sals    s  ykshedy | chady | cthdy | qokees | cheeo | okchody | chekeey | chedy | chcthy
+     sals   sh  shdy | qotedy | chdy chedy | qokedal | chcpheor | ykady | dar | qotey | kolar
+      qor    y  qokeody | qokeody | qokeody | qokar | sheky | qokeeody | okedy | kodary
+      qor    d  ylechoo | lanod | oleqod | le | qosh | dlnaeod | 171eod | leoed
+      qor    o  deeaech | oqeacho | cheiino
+     dary    f  tocpheey | dol | kaody | qokeody | qokshy | qopaiin | dair ako das | okyd
+     dary 169v  dsholdaiir | dalky | shky | qoky | shekair | choty | dar okeey shdy | ykol
+    ykeol    x  qocheky | shcthy | dalal | shedy | chetar | sheod | shokaiir | chckhey | dard
+    ykeol  air  shor | sheodal | sholdy | qokshedy | qopchy | qoty | chedaiir | chees | kardy
+     saly    d  qokchey | qokaiir | cheky | daly | daiin | dalshedy | chedy | lkarol | okedy
+     saly   sh  ol | cheeky | daiir | chky | axor | akar sh y | daiin
+     salf    f  dalcheeeky | sheol | dairody | chekchy | shed | ykesho | l | lor | sheorcheal
+     salf    f  dchaiinchqaecl | echaiinaiin | oechdaiindr? | eqcshl | ched | cchiiaiin | daiin | caiind | aeaiindshachr | ry
+     fary    y  shor | shckheody | dalshedy | qokoralshes
+     fary    o  
+   qotesy    d  psheody | cfhol | shofol | okeody | qokaldy | ytarody | shedy | shedy | dair
+   qotesy    s  skaiifsr | deff | defkff | dlefsr | dlafsr | xefsr | dachfr | diiesr | dchqx
+   qotesy    f  tosheo | qokaldy | oky | ol | kcheeky | qoky | dary | okees | oly
+    ykaly    c  todeeey | keody | chdy | keody | shedy | shekeefy | chdy | sheol | shol | kedy | daly
+    ykaly  172  saiir | cheol | kal | sheody | chcthedy | dal | shol | qokeody | chody | kechody
+     doly    x  sshedy | oteedy | ykeeody | sheocthy | olldlshedy | chokeey | chekey | chey
+     doly    t  
+    saiin    o  ysheeod | qoteeod | qotolqoky | chckhedy | shey | dcheol | cheky | cheodor
+    saiin  195  ydaiin | shedy | otchedy | oteochey | tolchedy | lsheody | qokydaiin | otam
+    saiin    l  tcheo | sheor | oteody | lpcheesolar | alkey | otey | ltsholy | shecthy | rol
+    qokal    r  daiin | sheol | qocthedy | qokedy | lchey | qokaly | shcthy | qotal | otchdy
+    qokal    t  qoa | char?y | oneya | qoseya | yaash | ysqych | chea | yny | qoyayii | ldy
+    qolsa    o  dor | aiin | sheeol | lshedy | lchedy | cheedy | shekol | dalol | lodaiin
+    qolsa    x  xr | och | oaqaxl | leely | leiily | qoeealy | ae171xl
+    qolsa    f  dfc | q | qoeeef170 | 170qn170x | 170she170x | aiia170x | aqkf170 | qokol | dkar
+    raral    d  lchey | lkeedy | chety | shekaly | shckhar
+
+held_out: 13 pairs
+  frozen bar|item|any|ends|absolute: bits 208.6, shuffled 183.2 +- 11.4, excess 2.10
+  null (a) share: 0.0150; corrected by the best of 168 scans: 0.3520
+  best scan on these blocks: bar|item|first|ends|relative excess 4.04; share of draws whose best scan is as high: 0.0010
+  best of scans under the null: median 1.83, 99th 3.56
+
+ excess   bits   mean    sd   share  scan
+   4.04  191.3  135.4  13.2  0.0000  bar|item|first|ends|relative
+   3.99  189.8  135.0  13.1  0.0000  cells|item|first|ends|relative
+   3.38  139.0  100.2  10.8  0.0030  row|item|first|ends|relative
+   3.38  139.0  100.2  10.8  0.0030  row|item|any|ends|relative
+   3.35  143.1  104.4  10.8  0.0040  row|glyph|first|ends|relative
+   3.35  143.1  104.4  10.8  0.0040  row|glyph|any|ends|relative
+   3.23  147.1  110.7  10.6  0.0010  first17|item|first|ends|relative
+   3.19  469.9  432.0  11.2  0.0000  quarter|glyph|any|all|absolute
+   3.05  284.3  231.5  16.8  0.0000  bar|item|first|ends|absolute
+   3.05  282.1  229.7  16.7  0.0000  cells|item|first|ends|absolute
+   3.00  240.5  221.5   4.9  0.0000  quarter~|glyph|any|all|absolute
+   2.75  212.5  176.6  12.5  0.0020  first17|item|first|ends|absolute
+   2.65  345.5  325.2   6.5  0.0010  quarter~|item|first|all|absolute
+   2.64  626.9  591.2  12.9  0.0070  quarter~|glyph|first|all|absolute
+   2.58  229.4  182.0  18.0  0.0180  cells|glyph|first|ends|relative
+   2.55  158.5  131.3   9.9  0.0050  quarter|item|first|ends|relative
+   2.45  706.8  654.3  21.0  0.0060  cells|glyph|any|all|absolute
+   2.44  506.2  474.4  12.4  0.0110  quarter~|glyph|first|all|relative
+   2.37  105.1   85.3   7.4  0.0090  row~|item|first|ends|relative
+   2.37  105.1   85.3   7.4  0.0090  row~|item|any|ends|relative
+
+best distance pair by pair, scan bar|item|any|ends|absolute (period 36):
+     sals    s/sh   distance   0  bits   28.3  (all placings of the lower cells, mean at this distance   19.1)
+     dary    f/169v distance   0  bits   17.5  (all placings of the lower cells, mean at this distance   14.5)
+    ykeol    x/air  distance  13  bits   10.3  (all placings of the lower cells, mean at this distance    5.6)
+     saly    d/sh   distance   5  bits    9.2  (all placings of the lower cells, mean at this distance    9.1)
+     salf    f/f    distance  29  bits   10.4  (all placings of the lower cells, mean at this distance    4.2)
+   qotesy    d/s    distance  28  bits   19.7  (all placings of the lower cells, mean at this distance   10.8)
+   qotesy    s/f    distance  17  bits   13.9  (all placings of the lower cells, mean at this distance    8.9)
+    ykaly    c/172  distance   0  bits   15.9  (all placings of the lower cells, mean at this distance   21.3)
+    saiin    o/195  distance   0  bits   15.9  (all placings of the lower cells, mean at this distance   14.1)
+    saiin  195/l    distance   0  bits   15.9  (all placings of the lower cells, mean at this distance   17.5)
+    qokal    r/t    distance  11  bits    9.7  (all placings of the lower cells, mean at this distance    3.9)
+    qolsa    o/x    distance   0  bits   26.3  (all placings of the lower cells, mean at this distance    8.5)
+    qolsa    x/f    distance   5  bits   15.6  (all placings of the lower cells, mean at this distance    3.0)
+
+held_out_transcript: 4 pairs
+  frozen bar|item|any|ends|absolute: bits 65.2, shuffled 59.4 +- 6.5, excess 0.76
+  null (a) share: 0.1920; corrected by the best of 168 scans: 0.9670
+  best scan on these blocks: quarter|glyph|any|all|absolute excess 1.67; share of draws whose best scan is as high: 0.5100
+  best of scans under the null: median 1.68, 99th 3.41
+
+held_out_project: 9 pairs
+  frozen bar|item|any|ends|absolute: bits 143.3, shuffled 123.8 +- 9.5, excess 1.90
+  null (a) share: 0.0270; corrected by the best of 168 scans: 0.4290
+  best scan on these blocks: bar|item|first|ends|relative excess 4.31; share of draws whose best scan is as high: 0.0020
+  best of scans under the null: median 1.79, 99th 3.62
+
+null (c) wheel dealt anew, 500 draws:
+  bits at the best distances: real 208.6, draws 215.1 +- 7.2, share at least as high 1.0000
+  excess over shuffled cells: real 2.36, draws 2.44 +- 0.44, share at least as high 0.3640
+
+worst null share, uncorrected: 1.0000; with (a) corrected for the scans: 1.0000; found: False
+seconds: 15

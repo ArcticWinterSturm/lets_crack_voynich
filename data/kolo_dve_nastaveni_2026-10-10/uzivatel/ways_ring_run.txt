@@ -1,0 +1,18 @@
+== way J, design (rary, qor); 500 draws
+   J/plain    score of the second lines   2.60 over 4 pairs   null a: mean   2.45 share 0.318   null c: mean   2.43 share 0.310
+   J/rarity   score of the second lines   4.04 over 4 pairs   null a: mean   4.25 share 0.746   null c: mean   5.75 share 0.978
+== way J, held-out (all other blocks); 500 draws
+   J/plain    score of the second lines  13.85 over 16 pairs   null a: mean  14.60 share 0.922   null c: mean  14.19 share 0.636
+   J/rarity   score of the second lines  31.39 over 16 pairs   null a: mean  30.61 share 0.280   null c: mean  30.40 share 0.336
+
+== way K, block rary only
+
+K/angle: 1 hits of 18 words
+   y: pdaiin<172  oteedy<l  opchedy<v  chap<k  chefchy<169+f  shddy<r?  ypches<171  cholpchd<c  okedals<d
+   o: sair<d  shekey<v  qokeedar<m  okal<169  okedy<r?+t  qokeedy<171  qokal<c+y  okedy<o*  qokshd<v
+   share of two random turns with as many hits: 0.896; of two other signs of the row: 0.877
+
+K/count: 1 hits of 18 words
+   y: pdaiin<y  oteedy<172  opchedy<d  chap<v  chefchy<f+k  shddy<t  ypches<170+y*  cholpchd<172  okedals<d
+   o: sair<o  shekey<d  qokeedar<x  okal<m  okedy<169+r?  qokeedy<171  qokal<c+o  okedy<d  qokshd<x
+   share of two random turns with as many hits: 0.859; of two other signs of the row: 0.841

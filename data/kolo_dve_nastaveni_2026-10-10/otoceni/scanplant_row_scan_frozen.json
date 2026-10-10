@@ -1,0 +1,14 @@
+{
+ "scan": {
+  "system": "row",
+  "tokens": "item",
+  "copy": "first",
+  "unit": "all",
+  "frame": "absolute"
+ },
+ "label": "row|item|first|all|absolute",
+ "design_excess": 5.52566363740133,
+ "design_share_uncorrected": 0.0,
+ "design_share_best_of_scans": 0.0,
+ "scans": 168
+}

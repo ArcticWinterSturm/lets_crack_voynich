@@ -1,0 +1,50 @@
+variants: 3608; blocks: 12; column shuffles: 400
+      best-of-variants share: with the sign 0.2120, ZERO 0.2843
+      A2/3 | first_in | merge 0 | bench 0                        common  20  shuffle mean  17.37  share 0.0025  distance  2.83
+      A4/1 | first_in_after_start | merge 1 | bench 0            common  31  shuffle mean  27.80  share 0.0050  distance  2.80
+      A2/3 | first_in | merge 1 | bench 0                        common  21  shuffle mean  18.46  share 0.0075  distance  2.55
+      SIGN-/R4D | first_in_after_start | merge 0 | bench 0       common  20  shuffle mean  17.57  share 0.0125  distance  2.54
+      A2/2 | first_in | merge 0 | bench 0                        common  17  shuffle mean  14.71  share 0.0175  distance  2.46
+      A1/1 | first_in | merge 0 | bench 0                        common  20  shuffle mean  17.96  share 0.0200  distance  2.34
+      A1/3 | first_in_after_start | merge 0 | bench 0            common  20  shuffle mean  17.94  share 0.0249  distance  2.44
+      A4/1 | first_in_after_start | merge 1 | bench 2            common  28  shuffle mean  25.49  share 0.0249  distance  2.28
+
+CONTROL: planted leaves with one group dropped from every line but the first; 200 shuffles
+   PLANT G4/0 | after_e | merge 1 | bench 0: column by column 75 before the drop, 42 after
+      best-of-variants share: with the sign 0.0050, ZERO 0.8706
+      G4/0 | after_e | merge 1 | bench 0                         common  67  shuffle mean  51.69  share 0.0050  distance  7.06
+      G4/0 | after_e | merge 1 | bench 1                         common  68  shuffle mean  52.69  share 0.0050  distance  7.06
+      G4/0 | after_e | merge 1 | bench 2                         common  67  shuffle mean  51.69  share 0.0050  distance  7.06
+      the planted variant stands at place 1 of 3608 with share 0.0050
+   PLANT SIGN-/R4P36 | unit_last | merge 1 | bench 2: column by column 66 before the drop, 39 after
+      best-of-variants share: with the sign 0.0050, ZERO 0.5473
+      SIGN-/R4Q | unit_last | merge 0 | bench 2                  common  61  shuffle mean  48.86  share 0.0050  distance  5.39
+      SIGN-/R4Q | unit_last | merge 1 | bench 2                  common  61  shuffle mean  48.86  share 0.0050  distance  5.39
+      G1 | unit_last | merge 0 | bench 2                         common  61  shuffle mean  48.86  share 0.0050  distance  5.39
+      the planted variant stands at place 13 of 3608 with share 0.0050
+   PLANT A2/1 | second | merge 0 | bench 2: column by column 77 before the drop, 48 after
+      best-of-variants share: with the sign 0.0050, ZERO 0.3433
+      A2/1 | second | merge 0 | bench 2                          common  68  shuffle mean  51.51  share 0.0050  distance  7.99
+      A2/1 | second | merge 0 | bench 0                          common  64  shuffle mean  48.30  share 0.0050  distance  7.82
+      A2/1 | second | merge 0 | bench 1                          common  65  shuffle mean  49.38  share 0.0050  distance  7.43
+      the planted variant stands at place 1 of 3608 with share 0.0050
+   PLANT A2/2 | after_e | merge 1 | bench 0: column by column 73 before the drop, 33 after
+      best-of-variants share: with the sign 0.0050, ZERO 0.7313
+      A2/2 | after_e | merge 1 | bench 0                         common  65  shuffle mean  47.62  share 0.0050  distance  7.98
+      A2/2 | after_e | merge 1 | bench 1                         common  65  shuffle mean  47.62  share 0.0050  distance  7.98
+      A2/2 | after_e | merge 1 | bench 2                         common  65  shuffle mean  47.62  share 0.0050  distance  7.98
+      the planted variant stands at place 1 of 3608 with share 0.0050
+   PLANT G4/1 | after_gallows | merge 0 | bench 1: column by column 81 before the drop, 42 after
+      best-of-variants share: with the sign 0.0050, ZERO 0.0149
+      G4/1 | after_gallows | merge 0 | bench 1                   common  73  shuffle mean  54.80  share 0.0050  distance  8.00
+      G4/2 | after_gallows | merge 0 | bench 1                   common  71  shuffle mean  53.61  share 0.0050  distance  7.40
+      G4/1 | after_gallows | merge 1 | bench 1                   common  64  shuffle mean  49.84  share 0.0050  distance  7.12
+      the planted variant stands at place 1 of 3608 with share 0.0050
+   PLANT A4/3 | before_e | merge 1 | bench 2: column by column 72 before the drop, 35 after
+      best-of-variants share: with the sign 0.0050, ZERO 0.8010
+      A4/3 | before_e | merge 1 | bench 1                        common  66  shuffle mean  49.67  share 0.0050  distance  6.78
+      A4/1 | before_e | merge 1 | bench 1                        common  61  shuffle mean  46.89  share 0.0050  distance  6.59
+      A4/3 | before_e | merge 1 | bench 0                        common  64  shuffle mean  48.21  share 0.0050  distance  6.55
+      the planted variant stands at place 4 of 3608 with share 0.0050
+
+196 s

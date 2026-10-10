@@ -1,0 +1,14 @@
+Frozen 2026-10-10T03:54:16, before any held-out line was scored.
+
+Design blocks rary and qor (lines f66r.50, 51, 54, 55, 56), 1000 draws per null:
+  F1 copy          score 50.5   null c 0.091   null a 0.037
+  F2 sign          score 39.0   null c 0.023   null b 0.822
+  F3 block sum     score 52.0   null c 0.002   null a 0.178
+  F3 block least   score 14.8   null c 0.240   null a 0.605
+  F4 learned       score 92.4   null c 0.001 (in sample)   null b 0.207   prior alone null c 0.313
+
+No procedure passes all its nulls on the design blocks. Chosen as best by its worst null share: F1 copy
+(ring 3 or ring 1, either direction, likeness L1 strict, SKIP 0.75). F2, F3 (sum, least) and F4 are run on
+the held-out blocks as they stand in zdroj_frozen.py; five statistics, so held-out shares are multiplied by 5.
+Line f66r.63 was named in the task as a known stretch of ring 3: held-out numbers are given with and without it.
+Variants tried in design: 186 (design_first_look) + 45 (design_rules) + 71 (design_more) + 5 (zdroj_frozen design) = 307.

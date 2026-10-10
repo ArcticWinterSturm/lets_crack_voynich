@@ -1,0 +1,10 @@
+G4/2 | penult | merge 0 | bench 1             design   by hand   4  packing.score   4
+G4/2 | penult | merge 0 | bench 1             held-out by hand   6  packing.score   6
+SIGN-/R4Q | penult | merge 0 | bench 1        design   by hand   3  packing.score   3
+SIGN-/R4Q | penult | merge 0 | bench 1        held-out by hand   8  packing.score   8
+PAIR+/R4Q | first | merge 0 | bench 1         design   by hand   3  packing.score   3
+PAIR+/R4Q | first | merge 0 | bench 1         held-out by hand   7  packing.score   7
+ZERO | after_e | merge 0 | bench 0            design   by hand   7  packing.score   7
+ZERO | after_e | merge 0 | bench 0            held-out by hand  17  packing.score  17
+
+ZERO | after_e on the held-out blocks: shuffle mean by hand 10.86 (heldout_run.txt gives 10.82)

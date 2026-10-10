@@ -1,0 +1,91 @@
+writing mode: first; the search reads by first occurrence(s), 53 variants
+planted way A/last/out/count; pool of 986 word forms; 10 synthetic leaves; 300 draws per null; slips 15%
+leaf 1: words written by the way 136, slips 26, no word fitted 7, line cannot be set 96 (wrong or unset 49%)
+   design: best A/last/out/count agree 15 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 1 of 53
+   held-out, frozen A/last/out/count: agree 31 of 93, shares a 0.003 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 31 of 93, shares a 0.003 b 0.000 c 0.000
+   held-out, test without the wheel (co-repeats of the last sign): 71, null a share 0.829
+leaf 2: words written by the way 144, slips 22, no word fitted 3, line cannot be set 96 (wrong or unset 46%)
+   design: best A/last/out/count agree 16 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 1 of 53
+   held-out, frozen A/last/out/count: agree 33 of 94, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 33 of 94, shares a 0.000 b 0.000 c 0.000
+   held-out, test without the wheel (co-repeats of the last sign): 84, null a share 0.046
+leaf 3: words written by the way 137, slips 32, no word fitted 0, line cannot be set 96 (wrong or unset 48%)
+   design: best F/last/out/count agree 16 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 2 of 53
+   held-out, frozen F/last/out/count: agree 32 of 92, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 32 of 92, shares a 0.000 b 0.000 c 0.000
+   held-out, test without the wheel (co-repeats of the last sign): 58, null a share 0.074
+leaf 4: words written by the way 149, slips 20, no word fitted 0, line cannot be set 96 (wrong or unset 44%)
+   design: best A/last/out/count agree 17 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 1 of 53
+   held-out, frozen A/last/out/count: agree 41 of 94, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 41 of 94, shares a 0.000 b 0.000 c 0.000
+   held-out, test without the wheel (co-repeats of the last sign): 101, null a share 0.077
+leaf 5: words written by the way 139, slips 28, no word fitted 2, line cannot be set 96 (wrong or unset 48%)
+   design: best F/last/out/count agree 14 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 2 of 53
+   held-out, frozen F/last/out/count: agree 33 of 92, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 33 of 92, shares a 0.000 b 0.000 c 0.000
+   held-out, test without the wheel (co-repeats of the last sign): 70, null a share 0.184
+leaf 6: words written by the way 145, slips 21, no word fitted 3, line cannot be set 96 (wrong or unset 45%)
+   design: best A/last/out/count agree 22 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 1 of 53
+   held-out, frozen A/last/out/count: agree 40 of 92, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 40 of 92, shares a 0.000 b 0.000 c 0.000
+   held-out, test without the wheel (co-repeats of the last sign): 69, null a share 0.000
+leaf 7: words written by the way 145, slips 22, no word fitted 2, line cannot be set 96 (wrong or unset 45%)
+   design: best A/last/out/count agree 15 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 1 of 53
+   held-out, frozen A/last/out/count: agree 36 of 92, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 36 of 92, shares a 0.000 b 0.000 c 0.000
+   held-out, test without the wheel (co-repeats of the last sign): 84, null a share 0.154
+leaf 8: words written by the way 147, slips 20, no word fitted 2, line cannot be set 96 (wrong or unset 45%)
+   design: best F/last/out/count agree 17 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 2 of 53
+   held-out, frozen F/last/out/count: agree 39 of 92, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 39 of 92, shares a 0.000 b 0.000 c 0.000
+   held-out, test without the wheel (co-repeats of the last sign): 82, null a share 0.003
+leaf 9: words written by the way 148, slips 18, no word fitted 3, line cannot be set 96 (wrong or unset 44%)
+   design: best A/last/out/count agree 19 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 1 of 53
+   held-out, frozen A/last/out/count: agree 38 of 90, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 38 of 90, shares a 0.000 b 0.000 c 0.000
+   held-out, test without the wheel (co-repeats of the last sign): 119, null a share 0.238
+leaf 10: words written by the way 147, slips 21, no word fitted 1, line cannot be set 96 (wrong or unset 45%)
+   design: best A/last/out/count agree 18 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 1 of 53
+   held-out, frozen A/last/out/count: agree 40 of 90, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 40 of 90, shares a 0.000 b 0.000 c 0.000
+   held-out, test without the wheel (co-repeats of the last sign): 79, null a share 0.000
+found (the frozen variant has all three held-out shares at most 0.01): 10 of 10; of these with the planted way, sign and direction: 7
+
+writing mode: first; the search reads by first occurrence(s), 53 variants
+planted way C/last/out/count; pool of 986 word forms; 6 synthetic leaves; 300 draws per null; slips 15%
+leaf 1: words written by the way 60, slips 21, no word fitted 52, line cannot be set 132 (wrong or unset 77%)
+   design: best A/last/out/count agree 4 of 23, shares a 0.153 b 0.063 c 0.010; the planted variant ranks 3 of 53
+   held-out, frozen A/last/out/count: agree 7 of 92, shares a 0.318 b 0.384 c 0.066 -> not found
+   held-out, the planted variant itself: agree 22 of 127, shares a 0.193 b 0.047 c 0.283
+   held-out, test without the wheel (co-repeats of the last sign): 36, null a share 0.461
+leaf 2: words written by the way 58, slips 21, no word fitted 54, line cannot be set 132 (wrong or unset 78%)
+   design: best F/last/out/count agree 4 of 23, shares a 0.027 b 0.017 c 0.000; the planted variant ranks 3 of 53
+   held-out, frozen F/last/out/count: agree 8 of 91, shares a 0.462 b 0.348 c 0.043 -> not found
+   held-out, the planted variant itself: agree 33 of 126, shares a 0.039 b 0.001 c 0.021
+   held-out, test without the wheel (co-repeats of the last sign): 46, null a share 0.259
+leaf 3: words written by the way 68, slips 17, no word fitted 48, line cannot be set 132 (wrong or unset 74%)
+   design: best C/last/out/count agree 10 of 23, shares a 0.000 b 0.000 c 0.007; the planted variant ranks 1 of 53
+   held-out, frozen C/last/out/count: agree 35 of 131, shares a 0.189 b 0.000 c 0.039 -> not found
+   held-out, the planted variant itself: agree 35 of 131, shares a 0.188 b 0.001 c 0.038
+   held-out, test without the wheel (co-repeats of the last sign): 55, null a share 0.353
+leaf 4: words written by the way 65, slips 17, no word fitted 51, line cannot be set 132 (wrong or unset 75%)
+   design: best C/last/out/count agree 10 of 23, shares a 0.007 b 0.000 c 0.000; the planted variant ranks 1 of 53
+   held-out, frozen C/last/out/count: agree 38 of 130, shares a 0.002 b 0.003 c 0.118 -> not found
+   held-out, the planted variant itself: agree 38 of 130, shares a 0.002 b 0.001 c 0.110
+   held-out, test without the wheel (co-repeats of the last sign): 40, null a share 0.176
+leaf 5: words written by the way 57, slips 17, no word fitted 59, line cannot be set 132 (wrong or unset 78%)
+   design: best C/last/out/count agree 7 of 23, shares a 0.053 b 0.123 c 0.080; the planted variant ranks 1 of 53
+   held-out, frozen C/last/out/count: agree 36 of 126, shares a 0.023 b 0.007 c 0.013 -> not found
+   held-out, the planted variant itself: agree 36 of 126, shares a 0.030 b 0.002 c 0.007
+   held-out, test without the wheel (co-repeats of the last sign): 31, null a share 0.974
+leaf 6: words written by the way 65, slips 16, no word fitted 52, line cannot be set 132 (wrong or unset 75%)
+   design: best A/last/out/count agree 6 of 23, shares a 0.003 b 0.007 c 0.000; the planted variant ranks 3 of 53
+   held-out, frozen A/last/out/count: agree 13 of 94, shares a 0.011 b 0.114 c 0.017 -> not found
+   held-out, the planted variant itself: agree 30 of 130, shares a 0.173 b 0.006 c 0.018
+   held-out, test without the wheel (co-repeats of the last sign): 73, null a share 0.024
+found (the frozen variant has all three held-out shares at most 0.01): 0 of 6; of these with the planted way, sign and direction: 0
+
+real	2m23,044s
+user	2m22,926s
+sys	0m0,069s

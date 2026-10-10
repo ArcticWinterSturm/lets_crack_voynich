@@ -1,0 +1,27 @@
+ring1 and ring3 (the start of ring3 stands -2.6 deg from the start of ring1)
+  cut into 2 equal-count parts: matching cuts  0.65 deg apart on average; other orders: mean 13.53, as close or closer in 0.0292
+  cut into 3 equal-count parts: matching cuts  6.17 deg apart on average; other orders: mean 13.10, as close or closer in 0.1830
+  cut into 4 equal-count parts: matching cuts  1.32 deg apart on average; other orders: mean 12.23, as close or closer in 0.0014
+  cut into 5 equal-count parts: matching cuts  6.21 deg apart on average; other orders: mean 12.15, as close or closer in 0.1322
+  cut into 6 equal-count parts: matching cuts  5.36 deg apart on average; other orders: mean 12.19, as close or closer in 0.0650
+  cut into 7 equal-count parts: matching cuts  5.17 deg apart on average; other orders: mean 11.95, as close or closer in 0.0390
+  cut into 8 equal-count parts: matching cuts  2.85 deg apart on average; other orders: mean 11.87, as close or closer in 0.0010
+  largest gap between the running shares of items: 0.057; other orders: mean 0.092, as small or smaller in 0.0374
+ring1 and ring4 (the start of ring4 stands -9.3 deg from the start of ring1)
+  cut into 2 equal-count parts: matching cuts 36.00 deg apart on average; other orders: mean 17.79, as close or closer in 0.8940
+  cut into 3 equal-count parts: matching cuts 34.40 deg apart on average; other orders: mean 15.94, as close or closer in 0.9594
+  cut into 4 equal-count parts: matching cuts 38.48 deg apart on average; other orders: mean 16.30, as close or closer in 0.9766
+  cut into 5 equal-count parts: matching cuts 42.70 deg apart on average; other orders: mean 18.38, as close or closer in 0.9770
+  cut into 6 equal-count parts: matching cuts 29.44 deg apart on average; other orders: mean 15.58, as close or closer in 0.9424
+  cut into 7 equal-count parts: matching cuts 36.27 deg apart on average; other orders: mean 18.10, as close or closer in 0.9512
+  cut into 8 equal-count parts: matching cuts 31.25 deg apart on average; other orders: mean 15.60, as close or closer in 0.9538
+  largest gap between the running shares of items: 0.192; other orders: mean 0.114, as small or smaller in 0.9804
+ring3 and ring4 (the start of ring4 stands -6.7 deg from the start of ring3)
+  cut into 2 equal-count parts: matching cuts 36.65 deg apart on average; other orders: mean 17.87, as close or closer in 0.8924
+  cut into 3 equal-count parts: matching cuts 39.52 deg apart on average; other orders: mean 17.43, as close or closer in 0.9708
+  cut into 4 equal-count parts: matching cuts 38.00 deg apart on average; other orders: mean 16.39, as close or closer in 0.9752
+  cut into 5 equal-count parts: matching cuts 40.49 deg apart on average; other orders: mean 18.45, as close or closer in 0.9696
+  cut into 6 equal-count parts: matching cuts 28.86 deg apart on average; other orders: mean 16.61, as close or closer in 0.9194
+  cut into 7 equal-count parts: matching cuts 33.77 deg apart on average; other orders: mean 18.06, as close or closer in 0.9330
+  cut into 8 equal-count parts: matching cuts 33.27 deg apart on average; other orders: mean 15.99, as close or closer in 0.9676
+  largest gap between the running shares of items: 0.162; other orders: mean 0.112, as small or smaller in 0.9264

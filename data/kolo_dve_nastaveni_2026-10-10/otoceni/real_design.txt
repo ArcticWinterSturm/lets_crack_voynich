@@ -1,0 +1,62 @@
+design pairs: [('rary', 'y', 'o'), ('qor', 'y', 'd'), ('qor', 'd', 'o')]
+variants: 9072; with any agreement possible here: 8008; draws of null (a): 1000
+
+ excess   bits   mean    sd   share  variant
+   2.72  109.8   80.9   9.8  0.0040  thru-B-S1|angle|glyph|both|nearest|all|step+
+   2.67   58.8   35.9   7.6  0.0020  thru-B-S1|angle|item|both|nearest|all|step+
+   2.65   57.2   35.3   7.3  0.0010  thru-A-S1|cells|glyph|first|nearest|all|step+
+   2.51   67.9   47.1   7.3  0.0090  thru-B-S1|bar|item|nearest|first|all|step-
+   2.51   58.8   34.6   8.8  0.0030  thru-B-S2|angle|item|nearest|nearest|all|ring-
+   2.46   56.0   33.5   8.2  0.0050  same-B-S1|first17|glyph|both|first|all|autokey
+   2.46   56.0   33.5   8.2  0.0050  same-B-S1|first17|glyph|both|nearest|all|autokey
+   2.46   56.0   33.5   8.2  0.0050  same-B-S1|first17|glyph|both|any|all|autokey
+   2.45   81.7   60.4   7.7  0.0090  thru-A-S2|bar|glyph|first|nearest|all|ring+
+   2.39   73.6   52.1   8.1  0.0030  thru-A-S2|cells|item|both|first|all|step-
+   2.36   69.5   49.6   7.4  0.0070  thru-A-S2|first17|glyph|first|nearest|all|step+
+   2.36   69.5   49.6   7.4  0.0070  thru-A-S2|first17|glyph|first|nearest|all|ring+
+   2.36   69.5   49.6   7.4  0.0070  thru-A-S2|first17|glyph|nearest|nearest|all|step+
+   2.36   69.5   49.6   7.4  0.0070  thru-A-S2|first17|glyph|nearest|nearest|all|ring+
+   2.36   69.5   49.6   7.4  0.0070  thru-A-S2|first17|glyph|both|nearest|all|step+
+   2.36   69.5   49.6   7.4  0.0070  thru-A-S2|first17|glyph|both|nearest|all|ring+
+   2.33   72.4   52.8   7.4  0.0040  thru-B-S2|angle|item|first|first|all|ring+
+   2.25   52.7   32.9   7.8  0.0160  same-B-S1|bar|glyph|nearest|nearest|all|autokey
+   2.23   79.1   57.3   8.9  0.0140  thru-B-S2|bar|glyph|first|first|all|ring+
+   2.22   63.3   47.0   6.2  0.0060  thru-B-S1|bar|item|first|first|all|step-
+   2.22   63.3   47.0   6.2  0.0060  thru-B-S1|bar|item|both|first|all|step-
+   2.22   57.2   39.2   7.1  0.0140  same-X-S1|angle|item|first|nearest|all|autokey
+   2.19   69.5   51.0   7.4  0.0070  thru-A-S2|first17|glyph|first|any|all|step+
+   2.19   69.5   51.0   7.4  0.0070  thru-A-S2|first17|glyph|first|any|all|ring+
+   2.19   69.5   51.0   7.4  0.0070  thru-A-S2|first17|glyph|nearest|any|all|step+
+
+highest excess: thru-B-S1|angle|glyph|both|nearest|all|step+  2.72
+share of draws whose own best of 9072 variants reaches that excess: 0.6070
+best of variants under the null: median 2.80, 95th 3.37, 99th 3.62
+
+best excess by field:
+  reading: same-A-S1 1.99, same-A-S2 1.55, same-B-S1 2.46, same-B-S2 1.71, same-X-S1 2.22, same-X-S2 2.11, same-Y-S1 1.98, same-Y-S2 1.67, thru-A-S1 2.65, thru-A-S2 2.45, thru-B-S1 2.72, thru-B-S2 2.51, push-ring+ 1.23, push-ring- 1.42, push-row+ 0.90, push-row- 1.48
+  geometry: angle 2.72, cells 2.65, bar 2.51, first17 2.46, places 1.48
+  tokens: item 2.67, glyph 2.72
+  setting: first 2.65, nearest 2.51, both 2.72, - 1.48
+  copy: first 2.51, nearest 2.72, any 2.46
+  unit: all 2.72, ends 1.95, gallows 1.61
+  state: none 1.76, autokey 2.46, step+ 2.72, step- 2.51, ring+ 2.45, ring- 2.51
+
+the 100 variants with the highest excess against 100 wheels dealt anew; the 15 with the highest smaller number:
+  smaller  2.38  excess  2.39  from dealt wheels  2.38 (share of dealt wheels as high 0.01)  thru-A-S2|cells|item|both|first|all|step-
+  smaller  2.14  excess  2.14  from dealt wheels  2.65 (share of dealt wheels as high 0.00)  thru-A-S1|cells|item|both|nearest|all|step-
+  smaller  2.11  excess  2.11  from dealt wheels  2.91 (share of dealt wheels as high 0.00)  same-X-S2|cells|glyph|first|nearest|all|autokey
+  smaller  2.06  excess  2.06  from dealt wheels  2.09 (share of dealt wheels as high 0.03)  same-X-S2|bar|glyph|first|nearest|all|autokey
+  smaller  2.05  excess  2.33  from dealt wheels  2.05 (share of dealt wheels as high 0.02)  thru-B-S2|angle|item|first|first|all|ring+
+  smaller  2.02  excess  2.22  from dealt wheels  2.02 (share of dealt wheels as high 0.03)  same-X-S1|angle|item|first|nearest|all|autokey
+  smaller  1.94  excess  1.94  from dealt wheels  2.22 (share of dealt wheels as high 0.02)  thru-A-S2|cells|item|nearest|first|all|step-
+  smaller  1.89  excess  1.89  from dealt wheels  1.95 (share of dealt wheels as high 0.04)  thru-A-S1|cells|item|first|nearest|all|step-
+  smaller  1.86  excess  1.88  from dealt wheels  1.86 (share of dealt wheels as high 0.03)  thru-B-S2|cells|glyph|first|first|ends|step+
+  smaller  1.86  excess  2.06  from dealt wheels  1.86 (share of dealt wheels as high 0.04)  thru-A-S1|cells|item|nearest|nearest|all|step-
+  smaller  1.82  excess  2.72  from dealt wheels  1.82 (share of dealt wheels as high 0.04)  thru-B-S1|angle|glyph|both|nearest|all|step+
+  smaller  1.82  excess  1.82  from dealt wheels  2.50 (share of dealt wheels as high 0.00)  thru-A-S2|angle|item|nearest|any|all|step+
+  smaller  1.82  excess  1.82  from dealt wheels  1.95 (share of dealt wheels as high 0.03)  thru-B-S2|bar|glyph|first|first|ends|ring+
+  smaller  1.76  excess  1.76  from dealt wheels  1.84 (share of dealt wheels as high 0.06)  same-X-S1|cells|glyph|both|nearest|all|none
+  smaller  1.76  excess  1.95  from dealt wheels  1.76 (share of dealt wheels as high 0.06)  thru-A-S2|angle|glyph|first|nearest|all|ring+
+
+frozen: thru-A-S2|cells|item|both|first|all|step-  excess 2.39, distance from dealt wheels 2.38
+seconds: 56

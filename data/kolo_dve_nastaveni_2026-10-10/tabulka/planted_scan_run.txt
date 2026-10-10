@@ -1,0 +1,10 @@
+  planted A/ring1/cutB/own/turn2/step0/floor0.6/word leaf 0: lowest share 0.0000 (A/ring1/cutB/own/turn2/step0/floor0.6/word); best-of-variants share 0.0000
+  planted A/ring1/cutB/own/turn2/step0/floor0.6/word leaf 1: lowest share 0.0000 (A/ring1/cutB/own/turn2/step0/floor0.6/word); best-of-variants share 0.0000
+  planted A/ring1/cutB/own/turn2/step0/floor0.6/word leaf 2: lowest share 0.0000 (A/ring1/cutB/own/turn2/step0/floor0.6/word); best-of-variants share 0.0000
+  planted Q/ring1/cutN/r4/turn0/step0/floor0.6/word leaf 0: lowest share 0.0000 (S/ring1/cutN/r4/turn0/step1/floor0.6/word); best-of-variants share 0.0000
+  planted Q/ring1/cutN/r4/turn0/step0/floor0.6/word leaf 1: lowest share 0.0000 (S/ring1/cutN/r4/turn0/step1/floor0.6/word); best-of-variants share 0.0000
+  planted Q/ring1/cutN/r4/turn0/step0/floor0.6/word leaf 2: lowest share 0.0000 (S/ring1/cutN/r4/turn0/step1/floor0.6/word); best-of-variants share 0.0000
+  planted S/ring3/cutN/own/turn0/step1/floor0.6/word leaf 0: lowest share 0.0000 (S/ring3/cutN/own/turn0/step1/floor0.6/word); best-of-variants share 0.0000
+  planted S/ring3/cutN/own/turn0/step1/floor0.6/word leaf 1: lowest share 0.0000 (S/ring3/cutN/own/turn0/step1/floor0.6/word); best-of-variants share 0.0000
+  planted S/ring3/cutN/own/turn0/step1/floor0.6/word leaf 2: lowest share 0.0000 (S/ring3/cutN/own/turn0/step1/floor0.6/word); best-of-variants share 0.0000
+whole-leaf scan sees 9 of 9 of these planted leaves (best-of-variants share at most 0.01)

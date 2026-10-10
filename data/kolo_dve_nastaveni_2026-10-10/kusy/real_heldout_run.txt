@@ -1,0 +1,99 @@
+REAL leaf: lines f66r.50-62 from the transcript of RemoteFox, the other blocks from the project reading
+
+blocks and shifts (None: a sign is not on the ring)
+   rary    design    y > o    columns  9   D1 3  D2 24  D3 25  D4 3  D5 7
+   sals              s > sh   columns  9   D1 None  D2 None  D3 None  D4 None  D5 None
+   qor     design    y > d    columns  8   D1 5  D2 30  D3 31  D4 3  D5 4
+   qor     design    y > o    columns  3   D1 3  D2 24  D3 25  D4 3  D5 7
+   qor     design    d > o    columns  3   D1 15  D2 29  D3 30  D4 0  D5 3
+   dary              f > 169  columns 10   D1 1  D2 None  D3 None  D4 None  D5 None
+   ykeol             x > air  columns  9   D1 None  D2 None  D3 None  D4 None  D5 None
+   saly              d > sh   columns  7   D1 None  D2 None  D3 None  D4 None  D5 None
+   salf              f > f    columns  9   D1 0  D2 0  D3 0  D4 0  D5 0
+   qotesy            d > s    columns  9   D1 None  D2 4  D3 4  D4 1  D5 4
+   qotesy            d > f    columns  9   D1 6  D2 3  D3 3  D4 1  D5 3
+   qotesy            s > f    columns  9   D1 None  D2 34  D3 35  D4 0  D5 8
+   ykaly             c > 172  columns 10   D1 1  D2 None  D3 None  D4 None  D5 None
+   saiin             o > 195  columns  8   D1 None  D2 None  D3 None  D4 None  D5 None
+   saiin             o > l    columns  8   D1 1  D2 2  D3 2  D4 0  D5 2
+   saiin           195 > l    columns  8   D1 None  D2 None  D3 None  D4 None  D5 None
+   qokal             r > t    columns  9   D1 7  D2 19  D3 19  D4 2  D5 1
+   qolsa             o > x    columns  7   D1 5  D2 14  D3 14  D4 1  D5 5
+   qolsa             o > p    columns  9   D1 8  D2 9  D3 9  D4 1  D5 0
+   qolsa             x > p    columns  7   D1 3  D2 30  D3 31  D4 0  D5 4
+   DL:back:D1: best placings of the design 5; held-out columns predicted 3, right 0
+   DL:back:D3: best placings of the design 5; held-out columns predicted 3, right 0
+   DL:front0:D1: best placings of the design 2; held-out columns predicted 17, right 1
+   DL:front0:D3: best placings of the design 3; held-out columns predicted 14, right 0
+
+HELD-OUT (design blocks kept as known text): 137 held-out columns of pairs of lines; 1000 draws of every null (500 for MS and DL); 125 s
+   variant                 leaf   mean a  share a   mean b  share b   mean c  share c
+   SA:back:D1                 5     4.52    0.457     6.27    0.697     5.15    0.586
+   SA:back:D0                 6     5.08    0.386               n/a               n/a
+   SA:back:D2                 2     1.96    0.576     4.69    0.961     2.96    1.000
+   SA:back:D3                 2     1.96    0.576     4.70    0.961     2.94    1.000
+   SA:back:D4                 4     7.79    0.949    14.15    0.988    10.18    0.984
+   SA:back:D5                11     6.07    0.069     8.95    0.305     6.37    0.082
+   SA:front0:D0              14    16.53    0.841               n/a               n/a
+   SA:front0:D1              14     9.58    0.127    15.81    0.585    13.64    0.442
+   SA:front0:D2               9     9.59    0.648    11.40    0.693    12.27    1.000
+   SA:front0:D3               9     9.59    0.648    11.42    0.695    12.15    1.000
+   SA:front0:D4              21    25.40    0.850    30.15    0.671    34.11    0.890
+   SA:front0:D5              23    21.40    0.404    21.12    0.405    23.38    0.508
+   SA:group:D0               25    26.95    0.718               n/a               n/a
+   SA:group:D1               10    11.53    0.711    14.04    0.776    11.49    0.757
+   SA:group:D2                9     8.24    0.439    10.71    0.646    10.53    0.801
+   SA:group:D3                9     8.24    0.439    10.73    0.651    10.56    0.808
+   SA:group:D4               27    29.79    0.658    28.60    0.485    29.76    0.582
+   SA:group:D5               27    24.90    0.392    18.55    0.139    19.73    0.108
+   SA:residue:D0              0     0.24    1.000               n/a               n/a
+   SA:residue:D1              0     0.17    1.000     0.19    1.000     0.21    1.000
+   SA:residue:D2              0     0.18    1.000     0.09    1.000     0.03    1.000
+   SA:residue:D3              0     0.18    1.000     0.09    1.000     0.03    1.000
+   SA:residue:D4              0     0.63    1.000     0.65    1.000     0.20    1.000
+   SA:residue:D5              0     1.25    1.000     0.25    1.000     0.10    1.000
+   SA:e:D0                  132   127.17    0.231               n/a               n/a
+   SA:e:D1                   38    48.80    0.887    47.43    0.682    42.71    0.655
+   SA:e:D2                   30    29.99    0.551    31.52    0.525    39.53    0.885
+   SA:e:D3                   30    29.99    0.551    31.55    0.525    39.44    0.889
+   SA:e:D4                  129   127.26    0.463   118.18    0.374   123.19    0.407
+   SA:e:D5                   85    82.97    0.431    64.33    0.177    82.79    0.428
+   SA:gallows:D0            126   120.71    0.181               n/a               n/a
+   SA:gallows:D1             73    69.74    0.410    93.17    0.718    67.11    0.299
+   SA:gallows:D2             48    49.23    0.625    67.99    0.814    60.46    1.000
+   SA:gallows:D3             48    49.23    0.625    68.12    0.818    60.34    1.000
+   SA:gallows:D4             92   110.16    0.868   160.68    0.784   147.87    0.844
+   SA:gallows:D5            109   102.74    0.295   121.38    0.586   104.28    0.387
+   SA:start:D0               89    78.19    0.051               n/a               n/a
+   SA:start:D1               17    22.45    0.932    34.61    0.963    20.62    0.753
+   SA:start:D2               21    24.12    0.833    26.30    0.704    22.73    0.669
+   SA:start:D3               21    24.12    0.833    26.34    0.705    22.59    0.646
+   SA:start:D4               64    64.39    0.518    76.01    0.617    57.07    0.338
+   SA:start:D5               51    48.85    0.390    47.04    0.375    40.44    0.098
+   NAT:e3:D0                 81    75.19    0.081               n/a               n/a
+   NAT:e3:D1+                27    22.39    0.094    28.73    0.604    30.17    0.721
+   NAT:e3:D1-                31    27.73    0.181    28.43    0.368    30.77    0.495
+   NAT:e3:D2+                30    22.77    0.016    28.32    0.426    30.06    0.516
+   NAT:e3:D2-                32    28.66    0.199    27.94    0.311    30.47    0.404
+   NAT:e3:D4+                30    27.34    0.236    35.23    0.785    31.50    0.656
+   NAT:e3:D4-                33    29.70    0.198    36.87    0.710    31.86    0.451
+   NAT:gal4:D0               22    23.68    0.812               n/a               n/a
+   NAT:gal4:D1+               4     7.69    0.981     5.74    0.775     6.07    0.860
+   NAT:gal4:D1-               3     3.41    0.737     5.73    0.898     5.98    0.934
+   NAT:gal4:D2+               7     4.99    0.156     5.87    0.362     4.09    0.060
+   NAT:gal4:D2-               5     3.02    0.144     5.79    0.649     4.08    0.398
+   NAT:gal4:D4+               4     4.74    0.772     7.40    0.922     4.01    0.620
+   NAT:gal4:D4-               4     3.65    0.534     7.47    0.936     4.34    0.708
+   MS:back:D1                19    19.14    0.644    19.89    0.708    19.49    0.710
+   MS:back:D3                26    29.65    0.968    27.88    0.744    29.59    0.986
+   MS:front0:D1              23    20.72    0.182    20.56    0.218    21.55    0.284
+   MS:front0:D3              25    25.73    0.728    25.98    0.678    26.48    0.844
+   DL:back:D1                 0     0.00    1.000     0.12    1.000     1.01    1.000
+   DL:back:D3                 0     0.25    1.000     0.14    1.000     0.17    1.000
+   DL:front0:D1               1     0.80    0.604     1.02    0.606     0.80    0.452
+   DL:front0:D3               0     0.00    1.000     0.68    1.000     0.28    1.000
+
+variants counted on the held-out blocks: 64
+   best of 64 variants against null (a): the leaf stands highest in NAT:e3:D2+ (2.43 spreads); a draw has a variant at least as high in 236 of 500 = 0.472
+   best of 55 variants against null (b): the leaf stands highest in SA:group:D5 (1.15 spreads); a draw has a variant at least as high in 467 of 500 = 0.934
+   best of 55 variants against null (c): the leaf stands highest in NAT:gal4:D2+ (1.96 spreads); a draw has a variant at least as high in 355 of 500 = 0.710

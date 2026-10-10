@@ -1,0 +1,12 @@
+row: 68 cells = 4 x 17; quarter widths by angle [100.4, 89.4, 85.0, 85.2]
+ring1: 51 items + start bar = 52 cells = 4 x 13; items per quarter by count (bar = last cell) [13, 13, 13, 12]; width of the count-quarters on the drawing [82.0, 92.8, 99.3, 85.9]; items per quarter by the angle of the row [16, 11, 12, 12]; items in another quarter by count than by angle 4
+ring3: 31 items + start bar = 32 cells = 4 x 8; items per quarter by count (bar = last cell) [8, 8, 8, 7]; width of the count-quarters on the drawing [80.8, 97.8, 99.1, 82.3]; items per quarter by the angle of the row [10, 7, 7, 7]; items in another quarter by count than by angle 3
+ring4: 35 items + start bar = 36 cells = 4 x 9; items per quarter by count (bar = last cell) [9, 9, 9, 8]; width of the count-quarters on the drawing [74.6, 72.4, 74.7, 138.3]; items per quarter by the angle of the row [12, 11, 6, 6]; items in another quarter by count than by angle 14
+
+bucket formula (ring-4 cell j stands under row cell j * 17 / 9 from the index) against the drawing
+   first o of ring 4 under the o of row quarter 1 (turn 8.7): within one row cell 6 of 35, largest error 10 row cells, mean absolute error 4.8
+   first o of ring 4 under the o of row quarter 2 (turn 106.6): within one row cell 8 of 35, largest error 6 row cells, mean absolute error 3.3
+   first o of ring 4 under the o of row quarter 3 (turn 195.7): within one row cell 10 of 35, largest error 7 row cells, mean absolute error 3.1
+   first o of ring 4 under the o of row quarter 4 (turn 280.2): within one row cell 12 of 35, largest error 10 row cells, mean absolute error 4.1
+   best of all turns in steps of 0.1 degree: within one row cell 14 of 35, largest error 7 row cells (turn 202.2)
+   ring 4 on the drawing: first 27 items (single signs, aiin, ar) span 215.3 degrees = 7.97 per item; five long words span 108.4 = 21.7 per word; bucket model 10.0 per cell; row 5.29 per sign

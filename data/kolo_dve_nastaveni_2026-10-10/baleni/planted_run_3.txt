@@ -1,0 +1,106 @@
+seed 3; plants 20; error share 0.15; search draws 300; judge draws (2000, 2000, 1500)
+
+PLANT A3/1 | first_in | merge 1 | bench 2
+   workable; own agreeing columns of those with two settings: design 22/23, held-out 56/85; groups written as meant 0.69
+   sample: qmkeody tteedy 171al pal qkkeody sh171fol qkkeody sh171odaiin 171aly / chvky chvkeody oor xkedy qvkshd sholfordaiin rteody shoy oaiin
+   found True; the planted variant itself frozen at place 3; judged 1 of 11
+   passing frozen variant: A3/1 | first | merge 0 | bench 0: held-out 10, shares a 0.0005 b 0.0005 c 0.0007
+PLANT PAIR+/R4Q | unit_last | merge 1 | bench 2
+   workable; own agreeing columns of those with two settings: design 13/23, held-out 63/77; groups written as meant 0.54
+   sample: dals saiir keodp qoksheky sheody qopotodal keods psheods ol / dalshedaiin dalcheeeksheky ykok sho170 cheeky lor okedy fchdaiin okchod170
+   found True; the planted variant itself frozen at place None; judged 1 of 11
+   passing frozen variant: PAIR+/R4Q | unit_last | merge 0 | bench 0: held-out 63, shares a 0.0005 b 0.0005 c 0.0007
+PLANT PAIR+/R4P36 | last_in | merge 0 | bench 1
+   workable; own agreeing columns of those with two settings: design 19/23, held-out 62/93; groups written as meant 0.66
+   sample: qokeeodt otat dairakoda171 rot cheket sheeot qotolqokt qotex choekeet / shaiin chetash cheer qokalc kchodch kardc okedalsh o darc
+   found True; the planted variant itself frozen at place 0; judged 1 of 11
+   passing frozen variant: PAIR+/R4P36 | last_in | merge 0 | bench 1: held-out 62, shares a 0.0005 b 0.0005 c 0.0007
+PLANT G4/2 | before_e | merge 1 | bench 0
+   workable; own agreeing columns of those with two settings: design 14/23, held-out 52/76; groups written as meant 0.66
+   sample: 172efchy yedy ceody ceoraly sair shed sshedy yefchy oedy / daiin choeor pledy odeedy ketar poeody qooeey ooeochey qokoral172es
+   found True; the planted variant itself frozen at place 0; judged 1 of 11
+   passing frozen variant: G4/2 | before_e | merge 1 | bench 0: held-out 52, shares a 0.0005 b 0.0005 c 0.0007
+PLANT A2/2 | gallows+last | merge 1 | bench 1
+   not workable; own agreeing columns of those with two settings: design 2/46, held-out 22/166; groups written as meant 0.43
+   sample: cheoky kodary cheeky qokeedar kdk chcthedy ksheodc daiin qokees / okaf dtaloy podary pcheodo170 chokeey plsheodch okeody pched170 dfosh
+   found False; the planted variant itself frozen at place None; judged 11 of 11
+   first frozen variant: A1/1 | penult | merge 1 | bench 0: held-out 1, shares a 0.8726 b 0.8591 c 0.7895
+PLANT SIGN-/R4P36 | second | merge 0 | bench 1
+   workable; own agreeing columns of those with two settings: design 15/23, held-out 81/101; groups written as meant 0.76
+   sample: oyeedy chyy shddy shyody r171iin ytol qokshedy oy qokedy / doeol roiin shoy ooeody ddiin shyod shyy qokeedar yfeeody
+   found True; the planted variant itself frozen at place None; judged 1 of 11
+   passing frozen variant: SIGN-/R4P35 | first_in_after_start | merge 0 | bench 0: held-out 43, shares a 0.0005 b 0.0005 c 0.0007
+PLANT SIGN+/ROW | after_start+unit_last | merge 1 | bench 1
+   workable; own agreeing columns of those with two settings: design 43/46, held-out 122/166; groups written as meant 0.73
+   sample: shedy ovak ddlal qotaldy odkeol qodshk oyeodsh qodeo qor?eev / o172eocher? lchor 172pcheesolch redr? d172lshedsh 172sheodr or?ed170 172ody fedl
+   found True; the planted variant itself frozen at place None; judged 1 of 11
+   passing frozen variant: SIGN+/ROW | after_start+last | merge 1 | bench 1: held-out 122, shares a 0.0005 b 0.0005 c 0.0007
+PLANT G4/0 | after_e | merge 1 | bench 1
+   workable; own agreeing columns of those with two settings: design 17/23, held-out 59/83; groups written as meant 0.72
+   sample: cheychy cher?chy qoksheyy psher?dy qokeey qotcheyy qokeyal sheyl qokeydy / dol shky lcheoy shery qokeeo oteeoy sheoy qoteoy qokeeody
+   found True; the planted variant itself frozen at place None; judged 1 of 11
+   passing frozen variant: G4/0 | after_e | merge 1 | bench 0: held-out 52, shares a 0.0005 b 0.0005 c 0.0007
+PLANT PAIR-/R4P35 | after_start | merge 1 | bench 2
+   workable; own agreeing columns of those with two settings: design 15/23, held-out 55/77; groups written as meant 0.53
+   sample: 170oty d170rokeeyshdy oteody qo170shedy sheky 170ol qovy dvirody oochedy / r?keol chady or? chdychedy qotedy r?chey lpcheesolar dxeol qokshd
+   found True; the planted variant itself frozen at place None; judged 7 of 11
+   passing frozen variant: FREE/R4P35 | after_start | merge 0 | bench 1: held-out 65, shares a 0.0005 b not used c 0.0007
+PLANT SIGN-/R4P35 | first_in+last_in | merge 0 | bench 1
+   workable; own agreeing columns of those with two settings: design 41/46, held-out 154/202; groups written as meant 0.78
+   sample: kalkr? qtkeedt 171eor? 171chedr? 171tchdr? kox kkee171 ktchdy tokeet / loldf yalalshedy dedp dcheodf ykshedy lsheor qlkald olkeol yoy
+   found True; the planted variant itself frozen at place 4; judged 1 of 11
+   passing frozen variant: SIGN-/R4P35 | after_start+last | merge 0 | bench 1: held-out 118, shares a 0.0005 b 0.0005 c 0.0007
+PLANT PAIR+/ROW | last_in | merge 1 | bench 2
+   workable; own agreeing columns of those with two settings: design 22/23, held-out 37/59; groups written as meant 0.54
+   sample: okedv qokay tocpheev qokeedv qokov shev sheodr? okeodf kcheody / sheoe ykshedf caiin oc chckhhe shecthe chekx shedd kcheodr
+   found True; the planted variant itself frozen at place None; judged 1 of 11
+   passing frozen variant: PAIR+/ROW | last_in | merge 0 | bench 2: held-out 30, shares a 0.0005 b 0.0005 c 0.0007
+PLANT A2/3 | before_e | merge 0 | bench 1
+   workable; own agreeing columns of those with two settings: design 13/23, held-out 61/83; groups written as meant 0.73
+   sample: meky o171eedy yveeody qoleody qooedal sredy lor chvekeey chckhedy / qokar xeody okedy doeol chekey qokal ofeedy fedy oshey
+   found True; the planted variant itself frozen at place 0; judged 1 of 11
+   passing frozen variant: A2/3 | before_e | merge 0 | bench 1: held-out 61, shares a 0.0005 b 0.0005 c 0.0007
+PLANT G3/0 | penult | merge 0 | bench 0
+   workable; own agreeing columns of those with two settings: design 20/23, held-out 66/85; groups written as meant 0.74
+   sample: otee172y qokeody qoted172l okedafs dpl chpy qokeomy qokeopy chedy / cheol okery lkor lchery okevs chro shery qokoralshvs shexy
+   found True; the planted variant itself frozen at place 1; judged 2 of 11
+   passing frozen variant: G3/0 | penult | merge 0 | bench 0: held-out 66, shares a 0.0005 b 0.0005 c 0.0007
+PLANT SIGN-/R4D | first_in+last_in | merge 0 | bench 1
+   workable; own agreeing columns of those with two settings: design 36/46, held-out 139/202; groups written as meant 0.73
+   sample: chcthedy pectht kolpcho qxoaiin kkchodr fetr fkedv malkm rolchedo / vds r?edd v170aiin leo170 vairas r?kas qr?keodch pdaiin sekeef170
+   found True; the planted variant itself frozen at place 0; judged 1 of 11
+   passing frozen variant: SIGN-/R4D | first_in+last_in | merge 0 | bench 1: held-out 139, shares a 0.0005 b 0.0005 c 0.0007
+PLANT SIGN-/R4P35 | before_e | merge 0 | bench 1
+   workable; own agreeing columns of those with two settings: design 17/23, held-out 75/101; groups written as meant 0.77
+   sample: ykady shedy lpcheesolar dalalr?edy qokkey ykol qoteoly r?edy syedy / tpeo oeeo pecthy ypeeody leody dey sholdy qopeody dairody
+   found True; the planted variant itself frozen at place 0; judged 1 of 11
+   passing frozen variant: SIGN-/R4P35 | before_e | merge 0 | bench 1: held-out 75, shares a 0.0005 b 0.0005 c 0.0007
+PLANT FREE/R4P36 | last | merge 1 | bench 2
+   not workable; own agreeing columns of those with two settings: design 19/23, held-out 67/135; groups written as meant 0.72
+   sample: sheodaiin sheocthl qokeeodl qokeodl cthdl okyd lkeedl ytarodl okedy / chckhed171 cheod171 do171 sheody opched171 daii171 otalo171 chot171 ol171
+   found True; the planted variant itself frozen at place None; judged 8 of 11
+   passing frozen variant: FREE/R4P35 | after_start+last | merge 0 | bench 0: held-out 75, shares a 0.0005 b not used c 0.0007
+PLANT FREE/R4Q | gallows+last | merge 0 | bench 0
+   not workable; own agreeing columns of those with two settings: design 15/46, held-out 117/270; groups written as meant 0.50
+   sample: daiin opeodd kshddk rotaiin tsheodar dalal okal kchey psheop / dpar daiin oky dpaiix cheky cheof171 chopee170 ol chdy
+   found False; the planted variant itself frozen at place None; judged 11 of 11
+   first frozen variant: G3/0 | first_in+last_in | merge 0 | bench 0: held-out 10, shares a 0.7631 b 0.7326 c 0.5636
+PLANT FREE/R4D | first_in+last_in | merge 0 | bench 2
+   workable; own agreeing columns of those with two settings: design 34/46, held-out 189/270; groups written as meant 0.82
+   sample: codarx chdel tkay kteeyl170aiin voe chety chpd170 caiid 171kedaly / xlkeoo shy170 kaody chtdaiik chddx daiin 171ok shxkoy valr?
+   found True; the planted variant itself frozen at place 5; judged 6 of 11
+   passing frozen variant: FREE/R4D | first_in+last_in | merge 0 | bench 2: held-out 189, shares a 0.0005 b not used c 0.0007
+PLANT ZERO | second | merge 0 | bench 0
+   workable; own agreeing columns of those with two settings: design 20/23, held-out 106/135; groups written as meant 0.88
+   sample: qcteeod oschody qrcheky chcphlpchd predy kal chkeo sheocthy o171eedy / dciin fsedyr orey qcphtychedaiir chry oyal okedy o169vyd ch171ky
+   found True; the planted variant itself frozen at place 8; judged 9 of 11
+   passing frozen variant: ZERO | second | merge 0 | bench 0: held-out 106, shares a 0.0005 b not used c not used
+PLANT FREE/R4P36 | gallows+last | merge 1 | bench 2
+   not workable; own agreeing columns of those with two settings: design 15/46, held-out 83/270; groups written as meant 0.35
+   sample: qocheky sheol cheeo flodaiix qokshr? dal olkeol rol qocheky / okeeyldaiiv fchedyr lodaiin shedy lkeedy cheteev lkeed170 qopaiin dsholdaiir
+   found False; the planted variant itself frozen at place None; judged 11 of 11
+   first frozen variant: A1/0 | penult | merge 1 | bench 2: held-out 0, shares a 1.0000 b 1.0000 c 1.0000
+
+workable plants found: 16 of 16
+not workable plants found: 1 of 4
+106 s

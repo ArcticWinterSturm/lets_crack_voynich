@@ -1,0 +1,75 @@
+LOOK 1. A quarter holds the item of another quarter cell by cell (folded glyphs in order, equal items count).
+  ring1: best pair cut N Q1 inside Q2: 2 cells; a dealt ring reaches that in this very pair in 0.417, in its best of 24 pairs in 0.960
+    all pairs (cut, a>b: cells): B1>3:2, B2>3:2, B3>2:2, B4>2:2, N1>2:2, N1>3:2, N2>1:2, N4>2:2
+  ring3: best pair cut N Q1 inside Q4: 2 cells; a dealt ring reaches that in this very pair in 0.067, in its best of 24 pairs in 0.728
+    all pairs (cut, a>b: cells): B1>4:2, N1>4:2
+  ring4: best pair cut N Q3 inside Q4: 5 cells; a dealt ring reaches that in this very pair in 0.001, in its best of 24 pairs in 0.005
+    all pairs (cut, a>b: cells): B2>4:2, B3>4:5, N2>4:2, N3>4:5
+    ring4 cut N, Q3 inside Q4, cell by cell: ar>dar*, o>teodar*, r?>otodal, y>sheky*, t>oteeody*, l>x, s>s*, d>l
+
+LOOK 2. Cells whose items in all quarters share one glyph (ring3 cut N, cell 4: o, aros, vo, otal).
+  ring1 cut N: 2 cells of 13; dealt ring mean 0.85, at least as many in 0.192
+  ring1 cut B: 2 cells of 13; dealt ring mean 0.86, at least as many in 0.192
+  ring3 cut N: 1 cells of 8; dealt ring mean 0.23, at least as many in 0.218
+  ring3 cut B: 1 cells of 8; dealt ring mean 0.25, at least as many in 0.233
+  ring4 cut N: 0 cells of 9; dealt ring mean 0.01, at least as many in 1.000
+  ring4 cut B: 0 cells of 9; dealt ring mean 0.00, at least as many in 1.000
+
+LOOK 3. Is the pattern of words and marks around a ring four-fold? Power of the mark pattern at k cycles per ring, and same-kind pairs in the same cell.
+  ring1: MwwMMwMMwMMwwwMMwMwwwwMMwwwwwwMMwwwMMwwwwwMMMwwMMww
+    power by cycles: k1:0.25  k2:0.02  k3:0.01  k4:0.27  k5:0.16  k6:0.11  k7:0.51  k8:1.01
+    k=4: 0.27; shuffled kinds reach it in 0.341; any k of 2..8 reaches it in 0.966
+    same-kind pairs in a cell: cut N 46 (share 0.050), cut B 46 (share 0.050); best place of the one empty cell: after item 38 (daram) with 53 (best-of-places share 0.021)
+    empty cell after item: 38:53, 39:53, 40:53, 41:53, 43:53, 44:53
+  ring3: wwwwMMwMMwwMwMMwMwMwMwMwwMwwwwM
+    power by cycles: k1:0.29  k2:0.06  k3:0.05  k4:0.19  k5:0.11  k6:0.12  k7:0.34  k8:0.03
+    k=4: 0.19; shuffled kinds reach it in 0.505; any k of 2..8 reaches it in 0.997
+    same-kind pairs in a cell: cut N 19 (share 0.929), cut B 19 (share 0.929); best place of the one empty cell: after item 13 (s) with 26 (best-of-places share 0.601)
+    empty cell after item: 13:26, 7:24, 12:24, 8:23, 9:23, 10:23
+  ring4: MMMMMwMMMMMMMMMMMMMMMMMMMMMwwwwwMMM
+    power by cycles: k1:0.59  k2:0.40  k3:0.61  k4:0.24  k5:0.03  k6:0.09  k7:0.03  k8:0.08
+    k=4: 0.24; shuffled kinds reach it in 0.203; any k of 2..8 reaches it in 0.835
+    same-kind pairs in a cell: cut N 33 (share 1.000), cut B 33 (share 1.000); best place of the one empty cell: after item 13 (k) with 37 (best-of-places share 0.919)
+    empty cell after item: 13:37, 22:37, 9:36, 10:36, 11:36, 12:36
+
+LOOK 4. Are words in the same cell of two quarters alike? Mean likeness of such pairs and pairs at least 0.8 alike (ring1 cut B cell 0: okey, otey).
+  ring1 cut N: mean 0.300 (dealt 0.271, share 0.200); strong pairs 2 (dealt 0.53, share 0.076)
+  ring1 cut B: mean 0.300 (dealt 0.270, share 0.188); strong pairs 2 (dealt 0.52, share 0.074)
+  ring3 cut N: mean 0.293 (dealt 0.310, share 0.596); strong pairs 0 (dealt 0.51, share 1.000)
+  ring3 cut B: mean 0.293 (dealt 0.310, share 0.596); strong pairs 0 (dealt 0.52, share 1.000)
+  ring1, pairs of words at least 0.8 alike and how many items apart they stand:
+    okees(5) okeey(37) apart 32
+    okey(12) otey(25) apart 13
+    okey(12) oty(28) apart 16
+    okey(12) okeey(37) apart 25
+    ddal(20) dal(33) apart 13
+    otey(25) oty(28) apart 3
+    otey(25) okeey(37) apart 12
+    okal(40) okal(41) apart 1
+
+LOOK 5. Ring1 over ring3 in the table: quarter over quarter, the inner wheel turned by 0..3 quarters, cells by proportion; words that overlap.
+  cut N turn 0: mean 0.368, pairs at least 0.7 alike 0
+  cut N turn 1: mean 0.344, pairs at least 0.7 alike 2
+  cut N turn 2: mean 0.350, pairs at least 0.7 alike 3
+  cut N turn 3: mean 0.232, pairs at least 0.7 alike 0
+  cut B turn 0: mean 0.345, pairs at least 0.7 alike 0
+  cut B turn 1: mean 0.337, pairs at least 0.7 alike 3
+  cut B turn 2: mean 0.300, pairs at least 0.7 alike 2
+  cut B turn 3: mean 0.246, pairs at least 0.7 alike 0
+  best mean 0.368: dealt rings reach it in their best of 8 in 0.211; best strong 3: 0.348
+
+LOOK 6. Marks standing in the cell under their own sign of the row (quarter of n cells laid under the 17 places).
+  ring1 cut N: 1 marks; dealt mean 1.18, share 0.711
+  ring1 cut B: 1 marks; dealt mean 1.01, share 0.645
+  ring3 cut N: 3 marks; dealt mean 1.79, share 0.243
+  ring3 cut B: 2 marks; dealt mean 1.38, share 0.406
+  ring4 cut N: 2 marks; dealt mean 2.89, share 0.816
+  ring4 cut B: 3 marks; dealt mean 2.85, share 0.547
+
+LOOK 7. The column of signs on the leaf against the order of the row (project reading, all 15 blocks).
+  signs by block: y o | s sh | y d o | f 169 | x air d | sh y | f f | y o | d s f | c 172 | x t | o 195 l | r t | o x p | d
+  steps along the row inside a block (places clockwise, mod 17): y>o:3, y>d:5, d>o:15, f>169:1, f>f:0, y>o:3, c>172:1, x>t:5, r>t:7, o>x:5, x>p:3
+  second sign 1..8 places ahead of the first: 9 of 10; signs dealt anew among the lines reach that share in 0.003
+  second sign exactly the next place: 2; dealt reach that in 0.082
+  step 1, 3, 5 or 7: 9 of 10; dealt reach that share in 0.000
+

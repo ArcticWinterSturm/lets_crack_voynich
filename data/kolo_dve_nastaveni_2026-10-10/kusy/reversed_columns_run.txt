@@ -1,0 +1,6 @@
+later lines of every block reversed; held-out columns 137
+   SA:front0:D1    score  13   null (a) mean 9.86 share 0.2066  null (b) mean 17.81 share 0.7392  null (c) mean 14.95 share 0.6810
+   SA:back:D1      score   4   null (a) mean 3.74 share 0.5230  null (b) mean 6.49 share 0.8640  null (c) mean 4.87 share 0.7268
+   SA:front0:D0    score  17   null (a) mean 16.65 share 0.4936
+   SA:back:D0      score   5   null (a) mean 5.19 share 0.6052
+   SA:residue:D0   score   1   null (a) mean 0.22 share 0.2060

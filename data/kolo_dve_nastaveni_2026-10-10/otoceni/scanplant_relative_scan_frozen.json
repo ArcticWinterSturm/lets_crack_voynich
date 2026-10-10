@@ -1,0 +1,14 @@
+{
+ "scan": {
+  "system": "cells",
+  "tokens": "item",
+  "copy": "first",
+  "unit": "all",
+  "frame": "relative"
+ },
+ "label": "cells|item|first|all|relative",
+ "design_excess": 7.803987016634365,
+ "design_share_uncorrected": 0.0,
+ "design_share_best_of_scans": 0.0,
+ "scans": 168
+}

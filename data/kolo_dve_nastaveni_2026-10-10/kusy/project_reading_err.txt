@@ -1,0 +1,10 @@
+   ... 100 draws, 23 s
+   ... 200 draws, 45 s
+   ... 300 draws, 68 s
+   ... 400 draws, 90 s
+   ... 500 draws, 113 s
+   ... 600 draws, 116 s
+   ... 700 draws, 119 s
+   ... 800 draws, 123 s
+   ... 900 draws, 126 s
+   ... 1000 draws, 129 s

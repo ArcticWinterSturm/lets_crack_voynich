@@ -1,0 +1,24 @@
+HELD-OUT, transcript blocks (sals, dary, ykeol, saly)
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  A1/1/six/any                           5    1.03   0.281 (mean   0.65)   0.653 (mean   1.52)   0.508 (mean   1.05)   0.352 (mean   0.59)
+  A2/angle/inner/all/outer               1    0.99   0.870 (mean   1.43)   0.997 (mean   5.21)   1.000 (mean   1.21)   0.205 (mean   0.74)
+  best-of-2 under null (a) columns: best real share 0.2805, share of draws with a best share as small 0.4875
+  best-of-2 under null (b) signs: best real share 0.6530, share of draws with a best share as small 0.8995
+  best-of-2 under null (b2) usable signs: best real share 0.5085, share of draws with a best share as small 0.7485
+  best-of-2 under null (c) rings: best real share 0.2055, share of draws with a best share as small 0.3630
+HELD-OUT, blocks only the project reads
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  A1/1/six/any                          13    3.34   0.770 (mean   4.05)   0.641 (mean   4.02)   0.679 (mean   4.15)   0.321 (mean   2.51)
+  A2/angle/inner/all/outer              13   11.05   0.101 (mean   9.73)   0.136 (mean   9.16)   0.038 (mean   9.82)   0.126 (mean   9.41)
+  best-of-2 under null (a) columns: best real share 0.1005, share of draws with a best share as small 0.1930
+  best-of-2 under null (b) signs: best real share 0.1355, share of draws with a best share as small 0.2525
+  best-of-2 under null (b2) usable signs: best real share 0.0385, share of draws with a best share as small 0.0760
+  best-of-2 under null (c) rings: best real share 0.1255, share of draws with a best share as small 0.2325
+HELD-OUT, all
+  variant                            units   score   (a) columns             (b) signs               (b2) usable signs       (c) rings            
+  A1/1/six/any                          18    4.37   0.607 (mean   4.67)   0.683 (mean   5.41)   0.666 (mean   5.23)   0.285 (mean   3.13)
+  A2/angle/inner/all/outer              14   12.03   0.222 (mean  11.15)   0.911 (mean  14.38)   0.072 (mean  11.00)   0.098 (mean  10.10)
+  best-of-2 under null (a) columns: best real share 0.2220, share of draws with a best share as small 0.4005
+  best-of-2 under null (b) signs: best real share 0.6835, share of draws with a best share as small 0.9065
+  best-of-2 under null (b2) usable signs: best real share 0.0725, share of draws with a best share as small 0.1400
+  best-of-2 under null (c) rings: best real share 0.0975, share of draws with a best share as small 0.1820

@@ -4783,3 +4783,21 @@ Pokyny RemoteFox 10. 10. 2026 dopoledne: pokusy mají mít nadpisy a odkazy; co 
 - pokus 20 zkrácen na tabulku vnitřního kola a zkoušené polohy; obrázek prázdných pásů v pokusu 18 a obrázek háčků v teorii 3 nahrazeny odkazem
 - → text nálezů a čísla beze změny; stěhovalo se a mazalo jen to, co stálo dvakrát
 
+
+### Dva řádky bloku f66r jako tentýž text přes dvě nastavení dvou kol: sedm lamačů (workflow `kolo-dve-nastaveni`, snímek `data/kolo_dve_nastaveni_2026-10-10/`; relace voynich-f0, 10. 10. 2026, 03:28 až 09:20; RemoteFox: „doslova máš i papír, kde jsou poznamenaná nastavení toho kola, a 2× ten samý text čtený přes dvoje nastavení, jednou jako yo a podruhé jako oy“)
+
+Každý lamač jedna rodina postupů; ladění na blocích `rary` a `qor`, zmrazení, odložené bloky; nuly: sloupce přeházené, znaky rozdané mezi řádky, kolo rozdané; zasazený list; oprava na počet obměn. Dva výsledky šly ke kontrolorovi. Bloky prvních třinácti řádků podle přepisu RemoteFox, ostatní podle projektu.
+
+- záměna přes řadu a čtvrtý prstenec (11 400 obměn): zmrazený postup na odložených 18 shod z 92 proti 12,8 ± 2,4 (1,8 až 3,0 %), nejlepší obměna mřížky 2,90 a stejně dobrou má 78,6 % přeházených listů; zasazené listy nalezeny 8 z 10 a 10 z 10
+- prstenec jako předloha (316): 27 odložených řádků, rozdaný prstenec stejně dobrý ve 43 %; jednotlivě jen f66r.50 (0 z 1000) a f66r.63 (8 z 1000); řádek 51 proti devíti buňkám řádku 50: 0 až 4,5 bodu proti 13,0 až 15,0
+- kusy slov na kotoučích (73): 14 proti 9,59 (12 %); zbytek slova stejný ve 2 sloupcích ze 160 (přeházené 2,4)
+- skupiny značek (317): 5 shod z 50 proti 1,73 (1,1 %; krát osm 8,8 %); kontrolor: 1,0 až 1,4 %, po opravě 9 až 11 %, všech pět shod ve dvou blocích se stejným nastavením (`salf` a `qolsa`), ve dvojicích s různým nastavením 0 z 18; nepotvrzeno
+- znak zabalený do slova (9 482): zmrazený postup 6 ze 135 proti 6,66 (72 %); nejlepší z jedenácti zmrazených 1,9 %, krát jedenáct 20 %, a ten nepoužívá znak ani kolo; kontrolor nepotvrdil
+- kolo jako tabulka (394): 1 shoda z 39 (45 až 52 %)
+- volná ruka (172): 28 ze 78 (55 až 93 %)
+- všem stejně: stejné slovo ve stejném sloupci dvou řádků bloku 0krát ve 158 sloupcích; poslední znak stejný ve 47 ze 129 (45,3 ± 3,8); 40 % znaků listu nestojí samostatně na řadě ani na čtvrtém prstenci
+- čtvrtky podle počtu, můj přepočet (`hlavni/check_claims.py`): řezy prvního prstence 28,5°, 121,4°, 221,2°, třetího 25,8°, 122,1°, 221,8°; od sebe 2,7°, 0,7°, 0,6°; položky v jiném pořadí, šířky a mezery zachované: stejně těsně 10 z 5000; lamač: po opravě na 4 až 18 prohlédnutých dělení 1,3 až 5,8 %, se `saly` jako třemi položkami 13 %
+- sloupec znaků po řadě jako kruhu, můj přepočet: 17 kroků z 22 je o 1 až 8 míst dopředu; znaky rozdané znovu 25 z 20 000
+- znaky bloku jako jedna poloha kola (každý znak na čtvrtém prstenci pod dalším na řadě, poslední pod prvním, do 2,65°): bloky projektu 6 ze 6 (`y o` 107,8° s odchylkou 0,05°, `y d o` 351,6°, `x t` 309,1°, `r t` 27,5°, `o x p` 32,5°); kontrolor: jeden blok náhodou 54 %, šest naráz 0,4 až 3,5 %, s dvojicí `y o` jednou 0,5 až 17 %, při stejných buňkách 2 ze 6; s opravenými bloky 7 z 8 (`y f` 102,9°, `o x` 34,6°, `p d` 300,5°, `f y o` ne)
+- oprava bloků (RemoteFox; `scripts/f66r_blocks_figure.py`): `salf` stojí 23 bodů pod řádkem 63 (znak `y`) a 48 nad řádkem 64; `raral` 12 bodů pod řádkem 80 (znak `p`); pravidlo `groups_of_signs` bere nejbližší znak a znaky stojí 10 až 30 bodů nad svým řádkem
+- → postup, kterým z jednoho řádku bloku vyjde druhý, není žádný ze zkoušených; úplnou šifru těch druhů by testy viděly, částečnou (pod třetinu slov), stav závislý na napsaných slovech a volbu mezi místy téhož znaku ne. Bloky od řádku 63 dolů je třeba vzít z přepisu RemoteFox a odložené běhy zopakovat

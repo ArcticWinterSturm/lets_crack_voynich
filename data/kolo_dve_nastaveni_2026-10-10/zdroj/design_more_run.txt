@@ -1,0 +1,25 @@
+TWO WHEELS ALTERNATELY (ring 1 and ring 3 merged by angle)
+  f66r.50 sign y: T=  0.0 cw  run 13.5 null c 0.001  T=350.3 cw  run 13.2 null c 0.006  T= 22.5 cw  run 13.2 null c 0.007
+  f66r.51 sign o: T= 22.5 acw run 13.5 null c 0.301  T=  0.0 cw  run 11.8 null c 0.589  T=156.2 cw  run 11.2 null c 0.660
+  f66r.54 sign y: T= 89.0 acw run 10.5 null c 0.419  T=350.3 acw run  9.5 null c 0.619  T=156.2 acw run  9.0 null c 0.725
+  f66r.55 sign d: T= 22.5 acw run  9.0 null c 0.146  T=  0.0 cw  run  8.8 null c 0.175  T=350.3 cw  run  8.5 null c 0.224
+  f66r.56 sign o: T=  0.0 acw run  7.0 null c 0.204  T=350.3 acw run  6.5 null c 0.484  T=350.3 cw  run  6.5 null c 0.485
+
+BUCKETS OF RING 3 BY COUNT
+  quarter_by_count: daiin otey ofchey shes okeeod | lkeeol dkedar aros chedaiin | eeety deeodal tchor kedar | dal daiin aiin otal daro
+    f66r.50 sign y: L1 strict: best bucket 1 run 16.5 null c 0.000   L2 graded: best bucket 1 run 16.0 null c 0.000
+    f66r.51 sign o: L1 strict: best bucket 4 run  6.5 null c 0.831   L2 graded: best bucket 1 run  8.5 null c 0.432
+    f66r.54 sign y: L1 strict: best bucket 1 run  7.5 null c 0.522   L2 graded: best bucket 1 run 10.2 null c 0.080
+    f66r.55 sign d: L1 strict: best bucket 1 run  7.8 null c 0.107   L2 graded: best bucket 1 run  9.8 null c 0.032
+    f66r.56 sign o: L1 strict: best bucket 4 run  7.0 null c 0.455   L2 graded: best bucket 4 run  7.0 null c 0.312
+  quarter_by_count_with_start_bar: daiin otey ofchey shes okeeod | lkeeol dkedar aros | chedaiin eeety deeodal tchor | kedar dal daiin aiin otal daro
+    f66r.50 sign y: L1 strict: best bucket 1 run 16.5 null c 0.000   L2 graded: best bucket 1 run 16.0 null c 0.000
+    f66r.51 sign o: L1 strict: best bucket 4 run  6.8 null c 0.776   L2 graded: best bucket 1 run  8.5 null c 0.452
+    f66r.54 sign y: L1 strict: best bucket 1 run  7.5 null c 0.534   L2 graded: best bucket 1 run 10.2 null c 0.089
+    f66r.55 sign d: L1 strict: best bucket 1 run  7.8 null c 0.114   L2 graded: best bucket 1 run  9.8 null c 0.032
+    f66r.56 sign o: L1 strict: best bucket 4 run  7.0 null c 0.459   L2 graded: best bucket 4 run  7.0 null c 0.310
+
+RING 4 AND LINE f66r.54
+  f66r.54: run 14.5 acw null c 0.862  oteeody>qokeody; sheky>sheky; oteeody>qokeeody; teodar>kodary
+
+variants in this script: 71

@@ -156,6 +156,7 @@ Zdroje: [Alberti cipher](https://en.wikipedia.org/wiki/Alberti_cipher) (anglick�
 - [Pokus 21: Srovnat písmena, rozložit slova, skákat po segmentech](#pokus-21-srovnat-pismena-rozlozit-slova-skakat-po-segmentech)
 - [Pokus 22: Hraní v tabulkách: znak jako nastavení a řádek jako úsek prstence](#pokus-22-hrani-v-tabulkach-znak-jako-nastaveni-a-radek-jako-usek-prstence)
 - [Pokus 23: Dešifrování posledním znakem předchozího slova, bez znalosti kola](#pokus-23-desifrovani-poslednim-znakem-predchoziho-slova-bez-znalosti-kola)
+- [Pokus 24: Dva řádky bloku jako tentýž text přes dvě nastavení dvou kol](#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol)
 
 #### Pokus 1: První řádek listu proti začátku třetího prstence
 
@@ -737,6 +738,60 @@ Co z hypotézy zbývá. Poslední znak předchozího slova může být část kl
 Meze: z vazby, kterou má jazyk otevřeně (0,16 až 0,74 bitu), najde test po zašifrování jen část, protože osm stavů rozdělí text na osm menších. Jazyk s vazbou několikrát slabší, než má latina (nejslabší z dvanácti), by neviděl. Na začátku řádku beru jeden stav pro všechny řádky; znak před řádkem máme jen na f66r.
 
 **Soubory:** `scripts/state_tagged_words.py`, `data/state_tagged_words_run.txt`, `scripts/state_tagged_words_figure.py`, `data/state_tagged_words_figure_run.txt`
+
+#### Pokus 24: Dva řádky bloku jako tentýž text přes dvě nastavení dvou kol
+
+RemoteFox, 10. 10. 2026: „Máš přímo ve Voynichu to zařízení nakreslené, víš, že z toho kola rotují dvě kola; doslova máš i papír, kde jsou poznamenaná nastavení toho kola, a 2× ten samý text čtený přes dvoje nastavení, jednou jako yo a podruhé jako oy.“ A k dělení kola: „Nevím, jestli jsou podstatné i úhly. Možná to zkus rozdělit do bucketů, předpokládej, že každá čtvrtka má stejně položek? Je `aiin` jeden znak, nebo 4? Zkoušej prostě.“
+
+Blok je slovo sloupce se svými znaky a řádky: u `rary` znaky `y` a `o` a řádky 50 a 51. Sedm lamačů hledalo postup, kterým z jednoho řádku bloku přes kolo vyjde druhý. Lamač je samostatná instance modelu s jednou rodinou postupů. Každý ladil jen na blocích `rary` a `qor`, postup zmrazil a pustil ho na ostatní bloky. Srovnával se třemi nulami (sloupce řádku přeházené, znaky rozdané mezi řádky znovu, položky kola rozdané znovu) a musel najít list, který si stejným postupem sám napsal. Dva výsledky nejblíž hranici dostal nezávislý kontrolor.
+
+**Žádný postup nevyšel.** Zkoušelo se 22 154 obměn. Zasazený list našel každý lamač, takže úplnou šifru těchhle druhů by testy viděly.
+
+| rodina | co dělá s řádkem | obměn | odložené bloky |
+|---|---|---|---|
+| záměna přes řadu a čtvrtý prstenec | slovo rozloží na znaky, kolo nastaví podle znaků před řádky, nad znakem čtvrtého prstence čte znak řady a porovná ho s dolním řádkem | 11 400 | 18 shod z 92 proti 12,8; stejně dobrou obměnu má 79 % přeházených listů |
+| první a třetí prstenec jako předloha | hledá slova prstence uvnitř slov řádku ve stejném pořadí | 316 | prstenec nesou jen řádky 50 a 63 |
+| kusy slov na kotoučích | začátek, vysoký znak, lavice s `e` a koncovka se mezi řádky posunou o vzdálenost znaků | 73 | 14 shod proti 9,6; přeházené stejně dobré ve 12 % |
+| skupiny značek jako nastavení nebo pravidla | skupina jako poloha kola, dvojice jako záměna mezi řádky, slovo sloupce složené ze svých znaků | 317 | 5 shod z 50 proti 1,7 (1,1 až 1,4 %, po opravě na osm zmrazených postupů 9 až 11 %); kontrolor nepotvrdil |
+| znak zabalený do slova | slovo nese jeden znak řady na pevném místě, zbytek je obal | 9 482 | 6 shod ze 135 proti 6,7; kontrolor nepotvrdil |
+| kolo jako tabulka | prstence po čtvrtkách o stejném počtu položek, znak vybírá čtvrtku, buňku nebo značku, od které se počítá | 394 | 1 shoda z 39 |
+| volná ruka | deset doslovných způsobů s prstem na kole, i hra z [pokusu 21](#pokus-21-srovnat-pismena-rozlozit-slova-skakat-po-segmentech) | 172 | 28 shod ze 78; přeházené stejně dobré v 55 % |
+
+**Co vyšlo všem stejně, ať dělali cokoli.**
+
+- **Dva řádky jednoho bloku nemají ve stejném sloupci společné nic.** Ve 158 sloupcích dvaceti dvojic řádků nestojí ani jednou stejné slovo. Zbytek slova bez začátku a vysokého znaku je stejný ve 2 sloupcích ze 160 (přeházené sloupce 2,4), poslední znak ve 47 ze 129 (45,3). Záměna znak za znak mezi dvěma řádky tím padá ve všech zkoušených podobách. U `qor` je to vidět okem: řádek `y` má třikrát `qokeody` a řádek `d` pod tím tři různá slova.
+- **40 % znaků listu na řadě ani na čtvrtém prstenci samostatně nestojí** (`e`, `a`, `ch`, `sh`, `q`, čárky `i`, `n`). Co se čte znak po znaku přes ty dva prstence, čte nejvýš 60 % slova.
+- **Opis třetího prstence drží pevně jen u řádku 50.** Rozdaný prstenec je stejně dobrý 0krát z 1000, když se chce slovo prstence uvnitř slova řádku; dvě jiné míry dají 1,5 až 2,8 %, volnější zarovnání ho nevidí (28 až 58 %). U řádku 63 je to 8 z 1000 první mírou a 13 až 50 % ostatními. Řádek 51 opis téhož místa není: v 18 obměnách podobnosti dostal 0 až 4,5 bodu proti 13 až 15 u řádku 50.
+
+**Čtvrtky kola.** Otázka RemoteFox, jak kolo dělit, aby čtvrtky byly stejné.
+
+![Kolo f57v na skenu s naším čtením: každý prstenec rozříznutý tam, kde končí čtvrtina jeho položek; čtyři zelené přímky ze středu dělí první i třetí prstenec na čtvrtiny naráz](images/teorie/f57v_ctvrtiny_podle_poctu.jpg)
+
+- **Stejné čtvrtky dá jen počet položek, úhel ne.** Řada má sedmnáct znaků čtyřikrát, ale její čtvrtiny jsou na kresbě široké 100°, 89°, 85° a 85°. První, třetí a čtvrtý prstenec mají 51, 31 a 35 položek, každý o jednu míň než násobek čtyř; s čárou začátku jako buňkou je to 4 × 13, 4 × 8 a 4 × 9.
+- **První a třetí prstenec mají řezy na stejných paprscích.** Čtvrtiny podle počtu (13, 13, 13, 12 a 8, 8, 8, 7 položek) končí u obou prstenců skoro na stejném místě: řezy jsou od sebe 2,7°, 0,7° a 0,6°. Když se položky obou prstenců napíšou v jiném pořadí se stejnými šířkami a mezerami, vyjde to tak těsně 10krát z 5000. Řada a čtvrtý prstenec na těch paprscích neleží. Podle lamače to platí i pro půlky a osminy a pro třetiny, pětiny a šestiny ne; to jsem nepřepočítávala. Výhrady: je to vybrané po prohlédnutí několika dělení (po opravě 1 až 6 %) a stojí na tom, že `saly` je jedna položka; jako `sa`, `l`, `y` se řezy rozejdou.
+- **Řádek 50 opisuje přesně první čtvrtku třetího prstence.** Čtvrtka podle počtu je `daiin otey ofchey shes o d okeeod l`; řádek nese jejích pět slov ve stejném pořadí a žádné další. Podle úhlu řady by do čtvrtky patřilo i `lkeeol`, které v řádku není. Že opis od čáry skončí na hraně některé čtvrtky, vyjde náhodou u 4 slov z 18.
+- **Ve čtvrtém prstenci stojí za 27 znaky pět slov a nesou znak z téže buňky čtvrtky před sebou:** `ar` a `dar`, `o` a `teodar`, `y` a `sheky`, `t` a `oteeody`, `s` a `s`; 5 buněk z 8. Podle toho, s čím se to srovná, to náhoda dá v 0,1 až 8 % případů, a když se místo devíti dovolí jakákoli vzdálenost, v 17 až 89 %. Slabé.
+
+**Sloupec znaků.**
+
+- **Znaky jdou po řadě dopředu.** Když se řada sedmnácti bere jako kruh, stojí další znak sloupce o 1 až 8 míst dál u 17 sousedních dvojic z 22 (počítají se dvojice, kde oba znaky na řadě stojí). Tytéž znaky rozdané mezi řádky znovu to dají 25krát z 20 000. Na blocích to nezávisí. Lamač zkusil tři způsoby počítání, takže to beru jako asi 1 %.
+- **Znaky bloku možná říkají jednu polohu kola,** a „yo“ a „oy“ by pak byla jedna poloha, ne dvě. Při vnitřním kole otočeném o 107,8° stojí `y` čtvrtého prstence pod `o` řady a zároveň `o` pod `y`, s odchylkou 0,05°. Stejně (každý znak bloku na čtvrtém prstenci pod dalším znakem bloku na řadě, poslední pod prvním, do půl buňky řady) to vyjde u všech šesti bloků, kde to jde zkusit. Jeden blok to náhodou splní v 54 % případů; všech šest naráz v 0,4 až 17 % podle toho, jak se počítá (dvojice `y o` je na listu dvakrát). Kontrolor to přepočítal stejně a dodal: je to vybrané po měření na blocích, které lamač už viděl, a zmizí, když se kolo dělí na stejné buňky (2 bloky ze 6). Rozhodl by sloupec znaků, na který se nikdo nedíval (f49v).
+
+**Oprava bloků.** RemoteFox, 10. 10. 2026: „V bloku `salf` je 2× `f` jako znak a text je u nich rozdílný. Myslím si, že je to, protože jsou špatně určeny, co ke kterému bloku patří. Podle mě tam patří `yf`, ne `ff`.“
+
+![Výřez listu f66r od řádku 61 po řádek 67 s naším čtením; vlevo dvojí přiřazení znaků ke slovům sloupce: podle projektu má saly znaky sh a y a salf znaky f a f, podle RemoteFox má saly znaky d a sh a salf znaky y a f](images/teorie/f66r_bloky_znaku.jpg)
+
+Vlevo jsou znaky každého slova sloupce podle projektu a podle RemoteFox; čísla jsou řádky textu a ¶ je začátek odstavce.
+
+- **Slovo `salf` stojí u řádku 63, jehož znak je `y`:** 23 bodů pod ním a 48 nad řádkem 64. Projekt bere ke slovu nejbližší znak, a znaky jsou v téhle části listu kreslené 10 až 30 bodů nad svým řádkem, takže mu jako bližší vyšlo `f` o řádek níž.
+- **S `y` a `f` u `salf` je každý začátek odstavce listu prvním řádkem bloku** (řádky 50, 57, 63, 67 a 70). Podle projektu byl řádek 63 druhým řádkem `saly` a blok šel přes hranici odstavce.
+- **Stejně uklouzne `raral`:** stojí 12 bodů pod řádkem 80 se znakem `p` a projekt mu dal jen `d` z řádku 81. Vychází `raral` s `p` a `d` a `qolsa` s `o` a `x`. U `qotesy` a `saiin` je nejistá už dvojice znak a řádek (34 znaků na 32 řádků).
+- **Znak `d` nad `saly` a druhé `f` nad `fary` stojí mezi dvěma slovy** a výšky je nerozhodnou; RemoteFox čte `saly` s `d` a `sh`. Bloky určí jeho přepis, který 10. 10. dokončuje; pravidlo projektu jsem neměnila.
+- **Co to dělá s tímhle pokusem.** Bloky `rary`, `sals`, `qor` a `dary` jsou v obou čteních stejné. Od řádku 63 dolů lamači počítali s bloky projektu. Slabé signály tří lamačů seděly právě na `salf` (dvakrát `f`, tedy dvakrát totéž nastavení) a na `qolsa`; s opravou padají. Věta „`salf` má dvakrát stejný znak a jiný text“ neplatí. Poloha kola podle znaků bloku s opravenými bloky drží u 7 z 8 (`salf` při 102,9°, `qolsa` při 34,6°, `raral` při 300,5°; `fary` jako `f y o` ne).
+
+**Co testy nevidí.** Šifru, kterou se řídí míň než asi třetina slov. Stav, který závisí na slovech už napsaných; řetěz, kde klíčem slova je konec slova před ním, nenašel lamač ani na listu, který si tak sám napsal. Volbu mezi několika místy téhož znaku (čtvrtý prstenec má `l` pětkrát, `s` a `y` třikrát). Jednotku jinou než slovo, kus slova nebo jeden znak. A všichni jen porovnávali řádek s řádkem: co z kola vyleze, jako text nečetl nikdo.
+
+**Soubory:** `data/kolo_dve_nastaveni_2026-10-10/` (složka každého lamače a kontrolora, jejich hlášení v `hlaseni/`, zadání v `zadani_workflow.js`, můj přepočet `hlavni/check_claims.py` a `hlavni/check_claims_run.txt`), `scripts/f66r_blocks_figure.py`, `data/f66r_blocks_figure_run.txt`
 
 ## Zadání pro další model
 
@@ -1482,3 +1537,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **10. 10., 01:01** (voynich-f0) [Pokus 20](#pokus-20-dve-kola-po-dvou-pasech) v kapitole [Kolo je dešifrovací pomůcka](#kolo-je-desifrovaci-pomucka-jak-ji-pouzit): kresba dole na listu f66r (ležící postava, dva kruhy různé velikosti a válcová nádoba) a hypotéza RemoteFox, že kolo jsou dvě kola po dvou pásech; řez prostředním prázdným pásem sedí s velikostí kruhů v kresbě, vnitřní kolo otáčené vcelku žádnou polohu nevydá.
 - **10. 10., 02:01** (voynich-f0) [Pokus 21](#pokus-21-srovnat-pismena-rozlozit-slova-skakat-po-segmentech): hra RemoteFox na dvou kolech. Jeho postup podle snímku: první `o` čtvrtého prstence pod `y` řady (vnitřní kolo o 89°), slovo řádku se najde na třetím prstenci a čte se znak řady nad ním (`daiin` dává `x`). Seznam pro tu polohu je v pokusu; moje první čtení (jiné srovnání, znaky v řadě) tam stojí zvlášť.
 - **10. 10., 02:19** (voynich-f0) [Pokus 22](#pokus-22-hrani-v-tabulkach-znak-jako-nastaveni-a-radek-jako-usek-prstence): dvě tabulky. Znak před řádkem jako nastavení dvou kol (144 způsobů čtení znak za znak, kontrola na zasazeném listu projde ve 121): nic. Řádek jako úsek prstence: jen řádky 1 a 14, oba se znakem `y`, oba první v odstavci, oba u začátku třetího prstence.
+- **10. 10., 09:30** (voynich-f0) [Pokus 24](#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol): sedm lamačů hledalo postup, kterým z jednoho řádku bloku přes dvě kola vyjde druhý (22 154 obměn, zadání RemoteFox „2× ten samý text přes dvoje nastavení“). Nenašel se žádný. Vedle toho: stejné čtvrtky má kolo jen podle počtu položek a první a třetí prstenec je mají na stejných paprscích; sloupec znaků jde po řadě dopředu; znaky bloku možná říkají jednu polohu kola. Oprava RemoteFox: `salf` má znaky `y` a `f`.

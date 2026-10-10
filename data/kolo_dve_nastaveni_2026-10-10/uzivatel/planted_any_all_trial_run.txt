@@ -1,0 +1,31 @@
+writing mode: any; the search reads by all occurrence(s), 48 variants
+planted way A/last/out/count; pool of 986 word forms; 4 synthetic leaves; 300 draws per null; slips 15%
+leaf 1: words written by the way 180, slips 39, no word fitted 0, line cannot be set 46 (wrong or unset 32%)
+   design: best B/first/in/angle/all agree 5 of 6, shares a 0.120 b 0.057 c 0.113; the planted variant ranks 4 of 48
+   held-out, frozen B/first/in/angle/all: agree 10 of 23, shares a 0.492 b 0.483 c 0.673 -> not found
+   held-out, the planted variant itself: agree 86 of 94, shares a 0.000 b 0.000 c 0.000
+   of the 180 words written by the way, 79 used the first occurrence of their ring-4 sign
+   held-out, test without the wheel (co-repeats of the last sign): 20, null a share 0.008
+leaf 2: words written by the way 186, slips 33, no word fitted 0, line cannot be set 46 (wrong or unset 30%)
+   design: best A/first/out/angle/all agree 3 of 5, shares a 0.100 b 0.027 c 0.010; the planted variant ranks 4 of 48
+   held-out, frozen A/first/out/angle/all: agree 22 of 34, shares a 0.022 b 0.003 c 0.012 -> not found
+   held-out, the planted variant itself: agree 84 of 94, shares a 0.000 b 0.000 c 0.000
+   of the 186 words written by the way, 100 used the first occurrence of their ring-4 sign
+   held-out, test without the wheel (co-repeats of the last sign): 10, null a share 0.537
+leaf 3: words written by the way 179, slips 40, no word fitted 0, line cannot be set 46 (wrong or unset 32%)
+   design: best A/gallows/in/count/all agree 3 of 3, shares a 0.107 b 0.123 c 0.093; the planted variant ranks 2 of 48
+   held-out, frozen A/gallows/in/count/all: agree 6 of 12, shares a 0.277 b 0.346 c 0.457 -> not found
+   held-out, the planted variant itself: agree 81 of 94, shares a 0.000 b 0.000 c 0.000
+   of the 179 words written by the way, 95 used the first occurrence of their ring-4 sign
+   held-out, test without the wheel (co-repeats of the last sign): 12, null a share 0.499
+leaf 4: words written by the way 178, slips 41, no word fitted 0, line cannot be set 46 (wrong or unset 33%)
+   design: best A/last/out/count/all agree 23 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 1 of 48
+   held-out, frozen A/last/out/count/all: agree 80 of 94, shares a 0.000 b 0.000 c 0.001 -> FOUND
+   held-out, the planted variant itself: agree 80 of 94, shares a 0.000 b 0.000 c 0.000
+   of the 178 words written by the way, 91 used the first occurrence of their ring-4 sign
+   held-out, test without the wheel (co-repeats of the last sign): 12, null a share 0.279
+found (the frozen variant has all three held-out shares at most 0.01): 1 of 4; of these with the planted way, sign and direction: 1
+
+real	1m2,329s
+user	1m2,219s
+sys	0m0,072s

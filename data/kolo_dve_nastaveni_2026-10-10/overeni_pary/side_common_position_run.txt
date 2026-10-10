@@ -1,0 +1,26 @@
+signs of the blocks (project reading): [('rary', ('y', 'o')), ('sals', ('s', 'sh')), ('qor', ('y', 'd', 'o')), ('dary', ('f', '169')), ('ykeol', ('x', 'air', 'd')), ('saly', ('sh', 'y')), ('salf', ('f', 'f')), ('fary', ('y', 'o')), ('qotesy', ('d', 's', 'f')), ('ykaly', ('c', '172')), ('doly', ('x', 't')), ('saiin', ('o', '195', 'l')), ('qokal', ('r', 't')), ('qolsa', ('o', 'x', 'p')), ('raral', ('d',))]
+== measured angles, all fifteen blocks
+   rary    y o      spread  0.05 at once  turns to choose from per pair: [12, 8]
+   qor     y d o    spread  1.50 at once  turns to choose from per pair: [12, 8, 8]
+   fary    y o      spread  0.05 at once  turns to choose from per pair: [12, 8]
+   doly    x t      spread  0.25 at once  turns to choose from per pair: [8, 4]
+   qokal   r t      spread  1.65 at once  turns to choose from per pair: [8, 4]
+   qolsa   o x p    spread  2.40 at once  turns to choose from per pair: [8, 8, 4]
+   every block: at once 6 of 6, mean spread 0.98; signs dealt among usable lines: a block is at once in 0.541 of cases, at least 6 at once in 0.0354 of deals; of the 4461 deals with at least 6 testable blocks, mean spread as low in 0.0011, all at once in 0.0043
+   each different run of signs once: at once 5 of 5, mean spread 1.17; signs dealt among usable lines: a block is at once in 0.538 of cases, at least 5 at once in 0.1690 of deals; of the 4911 deals with at least 5 testable blocks, mean spread as low in 0.0037, all at once in 0.0047
+== measured angles, only signs that stand before a written line (fary and doly lose their second sign)
+   rary    y o      spread  0.05 at once  turns to choose from per pair: [12, 8]
+   qor     y d o    spread  1.50 at once  turns to choose from per pair: [12, 8, 8]
+   qokal   r t      spread  1.65 at once  turns to choose from per pair: [8, 4]
+   qolsa   o x p    spread  2.40 at once  turns to choose from per pair: [8, 8, 4]
+   every block: at once 4 of 4, mean spread 1.40; signs dealt among usable lines: a block is at once in 0.502 of cases, at least 4 at once in 0.1092 of deals; of the 4796 deals with at least 4 testable blocks, mean spread as low in 0.0202, all at once in 0.0179
+   each different run of signs once: at once 4 of 4, mean spread 1.40; signs dealt among usable lines: a block is at once in 0.500 of cases, at least 4 at once in 0.1036 of deals; of the 4778 deals with at least 4 testable blocks, mean spread as low in 0.0195, all at once in 0.0178
+== equal cells (bucket geometry), all fifteen blocks
+   rary    y o      spread  2.05 at once  turns to choose from per pair: [12, 8]
+   qor     y d o    spread 17.94          turns to choose from per pair: [12, 8, 8]
+   fary    y o      spread  2.05 at once  turns to choose from per pair: [12, 8]
+   doly    x t      spread  8.23          turns to choose from per pair: [4, 4]
+   qokal   r t      spread  3.53          turns to choose from per pair: [8, 4]
+   qolsa   o x p    spread 12.06          turns to choose from per pair: [8, 4, 4]
+   every block: at once 2 of 6, mean spread 7.65; signs dealt among usable lines: a block is at once in 0.217 of cases, at least 2 at once in 0.4298 of deals; of the 4457 deals with at least 6 testable blocks, mean spread as low in 0.2589, all at once in 0.0000
+   each different run of signs once: at once 1 of 5, mean spread 8.76; signs dealt among usable lines: a block is at once in 0.217 of cases, at least 1 at once in 0.8024 of deals; of the 4912 deals with at least 5 testable blocks, mean spread as low in 0.4469, all at once in 0.0000

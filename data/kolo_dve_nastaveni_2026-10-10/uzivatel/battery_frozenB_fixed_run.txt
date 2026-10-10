@@ -1,0 +1,16 @@
+variant                  agree usable  score   null a (mean)   null b (mean)   null c (mean)   worst share
+B/last/out/count            10     23   10.0   0.401 (  9.5)   0.001 (  1.0)   0.002 (  0.8)   0.401
+
+
+variant                  agree usable  score   null a (mean)   null b (mean)   null c (mean)   worst share
+B/last/out/count             0      0    0.0   1.000 (  0.0)   1.000 (  1.7)   1.000 (  0.0)   1.000
+
+
+variant                  agree usable  score   null a (mean)   null b (mean)   null c (mean)   worst share
+B/last/out/count             6     58    6.0   0.472 (  5.5)   0.298 (  4.0)   0.311 (  4.6)   0.472
+
+
+variant                  agree usable  score   null a (mean)   null b (mean)   null c (mean)   worst share
+B/last/out/count             6     58    6.0   0.466 (  5.4)   0.436 (  5.7)   0.316 (  4.6)   0.466
+
+

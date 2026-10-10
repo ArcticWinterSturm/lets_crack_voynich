@@ -1,0 +1,14 @@
+planted way A/last/out/count; pool of 986 word forms; 2 synthetic leaves; 200 draws per null; slips 15%
+leaf 1: words written by the way 146, slips 22, no word fitted 1, line cannot be set 96 (wrong or unset 45%)
+   design: best A/last/out/count agree 17 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 1 of 53
+   held-out, frozen A/last/out/count: agree 38 of 94, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 38 of 94, shares a 0.000 b 0.000 c 0.000
+leaf 2: words written by the way 146, slips 22, no word fitted 1, line cannot be set 96 (wrong or unset 45%)
+   design: best A/last/out/count agree 19 of 23, shares a 0.000 b 0.000 c 0.000; the planted variant ranks 1 of 53
+   held-out, frozen A/last/out/count: agree 40 of 94, shares a 0.000 b 0.000 c 0.000 -> FOUND
+   held-out, the planted variant itself: agree 40 of 94, shares a 0.000 b 0.000 c 0.000
+found 2 of 2
+
+real	0m13,496s
+user	0m13,482s
+sys	0m0,012s

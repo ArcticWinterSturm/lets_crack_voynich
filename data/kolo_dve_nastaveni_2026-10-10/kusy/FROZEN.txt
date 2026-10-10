@@ -1,0 +1,33 @@
+FROZEN 2026-10-10 04:25:11 by cracker 'kusy', before any run on the held-out blocks.
+
+Named beforehand (before the design run): SA:back:D1.
+Chosen on the design blocks rary and qor by the rule "smallest share of null (a), ties to the order of the list":
+  SA:front0:D1   design score 3, null (a) mean 1.32, share 0.044; null (b) share 0.815; null (c) share 1.000
+  (the same score and shares as SA:front0:D2, D3, D5: inside the design blocks the distance does not matter).
+Variants counted on the design blocks: 60 (42 SA, 14 NAT, 4 MS). On the held-out blocks 4 DL variants are added: 64.
+
+Frozen procedure SA:front0:D1
+ 1. Text: lines f66r.50-62 from the transcript of RemoteFox with his columns (a cell with the same number of words
+    in both lines is split, another cell is joined; |p| of line 50 taken off); other blocks from the project
+    reading, words paired from the left. Variants folded: t>k, f>p, sh>ch, cth>ckh, cfh>cph, runs of i.
+ 2. Front piece without start of every word: glyphs up to the last of e ch sh k t p f ckh cth cph cfh, without the
+    run of e that closes them, without the start (qo, o, d, y, s).
+ 3. Shift of a pair of lines of one block: place of sign 2 less place of sign 1 on the row of 17
+    (o l d r v x k m f 169v t r? 170 171 y c 172; p = f, 169 = 169v), modulo 17. Blocks with a sign that is not
+    on the row are not counted. A shift k and 17-k are one shift read the other way.
+ 4. Score: number of pairs of columns (in one pair of lines or in two pairs of lines with the same shift) that
+    hold the same front piece in line 1 and the same front piece in line 2, where the two pieces differ; under
+    shift 0 every column with the same piece in both lines counts 1. On the held-out blocks pairs of columns
+    that both lie in design blocks are not counted.
+ 5. Nulls: (a) cells of the later lines of every held-out block shuffled among the columns; (b) signs dealt anew
+    among the held-out lines; (c) the 17 signs of the row dealt anew among its places. 20000 draws each for the
+    frozen variant, 1000 for the table of all variants (500 for MS, DL).
+ 6. hit only if the share of the frozen variant on the held-out blocks times 64 is at most 0.01 under every
+    null, and the planted leaf is found by the same run.
+
+ADDED 2026-10-10 04:54:57, after the held-out runs (nothing above was changed):
+ Variants counted in the end: 73 = 42 SA + 14 NAT + 4 MS + 4 DL + 4 measures of plain question 3 that are not
+ among them (co-repetition of the word without start; graded likeness of residue, body, word) + 5 with the later
+ lines read backwards (reversed_columns.py). The correction therefore multiplies by 73, not 64.
+ Frozen variant on the held-out blocks: score 14; null (a) 0.1212, (b) 0.5813, (c) 0.4416 (20000 draws each).
+ Planted leaves: found against null (a) in 16 of 16 (0 of 20000); against all three nulls times 64 in 8 of 16.

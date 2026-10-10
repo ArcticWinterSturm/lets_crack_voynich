@@ -1,0 +1,41 @@
+DESIGN on blocks rary, qor (transcript of RemoteFox, his columns)
+  rary  y   pdaiin | oteedy | opchedy | chap | chefchy | shddy | ypches | cholpchd | okedals
+  rary  o   sair | shekey | qokeedar | okal | okedy | qokeedy | qokal | okedy | qokshd
+  qor   y   qokeody | qokeody | qokeody | qokar | sheky | qokeeody | okedy | kodary
+  qor   d   ykeeody | choekeey | okeody | chekeody | qokeey | dyky | chctho | rotaiin
+  qor   o   dsheol | okaiin | sheodaiin
+  394 variants; with a hit and at least five columns read in both lines: 88; columns that could be compared: up to 23
+    distance  2.75  share 0.038  hits  2 of 17 read in both lines (23 columns), dealt mean 0.44   I/ring1/cutN/own/turn0/step1/floor0.6/word
+    distance  2.40  share 0.054  hits  4 of 23 read in both lines (23 columns), dealt mean 2.58   G/ring4/cutN/r4cell/turn0/step1/floor0.0/last
+    distance  2.37  share 0.059  hits  4 of 23 read in both lines (23 columns), dealt mean 2.57   G/ring4/cutB/r4cell/turn0/step1/floor0.0/last
+    distance  2.12  share 0.046  hits  4 of 14 read in both lines (20 columns), dealt mean 1.80   Q/ring1/cutN/r4/turn0/step0/floor0.6/word
+    distance  2.11  share 0.047  hits  4 of 14 read in both lines (20 columns), dealt mean 1.77   Q/ring1/cutN/any/turn0/step0/floor0.6/word
+    distance  2.11  share 0.055  hits  4 of 14 read in both lines (20 columns), dealt mean 1.76   Q/ring1/cutN/own/turn0/step0/floor0.6/word
+    distance  2.03  share 0.048  hits  6 of 14 read in both lines (20 columns), dealt mean 3.30   Q/ring1/cutB/any/turn0/step0/floor0.6/word
+    distance  1.99  share 0.055  hits  6 of 14 read in both lines (20 columns), dealt mean 3.28   Q/ring1/cutB/own/turn0/step0/floor0.6/word
+    distance  1.95  share 0.072  hits  3 of  7 read in both lines (20 columns), dealt mean 1.32   C/ring1/cutN/any/turn1/step-1/floor0.6/word
+    distance  1.94  share 0.084  hits  3 of  7 read in both lines (20 columns), dealt mean 1.30   C/ring1/cutN/r4/turn1/step-1/floor0.6/word
+    distance  1.94  share 0.058  hits  6 of 14 read in both lines (20 columns), dealt mean 3.34   Q/ring1/cutB/r4/turn0/step0/floor0.6/word
+    distance  1.91  share 0.090  hits  3 of  7 read in both lines (20 columns), dealt mean 1.33   C/ring1/cutN/own/turn1/step-1/floor0.6/word
+    distance  1.68  share 0.106  hits  5 of 17 read in both lines (23 columns), dealt mean 3.10   S/ring1/cutN/own/turn0/step-1/floor0.6/word
+    distance  1.59  share 0.105  hits  7 of 15 read in both lines (23 columns), dealt mean 4.62   S/ring3/cutB/rowprop/turn0/step-1/floor0.6/word
+    distance  1.53  share 0.230  hits  1 of  8 read in both lines (20 columns), dealt mean 0.24   A/ring1/cutN/any/turn1/step0/floor0.6/word
+    distance  1.50  share 0.233  hits  1 of  8 read in both lines (20 columns), dealt mean 0.25   A/ring1/cutN/r4/turn1/step0/floor0.6/word
+    distance  1.49  share 0.254  hits  1 of  5 read in both lines (20 columns), dealt mean 0.25   C/ring1/cutB/row/turn0/step1/floor0.6/word
+    distance  1.45  share 0.255  hits  1 of  8 read in both lines (20 columns), dealt mean 0.28   A/ring1/cutN/own/turn1/step0/floor0.6/word
+    distance  1.45  share 0.177  hits  4 of 15 read in both lines (23 columns), dealt mean 2.61   I/ring3/cutN/r4/turn0/step1/floor0.6/word
+    distance  1.41  share 0.190  hits  3 of  8 read in both lines (20 columns), dealt mean 1.70   A/ring1/cutB/any/turn1/step0/floor0.6/word
+    distance  1.40  share 0.138  hits  7 of 17 read in both lines (23 columns), dealt mean 4.69   S/ring1/cutB/r4/turn0/step-1/floor0.6/word
+    distance  1.34  share 0.189  hits  3 of  8 read in both lines (20 columns), dealt mean 1.78   A/ring1/cutB/r4/turn1/step0/floor0.6/word
+    distance  1.33  share 0.335  hits  1 of  5 read in both lines (20 columns), dealt mean 0.34   C/ring1/cutB/any/turn0/step1/floor0.6/word
+    distance  1.33  share 0.204  hits  3 of  8 read in both lines (20 columns), dealt mean 1.79   A/ring1/cutB/own/turn1/step0/floor0.6/word
+    distance  1.31  share 0.345  hits  1 of  5 read in both lines (20 columns), dealt mean 0.34   C/ring1/cutB/r4/turn0/step1/floor0.6/word
+FROZEN: I/ring1/cutN/own/turn0/step1/floor0.6/word
+  family A: 128 variants, 19 with a hit; best distance 1.53, share 0.230, 1 hits of 8 (A/ring1/cutN/any/turn1/step0/floor0.6/word)
+  family B: 32 variants, 16 with a hit; best distance 0.67, share 0.395, 2 hits of 17 (B/ring1/cutN/rowprop/turn0/step-1/floor0.6/word)
+  family C: 128 variants, 45 with a hit; best distance 1.95, share 0.072, 3 hits of 7 (C/ring1/cutN/any/turn1/step-1/floor0.6/word)
+  family G: 38 variants, 10 with a hit; best distance 2.40, share 0.054, 4 hits of 23 (G/ring4/cutN/r4cell/turn0/step1/floor0.0/last)
+  family I: 12 variants, 3 with a hit; best distance 2.75, share 0.038, 2 hits of 17 (I/ring1/cutN/own/turn0/step1/floor0.6/word)
+  family Q: 32 variants, 26 with a hit; best distance 2.12, share 0.046, 4 hits of 14 (Q/ring1/cutN/r4/turn0/step0/floor0.6/word)
+  family S: 24 variants, 24 with a hit; best distance 1.68, share 0.106, 5 hits of 17 (S/ring1/cutN/own/turn0/step-1/floor0.6/word)
+  shares of the 88 variants that could be judged: lowest 0.038; at most 0.05: 4 (chance gives about 4.4); at most 0.01: 0

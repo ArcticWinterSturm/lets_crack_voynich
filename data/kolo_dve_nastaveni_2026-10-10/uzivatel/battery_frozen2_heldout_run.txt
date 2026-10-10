@@ -1,0 +1,15 @@
+blocks: ['sals', 'dary', 'ykeol', 'saly']; 5000 draws per null; 1 variants
+variant                  agree usable  score   null a (mean)   null b (mean)   null c (mean)   worst share
+A/last/in/angle/all          3      8   -4.8   0.804 ( -3.4)   0.336 ( -7.8)   0.895 ( -2.2)   0.895
+
+
+blocks: ['salf', 'fary', 'qotesy', 'ykaly', 'doly', 'saiin', 'qokal', 'qolsa', 'raral']; 5000 draws per null; 1 variants
+variant                  agree usable  score   null a (mean)   null b (mean)   null c (mean)   worst share
+A/last/in/angle/all         25     70  -43.7   0.416 (-44.5)   0.953 (-24.2)   0.918 (-28.8)   0.953
+
+
+blocks: ['sals', 'dary', 'ykeol', 'saly', 'salf', 'fary', 'qotesy', 'ykaly', 'doly', 'saiin', 'qokal', 'qolsa', 'raral']; 5000 draws per null; 1 variants
+variant                  agree usable  score   null a (mean)   null b (mean)   null c (mean)   worst share
+A/last/in/angle/all         28     78  -48.5   0.550 (-47.8)   0.912 (-31.9)   0.933 (-31.3)   0.933
+
+

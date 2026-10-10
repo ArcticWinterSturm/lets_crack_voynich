@@ -1,0 +1,57 @@
+design pairs: [('rary', 'y', 'o'), ('qor', 'y', 'd'), ('qor', 'd', 'o')]
+variants: 2160, of them with any agreement possible on the design blocks: 1908
+draws of null (a): 2000; seconds: 41
+
+ excess  real   mean    sd   share  variant
+   2.31    17  12.16  1.84  0.0075  thru-A-S2|first17|glyph|nearest|all|step+
+   2.25    12   7.46  1.75  0.0145  same-B-S1|bar|glyph|nearest|all|autokey
+   2.14    14  10.39  1.35  0.0070  thru-B-S1|bar|item|first|all|step-
+   2.07    17  12.62  1.86  0.0170  thru-A-S2|first17|glyph|first|all|step+
+   2.07    17  12.62  1.86  0.0170  thru-A-S2|first17|glyph|any|all|step+
+   2.06    17  12.94  1.69  0.0160  thru-B-S2|cells|item|nearest|all|autokey
+   2.06    17  12.94  1.69  0.0160  thru-B-S2|bar|item|nearest|all|autokey
+   2.02    12   7.68  1.89  0.0240  same-A-S1|angle|item|nearest|all|autokey
+   2.02    16  11.89  1.78  0.0180  thru-A-S1|cells|item|nearest|all|step-
+   1.98    18  14.07  1.71  0.0230  thru-B-S2|bar|glyph|first|all|step+
+   1.98    16  11.70  1.93  0.0200  thru-A-S2|bar|glyph|first|all|step+
+   1.98    16  12.00  1.76  0.0215  thru-A-S1|angle|glyph|nearest|all|step+
+   1.91    40  35.71  2.00  0.0350  thru-B-S1|bar|item|any|all|step-
+   1.84     9   5.96  1.32  0.0250  thru-A-S1|bar|glyph|any|gallows|step-
+   1.81     5   2.31  1.10  0.0265  thru-B-S2|cells|glyph|first|ends|step+
+   1.81    15  11.31  1.78  0.0365  thru-A-S2|cells|item|first|all|step+
+   1.76    14  10.44  1.76  0.0325  thru-B-S2|angle|item|first|all|step+
+   1.74    12   8.42  1.79  0.0465  same-B-S1|cells|glyph|first|all|autokey
+   1.74    14  10.48  1.76  0.0420  thru-A-S2|first17|item|first|all|step+
+   1.74    14  10.48  1.76  0.0420  thru-A-S2|first17|item|nearest|all|step+
+   1.74    14  10.48  1.76  0.0420  thru-A-S2|first17|item|any|all|step+
+   1.72    14  10.95  1.46  0.0390  thru-A-S1|angle|item|any|ends|autokey
+   1.71    52  48.85  1.55  0.0405  same-A-S1|cells|item|any|all|none
+   1.67     5   2.20  1.35  0.0495  same-B-S2|cells|item|nearest|ends|autokey
+   1.66    17  13.82  1.63  0.0485  thru-B-S2|cells|glyph|first|all|step+
+   1.66    13   9.85  1.61  0.0515  same-B-S1|angle|glyph|first|all|autokey
+   1.65    17  14.00  1.51  0.0490  thru-A-S1|cells|glyph|first|all|step+
+   1.65    21  17.35  1.97  0.0530  thru-B-S2|angle|glyph|nearest|all|step+
+   1.63    16  12.37  1.99  0.0550  thru-B-S2|angle|item|nearest|all|step+
+   1.62    16  13.19  1.42  0.0515  thru-A-S1|bar|glyph|first|all|step+
+   1.61    27  22.43  2.66  0.0640  push-ring+|first17|item|any|all|autokey
+   1.59    22  17.40  2.71  0.0675  push-row-|places|item|first|all|autokey
+   1.59    16  12.58  1.91  0.0610  thru-A-S2|cells|glyph|first|all|step+
+   1.55    24  19.50  2.73  0.0815  push-row-|places|glyph|first|all|autokey
+   1.54     6   3.49  1.29  0.0540  thru-B-S2|bar|glyph|first|ends|step+
+   1.52     3   1.02  0.84  0.0425  thru-A-S1|bar|item|first|ends|step-
+   1.51    10   7.67  1.17  0.0550  thru-B-S1|cells|item|any|ends|none
+   1.51    14  11.34  1.44  0.0615  thru-A-S1|angle|item|first|all|step-
+   1.51    28  25.69  1.16  0.0625  push-ring+|cells|item|any|all|none
+   1.50    16  13.06  1.68  0.0760  thru-A-S2|angle|glyph|nearest|all|step+
+
+frozen: thru-A-S2|first17|glyph|nearest|all|step+  excess 2.31
+share of draws whose own best of 2160 variants reaches that excess: 0.7460
+best of variants under the null: median 2.53, 95th 3.14, 99th 3.47
+
+best excess by reading / geometry / unit / state:
+  reading: same-A-S1 2.02, same-A-S2 1.46, same-B-S1 2.25, same-B-S2 1.67, thru-A-S1 2.02, thru-A-S2 2.31, thru-B-S1 2.14, thru-B-S2 2.06, push-ring+ 1.61, push-ring- 1.40, push-row+ 0.96, push-row- 1.59
+  geometry: angle 2.02, cells 2.06, bar 2.25, first17 2.31, places 1.59
+  tokens: item 2.14, glyph 2.31
+  copies: first 2.14, nearest 2.31, any 2.07
+  unit: all 2.31, ends 1.81, gallows 1.84
+  state: none 1.71, autokey 2.25, step+ 2.31, step- 2.14

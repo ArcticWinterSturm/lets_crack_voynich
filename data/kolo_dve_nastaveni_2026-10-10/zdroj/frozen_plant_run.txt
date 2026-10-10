@@ -1,0 +1,14 @@
+PLANTED LEAVES (20 of each kind, held-out lines only, 300 draws; found = share at most 0.01)
+  planted copy: F1 copy              null c                                       found 20 of 20; median share 0.0000
+  planted copy: F1 copy              null a                                       found 20 of 20; median share 0.0000
+  planted copy: F3 block sum         null c                                       found 20 of 20; median share 0.0000
+  planted copy: F3 block sum         null a                                       found 20 of 20; median share 0.0000
+  planted copy: F3 block least       null c                                       found 20 of 20; median share 0.0000
+  planted copy: F3 block least       null a                                       found 20 of 20; median share 0.0000
+  planted sign: F1 copy              null c                                       found 20 of 20; median share 0.0000
+  planted sign: F1 copy              null a                                       found 20 of 20; median share 0.0000
+  planted sign: F2 sign              null c                                       found 20 of 20; median share 0.0000
+  planted sign: F2 sign              null b                                       found 20 of 20; median share 0.0000
+  planted learned: F4 learned        null c                                       found 15 of 20; median share 0.0017
+  planted learned: F4 learned        null b                                       found 16 of 20; median share 0.0033
+  planted learned: F4 learned        the same lines under the prior alone, null c found  3 of 20; median share 0.3067

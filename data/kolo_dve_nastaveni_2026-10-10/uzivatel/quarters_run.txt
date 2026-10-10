@@ -1,0 +1,19 @@
+first o of ring4: 0 300.6
+o under y of quarter 0 T = 89.0
+o under y of quarter 1 T = 180.4
+o under y of quarter 2 T = 266.5
+o under y of quarter 3 T = 350.3
+third y of ring4 under first o of row: T = 156.2
+row quarters by angle start at [304.3, 44.7, 134.1, 219.1] widths [100.4, 89.4, 85.0, 85.2]
+ring1: 51 items; by count (bar a cell at the start) the quarters hold [12, 13, 13, 13] items, start at [307.1, 21.1, 112.8, 210.4] and are [74.0, 91.7, 97.6, 96.7] degrees wide
+ring1: 51 items; by count (no bar cell) the quarters hold [13, 13, 13, 12] items, start at [307.1, 28.5, 121.5, 221.2] and are [81.4, 93.0, 99.7, 85.9] degrees wide
+ring1: by the angle of the row quarters the quarters hold [16, 11, 12, 12] items
+ring3: 31 items; by count (bar a cell at the start) the quarters hold [7, 8, 8, 8] items, start at [300.6, 20.9, 100.7, 205.3] and are [80.3, 79.8, 104.6, 95.3] degrees wide
+ring3: 31 items; by count (no bar cell) the quarters hold [8, 8, 8, 7] items, start at [300.6, 25.9, 122.1, 221.8] and are [85.3, 96.2, 99.7, 78.8] degrees wide
+ring3: by the angle of the row quarters the quarters hold [10, 7, 7, 7] items
+ring4: 35 items; by count (bar a cell at the start) the quarters hold [8, 9, 9, 9] items, start at [293.6, 6.1, 73.0, 150.1] and are [72.5, 66.9, 77.1, 143.5] degrees wide
+ring4: 35 items; by count (no bar cell) the quarters hold [9, 9, 9, 8] items, start at [293.6, 12.9, 85.5, 157.4] and are [79.3, 72.6, 71.9, 136.2] degrees wide
+ring4: by the angle of the row quarters the quarters hold [12, 11, 6, 6] items
+count geometry, wheel as drawn (turn 0): row sign over ring4 items of the first quarter:
+  o<d, v<v, l<k, r<f, m<t, aiin<170, d<y, 170<172, c<o
+angle geometry, wheel as drawn:  o<172, v<o, l<l, r<r, m<v, aiin<k, d<169v, 170<t, c<r?

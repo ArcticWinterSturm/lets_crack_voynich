@@ -1,0 +1,60 @@
+LEAVE ONE OUT: IS THE RELATION OF THE NINE CELLS AND THE LINE REGULAR?
+  f66r.50 sign y  cells as groups: left-out pairs    11.3 (null a 0.0100, shuffled mean  -15.3);  prior alone    13.2 (null a 0.0030, shuffled mean  -18.4)
+  f66r.50 sign y  cells as words : left-out pairs   -11.8 (null a 0.2160, shuffled mean  -19.1);  prior alone    -5.5 (null a 0.0560, shuffled mean  -24.2)
+  f66r.51 sign o  cells as groups: left-out pairs   -11.8 (null a 0.3080, shuffled mean  -15.8);  prior alone    -3.8 (null a 0.0780, shuffled mean  -14.3)
+  f66r.51 sign o  cells as words : left-out pairs   -19.7 (null a 0.4630, shuffled mean  -20.3);  prior alone   -15.4 (null a 0.1780, shuffled mean  -22.7)
+
+LEARNED TRANSFORMATIONS
+  prior: kept 0 of 0 glyphs; 
+  y: kept 18 of 22 glyphs; +d x2
+  o groups: kept 14 of 34 glyphs; 
+  o words: kept 15 of 44 glyphs; o>d x2, e>- x3
+
+SEARCH UNDER A LEARNED TRANSFORMATION (design lines)
+  f66r.50 sign y ring3 under y       : run   30.6 cw  null c 0.0030   daiin>pdaiin; otey>oteedy; ofchey>opchedy; shes>ypches; okeeod>okedals
+  f66r.50 sign y ring3 under prior   : run   23.5 cw  null c 0.0060   daiin>pdaiin; otey>oteedy; ofchey>opchedy; shes>ypches
+  f66r.50 sign y ring3 under o groups: run   20.2 cw  null c 0.0370   daiin>pdaiin; otey>oteedy; ofchey>opchedy; shes>ypches; dkedar>okedals
+  f66r.50 sign y ring1 under y       : run   14.8 cw  null c 0.4410   daiir>pdaiin; otey>oteedy; dshdy>opchedy; pchchy>chefchy
+  f66r.50 sign y ring1 under prior   : run   12.3 cw  null c 0.5200   daiir>pdaiin; otey>oteedy; dshdy>opchedy
+  f66r.50 sign y ring1 under o groups: run   12.4 acw null c 0.3230   opaiin>pdaiin; pchchy>opchedy
+  f66r.51 sign o ring3 under o groups: run   33.7 cw  null c 0.0620   daiin>sair; otey>shekey; ofchey>qokeedar; shes>okal; okeeod>okedy; lkeeol>qokeedy; dkedar>okedy
+  f66r.51 sign o ring3 under prior   : run   12.2 cw  null c 0.8810   kedar>qokeedar; otal>okal; otey>okedy; okeeod>qokeedy
+  f66r.51 sign o ring3 under y       : run   15.3 cw  null c 0.5260   kedar>qokeedar; otal>okal; otey>okedy; okeeod>qokeedy
+  f66r.51 sign o ring1 under o groups: run   26.2 acw null c 0.7060   saiin>sair; shkeal>shekey; okal>okal; okal>okedy; qokar>qokal; okeey>okedy
+  f66r.51 sign o ring1 under prior   : run   23.3 acw null c 0.3420   saiin>sair; sher>shekey; okal>okal; okal>okedy; qokar>qokal; okeey>okedy
+  f66r.51 sign o ring1 under y       : run   23.4 acw null c 0.5290   saiin>sair; sher>shekey; okal>okal; okal>okedy; qokar>qokal; okeey>okedy
+  f66r.54 sign y ring3 under y       : run   13.9 acw null c 0.3890   okeeod>qokeeody; otey>okedy; daro>kodary
+  f66r.54 sign y ring3 under prior   : run   13.0 cw  null c 0.3950   shes>sheky; okeeod>qokeeody; dkedar>kodary
+  f66r.54 sign y ring3 under o groups: run   18.5 acw null c 0.0980   dkedar>qokeody; lkeeol>qokeody; okeeod>qokeody; shes>sheky; ofchey>qokeeody; otey>okedy; daiin>kodary
+  f66r.54 sign y ring1 under y       : run   17.4 cw  null c 0.3240   karody>qokeody; okeey>qokeody; qokar>qokar; sher>sheky; okees>qokeeody; okey>okedy
+  f66r.54 sign y ring1 under prior   : run   16.1 cw  null c 0.3750   karody>qokeody; okeey>qokeody; qokar>qokar
+  f66r.54 sign y ring1 under o groups: run   18.9 acw null c 0.1290   okal>qokeody; okal>qokeody; qokar>qokar; okeey>qokeeody; karody>okedy; dal>kodary
+  f66r.56 sign o ring3 under o groups: run   14.5 acw null c 0.6320   aiin>okaiin; daiin>sheodaiin
+  f66r.56 sign o ring3 under prior   : run   16.4 acw null c 0.7610   aiin>okaiin; daiin>sheodaiin
+  f66r.56 sign o ring3 under y       : run   17.9 acw null c 0.5940   aiin>okaiin; daiin>sheodaiin
+  f66r.56 sign o ring1 under o groups: run    7.7 cw  null c 0.6910   sher>dsheol; saiin>okaiin
+  f66r.56 sign o ring1 under prior   : run    9.4 cw  null c 0.8560   sher>dsheol; saiin>okaiin
+  f66r.56 sign o ring1 under y       : run   10.0 cw  null c 0.8450   opaiin>okaiin; dal>sheodaiin
+  f66r.56 sign o ring3 under o words : run   13.1 acw null c 0.6650   aiin>okaiin; daiin>sheodaiin
+  f66r.56 sign o ring3 under prior   : run   16.4 acw null c 0.7610   aiin>okaiin; daiin>sheodaiin
+  f66r.56 sign o ring3 under y       : run   17.9 acw null c 0.5940   aiin>okaiin; daiin>sheodaiin
+  f66r.56 sign o ring1 under o words : run    7.5 cw  null c 0.4940   sher>dsheol; saiin>okaiin
+  f66r.56 sign o ring1 under prior   : run    9.4 cw  null c 0.8560   sher>dsheol; saiin>okaiin
+  f66r.56 sign o ring1 under y       : run   10.0 cw  null c 0.8450   opaiin>okaiin; dal>sheodaiin
+
+WINDOWS OF THE SIGN IN THE ROW (ring 3 as drawn, clockwise, L1 strict)
+  f66r.50 sign y: best window  16.5; dealt rings as good 0.0000; row places that do as well 6 of 17; best place gives  16.5
+  f66r.51 sign o: best window   5.0; dealt rings as good 1.0000; row places that do as well 17 of 17; best place gives   6.8
+  f66r.54 sign y: best window   6.0; dealt rings as good 0.6660; row places that do as well 8 of 17; best place gives   6.0
+  f66r.55 sign d: best window   6.0; dealt rings as good 0.1970; row places that do as well 8 of 17; best place gives   6.0
+  f66r.56 sign o: best window   5.5; dealt rings as good 0.7100; row places that do as well 17 of 17; best place gives   5.8
+
+ONE WINDOW FOR ALL LINES OF A BLOCK (ring 3)
+  block rary L1 strict: sum of runs in one window  23.0 (cw in [otal daro daiin otey ofchey shes okeeod]); dealt rings as good 0.0050
+  block rary L1 graded: sum of runs in one window  23.5 (cw in [otal daro daiin otey ofchey shes okeeod]); dealt rings as good 0.0080
+  block rary L2 graded: sum of runs in one window  25.5 (cw in [otal daro daiin otey ofchey shes okeeod]); dealt rings as good 0.0080
+  block qor L1 strict: sum of runs in one window  21.0 (acw in [otal daro daiin otey ofchey shes okeeod]); dealt rings as good 0.3300
+  block qor L1 graded: sum of runs in one window  24.0 (acw in [daro daiin otey ofchey shes okeeod lkeeol]); dealt rings as good 0.1420
+  block qor L2 graded: sum of runs in one window  26.5 (acw in [daro daiin otey ofchey shes okeeod lkeeol]); dealt rings as good 0.0380
+
+variants in this script: 45

@@ -1,0 +1,66 @@
+{
+ "leaf": "scanplant_quarter",
+ "frozen": "quarter|item|any|ends|absolute",
+ "design_excess": 4.0036219072785055,
+ "design_share_best_of_scans": 0.0,
+ "scans": 168,
+ "held_out": {
+  "pairs": 13,
+  "real": 195.64307326106095,
+  "null_mean": 113.7460864114099,
+  "null_sd": 6.9375047891139605,
+  "excess": 10.226824002611407,
+  "share_a": 0.0,
+  "share_a_best_of_scans": 0.0,
+  "best_scan": "quarter|item|any|all|absolute",
+  "best_scan_excess": 12.300640142893993,
+  "best_scan_share_best_of_scans": 0.0,
+  "null_best_of_scans_median": 2.202286466264555,
+  "null_best_of_scans_99th": 3.590507457267203
+ },
+ "planted_scan": {
+  "excess": 12.300640142893993,
+  "rank": 1,
+  "share_best_of_scans": 0.0
+ },
+ "held_out_transcript": {
+  "pairs": 4,
+  "real": 69.71017219361005,
+  "null_mean": 38.73616627650274,
+  "null_sd": 4.511299148076073,
+  "excess": 5.137292543246605,
+  "share_a": 0.0,
+  "share_a_best_of_scans": 0.0,
+  "best_scan": "quarter|item|any|ends|absolute",
+  "best_scan_excess": 5.137292543246605,
+  "best_scan_share_best_of_scans": 0.0,
+  "null_best_of_scans_median": 1.8729669584704167,
+  "null_best_of_scans_99th": 3.224179883599647
+ },
+ "held_out_project": {
+  "pairs": 9,
+  "real": 125.9329010674509,
+  "null_mean": 75.00992013490716,
+  "null_sd": 5.133288723635737,
+  "excess": 7.824989479803788,
+  "share_a": 0.0,
+  "share_a_best_of_scans": 0.0,
+  "best_scan": "quarter|item|any|all|absolute",
+  "best_scan_excess": 9.861715044629323,
+  "best_scan_share_best_of_scans": 0.0,
+  "null_best_of_scans_median": 2.058416867338954,
+  "null_best_of_scans_99th": 3.474451729378985
+ },
+ "wheel_dealt_anew": {
+  "real_bits": 195.64307326106095,
+  "real_excess": 9.796839956566785,
+  "bits_mean": 110.08717062809222,
+  "excess_mean": 1.3912107985296862,
+  "share_by_bits": 0.0,
+  "share_by_excess": 0.0,
+  "share": 0.0
+ },
+ "heldout_null_share": 0.0,
+ "corrected_null_share": 0.0,
+ "found": true
+}

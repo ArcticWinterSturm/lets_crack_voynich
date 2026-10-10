@@ -1,0 +1,57 @@
+second-to-last glyphs of the real groups: {'d': 120, 'o': 49, 'a': 42, 'e': 39, 'ii': 36, 'k': 27, 'l': 13, 't': 13, 'ch': 7, 'i': 6, 'sh': 6, 'r': 6, 'y': 3, 'h': 2, None: 1, 'f': 1}
+row signs written there at least 3 times: ['ch', 'd', 'k', 'l', 'o', 'r', 'sh', 't', 'y']
+real leaf: own agreeing columns design 4/23, held-out 6/83
+
+free plant 1: groups written as meant 0.72; own agreeing columns design 11/23, held-out 65/83 of 135
+   sample: qotolqofy kcheo169vy qotycheda172r qotor qokeeddr axn qok172y toshdo / okcho169vy sheodr?l shcthy qokdl chevs lxr choeke172y shckhvr
+   pipeline found True; planted variant frozen at place 1; the variant alone on held-out: 65, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+free plant 2: groups written as meant 0.73; own agreeing columns design 21/23, held-out 59/83 of 135
+   sample: cheo170y shedy dml oteeyldar?n oky otchemy qokeomy da170y / qokeo171y chekepy shepy keo171y ykpl qokedml chomy she170y
+   pipeline found True; planted variant frozen at place 0; the variant alone on held-out: 59, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+free plant 3: groups written as meant 0.69; own agreeing columns design 17/23, held-out 57/83 of 135
+   sample: qokashr yke171o sheodatn lcher?y chekfy lchpy ra171n chckhry / ykshe172y ypchchs qoty pchedy che169vy qokoralsh169vs qokchl chevy
+   pipeline found True; planted variant frozen at place 0; the variant alone on held-out: 57, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+free plant 4: groups written as meant 0.74; own agreeing columns design 17/23, held-out 58/83 of 135
+   sample: oteeyldatn dshell qoche171y qokshy qokeoky ch169vy darn ykeeooy / okedy fchedlr shokachr shd172y tocphepy ykaty qokeory kaody
+   pipeline found True; planted variant frozen at place 0; the variant alone on held-out: 58, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+free plant 5: groups written as meant 0.71; own agreeing columns design 16/23, held-out 65/83 of 135
+   sample: ykavy okeey 170y dol qocthedy kfl lor choshy / cheeskarky daiin da171y shetl xl qokeody chcphedr yka172y
+   pipeline found True; planted variant frozen at place 0; the variant alone on held-out: 65, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+free plant 6: groups written as meant 0.71; own agreeing columns design 17/23, held-out 54/83 of 135
+   sample: yktl dlr datn qotevy karfy rotaxn shddy sheory / okety qochedy shky qokol da169vn cheexy lchevy qovy
+   pipeline found True; planted variant frozen at place 0; the variant alone on held-out: 54, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+free plant 7: groups written as meant 0.72; own agreeing columns design 17/23, held-out 58/83 of 135
+   sample: oteeshy dalshefy qochy qody okpl ykaxy okeofy kodar?y / qokeo172y qokeeo169vy da172n ykol qoka169vr dakn chekeey che170l
+   pipeline found True; planted variant frozen at place 3; the variant alone on held-out: 58, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+free plant 8: groups written as meant 0.70; own agreeing columns design 12/23, held-out 59/83 of 135
+   sample: dalty chcpheor qokchly cheoty okely qocthe171y shckhyr shchd / chcphetr lshechy shddy ltshor?y shly chcphechr qokeeody dal172l
+   pipeline found True; planted variant frozen at place 4; the variant alone on held-out: 59, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+free: pipeline found 8 of 8; the frozen variant alone would pass in 8 of 8
+
+realistic plant 1: groups written as meant 0.72; own agreeing columns design 19/23, held-out 63/83 of 135
+   sample: cheely cheoy kodaly shekaor keoyy tchoo dairakodys cheeky / fchdlr shdy qokal keoly shr qokeeddr shchl daln
+   pipeline found True; planted variant frozen at place 0; the variant alone on held-out: 63, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+realistic plant 2: groups written as meant 0.74; own agreeing columns design 20/23, held-out 66/83 of 135
+   sample: qokeeody okyd shckheory qochedy qooy ykrl darokeeyshyy oteety / dalry qokeys karry ykary qokeedy otalor dshr sholty
+   pipeline found True; planted variant frozen at place 0; the variant alone on held-out: 66, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+realistic plant 3: groups written as meant 0.72; own agreeing columns design 19/23, held-out 60/83 of 135
+   sample: chetdr okedads chto qokyd qokydayn cheys shedy ypchds / lshery chekery sheodatn cfhchl shekachy dayy dchl axrr
+   pipeline found True; planted variant frozen at place 0; the variant alone on held-out: 60, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+realistic plant 4: groups written as meant 0.72; own agreeing columns design 15/23, held-out 62/83 of 135
+   sample: kardy chcpheyr choo okarn qoly okaln chty cheeyy / oteery chekechy shely shddy chekeoly cthly dyty cheyy
+   pipeline found True; planted variant frozen at place None; the variant alone on held-out: 62, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+realistic plant 5: groups written as meant 0.70; own agreeing columns design 15/23, held-out 58/83 of 135
+   sample: daltl okll chckhery kchoyy chero chdp qotrl chetyr / lshety ypches lor qocheshy qokry dary pdarn lor
+   pipeline found True; planted variant frozen at place 0; the variant alone on held-out: 58, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+realistic plant 6: groups written as meant 0.71; own agreeing columns design 17/23, held-out 58/83 of 135
+   sample: cheeskarty shety lsheoty lkeety shld okeoly lkeol chefoy / okedats chety yktl qopty fchedyr chekeody kecholy dairakodds
+   pipeline found True; planted variant frozen at place 1; the variant alone on held-out: 58, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+realistic plant 7: groups written as meant 0.71; own agreeing columns design 17/23, held-out 63/83 of 135
+   sample: cfhtl tocphety qody akarily cheoyy sairtl chcthedy cheodrr / cthty shol drl daln sholdy rotaiin shokarr ykrl
+   pipeline found True; planted variant frozen at place 0; the variant alone on held-out: 63, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+realistic plant 8: groups written as meant 0.74; own agreeing columns design 17/23, held-out 67/83 of 135
+   sample: qokeoty chety kol chekely dayn okeoy qokyl oteety / oktl oteoty shekeely chly akarchy ypchls chachy qokeoty
+   pipeline found True; planted variant frozen at place 1; the variant alone on held-out: 67, shares a 0.0005 b 0.0005 c 0.0007, largest times 11 = 0.0073
+realistic: pipeline found 8 of 8; the frozen variant alone would pass in 8 of 8
+
+56 s

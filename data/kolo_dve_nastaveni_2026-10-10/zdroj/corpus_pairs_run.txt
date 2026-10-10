@@ -1,0 +1,47 @@
+STRICT (one change in four glyphs allowed)
+pages with at least 60 pairs of neighbouring words: 171; pairs like a clockwise pair of ring words in the whole book: 3090 of 30945
+the ten pages with the highest rate: f33r 20/67 (0.299); f107v 97/413 (0.235); f114v 73/335 (0.218); f94r 14/70 (0.200); f114r 83/415 (0.200); f113v 90/453 (0.199); f40v 16/86 (0.186); f107r 79/436 (0.181); f40r 16/92 (0.174); f86v6 77/445 (0.173)
+f66r: 27 of 262 pairs (0.103), rank 52 of 171; anticlockwise 29; single words like a ring word 204 of 294 (0.694)
+f66r by single words: rank 46 of 171; the book: 23005 of 35075 (0.656)
+  f66r.50: pdaiin oteedy  <  ring3 daiin otey
+  f66r.50: oteedy opchedy  <  ring3 otey ofchey
+  f66r.51: sair shekey  <  ring1 daiir otey
+  f66r.53: qotedy chdy  <  ring1 otey dshdy
+  f66r.53: dar qotey  <  ring1 daiir otey
+  f66r.54: sheky qokeeody  <  ring4 sheky oteeody
+  f66r.56: okaiin sheodaiin  <  ring3 daiin aiin
+  f66r.57: dairykodas okyd  <  ring3 daiin otey
+  f66r.58: shekair choty  <  ring1 daiir otey
+  f66r.58: dar okeey  <  ring1 daiir otey
+  f66r.58: okeey shdy  <  ring1 otey dshdy
+  f66r.60: qokchedy qopchy  <  ring3 otey ofchey
+  f66r.61: daly daiin  <  ring3 dal daiin
+  f66r.63: sholfordaiin qotar  <  ring3 aiin otal
+  f66r.63: qotar otalor  <  ring1 okal okal
+  f66r.63: dar odair  <  ring3 daro daiin
+  f66r.67: qokaldy ytarody  <  ring3 otal daro
+  f66r.68: daiin daiin  <  ring3 daiin aiin
+  f66r.69: dary okees  <  ring1 daiir otey
+  f66r.74: otchedy oteochey  <  ring3 otey ofchey
+  f66r.74: oteochey tolchedy  <  ring3 otey ofchey
+  f66r.74: daiin otam  <  ring3 aiin otal
+  f66r.77: cheoky ykchdy  <  ring1 otey dshdy
+  f66r.78: dalol lodaiin  <  ring3 daro daiin
+  f66r.79: ldaiin okalchedy  <  ring3 aiin otal
+  f66r.80: shey qoteoly  <  ring4 sheky oteeody
+  f66r.80: qoteoly raiin  <  ring4 oteeody aiin
+
+EXACT (the ring word lies in the word unchanged)
+pages with at least 60 pairs of neighbouring words: 171; pairs like a clockwise pair of ring words in the whole book: 603 of 30945
+the ten pages with the highest rate: f37v 7/66 (0.106); f33r 6/67 (0.090); f38v 5/60 (0.083); f114v 23/335 (0.069); f32v 5/78 (0.064); f58v 20/336 (0.060); f114r 24/415 (0.058); f47r 3/65 (0.046); f70r2 4/87 (0.046); f31r 4/87 (0.046)
+f66r: 8 of 262 pairs (0.031), rank 34 of 171; anticlockwise 6; single words like a ring word 115 of 294 (0.391)
+f66r by single words: rank 31 of 171; the book: 11862 of 35075 (0.338)
+  f66r.50: pdaiin oteedy  <  ring3 daiin otey
+  f66r.50: oteedy opchedy  <  ring3 otey ofchey
+  f66r.54: sheky qokeeody  <  ring4 sheky oteeody
+  f66r.61: daly daiin  <  ring3 dal daiin
+  f66r.63: qotar otalor  <  ring1 qokar okal
+  f66r.68: daiin daiin  <  ring3 daiin aiin
+  f66r.78: dalol lodaiin  <  ring3 dal daiin
+  f66r.79: ldaiin okalchedy  <  ring3 aiin otal
+

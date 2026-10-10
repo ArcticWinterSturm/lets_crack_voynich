@@ -1,0 +1,19 @@
+| word | line above | by | line below | by | nearest sign | by | line of that sign | signs by the project | |
+|---|---|---|---|---|---|---|---|---|---|
+| rary | - | - | f66r.50 | 2 | y | 24 | f66r.50 | y o |  |
+| sals | f66r.52 | 9 | f66r.53 | 58 | s | 7 | f66r.52 | s sh |  |
+| qor | f66r.54 | 19 | f66r.55 | 42 | y | 11 | f66r.54 | y d o |  |
+| dary | f66r.56 | 53 | f66r.57 | 16 | f | 17 | f66r.57 | f 169 |  |
+| ykeol | f66r.58 | 56 | f66r.59 | 4 | x | 21 | f66r.59 | x air d |  |
+| saly | f66r.61 | 38 | f66r.62 | 24 | sh | 14 | f66r.62 | sh y |  |
+| salf | f66r.63 | 23 | f66r.64 | 48 | f | 21 | f66r.64 | f f | the nearest line is f66r.63 |
+| fary | f66r.65 | 52 | f66r.66 | 13 | y | 13 | f66r.66 | y o |  |
+| qotesy | f66r.67 | 44 | f66r.68 | 34 | d | 21 | f66r.67 | d s f | the nearest line is f66r.68 |
+| ykaly | f66r.69 | 63 | f66r.70 | 27 | c | 11 | f66r.70 | c 172 |  |
+| doly | f66r.72 | 4 | f66r.73 | 78 | x | 18 | f66r.72 | x t |  |
+| saiin | f66r.73 | 55 | f66r.74 | 20 | o | 23 | f66r.73 | o 195 l | the nearest line is f66r.74 |
+| qokal | f66r.75 | 46 | f66r.76 | 27 | r | 10 | f66r.76 | r t |  |
+| qolsa | f66r.77 | 62 | f66r.78 | 10 | o | 20 | f66r.78 | o x p |  |
+| raral | f66r.80 | 12 | f66r.81 | 48 | d | 21 | f66r.81 | d | the nearest line is f66r.80 |
+
+picture f66r_bloky_znaku.jpg: 2310 x 663, signs 12 to 19 of the column
