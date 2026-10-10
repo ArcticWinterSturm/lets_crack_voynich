@@ -2161,7 +2161,7 @@ Text, jak je psán, volné tvary sloučené:
 
 Meze: jeden list a dva příklady. Nula na kole bere slova, jak na kole jsou, takže říká jen, jak vzácné je, že dvě slova s rámem stojí právě za svými značkami, ne jak vzácné je, že taková slova na kole vůbec jsou. Sloučení `k` a `t` u středů jsem přidala až poté, co jsem ve výpisu viděla `oteeod`; 2 % je podíl mezi dvojicemi rámů, ne zkouška s nulou, a řádků v té tabulce je dvanáct. V podobách s řezem dvojče není. Pravidlo, které slovo změní k nepoznání nebo platí jen v některém stavu, tyhle počty nevidí. Bez recenze.
 
-**Soubory:** `scripts/f57v_rewrite_rule.py`, `data/f57v_rewrite_rule_run.txt`, `images/znacky/f57v_dvojice_tvary.jpg`, FAKTA I68
+**Soubory:** `scripts/f57v_rewrite_rule.py`, `data/f57v_rewrite_rule_run.txt`, `images/znacky/f57v_dvojice_tvary.jpg` (kreslí `scripts/f57v_pair_shapes_figure.py`, od 10. 10. 2026 s `l m` místo `l g`), FAKTA I68
 
 #### Čtou se prstence 1 a 3 zprava doleva?
 

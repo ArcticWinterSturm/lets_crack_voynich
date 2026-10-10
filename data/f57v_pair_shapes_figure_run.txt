@@ -1,0 +1,16 @@
+| prstenec | značky | slovo za nimi | skupina začíná | slovo končí |
+|---|---|---|---|---|
+| 1 | `o d` | `soefchees` | 351.25° | 8.40° |
+| 3 | `o d` | `okeeod` | 355.60° | 20.15° |
+| 1 | `s y` | `daiir` | 96.25° | 111.60° |
+| 3 | `s y` | `chedaiin` | 90.85° | 119.95° |
+| 1 | `l m` | `sos` | 9.45° | 20.50° |
+| 3 | `l o` | `lkeeol` | 21.70° | 45.85° |
+| 1 | `f o` | `rkedam` | 37.05° | 52.45° |
+| 1 | `a r` | `opaiin` | 158.55° | 174.70° |
+| 1 | `v r` | `okeey` | 195.50° | 209.30° |
+| 1 | `d o l` | `shkeal` | 248.20° | 268.10° |
+| 1 | `o k` | `sher` | 281.60° | 295.85° |
+
+f57v_dvojice_tvary.jpg: 11 strips
+groups of marks not shown: 1 `sh`, 1 `v`, 1 `vs ar`, 3 `@172;`, 3 `k`, 3 `sh`, 3 `v`, 3 `vo`, 3 `x`, 3 `yf`

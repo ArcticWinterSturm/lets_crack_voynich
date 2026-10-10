@@ -4738,3 +4738,12 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - úsek prstence v řádku (slovo prstence celé ve slově řádku, nejvýš jedna změna ze čtyř glyfů; běh slov po pořádku, po směru i proti; nula: slova prstence rozdaná po svých místech, 200krát), sloučené čtení: řádek 1 a 3. prstenec, běh 6,4, 0 z 200 (`daiin` `otey` `ofchey` `shes` `okeeod`); řádek 14 a 3. prstenec, běh 3,4, 0 z 200 (`daiin` `otal` `daro` `daiin`); jak je psáno: řádek 1 a 1. prstenec (`daiir` `otey` `dshdy` `dkals`), 0 z 200, řádek 8 a 1. prstenec 1,0 %; s `aiin` jako jedním znakem jen řádek 1
 - ve scratchpadu: po sloučení má slova 3. prstenec `otey`, `okeeod`, `daiin`, `otal` v sobě většina řádků bez ohledu na znak
 - → pokus 22 v kapitole „Kolo je dešifrovací pomůcka“
+
+### Obrázek dvojic značek s `l m`, sbalený oddíl o čáře, hypotézy na konec (`scripts/f57v_pair_shapes_figure.py`; relace voynich-13, 10. 10. 2026; RemoteFox: „tady je pořád lg, žádný g není, je to m, přegeneruj“)
+
+- `images/znacky/f57v_dvojice_tvary.jpg` (commit `7d5833d`, 6. 10.) neměl v repozitáři skript; přegenerování po změně `g` → `m` z 9. 10. šlo po skriptech, a tak ho minulo
+- nový skript bere skupiny značek z `f57v_reading.joined` přes `f57v_ring_order.things` a `mark_groups`; kreslí 11 skupin (`SHOWN`): 1 `o d` `soefchees`, 3 `o d` `okeeod`, 1 `s y` `daiir`, 3 `s y` `chedaiin`, 1 `l m` `sos`, 3 `l o` `lkeeol`, 1 `f o` `rkedam`, 1 `a r` `opaiin`, 1 `v r` `okeey`, 1 `d o l` `shkeal`, 1 `o k` `sher`
+- výřez: pás prstence (1: 1066 až 1190, 3: 672 až 788 bodů od středu) od 40 bodů skenu před první značkou po 40 bodů za koncem slova, narovnaný, zvětšený 2,5krát; skupina `l m` začíná na 9,45°, slovo `sos` končí na 20,50°
+- nekreslené skupiny značek dnešního čtení: 1 `sh`, 1 `v`, 1 `vs ar`, 3 `@172;`, 3 `k`, 3 `sh`, 3 `v`, 3 `vo`, 3 `x`, 3 `yf`
+- stránka analýzy kola: v tabulce hypotéz u deváté `l m` (měřeno jako `l g`, I76); věta o čáře na začátku je nadpis čtvrté úrovně se sbaleným obrázkem; kapitola „Hypotézy k ověření“ přesunutá na konec souboru, kotva stejná
+- beze změny: `images/znacky/f57v_dvojice.jpg` (skript `f57v_mark_pairs.py` čte tabulku přepisu, měření I37) má `l g` dál
