@@ -828,6 +828,20 @@ Celý řádek 50 dá podle čtenáře `c r? 169 | o r . . r? l | o c . . r? l | 
 - **Opis na listu pravidla neukazuje.** Z jedenácti rozdílů mezi slovy třetího prstence a jejich opisem na listu jdou jako pár zapsat dva.
 - Čtení „pár je spoj: `o` nebo háček (`r`, `s`) a znak, který přijde po něm přes hranici slova“ kontrolor nepotvrdil. Množina znaků je vybraná po prohlédnutí (při volné volbě ji dá 7 až 30 % rozdaných kol) a skutečné spoje textu nesou jiné znaky (`l`, `r`, `y`). Výsledek o značkách jako příkladech švu ([Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#znacky-a-slovo-jako-priklad-pravidla), I90) tím neposiluje ani neoslabuje.
 
+**Pravidlo švu jako přepisovací pravidlo.** Čtení z oddílu [Značky a slovo jako příklad pravidla](remotefox_analyza_kola.md#znacky-a-slovo-jako-priklad-pravidla) čtenáři nedostali, oddíl vznikl až po jejich spuštění. Říká: poslední značka skupiny je konec toho, co už stojí, slovo za ní má začátek, jaký text po takovém konci dává nejčastěji, a začátek slova (`o`, `d`, `qo`, nic) je lepidlo mezi dvěma slovy, ne část zprávy. Zkusila jsem ho sama, stejnou tabulkou, na třech zápisech začátku a na řádcích 50 a 51: u každého slova, které stojí za jiným slovem, jestli má nejčastější začátek svého místa, a co ze slova zbude bez začátku.
+
+| kde | začátek podle pravidla | bez začátků |
+|---|---|---|
+| kolo, třetí prstenec od čáry | 3 ze 3 | `daiin tey fchey shes` |
+| f66r.50 | 6 z 8 | `pdaiin teedy pchedy chap chefchy shddy pches cholpchd kedals` |
+| f86v5.7 | 4 z 8 | `pdaiin teedy pchey por tol kshdy pcheey shdar fchcfhy` |
+| f66r.51 | 6 z 8 | `sair shekey keedar kal kedy keedy kal kedy kshd` |
+
+- **Bez začátků jsou tři zápisy začátku skoro stejné.** Druhé slovo je na listu i na f86v5 `teedy` (psáno `oteedy` a `qoteedy`), třetí je na kole `fchey` a na f86v5 `pchey`. Liší se právě začátek (`o` proti `qo`), počet `e`, `d` před `-y` a volba `f` nebo `p`. To mluví pro čtení „začátek je lepidlo, ne zpráva“.
+- **Na listu pravidlo pracuje silně.** Z 254 slov uvnitř řádků má 193 nejčastější začátek svého místa; se slovy každého řádku v přeházeném pořadí jich je v průměru 159 a ani jednou z 2000 tolik.
+- **Řádek 51 je čistý příklad:** `qo` po `-y` čtyřikrát ze čtyř, `o` po `-r`, před `sh` nic. Obě `okedy` po `-l` mají druhý nejčastější začátek (`o` 34 % proti ničemu 36 %).
+- Kde psaný začátek nejčastější není (61 slov z 254, na f86v5.7 čtyři z osmi), může odchylka nést něco navíc. Nezkoušeno.
+
 **Slova kolem.**
 
 ![Tři výřezy ze skenů pod sebou: začátek třetího prstence kola daiin otey ofchey shes, začátek řádku f66r.50 pdaiin oteedy opchedy chap a začátek řádku f86v5.7 pdaiin qoteedy opchey qopor](images/teorie/zacatek_trikrat.jpg)
@@ -839,11 +853,11 @@ Celý řádek 50 dá podle čtenáře `c r? 169 | o r . . r? l | o c . . r? l | 
 - Čtení první čtvrtiny třetího prstence jako „úvodní slova, slovo seznamu a holý seznam: skupina značek a jedno až šest slov, dvacetkrát“ (záhlaví s tabulkou místo pravidel psaných větou) kontrolor nepotvrdil: stejné role dostane 80 % běžných slov knihy a totéž vyjde na prstenci se slovy přeházenými.
 - Odhad „řádek 51 je řada čísel nebo seznam“ (sedm z devíti slov začíná stejně) taky ne: kniha má takových míst 59 a stránky s přeházenými slovy 35. `ok` (bez `q`, s `t` jako `k`) otvírá 23 % slov knihy; nejčastější začátek slova v latině, italštině, němčině a češtině má 5 až 7 %, podobně vysoko je jen arabština se členem (21 %).
 
-**Co z toho pro hypotézu.** Jako pravidla pro záměnu písmen páry nefungují v žádné podobě, kterou čtenáři zkusili, a přes řadu se text přečíst nedá, protože řada není abeceda jazyka. Místo, kde má smysl zkoušet otevřená slova, je ustálený začátek: tentýž na kole, na listu a na f86v5.
+**Co z toho pro hypotézu.** Jako pravidla pro záměnu písmen páry nefungují v žádné podobě, kterou čtenáři zkusili, a přes řadu se text přečíst nedá, protože řada není abeceda jazyka. Čtení skupin jako příkladů pravidla švu se to netýká: to čtenáři nezkoušeli a na listu i na třech zápisech začátku sedí. Místo, kde má smysl zkoušet otevřená slova, je ustálený začátek: tentýž na kole, na listu a na f86v5.
 
 **Co čtenáři nezkoušeli.** Víc znaků za jedno písmeno, znaky za slabiky, prázdné znaky a tabulku se stavem. Bloky listu od řádku 63 dolů měli podle projektu, ne podle opravy z pokusu 24.
 
-**Soubory:** `data/kolo_cteni_2026-10-10/` (skripty a výpisy každého čtenáře a kontrolora bez pracovních výřezů skenů, hlášení v `hlaseni/`, zadání v `zadani_workflow.js`), `scripts/opening_thrice_figure.py`, `data/opening_thrice_figure_run.txt`
+**Soubory:** `data/kolo_cteni_2026-10-10/` (skripty a výpisy každého čtenáře a kontrolora bez pracovních výřezů skenů, hlášení v `hlaseni/`, zadání v `zadani_workflow.js`, pravidlo švu na řádcích v `hlavni/glue_off.py` a `hlavni/glue_off_run.txt`), `scripts/opening_thrice_figure.py`, `data/opening_thrice_figure_run.txt`
 
 ## Zadání pro další model
 
