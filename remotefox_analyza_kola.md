@@ -1051,7 +1051,7 @@ Co k otázce říkají dochované pomůcky (čtení pramenů, ne měření; čet
 - **V knihách psaných vlastní šifrou to tak není.** Fontanův mnichovský rukopis (kolem 1420 až 1430) má abecedu své šifry na prvním listu jako holou řadu 21 znaků po pořádku, bez jediného latinského písmene (kdo a kdy ji tam napsal, se zjistit nepodařilo). Trithemiova Steganographia (kolem 1500) má klíčovou tabulku i ukázky zapsané šifrou. Otevřenou stranu u obou dává jen pořadí abecedy, které má čtenář v hlavě.
 - **Obě strany převodu v témž písmu jsou doložené** (abeceda psaná pozpátku pod sebou samou, Mantova 1401) **a obyčejná slova jako strana šifry taky** (milánský klíč píše místo Papa „aut“ a místo Imperator „vel“). Slovo psané písmem textu tedy na pomůcce nemusí být otevřený text.
 - **Z toho, že na kole není jiné písmo než písmo textu a pět znaků kola, plyne jediné vyloučení:** klíč, jehož otevřená strana je psaná jiným písmem.
-- **Dvě doložené stavby mají s kolem společného víc:** klíč ze sedmnácti písmen psaných pozpátku pod sebe a kotouč se stupnicí nastavení. Jsou na pracovní stránce jako [pokus 19](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit).
+- **Dvě doložené stavby mají s kolem společného víc:** klíč ze sedmnácti písmen psaných pozpátku pod sebe a kotouč se stupnicí nastavení. Jsou na pracovní stránce jako [pokus 19](remotefox_analyza_spojeni_dokumentu.md#pokus-19-dve-dolozene-pomucky-ktere-druhe-kolo-nepotrebuji).
 
 Vedlejší nález o korpusu: opatrný řez se učí ze všech lokusů přepisu včetně f57v. Koncové `d` je jeho kusem jen díky pěti místům kola (čtyřikrát `l` `d` v řadě sedmnácti, jednou `okal` `d` v prvním prstenci), a kvůli němu je jinak řezáno 118 řádků knihy z 38 540 ([co s tím](TODO.md)).
 
@@ -1082,13 +1082,13 @@ Co na kole sedí:
 - **Kolo je sedm pásů a psaný je každý druhý.** Mezi psanými leží tři prázdné, každý široký skoro jako pás písma (78 až 97 bodů skenu proti 86 až 112). V jiných kruzích knihy takové pásy nejsou. Všiml si jich RemoteFox: „Proč jsou mezi těma kruhama se znaky na kole mezery?“
 - **Řez prostředním prázdným pásem sedí s kresbou velikostí.** Menší kruh kresby má 0,71 průměru většího; vnitřní kolo má při tom řezu 0,66 až 0,74 vnějšího. Řez v jiném pásu by dal 0,51 až 0,57 nebo 0,82 až 0,90. Kresba je malá (kruhy měří 51 a 72 bodů skenu), takže jeden bod dělá skoro dvě setiny.
 - **Každé kolo má jeden pás znaků a jeden pás slov.** Vnější řadu sedmnácti čtyřikrát (68 znaků) a první prstenec (51 položek). Vnitřní čtvrtý prstenec, kde stojí znaky řady jednou (35 položek; z 17 míst řady má znak patnácti, chybí 169 a 172), a třetí prstenec (31 položek).
-- **Stejně jsou stavěné dobové šifrovací kotouče:** velké kolo pevné, malé otočné ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit), pokus 19).
+- **Stejně jsou stavěné dobové šifrovací kotouče:** velké kolo pevné, malé otočné ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit), [pokus 19](remotefox_analyza_spojeni_dokumentu.md#pokus-19-dve-dolozene-pomucky-ktere-druhe-kolo-nepotrebuji)).
 
 Co z toho plyne:
 
 - **Točí se jedním kusem.** Třetí a čtvrtý prstenec drží pohromadě. Polohy nalezené dřív točením každého prstence zvlášť se pro jedno kolo navzájem vylučují: zobáček čtvrtého prstence a zobáčky třetího chtějí natočení, která leží nejmíň 34,5° od sebe.
 - **Rozhraní kol je řada a třetí prstenec.** Leží hned vedle sebe přes řez. Točením se mění jen to, které slovo nebo která dvojice značek třetího prstence stojí pod kterým znakem řady.
-- **Co stojí nad čím uvnitř jednoho kola, se točením nemění.** Vnitřní kolo je pevná tabulka: položka čtvrtého prstence a to, co nad ní má třetí. Celá je na pracovní stránce u pokusu 20.
+- **Co stojí nad čím uvnitř jednoho kola, se točením nemění.** Vnitřní kolo je pevná tabulka: položka čtvrtého prstence a to, co nad ní má třetí. Celá je na pracovní stránce u [pokusu 20](remotefox_analyza_spojeni_dokumentu.md#pokus-20-dve-kola-po-dvou-pasech).
 
 Co je zkoušené:
 
@@ -1280,7 +1280,7 @@ Obě hypotézy stojí na jednom kroku: co kolo nemá jako samostatný znak, to s
 | `q` | 3,2 % | ne, jen ve slově `qokar` |
 | `cth` `ckh` `cph` `cfh` | 1,2 % | ne, jen `ocfhor` ve středu |
 
-Hypotézy RemoteFox pokrývají řádek s `n` a čárkami a poslední řádek, a jediné samotné `a` kola stojí před `r`, takže ani `a` samo nejspíš není. Stejným krokem zbývají `e`, `ch` a `q`: `e` je druhý nejčastější znak textu a na kole samostatně nestojí ani jednou. Moje poznámka k tomu, ne nález: `e` se chová jako čárky `i`. Nestojí samo, píše se v řadách (`okey`, `okeey`) a čtvrtiny kola se liší právě jejich počtem ([pracovní stránka, pokus 11](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit)).
+Hypotézy RemoteFox pokrývají řádek s `n` a čárkami a poslední řádek, a jediné samotné `a` kola stojí před `r`, takže ani `a` samo nejspíš není. Stejným krokem zbývají `e`, `ch` a `q`: `e` je druhý nejčastější znak textu a na kole samostatně nestojí ani jednou. Moje poznámka k tomu, ne nález: `e` se chová jako čárky `i`. Nestojí samo, píše se v řadách (`okey`, `okeey`) a čtvrtiny kola se liší právě jejich počtem ([pracovní stránka, pokus 11](remotefox_analyza_spojeni_dokumentu.md#pokus-11-ctvrtiny-rikaji-totez-ctyrikrat-pokazde-jinak)).
 
 **Soubory:** `scripts/f66r_compound_signs.py`, `data/f66r_compound_signs_run.txt`, obrázky `scripts/f66r_compound_signs_figure.py`
 
