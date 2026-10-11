@@ -11,7 +11,7 @@ rary    y     |p|daiin       oteedy      op(ch)edy       (ch)ap      (ch)ef(ch)y
         o        sair        (sh)ekey    qokeedar        okal        okedy         qokeedy     qokal        okedy           qok(sh)d
 
 
-sals    s     yk(sh)edy      (ch)ady     (cth)dy         qokees      (ch)eeo       ok(ch)ody   (ch)ekeey    chedy           (ch)(cth)y
+sals    s     yk(sh)edy      (ch)ady     (cth)dy         qokees      (ch)eeo       ok(ch)ody   (ch)ekeey    (ch)edy         (ch)(cth)y
         (sh)  (sh)dy         qotedy      (ch)dy (ch)edy  qokedal     (ch)(cph)eor  ykady       dar          qotey           k{o/a}lar
 
 # note: wtf is cth, "(cth)dy" looks more like "etedy"
@@ -24,16 +24,16 @@ qor     y     qokeody        qokeody     qokeody         qokar       (sh)eky    
 # okay, wtf with that "o"
 
 dary    f     to(cph)eey        dol      k{a/(ch)}ody    qokeody     qok(sh)y      qopaiin     dair ako das             okyd
-        169   d(sh)oldaii{r/n}  dalky    (sh)ky          qoky        (sh)ekair     (ch)oty     dar ok{ee/ch)y (sh)dy    ykol
+        169   d(sh)oldaii{r/n}  dalky    (sh)ky          qoky        (sh)ekair     (ch)oty     dar ok{ee/(ch)}y (sh)dy  ykol
 
-ykeol   x     qo(ch)eky     (sh)(cth)y   dalal           (sh)edy     cheta{r/s}    (sh)eod     (sh)okaiir    (ch)(ckh)ey   dard
+ykeol   x     qo(ch)eky     (sh)(cth)y   dalal           (sh)edy     (ch)eta{r/s}  (sh)eod     (sh)okaiir    (ch)(ckh)ey   dard
         air   (sh)or        (sh)eodal    (sh)oldy        qok(sh)edy  qo{p/f}(ch)y  qoty        (ch)edaiir    (ch)ees       kardy
 
 saly    d     qok(ch)ey     qokaiir      (ch)eky         daly        daiin         dal(sh)edy   (ch)edy      lkarol        okedy
-        sh    ol            (ch)eeky     daiir           (ch)ky      axor          akar,(sh),y  daiin
+        (sh)  ol            (ch)eeky     daiir           (ch)ky      axor          akar,(sh),y  daiin
 
 # possibly;
-#       sh    ol            (ch)eeky     daiir           (ch)ky      axor          akar         (sh)         y             daiin
+#       (sh)  ol            (ch)eeky     daiir           (ch)ky      axor          akar         (sh)         y             daiin
 
 
 # end of paragraph, next sentence starts with high letter
@@ -75,8 +75,8 @@ raral   p     daiin        (sh)ey           qoteoly      raiin        (sh)eedy  
 ## Jak je to zapsané
 
 - **Tři sloupce jako na listu.** Vlevo slovo ze sloupce slov, vedle znak ze sloupce znaků, pak řádek textu. Slova řádku jsou zarovnaná pod sebe jen pro oko, sloupce v textu na listu nejsou.
-- **Závorka je jeden znak.** `(ch)` a `(sh)` jsou lavice, `(cth)`, `(ckh)`, `(cph)`, `(cfh)` vysoký znak v lavici. Na dvou místech závorka chybí (`chedy` ve třetím řádku, `cheta{r/s}` v desátém); je to tatáž lavice.
-- **Složená závorka je nejisté čtení:** `{o/a}` je `o`, nebo `a`. V `ok{ee/ch)y` se závorka nezavírá, míní se `{ee/(ch)}`.
+- **Závorka je jeden znak.** `(ch)` a `(sh)` jsou lavice, `(cth)`, `(ckh)`, `(cph)`, `(cfh)` vysoký znak v lavici.
+- **Složená závorka je nejisté čtení:** `{o/a}` je `o`, nebo `a`.
 - **Čárka je nejistá mezera,** stejně jako v přepisu ZL.
 - **`|p|` je vysoké písmeno na začátku odstavce.** Stojí u tří odstavců, které začínají znakem `p`. Dva odstavce, které začínají `t` (`to(cph)eey`, `todeeey`), ho nemají.
 - **`169`, `172` a `195` jsou znaky, které přepis ZL vede jen pod číslem** (`@169;`). První dva stojí i v [řadě na kole](remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti).
@@ -92,7 +92,7 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 
 - **RemoteFox čte `s` tam, kde ZL čte `r`:** `(sh)olfosdaiin` proti `sholfordaiin` (řádek 14).
 - **RemoteFox se rozhodl tam, kde ZL váhá:** `sals` ve sloupci slov (ZL `r` nebo `s`, korpus počítá s `rals`), `f(ch)edys` (řádek 14, ZL `r` nebo `s`), `dard` (řádek 10) a `ry` (řádek 16), kde ZL váhá a on čte `r`.
-- **RemoteFox váhá tam, kde ZL ne:** `cheta{r/s}` (řádek 10), `dai{r/s}` (řádek 18) a `{r/s}aiir` (řádek 22), u ZL `r`, `r` a `s`.
+- **RemoteFox váhá tam, kde ZL ne:** `(ch)eta{r/s}` (řádek 10), `dai{r/s}` (řádek 18) a `{r/s}aiir` (řádek 22), u ZL `r`, `r` a `s`.
 - **`r` proti `n`:** `d(sh)oldaii{r/n}` (řádek 9), u ZL `r`. Třetí slovo sloupce čte `qor`; ZL tam váhá mezi `r` a `n`.
 
 ### Vysoký znak a lavice
@@ -101,7 +101,7 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 - **`p` proti `f`:** `qo{p/f}(ch)y` proti `qopchy` (řádek 11).
 - **Který vysoký znak stojí v lavici:** `(ch)(cth)y` proti `chckhy` (poslední slovo řádku 3).
 - **`ch` proti `sh`:** `qok(sh)edy` proti `qokchedy` (řádek 11).
-- **Lavice, nebo dvě `e`, nebo `a`:** `ok{ee/ch)y` proti `okeey` (řádek 9) a `k{a/(ch)}ody` proti `kchody` (řádek 8).
+- **Lavice, nebo dvě `e`, nebo `a`:** `ok{ee/(ch)}y` proti `okeey` (řádek 9) a `k{a/(ch)}ody` proti `kchody` (řádek 8).
 - **Kolik je `e`:** `qokeody` proti `qokeeody` (první slovo řádku 5). ZL má v řádku 10 vzácný znak `{ckhh}` ve slově `ch{ckhh}y`; RemoteFox tam čte obyčejné `(ckh)` a za ním `e`, tedy `(ch)(ckh)ey`.
 - **Poznámky v přepisu říkají totéž o celém tvaru:** `(cth)dy` mu vypadá jako `etedy` a `(ch)(cph)eor` jako `(ch)epeeor`. To je čtení, ve kterém je lavice dvojice `e` a vysoký znak stojí mezi nimi ([vysoký znak v lavici jako složenina](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina)).
 - **Znak v řádku 13, který ZL neumí zapsat** (`{i'h}`, mezi `akar` a `y`), čte jako `(sh)`. Pod řádkem je druhá možnost: `akar`, `(sh)` a `y` jako tři slova.
@@ -114,7 +114,7 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 ### Mezery
 
 - **Proti jisté mezeře ZL jdou čtyři místa.** Dvě slova spojuje (`lkarol` proti `lkar ol` v řádku 12, `dor(sh)edy` proti `dor shedy` v řádku 16), dvě dělí (`dalal (sh)edy` proti `dalalshedy` v řádku 10, a `dair ako das` výš).
-- **Všechna ostatní místa jsou nejisté mezery ZL, které rozhodl.** Dohromady čte `ok(ch)ody`, `k{o/a}lar`, `qo(ch)eky`, `dal(sh)edy` (řádek 12), `dairaly`, `dolar(sh)ydor` a `rol`. Zvlášť čte `qotey` a `k{o/a}lar`, `cheta{r/s}` a `(sh)eod`, `qoty` a `(ch)edaiir`, `(ch)ees` a `kardy`, `(sh)eor` a `(ch)e{a/y}l`, `qokor`, `al` a `(sh)es`, `l(sh)edy`, `(ch)eo` a `dor`, `oteey` a `ldaiin`.
+- **Všechna ostatní místa jsou nejisté mezery ZL, které rozhodl.** Dohromady čte `ok(ch)ody`, `k{o/a}lar`, `qo(ch)eky`, `dal(sh)edy` (řádek 12), `dairaly`, `dolar(sh)ydor` a `rol`. Zvlášť čte `qotey` a `k{o/a}lar`, `(ch)eta{r/s}` a `(sh)eod`, `qoty` a `(ch)edaiir`, `(ch)ees` a `kardy`, `(sh)eor` a `(ch)e{a/y}l`, `qokor`, `al` a `(sh)es`, `l(sh)edy`, `(ch)eo` a `dor`, `oteey` a `ldaiin`.
 - **Zbylé nejisté mezery nechal nejisté,** například `sair,ol`, `qotol,qoky` a `lp(ch)ees,ol,ar`.
 
 ### Levé sloupce
