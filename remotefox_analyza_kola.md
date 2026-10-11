@@ -1448,6 +1448,12 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 > Oko a počet se sešly, aniž o sobě věděly. Pro kolo to znamená: `ch`, `sh`, `cth`, `ckh`, `cph` a `cfh` nechybějí na prstencích znaků proto, že by byly zvláštní písmena, ale proto, že jsou to `e` a vysoký znak, které kolo má; čárka je zápis spojení, u `sh` k tomu háček. Jediný běžný znak textu, který pak kolo samostatně nemá, je `e` samo, a to kniha nepíše jinak než v řadách (`okey`, `okeey`, `eeety`), jako čárky `i`.
 >
 > Neměřeno: kolik slov knihy po zápisu lavice jako `ee` a `cth` jako `ete` splyne s jiným slovem knihy, a co to udělá se švem a se stavbou slova. Stojí to na dvou řádcích listu a na jednom prstenci.
+>
+> **Dvě věci z přepisu, které s tím jdou** (11. 10. 2026 večer). (1) Přepisovatel sám na 35 místech váhá mezi lavicí a obloučky: `[ch:ee]` 17krát, `[ee:ch]` 11krát, `[che:eee]` 4krát, `[eee:ech]` 3krát. (2) Holé `c`, tedy `c` mimo `ch`, `sh` a složené znaky, píše kniha 179krát ve 39 026 slovech, z toho 148krát v odstavcích, a skoro vždy jako slitek s vysokým znakem (`{ct}`, `{ck}` v přepisu): `cto`, `cty`, `cky`, `ctchy`, `qocky`. Je to jeden oblouček, vysoký znak a hned `o` nebo `y`, tedy `cth` bez pravé půlky lavice, a na skenu vypadá jako `e` před vysokým znakem. Řada má na šestnáctém místě právě tenhle samostatný oblouček. Deset náhodných míst z odstavců, s odkazy na stránky skenů ve výpisu:
+>
+> ![Deset náhodných slov s holým c v odstavcovém textu, vyříznutých ze skenů se sousedy; slovo podtržené červeně](images/teorie/c_v_textu.jpg)
+>
+> Skript `scripts/bare_c_figure.py`, výpis `data/bare_c_figure_run.txt`.
 
 #### `ain`, `air`, `aiin`, `aiir` jako jeden znak
 

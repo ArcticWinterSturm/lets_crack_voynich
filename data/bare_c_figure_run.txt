@@ -1,0 +1,24 @@
+103 words with a bare c in paragraph lines that have a box and a clean text
+
+10 places cut, ../images/teorie/c_v_textu.jpg
+
+f28r.2     word  4: Cty        line: otchor otchor cthol Cty ctheol dy dchar chakod dly
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f28r.jpg.html#f28r.2
+f108r.3    word  2: qoteCir    line: cheodchy qoteCir okedy oteal lkedal okedy otedy okedal chckhedy chokedal
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f108r.jpg.html#f108r.3
+f90v2.7    word  7: sheoCty    line: shey s sheeyl sheol sheody tol sheoCty oteey chodar chog
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f90v2.jpg.html#f90v2.7
+f85r1.18   word  5: chCtahy    line: olkeey otchey qokedy qodaiin chCtahy checphey otshey qokshey schdy dam
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f85r1.jpg.html#f85r1.18
+f49r.13    word  1: Cod        line: Cod chol y tcheol daiin cthodd
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f49r.jpg.html#f49r.13
+f113r.31   word 11: Cky        line: ytaiin okaiin chear ckhar shal shckhy okain o khar chor Cky chokain qoky
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f113r.jpg.html#f113r.31
+f42r.21    word  5: Ctoiin     line: shol chol chol shol Ctoiin cos odan
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f42r.jpg.html#f42r.21
+f53r.6     word  3: oCki       line: ykeodar oqoor oCki odor chain qokod ykchdy chees dal
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f53r.jpg.html#f53r.6
+f93r.29    word  2: Ckcho      line: dain Ckcho ctho cthosg
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f93r.jpg.html#f93r.29
+f27r.11    word  5: Ctey       line: chol daiiin chees chos Ctey dan
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f27r.jpg.html#f27r.11
