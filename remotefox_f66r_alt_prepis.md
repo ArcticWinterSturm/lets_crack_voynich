@@ -12,7 +12,7 @@ rary    y     |p|daiin       oteedy      op(ch)edy       (ch)ap      (ch)ef(ch)y
 
 
 sals    s     yk(sh)edy      (ch)ady     (cth)dy         qokees      (ch)eeo       ok(ch)ody   (ch)ekeey    (ch)edy         (ch)(cth)y
-        (sh)  (sh)dy         qotedy      (ch)dy (ch)edy  qokedal     (ch)(cph)eor  ykady       dar          qotey           k{o/a}lar
+        (sh)  (sh)dy         qotedy      (ch)dy (ch)edy  qotedal     (ch)(cph)eor  ykady       dar          qotey           k{o/a}lar
 
 # note: wtf is cth, "(cth)dy" looks more like "etedy"
 # note: wtf is cph, "(ch)(cph)eor" looks more like "(ch)epeeor"
@@ -84,7 +84,7 @@ raral   p     daiin        (sh)ey           qoteoly      raiin        (sh)eedy  
 
 ## Čím se liší od přepisu ZL
 
-Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 19 slov ve 13 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
+Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 18 slov ve 12 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
 
 ### Háček: `r` proti `s`
 
@@ -97,7 +97,6 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 
 ### Vysoký znak a lavice
 
-- **`k` proti `t`:** `qokedal` proti `qotedal` (řádek 4).
 - **`p` proti `f`:** `qo{p/f}(ch)y` proti `qopchy` (řádek 11).
 - **Který vysoký znak stojí v lavici:** `(ch)(cth)y` proti `chckhy` (poslední slovo řádku 3).
 - **`ch` proti `sh`:** `qok(sh)edy` proti `qokchedy` (řádek 11).
