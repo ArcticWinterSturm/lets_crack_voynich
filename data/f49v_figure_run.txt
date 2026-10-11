@@ -1,0 +1,84 @@
+| řádek | slov | mezer | nejužší vzatá | nejširší nevzatá | slova |
+|---|---|---|---|---|---|
+| f49v.2 | 4 | 15 | 23 | 17 | kshor shol cphokchol chcfhhy |
+  sign f at 964 to 987, text from 1003
+| f49v.4 | 4 | 18 | 31 | 56 | qokchy qokchod sho ckhy |
+  sign o at 813 to 853, text from 867
+| f49v.6 | 4 | 22 | 6 | 140 | chotchy chcthy cthey koddy |
+  sign r at 635 to 675, text from 689
+| f49v.8 | 3 | 20 | 15 | 148 | okeodsho chotshol dam |
+  sign y at 637 to 677, text from 691
+| f49v.10 | 3 | 19 | 8 | 52 | shol shodaiin qotchar |
+  sign e at 823 to 863, text from 877
+| f49v.12 | 3 | 20 | 33 | 30 | qotchy chokchy choky |
+  sign @140; at 889 to 907, text from 950
+| f49v.14 | 3 | 22 | 8 | 40 | chotchy chodaiin dan |
+  sign k at 744 to 784, text from 798
+| f49v.16 | 3 | 17 | 29 | 22 | qoteees cheo daiin,dol |
+  sign s at 913 to 919, text from 942
+| f49v.18 | 3 | 38 | 16 | 58 | ochor sheeod ksheo,dl |
+  sign p at 795 to 835, text from 849
+| f49v.20 | 2 | 21 | 148 | 52 | q'oksho,daiin shckhy,dar |
+  sign o at 674 to 714, text from 728
+| f49v.22 | 4 | 21 | 6 | 57 | dchol cthol daiin choky |
+  sign @192; at 674 to 714, text from 728
+| f49v.24 | 5 | 31 | 10 | 74 | ochokeey ckhey daiin dain chokag |
+  sign y at 703 to 743, text from 757
+| f49v.26 | 5 | 39 | 15 | 57 | qokeol,chokeeody otol kcho,s chol daiin |
+  sign e at 674 to 714, text from 728
+| f49v.28 | 6 | 36 | 38 | 31 | fchochor shol tchol opcheodal dchsy chotchy |
+  sign @140; at 908 to 912, text from 929
+| f49v.30 | 7 | 43 | 12 | 36 | dcho d chol chokchodaiin chokchy tchol okchokol |
+  sign @164; at 733 to 773, text from 787
+| f49v.32 | 6 | 44 | 7 | 38 | tchotchey chokeeodol rcheey otchodar dcho dchog |
+  sign p at 709 to 749, text from 763
+| f49v.34 | 4 | 15 | 32 | 16 | shocho oaiin sheo choty |
+  sign o at 795 to 822, text from 884
+| f49v.36 | 6 | 42 | 29 | 30 | qotcho cheol chol,s cho,chcthey dcheol chotchody |
+  sign @192; at 785 to 818, text from 856
+| f49v.38 | 8 | 43 | 17 | 27 | chokeo sho cheor cheokchet chor daiin,dy daiin qokg |
+  sign y at 779 to 811, text from 871
+| f49v.40 | 7 | 40 | 30 | 26 | oaiin chy daiin chol chaiin kshardy chokchy |
+  sign e at 783 to 800, text from 868
+| f49v.42 | 8 | 38 | 12 | 28 | qokeaiin cheo chor choteey kcheol dain cho daisin |
+  sign @140; at 777 to 811, text from 855
+| f49v.44 | 9 | 38 | 10 | 88 | chokaiin cho dls chariin daiin chain dy chetcho dy |
+  sign d at 703 to 743, text from 757
+| f49v.46 | 9 | 37 | 5 | 81 | oaiin cheky 243 cho rchseesy kchor sol chctho s |
+  sign y at 697 to 737, text from 751
+| f49v.48 | 6 | 37 | 40 | 26 | qotcheol chey chor chokaly chor,dal chaiin,d |
+  sign e at 846 to 869, text from 893
+| f49v.50 | 6 | 35 | 15 | 62 | chol chor ches chkalchy chokeeoky chokoran |
+  sign k at 691 to 731, text from 745
+| f49v.52 | 4 | 20 | 12 | 80 | ykchokeo r cheey daiin |
+  sign y at 686 to 726, text from 740
+
+```
+f    kshor shol cphokchol chcfhhy
+o    qokchy qokchod sho ckhy
+r    chotchy chcthy cthey koddy
+y    okeodsho chotshol dam
+e    shol shodaiin qotchar
+140  qotchy chokchy choky
+k    chotchy chodaiin dan
+s    qoteees cheo daiin,dol
+p    ochor sheeod ksheo,dl
+o    q'oksho,daiin shckhy,dar
+192  dchol cthol daiin choky
+y    ochokeey ckhey daiin dain chokag
+e    qokeol,chokeeody otol kcho,s chol daiin
+140  fchochor shol tchol opcheodal dchsy chotchy
+164  dcho d chol chokchodaiin chokchy tchol okchokol
+p    tchotchey chokeeodol rcheey otchodar dcho dchog
+o    shocho oaiin sheo choty
+192  qotcho cheol chol,s cho,chcthey dcheol chotchody
+y    chokeo sho cheor cheokchet chor daiin,dy daiin qokg
+e    oaiin chy daiin chol chaiin kshardy chokchy
+140  qokeaiin cheo chor choteey kcheol dain cho daisin
+d    chokaiin cho dls chariin daiin chain dy chetcho dy
+y    oaiin cheky 243 cho rchseesy kchor sol chctho s
+e    qotcheol chey chor chokaly chor,dal chaiin,d
+k    chol chor ches chkalchy chokeeoky chokoran
+y    ykchokeo r cheey daiin
+```
+written ../images/teorie/f49v_sken.jpg and ../images/teorie/f49v_sken_s_prepisem.jpg

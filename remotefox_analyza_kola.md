@@ -1366,6 +1366,25 @@ Co to neříká: která strana pravidla je slovo a která značky, ani co která
 
 Skript `data/kolo_jako_navod_2026-10-10/hlavni/words_only_on_the_wheel_at_marks.py`, výpis `words_only_on_the_wheel_at_marks_run.txt` tamtéž.
 
+**Jak to potvrdit** (otázka RemoteFox, 11. 10. 2026). Tři kroky od nejlevnějšího. Udělaný není žádný; u druhého je jen první pohled.
+
+1. **Je to díra, nebo jen vzácné slovo?** Že slovo v knize nestojí, samo nic neznamená: dvě třetiny různých slov knihy stojí jednou. Nahrazený tvar se pozná jako díra: kniha píše jeho sousedy (týž zbytek slova s jinými začátky, týž začátek s jinými zbytky) a jeho ne, ačkoli by podle nich stát měl. Že takový pohled díru vidí, se dá zkusit na věci, kterou známe: `-ar` a `-al` na konci řádku skoro chybí a `-am` tam přebývá.
+2. **Stejná dvojice značek musí dělat totéž všude, kde stojí.** K tomu nejsou potřeba žádné počty z textu. Čtyři skupiny stojí v obou prstencích:
+
+```
+skupina   1. prstenec                    3. prstenec
+v         saiin    v     saly            daro     v     daiin
+o d       okees    o d   soefchees       shes     o d   okeeod
+sh        rkedam   sh    ofol            tchor    sh    kedar
+s y       yty      s y   daiir           aros     s y   chedaiin
+```
+
+U `v`, `o d` a `sh` si slova odpovídají křížem. Slovo před značkami v prvním prstenci se podobá slovu za značkami ve třetím: `saiin` a `daiin`, `okees` a `okeeod`, `rkedam` a `kedar`. A slovo za značkami v prvním slovu před značkami ve třetím: `saly` a `daro`, `soefchees` a `shes` (konec `chees` proti `shes`), `ofol` a `tchor`; tahle půlka je volnější. U `s y` ne: tam se podobají slova za značkami (`daiir` a `chedaiin`). U `v` to stránka zná jako [spoj prstenců](#spoj-prstencu-1-a-3). Viděno okem, nepočítáno. Můj výklad, kdyby to drželo: jeden prstenec píše pravidlo jedním směrem a druhý opačným.
+
+3. **Pravidlo přečtené na jednom místě musí předpovědět druhé.** Na kole (táž skupina ve druhém prstenci, jiná skupina se stejnou značkou) a na listu f66r (slovo sloupce se znaky u něj, řádek vedle). Potvrzené je, až sedí na dvou věcech, které o sobě nevědí.
+
+Čím se to potvrdit nedá: počty toho, co v textu stojí po čem. Ty popisují výstup šifrování.
+
 ## List naproti kolu: f66r
 
 ![List f66r, druhá půlka archu s kolem](images/teorie/f66r_sken.jpg)
@@ -1588,6 +1607,58 @@ Hypotézy RemoteFox pokrývají řádek s `n` a čárkami a poslední řádek, a
 ### Co není ověřené
 
 Je to první čtení přepisu, nic z toho není změřené proti náhodě a sken jsem znak po znaku neprocházela. Podle hlavičky přepisu psala stranu s kolem ruka 1 a celý list f66 ruka 5; i to je jen z přepisu. Rozbor dopodrobna je v plánu ([Co dál](TODO.md), bod 11).
+
+## List f49v: sloupec před řádky a v něm řada pěti
+
+Třetí místo v knize, kde stojí něco jako klíč: [sken f49v](data/scans/f49v.jpg). List herbáře, ruka 1, tedy táž ruka, která psala kolo. Před každým z 26 řádků stojí na levém okraji jeden znak, a vedle pěti z nich bledé arabské číslice 1 až 5.
+
+![List f49v](images/teorie/f49v_sken.jpg)
+
+Tentýž list se čtením v latince: znak sloupce vlevo od něj červeně, znaky psané číslem fialově, v textu nad každým slovem modře, jako na obrázcích kola a listu f66r. Číslice 1 až 5 na okraji popsané nejsou, jsou vidět vedle druhého až šestého znaku (`o` `r` `y` `e` `140`). Kde které slovo na řádku stojí, hledal skript z inkoustu stejně jako na f66r (`scripts/f49v_figure.py`, výpis `data/f49v_figure_run.txt`).
+
+![List f49v se čtením v latince u každého znaku sloupce a nad každým slovem](images/teorie/f49v_sken_s_prepisem.jpg)
+
+Přepis jako čistý text, ve dvou sloupcích: znak sloupce, řádek textu. Čísla jsou znaky, pro které přepis nemá písmeno: 140 je malý oblouček `ɔ`, 192 druhý tvar `r` (na kole dvanácté místo, `r?`), 164 a 243 stojí jednou. Čárka je nejistá mezera, mezera za `dcheol` a podobně je místo, kde řádek přerušuje kresba.
+
+```
+f    kshor shol cphokchol chcfhhy
+o    qokchy qokchod sho ckhy
+r    chotchy chcthy cthey koddy
+y    okeodsho chotshol dam
+e    shol shodaiin qotchar
+140  qotchy chokchy choky
+k    chotchy chodaiin dan
+s    qoteees cheo daiin,dol
+p    ochor sheeod ksheo,dl
+o    q'oksho,daiin shckhy,dar
+192  dchol cthol daiin choky
+y    ochokeey ckhey daiin dain chokag
+e    qokeol,chokeeody otol kcho,s chol daiin
+140  fchochor shol tchol opcheodal dchsy chotchy
+164  dcho d chol chokchodaiin chokchy tchol okchokol
+p    tchotchey chokeeodol rcheey otchodar dcho dchog
+o    shocho oaiin sheo choty
+192  qotcho cheol chol,s cho,chcthey dcheol chotchody
+y    chokeo sho cheor cheokchet chor daiin,dy daiin qokg
+e    oaiin chy daiin chol chaiin kshardy chokchy
+140  qokeaiin cheo chor choteey kcheol dain cho daisin
+d    chokaiin cho dls chariin daiin chain dy chetcho dy
+y    oaiin cheky 243 cho rchseesy kchor sol chctho s
+e    qotcheol chey chor chokaly chor,dal chaiin,d
+k    chol chor ches chkalchy chokeeoky chokoran
+y    ykchokeo r cheey daiin
+```
+
+### Co na něm stojí
+
+1. **Jediný sloupec v knize, kde se nějaká řada opakuje celá.** Znaky jdou `f o r y e ɔ`, pak `k s`, pak `p o 2 y e ɔ`, 164, `p o 2 y e ɔ`, `d y e k y`: šestice třikrát, poprvé s `f` a prvním tvarem `r`, podruhé a potřetí s `p` a druhým tvarem `r` („2“, 192). Proti zamíchání p 0,001; sloupec f66r ani značky na f76r, f75v a f69r nic neopakují ([značky nastavení](docs/pozorovani/znacky_nastaveni.md#verdikt)).
+2. **Číslice 1 až 5** stojí u druhého až šestého znaku první šestice (`o r y e ɔ`). Tvary jako foliace (otevřená čtyřka, pětka s praporkem), tah o čtvrtinu tenčí než sloupec; kdo a kdy je psal, nerozhodnuto ([číslice](docs/pozorovani/cisla.md#2-cislice-1-az-5), [výřez](docs/pozorovani/rada_znacek.md#f49v-proti-kruhu-spolecne-tvary-ano-poradi-ne)).
+3. **S kolem má sloupec společné tvary, ne pořadí.** `p`/`f` (9. místo řady), `o` (1.), `r` (4.), druhý tvar `r` (12.), `y` (15.), `k` (7.), `d` (3.). Nejpevnější spojení: kolo má na 4. a 12. místě dva různé tvary `r` a sloupec používá oba a rozlišuje je stejně. Pořadí nic nedokládá: s tím, co je jisté, dá tak dobrou shodu 46 % všech pořadí šestice.
+4. **`e` sloupce je obyčejné `e` textu,** ne znak šestnáctého místa; oblouček `ɔ` (140) na kole protějšek nemá, není to 172 (tři výskyty jsou tři různé tvary). Dřívější „7 z 20 000“ platilo jen pro ztotožnění, která na skenu neobstála ([zápis](docs/pozorovani/rada_znacek.md#f49v-proti-kruhu-spolecne-tvary-ano-poradi-ne)).
+5. **Ani jeden ze čtyř číslovaných znaků kola tu není** (169 až 172); místo nich má sloupec vlastní tři (140, 192, 164). Na f66r jsou 169 a 172. f49v se tedy ke kolu váže jen přes obyčejná písmena.
+6. **Proti sloupci f66r** ([tabulka po znacích](remotefox_abeceda.md#tabulka)): oba sloupce mají `o`, `y`, `d`, `s`, `f`/`p`, `r`, `e`; f49v má navíc `k`, f66r navíc `l`, `t`, `x`, `sh`, `air`. Z řady sedmnácti chybí oběma zároveň `v`, `m`, 170 a 171.
+
+Podrobně: [řada značek](docs/pozorovani/rada_znacek.md#tri-mista), [značky nastavení](docs/pozorovani/znacky_nastaveni.md), literatura o řadách jako klíčích ([f57v v literatuře](docs/reserse/f57v_literatura.md)).
 
 ## Hypotézy k ověření
 
