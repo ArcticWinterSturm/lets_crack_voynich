@@ -5,11 +5,14 @@ The leaf f49v with its transliteration written over the scan, for remotefox_anal
 Pictures  images/teorie/f49v_sken.jpg is the scan alone; images/teorie/f49v_sken_s_prepisem.jpg has beside every
           sign of the column before the lines its reading (red, signs written by a number violet) and over
           every word of the text its reading (blue), as on the picture of f66r.
-Where     The lines of the text come from data/line_boxes/f49v.json (found on scans/f49v.jpg, 1500 points wide)
-          and are scaled to scans/f49v_full.jpg; the start, end, height and slope of a line are those of its
-          box. Where a word stands along the line is found from the ink by f66r_figure.written, with the limits
-          of that script (the two scans are of one size). The box of a line begins at the sign of the column; the sign is the
-          last narrow piece of ink before the first wide one (the first word), see split_sign.
+Where     Where the sign of the column stands, where the text of a line starts and at what height is read off
+          the scan by hand for each of the 26 lines (PLACES, points of scans/f49v_full.jpg): the boxes of
+          data/line_boxes/f49v.json start now at the text, now at the later numerals of the margin, and a
+          sign guessed from them landed beside the numerals. Only the right end of a line is taken from its
+          box, but for f49v.18, whose box runs into the drawing (ENDS; the outline of the plant was read as a word). The slope of a line is measured from the ink (f66r_figure.slope_of, evened with the lines
+          around it) and where a word stands along the line is found from the ink by f66r_figure.written.
+Shown     The picture with the readings is cut to the text (SHOWN) and kept at the size of the scan, so the
+          letters can be read; the whole leaf is on the picture of the scan alone.
 Reading   data/ZL3b-n.txt: the loci of f49v, the sign before a line (locus type L) and the line (type P); of an
           uncertain reading the first is taken, an uncertain space (a comma) stays inside the label, a break for the drawing (<->) is a space, a rare sign
           shows its number (140 is the small arc, 192 the second shape of r, 164 and 243 stand once each).
@@ -39,74 +42,69 @@ PLAIN = Path("../images/teorie/f49v_sken.jpg")
 PICTURE = Path("../images/teorie/f49v_sken_s_prepisem.jpg")
 LEAF = "f49v"
 SHOWN_WIDE = 1800
-SIGN_BAND = 260
-SIGN_BACK = 20
-SIGN_GAP = 14
-SIGN_HIGH = 30
-SIGN_APART = 12
-SIGN_WIDE = 60
+SHOWN = (640, 400, 2780, 2800)
+SIGN_GAP = 10
+ENDS = {"f49v.18": 1680}
+# locus: left edge and height of the sign of the column, start and height of the text of the line
+PLACES = {
+    "f49v.2": (840, 500, 960, 559),
+    "f49v.4": (873, 640, 950, 643),
+    "f49v.6": (870, 703, 955, 718),
+    "f49v.8": (877, 800, 958, 800),
+    "f49v.10": (880, 883, 963, 883),
+    "f49v.12": (883, 957, 946, 963),
+    "f49v.14": (877, 1040, 955, 1043),
+    "f49v.16": (867, 1113, 943, 1133),
+    "f49v.18": (833, 1215, 948, 1221),
+    "f49v.20": (847, 1323, 916, 1330),
+    "f49v.22": (840, 1417, 920, 1427),
+    "f49v.24": (843, 1520, 913, 1517),
+    "f49v.26": (830, 1590, 900, 1603),
+    "f49v.28": (820, 1723, 903, 1750),
+    "f49v.30": (820, 1837, 887, 1823),
+    "f49v.32": (793, 1910, 890, 1920),
+    "f49v.34": (800, 1993, 883, 2000),
+    "f49v.36": (787, 2070, 853, 2090),
+    "f49v.38": (780, 2147, 868, 2160),
+    "f49v.40": (783, 2220, 866, 2217),
+    "f49v.42": (780, 2287, 853, 2297),
+    "f49v.44": (753, 2357, 863, 2377),
+    "f49v.46": (750, 2453, 856, 2447),
+    "f49v.48": (747, 2530, 850, 2540),
+    "f49v.50": (743, 2603, 846, 2613),
+    "f49v.52": (740, 2673, 850, 2687),
+}
 
 
 def main() -> None:
     scan = Image.open(SCAN).convert("RGB")
     scan.resize((SHOWN_WIDE, round(scan.height * SHOWN_WIDE / scan.width)), Image.LANCZOS).save(PLAIN, quality=86)
     boxes = json.loads(BOXES.read_text())
-    page = boxes["pages"][0]
     scale = scan.width / boxes["width"]
-    lines = {line["locus"]: line["polygons"] for line in page["lines"]}
+    ends = {line["locus"]: round(max(x for polygon in line["polygons"] for x, _ in polygon) * scale) for line in boxes["pages"][0]["lines"]}
     ink = leaf.inked(scan, leaf.DARKER)
     pale = leaf.inked(scan, leaf.PALE)
     pen = ImageDraw.Draw(scan)
-    found = loci()
-    pairs = paired(found)
+    pairs = paired(loci())
+    slopes = [leaf.slope_of(pale, PLACES[locus][2], PLACES[locus][3]) for _, (locus, _) in pairs]
     print("| řádek | slov | mezer | nejužší vzatá | nejširší nevzatá | slova |")
     print("|---|---|---|---|---|---|")
     plain = []
-    for sign, (locus, words) in pairs:
-        polygons = lines[locus]
-        points = [point for polygon in polygons for point in polygon]
-        start = round(min(x for x, _ in points) * scale)
-        end = round(max(x for x, _ in points) * scale)
-        first = polygons[0]
-        top_left = first[0]
-        last_polygon = polygons[-1]
-        top_right = max((point for point in last_polygon), key=lambda point: point[0])
-        top_at_right = min(point[1] for point in last_polygon if point[0] == top_right[0])
-        bottom_at_left = max(point[1] for point in first if point[0] == top_left[0])
-        height = (top_left[1] + bottom_at_left) / 2 * scale
-        slope = (top_at_right - top_left[1]) / (top_right[0] - top_left[0]) if top_right[0] != top_left[0] else 0.0
-        sign_left, sign_right, text_start = split_sign(ink, start, height)
-        leaf.written(pen, ink, pale, locus, words, text_start, end, height, slope)
+    for place, (sign, (locus, words)) in enumerate(pairs):
+        sign_left, sign_height, start, height = PLACES[locus]
+        slope = float(np.median(slopes[max(place - leaf.NEIGHBOURS, 0) : place + leaf.NEIGHBOURS + 1]))
+        leaf.written(pen, ink, pale, locus, words, start, ENDS.get(locus, ends[locus]), height, slope)
         if sign is not None:
-            leaf.label(pen, sign, sign_left - SIGN_GAP, height, 60, "rm", NUMBERED if "@" in sign else leaf.MARKED_INK)
-            print(f"  sign {sign} at {sign_left} to {sign_right}, text from {text_start}")
+            leaf.label(pen, sign, sign_left - SIGN_GAP, sign_height, 60, "rm", NUMBERED if "@" in sign else leaf.MARKED_INK)
+
         plain.append(f"{(sign or '').replace('@', '').replace(';', ''):5}{' '.join(words)}")
-    scan.resize((SHOWN_WIDE, round(scan.height * SHOWN_WIDE / scan.width)), Image.LANCZOS).save(PICTURE, quality=86)
+
+    scan.crop(SHOWN).save(PICTURE, quality=88)
     print()
     print("```")
     print("\n".join(plain))
     print("```")
     print(f"written {PLAIN} and {PICTURE}")
-
-
-def split_sign(ink: np.ndarray, start: int, height: float) -> tuple[int, int, int]:
-    """
-    The box of a line starts at the sign of the column. From the start of the box to SIGN_BAND points on, the
-    ink at the height of the line is cut into pieces by gaps wider than SIGN_APART points; the text begins with
-    the first piece at least SIGN_WIDE points wide (a word), the sign is the piece just before it (pieces
-    further left are the numerals and specks of the margin). Returned: the sign's left and right edge and
-    the start of the text.
-    """
-    rows = slice(round(height) - SIGN_HIGH, round(height) + SIGN_HIGH + 1)
-    left = start - SIGN_BACK
-    band = ink[rows, left : start + SIGN_BAND].sum(axis=0)
-    filled = np.flatnonzero(band >= 2)
-    pieces = [piece for piece in np.split(filled, np.flatnonzero(np.diff(filled) > SIGN_APART) + 1) if len(piece) >= 3]
-    first_word = next((place for place, piece in enumerate(pieces) if piece[-1] - piece[0] >= SIGN_WIDE), None)
-    if first_word is None or first_word == 0:
-        return start - SIGN_GAP - 40, start - SIGN_GAP, start
-    sign = pieces[first_word - 1]
-    return left + int(sign[0]), left + int(sign[-1]), left + int(pieces[first_word][0]) - 2
 
 
 def paired(found: list[tuple[str, str, list[str]]]) -> list[tuple[str | None, tuple[str, list[str]]]]:

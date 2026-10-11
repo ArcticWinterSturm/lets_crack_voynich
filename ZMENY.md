@@ -10,6 +10,10 @@ Stav k 8. 10. 2026, 17:17. Hlavní relace dělá s RemoteFox [analýzu kola f57v
 
 Hotové věci jsou hned níž.
 
+## 12. 10. 2026
+
+- **Obrázek listu f49v se čtením v latince je překreslený** ([analýza kola](remotefox_analyza_kola.md#list-f49v-sloupec-pred-radky-a-v-nem-rada-peti)). RemoteFox: písmena na něm lítala sem tam. Znak sloupce stál u pozdějších číslic na okraji místo u svého znaku a část slov o slovo vedle, protože skript bral začátek řádku z rámečků, které začínají pokaždé jinde. Poloha znaku a začátek řádku jsou teď u všech 26 řádků odečtené ze skenu ručně, sklon řádku se měří z inkoustu a obrázek je oříznutý na text v rozlišení skenu, takže se písmena dají číst. → `scripts/f49v_figure.py`, `data/f49v_figure_run.txt`, `images/teorie/f49v_sken_s_prepisem.jpg`
+
 ## 11. 10. 2026
 
 - **List f66r na [analýze kola](remotefox_analyza_kola.md#list-naproti-kolu-f66r) se čte podle přepisu RemoteFox z papíru:** obrázek se čtením nad každým slovem textu je překreslený jeho čtením a v jeho zápisu, a přepis pod obrázkem je jeho soubor doslova. Sloupce a popisek u kresby zůstaly. Hledání konce řádku v inkoustu přestalo brát zrno pergamenu u pravého okraje za písmo, takže poslední slova řádků stojí nad svým slovem i na obrázku složených znaků a u výřezů k rozdílům; měřicí skripty berou řádky dál z přepisu ZL. → `scripts/f66r_figure.py`, `data/f66r_figure_run.txt`, `images/teorie/f66r_sken_s_prepisem.jpg`, `images/teorie/f66r_slozene_znaky.jpg`, `images/teorie/f49v_sken_s_prepisem.jpg`
