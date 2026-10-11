@@ -429,7 +429,7 @@ Vlastní optický přepis listu od RemoteFox je v `papir_prepis.txt` (zatím prv
 
 #### Pokus 17: Co z písma textu kolo samostatně nemá
 
-RemoteFox, 9. 10.: znaky `cth`, `ckh`, `cph`, `cfh` na kole nejsou, takže jsou to složeniny; a `ain`, `air`, `aiin`, `aiir` je pokaždé jeden znak, proto je `aiin` na kole. Obě hypotézy stojí i s obrázky u [listu f66r](remotefox_analyza_kola.md#dve-hypotezy-o-znacich-textu-vysoky-znak-v-lavici-a-aiin). Pro kolo jako stroj z nich plyne tohle:
+RemoteFox, 9. 10.: znaky `cth`, `ckh`, `cph`, `cfh` na kole nejsou, takže jsou to složeniny; a `ain`, `air`, `aiin`, `aiir` je pokaždé jeden znak, proto je `aiin` na kole. Obě hypotézy stojí i s obrázky u [listu f66r](remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina). Pro kolo jako stroj z nich plyne tohle:
 
 - **Samostatné znaky kola dělají 60 % znaků textu.** Chybí `e`, `ch`, `n`, čárky `i`, `q` a složené znaky. Jestli kolo text vyrábí, nevycházejí z něj tyhle kusy po jednom, ale jako části něčeho většího: `aiin` a `ar` má čtvrtý prstenec mezi samotnými znaky, `e` má kolo jen ve slovech a čtvrtiny se liší jeho počtem (`o k`, `okey`, `okeey`).
 - **S `aiin` a `ar` jako jedním znakem je začátek čtvrtého prstence jedna řada znaků bez výjimky** (27 položek) a sloupec znaků listu taky (34 z 34, s `air`).

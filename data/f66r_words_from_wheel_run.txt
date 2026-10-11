@@ -3,57 +3,57 @@
 | slovo | výskytů v knize | slov k porovnání | nejpodobnější na kole | podoba | průměr u slov k porovnání |
 |---|---|---|---|---|---|
 | `rary` | 4 | 1121 | `dary` | 0,75 | 0,62 |
-| `sals` | 1 | 2627 | `sal` | 0,75 | 0,59 |
-| `qor` | 20 | 202 | `or` | 0,67 | 0,66 |
+| `sals` | 1 | 2627 | `saly` | 0,75 | 0,59 |
+| `qor` | 20 | 202 | `or` | 0,67 | 0,67 |
 | `dary` | 21 | 262 | `dary` | 1,00 | 0,66 |
 | `ykeol` | 14 | 388 | `lkeeol` | 0,67 | 0,66 |
-| `saly` | 3 | 1012 | `saly` | 1,00 | 0,61 |
-| `salf` | 0 | 2153 | `sal` | 0,75 | 0,59 |
+| `saly` | 3 | 1012 | `saly` | 1,00 | 0,62 |
+| `salf` | 0 | 2153 | `saly` | 0,75 | 0,59 |
 | `fary` | 0 | 2153 | `dary` | 0,75 | 0,59 |
 | `qotesy` | 0 | 3877 | `otey` | 0,67 | 0,59 |
 | `ykaly` | 6 | 896 | `vsaly` | 0,60 | 0,64 |
 | `doly` | 5 | 708 | `dol` | 0,75 | 0,63 |
 | `saiin` | 126 | 59 | `saiin` | 1,00 | 0,73 |
 | `qokal` | 194 | 29 | `qokar` | 0,80 | 0,77 |
-| `qolsa` | 0 | 3434 | `lsa` | 0,60 | 0,59 |
+| `qolsa` | 0 | 3434 | `ols` | 0,60 | 0,59 |
 | `raral` | 0 | 3434 | `daram` | 0,60 | 0,59 |
 
 ### Sloupec proti sloupcům ze stejně vzácných a stejně dlouhých slov knihy
 
 | prstenec | průměrná podoba | u tažených sloupců | tolik nebo víc | slov podobných aspoň z 75 % | u tažených | tolik nebo víc |
 |---|---|---|---|---|---|---|
-| všechny tři | 0,757 | 0,634 | 0,02 % | 9 | 4,15 | 0,53 % |
-| 1. | 0,714 | 0,586 | 0,01 % | 7 | 2,65 | 0,58 % |
+| všechny tři | 0,757 | 0,634 | 0,03 % | 9 | 4,14 | 0,52 % |
+| 1. | 0,713 | 0,584 | 0,01 % | 7 | 2,64 | 0,58 % |
 | 3. | 0,556 | 0,539 | 29,98 % | 2 | 1,55 | 46,78 % |
-| 4. | 0,608 | 0,512 | 0,24 % | 4 | 1,38 | 3,79 % |
+| 4. | 0,594 | 0,519 | 1,23 % | 4 | 1,39 | 3,83 % |
 
-Bez tří slov psaných přesně (`saiin`, `saly`, `dary`): průměrná podoba zbylých 12 slov 0,696, u tažených 0,625, tolik nebo víc v 2,19 %.
+Bez tří slov psaných přesně (`saiin`, `saly`, `dary`): průměrná podoba zbylých 12 slov 0,696, u tažených 0,625, tolik nebo víc v 2,34 %.
 
 | jedno slovo z každé rodiny (bez `dary`, `fary`, `saly`, `salf`) | slov | průměrná podoba | u tažených | tolik nebo víc |
 |---|---|---|---|---|
-| všechny tři | 11 | 0,714 | 0,642 | 2,93 % |
-| 1. | 11 | 0,688 | 0,594 | 0,92 % |
+| všechny tři | 11 | 0,714 | 0,642 | 3,02 % |
+| 1. | 11 | 0,685 | 0,592 | 0,94 % |
 | 3. | 11 | 0,553 | 0,545 | 41,28 % |
-| 4. | 11 | 0,579 | 0,517 | 5,90 % |
+| 4. | 11 | 0,561 | 0,524 | 16,64 % |
 
 | tvary kola | tvarů | slova | průměrná podoba | u tažených | tolik nebo víc |
 |---|---|---|---|---|---|
-| položky a běhy, pořadí položek oběma směry (jako výš) | 704 | všech 15 | 0,757 | 0,634 | 0,02 % |
-| položky a běhy, pořadí položek oběma směry (jako výš) | 704 | 8 mimo rodiny a `saiin` | 0,669 | 0,640 | 25,40 % |
-| položky a běhy jen po směru zápisu | 393 | všech 15 | 0,705 | 0,624 | 0,63 % |
-| položky a běhy jen po směru zápisu | 393 | 8 mimo rodiny a `saiin` | 0,665 | 0,630 | 21,47 % |
-| jen celé položky, bez běhů | 69 | všech 15 | 0,612 | 0,595 | 31,43 % |
-| jen celé položky, bez běhů | 69 | 8 mimo rodiny a `saiin` | 0,604 | 0,604 | 50,30 % |
+| položky a běhy, pořadí položek oběma směry (jako výš) | 696 | všech 15 | 0,757 | 0,634 | 0,03 % |
+| položky a běhy, pořadí položek oběma směry (jako výš) | 696 | 8 mimo rodiny a `saiin` | 0,669 | 0,640 | 26,00 % |
+| položky a běhy jen po směru zápisu | 386 | všech 15 | 0,711 | 0,625 | 0,41 % |
+| položky a běhy jen po směru zápisu | 386 | 8 mimo rodiny a `saiin` | 0,665 | 0,631 | 22,10 % |
+| jen celé položky, bez běhů | 68 | všech 15 | 0,672 | 0,597 | 1,46 % |
+| jen celé položky, bez běhů | 68 | 8 mimo rodiny a `saiin` | 0,604 | 0,606 | 51,80 % |
 
 | rodiny držené i v tažených sloupcích | slov | průměrná podoba | u tažených | tolik nebo víc |
 |---|---|---|---|---|
 | všechny tři | 15 | 0,757 | 0,626 | 0,00 % |
-| 1. | 15 | 0,714 | 0,580 | 0,00 % |
+| 1. | 15 | 0,713 | 0,578 | 0,00 % |
 | 3. | 15 | 0,556 | 0,533 | 27,33 % |
-| 4. | 15 | 0,608 | 0,505 | 0,77 % |
+| 4. | 15 | 0,594 | 0,513 | 2,17 % |
 
 ### Kalibrace: patnáctice popisků z jiných stránek
 
-Sloupec f66r leží průměrnou podobou 0,122 nad tím, co dají stejně vzácná a stejně dlouhá slova. Patnáctic popisků z jiných stránek je 54 (z 30 stránek); jejich průměr je 0,036 a stejně vysoko nebo výš než f66r jich leží 1 (1,9 %): f75v 0,135. Pět nejvyšších: f75v 0,135, f75v 0,105, f69r 0,100, fRos 0,098, f73r 0,095.
+Sloupec f66r leží průměrnou podobou 0,122 nad tím, co dají stejně vzácná a stejně dlouhá slova. Patnáctic popisků z jiných stránek je 54 (z 30 stránek); jejich průměr je 0,038 a stejně vysoko nebo výš než f66r jich leží 2 (3,7 %): f75v 0,135, f75v 0,127. Pět nejvyšších: f75v 0,135, f75v 0,127, f69r 0,102, fRos 0,098, f73r 0,096.
 
-S jedním slovem z každé rodiny leží f66r 0,072 nad svými slovy k porovnání; stejně vysoko nebo výš leží 11 patnáctic popisků z 54.
+S jedním slovem z každé rodiny leží f66r 0,071 nad svými slovy k porovnání; stejně vysoko nebo výš leží 10 patnáctic popisků z 54.

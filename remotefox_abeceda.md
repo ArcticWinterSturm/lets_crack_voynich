@@ -2,7 +2,7 @@
 
 Naše teorie o abecedě, znak po znaku. Co na kole stojí a co ne, kde přepis čte jinak než my, a co z toho plyne pro každý znak EVA. Kolo samo je rozebrané na stránce [Analýza kola](remotefox_analyza_kola.md); tady je totéž seřazené podle znaků, aby bylo vidět, u kterého znaku co víme a u kterého nic.
 
-> !! **RemoteFox (11. 10. 2026): spousta znaků na [šifrovacím kole](remotefox_analyza_kola.md) prostě chybí, nebo jsou v přepisu špatně přepsané.** Chybí `a` jako písmeno (kolo má `aiin` a `ar`, a z rodiny `a` nemá `al` a `am`; [rámeček](remotefox_analyza_kola.md#co-stejny-krok-rika-o-zbytku-pisma)), chybí `q`, `ch`, `n`, `p` samo a všechny vysoké znaky v lavici (`cth`, `ckh`, `cph`, `cfh`). A přepis kola čte `c` tam, kde je `e`, `g` tam, kde je `m`, `I` tam, kde je `e`, `ch'` tam, kde je `sh`, dělí `saly`, `dydas` a `saiin` na kusy a `169v` vede jako jeden znak, i když jsou to dva ([tabulka čtení](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis)). Tahle stránka je proto, abychom to měli u každého znaku na jednom místě.
+> !! **RemoteFox (11. 10. 2026): spousta znaků na [šifrovacím kole](remotefox_analyza_kola.md) prostě chybí, nebo jsou v přepisu špatně přepsané.** Chybí `a` jako písmeno (kolo má `aiin` a `ar`, a z rodiny `a` nemá `al` a `am`; [rámeček](#co-stejny-krok-rika-o-zbytku-pisma)), chybí `q`, `ch`, `n`, `p` samo a všechny vysoké znaky v lavici (`cth`, `ckh`, `cph`, `cfh`). A přepis kola čte `c` tam, kde je `e`, `g` tam, kde je `m`, `I` tam, kde je `e`, `ch'` tam, kde je `sh`, dělí `saly`, `dydas` a `saiin` na kusy a `169v` vede jako jeden znak, i když jsou to dva ([tabulka čtení](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis)). Tahle stránka je proto, abychom to měli u každého znaku na jednom místě.
 
 ## Tabulka
 
@@ -55,7 +55,7 @@ Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 
 ## `a`
 
-- **Na kole jako písmeno není.** V řadě sedmnácti nestojí, ve čtvrtém prstenci jen uvnitř `aiin` a `ar`, v prvním jednou jako značka těsně před `r` (nejspíš `ar` psané zvlášť). Rámeček [na tabulce chybí `a`](remotefox_analyza_kola.md#co-stejny-krok-rika-o-zbytku-pisma).
+- **Na kole jako písmeno není.** V řadě sedmnácti nestojí, ve čtvrtém prstenci jen uvnitř `aiin` a `ar`, v prvním jednou jako značka těsně před `r` (nejspíš `ar` psané zvlášť). Rámeček [na tabulce chybí `a`](#co-stejny-krok-rika-o-zbytku-pisma).
 - **Rodina `a`:** `a` s čárkami a koncem `n`, `r`, `l`, `m` je jeden znak; drží 96 % všech `a` knihy ([rodina znaku `a`](docs/gramatika/rodina_a.md)). Důkaz z listu: `air` stojí ve sloupci f66r jako jedna položka, a sloupec je tabulka po jednom znaku ([`ain`, `air`, `aiin`, `aiir` jako jeden znak](#ain-air-aiin-aiir-jako-jeden-znak)).
 - **Co chybí doopravdy:** `al` (3 219 v knize) a `am` (806). Na kole stojí `al` jen uvnitř slov (`dal`, `otal`, `okal`, `shkeal` …). Neměřeno, čím to je.
 - **Je pravidlo, kterým může `al` a `am` vzniknout?** (RemoteFox, 11. 10. večer.) Jako značka, tedy levá strana pravidla, nestojí `al` ani `am` nikde; `a r` ano, `a l` a `a m` ne. Pod [hypotézou rámů](remotefox_analyza_kola.md#hypoteza-prstence-ukazuji-ramy-kolem-jednoho-jadra-a-dvojice-znacek-je-ram-napsany-zvlast) vznikají jen jako konec zadního rámu `dal`, `dam` (`deeodal`, `rkedam`, `daram`), tedy přes `d`. Kniha to nepodpírá: před `al`, `am`, `ar` i `aiin` stojí totéž (`d` 24 až 36 %, `k` 15 až 21 %, `t` 9 až 12 %, začátek slova 12 až 17 %), takže `al`/`am` nevznikají jinak než `ar`/`aiin`. Čím se `al` liší doopravdy: stojí uvnitř slova u třetiny výskytů (1 110 z 3 219), `am` 29krát z 806 a `aiin` 45krát z 3 937. `am` se chová jako `aiin`, `al` ne.
@@ -243,3 +243,23 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 - **Celá rodina v jedné tabulce** (`a`, žádná až tři čárky, konec `n`, `r`, `l` nebo `m`; drží 96 % všech `a` knihy) je v gramatice: [rodina znaku `a`](docs/gramatika/rodina_a.md).
 - **Počet čárek je jedno nastavení pro tvary s `n` i s `r`** ([pokus 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit), hypotéza 13). Podíl `aiin` mezi `ain` a `aiin` a podíl `air` a `aiir` mezi tvary s `r` jdou po arších spolu: korelace +0,76 u ruky 2 (11 archů) a +0,79 u ruky 3 (8 archů). To je „chová se jako jeden“ změřené z jiné strany: čárky nepatří k `n` ani k `r`, ale ke znaku jako celku. Ruka 1 nekolísá a kolo má nastavení jedno: všech 7 tvarů s `n` má dvě čárky a 11 z 12 tvarů s `r` žádnou.
 - **List f66r to nastavení možná zapisuje.** Řádky 58 až 62 mají každý jedno `aiir`, a znak sloupce u prostředního z nich je `air`. Takový úsek pěti řádků je v knize jediný, a ruka 5 píše `aiir` jen na archu kola (7krát ze 7). Na listu se ale hýbou jen tvary s `r`: `aiin` je tam 18krát z 18 a vedle každého `aiir` stojí v řádku i tvar s `ar`. Znak sloupce u řádku 60 končí na výřezu obloukem jako `n`, podle tvaru spíš `ain` než `air` (přepočet).
+
+## Co stejný krok říká o zbytku písma
+
+Obě hypotézy stojí na jednom kroku: co kolo nemá jako samostatný znak, to samostatný znak není. Vzala jsem tak všechny znaky, které kniha píše, a podívala se, které z nich má kolo jako položku samu pro sebe:
+
+| znaky textu | kolik znaků textu to je | samostatně na kole |
+|---|---|---|
+| `o` `y` `d` `l` `k` `r` `t` `sh` `s` `p` `m` `f` | 60 % | ano |
+| `a` | 8,7 % | jednou, v prvním prstenci, a hned za ním stojí samotné `r` |
+| `e` | 12,0 % | ano, od 11. 10. 2026: šestnácté místo řady (čtyřikrát) a jedna položka čtvrtého prstence, do té doby čtené `c` |
+| `n` a čárky `i` | 7,9 % | ne, jen v `aiin` a `aiir` |
+| `ch` | 6,5 % | ne; je tam `sh` a `e`, a lavice jsou dvě `e` spojená čárkou (rámeček výš) |
+| `q` | 3,2 % | ne, jen ve slově `qokar` |
+| `cth` `ckh` `cph` `cfh` | 1,2 % | ne, jen `ocfhor` ve středu |
+
+Hypotézy RemoteFox pokrývají řádek s `n` a čárkami a poslední řádek, a jediné samotné `a` kola stojí před `r`, takže ani `a` samo nejspíš není. Stejným krokem zbývají `ch` a `q`. `e`, druhý nejčastější znak textu, na kole samostatně stojí od 11. 10. 2026, kdy šestnácté místo řady a `c` čtvrtého prstence čteme `e`; do té doby jsme to místo četly `c` a `e` tu vycházelo jako znak, který kolo nemá. Moje starší poznámka k tomu, ne nález: `e` se chová jako čárky `i`. Nestojí samo, píše se v řadách (`okey`, `okeey`) a čtvrtiny kola se liší právě jejich počtem ([pracovní stránka, pokus 11](remotefox_analyza_spojeni_dokumentu.md#pokus-11-ctvrtiny-rikaji-totez-ctyrikrat-pokazde-jinak)).
+
+> !! **RemoteFox (11. 10. 2026 večer): na šifrovací tabulce chybí `a`. Vysoce podezřelé.** Co k tomu stojí v číslech: `a` samo kniha skoro nepíše, 96,3 % všech `a` stojí v rodině `a` + čárky + konec ([rodina znaku `a`](docs/gramatika/rodina_a.md)), zbylých 541 ze 14 715 hlavně před `s`, na konci slova, před `d` a před `k`. V řadě sedmnácti `a` není, ve čtvrtém prstenci stojí jen uvnitř položek `aiin` a `ar`, a jediné `a` prvního prstence stojí hned před `r`, tedy nejspíš `ar` psané zvlášť. Pod rodinou `a` to sedí: kolo nemá písmeno `a`, má znaky `aiin` a `ar`. Co je divné doopravdy: z rodiny na kole chybějí `al` a `am`, v knize 3 219 a 806 výskytů (`ar` 3 447, `aiin` 3 937), a `al` je přitom na kole uvnitř patnácti slov (`dal`, `otal`, `okal`, `shkeal`, `olkeedal`, `otardaly`, `arkaldy` …). Buď je `al` z `ar` nebo z `l` něčím, co pomůcka dělá jinak než znakem, nebo kolo není celá tabulka. Neměřeno.
+
+**Soubory:** `scripts/f66r_compound_signs.py`, `data/f66r_compound_signs_run.txt`, obrázky `scripts/f66r_compound_signs_figure.py`

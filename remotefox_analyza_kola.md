@@ -1506,6 +1506,8 @@ Podrobně: [zápis](ZNACKY.md#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-j
 
 ### Slova sloupce spojená s kolem
 
+[toggle] Obrázek a co na něm je: slova sloupce spojená čarami s místy kola
+
 ![Kolo f57v vlevo a list f66r vpravo; každé slovo levého sloupce listu je spojené čarou s místem kola, které je mu nejblíž](images/teorie/f66r_slova_cary_na_kolo.jpg)
 
 Kolo vlevo, list vpravo, tak jak leží obě půlky archu. Od každého slova levého sloupce listu vede čára k místu kola, které je mu nejblíž ([teorie 22](remotefox_analyza_spojeni_dokumentu.md#teorie-22-slova-sloupce-a-kolo)); slova se stejným místem mají stejnou barvu. Silná čára: slovo je na kole celé. Tenká: liší se o písmeno. Čárkovaná: sedí ze dvou třetin. Šedě podložená slova nemají na kole nic blízkého.
@@ -1514,9 +1516,11 @@ Kolo vlevo, list vpravo, tak jak leží obě půlky archu. Od každého slova le
 - **Celá jsou na kole tři slova:** `saly` a `saiin` stojí v prvním prstenci hned vedle sebe, z obou stran čáry začátku; `dary` jen jako dvě položky v opačném pořadí.
 - **`qotesy` má dvě čáry,** protože `otey` stojí v prvním i ve třetím prstenci.
 - **Bez čáry zůstala `ykaly`, `qolsa` a `raral`.**
-- **Čáry jsou tabulka ve skriptu, ne měření.** Dá se ručně přepsat (`LINKS` v `scripts/f66r_wheel_lines.py`) a obrázek se překreslí. Co je kterému slovu nejblíž a kolik to váží proti náhodě, je změřené zvlášť ([zápis](ZNACKY.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy), I84): mimo ty dvě trojice a `saiin` sloupec kolu blíž není.
+- **Čáry jsou tabulka ve skriptu, ne měření.** Dá se ručně přepsat (`LINKS` v `scripts/f66r_wheel_lines.py`) a obrázek se překreslí. Co je kterému slovu nejblíž a kolik to váží proti náhodě, je změřené zvlášť ([zápis](ZNACKY.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy), I84): mimo ty dvě trojice a `saiin` sloupec kolu blíž není. Přepočítáno 12. 10. 2026 s dnešním čtením kola; čáry i závěr vyšly stejně.
 
 ### Slova sloupce po částech
+
+[toggle] Obrázek a co na něm je: části slov a kde na kole stojí
 
 ![Kolo f57v vlevo a list f66r vpravo; slova levého sloupce rozdělená na části a každá část spojená čarou s místem kola, kde stojí](images/teorie/f66r_casti_slov_cary_na_kolo.jpg)
 
@@ -1529,31 +1533,7 @@ Totéž bez ruční tabulky: slovo se rozdělí podle pravidel projektu a čára
 - **Jednotlivé znaky jsou bez čar** (modře): každý je na kole značkou na jednom až osmi místech, čar by bylo 114 a nic by neříkaly.
 - **Proti obrázku výš zmizely čáry „o písmeno vedle“ a `dary` jako `y` `dar`:** tady se bere jen slovo nebo část, která na kole stojí doslova.
 
-Řada sedmnácti se nepočítá, je to abeceda. Hranice částí na listu jsou odhad podle počtu znaků. Skript `scripts/f66r_wheel_parts.py`, místa všech částí i jednotlivých znaků ve výpisu `data/f66r_wheel_parts_run.txt`.
-
-### Dvě hypotézy o znacích textu: vysoký znak v lavici a `aiin`
-
-Obě hypotézy jsou rozepsané na stránce [Abeceda](remotefox_abeceda.md): [vysoký znak v lavici jako složenina](remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina) a [`ain`, `air`, `aiin`, `aiir` jako jeden znak](remotefox_abeceda.md#ain-air-aiin-aiir-jako-jeden-znak). Tady zůstalo, co z nich plyne pro zbytek písma.
-
-#### Co stejný krok říká o zbytku písma
-
-Obě hypotézy stojí na jednom kroku: co kolo nemá jako samostatný znak, to samostatný znak není. Vzala jsem tak všechny znaky, které kniha píše, a podívala se, které z nich má kolo jako položku samu pro sebe:
-
-| znaky textu | kolik znaků textu to je | samostatně na kole |
-|---|---|---|
-| `o` `y` `d` `l` `k` `r` `t` `sh` `s` `p` `m` `f` | 60 % | ano |
-| `a` | 8,7 % | jednou, v prvním prstenci, a hned za ním stojí samotné `r` |
-| `e` | 12,0 % | ano, od 11. 10. 2026: šestnácté místo řady (čtyřikrát) a jedna položka čtvrtého prstence, do té doby čtené `c` |
-| `n` a čárky `i` | 7,9 % | ne, jen v `aiin` a `aiir` |
-| `ch` | 6,5 % | ne; je tam `sh` a `e`, a lavice jsou dvě `e` spojená čárkou (rámeček výš) |
-| `q` | 3,2 % | ne, jen ve slově `qokar` |
-| `cth` `ckh` `cph` `cfh` | 1,2 % | ne, jen `ocfhor` ve středu |
-
-Hypotézy RemoteFox pokrývají řádek s `n` a čárkami a poslední řádek, a jediné samotné `a` kola stojí před `r`, takže ani `a` samo nejspíš není. Stejným krokem zbývají `ch` a `q`. `e`, druhý nejčastější znak textu, na kole samostatně stojí od 11. 10. 2026, kdy šestnácté místo řady a `c` čtvrtého prstence čteme `e`; do té doby jsme to místo četly `c` a `e` tu vycházelo jako znak, který kolo nemá. Moje starší poznámka k tomu, ne nález: `e` se chová jako čárky `i`. Nestojí samo, píše se v řadách (`okey`, `okeey`) a čtvrtiny kola se liší právě jejich počtem ([pracovní stránka, pokus 11](remotefox_analyza_spojeni_dokumentu.md#pokus-11-ctvrtiny-rikaji-totez-ctyrikrat-pokazde-jinak)).
-
-> !! **RemoteFox (11. 10. 2026 večer): na šifrovací tabulce chybí `a`. Vysoce podezřelé.** Co k tomu stojí v číslech: `a` samo kniha skoro nepíše, 96,3 % všech `a` stojí v rodině `a` + čárky + konec ([rodina znaku `a`](docs/gramatika/rodina_a.md)), zbylých 541 ze 14 715 hlavně před `s`, na konci slova, před `d` a před `k`. V řadě sedmnácti `a` není, ve čtvrtém prstenci stojí jen uvnitř položek `aiin` a `ar`, a jediné `a` prvního prstence stojí hned před `r`, tedy nejspíš `ar` psané zvlášť. Pod rodinou `a` to sedí: kolo nemá písmeno `a`, má znaky `aiin` a `ar`. Co je divné doopravdy: z rodiny na kole chybějí `al` a `am`, v knize 3 219 a 806 výskytů (`ar` 3 447, `aiin` 3 937), a `al` je přitom na kole uvnitř patnácti slov (`dal`, `otal`, `okal`, `shkeal`, `olkeedal`, `otardaly`, `arkaldy` …). Buď je `al` z `ar` nebo z `l` něčím, co pomůcka dělá jinak než znakem, nebo kolo není celá tabulka. Neměřeno.
-
-**Soubory:** `scripts/f66r_compound_signs.py`, `data/f66r_compound_signs_run.txt`, obrázky `scripts/f66r_compound_signs_figure.py`
+Řada sedmnácti se nepočítá, je to abeceda. Hranice částí na listu jsou odhad podle počtu znaků. Skript `scripts/f66r_wheel_parts.py`, místa všech částí i jednotlivých znaků ve výpisu `data/f66r_wheel_parts_run.txt`. Přepočítáno 12. 10. 2026 s dnešním čtením kola; vyšlo stejně.
 
 ### Co není ověřené
 

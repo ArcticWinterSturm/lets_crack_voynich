@@ -2587,7 +2587,25 @@ Meze: kontrola se známou odpovědí není; druhá tabulka a celá teorie 21 jso
 
 Teorie 22 z [pracovní stránky](remotefox_analyza_spojeni_dokumentu.md); postřeh RemoteFox (8. 10. 2026) „v kruhu máme totiž taky `sa l y`“ a „mi neříkej, že to tam není, když je to stejný list pergamenu“. Teorie 18 počítala slova psaná položkami kola přesně (tři z patnácti proti 0,68); tady totéž pro podobu. Tvary kola jsou položky prstenců 1, 3 a 4 a každý běh dvou až čtyř položek jednoho prstence vedle sebe, po směru zápisu i proti němu. Skóre slova je podoba s nejpodobnějším tvarem (jedna minus editační vzdálenost v glyfech přes delší délku), skóre sloupce průměr přes patnáct slov. Nula: za každé slovo sloupce jiné slovo knihy stejně časté (polovina až dvojnásobek výskytů; u slova, které v knize není, slova s jedním výskytem) a nejvýš o glyf delší nebo kratší, 20 000 takových sloupců. Kalibrace: totéž pro každou patnáctici popisků jdoucích za sebou na jiné stránce. Předpověď v docstringu před prvním během.
 
-**Výsledek:** **platí s výhradou, a je to táž věc jako teorie 18, ne nová: tři slova sloupce jsou na kole psaná celá (`saiin` jako položka, `saly` jako `sa` `l` `y`, `dary` jako `y` `dar` s položkami v opačném pořadí) a `saly` i `dary` mají ve sloupci po dvou sourozencích o glyf vedle. Proto je průměrná podoba sloupce 0,757 proti 0,634 u stejně vzácných a stejně dlouhých slov knihy (0,02 % tažených sloupců); jen s tvary po směru zápisu 0,63 %, jen s celými položkami nic (31,43 %). Osm slov mimo obě rodiny a `saiin` kolu blíž není (25,40 %). Poctivá síla je podle [třetí recenze](docs/pozorovani/spojeni_recenze_3.md) mezi 1 : 15 a 1 : 170, ne 1 : 5 000.**
+**Výsledek:** **platí s výhradou, a je to táž věc jako teorie 18, ne nová: tři slova sloupce jsou na kole psaná celá (`saiin` jako položka, `saly` jako `sa` `l` `y`, `dary` jako `y` `dar` s položkami v opačném pořadí) a `saly` i `dary` mají ve sloupci po dvou sourozencích o glyf vedle. Proto je průměrná podoba sloupce 0,757 proti 0,634 u stejně vzácných a stejně dlouhých slov knihy (0,02 % tažených sloupců); jen s tvary po směru zápisu 0,41 %, jen s celými položkami 1,46 % (přepočet 12. 10.; 8. 10. to bylo 0,63 % a 31,43 %). Osm slov mimo obě rodiny a `saiin` kolu blíž není (26,00 %). Poctivá síla je podle [třetí recenze](docs/pozorovani/spojeni_recenze_3.md) mezi 1 : 15 a 1 : 170, ne 1 : 5 000.**
+
+**Přepočet 12. 10. 2026** (RemoteFox: přepočítat kapitoly o slovech sloupce). Skript puštěný znovu s dnešním čtením kola; je to přeměření, které po změně čtení na `saly` čekalo v [TODO](TODO.md). Různých tvarů kola je 696 místo 704. Tabulky níž jsou z běhu 8. 10.; kde se liší, platí tohle:
+
+| co | 8. 10. | 12. 10. |
+|---|---|---|
+| všech 15 slov, položky a běhy oběma směry | 0,757 proti 0,634 (0,02 %) | 0,757 proti 0,634 (0,03 %) |
+| 8 slov mimo rodiny a `saiin` | 0,669 proti 0,640 (25,40 %) | 0,669 proti 0,640 (26,00 %) |
+| jen po směru zápisu, všech 15 | 0,705 proti 0,624 (0,63 %) | 0,711 proti 0,625 (0,41 %) |
+| jen celé položky, všech 15 | 0,612 proti 0,595 (31,43 %) | 0,672 proti 0,597 (1,46 %) |
+| jen celé položky, 8 slov mimo rodiny a `saiin` | 0,604 proti 0,604 (50,30 %) | 0,604 proti 0,606 (51,80 %) |
+| 4. prstenec sám | 0,608 proti 0,512 (0,24 %) | 0,594 proti 0,519 (1,23 %) |
+| jedno slovo z každé rodiny, 4. prstenec | 5,90 % | 16,64 % |
+| patnáctice popisků stejně vysoko nebo výš než f66r | 1 z 54 | 2 z 54 |
+
+- **Hlavní číslo a závěr drží:** sloupec je kolu blíž kvůli třem slovům psaným celým a jejich sourozencům; osm slov mimo ně blíž není.
+- **Jedna věta výsledku přestala platit:** „jen s celými položkami nic“. Od té doby, co se první prstenec čte `saly` jako jedna položka, mají `sals` a `salf` nejblíž celé slovo (dřív běh `sal`), a míra jen s celými položkami dává 1,46 %. Je to táž rodina, ne nová shoda.
+- **Čtvrtý prstenec sám zeslábl** (1,23 % místo 0,24 %; s jedním slovem z rodiny 16,64 % místo 5,90 %).
+- **Kapitoly na stránce analýzy** ([čáry](remotefox_analyza_kola.md#slova-sloupce-spojena-s-kolem), [části](remotefox_analyza_kola.md#slova-sloupce-po-castech)): výpisy `f66r_wheel_lines.py` a `f66r_wheel_parts.py` vyšly do písmene stejně jako 8. a 9. 10.
 
 | tvary kola | různých tvarů | všech 15 slov | 8 slov mimo rodiny a `saiin` |
 |---|---|---|---|
