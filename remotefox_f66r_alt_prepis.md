@@ -23,7 +23,7 @@ qor     y     qokeody        qokeody     qokeody         qokar       (sh)eky    
 
 # okay, wtf with that "o"
 
-dary    f     to(cph)eey        dol      k{a/(ch)}ody    qokeody     qok(sh)y      qopaiin     dair ako das             okyd
+dary    f     to(cph)eey        dol      k{a/(ch)}ody    qokeody     qok(sh)y      qopaiin     dair yko das             okyd
         169   d(sh)oldaii{r/n}  dalky    (sh)ky          qoky        (sh)ekair     (ch)oty     dar ok{ee/(ch)}y (sh)dy  ykol
 
 ykeol   x     qo(ch)eky     (sh)(cth)y   dalal           (sh)edy     (ch)eta{r/s}  (sh)eod     (sh)okaiir    (ch)(ckh)ey   dard
@@ -84,7 +84,7 @@ raral   p     daiin        (sh)ey           qoteoly      raiin        (sh)eedy  
 
 ## Čím se liší od přepisu ZL
 
-Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 16 slov v 11 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
+Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 15 slov v 11 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
 
 ### Háček: `r` proti `s`
 
@@ -106,12 +106,11 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 
 ### Samohlásky
 
-- **`a` proti `y`, a jedno slovo proti třem:** `dair ako das` proti `dairykodas` (řádek 8).
 - **`a`, `y`, nebo `o`:** `(ch)e{a/y}l` (řádek 15); ZL váhá mezi `a` a `o`.
 
 ### Mezery
 
-- **Proti jisté mezeře ZL jdou čtyři místa.** Dvě slova spojuje (`lkarol` proti `lkar ol` v řádku 12, `dor(sh)edy` proti `dor shedy` v řádku 16), dvě dělí (`dalal (sh)edy` proti `dalalshedy` v řádku 10, a `dair ako das` výš).
+- **Proti jisté mezeře ZL jdou čtyři místa.** Dvě slova spojuje (`lkarol` proti `lkar ol` v řádku 12, `dor(sh)edy` proti `dor shedy` v řádku 16), dvě dělí (`dalal (sh)edy` proti `dalalshedy` v řádku 10, `dair yko das` proti `dairykodas` v řádku 8).
 - **Všechna ostatní místa jsou nejisté mezery ZL, které rozhodl.** Dohromady čte `ok(ch)ody`, `k{o/a}lar`, `qo(ch)eky`, `dal(sh)edy` (řádek 12), `dairaly`, `dolar(sh)ydor` a `rol`. Zvlášť čte `qotey` a `k{o/a}lar`, `(ch)eta{r/s}` a `(sh)eod`, `qoty` a `(ch)edaiir`, `(ch)ees` a `kardy`, `(sh)eor` a `(ch)e{a/y}l`, `qokor`, `al` a `(sh)es`, `l(sh)edy`, `(ch)eo` a `dor`, `oteey` a `ldaiin`.
 - **Zbylé nejisté mezery nechal nejisté,** například `sair,ol`, `qotol,qoky` a `lp(ch)ees,ol,ar`.
 
