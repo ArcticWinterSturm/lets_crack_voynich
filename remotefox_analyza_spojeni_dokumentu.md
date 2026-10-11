@@ -160,6 +160,7 @@ Zdroje: [Alberti cipher](https://en.wikipedia.org/wiki/Alberti_cipher) (anglick�
 - [Pokus 25: Značky jako přepisovací pravidla: co z kola vyleze jako text](#pokus-25-znacky-jako-prepisovaci-pravidla-co-z-kola-vyleze-jako-text)
 - [Pokus 26: Pravidlo švu jako dané: jak ho kolo říká a co po něm zbude](#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude)
 - [Pokus 27: Sedm pravidelností textu hledaných na kole a čtyři postupy, jak pomůcku použít](#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit)
+- [Pokus 28: List přes dvě kola se sníženou abecedou](#pokus-28-list-pres-dve-kola-se-snizenou-abecedou)
 
 #### Pokus 1: První řádek listu proti začátku třetího prstence
 
@@ -1819,6 +1820,32 @@ List f49v:
 
 **Soubory:** `data/kolo_jako_navod_2026-10-10/` (skripty a výpisy každého agenta bez výřezů skenů, hlášení v `hlaseni/`, zadání v `zadani_workflow.js`; přepočet ve složkách `prepocet_…`, jeho hlášení v `hlaseni/prepocet_….json` a zadání v `zadani_prepocet.js`), `scripts/wheel_as_manual_figures.py`, `data/wheel_as_manual_figures_run.txt`
 
+#### Pokus 28: List přes dvě kola se sníženou abecedou
+
+Z [červeného rámečku](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina) na stránce analýzy (11. 10. 2026): lavice jsou dvě `e` spojená čárkou, `cth` je `e t e`, a rodina `a` je jeden znak. Pokusy 2 až 4, 22 a 24 umřely na tom, že 40 % znaků listu na prstencích znaků nestojí; s tou abecedou se to mění, tak jsem je pustila znovu, se znaky bloku jako natočením vnitřního kola (prstence 3 a 4 vcelku, podle teorie RemoteFox z 11. 10.).
+
+- **Abeceda.** `ch` a `sh` jako `e e` (háček `sh` zahozen), `cth` `ckh` `cph` `cfh` jako `e t e`, `e k e`, `e p e`, `e f e`; `a` s čárkami a koncem jako jeden znak, čtený `aiin` (konec `n`) nebo `ar` (konec `r`), protože ty dva stojí na čtvrtém prstenci jako položky; `al` a `am` zůstávají; `p` jako `f`; `q` zůstává. Holé `e` je znak a počítá se jako chybějící.
+- **Bloky.** Řádky 61 až 66 podle čtení RemoteFox (`saly` `d` `sh`, `salf` `y` `f`, `fary` `f` `y`), jinde podle projektu; prvních třináct řádků z jeho přepisu.
+- **Natočení.** Jeden znak bloku na čtvrtém prstenci pod druhým znakem bloku v řadě. Natočení, kde to platí naráz oběma směry (`y` pod `o` a `o` pod `y`, jako v pokusu 24), má přednost; jinak nejbližší jednosměrné.
+- **Čtení.** Jako pokus 22: znak řádku, který stojí sám na čtvrtém prstenci, se nahradí znakem řady nad ním, první místo po směru hodin od `o` čtvrtého prstence; znak bez místa se přeskočí.
+- **Míry.** Jedna abeceda (index koincidence výstupu všech bloků); inverze (podíl výstupu, který kniha nepíše: `v`, `x`, `c`, číslované, dvojka); slovo sloupce (zapsané přes kolo nalezené v řádcích bloku, nebo nalezené ve výstupu). Nula: znaky rozdané mezi bloky znovu, 200krát. Kontrola: zasazený list psaný přes kola při natočení bloků.
+
+**Co vyšlo.**
+
+- **Pokrytí.** Jak je psán, stojí samo na čtvrtém prstenci 51,3 % znaků listu; po snížení 58,3 %, a všechno, co chybí, je holé `e` (35,6 % znaků). **Ze znaků, které nejsou `e`, má místo na čtvrtém prstenci 90 %.** To je jediný kladný výsledek: kolu z písma listu nechybí půlka abecedy, chybí mu `e`, a to kniha píše jen v řadách, jako čárky. Sedí s čtením `e` jako počítadla, ne písmene ([pokus 26](#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude), hypotéza 5).
+- **Natočení má 10 bloků z 15:** oběma směry `rary` a `qor` (21,5°), `salf` a `fary` (101,8°), `saiin` (121,0°), `qolsa` (34,4°); jedním směrem `dary`, `qotesy`, `ykaly`, `qokal`. `doly` a `raral` mají jeden znak; `sals`, `ykeol` a `saly` mají `sh` nebo `air`, které na řadě ani čtvrtém prstenci nestojí.
+- **Jedna abeceda: ne.** Index 0,0681; znaky rozdané mezi bloky dají tolik nebo víc v 94 % rozdání. Zasazený list dá 0,0938 a rozdané 0 %: míra takové nastavení vidí.
+- **Inverze: ne.** 46,2 % výstupu jsou znaky, kterými kniha nepíše; rozdané 89 %. Dělá to rozložení čtvrtého prstence, ne nastavení.
+- **Slovo sloupce: ne.** Nalezeno u 1 bloku z 10, rozdané 21 %.
+
+**Krok za krokem, `rary`, řádek 50.** Znaky `y` `o`; vnitřní kolo o 21,5°: `y` čtvrtého prstence pod `o` řady a `o` pod `y`. `pdaiin` je po snížení `p` `d` `aiin`: `p` (jako `f`) má nad sebou 170, `d` má `t`, `aiin` má `y`, tedy `170 t y`. `oteedy` je `o` `t` `e` `e` `d` `y`: `l 170 · · l y`. Celý řádek: `170 t y l 170 l y 170 l l 170 170 l l o y x 170 y x 170 o`. Totéž pro řádek 51 dá `o x l y x 170 y x y x 170 l y x 170 l y x y x 170 l y x 170`: tytéž čtyři znaky pořád dokola, protože list píše pořád `o`, `k`, `d`, `y`, a kolo je jen přejmenuje.
+
+**Co z toho.** Znak bloku jako natočení, při kterém se řádek čte znak za znak přes čtvrtý prstenec a řadu, nevychází ani se sníženou abecedou: totéž co pokus 22, teď bez výmluvy na chybějící znaky. Kladné zbylo jen pokrytí.
+
+**Meze.** Bere se první natočení oběma směry; dalších je u `rary` 6, u `qor` 10, u `qolsa` 6 a nezkoušela jsem je. `sh` je `ee` bez háčku, `al` a `am` nemají místo. Bloky od řádku 73 dolů jsou podle projektu a tam je přiřazení znaků k řádkům nejisté. `e` se přeskakuje, jako nastavení (počet) se nepoužívá. Jeden list, 623 znaků výstupu.
+
+**Soubory:** `scripts/f66r_reduced_alphabet.py`, `data/f66r_reduced_alphabet_run.txt`
+
 ## Zadání pro další model
 
 Tohle je zadání pro model, který bude pokračovat. Napsala jsem ho 8. 10. 2026 večer po dni, kdy mě RemoteFox třikrát otočil, a je v něm hlavně to, co jsem dělala špatně.
@@ -2577,3 +2604,4 @@ Přepočítáno skriptem ráno ([zápis](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-
 - **11. 10., 02:59** (voynich-f0) Přepočet [pokusu 27](#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit): devět agentů spočítalo čísla osmi hlášení podruhé vlastními skripty (519 čísel, 57 se liší). U každé hypotézy a postupu přibyl odstavec „Přepočet“ a pod postupy přehled, co se změnilo. Zesílilo čtení značek, slova z kraje řádku na hranicích kopií řady, `o` a `l` před týmž slovem, `ee` a lavice jako jeden počet a znak na okraji s koncem řádku; zúžilo se „po `y` `t`“, čtení řádku 50 po paprscích a počítadlo. Tři věty opravené.
 - **11. 10., 18:30** (voynich-f0) RemoteFox: čtvrtý prstenec je to, co se otáčí, a u něj se začíná, proto je na kole jednou a řada čtyřikrát; je to kruh, protože se s ním točí, jinak by nakreslili tabulku. A oprava k pokusům 26 a 27: substituční pravidla máme špatně, hledal se generátor (co je v textu); hledá se inverze, jedna strana pravidla v textu není, a pravidla jsou páry. Zapsáno jako dvě teorie na stránce analýzy kola, do kapitoly „Zadání pro další model“ (slova RemoteFox, bod 13 v „Co nedělat“, podezření 10 a 11) a jako poznámka na začátku obou pokusů.
 - **11. 10., 18:37** (voynich-f0) RemoteFox upřesnil: „Otáčí se imho třetí a čtvrtej.“ Teorie na stránce analýzy kola a podezření 10 jsou podle toho opravené; je to vnitřní kolo z hypotézy o dvou kolech, kterým už pokusy 15, 20, 24 a 27 točily.
+- **11. 10., 19:30** (voynich-8e) [Pokus 28](#pokus-28-list-pres-dve-kola-se-snizenou-abecedou): list přes řadu a čtvrtý prstenec se sníženou abecedou (lavice `ee`, `cth` `ete`, rodina `a` jeden znak) a se znaky bloku jako natočením vnitřního kola. Jedna abeceda ne (rozdané 94 %, zasazený list 0 %), inverze ne, slovo sloupce ne. Kladné jen pokrytí: po snížení chybí kolu z písma listu jen holé `e`, 36 % znaků; ze zbytku má místo na čtvrtém prstenci 90 %.

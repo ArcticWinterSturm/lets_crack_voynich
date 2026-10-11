@@ -4864,3 +4864,9 @@ Devět agentů, jeden na každé hlášení o pravidelnosti a dva na postupy pou
 - RemoteFox v `papir_prepis.txt` (f66r.52, 53): `cthdy` „looks more like etedy“, `chcpheor` „looks more like chepeeor“; hypotéza 6 pokusu 27: 3 3 2 2 1 0 na třetím prstenci jen s lavicí za dvě `e`, po `t` lavice místo `ee` dvakrát častěji než po `k` (ruka 1 89,5 % proti 67,0 %), po arších `ee` proti lavici −0,74 / −0,46 / −0,72 (ruce 2 / 3 / 1)
 - na výřezech (`images/teorie/f66r_slozene_znaky.jpg`, `f57v_prstenec3_vysoke_znaky.jpg`) spojuje oba obloučky kolem vysokého znaku táž čárka jako lavici; `lkeeol` a `eeety` čárku nemají
 - → oko a počet se sešly nezávisle; zapsáno jako červený rámeček na stránce analýzy kola, bez řádku FAKTA; neměřeno, co zápis `ee` za lavici udělá se slovníkem a švem
+
+### List f66r přes řadu a čtvrtý prstenec se sníženou abecedou (`f66r_reduced_alphabet.py`, `data/f66r_reduced_alphabet_run.txt`; voynich-8e, 11. 10. 2026 večer, pokus 28)
+- pokrytí listu znaky stojícími samo na čtvrtém prstenci: jak je psán 51,3 %, po snížení 58,3 %; holé `e` 35,6 % snížených znaků, mimo `e` pokryto 90 %
+- 10 bloků z 15 má natočení ze svých znaků (6 oběma směry: rary, qor 21,5°; salf, fary 101,8°; saiin 121,0°; qolsa 34,4°); 623 znaků řady na výstupu
+- index koincidence 0,0681 (rozdané znaky tolik nebo víc 94 %), znaky, kterými kniha nepíše, 46,2 % (rozdané 89 %), slovo sloupce 1 z 10 (rozdané 21 %); zasazený list 0,0938 (rozdané 0 %)
+- → znak bloku jako natočení a čtení znak za znak nevychází ani se sníženou abecedou; kladné jen pokrytí, kolu chybí z písma listu jen `e`; bez řádku FAKTA
