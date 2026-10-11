@@ -1313,13 +1313,17 @@ Podrobně: pokusy 18 až 20 na [pracovní stránce](remotefox_analyza_spojeni_do
 
 **Soubory:** `scripts/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`, `scripts/f57v_empty_bands.py`, `data/f57v_empty_bands_run.txt`, `scripts/f57v_empty_bands_figure.py`
 
-### Otáčí se třetí a čtvrtý prstenec, a u čtvrtého se začíná
+### Začíná se zespodu: vnitřním kolem se točí, na vnějším se čte, a proto je řada čtyřikrát
 
-> ?? **RemoteFox, hypotéza (11. 10. 2026):** „Spodek, kruh 4, je to, co se otáčí a kde se začíná (nevím, jestli u šifrování, nebo dešifrování). Proto je tam jednou a kruh 2 je tam 4×.“
+> !! **RemoteFox (11. 10. 2026), jak to myslí.** Že je kolo dvě kola po dvou pásech, bere jako dané ([Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)). Co k tomu došlo: **začíná se zespodu.** Vnitřní kolo (prstence 3 a 4, spojené) je to, čím se točí a kde se začíná: nastaví se, otočí se jím, a podle toho, kam dojede, se čte na vnějším kole (prstenec 1 a řada), tedy pokaždé v jiné čtvrtině. **Řada je na kole 2 čtyřikrát proto, aby řada vnitřního kola měla s čím lícovat, ať se skončí kdekoli.** Co se mezi čtvrtinami liší, je text prvního prstence; to je to, co se po otočení čte.
 >
-> „Je to kruh, proto se s tím točí nebo hraje hra. Jinak by to byla tabulka jak na protější straně. Tabulky očividně znají.“
->
-> Upřesnění téhož večera: „Otáčí se imho třetí a čtvrtej.“
+> Jeho slovy: „Spodek, kruh 4, je to, co se otáčí a kde se začíná (nevím, jestli u šifrování, nebo dešifrování). Proto je tam jednou a kruh 2 je tam 4×.“ „Je to kruh, proto se s tím točí nebo hraje hra. Jinak by to byla tabulka jak na protější straně. Tabulky očividně znají.“ „Otáčí se imho třetí a čtvrtej.“ A k tomu, že jsem to napsala jako hypotézu, co se otáčí: „Chtěl jsem říct, že je to prokázáno, a že co mi došlo je, že se asi začíná zezdola: kolo 3/4 jsou spojené a točí se jimi, začíná se dole a rotuje se tím spodním kolem, proto končíš v různých kvadrantech kola 1/2, a proto je na kole 2 čtyřikrát opakovaná abeceda, aby to mělo na co matchnout.“
+
+Co to říká o postupu, krok za krokem, jak tomu rozumím:
+
+1. Vnitřní kolo stojí v nějaké poloze (nastavení; odkud se bere, je otevřené: znak před řádkem, poslední znak slova, něco z řady čtvrtého prstence).
+2. Otočí se jím o kus. Čtvrtý prstenec má řadu jednou, takže každý jeho znak po otočení stojí pod některou kopií téhož znaku v řadě vnějšího kola: tím se ví, kde se je.
+3. Na tom místě se čte vnější kolo: řada tam je v každé čtvrtině stejná, první prstenec ne. Čtvrtina, do které se dojelo, vybírá, co se čte. Čtyři kopie řady tedy nejsou čtyři abecedy, je to jedna stupnice dokola, aby vnitřní kolo mělo v každé čtvrtině s čím lícovat.
 
 Co k tomu na stránkách už stojí (nic z toho není nové měření):
 
