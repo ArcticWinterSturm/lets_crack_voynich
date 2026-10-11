@@ -1540,6 +1540,10 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 >
 > **Co na to přepis.** Slovo na `e` a vysoký znak kniha má: v odstavcích začíná tak 28 slov (`ety` 6krát, `etaiin` 2krát, `etedy`, `etchal`, `ekar`, `epaiin`), kdežto na holé `c` a vysoký znak 40 (`cto` 5, `cty` 4, `cky` 3, `ctoiin`, `ctey`). `cty` a `ety`, `ctoiin` a `etaiin` jsou tedy tatáž slova dvakrát přepsaná. Uvnitř slov je `e` před vysokým znakem 650krát a holé `c` před ním 39krát: slitek je vzácnější zápis téhož. Otázka, jestli je `et` přípustný začátek, má odpověď v knize samé: je, 28krát přímo a 40krát pod jménem `c`. Z gramatiky (`docs/gramatika/KATALOG.md`) je jádro `ek` 51krát a `e` 52krát, skoro vždy s `q` nebo `qo` vpředu (`qekain`, `qoekeey`); holé `e` na začátku slova je vzácné, ale ne nepřípustné.
 
+> ?? **RemoteFox, hypotéza s malou pravděpodobností (11. 10. 2026 večer): `sh` je lavice s vepsaným znakem, stejný případ jako `ckh`, `cth`, `cph`, `cfh`.** Vypadá jako `ch` (lavice, nejspíš dvě `e` za sebou), do kterého je doprostřed vepsáno `y`; byl by to pak pátý složený znak vedle čtyř s vysokým znakem. Není jisté, že vepsaný znak je `y`: může to být `s` nebo `r`. A není jisté pořadí: `eye`, `yee`, nebo `eey`; totéž platí pro vysoký znak v lavici, kde `ckh` nemusí být `eke`, ale `eek` nebo `kee`. Ověřit statistikou a gramatikou (`TODO.md`).
+>
+> Co k tomu na stránce už stojí: `sh` se v textu chová jako volný tvar `ch` (B1 až B3: stojí ve stejných slovech na stejných místech a volbu nepředpoví nic) a v prvním řádku odstavce ho slovo začínající lavicí má častěji (51 % proti 30 %). Kdyby `sh` bylo `ch` s vepsaným `y`, `s` nebo `r`, mělo by to vepsané někde nést něco, co `ch` nenese; dosud to nic nenese. Proti pořadí mluví zatím jen to, že u `cth` čteš `e t e`, protože obloučky jsou po obou stranách; u `sh` je smyčka nad lavicí, ne mezi obloučky.
+
 #### `ain`, `air`, `aiin`, `aiir` jako jeden znak
 
 > ?? **RemoteFox, hypotéza:** Něco podezřelého je na `ain` / `air` / `aiin` / `aiir`. Podle mě je to jeden znak: píše se jako víc věcí, ale chová se jako jeden. Proto je `aiin` na šifrovacím kolečku.
