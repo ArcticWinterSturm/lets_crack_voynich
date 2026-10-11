@@ -120,4 +120,4 @@ glyph kinds of the whole transliteration and how many times each stands
   @188;  1
   @189;  1
 
-../images/pismo/abeceda_uplna.png: 1466 x 4655
+../images/pismo/abeceda_uplna.png: 1466 x 4088

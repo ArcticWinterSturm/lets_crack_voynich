@@ -62,9 +62,10 @@ SIGNS: dict[str, Box] = {
 }
 ON_WHEEL: dict[str, Turned] = {"v": (2, 22, 948, 874), "ii": (1, 54, 1170, 1084)}
 SHOWN_AS = {"ii": "a ii n", "iii": "a iii n"}
+NOT_A_SIGN_IN_COMMON = (705, 295, 950, 695)
 ROWS = (
     ("Lavice s vepsaným vysokým znakem f (ckh, cth a cph jsou nahoře)", ("cfh",)),
-    ("Vzácná písmena", ("c", "h", "x", "v", "b", "j", "u", "z")),
+    ("Vzácná písmena", ("x", "v", "z")),
     ("Běhy čárek: dvě a tři čárky jsou v přepisu jeden znak (ve slově mezi a a n)", ("ii", "iii")),
     ("Znaky bez písmene, jen na kole f57v a ve sloupci f66r (přepis je píše číslem)", NUMBERS),
 )
@@ -78,6 +79,7 @@ def main() -> None:
 
     common = Image.open(COMMON).convert("RGB")
     paper = common.getpixel((2, 2))
+    common.paste(paper, NOT_A_SIGN_IN_COMMON)
     rows = [row(title, [(name, tile(name), seen[code(name)]) for name in names], common.width, paper) for title, names in ROWS]
     sheet = Image.new("RGB", (common.width, common.height + sum(part.height for part in rows) + EDGE), paper)
     sheet.paste(common, (0, 0))

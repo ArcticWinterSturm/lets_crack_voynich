@@ -15,7 +15,7 @@ Sample   The samples of the sign cut from the scans, the same as on the printabl
          (alphabet_sheet.samples_of_signs), laid side by side ENLARGED times into ../images/abeceda/<sign>.png.
 Left out The bare h and the g of the transliteration (NOT_A_SIGN): on the scans the h is an e every time and the
          g a slightly distorted m (RemoteFox, 12. 10. 2026); the I of the transliteration is the c of the wheel, read e;
-         the j is a d, a few times an l; the b is the ending in, the u the ending an.
+         the j is a d, a few times an l; the b is the ending in, the u the ending an; the bare c is an e.
 Order    By the count in the book, the most written first; signs of the same count in the order of ORDER.
 
 No null: a table for the eye.
@@ -43,7 +43,7 @@ from q_marker import read_lines
 TOKEN = re.compile(r"@\d+;|c[ktpf]h|ch|sh|i+|.")
 ORDER = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "ii", "iii", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "x", "y", "z", "ch", "sh", "cth", "ckh", "cph", "cfh", "169", "170", "171", "172"]
 QUARTER = 17
-NOT_A_SIGN = ("h", "g", "I", "j", "b", "u")
+NOT_A_SIGN = ("h", "g", "I", "j", "b", "u", "c")
 SAMPLES = Path("../images/abeceda")
 ENLARGED = 2
 BETWEEN = 6

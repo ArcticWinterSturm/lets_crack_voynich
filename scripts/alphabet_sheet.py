@@ -133,8 +133,8 @@ CHOSEN = {
     "iii": (("f76v.31", 3, 1), ("f76v.31", 1, 4), ("f106v.14", 5, 1)),
 }
 ORDER = (
-    ("o", "a", "y", "d", "l", "r", "s", "i", "n", "m", "e", "q", "g", "k", "t", "p", "f", "ch", "sh"),
-    ("ckh", "cth", "cph", "cfh", "ii", "iii", "c", "h", "x", "v", "b", "j", "u", "z", "169", "170", "171", "172"),
+    ("o", "a", "y", "d", "l", "r", "s", "i", "n", "m", "e", "q", "k", "t", "p", "f", "ch", "sh"),
+    ("ckh", "cth", "cph", "cfh", "ii", "iii", "x", "v", "z", "169", "170", "171", "172"),
 )
 ENLARGED = 8
 TRACED = 0.75
@@ -329,7 +329,7 @@ def sheet(samples: dict[str, list[Sample]], seen: dict[str, int], scale: float) 
 
     notes = (
         "Měřítko je v celé tabulce jedno. Kresba je obtažená první ukázka. Číslo vpravo: kolikrát znak stojí v celém přepisu.",
-        "ii, iii: běh čárek je v přepisu jeden znak. 169 až 172 jsou znaky bez písmene; ty a v, x a c jsou z kola f57v, f i ze sloupce f66r.",
+        "ii, iii: běh čárek je v přepisu jeden znak. 169 až 172 jsou znaky bez písmene; ty a v a x jsou z kola f57v, f i ze sloupce f66r.",
     )
     shapes += [f'<text x="{LEFT}" y="{PAGE[1] - 7 + 3.2 * line}" font-family="DejaVu Sans" font-size="2.3" fill="#333">{note}</text>' for line, note in enumerate(notes)]
     return f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{PAGE[0]}mm" height="{PAGE[1]}mm" viewBox="0 0 {PAGE[0]} {PAGE[1]}">' + "".join(shapes) + "</svg>"
