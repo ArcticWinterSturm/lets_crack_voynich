@@ -1,0 +1,27 @@
+== f66r_papir_hacek.jpg ==
+  column   place 2: sals             across 96 to 198, height 497; ZL [r:s]als; RF sals
+  column   place 3: qor              across 116 to 194, height 637; ZL qo[r:n]; RF qor
+  f66r.63  place 2: sholfordaiin     across 587 to 901, height 1260; ZL sholfordaiin; RF (sh)olfosdaiin
+  f66r.63  place 5: fchedyr          across 1369 to 1550, height 1286; ZL fchedy[r:s]; RF f(ch)edys
+  f66r.59  place 7: dard             across 2005 to 2150, height 962; ZL da[r:s]d; RF dard
+  f66r.65  place 10: ry               across 2122 to 2210, height 1420; ZL [r:s]y; RF ry
+  f66r.59  place 4: cheta,r,sheod    across 1143 to 1467, height 948; ZL cheta,r,sheod; RF (ch)eta{r/s} (sh)eod
+  f66r.67  place 9: dair             across 2092 to 2228, height 1622; ZL dair; RF dai{r/s}
+  f66r.71  place 1: saiir            across 403 to 548, height 1886; ZL saiir; RF {r/s}aiir
+  f66r.58  place 1: dsholdaiir       across 387 to 672, height 882; ZL dsholdaiir; RF d(sh)oldaii{r/n}
+== f66r_papir_lavice.jpg ==
+  f66r.60  place 5: qopchy           across 1248 to 1429, height 1028; ZL qopchy; RF qo{p/f}(ch)y
+  f66r.58  place 8: okeey            across 1739 to 1873, height 897; ZL okeey; RF ok{ee/(ch)}y
+  f66r.57  place 3: kchody           across 743 to 904, height 811; ZL kchody; RF k{a/(ch)}ody
+  f66r.54  place 1: qokeeody         across 359 to 594, height 617; ZL qokeeody; RF qokeody
+  f66r.59  place 6: chckhhy          across 1788 to 2037, height 969; ZL ch{ckhh}y; RF (ch)(ckh)ey
+  f66r.52  place 3: cthdy            across 803 to 937, height 486; ZL cthdy; RF (cth)dy, vypadá jako etedy
+  f66r.53  place 6: chcpheor         across 1245 to 1540, height 551; ZL chcpheor; RF (ch)(cph)eor, jako (ch)epeeor
+  f66r.62  place 6: akar,i'h,y       across 1211 to 1470, height 1161; ZL akar,{i'h},y; RF akar,(sh),y
+== f66r_papir_samohlasky.jpg ==
+  f66r.64  place 9: sheor,cheal      across 1912 to 2203, height 1362; ZL sheor,che[a:o]l; RF (sh)eor (ch)e{a/y}l
+== f66r_papir_mezery.jpg ==
+  f66r.61  place 8: lkar ol          across 1762 to 1969, height 1111; ZL lkar ol; RF lkarol
+  f66r.65  place 1: dor shedy        across 412 to 627, height 1398; ZL dor shedy; RF dor(sh)edy
+  f66r.59  place 3: dalalshedy       across 825 to 1106, height 946; ZL dalalshedy; RF dalal (sh)edy
+  f66r.57  place 7: dairykodas       across 1679 to 1965, height 829; ZL dairykodas; RF dair yko das

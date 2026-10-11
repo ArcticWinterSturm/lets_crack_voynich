@@ -95,6 +95,10 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 - **RemoteFox váhá tam, kde ZL ne:** `(ch)eta{r/s}` (řádek 10), `dai{r/s}` (řádek 18) a `{r/s}aiir` (řádek 22), u ZL `r`, `r` a `s`.
 - **`r` proti `n`:** `d(sh)oldaii{r/n}` (řádek 9), u ZL `r`. Třetí slovo sloupce čte `qor`; ZL tam váhá mezi `r` a `n`.
 
+![Místa listu f66r, kde se čtení liší v háčku: r proti s a r proti n](images/teorie/f66r_papir_hacek.jpg)
+
+Výřezy ze skenu, třikrát zvětšené. Pod každým modře čtení ZL a červeně čtení RemoteFox.
+
 ### Vysoký znak a lavice
 
 - **`p` proti `f`:** `qo{p/f}(ch)y` proti `qopchy` (řádek 11).
@@ -103,15 +107,23 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 - **Poznámky v přepisu o celém tvaru:** `(cth)dy` mu vypadá jako `etedy` a `(ch)(cph)eor` jako `(ch)epeeor`. To je čtení, ve kterém je lavice dvojice `e` a vysoký znak stojí mezi nimi ([vysoký znak v lavici jako složenina](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina)).
 - **Znak v řádku 13, který ZL neumí zapsat** (`{i'h}`, mezi `akar` a `y`), čte jako `(sh)`. Pod řádkem je druhá možnost: `akar`, `(sh)` a `y` jako tři slova.
 
+![Místa listu f66r, kde se čtení liší ve vysokém znaku nebo v lavici](images/teorie/f66r_papir_lavice.jpg)
+
 ### Samohlásky
 
 - **`a`, `y`, nebo `o`:** `(ch)e{a/y}l` (řádek 15); ZL váhá mezi `a` a `o`.
+
+![Slovo che-a-l na konci řádku 15](images/teorie/f66r_papir_samohlasky.jpg)
 
 ### Mezery
 
 - **Proti jisté mezeře ZL jdou čtyři místa.** Dvě slova spojuje (`lkarol` proti `lkar ol` v řádku 12, `dor(sh)edy` proti `dor shedy` v řádku 16), dvě dělí (`dalal (sh)edy` proti `dalalshedy` v řádku 10, `dair yko das` proti `dairykodas` v řádku 8).
 - **Všechna ostatní místa jsou nejisté mezery ZL, které rozhodl.** Dohromady čte `ok(ch)ody`, `k{o/a}lar`, `qo(ch)eky`, `dal(sh)edy` (řádek 12), `dairaly`, `dolar(sh)ydor` a `rol`. Zvlášť čte `qotey` a `k{o/a}lar`, `(ch)eta{r/s}` a `(sh)eod`, `qoty` a `(ch)edaiir`, `(ch)ees` a `kardy`, `(sh)eor` a `(ch)e{a/y}l`, `qokor`, `al` a `(sh)es`, `l(sh)edy`, `(ch)eo` a `dor`, `oteey` a `ldaiin`.
 - **Zbylé nejisté mezery nechal nejisté,** například `sair,ol`, `qotol,qoky` a `lp(ch)ees,ol,ar`.
+
+![Čtyři místa, kde RemoteFox dělí slova jinak než jistá mezera ZL](images/teorie/f66r_papir_mezery.jpg)
+
+Na obrázku jsou čtyři místa z prvního bodu.
 
 ### Levé sloupce
 
