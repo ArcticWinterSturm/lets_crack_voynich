@@ -33,7 +33,6 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 | `f` | ![f](images/abeceda/f.png) | 426 | 424 | 9 | značka 1×; v `soefchees`, `defo`, `ofol` | v `ofchey`, `yf` | značka 1× | 4× |
 | `cph` | ![cph](images/abeceda/cph.png) | 211 | 211 | – | – | – | – | – |
 | `iii` | ![iii](images/abeceda/iii.png) | 182 | 182 | – | – | – | – | – |
-| `g` | ![g](images/abeceda/g.png) | 150 | 150 | – | – | – | – | – |
 | `c` | ![c](images/abeceda/c.png) | 133 | 132 | – | – | – | – | – |
 | `cfh` | ![cfh](images/abeceda/cfh.png) | 74 | 74 | – | – | – | – | – |
 | `x` | ![x](images/abeceda/x.png) | 40 | 40 | 6 | – | značka 1× | značka 2× | 3× |
@@ -50,7 +49,7 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 | `172` | ![172](images/abeceda/172.png) | 0 | 0 | 17 | – | značka 1× | – | 2× |
 | `air` | – | 0 | 0 | – | – | – | – | 1× |
 
-Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaždé `e` ([oddíl `h`](#h)).
+Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaždé `e` ([oddíl `h`](#h)). Není v ní ani `g`: přepis ho píše 150krát a je to lehce zkreslené `m` ([oddíl `g`](#g)).
 
 Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 
@@ -89,7 +88,9 @@ Osm až patnáct výskytů v celé knize, na kole nikde. Nejspíš znaky, které
 
 ## `g`
 
-- V knize 150krát, vždy na konci slova. **Na kole přepis čte `g` za `soefchees` a `l`; je to `m`** (RemoteFox, 9. 10.: na kole žádné `g` není; [řádek 5 tabulky čtení](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis)). `g` a `m` jsou tentýž koncový tah na obloučku a na čárce ([zápis](RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e)).
+> !! **RemoteFox (12. 10. 2026): `g` je lehce zkreslené `m`.** Vidí to každý, kdo se opravdu podívá. Znak to není a v tabulce nestojí.
+
+- V přepisu 150krát, vždy na konci slova. **Na kole přepis čte `g` za `soefchees` a `l`; je to `m`** (RemoteFox, 9. 10.: na kole žádné `g` není; [řádek 5 tabulky čtení](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis)). `g` a `m` jsou tentýž koncový tah na obloučku a na čárce ([zápis](RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e)).
 
 ## `h`
 
