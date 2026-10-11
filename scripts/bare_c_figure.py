@@ -47,9 +47,12 @@ NARROWEST = 1180
 
 def main() -> None:
     files = {}
+    scan_of = {}
     for file in sheet.BOXES.glob("*.json"):
-        for page in json.loads(file.read_text())["pages"]:
+        stored = json.loads(file.read_text())
+        for page in stored["pages"]:
             files[page["page"]] = file.stem
+            scan_of[page["page"]] = stored["scan"]
     texts = {}
     places = []
     for line in read_lines(sheet.TRANSLITERATION):
@@ -87,7 +90,7 @@ def main() -> None:
     for locus, at, word, words, _ in cuts:
         page = locus.split(".")[0]
         print(f"{locus:<10} word {at + 1:>2}: {shown(word):<10} line: {' '.join(shown(w) if n == at else w for n, w in enumerate(words))}")
-        print(f"           {GALLERY}/{page}.jpg.html#{locus}")
+        print(f"           {GALLERY}/{scan_of[page]}.html#{locus}")
 
 
 def cut_word(file: str, locus: str, at: int, parts: list[list[str]], scans: dict) -> Image.Image | None:

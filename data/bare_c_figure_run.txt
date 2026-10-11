@@ -7,9 +7,9 @@ f28r.2     word  4: Cty        line: otchor otchor cthol Cty ctheol dy dchar cha
 f108r.3    word  2: qoteCir    line: cheodchy qoteCir okedy oteal lkedal okedy otedy okedal chckhedy chokedal
            http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f108r.jpg.html#f108r.3
 f90v2.7    word  7: sheoCty    line: shey s sheeyl sheol sheody tol sheoCty oteey chodar chog
-           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f90v2.jpg.html#f90v2.7
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f90r.jpg.html#f90v2.7
 f85r1.18   word  5: chCtahy    line: olkeey otchey qokedy qodaiin chCtahy checphey otshey qokshey schdy dam
-           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f85r1.jpg.html#f85r1.18
+           http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/c_85r_part_part_of_85_86_foldout.jpg.html#f85r1.18
 f49r.13    word  1: Cod        line: Cod chol y tcheol daiin cthodd
            http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f49r.jpg.html#f49r.13
 f113r.31   word 11: Cky        line: ytaiin okaiin chear ckhar shal shckhy okain o khar chor Cky chokain qoky

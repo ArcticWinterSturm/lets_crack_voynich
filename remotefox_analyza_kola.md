@@ -1454,6 +1454,10 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 > ![Deset náhodných slov s holým c v odstavcovém textu, vyříznutých ze skenů se sousedy; slovo podtržené červeně](images/teorie/c_v_textu.jpg)
 >
 > Skript `scripts/bare_c_figure.py`, výpis `data/bare_c_figure_run.txt`.
+>
+> **Oko RemoteFox na těch deseti místech** (11. 10. 2026 večer): `cty` na f28r.2 je nejspíš slité `e` s `t`: kdo píše `e` odspodu, projede horním tahem až do `t`. `qotecir` na f108r.3 je „100 % `qotear`“. `cod` na f49r.13 je `eod` nebo `dod` (nad obloučkem slabý stín, snad vybledlé `d`). `cky` na f113r.31 je nepovedené `ch`. `ctoiin` na f42r.21 je `etaiin`; řádek je celý zvláštní, začíná něčím jako slité `sho`. `ocki` na f53r.6 je `ckh` se zkomoleným pravým obloučkem. `ckcho` na f93r.29 a `ctey` na f27r.11 jsou totéž co f28r.2: `e` psané odspodu a napojené jedním tahem na vysoký znak. Z deseti holých `c` tedy čte šest jako `e` před vysokým znakem, dvě jako zkažené `ch` nebo `ckh`, jedno jako `a` a jedno jako `d` nebo `e`.
+>
+> **Co na to přepis.** Slovo na `e` a vysoký znak kniha má: v odstavcích začíná tak 28 slov (`ety` 6krát, `etaiin` 2krát, `etedy`, `etchal`, `ekar`, `epaiin`), kdežto na holé `c` a vysoký znak 40 (`cto` 5, `cty` 4, `cky` 3, `ctoiin`, `ctey`). `cty` a `ety`, `ctoiin` a `etaiin` jsou tedy tatáž slova dvakrát přepsaná. Uvnitř slov je `e` před vysokým znakem 650krát a holé `c` před ním 39krát: slitek je vzácnější zápis téhož. Otázka, jestli je `et` přípustný začátek, má odpověď v knize samé: je, 28krát přímo a 40krát pod jménem `c`. Z gramatiky (`docs/gramatika/KATALOG.md`) je jádro `ek` 51krát a `e` 52krát, skoro vždy s `q` nebo `qo` vpředu (`qekain`, `qoekeey`); holé `e` na začátku slova je vzácné, ale ne nepřípustné.
 
 #### `ain`, `air`, `aiin`, `aiir` jako jeden znak
 
