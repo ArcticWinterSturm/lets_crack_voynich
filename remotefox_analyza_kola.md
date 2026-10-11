@@ -1420,6 +1420,8 @@ Skripty `data/kolo_jako_navod_2026-10-10/hlavni/x_against_other_signs.py` (srovn
 ### Využití `x`
 
 > ?? **RemoteFox, otázka:** Proč je `x` v ciphertextu tak málo?
+>
+> Jinak: Pokud je tohle šifra, co nám říká o šifře, že `x` je v textu tak málo?
 
 ## List naproti kolu: f66r
 
