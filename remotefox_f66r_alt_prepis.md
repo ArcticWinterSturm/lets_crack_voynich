@@ -11,7 +11,7 @@ rary    y     |p|daiin       oteedy      op(ch)edy       (ch)ap      (ch)ef(ch)y
         o        sair        (sh)ekey    qokeedar        okal        okedy         qokeedy     qokal        okedy           qok(sh)d
 
 
-sals    s     yk(sh)edy      (ch)ady     (cth)dy         qokees      (ch)eeo       ok(ch)ody   (ch)ekeey    (ch)edy         (ch)(cth)y
+sals    s     yk(sh)edy      (ch)ady     (cth)dy         qokees      (ch)eeo       ok(ch)ody   (ch)ekeey    (ch)edy         (ch)(ckh)y
         (sh)  (sh)dy         qotedy      (ch)dy (ch)edy  qotedal     (ch)(cph)eor  ykady       dar          qotey           k{o/a}lar
 
 # note: wtf is cth, "(cth)dy" looks more like "etedy"
@@ -84,7 +84,7 @@ raral   p     daiin        (sh)ey           qoteoly      raiin        (sh)eedy  
 
 ## Čím se liší od přepisu ZL
 
-Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 18 slov ve 12 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
+Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 17 slov v 11 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
 
 ### Háček: `r` proti `s`
 
@@ -98,7 +98,7 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 ### Vysoký znak a lavice
 
 - **`p` proti `f`:** `qo{p/f}(ch)y` proti `qopchy` (řádek 11).
-- **`t` proti `k`, v lavici:** `(ch)(cth)y` proti `chckhy` (poslední slovo řádku 3). RemoteFox (11. 10. 2026): `t` a `k` se mu pletou, na listu jsou skoro stejné. V řádku 4 tak napsal `qokedal` a po srovnání to opravil na `qotedal`, jak čte ZL. Tenhle rozdíl je tatáž dvojice a je stejně slabý; rozhodne ho sken.
+- **`t` proti `k` rozdíl nedělá.** RemoteFox (11. 10. 2026): `t` a `k` se mu pletou, na listu jsou skoro stejné. Na dvou místech je napsal obráceně než ZL (`qokedal` v řádku 4, `(ch)(cth)y` na konci řádku 3) a po srovnání obě opravil na čtení ZL, `qotedal` a `(ch)(ckh)y`.
 - **`ch` proti `sh`:** `qok(sh)edy` proti `qokchedy` (řádek 11).
 - **Lavice, nebo dvě `e`, nebo `a`:** `ok{ee/(ch)}y` proti `okeey` (řádek 9) a `k{a/(ch)}ody` proti `kchody` (řádek 8).
 - **Kolik je `e`:** `qokeody` proti `qokeeody` (první slovo řádku 5). ZL má v řádku 10 vzácný znak `{ckhh}` ve slově `ch{ckhh}y`; RemoteFox tam čte obyčejné `(ckh)` a za ním `e`, tedy `(ch)(ckh)ey`.
