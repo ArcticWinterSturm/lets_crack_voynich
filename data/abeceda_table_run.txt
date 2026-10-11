@@ -30,7 +30,6 @@ rings: prstenec1 51, prstenec2 68, prstenec3 31, prstenec4 35
 | `x` | ![x](images/abeceda/x.png) | 40 | 40 | 6 | – | značka 1× | značka 2× | 3× |
 | `v` | ![v](images/abeceda/v.png) | 11 | 11 | 5, 10 | značka 2×; v `vs` | značka 1×; v `vo` | značka 1× | – |
 | `z` | ![z](images/abeceda/z.png) | 9 | 9 | – | – | – | – | – |
-| `u` | ![u](images/abeceda/u.png) | 8 | 8 | – | – | – | – | – |
 | `iiii` | – | 1 | 1 | – | – | – | – | – |
 | `169` | ![169](images/abeceda/169.png) | 0 | 0 | 10 | – | – | – | 1× |
 | `170` | ![170](images/abeceda/170.png) | 0 | 0 | 13 | – | – | značka 1× | – |
