@@ -6,17 +6,17 @@
   sign o at 813 to 853, text from 867
 | f49v.6 | 4 | 22 | 6 | 140 | chotchy chcthy cthey koddy |
   sign r at 635 to 675, text from 689
-| f49v.8 | 3 | 20 | 15 | 148 | okeodsho chotshol dam |
+| f49v.8 | 3 | 18 | 13 | 148 | okeodsho chotshol dam |
   sign y at 637 to 677, text from 691
 | f49v.10 | 3 | 19 | 8 | 52 | shol shodaiin qotchar |
   sign e at 823 to 863, text from 877
-| f49v.12 | 3 | 20 | 33 | 30 | qotchy chokchy choky |
+| f49v.12 | 3 | 18 | 33 | 18 | qotchy chokchy choky |
   sign @140; at 889 to 907, text from 950
 | f49v.14 | 3 | 22 | 8 | 40 | chotchy chodaiin dan |
   sign k at 744 to 784, text from 798
 | f49v.16 | 3 | 17 | 29 | 22 | qoteees cheo daiin,dol |
   sign s at 913 to 919, text from 942
-| f49v.18 | 3 | 38 | 16 | 58 | ochor sheeod ksheo,dl |
+| f49v.18 | 3 | 37 | 16 | 58 | ochor sheeod ksheo,dl |
   sign p at 795 to 835, text from 849
 | f49v.20 | 2 | 21 | 148 | 52 | q'oksho,daiin shckhy,dar |
   sign o at 674 to 714, text from 728
@@ -24,7 +24,7 @@
   sign @192; at 674 to 714, text from 728
 | f49v.24 | 5 | 31 | 10 | 74 | ochokeey ckhey daiin dain chokag |
   sign y at 703 to 743, text from 757
-| f49v.26 | 5 | 39 | 15 | 57 | qokeol,chokeeody otol kcho,s chol daiin |
+| f49v.26 | 5 | 38 | 15 | 57 | qokeol,chokeeody otol kcho,s chol daiin |
   sign e at 674 to 714, text from 728
 | f49v.28 | 6 | 36 | 38 | 31 | fchochor shol tchol opcheodal dchsy chotchy |
   sign @140; at 908 to 912, text from 929
@@ -50,7 +50,7 @@
   sign e at 846 to 869, text from 893
 | f49v.50 | 6 | 35 | 15 | 62 | chol chor ches chkalchy chokeeoky chokoran |
   sign k at 691 to 731, text from 745
-| f49v.52 | 4 | 20 | 12 | 80 | ykchokeo r cheey daiin |
+| f49v.52 | 4 | 19 | 12 | 80 | ykchokeo r cheey daiin |
   sign y at 686 to 726, text from 740
 
 ```

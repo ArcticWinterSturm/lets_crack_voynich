@@ -1,11 +1,11 @@
 == words of the lines of f66r with a gallows written into a bench: 18 ==
   f66r.52   cthdy       across 803 to 937, height 486
-  f66r.52   chckhy      across 2045 to 2210, height 508
-  f66r.53   chcpheor    across 1245 to 1540, height 551
+  f66r.52   chckhy      across 1991 to 2169, height 508
+  f66r.53   chcpheor    across 1245 to 1449, height 550
   f66r.55   chctho      across 1703 to 1895, height 698
   f66r.57   tocpheey    across 381 to 593, height 814
   f66r.59   shcthy      across 632 to 785, height 941
-  f66r.59   chckhhy     across 1788 to 2037, height 969
+  f66r.59   chckhhy     across 1788 to 1976, height 968
   f66r.66   shckheody   across 566 to 817, height 1464
   f66r.67   cfhol       across 658 to 796, height 1586
   f66r.71   chcthedy    across 1068 to 1299, height 1882

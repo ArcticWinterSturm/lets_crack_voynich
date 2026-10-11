@@ -7,9 +7,6 @@ Where     A word of the text is found on the scan from the ink with words_of_tex
           f66r_compound_signs_figure (the steps of f66r_figure); a word of the column of words with extent of
           f66r_figure. A place is named by its locus, the place of the word in the line as ZL parts it at
           certain spaces, and the number of such words the cut takes.
-By hand   At the ends of three lines the gaps of the ink are taken wrongly and the last word is put too far
-          right (on blank parchment for f66r.65). Those three words are placed by hand (BY_HAND), read off
-          the scan.
 Readings  Typed here by hand from the two files: `ZL` as data/ZL3b-n.txt writes the place, `RF` as
           papir_prepis.txt does. Nothing is measured; the run prints what was cut and where.
 
@@ -38,7 +35,6 @@ LINE = 46
 ZL_INK = "#1a4fa0"
 RF_INK = "#c00000"
 COLUMN = "column"
-BY_HAND = {("f66r.59", 7): (2005, 962, 2150), ("f66r.65", 10): (2122, 1420, 2210), ("f66r.67", 9): (2092, 1622, 2228)}
 PICTURES = {
     "f66r_papir_hacek.jpg": (
         (COLUMN, 2, 1, "[r:s]als", "sals"),
@@ -88,7 +84,7 @@ def main() -> None:
             else:
                 line = [word for word in text if word.locus == locus]
                 taken = line[place - 1 : place - 1 + count]
-                box = BY_HAND.get((locus, place), (taken[0].left, round(sum(word.height for word in taken) / count), taken[-1].right))
+                box = (taken[0].left, round(sum(word.height for word in taken) / count), taken[-1].right)
                 found = " ".join(word.text for word in taken)
 
             print(f"  {locus:<8} place {place}: {found:<16} across {box[0]} to {box[2]}, height {box[1]}; ZL {theirs}; RF {his}")

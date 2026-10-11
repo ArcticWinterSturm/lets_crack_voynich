@@ -1393,53 +1393,76 @@ U `v`, `o d` a `sh` si slova odpovídají křížem. Slovo před značkami v prv
 
 ![List f66r se čtením v latince nad každým slovem](images/teorie/f66r_sken_s_prepisem.jpg)
 
-Tentýž list se čtením v latince: slova modře, jednotlivé znaky červeně, znaky psané číslem fialově, stejně jako na obrázcích kola. Nad slovem sloupce stojí jeho čtení, u znaku sloupce vlevo od něj, v textu nad každým slovem. Čárka uvnitř čtení je mezera, kterou přepis vede jako nejistou. Dole u kresby je popisek `otcheo,daiin chty ykees,cheg`. Kde které slovo na řádku stojí, hledal skript z inkoustu a já to prošla okem; část řádků je vybledlá, takže popisek může místy stát o kus vedle středu slova.
+Tentýž list se čtením v latince: slova modře, jednotlivé znaky červeně, znaky psané číslem fialově, stejně jako na obrázcích kola. Nad slovem sloupce stojí jeho čtení, u znaku sloupce vlevo od něj, v textu nad každým slovem. Text je čtený tak, jak ho RemoteFox přečetl sám z papíru ([přepis a čím se liší od přepisu ZL](remotefox_f66r_alt_prepis.md)), a v jeho zápisu: lavice a vysoký znak v lavici v kulaté závorce, nejisté čtení ve složené, čárka je nejistá mezera, `|p|` je vysoké písmeno na začátku odstavce. Popisek u kresby dole v jeho přepisu není a je z přepisu ZL: `otcheo,daiin chty ykees,cheg`. Kde které slovo na řádku stojí, hledal skript z inkoustu a já to prošla okem; část řádků je vybledlá, takže popisek může místy stát o kus vedle středu slova.
 
 **List, který je s kolem z jednoho kusu pergamenu, má po okraji sloupec jednotlivých znaků, a ten sloupec používá znaky z kola, včetně dvou, které jinak v celé knize nejsou.**
 
-Přepis listu jako čistý text, ve třech sloupcích tak, jak stojí na skenu: slovo sloupce, znak sloupce, řádek textu. Znak a řádek jsou na jednom řádku přepisu, když stojí ve stejné výšce; kde znak vlastní řádek textu nemá (jeden mezi třetím a čtvrtým odstavcem a jeden dole, kde jsou znaky hustší než řádky), stojí sám. Prázdný řádek dělí odstavce, poslední řádek je popisek u kresby dole.
+Přepis listu, jak ho RemoteFox přečetl sám z papíru (11. 10. 2026), ve třech sloupcích tak, jak stojí na listu: slovo sloupce, znak sloupce, řádek textu. Jak je zapsaný a čím se liší od přepisu ZL, je na stránce [f66r: přepis z papíru](remotefox_f66r_alt_prepis.md). Řádek za `#` je jeho poznámka. Popisek u kresby dole v něm není.
 
 ```
-rary    y    pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
-        o    sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
-sals    s    ykshedy chady cthdy qokees cheeo okcho,dy chekeey chedy chckhy
-        sh   shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey,kol,ar
-qor     y    qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
-        d    ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
-        o    dsheol okaiin sheodaiin
+rary    y     |p|daiin       oteedy      op(ch)edy       (ch)ap      (ch)ef(ch)y   (sh)ddy     yp(ch)es     (ch)olp(ch)d    okedals
+        o        sair        (sh)ekey    qokeedar        okal        okedy         qokeedy     qokal        okedy           qok(sh)d
 
-dary    f    tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
-        169  dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
-ykeol   x    qo,cheky shcthy dalalshedy cheta,r,sheod shokaiir chckhhy dard
-        air  shor sheodal sholdy qokchedy qopchy qoty,chedaiir chees,kardy
-        d    qokchey qokaiir cheky daly daiin dal,shedy chedy lkar ol okedy
-saly    sh   ol cheeky daiir chky axor akar,i'h,y daiin
 
-        y    pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
-salf    f    dalcheeeky sheol dairody chekchy shed ykesho l lor sheor,cheal
-        f    dor shedy okar shedy kcheody chxar daly fchdar cheor,aly ry
-fary    y    shor shckheody dal,shedy qokor,al,shes
+sals    s     yk(sh)edy      (ch)ady     (cth)dy         qokees      (ch)eeo       ok(ch)ody   (ch)ekeey    (ch)edy         (ch)(ckh)y
+        (sh)  (sh)dy         qotedy      (ch)dy (ch)edy  qotedal     (ch)(cph)eor  ykady       dar          qotey           k{o/a}lar
 
+# note: wtf is cth, "(cth)dy" looks more like "etedy"
+# note: wtf is cph, "(ch)(cph)eor" looks more like "(ch)epeeor"
+
+qor     y     qokeeody       qokeody     qokeody         qokar       (sh)eky       qokeeody   okedy         kodary
+        d     ykeeody        (ch)oekeey  okeody          (ch)ekeody  qokeey        dyky        (ch)(cth)o   rotaiin
+        o     d(sh)eol       okaiin      (sh)eodaiin
+
+# okay, wtf with that "o"
+
+dary    f     to(cph)eey        dol      k{a/(ch)}ody    qokeody     qok(sh)y      qopaiin     dair yko das             okyd
+        169   d(sh)oldaii{r/n}  dalky    (sh)ky          qoky        (sh)ekair     (ch)oty     dar ok{ee/(ch)}y (sh)dy  ykol
+
+ykeol   x     qo(ch)eky     (sh)(cth)y   dalal           (sh)edy     (ch)eta{r/s}  (sh)eod     (sh)okaiir    (ch)(ckh)ey   dard
+        air   (sh)or        (sh)eodal    (sh)oldy        qok(ch)edy  qo{p/f}(ch)y  qoty        (ch)edaiir    (ch)ees       kardy
+
+saly    d     qok(ch)ey     qokaiir      (ch)eky         daly        daiin         dal(sh)edy   (ch)edy      lkarol        okedy
+        (sh)  ol            (ch)eeky     daiir           (ch)ky      axor          akar,(sh),y  daiin
+
+# possibly;
+#       (sh)  ol            (ch)eeky     daiir           (ch)ky      axor          akar         (sh)         y             daiin
+
+
+# end of paragraph, next sentence starts with high letter
+
+salf    y     |p|(ch)of     (sh)olfosdaiin  qotar        otalor      f(ch)edys     (ch)edy       dar         odair         ofaram
+        f     dal(ch)eeeky  (sh)eol         dairody      (ch)ek(ch)y (sh)ed        yke(sh)o      l           lor           (sh)eor (ch)e{a/y}l
+
+fary    f     dor(sh)edy    okar            (sh)edy      k(ch)eody   (ch)xar       daly          f(ch)dar    (ch)eor,aly   ry
+        y     (sh)or        (sh)(ckh)eody   dal,(sh)edy  qokor       al            (sh)es
         o
-qotesy  d    psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
-        s    sair,ol daiin daiin dal dol cheody dair,aly dairal dolarshy,dor
-        f    tosheo qokaldy oky ol kcheeky qoky dary okees oly
 
-ykaly   c    todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
-        172  saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
-doly    x    sshedy oteedy ykeeody sheocthy ol,ld,lshedy chokeey chekey chey
-        t
-saiin   o    ysheeod qoteeod qotol,qoky chckhedy shey dcheol cheky cheo,dor
-        195  ydaiin shedy otchedy oteochey tolchedy lsheody qoky,daiin otam
-        l    tcheo sheor oteody lpchees,ol,ar alkey otey ltsholy shecthy r,ol
-qokal   r    daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
-        t    qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
-qolsa   o    dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
-        x    sheol oteey,ldaiin okalchedy pchedy kody qotchedy cphedy
-        p    daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
-raral   d    lchey lkeedy chety shekaly shckhar
+# end of paragraph
 
-             otcheo,daiin chty ykees,cheg
+qotesy  d     |p|(sh)eody   (cfh)ol         (sh)ofol     okeody      qokaldy       ytarody       (sh)edy      (sh)edy      dai{r/s}
+        s     sair,ol       daiin           daiin        dal         dol           (ch)eody      dairaly      dairal       dolar(sh)ydor
+
+ykaly   f     to(sh)eo      qokaldy         oky          ol          k(ch)eeky     qoky          dary         okees        oly
+        c     todeeey       keody           (ch)dy       keody       (sh)edy       (sh)ekeefy    (ch)dy       (sh)eol      (sh)ol     kedy          daly
+
+        172   {r/s}aiir     (ch)eol         kal          (sh)eody    (ch)(cth)edy  dal           (sh)ol       qokeody      (ch)ody    ke(ch)ody
+
+doly    x     s(sh)edy      oteedy          ykeeody      (sh)eo(cth)y ol,ld        l(sh)edy      (ch)okeey    (ch)ekey     (ch)ey
+        t     y(sh)eeod     qoteeod         qotol,qoky   (ch)(ckh)edy (sh)ey       d(ch)eol      (ch)eky      (ch)eo       dor
+        o
+
+saiin   195   ydaiin        (sh)edy         ot(ch)edy    oteo(ch)ey   tol(ch)edy   l(sh)eody     qoky,daiin   otam
+        l     t(ch)eo       (sh)eor         oteody       lp(ch)ees,ol,ar  alkey    otey          lt(sh)oly    (sh)e(cth)y  rol
+
+qokal   r     daiin         (sh)eol         qo(cth)edy   qokedy       l(ch)ey      qokaly        (sh)(cth)y   qotal        ot(ch)dy
+        t     qokey         ar              olkeol       qokal        (ch)eoky     yk(ch)dy      (ch)ody      (sh)eody     qoky    ldy
+
+qolsa   o     dor           aiin            (sh)eeol     l(sh)edy     l(ch)edy     (ch)eedy      (sh)ekol     dalol        lodaiin
+        x     (sh)eol       oteey           ldaiin       okal(ch)edy  p(ch)edy     kody          qot(ch)edy   (cph)edy
+
+raral   p     daiin        (sh)ey           qoteoly      raiin        (sh)eedy     (sh)(cth)y    lkeol        qokol        dkar
+        d     l(ch)ey      lkeedy           (ch)ety      (sh)ekaly    (sh)(ckh)ar
 ```
 
 ### Co na něm stojí

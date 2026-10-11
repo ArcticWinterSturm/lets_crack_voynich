@@ -124,13 +124,7 @@ def words_of_text(sheet: Image.Image) -> list[Found]:
 def parted(pale: np.ndarray, locus: str, written: list[str], start: int, height: float, slope: float) -> list[Found]:
     end = leaf.TEXT_RIGHT
     heights = leaf.followed(pale, start, end, height, slope)
-    columns = np.array([pale[round(heights[place]) - leaf.BAND : round(heights[place]) + leaf.BAND + 1, start + place].sum() for place in range(end - start)])
-    filled = np.flatnonzero(columns >= leaf.FILLED)
-    for place in np.flatnonzero(np.diff(filled) > leaf.LINE_ENDS):
-        if len(filled) - place - 1 < leaf.AFTER:
-            filled = filled[: place + 1]
-            break
-
+    filled = leaf.inked_columns(pale, heights, start, end)
     gaps = [(int(before), int(after)) for before, after in zip(filled, filled[1:]) if after - before > leaf.NARROWEST]
     taken = leaf.fitted(written, int(filled[0]), int(filled[-1]), gaps)
     edges = [int(filled[0])] + [edge for gap in taken for edge in gap] + [int(filled[-1])]

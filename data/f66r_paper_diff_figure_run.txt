@@ -3,19 +3,19 @@
   column   place 3: qor              across 116 to 194, height 637; ZL qo[r:n]; RF qor
   f66r.63  place 2: sholfordaiin     across 587 to 901, height 1260; ZL sholfordaiin; RF (sh)olfosdaiin
   f66r.63  place 5: fchedyr          across 1369 to 1550, height 1286; ZL fchedy[r:s]; RF f(ch)edys
-  f66r.59  place 7: dard             across 2005 to 2150, height 962; ZL da[r:s]d; RF dard
-  f66r.65  place 10: ry               across 2122 to 2210, height 1420; ZL [r:s]y; RF ry
+  f66r.59  place 7: dard             across 2011 to 2133, height 972; ZL da[r:s]d; RF dard
+  f66r.65  place 10: ry               across 2143 to 2206, height 1432; ZL [r:s]y; RF ry
   f66r.59  place 4: cheta,r,sheod    across 1143 to 1467, height 948; ZL cheta,r,sheod; RF (ch)eta{r/s} (sh)eod
-  f66r.67  place 9: dair             across 2092 to 2228, height 1622; ZL dair; RF dai{r/s}
+  f66r.67  place 9: dair             across 2097 to 2222, height 1618; ZL dair; RF dai{r/s}
   f66r.71  place 1: saiir            across 403 to 548, height 1886; ZL saiir; RF {r/s}aiir
   f66r.58  place 1: dsholdaiir       across 387 to 672, height 882; ZL dsholdaiir; RF d(sh)oldaii{r/n}
 == f66r_papir_lavice.jpg ==
   f66r.60  place 5: qopchy           across 1248 to 1429, height 1028; ZL qopchy; RF qo{p/f}(ch)y
   f66r.58  place 8: okeey            across 1739 to 1873, height 897; ZL okeey; RF ok{ee/(ch)}y
   f66r.57  place 3: kchody           across 743 to 904, height 811; ZL kchody; RF k{a/(ch)}ody
-  f66r.59  place 6: chckhhy          across 1788 to 2037, height 969; ZL ch{ckhh}y; RF (ch)(ckh)ey
+  f66r.59  place 6: chckhhy          across 1788 to 1976, height 968; ZL ch{ckhh}y; RF (ch)(ckh)ey
   f66r.52  place 3: cthdy            across 803 to 937, height 486; ZL cthdy; RF (cth)dy, vypadá jako etedy
-  f66r.53  place 6: chcpheor         across 1245 to 1540, height 551; ZL chcpheor; RF (ch)(cph)eor, jako (ch)epeeor
+  f66r.53  place 6: chcpheor         across 1245 to 1449, height 550; ZL chcpheor; RF (ch)(cph)eor, jako (ch)epeeor
   f66r.62  place 6: akar,i'h,y       across 1211 to 1470, height 1161; ZL akar,{i'h},y; RF akar,(sh),y
 == f66r_papir_samohlasky.jpg ==
   f66r.64  place 9: sheor,cheal      across 1912 to 2203, height 1362; ZL sheor,che[a:o]l; RF (sh)eor (ch)e{a/y}l
