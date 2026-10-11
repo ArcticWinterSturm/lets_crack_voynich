@@ -1263,6 +1263,28 @@ Co z toho plyne pro čtení kola (důsledky, ne měření):
 - **Co takového na kole je** (z oddílů výš): znaky, kterými kniha nepíše (`v`, 169, 170, 171, 172); 24 slov kola, která kniha jinde nemá, a ta stojí u skupin značek (hned před skupinou 12krát z 21, hned za ní 9krát z 21; [Čím je psané kolo samo](#cim-je-psane-kolo-samo), tam vedené jako slabý nález); tvary s `d` a `r` před vysokým znakem (`dkals`, `dkedar`, `rkedam`).
 - **Skupiny značek, jak je čteme:** dvojice `o d` (dvakrát), `s y` (dvakrát), `l m`, `f o`, `a r`, `v r`, `o k`, `l o`; dvojznaky psané dohromady `vs`, `ar`, `yf`, `vo`; trojice `d o l`; a samostatně `sh` (dvakrát), `k`, `x`, 172 a `v` u čáry začátku.
 
+**Kde na kole stojí to, co kniha nepíše** (vysvětlení k důsledkům výš, 11. 10. 2026).
+
+![Kolo na f57v: slova, která kniha jinde nemá, růžově, jinde nejvýš pětkrát oranžově; černý oblouk u slova, které stojí hned před skupinou značek](images/teorie/f57v_vlastni_slova_u_znacek.jpg)
+
+Když šifrování nahradilo jedno druhým, má kniha jen to druhé; to první v ní není. Pravidlo zapsané na pomůcce má obě strany. Stranu, která byla nahrazena, tedy poznáme podle toho, že na kole stojí a v knize ne.
+
+- **Prstence 1 a 3 mají 17 slov, která kniha jinde nepíše, a 15 z nich stojí hned vedle skupiny značek.** Mezi dvěma slovy stojí jen `ddal` a `dkals`.
+- **Obráceně: z 21 skupin značek má takové slovo hned vedle sebe 16.** Bez něj jsou `v` u čáry prvního prstence, `s y` prvního prstence, `v r`, `sh` třetího prstence a 172.
+
+```
+1. prstenec   okees   o d   soefchees   l m   sos okey   defo   f o   rkedam   sh   ofol
+3. prstenec   shes    o d   okeeod      l o   lkeeol     dkedar   yf   aros   s y   chedaiin   k   eeety   x   deeodal   vo   tchor
+```
+
+V těch dvou úsecích kniha nepíše `soefchees`, `defo`, `rkedam`, `ofol`, `okeeod`, `dkedar`, `aros`, `eeety` ani `deeodal`.
+
+Rozdíl obou směrů na jednom místě, `f o` `rkedam`. Čtení směrem generátoru vezme z dvojice jen `o`, řekne „po `-o` před `r` text nic nepíše“ a sedí mu to; `f` nepoužije a nevadí mu, že `rkedam` kniha nepíše. Čtení jako inverze začíná právě tím, že `rkedam` (a `defo` před značkami) v knize není: je to kandidát na tvar před nahrazením, dvojice `f o` patří k němu celá, a otázka zní, co kniha píše místo něj.
+
+Co to neříká: která strana pravidla je slovo a která značky, ani co která značka dělá. A nález sám je slabý: slova rozdaná po prstenci znovu dají stejně nebo víc v 0,5 % případů, po opravě na šestnáct zkoušených pohledů ve 3,5 %, a s dělením položek podle přepisu v 17,4 % ([Čím je psané kolo samo](#cim-je-psane-kolo-samo)).
+
+Skript `data/kolo_jako_navod_2026-10-10/hlavni/words_only_on_the_wheel_at_marks.py`, výpis `words_only_on_the_wheel_at_marks_run.txt` tamtéž.
+
 ## List naproti kolu: f66r
 
 ![List f66r, druhá půlka archu s kolem](images/teorie/f66r_sken.jpg)

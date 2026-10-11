@@ -1,0 +1,42 @@
+prstenec1
+   soeos: right before marks (saly | vs)
+   soefchees: right after marks and right before marks (d | l)
+   defo: right before marks (okey | f)
+   rkedam: right after marks and right before marks (o | sh)
+   ofol: right after marks (sh | sar)
+   ddal: between two words (sar | yty)
+   dkals: between two words (dshdy | oty)
+   pchchy: right before marks (oty | a)
+   shkeal: right after marks (l | dydas)
+   dydas: right before marks (shkeal | o)
+   sher: right after marks (k | saiin)
+   group v: saiin | saly; written nowhere else: neither
+   group vs ar: soeos | okees; written nowhere else: soeos
+   group o d: okees | soefchees; written nowhere else: soefchees
+   group l m: soefchees | sos; written nowhere else: soefchees
+   group f o: defo | rkedam; written nowhere else: defo rkedam
+   group sh: rkedam | ofol; written nowhere else: rkedam ofol
+   group s y: yty | daiir; written nowhere else: neither
+   group a r: pchchy | opaiin; written nowhere else: pchchy
+   group v r: karody | okeey; written nowhere else: neither
+   group d o l: okal | shkeal; written nowhere else: shkeal
+   group o k: dydas | sher; written nowhere else: dydas sher
+prstenec3
+   okeeod: right after marks and right before marks (d | l)
+   dkedar: right before marks (lkeeol | yf)
+   aros: right after marks and right before marks (yf | s)
+   eeety: right after marks and right before marks (k | x)
+   deeodal: right after marks and right before marks (x | vo)
+   daro: right before marks (otal | v)
+   group o d: shes | okeeod; written nowhere else: okeeod
+   group l o: okeeod | lkeeol; written nowhere else: okeeod
+   group yf: dkedar | aros; written nowhere else: dkedar aros
+   group s y: aros | chedaiin; written nowhere else: aros
+   group k: chedaiin | eeety; written nowhere else: eeety
+   group x: eeety | deeodal; written nowhere else: eeety deeodal
+   group vo: deeodal | tchor; written nowhere else: deeodal
+   group sh: tchor | kedar; written nowhere else: neither
+   group 172: dal | daiin; written nowhere else: neither
+   group v: daro | daiin; written nowhere else: daro
+words written nowhere else: 17, of them right beside a group of marks 15
+groups of marks: 21, of them with such a word right beside 16
