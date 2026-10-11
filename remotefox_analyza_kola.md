@@ -32,20 +32,26 @@ Co jsme při tom dělali:
 
 Od běžného přepisu rukopisu (ZL) se proto obrázky a tabulky na téhle stránce liší na těchhle místech:
 
-| místo | přepis | naše čtení |
-|---|---|---|
-| vnější prstenec, začátek | `sal`, `y` | `saly` |
-| vnější prstenec, začátek | `vs`, `ar` jako slova | značky |
-| vnější prstenec | `dy`, `das` | `dydas` |
-| vnější prstenec, konec | `s`, `aiin` | `saiin` |
-| vnější prstenec, značka za `soefchees` a `l` (11,6° až 13,9°) | `g` | `m`: `g` a `m` jsou tentýž koncový tah, na obloučku a na čárce ([zápis](RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e)) |
-| třetí prstenec | `yf`, `vo` jako slova | značky |
-| třetí prstenec | `{ch'}` | `sh` |
-| střed | `ara?arar` | `aralarar` |
-| řada, šestnácté místo první čtvrtiny | `I` | `e`, ujetá ruka: tentýž znak jako v ostatních třech čtvrtinách ([výřez](#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)); do 11. 10. 2026 `c` |
-| řada, šestnácté místo ve druhé až čtvrté čtvrtině; čtvrtý prstenec, první čtvrtina (7,7° až 12,35°, pod znakem 170) | `c` | `e`: jeden oblouček, totéž co `e` v textu (RemoteFox, 11. 10. 2026 večer, po prohlídce deseti holých `c` v knize; [rámeček](#vysoky-znak-v-lavici-jako-slozenina)) |
-| čtvrtý prstenec, druhá čtvrtina (111° až 115°) | `[a:?]` | `y` ([výřez](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)) |
-| řada, dvanácté místo ve všech čtvrtinách; čtvrtý prstenec, 104° až 108° | `r` | zatím `r` se zeleným otazníkem: RemoteFox to za `r` ani `s` nemá, „něco jako orotovaná 2“ ([výřezy](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)). Dvanácté místo vedeme od dřívějška jako „dvojku“ proti „otazníku“ na čtvrtém, a týž tvar píše přepis ve sloupci na f49v jako `@192` ([sloupec f49v](ZNACKY.md#f49v-sloupec-pred-radky), E22) |
+Čísla řádků jsou čísla bloků na obrázku pod tabulkou; každý blok je to místo vyříznuté ze skenu se sousedy, naše čtení pod ním, změněné místo červeně.
+
+| č. | místo | přepis | naše čtení |
+|---|---|---|---|
+| 1 | vnější prstenec, začátek | `sal`, `y` | `saly`: stojí jako slovo ve sloupci listu f66r; psané rozestoupeně, mezery jsou na hraně ([mezery](ZNACKY.md#je-sloupec-slov-f66r-blizko-prave-kolu-f57v-a-zalezi-na-poradi-polozek-na-kole), I85) |
+| 2 | vnější prstenec, začátek | `vs`, `ar` jako slova | značky: `vs` je stříška a háček, `ar` samo; za nimi `okees` |
+| 3 | vnější prstenec | `dy`, `das` | `dydas`: mezi `dy` a `das` 0,75°, kolem 1,8° a 2,25° |
+| 4 | vnější prstenec, konec | `s`, `aiin` | `saiin`: mezi `s` a `aiin` 0,15°, psané u sebe; totéž slovo stojí ve sloupci listu f66r |
+| 5 | vnější prstenec, značka za `soefchees` a `l` (11,6° až 13,9°) | `g` | `m`: `g` a `m` jsou tentýž koncový tah, na obloučku a na čárce ([zápis](RUKOPIS.md#znak-b-je-nejspis-n-za-behem-e)); `m` je v řadě na osmém místě, `g` v ní není |
+| 6 | třetí prstenec | `yf`, `vo` jako slova | značky: `yf` mezi `dkedar` a `aros`, `vo` mezi `deeodal` a `tchor`; `vo` je nejspíš `v` a smyčka znaku 169 v obráceném pořadí ([číslované znaky](#cislovane-znaky-na-listu-a-na-kole)) |
+| 7 | třetí prstenec | `{ch'}` | `sh`: lavice a nad ní krátká čárka místo háčku ([srovnání](#znak-ktery-prepis-vede-jako-ch-je-sh)). `sh` je jeden znak, dva obloučky a smyčka nad nimi, tedy `ee` s háčkem (RemoteFox, 11. 10. 2026); se značkou `s y` nemá společného nic |
+| 8 | střed | `ara?arar` | `aralarar` ([střed](#stred-ctyri-postavy-a-osm-napisu); na obrázku není) |
+| 9 | řada, šestnácté místo první čtvrtiny | `I` | `e`, ujetá ruka: tentýž znak jako v ostatních třech čtvrtinách ([výřez](#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)); do 11. 10. 2026 `c` |
+| 10 | řada, šestnácté místo ve druhé až čtvrté čtvrtině; čtvrtý prstenec, první čtvrtina (7,7° až 12,35°, pod znakem 170); sloupec listu f66r, znak 22 | `c` | `e`: jeden oblouček, totéž co `e` v textu (RemoteFox, 11. 10. 2026 večer, po prohlídce deseti holých `c` v knize; [rámeček](#vysoky-znak-v-lavici-jako-slozenina)). Na obrázku vedle nich z textu listu `oteedy` (dvě `e`), `opchedy` (lavice: dva obloučky spojené čárkou) a `cthdy` (vysoký znak mezi dvěma obloučky) |
+| 11 | čtvrtý prstenec, druhá čtvrtina (111° až 115°) | `[a:?]` | `y`: oblouček otevřený dolů s ocáskem, bez smyčky, kterou má `a` v `ar` o dvě položky vedle ([výřez](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)) |
+| 12 | řada, dvanácté místo ve všech čtvrtinách; čtvrtý prstenec, 104° až 108° | `r` | zatím `r` se zeleným otazníkem: RemoteFox to za `r` ani `s` nemá, „něco jako orotovaná 2“ ([výřezy](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)). Dvanácté místo vedeme od dřívějška jako „dvojku“ proti „otazníku“ na čtvrtém, a týž tvar píše přepis ve sloupci na f49v jako `@192` ([sloupec f49v](ZNACKY.md#f49v-sloupec-pred-radky), E22) |
+
+![Každé místo, kde kolo čteme jinak než přepis, vyříznuté ze skenu se sousedy; pod pásem naše čtení, změněné místo červeně; u e vedle toho z textu listu f66r dvě e, lavice a vysoký znak v lavici](images/teorie/f57v_cteni_jinak.jpg)
+
+Skript `scripts/f57v_readings_figure.py`, výpis `data/f57v_readings_figure_run.txt`.
 
 Znak čtvrtého prstence čteme `y` a otazníky u pěti `r` kreslíme od 8. 10. 2026 pozdě večer; řada má tím sedmnáct různých znaků. Začátek vnějšího prstence čteme `saly` od 8. 10. 2026; do té doby `sa` a značky `l`, `y`. Měření citovaná na téhle stránce (spoj prstenců, dva příklady pravidla, směr čtení a další, I67 až I87) jsou spočítaná ještě se třemi položkami a přeměřená nejsou: odtud 1 643 začátků (53 × 31 položek) a 15 skupin značek, mezi nimi `l y`. Značku `g` vnějšího prstence čteme `m` od 9. 10. 2026 (RemoteFox: „není tam g, místo toho je m“); v citovaných měřeních a ve starších zápisech stojí táž dvojice značek ještě jako `l g`.
 
@@ -251,6 +257,75 @@ Jediné slovo vně kruhu. V celé knize stojí pětkrát: tady a čtyřikrát v 
 ### Co k tomu říká měření
 
 Bez výkladu: `dairal` stojí na 317°, přímo nad prvními položkami prvního prstence, a tři vnitřní prstence mají na témže místě (299° až 309°) největší mezeru, tedy svůj začátek. Skupiny značek stojí před slovem vždy po dvou nebo třech (`o d`, `l m`, `f o`, `s y`, `a r`, `v r`, `d o l`, `o k` v prvním prstenci; `o d`, `l o`, `s y` ve třetím; [zápis](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov)), a dvakrát je za nimi slovo, které jimi začíná a končí: `o d okeeod`, `l o lkeeol`. Dvojice `o d` a `s y` stojí v obou prstencích. Jestli jsou prstence 1 a 3 jeden text psaný za sebou, změřeno není.
+
+### Hypotéza: prstence ukazují rámy kolem jednoho jádra, a dvojice značek je rám napsaný zvlášť
+
+> ?? **Hypotéza (11. 10. 2026 večer, čtení vedle sebe s RemoteFox; neměřená).** Slova na prstencích 1 a 3 nejsou slova, která by se měla hledat v knize. Jsou to ukázky jednoho jádra (vysoký znak a za ním běh `e`) v různých rámech: `o…od`, `l…ol`, `d…dar`, `r…dam`, `s…s`. Dvojice značek před slovem je ten rám napsaný zvlášť: první značka je, čím slovo začne, obě značky dohromady jsou, čím skončí. A rámy nejsou libovolné: jsou to první místa řady sedmnácti, `o l d r` vpředu a `d l r m` vzadu. Řada by pak nebyla abeceda, ale zásoba rámů.
+
+Tohle je napsané pro tebe od začátku, protože to vzniklo v chatu nad dvěma řádky a z chatu to nejde číst. Stojí to na třech čteních z dnešního dne, všechna jsou tvoje: lavice `ch` jsou dva obloučky spojené čárkou, tedy `ee` ([rámeček](#vysoky-znak-v-lavici-jako-slozenina)); `sh` je jeden znak, dva obloučky a smyčka nad nimi, tedy `ee` s háčkem, a se značkou `s y` nemá společného nic; a znak, který přepis na kole čte `c`, je `e` ([řádek 10 tabulky čtení](#kde-cteme-kolo-jinak-nez-prepis)). Když se tak přepíšou slova obou prstenců, je vidět, co v nich je.
+
+#### Dva úseky vedle sebe
+
+Začátek třetího prstence hned za čárou (od `(sh)es` po `t(ch)or`) a vrch prvního prstence (od `okees` po `ofol`), položky za sebou tak, jak jdou po směru hodin. Lavice je v závorkách, aby bylo vidět, že je to jeden znak; dvojice značek jsou v zpětných apostrofech. Třetí řádek je třetí prstenec v `e`-zápisu: `(ch)` jako `ee`, `(sh)` jako `ee`, mezery dělí rám, jádro a rám.
+
+| krok | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. prstenec | okees | `o d` | soef(ch)ees | `l m` | sos okey | defo | `f o` | rkedam | `(sh)` | ofol | | | | | | |
+| 3. prstenec | (sh)es | `o d` | okeeod | `l o` | lkeeol | dkedar | `yf` | aros | `s y` | (ch)edaiin | `k` | eeety | `x` | deeodal | `vo` | t(ch)or |
+| 3. prstenec jako `e` | eee s | `o d` | o kee od | `l o` | l kee ol | d ke dar | `yf` | aros | `s y` | eee d aiin | `k` | eee t y | `x` | d eeo dal | `vo` | t ee or |
+
+![Třetí prstenec od (sh)es po t(ch)or ve dvou pásech ze skenu; pod každou položkou čtení a pod ním e-zápis, rám červeně, jádro modře, značky na šedém](images/teorie/f57v_ramy_prstenec3.jpg)
+
+#### Co je na třetím prstenci: jedno jádro, čtyři rámy
+
+Čtyři slova za sebou mají uprostřed totéž, `k` a běh `e`, a liší se jen tím, co je kolem:
+
+| slovo | kde | rám vpředu | jádro | rám vzadu | dvojice značek před slovem | píše to kniha? |
+|---|---|---|---|---|---|---|
+| `okeeod` | 3. prstenec, krok 3 | `o` | `k ee` | `od` | `o d` | jen tady; `okeod` 3krát, `oteeod` 2krát |
+| `lkeeol` | 3. prstenec, krok 5 | `l` | `k ee` | `ol` | `l o` | 2krát (f107r.35, f111r.8) |
+| `dkedar` | 3. prstenec, krok 6 | `d` | `k e` | `dar` | žádná, stojí hned za `lkeeol` | jen tady; na skenu spíš `tedar` |
+| `rkedam` | 1. prstenec, krok 8, nad `dkedar` | `r` | `k e` | `dam` | `f o` | jen tady |
+
+- **Rám vpředu jde po řadě:** `o`, `l`, `d`, `r` jsou první čtyři místa řady sedmnácti, v jejím pořadí, a začátek druhé kopie řady leží právě mezi těmi slovy ([pokus 27, hypotéza 5](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit)).
+- **Rám vzadu končí na `d`, `l`, `r`, `m`:** to jsou místa 3, 2, 4 a 8 řady, tedy ty znaky řady, kterými kniha slova zavírá (sudá místa z hypotézy 3 pokusu 27, a `d`). Prvních osm míst řady je tím celé rozebrané na rámy: vpředu `o l d r`, vzadu `l d r m`. Místa 5 až 7 (`v`, `x`, `k`) jsou jádro a znaky, kterými kniha nepíše.
+- **Dvojice značek je rám napsaný zvlášť.** U `o d` `okeeod`: první značka `o` je začátek, obě značky `od` jsou konec. U `l o` `lkeeol`: první značka `l` je začátek, obě značky `ol` jsou konec, jen obráceně. To je to, co stojí v [poznámce k hypotézám 3 a 4](#poznamka-k-hypotezam-3-a-4-jeden-priklad-sedi-popredu-druhy-pozpatku) jako nesrovnalost; v tomhle čtení je to totéž pravidlo, pořadí značek v konci je volné. U `dkedar` a `rkedam` dvojice nestojí a rám je jen slovo samo; před `rkedam` stojí `f o`, a `o` je v něm uvnitř, ne na kraji.
+- **Co se mezi kroky mění, je počet `e`, ne jádro:** `k ee`, `k ee`, `k e`, `k e`; dál `eee t`, `d eeo`, `t ee`. Pokus 27 to počítal jako řadu 3 3 2 2 1 0 ([hypotéza 6](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit)); v `e`-zápisu je to vidět bez počítání.
+
+#### Co je na prvním prstenci: totéž jádro v rámu `s`, souměrně kolem `o d`
+
+![První prstenec od soeos po sos ze skenu; svorky nad pásem spojují, co stojí souměrně kolem dvojice o d](images/teorie/f57v_ramy_prstenec1.jpg)
+
+Vrch prvního prstence je zrcadlo kolem `o d`: zvenku dovnitř `soeos` a `sos` (dvě slova psaná stejně z obou konců), `vs ar` a `l m` (dvě dvojice značek), `okees` a `soef(ch)ees` (dvě slova na `-ees`), uprostřed `o d`. Pokus 14 tu souměrnost viděl („šablona souměrná kolem 169“); nové je, co je uvnitř slov. V `e`-zápisu je `soef(ch)ees` `s o e f eeee s`: zase vysoký znak a běh `e`, jen s `f` místo `k`, a obalené `s` z obou stran. `okees` je `o kee s`: jádro `k ee` jako na třetím prstenci, rám `o…s`. Rám `s…s` mají i `soeos` a `sos`. První prstenec tedy ukazuje totéž jádro v rámu `s`, třetí v rámech `o…od`, `l…ol`.
+
+| slovo | rám vpředu | jádro | rám vzadu | píše to kniha? |
+|---|---|---|---|---|
+| `soeos` | `s` | `o e o` | `s` | jen tady |
+| `okees` | `o` | `k ee` | `s` | 18krát |
+| `soef(ch)ees` | `s` | `o e f eeee` | `s` | jen tady |
+| `sos` | `s` | `o` | `s` | 4krát |
+
+#### Co z toho plyne, kdyby to platilo
+
+- **Prstence 1 a 3 nejsou tabulka slov, jsou tabulka rámů.** Slovo z knihy se na nich hledat nemá; hledat se má rám, a slovo je jen ukázka, jak rám vypadá na jádru.
+- **Dvojice značek je substituční pár, jak ho čteš ty:** dvě strany, a obě jsou na kole. Jedna strana je rám (dvojice), druhá je slovo s tím rámem. Co z toho je v knize a co ne, je pak otázka na rámy, ne na slova: `o…od` a `l…ol` kniha píše (tabulka dvojčat v [dvou příkladech pravidla](#dva-priklady-pravidla)), `s…s` a `r…dam` skoro ne.
+- **Řada sedmnácti je zásoba rámů,** aspoň v první polovině. Tomu by odpovídalo, že se kolo točí „o kousek od začátku“: 83 % značek u slov je z prvních sedmi míst (I31).
+
+#### Co nesedí
+
+- `aros`, `defo`, `ofol`, `okey`, `sos` jsou krátká slova bez vysokého znaku; `aros`, `defo` a `ofol` kniha nepíše a rám v nich nevidím.
+- `(ch)edaiin` a `deeodal` mají uprostřed `d`, ne vysoký znak; `eeety` a `t(ch)or` mají vysoký znak až za během `e`, ne před ním.
+- Rámy prvního a třetího prstence jsou různé (`s…s` proti `o…od`), a proč, nevím.
+- `dkedar` se na skenu čte spíš `tedar` (tři agenti pokusu 27); s `t` je jádro `t e`, rám stejný.
+- Viděno po prohlédnutí, na 16 a 10 položkách; proti náhodě nic z toho změřené není. Že po `o d` stojí v obou prstencích slovo, které kniha nemá, je spočítané ([kde na kole stojí to, co kniha nepíše](#substitucni-pravidla-jako-inverze-co-bylo-nahrazeno-v-textu-neni)), ale je to slabé (3,5 % po opravě na počet pohledů).
+
+#### Co by rozhodlo, a jde to spočítat levně
+
+1. **Jádro pod rámy v knize.** Vzít všechna slova knihy s jádrem „vysoký znak a běh `e`“ a spočítat, pod kterými rámy stojí: `o…od`, `l…ol`, `d…ar`, `r…am`, `s…s` proti běžným `qo…y`, `o…dy`. Když rámy z kola nesou totéž jádro, které kniha jinak píše pod `qo…y`, je to ukázka záměny rámu. Část je hotová: `o…od` a `l…ol` sdílejí v knize středy po sloučení `k` a `t` (I68).
+2. **Rám jako pár.** Stojí v knize slova se stejným jádrem a různým rámem blízko sebe (`okeey lkeey` sedmkrát, pokus 27)? Spočítat pro všechny dvojice rámů z kola, proti rozdání.
+3. **Řada jako zásoba rámů.** Kolik slov knihy má rám vpředu i vzadu z prvních osmi míst řady, proti slovům s rámem odjinud.
+
+Skript obrázků `scripts/f57v_frames_figure.py`, výpis `data/f57v_frames_figure_run.txt`.
 
 ### Spoj prstenců 1 a 3
 

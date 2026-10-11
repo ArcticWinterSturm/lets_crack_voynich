@@ -4878,3 +4878,8 @@ Devět agentů, jeden na každé hlášení o pravidelnosti a dva na postupy pou
 - stránka analýzy kola: tabulky a text, kde `c` byl znak kola, čtou `e`; míst řady se znaky, kterými kniha nepíše, je sedm (5, 6, 10, 12, 13, 14 a 17); počet „8 z 9 znaků řady, kterými kniha píše“ u hypotézy 3 pokusu 27 je ze čtení `c` a je k přeměření
 - skripty se řadou natvrdo (`f57v_device.py`, `wheel_device_trial.py`, `column_ring_order.py`, `column_f66r.py`) a seznamy znaků, kterými kniha nepíše (`f57v_ring3_second_place.py`, `f66r_reduced_alphabet.py`), mají `c` dál; zápisy I61 až I91 stojí na čtení `c`
 - → kolo má `e` samostatně, čtyřikrát v řadě a jednou ve čtvrtém prstenci; změna čtení, nic se neměřilo, bez řádku FAKTA
+
+### Rámy kolem jednoho jádra na prstencích 1 a 3 (čtení vedle sebe s RemoteFox, voynich-8e, 11. 10. 2026 večer; `scripts/f57v_frames_figure.py`, `scripts/f57v_readings_figure.py`)
+- v `e`-zápisu (lavice `ee`, `sh` `ee` s háčkem, `c` `e`) mají `okeeod`, `lkeeol`, `dkedar`, `rkedam` jádro `k` + běh `e` a rámy `o…od`, `l…ol`, `d…dar`, `r…dam`; vpředu místa 1 až 4 řady v pořadí, vzadu `d l r m` (místa 3, 2, 4, 8); dvojice značek = rám zvlášť (první značka začátek, obě konec)
+- první prstenec: `soeos` `vs ar` `okees` `o d` `soef(ch)ees` `l m` `sos` souměrné kolem `o d`, jádro `k ee` / `f eeee` v rámu `s…s`
+- → hypotéza na stránce analýzy kola, kapitola pod „Prstence 1 a 3: rewrite rules“, neměřeno, bez řádku FAKTA; tabulka čtení kola má čísla řádků a obrázek výřezů; `sh` čteme jako jeden znak

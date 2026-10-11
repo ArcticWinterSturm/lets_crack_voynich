@@ -1,0 +1,13 @@
+1. vnější prstenec, začátek: přepis `sal`, `y`; čteme `saly`: v saly soeos from 307.2° over 24.5°
+2. vnější prstenec: přepis `vs`, `ar` jako slova; čteme značky: soeos vs ar okees from 322.5° over 28.6°
+3. vnější prstenec: přepis `dy`, `das`; čteme `dydas`: l shkeal dydas o k from 253.6° over 34.8°
+4. vnější prstenec, konec: přepis `s`, `aiin`; čteme `saiin`: k sher saiin from 283.6° over 23.5°
+5. vnější prstenec, značka za `soefchees` a `l`: přepis `g`; čteme `m`: d soefchees l m sos okey from 352.9° over 35.0°
+6. třetí prstenec: přepis `yf`, `vo` jako slova; čteme značky: dkedar yf aros from 48.0° over 41.0°
+6. třetí prstenec: `vo`: deeodal vo tchor from 153.3° over 43.8°
+7. třetí prstenec: přepis `{ch'}`; čteme `sh`: tchor sh kedar from 180.9° over 40.4°
+  the column of f66r, sign 22: e
+9 a 10. šestnácté místo řady ve čtyřech kopiích a e čtvrtého prstence: přepis `I` a `c`, čteme `e`: 9 tiles
+11. čtvrtý prstenec, 111° až 115°: přepis `[a:?]`; čteme `y`: ar o r y t l from 84.9° over 46.0°
+12. čtvrtý prstenec, 104° až 108°: přepis `r`; čteme `r?`: @171; ar o r y t from 73.3° over 53.3°
+written ../images/teorie/f57v_cteni_jinak.jpg
