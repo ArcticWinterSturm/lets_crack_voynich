@@ -10,17 +10,17 @@
 | `saly` | s + al + y | `y` | 5,1 % | 40,3 % | ano | končí | `sh` `y` |
 | `salf` | s + alf + - | `s` | 3,5 % | 3,7 % | ano | začíná | `f` `f` |
 | `fary` | - + far + y | `f` | 0,3 % | 0,0 % | ano | začíná | `y` `o` |
-| `qotesy` | qo + tes + y | `c` | 0,0 % | 0,0 % | ne | – | `d` `s` `f` |
-| `ykaly` | y + kal + y | `170` | 0,0 % | 0,0 % | ne | – | `c` `172` |
+| `qotesy` | qo + tes + y | `e` | 0,4 % | 0,3 % | ano | obsahuje | `d` `s` `f` |
+| `ykaly` | y + kal + y | `170` | 0,0 % | 0,0 % | ne | – | `e` `172` |
 | `doly` | d + ol + y | `d` | 9,3 % | 1,7 % | ano | začíná | `x` `t` |
 | `saiin` | s + - + aiin | `aiin` | 1,3 % | 10,1 % | ano | končí | `o` `195` `l` |
 | `qokal` | qo + k + al | `m` | 0,0 % | 2,7 % | ano | – | `r` `t` |
 | `qolsa` | qo + lsa + - | `r` | 1,3 % | 15,0 % | ano | – | `o` `x` `p` |
 | `raral` | - + rar + al | `l` | 3,7 % | 15,4 % | ano | končí | `d` |
 
-Míst, kde je položka znak z kraje slov knihy, je 12 z 15; slovo ji nese na kraji u 8 z nich. Na zbylých 3 místech (položkou slova knihy nezačínají ani nekončí) sedí 0.
+Míst, kde je položka znak z kraje slov knihy, je 13 z 15; slovo ji nese na kraji u 8 z nich. Na zbylých 2 místech (položkou slova knihy nezačínají ani nekončí) sedí 0.
 
-Slov na `qo-` je 4; na těch 3 místech jich stojí 2. Při novém rozdání slov mezi místa tolik nebo víc v 15,4 %.
+Slov na `qo-` je 4; na těch 2 místech jich stojí 1. Při novém rozdání slov mezi místa tolik nebo víc v 47,6 %.
 
 ### Šablona souhláska, `a` nebo `o`, `r` nebo `l`, souhláska
 
@@ -48,7 +48,7 @@ Slov na `qo-` je 4; na těch 3 místech jich stojí 2. Při novém rozdání slo
 | `saly` | `y` | 30,2° | 33,3° | 1. | – |
 | `salf` | `s` | 22,4° | 26,0° | 1. | – |
 | `fary` | `f` | 13,5° | 20,5° | 1. | – |
-| `qotesy` | `c` | 7,7° | 12,3° | 1. | – |
+| `qotesy` | `e` | 7,7° | 12,3° | 1. | – |
 | `ykaly` | `170` | 359,6° | 4,4° | 1. | – |
 | `doly` | `d` | 352,9° | 356,8° | 1. | – |
 | `saiin` | `aiin` | 337,1° | 348,4° | 1. | – |

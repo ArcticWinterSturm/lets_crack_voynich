@@ -1,17 +1,17 @@
 ### Hrubé hledání: každé pole z kola proti každému poli z listu
 
-Porovnání: 388. Vzácnějších než 5 % je 12 (náhodou by jich bylo asi 19), vzácnějších než 1 % je 3 (náhodou asi 4).
+Porovnání: 388. Vzácnějších než 5 % je 11 (náhodou by jich bylo asi 19), vzácnějších než 1 % je 4 (náhodou asi 4).
 
 | pole z kola | pole z listu | krok | od místa | sedí | při přeházení listu | stejně nebo víc |
 |---|---|---|---|---|---|---|
-| 4. prstenec, položky (35) | slova sloupce (15) | -1 | 16 | 8 | 4,4 | pod 0,25 % |
-| všechny prstence za sebou (195) | slova sloupce (15) | -1 | 176 | 8 | 4,6 | 0,2 % |
-| 4. prstenec, znaky (28) | znaky sloupce (34) | -1 | 0 | 8 | 5,1 | 0,5 % |
-| všechny prstence za sebou (195) | text slovo po slovu (266) | +2 | 50 | 40 | 34,3 | 1,2 % |
-| prstence 3 a 1 za sebou, položky (88) | druhá slova řádků (32) | -2 | 84 | 9 | 6,6 | 1,8 % |
+| 4. prstenec, položky (35) | slova sloupce (15) | -1 | 16 | 8 | 4,8 | pod 0,25 % |
+| prstence 3 a 1 za sebou, položky (86) | text slovo po slovu (266) | +1 | 25 | 35 | 28,6 | 0,2 % |
+| všechny prstence za sebou (193) | slova sloupce (15) | -1 | 174 | 8 | 4,8 | 0,2 % |
+| prstence 3 a 1 za sebou, značky (38) | text slovo po slovu (266) | -2 | 32 | 58 | 50,2 | 0,8 % |
+| 4. prstenec, znaky (28) | znaky sloupce (34) | -1 | 0 | 8 | 5,3 | 1,0 % |
+| 4. prstenec, položky (35) | poslední slova řádků (32) | -2 | 30 | 11 | 7,9 | 2,0 % |
 | 3. prstenec, slova (18) | řádky (32) | -1 | 8 | 13 | 10,0 | 2,2 % |
 | 3. prstenec, značky (15) | druhá slova řádků (32) | +1 | 3 | 10 | 7,4 | 2,2 % |
-| prstence 3 a 1 za sebou, značky (40) | poslední slova řádků (32) | +2 | 0 | 12 | 9,0 | 2,2 % |
 
 ### Sloupec slov proti čtvrtému prstenci
 
@@ -19,8 +19,8 @@ Slovo sedí, když začíná nebo končí položkou prstence, na kterou vyšlo.
 
 | směr | nejlepší začátek | sedí | při přeházení slov | stejně nebo víc | po vynásobení počtem porovnání hledání |
 |---|---|---|---|---|---|
-| proti směru hodin | položka na 70° | 8 z 15 | 4,5 | 0,026 % | 10 % |
-| po směru hodin | položka na 323° | 5 z 15 | 4,5 | 43,534 % | 100 % |
+| proti směru hodin | položka na 70° | 8 z 15 | 4,8 | 0,066 % | 26 % |
+| po směru hodin | položka na 323° | 5 z 15 | 4,8 | 64,324 % | 100 % |
 
 | slovo sloupce | znaky vedle něj | položka 4. prstence | kde | jak sedí |
 |---|---|---|---|---|
@@ -32,8 +32,8 @@ Slovo sedí, když začíná nebo končí položkou prstence, na kterou vyšlo.
 | `saly` | `sh` `y` | `y` | 32° | končí |
 | `salf` | `f` `f` | `s` | 24° | začíná |
 | `fary` | `y` `o` | `f` | 17° | začíná |
-| `qotesy` | `d` `s` `f` | `c` | 10° | – |
-| `ykaly` | `c` `172` | `170` | 2° | – |
+| `qotesy` | `d` `s` `f` | `e` | 10° | obsahuje |
+| `ykaly` | `e` `172` | `170` | 2° | – |
 | `doly` | `x` `t` | `d` | 355° | začíná |
 | `saiin` | `o` `195` `l` | `aiin` | 343° | končí |
 | `qokal` | `r` `t` | `m` | 330° | – |
@@ -44,14 +44,16 @@ Slovo sedí, když začíná nebo končí položkou prstence, na kterou vyšlo.
 
 | čtení | sedí proti směru hodin | při přeházení slov | stejně nebo víc |
 |---|---|---|---|
-| naše čtení | 8 z 15 | 4,5 | 0,06 % |
-| `r` a `s` jako jeden znak | 8 z 15 | 5,2 | 0,26 % |
-| vybledlé `l` na 315° jako `x` | 7 z 15 | 4,4 | 0,52 % |
+| naše čtení | 8 z 15 | 4,8 | 0,10 % |
+| `r` a `s` jako jeden znak | 8 z 15 | 5,5 | 0,61 % |
+| vybledlé `l` na 315° jako `x` | 7 z 15 | 4,7 | 1,28 % |
 | druhá čtení přepisu v prstenci (`a`, `r`, `r`, `r` místo `v`, `s`, `s`, `s`) | 7 z 15 | 4,2 | 0,20 % |
-| druhé slovo sloupce `rals` místo `sals` | 8 z 15 | 4,6 | 0,05 % |
-| třetí slovo sloupce `qon` místo `qor` | 8 z 15 | 4,3 | 0,01 % |
+| druhé slovo sloupce `rals` místo `sals` | 8 z 15 | 4,9 | 0,15 % |
+| třetí slovo sloupce `qon` místo `qor` | 8 z 15 | 4,6 | 0,03 % |
 
-### Slovo jako znak čtvrtého prstence, střed a znak ze sloupce znaků
+Znaky u slov podle přepisu z papíru: `rary` `y` `o`, `sals` `s` `sh`, `qor` `y` `d` `o`, `dary` `f` `169`, `ykeol` `x` `air`, `saly` `d` `sh`, `salf` `y` `f`, `fary` `f` `y` `o`, `qotesy` `d` `s`, `ykaly` `f` `e` `172`, `doly` `x` `t` `o`, `saiin` `195` `l`, `qokal` `r` `t`, `qolsa` `o` `x`, `raral` `p` `d`. Od dělení podle výšky na skenu se liší u 10 slov z 15.
+
+### Slovo jako znak čtvrtého prstence, střed a znak ze sloupce znaků; znaky u slov podle výšky na skenu
 
 Slov, která začínají svou položkou čtvrtého prstence, je 4; z nich končí jedním ze znaků, které stojí vedle nich na listu, 3. Při novém rozdání skupin znaků mezi slova v průměru 1,00; tolik nebo víc v 4,04 %.
 
@@ -61,20 +63,40 @@ Slov, která začínají svou položkou čtvrtého prstence, je 4; z nich konč�
 | `salf` | `s` | `al` | `f` |
 | `fary` | `f` | `ar` | `y` |
 
-### Znaky vedle slova proti tomu, co stojí na kole u jeho položky
+### Znaky vedle slova proti tomu, co stojí na kole u jeho položky; znaky u slov podle výšky na skenu
 
 U položky stojí to, co má střed mezi středy jejích sousedů ve čtvrtém prstenci.
 
 | odkud z kola | společných znaků | při novém rozdání skupin znaků | stejně nebo víc |
 |---|---|---|---|
-| 1. prstenec | 0 | 1,9 | 100,0 % |
+| 1. prstenec | 0 | 1,5 | 100,0 % |
 | 3. prstenec | 1 | 1,5 | 83,6 % |
 | řada | 3 | 2,4 | 43,2 % |
 
+### Slovo jako znak čtvrtého prstence, střed a znak ze sloupce znaků; znaky u slov podle přepisu z papíru
+
+Slov, která začínají svou položkou čtvrtého prstence, je 4; z nich končí jedním ze znaků, které stojí vedle nich na listu, 3. Při novém rozdání skupin znaků mezi slova v průměru 1,06; tolik nebo víc v 4,15 %.
+
+| slovo | znak 4. prstence vpředu | střed | znak ze sloupce vzadu |
+|---|---|---|---|
+| `rary` | `r` | `ar` | `y` |
+| `salf` | `s` | `al` | `f` |
+| `fary` | `f` | `ar` | `y` |
+
+### Znaky vedle slova proti tomu, co stojí na kole u jeho položky; znaky u slov podle přepisu z papíru
+
+U položky stojí to, co má střed mezi středy jejích sousedů ve čtvrtém prstenci.
+
+| odkud z kola | společných znaků | při novém rozdání skupin znaků | stejně nebo víc |
+|---|---|---|---|
+| 1. prstenec | 1 | 1,6 | 85,2 % |
+| 3. prstenec | 2 | 1,5 | 47,2 % |
+| řada | 2 | 2,5 | 72,3 % |
+
 ### Sloupec znaků proti čtvrtému prstenci
 
-Znak proti znaku, čtvrtý prstenec (jen jednotlivé znaky, 28) proti směru hodin: nejvíc 8 shod z 34, při přeházení sloupce 5,0, stejně nebo víc v 0,8 %.
+Znak proti znaku, čtvrtý prstenec (jen jednotlivé znaky, 28) proti směru hodin: nejvíc 8 shod z 34, při přeházení sloupce 5,2, stejně nebo víc v 1,4 %.
 
-- Nejdelší společný kus sloupce a prstence čteného proti směru hodin (znak přesně): `s` `f` `c`; stejně dlouhý nebo delší při přeházení sloupce v 14,1 %.
-- Nejdelší společný kus sloupce a prstence čteného proti směru hodin (číslované znaky jako jeden): `s` `f` `c` `172`; stejně dlouhý nebo delší při přeházení sloupce v 1,1 %.
+- Nejdelší společný kus sloupce a prstence čteného proti směru hodin (znak přesně): `s` `f` `e`; stejně dlouhý nebo delší při přeházení sloupce v 17,2 %.
+- Nejdelší společný kus sloupce a prstence čteného proti směru hodin (číslované znaky jako jeden): `s` `f` `e` `172`; stejně dlouhý nebo delší při přeházení sloupce v 1,5 %.
 

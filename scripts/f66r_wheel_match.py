@@ -31,6 +31,12 @@ Signs     Whether the signs beside a word of the column are the signs that stand
 Reading   The wheel as RemoteFox reads it (f57v_reading.py), the item vo of ring 3 as v and 169. The columns
           of the leaf as data/f66r_sloupce.tsv has them, the lines from the transliteration. Nothing of the
           text of the book is used.
+Beside    Which signs of the second column stand beside a word of the first is taken twice. By height on the
+          scan (groups_of_signs): a word has the signs from the one nearest to it to the one before the sign
+          nearest to the next word. And as RemoteFox wrote the leaf down from paper (groups_on_paper,
+          papir_prepis.txt): a word has the signs of its row and of the rows under it down to the next word,
+          eleven words two signs and four words three. The two differ at ten words of fifteen; Dressed and
+          Signs are printed for both.
 Pictures  f66r_slova_proti_prstenci4.jpg: every word of the column cut from the scan beside its item of
           ring 4; f57v_kolo_sloupec_slov.jpg: the wheel with those fifteen items marked;
           f57v_f66r_znak_169.jpg: the sign 169 with its v in the row, in ring 3 and on the leaf, and the
@@ -62,6 +68,9 @@ SEARCH_DEALS = 400
 DEALS = 50000
 STRIDES = (1, -1, 2, -2)
 RING = "prstenec4"
+PAPER = leaf.PAPER
+BY_HEIGHT = "znaky u slov podle výšky na skenu"
+ON_PAPER = "znaky u slov podle přepisu z papíru"
 FITTING = "#00a651"
 OTHER = "#7a7a7a"
 NAMES = {"prstenec1": "1. prstenec", "prstenec3": "3. prstenec", "prstenec4": "4. prstenec", "prstenec2": "řada"}
@@ -79,8 +88,13 @@ def main() -> None:
     ring = [token(text) for text, _, _ in items[RING]]
     start = words_on_ring(ring, column, [row.text for row in rows["slovo"]], beside, items[RING], compared)
     other_readings(ring, column)
-    dressed(ring, column, [row.text for row in rows["slovo"]], beside, start)
-    signs_at_items(items, start, beside)
+    on_paper = groups_on_paper(rows)
+    written = [row.text for row in rows["slovo"]]
+    print(f"Znaky u slov podle přepisu z papíru: {', '.join(code(word) + ' ' + ' '.join(code(sign) for sign in group) for word, group in zip(written, on_paper))}. Od dělení podle výšky na skenu se liší u {sum(one != other for one, other in zip(beside, on_paper))} slov z {len(written)}.\n")
+    for groups, named in ((beside, BY_HEIGHT), (on_paper, ON_PAPER)):
+        dressed(ring, column, written, groups, start, named)
+        signs_at_items(items, start, groups, named)
+
     signs_on_ring(ring, signs)
     pictures(items, rows, start, ring, column)
     numbered_signs(items, rows)
@@ -183,7 +197,7 @@ def other_readings(ring: list[Token], column: list[Token]) -> None:
     print()
 
 
-def dressed(ring: list[Token], column: list[Token], written: list[str], beside: list[list[str]], start: int) -> None:
+def dressed(ring: list[Token], column: list[Token], written: list[str], beside: list[list[str]], start: int, named: str) -> None:
     """
     A word of the column as a sign of ring 4, a middle and a sign of the column of signs: the word starts with
     its item of ring 4 and ends with one of the signs that stand beside it on the leaf. Null: the groups of
@@ -194,7 +208,7 @@ def dressed(ring: list[Token], column: list[Token], written: list[str], beside: 
     both = [starts and word[-1] in group for starts, word, group in zip(front, column, beside)]
     dealer = np.random.default_rng(5)
     dealt = np.array([sum(starts and word[-1] in beside[other] for starts, word, other in zip(front, column, dealer.permutation(len(column)))) for _ in range(DEALS)])
-    print("### Slovo jako znak čtvrtého prstence, střed a znak ze sloupce znaků\n")
+    print(f"### Slovo jako znak čtvrtého prstence, střed a znak ze sloupce znaků; {named}\n")
     print(f"Slov, která začínají svou položkou čtvrtého prstence, je {sum(front)}; z nich končí jedním ze znaků, které stojí vedle nich na listu, {sum(both)}. Při novém rozdání skupin znaků mezi slova v průměru {czech(dealt.mean(), 2)}; tolik nebo víc v {czech((dealt >= sum(both)).mean() * 100, 2)} %.\n")
     print("| slovo | znak 4. prstence vpředu | střed | znak ze sloupce vzadu |")
     print("|---|---|---|---|")
@@ -204,14 +218,14 @@ def dressed(ring: list[Token], column: list[Token], written: list[str], beside: 
     print()
 
 
-def signs_at_items(items: dict, start: int, beside: list[list[str]]) -> None:
+def signs_at_items(items: dict, start: int, beside: list[list[str]], named: str) -> None:
     """
     The signs beside every word of the column against the signs of the wheel that stand at the item of ring 4
     the word lies on.
     """
     ring = items[RING]
     dealer = np.random.default_rng(3)
-    print("### Znaky vedle slova proti tomu, co stojí na kole u jeho položky\n")
+    print(f"### Znaky vedle slova proti tomu, co stojí na kole u jeho položky; {named}\n")
     print("U položky stojí to, co má střed mezi středy jejích sousedů ve čtvrtém prstenci.\n")
     print("| odkud z kola | společných znaků | při novém rozdání skupin znaků | stejně nebo víc |")
     print("|---|---|---|---|")
@@ -430,6 +444,28 @@ def groups_of_signs(rows: dict) -> list[list[str]]:
     signs = rows["znak"]
     firsts = [min(range(len(signs)), key=lambda place: abs(signs[place].middle - word.middle)) for word in rows["slovo"]]
     return [[shown(sign.text) for sign in signs[first:last]] for first, last in zip(firsts, firsts[1:] + [len(signs)])]
+
+
+def groups_on_paper(rows: dict) -> list[list[str]]:
+    """
+    The signs of the second column by the word of the first column, as the paper transliteration has them:
+    a word has the signs of its row and of the rows under it down to the next word. The file gives how many
+    signs a word has; the signs themselves are those of the table of the leaf, in its order.
+    """
+    sizes: list[int] = []
+    for row in PAPER.read_text(encoding="utf-8").splitlines():
+        if not row.strip() or row.startswith("#"):
+            continue
+        if row[: leaf.PAPER_SIGN].strip():
+            sizes.append(0)
+        sizes[-1] += bool(row[leaf.PAPER_SIGN : leaf.PAPER_TEXT].strip())
+
+    signs = [shown(sign.text) for sign in rows["znak"]]
+    if len(sizes) != len(rows["slovo"]) or sum(sizes) != len(signs):
+        raise ValueError(f"{PAPER}: {len(sizes)} words with {sum(sizes)} signs, the table of the leaf has {len(rows['slovo'])} and {len(signs)}")
+
+    ends = np.cumsum(sizes)
+    return [signs[end - size : end] for size, end in zip(sizes, ends)]
 
 
 def tokens(name: str, ring: list) -> list[Token]:

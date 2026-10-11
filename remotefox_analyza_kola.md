@@ -1473,10 +1473,10 @@ Všechno, co stojí v řadě na kole, jsem posouvala proti všemu, co stojí v �
 
 ![Kolo na f57v s patnácti položkami čtvrtého prstence, na které vychází sloupec slov f66r](images/teorie/f57v_kolo_sloupec_slov.jpg)
 
-- **Osm slov z patnácti začíná nebo končí položkou, na kterou vyšlo** (zeleně), a `saiin` leží na jediném slově toho úseku, `aiin`. Popředu nesedí nic.
+- **Osm slov z patnácti začíná nebo končí položkou, na kterou vyšlo** (zeleně), a `saiin` leží na jediném slově toho úseku, `aiin`. `qotesy` má svou položku `e` uvnitř, což se nepočítá. Popředu sedí pět slov, tolik dá náhoda.
 - **Je to úsek hned za začátkem čtvrtého prstence,** čtený pozpátku: první slovo sloupce leží nejdál od začátku.
-- **Po kontrole to není nález.** Totéž hledání najde stejně dobrou shodu na 4 náhodných listech ze sta. A dvě z osmi shod (`rary` na `r`, `salf` na `s`) stojí na tom, že se týž háček čte jednou `r` a jednou `s`; na kole je to jeden tvar (obrázek níž). Při jednom čtení sedí sedm slov a tolik hledání najde na náhodném listu běžně. Čtyři čtenáři, kteří dostali háčky zamíchané mezi jiné znaky a nevěděli, odkud který je, je všechny přečetli jako jeden tvar ([arch](images/teorie/f57v_hacky_naslepo.jpg), I79); při jednom čtení, ať `r`, nebo `s`, sedí sedm slov.
-- **Tři slova vypadají složená jako příklady ve třetím prstenci** (znak čtvrtého prstence vpředu, střed, vzadu znak vedle slova na listu), ale je to vybráno po prohlédnutí, náhodou to vyjde ve 4 % a `rary` a `salf` sdílejí ten sporný háček.
+- **Po kontrole to není nález.** Totéž hledání najde stejně vzácnou shodu na 6 náhodných listech ze sta (19 ze 300). A dvě z osmi shod (`rary` na `r`, `salf` na `s`) stojí na tom, že se týž háček čte jednou `r` a jednou `s`; na kole je to jeden tvar (obrázek níž). Čtyři čtenáři, kteří dostali háčky zamíchané mezi jiné znaky a nevěděli, odkud který je, je všechny přečetli jako jeden tvar ([arch](images/teorie/f57v_hacky_naslepo.jpg), I79). Při jednom čtení, ať `r`, nebo `s`, sedí sedm slov, a tolik hledání najde na náhodném listu běžně.
+- **Tři slova vypadají složená jako příklady ve třetím prstenci** (znak čtvrtého prstence vpředu, střed, vzadu znak vedle slova na listu), ale je to vybráno po prohlédnutí, náhodou to vyjde ve 4 % a `rary` a `salf` sdílejí ten sporný háček. Vyjde to stejně, ať se znaky ke slovům přiřadí podle výšky na skenu, nebo podle [přepisu RemoteFox z papíru](remotefox_f66r_alt_prepis.md) (dvě přiřazení se liší u deseti slov z patnácti).
 
 | slovo | znak 4. prstence | střed | znak vedle slova |
 |---|---|---|---|
@@ -1488,9 +1488,9 @@ Všechno, co stojí v řadě na kole, jsem posouvala proti všemu, co stojí v �
 
 Pět háčků čtvrtého prstence (323°, 24°, 70°, 137°, 282°) je jeden tvar, ať je přepis čte `r` nebo `s`, a stejný mají `r` v řadě. Řada sama má ale tvary dva: „otazník“ na čtvrtém místě a „dvojku“ na dvanáctém (E22), a dvanácté RemoteFox za `r` nemá ([Kde čteme kolo jinak než přepis](#kde-cteme-kolo-jinak-nez-prepis)).
 
-- **Co nevyšlo:** znaky vedle slova nejsou to, co na kole stojí u jeho položky na stejném paprsku, pořadí znaků ve sloupci není pořadí žádného prstence a pootočení řady, při kterém by znak stál nad položkou, je pro každý znak jiné.
+- **Co nevyšlo:** znaky vedle slova nejsou to, co na kole stojí u jeho položky na stejném paprsku (při obou přiřazeních znaků ke slovům), pořadí znaků ve sloupci není pořadí žádného prstence a pootočení řady, při kterém by znak stál nad položkou, je pro každý znak jiné.
 
-Čísla a meze: [zápis](ZNACKY.md#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola), I70.
+Přepočítáno 12. 10. 2026 s dnešním čtením kola (`e` na šestnáctém místě a ve čtvrtém prstenci, `m` místo `g`, `y` ve čtvrtém prstenci). Čísla a meze: [zápis](ZNACKY.md#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola), I70.
 
 ### Číslované znaky na listu a na kole
 

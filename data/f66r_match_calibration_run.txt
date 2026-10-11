@@ -4,16 +4,16 @@ Porovnání: 388. Osm nejvzácnějších (podíl přeházení u běžných porov
 
 | pole z kola | pole z listu | krok | od místa | sedí | při přeházení listu | stejně nebo víc |
 |---|---|---|---|---|---|---|
-| 4. prstenec, položky | slova sloupce | -1 | 16 | 8 | 4,5 | 0,010 % |
-| všechny prstence za sebou | slova sloupce | -1 | 176 | 8 | 4,6 | 0,020 % |
-| 4. prstenec, znaky | znaky sloupce | -1 | 0 | 8 | 5,0 | 0,781 % |
-| všechny prstence za sebou | text slovo po slovu | +2 | 50 | 40 | 34,3 | 1,562 % |
-| 4. prstenec, položky | poslední slova řádků | -2 | 30 | 10 | 7,3 | 1,562 % |
-| 3. prstenec, značky | druhá slova řádků | +1 | 3 | 10 | 7,4 | 1,562 % |
-| prstence 3 a 1 za sebou, položky | druhá slova řádků | -2 | 84 | 9 | 6,5 | 1,562 % |
-| prstence 3 a 1 za sebou, značky | poslední slova řádků | +2 | 0 | 12 | 9,0 | 1,758 % |
+| všechny prstence za sebou | slova sloupce | -1 | 174 | 8 | 4,8 | 0,049 % |
+| 4. prstenec, položky | slova sloupce | -1 | 16 | 8 | 4,8 | 0,073 % |
+| prstence 3 a 1 za sebou, položky | text slovo po slovu | +1 | 25 | 35 | 28,7 | 0,244 % |
+| prstence 3 a 1 za sebou, značky | text slovo po slovu | -2 | 32 | 58 | 50,3 | 0,781 % |
+| 4. prstenec, položky | poslední slova řádků | -2 | 30 | 11 | 7,8 | 0,781 % |
+| 4. prstenec, znaky | znaky sloupce | -1 | 0 | 8 | 5,3 | 1,562 % |
+| 3. prstenec, slova | řádky | -1 | 8 | 13 | 9,9 | 1,953 % |
+| 3. prstenec, značky | druhá slova řádků | +1 | 3 | 10 | 7,4 | 1,953 % |
 
-Nejvzácnější porovnání s 400000 přeházeními: 8 z 15, při přeházení 4,48, stejně nebo víc v 0,0307 % (123 přeházení). To je laťka pro kontrolní běhy; po vynásobení 388 porovnáními 11,9 %.
+Nejvzácnější porovnání s 400000 přeházeními: 8 z 15, při přeházení 4,83, stejně nebo víc v 0,0583 % (233 přeházení). To je laťka pro kontrolní běhy; po vynásobení 388 porovnáními 22,6 %.
 
 Rozdávání: porovnání se rozdává po dávkách a končí, jakmile 4 přeházení dosáhla jeho počtu do 2048 přeházení; ostatní jdou do 20480 přeházení nebo do 12 takových. Běžné porovnání má tedy podíl hrubý, vzácné tak jemný jako s 20480 přeházeními.
 
@@ -23,14 +23,14 @@ Sloupec slov proti čtvrtému prstenci proti směru hodin, nejlepší začátek,
 
 | míra nebo čtení | sedí | při přeházení slov | stejně nebo víc | krát 388 |
 |---|---|---|---|---|
-| začíná nebo končí položkou (míra zápisu) | 8 z 15 | 4,5 | 0,033 % | 13 % |
-| jen začíná položkou | 4 z 15 | 2,9 | 11,563 % | 100 % |
-| jen končí položkou | 4 z 15 | 3,4 | 34,647 % | 100 % |
-| položky na 70° a 24° obě `s` (týž tvar) | 7 z 15 | 4,5 | 0,770 % | 100 % |
-| položky na 70° a 24° obě `r` (týž tvar) | 7 z 15 | 4,4 | 0,477 % | 100 % |
-| `r` a `s` jeden znak na kole i na listu | 8 z 15 | 5,2 | 0,228 % | 88 % |
+| začíná nebo končí položkou (míra zápisu) | 8 z 15 | 4,8 | 0,076 % | 29 % |
+| jen začíná položkou | 5 z 15 | 3,0 | 1,209 % | 100 % |
+| jen končí položkou | 4 z 15 | 3,7 | 57,026 % | 100 % |
+| položky na 70° a 24° obě `s` (týž tvar) | 7 z 15 | 4,9 | 1,945 % | 100 % |
+| položky na 70° a 24° obě `r` (týž tvar) | 7 z 15 | 4,7 | 1,079 % | 100 % |
+| `r` a `s` jeden znak na kole i na listu | 8 z 15 | 5,5 | 0,594 % | 100 % |
 
-Nejdelší společný kus sloupce znaků a čtvrtého prstence s číslovanými znaky jako jedním: ve sloupci `s` `f` `c` `172`, na prstenci `s` `f` `c` `170`.
+Nejdelší společný kus sloupce znaků a čtvrtého prstence s číslovanými znaky jako jedním: ve sloupci `s` `f` `e` `172`, na prstenci `s` `f` `e` `170`.
 
 Zarovnání sloupce slov (od položky 16, krok −1) a zarovnání sloupce znaků (jen jednotlivé znaky prstence, od místa 0, krok −1) kladou znak nejvýš 15° od jeho slova u 5 znaků z 34: 1. slovo na 70°, jeho znaky na 301°, 286°; 8. slovo na 17°, jeho znaky na 47°, 38°; 15. slovo na 315°, jeho znaky na 146°.
 
@@ -38,47 +38,53 @@ Zarovnání sloupce slov (od položky 16, krok −1) a zarovnání sloupce znak�
 
 Zásoba slov pro náhodné listy: 4769 různých slov o 3 až 6 glyfech z popisků jiných stránek a ze slov, která stojí v odstavcích nejvýš 3krát; 530 volně stojících znaků (`s` 199, `y` 85, `r` 75, `o` 61, `l` 43, `d` 21, …); 2430 řádků jazyka B. Kruhových stránek s aspoň jedním kruhem o 15 položkách: 23.
 
-Laťka: nejvzácnější porovnání skutečného listu, 0,0307 %. Skutečný list má u sloupce slov nejvíc 8 z 15.
+Laťka: nejvzácnější porovnání skutečného listu, 0,0583 %. Skutečný list má u sloupce slov nejvíc 8 z 15.
 
 | kontrola | běhů | porovnání na běh | medián nejvzácnějšího | nejvzácnější aspoň jako u f66r | interval 95 % | nejvzácnější pod 0,1 % | sloupec slov aspoň 8 z 15 | nejvíc slov, průměr |
 |---|---|---|---|---|---|---|---|---|
-| náhodný list (slova, znaky, řádky) proti kolu | 300 | 389 | 0,49 % | 13 (4,3 %) | 2,5 až 7,3 % | 12,7 % | 17 (5,7 %) | 6,3 |
-| skutečný sloupec slov v náhodném pořadí | 4000 | 388 | 0,78 % | 13 (0,3 %) | 0,2 až 0,6 % | 0,9 % | 48 (1,2 %) | 6,0 |
-| skutečný sloupec slov v jiné abecedě | 3000 | 377 | 0,78 % | 15 (0,5 %) | 0,3 až 0,8 % | 1,6 % | 256 (8,5 %) | 6,3 |
-| skutečný list proti čtvrtému prstenci v náhodném pořadí | 300 | 388 | 1,56 % | 3 (1,0 %) | 0,3 až 2,9 % | 3,0 % | 6 (2,0 %) | 6,2 |
-| skutečný list proti kruhům jiných stránek | 23 | 191 | 1,37 % | 1 (4,3 %) | 0,8 až 21,0 % | 13,0 % | 4 (17,4 %) | 4,1 |
+| náhodný list (slova, znaky, řádky) proti kolu | 300 | 389 | 0,49 % | 19 (6,3 %) | 4,1 až 9,7 % | 11,0 % | 12 (4,0 %) | 6,4 |
+| skutečný sloupec slov v náhodném pořadí | 4000 | 388 | 0,24 % | 21 (0,5 %) | 0,3 až 0,8 % | 0,8 % | 74 (1,8 %) | 6,1 |
+| skutečný sloupec slov v jiné abecedě | 3000 | 377 | 0,24 % | 28 (0,9 %) | 0,6 až 1,3 % | 1,7 % | 267 (8,9 %) | 6,3 |
+| skutečný list proti čtvrtému prstenci v náhodném pořadí | 300 | 388 | 0,24 % | 1 (0,3 %) | 0,1 až 1,9 % | 1,3 % | 14 (4,7 %) | 6,4 |
+| skutečný list proti kruhům jiných stránek | 23 | 191 | 1,17 % | 1 (4,3 %) | 0,8 až 21,0 % | 8,7 % | 4 (17,4 %) | 4,1 |
 
 ### Náhodné listy: kde leží nejvzácnější porovnání
 
 | pole z listu | běhů, kde je nejvzácnější | podíl |
 |---|---|---|
-| text slovo po slovu | 75 | 25,0 % |
-| druhá slova řádků | 50 | 16,7 % |
-| znaky sloupce | 44 | 14,7 % |
-| řádky | 43 | 14,3 % |
-| první slova řádků | 36 | 12,0 % |
+| text slovo po slovu | 68 | 22,7 % |
+| první slova řádků | 54 | 18,0 % |
+| řádky | 48 | 16,0 % |
+| znaky sloupce | 42 | 14,0 % |
 | poslední slova řádků | 35 | 11,7 % |
-| slova sloupce | 17 | 5,7 % |
+| druhá slova řádků | 30 | 10,0 % |
+| slova sloupce | 23 | 7,7 % |
 
-Nejvzácnější porovnání leží na samotném čtvrtém prstenci v 45 bězích z 300 (15,0 %).
+Nejvzácnější porovnání leží na samotném čtvrtém prstenci v 57 bězích z 300 (19,0 %).
 
 Běhy, které laťku dosáhly:
 
 | pole z kola | pole z listu | krok | sedí | při přeházení listu | stejně nebo víc |
 |---|---|---|---|---|---|
-| 3. prstenec, položky | text slovo po slovu | +2 | 39 | 27,2 | 0,000 % |
-| 1. prstenec, slova | první slova řádků | +2 | 7 | 3,1 | 0,000 % |
-| slova středu | řádky | +1 | 14 | 8,4 | 0,005 % |
-| 3. prstenec, položky | řádky | +2 | 17 | 12,0 | 0,005 % |
-| 1. prstenec, položky | druhá slova řádků | +2 | 11 | 6,3 | 0,015 % |
-| 3. prstenec, značky | poslední slova řádků | +1 | 12 | 7,6 | 0,015 % |
-| prstence 3 a 1 za sebou, položky | text slovo po slovu | +1 | 44 | 33,8 | 0,020 % |
-| slova středu | řádky | +1 | 14 | 8,4 | 0,020 % |
-| prstence 3 a 1 za sebou, položky | první slova řádků | +1 | 11 | 6,5 | 0,020 % |
-| 3. prstenec, položky | první slova řádků | -2 | 10 | 5,7 | 0,020 % |
-| 1. prstenec, slova | druhá slova řádků | +1 | 6 | 2,8 | 0,024 % |
-| 1. prstenec, značky | znaky sloupce | +2 | 11 | 6,6 | 0,029 % |
-| prstence 3 a 1 za sebou, položky | první slova řádků | -2 | 11 | 6,7 | 0,029 % |
+| prstence 3 a 1 za sebou, slova | znaky sloupce | +1 | 20 | 12,9 | 0,000 % |
+| 3. prstenec, položky | řádky | +2 | 17 | 12,0 | 0,000 % |
+| 1. prstenec, položky | slova sloupce | +2 | 7 | 3,4 | 0,000 % |
+| 3. prstenec, položky | řádky | +2 | 17 | 12,1 | 0,005 % |
+| 1. prstenec, značky | slova sloupce | +1 | 9 | 4,9 | 0,005 % |
+| 1. prstenec, slova | první slova řádků | +2 | 7 | 3,1 | 0,005 % |
+| 4. prstenec, znaky | poslední slova řádků | +2 | 15 | 9,5 | 0,010 % |
+| 4. prstenec, znaky | poslední slova řádků | +2 | 14 | 9,1 | 0,010 % |
+| 1. prstenec, značky | první slova řádků | -2 | 12 | 6,9 | 0,015 % |
+| prstence 3 a 1 za sebou, položky | text slovo po slovu | +1 | 45 | 34,7 | 0,020 % |
+| prstence 3 a 1 za sebou, položky | řádky | +1 | 23 | 17,9 | 0,020 % |
+| všechny prstence za sebou | text slovo po slovu | -1 | 41 | 31,8 | 0,024 % |
+| 1. prstenec, značky | první slova řádků | -2 | 12 | 7,1 | 0,034 % |
+| prstence 3 a 1 za sebou, značky | první slova řádků | +2 | 12 | 7,4 | 0,034 % |
+| 4. prstenec, znaky | slova sloupce | -2 | 9 | 5,3 | 0,034 % |
+| 1. prstenec, značky | první slova řádků | -2 | 11 | 6,4 | 0,039 % |
+| 1. prstenec, slova | druhá slova řádků | -2 | 6 | 2,7 | 0,039 % |
+| prstence 3 a 1 za sebou, slova | řádky | -1 | 17 | 12,2 | 0,049 % |
+| 3. prstenec, značky | poslední slova řádků | +2 | 10 | 5,6 | 0,049 % |
 
 Skutečný list: sloupec slov ukazuje (nejvzácnější porovnání s jedním prstencem) na prstenec 4, krok -1; sloupec znaků na prstenec 4, krok -1. Na náhodných listech ukážou oba sloupce na týž prstenec a týž krok v 20 bězích z 300 (6,7 %).
 
@@ -88,8 +94,8 @@ Do sloupce slov náhodného listu (80 listů) je zasazena shoda se čtvrtým prs
 
 | zasazeno slov z 15 | sedí pak na zasazeném místě, průměr | je nejvzácnější porovnání hledání | aspoň tak vzácné jako u f66r | medián podílu přeházení |
 |---|---|---|---|---|
-| 4 | 5,2 | 4 z 80 (5 %) | 2 z 80 (2 %) | 28,125 % |
-| 6 | 6,8 | 27 z 80 (34 %) | 7 z 80 (9 %) | 1,953 % |
-| 8 | 8,7 | 75 z 80 (94 %) | 49 z 80 (61 %) | 0,020 % |
-| 10 | 10,4 | 80 z 80 (100 %) | 80 z 80 (100 %) | 0,000 % |
+| 4 | 5,2 | 1 z 80 (1 %) | 5 z 80 (6 %) | 43,750 % |
+| 6 | 6,8 | 14 z 80 (18 %) | 9 z 80 (11 %) | 3,906 % |
+| 8 | 8,8 | 62 z 80 (78 %) | 44 z 80 (55 %) | 0,051 % |
+| 10 | 10,5 | 79 z 80 (99 %) | 80 z 80 (100 %) | 0,000 % |
 
