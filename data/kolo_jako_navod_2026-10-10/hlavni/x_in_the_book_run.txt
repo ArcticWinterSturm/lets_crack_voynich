@@ -1,0 +1,37 @@
+glyphs outside f57v: 168143; x 33, m 1057, f 417, p 1449, k 10126, t 6029, v 1, g 148
+33 x; place in the word {'last': 8, 'first': 10, 'alone': 4, 'inside': 11}; hands {'2': 5, '5': 5, '4': 9, '3': 14}; kinds of locus {'P': 21, 'L': 7, 'C': 5}
+right before x: start 14, l 4, ch 3, r 3, o 3, sh 2, a 1, d 1, i 1, h 1
+right after x: end 12, o 9, a 8, y 3, d 1
+f46r.1      hand 2 P0  chepchx        sign 5 of 5, word 5 of 13; with x swapped: y:4
+f46r.2      hand 2 P0  xor            sign 1 of 3, word 11 of 13; with x swapped: nothing:390 ch:211 sh:96 d:68 s:51
+f46r.7      hand 2 P0  xol            sign 1 of 3, word 1 of 14; with x swapped: nothing:561 ch:395 sh:186 d:109 s:67
+f55r.8      hand 2 P0  xar            sign 1 of 3, word 4 of 8; with x swapped: nothing:401 d:322 ch:84 s:80 k:59
+f55r.8      hand 2 P0  xaloeees       sign 1 of 8, word 6 of 8; with x swapped: no word of the book
+f66r.25     hand 5 L0  x              sign 1 of 1, word 1 of 1; with x swapped: s:344 y:297 o:188 l:176 r:156
+f66r.39     hand 5 L0  x              sign 1 of 1, word 1 of 1; with x swapped: s:344 y:297 o:188 l:176 r:156
+f66r.47     hand 5 L0  x              sign 1 of 1, word 1 of 1; with x swapped: s:344 y:297 o:188 l:176 r:156
+f66r.62     hand 5 P0  axor           sign 2 of 4, word 5 of 9; with x swapped: l:9 r:6 d:1
+f66r.65     hand 5 P0  chxar          sign 2 of 4, word 6 of 11; with x swapped: nothing:84 e:51 d:24 k:11 o:4
+fRos.14     hand 4 L0  ddsschx        sign 6 of 6, word 1 of 1; with x swapped: no word of the book
+fRos.29     hand 4 L0  dxar           sign 2 of 4, word 1 of 1; with x swapped: nothing:322 ch:3 l:2 k:1 a:1
+fRos.36     hand 4 Cc  opalxy         sign 5 of 6, word 15 of 15; with x swapped: d:1 sh:1 nothing:1
+fRos.62     hand 4 Cc  x              sign 1 of 1, word 25 of 47; with x swapped: s:344 y:297 o:188 l:176 r:156
+fRos.71     hand 4 L0  soshxor        sign 4 of 6, word 1 of 2; with x swapped: no word of the book
+fRos.94     hand 4 Cc  xasashe        sign 1 of 6, word 8 of 36; with x swapped: no word of the book
+fRos.94     hand 4 Cc  xar            sign 1 of 3, word 31 of 36; with x swapped: nothing:401 d:322 ch:84 s:80 k:59
+fRos.105    hand 4 L0  xoltedy        sign 1 of 7, word 1 of 1; with x swapped: nothing:6 d:1
+fRos.122    hand 4 Cc  xdar           sign 1 of 4, word 17 of 34; with x swapped: nothing:322 o:24 ch:24 sh:10 l:5
+f94r.7      hand 3 P0  xockhhy        sign 1 of 5, word 8 of 10; with x swapped: nothing:2 sh:1
+f104r.34    hand 3 P0  cholxy         sign 4 of 5, word 11 of 11; with x swapped: nothing:17 d:11 k:4 f:1
+f105r.31    hand 3 P0  shx            sign 2 of 2, word 3 of 13; with x swapped: o:125 y:98 e:26 nothing:21 d:9
+f105v.19    hand 3 P0  rokaix         sign 6 of 6, word 10 of 11; with x swapped: no word of the book
+f105v.27    hand 3 P0  arxor          sign 3 of 5, word 2 of 11; with x swapped: nothing:6
+f106v.30    hand 3 P0  oeesysarx      sign 9 of 9, word 4 of 9; with x swapped: no word of the book
+f107r.32    hand 3 P0  salxar         sign 4 of 6, word 1 of 10; with x swapped: t:1 nothing:1
+f108r.1     hand 3 P0  todaihx        sign 7 of 7, word 5 of 11; with x swapped: no word of the book
+f108v.6     hand 3 P0  kedarxy        sign 6 of 7, word 10 of 10; with x swapped: no word of the book
+f111r.21    hand 3 P0  ox             sign 2 of 2, word 6 of 19; with x swapped: l:561 r:390 nothing:188 s:33 m:22
+f111r.25    hand 3 P0  oxar           sign 2 of 4, word 11 of 14; with x swapped: t:152 k:140 d:24 l:17 nothing:13
+f113v.28    hand 3 P0  oihox          sign 5 of 5, word 5 of 12; with x swapped: no word of the book
+f115v.19    hand 3 P0  lxor           sign 2 of 4, word 3 of 10; with x swapped: nothing:39 ch:4 k:3 sh:2 l:1
+f115v.19    hand 3 P0  xoiin          sign 1 of 4, word 4 of 10; with x swapped: nothing:36 s:19 ch:13 d:12 sh:6

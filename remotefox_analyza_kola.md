@@ -1385,6 +1385,20 @@ U `v`, `o d` a `sh` si slova odpovídají křížem. Slovo před značkami v prv
 
 Čím se to potvrdit nedá: počty toho, co v textu stojí po čem. Ty popisují výstup šifrování.
 
+**`x` v knize: 33krát, a pokaždé jako znak navíc** (otázka RemoteFox, 12. 10. 2026: „Co to vypovídá o šifře; z nějakého důvodu to tahá `x` extrémně málo.“ `v` podle něj písmeno není; `x` ano, je to extrémně specifický znak, u kterého ruka neujede.)
+
+- **Mimo list s kolem stojí `x` 33krát ze 168 143 znaků.** Pro srovnání `m` 1 057krát, `f` 417krát, `v` jednou. Ruka 1 ho nepíše ani jednou; ruka 3 14krát, ruka 4 9krát (všech devět na růžicích), ruka 2 5krát a ruka 5 5krát, všech pět na f66r (tři ve sloupci znaků, `axor` a `chxar` v řádcích).
+- **Slovo bez něj je skoro vždy běžné slovo.** `xor` je `or`, `xol` `ol`, `xar` `ar`, `dxar` `dar`, `chxar` `char`, `lxor` `lor`, `xoiin` `oiin`, `cholxy` `choly`. Jeden znak, na jehož místě by `x` stálo, není: záměnou vyjde běžné slovo jednou s `l`, jindy s `t`, `k`, `d` nebo `ch`.
+- **Stojí těsně před koncem na `o` nebo `a`:** u 17 z 21 míst, kde za ním ve slově něco je (`or`, `ol`, `ar`, `oiin`). Ve sloupci f66r stojí vedle tří slov s `ol`.
+- **Kde ve slově:** podle přepisu 11krát uvnitř, 10krát na začátku (před holým `or`, `ol`, `ar`), 8krát na konci a 4krát samo (tři z toho jsou znaky sloupce f66r).
+- **Chodí v hloučcích:** f46r třikrát, f55r.8 dvakrát v jednom řádku, f115v.19 ve dvou slovech vedle sebe (`lxor xoiin`), růžice devětkrát.
+
+Jak to čtu (hypotéza): `x` není písmeno slova, je to značka navíc. Řada pak nejsou samá písmena. Část jejích míst se píše pořád (`o`, `y`, `d`, `l`, `r`, `k`, `t`), část nikdy (`v`, 169 až 172), a `x` leží mezi nimi: značka, která se obvykle nepíše. Šifra ho tedy netahá málo; v běžném chodu ho nepíše vůbec a 33krát ho někdo vypsal. Čtené jako inverze by to byla místa, kde se pravidlo neprovedlo. Co kniha píše jinde na místě `x`: nic, `ch`, `sh`, `d` nebo `s` (`or` 390krát, `chor` 211krát, `shor` 96krát, `dor` 68krát, `sor` 51krát).
+
+Co nesedí: osm slov má `x` na konci (`chepchx`, `shx`, `ox` a další), kde za ním nic nestojí. A proč ho nepíše ruka 1, které přepis připisuje kolo, nevím.
+
+Skript `data/kolo_jako_navod_2026-10-10/hlavni/x_in_the_book.py`, výpis `x_in_the_book_run.txt` tamtéž (všech 33 míst s lokusem).
+
 ## List naproti kolu: f66r
 
 ![List f66r, druhá půlka archu s kolem](images/teorie/f66r_sken.jpg)
@@ -1450,6 +1464,8 @@ Ty dva listy k sobě tedy patří nejen pergamenem, ale i obsahem: f66 vypadá j
 ### Sloupec slov jde po čtvrtém prstenci
 
 > ?? **RemoteFox, hypotéza:** Nalevo je nějaké slovo, napravo od něj dvě nebo tři varianty. Nějak se to na kolo musí matchovat. Možná je to „nastav jedno kolo tak, že je na něm `y` a `o` srovnaný“; co je pak `rary`, nevím, možná střídání kvadrantů. Možná jsou to části těch slov.
+
+[toggle] Podrobnosti: sloupec slov položený na čtvrtý prstenec, co sedí a co ne
 
 Všechno, co stojí v řadě na kole, jsem posouvala proti všemu, co stojí v řadě na listu. Nejlíp sedí tohle: patnáct slov sloupce proti patnácti položkám čtvrtého prstence za sebou, čteným proti směru hodin.
 
