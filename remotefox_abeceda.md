@@ -36,7 +36,6 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 | `c` | ![c](images/abeceda/c.png) | 133 | 132 | – | – | – | – | – |
 | `cfh` | ![cfh](images/abeceda/cfh.png) | 74 | 74 | – | – | – | – | – |
 | `x` | ![x](images/abeceda/x.png) | 40 | 40 | 6 | – | značka 1× | značka 2× | 3× |
-| `b` | ![b](images/abeceda/b.png) | 15 | 15 | – | – | – | – | – |
 | `v` | ![v](images/abeceda/v.png) | 11 | 11 | 5, 10 | značka 2×; v `vs` | značka 1×; v `vo` | značka 1× | – |
 | `z` | ![z](images/abeceda/z.png) | 9 | 9 | – | – | – | – | – |
 | `u` | ![u](images/abeceda/u.png) | 8 | 8 | – | – | – | – | – |
@@ -47,7 +46,7 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 | `172` | ![172](images/abeceda/172.png) | 0 | 0 | 17 | – | značka 1× | – | 2× |
 | `air` | – | 0 | 0 | – | – | – | – | 1× |
 
-Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaždé `e` ([oddíl `h`](#h)). `I`, které přepis píše jednou v knize a čtyřikrát na kole, je `c`, a to je `e`. Není v ní ani `g`: přepis ho píše 150krát a je to lehce zkreslené `m` ([oddíl `g`](#g)). A `j`, které přepis píše 13krát, je `d`, párkrát `l` ([oddíl](#b-j-u-z)).
+Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaždé `e` ([oddíl `h`](#h)). `I`, které přepis píše jednou v knize a čtyřikrát na kole, je `c`, a to je `e`. Není v ní ani `g`: přepis ho píše 150krát a je to lehce zkreslené `m` ([oddíl `g`](#g)). A `j`, které přepis píše 13krát, je `d`, párkrát `l`, a `b`, které píše 15krát, je koncovka `-in` ([oddíl](#b-j-u-z)).
 
 Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 
@@ -60,7 +59,13 @@ Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 
 ## `b`, `j`, `u`, `z`
 
-Osm až patnáct výskytů v celé knize, na kole nikde. Nejspíš znaky, které přepis dal ojedinělým tvarům; `b`, `u` a `z` jsou neprohlížené.
+Osm až patnáct výskytů v celé knize, na kole nikde. Nejspíš znaky, které přepis dal ojedinělým tvarům; `u` a `z` jsou neprohlížené.
+
+> !! **RemoteFox (12. 10. 2026): `b` je prostě `-in`.** Znak to není a v tabulce nestojí.
+
+![Čtrnáct řádků, kde přepis píše b, narovnaných ze skenu; červená čárka je odhad místa podle pořadí písmen](images/teorie/b_v_textu.jpg)
+
+Přepis píše `b` patnáctkrát, pokaždé na konci slova za dvěma nebo třemi `e` (`oleeeb`, `cheeb`, `qokeeeb`). Čtrnáct řádků má rámeček a je na obrázku (na f88r.11 rámeček končí před slovem), f83r.10 rámeček nemá.
 
 > !! **RemoteFox (12. 10. 2026): `j` je ve všech případech buď `d` (většina), nebo `l`.** Znak to není a v tabulce nestojí.
 
