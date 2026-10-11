@@ -98,7 +98,7 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 ### Vysoký znak a lavice
 
 - **`p` proti `f`:** `qo{p/f}(ch)y` proti `qopchy` (řádek 11).
-- **Který vysoký znak stojí v lavici:** `(ch)(cth)y` proti `chckhy` (poslední slovo řádku 3).
+- **`t` proti `k`, v lavici:** `(ch)(cth)y` proti `chckhy` (poslední slovo řádku 3). RemoteFox (11. 10. 2026): `t` a `k` se mu pletou, na listu jsou skoro stejné. V řádku 4 tak napsal `qokedal` a po srovnání to opravil na `qotedal`, jak čte ZL. Tenhle rozdíl je tatáž dvojice a je stejně slabý; rozhodne ho sken.
 - **`ch` proti `sh`:** `qok(sh)edy` proti `qokchedy` (řádek 11).
 - **Lavice, nebo dvě `e`, nebo `a`:** `ok{ee/(ch)}y` proti `okeey` (řádek 9) a `k{a/(ch)}ody` proti `kchody` (řádek 8).
 - **Kolik je `e`:** `qokeody` proti `qokeeody` (první slovo řádku 5). ZL má v řádku 10 vzácný znak `{ckhh}` ve slově `ch{ckhh}y`; RemoteFox tam čte obyčejné `(ckh)` a za ním `e`, tedy `(ch)(ckh)ey`.
