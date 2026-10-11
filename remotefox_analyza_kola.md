@@ -1385,19 +1385,35 @@ U `v`, `o d` a `sh` si slova odpovídají křížem. Slovo před značkami v prv
 
 Čím se to potvrdit nedá: počty toho, co v textu stojí po čem. Ty popisují výstup šifrování.
 
-**`x` v knize: 33krát, a pokaždé jako znak navíc** (otázka RemoteFox, 12. 10. 2026: „Co to vypovídá o šifře; z nějakého důvodu to tahá `x` extrémně málo.“ `v` podle něj písmeno není; `x` ano, je to extrémně specifický znak, u kterého ruka neujede.)
+**`x` v knize: 33krát; ve slovech stojí jako obyčejný znak, skoro vždy před `o` nebo `a`, a každá ruka s ním zachází jinak** (otázka RemoteFox, 12. 10. 2026: „Co to vypovídá o šifře; z nějakého důvodu to tahá `x` extrémně málo.“ `v` podle něj písmeno není; `x` ano, je to extrémně specifický znak, u kterého ruka neujede, a na místech, která prošel, stojí opravdu uprostřed slov.)
 
-- **Mimo list s kolem stojí `x` 33krát ze 168 143 znaků.** Pro srovnání `m` 1 057krát, `f` 417krát, `v` jednou. Ruka 1 ho nepíše ani jednou; ruka 3 14krát, ruka 4 9krát (všech devět na růžicích), ruka 2 5krát a ruka 5 5krát, všech pět na f66r (tři ve sloupci znaků, `axor` a `chxar` v řádcích).
-- **Slovo bez něj je skoro vždy běžné slovo.** `xor` je `or`, `xol` `ol`, `xar` `ar`, `dxar` `dar`, `chxar` `char`, `lxor` `lor`, `xoiin` `oiin`, `cholxy` `choly`. Jeden znak, na jehož místě by `x` stálo, není: záměnou vyjde běžné slovo jednou s `l`, jindy s `t`, `k`, `d` nebo `ch`.
-- **Stojí těsně před koncem na `o` nebo `a`:** u 17 z 21 míst, kde za ním ve slově něco je (`or`, `ol`, `ar`, `oiin`). Ve sloupci f66r stojí vedle tří slov s `ol`.
-- **Kde ve slově:** podle přepisu 11krát uvnitř, 10krát na začátku (před holým `or`, `ol`, `ar`), 8krát na konci a 4krát samo (tři z toho jsou znaky sloupce f66r).
-- **Chodí v hloučcích:** f46r třikrát, f55r.8 dvakrát v jednom řádku, f115v.19 ve dvou slovech vedle sebe (`lxor xoiin`), růžice devětkrát.
+| znak | kolikrát | bez něj zbyde slovo knihy | za ním `o` nebo `a` | z toho rukou 1 |
+|---|---|---|---|---|
+| `x` | 33 | 62 % | 82 % | 0 % |
+| `s` | 2 777 | 74 % | 66 % | 35 % |
+| `d` | 13 098 | 81 % | 37 % | 23 % |
+| `k` | 10 126 | 68 % | 39 % | 21 % |
+| `t` | 6 029 | 67 % | 40 % | 25 % |
+| `p` | 1 449 | 66 % | 32 % | 20 % |
+| `f` | 417 | 61 % | 36 % | 23 % |
+| `m` | 1 057 | 52 % | 34 % | 30 % |
 
-Jak to čtu (hypotéza): `x` není písmeno slova, je to značka navíc. Řada pak nejsou samá písmena. Část jejích míst se píše pořád (`o`, `y`, `d`, `l`, `r`, `k`, `t`), část nikdy (`v`, 169 až 172), a `x` leží mezi nimi: značka, která se obvykle nepíše. Šifra ho tedy netahá málo; v běžném chodu ho nepíše vůbec a 33krát ho někdo vypsal. Čtené jako inverze by to byla místa, kde se pravidlo neprovedlo. Co kniha píše jinde na místě `x`: nic, `ch`, `sh`, `d` nebo `s` (`or` 390krát, `chor` 211krát, `shor` 96krát, `dor` 68krát, `sor` 51krát).
+- **Ve slově stojí jako obyčejný znak.** Podle přepisu 10krát první, 11krát uvnitř, 8krát poslední a 4krát samo. Když se ze slova vyjme, zbyde slovo knihy u 18 míst z 29, stejně často jako u `f`, `p`, `t` nebo `k`. Znak vkládaný do hotových slov by stál jinde: místa mezi znaky slov vypadají jinak než místa `x` (z 2 000 tahů po 29 takových místech nebyl žádný tak daleko jako `x`).
+- **Za ním stojí `o` nebo `a`.** U 17 míst z 21 uvnitř slova (`xor`, `xar`, `xol`), a když `x` slovo končí, začíná `o` nebo `a` další slovo u 6 ze 7 (`shx ar`, `rokaix am`, `oihox arash`). Dohromady 23 z 28, ať přepis mezeru píše, nebo ne. Z ostatních znaků je mu nejblíž `q` (98 %, vždy `o`) a `s` (66 %).
+- **Co stojí před ním, nemá obdobu.** Začátek slova 10krát, `l` 4krát, `ch`, `r` a `o` po třech, `sh` dvakrát. Okolím z obou stran se `x` nepodobá žádnému z 18 znaků, se kterými jsem ho srovnala, ani žádné z 98 dvojic sousedních znaků, které kniha píše stokrát a víc. Jen tím, co následuje, se nedá odlišit od `s`.
+- **Každá ruka s ním zachází jinak.** Ruka 1 ho nenapsala ani jednou na svých 112 stránkách (čtvrtina znaků knihy), a přepis jí připisuje list s kolem, kde `x` stojí sedmkrát. Ruka 3 ho píše 14krát na 11 ze svých 33 stránek, rozhozeně jako z rozdání (dvojic na jedné stránce 3, rozdání uvnitř ruky dá 3,55). Ruka 4 devětkrát a všechno na růžicích (36 dvojic proti 1,85). Ruka 5 pětkrát a všechno na f66r, z toho třikrát ve sloupci znaků. Ruka 2 pětkrát na dvou stránkách ze 46 (f46r, f55r). Na jednom řádku stojí `x` dvakrát na třech místech, a to plyne už z toho, na kterých stránkách je (stránky samy dají 2,0 takové dvojice).
+- **Ve sloupci f66r patří ke slovům `ykeol`, `doly` a `qolsa`** (podle přepisu RemoteFox z papíru). Jsou to právě ta tři slova sloupce z patnácti, ve kterých je `ol`. Viděno až po faktu; tři a tři z patnácti se takhle kryjí v jednom rozdání ze 455.
 
-Co nesedí: osm slov má `x` na konci (`chepchx`, `shx`, `ox` a další), kde za ním nic nestojí. A proč ho nepíše ruka 1, které přepis připisuje kolo, nevím.
+Co to říká o šifře (dvě čtení, rozhodnuté není žádné):
 
-Skript `data/kolo_jako_navod_2026-10-10/hlavni/x_in_the_book.py`, výpis `x_in_the_book_run.txt` tamtéž (všech 33 míst s lokusem).
+1. **`x` je řádný znak, který šifra vydává zřídka, a ne všem rukám.** Sedí: ve slovech stojí jako jiné znaky a má své pravidlo (před `o` a `a`); ruka 3 ho píše stálým malým tempem, jednou na necelé čtyři tisíce znaků. Plyne z toho, že řada na kole není seznam znaků, které vycházejí stejně často (`x` v ní má místo v každé ze čtyř kopií jako `d`, a kniha píše `d` 13 098krát), a že ruce nepsaly z jedné tabulky stejně: ruka 1 by při tempu ruky 3 měla `x` jedenáctkrát a nemá ho. Nesedí: růžice, kde je ho na jednom listu devět.
+2. **Čtené jako inverze: `x` je strana pravidla, která se nahrazuje, a v knize zůstalo tam, kde se nenahradilo.** Sedí: na pomůcce je běžný a v knize skoro není, stejně jako `v` a 169 až 172; ruka 1 nahradila vždy; u ruky 3 je rozhozený tak, jak by byla občasná opomenutí. Nesedí: růžice (devět na jednom listu opomenutí není) a to, že místa `x` nevypadají jako místa žádného znaku ani dvojice, takže náhradu z nich vyčíst nejde. Zbývá náhrada, která mění i souseda, je delší než dva znaky, nebo vzniká i z něčeho jiného.
+
+Další pohled: růžice (devět `x`, čtyři v popiscích a pět v kruzích; jedno stojí mezi jednotlivými znaky, `s y o d esha x k r` na fRos.62). A sedm míst, kde `x` stojí hned za `l` nebo `r`, tedy za znakem, kterým slova končí (`lxor`, `salxar`, `cholxy`, `opalxy`, `arxor`, `kedarxy`, `oeesysarx`): je před `x` na skenu mezera?
+
+Meze: 33 míst je málo; při prahu 5 % projde ve srovnání okolí jeden znak z osmnácti i náhodou.
+
+Skripty `data/kolo_jako_navod_2026-10-10/hlavni/x_against_other_signs.py` (srovnání s ostatními znaky, výpis `x_against_other_signs_run.txt`) a `x_in_the_book.py` (všech 33 míst s lokusem, výpis `x_in_the_book_run.txt`).
 
 ## List naproti kolu: f66r
 
