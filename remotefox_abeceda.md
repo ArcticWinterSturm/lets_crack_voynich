@@ -6,50 +6,50 @@ Naše teorie o abecedě, znak po znaku. Co na kole stojí a co ne, kde přepis �
 
 ## Tabulka
 
-Jeden řádek na znak EVA. *V knize* je počet glyfů v celém přepisu (všechny lokusy, slova s `?` vynechaná; lavice, vysoký znak v lavici a běh čárek jsou jeden glyf) a počet slov, ve kterých znak stojí. *Řada* jsou místa 1 až 17 v [řadě sedmnácti](remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti), *prstence* říkají, jestli znak stojí sám jako značka a ve kterých slovech stojí uvnitř; *sloupec f66r* je [sloupec znaků před řádky](remotefox_analyza_kola.md#cislovane-znaky-na-listu-a-na-kole) na listu naproti (jeho znak 195 je počítaný jako 172). Řádky `I`, `iiii` a `air` dole jsou zvláštnosti přepisu, ne znaky abecedy: `I` píše přepis jednou v knize a čtyřikrát na kole (čteme `e`), `air` stojí ve sloupci f66r jako jedna položka. Ve třetím prstenci stojí 169 ještě jednou, ve dvojici, kterou přepis čte `vo` a my `v` a 169; v tabulce je pod `v`.
+Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku ze skenů, stejné jako na abecedě k tisku. *V knize* je počet glyfů v celém přepisu (všechny lokusy, slova s `?` vynechaná; lavice, vysoký znak v lavici a běh čárek jsou jeden glyf) a počet slov, ve kterých znak stojí. *Řada* jsou místa 1 až 17 v [řadě sedmnácti](remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti), *prstence* říkají, jestli znak stojí sám jako značka a ve kterých slovech stojí uvnitř; *sloupec f66r* je [sloupec znaků před řádky](remotefox_analyza_kola.md#cislovane-znaky-na-listu-a-na-kole) na listu naproti (jeho znak 195 je počítaný jako 172). Řádky `I`, `iiii` a `air` dole jsou zvláštnosti přepisu, ne znaky abecedy: `I` píše přepis jednou v knize a čtyřikrát na kole (čteme `e`), `air` stojí ve sloupci f66r jako jedna položka. Ve třetím prstenci stojí 169 ještě jednou, ve dvojici, kterou přepis čte `vo` a my `v` a 169; v tabulce je pod `v`.
 
-| znak | v knize: tokenů | slov s ním | řada (místa 1 až 17) | prstenec 1 | prstenec 3 | prstenec 4 | sloupec f66r |
-|---|---|---|---|---|---|---|---|
-| `a` | 14715 | 13971 | – | značka 1×; v `saly`, `ar`, `rkedam`, `sar`, `ddal`, `daiir` a 11 dalších | v `daiin`, `dkedar`, `aros`, `chedaiin`, `deeodal`, `kedar` a 5 dalších | v `aiin`, `ar`, `dar`, `teodar`, `otodal` | – |
-| `b` | 15 | 15 | – | – | – | – | – |
-| `c` | 133 | 132 | – | – | – | – | – |
-| `d` | 13141 | 12652 | 3 | značka 2×; v `defo`, `rkedam`, `ddal`, `daiir`, `dshdy`, `dkals` a 4 dalších | značka 1×; v `daiin`, `okeeod`, `dkedar`, `chedaiin`, `deeodal`, `kedar` a 3 dalších | značka 2×; v `dar`, `teodar`, `otodal`, `oteeody` | 4× |
-| `e` | 20313 | 14442 | 16 | v `soeos`, `okees`, `soefchees`, `okey`, `defo`, `rkedam` a 4 dalších | v `otey`, `ofchey`, `shes`, `okeeod`, `lkeeol`, `dkedar` a 4 dalších | značka 1×; v `teodar`, `sheky`, `oteeody` | 1× |
-| `f` | 426 | 424 | 9 | značka 1×; v `soefchees`, `defo`, `ofol` | v `ofchey`, `yf` | značka 1× | 4× |
-| `g` | 150 | 150 | – | – | – | – | – |
-| `h` | 231 | 219 | – | – | – | – | – |
-| `i` | 2591 | 2579 | – | – | – | – | – |
-| `ii` | 4373 | 4372 | – | v `daiir`, `opaiin`, `saiin` | v `daiin`, `chedaiin`, `daiin`, `aiin` | v `aiin` | – |
-| `iii` | 182 | 182 | – | – | – | – | – |
-| `j` | 13 | 12 | – | – | – | – | – |
-| `k` | 10152 | 10067 | 7 | značka 1×; v `okees`, `okey`, `rkedam`, `dkals`, `karody`, `okeey` a 4 dalších | značka 1×; v `okeeod`, `lkeeol`, `dkedar`, `kedar` | značka 1×; v `sheky` | – |
-| `l` | 10609 | 10049 | 2 | značka 2×; v `saly`, `ofol`, `ddal`, `dkals`, `dal`, `okal` a 2 dalších | značka 1×; v `lkeeol`, `deeodal`, `dal`, `otal` | značka 5×; v `otodal` | 1× |
-| `m` | 1064 | 1056 | 8 | značka 1×; v `rkedam`, `daram` | – | značka 1× | – |
-| `n` | 6153 | 6151 | – | v `opaiin`, `saiin` | v `daiin`, `chedaiin`, `daiin`, `aiin` | v `aiin` | – |
-| `o` | 25481 | 22065 | 1 | značka 4×; v `soeos`, `okees`, `soefchees`, `sos`, `okey`, `defo` a 9 dalších | značka 2×; v `otey`, `ofchey`, `okeeod`, `lkeeol`, `aros`, `deeodal` a 4 dalších | značka 2×; v `teodar`, `otodal`, `oteeody` | 5× |
-| `p` | 1454 | 1444 | – | v `pchchy`, `opaiin` | – | – | 1× |
-| `q` | 5417 | 5415 | – | v `qokar` | – | – | – |
-| `r` | 7558 | 7280 | 4, 12 | značka 2×; v `ar`, `rkedam`, `sar`, `daiir`, `karody`, `daram` a 2 dalších | v `dkedar`, `aros`, `tchor`, `kedar`, `daro` | značka 3×; v `ar`, `dar`, `teodar` | 1× |
-| `s` | 2797 | 2725 | – | značka 1×; v `saly`, `soeos`, `vs`, `okees`, `soefchees`, `sos` a 4 dalších | značka 1×; v `shes`, `aros` | značka 3× | 2× |
-| `t` | 6046 | 6002 | 11 | v `yty`, `otey`, `oty` | v `otey`, `eeety`, `tchor`, `otal` | značka 1×; v `teodar`, `otodal`, `oteeody` | 2× |
-| `u` | 8 | 8 | – | – | – | – | – |
-| `v` | 11 | 11 | 5, 10 | značka 2×; v `vs` | značka 1×; v `vo` | značka 1× | – |
-| `x` | 40 | 40 | 6 | – | značka 1× | značka 2× | 3× |
-| `y` | 17833 | 16821 | 15 | značka 1×; v `saly`, `okey`, `yty`, `otey`, `dshdy`, `oty` a 4 dalších | značka 1×; v `otey`, `ofchey`, `yf`, `eeety` | značka 3×; v `sheky`, `oteeody` | 4× |
-| `z` | 9 | 9 | – | – | – | – | – |
-| `ch` | 11031 | 10703 | – | v `soefchees`, `pchchy` | v `ofchey`, `chedaiin`, `tchor` | – | – |
-| `sh` | 4517 | 4480 | – | značka 1×; v `dshdy`, `shkeal`, `sher` | značka 1×; v `shes` | v `sheky` | 2× |
-| `cth` | 918 | 917 | – | – | – | – | – |
-| `ckh` | 897 | 895 | – | – | – | – | – |
-| `cph` | 211 | 211 | – | – | – | – | – |
-| `cfh` | 74 | 74 | – | – | – | – | – |
-| `169` | 0 | 0 | 10 | – | – | – | 1× |
-| `170` | 0 | 0 | 13 | – | – | značka 1× | – |
-| `171` | 0 | 0 | 14 | – | – | značka 1× | – |
-| `172` | 0 | 0 | 17 | – | značka 1× | – | 2× |
-| `I` | 1 | 1 | – | – | – | – | – |
-| `air` | 0 | 0 | – | – | – | – | 1× |
-| `iiii` | 1 | 1 | – | – | – | – | – |
+| znak | ukázka | v knize: tokenů | slov s ním | řada (místa 1 až 17) | prstenec 1 | prstenec 3 | prstenec 4 | sloupec f66r |
+|---|---|---|---|---|---|---|---|---|
+| `o` | ![o](images/abeceda/o.png) | 25481 | 22065 | 1 | značka 4×; v `soeos`, `okees`, `soefchees`, `sos`, `okey`, `defo` a 9 dalších | značka 2×; v `otey`, `ofchey`, `okeeod`, `lkeeol`, `aros`, `deeodal` a 4 dalších | značka 2×; v `teodar`, `otodal`, `oteeody` | 5× |
+| `e` | ![e](images/abeceda/e.png) | 20313 | 14442 | 16 | v `soeos`, `okees`, `soefchees`, `okey`, `defo`, `rkedam` a 4 dalších | v `otey`, `ofchey`, `shes`, `okeeod`, `lkeeol`, `dkedar` a 4 dalších | značka 1×; v `teodar`, `sheky`, `oteeody` | 1× |
+| `y` | ![y](images/abeceda/y.png) | 17833 | 16821 | 15 | značka 1×; v `saly`, `okey`, `yty`, `otey`, `dshdy`, `oty` a 4 dalších | značka 1×; v `otey`, `ofchey`, `yf`, `eeety` | značka 3×; v `sheky`, `oteeody` | 4× |
+| `a` | ![a](images/abeceda/a.png) | 14715 | 13971 | – | značka 1×; v `saly`, `ar`, `rkedam`, `sar`, `ddal`, `daiir` a 11 dalších | v `daiin`, `dkedar`, `aros`, `chedaiin`, `deeodal`, `kedar` a 5 dalších | v `aiin`, `ar`, `dar`, `teodar`, `otodal` | – |
+| `d` | ![d](images/abeceda/d.png) | 13141 | 12652 | 3 | značka 2×; v `defo`, `rkedam`, `ddal`, `daiir`, `dshdy`, `dkals` a 4 dalších | značka 1×; v `daiin`, `okeeod`, `dkedar`, `chedaiin`, `deeodal`, `kedar` a 3 dalších | značka 2×; v `dar`, `teodar`, `otodal`, `oteeody` | 4× |
+| `ch` | ![ch](images/abeceda/ch.png) | 11031 | 10703 | – | v `soefchees`, `pchchy` | v `ofchey`, `chedaiin`, `tchor` | – | – |
+| `l` | ![l](images/abeceda/l.png) | 10609 | 10049 | 2 | značka 2×; v `saly`, `ofol`, `ddal`, `dkals`, `dal`, `okal` a 2 dalších | značka 1×; v `lkeeol`, `deeodal`, `dal`, `otal` | značka 5×; v `otodal` | 1× |
+| `k` | ![k](images/abeceda/k.png) | 10152 | 10067 | 7 | značka 1×; v `okees`, `okey`, `rkedam`, `dkals`, `karody`, `okeey` a 4 dalších | značka 1×; v `okeeod`, `lkeeol`, `dkedar`, `kedar` | značka 1×; v `sheky` | – |
+| `r` | ![r](images/abeceda/r.png) | 7558 | 7280 | 4, 12 | značka 2×; v `ar`, `rkedam`, `sar`, `daiir`, `karody`, `daram` a 2 dalších | v `dkedar`, `aros`, `tchor`, `kedar`, `daro` | značka 3×; v `ar`, `dar`, `teodar` | 1× |
+| `n` | ![n](images/abeceda/n.png) | 6153 | 6151 | – | v `opaiin`, `saiin` | v `daiin`, `chedaiin`, `daiin`, `aiin` | v `aiin` | – |
+| `t` | ![t](images/abeceda/t.png) | 6046 | 6002 | 11 | v `yty`, `otey`, `oty` | v `otey`, `eeety`, `tchor`, `otal` | značka 1×; v `teodar`, `otodal`, `oteeody` | 2× |
+| `q` | ![q](images/abeceda/q.png) | 5417 | 5415 | – | v `qokar` | – | – | – |
+| `sh` | ![sh](images/abeceda/sh.png) | 4517 | 4480 | – | značka 1×; v `dshdy`, `shkeal`, `sher` | značka 1×; v `shes` | v `sheky` | 2× |
+| `ii` | ![ii](images/abeceda/ii.png) | 4373 | 4372 | – | v `daiir`, `opaiin`, `saiin` | v `daiin`, `chedaiin`, `daiin`, `aiin` | v `aiin` | – |
+| `s` | ![s](images/abeceda/s.png) | 2797 | 2725 | – | značka 1×; v `saly`, `soeos`, `vs`, `okees`, `soefchees`, `sos` a 4 dalších | značka 1×; v `shes`, `aros` | značka 3× | 2× |
+| `i` | ![i](images/abeceda/i.png) | 2591 | 2579 | – | – | – | – | – |
+| `p` | ![p](images/abeceda/p.png) | 1454 | 1444 | – | v `pchchy`, `opaiin` | – | – | 1× |
+| `m` | ![m](images/abeceda/m.png) | 1064 | 1056 | 8 | značka 1×; v `rkedam`, `daram` | – | značka 1× | – |
+| `cth` | ![cth](images/abeceda/cth.png) | 918 | 917 | – | – | – | – | – |
+| `ckh` | ![ckh](images/abeceda/ckh.png) | 897 | 895 | – | – | – | – | – |
+| `f` | ![f](images/abeceda/f.png) | 426 | 424 | 9 | značka 1×; v `soefchees`, `defo`, `ofol` | v `ofchey`, `yf` | značka 1× | 4× |
+| `h` | ![h](images/abeceda/h.png) | 231 | 219 | – | – | – | – | – |
+| `cph` | ![cph](images/abeceda/cph.png) | 211 | 211 | – | – | – | – | – |
+| `iii` | ![iii](images/abeceda/iii.png) | 182 | 182 | – | – | – | – | – |
+| `g` | ![g](images/abeceda/g.png) | 150 | 150 | – | – | – | – | – |
+| `c` | ![c](images/abeceda/c.png) | 133 | 132 | – | – | – | – | – |
+| `cfh` | ![cfh](images/abeceda/cfh.png) | 74 | 74 | – | – | – | – | – |
+| `x` | ![x](images/abeceda/x.png) | 40 | 40 | 6 | – | značka 1× | značka 2× | 3× |
+| `b` | ![b](images/abeceda/b.png) | 15 | 15 | – | – | – | – | – |
+| `j` | ![j](images/abeceda/j.png) | 13 | 12 | – | – | – | – | – |
+| `v` | ![v](images/abeceda/v.png) | 11 | 11 | 5, 10 | značka 2×; v `vs` | značka 1×; v `vo` | značka 1× | – |
+| `z` | ![z](images/abeceda/z.png) | 9 | 9 | – | – | – | – | – |
+| `u` | ![u](images/abeceda/u.png) | 8 | 8 | – | – | – | – | – |
+| `I` | – | 1 | 1 | – | – | – | – | – |
+| `iiii` | – | 1 | 1 | – | – | – | – | – |
+| `169` | ![169](images/abeceda/169.png) | 0 | 0 | 10 | – | – | – | 1× |
+| `170` | ![170](images/abeceda/170.png) | 0 | 0 | 13 | – | – | značka 1× | – |
+| `171` | ![171](images/abeceda/171.png) | 0 | 0 | 14 | – | – | značka 1× | – |
+| `172` | ![172](images/abeceda/172.png) | 0 | 0 | 17 | – | značka 1× | – | 2× |
+| `air` | – | 0 | 0 | – | – | – | – | 1× |
 
 Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 

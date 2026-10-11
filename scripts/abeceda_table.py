@@ -11,10 +11,14 @@ Wheel    f57v_reading.joined(turntable.ring_items()): for every ring the items i
          (ring 2) gives the places 1 to 17 (the first quarter; the four quarters are read the same).
 Column   f66r_figure.read_rows()["znak"]: how many rows of the column of signs are the sign.
 
+Sample   The samples of the sign cut from the scans, the same as on the printable alphabet
+         (alphabet_sheet.samples_of_signs), laid side by side ENLARGED times into ../images/abeceda/<sign>.png.
+Order    By the count in the book, the most written first; signs of the same count in the order of ORDER.
+
 No null: a table for the eye.
 
 Run from data/:
-PYTHONPATH=../scripts uv run --project .. --with quickjs --with cairosvg python ../scripts/abeceda_table.py > abeceda_table_run.txt
+PYTHONPATH=../scripts uv run --project .. --with quickjs --with potracer --with cairosvg python ../scripts/abeceda_table.py > abeceda_table_run.txt
 """
 
 from __future__ import annotations
@@ -24,15 +28,21 @@ from collections import Counter
 from collections import defaultdict
 from pathlib import Path
 
+from PIL import Image
+
 import f57v_reading as reading
 import f57v_turntable as turntable
 import f66r_figure as leaf
+import alphabet_sheet as sheet
 from lines import GLYPHS
 from q_marker import read_lines
 
 TOKEN = re.compile(r"@\d+;|c[ktpf]h|ch|sh|i+|.")
 ORDER = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "ii", "iii", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "x", "y", "z", "ch", "sh", "cth", "ckh", "cph", "cfh", "169", "170", "171", "172"]
 QUARTER = 17
+SAMPLES = Path("../images/abeceda")
+ENLARGED = 2
+BETWEEN = 6
 
 
 def glyphs_of(word: str) -> list[str]:
@@ -70,13 +80,15 @@ def main() -> None:
 
     seen = set(tokens) | set(row_places) | set(alone) | set(inside) | set(column)
     order = ORDER + sorted(g for g in seen if g not in ORDER)
+    order = sorted((glyph for glyph in order if glyph in seen), key=lambda glyph: -tokens.get(glyph, 0))
+    samples = saved_samples()
     print()
-    print("| znak | v knize: tokenů | slov s ním | řada (místa 1 až 17) | prstenec 1 | prstenec 3 | prstenec 4 | sloupec f66r |")
-    print("|---|---|---|---|---|---|---|---|")
+    print("| znak | ukázka | v knize: tokenů | slov s ním | řada (místa 1 až 17) | prstenec 1 | prstenec 3 | prstenec 4 | sloupec f66r |")
+    print("|---|---|---|---|---|---|---|---|---|")
     for glyph in order:
         if glyph not in seen:
             continue
-        cells = [f"`{glyph}`", str(tokens.get(glyph, 0)), str(words.get(glyph, 0))]
+        cells = [f"`{glyph}`", f"![{glyph}](images/abeceda/{samples[glyph]})" if glyph in samples else "–", str(tokens.get(glyph, 0)), str(words.get(glyph, 0))]
         cells.append(", ".join(str(p) for p in row_places.get(glyph, [])) or "–")
         for name in ("prstenec1", "prstenec3", "prstenec4"):
             marks = alone[glyph].get(name, [])
@@ -92,6 +104,30 @@ def main() -> None:
         print("| " + " | ".join(cells) + " |")
     print()
     print(f"tokens in book: {sum(tokens.values())}, words: {sum(words.values())} glyph-word pairs")
+
+
+def saved_samples() -> dict[str, str]:
+    """
+    Writes one picture per sign, its samples side by side on white, and returns the name of the file by sign.
+    """
+    SAMPLES.mkdir(exist_ok=True)
+    names = {}
+    for sign, those in sheet.samples_of_signs().items():
+        tiles = [Image.fromarray(sheet.trimmed(sample).colour).convert("RGB") for sample in those]
+        if not tiles:
+            continue
+
+        tiles = [tile.resize((tile.width * ENLARGED, tile.height * ENLARGED), Image.LANCZOS) for tile in tiles]
+        strip = Image.new("RGB", (sum(tile.width for tile in tiles) + BETWEEN * (len(tiles) - 1), max(tile.height for tile in tiles)), "white")
+        across = 0
+        for tile in tiles:
+            strip.paste(tile, (across, (strip.height - tile.height) // 2))
+            across += tile.width + BETWEEN
+
+        names[sign] = f"{sign}.png"
+        strip.save(SAMPLES / names[sign])
+
+    return names
 
 
 if __name__ == "__main__":
