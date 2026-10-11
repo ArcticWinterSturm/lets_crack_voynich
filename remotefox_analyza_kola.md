@@ -1417,6 +1417,8 @@ Skripty `data/kolo_jako_navod_2026-10-10/hlavni/x_against_other_signs.py` (srovn
 
 ## Šifrovací teorie
 
+### Využití `x`
+
 > ?? **RemoteFox, otázka:** Proč je `x` v ciphertextu tak málo?
 
 ## List naproti kolu: f66r
