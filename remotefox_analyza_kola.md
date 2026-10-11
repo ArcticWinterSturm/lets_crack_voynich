@@ -1415,6 +1415,10 @@ Meze: 33 míst je málo; při prahu 5 % projde ve srovnání okolí jeden znak z
 
 Skripty `data/kolo_jako_navod_2026-10-10/hlavni/x_against_other_signs.py` (srovnání s ostatními znaky, výpis `x_against_other_signs_run.txt`) a `x_in_the_book.py` (všech 33 míst s lokusem, výpis `x_in_the_book_run.txt`).
 
+## Šifrovací teorie
+
+> ?? **RemoteFox, otázka:** Proč je `x` v ciphertextu tak málo?
+
 ## List naproti kolu: f66r
 
 ![List f66r, druhá půlka archu s kolem](images/teorie/f66r_sken.jpg)
