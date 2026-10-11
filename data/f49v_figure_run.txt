@@ -22,7 +22,7 @@
 | f49v.40 | 7 | 41 | 29 | 26 | oaiin chy daiin chol chaiin kshardy chokchy |
 | f49v.42 | 8 | 38 | 12 | 29 | qokeaiin cheo chor choteey kcheol dain cho daisin |
 | f49v.44 | 9 | 37 | 11 | 34 | chokaiin cho dls chariin daiin chain dy chetcho dy |
-| f49v.46 | 9 | 34 | 15 | 49 | oaiin cheky 243 cho rchseesy kchor sol chctho s |
+| f49v.46 | 9 | 34 | 18 | 31 | oaiin cheky r cho rchseesy kchor sol chctho s |
 | f49v.48 | 6 | 39 | 40 | 26 | qotcheol chey chor chokaly chor,dal chaiin,d |
 | f49v.50 | 6 | 37 | 36 | 29 | chol chor ches chkalchy chokeeoky chokoran |
 | f49v.52 | 4 | 18 | 23 | 20 | ykchokeo r cheey daiin |
@@ -38,19 +38,19 @@ k    chotchy chodaiin dan
 s    qoteees cheo daiin,dol
 p    ochor sheeod ksheo,dl
 o    q'oksho,daiin shckhy,dar
-192  dchol cthol daiin choky
+r    dchol cthol daiin choky
 y    ochokeey ckhey daiin dain chokag
 e    qokeol,chokeeody otol kcho,s chol daiin
 140  fchochor shol tchol opcheodal dchsy chotchy
-164  dcho d chol chokchodaiin chokchy tchol okchokol
+r    dcho d chol chokchodaiin chokchy tchol okchokol
 p    tchotchey chokeeodol rcheey otchodar dcho dchog
 o    shocho oaiin sheo choty
-192  qotcho cheol chol,s cho,chcthey dcheol chotchody
+r    qotcho cheol chol,s cho,chcthey dcheol chotchody
 y    chokeo sho cheor cheokchet chor daiin,dy daiin qokg
 e    oaiin chy daiin chol chaiin kshardy chokchy
 140  qokeaiin cheo chor choteey kcheol dain cho daisin
 d    chokaiin cho dls chariin daiin chain dy chetcho dy
-y    oaiin cheky 243 cho rchseesy kchor sol chctho s
+y    oaiin cheky r cho rchseesy kchor sol chctho s
 e    qotcheol chey chor chokaly chor,dal chaiin,d
 k    chol chor ches chkalchy chokeeoky chokoran
 y    ykchokeo r cheey daiin

@@ -1637,11 +1637,11 @@ Třetí místo v knize, kde stojí něco jako klíč: [sken f49v](data/scans/f49
 
 ![List f49v](images/teorie/f49v_sken.jpg)
 
-Tentýž list se čtením v latince: znak sloupce vlevo od něj červeně, znaky psané číslem fialově, v textu nad každým slovem modře, jako na obrázcích kola a listu f66r. Číslice 1 až 5 na okraji popsané nejsou, jsou vidět vedle druhého až šestého znaku (`o` `r` `y` `e` `140`). Kde které slovo na řádku stojí, hledal skript z inkoustu stejně jako na f66r (`scripts/f49v_figure.py`, výpis `data/f49v_figure_run.txt`).
+Tentýž list se čtením v latince: znak sloupce vlevo od něj červeně, znaky psané číslem fialově, v textu nad každým slovem modře, jako na obrázcích kola a listu f66r. Číslice 1 až 5 na okraji popsané nejsou, jsou vidět vedle druhého až šestého znaku (`o` `r` `y` `e` `140`). Tři znaky, které přepis píše číslem, čteme `r` (RemoteFox, 12. 10. 2026): 192 a 164 ve sloupci a 243 v řádku `oaiin cheky r cho …`. Kde které slovo na řádku stojí, hledal skript z inkoustu stejně jako na f66r (`scripts/f49v_figure.py`, výpis `data/f49v_figure_run.txt`).
 
 ![List f49v se čtením v latince u každého znaku sloupce a nad každým slovem](images/teorie/f49v_sken_s_prepisem.jpg)
 
-Přepis jako čistý text, ve dvou sloupcích: znak sloupce, řádek textu. Čísla jsou znaky, pro které přepis nemá písmeno: 140 je malý oblouček `ɔ`, 192 druhý tvar `r` (na kole dvanácté místo, `r?`), 164 a 243 stojí jednou. Čárka je nejistá mezera, mezera za `dcheol` a podobně je místo, kde řádek přerušuje kresba.
+Přepis jako čistý text, ve dvou sloupcích: znak sloupce, řádek textu. Číslo 140 je malý oblouček `ɔ`, pro který přepis nemá písmeno. Kde přepis píše 192, 164 a 243, stojí `r`: ve sloupci u řádků 11, 15 a 18 a jako třetí slovo řádku 23. Čárka je nejistá mezera, mezera za `dcheol` a podobně je místo, kde řádek přerušuje kresba.
 
 ```
 f    kshor shol cphokchol chcfhhy
@@ -1654,19 +1654,19 @@ k    chotchy chodaiin dan
 s    qoteees cheo daiin,dol
 p    ochor sheeod ksheo,dl
 o    q'oksho,daiin shckhy,dar
-192  dchol cthol daiin choky
+r    dchol cthol daiin choky
 y    ochokeey ckhey daiin dain chokag
 e    qokeol,chokeeody otol kcho,s chol daiin
 140  fchochor shol tchol opcheodal dchsy chotchy
-164  dcho d chol chokchodaiin chokchy tchol okchokol
+r    dcho d chol chokchodaiin chokchy tchol okchokol
 p    tchotchey chokeeodol rcheey otchodar dcho dchog
 o    shocho oaiin sheo choty
-192  qotcho cheol chol,s cho,chcthey dcheol chotchody
+r    qotcho cheol chol,s cho,chcthey dcheol chotchody
 y    chokeo sho cheor cheokchet chor daiin,dy daiin qokg
 e    oaiin chy daiin chol chaiin kshardy chokchy
 140  qokeaiin cheo chor choteey kcheol dain cho daisin
 d    chokaiin cho dls chariin daiin chain dy chetcho dy
-y    oaiin cheky 243 cho rchseesy kchor sol chctho s
+y    oaiin cheky r cho rchseesy kchor sol chctho s
 e    qotcheol chey chor chokaly chor,dal chaiin,d
 k    chol chor ches chkalchy chokeeoky chokoran
 y    ykchokeo r cheey daiin
@@ -1674,11 +1674,11 @@ y    ykchokeo r cheey daiin
 
 ### Co na něm stojí
 
-1. **Jediný sloupec v knize, kde se nějaká řada opakuje celá.** Znaky jdou `f o r y e ɔ`, pak `k s`, pak `p o 2 y e ɔ`, 164, `p o 2 y e ɔ`, `d y e k y`: šestice třikrát, poprvé s `f` a prvním tvarem `r`, podruhé a potřetí s `p` a druhým tvarem `r` („2“, 192). Proti zamíchání p 0,001; sloupec f66r ani značky na f76r, f75v a f69r nic neopakují ([značky nastavení](docs/pozorovani/znacky_nastaveni.md#verdikt)).
+1. **Jediný sloupec v knize, kde se nějaká řada opakuje celá.** Znaky jdou `f o r y e ɔ`, pak `k s`, pak `p o r y e ɔ`, `r`, `p o r y e ɔ`, `d y e k y`: šestice třikrát, poprvé s `f`, podruhé a potřetí s `p`. Přepis píše `r` druhé a třetí šestice číslem 192 (tvar „2“) a `r` mezi nimi číslem 164; RemoteFox čte všechna tři jako `r` (12. 10. 2026). Proti zamíchání p 0,001; sloupec f66r ani značky na f76r, f75v a f69r nic neopakují ([značky nastavení](docs/pozorovani/znacky_nastaveni.md#verdikt)).
 2. **Číslice 1 až 5** stojí u druhého až šestého znaku první šestice (`o r y e ɔ`). Tvary jako foliace (otevřená čtyřka, pětka s praporkem), tah o čtvrtinu tenčí než sloupec; kdo a kdy je psal, nerozhodnuto ([číslice](docs/pozorovani/cisla.md#2-cislice-1-az-5), [výřez](docs/pozorovani/rada_znacek.md#f49v-proti-kruhu-spolecne-tvary-ano-poradi-ne)).
 3. **S kolem má sloupec společné tvary, ne pořadí.** `p`/`f` (9. místo řady), `o` (1.), `r` (4.), druhý tvar `r` (12.), `y` (15.), `k` (7.), `d` (3.). Nejpevnější spojení: kolo má na 4. a 12. místě dva různé tvary `r` a sloupec používá oba a rozlišuje je stejně. Pořadí nic nedokládá: s tím, co je jisté, dá tak dobrou shodu 46 % všech pořadí šestice.
 4. **`e` sloupce je obyčejné `e` textu,** ne znak šestnáctého místa; oblouček `ɔ` (140) na kole protějšek nemá, není to 172 (tři výskyty jsou tři různé tvary). Dřívější „7 z 20 000“ platilo jen pro ztotožnění, která na skenu neobstála ([zápis](docs/pozorovani/rada_znacek.md#f49v-proti-kruhu-spolecne-tvary-ano-poradi-ne)).
-5. **Ani jeden ze čtyř číslovaných znaků kola tu není** (169 až 172); místo nich má sloupec vlastní tři (140, 192, 164). Na f66r jsou 169 a 172. f49v se tedy ke kolu váže jen přes obyčejná písmena.
+5. **Ani jeden ze čtyř číslovaných znaků kola tu není** (169 až 172); sloupec má vlastní oblouček 140; 192 a 164, které přepis vede číslem, čteme `r`. Na f66r jsou 169 a 172. f49v se tedy ke kolu váže jen přes obyčejná písmena.
 6. **Proti sloupci f66r** ([tabulka po znacích](remotefox_abeceda.md#tabulka)): oba sloupce mají `o`, `y`, `d`, `s`, `f`/`p`, `r`, `e`; f49v má navíc `k`, f66r navíc `l`, `t`, `x`, `sh`, `air`. Z řady sedmnácti chybí oběma zároveň `v`, `m`, 170 a 171.
 
 Podrobně: [řada značek](docs/pozorovani/rada_znacek.md#tri-mista), [značky nastavení](docs/pozorovani/znacky_nastaveni.md), literatura o řadách jako klíčích ([f57v v literatuře](docs/reserse/f57v_literatura.md)).

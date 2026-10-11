@@ -14,8 +14,10 @@ Where     Where the sign of the column stands, where the text of a line starts a
 Shown     The picture with the readings is cut to the text (SHOWN) and kept at the size of the scan, so the
           letters can be read; the whole leaf is on the picture of the scan alone.
 Reading   data/ZL3b-n.txt: the loci of f49v, the sign before a line (locus type L) and the line (type P); of an
-          uncertain reading the first is taken, an uncertain space (a comma) stays inside the label, a break for the drawing (<->) is a space, a rare sign
-          shows its number (140 is the small arc, 192 the second shape of r, 164 and 243 stand once each).
+          uncertain reading the first is taken, an uncertain space (a comma) stays inside the label, a break
+          for the drawing (<->) is a space. Three signs the transliteration writes by a number are read r
+          (READ; RemoteFox, 12 Oct 2026): 192 and 164 in the column, 243 in the line f49v.46. Only 140, the
+          small arc, keeps its number.
 Text      The leaf as plain text in two columns, sign and line, is printed for the page.
 
 No null: a picture for the eye.
@@ -44,6 +46,7 @@ LEAF = "f49v"
 SHOWN_WIDE = 1800
 SHOWN = (640, 400, 2780, 2800)
 SIGN_GAP = 10
+READ = {"192": "r", "164": "r", "243": "r"}
 ENDS = {"f49v.18": 1680}
 # locus: left edge and height of the sign of the column, start and height of the text of the line
 PLACES = {
@@ -125,7 +128,7 @@ def loci() -> list[tuple[str, str, list[str]]]:
         locus = re.match(rf"<({LEAF}\.\d+),[^A-Za-z]*([A-Za-z])[^>]*>\s+(.*)", raw)
         if locus:
             text = re.sub(r"\[([^:\]]*):[^\]]*\]", r"\1", re.sub(r"<[^>]*>", "", locus[3].replace("<->", ".")))
-            text = re.sub(r"@(\d+);", r"\1", text).replace("{", "").replace("}", "")
+            text = re.sub(r"@(\d+);", lambda sign: READ.get(sign[1], sign[1]), text).replace("{", "").replace("}", "")
             found.append((locus[1], locus[2], [word for word in text.strip().split(".") if word]))
     return found
 

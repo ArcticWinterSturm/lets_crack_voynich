@@ -12,7 +12,7 @@ Hotové věci jsou hned níž.
 
 ## 12. 10. 2026
 
-- **Obrázek listu f49v se čtením v latince je překreslený** ([analýza kola](remotefox_analyza_kola.md#list-f49v-sloupec-pred-radky-a-v-nem-rada-peti)). RemoteFox: písmena na něm lítala sem tam. Znak sloupce stál u pozdějších číslic na okraji místo u svého znaku a část slov o slovo vedle, protože skript bral začátek řádku z rámečků, které začínají pokaždé jinde. Poloha znaku a začátek řádku jsou teď u všech 26 řádků odečtené ze skenu ručně, sklon řádku se měří z inkoustu a obrázek je oříznutý na text v rozlišení skenu, takže se písmena dají číst. → `scripts/f49v_figure.py`, `data/f49v_figure_run.txt`, `images/teorie/f49v_sken_s_prepisem.jpg`
+- **Obrázek listu f49v se čtením v latince je překreslený** ([analýza kola](remotefox_analyza_kola.md#list-f49v-sloupec-pred-radky-a-v-nem-rada-peti)). RemoteFox: písmena na něm lítala sem tam. Znak sloupce stál u pozdějších číslic na okraji místo u svého znaku a část slov o slovo vedle, protože skript bral začátek řádku z rámečků, které začínají pokaždé jinde. Poloha znaku a začátek řádku jsou teď u všech 26 řádků odečtené ze skenu ručně, sklon řádku se měří z inkoustu a obrázek je oříznutý na text v rozlišení skenu, takže se písmena dají číst. Znaky, které přepis píše 192, 164 a 243, čte RemoteFox `r`: na obrázku, v přepisu pod ním i ve výčtu sloupce stojí `r`. → `scripts/f49v_figure.py`, `data/f49v_figure_run.txt`, `images/teorie/f49v_sken_s_prepisem.jpg`
 
 ## 11. 10. 2026
 
