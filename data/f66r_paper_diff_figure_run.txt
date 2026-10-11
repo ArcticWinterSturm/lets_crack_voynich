@@ -13,7 +13,6 @@
   f66r.60  place 5: qopchy           across 1248 to 1429, height 1028; ZL qopchy; RF qo{p/f}(ch)y
   f66r.58  place 8: okeey            across 1739 to 1873, height 897; ZL okeey; RF ok{ee/(ch)}y
   f66r.57  place 3: kchody           across 743 to 904, height 811; ZL kchody; RF k{a/(ch)}ody
-  f66r.54  place 1: qokeeody         across 359 to 594, height 617; ZL qokeeody; RF qokeody
   f66r.59  place 6: chckhhy          across 1788 to 2037, height 969; ZL ch{ckhh}y; RF (ch)(ckh)ey
   f66r.52  place 3: cthdy            across 803 to 937, height 486; ZL cthdy; RF (cth)dy, vypadá jako etedy
   f66r.53  place 6: chcpheor         across 1245 to 1540, height 551; ZL chcpheor; RF (ch)(cph)eor, jako (ch)epeeor

@@ -17,7 +17,7 @@ sals    s     yk(sh)edy      (ch)ady     (cth)dy         qokees      (ch)eeo    
 # note: wtf is cth, "(cth)dy" looks more like "etedy"
 # note: wtf is cph, "(ch)(cph)eor" looks more like "(ch)epeeor"
 
-qor     y     qokeody        qokeody     qokeody         qokar       (sh)eky       qokeeody   okedy         kodary
+qor     y     qokeeody       qokeody     qokeody         qokar       (sh)eky       qokeeody   okedy         kodary
         d     ykeeody        (ch)oekeey  okeody          (ch)ekeody  qokeey        dyky        (ch)(cth)o   rotaiin
         o     d(sh)eol       okaiin      (sh)eodaiin
 
@@ -84,7 +84,7 @@ raral   p     daiin        (sh)ey           qoteoly      raiin        (sh)eedy  
 
 ## Čím se liší od přepisu ZL
 
-Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 15 slov v 11 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
+Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 14 slov v 10 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
 
 ### Háček: `r` proti `s`
 
@@ -103,7 +103,7 @@ Výřezy ze skenu, třikrát zvětšené. Pod každým modře čtení ZL a červ
 
 - **`p` proti `f`:** `qo{p/f}(ch)y` proti `qopchy` (řádek 11).
 - **Lavice, nebo dvě `e`, nebo `a`:** `ok{ee/(ch)}y` proti `okeey` (řádek 9) a `k{a/(ch)}ody` proti `kchody` (řádek 8).
-- **Kolik je `e`:** `qokeody` proti `qokeeody` (první slovo řádku 5). ZL má v řádku 10 vzácný znak `{ckhh}` ve slově `ch{ckhh}y`; RemoteFox tam čte obyčejné `(ckh)` a za ním `e`, tedy `(ch)(ckh)ey`.
+- **Vzácný znak, nebo `e`:** ZL má v řádku 10 vzácný znak `{ckhh}` ve slově `ch{ckhh}y`; RemoteFox tam čte obyčejné `(ckh)` a za ním `e`, tedy `(ch)(ckh)ey`.
 - **Poznámky v přepisu o celém tvaru:** `(cth)dy` mu vypadá jako `etedy` a `(ch)(cph)eor` jako `(ch)epeeor`. To je čtení, ve kterém je lavice dvojice `e` a vysoký znak stojí mezi nimi ([vysoký znak v lavici jako složenina](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina)).
 - **Znak v řádku 13, který ZL neumí zapsat** (`{i'h}`, mezi `akar` a `y`), čte jako `(sh)`. Pod řádkem je druhá možnost: `akar`, `(sh)` a `y` jako tři slova.
 

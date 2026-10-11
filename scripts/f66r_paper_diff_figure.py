@@ -56,7 +56,6 @@ PICTURES = {
         ("f66r.60", 5, 1, "qopchy", "qo{p/f}(ch)y"),
         ("f66r.58", 8, 1, "okeey", "ok{ee/(ch)}y"),
         ("f66r.57", 3, 1, "kchody", "k{a/(ch)}ody"),
-        ("f66r.54", 1, 1, "qokeeody", "qokeody"),
         ("f66r.59", 6, 1, "ch{ckhh}y", "(ch)(ckh)ey"),
         ("f66r.52", 3, 1, "cthdy", "(cth)dy, vypadá jako etedy"),
         ("f66r.53", 6, 1, "chcpheor", "(ch)(cph)eor, jako (ch)epeeor"),
