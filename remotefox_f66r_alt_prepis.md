@@ -98,10 +98,9 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 ### Vysoký znak a lavice
 
 - **`p` proti `f`:** `qo{p/f}(ch)y` proti `qopchy` (řádek 11).
-- **`t` proti `k` rozdíl nedělá.** RemoteFox (11. 10. 2026): `t` a `k` se mu pletou, na listu jsou skoro stejné. Na dvou místech je napsal obráceně než ZL (`qokedal` v řádku 4, `(ch)(cth)y` na konci řádku 3) a po srovnání obě opravil na čtení ZL, `qotedal` a `(ch)(ckh)y`.
 - **Lavice, nebo dvě `e`, nebo `a`:** `ok{ee/(ch)}y` proti `okeey` (řádek 9) a `k{a/(ch)}ody` proti `kchody` (řádek 8).
 - **Kolik je `e`:** `qokeody` proti `qokeeody` (první slovo řádku 5). ZL má v řádku 10 vzácný znak `{ckhh}` ve slově `ch{ckhh}y`; RemoteFox tam čte obyčejné `(ckh)` a za ním `e`, tedy `(ch)(ckh)ey`.
-- **Poznámky v přepisu říkají totéž o celém tvaru:** `(cth)dy` mu vypadá jako `etedy` a `(ch)(cph)eor` jako `(ch)epeeor`. To je čtení, ve kterém je lavice dvojice `e` a vysoký znak stojí mezi nimi ([vysoký znak v lavici jako složenina](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina)).
+- **Poznámky v přepisu o celém tvaru:** `(cth)dy` mu vypadá jako `etedy` a `(ch)(cph)eor` jako `(ch)epeeor`. To je čtení, ve kterém je lavice dvojice `e` a vysoký znak stojí mezi nimi ([vysoký znak v lavici jako složenina](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina)).
 - **Znak v řádku 13, který ZL neumí zapsat** (`{i'h}`, mezi `akar` a `y`), čte jako `(sh)`. Pod řádkem je druhá možnost: `akar`, `(sh)` a `y` jako tři slova.
 
 ### Samohlásky
