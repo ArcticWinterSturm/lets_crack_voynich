@@ -58,11 +58,7 @@ Tenhle projekt rukopis neluští. Měří, co text dělá, a vyškrtává, co to
 
 Znaků, které se běžně opakují, je asi dvacet až pětadvacet. Nepodobají se žádné známé abecedě, i když jednotlivé tvary připomínají latinské zkratky a číslice té doby. Píše se zleva doprava, v řádcích, se slovy oddělenými mezerou. Mezera ale není všude stejně pevná: krátké kusy jako `l`, `ol`, `r` nebo `ar` se píšou jednou zvlášť a jindy dohromady s dalším slovem (viz [přepis](#prepis)).
 
-Úplný přehled znaků a písmen, kterými je zapisuje přepis. Nahoře 22 běžných znaků, pod nimi všechno ostatní: lavice s vepsaným `f`, vzácná písmena, běhy čárek a čtyři číslované znaky z kola. Každý výřez je ze skenu rukopisu; u vzácných znaků stojí pod písmenem, kolikrát je v celém přepisu.
-
-![všechny znaky rukopisu a jejich písmena v přepisu](images/pismo/abeceda_uplna.png)
-
-Totéž k tisku na jednu stránku A4: [tabulka písma jako PDF](images/pismo/abeceda_k_tisku.pdf). U každého znaku stojí jeho písmeno, černá kresba (obtažená první ukázka, aby tabulka šla tisknout černobíle), dvě až tři ukázky ze skenů a kolikrát je znak v celém přepisu. Měřítko je v celé tabulce jedno, takže je vidět, jak jsou znaky proti sobě vysoké. Kresby bledých vzácných znaků (`cfh`, `b`, `u`, `z`) jsou hrubé; u nich platí ukázka vedle.
+Přehled znaků a písmen, kterými je zapisuje přepis, k tisku na jednu stránku A4: [tabulka písma jako PDF](images/pismo/abeceda_k_tisku.pdf). U každého znaku stojí jeho písmeno, černá kresba (obtažená první ukázka, aby tabulka šla tisknout černobíle), dvě až tři ukázky ze skenů a kolikrát je znak v celém přepisu. Měřítko je v celé tabulce jedno, takže je vidět, jak jsou znaky proti sobě vysoké. Kresby bledých vzácných znaků (`cfh`, `b`, `u`, `z`) jsou hrubé; u nich platí ukázka vedle.
 
 ![tabulka písma k tisku](images/pismo/abeceda_k_tisku.png)
 
