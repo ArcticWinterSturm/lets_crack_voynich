@@ -1236,6 +1236,31 @@ Podrobně: pokusy 18 až 20 na [pracovní stránce](remotefox_analyza_spojeni_do
 
 **Soubory:** `scripts/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`, `scripts/f57v_empty_bands.py`, `data/f57v_empty_bands_run.txt`, `scripts/f57v_empty_bands_figure.py`
 
+### Čtvrtý prstenec je to, co se otáčí, a u něj se začíná
+
+> ?? **RemoteFox, hypotéza (11. 10. 2026):** „Spodek, kruh 4, je to, co se otáčí a kde se začíná (nevím, jestli u šifrování, nebo dešifrování). Proto je tam jednou a kruh 2 je tam 4×.“
+>
+> „Je to kruh, proto se s tím točí nebo hraje hra. Jinak by to byla tabulka jak na protější straně. Tabulky očividně znají.“
+
+Co k tomu na stránkách už stojí (nic z toho není nové měření):
+
+- **Čtvrtý prstenec má znaky řady jednou, řada je na kole čtyřikrát.** Z 17 míst řady má čtvrtý prstenec znak patnácti (chybí 169 a 172); čtyři kopie řady se liší jen devátým místem (`f`, `f`, `p`, `p`). Ať se čtvrtý prstenec otočí kamkoli, má nad sebou celou řadu.
+- **Žádný ze čtyř postupů [pokusu 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit) neuměl říct, proč je řada čtyřikrát.** Tohle čtení to říká.
+- **Čára začátku čtvrtým prstencem nakreslená nejde.** Je vedená přes první prstenec, řadu a třetí prstenec ([Čtyři čtvrtiny a čára na začátku](#ctyri-ctvrtiny-a-cara-na-zacatku)). Čtvrtý prstenec má u toho místa `o` (před čárou) a hned za ním zobáček `v`.
+- **Znaky bloku na listu f66r možná říkají polohu čtvrtého prstence proti řadě.** Při otočení o 107,8° stojí `y` čtvrtého prstence pod `o` řady a zároveň `o` pod `y`; stejně to vyjde u všech šesti bloků, kde to jde zkusit ([pokus 24](remotefox_analyza_spojeni_dokumentu.md#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol)).
+- **Dosud se točilo jinak.** Pokusy otáčely třetím prstencem nebo vnitřním kolem vcelku (třetí a čtvrtý prstenec se středem, [Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)). Jestli se s čtvrtým prstencem točí i třetí a střed, tahle hypotéza neříká.
+
+### Substituční pravidla jako inverze: co bylo nahrazeno, v textu není
+
+> ?? **RemoteFox (11. 10. 2026):** „Ty substituční pravidla máme blbě, ten druhý thread hledal zas generátor. On hledal, co je v textu, my hledáme inverzi. Co bylo substituováno, proto v textu už není. A jsou to páry, ne jeden znak nikdy.“
+
+Co z toho plyne pro čtení kola (důsledky, ne měření):
+
+- **Čtení z oddílu [Značky a slovo jako příklad pravidla](#znacky-a-slovo-jako-priklad-pravidla) jde směrem generátoru.** Říká, který začátek text píše po kterém konci, tedy co v textu je. Pokusy 26 a 27 ho vzaly jako dané. Z každé skupiny značek navíc bere jen poslední značku; pro první se role nenašla v žádném ze sedmi zkoušených čtení.
+- **V opačném směru má pravidlo dvě strany a jedna z nich v textu není.** Hledat se má to, co na kole stojí a kniha to nepíše.
+- **Co takového na kole je** (z oddílů výš): znaky, kterými kniha nepíše (`v`, 169, 170, 171, 172); 24 slov kola, která kniha jinde nemá, a ta stojí u skupin značek (hned před skupinou 12krát z 21, hned za ní 9krát z 21; [Čím je psané kolo samo](#cim-je-psane-kolo-samo), tam vedené jako slabý nález); tvary s `d` a `r` před vysokým znakem (`dkals`, `dkedar`, `rkedam`).
+- **Skupiny značek, jak je čteme:** dvojice `o d` (dvakrát), `s y` (dvakrát), `l m`, `f o`, `a r`, `v r`, `o k`, `l o`; dvojznaky psané dohromady `vs`, `ar`, `yf`, `vo`; trojice `d o l`; a samostatně `sh` (dvakrát), `k`, `x`, 172 a `v` u čáry začátku.
+
 ## List naproti kolu: f66r
 
 ![List f66r, druhá půlka archu s kolem](images/teorie/f66r_sken.jpg)
