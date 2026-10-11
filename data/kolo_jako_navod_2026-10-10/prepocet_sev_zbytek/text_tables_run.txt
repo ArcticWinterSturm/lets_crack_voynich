@@ -1,0 +1,150 @@
+===== B  what stands before a tall sign by the end of the word before (paragraphs, hands 1-3, as written)
+   after              nic     o    qo     y | qo of o+qo | words with one of the four | every start: 
+   y                  17%   29%   50%    5% |   63%      |  5584 | all 5887: {'qo': 2770, 'o': 1594, 'nic': 947, 'y': 273, 'l': 269, 'd': 14, 'q': 9, 's': 8, 'r': 3}
+   d                   6%   34%   46%   14% |   58%      |   155 | all 166: {'qo': 72, 'o': 52, 'y': 22, 'nic': 9, 'l': 9, 'd': 1, 's': 1}
+   o                  61%   12%   20%    7% |   62%      |   287 | all 340: {'nic': 174, 'qo': 58, 'l': 50, 'o': 35, 'y': 20, 's': 1, 'r': 1, 'd': 1}
+   line start         25%   19%   36%   20% |   65%      |  1093 | all 1103: {'qo': 394, 'nic': 277, 'y': 214, 'o': 208, 'l': 5, 's': 2, 'd': 2, 'q': 1}
+   l                  35%   36%   23%    6% |   39%      |  1313 | all 1398: {'o': 474, 'nic': 453, 'qo': 304, 'y': 82, 'l': 77, 's': 3, 'd': 3, 'q': 1, 'r': 1}
+   n                   4%   63%   21%   12% |   25%      |  1424 | all 1453: {'o': 894, 'qo': 301, 'y': 165, 'nic': 64, 'l': 20, 'q': 5, 's': 2, 'd': 2}
+   r                   9%   59%   18%   13% |   23%      |  1039 | all 1061: {'o': 616, 'qo': 189, 'y': 139, 'nic': 95, 'l': 20, 'd': 1, 'q': 1}
+   s                   7%   54%   16%   23% |   23%      |   136 | all 142: {'o': 74, 'y': 31, 'qo': 22, 'nic': 9, 'l': 4, 'q': 2}
+   m                   6%   58%   23%   12% |   29%      |    77 | all 77: {'o': 45, 'qo': 18, 'y': 9, 'nic': 5}
+   paragraph start    93%    3%    4%    0% |   56%      |   623 | all 625: {'nic': 577, 'qo': 24, 'o': 19, 'y': 3, 'q': 1, 'l': 1}
+   all rows: 12357 words; other ends: -e 30, -k 14, -sh 10, -ch 9, -a 9, -t 9, -g 6, -p 4, -b 3, -x 3, -i 2, -cth 2, -j 1, -ii 1, -f 1, -u 1
+
+===== C  by the tall sign (paragraphs, hands 1-3)
+   k: nic 17%, o 30%, qo 45%, y 7%  (6494 words with one of the four; every start 6943: {'qo': 2939, 'o': 1941, 'nic': 1134, 'y': 480, 'l': 398, 'q': 19, 'd': 16, 's': 13, 'r': 3})
+   t: nic 22%, o 43%, qo 25%, y 10%  (4123 words with one of the four; every start 4163: {'o': 1768, 'qo': 1035, 'nic': 903, 'y': 417, 'l': 33, 'd': 5, 's': 1, 'r': 1})
+   p: nic 50%, o 29%, qo 16%, y 6%  (1008 words with one of the four; every start 1030: {'nic': 504, 'o': 290, 'qo': 157, 'y': 57, 'l': 15, 'd': 3, 's': 2, 'q': 1, 'r': 1})
+   f: nic 48%, o 27%, qo 17%, y 8%  (209 words with one of the four; every start 221: {'nic': 101, 'o': 56, 'qo': 36, 'y': 16, 'l': 10, 's': 1, 'q': 1})
+   after -y before k: nic 15%, o 22%, qo 60%, y 4% (3331)
+   after -y before t: nic 18%, o 39%, qo 36%, y 6% (1812)
+   word second       : qo of o+qo 54% (722)
+   word 3.           : qo of o+qo 57% (984)
+   word 4.           : qo of o+qo 53% (1045)
+   word 5.           : qo of o+qo 52% (988)
+   word 6.           : qo of o+qo 49% (877)
+   word 7.           : qo of o+qo 47% (808)
+   word 8.           : qo of o+qo 46% (725)
+   word 9.           : qo of o+qo 45% (574)
+   word tenth and on : qo of o+qo 39% (854)
+   word last         : qo of o+qo 38% (740)
+
+===== D  circles and rays without f57v, labels
+   after -y before k t p f : o 293 (75%), nic 39 (10%), y 27 (7%), qo 26 (7%), d 3 (1%)  | 390 pairs, 385 with one of the four
+   after -y before k t only: o 277 (75%), nic 38 (10%), y 27 (7%), qo 25 (7%), d 2 (1%)  | 370 pairs, 367 with one of the four
+   after -d before k t p f : o 10 (91%), nic 1 (9%)  | 11 pairs, 11 with one of the four
+   after -d before k t only: o 10 (91%), nic 1 (9%)  | 11 pairs, 11 with one of the four
+   after -o before k t p f : nic 25 (50%), o 15 (30%), y 5 (10%), qo 5 (10%)  | 50 pairs, 50 with one of the four
+   after -o before k t only: nic 22 (48%), o 14 (30%), y 5 (11%), qo 5 (11%)  | 46 pairs, 46 with one of the four
+   after -l before k t p f : o 88 (77%), y 11 (10%), nic 9 (8%), qo 5 (4%), l 2 (2%)  | 115 pairs, 113 with one of the four
+   after -l before k t only: o 84 (76%), y 10 (9%), nic 9 (8%), qo 5 (5%), l 2 (2%)  | 110 pairs, 108 with one of the four
+   after -n before k t p f : o 84 (86%), y 9 (9%), qo 3 (3%), nic 2 (2%)  | 98 pairs, 98 with one of the four
+   after -n before k t only: o 81 (88%), y 8 (9%), qo 2 (2%), nic 1 (1%)  | 92 pairs, 92 with one of the four
+   after -r before k t p f : o 89 (79%), y 16 (14%), qo 5 (4%), nic 2 (2%)  | 112 pairs, 112 with one of the four
+   after -r before k t only: o 84 (79%), y 16 (15%), qo 4 (4%), nic 2 (2%)  | 106 pairs, 106 with one of the four
+   after -s before k t p f : o 53 (87%), y 4 (7%), qo 2 (3%), nic 2 (3%)  | 61 pairs, 61 with one of the four
+   after -s before k t only: o 48 (86%), y 4 (7%), qo 2 (4%), nic 2 (4%)  | 56 pairs, 56 with one of the four
+   after -m before k t p f : o 12 (100%)  | 12 pairs, 12 with one of the four
+   after -m before k t only: o 11 (100%)  | 11 pairs, 11 with one of the four
+   labels, first word: o 449 (80%), y 66 (12%), nic 31 (6%), qo 8 (1%), l 2 (0%), r 1 (0%)  | 560 words with a tall sign
+   circles, first word: o 49 (91%), nic 3 (6%), y 2 (4%)  | 54 words with a tall sign
+   rays, first word: o 57 (64%), y 22 (25%), nic 6 (7%), qo 3 (3%), d 1 (1%)  | 89 words with a tall sign
+   circles and rays, first word: o 106 (74%), y 24 (17%), nic 9 (6%), qo 3 (2%), d 1 (1%)  | 143 words with a tall sign
+   share of qo among nic, o, qo, y after -y before a tall sign, by hand and kind:
+      paragraphs hand 1: qo 29% of 1075  (of every start 28% of 1092; qo of o+qo 52%)
+      paragraphs hand 2: qo 57% of 2266  (of every start 56% of 2341; qo of o+qo 70%)
+      paragraphs hand 3: qo 52% of 2243  (of every start 47% of 2454; qo of o+qo 61%)
+      paragraphs hand 4: qo 25% of 55  (of every start 25% of 55; qo of o+qo 38%)
+      paragraphs hand 5: qo 34% of 195  (of every start 33% of 202; qo of o+qo 56%)
+      circles hand 4 zodiac (C): qo 4% of 176  (every start 177)
+      circles hand 4 zodiac (CR): qo 4% of 176  (every start 177)
+      circles hand 4 cosmology (C): qo 3% of 111  (every start 112)
+      circles hand 4 cosmology (CR): qo 3% of 124  (every start 126)
+      circles hand 4 astronomy (C): qo 7% of 46  (every start 46)
+      circles hand 4 astronomy (CR): qo 15% of 61  (every start 61)
+      circles hand 2 (C): qo 25% of 24  (every start 26)
+      circles hand 2 (CR): qo 25% of 24  (every start 26)
+      circles hand 4 (C): qo 4% of 333  (every start 335)
+      circles hand 4 (CR): qo 6% of 361  (every start 364)
+      circles all (C): qo 5% of 357  (every start 361)
+      circles all (CR): qo 7% of 385  (every start 390)
+      labels of more than one word, after -y: {'y': 3, 'o': 8, 'nic': 6}
+
+===== E  after which end stands what is before a tall sign (words inside lines, hands 1, 2, 3, 5)
+   any word: after -y 41%, after -n or -r 32%, after -l 16%, after -o 4% (29878)
+   o  : after -y 1646 (42%), -n or -r 1543 (39%), -n 23%, -r 16%, -l 493 (13%), -o 38 (1%)  | 3943 words
+   qo : after -y 2836 (74%), -n or -r 492 (13%), -n 8%, -r 5%, -l 312 (8%), -o 59 (2%)  | 3831 words
+   nic: after -y 994 (54%), -n or -r 161 (9%), -n 4%, -r 5%, -l 464 (25%), -o 176 (9%)  | 1853 words
+   l  : after -y 276 (60%), -n or -r 40 (9%), -n 4%, -r 4%, -l 78 (17%), -o 51 (11%)  | 459 words
+   d  : after -y 14 (61%), -n or -r 3 (13%), -n 9%, -r 4%, -l 4 (17%), -o 1 (4%)  | 23 words
+   r  : after -y 3 (60%), -n or -r 0 (0%), -n 0%, -r 0%, -l 1 (20%), -o 1 (20%)  | 5 words
+   y  : after -y 303 (38%), -n or -r 311 (39%), -n 21%, -r 18%, -l 87 (11%), -o 20 (2%)  | 802 words
+   s  : after -y 8 (53%), -n or -r 2 (13%), -n 13%, -r 0%, -l 3 (20%), -o 1 (7%)  | 15 words
+   q  : after -y 9 (47%), -n or -r 6 (32%), -n 26%, -r 5%, -l 1 (5%), -o 0 (0%)  | 19 words
+   d, r, l right before a tall sign in the whole book (every locus): ('d', 'kind C') 4, ('d', 'kind L') 1, ('d', 'kind P') 25, ('d', 'kind R') 2, ('d', 'whole book') 32, ('l', 'kind C') 4, ('l', 'kind L') 2, ('l', 'kind P') 477, ('l', 'whole book') 483, ('r', 'kind C') 1, ('r', 'kind L') 1, ('r', 'kind P') 5, ('r', 'whole book') 7
+
+===== first word of a line before a tall sign (hands 1-3; not the first line of a paragraph)
+   hands 123: qo 36%, nic 25%, y 19%, o 19%, l 0% of 1103 (among the four: qo 36% of 1093)
+      by the end of the line before: -y qo 37% of 423, -m qo 22% of 171, -n qo 41% of 170, -l qo 40% of 121, -r qo 37% of 91, -s qo 36% of 44
+      after a line ending in -m: 527 lines; the next begins with qo and a tall sign in 37 (7%), with qo at all in 45 (9%)
+   hands 1: qo 37%, o 26%, nic 20%, y 17% of 446 (among the four: qo 37% of 446)
+   hands 2: qo 44%, nic 29%, y 19%, o 8%, l 0% of 413 (among the four: qo 44% of 410)
+   hands 3: nic 28%, o 25%, y 24%, qo 19%, l 1% of 244 (among the four: qo 20% of 237)
+   hands 1235: qo 36%, nic 25%, y 20%, o 18%, l 1% of 1136 (among the four: qo 36% of 1125)
+      every line of hands 1-3 after the first of a paragraph: {'lines': 3201, 'begins qo': 474, 'tall': 1103, 'qo before tall': 394}
+   first word of a circle (loci C without f57v): {'circles': 80, 'begins qo': 0}
+
+===== cells of the table of paragraphs (hands 1-3, bucket, merged; FAKTA I90) the hypotheses quote
+   paragraphs after -y before a : d 756 (72%), s 166 (16%), nic 106 (10%), qo 16 (2%) | 1057
+   circles    after -y before a : d 65 (68%), s 17 (18%), nic 13 (14%), y 1 (1%) | 96
+   paragraphs after -o before a : d 187 (67%), nic 66 (24%), s 22 (8%), o 2 (1%) | 278
+   circles    after -o before a : d 14 (64%), nic 6 (27%), s 1 (5%), o 1 (5%) | 22
+   paragraphs after -l before a : d 377 (61%), nic 172 (28%), s 57 (9%), qo 8 (1%) | 618
+   circles    after -l before a : nic 35 (56%), d 21 (34%), s 4 (6%), o 2 (3%) | 62
+   paragraphs after -n before a : d 247 (49%), nic 214 (43%), s 26 (5%), o 7 (1%) | 501
+   circles    after -n before a : nic 9 (50%), d 5 (28%), s 4 (22%) | 18
+   paragraphs after -r before a : nic 905 (82%), d 154 (14%), s 25 (2%), o 11 (1%) | 1099
+   circles    after -r before a : nic 107 (84%), d 18 (14%), o 2 (2%) | 127
+   paragraphs after -s before a : nic 158 (87%), d 15 (8%), o 4 (2%), s 4 (2%) | 181
+   circles    after -s before a : nic 59 (94%), s 2 (3%), y 1 (2%), d 1 (2%) | 63
+   paragraphs after -y before ch: nic 1982 (93%), d 65 (3%), s 39 (2%), y 15 (1%) | 2128
+   circles    after -y before ch: nic 222 (94%), d 8 (3%), o 3 (1%), y 1 (0%) | 235
+   paragraphs after -y before e : qo 66 (43%), q 37 (24%), o 17 (11%), nic 17 (11%) | 152
+   circles    after -y before e : nic 6 (38%), o 5 (31%), qo 2 (12%), s 2 (12%) | 16
+   paragraphs after -y before k : qo 2621 (51%), o 1435 (28%), nic 825 (16%), y 235 (5%) | 5140
+   circles    after -y before k : o 271 (75%), nic 35 (10%), y 25 (7%), qo 25 (7%) | 359
+   paragraphs after -m before k : o 46 (60%), qo 17 (22%), y 9 (12%), nic 5 (6%) | 77
+   circles    after -m before k : o 11 (100%) | 11
+   paragraphs after -d before k : qo 61 (44%), o 42 (30%), y 22 (16%), nic 12 (9%) | 139
+   circles    after -d before k : o 10 (91%), nic 1 (9%) | 11
+   paragraphs after -l before k : nic 401 (36%), o 380 (34%), qo 264 (23%), y 77 (7%) | 1126
+   circles    after -l before k : o 84 (79%), y 10 (9%), nic 8 (7%), qo 5 (5%) | 107
+   paragraphs after -o before k : nic 119 (58%), qo 36 (17%), o 29 (14%), y 18 (9%) | 206
+   circles    after -o before k : nic 13 (38%), o 13 (38%), y 5 (15%), qo 3 (9%) | 34
+   paragraphs after -n before k : o 838 (62%), qo 296 (22%), y 165 (12%), nic 48 (4%) | 1357
+   circles    after -n before k : o 81 (88%), y 8 (9%), qo 2 (2%), nic 1 (1%) | 92
+   paragraphs after -r before k : o 546 (58%), qo 172 (18%), y 143 (15%), nic 78 (8%) | 941
+   circles    after -r before k : o 83 (79%), y 16 (15%), qo 4 (4%), nic 2 (2%) | 105
+   paragraphs after -s before k : o 62 (51%), y 31 (26%), qo 19 (16%), nic 8 (7%) | 121
+   circles    after -s before k : o 45 (85%), y 4 (8%), qo 2 (4%), nic 2 (4%) | 53
+
+===== words repeated right after each other: does the word give back its own start
+   hands 123, table of hands 123: repeated 391 of 493 (79%); every word 18983 of 32185 (59%); without words whose rest begins with a bench: repeated 235 of 335 (70%), every word 10586 of 23191 (46%)
+   hands 123, table of the same hands: repeated 391 of 493 (79%); every word 18983 of 32185 (59%); without words whose rest begins with a bench: repeated 235 of 335 (70%), every word 10586 of 23191 (46%)
+   hands 1, table of hands 123: repeated 166 of 193 (86%); every word 6415 of 10031 (64%); without words whose rest begins with a bench: repeated 72 of 97 (74%), every word 3403 of 6697 (51%)
+   hands 1, table of the same hands: repeated 168 of 193 (87%); every word 6698 of 9934 (67%); without words whose rest begins with a bench: repeated 74 of 97 (76%), every word 3686 of 6602 (56%)
+
+===== A  the leaf f66r, words inside lines: does the word carry the commonest start of its cell
+   leaf in the stack written  (294 words, 32 lines), table paragraphs 123 bucket (I90) : all 193 of 254; bench 90 of 91; a 29 of 35; l 16 of 21; tall 44 of 91; all but tall 149 of 163; not judged 0, short 8
+   leaf in the stack written  (294 words, 32 lines), table paragraphs 123 written      : all 196 of 254; bench 90 of 91; a 29 of 35; l 16 of 21; tall 47 of 91; all but tall 149 of 163; not judged 0, short 8
+   leaf in the stack written  (294 words, 32 lines), table circles                     : all 150 of 240; bench 87 of 88; a 24 of 35; l 7 of 20; tall 28 of 91; all but tall 122 of 149; not judged 14, short 8
+   leaf in the stack bucket   (304 words, 32 lines), table paragraphs 123 bucket (I90) : all 204 of 266; bench 85 of 88; a 34 of 41; l 17 of 20; tall 48 of 95; all but tall 156 of 171; not judged 1, short 5
+   leaf in the stack bucket   (304 words, 32 lines), table paragraphs 123 written      : all 203 of 264; bench 85 of 88; a 33 of 41; l 17 of 20; tall 50 of 95; all but tall 153 of 169; not judged 3, short 5
+   leaf in the stack bucket   (304 words, 32 lines), table circles                     : all 150 of 247; bench 82 of 85; a 27 of 38; l 8 of 19; tall 27 of 95; all but tall 123 of 152; not judged 20, short 5
+   leaf in the stack clean    (290 words, 32 lines), table paragraphs 123 bucket (I90) : all 190 of 250; bench 88 of 89; a 28 of 34; l 16 of 21; tall 44 of 91; all but tall 146 of 159; not judged 0, short 8
+   leaf in the stack clean    (290 words, 32 lines), table paragraphs 123 written      : all 193 of 250; bench 88 of 89; a 28 of 34; l 16 of 21; tall 47 of 91; all but tall 146 of 159; not judged 0, short 8
+   leaf in the stack clean    (290 words, 32 lines), table circles                     : all 147 of 237; bench 85 of 86; a 23 of 34; l 7 of 20; tall 28 of 91; all but tall 119 of 146; not judged 13, short 8
+   the whole text of hands 1-3 (in the sample the table is made of):
+      stack bucket: tall 5171 of 10125 (51%); the rest 14695 of 18146 (81%)
+      stack written: tall 5086 of 9891 (51%); the rest 14061 of 17166 (82%)

@@ -1,0 +1,6 @@
+the item after the mark, strict: 6 of 46 pairs are cells; dealt anew as many or more in 3116 of 20000 (16%): 1: f o; 1: y daiir; 3: y chedaiin; 4: y t; 4: d y; 4: y dar
+the item after the mark, wide: 13 of 46 pairs are cells; dealt anew as many or more in 1105 of 20000 (6%): 1: o d; 1: f o; 1: o rkedam; 1: y daiir; 1: o l; 1: o k; 1: k sher; 3: o d; 3: o lkeeol; 3: y chedaiin; 4: y t; 4: d y; 4: y dar
+the item two after, strict: 4 of 46 pairs are cells; dealt anew as many or more in 12198 of 20000 (61%): 3: y k; 4: y k; 4: y teodar; 4: s o
+the item two after, wide: 8 of 46 pairs are cells; dealt anew as many or more in 15986 of 20000 (80%): 3: o dkedar; 3: s chedaiin; 3: y k; 4: o l; 4: y k; 4: o y; 4: y teodar; 4: s o
+the item before, strict: 3 of 46 pairs are cells; dealt anew as many or more in 15844 of 20000 (79%): 3: s aros; 4: d aiin; 4: y d
+the item before, wide: 9 of 46 pairs are cells; dealt anew as many or more in 7515 of 20000 (38%): 1: o d; 1: o dydas; 1: k o; 3: o l; 3: s aros; 3: k chedaiin; 4: o l; 4: d aiin; 4: y d

@@ -1,0 +1,39 @@
+## one run: only words with exactly one run of e (e / ee / eee)
+  hands 2+3: after k 996/1440/119; after t 596/474/26; after ch 2794/478/16; after sh 1466/363/10
+  hands 2+3: before -y 1191/1113/116; before -dy 2580/1048/53; before -ol 319/49/1; before -or 109/30/1; before -s 59/75/18
+  hands 1: after k 315/246/29; after t 103/61/10; after ch 696/143/5; after sh 297/74/2
+  hands 1: before -y 502/331/35; before -dy 7/8/0; before -ol 291/47/3; before -or 162/42/1; before -s 15/36/23
+
+## descents that may start with three or more, lines of four words and more
+  hand 1: 9 of 1346 lines; words of every line in a new order: mean 8.9, as many or more in 106 of 200
+  hand 2: 29 of 1187 lines; words of every line in a new order: mean 14.7, as many or more in 0 of 200
+  hand 3: 24 of 1167 lines; words of every line in a new order: mean 15.3, as many or more in 5 of 200
+  hand 5: 4 of 91 lines; words of every line in a new order: mean 2.1, as many or more in 29 of 200
+
+## joined against loose after the tall sign (bench against ee not followed by e)
+  hand 1: paragraph loci: after t 539 of 602 (89.5%), after k 541 of 801 (67.5%); all loci: after t 545 of 609 (89.5%), after k 547 of 816 (67.0%)
+  hand 2: paragraph loci: after t 209 of 387 (54.0%), after k 226 of 805 (28.1%); all loci: after t 217 of 408 (53.2%), after k 232 of 816 (28.4%)
+  hand 3: paragraph loci: after t 271 of 586 (46.2%), after k 337 of 1261 (26.7%); all loci: after t 271 of 586 (46.2%), after k 337 of 1261 (26.7%)
+  hand 4: paragraph loci: after t 15 of 25 (60.0%), after k 15 of 38 (39.5%); all loci: after t 73 of 236 (30.9%), after k 95 of 271 (35.1%)
+  hand 5: paragraph loci: after t 25 of 45 (55.6%), after k 26 of 79 (32.9%); all loci: after t 26 of 46 (56.5%), after k 26 of 81 (32.1%)
+
+## mean curves along the line, lines of six words and more (1 to 6 | the last two)
+  hand 1 (1012 lines): 1.46 1.77 1.62 1.57 1.42 1.33 ... 1.38 0.89
+  hand 2 (1066 lines): 1.50 1.77 1.58 1.48 1.42 1.45 ... 1.37 0.78
+  hand 3 (1095 lines): 1.59 1.87 1.71 1.63 1.51 1.59 ... 1.25 0.87
+  hand 5 (86 lines): 1.88 2.08 1.80 1.97 1.90 1.74 ... 1.52 0.97
+
+## circles of eight words and more (kind C, f57v left out)
+  texts 75, pairs 2079, one down 252, one up 266
+
+## words where p or f stands right before e (paragraph loci, every hand)
+  hand 1: -
+  hand 2: {'peshy': 1, 'qopeeedar': 1}
+  hand 3: {'peshol': 1, 'ofeeo': 1}
+  hand 4: -
+  hand 5: -
+
+## in a page: ain / aiin of one line agreeing, against the forms of the page dealt anew among their places
+  hand 1: pairs in one line 739, agreeing 547 (74.0%); dealt anew inside the page 546.3 (73.9%)
+  hand 2: pairs in one line 958, agreeing 613 (64.0%); dealt anew inside the page 619.6 (64.7%)
+  hand 3: pairs in one line 1936, agreeing 1223 (63.2%); dealt anew inside the page 1193.1 (61.6%)

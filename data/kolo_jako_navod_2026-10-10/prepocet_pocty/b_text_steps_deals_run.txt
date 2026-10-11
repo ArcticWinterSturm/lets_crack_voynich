@@ -1,0 +1,21 @@
+# deals, form raw, tall sign inside a bench counted as 2
+  hand 1: one down 696, one up 573; three neighbours down 66, up 41; strict rule fits 49.7%
+    line   one down   665.9, one up   662.8 (deals with as few ups as the text: 0 of 200); three down   66.2, up   65.4; strict rule 48.7%
+    seam   one down   696.0, one up   652.8 (deals with as few ups as the text: 0 of 200); three down   71.9, up   55.3; strict rule 48.1%
+    place  one down   734.7, one up   697.6 (deals with as few ups as the text: 0 of 200); three down   80.8, up   67.2; strict rule 48.5%
+    both   one down   701.7, one up   606.7 (deals with as few ups as the text: 0 of 200); three down   69.5, up   48.0; strict rule 48.8%
+  hand 2: one down 962, one up 661; three neighbours down 116, up 57; strict rule fits 55.3%
+    line   one down   870.2, one up   873.4 (deals with as few ups as the text: 0 of 200); three down   84.3, up   85.8; strict rule 54.1%
+    seam   one down   932.8, one up   768.9 (deals with as few ups as the text: 0 of 200); three down  106.8, up   70.9; strict rule 54.3%
+    place  one down   965.4, one up   908.3 (deals with as few ups as the text: 0 of 200); three down  103.5, up   86.5; strict rule 52.8%
+    both   one down   967.9, one up   731.6 (deals with as few ups as the text: 0 of 200); three down  115.3, up   65.7; strict rule 54.5%
+  hand 3: one down 1134, one up 846; three neighbours down 130, up 66; strict rule fits 53.5%
+    line   one down  1007.9, one up  1011.1 (deals with as few ups as the text: 0 of 200); three down  101.4, up  103.3; strict rule 51.7%
+    seam   one down  1048.8, one up   954.5 (deals with as few ups as the text: 0 of 200); three down  115.5, up   90.1; strict rule 51.5%
+    place  one down  1084.9, one up  1035.8 (deals with as few ups as the text: 0 of 200); three down  124.7, up  108.3; strict rule 50.4%
+    both   one down  1116.2, one up   911.6 (deals with as few ups as the text: 0 of 200); three down  134.2, up   83.3; strict rule 52.0%
+  hand 5: one down 107, one up 100; three neighbours down 18, up 10; strict rule fits 51.1%
+    line   one down   101.2, one up   100.5 (deals with as few ups as the text: 100 of 200); three down   12.5, up   12.5; strict rule 48.9%
+    seam   one down   104.6, one up    99.9 (deals with as few ups as the text: 110 of 200); three down   15.2, up   12.7; strict rule 49.8%
+    place  one down   104.2, one up   102.8 (deals with as few ups as the text: 83 of 200); three down   13.3, up   11.7; strict rule 47.1%
+    both   one down   103.3, one up   103.3 (deals with as few ups as the text: 63 of 200); three down   14.3, up   11.1; strict rule 49.2%

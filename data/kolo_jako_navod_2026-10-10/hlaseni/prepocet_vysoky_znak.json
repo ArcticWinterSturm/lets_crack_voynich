@@ -1,0 +1,719 @@
+{
+ "hypotheses": [
+  {
+   "name": "[0] Smyčka je stav, který drží přes oblouk každého pásu: prostý (`k`, `f`), nebo se smyčkou (`t`, `p`)",
+   "checks": [
+    {
+     "claim": "Volné vysoké znaky leží na každém pásu ve dvou obloucích (1. prstenec 15 z 15, 3. prstenec 9 z 9, 4. prstenec 5 ze 6, deváté místo řady 4 ze 4, střed 6 ze 6)",
+     "said": "39 ze 40",
+     "counted": "39 ze 40, když `sheky` počítám mezi volné znaky, jak to dělá jeho skript; 39 z 39, když `sheky` patří mezi vynucená místa, jak říká sám postup (po `she`). Platí jen se čtením `tedar` na 207° až 220° třetího prstence; se čtením projektu `kedar` je třetí prstenec 8 z 9 a celek 38.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Vynucená místa nesou vždy `k`",
+     "said": "11 z 11",
+     "counted": "10 z 10 (`rkedam`, `dkals`, `karody`, `qokar`, `shkeal`, `lkeeol`, `dkedar`, značka `k` 4. prstence po značce `l`, `olkeedal`, `arkaldy`). 11 z 11 vyjde jen se `sheky`, a pak je volných 39, ne 40.",
+     "agrees": false,
+     "why_differs": "`sheky` stojí v obou počtech naráz: mezi 40 volnými jako jediné místo, které nesedí, a mezi 11 vynucenými. Jeho skript má vynucených deset a `sheky` vede jako volné. Platí buď 39 ze 40 a 10 z 10, nebo 39 z 39 a 11 z 11."
+    },
+    {
+     "claim": "Každý vysoký znak bez výjimek",
+     "said": "1. prstenec 19 z 20, 3. prstenec 11 z 11, 4. prstenec 6 ze 7",
+     "counted": "Stejně. K tomu střed 7 z 8 (`arkaldy`) a řada i se svými `k` a `t` 9 z 12; celé kolo 52 z 58. Rozdání dá tak málo znaků mimo u 1. prstence 340krát z 15 504 (2,2 %), u 3. prstence 11krát ze 462 (2,4 %), u 4. prstence 28krát z 35.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Smyčky rozdané znovu mezi volná místa dají čistý 1. prstenec a čistý 3. prstenec",
+     "said": "24 z 5000 a 335 z 5000",
+     "counted": "Prošla jsem všechna rozdání: 15 z 3003 (0,50 %, tedy 25 z 5000) a 9 ze 126 (7,1 %, tedy 357 z 5000). Když se `t` rozdává jen mezi dvounohá místa a `p` jen mezi jednonohá, je to u 1. prstence 7 z 1260 (0,56 %).",
+     "agrees": true,
+     "why_differs": "On losoval 5000 rozdání, já spočítala všechna; rozdíl je šum losu."
+    },
+    {
+     "claim": "Oblouk se smyčkou 1. prstence (92° až 169°) je přesně čtvrtina mezi druhým a třetím `169v` řady (90,3° a 180,7°)",
+     "said": "přesně",
+     "counted": "Nohy `t` v `yty` stojí na 91,5° a 92,2° a druhé `169v` sahá od 88,2° do 92,4°: začátek sedí na stupeň. Poslední znak se smyčkou, `p` v `opaiin`, stojí na 168,0°, tedy 12,7° před třetím `169v`; v té mezeře stojí jen `dal`. Mezi oběma `169v` nestojí žádný volný prostý znak a mimo ně žádný se smyčkou: 15 z 15.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Polohy nohou všech vysokých znaků kola (seznam úhlů v hlášení)",
+     "said": "úhly u 46 znaků",
+     "counted": "Moje polohy (podíl znaku na inkoustu položky a u 30 znaků čtení nohou z vlastního výřezu) se liší nejvýš o 2° na prstencích; ve středu o 3,5° (`otardaly` 264,6° proti 261°, `ocfhor` 225,5° proti 222°). Pořadí znaků kolem pásu je stejné.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Třetí prstenec se čtením `kedar` má 4 změny mezi 9 znaky a žádné oblouky",
+     "said": "4 změny z 9",
+     "counted": "4 změny; mimo dva oblouky je jeden znak (8 z 9) a tolik dá 54 rozdání ze 126.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Běhy 15 volných znaků v odstavcích ruky 1 mají dvě změny nebo méně",
+     "said": "10 z 200",
+     "counted": "10 z 200 týmž postupem. Devět z těch deseti běhů má vzácnějšího druhu nejvýš tři znaky; čtyři mají jediný, a ten dá dvě změny sám od sebe. S aspoň čtyřmi znaky každého druhu (první prstenec má 5 a 10) je čistý 1 běh ze 167, u ruky 2 žádný ze 139, u ruky 3 jeden z 211.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Z 59 jiných kruhů knihy jsou tři stejně čisté (f72v2.1, f71r.1, f68v1.2)",
+     "said": "3 z 59",
+     "counted": "Mezi těmi 59 jsou i tři prstence f57v; jiných kruhů je 56. Ty tři mají 4, 6 a 6 změn, první prstenec 2. Dva oblouky s aspoň třemi znaky každého druhu nemá žádný ze 43 kruhových textů s dvanácti a více volnými znaky; s jedním znakem mimo jsou dva (fRos.133, fRos.20).",
+     "agrees": false,
+     "why_differs": "Jeho „stejně čisté“ znamená „tak málo změn dá nejvýš jedno rozdání z dvaceti“, ne „dva oblouky“. Počty změn jsou z jeho vlastního výpisu."
+    },
+    {
+     "claim": "Vedle `p` je dvounohý znak `t`: jiné kruhy knihy; řádky odstavců mimo první",
+     "said": "91 ze 122 (75 %, základ 55 %); 122 z 206 (59 %, základ 46 %)",
+     "counted": "Jeho způsobem (nejbližší volný dvounohý znak z každé strany) 122 z 206; základ je 44 % (2741 z 6214). Kruhy mým užším počtem (jen znak hned vedle) 68 z 95 (72 %) proti 55 %. Vedle `f` je to na základu (46 % proti 44 %; kruhy 52 % proti 55 %).",
+     "agrees": true,
+     "why_differs": "Základ 46 % je podíl u rukou 2 a 3; přes všechny tři ruce 44 %."
+    },
+    {
+     "claim": "Řádky s `p` a bez `f` mají `t` častěji než ostatní řádky týchž stránek; řádky s `f` a bez `p` ne",
+     "said": "305 ze 721 (42 %) proti 35 %; 60 ze 185 (32 %) proti 30 %",
+     "counted": "305 ze 721 proti 35 %; 60 ze 185 proti 31 %. `p` tu zahrnuje i `cph` a `f` i `cfh`; jen s holým `p` je to 249 z 597 (42 %).",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Další volný znak téhož řádku je stejný",
+     "said": "60,9 / 60,5 / 57,4 %",
+     "counted": "60,9 / 60,5 / 57,4 % (1275, 1131 a 1399 dvojic).",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Střed: nápisy psané obloukem nesou `t`, `p`, `t`, nápisy psané paprskem `k`, `cfh`, `k`; podle úhlu dva oblouky",
+     "said": "6 ze 6",
+     "counted": "6 ze 6 volných. Čtvrtý oblouk `olkeedal` nese `k` a čtvrtý paprsek s vysokým znakem `arkaldy` taky `k`, `aralarar` žádný: věta z oddílu nevysvětleného „čtyři oblouky se smyčkou, čtyři paprsky prosté“ je 3 ze 4 a 3 ze 3.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Vynucení po `r`, `d`, `sh` je vzaté z kola; text má takových míst pod 20 na ruku",
+     "said": "pod 20",
+     "counted": "Po `r` uvnitř slova 0 / 1 / 6 míst, po `d` 4 / 5 / 9, po `sh` 11 / 11 / 16 (ruce 1 / 2 / 3).",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Žádný oblouk není společný pásům: 1. prstenec 92° až 169°, řada 175° až 255°, 3. prstenec 138° až 321°, 4. prstenec 121° až 254°",
+     "said": "čtyři různé oblouky",
+     "counted": "Stejně (moje kraje 92° až 168°, 175° až 255°, 138° až 320°, 121° až 254°).",
+     "agrees": true,
+     "why_differs": ""
+    }
+   ],
+   "more_fits": "1) List f66r, řádky 73 až 76: volný dvounohý znak je `t` 8krát z 8 (`otchedy`, `oteochey`, `tolchedy`, `otam`, `tcheo`, `oteody`, `otey`, `otchdy`) a všech 6 `k` těch řádků stojí na vynucených místech (`qoky`, `cheky`, `qoky`, `alkey`, `qokedy`, `qokaly`); řádek 77 má volné `k` 2 ze 2 a vynucené 4 ze 4. 2) Kolo vzaté jako dvě kola: vnější (1. prstenec a deváté místo řady) 18 z 19 volných znaků ve dvou obloucích, rozdání to dá 304krát z 50 388; vnitřní (3. a 4. prstenec jako jeden pás) 13 ze 14, rozdání 154krát z 2002. 3) Hranice podle nakresleného znaku: 1. prstenec má smyčky právě mezi druhým a třetím `169v` řady, 15 z 15; 3. a 4. prstenec jdou podle půlek řady (deváté místo `f`, nebo `p`), 12 ze 14. 4) Jiné kruhové texty knihy dva oblouky nemají: 0 ze 43. 5) Běhy patnácti volných znaků s aspoň čtyřmi znaky každého druhu: čisté 2 z 517 (ruce 1, 2, 3), tolik co rozdání. 6) Když se značka bere jako to, co stojí před znakem, a slovo se čte `kedar` jako v přepisu, má 3. prstenec 8 volných znaků z 8 ve dvou obloucích a na čtení `tedar` nestojí.",
+   "more_misfits": "1) `pchchy` (1. prstenec, 151°): levá smyčka je na skenu jen slabá stopa, tvar je bližší `f` ze `soefchees` než `p` z `opaiin`. Čtené jako `f` je 1. prstenec 14 z 15 a tolik dá 180 rozdání z 1365 (13 %). 2) Řada sama má `k` i `t` v každé čtvrtině: 4 z 8 jdou proti stavu své čtvrtiny. 3) Střed bez výjimek 7 z 8: `arkaldy` s `k` (327°) leží v oblouku se smyčkou. 4) Čtvrtý prstenec, deváté místo řady a střed neváží: rozdané smyčky dají dva oblouky v 5 rozdáních z 5, ve 4 ze 6 a v 6 z 20; z 39 znaků nese váhu 24 (1. a 3. prstenec). 5) Totéž pravidlo vzaté stejně uvnitř slova i přes položky: `teodar` má `t` hned po `dar` a `tedar` `t` hned po značce `sh`; vynucená místa pak nesou `k` 11krát ze 13. 6) `p` s `t` nejde v prvních řádcích odstavců, kde stojí pět `p` ze šesti: 538 z 1057 (51 %) proti 53 %. Na kole samém je vedle `p` `t` 2krát ze 4. 7) List f66r: v řádcích 73 až 76 stojí na vynucených místech `t` 4krát z 10 (`qoteeod`, `qotol`, `ltsholy`, `qotal`); řádek 53 má všechna tři `t` po `qo` a volná `k` dvě; jeden znak drží 10 řádků z 19, které mají aspoň dva volné. 8) Přes konec řádku stav u ruky 1 drží (59,6 % proti 55,6 % z rozdání, dosáhne ho 1 rozdání z 200); „přes konec řádku nejde“ platí pro ruce 2 a 3. 9) Hranice z řady se nepřenáší: oblouk mezi dvěma `169v` dá na 3. prstenci 4 z 9, půlky řady dají na 1. prstenci 9 z 15.",
+   "by_hand": "První místo: 1. prstenec od čáry začátku, oblouk se smyčkou beru mezi druhým a třetím `169v` řady. `okees` (po `o`, mimo oblouk) `k`; `soefchees` `f`; `okey` `k`; `defo` `f`; značka `f`; `rkedam` po `r`, `k` bez dívání; `ofol` `f`; `yty` (92°, v oblouku) `t`; `otey` `t`; `dkals` po `d`, `k`; `oty` `t`; `pchchy` `p`; `opaiin` `p`; `karody` první po slově na `l`, `k`; `okeey` (204°, za obloukem) `k`; `qokar` `k`; `okal` `okal` `k` `k`; `shkeal` po `sh`, `k`; značka `k` po značce `o` `k`. Vyjde všech 20 znaků, jak stojí. Kde postup mlčí: neříká, čím oblouk začíná a končí; mezi `ofol` (64°) a `yty` (92°) a mezi `opaiin` (168°) a `okeey` (204°) nestojí žádný volný znak a hranici jsem dosadila z řady. Druhé místo: řádky f66r.73 až 77, stav beru jako daný pro úsek (se smyčkou do řádku 76, prostý od 77). Řádek 74 vyjde celý (`otchedy`, `oteochey`, `tolchedy`, `otam` s `t`, `qoky` po `qo` s `k`). Řádek 75: `tcheo`, `oteody`, `otey` `t`, `lpchees` `p`, `alkey` `k`, ale `ltsholy` má po `l` `t`. Řádek 73: po `qo` dvakrát `t` (`qoteeod`, `qotol`) a jednou `k`. Řádek 76: `qokedy`, `qokaly` `k`, `otchdy` `t`, ale `qotal` `t` po `qo`. Řádek 77: všech 6 `k`. Z 24 dvounohých znaků vyjde 20. Kde postup mlčí: při psaní textu neříká, kde je prst, tedy čím se stav přepne; neříká nic o znaku v lavici (`chckhedy`, `shecthy`, `qocthedy`, `shcthy`); neříká, co platí pro první znak po slově na `r`.",
+   "said_again": "Smyčka u levé nohy je jeden stav pro dvounohý i jednonohý znak; písař ho drží a kolo ukazuje, kde se přepíná. Počty to nesou na vnějším kole: první prstenec má znaky se smyčkou jen mezi druhým a třetím `169v` řady (15 volných z 15; rozdání 15krát z 3003; jiný kruhový text knihy ani běh téže ruky se stejným poměrem znaků to nemá). Na vnitřním kole to drží, jen když na 207° až 220° stojí `tedar` (sken to tak ukazuje): oba prstence dohromady 13 ze 14 a přepnutí leží u dvou samostatných značek, `t` na 121° a `k` na 125°. Čtvrtý prstenec sám, řada a střed k tomu nic nepřidají ani neuberou. Na listu f66r je stav vidět v řádcích 73 až 76. Vynucené `k` drží po `l`; po `qo` ho stav na listu čtyřikrát přebil.",
+   "next_look": "Oko RemoteFox na dva výřezy: `r3_kedar.jpg` (je to `tedar`?) a `zoom_pchchy.jpg` (má znak v `pchchy` levou smyčku?). Na těch dvou čteních stojí třetí prstenec a čistota prvního. Potom podle jeho přepisu listu a opravených bloků vypsat po řádcích volné a vynucené znaky: mění se stav na hranici bloku?"
+  },
+  {
+   "name": "[1] Co stojí před vysokým znakem, ten ho vybírá: po `l` se píše `k`, po `y` `t` (4. prstenec, buňky 4 a 5 dvou čtvrtin; řada `x` `k`)",
+   "checks": [
+    {
+     "claim": "`l` a hned za ním dvounohý znak je na kole `k`",
+     "said": "4 ze 4 (`l` `k` na 4. prstenci, `lkeeol`, `olkeedal`, `dal` `karody`)",
+     "counted": "4 ze 4, tatáž místa; jiné `l` s dvounohým znakem hned za sebou na kole není. `k` a `t` rozdané mezi 35 dvounohých míst prstenců a středu dají čtyři `k` na čtyřech daných místech v 11 % rozdání.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "`y` a za ním `t` na kole",
+     "said": "3 ze 3 (značky `y` `t` na 4. prstenci, `yty`, `sheky` `oteeody`)",
+     "counted": "Hned za `y` 2 ze 2 (`yty`, `y` `t`). V `sheky` `oteeody` stojí mezi `y` a `t` ještě `o`. Když se `o` mezi nimi dovolí, je to 3 ze 3, a stejně pak k `l` přibude `okal` `okal` (5 z 5).",
+     "agrees": false,
+     "why_differs": "Třetí místo není „hned za“; počítá se jiným pravidlem než `l`."
+    },
+    {
+     "claim": "`y` řady stojí nad `t` čtvrtého prstence ve dvou čtvrtinách ze čtyř; čtvrtý prstenec otočený dokola to dá zřídka",
+     "said": "2 ze 4; 8 ze 720 otočení",
+     "counted": "2 ze 4: `y` na 121,0° nad značkou `t` (nohy 120,2° a 122,0°), `y` na 207,1° nad `t` v `otodal` (nohy 207,1° a 208,7°). Otočení: 3 ze 720 při dosahu 1°, 6 při 1,5°, 10 při 2°.",
+     "agrees": true,
+     "why_differs": "Jeho dosah je 2°; rozdíl 8 proti 10 dělají polohy nohou."
+    },
+    {
+     "claim": "`l` `k` a `y` `t` jako sousedé na 4. prstenci, jeho samostatné znaky rozdané znovu",
+     "said": "341 z 20 000",
+     "counted": "3438 z 200 000, tedy 344 z 20 000. Samo `l` `k` vyjde v 16,6 % rozdání (`l` je na prstenci pětkrát), samo `y` `t` v 9,9 %.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Text: po `l` uvnitř slova `k` (ruce 2 a 3)",
+     "said": "689 ze 742",
+     "counted": "689 ze 743 (`t` 54).",
+     "agrees": true,
+     "why_differs": "O jedno slovo: jeho čtení vyhodí nečitelné slovo a s ním i slovo za ním na začátku řádku."
+    },
+    {
+     "claim": "Text: první znak po slově na `-l` je `k`",
+     "said": "261 z 340 (74 až 80 % ve všech třech rukách)",
+     "counted": "261 z 340 (`t` 14 z 54, 33 ze 127, 32 ze 159).",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Text: po `ol` `k`",
+     "said": "252 z 271",
+     "counted": "258 z 277 (slova, která začínají `olk` 258, `olt` 19; řádky mimo první, první slovo řádku vynecháno).",
+     "agrees": false,
+     "why_differs": "252 je z jiného jeho skriptu, kde slovo před musí mít aspoň dva znaky. Obojí platí, každé pro svůj výběr slov."
+    },
+    {
+     "claim": "Text: po `y` uvnitř slova `t`",
+     "said": "314 ze 711 (44 % proti 33 % celkem)",
+     "counted": "314 ze 711 (130 z 297, 119 z 256, 65 ze 158). Těch 33 % ale zahrnuje vynucená místa po `qo` a `l`; mezi volnými znaky je `t` 44 % (2741 z 6214).",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "List f66r: znak `x` stojí u tří slov sloupce, která mají `ol` (`ykeol`, `doly`, `qolsa`), a u žádného jiného",
+     "said": "3 ze 3",
+     "counted": "3 ze 3 podle bloků projektu (řádky 59, 72 a 79).",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Ruka 1 má jen `lk` 11 a `lt` 6",
+     "said": "11 a 6",
+     "counted": "11 a 6.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Po značce `k` třetího prstence stojící za `chedaiin`: text má po `-n` `t`",
+     "said": "11 z 18",
+     "counted": "11 z 18 u rukou 2 a 3; u ruky 1 5 z 16.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "`dar` `teodar`: `t` první po `-r` v textu",
+     "said": "19 ze 47",
+     "counted": "18 ze 46.",
+     "agrees": true,
+     "why_differs": "Stejný rozdíl jednoho slova jako výš."
+    },
+    {
+     "claim": "Čtvrtý prstenec po devíti buňkách a buňky 4 a 5: `r` `m` / `l` `k` / `y` `t` / `sheky` `oteeody`; `t` `l` a `k` `x` v opačném pořadí",
+     "said": "jak je psáno",
+     "counted": "Stejně; `l` na 38,7°, nohy `k` 44,6° a 46,4°; `t` `l` i `k` `x` na prstenci stojí.",
+     "agrees": true,
+     "why_differs": ""
+    }
+   ],
+   "more_fits": "1) Ruka 5, která psala list f66r (to je jeho vlastní další pohled): po `l` uvnitř slova `k` 20 z 21, první znak po slově na `-l` `k` 10 z 11; na listu samém 6 ze 7 (`dalky`, `lkar`, `alkey`, `olkeol`, `lkeol`, `lkeedy` proti `ltsholy`) a 4 ze 4 (`kchody`, `kcheeky`, `kedy`, `kal`). 2) Ruka 4, která píše kruhy: po `l` `k` 24 z 30, první po `-l` 7 z 12. 3) Na kole přes `o`: `okal` `okal` (po `l` `o` a `k`).",
+   "more_misfits": "1) Po `y` list f66r `t` nepíše: uvnitř slova `k` 9 z 10 (`ykshedy`, `ykady`, `ykeeody`, `dyky`, `dairykodas`, `ykol`, `ykesho`, `ykeeody`, `ykchdy` proti `ytarody`), první znak po slově na `-y` `k` 7 z 8. Ruka 5 celá: po `y` `t` 22 z 55, první po `-y` 16 ze 41. Ruka 4: po `y` `t` 71 ze 194 (37 %), míň než po `o` (54 %). 2) Jednonohý znak po `y` na kole: značka `yf` třetího prstence má po `y` prosté `f`. 3) `l` stojí na čtvrtém prstenci pětkrát a za ním `r`, `k`, `r`, `s`, `o`: vysoký znak má za sebou jedno z pěti; `y` třikrát a za ním `l`, `t`, `dar`. 4) Řádky listu se znakem `x` (59, 72, 79) nemají `l` a `k` vedle sebe; to stojí v řádcích 61, 75, 77, 80 a 81 se znaky `d`, `l`, `t`, `p`, `d`. 5) `y` bylo vybráno po prohlédnutí: některý ze 17 znaků řady má dvě čtvrtiny nad `t` čtvrtého prstence v 84 otočeních ze 720 (dosah 2°), v 9 při dosahu 1°.",
+   "by_hand": "První místo, f66r.80 `daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar`. `qoteoly`: naposled psané je `o`, postup říká „kterékoli“ (stojí `t`). `lkeol`: `l` hledám mezi znaky čtvrtého prstence a je tam pětkrát (315°, 38°, 62°, 128°, 286°); hned za nimi stojí `r`, `k`, `r`, `s`, `o`. Postup neříká, které `l` vzít; s tím jediným, které má za sebou vysoký znak, vyjde `k`, jak stojí. `qokol`: `o`, kterékoli. `dkar`: `d` je na prstenci dvakrát a za ním 170 a `y`, žádný vysoký znak: postup mlčí (stojí `k`). Druhé místo, f66r.55 `ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin`. `ykeeody`: `y` je na prstenci třikrát, vysoký znak má za sebou jen to na 113°, a to `t`; stojí `k`. `dyky`: totéž, vyjde `t`, stojí `k`. `choekeey`, `chekeody`: před znakem je `e`, které na čtvrtém prstenci samo nestojí; postup mlčí. `okeody`, `qokeey`, `rotaiin`: `o`, kterékoli. Ze tří míst, kde postup něco říká (`l`, `y`, `y`), sedí jedno.",
+   "said_again": "Po `l` se píše `k`. Kolo to říká čtyřikrát ze čtyř, dvakrát holými značkami vedle sebe, a text to píše ve všech pěti rukách (ruka 5 20 z 21). Znak napsaný naposled tedy vybírá druh vysokého znaku u `l`. U `y` kolo ukazuje `t` dvakrát ze dvou (`yty` a značky `y` `t`, které stojí přímo pod `y` řady), ale text se podle toho nepíše: po `y` je `t` stejně často jako na kterémkoli volném místě a na listu f66r jednou z deseti. Dvojice `y` `t` je tak na kole spíš místo, kde se stav přepíná (hypotéza 0), než pravidlo „po `y` piš `t`“.",
+   "next_look": "Nejlevněji: v přepisu listu od RemoteFox spočítat `yk` proti `yt` a `lk` proti `lt`; jestli `yk` zůstane 9 z 10, půlka o `y` se dá opustit. Potom jeho vlastní další pohled: ostatní sousedé čtvrtého prstence (`s` `y`, `d` `y`, `ar` `o`) proti tabulce švu."
+  },
+  {
+   "name": "[2] `k` nebo `t` přichází s položkou vzatou z kola; `f` nebo `p` určuje úsek, který se zrovna píše",
+   "checks": [
+    {
+     "claim": "Dvounohý znak zůstal ve slovech, která jsou prostým opisem položky",
+     "said": "5 z 5 (`oteedy`, `qoteedy`, `okedals`, `otalor`, `k(a)ody`)",
+     "counted": "5 z 5 u těch pěti jmenovaných slov: `oteedy` (f66r.50) a `qoteedy` (f86v5.7) `t` jako `otey`, `okedals` `k` jako `okeeod`, `otalor` (f66r.63) `t` jako `otal`, `kchody` (f66r.57) `k` jako `karody`. Která slova jsou opis, je vybráno okem podle pořadí položek.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Jednonohý znak jde podle úseku listu",
+     "said": "3 ze 3 (`opchedy`, `opchey`, `fchedyr`)",
+     "counted": "Každé z těch tří slov má ten jednonohý znak, který ve svém řádku převažuje (řádek 50 `p` 5 a `f` 1; f86v5.7 `p` 4 a `f` 1 a `cfh`; řádek 63 `f` 4 a `p` 1). Rozhodují jen dvě: `fchedyr` má `f` i na kole (`ofchey`). Třetí rozhodující je `pchedy` v řádku 79.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Řádky 50 až 60 píšou `p`, řádky 63 až 70 píšou `f`",
+     "said": "bez výjimky",
+     "counted": "Řádky 50 až 60: `p` 7, `cph` 2, `f` 1 (`chefchy` v řádku 50). Řádky 63 až 70: `f` 7, `cfh` 1, `p` 2 (`pchof` a `psheody`, obě první slovo odstavce). Řádky 71 až 81: `p` 2, `cph` 1, `f` žádné.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Čtvrtá čtvrtina prvního prstence podle počtu je jediná, která píše jen `k`, pětkrát",
+     "said": "5krát `k`",
+     "counted": "5 vysokých znaků, všechny `k` (`qokar`, `okal`, `okal`, `shkeal`, značka `k`). První čtvrtina má dvounohé taky jen `k` (`okees`, `okey`) a k tomu `f`.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Řádek 51 má devět slov a čtvrtá čtvrtina prvního prstence devět míst; `k` ve všech osmi slovech s vysokým znakem",
+     "said": "9 a 9; 8 z 8",
+     "counted": "9 slov, 8 s `k`, `sair` bez vysokého znaku; devět míst, když je skupina značek jedno místo.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Řádek 57 má `dol` `k(a)ody` jako druhé a třetí slovo; řádek 58 `dalky` a `dar` `okeey`",
+     "said": "jak je psáno",
+     "counted": "Stojí tam (`dol` `kchody` v přepisu; `dalky`, `dar`, `okeey`).",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Kniha píše `okeeod` jen jako `oteeod`",
+     "said": "2krát",
+     "counted": "`okeeod` nikde, `oteeod` 2krát (f57r.7, f101r.5).",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Řádky 73 až 76: `t` 12, `k` 6; `t` i tam, kde text nutí `k` (`qoteeod`, `qotol`, `qotal`, `ltsholy`)",
+     "said": "12 a 6",
+     "counted": "12 a 6; ta čtyři slova tam stojí. V týchž řádcích stojí `k` na vynucených místech šestkrát (`qoky`, `cheky`, `qoky`, `alkey`, `qokedy`, `qokaly`).",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Úhly úseků: první čtvrtina 3. prstence 306° až 20°, konec 242° až 289°, čtvrtá čtvrtina 1. prstence 222° až 306°; deváté místo třetí kopie řady (175,2°) míří do mezery mezi `opaiin` a `dal`; `o` a `y` čtvrté kopie řady na 220,8° a 290,9°",
+     "said": "jak je psáno",
+     "counted": "305,6° až 20,1°; 242,2° až 289,1°; 222,3° až 306,1°; `opaiin` končí na 174,7° a `dal` začíná na 176,6°; `o` 220,8°, `y` 290,9°.",
+     "agrees": true,
+     "why_differs": ""
+    }
+   ],
+   "more_fits": "1) Jednonohý znak: `pchedy` (řádek 79) je `ofchey` bez `o` a má `p` v úseku, který píše `p`. `qopaiin` (57) je `opaiin` s `q` a `shofol` (67) nese `ofol`; u obou se kolo a úsek shodnou. 2) Podle pevného pravidla (stejné slovo až na `q` na začátku, počet `e` a `d` před `y`; beru jen položky, které kolo píše s jedním druhem znaku) má dvounohý znak jako na kole 8 slov listu: `qokees` (52), `qokar` (54), `sheky` (54), `qoty` (60), `okar` (65), `okees` (69), `oteody` (75), `lkeol` (80).",
+   "more_misfits": "1) Podle téhož pevného pravidla má jiný dvounohý znak než kolo 16 slov z 24: `qokeeody` 2krát, `qokeody` 4krát a `okeody` 2krát (řádky 54, 55, 57, 67, 71) proti `oteeody`; `qoky` 4krát a `oky` proti `oty`; `qotar` (63) proti `qokar`; `qoteeod` (73) proti `okeeod`. Celkem 8 z 24. 2) `ytarody` (67) proti `karody`: `t` za `k`. 3) Týž znak `y` stojí před řádky 50, 54, 63 a 66; položky od čáry začátku třetího prstence nesou jen 50 a 63. 4) `s` a `sh` bloku `sals` v řadě nejsou, takže postup pro něj úsek neurčí. 5) Řádek 50 má v úseku, který píše `p`, `f` v `chefchy`.",
+   "by_hand": "První místo, blok `sals` (znaky `s` a `sh`, řádky 52 a 53). Krok 1 chce znaky bloku najít v řadě; `s` ani `sh` v řadě nestojí. Postup tu končí. Když místo řady vezmu značky prstenců: mezi `sh` (57°) a `s` (97°) prvního prstence leží `ofol` `sar` `ddal` `yty`, a z toho řádky 52 a 53 nemají nic. Mezi značkami `s` `y` (92°) a `sh` (201°) třetího prstence leží `chedaiin`, `k`, `eeety`, `x`, `deeodal`, `vo`, `tchor`; řádek 53 má `qotedy`, `chedy`, `qotedal`, `chcpheor` a `t` třikrát, kde úsek dvakrát. Viděla jsem to až po prohlédnutí a celou položku nenese žádné slovo. Druhé místo, blok `qor` (znaky `y`, `d`, `o`, řádky 54 až 56). Znak `y` dává podle postupu místo, kde třetí prstenec končí a začíná, jako u řádku 50; řádek 54 je `qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` a z `daiin otey ofchey shes` nemá nic. Má `qokar` a `sheky`, které na kole stojí skoro na jednom paprsku (222° až 231° v prvním prstenci, 229° až 244° ve čtvrtém), a `k` osmkrát z osmi. Postup neříká, proč týž znak jednou vede na začátek třetího prstence a podruhé ne, a kroky 3 a 4 se nedají udělat.",
+   "said_again": "Jednonohý znak se řídí úsekem listu, ne kolem: `ofchey` z kola je v řádku 50 `opchedy`, v řádku 63 `fchedyr` a v řádku 79 `pchedy`, vždy se znakem, který úsek píše (řádky 50 až 60 `p`, 63 až 70 `f`, 71 až 81 `p`). To je stav psaní, týž jako v hypotéze 0. Že dvounohý znak přichází s položkou z kola, platí pro pět slov, která jdou po pořadí položek (řádky 50, 57, 63 a f86v5.7); pro list jako celek ne (8 z 24), tam `qokeody` a `qoky` píšou `k`, kde kolo má `oteeody` a `oty`.",
+   "next_look": "S opravenými bloky od RemoteFox vypsat ke každému bloku jednonohé znaky jeho řádků: mění se `f` a `p` na hranici bloku, nebo odstavce? Je to výpis z přepisu, bez kola."
+  },
+  {
+   "name": "[3] Vysoký znak v lavici je `c` řady s vysokým znakem, který stojí pod ním",
+   "checks": [
+    {
+     "claim": "`c` řady stojí na 35,4°, 126,4°, 211,0° a 294,5°; pod ním na třetím prstenci `k` z `lkeeol` (36,8°), samostatná značka `k` (125,6°), `t` z `tedar` (209,1°) a zobáček `v` (294,0°)",
+     "said": "jak je psáno",
+     "counted": "`c` řady stejně. Nohy `k` v `lkeeol` 36,0° a 37,0°; značky `k` 124,6° a 126,1°; znaku v `tedar` 208,6° a 209,6°; `v` 292,4° až 295,6°.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Ve třech čtvrtinách ze čtyř stojí vysoký znak třetího prstence do 2° od `c` řady",
+     "said": "3 ze 4",
+     "counted": "3 ze 4: 1,1°, 1,1° a 1,9°. Do 1,5° jen 2 ze 4.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Třetí prstenec otočený dokola dá tři a víc",
+     "said": "10 ze 720 otočení",
+     "counted": "7 ze 720 při dosahu 2°, 16 při 2,5°.",
+     "agrees": true,
+     "why_differs": "Polohy nohou se liší o desetiny stupně; řád je stejný."
+    },
+    {
+     "claim": "Druh znaku jde podle půlky řady: `k`, `k` pod čtvrtinami s `f`, `t` pod první čtvrtinou s `p`",
+     "said": "3 ze 3",
+     "counted": "3 ze 3 se čtením `tedar`; se čtením `kedar` 2 ze 3.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Prstence 1, 3 a 4 nepíšou znak v lavici nikdy: 0 z 5 míst, kde se vysoký znak a lavice potkají",
+     "said": "0 z 5 (`tchor`, `ofchey`, `pchchy`, `soefchees`, `shkeal`)",
+     "counted": "0 z 5, tatáž slova.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Ruka 1 píše znak v lavici na 995 z 2396 takových míst a v 9,5 % slov; 55 slov prstenců by jich mělo asi 5",
+     "said": "995 z 2396; 9,5 %",
+     "counted": "995 z 2396 (v lavici 995, znak a lavice 1283, lavice a znak 118); slov se znakem v lavici 987 z 10 481, tedy 9,4 %; na 55 slov 5,2.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Řádek 70 se znakem `c` nemá znak v lavici a má tři slova na holé `k` (`keody`, `keody`, `kedy`)",
+     "said": "jak je psáno",
+     "counted": "Stojí tam; řádek má `k` 4, `t` 1, `f` 1.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "V textu jde znak v lavici po `-n` 1,6krát až 2krát častěji",
+     "said": "1,6 / 1,9",
+     "counted": "1,60 / 1,86.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Čtvrtý prstenec má `c` (10°) a `f` (16°) vedle sebe; střed má jediný znak v lavici celého listu, `ocfhor`",
+     "said": "jak je psáno",
+     "counted": "`c` 7,7° až 12,3°, noha `f` 15,5°; `ocfhor` je jediné slovo kola se znakem v lavici.",
+     "agrees": true,
+     "why_differs": ""
+    }
+   ],
+   "more_fits": "Polohy vnitřního kola podle znaků bloku z pokusu 24: při poloze bloku `rary` (107,8°) a bloku `salf` se znaky `y` a `f` (102,9°) nestojí pod žádným `c` řady vysoký znak do 2° a řádky těch bloků (50, 51; 63, 64) nemají `ckh` ani `cth`: 2 ze 2. Při poloze bloku `raral` (300,5°) stojí pod `c` `t` z `tchor` a `t` z `otal` a řádek 80 má `cth`.",
+   "more_misfits": "1) Při poloze bloku `qolsa` (34,6°) stojí pod `c` `t` z `teodar`; řádky 78 a 79 mají jen `cph`. 2) U bloku `raral` stojí pod `c` jen `t`, a řádek 81 má `ckh`. 3) `tedar` je od `c` 1,9°; do 1,5° jsou to 2 čtvrtiny ze 4 a to dá 35 otočení ze 720. 4) `c` bylo vybráno po prohlédnutí: některý ze 17 znaků řady má pod sebou vysoký znak třetího prstence ve třech čtvrtinách v 63 otočeních ze 720. 5) Pod `c` řady stojí na třetím prstenci jen dvounohé znaky; `cph` a `cfh` tak postup udělat neumí, a ruka 1 jich píše 145 z 995 (list f66r 4). 6) Na čtvrtém prstenci stojí pod `c` řady `l`, pravý okraj značky `t`, `otodal` (nohy `t` 3,1° vedle) a nic.",
+   "by_hand": "První místo, kolo, jak je nakreslené. Pod `c` první kopie stojí `k` z `lkeeol`, pod druhou značka `k`, pod třetí `t` z `tedar`, pod čtvrtou `v`. Postup tedy dá `ckh`, `ckh`, `cth` a ve čtvrté čtvrtině nic. Kde mlčí: neříká, jak se k psanému slovu najde jeho vysoký znak na vnitřním kole, tedy kdy je „pod `c`“; neříká nic o jednonohém znaku v lavici. Druhé místo, vnitřní kolo otočené podle znaků bloku (rings 3 a 4 jako jeden kus). Blok `rary`, 107,8°: pod čtyřmi `c` nestojí nic do 2° (`tchor` je 2,5° vedle); postup říká psát znak vedle lavice a řádky 50 a 51 to tak mají (`opchedy`, `chefchy`, `ypches`, `cholpchd`). Blok `raral`, 300,5°: pod `c` druhé kopie `t` z `tchor` (1,7° vedle), pod třetí `t` z `otal` (1,4°); postup říká `cth`; řádek 80 má `shcthy`, řádek 81 `shckhar`. Polohy bloků `sals`, `qor`, `dary` a `ykeol` jsem neměla.",
+   "said_again": "Znak v lavici by nebyl znak abecedy, ale poloha: vysoký znak vnitřního kola pod `c` řady. Na kole, jak je nakreslené, to tak stojí třikrát ze čtyř (do 2°; s jakýmkoli znakem řady by to vyšlo v 63 otočeních ze 720), druh znaku jde podle půlky řady a prstence samy znak v lavici nepíšou ani jednou z pěti míst. Na čtyřech blocích listu, kde znám polohu kola, to sedí u tří řádkových dvojic napůl: kde pod `c` nestojí nic, znak v lavici není (2 ze 2); kde stojí `t`, je `cth` jednou ze dvou.",
+   "next_look": "Dopočítat polohu vnitřního kola pro zbylé bloky (`sals`, `qor`, `dary`, `ykeol`) s opravenými bloky od RemoteFox a u každé přečíst, co stojí pod čtyřmi `c`; řádky 52, 55 a 59 mají `ckh` i `cth`."
+  },
+  {
+   "name": "[4] `t` ve sloupci znaků otevírá úsek psaný s `t`",
+   "checks": [
+    {
+     "claim": "25. znak sloupce je `t`, stojí sám mezi řádky 72 a 73 a nemá řádek; 30. znak je `t` před řádkem 77",
+     "said": "jak je psáno",
+     "counted": "25. a 30. znak sloupce je `t`; na skenu stojí první mezi `x` a `o`, mezi řádky 72 a 73.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Řádky 73 až 76: `t` 12, `k` 6, k tomu `cth` třikrát; řádek 77 `k` 6, `t` 0; řádek 78 `k` 1",
+     "said": "jak je psáno",
+     "counted": "Stejně; v řádcích 73 až 76 je i jedno `ckh` a jedno `p`.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Vysoké znaky sloupce samého stojí seřazené: `f f f f t t p`",
+     "said": "7 ze 7",
+     "counted": "`f f f f t t p`, žádné `k`. Na skenu mají čtyři `f` jednu smyčku, obě `t` dvě, `p` smyčky po obou stranách.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Po prvním `t` sloupce mají řádky znaky se smyčkou",
+     "said": "23 ze 45",
+     "counted": "23 ze 45 (`t` 16, `p` 2, `cth` 4, `cph` 1).",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Před prvním `t` sloupce mají řádky znaky se smyčkou",
+     "said": "34 ze 123",
+     "counted": "31 ze 120 (`t` 15, `p` 9, `cth` 5, `cph` 2 ze 120 vysokých znaků řádků 50 až 72).",
+     "agrees": false,
+     "why_differs": "Přepsání: jeho vlastní tabulka listu dává 165 vysokých znaků a 54 se smyčkou, po odečtení 45 a 23 zbývá 120 a 31."
+    },
+    {
+     "claim": "Řádky 53 (`t` 3, `k` 2) a 63 (`t` 2, `k` 0) nemají `t` ve sloupci poblíž",
+     "said": "jak je psáno",
+     "counted": "Stejně; u řádku 53 stojí `sh`, u 63 `y`.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "f49v: `k` před řádkem 14 (řádek má `t` 1), `k` před řádkem 50 (`k` 4), `p` před řádkem 18 (`k` 1), `p` před řádkem 32 (`t` 3, `k` 1)",
+     "said": "2 ze 4",
+     "counted": "2 ze 4, počty v řádcích stejné.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "V knize má řádek, který začíná holým `t`, ve zbytku `t`",
+     "said": "38 % proti 34 % ze své stránky",
+     "counted": "225 ze 689 (33 %) proti 30 % až 33 % u tří rukou dohromady (208 řádků mimo první řádky odstavců). 38 % (63 ze 166 proti 29 %) má ruka 1 sama.",
+     "agrees": false,
+     "why_differs": "Jeho výpis říká pro tři ruce dohromady 0,327 proti 0,298; do hlášení se dostalo číslo ruky 1 vedle základu jiné ruky."
+    },
+    {
+     "claim": "Na kole je téhož druhu jen dvojice značek `t` (4. prstenec, 121°) a `k` (3. prstenec, 126°)",
+     "said": "4,6° od sebe",
+     "counted": "Středy nohou 121,1° a 125,3°, tedy 4,2° od sebe.",
+     "agrees": true,
+     "why_differs": ""
+    }
+   ],
+   "more_fits": "1) Řádky 73 až 76 po volných a vynucených místech: volný dvounohý znak je `t` 8krát z 8 a všech 6 `k` stojí na vynucených místech; řádek 77 má volné `k` 2 ze 2. 2) Podíl `t` mezi `k` a `t`: před osamělým `t` 15 z 92 (16 %), v řádcích 73 až 76 12 z 18 (67 %), v řádcích 77 až 81 4 z 18 (22 %). 3) f49v se znakem `f` před řádkem 2 (`k` 2, `t` 0): 3 z 5.",
+   "more_misfits": "1) f49v nemá ve sloupci žádné `t`, a přesto má 7 řádků z 26 víc `t` než `k` (10, 14, 16, 28, 32, 34, 36); `t` je tam 20 z 58. 2) `p` před řádkem 80 má smyčky po obou stranách, řádky 80 a 81 mají `k` 5 a `t` 2. 3) Po druhém `t`: řádky 79 až 81 mají `t` 4 z 11. 4) Řádek 53 má `t` 3 z 5, všechna po `qo`, dvacet řádků před osamělým `t`. 5) Bez řádku stojí ve sloupci i `o` mezi řádky 66 a 67; tomu postup úlohu nedává a tabulka 4 ho vynechává. 6) Holé `t` na začátku řádku je u ruky 5 pravidlo samo o sobě: 13 řádků začíná holým `t` a žádný holým `k` (na listu 4 a 0: 57, 69, 70, 75); `t` u okraje tedy může být i jen znak začátku řádku.",
+   "by_hand": "První místo, f49v. Sloupec je `f o r y e 140 k s p o 192 y e 140 164 p o 192 y e 140 d y e k y`: `t` v něm není. Postup tedy žádný úsek neotevře a list má být psaný jedním znakem. Stojí tam `k` 38 a `t` 20 a řádky 10, 14, 16, 28, 32, 34 a 36 mají `t` víc než `k`. Postup neříká, odkud ta `t` jsou, ani co dělají `k` a `p` sloupce. Druhé místo, f66r od řádku 50. Až do osamělého `t` má být všude `k`: stojí `k` 77 a `t` 15, řádky 53 a 63 mají `t` víc. Osamělé `t` otevře úsek: řádky 73 až 76 `t` 12, `k` 6. Druhé `t` stojí před řádkem 77 a ten je už celý `k` (6 ze 6): obrat tedy platí od řádku, u kterého znak stojí. Dál `k` 8 a `t` 4. Kde postup mlčí: jestli se osamělé `t` počítá k řádku 72, nebo 73, a co ostatní vysoké znaky sloupce (`f` čtyřikrát, `p`).",
+   "said_again": "Na listu f66r je mezi dvěma `t` sloupce úsek čtyř řádků, kde je každý volný dvounohý znak `t` (8 z 8) a `k` stojí jen tam, kde ho nutí `qo`, `l` nebo `che`; hned od řádku s druhým `t` je zase `k`. Znak před řádkem by pak byl příkaz ke smyčce, ne místo na kole. Je to jeden úsek na jednom listu; druhý list se sloupcem `t` ve sloupci nemá a úseky s `t` má stejně.",
+   "next_look": "V opravených blocích od RemoteFox: ke kterému slovu sloupce osamělé `t` patří (`doly`, nebo `saiin`) a jestli řádky 73 až 76 tvoří jeden blok. Je to čtení jeho přepisu, bez počítání."
+  },
+  {
+   "name": "[5] Bližší vysoký znak v řadě",
+   "checks": [
+    {
+     "claim": "V řadě stojí `l`, `d`, `r` 5, 4 a 3 místa před `k`, `y` a `c` 4 a 5 míst za `t`, `o` 6 před `k` a 7 za `t`",
+     "said": "jak je psáno",
+     "counted": "Místa 2, 3, 4 proti 7; 15, 16 proti 11; `o` na místě 1: stejně.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Kolo: po `l`, `d`, `r` vždy `k`",
+     "said": "6 ze 6 (`lkeeol`, `olkeedal`, `rkedam`, `arkaldy`, `dkals`, `dkedar`)",
+     "counted": "6 ze 6 uvnitř slov.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Kolo: po `y` `t` (`yty`); po `o` `k` 8 a `t` 8",
+     "said": "1; 8 a 8",
+     "counted": "`yty` 1; po `o` uvnitř slova `k` 8 a `t` 8 bez `qokar`, s ním `k` 9.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "Text, podíl `t`: po `l` 7 % (ruce 2 a 3), po `d` 2 z 18, po `o` 38 až 48 %, po samotném `c` 71 % (ruka 1, 29 ze 41)",
+     "said": "jak je psáno",
+     "counted": "Po `l` 54 ze 743 (7 %); po `d` 2 z 18; po `o` 38 / 45 / 48 %; po `c` 29 ze 41.",
+     "agrees": true,
+     "why_differs": ""
+    },
+    {
+     "claim": "`y` by mělo dát `t` a dává 44 %; `r` stojí v řadě dvakrát (místa 4 a 12)",
+     "said": "jak je psáno",
+     "counted": "314 ze 711 (44 %); `r` na místech 4 a 12.",
+     "agrees": true,
+     "why_differs": ""
+    }
+   ],
+   "more_fits": "Když se počítá i přes položky: `dal` `karody`, `l` `k` a `y` `t` na čtvrtém prstenci; po `l` 4 ze 4, po `d` 2 ze 2, po `y` 2 ze 2. Z 11 míst kola, kde před znakem stojí `l`, `d`, `r` nebo `y`, sedí 10. Ruka 5: po `l` `k` 20 z 21.",
+   "more_misfits": "1) `teodar` hned po `dar`: `r` na čtvrtém místě dává `k`, stojí `t`. 2) Po samotném `c` u rukou 2 a 3 `t` jen 7 z 16. 3) Po `y` na listu f66r `k` 9 z 10. 4) Pět dvounohých znaků kola má před sebou znak, který v řadě není: `shkeal` a `tedar` po `sh`, značka `k` po `chedaiin` (`n`), `eeety` a `sheky` po `e`. 5) Po `r` uvnitř slova v textu rukou 2 a 3 `k` 5 ze 7, u ruky 1 takové místo není.",
+   "by_hand": "První místo, f66r.55 `ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin`. `ykeeody`: `y` je 4 místa za `t` a 8 před `k`, vyjde `t`; stojí `k`. `dyky`: totéž, vyjde `t`; stojí `k`. `choekeey`, `chekeody`: před znakem `e`, které v řadě není; postup mlčí. `okeody`, `qokeey`, `rotaiin`: `o`, kterékoli. Druhé místo, f66r.61 `qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy`. `lkar`: `l` je 5 míst před `k`, vyjde `k`; stojí `k`. `cheky`: `e`, postup mlčí. `qokchey`, `qokaiir`, `okedy`: kterékoli. Ze tří míst, kde postup něco říká, sedí jedno; šestkrát říká „kterékoli“ a třikrát mlčí.",
+   "said_again": "Řada sama by byla tabulka pro dvounohý znak: znak napsaný naposled se v ní najde a píše se bližší z `k` a `t`. Sedí to u znaků, které stojí v řadě před `k` (`l`, `d`, `r`: kolo 6 ze 6, text po `l` 93 %), a u `c` v ruce 1. U `y`, které má říkat `t` nejhlasitěji, to text nepíše. Proti hypotéze 1 nemá nic navíc, co by sedělo, a má navíc `c`.",
+   "next_look": "Jen když hypotéza 1 padne u `y`: pak se obě liší právě v `c`, a stačí spočítat `t` po samotném `c` v ruce 4 a 5."
+  }
+ ],
+ "table_checks": [
+  {
+   "claim": "Tabulka 1 celá: konec slova a vysoký znak dalšího slova (bucket, řádky mimo první řádky odstavců, ruka 1 / ruce 2 a 3)",
+   "said": "šest řádků a řádek „any“, např. po `-y` 55,5 % / 60,8 %, `k` 1,35 / 1,26, první znak 2,03 / 1,13; any 43,8 % / 50,7 %, podíl `t` 0,36 / 0,31",
+   "counted": "Všechny buňky stejně na 0,01 (7004 a 15 562 dvojic, obě slova delší než jeden znak). Sloupec „vysoký znak je první znak slova“ je první prostý znak `k t p f`; s lavicí by po `-y` u ruky 1 bylo 1,47.",
+   "agrees": true,
+   "why_differs": "Rozdíly o 0,01 (1,22 proti 1,21 a podobně): on třídí slovo podle prvního vysokého znaku, já podle toho, jestli znak ve slově je."
+  },
+  {
+   "claim": "Podoba „jak je psáno“ dává stejnou tabulku",
+   "said": "stejnou",
+   "counted": "Tvar stejný (po `-y` víc a jako první znak, po `-n` v lavici, po `-l`, `-r`, `-s` míň, podíl `t` plochý). Řádky `-o` a `-s` se liší: po `-o` u ruky 1 44,9 % proti 39,0 % a první znak 2,81 proti 2,19; po `-s` 29,2 % / 23,7 % proti 38,0 % / 29,6 %.",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Tabulka 2: po `l` uvnitř slova, po začátku `qo`",
+   "said": "6 ze 17 / 38 z 326 / 15 ze 416; 149 ze 468 / 270 z 1316 / 223 z 1070",
+   "counted": "6 ze 17 / 39 z 327 / 15 ze 416; 150 ze 469 / 270 z 1317 / 223 z 1070.",
+   "agrees": true,
+   "why_differs": "Vždy o jedno slovo: jeho čtení nečitelné slovo vyhodí a s ním na začátku řádku i slovo za ním; já nechávám nečitelné slovo na místě."
+  },
+  {
+   "claim": "Tabulka 2: po `ol`",
+   "said": "`olk` 252, `olt` 19 (ruce 2 a 3)",
+   "counted": "`olk` 258, `olt` 19 pro výběr z nadpisu tabulky.",
+   "agrees": false,
+   "why_differs": "252 je z jiného jeho skriptu, kde slovo před musí mít aspoň dva znaky."
+  },
+  {
+   "claim": "Tabulka 2: po `che`, `she` (ruka 2); první znak po slově na `-l` a na `-y`; po `y` uvnitř slova; po samotném `c`; celkem",
+   "said": "24 ze 113; 14/54, 33/127, 32/159; 105/320, 100/206, 66/149; 130/297, 119/256, 65/158; 29 ze 41; 36 / 31 / 31 %",
+   "counted": "Všechno stejně. `che`, `she` je slovo, které tak začíná, se znakem na třetím místě; kdekoli ve slově 27 ze 119. U ruky 3 je to 15 z 65, u ruky 1 16 ze 43.",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Tabulka 2: po začátku `o`",
+   "said": "354 z 922 (38 %) / 444 z 984 (45 %) / 665 z 1400 (48 %)",
+   "counted": "Ta čísla jsou „po jakémkoli `o` uvnitř slova kromě začátku `qo`“ (moje 354 z 922 / 444 z 984 / 666 z 1403). Po začátku `o` samém: 254 ze 668 (38 %) / 427 z 931 (46 %) / 622 z 1267 (49 %).",
+   "agrees": false,
+   "why_differs": "Do řádku se dostala čísla jiného třídění, než říká jeho název; procenta vyjdou skoro stejně. Jeho vlastní výpis má pro začátek `o` 254 ze 668, 427 z 931 a 621 z 1264."
+  },
+  {
+   "claim": "Tabulka 2: v lavici `cth` z `cth` a `ckh`",
+   "said": "545 z 850 (64 %) / 175 ze 471 (37 %) / 124 z 349 (36 %)",
+   "counted": "Stejně, ale přes všechny řádky a všechna slova. Pro výběr z nadpisu tabulky (řádky mimo první, první slovo vynecháno) 463 ze 717 (65 %) / 159 ze 424 (38 %) / 94 z 279 (34 %).",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Dvojice slov v knize: `okey` 64 `otey` 58; `oky` 104 `oty` 117; `okeey` 183 `oteey` 145; `okal` 154 `otal` 136; `kchor` 20 `tchor` 21; `qokar` 158 `qotar` 64; `sheky` 33 `shety` 9; `lkeeol` 2 `lteeol` 0",
+   "said": "jak je psáno",
+   "counted": "Všech šestnáct počtů stejně (všechny lokusy kromě f57v).",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Tabulka 3: další volný znak téhož řádku je stejný; s volnými znaky stránky rozdanými znovu",
+   "said": "60,9 / 60,5 / 57,4 %; rozdané 56,8 / 55,9 / 51,9 % (nad každým z 200 rozdání)",
+   "counted": "60,9 / 60,5 / 57,4 %; rozdané 56,8 / 55,9 / 51,9 %, žádné z 200 rozdání nedosáhne. Rozdání drží počet `k` a `t` na stránce a místa; místa byla určena pravidlem předem. Přidala jsem dvě rozdání, která drží víc: jen mezi místy se stejným znakem před sebou 57,4 / 56,3 / 52,4 % (žádné z 200 nedosáhne); jen mezi výskyty téhož slova (`k` a `t` jako jeden znak) 59,9 / 57,5 / 53,2 % (u ruky 1 dosáhne 16 rozdání z 200, u rukou 2 a 3 žádné). Dvojice, kde nejde o totéž slovo: 60,9 / 61,0 / 57,6 %.",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Tabulka 3: poslední volný znak řádku a první dalšího jsou stejné",
+   "said": "59,3 / 55,7 / 54,3 %; rozdané 55,8 / 54,7 / 51,9 % (u rukou 2 a 3 uvnitř rozdání)",
+   "counted": "59,6 / 55,5 / 54,3 %; rozdané 55,6 / 54,7 / 52,0 %. U ruky 1 dosáhne skutečnou hodnotu 1 rozdání z 200, u ruky 2 82, u ruky 3 27.",
+   "agrees": true,
+   "why_differs": "Tři desetiny: jinak bereme, který řádek je „další“, když mezi nimi leží řádek bez volného znaku."
+  },
+  {
+   "claim": "Věta ze shrnutí pravidelnosti: stav nepřechází přes konec řádku",
+   "said": "nepřechází",
+   "counted": "U rukou 2 a 3 ne; u ruky 1, která psala kolo, ano (59,6 % proti 55,6 %).",
+   "agrees": false,
+   "why_differs": "Shrnutí je silnější než jeho vlastní tabulka, která výjimku ruky 1 uvádí."
+  },
+  {
+   "claim": "Tabulka 3: řádek, který začíná holým `t`; řádek, který začíná slovem s `k`",
+   "said": "38 % proti 34 %; 27 % proti 31 %",
+   "counted": "Holé `t`: 225 ze 689 (33 %) proti 30 až 33 % (tři ruce, řádky mimo první). 27 % proti 31 % sedí, ale je to řádek, který začíná `qok` (232 z 857); holé `k` má 12 z 62 (19 %) proti 30 %.",
+   "agrees": false,
+   "why_differs": "Viz hypotéza 4; v jeho výpisu je 0,327 proti 0,298 a 0,271 proti 0,308."
+  },
+  {
+   "claim": "Tabulka 4: list f66r řádek po řádku, znak před řádkem, `k`/`t`, `p`, `f` a znaky v lavici",
+   "said": "32 řádků",
+   "counted": "Všech 32 řádků stejně (celkem `k` 97, `t` 31, `p` 11, `f` 8, `ckh` 5, `cth` 9, `cph` 3, `cfh` 1). V seznamu chybí znak `o` bez řádku mezi řádky 66 a 67; uveden je jen znak `t` bez řádku.",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Tabulka 5: ruka 1 v lavici 995, vysoký znak a lavice 1283, lavice a vysoký znak 118; prstence 1, 3, 4: 0, 4, 1",
+   "said": "jak je psáno",
+   "counted": "Stejně.",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Shrnutí: podíl `t` zůstává po každém konci mezi 0,20 a 0,41; po `l` `k` 93 %, po `qo` 79 %, po `che`/`she` 79 %, první po `-l` 77 %",
+   "said": "jak je psáno",
+   "counted": "Pro šest konců tabulky ano (po `-d` u ruky 1 0,50 z 93 dvojic). 93 % jsou ruce 2 a 3; 79 % po `qo` taky (ruka 1 68 %); 79 % po `che`/`she` je ruka 2 (ruka 3 77 %, ruka 1 63 %); 77 % všechny tři ruce.",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Zkoušené čtení 0: sousedé po směru hodin, slovo za slovem: vysoký znak po `-l` 5 z 8, po `-y` 5 z 9, po `-n` 2 ze 4, po `-r` 4 ze 7",
+   "said": "jak je psáno",
+   "counted": "Stejně, spočítáno ručně z položek tří prstenců (se čtením `tedar`).",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Zkoušené čtení 1: poslední značka skupiny jako konec, slovo za ní: po `y` 0 ze 3, po `r` 3 ze 3, po `o` 3 ze 3, po `l` 1 z 1, po `d` 2 ze 2, po `m` 0 ze 2",
+   "said": "jak je psáno",
+   "counted": "Stejně (`daiir`, `chedaiin`, `dar`; `okees`, `opaiin`, `okeey`; `rkedam`, `lkeeol`, `tchor`; `shkeal`; `soefchees`, `okeeod`; `sos`, `aiin`).",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Zkoušené čtení 3: na jednom paprsku přes pásy (nohy do 3°) 20 dvojic, stejný počet smyček 9, různý 11",
+   "said": "20; 9 a 11",
+   "counted": "21 dvojic, stejná smyčka 12, různá 9 (prstence, řada a střed; moje polohy nohou).",
+   "agrees": false,
+   "why_differs": "Záleží na polohách na desetiny stupně, hlavně ve středu. Obojí říká totéž: pravidlo tam není."
+  },
+  {
+   "claim": "Zkoušené čtení 6: půlka kola jako přepínač: prstence 3 a 4 12 z 15 dvounohých podle úhlu a 15 z 18 vysokých podle čtvrtin podle počtu; první prstenec proti (4 ze 14)",
+   "said": "jak je psáno",
+   "counted": "12 z 15 (8 z 9 a 4 ze 6), 15 z 18 (9 z 11 a 6 ze 7), 4 ze 14; se čtením `kedar` 11 z 15. Střed 2 ze 6 (v hlášení není).",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Zkoušené čtení 8a: vnitřní kolo otočené o −25,8° dá značku `t` čtvrtého prstence pod `t` řady a značku `f` pod `f` naráz (značky 105,0° od sebe, `f` a `t` řady 105,2°); náhodou asi 1 z 11",
+   "said": "105,0° a 105,2°; 1 z 11",
+   "counted": "Značky 105,6° od sebe podle nohou, 104,7° podle středu inkoustu; v řadě 105,2°. Vzdálenost dvou značek padne do 1° od některé ze 16 vzdáleností `f` nebo `p` a `t` v řadě v 8,2 % (1 z 12), do 0,5° ve 4,6 % (1 z 22).",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Zkoušené čtení 10: `ot` jde po `-y` ve 45 %, `qok` v 79 %; slova na `s` s `k`: `t` 275 z 946 proti 294",
+   "said": "jak je psáno",
+   "counted": "45 % a 79 % u rukou 2 a 3 (467 z 1044, 1495 z 1890); u ruky 1 34 % a 53 %. 275 z 946 proti 293,9 stejně: je to `t` v celých řádcích, které mají slovo na `s` (ne `sh`) na druhém nebo dalším místě.",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Nejbližší netrefa: po značce `y` nemá slovo vysoký znak 3krát ze 3; dvě ze tří netref půlky leží u kraje (značka `t` 13° před půlkou s `p`, `otey` 17° za ní)",
+   "said": "jak je psáno",
+   "counted": "3 ze 3; 13,0° a 16,2°.",
+   "agrees": true,
+   "why_differs": ""
+  },
+  {
+   "claim": "Nevysvětlené 2, 7, 8, 9, 11: pátá buňka čtvrtin čtvrtého prstence `m`, `k`, `t`, `oteeody`; změna třetího prstence přichází až u `ofchey`; prstence 3 a 4 nemají `p`, první má dvě vedle sebe; řada má `x` před `k`; sloupec f66r má čtyři `f`, dvě `t`, jedno `p` a žádné `k`",
+   "said": "jak je psáno",
+   "counted": "Stejně podle čtení; druhé `p` prvního prstence (`pchchy`) je na skenu sporné.",
+   "agrees": true,
+   "why_differs": ""
+  }
+ ],
+ "not_reached": [
+  "Zkoušené čtení 2 (čtvrtý prstenec ob jednu položku a pozpátku), 4 (protějšek přes osu čtvrtiny, 1 z 8), 5 (totéž místo v sousední a protější čtvrtině) a 7 (po paprscích středu ven) jsem nepřepočítala.",
+  "Zkoušené čtení 8b a 8c (poloha „y pod o“ jako otočení o vzdálenost `k` a `t` v řadě; čtvrt otočky podle počtu) a druhou větu čtení 9 (znak před řádkem jako značka prstenců 1 a 3 s dalším vysokým znakem: „2 z 5 řádků s `t`“).",
+  "Počty po rukách u řádků s `p` a bez `f` (jeho výpis má 67 ze 126, 133 z 346 a zbytek); ověřila jsem jen součet 305 ze 721.",
+  "Čísla z jeho výpisů, která v hlášení nejsou (řádky se čtyřmi a více volnými znaky jednoho druhu, sousední řádky se stejnou většinou).",
+  "Polohy vnitřního kola pro bloky `sals`, `qor`, `dary` a `ykeol` (úhly na stránce nejsou), takže u hypotézy 3 jsem prošla jen čtyři bloky z osmi.",
+  "Věty o dřívějších pokusech 10, 12 a 22 (že z řádku jako úseku prstence nechaly jen řádky 50 a 63) a soud, že tři z devíti dvojic řádku 51 jsou volné.",
+  "Řádky 73 až 76 listu jsem na skenu viděla jako celek ve dvou výřezech; znak po znaku jsem prošla jen ta slova, která jmenuju.",
+  "Deset jednonohých a dvounohých znaků ve středu a v řadě jsem neměřila na nohy, polohy jsou z podílu znaku na inkoustu položky (řada z pack.json)."
+ ],
+ "scan_observations": [
+  "Třetí prstenec, 207° až 220° (`r3_kedar.jpg`, vedle `r3_tchor.jpg`, `r3_otey.jpg`, `r3_dkedar.jpg`): vysoký znak má u levé nohy zavřenou smyčku doleva, stejně jako `t` v `tchor` a `otey` téhož prstence; `k` v `dkedar` má levou nohu rovnou. Čtu `tedar`. Nohy na 208,6° a 209,6°.",
+  "První prstenec, `pchchy` na 151° (`zoom_pchchy.jpg`, `one_leg_compare.jpg`): noha, praporek doprava a příčka doleva jako u `f` v `soefchees`; vlevo nahoře je jen slabá stopa, ne zavřená smyčka, jakou má `p` v `opaiin` o 17° dál. Přepis čte `p`; já to nechávám jako sporné.",
+  "První prstenec, čtrnáct dvounohých znaků (`two_legs_ring1.jpg`): `k` jedenáctkrát, `t` třikrát (`yty`, `otey`, `oty` se širokou dvojí smyčkou), jak je má přepis. `k` v `shkeal` sahá až do vodicí linky.",
+  "Třetí a čtvrtý prstenec (`r3_a.jpg` až `r3_e.jpg`, `r4_a.jpg` až `r4_c.jpg`, `r4_sheky.jpg`): `okeeod`, `lkeeol`, `dkedar` a obě samostatné značky `k` mají levou nohu rovnou; `eeety`, `otal`, značka `t`, `teodar`, `otodal`, `oteeody` mají smyčku vlevo. `sheky` má `k` s krátkou rovnou levou nohou.",
+  "Jednonohé znaky (`one_leg_compare.jpg`): `defo`, značka `f` prvního prstence, `ofol`, `yf` a značka `f` čtvrtého prstence mají zavřenou smyčku vpravo a příčku doleva; `soefchees` a `ofchey` mají místo smyčky praporek jako deváté místo první kopie řady. Deváté místo řady má čtyři tvary: kříž s háčkem, smyčka s ocasem vlevo dole, a dvakrát smyčky po obou stranách.",
+  "Druhá čtvrtina, 106° až 136°, přes tři pásy (`q2_bands.jpg`): `c` řady (126,4°) stojí nad pravou nohou značky `k` třetího prstence (nohy 124,6° a 126,1°); `y` řady (121,0°) nad značkou `t` čtvrtého prstence (nohy 120,2° a 122,0°). Na čtvrtém prstenci stojí `y` a pak `t`, na 38,7° `l` a pak `k` (`r4_a.jpg`).",
+  "Třetí čtvrtina: `y` řady (207,1°) stojí nad levou nohou `t` v `otodal` (nohy 207,1° a 208,7°; `r4_b.jpg`).",
+  "Střed (`centre_cuts_1.jpg` až `_3.jpg`, `centre_otodaram.jpg`, `centre_otardaly.jpg`): `otodaram` má `t` se zavřenou smyčkou vlevo (nohy 46,8° a 48,7°); `oparairdly` `p` se smyčkami po obou stranách; `olkeedal` `k` (nohy 206,3° a 207,5°); u `otardaly` je pravá smyčka jasná a levá slabá, pod kresbou vlasů. Paprsky: `okeely` `k`, `ocfhor` jednonohý znak s praporkem přes lavici, `okear` `k`, `arkaldy` `k`; `aralarar` bez vysokého znaku.",
+  "List f66r, sloupec znaků (`leaf_column_cuts.jpg`): čtyři znaky čtené `f` (před řádky 57, 64, 65, 69) mají jednu smyčku, ten před řádkem 65 ocas vlevo dole; znak před řádkem 80 má smyčky po obou stranách (`p`); obě `t` mají smyčku u levé nohy. První `t` stojí mezi `x` a `o`, ve výšce mezi řádky 72 a 73, a řádek nemá.",
+  "List f66r, řádky 73 až 77 (`leaf_lines_73_77_left.jpg`, `leaf_lines_73_77_right.jpg`): smyčka u levé nohy je vidět v `qoteeod`, `qotol`, `otchedy`, `oteochey`, `tolchedy`, `tcheo`, `oteody` a `qotal`; řádek 77 má nohy rovné. Úsek s `t` je na pergamenu, ne jen v přepisu."
+ ],
+ "files": [
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/wheel_inventory.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/wheel_inventory_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/wheel_inventory.json",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/wheel_chance.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/wheel_chance_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/two_discs.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/two_discs_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/text_count.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/text_count_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/leaf_and_book.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/leaf_and_book_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/more_counts.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/more_counts_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/last_counts.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/last_counts_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/strips.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r3_kedar.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r3_tchor.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r3_otey.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r3_dkedar.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r3_a.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r3_b.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r3_c.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r3_d.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r3_e.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r4_a.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r4_b.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r4_c.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r4_sheky.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/q2_bands.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r1_a.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/r1_b.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/one_leg_compare.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/one_leg_compare.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/zoom_pchchy.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/zoom_pchchy.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/two_legs_ring1.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/two_legs_ring1.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/centre_cuts.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/centre_cuts_1.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/centre_cuts_2.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/centre_cuts_3.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/centre_otodaram.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/centre_otardaly.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/leaf_column_cuts.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/leaf_column_cuts.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/leaf_lines_73_77_left.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/vysoky_znak/leaf_lines_73_77_right.jpg"
+ ]
+}

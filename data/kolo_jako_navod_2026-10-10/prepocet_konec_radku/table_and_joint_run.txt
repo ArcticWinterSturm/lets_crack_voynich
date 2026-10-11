@@ -1,0 +1,153 @@
+paragraphs 750, lines 4130
+
+== table: last word of a line / word inside, per thousand (lines of 3+ words)
+-- hand 1: 1435 lines, 9071 words that are not last, 7636 neither first nor last
+-am         last   91 =   63.4 | not last    7.5 ->  8.46x | neither first nor last    8.4 ->  7.57x
+-om         last   47 =   32.8 | not last    6.2 ->  5.31x | neither first nor last    6.5 ->  5.00x
+-g          last   47 =   32.8 | not last    1.4 -> 22.85x | neither first nor last    1.6 -> 20.84x
+-ry         last   38 =   26.5 | not last    3.2 ->  8.28x | neither first nor last    3.3 ->  8.09x
+-ly         last   23 =   16.0 | not last    6.9 ->  2.31x | neither first nor last    7.7 ->  2.07x
+-al         last   68 =   47.4 | not last   25.8 ->  1.84x | neither first nor last   28.3 ->  1.68x
+-ar         last   70 =   48.8 | not last   38.9 ->  1.25x | neither first nor last   38.0 ->  1.28x
+-ol         last   64 =   44.6 | not last  162.9 ->  0.27x | neither first nor last  167.5 ->  0.27x
+-or         last   42 =   29.3 | not last  115.6 ->  0.25x | neither first nor last  102.7 ->  0.29x
+-ey, eey    last   41 =   28.6 | not last   96.0 ->  0.30x | neither first nor last   99.8 ->  0.29x
+-edy        last    3 =    2.1 | not last    1.4 ->  1.46x | neither first nor last    1.7 ->  1.23x
+-dy         last  167 =  116.4 | not last   56.2 ->  2.07x | neither first nor last   60.1 ->  1.94x
+-aiin, ain  last  271 =  188.9 | not last  128.1 ->  1.47x | neither first nor last  124.8 ->  1.51x
+-o          last   20 =   13.9 | not last   65.5 ->  0.21x | neither first nor last   58.3 ->  0.24x
+   every word in -m: last 101.7, not last 14.9 -> 6.8x; -g: 32.8, 1.4 -> 22.9x
+   o + liquid (ol, or, om, ly, ry): last 149, not last 295; a + liquid (al, ar, am): last 160, not last 72
+-- hands 2 and 3: 2386 lines, 20185 words that are not last, 17799 neither first nor last
+-am         last  372 =  155.9 | not last    5.1 -> 30.85x | neither first nor last    5.4 -> 28.61x
+-om         last   41 =   17.2 | not last    0.6 -> 28.90x | neither first nor last    0.6 -> 27.80x
+-g          last   34 =   14.2 | not last    0.4 -> 31.96x | neither first nor last    0.5 -> 28.18x
+-ry         last   74 =   31.0 | not last    2.0 -> 15.27x | neither first nor last    1.7 -> 17.81x
+-ly         last  120 =   50.3 | not last    6.7 ->  7.52x | neither first nor last    7.3 ->  6.89x
+-al         last  153 =   64.1 | not last   61.5 ->  1.04x | neither first nor last   64.6 ->  0.99x
+-ar         last  103 =   43.2 | not last   86.1 ->  0.50x | neither first nor last   85.7 ->  0.50x
+-ol         last  111 =   46.5 | not last   73.5 ->  0.63x | neither first nor last   71.0 ->  0.66x
+-or         last   67 =   28.1 | not last   39.6 ->  0.71x | neither first nor last   37.2 ->  0.75x
+-ey, eey    last  106 =   44.4 | not last  122.5 ->  0.36x | neither first nor last  123.9 ->  0.36x
+-edy        last  212 =   88.9 | not last  176.5 ->  0.50x | neither first nor last  180.4 ->  0.49x
+-dy         last  221 =   92.6 | not last   57.8 ->  1.60x | neither first nor last   60.1 ->  1.54x
+-aiin, ain  last  249 =  104.4 | not last  168.0 ->  0.62x | neither first nor last  162.6 ->  0.64x
+-o          last   27 =   11.3 | not last   22.1 ->  0.51x | neither first nor last   21.0 ->  0.54x
+   every word in -m: last 186.1, not last 6.1 -> 30.5x; -g: 14.2, 0.4 -> 32.0x
+   o + liquid (ol, or, om, ly, ry): last 173, not last 122; a + liquid (al, ar, am): last 263, not last 153
+-- hand 5: 94 lines, 780 words that are not last, 686 neither first nor last
+-am         last   17 =  180.9 | not last    7.7 -> 23.51x | neither first nor last    8.7 -> 20.68x
+-om         last    0 =    0.0 | not last    0.0 ->   infx | neither first nor last    0.0 ->   infx
+-g          last    5 =   53.2 | not last    0.0 ->   infx | neither first nor last    0.0 ->   infx
+-ry         last    4 =   42.6 | not last    1.3 -> 33.19x | neither first nor last    1.5 -> 29.19x
+-ly         last    4 =   42.6 | not last   19.2 ->  2.21x | neither first nor last   21.9 ->  1.95x
+-al         last    4 =   42.6 | not last   67.9 ->  0.63x | neither first nor last   71.4 ->  0.60x
+-ar         last    4 =   42.6 | not last   51.3 ->  0.83x | neither first nor last   55.4 ->  0.77x
+-ol         last    2 =   21.3 | not last   67.9 ->  0.31x | neither first nor last   70.0 ->  0.30x
+-or         last    2 =   21.3 | not last   33.3 ->  0.64x | neither first nor last   30.6 ->  0.70x
+-ey, eey    last    4 =   42.6 | not last   93.6 ->  0.45x | neither first nor last   84.5 ->  0.50x
+-edy        last    8 =   85.1 | not last  174.4 ->  0.49x | neither first nor last  188.0 ->  0.45x
+-dy         last   13 =  138.3 | not last  155.1 ->  0.89x | neither first nor last  157.4 ->  0.88x
+-aiin, ain  last    6 =   63.8 | not last   73.1 ->  0.87x | neither first nor last   70.0 ->  0.91x
+-o          last    0 =    0.0 | not last   26.9 ->  0.00x | neither first nor last   23.3 ->  0.00x
+   every word in -m: last 191.5, not last 7.7 -> 24.9x; -g: 53.2, 0.0 -> infx
+   o + liquid (ol, or, om, ly, ry): last 128, not last 122; a + liquid (al, ar, am): last 266, not last 127
+
+== the joint inside one line: lines that neither open nor close a paragraph
+such lines: 2638; of hand 1 1023, of hands 2 and 3 1494
+all hands      begins with q                    ends in -m      :  74 lines of  426, dealt inside pages  53.4; reach it     0 of 1000, as low  1000 of 1000
+all hands      extra p taken off the first word ends in -m      :   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+all hands      begins with p                    ends in -m      :  11 lines of   32, dealt inside pages   6.5; reach it    30 of 1000, as low   989 of 1000
+all hands      begins with s (not sh)           ends in -m      :  37 lines of  309, dealt inside pages  48.0; reach it   982 of 1000, as low    25 of 1000
+all hands      begins with o                    ends in -m      :  52 lines of  407, dealt inside pages  65.2; reach it   988 of 1000, as low    17 of 1000
+all hands      begins with y                    ends in -m      :  88 lines of  428, dealt inside pages  84.1; reach it   305 of 1000, as low   748 of 1000
+all hands      extra y taken off                ends in -m      :   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+all hands      begins with d                    ends in -m      :  78 lines of  479, dealt inside pages  86.3; reach it   894 of 1000, as low   134 of 1000
+all hands      begins with q                    ends in -ly, -ry:  33 lines of  426, dealt inside pages  34.1; reach it   629 of 1000, as low   450 of 1000
+all hands      extra p taken off the first word ends in -ly, -ry:   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+all hands      begins with p                    ends in -ly, -ry:   3 lines of   32, dealt inside pages   3.4; reach it   704 of 1000, as low   526 of 1000
+all hands      begins with s (not sh)           ends in -ly, -ry:  16 lines of  309, dealt inside pages  19.0; reach it   826 of 1000, as low   255 of 1000
+all hands      begins with o                    ends in -ly, -ry:  30 lines of  407, dealt inside pages  20.6; reach it    14 of 1000, as low   993 of 1000
+all hands      begins with y                    ends in -ly, -ry:  21 lines of  428, dealt inside pages  23.2; reach it   744 of 1000, as low   333 of 1000
+all hands      extra y taken off                ends in -ly, -ry:   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+all hands      begins with d                    ends in -ly, -ry:  25 lines of  479, dealt inside pages  27.2; reach it   720 of 1000, as low   366 of 1000
+hand 1         begins with q                    ends in -m      :  24 lines of  167, dealt inside pages  15.1; reach it     6 of 1000, as low   997 of 1000
+hand 1         extra p taken off the first word ends in -m      :   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+hand 1         begins with p                    ends in -m      :   1 lines of    1, dealt inside pages   0.5; reach it   482 of 1000, as low  1000 of 1000
+hand 1         begins with s (not sh)           ends in -m      :   9 lines of   67, dealt inside pages   6.6; reach it   181 of 1000, as low   906 of 1000
+hand 1         begins with o                    ends in -m      :  16 lines of  211, dealt inside pages  21.1; reach it   930 of 1000, as low   111 of 1000
+hand 1         begins with y                    ends in -m      :  17 lines of  170, dealt inside pages  20.3; reach it   857 of 1000, as low   216 of 1000
+hand 1         extra y taken off                ends in -m      :   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+hand 1         begins with d                    ends in -m      :  15 lines of  178, dealt inside pages  19.8; reach it   930 of 1000, as low   120 of 1000
+hand 1         begins with q                    ends in -ly, -ry:   6 lines of  167, dealt inside pages   7.7; reach it   840 of 1000, as low   304 of 1000
+hand 1         extra p taken off the first word ends in -ly, -ry:   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+hand 1         begins with p                    ends in -ly, -ry:   0 lines of    1, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+hand 1         begins with s (not sh)           ends in -ly, -ry:   3 lines of   67, dealt inside pages   2.4; reach it   436 of 1000, as low   800 of 1000
+hand 1         begins with o                    ends in -ly, -ry:  15 lines of  211, dealt inside pages   8.3; reach it     9 of 1000, as low   998 of 1000
+hand 1         begins with y                    ends in -ly, -ry:   3 lines of  170, dealt inside pages   5.1; reach it   932 of 1000, as low   185 of 1000
+hand 1         extra y taken off                ends in -ly, -ry:   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+hand 1         begins with d                    ends in -ly, -ry:   7 lines of  178, dealt inside pages   6.5; reach it   488 of 1000, as low   676 of 1000
+hands 2 and 3  begins with q                    ends in -m      :  48 lines of  245, dealt inside pages  36.5; reach it    12 of 1000, as low   994 of 1000
+hands 2 and 3  extra p taken off the first word ends in -m      :   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+hands 2 and 3  begins with p                    ends in -m      :  10 lines of   30, dealt inside pages   5.9; reach it    39 of 1000, as low   985 of 1000
+hands 2 and 3  begins with s (not sh)           ends in -m      :  28 lines of  231, dealt inside pages  40.7; reach it   998 of 1000, as low     2 of 1000
+hands 2 and 3  begins with o                    ends in -m      :  35 lines of  188, dealt inside pages  43.1; reach it   964 of 1000, as low    59 of 1000
+hands 2 and 3  begins with y                    ends in -m      :  67 lines of  242, dealt inside pages  61.2; reach it   168 of 1000, as low   870 of 1000
+hands 2 and 3  extra y taken off                ends in -m      :   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+hands 2 and 3  begins with d                    ends in -m      :  58 lines of  277, dealt inside pages  60.9; reach it   732 of 1000, as low   330 of 1000
+hands 2 and 3  begins with q                    ends in -ly, -ry:  25 lines of  245, dealt inside pages  25.5; reach it   594 of 1000, as low   500 of 1000
+hands 2 and 3  extra p taken off the first word ends in -ly, -ry:   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+hands 2 and 3  begins with p                    ends in -ly, -ry:   3 lines of   30, dealt inside pages   3.2; reach it   654 of 1000, as low   596 of 1000
+hands 2 and 3  begins with s (not sh)           ends in -ly, -ry:  13 lines of  231, dealt inside pages  16.0; reach it   858 of 1000, as low   223 of 1000
+hands 2 and 3  begins with o                    ends in -ly, -ry:  15 lines of  188, dealt inside pages  12.5; reach it   257 of 1000, as low   831 of 1000
+hands 2 and 3  begins with y                    ends in -ly, -ry:  17 lines of  242, dealt inside pages  16.7; reach it   496 of 1000, as low   611 of 1000
+hands 2 and 3  extra y taken off                ends in -ly, -ry:   0 lines of    0, dealt inside pages   0.0; reach it  1000 of 1000, as low  1000 of 1000
+hands 2 and 3  begins with d                    ends in -ly, -ry:  16 lines of  277, dealt inside pages  19.1; reach it   838 of 1000, as low   236 of 1000
+
+== down a paragraph: share of lines whose last word ends in -m, and in -ly or -ry
+paragraphs of 6+ lines, first          259 lines: -m   7.3%, -ly -ry   8.9%
+paragraphs of 6+ lines, second         259 lines: -m  13.1%, -ly -ry   7.3%
+paragraphs of 6+ lines, third          259 lines: -m  22.0%, -ly -ry   3.9%
+paragraphs of 6+ lines, inner         1111 lines: -m  14.0%, -ly -ry   6.6%
+paragraphs of 6+ lines, last but one   259 lines: -m  15.8%, -ly -ry   5.8%
+paragraphs of 6+ lines, last           259 lines: -m   9.3%, -ly -ry   5.8%
+every paragraph, first          750 lines: -m  16.7%, -ly -ry   8.9%
+every paragraph, second         742 lines: -m  16.2%, -ly -ry   6.5%
+every paragraph, third          670 lines: -m  18.5%, -ly -ry   5.4%
+every paragraph, inner         1111 lines: -m  14.0%, -ly -ry   6.6%
+every paragraph, last but one   742 lines: -m  20.6%, -ly -ry   5.7%
+every paragraph, last           750 lines: -m   9.3%, -ly -ry   6.4%
+parity: lines in -m on odd lines of the paragraph 352 of 635 = 55.4%; odd lines are 54.6%
+-m then -ly/-ry on the next line: 26 times; with the lines dealt anew inside paragraphs 28.8
+-ly/-ry then -m on the next line: 27 times; with the lines dealt anew inside paragraphs 28.7
+-m again on the next line: 110 times; with the lines dealt anew inside paragraphs 98.1
+-m again four lines on: 30 times; with the lines dealt anew inside paragraphs 41.4
+-m again two lines on: 78 times; with the lines dealt anew inside paragraphs 77.2
+
+== where a word in -m and in -ly, -ry stands: per thousand words at that place
+inside                                  30193 words: -m    8.5, -ly -ry    8.4
+right margin, not end of a paragraph     3380 words: -m  167.2, -ly -ry   67.5
+end of a paragraph                        750 words: -m   93.3, -ly -ry   64.0
+before a drawing                          752 words: -m   23.9, -ly -ry   50.5
+
+== over the line break inside a paragraph: last glyph of a line, first glyph of the next line
+hands 2 and 3: 1951 pairs of lines; cells with 20+ lines seen or expected: 29; lowest and highest ratios:
+   -m then q-: 30 lines, by the shares 59.9, ratio 0.50
+   -r then s-: 21 lines, by the shares 30.6, ratio 0.69
+   -n then d-: 27 lines, by the shares 34.8, ratio 0.78
+   -n then q-: 25 lines, by the shares 28.2, ratio 0.89
+   -n then s-: 44 lines, by the shares 37.9, ratio 1.16
+   -l then q-: 44 lines, by the shares 37.1, ratio 1.19
+   -m then y-: 89 lines, by the shares 71.6, ratio 1.24
+   -r then o-: 28 lines, by the shares 20.3, ratio 1.38
+   -m then q-: 30 lines, by the shares 59.9
+hand 1: 1250 pairs of lines; cells with 20+ lines seen or expected: 21; lowest and highest ratios:
+   -n then y-: 38 lines, by the shares 46.1, ratio 0.83
+   -n then o-: 49 lines, by the shares 54.4, ratio 0.90
+   -y then y-: 66 lines, by the shares 71.4, ratio 0.92
+   -y then o-: 79 lines, by the shares 84.4, ratio 0.94
+   -n then s-: 48 lines, by the shares 40.0, ratio 1.20
+   -m then o-: 31 lines, by the shares 25.1, ratio 1.24
+   -n then q-: 52 lines, by the shares 41.7, ratio 1.25
+   -y then c-: 34 lines, by the shares 25.7, ratio 1.32
+   -m then q-: 16 lines, by the shares 19.2

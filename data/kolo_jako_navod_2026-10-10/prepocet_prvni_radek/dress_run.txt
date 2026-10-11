@@ -1,0 +1,134 @@
+=== definition corpus: paragraphs 750, lines 4130, words 35075
+  R1 paragraphs open with: {'p': 333, 't': 172, 'k': 78, 'f': 32} tall together 615 others [('o', 33), ('q', 30), ('d', 14), ('y', 13), ('c', 12), ('s', 12), ('?', 8), ('cph', 4), ('sh', 4), ('ch', 2), ('l', 2), ('r', 1)]
+  R2 corpus layer 'letters' on the first word of a paragraph: [('-', 425), ('P:p', 182), ('P:t', 94), ('P:k', 34), ('P:f', 14), ('L:s', 1)]
+  A:
+  first word of a paragraph: words 750; p+f among plain tall 389 of 750 = 0.519; t among k+t 202 of 361 = 0.560; p among p+f 350 of 389 = 0.900; sh among ch/sh-initial 4 of 6 = 0.667
+  rest of the first line: words 6222; p+f among plain tall 990 of 3391 = 0.292; t among k+t 1010 of 2401 = 0.421; p among p+f 746 of 990 = 0.754; sh among ch/sh-initial 778 of 1519 = 0.512
+  first word of another line: words 3380; p+f among plain tall 53 of 1398 = 0.038; t among k+t 600 of 1345 = 0.446; p among p+f 51 of 53 = 0.962; sh among ch/sh-initial 186 of 320 = 0.581
+  rest of other lines: words 24723; p+f among plain tall 226 of 10503 = 0.022; t among k+t 3351 of 10277 = 0.326; p among p+f 156 of 226 = 0.690; sh among ch/sh-initial 2095 of 6854 = 0.306
+  B (first word of every line left out): p+f of plain tall signs by the glyph behind
+    behind ch : first lines 579 of 927 = 0.625   other lines 126 of 1257 = 0.100
+    behind sh : first lines 44 of 142 = 0.310   other lines 5 of 159 = 0.031
+    behind o  : first lines 102 of 331 = 0.308   other lines 19 of 786 = 0.024
+    behind y  : first lines 66 of 263 = 0.251   other lines 9 of 889 = 0.010
+    behind a  : first lines 137 of 749 = 0.183   other lines 46 of 3463 = 0.013
+    behind e  : first lines 2 of 862 = 0.002   other lines 2 of 3696 = 0.001
+    behind d  : first lines 16 of 22 = 0.727   other lines 0 of 13 = 0.000
+    behind l  : first lines 0 of 6 = 0.000   other lines 0 of 33 = 0.000
+    behind r  : first lines 0 of 0   other lines 0 of 1 = 0.000
+    behind s  : first lines 1 of 1 = 1.000   other lines 1 of 7 = 0.143
+    behind ee : first lines 0 of 0   other lines 0 of 0
+    behind eee: first lines 0 of 0   other lines 0 of 0
+    tall sign as the last glyph: first lines (51, 30)
+    benched: cph+cfh of benched tall: first lines 162 of 352 = 0.460; other lines 91 of 1581 = 0.058
+    benched with the first words: first lines 171 of 367 = 0.466; other lines 93 of 1649 = 0.056
+  R4 second lines: sh among ch/sh-initial words (first word left out / all words)
+    line 2 without its first word: 504 of 1719 = 0.293
+    line 2 whole: 523 of 1761 = 0.297
+    line 1 without first word: 778 of 1519 = 0.512
+    line 1 whole: 782 of 1525 = 0.513
+  D p+f per word, first word left out (plain glyphs; in brackets words holding p or f; then with benched cph cfh)
+    line 1: 0.159 (0.157); with benched 0.185; words 6222
+    line 2: 0.009 (0.008); with benched 0.012; words 6476
+    line 3: 0.008 (0.008); with benched 0.011; words 5181
+    line 4: 0.007 (0.007); with benched 0.010; words 3620
+    line 5+: 0.011 (0.011); with benched 0.016; words 9446
+    last line (not the first): 0.008 (0.008); with benched 0.012; words 3733
+    last line (any): 0.009 (0.009); with benched 0.013; words 3801
+  D along the first line by place of the word: p+f plain glyphs per word
+    word 1: 0.519 (words 750)
+    word 2: 0.110 (words 747)
+    word 3: 0.150 (words 741)
+    word 4: 0.143 (words 727)
+    word 5: 0.173 (words 705)
+    word 6: 0.184 (words 683)
+    word 7: 0.176 (words 652)
+    word 8: 0.185 (words 600)
+    word 9: 0.183 (words 519)
+    word 10: 0.166 (words 385)
+    word 11: 0.173 (words 231)
+    word 12: 0.085 (words 117)
+    word 13: 0.128 (words 47)
+    word 14: 0.125 (words 16)
+  E share of f among p+f
+    opening word: 39 of 389 = 0.100
+    rest of first line: 244 of 990 = 0.246
+    hand 1: rest of first lines 57 of 226 = 0.252; first lines whole 76 of 325 = 0.234; all text 89 of 367 = 0.243
+    hand 2: rest of first lines 78 of 251 = 0.311; first lines whole 79 of 345 = 0.229; all text 112 of 477 = 0.235
+    hand 3: rest of first lines 89 of 439 = 0.203; first lines whole 103 of 612 = 0.168; all text 122 of 697 = 0.175
+    hand 4: rest of first lines 3 of 14 = 0.214; first lines whole 4 of 19 = 0.211; all text 8 of 28 = 0.286
+    hand 5: rest of first lines 16 of 44 = 0.364; first lines whole 18 of 56 = 0.321; all text 21 of 66 = 0.318
+  hands: paragraphs opening with a tall sign
+    hand 1: 186 of 227 = 0.819
+    hand 2: 134 of 169 = 0.793
+    hand 3: 260 of 294 = 0.884
+    hand 4: 10 of 31 = 0.323
+    hand 5: 14 of 16 = 0.875
+    hand -: 11 of 13 = 0.846
+=== definition opens: paragraphs 740, lines 4096, words 34878
+  R1 paragraphs open with: {'p': 333, 't': 172, 'k': 78, 'f': 32} tall together 615 others [('o', 31), ('q', 26), ('d', 13), ('y', 12), ('c', 12), ('s', 11), ('?', 7), ('cph', 4), ('sh', 4), ('ch', 2), ('l', 2), ('r', 1)]
+  R2 corpus layer 'letters' on the first word of a paragraph: [('-', 416), ('P:p', 182), ('P:t', 94), ('P:k', 34), ('P:f', 14)]
+  A:
+  first word of a paragraph: words 740; p+f among plain tall 388 of 742 = 0.523; t among k+t 201 of 354 = 0.568; p among p+f 349 of 388 = 0.899; sh among ch/sh-initial 4 of 6 = 0.667
+  rest of the first line: words 6157; p+f among plain tall 989 of 3366 = 0.294; t among k+t 1002 of 2377 = 0.422; p among p+f 745 of 989 = 0.753; sh among ch/sh-initial 773 of 1506 = 0.513
+  first word of another line: words 3356; p+f among plain tall 53 of 1391 = 0.038; t among k+t 599 of 1338 = 0.448; p among p+f 51 of 53 = 0.962; sh among ch/sh-initial 186 of 319 = 0.583
+  rest of other lines: words 24625; p+f among plain tall 226 of 10451 = 0.022; t among k+t 3336 of 10225 = 0.326; p among p+f 156 of 226 = 0.690; sh among ch/sh-initial 2085 of 6837 = 0.305
+  B (first word of every line left out): p+f of plain tall signs by the glyph behind
+    behind ch : first lines 578 of 926 = 0.624   other lines 126 of 1253 = 0.101
+    behind sh : first lines 44 of 142 = 0.310   other lines 5 of 158 = 0.032
+    behind o  : first lines 102 of 330 = 0.309   other lines 19 of 785 = 0.024
+    behind y  : first lines 66 of 259 = 0.255   other lines 9 of 881 = 0.010
+    behind a  : first lines 137 of 741 = 0.185   other lines 46 of 3449 = 0.013
+    behind e  : first lines 2 of 851 = 0.002   other lines 2 of 3672 = 0.001
+    behind d  : first lines 16 of 22 = 0.727   other lines 0 of 13 = 0.000
+    behind l  : first lines 0 of 6 = 0.000   other lines 0 of 33 = 0.000
+    behind r  : first lines 0 of 0   other lines 0 of 1 = 0.000
+    behind s  : first lines 1 of 1 = 1.000   other lines 1 of 7 = 0.143
+    behind ee : first lines 0 of 0   other lines 0 of 0
+    behind eee: first lines 0 of 0   other lines 0 of 0
+    tall sign as the last glyph: first lines (51, 30)
+    benched: cph+cfh of benched tall: first lines 162 of 348 = 0.466; other lines 91 of 1574 = 0.058
+    benched with the first words: first lines 171 of 363 = 0.471; other lines 93 of 1640 = 0.057
+  R4 second lines: sh among ch/sh-initial words (first word left out / all words)
+    line 2 without its first word: 503 of 1717 = 0.293
+    line 2 whole: 522 of 1759 = 0.297
+    line 1 without first word: 773 of 1506 = 0.513
+    line 1 whole: 777 of 1512 = 0.514
+  D p+f per word, first word left out (plain glyphs; in brackets words holding p or f; then with benched cph cfh)
+    line 1: 0.161 (0.159); with benched 0.187; words 6157
+    line 2: 0.009 (0.009); with benched 0.012; words 6458
+    line 3: 0.008 (0.008); with benched 0.011; words 5166
+    line 4: 0.007 (0.007); with benched 0.010; words 3604
+    line 5+: 0.011 (0.011); with benched 0.016; words 9397
+    last line (not the first): 0.008 (0.008); with benched 0.012; words 3720
+    last line (any): 0.009 (0.009); with benched 0.013; words 3743
+  D along the first line by place of the word: p+f plain glyphs per word
+    word 1: 0.524 (words 740)
+    word 2: 0.109 (words 740)
+    word 3: 0.151 (words 734)
+    word 4: 0.144 (words 720)
+    word 5: 0.175 (words 698)
+    word 6: 0.186 (words 677)
+    word 7: 0.178 (words 646)
+    word 8: 0.187 (words 594)
+    word 9: 0.185 (words 514)
+    word 10: 0.168 (words 380)
+    word 11: 0.177 (words 226)
+    word 12: 0.087 (words 115)
+    word 13: 0.130 (words 46)
+    word 14: 0.133 (words 15)
+  E share of f among p+f
+    opening word: 39 of 388 = 0.101
+    rest of first line: 244 of 989 = 0.247
+    hand 1: rest of first lines 57 of 226 = 0.252; first lines whole 76 of 325 = 0.234; all text 89 of 367 = 0.243
+    hand 2: rest of first lines 78 of 251 = 0.311; first lines whole 79 of 345 = 0.229; all text 112 of 477 = 0.235
+    hand 3: rest of first lines 89 of 439 = 0.203; first lines whole 103 of 612 = 0.168; all text 122 of 697 = 0.175
+    hand 4: rest of first lines 3 of 13 = 0.231; first lines whole 4 of 17 = 0.235; all text 8 of 26 = 0.308
+    hand 5: rest of first lines 16 of 44 = 0.364; first lines whole 18 of 56 = 0.321; all text 21 of 66 = 0.318
+  hands: paragraphs opening with a tall sign
+    hand 1: 186 of 227 = 0.819
+    hand 2: 134 of 161 = 0.832
+    hand 3: 260 of 294 = 0.884
+    hand 4: 10 of 29 = 0.345
+    hand 5: 14 of 16 = 0.875
+    hand -: 11 of 13 = 0.846

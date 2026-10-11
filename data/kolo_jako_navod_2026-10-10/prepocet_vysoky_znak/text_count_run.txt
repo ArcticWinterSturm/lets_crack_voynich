@@ -1,0 +1,201 @@
+hand 1: paragraphs 227, lines 1477, of them not first 1250, words 10584
+hand 2: paragraphs 169, lines 1228, of them not first 1059, words 10847
+hand 3: paragraphs 294, lines 1186, of them not first 892, words 11765
+
+# TABLE 1, bucket form, lines not first of a paragraph
+  1: pairs 7004
+    end   pairs  tall %    k x    t x  bench x  first x  first plain x  t of k+t signs  t of k+t words
+    -y     2165    55.5   1.35   1.40     0.94     1.47           2.03            0.37            0.37
+    -n     1060    47.6   0.91   0.96     1.60     0.97           0.21            0.37            0.37
+    -o      508    39.0   0.97   0.75     0.90     1.57           2.19            0.30            0.30
+    -s      234    38.0   0.79   0.58     1.25     0.66           0.12            0.29            0.29
+    -r     1270    34.3   0.68   0.84     0.93     0.60           0.21            0.41            0.41
+    -l     1387    33.7   0.83   0.65     0.80     0.58           0.46            0.31            0.31
+    -d       93    39.8   0.82   1.46     0.33     0.22           0.15            0.50            0.50
+    -any   7004    43.8   1.00   1.00     1.00     1.00           1.00            0.36            0.36
+  2+3: pairs 15562
+    end   pairs  tall %    k x    t x  bench x  first x  first plain x  t of k+t signs  t of k+t words
+    -y     6876    60.8   1.26   1.22     0.77     1.09           1.13            0.30            0.30
+    -n     2954    50.3   0.87   1.00     1.86     0.23           0.13            0.34            0.34
+    -o      321    35.8   0.81   0.44     0.64     1.48           1.19            0.20            0.20
+    -s      291    29.6   0.62   0.59     0.32     0.35           0.33            0.30            0.30
+    -r     2397    35.6   0.65   0.76     0.78     0.31           0.28            0.35            0.35
+    -l     2030    41.6   0.87   0.76     0.76     2.23           2.48            0.28            0.28
+    -d      238    50.8   0.98   1.01     1.06     0.57           0.64            0.31            0.32
+    -any  15562    50.7   1.00   1.00     1.00     1.00           1.00            0.31            0.31
+
+# TABLE 1, the same with words of one glyph kept
+  1: pairs 7220
+    end   pairs  tall %    k x    t x  bench x  first x  first plain x  t of k+t signs  t of k+t words
+    -y     2203    55.4   1.33   1.39     0.96     1.50           2.03            0.37            0.37
+    -n     1071    47.4   0.90   0.94     1.64     0.97           0.23            0.37            0.37
+    -o      515    38.6   0.95   0.73     0.91     1.55           2.12            0.30            0.30
+    -s      239    37.2   0.77   0.56     1.26     0.65           0.11            0.29            0.29
+    -r     1279    34.0   0.67   0.82     0.95     0.59           0.20            0.41            0.41
+    -l     1407    33.5   0.82   0.66     0.80     0.59           0.49            0.31            0.31
+    -d       97    38.1   0.78   1.38     0.32     0.21           0.14            0.50            0.50
+    -any   7220    43.9   1.00   1.00     1.00     1.00           1.00            0.36            0.36
+  2+3: pairs 15714
+    end   pairs  tall %    k x    t x  bench x  first x  first plain x  t of k+t signs  t of k+t words
+    -y     6910    60.7   1.25   1.22     0.77     1.09           1.12            0.30            0.30
+    -n     2963    50.2   0.88   1.00     1.86     0.23           0.13            0.34            0.34
+    -o      321    35.8   0.81   0.44     0.65     1.44           1.15            0.20            0.20
+    -s      291    29.6   0.62   0.59     0.32     0.34           0.32            0.30            0.30
+    -r     2405    35.6   0.65   0.76     0.78     0.32           0.29            0.35            0.35
+    -l     2042    41.7   0.88   0.77     0.76     2.22           2.45            0.28            0.28
+    -d      240    50.4   0.98   1.01     1.06     0.55           0.62            0.31            0.32
+    -any  15714    50.6   1.00   1.00     1.00     1.00           1.00            0.31            0.31
+
+# TABLE 1, written form, lines not first of a paragraph (words of one glyph kept)
+  1: pairs 7356
+    end   pairs  tall %    k x    t x  bench x  first x  first plain x  t of k+t signs  t of k+t words
+    -y     2277    55.6   1.35   1.39     0.95     1.48           1.99            0.37            0.37
+    -n     1106    47.6   0.91   0.97     1.60     0.96           0.23            0.38            0.38
+    -o      483    44.9   1.17   0.90     0.88     1.82           2.81            0.31            0.30
+    -s      367    29.2   0.60   0.52     0.88     0.47           0.08            0.32            0.33
+    -r     1274    35.6   0.68   0.89     0.99     0.62           0.18            0.43            0.42
+    -l     1474    34.9   0.87   0.68     0.78     0.60           0.52            0.31            0.31
+    -d      117    34.2   0.68   1.20     0.35     0.29           0.24            0.50            0.50
+    -any   7356    43.8   1.00   1.00     1.00     1.00           1.00            0.36            0.36
+  2+3: pairs 15897
+    end   pairs  tall %    k x    t x  bench x  first x  first plain x  t of k+t signs  t of k+t words
+    -y     7033    60.7   1.27   1.21     0.79     1.10           1.11            0.30            0.30
+    -n     3007    49.0   0.84   1.01     1.88     0.25           0.14            0.35            0.35
+    -o      332    34.9   0.84   0.39     0.68     2.27           2.13            0.17            0.17
+    -s      375    23.7   0.54   0.44     0.18     0.24           0.22            0.27            0.27
+    -r     2299    35.9   0.65   0.77     0.83     0.35           0.30            0.35            0.34
+    -l     2398    41.3   0.86   0.77     0.84     2.27           2.45            0.29            0.29
+    -d      210    53.8   1.08   1.09     0.86     0.35           0.38            0.31            0.31
+    -any  15897    50.2   1.00   1.00     1.00     1.00           1.00            0.31            0.31
+
+# TABLE 1, bucket form, all lines
+  1: pairs 8854
+    end   pairs  tall %    k x    t x  bench x  first x  first plain x  t of k+t signs  t of k+t words
+    -y     2732    55.0   1.32   1.35     0.96     1.45           1.95            0.39            0.39
+    -n     1289    48.8   0.89   1.02     1.66     1.00           0.28            0.42            0.42
+    -o      626    40.1   0.94   0.77     0.91     1.62           2.10            0.34            0.34
+    -s      286    39.5   0.89   0.54     1.27     0.65           0.14            0.28            0.28
+    -r     1577    35.0   0.68   0.82     0.94     0.59           0.23            0.43            0.43
+    -l     1713    33.5   0.81   0.68     0.77     0.61           0.51            0.35            0.35
+    -d      118    37.3   0.71   1.18     0.38     0.17           0.12            0.52            0.52
+    -any   8854    44.2   1.00   1.00     1.00     1.00           1.00            0.39            0.39
+  2+3: pairs 20075
+    end   pairs  tall %    k x    t x  bench x  first x  first plain x  t of k+t signs  t of k+t words
+    -y     8832    62.7   1.24   1.22     0.75     1.05           1.10            0.32            0.32
+    -n     3521    52.1   0.87   1.03     1.98     0.27           0.18            0.36            0.37
+    -o      460    40.7   0.81   0.40     0.98     1.84           1.40            0.19            0.19
+    -s      382    31.4   0.64   0.63     0.28     0.34           0.29            0.32            0.32
+    -r     3195    37.9   0.67   0.73     0.80     0.40           0.38            0.35            0.35
+    -l     2584    44.5   0.92   0.77     0.75     2.15           2.35            0.29            0.29
+    -d      334    51.8   0.93   0.98     1.03     0.52           0.58            0.34            0.34
+    -any  20075    52.6   1.00   1.00     1.00     1.00           1.00            0.33            0.33
+
+# TABLE 2, written form, lines not first of a paragraph, the first word of the line left out
+    what stands before                                        hand 1                hand 2                hand 3             hands 2+3
+    after l inside the word                           6 of 17 (35 %)      39 of 327 (12 %)       15 of 416 (4 %)       54 of 743 (7 %)
+    after ol inside the word                          4 of 11 (36 %)      25 of 239 (10 %)        6 of 134 (4 %)       31 of 373 (8 %)
+    after the start qo                             150 of 469 (32 %)    270 of 1317 (21 %)    223 of 1070 (21 %)    493 of 2387 (21 %)
+    after che or she                                 18 of 48 (38 %)      27 of 119 (23 %)       16 of 68 (24 %)      43 of 187 (23 %)
+    after ch or sh at once                           25 of 87 (29 %)       13 of 52 (25 %)       16 of 64 (25 %)      29 of 116 (25 %)
+    after e (any)                                    36 of 92 (39 %)      47 of 176 (27 %)      33 of 127 (26 %)      80 of 303 (26 %)
+    first sign after a word on -l                    14 of 54 (26 %)      33 of 127 (26 %)      32 of 159 (20 %)      65 of 286 (23 %)
+    first sign after a word on -y                  105 of 320 (33 %)     100 of 206 (49 %)      66 of 149 (44 %)     166 of 355 (47 %)
+    first sign after a word on -r                     5 of 15 (33 %)        5 of 13 (38 %)        8 of 18 (44 %)       13 of 31 (42 %)
+    first sign after a word on -n                     5 of 16 (31 %)         4 of 8 (50 %)        7 of 10 (70 %)       11 of 18 (61 %)
+    first sign after a word on -o                    27 of 96 (28 %)        4 of 11 (36 %)        4 of 23 (17 %)        8 of 34 (24 %)
+    first sign after a word on -s                      1 of 2 (50 %)        2 of 2 (100 %)          0 of 2 (0 %)         2 of 4 (50 %)
+    first sign after a word on -d                      1 of 2 (50 %)          0 of 1 (0 %)          0 of 2 (0 %)          0 of 3 (0 %)
+    first sign of the first word of the line                  0 of 0                0 of 0                0 of 0                0 of 0
+    after the start o                              254 of 668 (38 %)     427 of 931 (46 %)    622 of 1267 (49 %)   1049 of 2198 (48 %)
+    after o inside (any o)                        504 of 1391 (36 %)    714 of 2301 (31 %)    889 of 2473 (36 %)   1603 of 4774 (34 %)
+    after y inside the word                        130 of 297 (44 %)     119 of 256 (46 %)      65 of 158 (41 %)     184 of 414 (44 %)
+    after a lone c                                   29 of 41 (71 %)         4 of 9 (44 %)         3 of 7 (43 %)        7 of 16 (44 %)
+    after r inside the word                                   0 of 0        1 of 1 (100 %)         1 of 6 (17 %)         2 of 7 (29 %)
+    after d inside the word                            1 of 4 (25 %)          0 of 5 (0 %)         1 of 9 (11 %)         1 of 14 (7 %)
+    after s inside the word                             0 of 5 (0 %)          0 of 6 (0 %)          0 of 1 (0 %)          0 of 7 (0 %)
+    after a inside the word                            3 of 7 (43 %)          0 of 3 (0 %)        2 of 12 (17 %)        2 of 15 (13 %)
+    overall                                       902 of 2488 (36 %)   1089 of 3522 (31 %)   1151 of 3663 (31 %)   2240 of 7185 (31 %)
+    set in a bench, cth of cth + ckh               463 of 717 (65 %)     159 of 424 (38 %)      94 of 279 (34 %)
+    set in a bench, cph of cph + cfh                 42 of 55 (76 %)       12 of 16 (75 %)       13 of 15 (87 %)
+
+# TABLE 2, the same with the first word of the line counted
+    what stands before                                        hand 1                hand 2                hand 3             hands 2+3
+    after l inside the word                           6 of 22 (27 %)      42 of 361 (12 %)       15 of 442 (3 %)       57 of 803 (7 %)
+    after ol inside the word                          4 of 16 (25 %)      28 of 269 (10 %)        6 of 153 (4 %)       34 of 422 (8 %)
+    after the start qo                             226 of 632 (36 %)    299 of 1497 (20 %)    228 of 1117 (20 %)    527 of 2614 (20 %)
+    after che or she                                 18 of 50 (36 %)      28 of 121 (23 %)       16 of 68 (24 %)      44 of 189 (23 %)
+    after ch or sh at once                           29 of 96 (30 %)       14 of 57 (25 %)       17 of 66 (26 %)      31 of 123 (25 %)
+    after e (any)                                    36 of 97 (37 %)      49 of 182 (27 %)      34 of 130 (26 %)      83 of 312 (27 %)
+    first sign after a word on -l                    14 of 54 (26 %)      33 of 127 (26 %)      32 of 159 (20 %)      65 of 286 (23 %)
+    first sign after a word on -y                  105 of 320 (33 %)     100 of 206 (49 %)      66 of 149 (44 %)     166 of 355 (47 %)
+    first sign after a word on -r                     5 of 15 (33 %)        5 of 13 (38 %)        8 of 18 (44 %)       13 of 31 (42 %)
+    first sign after a word on -n                     5 of 16 (31 %)         4 of 8 (50 %)        7 of 10 (70 %)       11 of 18 (61 %)
+    first sign after a word on -o                    27 of 96 (28 %)        4 of 11 (36 %)        4 of 23 (17 %)        8 of 34 (24 %)
+    first sign after a word on -s                      1 of 2 (50 %)        2 of 2 (100 %)          0 of 2 (0 %)         2 of 4 (50 %)
+    first sign after a word on -d                      1 of 2 (50 %)          0 of 1 (0 %)          0 of 2 (0 %)          0 of 3 (0 %)
+    first sign of the first word of the line         66 of 85 (78 %)       85 of 88 (97 %)       57 of 59 (97 %)     142 of 147 (97 %)
+    after the start o                              308 of 783 (39 %)     442 of 962 (46 %)    641 of 1325 (48 %)   1083 of 2287 (47 %)
+    after o inside (any o)                        663 of 1743 (38 %)    760 of 2524 (30 %)    921 of 2594 (36 %)   1681 of 5118 (33 %)
+    after y inside the word                        170 of 386 (44 %)     160 of 339 (47 %)      92 of 223 (41 %)     252 of 562 (45 %)
+    after a lone c                                   29 of 41 (71 %)         4 of 9 (44 %)         3 of 7 (43 %)        7 of 16 (44 %)
+    after r inside the word                                   0 of 0        1 of 1 (100 %)         1 of 6 (17 %)         2 of 7 (29 %)
+    after d inside the word                            1 of 4 (25 %)          0 of 5 (0 %)        3 of 11 (27 %)        3 of 16 (19 %)
+    after s inside the word                             0 of 5 (0 %)          0 of 7 (0 %)          0 of 2 (0 %)          0 of 9 (0 %)
+    after a inside the word                            3 of 8 (38 %)          0 of 4 (0 %)        3 of 13 (23 %)        3 of 17 (18 %)
+    overall                                      1172 of 3036 (39 %)   1267 of 3964 (32 %)   1273 of 3945 (32 %)   2540 of 7909 (32 %)
+    set in a bench, cth of cth + ckh               483 of 752 (64 %)     166 of 444 (37 %)      99 of 289 (34 %)
+    set in a bench, cph of cph + cfh                 42 of 55 (76 %)       12 of 16 (75 %)       14 of 16 (88 %)
+
+# TABLE 2, all lines, first word left out
+    what stands before                                        hand 1                hand 2                hand 3             hands 2+3
+    after l inside the word                           7 of 25 (28 %)      47 of 379 (12 %)       33 of 579 (6 %)       80 of 958 (8 %)
+    after ol inside the word                          5 of 17 (29 %)      31 of 279 (11 %)       14 of 182 (8 %)      45 of 461 (10 %)
+    after the start qo                             197 of 552 (36 %)    326 of 1501 (22 %)    396 of 1510 (26 %)    722 of 3011 (24 %)
+    after che or she                                 20 of 54 (37 %)      31 of 135 (23 %)       22 of 85 (26 %)      53 of 220 (24 %)
+    after ch or sh at once                          33 of 102 (32 %)       20 of 61 (33 %)       25 of 88 (28 %)      45 of 149 (30 %)
+    after e (any)                                   41 of 107 (38 %)      55 of 201 (27 %)      43 of 161 (27 %)      98 of 362 (27 %)
+    first sign after a word on -l                    19 of 62 (31 %)      39 of 144 (27 %)      45 of 220 (20 %)      84 of 364 (23 %)
+    first sign after a word on -y                  126 of 358 (35 %)     109 of 242 (45 %)     100 of 218 (46 %)     209 of 460 (45 %)
+    first sign after a word on -r                     5 of 19 (26 %)        5 of 16 (31 %)       14 of 40 (35 %)       19 of 56 (34 %)
+    first sign after a word on -n                     8 of 22 (36 %)         4 of 8 (50 %)       13 of 21 (62 %)       17 of 29 (59 %)
+    first sign after a word on -o                   33 of 108 (31 %)        4 of 12 (33 %)        6 of 35 (17 %)       10 of 47 (21 %)
+    first sign after a word on -s                      1 of 2 (50 %)        2 of 2 (100 %)          0 of 2 (0 %)         2 of 4 (50 %)
+    first sign after a word on -d                      1 of 2 (50 %)          0 of 1 (0 %)         1 of 4 (25 %)         1 of 5 (20 %)
+    first sign of the first word of the line                  0 of 0                0 of 0                0 of 0                0 of 0
+    after the start o                              339 of 786 (43 %)    481 of 1045 (46 %)    855 of 1661 (51 %)   1336 of 2706 (49 %)
+    after o inside (any o)                        651 of 1617 (40 %)    825 of 2605 (32 %)   1316 of 3368 (39 %)   2141 of 5973 (36 %)
+    after y inside the word                        154 of 340 (45 %)     139 of 292 (48 %)      86 of 196 (44 %)     225 of 488 (46 %)
+    after a lone c                                   33 of 51 (65 %)         4 of 9 (44 %)         3 of 9 (33 %)        7 of 18 (39 %)
+    after r inside the word                                   0 of 0         1 of 2 (50 %)         1 of 8 (12 %)        2 of 10 (20 %)
+    after d inside the word                            2 of 7 (29 %)          0 of 8 (0 %)         1 of 12 (8 %)         1 of 20 (5 %)
+    after s inside the word                             0 of 5 (0 %)         1 of 7 (14 %)          0 of 4 (0 %)         1 of 11 (9 %)
+    after a inside the word                            4 of 9 (44 %)          0 of 5 (0 %)        2 of 18 (11 %)         2 of 23 (9 %)
+    overall                                      1129 of 2890 (39 %)   1261 of 4021 (31 %)   1702 of 5023 (34 %)   2963 of 9044 (33 %)
+    set in a bench, cth of cth + ckh               522 of 812 (64 %)     168 of 451 (37 %)     118 of 337 (35 %)
+    set in a bench, cph of cph + cfh               107 of 141 (76 %)       36 of 49 (73 %)       39 of 51 (76 %)
+
+# TABLE 5, the tall sign and the bench
+  hand 1, all lines, written form: words 10481; set in the bench 995, tall sign then bench 1283, bench then tall sign 118; all three 2396; compound of them 41.5 %; words with a compound 987 (9.4 %)
+  hand 2, all lines, written form: words 10806; set in the bench 523, tall sign then bench 725, bench then tall sign 72; all three 1320; compound of them 39.6 %; words with a compound 522 (4.8 %)
+  hand 3, all lines, written form: words 11703; set in the bench 402, tall sign then bench 1014, bench then tall sign 105; all three 1521; compound of them 26.4 %; words with a compound 401 (3.4 %)
+  hand 1, lines not first, written form: words 8646; set in the bench 807, tall sign then bench 917, bench then tall sign 96; all three 1820; compound of them 44.3 %; words with a compound 802 (9.3 %)
+
+# TABLE 3, the state of the open choice
+  hand 1, lines not first of a paragraph: pairs inside lines 1275, same 60.9 %; across the break 721, same 59.6 %; share of t among first signs 38.4 %
+  hand 1, all lines: pairs inside lines 1483, same 59.5 %; across the break 892, same 57.4 %; share of t among first signs 39.9 %
+    open signs of the page dealt anew: inside 60.9 % against 56.8 % (deals at or above 0 of 200); across 59.6 % against 55.6 % (at or above 1 of 200)
+    dealt only among places with the same thing before (inside glyph, or the end of the word before): inside 60.9 % against 57.4 % (deals at or above 0 of 200); across 59.6 % against 56.0 % (at or above 2 of 200)
+    dealt only among places in the same word (the word as written with k and t as one): inside 60.9 % against 59.9 % (deals at or above 16 of 200); across 59.6 % against 58.9 % (at or above 33 of 200)
+    pairs whose two words are not the same word (nor the same with k and t changed): 721 of 1184 the same (60.9 %)
+  hand 2, lines not first of a paragraph: pairs inside lines 1131, same 60.5 %; across the break 573, same 55.5 %; share of t among first signs 46.0 %
+  hand 2, all lines: pairs inside lines 1292, same 59.7 %; across the break 684, same 56.9 %; share of t among first signs 45.9 %
+    open signs of the page dealt anew: inside 60.5 % against 55.9 % (deals at or above 0 of 200); across 55.5 % against 54.7 % (at or above 82 of 200)
+    dealt only among places with the same thing before (inside glyph, or the end of the word before): inside 60.5 % against 56.3 % (deals at or above 0 of 200); across 55.5 % against 54.2 % (at or above 51 of 200)
+    dealt only among places in the same word (the word as written with k and t as one): inside 60.5 % against 57.5 % (deals at or above 0 of 200); across 55.5 % against 54.9 % (at or above 72 of 200)
+    pairs whose two words are not the same word (nor the same with k and t changed): 642 of 1052 the same (61.0 %)
+  hand 3, lines not first of a paragraph: pairs inside lines 1399, same 57.4 %; across the break 495, same 54.3 %; share of t among first signs 44.9 %
+  hand 3, all lines: pairs inside lines 1909, same 56.2 %; across the break 753, same 53.8 %; share of t among first signs 46.7 %
+    open signs of the page dealt anew: inside 57.4 % against 51.9 % (deals at or above 0 of 200); across 54.3 % against 52.0 % (at or above 27 of 200)
+    dealt only among places with the same thing before (inside glyph, or the end of the word before): inside 57.4 % against 52.4 % (deals at or above 0 of 200); across 54.3 % against 51.1 % (at or above 18 of 200)
+    dealt only among places in the same word (the word as written with k and t as one): inside 57.4 % against 53.2 % (deals at or above 0 of 200); across 54.3 % against 51.4 % (at or above 8 of 200)
+    pairs whose two words are not the same word (nor the same with k and t changed): 754 of 1309 the same (57.6 %)

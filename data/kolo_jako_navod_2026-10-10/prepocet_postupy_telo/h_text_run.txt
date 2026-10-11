@@ -1,0 +1,4 @@
+ruka 1: dvojic 9004; podle pravidla 4474 = 49.7 % (přeházené 48.6 %); tři dolů po jedné 66 (67), tři nahoru 41 (66); čtyři dolů po jedné 7 (5.3); řad 3 2 1 0 6 (4.3)
+ruka 2: dvojic 9578; podle pravidla 5299 = 55.3 % (přeházené 54.1 %); tři dolů po jedné 116 (85), tři nahoru 57 (84); čtyři dolů po jedné 11 (9.1); řad 3 2 1 0 11 (7.7)
+ruka 3: dvojic 10517; podle pravidla 5629 = 53.5 % (přeházené 51.6 %); tři dolů po jedné 130 (103), tři nahoru 66 (104); čtyři dolů po jedné 17 (10.0); řad 3 2 1 0 12 (7.8)
+ruka 5: dvojic 779; podle pravidla 398 = 51.1 % (přeházené 48.8 %); tři dolů po jedné 18 (12), tři nahoru 10 (12); čtyři dolů po jedné 3 (1.2); řad 3 2 1 0 2 (0.8)

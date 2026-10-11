@@ -1,0 +1,160 @@
+## descents: lines with a whole descent 3 .. 2 .. 1 .. 0 and no rise inside six neighbouring words
+  hand 1: 7 of 1477 lines; words of every line in a new order: mean 5.6, as many or more in 67 of 200 deals
+  hand 2: 18 of 1228 lines; words of every line in a new order: mean 9.8, as many or more in 3 of 200 deals
+  hand 3: 16 of 1186 lines; words of every line in a new order: mean 10.9, as many or more in 16 of 200 deals
+  hand 5: 4 of 94 lines; words of every line in a new order: mean 1.2, as many or more in 7 of 200 deals
+
+## leaf f66r: counts of the words line by line
+  f66r.50: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+      0 2 3 2 5 2 3 4 1
+  f66r.51: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+      0 4 2 0 1 2 0 1 2
+  f66r.52: ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+      3 2 2 2 4 2 0 5 3 4
+  f66r.53: shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+      2 1 2 3 1 5 0 0 1 0 0
+  f66r.54: qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+      2 1 1 0 3 2 1 0  DESCENT
+  f66r.55: ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+      2 5 1 4 2 0 4 0
+  f66r.56: dsheol okaiin sheodaiin
+      3 0 3
+  f66r.57: tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+      4 0 2 1 2 0 0 0
+  f66r.58: dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+      2 0 2 0 3 2 0 2 2 0
+  f66r.59: qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+      0 3 4 3 3 0 3 2 4 0
+  f66r.60: shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+      2 3 2 3 2 0 3 4 0
+  f66r.61: qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+      3 0 3 0 0 0 3 3 0 0 1
+  f66r.62: ol cheeky daiir chky axor akar ih y daiin
+      0 4 0 2 0 0 0 0 0
+  f66r.63: pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+      2 2 0 0 3 3 0 0 0
+  f66r.64: dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+      5 3 0 5 3 3 0 0 3 3
+  f66r.65: dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+      0 3 0 3 3 2 0 2 3 0 0
+  f66r.66: shor shckheody dal shedy qokor al shes
+      2 5 0 3 0 0 3
+  f66r.67: psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+      3 2 2 1 0 0 3 3 0  DESCENT
+  f66r.68: sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+      0 0 0 0 0 0 3 0 0 0 2 0
+  f66r.69: tosheo qokaldy oky ol kcheeky qoky dary okees oly
+      3 0 0 0 4 0 0 2 0
+  f66r.70: todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+      3 1 2 1 3 5 2 3 2 1 0  DESCENT
+  f66r.71: saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+      0 3 0 3 5 0 2 1 2 3
+  f66r.72: sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+      3 2 2 5 0 0 3 4 4 3
+  f66r.73: ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+      4 2 0 0 5 3 3 3 3 0
+  f66r.74: ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+      0 3 3 4 3 3 0 0 0
+  f66r.75: tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+      3 3 1 4 0 0 1 1 2 5 0 0
+  f66r.76: daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+      0 3 3 1 3 0 4 0 2
+  f66r.77: qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+      1 0 1 0 3 2 2 3 0 0
+  f66r.78: dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+      0 0 4 3 3 4 3 0 0
+  f66r.79: sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+      3 2 0 3 3 0 3 3
+  f66r.80: daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+      0 3 1 0 4 4 1 0 0
+  f66r.81: lchey lkeedy chety shekaly shckhar
+      3 2 3 3 4
+  lines 32; first word with ee or eee in 6; other words with ee or eee 25 of 262
+  first words with a long run: ['qokeeody', 'ykeeody', 'tocpheey', 'dalcheeeky', 'todeeey', 'ysheeod']
+
+## circles: every locus written in a circle as one ring of words
+  kind C without f57v: texts 79, pairs 2092, one down 253, one up 267; by hand (texts, pairs, down, up): {'2': [6, 181, 23, 29], '4': [73, 1911, 230, 238]}
+  kinds C and R without f57v: texts 179, pairs 2300, one down 284, one up 288; by hand (texts, pairs, down, up): {'2': [6, 181, 23, 29], '4': [173, 2119, 261, 259]}
+  kinds of loci in the transcription: {'Ca': 1, 'Cc': 83, 'L0': 297, 'La': 7, 'Lc': 40, 'Lf': 194, 'Ln': 63, 'Lp': 3, 'Ls': 76, 'Lt': 47, 'Lx': 3, 'Lz': 299, 'P0': 3885, 'P1': 72, 'Pb': 134, 'Pc': 17, 'Pr': 12, 'Pt': 10, 'Ri': 75, 'Ro': 67}
+
+## zero: the tall sign of the words on both sides of a word, by the count of the word between
+  hand 1: neighbours changed in 608 of 1572 (38.7%); across a word no curve (and no k or t): changed in 108 of 293 (36.9%); across a word with curves (and no k or t): changed in 178 of 453 (39.3%)
+  hand 2: neighbours changed in 831 of 2254 (36.9%); across a word no curve (and no k or t): changed in 107 of 340 (31.5%); across a word with curves (and no k or t): changed in 210 of 574 (36.6%)
+  hand 3: neighbours changed in 1041 of 2833 (36.7%); across a word no curve (and no k or t): changed in 143 of 334 (42.8%); across a word with curves (and no k or t): changed in 239 of 705 (33.9%)
+
+## e-only: steps between neighbours when only the run of e is counted (all e of the word; the longest run)
+  hand 1, all e: pairs 9004, one down 1181 (13.1%), one up 1051 (11.7%)
+  hand 1, longest run: pairs 9004, one down 1203 (13.4%), one up 1063 (11.8%)
+  hand 2, all e: pairs 9578, one down 2017 (21.1%), one up 1887 (19.7%)
+  hand 2, longest run: pairs 9578, one down 2060 (21.5%), one up 1908 (19.9%)
+  hand 3, all e: pairs 10517, one down 1914 (18.2%), one up 1929 (18.3%)
+  hand 3, longest run: pairs 10517, one down 1951 (18.6%), one up 1960 (18.6%)
+
+## strokes: the a family on the wheel
+  prstenec1 saly (word, 311.6-321.0): al
+  prstenec1 ar (mark, 338.0-341.1): ar
+  prstenec1 rkedam (word, 43.8-52.5): am
+  prstenec1 sar (word, 69.5-74.7): ar
+  prstenec1 ddal (word, 78.2-85.1): al
+  prstenec1 daiir (word, 104.5-111.6): aiir
+  prstenec1 dkals (word, 133.3-141.9): al
+  prstenec1 opaiin (word, 166.1-174.7): aiin
+  prstenec1 dal (word, 176.6-180.7): al
+  prstenec1 karody (word, 182.7-192.2): ar
+  prstenec1 daram (word, 211.6-220.1): ar am
+  prstenec1 qokar (word, 222.3-231.4): ar
+  prstenec1 okal (word, 233.3-239.1): al
+  prstenec1 okal (word, 240.4-247.1): al
+  prstenec1 shkeal (word, 258.7-268.1): al
+  prstenec1 saiin (word, 297.6-306.1): aiin
+  prstenec3 daiin (word, 305.6-314.8): aiin
+  prstenec3 dkedar (word, 49.0-63.8): ar
+  prstenec3 aros (word, 77.5-88.0): ar
+  prstenec3 chedaiin (word, 102.4-120.0): aiin
+  prstenec3 deeodal (word, 154.3-169.1): al
+  prstenec3 kedar (word, 207.2-220.3): ar
+  prstenec3 dal (word, 223.3-230.8): al
+  prstenec3 daiin (word, 242.2-253.3): aiin
+  prstenec3 aiin (word, 256.1-264.7): aiin
+  prstenec3 otal (word, 267.7-278.0): al
+  prstenec3 daro (word, 280.2-289.1): ar
+  prstenec4 aiin (word, 337.1-348.4): aiin
+  prstenec4 ar (word, 85.9-93.3): ar
+  prstenec4 dar (word, 160.6-172.4): ar
+  prstenec4 teodar (word, 175.2-197.8): ar
+  prstenec4 otodal (word, 202.7-224.1): al
+  centre or outside dairal: air al
+  centre or outside otodaram: ar am
+  centre or outside oparairdly: ar air
+  centre or outside otardaly: ar al
+  centre or outside aralarar: ar al ar ar
+  centre or outside okeely: -
+  centre or outside ocfhor: -
+  centre or outside okear: ar
+  centre or outside arkaldy: ar al
+  centre or outside olkeedal: al
+
+## strokes at the end of the word, by hand (none / i / ii / iii)
+  hand 1: a..n 60 / 224 / 1223 / 24; a..r 424 / 69 / 23 / 0; a..l 303 / 1 / 2 / 0; a..m 159 / 10 / 7 / 0
+  hand 2: a..n 14 / 587 / 909 / 45; a..r 836 / 89 / 18 / 0; a..l 586 / 6 / 1 / 1; a..m 179 / 7 / 0 / 0
+  hand 3: a..n 27 / 765 / 1368 / 40; a..r 1005 / 226 / 39 / 0; a..l 811 / 12 / 2 / 1; a..m 292 / 19 / 3 / 0
+  hand 4: a..n 1 / 11 / 50 / 3; a..r 37 / 9 / 6 / 0; a..l 49 / 0 / 0 / 0; a..m 23 / 0 / 0 / 0
+  hand 5: a..n 0 / 12 / 51 / 0; a..r 44 / 12 / 7 / 0; a..l 57 / 0 / 0 / 0; a..m 23 / 0 / 0 / 0
+
+## strokes by sheet and by page: share of aiin among ain and aiin against share of air and aiir among ar, air, aiir
+  at the end of the word, at least 10 forms of each family: hands 2 by sheet: r +0.76 (11); hands 2 by page: r +0.56 (41); hands 3 by sheet: r +0.79 (8); hands 3 by page: r +0.64 (28); hands 23 by sheet: r +0.63 (19); hands 23 by page: r +0.54 (69); hands 1 by sheet: r -0.24 (19); hands 1 by page: r +0.07 (8)
+  at the end of the word, at least 20 forms of each family: hands 2 by sheet: r +0.76 (11); hands 2 by page: r +0.49 (12); hands 3 by sheet: r +0.79 (8); hands 3 by page: r +0.67 (24); hands 23 by sheet: r +0.63 (19); hands 23 by page: r +0.55 (36); hands 1 by sheet: r -0.15 (11); hands 1 by page: r +nan (2)
+  anywhere in the word, at least 10 forms of each family: hands 2 by sheet: r +0.79 (11); hands 2 by page: r +0.56 (42); hands 3 by sheet: r +0.76 (8); hands 3 by page: r +0.63 (28); hands 23 by sheet: r +0.60 (19); hands 23 by page: r +0.52 (70); hands 1 by sheet: r -0.28 (20); hands 1 by page: r +0.14 (13)
+  anywhere in the word, at least 20 forms of each family: hands 2 by sheet: r +0.79 (11); hands 2 by page: r +0.72 (16); hands 3 by sheet: r +0.76 (8); hands 3 by page: r +0.67 (24); hands 23 by sheet: r +0.60 (19); hands 23 by page: r +0.62 (40); hands 1 by sheet: r -0.23 (12); hands 1 by page: r +0.72 (3)
+
+## strokes on f66r, paragraph by paragraph
+  paragraph 1 (lines 50 to 56): aiin 4 (pdaiin rotaiin okaiin sheodaiin), air 1 (sair), ar 5 (qokeedar dar ar qokar kodary)
+  paragraph 2 (lines 57 to 62): aiin 3 (qopaiin daiin daiin), aiir 5 (dsholdaiir shokaiir chedaiir qokaiir daiir), air 2 (dairykodas shekair), ar 5 (dar dard kardy lkar akar)
+  paragraph 3 (lines 63 to 66): aiin 1 (sholfordaiin), air 2 (odair dairody), ar 6 (qotar dar ofaram okar chxar fchdar)
+  paragraph 4 (lines 67 to 69): aiin 2 (daiin daiin), air 4 (dair sair dair dairal), ar 3 (ytarody dolarshy dary)
+  paragraph 5 (lines 70 to 81): aiin 8 (ydaiin daiin daiin aiin lodaiin ldaiin daiin raiin), aiir 1 (saiir), ar 4 (ar ar dkar shckhar)
+
+## strokes inside a page: do two a-forms with n in one line (one paragraph) agree in their strokes
+  hand 1: ain / aiin pairs in one line agree in 547 of 739 (74.0%); from the share of the hand 73.8%
+  hand 2: ain / aiin pairs in one line agree in 613 of 958 (64.0%); from the share of the hand 52.3%
+  hand 3: ain / aiin pairs in one line agree in 1223 of 1936 (63.2%); from the share of the hand 54.0%

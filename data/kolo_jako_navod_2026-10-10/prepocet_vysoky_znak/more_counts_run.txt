@@ -1,0 +1,147 @@
+# 1  the two-legged sign next to a one-legged sign, open signs only
+  paragraph lines not first, hands 1 2 3, next to p      open signs only : t 110 of 185 (59 %); base 2803 of 6453 (43 %)
+  paragraph lines not first, hands 1 2 3, next to p      every k and t   : t 106 of 232 (46 %); base 3712 of 10945 (34 %)
+  paragraph lines not first, hands 1 2 3, next to p/cph  open signs only : t 148 of 254 (58 %); base 2803 of 6453 (43 %)
+  paragraph lines not first, hands 1 2 3, next to p/cph  every k and t   : t 138 of 312 (44 %); base 3712 of 10945 (34 %)
+  paragraph lines not first, hands 1 2 3, next to f      open signs only : t 30 of 65 (46 %); base 2803 of 6453 (43 %)
+  paragraph lines not first, hands 1 2 3, next to f      every k and t   : t 31 of 82 (38 %); base 3712 of 10945 (34 %)
+  paragraph lines not first, hands 1 2 3, next to f/cfh  open signs only : t 39 of 86 (45 %); base 2803 of 6453 (43 %)
+  paragraph lines not first, hands 1 2 3, next to f/cfh  every k and t   : t 40 of 107 (37 %); base 3712 of 10945 (34 %)
+  circles outside f57v, next to p      open signs only : t 68 of 95 (72 %); base 544 of 993 (55 %)
+  circles outside f57v, next to p      every k and t   : t 66 of 99 (67 %); base 571 of 1066 (54 %)
+  circles outside f57v, next to p/cph  open signs only : t 74 of 101 (73 %); base 544 of 993 (55 %)
+  circles outside f57v, next to p/cph  every k and t   : t 72 of 105 (69 %); base 571 of 1066 (54 %)
+  circles outside f57v, next to f      open signs only : t 14 of 27 (52 %); base 544 of 993 (55 %)
+  circles outside f57v, next to f      every k and t   : t 14 of 27 (52 %); base 571 of 1066 (54 %)
+  circles outside f57v, next to f/cfh  open signs only : t 14 of 27 (52 %); base 544 of 993 (55 %)
+  circles outside f57v, next to f/cfh  every k and t   : t 14 of 27 (52 %); base 571 of 1066 (54 %)
+
+# 2  a line that starts with t, with k
+  first word on t-, lines not first, any such word: lines 208, rest of the line t 225 of 689 (33 %); from its page 33 %
+  first word on t-, lines not first, only where the corpus marks a letter of the line: lines 150, rest of the line t 150 of 486 (31 %); from its page 33 %
+  first word on t-, all lines, any such word: lines 363, rest of the line t 438 of 1182 (37 %); from its page 35 %
+  first word on t-, all lines, only where the corpus marks a letter of the line: lines 236, rest of the line t 261 of 756 (35 %); from its page 35 %
+  first word on k-, lines not first, any such word: lines 24, rest of the line t 12 of 62 (19 %); from its page 30 %
+  first word on k-, lines not first, only where the corpus marks a letter of the line: lines 0, rest of the line t 0 of 0 (0 %); from its page 0 %
+  first word on k-, all lines, any such word: lines 99, rest of the line t 101 of 259 (39 %); from its page 35 %
+  first word on k-, all lines, only where the corpus marks a letter of the line: lines 33, rest of the line t 36 of 73 (49 %); from its page 36 %
+
+# 3  words that start with s or sh: t among their two-legged signs (lines not first)
+  start s     first word of the line left out: t 12 of 29; expected from the share of the hand 10
+  start s/sh  first word of the line left out: t 73 of 278; expected from the share of the hand 91
+  start sh    first word of the line left out: t 61 of 249; expected from the share of the hand 81
+  start s     first word of the line kept: t 18 of 68; expected from the share of the hand 23
+  start s/sh  first word of the line kept: t 86 of 335; expected from the share of the hand 114
+  start sh    first word of the line kept: t 68 of 267; expected from the share of the hand 91
+
+# 4  circle texts of the book as rings
+  circle texts outside f57v: 80
+  open signs, texts with 10 or more: 53; with 3 or more of each kind: 45; outside two arcs 0: 0, 1 or fewer: 4, 2 or fewer: 18
+      f70r2.16   outside 1  tkkttttktt
+      f70r2.18   outside 1  ttkkkttttkt
+      fRos.133   outside 1  kktkkkkttttttpk
+      fRos.20    outside 1  kkkkkkkptkkkktkk
+      f68r3.1    outside 2  ttktttttpttktkkk
+      f68v1.2    outside 2  tttkkktkkkkkkktkktttp
+      f68v2.6    outside 2  kkkkkttktttttktkk
+      f70r2.15   outside 2  kkkkktkkkktkkkttttkkk
+  open signs, texts with 12 or more: 47; with 3 or more of each kind: 43; outside two arcs 0: 0, 1 or fewer: 2, 2 or fewer: 16
+      fRos.133   outside 1  kktkkkkttttttpk
+      fRos.20    outside 1  kkkkkkkptkkkktkk
+      f68r3.1    outside 2  ttktttttpttktkkk
+      f68v1.2    outside 2  tttkkktkkkkkkktkktttp
+      f68v2.6    outside 2  kkkkkttktttttktkk
+      f70r2.15   outside 2  kkkkktkkkktkkkttttkkk
+      f71r.12    outside 2  ttttkttkktkkkktt
+      f72v1.1    outside 2  ttptkttttttttkttptpttkktt
+  open signs, texts with 15 or more: 40; with 3 or more of each kind: 37; outside two arcs 0: 0, 1 or fewer: 2, 2 or fewer: 13
+      fRos.133   outside 1  kktkkkkttttttpk
+      fRos.20    outside 1  kkkkkkkptkkkktkk
+      f68r3.1    outside 2  ttktttttpttktkkk
+      f68v1.2    outside 2  tttkkktkkkkkkktkktttp
+      f68v2.6    outside 2  kkkkkttktttttktkk
+      f70r2.15   outside 2  kkkkktkkkktkkkttttkkk
+      f71r.12    outside 2  ttttkttkktkkkktt
+      f72v1.1    outside 2  ttptkttttttttkttptpttkktt
+  every tall sign, texts with 15 or more: 44; with 3 or more of each kind: 41; outside two arcs 0: 0, 1 or fewer: 3, 2 or fewer: 12
+      f85r2.1    outside 1  tptttpttptptkttfkttp
+      fRos.133   outside 1  kktkkkkttttttpkk
+      fRos.20    outside 1  kkkkkkkptkkkkktkkk
+      f68r3.1    outside 2  ttktttttpttktkkkk
+      f68v1.2    outside 2  tttkkktkkkkkkktkktttp
+      f68v2.6    outside 2  kkkkkttktttttktkkk
+      f70r2.15   outside 2  kkkkktkkkktkkkttttkkkk
+      f71r.12    outside 2  ttttkttkktkkkkktt
+  every tall sign, texts with 11 or more: 52; with 3 or more of each kind: 47; outside two arcs 0: 0, 1 or fewer: 5, 2 or fewer: 16
+      f70r2.16   outside 1  tkkkttttktt
+      f70r2.18   outside 1  ttkkkttttkt
+      f85r2.1    outside 1  tptttpttptptkttfkttp
+      fRos.133   outside 1  kktkkkkttttttpkk
+      fRos.20    outside 1  kkkkkkkptkkkkktkkk
+      f68r3.1    outside 2  ttktttttpttktkkkk
+      f68v1.2    outside 2  tttkkktkkkkkkktkktttp
+      f68v2.6    outside 2  kkkkkttktttttktkkk
+  f72v2.1: open signs tttttpttkptkkkkktkkkk (outside two arcs 2 of 21); every tall sign tttttpttkptkkkkktkkkkk (outside 2 of 22)
+  f71r.1: open signs kkkkkkttttkkkkkktkttttkkk (outside two arcs 5 of 25); every tall sign kkkkkkkttttkkkkkktkttttkkk (outside 5 of 26)
+  f68v1.2: open signs tttkkktkkkkkkktkktttp (outside two arcs 2 of 21); every tall sign tttkkktkkkkkkktkktttp (outside 2 of 21)
+
+# 5  which sign of the row gives as many hits, the inner ring turned round by half a degree
+  a tall sign of ring 3 within 2.0: as drawn l 1, d 1, x 1, r? 2, y 1, c 3; some sign of the row (any of 17) has 3 or more quarters in 63 of 720 turns
+  a t of ring 4 within 1.0: as drawn y 2; some sign of the row (any of 17) has 2 or more quarters in 9 of 720 turns
+  a t of ring 4 within 2.0: as drawn f/p 1, y 2; some sign of the row (any of 17) has 2 or more quarters in 84 of 720 turns
+
+# 6  words of f66r that are a copy of an item of the wheel by a fixed rule
+  frames of the wheel with a two-legged sign of one kind only: okees=k, rkedam=k, yty=t, dkals=k, oty=t, karody=k, qokar=k, shkeal=k, okeeod=k, lkeeol=k, dkedar=k, eeety=t, tchor=t, kedar=k, teodar=t, otodal=t, sheky=k, oteeody=t, otodaram=t, olkeedal=k, otardaly=t, okeely=k, okear=k, arkaldy=k
+  frames the wheel writes with both: okeey/okey/otey, okal/otal
+  f66r lines 50 to 81 and the column of words: two-legged sign as on the wheel 8 of 24
+      kept: qokees(52)~okees qokar(54)~qokar sheky(54)~sheky qoty(60)~oty okar(65)~qokar okees(69)~okees oteody(75)~oteeody lkeol(80)~lkeeol
+      changed: qokeeody(54)~oteeody qokeody(54)~oteeody qokeody(54)~oteeody qokeeody(54)~oteeody okeody(55)~oteeody qokeody(57)~oteeody qoky(58)~oty qotar(63)~qokar okeody(67)~oteeody oky(69)~oty qoky(69)~oty qokeody(71)~oteeody qoteeod(73)~okeeod qoky(73)~oty qoky(74)~oty qoky(77)~oty
+      one-legged sign as on the wheel 1 of 2; kept: qopaiin(57)~opaiin; changed: opchedy(50)~ofchey
+  f86v5.7: two-legged sign as on the wheel 0 of 0
+      kept: 
+      changed: 
+      one-legged sign as on the wheel 0 of 2; kept: ; changed: opchey(7)~ofchey qopcheey(7)~ofchey
+
+# 7  the tall signs of f66r before and after the lone t
+  lines 50 to 72: tall 120, looped 31  ({'p': 9, 't': 15, 'f': 8, 'k': 77, 'cth': 5, 'ckh': 3, 'cph': 2, 'cfh': 1})
+  lines 50 to 72 and the signs of the column before the lone t (loci 16 to 39): tall 124, looped 31  ({'p': 9, 't': 15, 'f': 12, 'k': 77, 'cth': 5, 'ckh': 3, 'cph': 2, 'cfh': 1})
+  lines 50 to 72 and the column words 1 to 11: tall 125, looped 32  ({'p': 9, 't': 16, 'f': 10, 'k': 79, 'cth': 5, 'ckh': 3, 'cph': 2, 'cfh': 1})
+  lines 50 to 72, column signs before the t and column words 1 to 11: tall 129, looped 32  ({'p': 9, 't': 16, 'f': 14, 'k': 79, 'cth': 5, 'ckh': 3, 'cph': 2, 'cfh': 1})
+  lines 73 to 81: tall 45, looped 23  ({'t': 16, 'k': 20, 'ckh': 2, 'p': 2, 'cth': 4, 'cph': 1})
+  lines 50 to 72 read from the raw line with the uncertain spaces closed: tall 120, looped 31  ({'p': 9, 't': 15, 'f': 8, 'k': 77, 'cth': 5, 'ckh': 3, 'cph': 2, 'cfh': 1})
+
+# 8  the words behind the one-word differences of table 2 (lines not first, first word left out)
+    hand 1 after o (not the start qo), odd word: f5r.3 oteeeb noise rare
+    hand 1 after qo, odd word: f13r.7 qokhy noise rare
+    hand 1 after o (not the start qo), odd word: f23v.2 otchg noise rare
+    hand 1 after qo, odd word: f23v.3 qotcholg noise rare
+    hand 1 after o (not the start qo), odd word: f24r.2 okaiikhal noise rare
+    hand 1 after qo, odd word: f35v.18 qokeeeb noise rare
+    hand 1 after qo, odd word: f45v.6 qokcy noise rare
+    hand 1 after o (not the start qo), odd word: f47r.5 chokolg noise rare
+    hand 1 after o (not the start qo), odd word: f49v.24 chokag noise rare
+    hand 1 after qo, odd word: f49v.38 qokg noise rare
+    hand 1 after o (not the start qo), odd word: f51r.11 otag noise rare
+    hand 1 after o (not the start qo), odd word: f51v.4 shokog noise rare
+    hand 1 after qo, odd word: f87v.7 qokeog noise rare
+    hand 1 after o (not the start qo), odd word: f89r2.7 okcheeg noise rare
+    hand 1 after o (not the start qo), odd word: f99v.12 otockey noise rare
+  hand 1: after l {('k', False): 11, ('t', False): 6}; after qo {('k', False): 314, ('t', False): 149, ('k', True): 5, ('t', True): 1}; after o not qo {('t', False): 350, ('k', False): 563, ('t', True): 4, ('k', True): 5}; first after -r 15
+    hand 2 after o (not the start qo), odd word: f39r.4 okalcheg noise rare
+    hand 2 after qo, odd word: f79r.10 qotecry noise rare
+    hand 2 after o (not the start qo), odd word: f82r.29 okchhy noise rare
+    hand 2 after o (not the start qo), odd word: f85r2.11 chokcom noise rare
+    hand 2 after l, odd word: f86v6.26 cholkeog noise rare
+  hand 2: after l {('k', False): 287, ('t', False): 39, ('k', True): 1}; after qo {('k', False): 1047, ('t', False): 269, ('t', True): 1}; after o not qo {('k', False): 537, ('t', False): 444, ('k', True): 3}; first after -r 13
+    hand 3 after o (not the start qo), odd word: f105v.19 rokaix noise rare
+    hand 3 after o (not the start qo), odd word: f106v.24 okaifhy noise rare
+    hand 3 after qo, odd word: f108r.3 qotecir noise rare
+    hand 3 after o (not the start qo), odd word: f111v.43 chotag noise rare
+    hand 3 after o (not the start qo), odd word: f112r.43 oteeg noise rare
+  hand 3: after l {('t', False): 15, ('k', False): 401}; after qo {('k', False): 847, ('t', False): 222, ('t', True): 1}; after o not qo {('k', False): 735, ('t', False): 664, ('k', True): 2, ('t', True): 2}; first after -r 18
+
+# olk and olt in further sets of lines (hands 2 and 3)
+  all lines, first word kept: {'olk start': 328, 'olt start': 30, 'olk anywhere': 484, 'olt anywhere': 49}
+  all lines, first word left out: {'olk start': 305, 'olt start': 29, 'olt anywhere': 45, 'olk anywhere': 416}
+  lines not first, first word kept: {'olk start': 281, 'olt start': 20, 'olk anywhere': 388, 'olt anywhere': 34}
+  bucket form, lines not first: {'olk start': 341, 'olt start': 26, 'olk anywhere': 378, 'olt anywhere': 30}

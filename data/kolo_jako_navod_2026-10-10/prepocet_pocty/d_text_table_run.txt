@@ -1,0 +1,82 @@
+## what stands before the run (runs of e, ee, eee, longer; share of ee among e and ee)
+  hands 2+3, after k   : 1095 / 1503 / 123 / longer 2  (ee among e and ee 58%; eee among all 5%)
+  hands 2+3, after t   : 632 / 493 / 27  (ee among e and ee 44%; eee among all 2%)
+  hands 2+3, after ch  : 2967 / 496 / 16  (ee among e and ee 14%; eee among all 0%)
+  hands 2+3, after sh  : 1541 / 372 / 10  (ee among e and ee 19%; eee among all 1%)
+  hands 2+3, after p   : 2 / 0 / 1  (ee among e and ee 0%; eee among all 33%)
+  hands 2+3, after f   : 0 / 1 / 0  (ee among e and ee 100%; eee among all 0%)
+  hands 2+3, after ckh : 124 / 7 / 0  (ee among e and ee 5%; eee among all 0%)
+  hands 2+3, after cth : 68 / 4 / 0  (ee among e and ee 6%; eee among all 0%)
+  hands 1, after k   : 339 / 260 / 29 / longer 1  (ee among e and ee 43%; eee among all 5%)
+  hands 1, after t   : 110 / 63 / 10  (ee among e and ee 36%; eee among all 5%)
+  hands 1, after ch  : 733 / 150 / 5  (ee among e and ee 17%; eee among all 1%)
+  hands 1, after sh  : 312 / 78 / 2  (ee among e and ee 20%; eee among all 1%)
+  hands 1, after p   : 0 / 0 / 0  (ee among e and ee 0%; eee among all 0%)
+  hands 1, after f   : 0 / 0 / 0  (ee among e and ee 0%; eee among all 0%)
+  hands 1, after ckh : 84 / 11 / 1  (ee among e and ee 12%; eee among all 1%)
+  hands 1, after cth : 85 / 13 / 1  (ee among e and ee 13%; eee among all 1%)
+
+## what stands after the run (the rest of the word after the run)
+  hands 2+3, before -y  : 1297 / 1159 / 120 / longer 2  (ee among e and ee 47%; eee among all 5%)
+  hands 2+3, before -dy : 2662 / 1063 / 53  (ee among e and ee 29%; eee among all 1%)
+  hands 2+3, before -ol : 321 / 50 / 1  (ee among e and ee 13%; eee among all 0%)
+  hands 2+3, before -or : 109 / 33 / 1  (ee among e and ee 23%; eee among all 1%)
+  hands 2+3, before -s  : 61 / 76 / 18  (ee among e and ee 55%; eee among all 12%)
+  hands 1, before -y  : 529 / 344 / 35  (ee among e and ee 39%; eee among all 4%)
+  hands 1, before -dy : 9 / 8 / 0  (ee among e and ee 47%; eee among all 0%)
+  hands 1, before -ol : 296 / 48 / 3  (ee among e and ee 14%; eee among all 1%)
+  hands 1, before -or : 165 / 43 / 1  (ee among e and ee 21%; eee among all 0%)
+  hands 1, before -s  : 16 / 39 / 24 / longer 2  (ee among e and ee 71%; eee among all 30%)
+
+## strokes of i: a, run of i, then n / r / l / m (none, i, ii, iii)
+  hand 1: a..n 60 / 229 / 1235 / 24; a..r 504 / 87 / 24 / 1; a..l 413 / 2 / 5 / 1; a..m 162 / 12 / 7 / 0
+  hand 2: a..n 15 / 594 / 915 / 45; a..r 965 / 103 / 19 / 0; a..l 835 / 6 / 1 / 1; a..m 185 / 8 / 0 / 0
+  hand 3: a..n 28 / 774 / 1384 / 41; a..r 1221 / 281 / 48 / 1; a..l 1216 / 20 / 5 / 2; a..m 304 / 19 / 3 / 0
+  hand 2+3: a..n 43 / 1368 / 2299 / 86; a..r 2186 / 384 / 67 / 1; a..l 2051 / 26 / 6 / 3; a..m 489 / 27 / 3 / 0
+
+## the commonest count of curves of every back (what follows the last curve), hand 1
+  ofchey: back -y, 3 curves; hand 1 has 1875 words with that back, counts {1: 71, 2: 872, 3: 444, 4: 389, 5: 76, 6: 18, 7: 5}; commonest 2 (47%); own count is the commonest: False; share of own count 24%
+  shes: back -s, 3 curves; hand 1 has 95 words with that back, counts {1: 2, 2: 25, 3: 37, 4: 25, 5: 4, 6: 2}; commonest 3 (39%); own count is the commonest: True; share of own count 39%
+  okeeod: back -od, 2 curves; hand 1 has 63 words with that back, counts {1: 7, 2: 39, 3: 13, 4: 4}; commonest 2 (62%); own count is the commonest: True; share of own count 62%
+  lkeeol: back -ol, 2 curves; hand 1 has 1040 words with that back, counts {1: 127, 2: 703, 3: 164, 4: 40, 5: 5, 6: 1}; commonest 2 (68%); own count is the commonest: True; share of own count 68%
+  dkedar: back -dar, 1 curves; hand 1 has 0 words with that back, counts {}; commonest None (0%); own count is the commonest: False; share of own count 0%
+  aros: no curve
+  chedaiin: back -daiin, 3 curves; hand 1 has 2 words with that back, counts {2: 1, 3: 1}; commonest 2 (50%); own count is the commonest: False; share of own count 50%
+  eeety: back -ty, 3 curves; hand 1 has 25 words with that back, counts {1: 3, 2: 9, 3: 10, 4: 3}; commonest 3 (40%); own count is the commonest: True; share of own count 40%
+  deeodal: back -odal, 2 curves; hand 1 has 28 words with that back, counts {1: 4, 2: 14, 3: 10}; commonest 2 (50%); own count is the commonest: True; share of own count 50%
+  tchor: back -or, 2 curves; hand 1 has 722 words with that back, counts {1: 45, 2: 520, 3: 117, 4: 37, 5: 1, 6: 1, 8: 1}; commonest 2 (72%); own count is the commonest: True; share of own count 72%
+  kedar: back -dar, 1 curves; hand 1 has 0 words with that back, counts {}; commonest None (0%); own count is the commonest: False; share of own count 0%
+  dal: no curve
+
+## mean curves along the line (words 1 to 6, the last but one, the last; lines of 8 words and more)
+  hand 1: 1.37 1.73 1.58 1.55 1.43 1.38 ... 1.33 0.86
+  hand 2: 1.46 1.77 1.54 1.48 1.38 1.48 ... 1.31 0.72
+  hand 3: 1.60 1.85 1.70 1.66 1.51 1.58 ... 1.23 0.79
+  hand 5: 1.88 2.05 1.83 1.96 1.92 1.79 ... 1.56 0.95
+  (all lines of 2 words and more)
+  hand 1: 1.49 1.82 1.63 1.53 1.38 1.33 ... 1.46 1.02
+  hand 2: 1.50 1.75 1.57 1.47 1.42 1.45 ... 1.36 0.86
+  hand 3: 1.60 1.91 1.70 1.63 1.52 1.59 ... 1.30 0.95
+  hand 5: 1.91 2.04 1.86 2.00 1.90 1.74 ... 1.57 1.11
+
+## the tall sign of neighbours (both words have k or t as their first tall sign)
+  hands 2+3: the same tall sign in 2693 of 4259 pairs (63.2%); from the shares 54.4%
+  hands 1: the same tall sign in 639 of 1010 pairs (63.3%); from the shares 52.2%
+  hands 5: the same tall sign in 128 of 190 pairs (67.4%); from the shares 55.3%
+  hands 4: the same tall sign in 41 of 60 pairs (68.3%); from the shares 50.6%
+
+## two curves right after the tall sign: joined (a bench) or loose (ee)
+  hand 1: k exactly two curves: joined 440, loose 260 (62.9%); k bench or ee, whatever follows: joined 541, loose 290 (65.1%); t exactly two curves: joined 448, loose 63 (87.7%); t bench or ee, whatever follows: joined 539, loose 73 (88.1%)
+  hand 2: k exactly two curves: joined 127, loose 579 (18.0%); k bench or ee, whatever follows: joined 226, loose 611 (27.0%); t exactly two curves: joined 96, loose 178 (35.0%); t bench or ee, whatever follows: joined 209, loose 182 (53.5%)
+  hand 3: k exactly two curves: joined 138, loose 924 (13.0%); k bench or ee, whatever follows: joined 337, loose 1017 (24.9%); t exactly two curves: joined 117, loose 315 (27.1%); t bench or ee, whatever follows: joined 271, loose 338 (44.5%)
+  hand 4: k exactly two curves: joined 10, loose 23 (30.3%); k bench or ee, whatever follows: joined 15, loose 24 (38.5%); t exactly two curves: joined 6, loose 10 (37.5%); t bench or ee, whatever follows: joined 15, loose 10 (60.0%)
+  hand 5: k exactly two curves: joined 18, loose 53 (25.4%); k bench or ee, whatever follows: joined 26, loose 56 (31.7%); t exactly two curves: joined 13, loose 20 (39.4%); t bench or ee, whatever follows: joined 25, loose 20 (55.6%)
+
+## ee among e and ee by the last sign of the word before (hands 2+3), raw and with the kind of word held
+  after -y: ee in 1401 of 4140 runs (33.8%; any word 31.3%; ratio 1.08); with the kind of word held: 0.96
+  after -n: ee in 436 of 1549 runs (28.1%; any word 31.3%; ratio 0.90); with the kind of word held: 1.04
+  after -l: ee in 392 of 1356 runs (28.9%; any word 31.3%; ratio 0.92); with the kind of word held: 1.04
+  after -r: ee in 299 of 1031 runs (29.0%; any word 31.3%; ratio 0.93); with the kind of word held: 1.07
+  after -o: ee in 52 of 147 runs (35.4%; any word 31.3%; ratio 1.13); with the kind of word held: 1.10
+  after -s: ee in 41 of 126 runs (32.5%; any word 31.3%; ratio 1.04); with the kind of word held: 1.06
+  after -d: ee in 38 of 124 runs (30.6%; any word 31.3%; ratio 0.98); with the kind of word held: 0.96

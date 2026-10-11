@@ -1,0 +1,233 @@
+
+######## reading: kedar and pchchy as the project reads them
+
+## arcs; a place is forced by the rule 'report'
+  prstenec1: open 15, outside two arcs 0; forced 5: rkedam:k dkals:k karody:k qokar:k shkeal:k
+      soefchees:f@2 okey:k@24 defo:f@33 f:f@38 ofol:f@64 yty:t@92 otey:t@117 oty:t@146 pchchy:p@151 opaiin:p@168 okeey:k@204 okal:k@236 okal:k@243 k:k@286 okees:k@346
+      loops dealt anew among the open places: as few outside in 15 of 3003 deals (0.50 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 7 of 1260 (0.56 %)
+      every tall sign, no exemption: 19 of 20 in two arcs; loops dealt anew as few outside in 340 of 15504 (2.19 %)
+  prstenec3: open 9, outside two arcs 1; forced 2: lkeeol:k dkedar:k
+      okeeod:k@12 yf:f@71 k:k@125 eeety:t@138 tchor:t@184 kedar:k@209 otal:t@272 otey:t@320 ofchey:f@332
+      loops dealt anew among the open places: as few outside in 54 of 126 deals (42.86 %)
+      every tall sign, no exemption: 10 of 11 in two arcs; loops dealt anew as few outside in 88 of 330 (26.67 %)
+  prstenec4: open 5, outside two arcs 0; forced 2: k:k sheky:k
+      f:f@16 t:t@121 teodar:t@178 otodal:t@208 oteeody:t@254
+      loops dealt anew among the open places: as few outside in 5 of 5 deals (100.00 %)
+      every tall sign, no exemption: 6 of 7 in two arcs; loops dealt anew as few outside in 28 of 35 (80.00 %)
+  prstenec2: open 4, outside two arcs 0; forced 0: none
+      f:f@85 p:p@175 p:p@255 f:f@350
+      loops dealt anew among the open places: as few outside in 4 of 6 deals (66.67 %)
+  centre: open 6, outside two arcs 0; forced 2: olkeedal:k arkaldy:k
+      otodaram:t@48 oparairdly:p@129 okeely:k@135 ocfhor:cfh@226 okear:k@226 otardaly:t@265
+      loops dealt anew among the open places: as few outside in 6 of 20 deals (30.00 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 4 of 12 (33.33 %)
+      every tall sign, no exemption: 7 of 8 in two arcs; loops dealt anew as few outside in 40 of 56 (71.43 %)
+  all bands: open signs in two arcs 38 of 39; forced places with k 11 of 11
+  the row with its k and t counted too: 9 of 12 in two arcs (tkftkptkptkf)
+
+## arcs; a place is forced by the rule 'alike'
+  prstenec1: open 15, outside two arcs 0; forced 5: rkedam:k dkals:k karody:k qokar:k shkeal:k
+      soefchees:f@2 okey:k@24 defo:f@33 f:f@38 ofol:f@64 yty:t@92 otey:t@117 oty:t@146 pchchy:p@151 opaiin:p@168 okeey:k@204 okal:k@236 okal:k@243 k:k@286 okees:k@346
+      loops dealt anew among the open places: as few outside in 15 of 3003 deals (0.50 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 7 of 1260 (0.56 %)
+      every tall sign, no exemption: 19 of 20 in two arcs; loops dealt anew as few outside in 340 of 15504 (2.19 %)
+  prstenec3: open 8, outside two arcs 0; forced 3: lkeeol:k dkedar:k kedar:k
+      okeeod:k@12 yf:f@71 k:k@125 eeety:t@138 tchor:t@184 otal:t@272 otey:t@320 ofchey:f@332
+      loops dealt anew among the open places: as few outside in 8 of 70 deals (11.43 %)
+      every tall sign, no exemption: 10 of 11 in two arcs; loops dealt anew as few outside in 88 of 330 (26.67 %)
+  prstenec4: open 4, outside two arcs 0; forced 3: k:k teodar:t sheky:k
+      f:f@16 t:t@121 otodal:t@208 oteeody:t@254
+      loops dealt anew among the open places: as few outside in 4 of 4 deals (100.00 %)
+      every tall sign, no exemption: 6 of 7 in two arcs; loops dealt anew as few outside in 28 of 35 (80.00 %)
+  prstenec2: open 4, outside two arcs 0; forced 0: none
+      f:f@85 p:p@175 p:p@255 f:f@350
+      loops dealt anew among the open places: as few outside in 4 of 6 deals (66.67 %)
+  centre: open 6, outside two arcs 0; forced 2: olkeedal:k arkaldy:k
+      otodaram:t@48 oparairdly:p@129 okeely:k@135 ocfhor:cfh@226 okear:k@226 otardaly:t@265
+      loops dealt anew among the open places: as few outside in 6 of 20 deals (30.00 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 4 of 12 (33.33 %)
+      every tall sign, no exemption: 7 of 8 in two arcs; loops dealt anew as few outside in 40 of 56 (71.43 %)
+  all bands: open signs in two arcs 37 of 37; forced places with k 12 of 13
+  the row with its k and t counted too: 9 of 12 in two arcs (tkftkptkptkf)
+
+######## reading: tedar (scan), pchchy as p
+
+## arcs; a place is forced by the rule 'report'
+  prstenec1: open 15, outside two arcs 0; forced 5: rkedam:k dkals:k karody:k qokar:k shkeal:k
+      soefchees:f@2 okey:k@24 defo:f@33 f:f@38 ofol:f@64 yty:t@92 otey:t@117 oty:t@146 pchchy:p@151 opaiin:p@168 okeey:k@204 okal:k@236 okal:k@243 k:k@286 okees:k@346
+      loops dealt anew among the open places: as few outside in 15 of 3003 deals (0.50 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 7 of 1260 (0.56 %)
+      every tall sign, no exemption: 19 of 20 in two arcs; loops dealt anew as few outside in 340 of 15504 (2.19 %)
+  prstenec3: open 9, outside two arcs 0; forced 2: lkeeol:k dkedar:k
+      okeeod:k@12 yf:f@71 k:k@125 eeety:t@138 tchor:t@184 tedar:t@209 otal:t@272 otey:t@320 ofchey:f@332
+      loops dealt anew among the open places: as few outside in 9 of 126 deals (7.14 %)
+      every tall sign, no exemption: 11 of 11 in two arcs; loops dealt anew as few outside in 11 of 462 (2.38 %)
+  prstenec4: open 5, outside two arcs 0; forced 2: k:k sheky:k
+      f:f@16 t:t@121 teodar:t@178 otodal:t@208 oteeody:t@254
+      loops dealt anew among the open places: as few outside in 5 of 5 deals (100.00 %)
+      every tall sign, no exemption: 6 of 7 in two arcs; loops dealt anew as few outside in 28 of 35 (80.00 %)
+  prstenec2: open 4, outside two arcs 0; forced 0: none
+      f:f@85 p:p@175 p:p@255 f:f@350
+      loops dealt anew among the open places: as few outside in 4 of 6 deals (66.67 %)
+  centre: open 6, outside two arcs 0; forced 2: olkeedal:k arkaldy:k
+      otodaram:t@48 oparairdly:p@129 okeely:k@135 ocfhor:cfh@226 okear:k@226 otardaly:t@265
+      loops dealt anew among the open places: as few outside in 6 of 20 deals (30.00 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 4 of 12 (33.33 %)
+      every tall sign, no exemption: 7 of 8 in two arcs; loops dealt anew as few outside in 40 of 56 (71.43 %)
+  all bands: open signs in two arcs 39 of 39; forced places with k 11 of 11
+  the row with its k and t counted too: 9 of 12 in two arcs (tkftkptkptkf)
+
+## arcs; a place is forced by the rule 'alike'
+  prstenec1: open 15, outside two arcs 0; forced 5: rkedam:k dkals:k karody:k qokar:k shkeal:k
+      soefchees:f@2 okey:k@24 defo:f@33 f:f@38 ofol:f@64 yty:t@92 otey:t@117 oty:t@146 pchchy:p@151 opaiin:p@168 okeey:k@204 okal:k@236 okal:k@243 k:k@286 okees:k@346
+      loops dealt anew among the open places: as few outside in 15 of 3003 deals (0.50 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 7 of 1260 (0.56 %)
+      every tall sign, no exemption: 19 of 20 in two arcs; loops dealt anew as few outside in 340 of 15504 (2.19 %)
+  prstenec3: open 8, outside two arcs 0; forced 3: lkeeol:k dkedar:k tedar:t
+      okeeod:k@12 yf:f@71 k:k@125 eeety:t@138 tchor:t@184 otal:t@272 otey:t@320 ofchey:f@332
+      loops dealt anew among the open places: as few outside in 8 of 70 deals (11.43 %)
+      every tall sign, no exemption: 11 of 11 in two arcs; loops dealt anew as few outside in 11 of 462 (2.38 %)
+  prstenec4: open 4, outside two arcs 0; forced 3: k:k teodar:t sheky:k
+      f:f@16 t:t@121 otodal:t@208 oteeody:t@254
+      loops dealt anew among the open places: as few outside in 4 of 4 deals (100.00 %)
+      every tall sign, no exemption: 6 of 7 in two arcs; loops dealt anew as few outside in 28 of 35 (80.00 %)
+  prstenec2: open 4, outside two arcs 0; forced 0: none
+      f:f@85 p:p@175 p:p@255 f:f@350
+      loops dealt anew among the open places: as few outside in 4 of 6 deals (66.67 %)
+  centre: open 6, outside two arcs 0; forced 2: olkeedal:k arkaldy:k
+      otodaram:t@48 oparairdly:p@129 okeely:k@135 ocfhor:cfh@226 okear:k@226 otardaly:t@265
+      loops dealt anew among the open places: as few outside in 6 of 20 deals (30.00 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 4 of 12 (33.33 %)
+      every tall sign, no exemption: 7 of 8 in two arcs; loops dealt anew as few outside in 40 of 56 (71.43 %)
+  all bands: open signs in two arcs 37 of 37; forced places with k 11 of 13
+  the row with its k and t counted too: 9 of 12 in two arcs (tkftkptkptkf)
+
+## what stands right before every two-legged sign (rings 1, 3, 4 and the centre; the row left out)
+  after d (inside)     k 2, t 0: dkals:k dkedar:k
+  after e (inside)     k 1, t 1: eeety:t sheky:k
+  after l (across)     k 2, t 0: karody:k k:k
+  after l (inside)     k 2, t 0: lkeeol:k olkeedal:k
+  after n (across)     k 1, t 0: k:k
+  after o (across)     k 1, t 1: k:k tchor:t
+  after o (inside)     k 9, t 8: okees:k okey:k otey:t oty:t okeey:k qokar:k okal:k okal:k otey:t okeeod:k otal:t otodal:t oteeody:t otodaram:t otardaly:t okeely:k okear:k
+  after r (across)     k 0, t 1: teodar:t
+  after r (inside)     k 2, t 0: rkedam:k arkaldy:k
+  after sh (across)    k 0, t 1: tedar:t
+  after sh (inside)    k 1, t 0: shkeal:k
+  after y (across)     k 0, t 1: t:t
+  after y (inside)     k 0, t 1: yty:t
+  two-legged signs: 35, k 21, t 14
+  one-legged signs and what stands before: soefchees:f<e defo:f<e f:f<o ofol:f<o pchchy:p<y opaiin:p<o ofchey:f<o yf:f<y f:f<c oparairdly:p<o ocfhor:cfh<o
+
+## the half of the row (place 9 is f in quarters 1 and 2, p in quarters 3 and 4) against the loop of the sign
+  prstenec1: two-legged by angle 4 of 14; every tall sign by angle 10 of 20; misses: yty:t@92 otey:t@117 dkals:k@136 karody:k@184 okeey:k@204 qokar:k@227 okal:k@236 okal:k@243 shkeal:k@263 k:k@286
+  prstenec3: two-legged by angle 8 of 9; every tall sign by angle 10 of 11; misses: otey:t@320
+  prstenec4: two-legged by angle 4 of 6; every tall sign by angle 5 of 7; misses: t:t@121 sheky:k@239
+  centre: two-legged by angle 2 of 6; every tall sign by angle 2 of 8; misses: otodaram:t@48 oparairdly:p@129 olkeedal:k@205 okeely:k@135 ocfhor:cfh@226 okear:k@226
+  prstenec1: every tall sign by quarters by count 10 of 20; misses: yty:t otey:t dkals:k karody:k okeey:k qokar:k okal:k okal:k shkeal:k k:k
+  prstenec3: every tall sign by quarters by count 9 of 11; misses: otey:t k:k
+  prstenec4: every tall sign by quarters by count 6 of 7; misses: sheky:k
+
+######## reading: tedar (scan), pchchy as f (the left loop is a faint trace)
+
+## arcs; a place is forced by the rule 'report'
+  prstenec1: open 15, outside two arcs 1; forced 5: rkedam:k dkals:k karody:k qokar:k shkeal:k
+      soefchees:f@2 okey:k@24 defo:f@33 f:f@38 ofol:f@64 yty:t@92 otey:t@117 oty:t@146 pchchy:f@151 opaiin:p@168 okeey:k@204 okal:k@236 okal:k@243 k:k@286 okees:k@346
+      loops dealt anew among the open places: as few outside in 180 of 1365 deals (13.19 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 60 of 504 (11.90 %)
+      every tall sign, no exemption: 18 of 20 in two arcs; loops dealt anew as few outside in 2570 of 4845 (53.04 %)
+  prstenec3: open 9, outside two arcs 0; forced 2: lkeeol:k dkedar:k
+      okeeod:k@12 yf:f@71 k:k@125 eeety:t@138 tchor:t@184 tedar:t@209 otal:t@272 otey:t@320 ofchey:f@332
+      loops dealt anew among the open places: as few outside in 9 of 126 deals (7.14 %)
+      every tall sign, no exemption: 11 of 11 in two arcs; loops dealt anew as few outside in 11 of 462 (2.38 %)
+  prstenec4: open 5, outside two arcs 0; forced 2: k:k sheky:k
+      f:f@16 t:t@121 teodar:t@178 otodal:t@208 oteeody:t@254
+      loops dealt anew among the open places: as few outside in 5 of 5 deals (100.00 %)
+      every tall sign, no exemption: 6 of 7 in two arcs; loops dealt anew as few outside in 28 of 35 (80.00 %)
+  prstenec2: open 4, outside two arcs 0; forced 0: none
+      f:f@85 p:p@175 p:p@255 f:f@350
+      loops dealt anew among the open places: as few outside in 4 of 6 deals (66.67 %)
+  centre: open 6, outside two arcs 0; forced 2: olkeedal:k arkaldy:k
+      otodaram:t@48 oparairdly:p@129 okeely:k@135 ocfhor:cfh@226 okear:k@226 otardaly:t@265
+      loops dealt anew among the open places: as few outside in 6 of 20 deals (30.00 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 4 of 12 (33.33 %)
+      every tall sign, no exemption: 7 of 8 in two arcs; loops dealt anew as few outside in 40 of 56 (71.43 %)
+  all bands: open signs in two arcs 38 of 39; forced places with k 11 of 11
+  the row with its k and t counted too: 9 of 12 in two arcs (tkftkptkptkf)
+
+## arcs; a place is forced by the rule 'alike'
+  prstenec1: open 15, outside two arcs 1; forced 5: rkedam:k dkals:k karody:k qokar:k shkeal:k
+      soefchees:f@2 okey:k@24 defo:f@33 f:f@38 ofol:f@64 yty:t@92 otey:t@117 oty:t@146 pchchy:f@151 opaiin:p@168 okeey:k@204 okal:k@236 okal:k@243 k:k@286 okees:k@346
+      loops dealt anew among the open places: as few outside in 180 of 1365 deals (13.19 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 60 of 504 (11.90 %)
+      every tall sign, no exemption: 18 of 20 in two arcs; loops dealt anew as few outside in 2570 of 4845 (53.04 %)
+  prstenec3: open 8, outside two arcs 0; forced 3: lkeeol:k dkedar:k tedar:t
+      okeeod:k@12 yf:f@71 k:k@125 eeety:t@138 tchor:t@184 otal:t@272 otey:t@320 ofchey:f@332
+      loops dealt anew among the open places: as few outside in 8 of 70 deals (11.43 %)
+      every tall sign, no exemption: 11 of 11 in two arcs; loops dealt anew as few outside in 11 of 462 (2.38 %)
+  prstenec4: open 4, outside two arcs 0; forced 3: k:k teodar:t sheky:k
+      f:f@16 t:t@121 otodal:t@208 oteeody:t@254
+      loops dealt anew among the open places: as few outside in 4 of 4 deals (100.00 %)
+      every tall sign, no exemption: 6 of 7 in two arcs; loops dealt anew as few outside in 28 of 35 (80.00 %)
+  prstenec2: open 4, outside two arcs 0; forced 0: none
+      f:f@85 p:p@175 p:p@255 f:f@350
+      loops dealt anew among the open places: as few outside in 4 of 6 deals (66.67 %)
+  centre: open 6, outside two arcs 0; forced 2: olkeedal:k arkaldy:k
+      otodaram:t@48 oparairdly:p@129 okeely:k@135 ocfhor:cfh@226 okear:k@226 otardaly:t@265
+      loops dealt anew among the open places: as few outside in 6 of 20 deals (30.00 %)
+      dealt with the kind of the sign kept (t only among two-legged places, p only among one-legged): 4 of 12 (33.33 %)
+      every tall sign, no exemption: 7 of 8 in two arcs; loops dealt anew as few outside in 40 of 56 (71.43 %)
+  all bands: open signs in two arcs 36 of 37; forced places with k 11 of 13
+  the row with its k and t counted too: 9 of 12 in two arcs (tkftkptkptkf)
+
+## the c of the row over a tall sign of ring 3
+  c at 35.4: nearest tall sign of ring 3 lkeeol (k) at 36.5, 1.1 away
+  c at 126.4: nearest tall sign of ring 3 k (k) at 125.3, 1.1 away
+  c at 211.0: nearest tall sign of ring 3 kedar (k) at 209.1, 1.9 away
+  c at 294.5: nearest tall sign of ring 3 otal (t) at 271.9, 22.6 away
+  within 1.0: as drawn 0 quarters of 4; ring 3 turned round: 0 or more in 720 of 720 turns; three or more in 0; mean 0.26
+  within 1.5: as drawn 2 quarters of 4; ring 3 turned round: 2 or more in 35 of 720 turns; three or more in 2; mean 0.38
+  within 2.0: as drawn 3 quarters of 4; ring 3 turned round: 3 or more in 7 of 720 turns; three or more in 7; mean 0.50
+  within 2.5: as drawn 3 quarters of 4; ring 3 turned round: 3 or more in 16 of 720 turns; three or more in 16; mean 0.62
+  the same with ring 3 and ring 4 turned as one disc (tall signs of both under c): as drawn 3; three or more in 19 of 720
+  y of the row over a t tall sign of ring 3 within 1.0: as drawn 0 quarters; two or more in 4 of 720 turns; 0 or more in 720
+  y of the row over a k tall sign of ring 3 within 1.0: as drawn 0 quarters; two or more in 4 of 720 turns; 0 or more in 720
+  y of the row over a any tall sign of ring 3 within 1.0: as drawn 0 quarters; two or more in 17 of 720 turns; 0 or more in 720
+  y of the row over a t tall sign of ring 4 within 1.0: as drawn 2 quarters; two or more in 3 of 720 turns; 2 or more in 3
+  y of the row over a k tall sign of ring 4 within 1.0: as drawn 0 quarters; two or more in 0 of 720 turns; 0 or more in 720
+  y of the row over a any tall sign of ring 4 within 1.0: as drawn 2 quarters; two or more in 3 of 720 turns; 2 or more in 3
+  c of the row over a t tall sign of ring 3 within 1.0: as drawn 0 quarters; two or more in 0 of 720 turns; 0 or more in 720
+  c of the row over a k tall sign of ring 3 within 1.0: as drawn 0 quarters; two or more in 6 of 720 turns; 0 or more in 720
+  c of the row over a any tall sign of ring 3 within 1.0: as drawn 0 quarters; two or more in 17 of 720 turns; 0 or more in 720
+  c of the row over a t tall sign of ring 4 within 1.0: as drawn 0 quarters; two or more in 0 of 720 turns; 0 or more in 720
+  c of the row over a k tall sign of ring 4 within 1.0: as drawn 0 quarters; two or more in 2 of 720 turns; 0 or more in 720
+  c of the row over a any tall sign of ring 4 within 1.0: as drawn 0 quarters; two or more in 6 of 720 turns; 0 or more in 720
+  y of the row and the t signs of ring 4, as drawn:
+    y at 29.6: nearest t of ring 4 t at 121.1, 91.5 away
+    y at 121.0: nearest t of ring 4 t at 121.1, 0.1 away
+    y at 207.1: nearest t of ring 4 otodal at 207.9, 0.8 away
+    y at 290.9: nearest t of ring 4 oteeody at 253.7, 37.2 away
+    within 1.5: as drawn 2; two or more in 6 of 720
+    within 2.0: as drawn 2; two or more in 10 of 720
+  every sign of the row against the tall signs of ring 3 (within 2.0) and against the t of ring 4 (within 1.0), as drawn:
+    ring 3 tall: o 0, l 1, d 1, r 0, v 0, x 1, k 0, m 0, f 0, 169v 0, t 0, r? 2, 170 0, 171 0, y 1, c 3, 172 0, p 0
+    ring 4 t:    o 0, l 0, d 0, r 0, v 0, x 0, k 0, m 0, f 0, 169v 0, t 0, r? 0, 170 0, 171 0, y 2, c 0, 172 0, p 0
+  marks f and t of ring 4: 105.6 apart by the legs, 104.7 by the middles of the ink; f of quarter 1 and t of quarter 2 of the row 105.2 apart; the turn that puts f under f -25.4, t under t -25.8
+    two or three of the single marks f, k, t of ring 4 under the same sign of the row (within 0.5): 1 of 720 turns (1 in 720)
+    two or three of the single marks f, k, t of ring 4 under the same sign of the row (within 1.0): 3 of 720 turns (1 in 240)
+
+## l k and y t as neighbours on ring 4, its single signs dealt anew
+  ring 4: o v l r m aiin d 170 c f s y l k x l r 171 ar o r? y t l s d y dar teodar otodal sheky oteeody x s l
+  single signs 28: l 5, y 3, k 1, t 1
+  as drawn: l k True, y t True, t l True, k x True, y l True, l r True
+  l k and y t: 3438 of 200000 deals (1.72 %; of 20 000 that is 344)
+  l k: 33156 of 200000 deals (16.58 %; of 20 000 that is 3316)
+  y t: 19825 of 200000 deals (9.91 %; of 20 000 that is 1982)
+  (l k or y k) and (y t or l t): each tall sign after one of l, y: 12587 of 200000 deals (6.29 %; of 20 000 that is 1259)
+  l k and y t, or l t and y k: 6802 of 200000 deals (3.40 %; of 20 000 that is 680)
+
+## two tall signs of two bands on one ray (legs within 3 degrees); kedar read as tedar
+  bands 1 2 3 4: pairs 12, the same loop in 7, different in 5
+  bands 1 3 4: pairs 5, the same loop in 3, different in 2
+  bands 1 2 3 4 s: pairs 21, the same loop in 12, different in 9

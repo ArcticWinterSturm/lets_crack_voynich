@@ -1,0 +1,120 @@
+== 1  one word per place of the row from the sign of the line
+   (f66r: sign o beside fary has no line of its own)
+   (f66r: sign t beside doly has no line of its own)
+   (f75v.8 sign o has no line of its own: next is another sign)
+f66r.50   sign y    place 15,  9 words: last word okedals           falls on place  6 (x); word on 172: ['opchedy']
+f66r.51   sign o    place  1,  9 words: last word qokshd            falls on place  9 (f); word on 172: []
+f66r.52   sign s   : not on the row, the finger has no place to start
+f66r.53   sign sh  : not on the row, the finger has no place to start
+f66r.54   sign y    place 15,  8 words: last word kodary     CLOSED falls on place  5 (v); word on 172: ['qokeody']
+f66r.55   sign d    place  3,  8 words: last word rotaiin           falls on place 10 (169); word on 172: []
+f66r.56   sign o    place  1,  3 words: last word sheodaiin         falls on place  3 (d); word on 172: []
+f66r.57   sign f    place  9,  8 words: last word okyd              falls on place 16 (c); word on 172: []
+f66r.58   sign 169  place 10, 10 words: last word ykol              falls on place  2 (l); word on 172: ['okeey']
+f66r.59   sign x    place  6, 10 words: last word dard              falls on place 15 (y); word on 172: []
+f66r.60   sign air : not on the row, the finger has no place to start
+f66r.61   sign d    place  3, 11 words: last word okedy             falls on place 13 (170); word on 172: []
+f66r.62   sign sh  : not on the row, the finger has no place to start
+f66r.63   sign y    place 15,  9 words: last word ofaram     CLOSED falls on place  6 (x); word on 172: ['qotar']
+f66r.64   sign f    place  9, 10 words: last word cheal             falls on place  1 (o); word on 172: ['sheor']
+f66r.65   sign f    place  9, 11 words: last word ry         CLOSED falls on place  2 (l); word on 172: ['cheor']
+f66r.66   sign y    place 15,  7 words: last word shes              falls on place  4 (r); word on 172: ['dal']
+f66r.67   sign d    place  3,  9 words: last word dair              falls on place 11 (t); word on 172: []
+f66r.68   sign s   : not on the row, the finger has no place to start
+f66r.69   sign f    place  9,  9 words: last word oly        CLOSED falls on place 17 (172); word on 172: ['oly']
+f66r.70   sign c    place 16, 11 words: last word daly       CLOSED falls on place  9 (f); word on 172: ['keody']
+f66r.71   sign 172  place 17, 10 words: last word kechody           falls on place  9 (f); word on 172: ['saiir']
+f66r.72   sign x    place  6, 10 words: last word chey              falls on place 15 (y); word on 172: []
+f66r.73   sign o    place  1, 10 words: last word dor               falls on place 10 (169); word on 172: []
+f66r.74   sign 195 : not on the row, the finger has no place to start
+f66r.75   sign l    place  2, 12 words: last word ol                falls on place 13 (170); word on 172: []
+f66r.76   sign r    place  4,  9 words: last word otchdy            falls on place 12 (r?); word on 172: []
+f66r.77   sign t    place 11, 10 words: last word ldy               falls on place  3 (d); word on 172: ['chody']
+f66r.78   sign o    place  1,  9 words: last word lodaiin           falls on place  9 (f); word on 172: []
+f66r.79   sign x    place  6,  8 words: last word cphedy            falls on place 13 (170); word on 172: []
+f66r.80   sign p    place  9,  9 words: last word dkar              falls on place 17 (172); word on 172: ['dkar']
+f66r.81   sign d    place  3,  5 words: last word shckhar           falls on place  7 (k); word on 172: []
+f49v.2    sign f    place  9,  4 words: last word chcfhhy           falls on place 12 (r?); word on 172: []
+f49v.4    sign o    place  1,  4 words: last word ckhy              falls on place  4 (r); word on 172: []
+f49v.6    sign r    place  4,  4 words: last word koddy             falls on place  7 (k); word on 172: []
+f49v.8    sign y    place 15,  3 words: last word dam        CLOSED falls on place 17 (172); word on 172: ['dam']
+f49v.10   sign e   : not on the row, the finger has no place to start
+f49v.12   sign 140 : not on the row, the finger has no place to start
+f49v.14   sign k    place  7,  3 words: last word dan               falls on place  9 (f); word on 172: []
+f49v.16   sign s   : not on the row, the finger has no place to start
+f49v.18   sign p    place  9,  4 words: last word dl                falls on place 12 (r?); word on 172: []
+f49v.20   sign o    place  1,  4 words: last word dar               falls on place  4 (r); word on 172: []
+f49v.22   sign 192  place 12,  4 words: last word choky             falls on place 15 (y); word on 172: []
+f49v.24   sign y    place 15,  5 words: last word chokag     CLOSED falls on place  2 (l); word on 172: ['daiin']
+f49v.26   sign e   : not on the row, the finger has no place to start
+f49v.28   sign 140 : not on the row, the finger has no place to start
+f49v.30   sign 164 : not on the row, the finger has no place to start
+f49v.32   sign p    place  9,  6 words: last word dchog      CLOSED falls on place 14 (171); word on 172: []
+f49v.34   sign o    place  1,  4 words: last word choty             falls on place  4 (r); word on 172: []
+f49v.36   sign 192  place 12,  8 words: last word chotchody         falls on place  2 (l); word on 172: ['chcthey']
+f49v.38   sign y    place 15,  9 words: last word qokg       CLOSED falls on place  6 (x); word on 172: ['cheor']
+f49v.40   sign e   : not on the row, the finger has no place to start
+f49v.42   sign 140 : not on the row, the finger has no place to start
+f49v.44   sign d    place  3,  9 words: last word dy                falls on place 11 (t); word on 172: []
+f49v.46   sign y    place 15,  9 words: last word s                 falls on place  6 (x); word on 172: ['#243#']
+f49v.48   sign e   : not on the row, the finger has no place to start
+f49v.50   sign k    place  7,  6 words: last word chokoran          falls on place 12 (r?); word on 172: []
+f49v.52   sign y    place 15,  4 words: last word daiin             falls on place  1 (o); word on 172: ['cheey']
+f75v.3    sign s   : not on the row, the finger has no place to start
+f75v.5    sign l    place  2, 11 words: last word loly       CLOSED falls on place 12 (r?); word on 172: []
+f75v.7    sign l    place  2, 11 words: last word otar              falls on place 12 (r?); word on 172: []
+f75v.10   sign r    place  4, 12 words: last word qoky              falls on place 15 (y); word on 172: []
+f75v.12   sign s   : not on the row, the finger has no place to start
+f76r.5    sign s   : not on the row, the finger has no place to start
+f76r.8    sign d    place  3, 13 words: last word oldy              falls on place 15 (y); word on 172: []
+f76r.11   sign q   : not on the row, the finger has no place to start
+f76r.15   sign s   : not on the row, the finger has no place to start
+f76r.19   sign o    place  1, 11 words: last word otedyl            falls on place 11 (t); word on 172: []
+f76r.23   sign l    place  2, 13 words: last word qokey             falls on place 14 (171); word on 172: []
+f76r.28   sign k    place  7, 13 words: last word ytal              falls on place  2 (l); word on 172: ['chdy']
+f76r.32   sign r    place  4, 14 words: last word shy               falls on place 17 (172); word on 172: ['shy']
+f76r.38   sign s   : not on the row, the finger has no place to start
+lines whose sign is on the row: 51; the last word falls on 172 at 4
+
+== 2  rings and rays of text of the book: the last word against the words before it
+rings (loci C): 79 texts of 3+ words; last word closed 19 of 79 = 24.1%; words before it closed 97 of 2092 = 4.6%
+   closed last words: [('chparam', 'f67r1'), ('oly', 'f68r3'), ('sary', 'f68v2'), ('soly', 'f70r1'), ('oteeam', 'f70v2'), ('daim', 'f70v2'), ('choly', 'f71r'), ('okaikaly', 'f71v'), ('ykoly', 'f72r3'), ('koly', 'f72r3'), ('chokary', 'f72v3'), ('rary', 'f72v2'), ('am', 'f72v1'), ('orary', 'f73v'), ('daly', 'f73v'), ('otaram', 'f73v'), ('aram', 'f85r2'), ('sam', 'f86v4'), ('fcheom', 'f86v4')]
+   -m, -g alone: last 8 of 79, before 34 of 2092
+rays (loci R): 56 texts of 3+ words; last word closed 14 of 56 = 25.0%; words before it closed 4 of 164 = 2.4%
+   closed last words: [('okolaim', 'f67v2'), ('dary', 'f67v1'), ('olcheeg', 'f67v1'), ('chedaly', 'f67v1'), ('okolmom', 'f68v3'), ('okeeg', 'f68v3'), ('otaly', 'f68v1'), ('qotam', 'f69r'), ('daly', 'f69r'), ('aloly', 'f69r'), ('cthorary', 'f69r'), ('sairam', 'f69r'), ('okeytam', 'f69r'), ('dam', 'f70r1')]
+   -m, -g alone: last 8 of 56, before 2 of 164
+   f57v loci: [('f57v.1', 'L0', 1), ('f57v.2', 'Cc', 54), ('f57v.3', 'Cc', 52), ('f57v.4', 'Cc', 30), ('f57v.5', 'Cc', 33), ('f57v.6', 'L0', 1), ('f57v.7', 'L0', 1), ('f57v.8', 'L0', 1), ('f57v.9', 'L0', 1), ('f57v.10', 'Ro', 1), ('f57v.11', 'Ro', 0), ('f57v.12', 'Ro', 1), ('f57v.13', 'Ro', 2)]
+
+== 3  words that begin with l or r: the end of the word before, inside lines
+f66r: 18 words in l-, r- after a word; after -o 1 (6%; -o is 3.1% of ends), after -y 12 (67%; -y is 55.0%), after -l -r 4
+   first words of lines: begin with l 1, with r 0, with ol 1, of 32 lines
+hand 1: 82 words in l-, r- after a word; after -o 43 (52%; -o is 6.5% of ends), after -y 14 (17%; -y is 31.6%), after -l -r 16
+   first words of lines: begin with l 10, with r 2, with ol 26, of 1477 lines
+hands 2 and 3: 1356 words in l-, r- after a word; after -o 112 (8%; -o is 2.2% of ends), after -y 910 (67%; -y is 44.7%), after -l -r 251
+   first words of lines: begin with l 56, with r 11, with ol 74, of 2414 lines
+hand 5: 29 words in l-, r- after a word; after -o 2 (7%; -o is 2.7% of ends), after -y 21 (72%; -y is 55.3%), after -l -r 5
+   first words of lines: begin with l 2, with r 0, with ol 1, of 94 lines
+
+== 4  last words of each ring before the bar: hand 1, last in its line / in the paragraphs
+ring 3, last quarter: dal 22/69 first 0; daiin 103/490 first 57; aiin 15/73 first 0; otal 4/13 first 0; daro 0/0 first 0
+ring 1, last quarter: qokar 0/8 first 2; okal 2/21 first 2; shkeal 0/0 first 0; dydas 0/0 first 0; sher 0/0 first 0; saiin 4/34 first 7
+ring 4, last words: dar 27/94 first 13; teodar 0/2 first 0; otodal 0/0 first 0; sheky 1/4 first 0; oteeody 0/2 first 0
+ring 3, first quarter: daiin 103/490 first 57; otey 0/4 first 0; ofchey 0/2 first 0; shes 0/1 first 0; okeeod 0/0 first 0; lkeeol 0/0 first 0
+ring 1, first quarter: saly 0/0 first 0; soeos 0/0 first 0; okees 0/0 first 0; soefchees 0/0 first 0; sos 2/3 first 1; okey 1/16 first 1; defo 0/0 first 0
+a word of hand 1 is last in 14.0%
+
+== 5  the words of rings 1, 3, 4 that begin lines most often (all hands), and the two items before each
+prstenec1 sar       first 30/69 = 43%, last 12/69; before it: sh ofol
+prstenec1 y         first 62/258 = 24%, last 35/258; before it: yty s
+prstenec1 daiir     first 7/17 = 41%, last 1/17; before it: s y
+prstenec1 k         first 1/5 = 20%, last 0/5; before it: dydas o
+prstenec1 saiin     first 56/122 = 46%, last 9/122; before it: k sher
+prstenec3 daiin     first 158/817 = 19%, last 129/817; before it: daro v
+prstenec3 y         first 62/258 = 24%, last 35/258; before it: aros s
+prstenec3 k         first 1/5 = 20%, last 0/5; before it: y chedaiin
+prstenec3 tchor     first 12/21 = 57%, last 0/21; before it: deeodal vo
+prstenec3 daiin     first 158/817 = 19%, last 129/817; before it: dal 172
+prstenec4 y         first 62/258 = 24%, last 35/258; before it: f s
+prstenec4 k         first 1/5 = 20%, last 0/5; before it: y l
+prstenec4 y         first 62/258 = 24%, last 35/258; before it: o r
+prstenec4 y         first 62/258 = 24%, last 35/258; before it: s d

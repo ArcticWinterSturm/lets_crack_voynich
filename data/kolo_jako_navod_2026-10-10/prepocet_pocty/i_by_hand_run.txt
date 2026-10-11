@@ -1,0 +1,43 @@
+## twin: two neighbouring words of ring 3 under two neighbouring like words of ring 1
+  as drawn: 53 of 720 turns: 154.5, 155, 155.5, 156, 156.5, 157, 157.5, 158, 158.5
+  deal A: new order: some such turn in 48 of 300 deals
+  deal B: inside the kind, places as drawn: some such turn in 42 of 300 deals
+
+## spokes turned together: how many point into a word of the two series
+  the twelve words cover 150.4 degrees of 360; as drawn 3 of 4; over 720 turns of the four spokes together: {0: 46, 1: 263, 2: 295, 3: 110, 4: 6}
+
+## bench rule word by word
+  leaf f66r: three: bench and e or eee (fits) 74; two with k: joined 8; two with k: loose (fits) 11; two with no tall sign: joined 17; two with p or f: joined 7; two with t: joined (fits) 4; two with t: loose 4
+      three: bench and e or eee (fits): cheal chedaiir chedyx4 chekyx3 cheo cheody cheoky cheol cheor cheta chety chey cphedy dalalshedy dcheol dsheol fchedyr kcheody kechody lchedy lcheyx2 lshedyx2 lsheody okalchedy opchedy otchedy pchedy psheody qocthedy qokchedy qokchey qotchedy shed shedyx8 shekair shekaly shekol sheky sheod sheodaiin sheodal sheodyx2 sheolx4 sheorx2 shes sheyx2 sshedy tcheo todeeey tolchedy tosheo ykesho ykshedy ypches
+      two with k: joined: chky kchody okcho qokshd qokshy shky shokaiir ykchdy
+      two with k: loose (fits): lkeedy okees okeey qokeedar qokeedy qokeeodyx2 qokees qokeey ykeeodyx2
+      two with no tall sign: joined: chady chdyx3 chodyx2 chxar dolarshy dsholdaiir shddy shdyx2 sholx2 sholdy shorx2
+      two with p or f: joined: cfhol chap fchdar pchof qopchy shofol sholfordaiin
+      two with t: joined (fits): choty cthdy ltsholy otchdy
+      two with t: loose: oteedyx2 oteey qoteeod
+  rings 1 and 4 and the centre: three: bench and e or eee (fits) 3; two with k: loose (fits) 4; two with no tall sign: joined 1; two with p or f: joined 1; two with t: loose 1
+      three: bench and e or eee (fits): sheky sher shkeal
+      two with k: loose (fits): okeely okees okeey olkeedal
+      two with no tall sign: joined: dshdy
+      two with p or f: joined: ocfhor
+      two with t: loose: oteeody
+  hand 1 paragraphs: three: bench and e or eee (fits) 1245; three: written otherwise 6; two with k: joined 634; two with k: loose (fits) 230; two with no tall sign: joined 1791; two with no tall sign: loose (fits) 55; two with p or f: joined 233; two with p or f: loose 5; two with t: joined (fits) 865; two with t: loose 64
+  hands 2 and 3 paragraphs: three: bench and e or eee (fits) 4433; three: written otherwise 23; two with k: joined 480; two with k: loose (fits) 1400; two with no tall sign: joined 1271; two with no tall sign: loose (fits) 133; two with p or f: joined 285; two with p or f: loose 11; two with t: joined (fits) 349; two with t: loose 480
+
+## the lines used for the runs by hand
+  f34v.7 (hand 2): olchdaiin[2-] chedy[3-] chey[3-] keedy[2k] chy[2-] kedy[1k] dy[0-] qokedy[1k] okey[1k] s[0-] air[0-] chkain[2k] otain[0t]
+  f103r.45 (hand 3): qokeedy[2k] qokeedy[2k] shol[2-] shedar[3-] chedy[3-] qoteedy[2t] oteedy[2t] olkeol[1k] ltar[0t] y[0-]
+  f66r.50 (hand 5): pdaiin[0p] oteedy[2t] opchedy[3p] chap[2p] chefchy[5f] shddy[2-] ypches[3p] cholpchd[4p] okedals[1k]
+  f66r.54 (hand 5): qokeeody[2k] qokeody[1k] qokeody[1k] qokar[0k] sheky[3k] qokeeody[2k] okedy[1k] kodary[0k]
+  f66r.57 (hand 5): tocpheey[4t] dol[0-] kchody[2k] qokeody[1k] qokshy[2k] qopaiin[0p] dairykodas[0k] okyd[0k]
+  f66r.63 (hand 5): pchof[2p] sholfordaiin[2f] qotar[0t] otalor[0t] fchedyr[3f] chedy[3-] dar[0-] odair[0-] ofaram[0f]
+  f86v5.7 (hand 2): pdaiin[0p] qoteedy[2t] opchey[3p] qopor[0p] otol[0t] kshdy[2k] qopcheey[4p] shdar[2-] fchcfhy[4f]
+  f49v.16 (hand 1): qoteees[3t] cheo[3-] daiin[0-] dol[0-]
+  f49v.24 (hand 1): ochokeey[4k] ckhey[3k] daiin[0-] dain[0-] chokag[2k]
+
+  f66r.58: y 841 to 939
+  f66r.59: y 898 to 1010
+  f66r.60: y 971 to 1109
+  f66r.61: y 1036 to 1159
+  f66r.62: y 1085 to 1219
+  cuts written: f66r_lines_57_62.jpg, f66r_sign_line_60.jpg

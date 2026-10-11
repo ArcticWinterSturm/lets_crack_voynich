@@ -1,0 +1,103 @@
+## 1 obloučky slov prstenců v pořadí prstence (lavice 2 | lavice 0 | vysoký znak)
+1. prstenec: 30 slov
+   saly soeos okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkals oty pchchy opaiin dal karody okeey daram qokar okal okal shkeal dydas sher saiin
+   lavice 2: 0 1 2 5 0 1 1 1 0 0 0 0 0 1 2 0 0 4 0 0 0 2 0 0 0 0 3 0 3 0
+   lavice 0: 0 1 2 3 0 1 1 1 0 0 0 0 0 1 0 0 0 0 0 0 0 2 0 0 0 0 1 0 1 0
+   vysoký:   - - k f - k f k f - - t - t - k t p p - k k - k k k k - - -
+3. prstenec: 18 slov
+   daiin otey ofchey shes okeeod lkeeol dkedar aros chedaiin eeety deeodal tchor kedar dal daiin aiin otal daro
+   lavice 2: 0 1 3 3 2 2 1 0 3 3 2 2 1 0 0 0 0 0
+   lavice 0: 0 1 1 1 2 2 1 0 1 3 2 0 1 0 0 0 0 0
+   vysoký:   - t f - k k k - - t - t k - - - t -
+4. prstenec: 7 slov
+   aiin ar dar teodar otodal sheky oteeody
+   lavice 2: 0 0 0 1 0 3 2
+   lavice 0: 0 0 0 1 0 1 2
+   vysoký:   - - - t t k t
+
+## 2 slova prstenců 1 a 3 s ee nebo eee a co stojí hned před nimi
+   1. prstenec okees      před ním ar (značka)
+   1. prstenec soefchees  před ním d (značka)
+   1. prstenec okeey      před ním r (značka)
+   3. prstenec okeeod     před ním d (značka)
+   3. prstenec lkeeol     před ním o (značka)
+   3. prstenec eeety      před ním k (značka)
+   3. prstenec deeodal    před ním x (značka)
+slov s ee: 7, z toho hned po značce (nebo po čáře) 7; ostatních slov 41, z toho po značce 14
+
+## 3 slova s e a slova s a v prstencích 1 a 3 po čtvrtinách (kopie řady nad středem slova)
+   1. čtvrtina: 13 slov, s e 10, s a 2: saly soeos okees soefchees sos okey defo daiin otey ofchey shes okeeod lkeeol
+   2. čtvrtina: 11 slov, s e 4, s a 7: rkedam ofol sar ddal yty daiir otey dshdy dkedar aros chedaiin
+   3. čtvrtina: 12 slov, s e 4, s a 7: dkals oty pchchy opaiin dal karody okeey daram eeety deeodal tchor kedar
+   4. čtvrtina: 12 slov, s e 2, s a 11: qokar okal okal shkeal dydas sher saiin dal daiin aiin otal daro
+
+## 4 f nebo p položky proti půlce řady nad ní (1. a 2. kopie píšou f, 3. a 4. p)
+   1. prstenec soefchees      3° 1. kopie: f sedí
+   1. prstenec defo          33° 1. kopie: f sedí
+   1. prstenec f             39° 1. kopie: f sedí
+   1. prstenec ofol          64° 2. kopie: f sedí
+   1. prstenec pchchy       152° 3. kopie: p sedí
+   1. prstenec opaiin       170° 3. kopie: p sedí
+   3. prstenec ofchey       336° 1. kopie: f sedí
+   3. prstenec yf            71° 2. kopie: f sedí
+   4. prstenec f             17° 1. kopie: f sedí
+sedí 9 z 9 (prstence 1, 3 a 4; střed zvlášť níž)
+
+## 5 vysoký znak nápisů středu
+   paprskem  aralarar       míří na  57.2° (2. kopie, řada tam píše f): vysoké znaky -; smyček []
+   paprskem  okeely         míří na 134.6° (3. kopie, řada tam píše p): vysoké znaky k; smyček [1]
+   paprskem  ocfhor okear   míří na 225.5° (4. kopie, řada tam píše p): vysoké znaky cfh k; smyček [1, 1]
+   paprskem  arkaldy        míří na 327.2° (1. kopie, řada tam píše f): vysoké znaky k; smyček [1]
+   obloukem  otodaram        43.0° až  72.0°: vysoké znaky t; smyček [2]
+   obloukem  oparairdly     124.0° až 156.0°: vysoké znaky p; smyček [2]
+   obloukem  olkeedal       196.0° až 226.0°: vysoké znaky k; smyček [1]
+   obloukem  otardaly       255.0° až 306.0°: vysoké znaky t; smyček [2]
+
+## 6 vysoký znak před lavicí a lavice s pírkem na prstencích
+   vysoký znak hned před lavicí: [('soefchees', 'f'), ('pchchy', 'p'), ('ofchey', 'f'), ('tchor', 't')]; p nebo f 3 z 4
+   slovo začíná lavicí: ['shkeal', 'sher', 'shes', 'chedaiin', 'sheky']; sh 4 z 5
+
+## 7 vysoký znak na paprscích čtyř 171 řady: první prstenec a třetí prstenec při natočení vnitřního kotouče
+   vnitřní kotouč o 0.0°
+      paprsek  23.6°: 1. prstenec okey       (k) | 3. prstenec l          (-)
+      paprsek 114.2°: 1. prstenec otey       (t) | 3. prstenec chedaiin   (-)
+      paprsek 200.9°: 1. prstenec ·          (-) | 3. prstenec sh         (-)
+      paprsek 284.6°: 1. prstenec k          (k) | 3. prstenec daro       (-)
+   vnitřní kotouč o 64.0°
+      paprsek  23.6°: 1. prstenec okey       (k) | 3. prstenec otey       (t)
+      paprsek 114.2°: 1. prstenec otey       (t) | 3. prstenec dkedar     (k)
+      paprsek 200.9°: 1. prstenec ·          (-) | 3. prstenec eeety      (t)
+      paprsek 284.6°: 1. prstenec k          (k) | 3. prstenec ·          (-)
+   vnitřní kotouč o 156.8°
+      paprsek  23.6°: 1. prstenec okey       (k) | 3. prstenec dal        (-)
+      paprsek 114.2°: 1. prstenec otey       (t) | 3. prstenec otey       (t)
+      paprsek 200.9°: 1. prstenec ·          (-) | 3. prstenec lkeeol     (k)
+      paprsek 284.6°: 1. prstenec k          (k) | 3. prstenec k          (k)
+   vnitřní kotouč o 157.1°
+      paprsek  23.6°: 1. prstenec okey       (k) | 3. prstenec dal        (-)
+      paprsek 114.2°: 1. prstenec otey       (t) | 3. prstenec otey       (t)
+      paprsek 200.9°: 1. prstenec ·          (-) | 3. prstenec lkeeol     (k)
+      paprsek 284.6°: 1. prstenec k          (k) | 3. prstenec k          (k)
+
+## 8 kroky počtu obloučků mezi sousedními slovy řádku, po rukách (lavice 2)
+   jak je psán, ruka 1: dvojic 9107; o jeden dolů 699 (přeházené 673), o jeden nahoru 581 (672); zůstane nebo o jeden dolů 41.9 % (41.5 %); po slově bez obloučku tři a víc 703 z 3344 = 21.0 % (18.1 %); řad 3 2 1 0: 6 (4.8)
+   jak je psán, ruka 2: dvojic 9619; o jeden dolů 961 (přeházené 873), o jeden nahoru 663 (877); zůstane nebo o jeden dolů 39.9 % (40.8 %); po slově bez obloučku tři a víc 1489 z 4248 = 35.1 % (28.4 %); řad 3 2 1 0: 11 (7.6)
+   jak je psán, ruka 3: dvojic 10579; o jeden dolů 1143 (přeházené 1016), o jeden nahoru 842 (1013); zůstane nebo o jeden dolů 41.1 % (39.9 %); po slově bez obloučku tři a víc 1329 z 4326 = 30.7 % (27.4 %); řad 3 2 1 0: 12 (8.5)
+
+   bez šumu a znaků řádku, ruka 1: dvojic 8770; o jeden dolů 669 (přeházené 648), o jeden nahoru 569 (648); zůstane nebo o jeden dolů 41.8 % (41.5 %); po slově bez obloučku tři a víc 677 z 3190 = 21.2 % (18.3 %); řad 3 2 1 0: 5 (4.2)
+   bez šumu a znaků řádku, ruka 2: dvojic 9483; o jeden dolů 950 (přeházené 862), o jeden nahoru 644 (864); zůstane nebo o jeden dolů 39.9 % (40.9 %); po slově bez obloučku tři a víc 1472 z 4188 = 35.1 % (28.4 %); řad 3 2 1 0: 10 (7.6)
+   bez šumu a znaků řádku, ruka 3: dvojic 10405; o jeden dolů 1125 (přeházené 999), o jeden nahoru 838 (1002); zůstane nebo o jeden dolů 41.0 % (39.9 %); po slově bez obloučku tři a víc 1310 z 4241 = 30.9 % (27.6 %); řad 3 2 1 0: 12 (7.6)
+
+   řez na samostatná slova, ruka 1: dvojic 10021; o jeden dolů 719 (přeházené 670), o jeden nahoru 560 (669); zůstane nebo o jeden dolů 43.3 % (43.0 %); po slově bez obloučku tři a víc 759 z 4154 = 18.3 % (15.5 %); řad 3 2 1 0: 5 (4.6)
+   řez na samostatná slova, ruka 2: dvojic 10621; o jeden dolů 986 (přeházené 892), o jeden nahoru 642 (895); zůstane nebo o jeden dolů 41.7 % (43.0 %); po slově bez obloučku tři a víc 1663 z 5167 = 32.2 % (25.9 %); řad 3 2 1 0: 14 (7.9)
+   řez na samostatná slova, ruka 3: dvojic 12050; o jeden dolů 1165 (přeházené 1034), o jeden nahoru 836 (1036); zůstane nebo o jeden dolů 43.2 % (42.3 %); po slově bez obloučku tři a víc 1530 z 5629 = 27.2 % (24.0 %); řad 3 2 1 0: 20 (8.8)
+
+   bucket, ruka 1: dvojic 8854; o jeden dolů 738 (přeházené 690), o jeden nahoru 606 (693); zůstane nebo o jeden dolů 42.9 % (42.6 %); po slově bez obloučku tři a víc 622 z 3063 = 20.3 % (17.1 %); řad 3 2 1 0: 6 (4.4)
+   bucket, ruka 2: dvojic 9405; o jeden dolů 975 (přeházené 899), o jeden nahoru 674 (900); zůstane nebo o jeden dolů 39.1 % (40.7 %); po slově bez obloučku tři a víc 1416 z 3981 = 35.6 % (28.8 %); řad 3 2 1 0: 14 (8.2)
+   bucket, ruka 3: dvojic 10670; o jeden dolů 1199 (přeházené 1069), o jeden nahoru 862 (1068); zůstane nebo o jeden dolů 41.2 % (40.6 %); po slově bez obloučku tři a víc 1308 z 4275 = 30.6 % (26.8 %); řad 3 2 1 0: 17 (8.9)
+
+## 9 tytéž kroky v textech psaných do kruhu (lokusy C) mimo f57v
+   textů 79, dvojic 2092: o jeden dolů 253, o jeden nahoru 267, beze změny 614, řad 3 2 1 0 4
+   lokusy C: textů 79, dvojic 2092: dolů 253, nahoru 267
+   lokusy R: textů 100, dvojic 208: dolů 31, nahoru 21
+   lokusy CR: textů 179, dvojic 2300: dolů 284, nahoru 288

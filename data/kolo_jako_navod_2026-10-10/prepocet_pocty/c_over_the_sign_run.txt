@@ -1,0 +1,94 @@
+## kedar read as tedar
+  tall signs of ring 1 over every row sign (four copies): o:-/k/k/- l:-/k/k/k d:-/-/t/k r:-/-/-/k v:-/-/-/k x:-/-/-/k k:-/-/-/k m:k/-/-/- f:k/-/-/- 169v:-/t/k/k t:-/t/k/k r:-/-/k/- 170:-/-/-/- 171:k/t/k/k y:-/t/k/- c:-/-/-/- 172:-/-/-/-
+  turn 64.0:
+    171 copy 1 (20.9-26.4): ring 1 okey | ring 3 otey
+    171 copy 2 (110.8-117.7): ring 1 daiir otey | ring 3 dkedar
+    171 copy 3 (197.8-204.2): ring 1 r okeey | ring 3 eeety
+    171 copy 4 (281.2-287.9): ring 1 o k | ring 3 kedar dal
+    row signs with a tall sign on both rings: k 1 rays (1 other, 0 same); 169v 1 rays (1 other, 0 same); t 2 rays (1 other, 1 same); r 1 rays (0 other, 1 same); 171 4 rays (4 other, 0 same); y 1 rays (1 other, 0 same)
+  turn 157.1:
+    171 copy 1 (20.9-26.4): ring 1 okey | ring 3 dal
+    171 copy 2 (110.8-117.7): ring 1 daiir otey | ring 3 daiin otey
+    171 copy 3 (197.8-204.2): ring 1 r okeey | ring 3 lkeeol
+    171 copy 4 (281.2-287.9): ring 1 o k | ring 3 k
+    row signs with a tall sign on both rings: m 1 rays (1 other, 0 same); f 1 rays (1 other, 0 same); r 1 rays (0 other, 1 same); 171 3 rays (0 other, 3 same); y 2 rays (0 other, 2 same)
+  turn 247.8:
+    171 copy 1 (20.9-26.4): ring 1 okey | ring 3 eeety
+    171 copy 2 (110.8-117.7): ring 1 daiir otey | ring 3 dal
+    171 copy 3 (197.8-204.2): ring 1 r okeey | ring 3 daiin
+    171 copy 4 (281.2-287.9): ring 1 o k | ring 3 lkeeol
+    row signs with a tall sign on both rings: 169v 1 rays (0 other, 1 same); t 2 rays (0 other, 2 same); 171 2 rays (1 other, 1 same); y 1 rays (1 other, 0 same)
+  turn 327.8:
+    171 copy 1 (20.9-26.4): ring 1 okey | ring 3 dkedar
+    171 copy 2 (110.8-117.7): ring 1 daiir otey | ring 3 x
+    171 copy 3 (197.8-204.2): ring 1 r okeey | ring 3 dal 172
+    171 copy 4 (281.2-287.9): ring 1 o k | ring 3 daiin otey
+    row signs with a tall sign on both rings: v 1 rays (1 other, 0 same); x 1 rays (1 other, 0 same); k 1 rays (1 other, 0 same); m 1 rays (0 other, 1 same); 169v 2 rays (2 other, 0 same); t 2 rays (2 other, 0 same); 171 2 rays (1 other, 1 same)
+  all 720 turns x 17 places: (turn, place) pairs by number of rays with a tall sign on both rings: {0: 7164, 1: 3646, 2: 1063, 3: 348, 4: 19}
+    171 other on 4 of 4 rays: turns 61-69 (17 half-degree steps)
+    169v other on 3 of 3 rays: turns 38-49.5 (24 half-degree steps)
+    169v same on 3 of 3 rays: turns 132.5-135.5 (7 half-degree steps)
+    171 other on 3 of 3 rays: turns 56.5-60.5, 103-105.5 (15 half-degree steps)
+    171 same on 3 of 3 rays: turns 157-160.5, 261.5-262 (10 half-degree steps)
+    t other on 3 of 3 rays: turns 44.5-55.5 (23 half-degree steps)
+    t same on 3 of 3 rays: turns 138.5-140 (4 half-degree steps)
+
+## kedar read as kedar
+  tall signs of ring 1 over every row sign (four copies): o:-/k/k/- l:-/k/k/k d:-/-/t/k r:-/-/-/k v:-/-/-/k x:-/-/-/k k:-/-/-/k m:k/-/-/- f:k/-/-/- 169v:-/t/k/k t:-/t/k/k r:-/-/k/- 170:-/-/-/- 171:k/t/k/k y:-/t/k/- c:-/-/-/- 172:-/-/-/-
+  turn 64.0:
+    171 copy 1 (20.9-26.4): ring 1 okey | ring 3 otey
+    171 copy 2 (110.8-117.7): ring 1 daiir otey | ring 3 dkedar
+    171 copy 3 (197.8-204.2): ring 1 r okeey | ring 3 eeety
+    171 copy 4 (281.2-287.9): ring 1 o k | ring 3 kedar dal
+    row signs with a tall sign on both rings: k 1 rays (1 other, 0 same); 169v 1 rays (1 other, 0 same); t 2 rays (1 other, 1 same); r 1 rays (0 other, 1 same); 171 4 rays (3 other, 1 same); y 1 rays (1 other, 0 same)
+  turn 157.1:
+    171 copy 1 (20.9-26.4): ring 1 okey | ring 3 dal
+    171 copy 2 (110.8-117.7): ring 1 daiir otey | ring 3 daiin otey
+    171 copy 3 (197.8-204.2): ring 1 r okeey | ring 3 lkeeol
+    171 copy 4 (281.2-287.9): ring 1 o k | ring 3 k
+    row signs with a tall sign on both rings: m 1 rays (1 other, 0 same); f 1 rays (1 other, 0 same); r 1 rays (0 other, 1 same); 171 3 rays (0 other, 3 same); y 2 rays (0 other, 2 same)
+  turn 247.8:
+    171 copy 1 (20.9-26.4): ring 1 okey | ring 3 eeety
+    171 copy 2 (110.8-117.7): ring 1 daiir otey | ring 3 dal
+    171 copy 3 (197.8-204.2): ring 1 r okeey | ring 3 daiin
+    171 copy 4 (281.2-287.9): ring 1 o k | ring 3 lkeeol
+    row signs with a tall sign on both rings: 169v 1 rays (0 other, 1 same); t 2 rays (1 other, 1 same); 171 2 rays (1 other, 1 same); y 1 rays (1 other, 0 same)
+  turn 327.8:
+    171 copy 1 (20.9-26.4): ring 1 okey | ring 3 dkedar
+    171 copy 2 (110.8-117.7): ring 1 daiir otey | ring 3 x
+    171 copy 3 (197.8-204.2): ring 1 r okeey | ring 3 dal 172
+    171 copy 4 (281.2-287.9): ring 1 o k | ring 3 daiin otey
+    row signs with a tall sign on both rings: v 1 rays (1 other, 0 same); x 1 rays (1 other, 0 same); k 1 rays (1 other, 0 same); m 1 rays (0 other, 1 same); 169v 2 rays (1 other, 1 same); t 2 rays (1 other, 1 same); 171 2 rays (1 other, 1 same)
+  all 720 turns x 17 places: (turn, place) pairs by number of rays with a tall sign on both rings: {0: 7164, 1: 3646, 2: 1063, 3: 348, 4: 19}
+    171 same on 4 of 4 rays: turns 161 (1 half-degree steps)
+    169v same on 3 of 3 rays: turns 132.5-135.5 (7 half-degree steps)
+    171 other on 3 of 3 rays: turns 56.5-60.5, 103-105.5 (15 half-degree steps)
+    171 same on 3 of 3 rays: turns 157-160.5, 161.5-163.5, 337.5-342 (23 half-degree steps)
+    l same on 3 of 3 rays: turns 11-16.5 (12 half-degree steps)
+    t same on 3 of 3 rays: turns 138.5-140 (4 half-degree steps)
+
+## ring 3 dealt anew (items in a new order with their widths, gaps in their order), kedar read as tedar
+  as drawn: four rays all other at 17 (turn, place) pairs; four rays all same at 0; three or four rays all one thing at 100; turn pairs a quarter of the row apart with other (3+) then same (3+) on one sign: 39
+  300 deals: some turn and row sign with four rays all other in 39; four rays all other or all same in 58; as many (turn, place) pairs with three or four agreeing rays as drawn in 31; some pair of turns a quarter apart with other then same on one sign in 31
+
+## the whole ring at every turn (ring 3 under ring 1): marks under marks, like words, equal counts
+  turn 0.0: marks_overlap 2, marks_middle 1, like_overlap 1, like_middle 0, equal_overlap 2, equal_middle 0, tall_same 0, tall_other 2
+  turn 64.0: marks_overlap 2, marks_middle 0, like_overlap 1, like_middle 1, equal_overlap 2, equal_middle 1, tall_same 0, tall_other 1
+  turn 157.0: marks_overlap 6, marks_middle 4, like_overlap 2, like_middle 2, equal_overlap 5, equal_middle 3, tall_same 1, tall_other 1
+  turn 157.1: marks_overlap 6, marks_middle 4, like_overlap 2, like_middle 2, equal_overlap 5, equal_middle 3, tall_same 1, tall_other 1
+  turn 158.5: marks_overlap 8, marks_middle 3, like_overlap 2, like_middle 2, equal_overlap 5, equal_middle 3, tall_same 1, tall_other 1
+  turn 161.0: marks_overlap 10, marks_middle 3, like_overlap 2, like_middle 1, equal_overlap 5, equal_middle 1, tall_same 0, tall_other 1
+  turn 185.5: marks_overlap 5, marks_middle 2, like_overlap 1, like_middle 1, equal_overlap 5, equal_middle 1, tall_same 3, tall_other 0
+  turn 223.5: marks_overlap 11, marks_middle 3, like_overlap 1, like_middle 1, equal_overlap 0, equal_middle 0, tall_same 2, tall_other 2
+  turn 247.8: marks_overlap 5, marks_middle 1, like_overlap 0, like_middle 0, equal_overlap 0, equal_middle 0, tall_same 1, tall_other 2
+  turn 327.8: marks_overlap 4, marks_middle 2, like_overlap 2, like_middle 1, equal_overlap 4, equal_middle 2, tall_same 1, tall_other 1
+  most marks_overlap: 11 at turns 105.5-106, 223.5, 226.5
+  most marks_middle: 6 at turns 225
+  most like_overlap: 2 at turns 44.5-50, 56-63.5, 150-163, 211.5-221.5, 306-311.5, 315.5-317, 322.5-331
+  most like_middle: 2 at turns 154.5-158.5, 217-218
+  most equal_middle: 4 at turns 154.5-156.5
+  most equal_overlap: 6 at turns 161.5-163
+  most tall_same: 3 at turns 8-11, 169-170, 177-178, 184.5-186, 188.5-190.5, 202.5-207, 290.5
+  most tall_other: 4 at turns 51.5-54, 75.5-77, 131-131.5
+  turns with two like words by middle: 12 of 720: 154.5-158.5, 217-218
+  turns with two like words by overlap: 110 of 720: 44.5-50, 56-63.5, 150-163, 211.5-221.5, 306-311.5, 315.5-317, 322.5-331

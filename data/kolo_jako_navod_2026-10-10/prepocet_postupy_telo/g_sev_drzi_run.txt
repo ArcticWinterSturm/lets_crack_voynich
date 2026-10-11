@@ -1,0 +1,25 @@
+## f66r, nejisté mezery zavřené: 32 řádků, 266 slov; rozdání pohne v průměru 191 slovy
+   tri                      8; první a poslední glyf drží: průměr 6.0, tolik nebo víc v 22.6 %
+   ctyri                    2; první a poslední glyf drží: průměr 0.7, tolik nebo víc v 16.6 %
+   schody                   3; první a poslední glyf drží: průměr 1.6, tolik nebo víc v 21.1 %
+   o jeden dolů            34; první a poslední glyf drží: průměr 28.9, tolik nebo víc v 15.0 %
+   o jeden nahoru          32; první a poslední glyf drží: průměr 30.9, tolik nebo víc v 44.6 %
+   beze změny              53; první a poslední glyf drží: průměr 54.2, tolik nebo víc v 62.8 %
+   kroky podle pravidla    79; první a poslední glyf drží: průměr 77.1, tolik nebo víc v 38.8 %
+   slov v řadách tří       29; první a poslední glyf drží: průměr 20.2, tolik nebo víc v 11.9 %
+
+## f66r, nejisté mezery jako mezery: 32 řádků, 294 slov; rozdání pohne v průměru 200 slovy
+   tri                      7; první a poslední glyf drží: průměr 5.6, tolik nebo víc v 30.7 %
+   ctyri                    2; první a poslední glyf drží: průměr 0.7, tolik nebo víc v 14.6 %
+   schody                   4; první a poslední glyf drží: průměr 1.9, tolik nebo víc v 9.4 %
+   o jeden dolů            36; první a poslední glyf drží: průměr 30.3, tolik nebo víc v 12.1 %
+   o jeden nahoru          31; první a poslední glyf drží: průměr 30.9, tolik nebo víc v 52.1 %
+   beze změny              67; první a poslední glyf drží: průměr 68.5, tolik nebo víc v 63.8 %
+   kroky podle pravidla    90; první a poslední glyf drží: průměr 84.6, tolik nebo víc v 20.9 %
+   slov v řadách tří       26; první a poslední glyf drží: průměr 19.0, tolik nebo víc v 16.9 %
+
+## kroky o jeden dolů a o jeden nahoru po rukách (lavice 2), a totéž s rozdáním, které drží první a poslední glyf na stránce
+   ruka 1: dolů 696, nahoru 573; šev drží: dolů 703, nahoru 651
+   ruka 2: dolů 962, nahoru 661; šev drží: dolů 934, nahoru 774
+   ruka 3: dolů 1134, nahoru 846; šev drží: dolů 1052, nahoru 945
+   ruka 5: dolů 107, nahoru 100; šev drží: dolů 106, nahoru 98

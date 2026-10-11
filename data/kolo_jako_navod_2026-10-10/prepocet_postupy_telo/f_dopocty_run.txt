@@ -1,0 +1,179 @@
+## 1 adresa: řádek nese tělo položky kola (čtyři glyfy a víc) do 12° od kopie svého znaku v řadě
+   vysoký znak sloučený (t jako k), jak počítal první agent
+      řádků se znakem řady, které nesou aspoň jednu položku: 21; do 12°: 7 (51 57 59 61 63 79 81)
+      znaky rozdané znovu mezi ty řádky: průměr 7.0, tolik nebo víc v 58.5 %
+      řada otočená vcelku proti prstencům (720 poloh): průměr 8.6, nejvíc 13, tolik nebo víc jako nakreslená v 674 polohách ze 720
+      f66r.50 [y]  44.7°  opchedy nese 3:ofchey
+      f66r.51 [o]   7.0°  qokeedar nese 3:dkedar; qokeedar nese 3:kedar
+      f66r.54 [y]  15.5°  qokeeody nese 3:okeeod; qokeody nese 3:okeeod; qokeody nese 3:okeeod; qokeeody nese 3:okeeod; sheky nese 4:sheky; qokeeody nese 4:oteeody; qokeody nese 4:oteeody; qokeody nese 4:oteeody; qokeeody nese 4:oteeody
+      f66r.55 [d]  32.3°  ykeeody nese 3:okeeod; okeody nese 3:okeeod; chekeody nese 3:okeeod; ykeeody nese 4:oteeody; okeody nese 4:oteeody; chekeody nese 4:oteeody
+      f66r.57 [f]   4.0°  qopaiin nese 1:opaiin; qokeody nese 3:okeeod; qokeody nese 4:oteeody
+      f66r.59 [x]   3.1°  qocheky nese 4:sheky
+      f66r.61 [d]   9.7°  cheky nese 4:sheky
+      f66r.63 [y]   8.7°  ofaram nese 1:daram
+      f66r.64 [f]  18.5°  dalcheeeky nese 4:sheky
+      f66r.66 [y]  15.5°  shckheody nese 3:okeeod; shckheody nese 4:oteeody
+      f66r.67 [d]  32.3°  ytarody nese 1:karody; okeody nese 3:okeeod; okeody nese 4:oteeody
+      f66r.69 [f]  18.5°  kcheeky nese 4:sheky
+      f66r.70 [c]  21.3°  keody nese 3:okeeod; keody nese 3:okeeod; keody nese 4:oteeody; keody nese 4:oteeody
+      f66r.71 [172]  27.6°  qokeody nese 3:okeeod; qokeody nese 4:oteeody
+      f66r.72 [x]  19.5°  ykeeody nese 3:okeeod; ykeeody nese 4:oteeody
+      f66r.73 [o]  15.6°  qoteeod nese 3:okeeod; cheky nese 4:sheky
+      f66r.75 [l]  35.7°  oteody nese 3:okeeod; oteody nese 4:oteeody
+      f66r.77 [t]  35.3°  olkeol nese 3:lkeeol
+      f66r.79 [x]   0.1°  pchedy nese 3:ofchey
+      f66r.80 [f]  46.0°  lkeol nese 3:lkeeol
+      f66r.81 [d]   9.7°  chety nese 4:sheky
+   vysoký znak, jak stojí (k není t), jak říká krok 3 postupu
+      řádků se znakem řady, které nesou aspoň jednu položku: 20; do 12°: 6 (51 57 59 61 63 79)
+      znaky rozdané znovu mezi ty řádky: průměr 5.1, tolik nebo víc v 40.1 %
+      řada otočená vcelku proti prstencům (720 poloh): průměr 6.0, nejvíc 11, tolik nebo víc jako nakreslená v 443 polohách ze 720
+      f66r.50 [y]  44.7°  opchedy nese 3:ofchey
+      f66r.51 [o]   7.0°  qokeedar nese 3:dkedar; qokeedar nese 3:kedar
+      f66r.54 [y]  15.5°  qokeeody nese 3:okeeod; qokeody nese 3:okeeod; qokeody nese 3:okeeod; qokeeody nese 3:okeeod; sheky nese 4:sheky
+      f66r.55 [d]  42.7°  ykeeody nese 3:okeeod; okeody nese 3:okeeod; chekeody nese 3:okeeod
+      f66r.57 [f]   4.8°  qopaiin nese 1:opaiin; qokeody nese 3:okeeod
+      f66r.59 [x]   3.1°  qocheky nese 4:sheky
+      f66r.61 [d]   9.7°  cheky nese 4:sheky
+      f66r.63 [y]   8.7°  ofaram nese 1:daram
+      f66r.64 [f]  18.5°  dalcheeeky nese 4:sheky
+      f66r.66 [y]  15.5°  shckheody nese 3:okeeod
+      f66r.67 [d]  42.7°  okeody nese 3:okeeod
+      f66r.69 [f]  18.5°  kcheeky nese 4:sheky
+      f66r.70 [c]  21.3°  keody nese 3:okeeod; keody nese 3:okeeod
+      f66r.71 [172]  27.6°  qokeody nese 3:okeeod
+      f66r.72 [x]  38.6°  ykeeody nese 3:okeeod
+      f66r.73 [o]  15.6°  cheky nese 4:sheky
+      f66r.75 [l]  35.7°  oteody nese 4:oteeody
+      f66r.77 [t]  35.3°  olkeol nese 3:lkeeol
+      f66r.79 [x]   0.1°  pchedy nese 3:ofchey
+      f66r.80 [f]  46.0°  lkeol nese 3:lkeeol
+
+## 2 obloučky na přepisu RemoteFox (první bloky listu); vedle čtení projektu
+   f66r.50 [y] pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+      RemoteFox: 0 2 3 2 5 2 3 4 1   projekt: 0 2 3 2 5 2 3 4 1
+   f66r.51 [o] sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+      RemoteFox: 0 4 2 0 1 2 0 1 2   projekt: 0 4 2 0 1 2 0 1 2
+   f66r.52 [s] ykshedy chady cthdy qokees cheeo okchody chekeey chedy chcthy
+      RemoteFox: 3 2 2 2 4 2 5 3 4   projekt: 3 2 2 2 4 2 5 3 4
+   f66r.53 [sh] shdy qotedy chdy chedy qokedal chcpheor ykady dar qotey kolar
+      RemoteFox: 2 1 5 1 5 0 0 1 0   projekt: 2 1 2 3 1 5 0 0 1   <- liší se
+   f66r.54 [y] qokeody qokeody qokeody qokar sheky qokeeody okedy kodary
+      RemoteFox: 1 1 1 0 3 2 1 0   projekt: 2 1 1 0 3 2 1 0   <- liší se
+   f66r.55 [d] ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+      RemoteFox: 2 5 1 4 2 0 4 0   projekt: 2 5 1 4 2 0 4 0
+   f66r.56 [o] dsheol okaiin sheodaiin
+      RemoteFox: 3 0 3   projekt: 3 0 3
+   f66r.57 [f] tocpheey dol kaody qokeody qokshy qopaiin dair ako das okyd
+      RemoteFox: 4 0 0 1 2 0 0 0   projekt: 4 0 2 1 2 0 0 0   <- liší se
+   f66r.58 [169] dsholdaiir dalky shky qoky shekair choty dar okeedy ykol
+      RemoteFox: 2 0 2 0 3 2 2 0   projekt: 2 0 2 0 3 2 0 2 2 0   <- liší se
+   f66r.59 [x] qocheky shcthy dalal shedy chetar sheod shokaiir chckhey dard
+      RemoteFox: 3 4 0 3 3 3 2 5 0   projekt: 3 4 3 6 2 4 0   <- liší se
+   f66r.60 [air] shor sheodal sholdy qokshedy qopchy qoty chedaiir chees kardy
+      RemoteFox: 2 3 2 3 2 0 3 4 0   projekt: 2 3 2 3 2 3 4   <- liší se
+   f66r.61 [d] qokchey qokaiir cheky daly daiin dalshedy chedy lkarol okedy
+      RemoteFox: 3 0 3 0 0 3 3 0 1   projekt: 3 0 3 0 0 3 3 0 0 1   <- liší se
+   f66r.62 [sh] ol cheeky daiir chky axor akarshy daiin
+      RemoteFox: 0 4 0 2 0 2 0   projekt: 0 4 0 2 0 0 0   <- liší se
+
+## 3 řádky, které nesou tři položky jednoho prstence v pořadí prstence (mezi dvěma nejvýš 2 slova prstence vynechaná)
+   svlečené slovo nejvýš o 0 glyf vedle, první řádky odstavců: 3 z 750; slova řádku v novém pořadí 0.4
+      f66r.50: pdaiin oteedy opchedy = 3. prstenec, slova 1, 2, 3 (aiin tey pchey svlečené)
+      f86v5.7: pdaiin qoteedy opchey = 3. prstenec, slova 1, 2, 3 (aiin tey pchey svlečené)
+      f108v.5: keedy qokar qokal = 1. prstenec, slova 22, 24, 25 (key kar kal svlečené)
+   svlečené slovo nejvýš o 0 glyf vedle, ostatní řádky: 2 z 3380; slova řádku v novém pořadí 3.4
+      f106r.45: al keedy okal = 1. prstenec, slova 20, 22, 25 (al key kal svlečené)
+      f107v.14: qokar qokal qokal = 1. prstenec, slova 24, 25, 26 (kar kal kal svlečené)
+   svlečené slovo nejvýš o 1 glyf vedle, první řádky odstavců: 57 z 750; slova řádku v novém pořadí 57.8
+      f26v.1: air shedy ypchedy = 1. prstenec, slova 13, 15, 18 (aiir shy pchchy svlečené)
+      f43r.7: otey kshdy opchdy = 1. prstenec, slova 12, 15, 18 (ty shy pchchy svlečené)
+      f43r.10: opchdy daiin qokedy = 1. prstenec, slova 18, 19, 22 (pchchy paiin key svlečené)
+      f44r.5: sheey ytey daiin = 1. prstenec, slova 14, 17, 19 (tey ty paiin svlečené)
+      f48v.1: aiin ykeeedy shey = 1. prstenec, slova 13, 14, 15 (aiir tey shy svlečené)
+      f58v.1: ypar ypal opal = 1. prstenec, slova 24, 25, 26 (kar kal kal svlečené)
+      f66r.50: pdaiin oteedy opchedy = 3. prstenec, slova 1, 2, 3 (aiin tey pchey svlečené)
+      f69r.1: opaiin chey shey = 3. prstenec, slova 1, 2, 4 (aiin tey shes svlečené)
+      f77v.6: shedy qotol odal = 1. prstenec, slova 6, 9, 11 (key pol dal svlečené)
+      f79r.13: qotshdy qokaldy opchedy = 1. prstenec, slova 14, 16, 18 (tey kals pchchy svlečené)
+      f79r.21: otshey okaos aiin = 1. prstenec, slova 14, 16, 19 (tey kals paiin svlečené)
+      f79r.26: polaiin olteedy qotchey = 3. prstenec, slova 1, 2, 3 (aiin tey pchey svlečené)
+      f79r.39: polkeey qokol otshdy = 1. prstenec, slova 6, 9, 12 (key pol ty svlečené)
+      f80v.14: shedy qokas otal = 1. prstenec, slova 22, 24, 25 (key kar kal svlečené)
+      f82r.11: qotal chedy kam = 1. prstenec, slova 20, 22, 24 (al key kar svlečené)
+      f83v.1: opchedy qotal chedy = 1. prstenec, slova 18, 20, 22 (pchchy al key svlečené)
+      f84r.22: raiin chey otar = 1. prstenec, slova 19, 22, 24 (paiin key kar svlečené)
+      f84r.36: shedy orol ykar = 1. prstenec, slova 6, 9, 10 (key pol ar svlečené)
+      f84r.37: qoteedy qokol otedy = 1. prstenec, slova 6, 9, 12 (key pol ty svlečené)
+      f86v5.7: pdaiin qoteedy opchey = 3. prstenec, slova 1, 2, 3 (aiin tey pchey svlečené)
+      f86v5.18: qotar ytedy daiin = 1. prstenec, slova 10, 12, 13 (ar ty aiir svlečené)
+      f86v3.9: shedy yteey daiin = 1. prstenec, slova 14, 17, 19 (tey ty paiin svlečené)
+      f101v.25: daiin ckheey chey = 3. prstenec, slova 1, 2, 3 (aiin tey pchey svlečené)
+      f103r.1: qoteey qotal shedy = 1. prstenec, slova 17, 20, 22 (ty al key svlečené)
+      f103r.16: oteedy tchey shky = 1. prstenec, slova 12, 14, 15 (ty tey shy svlečené)
+      f103r.40: aiin otedy qoteey = 1. prstenec, slova 13, 14, 17 (aiir tey ty svlečené)
+      f103r.43: sheey qotal sheal = 1. prstenec, slova 22, 25, 27 (key kal shkeal svlečené)
+      f103r.45: qokeedy qokeedy shol = 1. prstenec, slova 3, 6, 9 (kes key pol svlečené)
+      f103v.9: okaiin shedy pchedy = 3. prstenec, slova 1, 2, 3 (aiin tey pchey svlečené)
+      f103v.14: qokey oshedy oteedy = 1. prstenec, slova 14, 15, 17 (tey shy ty svlečené)
+   svlečené slovo nejvýš o 1 glyf vedle, ostatní řádky: 278 z 3380; slova řádku v novém pořadí 287.0
+      f2r.10: daiin cthey keol = 3. prstenec, slova 1, 2, 5 (aiin tey keod svlečené)
+      f4v.10: otaiin sheo okeody = 3. prstenec, slova 1, 4, 5 (aiin shes keod svlečené)
+      f5v.3: ytor daiin daiin = 3. prstenec, slova 12, 15, 16 (tchor aiin aiin svlečené)
+      f9v.3: chor ykaiin daiin = 3. prstenec, slova 12, 15, 16 (tchor aiin aiin svlečené)
+      f15r.3: qotchy tydy daiin = 1. prstenec, slova 14, 17, 19 (tey ty paiin svlečené)
+      f18r.13: cthar cthal okal = 1. prstenec, slova 24, 25, 26 (kar kal kal svlečené)
+      f19v.5: qotchy qoteey daiin = 1. prstenec, slova 14, 17, 19 (tey ty paiin svlečené)
+      f20r.12: otchy tchy qoteey = 1. prstenec, slova 12, 14, 17 (ty tey ty svlečené)
+      f22v.9: tchol otaiin daiin = 3. prstenec, slova 12, 15, 16 (tchor aiin aiin svlečené)
+      f24r.3: ycthar cthal okol = 1. prstenec, slova 24, 25, 26 (kar kal kal svlečené)
+      f26r.4: ytedy qokedy ytedy = 1. prstenec, slova 12, 14, 17 (ty tey ty svlečené)
+      f26v.3: odar chedy ytedy = 1. prstenec, slova 11, 14, 17 (dal tey ty svlečené)
+      f26v.5: qotedy qotedy opchedy = 1. prstenec, slova 14, 17, 18 (tey ty pchchy svlečené)
+      f26v.8: ysaiin okcheey keody = 3. prstenec, slova 1, 3, 5 (aiin pchey keod svlečené)
+      f28r.8: daiin okchey kol = 1. prstenec, slova 19, 22, 25 (paiin key kal svlečené)
+      f29v.7: kchor daiin ykaiin = 3. prstenec, slova 12, 15, 16 (tchor aiin aiin svlečené)
+      f31r.2: daiin okeedy qokees = 3. prstenec, slova 1, 2, 4 (aiin tey shes svlečené)
+      f31r.13: otedy ykedy dals = 1. prstenec, slova 12, 14, 16 (ty tey kals svlečené)
+      f31v.4: qokedy okeody chedar = 3. prstenec, slova 2, 5, 7 (tey keod kedar svlečené)
+      f32v.2: daiin chey tchy = 1. prstenec, slova 13, 14, 17 (aiir tey ty svlečené)
+      f32v.8: otchol daiin daiin = 3. prstenec, slova 12, 15, 16 (tchor aiin aiin svlečené)
+      f33r.6: okaiin daiin okal = 3. prstenec, slova 15, 16, 17 (aiin aiin tal svlečené)
+      f34r.4: ytedy daiin chey = 1. prstenec, slova 12, 13, 14 (ty aiir tey svlečené)
+      f34r.5: qoteedy shedy shedy = 1. prstenec, slova 12, 14, 15 (ty tey shy svlečené)
+      f34v.4: shedy qokedar chdaiin = 3. prstenec, slova 4, 7, 9 (shes kedar chedaiin svlečené)
+      f34v.11: aiin okey okal = 1. prstenec, slova 13, 14, 16 (aiir tey kals svlečené)
+      f35r.3: dchaiin cthey qotchey = 3. prstenec, slova 1, 2, 3 (aiin tey pchey svlečené)
+      f36r.2: oral shor ytaiin = 1. prstenec, slova 26, 29, 30 (kal sher aiin svlečené)
+      f36r.3: qotchy tchy daiin = 1. prstenec, slova 14, 17, 19 (tey ty paiin svlečené)
+      f37r.2: tchy ytody qokaiin = 1. prstenec, slova 14, 17, 19 (tey ty paiin svlečené)
+
+## 4 stanice třetího prstence od čáry, když čára stojí pod značkou prvního prstence
+   značka s prvního prstence na 97.5°, kotouč o 153.2°: daiin / y daiir | otey / daiir otey | ofchey / dshdy dkals | shes / dkals oty | o d / pchchy | okeeod / r opaiin | l o / dal | lkeeol / karody v r | dkedar / okeey daram | yf / qokar
+   značka sh prvního prstence na 56.9°, kotouč o 112.6°: daiin / ofol | otey / sar ddal | ofchey / ddal yty | shes / s y daiir | o d / daiir otey | okeeod / dshdy | l o / dkals | lkeeol / oty pchchy | dkedar / r opaiin | yf / dal karody
+   značka y prvního prstence na 101.1°, kotouč o 156.8°: daiin / daiir | otey / otey | ofchey / dshdy dkals | shes / dkals oty pchchy | o d / pchchy a | okeeod / opaiin dal | l o / dal karody | lkeeol / karody v r okeey | dkedar / okeey daram | yf / qokar
+   značka o prvního prstence na 351.9°, kotouč o 47.6°: daiin / d soefchees | otey / soefchees l m | ofchey / sos okey | shes / defo f | o d / rkedam | okeeod / sh ofol | l o / sar | lkeeol / ddal yty | dkedar / s y daiir | yf / otey
+   značka o prvního prstence na 41.1°, kotouč o 96.8°: daiin / rkedam | otey / sh ofol | ofchey / ofol sar ddal | shes / ddal | o d / yty s y | okeeod / daiir otey | l o / otey dshdy | lkeeol / dshdy dkals | dkedar / oty pchchy a | yf / r opaiin
+   značka o prvního prstence na 252.3°, kotouč o 308.0°: daiin / l shkeal | otey / shkeal dydas | ofchey / dydas o k sher | shes / sher saiin | o d / v saly saiin | okeeod / saly soeos | l o / soeos vs | lkeeol / ar okees o | dkedar / soefchees l | yf / sos okey
+   značka o prvního prstence na 282.3°, kotouč o 338.0°: daiin / k sher | otey / sher saiin | ofchey / v saly | shes / soeos | o d / vs ar | okeeod / okees o d soefchees | l o / soefchees | lkeeol / l m sos okey | dkedar / defo f o | yf / rkedam
+   značka d prvního prstence na 354.7°, kotouč o 50.4°: daiin / soefchees | otey / soefchees l m | ofchey / sos okey defo | shes / defo f o | o d / rkedam | okeeod / ofol sar | l o / sar ddal | lkeeol / ddal yty | dkedar / y daiir | yf / otey dshdy
+   značka d prvního prstence na 249.1°, kotouč o 304.8°: daiin / o l shkeal | otey / shkeal dydas | ofchey / dydas o k | shes / sher | o d / v saiin | okeeod / saly soeos | l o / soeos vs | lkeeol / ar okees | dkedar / d soefchees | yf / m sos
+   značka f prvního prstence na 38.6°, kotouč o 94.3°: daiin / o rkedam | otey / rkedam sh | ofchey / ofol sar | shes / ddal | o d / yty s | okeeod / daiir otey | l o / otey | lkeeol / dshdy dkals | dkedar / oty pchchy | yf / r opaiin
+
+## 5 drobnosti
+   shofol: 1krát (f66r.67)
+   ofol: 1krát (f57v.2)
+   pchchy: 1krát (f57v.2)
+   dshdy: 4krát (f39r.11 f57v.2 f76r.53 f79r.11)
+   kshdy: 4krát (f43r.7 f55r.7 f78v.24 f86v5.7)
+   shddy: 1krát (f66r.50)
+   kedar: 4krát (f43r.7 f57v.4 f105v.8 f108v.17)
+   pshesy: 1krát (f43r.7)
+   shes: 11krát (f27r.10 f57v.4 f66r.66 f68v1.1 f68v1.9 f70v1.1 f72r3.26 f82v.16 f84v.36 f86v4.3 f103v.39)
+   odstavců 750
+   první řádky odstavců, jejichž prvních 3 slov je svlečených jako začátek třetího prstence: 2
+      f66r.50: pdaiin oteedy opchedy chap chefchy shddy
+      f86v5.7: pdaiin qoteedy opchey qopor otol kshdy
+   první řádky odstavců, jejichž prvních 2 slov je svlečených jako začátek třetího prstence: 2
+      f66r.50: pdaiin oteedy opchedy chap chefchy shddy
+      f86v5.7: pdaiin qoteedy opchey qopor otol kshdy

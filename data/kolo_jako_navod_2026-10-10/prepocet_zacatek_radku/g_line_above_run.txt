@@ -1,0 +1,10 @@
+lines with a sign taken off and a line above on the page: 801; the end above tells 0.048 bit about the sign; dealt anew within hand and start of the stem: median 0.043, 95th 0.056, max 0.064; as much or more in 73 of 300
+   above -y (313): y 26%, d 27%, t 22%, s 20%, p 4%
+   above -m (145): y 28%, d 31%, t 24%, s 14%, p 3%
+   above -n (117): y 31%, d 26%, t 18%, s 20%, p 5%
+   above -l (103): y 33%, d 23%, t 14%, s 26%, p 4%
+   above -r (60): y 43%, d 17%, t 17%, s 15%, p 8%
+   above -s (25): y 28%, d 36%, t 20%, s 12%, p 4%
+   above -d (17): y 24%, d 18%, t 24%, s 35%, p 0%
+   above -o (14): y 36%, d 36%, t 0%, s 21%, p 7%
+every line with a line above (3865): the end above tells 0.040 bit about the first glyph of the line; first glyphs dealt anew within the page: median 0.037, 95th 0.043; as much or more in 60 of 300

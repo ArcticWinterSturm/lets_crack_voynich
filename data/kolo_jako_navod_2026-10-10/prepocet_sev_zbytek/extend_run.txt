@@ -1,0 +1,106 @@
+===== hypothesis 0, the procedure run on every circular text of the book (steps 1 to 3)
+   f85r2.1: odeedy otedy[o=] opaees[o=] ar[nic=] chcthy[nic=] otchdy[o=] otody[o=] otar[o=] chepaiin[nic=] otodar[o=] otodaiin[o=] opaiin[o=] otaiin[o=] qopchas[o≠qo] otchedy[o=]
+   f85r2.24: okees ochar[nic≠o] otedor[o=] ochedy[nic≠o] otody[o=] olchedy[?] oteedo[o=] ar[d≠nic] or[?] airol[nic=] otees[o=] ar[nic=] aram[nic=]
+   f86v4.1: opos os[?] sheody[nic=] odsheo[?] qody[?] cheepchdy[nic=] lpchedy[?] olkar[?] shdar[nic=] dchdor[nic≠d] qopcher[o≠qo] ches[nic=] os[?] eeedar[?] odaiin[?]
+   f86v4.2: oeeey otedaiin[o=] otedy[o=] oteey[o=] chedaiin[nic=] octhedy[?] chy[nic=] shedaiin[nic=] chotaiin[nic=] oraiin[?] ar[?] yteeody[o≠y] oteedaraiin[o=] shedaiin[nic=] chdar[nic=]
+   f86v4.3: tchey dair[d=] alody[nic=] shes[nic=] qeeor[?] or[?] odarchdy[?] chdy[nic=] orcheos[?] os[?] ain[nic=] or[?] oteed[o=] chedees[nic=] oteedy[o=]
+   f86v4.4: pchedar ar[nic=] ocpor[?] otees[o=] oes[?] aiir[nic=] olkeor[?] dar[nic≠d] ain[nic=] desy[?] doeedey[?] opchedy[o=] shedaiin[nic=] dar[?] otedy[o=]
+   the procedure says something for 1765 words and what it says is written at 1443 (82%): bench 531 of 562, a 266 of 370, tall 646 of 833
+   where it does not say: step 2: a body the steps do not name 322; step 1: a single sign beside the word 182; step 3: before a after -n is not said 18; step 3: before a after -m is not said 4; step 3: before a after -d is not said 3; step 3: before a after -e is not said 2; step 3: before a after -ii is not said 1; step 3: before a after -a is not said 1
+
+===== hypothesis 0 on the lines of f66r (steps 1 to 4)
+   f66r.54: qokeeody qokeody[qo=] qokeody[qo=] qokar[qo=] sheky[nic=] qokeeody[qo=] okedy[qo≠o] kodary[qo≠nic]
+   f66r.57: tocpheey dol[?] kchody[o≠nic] qokeody[qo=] qokshy[qo=] qopaiin[o≠qo] dairykodas[?] okyd[o=]
+   the procedure says something for 211 words and what it says is written at 158 (75%): bench 90 of 91, a 25 of 31, tall 43 of 89; first word of a line with k: qo 3 of 5
+   where it does not say: step 2: a body the steps do not name 37; step 1: a single sign beside the word 8; step 3: before a after -n is not said 4; step 4 against step 3: after -o nothing is written, so there is no o to put q before 2
+
+===== hypothesis 0 on the paragraphs of hands 1 to 3 (steps 1 to 4)
+   the procedure says something for 20459 words and what it says is written at 14806 (72%): bench 7577 of 7838, a 2150 of 2836, tall 5079 of 9785; first word of a line with k: qo 297 of 646
+   where it does not say: step 2: a body the steps do not name 6002; step 1: a single sign beside the word 1883; step 3: before a after -n is not said 503; step 4 against step 3: after -o nothing is written, so there is no o to put q before 137; step 3: before a after -d is not said 45; step 3: before a after -m is not said 24; step 3: before a after -e is not said 11; step 3: before a after -a is not said 7
+
+===== a single sign that stands as a word, read as the end of what stands; the word after it
+   circles and rays, circle table: fits 58 of 73   y 14/23, s 18/18, o 14/18, r 9/9, l 3/5
+        for comparison, a word after a word in the same text: 1623 of 1963 (83%)
+   circles and rays, paragraph table: fits 58 of 83   y 8/23, o 14/21, s 19/19, r 10/11, l 4/5, d 2/2, sh 1/1, a 0/1
+        for comparison, a word after a word in the same text: 1305 of 2078 (63%)
+   paragraphs hands 1-3, paragraph table: fits 680 of 871   s 225/245, y 107/202, l 116/144, r 112/121, o 81/106, d 21/26, sh 4/9, t 6/6, ch 1/3
+        for comparison, a word after a word in the same text: 19046 of 27011 (71%)
+   paragraphs hand 1, table of hand 1: fits 300 of 354   s 126/141, y 61/67, r 42/49, o 36/44, l 21/24, d 7/18, sh 2/5, t 5/5, ch 0/1
+        for comparison, a word after a word in the same text: 5876 of 7961 (74%)
+   labels, circle table: fits 5 of 7   s 3/3, y 0/2, l 1/1, r 1/1
+        for comparison, a word after a word in the same text: 100 of 131 (76%)
+
+===== the sign before a line as the end, the first word of the line (columns of f49v and of f66r)
+   f49v, paragraph table: fits 7 of 18 (signs with a line 20)
+        f>kshor -  o>qokchy ne  r>chotchy ANO  y>okeodsho ne  e>shol ANO  k>chotchy ANO  s>qoteees ne  p>ochor ne  o>qoksho ne  y>ochokeey ne  e>qokeol ne  p>tchotchey -  o>shocho ANO  y>chokeo ANO  e>oaiin ne  d>chokaiin ANO  y>oaiin ne  e>qotcheol ne  k>chol ANO  y>ykchokeo ne
+   f49v, table of hand 1: fits 7 of 17 (signs with a line 20)
+   f49v, circle table: fits 4 of 12 (signs with a line 20)
+   f66r, paragraph table: fits 8 of 21 (signs with a line 32)
+        y>pdaiin ne  o>sair ne  s>ykshedy ne  sh>shdy ANO  y>qokeeody ANO  d>ykeeody ne  o>dsheol ne  f>tocpheey -  169>dsholdaiir -  x>qocheky -  air>shor ANO  d>qokchey ANO  sh>ol -  y>pchof ne  f>dalcheeeky ne  f>dor -  y>shor ANO  d>psheody ne  s>sairol ne  f>tosheo -  c>todeeey -  172>saiir -  x>sshedy -  o>ysheeod ne  195>ydaiin -  l>tcheo ANO  r>daiin ne  t>qokey ne  o>dor ANO  x>sheol -  p>daiin ne  d>lchey ANO
+   f66r, table of hand 1: fits 6 of 17 (signs with a line 32)
+   f66r, circle table: fits 2 of 14 (signs with a line 32)
+
+===== hypothesis 1 (hooked end -> o; round end -> bare or l, d, r; in a line qo)
+   circles and rays: after a hooked end o 234 of 279 (84%); after a round end bare or l, d, r 67 of 542 (12%), qo 34 (6%), o 399 (74%), y 41; other ends 15
+   f66r lines: after a hooked end o 9 of 14 (64%); after a round end bare or l, d, r 20 of 82 (24%), qo 37 (45%), o 19 (23%), y 6; other ends 0
+   paragraphs hands 1-3: after a hooked end o 1612 of 2707 (60%); after a round end bare or l, d, r 1847 of 7582 (24%), qo 3190 (42%), o 2132 (28%), y 390; other ends 91
+   paragraphs hand 1: after a hooked end o 343 of 701 (49%); after a round end bare or l, d, r 519 of 1586 (33%), qo 425 (27%), o 475 (30%), y 154; other ends 35
+   f66r.51 step by step: sair shekey[no tall sign: not said] qokeedar[round -y: qo =] okal[hooked -r: o =] okedy[round -l: qo ≠o] qokeedy[round -y: qo =] qokal[round -y: qo =] okedy[round -l: qo ≠o] qokshd[round -y: qo =]
+   f66r.54 step by step: qokeeody qokeody[round -y: qo =] qokeody[round -y: qo =] qokar[round -y: qo =] sheky[no tall sign: not said] qokeeody[round -y: qo =] okedy[round -y: qo ≠o] kodary[round -y: qo ≠nic]
+   f85r2.1 step by step: odeedy otedy[round -y: bare/l/d/r ≠o] opaees[round -y: bare/l/d/r ≠o] ar[no tall sign: not said] chcthy[no tall sign: not said] otchdy[round -y: bare/l/d/r ≠o] otody[round -y: bare/l/d/r ≠o] otar[round -y: bare/l/d/r ≠o] chepaiin[no tall sign: not said] otodar[hooked -n: o =] otodaiin[hooked -r: o =] opaiin[hooked -n: o =] otaiin[hooked -n: o =]
+
+===== hypothesis 3 on the leaf: what the words of every line have before a tall sign, beside the sign before the line
+   f66r.50 sign y   : o 3, nic 1, y 1   | pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   f66r.51 sign o   : qo 4, o 3   | sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   f66r.52 sign s   : y 1, qo 1, o 1   | ykshedy chady cthdy qokees cheeo okcho dy chekeey chedy chckhy
+   f66r.53 sign sh  : qo 3, y 1, nic 1   | shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kol ar
+   f66r.54 sign y   : qo 5, o 1, nic 1   | qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   f66r.55 sign d   : y 1, o 1, qo 1   | ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   f66r.56 sign o   : o 1   | dsheol okaiin sheodaiin
+   f66r.57 sign f   : qo 3, nic 2, o 1   | tocpheey dol kchody qokeody qokshy qopaiin dairykodas okyd
+   f66r.58 sign 169 : qo 1, o 1, y 1   | dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+   f66r.59 sign x   :    | qo cheky shcthy dalalshedy cheta r sheod shokaiir chckhhy dard
+   f66r.60 sign air : qo 3, nic 1   | shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+   f66r.61 sign d   : qo 2, l 1, o 1   | qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
+   f66r.62 sign sh  :    | ol cheeky daiir chky axor akar ih y daiin
+   f66r.63 sign y   : nic 2, o 2, qo 1   | pchof sholfordaiin qotar otalor fchedyr chedy dar odair ofaram
+   f66r.64 sign f   : y 1   | dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+   f66r.65 sign f   : nic 2, o 1   | dor shedy okar shedy kcheody chxar daly fchdar cheor aly ry
+   f66r.66 sign y   : qo 1   | shor shckheody dal shedy qokor al shes
+   f66r.67 sign d   : nic 1, o 1, qo 1, y 1   | psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+   f66r.68 sign s   :    | sair ol daiin daiin dal dol cheody dair aly dairal dolarshy dor
+   f66r.69 sign f   : nic 2, qo 2, o 2   | tosheo qokaldy oky ol kcheeky qoky dary okees oly
+   f66r.70 sign c   : nic 4   | todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+   f66r.71 sign 172 : nic 2, qo 1   | saiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+   f66r.72 sign x   : o 1, y 1   | sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+   f66r.73 sign o   : qo 3   | ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+   f66r.74 sign 195 : o 3, nic 1, qo 1   | ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+   f66r.75 sign l   : o 2, l 2, nic 1   | tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy r ol
+   f66r.76 sign r   : qo 3, o 1   | daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+   f66r.77 sign t   : qo 3, y 1   | qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+   f66r.78 sign o   :    | dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+   f66r.79 sign x   : o 2, nic 2, qo 1   | sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+   f66r.80 sign p   : qo 2, l 1, d 1   | daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+   f66r.81 sign d   : l 1   | lchey lkeedy chety shekaly shckhar
+   by sign: y: qo 7, o 6, nic 4, y 1; o: qo 7, o 4; s: y 1, qo 1, o 1; sh: qo 3, y 1, nic 1; d: qo 4, o 3, y 2, l 2; f: nic 6, qo 5, o 4, y 1; 169: qo 1, o 1, y 1; x: o 3, nic 2, y 1, qo 1; air: qo 3, nic 1; c: nic 4; 172: nic 2, qo 1; 195: o 3, nic 1, qo 1; l: o 2, l 2, nic 1; r: qo 3, o 1; t: qo 3, y 1; p: qo 2, l 1, d 1
+
+===== hypothesis 4 (after -y the next word gets d)
+   circles and rays: after -y the next word begins with d in 100 of 796 (13%); d before a 65 of 96, before y 15 of 16, before a tall sign 3 of 378 (qo 26), before a bench 8 of 235, before e 1 of 16, before o 6 of 12; the rule for lines (d before a and y, qo before tall, nothing before a bench) fits 328 of 725
+   f66r lines: after -y the next word begins with d in 20 of 142 (14%); d before a 16 of 18, before y 1 of 1, before a tall sign 0 of 55 (qo 30), before a bench 1 of 49, before e 0 of 0, before o 2 of 2; the rule for lines (d before a and y, qo before tall, nothing before a bench) fits 95 of 123
+   paragraphs hands 1-3: after -y the next word begins with d in 1110 of 11363 (10%); d before a 763 of 1034, before y 131 of 164, before a tall sign 14 of 5521 (qo 2762), before a bench 69 of 2187, before e 15 of 156, before o 102 of 209; the rule for lines (d before a and y, qo before tall, nothing before a bench) fits 5721 of 8906
+   paragraphs hand 1: after -y the next word begins with d in 472 of 2663 (18%); d before a 313 of 365, before y 47 of 69, before a tall sign 4 of 1043 (qo 309), before a bench 48 of 721, before e 5 of 33, before o 48 of 84; the rule for lines (d before a and y, qo before tall, nothing before a bench) fits 1325 of 2198
+
+===== hypothesis 5 (after an end in d a word with o that ends in d again)
+   circles and rays: words after an end in d 24; begin with o 16; end in d 1; begin with o and end in d 1 ['okod oked']; the same word again 0
+   paragraphs, every hand: words after an end in d 434; begin with o 81; end in d 11; begin with o and end in d 2 ['olshed opshed', 'lched otchd']; the same word again 0
+   f66r lines: words after an end in d 6; begin with o 1; end in d 1; begin with o and end in d 0 []; the same word again 0
+   f66r, sign d before the line f66r.55: first word ykeeody
+   f66r, sign d before the line f66r.61: first word qokchey
+   f66r, sign d before the line f66r.67: first word psheody
+   f66r, sign d before the line f66r.81: first word lchey
+   the mark d on the wheel and the item after it: [('1', 'o [d] soefchees l'), ('1', 'okal [d] o l'), ('3', 'o [d] okeeod l'), ('4', 'aiin [d] 170 c'), ('4', 's [d] y dar')]
+
+===== the centre of the wheel
+   words: otodaram (o before t), oparairdly (o before p), otardaly (o before t), aralarar (nic before a), okeely (o before k), ocfhor (o before cfh), okear (o before k), arkaldy (nic before a), olkeedal (o before l)
+   ocfhor > okear, circle table: (True, False, 0.7904761904761904, 'o 83, y 16, qo 4', 105)
+   ocfhor > okear, paragraph table: (True, False, 0.5802337938363443, 'o 546, qo 172, y 143', 941)

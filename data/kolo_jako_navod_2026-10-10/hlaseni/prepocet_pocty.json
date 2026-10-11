@@ -1,0 +1,494 @@
+{
+ "hypotheses": [
+  {
+   "name": "Dvě řady (třetí prstenec říká řadu 3 3 2 2 1 0 dvakrát, vysoký znak se mění s řadou)",
+   "checks": [
+    {
+     "claim": "Třetí prstenec nese řadu 3 3 2 2 1 0 dvakrát, 12 slov z 12, když se lavice počítá za dva obloučky",
+     "said": "12 z 12",
+     "counted": "12 z 12: `ofchey` 3, `shes` 3, `okeeod` 2, `lkeeol` 2, `dkedar` 1, `aros` 0 a `chedaiin` 3, `eeety` 3, `deeodal` 2, `tchor` 2, `kedar` 1, `dal` 0. Celý prstenec (18 slov, značky přeskočené): 0 1 3 3 2 2 1 0 3 3 2 2 1 0 0 0 0 0. Úhly položek sedí s hlášením na desetinu stupně.",
+     "agrees": true
+    },
+    {
+     "claim": "Která čtení řada potřebuje (tedar, lkeeol, eeety)",
+     "said": "na skenu jsou v pochybnosti dva počty: `eeety` má bledý čtvrtý oblouček, `lkeeol` možná tři; `kedar` čte jako `tedar`",
+     "counted": "Počet potřebuje tři věci: lavici za dva obloučky, `lkeeol` se dvěma a `eeety` se třemi. S `lkeeol` o oblouček víc je první řada 3 3 2 3 1 0, s `eeety` o oblouček víc druhá 3 4 2 2 1 0. `tedar` počet nemění (jeden oblouček tak i tak), mění jen vysoký znak druhé řady. `of[che:eee]y` dá tři obloučky v obou čteních přepisu, na tom čtení řada nestojí.",
+     "agrees": true
+    },
+    {
+     "claim": "Co z řady zbude, když se lavice nepočítá za dva",
+     "said": "jen během `e` čte prstenec 0 1 1 1 2 2 1 0 1 3 2 0 1 0 0 0 0 0",
+     "counted": "Totéž. Řady pak znějí 1 1 2 2 1 0 a 1 3 2 0 1 0. S lavicí za jeden oblouček 2 2 2 2 1 0 (neroste) a 2 3 2 1 1 0 (jednou roste). Ve všech třech počítáních drží konec první řady `okeeod lkeeol dkedar aros` 2 2 1 0 a z druhé `eeety deeodal … kedar dal` 3 2 · 1 0; lavice dělá počet jen čtyřem slovům (`ofchey`, `shes`, `chedaiin`, `tchor`).",
+     "agrees": true
+    },
+    {
+     "claim": "V prstenci 3 je 6 kroků o jeden dolů a 1 o jeden nahoru ze 17; slova rozdaná znovu dají tolik ve 2,2 % z 20 000 a tak málo vzestupů (3) v 0,5 %",
+     "said": "6 a 1 ze 17; 2,2 %; 0,5 %",
+     "counted": "6 a 1 ze 17, vzestupy 3; rozdání 2,13 % (426 z 20 000) a 0,51 % (101). Rozdání drží jen počty osmnácti slov. Co se počítalo (všech 17 kroků prstence), bylo dané; způsob počítání (lavice za dva) je vybraný až po prohlédnutí: s lavicí za jeden vyjde 27 % a 7,3 %, bez lavice 59 % a 35 %. Rozdání, které drží víc (slovo za značkou zůstane za značkou): 1,80 % a 0,60 %. Přesná řada 3 3 2 2 1 0 dvakrát nevyšla v žádném z 20 000 rozdání (jednou v 51); dva úseky šesti slov od 3 do 0 bez vzestupu ve 49.",
+     "agrees": true
+    },
+    {
+     "claim": "Vysoký znak: první řada f, k, k, k, druhá t, t, t (7 slov ze 7)",
+     "said": "7 ze 7",
+     "counted": "7 ze 7 s `tedar`; podle přepisu 6 ze 7 (`kedar` má `k`). Na výřezu má vysoký znak toho slova smyčku vlevo a háček vpravo jako `tchor` a `otey` téhož prstence; `dkedar` a `okeeod` mají rovnou levou nohu a jednu smyčku.",
+     "agrees": true
+    },
+    {
+     "claim": "V textu je krok o jeden dolů častější než o jeden nahoru ve třech rukou",
+     "said": "962 a 661 (ruka 2), 1134 a 846 (ruka 3), 696 a 573 (ruka 1); ruka 5 107 a 100",
+     "counted": "Přesně tatáž čísla (odstavce, čtení `label_pages`, vysoký znak v lavici počítaný za lavici; rukou 2 a 3 dohromady 20 095 dvojic). Směr drží ve všech podobách korpusu: bez šumu 950 a 644, 1125 a 838, 669 a 569; opatrný řez 1002 a 586, 1089 a 793, 688 a 573; volný řez 1128 a 656, 1211 a 861, 739 a 616; samostatná slova 986 a 642, 1165 a 836, 719 a 560; bucket 975 a 674, 1199 a 862, 738 a 606. Ruka 4 ho nemá (39 a 44).",
+     "agrees": true
+    },
+    {
+     "claim": "Krok nahoru je vzácnější než v zamíchaných řádcích, i když se drží šev",
+     "said": "zamíchaná slova v řádku 867 a 873, 1009 a 1013, 662 a 668; se švem 931 a 770, 1054 a 953, 700 a 653",
+     "counted": "V řádku 870 a 873, 1008 a 1011, 666 a 663; se švem (slovo mění místo jen se slovem téže stránky se stejným prvním a posledním znakem) 933 a 769, 1049 a 955, 696 a 653. Přidala jsem rozdání, které drží šev i místo v řádku (první, druhé, …, poslední slovo): 968 a 732 (ruka 2), 1116 a 912 (ruka 3), 702 a 607 (ruka 1). Kroků dolů je tedy tolik, kolik dá šev a místo v řádku; kroků nahoru je v textu míň (661, 846, 573) a tak málo jich nemá žádné z 200 rozdání v žádné ze tří rukou.",
+     "agrees": true
+    },
+    {
+     "claim": "Po slově bez obloučku přijde slovo se třemi a víc",
+     "said": "1,15krát (tři) a 1,20krát (čtyři a víc), ruce 2 a 3",
+     "counted": "Tabulka sedí celá: po žádném 1,05 / 0,56 / 0,81 / 1,15 / 1,20; po jednom jeden 2,07; po dvou dva 1,20; po třech jeden 1,30. Po rukách (tři a víc po žádném): ruka 1 1,08krát, ruka 2 1,23krát, ruka 3 1,10krát, ruka 5 0,95krát. Proti rozdání se švem a místem v řádku: 696 dvojic proti 670, 1486 proti 1455, 1323 proti 1285 (tolik v žádném ze 100 rozdání); ruka 5 78 proti 76.",
+     "agrees": true
+    },
+    {
+     "claim": "Tři sousedé jdoucí o jeden dolů a o jeden nahoru",
+     "said": "ruka 2 116 a 57 (84 a 84; se švem 106 a 72), ruka 3 130 a 66 (104 a 102; 118 a 90), ruka 1 66 a 41 (66 a 67; 73 a 55)",
+     "counted": "116 a 57 (84 a 86; 107 a 71), 130 a 66 (101 a 103; 116 a 90), 66 a 41 (66 a 65; 72 a 55).",
+     "agrees": true
+    },
+    {
+     "claim": "Řádky s celým sestupem 3 … 2 … 1 … 0 bez vzestupu v šesti slovech",
+     "said": "ruka 2 29 (zamíchané 13,5), ruka 3 24 (15,2), ruka 1 9 (8,7)",
+     "counted": "S jeho definicí (sestup smí začít třemi a víc, řádky od čtyř slov) 29 (14,7), 24 (15,3), 9 (8,9). Když sestup začíná přesně třemi: 18 z 1228 řádků (9,8), 16 z 1186 (10,9), 7 z 1477 (5,6). Obojí platí, každé se svou definicí.",
+     "agrees": true
+    },
+    {
+     "claim": "List f66r nese sestup ve 3 řádcích z 32 (54, 67, 70); řádek 51 jde nahoru",
+     "said": "3 z 32",
+     "counted": "3 z 32, tytéž řádky: `sheky qokeeody okedy kodary` 3 2 1 0; `psheody cfhol shofol okeody qokaldy ytarody` 3 2 2 1 0 0; `sheol shol kedy daly` 3 2 1 0. Řádek 51: `okal okedy qokeedy qokal okedy qokshd` 0 1 2 0 1 2.",
+     "agrees": true
+    },
+    {
+     "claim": "Prstenec 1 jde opačně, prstenec 4 čte 0 1 0 3 2, ostatní kruhové texty nesestupují",
+     "said": "prstenec 1: 5 nahoru a 1 dolů; 75 kruhových textů, 2079 dvojic: 252 dolů, 266 nahoru",
+     "counted": "Prstenec 1: 5 a 1 z 29 kroků. Prstenec 4 se všemi sedmi slovy 0 0 0 1 0 3 2. Kruhy od osmi slov bez f57v: 75 textů, 2079 dvojic, 252 a 266; všechny kruhy od dvou slov 79 textů, 2092 dvojic, 253 a 267.",
+     "agrees": true
+    },
+    {
+     "claim": "Slovo řady nese nejčastější počet svého zadního kusu u 6 slov ze 7 (ruka 1)",
+     "said": "6 ze 7, ne `ofchey`; `ol` 67 %, `or` 72 %, `od` 62 %, `odal` 52 %, `s` 39 %, `ty` 44 %",
+     "counted": "6 ze 7: `-ol` 68 % (703 z 1040), `-or` 72 %, `-od` 62 %, `-odal` 50 % (14 z 28), `-s` 39 %, `-ty` 40 % (10 z 25); za `-y` jsou nejčastější dva obloučky (47 %), tři má 24 %. U `eeety` rozhoduje jedno slovo: 10 se třemi proti 9 se dvěma.",
+     "agrees": true
+    },
+    {
+     "claim": "Vysoký znak sousedů se přes slovo bez obloučku nemění častěji (ruka 3 ano, ruce 1 a 2 ne)",
+     "said": "ruka 3 ano, ruce 1 a 2 ne",
+     "counted": "Změněn přes slovo bez obloučku proti slovu s obloučky: ruka 1 36,9 % proti 39,3 %, ruka 2 31,5 proti 36,6, ruka 3 42,8 proti 33,9.",
+     "agrees": true
+    }
+   ],
+   "more_fits": "Přesná řada 3 3 2 2 1 0 v šesti sousedních slovech stojí v knize ve 2 řádcích ze 4130: f34v.7 (ruka 2) `chedy chey keedy chy kedy dy` a f103r.45 (ruka 3) `shedar chedy qoteedy oteedy olkeol ltar`; slova řádků rozdaná znovu dají v průměru 0,55 místa a dvě a víc v 18 rozdáních z 200. Pořadí druhé řady proti první: ze 4 pořadí, která drží počty 3 3 2 2 1 0, sdílí nakreslené se slovy první řady nejvíc znaků v řadě (13 proti 12, 12 a 11), tedy 1 ze 4; ze všech 720 pořadí jich tolik sdílí 5. Krok nahoru chybí i proti rozdání se švem a místem v řádku: 3 ruce ze 3 (661 proti 732, 846 proti 912, 573 proti 607). Ruka 5, která psala list: 4 řádky se sestupem z 91 proti 2,1 po zamíchání (tři z nich na f66r).",
+   "more_misfits": "Kroků dolů je v textu tolik, kolik dá šev a místo v řádku: 3 ruce ze 3 (962 proti 968, 1134 proti 1116, 696 proti 702). Kruhové texty: přesná řada v 0 z 80; celý sestup v 6 ze 75 (zamíchané 6,0), se začátkem přesně třemi ve 4 ze 75 (4,1). Střed kola: `otodaram` 0, `oparairdly` 0, `olkeedal` 2, `otardaly` 0, `arkaldy` 0, `aralarar` 0, `okeely` 2, `ocfhor` 2 a `okear` 1; řada žádná. Sloupec slov listu: 13 slov z 15 nemá oblouček (`ykeol` a `qotesy` jeden); v řádcích listu ho nemá 109 slov z 294. Řádek f66r.50, který jde po začátku třetího prstence, čte 0 2 3 2 5 2 3 4 1: z pěti slov společných s prstencem drží počet tři (`pdaiin` 0, `opchedy` 3, `ypches` 3) a dvě ne (`oteedy` 2 za `otey` 1, `okedals` 1 za `okeeod` 2). V řadě na f103r.45 se vysoký znak uvnitř řady mění (`t`, `t`, `k`, `t`). Ruka 4 a ruka 5 převahu kroku dolů nemají (39 a 44; 107 a 100).",
+   "by_hand": "Místo první, f66r.57 (první řádek druhého odstavce, hlášení ho nechává otevřený): `tocpheey` 4, `dol` 0, `kchody` 2, `qokeody` 1, `qokshy` 2, `qopaiin` 0, `dairykodas` 0, `okyd` 0. Krok 1 a 2: první slovo má čtyři obloučky a řada takovou stanici nemá. Krok 4: 4 na 0 není „zůstane nebo klesne o jeden“; od `kchody` jde 2, 1 (sedí, `k` drží), pak 2 (roste). Krok 5: po slově bez obloučku (`dol`) přijdou dva, ne tři. Ze 7 kroků sedí 3. Místo druhé, f66r.63 (první řádek třetího odstavce): `pchof` 2, `sholfordaiin` 2, `qotar` 0, `otalor` 0, `fchedyr` 3, `chedy` 3, `dar` 0, `odair` 0, `ofaram` 0. Po slově bez obloučku skok na tři sedí (krok 5), 3 3 sedí, pak pád ze tří na nulu bez stanic 2 a 1. K tomu dvě místa knihy s celou řadou: na f34v.7 jde po slově bez obloučku (`dy`) slovo s jedním (`qokedy`), ne se třemi; na f103r.45 řádek po řadě končí. Kde postup neříká, co dělat: slovo se čtyřmi a víc obloučky (na listu 35 slov z 294); kdy počet zůstane a kdy klesne; kdy prst přechází šest slov prstence mimo řady; kterou řadou začít po slově bez obloučku.",
+   "said_again": "Třetí prstenec nese jednu řadu šesti slov dvakrát za sebou: počet obloučků (lavice za dva) jde 3 3 2 2 1 0, poprvé s `f` a `k`, podruhé s `t`. Kdo podle ní píše, drží na prstenci prst, s každým slovem ho posune o slovo po směru hodin a po slově bez obloučku začne znovu od tří. V textu z toho je vidět tolik: krok o jeden nahoru je o 6 až 10 % vzácnější, než dá šev a místo v řádku, a po slově bez obloučku přijde slovo se třemi a víc o 2 až 4 % častěji; krok o jeden dolů sám je tak častý, jak ho dá šev a místo v řádku. Řada by tedy říkala, kterým směrem se počet smí hýbat, ne počet každého slova; celou ji kniha píše dvakrát a list třikrát jako sestup.",
+   "next_look": "Sken řádků f34v.7 a f103r.45, kde řada stojí celá: co stojí před ní a za ní a jestli se tam mění vysoký znak. A oko RemoteFox na `lkeeol` a `eeety` (výřezy `cuts/r3_lkeeol_zoom.jpg` a `cuts/r3_eeety_zoom.jpg`), na kterých počet stojí."
+  },
+  {
+   "name": "Okno (pod jedním oknem se otočení vnitřního kola čte jako počet)",
+   "checks": [
+    {
+     "claim": "O kolik je třeba otočit od slova bez obloučku",
+     "said": "dkedar 26, lkeeol 44, okeeod 69, shes 94, ofchey 107; tedar 13, tchor 38, deeodal 65, eeety 91, chedaiin 116 stupňů",
+     "counted": "26,3; 43,7; 68,6; 94,1; 107,1 a 13,2; 37,9; 65,3; 90,7; 115,8 (středy položek). Čtvrt otočky od slova bez obloučku padne v obou řadách na slovo se třemi obloučky (94 a 91).",
+     "agrees": true
+    },
+    {
+     "claim": "10 slov z 10 jde 1 2 2 3 3",
+     "said": "10 z 10",
+     "counted": "10 z 10; je to týchž dvanáct slov čtených proti směru hodin.",
+     "agrees": true
+    },
+    {
+     "claim": "Čtyři paprsky středu míří do řad: 3 ze 4 uvnitř slova řady, `arkaldy` 2° před `ofchey`",
+     "said": "3 ze 4",
+     "counted": "`aralarar` 57,2° v `dkedar` (49,0 až 63,8), `okeely` 134,6° v `eeety` (130,9 až 141,6), `ocfhor okear` 225,5° v `dal` (223,3 až 230,8); `arkaldy` 327,2° leží 1,3° za koncem `otey` a 2,1° před `ofchey`. Dvanáct slov řad kryje 150° z 360; čtyři paprsky otočené společně dokola míří třemi nebo čtyřmi do slova řady při 116 polohách ze 720.",
+     "agrees": true
+    },
+    {
+     "claim": "Paprsky stojí ve dvou dvojicích v pravém úhlu",
+     "said": "90,0 a 90,9 stupně, dvojice proti sobě stočené o 12",
+     "counted": "90,0 a 90,9; mezi dvojicemi 77,4, tedy o 12,6 míň než pravý úhel.",
+     "agrees": true
+    },
+    {
+     "claim": "Čtené po čtvrtinách to nevyjde: pod 171 třetí čtvrtiny dávají čtyři polohy 3, 2, 0 a značku; pod 171 první čtvrtiny 1, 0, 3, 1",
+     "said": "3, 2, 0, značka; 1, 0, 3, 1",
+     "counted": "`eeety` 3, `lkeeol` 2, `daiin` 0, značka 172 (střední paprsek padá 0,1° před ni); `otey` 1, `dal` 0, `eeety` 3, `dkedar` 1.",
+     "agrees": true
+    }
+   ],
+   "more_fits": "Ze slov třetího prstence bez obloučku dají 1 2 2 3 3 dvě z osmi (`aros` a `dal`); od druhého `daiin` (248°) jde 0 1 2 2 3, tedy tatáž řada o slovo později. Jinde jsem nic, co by sedělo navíc, nenašla.",
+   "more_misfits": "První prstenec: od žádného z jeho 18 slov bez obloučku nejde pod prstem 1 2 2 3 3 (0 z 18); od `sos` přichází 5 2 1 0 0, od `daram` 2 0 0 0 4. Čtvrtý prstenec: 0 ze 4 (od `otodal` 1 0 0 0 2). Ve třetím prstenci od `daro`, `otal`, `aiin` a prvního `daiin` přicházejí napřed samá slova bez obloučku (od `daro` 0 0 0 0 1). Kroky nejsou stejně velké: 26, 18, 25, 25 a 13 stupňů v první řadě.",
+   "by_hand": "Místo první: prst na paprsku znaku 171 druhé kopie řady (114,2°), pod něj `aros` (vnitřní kolo o 31,5°), pak po slově po směru hodin: pod prstem `dkedar` 1, `lkeeol` 2, `okeeod` 2, `shes` 3, `ofchey` 3, potom `otey` 1 a `daiin` 0. Vyjde totéž jako z kteréhokoli jiného paprsku. Místo druhé: totéž od `daro` (285°), slova, které hlášení nepoužilo: `otal` 0, `aiin` 0, `daiin` 0, `dal` 0, `tedar` 1. Kde postup neříká, co dělat: krok 1 (znak řady, na kterém prst stojí) nemá na čtené slovo žádný vliv; krok 2 neříká, které slovo bez obloučku (třetí prstenec jich má osm); a neříká, co s počtem nad tři.",
+   "said_again": "Tatáž řada čtená z druhé strany: prst stojí a vnitřní kolo se pod ním točí po směru hodin vždy o slovo; od `aros` a od `dal` jde pod prstem 1 2 2 3 3. Počet `e` by pak zapisoval, o kolik slov stálo kolo od nuly. Drží to od dvou z osmi slov bez obloučku třetího prstence, v prvním a čtvrtém prstenci od žádného, a znak řady pod prstem výsledek nemění.",
+   "next_look": "Na otočném kole: prst na paprsku, pod ním `aros`, točit po slově a zapisovat, co při každé zastávce ukáže pod prstem čtvrtý prstenec, který se točí s třetím (z poloh položek vychází `x`, `l`, `f`, kraj `aiin`, kraj `m`)."
+  },
+  {
+   "name": "Lavice jsou dva obloučky (`ee` a lavice jsou dva zápisy jednoho počtu)",
+   "checks": [
+    {
+     "claim": "S lavicí za dva jsou obě řady třetího prstence pravidelné, bez ní ne",
+     "said": "12 z 12",
+     "counted": "12 z 12 s lavicí za dva; s lavicí za jeden 2 2 2 2 1 0 a 2 3 2 1 1 0; bez lavice 1 1 2 2 1 0 a 1 3 2 0 1 0.",
+     "agrees": true
+    },
+    {
+     "claim": "Přepis na stejném místě váhá",
+     "said": "`of[che:eee]y`",
+     "counted": "V přepisu stojí `of[che:eee]y`. Na výřezu má první oblouček za `f` vodorovný tah k druhému, pak oblouček a `y`.",
+     "agrees": true
+    },
+    {
+     "claim": "Slova kola s `k` a dvěma obloučky je píšou volně",
+     "said": "6 ze 6 (okees, okeey, okeeod, lkeeol, okeely, olkeedal)",
+     "counted": "6 ze 6. Po `t`: `tchor` spojeně, `oteeody` volně (1 ze 2). Po `p` a `f` vždy lavice: `ofchey`, `soefchees`, `pchchy` (3 ze 3).",
+     "agrees": true
+    },
+    {
+     "claim": "Dva obloučky hned za vysokým znakem jsou po `t` spojené asi dvakrát častěji než po `k` (ruce 1, 2, 3 a 5)",
+     "said": "ruka 1 89,5 % proti 67,0 %, ruka 2 53,2 proti 28,4, ruka 3 46,2 proti 26,7, ruka 5 56,5 proti 32,1",
+     "counted": "Přesně tato čísla vyjdou přes všechny lokusy ruky (i popisky a kruhy). Jen v odstavcích: 89,5 proti 67,5; 54,0 proti 28,1; 46,2 proti 26,7; 55,6 proti 32,9.",
+     "agrees": true
+    },
+    {
+     "claim": "Ruka 4 lavici po `t` nedává přednost",
+     "said": "30,9 % proti 35,1 %",
+     "counted": "Přes všechny lokusy ruky 4 ano: po `t` 73 z 236, po `k` 95 z 271. V jejích odstavcích 15 z 25 (60 %) proti 15 z 38 (39,5 %); mimo odstavce 58 z 211 proti 80 z 233.",
+     "agrees": false,
+     "why_differs": "Skript prvního agenta v téhle tabulce nevybral jen odstavce, čte všechny lokusy. U rukou 1, 2, 3 a 5 to mění nejvýš bod, u ruky 4 je skoro všechen text v kruzích a popiscích. Platí obojí: v kruzích a popiscích ruky 4 lavice po `t` častější není, v jejích odstavcích (málo slov) je."
+    },
+    {
+     "claim": "Krok dolů mezi sousedy je vidět hlavně, když se počítají lavice",
+     "said": "jen během `e`: ruka 3 dolů 18,4 %, nahoru 18,6 %",
+     "counted": "Ruka 3: 18,2 a 18,3 % (všechna `e` slova), 18,6 a 18,6 % (nejdelší běh). U rukou 1 a 2 ale převaha kroku dolů zůstává i bez lavic: 1181 proti 1051 a 2017 proti 1887.",
+     "agrees": true
+    },
+    {
+     "claim": "`p` a `f` před `e` nestojí nikdy",
+     "said": "nikdy",
+     "counted": "V odstavcích 4 slova: `peshy` a `qopeeedar` (ruka 2), `peshol` a `ofeeo` (ruka 3); ruka 1 žádné.",
+     "agrees": false,
+     "why_differs": "Čtyři výjimky na desítky tisíc slov; „skoro nikdy“ sedí."
+    }
+   ],
+   "more_fits": "Po arších: kde arch píše po `k` a `t` víc `ee`, píše po nich míň lavic: r −0,74 (ruka 2, 11 archů), −0,46 (ruka 3, 8 archů), −0,72 (ruka 1, 21 archů); to je pohled, který si hlášení nechalo jako další. Nic se při něm nerozdávalo. Tři obloučky jsou na listu f66r lavice a `e` nebo `eee` v 74 slovech ze 74, u ruky 1 v 1245 z 1251, u rukou 2 a 3 v 4433 z 4456. Na prstencích 1 a 4 a ve středu: 4 slova ze 4 s `k` a dvěma obloučky volně (`okees`, `okeey`, `okeely`, `olkeedal`), 3 ze 3 se třemi jako lavice a `e` (`shkeal`, `sher`, `sheky`).",
+   "more_misfits": "Dva obloučky bez vysokého znaku: postup říká `ee`, ale píšou se lavicí: list 17 slov ze 17 (`chdy`, `shdy`, `shol`, `shor` …), ruka 1 1791 z 1846, ruce 2 a 3 1271 z 1404; na kole `dshdy`. List f66r hned za vysokým znakem: po `t` spojeně 5 a volně 4, po `k` spojeně 11 a volně 15. Na listu má 35 slov z 294 čtyři a víc obloučků (`chefchy` 5, `cholpchd` 4, `tocpheey` 4 …), na kole `pchchy` 4 a `soefchees` 5; postup pro ně řádek nemá. U ruky 1, která psala kolo, jsou dva obloučky po `k` spojené v 67 %, kdežto kolo je po `k` nespojí ani jednou.",
+   "by_hand": "Místo první, list f66r slovo po slovu (294 slov). Krok 2 (tři: lavice a `e`, nebo `eee`): sedí 74 ze 74. Krok 3 (dva: po `k` volně, po `t` lavice, bez vysokého znaku `ee`): slova s `k` 11 volně (`qokeedy`, `ykeeody`, `qokees` …) a 8 s lavicí (`kchody`, `qokshy`, `okcho`, `qokshd`, `ykchdy`; u `chky`, `shky`, `shokaiir` stojí lavice před `k`); slova s `t` 4 s lavicí (`choty`, `cthdy`, `ltsholy`, `otchdy`) a 4 volně (`oteedy` dvakrát, `oteey`, `qoteeod`); bez vysokého znaku 0 ze 17. Místo druhé, prstence 1 a 4 a střed: `shkeal`, `sher`, `sheky` sedí; `okees`, `okeey`, `okeely`, `olkeedal` sedí; `oteeody` nesedí (po `t` volně); `dshdy` nesedí (lavice bez vysokého znaku). Kde postup neříká, co dělat: čtyři a víc obloučků; obloučky, které stojí před vysokým znakem (`sheky`, `shkeal`, `eeety`); a slova s `p` nebo `f`.",
+   "said_again": "Počet je to, co se myslí, a lavice je zápis dvou obloučků spojených tahem: po `p` a `f` vždy, po `t` častěji než po `k`, a arch, který píše po vysokém znaku víc `ee`, píše míň lavic. Kolo to říká dvojicí `lkeeol` a `tchor` na stejném místě dvou řad. Volně nebo spojeně ale neřídí jen vysoký znak: bez vysokého znaku se dva obloučky píšou skoro vždy lavicí, ne `ee`.",
+   "next_look": "Dvojice slov knihy, která se liší jen tím, že jedno má `kee` a druhé `tch` (jako `lkeeol` a `tchor`): kolik jich je a jestli stojí na stejném místě řádku. Jeden krátký počet."
+  },
+  {
+   "name": "Dlouhý běh po značkách (volný běh dvou nebo tří `e` stojí jen po značkách)",
+   "checks": [
+    {
+     "claim": "20 slov ze 48 stojí po značkách; sedm slepě vybraných slov je tam všech v 0,11 %",
+     "said": "20 ze 48; 0,11 %",
+     "counted": "20 ze 48 (11 v prvním prstenci, 9 ve třetím, s `daiin` za značkou 172); z počtu kombinací 0,105 %. Samo „7 ze 7“ jsem podle zadání nepřepočítávala.",
+     "agrees": true
+    },
+    {
+     "claim": "Slova s jedním `e`: 5 ze 13 po značkách; bez `e`: 8 z 28",
+     "said": "5 ze 13; 8 z 28",
+     "counted": "5 ze 13 (`rkedam`, `shkeal`, `sher`, `chedaiin`, `kedar`) a 8 z 28 (`saly`, `sos`, `ofol`, `daiir`, `opaiin`, `aros`, `tchor`, `daiin`).",
+     "agrees": true
+    },
+    {
+     "claim": "Po skupině dvou samostatných značek má slovo `ee` nebo `ii` v 8 případech z 11",
+     "said": "8 z 11",
+     "counted": "8 z 11; nemají `sos` po `l m`, `rkedam` po `f o`, `sher` po `o k`.",
+     "agrees": true
+    },
+    {
+     "claim": "Na f66r má první slovo řádku `ee` nebo `eee` v 6 řádcích z 32 proti 25 z 262 ostatních slov",
+     "said": "6 z 32; 25 z 262",
+     "counted": "6 z 32 (`qokeeody`, `ykeeody`, `tocpheey`, `dalcheeeky`, `todeeey`, `ysheeod`) a 25 z 262.",
+     "agrees": true
+    },
+    {
+     "claim": "„Počet značek je délka běhu“ sedí u 9 skupin z 20",
+     "said": "9 z 20",
+     "counted": "9 z 20, když se za běh bere `e` i čárky `i` (`daiir`, `opaiin`, `chedaiin` s `ii` po dvou značkách); jen s `e` 6 z 20.",
+     "agrees": true
+    },
+    {
+     "claim": "V knize má slovo po samostatně stojícím znaku `ee` nebo `eee` sotva častěji než po slově",
+     "said": "ruka 1 8,5 % proti 7,3 %, ruka 2 12,1 proti 11,6, ruka 3 23,4 proti 17,5; ruce 4 a 5 0 ze 14 a 0 ze 16",
+     "counted": "33 z 388 proti 599 z 8151; 28 z 232 proti 1055 z 9109; 65 z 278 proti 1740 z 9956; 0 ze 14; 0 ze 16.",
+     "agrees": true
+    }
+   ],
+   "more_fits": "Sloupec na f49v: 2 řádky z 26 sedí celé: po znaku `s` řádek `qoteees cheo daiin dol` a po znaku `y` řádek `ochokeey ckhey daiin dain chokag` (dlouhý běh v prvním slově, dál jedno `e` nebo žádné). Jinde jsem nic, co by sedělo navíc, nenašla.",
+   "more_misfits": "f49v jako celek: první slovo po znaku sloupce má `ee` nebo `eee` ve 2 řádcích z 26, ostatní slova v 8 ze 116. Čtvrtý prstenec: první slovo po značkách (`dar`) nemá `e` žádné a dlouhý běh stojí v posledním slově úseku (`oteeody`), 0 z 1. Střed: `okeely` a `olkeedal` mají `ee` a ve středu žádná značka není (2 nápisy z 9).",
+   "by_hand": "Místo první, čtvrtý prstenec: značky `… s d y`, slova `dar teodar otodal sheky oteeody`, značky `x s l`. Krok 2: poslední značka `y` je konec; po `-y` před `a` dává text `d`, a slovo je `dar` (sedí). Krok 3: slovo po značkách má mít dlouhý běh; `dar` nemá `e` žádné. Krok 4: další slova jedno `e` nebo žádné: `teodar` ano, `otodal` ano, `sheky` ano, `oteeody` ne. Místo druhé, f49v řádek 16 se znakem `s`: `qoteees` má `eee` (krok 3 sedí), `cheo` jedno `e`, `daiin` a `dol` žádné (krok 4 sedí); krok 2 tam nesedí, po `-s` před vysokým znakem dává text `o`, ne `qo`. Kde postup neříká, co dělat: když je úsek jediné slovo (`okees`, `soefchees`, `rkedam` stojí mezi dvěma skupinami samy); a jestli začátek podle švu (krok 2) a dlouhý běh (krok 3) patří témuž slovu vždy.",
+   "said_again": "Na prstencích 1 a 3 stojí slovo se dvěma nebo třemi `e` jen hned za značkou: značka je místo, kde se říká stav, a první slovo po ní je psané dlouze, další až do příští značky krátce. Na listu f66r je to vidět slabě (6 z 32 proti 25 z 262), ve čtvrtém prstenci a na f49v ne (2 z 26 proti 8 ze 116); může to tedy být způsob, jak kolo řadí příklady, a ne zvyk při psaní.",
+   "next_look": "Šest prvních slov listu s dlouhým během proti znakům sloupce u jejich řádků (`y`, `d`, `f`, `f`, `c`, `o`), až budou bloky podle přepisu RemoteFox; stejnou tabulku pro dva řádky f49v (`s`, `y`)."
+  },
+  {
+   "name": "Dvě polohy kotouče (o čtvrt řady od sebe: opačný vysoký znak, potom stejný)",
+   "checks": [
+    {
+     "claim": "Paprsky 171 na 23,6, 114,2, 200,9 a 284,6°; zobáček třetího prstence na 294,0°; `v` u 169 na 358,0 a 91,1°",
+     "said": "polohy 64,0 a 157,1",
+     "counted": "23,6; 114,2; 200,9; 284,6; 294,0; 358,0 sedí. Druhé `v` mi vychází na 91,4 (beru tři čtvrtiny šířky položky `169v`, agent její konec minus 1,3°), poloha tedy 157,4 místo 157,1. Když se zobáček postaví pod střed položky, je to 62,7 a 156,3.",
+     "agrees": true
+    },
+    {
+     "claim": "Při 64,0 nesou 4 paprsky 171 ze 4 opačný vysoký znak (s `tedar`; podle přepisu 3 ze 4)",
+     "said": "4 ze 4",
+     "counted": "4 ze 4, když „na paprsku“ znamená, že inkoust položky leží nad inkoustem znaku 171: `okey` nad `otey`, `otey` nad `dkedar`, `okeey` nad `eeety`, značky `o k` nad `tedar`. Středním paprskem znaku jsou to přímo 2 ze 4: ve třetí kopii padá paprsek 200,9 do mezery mezi značkou `r` (0,8° daleko) a `okeey` (1,4°), ve čtvrté se dotýká kraje značky `k` (0,1°) a `tedar` mine o 0,2°. Podle přepisu 3 ze 4.",
+     "agrees": true
+    },
+    {
+     "claim": "Při 157,1 nesou 3 paprsky ze 3 stejný vysoký znak, na dvou slovních se stejným počtem",
+     "said": "3 ze 3",
+     "counted": "3 ze 3 týmž pravidlem: `otey` nad `otey` (1 a 1), `okeey` nad `lkeeol` (2 a 2), značka `k` nad značkou `k`; první kopie `okey` nad `dal`. Drží to o 0,1°: `eeety` začíná hned vedle znaku 171 čtvrté kopie a při 156,5 už pod něj zasahuje.",
+     "agrees": true
+    },
+    {
+     "claim": "171 je jediné místo řady: při obou polohách nemá žádné jiné ze 17 míst víc než jeden paprsek s `k` nebo `t` na obou prstencích",
+     "said": "žádné jiné",
+     "counted": "Když se počítají i značky a jakýkoli překryv inkoustu: `t` má při 64,0 dva paprsky (`yty` nad `lkeeol` opačný, `karody` nad značkou `k` stejný) a `y` při 157,1 dva (`otey` nad `otey`, `okeey` nad `dkedar`, oba stejný).",
+     "agrees": false,
+     "why_differs": "Agent počítal jen slova proti slovům a chtěl překryv aspoň 1°; s jeho pravidlem věta platí (jeho výpis `rays_of_places_run.txt`). Platí obojí, každé se svým pravidlem."
+    },
+    {
+     "claim": "Zbylé dvě polohy se zobáčkem pod 169 (247,8 a 327,8) na paprscích 171 neukazují nic",
+     "said": "nic",
+     "counted": "247,8: `okey` nad `eeety` (opačný) a `o k` nad `lkeeol` (stejný); 327,8: `okey` nad `dkedar` (stejný) a `o k` nad `otey` (opačný). Po dvou paprscích, jeden a jeden.",
+     "agrees": true
+    },
+    {
+     "claim": "Při 154,5 až 158,5 leží dvě slova třetího prstence pod podobným slovem prvního; to nastane při 12 polohách ze 720 a všechny jsou tam",
+     "said": "12 ze 720, všechny tam",
+     "counted": "12 ze 720 ano; 9 jich je na 154,5 až 158,5 (`daiin` pod `daiir`, `otey` pod `otey`) a 3 na 217 až 218 (druhé `daiin` pod `daiir`, `dal` pod `ddal`).",
+     "agrees": false,
+     "why_differs": "„Všechny tam“ je přehlédnutí; výpis agenta má jen počet 12. Dvě sousední slova pod dvěma sousedními podobnými slovy stojí opravdu jen při 154,5 až 158,5 (9 poloh)."
+    },
+    {
+     "claim": "Při 158,5 stojí 8 značek pod značkami a 3 paprsky mají stejné počty; stejné počty nejvýš na 5 paprscích",
+     "said": "8 a 3; nejvýš 5 (158,5 až 161 a 185,5)",
+     "counted": "8 a 3 (střed položky třetího prstence, značky s dosahem 1,5°). Stejné počty: s překryvem aspoň 2° nejvýš 5 na týchž polohách; s jakýmkoli překryvem 6 při 161,5 až 163; středem položky nejvýš 4 (154,5 až 156,5).",
+     "agrees": true
+    },
+    {
+     "claim": "Celý prstenec při obou polohách vysokým znakem nevyčnívá",
+     "said": "0 stejných a 2 opačné při 64,0; 1 a 3 při 157,1",
+     "counted": "Pravidlem agenta (slovo třetího prstence pod středem slova prvního, `p` a `f` jako vysoký znak) vychází totéž: `okey` nad `otey`, `otey` nad `dkedar`; `okees` nad `tchor`, `otey` nad `otey`, `dkals` nad `ofchey`, `opaiin` nad `okeeod`. Jen s `k` a `t` a středem slova třetího prstence 0 a 1; 1 a 1.",
+     "agrees": true
+    },
+    {
+     "claim": "Položky třetího prstence rozdané znovu dosáhnou téhož součtu ve 33 rozdáních z 300; značky pod značkami samy 10 ve 129 z 300",
+     "said": "33 z 300; 129 z 300",
+     "counted": "Nejlepší součet 13 (155,5 a 158,5) a nejvíc značek 10 sedí. Agent měřil kolo po půl stupni a rozdání po celém stupni; po půl stupni u obojího vychází 42 z 300 a 148 z 300. Jeho rozdání drží šířky položek, pořadí i mezery mění. Rozdání, které drží víc (značka zůstane značkou a slovo slovem na svém místě, mění se jen, která značka a které slovo kde stojí): součet 13 v 80 z 300; značky pod značkami jsou při něm dané kresbou. Polohy 64 a 157 a znak 171 byly vybrané až po prohlédnutí (říká to i hlášení).",
+     "agrees": true
+    }
+   ],
+   "more_fits": "Čtvrtý prstenec (točí se s třetím) při 64,0: 2 paprsky 171 ze 2, které mají vysoký znak v prvním i čtvrtém prstenci, nesou opačný (`otey` nad značkou `k`, `o k` nad `otodal`). Paprsek `y` hned vedle 171 při druhé poloze: 2 ze 2 stejný (`otey` nad `otey`, `okeey` nad `dkedar`), při první 1 z 1 opačný (`otey` nad `dkedar`). Paprsky středu: při 64,0 míří `okeely` na znak 171 třetí kopie (198,6°), při 157,1 míří `ocfhor okear` na znak 171 první kopie (22,6°); 1 ze 4 paprsků při každé poloze. Při 64,0 stojí značka 172 třetího prstence pod posledním 172 řady (známé z pokusu 11). Totéž „opačný, o čtvrt řady dál stejný“ na třech paprscích ze tří ukazují při jiných polohách ještě dva znaky řady: 169 (opačný při 38 až 49,5, stejný při 132,5 až 135,5) a `t` (44,5 až 55,5 a 138,5 až 140).",
+   "more_misfits": "Čtvrtý prstenec při 157,1: stejný na 1 paprsku ze 3 (`okeey` nad značkou `k`); `o k` nad značkou `t` opačný, `okey` nad `otodal` a `sheky` obojí. Znaky 169, 170 a 172 při těch dvou polohách: 169 jeden paprsek opačný při 64,0 (`shkeal` nad `tchor`) a žádný při druhé; 170 žádný (nad 170 nemá první prstenec vysoký znak v žádné kopii); 172 žádný. Rozdání třetího prstence (šířky položek držené, pořadí nové): čtyři paprsky jednoho znaku řady s opačným vysokým znakem při některé poloze ve 39 rozdáních z 300; dvojice poloh o čtvrt řady s „opačný, pak stejný“ na jednom znaku ve 31 z 300; dvě sousední slova pod dvěma sousedními podobnými ve 48 z 300 (se značkami a slovy na svých místech ve 42 z 300).",
+   "by_hand": "Místo první: tytéž dvě polohy čtené na paprscích `y` a `t`. `y` při 64,0: `defo` nad `otey`, `otey` nad `dkedar`, `okeey` nad mezerou, `sher` nad `dal`; při 157,4: `defo` nad 172, `otey` nad `otey`, `okeey` nad `dkedar`, `sher` nad `eeety`. `t` při 64,0: `soefchees` nad mezerou, `yty` nad `lkeeol`, `karody` nad značkou `k`, `shkeal` nad značkou `sh`; při 157,4 `soefchees` nad `tedar`, dál nic s vysokým znakem na obou. Místo druhé: druhý zobáček vnitřního kola, `v` čtvrtého prstence (307,1°), pod `v` u 169 nahoře, tedy 50,9°: na paprscích 171 `okey` nad `ofchey`, `otey` nad `dkedar` (opačný), `okeey` nad značkou `x`, `o k` nad `dal` a 172. O čtvrt řady dál (144,2°): `okey` nad 172, `otey` nad `ofchey`, `okeey` nad `dkedar` (stejný), `o k` nad `eeety` (opačný). Kde postup neříká, co dělat: jestli zobáček patří pod `v`, nebo pod střed položky 169 (1,3° rozdílu; první poloha drží v obou, druhá při 156,3 už ne celá); co je paprsek 171 (střed znaku, nebo jeho šířka); které slovo vzít, když pod znakem stojí dvě (`daiir` a `otey`, `tedar` a `dal`); a který ze dvou zobáčků vnitřního kola se staví.",
+   "said_again": "Vnitřní kolo má dvě polohy o čtvrt řady od sebe: zobáček třetího prstence pod `v` u 169 nahoře a pod `v` u 169 vpravo. V první stojí nad znakem 171 a pod ním opačné vysoké znaky (4 kopie ze 4, s `tedar` a se značkami `o k`), ve druhé stejné (3 ze 3) a začátek třetího prstence `daiin otey` leží pod `daiir otey` prvního. Čtvrt otočky by tak měnila `k` za `t`. Drží to na šířku znaku 171, ne na jeho středním paprsku; čtvrtý prstenec jde s první polohou a s druhou ne; a stejnou dvojici poloh, jen jinde, ukazují na třech paprscích ještě znaky 169 a `t`.",
+   "next_look": "Na otočném kole nastavit 64° a 157° a podívat se okem: co stojí nad 171 třetí kopie (značka `r`, nebo už `okeey`) a jestli se při 157° pod 171 čtvrté kopie vejde jen značka `k`. Výřezy: `cuts/outer_171_copy3.jpg`, `cuts/outer_171_copy4.jpg`."
+  },
+  {
+   "name": "Čárky jsou pomalé nastavení (čárky u znaku `a` drží po arch, na listu po odstavec)",
+   "checks": [
+    {
+     "claim": "Kolo ukazuje jedno nastavení: 7 tvarů s `n` má dvě čárky, 11 z 12 tvarů s `r` žádnou, výjimka `daiir`",
+     "said": "7 ze 7; 11 z 12",
+     "counted": "7 ze 7 (`daiin` dvakrát, `aiin` dvakrát, `saiin`, `opaiin`, `chedaiin`). Tvarů s `r` na prstencích 1, 3 a 4 je 13, když se počítá i značka `ar` prvního prstence: 12 bez čárky a `daiir`; bez té značky 11 a `daiir`. Tvary s jednou čárkou stojí jen mimo prstence: `dairal`, `oparairdly`.",
+     "agrees": true
+    },
+    {
+     "claim": "`aiin` čtvrtého prstence 337,1 až 348,4°, `ar` 85,9 až 93,3°; značka `ar` prvního prstence 338,0 až 341,1° stojí na jednom paprsku s `aiin` čtvrtého a s `k` řady",
+     "said": "jak je nakresleno, kolem 340°",
+     "counted": "Sedí; `k` řady 339,6 až 341,6°. Na narovnané první čtvrtině stojí pod sebou.",
+     "agrees": true
+    },
+    {
+     "claim": "f66r: řádky 58 až 62 mají každý jedno `aiir`; 5 ze 6 `aiir` listu je tam; 6 z 9 `air` je ve třetím a čtvrtém odstavci",
+     "said": "5 ze 6; 6 z 9",
+     "counted": "`dsholdaiir`, `shokaiir`, `chedaiir`, `qokaiir`, `daiir`; šesté je `saiir` v řádku 71. `air`: `sair` (51), `dairykodas` (57), `shekair` (58), `odair` (63), `dairody` (64), `dair` (67), `sair`, `dair`, `dairal` (68): 6 z 9.",
+     "agrees": true
+    },
+    {
+     "claim": "Odstavce jedna a pět píšou `ar`",
+     "said": "píšou `ar`",
+     "counted": "Odstavec 1: `ar` 5krát a jedno `sair`; odstavec 5: `ar` 4krát a jedno `saiir`. `ar` píšou i odstavce 2, 3 a 4 (5krát, 6krát, 3krát).",
+     "agrees": false,
+     "why_differs": "Věta je kratší než výpis: `ar` stojí ve všech pěti odstavcích; liší se, který tvar s čárkami k němu přibývá (`aiir` ve druhém, `air` ve třetím a čtvrtém, v prvním a pátém po jednom)."
+    },
+    {
+     "claim": "Podíl `aiin` a podíl `air`, `aiir` jdou po arších spolu",
+     "said": "r +0,76 (ruka 2, 11 archů), +0,79 (ruka 3, 8 archů), +0,63 dohromady (19 archů), po stránkách +0,55 (63); ruka 1 −0,26 (16 archů)",
+     "counted": "+0,76 (11), +0,79 (8), +0,63 (19; tak daleko žádné z 1000 zamíchání archů), po stránkách +0,54 (69 stránek); ruka 1 −0,24 (19 archů). Tvary na konci slova, aspoň 10 tvarů každé rodiny.",
+     "agrees": true
+    },
+    {
+     "claim": "Uvnitř stránky čárky po řádku nedrží",
+     "said": "v řádku 63,6 % proti 64,1 %",
+     "counted": "Dvojice `ain`/`aiin` v jednom řádku: ruka 2 64,0 % proti 64,7 % při rozdání uvnitř stránky, ruka 3 63,2 proti 61,6, ruka 1 74,0 proti 73,9. Po odstavcích jsem nepočítala.",
+     "agrees": true
+    }
+   ],
+   "more_fits": "Úsek pěti řádků za sebou s `aiir` v každém je v knize jediný: 1 stránka z 226 (f66r.58 až 62); další nejdelší má tři řádky (f114r.24 až 26); s `aiir` je 105 řádků ze 4130 a řádky každé stránky rozdané znovu dají pět za sebou v 6 rozdáních z 200. Ruka 5 píše `aiir` jen na archu kola: 7 ze 7 (f66r 6, f57r 1); `air` tam má 12 z 15 (f66r 9, f57r 3).",
+   "more_misfits": "Na listu se tvary s `n` nehýbou vůbec: `aiin` 18 z 18 ve všech pěti odstavcích, `ain` ani jednou; hýbou se jen tvary s `r` (`ar` 23, `air` 9, `aiir` 6). V každém z pěti řádků 58 až 62 stojí vedle `aiir` i tvar s `ar` (`dar`, `dard`, `kardy`, `lkar`, `akar`): 5 z 5; nastavení tam tedy nepíše každé `a` úseku. Rub téhož listu, f66v: `ar` 9, `air` 0, `aiir` 0. V knize stojí v řádku s oběma `aiir` dřív než `ar` ve 34 řádcích a `ar` dřív ve 28; pořadí z listu (5 z 5 `aiir` první) není zvyk knihy. Znak sloupce u řádku 60 končí na výřezu obloukem zpátky doleva, jako `n` ve slově `daiin` řádku 62.",
+   "by_hand": "Místo první, pátý odstavec listu (řádky 70 až 81). Krok 1: nastavení úseku. Tvary s `n`: `aiin` 8 z 8, tedy vysoké. Krok 2 pak říká psát `air` nebo `aiir`; stojí tam `ar` čtyřikrát (`ar`, `ar`, `dkar`, `shckhar`) a jednou `saiir`. Jedním nastavením se úsek napsat nedá. Místo druhé, kolo samo: 7 `aiin` (vysoké) a 12 tvarů s `r` bez čárky (nízké), jedno `daiir`. Kde postup neříká, co dělat: co je nízké nastavení u tvarů s `n`, když list i kolo píšou jen `aiin`; jak dlouhý je úsek (arch v knize, pět řádků na listu, a rub listu už ne); a kterých slov úseku se nastavení týká (v řádcích 58 až 62 jednoho ze dvou až tří tvarů s `r`).",
+   "said_again": "Počet čárek u znaku `a` je nastavení držené po úsek psaní: po arších jdou `aiin` a `air`, `aiir` u rukou 2 a 3 spolu a list má pět řádků za sebou s jedním `aiir`, jediný takový úsek v knize. Na listu ale přidává čárky jen tvarům s `r` a jen jednomu slovu v řádku; vedle něj stojí v každém z těch řádků i `ar`. Místo na kole, které by to nastavení neslo, se nenašlo ani při druhém počítání.",
+   "next_look": "Oko RemoteFox na znak sloupce u řádku 60 (výřez `cuts/f66r_sign_line_60.jpg`): kolik má čárek a jestli koncový tah je háček `r`, nebo oblouk `n`. A stejným okem řádky 58 až 62 (`cuts/f66r_lines_57_62.jpg`): `aiir` a za ním `ar` v každém."
+  }
+ ],
+ "table_checks": [
+  {
+   "claim": "Co stojí před během (e / ee / eee), ruce 2 a 3 a ruka 1",
+   "said": "ruce 2 a 3: po k 996 / 1440 / 119 (59 %), po t 596 / 474 / 26 (44 %), po ch 2794 / 478 / 16 (15 %), po sh 1466 / 363 / 10 (20 %); ruka 1: k 315 / 246 / 29 (44 %), t 103 / 61 / 10 (37 %), ch 696 / 143 / 5 (17 %), sh 297 / 74 / 2 (20 %)",
+   "counted": "Se slovy, která mají právě jeden běh `e`, přesně tatáž čísla. Když se počítá každý běh každého slova: k 1095 / 1503 / 123 (58 %), t 632 / 493 / 27 (44 %), ch 2967 / 496 / 16 (14 %), sh 1541 / 372 / 10 (19 %); ruka 1 k 339 / 260 / 29 (43 %), t 110 / 63 / 10 (36 %), ch 733 / 150 / 5 (17 %), sh 312 / 78 / 2 (20 %). Podíly se liší nejvýš o bod.",
+   "agrees": true
+  },
+  {
+   "claim": "p a f před e nestojí nikdy",
+   "said": "nikdy",
+   "counted": "V odstavcích 4 slova: `peshy`, `qopeeedar` (ruka 2), `peshol`, `ofeeo` (ruka 3).",
+   "agrees": false,
+   "why_differs": "Čtyři výjimky v přepisu; „skoro nikdy“ sedí."
+  },
+  {
+   "claim": "Co stojí za během",
+   "said": "ruce 2 a 3: y 1191 / 1113 / 116 (48 %), dy 2580 / 1048 / 53 (29 %), ol 319 / 49 / 1 (13 %), or 109 / 30 / 1 (22 %), s 59 / 75 / 18 (56 %, eee 12 %); ruka 1: y 502 / 331 / 35 (40 %), ol 291 / 47 / 3 (14 %), or 162 / 42 / 1 (21 %), s 15 / 36 / 23 (71 %, eee 30 %)",
+   "counted": "Se slovy s jedním během přesně totéž. Se všemi běhy: y 1297 / 1159 / 120 (47 %), dy 2662 / 1063 / 53 (29 %), ol 321 / 50 / 1 (13 %), or 109 / 33 / 1 (23 %), s 61 / 76 / 18 (55 %, eee 12 %); ruka 1 y 529 / 344 / 35 (39 %), ol 296 / 48 / 3, or 165 / 43 / 1, s 16 / 39 / 24 (71 %, eee 30 %).",
+   "agrees": true
+  },
+  {
+   "claim": "Zadní kus a počet obloučků, ruka 1",
+   "said": "ol dva obloučky v 67 %, or 72 %, od 62 %, odal 52 %, s tři v 39 %, ty tři ve 44 %",
+   "counted": "68 % (703 z 1040), 72 % (520 z 722), 62 % (39 z 63), 50 % (14 z 28), 39 % (37 z 95), 40 % (10 z 25). Rozdíly do čtyř bodů na malých počtech.",
+   "agrees": true
+  },
+  {
+   "claim": "Čárky i (žádná / i / ii / iii), ruka 1",
+   "said": "a..n 60 / 224 / 1223 / 24; a..r 424 / 69 / 23 / 0; a..l 303 / 1 / 2; a..m 159 / 10 / 7",
+   "counted": "Přesně totéž, když se počítá tvar na konci slova. Kdekoli ve slově: a..n 60 / 229 / 1235 / 24; a..r 504 / 87 / 24 / 1; a..l 413 / 2 / 5 / 1; a..m 162 / 12 / 7.",
+   "agrees": true
+  },
+  {
+   "claim": "Počet po počtu, ruce 2 a 3, 20 095 dvojic, a kroky po rukách",
+   "said": "po 0 přijde 3 (1,15) nebo 4+ (1,20) nebo 0 (1,05), ne 1 (0,56) ani 2 (0,81); po 3 přijde 1 (1,30) nebo 2 (1,16), ne 4+ (0,78); po 2 přijde 2 (1,20) nebo 1 (1,11), ne 3 (0,86); po 1 přijde 1 (2,07); kroky 962 a 661, 1134 a 846, 696 a 573, 107 a 100",
+   "counted": "Všechno přesně, 20 095 dvojic. Zamíchání a zamíchání se švem viz první hypotéza.",
+   "agrees": true
+  },
+  {
+   "claim": "Přísné pravidlo „stejně, o jeden míň, nebo po žádném tři a víc“",
+   "said": "sedí na 50 až 56 % dvojic, 1 až 2 body nad zamíchanými slovy",
+   "counted": "49,7 % (ruka 1), 55,3 % (ruka 2), 53,5 % (ruka 3), 51,1 % (ruka 5); zamíchané v řádku 48,7 / 54,1 / 51,7 / 48,9 %.",
+   "agrees": true
+  },
+  {
+   "claim": "Průměr obloučků podél řádku (slova 1 až 6 a poslední dvě)",
+   "said": "ruka 1 1,46 1,77 1,62 1,57 1,42 1,33 … 1,38 0,89; ruka 2 1,50 1,77 1,58 1,48 1,42 1,45 … 1,37 0,78; ruka 3 1,59 1,87 1,71 1,63 1,51 1,59 … 1,25 0,87; ruka 5 1,88 2,08 1,80 1,97 1,90 1,74 … 1,52 0,97",
+   "counted": "Přesně totéž s řádky o šesti a více slovech. S řádky od osmi slov ruka 1 1,37 1,73 1,58 1,55 1,43 1,38 … 1,33 0,86; tvar (druhé slovo nejvíc, poslední asi polovina) drží v obou.",
+   "agrees": true
+  },
+  {
+   "claim": "e proti ee po k, t: shoda dvojic v jednom řádku proti podílu stránky",
+   "said": "59,6 % proti 54,3 % (ruka 2), 57,8 proti 53,9 (ruka 3), 54,9 proti 51,8 (ruka 1)",
+   "counted": "59,6 % proti 54,4 % (884 z 1483 dvojic), 57,7 proti 53,5, 54,2 proti 51,7; srovnání je s běhy stránky rozdanými znovu mezi jejich místa.",
+   "agrees": true
+  },
+  {
+   "claim": "Po arších a stránkách: ee po k, t proti ee po ch, sh; ee proti aiin",
+   "said": "po stránkách +0,41 (61 stránek), po arších +0,52; ee proti aiin −0,06 až +0,18",
+   "counted": "Po stránkách +0,43 (63 stránek; žádné z 1000 zamíchání tak daleko), po arších +0,55 (19; 16 z 1000). ee po k, t proti aiin: −0,20 po stránkách a −0,38 po arších (tak daleko 145 a 129 zamíchání z 1000).",
+   "agrees": true
+  },
+  {
+   "claim": "Vysoký znak sousedů",
+   "said": "stejný v 63,3 % dvojic proti 54,4 % z podílů (ruce 2 a 3), 61,5 proti 50,4 (ruka 1), 66,1 proti 54,4 (ruka 5)",
+   "counted": "S vysokým znakem v lavici počítaným za `k` nebo `t`: ruka 1 61,3 % z 1572 dvojic, ruka 2 63,1 %, ruka 3 63,3 %. Jen volně stojící `k` a `t`: 63,2 % proti 54,4 (ruce 2 a 3), 63,3 proti 52,2 (ruka 1), 67,4 proti 55,3 (ruka 5).",
+   "agrees": true
+  },
+  {
+   "claim": "Poslední znak slova před (ee mezi e a ee, druh slova držený)",
+   "said": "po y 0,94, n 1,07, l 1,11, r 1,13, o 1,10, s 0,95, d 0,87; slabé",
+   "counted": "0,96, 1,04, 1,04, 1,07, 1,10, 1,06, 0,96; druh slova beru jako slovo s během staženým na jedno `e`. Rozsah 0,96 až 1,10; u `-s` mi vychází opačný směr než hlášení.",
+   "agrees": true
+  }
+ ],
+ "not_reached": [
+  "První hypotéza, „4 jasné a 2 slabé dvojice slov se společným jádrem napříč řadami“: je to soud okem; spočítala jsem jen společné znaky v řadě po stanicích (2, 1, 4, 1, 4, 1).",
+  "Tabulka z textu, shoda čárek po odstavcích (64,9 proti 62,9 a 59,6 proti 60,6): počítala jsem jen shodu v řádku.",
+  "Tabulka z textu: „ee po ch, sh proti aiin +0,18“ zvlášť a přesný počet archů ruky 1 (hlášení 16, já 19 při dolní hranici 10 tvarů).",
+  "Vyzkoušená čtení: „první slovo po značkách má nejvíc obloučků svého úseku v 5 úsecích z 9“ a „místo značky v řadě jako počet“; délky úseků prvního prstence (2 1 1 3 1 4 6 3 5 2 2) a „počet znaků čtvrtého prstence pod slovem“ jsem jen porovnala s položkami kola a s tabulkou pokusu 20.",
+  "Čísla dřívějších hledačů, která hlášení cituje (20 slov z 55; 6 z 31 a 0 ze 4).",
+  "Pátá hypotéza: „list drží f a p po odstavcích (pokus 9)“; pokus 9 jsem nečetla. Spočítala jsem jen `k` proti `t` po odstavcích listu: `t` má 18 %, 17 %, 22 %, 22 % a v pátém odstavci 43 % (24 z 56).",
+  "Vysoké znaky prvního prstence na skenu: prohlédla jsem `okey`, `otey`, `okeey` a značku `k`; zbylých deset slov ze čtrnácti, která hlášení jmenuje, ne.",
+  "Obrázky prvního agenta (`pocty_schody.jpg`, `pocty_poloha_064.jpg`, `zoom_*.jpg` a další) jsem neotvírala; dívala jsem se na vlastní výřezy ze skenu.",
+  "Z nevysvětlených bodů hlášení jsem ověřila jen: `okey` a `okeey` 181,5° od sebe; `otey` 4krát a `oteey` 13krát u ruky 1 v odstavcích; značka `ar` na paprsku s `aiin` a `k`; značky před slovy obou řad. Ostatní ne."
+ ],
+ "scan_observations": [
+  "Třetí prstenec, slovo, které přepis čte `kedar` (207 až 220°): vysoký znak má smyčku vlevo a háček vpravo, stejně jako v `tchor` (182 až 196°) a `otey` (317 až 326°) téhož prstence; `dkedar` (49 až 64°) a `okeeod` (8 až 20°) mají rovnou levou nohu a jednu smyčku vpravo. Čtu `tedar`, stejně jako hlášení. Výřezy `cuts/r3_kedar.jpg`, `cuts/r3_tchor.jpg`, `cuts/r3_otey.jpg`, `cuts/r3_dkedar.jpg`.",
+  "Třetí prstenec, `eeety` (131 až 142°): před vysokým znakem stojí tři obloučky (dva tmavé u sebe, třetí menší těsně u nohy znaku) a před nimi čtvrtý, bledý. Výřez `cuts/r3_eeety_zoom.jpg`.",
+  "Třetí prstenec, `lkeeol` (32 až 46°): za `k` vidím dva obloučky, velký a menší; ten druhý má nahoře zdvojený tah. Třetí oblouček nevidím, při téhle velikosti ho vyloučit neumím. Výřez `cuts/r3_lkeeol_zoom.jpg`.",
+  "Třetí prstenec: `ofchey` má za `f` oblouček s vodorovným tahem k druhému, pak oblouček a `y`; `shes` lavici s háčkem, oblouček a `s`; `chedaiin` lavici, oblouček a `d`; `tchor` lavici s tahem; `okeeod` po `k` dva volné obloučky. Výřezy `cuts/r3_ofchey_shes.jpg`, `cuts/r3_chedaiin.jpg`, `cuts/r3_okeeod.jpg`.",
+  "Třetí prstenec, značka před `kedar` (199 až 203°): dva obloučky spojené tahem a krátká čárka nad pravým; bledá. Výřez `cuts/r3_sh_mark.jpg`.",
+  "Nad znakem 171 řady stojí v prvním prstenci: v první kopii `okey` (vysoký znak s jednou smyčkou), ve druhé konec `daiir` a `otey` (dvě smyčky), ve třetí značka `r` nad levou půlkou znaku a začátek `okeey` nad jeho pravým krajem (vysoký znak `okeey` stojí až za znakem), ve čtvrté značky `o` a `k`, obě nad znakem. Výřezy `cuts/outer_171_copy1.jpg` až `cuts/outer_171_copy4.jpg`.",
+  "List f66r, znak sloupce u řádku 60 (přepis `air`): `a`, dvě čárky a koncový tah, který se oblým obloukem vrací doleva nad čárky. Stejně končí `n` ve slově `daiin` řádku 62 a `n` ve `chedaiin` na kole. Podle tvaru spíš `ain` než `air`; rozhodnout to z výřezu neumím. Výřez `cuts/f66r_sign_line_60.jpg`.",
+  "List f66r, řádky 58 až 62: v každém stojí jedno `aiir` a za ním jeden tvar s `ar` (`dar`, `dard`, `kardy`, `lkar`, `akar`). Výřez `cuts/f66r_lines_57_62.jpg`."
+ ],
+ "files": [
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/wheel_common.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/a_ring3_series.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/a_ring3_series_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/b_text_steps.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/b_text_steps_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/b_text_steps_deals_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/c_two_places.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/c_two_places_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/c_over_the_sign.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/c_over_the_sign_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/d_text_table.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/d_text_table_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/e_ledgers.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/e_ledgers_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/f_variants.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/f_variants_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/g_more_text.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/g_more_text_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/h_more_wheel.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/h_more_wheel_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/i_by_hand.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/i_by_hand_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/j_rest.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/j_rest_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/k_small.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/k_small_run.txt",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cut_scan.py",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_kedar.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_tchor.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_otey.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_dkedar.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_okeeod.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_lkeeol_zoom.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_eeety_zoom.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_ofchey_shes.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_chedaiin.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_sh_mark.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_first_series.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/r3_second_series.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/outer_171_copy1.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/outer_171_copy2.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/outer_171_copy3.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/outer_171_copy4.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/f66r_sign_line_60.jpg",
+  "/tmp/claude-1000/-home-bystrousak-media-syncthing-syncthing-public-tmp-voynich/376a1663-2818-44cb-9566-241658a5081e/scratchpad/navod_prepocet/pocty/cuts/f66r_lines_57_62.jpg"
+ ]
+}

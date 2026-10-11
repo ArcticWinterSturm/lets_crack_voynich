@@ -1,0 +1,99 @@
+=== lines that begin with p or f and do not open a paragraph ===
+  hand 1 f6r.3   other sign -     8 words  foeear       ... dam          CLOSED   line before: 8 words, ends chotols, other
+  hand 2 f26v.3   other sign L:p  12 words  pchdar       ... g            CLOSED   line before: 12 words, ends chedy, other
+  hand 2 f26v.7   other sign L:p  10 words  pchedy       ... sheey        open     line before: 12 words, ends yteedy, other
+  hand 2 f33r.5   other sign L:p  13 words  pair         ... otam         CLOSED   line before: 13 words, ends s, other
+  hand 2 f39v.12  other sign L:p   9 words  paiin        ... ockhy        open     line before: 9 words, ends dy, other
+  hand 2 f40v.19  last  sign L:p   4 words  pchedy       ... arody        open     line before: 8 words, ends okary, other
+  hand 5 f41r.7   other sign -     9 words  parchdy      ... qokedy       open     line before: 9 words, ends shedy, first
+  hand 1 f42r.15  last  sign L:p   3 words  pchody       ... dodaiin      open     line before: 7 words, ends dam, other
+  hand 2 f50v.3   other sign L:p   9 words  pochedy      ... okal         open     line before: 10 words, ends okain, other
+  hand 3 f58v.5   other sign -    10 words  faiir        ... okaly        CLOSED   line before: 12 words, ends okal, other
+  hand 3 f58v.32  other sign L:p  10 words  psheey       ... olchedy      open     line before: 10 words, ends oetalchg, other
+  hand 2 f75r.6   other sign -     8 words  pcheykeeor   ... qoky         open     line before: 10 words, ends qoky, other
+  hand 2 f75r.7   other sign L:p   9 words  pchedy       ... qoky         open     line before: 8 words, ends qoky, other
+  hand 2 f75r.13  other sign L:p   8 words  pchedy       ... olshedy      open     line before: 11 words, ends qoky, other
+  hand 2 f75r.17  other sign L:p   9 words  pchedar      ... qokam        CLOSED   line before: 9 words, ends chedy, other
+  hand 2 f75r.23  other sign L:p   7 words  pchey        ... chedyqokam   CLOSED   line before: 9 words, ends sar, other
+  hand 2 f75v.49  last  sign L:p   6 words  por          ... olchedy      open     line before: 12 words, ends daiin, other
+  hand 2 f76r.50  last  sign L:p   9 words  pchedy       ... rory         CLOSED   line before: 12 words, ends loral, other
+  hand 2 f79r.38  last  sign L:p   4 words  pol          ... qokeey       open     line before: 8 words, ends dain, other
+  hand 2 f80r.18  other sign L:p  11 words  paiin        ... olkam        CLOSED   line before: 13 words, ends da?, other
+  hand 2 f80v.37  last  sign -     4 words  polshdy      ... ololchey     open     line before: 10 words, ends lchy, other
+  hand 2 f80v.42  other sign L:p  11 words  pol          ... al           open     line before: 10 words, ends qokal, other
+  hand 2 f81r.8   other sign L:p   6 words  pchedy       ... oly          CLOSED   line before: 5 words, ends okain, other
+  hand 2 f81r.24  other sign L:p   7 words  par          ... oly          CLOSED   line before: 6 words, ends lchey, other
+  hand 2 f81r.26  other sign L:p   7 words  pchedy       ... qcthdys      open     line before: 8 words, ends dy, other
+  hand 2 f82r.18  other sign -    12 words  polched      ... ory          CLOSED   line before: 8 words, ends ralchey, other
+  hand 2 f82r.27  other sign L:p   8 words  pchedy       ... lochedy      open     line before: 9 words, ends okey, other
+  hand 2 f82v.30  other sign L:p  10 words  pol          ... aindar       open     line before: 8 words, ends qotar, other
+  hand 2 f82v.38  last  sign L:p   4 words  pcheol       ... sholdy       open     line before: 10 words, ends olkeeyr, other
+  hand 2 f83r.8   last  sign L:p   6 words  pchedal      ... chary        CLOSED   line before: 10 words, ends qoteedy, other
+  hand 2 f84r.24  other sign L:p  12 words  pol          ... qokaiin      open     line before: 14 words, ends or, other
+  hand 2 f84r.25  other sign L:p  12 words  pchedy       ... ram          CLOSED   line before: 12 words, ends qokaiin, other
+  hand 2 f86v6.17  other sign L:p  13 words  par          ... am           CLOSED   line before: 10 words, ends okaiin, other
+  hand 2 f86v6.19  last  sign L:p   7 words  pol          ... cholkar      open     line before: 11 words, ends qotardam, other
+  hand 2 f86v6.38  other sign L:p  10 words  poiin        ... oltam        CLOSED   line before: 11 words, ends lo, other
+  hand 2 f86v6.45  last  sign L:p   8 words  paiin        ... aiodam       CLOSED   line before: 10 words, ends ykedy, other
+  hand 2 f86v5.27  other sign L:p  11 words  pchor        ... om           CLOSED   line before: 11 words, ends shey, first
+  hand 1 f90v2.2   other sign -    11 words  podchey      ... sam          CLOSED   line before: 8 words, ends sheas, first
+  hand 3 f94r.7   other sign L:p  10 words  pchedar      ... am           CLOSED   line before: 10 words, ends qof, other
+  hand 3 f95r2.9   last  sign L:p   7 words  poiin        ... olky         open     line before: 9 words, ends chctham, other
+  hand 3 f107v.6   other sign L:p  11 words  paiin        ... qokaldy      open     line before: 11 words, ends aiiil, first
+  hand 3 f108v.28  other sign L:p  14 words  paror        ... al           open     line before: 13 words, ends okalam, other
+  hand 3 f112v.25  other sign L:p  11 words  pchdaiin     ... qokeey       open     line before: 9 words, ends cheedy, other
+  hand 3 f112v.35  last  sign L:p   6 words  pched        ... checkhy      open     line before: 8 words, ends chdam, other
+  hand 3 f116r.19  other sign -    13 words  porchey      ... dain         open     line before: 14 words, ends y, first
+  hand 3 f116r.37  other sign -    13 words  pairain      ... sham         CLOSED   line before: 12 words, ends ain, other
+
+=== closed as REPORT: dealt inside the page and the place in the paragraph, 5000 deals ===
+  hands 1   first glyph p or f, not a first line           2 of   3; dealt mean   1.1; as many or more in 1255 of 5000; as few or fewer in 5000
+  hands 1   sign p taken off a line (L:p)                  0 of   1; dealt mean   0.0; as many or more in 5000 of 5000; as few or fewer in 5000
+  hands 1   first glyph y                                 40 of 215; dealt mean  46.4; as many or more in 4648 of 5000; as few or fewer in  527
+  hands 1   sign y taken off a line (L:y)                 24 of 108; dealt mean  26.2; as many or more in 3855 of 5000; as few or fewer in 1613
+  hands 1   first glyph y or p or f, not a first line     42 of 215; dealt mean  46.7; as many or more in 4359 of 5000; as few or fewer in  895
+  hands 1   first glyph p or f, first line                11 of  90; dealt mean  13.5; as many or more in 4599 of 5000; as few or fewer in  897
+  hands 2   first glyph p or f, not a first line          15 of  32; dealt mean   7.6; as many or more in    5 of 5000; as few or fewer in 4999
+  hands 2   sign p taken off a line (L:p)                 14 of  29; dealt mean   7.2; as many or more in   12 of 5000; as few or fewer in 4996
+  hands 2   first glyph y                                 40 of 146; dealt mean  44.7; as many or more in 4346 of 5000; as few or fewer in  919
+  hands 2   sign y taken off a line (L:y)                  8 of  42; dealt mean  11.6; as many or more in 4755 of 5000; as few or fewer in  549
+  hands 2   first glyph y or p or f, not a first line     55 of 178; dealt mean  52.5; as many or more in 1716 of 5000; as few or fewer in 3616
+  hands 2   first glyph p or f, first line                26 of  90; dealt mean  24.7; as many or more in 1812 of 5000; as few or fewer in 3973
+  hands 3   first glyph p or f, not a first line           3 of  10; dealt mean   4.0; as many or more in 4345 of 5000; as few or fewer in 1745
+  hands 3   sign p taken off a line (L:p)                  1 of   7; dealt mean   2.2; as many or more in 4724 of 5000; as few or fewer in 1439
+  hands 3   first glyph y                                 71 of 197; dealt mean  58.6; as many or more in   56 of 5000; as few or fewer in 4968
+  hands 3   sign y taken off a line (L:y)                 23 of  78; dealt mean  20.7; as many or more in 1488 of 5000; as few or fewer in 3953
+  hands 3   first glyph y or p or f, not a first line     71 of 202; dealt mean  60.8; as many or more in  194 of 5000; as few or fewer in 4882
+  hands 3   first glyph p or f, first line                55 of 168; dealt mean  61.0; as many or more in 4775 of 5000; as few or fewer in  360
+  hands 123 first glyph p or f, not a first line          20 of  45; dealt mean  12.7; as many or more in   29 of 5000; as few or fewer in 4994
+  hands 123 sign p taken off a line (L:p)                 15 of  37; dealt mean   9.4; as many or more in  107 of 5000; as few or fewer in 4963
+  hands 123 first glyph y                                151 of 558; dealt mean 149.9; as many or more in 2370 of 5000; as few or fewer in 2865
+  hands 123 sign y taken off a line (L:y)                 55 of 228; dealt mean  58.5; as many or more in 3817 of 5000; as few or fewer in 1483
+  hands 123 first glyph y or p or f, not a first line    168 of 595; dealt mean 160.0; as many or more in  953 of 5000; as few or fewer in 4196
+  hands 123 first glyph p or f, first line                92 of 348; dealt mean  99.2; as many or more in 4694 of 5000; as few or fewer in  471
+
+=== closed as PROJECT: dealt inside the page and the place in the paragraph, 5000 deals ===
+  hands 1   first glyph p or f, not a first line           2 of   3; dealt mean   0.8; as many or more in  641 of 5000; as few or fewer in 5000
+  hands 1   sign p taken off a line (L:p)                  0 of   1; dealt mean   0.0; as many or more in 5000 of 5000; as few or fewer in 5000
+  hands 1   first glyph y                                 34 of 215; dealt mean  37.8; as many or more in 4197 of 5000; as few or fewer in 1163
+  hands 1   sign y taken off a line (L:y)                 22 of 108; dealt mean  21.8; as many or more in 2653 of 5000; as few or fewer in 2906
+  hands 1   first glyph y or p or f, not a first line     36 of 215; dealt mean  37.9; as many or more in 3570 of 5000; as few or fewer in 1863
+  hands 1   first glyph p or f, first line                10 of  90; dealt mean  11.0; as many or more in 3858 of 5000; as few or fewer in 2072
+  hands 2   first glyph p or f, not a first line          14 of  32; dealt mean   7.0; as many or more in   16 of 5000; as few or fewer in 4995
+  hands 2   sign p taken off a line (L:p)                 13 of  29; dealt mean   6.8; as many or more in   18 of 5000; as few or fewer in 4996
+  hands 2   first glyph y                                 38 of 146; dealt mean  40.7; as many or more in 3826 of 5000; as few or fewer in 1577
+  hands 2   sign y taken off a line (L:y)                  7 of  42; dealt mean  10.9; as many or more in 4817 of 5000; as few or fewer in  433
+  hands 2   first glyph y or p or f, not a first line     52 of 178; dealt mean  48.0; as many or more in 1183 of 5000; as few or fewer in 4115
+  hands 2   first glyph p or f, first line                21 of  90; dealt mean  21.1; as many or more in 3113 of 5000; as few or fewer in 2846
+  hands 3   first glyph p or f, not a first line           3 of  10; dealt mean   3.6; as many or more in 3997 of 5000; as few or fewer in 2321
+  hands 3   sign p taken off a line (L:p)                  1 of   7; dealt mean   2.0; as many or more in 4635 of 5000; as few or fewer in 1650
+  hands 3   first glyph y                                 65 of 197; dealt mean  54.5; as many or more in  132 of 5000; as few or fewer in 4916
+  hands 3   sign y taken off a line (L:y)                 21 of  78; dealt mean  19.0; as many or more in 1590 of 5000; as few or fewer in 3886
+  hands 3   first glyph y or p or f, not a first line     65 of 202; dealt mean  56.4; as many or more in  274 of 5000; as few or fewer in 4814
+  hands 3   first glyph p or f, first line                55 of 168; dealt mean  59.9; as many or more in 4582 of 5000; as few or fewer in  643
+  hands 123 first glyph p or f, not a first line          19 of  45; dealt mean  11.6; as many or more in   25 of 5000; as few or fewer in 4989
+  hands 123 sign p taken off a line (L:p)                 14 of  37; dealt mean   8.7; as many or more in  118 of 5000; as few or fewer in 4961
+  hands 123 first glyph y                                137 of 558; dealt mean 133.1; as many or more in 1691 of 5000; as few or fewer in 3516
+  hands 123 sign y taken off a line (L:y)                 50 of 228; dealt mean  51.9; as many or more in 3297 of 5000; as few or fewer in 2029
+  hands 123 first glyph y or p or f, not a first line    153 of 595; dealt mean 141.9; as many or more in  492 of 5000; as few or fewer in 4605
+  hands 123 first glyph p or f, first line                86 of 348; dealt mean  92.1; as many or more in 4552 of 5000; as few or fewer in  633

@@ -1,0 +1,261 @@
+# form: raw
+## tall sign inside a bench counted as 0 curves
+  hand 1: words 10481, pairs 9004, one down 747 (8.3%), one up 591 (6.6%)
+  hand 2: words 10806, pairs 9578, one down 987 (10.3%), one up 720 (7.5%)
+  hand 3: words 11703, pairs 10517, one down 1167 (11.1%), one up 869 (8.3%)
+  hand 4: words 540, pairs 440, one down 42 (9.5%), one up 43 (9.8%)
+  hand 5: words 873, pairs 779, one down 116 (14.9%), one up 98 (12.6%)
+  hands 2+3: pairs 20095
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.05    0.59    0.85    1.16    1.14   8615
+             1     0.90    1.97    0.96    0.92    0.87   1551
+             2     0.98    1.08    1.20    0.83    0.92   4313
+             3     0.96    1.31    1.09    0.92    0.84   4290
+            4+     0.99    1.28    1.10    0.83    0.99   1326
+## tall sign inside a bench counted as 2 curves
+  hand 1: words 10481, pairs 9004, one down 696 (7.7%), one up 573 (6.4%)
+  hand 2: words 10806, pairs 9578, one down 962 (10.0%), one up 661 (6.9%)
+  hand 3: words 11703, pairs 10517, one down 1134 (10.8%), one up 846 (8.0%)
+  hand 4: words 540, pairs 440, one down 39 (8.9%), one up 44 (10.0%)
+  hand 5: words 873, pairs 779, one down 107 (13.7%), one up 100 (12.8%)
+  hands 2+3: pairs 20095
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.05    0.56    0.81    1.15    1.20   8510
+             1     0.90    2.07    0.96    0.90    0.92   1459
+             2     0.97    1.11    1.20    0.86    0.92   4054
+             3     0.95    1.30    1.16    0.95    0.78   4148
+            4+     1.02    1.23    1.12    0.82    0.83   1924
+
+# form: as written
+## tall sign inside a bench counted as 0 curves
+  hand 1: words 10584, pairs 9107, one down 752 (8.3%), one up 600 (6.6%)
+  hand 2: words 10847, pairs 9619, one down 988 (10.3%), one up 721 (7.5%)
+  hand 3: words 11765, pairs 10579, one down 1175 (11.1%), one up 867 (8.2%)
+  hand 4: words 544, pairs 444, one down 42 (9.5%), one up 43 (9.7%)
+  hand 5: words 874, pairs 780, one down 116 (14.9%), one up 98 (12.6%)
+  hands 2+3: pairs 20198
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.05    0.59    0.85    1.16    1.14   8679
+             1     0.90    2.00    0.95    0.93    0.87   1562
+             2     0.98    1.08    1.20    0.84    0.93   4329
+             3     0.96    1.31    1.09    0.92    0.84   4299
+            4+     0.99    1.28    1.10    0.82    1.00   1329
+## tall sign inside a bench counted as 2 curves
+  hand 1: words 10584, pairs 9107, one down 699 (7.7%), one up 581 (6.4%)
+  hand 2: words 10847, pairs 9619, one down 961 (10.0%), one up 663 (6.9%)
+  hand 3: words 11765, pairs 10579, one down 1143 (10.8%), one up 842 (8.0%)
+  hand 4: words 544, pairs 444, one down 39 (8.8%), one up 44 (9.9%)
+  hand 5: words 874, pairs 780, one down 107 (13.7%), one up 100 (12.8%)
+  hands 2+3: pairs 20198
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.05    0.56    0.81    1.15    1.19   8574
+             1     0.90    2.10    0.95    0.91    0.92   1470
+             2     0.97    1.12    1.21    0.86    0.92   4069
+             3     0.95    1.30    1.15    0.95    0.78   4157
+            4+     1.02    1.22    1.12    0.82    0.84   1928
+
+# form: without noise
+## tall sign inside a bench counted as 0 curves
+  hand 1: words 10246, pairs 8770, one down 716 (8.2%), one up 583 (6.6%)
+  hand 2: words 10711, pairs 9483, one down 973 (10.3%), one up 704 (7.4%)
+  hand 3: words 11591, pairs 10405, one down 1161 (11.2%), one up 862 (8.3%)
+  hand 4: words 525, pairs 425, one down 40 (9.4%), one up 41 (9.6%)
+  hand 5: words 859, pairs 765, one down 113 (14.8%), one up 98 (12.8%)
+  hands 2+3: pairs 19888
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.05    0.59    0.85    1.16    1.15   8523
+             1     0.91    1.99    0.94    0.92    0.87   1531
+             2     0.98    1.08    1.20    0.84    0.91   4253
+             3     0.96    1.30    1.09    0.92    0.84   4268
+            4+     0.99    1.26    1.11    0.83    0.98   1313
+## tall sign inside a bench counted as 2 curves
+  hand 1: words 10246, pairs 8770, one down 669 (7.6%), one up 569 (6.5%)
+  hand 2: words 10711, pairs 9483, one down 950 (10.0%), one up 644 (6.8%)
+  hand 3: words 11591, pairs 10405, one down 1125 (10.8%), one up 838 (8.1%)
+  hand 4: words 525, pairs 425, one down 39 (9.2%), one up 40 (9.4%)
+  hand 5: words 859, pairs 765, one down 105 (13.7%), one up 98 (12.8%)
+  hands 2+3: pairs 19888
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.05    0.56    0.81    1.15    1.20   8429
+             1     0.91    2.09    0.94    0.90    0.93   1441
+             2     0.97    1.11    1.21    0.86    0.91   4007
+             3     0.95    1.30    1.16    0.95    0.78   4126
+            4+     1.02    1.25    1.12    0.82    0.83   1885
+
+# form: without letters
+## tall sign inside a bench counted as 0 curves
+  hand 1: words 10246, pairs 8770, one down 716 (8.2%), one up 583 (6.6%)
+  hand 2: words 10711, pairs 9483, one down 973 (10.3%), one up 704 (7.4%)
+  hand 3: words 11591, pairs 10405, one down 1161 (11.2%), one up 862 (8.3%)
+  hand 4: words 525, pairs 425, one down 40 (9.4%), one up 41 (9.6%)
+  hand 5: words 859, pairs 765, one down 113 (14.8%), one up 98 (12.8%)
+  hands 2+3: pairs 19888
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.05    0.59    0.85    1.16    1.15   8523
+             1     0.91    1.99    0.94    0.92    0.87   1531
+             2     0.98    1.08    1.20    0.84    0.91   4253
+             3     0.96    1.30    1.09    0.92    0.84   4268
+            4+     0.99    1.26    1.11    0.83    0.98   1313
+## tall sign inside a bench counted as 2 curves
+  hand 1: words 10246, pairs 8770, one down 669 (7.6%), one up 569 (6.5%)
+  hand 2: words 10711, pairs 9483, one down 950 (10.0%), one up 644 (6.8%)
+  hand 3: words 11591, pairs 10405, one down 1125 (10.8%), one up 838 (8.1%)
+  hand 4: words 525, pairs 425, one down 39 (9.2%), one up 40 (9.4%)
+  hand 5: words 859, pairs 765, one down 105 (13.7%), one up 98 (12.8%)
+  hands 2+3: pairs 19888
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.05    0.56    0.81    1.15    1.20   8429
+             1     0.91    2.09    0.94    0.90    0.93   1441
+             2     0.97    1.11    1.21    0.86    0.91   4007
+             3     0.95    1.30    1.16    0.95    0.78   4126
+            4+     1.02    1.25    1.12    0.82    0.83   1885
+
+# form: careful
+## tall sign inside a bench counted as 0 curves
+  hand 1: words 11630, pairs 10154, one down 748 (7.4%), one up 592 (5.8%)
+  hand 2: words 12693, pairs 11465, one down 992 (8.7%), one up 643 (5.6%)
+  hand 3: words 14160, pairs 12974, one down 1107 (8.5%), one up 815 (6.3%)
+  hand 4: words 618, pairs 518, one down 43 (8.3%), one up 45 (8.7%)
+  hand 5: words 989, pairs 895, one down 120 (13.4%), one up 103 (11.5%)
+  hands 2+3: pairs 24439
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     0.97    0.66    0.92    1.24    1.22   12770
+             1     0.95    2.13    0.92    0.85    0.83   1578
+             2     1.04    1.13    1.18    0.70    0.75   4488
+             3     1.05    1.38    1.05    0.74    0.70   4436
+            4+     1.03    1.22    1.13    0.74    0.86   1167
+## tall sign inside a bench counted as 2 curves
+  hand 1: words 11630, pairs 10154, one down 688 (6.8%), one up 573 (5.6%)
+  hand 2: words 12693, pairs 11465, one down 1002 (8.7%), one up 586 (5.1%)
+  hand 3: words 14160, pairs 12974, one down 1089 (8.4%), one up 793 (6.1%)
+  hand 4: words 618, pairs 518, one down 45 (8.7%), one up 42 (8.1%)
+  hand 5: words 989, pairs 895, one down 114 (12.7%), one up 106 (11.8%)
+  hands 2+3: pairs 24439
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     0.98    0.64    0.88    1.24    1.22   12621
+             1     0.96    2.22    0.89    0.83    0.91   1481
+             2     1.04    1.16    1.19    0.71    0.81   4308
+             3     1.02    1.37    1.16    0.77    0.66   4343
+            4+     1.05    1.23    1.10    0.71    0.83   1686
+
+# form: loose
+## tall sign inside a bench counted as 0 curves
+  hand 1: words 12153, pairs 10677, one down 786 (7.4%), one up 631 (5.9%)
+  hand 2: words 13126, pairs 11898, one down 1052 (8.8%), one up 703 (5.9%)
+  hand 3: words 14774, pairs 13588, one down 1174 (8.6%), one up 886 (6.5%)
+  hand 4: words 671, pairs 571, one down 53 (9.3%), one up 59 (10.3%)
+  hand 5: words 1093, pairs 999, one down 127 (12.7%), one up 120 (12.0%)
+  hands 2+3: pairs 25486
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     0.96    0.65    0.94    1.26    1.34   13413
+             1     0.92    2.03    1.03    0.84    0.69   1848
+             2     1.03    1.19    1.17    0.69    0.68   4743
+             3     1.08    1.38    0.98    0.69    0.56   4496
+            4+     1.10    1.17    1.06    0.62    0.53   986
+## tall sign inside a bench counted as 2 curves
+  hand 1: words 12153, pairs 10677, one down 739 (6.9%), one up 616 (5.8%)
+  hand 2: words 13126, pairs 11898, one down 1128 (9.5%), one up 656 (5.5%)
+  hand 3: words 14774, pairs 13588, one down 1211 (8.9%), one up 861 (6.3%)
+  hand 4: words 671, pairs 571, one down 54 (9.5%), one up 57 (10.0%)
+  hand 5: words 1093, pairs 999, one down 123 (12.3%), one up 121 (12.1%)
+  hands 2+3: pairs 25486
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     0.98    0.64    0.88    1.26    1.30   13148
+             1     0.94    2.11    0.99    0.83    0.82   1710
+             2     1.04    1.24    1.16    0.69    0.76   4686
+             3     1.02    1.34    1.18    0.75    0.57   4556
+            4+     1.11    1.11    1.06    0.67    0.55   1386
+
+# form: standing
+## tall sign inside a bench counted as 0 curves
+  hand 1: words 11497, pairs 10021, one down 775 (7.7%), one up 588 (5.9%)
+  hand 2: words 11849, pairs 10621, one down 1005 (9.5%), one up 701 (6.6%)
+  hand 3: words 13236, pairs 12050, one down 1198 (9.9%), one up 852 (7.1%)
+  hand 4: words 618, pairs 518, one down 46 (8.9%), one up 46 (8.9%)
+  hand 5: words 987, pairs 893, one down 124 (13.9%), one up 102 (11.4%)
+  hands 2+3: pairs 22671
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.02    0.59    0.88    1.16    1.25   10914
+             1     0.91    2.06    0.94    0.95    0.74   1628
+             2     0.99    1.17    1.21    0.79    0.79   4536
+             3     0.98    1.39    1.07    0.89    0.74   4470
+            4+     1.04    1.22    1.10    0.74    0.82   1123
+## tall sign inside a bench counted as 2 curves
+  hand 1: words 11497, pairs 10021, one down 719 (7.2%), one up 560 (5.6%)
+  hand 2: words 11849, pairs 10621, one down 986 (9.3%), one up 642 (6.0%)
+  hand 3: words 13236, pairs 12050, one down 1165 (9.7%), one up 836 (6.9%)
+  hand 4: words 618, pairs 518, one down 45 (8.7%), one up 45 (8.7%)
+  hand 5: words 987, pairs 893, one down 117 (13.1%), one up 102 (11.4%)
+  hands 2+3: pairs 22671
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.02    0.57    0.85    1.15    1.24   10796
+             1     0.92    2.18    0.93    0.93    0.83   1516
+             2     0.99    1.20    1.21    0.81    0.85   4320
+             3     0.96    1.35    1.14    0.94    0.72   4365
+            4+     1.06    1.25    1.10    0.76    0.73   1674
+
+# form: bucket
+## tall sign inside a bench counted as 0 curves
+  hand 1: words 10330, pairs 8854, one down 772 (8.7%), one up 629 (7.1%)
+  hand 2: words 10633, pairs 9405, one down 998 (10.6%), one up 731 (7.8%)
+  hand 3: words 11856, pairs 10670, one down 1230 (11.5%), one up 882 (8.3%)
+  hand 4: words 537, pairs 437, one down 46 (10.5%), one up 46 (10.5%)
+  hand 5: words 899, pairs 805, one down 122 (15.2%), one up 102 (12.7%)
+  hands 2+3: pairs 20075
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.02    0.57    0.90    1.18    1.25   8374
+             1     0.91    1.98    0.92    0.94    0.82   1621
+             2     1.00    1.11    1.16    0.82    0.83   4509
+             3     0.99    1.30    1.04    0.92    0.80   4450
+            4+     1.04    1.19    1.06    0.79    0.88   1121
+## tall sign inside a bench counted as 2 curves
+  hand 1: words 10330, pairs 8854, one down 738 (8.3%), one up 606 (6.8%)
+  hand 2: words 10633, pairs 9405, one down 975 (10.4%), one up 674 (7.2%)
+  hand 3: words 11856, pairs 10670, one down 1199 (11.2%), one up 862 (8.1%)
+  hand 4: words 537, pairs 437, one down 45 (10.3%), one up 45 (10.3%)
+  hand 5: words 899, pairs 805, one down 113 (14.0%), one up 102 (12.7%)
+  hands 2+3: pairs 20075
+  count after count, hands 2+3 (times more often than after any word):
+    after\next        0       1       2       3      4+   pairs
+             0     1.02    0.54    0.86    1.16    1.28   8256
+             1     0.91    2.09    0.92    0.92    0.88   1509
+             2     0.99    1.15    1.17    0.84    0.85   4293
+             3     0.97    1.27    1.10    0.96    0.75   4346
+            4+     1.07    1.19    1.06    0.80    0.74   1671
+
+# deals, form raw, tall sign inside a bench counted as 0
+  hand 1: one down 747, one up 591; three neighbours down 87, up 42; strict rule fits 50.9%
+    line   one down   691.2, one up   687.5 (deals with as few ups as the text: 0 of 200); three down   75.6, up   75.1; strict rule 50.0%
+    seam   one down   735.5, one up   676.2 (deals with as few ups as the text: 0 of 200); three down   92.2, up   62.1; strict rule 49.4%
+    place  one down   765.9, one up   722.5 (deals with as few ups as the text: 0 of 200); three down   95.9, up   75.0; strict rule 50.0%
+    both   one down   745.9, one up   631.3 (deals with as few ups as the text: 0 of 200); three down   85.8, up   53.1; strict rule 50.2%
+  hand 2: one down 987, one up 720; three neighbours down 124, up 68; strict rule fits 55.6%
+    line   one down   915.6, one up   918.7 (deals with as few ups as the text: 0 of 200); three down   90.7, up   92.4; strict rule 54.9%
+    seam   one down   983.7, one up   813.8 (deals with as few ups as the text: 0 of 200); three down  117.5, up   77.0; strict rule 54.7%
+    place  one down  1021.3, one up   960.4 (deals with as few ups as the text: 0 of 200); three down  115.5, up   95.9; strict rule 53.8%
+    both   one down  1016.8, one up   774.1 (deals with as few ups as the text: 0 of 200); three down  129.3, up   72.7; strict rule 54.8%
+  hand 3: one down 1167, one up 869; three neighbours down 133, up 64; strict rule fits 54.1%
+    line   one down  1039.8, one up  1044.7 (deals with as few ups as the text: 0 of 200); three down  104.5, up  106.4; strict rule 52.3%
+    seam   one down  1090.1, one up   986.3 (deals with as few ups as the text: 0 of 200); three down  122.4, up   94.7; strict rule 52.0%
+    place  one down  1131.1, one up  1065.5 (deals with as few ups as the text: 0 of 200); three down  131.8, up  110.5; strict rule 51.3%
+    both   one down  1161.2, one up   934.5 (deals with as few ups as the text: 1 of 200); three down  141.8, up   85.6; strict rule 52.5%
+  hand 5: one down 116, one up 98; three neighbours down 21, up 11; strict rule fits 52.4%
+    line   one down   103.1, one up   103.2 (deals with as few ups as the text: 54 of 200); three down   12.4, up   12.6; strict rule 50.1%
+    seam   one down   109.3, one up   100.5 (deals with as few ups as the text: 79 of 200); three down   16.0, up   12.6; strict rule 51.4%
+    place  one down   107.4, one up   104.4 (deals with as few ups as the text: 49 of 200); three down   14.2, up   11.4; strict rule 48.7%
+    both   one down   110.7, one up   101.4 (deals with as few ups as the text: 63 of 200); three down   15.3, up    9.8; strict rule 50.9%

@@ -1,0 +1,9 @@
+## after none: pairs (word with no curve, word with three and more)
+  hand 1: 696 pairs, 1.08 times the share after any word; seam and place kept: mean 669.8 pairs (1.04 times), as many or more in 0 of 100 deals
+  hand 2: 1486 pairs, 1.23 times the share after any word; seam and place kept: mean 1454.9 pairs (1.20 times), as many or more in 0 of 100 deals
+  hand 3: 1323 pairs, 1.10 times the share after any word; seam and place kept: mean 1285.2 pairs (1.07 times), as many or more in 0 of 100 deals
+  hand 5: 78 pairs, 0.95 times the share after any word; seam and place kept: mean 75.7 pairs (0.92 times), as many or more in 28 of 100 deals
+
+## leaf f66r: words by count of curves {0: 109, 1: 25, 2: 51, 3: 74, 4: 23, 5: 12}; four and more: 35 of 294
+
+## hand 4 outside paragraphs: after t joined 58 of 211; after k joined 80 of 233

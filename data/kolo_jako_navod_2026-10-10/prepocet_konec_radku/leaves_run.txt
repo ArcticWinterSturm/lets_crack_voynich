@@ -1,0 +1,134 @@
+   (f66r: sign o beside fary has no line of its own)
+   (f66r: sign t beside doly has no line of its own)
+== f66r, pairing of the project
+f66r.50 y    sure last okedals    
+f66r.51 o    sure last qokshd     
+f66r.52 s    sure last chckhy     
+f66r.53 sh   sure last ar         
+f66r.54 y    sure last kodary     CLOSED -ry
+f66r.55 d    sure last rotaiin    
+f66r.56 o    sure last sheodaiin  
+f66r.57 f    sure last okyd       
+f66r.58 169  sure last ykol       
+f66r.59 x    sure last dard       
+f66r.60 air  sure last kardy      
+f66r.61 d    sure last okedy      
+f66r.62 sh   sure last daiin      
+f66r.63 y    sure last ofaram     CLOSED -m
+f66r.64 f    sure last cheal      
+f66r.65 f    sure last ry         CLOSED -ry
+f66r.66 y    sure last shes       
+f66r.67 d    open last dair       
+f66r.68 s    open last dor        
+f66r.69 f    open last oly        CLOSED -ly
+f66r.70 c    sure last daly       CLOSED -ly
+f66r.71 172  sure last kechody    
+f66r.72 x    sure last chey       
+f66r.73 o    open last dor        
+f66r.74 195  open last otam       CLOSED -m
+f66r.75 l    open last ol         
+f66r.76 r    open last otchdy     
+f66r.77 t    open last ldy        
+f66r.78 o    open last lodaiin    
+f66r.79 x    open last cphedy     
+f66r.80 p    open last dkar       
+f66r.81 d    sure last shckhar    
+== f49v
+line  1 f49v.2    f    last chcfhhy    
+line  2 f49v.4    o    last ckhy       
+line  3 f49v.6    r    last koddy      
+line  4 f49v.8    y    last dam        CLOSED -m
+line  5 f49v.10   e    last qotchar    
+line  6 f49v.12   140  last choky      
+line  7 f49v.14   k    last dan        
+line  8 f49v.16   s    last dol        
+line  9 f49v.18   p    last dl         
+line 10 f49v.20   o    last dar        
+line 11 f49v.22   192  last choky      
+line 12 f49v.24   y    last chokag     CLOSED -g
+line 13 f49v.26   e    last daiin      
+line 14 f49v.28   140  last chotchy    
+line 15 f49v.30   164  last okchokol   
+line 16 f49v.32   p    last dchog      CLOSED -g
+line 17 f49v.34   o    last choty      
+line 18 f49v.36   192  last chotchody  
+line 19 f49v.38   y    last qokg       CLOSED -g
+line 20 f49v.40   e    last chokchy    
+line 21 f49v.42   140  last daisin     
+line 22 f49v.44   d    last dy         
+line 23 f49v.46   y    last s          
+line 24 f49v.48   e    last d          
+line 25 f49v.50   k    last chokoran   
+line 26 f49v.52   y    last daiin      
+
+-- sure lines of the two leaves (the report)
+last places y c 172  6 of 11   [('f66r.54', 'y', 'kodary'), ('f66r.63', 'y', 'ofaram'), ('f66r.70', 'c', 'daly'), ('f49v.8', 'y', 'dam'), ('f49v.24', 'y', 'chokag'), ('f49v.38', 'y', 'qokg')]
+middle f p           2 of 6   [('f66r.65', 'f', 'ry'), ('f49v.32', 'p', 'dchog')]
+other                0 of 30   []
+exact, 8 closing forms dealt anew among the 47 lines: 6 or more on the 11 lines = 0.0964%; 8 or more on the 17 lines (with f, p) = 0.0077%
+closing forms dealt anew inside each leaf: 6 or more on the last places in 19 of 20000; 8 or more on last places and f, p in 1 of 20000
+   f66r: 21 lines, 4 closing forms, 6 lines with y c 172, 3 with f p
+   f49v: 26 lines, 4 closing forms, 5 lines with y c 172, 3 with f p
+
+-- the same with -ls counted as a closing form
+last places y c 172  7 of 11   [('f66r.50', 'y', 'okedals'), ('f66r.54', 'y', 'kodary'), ('f66r.63', 'y', 'ofaram'), ('f66r.70', 'c', 'daly'), ('f49v.8', 'y', 'dam'), ('f49v.24', 'y', 'chokag'), ('f49v.38', 'y', 'qokg')]
+middle f p           2 of 6   [('f66r.65', 'f', 'ry'), ('f49v.32', 'p', 'dchog')]
+other                0 of 30   []
+
+-- all lines of the two leaves, lower half of f66r by the pairing of the project, 195 as itself
+last places y c 172  6 of 11   [('f66r.54', 'y', 'kodary'), ('f66r.63', 'y', 'ofaram'), ('f66r.70', 'c', 'daly'), ('f49v.8', 'y', 'dam'), ('f49v.24', 'y', 'chokag'), ('f49v.38', 'y', 'qokg')]
+middle f p           3 of 8   [('f66r.65', 'f', 'ry'), ('f66r.69', 'f', 'oly'), ('f49v.32', 'p', 'dchog')]
+other                1 of 39   [('f66r.74', '195', 'otam')]
+
+-- all lines, 195 read as 172
+last places y c 172  7 of 12   [('f66r.54', 'y', 'kodary'), ('f66r.63', 'y', 'ofaram'), ('f66r.70', 'c', 'daly'), ('f66r.74', '172', 'otam'), ('f49v.8', 'y', 'dam'), ('f49v.24', 'y', 'chokag'), ('f49v.38', 'y', 'qokg')]
+middle f p           3 of 8   [('f66r.65', 'f', 'ry'), ('f66r.69', 'f', 'oly'), ('f49v.32', 'p', 'dchog')]
+other                0 of 38   []
+   (f75v.8 sign o has no line of its own: next is another sign)
+
+== f75v: the line right after each single sign
+f75v.3    s    last rom        CLOSED -m
+f75v.5    l    last loly       CLOSED -ly
+f75v.7    l    last otar       
+f75v.10   r    last qoky       
+f75v.12   s    last oly        CLOSED -ly
+
+-- f75v
+last places y c 172  0 of 0   []
+middle f p           0 of 0   []
+other                3 of 5   [('f75v.3', 's', 'rom'), ('f75v.5', 'l', 'loly'), ('f75v.12', 's', 'oly')]
+
+== f76r: the line right after each single sign
+f76r.5    s    last chdam      CLOSED -m
+f76r.8    d    last oldy       
+f76r.11   q    last oty        
+f76r.15   s    last chedy      
+f76r.19   o    last otedyl     
+f76r.23   l    last qokey      
+f76r.28   k    last ytal       
+f76r.32   r    last shy        
+f76r.38   s    last chal       
+
+-- f76r
+last places y c 172  0 of 0   []
+middle f p           0 of 0   []
+other                1 of 9   [('f76r.5', 's', 'chdam')]
+
+== the step of the sign along the row from one line to the next (1 to 8 places on = forward)
+f66r, r as place 4, 192 not on the row: forward 17 of 22 pairs; signs dealt anew reach 17 forward in 83 of 20000
+f66r, 192 as place 12: forward 17 of 22 pairs; signs dealt anew reach 17 forward in 83 of 20000
+f66r, r as place 12: forward 15 of 22 pairs; signs dealt anew reach 15 forward in 701 of 20000
+   f66r column: y o s sh y d o f 169 x air d sh y f f y o d s f c 172 x t o 195 l r t o x p d
+f49v, r as place 4, 192 not on the row: forward 2 of 7 pairs; signs dealt anew reach 2 forward in 17984 of 20000
+f49v, 192 as place 12: forward 4 of 11 pairs; signs dealt anew reach 4 forward in 14524 of 20000
+f49v, r as place 12: forward 2 of 7 pairs; signs dealt anew reach 2 forward in 17945 of 20000
+   f49v column: f o r y e 140 k s p o 192 y e 140 164 p o 192 y e 140 d y e k y
+
+== how often a line of the same hand ends in a closing form at all (paragraph lines of the hand)
+hand 1: 261 of 1477 lines = 17.7%
+hand 2: 294 of 1228 lines = 23.9%
+hand 5: 31 of 94 lines = 33.0%
+f49v: 4 of 26 paragraph lines end in a closing form: ['f49v.8', 'f49v.24', 'f49v.32', 'f49v.38']
+f66r: 6 of 32 paragraph lines end in a closing form: ['f66r.54', 'f66r.63', 'f66r.65', 'f66r.69', 'f66r.70', 'f66r.74']
+f75v: 10 of 37 paragraph lines end in a closing form: ['f75v.1', 'f75v.3', 'f75v.5', 'f75v.12', 'f75v.16', 'f75v.44', 'f75v.57', 'f75v.62', 'f75v.63', 'f75v.66']
+f76r: 6 of 47 paragraph lines end in a closing form: ['f76r.5', 'f76r.9', 'f76r.34', 'f76r.36', 'f76r.42', 'f76r.50']

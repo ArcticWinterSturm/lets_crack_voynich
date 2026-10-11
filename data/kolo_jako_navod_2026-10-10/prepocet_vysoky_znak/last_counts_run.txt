@@ -1,0 +1,114 @@
+# a  lines that hold a word starting with s (not sh) at the second place or later
+  lines 332: t 275 of 946 (29.1 %); the other lines of the page give 293.9
+
+# b  the paragraphs of a hand cut into runs of 15 free signs, one after another
+  hand 1: runs 201, with both kinds 200, two changes round the run or fewer 10
+      by the size of the smaller kind (clean of all): 1: 4 of 4  2: 2 of 7  3: 3 of 22  4: 0 of 21  5: 0 of 45  6: 0 of 49  7: 1 of 52
+      the clean runs: kfkkkkkkkkkptkk  ptpttkkkfkkkktt  kkkkkttfkkkkkkf  kkkkkpttkkkkkkk  kkkkkfkpkkkkkkk  kkkkkfpptkkkkkk  kkkktkkkkkkkkkk  tkkkkkkkkkkkkkk  fkkkkkkktttkkkk  kkfkkkktkkkkkkk
+      runs with 4 or more of each kind: 167, clean 1
+  hand 2: runs 172, with both kinds 172, two changes round the run or fewer 5
+      by the size of the smaller kind (clean of all): 1: 4 of 4  2: 0 of 7  3: 1 of 22  4: 0 of 22  5: 0 of 39  6: 0 of 40  7: 0 of 38
+      the clean runs: ttttptpptttkkkp  ttktptptttttttt  tttppppkttttttt  tttttttttttttkt  ttttttttktttttt
+      runs with 4 or more of each kind: 139, clean 0
+  hand 3: runs 239, with both kinds 239, two changes round the run or fewer 7
+      by the size of the smaller kind (clean of all): 1: 3 of 3  2: 0 of 6  3: 3 of 19  4: 0 of 30  5: 0 of 52  6: 0 of 58  7: 1 of 71
+      the clean runs: tttttttttkttttt  kkkkkkkffktttkk  kkptppttpfkkkkk  ttptttttfkktptt  tpftttttttttttp  kkkkkkkkkkkktkk  tkfkttptttttttt
+      runs with 4 or more of each kind: 211, clean 1
+
+# c  the two-legged free sign next to a p or an f: nearest on each side in the line
+  first lines of paragraphs, next to p: t 538 of 1057 (51 %); t among the free two-legged signs 770 of 1449 (53 %)
+  first lines of paragraphs, next to f: t 151 of 292 (52 %); t among the free two-legged signs 770 of 1449 (53 %)
+  other lines of paragraphs, next to p: t 122 of 206 (59 %); t among the free two-legged signs 2741 of 6214 (44 %)
+  other lines of paragraphs, next to f: t 30 of 65 (46 %); t among the free two-legged signs 2741 of 6214 (44 %)
+
+# d  f66r line by line: two-legged signs at open places and at forced places (rule of the report)
+  50 y    open tk       forced -       
+  51 o    open kkk      forced kkkkk   
+  52 s    open kk       forced kk      
+  53 sh   open kk       forced ttt     
+  54 y    open kk       forced kkkkkk  
+  55 d    open kkkkt    forced kk      
+  56 o    open k        forced -       
+  57 f    open tkk      forced kkk     
+  58 169  open tkk      forced kkkk    
+  59 x    open k        forced kt      
+  60 air  open k        forced kt      
+  61 d    open k        forced kkkk    
+  62 sh   open kkk      forced -       
+  63 y    open t        forced t       
+  64 f    open kk       forced k       
+  65 f    open kk       forced -       
+  66 y    open -        forced k       
+  67 d    open kt       forced k       
+  68 s    open -        forced -       
+  69 f    open tkkk     forced kkk     
+  70 c    open tkk      forced kk      
+  71 172  open k        forced kk      
+  72 x    open tkk      forced k       
+  73 o    open -        forced ttkk    
+  74 195  open tttt     forced k       
+  75 l    open ttt      forced kt      
+  76 r    open t        forced kkt     
+  77 t    open kk       forced kkkk    
+  78 o    open -        forced k       
+  79 x    open tkk      forced t       
+  80 p    open -        forced tkkk    
+  81 d    open -        forced ktk     
+  lines 50-72: open k 38 t 9; forced places k 39 t 6
+  lines 73-76: open k 0 t 8; forced places k 6 t 4
+  lines 77-81: open k 4 t 1; forced places k 10 t 3
+  lines with two or more open signs that hold one of them only: 10 of 19
+
+# e  hand 5 and the leaf f66r: what stands before the two-legged sign
+  f66r, lines 50 to 81:
+      after l inside           k   6 t   1  dalky lkar alkey ltsholy olkeol lkeol lkeedy
+      after y inside           k   9 t   1  ykshedy ykady ykeeody dyky dairykodas ykol ykesho ytarody ykeeody ykchdy
+      after o inside           k  19 t  12  
+      after the start qo       k  30 t  10  
+      after e inside           k  17 t   2  
+      after d inside           k   1 t   0  dkar
+      after ch inside          k   1 t   0  chky
+      after sh inside          k   1 t   0  shky
+      first after -l           k   4 t   0  kchody kcheeky kedy kal
+      first after -y           k   7 t   1  kol kodary kcheody keody keody kechody tolchedy kody
+      first sign of the line   k   0 t   4  tocpheey tosheo todeeey tcheo
+  hand 5, all paragraph lines:
+      after l inside           k  20 t   1  
+      after y inside           k  33 t  22  
+      after o inside           k  67 t  58  
+      after the start qo       k  67 t  21  
+      after e inside           k  45 t  12  
+      after d inside           k   1 t   0  dkar
+      after ch inside          k   5 t   3  chkeeod chkedy chtaiin chkey chtol chteody chky chkchody
+      after sh inside          k   2 t   0  shkakeedy shky
+      first after -l           k  10 t   1  kedy kchody kcheeky kedy kal tchedy ko keedy keedy kaldaiin kal
+      first after -y           k  25 t  16  
+      first sign of the line   k   0 t  13  tadaiin tolkeol tocthy tor tol tcheodal tair tocpheey tosheo todeeey tcheo teodal tchod
+  hand 4, all loci:
+      after l inside           k  24 t   6  
+      after y inside           k 123 t  71  
+      after o inside           k 530 t 616  
+      after the start qo       k  47 t  16  
+      after e inside           k  87 t  48  
+      after d inside           k   2 t   1  dkeeeg dkochy dtedg
+      after r inside           k   4 t   0  dairkal otorkeol orkeeey arkeeody
+      after ch inside          k  15 t   8  
+      after sh inside          k   4 t   1  shkeey shteody shkechy shkchodyal shkal
+      first after -l           k   7 t   5  kcheoly keey kshody kchg keey teodaiin kol teody topar tched keeedy teoor
+      first after -y           k  23 t  28  
+      first after -r           k   1 t   1  kam tchdaiin
+      first sign of the line   k   7 t  19  
+
+# f  what stands under the four c of the row when the inner disc is turned (rings 3 and 4 as one)
+  as drawn, turned by 0.0: lkeeol:k (ring 3, 1.1 off) | k:k (ring 3, 1.1 off) | tedar:t (ring 3, 1.9 off) | -
+  rary: y under o and o under y, turned by 107.8: - | - | - | tchor:t (ring 3, 2.5 off)    [lines 50, 51: no ckh, no cth]
+  salf with y and f (RemoteFox's blocks), turned by 102.9: - | - | - | -    [lines 63, 64: none]
+  qolsa with o and x, turned by 34.6: - | - | teodar:t (ring 4, 1.3 off) | -    [lines 78, 79: cph]
+  raral with p and d, turned by 300.5: - | tchor:t (ring 3, 1.7 off) | otal:t (ring 3, 1.4 off) | -    [lines 80, 81: cth, ckh]
+
+# g  the distances between an f or p and a t of the row
+  from f or p clockwise to t: 10.3 11.1 11.9 13.6 91.6 101.3 105.2 108.8 181.8 188.5 196.2 200.4 276.7 278.7 280.1 291.4
+  share of all distances that lie within 0.5 of one of them: 4.6 % (1 in 22)
+  share of all distances that lie within 1.0 of one of them: 8.2 % (1 in 12)
+  marks f and t of ring 4: 105.6 apart by the legs, 104.7 by the middles of the ink
+  marks k and t of ring 4: 75.6 apart; row k to t clockwise: 23.1 114.7 19.2 110.2 20.4 100.9 119.4 22.5
