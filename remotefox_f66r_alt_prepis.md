@@ -27,7 +27,7 @@ dary    f     to(cph)eey        dol      k{a/(ch)}ody    qokeody     qok(sh)y   
         169   d(sh)oldaii{r/n}  dalky    (sh)ky          qoky        (sh)ekair     (ch)oty     dar ok{ee/(ch)}y (sh)dy  ykol
 
 ykeol   x     qo(ch)eky     (sh)(cth)y   dalal           (sh)edy     (ch)eta{r/s}  (sh)eod     (sh)okaiir    (ch)(ckh)ey   dard
-        air   (sh)or        (sh)eodal    (sh)oldy        qok(sh)edy  qo{p/f}(ch)y  qoty        (ch)edaiir    (ch)ees       kardy
+        air   (sh)or        (sh)eodal    (sh)oldy        qok(ch)edy  qo{p/f}(ch)y  qoty        (ch)edaiir    (ch)ees       kardy
 
 saly    d     qok(ch)ey     qokaiir      (ch)eky         daly        daiin         dal(sh)edy   (ch)edy      lkarol        okedy
         (sh)  ol            (ch)eeky     daiir           (ch)ky      axor          akar,(sh),y  daiin
@@ -84,7 +84,7 @@ raral   p     daiin        (sh)ey           qoteoly      raiin        (sh)eedy  
 
 ## Čím se liší od přepisu ZL
 
-Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 17 slov v 11 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
+Řádků textu je 32 a pořadí slov i řádků je v obou přepisech stejné. V písmenech se liší 16 slov v 11 řádcích a dvě slova levého sloupce. Zbytek rozdílů jsou mezery. Řádky níž čísluju odshora, od 1 do 32.
 
 ### Háček: `r` proti `s`
 
@@ -99,7 +99,6 @@ Největší skupina, devět míst. Oba znaky mají nahoře stejný háček a li�
 
 - **`p` proti `f`:** `qo{p/f}(ch)y` proti `qopchy` (řádek 11).
 - **`t` proti `k` rozdíl nedělá.** RemoteFox (11. 10. 2026): `t` a `k` se mu pletou, na listu jsou skoro stejné. Na dvou místech je napsal obráceně než ZL (`qokedal` v řádku 4, `(ch)(cth)y` na konci řádku 3) a po srovnání obě opravil na čtení ZL, `qotedal` a `(ch)(ckh)y`.
-- **`ch` proti `sh`:** `qok(sh)edy` proti `qokchedy` (řádek 11).
 - **Lavice, nebo dvě `e`, nebo `a`:** `ok{ee/(ch)}y` proti `okeey` (řádek 9) a `k{a/(ch)}ody` proti `kchody` (řádek 8).
 - **Kolik je `e`:** `qokeody` proti `qokeeody` (první slovo řádku 5). ZL má v řádku 10 vzácný znak `{ckhh}` ve slově `ch{ckhh}y`; RemoteFox tam čte obyčejné `(ckh)` a za ním `e`, tedy `(ch)(ckh)ey`.
 - **Poznámky v přepisu říkají totéž o celém tvaru:** `(cth)dy` mu vypadá jako `etedy` a `(ch)(cph)eor` jako `(ch)epeeor`. To je čtení, ve kterém je lavice dvojice `e` a vysoký znak stojí mezi nimi ([vysoký znak v lavici jako složenina](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina)).
