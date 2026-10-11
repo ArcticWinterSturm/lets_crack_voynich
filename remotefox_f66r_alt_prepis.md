@@ -104,7 +104,7 @@ Výřezy ze skenu, třikrát zvětšené. Pod každým modře čtení ZL a červ
 - **`p` proti `f`:** `qo{p/f}(ch)y` proti `qopchy` (řádek 11).
 - **Lavice, nebo dvě `e`, nebo `a`:** `ok{ee/(ch)}y` proti `okeey` (řádek 9) a `k{a/(ch)}ody` proti `kchody` (řádek 8).
 - **Vzácný znak, nebo `e`:** ZL má v řádku 10 vzácný znak `{ckhh}` ve slově `ch{ckhh}y`; RemoteFox tam čte obyčejné `(ckh)` a za ním `e`, tedy `(ch)(ckh)ey`.
-- **Poznámky v přepisu o celém tvaru:** `(cth)dy` mu vypadá jako `etedy` a `(ch)(cph)eor` jako `(ch)epeeor`. To je čtení, ve kterém je lavice dvojice `e` a vysoký znak stojí mezi nimi ([vysoký znak v lavici jako složenina](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina)).
+- **Poznámky v přepisu o celém tvaru:** `(cth)dy` mu vypadá jako `etedy` a `(ch)(cph)eor` jako `(ch)epeeor`. To je čtení, ve kterém je lavice dvojice `e` a vysoký znak stojí mezi nimi ([vysoký znak v lavici jako složenina](remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina)).
 - **Znak v řádku 13, který ZL neumí zapsat** (`{i'h}`, mezi `akar` a `y`), čte jako `(sh)`. Pod řádkem je druhá možnost: `akar`, `(sh)` a `y` jako tři slova.
 
 ![Místa listu f66r, kde se čtení liší ve vysokém znaku nebo v lavici](images/teorie/f66r_papir_lavice.jpg)

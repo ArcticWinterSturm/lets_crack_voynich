@@ -25,8 +25,10 @@ Colours   Words blue, single signs red, signs written by a number violet, as on 
 Ink       A point of the scan is ink when it is darker by DARKER than the parchment around it. A line is
           followed and its gaps are looked for in a paler ink (darker by PALE), because parts of some lines
           have faded.
-Text      Behind the table of checks the paper transliteration is printed as it stands in its file; it
-          stands under the picture on the page.
+Text      Behind the table of checks the paper transliteration is printed as a table for the page: a row
+          for each row of the file, with the number of the line of text, the word of the first column, the
+          sign of the second and a cell for each word of the line. The notes of the file (#) are left to the
+          file.
 Checks    For every line the narrowest gap taken for a space and the widest gap left inside a word are
           printed; where the two are close the line may be cut wrongly and has to be looked at on the picture.
 
@@ -55,6 +57,7 @@ SCAN = Path("scans/f66r.jpg")
 ROWS = Path("f66r_sloupce.tsv")
 TRANSLITERATION = Path("ZL3b-n.txt")
 PAPER = Path("../papir_prepis.txt")
+PAPER_SIGN = 8
 PAPER_TEXT = 14
 NOTATION = re.compile(r"[(){}|/]")
 PICTURE = Path("../images/teorie/f66r_sken_s_prepisem.jpg")
@@ -140,7 +143,7 @@ def main() -> None:
     written(pen, ink, pale, locus, words, left, right, height, slope_of(pale, left, height))
 
     sheet.crop(SHOWN).save(PICTURE, quality=88)
-    print("### Přepis listu\n\n```\n" + PAPER.read_text(encoding="utf-8").rstrip() + "\n```\n")
+    paper_table()
 
 
 def transcript(rows: dict[str, list[Row]], readings: list[tuple[str, list[str]]], foot: str) -> None:
@@ -379,6 +382,24 @@ def read_lines() -> list[tuple[str, list[str]]]:
     The lines of paragraphs of the leaf, each as its locus and its words; a word ends at a certain space.
     """
     return [(locus, words) for locus, kind, words in loci() if kind == "P"]
+
+
+def paper_table() -> None:
+    """
+    The paper transliteration as a table of Markdown: a row of the file with a sign and no line gives a row
+    with no number.
+    """
+    rows = [(row[:PAPER_SIGN].strip(), row[PAPER_SIGN:PAPER_TEXT].strip(), row[PAPER_TEXT:].split()) for row in PAPER.read_text(encoding="utf-8").splitlines() if row.strip() and not row.startswith("#")]
+    wide = max(len(words) for _, _, words in rows)
+    print("### Přepis listu\n")
+    print("| ř. | slovo | znak | " + " | ".join(str(place) for place in range(1, wide + 1)) + " |")
+    print("|---|---|---|" + "---|" * wide)
+    line = 0
+    for word, sign, words in rows:
+        line += bool(words)
+        cells = [str(line) if words else "", word, sign] + words + [""] * (wide - len(words))
+        print("| " + " | ".join(cell if cell.isdigit() or not cell else "`" + cell.replace("|", "\\|") + "`" for cell in cells) + " |")
+    print()
 
 
 def read_paper() -> list[list[str]]:

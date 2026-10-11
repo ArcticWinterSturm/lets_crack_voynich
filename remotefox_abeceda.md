@@ -56,7 +56,7 @@ Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 ## `a`
 
 - **Na kole jako písmeno není.** V řadě sedmnácti nestojí, ve čtvrtém prstenci jen uvnitř `aiin` a `ar`, v prvním jednou jako značka těsně před `r` (nejspíš `ar` psané zvlášť). Rámeček [na tabulce chybí `a`](remotefox_analyza_kola.md#co-stejny-krok-rika-o-zbytku-pisma).
-- **Rodina `a`:** `a` s čárkami a koncem `n`, `r`, `l`, `m` je jeden znak; drží 96 % všech `a` knihy ([rodina znaku `a`](docs/gramatika/rodina_a.md)). Důkaz z listu: `air` stojí ve sloupci f66r jako jedna položka, a sloupec je tabulka po jednom znaku ([`ain`, `air`, `aiin`, `aiir` jako jeden znak](remotefox_analyza_kola.md#ain-air-aiin-aiir-jako-jeden-znak)).
+- **Rodina `a`:** `a` s čárkami a koncem `n`, `r`, `l`, `m` je jeden znak; drží 96 % všech `a` knihy ([rodina znaku `a`](docs/gramatika/rodina_a.md)). Důkaz z listu: `air` stojí ve sloupci f66r jako jedna položka, a sloupec je tabulka po jednom znaku ([`ain`, `air`, `aiin`, `aiir` jako jeden znak](#ain-air-aiin-aiir-jako-jeden-znak)).
 - **Co chybí doopravdy:** `al` (3 219 v knize) a `am` (806). Na kole stojí `al` jen uvnitř slov (`dal`, `otal`, `okal`, `shkeal` …). Neměřeno, čím to je.
 - **Je pravidlo, kterým může `al` a `am` vzniknout?** (RemoteFox, 11. 10. večer.) Jako značka, tedy levá strana pravidla, nestojí `al` ani `am` nikde; `a r` ano, `a l` a `a m` ne. Pod [hypotézou rámů](remotefox_analyza_kola.md#hypoteza-prstence-ukazuji-ramy-kolem-jednoho-jadra-a-dvojice-znacek-je-ram-napsany-zvlast) vznikají jen jako konec zadního rámu `dal`, `dam` (`deeodal`, `rkedam`, `daram`), tedy přes `d`. Kniha to nepodpírá: před `al`, `am`, `ar` i `aiin` stojí totéž (`d` 24 až 36 %, `k` 15 až 21 %, `t` 9 až 12 %, začátek slova 12 až 17 %), takže `al`/`am` nevznikají jinak než `ar`/`aiin`. Čím se `al` liší doopravdy: stojí uvnitř slova u třetiny výskytů (1 110 z 3 219), `am` 29krát z 806 a `aiin` 45krát z 3 937. `am` se chová jako `aiin`, `al` ne.
 
@@ -66,7 +66,7 @@ Osm až patnáct výskytů v celé knize, na kole nikde. Nejspíš znaky, které
 
 ## `c`
 
-- **Samotné `c` je `e` před vysokým znakem.** V knize 133krát, skoro vždy jako `{ct}`, `{ck}` (přepis píše `cty`, kde jinde píše `ety`; tvoje čtení deseti míst ze skenu). [Rámeček](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina) a obrázek deseti míst.
+- **Samotné `c` je `e` před vysokým znakem.** V knize 133krát, skoro vždy jako `{ct}`, `{ck}` (přepis píše `cty`, kde jinde píše `ety`; tvoje čtení deseti míst ze skenu). [Rámeček](#vysoky-znak-v-lavici-jako-slozenina) a obrázek deseti míst.
 - **Na kole žádné `c` není:** šestnácté místo řady, znak čtvrtého prstence a znak 22 sloupce f66r, které přepis čte `c`, jsou `e` ([výřezy](remotefox_analyza_kola.md#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)).
 
 ## `d`
@@ -78,7 +78,7 @@ Osm až patnáct výskytů v celé knize, na kole nikde. Nejspíš znaky, které
 ## `e`
 
 - Šestnácté místo řady (přepis `I`, `c`), jednou značka ve čtvrtém prstenci, jednou ve sloupci f66r; jinak jen uvnitř slov.
-- **Lavice `ch` jsou dvě `e` spojené čárkou, `cth` je `e t e`** ([rámeček](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina)). V `e`-zápisu je `e` 35,6 % znaků listu f66r.
+- **Lavice `ch` jsou dvě `e` spojené čárkou, `cth` je `e t e`** ([rámeček](#vysoky-znak-v-lavici-jako-slozenina)). V `e`-zápisu je `e` 35,6 % znaků listu f66r.
 - Po snížení abecedy (lavice jako `ee`, rodina `a` jako jeden znak) je **`e` jediný znak listu, který kolo nemá na správném místě** ([pokus 28](remotefox_analyza_spojeni_dokumentu.md#pokus-28-list-pres-dve-kola-se-snizenou-abecedou)); 90 % ostatních znaků listu stojí ve čtvrtém prstenci.
 
 ## `f` a `p`
@@ -96,7 +96,7 @@ Samotné `h` píše přepis 231krát (lavice bez prvního obloučku, nejspíš).
 
 ## `i`
 
-Jen v bězích uvnitř rodiny `a` (`ii` 4 373krát, `i` 2 591krát, `iii` 182krát). Samo na kole nestojí; počet čárek je jedno nastavení pro tvary s `n` i s `r` ([pokus 27, hypotéza 13](remotefox_analyza_kola.md#ain-air-aiin-aiir-jako-jeden-znak)). Ve sloupci f66r není.
+Jen v bězích uvnitř rodiny `a` (`ii` 4 373krát, `i` 2 591krát, `iii` 182krát). Samo na kole nestojí; počet čárek je jedno nastavení pro tvary s `n` i s `r` ([pokus 27, hypotéza 13](#ain-air-aiin-aiir-jako-jeden-znak)). Ve sloupci f66r není.
 
 ## `k` a `t`
 
@@ -153,12 +153,12 @@ Jen uvnitř `aiin` a `daiin`; samo na kole ani ve sloupci f66r nestojí. Patří
 
 ## `ch`
 
-- **Lavice jsou dvě `e` spojené čárkou.** Na kole jako znak nestojí nikde, jen uvnitř pěti slov; ve sloupci f66r není. V knize 11 031krát. [Rámeček](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina).
+- **Lavice jsou dvě `e` spojené čárkou.** Na kole jako znak nestojí nikde, jen uvnitř pěti slov; ve sloupci f66r není. V knize 11 031krát. [Rámeček](#vysoky-znak-v-lavici-jako-slozenina).
 
 ## `sh`
 
 - **Jeden znak: dva obloučky a smyčka nad nimi, tedy `ee` s háčkem;** se značkou `s y` nemá společného nic. Na kole jednou značka v prvním a jednou ve třetím prstenci (přepis `ch'`; [výřez](remotefox_analyza_kola.md#znak-ktery-prepis-vede-jako-ch-je-sh)), ve sloupci f66r dvakrát.
-- Hypotéza s malou pravděpodobností: lavice s vepsaným `y` (nebo `s`, `r`), stejný případ jako `ckh`, `cth` ([rámeček](remotefox_analyza_kola.md#vysoky-znak-v-lavici-jako-slozenina)).
+- Hypotéza s malou pravděpodobností: lavice s vepsaným `y` (nebo `s`, `r`), stejný případ jako `ckh`, `cth` ([rámeček](#vysoky-znak-v-lavici-jako-slozenina)).
 
 ## `cth`, `ckh`, `cph`, `cfh`
 
@@ -182,3 +182,64 @@ Jen uvnitř `aiin` a `daiin`; samo na kole ani ve sloupci f66r nestojí. Patří
 
 - Sedmnácté, poslední místo řady; jednou značka ve třetím prstenci (před `daiin`); ve sloupci f66r dvakrát (znak 195 čteš jako 172), před `saiir` a `ydaiin`. **Třikrát před slovem z rodiny `a`.**
 - Ve sloupci jsou 169 a 172, nejsou 170 a 171; na kole jsou 169 a 172 i ve třetím prstenci, 170 a 171 jen ve čtvrtém. Ať je sloupec cokoliv, dělí číslované znaky na dvě dvojice stejně jako kolo.
+
+## Vysoký znak v lavici jako složenina
+
+> ?? **RemoteFox, hypotéza:** Ty úchylné znaky (`cth`, `cph`, `ckh`, `cfh`) nejsou na šifrovacím kolečku, takže to bude nějaká sloučenina, něco jako „ae“ psané jedním znakem.
+
+![Slova listu f66r s vysokým znakem vepsaným do lavice vyříznutá ze skenu, pod nimi znak c a vysoké znaky z řady kola, slova kola s vysokým znakem vedle lavice a nápis ze středu kola](images/teorie/f66r_slozene_znaky.jpg)
+
+Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, vyříznutá ze skenu a popsaná čtením přepisu. Pod nimi kolo: znak `e` ze šestnáctého místa řady ve všech čtyřech čtvrtinách (do 11. 10. 2026 čtený `c`), vysoké znaky řady, slova, ve kterých kolo píše vysoký znak a lavici vedle sebe, a nápis ze středu.
+
+- **Na prstencích kola není ani jeden.** Čtyři prstence mají 185 položek a `cth`, `ckh`, `cph` ani `cfh` není v žádné. Na celém listu s kolem stojí takový znak jednou: `ocfhor` na paprsku ve středu.
+- **Text hned vedle je píše běžně.** Řádky listu f66r jich mají osmnáct, celá kniha přes dva tisíce.
+- **Díly na kole jsou.** Řada sedmnácti má vysoké znaky `k`, `f`/`p` a `t` a na šestnáctém místě `e`, jeden oblouček (přepis ho čte `c`; od 11. 10. 2026 večer ho čteme `e`, důvod je v rámečku níž; [Šestnáctý znak řady](remotefox_analyza_kola.md#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)).
+- **Kde kolo píše vysoký znak s lavicí, píše je vedle sebe:** `tchor` a `ofchey` ve třetím prstenci, `pchchy` a `soefchees` v prvním. Kniha zná obojí: `cthor` stojí 43krát a `tchor` 22krát.
+- **Jak znak vypadá.** RemoteFox ho na barevném tisku čte jako `e`, vysoký znak, `e`: u `cthdy` má v přepisu poznámku „looks more like `etedy`“. Přepis na kole váhá stejně, u `ofchey` vede vedle `che` druhé čtení `eee`.
+- **Z čeho je složený, počítání neurčí.** Rozepsaný jako vysoký znak a lavice dá slovo, které kniha píše i jinde, u 71 % slov, jako `e`, vysoký znak, `e` u 34 %. Jenže s lavicí prostě vypuštěnou to vyjde u 74 %: krátký tvar je slovem skoro vždy. Čtení `e`, vysoký znak, `e` má jeden důsledek navíc: složeným znakem začíná 822 slov knihy, na `e` jich začíná 137.
+- **`ee` po `k` a lavice po `t` jako dva zápisy téhož** ([pokus 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit), hypotéza 6). Třetí prstenec říká tutéž řadu šesti slov dvakrát, a kde má poprvé `k` a `ee` (`lkeeol`), má podruhé `t` a lavici (`tchor`); `che` v `chedaiin` stojí proti `eee` v `eeety`. S lavicí počítanou za dvě `e` jde počet v obou řadách 3 3 2 2 1 0. V textu jsou dva obloučky po `t` spojené do lavice asi dvakrát častěji než po `k` (ruka 1 89,5 % proti 67,0 %, ruka 2 53 proti 28). To sedí s tím, jak RemoteFox čte `cth`: `e`, vysoký znak, `e`. Přepočet po arších: arch, který píše po `k` a `t` víc `ee`, píše po nich míň lavic (korelace −0,74 u ruky 2, −0,46 u ruky 3, −0,72 u ruky 1).
+- **Pod `e` řady stojí vysoký znak třetího prstence** ve třech čtvrtinách ze čtyř, do 2° (`k` slova `lkeeol`, značka `k` a vysoký znak slova `kedar`); při otáčení třetího prstence dokola to dá 10 poloh ze 720. Čtené jako „`e` a pod ním vysoký znak“ by to byl složený znak rozložený na dva pásy. Ve čtvrté čtvrtině stojí pod `e` zobáček, a na listu f66r se s tím nespojilo nic (pokus 27, další hypotézy). Znak (tehdy čtený `c`) byl vybrán až po prohlédnutí: některý ze 17 znaků řady má vysoký znak třetího prstence pod sebou ve třech čtvrtinách v 63 polohách ze 720.
+
+> !! **Lavice jsou dvě `e` spojená čárkou, a `cth` je `e t e` psané jedním tahem. Dvě věci, které stály každá jinde, říkají totéž** (11. 10. 2026, při čtení vedle sebe).
+>
+> 1. **Oko RemoteFox** ve vlastním přepisu listu (`papir_prepis.txt`, řádky f66r.52 a 53): `cthdy` „looks more like `etedy`“, `chcpheor` „looks more like `chepeeor`“. Na výřezech výš je to vidět: v `cthdy`, `chcthedy` i `qocthedy` stojí vysoký znak mezi dvěma obloučky a spojuje je táž čárka, jakou má lavice; `tchor` na kole má `t` a za ním dva obloučky s čárkou, `lkeeol` dva obloučky bez čárky, `eeety` tři obloučky bez čárky a za nimi `t`.
+> 2. **Počet z pokusu 27, hypotéza 6** ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit)): třetí prstenec dává řadu 3 3 2 2 1 0 dvakrát jen tehdy, když se lavice počítá za dvě `e` (`lkeeol` proti `tchor`, `okeeod` proti `deeodal`); v textu jdou dva obloučky po `t` do lavice dvakrát častěji než po `k` (ruka 1 89,5 % proti 67,0 %, ruka 2 53 proti 28); a arch, který píše víc `ee`, píše míň lavic (korelace −0,74, −0,46 a −0,72 u rukou 2, 3 a 1).
+>
+> Oko a počet se sešly, aniž o sobě věděly. Pro kolo to znamená: `ch`, `sh`, `cth`, `ckh`, `cph` a `cfh` nechybějí na prstencích znaků proto, že by byly zvláštní písmena, ale proto, že jsou to `e` a vysoký znak, které kolo má; čárka je zápis spojení, u `sh` k tomu háček. Jediný běžný znak textu, který pak kolo samostatně nemá, je `e` samo, a to kniha nepíše jinak než v řadách (`okey`, `okeey`, `eeety`), jako čárky `i`. (Od 11. 10. večer, po prohlídce deseti holých `c` níž, čteme šestnácté místo řady a `c` čtvrtého prstence jako `e`: ani to kolu nechybí.)
+>
+> Neměřeno: kolik slov knihy po zápisu lavice jako `ee` a `cth` jako `ete` splyne s jiným slovem knihy, a co to udělá se švem a se stavbou slova. Stojí to na dvou řádcích listu a na jednom prstenci.
+>
+> **Dvě věci z přepisu, které s tím jdou** (11. 10. 2026 večer). (1) Přepisovatel sám na 35 místech váhá mezi lavicí a obloučky: `[ch:ee]` 17krát, `[ee:ch]` 11krát, `[che:eee]` 4krát, `[eee:ech]` 3krát. (2) Holé `c`, tedy `c` mimo `ch`, `sh` a složené znaky, píše kniha 179krát ve 39 026 slovech, z toho 148krát v odstavcích, a skoro vždy jako slitek s vysokým znakem (`{ct}`, `{ck}` v přepisu): `cto`, `cty`, `cky`, `ctchy`, `qocky`. Je to jeden oblouček, vysoký znak a hned `o` nebo `y`, tedy `cth` bez pravé půlky lavice, a na skenu vypadá jako `e` před vysokým znakem. Řada má na šestnáctém místě právě tenhle samostatný oblouček. Deset náhodných míst z odstavců, s odkazy na stránky skenů ve výpisu:
+>
+> ![Deset náhodných slov s holým c v odstavcovém textu, vyříznutých ze skenů se sousedy; slovo podtržené červeně](images/teorie/c_v_textu.jpg)
+>
+> Skript `scripts/bare_c_figure.py`, výpis `data/bare_c_figure_run.txt`.
+>
+> **Oko RemoteFox na těch deseti místech** (11. 10. 2026 večer): `cty` na f28r.2 je nejspíš slité `e` s `t`: kdo píše `e` odspodu, projede horním tahem až do `t`. `qotecir` na f108r.3 je „100 % `qotear`“. `cod` na f49r.13 je `eod` nebo `dod` (nad obloučkem slabý stín, snad vybledlé `d`). `cky` na f113r.31 je nepovedené `ch`. `ctoiin` na f42r.21 je `etaiin`; řádek je celý zvláštní, začíná něčím jako slité `sho`. `ocki` na f53r.6 je `ckh` se zkomoleným pravým obloučkem. `ckcho` na f93r.29 a `ctey` na f27r.11 jsou totéž co f28r.2: `e` psané odspodu a napojené jedním tahem na vysoký znak. Z deseti holých `c` tedy čte šest jako `e` před vysokým znakem, dvě jako zkažené `ch` nebo `ckh`, jedno jako `a` a jedno jako `d` nebo `e`.
+>
+> **Co na to přepis.** Slovo na `e` a vysoký znak kniha má: v odstavcích začíná tak 28 slov (`ety` 6krát, `etaiin` 2krát, `etedy`, `etchal`, `ekar`, `epaiin`), kdežto na holé `c` a vysoký znak 40 (`cto` 5, `cty` 4, `cky` 3, `ctoiin`, `ctey`). `cty` a `ety`, `ctoiin` a `etaiin` jsou tedy tatáž slova dvakrát přepsaná. Uvnitř slov je `e` před vysokým znakem 650krát a holé `c` před ním 39krát: slitek je vzácnější zápis téhož. Otázka, jestli je `et` přípustný začátek, má odpověď v knize samé: je, 28krát přímo a 40krát pod jménem `c`. Z gramatiky (`docs/gramatika/KATALOG.md`) je jádro `ek` 51krát a `e` 52krát, skoro vždy s `q` nebo `qo` vpředu (`qekain`, `qoekeey`); holé `e` na začátku slova je vzácné, ale ne nepřípustné.
+
+> ?? **RemoteFox, hypotéza s malou pravděpodobností (11. 10. 2026 večer): `sh` je lavice s vepsaným znakem, stejný případ jako `ckh`, `cth`, `cph`, `cfh`.** Vypadá jako `ch` (lavice, nejspíš dvě `e` za sebou), do kterého je doprostřed vepsáno `y`; byl by to pak pátý složený znak vedle čtyř s vysokým znakem. Není jisté, že vepsaný znak je `y`: může to být `s` nebo `r`. A není jisté pořadí: `eye`, `yee`, nebo `eey`; totéž platí pro vysoký znak v lavici, kde `ckh` nemusí být `eke`, ale `eek` nebo `kee`. Ověřit statistikou a gramatikou (`TODO.md`).
+>
+> Co k tomu na stránce už stojí: `sh` se v textu chová jako volný tvar `ch` (B1 až B3: stojí ve stejných slovech na stejných místech a volbu nepředpoví nic) a v prvním řádku odstavce ho slovo začínající lavicí má častěji (51 % proti 30 %). Kdyby `sh` bylo `ch` s vepsaným `y`, `s` nebo `r`, mělo by to vepsané někde nést něco, co `ch` nenese; dosud to nic nenese. Proti pořadí mluví zatím jen to, že u `cth` čteš `e t e`, protože obloučky jsou po obou stranách; u `sh` je smyčka nad lavicí, ne mezi obloučky.
+
+## `ain`, `air`, `aiin`, `aiir` jako jeden znak
+
+> ?? **RemoteFox, hypotéza:** Něco podezřelého je na `ain` / `air` / `aiin` / `aiir`. Podle mě je to jeden znak: píše se jako víc věcí, ale chová se jako jeden. Proto je `aiin` na šifrovacím kolečku.
+
+![Čtvrtý prstenec kola kolem aiin a kolem ar, třetí prstenec kolem aiin a sloupec znaků listu f66r kolem air](images/teorie/f66r_aiin_jeden_znak.jpg)
+
+> !! **RemoteFox (11. 10. 2026 večer): co mě přesvědčuje, že `ain`/`air` je jeden znak, je, že stojí v tabulce po jednom znaku na f66r. Totéž platí pro 169 bez `v`.** Sloupec znaků na listu má 34 řádků a 16 různých znaků: `o` `y` `d` `s` `sh` `f` 169 `x` `air` `e` 172 `t` `l` `r` `p` (a 195, které čteš jako 172). Je to tabulka po jednom znaku, pokud `sh` a `air` jsou jeden znak; jinak by to byla tabulka 31 znaků a tří slov. Co z toho plyne: `air` je jeden znak, a s ním celá rodina (`ain`, `aiin`, `aiir`, `ar`); `sh` je jeden znak (stojí tam dvakrát, sedí s tvým čtením `ee` s háčkem); 169 je jeden znak sám a `v` je druhý, protože na listu stojí 169 bez `v` a ve třetím prstenci stojí oba díly v obráceném pořadí, a jeden znak se po kusech neotáčí ([výřezy](remotefox_analyza_kola.md#cislovane-znaky-na-listu-a-na-kole)). Co ve sloupci není: z řady sedmnácti chybí právě `v`, `k`, `m`, 170 a 171, tedy znak, u kterého váháme, a dva, kterým nerozumíme; `a`, `ch`, `q`, `n` a čárky `i` ve sloupci nestojí vůbec. Co to znamená, nevíme.
+
+- **`aiin` stojí na kole mezi jednotlivými znaky.** Čtvrtý prstenec začíná 27 položkami, z nichž 25 je jeden znak a zbylé dvě jsou `aiin` a `ar`: `o` `v` `l` `r` `m` `aiin` `d` 170 `e` `f` … `l` `r` 171 `ar` `o` `r?` `y` … S `aiin` a `ar` jako jedním znakem nemá ten úsek výjimku; první slovo (`dar`) přijde až po něm.
+- **Na listu f66r je to stejné s `air`.** Stojí ve sloupci jednotlivých znaků, jedenáctý shora, mezi `x` a `d`. Je to jediná položka toho sloupce, která podle přepisu není jeden znak; s `air` jako jedním znakem je jich 34 z 34.
+- **Ve třetím prstenci stojí `aiin` samo,** hned za `daiin`.
+- **V knize** stojí jako slovo samo `aiin` 504krát, `ar` 403krát, `ain` 113krát, `air` 84krát a `aiir` 29krát. Některý z tvarů `ain`, `air`, `aiin`, `aiir` má 6374 slov z 39 026, každé šesté.
+- **Rozklad slova, kterým projekt měří, to z poloviny už dělá:** `ain`, `aiin` a `ar` bere jako celou koncovku (`daiin` je `d` a `aiin`), kdežto `air` a `aiir` dělí na jádro s čárkami a koncovku `r` (`dair` je `d`, `ai`, `r`). Podle hypotézy by se dělit neměly.
+- **Otevřené:** jestli jsou to čtyři různé znaky, nebo jeden psaný čtyřmi způsoby. Na kole samostatně stojí jen `aiin` a `ar`, ve sloupci listu jen `air`.
+- **Ve třetím prstenci stojí `aiin` na místě značky** ([pokus 26](remotefox_analyza_spojeni_dokumentu.md#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude)): pod 169 čtvrté kopie řady, kde první tři kopie mají `o d`, `s y` a `vo`. Čtené jako značka konce `n` sedí i slovo za ním (`otal`; po `-n` před `k` píše text `o` v 62 %).
+- **Ruka 2 píše `ar`, kde kolo píše `aiin`:** řádek f86v6.40 začíná `daiin ar qotal`, třetí prstenec končí `daiin aiin otal`. Jeden případ ([obrázek](remotefox_analyza_kola.md#dairal-jako-vsuvka)).
+- **Značka 172 stojí před slovem třikrát a pokaždé před slovem z téhle rodiny:** `172 daiin` na kole, `saiir` a `ydaiin` na listu f66r (řádky 71 a 74; u druhého je to znak 195, který RemoteFox čte jako 172).
+- **Celá rodina v jedné tabulce** (`a`, žádná až tři čárky, konec `n`, `r`, `l` nebo `m`; drží 96 % všech `a` knihy) je v gramatice: [rodina znaku `a`](docs/gramatika/rodina_a.md).
+- **Počet čárek je jedno nastavení pro tvary s `n` i s `r`** ([pokus 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit), hypotéza 13). Podíl `aiin` mezi `ain` a `aiin` a podíl `air` a `aiir` mezi tvary s `r` jdou po arších spolu: korelace +0,76 u ruky 2 (11 archů) a +0,79 u ruky 3 (8 archů). To je „chová se jako jeden“ změřené z jiné strany: čárky nepatří k `n` ani k `r`, ale ke znaku jako celku. Ruka 1 nekolísá a kolo má nastavení jedno: všech 7 tvarů s `n` má dvě čárky a 11 z 12 tvarů s `r` žádnou.
+- **List f66r to nastavení možná zapisuje.** Řádky 58 až 62 mají každý jedno `aiir`, a znak sloupce u prostředního z nich je `air`. Takový úsek pěti řádků je v knize jediný, a ruka 5 píše `aiir` jen na archu kola (7krát ze 7). Na listu se ale hýbou jen tvary s `r`: `aiin` je tam 18krát z 18 a vedle každého `aiir` stojí v řádku i tvar s `ar`. Znak sloupce u řádku 60 končí na výřezu obloukem jako `n`, podle tvaru spíš `ain` než `air` (přepočet).
