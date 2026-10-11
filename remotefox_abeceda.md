@@ -45,7 +45,7 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 | `172` | ![172](images/abeceda/172.png) | 0 | 0 | 17 | – | značka 1× | – | 2× |
 | `air` | – | 0 | 0 | – | – | – | – | 1× |
 
-Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaždé `e` ([oddíl `h`](#h)). `I`, které přepis píše jednou v knize a čtyřikrát na kole, je `c`, a to je `e`. Není v ní ani `g`: přepis ho píše 150krát a je to lehce zkreslené `m` ([oddíl `g`](#g)). A `j`, které přepis píše 13krát, je `d`, párkrát `l`, a `b`, které píše 15krát, je koncovka `-in`, a `u`, které píše osmkrát, je `-an` ([oddíl](#b-j-u-z)).
+Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaždé `e` ([oddíl `h`](#h)). `I`, které přepis píše jednou v knize a čtyřikrát na kole, je `c`, a to je `e`. Není v ní ani `g`: přepis ho píše 150krát a je to lehce zkreslené `m` ([oddíl `g`](#g)). A `j`, které přepis píše 13krát, je `d`, párkrát `l`, a `b`, které píše 15krát, je koncovka `-in`, a `u`, které píše osmkrát, je `-an` ([oddíl](#b-j-u-z)). U `z` rozhodnuto není (tamtéž).
 
 Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 
@@ -58,7 +58,7 @@ Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 
 ## `b`, `j`, `u`, `z`
 
-Osm až patnáct výskytů v celé knize, na kole nikde. Nejspíš znaky, které přepis dal ojedinělým tvarům; `z` je neprohlížené.
+Osm až patnáct výskytů v celé knize, na kole nikde. Nejspíš znaky, které přepis dal ojedinělým tvarům; `z` zůstává v tabulce s otazníkem.
 
 > !! **RemoteFox (12. 10. 2026): `b` je prostě `-in`.** Znak to není a v tabulce nestojí.
 
@@ -71,6 +71,12 @@ Přepis píše `b` patnáctkrát, pokaždé na konci slova za dvěma nebo třemi
 ![Sedm řádků, kde přepis píše u, narovnaných ze skenu; červená čárka je odhad místa podle pořadí písmen](images/teorie/u_v_textu.jpg)
 
 Přepis píše `u` na devíti řádcích, skoro vždy jako poslední znak řádku (`tu`, `du`, `dareu`, `teedu`). Sedm řádků má rámeček a je na obrázku (u obou `du` rámeček končí před slovem); f77v.45 a růžice rámeček nemají.
+
+> ?? **RemoteFox (12. 10. 2026), `z`:** první dvě místa (`zepchy` na f17r.7, `tazain` na f58r.24) nevím, dal bych tam otazník; možná je to `el-`. Třetí (`azg` na f102r2.2) je `m`.
+
+![Tři řádky, kde přepis píše z, narovnané ze skenu; červená čárka je odhad místa podle pořadí písmen](images/teorie/z_v_textu.jpg)
+
+Přepis píše `z` na devíti řádcích. Rámeček mají jen tyhle tři; zbylých šest stojí v kruzích a na růžicích (`okozy` f68r2.6, `otaza` f69v.1, `zar` a `otakaizan` f70v1, `chzs` f85r2.14, `olz` na růžicích) a prohlédnuté nejsou.
 
 > !! **RemoteFox (12. 10. 2026): `j` je ve všech případech buď `d` (většina), nebo `l`.** Znak to není a v tabulce nestojí.
 
