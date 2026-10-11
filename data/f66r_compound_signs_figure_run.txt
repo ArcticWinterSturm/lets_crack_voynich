@@ -18,10 +18,10 @@
   f66r.80   shcthy      across 1443 to 1621, height 2539
   f66r.81   shckhar     across 1240 to 1435, height 2598
 == cut from the wheel of f57v ==
-  the row, place 16, quarter 1: c at 35.4°
-  the row, place 16, quarter 2: c at 126.4°
-  the row, place 16, quarter 3: c at 211.0°
-  the row, place 16, quarter 4: c at 294.5°
+  the row, place 16, quarter 1: e at 35.4°
+  the row, place 16, quarter 2: e at 126.4°
+  the row, place 16, quarter 3: e at 211.0°
+  the row, place 16, quarter 4: e at 294.5°
   the row, place 7, quarter 1: k at 340.6°
   the row, place 9, quarter 1: f at 350.1°
   the row, place 9, quarter 3: p at 175.2°
@@ -30,7 +30,7 @@
   prstenec3: ofchey at 335.6°
   prstenec1: pchchy at 152.3°
   prstenec1: soefchees at 3.1°
-  prstenec4: l r m aiin d @170; c from 312.8° over 60.6°
+  prstenec4: l r m aiin d @170; e from 312.8° over 60.6°
   prstenec4: l r @171; ar o r y from 59.4° over 56.1°
   prstenec3: dal @172; daiin aiin otal daro from 222.3° over 67.8°
   the column of signs of f66r: f @169; x air d sh, cut (210, 736, 450, 1184)

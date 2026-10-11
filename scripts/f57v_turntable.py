@@ -720,7 +720,7 @@ def device_data() -> dict:
         "ring": ["".join(rest) for rest, _ in rests.most_common(RING_WORDS)],
         "places": {unit: place for place, (unit, _) in enumerate(Counter(units).most_common())},
         "starts": starts,
-        "row": list(trial.ROW),
+        "row": [reading.READ.get(("prstenec2", sign), sign) for sign in trial.ROW],
         "madeUp": list(trial.MADE_UP),
         "line": trial.LINE,
         "samples": samples(),
@@ -757,7 +757,7 @@ def try_core(core: str) -> None:
     assert engine.eval('standing("prstenec2", 310 + 90, 90)') == "o"
     assert engine.eval('standing("prstenec1", 316, 0)') == "saly"
     assert engine.eval('standing("prstenec1", 276, 0)') == "dydas"
-    assert engine.eval('data.items.prstenec2.filter(item => item[0] === "c").length') == 4
+    assert engine.eval('data.items.prstenec2.filter(item => item[0] === "e").length') == 4
     assert engine.eval("nearest([305, 35, 125], 350)") == 0
     assert engine.eval("nearest([305, 35, 125], 5)") == 1
     assert engine.eval('bounds().map(bound => bound.toFixed(1)).join(" ")') == "304.3 44.7 134.1 219.1"

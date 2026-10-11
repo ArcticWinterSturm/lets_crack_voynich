@@ -42,7 +42,8 @@ Od běžného přepisu rukopisu (ZL) se proto obrázky a tabulky na téhle strá
 | třetí prstenec | `yf`, `vo` jako slova | značky |
 | třetí prstenec | `{ch'}` | `sh` |
 | střed | `ara?arar` | `aralarar` |
-| řada, šestnácté místo první čtvrtiny | `I` | `c`, ujetá ruka ([výřez](#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)) |
+| řada, šestnácté místo první čtvrtiny | `I` | `e`, ujetá ruka: tentýž znak jako v ostatních třech čtvrtinách ([výřez](#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)); do 11. 10. 2026 `c` |
+| řada, šestnácté místo ve druhé až čtvrté čtvrtině; čtvrtý prstenec, první čtvrtina (7,7° až 12,35°, pod znakem 170) | `c` | `e`: jeden oblouček, totéž co `e` v textu (RemoteFox, 11. 10. 2026 večer, po prohlídce deseti holých `c` v knize; [rámeček](#vysoky-znak-v-lavici-jako-slozenina)) |
 | čtvrtý prstenec, druhá čtvrtina (111° až 115°) | `[a:?]` | `y` ([výřez](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)) |
 | řada, dvanácté místo ve všech čtvrtinách; čtvrtý prstenec, 104° až 108° | `r` | zatím `r` se zeleným otazníkem: RemoteFox to za `r` ani `s` nemá, „něco jako orotovaná 2“ ([výřezy](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)). Dvanácté místo vedeme od dřívějška jako „dvojku“ proti „otazníku“ na čtvrtém, a týž tvar píše přepis ve sloupci na f49v jako `@192` ([sloupec f49v](ZNACKY.md#f49v-sloupec-pred-radky), E22) |
 
@@ -50,7 +51,7 @@ Znak čtvrtého prstence čteme `y` a otazníky u pěti `r` kreslíme od 8. 10. 
 
 ### Šestnáctý znak řady ve všech čtyřech čtvrtinách
 
-Řada sedmnácti znaků stojí ve druhém prstenci čtyřikrát. Na šestnáctém místě má přepis v první čtvrtině `I`, v ostatních třech `c`.
+Řada sedmnácti znaků stojí ve druhém prstenci čtyřikrát. Na šestnáctém místě má přepis v první čtvrtině `I`, v ostatních třech `c`. My čteme `e`: jeden oblouček, totéž co `e` v textu, ve všech čtyřech čtvrtinách. Důvod je v červeném rámečku v oddílu [Vysoký znak v lavici jako složenina](#vysoky-znak-v-lavici-jako-slozenina) (RemoteFox, 11. 10. 2026 večer, po prohlídce deseti holých `c` v knize); do té doby jsme ten znak četly `c`, a stejně čteme `e` i jediné `c` čtvrtého prstence.
 
 Zleva první až čtvrtá čtvrtina, každý znak otočený, aby stál rovně:
 
@@ -63,7 +64,7 @@ Zleva první až čtvrtá čtvrtina, každý znak otočený, aby stál rovně:
 | 3. | `c` | praporek nahoře, vlevo krátký svislý tah, dole krátká nožka doprava; hranaté, slabě psané |
 | 4. | `c` | totéž co ve třetí |
 
-Kostra je ve všech čtyřech stejná: tah doprava nahoře a z jeho levého konce tah dolů. První čtvrtina se liší jen tím, že znak nemá spodní zakončení. **Znak `I` stojí v celém rukopisu jen jednou, tady, a je to v řadě, která se jinak opakuje čtyřikrát stejně (až na deváté místo, kde se tvar postupně mění). Někomu ujela ruka: je to tentýž znak napsaný poprvé nedotaženě, ne jiný znak a ne zvláštní písmeno.** Ani `c` ve druhé čtvrtině není stejné jako ve třetí a čtvrté, takže ten znak písař neměl v ruce; v běžném textu se skoro nepíše.
+Kostra je ve všech čtyřech stejná: tah doprava nahoře a z jeho levého konce tah dolů. První čtvrtina se liší jen tím, že znak nemá spodní zakončení. **Znak `I` stojí v celém rukopisu jen jednou, tady, a je to v řadě, která se jinak opakuje čtyřikrát stejně (až na deváté místo, kde se tvar postupně mění). Někomu ujela ruka: je to tentýž znak napsaný poprvé nedotaženě, ne jiný znak a ne zvláštní písmeno.** Ani tvar ve druhé čtvrtině není stejný jako ve třetí a čtvrté, takže ten znak písař neměl v ruce. Holé `c` přepisu, tedy `c` mimo lavici a složené znaky, píše kniha 179krát, skoro vždy slité s vysokým znakem, a RemoteFox ho na deseti náhodných místech čte šestkrát jako `e` psané odspodu a napojené na vysoký znak ([rámeček](#vysoky-znak-v-lavici-jako-slozenina)): proto čteme `e`.
 
 ### Znak, který přepis vede jako `ch'`, je `sh`
 
@@ -87,7 +88,7 @@ Druhý a čtvrtý prstenec (počítáno zvenku) jsou z jednotlivých znaků, ne 
 
 | místo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| znak | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `f` / `p` | `169v` ![znak 169](images/teorie/znak_169.jpg) | `t` | `r?` | `170` ![znak 170](images/teorie/znak_170.jpg) | `171` ![znak 171](images/teorie/znak_171.jpg) | `y` | `c` | `172` ![znak 172](images/teorie/znak_172.jpg) |
+| znak | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `f` / `p` | `169v` ![znak 169](images/teorie/znak_169.jpg) | `t` | `r?` | `170` ![znak 170](images/teorie/znak_170.jpg) | `171` ![znak 171](images/teorie/znak_171.jpg) | `y` | `e` | `172` ![znak 172](images/teorie/znak_172.jpg) |
 
 Čísla 169, 170, 171 a 172 jsou znaky, pro které přepis nemá písmeno ([níž](#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady)). Znak 169 stojí vždy těsně se znakem `v`.
 
@@ -150,12 +151,12 @@ Zleva první až čtvrtá čtvrtina, znak otočený, aby stál rovně. V první 
 
 ![Sedmnáct znaků jedné kopie řady vyříznutých ze skenu vedle sebe, pod každým číslo místa, čtení a čtyři čísla z textu knihy: kolik slov jím začíná, kolik jím končí, kolik prvních slov řádků a kolik prvních slov odstavců jím začíná](images/teorie/f57v_rada_zacina_konci.jpg)
 
-- **Výjimka z rámečku výš má pravidlo.** `l`, `r` a `m`, které v řadě jsou a před řádek se nepíšou, stojí na sudých místech (2, 4 a 8) a jsou to znaky, kterými slova končí. Na lichých místech stojí znaky, kterými se začíná: `o`, `d`, `k`, `f` nebo `p`, `t`, `y`. Sedí 8 z 9 znaků řady, kterými kniha píše; nesedí `y`, které stojí na lichém místě a slova většinou zavírá.
+- **Výjimka z rámečku výš má pravidlo.** `l`, `r` a `m`, které v řadě jsou a před řádek se nepíšou, stojí na sudých místech (2, 4 a 8) a jsou to znaky, kterými slova končí. Na lichých místech stojí znaky, kterými se začíná: `o`, `d`, `k`, `f` nebo `p`, `t`, `y`. Sedí 8 z 9 znaků řady, kterými kniha píše; nesedí `y`, které stojí na lichém místě a slova většinou zavírá. Počet je ze čtení `c` na šestnáctém místě; od 11. 10. 2026 večer se to místo čte `e` ([rámeček](#vysoky-znak-v-lavici-jako-slozenina)), takže znaků řady, kterými kniha píše, je deset, a `e` stojí na sudém místě, ačkoli jím kniha slova končí zřídka (`-e` je v textu, jak je psán, jen jako kus přilepený k dalšímu slovu); číslo je k přeměření.
 - **Znaky pro začátek řádku a odstavce stojí souměrně kolem devátého místa:** `d` a `y` šest míst od něj (3. a 15. místo), `k` a `t` dvě (7. a 11.), `f` nebo `p` přímo na něm. Čím větší začátek, tím blíž středu: popisek a text v kruhu začíná nejčastěji `o` (1. místo), řádek `d` nebo `y`, odstavec `k`, `t`, `p` nebo `f`.
 - **Čtvrtý prstenec střídá stejně, po skupinách:** mezi dvěma znaky, kterými se začíná, má vždy aspoň dva jiné.
-- **Co nesedí:** `s`, čtvrtý nejčastější znak řádku, v řadě není. Osm míst nese znaky, kterými kniha nepíše, a o těch nejde říct nic. Skupiny značek prstenců 1 a 3 střídání nedrží. Viděno až po prohlédnutí a stojí to na devíti znacích.
+- **Co nesedí:** `s`, čtvrtý nejčastější znak řádku, v řadě není. Sedm míst nese znaky, kterými kniha nepíše, a o těch nejde říct nic (do 11. 10. 2026 osm: šestnácté místo se četlo `c`, teď `e`, a to je znak textu, který na sudém místě stojí). Skupiny značek prstenců 1 a 3 střídání nedrží. Viděno až po prohlédnutí a stojí to na devíti znacích.
 - **Přepočet druhými agenty:** čísla sedí. Oba sloupce znaků před řádky (f66r a f49v) berou z lichých míst 34 znaků z 37, kdežto čtvrtý prstenec bere z obou (10 z lichých, 8 ze sudých). Značky prstenců 1 a 3 jsou jako jednotlivé znaky taky hlavně z lichých míst (23 z 31). Proti: ruka 4 znakem z devátého místa odstavec nezačíná nikdy (0 z 29), a `q` se `s`, které v řadě nejsou, otvírají 27 % řádků.
-- **K otázce, jestli je `v` oddělovač:** znaky, kterými kniha nepíše, stojí na místech 5, 6, 10, 12, 13, 14, 16 a 17. Místa 5 a 13 (`v` a 170) leží právě mezi dvojicí pro řádek (`d`, `y`) a dvojicí pro odstavec (`k`, `t`).
+- **K otázce, jestli je `v` oddělovač:** znaky, kterými kniha nepíše, stojí na místech 5, 6, 10, 12, 13, 14 a 17 (do 11. 10. 2026 i na šestnáctém, čteném `c`). Místa 5 a 13 (`v` a 170) leží právě mezi dvojicí pro řádek (`d`, `y`) a dvojicí pro odstavec (`k`, `t`).
 
 Skript `scripts/wheel_as_manual_figures.py`, výpis `data/wheel_as_manual_figures_run.txt`.
 
@@ -165,7 +166,7 @@ Po směru hodinových ručiček, od začátku prstence, rozdělený na stejné �
 
 | čtvrtina | přepis po směru hodinových ručiček | položek | znaků i se slovy |
 |---|---|---|---|
-| 1. | **`v`** **`l`** **`r`** **`m`** `aiin` **`d`** **`170`** **`c`** **`f`** **`s`** **`y`** **`l`** | 12 | 14 |
+| 1. | **`v`** **`l`** **`r`** **`m`** `aiin` **`d`** **`170`** **`e`** **`f`** **`s`** **`y`** **`l`** | 12 | 14 |
 | 2. | **`k`** **`x`** **`l`** **`r`** **`171`** `ar` **`o`** **`r?`** **`y`** **`t`** **`l`** | 11 | 12 |
 | 3. | **`s`** **`d`** **`y`** `dar` `teodar` `otodal` | 6 | 18 |
 | 4. | `sheky` `oteeody` **`x`** **`s`** **`l`** **`o`** | 6 | 15 |
@@ -431,7 +432,7 @@ Podklad je sken kola s naším čtením u každé položky. Barevný pás jsou d
 
 | konec | na kole začíná další položka na | v textu začíná další slovo na (podíl, %) | švů textu s tím koncem, jejichž dvojice na kole stojí |
 |---|---|---|---|
-| `y` | `d` 6×, `c` 4×, `s` 2×, `o` 2×, `x` 2×, `p` 1×, `a` 1×, `v` 1×, `sh` 1×, `ch` 1×, `l` 1×, `t` 1× | `q` 32, `o` 20, `ch` 11, `l` 8, `d` 7, `sh` 5 | 59,0 % |
+| `y` | `d` 6×, `e` 4×, `s` 2×, `o` 2×, `x` 2×, `p` 1×, `a` 1×, `v` 1×, `sh` 1×, `ch` 1×, `l` 1×, `t` 1× | `q` 32, `o` 20, `ch` 11, `l` 8, `d` 7, `sh` 5 | 59,0 % |
 | `n` | `d` 2×, `o` 2×, `v` 1×, `k` 1×, `a` 1× | `o` 34, `ch` 27, `sh` 14, `q` 7, `a` 6, `y` 5 | 43,6 % |
 | `r` | `o` 7×, `v` 4×, `d` 2×, `y` 2×, `s` 1×, `sh` 1×, `m` 1×, `t` 1× | `o` 30, `a` 24, `ch` 17, `sh` 13, `q` 5, `y` 4 | 48,9 % |
 | `l` | `d` 8×, `o` 3×, `s` 2×, `k` 2×, `sh` 2×, `r` 2×, `g` 1×, `y` 1×, `v` 1× | `o` 21, `ch` 20, `sh` 14, `k` 10, `q` 9, `d` 7 | 56,8 % |
@@ -439,6 +440,7 @@ Podklad je sken kola s naším čtením u každé položky. Barevný pás jsou d
 | `s` | `o` 5×, `y` 3×, `l` 2×, `v` 1×, `a` 1×, `s` 1×, `d` 1× | `a` 43, `o` 24, `ch` 11, `sh` 8, `q` 4, `y` 3 | 75,4 % |
 | `d` | `r` 4×, `o` 2×, `s` 1×, `l` 1×, `y` 1× | `q` 25, `o` 21, `ch` 11, `a` 10, `l` 9, `y` 9 | 41,8 % |
 
+- Dvojice `y` `e` (patnácté a šestnácté místo řady, čtyřikrát) je tu od 11. 10. 2026 vedená místo `y` `c`; podíly v posledním sloupci jsou spočítané se čtením `c`.
 - Po `o` a `s` říká kolo totéž co text: po `o` přijde `l`, `d` nebo `r`, po `s` `o` a `a` (dvojici na kole má 61 % a 75 % švů s těmi konci). Po `r` má kolo hlavně `o`; `a`, které v textu po `r` přijde ve čtvrtině případů, na kole po `r` není.
 - Tabulka není deterministická stejným způsobem jako šev: `l` stojí na čtvrtém prstenci pětkrát a pokaždé má za sebou něco jiného. Co přijde, by pak určovalo místo, kde zrovna prst je.
 
@@ -785,7 +787,7 @@ Pro každé místo řady jsem vedla čtyři čáry, v každé čtvrtině jednu: 
 | 13 | `170` | 4, 24° | 184, 188, 159, 198 | 90°, 87°, 85°, 98° |
 | 14 | `171` | 9, 41° | 197, 197, 162, 212 | 91°, 84°, 86°, 99° |
 | 15 | `y` | 10, 43° | 204, 204, 166, 220 | 92°, 83°, 87°, 98° |
-| 16 | `c` | 15, 56° | 210, 203, 164, 226 | 92°, 81°, 86°, 101° |
+| 16 | `e` | 15, 56° | 210, 203, 164, 226 | 92°, 81°, 86°, 101° |
 | 17 | `172` | 17, 65° | 213, 202, 163, 229 | 90°, 82°, 85°, 103° |
 
 - **U třetího místa řady, znaku `d`, se čtyři čáry sejdou v jednom bodě na 1 až 2 body skenu.** U sousedních míst se míjejí o 20 a víc, dál po řadě o desítky až stovky.
@@ -821,7 +823,7 @@ A řada sama je do kříže rozvržená, jen ne kolem středu kružnic. Přímka
 | 13 | `170` | 86.3° | 63, 185° |
 | 14 | `171` | 87.1° | 80, 186° |
 | 15 | `y` | 87.6° | 82, 194° |
-| 16 | `c` | 87.3° | 101, 193° |
+| 16 | `e` | 87.3° | 101, 193° |
 | 17 | `172` | 85.8° | 108, 198° |
 
 ### Čáry ze středu do každého `v`
@@ -889,11 +891,11 @@ Každým ze 68 znaků řady vede paprsek od čtvrtého prstence ven k prvnímu, 
 | 9 | `f` | 350° | `okees` | `shes` | · |
 | 10 | `169v` | 357° | · | `o` | `d` |
 | 11 | `t` | 4° | `soefchees` | `d` | `170` |
-| 12 | `r?` | 10° | `l` | `okeeod` | `c` |
+| 12 | `r?` | 10° | `l` | `okeeod` | `e` |
 | 13 | `170` | 17° | `sos` | `okeeod` | `f` |
 | 14 | `171` | 24° | `okey` | `l` | `s` |
 | 15 | `y` | 30° | · | · | · |
-| 16 | `c` | 35° | · | `lkeeol` | `l` |
+| 16 | `e` | 35° | · | `lkeeol` | `l` |
 | 17 | `172` | 42° | `o` | `lkeeol` | · |
 
 **2. čtvrtina**
@@ -915,7 +917,7 @@ Každým ze 68 znaků řady vede paprsek od čtvrtého prstence ven k prvnímu, 
 | 13 | `170` | 106° | `daiir` | `chedaiin` | `r?` |
 | 14 | `171` | 114° | `otey` | `chedaiin` | `y` |
 | 15 | `y` | 121° | · | · | `t` |
-| 16 | `c` | 126° | `dshdy` | `k` | · |
+| 16 | `e` | 126° | `dshdy` | `k` | · |
 | 17 | `172` | 131° | · | `eeety` | · |
 
 **3. čtvrtina**
@@ -937,7 +939,7 @@ Každým ze 68 znaků řady vede paprsek od čtvrtého prstence ven k prvnímu, 
 | 13 | `170` | 195° | · | `tchor` | `teodar` |
 | 14 | `171` | 201° | · | `sh` | · |
 | 15 | `y` | 207° | `okeey` | · | `otodal` |
-| 16 | `c` | 211° | · | `kedar` | `otodal` |
+| 16 | `e` | 211° | · | `kedar` | `otodal` |
 | 17 | `172` | 217° | `daram` | `kedar` | `otodal` |
 
 **4. čtvrtina**
@@ -959,7 +961,7 @@ Každým ze 68 znaků řady vede paprsek od čtvrtého prstence ven k prvnímu, 
 | 13 | `170` | 279° | `dydas` | · | · |
 | 14 | `171` | 285° | · | `daro` | `l` |
 | 15 | `y` | 291° | `sher` | · | · |
-| 16 | `c` | 294° | `sher` | `v` | · |
+| 16 | `e` | 294° | `sher` | `v` | · |
 | 17 | `172` | 299° | `saiin` | · | · |
 
 ### Čáry ze středu do znaků, které jsou jen na kole
@@ -1013,7 +1015,7 @@ Každé `v`, které na kole stojí samo, je v kroužku. Ze středu jím vede č�
 - **Všechny tři značky `v`, které stojí samy, jsou u začátku prstenců, do patnácti stupňů od sebe,** a jejich čáry jdou ven jedním svazkem:
   - `v` na začátku prvního prstence stojí přímo pod prvním znakem slova `dairal`, které je vně kola; šipka na obrázku končí v jeho inkoustu ([rámeček níž](#dairal-jako-vsuvka)).
   - `v` ve čtvrtém prstenci (mezi `o` a `l`) jde přes `daiin`, první slovo třetího prstence, a dál mezerou, kterou řada i první prstenec začínají.
-  - `v` na konci třetího prstence jde přes `c` řady a slovo `sher` prvního prstence.
+  - `v` na konci třetího prstence jde přes `e` řady a slovo `sher` prvního prstence.
 - **Čáry z `v` řady** jdou přes slova `soeos`, `ofol`, `pchchy` a `okal` prvního prstence. Nic společného na nich nevidím.
 - **U `v` čtvrtého prstence přepis váhá:** zapisuje ho `[v:a]`, tedy „`v`, možná `a`“. Je to jediné `v` kola, u kterého přepis jiné čtení nabízí. Jedna ze tří značek ve svazku u začátku prstenců tedy může být `a`.
 
@@ -1345,9 +1347,9 @@ raral   d    lchey lkeedy chety shekaly shckhar
 ### Co na něm stojí
 
 1. Kolo je na listu f57. Ten list je jedna půlka přeloženého archu. Druhá půlka téhož archu je list f66.
-2. Na f66 je po levém okraji napsaný sloupec 34 samostatných znaků, jeden pod druhým. Žádná slova, jen znaky: `y o s sh y d o f 169 x air d sh y f f y o d s f c 172 x t o 195 l r t o x p d`. 27 z nich jsou znaky řady sedmnácti z kola.
+2. Na f66 je po levém okraji napsaný sloupec 34 samostatných znaků, jeden pod druhým. Žádná slova, jen znaky: `y o s sh y d o f 169 x air d sh y f f y o d s f e 172 x t o 195 l r t o x p d`. 27 z nich jsou znaky řady sedmnácti z kola.
 3. Dva z těch znaků jsou znaky 169 a 172, tedy dva z těch čtyř, které jinak v celém rukopisu nikde nejsou. Mimo kolo existují jen tady.
-4. A nestojí tam náhodně. Nad 169 stojí `f` a nad 172 stojí `c`, přesně jako v řadě na kole, kde je pořadí `… f 169 …` (deváté a desáté místo) a `… c 172` (šestnácté a sedmnácté). Kdo psal ten sloupec, měl řadu z kola před sebou nebo v hlavě. K oběma místům mají poznámku „srovnej f57v“ už autoři přepisu.
+4. A nestojí tam náhodně. Nad 169 stojí `f` a nad 172 stojí `e`, přesně jako v řadě na kole, kde je pořadí `… f 169 …` (deváté a desáté místo) a `… e 172` (šestnácté a sedmnácté); znak u řádku f66r.70 čte přepis `c`, my od 11. 10. 2026 `e`, stejně jako šestnácté místo řady ([rámeček](#vysoky-znak-v-lavici-jako-slozenina)). Kdo psal ten sloupec, měl řadu z kola před sebou nebo v hlavě. K oběma místům mají poznámku „srovnej f57v“ už autoři přepisu.
 5. Vedle sloupce znaků je na f66 ještě sloupec patnácti slov: `rary`, `sals` (přepis váhá mezi `rals` a `sals`; na skenu čteme `sals`), `qor`, `dary`, `ykeol`, `saly`, `salf`, `fary`, `qotesy`, `ykaly`, `doly`, `saiin`, `qokal`, `qolsa`, `raral`. Šesté z nich je `saly`. Tímtéž slovem začíná za značkou `v` vnější prstenec kola; přepis ho tam dělí nejistou mezerou (`sal,y`) a písař ho psal rozepsaně ([mezery](#prstence-1-a-3-rewrite-rules)). V celém rukopisu stojí `saly` pětkrát: na kole, tady a třikrát v textu jiných listů (f73v.22, f80v.7, f116r.3). `salf` hned pod ním je v knize jen tady.
 6. V textu na f66 stojí i `dairal`, to osamělé slovo vně kola. V celé knize je jen pětkrát.
 
@@ -1390,7 +1392,7 @@ Pět háčků čtvrtého prstence (323°, 24°, 70°, 137°, 282°) je jeden tva
 - **Ve třetím prstenci je 169 taky:** místo, které přepis čte `vo`, je `v` a smyčka ze 169, zrcadlově proti řadě a přímo pod jejím `169v`.
 - **Sloupec znaků na listu má zvláštní znaky kola:** 169 a 172 stojí v řadě a mimo ni jen ve třetím prstenci a tady; `sh` jako samostatný znak je na kole jen v prvním a třetím prstenci a tady stojí dvakrát, u `sals` a `saly`. 170 a 171 jsou ve čtvrtém prstenci a tady nejsou. Jestli sloupec bere z řady, nebo z prstenců, z toho rozhodnout nejde.
 - **Znak 195 ve sloupci je podle RemoteFox 172** (tatáž vidlička, bledší). Znak vedený jako 169 má tečku jako 170; otevřené.
-- **Oba číslované znaky mají ve sloupci za sebou `x`:** `f 169 x` a `f c 172 x`. `v` sloupec nemá ani jednou.
+- **Oba číslované znaky mají ve sloupci za sebou `x`:** `f 169 x` a `f e 172 x`. `v` sloupec nemá ani jednou.
 
 Podrobně: [zápis](ZNACKY.md#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je), I71.
 
@@ -1429,23 +1431,23 @@ Totéž bez ruční tabulky: slovo se rozdělí podle pravidel projektu a čára
 
 ![Slova listu f66r s vysokým znakem vepsaným do lavice vyříznutá ze skenu, pod nimi znak c a vysoké znaky z řady kola, slova kola s vysokým znakem vedle lavice a nápis ze středu kola](images/teorie/f66r_slozene_znaky.jpg)
 
-Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, vyříznutá ze skenu a popsaná čtením přepisu. Pod nimi kolo: znak `c` ze šestnáctého místa řady ve všech čtyřech čtvrtinách, vysoké znaky řady, slova, ve kterých kolo píše vysoký znak a lavici vedle sebe, a nápis ze středu.
+Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, vyříznutá ze skenu a popsaná čtením přepisu. Pod nimi kolo: znak `e` ze šestnáctého místa řady ve všech čtyřech čtvrtinách (do 11. 10. 2026 čtený `c`), vysoké znaky řady, slova, ve kterých kolo píše vysoký znak a lavici vedle sebe, a nápis ze středu.
 
 - **Na prstencích kola není ani jeden.** Čtyři prstence mají 185 položek a `cth`, `ckh`, `cph` ani `cfh` není v žádné. Na celém listu s kolem stojí takový znak jednou: `ocfhor` na paprsku ve středu.
 - **Text hned vedle je píše běžně.** Řádky listu f66r jich mají osmnáct, celá kniha přes dva tisíce.
-- **Díly na kole jsou.** Řada sedmnácti má vysoké znaky `k`, `f`/`p` a `t` a na šestnáctém místě znak, který přepis čte `c`: levou půlku lavice psanou zvlášť. V běžném textu se sama skoro nepíše ([Šestnáctý znak řady](#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)).
+- **Díly na kole jsou.** Řada sedmnácti má vysoké znaky `k`, `f`/`p` a `t` a na šestnáctém místě `e`, jeden oblouček (přepis ho čte `c`; od 11. 10. 2026 večer ho čteme `e`, důvod je v rámečku níž; [Šestnáctý znak řady](#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach)).
 - **Kde kolo píše vysoký znak s lavicí, píše je vedle sebe:** `tchor` a `ofchey` ve třetím prstenci, `pchchy` a `soefchees` v prvním. Kniha zná obojí: `cthor` stojí 43krát a `tchor` 22krát.
 - **Jak znak vypadá.** RemoteFox ho na barevném tisku čte jako `e`, vysoký znak, `e`: u `cthdy` má v přepisu poznámku „looks more like `etedy`“. Přepis na kole váhá stejně, u `ofchey` vede vedle `che` druhé čtení `eee`.
 - **Z čeho je složený, počítání neurčí.** Rozepsaný jako vysoký znak a lavice dá slovo, které kniha píše i jinde, u 71 % slov, jako `e`, vysoký znak, `e` u 34 %. Jenže s lavicí prostě vypuštěnou to vyjde u 74 %: krátký tvar je slovem skoro vždy. Čtení `e`, vysoký znak, `e` má jeden důsledek navíc: složeným znakem začíná 822 slov knihy, na `e` jich začíná 137.
 - **`ee` po `k` a lavice po `t` jako dva zápisy téhož** ([pokus 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit), hypotéza 6). Třetí prstenec říká tutéž řadu šesti slov dvakrát, a kde má poprvé `k` a `ee` (`lkeeol`), má podruhé `t` a lavici (`tchor`); `che` v `chedaiin` stojí proti `eee` v `eeety`. S lavicí počítanou za dvě `e` jde počet v obou řadách 3 3 2 2 1 0. V textu jsou dva obloučky po `t` spojené do lavice asi dvakrát častěji než po `k` (ruka 1 89,5 % proti 67,0 %, ruka 2 53 proti 28). To sedí s tím, jak RemoteFox čte `cth`: `e`, vysoký znak, `e`. Přepočet po arších: arch, který píše po `k` a `t` víc `ee`, píše po nich míň lavic (korelace −0,74 u ruky 2, −0,46 u ruky 3, −0,72 u ruky 1).
-- **Pod `c` řady stojí vysoký znak třetího prstence** ve třech čtvrtinách ze čtyř, do 2° (`k` slova `lkeeol`, značka `k` a vysoký znak slova `kedar`); při otáčení třetího prstence dokola to dá 10 poloh ze 720. Čtené jako „půl lavice a pod ní vysoký znak“ by to byl složený znak rozložený na dva pásy. Ve čtvrté čtvrtině stojí pod `c` zobáček, a na listu f66r se s tím nespojilo nic (pokus 27, další hypotézy). `c` bylo vybráno až po prohlédnutí: některý ze 17 znaků řady má vysoký znak třetího prstence pod sebou ve třech čtvrtinách v 63 polohách ze 720.
+- **Pod `e` řady stojí vysoký znak třetího prstence** ve třech čtvrtinách ze čtyř, do 2° (`k` slova `lkeeol`, značka `k` a vysoký znak slova `kedar`); při otáčení třetího prstence dokola to dá 10 poloh ze 720. Čtené jako „`e` a pod ním vysoký znak“ by to byl složený znak rozložený na dva pásy. Ve čtvrté čtvrtině stojí pod `e` zobáček, a na listu f66r se s tím nespojilo nic (pokus 27, další hypotézy). Znak (tehdy čtený `c`) byl vybrán až po prohlédnutí: některý ze 17 znaků řady má vysoký znak třetího prstence pod sebou ve třech čtvrtinách v 63 polohách ze 720.
 
 > !! **Lavice jsou dvě `e` spojená čárkou, a `cth` je `e t e` psané jedním tahem. Dvě věci, které stály každá jinde, říkají totéž** (11. 10. 2026, při čtení vedle sebe).
 >
 > 1. **Oko RemoteFox** ve vlastním přepisu listu (`papir_prepis.txt`, řádky f66r.52 a 53): `cthdy` „looks more like `etedy`“, `chcpheor` „looks more like `chepeeor`“. Na výřezech výš je to vidět: v `cthdy`, `chcthedy` i `qocthedy` stojí vysoký znak mezi dvěma obloučky a spojuje je táž čárka, jakou má lavice; `tchor` na kole má `t` a za ním dva obloučky s čárkou, `lkeeol` dva obloučky bez čárky, `eeety` tři obloučky bez čárky a za nimi `t`.
 > 2. **Počet z pokusu 27, hypotéza 6** ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit)): třetí prstenec dává řadu 3 3 2 2 1 0 dvakrát jen tehdy, když se lavice počítá za dvě `e` (`lkeeol` proti `tchor`, `okeeod` proti `deeodal`); v textu jdou dva obloučky po `t` do lavice dvakrát častěji než po `k` (ruka 1 89,5 % proti 67,0 %, ruka 2 53 proti 28); a arch, který píše víc `ee`, píše míň lavic (korelace −0,74, −0,46 a −0,72 u rukou 2, 3 a 1).
 >
-> Oko a počet se sešly, aniž o sobě věděly. Pro kolo to znamená: `ch`, `sh`, `cth`, `ckh`, `cph` a `cfh` nechybějí na prstencích znaků proto, že by byly zvláštní písmena, ale proto, že jsou to `e` a vysoký znak, které kolo má; čárka je zápis spojení, u `sh` k tomu háček. Jediný běžný znak textu, který pak kolo samostatně nemá, je `e` samo, a to kniha nepíše jinak než v řadách (`okey`, `okeey`, `eeety`), jako čárky `i`.
+> Oko a počet se sešly, aniž o sobě věděly. Pro kolo to znamená: `ch`, `sh`, `cth`, `ckh`, `cph` a `cfh` nechybějí na prstencích znaků proto, že by byly zvláštní písmena, ale proto, že jsou to `e` a vysoký znak, které kolo má; čárka je zápis spojení, u `sh` k tomu háček. Jediný běžný znak textu, který pak kolo samostatně nemá, je `e` samo, a to kniha nepíše jinak než v řadách (`okey`, `okeey`, `eeety`), jako čárky `i`. (Od 11. 10. večer, po prohlídce deseti holých `c` níž, čteme šestnácté místo řady a `c` čtvrtého prstence jako `e`: ani to kolu nechybí.)
 >
 > Neměřeno: kolik slov knihy po zápisu lavice jako `ee` a `cth` jako `ete` splyne s jiným slovem knihy, a co to udělá se švem a se stavbou slova. Stojí to na dvou řádcích listu a na jednom prstenci.
 >
@@ -1465,7 +1467,7 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 
 ![Čtvrtý prstenec kola kolem aiin a kolem ar, třetí prstenec kolem aiin a sloupec znaků listu f66r kolem air](images/teorie/f66r_aiin_jeden_znak.jpg)
 
-- **`aiin` stojí na kole mezi jednotlivými znaky.** Čtvrtý prstenec začíná 27 položkami, z nichž 25 je jeden znak a zbylé dvě jsou `aiin` a `ar`: `o` `v` `l` `r` `m` `aiin` `d` 170 `c` `f` … `l` `r` 171 `ar` `o` `r?` `y` … S `aiin` a `ar` jako jedním znakem nemá ten úsek výjimku; první slovo (`dar`) přijde až po něm.
+- **`aiin` stojí na kole mezi jednotlivými znaky.** Čtvrtý prstenec začíná 27 položkami, z nichž 25 je jeden znak a zbylé dvě jsou `aiin` a `ar`: `o` `v` `l` `r` `m` `aiin` `d` 170 `e` `f` … `l` `r` 171 `ar` `o` `r?` `y` … S `aiin` a `ar` jako jedním znakem nemá ten úsek výjimku; první slovo (`dar`) přijde až po něm.
 - **Na listu f66r je to stejné s `air`.** Stojí ve sloupci jednotlivých znaků, jedenáctý shora, mezi `x` a `d`. Je to jediná položka toho sloupce, která podle přepisu není jeden znak; s `air` jako jedním znakem je jich 34 z 34.
 - **Ve třetím prstenci stojí `aiin` samo,** hned za `daiin`.
 - **V knize** stojí jako slovo samo `aiin` 504krát, `ar` 403krát, `ain` 113krát, `air` 84krát a `aiir` 29krát. Některý z tvarů `ain`, `air`, `aiin`, `aiir` má 6374 slov z 39 026, každé šesté.
@@ -1486,13 +1488,13 @@ Obě hypotézy stojí na jednom kroku: co kolo nemá jako samostatný znak, to s
 |---|---|---|
 | `o` `y` `d` `l` `k` `r` `t` `sh` `s` `p` `m` `f` | 60 % | ano |
 | `a` | 8,7 % | jednou, v prvním prstenci, a hned za ním stojí samotné `r` |
-| `e` | 12,0 % | ne, jen uvnitř slov |
+| `e` | 12,0 % | ano, od 11. 10. 2026: šestnácté místo řady (čtyřikrát) a jedna položka čtvrtého prstence, do té doby čtené `c` |
 | `n` a čárky `i` | 7,9 % | ne, jen v `aiin` a `aiir` |
-| `ch` | 6,5 % | ne; je tam `sh` a `c`, levá půlka lavice |
+| `ch` | 6,5 % | ne; je tam `sh` a `e`, a lavice jsou dvě `e` spojená čárkou (rámeček výš) |
 | `q` | 3,2 % | ne, jen ve slově `qokar` |
 | `cth` `ckh` `cph` `cfh` | 1,2 % | ne, jen `ocfhor` ve středu |
 
-Hypotézy RemoteFox pokrývají řádek s `n` a čárkami a poslední řádek, a jediné samotné `a` kola stojí před `r`, takže ani `a` samo nejspíš není. Stejným krokem zbývají `e`, `ch` a `q`: `e` je druhý nejčastější znak textu a na kole samostatně nestojí ani jednou. Moje poznámka k tomu, ne nález: `e` se chová jako čárky `i`. Nestojí samo, píše se v řadách (`okey`, `okeey`) a čtvrtiny kola se liší právě jejich počtem ([pracovní stránka, pokus 11](remotefox_analyza_spojeni_dokumentu.md#pokus-11-ctvrtiny-rikaji-totez-ctyrikrat-pokazde-jinak)).
+Hypotézy RemoteFox pokrývají řádek s `n` a čárkami a poslední řádek, a jediné samotné `a` kola stojí před `r`, takže ani `a` samo nejspíš není. Stejným krokem zbývají `ch` a `q`. `e`, druhý nejčastější znak textu, na kole samostatně stojí od 11. 10. 2026, kdy šestnácté místo řady a `c` čtvrtého prstence čteme `e`; do té doby jsme to místo četly `c` a `e` tu vycházelo jako znak, který kolo nemá. Moje starší poznámka k tomu, ne nález: `e` se chová jako čárky `i`. Nestojí samo, píše se v řadách (`okey`, `okeey`) a čtvrtiny kola se liší právě jejich počtem ([pracovní stránka, pokus 11](remotefox_analyza_spojeni_dokumentu.md#pokus-11-ctvrtiny-rikaji-totez-ctyrikrat-pokazde-jinak)).
 
 **Soubory:** `scripts/f66r_compound_signs.py`, `data/f66r_compound_signs_run.txt`, obrázky `scripts/f66r_compound_signs_figure.py`
 

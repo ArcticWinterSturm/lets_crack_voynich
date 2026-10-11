@@ -9,7 +9,7 @@
 | salf | f66r.63 | 23 | f66r.64 | 48 | f | 21 | f66r.64 | f f | the nearest line is f66r.63 |
 | fary | f66r.65 | 52 | f66r.66 | 13 | y | 13 | f66r.66 | y o |  |
 | qotesy | f66r.67 | 44 | f66r.68 | 34 | d | 21 | f66r.67 | d s f | the nearest line is f66r.68 |
-| ykaly | f66r.69 | 63 | f66r.70 | 27 | c | 11 | f66r.70 | c 172 |  |
+| ykaly | f66r.69 | 63 | f66r.70 | 27 | e | 11 | f66r.70 | e 172 |  |
 | doly | f66r.72 | 4 | f66r.73 | 78 | x | 18 | f66r.72 | x t |  |
 | saiin | f66r.73 | 55 | f66r.74 | 20 | o | 23 | f66r.73 | o 195 l | the nearest line is f66r.74 |
 | qokal | f66r.75 | 46 | f66r.76 | 27 | r | 10 | f66r.76 | r t |  |

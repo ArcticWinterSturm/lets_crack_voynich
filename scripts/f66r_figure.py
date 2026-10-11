@@ -3,6 +3,10 @@ The leaf f66r with its transliteration written over the scan, for remotefox_anal
 (images/teorie/f66r_sken_s_prepisem.jpg): over every word of the text its reading in Latin letters, over every
 word of the column of words its reading, and beside every sign of the column of signs its reading.
 
+Read      The sign of the column by the line f66r.70, the twenty-second (`c` in the transliteration and in the
+          table of heights), is read `e` (READ; RemoteFox, 11 Oct 2026, as the sixteenth place of the row of
+          the wheel: one bow, the same as `e`). Every script that takes the column through read_rows()
+          gets that reading.
 Where     The rows of the leaf (the words and the signs of the two columns, the lines of the text) come with
           their heights from data/f66r_sloupce.tsv, measured on the scan. Where a word stands along its line
           is found here from the ink: the band of a line is followed along the line (the lines of this leaf
@@ -49,6 +53,7 @@ ROWS = Path("f66r_sloupce.tsv")
 TRANSLITERATION = Path("ZL3b-n.txt")
 PICTURE = Path("../images/teorie/f66r_sken_s_prepisem.jpg")
 LEAF = "f66r"
+READ = {("znak", 22): "e"}
 DARKER = 26
 PALE = 15
 AROUND = 24
@@ -327,10 +332,15 @@ def label(pen: ImageDraw.ImageDraw, text: str, across: float, down: float, room:
 
 
 def read_rows() -> dict[str, list[Row]]:
+    """
+    The rows of the leaf from the table of heights, the text of a sign of the column replaced where READ says
+    the project reads it otherwise than the transliteration.
+    """
     rows: dict[str, list[Row]] = {}
     with ROWS.open() as table:
         for row in csv.DictReader(table, delimiter="\t"):
-            rows.setdefault(row["druh"], []).append(Row(numbered(row["text"]) if row["druh"] == "znak" else row["text"], int(row["y_stred"]), int(row["y_horni"]), int(row["y_dolni"])))
+            text = READ.get((row["druh"], int(row["poradi"])), row["text"])
+            rows.setdefault(row["druh"], []).append(Row(numbered(text) if row["druh"] == "znak" else text, int(row["y_stred"]), int(row["y_horni"]), int(row["y_dolni"])))
 
     return rows
 

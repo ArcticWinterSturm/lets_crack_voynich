@@ -12,9 +12,12 @@ Pieces    PIECES: the three pieces of `saly` between its gaps, for the scripts t
           (in_pieces). The gap between sa and l is 0.85 degrees and that between l and y 1.05, the gaps
           round the word 1.55 and 2.5; in the height of the bodies of the letters that is 17 and 20 points of
           the scan, between s and a 7.
-Read      READ: `I` on the sixteenth place of the first quarter of the row is read `c`, as in the other three
-          quarters (a slip of the pen, written once in the whole manuscript); `{ch'}` in ring 3, written once
-          in the whole manuscript, is read as a `sh` whose hook came out as a short stroke.
+Read      READ: the sixteenth place of the row (`I` in the first quarter, a slip of the pen written once in the
+          whole manuscript, `c` in the other three) and the `c` of ring 4 (7.70 to 12.35 degrees, under the
+          sign 170) are read `e` (RemoteFox, 11 Oct 2026, after looking at ten bare `c` of the book: one
+          bow, the same as `e`; the bench `ch` is two bows joined by a bar and `cth` is `e t e`; till then
+          read `c`); `{ch'}` in ring 3, written once in the whole manuscript, is read as a `sh` whose hook
+          came out as a short stroke.
           CENTRE: the same for the centre: `ara?arar` of the transliteration, read `aralarar`; the fourth
           sign is whole on the scan, and after `ar` the script writes `al` twice as often as `ar`.
           `a` of ring 4 (111.40 to 114.55 degrees; the transliteration has `[a:?]`) is read `y` (RemoteFox,
@@ -38,7 +41,7 @@ MARKED = "#b00000"
 NUMBERED = "#7b1fa2"
 JOINED = {"prstenec1": [("sal", "y"), ("dy", "das"), ("s", "aiin")]}
 PIECES = {("prstenec1", "saly"): (("sa", 311.60, 315.35), ("l", 316.20, 318.20), ("y", 319.25, 321.00))}
-READ = {("prstenec3", "ch'"): "sh", ("prstenec2", "I"): "c", ("prstenec4", "a"): "y", ("prstenec1", "g"): "m"}
+READ = {("prstenec3", "ch'"): "sh", ("prstenec2", "I"): "e", ("prstenec2", "c"): "e", ("prstenec4", "c"): "e", ("prstenec4", "a"): "y", ("prstenec1", "g"): "m"}
 DOUBT = "#00a651"
 DOUBTED = {("prstenec2", 8.85), ("prstenec2", 98.70), ("prstenec2", 189.50), ("prstenec2", 272.20), ("prstenec4", 103.95)}
 CENTRE = {"ara?arar": "aralarar"}

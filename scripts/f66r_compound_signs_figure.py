@@ -5,7 +5,7 @@ wheel, so it is a compound of other signs; and ain, air, aiin, aiir is one sign 
 on the wheel.
 
 Compounds   images/teorie/f66r_slozene_znaky.jpg: every word of the lines of f66r with such a sign, cut from
-            the scan and enlarged; under them from the wheel of f57v the c of the row of seventeen in its four
+            the scan and enlarged; under them from the wheel of f57v the e of the row of seventeen (read c till 11 Oct 2026) in its four
             quarters, the gallows of the row, the words of rings 1 and 3 that write a gallows beside a bench,
             and the one word of the leaf of the wheel with such a sign (ocfhor on a ray of the centre).
 Runs        images/teorie/f66r_aiin_jeden_znak.jpg: the places of rings 4 and 3 where aiin and ar stand among
@@ -48,7 +48,7 @@ WORD_ENLARGED = 3
 WHEEL_ENLARGED = 2
 ROW = "prstenec2"
 QUARTER = 17
-ROW_SIGNS = (("c", 16, (0, 1, 2, 3)), ("k", 7, (0,)), ("f", 9, (0,)), ("p", 9, (2,)), ("t", 11, (0,)))
+ROW_SIGNS = (("e", 16, (0, 1, 2, 3)), ("k", 7, (0,)), ("f", 9, (0,)), ("p", 9, (2,)), ("t", 11, (0,)))
 ROW_CUT = (60, 985, 865)
 WHEEL_WORDS = (("prstenec3", "tchor"), ("prstenec3", "ofchey"), ("prstenec1", "pchchy"), ("prstenec1", "soefchees"))
 TEXT_RADIUS = {"prstenec1": 1125, "prstenec3": 725}
@@ -81,7 +81,7 @@ def main() -> None:
     print("== cut from the wheel of f57v ==")
     blocks = [
         flowed(f"List f66r: všech {len(found)} slov textu se znakem cth, ckh, cph nebo cfh (čtení přepisu)", [(cut_word(sheet, word), word.text) for word in found]),
-        flowed("Kolo, řada sedmnácti: c ze šestnáctého místa ve čtyřech čtvrtinách a vysoké znaky k, f, p, t", row_tiles(wheel, items[ROW])),
+        flowed("Kolo, řada sedmnácti: e ze šestnáctého místa ve čtyřech čtvrtinách a vysoké znaky k, f, p, t", row_tiles(wheel, items[ROW])),
         flowed("Kolo, prstence 3 a 1: vysoký znak a lavice vedle sebe", word_tiles(wheel, items)),
         flowed("Střed kola: jediné slovo listu f57v se složeným znakem (ocfhor)", [spoke_tile(wheel)]),
     ]

@@ -7,7 +7,7 @@
 | 2 | 65.2° | řada sedmnácti | prstenec 1: `ofol` |
 | 2 | 155.0° | řada sedmnácti | prstenec 1: `pchchy` |
 | 2 | 235.5° | řada sedmnácti | prstenec 1: `okal` |
-| 3 | 294.0° | značka | prstenec 2: `c`, prstenec 1: `sher` |
+| 3 | 294.0° | značka | prstenec 2: `e`, prstenec 1: `sher` |
 | 4 | 307.1° | značka | prstenec 3: `daiin`, prstenec 2: mezera, prstenec 1: mezera |
 
 the ink of `dairal`: 309.5 to 316.9 degrees, 1198 to 1272 points from the centre (by eye); the `v` under it: 309.1 degrees

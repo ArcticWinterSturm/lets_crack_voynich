@@ -22,7 +22,7 @@
       13 170    . / . / . / .
       14 171    . / . / . / .
       15 y      3,7 % / 40,7 % / 17,6 % / 1,7 %
-      16 c      . / . / . / .
+      16 e      . / . / . / .
       17 172    . / . / . / .
    picture f57v_rada_zacina_konci.jpg
 
@@ -52,7 +52,7 @@
 
 4  rings 1 to 3 from 355 degrees over 71 degrees
    prstenec1: soefchees@3 l@10 m@13 sos@18 okey@24 defo@33 f@39 o@41 rkedam@48 sh@57 ofol@64
-   prstenec2: 169v@357 t@4 r?@10 170@17 171@24 y@30 c@35 172@42 o@47 l@52 d@57 r@61 v@65
+   prstenec2: 169v@357 t@4 r?@10 170@17 171@24 y@30 e@35 172@42 o@47 l@52 d@57 r@61 v@65
    prstenec3: o@357 d@3 okeeod@14 l@24 o@28 lkeeol@39 dkedar@56
 
 5  count of e in the words of a ring, a bench counted as two, clockwise from the start bar

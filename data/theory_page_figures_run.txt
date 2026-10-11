@@ -2,7 +2,7 @@
 
 | místo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| znak | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `f` / `p` | `169v` ![znak 169](images/teorie/znak_169.jpg) | `t` | `r` | `170` ![znak 170](images/teorie/znak_170.jpg) | `171` ![znak 171](images/teorie/znak_171.jpg) | `y` | `c` | `172` ![znak 172](images/teorie/znak_172.jpg) |
+| znak | `o` | `l` | `d` | `r` | `v` | `x` | `k` | `m` | `f` / `p` | `169v` ![znak 169](images/teorie/znak_169.jpg) | `t` | `r` | `170` ![znak 170](images/teorie/znak_170.jpg) | `171` ![znak 171](images/teorie/znak_171.jpg) | `y` | `e` | `172` ![znak 172](images/teorie/znak_172.jpg) |
 
 ### Číslované znaky
 
@@ -75,7 +75,7 @@ Slova středu a slovo vně kruhu, která stojí i v prstencích: žádné
 
 | čtvrtina | přepis po směru hodinových ručiček | položek | znaků i se slovy |
 |---|---|---|---|
-| 1. | **`v`** **`l`** **`r`** **`m`** `aiin` **`d`** **`170`** **`c`** **`f`** **`s`** **`y`** **`l`** | 12 | 14 |
+| 1. | **`v`** **`l`** **`r`** **`m`** `aiin` **`d`** **`170`** **`e`** **`f`** **`s`** **`y`** **`l`** | 12 | 14 |
 | 2. | **`k`** **`x`** **`l`** **`r`** **`171`** `ar` **`o`** **`r`** **`y`** **`t`** **`l`** | 11 | 12 |
 | 3. | **`s`** **`d`** **`y`** `dar` `teodar` `otodal` | 6 | 18 |
 | 4. | `sheky` `oteeody` **`x`** **`s`** **`l`** **`o`** | 6 | 15 |
