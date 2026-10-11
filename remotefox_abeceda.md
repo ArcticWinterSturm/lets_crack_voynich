@@ -6,7 +6,7 @@ Naše teorie o abecedě, znak po znaku. Co na kole stojí a co ne, kde přepis �
 
 ## Tabulka
 
-Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku ze skenů, stejné jako na abecedě k tisku. *V knize* je počet glyfů v celém přepisu (všechny lokusy, slova s `?` vynechaná; lavice, vysoký znak v lavici a běh čárek jsou jeden glyf) a počet slov, ve kterých znak stojí. *Řada* jsou místa 1 až 17 v [řadě sedmnácti](remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti), *prstence* říkají, jestli znak stojí sám jako značka a ve kterých slovech stojí uvnitř; *sloupec f66r* je [sloupec znaků před řádky](remotefox_analyza_kola.md#cislovane-znaky-na-listu-a-na-kole) na listu naproti (jeho znak 195 je počítaný jako 172). Řádky `I`, `iiii` a `air` dole jsou zvláštnosti přepisu, ne znaky abecedy: `I` píše přepis jednou v knize a čtyřikrát na kole (čteme `e`), `air` stojí ve sloupci f66r jako jedna položka. Ve třetím prstenci stojí 169 ještě jednou, ve dvojici, kterou přepis čte `vo` a my `v` a 169; v tabulce je pod `v`.
+Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku ze skenů, stejné jako na abecedě k tisku. *V knize* je počet glyfů v celém přepisu (všechny lokusy, slova s `?` vynechaná; lavice, vysoký znak v lavici a běh čárek jsou jeden glyf) a počet slov, ve kterých znak stojí. *Řada* jsou místa 1 až 17 v [řadě sedmnácti](remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti), *prstence* říkají, jestli znak stojí sám jako značka a ve kterých slovech stojí uvnitř; *sloupec f66r* je [sloupec znaků před řádky](remotefox_analyza_kola.md#cislovane-znaky-na-listu-a-na-kole) na listu naproti (jeho znak 195 je počítaný jako 172). Řádky `iiii` a `air` dole jsou zvláštnosti přepisu, ne znaky abecedy: `air` stojí ve sloupci f66r jako jedna položka. Ve třetím prstenci stojí 169 ještě jednou, ve dvojici, kterou přepis čte `vo` a my `v` a 169; v tabulce je pod `v`.
 
 | znak | ukázka | v knize: tokenů | slov s ním | řada (místa 1 až 17) | prstenec 1 | prstenec 3 | prstenec 4 | sloupec f66r |
 |---|---|---|---|---|---|---|---|---|
@@ -41,7 +41,6 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 | `v` | ![v](images/abeceda/v.png) | 11 | 11 | 5, 10 | značka 2×; v `vs` | značka 1×; v `vo` | značka 1× | – |
 | `z` | ![z](images/abeceda/z.png) | 9 | 9 | – | – | – | – | – |
 | `u` | ![u](images/abeceda/u.png) | 8 | 8 | – | – | – | – | – |
-| `I` | – | 1 | 1 | – | – | – | – | – |
 | `iiii` | – | 1 | 1 | – | – | – | – | – |
 | `169` | ![169](images/abeceda/169.png) | 0 | 0 | 10 | – | – | – | 1× |
 | `170` | ![170](images/abeceda/170.png) | 0 | 0 | 13 | – | – | značka 1× | – |
@@ -49,7 +48,7 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 | `172` | ![172](images/abeceda/172.png) | 0 | 0 | 17 | – | značka 1× | – | 2× |
 | `air` | – | 0 | 0 | – | – | – | – | 1× |
 
-Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaždé `e` ([oddíl `h`](#h)). Není v ní ani `g`: přepis ho píše 150krát a je to lehce zkreslené `m` ([oddíl `g`](#g)).
+Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaždé `e` ([oddíl `h`](#h)). `I`, které přepis píše jednou v knize a čtyřikrát na kole, je `c`, a to je `e`. Není v ní ani `g`: přepis ho píše 150krát a je to lehce zkreslené `m` ([oddíl `g`](#g)).
 
 Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 
