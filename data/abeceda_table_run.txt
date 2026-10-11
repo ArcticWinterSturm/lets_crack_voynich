@@ -23,7 +23,6 @@ rings: prstenec1 51, prstenec2 68, prstenec3 31, prstenec4 35
 | `cth` | ![cth](images/abeceda/cth.png) | 918 | 917 | – | – | – | – | – |
 | `ckh` | ![ckh](images/abeceda/ckh.png) | 897 | 895 | – | – | – | – | – |
 | `f` | ![f](images/abeceda/f.png) | 426 | 424 | 9 | značka 1×; v `soefchees`, `defo`, `ofol` | v `ofchey`, `yf` | značka 1× | 4× |
-| `h` | ![h](images/abeceda/h.png) | 231 | 219 | – | – | – | – | – |
 | `cph` | ![cph](images/abeceda/cph.png) | 211 | 211 | – | – | – | – | – |
 | `iii` | ![iii](images/abeceda/iii.png) | 182 | 182 | – | – | – | – | – |
 | `g` | ![g](images/abeceda/g.png) | 150 | 150 | – | – | – | – | – |

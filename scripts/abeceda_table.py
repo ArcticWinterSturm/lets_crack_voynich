@@ -13,6 +13,7 @@ Column   f66r_figure.read_rows()["znak"]: how many rows of the column of signs a
 
 Sample   The samples of the sign cut from the scans, the same as on the printable alphabet
          (alphabet_sheet.samples_of_signs), laid side by side ENLARGED times into ../images/abeceda/<sign>.png.
+Left out The bare h of the transliteration (NOT_A_SIGN): on the scans it is an e every time (RemoteFox, 12. 10. 2026).
 Order    By the count in the book, the most written first; signs of the same count in the order of ORDER.
 
 No null: a table for the eye.
@@ -40,6 +41,7 @@ from q_marker import read_lines
 TOKEN = re.compile(r"@\d+;|c[ktpf]h|ch|sh|i+|.")
 ORDER = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "ii", "iii", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "x", "y", "z", "ch", "sh", "cth", "ckh", "cph", "cfh", "169", "170", "171", "172"]
 QUARTER = 17
+NOT_A_SIGN = ("h",)
 SAMPLES = Path("../images/abeceda")
 ENLARGED = 2
 BETWEEN = 6
@@ -86,7 +88,7 @@ def main() -> None:
     print("| znak | ukázka | v knize: tokenů | slov s ním | řada (místa 1 až 17) | prstenec 1 | prstenec 3 | prstenec 4 | sloupec f66r |")
     print("|---|---|---|---|---|---|---|---|---|")
     for glyph in order:
-        if glyph not in seen:
+        if glyph not in seen or glyph in NOT_A_SIGN:
             continue
         cells = [f"`{glyph}`", f"![{glyph}](images/abeceda/{samples[glyph]})" if glyph in samples else "–", str(tokens.get(glyph, 0)), str(words.get(glyph, 0))]
         cells.append(", ".join(str(p) for p in row_places.get(glyph, [])) or "–")
@@ -114,7 +116,7 @@ def saved_samples() -> dict[str, str]:
     names = {}
     for sign, those in sheet.samples_of_signs().items():
         tiles = [Image.fromarray(sheet.trimmed(sample).colour).convert("RGB") for sample in those]
-        if not tiles:
+        if not tiles or sign in NOT_A_SIGN:
             continue
 
         tiles = [tile.resize((tile.width * ENLARGED, tile.height * ENLARGED), Image.LANCZOS) for tile in tiles]

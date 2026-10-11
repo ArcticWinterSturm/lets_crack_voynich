@@ -31,7 +31,6 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 | `cth` | ![cth](images/abeceda/cth.png) | 918 | 917 | – | – | – | – | – |
 | `ckh` | ![ckh](images/abeceda/ckh.png) | 897 | 895 | – | – | – | – | – |
 | `f` | ![f](images/abeceda/f.png) | 426 | 424 | 9 | značka 1×; v `soefchees`, `defo`, `ofol` | v `ofchey`, `yf` | značka 1× | 4× |
-| `h` | ![h](images/abeceda/h.png) | 231 | 219 | – | – | – | – | – |
 | `cph` | ![cph](images/abeceda/cph.png) | 211 | 211 | – | – | – | – | – |
 | `iii` | ![iii](images/abeceda/iii.png) | 182 | 182 | – | – | – | – | – |
 | `g` | ![g](images/abeceda/g.png) | 150 | 150 | – | – | – | – | – |
@@ -50,6 +49,8 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 | `171` | ![171](images/abeceda/171.png) | 0 | 0 | 14 | – | – | značka 1× | – |
 | `172` | ![172](images/abeceda/172.png) | 0 | 0 | 17 | – | značka 1× | – | 2× |
 | `air` | – | 0 | 0 | – | – | – | – | 1× |
+
+Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaždé `e` ([oddíl `h`](#h)).
 
 Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 
@@ -92,7 +93,11 @@ Osm až patnáct výskytů v celé knize, na kole nikde. Nejspíš znaky, které
 
 ## `h`
 
-Samotné `h` píše přepis 231krát (lavice bez prvního obloučku, nejspíš). Na kole nikde. Neprohlíženo.
+> !! **RemoteFox (12. 10. 2026): samotné `h` přepisu je pokaždé `e`.** Znak to není a v tabulce nestojí.
+
+![Deset náhodných míst odstavcového textu, kde přepis píše samotné h; slovo je červeně podtržené](images/teorie/h_v_textu.jpg)
+
+Přepis ho píše 231krát, nejčastěji hned za lavicí nebo za vysokým znakem v lavici (`chckhhy`, `chcthhy`, `chhey`). Na kole nestojí nikde.
 
 ## `i`
 
