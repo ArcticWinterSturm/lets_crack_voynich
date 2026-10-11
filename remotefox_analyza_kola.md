@@ -1236,11 +1236,13 @@ Podrobně: pokusy 18 až 20 na [pracovní stránce](remotefox_analyza_spojeni_do
 
 **Soubory:** `scripts/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`, `scripts/f57v_empty_bands.py`, `data/f57v_empty_bands_run.txt`, `scripts/f57v_empty_bands_figure.py`
 
-### Čtvrtý prstenec je to, co se otáčí, a u něj se začíná
+### Otáčí se třetí a čtvrtý prstenec, a u čtvrtého se začíná
 
 > ?? **RemoteFox, hypotéza (11. 10. 2026):** „Spodek, kruh 4, je to, co se otáčí a kde se začíná (nevím, jestli u šifrování, nebo dešifrování). Proto je tam jednou a kruh 2 je tam 4×.“
 >
 > „Je to kruh, proto se s tím točí nebo hraje hra. Jinak by to byla tabulka jak na protější straně. Tabulky očividně znají.“
+>
+> Upřesnění téhož večera: „Otáčí se imho třetí a čtvrtej.“
 
 Co k tomu na stránkách už stojí (nic z toho není nové měření):
 
@@ -1248,7 +1250,7 @@ Co k tomu na stránkách už stojí (nic z toho není nové měření):
 - **Žádný ze čtyř postupů [pokusu 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit) neuměl říct, proč je řada čtyřikrát.** Tohle čtení to říká.
 - **Čára začátku čtvrtým prstencem nakreslená nejde.** Je vedená přes první prstenec, řadu a třetí prstenec ([Čtyři čtvrtiny a čára na začátku](#ctyri-ctvrtiny-a-cara-na-zacatku)). Čtvrtý prstenec má u toho místa `o` (před čárou) a hned za ním zobáček `v`.
 - **Znaky bloku na listu f66r možná říkají polohu čtvrtého prstence proti řadě.** Při otočení o 107,8° stojí `y` čtvrtého prstence pod `o` řady a zároveň `o` pod `y`; stejně to vyjde u všech šesti bloků, kde to jde zkusit ([pokus 24](remotefox_analyza_spojeni_dokumentu.md#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol)).
-- **Dosud se točilo jinak.** Pokusy otáčely třetím prstencem nebo vnitřním kolem vcelku (třetí a čtvrtý prstenec se středem, [Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)). Jestli se s čtvrtým prstencem točí i třetí a střed, tahle hypotéza neříká.
+- **Je to vnitřní kolo z hypotézy o dvou kolech** ([Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)): třetí a čtvrtý prstenec drží pohromadě a točí se proti prvnímu prstenci a řadě. Tak už otáčely pokusy 15, 20, 24 a 27, a polohy, které z nich vyšly (64°, 107,8° a 157°), jsou polohy právě téhle dvojice. Nové je, že se začíná u čtvrtého prstence a že řada je čtyřikrát kvůli němu. Jestli se s nimi točí i střed, hypotéza neříká.
 
 ### Substituční pravidla jako inverze: co bylo nahrazeno, v textu není
 
