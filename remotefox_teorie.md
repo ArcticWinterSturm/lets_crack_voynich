@@ -14,6 +14,8 @@ Dva obrázky téhož: přepis do latinky a sken s latinkou napsanou hned vně ka
 
 > !! **Podrobný rozbor kola znak po znaku je na stránce [Analýza kola](remotefox_analyza_kola.md):** [kde ho čteme jinak než přepis](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis) · [řada sedmnácti znaků v prstencích 2 a 4](remotefox_analyza_kola.md#prstence-2-a-4-znaky) · [šestnáctý znak řady](remotefox_analyza_kola.md#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach) · [pět znaků, které jsou v celém rukopisu jen tady](remotefox_analyza_kola.md#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady) · [prstence 1 a 3](remotefox_analyza_kola.md#prstence-1-a-3-rewrite-rules) · [nápisy ve středu](remotefox_analyza_kola.md#stred-ctyri-postavy-a-osm-napisu) · [list naproti, f66r](remotefox_analyza_kola.md#list-naproti-kolu-f66r)
 
+> !! **List naproti kolu, f66r, přečetl RemoteFox znovu sám z papíru:** [přepis a čím se liší od přepisu ZL](remotefox_f66r_alt_prepis.md).
+
 ## Co si myslím
 
 ### Postup psaní
