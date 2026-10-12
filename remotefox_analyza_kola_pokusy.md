@@ -1469,6 +1469,14 @@ Když je čtvrtina místo v řádku (I95), má s ním jít i to, co třetí prst
 
 **Soubory:** `scripts/line_position_profile.py`, `data/line_position_profile_run.txt`, FAKTA I96
 
+### Je osm nápisů ve středu kola jazyk přepsaný znak za písmeno?
+
+RemoteFox (12. 10. odpoledne): slova na prstencích můžou být šifrovací slova beze smyslu, ale střed může být návod. Osm nápisů přechodového grafu (`otodaram`, `oparairdly`, `otardaly`, `aralarar`, `okeely`, `ocfhor`, `arkaldy`, `olkeedal`) zvlášť, šest čtení znaků (jak je psáno; `sh` = `ch`; rodina `a` jeden znak bez a s `sh` = `ch`; lavice `ch` = `ee`, `sh` = `eye` bez a s rodinou `a`), deset jazyků včetně staré francouzštiny, sudoku jako u sloupce, nejvýš dva nápisy mimo slovník. Nula: 100 osmic různých slov knihy se stejnými délkami **po přečtení** (slovo bohaté na rodinu `a` se tím čtením zkrátí a krátká slova sedí na každý slovník). Kontrola: 10 osmic slov jazyka pod náhodnou záměnou.
+
+**Výsledek:** **ne.** V žádné z 60 kombinací jazyk × čtení nedá záměna 6 z 8. Nula 0 ze 100 ve 49 kombinacích, nejvýš 15 ze 100; kontrola 10 z 10 všude. Vedlejší zjištění ze sloupce f66r pod čtením „rodina `a` jeden znak“: 12 z 15 ve všech jazycích (latina, stará čeština, italianmed, `frm`, `ofr`; italština a mhg 14, enhg 15), ve staré francouzštině 17 záměn ve čtyřech nesouvisejících rodinách (`lot mal pot dit` i `met ara som vet`), a nikdy nesedí `ykeol`, `qotesy`, `sals`: krátká slova z krajů (`o a ar al r s y l d q f`) sedí na každý slovník, slova s `k`, `t`, `e` ne. Není to jazyk, je to délka slov po tom čtení.
+
+**Soubory:** `scripts/f57v_centre_languages.py`, `data/f57v_centre_languages_run.txt`, `data/f66r_wheel_languages_ofr_run.txt`, FAKTA I97
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.

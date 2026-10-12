@@ -4955,3 +4955,8 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 - dvě smyčky mezi slovy s vysokým znakem: 0,30 → 0,44 (z −9,9 od začátku, +8,3 od konce); ruce −3,7 / −3,9 / −10,3
 - kontrola jen `k`/`t`, bez `p`/`f`, bez prvních řádků: 0,27 → 0,38 (z −8,9); uvnitř E 0,24 → 0,34 (−6,5); uvnitř A 0,25 → 0,38 (−5,3)
 - → `k`/`t` jde s místem v řádku, počet `e` ne; I96
+
+### Osm nápisů středu kola proti deseti jazykům (`f57v_centre_languages.py`; voynich-fa, 12. 10. 2026 odpoledne)
+- šest čtení znaků, nejvýš dva nápisy mimo slovník, nula 100 osmic slov knihy s délkami po přečtení, kontrola 10 osmic slov jazyka pod záměnou
+- 0 zásahů z 60; nula 0/100 ve 49 kombinacích, nejvýš 15/100; kontrola 10/10 všude → I97
+- sloupec f66r pod čtením „rodina a jeden znak“: 12 z 15 v každém jazyce, 17 záměn ve čtyřech rodinách u ofr, `ykeol` `qotesy` `sals` nesedí nikdy: délka slov, ne jazyk

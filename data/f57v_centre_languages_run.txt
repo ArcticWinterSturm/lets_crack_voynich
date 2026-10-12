@@ -1,0 +1,143 @@
+centre: ['otodaram', 'oparairdly', 'otardaly', 'aralarar', 'okeely', 'ocfhor', 'arkaldy', 'olkeedal']; at most 2 of 8 outside the lexicon; node limit 40000 per level
+null: 100 sets of 8 distinct book words with the same sign lengths under the reading; control: 10 sets of 8 lexicon words under a random mapping
+
+== latin: 20270 lexicon words
+   -- čtení: jak je psáno (1s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: sh = ch (1s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak (34s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 1/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak, sh = ch (59s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye (0s); délky [8, 10, 8, 8, 6, 6, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye, rodina a jeden znak (1s); délky [6, 7, 6, 4, 6, 6, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+
+== ofr: 4272 lexicon words
+   -- čtení: jak je psáno (0s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: sh = ch (0s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak (2s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak, sh = ch (2s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye (0s); délky [8, 10, 8, 8, 6, 6, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye, rodina a jeden znak (0s); délky [6, 7, 6, 4, 6, 6, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+
+== frm: 8989 lexicon words
+   -- čtení: jak je psáno (0s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: sh = ch (0s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak (9s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak, sh = ch (11s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye (0s); délky [8, 10, 8, 8, 6, 6, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye, rodina a jeden znak (0s); délky [6, 7, 6, 4, 6, 6, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+
+== oldczech: 31726 lexicon words
+   -- čtení: jak je psáno (3s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: sh = ch (4s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak (203s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak, sh = ch (561s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 1/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye (1s); délky [8, 10, 8, 8, 6, 6, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye, rodina a jeden znak (6s); délky [6, 7, 6, 4, 6, 6, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+
+== mhg: 20819 lexicon words
+   -- čtení: jak je psáno (1s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: sh = ch (1s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak (38s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 2/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak, sh = ch (52s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 2/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye (0s); délky [8, 10, 8, 8, 6, 6, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye, rodina a jeden znak (2s); délky [6, 7, 6, 4, 6, 6, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+
+== enhg: 46252 lexicon words
+   -- čtení: jak je psáno (3s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: sh = ch (4s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak (233s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 15/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak, sh = ch (352s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 10/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye (1s); délky [8, 10, 8, 8, 6, 6, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye, rodina a jeden znak (12s); délky [6, 7, 6, 4, 6, 6, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+
+== italianmed: 6764 lexicon words
+   -- čtení: jak je psáno (0s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: sh = ch (0s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak (3s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak, sh = ch (3s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye (0s); délky [8, 10, 8, 8, 6, 6, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye, rodina a jeden znak (0s); délky [6, 7, 6, 4, 6, 6, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+
+== italian: 22860 lexicon words
+   -- čtení: jak je psáno (1s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: sh = ch (1s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak (42s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak, sh = ch (51s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 2/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye (0s); délky [8, 10, 8, 8, 6, 6, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye, rodina a jeden znak (2s); délky [6, 7, 6, 4, 6, 6, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+
+== occitan: 20305 lexicon words
+   -- čtení: jak je psáno (1s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: sh = ch (1s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak (58s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 2/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak, sh = ch (60s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 3/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye (0s); délky [8, 10, 8, 8, 6, 6, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye, rodina a jeden znak (2s); délky [6, 7, 6, 4, 6, 6, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+
+== castilian: 51439 lexicon words
+   -- čtení: jak je psáno (4s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: sh = ch (6s); délky [8, 10, 8, 8, 6, 4, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak (227s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 10/100 dosáhne 6; kontrola 10/10
+   -- čtení: rodina a jeden znak, sh = ch (616s); délky [6, 7, 6, 4, 6, 4, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 13/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye (1s); délky [8, 10, 8, 8, 6, 6, 7, 8]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+   -- čtení: lavice ch = ee, sh = eye, rodina a jeden znak (12s); délky [6, 7, 6, 4, 6, 6, 5, 7]
+      ne: ani 6 z 8 (prošlo 0..2 mimo slovník); nula 0/100 dosáhne 6; kontrola 10/10
+
