@@ -1,0 +1,7 @@
+column: ['rary', 'sals', 'qor', 'dary', 'ykeol', 'saly', 'salf', 'fary', 'qotesy', 'ykaly', 'doly', 'saiin', 'qokal', 'qolsa', 'raral']; glyph lengths [4, 4, 3, 4, 5, 4, 4, 4, 6, 5, 4, 4, 5, 5, 5]; 14 distinct signs
+searches allow up to two words outside the lexicon; a null or control value of 12 means nothing was found and the search was exhausted
+
+== ofr: 4272 lexicon words from 3 texts
+   column: no mapping makes 13 or more of 15 lexicon words (0.1s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (4s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (0s)
