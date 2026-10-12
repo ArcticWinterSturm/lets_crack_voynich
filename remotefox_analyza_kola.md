@@ -1636,6 +1636,10 @@ Podrobně: [řada značek](docs/pozorovani/rada_znacek.md#tri-mista), [značky n
 
 Čtvrté místo, kde před řádky stojí samostatné znaky: [sken f76r](data/scans/f76r.jpg), lázeňská část, ruka 2, hlavička „text“. První odstavec má 29 řádků a u devíti z nich stojí v levém okraji jeden znak: u řádků 4, 6, 8, 11, 14, 17, 21, 24 a 29, tedy po 2, 2, 3, 3, 3, 4, 3 a 5 řádcích. Čtou se `s d q s o l k r s`. Řádky, u kterých stojí, začínají `qokedy`, `qoaiin`, `qotedshedy`, `chorshedy`, `dcheedy`, `sheedy`, `soin`, `cheo`, `oteey`.
 
+![List f76r](images/teorie/f76r_sken.jpg)
+
+Levý okraj prvního odstavce se čtením každého znaku:
+
 ![Levý okraj f76r se čtením každého znaku](images/teorie/f76r_okraj_s_prepisem.jpg)
 
 Co o tom víme: `s` je tam třikrát, takže to nejsou pořadová čísla, a rozestupy jsou nepravidelné. Šest z devíti znaků je v řadě sedmnácti na kole (`s d o l k r`), `q` na kole není vůbec. Pořadí `o l k r` se s řadou (`o l d r … k`) neshoduje ([měření sloupců jednotlivých znaků](docs/pozorovani/cisla.md#f76r-f75v-f69r)). Jestli jsou to značky úseků odstavce, nebo nastavení jako sloupec na f49v, změřené není; proti f49v je rozdíl v ruce (2 proti 1) a v tom, že tu znak není u každého řádku.
