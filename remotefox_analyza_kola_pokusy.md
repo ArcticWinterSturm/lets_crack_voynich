@@ -1493,6 +1493,14 @@ RemoteFox 12. 10.: na f49v a f76r je znak před řádkem napsaný zvlášť, v t
 
 **Soubory:** `scripts/line_start_seam.py`, `data/line_start_seam_run.txt`, FAKTA I99
 
+### Vyrábí některé nastavení kola podle znaku slovo vedle něj?
+
+RemoteFox 12. 10.: constraint solver nad páry (znak, slovo vedle), který vyřazuje teorie nastavení. Páry: f49v (20), f76r (9), f66r (32, čtení RemoteFox), kolo (poslední značka skupiny a slovo za ní, 19), z knihy písmeno navíc a základ (A 751, B 1456) a vzorek švu (2 × 800). Teorie = kde A stojí (opis řady 1 až 4, prstenec 4) × proti čemu B (`v4`, `vo`, čára začátku, bez otočení) × co se čte (prstenec 1 pod `v4`/`vo`/`v3`, prstenec 3 pod čárou nebo pod A, proti A) × geometrie (nejbližší, okno ±12°, čtvrtina) × rys slova (první glyf, poslední, začátek, koncovka, první glyf jádra); 825 konzistentních. Trefa = rys slova se shoduje s rysem čtené položky; nula slova přeházená mezi znaky zdroje (100×); kontrola páry vyrobené jednou teorií. Druhá nula pro teorie, které na knize vyšly: položky čteného prstence přeházené po místech (100×).
+
+**Výsledek:** **ne.** Kontrola: zasazená teorie první, 60 z 60, z +14; ale 76 teorií má na kontrole z ≥ 3, protože „otoč B na A a čti pod B“ je totéž co „čti, co stojí proti A“, prostor je zdegenerovaný. Listy a kolo: nejlepší z f49v +2,6, f76r +2,3, f66r +3,2, kolo +3,2 při 825 teoriích, tedy náhoda. Kniha: písmena navíc dávají z až +12 (prstenec 4, čára, prstenec 1 pod `v4`: 247 tref z 1320 proti 143), ale proti kolu s přeházenými položkami jen z +1,3 až +3,0 s rozptylem ±30 až 85: trefy dělá `s` → `okal` a `d` → `aiin`, tedy tabulka písmene navíc (E14), kterou vyrobí kterákoli položka se správným prvním glyfem. Nastavení kola v tomhle prostoru slovo vedle znaku nevyrábí.
+
+**Soubory:** `scripts/wheel_pair_solver.py`, `data/wheel_pair_solver_run.txt`, `scripts/wheel_pair_solver_null.py`, `data/wheel_pair_solver_null_run.txt`, FAKTA I100
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.

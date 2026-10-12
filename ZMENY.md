@@ -10,6 +10,7 @@ Hotové věci jsou hned níž.
 
 ## 12. 10. 2026
 
+- **Solver teorií nastavení nad páry (znak, slovo vedle): nic.** 825 teorií (kde A, proti čemu B, co se čte, geometrie, rys slova) nad f49v, f76r, f66r, kolem a knihou; listy náhoda (z do +3,2), kniha z +12 jen z tabulky písmene navíc, proti přeházenému kolu z do +3. Kontrola zasazenou teorii vrátí. → `scripts/wheel_pair_solver.py`, `data/wheel_pair_solver_run.txt`, `docs/FAKTA.md` I100
 - **Písmeno navíc na začátku řádku nastavuje první slovo stejným směrem jako šev, ale ostřeji a nikdy před `q`;** znak před řádkem na f49v první slovo nepředpovídá (20 dvojic). Šev → písmena navíc 0,24 / 0,36 bitu, nula pod nulou, strop 0,51 / 0,62. → `scripts/line_start_seam.py`, `data/line_start_seam_run.txt`, `docs/FAKTA.md` I99
 - **Na stránce analýzy kola pod grafem středu tabulky, kam ukazují ruce a kam se dívají postavy** (čtení RemoteFox, nejisté). → `remotefox_analyza_kola.md`
 - **Na stránce analýzy kola nový oddíl „List f76r“** pod f49v: devět znaků `s d q s o l k r s` vedle prvního odstavce, obrázek okraje se čtením. → `remotefox_analyza_kola.md`, `scripts/f76r_figure.py`, `images/teorie/f76r_okraj_s_prepisem.jpg`

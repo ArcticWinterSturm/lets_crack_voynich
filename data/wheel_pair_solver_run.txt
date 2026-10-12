@@ -1,0 +1,87 @@
+pairs per source: f49v 20, f76r 9, f66r 32, kolo 19, navíc A 751, šev A 800, navíc B 1456, šev B 800, kontrola 60
+theories: 2100 combinations, 825 consistent (where A stands, against what, what is read, geometry, feature)
+
+== control: theories by z on the control pairs (the control was made by: řada 1 | v4 | prstenec 1 pod v4 | nejbližší | první glyf)
+   řada 1 | v4 | prstenec 1 pod v4 | nejbližší | první glyf
+      f49v 1/19 (nula 0.7, z +0.4); f76r 0/5 (nula 0.6, z -1.3); f66r 0/25 (nula 1.9, z -1.6); kolo 2/15 (nula 1.8, z +0.2); navíc A 21/521 (nula 19.0, z +0.6); šev A 52/640 (nula 53.7, z -0.3); navíc B 75/1056 (nula 37.3, z +6.6); šev B 33/646 (nula 26.0, z +2.2); kontrola 60/60 (nula 16.4, z +14.2)
+   řada 1 | v4 | prstenec 1 pod v4 | nejbližší | první glyf jádra
+      f49v 1/19 (nula 0.7, z +0.5); f76r 0/5 (nula 0.6, z -1.2); f66r 0/25 (nula 2.1, z -1.8); kolo 2/15 (nula 1.8, z +0.2); navíc A 21/521 (nula 19.3, z +0.5); šev A 52/640 (nula 53.6, z -0.3); navíc B 75/1056 (nula 37.1, z +7.2); šev B 33/646 (nula 25.8, z +2.0); kontrola 60/60 (nula 16.2, z +14.0)
+   řada 1 | bez otočení | prstenec 1 proti A | nejbližší | první glyf
+      f49v 1/19 (nula 0.6, z +0.5); f76r 0/5 (nula 0.5, z -1.0); f66r 0/25 (nula 2.0, z -1.6); kolo 2/15 (nula 1.8, z +0.2); navíc A 21/521 (nula 18.3, z +0.7); šev A 52/640 (nula 53.8, z -0.3); navíc B 75/1056 (nula 37.1, z +8.1); šev B 33/646 (nula 25.9, z +1.9); kontrola 60/60 (nula 15.6, z +13.9)
+   řada 1 | vo | prstenec 1 pod vo | nejbližší | první glyf
+      f49v 1/19 (nula 0.8, z +0.2); f76r 0/5 (nula 0.6, z -1.3); f66r 0/25 (nula 1.8, z -1.5); kolo 2/15 (nula 1.6, z +0.3); navíc A 21/521 (nula 18.7, z +0.7); šev A 52/640 (nula 54.4, z -0.5); navíc B 75/1056 (nula 37.6, z +6.7); šev B 33/646 (nula 26.6, z +1.6); kontrola 60/60 (nula 16.0, z +13.5)
+   řada 1 | vo | prstenec 1 pod vo | nejbližší | poslední glyf
+      f49v 3/19 (nula 3.6, z -0.5); f76r 1/5 (nula 0.9, z +0.2); f66r 5/25 (nula 2.9, z +1.9); kolo 3/15 (nula 1.7, z +1.2); navíc A 61/521 (nula 61.2, z -0.0); šev A 59/640 (nula 70.5, z -1.9); navíc B 140/1056 (nula 160.3, z -2.4); šev B 67/646 (nula 67.7, z -0.1); kontrola 60/60 (nula 19.9, z +13.0)
+
+== leaves and wheel: theories by excess hits over the null on f49v + f76r + f66r + kolo
+   řada 2 | vo | prstenec 1 pod vo | nejbližší | první glyf
+      f49v 3/19 (nula 1.4, z +1.5); f76r 1/5 (nula 0.2, z +1.7); f66r 4/25 (nula 2.3, z +1.2); kolo 5/15 (nula 2.8, z +1.5); navíc A 38/521 (nula 46.9, z -1.7); šev A 65/640 (nula 66.9, z -0.4); navíc B 84/1056 (nula 89.6, z -0.8); šev B 123/646 (nula 120.2, z +0.5); kontrola 6/60 (nula 13.1, z -2.3)
+   řada 2 | v4 | prstenec 1 pod v4 | nejbližší | první glyf
+      f49v 3/19 (nula 1.7, z +1.5); f76r 1/5 (nula 0.4, z +1.0); f66r 4/25 (nula 2.3, z +1.3); kolo 5/15 (nula 2.4, z +2.0); navíc A 38/521 (nula 45.6, z -1.3); šev A 65/640 (nula 66.9, z -0.4); navíc B 84/1056 (nula 90.4, z -0.8); šev B 123/646 (nula 120.2, z +0.6); kontrola 6/60 (nula 14.1, z -3.0)
+   řada 2 | vo | prstenec 1 pod vo | nejbližší | první glyf jádra
+      f49v 3/19 (nula 1.6, z +1.4); f76r 1/5 (nula 0.4, z +0.9); f66r 4/25 (nula 2.3, z +1.3); kolo 5/15 (nula 2.5, z +1.7); navíc A 38/521 (nula 47.2, z -1.5); šev A 65/640 (nula 66.5, z -0.3); navíc B 84/1056 (nula 89.6, z -0.7); šev B 123/646 (nula 120.0, z +0.6); kontrola 6/60 (nula 13.7, z -2.6)
+   řada 2 | bez otočení | prstenec 1 proti A | nejbližší | první glyf
+      f49v 3/19 (nula 1.7, z +1.4); f76r 1/5 (nula 0.5, z +0.8); f66r 4/25 (nula 2.2, z +1.6); kolo 5/15 (nula 2.6, z +1.9); navíc A 38/521 (nula 45.7, z -1.4); šev A 65/640 (nula 67.3, z -0.5); navíc B 84/1056 (nula 89.6, z -0.8); šev B 123/646 (nula 120.6, z +0.5); kontrola 6/60 (nula 13.6, z -3.1)
+   řada 2 | v4 | prstenec 1 pod v4 | nejbližší | první glyf jádra
+      f49v 3/19 (nula 1.7, z +1.3); f76r 1/5 (nula 0.4, z +1.0); f66r 4/25 (nula 2.4, z +1.2); kolo 5/15 (nula 2.5, z +1.7); navíc A 38/521 (nula 46.2, z -1.4); šev A 65/640 (nula 67.3, z -0.5); navíc B 84/1056 (nula 89.1, z -0.7); šev B 123/646 (nula 121.4, z +0.3); kontrola 6/60 (nula 13.4, z -2.5)
+   řada 2 | bez otočení | prstenec 1 proti A | nejbližší | první glyf jádra
+      f49v 3/19 (nula 1.7, z +1.2); f76r 1/5 (nula 0.4, z +1.0); f66r 4/25 (nula 2.4, z +1.3); kolo 5/15 (nula 2.7, z +1.7); navíc A 38/521 (nula 47.1, z -1.7); šev A 65/640 (nula 67.1, z -0.4); navíc B 84/1056 (nula 91.3, z -1.0); šev B 123/646 (nula 121.1, z +0.4); kontrola 6/60 (nula 13.6, z -2.7)
+   řada 2 | vo | prstenec 1 pod v4 | nejbližší | poslední glyf
+      f49v 7/19 (nula 3.5, z +2.4); f76r 0/5 (nula 0.8, z -1.3); f66r 5/25 (nula 3.5, z +1.0); kolo 3/15 (nula 1.5, z +1.3); navíc A 81/521 (nula 89.8, z -1.1); šev A 63/640 (nula 58.8, z +0.6); navíc B 173/1056 (nula 182.3, z -1.0); šev B 42/646 (nula 39.6, z +0.5); kontrola 12/60 (nula 5.8, z +3.8)
+   řada 1 | vo | prstenec 1 pod v4 | okno | poslední glyf
+      f49v 7/19 (nula 7.4, z -0.3); f76r 2/5 (nula 2.0, z +0.0); f66r 16/25 (nula 14.1, z +1.3); kolo 10/15 (nula 6.0, z +2.6); navíc A 256/521 (nula 269.0, z -1.7); šev A 359/640 (nula 357.3, z +0.2); navíc B 512/1056 (nula 561.1, z -5.1); šev B 435/646 (nula 430.1, z +0.6); kontrola 27/60 (nula 13.6, z +5.7)
+   řada 4 | vo | prstenec 1 pod v4 | nejbližší | poslední glyf
+      f49v 6/19 (nula 3.2, z +1.9); f76r 0/5 (nula 0.2, z -0.5); f66r 4/25 (nula 3.4, z +0.4); kolo 4/15 (nula 1.7, z +2.0); navíc A 44/521 (nula 47.4, z -0.5); šev A 49/640 (nula 58.0, z -1.4); navíc B 85/1056 (nula 104.3, z -2.3); šev B 62/646 (nula 60.9, z +0.2); kontrola 11/60 (nula 5.8, z +2.6)
+   řada 3 | vo | prstenec 3 pod čárou | okno | poslední glyf
+      f49v 11/19 (nula 7.6, z +1.8); f76r 2/5 (nula 2.2, z -0.2); f66r 9/25 (nula 7.6, z +0.8); kolo 4/15 (nula 3.5, z +0.3); navíc A 125/521 (nula 128.6, z -0.4); šev A 155/640 (nula 180.6, z -2.5); navíc B 304/1056 (nula 356.6, z -4.0); šev B 179/646 (nula 180.8, z -0.2); kontrola 21/60 (nula 18.5, z +0.9)
+   řada 3 | vo | prstenec 1 pod v4 | okno | první glyf jádra
+      f49v 5/19 (nula 3.8, z +0.9); f76r 3/5 (nula 1.6, z +1.9); f66r 6/25 (nula 5.8, z +0.1); kolo 9/15 (nula 6.9, z +1.3); navíc A 72/521 (nula 98.9, z -3.6); šev A 216/640 (nula 215.8, z +0.0); navíc B 94/1056 (nula 192.8, z -10.3); šev B 215/646 (nula 223.7, z -1.4); kontrola 13/60 (nula 30.2, z -5.2)
+   prstenec 4 | bez otočení | prstenec 1 proti A | okno | poslední glyf
+      f49v 10/20 (nula 7.3, z +1.4); f76r 4/8 (nula 4.0, z +0.0); f66r 9/26 (nula 9.2, z -0.1); kolo 6/14 (nula 3.7, z +1.4); navíc A 160/594 (nula 168.1, z -0.9); šev A 230/672 (nula 236.2, z -0.8); navíc B 413/1320 (nula 395.6, z +1.8); šev B 296/664 (nula 293.7, z +0.4); kontrola 24/46 (nula 18.3, z +1.9)
+
+== book: theories by z on the extra letters (navíc A + B)
+   prstenec 4 | čára | prstenec 1 pod v4 | nejbližší | první glyf
+      f49v 2/20 (nula 3.7, z -1.0); f76r 1/8 (nula 1.0, z -0.0); f66r 2/26 (nula 1.9, z +0.1); kolo 0/14 (nula 1.7, z -1.6); navíc A 87/594 (nula 53.2, z +5.8); šev A 75/672 (nula 54.0, z +3.2); navíc B 247/1320 (nula 142.9, z +12.2); šev B 133/664 (nula 93.5, z +5.9); kontrola 10/46 (nula 5.6, z +2.0)
+   prstenec 4 | čára | prstenec 1 pod v4 | nejbližší | první glyf jádra
+      f49v 2/20 (nula 4.2, z -1.3); f76r 1/8 (nula 1.0, z +0.0); f66r 2/26 (nula 2.0, z +0.0); kolo 0/14 (nula 1.6, z -1.6); navíc A 87/594 (nula 52.7, z +6.6); šev A 75/672 (nula 53.1, z +4.0); navíc B 247/1320 (nula 141.9, z +11.4); šev B 133/664 (nula 94.1, z +5.2); kontrola 10/46 (nula 5.5, z +2.3)
+   prstenec 4 | bez otočení | prstenec 1 proti A | nejbližší | první glyf jádra
+      f49v 0/20 (nula 0.2, z -0.6); f76r 1/8 (nula 0.8, z +0.3); f66r 2/26 (nula 3.5, z -1.0); kolo 2/14 (nula 1.9, z +0.1); navíc A 83/594 (nula 46.2, z +7.4); šev A 62/672 (nula 57.8, z +0.7); navíc B 153/1320 (nula 93.8, z +8.3); šev B 37/664 (nula 29.1, z +2.0); kontrola 18/46 (nula 10.6, z +3.4)
+   prstenec 4 | bez otočení | prstenec 1 proti A | nejbližší | první glyf
+      f49v 0/20 (nula 0.2, z -0.6); f76r 1/8 (nula 0.9, z +0.2); f66r 2/26 (nula 3.6, z -1.0); kolo 2/14 (nula 1.9, z +0.1); navíc A 83/594 (nula 46.8, z +6.2); šev A 62/672 (nula 57.2, z +0.9); navíc B 153/1320 (nula 93.1, z +8.9); šev B 37/664 (nula 29.2, z +2.2); kontrola 18/46 (nula 10.4, z +3.6)
+   řada 4 | vo | prstenec 3 pod čárou | nejbližší | první glyf
+      f49v 0/19 (nula 0.4, z -0.9); f76r 0/5 (nula 0.2, z -0.5); f66r 4/25 (nula 3.0, z +0.9); kolo 1/15 (nula 0.8, z +0.2); navíc A 23/521 (nula 25.0, z -0.5); šev A 32/640 (nula 41.9, z -1.9); navíc B 236/1056 (nula 130.7, z +14.3); šev B 19/646 (nula 27.6, z -2.3); kontrola 0/60 (nula 4.4, z -2.4)
+   řada 4 | vo | prstenec 3 pod čárou | nejbližší | první glyf jádra
+      f49v 0/19 (nula 0.5, z -1.0); f76r 0/5 (nula 0.2, z -0.5); f66r 4/25 (nula 3.0, z +0.9); kolo 1/15 (nula 0.8, z +0.3); navíc A 23/521 (nula 24.3, z -0.3); šev A 32/640 (nula 41.3, z -1.9); navíc B 236/1056 (nula 130.3, z +13.3); šev B 19/646 (nula 27.0, z -2.1); kontrola 0/60 (nula 4.5, z -3.0)
+   řada 4 | v4 | prstenec 1 pod v3 | okno | první glyf
+      f49v 6/19 (nula 6.3, z -0.3); f76r 1/5 (nula 1.1, z -0.2); f66r 7/25 (nula 7.0, z -0.0); kolo 5/15 (nula 6.1, z -1.1); navíc A 164/521 (nula 142.6, z +4.7); šev A 219/640 (nula 214.8, z +0.7); navíc B 254/1056 (nula 215.2, z +7.1); šev B 175/646 (nula 207.4, z -5.0); kontrola 34/60 (nula 25.4, z +4.6)
+   řada 4 | v4 | prstenec 1 pod v3 | okno | první glyf jádra
+      f49v 6/19 (nula 6.1, z -0.1); f76r 1/5 (nula 1.2, z -0.2); f66r 7/25 (nula 7.2, z -0.2); kolo 5/15 (nula 5.9, z -0.8); navíc A 164/521 (nula 142.0, z +4.7); šev A 219/640 (nula 215.0, z +0.6); navíc B 254/1056 (nula 215.4, z +7.0); šev B 175/646 (nula 207.7, z -4.6); kontrola 34/60 (nula 25.7, z +4.2)
+
+== book: theories by z on the seam sample (šev A + B)
+   řada 3 | v4 | prstenec 1 pod v4 | okno | první glyf jádra
+      f49v 5/19 (nula 5.0, z +0.0); f76r 1/5 (nula 0.6, z +0.8); f66r 6/25 (nula 6.1, z -0.0); kolo 6/15 (nula 6.3, z -0.4); navíc A 86/521 (nula 109.4, z -5.1); šev A 209/640 (nula 188.5, z +4.4); navíc B 131/1056 (nula 163.7, z -5.5); šev B 229/646 (nula 200.6, z +7.9); kontrola 34/60 (nula 27.8, z +2.9)
+   řada 3 | bez otočení | prstenec 1 proti A | okno | první glyf jádra
+      f49v 5/19 (nula 5.0, z +0.0); f76r 1/5 (nula 0.6, z +0.9); f66r 6/25 (nula 6.0, z +0.0); kolo 6/15 (nula 6.0, z +0.0); navíc A 86/521 (nula 109.7, z -4.8); šev A 209/640 (nula 188.7, z +4.6); navíc B 131/1056 (nula 164.2, z -6.7); šev B 229/646 (nula 201.6, z +7.1); kontrola 34/60 (nula 28.1, z +2.9)
+   řada 3 | vo | prstenec 1 pod vo | okno | první glyf jádra
+      f49v 5/19 (nula 5.0, z +0.0); f76r 1/5 (nula 0.7, z +0.7); f66r 6/25 (nula 6.0, z -0.0); kolo 6/15 (nula 6.2, z -0.2); navíc A 86/521 (nula 110.4, z -5.6); šev A 209/640 (nula 188.6, z +4.2); navíc B 131/1056 (nula 163.5, z -6.8); šev B 229/646 (nula 201.3, z +7.0); kontrola 34/60 (nula 27.9, z +3.0)
+   řada 3 | v4 | prstenec 1 pod v4 | okno | první glyf
+      f49v 5/19 (nula 5.0, z +0.0); f76r 1/5 (nula 0.5, z +1.0); f66r 6/25 (nula 6.2, z -0.1); kolo 6/15 (nula 6.1, z -0.1); navíc A 86/521 (nula 109.7, z -5.0); šev A 209/640 (nula 188.3, z +4.1); navíc B 131/1056 (nula 163.7, z -5.1); šev B 229/646 (nula 201.5, z +7.0); kontrola 34/60 (nula 28.2, z +2.8)
+   řada 3 | vo | prstenec 1 pod vo | okno | první glyf
+      f49v 5/19 (nula 5.0, z +0.0); f76r 1/5 (nula 0.6, z +0.9); f66r 6/25 (nula 6.3, z -0.2); kolo 6/15 (nula 6.3, z -0.3); navíc A 86/521 (nula 109.5, z -5.2); šev A 209/640 (nula 189.1, z +4.3); navíc B 131/1056 (nula 164.7, z -5.4); šev B 229/646 (nula 201.2, z +6.8); kontrola 34/60 (nula 27.9, z +2.6)
+   řada 3 | bez otočení | prstenec 1 proti A | okno | první glyf
+      f49v 5/19 (nula 5.0, z +0.0); f76r 1/5 (nula 0.5, z +1.0); f66r 6/25 (nula 6.2, z -0.1); kolo 6/15 (nula 6.3, z -0.3); navíc A 86/521 (nula 110.2, z -5.3); šev A 209/640 (nula 188.5, z +4.1); navíc B 131/1056 (nula 163.1, z -5.7); šev B 229/646 (nula 200.8, z +7.0); kontrola 34/60 (nula 27.9, z +2.9)
+   prstenec 4 | čára | prstenec 1 pod v4 | nejbližší | první glyf jádra
+      f49v 2/20 (nula 4.2, z -1.3); f76r 1/8 (nula 1.0, z +0.0); f66r 2/26 (nula 2.0, z +0.0); kolo 0/14 (nula 1.6, z -1.6); navíc A 87/594 (nula 52.7, z +6.6); šev A 75/672 (nula 53.1, z +4.0); navíc B 247/1320 (nula 141.9, z +11.4); šev B 133/664 (nula 94.1, z +5.2); kontrola 10/46 (nula 5.5, z +2.3)
+   prstenec 4 | čára | prstenec 1 pod v4 | nejbližší | první glyf
+      f49v 2/20 (nula 3.7, z -1.0); f76r 1/8 (nula 1.0, z -0.0); f66r 2/26 (nula 1.9, z +0.1); kolo 0/14 (nula 1.7, z -1.6); navíc A 87/594 (nula 53.2, z +5.8); šev A 75/672 (nula 54.0, z +3.2); navíc B 247/1320 (nula 142.9, z +12.2); šev B 133/664 (nula 93.5, z +5.9); kontrola 10/46 (nula 5.6, z +2.0)
+
+== how many theories reach z >= 3 on each source, of those readable there
+   f49v       readable  825  z>=3:   0  z>=5:   0  best z +2.6
+   f76r       readable  825  z>=3:   0  z>=5:   0  best z +2.3
+   f66r       readable  825  z>=3:   2  z>=5:   0  best z +3.2
+   kolo       readable  825  z>=3:   1  z>=5:   0  best z +3.2
+   navíc A    readable  825  z>=3:  44  z>=5:  10  best z +7.4
+   šev A      readable  825  z>=3:  26  z>=5:   0  best z +4.6
+   navíc B    readable  825  z>=3:  93  z>=5:  44  best z +14.3
+   šev B      readable  825  z>=3:  37  z>=5:  16  best z +7.9
+   kontrola   readable  825  z>=3:  76  z>=5:  32  best z +14.2

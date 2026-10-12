@@ -4968,3 +4968,7 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 ### Písmeno navíc na začátku řádku proti švu (`line_start_seam.py`; voynich-fa, 12. 10. 2026 odpoledne)
 - šev naučený uvnitř řádků, testovaný na (písmeno navíc, první glyf základu): A 0,24 bitu, B 0,36; nula −0,11 / −0,09; strop 0,51 / 0,62
 - stejný směr (s→a/o, o→l, d→a), ostřejší, po písmenu navíc nikdy q; f49v −0,13 (20), f76r 0,08 (9) → I99
+
+### Solver teorií nastavení nad páry znak–slovo (`wheel_pair_solver.py`; voynich-fa, 12. 10. 2026 odpoledne)
+- 825 teorií × 9 zdrojů; kontrola 60/60 z +14, ale 76 rovnocenných (otoč B na A a čti pod B = čti proti A)
+- listy a kolo: nejlepší z +2,3 až +3,2 (náhoda); kniha z až +12 (s→okal, d→aiin), proti přeházenému kolu z +1,3 až +3,0 → I100
