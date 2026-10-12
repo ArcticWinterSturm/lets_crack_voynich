@@ -10,7 +10,11 @@ letter, the move is kept when the trigram bits per letter fall, or with a small 
 restarts, ITERS moves each; many signs may share a letter). Score: mean bits per letter of the mapped stream under
 the language's trigram model (scripts/language_model.py, alphabet fold "medieval"). Null: the same unit with its
 glyphs shuffled, NULL_DRAWS draws, climbed the same way (the climb fits noise too, so the null is what it reaches
-on noise of the same length and glyph counts). z = (null mean - real) / null sd. Control: for every language,
+on noise of the same length and glyph counts). The bits alone do not decide: the glyphs of the manuscript have
+steep counts and a strong order of their own, so a mapped unit scores below its shuffle in every language. What
+decides is the lexicon: the mapped stream is cut into words of the language (Language.segment) and the share of
+letters inside lexicon words of MIN_WORD+ letters is compared with the same share for the shuffled unit after its
+own climb, and with the control. Control: for every language,
 CONTROL_CHUNKS windows of its held-out text of the median unit length, each glyph renamed by a random one-to-one
 key, climbed with the same language; those must come out far below their own null.
 Languages: the European groups of data/period (LANGUAGES).
@@ -39,6 +43,7 @@ RESTARTS = 2
 NULL_DRAWS = 3
 CONTROL_CHUNKS = 3
 WORKERS = 3
+MIN_WORD = 4
 
 _LANGS: dict = {}
 
@@ -118,10 +123,17 @@ def _unit_job(args):
     for g in LANGUAGES:
         lang = _LANGS[g]
         real, mapping = climb(stream, lang, rng)
-        nulls = [climb(shuffled(stream, rng), lang, rng)[0] for _ in range(NULL_DRAWS)]
-        mean = sum(nulls) / len(nulls)
-        sd = (sum((v - mean) ** 2 for v in nulls) / len(nulls)) ** 0.5
-        rows.append((g, real, mean, sd, (mean - real) / sd if sd else 0.0, mapping))
+        pieces, share = lang.segment([mapping[x] for x in stream], min_len=MIN_WORD)
+        null_bits, null_shares = [], []
+        for _ in range(NULL_DRAWS):
+            sh = shuffled(stream, rng)
+            b, m = climb(sh, lang, rng)
+            null_bits.append(b)
+            null_shares.append(lang.segment([m[x] for x in sh], min_len=MIN_WORD)[1])
+        mean = sum(null_bits) / NULL_DRAWS
+        null_share = sum(null_shares) / NULL_DRAWS
+        words = " ".join(w for w in pieces if len(w) >= MIN_WORD and w in lang.lexicon)[:120]
+        rows.append((g, real, mean, share, null_share, mapping, words))
     return name, len(stream), rows
 
 
@@ -137,11 +149,12 @@ def _control_job(args):
         rng.shuffle(names)
         key = dict(zip(letters, names))
         stream = [key[c] for c in plain]
-        real, _m = climb(stream, lang, rng)
-        nulls = [climb(shuffled(stream, rng), lang, rng)[0] for _ in range(NULL_DRAWS)]
-        mean = sum(nulls) / len(nulls)
-        sd = (sum((v - mean) ** 2 for v in nulls) / len(nulls)) ** 0.5
-        out.append((real, mean, (mean - real) / sd if sd else 0.0, lang.bits(list(plain))))
+        real, m = climb(stream, lang, rng)
+        share = lang.segment([m[x] for x in stream], min_len=MIN_WORD)[1]
+        sh = shuffled(stream, rng)
+        nb, nm = climb(sh, lang, rng)
+        null_share = lang.segment([nm[x] for x in sh], min_len=MIN_WORD)[1]
+        out.append((real, nb, share, null_share, lang.bits(list(plain))))
     return g, out
 
 
@@ -153,25 +166,24 @@ def main() -> None:
           f"annealing {RESTARTS} x {ITERS} moves; null {NULL_DRAWS} shuffles per unit and language; control {CONTROL_CHUNKS} chunks of {median} per language\n")
     sys.stdout.flush()
     with Pool(WORKERS, initializer=_init) as pool:
-        print("== control: language text under a random key, climbed with its own model (bits real | null mean | z | bits of the plain text)")
+        print(f"== control: language text under a random key, climbed with its own model: bits climbed | bits of the plain text | share of letters in lexicon words of {MIN_WORD}+ after the climb; the same for the shuffled text")
         for g, rows in pool.imap_unordered(_control_job, [(g, median, 100 + i) for i, g in enumerate(LANGUAGES)]):
-            print(f"   {g:<13} " + "   ".join(f"{r:.2f} | {m:.2f} | z {z:+.1f} | plain {p:.2f}" for r, m, z, p in rows))
+            print(f"   {g:<13} " + "   ".join(f"{r:.2f} | plain {p:.2f} | words {s:.2f}   shuffled {nb:.2f} | words {ns:.2f}" for r, nb, s, ns, p in rows))
             sys.stdout.flush()
-        print("\n== units (best language first; z = (null mean - real) / null sd)")
+        print(f"\n== units (languages by the share of letters in lexicon words of {MIN_WORD}+ after the best mapping; bits climbed and bits of the shuffled unit climbed beside it)")
         summary = []
         for name, n, rows in pool.imap_unordered(_unit_job, [(name, g, i) for i, (name, g) in enumerate(us)]):
-            rows.sort(key=lambda r: -r[4])
-            g, real, mean, sd, z, mapping = rows[0]
-            summary.append((z, name, n, g, real, mean))
-            print(f"-- {name} ({n} glyphs, {len(set(mapping))} signs)")
-            for g, real, mean, sd, z, _m in rows[:5]:
-                print(f"     {g:<13} real {real:.2f}  null {mean:.2f} ± {sd:.2f}  z {z:+.1f}")
-            top = rows[0]
-            print("     best mapping: " + " ".join(f"{s}={l}" for s, l in sorted(top[5].items())))
+            rows.sort(key=lambda r: -r[3])
+            g, real, mean, share, null_share, mapping, words = rows[0]
+            summary.append((share, null_share, name, n, g, real, mean))
+            print(f"-- {name} ({n} glyphs, {len(mapping)} signs)")
+            for g, real, mean, share, null_share, _m, words in rows[:4]:
+                print(f"     {g:<13} words {share:.2f} (shuffled {null_share:.2f})  bits {real:.2f} (shuffled {mean:.2f})  {words}")
+            print("     best mapping: " + " ".join(f"{s}={l}" for s, l in sorted(mapping.items())))
             sys.stdout.flush()
-    print("\n== summary, units by z of their best language")
-    for z, name, n, g, real, mean in sorted(summary, reverse=True):
-        print(f"   z {z:+5.1f}  {name:<28} {n:4d} glyphs  {g:<13} real {real:.2f} null {mean:.2f}")
+    print("\n== summary, units by the lexicon share of their best language")
+    for share, null_share, name, n, g, real, mean in sorted(summary, reverse=True):
+        print(f"   words {share:.2f} (shuffled {null_share:.2f})  {name:<28} {n:4d} glyphs  {g:<13} bits {real:.2f} (shuffled {mean:.2f})")
 
 
 if __name__ == "__main__":

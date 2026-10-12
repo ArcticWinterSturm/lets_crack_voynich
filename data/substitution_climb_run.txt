@@ -1,0 +1,909 @@
+126 units of 60+ glyphs (median 153, longest 1419); 20 languages; annealing 2 x 6000 moves; null 3 shuffles per unit and language; control 3 chunks of 153 per language
+
+== control: language text under a random key, climbed with its own model: bits climbed | bits of the plain text | share of letters in lexicon words of 4+ after the climb; the same for the shuffled text
+   latin         3.34 | plain 3.33 | words 0.44   shuffled 3.89 | words 0.09   3.27 | plain 3.31 | words 0.62   shuffled 3.95 | words 0.25   3.28 | plain 3.28 | words 0.67   shuffled 3.94 | words 0.13
+   ofr           2.95 | plain 2.95 | words 0.53   shuffled 3.70 | words 0.18   3.03 | plain 3.04 | words 0.61   shuffled 3.94 | words 0.08   3.17 | plain 3.17 | words 0.57   shuffled 4.04 | words 0.03
+   frm           3.21 | plain 3.14 | words 0.60   shuffled 3.92 | words 0.16   3.03 | plain 3.02 | words 0.61   shuffled 3.93 | words 0.11   2.93 | plain 3.00 | words 0.50   shuffled 3.73 | words 0.15
+   oldczech      3.28 | plain 3.28 | words 0.67   shuffled 3.94 | words 0.27   3.19 | plain 3.19 | words 0.84   shuffled 3.69 | words 0.24   3.33 | plain 3.33 | words 0.70   shuffled 3.87 | words 0.38
+   mhg           3.25 | plain 3.10 | words 0.53   shuffled 3.85 | words 0.19   3.17 | plain 3.09 | words 0.48   shuffled 3.99 | words 0.24   3.15 | plain 3.15 | words 0.55   shuffled 4.03 | words 0.13
+   enhg          3.33 | plain 3.33 | words 0.50   shuffled 4.03 | words 0.30   3.55 | plain 3.58 | words 0.54   shuffled 4.00 | words 0.33   3.71 | plain 3.46 | words 0.28   shuffled 4.09 | words 0.27
+   italianmed    3.13 | plain 3.13 | words 0.70   shuffled 3.85 | words 0.10   3.25 | plain 3.17 | words 0.53   shuffled 3.76 | words 0.11   3.20 | plain 3.20 | words 0.71   shuffled 3.96 | words 0.15
+   italian       3.16 | plain 3.16 | words 0.76   shuffled 3.89 | words 0.20   3.10 | plain 3.14 | words 0.58   shuffled 3.90 | words 0.13   3.08 | plain 3.09 | words 0.69   shuffled 3.97 | words 0.22
+   occitan       3.16 | plain 3.16 | words 0.59   shuffled 3.83 | words 0.17   3.36 | plain 3.36 | words 0.49   shuffled 4.15 | words 0.08   3.38 | plain 3.26 | words 0.37   shuffled 3.93 | words 0.18
+   castilian     3.16 | plain 3.16 | words 0.82   shuffled 4.17 | words 0.23   3.37 | plain 3.30 | words 0.35   shuffled 4.03 | words 0.21   3.29 | plain 3.29 | words 0.58   shuffled 4.05 | words 0.19
+   portuguese    3.33 | plain 3.33 | words 0.54   shuffled 3.81 | words 0.16   3.29 | plain 3.26 | words 0.76   shuffled 3.95 | words 0.08   3.19 | plain 3.13 | words 0.53   shuffled 4.08 | words 0.11
+   aragonese     3.13 | plain 3.13 | words 0.70   shuffled 4.22 | words 0.13   3.27 | plain 3.27 | words 0.72   shuffled 3.93 | words 0.14   3.06 | plain 3.08 | words 0.76   shuffled 3.96 | words 0.22
+   catalan       3.31 | plain 3.34 | words 0.59   shuffled 3.89 | words 0.16   3.03 | plain 3.06 | words 0.65   shuffled 3.94 | words 0.17   3.37 | plain 3.20 | words 0.25   shuffled 3.91 | words 0.22
+   venetian      2.90 | plain 2.90 | words 0.64   shuffled 4.10 | words 0.14   3.30 | plain 3.30 | words 0.60   shuffled 4.05 | words 0.16   3.24 | plain 3.27 | words 0.42   shuffled 4.06 | words 0.06
+   northitalian  3.62 | plain 3.68 | words 0.19   shuffled 3.96 | words 0.25   3.51 | plain 3.43 | words 0.23   shuffled 3.92 | words 0.10   3.48 | plain 3.54 | words 0.17   shuffled 3.88 | words 0.22
+   francoitalian 3.11 | plain 3.12 | words 0.65   shuffled 3.72 | words 0.16   3.36 | plain 3.34 | words 0.37   shuffled 3.99 | words 0.13   3.54 | plain 3.22 | words 0.20   shuffled 3.86 | words 0.13
+   me            3.35 | plain 3.35 | words 0.42   shuffled 4.03 | words 0.38   3.40 | plain 3.37 | words 0.46   shuffled 4.17 | words 0.24   3.34 | plain 3.34 | words 0.61   shuffled 4.07 | words 0.26
+   mdu           3.00 | plain 3.05 | words 0.46   shuffled 3.75 | words 0.22   2.83 | plain 2.84 | words 0.75   shuffled 3.77 | words 0.25   2.89 | plain 2.89 | words 0.75   shuffled 3.81 | words 0.20
+   croatian      3.44 | plain 3.44 | words 0.66   shuffled 4.01 | words 0.16   3.42 | plain 3.39 | words 0.42   shuffled 3.90 | words 0.05   3.27 | plain 3.28 | words 0.57   shuffled 3.81 | words 0.15
+   hungarian     3.12 | plain 3.19 | words 0.75   shuffled 3.99 | words 0.08   3.35 | plain 3.35 | words 0.63   shuffled 3.97 | words 0.22   3.53 | plain 3.43 | words 0.39   shuffled 4.08 | words 0.11
+
+== units (languages by the share of letters in lexicon words of 4+ after the best mapping; bits climbed and bits of the shuffled unit climbed beside it)
+-- f57v.4 (97 glyphs, 17 signs)
+     castilian     words 0.46 (shuffled 0.24)  bits 3.40 (shuffled 3.83)  dent mada uiia suii delo gela iades desden tentar dela
+     oldczech      words 0.43 (shuffled 0.32)  bits 3.12 (shuffled 3.23)  tiese sesti iest cali iest ieti snem uecu ctis semi
+     italian       words 0.38 (shuffled 0.21)  bits 3.42 (shuffled 3.77)  toche pete isse senti fore tonde storto onto
+     francoitalian words 0.38 (shuffled 0.14)  bits 3.57 (shuffled 3.81)  quan troi dire quoi manda oire etre quan etre
+     best mapping: a=e ch=c d=d e=i f=g ii=n k=u l=s n=t o=a r=l s=m sh=f t=r v=p x=b y=o
+-- f57v.2 (154 glyphs, 20 signs)
+     enhg          words 0.60 (shuffled 0.42)  bits 3.13 (shuffled 3.36)  gesi gesunds sennen sitsse enend stan sunn siede eens cund iendert sunne gund ssen sust sunds sinn sinen uesch
+     croatian      words 0.51 (shuffled 0.26)  bits 3.17 (shuffled 3.37)  nasi seni coii nica uece snas sibi nica sebi nebi iase tamo snase seni casa sena cesu cica snamo
+     occitan       words 0.48 (shuffled 0.41)  bits 3.12 (shuffled 3.42)  nats stas nota tats ants sera tens naus estent enten nats errat aten aten sanats etat temo
+     mhg           words 0.46 (shuffled 0.27)  bits 3.09 (shuffled 3.40)  aden dere deit dede dines dern dune suere ieman ende uare redene denne dien nune uirde
+     best mapping: a=s ch=t d=n e=s f=i g=m ii=c k=d l=i m=t n=h o=n p=r q=u r=u s=e sh=a t=d v=g y=e
+-- f66r L dohromady (119 glyphs, 21 signs)
+     occitan       words 0.55 (shuffled 0.35)  bits 3.15 (shuffled 3.41)  atent ausent aten ista auen arena tenc uenden lares lassa tieu iaser caia stas
+     oldczech      words 0.48 (shuffled 0.38)  bits 3.15 (shuffled 3.32)  semi iistem iemu uesi semi temi ieho uite uieti nems nechte teho iist
+     aragonese     words 0.38 (shuffled 0.32)  bits 3.17 (shuffled 3.39)  resta seta sssau delas staua uase desse lear anio toro
+     catalan       words 0.37 (shuffled 0.26)  bits 3.13 (shuffled 3.36)  tant dets rata anasen alts parra entre sere saui stes
+     best mapping: a=e c=q ch=a d=r e=s f=s g=d i=l ii=n k=u l=n n=c o=e p=i q=d r=t s=t sh=l t=i x=u y=a
+-- f57v C dohromady (360 glyphs, 23 signs)
+     castilian     words 0.44 (shuffled 0.23)  bits 3.44 (shuffled 3.69)  iria ssierra morra aier resar midas ques dessi sssa dies dies aier desi amos amos desi alos desi alos nues rrie eres ssi
+     enhg          words 0.40 (shuffled 0.36)  bits 3.36 (shuffled 3.54)  suen sueie ueir iung irer oder ueid under uind gert seie inde seie sene sendend endn uerten tsor tsor uina guin guin ade
+     oldczech      words 0.38 (shuffled 0.33)  bits 3.27 (shuffled 3.55)  iest case iine nesti cenec siie uite seme dnie uiese lete tece ctie uies cisto udec toto mecis tomu mecis tomu umie ieti
+     occitan       words 0.38 (shuffled 0.27)  bits 3.37 (shuffled 3.62)  arena rele sente tenre rase eria sens alesi senes sent siensa seres quens lais bens lais uens lais uens lais lause queri
+     best mapping: I=c a=s c=u ch=o d=e e=r f=m g=n ii=q k=e l=d m=a n=u o=i p=l q=d r=s s=a sh=r t=o v=i x=t y=n
+-- f57v celý (422 glyphs, 25 signs)
+     oldczech      words 0.47 (shuffled 0.33)  bits 3.31 (shuffled 3.54)  cesti cite ssis stcui duse ssuii uislo uies slil iist ucis eius iest ocse salis cise mriese iest iest stici iednem bitie
+     mhg           words 0.38 (shuffled 0.27)  bits 3.30 (shuffled 3.57)  oren dere bere nuen eier uise sene sere dann rein auer uere uere uene uende chen usen rumen rumen dechein sede unne nunn
+     francoitalian words 0.37 (shuffled 0.12)  bits 3.30 (shuffled 3.72)  eiere leuer tier erier rlle estoit uers euer noua entier seres eser iers lent rois rois rome rois rome rois mien tent to
+     mdu           words 0.36 (shuffled 0.26)  bits 3.16 (shuffled 3.57)  seden nien siiden iuden siide deit dede eten teten siidt ende uien siii senden dede inde ghen deghe tide siden uide diie
+     best mapping: I=b a=s c=n cfh=b ch=o d=i e=s f=l g=r i=c ii=a k=e l=t m=m n=l o=i p=a q=r r=e s=u sh=o t=u v=d x=n y=c
+-- f67r1.5 (170 glyphs, 20 signs)
+     oldczech      words 0.55 (shuffled 0.36)  bits 3.09 (shuffled 3.34)  nasi ueci sene nesiese ctis iesus ceho senimu mene siue sedi ueie ciesi sieci neho nemu siuu sisen sene nesen nice
+     catalan       words 0.41 (shuffled 0.19)  bits 3.15 (shuffled 3.44)  sanct esta caca calles elles selles sala esta stan alls uent stes enten enten santa
+     mdu           words 0.39 (shuffled 0.31)  bits 3.03 (shuffled 3.36)  dier riin eren inden nier cien inden dede sein eier nier diet inden dede ende dees
+     mhg           words 0.38 (shuffled 0.35)  bits 3.09 (shuffled 3.35)  eine sinnen reine seit dann essen inne eine eistet sein chen sten sten senden
+     best mapping: a=e ch=u ckh=l cth=d d=s e=i h=t i=l ii=h k=c l=n m=m n=o o=e p=m r=n s=u sh=a t=s y=i
+-- f67r1.6 (159 glyphs, 16 signs)
+     latin         words 0.42 (shuffled 0.11)  bits 3.50 (shuffled 3.92)  ante ante ilii ciam late diligo ales alia quod modici alta iacit apio dante date
+     aragonese     words 0.38 (shuffled 0.19)  bits 3.55 (shuffled 3.94)  proa dent puento pria entro uesado auen ciro proas sant odie cabo traues
+     enhg          words 0.37 (shuffled 0.39)  bits 3.47 (shuffled 3.81)  sant neur dach ueint dach gemas dach uuge antu erue secht ueru tugt sand
+     mhg           words 0.36 (shuffled 0.25)  bits 3.34 (shuffled 3.92)  stange hrin dache rach uili dach stat dach ruge uildin geit eime dast
+     best mapping: a=e ch=d d=t e=i i=r ii=q j=g k=c l=n n=u o=a r=s s=m sh=p t=l y=o
+-- f67r1.7 (159 glyphs, 18 signs)
+     castilian     words 0.41 (shuffled 0.29)  bits 3.50 (shuffled 3.85)  auera uera uela bela unos dura auera auera todos fuere anos uela aura unos digo
+     croatian      words 0.41 (shuffled 0.26)  bits 3.06 (shuffled 3.39)  iisti uisu iisti iunac sciti iisti sesti iest misti iisti snam usti seni snase
+     aragonese     words 0.39 (shuffled 0.24)  bits 3.51 (shuffled 3.83)  esti acti auia desde seran iase uiio auia uiiic auia comian auia auan tinto
+     me            words 0.38 (shuffled 0.28)  bits 3.55 (shuffled 3.78)  iure seide fire onli thou seetis elise seel beire seih dire sire eest thou
+     best mapping: a=o ch=i ckh=c d=n e=a i=s k=l l=b m=q n=f o=e p=g q=p r=d s=t sh=m t=r y=u
+-- f67r2 L dohromady (276 glyphs, 24 signs)
+     oldczech      words 0.51 (shuffled 0.37)  bits 3.16 (shuffled 3.43)  lice ucinim dlusi seci nies iini siui cisi nedi sedise slisi sedis ciii cisie cnesi tece uede uesne trene nedi snes snes
+     me            words 0.49 (shuffled 0.31)  bits 3.36 (shuffled 3.67)  hete sele egre tite tris three theth sete seten heth teth eite nite aneli chin sene nere anoi dire seten nedis sein dess
+     enhg          words 0.45 (shuffled 0.36)  bits 3.21 (shuffled 3.44)  site uist nesse uissin uins uiser suen uise uitis sunn tsuiet seuene uege diens eren ense usde luste ruge ersten desen d
+     mdu           words 0.45 (shuffled 0.26)  bits 3.08 (shuffled 3.48)  node ooren moedre donderen noene seen sten sten eindende endr deen ooren sien ssis siere uiel iaer ster eren rein ierst 
+     best mapping: a=e c=m ch=i cph=o cth=l d=n e=u f=u g=d h=o i=a ii=a k=s l=s m=c n=t o=e p=m q=r r=d s=c sh=l t=n y=i
+-- f67v1 L dohromady (89 glyphs, 15 signs)
+     occitan       words 0.43 (shuffled 0.27)  bits 3.31 (shuffled 3.68)  seras auol dras seres liii resemet reda estan
+     me            words 0.43 (shuffled 0.26)  bits 3.51 (shuffled 3.70)  neueu pare sire dres rises tine ride anoi dine
+     aragonese     words 0.40 (shuffled 0.29)  bits 3.27 (shuffled 3.72)  aras dicto orca dend atras abat iendo tempo
+     enhg          words 0.38 (shuffled 0.35)  bits 3.39 (shuffled 3.63)  orte sate nenit inen sigt gelt iaer singe
+     best mapping: a=a ch=d ckh=m d=l e=i i=q ii=n k=r l=s m=b n=h o=e r=u s=t y=o
+-- f68r1 L dohromady (147 glyphs, 19 signs)
+     castilian     words 0.48 (shuffled 0.21)  bits 3.36 (shuffled 3.80)  eron uita uiera nauega meta uera aben enel desen maes ieron espe debro leui raren uira
+     oldczech      words 0.46 (shuffled 0.42)  bits 2.97 (shuffled 3.34)  iesu iest sience nies nesu nies isuce seme nese ciesi iene mestene brese uini uini
+     enhg          words 0.46 (shuffled 0.28)  bits 3.39 (shuffled 3.81)  ments uiende mets lider feld sege under uaere sere echt unde geant here uindn uind
+     aragonese     words 0.46 (shuffled 0.17)  bits 3.47 (shuffled 3.97)  entra suia amant agra spira rera eras alas ueras mudas mater muera enta pala uiere
+     best mapping: a=o cfh=g ch=u ckh=f cph=m cth=t d=r e=i f=q ii=c k=s l=n n=h o=e r=d s=b sh=p t=l y=a
+-- f67r1 C dohromady (488 glyphs, 22 signs)
+     oldczech      words 0.48 (shuffled 0.32)  bits 3.13 (shuffled 3.48)  cati ieti tece biti usie naues iitie siuu uese siite siue sieni uerie sena uteste tucu teste seste sine ctem uiec tece c
+     me            words 0.40 (shuffled 0.37)  bits 3.34 (shuffled 3.72)  heere tres thes erit ning tree eire tethe thin thin thee iitt rein tret retrete treti reste tres trest sain nett sane et
+     enhg          words 0.37 (shuffled 0.38)  bits 3.20 (shuffled 3.57)  dinn send dein ende sechnn deed serer deed send sinn unrech unde under reinen deine sech uech isen edel neder chin uines
+     mdu           words 0.34 (shuffled 0.23)  bits 3.14 (shuffled 3.52)  dees sich sendt dicht dees nier iiii snede ende siiic siii diins niit dich sich eede heden sich siinde sich etse inden s
+     best mapping: a=e ch=u ckh=r cth=t d=t e=i h=b i=m ii=n j=l k=n l=c m=o n=a o=e p=u q=d r=s s=c sh=a t=s y=i
+-- f68r2 C dohromady (73 glyphs, 14 signs)
+     me            words 0.74 (shuffled 0.40)  bits 3.12 (shuffled 3.62)  erid erte rent eris othere uace ceuer stere þere uerte ssse derst
+     enhg          words 0.58 (shuffled 0.42)  bits 3.03 (shuffled 3.42)  seer chert eren tercs dage uege comere herst ersse
+     croatian      words 0.47 (shuffled 0.31)  bits 3.12 (shuffled 3.33)  isti seni duise umis coli mili cistu suit
+     mdu           words 0.41 (shuffled 0.33)  bits 2.84 (shuffled 3.26)  ueen sten dien schene ende uuue uuer
+     best mapping: a=i ch=a e=s i=c ii=f k=r l=u n=þ o=e q=h r=d s=o y=t z=n
+-- f68r2 L dohromady (142 glyphs, 18 signs)
+     oldczech      words 0.45 (shuffled 0.50)  bits 2.99 (shuffled 3.23)  iest iecne teci iiti site iest siie steni sene ieste usie sene uecie suii riii
+     me            words 0.45 (shuffled 0.30)  bits 3.41 (shuffled 3.81)  euere uhat ierne shed ieuen ssse thier erthen ouen sethen iere euene uasshed
+     enhg          words 0.44 (shuffled 0.34)  bits 3.35 (shuffled 3.66)  eren bete dint ergen daruert uelte dint sern gesse tsen tsen peie erten lsss
+     aragonese     words 0.44 (shuffled 0.27)  bits 3.39 (shuffled 3.78)  uiese deues traer uiic fuese real auer slui iiio sene enuie erege eber uelos
+     best mapping: a=e ch=i cph=n d=s e=i f=l i=u ii=m k=r l=c n=r o=e p=d r=s s=t sh=u t=n y=t
+-- f68r3 L dohromady (64 glyphs, 14 signs)
+     castilian     words 0.61 (shuffled 0.30)  bits 3.34 (shuffled 3.45)  para sala comet asep ueas arte nace nino morras
+     latin         words 0.48 (shuffled 0.34)  bits 3.29 (shuffled 3.44)  uesci sume peri nautae suae cera coci
+     hungarian     words 0.44 (shuffled 0.28)  bits 3.21 (shuffled 3.50)  segen test secit ertuen uala ieut
+     croatian      words 0.41 (shuffled 0.27)  bits 3.22 (shuffled 3.45)  cano utoi poiti suoi hodi danas
+     best mapping: a=o ch=t cph=u cth=d d=n e=p g=i k=s l=r o=a r=m s=l t=c y=e
+-- f68r3.1 (199 glyphs, 18 signs)
+     castilian     words 0.48 (shuffled 0.27)  bits 3.43 (shuffled 3.77)  uiio prior alas auia dent aura uiara uiio uiado agria dent uiia uiia riia cren tria idro auia dali liio palo siii dali
+     enhg          words 0.47 (shuffled 0.29)  bits 3.41 (shuffled 3.76)  uune ueru esel erue nach erten uete ruui uenie tuen ache ruuen ruuen tuue elbe acht funt nate tune nige uides uune
+     latin         words 0.45 (shuffled 0.21)  bits 3.43 (shuffled 3.68)  aliis alii arti anti setis alia alta anti alia tali ilia sesti sesum alii sesu alii actum stet sunt alias iera
+     oldczech      words 0.43 (shuffled 0.43)  bits 2.96 (shuffled 3.28)  seni sitie tiesi sien scestie nies iesis isem iesise sieni iesis nies muti tiesete iest seni imeni siii
+     best mapping: a=e ch=r ckh=b d=d e=i ii=n iii=q k=l l=s n=t o=a p=g q=f r=m s=c sh=p t=u y=o
+-- f68r3 C dohromady (242 glyphs, 18 signs)
+     oldczech      words 0.52 (shuffled 0.35)  bits 2.95 (shuffled 3.29)  iisti iitie iest iiste dlenie seste iieme ieste iest iist leni iest iiste iest nies sest iedli tieses nies seni siii ame
+     me            words 0.36 (shuffled 0.29)  bits 3.38 (shuffled 3.90)  thise rise this orderis seie asshes uiseth tist asseth asseth seen þise rise rore etis pens aise lien þens
+     mhg           words 0.33 (shuffled 0.28)  bits 3.42 (shuffled 3.76)  send iuden ueret siud siende ende gend sien gude uiue toten dice riset erde amen uier udet uerdet
+     northitalian  words 0.30 (shuffled 0.12)  bits 3.46 (shuffled 3.81)  daua anea chan pane dane chane auea larma abel daro rane gaui auea spande arde auea rocha
+     best mapping: a=e ch=i ckh=d d=s e=i ii=d iii=a k=n l=s n=l o=e p=l q=u r=m s=t sh=c t=n y=t
+-- f66r odstavce (1356 glyphs, 25 signs)
+     me            words 0.45 (shuffled 0.31)  bits 3.37 (shuffled 3.83)  daili seede hede hathe herd deeth dite dans uite uite uita nite rede hade uite hide hete hede deuise deuised uise etin u
+     oldczech      words 0.42 (shuffled 0.29)  bits 3.13 (shuffled 3.55)  nebo iiti iesli neni usti amen iine neseni meni mene seni meni iini iina iina mine sili nesme nese smeni amen amen nesti
+     mhg           words 0.39 (shuffled 0.23)  bits 3.13 (shuffled 3.63)  uise uituen uuse sint sine sine sede sede sine dise uiset sede siit uese uise uise urien inde sede sede dise sese sine u
+     italian       words 0.36 (shuffled 0.19)  bits 3.36 (shuffled 3.87)  udita lito deli deli sita dota deli deta dita asta dita deli deli deli etade lieta lieta deli alii etade lieta lieta del
+     best mapping: a=a cfh=ȝ ch=h ckh=m cph=h cth=m d=d e=e f=d h=g i=u ii=i k=t l=n m=l n=l o=i p=t q=u r=n s=s sh=r t=s x=f y=e
+-- f68v3.14 (61 glyphs, 11 signs)
+     mhg           words 0.66 (shuffled 0.38)  bits 3.12 (shuffled 3.23)  eier deit sten deinen dese uolgere segin sinnes
+     castilian     words 0.56 (shuffled 0.24)  bits 3.13 (shuffled 3.44)  entes ases enel edere neras assen iassen
+     oldczech      words 0.51 (shuffled 0.49)  bits 3.07 (shuffled 3.28)  iest suies uiece prane mene uiec ueci
+     me            words 0.49 (shuffled 0.45)  bits 3.10 (shuffled 3.43)  uhei thei erte here deue redi hisser
+     best mapping: a=o ch=t e=n i=l k=i l=s o=e r=g s=r t=u y=d
+-- f68v3.5 (213 glyphs, 17 signs)
+     enhg          words 0.44 (shuffled 0.23)  bits 3.43 (shuffled 3.83)  ueren mater ales iach malds uiet uais nauu stur uere nens ster auer malos mach ersse uers seten nent sene sude suei
+     castilian     words 0.42 (shuffled 0.21)  bits 3.42 (shuffled 3.91)  rite caio quel cogi rreso stracon seia bien rria caca rrie delo atras compre rrico quel rrei entren esta dest
+     aragonese     words 0.41 (shuffled 0.14)  bits 3.45 (shuffled 4.00)  ssuo rios dauer pers dato seda elam pelo dano slii didio dieren hera cssu pers sean enel sire enel ssio cido
+     oldczech      words 0.41 (shuffled 0.41)  bits 3.06 (shuffled 3.37)  cteni nice nies nebt iene uesti nesti ciesi cini nini neses neien nebo sesci tiese siii teis iiesti testo
+     best mapping: a=a ch=d d=m e=s g=p i=f ii=c k=i l=n n=h o=e q=b r=l s=t sh=o t=r y=u
+-- f68v2.6 (157 glyphs, 17 signs)
+     oldczech      words 0.52 (shuffled 0.37)  bits 2.96 (shuffled 3.28)  tiese muse mest seni iust suii testi ustie sesti iiti seste sesti sest tiese priie pusti iest msti
+     enhg          words 0.45 (shuffled 0.34)  bits 3.40 (shuffled 3.70)  dest schu unge einge under ture geturet stun gurt entun geur chreuts uiis uonde rurn
+     mhg           words 0.39 (shuffled 0.24)  bits 3.38 (shuffled 3.72)  deus siht inde uoret dinge geis rege sire singe eile singe mange tuanc rind
+     croatian      words 0.38 (shuffled 0.19)  bits 3.32 (shuffled 3.72)  uhuati tacoi suati suoi suoi suanu suani ubiia suani plan cela loua dati
+     best mapping: a=e ch=i ckh=l cph=c d=s e=i ii=p k=t l=n n=r o=s q=m r=u s=u sh=m t=t y=e
+-- f68v1.1 (165 glyphs, 18 signs)
+     croatian      words 0.47 (shuffled 0.27)  bits 3.08 (shuffled 3.39)  niie niie ueci cini isto iuci niie niie niie cisto niie lise sinci cine niie ucinise iest sini
+     oldczech      words 0.45 (shuffled 0.38)  bits 2.98 (shuffled 3.30)  misei amen ieii iisto teto ieti misto iieme tere neien iest necte semi iest cteni iest seni
+     me            words 0.43 (shuffled 0.33)  bits 3.64 (shuffled 3.81)  loues louh foot loost bled uince thou louinge foot them doer lofte foot ache tris ring
+     enhg          words 0.42 (shuffled 0.28)  bits 3.44 (shuffled 3.82)  erst geen bern gest cost sachn geen geender geen sunders sunds gesund bein uach geen
+     best mapping: a=t ch=c ckh=t cth=l d=s e=i g=a i=o ii=o k=n l=u n=r o=i r=u s=s sh=c t=n y=e
+-- f68v3 C dohromady (274 glyphs, 17 signs)
+     enhg          words 0.52 (shuffled 0.24)  bits 3.51 (shuffled 3.85)  iener nids hend tauben malds mach gesse taub tiit idem iener gena neids item malos uben iens seher eret siner dest siet 
+     oldczech      words 0.48 (shuffled 0.39)  bits 3.01 (shuffled 3.33)  cesi teci nectni nemei prec pres nesti silne iini cini iine cinem tece nemu prec ciie nese cest siii teis iiesti testu t
+     mhg           words 0.42 (shuffled 0.18)  bits 3.44 (shuffled 3.91)  eiuer mater chersen gesse iach uiet uais ueren ster auer suie lose mach uers nent suren sene sude suei ueid ende sueis s
+     aragonese     words 0.35 (shuffled 0.22)  bits 3.49 (shuffled 3.93)  ssuo rios cauero esta pers seca sicanos cicio cier enssu hera calc dssu pers sean sire ssio estos sssi enel sssi ssen
+     best mapping: a=a ch=d d=m e=s g=p i=c ii=u k=t l=r n=b o=e q=g r=l s=h sh=o t=n y=i
+-- f68v1.2 (157 glyphs, 18 signs)
+     enhg          words 0.48 (shuffled 0.32)  bits 3.48 (shuffled 3.78)  bren hoflut eren semei luge selen sere haft sugs erts habt itsut selue unsser ueis suen rech
+     oldczech      words 0.47 (shuffled 0.46)  bits 3.01 (shuffled 3.24)  tuseni iisto usiei site seni meni uecne mini iitie iesto iine nies iene ieste iist mienie
+     me            words 0.45 (shuffled 0.29)  bits 3.53 (shuffled 3.78)  sobre told thus assere seme isseth seme sere uere uses seton uise thei uhas asure fold
+     mdu           words 0.34 (shuffled 0.26)  bits 3.44 (shuffled 3.67)  noch uert leste sten lest mede lust tuit tuisten uest uerter uert
+     best mapping: a=h c=d ch=t ckh=p d=l e=s i=o ii=a k=i l=m n=f o=e p=c r=b s=r sh=g t=n y=u
+-- f69r L dohromady (170 glyphs, 17 signs)
+     oldczech      words 0.51 (shuffled 0.41)  bits 3.01 (shuffled 3.37)  suem nesti sene nemu ninie sesti suet neste iinie meste mesti semeni teteni neste neni brese neui siueni
+     castilian     words 0.45 (shuffled 0.24)  bits 3.28 (shuffled 3.85)  feran duras ciio uiolo euad adoras andas moura ablandado rete souir dadas olanda hera sabor
+     enhg          words 0.43 (shuffled 0.30)  bits 3.49 (shuffled 3.84)  senfte uend rais iuede liri alta ilede eren halsen irem uende gend altse auen uerue obis
+     mdu           words 0.39 (shuffled 0.15)  bits 3.54 (shuffled 3.88)  gauen diuers uate dedi sueren iare ende salen dacen uede sten sterte uere starc
+     best mapping: a=e ch=i d=n e=u i=s ii=b k=m l=n m=u n=r o=e p=c r=t s=m sh=a t=s y=i
+-- f69v.1 (150 glyphs, 16 signs)
+     oldczech      words 0.47 (shuffled 0.22)  bits 3.27 (shuffled 3.69)  imieno moseme postu iemu uece nemu iemu iemu iemu ueli lite mose ucine lose ueli testo
+     enhg          words 0.45 (shuffled 0.30)  bits 3.39 (shuffled 3.68)  idem sost stud inne deme erde deinr deiner esche iste meer ersten diner drue tust
+     frm           words 0.41 (shuffled 0.17)  bits 3.32 (shuffled 3.71)  nier adam hauls retiens semer rens siens tiens uils riens tiens mire aues
+     latin         words 0.39 (shuffled 0.20)  bits 3.39 (shuffled 3.69)  actus iera mata nate rediens sssi otius dium nate natu mire teri sedat
+     best mapping: a=o ch=t d=l e=u i=a ii=b k=m l=d n=r o=e r=s s=c sh=p t=n y=i z=h
+-- f68v1 C dohromady (322 glyphs, 20 signs)
+     occitan       words 0.49 (shuffled 0.28)  bits 3.17 (shuffled 3.47)  sals lsss lausas taus sais liais sals taus sada mais auia aias ausa mais uaria issamen iais mais maus issament mais lais
+     oldczech      words 0.48 (shuffled 0.33)  bits 3.02 (shuffled 3.35)  ieli sini ieli celi iista ueci ieii sien ieli stauenie iede iies neuiese seline iesto iest stau seni ieii tuseni iesto s
+     mhg           words 0.42 (shuffled 0.29)  bits 2.99 (shuffled 3.44)  unde sinne inne denn inne ueine eine inne unde ueinede uere eine uede inne ande inne dast eines einen eine inne inne den
+     croatian      words 0.42 (shuffled 0.23)  bits 3.13 (shuffled 3.46)  cinim cino iuci muci iaci niim moie ucine suoi suoi timi suoi nico suoiu sini niti suoi iini cini isiti iimi nicoi nici 
+     best mapping: a=e c=e ch=i ckh=m cth=d d=m e=s g=o i=n ii=n k=u l=s n=t o=a p=r r=r s=l sh=l t=i y=a
+-- f69v.2 (128 glyphs, 16 signs)
+     castilian     words 0.49 (shuffled 0.28)  bits 3.22 (shuffled 3.64)  dela delas otri iero liiado come aquesa seria eria iere dela serie ntre leer
+     me            words 0.48 (shuffled 0.30)  bits 3.31 (shuffled 3.69)  sore uith inch hori hise chore chone seeth secire eche rise ounce cite eche
+     mdu           words 0.40 (shuffled 0.16)  bits 3.24 (shuffled 3.61)  suerste ueer pale doden siet eerden eten ueer ende minen ende
+     enhg          words 0.39 (shuffled 0.39)  bits 3.23 (shuffled 3.65)  erste geld schets csun eerden eten auer endet minen endende
+     best mapping: a=a ch=r ckh=m d=s e=i i=n ii=q k=l l=d m=c n=u o=o r=t sh=f t=b y=e
+-- f69v.3 (119 glyphs, 12 signs)
+     mdu           words 0.55 (shuffled 0.18)  bits 3.25 (shuffled 3.67)  alse also eneas ende soecen also uaen sals ende uiin uoien ende also diere dien
+     oldczech      words 0.47 (shuffled 0.29)  bits 3.32 (shuffled 3.63)  tuem castu dane dele mstu usus tuem nasad nemec iesus tudi nebe iine
+     italianmed    words 0.42 (shuffled 0.12)  bits 3.26 (shuffled 3.68)  agli coese alio agli tela teco cacio sero care stea agli care
+     italian       words 0.37 (shuffled 0.27)  bits 3.24 (shuffled 3.71)  mente mena dite quent onorar este radente aura quito
+     best mapping: a=a ch=o d=u e=d i=l k=r l=t o=e q=c r=s t=n y=i
+-- f70r1.2 (166 glyphs, 16 signs)
+     enhg          words 0.42 (shuffled 0.23)  bits 3.38 (shuffled 3.76)  ngen mained solt mangen unde unde dins uoltn solt mange mangn sind main taden mange
+     me            words 0.42 (shuffled 0.30)  bits 3.46 (shuffled 3.86)  isth iede lsti dinid peis time ride ride tretid blist thin time pric this time saugh
+     croatian      words 0.37 (shuffled 0.20)  bits 3.35 (shuffled 3.70)  hualit sama uilo uala stali nasu nasu dali uarti huali sita uuit opeta nami
+     occitan       words 0.36 (shuffled 0.22)  bits 3.24 (shuffled 3.75)  ests semana tenets amie redi mets aquo rire diel tire dire sana uits lssi
+     best mapping: a=o ch=i d=m e=e i=l ii=c k=d l=s n=h o=n p=b r=t s=u sh=r t=g y=a
+-- f70r1.3 (150 glyphs, 17 signs)
+     oldczech      words 0.51 (shuffled 0.43)  bits 2.94 (shuffled 3.24)  cine ieste iine nenie iest iest lesie meni cest siii cest seni siti tece sene stiene sien mene
+     italianmed    words 0.44 (shuffled 0.11)  bits 3.34 (shuffled 3.78)  alia monte mesa tome alta alia tare alti faro quali case orti orti seta orti cora
+     portuguese    words 0.41 (shuffled 0.27)  bits 3.39 (shuffled 3.76)  atra moui saio mees atra toda alga toda atra dira remo dirao seia modo atado
+     mdu           words 0.40 (shuffled 0.23)  bits 3.42 (shuffled 3.64)  dael sale aerde uale uaer ende naar deghe neten dier iason lade ouer eren
+     best mapping: a=e ch=t d=c e=i f=a i=u ii=d k=s l=s n=l o=e p=u q=m r=n s=m t=n y=i
+-- f69v C dohromady (397 glyphs, 19 signs)
+     oldczech      words 0.48 (shuffled 0.37)  bits 3.03 (shuffled 3.40)  iinie sede sesti sene smes cesi seni iine usiti sieni nini nese neste cise siesi neseii teste steci cineni iiesti iini s
+     croatian      words 0.44 (shuffled 0.24)  bits 3.19 (shuffled 3.52)  cuci dara uiti nauciti suiti riti uiti uiti suiti iusi tisuc suiti isusu ucin cuit uiti uiiu isus ucin iuci ucin uari pu
+     mdu           words 0.41 (shuffled 0.26)  bits 3.02 (shuffled 3.43)  inden uiii riin rede uerde eren dede dede ende ende deden eiccen duere diie dede neten desen edic deden diie ende eten d
+     mhg           words 0.39 (shuffled 0.33)  bits 3.14 (shuffled 3.47)  dere iseren uerde dese erde sese teil uere sere dese stest sine risen dest dete dine sige deil dine dise dete isene sine
+     best mapping: a=e ch=t ckh=l d=n e=i i=u ii=u k=n l=c m=b n=d o=e q=l r=s s=c sh=m t=s y=i z=d
+-- f70r1.13 (62 glyphs, 12 signs)
+     occitan       words 0.55 (shuffled 0.33)  bits 3.06 (shuffled 3.37)  deuels ostar nosera arar dels dels auels
+     mdu           words 0.53 (shuffled 0.32)  bits 3.07 (shuffled 3.50)  ande uonden inden teicens inden uandee
+     italian       words 0.47 (shuffled 0.35)  bits 3.19 (shuffled 3.46)  asia nera pero sera elia sera opera
+     latin         words 0.44 (shuffled 0.38)  bits 3.13 (shuffled 3.41)  alii aliam tales esca aliam alii
+     best mapping: a=a ch=o d=t e=s k=i l=u o=e r=r s=n sh=h t=l y=d
+-- f70r2.15 (163 glyphs, 18 signs)
+     oldczech      words 0.55 (shuffled 0.34)  bits 3.12 (shuffled 3.34)  usemu nesen usti uesi iine sine tiesi iene iiti usem siide siie seni siii seme sini test nies ucti neses siie
+     latin         words 0.40 (shuffled 0.17)  bits 3.59 (shuffled 3.81)  mense dura lati iura tura maci dens pati esemit ueste faci urit iudes dens acri
+     croatian      words 0.36 (shuffled 0.21)  bits 3.23 (shuffled 3.42)  rece louina seno snai nisu ueci inim uene necu seli uiiu nisu uice sami
+     italian       words 0.34 (shuffled 0.20)  bits 3.63 (shuffled 3.86)  troia ueli toia tela rende tutto basta tuta autore renda tale uede
+     best mapping: a=e ch=n d=t e=i g=a h=t i=u ii=m k=s l=n m=m n=d o=e r=s s=d sh=u t=c y=i
+-- f70r2.16 (146 glyphs, 17 signs)
+     enhg          words 0.45 (shuffled 0.26)  bits 3.45 (shuffled 3.83)  gena eren enge isss sanger dant uissag erem beren ross geno sage sant sage rach
+     oldczech      words 0.44 (shuffled 0.33)  bits 3.03 (shuffled 3.29)  sesti seste ieste stesca tesenie suii uiete teste nies cteni ctenie uedenie
+     latin         words 0.40 (shuffled 0.20)  bits 3.46 (shuffled 3.81)  ales citer odii item artes caro alii iter iaro alii alio cito alia alia
+     mdu           words 0.40 (shuffled 0.16)  bits 3.49 (shuffled 3.80)  cael ghent cant eenlic scheel then tanden nnde uande uael uanden gion
+     best mapping: a=e ch=d ckh=c d=g e=s h=h ii=m k=i l=n m=f n=b o=a r=r s=u sh=o t=l y=t
+-- f70r2.17 (144 glyphs, 19 signs)
+     mhg           words 0.49 (shuffled 0.34)  bits 3.12 (shuffled 3.32)  sundn sunne suer sine sien inne sunn niuen sunde dene iemer eine inne enue iene ienen
+     oldczech      words 0.43 (shuffled 0.42)  bits 3.14 (shuffled 3.29)  mutiti iiei snie mesi seni uiide ctie suete siesen uies seni mestene neses
+     enhg          words 0.40 (shuffled 0.24)  bits 3.70 (shuffled 3.87)  usge uiat daits sige sals sper erem uist dene siit daits ißin uite endn
+     croatian      words 0.38 (shuffled 0.32)  bits 3.18 (shuffled 3.37)  dili isti iest niie suace sini tuoii iino dace marco iini iesi cini
+     best mapping: a=e ch=u cth=a d=d e=n f=b i=m ii=r k=i l=n m=m n=c o=e p=r r=s s=d sh=u t=i y=s
+-- f70r2.18 (142 glyphs, 17 signs)
+     oldczech      words 0.59 (shuffled 0.37)  bits 3.01 (shuffled 3.28)  iene nesti sitie iies tiem uiii ieli miti iilii neni isem nenie sien iesise cnesi iest ctene iene lese
+     occitan       words 0.36 (shuffled 0.26)  bits 3.42 (shuffled 3.68)  eueia rare tost sieus sanh sssi tieus tios sera pros aran tant
+     italian       words 0.35 (shuffled 0.21)  bits 3.52 (shuffled 3.81)  arai ualde uare ogno reali reali ande starae enea deli dara
+     latin         words 0.32 (shuffled 0.19)  bits 3.53 (shuffled 3.71)  suci ueri cito isto aeri iesu stat suci facis estat cere
+     best mapping: a=e c=u ch=t cph=l d=s e=i i=c ii=c k=l l=m n=t o=e r=n s=s sh=u t=n y=i
+-- f70r1 C dohromady (382 glyphs, 18 signs)
+     oldczech      words 0.40 (shuffled 0.36)  bits 2.98 (shuffled 3.39)  teis iine iene cesi cesi ciies tescem ctie iace ctie uisie iiti cesi iene iine uine uies iest iest sedte utese tiesi nes
+     croatian      words 0.39 (shuffled 0.24)  bits 3.11 (shuffled 3.48)  iine senu coii suiti nici nici uicni niie ucoi niti suiti suit nicu nisu niti cuci suiti poni nisu uicni cuti nisu uicni
+     italian       words 0.36 (shuffled 0.21)  bits 3.43 (shuffled 3.98)  asia idii legn temo nato pria prora legn pria adora orasio ciel odiato asia tosa reto seno sano dela lapa adori orate le
+     castilian     words 0.34 (shuffled 0.21)  bits 3.41 (shuffled 3.98)  rara miio cien ueno iere mire muel eguo uela guie ueno lado uina pues emien uano ueno osado miel uelo gela miio uiso uen
+     best mapping: a=e ch=t d=n e=i f=d i=m ii=d k=s l=s n=u o=e p=c q=t r=u s=c sh=a t=n y=i
+-- f70v2.21 (147 glyphs, 16 signs)
+     occitan       words 0.43 (shuffled 0.19)  bits 3.39 (shuffled 3.72)  trau auant aqui lach dies lach anans tres auant autre lana estre desso auant
+     castilian     words 0.41 (shuffled 0.32)  bits 3.30 (shuffled 3.71)  adoro porosa dotri enoch noch liada enla dela ocra dela aquell otro rosa
+     me            words 0.35 (shuffled 0.23)  bits 3.46 (shuffled 3.83)  ouene bene roue clout derer uord nero hihe cnou then this meane
+     enhg          words 0.35 (shuffled 0.27)  bits 3.48 (shuffled 3.78)  uait lich selich sule unds uasss uass asselin nase sasse osee
+     best mapping: a=a ch=i d=l e=e i=q ii=c k=o l=n m=m n=h o=t r=u s=p sh=d t=r y=s
+-- f70v2.1 (203 glyphs, 18 signs)
+     oldczech      words 0.42 (shuffled 0.44)  bits 3.06 (shuffled 3.30)  mnie necesi iimi iest iiti cnesi seni iine iini ieste ieho smes sieni nese iine nies nice neho neme siie
+     occitan       words 0.41 (shuffled 0.22)  bits 3.35 (shuffled 3.81)  aiso sots isso mena aisso sais aita isamen guts lars sadola quais amar aiss mane quais amia regu nais
+     catalan       words 0.41 (shuffled 0.13)  bits 3.40 (shuffled 3.89)  seca sens sots cans sopar soles sens onse agut leis amen colera quens arts peis amen quens iague arar
+     me            words 0.35 (shuffled 0.26)  bits 3.45 (shuffled 3.87)  saue riet heth hens sire hire ches more haue sire namo irens dreden uete side more neth
+     best mapping: a=e ch=n cth=u d=n e=i i=b ii=h k=m l=s m=u n=o o=e p=d r=c s=c sh=t t=s y=i
+-- f70v2.32 (89 glyphs, 16 signs)
+     latin         words 0.54 (shuffled 0.20)  bits 3.23 (shuffled 3.65)  uersa uere grus lente aliis alii lente tali alii mali amen
+     castilian     words 0.54 (shuffled 0.39)  bits 3.20 (shuffled 3.62)  enten enten rasi pena eren sequen quasi cimas iiadas telo
+     venetian      words 0.46 (shuffled 0.16)  bits 3.10 (shuffled 3.60)  trati tant aqua elli fato ella dato aqua ello ello
+     francoitalian words 0.46 (shuffled 0.10)  bits 3.08 (shuffled 3.64)  erier mant erier tere quer taie quant mant talant
+     best mapping: a=e cth=d d=u e=i i=g ii=n l=r m=o n=t o=a q=c r=p s=m sh=f t=l y=s
+-- f70v2 L dohromady (168 glyphs, 18 signs)
+     oldczech      words 0.57 (shuffled 0.41)  bits 2.79 (shuffled 3.28)  sene nies ieiie iene sene nese lice uiese sene nenese nies iiesuu nebe nenese nenese iene nebe nebe suecen sene sene
+     catalan       words 0.51 (shuffled 0.11)  bits 3.11 (shuffled 3.75)  amenen mies maci amen cesar menia menes esamen bania amen esamen canes batent enantar encen iran dama
+     mdu           words 0.48 (shuffled 0.23)  bits 3.21 (shuffled 3.71)  stae naer ster sise uaen sius sten uaerde iaer uaer lens soens sten ueist erst ende sius iare ghene
+     latin         words 0.46 (shuffled 0.20)  bits 3.17 (shuffled 3.73)  eris humi ruine misi eris isti fueris ueris eris inice eris eris inice inice aedis misti sume
+     best mapping: a=e ch=r ckh=a d=i e=u g=a h=u ii=p k=s l=n m=b n=r o=e p=l r=n s=c t=s y=i
+-- f70v1.1 (177 glyphs, 17 signs)
+     oldczech      words 0.46 (shuffled 0.39)  bits 2.99 (shuffled 3.29)  sene ieti ctie teci isem nese stiesi nenie sien sitie siti tudes sieci iesen cteni sitie nemu seni
+     enhg          words 0.41 (shuffled 0.28)  bits 3.38 (shuffled 3.84)  uendet lachen ende gagen uende mutde machend usdn falt uerd mags send nacht dine magut
+     occitan       words 0.41 (shuffled 0.22)  bits 3.30 (shuffled 3.82)  opera deia rais pels quan sera erats quels rais sera sera lsss cels serai sens paro pats
+     italian       words 0.37 (shuffled 0.20)  bits 3.41 (shuffled 3.84)  esta dela tera telaro pente tera tera roche modi tera tera tera teste paro aito
+     best mapping: a=e ch=t cth=r d=s e=i i=r ii=m k=c l=n n=u o=e r=s s=u sh=t t=n y=i z=d
+-- f70v2 C dohromady (439 glyphs, 19 signs)
+     oldczech      words 0.45 (shuffled 0.36)  bits 3.06 (shuffled 3.42)  neni ssuii snusen tist uies suei nenie cteni uesi seni uece sene cteni nese seni mene mene sene cteni sessen nesu seni n
+     mhg           words 0.44 (shuffled 0.28)  bits 3.06 (shuffled 3.52)  eins sunn eins sienin sein sine essen sende inne anne sein ende nets uerde sein neme iere mere rint ende ster rain sten 
+     enhg          words 0.42 (shuffled 0.27)  bits 3.55 (shuffled 3.97)  sahend ding enden sach sand mare sigend dige enden ueinde actu arge hende alten deme siend hene alten salt arare hare na
+     croatian      words 0.41 (shuffled 0.21)  bits 3.11 (shuffled 3.52)  iini nicoi milo ucoi coii ucini niima stoii stoi ucoi casti caco iimi nicoi cini stini cini iadi tada taci nastoi cini u
+     best mapping: a=e ch=u cth=d d=i e=i i=a ii=c k=u l=s m=m n=t o=e p=o q=b r=n s=c sh=t t=n y=s
+-- f70r2 C dohromady (633 glyphs, 24 signs)
+     enhg          words 0.50 (shuffled 0.32)  bits 3.25 (shuffled 3.61)  eine erde uier eren sssu seine senen suen reden sees seen susen seint useinen ners sere eren sene nenen sere selb uiser 
+     mhg           words 0.42 (shuffled 0.28)  bits 3.23 (shuffled 3.56)  rehtu disen sern citen uisen isen nuuen reiten uuden uuer eren nehe uider sueni susser enuere uenen dene eren deit uuude
+     occitan       words 0.41 (shuffled 0.27)  bits 3.22 (shuffled 3.59)  sents aient aiss aiss aiss isses nais dens estai desd aiss ests dena eiss luts desta neiss uels uiss aiss ades dels dent
+     oldczech      words 0.38 (shuffled 0.31)  bits 3.14 (shuffled 3.48)  usem cite neste seni cosce useu sini iies nemen siti ctie lice tesenie seni neses sene sesti ucti ceste sini csti usti c
+     best mapping: a=e c=g ch=d ckh=t cph=h cth=a d=s e=s f=p g=o h=t i=i ii=l k=r l=r m=d n=b o=e p=b r=n s=u sh=i t=n y=u
+-- f70v1 L dohromady (133 glyphs, 19 signs)
+     mhg           words 0.55 (shuffled 0.36)  bits 3.00 (shuffled 3.26)  iseren dene reche heren esen diesen seren eren sene enen dere stet esen erten terer eidi
+     castilian     words 0.53 (shuffled 0.26)  bits 3.27 (shuffled 3.79)  dina ticas rampa geras deuas ceres fien fuien falas resien gente asas ient tien ertas
+     mdu           words 0.50 (shuffled 0.28)  bits 2.66 (shuffled 3.21)  enen gheue renen enen dien ende ulien ueren eren enen ende enen ende dienen eren
+     latin         words 0.47 (shuffled 0.19)  bits 3.36 (shuffled 3.75)  auri tudine hile inue inde ceno uero sine ueri indis uerte tueri necti tisis
+     best mapping: a=e ch=i d=d e=t g=g i=c ii=c k=r l=n m=n n=h o=e p=m r=r s=d sh=s t=s y=i z=h
+-- f70v1.12 (108 glyphs, 15 signs)
+     oldczech      words 0.60 (shuffled 0.26)  bits 3.08 (shuffled 3.61)  lice neho saieli ieho dobr uiete sena clic osenie dobra lice saiide nich iehos
+     occitan       words 0.51 (shuffled 0.24)  bits 3.19 (shuffled 3.59)  tais laua dones cort mais elis ausa cortes laisan anes donon cause
+     enhg          words 0.42 (shuffled 0.36)  bits 3.20 (shuffled 3.64)  lichen uaere list nuue dich uege nuues uiser dich uaen
+     croatian      words 0.37 (shuffled 0.24)  bits 3.17 (shuffled 3.62)  leda coie niie rece cast niie celo coii peli ueli
+     best mapping: a=o ch=a d=h e=i ii=b k=l l=s n=r o=e p=m q=t s=d sh=u t=n y=c
+-- f70v1 C dohromady (285 glyphs, 19 signs)
+     italian       words 0.48 (shuffled 0.21)  bits 3.45 (shuffled 3.93)  alia ascia casi qual rado modi alia dome equo siamo iamo quali modi iamo amen tali iamo asia erano meno quasi amen asia 
+     croatian      words 0.46 (shuffled 0.22)  bits 3.09 (shuffled 3.42)  iaci nicu tuoi coii suiti iase iaci iaco iase iaco suoi cini suoi cino coii coia casu suase cini suoii iini suoiu coii s
+     enhg          words 0.39 (shuffled 0.25)  bits 3.41 (shuffled 3.95)  suete dich enuas mersen uersen albi ssen uets masen ssen setse sueren setsse etsen mich chose raut selic hasts uets mass
+     oldczech      words 0.38 (shuffled 0.32)  bits 3.00 (shuffled 3.34)  sien ieti tiesi chili sitie sieli sesti sitie nechti sitie heli iene sest ieli seste chtie deli iesen iiti chti sesti ue
+     best mapping: a=e ch=d cth=h d=m e=i i=f ii=q k=s l=n n=u o=a p=b q=g r=r s=t sh=c t=l y=o z=p
+-- f71r.12 (122 glyphs, 16 signs)
+     me            words 0.53 (shuffled 0.35)  bits 3.47 (shuffled 3.71)  erte sherte cher uith erthe danes other hert dane shertes eden dien hert herte
+     enhg          words 0.50 (shuffled 0.34)  bits 3.28 (shuffled 3.56)  ngen dingen geer heist engein uasn einge einge hache dingen ueer geingen
+     croatian      words 0.43 (shuffled 0.18)  bits 3.24 (shuffled 3.62)  ueli liue ueli ueli pricase ueli siie stah muci imase ueli ueli
+     mdu           words 0.41 (shuffled 0.19)  bits 3.21 (shuffled 3.61)  inden ghin dees ende einde inder uant inden mont einde inden
+     best mapping: a=a ch=i ckh=f d=s e=t h=c ii=l k=d l=n n=b o=e r=p s=u sh=o t=r y=h
+-- f71r.1 (175 glyphs, 15 signs)
+     enhg          words 0.52 (shuffled 0.31)  bits 3.25 (shuffled 3.71)  dinne stei este steit eine eiter nester redern lachen eine steine mache reine lade ernn ernest dach nein neue
+     oldczech      words 0.47 (shuffled 0.31)  bits 3.21 (shuffled 3.56)  setie tiesi tace iemu nemu iaci uies suetie lida caca nemen obiem tacem tieme uidena uues uele leni
+     aragonese     words 0.46 (shuffled 0.24)  bits 3.30 (shuffled 3.77)  scii ciii como dela auia uiio loca enta iiio enta esau ases proa uiiia auia sent fases iamai comas
+     mhg           words 0.42 (shuffled 0.30)  bits 3.24 (shuffled 3.66)  uuer erde uurden uersten deme sche uuden uerden uerst asche uestet uuers deme ouue nuue
+     best mapping: a=a ch=u ckh=o d=s e=n ii=c k=i l=d n=h o=e r=l s=m sh=g t=r y=t
+-- f71r L dohromady (109 glyphs, 12 signs)
+     me            words 0.59 (shuffled 0.33)  bits 3.20 (shuffled 3.68)  erte sise uerte herte nise into rindis hert erth here here uert tenere ringis
+     croatian      words 0.46 (shuffled 0.17)  bits 3.13 (shuffled 3.61)  isti listia isti tuoi dace taco isti caco sama simi timi meni
+     castilian     words 0.45 (shuffled 0.21)  bits 3.01 (shuffled 3.65)  cada teas mientes nasca ient tidad dalent tesen omen asmad
+     francoitalian words 0.44 (shuffled 0.13)  bits 3.05 (shuffled 3.60)  dist enuoi nois lois rois stor rois uoisin dist auis enuer
+     best mapping: a=i ch=a d=g e=t k=o l=n m=u o=e r=s s=d t=r y=h
+-- f71v.12 (113 glyphs, 15 signs)
+     oldczech      words 0.43 (shuffled 0.22)  bits 3.29 (shuffled 3.69)  rose iehos nemos louec necem rinc prese mier iine neco snem
+     enhg          words 0.43 (shuffled 0.36)  bits 3.33 (shuffled 3.62)  hertte hats gesch uesten erger comit cher here geste hatte
+     aragonese     words 0.43 (shuffled 0.22)  bits 3.20 (shuffled 3.70)  sera delos rose regia enta enta temie dela rosos deros esta
+     castilian     words 0.41 (shuffled 0.31)  bits 3.26 (shuffled 3.74)  nuue arar paren enel uinas nemo uertud rasiel uien asas
+     best mapping: a=o ch=r d=l e=i ii=d k=m l=s n=a o=e p=p r=u s=h sh=t t=c y=n
+-- f71v.1 (170 glyphs, 18 signs)
+     oldczech      words 0.51 (shuffled 0.34)  bits 3.02 (shuffled 3.29)  ieue chtie siii cech siii siii ciesti iiti iest cesti iesec tiese sene besiece nese nenie siesi siii nest
+     occitan       words 0.48 (shuffled 0.21)  bits 3.26 (shuffled 3.77)  rais dech eisso dechai aisso isso sots dents sana fais plom chai tera aisso aissous arar eran sang
+     castilian     words 0.48 (shuffled 0.29)  bits 3.33 (shuffled 3.89)  fiar siia fies uiio siio uiio fiia elado alas hasia dent bren empas auia delo siiio uian caue quelo
+     aragonese     words 0.42 (shuffled 0.14)  bits 3.39 (shuffled 3.84)  fian fies quasi riio siio asco riio fiia tare omne quas iafet aria delo siiio ioria pare
+     best mapping: a=e c=a ch=t d=c e=i i=m ii=c k=n l=s m=b n=h o=e p=u r=n s=p sh=t t=s y=i
+-- f71v L dohromady (102 glyphs, 17 signs)
+     oldczech      words 0.60 (shuffled 0.43)  bits 2.83 (shuffled 3.23)  semi necte lece nies tech tenec tele ctene ctere rece sene mene ceste cist
+     me            words 0.54 (shuffled 0.27)  bits 3.23 (shuffled 3.73)  nine blis heresi sched ouer oued flemed iset hedis ioue ding inges
+     castilian     words 0.49 (shuffled 0.26)  bits 3.04 (shuffled 3.68)  fasas fian menas dano dela aquel asas ganas traue ganes seia
+     venetian      words 0.48 (shuffled 0.16)  bits 3.02 (shuffled 3.75)  sesa fare mier fese auese seria aden auera auere ueste star
+     best mapping: a=e ch=i cph=h d=s f=n i=m ii=c k=l l=c m=m n=t o=e p=r r=s sh=i t=n y=t
+-- f71r C dohromady (343 glyphs, 16 signs)
+     enhg          words 0.52 (shuffled 0.26)  bits 3.37 (shuffled 3.82)  uete uets etua lidet tuer uere eren ssui dich sssu setset selue daum eret eren ouer derseluer enich gest sumen setsse ua
+     occitan       words 0.41 (shuffled 0.19)  bits 3.41 (shuffled 3.76)  tieus uere mite manh sssi sets uets amem amar uera cieus meus eran arar sets rieus seus ieta sieus sieu ostar lieus lars
+     oldczech      words 0.36 (shuffled 0.28)  bits 3.30 (shuffled 3.73)  nies ueli uele meli prei satcu lenie mele ueli iies uele ciie ueli iede ueli moie ueli uelic mene suiii miie sapren iidu
+     me            words 0.34 (shuffled 0.27)  bits 3.42 (shuffled 3.93)  thei thei iset there ners olde thei colde reise ssse ferse there nold asse ther cemp users ione ther seien tolde scone h
+     best mapping: a=i ch=a ckh=o d=l e=s h=f ii=c k=t l=n n=h o=e r=d s=m sh=g t=r y=u
+-- f72r1.12 (123 glyphs, 14 signs)
+     aragonese     words 0.56 (shuffled 0.22)  bits 3.18 (shuffled 3.70)  rador rias cauas dent coal enta dent dorio lauado abra deuias enta obrado uios deue
+     enhg          words 0.45 (shuffled 0.35)  bits 3.13 (shuffled 3.73)  salt ueler nach bache nach dieb elen esten alder achab aldir beger
+     occitan       words 0.45 (shuffled 0.23)  bits 3.19 (shuffled 3.72)  lats losts aram quos quist sanara sats riam nais plats amenat adam
+     me            words 0.42 (shuffled 0.36)  bits 3.27 (shuffled 3.72)  nout sites thef aier olde sold reues souhe folde fold fore uore
+     best mapping: a=e ch=i d=b e=o ii=n k=s l=l n=t o=a q=m r=u sh=c t=d y=r
+-- f72r1.1 (179 glyphs, 16 signs)
+     oldczech      words 0.47 (shuffled 0.33)  bits 3.17 (shuffled 3.72)  sest sest semi iati semi iesen pali obra posene enos lest osob nies nese meho mocem octem chosenie remi
+     castilian     words 0.44 (shuffled 0.23)  bits 3.22 (shuffled 3.88)  dieron conel dende sienes tien dier aten disien sene quelo melo delo pone core siio poque liia
+     enhg          words 0.42 (shuffled 0.29)  bits 3.35 (shuffled 3.83)  uien uiel uisan iste sant diene gien lacht sane nach dienden aber mane alas sale macher dach
+     aragonese     words 0.42 (shuffled 0.19)  bits 3.29 (shuffled 3.93)  uine auia conel cuer conuien enero enla emos eron augen pomo delo poner como comer dela auer
+     best mapping: a=o ch=t cth=d d=p e=i ii=b k=n l=s m=c n=r o=e r=u s=h sh=l t=m y=a
+-- f71v C dohromady (338 glyphs, 18 signs)
+     oldczech      words 0.49 (shuffled 0.34)  bits 2.99 (shuffled 3.43)  iest nich nichs iest sati sssi snie iies nasi sest iest msti nies usac sniesti snie usti siesti iest iest tichs iest ses
+     croatian      words 0.45 (shuffled 0.23)  bits 3.08 (shuffled 3.47)  cini stini suaca cini susina sina iaci nacina cada suda casti ioacin sini sini cica cica cini sina cini sini nacina nima
+     me            words 0.41 (shuffled 0.22)  bits 3.53 (shuffled 4.02)  redi dies into uoued indi dans aine daie ieue dore diet amang morou hores toune indi nedi iere rore uaie soun oued ielou
+     latin         words 0.38 (shuffled 0.15)  bits 3.44 (shuffled 3.94)  eque tuum disi tuum tuum metam aues erige sione erue tuum ceci cesa uesper mais meri cicer dicet teri auec erue metis ce
+     best mapping: a=i c=c ch=s d=n e=i i=a ii=c k=t l=e m=m n=h o=s p=u r=e s=u sh=n t=t y=a
+-- f72r1 L dohromady (120 glyphs, 17 signs)
+     oldczech      words 0.56 (shuffled 0.50)  bits 2.96 (shuffled 3.27)  iitie prie nenie seci sesti presen prese prese sari precet necere nese iest sena
+     me            words 0.48 (shuffled 0.27)  bits 3.39 (shuffled 3.88)  held ioel neded uerc hite amoued iouel noue uers cede dere therof ioue
+     castilian     words 0.47 (shuffled 0.32)  bits 3.33 (shuffled 3.82)  otra abia donas alas roen bien cien facia pala salen entra aloe nacio
+     mdu           words 0.37 (shuffled 0.17)  bits 3.43 (shuffled 3.80)  dedit paer coene eren heren dich uaes bere leren rich
+     best mapping: a=e ch=t d=i e=a f=r i=p ii=p k=n l=s m=c n=r o=e r=n s=c sh=t t=s y=i
+-- f72r2.22 (116 glyphs, 15 signs)
+     enhg          words 0.48 (shuffled 0.31)  bits 3.19 (shuffled 3.70)  einn dine uerst tune scheine scho erste inde ische erst stond einne
+     me            words 0.47 (shuffled 0.39)  bits 3.36 (shuffled 3.71)  tost oste fande tene liest manes alies cest forto godes sett hali
+     occitan       words 0.45 (shuffled 0.26)  bits 3.18 (shuffled 3.72)  sals mort fora eron dels amor fora mort lsss fori uels mais abat
+     castilian     words 0.45 (shuffled 0.28)  bits 3.05 (shuffled 3.75)  eran tienen quesiera aquesan oran siiio lanc rocio pote santa
+     best mapping: a=s ch=u cth=b d=a e=n ii=c k=r l=t n=h o=e q=l s=g sh=o t=i y=d
+-- f72r2.6 (168 glyphs, 17 signs)
+     oldczech      words 0.56 (shuffled 0.37)  bits 2.93 (shuffled 3.35)  ceste deste ciie siesen tace nice nese stene siesi seni stene uesie ctes iine nesti stesci ides iedes ceste nemce
+     latin         words 0.46 (shuffled 0.15)  bits 3.31 (shuffled 3.91)  equali equali isti iacent alia risa lene lente aliis quare dent quarti quare equali hali mari
+     me            words 0.44 (shuffled 0.20)  bits 3.31 (shuffled 3.89)  eche oure ureth highe songe oure tong oure fonge coure hime held oure four ureth oure lech
+     castilian     words 0.42 (shuffled 0.22)  bits 3.22 (shuffled 3.86)  nero fiselo eran queran dando nero aquel dora quan dora rocan meroe canta quele telo
+     best mapping: a=e ch=i ckh=t d=d e=i h=a i=m ii=s k=n l=s n=t o=e q=u r=u s=c t=n y=c
+-- f72r1 C dohromady (357 glyphs, 18 signs)
+     oldczech      words 0.50 (shuffled 0.38)  bits 2.94 (shuffled 3.41)  ieli tieses tiese seni seni ctes sene seni tiese chci netic nesti teste chti snesene uese menem uesenie siesen nech nice
+     me            words 0.45 (shuffled 0.20)  bits 3.35 (shuffled 4.05)  saueli uher euer ancer lith uere hauand reuele candel lagh uerie ceri ande lies litel lither cera uaue land uande land h
+     mhg           words 0.44 (shuffled 0.20)  bits 3.31 (shuffled 3.97)  nent uenent uuat dines erue tent uene leru licha diner etua ring uagen nicht milich miner leru mich uater inesich uenich
+     portuguese    words 0.40 (shuffled 0.16)  bits 3.30 (shuffled 3.94)  trar toar eram oito ueram auer tado sado uico oito uera ader todo daram entam pera ueses como casa eram oito rasam auiam
+     best mapping: a=e ch=t ckh=o cth=l d=i e=i ii=c k=n l=s m=m n=h o=e q=d r=s s=u sh=t t=n y=c
+-- f72r2 L dohromady (169 glyphs, 17 signs)
+     oldczech      words 0.60 (shuffled 0.44)  bits 2.86 (shuffled 3.21)  rute stiene semene usie sene stiene sene neseni sieni iene stiene nest nesiese sieni neseme sene nesti uece sene iene su
+     me            words 0.54 (shuffled 0.25)  bits 3.27 (shuffled 3.85)  hier nest come rome pene ueten come nomen comen ouest comes cote nero uente meroue come nichole ueres come ther
+     aragonese     words 0.47 (shuffled 0.19)  bits 3.15 (shuffled 3.72)  ierno asti roso sier conose tieron nero nieron ccos ielo iero conel erite onso nero iuegos iero
+     mhg           words 0.46 (shuffled 0.18)  bits 3.14 (shuffled 3.72)  andre hande ueinde lere geuer andere undern andern euan uange hande lern geuo under rein ande
+     best mapping: a=e c=t ch=u d=t e=i f=r i=u k=n l=s m=m n=c o=e r=s s=c sh=d t=n y=i
+-- f72r2 C dohromady (338 glyphs, 19 signs)
+     enhg          words 0.43 (shuffled 0.30)  bits 3.47 (shuffled 3.98)  erue hande muet sele uele uuir ander ander suige alsu ands fand demut gemuet hande reche uuir semal uele lande ruet male
+     mdu           words 0.42 (shuffled 0.32)  bits 2.73 (shuffled 3.44)  ende diet ende dienen alse sise ende ende sere niesen desen sile dedit deser ssis eten enen ende eten desen sten eden st
+     croatian      words 0.42 (shuffled 0.23)  bits 3.07 (shuffled 3.49)  stania stani sania iini iini nasa stana stana suana stanu uina stani stania nauca iini suana stania nasa stana casa nasi
+     mhg           words 0.41 (shuffled 0.29)  bits 2.88 (shuffled 3.48)  riche ienen mane sine nine inde sich inde sich mich siche inde riche serre innen dienen ichte sine sine sich inne inne s
+     best mapping: a=a ch=s ckh=o cth=ß d=t e=u h=p i=c ii=n k=m l=l n=d o=e q=g r=f s=h sh=b t=r y=i
+-- f72r3.1 (210 glyphs, 19 signs)
+     mhg           words 0.51 (shuffled 0.35)  bits 3.02 (shuffled 3.43)  seines deste innen eine sein seinen enen eine dene stei eine niet suein eier sunde deste sunn sund eine sunen suer suein
+     mdu           words 0.51 (shuffled 0.23)  bits 2.88 (shuffled 3.34)  siit liet siit ende siier ende renen liiste ende senen uier eude siet eren desen siit enen ende siii dier stuert liit ui
+     oldczech      words 0.50 (shuffled 0.33)  bits 2.93 (shuffled 3.33)  iiti neiel iiti iiesti ieste ieli ueli neses tiese nesen neseni muti nepi celi niti nese tesiti iiti iiti tiesni rite ii
+     me            words 0.40 (shuffled 0.28)  bits 3.46 (shuffled 3.90)  tide them ouide tide sein aide etis oure seil iuise sogth seel deem lili heeth elise riȝt hide rein tice
+     best mapping: a=e ch=u ckh=t cth=r d=d e=n h=a i=h ii=s iii=h k=i l=n n=t o=e r=r s=d sh=u t=i y=s
+-- f72r3.26 (108 glyphs, 18 signs)
+     oldczech      words 0.63 (shuffled 0.39)  bits 2.95 (shuffled 3.23)  neni iine nese seste tiese anieli nebe seste lice neses iestit cini cini citi citi
+     enhg          words 0.37 (shuffled 0.31)  bits 3.37 (shuffled 3.74)  usss selig sine ligen erst ilen uersen stud stut
+     mhg           words 0.36 (shuffled 0.24)  bits 3.66 (shuffled 3.73)  brin lich reich licht udin ster hter htes hinse
+     occitan       words 0.35 (shuffled 0.25)  bits 3.32 (shuffled 3.65)  quais mort quais anan sant dels dels dets sant
+     best mapping: a=e ch=n ckh=u d=c e=i i=r ii=s k=c l=s m=b n=t o=e p=a r=n s=m sh=t t=l y=i
+-- f72r3.14 (184 glyphs, 18 signs)
+     oldczech      words 0.65 (shuffled 0.39)  bits 2.92 (shuffled 3.29)  mieni iiti mienie meni ciese iedne nies tiese pric iies iene prenesenie sitie nenie iist smeni nenie stesti iest iiti ii
+     me            words 0.44 (shuffled 0.21)  bits 3.46 (shuffled 3.80)  seth hente steue uhom dent erat uhen ouen uhat eden teche trent cent thre reden hate uith that hest
+     croatian      words 0.39 (shuffled 0.27)  bits 3.05 (shuffled 3.37)  isti iimi isti suiti iscu stise suse stise isusti iest usti stise niih nisu isiti iisti
+     occitan       words 0.39 (shuffled 0.20)  bits 3.29 (shuffled 3.72)  ismael uesat ausen obre enoc eron nais serels dels dils mels enten mais sats sera auen
+     best mapping: a=e c=m ch=t d=m e=i g=c i=d ii=p iii=p k=c l=s n=r o=e r=n s=s sh=t t=n y=i
+-- f72r3 L dohromady (221 glyphs, 21 signs)
+     me            words 0.57 (shuffled 0.44)  bits 3.06 (shuffled 3.57)  uere ther leue eden ther uide there sice thes sece then iede ieue uere there there sssue iiue there uere heere there nis
+     castilian     words 0.40 (shuffled 0.25)  bits 3.00 (shuffled 3.53)  desent tesalia dent mente mente della dent desen ientes cama desent entes coles deses cesa sale uees lles
+     aragonese     words 0.40 (shuffled 0.27)  bits 3.09 (shuffled 3.57)  estes seso desa loar deses aell desdel deuies ella entes esten entes lauada dent entra eres esau este sale
+     francoitalian words 0.39 (shuffled 0.17)  bits 3.04 (shuffled 3.50)  enterer sent tent enterer tent tiel erent seres sens tiel sent erer erent eser eler sens eris siese eser
+     best mapping: a=e ch=a cth=r d=c e=s f=n h=d i=t ii=t iii=n k=u l=r m=l n=h o=e p=d r=h s=u sh=i t=s y=i
+-- f72v3.1 (204 glyphs, 17 signs)
+     oldczech      words 0.58 (shuffled 0.45)  bits 2.98 (shuffled 3.29)  deii seme sien iedenie sitie iitie siti side semeni iiti sieni tetes nies nesti usie siue suei iini iini uideni sieni ie
+     occitan       words 0.45 (shuffled 0.23)  bits 3.29 (shuffled 3.77)  caut caus ausa dona causa dels aiss dels rais ause aian plais tantas seus seus dets cais tants arts auets sanet
+     castilian     words 0.38 (shuffled 0.23)  bits 3.42 (shuffled 3.85)  rano cera entera sera edera enti cela antera raen lesia untes quatra atraen auantera antera
+     me            words 0.36 (shuffled 0.28)  bits 3.41 (shuffled 3.78)  mess iame toce theise reise thus thus thei eueri sethen hens therof mensas isae rase enoc
+     best mapping: a=e ch=u ckh=u cth=m d=s e=i ii=p k=n l=s n=o o=e p=a r=m s=d sh=t t=n y=i
+-- f72v3.33 (67 glyphs, 14 signs)
+     occitan       words 0.46 (shuffled 0.32)  bits 3.30 (shuffled 3.52)  cant serels arar digs anar dieu sents
+     aragonese     words 0.46 (shuffled 0.33)  bits 3.32 (shuffled 3.45)  auian tene uiia idola sendo cias tias
+     portuguese    words 0.42 (shuffled 0.25)  bits 3.28 (shuffled 3.51)  uisse algua disse sendo amar usem
+     francoitalian words 0.39 (shuffled 0.23)  bits 3.25 (shuffled 3.42)  dont uous fiier iers deuon mien
+     best mapping: a=a ch=t d=d e=s ii=m k=l l=r n=o o=e r=n s=c sh=g t=u y=i
+-- f72v3.20 (152 glyphs, 15 signs)
+     oldczech      words 0.44 (shuffled 0.36)  bits 3.16 (shuffled 3.55)  ciie ciies cisla uiii nesti iest iest iina suar iide miesci neni usti stesce dsci
+     mhg           words 0.41 (shuffled 0.22)  bits 3.19 (shuffled 3.72)  einge ende dene sachin inde inde uarh inde linde ingein mime unde ding iach
+     francoitalian words 0.40 (shuffled 0.21)  bits 3.35 (shuffled 3.59)  erer mors iers siens uerse tiens bien siens siens leua dien seul iers suen
+     me            words 0.40 (shuffled 0.32)  bits 3.51 (shuffled 3.73)  inde hise inge dent hing uailinge inge inge uais ringe geen sein hihe geen
+     best mapping: a=a ch=m d=n e=i i=r ii=p k=t l=u n=o o=s r=l s=d sh=b t=c y=e
+-- f72v3 L dohromady (177 glyphs, 22 signs)
+     portuguese    words 0.53 (shuffled 0.28)  bits 3.14 (shuffled 3.38)  rais esta tees tres este medes uaras suas omees este sueste estas estes esterco manda tades aste suas stas estas
+     oldczech      words 0.51 (shuffled 0.36)  bits 2.99 (shuffled 3.33)  cemu cesi siii sien sestri tehdi mieni iini iesu smiesi nies iesin uesi iies uodi ieii mele ieii iiti neme iini
+     me            words 0.47 (shuffled 0.42)  bits 3.25 (shuffled 3.52)  cins teine stire nett iede nere sire uitti uiam erst rine reiner rein tire teine somer hine this eese
+     aragonese     words 0.42 (shuffled 0.37)  bits 3.11 (shuffled 3.48)  delo enel olla eras leier aquel llos llas asco lasso leso posas soes anda uelado quen secas
+     best mapping: a=a c=d cfh=c ch=r cth=c d=m e=e f=u h=o i=n ii=r k=t l=s m=i n=a o=s p=u r=d s=o sh=m t=t y=e
+-- f72r3 C dohromady (547 glyphs, 23 signs)
+     mhg           words 0.52 (shuffled 0.27)  bits 3.05 (shuffled 3.53)  seines seche inne runne ruen eines sein seine reche cheine rech eier eine sere rech suein eier sunde dechein sunn sund e
+     enhg          words 0.51 (shuffled 0.40)  bits 3.06 (shuffled 3.56)  einn deine dinn nach einne rennes ende deine rache rach eine rache seine nase sachen einn erden dede denn deinen einn un
+     oldczech      words 0.45 (shuffled 0.36)  bits 3.00 (shuffled 3.44)  iiti neien iiti iiesti lece iitie uiese teceni nebi iiti cenec tesiti iiti iiti iest ueli uies suiii ceruene uiitie cini
+     me            words 0.45 (shuffled 0.32)  bits 3.25 (shuffled 3.74)  tree maire shee seintis entire tire tethe esed aire uese mair reine tire uete here hire seen there tire this uiui maire 
+     best mapping: a=e c=l ch=u ckh=d cth=n d=s e=n g=b h=o i=m ii=c iii=c k=i l=r m=b n=h o=e p=a r=r s=d sh=u t=i y=s
+-- f72v2.1 (160 glyphs, 19 signs)
+     mdu           words 0.50 (shuffled 0.35)  bits 2.92 (shuffled 3.20)  uiuer diere meende drien tien alst dere uanden euen eeden reed eeden ende deene uasten anna uast
+     oldczech      words 0.48 (shuffled 0.40)  bits 3.01 (shuffled 3.32)  stesti ieste cdis neho budes cesti mesti csti seri iiesti ieti ieii iiesti scri tesiti nehos
+     enhg          words 0.45 (shuffled 0.31)  bits 3.44 (shuffled 3.82)  gnat gingen eirt eigt chte geen uinde riten minder unde riben inde eige eene dine uasch
+     me            words 0.44 (shuffled 0.30)  bits 3.60 (shuffled 3.88)  saise plais inge lint bour aide cage tide blee aide ease aide inge daie bour ridin tour
+     best mapping: a=a ch=i ckh=l cth=m d=r e=e h=t i=l ii=s k=n l=n n=t o=e p=s r=u s=u sh=d t=r y=d
+-- f72v2.20 (138 glyphs, 18 signs)
+     oldczech      words 0.49 (shuffled 0.43)  bits 2.90 (shuffled 3.27)  nice imat ieho resen ctenie nice nies nies ctene nesti nies cies nesti neses snese
+     occitan       words 0.40 (shuffled 0.17)  bits 3.39 (shuffled 3.79)  iaus saui anals pebre naus ausia usan ausents dita uenen sals anan
+     aragonese     words 0.40 (shuffled 0.22)  bits 3.41 (shuffled 3.88)  dato adria rana frio aten auia auian auien cito mencia auan enuian
+     me            words 0.39 (shuffled 0.30)  bits 3.50 (shuffled 3.82)  ester made inoȝ fold ueri erit ieus ther uoue couh stere uhic ieue
+     best mapping: a=e ch=t d=a e=i g=m i=u ii=h k=n l=s m=p n=o o=e q=t r=s s=i sh=r t=n y=c
+-- f72v3 C dohromady (423 glyphs, 18 signs)
+     oldczech      words 0.53 (shuffled 0.40)  bits 2.98 (shuffled 3.37)  deii seme sien iedenie siuie siui ieste side semeni sieni nies uiiie usie siue suei iini iini uideni sieni iemu isem uid
+     mhg           words 0.47 (shuffled 0.22)  bits 3.45 (shuffled 3.91)  geuuge ueines iares uege suein uund uein uarbe uuer uines unde einem dunne uinter suein gemut uine uelt iach uines uuern
+     me            words 0.41 (shuffled 0.32)  bits 3.52 (shuffled 3.95)  aseth ease ceaseth users thus beth cered merssh there sithe dong thie slis hase this sisthe semis tonge assed ierom seme
+     occitan       words 0.41 (shuffled 0.24)  bits 3.38 (shuffled 3.83)  caul caus dona ausa ausa causa dets issets dets caia amon issets auset aiam tais seus seus dels cais obra dont auels aio
+     best mapping: a=e ch=u ckh=t cth=d d=s e=i i=r ii=h k=n l=s n=o o=e p=a r=m s=d sh=u t=n y=i
+-- f72v2 L dohromady (181 glyphs, 20 signs)
+     mhg           words 0.67 (shuffled 0.25)  bits 2.99 (shuffled 3.35)  unsen neuen erde unts einer sanen sane sunen eine uere haus eine sine eine eines sinne regen dane ende besen nuse geste 
+     croatian      words 0.50 (shuffled 0.29)  bits 3.05 (shuffled 3.40)  siiu stise smili stise isiti imise isiti suse usti siuiti suisti suisti sami siiu isuse siiu misli sami stise
+     occitan       words 0.50 (shuffled 0.24)  bits 3.07 (shuffled 3.41)  sress dels reis rases entr uses setes aser tras reis reis entr semen entre reis esess tenra seire erras reden
+     northitalian  words 0.46 (shuffled 0.22)  bits 3.10 (shuffled 3.41)  esse desse esse maire ades dose dose duse deis dise desse desse andar esse ante messe ando disse desse
+     best mapping: a=e ch=a ckh=b d=u e=n f=h g=t i=r ii=n k=i l=s m=d n=d o=e p=g r=r s=t sh=u t=i y=s
+-- f72v1.22 (108 glyphs, 16 signs)
+     latin         words 0.44 (shuffled 0.23)  bits 3.31 (shuffled 3.77)  biberet liber tione cibi tibi alibi rete lion quas uersu
+     enhg          words 0.42 (shuffled 0.27)  bits 3.38 (shuffled 3.82)  uine deme nemen also henssen uind sige uich gebr tustu
+     oldczech      words 0.39 (shuffled 0.27)  bits 3.30 (shuffled 3.74)  amen utip rade nest promene chale ramen chtes uiru
+     mhg           words 0.39 (shuffled 0.25)  bits 3.30 (shuffled 3.75)  gesen selige suen inde lauen brude sene licht lade
+     best mapping: a=i c=g ch=a d=q e=s f=c ii=o k=m l=t n=n o=e p=l r=b sh=d t=r y=u
+-- f72v1.1 (192 glyphs, 16 signs)
+     italian       words 0.41 (shuffled 0.19)  bits 3.33 (shuffled 3.93)  amen alto rima rechi tamen imera amiamo alto erit pena moia uegn erit mento mene reni toia moto
+     oldczech      words 0.39 (shuffled 0.32)  bits 3.28 (shuffled 3.83)  uesti snes pousti iesu uesti suet obras stestie noue nest ieti nesto nesto dobra uode iest
+     me            words 0.38 (shuffled 0.23)  bits 3.45 (shuffled 3.91)  uoman boue asid doue iauen ande droue rome andrea namo ende moue lere midd hidd uome dean
+     francoitalian words 0.34 (shuffled 0.16)  bits 3.34 (shuffled 3.83)  mere rois meris rlle rois sire seno serisi nome uoisin loit uois uois dire lois
+     best mapping: a=e ch=t d=s e=o i=g ii=c k=l l=r n=h o=a p=u r=n s=p sh=d t=m y=i
+-- f72v1 L dohromady (145 glyphs, 20 signs)
+     oldczech      words 0.51 (shuffled 0.49)  bits 2.87 (shuffled 3.22)  sieni iide ieii iies sapre sena sina ieii iedenie iini ieiie sieni sieni prie ctena sieni
+     me            words 0.50 (shuffled 0.37)  bits 3.54 (shuffled 3.78)  assaie saue saue smal mans saue chatai sate noue ioue ȝers saue anete ache asse teeþ sate
+     latin         words 0.48 (shuffled 0.29)  bits 3.16 (shuffled 3.43)  auis tuis quis iussit uiti illi situs iuit tuis tuis situ iussu tuum iuit indis situ
+     italian       words 0.46 (shuffled 0.27)  bits 3.10 (shuffled 3.42)  alla alla ante auere auar auerla ualere lauar alla reale alle seco reco alla alla
+     best mapping: a=a cfh=m ch=l cth=l d=s e=i f=m h=u i=c ii=p k=n l=s m=t n=r o=e p=e r=t s=d t=n y=i
+-- f72v2 C dohromady (357 glyphs, 22 signs)
+     oldczech      words 0.52 (shuffled 0.37)  bits 3.00 (shuffled 3.38)  utesi uesi uies neho uine hori iiete sien iiti uiem seniti uiete uiiie siii uiii iiei niei neho neho teho tiesi teho ues
+     me            words 0.46 (shuffled 0.37)  bits 3.19 (shuffled 3.68)  uind daun uaunt autem neue haue ande ande auen handes ende saue ninde noue ande ande ueene dane than hande sande ande ue
+     mdu           words 0.43 (shuffled 0.24)  bits 2.99 (shuffled 3.42)  sten niet seni sten sent sere side roten eten niit siii dienen diie uaen ende eden uaen sten iten dient senen nien sten 
+     mhg           words 0.41 (shuffled 0.31)  bits 3.06 (shuffled 3.51)  innan dine sine abinde enue uinde sinen unde siten unde eide eine dine nuue inde inde uten nunde uerre anden ende inde u
+     best mapping: a=e ch=u ckh=m cth=d d=t e=i g=a h=r i=h ii=h k=n l=s m=b n=o o=e p=o q=m r=n s=t sh=u t=s y=i
+-- f73r.5 (174 glyphs, 19 signs)
+     mhg           words 0.46 (shuffled 0.33)  bits 3.07 (shuffled 3.41)  isen niden nider ieine reine nide anden dune niue niun niun chuni under eder erren niun eine eren
+     oldczech      words 0.45 (shuffled 0.32)  bits 3.03 (shuffled 3.35)  snesti cesti nesti neies cnes tele celi cesti cesti iisti iisti mati lice miesei iist iens iest
+     mdu           words 0.45 (shuffled 0.28)  bits 2.82 (shuffled 3.25)  deen deden derden seit seit sien etent enige deet dese ende bode deder seen ende ende seit ende
+     enhg          words 0.44 (shuffled 0.34)  bits 3.49 (shuffled 3.81)  linde sunde delde raut geis saun gier sige sunde deinr dige dege erde dege bege erge erde unde
+     best mapping: a=e c=a ch=u d=d e=n h=a i=r ii=c k=s l=n m=m n=h o=e p=s r=r s=d sh=u t=i y=i
+-- f72v1 C dohromady (348 glyphs, 19 signs)
+     oldczech      words 0.55 (shuffled 0.34)  bits 2.99 (shuffled 3.41)  sene sene cesi tiem uitese sien iies seste suesi prue seni sene siesi iemu nesit sene iecni cnesi iesen uiitie sene prui
+     castilian     words 0.47 (shuffled 0.20)  bits 3.37 (shuffled 4.11)  rada iero coma adas astas resa quita cera dira iero otas icta madero eredad tienpo oien abda sice tiera tiera coier eres
+     mdu           words 0.46 (shuffled 0.28)  bits 2.88 (shuffled 3.39)  ende eren seni ende dier enen dien ende uenende enen eten dier ueren dien diest seir dien dien drier erit endt nien rene
+     enhg          words 0.45 (shuffled 0.23)  bits 3.38 (shuffled 4.01)  generi sere fraden uist genist uint stigen mengen sine chume chaiser usen uame tust uide uise ratt sere hatt stats uiser
+     best mapping: a=e c=a ch=u d=t e=i f=l i=c ii=p k=m l=s m=m n=r o=e p=c r=n s=t sh=n t=s y=i
+-- f73r.22 (108 glyphs, 17 signs)
+     oldczech      words 0.56 (shuffled 0.37)  bits 2.99 (shuffled 3.28)  seneca mesta cestne dnem iami sena nema iinact iina amen sestu seci iine
+     italian       words 0.50 (shuffled 0.22)  bits 3.43 (shuffled 3.79)  stan loda cagna sita romane comani some coio esta foie escie esta
+     castilian     words 0.39 (shuffled 0.27)  bits 3.31 (shuffled 3.78)  corona miano sobro raro adore ador uela osaua comi
+     me            words 0.36 (shuffled 0.27)  bits 3.47 (shuffled 3.71)  esile sese made ther fiue good uert macit stood
+     best mapping: a=e ch=i d=s e=i i=d ii=s k=u l=c m=m n=t o=a p=m q=u r=n s=n t=t y=e
+-- f73v.5 (174 glyphs, 19 signs)
+     oldczech      words 0.47 (shuffled 0.39)  bits 3.10 (shuffled 3.31)  ietie iiti niti imenie lese ieti bitie iini iinie siti iiti iared iini liii imeni iini imene hoine
+     mhg           words 0.46 (shuffled 0.33)  bits 3.16 (shuffled 3.32)  seite stette ster stelin site sins gesin erst eins gesit gese ensi selin seine stei stelin nerte
+     mdu           words 0.44 (shuffled 0.34)  bits 2.95 (shuffled 3.26)  enen nnde ueent hand eede dede uede annen siinne inden riin eenen tueede nieu eede iiic sise
+     croatian      words 0.43 (shuffled 0.27)  bits 3.08 (shuffled 3.41)  iime meni tuie niti liti meni nica nimase stoii niima siti casno iini meni imena sada nasu
+     best mapping: a=e ch=a d=t e=i f=r g=m i=d ii=h k=n l=s n=o o=e p=u q=m r=l s=s sh=b t=n y=i
+-- f73r L dohromady (155 glyphs, 17 signs)
+     oldczech      words 0.52 (shuffled 0.34)  bits 2.85 (shuffled 3.28)  suesti ieste sesti siesti iiesti iest snesti lite ssti snie iesli cehos ieste nesti ieste ceste
+     portuguese    words 0.47 (shuffled 0.26)  bits 3.21 (shuffled 3.63)  toma fante atee anto mande ante eram erande ande ante cabe teer derom ando teer anda pela
+     occitan       words 0.43 (shuffled 0.23)  bits 3.38 (shuffled 3.75)  regu tueis quels uiss queis eiss uiss uels ueis fach ueia pueis iurs uelat peiss
+     mdu           words 0.41 (shuffled 0.24)  bits 3.02 (shuffled 3.66)  uater uide uiinden uaten uiide siiden siide siin uiin deen uiens siinde siin
+     best mapping: a=e ch=n ckh=u d=i e=i f=c ii=h k=t l=s n=o o=s p=c r=n s=u sh=l t=t y=e
+-- f73v.22 (105 glyphs, 17 signs)
+     oldczech      words 0.66 (shuffled 0.39)  bits 2.93 (shuffled 3.22)  seme stiesi eser uceni nebe seni uesi nisce sieni sieni nice siesi nemu iinim iedne
+     enhg          words 0.53 (shuffled 0.34)  bits 3.42 (shuffled 3.57)  hend galt suur abnd eire dingn sueren suingen einr suure mage prage
+     mdu           words 0.47 (shuffled 0.27)  bits 3.21 (shuffled 3.63)  ende ende ster hene uapen ende date naer uaer maen date daer
+     latin         words 0.43 (shuffled 0.26)  bits 3.27 (shuffled 3.72)  ueri omen fere supe rudi iesum rium erue enim ueri ueni
+     best mapping: a=e ch=c d=n e=i i=r ii=m k=n l=s m=b n=u o=e q=u r=d s=m sh=t t=s y=i
+-- f73v L dohromady (150 glyphs, 17 signs)
+     oldczech      words 0.55 (shuffled 0.42)  bits 2.93 (shuffled 3.22)  semi sieni uies iiti cesti nies iinemu uiec iitie cemu iini sien ieti nies siiii sini iini sini iine
+     enhg          words 0.41 (shuffled 0.30)  bits 3.28 (shuffled 3.62)  singen dinge laute dingen rache lachen biit enmach dinte amon sige dinge
+     italian       words 0.41 (shuffled 0.24)  bits 3.40 (shuffled 3.69)  nate siate asia dire siate uogli coglia mogli asia dire parean iate saria
+     mdu           words 0.35 (shuffled 0.19)  bits 3.32 (shuffled 3.66)  dere lien dient eren siim horst dien lien uate diest dier dient
+     best mapping: a=e ch=d d=s e=i f=c ii=m k=n l=s n=u o=e p=n q=d r=c s=t sh=u t=m y=i
+-- f73r C dohromady (326 glyphs, 20 signs)
+     francoitalian words 0.44 (shuffled 0.15)  bits 3.13 (shuffled 3.57)  sant tant testa seree arer estant seree ante tere ester ester tere eser sara gran aler sana rant seree star auis tent al
+     oldczech      words 0.43 (shuffled 0.34)  bits 3.04 (shuffled 3.39)  cesti sesti nesti sietie neste sesti stiesi iiti iiti iieti sene senu iiti iitie iine tiese nesti ieti iine nese ceho ut
+     mdu           words 0.43 (shuffled 0.26)  bits 2.95 (shuffled 3.43)  deen deden seit erre seit sien eten deet dese ende deder erre ruese ende ende ende eender liinen erre isere seen ueet is
+     occitan       words 0.40 (shuffled 0.29)  bits 3.10 (shuffled 3.51)  ireses uesia uais ardes aias irais aissi issi rent esdeue uesis issi issi laisar ueses aissi entre ades rasis uesia sera
+     best mapping: a=a c=m ch=t d=t e=e h=u i=g ii=u k=i l=n m=l n=i o=e p=n q=d r=r s=s sh=d t=r y=s
+-- f82r L dohromady (75 glyphs, 12 signs)
+     northitalian  words 0.57 (shuffled 0.26)  bits 3.18 (shuffled 3.45)  dogne done sore dado nona sogn dame sera derer roche
+     enhg          words 0.48 (shuffled 0.47)  bits 3.16 (shuffled 3.45)  siner uirst inte denen erue uertsere riche
+     italianmed    words 0.40 (shuffled 0.18)  bits 3.20 (shuffled 3.57)  cento cose stato nota esce cade sopr
+     portuguese    words 0.40 (shuffled 0.24)  bits 3.08 (shuffled 3.49)  cere comara dado madas casa sasenta
+     best mapping: a=o d=d e=t i=g ii=c k=s l=r n=h o=e r=n s=m y=a
+-- f75v L dohromady (135 glyphs, 14 signs)
+     northitalian  words 0.51 (shuffled 0.11)  bits 3.25 (shuffled 3.72)  roste cost esto stato corne cost tora tosto stan cosa citae semo iase dita dita dita
+     oldczech      words 0.40 (shuffled 0.30)  bits 3.15 (shuffled 3.58)  udec toues tito cost uiemi nema cosi cati mose sima tiem tiem nema
+     occitan       words 0.38 (shuffled 0.22)  bits 3.29 (shuffled 3.72)  sser ador oste tost losts asia tost ostamen cases sancta amen
+     italianmed    words 0.35 (shuffled 0.13)  bits 3.34 (shuffled 3.71)  tela tanto rota tanto lito coese fane ione sito sito sito
+     best mapping: a=o ch=h d=t e=i k=c l=s o=e p=m q=n r=r s=l sh=u t=d y=a
+-- f82v L dohromady (81 glyphs, 13 signs)
+     oldczech      words 0.56 (shuffled 0.40)  bits 3.15 (shuffled 3.46)  chod nicdi hosti hodi tudies nies ieho dite ticho tich
+     me            words 0.52 (shuffled 0.37)  bits 3.07 (shuffled 3.58)  esid sith bles uord uite neuer euer ther uere teres
+     latin         words 0.48 (shuffled 0.28)  bits 3.14 (shuffled 3.54)  ante sint sinu inter mater teri emere reme sine
+     aragonese     words 0.48 (shuffled 0.22)  bits 3.11 (shuffled 3.51)  ando quan lande trar delas stiu astas aras aran
+     best mapping: a=s ch=u d=o e=h i=a ii=l k=e l=t n=n o=i r=m t=c y=d
+-- f84r L dohromady (63 glyphs, 11 signs)
+     catalan       words 0.56 (shuffled 0.15)  bits 3.03 (shuffled 3.50)  senti donara diras regne desta lesar tira
+     northitalian  words 0.49 (shuffled 0.25)  bits 3.10 (shuffled 3.44)  aror anti mone serare arte ramar rest
+     portuguese    words 0.46 (shuffled 0.34)  bits 3.03 (shuffled 3.48)  tido uara dira requesta desta tira
+     oldczech      words 0.44 (shuffled 0.43)  bits 3.03 (shuffled 3.38)  uoci dnes tiem uestie mesic tocie
+     best mapping: a=o d=r e=i ii=g k=d l=s o=e r=n sh=t t=l y=a
+-- f73v C dohromady (326 glyphs, 20 signs)
+     oldczech      words 0.60 (shuffled 0.34)  bits 3.04 (shuffled 3.45)  sien seni uciie iini sini nice sieni iedene siue sieni nies imene imeni sieni iini senich nedi cesi iies iini nice neho 
+     croatian      words 0.43 (shuffled 0.21)  bits 3.15 (shuffled 3.50)  nisi iudit isus tisuci sudi suoii nima siti suit imas niima isusu uola suoi sudi nasa cuiti imas cuiti saui sudi isiti s
+     mhg           words 0.42 (shuffled 0.30)  bits 3.18 (shuffled 3.49)  iere deit uues suei remus uude drein tugen uide uten seet uute uine geit eine inde site uete ende uine uude sine uide su
+     enhg          words 0.42 (shuffled 0.30)  bits 3.16 (shuffled 3.55)  desen uier uundn suen ueren uhen unde rude nenet uuden iudn dren uuud iesu dienn sene uere ader uenet eren drien erde ui
+     best mapping: a=e ch=c d=n e=i f=h g=u i=m ii=h k=s l=n m=l n=o o=e p=u q=c r=d s=m sh=t t=s y=i
+-- f85r2.1 (172 glyphs, 19 signs)
+     oldczech      words 0.52 (shuffled 0.31)  bits 2.91 (shuffled 3.34)  iiste tece iide ctenu stene uice semene neni ueden uiste seme seme cest rise msenie ssti uueden iist semeni
+     enhg          words 0.46 (shuffled 0.30)  bits 3.24 (shuffled 3.90)  herschet riche reche cundet under ische gaun risch cunde cume lech unde gund cunde cumers spet
+     mdu           words 0.46 (shuffled 0.32)  bits 2.75 (shuffled 3.39)  suaen aene uaen neue rene ende uaert ende uere sten uaien ende uere ende eruen eten ueren steden
+     mhg           words 0.41 (shuffled 0.32)  bits 2.81 (shuffled 3.38)  uunder unde dert eren iseren stir dene sine seden cunic nichen nichen uundn uure sich
+     best mapping: a=e ch=u cph=o cth=c d=s e=i f=l ii=n k=t l=s n=i o=e p=c q=u r=m s=d sh=r t=n y=t
+-- fRos.2 (141 glyphs, 17 signs)
+     enhg          words 0.60 (shuffled 0.32)  bits 3.32 (shuffled 3.72)  eret uider erst elichu uider telede neben euich line mess inen tiden liber sugel sugn diche chel edels
+     oldczech      words 0.48 (shuffled 0.35)  bits 3.00 (shuffled 3.29)  semene nice nemu semen uiduce neme sebe sene semi nese sene nebe iiste nemen iist
+     castilian     words 0.42 (shuffled 0.28)  bits 3.25 (shuffled 3.91)  saco ficada alarde parado echa adorar asan ahadola enta dent quam dama
+     mhg           words 0.40 (shuffled 0.20)  bits 3.37 (shuffled 3.80)  aias machi deme neben iach mane uule manen aber uuil sache sache uuil
+     best mapping: a=i ch=o d=u e=s f=p ii=c k=l l=n m=b n=h o=e q=m r=d s=t sh=a t=r y=g
+-- f85r2 C dohromady (229 glyphs, 21 signs)
+     oldczech      words 0.66 (shuffled 0.32)  bits 2.95 (shuffled 3.37)  iiste tece iide iste neste neni ceste nese nenese ceste nest ieden iistem nemei treni seste sene uestbi seste mestem ses
+     me            words 0.59 (shuffled 0.39)  bits 3.10 (shuffled 3.62)  inge ringe ineu gers renge side there neuere there singe neuere sing rine neue gaine there ther nether sene ther neuer n
+     mhg           words 0.53 (shuffled 0.33)  bits 3.01 (shuffled 3.46)  inde unde sende diesen sene diese ueme deste dienene sine diene nemen gine diese henne ueme nene mere uonen uene sinen i
+     aragonese     words 0.51 (shuffled 0.28)  bits 2.99 (shuffled 3.62)  esta ment alas enta ment entra muela estas dent seres alues enta seran desent asentas enta ualent sera ment auer lesara 
+     best mapping: a=e ch=i cph=a cth=u d=s e=i f=u i=c ii=s k=l l=m m=b n=t o=e p=c q=r r=n s=d sh=b t=n y=t
+-- fRos.20 (149 glyphs, 16 signs)
+     enhg          words 0.54 (shuffled 0.25)  bits 3.36 (shuffled 3.76)  gege sine sine sine nigen inen inne sibe sere sure suen tren uurd sorde menig geuines orden silber
+     castilian     words 0.50 (shuffled 0.26)  bits 3.24 (shuffled 3.87)  uerdad delas asedas desase sasse dela cuemo olor ieras cres loor prie mesa dian prie ante
+     mhg           words 0.47 (shuffled 0.24)  bits 3.27 (shuffled 3.83)  mime uine uine uine nimeni neme uihe uete sent sust noten irme degen irme sine uichen
+     me            words 0.42 (shuffled 0.33)  bits 3.43 (shuffled 3.85)  nero stone nore none nere mete nise thise aien stoure tlis eden oure netlis
+     best mapping: a=i ch=o d=r e=u i=c ii=l k=s l=n n=b o=e p=a r=g s=h sh=t t=m y=d
+-- fRos.36 (78 glyphs, 17 signs)
+     latin         words 0.60 (shuffled 0.19)  bits 3.22 (shuffled 3.66)  equa egit tibi uerae oret aperite iter merita meri aedis
+     oldczech      words 0.54 (shuffled 0.35)  bits 2.91 (shuffled 3.14)  stece seite seme nemate iest iest iest ieste nemut
+     italianmed    words 0.53 (shuffled 0.21)  bits 3.17 (shuffled 3.62)  fata sero retene alto opera manco etate uera uera
+     occitan       words 0.49 (shuffled 0.27)  bits 3.15 (shuffled 3.44)  pria feses auia sanar lsii amen uesi uesi siam
+     best mapping: a=i ch=o cth=q d=r e=u i=n k=m l=s m=b o=e p=d r=t s=g sh=c t=p x=h y=a
+-- fRos.35 (153 glyphs, 18 signs)
+     oldczech      words 0.58 (shuffled 0.38)  bits 3.10 (shuffled 3.30)  salosi usti stiesi sesta umeie iesitne suet sest ssuse nema msti mene snie snase susis imei iemse snas rasu
+     enhg          words 0.41 (shuffled 0.34)  bits 3.54 (shuffled 3.81)  gena schere uers canis uete scen canit nene hers alde manen schetse calden
+     italian       words 0.40 (shuffled 0.27)  bits 3.39 (shuffled 3.86)  poni dome come coro uolt reste nari signo esto trasia erto fuore coli esto
+     latin         words 0.37 (shuffled 0.24)  bits 3.55 (shuffled 3.80)  prin meri ribus teri nomine igne idem oras amori dine prae pede uene
+     best mapping: a=s c=l ch=n d=e e=i i=t ii=n iii=r k=e l=u n=a o=s p=o r=i s=a t=t u=u y=m
+-- fRos.47 (139 glyphs, 16 signs)
+     me            words 0.51 (shuffled 0.23)  bits 3.29 (shuffled 3.80)  fore uore sleu soth deuis leui uero sone nere uorde cien uaise cleu ence othe cone noth
+     enhg          words 0.50 (shuffled 0.26)  bits 3.27 (shuffled 3.74)  fuge geseh thun gesch lescht under unde geben gurc ritt sachen chunde sahe gege unde
+     castilian     words 0.48 (shuffled 0.25)  bits 3.23 (shuffled 3.77)  sera dier asero mero dier oiere saquen sepe sano anti iras meto quedan tier deses
+     oldczech      words 0.47 (shuffled 0.33)  bits 3.30 (shuffled 3.69)  base case uecu cinu ueci uece sapre seme psati casde hine prec iina setle prelat
+     best mapping: a=o ch=a d=s e=i ii=t k=c l=n n=h o=e p=b q=d r=r s=f sh=m t=u y=l
+-- fRos.62 (175 glyphs, 20 signs)
+     mhg           words 0.58 (shuffled 0.34)  bits 2.94 (shuffled 3.31)  uege iesu ende seden dene sande tede sine siehen senden sere dere dere uune ruue erberen ende dede unde sere sene dert u
+     oldczech      words 0.53 (shuffled 0.46)  bits 2.95 (shuffled 3.32)  nese ceres prei ieste sest iiste prei ieste iemse nenie nese site neseni cest uece neste iiste iene ieste stase
+     enhg          words 0.47 (shuffled 0.41)  bits 2.90 (shuffled 3.46)  uene uscher suen scher uers sche tueide irst usser ueis uunsch schei ende uese under sieren sueren
+     mdu           words 0.44 (shuffled 0.35)  bits 2.72 (shuffled 3.32)  teue dien dede uiinden dede neste leit deit enen ende neten uerdt riin ueste naer ende dedene
+     best mapping: a=e ch=a d=n e=u f=h i=n ii=s iii=l k=s l=r m=g n=i o=e q=b r=d s=u sh=t t=r x=i y=d
+-- fRos.87 (150 glyphs, 18 signs)
+     oldczech      words 0.55 (shuffled 0.35)  bits 2.95 (shuffled 3.35)  lese nasi neseme snase iina scasten sene seme male senc imena sase ninie ninie iine cenes meni sena
+     aragonese     words 0.47 (shuffled 0.29)  bits 3.27 (shuffled 3.86)  onta dest nasa rodes cades auant auant auant tado dont onta dion onta alca uint nelio
+     castilian     words 0.41 (shuffled 0.28)  bits 3.25 (shuffled 3.77)  rien manos pedo tado radis amos aman laman laman bara gados enla asta sino
+     venetian      words 0.41 (shuffled 0.16)  bits 3.27 (shuffled 3.85)  estor sono rami uorano osto osto osto tore fora amor estor estor este mier
+     best mapping: a=a ch=e d=n e=i f=c h=t i=u k=n l=s m=m o=e p=a q=t r=s s=l sh=c t=m y=i
+-- fRos.94 (145 glyphs, 21 signs)
+     me            words 0.65 (shuffled 0.45)  bits 2.97 (shuffled 3.54)  erit endere stere rere tende tuen derthe tenden this teere ette dere thre eris etin heui tere rere there uere mete
+     latin         words 0.54 (shuffled 0.23)  bits 3.07 (shuffled 3.39)  erat inde reti reti terit indes inde scili esit decet reti metis inde reti erit ierat citer nisi
+     oldczech      words 0.54 (shuffled 0.41)  bits 3.00 (shuffled 3.33)  bili nile seni leni sene deie strese listi sessi list iini eleni seni lini siesti cine bese nast
+     occitan       words 0.49 (shuffled 0.28)  bits 2.89 (shuffled 3.41)  queres seres sera quer tres reste quer estre esten sent atent senes teste desama nais
+     best mapping: a=e ch=i ckh=n d=t e=s f=m h=a i=o ii=n k=u l=t m=o n=d o=e p=u r=r s=d sh=i t=r x=h y=h
+-- fRos.122 (143 glyphs, 16 signs)
+     aragonese     words 0.48 (shuffled 0.22)  bits 3.04 (shuffled 3.78)  estra series dotri otri entra quel querie rader aquest saqua quen quisiera quesa
+     me            words 0.48 (shuffled 0.32)  bits 3.13 (shuffled 3.86)  uese couer siiith fouer saithe told uolde fond tolde forto tolde tolde sore sorou
+     castilian     words 0.46 (shuffled 0.33)  bits 3.22 (shuffled 3.81)  frios ando eran dios cose quand requa sera sequa quen aten uaco sequa cere sequa
+     latin         words 0.43 (shuffled 0.22)  bits 3.29 (shuffled 3.78)  erat cere tueri dices tione cione ceti onerati distin emptione tione eris
+     best mapping: a=a ch=o d=r e=t i=b ii=q k=s l=l n=u o=e p=c r=d s=m t=n x=g y=i
+-- fRos.133 (128 glyphs, 17 signs)
+     oldczech      words 0.59 (shuffled 0.40)  bits 3.02 (shuffled 3.29)  suecen iine nesti iine prei iine sene preie sebre cest uece iini uece cesti selese iine pres
+     occitan       words 0.48 (shuffled 0.23)  bits 3.32 (shuffled 3.78)  cauals siam pars siam etat etat ueno caual aussis caual tosl etat nars anan
+     me            words 0.45 (shuffled 0.24)  bits 3.34 (shuffled 3.76)  uere iohan ende mentes ande calde erat ouere uere racio sace pace hate
+     mdu           words 0.45 (shuffled 0.25)  bits 3.25 (shuffled 3.76)  mala uert alst mach toech rache mane manen ieuers banen male trac hele
+     best mapping: a=e ch=t ckh=o d=n e=i ii=p iii=b k=i l=s m=m n=r o=e p=l r=s s=n t=c y=u
+-- f86v4.1 (172 glyphs, 20 signs)
+     oldczech      words 0.48 (shuffled 0.35)  bits 3.08 (shuffled 3.39)  uece ctie tieme iest nesme iine nebo aneb ciie nini cesti nesti caie mesti imenie neste smeni tieme
+     enhg          words 0.45 (shuffled 0.41)  bits 3.04 (shuffled 3.40)  diens sige seit nunnen ende geine nunen uane nunen dune gesi seins dinen seien ires ieren eren
+     francoitalian words 0.45 (shuffled 0.19)  bits 3.07 (shuffled 3.43)  erier rite entri tran tren tent auant erant eiere doit eris anter erant eist anter eiere tiel
+     mhg           words 0.44 (shuffled 0.30)  bits 3.05 (shuffled 3.40)  erde geside unde sins engen sine cunde sion inen dinen drei inde iudee gere eren ding diesen
+     best mapping: a=e ch=a cph=c d=n e=i f=m h=u i=b ii=b k=t l=s n=o o=e p=u q=m r=s s=c sh=t t=n y=i
+-- f86v4.2 (150 glyphs, 16 signs)
+     oldczech      words 0.58 (shuffled 0.28)  bits 3.07 (shuffled 3.68)  iasne hosti nehos nehos uadi neho tehos ceho nast iine hodi neho necdi msti neho uina uina rane hosti iina
+     enhg          words 0.51 (shuffled 0.30)  bits 3.16 (shuffled 3.74)  enuicht ende tube seicht durch uocht cocht seicht dico sein fure icht deinr dein nicht einn
+     ofr           words 0.49 (shuffled 0.10)  bits 3.28 (shuffled 3.77)  souant uant soie deuant meus uant antor soie rant uant leus coie uant deus deus uant ieus
+     occitan       words 0.43 (shuffled 0.20)  bits 3.30 (shuffled 3.70)  aquels aquels osta quer csta quan seti csta dels quos tios tios gita quels lssi
+     best mapping: a=e ch=u ckh=r cth=b d=n e=i ii=h m=p n=o o=s q=m r=c s=l sh=d t=t y=a
+-- f86v4.3 (148 glyphs, 18 signs)
+     enhg          words 0.45 (shuffled 0.36)  bits 3.28 (shuffled 3.79)  eiln uerg stoss ueinder sesst uasser ergs einge sere uein ucht sero uadere dest
+     oldczech      words 0.44 (shuffled 0.33)  bits 3.00 (shuffled 3.28)  miuaii neies iesse sesti ieiie usti ssti tiese suies ieiie nesto neseii tiese
+     castilian     words 0.42 (shuffled 0.29)  bits 3.47 (shuffled 3.89)  maestro rrada dura fiad erro rres tres erre dacia cion adur trae saqua gura
+     me            words 0.41 (shuffled 0.28)  bits 3.45 (shuffled 3.87)  beth rere that iefe folde uiith uith sithe uith that toren dere them paie
+     best mapping: a=i ch=d d=e e=s f=f i=l ii=c l=m m=b n=h o=u p=ß q=o r=n s=t sh=g t=a y=r
+-- f86v4.4 (148 glyphs, 20 signs)
+     aragonese     words 0.57 (shuffled 0.31)  bits 3.03 (shuffled 3.41)  preset rentas seras apres seta desas enta seca desasen trauas entras desaria dera assas pasad assas
+     francoitalian words 0.54 (shuffled 0.20)  bits 2.99 (shuffled 3.43)  tiens eiere taier eist tous estes estaus tier eist mere taute estoit eres etist uerser eser erer
+     oldczech      words 0.52 (shuffled 0.40)  bits 3.02 (shuffled 3.31)  tistu ueli ieii siie nisto tace streli sest octe list utesenie ieli neui test sest elene mele
+     italian       words 0.44 (shuffled 0.25)  bits 3.13 (shuffled 3.49)  laua uenne uede lauato dela lato uede lato dela lato calde dela elle dame della
+     best mapping: a=e c=m ch=r cth=u d=s e=e i=n ii=n k=d l=s m=c n=t o=a p=p q=i r=t s=r sh=l t=d y=a
+-- fRos L dohromady (775 glyphs, 28 signs)
+     oldczech      words 0.52 (shuffled 0.31)  bits 3.11 (shuffled 3.52)  criii seni usie sini ieue usie neni sene neprsi sene tensie useuse sene sieme prised iemu sieme recene stene nesiese len
+     me            words 0.51 (shuffled 0.30)  bits 3.19 (shuffled 3.81)  mend sest eteth sente nere lite siht tetes testes tetes lete heli uende uete tenth hete mente ette lese these uithe erde
+     francoitalian words 0.45 (shuffled 0.12)  bits 3.14 (shuffled 3.66)  seurer terer uestre trer eler rier eres eser estri eser dien erer eres rien erier apele rien siese letre sant eser orien
+     enhg          words 0.39 (shuffled 0.35)  bits 3.15 (shuffled 3.64)  under unds uune sine ienen unns suem sunde uein denen stud suene eren send tuen dene deme erst eren dene uunder stus uen
+     best mapping: a=e c=r cfh=d ch=i ckh=d cph=m d=s e=u f=t g=l h=h i=c ii=p j=l k=m l=u m=b n=r o=e p=c q=p r=n s=n sh=a t=s x=t y=i z=o
+-- f88r L dohromady (82 glyphs, 13 signs)
+     me            words 0.67 (shuffled 0.38)  bits 3.20 (shuffled 3.59)  eres parte ioue souhe uhose oute rouhte hoste uies ester thou eres
+     castilian     words 0.63 (shuffled 0.30)  bits 3.07 (shuffled 3.61)  arado anesa destas acia resia nada rite uincit sara dela uesta
+     latin         words 0.51 (shuffled 0.18)  bits 3.15 (shuffled 3.53)  domi cena tante ameni menti teri cara alicui lenta
+     occitan       words 0.51 (shuffled 0.29)  bits 3.09 (shuffled 3.44)  brieu anes tenta redi eran ties acta erit dita ante
+     best mapping: a=o ch=p d=h e=a f=n k=d l=u m=f o=e r=s s=i t=r y=t
+-- f88v L dohromady (74 glyphs, 16 signs)
+     oldczech      words 0.65 (shuffled 0.33)  bits 3.06 (shuffled 3.49)  teci upra brana sene nemas pradu iateho uenem siueni suan
+     croatian      words 0.47 (shuffled 0.23)  bits 3.03 (shuffled 3.45)  malo dobri taca timi liti siti mane ouacoi
+     latin         words 0.43 (shuffled 0.18)  bits 3.09 (shuffled 3.56)  idem ipso liti iter itea libus inuitus
+     castilian     words 0.43 (shuffled 0.25)  bits 2.95 (shuffled 3.70)  ador fuese asero sabe antras abra oras
+     best mapping: a=e ch=p cph=b cth=l d=u e=r ii=h k=t l=c m=m n=o o=a r=n s=d t=s y=i
+-- f89r1 L dohromady (81 glyphs, 20 signs)
+     oldczech      words 0.74 (shuffled 0.44)  bits 3.02 (shuffled 3.22)  lidi leue usie nenie uili sieui hned uele muse uile cine cnise neni stres
+     enhg          words 0.62 (shuffled 0.37)  bits 3.08 (shuffled 3.25)  uill einer sesten enuil inte sere uele nune uile seiner sine
+     mhg           words 0.58 (shuffled 0.40)  bits 2.91 (shuffled 3.22)  gein site sein inde sten deme niht enist siten edir esche
+     aragonese     words 0.47 (shuffled 0.42)  bits 2.95 (shuffled 3.27)  tales dado auie obre seda uiera uita eran tada
+     best mapping: a=e c=t cfh=c ch=i d=s e=h i=m ii=m k=l l=u m=c n=u o=e p=r q=s r=n s=n sh=d t=d y=i
+-- f89r2 L dohromady (126 glyphs, 18 signs)
+     castilian     words 0.49 (shuffled 0.34)  bits 3.29 (shuffled 3.92)  dale piar bros acas astas apia laguna rado meri palo quant rano sacos bacas
+     oldczech      words 0.48 (shuffled 0.37)  bits 2.93 (shuffled 3.27)  tesie suete prui iene meste uestie ietie sene prie prede nese mesti imeni
+     enhg          words 0.44 (shuffled 0.28)  bits 3.34 (shuffled 3.91)  rugen ueste phad engele uest begir uese riche ebelich ueriche iren
+     croatian      words 0.40 (shuffled 0.26)  bits 3.00 (shuffled 3.31)  niti uitar ueci ucini misti isti suiti uice casui masti iman
+     best mapping: a=o ch=i d=d e=m f=f i=q ii=g k=n l=s m=b n=u o=a p=p r=l s=r sh=t t=c y=e
+-- f89v2 L dohromady (85 glyphs, 17 signs)
+     oldczech      words 0.68 (shuffled 0.45)  bits 2.97 (shuffled 3.20)  iinie nestestie stene semie ctene uesie steti neseme usie sestu nini
+     latin         words 0.44 (shuffled 0.15)  bits 3.42 (shuffled 3.67)  tempe risa sani tema larua utere habi ualere
+     italian       words 0.36 (shuffled 0.21)  bits 3.39 (shuffled 3.68)  uerita acta paro uouo tuto ales pioue
+     me            words 0.36 (shuffled 0.32)  bits 3.44 (shuffled 3.68)  mais thei sotile uita uorth diȝt uhan
+     best mapping: a=e ch=t d=t e=i i=l ii=u k=n l=c m=s n=m o=e p=c r=s s=n sh=m t=u y=i
+-- f89v1 L dohromady (60 glyphs, 17 signs)
+     mhg           words 0.55 (shuffled 0.44)  bits 3.04 (shuffled 3.54)  uere auer mint eren gebe lese siche list
+     enhg          words 0.53 (shuffled 0.37)  bits 3.06 (shuffled 3.57)  eben suere singe beffen enge deme sich
+     hungarian     words 0.52 (shuffled 0.23)  bits 3.17 (shuffled 3.59)  ualʼ hamu annac achab adas asert mert
+     me            words 0.47 (shuffled 0.41)  bits 3.13 (shuffled 3.59)  maner erþi elles there spece migh
+     best mapping: a=i ch=m d=t e=f h=a i=o ii=c k=d l=s n=h o=e p=l r=n s=b sh=g t=r y=u
+-- f86v4 C dohromady (618 glyphs, 24 signs)
+     enhg          words 0.42 (shuffled 0.35)  bits 3.08 (shuffled 3.59)  diest deste gest geiste sins ende geine sine sich sine inen dine gesit iste dise seien iener endin sicher sicher sicher 
+     occitan       words 0.38 (shuffled 0.26)  bits 3.17 (shuffled 3.63)  sias senes sesena elat siam dias dels sress sent sent sias teus senta enten enten lsss senta dels senta sias sias assi s
+     oldczech      words 0.35 (shuffled 0.34)  bits 3.06 (shuffled 3.48)  uiete iini crstue iiti ieste steti steni uise nies rosi iesus ciii mstu tust usem stece nies seni iesis uies iens seni i
+     mdu           words 0.35 (shuffled 0.23)  bits 3.18 (shuffled 3.59)  euen ende ende uandt uaende ouen neder ouden oude soude daer uaer dese eeden ommer ommer ende reed ommer maer omme eende
+     best mapping: a=i c=h ch=e ckh=t cph=f cth=r d=s e=i f=m h=a i=c ii=c k=u l=n m=u n=h o=e p=g q=d r=n s=s sh=d t=r y=t
+-- f99r L dohromady (163 glyphs, 19 signs)
+     mdu           words 0.53 (shuffled 0.35)  bits 2.81 (shuffled 3.25)  iser eere leder renen diie neder eenen enen ueren eenen dien nien dede iiser uaer inder linien sinen dedi
+     mhg           words 0.50 (shuffled 0.30)  bits 3.01 (shuffled 3.39)  edel dene eige serre uenes sene nemen mere enen sueni suen singen diese deus uider seli under dinen
+     oldczech      words 0.40 (shuffled 0.39)  bits 3.07 (shuffled 3.29)  ueri uese siie sisni cesi iesise ieiie cise isut cdis iini uesti test necci ueci
+     croatian      words 0.40 (shuffled 0.28)  bits 3.14 (shuffled 3.37)  uiti uali siuit siuit sini cista uaiu iuci cista cica cris uili taca lita cista
+     best mapping: a=e ch=s ckh=u d=s e=i g=m i=a ii=r k=d l=n m=l n=l o=e p=u r=r s=d sh=h t=n y=i
+-- f99v L dohromady (147 glyphs, 16 signs)
+     oldczech      words 0.44 (shuffled 0.21)  bits 3.17 (shuffled 3.65)  cest dies titan iesli nese meste slane iemu casde nesu menem mite stare salme
+     castilian     words 0.41 (shuffled 0.24)  bits 3.17 (shuffled 3.76)  rodo tiene todo escio desen eres esco desar edera edes rite tope cres odes
+     enhg          words 0.41 (shuffled 0.35)  bits 3.25 (shuffled 3.76)  deme rude oder indem dinere dess lich line lind ersten seuen uigen siner
+     mdu           words 0.39 (shuffled 0.15)  bits 3.23 (shuffled 3.76)  euen iaren ende eeuen arena niets heren ster etse tiden dame rana aren
+     best mapping: a=a c=h ch=d d=t e=u ii=p iii=b k=m l=s m=r n=o o=e r=n s=l t=c y=i
+-- f100r L dohromady (102 glyphs, 20 signs)
+     mhg           words 0.59 (shuffled 0.34)  bits 2.87 (shuffled 3.21)  dene gende ende gent mitte nene dester dege sers gersten enen eisen eren
+     mdu           words 0.55 (shuffled 0.34)  bits 2.65 (shuffled 3.19)  dedene ende ghec ende tghene deder uerde uere henen diere cien euen
+     frm           words 0.53 (shuffled 0.25)  bits 2.79 (shuffled 3.26)  rente bieu reste testes nuit elle este leur pries entre eure uent
+     enhg          words 0.53 (shuffled 0.50)  bits 2.94 (shuffled 3.22)  ende teil erde mert lastere redende desser alter enend lese ilen
+     best mapping: a=e cfh=u ch=d ckh=r cth=u d=t e=s f=g i=m ii=m k=r l=n m=s n=i o=e r=n s=d sh=g t=i y=t
+-- fRos C dohromady (1419 glyphs, 26 signs)
+     me            words 0.55 (shuffled 0.31)  bits 3.23 (shuffled 3.87)  uere tete uete reues stere hire uete rele dere uere uere uette tere uele uiite uith esse uete thre ette tete uere uere u
+     oldczech      words 0.54 (shuffled 0.30)  bits 3.08 (shuffled 3.54)  imene seme semi nectne anesem ramene sebe iene sene nese semen nebem iinem iinie nini nesen iini amen sene sene sine sen
+     mhg           words 0.43 (shuffled 0.28)  bits 3.08 (shuffled 3.64)  gesen eren usen luge eret send sere ensi genere hede teri ende dene nenen dere eren erren dede dese dise erste denne ste
+     castilian     words 0.43 (shuffled 0.21)  bits 3.10 (shuffled 3.79)  dela dent seso delo osada sacas tras salra desa dades lenta lenta desen ladesa sale desase esas essa tada dada dada auer
+     best mapping: a=e c=o ch=i ckh=n cth=þ d=t e=i f=h h=a i=n ii=s iii=m k=u l=r m=l n=s o=e p=d q=m r=t s=r sh=d t=u u=þ x=f y=h
+-- f100v L dohromady (73 glyphs, 13 signs)
+     venetian      words 0.48 (shuffled 0.25)  bits 3.22 (shuffled 3.47)  tenta tens tali onta sera mien lioni coron
+     croatian      words 0.42 (shuffled 0.21)  bits 3.19 (shuffled 3.56)  suaca slast iesu nasa cica snam stida
+     northitalian  words 0.37 (shuffled 0.12)  bits 3.22 (shuffled 3.54)  tante dont saue gian lioni trouo
+     oldczech      words 0.36 (shuffled 0.40)  bits 3.20 (shuffled 3.51)  nesti smes iace sena usdal otes
+     best mapping: a=o ch=i cth=c d=d e=s k=l l=n o=e p=u r=r s=t t=m y=a
+-- f101v L dohromady (94 glyphs, 15 signs)
+     me            words 0.66 (shuffled 0.32)  bits 3.21 (shuffled 3.62)  uande mani mend manie uaue uaue mend uande uere uare uall heuie naude ieuen
+     portuguese    words 0.55 (shuffled 0.22)  bits 3.00 (shuffled 3.54)  resao desta desto resao poser core reco porto serao toro serem
+     enhg          words 0.52 (shuffled 0.38)  bits 3.11 (shuffled 3.50)  urie dieser urde genen ihen ieger numen diser bergen ieden
+     italian       words 0.52 (shuffled 0.26)  bits 3.07 (shuffled 3.59)  agra deli teuere rare dara deli cera lieue asso erte ariete
+     best mapping: a=a d=i e=l g=c i=t k=h l=n m=r n=s o=e p=b r=u s=þ t=m y=d
+-- f102v2 L dohromady (102 glyphs, 18 signs)
+     oldczech      words 0.51 (shuffled 0.45)  bits 2.98 (shuffled 3.23)  cest seste stat neseme neni tiese neseii sena tace cnieni nebi
+     me            words 0.44 (shuffled 0.37)  bits 3.29 (shuffled 3.67)  aier these tene iete here tere sore lore tent gete dies
+     enhg          words 0.39 (shuffled 0.40)  bits 3.27 (shuffled 3.62)  sper hali este scht iende gesien serer hsen hofe
+     occitan       words 0.37 (shuffled 0.19)  bits 3.31 (shuffled 3.69)  aibres oret rete setes sega entre saquet prel
+     best mapping: a=a ch=t ckh=b d=n e=i i=c ii=l k=n l=s m=d n=e o=e p=a r=s s=t sh=c t=m y=i
+-- f102v1 L dohromady (60 glyphs, 16 signs)
+     oldczech      words 0.58 (shuffled 0.27)  bits 3.15 (shuffled 3.48)  dlenie poci isou iest iiste nice uoce iest
+     enhg          words 0.50 (shuffled 0.35)  bits 3.18 (shuffled 3.41)  lachende sten dests pait alter gott
+     castilian     words 0.48 (shuffled 0.28)  bits 2.99 (shuffled 3.39)  queso ocho anos ante deso raen tros
+     italian       words 0.42 (shuffled 0.30)  bits 3.08 (shuffled 3.59)  dino aqua aqua aste apre parea
+     best mapping: a=o c=a ch=t d=n e=l ii=h iii=b k=d l=c n=r o=e p=s r=u s=p t=m y=i
+
+== summary, units by the lexicon share of their best language
+   words 0.74 (shuffled 0.44)  f89r1 L dohromady              81 glyphs  oldczech      bits 3.02 (shuffled 3.22)
+   words 0.74 (shuffled 0.40)  f68r2 C dohromady              73 glyphs  me            bits 3.12 (shuffled 3.62)
+   words 0.68 (shuffled 0.45)  f89v2 L dohromady              85 glyphs  oldczech      bits 2.97 (shuffled 3.20)
+   words 0.67 (shuffled 0.25)  f72v2 L dohromady             181 glyphs  mhg           bits 2.99 (shuffled 3.35)
+   words 0.67 (shuffled 0.38)  f88r L dohromady               82 glyphs  me            bits 3.20 (shuffled 3.59)
+   words 0.66 (shuffled 0.32)  f101v L dohromady              94 glyphs  me            bits 3.21 (shuffled 3.62)
+   words 0.66 (shuffled 0.32)  f85r2 C dohromady             229 glyphs  oldczech      bits 2.95 (shuffled 3.37)
+   words 0.66 (shuffled 0.39)  f73v.22                       105 glyphs  oldczech      bits 2.93 (shuffled 3.22)
+   words 0.66 (shuffled 0.38)  f68v3.14                       61 glyphs  mhg           bits 3.12 (shuffled 3.23)
+   words 0.65 (shuffled 0.33)  f88v L dohromady               74 glyphs  oldczech      bits 3.06 (shuffled 3.49)
+   words 0.65 (shuffled 0.45)  fRos.94                       145 glyphs  me            bits 2.97 (shuffled 3.54)
+   words 0.65 (shuffled 0.39)  f72r3.14                      184 glyphs  oldczech      bits 2.92 (shuffled 3.29)
+   words 0.63 (shuffled 0.39)  f72r3.26                      108 glyphs  oldczech      bits 2.95 (shuffled 3.23)
+   words 0.61 (shuffled 0.30)  f68r3 L dohromady              64 glyphs  castilian     bits 3.34 (shuffled 3.45)
+   words 0.60 (shuffled 0.44)  f72r2 L dohromady             169 glyphs  oldczech      bits 2.86 (shuffled 3.21)
+   words 0.60 (shuffled 0.32)  fRos.2                        141 glyphs  enhg          bits 3.32 (shuffled 3.72)
+   words 0.60 (shuffled 0.19)  fRos.36                        78 glyphs  latin         bits 3.22 (shuffled 3.66)
+   words 0.60 (shuffled 0.26)  f70v1.12                      108 glyphs  oldczech      bits 3.08 (shuffled 3.61)
+   words 0.60 (shuffled 0.43)  f71v L dohromady              102 glyphs  oldczech      bits 2.83 (shuffled 3.23)
+   words 0.60 (shuffled 0.42)  f57v.2                        154 glyphs  enhg          bits 3.13 (shuffled 3.36)
+   words 0.60 (shuffled 0.34)  f73v C dohromady              326 glyphs  oldczech      bits 3.04 (shuffled 3.45)
+   words 0.59 (shuffled 0.40)  fRos.133                      128 glyphs  oldczech      bits 3.02 (shuffled 3.29)
+   words 0.59 (shuffled 0.37)  f70r2.18                      142 glyphs  oldczech      bits 3.01 (shuffled 3.28)
+   words 0.59 (shuffled 0.34)  f100r L dohromady             102 glyphs  mhg           bits 2.87 (shuffled 3.21)
+   words 0.59 (shuffled 0.33)  f71r L dohromady              109 glyphs  me            bits 3.20 (shuffled 3.68)
+   words 0.58 (shuffled 0.45)  f72v3.1                       204 glyphs  oldczech      bits 2.98 (shuffled 3.29)
+   words 0.58 (shuffled 0.27)  f102v1 L dohromady             60 glyphs  oldczech      bits 3.15 (shuffled 3.48)
+   words 0.58 (shuffled 0.34)  fRos.62                       175 glyphs  mhg           bits 2.94 (shuffled 3.31)
+   words 0.58 (shuffled 0.38)  fRos.35                       153 glyphs  oldczech      bits 3.10 (shuffled 3.30)
+   words 0.58 (shuffled 0.28)  f86v4.2                       150 glyphs  oldczech      bits 3.07 (shuffled 3.68)
+   words 0.57 (shuffled 0.26)  f82r L dohromady               75 glyphs  northitalian  bits 3.18 (shuffled 3.45)
+   words 0.57 (shuffled 0.41)  f70v2 L dohromady             168 glyphs  oldczech      bits 2.79 (shuffled 3.28)
+   words 0.57 (shuffled 0.31)  f86v4.4                       148 glyphs  aragonese     bits 3.03 (shuffled 3.41)
+   words 0.57 (shuffled 0.44)  f72r3 L dohromady             221 glyphs  me            bits 3.06 (shuffled 3.57)
+   words 0.56 (shuffled 0.22)  f72r1.12                      123 glyphs  aragonese     bits 3.18 (shuffled 3.70)
+   words 0.56 (shuffled 0.37)  f72r2.6                       168 glyphs  oldczech      bits 2.93 (shuffled 3.35)
+   words 0.56 (shuffled 0.50)  f72r1 L dohromady             120 glyphs  oldczech      bits 2.96 (shuffled 3.27)
+   words 0.56 (shuffled 0.40)  f82v L dohromady               81 glyphs  oldczech      bits 3.15 (shuffled 3.46)
+   words 0.56 (shuffled 0.37)  f73r.22                       108 glyphs  oldczech      bits 2.99 (shuffled 3.28)
+   words 0.56 (shuffled 0.15)  f84r L dohromady               63 glyphs  catalan       bits 3.03 (shuffled 3.50)
+   words 0.55 (shuffled 0.36)  f67r1.5                       170 glyphs  oldczech      bits 3.09 (shuffled 3.34)
+   words 0.55 (shuffled 0.44)  f89v1 L dohromady              60 glyphs  mhg           bits 3.04 (shuffled 3.54)
+   words 0.55 (shuffled 0.36)  f70v1 L dohromady             133 glyphs  mhg           bits 3.00 (shuffled 3.26)
+   words 0.55 (shuffled 0.33)  f70r1.13                       62 glyphs  occitan       bits 3.06 (shuffled 3.37)
+   words 0.55 (shuffled 0.31)  fRos C dohromady             1419 glyphs  me            bits 3.23 (shuffled 3.87)
+   words 0.55 (shuffled 0.42)  f73v L dohromady              150 glyphs  oldczech      bits 2.93 (shuffled 3.22)
+   words 0.55 (shuffled 0.35)  fRos.87                       150 glyphs  oldczech      bits 2.95 (shuffled 3.35)
+   words 0.55 (shuffled 0.35)  f66r L dohromady              119 glyphs  occitan       bits 3.15 (shuffled 3.41)
+   words 0.55 (shuffled 0.18)  f69v.3                        119 glyphs  mdu           bits 3.25 (shuffled 3.67)
+   words 0.55 (shuffled 0.34)  f70r2.15                      163 glyphs  oldczech      bits 3.12 (shuffled 3.34)
+   words 0.55 (shuffled 0.34)  f72v1 C dohromady             348 glyphs  oldczech      bits 2.99 (shuffled 3.41)
+   words 0.54 (shuffled 0.25)  fRos.20                       149 glyphs  enhg          bits 3.36 (shuffled 3.76)
+   words 0.54 (shuffled 0.20)  f70v2.32                       89 glyphs  latin         bits 3.23 (shuffled 3.65)
+   words 0.53 (shuffled 0.40)  f72v3 C dohromady             423 glyphs  oldczech      bits 2.98 (shuffled 3.37)
+   words 0.53 (shuffled 0.35)  f99r L dohromady              163 glyphs  mdu           bits 2.81 (shuffled 3.25)
+   words 0.53 (shuffled 0.35)  f71r.12                       122 glyphs  me            bits 3.47 (shuffled 3.71)
+   words 0.53 (shuffled 0.28)  f72v3 L dohromady             177 glyphs  portuguese    bits 3.14 (shuffled 3.38)
+   words 0.52 (shuffled 0.26)  f71r C dohromady              343 glyphs  enhg          bits 3.37 (shuffled 3.82)
+   words 0.52 (shuffled 0.27)  f72r3 C dohromady             547 glyphs  mhg           bits 3.05 (shuffled 3.53)
+   words 0.52 (shuffled 0.37)  f72v2 C dohromady             357 glyphs  oldczech      bits 3.00 (shuffled 3.38)
+   words 0.52 (shuffled 0.35)  f68r3 C dohromady             242 glyphs  oldczech      bits 2.95 (shuffled 3.29)
+   words 0.52 (shuffled 0.31)  f71r.1                        175 glyphs  enhg          bits 3.25 (shuffled 3.71)
+   words 0.52 (shuffled 0.31)  fRos L dohromady              775 glyphs  oldczech      bits 3.11 (shuffled 3.52)
+   words 0.52 (shuffled 0.24)  f68v3 C dohromady             274 glyphs  enhg          bits 3.51 (shuffled 3.85)
+   words 0.52 (shuffled 0.31)  f85r2.1                       172 glyphs  oldczech      bits 2.91 (shuffled 3.34)
+   words 0.52 (shuffled 0.34)  f73r L dohromady              155 glyphs  oldczech      bits 2.85 (shuffled 3.28)
+   words 0.52 (shuffled 0.37)  f68v2.6                       157 glyphs  oldczech      bits 2.96 (shuffled 3.28)
+   words 0.51 (shuffled 0.35)  f72r3.1                       210 glyphs  mhg           bits 3.02 (shuffled 3.43)
+   words 0.51 (shuffled 0.43)  f70r1.3                       150 glyphs  oldczech      bits 2.94 (shuffled 3.24)
+   words 0.51 (shuffled 0.41)  f69r L dohromady              170 glyphs  oldczech      bits 3.01 (shuffled 3.37)
+   words 0.51 (shuffled 0.34)  f71v.1                        170 glyphs  oldczech      bits 3.02 (shuffled 3.29)
+   words 0.51 (shuffled 0.11)  f75v L dohromady              135 glyphs  northitalian  bits 3.25 (shuffled 3.72)
+   words 0.51 (shuffled 0.37)  f67r2 L dohromady             276 glyphs  oldczech      bits 3.16 (shuffled 3.43)
+   words 0.51 (shuffled 0.23)  fRos.47                       139 glyphs  me            bits 3.29 (shuffled 3.80)
+   words 0.51 (shuffled 0.49)  f72v1 L dohromady             145 glyphs  oldczech      bits 2.87 (shuffled 3.22)
+   words 0.51 (shuffled 0.45)  f102v2 L dohromady            102 glyphs  oldczech      bits 2.98 (shuffled 3.23)
+   words 0.50 (shuffled 0.38)  f72r1 C dohromady             357 glyphs  oldczech      bits 2.94 (shuffled 3.41)
+   words 0.50 (shuffled 0.35)  f72v2.1                       160 glyphs  mdu           bits 2.92 (shuffled 3.20)
+   words 0.50 (shuffled 0.32)  f70r2 C dohromady             633 glyphs  enhg          bits 3.25 (shuffled 3.61)
+   words 0.49 (shuffled 0.43)  f72v2.20                      138 glyphs  oldczech      bits 2.90 (shuffled 3.27)
+   words 0.49 (shuffled 0.28)  f69v.2                        128 glyphs  castilian     bits 3.22 (shuffled 3.64)
+   words 0.49 (shuffled 0.34)  f89r2 L dohromady             126 glyphs  castilian     bits 3.29 (shuffled 3.92)
+   words 0.49 (shuffled 0.34)  f71v C dohromady              338 glyphs  oldczech      bits 2.99 (shuffled 3.43)
+   words 0.49 (shuffled 0.28)  f68v1 C dohromady             322 glyphs  occitan       bits 3.17 (shuffled 3.47)
+   words 0.49 (shuffled 0.34)  f70r2.17                      144 glyphs  mhg           bits 3.12 (shuffled 3.32)
+   words 0.48 (shuffled 0.32)  f68v1.2                       157 glyphs  enhg          bits 3.48 (shuffled 3.78)
+   words 0.48 (shuffled 0.32)  f67r1 C dohromady             488 glyphs  oldczech      bits 3.13 (shuffled 3.48)
+   words 0.48 (shuffled 0.21)  f68r1 L dohromady             147 glyphs  castilian     bits 3.36 (shuffled 3.80)
+   words 0.48 (shuffled 0.31)  f72r2.22                      116 glyphs  enhg          bits 3.19 (shuffled 3.70)
+   words 0.48 (shuffled 0.27)  f68r3.1                       199 glyphs  castilian     bits 3.43 (shuffled 3.77)
+   words 0.48 (shuffled 0.25)  f100v L dohromady              73 glyphs  venetian      bits 3.22 (shuffled 3.47)
+   words 0.48 (shuffled 0.37)  f69v C dohromady              397 glyphs  oldczech      bits 3.03 (shuffled 3.40)
+   words 0.48 (shuffled 0.21)  f70v1 C dohromady             285 glyphs  italian       bits 3.45 (shuffled 3.93)
+   words 0.48 (shuffled 0.35)  f86v4.1                       172 glyphs  oldczech      bits 3.08 (shuffled 3.39)
+   words 0.48 (shuffled 0.22)  fRos.122                      143 glyphs  aragonese     bits 3.04 (shuffled 3.78)
+   words 0.47 (shuffled 0.33)  f72r1.1                       179 glyphs  oldczech      bits 3.17 (shuffled 3.72)
+   words 0.47 (shuffled 0.22)  f69v.1                        150 glyphs  oldczech      bits 3.27 (shuffled 3.69)
+   words 0.47 (shuffled 0.33)  f57v celý                     422 glyphs  oldczech      bits 3.31 (shuffled 3.54)
+   words 0.47 (shuffled 0.27)  f68v1.1                       165 glyphs  croatian      bits 3.08 (shuffled 3.39)
+   words 0.47 (shuffled 0.39)  f73v.5                        174 glyphs  oldczech      bits 3.10 (shuffled 3.31)
+   words 0.46 (shuffled 0.24)  f57v.4                         97 glyphs  castilian     bits 3.40 (shuffled 3.83)
+   words 0.46 (shuffled 0.32)  f72v3.33                       67 glyphs  occitan       bits 3.30 (shuffled 3.52)
+   words 0.46 (shuffled 0.33)  f73r.5                        174 glyphs  mhg           bits 3.07 (shuffled 3.41)
+   words 0.46 (shuffled 0.39)  f70v1.1                       177 glyphs  oldczech      bits 2.99 (shuffled 3.29)
+   words 0.45 (shuffled 0.50)  f68r2 L dohromady             142 glyphs  oldczech      bits 2.99 (shuffled 3.23)
+   words 0.45 (shuffled 0.31)  f66r odstavce                1356 glyphs  me            bits 3.37 (shuffled 3.83)
+   words 0.45 (shuffled 0.36)  f70v2 C dohromady             439 glyphs  oldczech      bits 3.06 (shuffled 3.42)
+   words 0.45 (shuffled 0.36)  f86v4.3                       148 glyphs  enhg          bits 3.28 (shuffled 3.79)
+   words 0.45 (shuffled 0.26)  f70r2.16                      146 glyphs  enhg          bits 3.45 (shuffled 3.83)
+   words 0.44 (shuffled 0.23)  f68v3.5                       213 glyphs  enhg          bits 3.43 (shuffled 3.83)
+   words 0.44 (shuffled 0.36)  f72v3.20                      152 glyphs  oldczech      bits 3.16 (shuffled 3.55)
+   words 0.44 (shuffled 0.23)  f57v C dohromady              360 glyphs  castilian     bits 3.44 (shuffled 3.69)
+   words 0.44 (shuffled 0.15)  f73r C dohromady              326 glyphs  francoitalian bits 3.13 (shuffled 3.57)
+   words 0.44 (shuffled 0.21)  f99v L dohromady              147 glyphs  oldczech      bits 3.17 (shuffled 3.65)
+   words 0.44 (shuffled 0.23)  f72v1.22                      108 glyphs  latin         bits 3.31 (shuffled 3.77)
+   words 0.43 (shuffled 0.22)  f71v.12                       113 glyphs  oldczech      bits 3.29 (shuffled 3.69)
+   words 0.43 (shuffled 0.30)  f72r2 C dohromady             338 glyphs  enhg          bits 3.47 (shuffled 3.98)
+   words 0.43 (shuffled 0.19)  f70v2.21                      147 glyphs  occitan       bits 3.39 (shuffled 3.72)
+   words 0.43 (shuffled 0.27)  f67v1 L dohromady              89 glyphs  occitan       bits 3.31 (shuffled 3.68)
+   words 0.42 (shuffled 0.44)  f70v2.1                       203 glyphs  oldczech      bits 3.06 (shuffled 3.30)
+   words 0.42 (shuffled 0.35)  f86v4 C dohromady             618 glyphs  enhg          bits 3.08 (shuffled 3.59)
+   words 0.42 (shuffled 0.23)  f70r1.2                       166 glyphs  enhg          bits 3.38 (shuffled 3.76)
+   words 0.42 (shuffled 0.11)  f67r1.6                       159 glyphs  latin         bits 3.50 (shuffled 3.92)
+   words 0.41 (shuffled 0.29)  f67r1.7                       159 glyphs  castilian     bits 3.50 (shuffled 3.85)
+   words 0.41 (shuffled 0.19)  f72v1.1                       192 glyphs  italian       bits 3.33 (shuffled 3.93)
+   words 0.40 (shuffled 0.36)  f70r1 C dohromady             382 glyphs  oldczech      bits 2.98 (shuffled 3.39)

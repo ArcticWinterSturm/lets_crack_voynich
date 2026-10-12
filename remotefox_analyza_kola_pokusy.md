@@ -1509,6 +1509,14 @@ RemoteFox 12. 10.: „možná to skáče po čtvrtinách a zároveň po úhlech 
 
 **Soubory:** `scripts/quarter_graph_walk.py`, `data/quarter_graph_walk_run.txt`, FAKTA I101
 
+### Je některý text stranou jen jazyk přepsaný znak za písmeno, bez šifry?
+
+RemoteFox 12. 10.: „naděje, že nějaký random nápis nezašifrovali, jen přepsali latinku do voynichštiny“. 126 jednotek s 60 a více glyfy: každý kruh a paprsek zvlášť, popisky stránky dohromady, kruhy stránky dohromady, odstavce f66r, celé f57v. Pro každou jednotku a 20 jazyků se žíháním hledá záměna znak → písmeno jedna ku jedné (6000 tahů × 2 starty), při které mají trigramy jazyka nejmíň bitů na písmeno. Bity samy nerozhodují (glyfy mají strmé četnosti a tuhý řád, takže jednotka vyjde pod svou přeházenou verzí v každém jazyce); rozhoduje slovník: proud po nejlepší záměně rozsekaný slovníkem jazyka bez mezer a podíl písmen uvnitř slovníkových slov o 4 a víc písmenech, proti témuž podílu pro přeházenou jednotku po jejím vlastním výstupu (3 tahy). Kontrola: 3 kusy zádržného textu každého jazyka o 153 písmenech pod náhodným klíčem, totéž.
+
+**Výsledek:** **ne.** Kontrola: jazyk pod klíčem se vrátí na bity čistého textu a 19 z 19 písmen; rozdíl podíl − přeházené medián 0,42 (−0,06 až 0,68, 15 ze 60 kusů pod 0,25). Jednotky: medián rozdílu 0,20; 5 ze 126 má 0,35 a víc, všechny do 181 glyfů; všech 22 jednotek nad 300 glyfů má rozdíl do 0,29 a nejdelší (odstavce f66r 1356 glyfů, kruhy rozet 1419, popisky rozet 775) 0,14 až 0,24. Vítězný jazyk je v 58 jednotkách stará čeština, pak raná nová němčina, mhg a střední angličtina: největší slovníky, ne jazyk. Slova po záměně jsou krátká a bez souvislosti (`lot mal pot dit`, `rador rias cauas dent`, `nebo iiti iesli neni usti amen`) a slovníková slova sedí napříč hranicemi voynichských slov. Mez: na kusech pod 120 glyfů s málo znaky test nerozliší jazyk od šumu ani u kontroly.
+
+**Soubory:** `scripts/substitution_climb.py`, `data/substitution_climb_run.txt`, `scripts/language_model.py`, FAKTA I102
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.

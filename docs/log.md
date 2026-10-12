@@ -4976,3 +4976,7 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 ### Graf středu jako krok, Mealy proti Moore, jemný posun (`quarter_graph_walk.py`; voynich-fa, 12. 10. 2026 večer)
 - kroky mezi třídami E/EA/A/N: rozdíly 1–2 body od nuly; bity: třída 0,19–0,24, šev 0,11–0,23, třída+šev 0,28–0,46, + třída před nic
 - t po řádku 0,29 → 0,39, po běhu třídy plocho → I101
+
+### Texty stranou žíháním záměny proti 20 jazykům (`substitution_climb.py`; voynich-fa, 12. 10. 2026 odpoledne a večer)
+- 126 jednotek 60+ glyfů, žíhání 6000×2, rozhodčí slovníkový podíl proti přeházené jednotce; kontrola jazyk pod klíčem medián rozdílu 0,42, 19/19 písmen
+- jednotky medián 0,20, nad 300 glyfů do 0,29, nejdelší 0,14–0,24; vítěz 58× stará čeština (největší slovník) → I102
