@@ -2,12 +2,12 @@ lexicon: 20284 Latin words (freq >= 2) from 25 texts
 column: ['rary', 'sals', 'qor', 'dary', 'ykeol', 'saly', 'salf', 'fary', 'qotesy', 'ykaly', 'doly', 'saiin', 'qokal', 'qolsa', 'raral']
 glyph lengths: [4, 4, 3, 4, 5, 4, 4, 4, 6, 5, 4, 4, 5, 5, 5]; distinct signs: 14
 
-column, one-to-one: no mapping makes 13 or more of the 15 words Latin words (searches with 0..2 words outside the lexicon exhausted), 6.3s
+column, one-to-one: no mapping makes 13 or more of the 15 words Latin words (searches with 0..2 words outside the lexicon exhausted), 1.6s
 
-null, 29 sets of book words with the column's lengths, 209s
-best coverage (a value of 12 means: 13 was not reached; searches stop at two words outside the lexicon): {12: 25, 13: 4}
-sets reaching 13 or more of 15: 4 / 29
+null, 29 sets of book words with the column's lengths, 64s
+best coverage found (12 = nothing found with up to two words outside, search exhausted): {12: 29} ; cut: 0
+sets reaching 13 or more of 15: 0 / 29
 
-control, 15 sets of Latin words enciphered, 20s
-coverage distribution: {14: 3, 15: 12}
+control, 15 sets of Latin words enciphered, 2s
+best coverage found: {15: 15} ; cut: 0
 sets reaching 13 or more of 15: 15 / 15

@@ -55,6 +55,17 @@ def glyphs(word: str) -> tuple:
 
 
 class Search:
+    """
+    Sudoku over the words: a one-to-one mapping sign -> letter. At every node the word with the fewest
+    candidates consistent with the mapping so far is taken next (most constrained first), so that a mapping that
+    exists is found quickly and a mapping that does not exist is refuted quickly. A level allows `skips` words
+    outside the lexicon; levels are searched from 0 up, and best() reports the first level with a solution.
+    Result of best(): (coverage, found, cut): coverage is the number of words covered when found, otherwise the
+    largest coverage that was refuted minus one; found is the number of solutions seen (1, or up to count_cap);
+    cut says that a level hit NODE_LIMIT, in which case nothing is proved for that level and the ones above.
+    `completed` is the last level searched to the end without a solution (-1 if none).
+    """
+
     def __init__(self, lexicon: Counter):
         self.by_pattern: dict = defaultdict(list)
         for word in lexicon:
@@ -64,11 +75,18 @@ class Search:
     def candidates(self, signs: tuple) -> list:
         return self.by_pattern.get(pattern(signs), [])
 
-    def best(self, words: list, count_cap: int = 0, max_skips: int | None = None):
-        """Largest coverage (sudoku: no skips first, then one skip, two ...), and the number of mappings reaching it
-        (counted only when count_cap > 0, up to the cap). Returns (coverage, mappings, cut)."""
-        items = [(glyphs(w), self.candidates(glyphs(w))) for w in words]
-        order = sorted(range(len(items)), key=lambda i: len(items[i][1]))
+    @staticmethod
+    def consistent(signs: tuple, cand: str, fwd: dict, back: dict) -> bool:
+        for s, ch in zip(signs, cand):
+            if s in fwd:
+                if fwd[s] != ch:
+                    return False
+            elif ch in back:
+                return False
+        return True
+
+    def best(self, words: list, count_cap: int = 0, max_skips: int | None = None, signs_given: bool = False):
+        items = [((w if signs_given else glyphs(w)), self.candidates(w if signs_given else glyphs(w))) for w in words]
         top = len(words) if max_skips is None else max_skips
         self.completed = -1
         for skips in range(top + 1):
@@ -76,7 +94,7 @@ class Search:
             self.found = 0
             self.cap = count_cap
             self.maps: set = set()
-            self._dfs(order, 0, {}, {}, skips, items)
+            self._dfs(items, [], {}, {}, skips)
             if self.found:
                 return len(words) - skips, len(self.maps) if count_cap else self.found, self.nodes >= NODE_LIMIT
             if self.nodes >= NODE_LIMIT:
@@ -84,40 +102,47 @@ class Search:
             self.completed = skips
         return len(words) - top - 1, 0, False
 
-    def _dfs(self, order, k, fwd, back, skips, items):
-        if self.nodes >= NODE_LIMIT or (self.found and not self.cap) or (self.cap and self.found >= self.cap):
+    def _stop(self) -> bool:
+        return self.nodes >= NODE_LIMIT or (self.found and not self.cap) or (self.cap and self.found >= self.cap)
+
+    def _dfs(self, items, done, fwd, back, skips):
+        if self._stop():
             return
         self.nodes += 1
-        if k == len(order):
+        if len(done) == len(items):
             self.found += 1
             if self.cap:
                 self.maps.add(tuple(sorted(fwd.items())))
             return
-        signs, cands = items[order[k]]
-        for cand in cands:
-            added = []
-            ok = True
-            for s, ch in zip(signs, cand):
-                if s in fwd:
-                    if fwd[s] != ch:
-                        ok = False
-                        break
-                elif ch in back:
-                    ok = False
+        # most constrained word next
+        best_i, best_c = -1, None
+        for i, (signs, cands) in enumerate(items):
+            if i in done:
+                continue
+            c = [x for x in cands if self.consistent(signs, x, fwd, back)]
+            if best_c is None or len(c) < len(best_c):
+                best_i, best_c = i, c
+                if not c:
                     break
-                else:
+        signs = items[best_i][0]
+        done.append(best_i)
+        for cand in best_c:
+            added = []
+            for s, ch in zip(signs, cand):
+                if s not in fwd:
                     fwd[s] = ch
                     back[ch] = s
                     added.append(s)
-            if ok:
-                self._dfs(order, k + 1, fwd, back, skips, items)
+            self._dfs(items, done, fwd, back, skips)
             for s in added:
                 del back[fwd[s]]
                 del fwd[s]
-            if self.nodes >= NODE_LIMIT or (self.found and not self.cap) or (self.cap and self.found >= self.cap):
+            if self._stop():
+                done.pop()
                 return
         if skips > 0:
-            self._dfs(order, k + 1, fwd, back, skips - 1, items)
+            self._dfs(items, done, fwd, back, skips - 1)
+        done.pop()
 
 
 def book_words() -> list:
@@ -163,18 +188,18 @@ def main() -> None:
         sample = [rng.choice(by_len[n]) for n in lengths]
         if len(set(sample)) < 15:
             continue
-        c, m, _ = search.best(sample, max_skips=2)
-        null.append((c, m))
-    nc = Counter(c for c, _ in null)
+        c, m, cut = search.best(sample, max_skips=2)
+        null.append((c if m else (None if cut else 12), m))
+    nc = Counter(c for c, _ in null if c)
     print(f"\nnull, {len(null)} sets of book words with the column's lengths, {time.time()-t:.0f}s")
-    print("best coverage (a value of 12 means: 13 was not reached; searches stop at two words outside the lexicon):", dict(sorted(nc.items())))
-    print(f"sets reaching 13 or more of 15: {sum(1 for c, _ in null if c >= 13)} / {len(null)}")
+    print("best coverage found (12 = nothing found with up to two words outside, search exhausted):", dict(sorted(nc.items())), "; cut:", sum(c is None for c, _ in null))
+    print(f"sets reaching 13 or more of 15: {sum(1 for c, _ in null if c and c >= 13)} / {len(null)}")
 
     # control: fifteen Latin words of the same lengths, enciphered by a random injective sign mapping
     lex_by_len: dict = defaultdict(list)
     for w in lexicon:
         lex_by_len[len(w)].append(w)
-    sign_pool = ["o", "a", "y", "d", "l", "k", "r", "t", "s", "e", "ch", "sh", "n", "q", "f", "p", "m", "ii", "i", "x"]
+    sign_pool = [f"S{i}" for i in range(60)]  # any distinct signs do: the search sees only the pattern of repetition
     control = []
     t = time.time()
     for _ in range(15):
@@ -185,13 +210,13 @@ def main() -> None:
         if len(letters) > len(sign_pool):
             continue
         key = dict(zip(letters, rng.sample(sign_pool, len(letters))))
-        enc = ["".join(key[ch] for ch in w) for w in sample]
-        c, m, _ = search.best(enc, max_skips=2)
-        control.append((c, m))
-    cc = Counter(c for c, _ in control)
+        enc = [tuple(key[ch] for ch in w) for w in sample]
+        c, m, cut = search.best(enc, max_skips=2, signs_given=True)
+        control.append((c if m else (None if cut else 12), m))
+    cc = Counter(c for c, _ in control if c)
     print(f"\ncontrol, {len(control)} sets of Latin words enciphered, {time.time()-t:.0f}s")
-    print("coverage distribution:", dict(sorted(cc.items())))
-    print(f"sets reaching 13 or more of 15: {sum(1 for c, _ in control if c >= 13)} / {len(control)}")
+    print("best coverage found:", dict(sorted(cc.items())), "; cut:", sum(c is None for c, _ in control))
+    print(f"sets reaching 13 or more of 15: {sum(1 for c, _ in control if c and c >= 13)} / {len(control)}")
 
 
 if __name__ == "__main__":

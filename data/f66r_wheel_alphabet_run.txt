@@ -1,0 +1,54 @@
+row: 68 signs; inner single signs: 28 items, 15 kinds: ['aiin', 'ar', 'd', 'e', 'f', 'k', 'l', 'm', 'o', 'r', 's', 't', 'v', 'x', 'y']
+turns 720 x starts 23 = 16560 mappings
+
+sloupec f66r: signs not on ring 4: ['a', 'al', 'q']; words that cannot be read: 9/15 ['sals', 'qor', 'saly', 'salf', 'qotesy', 'ykaly', 'qokal', 'qolsa', 'raral']
+prstenec 1, první půlka: signs not on ring 4: ['aiir', 'al', 'am', 'ch', 'sh']; words that cannot be read: 6/15 ['saly', 'soefchees', 'rkedam', 'ddal', 'daiir', 'dshdy']
+prstenec 1, druhá půlka: signs not on ring 4: ['a', 'al', 'am', 'ch', 'q', 'sh']; words that cannot be read: 9/14 ['dkals', 'pchchy', 'dal', 'daram', 'qokar', 'okal', 'shkeal', 'dydas', 'sher']
+prstenec 3: signs not on ring 4: ['al', 'ch', 'sh']; words that cannot be read: 8/17 ['ofchey', 'shes', 'chedaiin', 'chety', 'deeodal', 'tchor', 'dal', 'otal']
+prstenec 4 a střed: signs not on ring 4: ['air', 'al', 'am', 'cfh', 'sh']; words that cannot be read: 10/17 ['otodal', 'sheky', 'otodaram', 'oparairdly', 'otardaly', 'aralarar', 'ocfhor', 'olkeedal', 'arkaldy', 'dairal']
+
+== latin: 20270 lexicon words
+   sloupec f66r               best 5/15 at turn 79.0°, row starts with 'b' at o: min - - die - - - min - - doce me - - -
+   prstenec 1, první půlka    best 5/15 at turn 136.5°, row starts with 'y' at o: - - - - dea chan mace - - da - - - chan -
+   prstenec 1, druhá půlka    best 3/14 at turn 3.5°, row starts with 'n' at o: - aer - acu - - - - - - - - - cu
+   prstenec 3                 best 4/17 at turn 35.5°, row starts with 'e' at o: or - - - - - - uen - - - - metu - - - tue
+   prstenec 4 a střed         best 2/17 at turn 17.0°, row starts with 'q' at o: - - de - - - - - - - - - - fuge - - -
+   null, 20 sets of book words: {1: 3, 2: 3, 3: 8, 4: 5, 6: 1}; reaching 13+: 0/20
+   control, enciphered through the wheel: [11, 13, 15, 14, 11, 15, 11, 15, 14, 12] (80s)
+
+== oldczech: 31726 lexicon words
+   sloupec f66r               best 5/15 at turn 26.5°, row starts with 'l' at o: dan - - tam - - - dan - - tomu my - - -
+   prstenec 1, první půlka    best 5/15 at turn 272.5°, row starts with 'y' at o: - pomoz - - pop - - - onom li - moc - - -
+   prstenec 1, druhá půlka    best 3/14 at turn 15.0°, row starts with 'e' at o: - sem - sto - - - - - - - - - ho
+   prstenec 3                 best 3/17 at turn 7.0°, row starts with 'a' at o: ei - - - - - - lac - - - - - - - - ela
+   prstenec 4 a střed         best 2/17 at turn 97.0°, row starts with 'h' at o: - - os - - - - - - - - - - zkus - - -
+   null, 20 sets of book words: {1: 3, 2: 5, 3: 8, 4: 3, 6: 1}; reaching 13+: 0/20
+   control, enciphered through the wheel: [15, 15, 15, 15, 15, 15, 15, 15, 15, 15] (77s)
+
+== mhg: 20819 lexicon words
+   sloupec f66r               best 6/15 at turn 215.0°, row starts with 'e' at o: gei - - pei mogin - - hei - - uffi er - - -
+   prstenec 1, první půlka    best 6/15 at turn 207.5°, row starts with 'c' at o: - tetet - - fet - - - eden ft - nge - egth -
+   prstenec 1, druhá půlka    best 4/14 at turn 125.0°, row starts with 'q' at o: - rze - rre - zirde - - - - - - - be
+   prstenec 3                 best 5/17 at turn 108.5°, row starts with 'e' at o: no ehte - - eitter - - ret - - - - - - - - nre
+   prstenec 4 a střed         best 2/17 at turn 3.0°, row starts with 't' at o: - - ee - - - - - - - - - - muge - - -
+   null, 20 sets of book words: {1: 3, 2: 2, 3: 8, 4: 5, 5: 1, 6: 1}; reaching 13+: 0/20
+   control, enciphered through the wheel: [15, 14, 15, 15, 15, 13, 15, 15, 15, 15] (63s)
+
+== italianmed: 6764 lexicon words
+   sloupec f66r               best 5/15 at turn 22.5°, row starts with 'l' at o: cal - - san - - - dal - - sott lx - - -
+   prstenec 1, první půlka    best 4/15 at turn 18.5°, row starts with 'e' at o: - - gitti - iti - - - tute ir - - - - -
+   prstenec 1, druhá půlka    best 3/14 at turn 12.5°, row starts with 'e' at o: - sel - sto - - - - - - - - - ho
+   prstenec 3                 best 4/17 at turn 34.5°, row starts with 'n' at o: db - - - - - - eno - - - - unde - - - des
+   prstenec 4 a střed         best 2/17 at turn 58.5°, row starts with 'm' at o: - - co - - - - - - - - - - raro - - -
+   null, 20 sets of book words: {1: 3, 2: 3, 3: 10, 4: 3, 5: 1}; reaching 13+: 0/20
+   control, enciphered through the wheel: [13, 15, 14, 15, 15, 14, 13, 15, 15, 13] (65s)
+
+== castilian: 51439 lexicon words
+   sloupec f66r               best 6/15 at turn 12.5°, row starts with 'x' at o: cid - - cid dally - - min - - cybo ag - - -
+   prstenec 1, první půlka    best 8/15 at turn 142.0°, row starts with 'f' at o: - moios - - mos orix filo - olor mi - opo - opio -
+   prstenec 1, druhá půlka    best 4/14 at turn 21.5°, row starts with 'd' at o: - sed - sto - - sisse - - - - - - do
+   prstenec 3                 best 5/17 at turn 152.5°, row starts with 'm' at o: em - - - - - ebros sus - - - - bres - - - esy
+   prstenec 4 a střed         best 3/17 at turn 278.5°, row starts with 'o' at o: - - bb - - - - - - - - creese - oreb - - -
+   null, 20 sets of book words: {1: 3, 2: 3, 3: 4, 4: 7, 5: 2, 6: 1}; reaching 13+: 0/20
+   control, enciphered through the wheel: [14, 15, 13, 13, 13, 13, 15, 10, 11, 13] (83s)
+

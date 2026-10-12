@@ -4941,3 +4941,10 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 - sloupec: 13 a víc z 15 nedosáhne žádná záměna (úrovně 0 až 2 prošly celé); v delším běhu (strop 200 000, mimo výpis) prošla i úroveň 3, tedy nejvýš 11 z 15
 - nula: 29 patnáctic slov odstavců stejných délek: 25 pod 13, 4 na 13; kontrola: 15 patnáctic latinských slov pod náhodnou záměnou: 14 z 15 třikrát, 15 z 15 dvanáctkrát
 - → ne; latinu písmeno za znak by test poznal, sloupec zapadá hůř než náhodná slova knihy; nevidí zkratky, víc znaků za písmeno, jiný jazyk; FAKTA I92
+
+### Čtyři pokusy s kolem a listem (voynich-fa, 12. 10. 2026 dopoledne; řešič sudoku opraven na nejtěsnější slovo první)
+- jazyky (`f66r_column_languages.py`): 18 skupin z `data/period`; sloupec pod 13 z 15 v 16, kastilština a aragonština 13 z 15; nula 0 z 19 všude (kastilština 1 z 50, aragonština 0 ze 125); kontrola 15 z 15 všude; I92 přepsán (první čísla měla seříznutí hlášená jako nález)
+- kotouč (`f66r_wheel_alphabet.py`, `f57v_index_setting.py`): abeceda v řadě × 720 natočení: sloupec 5 až 6 z 15, nula 1 až 6, kontrola 11 až 15; `v` pod poslední znak slova: index koincidence na nule (f66r 0,090 až 0,124 proti 0,086 až 0,135; ruka 1 0,079 až 0,114 proti 0,078 až 0,121), kontrola 0,15 až 0,24; políčka z prstenců 3 a 4 totéž; `vo` na prstenec 1: pokrytí 3,4 % a 37 % proti mediánu jiných kruhů 5,4 % a 41 %; I93
+- páry (`mark_pairs_inverse.py`): překryv zbytků, 153 dvojic: `o d` vpředu −7,0 (3.), `o k` −4,8, `l o` +5,5, `y f` +5,8; vzadu `l m` +15,9, `o d` +15,0; `o`/`q` −17,7, `y`/`n` −32; I94
+- čtvrtiny (`quarter_walk.py`, `quarter_walk_position.py`): dopředu z měnících se kroků 53,4 % proti 50,0 ± 0,3 (z +11), ruce 56/52,5/53; nula se švem z +13,5; půlky řádku z +5; A po místě 33 → 52 %; nula držící místo z −2,0 až +0,9: místo, ne stav; I95
+- → slovo za písmeno a kolo jako abeceda ne; v řádku je spád od `e` k `a` daný místem slova

@@ -1,0 +1,60 @@
+== e = jen glyf e
+   ruka 1   řádků  1192  kroky dopředu/na místě 0.812 (1891 : 439)  nula 0.771 ± 0.006  z +6.9   kontrola 0.916   třídy uvnitř řádků {'A': 1526, 'N': 3727, 'E': 1719, 'EA': 165}
+   ruka 2   řádků  1140  kroky dopředu/na místě 0.763 (3760 : 1171)  nula 0.756 ± 0.004  z +1.8   kontrola 0.917   třídy uvnitř řádků {'A': 2437, 'N': 2185, 'E': 3400, 'EA': 231}
+   ruka 3   řádků  1137  kroky dopředu/na místě 0.768 (4892 : 1480)  nula 0.738 ± 0.003  z +9.1   kontrola 0.918   třídy uvnitř řádků {'N': 1750, 'A': 3276, 'EA': 593, 'E': 3638}
+   ruka all řádků  3647  kroky dopředu/na místě 0.775 (11197 : 3259)  nula 0.750 ± 0.002  z +10.3   kontrola 0.918   třídy uvnitř řádků {'A': 7575, 'N': 8000, 'E': 9365, 'EA': 1045}
+
+   nula držící šev (100 prohození):
+      ruka 1   dopředu/na místě 0.812  nula 0.762 ± 0.006  z +8.5
+      ruka 2   dopředu/na místě 0.763  nula 0.749 ± 0.003  z +4.4
+      ruka 3   dopředu/na místě 0.768  nula 0.737 ± 0.003  z +10.7
+      ruka all dopředu/na místě 0.775  nula 0.747 ± 0.002  z +13.5
+   směr bez stání (čistě dopředu proti čistě zpět) a podíl stání, nula = přeházené řádky (100):
+      ruka 1   dopředu 0.563  nula 0.500 ± 0.010  z +6.3 (565:439)   stání 0.569  nula 0.541 ± 0.008  z +3.8
+      ruka 2   dopředu 0.525  nula 0.500 ± 0.005  z +4.6 (1294:1171)   stání 0.500  nula 0.512 ± 0.006  z -1.9
+      ruka 3   dopředu 0.531  nula 0.500 ± 0.004  z +7.4 (1674:1480)   stání 0.505  nula 0.475 ± 0.005  z +5.6
+      ruka all dopředu 0.534  nula 0.500 ± 0.003  z +11.2 (3734:3259)   stání 0.516  nula 0.500 ± 0.003  z +5.2
+   po částech řádku (řádky s aspoň 7 slovy), dopředu/na místě, nula = přeházené řádky (100):
+      první půlka          ruka 1   0.801  nula 0.769 ± 0.014  z +2.2 (478:119)
+      první půlka          ruka 2   0.775  nula 0.755 ± 0.009  z +2.3 (1288:374)
+      první půlka          ruka 3   0.760  nula 0.737 ± 0.007  z +3.4 (1810:573)
+      první půlka          ruka all 0.772  nula 0.748 ± 0.005  z +4.8 (3811:1125)
+      druhá půlka          ruka 1   0.792  nula 0.770 ± 0.013  z +1.8 (679:178)
+      druhá půlka          ruka 2   0.759  nula 0.755 ± 0.007  z +0.5 (1525:485)
+      druhá půlka          ruka 3   0.770  nula 0.738 ± 0.006  z +5.5 (2137:638)
+      druhá půlka          ruka all 0.770  nula 0.748 ± 0.005  z +4.7 (4612:1379)
+      bez posledních tří   ruka 1   0.803  nula 0.769 ± 0.009  z +3.8 (1010:248)
+      bez posledních tří   ruka 2   0.762  nula 0.755 ± 0.005  z +1.3 (2415:753)
+      bez posledních tří   ruka 3   0.762  nula 0.737 ± 0.004  z +6.3 (3426:1070)
+      bez posledních tří   ruka all 0.769  nula 0.749 ± 0.003  z +7.0 (7291:2187)
+
+== e = glyf e nebo lavice
+   ruka 1   řádků  1192  kroky dopředu/na místě 0.805 (3339 : 811)  nula 0.760 ± 0.005  z +9.8   kontrola 0.914   třídy uvnitř řádků {'A': 1224, 'E': 3651, 'N': 1795, 'EA': 467}
+   ruka 2   řádků  1140  kroky dopředu/na místě 0.754 (4295 : 1402)  nula 0.749 ± 0.004  z +1.4   kontrola 0.914   třídy uvnitř řádků {'A': 2285, 'N': 1416, 'E': 4169, 'EA': 383}
+   ruka 3   řádků  1137  kroky dopředu/na místě 0.743 (5318 : 1840)  nula 0.719 ± 0.003  z +7.7   kontrola 0.914   třídy uvnitř řádků {'E': 4426, 'EA': 1026, 'A': 2843, 'N': 962}
+   ruka all řádků  3647  kroky dopředu/na místě 0.763 (13727 : 4257)  nula 0.740 ± 0.002  z +12.1   kontrola 0.914   třídy uvnitř řádků {'A': 6649, 'E': 13011, 'N': 4354, 'EA': 1971}
+
+   nula držící šev (100 prohození):
+      ruka 1   dopředu/na místě 0.805  nula 0.789 ± 0.003  z +4.3
+      ruka 2   dopředu/na místě 0.754  nula 0.745 ± 0.002  z +3.9
+      ruka 3   dopředu/na místě 0.743  nula 0.724 ± 0.002  z +8.8
+      ruka all dopředu/na místě 0.763  nula 0.746 ± 0.001  z +12.5
+   směr bez stání (čistě dopředu proti čistě zpět) a podíl stání, nula = přeházené řádky (100):
+      ruka 1   dopředu 0.546  nula 0.500 ± 0.007  z +6.6 (977:811)   stání 0.569  nula 0.522 ± 0.006  z +7.7
+      ruka 2   dopředu 0.519  nula 0.501 ± 0.005  z +3.8 (1513:1402)   stání 0.488  nula 0.498 ± 0.006  z -1.6
+      ruka 3   dopředu 0.521  nula 0.499 ± 0.003  z +6.4 (2000:1840)   stání 0.464  nula 0.437 ± 0.005  z +5.2
+      ruka all dopředu 0.526  nula 0.500 ± 0.003  z +10.5 (4722:4257)   stání 0.501  nula 0.479 ± 0.003  z +6.4
+   po částech řádku (řádky s aspoň 7 slovy), dopředu/na místě, nula = přeházené řádky (100):
+      první půlka          ruka 1   0.804  nula 0.764 ± 0.011  z +3.6 (970:237)
+      první půlka          ruka 2   0.764  nula 0.748 ± 0.007  z +2.1 (1537:475)
+      první půlka          ruka 3   0.735  nula 0.718 ± 0.006  z +2.7 (2007:725)
+      první půlka          ruka all 0.762  nula 0.738 ± 0.004  z +5.9 (4814:1501)
+      druhá půlka          ruka 1   0.788  nula 0.762 ± 0.008  z +3.0 (1169:315)
+      druhá půlka          ruka 2   0.747  nula 0.746 ± 0.007  z +0.2 (1776:600)
+      druhá půlka          ruka 3   0.743  nula 0.719 ± 0.006  z +4.2 (2359:814)
+      druhá půlka          ruka all 0.755  nula 0.739 ± 0.004  z +4.1 (5632:1824)
+      bez posledních tří   ruka 1   0.804  nula 0.762 ± 0.007  z +6.0 (1836:449)
+      bez posledních tří   ruka 2   0.757  nula 0.746 ± 0.005  z +2.2 (2831:909)
+      bez posledních tří   ruka 3   0.737  nula 0.719 ± 0.004  z +4.4 (3748:1336)
+      bez posledních tří   ruka all 0.760  nula 0.738 ± 0.003  z +7.9 (8946:2832)
+

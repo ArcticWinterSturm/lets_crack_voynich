@@ -1,0 +1,68 @@
+7003 different words, 33725 tokens
+
+== start of the word: 4278 rests, 18 commonest edge signs: ['o', 'ch', 'q', 'd', 'y', 'sh', 'l', 't', 'k', 'p', 'a', 's', 'r', 'f', 'cth', 'e', 'cph', 'ckh']
+   all pairs by z (overlap of rests against independence); most complementary first, most alternating last:
+     o q   overlap   43 expected   254.0  z  -17.7   (rests with o: 1338, with q: 812)
+     o ch  overlap  165 expected   301.5  z  -10.8   (rests with o: 1338, with ch: 964)
+     o d   overlap   93 expected   162.6  z   -7.0   (rests with o: 1338, with d: 520)
+     q a   overlap    7 expected    49.7  z   -6.9   (rests with q: 812, with a: 262)
+     q y   overlap   40 expected    96.8  z   -6.8   (rests with q: 812, with y: 510)
+     o p   overlap   42 expected    88.8  z   -6.2   (rests with o: 1338, with p: 284)
+     o sh  overlap  100 expected   159.2  z   -6.0   (rests with o: 1338, with sh: 509)
+     o k   overlap   62 expected   100.7  z   -4.8   (rests with o: 1338, with k: 322)
+     e ckh overlap   15 expected     0.8  z  +16.3   (rests with e: 67, with ckh: 50)
+     d s   overlap  115 expected    31.4  z  +16.4   (rests with d: 520, with s: 258)
+     t k   overlap  117 expected    26.0  z  +19.4   (rests with t: 345, with k: 322)
+    ch sh  overlap  289 expected   114.7  z  +19.7   (rests with ch: 964, with sh: 509)
+     s r   overlap   57 expected     6.9  z  +19.9   (rests with s: 258, with r: 115)
+   cth cph overlap   25 expected     1.0  z  +24.8   (rests with cth: 78, with cph: 53)
+   cth ckh overlap   30 expected     0.9  z  +30.9   (rests with cth: 78, with ckh: 50)
+   cph ckh overlap   25 expected     0.6  z  +31.4   (rests with cph: 53, with ckh: 50)
+   pairs of marks on the wheel:
+     o d   overlap   93 expected   162.6  z   -7.0   rank 3 of 153 (1 = most complementary)
+     l o   overlap  155 expected   109.5  z   +5.5   rank 79 of 153 (1 = most complementary)
+     s y   overlap   48 expected    30.8  z   +3.4   rank 59 of 153 (1 = most complementary)
+     a r   overlap    5 expected     7.0  z   -0.8   rank 32 of 153 (1 = most complementary)
+     o k   overlap   62 expected   100.7  z   -4.8   rank 8 of 153 (1 = most complementary)
+     l m   not among the 18 commonest edge signs
+     f o   overlap   19 expected    24.7  z   -1.4   rank 23 of 153 (1 = most complementary)
+     d o   overlap   93 expected   162.6  z   -7.0   rank 3 of 153 (1 = most complementary)
+     o l   overlap  155 expected   109.5  z   +5.5   rank 79 of 153 (1 = most complementary)
+     v s   not among the 18 commonest edge signs
+     y f   overlap   26 expected     9.4  z   +5.8   rank 80 of 153 (1 = most complementary)
+     v o   not among the 18 commonest edge signs
+     a r   overlap    5 expected     7.0  z   -0.8   rank 32 of 153 (1 = most complementary)
+
+== end of the word: 5297 rests, 18 commonest edge signs: ['y', 'r', 'n', 'l', 's', 'm', 'd', 'o', 'g', 'e', 'a', 'k', 't', 'p', 'ch', 'sh', 'f', 'b']
+   all pairs by z (overlap of rests against independence); most complementary first, most alternating last:
+     y n   overlap   13 expected   443.6  z  -31.9   (rests with y: 2698, with n: 871)
+     y r   overlap   66 expected   508.8  z  -31.1   (rests with y: 2698, with r: 999)
+     y l   overlap   93 expected   417.7  z  -24.7   (rests with y: 2698, with l: 820)
+     y m   overlap   35 expected   169.1  z  -15.2   (rests with y: 2698, with m: 332)
+     n l   overlap   54 expected   134.8  z   -8.3   (rests with n: 871, with l: 820)
+     n d   overlap    7 expected    48.2  z   -6.7   (rests with n: 871, with d: 293)
+     n o   overlap    6 expected    44.6  z   -6.5   (rests with n: 871, with o: 271)
+     r o   overlap   17 expected    51.1  z   -5.4   (rests with r: 999, with o: 271)
+     a ch  overlap    6 expected     0.1  z  +18.8   (rests with a: 35, with ch: 15)
+     p f   overlap    4 expected     0.0  z  +19.3   (rests with p: 16, with f: 14)
+     k f   overlap    5 expected     0.1  z  +19.7   (rests with k: 24, with f: 14)
+     t f   overlap    5 expected     0.1  z  +20.6   (rests with t: 22, with f: 14)
+    ch sh  overlap    5 expected     0.0  z  +25.0   (rests with ch: 15, with sh: 14)
+     t p   overlap    7 expected     0.1  z  +27.0   (rests with t: 22, with p: 16)
+     k p   overlap    8 expected     0.1  z  +29.6   (rests with k: 24, with p: 16)
+     k t   overlap   10 expected     0.1  z  +31.5   (rests with k: 24, with t: 22)
+   pairs of marks on the wheel:
+     o d   overlap   70 expected    15.0  z  +15.0   rank 141 of 153 (1 = most complementary)
+     l o   overlap   30 expected    42.0  z   -2.1   rank 14 of 153 (1 = most complementary)
+     s y   overlap  177 expected   205.3  z   -2.9   rank 11 of 153 (1 = most complementary)
+     a r   overlap    4 expected     6.6  z   -1.1   rank 20 of 153 (1 = most complementary)
+     o k   overlap    7 expected     1.2  z   +5.4   rank 100 of 153 (1 = most complementary)
+     l m   overlap  153 expected    51.4  z  +15.9   rank 143 of 153 (1 = most complementary)
+     f o   overlap    4 expected     0.7  z   +4.0   rank 84 of 153 (1 = most complementary)
+     d o   overlap   70 expected    15.0  z  +15.0   rank 141 of 153 (1 = most complementary)
+     o l   overlap   30 expected    42.0  z   -2.1   rank 14 of 153 (1 = most complementary)
+     v s   not among the 18 commonest edge signs
+     y f   overlap    7 expected     7.1  z   -0.1   rank 42 of 153 (1 = most complementary)
+     v o   not among the 18 commonest edge signs
+     a r   overlap    4 expected     6.6  z   -1.1   rank 20 of 153 (1 = most complementary)
+

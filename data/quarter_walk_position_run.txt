@@ -1,0 +1,21 @@
+třídy podle místa v řádku (ruka all, řádky 7+ slov): podíl E / EA / A mezi klasifikovanými
+   místo  1: E 0.60  EA 0.07  A 0.33  (N 874)
+   místo  2: E 0.56  EA 0.06  A 0.37  (N 918)
+   místo  3: E 0.56  EA 0.05  A 0.39  (N 931)
+   místo  4: E 0.51  EA 0.07  A 0.42  (N 953)
+   místo  5: E 0.51  EA 0.06  A 0.44  (N 964)
+   místo -6: E 0.53  EA 0.06  A 0.41  (N 943)
+   místo -5: E 0.54  EA 0.06  A 0.41  (N 977)
+   místo -4: E 0.50  EA 0.06  A 0.44  (N 928)
+   místo -3: E 0.47  EA 0.06  A 0.47  (N 929)
+   místo -2: E 0.43  EA 0.05  A 0.52  (N 850)
+
+směr mezi sousedy, nula drží místo v řádku (prohození mezi řádky na stejné pozici, 100×):
+   od začátku, místa 1 až 5   ruka 1   rukopis 0.500 (149:149)  nula s místem 0.535 ± 0.019  z -1.8
+   od začátku, místa 1 až 5   ruka 2   rukopis 0.525 (596:539)  nula s místem 0.524 ± 0.008  z +0.2
+   od začátku, místa 1 až 5   ruka 3   rukopis 0.514 (707:669)  nula s místem 0.520 ± 0.007  z -0.9
+   od začátku, místa 1 až 5   ruka all rukopis 0.516 (1526:1433)  nula s místem 0.525 ± 0.005  z -2.0
+   od konce, místa -6 až -2   ruka 1   rukopis 0.544 (198:166)  nula s místem 0.538 ± 0.018  z +0.3
+   od konce, místa -6 až -2   ruka 2   rukopis 0.518 (564:524)  nula s místem 0.521 ± 0.008  z -0.4
+   od konce, místa -6 až -2   ruka 3   rukopis 0.532 (713:626)  nula s místem 0.527 ± 0.006  z +0.9
+   od konce, místa -6 až -2   ruka all rukopis 0.526 (1557:1402)  nula s místem 0.527 ± 0.005  z -0.1

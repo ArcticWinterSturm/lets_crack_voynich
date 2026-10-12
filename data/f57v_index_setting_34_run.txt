@@ -1,0 +1,36 @@
+cells: 3+4
+
+##### po úhlech: pointer v of ring 4; inner single signs ['aiin', 'ar', 'd', 'e', 'f', 'k', 'l', 'm', 'o', 'r', 's', 'sh', 't', 'v', 'x', 'y']
+row places by sign: {'o': [1], 'l': [2], 'd': [3], 'r': [4], 'v': [5], 'x': [6], 'k': [7], 'm': [8], 'f': [9], 'aiin': [10], 't': [11], '170': [13], '171': [14], 'y': [15], 'e': [16], '172': [17], 'ar': [4]}
+
+== f66r, 32 řádků: 294 words
+   copy 1         ioc 0.0888  readable 85%  null median 0.0876  null 95% 0.0917  control 0.2044..0.2215
+   copy 2         ioc 0.0963  readable 85%  null median 0.0935  null 95% 0.0989  control 0.2007..0.2179
+   copy 3         ioc 0.1156  readable 85%  null median 0.1167  null 95% 0.1238  control 0.2022..0.2286
+   copy 4         ioc 0.1045  readable 85%  null median 0.1026  null 95% 0.1093  control 0.2079..0.2443
+   copy nejbližší ioc 0.0819  readable 85%  null median 0.0745  null 95% 0.0859  control 0.2031..0.2194
+
+== ruka 1, odstavce: 10481 words
+   copy 1         ioc 0.0881  readable 81%  null median 0.0874  null 95% 0.0878  control 0.2048..0.2083
+   copy 2         ioc 0.0907  readable 81%  null median 0.0891  null 95% 0.0898  control 0.2100..0.2149
+   copy 3         ioc 0.1021  readable 81%  null median 0.1034  null 95% 0.1046  control 0.2217..0.2242
+   copy 4         ioc 0.1014  readable 81%  null median 0.1009  null 95% 0.1017  control 0.2172..0.2185
+   copy nejbližší ioc 0.0755  readable 81%  null median 0.0759  null 95% 0.0763  control 0.2132..0.2149
+
+##### po položkách: pointer v of ring 4; inner single signs ['aiin', 'ar', 'd', 'e', 'f', 'k', 'l', 'm', 'o', 'r', 's', 'sh', 't', 'v', 'x', 'y']
+row places by sign: {'o': [1], 'l': [2], 'd': [3], 'r': [4], 'v': [5], 'x': [6], 'k': [7], 'm': [8], 'f': [9], 'aiin': [10], 't': [11], '170': [13], '171': [14], 'y': [15], 'e': [16], '172': [17], 'ar': [4]}
+
+== f66r, 32 řádků: 294 words
+   copy 1         ioc 0.1239  readable 85%  null median 0.1220  null 95% 0.1313  control 0.1987..0.2158
+   copy 2         ioc 0.1239  readable 85%  null median 0.1216  null 95% 0.1300  control 0.1993..0.2301
+   copy 3         ioc 0.1239  readable 85%  null median 0.1219  null 95% 0.1308  control 0.1999..0.2255
+   copy 4         ioc 0.1239  readable 85%  null median 0.1217  null 95% 0.1292  control 0.1962..0.2323
+   copy nejbližší ioc 0.1322  readable 85%  null median 0.1352  null 95% 0.1447  control 0.2011..0.2245
+
+== ruka 1, odstavce: 10481 words
+   copy 1         ioc 0.1137  readable 81%  null median 0.1112  null 95% 0.1120  control 0.2104..0.2117
+   copy 2         ioc 0.1137  readable 81%  null median 0.1113  null 95% 0.1117  control 0.2106..0.2142
+   copy 3         ioc 0.1137  readable 81%  null median 0.1111  null 95% 0.1119  control 0.2116..0.2122
+   copy 4         ioc 0.1137  readable 81%  null median 0.1112  null 95% 0.1120  control 0.2121..0.2131
+   copy nejbližší ioc 0.1209  readable 81%  null median 0.1204  null 95% 0.1209  control 0.2096..0.2122
+

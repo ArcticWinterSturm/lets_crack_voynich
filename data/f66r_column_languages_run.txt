@@ -1,0 +1,75 @@
+column: ['rary', 'sals', 'qor', 'dary', 'ykeol', 'saly', 'salf', 'fary', 'qotesy', 'ykaly', 'doly', 'saiin', 'qokal', 'qolsa', 'raral']; glyph lengths [4, 4, 3, 4, 5, 4, 4, 4, 6, 5, 4, 4, 5, 5, 5]; 14 distinct signs
+searches allow up to two words outside the lexicon; a null or control value of 12 means nothing was found and the search was exhausted
+
+== latin: 20270 lexicon words from 25 texts
+   column: no mapping makes 13 or more of 15 lexicon words (1.1s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (35s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (1s)
+== frm: 8989 lexicon words from 5 texts
+   column: no mapping makes 13 or more of 15 lexicon words (0.3s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (9s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (1s)
+== francoitalian: 4264 lexicon words from 3 texts
+   column: no mapping makes 13 or more of 15 lexicon words (0.2s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (5s)
+   control, 9 sets of enciphered lexicon words: found {15: 9} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 9/9 (0s)
+== occitan: 20305 lexicon words from 22 texts
+   column: no mapping makes 13 or more of 15 lexicon words (10.4s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (206s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (5s)
+== oldczech: 31726 lexicon words from 90 texts
+   column: no mapping makes 13 or more of 15 lexicon words (1.7s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (104s)
+   control, 9 sets of enciphered lexicon words: found {15: 9} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 9/9 (279s)
+== mhg: 20819 lexicon words from 47 texts
+   column: no mapping makes 13 or more of 15 lexicon words (7.5s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (237s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (9s)
+== enhg: 46252 lexicon words from 98 texts
+   column: no mapping makes 13 or more of 15 lexicon words (68.0s)
+   null, 19 sets of book words: found {12: 17} (12 = levels with 0..2 words outside exhausted, nothing found); cut 2; reaching 13+: 0/19 (2425s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (59s)
+== italianmed: 6764 lexicon words from 18 texts
+   column: no mapping makes 13 or more of 15 lexicon words (0.2s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (6s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (0s)
+== italian: 22860 lexicon words from 18 texts
+   column: no mapping makes 13 or more of 15 lexicon words (2.6s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (76s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (4s)
+== venetian: 9848 lexicon words from 11 texts
+   column: no mapping makes 13 or more of 15 lexicon words (0.5s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (20s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (2s)
+== northitalian: 9463 lexicon words from 9 texts
+   column: no mapping makes 13 or more of 15 lexicon words (0.9s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (28s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (1s)
+== lombard: 11727 lexicon words from 7 texts
+   column: no mapping makes 13 or more of 15 lexicon words (0.9s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (25s)
+   control, 9 sets of enciphered lexicon words: found {15: 9} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 9/9 (1s)
+== castilian: 51439 lexicon words from 63 texts
+   column reaches 13/15 (5.9s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (602s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (65s)
+== aragonese: 33355 lexicon words from 15 texts
+   column reaches 13/15 (3.6s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (240s)
+   control, 9 sets of enciphered lexicon words: found {15: 9} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 9/9 (4s)
+== catalan: 11520 lexicon words from 6 texts
+   column: no mapping makes 13 or more of 15 lexicon words (1.0s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (18s)
+   control, 9 sets of enciphered lexicon words: found {15: 9} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 9/9 (1s)
+== portuguese: 18584 lexicon words from 14 texts
+   column: no mapping makes 13 or more of 15 lexicon words (2.8s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (82s)
+   control, 9 sets of enciphered lexicon words: found {15: 9} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 9/9 (3s)
+== me: 44223 lexicon words from 33 texts
+   column: no mapping makes 13 or more of 15 lexicon words (27.8s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (727s)
+   control, 10 sets of enciphered lexicon words: found {15: 10} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 10/10 (52s)
+== mdu: 18307 lexicon words from 13 texts
+   column: no mapping makes 13 or more of 15 lexicon words (1.3s)
+   null, 19 sets of book words: found {12: 19} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 0/19 (33s)
+   control, 9 sets of enciphered lexicon words: found {15: 9} (12 = levels with 0..2 words outside exhausted, nothing found); cut 0; reaching 13+: 9/9 (2s)
