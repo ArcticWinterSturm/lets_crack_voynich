@@ -1,0 +1,22 @@
+== 1. místo v řádku (podíl délky řádku, vnitřní slova): E = slovo s e bez vysokého, G = holý vysoký bez e, B = vysoký v lavici
+   ruka 1   E 0.470 (nula 0.498, z -3.5; první čtvrt 0.22, poslední 0.20; n 784) | G 0.514 (nula 0.500, z +2.8; první čtvrt 0.14, poslední 0.24; n 1605) | B 0.483 (nula 0.502, z -2.2; první čtvrt 0.20, poslední 0.23; n 724)
+   ruka 2   E 0.465 (nula 0.500, z -6.2; první čtvrt 0.25, poslední 0.20; n 1556) | G 0.528 (nula 0.499, z +5.8; první čtvrt 0.15, poslední 0.26; n 1952) | B 0.499 (nula 0.499, z +0.0; první čtvrt 0.23, poslední 0.25; n 455)
+   ruka 3   E 0.448 (nula 0.500, z -8.4; první čtvrt 0.29, poslední 0.18; n 1536) | G 0.546 (nula 0.500, z +10.2; první čtvrt 0.14, poslední 0.27; n 2343) | B 0.488 (nula 0.500, z -0.9; první čtvrt 0.21, poslední 0.21; n 346)
+   ruka all E 0.459 (nula 0.500, z -12.6; první čtvrt 0.26, poslední 0.19; n 4095) | G 0.532 (nula 0.500, z +13.2; první čtvrt 0.15, poslední 0.26; n 6150) | B 0.489 (nula 0.500, z -1.9; první čtvrt 0.21, poslední 0.23; n 1596)
+
+== 2. první glyf slova za slovem: vzdálenost rozdělení B k E a B ke G (total variation); nula = štítky E/G/B přeházené
+   ruka 1   B–E 0.180, B–G 0.134, E–G 0.213 (nula B–E 0.071); za E: ch:0.17 o:0.16 q:0.15 d:0.10 k:0.08 | za G: ch:0.22 o:0.18 d:0.18 sh:0.11 q:0.08 | za B: o:0.19 d:0.18 ch:0.14 q:0.12 sh:0.08
+   ruka 2   B–E 0.231, B–G 0.289, E–G 0.407 (nula B–E 0.067); za E: q:0.41 o:0.18 ch:0.07 d:0.06 l:0.06 | za G: o:0.30 ch:0.19 sh:0.15 q:0.09 d:0.09 | za B: o:0.25 q:0.25 ch:0.11 d:0.11 l:0.09
+   ruka 3   B–E 0.189, B–G 0.260, E–G 0.316 (nula B–E 0.071); za E: q:0.31 o:0.19 ch:0.12 l:0.09 a:0.05 | za G: o:0.30 ch:0.23 q:0.10 sh:0.10 a:0.10 | za B: o:0.27 q:0.22 ch:0.15 l:0.10 d:0.07
+   ruka all B–E 0.221, B–G 0.223, E–G 0.320 (nula B–E 0.041); za E: q:0.31 o:0.18 ch:0.11 l:0.06 d:0.06 | za G: o:0.26 ch:0.21 sh:0.12 q:0.10 d:0.09 | za B: o:0.22 q:0.18 ch:0.14 d:0.13 sh:0.07
+
+== 3. drift dvou smyček po řádku (místa 1..3 proti 6..8, řádky 9+ slov): holý vysoký (t,p proti k,f) a vysoký v lavici (cth,cph proti ckh,cfh)
+   ruka 1   holý      dvě smyčky: místa 1..3 0.30 (n 436), místa 6..8 0.40 (n 410)
+   ruka 1   v lavici  dvě smyčky: místa 1..3 0.58 (n 127), místa 6..8 0.66 (n 111)
+   ruka 2   holý      dvě smyčky: místa 1..3 0.31 (n 938), místa 6..8 0.39 (n 1025)
+   ruka 2   v lavici  dvě smyčky: místa 1..3 0.33 (n 120), místa 6..8 0.40 (n 114)
+   ruka 3   holý      dvě smyčky: místa 1..3 0.29 (n 1357), místa 6..8 0.45 (n 1509)
+   ruka 3   v lavici  dvě smyčky: místa 1..3 0.34 (n 104), místa 6..8 0.53 (n 98)
+   ruka all holý      dvě smyčky: místa 1..3 0.30 (n 2932), místa 6..8 0.42 (n 3122)
+   ruka all v lavici  dvě smyčky: místa 1..3 0.42 (n 370), místa 6..8 0.53 (n 335)
+

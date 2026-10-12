@@ -10,6 +10,7 @@ Hotové věci jsou hned níž.
 
 ## 12. 10. 2026
 
+- **Vysoký znak v lavici se chová jako vysoký znak, který si nese `e`:** místo v řádku mezi slovy s `e` a slovy s holým vysokým, šev směs obou, drift dvou smyček po řádku jako u holých. Sedí s čtením `ckh` = `e` + `k` + `e` (RemoteFox). → `scripts/bench_gallows_as_e.py`, `docs/FAKTA.md` I106
 - **Vysoké znaky a lavice přerušují paměť textu víc než viditelná mezera:** přes mezeru zůstává 5,8 % entropie dalšího glyfu (šev), přes `a` 2,2 %, `sh` 3,4 %, `t` 3,7 %, `k` 4,3 %; `o`, `d`, `y`, `s`, `e` paměť nesou. → `scripts/hidden_space.py`, `data/hidden_space_run.txt`, `docs/FAKTA.md` I105
 - **Opakovaná slova se stavu drží skoro jen švem; klíčem slova je začátek a vysoký znak, nejmíň vázané jsou poslední glyf, počet `e` a koncovka** (kandidáti na obsah). → `scripts/state_key_content.py`, `docs/FAKTA.md` I103
 - **Znak před řádkem na f49v, f76r a f66r neříká nic ani o celém řádku.** → `scripts/leaf_sign_line.py`, `docs/FAKTA.md` I104

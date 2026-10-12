@@ -1545,6 +1545,14 @@ Nad přepisem bez znaků, které znaky nejsou, totéž: `t` 2,1 %, `a` 2,2 %, `k
 
 **Soubory:** `scripts/hidden_space.py`, `data/hidden_space_run.txt`, FAKTA I105
 
+### Je vysoký znak v lavici `e` + vysoký znak + `e`?
+
+RemoteFox 12. 10.: holé `c` neexistuje, je to `e`, kterému ruka protáhla hlavičku do vysokého znaku vedle; čtení `c` na kole jako `e` stojí na téže úvaze, takže má rozhodnout text. Tři skupiny slov: E (s `e`, bez vysokého), G (holý vysoký, bez `e`), B (vysoký v lavici `ckh`, `cth`, `cph`, `cfh`). Když je B `e` + vysoký + `e`, má mít od každého něco. (1) Místo v řádku (podíl délky, vnitřní slova), nula přeházené řádky; (2) první glyf slova za slovem, vzdálenost B k E a ke G; (3) drift I96: podíl dvou smyček po řádku zvlášť pro holé a pro lavicové vysoké znaky. Ruky 1, 2, 3 a všechny.
+
+**Výsledek:** **sedí se složeninou.** (1) E vpředu 0,459 (z −12,6), G vzadu 0,532 (z +13,2), B mezi 0,489 (z −1,9), v každé ruce stejně. (2) B stejně daleko od E jako od G (0,22 a 0,22; E–G 0,32), za B směs obou profilů. (3) Vysoký v lavici driftuje jako holý: `cth`/`cph` proti `ckh`/`cfh` 0,42 → 0,53 (ruka 1 0,58 → 0,66, ruka 3 0,34 → 0,53), holý 0,30 → 0,42. Vysoký znak v lavici je tedy pořád vysoký znak a slovo kolem něj má k tomu vlastnosti slova s `e`; jako jeden cizí glyf se nechová.
+
+**Soubory:** `scripts/bench_gallows_as_e.py`, `data/bench_gallows_as_e_run.txt`, FAKTA I106
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.

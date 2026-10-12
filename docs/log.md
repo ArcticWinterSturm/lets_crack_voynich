@@ -4988,3 +4988,6 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 
 ### Glyf jako mezera (`hidden_space.py`; voynich-fa, 12. 10. 2026 večer)
 - podíl entropie glyfu za g vysvětlený glyfem před g: mezera 0,058; a 0,022, sh 0,034, t 0,037, k 0,043, p 0,054, ch 0,056; o/d/y/s/e 0,10–0,37 → I105
+
+### Vysoký znak v lavici jako e + vysoký + e (`bench_gallows_as_e.py`; voynich-fa, 12. 10. 2026 večer)
+- místo v řádku E 0,459, G 0,532, B 0,489; šev B–E 0,22 = B–G 0,22; drift v lavici 0,42 → 0,53 jako holý 0,30 → 0,42 → I106
