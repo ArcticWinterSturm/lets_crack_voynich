@@ -1557,7 +1557,7 @@ RemoteFox 12. 10.: holé `c` neexistuje, je to `e`, kterému ruka protáhla hlav
 
 Totéž co u vysokého znaku v lavici: dvojčata (slovo s lavicí rozepsané, `ch` → `ee`, `e`, `eee`, `eye`; `sh` → `eye`, `ee`, `ey`, `ye`, `se`, `e`, a zda rozepsané slovo v knize je), místo v řádku a šev za slovem pro E (`e` bez lavic), C (`ch` bez `e` a `sh`), S (`sh` bez `e` a `ch`).
 
-**Výsledek:** `ch` → `ee` dvojče u 253 typů z 2412 (3762 výskytů z 9186), `ch` → `e` 394 (3889), `eee` 75, `eye` 0; `sh` → `eye` 0 z 1072 (`eye` se nepíše), `sh` → `ee` 156 (1786 z 3934), `sh` → `e` 233 (1915), `se` 8 (436), `ey` 11, `ye` 3. Místo v řádku E 0,489 (z −2,8), C 0,506 (z +1,2), S 0,431 (z −9,0). Šev E–C 0,222, E–S 0,215, C–S 0,172. `ch` se chová jako `ee` nebo `e`; `sh` jako `ee` nebo `e` s něčím navíc, co se jako `y` nepíše a co táhne slovo k začátku řádku.
+**Výsledek:** `ch` → `ee` dvojče u 253 typů z 2412 (3762 výskytů z 9186), `ch` → `e` 394 (3889), `eee` 75, `eye` 0; `sh` → `eye` 0 z 1072 (`eye` se nepíše), `sh` → `ee` 156 (1786 z 3934), `sh` → `e` 233 (1915), `se` 8 (436), `ey` 11, `ye` 3. Místo v řádku E 0,489 (z −2,8), C 0,506 (z +1,2), S 0,431 (z −9,0). Šev E–C 0,222, E–S 0,215, C–S 0,172. `ch` se chová jako `ee` nebo `e`; `sh` jako `ee` nebo `e` s něčím navíc, co se jako `y` nepíše a co táhne slovo k začátku řádku. Co je v lavici `sh` vepsané (RemoteFox: vypadá jako `y`, možná `a` nebo `n`), z textu nejde určit: dvojčata `e X e` má jen `s` (79) a `d` (16), chováním se žádný glyf k `sh`-slovům nepřibližuje (místo v řádku nejblíž `e` 0,489 a `k` 0,497 proti 0,433; šev nejblíž `d` 0,146 a `y` 0,150). Kudrlinka je značka s vlastním účinkem, ne psaný glyf.
 
 **Soubory:** `scripts/benches_as_e.py`, `data/benches_as_e_run.txt`, FAKTA I107
 
