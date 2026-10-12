@@ -10,6 +10,8 @@ Hotové věci jsou hned níž.
 
 ## 12. 10. 2026
 
+- **Nová stránka [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md):** celý pracovní obraz šifry pro RemoteFox (axiomy, co stroj po řádku dělá, klíč a obsah ve slově, čtení znaků, co padlo, kde to stojí).
+- **Obsah slov má v pořadí po řádku malou stavbu nad šev i drift:** jádro jako číslo (smyčky × počet `e`) 0,04 až 0,05 bitu mezi sousedy ve všech rukách, drží do čtyř slov; řádek má vlastní barvu (rozptyl smyček mezi řádky z +7). Něco se nastavuje po řádcích, něco drží uvnitř řádku. → `scripts/content_sequence_mi.py`, `scripts/content_distance_profile.py`, `docs/FAKTA.md` I110
 - **Nevázaná část slova nenese jazyk jako jedno písmeno na slovo:** proudy posledních glyfů, koncovek, počtu `e` i jádra mají po nejlepší záměně stejné bity jako přeházené, ve všech rukách i po skupinách řádků. → `scripts/content_stream_climb.py`, `docs/FAKTA.md` I108
 - **Lamač jako součin funkcí (7040 hypotéz: řada jako abeceda × start × směr × otáčení × jednotka × čtení) f66r ani ruku 1 nečte;** nejlepší jsou statické a jen z koncovek, salát. Kontrola zasazený klíč najde. → `scripts/wheel_brute.py`, `docs/FAKTA.md` I109
 - **Lavice jako běhy `e`:** `ch` → `ee`/`e` má dvojče u 41–42 % výskytů, `sh` → `eye` nikdy (`eye` se v knize nepíše), `sh` → `ee`/`e` 45–49 %; slova se `sh` stojí v řádku vpředu. Měření k lavicím a vysokému v lavici modře nahoře na stránce abecedy. → `scripts/benches_as_e.py`, `docs/FAKTA.md` I107, `remotefox_abeceda.md`

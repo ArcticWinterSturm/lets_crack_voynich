@@ -4999,3 +4999,7 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 - 16 proudů (poslední glyf, koncovka, počet e, jádro × ruky): bity po záměně = přeházené; skupiny podle prvního znaku totéž → I108
 - lamač 7040 hypotéz nad f66r a rukou 1: špička statická, jen koncovky, 3,8 bitu, salát; kontrola 4. z 5280 → I109
 - VPS: OOM při čtyřech procesech navíc zabil syncthing, commafeed a tmux (nahodily se jen první dva); od teď nejvýš dva procesy, nice 19
+
+### Stavba obsahu v pořadí po řádku (`content_sequence_mi.py`, `content_distance_profile.py`; voynich-fa, 12. 10. 2026 noc)
+- nad nulou držící šev i místo: smyčky × e 0,042/0,038/0,050 (ruky 1/2/3), koncovka 0,029/0,051/0,038, vzdálenost 2 0,02–0,03
+- profil ruky 1 plochý do 4 slov; rozptyl smyček mezi řádky 0,188 / 0,140 (z +7) → I110; stránka remotefox_sifra_zjisteni.md
