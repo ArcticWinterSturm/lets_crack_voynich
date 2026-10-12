@@ -17,7 +17,8 @@ lines.GLYPHS, words with `?` dropped.
 Prediction before measuring: the space has the lowest bits; of the glyphs, `y` and `n` at word ends might come
 near it (they end words anyway), a glyph inside words with bits near the space would be new.
 
-Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/hidden_space.py > hidden_space_run.txt
+Run from data/ (an optional argument is another transliteration, e.g. ZL3b-n_normalized.txt with the signs that are no
+signs replaced): PYTHONPATH=../scripts uv run --project .. python ../scripts/hidden_space.py > hidden_space_run.txt
 """
 
 from __future__ import annotations
@@ -30,6 +31,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from label_pages import read as read_pages  # noqa: E402
+
+SOURCE = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("ZL3b-n.txt")
 from lines import GLYPHS  # noqa: E402
 
 DRAWS = 30
@@ -39,7 +42,7 @@ SPACE = "_"
 
 def streams_by_hand() -> dict:
     by_hand: dict = defaultdict(list)
-    for page in read_pages().values():
+    for page in read_pages(SOURCE).values():
         if page.name == "f57v":
             continue
         for line in page.lines:

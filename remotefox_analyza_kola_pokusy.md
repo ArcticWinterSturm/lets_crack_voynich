@@ -1523,6 +1523,8 @@ RemoteFox 12. 10.: stav = (čtvrtina řádku, poslední znak slova před); dva t
 
 **Výsledek:** (1) **opakovaná slova se stavu drží, ale skoro jen švem:** všechny ruky celý stav 0,193 proti nule 0,172 (z +11,6), jen konec slova před 0,464 proti 0,420 (z +16,4), jen čtvrtina 0,385 proti 0,371 (z +6,9). Stejné slovo má stejný začátek a ten vybírá konec slova před; čtvrtina přidá málo. (2) **Klíč je začátek a vysoký znak, obsah spíš konec:** bity s koncem slova před: první glyf 0,194, začátek 0,081, první glyf jádra 0,076, délka 0,051, smyčka 0,037, koncovka 0,023, poslední glyf 0,009, počet `e` 0,006; s místem v řádku: první glyf 0,016, první glyf jádra 0,014, koncovka 0,007, začátek 0,006, smyčka 0,005, počet `e` 0,004, poslední glyf 0,003, délka 0,0005. Nejmíň vázané jsou poslední glyf, počet `e` a koncovka; délka slova jde se švem (0,05), ne s místem.
 
+Nad přepisem bez znaků, které znaky nejsou (`data/ZL3b-n_normalized.txt`, [Abeceda](remotefox_abeceda.md)), totéž na tři desetinná místa (`data/state_key_content_normalized_run.txt`).
+
 **Soubory:** `scripts/state_key_content.py`, `data/state_key_content_run.txt`, FAKTA I103
 
 ### Říká znak před řádkem na f49v, f76r a f66r něco o celém řádku?
@@ -1538,6 +1540,8 @@ Po solveru, který z prvního slova nic nečetl: řádky se stejným znakem prot
 RemoteFox 12. 10.: znak na kole, který se nikdy nepíše, by mohla být mezera; pak by viditelné mezery byly kroky stroje a hranice slov plaintextu ležely uvnitř psaných slov. Pro každý glyf g (a pro viditelnou mezeru jako glyf) kolik bitů dostane glyf za g od glyfu před g, minus nula s přeházenými glyfy za g (30×), a jaký podíl entropie glyfu za g to je (glyf, po kterém jde skoro vždycky totéž, jako `n`, `q`, `ii`, nemá co předpovídat a vypadne). Přes skutečnou hranici má být paměť krátká. Předpověď: mezera nejníž. Ruky 1, 2, 3 a všechny.
 
 **Výsledek:** **předpověď nevyšla: vysoké znaky a lavice přerušují paměť víc než mezera.** Všechny ruky: přes mezeru si glyf za ní drží 5,8 % své entropie (0,20 bitu, to je šev); přes `a` 2,2 %, `sh` 3,4 %, `t` 3,7 %, `k` 4,3 %, `p` 5,4 %, `ch` 5,6 %, a to jsou časté glyfy (`a` ve 35 % slov, `ch` 28 %, `k` 26 %). Naopak `o`, `d`, `y`, `s`, `e` paměť nesou (10 až 37 %). V každé ruce zvlášť jsou `a`, `sh`, `t`, `k` pod mezerou, `ch` v rukách 2 a 3. Čtení: co stojí před vysokým znakem a co za ním, je skoro nezávislé, víc než přes mezeru; jestli je to skrytá hranice, nebo jen stavba slova (začátek, jádro, koncovka volené zvlášť), tahle míra nerozliší.
+
+Nad přepisem bez znaků, které znaky nejsou, totéž: `t` 2,1 %, `a` 2,2 %, `k` 3,1 %, `sh` 3,5 %, `p` 5,2 %, `ch` 5,7 %, mezera 5,8 % (`data/hidden_space_normalized_run.txt`).
 
 **Soubory:** `scripts/hidden_space.py`, `data/hidden_space_run.txt`, FAKTA I105
 
