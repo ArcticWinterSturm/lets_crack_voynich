@@ -4985,3 +4985,6 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 - opakovaná slova: celý stav 0,193/0,172, jen šev 0,464/0,420, jen čtvrtina 0,385/0,371 → skoro jen šev
 - bity rysů se švem: první glyf 0,19, začátek 0,08, délka 0,05, smyčka 0,04, koncovka 0,02, poslední glyf 0,01, počet e 0,006; s místem do 0,016 → I103
 - znak před řádkem proti profilu řádku na f49v/f76r/f66r: nic → I104; solver I100 přepočítán (parts chce tuple), stejný obraz
+
+### Glyf jako mezera (`hidden_space.py`; voynich-fa, 12. 10. 2026 večer)
+- podíl entropie glyfu za g vysvětlený glyfem před g: mezera 0,058; a 0,022, sh 0,034, t 0,037, k 0,043, p 0,054, ch 0,056; o/d/y/s/e 0,10–0,37 → I105

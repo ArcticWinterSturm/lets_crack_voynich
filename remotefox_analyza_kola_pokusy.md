@@ -1533,6 +1533,14 @@ Po solveru, který z prvního slova nic nečetl: řádky se stejným znakem prot
 
 **Soubory:** `scripts/leaf_sign_line.py`, `data/leaf_sign_line_run.txt`, FAKTA I104
 
+### Chová se některý glyf jako mezera?
+
+RemoteFox 12. 10.: znak na kole, který se nikdy nepíše, by mohla být mezera; pak by viditelné mezery byly kroky stroje a hranice slov plaintextu ležely uvnitř psaných slov. Pro každý glyf g (a pro viditelnou mezeru jako glyf) kolik bitů dostane glyf za g od glyfu před g, minus nula s přeházenými glyfy za g (30×), a jaký podíl entropie glyfu za g to je (glyf, po kterém jde skoro vždycky totéž, jako `n`, `q`, `ii`, nemá co předpovídat a vypadne). Přes skutečnou hranici má být paměť krátká. Předpověď: mezera nejníž. Ruky 1, 2, 3 a všechny.
+
+**Výsledek:** **předpověď nevyšla: vysoké znaky a lavice přerušují paměť víc než mezera.** Všechny ruky: přes mezeru si glyf za ní drží 5,8 % své entropie (0,20 bitu, to je šev); přes `a` 2,2 %, `sh` 3,4 %, `t` 3,7 %, `k` 4,3 %, `p` 5,4 %, `ch` 5,6 %, a to jsou časté glyfy (`a` ve 35 % slov, `ch` 28 %, `k` 26 %). Naopak `o`, `d`, `y`, `s`, `e` paměť nesou (10 až 37 %). V každé ruce zvlášť jsou `a`, `sh`, `t`, `k` pod mezerou, `ch` v rukách 2 a 3. Čtení: co stojí před vysokým znakem a co za ním, je skoro nezávislé, víc než přes mezeru; jestli je to skrytá hranice, nebo jen stavba slova (začátek, jádro, koncovka volené zvlášť), tahle míra nerozliší.
+
+**Soubory:** `scripts/hidden_space.py`, `data/hidden_space_run.txt`, FAKTA I105
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
