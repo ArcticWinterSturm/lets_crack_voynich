@@ -4964,3 +4964,7 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 ### Slova prstenců kola proti deseti jazykům (`f66r_wheel_languages.py`; voynich-fa, 12. 10. 2026)
 - pět sad, čtyři čtení znaků, nula 10 sad slov knihy stejných délek v glyfech
 - prstence 3 a 4 se středem: 0 z 80; prstenec 1 druhá půlka 11–13 ze 14 v 7 jazycích, nula 2–8/10 → I98
+
+### Písmeno navíc na začátku řádku proti švu (`line_start_seam.py`; voynich-fa, 12. 10. 2026 odpoledne)
+- šev naučený uvnitř řádků, testovaný na (písmeno navíc, první glyf základu): A 0,24 bitu, B 0,36; nula −0,11 / −0,09; strop 0,51 / 0,62
+- stejný směr (s→a/o, o→l, d→a), ostřejší, po písmenu navíc nikdy q; f49v −0,13 (20), f76r 0,08 (9) → I99

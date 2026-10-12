@@ -692,6 +692,10 @@ Opakování téhož slova na stránce se počítá pokaždé, takže f68v1 stoj�
 
 ![Střed kola na f57v: růžice, čtyři postavy a osm nápisů](images/teorie/f57v_stred_sken.jpg)
 
+> !! **RemoteFox, čtení rukou (12. 10. 2026 odpoledne):** Postava ve čtvrtině 1 ukazuje do čtvrtin 2 a 4. Postava ve čtvrtině 2 ukazuje do středu, tedy nejspíš do čtvrtiny 4; v ruce drží něco kulatého, možná jablko, možná šifrovací kruh. Postava ve čtvrtině 3 ukazuje zcela určitě do čtvrtiny 4, možná i do 2 nebo na střed. Postava ve čtvrtině 4 ukazuje jednoznačně jen do čtvrtiny 3. Obrázek nemá jednoznačný výklad, tohle je čtení očima.
+>
+> Jako graf: 1 → 2, 4; 2 → 4; 3 → 4 (snad 2); 4 → 3. Do čtvrtiny 1 neukazuje nikdo a všechny cesty se sbíhají do 4, odkud vede jen zpět do 3. Čtvrtina 1 je tedy jen začátek a dvojice 3 ↔ 4 konec. To je tvar, který má text po řádku ([čtvrtina po řádku](remotefox_analyza_kola_pokusy.md#jde-ctvrtina-kola-po-radku-dopredu), I95): slova s `e` (čtvrtina za čarou začátku) u začátku řádku, slova s `a` u konce, a s novým řádkem znovu od začátku.
+
 ### Čtyři čtvrtiny a čára na začátku
 
 ![Kolo na f57v rozdělené na čtyři čtvrtiny řady sedmnácti](images/teorie/f57v_kolo_ctvrtiny.jpg)
@@ -817,6 +821,30 @@ Krátké slovo je tu položka o dvou a více znacích, která na kole stojí i s
 - **Meze.** Poloha podbarvené části uvnitř slova je odhad úměrný pořadí znaků, ne měření inkoustu. Čára vede jen k nejbližšímu samostatnému výskytu; kde jdou dvě čáry téže barvy skoro stejným směrem, překrývají se. `ar` v prvním prstenci čtu jako značku. Proti náhodě nic z toho změřené není: `ar` je v celém rukopisu běžná koncovka a běžné slovo.
 
 Rozdělení kola na čtyři čtvrtiny a čára nakreslená na začátku jsou [u středu](#ctyri-ctvrtiny-a-cara-na-zacatku); hranice čtvrtin se v oddílech níž berou odtamtud.
+
+### Ruce a pohledy postav
+
+> !! **RemoteFox, čtení očima (12. 10. 2026 odpoledne), nejisté:** obrázek nemá jednoznačný výklad, perspektiva je divná. Ruce nejspíš neukazují na čtvrtiny, ale na to, co drží postava ve čtvrtině 2 v ruce: něco kulatého, možná jablko, možná šifrovací kruh.
+
+Kam ukazují ruce:
+
+| postava ve čtvrtině | ukazuje |
+|---|---|
+| 1 | do 2 a do 4 |
+| 2 | do středu, tedy asi do 4; v ruce drží něco kulatého |
+| 3 | zcela určitě do 4; možná do 2, možná na střed (= do 1) |
+| 4 | jednoznačně jen do 3 |
+
+Kam se postavy dívají:
+
+| postava ve čtvrtině | dívá se |
+|---|---|
+| 1 | není vidět; do 2 nebo do 3 |
+| 2 | rozhodně na 3 |
+| 3 | rozhodně na 4 |
+| 4 | na 3 |
+
+Pohledy dávají řetěz 1 → 2 → 3 → 4 → 3: po čtvrtinách dopředu a na konci mezi 3 a 4. Ruce do středu sedí s paprsky nápisů (2 → 4 `aralarar`, 3 → 1 `okeely`). Obojí jde do prostoru teorií kroku jako další sady skoků vedle grafu z nápisů ([zápisy pokusů](remotefox_analyza_kola_pokusy.md)).
 
 ### Čáry ze středu skrz nápisy
 

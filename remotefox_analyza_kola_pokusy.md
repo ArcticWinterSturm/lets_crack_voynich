@@ -1485,6 +1485,14 @@ RemoteFox (12. 10. odpoledne): slova na prstencích můžou být šifrovací slo
 
 **Soubory:** `scripts/f57v_centre_languages.py`, `data/f57v_centre_languages_run.txt`, `data/f66r_wheel_languages_ofr_run.txt`, FAKTA I97
 
+### Je písmeno navíc na začátku řádku totéž co poslední znak slova před?
+
+RemoteFox 12. 10.: na f49v a f76r je znak před řádkem napsaný zvlášť, v textu je přilepený na první slovo, a je tam proto, aby bylo čím nastavit kolo. Když ano, má o prvním znaku základu říkat totéž, co poslední znak slova před říká o slovu dalším uvnitř řádku. Tabulka švu (poslední glyf → první glyf dalšího slova, uvnitř řádků) naučená na textu a vyzkoušená na dvojicích (písmeno navíc, první glyf základu); bity ušetřené na dvojici (`part_attention.gain`). Stropy: tabulka z půlky dvojic navíc na druhé půlce, šev z půlky na půlce. Nula: písmena navíc přeházená, 200×. Po jazycích A a B. Totéž pro výslovné znaky f49v (20 dvojic) a f76r (9).
+
+**Výsledek:** **zčásti.** Šev na dvojicích navíc ušetří 0,24 bitu (A) a 0,36 (B), nula −0,11 a −0,09, strop z písmen navíc samých 0,51 a 0,62. Směr je stejný (po `s` přijde `a` nebo `o`, po `o` `l`, po `d` v B `a`), ale tabulka navíc je ostřejší a **po písmenu navíc nikdy nestojí `q`** (šev po `-y` dává `q` v 33 %, navíc `y` v 0 %; `y` navíc stojí před `ch`, `k`, `t`). Obráceně šev z písmen navíc předpovědět nejde (−0,32 a −1,21). Na f49v znak před řádkem první znak řádku nepředpovídá vůbec (−0,13, nula −0,12; 20 dvojic), na f76r slabě (0,08, nula −0,6; 9 dvojic). Sloupec f66r se takhle spárovat nedá (znaky 16 až 40 nestojí po jednom před řádky).
+
+**Soubory:** `scripts/line_start_seam.py`, `data/line_start_seam_run.txt`, FAKTA I99
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
