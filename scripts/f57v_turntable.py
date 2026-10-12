@@ -280,8 +280,8 @@ PAGE = """<!doctype html>
 </style>
 </head>
 <body>
-<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky: „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Značka „↕“ u kolečka na konci čáry ji protáhne přes střed na druhou stranu (a zase zkrátí). Čar může být víc, chytí se ta, jejíž konec je myši nejblíž; sbalená tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
-<p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> ve třetím prstenci, <code>c</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
+<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky; třetí a čtvrtý prstenec a střed jsou spojené a točí se spolu jako vnitřní kolo. „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Značka „↕“ u kolečka na konci čáry ji protáhne přes střed na druhou stranu (a zase zkrátí). Čar může být víc, chytí se ta, jejíž konec je myši nejblíž; sbalená tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
+<p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> a <code>chety</code> ve třetím prstenci, <code>e</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
 <p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label> &nbsp; <label><input id="quartered" type="checkbox" checked> čtvrtiny řady (čárkovaně)</label></p>
 <p>myš: <select id="mouse"><option value="turn">točí prstenci a čarami</option><option value="sheet">kreslí, kresba stojí</option><option value="ring">kreslí na prstenec, kresba se točí s ním</option></select>
  barva: <input id="ink" type="color" value="#0a7a2f"> <button id="undo">poslední tah zpět</button> <button id="wipe">smazat kresbu</button>
@@ -327,6 +327,8 @@ const turn = Object.fromEntries(Object.keys(names).map(key => [key, 0]));
 const inks = ["#c80000", "#0a7a2f", "#d07a00", "#00808a", "#8a2be2", "#444444"];
 const kept = JSON.parse(localStorage.getItem("f57v_kolo") || "{}");
 Object.assign(turn, kept.turn);
+const inner = ["prstenec3", "prstenec4", "stred"];
+for (const key of inner) turn[key] = turn.prstenec3;
 const rays = kept.rays || [305];
 const across = kept.across || rays.map(() => false);
 const strokes = kept.strokes || [];
@@ -358,7 +360,8 @@ document.getElementById("sample").innerHTML = "<option value=''>(vlastní)</opti
 
 function carried(key) {
   const order = Object.keys(names);
-  return document.getElementById("stacked").checked ? order.slice(order.indexOf(key)) : [key];
+  const taken = document.getElementById("stacked").checked ? order.slice(order.indexOf(key)) : [key];
+  return taken.some(name => inner.includes(name)) ? [...new Set([...taken, ...inner])] : taken;
 }
 
 function draw() {
