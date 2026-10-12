@@ -13,6 +13,8 @@ gallows is `e` + gallows + `e`, B behaves like E where E and G differ; if it is 
 3. The drift of I96: the share of two loops (`t`, `p`) among the gallows by the place in the line, for bare
    gallows (`k`,`f` against `t`,`p`) and for bench gallows (`ckh`,`cfh` against `cth`,`cph`): first three places
    against places 6..8, lines of 9+ words. A gallows drifts; an `e` does not.
+4. The order (see expansions): `ckh` spelled out as `eke`, `eek`, `kee`, `ke`, `ek`, `k` and whether the
+   spelled-out word is a written word of the book.
 Null for 1 and 2: the words of every line shuffled, DRAWS draws (place) / the groups' labels permuted (seam).
 Hands 1, 2, 3 and all; label_pages, as written.
 
@@ -161,3 +163,51 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+def expansions() -> None:
+    """
+    4. The order: `ckh` spelled out as `eke`, `eek`, `kee`, `ke`, `ek` or bare `k` in every word that has a bench
+    gallows; how many of the spelled-out words are written words of the book (types and tokens), with and
+    without the bench `ch` spelled out as `ee`. The writing seldom puts `e` before a gallows, so `eke` cannot
+    be found this way; what the count says is how the bench gallows relates to the bare gallows.
+    """
+    words: Counter = Counter()
+    for page in read_pages().values():
+        if page.name == "f57v":
+            continue
+        for line in page.lines:
+            if line.kind.startswith("P"):
+                for w in line.words:
+                    s = "".join(w)
+                    if "?" not in s:
+                        words[s] += 1
+    letter = {"ckh": "k", "cth": "t", "cph": "p", "cfh": "f"}
+    bwords = {w: c for w, c in words.items() if any(b in GLYPHS.findall(w) for b in letter)}
+
+    def expand(w: str, order: str, ch_as_ee: bool) -> str:
+        out = []
+        for g in GLYPHS.findall(w):
+            if g in letter:
+                k = letter[g]
+                out.append({"eke": "e" + k + "e", "eek": "ee" + k, "kee": k + "ee", "ek": "e" + k, "ke": k + "e", "k": k}[order])
+            elif ch_as_ee and g == "ch":
+                out.append("ee")
+            else:
+                out.append(g)
+        return "".join(out)
+
+    print(f"== 4. rozepsání vysokého v lavici: {len(bwords)} typů slov, {sum(bwords.values())} výskytů; kolik rozepsaných slov je psané slovo knihy")
+    for ch_as_ee in (False, True):
+        lex = Counter()
+        for w, c in words.items():
+            lex["".join("ee" if g == "ch" else g for g in GLYPHS.findall(w)) if ch_as_ee else w] += c
+        print(f"   ch rozepsané jako ee: {ch_as_ee}")
+        for order in ("eke", "eek", "kee", "ek", "ke", "k"):
+            types = sum(1 for w in bwords if expand(w, order, ch_as_ee) in lex)
+            tokens = sum(c for w, c in bwords.items() if expand(w, order, ch_as_ee) in lex)
+            print(f"      {order:<4} typů {types:3d}/{len(bwords)}, výskytů {tokens:4d}/{sum(bwords.values())}")
+
+
+if __name__ == "__main__":
+    expansions()

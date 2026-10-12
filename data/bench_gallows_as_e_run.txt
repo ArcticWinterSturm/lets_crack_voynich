@@ -20,3 +20,18 @@
    ruka all holý      dvě smyčky: místa 1..3 0.30 (n 2932), místa 6..8 0.42 (n 3122)
    ruka all v lavici  dvě smyčky: místa 1..3 0.42 (n 370), místa 6..8 0.53 (n 335)
 
+== 4. rozepsání vysokého v lavici: 605 typů slov, 2001 výskytů; kolik rozepsaných slov je psané slovo knihy
+   ch rozepsané jako ee: False
+      eke  typů  41/605, výskytů  648/2001
+      eek  typů  26/605, výskytů  440/2001
+      kee  typů 113/605, výskytů 1082/2001
+      ek   typů  87/605, výskytů  908/2001
+      ke   typů 162/605, výskytů 1245/2001
+      k    typů 241/605, výskytů 1494/2001
+   ch rozepsané jako ee: True
+      eke  typů  56/605, výskytů  695/2001
+      eek  typů  73/605, výskytů  953/2001
+      kee  typů 237/605, výskytů 1499/2001
+      ek   typů  91/605, výskytů  913/2001
+      ke   typů 206/605, výskytů 1339/2001
+      k    typů 245/605, výskytů 1499/2001
