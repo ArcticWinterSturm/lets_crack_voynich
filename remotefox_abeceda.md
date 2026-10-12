@@ -48,6 +48,8 @@ Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaž
 
 Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 
+**Přepis bez těch znaků** je `data/ZL3b-n_normalized.txt`: kopie přepisu ve stejném formátu, kde stojí `m` místo `g` (168krát), `e` místo holého `h` (295krát), holého `c` (192krát) a `I` (jednou), `in` místo `b` (15krát), `an` místo `u` (9krát), `d` místo `j` (23krát) a `?` místo `z` (9krát). Každé `j` je v něm `d`; která z nich jsou `l`, označené není. → `scripts/normalized_transliteration.py`, `data/normalized_transliteration_run.txt`
+
 ## `a`
 
 - **Na kole jako písmeno není.** V řadě sedmnácti nestojí, ve čtvrtém prstenci jen uvnitř `aiin` a `ar`, v prvním jednou jako značka těsně před `r` (nejspíš `ar` psané zvlášť). Rámeček [na tabulce chybí `a`](#co-stejny-krok-rika-o-zbytku-pisma).

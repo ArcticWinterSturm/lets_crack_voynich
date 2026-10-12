@@ -1,0 +1,11 @@
+written: ZL3b-n_normalized.txt, 8510 lines
+swap      times  words it touched most often
+g  -> m     168  g 53, og 3, cheog 2, chog 2, dg 2, cheg 2, dchog 2, dag 2
+h  -> e     295  h 43, ikh 36, ckhh 28, cthh 27, ith 25, oh 13, cphh 10, i'h 9
+c  -> e     192  c 46, ck 26, ct 18, cto 10, c'y 8, cty 8, co 7, cp 6
+I  -> e       1  I 1
+b  -> in     15  cheeb 3, eeb 2, oleeeb 1, oteeeb 1, choteeeb 1, okshodeeeb 1, oeeeb 1, cheeeb 1
+u  -> an      9  du 2, tu 1, chkcheeu 1, eoedu 1, u 1, dareu 1, chckhodu 1, teedu 1
+j  -> d      23  j 12, olchaj 1, jajy 1, cthoj 1, chetejy 1, jeiii 1, ajy 1, ofdaj 1
+z  -> ?       9  zepchy 1, tazain 1, okozy 1, otaza 1, zar 1, otakaizan 1, chz 1, olz 1
+left of the swapped signs in the written file: none
