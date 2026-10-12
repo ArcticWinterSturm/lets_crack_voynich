@@ -1,0 +1,23 @@
+== 1. dvojčata: slovo s lavicí rozepsané, a zda rozepsané slovo v knize je
+   ch: 2412 typů, 9186 výskytů (bez slov s vysokým v lavici)
+      ch→ee   typů  253/2412, výskytů  3762/9186   chedy→eeedy chol→eeol chey→eeey chor→eeor cheey→eeeey*
+      ch→e    typů  394/2412, výskytů  3889/9186   chedy→eedy chol→eol* chey→eey chor→eor* cheey→eeey
+      ch→eee  typů   75/2412, výskytů  1072/9186   chedy→eeeedy* chol→eeeol* chey→eeeey* chor→eeeor* cheey→eeeeey*
+      ch→eye  typů    0/2412, výskytů     0/9186   chedy→eyeedy* chol→eyeol* chey→eyeey* chor→eyeor* cheey→eyeeey*
+   sh: 1072 typů, 3934 výskytů (bez slov s vysokým v lavici)
+      sh→eye  typů    0/1072, výskytů     0/3934   shedy→eyeedy* shey→eyeey* shol→eyeol* sheey→eyeeey* sho→eyeo*
+      sh→ee   typů  156/1072, výskytů  1786/3934   shedy→eeedy shey→eeey shol→eeol sheey→eeeey* sho→eeo
+      sh→ey   typů   11/1072, výskytů    28/3934   shedy→eyedy* shey→eyey* shol→eyol* sheey→eyeey* sho→eyo*
+      sh→ye   typů    3/1072, výskytů   101/3934   shedy→yeedy* shey→yeey* shol→yeol* sheey→yeeey* sho→yeo*
+      sh→se   typů    8/1072, výskytů   436/3934   shedy→seedy* shey→seey shol→seol* sheey→seeey sho→seo*
+      sh→e    typů  233/1072, výskytů  1915/3934   shedy→eedy shey→eey shol→eol* sheey→eeey sho→eo*
+
+== 2. místo v řádku: E = e bez lavic, C = ch bez e a sh, S = sh bez e a ch; nula = přeházené řádky
+   E: 0.489 (nula 0.500, z -2.8; n 4128)
+   C: 0.506 (nula 0.501, z +1.2; n 3087)
+   S: 0.431 (nula 0.502, z -9.0; n 959)
+
+== 3. první glyf slova za slovem: E–C 0.222, E–S 0.215, C–S 0.172
+   za E: q:0.24 o:0.22 ch:0.15 l:0.08 d:0.07 sh:0.07
+   za C: ch:0.20 o:0.18 d:0.13 q:0.11 sh:0.08 k:0.05
+   za S: q:0.19 o:0.16 sh:0.14 ch:0.13 d:0.10 k:0.07

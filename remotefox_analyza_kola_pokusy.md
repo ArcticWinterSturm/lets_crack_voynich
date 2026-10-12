@@ -1553,6 +1553,14 @@ RemoteFox 12. 10.: holé `c` neexistuje, je to `e`, kterému ruka protáhla hlav
 
 **Soubory:** `scripts/bench_gallows_as_e.py`, `data/bench_gallows_as_e_run.txt`, FAKTA I106
 
+### Jsou lavice `ch` a `sh` běhy `e`?
+
+Totéž co u vysokého znaku v lavici: dvojčata (slovo s lavicí rozepsané, `ch` → `ee`, `e`, `eee`, `eye`; `sh` → `eye`, `ee`, `ey`, `ye`, `se`, `e`, a zda rozepsané slovo v knize je), místo v řádku a šev za slovem pro E (`e` bez lavic), C (`ch` bez `e` a `sh`), S (`sh` bez `e` a `ch`).
+
+**Výsledek:** `ch` → `ee` dvojče u 253 typů z 2412 (3762 výskytů z 9186), `ch` → `e` 394 (3889), `eee` 75, `eye` 0; `sh` → `eye` 0 z 1072 (`eye` se nepíše), `sh` → `ee` 156 (1786 z 3934), `sh` → `e` 233 (1915), `se` 8 (436), `ey` 11, `ye` 3. Místo v řádku E 0,489 (z −2,8), C 0,506 (z +1,2), S 0,431 (z −9,0). Šev E–C 0,222, E–S 0,215, C–S 0,172. `ch` se chová jako `ee` nebo `e`; `sh` jako `ee` nebo `e` s něčím navíc, co se jako `y` nepíše a co táhne slovo k začátku řádku.
+
+**Soubory:** `scripts/benches_as_e.py`, `data/benches_as_e_run.txt`, FAKTA I107
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.

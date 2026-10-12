@@ -4991,3 +4991,6 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 
 ### Vysoký znak v lavici jako e + vysoký + e (`bench_gallows_as_e.py`; voynich-fa, 12. 10. 2026 večer)
 - místo v řádku E 0,459, G 0,532, B 0,489; šev B–E 0,22 = B–G 0,22; drift v lavici 0,42 → 0,53 jako holý 0,30 → 0,42 → I106
+
+### Lavice jako běhy e (`benches_as_e.py`; voynich-fa, 12. 10. 2026 večer)
+- dvojčata: ch→ee 253/2412 typů, ch→e 394; sh→eye 0, sh→ee 156/1072, sh→e 233; místo E 0,489, C 0,506, S 0,431 (z −9) → I107; modrý blok na abecedě
