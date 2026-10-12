@@ -133,7 +133,7 @@ def feature(word: str, which: str) -> str | None:
         return g[0]
     if which == "poslední glyf":
         return g[-1]
-    start, core, ending = parts(word)
+    start, core, ending = parts(tuple(g))
     if which == "začátek":
         return start if start != "-" else None
     if which == "koncovka":

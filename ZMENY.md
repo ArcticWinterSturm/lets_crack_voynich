@@ -10,6 +10,9 @@ Hotové věci jsou hned níž.
 
 ## 12. 10. 2026
 
+- **Opakovaná slova se stavu drží skoro jen švem; klíčem slova je začátek a vysoký znak, nejmíň vázané jsou poslední glyf, počet `e` a koncovka** (kandidáti na obsah). → `scripts/state_key_content.py`, `docs/FAKTA.md` I103
+- **Znak před řádkem na f49v, f76r a f66r neříká nic ani o celém řádku.** → `scripts/leaf_sign_line.py`, `docs/FAKTA.md` I104
+- Solver nastavení (I100) přepočítán s opravenými rysy (`word_parts.parts` chce tuple glyfů), obraz stejný.
 - **Žádný text stranou není jazyk přepsaný znak za písmeno:** 126 kruhů, paprsků, popisků, f66r a f57v, 20 jazyků, žíhání záměny s trigramy a slovník jako rozhodčí; rozdíl proti přeházené jednotce medián 0,20, nad 300 glyfů do 0,29, kontrola 0,42; vítězí největší slovník. → `scripts/substitution_climb.py`, `data/substitution_climb_run.txt`, `docs/FAKTA.md` I102
 - **Graf středu není krokem po řádku:** druhy skoků mezi třídami slov jako v nule; třída slova před nepřidá o začátku slova nic nad šev (slovo je výstup stavu, ne přechodu); posun `k` → `t` jde s místem v řádku, ne s během třídy, při změně třídy se nenuluje. → `scripts/quarter_graph_walk.py`, `data/quarter_graph_walk_run.txt`, `docs/FAKTA.md` I101
 - **Solver teorií nastavení nad páry (znak, slovo vedle): nic.** 825 teorií (kde A, proti čemu B, co se čte, geometrie, rys slova) nad f49v, f76r, f66r, kolem a knihou; listy náhoda (z do +3,2), kniha z +12 jen z tabulky písmene navíc, proti přeházenému kolu z do +3. Kontrola zasazenou teorii vrátí. → `scripts/wheel_pair_solver.py`, `data/wheel_pair_solver_run.txt`, `docs/FAKTA.md` I100

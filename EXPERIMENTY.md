@@ -577,6 +577,8 @@ Všechny zápisy (k 8. 10. je jich 64) o kole na f57v, o sloupcích jednotlivýc
 - [Vyrábí některé nastavení kola podle znaku slovo vedle něj?](remotefox_analyza_kola_pokusy.md#vyrabi-nektere-nastaveni-kola-podle-znaku-slovo-vedle-nej): ne, 825 teorií, listy náhoda, kniha jen tabulka písmene navíc (I100).
 - [Je přechodový graf středu krokem stroje, a je slovo výstup přechodu, nebo stavu?](remotefox_analyza_kola_pokusy.md#je-prechodovy-graf-stredu-krokem-stroje-a-je-slovo-vystup-prechodu-nebo-stavu): ne; Moore + šev, posun jde s řádkem (I101).
 - [Je některý text stranou jen jazyk přepsaný znak za písmeno, bez šifry?](remotefox_analyza_kola_pokusy.md#je-nektery-text-stranou-jen-jazyk-prepsany-znak-za-pismeno-bez-sifry): ne, 126 jednotek, 20 jazyků (I102).
+- [Drží se opakovaná slova stavu, a které rysy slova jsou klíč a které obsah?](remotefox_analyza_kola_pokusy.md#drzi-se-opakovana-slova-stavu-a-ktere-rysy-slova-jsou-klic-a-ktere-obsah): skoro jen švem; klíč začátek a vysoký znak, obsah spíš konec (I103).
+- [Říká znak před řádkem na f49v, f76r a f66r něco o celém řádku?](remotefox_analyza_kola_pokusy.md#rika-znak-pred-radkem-na-f49v-f76r-a-f66r-neco-o-celem-radku): ne (I104).
 
 - [Stojí znak `v` jinde než na kole?](remotefox_analyza_kola_pokusy.md#stoji-znak-v-jinde-nez-na-kole): skoro ne, 14 z 15 výskytů je na f57v; bez kontroly.
 - [Je na začátku prstenců nakreslená čára, a kde leží hranice čtvrtin?](remotefox_analyza_kola_pokusy.md#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin): ano, tři tahy na jedné přímce mimo střed; odečteno okem.

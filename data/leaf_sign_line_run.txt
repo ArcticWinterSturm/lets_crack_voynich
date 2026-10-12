@@ -1,0 +1,18 @@
+== f49v: 20 řádků se znakem; znaky {'f': 1, 'o': 3, 'r': 1, 'y': 5, 'e': 4, 'k': 2, 's': 1, 'p': 2, 'd': 1}; dvojic se stejným znakem 21
+   první glyfy        mezi − uvnitř +0.073  nula -0.003 ± 0.053  z +1.4  p 0.097
+   koncovky           mezi − uvnitř +0.083  nula -0.001 ± 0.044  z +1.9  p 0.028
+   podíl slov s e     mezi − uvnitř +0.081  nula -0.002 ± 0.035  z +2.4  p 0.014
+   podíl t mezi k/t   mezi − uvnitř -0.010  nula +0.003 ± 0.086  z -0.1  p 0.519
+
+== f76r: 9 řádků se znakem; znaky {'s': 3, 'd': 1, 'q': 1, 'o': 1, 'l': 1, 'k': 1, 'r': 1}; dvojic se stejným znakem 3
+   první glyfy        mezi − uvnitř +0.006  nula -0.004 ± 0.079  z +0.1  p 0.440
+   koncovky           mezi − uvnitř -0.113  nula +0.006 ± 0.100  z -1.2  p 0.896
+   podíl slov s e     mezi − uvnitř +0.047  nula +0.002 ± 0.108  z +0.4  p 0.388
+   podíl t mezi k/t   mezi − uvnitř -0.035  nula -0.000 ± 0.165  z -0.2  p 0.700
+
+== f66r: 32 řádků se znakem; znaky {'y': 4, 'o': 4, 's': 2, 'sh': 2, 'd': 4, 'f': 4, '169': 1, 'x': 3, 'air': 1, 'c': 1, '172': 1, '195': 1, 'l': 1, 'r': 1, 't': 1, 'p': 1}; dvojic se stejným znakem 29
+   první glyfy        mezi − uvnitř -0.050  nula +0.001 ± 0.028  z -1.8  p 0.966
+   koncovky           mezi − uvnitř -0.046  nula +0.001 ± 0.030  z -1.6  p 0.943
+   podíl slov s e     mezi − uvnitř -0.006  nula +0.001 ± 0.031  z -0.2  p 0.571
+   podíl t mezi k/t   mezi − uvnitř +0.022  nula +0.001 ± 0.050  z +0.4  p 0.317
+

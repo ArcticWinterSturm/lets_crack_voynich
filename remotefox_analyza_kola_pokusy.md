@@ -1497,7 +1497,7 @@ RemoteFox 12. 10.: na f49v a f76r je znak před řádkem napsaný zvlášť, v t
 
 RemoteFox 12. 10.: constraint solver nad páry (znak, slovo vedle), který vyřazuje teorie nastavení. Páry: f49v (20), f76r (9), f66r (32, čtení RemoteFox), kolo (poslední značka skupiny a slovo za ní, 19), z knihy písmeno navíc a základ (A 751, B 1456) a vzorek švu (2 × 800). Teorie = kde A stojí (opis řady 1 až 4, prstenec 4) × proti čemu B (`v4`, `vo`, čára začátku, bez otočení) × co se čte (prstenec 1 pod `v4`/`vo`/`v3`, prstenec 3 pod čárou nebo pod A, proti A) × geometrie (nejbližší, okno ±12°, čtvrtina) × rys slova (první glyf, poslední, začátek, koncovka, první glyf jádra); 825 konzistentních. Trefa = rys slova se shoduje s rysem čtené položky; nula slova přeházená mezi znaky zdroje (100×); kontrola páry vyrobené jednou teorií. Druhá nula pro teorie, které na knize vyšly: položky čteného prstence přeházené po místech (100×).
 
-**Výsledek:** **ne.** Kontrola: zasazená teorie první, 60 z 60, z +14; ale 76 teorií má na kontrole z ≥ 3, protože „otoč B na A a čti pod B“ je totéž co „čti, co stojí proti A“, prostor je zdegenerovaný. Listy a kolo: nejlepší z f49v +2,6, f76r +2,3, f66r +3,2, kolo +3,2 při 825 teoriích, tedy náhoda. Kniha: písmena navíc dávají z až +12 (prstenec 4, čára, prstenec 1 pod `v4`: 247 tref z 1320 proti 143), ale proti kolu s přeházenými položkami jen z +1,3 až +3,0 s rozptylem ±30 až 85: trefy dělá `s` → `okal` a `d` → `aiin`, tedy tabulka písmene navíc (E14), kterou vyrobí kterákoli položka se správným prvním glyfem. Nastavení kola v tomhle prostoru slovo vedle znaku nevyrábí.
+**Výsledek:** **ne.** Kontrola: zasazená teorie první, 60 z 60, z +14; ale 76 teorií má na kontrole z ≥ 3, protože „otoč B na A a čti pod B“ je totéž co „čti, co stojí proti A“, prostor je zdegenerovaný. Listy a kolo: nejlepší z f49v +3,4, f76r +3,4, f66r +3,2, kolo +3,8 při 825 teoriích (trefy 3 z 19, 1 z 5, 4 z 25, 4 z 15), tedy náhoda. (První běh měl tři z pěti rysů mrtvé, `word_parts.parts` chce tuple glyfů; opraveno a přepočítáno, obraz stejný.) Kniha: písmena navíc dávají z až +12 (prstenec 4, čára, prstenec 1 pod `v4`: 247 tref z 1320 proti 143), ale proti kolu s přeházenými položkami jen z +1,3 až +3,0 s rozptylem ±30 až 85: trefy dělá `s` → `okal` a `d` → `aiin`, tedy tabulka písmene navíc (E14), kterou vyrobí kterákoli položka se správným prvním glyfem. Nastavení kola v tomhle prostoru slovo vedle znaku nevyrábí.
 
 **Soubory:** `scripts/wheel_pair_solver.py`, `data/wheel_pair_solver_run.txt`, `scripts/wheel_pair_solver_null.py`, `data/wheel_pair_solver_null_run.txt`, FAKTA I100
 
@@ -1516,6 +1516,22 @@ RemoteFox 12. 10.: „naděje, že nějaký random nápis nezašifrovali, jen p�
 **Výsledek:** **ne.** Kontrola: jazyk pod klíčem se vrátí na bity čistého textu a 19 z 19 písmen; rozdíl podíl − přeházené medián 0,42 (−0,06 až 0,68, 15 ze 60 kusů pod 0,25). Jednotky: medián rozdílu 0,20; 5 ze 126 má 0,35 a víc, všechny do 181 glyfů; všech 22 jednotek nad 300 glyfů má rozdíl do 0,29 a nejdelší (odstavce f66r 1356 glyfů, kruhy rozet 1419, popisky rozet 775) 0,14 až 0,24. Vítězný jazyk je v 58 jednotkách stará čeština, pak raná nová němčina, mhg a střední angličtina: největší slovníky, ne jazyk. Slova po záměně jsou krátká a bez souvislosti (`lot mal pot dit`, `rador rias cauas dent`, `nebo iiti iesli neni usti amen`) a slovníková slova sedí napříč hranicemi voynichských slov. Mez: na kusech pod 120 glyfů s málo znaky test nerozliší jazyk od šumu ani u kontroly.
 
 **Soubory:** `scripts/substitution_climb.py`, `data/substitution_climb_run.txt`, `scripts/language_model.py`, FAKTA I102
+
+### Drží se opakovaná slova stavu, a které rysy slova jsou klíč a které obsah?
+
+RemoteFox 12. 10.: stav = (čtvrtina řádku, poslední znak slova před); dva testy. (1) Typy slov s 8 a více výskyty uvnitř řádků: podíl výskytů v nejčastějším stavu typu, zvlášť pro celý stav, jen čtvrtinu a jen konec slova před; nula přeházené řádky (50×). (2) Pro každý rys slova (první glyf, začátek, první glyf jádra, koncovka, poslední glyf, počet `e`, smyčka vysokého znaku, délka) vzájemná informace s místem v řádku (čtyři díly) a s posledním glyfem slova před, minus totéž na přeházených řádcích. Vnitřní slova řádků 5+ slov, ruky 1, 2, 3 a všechny.
+
+**Výsledek:** (1) **opakovaná slova se stavu drží, ale skoro jen švem:** všechny ruky celý stav 0,193 proti nule 0,172 (z +11,6), jen konec slova před 0,464 proti 0,420 (z +16,4), jen čtvrtina 0,385 proti 0,371 (z +6,9). Stejné slovo má stejný začátek a ten vybírá konec slova před; čtvrtina přidá málo. (2) **Klíč je začátek a vysoký znak, obsah spíš konec:** bity s koncem slova před: první glyf 0,194, začátek 0,081, první glyf jádra 0,076, délka 0,051, smyčka 0,037, koncovka 0,023, poslední glyf 0,009, počet `e` 0,006; s místem v řádku: první glyf 0,016, první glyf jádra 0,014, koncovka 0,007, začátek 0,006, smyčka 0,005, počet `e` 0,004, poslední glyf 0,003, délka 0,0005. Nejmíň vázané jsou poslední glyf, počet `e` a koncovka; délka slova jde se švem (0,05), ne s místem.
+
+**Soubory:** `scripts/state_key_content.py`, `data/state_key_content_run.txt`, FAKTA I103
+
+### Říká znak před řádkem na f49v, f76r a f66r něco o celém řádku?
+
+Po solveru, který z prvního slova nic nečetl: řádky se stejným znakem proti řádkům s jiným znakem, vzdálenost profilů řádku (rozdělení prvních glyfů, koncovek, podíl slov s `e`, podíl `t` mezi `k`/`t`), mezi minus uvnitř, nula znaky přeházené mezi řádky listu (1000×).
+
+**Výsledek:** **ne.** f49v (20 řádků, 21 dvojic se stejným znakem): podíl slov s `e` p 0,014, koncovky p 0,028, ostatní nic; f76r (9 řádků, 3 dvojice) nic; f66r (32 řádků) nic, první glyfy spíš opačně (z −1,8). Dvě hodnoty pod 0,05 z dvanácti testů jsou náhoda.
+
+**Soubory:** `scripts/leaf_sign_line.py`, `data/leaf_sign_line_run.txt`, FAKTA I104
 
 ## Pokusy se stroji a koly
 

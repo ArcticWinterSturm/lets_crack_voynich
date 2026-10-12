@@ -4980,3 +4980,8 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 ### Texty stranou žíháním záměny proti 20 jazykům (`substitution_climb.py`; voynich-fa, 12. 10. 2026 odpoledne a večer)
 - 126 jednotek 60+ glyfů, žíhání 6000×2, rozhodčí slovníkový podíl proti přeházené jednotce; kontrola jazyk pod klíčem medián rozdílu 0,42, 19/19 písmen
 - jednotky medián 0,20, nad 300 glyfů do 0,29, nejdelší 0,14–0,24; vítěz 58× stará čeština (největší slovník) → I102
+
+### Stav a rysy slova, znaky listů proti řádku (`state_key_content.py`, `leaf_sign_line.py`; voynich-fa, 12. 10. 2026 večer)
+- opakovaná slova: celý stav 0,193/0,172, jen šev 0,464/0,420, jen čtvrtina 0,385/0,371 → skoro jen šev
+- bity rysů se švem: první glyf 0,19, začátek 0,08, délka 0,05, smyčka 0,04, koncovka 0,02, poslední glyf 0,01, počet e 0,006; s místem do 0,016 → I103
+- znak před řádkem proti profilu řádku na f49v/f76r/f66r: nic → I104; solver I100 přepočítán (parts chce tuple), stejný obraz
