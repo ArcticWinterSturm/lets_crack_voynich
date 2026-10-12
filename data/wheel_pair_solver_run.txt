@@ -52,10 +52,10 @@ theories: 2100 combinations, 825 consistent (where A stands, against what, what 
       f49v 0/19 (nula 0.4, z -0.9); f76r 0/5 (nula 0.2, z -0.5); f66r 4/25 (nula 3.0, z +0.9); kolo 1/15 (nula 0.8, z +0.2); navíc A 23/521 (nula 25.0, z -0.5); šev A 32/640 (nula 41.9, z -1.9); navíc B 236/1056 (nula 130.7, z +14.3); šev B 19/646 (nula 27.6, z -2.3); kontrola 0/60 (nula 4.4, z -2.4)
    řada 4 | vo | prstenec 3 pod čárou | nejbližší | první glyf jádra
       f49v 0/19 (nula 0.5, z -1.0); f76r 0/5 (nula 0.2, z -0.5); f66r 4/25 (nula 3.0, z +0.9); kolo 1/15 (nula 0.8, z +0.3); navíc A 23/521 (nula 24.3, z -0.3); šev A 32/640 (nula 41.3, z -1.9); navíc B 236/1056 (nula 130.3, z +13.3); šev B 19/646 (nula 27.0, z -2.1); kontrola 0/60 (nula 4.5, z -3.0)
-   řada 4 | v4 | prstenec 1 pod v3 | okno | první glyf
-      f49v 6/19 (nula 6.3, z -0.3); f76r 1/5 (nula 1.1, z -0.2); f66r 7/25 (nula 7.0, z -0.0); kolo 5/15 (nula 6.1, z -1.1); navíc A 164/521 (nula 142.6, z +4.7); šev A 219/640 (nula 214.8, z +0.7); navíc B 254/1056 (nula 215.2, z +7.1); šev B 175/646 (nula 207.4, z -5.0); kontrola 34/60 (nula 25.4, z +4.6)
-   řada 4 | v4 | prstenec 1 pod v3 | okno | první glyf jádra
-      f49v 6/19 (nula 6.1, z -0.1); f76r 1/5 (nula 1.2, z -0.2); f66r 7/25 (nula 7.2, z -0.2); kolo 5/15 (nula 5.9, z -0.8); navíc A 164/521 (nula 142.0, z +4.7); šev A 219/640 (nula 215.0, z +0.6); navíc B 254/1056 (nula 215.4, z +7.0); šev B 175/646 (nula 207.7, z -4.6); kontrola 34/60 (nula 25.7, z +4.2)
+   řada 1 | vo | prstenec 3 pod čárou | čtvrtina | první glyf jádra
+      f49v 5/19 (nula 6.2, z -0.8); f76r 2/5 (nula 2.0, z +0.0); f66r 12/25 (nula 11.8, z +0.1); kolo 6/15 (nula 5.0, z +1.4); navíc A 295/521 (nula 279.9, z +1.5); šev A 278/640 (nula 279.2, z -0.2); navíc B 659/1056 (nula 533.6, z +11.2); šev B 180/646 (nula 170.0, z +1.6); kontrola 20/60 (nula 24.3, z -2.4)
+   řada 1 | vo | prstenec 3 pod A | čtvrtina | první glyf
+      f49v 5/19 (nula 6.6, z -1.1); f76r 2/5 (nula 2.0, z +0.0); f66r 12/25 (nula 11.6, z +0.5); kolo 6/15 (nula 5.0, z +1.1); navíc A 295/521 (nula 277.4, z +2.3); šev A 278/640 (nula 278.1, z -0.0); navíc B 659/1056 (nula 534.2, z +10.3); šev B 180/646 (nula 169.1, z +1.8); kontrola 20/60 (nula 24.3, z -2.8)
 
 == book: theories by z on the seam sample (šev A + B)
    řada 3 | v4 | prstenec 1 pod v4 | okno | první glyf jádra
@@ -80,8 +80,8 @@ theories: 2100 combinations, 825 consistent (where A stands, against what, what 
    f76r       readable  825  z>=3:   0  z>=5:   0  best z +2.3
    f66r       readable  825  z>=3:   2  z>=5:   0  best z +3.2
    kolo       readable  825  z>=3:   1  z>=5:   0  best z +3.2
-   navíc A    readable  825  z>=3:  44  z>=5:  10  best z +7.4
+   navíc A    readable  825  z>=3:  46  z>=5:  11  best z +7.4
    šev A      readable  825  z>=3:  26  z>=5:   0  best z +4.6
-   navíc B    readable  825  z>=3:  93  z>=5:  44  best z +14.3
+   navíc B    readable  825  z>=3: 100  z>=5:  54  best z +14.3
    šev B      readable  825  z>=3:  37  z>=5:  16  best z +7.9
-   kontrola   readable  825  z>=3:  76  z>=5:  32  best z +14.2
+   kontrola   readable  825  z>=3:  71  z>=5:  31  best z +14.2

@@ -19,7 +19,8 @@ Theories, one of each:
   where to read      ring 1 (fixed) under a pointer of the turned rings (`v` of ring 4, `vo`, the end `v` of
                      ring 3); or ring 3 (turned) under a fixed mark (the start line, or A itself)
   geometry           the nearest item to the point; every item within WINDOW degrees; every item of the quarter
-                     the point falls in
+                     the point falls in (quarters as on the wheel page: one copy of the row each, boundaries
+                     measured, not 90 degrees)
   feature of word    first glyph; last glyph; start part; ending; first glyph of the core (word_parts)
 A theory scores a pair as a hit when the feature of the word equals the same feature of a read item. Score of a
 theory on a source: hits / readable pairs. Null: the words of the source permuted among its signs, DRAWS draws;
@@ -87,7 +88,9 @@ class Geometry:
         self.v4 = self.ring4_angle["v"][0]
         self.vo = next(a for a, t in self.ring[3] if t == "vo")
         self.v3_end = max(a for a, t in self.ring[3] if t == "v")
-        self.quarter_bounds = [START_LINE, (START_LINE + 90) % 360, (START_LINE + 180) % 360, (START_LINE + 270) % 360]
+        # the quarters of the wheel page: one copy of the row each, the boundary in the middle of the gap between
+        # the last sign of one copy and the first of the next (measured angles, not 90 degrees)
+        self.quarter_bounds = [START_LINE] + [((self.row[17 * k - 1][0] + self.row[17 * k][0]) / 2) % 360 for k in (1, 2, 3)]
 
     def angle_of_A(self, sign: str, where: str) -> float | None:
         sign = norm(sign)
@@ -110,7 +113,8 @@ class Geometry:
         return [t for a, t in items if self.quarter_of(a) == q]
 
     def quarter_of(self, angle: float) -> int:
-        return int(((angle - START_LINE) % 360) // 90)
+        rel = (angle - START_LINE) % 360
+        return sum(1 for b in self.quarter_bounds[1:] if (b - START_LINE) % 360 <= rel)
 
 
 WHERE = ["řada 1", "řada 2", "řada 3", "řada 4", "prstenec 4"]
