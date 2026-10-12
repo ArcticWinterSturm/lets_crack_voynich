@@ -1,7 +1,7 @@
 """
 Is the start of a word fully given by the end of the word before and the rest of the word?
 
-Point 5 of "Co by rozhodlo" in ZNACKY.md. Step 2 of the wheel theory: the unit of the text gives the rest of
+Point 5 of "Co by teorii kola rozhodlo" in remotefox_analyza_kola.md. Step 2 of the wheel theory: the unit of the text gives the rest of
 the word, and the start is put on by the state, which is read from the end of the word just written. Then the
 start carries nothing of its own: knowing the rest and the last glyph of the word before, one can tell it.
 The seam is known (FAKTA D6); what is not known is how much of the start it settles.

@@ -2,7 +2,7 @@
 
 > !! **Text je šifra psaná jednoduchou pomůckou z otočných kol. Co slovo znamená, záleží na tom, jak jsou kola zrovna nastavená, a nastavení se bere z toho, co je už na stránce napsané.** Kolo na f57v je popis té pomůcky.
 
-Krátce, co si RemoteFox myslí (stav k 7. 10. 2026), a co to v měřeních podporuje a co ne. Podrobnosti a všechny pokusy jsou ve spisu [Kolo a značky](ZNACKY.md). Kolo je hned pod tímhle odstavcem, na skenu i v přepisu.
+Krátce, co si RemoteFox myslí (stav k 7. 10. 2026), a co to v měřeních podporuje a co ne. Podrobnosti a všechny pokusy jsou v [zápisech pokusů](remotefox_analyza_kola_pokusy.md). Kolo je hned pod tímhle odstavcem, na skenu i v přepisu.
 
 ## Kolo na f57v
 
@@ -19,6 +19,8 @@ Dva obrázky téhož: přepis do latinky a sken s latinkou napsanou hned vně ka
 ## Co si myslím
 
 ### Postup psaní
+
+> !! **RemoteFox, 6. 10. 2026, doslova:** „Máš vnější kolo (1) nastavené po stránkách nebo něčem takovém, nastavíš kolo (2) na první písmeno řádku, co si vymyslíš, aby nebylo stejné jako předchozí písmeno, vezmeš text, co máš, převedeš ho po [slovech, slabikách, písmenech, nevím], výstup je jedno slovo. Možná než to zapíšeš, tak to převedeš nějakou transpozicí, alá ty lidi, co na sebe míří uprostřed: když je to `qo-`, tak uděláš `y-` nebo co. Zapíšeš, vezmeš poslední znak předchozího slova, nastavíš kolo 2, opakuješ. Tohle je jedna hypotéza. Možná děláš transpozici předtím? Možná máš o kolo navíc, jedno, co rotuješ po každém slově?“
 
 1. Na začátku řádku si vymysli znak, jiný než na začátku řádku nad ním, a zapiš ho.
 2. Nastav jím kola. K tomu je ještě jedno kolo na arch nebo stránku, nebo je to čtvrtina těch kol.
@@ -69,7 +71,7 @@ V tvarech slov mají stopu dva kroky: konec slova nastavuje začátek dalšího 
 | řádek nezačíná stejným znakem jako řádek nad ním | stejný první znak pod sebou 230krát místo 434, u všech tří rukou | I46 |
 | začátek chybí tam, kde by zdvojil znak před sebou | `o` po slově na `-o` čtyřikrát řidčeji (28 z 227 místo 117), `s` po `-s` skoro nikdy (1 ze 157); u všech rukou | I47 |
 | točilo se málo | jen kola točená málo nechají četnosti jako v rukopisu | I39 |
-| čtvrtiny se dají poznat | řada není čtyřikrát stejná, devátý a šestnáctý znak se liší | [zápis](ZNACKY.md#rada-neni-ctyrikrat-uplne-stejna) |
+| čtvrtiny se dají poznat | řada není čtyřikrát stejná, devátý a šestnáctý znak se liší | [zápis](remotefox_analyza_kola.md#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach) |
 
 ## Co to nepodporuje
 
@@ -100,4 +102,4 @@ V tvarech slov mají stopu dva kroky: konec slova nastavuje začátek dalšího 
 - **Ruka 1.** Psala kolo i sloupec na f49v a má nejmíň textu; skoro žádný test u ní nerozhodne. Je to jediná ruka, u které stav řádku nechává stopu: první znak řádku říká něco o začátcích slov řádku (+0,5 až +0,9 bodu, mimo náhodu; šev vysvětlí asi polovinu; velikostí odpovídá pravidlu řádku ve čtvrtině slov, I59), začátek řádku jako stav tabulky dal +3,6 (I42) a cyklus tří řádků vychází nad náhodná číslování (I51). Každé samo je slabé; dohromady je to nejkonkrétnější stopa pro krok „na začátku řádku se nastaví kolo“. Rozvrh po řádcích, který by sám měnil celou tabulku, u rukou 2 a 3 není; u ruky 1 vychází cyklus tří řádků nad náhodu (+2,5 až +3,8), ale test tam zasazený cyklus nevidí a došetření ho nepotvrdilo ani nevyvrátilo (I51).
 - **Nastavení, nebo jen písmena?** Liší se ve třech znacích, `a`, `n` a `q`; z listu samého to nejde (I44).
 
-Co by to posunulo, je ve spisu: [Co by rozhodlo](ZNACKY.md#co-by-rozhodlo).
+Co by to posunulo, je na stránce analýzy kola: [Co by teorii kola rozhodlo](remotefox_analyza_kola.md#co-by-teorii-kola-rozhodlo).

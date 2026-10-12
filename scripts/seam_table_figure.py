@@ -3,7 +3,7 @@ The seam drawn as a table: what the last glyph of a word says of the beginning, 
 the next word.
 
 RemoteFox, 10 Oct 2026: "the way the last sign bears on the ending of the next word should literally be seen as
-a table, or not?" The measurements stand in ZNACKY.md (FAKTA I47, I55, I56, I43); this is the table itself for
+a table, or not?" The measurements stand in remotefox_analyza_kola_pokusy.md (FAKTA I47, I55, I56, I43); this is the table itself for
 the page of the wheel, on the bucket form of the text.
 
 Measure   Neighbouring words inside a line, both longer than one glyph. A row is the last glyph of the first

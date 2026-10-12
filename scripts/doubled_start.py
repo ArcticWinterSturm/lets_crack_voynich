@@ -2,7 +2,7 @@
 Is the start of a word left out where it would double the glyph before it?
 
 RemoteFox (6 Oct 2026): "There are random glyphs at the starts of words, sometimes, and when they are not
-there, it is because they would double the start." Point 7 of "Co by rozhodlo" in ZNACKY.md. A rough count
+there, it is because they would double the start." Point 7 of "Co by teorii kola rozhodlo" in remotefox_analyza_kola.md. A rough count
 (first glyph of a word repeating the last glyph of the word before, against independence) went the right way
 but could not be told from the seam, which ties the end of a word to the start of the next anyway.
 

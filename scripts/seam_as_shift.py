@@ -1,7 +1,7 @@
 """
 Is the seam a wheel being turned: are the starts of words after different endings one distribution, shifted?
 
-Point 11 of "Co by rozhodlo" in ZNACKY.md. In the wheel theory the last glyph of the word written sets the
+Point 11 of "Co by teorii kola rozhodlo" in remotefox_analyza_kola.md. In the wheel theory the last glyph of the word written sets the
 inner wheel, and the start of the next word is read off it. If the start is read from one ring of starts at a
 place shifted by the setting, the distribution of starts after every ending is the same distribution moved
 round the ring: the same shares, standing at other starts. Whatever the order on the ring, two things must

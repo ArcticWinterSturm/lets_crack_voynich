@@ -1,6 +1,6 @@
 # Sloupec slov f66r na čtvrtém prstenci: recenze a kalibrace (8. 10. 2026, ráno)
 
-Nezávislá kontrola nálezu I70 („Jdou sloupce listu f66r po některém prstenci kola?“). Četla jsem zápisy I70 a I71 ve `ZNACKY.md`, kapitolu „List naproti kolu: f66r“ na `remotefox_analyza_kola.md`, celý skript `scripts/f66r_wheel_match.py` s výpisem `data/f66r_wheel_match_run.txt` a moduly, ze kterých bere data (`f66r_figure.py`, `f57v_reading.py`, `f57v_turntable.py`, `f57v_ring_order.py`). Dvojice slovo a položka jsem prošla na výřezech ze skenů (`images/teorie/f66r_slova_proti_prstenci4.jpg`, `images/teorie/f57v_kolo_sloupec_slov.jpg`). Do skriptu ani do společných dokumentů jsem nesáhla.
+Nezávislá kontrola nálezu I70 („Jdou sloupce listu f66r po některém prstenci kola?“). Četla jsem zápisy I70 a I71 ve `remotefox_analyza_kola_pokusy.md`, kapitolu „List naproti kolu: f66r“ na `remotefox_analyza_kola.md`, celý skript `scripts/f66r_wheel_match.py` s výpisem `data/f66r_wheel_match_run.txt` a moduly, ze kterých bere data (`f66r_figure.py`, `f57v_reading.py`, `f57v_turntable.py`, `f57v_ring_order.py`). Dvojice slovo a položka jsem prošla na výřezech ze skenů (`images/teorie/f66r_slova_proti_prstenci4.jpg`, `images/teorie/f57v_kolo_sloupec_slov.jpg`). Do skriptu ani do společných dokumentů jsem nesáhla.
 
 Kalibrace: `scripts/f66r_match_calibration.py`, výpis `data/f66r_match_calibration_run.txt` (běh 8 minut 13 sekund, jedno jádro).
 
@@ -18,7 +18,7 @@ Nálezů 10: vážný 1, středních 5, drobné 4. Chybu v indexech, směru ani 
 
 ### 1. Nález stojí na tom, že dva háčky stejného tvaru jsou dva různé znaky (vážný)
 
-**Kde.** `ZNACKY.md`, zápis I70: „Na čtení to nestojí“ a tabulka pod tím; odrážka „Položka na 70° a položka na 22° mají na skenu týž tvar“. Stránka analýzy, oddíl „Sloupec slov jde po čtvrtém prstenci“ (o čtení mlčí).
+**Kde.** `remotefox_analyza_kola_pokusy.md`, zápis I70: „Na čtení to nestojí“ a tabulka pod tím; odrážka „Položka na 70° a položka na 22° mají na skenu týž tvar“. Stránka analýzy, oddíl „Sloupec slov jde po čtvrtém prstenci“ (o čtení mlčí).
 
 **Co je špatně.** `rary` sedí jen tehdy, když je položka na 70° `r`; `salf` jen tehdy, když je položka na 24° `s` (přepis tam má `[s:r]`). Na výřezech mají obě položky týž tvar (dvojka s obloučkem); stejně vypadá i `r` na 323°. Zápis to ví, ale píše „jedna z obou shod proto stojí na tom, jak se ten tvar čte“ a nad tím „na čtení to nestojí“. Počet na čtení opravdu skoro nestojí (7 nebo 8), vzácnost ano:
 
@@ -37,7 +37,7 @@ Vzácnost se mezi čteními liší sedmkrát až pětadvacetkrát. Původní tab
 
 ### 2. „Asi 10 %“ je násobení a vychází moc vysoko (střední)
 
-**Kde.** Všude, kde stojí „po započtení hledání asi 10 %“: `ZNACKY.md` „Krátce“, tabulka „Co je změřeno“, výsledek zápisu I70; stránka analýzy („asi jednou z deseti“); `docs/FAKTA.md` I70.
+**Kde.** Všude, kde stojí „po započtení hledání asi 10 %“: `remotefox_analyza_kola_pokusy.md` „Krátce“, tabulka „Co je změřeno“, výsledek zápisu I70; stránka analýzy („asi jednou z deseti“); `docs/FAKTA.md` I70.
 
 **Co je špatně.** Porovnání nejsou nezávislá (čtvrtý prstenec je celý uvnitř pole „všechny prstence za sebou“, kroky +1 a −1 sdílejí tabulku, řádky a jejich první slova taky) a počty jsou celá čísla, takže podíl přeházení je opatrný. Změřeno na 300 náhodných listech: 4,3 % (2,5 až 7,3 %). S 400 000 přeházeními je vzácnost samotného porovnání 0,0307 % (123 případů), násobení by dalo 11,9 %.
 

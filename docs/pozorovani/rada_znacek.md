@@ -1,6 +1,6 @@
 # Řada značek: f57v, f49v, f66r
 
-> !! **Vysoká priorita.** Tři stránky mají vedle textu nebo v kresbě řadu jednotlivých značek a berou je ze společné zásoby tvarů, včetně vzácných. Kruh na f57v rozlišuje dva různé tvary, které přepis oba píše `r`, a sloupec na f49v dělá týž rozdíl. Na f66r stojí dva vzácné znaky kruhu hned za sebou ve stejném pořadí jako v kruhu. Je to společná abeceda značek, kandidát na stupnici pomůcky. Že by sloupec na f49v šel v pořadí kruhu, se [po kontrole tvarů na skenech](../../ZNACKY.md#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r) nepotvrdilo.
+> !! **Vysoká priorita.** Tři stránky mají vedle textu nebo v kresbě řadu jednotlivých značek a berou je ze společné zásoby tvarů, včetně vzácných. Kruh na f57v rozlišuje dva různé tvary, které přepis oba píše `r`, a sloupec na f49v dělá týž rozdíl. Na f66r stojí dva vzácné znaky kruhu hned za sebou ve stejném pořadí jako v kruhu. Je to společná abeceda značek, kandidát na stupnici pomůcky. Že by sloupec na f49v šel v pořadí kruhu, se [po kontrole tvarů na skenech](../../remotefox_analyza_kola_pokusy.md#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r) nepotvrdilo.
 
 Stav 3. 10. 2026. Skripty: `scripts/column_f66r.py` (pořadí proti kruhu, obě stránky), `scripts/column_f49v.py` a `scripts/margin_key.py` (co značka říká o svém řádku). Výpisy: `data/column_f66r_run.txt`, `data/column_f49v_run.txt`, `data/margin_key_run.txt`. Tvary znaků na skenech jsou srovnané v `docs/pozorovani/cisla.md`; otázky, které tam zůstaly otevřené (`e` proti 16. místu kruhu, oblouček, číslice 1 až 5, polohy slov na f66r, stupnice v kresbách), jsou rozhodnuté na skenu f49v ve dvojnásobném rozlišení v `docs/pozorovani/skeny_dluhy.md`.
 
@@ -119,11 +119,11 @@ Co neobstálo:
 - **Slovo za značkami nezačíná první a nekončí poslední značkou.** Sedí to jen u `[o][d] okeeod` (a napůl u `[l][o] lkeeol`, které stojí hned za ním): 1 z 15 položek, při zamíchání slov vyjde stejně nebo víc ve 30 % případů. Moje pozorování od oka neplatí.
 - Čtvrtý prstenec řadu neopakuje a pořadí řady sedmnácti nedrží.
 
-Co z toho zbývá: stránka je výjimečná tím, **co** na ní stojí (řada značek čtyřikrát, třetina kusů jednotlivé znaky, značky po dvou před slovem), ne tím, **jak** je to rozmístěné. [Jako nákres pomůcky, na které se proti značce odečte slovo](../../ZNACKY.md#je-f57v-nakres-kotouce-na-kterem-se-proti-znacce-cte-slovo), neobstála. Obstála jako text, který značky vyjmenovává a klade vedle slov, tedy spíš výklad o značkách než stupnice.
+Co z toho zbývá: stránka je výjimečná tím, **co** na ní stojí (řada značek čtyřikrát, třetina kusů jednotlivé znaky, značky po dvou před slovem), ne tím, **jak** je to rozmístěné. [Jako nákres pomůcky, na které se proti značce odečte slovo](../../remotefox_analyza_kola_pokusy.md#je-f57v-nakres-kotouce-na-kterem-se-proti-znacce-cte-slovo), neobstála. Obstála jako text, který značky vyjmenovává a klade vedle slov, tedy spíš výklad o značkách než stupnice.
 
 ## Je f66r slovník? (znak ↔ slovo)
 
-Otázka RemoteFox: dva sloupce vedle sebe, slova a znaky, [vypadají jako slovník](../../ZNACKY.md#je-f66r-slovnik-znak-slovo). Test: `scripts/glossary_f66r.py`, výpis `data/glossary_f66r_run.txt`. Polohy slov vůči znakům jsou odečtené ze skenu (`docs/pozorovani/cisla.md`) a přeměřené (`docs/pozorovani/skeny_dluhy.md`, oddíl B3, tabulka `data/f66r_sloupce.tsv`): dvanáct slov z patnácti sedí jednoznačně, tři stojí na hraně mezi dvěma znaky (`saiin`, `qolsa`, `raral`). Kontrola: tatáž slova rozdaná znovu mezi svá místa.
+Otázka RemoteFox: dva sloupce vedle sebe, slova a znaky, [vypadají jako slovník](../../remotefox_analyza_kola_pokusy.md#je-f66r-slovnik-znak-slovo). Test: `scripts/glossary_f66r.py`, výpis `data/glossary_f66r_run.txt`. Polohy slov vůči znakům jsou odečtené ze skenu (`docs/pozorovani/cisla.md`) a přeměřené (`docs/pozorovani/skeny_dluhy.md`, oddíl B3, tabulka `data/f66r_sloupce.tsv`): dvanáct slov z patnácti sedí jednoznačně, tři stojí na hraně mezi dvěma znaky (`saiin`, `qolsa`, `raral`). Kontrola: tatáž slova rozdaná znovu mezi svá místa.
 
 ![f66r, středy slov a znaků v levém okraji a účaří řádků textu](../../images/znacky/f66r_sloupce_polohy.jpg)
 

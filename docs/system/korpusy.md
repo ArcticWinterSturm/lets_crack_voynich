@@ -103,7 +103,7 @@ Opatrná mez toho, co může schovávat psaní mezer. Slovo, které nesedí do [
 
 ## Bucket korpus
 
-Návrh RemoteFox z 6. 10. 2026 ([spis teorie kola](../../ZNACKY.md#bucket-korpus)): podoba, kde je každá jednotka právě jeden bucket začátek, jádro, koncovka. Jedno pravidlo, dva směry. Slovo ze dvou bucketů se rozdělí: bere se hotový řez na samostatná slova, nový se nepsal. Kus, který bucket není, se přilepí k sousedovi.
+Návrh RemoteFox z 6. 10. 2026 ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#bucket-korpus-zadani-a-co-vyslo)): podoba, kde je každá jednotka právě jeden bucket začátek, jádro, koncovka. Jedno pravidlo, dva směry. Slovo ze dvou bucketů se rozdělí: bere se hotový řez na samostatná slova, nový se nepsal. Kus, který bucket není, se přilepí k sousedovi.
 
 - **Co je kus:** slovo bez jádra (jen koncovka, jen začátek, nebo obojí), které rukopis píše s dalším slovem většinou dohromady: aspoň 20 míst, kde se to dá poznat, a víc než 50 % z nich slitě. Měří se jako v `docs/FAKTA.md` A17, ale pro každé slovo. Vyjde 12 kusů: `d` 98 %, `o` 95 %, `l` 89 %, `qo` 87 %, `r` 71 %, `s` 70 %, `ol` 68 %, `sol` 64 %, `sal` 55 %, `al` 55 %, `y` 52 %, `sor` 52 %. Slovy zůstávají `dal` 49 %, `qol` 47 %, `dy` 35 %, `or` 32 %, `ar` 29 %, `daiin` 2 %.
 - **Kam se lepí:** dopředu, k další jednotce téhož [kusu psaní](#radky-prerusene-kresbou); víc kusů za sebou k témuž slovu; na konci řádku nebo před kresbou dozadu.

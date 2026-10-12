@@ -1,6 +1,6 @@
 # Nezávislá recenze nočních zápisů I67 až I76 (8. 10. 2026, ráno)
 
-Zadání: hledat, co je špatně. Četla jsem řádky I67 až I76 v `docs/FAKTA.md`, jejich zápisy ve `ZNACKY.md`, oddíl 8. 10. 2026 v `ZMENY.md`, pracovní stránku `remotefox_analyza_spojeni_dokumentu.md`, kapitolu o f66r v `remotefox_analyza_kola.md`, skripty a výpisy. Do skriptů, výpisů ani dokumentů jsem nesáhla; tenhle soubor je jediný, který jsem zapsala.
+Zadání: hledat, co je špatně. Četla jsem řádky I67 až I76 v `docs/FAKTA.md`, jejich zápisy ve `remotefox_analyza_kola_pokusy.md`, oddíl 8. 10. 2026 v `ZMENY.md`, pracovní stránku `remotefox_analyza_spojeni_dokumentu.md`, kapitolu o f66r v `remotefox_analyza_kola.md`, skripty a výpisy. Do skriptů, výpisů ani dokumentů jsem nesáhla; tenhle soubor je jediný, který jsem zapsala.
 
 Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/jobs/18963875/tmp/check_*.py`; importují funkce skriptů, nic nepřepisují) jsou u nálezů označené **„vlastní počet“**. Co je jen ze čtení kódu a výpisu, je označené **„čtením“**.
 
@@ -16,7 +16,7 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 
 ### 1. I71: „sloupec znaků bere ze značek prstenců 1 a 3, ne z řady“ neplatí (vážný)
 
-**Kde.** `docs/FAKTA.md:302`; `ZNACKY.md:1461` („bere ze značek prstenců s textem, ne z řady“), `ZNACKY.md:46`, `ZNACKY.md:348`; `ZMENY.md:21`; `remotefox_analyza_spojeni_dokumentu.md:11` v oddílu „Co je dané“ („`sh`, 169 a 172 jsou na kole jen tam“); `remotefox_analyza_kola.md:959`.
+**Kde.** `docs/FAKTA.md:302`; `remotefox_analyza_kola_pokusy.md:1461` („bere ze značek prstenců s textem, ne z řady“), `remotefox_analyza_kola_pokusy.md:46`, `remotefox_analyza_kola_pokusy.md:348`; `ZMENY.md:21`; `remotefox_analyza_spojeni_dokumentu.md:11` v oddílu „Co je dané“ („`sh`, 169 a 172 jsou na kole jen tam“); `remotefox_analyza_kola.md:959`.
 
 **Co je špatně.**
 
@@ -34,7 +34,7 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 - **Stránka analýzy říká o odstavec výš opak:** `remotefox_analyza_kola.md:916` („27 z nich jsou znaky řady sedmnácti“) a `:918` („nad 169 stojí `f` a nad 172 stojí `c`, přesně jako v řadě … kdo psal ten sloupec, měl řadu z kola před sebou“). Obě věty jsou na téže stránce jako `:959`.
 - **169 ve třetím prstenci je čtení z téže noci** (smyčka o velikosti pár bodů místo `o` v `vo`), ne údaj přepisu. Bez něj je 169 na kole jen v řadě.
 - **Pořadí sloupce nejde ani po řadě, ani po prstencích** (vlastní počet, sousední dvojice sloupce, které jsou sousedy i na kole, proti přeházenému sloupci): řada 2 z 33 (`f 169`, `c 172`; přeházení 0,9; 22 %), značky 1. prstence 2 (3,4; 90 %), 3. prstence 2 (2,7; 78 %). Jediné, co je vidět, jsou právě ty dvě dvojice s číslovaným znakem, a ty jsou z řady.
-- **Rychlý počet, který skript nepotvrdil, stojí v zápisu dál:** `ZNACKY.md:1488` „slova v řádku pod znakem jím začínají v 10,0 % proti 5,3 % (0,2 %)“. Totéž změřil `f66r_line_parts.py`: 25 proti 15,6, tolik nebo víc ve 3,4 % (`data/f66r_line_parts_run.txt:214`), z obou stran 6,8 %.
+- **Rychlý počet, který skript nepotvrdil, stojí v zápisu dál:** `remotefox_analyza_kola_pokusy.md:1488` „slova v řádku pod znakem jím začínají v 10,0 % proti 5,3 % (0,2 %)“. Totéž změřil `f66r_line_parts.py`: 25 proti 15,6, tolik nebo víc ve 3,4 % (`data/f66r_line_parts_run.txt:214`), z obou stran 6,8 %.
 - **Čísla v řádku FAKTA bez skriptu a výpisu** (0,469 proti 0,494; 0,98 proti 0,98; 13 až 98 %). Řádek to přiznává, pravidlo „čísla se opisují z výpisu“ to ale porušuje.
 
 **Jak opravit.** Nadpis I71 a věty na pěti místech: „Sloupec znaků má `sh` (na kole jen v prstencích 1 a 3) a 169 a 172 (v řadě a ve třetím prstenci); odkud bere, nejde rozhodnout: 28 z 34 jeho znaků stojí v řadě, 27 ve třetím prstenci, a oba číslované znaky stojí ve sloupci hned za svým sousedem z řady.“ Na pracovní stránce to vyndat z „Co je dané“. Větu s 0,2 % nahradit číslem z I72. Rychlé počty přepočítat skriptem, nebo z FAKTA vyjmout.
@@ -43,7 +43,7 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 
 ### 2. I75: „šev není krok po prstenci“ neplatí pro ruku 1 podle měřítka vlastní kontroly; a stopa u ruky 1 stojí na jedné konvenci čtení (střední až vážný)
 
-**Kde.** `docs/FAKTA.md:306`; `ZNACKY.md:2284` (tučný výsledek) a odrážka o čtvrtém prstenci pod ním; `ZMENY.md:15`; `remotefox_analyza_spojeni_dokumentu.md:19` a `:52`.
+**Kde.** `docs/FAKTA.md:306`; `remotefox_analyza_kola_pokusy.md:2284` (tučný výsledek) a odrážka o čtvrtém prstenci pod ním; `ZMENY.md:15`; `remotefox_analyza_spojeni_dokumentu.md:19` a `:52`.
 
 **Co je špatně (čtením).** Kontrola říká, že zasazený krok je „nalezen“, když zamíchaná kola dosáhnou skutečné v 1,0 % (`data/wheel_rotation_search_run.txt:86`, 12,8 % vyměněných slov), a „na hraně“ při 5,0 % (`:85`, 6,6 % slov). Šev ruky 1 má v téže části rodiny 1,20 / 2,25 / 11,50 / 27,95 / 0,95 / 0,50 % a řádek 1,65 % (`:266`). Ruka 1 tedy leží přesně tam, kde kontrola hlásí nález kroku v 7 až 13 % slov. Věta „pro krok po prstenci platí do 7 až 13 % slov“ a tučné „nevychází líp … ani jako krok po prstenci“ to pro ruku 1 netvrdí právem; platí pro ruce 2 a 3 (52 až 81 %, řádky 69 %) a pro ruku 5 (14 až 89 %, řádek 55 %; `:267` až `:269`). Zápis stopu uvádí, ale odděleně od verdiktu, a verdikt je bez výhrady.
 
@@ -61,7 +61,7 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 **Další slabiny kontroly (čtením).**
 
 - **Jedna realizace na každý podíl, jen ruka 3, jen text, jak je psán, jen krok po řadě.** Meze „13 %“, „37 %“ a „1,4 %“ jsou každá z jednoho zasazeného textu. Krok po čtvrtém prstenci (35 míst, pět `l`, tři `r`, tři `s`) zasazen nebyl, a právě tam leží stopa.
-- **„Řada pokrývá asi polovinu znaků textu“** (`ZNACKY.md`, meze I75): pravidlo potřebuje oba konce švu na řadě, a to je u rukou 1, 2 a 3 jen 34 až 39 % švů, u ruky 5 42 až 47 % (`data/wheel_rotation_search_run.txt:47` až `:76`, sloupec „oba“); polovina je jen první znak.
+- **„Řada pokrývá asi polovinu znaků textu“** (`remotefox_analyza_kola_pokusy.md`, meze I75): pravidlo potřebuje oba konce švu na řadě, a to je u rukou 1, 2 a 3 jen 34 až 39 % švů, u ruky 5 42 až 47 % (`data/wheel_rotation_search_run.txt:47` až `:76`, sloupec „oba“); polovina je jen první znak.
 
 **Jak opravit.** Verdikt: „U rukou 2, 3 a 5 krok po prstenci ne (do 7 až 13 % slov, měřeno jedním zasazeným textem ruky 3). U ruky 1, která kolo psala, vyšel čtvrtý prstenec s krokem +2 na úrovni, kterou kontrola dává zasazenému kroku v 7 až 13 % slov (1,7 až 2,4 %); stojí to ale na tom, že slovo prstence dává svůj první glyf, a jen mezi jednotlivými znaky to není (17 %, a I74 65 %). Nepředpovězeno, jedna ruka z pěti skupin.“ Kontrolu zopakovat aspoň na deseti zasazených textech a s krokem po čtvrtém prstenci.
 
@@ -69,7 +69,7 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 
 ### 3. I76: „u všech rukou stejně“ stojí na testu, který zasazené pravidlo u dvojic kola neviděl; „v psaném pořadí“ čísla nenesou (střední)
 
-**Kde.** `docs/FAKTA.md:307` (nadpis bez výhrady); `ZNACKY.md:2268`; `ZMENY.md:14`; `docs/pozorovani/spojeni_dvojice.md:7`, `:12`, `:268`; `remotefox_analyza_spojeni_dokumentu.md:28`.
+**Kde.** `docs/FAKTA.md:307` (nadpis bez výhrady); `remotefox_analyza_kola_pokusy.md:2268`; `ZMENY.md:14`; `docs/pozorovani/spojeni_dvojice.md:7`, `:12`, `:268`; `remotefox_analyza_spojeni_dokumentu.md:28`.
 
 **Co je špatně.**
 
@@ -90,20 +90,20 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 
 - **`remotefox_analyza_spojeni_dokumentu.md:12`, oddíl „Co je dané“:** „Tři slova sloupce jsou znak čtvrtého prstence, střed a znak stojící vedle slova“, bez výhrady. Je to počítáno na zarovnání z I70 (odrážka nad tím ho prohlašuje za náhodu), vyjde ve 4,04 % bez násobení (`data/f66r_wheel_match_run.txt:56`), bylo to vybráno po prohlédnutí, a `rary` a `salf` jsou právě ta dvě slova, která se dělí o jeden háček, takže naráz platit nemůžou. Předchozí recenze to vytkla stránce analýzy (tam opraveno, `remotefox_analyza_kola.md:937`), pracovní stránka zůstala.
 - **Teorie 4, stav „zčásti … první místo plní znak z kola“ (`:21` a odrážka pod tabulkou šablony):** „čtyřikrát ze sedmi“ jsou čtyři slova, která svou položkou začínají, tedy řádek „jen začíná položkou: 4 z 15, 11,563 %“ z kalibrace (`data/f66r_match_calibration_run.txt:27`); při jednom čtení háčku tři. „Z dvanácti míst, kde položka písmeno je, ji slovo nese osmkrát“ je totéž číslo 8 z 15 z I70 podané jako 8 z 12; nula I70 (přeházení slov) ta tři nemožná místa už započítává. Teorie 4 tím nedostala nic nového a „zčásti“ pro tu půlku nemá oč se opřít.
-- **`ZNACKY.md:1453` (meze I70):** „Zasazená kontrola není: nevím, jak často takové hledání najde stejně dobrou shodu na jiném sloupci slov. Bez recenze.“ O dvacet řádků výš (`:1427` až `:1451`) je kalibrace i recenze.
+- **`remotefox_analyza_kola_pokusy.md:1453` (meze I70):** „Zasazená kontrola není: nevím, jak často takové hledání najde stejně dobrou shodu na jiném sloupci slov. Bez recenze.“ O dvacet řádků výš (`:1427` až `:1451`) je kalibrace i recenze.
 - **`EXPERIMENTY.md:577`:** pořád „stopa, nejlepší z 388 porovnání“.
-- **Jedno číslo ve čtyřech podobách** v jednom zápisu: „pod 0,25 %“ (`ZNACKY.md:1336`), 0,026 % (`:1351`), 0,06 % (`:1382`), 0,0307 % (`:1427`); a `r`≡`s` jednou 0,26 % (`:1383`), jednou 0,23 % (`:1447`). Jsou to různé běhy téhož; předchozí recenze to vytkla, zůstalo to.
+- **Jedno číslo ve čtyřech podobách** v jednom zápisu: „pod 0,25 %“ (`remotefox_analyza_kola_pokusy.md:1336`), 0,026 % (`:1351`), 0,06 % (`:1382`), 0,0307 % (`:1427`); a `r`≡`s` jednou 0,26 % (`:1383`), jednou 0,23 % (`:1447`). Jsou to různé běhy téhož; předchozí recenze to vytkla, zůstalo to.
 - **`docs/FAKTA.md:301`:** „sloupec znaků proti 4. prstenci: 8 z 34 (0,8 %)“ a „3 ze 4 (4,0 %)“ stojí v řádku bez násobení; první je jedno z 388 porovnání.
 
 **Verdikt „na úrovni náhody“ je řečený pevněji, než kalibrace unese (čtením).** Kalibrace dává 4,3 % (2,5 až 7,3 %), tedy číslo, které se jinde téže noci počítá mezi „pod 5 %“. Zasazených 8 slov z 15 dá medián 0,020 % a skutečný list má 0,03 % (`data/f66r_match_calibration_run.txt:93`): list vypadá stejně jako zasazená shoda poloviční síly i jako jeden náhodný list z třiadvaceti. Poznámky kalibrace to říkají přesně; nadpis I70, pracovní stránka (teorie 3: „ne“) a `ZMENY.md:19` z toho dělají „na úrovni náhody“ a uvádějí 4,3 % jako důvod. Důvod je jiný: čtení háčků na 70° a 24°. To je posouzení okem z výřezů (recenze to o sobě říká), ne měření. Podívala jsem se na `images/teorie/f57v_hacky_r_s.jpg`: háčky na 24° a 70° od sebe nerozeznám, takže námitku beru; zůstává to ale úsudek z obrázku.
 
-**Jak opravit.** Stav I70: „nerozhodnuto: 4 % při čtení přepisu, nic při jednom čtení háčku; rozhodl by tvar háčků změřený předem“. Z „Co je dané“ vyndat tři složená slova. Teorii 4 rozdělit: šablona sedmi slov drží (viz „Co se nepotvrdilo“), „první místo plní znak z kola“ je I70 a má stejný stav. Smazat `ZNACKY.md:1453` a opravit `EXPERIMENTY.md:577`. V zápisu nechat jedno číslo (0,0307 % ze 400 000 přeházení).
+**Jak opravit.** Stav I70: „nerozhodnuto: 4 % při čtení přepisu, nic při jednom čtení háčku; rozhodl by tvar háčků změřený předem“. Z „Co je dané“ vyndat tři složená slova. Teorii 4 rozdělit: šablona sedmi slov drží (viz „Co se nepotvrdilo“), „první místo plní znak z kola“ je I70 a má stejný stav. Smazat `remotefox_analyza_kola_pokusy.md:1453` a opravit `EXPERIMENTY.md:577`. V zápisu nechat jedno číslo (0,0307 % ze 400 000 přeházení).
 
 **Jak moc to mění závěr.** Směr se nemění (I70 není nález). Mění se síla slova: „náhoda“ na „nerozhodnuto“, a s tím váha všeho, co se o I70 opírá nebo se jím odmítá (teorie 1, 4, 5 a třetí stopa I75).
 
 ### 5. I74: „ani čtvrtého prstence“ je „ne“ z testu, který tam nevidí ani pravidlo v polovině dvojic; věta o tom, co pás nese, nesedí s výpisem (menší až střední)
 
-**Kde.** `docs/FAKTA.md:305` (nadpis bez výhrady); `ZNACKY.md:2237`; `docs/pozorovani/spojeni_prechody.md:142`.
+**Kde.** `docs/FAKTA.md:305` (nadpis bez výhrady); `remotefox_analyza_kola_pokusy.md:2237`; `docs/pozorovani/spojeni_prechody.md:142`.
 
 **Co je špatně.**
 
@@ -118,7 +118,7 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 
 ### 6. I68: „nejsou náhoda (0,51 %)“ stojí na rámu ušitém na oba příklady; „v knize sdílejí středy“ jen po sloučení přidaném po prvním běhu (menší až střední)
 
-**Kde.** `docs/FAKTA.md:299` (nadpis: „v knize ty dva rámy sdílejí středy“); `ZMENY.md:24` („nejsou náhoda, jsou jediné a v knize mají dvojčata“); `ZNACKY.md:43`, `:2040`.
+**Kde.** `docs/FAKTA.md:299` (nadpis: „v knize ty dva rámy sdílejí středy“); `ZMENY.md:24` („nejsou náhoda, jsou jediné a v knize mají dvojčata“); `remotefox_analyza_kola_pokusy.md:43`, `:2040`.
 
 **Co je špatně (čtením).**
 
@@ -161,7 +161,7 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 
 - **Řádky I72, I74, I75 a I76 v `docs/FAKTA.md` nemají značku výhrady,** ačkoli jejich zápisy začínají slovem „slabé“ a všechny mají v poznámce „bez recenze“. I67, I68 a I71 ji mají.
 - **I73:** v „svým čtvrtinám je podobnější 3 z 8 (86 %)“ se dvě rovnosti (`arkaldy`, `aralarar`) počítají jako „ne“, takže šance nejsou rovné. Na závěru to nic nemění.
-- **`ZNACKY.md:2849` (deník) a `ZMENY.md:20`** nesou původní znění I70 („sloupec slov jde po čtvrtém prstenci“); jako záznam, jak to šlo, to je v pořádku, oprava stojí hned nad tím.
+- **`remotefox_analyza_kola_pokusy.md:2849` (deník) a `ZMENY.md:20`** nesou původní znění I70 („sloupec slov jde po čtvrtém prstenci“); jako záznam, jak to šlo, to je v pořádku, oprava stojí hned nad tím.
 
 ## Co se nepotvrdilo (podezření, která jsem prověřila)
 

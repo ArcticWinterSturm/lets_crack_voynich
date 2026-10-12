@@ -11,7 +11,7 @@ Hobby výzkum Voynichova rukopisu. Neluštíme ho: vyškrtáváme, co to být ne
 - [`KARTA.md`](KARTA.md): stav na jedné stránce
 - [`ZMENY.md`](ZMENY.md): co je nového
 - [`remotefox_teorie.md`](remotefox_teorie.md): pracovní teorie, co ji podporuje a co ne
-- [`ZNACKY.md`](ZNACKY.md): kolo na f57v a sloupce značek
+- [`remotefox_analyza_kola_pokusy.md`](remotefox_analyza_kola_pokusy.md): kolo na f57v a sloupce značek
 - [`docs/FAKTA.md`](docs/FAKTA.md): tabulky měření
 
 ## Jak to pustit

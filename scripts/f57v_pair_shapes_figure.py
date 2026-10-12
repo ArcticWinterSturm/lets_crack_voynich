@@ -1,6 +1,6 @@
 """
 The groups of marks of rings 1 and 3 of the wheel of f57v with the word after them, cut from the scan: the
-picture of the section "Dva příklady pravidla" of remotefox_analyza_kola.md and of the entry I68 in ZNACKY.md.
+picture of the section "Dva příklady pravidla" of remotefox_analyza_kola.md and of the entry I68 in remotefox_analyza_kola_pokusy.md.
 
 Shown     The eleven groups of two or three single marks (SHOWN), in the order of the first picture of 6 Oct
           2026: the groups that stand in both rings one under the other (`o d`, `s y`), the two that begin

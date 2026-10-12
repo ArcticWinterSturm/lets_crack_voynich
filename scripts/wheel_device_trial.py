@@ -1,5 +1,5 @@
 """
-The wheel device as described in ZNACKY.md, tried on a short text (RemoteFox, 6 Oct 2026). A quick trial.
+The wheel device as described in remotefox_analyza_kola_pokusy.md, tried on a short text (RemoteFox, 6 Oct 2026). A quick trial.
 
 The device: an outer wheel set by the page (K1: one of four quarters, a quarter is 17 places), an inner wheel
 set at the start of a line to a glyph the scribe makes up (never the one of the line above) and after every

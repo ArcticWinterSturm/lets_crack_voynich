@@ -1,6 +1,6 @@
 # Třetí nezávislá recenze: zápisy I82 až I84 (8. 10. 2026, 8:12 až 8:35)
 
-Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84 v `docs/FAKTA.md`, jejich zápisy ve `ZNACKY.md`, odrážky v `ZMENY.md` a `EXPERIMENTY.md`, na stránce `remotefox_analyza_spojeni_dokumentu.md` souhrn „Kde to stojí (8. 10. ráno)“, řádek 22 tabulky teorií a oddíl „Teorie 22“, tři skripty a jejich výpisy, a výpis `data/f66r_words_from_circles_run.txt` (podoba z 8:23). Do skriptů, výpisů ani dokumentů jsem nesáhla; tenhle soubor je jediný, který jsem zapsala.
+Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84 v `docs/FAKTA.md`, jejich zápisy ve `remotefox_analyza_kola_pokusy.md`, odrážky v `ZMENY.md` a `EXPERIMENTY.md`, na stránce `remotefox_analyza_spojeni_dokumentu.md` souhrn „Kde to stojí (8. 10. ráno)“, řádek 22 tabulky teorií a oddíl „Teorie 22“, tři skripty a jejich výpisy, a výpis `data/f66r_words_from_circles_run.txt` (podoba z 8:23). Do skriptů, výpisů ani dokumentů jsem nesáhla; tenhle soubor je jediný, který jsem zapsala.
 
 **Čísla řádků platí pro commit `8f48e93`.** Vlastní kontrolní počty (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/check3_*.py`; importují funkce skriptů, zdroj `f66r_counting.py` upravují jen v paměti) jsou označené **„vlastní počet“**. Co je jen ze čtení kódu a výpisu, je označené **„čtením“**.
 
@@ -18,7 +18,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 
 ### 1. I84 je teorie 18 měřená měkčí mírou; „slovník téhož druhu“ čísla nenesou (vážný)
 
-**Co je špatně.** Zápis, souhrn i `ZMENY.md` čtou výsledek jako „sloupec je slovník téhož druhu jako kolo“ (`ZNACKY.md:2512`, `ZMENY.md:13`, stránka `:9`, `:72`, `:254`). Průměr 0,757 ale stojí na sedmi slovech ze dvou rodin a na `saiin`; ostatních osm slov kolu blíž není.
+**Co je špatně.** Zápis, souhrn i `ZMENY.md` čtou výsledek jako „sloupec je slovník téhož druhu jako kolo“ (`remotefox_analyza_kola_pokusy.md:2512`, `ZMENY.md:13`, stránka `:9`, `:72`, `:254`). Průměr 0,757 ale stojí na sedmi slovech ze dvou rodin a na `saiin`; ostatních osm slov kolu blíž není.
 
 **Důkaz (vlastní počet,** `check3_b.py`, `check3_d.py`; nula skriptu, 20 000 tažených sloupců**).**
 
@@ -31,7 +31,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 | všech 15 proti slovům se stejnou dvojicí | 0,757 | 0,677 | 0,28 % |
 
 - **Druh slova vysvětlí třetinu přebytku** (čekání stoupne z 0,634 na 0,677, tedy o 0,043 z 0,123). Zbylé dvě třetiny jsou dva běhy (`sa` `l` `y`, `dar` `y`) a jejich sourozenci.
-- **„Jedno slovo z každé rodiny“ rodiny nevyřazuje.** Ponechaná `rary` a `sals` mají 0,75 právě díky `dary` a `sal` (`data/f66r_words_from_wheel_run.txt:5`, `:6`). Věta „to je k listu přísné“ (`ZNACKY.md:2506`) platí jen napůl.
+- **„Jedno slovo z každé rodiny“ rodiny nevyřazuje.** Ponechaná `rary` a `sals` mají 0,75 právě díky `dary` a `sal` (`data/f66r_words_from_wheel_run.txt:5`, `:6`). Věta „to je k listu přísné“ (`remotefox_analyza_kola_pokusy.md:2506`) platí jen napůl.
 - **Mezi patnácticemi popisků** leží těch osm slov 0,029 nad svými slovy k porovnání a stejně nebo výš je 33 patnáctic z 54; mezi 26 kruhovými texty je pro ně f57v čtvrté (za fRos, f69r, f71r).
 - **Test vznikl po shodách.** Docstring to říká sám (`scripts/f66r_words_from_wheel.py:38` a `:39`: „Seen beforehand“); tvary (běhy do čtyř, oba směry) jsou převzaté z teorie 18, která vznikla nad postřehem `sa l y`.
 
@@ -41,7 +41,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 
 ### 2. `dar` `y` „pozpátku“ je třetí způsob čtení, ne čtení proti směru zápisu (vážný)
 
-**Co je špatně.** `forms_of` (`scripts/f66r_words_from_wheel.py:186` až `:190`) bere položky běhu v obráceném pořadí a každou skládá z glyfů po směru. U samostatných značek je to totéž co čtení pozpátku; u `y` `dar` ne. Čtvrtý prstenec má `… s d y dar teodar …`: po směru `ydar`, proti směru `rady`. `dary` na kole není ani v jednom směru čtení. Dokumenty píšou „`dar` `y` pozpátku“ a „čteno pozpátku“ (`ZNACKY.md:2485`, stránka `:242`, `ZMENY.md:13`). Na `dary` visí i `rary` a `fary` (0,75 jen přes tenhle tvar).
+**Co je špatně.** `forms_of` (`scripts/f66r_words_from_wheel.py:186` až `:190`) bere položky běhu v obráceném pořadí a každou skládá z glyfů po směru. U samostatných značek je to totéž co čtení pozpátku; u `y` `dar` ne. Čtvrtý prstenec má `… s d y dar teodar …`: po směru `ydar`, proti směru `rady`. `dary` na kole není ani v jednom směru čtení. Dokumenty píšou „`dar` `y` pozpátku“ a „čteno pozpátku“ (`remotefox_analyza_kola_pokusy.md:2485`, stránka `:242`, `ZMENY.md:13`). Na `dary` visí i `rary` a `fary` (0,75 jen přes tenhle tvar).
 
 **Důkaz (vlastní počet,** `check3_b.py`, `check3_j.py`**).**
 
@@ -55,7 +55,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 | po směru a bez takových běhů | 319 | 0,624 | 0,611 | 35,5 % | 61,2 % | 25,2 % |
 | běhy nejvýš dvou položek | 271 | 0,723 | 0,623 | 0,11 % | 0,85 % | 6,05 % |
 
-- **Různých tvarů je 704,** ne „kolem tisíce“ (`ZNACKY.md:2514`, `docs/FAKTA.md:315`).
+- **Různých tvarů je 704,** ne „kolem tisíce“ (`remotefox_analyza_kola_pokusy.md:2514`, `docs/FAKTA.md:315`).
 - **Jen s celými položkami nezbyde nic;** stejně to má nová část výpisu hlavní relace (`data/f66r_words_from_circles_run.txt`: f57v 9. z 26, a kolo jen ze slov s běhy 0,019 nad, 29,72 %).
 - **Výsledek tedy stojí na bězích samostatných značek** (`sa` `l` `y`, `d` `o` `l`, `o` `r`) **a na jednom běhu s prohozenými položkami.** To je postřeh RemoteFox doslova, ne víc.
 
@@ -126,11 +126,11 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 | stránka `:9` | „Jedna věc ale vyšla…: slova sloupce jsou slovník, který stojí na kole.“ | tři slova z patnácti jsou na kole psaná celá; nálezy 1 a 2 |
 | stránka `:13` | „hlavně v prvním prstenci: `saiin`, `sa l y` a `dar y` tam jsou celá“ | `dar` `y` je ve čtvrtém prstenci a jen s prohozenými položkami |
 | stránka `:13`, `:72`, `:252` | „žádný z 3 000“, „Rodiny to nevysvětlí“ | 0,07 až 0,33 %; po jednotkách 0,6 %; nález 3 |
-| stránka `:254`, `ZNACKY.md:2512`, `ZMENY.md:13` | „sloupec je slovník téhož druhu jako kolo“ | druh nese třetinu; osm slov mimo rodiny nic; nález 1 |
+| stránka `:254`, `remotefox_analyza_kola_pokusy.md:2512`, `ZMENY.md:13` | „sloupec je slovník téhož druhu jako kolo“ | druh nese třetinu; osm slov mimo rodiny nic; nález 1 |
 | stránka `:72` | „ano pro slovník, ne jako pravidlo“ | „ne jako pravidlo“ sedí; „ano pro slovník“ ne |
-| `ZNACKY.md:2479`, `docs/FAKTA.md:315`, `EXPERIMENTY.md:591` | „drží i s rodinami“, „2. z 55“ | čísla sedí s výpisem; chybí, že obojí stojí na bězích značek a na `dar` `y` |
-| `ZNACKY.md:2514` | Meze: „běhy čtené proti směru zápisu jsou volba (`dary`)“ | poctivé, ale nepřesné: není to čtení proti směru; a do souhrnu se to nedostalo |
-| `ZNACKY.md:2479` | „Nese to první prstenec“ | sedí (jen po směru: 0,07 %; jedno slovo z rodiny 1,15 %; osm slov mimo rodiny 7,0 %) |
+| `remotefox_analyza_kola_pokusy.md:2479`, `docs/FAKTA.md:315`, `EXPERIMENTY.md:591` | „drží i s rodinami“, „2. z 55“ | čísla sedí s výpisem; chybí, že obojí stojí na bězích značek a na `dar` `y` |
+| `remotefox_analyza_kola_pokusy.md:2514` | Meze: „běhy čtené proti směru zápisu jsou volba (`dary`)“ | poctivé, ale nepřesné: není to čtení proti směru; a do souhrnu se to nedostalo |
+| `remotefox_analyza_kola_pokusy.md:2479` | „Nese to první prstenec“ | sedí (jen po směru: 0,07 %; jedno slovo z rodiny 1,15 %; osm slov mimo rodiny 7,0 %) |
 
 Rozlišení „slovník“ proti „pravidlo“ je vedené správně v tom, že se netvrdí pravidlo. Chybí třetí možnost, kterou čísla nesou nejlíp: **tři přesné shody a jejich sourozenci,** tedy totéž co teorie 18.
 

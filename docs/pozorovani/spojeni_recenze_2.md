@@ -1,6 +1,6 @@
 # Nezávislá recenze zápisů I77 až I81 a ranního souhrnu (8. 10. 2026, 7:35 až 7:50)
 
-Zadání: hledat, co je špatně. Četla jsem řádky I77 až I81 v `docs/FAKTA.md`, jejich zápisy ve `ZNACKY.md`, oddíl 8. 10. 2026 v `ZMENY.md`, seznam odkazů v `EXPERIMENTY.md`, souhrn „Kde to stojí (8. 10. ráno)“ a zbytek stránky `remotefox_analyza_spojeni_dokumentu.md`, skripty a výpisy. Do skriptů, výpisů ani dokumentů jsem nesáhla; tenhle soubor je jediný, který jsem zapsala.
+Zadání: hledat, co je špatně. Četla jsem řádky I77 až I81 v `docs/FAKTA.md`, jejich zápisy ve `remotefox_analyza_kola_pokusy.md`, oddíl 8. 10. 2026 v `ZMENY.md`, seznam odkazů v `EXPERIMENTY.md`, souhrn „Kde to stojí (8. 10. ráno)“ a zbytek stránky `remotefox_analyza_spojeni_dokumentu.md`, skripty a výpisy. Do skriptů, výpisů ani dokumentů jsem nesáhla; tenhle soubor je jediný, který jsem zapsala.
 
 **Čísla řádků platí pro commit `cc014b0`** (7:44). Ten přišel během recenze: přepočítal teorie 9 a 10 skriptem (I82), přidal teorie 20 a 21 (I83) a v souhrnu založil skupinu „Stopy na hraně“. Dvě věci, které jsem do té doby měla jako nálezy (číslované znaky jako druhé znaky odstavců bez znaku 195; stopa ruky 1 vedená pod „Co testy nevidí“), tím byly opravené a v nálezech nejsou. I82 a I83 jsem nerecenzovala.
 
@@ -25,7 +25,7 @@ Vlastní kontrolní počty (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/
 | Co drží: zvláštní znaky 169, 172, `sh` | `:13` | I71 | drobnost: 169 ve třetím prstenci je čtení z téže noci, ne údaj přepisu (`docs/FAKTA.md:302`); souhrn to neříká |
 | Co drží: sedm slov je jedna šablona, „každé stojí právě u dvou znaků a pět z nich má svou poslední souhlásku mezi nimi“ | `:14` | I77 | chybí „vybráno po prohlédnutí“ a „slabé“, které má FAKTA; druhá půlka je z větší části I25; nález 5 |
 | Co drží: tři řádky na `sair` jsou druhé řádky odstavců | `:15` | I82 (`data/f66r_paragraphs_run.txt:36`, `:40`) | sedí s výpisem; vzor vybraný po prohlédnutí na třech řádcích, což souhrn neříká |
-| Co drží: dvojice značek jsou běžné sousední dvojice písma, „u každé ruky“ | `:16` | I76 | drží; u ruky 3 p až 0,068 a ruka 5 p nemá (`ZNACKY.md:2324`, `:2325`) |
+| Co drží: dvojice značek jsou běžné sousední dvojice písma, „u každé ruky“ | `:16` | I76 | drží; u ruky 3 p až 0,068 a ruka 5 p nemá (`remotefox_analyza_kola_pokusy.md:2324`, `:2325`) |
 | Co drží: háčky „jsou jeden znak, `r`“ | `:17` | I79 | „jeden tvar“ ano, „`r`“ ne; nález 2 |
 | Co padlo: sloupec slov na čtvrtém prstenci | `:21` | I70, I79 | drží (vlastní počet v nálezu 2) |
 | Co padlo: znak před řádkem jako nastavení | `:22` | I72 | devět ze šestnácti znaků f66r má jediný řádek a tam test nevidí nic (stránka `:77`); „padlo“ platí jen pro znaky s více řádky |
@@ -45,15 +45,15 @@ Vlastní kontrolní počty (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/
 
 ### 2. I79: čtenáři nesou „jeden tvar“; „a to `r`“ kontrola nenese (vážný až střední)
 
-**Kde.** `docs/FAKTA.md:310` (nadpis „jsou jeden tvar, a to `r`“); `ZNACKY.md:2254` (tučný výsledek, „kontrola prošla“); `ZMENY.md:17`; `EXPERIMENTY.md:586` („ano, `r`; … kontrola na známých znacích prošla“, bez výhrady); stránka `:17`, `:52`, `:118`, `:119`.
+**Kde.** `docs/FAKTA.md:310` (nadpis „jsou jeden tvar, a to `r`“); `remotefox_analyza_kola_pokusy.md:2254` (tučný výsledek, „kontrola prošla“); `ZMENY.md:17`; `EXPERIMENTY.md:586` („ano, `r`; … kontrola na známých znacích prošla“, bez výhrady); stránka `:17`, `:52`, `:118`, `:119`.
 
 **Arch okem (vlastní pohled na `images/teorie/f57v_hacky_naslepo.jpg`).** S kódováním souhlasím u všech 24 dlaždic; M (106°) je vybledlá šikmá čára s kaňkou a dala bych jí „nejde říct“ (čtenáři si u ní sami dali jistotu 2, 2, 2, 1; `data/f57v_hook_shapes_raters.tsv:14`, `:38`, `:62`, `:86`). Háčky E, R, S, U (282°, 70°, 24°, 137°) jsou si navzájem podobné k nerozeznání: hladký oblouk dolů doleva zakončený kaňkou. Že je to jeden tvar, beru.
 
 **Co je špatně.**
 
-- **Rys „ocásek, nebo miska“ odděluje `s` na začátku slova od znaků, které stojí samy, ne `s` od `r`.** Ze sedmi misek stojí šest na začátku slova, napojené na další znak (D, F, L, O, P, Q). Samostatně stojící `s` se známým čtením jsou na archu dvě: C (miska) a A (ocásek, všichni čtyři; `data/f57v_hook_shapes_run.txt:5`, `:7`). Kontrola pro otázku, o kterou jde (samostatný znak: `r`, nebo `s`?), je tedy 1 ze 2. Zápis to má v mezích (`ZNACKY.md:2269`), tučný výsledek a čtyři další místa říkají „kontrola prošla“ a „je to `r`“.
+- **Rys „ocásek, nebo miska“ odděluje `s` na začátku slova od znaků, které stojí samy, ne `s` od `r`.** Ze sedmi misek stojí šest na začátku slova, napojené na další znak (D, F, L, O, P, Q). Samostatně stojící `s` se známým čtením jsou na archu dvě: C (miska) a A (ocásek, všichni čtyři; `data/f57v_hook_shapes_run.txt:5`, `:7`). Kontrola pro otázku, o kterou jde (samostatný znak: `r`, nebo `s`?), je tedy 1 ze 2. Zápis to má v mezích (`remotefox_analyza_kola_pokusy.md:2269`), tučný výsledek a čtyři další místa říkají „kontrola prošla“ a „je to `r`“.
 - **Stránka kontrolu podává výběrem:** „`s` z prvního prstence misku (C, D, F, L, O, P, Q)“ (`:119`). Dlaždice A, jediné další samostatné `s`, je ze třetího prstence a ve větě chybí.
-- **A vypadá jako háčky čtvrtého prstence** (stejný oblouk s malým zakončením dole). Zápis z toho vyvozuje, že `s y` ve třetím prstenci je `r y` (`ZNACKY.md:2266`). Stejně dobře z toho plyne opak: samostatné `s` na kole má ocásek a háčky čtvrtého prstence můžou být všechny `s`. Mezi těmi dvěma čteními arch nerozhoduje.
+- **A vypadá jako háčky čtvrtého prstence** (stejný oblouk s malým zakončením dole). Zápis z toho vyvozuje, že `s y` ve třetím prstenci je `r y` (`remotefox_analyza_kola_pokusy.md:2266`). Stejně dobře z toho plyne opak: samostatné `s` na kole má ocásek a háčky čtvrtého prstence můžou být všechny `s`. Mezi těmi dvěma čteními arch nerozhoduje.
 - **Druhý rys, na který se nikdo neptal:** `r` řady mají většinou ostrý lomený ocásek se zpětným tahem (H, K, N, V, W, X), háčky čtvrtého prstence hladký oblouk s kaňkou (E, R, S, U; podobně A a T). To je můj dojem z jednoho archu, ne měření; říká ale, že „jako `r` řady“ otázka nezměřila.
 - **Čtyři čtenáři jsou jeden čtenář čtyřikrát** (běhy jednoho modelu s rysem zadaným předem); „shoda 24 z 24“ je opakovatelnost, ne nezávislost. FAKTA to říká, souhrn a `EXPERIMENTY.md:586` uvádějí shodu jako doklad.
 
@@ -67,7 +67,7 @@ Vlastní kontrolní počty (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/
 
 Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 %“ v I79 ale z výpisu I79 není:** je z kalibrace pro dva háčky (`data/f66r_match_calibration_run.txt:30`, 0,477 %), ne pro tři, které I79 našel; pro tři je to 0,28 % (vlastní počet; `data/f66r_wheel_match_run.txt:50` má pro příbuzné čtení 0,20 %). Závěr se tím nemění.
 
-**Kam se „`r`“ propisuje.** Do I81 (řádek „háčky jako `r`“ je podaný jako opravené čtení; nález 4), do mezí I80 („které jsou podle I79 `r`“, `ZNACKY.md:2396`) a do souhrnu.
+**Kam se „`r`“ propisuje.** Do I81 (řádek „háčky jako `r`“ je podaný jako opravené čtení; nález 4), do mezí I80 („které jsou podle I79 `r`“, `remotefox_analyza_kola_pokusy.md:2396`) a do souhrnu.
 
 **Jak opravit.** Všude „jeden tvar; přepis je čte třikrát `r` a třikrát `s` a arch mezi `r` a `s` nerozhodl (ze dvou samostatných `s` má jedno ocásek)“. Kontrola, která by rozhodla: samostatně stojící `s` a `r`, jejichž čtení sporné není, od téže ruky (sloupec znaků f66r má `s` dvakrát a `r` jednou; samostatné znaky na f49v), aspoň po šesti, a k otázce na spodek přidat otázku na zakončení (lomený tah, nebo oblouk).
 
@@ -75,7 +75,7 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 
 ### 3. I77, teorie 18: „tolik, kolik dá četnost“ je ze špatné nuly (střední; mění výsledek zkoušky)
 
-**Kde.** `scripts/f66r_column_alone.py:350` až `:357`; `data/f66r_column_alone_run.txt:119` až `:122`; `docs/FAKTA.md:308` („čekáno 2,5 (47,8 %)“); `ZNACKY.md:2302`, `:2308`; `ZMENY.md:20` („tolik dá četnost“); `EXPERIMENTY.md:584` (teorii 18 nezmiňuje); stránka `:67` a `:229`.
+**Kde.** `scripts/f66r_column_alone.py:350` až `:357`; `data/f66r_column_alone_run.txt:119` až `:122`; `docs/FAKTA.md:308` („čekáno 2,5 (47,8 %)“); `remotefox_analyza_kola_pokusy.md:2302`, `:2308`; `ZMENY.md:20` („tolik dá četnost“); `EXPERIMENTY.md:584` (teorii 18 nezmiňuje); stránka `:67` a `:229`.
 
 **Co je špatně (čtením).** Čekaný počet je `15 × podíl slov běžícího textu psaných položkami kola` (12,6 % jednou položkou, 4,3 % dvěma až čtyřmi). Ten podíl nesou běžná slova (`ol` 554krát, `or` 390krát, `dy`, `dol`, `saiin`, `ar`). Slova sloupce běžná nejsou: pět z patnácti v knize vůbec není (`salf`, `fary`, `qotesy`, `qolsa`, `raral`), šest dalších stojí nejvýš šestkrát. Výpis sám uvádí o řádek výš, že z různých slov knihy je položkami kola psáno 0,6 % a 0,5 % (`:119`), tedy desetkrát až dvacetkrát míň, a zápis bere to větší číslo.
 
@@ -95,9 +95,9 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 
 ### 4. I81: stopa stojí na jedné položce prstence, ne na pravidle čtení; „odpovídá dvanáctině švů“ je hrubý přesun (střední)
 
-**Kde.** `docs/FAKTA.md:312`; `ZNACKY.md:2350`, `:2359`, `:2361`, `:2366`; `ZMENY.md:15`; `EXPERIMENTY.md:588`; stránka `:28` a `:89`.
+**Kde.** `docs/FAKTA.md:312`; `remotefox_analyza_kola_pokusy.md:2350`, `:2359`, `:2361`, `:2366`; `ZMENY.md:15`; `EXPERIMENTY.md:588`; stránka `:28` a `:89`.
 
-**Kód (čtením a přepočtem).** Chybu jsem nenašla. Oprava nuly je správná: `orders` se losují jednou na čtení a jdou přes všech šest podob (`scripts/wheel_ring4_step.py:81`, `:85`, `:88`); totéž u rukou 2 a 3 (`:106`, `:108`). Kroky −17 až +17 jsou všech 34 posunů na prstenci o 35 místech, výběr kroku je tedy zaplacený celý. Čísla ve FAKTA, `ZNACKY.md` a `ZMENY.md` sedí s výpisem (`data/wheel_ring4_step_run.txt:12` až `:15`, `:25` až `:27`, `:33` až `:40`, `:46`).
+**Kód (čtením a přepočtem).** Chybu jsem nenašla. Oprava nuly je správná: `orders` se losují jednou na čtení a jdou přes všech šest podob (`scripts/wheel_ring4_step.py:81`, `:85`, `:88`); totéž u rukou 2 a 3 (`:106`, `:108`). Kroky −17 až +17 jsou všech 34 posunů na prstenci o 35 místech, výběr kroku je tedy zaplacený celý. Čísla ve FAKTA, `remotefox_analyza_kola_pokusy.md` a `ZMENY.md` sedí s výpisem (`data/wheel_ring4_step_run.txt:12` až `:15`, `:25` až `:27`, `:33` až `:40`, `:46`).
 
 **Vlastní počet** (funkce skriptu, 2 000 rozdání, jiné semínko, průměr šesti podob, krok vždy +2):
 
@@ -114,8 +114,8 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 - **Stopa pod 5 % stojí na jediné položce prstence.** Slovo `teodar` stojí dvě místa za `y` a dává `y`→`t` (126 proti 61,3). Ostatní slova prstence (`aiin`, `ar`, `dar`, `otodal`, `sheky`, `oteeody`) čtená prvním glyfem tam můžou zůstat a číslo je stejně 6,7 %, s háčky jako `r` 12,2 %. Zápis říká „stojí na jednom pravidle čtení“; přesněji stojí na jednom slově.
 - **Dvě ze čtyř nesoucích dvojic jsou jedna známá věc.** `y`→`k` a `y`→`t` je vysoký znak po `-y` (D18), a `k` s `t` jsou volné tvary. Prstenec má `y` dvakrát, jednou dvě místa před `k`, jednou dvě místa před `teodar`. Nula to započítává (rozdává tytéž položky), takže procento je v pořádku; věta „krok říká šev ruky 1“ ale znamená „prstenec má `y` dvakrát dvě místa před vysokým znakem a `l` dvě místa před `d`“.
 - **„S háčky jako `r` je to slabší“ čísla nenesou.** 0,75 a 2,25 % ve výpisu, 1,05 a 1,40 % u mě: při 2 000 rozdáních je nejistota každého čísla asi ±0,4 až 0,6 bodu a obě čtení se neliší. Se všemi šesti háčky jako `s`, což arch I79 nevylučuje (nález 2), je to 0,10 %. Čtení háčků tedy číslem hýbe mezi 0,1 a 2 %; to je další volba, kterou nikdo neřekl předem.
-- **„Odpovídá pravidlu, které by řídilo zhruba dvanáctinu švů“ (`ZNACKY.md:2361`, `ZMENY.md:15`, stránka `:89`).** Skutečný přebytek je 1 046 − 682,2 = 364 švů z 9 004, tedy 4,0 % (`data/wheel_ring4_step_run.txt:46`; počet švů vlastní počet). Kontrola při 4,2 % přesunutých švů dává medián 40,7 % a vidí 1 kolo z 10 (`:25`). Ruka 1 má tedy číslo, jaké zasazené pravidlo dává až při dvojnásobném přesunu, protože její přebytek sedí v několika těžkých políčkách švu, ne rovnoměrně. `planted` navíc počítá přesun hrubě, i s tím, co už na cíli stálo (`scripts/wheel_ring4_step.py:168` až `:171`). Kontrola říká, od kdy test vidí; neříká, kolik švů by pravidlo u ruky 1 řídilo.
-- **„Jsou to nejsilnější dvojice švu ruky 1 vůbec“ (`ZNACKY.md:2359`) sedí zhruba** (vlastní počet): podle přebytku jsou `l`→`d`, `y`→`k`, `y`→`t` druhá, třetí a pátá; první je `y`→`q` (405 proti 256,1), které na kole být nemůže.
+- **„Odpovídá pravidlu, které by řídilo zhruba dvanáctinu švů“ (`remotefox_analyza_kola_pokusy.md:2361`, `ZMENY.md:15`, stránka `:89`).** Skutečný přebytek je 1 046 − 682,2 = 364 švů z 9 004, tedy 4,0 % (`data/wheel_ring4_step_run.txt:46`; počet švů vlastní počet). Kontrola při 4,2 % přesunutých švů dává medián 40,7 % a vidí 1 kolo z 10 (`:25`). Ruka 1 má tedy číslo, jaké zasazené pravidlo dává až při dvojnásobném přesunu, protože její přebytek sedí v několika těžkých políčkách švu, ne rovnoměrně. `planted` navíc počítá přesun hrubě, i s tím, co už na cíli stálo (`scripts/wheel_ring4_step.py:168` až `:171`). Kontrola říká, od kdy test vidí; neříká, kolik švů by pravidlo u ruky 1 řídilo.
+- **„Jsou to nejsilnější dvojice švu ruky 1 vůbec“ (`remotefox_analyza_kola_pokusy.md:2359`) sedí zhruba** (vlastní počet): podle přebytku jsou `l`→`d`, `y`→`k`, `y`→`t` druhá, třetí a pátá; první je `y`→`q` (405 proti 256,1), které na kole být nemůže.
 
 **Jak opravit.** „Stopa stojí na slově `teodar` dvě místa za `y` (bez něj 7 až 12 %) a na tom, že prstenec má `l` dvě místa před `d`; `y`→`k` a `y`→`t` jsou D18. Čtení háčků číslem hýbe mezi 0,1 a 2 %.“ Větu o dvanáctině švů nahradit „test vidí zasazený krok od 8 % přesunutých švů; přebytek u ruky 1 je 4 % švů“.
 
@@ -123,13 +123,13 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 
 ### 5. I77, teorie 16 a 17: dvě věci, které „drží“, jsou jedna tabulka viděná předem; jedna z nich je z větší části I25; „počet znaků = počet řádků“ nesedí s výpisy (menší až střední)
 
-**Kde.** `docs/FAKTA.md:308`; `ZNACKY.md:2302`, `:2306`, `:2307`, `:2310`; `ZMENY.md:20`; `EXPERIMENTY.md:584`; stránka `:14` (souhrn), `:65`, `:66`, `:226`, `:227`.
+**Kde.** `docs/FAKTA.md:308`; `remotefox_analyza_kola_pokusy.md:2302`, `:2306`, `:2307`, `:2310`; `ZMENY.md:20`; `EXPERIMENTY.md:584`; stránka `:14` (souhrn), `:65`, `:66`, `:226`, `:227`.
 
 **Co je špatně (čtením).**
 
 - **„Poslední souhláska mezi znaky u 5 ze 7 (0,4 %)“ je z větší části I25.** Čtyři z těch pěti slov (`rary`, `sals`, `salf`, `fary`) končí znakem, u kterého stojí; to je I25 (4 z 15), známé před nocí. Nové je jedno slovo (`saly`, `y` pod ním). 0,4 % vzniká omezením I25 na podmnožinu vybranou po prohlédnutí (šablona) a je to jedno z deseti čísel té tabulky (pět měr × všechna slova a slova se šablonou; `data/f66r_column_alone_run.txt:95` až `:99`); přes všech 15 slov je to 5,2 % (`:95`). FAKTA má „slabé, viděno předem“ a „navazuje na I25“; souhrn (`:14`) to podává jako druhou samostatnou věc, která drží.
 - **„Všech sedm má právě dva znaky (0,56 %)“:** statistika „právě dva“ je zvolená podle tabulky; jako rozdíl průměrů je to 19,0 % (`:84`). Zápis to říká, souhrn ne.
-- **„Počet znaků u slova je zároveň počet řádků, které slovo zabírá“ (`docs/FAKTA.md:308`, `ZNACKY.md:2310`, `ZMENY.md:20`) neplatí u dvou slov, a obě mají šablonu.** Znaků je 34, řádků 32. Řádky podle slova sloupce: 2, 2, 3, 2, 3, 2, 2, **1**, 3, 2, **1**, 3, 2, 3, 1 (`data/f66r_lines_alike_run.txt:34`); znaky: 2, 2, 3, 2, 3, 2, 2, **2**, 3, 2, **2**, 3, 2, 3, 1 (`data/f66r_column_alone_run.txt:5` až `:19`). Bez řádku jsou `o` u `fary` a `t` u `doly` (`data/f66r_paragraphs_run.txt:11`). V řádcích má sedm slov se šablonou 2, 2, 2, 2, 2, 1, 1. „Právě dva znaky“ je tedy vlastnost sloupce znaků, ne počtu řádků, a výhrada „může to být rozvržení listu“ je podaná větou, která neplatí.
+- **„Počet znaků u slova je zároveň počet řádků, které slovo zabírá“ (`docs/FAKTA.md:308`, `remotefox_analyza_kola_pokusy.md:2310`, `ZMENY.md:20`) neplatí u dvou slov, a obě mají šablonu.** Znaků je 34, řádků 32. Řádky podle slova sloupce: 2, 2, 3, 2, 3, 2, 2, **1**, 3, 2, **1**, 3, 2, 3, 1 (`data/f66r_lines_alike_run.txt:34`); znaky: 2, 2, 3, 2, 3, 2, 2, **2**, 3, 2, **2**, 3, 2, 3, 1 (`data/f66r_column_alone_run.txt:5` až `:19`). Bez řádku jsou `o` u `fary` a `t` u `doly` (`data/f66r_paragraphs_run.txt:11`). V řádcích má sedm slov se šablonou 2, 2, 2, 2, 2, 1, 1. „Právě dva znaky“ je tedy vlastnost sloupce znaků, ne počtu řádků, a výhrada „může to být rozvržení listu“ je podaná větou, která neplatí.
 
 **Teorie 15 (běžící text): síla (vlastní počet).** Zápis kontrolu nemá. Stejné skóre švu na patnácti slovech knihy jdoucích za sebou (dva sousední řádky; 163 vzorků) vyjde pod 5 % v 51 % případů, na osmi slovech jednoho řádku ve 33 %. Skutečný běžící text by tedy test poznal asi v polovině případů; „sloupec není běžící text“ (71,8 %) je „padlo slabě“, jak má zápis, ne „nic“ bez výhrady, jak má souhrn (`:24`).
 
@@ -141,7 +141,7 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 
 ### 6. I80: síla je podaná včetně pravidel, na kterých se vybírala míra; každý řádek kontroly je jeden zasazený text (menší)
 
-**Kde.** `docs/FAKTA.md:311`; `ZNACKY.md:2376`, `:2390`; `ZMENY.md:16`; stránka `:88`.
+**Kde.** `docs/FAKTA.md:311`; `remotefox_analyza_kola_pokusy.md:2376`, `:2390`; `ZMENY.md:16`; stránka `:88`.
 
 **Co je špatně (čtením výpisu a docstringu; kód jen zčásti).**
 
@@ -159,7 +159,7 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 ### 7. Drobnosti
 
 - **`EXPERIMENTY.md:586`** je nejsilnější znění I79 v repozitáři („ano, `r`; … kontrola na známých znacích prošla“) a nemá žádnou z mezí zápisu.
-- **`ZNACKY.md:2396` a `docs/FAKTA.md:311`** berou „háčky jsou `r`“ jako dané („které jsou podle I79 `r`“).
+- **`remotefox_analyza_kola_pokusy.md:2396` a `docs/FAKTA.md:311`** berou „háčky jsou `r`“ jako dané („které jsou podle I79 `r`“).
 - **Řádky I77, I78, I79 a I80 v `docs/FAKTA.md` nemají značku výhrady,** ačkoli I77 a I78 mají v nadpisu „slabé“ a všechny „bez recenze“. I81 ji má.
 - **I78, počet slov:** poslední řádek při novém naplnění bere všechna zbylá slova (`scripts/f66r_lines_alike.py`, `filled`), což může rozptyl naplnění zvedat a poměr tlačit pod 1 (předpověď, která nevyšla, 0,73 až 0,77). Mezi stránkami se měří stejně, takže pořadí f66r (20. až 56. z 90) to neovlivní. Nepřepočítáno.
 

@@ -22,7 +22,7 @@ Pod kolem se dá napsat nebo vybrat řádek rukopisu. Každý jeho znak (nebo je
 
 ## Pomůcka z pokusu
 
-Sbalená pod tím je pomůcka, kterou jsme podle teorie kola postavily a měřily (`docs/FAKTA.md` I39, [zápis](../ZNACKY.md#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni)): napíše se latinská věta a je vidět po slabikách, co z ní pomůcka udělá a v jakém nastavení. Není to nakreslené kolo čtené doslova; z listu si bere jen pořadí řady sedmnácti.
+Sbalená pod tím je pomůcka, kterou jsme podle teorie kola postavily a měřily (`docs/FAKTA.md` I39, [zápis](../remotefox_analyza_kola_pokusy.md#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni)): napíše se latinská věta a je vidět po slabikách, co z ní pomůcka udělá a v jakém nastavení. Není to nakreslené kolo čtené doslova; z listu si bere jen pořadí řady sedmnácti.
 
 ## Co se změnilo proti přepisu
 

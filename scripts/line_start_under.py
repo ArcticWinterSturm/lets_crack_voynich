@@ -1,7 +1,7 @@
 """
 Does the start of a line avoid the start of the line above, and which part of it does?
 
-The first step of the wheel theory (ZNACKY.md): at the start of a line the scribe makes up a glyph, another
+The first step of the wheel theory (remotefox_analyza_kola.md): at the start of a line the scribe makes up a glyph, another
 one than the line above has. The support is FAKTA E20: the same first glyph stands under itself 267 times
 where 492 are awaited. That was counted on the raw transliteration, where the first glyph of a line is now an
 extra glyph put before the word (a quarter of the lines, FAKTA A21) and now the plain start of the word. The

@@ -112,7 +112,7 @@ Dál: **`saiin` na konci prvního prstence** je v „Co drží“ (tři slova ps
 
 ### 8. I86: seznam „nejčastější“ je vybraný a dvě čísla zápisu nejsou ve výpisu
 
-- `ZNACKY.md`, odrážka „Tvar šablony po podobách“: „nejčastější `daly` (12 z 22), `dary` (10 ze 14), `chory` (7 z 11), `qoly` (5 ze 7), `sary` (4 ze 6)“. Podle četnosti je pořadí `daly` 22, `dary` 14, **`choly` 13 (na konci 3)**, `chory` 11, **`dals` 8 (3)**, `qoly` 7, `sary` 6, a **`chaly` 5 (0)**. Vynechaná jsou právě slova s nízkým podílem.
+- `remotefox_analyza_kola_pokusy.md`, odrážka „Tvar šablony po podobách“: „nejčastější `daly` (12 z 22), `dary` (10 ze 14), `chory` (7 z 11), `qoly` (5 ze 7), `sary` (4 ze 6)“. Podle četnosti je pořadí `daly` 22, `dary` 14, **`choly` 13 (na konci 3)**, `chory` 11, **`dals` 8 (3)**, `qoly` 7, `sary` 6, a **`chaly` 5 (0)**. Vynechaná jsou právě slova s nízkým podílem.
 - Počty po rukách (42 z 89, 30 ze 47, 14 z 37) a tenhle seznam jsou „rychlý počet“ a ve výpisu nejsou. Přepočítala jsem je a sedí; patří do skriptu.
 
 ## Čísla proti výpisům (úkol 4)
@@ -121,12 +121,12 @@ Neshodu mezi dokumentem a výpisem jsem nenašla. Prošla jsem po jednom:
 
 - `docs/FAKTA.md` ř. 316 (I85) proti `data/f66r_words_from_circles_run.txt` a `data/f57v_ring1_start_run.txt`: 0,122; 0,074; 0,004; 0,041; 2,9; 9. z 26 (0,017); 0,019 (29,72 %); 0,683 proti 0,757 (0,2 %); 3 proti 1,17 (0,5 %); 0,6 / 12,9 / 100 %; 16,7; 20,6; 4. a 6. z 53; 37,3; 49,1. Vše sedí.
 - `docs/FAKTA.md` ř. 317 (I86) proti `data/f66r_column_line_edges_run.txt`: 64; 182; 51,1 %; 49,4 až 54,4 %; 12,0 %; 10 ze 14; 54 ze 118; 5 ze 14; 6 z 20; 8 slov a 60 výskytů; 25,0 proti 13,8 % (14,51 %); 20,0 proti 14,5 % (26,16 %); 18 a 143; 9,1 proti 12,8 %; 17,5 proti 14,2 %. Vše sedí.
-- `ZNACKY.md`, oba zápisy (končí na ř. 2554 a 2586), tabulky i odrážky: sedí, včetně rozsahů (4,77 až 18,43 %; 1,2 až 2,8 %; 9,6 až 11,8 %; 50,1 až 54,8 %).
+- `remotefox_analyza_kola_pokusy.md`, oba zápisy (končí na ř. 2554 a 2586), tabulky i odrážky: sedí, včetně rozsahů (4,77 až 18,43 %; 1,2 až 2,8 %; 9,6 až 11,8 %; 50,1 až 54,8 %).
 - Pracovní stránka, teorie 22: „6 přeházení z tisíce; `dary` 129“, „17 a 21 bodů, 37, 49“: sedí.
 
 Dvě drobnosti, které nejsou neshoda čísla s výpisem:
 
-- `ZNACKY.md` ř. 2545 (a ř. 1484): „mezery 7, 17 a 20 bodů, I71“ u tří položek `sa` `l` `y`; výpis má před `sa` 30,4, pak 16,7 a 20,6. „7“ je nejspíš mezera uvnitř `sa`, ale věta to neříká a ve výpisu to číslo není.
+- `remotefox_analyza_kola_pokusy.md` ř. 2545 (a ř. 1484): „mezery 7, 17 a 20 bodů, I71“ u tří položek `sa` `l` `y`; výpis má před `sa` 30,4, pak 16,7 a 20,6. „7“ je nejspíš mezera uvnitř `sa`, ale věta to neříká a ve výpisu to číslo není.
 - `l`–`y` „6. nejmenší“: 20,6 má i `soefchees`–`l`; je to dělené páté a šesté místo.
 
 ## Co se nepotvrdilo

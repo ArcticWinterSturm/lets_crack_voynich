@@ -169,7 +169,7 @@ Podle pilotu se ale nevyplatí pouštět rodinu tak, jak je. Devět členů z de
 
 Tohle jsou místa, kde je potřeba oko na skenu nebo rozhodnutí:
 
-1. **Z které strany je která postava nakreslená** (horní zezadu, pravá zepředu, dolní z profilu tváří vlevo, levá z profilu tváří vpravo): jedna čtenářka, neověřeno (`ZNACKY.md`, deník 5. 10.). Na tom stojí program `v`.
+1. **Z které strany je která postava nakreslená** (horní zezadu, pravá zepředu, dolní z profilu tváří vlevo, levá z profilu tváří vpravo): jedna čtenářka, neověřeno (`remotefox_analyza_kola_pokusy.md`, deník 5. 10.). Na tom stojí program `v`.
 2. **Pořadí čtvrtin z rukou** (1 → 4 → 3 → 2): levá postava sahá k dolní a dolní k pravé; že pravá navazuje na horní a horní na levou, je doplněk, aby se kruh zavřel. Začátek u horní postavy jsem zvolila proto, že její ruka sahá k prstenci.
 3. **Co znamená „z profilu“**: tváří vpravo čtu jako o čtvrtinu po směru hodin, tváří vlevo proti směru. Mohlo by to být obráceně.
 4. **Osa zrcadlení** vede přes dvě ruce na 37° a 215° (úhly z `docs/pozorovani/f57v_kotouc.md`, bledá ruka má chybu asi 3°).

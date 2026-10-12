@@ -1,7 +1,7 @@
 """
 Is the ending of a word given by the rest of the word, and does the word before add to it?
 
-The second half of point 5 of "Co by rozhodlo" in ZNACKY.md, next to start_given_state.py (FAKTA I55). In the
+The second half of point 5 of "Co by teorii kola rozhodlo" in remotefox_analyza_kola.md, next to start_given_state.py (FAKTA I55). In the
 wheel theory the ending is made from the root by a rule, the example of which is read off ring 3 of f57v
 (`o d okeeod`, `l o lkeeol`); the state of the word before sets the start, not the ending. Known: the core
 tells 0.83 to 0.87 bit of the 2.2 bits of the ending (FAKTA G10) and the word before does not govern it (G2).

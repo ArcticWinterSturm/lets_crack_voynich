@@ -1,6 +1,6 @@
 # Bucket korpus: každá jednotka jeden bucket
 
-*Pozorování, 6. 10. 2026. Návrh RemoteFox: „Pokud víme, že každé slovo je bucket |začátek|kořen|koncovka|, nedávalo by smysl mít normalizaci, kde uděláme korpus, co bude mít jen tohle? Žádné slovo ‚a‘, pokud je samostatné, tak má být slito k před nebo potom; a vyhodit ilustrace a nechat jen hutný text, kde je to stabilní.“ ([spis teorie kola](../../ZNACKY.md#bucket-korpus)). Skripty `scripts/corpus.py` (vrstva `bucket`, kontroly), `scripts/metrics.py` (podoba `bucket`, vzorky hutného textu), `scripts/word_bits.py` (bity jednotky), `scripts/extreme_corpora.py earn`; výpisy `data/corpus/build_run.txt`, `data/word_bits_run.txt`, `data/extreme/earn_run.txt`, `data/metrics/tables/bucket.tsv`.*
+*Pozorování, 6. 10. 2026. Návrh RemoteFox: „Pokud víme, že každé slovo je bucket |začátek|kořen|koncovka|, nedávalo by smysl mít normalizaci, kde uděláme korpus, co bude mít jen tohle? Žádné slovo ‚a‘, pokud je samostatné, tak má být slito k před nebo potom; a vyhodit ilustrace a nechat jen hutný text, kde je to stabilní.“ ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#bucket-korpus-zadani-a-co-vyslo)). Skripty `scripts/corpus.py` (vrstva `bucket`, kontroly), `scripts/metrics.py` (podoba `bucket`, vzorky hutného textu), `scripts/word_bits.py` (bity jednotky), `scripts/extreme_corpora.py earn`; výpisy `data/corpus/build_run.txt`, `data/word_bits_run.txt`, `data/extreme/earn_run.txt`, `data/metrics/tables/bucket.tsv`.*
 
 ## Krátce
 
@@ -163,7 +163,7 @@ Stejná zkouška jako u ostatních podob (`scripts/extreme_corpora.py earn`, vý
 
 `scripts/word_bits.py`, výpis `data/word_bits_run.txt`. Entropie jednotky a její řetězový rozklad podle `scripts/word_parts.py`: začátek; jádro při známém začátku; koncovka při známém začátku a jádru. Tři části dají dohromady entropii jednotky. V závorce počet stejně častých voleb (2^H) a počet různých hodnot. Volné tvary sloučené, prvních 20 000 jednotek.
 
-Pět řádků rychlého počtu z 6. 10. ([spis teorie kola](../../ZNACKY.md#kolik-nese-jedna-jednotka-podle-podoby-textu)) vyšlo skriptem stejně, největší rozdíl je 0,005 bitu (zaokrouhlení).
+Pět řádků rychlého počtu z 6. 10. ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#kolik-nese-jedna-jednotka-podle-podoby-textu)) vyšlo skriptem stejně, největší rozdíl je 0,005 bitu (zaokrouhlení).
 
 **Podoba B, celý text odstavců:**
 
@@ -258,3 +258,49 @@ Entropie spočítaná z četností vychází níž, tím víc, čím víc je rů
 - Testy stavu a pořadí z teorie kola pustit na bucket korpusu vedle pěti podob; lamač tabulkové šifry má podobu `--form`, bucket v něm zatím není.
 - Kus lepený dozadu: totéž měření pro slití s předchozím slovem a rozhodnout, jestli `am`, `dy`, `ain` za slovem patří k němu.
 - Nezávislá recenze `scripts/corpus.py` (vrstva `bucket`) a `scripts/word_bits.py`.
+
+## Kolik nese jedna jednotka, podle podoby textu
+
+K otázce RemoteFox, co říkají bity o omezené abecedě. Bity na slovo jsou nejistota, které slovo přijde, když nevíme nic dalšího; 8,9 bitu je stejná nejistota jako losovat ze 480 stejně častých slov, ačkoli různých slov jsou v textu tisíce. Rozdíl mezi těmi dvěma čísly je to, že pár tvarů je hodně častých. Stejně se dá přepočítat každá část slova: kolika stejně častým volbám odpovídá.
+
+Podoba B, prvních 20 000 slov, volné tvary sloučené; rozklad je řetězový (začátek; jádro při známém začátku; koncovka při známém začátku a jádru). V závorce počet stejně častých voleb a počet různých doopravdy. Spočítáno skriptem (`scripts/word_bits.py`, `data/word_bits_run.txt`; `docs/FAKTA.md` A49); rychlý počet z odpoledne vyšel stejně.
+
+| podoba textu | slovo | začátek | jádro | koncovka | tři nejčastější jádra |
+|---|---|---|---|---|---|
+| jak je psán | 8,91 | 2,05 (4 ze 7) | 4,64 (25 z 1 311) | 2,22 (5 z 16) | `k` 24 %, prázdné 16 %, `ch` 12 % |
+| očištěný | 8,72 | 2,01 (4 ze 7) | 4,48 (22 z 1 193) | 2,23 (5 z 16) | `k` 24 %, prázdné 17 %, `ch` 12 % |
+| opatrný řez | 7,50 | 1,92 (4 ze 7) | 3,41 (11 ze 716) | 2,16 (5 z 16) | prázdné 31 %, `k` 24 %, `ch` 14 % |
+| volný řez | 7,38 | 2,00 (4 ze 7) | 3,15 (9 ze 465) | 2,24 (5 z 16) | prázdné 30 %, `k` 25 %, `ch` 15 % |
+| **na samostatná slova** | **7,94** | 1,97 (4 ze 7) | **3,68 (13 z 581)** | 2,29 (5 z 16) | `k` 25 %, prázdné 23 %, `ch` 13 % |
+| **bucket korpus** | **8,57** | 2,06 (4 ze 7) | **4,26 (19 z 989)** | 2,25 (5 z 16) | `k` 26 %, prázdné 15 %, `ch` 13 % |
+
+Stejnou mírou na 20 000 jednotkách 40 srovnávacích textů (`data/syllable_units_run.txt`): slabika 7,38 až 8,69 bitu (medián 7,86), slovo 7,83 až 10,51 (medián 8,96).
+
+- **Psané slovo nese tolik co slovo jazyka, jednotka po posledním rozdělení tolik co prostřední slabika, jednotka bucket korpusu leží mezi nimi, blíž slovu (8,57).** „Slabika na slabiku, nejvýš slovo“ sedí na bity, aniž by se muselo cokoli slévat, pokud zprávu nese celá jednotka.
+- **Pomůcka se chová jako 19 × 4 × 5 poloh, ne 13 × 4 × 5.** Jádro se řezem smrskne z 25 na 13 stejně častých voleb, ale šest desetin toho poklesu dělaly kusy bez jádra, které řez odřízl od jejich slov: v [bucket korpusu](#bucket-korpus-zadani-a-co-vyslo), kde se kusy vrátí, má jádro 19 voleb (ruce 1 / 2 / 3: 22 / 14 / 25). Začátek a koncovka se mezi podobami skoro nehnou. Řádově to sedí k počtům na kole (sedmnáct značek, pod nimi 6 až 13 různých věcí), ale počet stejně častých voleb a počet různých věcí na obrázku nejsou tatáž veličina.
+- **Kolik slévání která podoba potřebuje.** Když zprávu nese celá jednotka, žádné. Kdyby ji neslo jen jádro a vstupem byla slabika (7,9 bitu), padalo by na jedno jádro asi osmnáct různých slabik po řezu (jádro 3,7 bitu) a asi dvanáct v bucket korpusu (4,3 bitu).
+- **Kolik z toho je vidět jako stav.** Skoro nic: konec předchozího slova vysvětlí ze dvou bitů začátku asi čtvrt bitu (šev 0,13 až 0,25), arch z koncovky kolem 0,12 až 0,15. Zbytek je buď zpráva, nebo volba písaře. Věta „začátek je celý stav; na vstup zbývá pět až šest bitů“, která stála v listu vlastností šifry, byla silnější než měření.
+- **Meze.** Míra se z dvaceti tisíc slov počítá s chybou směrem dolů; platí srovnání mezi řádky, ne čísla sama. Starší rozklad 1,41 + 5,26 + 2,24 (A11) je z prvních dnů a dělil slovo jinak; dnešním dělením nevyjde, i když součet sedí. A čísla visí na podobě textu: řezy vyrábějí hlavně jednotky bez jádra (16 % jak je psán, 23 až 31 % po řezech). Proto návrh níž.
+
+## Bucket korpus: zadání a co vyšlo
+
+> „Pokud víme, že každé slovo je bucket |začátek|kořen|koncovka|, nedávalo by smysl mít normalizaci, kde uděláme korpus, co bude mít jen tohle? Žádné slovo ‚a‘, pokud je samostatné, tak má být slito k před nebo potom; a vyhodit ilustrace a nechat jen hutný text, kde je to stabilní. Nazvat to bucket korpusem.“ (RemoteFox, 6. 10. 2026)
+
+Hypotéza říká, že pomůcka vydá jeden bucket na jednotku vstupu, takže se má měřit na textu, kde je jednotkou právě jeden bucket. Žádná z pěti podob taková není: psaný text má slitá slova o dvou bucketech, řezy naopak vyrábějí kusy, které bucket nejsou.
+
+- **Jedno pravidlo, dva směry.** Slovo ze dvou bucketů se rozdělí (`chedyqokal` → `chedy` + `qokal`); kus, který bucket není, se přilepí k sousedovi. Ke kterému, říká rukopis sám: `l` píše dohromady s dalším slovem v 90 % případů, `r` v 78 %, `ol` v 71 % (A17), tedy dopředu.
+- **Jen hutný text.** Řádky přerušené kresbou a popisky ven; korpus už příznak přerušeného řádku a vzorky souvislého textu má. Odhad, že tím vypadne skoro celá ruka 1, nevyšel: v hutném vzorku zůstane ruce 1 7 024 slov z 10 481, ruce 2 9 574 z 10 806 a ruce 3 11 520 z 11 703.
+- **Kdy je jednotka bez jádra bucket.** `daiin` je zjevně slovo a jádro nemá; `ol` stojí samo ve čtvrtině případů, `or` a `ar` v polovině. Návrh: co se píše většinou slitě, je kus; co většinou samo, je slovo. Je to volba a výsledek na ní bude záviset.
+- **Kruh.** Bucket je náš model. Na takovém korpusu nejde testovat, jestli slovo bucket je; jde testovat, co je mezi buckety: pořadí, bity na jednotku, a stav, pokud ho nese konec předchozí jednotky.
+- **Značky nastavení v měřeném textu nejsou.** Jestli jsou samostatně stojící znaky značky nastavení (teorie kola), mizí z textu na dvou místech. Znak navíc před prvním slovem řádku snímá vrstva `letters`, a tu má pět podob ze šesti (všechny kromě textu, jak je psán): 801 znaků u 3 319 prvních slov řádku (A21). A bucket korpus k tomu lepí k dalšímu slovu znaky stojící samostatně uvnitř řádku: přes mezeru 926 jednoznakových kusů (`s` 241, `y` 217, `l` 162, `o` 147, `r` 129, `d` 30) a 51krát `qo`. Z 1 794 slepení přes mezeru je 652 na dvojicích, které rukopis jako jedno slovo nepíše nikdy; to jsou místa, kde kus nejspíš není odtržený začátek slova. Ztracené to není: znak řádku je ve sloupci `letter` a slepené kusy jdou zpět odečíst ze sloupců `standing_stem` a `bucket_stem`. Test, kde je značka stavem, ji ale musí brát odtud, ne z textu podoby; správná jednotka pro něj je dvojice (značka, bucket).
+- **Musí si místo zasloužit jako ostatní podoby:** kontrola na textu se známými hranicemi a zkouška, že v něm míry poznají rukopis od zamíchaných znaků ([Jak měříme](../../SYSTEM.md)). Rozdělení „do konce“ na té zkoušce vypadlo.
+
+**Postaveno 6. 10. 2026 večer** ([dokument s kontrolami](../../docs/pozorovani/bucket_korpus.md), [stránka o korpusech](../../docs/system/korpusy.md), A49). Je to šestá podoba vedle stávajících, ne náhrada posledního rozdělení.
+
+- **Co vyšlo z dat jako kus:** dvanáct slov bez jádra, která rukopis píše s dalším slovem většinou dohromady: `d`, `o`, `l`, `qo`, `r`, `s`, `ol`, `sol`, `sal`, `al`, `y`, `sor`. Slovy zůstávají `dal`, `qol`, `dy`, `or`, `ar`, `dar`, `daiin`. Slovo s jádrem je bucket vždy; bez té podmínky vyšlo kusů 63 a lepily se celé řádky zvlášť psaných slov.
+- **Podoba se podobá psanému textu, ne řezům.** Text odstavců má 34 730 jednotek (psaný 34 390, po řezu na samostatná slova 38 717); rozdělení slitých slov a přilepení kusů se v počtu skoro vyruší.
+- **Hlavní výsledek:** z poklesu jádra po řezu (25 → 13 stejně častých voleb) zůstane v bucket korpusu 25 → 19. Šest desetin poklesu dělaly kusy bez jádra (ruka 2 59 %, ruka 3 55 %, ruka 1 37 %). Jednotek bez jádra je 14,8 %, míň než v psaném textu (16,3 %). Hutný text dává totéž (27 / 13 / 20 voleb).
+- **Kontroly:** na textu se známými hranicemi vrátí 96,8 % jednotek celých, ze slitých hranic najde 78,1 % a ze zvlášť psaných kusů přilepí 77,7 %. Zkouškou podoby prošla (12 měr z 36 pozná rukopis od textů beze slov; očištěný text 11, opatrný řez 14), takže je mezi podobami pro stroje.
+- **Kde je slabá:** z 1 794 slepení přes mezeru je 652 na dvojicích, které rukopis slitě nepíše nikdy, a čtyři kusy (`al`, `sal`, `sol`, `sor`) se v té kontrole chovají spíš jako slova. S prahem 60 % místo 50 % vyjde jádro na 17 voleb místo 19. Podíl slov psaných jednou v téhle podobě rukopis od slov losovaných podle dvou znaků neodliší, stejně jako v psaném textu. Kus lepený dozadu (`am`, `dy` za slovem) pravidlo nevidí.
+- **Stroje proti téhle podobě** (822 běhů, [výsledky](../../docs/system/vysledky_stroju.md#bucket-korpus)): návod pro písaře 29 měr z 36, listy se seznamem slov 16 až 20 (S8 nad zamíchanými slovy vstupu 20, S1 nad zamíchanými 19, S1 18, S5a 16), Naibbe 14, kotouče M7 A 9, kontrola se zamíchanými písmeny 11; medián všech 73 řádků 10, nejméně 3. Reference: vzorek téhož textu 33 až 36, jiná část rukopisu 25, jazyk A 22, ruka 1 20. Obraz je stejný jako v ostatních podobách: typický stroj má míň než polovinu toho, co jiná část rukopisu, a listy nad zamíchanými slovy vstupu vyjdou stejně nebo líp než nad textem, takže jejich blízkost dělají tabulky opsané z rukopisu.
+- **Co zbývá:** recenze neproběhla; lamač podobu nezná (`TODO.md`).

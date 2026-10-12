@@ -27,7 +27,7 @@ Unit      What a type is. word: the whole word. tail: the word without its begin
 Order     With --order the words of every line are put into another order before the units are made: twos
           (2 1 4 3 ...), fours (3 4 1 2 ...) or backwards. Each is its own inverse, so on the manuscript it
           undoes a transposition of that kind, one reading of the centre of f57v ("swap the strings",
-          ZNACKY.md); on the bench it transposes the planted text and shows how much the solver still finds
+          remotefox_analyza_kola_pokusy.md); on the bench it transposes the planted text and shows how much the solver still finds
           when a transposition is not undone.
 Planted   A Latin text written by a table dealt over the units of the manuscript into the lines of hands 2 and
           3, of hand 1 and of hand 3, with 0 to 60 % of null words (table_cipher_bench.planted and

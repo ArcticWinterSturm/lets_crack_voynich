@@ -1,7 +1,7 @@
 """
 Is there a schedule of settings by the line: does the number of the line, in a cycle, change what follows?
 
-Point 9 of "Co by rozhodlo" in ZNACKY.md. The column of f49v goes in a cycle of six marks, one a line, across
+Point 9 of "Co by teorii kola rozhodlo" in remotefox_analyza_kola.md. The column of f49v goes in a cycle of six marks, one a line, across
 the borders of paragraphs. If that is a schedule of the settings of the device, the cycle should show where
 it is not written down. And the first glyph of a line avoids that of the line above and comes back two lines
 below more often than it should (FAKTA I46), which is what a cycle of two would do.

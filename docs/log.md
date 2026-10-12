@@ -3053,7 +3053,7 @@ Odpoledne šla slova psaná jednou: překlepy to nejsou, víc než polovina jsou
 
 Mezitím revize: které vyloučené třídy šifer stály na vlastnostech, které řez změnil? Do hry se nevrátilo nic, ale „slovo je slabika“ teď padá na pořadí, ne na velikosti slovníku. Periody se přeměřily na rozděleném textu. První přeměření kol a mřížky bylo neplatné: skripty vrátily výsledky uložené v mezipaměti ze psaného textu. Druhý běh šel s prázdnou mezipamětí.
 
-Večer vznikl spis `ZNACKY.md` o řadě značek a stránka `DIVNE.md`. Ze spisu vyšlo, že staré testy řady braly první znak každého řádku, ale jen u čtvrtiny řádků je to znak přidaný navíc; test řady se proto zopakoval jen na oddělených znacích. Řada to není. V debatě o tom, co ten znak je, jsem dvakrát přehnala formulaci. Nejdřív jsem napsala, že znak jde za slovem za sebou, tedy že je slovem určený; po přepočtu vysvětlí slovo z 2,16 bitu znaku asi 0,45, zhruba pětinu, a s rukou 0,6. Opraveno v dalším commitu (21:57): obliba podle slova, ne určení. Podruhé jsem řekla, že začátek slova nenese obsah; měření částí slova ukázalo, že začátek jde hlavně se svým jádrem (0,57 až 0,58 bitu), takže ke slovu patří.
+Večer vznikl spis `remotefox_analyza_kola_pokusy.md` o řadě značek a stránka `DIVNE.md`. Ze spisu vyšlo, že staré testy řady braly první znak každého řádku, ale jen u čtvrtiny řádků je to znak přidaný navíc; test řady se proto zopakoval jen na oddělených znacích. Řada to není. V debatě o tom, co ten znak je, jsem dvakrát přehnala formulaci. Nejdřív jsem napsala, že znak jde za slovem za sebou, tedy že je slovem určený; po přepočtu vysvětlí slovo z 2,16 bitu znaku asi 0,45, zhruba pětinu, a s rukou 0,6. Opraveno v dalším commitu (21:57): obliba podle slova, ne určení. Podruhé jsem řekla, že začátek slova nenese obsah; měření částí slova ukázalo, že začátek jde hlavně se svým jádrem (0,57 až 0,58 bitu), takže ke slovu patří.
 
 RemoteFox dal dva tipy. První: znak je náhodný a píše se od něj dál jako od konce slova (výchozí stav). Slovo za znakem na něj švem nenavazuje, takže v téhle podobě ne; náhodná volba sama vyvrácená není. Druhý: klíče jsou dva, znak a stránka. Uvnitř stránky si řádky se stejným znakem podobnější nejsou. Pak jeho námitka, že ozdoba se nedělá nahodile u čtvrtiny řádků: člověk zdobí všude, nikde, nebo skoro všude. Spočítáno obráceně vyšlo, že řádek začíná slovem se začátkem nebo vysokým znakem v 84 % případů; znak navíc je jen viditelná část pravidla.
 
@@ -3136,7 +3136,7 @@ Měření strojů skončilo tím, že nesedí nic a nejblíž je návod pro pís
 - signál vázaný na odstavec (z až 39) je celý z prvního řádku odstavce: bez něj 2,8 až 5,0.
 - → klíč po slovech ani kolo s periodou nejsou; u mřížky zůstal signál vázaný na řádek, nejspíš místo slova v řádku, kontrola na to chybí.
 
-### Jdou znaky navíc před řádky pod sebou v pevném pořadí? (`marks_order.py`, `data/marks_order_run.txt`; FAKTA A23; `ZNACKY.md`; 21:50 až 22:23)
+### Jdou znaky navíc před řádky pod sebou v pevném pořadí? (`marks_order.py`, `data/marks_order_run.txt`; FAKTA A23; `remotefox_analyza_kola_pokusy.md`; 21:50 až 22:23)
 - 174 odstavců, 508 znaků (`d p s t y`), 334 dvojic.
 - stejný znak pod sebou 29 % (−1,6 odchylky); zasazená řada 10 a 15 %; jen vyhýbání 0 % (−7,5).
 - nejlepší kruhové pořadí, krok o jedno: −1,8; zasazená řada +11,2.
@@ -3458,7 +3458,7 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - běžný volný znak + slovo = známé slovo 58,3 % (rozdané 44,8 %; 772 znaků); f57v 3 z 20, f66r 1–2 z 15.
 - skupina značek je sama malé slovo 9 z 11 (kontrola 5,89; 1,8 %). 1. a 3. prstenec na stejném úhlu: slova 0,338 proti 0,265 (7 %), značky 3 proti 0,67 (6,6 %).
 - značky u slov: 75 % z řady, z nich 83 % z míst 1–7; `@169`–`@171` u slov nikdy. 4. prstenec: krok 4× z 22 (3,67); podposloupnost se 3. prstencem 7 z 11 (5,45).
-- týž den z hlavní relace do `ZNACKY.md` (pozorování, neměřeno): střed f57v, průchody řady f f p p, cyklus sloupce f49v přes hranice odstavců (řádky 1–13, 14–17, 18–26).
+- týž den z hlavní relace do `remotefox_analyza_kola_pokusy.md` (pozorování, neměřeno): střed f57v, průchody řady f f p p, cyklus sloupce f49v přes hranice odstavců (řádky 1–13, 14–17, 18–26).
 - → souřadnice ne; „značky = stav po slově před“ jako slabá stopa předáno do stavby kol.
 
 ### Krajní podoby textu, jazyky stejnou cestou, srovnání dvou zdrojů (`scripts/corpus.py`, `metrics.py`, `extreme_corpora.py`, `found_spaces.py`, `recheck_exclusions.py`, `system_diagram.py`; `data/extreme/`, `data/found_spaces/`, `data/metrics/`; `docs/pozorovani/krajni_korpusy.md`, `SYSTEM.md`, `docs/system/`; FAKTA A45 až A48, C12 až C15; subagent, asi 4 hodiny)
@@ -3505,12 +3505,12 @@ Otázka RemoteFox k fragmentovaným stránkám. Text odstavců, jak je psán; 3 
 - jazyky psané (83): 0/9, nejvýš 3.
 - → pořadí strojů podle „N z 36“ neplatí; do TODO: šifru se samosrovnáním přidat do téže tabulky, kontroly na víc semínkách.
 
-### Úklid: zápisy o kole přestěhovány do `ZNACKY.md`
+### Úklid: zápisy o kole přestěhovány do `remotefox_analyza_kola_pokusy.md`
 
-- 14 zápisů z `EXPERIMENTY.md` (oddíly 5, 11, 14, 15) do `ZNACKY.md`, oddíl Pokusy; v experimentech seznam s odkazy a výsledkem jednou větou. Kotvy stejné, odkazy přepsány v `KARTA.md`, `ZMENY.md`, `docs/pozorovani/rada_znacek.md`, `docs/gramatika/lazne_ruka2.md`; 0 odkazů na chybějící nadpis (ověřeno zvlášť, build kotvy uvnitř stránek nekontroluje).
-- `EXPERIMENTY.md` 39 395 slov, `ZNACKY.md` 7 728.
+- 14 zápisů z `EXPERIMENTY.md` (oddíly 5, 11, 14, 15) do `remotefox_analyza_kola_pokusy.md`, oddíl Pokusy; v experimentech seznam s odkazy a výsledkem jednou větou. Kotvy stejné, odkazy přepsány v `KARTA.md`, `ZMENY.md`, `docs/pozorovani/rada_znacek.md`, `docs/gramatika/lazne_ruka2.md`; 0 odkazů na chybějící nadpis (ověřeno zvlášť, build kotvy uvnitř stránek nekontroluje).
+- `EXPERIMENTY.md` 39 395 slov, `remotefox_analyza_kola_pokusy.md` 7 728.
 
-### Úklid: `ZNACKY.md` přepsán podle témat (subagent)
+### Úklid: `remotefox_analyza_kola_pokusy.md` přepsán podle témat (subagent)
 
 - nový nadpis „Kolo na f57v a sloupce značek“; oddíly Krátce, Co na listech je, Co je změřeno, Co se nepotvrdilo a co jsme stáhly, Co dál, Pokusy (tři skupiny, zápisy na úrovni `####`), Deník (15 krátkých řádků), Podklady. 7 827 → 10 423 slov; deník 1 697 → asi 590.
 - vypuštěno: čísla po rukou u začátku za kresbou a podíl znaku navíc 18,4 / 10,4 / 1,0 % (stojí ve FAKTA A35 a v `EXPERIMENTY.md`), zodpovězené kroky.
@@ -3641,7 +3641,7 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - 268 řádků s kódem: 92 na vrstveném korpusu nebo přeměřených po 4. 10., 145 jen jak je psán, 15 kvalitativních.
 - rizikových 16: A13 až A15, D14, D15, D18, F4, G5, G6, G8, G12, I10, P39 až P41, P43.
 - namátková kontrola hlavní relace: deset skriptů, žádný nečte `corpus`.
-- noc začala čtením přes 31 čtecích agentů; RemoteFox k tomu dvakrát: stačilo přečíst `.md`. Hlavní relace pak četla `ZNACKY.md`, `SIFRA.md` a `HYPOTEZY.md` sama.
+- noc začala čtením přes 31 čtecích agentů; RemoteFox k tomu dvakrát: stačilo přečíst `.md`. Hlavní relace pak četla `remotefox_analyza_kola_pokusy.md`, `SIFRA.md` a `HYPOTEZY.md` sama.
 
 ### Skryté kolo, druhý běh: zasazené kolo proti přeházeným řádkům (`scripts/hidden_wheel.py`, `data/hidden_wheel_run.txt`, první běh `data/hidden_wheel_run_first.txt`; FAKTA F22; hlavní relace)
 
@@ -3726,7 +3726,7 @@ RemoteFox: předchozí práce si podle něj moc snadno vyvodila, že to šifra b
 - střed, odhad okem z výřezu (±5°): slova z růžice 57° / 142° / 226° / 327°; hlavy 11° / 95° / 178° / 271°.
 - kusů / různých: prstenec 1 54 / 44, prstenec 2 68 / 18, prstenec 3 31 / 29, prstenec 4 35 / 23.
 - prstenec 1: 11 skupin jednotlivých znaků, rozestupy 11 až 62°; konec skupiny = konec slova před ní u 3 z 11; slovo hned za skupinou na `s`/`sh` 6 z 11, ostatní slova 2 z 23 (hypergeometricky stejně nebo víc 0,69 %; pravidlo po prohlédnutí).
-- → hypotézy, ne výsledek; zapsáno ve `ZNACKY.md`, oddíl Prohlídka skenu f57v a pět hypotéz z ní.
+- → hypotézy, ne výsledek; zapsáno ve `remotefox_analyza_kola_pokusy.md`, oddíl Prohlídka skenu f57v a pět hypotéz z ní.
 
 ### Dvojice značek na f57v jako záměna (`scripts/f57v_mark_pairs.py`, `data/f57v_mark_pairs_run.txt`; FAKTA I37; hlavní relace)
 
@@ -4004,7 +4004,7 @@ Večer s RemoteFox nad stránkou analýzy kola. Chtěl obrázky místo tabulek: 
 
 - nové kapitoly: Slova kola, Přechodový graf středu, Grafické vztahy v kole; oddíl o pěti znacích místo čtyř; f66r na konci.
 - build: `[toggle] popisek` sbalí oddíl nebo zbytek rámečku, odkaz na kotvu uvnitř ho rozbalí; `> ?? ` je zelený rámeček hypotézy.
-- ze stránky smazáno na přání RemoteFox: tabulka hranic čtvrtin, tabulka tahů a přímky, co hranice protínají, ruce postav po úhlech, tabulka poloh nápisů; všechno je ve spisu `ZNACKY.md` a ve výpisu `data/f57v_quarters_run.txt`.
+- ze stránky smazáno na přání RemoteFox: tabulka hranic čtvrtin, tabulka tahů a přímky, co hranice protínají, ruce postav po úhlech, tabulka poloh nápisů; všechno je ve spisu `remotefox_analyza_kola_pokusy.md` a ve výpisu `data/f57v_quarters_run.txt`.
 - → stránka analýzy je čtecí; čísla patří sem, do spisu a do FAKTA.
 
 ### Hypotéza 1: prstence 1 a 3 jako jeden text čtený od třetího (`scripts/f57v_ring_order.py`, `data/f57v_ring_order_run.txt`; FAKTA I67; hlavní relace)
@@ -4550,9 +4550,9 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 ### Pozorování o kole promítnutá do dalších dokumentů (bez skriptu; kopie hlavní relace na pozadí, 9. 10. 2026 odpoledne, zadání RemoteFox)
 
 - RemoteFox: „projeď mojí analýzu kruhu a updatuj různé další dokumenty z těch pozorování a tak, třeba náměty na články co jsme zjistili pokud je něco nové“
-- přečteno celé: `remotefox_analyza_kola.md`, kapitola „Kolo je dešifrovací pomůcka“ (pokusy 1 až 15) a „Hra s písmenky“ na pracovní stránce, `docs/clanky/NAMETY.md` (náměty 1, 15, 21, 22 a konec), `TODO.md` (Teď a body 1 až 11), čelo, otevřené otázky a deník `ZNACKY.md`
+- přečteno celé: `remotefox_analyza_kola.md`, kapitola „Kolo je dešifrovací pomůcka“ (pokusy 1 až 15) a „Hra s písmenky“ na pracovní stránce, `docs/clanky/NAMETY.md` (náměty 1, 15, 21, 22 a konec), `TODO.md` (Teď a body 1 až 11), čelo, otevřené otázky a deník `remotefox_analyza_kola_pokusy.md`
 - při čtení: FAKTA E22 vede dvanácté místo řady jako „dvojku“ a čtvrté jako „otazník“ a říká, že kruh i sloupec f49v ty dva tvary rozlišují; přepis píše „dvojku“ na f49v jako `@192` (řádky f49v.21 a f49v.35), `@192` stojí ještě v f1r.19 (`@192;chy`) a f72r3.6 (`oto@192;aiin`), celkem čtyřikrát; na kole čte přepis totéž místo `r`. To je táž věc, kterou RemoteFox 8. 10. večer viděl na skenu („orotovaná 2“); věta „kde je ten znak jinde, nevím“ na pracovní stránce tím neplatí. Místa f1r a f72r3 jsem na skenu neprohlížela
-- změněno: `docs/clanky/NAMETY.md` (stav námětu 21, bod v námětu 22, nové náměty 23 a 24, bod v poznámce k metodě), `TODO.md` (bod „Kolo jako pomůcka: co zbylo po hře 8. a 9. 10.“ s osmi kroky, věta u bodu 11), `ZNACKY.md` (odkaz nahoře, bod v „Co je otevřené“, otevřené otázky 10 až 12, dva zápisy v deníku, poznámka k počtu znaků řady), `SIFRA.md` a `HYPOTEZY.md` (po jedné větě s odkazem v řádku o řadě značek), `remotefox_analyza_kola.md` (jen čtení: `r?` na dvanáctém místě ve třech tabulkách, odkaz na E22, věta k háčkům)
+- změněno: `docs/clanky/NAMETY.md` (stav námětu 21, bod v námětu 22, nové náměty 23 a 24, bod v poznámce k metodě), `TODO.md` (bod „Kolo jako pomůcka: co zbylo po hře 8. a 9. 10.“ s osmi kroky, věta u bodu 11), `remotefox_analyza_kola_pokusy.md` (odkaz nahoře, bod v „Co je otevřené“, otevřené otázky 10 až 12, dva zápisy v deníku, poznámka k počtu znaků řady), `SIFRA.md` a `HYPOTEZY.md` (po jedné větě s odkazem v řádku o řadě značek), `remotefox_analyza_kola.md` (jen čtení: `r?` na dvanáctém místě ve třech tabulkách, odkaz na E22, věta k háčkům)
 - nezměněno: `KARTA.md` a `RUKOPIS.md` (žádná věta, kterou by nové pozorování měnilo; neověřené věci do karty nepatří); datované poznámky v `docs/pozorovani/` se starým čtením čtvrtého prstence (`o r a t l`, „16 různých znaků“) jsou záznam a zůstaly
 - → řádek FAKTA žádný; nic se neměřilo
 
@@ -4695,7 +4695,7 @@ Důsledek pro to, co jsem zapsala o dvě hodiny dřív: `b` není chyba přepisu
 - korpus: kus `d` opatrného řezu jen díky f57v (9 z 98 proti 4 z 93, práh 5 %); 118 řádků z 38 540 a `vor`; druhý počet 115 z 37 975, 101 kusů místo 102
 - historie: klíče kanceláří otevřeně a v úschově; Fontana BSB Cod. icon. 242 f. 1r řada 21 znaků šifry bez latinky; Trithemius, Steganographia III, klíč i ukázky šifrou; Mantova 1401 abeceda pozpátku pod sebou; milánský nomenklátor s obyčejnými slovy na straně šifry; kuriální návod se 17 písmeny a kotouč kurie jsou v pokusu 19
 - archiv `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/`: 133 souborů, 5,6 MB (skripty, výpisy, poznámky, `vysledek.json`, tři obrázky z dat projektu); nevzato: `stazene/` a texty vytažené z cizích článků, obrázky z článků a ze skenů knihoven, mezipaměti, 42 prázdných souborů, 23 kopií výpisů do bajtu stejných s původními
-- → oddíl „Čím je psané kolo samo“ na stránce analýzy kola přepsaný podle měření (teorie v rámečku, oprava prvního pohledu, co platí, co je slabé, co padlo, co testy nevidí, prameny); obrázky `images/teorie/f57v_slova_kola_a_neslova.png` a `f57v_vlastni_slova_u_znacek.jpg`; `ZNACKY.md` dva zápisy a deník; `docs/FAKTA.md` I88, I89 a dvě odrážky v oddílu J; `TODO.md` dva body
+- → oddíl „Čím je psané kolo samo“ na stránce analýzy kola přepsaný podle měření (teorie v rámečku, oprava prvního pohledu, co platí, co je slabé, co padlo, co testy nevidí, prameny); obrázky `images/teorie/f57v_slova_kola_a_neslova.png` a `f57v_vlastni_slova_u_znacek.jpg`; `remotefox_analyza_kola_pokusy.md` dva zápisy a deník; `docs/FAKTA.md` I88, I89 a dvě odrážky v oddílu J; `TODO.md` dva body
 - obrázek hledačky `druh/kolo_druh.png` na stránku nešel: nemá třídu odstavců ruky 4, která závěr změnila
 
 ### Kresba v levém dolním rohu f66r: ležící postava, dva kruhy a válec (`scripts/f66r_corner_drawing_figure.py`; relace voynich-f0, 10. 10. 2026; RemoteFox: „pro chybějící kolo mluví ten obrázek dole naproti. je to ležící člověk, a u něj dvě kola a nějaký hrnec nebo něco“)
@@ -4918,3 +4918,10 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 - `remotefox_abeceda.md`: oddíl `e` a rámeček o lavicích podle pokusu 28; pryč „do té doby čtené `c`“
 - otevřené: skripty pokusu 22 čtou přepis přes `his_lines()` a s celým přepisem by posunuly znaky (zapsáno v `TODO.md`)
 
+### Spis `ZNACKY.md` rozpuštěn (žádný skript v repozitáři, nic se neměřilo)
+- pokusy, deník a podklady (řádky 926 až konec) do `remotefox_analyza_kola_pokusy.md`, nadpisy o úroveň výš, kotvy stejné; nahoře legenda zkratek K1, K2, K3, z₀ a poznámka, na kterém čtení kola zápisy stojí
+- do `remotefox_analyza_kola.md`: literatura před „Hypotézy k ověření“; pod hypotézy kusy teorie (bez zkratek kol, `e` a `m` podle dnešního čtení); na konec „Co je změřeno“ (tabulky tvarů a textu vedle značek sloučené, bez řádků, které mají na stránce vlastní oddíl: I61 až I71) a „Co se nepotvrdilo a co jsme stáhly“
+- do `docs/pozorovani/bucket_korpus.md`: tabulka bitů po podobách a zadání bucket korpusu; do `remotefox_teorie.md` doslovný popis teorie
+- 473 odkazů ve 37 dokumentech přepsáno; ve skriptech zmínky v docstringech; `scripts/build_site.py` má novou stránku v menu místo spisu
+- nepřeneseno (jen v historii gitu, commit před tímhle): „Krátce“, „Co na listech je“ kromě literatury, „Formálně“, „Na čem měřit“, „Dvojice a slovo jako ukázka pravidla“, kroky z „Co dál“
+- smazáno `docs/stav_prace.md` (předávka z 6. 10.)

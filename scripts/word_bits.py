@@ -1,7 +1,7 @@
 """
 How many bits does one unit of the text carry, form by form, and how much of the small core is made by the cut? (RemoteFox, 6 Oct 2026)
 
-A quick count of 6 Oct (ZNACKY.md, "Kolik nese jedna jednotka") said: after the last cut the core of a word of
+A quick count of 6 Oct (docs/pozorovani/bucket_korpus.md, "Kolik nese jedna jednotka") said: after the last cut the core of a word of
 language B has only 13 equally common choices, against 25 in the text as written. The cuts make units without a
 core (a piece cut off a word is a word of its own), so part of that fall is the cut and not the text. The bucket
 form (scripts/corpus.py, layer bucket) glues such pieces back to their words. This script takes the count again
@@ -21,7 +21,7 @@ Forms     The six forms of scripts/metrics.py: written, clean, careful, loose, s
 Samples   Language B and hands 1, 2, 3 of the text of paragraphs, the first SIZE units (all of them where
           there are fewer). And the same on the dense text: the lines of paragraphs that no drawing breaks.
 Null      None: this is a description, not a test. It says nothing about whether a unit is a bucket; the
-          bucket form is built on that model, so the question is circular there (ZNACKY.md).
+          bucket form is built on that model, so the question is circular there (docs/pozorovani/bucket_korpus.md).
 Controls  (1) The five rows of the quick count for B must come out (REFERENCE, to TOLERANCE). (2) The size of
           the sample: the entropy counted from frequencies is too low, more so with more different values. It
           is counted again with the correction of Miller and Madow (+ (K - 1) / (2 N ln 2); for a part of the

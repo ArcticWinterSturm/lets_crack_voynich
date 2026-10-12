@@ -34,7 +34,7 @@ standing  to the end: the fewest pieces, ties by the commonest pieces (the rule 
           pattern is cut only when it is wholly a chain of written words that stand COMMON times and more in
           the text of paragraphs, and stays whole otherwise. The truth lies between the two. Control printed by
           build: words of the pattern that stand next to each other, glued by two and by three and cut again.
-bucket    Every unit one bucket beginning + core + ending (RemoteFox, 6 Oct 2026, ZNACKY.md): the cut into
+bucket    Every unit one bucket beginning + core + ending (RemoteFox, 6 Oct 2026, docs/pozorovani/bucket_korpus.md): the cut into
           standing words, and then every piece glued to its neighbour. A piece is a word without a core (an
           ending alone, a beginning alone, or a beginning and an ending: l, ol, o, d) that the manuscript
           mostly writes together with the word behind it, measured the way scripts/glued_words.py measures

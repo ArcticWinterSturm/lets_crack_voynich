@@ -4,7 +4,7 @@
 
 **Síla:** shoda sad **platí**; výklad „abeceda nastavení“ je **otevřené**.
 
-Hypotéza RemoteFox (6. 10. 2026) je doslova v `ZNACKY.md`, oddíl „Kolo jako abeceda nastavení“. Pozorování vzniklo po prohlédnutí dat a definice testu jsou z téhož dne, takže první otázka byla, kolik shody unese náhoda a kolik prahy. Definice sad jsem dostala předem a neměnila je; co jsem přidala navíc, je označeno.
+Hypotéza RemoteFox (6. 10. 2026) je doslova v `remotefox_analyza_kola_pokusy.md`, oddíl „Kolo jako abeceda nastavení“. Pozorování vzniklo po prohlédnutí dat a definice testu jsou z téhož dne, takže první otázka byla, kolik shody unese náhoda a kolik prahy. Definice sad jsem dostala předem a neměnila je; co jsem přidala navíc, je označeno.
 
 ## Co se měřilo
 
@@ -98,7 +98,7 @@ Mezi šestnácti jednoduchými znaky je shoda 14 z 16 a přesná nula ji dá jed
 
 - **Dvě sady jsou zbytečné:** „před řádkem“ a „začátek popisku“ nepřidávají do S žádný znak, který by tam nebyl z jiné sady. Popisky samy o kole neříkají nic (26 % a 91 %).
 - **Shodu nesou „konec slova“ a „před odstavcem“ dohromady:** první dodá `l r m o`, druhá `k f`. Každá sama je slabá (1,9 až 5,6 % přesnou nulou), žádná sama by za nález nestála.
-- Každá sada zvlášť je podmnožinou kola až na `n`. To je jádro pozorování a platí; pět „různých míst v knize“ z citace v `ZNACKY.md` jsou ale ve skutečnosti dvě nezávislé opory, ne pět.
+- Každá sada zvlášť je podmnožinou kola až na `n`. To je jádro pozorování a platí; pět „různých míst v knize“ z citace v `remotefox_analyza_kola_pokusy.md` jsou ale ve skutečnosti dvě nezávislé opory, ne pět.
 
 ## Pátá sada: znak stojící zvlášť (jen vedle)
 
@@ -180,7 +180,7 @@ Co by rozhodlo, a tady to není:
 - **Nula podle četnosti má rozlišení 0,0005 %;** hodnoty pod setinu procenta jsou jednotky losů.
 - **Čtyři sady nejsou nezávislé** (`y`, `d`, `s`, `t`, `p` jsou ve dvou až třech) a dvě z nich nepřidávají nic.
 - **Záporné kontroly jsou krátké seznamy** (5 až 13 druhů) a dva z nich (f49v, f66r) jsou příbuzné kolu, ne cizí.
-- **Přepis.** `f` a `p` jsou podle zadání dva druhy; jednotlivé znaky čtu z `data/f57v_prstence.tsv`, a ten slévá a dělí tvary jinak, než jak na skenu vypadají (viz `ZNACKY.md`, „Prstence se střídají“).
+- **Přepis.** `f` a `p` jsou podle zadání dva druhy; jednotlivé znaky čtu z `data/f57v_prstence.tsv`, a ten slévá a dělí tvary jinak, než jak na skenu vypadají (viz `remotefox_analyza_kola_pokusy.md`, „Prstence se střídají“).
 
 ## Co je jinak než v zadání
 

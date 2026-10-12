@@ -1,6 +1,6 @@
 # Dvojice značek z kola a skupiny znaků z f66r v běžném textu
 
-Pracovní poznámky k hypotéze 9 RemoteFox ze stránky `remotefox_analyza_kola.md` („zkusit podrtit u stejného písaře statistiku těch párů písmen z potenciálních rewrite rules, vidíme nad textem, že by se něco dělo s těmi páry?“). Noční větev 8. 10. 2026, měřil agent. Do spisu `ZNACKY.md` ani do `docs/FAKTA.md` to zapsané není; čísla jsou opsaná z `data/mark_pairs_in_text_run.txt`.
+Pracovní poznámky k hypotéze 9 RemoteFox ze stránky `remotefox_analyza_kola.md` („zkusit podrtit u stejného písaře statistiku těch párů písmen z potenciálních rewrite rules, vidíme nad textem, že by se něco dělo s těmi páry?“). Noční větev 8. 10. 2026, měřil agent. Do spisu `remotefox_analyza_kola_pokusy.md` ani do `docs/FAKTA.md` to zapsané není; čísla jsou opsaná z `data/mark_pairs_in_text_run.txt`.
 
 ## Výsledek
 

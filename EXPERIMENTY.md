@@ -525,73 +525,73 @@ Tři kola: pořadí ve sloupci, paměť delší než jeden řádek, přímý pok
 **Soubory:** `scripts/acrostic.py`, `scripts/acrostic_order2.py`, `scripts/acrostic_solve.py`, FAKTA E16, N14
 
 ### Kolo na f57v a sloupce značek na f49v a f66r (přestěhováno)
-Všechny zápisy (k 8. 10. je jich 64) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, ve spisu [Kolo a značky](ZNACKY.md#pokusy). Tady zůstává jen seznam:
+Všechny zápisy (k 8. 10. je jich 64) o kole na f57v, o sloupcích jednotlivých znaků na f49v a f66r a o strojích postavených podle nich je od 5. 10. 2026 na jednom místě, v [zápisech pokusů](remotefox_analyza_kola_pokusy.md). Tady zůstává jen seznam:
 
-- [Sloupce písmen na okraji stránek](ZNACKY.md#sloupce-pismen-na-okraji-stranek): platí.
-- [Kruh na f57v](ZNACKY.md#kruh-na-f57v): platí.
-- [Jsou v rukopisu číslice jako zvláštní znaky?](ZNACKY.md#jsou-v-rukopisu-cislice-jako-zvlastni-znaky): platí.
-- [Je sloupec na f49v táž řada jako kruh na f57v? A sloupec na f66r?](ZNACKY.md#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r): společná zásoba tvarů platí, pořadí staženo.
-- [Co ukáže sken f49v v plném rozlišení?](ZNACKY.md#co-ukaze-sken-f49v-v-plnem-rozliseni): `e` ze sloupce není znak 16. místa řady na f57v.
-- [Říká sloupec znaků na f49v něco o svých řádcích? (T5)](ZNACKY.md#rika-sloupec-znaku-na-f49v-neco-o-svych-radcich-t5): o obsahu řádku nic měřitelného; řada sama je pevná.
-- [Jsou v přepisu nebo na okrajích skenů další zapsané značky?](ZNACKY.md#jsou-v-prepisu-nebo-na-okrajich-skenu-dalsi-zapsane-znacky): další řada značek není.
-- [Je f57v nákres kotouče, na kterém se proti značce čte slovo?](ZNACKY.md#je-f57v-nakres-kotouce-na-kterem-se-proti-znacce-cte-slovo): neplatí jako tabulka čtená po paprsku; obstojí jako výčet značek s textem.
-- [Je f66r slovník? (znak ↔ slovo)](ZNACKY.md#je-f66r-slovnik-znak-slovo): slabé.
-- [Šifry nad řadou sedmnácti značek (M8 až M11)](ZNACKY.md#sifry-nad-radou-sedmnacti-znacek-m8-az-m11): padá.
-- [Je f57v doslovný nákres kotoučů? (F1 až F3)](ZNACKY.md#je-f57v-doslovny-nakres-kotoucu-f1-az-f3): neplatí jako pomůcka na text.
-- [Co říkají položky „značky a slovo“ na f57v?](ZNACKY.md#co-rikaji-polozky-znacky-a-slovo-na-f57v): slovo za značkami ze značek složené není a značky ho viditelně neurčují. Čtení „souřadnice v tabulce“ ani „klíč značka → hodnota“ položky nepodporují.
-- [Střed f57v očima pěti čtenářů naslepo: z které strany je která postava a kdo na koho ukazuje](ZNACKY.md#stred-f57v-ocima-peti-ctenaru-naslepo-z-ktere-strany-je-ktera-postava-a-kdo-na-koho-ukazuje): „jedna postava otočená čtyřikrát“ se nepotvrdila, ani ukazování dokola.
-- [Kolo postavené přesně podle f57v a rodina strojů nad ním (zkušební běh)](ZNACKY.md#kolo-postavene-presne-podle-f57v-a-rodina-stroju-nad-nim-zkusebni-beh): skoro žádný výklad nejde přečíst zpět a skutečné kolo nedopadá líp než kontrolní.
-- [Říká kolo, které znaky jsou písmena? (kostry slov ze znaků kola a ze zbytku)](ZNACKY.md#rika-kolo-ktere-znaky-jsou-pismena-kostry-slov-ze-znaku-kola-a-ze-zbytku): padlo pro obě podoby „kostra je písmeno, zbytek výplň“.
-- [Je střed kola návod k přeskládání slov?](ZNACKY.md#je-stred-kola-navod-k-preskladani-slov): trasa přes 17 poloh a 4 čtvrtiny padá, volné přeházení uvnitř řádku je otevřené.
-- [Otáčí tabulku poslední znak předchozího slova?](ZNACKY.md#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu): u rukou 2 a 3 ne, u ruky 1 nerozhodnuto.
-- [Jsou dvojice značek záměna, a jsou to znaky ze začátků slov?](ZNACKY.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov): záměna na kraji slova to není; druhá značka je většinou znak z konce slova.
-- [Poslední značka a první znak slova za ní k sobě patří](ZNACKY.md#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri): patří k sobě; nastavení, nebo odtržený první znak slova, nerozhodnuto.
-- [Pomůcka podle teorie kola na krátkém textu (rychlý pokus)](ZNACKY.md#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus): otáčení schová pořadí řeči a jde číst zpět; šev pomůcka nedělá.
-- [Pomůcka s krokem 2: začátek slova podle nastavení](ZNACKY.md#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni): šev vznikne, protože je vložený; rukopisu se pomůcka blíží jen zčásti.
-- [Jde pomůcka rozlousknout z vlastního výstupu? (první lamač)](ZNACKY.md#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac): nerozlouskl; nepravé kolo skóruje líp než pravé.
-- [Mění stav to, co následuje po slově? Vrstvy teorie jednotlivě a uvnitř archu](ZNACKY.md#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu): vrstvy jednotlivě u rukou 2 a 3 nejsou; obě kola naráz otevřené.
-- [Je šev pootočení kola? (jedno rozdělení začátků posunuté po kruhu)](ZNACKY.md#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu): padá spolehlivě.
-- [Je sada znaků na kole táž jako sada znaků, které v knize stojí na okraji?](ZNACKY.md#je-sada-znaku-na-kole-taz-jako-sada-znaku-ktere-v-knize-stoji-na-okraji): sady se shodují (21 z 23); výklad „nastavení“ otevřený, sloupce nad jiné seznamy nevyčnívají.
-- [Stojí osamělé znaky v běžném textu zvlášť jako značky na kole?](ZNACKY.md#stoji-osamele-znaky-v-beznem-textu-zvlast-jako-znacky-na-kole): dvě třetiny visí na sousedním slově; o třetině měření nerozhodlo.
-- [Vyhýbá se začátek řádku začátku řádku nad sebou, a která jeho část?](ZNACKY.md#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast): platí u všech rukou; patří prvnímu znaku řádku jako takovému.
-- [Chybí začátek slova tam, kde by zdvojil znak před sebou?](ZNACKY.md#chybi-zacatek-slova-tam-kde-by-zdvojil-znak-pred-sebou): platí pro `o` a `s`; celý šev to nevysvětlí.
-- [Krátké řádky a zbytky popisků: dvě měření ke znaku na začátku](ZNACKY.md#kratke-radky-a-zbytky-popisku-dve-mereni-ke-znaku-na-zacatku): znak navíc má i řádek o jednom slově (první výsledek stažen); první znak popisku klíč není.
-- [Stačilo by prvnímu lamači víc textu?](ZNACKY.md#stacilo-by-prvnimu-lamaci-vic-textu): při kolech naplno nepomůže, při kolech točených málo pomalu.
-- [Je kolo stránky nějaké jednoduché dělení stránek?](ZNACKY.md#je-kolo-stranky-nejake-jednoduche-deleni-stranek): u rukou 2 a 3 nevyčnívá; padá slabě.
-- [Je v textu rozvrh nastavení po řádcích?](ZNACKY.md#je-v-textu-rozvrh-nastaveni-po-radcich): u rukou 2 a 3 není jako cyklus, který sám mění tabulku; u ruky 1 stopa cyklu tří.
-- [Dá se dělení archů najít hledáním, bez hádání?](ZNACKY.md#da-se-deleni-archu-najit-hledanim-bez-hadani): nerozhodnuto.
-- [Kolik textu by test obou kol naráz potřeboval?](ZNACKY.md#kolik-textu-by-test-obou-kol-naraz-potreboval): dvakrát až čtyřikrát víc slov na každý arch; z rukopisu rozhodnout nejde.
-- [Druhý lamač: jde pomůcka rozlousknout z návaznosti?](ZNACKY.md#druhy-lamac-jde-pomucka-rozlousknout-z-navaznosti): zčásti: se známou čtvrtinou stránky a 48 tisíci slov; křehké.
-- [Je začátek slova plně daný koncem předchozího slova a zbytkem slova?](ZNACKY.md#je-zacatek-slova-plne-dany-koncem-predchoziho-slova-a-zbytkem-slova): ne; zčásti u rukou 2 a 3, slaběji u ruky 1.
-- [Je koncovka slova daná zbytkem slova a stavem?](ZNACKY.md#je-koncovka-slova-dana-zbytkem-slova-a-stavem): ne; zbytek slova určí třetinu, předchozí slovo nic.
-- [Který stav říká něco o začátku a o koncovce slova?](ZNACKY.md#ktery-stav-rika-neco-o-zacatku-a-o-koncovce-slova): předchozí slovo (začátek) a stránka (koncovka); první znak řádku u rukou 2 a 3 nic, u ruky 1 slabá stopa.
-- [Třetí lamač: posun stránky jako další neznámá](ZNACKY.md#treti-lamac-posun-stranky-jako-dalsi-neznama): zčásti a nespolehlivě; čísla jednoho běhu kolísají o desítky bodů.
+- [Sloupce písmen na okraji stránek](remotefox_analyza_kola_pokusy.md#sloupce-pismen-na-okraji-stranek): platí.
+- [Kruh na f57v](remotefox_analyza_kola_pokusy.md#kruh-na-f57v): platí.
+- [Jsou v rukopisu číslice jako zvláštní znaky?](remotefox_analyza_kola_pokusy.md#jsou-v-rukopisu-cislice-jako-zvlastni-znaky): platí.
+- [Je sloupec na f49v táž řada jako kruh na f57v? A sloupec na f66r?](remotefox_analyza_kola_pokusy.md#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r): společná zásoba tvarů platí, pořadí staženo.
+- [Co ukáže sken f49v v plném rozlišení?](remotefox_analyza_kola_pokusy.md#co-ukaze-sken-f49v-v-plnem-rozliseni): `e` ze sloupce není znak 16. místa řady na f57v.
+- [Říká sloupec znaků na f49v něco o svých řádcích? (T5)](remotefox_analyza_kola_pokusy.md#rika-sloupec-znaku-na-f49v-neco-o-svych-radcich-t5): o obsahu řádku nic měřitelného; řada sama je pevná.
+- [Jsou v přepisu nebo na okrajích skenů další zapsané značky?](remotefox_analyza_kola_pokusy.md#jsou-v-prepisu-nebo-na-okrajich-skenu-dalsi-zapsane-znacky): další řada značek není.
+- [Je f57v nákres kotouče, na kterém se proti značce čte slovo?](remotefox_analyza_kola_pokusy.md#je-f57v-nakres-kotouce-na-kterem-se-proti-znacce-cte-slovo): neplatí jako tabulka čtená po paprsku; obstojí jako výčet značek s textem.
+- [Je f66r slovník? (znak ↔ slovo)](remotefox_analyza_kola_pokusy.md#je-f66r-slovnik-znak-slovo): slabé.
+- [Šifry nad řadou sedmnácti značek (M8 až M11)](remotefox_analyza_kola_pokusy.md#sifry-nad-radou-sedmnacti-znacek-m8-az-m11): padá.
+- [Je f57v doslovný nákres kotoučů? (F1 až F3)](remotefox_analyza_kola_pokusy.md#je-f57v-doslovny-nakres-kotoucu-f1-az-f3): neplatí jako pomůcka na text.
+- [Co říkají položky „značky a slovo“ na f57v?](remotefox_analyza_kola_pokusy.md#co-rikaji-polozky-znacky-a-slovo-na-f57v): slovo za značkami ze značek složené není a značky ho viditelně neurčují. Čtení „souřadnice v tabulce“ ani „klíč značka → hodnota“ položky nepodporují.
+- [Střed f57v očima pěti čtenářů naslepo: z které strany je která postava a kdo na koho ukazuje](remotefox_analyza_kola_pokusy.md#stred-f57v-ocima-peti-ctenaru-naslepo-z-ktere-strany-je-ktera-postava-a-kdo-na-koho-ukazuje): „jedna postava otočená čtyřikrát“ se nepotvrdila, ani ukazování dokola.
+- [Kolo postavené přesně podle f57v a rodina strojů nad ním (zkušební běh)](remotefox_analyza_kola_pokusy.md#kolo-postavene-presne-podle-f57v-a-rodina-stroju-nad-nim-zkusebni-beh): skoro žádný výklad nejde přečíst zpět a skutečné kolo nedopadá líp než kontrolní.
+- [Říká kolo, které znaky jsou písmena? (kostry slov ze znaků kola a ze zbytku)](remotefox_analyza_kola_pokusy.md#rika-kolo-ktere-znaky-jsou-pismena-kostry-slov-ze-znaku-kola-a-ze-zbytku): padlo pro obě podoby „kostra je písmeno, zbytek výplň“.
+- [Je střed kola návod k přeskládání slov?](remotefox_analyza_kola_pokusy.md#je-stred-kola-navod-k-preskladani-slov): trasa přes 17 poloh a 4 čtvrtiny padá, volné přeházení uvnitř řádku je otevřené.
+- [Otáčí tabulku poslední znak předchozího slova?](remotefox_analyza_kola_pokusy.md#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu): u rukou 2 a 3 ne, u ruky 1 nerozhodnuto.
+- [Jsou dvojice značek záměna, a jsou to znaky ze začátků slov?](remotefox_analyza_kola_pokusy.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov): záměna na kraji slova to není; druhá značka je většinou znak z konce slova.
+- [Poslední značka a první znak slova za ní k sobě patří](remotefox_analyza_kola_pokusy.md#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri): patří k sobě; nastavení, nebo odtržený první znak slova, nerozhodnuto.
+- [Pomůcka podle teorie kola na krátkém textu (rychlý pokus)](remotefox_analyza_kola_pokusy.md#pomucka-podle-teorie-kola-na-kratkem-textu-rychly-pokus): otáčení schová pořadí řeči a jde číst zpět; šev pomůcka nedělá.
+- [Pomůcka s krokem 2: začátek slova podle nastavení](remotefox_analyza_kola_pokusy.md#pomucka-s-krokem-2-zacatek-slova-podle-nastaveni): šev vznikne, protože je vložený; rukopisu se pomůcka blíží jen zčásti.
+- [Jde pomůcka rozlousknout z vlastního výstupu? (první lamač)](remotefox_analyza_kola_pokusy.md#jde-pomucka-rozlousknout-z-vlastniho-vystupu-prvni-lamac): nerozlouskl; nepravé kolo skóruje líp než pravé.
+- [Mění stav to, co následuje po slově? Vrstvy teorie jednotlivě a uvnitř archu](remotefox_analyza_kola_pokusy.md#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu): vrstvy jednotlivě u rukou 2 a 3 nejsou; obě kola naráz otevřené.
+- [Je šev pootočení kola? (jedno rozdělení začátků posunuté po kruhu)](remotefox_analyza_kola_pokusy.md#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu): padá spolehlivě.
+- [Je sada znaků na kole táž jako sada znaků, které v knize stojí na okraji?](remotefox_analyza_kola_pokusy.md#je-sada-znaku-na-kole-taz-jako-sada-znaku-ktere-v-knize-stoji-na-okraji): sady se shodují (21 z 23); výklad „nastavení“ otevřený, sloupce nad jiné seznamy nevyčnívají.
+- [Stojí osamělé znaky v běžném textu zvlášť jako značky na kole?](remotefox_analyza_kola_pokusy.md#stoji-osamele-znaky-v-beznem-textu-zvlast-jako-znacky-na-kole): dvě třetiny visí na sousedním slově; o třetině měření nerozhodlo.
+- [Vyhýbá se začátek řádku začátku řádku nad sebou, a která jeho část?](remotefox_analyza_kola_pokusy.md#vyhyba-se-zacatek-radku-zacatku-radku-nad-sebou-a-ktera-jeho-cast): platí u všech rukou; patří prvnímu znaku řádku jako takovému.
+- [Chybí začátek slova tam, kde by zdvojil znak před sebou?](remotefox_analyza_kola_pokusy.md#chybi-zacatek-slova-tam-kde-by-zdvojil-znak-pred-sebou): platí pro `o` a `s`; celý šev to nevysvětlí.
+- [Krátké řádky a zbytky popisků: dvě měření ke znaku na začátku](remotefox_analyza_kola_pokusy.md#kratke-radky-a-zbytky-popisku-dve-mereni-ke-znaku-na-zacatku): znak navíc má i řádek o jednom slově (první výsledek stažen); první znak popisku klíč není.
+- [Stačilo by prvnímu lamači víc textu?](remotefox_analyza_kola_pokusy.md#stacilo-by-prvnimu-lamaci-vic-textu): při kolech naplno nepomůže, při kolech točených málo pomalu.
+- [Je kolo stránky nějaké jednoduché dělení stránek?](remotefox_analyza_kola_pokusy.md#je-kolo-stranky-nejake-jednoduche-deleni-stranek): u rukou 2 a 3 nevyčnívá; padá slabě.
+- [Je v textu rozvrh nastavení po řádcích?](remotefox_analyza_kola_pokusy.md#je-v-textu-rozvrh-nastaveni-po-radcich): u rukou 2 a 3 není jako cyklus, který sám mění tabulku; u ruky 1 stopa cyklu tří.
+- [Dá se dělení archů najít hledáním, bez hádání?](remotefox_analyza_kola_pokusy.md#da-se-deleni-archu-najit-hledanim-bez-hadani): nerozhodnuto.
+- [Kolik textu by test obou kol naráz potřeboval?](remotefox_analyza_kola_pokusy.md#kolik-textu-by-test-obou-kol-naraz-potreboval): dvakrát až čtyřikrát víc slov na každý arch; z rukopisu rozhodnout nejde.
+- [Druhý lamač: jde pomůcka rozlousknout z návaznosti?](remotefox_analyza_kola_pokusy.md#druhy-lamac-jde-pomucka-rozlousknout-z-navaznosti): zčásti: se známou čtvrtinou stránky a 48 tisíci slov; křehké.
+- [Je začátek slova plně daný koncem předchozího slova a zbytkem slova?](remotefox_analyza_kola_pokusy.md#je-zacatek-slova-plne-dany-koncem-predchoziho-slova-a-zbytkem-slova): ne; zčásti u rukou 2 a 3, slaběji u ruky 1.
+- [Je koncovka slova daná zbytkem slova a stavem?](remotefox_analyza_kola_pokusy.md#je-koncovka-slova-dana-zbytkem-slova-a-stavem): ne; zbytek slova určí třetinu, předchozí slovo nic.
+- [Který stav říká něco o začátku a o koncovce slova?](remotefox_analyza_kola_pokusy.md#ktery-stav-rika-neco-o-zacatku-a-o-koncovce-slova): předchozí slovo (začátek) a stránka (koncovka); první znak řádku u rukou 2 a 3 nic, u ruky 1 slabá stopa.
+- [Třetí lamač: posun stránky jako další neznámá](remotefox_analyza_kola_pokusy.md#treti-lamac-posun-stranky-jako-dalsi-neznama): zčásti a nespolehlivě; čísla jednoho běhu kolísají o desítky bodů.
 
-- [Stojí znak `v` jinde než na kole?](ZNACKY.md#stoji-znak-v-jinde-nez-na-kole): skoro ne, 14 z 15 výskytů je na f57v; bez kontroly.
-- [Je na začátku prstenců nakreslená čára, a kde leží hranice čtvrtin?](ZNACKY.md#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin): ano, tři tahy na jedné přímce mimo střed; odečteno okem.
-- [Co leží na jedné loukoti se znaky řady a kam míří nápisy středu?](ZNACKY.md#co-lezi-na-jedne-loukoti-se-znaky-rady-a-kam-miri-napisy-stredu): prstence zarovnané nejsou; čáry od `d` skrz nápisy se sejdou, bez kontroly.
-- [Která slova kola stojí i jinde v knize, a kde stojí `dairal`?](ZNACKY.md#ktera-slova-kola-stoji-i-jinde-v-knize-a-kde-stoji-dairal): 24 z 60 jen na kole; `dairal` nerozhodnuto; vzácná slova na stránkách s kruhy, bez kontroly.
-- [Jsou prstence 1 a 3 jeden text, který se čte od třetího?](ZNACKY.md#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho): spoj drží (`v` a `v`, `saiin` a `daiin`), pořadí nerozhodnuto, „nevešel se“ ne.
-- [Je první čtvrtina třetího prstence zápis přepisovacího pravidla se dvěma příklady?](ZNACKY.md#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady): dva příklady jsou na kole jediné, dvojčata v knize mají jen po sloučení `k`/`t`; jinde na kole ani v textu pravidlo není.
-- [Čtou se prstence 1 a 3 zprava doleva?](ZNACKY.md#ctou-se-prstence-1-a-3-zprava-doleva): ne, ani písmena ve slovech, ani položky za sebou; kontrola směr pozná.
-- [Jdou sloupce listu f66r po některém prstenci kola?](ZNACKY.md#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola): sloupec slov po čtvrtém prstenci pozpátku, 8 z 15; není nález: po kalibraci 4,3 % náhodných listů, a háčky, na kterých stojí dvě shody, jsou jeden tvar (I79).
-- [Co stojí ve sloupci znaků f66r a odkud z kola to je?](ZNACKY.md#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je): `sh`, 169 a 172; odkud z kola sloupec bere, nejde rozhodnout; `169v` jsou dva znaky.
-- [Co dělá znak před řádkem s textem řádku na f66r a f49v?](ZNACKY.md#co-dela-znak-pred-radkem-s-textem-radku-na-f66r-a-f49v): nic čitelného, 147 měr; kontrola by plné pravidlo viděla.
-- [Liší se čtvrtiny kola, a jdou nápisy středu se čtvrtinami, které spojují?](ZNACKY.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji): ne víc, než unese počet rysů; bez kontroly.
-- [Jdou přechody v textu téhož písaře najít na kole?](ZNACKY.md#jdou-prechody-v-textu-tehoz-pisare-najit-na-kole): podklad k dívání hotový; úhlopříčka v pořadí řady není (slabé), u čtvrtého prstence test nevidí.
-- [Je šev pootočení prstenců skutečného kola?](ZNACKY.md#je-sev-pootoceni-prstencu-skutecneho-kola): u rukou 2, 3 a 5 ne jako krok po prstenci (do 7 až 13 % slov), u ruky 1 slabá stopa závislá na čtení; jako dva prstence proti sobě slabé.
-- [Děje se s dvojicemi značek z kola něco v textu téhož písaře?](ZNACKY.md#deje-se-s-dvojicemi-znacek-z-kola-neco-v-textu-tehoz-pisare): jsou to sousedé uvnitř slov, v obou pořadích; rozdíl mezi rukama, záměnu a oblek test nevidí (slabé).
-- [Co říkají sloupce f66r o sobě navzájem, bez řádků textu?](ZNACKY.md#co-rikaji-sloupce-f66r-o-sobe-navzajem-bez-radku-textu): znaky nejsou varianty slova a sloupec není běžící text; slova se šablonou mají právě dva znaky a poslední souhlásku mezi nimi (slabé); slova sloupce psaná položkami kola jsou stopa na hraně (3 proti 0,7).
-- [Jsou řádky f66r varianty jedné věty a proč mají stejný počet slov?](ZNACKY.md#jsou-radky-f66r-varianty-jedne-vety-a-proc-maji-stejny-pocet-slov): ne víc než na jiných stránkách; počet slov dává šířka řádku (slabé).
-- [Jsou háčky čtvrtého prstence, které přepis čte r a s, jeden tvar?](ZNACKY.md#jsou-hacky-ctvrteho-prstence-ktere-prepis-cte-r-a-s-jeden-tvar): ano, jeden tvar (čtyři běhy jednoho čtenáře, shoda 24 z 24); jestli `r`, nebo `s`, arch nerozhodl.
-- [Je šev řada a čtvrtý prstenec pootočené proti sobě?](ZNACKY.md#je-sev-rada-a-ctvrty-prstenec-pootocene-proti-sobe): ne, od 10 až 20 % slov; pod tím otevřené.
-- [Říká krok po čtvrtém prstenci šev ruky 1, a stojí to na tom, jak se prstenec čte?](ZNACKY.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte): slabá stopa, která stojí na jednom slově prstence (`teodar`; s ním 0,75 a 2,25 %, bez něj 7 a 14 %); ruce 2 a 3 nic.
-- [Kde v odstavcích f66r a f49v stojí číslované znaky a co stojí u druhých řádků?](ZNACKY.md#kde-v-odstavcich-f66r-a-f49v-stoji-cislovane-znaky-a-co-stoji-u-druhych-radku): 169 a 172 u druhých řádků odstavců na `t`, 195 ne; `sair` u druhých řádků jen na tomhle listu (slabé).
-- [Je znak sloupce f66r počet nebo úhel na kole?](ZNACKY.md#je-znak-sloupce-f66r-pocet-nebo-uhel-na-kole): počet od konce prvního prstence je stopa na hraně (3,6 %), na f49v nezopakováno; úhel nic.
-- [Jsou slova sloupce f66r blíž tomu, co je psáno na kole, než stejně vzácná slova knihy?](ZNACKY.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy): tři slova jsou na kole celá (`saiin`, `sa` `l` `y`, `y` `dar`) a mají ve sloupci sourozence, ostatních osm blíž není; táž věc jako teorie 18, síla 1 : 15 až 1 : 170.
-- [Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?](ZNACKY.md#je-sloupec-slov-f66r-blizko-prave-kolu-f57v-a-zalezi-na-poradi-polozek-na-kole): první z 26 kruhových textů, ale jen díky značkám vedle sebe; na pořadí záleží a nese to `sa` `l` `y` (0,6 %; po započtení patnácti slov asi 3 %), pokud se to místo čte jako tři položky; přepis má `sal,y`; mezery v inkoustu to nerozhodnou (obě na hraně).
-- [Jsou slova sloupce f66r slova z okrajů řádků?](ZNACKY.md#jsou-slova-sloupce-f66r-slova-z-okraju-radku): šablona sedmi slov končí hlavně na `-ry`/`-ly`, a to je známý konec slova z konce řádku (A28); šablona k tomu nic nepřidává, sloupec jako celek ne, slova kola ne.
-- [Stojí značky ve skupinách od sebe jako položky, nebo jako písmena slova?](ZNACKY.md#stoji-znacky-ve-skupinach-od-sebe-jako-polozky-nebo-jako-pismena-slova): mezi obojím, blíž k položkám (medián 27 bodů proti 7 uvnitř slov a 39 až 41 mezi položkami): skupiny jsou na skenu skupiny.
+- [Stojí znak `v` jinde než na kole?](remotefox_analyza_kola_pokusy.md#stoji-znak-v-jinde-nez-na-kole): skoro ne, 14 z 15 výskytů je na f57v; bez kontroly.
+- [Je na začátku prstenců nakreslená čára, a kde leží hranice čtvrtin?](remotefox_analyza_kola_pokusy.md#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin): ano, tři tahy na jedné přímce mimo střed; odečteno okem.
+- [Co leží na jedné loukoti se znaky řady a kam míří nápisy středu?](remotefox_analyza_kola_pokusy.md#co-lezi-na-jedne-loukoti-se-znaky-rady-a-kam-miri-napisy-stredu): prstence zarovnané nejsou; čáry od `d` skrz nápisy se sejdou, bez kontroly.
+- [Která slova kola stojí i jinde v knize, a kde stojí `dairal`?](remotefox_analyza_kola_pokusy.md#ktera-slova-kola-stoji-i-jinde-v-knize-a-kde-stoji-dairal): 24 z 60 jen na kole; `dairal` nerozhodnuto; vzácná slova na stránkách s kruhy, bez kontroly.
+- [Jsou prstence 1 a 3 jeden text, který se čte od třetího?](remotefox_analyza_kola_pokusy.md#jsou-prstence-1-a-3-jeden-text-ktery-se-cte-od-tretiho): spoj drží (`v` a `v`, `saiin` a `daiin`), pořadí nerozhodnuto, „nevešel se“ ne.
+- [Je první čtvrtina třetího prstence zápis přepisovacího pravidla se dvěma příklady?](remotefox_analyza_kola_pokusy.md#je-prvni-ctvrtina-tretiho-prstence-zapis-prepisovaciho-pravidla-se-dvema-priklady): dva příklady jsou na kole jediné, dvojčata v knize mají jen po sloučení `k`/`t`; jinde na kole ani v textu pravidlo není.
+- [Čtou se prstence 1 a 3 zprava doleva?](remotefox_analyza_kola_pokusy.md#ctou-se-prstence-1-a-3-zprava-doleva): ne, ani písmena ve slovech, ani položky za sebou; kontrola směr pozná.
+- [Jdou sloupce listu f66r po některém prstenci kola?](remotefox_analyza_kola_pokusy.md#jdou-sloupce-listu-f66r-po-nekterem-prstenci-kola): sloupec slov po čtvrtém prstenci pozpátku, 8 z 15; není nález: po kalibraci 4,3 % náhodných listů, a háčky, na kterých stojí dvě shody, jsou jeden tvar (I79).
+- [Co stojí ve sloupci znaků f66r a odkud z kola to je?](remotefox_analyza_kola_pokusy.md#co-stoji-ve-sloupci-znaku-f66r-a-odkud-z-kola-to-je): `sh`, 169 a 172; odkud z kola sloupec bere, nejde rozhodnout; `169v` jsou dva znaky.
+- [Co dělá znak před řádkem s textem řádku na f66r a f49v?](remotefox_analyza_kola_pokusy.md#co-dela-znak-pred-radkem-s-textem-radku-na-f66r-a-f49v): nic čitelného, 147 měr; kontrola by plné pravidlo viděla.
+- [Liší se čtvrtiny kola, a jdou nápisy středu se čtvrtinami, které spojují?](remotefox_analyza_kola_pokusy.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji): ne víc, než unese počet rysů; bez kontroly.
+- [Jdou přechody v textu téhož písaře najít na kole?](remotefox_analyza_kola_pokusy.md#jdou-prechody-v-textu-tehoz-pisare-najit-na-kole): podklad k dívání hotový; úhlopříčka v pořadí řady není (slabé), u čtvrtého prstence test nevidí.
+- [Je šev pootočení prstenců skutečného kola?](remotefox_analyza_kola_pokusy.md#je-sev-pootoceni-prstencu-skutecneho-kola): u rukou 2, 3 a 5 ne jako krok po prstenci (do 7 až 13 % slov), u ruky 1 slabá stopa závislá na čtení; jako dva prstence proti sobě slabé.
+- [Děje se s dvojicemi značek z kola něco v textu téhož písaře?](remotefox_analyza_kola_pokusy.md#deje-se-s-dvojicemi-znacek-z-kola-neco-v-textu-tehoz-pisare): jsou to sousedé uvnitř slov, v obou pořadích; rozdíl mezi rukama, záměnu a oblek test nevidí (slabé).
+- [Co říkají sloupce f66r o sobě navzájem, bez řádků textu?](remotefox_analyza_kola_pokusy.md#co-rikaji-sloupce-f66r-o-sobe-navzajem-bez-radku-textu): znaky nejsou varianty slova a sloupec není běžící text; slova se šablonou mají právě dva znaky a poslední souhlásku mezi nimi (slabé); slova sloupce psaná položkami kola jsou stopa na hraně (3 proti 0,7).
+- [Jsou řádky f66r varianty jedné věty a proč mají stejný počet slov?](remotefox_analyza_kola_pokusy.md#jsou-radky-f66r-varianty-jedne-vety-a-proc-maji-stejny-pocet-slov): ne víc než na jiných stránkách; počet slov dává šířka řádku (slabé).
+- [Jsou háčky čtvrtého prstence, které přepis čte r a s, jeden tvar?](remotefox_analyza_kola_pokusy.md#jsou-hacky-ctvrteho-prstence-ktere-prepis-cte-r-a-s-jeden-tvar): ano, jeden tvar (čtyři běhy jednoho čtenáře, shoda 24 z 24); jestli `r`, nebo `s`, arch nerozhodl.
+- [Je šev řada a čtvrtý prstenec pootočené proti sobě?](remotefox_analyza_kola_pokusy.md#je-sev-rada-a-ctvrty-prstenec-pootocene-proti-sobe): ne, od 10 až 20 % slov; pod tím otevřené.
+- [Říká krok po čtvrtém prstenci šev ruky 1, a stojí to na tom, jak se prstenec čte?](remotefox_analyza_kola_pokusy.md#rika-krok-po-ctvrtem-prstenci-sev-ruky-1-a-stoji-to-na-tom-jak-se-prstenec-cte): slabá stopa, která stojí na jednom slově prstence (`teodar`; s ním 0,75 a 2,25 %, bez něj 7 a 14 %); ruce 2 a 3 nic.
+- [Kde v odstavcích f66r a f49v stojí číslované znaky a co stojí u druhých řádků?](remotefox_analyza_kola_pokusy.md#kde-v-odstavcich-f66r-a-f49v-stoji-cislovane-znaky-a-co-stoji-u-druhych-radku): 169 a 172 u druhých řádků odstavců na `t`, 195 ne; `sair` u druhých řádků jen na tomhle listu (slabé).
+- [Je znak sloupce f66r počet nebo úhel na kole?](remotefox_analyza_kola_pokusy.md#je-znak-sloupce-f66r-pocet-nebo-uhel-na-kole): počet od konce prvního prstence je stopa na hraně (3,6 %), na f49v nezopakováno; úhel nic.
+- [Jsou slova sloupce f66r blíž tomu, co je psáno na kole, než stejně vzácná slova knihy?](remotefox_analyza_kola_pokusy.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy): tři slova jsou na kole celá (`saiin`, `sa` `l` `y`, `y` `dar`) a mají ve sloupci sourozence, ostatních osm blíž není; táž věc jako teorie 18, síla 1 : 15 až 1 : 170.
+- [Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?](remotefox_analyza_kola_pokusy.md#je-sloupec-slov-f66r-blizko-prave-kolu-f57v-a-zalezi-na-poradi-polozek-na-kole): první z 26 kruhových textů, ale jen díky značkám vedle sebe; na pořadí záleží a nese to `sa` `l` `y` (0,6 %; po započtení patnácti slov asi 3 %), pokud se to místo čte jako tři položky; přepis má `sal,y`; mezery v inkoustu to nerozhodnou (obě na hraně).
+- [Jsou slova sloupce f66r slova z okrajů řádků?](remotefox_analyza_kola_pokusy.md#jsou-slova-sloupce-f66r-slova-z-okraju-radku): šablona sedmi slov končí hlavně na `-ry`/`-ly`, a to je známý konec slova z konce řádku (A28); šablona k tomu nic nepřidává, sloupec jako celek ne, slova kola ne.
+- [Stojí značky ve skupinách od sebe jako položky, nebo jako písmena slova?](remotefox_analyza_kola_pokusy.md#stoji-znacky-ve-skupinach-od-sebe-jako-polozky-nebo-jako-pismena-slova): mezi obojím, blíž k položkám (medián 27 bodů proti 7 uvnitř slov a 39 až 41 mezi položkami): skupiny jsou na skenu skupiny.
 
 ### Je řádek záznam s políčky?
 Kolik říká místo v řádku o slově, které tam stojí.
@@ -692,7 +692,7 @@ Staré testy řady značek (T5, T6) braly první znak každého řádku, ale zna
 
 Znak navíc tedy není značka s vlastním pořadím, není to obdoba švu a není to ani tvar, který by slovo za ním jednoznačně určovalo. Má oblibu podle slova a jinak je volný. Výhrada: pravidlo, které znak odděluje, bere jen znak před běžným slovem, takže část dvojic (`t` a `s` před `o`, `t` před `a`) můžou být obyčejná slova na `to-`, `so-`, `ta-`, která uvnitř řádku stojí zřídka.
 
-**Soubory:** `scripts/marks_order.py`, `data/marks_order_run.txt`, FAKTA A23, [spis Kolo a značky](ZNACKY.md)
+**Soubory:** `scripts/marks_order.py`, `data/marks_order_run.txt`, FAKTA A23, [spis Kolo a značky](remotefox_analyza_kola_pokusy.md)
 
 ### Dva klíče naráz: znamená znak řádku něco uvnitř své stránky?
 Tip RemoteFox: klíče jsou dva, znak na začátku řádku a stránka. Stejný znak by pak na různých stránkách znamenal různé věci a počítání přes celý rukopis by to smazalo. Zkoušelo se to přímo: jsou si uvnitř jedné stránky (archu, ruky) dva řádky se stejným znakem podobnější než dva řádky s různým? Podobnost ve čtyřech pohledech: koncovky slov za prvním slovem, jejich jádra, slova sama, a jestli první slova začínají stejně. Nula: znaky zamíchané uvnitř stránky. Kontrola: zasazený klíč, kde znak × stránka nastaví koncovku u poloviny, pětiny nebo desetiny slov řádku. Dvě čtení klíče: znak přidaný navíc (717 řádků) a první znak každého řádku (3 578 řádků), to druhé i bez prvních řádků odstavců.
@@ -714,7 +714,7 @@ Tip RemoteFox: klíče jsou dva, znak na začátku řádku a stránka. Stejný z
 
 Test vidí jen klíč, který mění četnosti koncovek, jader nebo slov řádku. Klíč, který by měnil význam a četnosti nechal, nevidí; a u znaků navíc je na stránku průměrně šest řádků.
 
-**Soubory:** `scripts/marks_page.py`, `data/marks_page_run.txt`, FAKTA A24, [spis Kolo a značky](ZNACKY.md)
+**Soubory:** `scripts/marks_page.py`, `data/marks_page_run.txt`, FAKTA A24, [spis Kolo a značky](remotefox_analyza_kola_pokusy.md)
 
 ### Čím řádek začíná: slovem se začátkem, nebo holým?
 Znak navíc jde sejmout u čtvrtiny prvních slov řádku (A21), což vypadá jako ozdoba dávaná nahodile. Námitka RemoteFox: člověk nezdobí nahodile; dělá to u všech, u žádného, nebo u většiny. Spočítalo se to proto obráceně, na slovech, jak jsou psána: co stojí na místě, kde slovo může mít začátek (`q`, `o`, `d`, `y`, `s`). Každé slovo odstavců v řádcích o čtyřech a více slovech je buď se začátkem, nebo bez něj a začíná vysokým znakem, nebo holé (začíná na `ch`, `sh`, `a` nebo jinak).
@@ -2600,7 +2600,7 @@ Nic. U rukou zvlášť získá skutečný text 363 až 575, zamíchaný 359 až 
 
 Nic. Skutečný text se od zamíchaného liší o −135 až +60 natů; tabulka do 45 % nul (u ruky 3 do 30 %) by po vrácení správného prohození dala v řádcích ruky 1 a ruky 3 o 900 až 2 400 natů víc než rukopis. Meze: jedna zamíchaná verze na případ a dva jazyky; prohození se počítá od začátku řádku včetně prvního slova (dvojice, která by začínala až druhým slovem, zkoušená není); jen celá slova. Bez recenze.
 
-**Slova se stavem:** tabulka otáčená posledním znakem předchozího slova je hotová a zapsaná ve [Značkách](ZNACKY.md#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu).
+**Slova se stavem:** tabulka otáčená posledním znakem předchozího slova je hotová a zapsaná ve [Značkách](remotefox_analyza_kola_pokusy.md#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu).
 
 **Soubory:** `scripts/table_solver.py`, `scripts/table_cipher_bench.py`, `data/table_solver_bench.txt`, `data/table_solver_run.txt`, `data/table_solver_run_23.txt`, `data/table_solver_tail_bench.txt`, `data/table_solver_tail_run.txt`, `data/table_solver_tail_run_23.txt`, `data/table_solver_twos_bench.txt`, `data/table_solver_twos_run.txt` (a totéž s `fours` a `backwards`), první běh `data/table_solver_bench_first.txt`, `data/table_solver_run_first.txt`, FAKTA F27, F29, F30
 

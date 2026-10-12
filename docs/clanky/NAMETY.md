@@ -533,7 +533,7 @@ Souvisí s tím, co třetí recenze udělala s dosavadním nejbližším strojem
 
 ## 21. Kolo na f57v a sloupce značek: šedesát let „řad podobných klíči“, jeden arch, žádné měření
 
-**Co jsme viděli.** Tři místa rukopisu nesou řady jednotlivých znaků: kruh sedmnácti znaků čtyřikrát dokola na f57v, sloupec před řádky na f49v (`p o r y e ɔ` třikrát, s číslicemi 1 až 5) a sloupec 34 znaků vedle sloupce 15 slov na f66r. Všechno je ve spisu [Kolo na f57v a sloupce značek](../../ZNACKY.md), v jehož čele stojí [RemoteFoxova teorie kola](../../ZNACKY.md#remotefoxova-teorie-kola).
+**Co jsme viděli.** Tři místa rukopisu nesou řady jednotlivých znaků: kruh sedmnácti znaků čtyřikrát dokola na f57v, sloupec před řádky na f49v (`p o r y e ɔ` třikrát, s číslicemi 1 až 5) a sloupec 34 znaků vedle sloupce 15 slov na f66r. Všechno je ve spisu [Kolo na f57v a sloupce značek](../../remotefox_analyza_kola_pokusy.md), v jehož čele stojí [RemoteFoxova teorie kola](../../remotefox_teorie.md).
 
 - **Kolo a sloupce na f66r jsou jeden arch pergamenu:** dvě vnitřní strany vnějšího archu osmé složky; na rozloženém archu leží vedle sebe. Kolo psala ruka 1, zbytek archu ruka 5 (jeden ze dvou archů rukopisu se dvěma rukama). Sloupec na f49v psala taky ruka 1.
 - **Sloupec na f49v jsou znaky na začátku řádků, ne poznámky po straně** (poznámka jsou až číslice). Značka stojí u každého z 26 řádků, i před osmi řádky na `q`, kde jinde znak navíc nestojí nikdy; a řádky té stránky začínají jako slova uvnitř řádku (na `y`, `d`, `s` 12 % proti mediánu 38 % u 66 stránek téže ruky). Čtení jedné stránky a rychlý počet, bez kontroly.
@@ -558,7 +558,7 @@ Souvisí s tím, co třetí recenze udělala s dosavadním nejbližším strojem
 - **Měření.** Článek by stál na výsledku testů teorie kola, a ty nejsou puštěné. Bez nich je to přehled s pozorováním o archu.
 - **Rešerše má díry:** citáty z webu prošly nástrojem, který stránky převádí na text; Tiltmanův originál, Brumbaughovy práce a Pellingova kniha nepřečtené; fórum za přihlášením neprohledané. „Nikdo to nezměřil“ znamená „nenašly jsme“.
 - **Sken f57v:** devátá a šestnáctá značka řady jsou od 7. 10. prohlédnuté na skenu ([výřezy](../../remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis)). Zbývá projít okem všechny samostatné znaky kola a sloupce f66r a roztřídit je podle tvaru, ne podle přepisu.
-- **Hra rukou nemá zápisy.** Pokusy 1 až 15 a hra s písmenky jsou jen na pracovní stránce; ve spisu ani v tabulkách faktů řádek nemají a nezávislá recenze je neviděla.
+- **Hra rukou nemá zápisy.** Pokusy 1 až 15 a hra s písmenky jsou jen na pracovní stránce; v zápisech pokusů ani v tabulkách faktů řádek nemají a nezávislá recenze je neviděla.
 - **Recenze:** čtení položek „značky a slovo“ (I31), zkušební běh kol (I32) a prověření f49v nezávislou recenzí neprošly.
 - **Arch H1 jako celek** nikdo neprošel: co na něm píše ruka 5 kolem kola od ruky 1.
 
@@ -601,7 +601,7 @@ Z pracovní stránky o [spojení kola a listu f66r](../../remotefox_analyza_spoj
 
 - **Míra byla zvolená po pohledu na list** a tři ze čtyř slov „naproti“ stojí na téže dvojici `y` a `o`.
 - **Čtení znaků není jisté právě tady:** pod `171` stojí i znaky, které přepis čte `r` a `s` a které čtyři čtenáři naslepo přečetli jako jeden tvar (I79), a jeden z nich nese otazník (námět 22).
-- **Zápis ve spisu a řádek faktů chybí;** čísla jsou na pracovní stránce, ve výpisu `data/f66r_signs_under_numbers_run.txt` a v poznámkách oponentů.
+- **Zápis mezi pokusy a řádek faktů chybí;** čísla jsou na pracovní stránce, ve výpisu `data/f66r_signs_under_numbers_run.txt` a v poznámkách oponentů.
 - **Nezávislá recenze** mimo dva oponenty téže noci.
 - **Co se pod `171` dělá,** z toho neplyne; bez postupu je to poloha, ne nález o šifře.
 
@@ -623,7 +623,7 @@ Z téže pracovní stránky ([Albertiho šifra](../../remotefox_analyza_spojeni_
 
 **Co chybí.**
 
-- **Zápisy.** Pokusy jsou na pracovní stránce a ve složce `data/kolo_pomucka_2026-10-09/`; ve spisu ani v tabulkách faktů nejsou a část skriptů leží jen v tom snímku pracovní složky.
+- **Zápisy.** Pokusy jsou na pracovní stránce a ve složce `data/kolo_pomucka_2026-10-09/`; v zápisech pokusů ani v tabulkách faktů nejsou a část skriptů leží jen v tom snímku pracovní složky.
 - **Recenze.** Oponenty měly noční směry mezi sebou; nezávislá recenze celku není.
 - **Datování a směr vlivu.** Podle literatury je Albertiho spis z let kolem 1466 a pergamen rukopisu se datuje do první půle 15. století; obojí bereme z literatury a neověřovaly jsme. Podobnost by pak nemohla znamenat „podle Albertiho“, nanejvýš společnou starší praxi (Fontana kolem 1430). Rešerše dobových kotoučů chybí.
 - **Podobnosti jsou vybrané po pohledu** a žádná není změřená proti jinému kruhovému listu knihy.

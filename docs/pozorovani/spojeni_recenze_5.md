@@ -26,7 +26,7 @@
 - Úhly `sa` (311,60 až 315,35) a `l` (316,20 až 318,20) nejsou změřené, jsou dosazené ručně (`SPLIT`, `scripts/f57v_reading.py` ř. 29; tabulka `f57v_prstence.tsv` má jen `sal` 311,60 až 318,20). Mezera mezi nimi, 0,85°, je přesně těch 16,7 bodu ze starého měření ve výšce těl. Samotné číslo 9,0 dosazené není (změřila jsem nejširší úsek bez inkoustu mezi středy `sa` a `l`: 9,0 v celém pásu, 18,5 ve výšce těl), ale řádek I85 teď nese pro totéž místo 16,7 i 9,0 a závěr si vybral menší.
 - „Tolik jako největší mezera uvnitř `saiin` (9,8)“: `saiin` má v masce pět mezer na tři spoje glyfů (4,7; 4,7; 9,8; 5,1; 3,5). Slovo je bledé, `s` a `a` v masce skoro chybějí (je to vidět i na `images/teorie/f57v_prstenec1_mezery.jpg` vlevo: z písmen zbyly tečky). Mezery v `saiin` jsou výpadky masky, ne mezery mezi písmeny; jako metr pro `sa`–`l` se nehodí.
 
-**Jak opravit.** Větu „`sal` je psané jako jeden kus a naše dělení mezery nepodporují“ a „přepis `sal,y` to popisuje přesně“ stáhnout ze `ZNACKY.md` (odrážka „Mezery změřené v inkoustu“), z FAKTA I85, ze stránky `remotefox_analyza_spojeni_dokumentu.md` (ř. 30 a 263) a z deníku 09:00. Co lze říct: „přes celou výšku řádku je mezi `a` a špičkou tahu `l` 9 bodů, mezi těly písmen 18,5; mezi `l` a `y` 21,6 a 25,5. Ve slovech prstence se `l` k `a` přimyká (do 6 až 10 bodů). Obě mezery jsou větší než uvnitř slov a menší než mezi položkami; čtení nerozhodnou.“ To je věta, kterou řádek I85 už má („mezery čtení nerozhodnou“). Kdyby se mělo měřit dál: mezery brát mezi těly glyfů na ručně označených spojích, ne z průmětu.
+**Jak opravit.** Větu „`sal` je psané jako jeden kus a naše dělení mezery nepodporují“ a „přepis `sal,y` to popisuje přesně“ stáhnout ze `remotefox_analyza_kola_pokusy.md` (odrážka „Mezery změřené v inkoustu“), z FAKTA I85, ze stránky `remotefox_analyza_spojeni_dokumentu.md` (ř. 30 a 263) a z deníku 09:00. Co lze říct: „přes celou výšku řádku je mezi `a` a špičkou tahu `l` 9 bodů, mezi těly písmen 18,5; mezi `l` a `y` 21,6 a 25,5. Ve slovech prstence se `l` k `a` přimyká (do 6 až 10 bodů). Obě mezery jsou větší než uvnitř slov a menší než mezi položkami; čtení nerozhodnou.“ To je věta, kterou řádek I85 už má („mezery čtení nerozhodnou“). Kdyby se mělo měřit dál: mezery brát mezi těly glyfů na ručně označených spojích, ne z průmětu.
 
 **Jak moc to mění závěr.** Obrací ho. Z „měření říká, že přepis má pravdu a dělení bylo naše“ zbývá „nerozhodnuto“, jako po čtvrté recenzi. Otázka pro RemoteFox „jestli dělení vrátit“ nemá v měření oporu ani jedním směrem.
 
@@ -98,7 +98,7 @@ Nejširší mezera mezi dvěma položkami vychází na desetiny stejně jako roz
 
 ## Čísla v dokumentech proti výpisům
 
-Sedí: `ZNACKY.md` (odrážka „Mezery změřené v inkoustu“ i tabulka a seznamy I87), FAKTA I85 a I87, stránka (ř. 16, 30, 201, 263; zaokrouhleno), `ZMENY.md` ř. 13. Pořadí dvojic „v pořadí zápisu“ odpovídá výpisu. Počet slov prstence v dokumentech uveden není; je jich 29 o třech a více glyfech.
+Sedí: `remotefox_analyza_kola_pokusy.md` (odrážka „Mezery změřené v inkoustu“ i tabulka a seznamy I87), FAKTA I85 a I87, stránka (ř. 16, 30, 201, 263; zaokrouhleno), `ZMENY.md` ř. 13. Pořadí dvojic „v pořadí zápisu“ odpovídá výpisu. Počet slov prstence v dokumentech uveden není; je jich 29 o třech a více glyfech.
 
 ## Co se nepotvrdilo
 
@@ -110,7 +110,7 @@ Sedí: `ZNACKY.md` (odrážka „Mezery změřené v inkoustu“ i tabulka a sez
 
 ## Co jsem prošla a jak hluboko
 
-- Oba skripty řádek po řádku, oba výpisy, `f57v_reading.py`, `ring_items` ve `f57v_turntable.py`; věty v `ZNACKY.md`, FAKTA I85 a I87, na stránce a v `ZMENY.md` proti výpisům.
+- Oba skripty řádek po řádku, oba výpisy, `f57v_reading.py`, `ring_items` ve `f57v_turntable.py`; věty v `remotefox_analyza_kola_pokusy.md`, FAKTA I85 a I87, na stránce a v `ZMENY.md` proti výpisům.
 - Přepočet prvního prstence: mezery po slovech, dvanáct nastavení masky a pásu, pořadí `sa`–`l` a `l`–`y` v každém rozdělení, dvojice značek mezi středy položek ve dvou pásech, Mannův–Whitneyho test.
 - Očima: oba obrázky z `images/teorie/`, tři výseče pásu pod skenem (30°, 210°, 300°) a osm výřezů skenu (`sa l y`, `l g`, `f o`, `dal`, `ddal`, `okal okal d o`, `shkeal`, `dkals`).
 - Třetí prstenec jen přepočtem (medián, nejširší mezera na slovo, test); na sken jsem se u něj nedívala a pás ve výšce těl jsem pro něj nezkoušela.

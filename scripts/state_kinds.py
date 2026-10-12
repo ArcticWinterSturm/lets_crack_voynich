@@ -1,7 +1,7 @@
 """
 The wheel theory layer by layer, and inside the sheet: does a state change what follows a word?
 
-The theory of ZNACKY.md has a state of several parts: the last glyph of the word written before (K2), a glyph
+The theory of remotefox_analyza_kola.md has a state of several parts: the last glyph of the word written before (K2), a glyph
 made up at the start of the line (z0), perhaps the place in the line (K3), and a wheel set by the page or the
 sheet (K1). The table turned by the seam alone was measured (state_from_seam.py, FAKTA I36) and is not in
 hands 2 and 3; but that test pooled all sheets, and a table that also changes with the sheet would average
