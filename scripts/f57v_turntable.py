@@ -280,9 +280,9 @@ PAGE = """<!doctype html>
 </style>
 </head>
 <body>
-<p><b>f57v, kolo k otáčení.</b> Prstenec chyť myší a toč, nebo krokuj tlačítky; třetí a čtvrtý prstenec a střed jsou spojené a točí se spolu jako vnitřní kolo. „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola a toč jí stejně jako prstencem. Značka „↕“ u kolečka na konci čáry ji protáhne přes střed na druhou stranu (a zase zkrátí). Čar může být víc, chytí se ta, jejíž konec je myši nejblíž; sbalená tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
+<p><b>f57v, kolo k otáčení.</b> Točí se jen vnitřní kolo: třetí a čtvrtý prstenec a střed jsou spojené, chyť je myší a toč, nebo krokuj tlačítky. První prstenec a řada sedmnácti stojí. „místo“ je jedno místo řady sedmnácti (360/68&nbsp;°), „čtvrt“ je čtvrt kruhu. Červená čára je paprsek: chyť myší kdekoli vně kola nebo na stojících prstencích a toč jí stejně jako vnitřním kolem. Značka „↕“ u kolečka na konci čáry ji protáhne přes střed na druhou stranu (a zase zkrátí). Čar může být víc, chytí se ta, jejíž konec je myši nejblíž; sbalená tabulka pod kolem říká, co na které čáře v kterém prstenci stojí. Úhly: nula nahoře, po směru hodin.</p>
 <p>Kolo je tu v našem čtení, ne v běžném přepisu: <code>saly</code>, <code>dydas</code> a <code>saiin</code> jsou každé jedno slovo, <code>sh</code> a <code>chety</code> ve třetím prstenci, <code>e</code> na šestnáctém místě řady, <code>aralarar</code> ve středu (<a href="../../site/d/remotefox_analyza_kola.html#kde-cteme-kolo-jinak-nez-prepis">kde čteme kolo jinak než přepis</a>).</p>
-<p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="stacked" type="checkbox"> disky leží na sobě: pootočení prstence veze s sebou všechny vnitřní</label> &nbsp; <label><input id="quartered" type="checkbox" checked> čtvrtiny řady (čárkovaně)</label></p>
+<p>na kole: <select id="view"><option value="labelled">sken s latinkou nad slovy</option><option value="scan">jen sken</option><option value="text">přepis do latinky</option></select> (značky červeně, znaky psané číslem fialově) &nbsp; <label><input id="quartered" type="checkbox" checked> čtvrtiny řady (čárkovaně)</label></p>
 <p>myš: <select id="mouse"><option value="turn">točí prstenci a čarami</option><option value="sheet">kreslí, kresba stojí</option><option value="ring">kreslí na prstenec, kresba se točí s ním</option></select>
  barva: <input id="ink" type="color" value="#0a7a2f"> <button id="undo">poslední tah zpět</button> <button id="wipe">smazat kresbu</button>
  &nbsp; čáry: <button id="addRay">přidat</button> <button id="dropRay">ubrat</button></p>
@@ -290,7 +290,7 @@ PAGE = """<!doctype html>
 <div id="left">
 <div id="stage"><div id="wheel" class="labelled">__LAYERS__<svg id="sheet" viewBox="-__OUTER__ -__OUTER__ __WIDTH__ __WIDTH__"><g id="quarters"></g>__SHEETS__</svg><div id="rays"></div></div></div>
 <details><summary>co stojí na čarách a krokování prstenců</summary><div id="under"><table id="controls"></table></div></details>
-<p><button id="reset">prstence zpět</button> červená čára: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"></p>
+<p><button id="reset">vnitřní kolo zpět</button> červená čára: <input id="ray" type="range" min="0" max="360" step="0.5" value="305" style="width: 20em"></p>
 </div>
 <div id="side">
 <p><textarea id="notes" rows="3" placeholder="poznámky: co zrovna čtu"></textarea></p>
@@ -310,7 +310,7 @@ PAGE = """<!doctype html>
 <details><summary>po znacích</summary><table id="readout"></table></details>
 
 <details><summary><b>Pomůcka z pokusu: napiš větu</b> (opačný směr, latina dovnitř)</summary>
-<p>Tohle <b>není</b> doslova nakreslené kolo, ale pomůcka, kterou jsme podle teorie kola postavily a měřily (FAKTA I39). Z listu si bere jen pořadí řady sedmnácti. Kolo slov nese nejčastější slova rukopisu bez začátku; slabika má na kole místo podle toho, jak je častá v Caesarovi. Vnější kolo je čtvrtina podle stránky, vnitřní se na začátku řádku nastaví na vymyšlený znak a po každém slově na jeho poslední znak (když v řadě je). Začátek slova se doplní podle konce slova před ním (krok 2). Řádek má devět jednotek. Klikni na řádek tabulky a druhý prstenec se natočí tak, aby znak nastavení stál na paprsku.</p>
+<p>Tohle <b>není</b> doslova nakreslené kolo, ale pomůcka, kterou jsme podle teorie kola postavily a měřily (FAKTA I39). Z listu si bere jen pořadí řady sedmnácti. Kolo slov nese nejčastější slova rukopisu bez začátku; slabika má na kole místo podle toho, jak je častá v Caesarovi. Vnější kolo je čtvrtina podle stránky, vnitřní se na začátku řádku nastaví na vymyšlený znak a po každém slově na jeho poslední znak (když v řadě je). Začátek slova se doplní podle konce slova před ním (krok 2). Řádek má devět jednotek. Klikni na řádek tabulky a červená čára se postaví na znak nastavení v řadě.</p>
 <p><input id="sentence" value="__SENTENCE__"></p>
 <p>stránka (čtvrtina): <select id="quarter"><option value="0">1</option><option value="1">2</option><option value="2">3</option><option value="3">4</option></select>
  znak na začátku řádku: <select id="madeUp"></select>
@@ -328,7 +328,7 @@ const inks = ["#c80000", "#0a7a2f", "#d07a00", "#00808a", "#8a2be2", "#444444"];
 const kept = JSON.parse(localStorage.getItem("f57v_kolo") || "{}");
 Object.assign(turn, kept.turn);
 const inner = ["prstenec3", "prstenec4", "stred"];
-for (const key of inner) turn[key] = turn.prstenec3;
+for (const key in turn) turn[key] = inner.includes(key) ? turn.prstenec3 : 0;
 const rays = kept.rays || [305];
 const across = kept.across || rays.map(() => false);
 const strokes = kept.strokes || [];
@@ -350,7 +350,7 @@ function layOut() {
     `<span class="through" data-index="${index}" style="color: ${inks[index % inks.length]}" title="protáhnout čáru přes střed na druhou stranu">↕</span></div>`).join("");
   controls.innerHTML = "<tr><th>prstenec</th><th>pootočení</th><th></th>" + rays.map((angle, index) => `<th style="color: ${inks[index % inks.length]}">čára ${index + 1}: <span id="at-${index}"></span></th>`).join("") + "</tr>" + Object.keys(names).map(key =>
     `<tr><td>${names[key]}</td><td id="angle-${key}"></td><td>` +
-    [["− čtvrt", -90], ["− místo", -step], ["+ místo", step], ["+ čtvrt", 90]].map(([label, by]) => `<button data-key="${key}" data-by="${by}">${label}</button>`).join("") +
+    (inner.includes(key) ? [["− čtvrt", -90], ["− místo", -step], ["+ místo", step], ["+ čtvrt", 90]].map(([label, by]) => `<button data-key="${key}" data-by="${by}">${label}</button>`).join("") : "stojí") +
     "</td>" + rays.map((angle, index) => `<td class="read" id="read-${key}-${index}"></td>`).join("") + "</tr>").join("");
   draw();
 }
@@ -359,9 +359,7 @@ document.getElementById("madeUp").innerHTML = data.madeUp.map(glyph => `<option>
 document.getElementById("sample").innerHTML = "<option value=''>(vlastní)</option>" + Object.keys(data.samples).map(locus => `<option>${locus}</option>`).join("");
 
 function carried(key) {
-  const order = Object.keys(names);
-  const taken = document.getElementById("stacked").checked ? order.slice(order.indexOf(key)) : [key];
-  return taken.some(name => inner.includes(name)) ? [...new Set([...taken, ...inner])] : taken;
+  return inner.includes(key) ? inner : [];
 }
 
 function draw() {
@@ -442,7 +440,7 @@ function taken(radius, angle) {
   const key = Object.keys(cuts).find(name => radius >= cuts[name][0] && radius < cuts[name][1]);
   if (mouse !== "turn") return drawing(mouse === "ring" && key ? key : "sheet", radius, angle);
   const ends = rays.flatMap((end, index) => across[index] ? [[end, index], [end + 180, index]] : [[end, index]]);
-  return key ? turning(key, angle) : swinging(ends[nearest(ends.map(end => end[0]), angle)][1], angle);
+  return inner.includes(key) ? turning(key, angle) : swinging(ends[nearest(ends.map(end => end[0]), angle)][1], angle);
 }
 
 let held = null;
@@ -475,7 +473,7 @@ out.addEventListener("click", event => {
   if (!line) return;
   const row = rows[Number(line.dataset.index)];
   const sign = data.items.prstenec2[row.quarter * data.row.length + row.place];
-  turn.prstenec2 = rays[0] - (sign[1] + norm(sign[2] - sign[1]) / 2);
+  rays[0] = norm(sign[1] + norm(sign[2] - sign[1]) / 2);
   draw();
   wheel.scrollIntoView({behavior: "smooth"});
 });
