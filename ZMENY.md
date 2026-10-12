@@ -10,6 +10,7 @@ Hotové věci jsou hned níž.
 
 ## 12. 10. 2026
 
+- **Na stránce analýzy kola nový oddíl „List f76r“** pod f49v: devět znaků `s d q s o l k r s` vedle prvního odstavce, obrázek okraje se čtením. → `remotefox_analyza_kola.md`, `scripts/f76r_figure.py`, `images/teorie/f76r_okraj_s_prepisem.jpg`
 - **Slova prstenců kola nejsou jazyk přepsaný znak za písmeno:** prstence 3 a 4 se středem nikdy (10 jazyků, 4 čtení), prstenec 1 jen druhá půlka a jen tam, kam dosáhne i nula. → `scripts/f66r_wheel_languages.py`, `data/f66r_wheel_languages_run.txt`, `docs/FAKTA.md` I98
 - **Osm nápisů středu kola není jazyk přepsaný znak za písmeno:** 10 jazyků (i stará francouzština), 6 čtení znaků, žádná záměna nedá 6 z 8; nula 0 ze 100, kontrola 10 z 10. Sloupec f66r pod čtením „rodina `a` jeden znak“ dá 12 z 15 v každém jazyce, protože krátká slova z krajů sedí na každý slovník; slova s `k`, `t`, `e` nesedí nikdy. → `scripts/f57v_centre_languages.py`, `data/f57v_centre_languages_run.txt`, `docs/FAKTA.md` I97
 - **Stará francouzština v `data/period`: skupina `ofr`, tři texty, 123 000 slov** (Villehardouin a Clari, próza kolem 1210, Chrétienův Lancelot, verš kolem 1180; fr.wikisource). Na pokyn RemoteFox, aby se lamač srovnával i se starou, ne jen střední francouzštinou (`frm`, 1393–1462). Detektor ji čte na 3,05 bitu, přeházenou na 4,38. → `data/period/MANIFEST_north.md`, `data/JAZYKY.md`
