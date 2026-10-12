@@ -1,0 +1,193 @@
+30 proudů (okno 3000 slov), 8 jazyků, žíhání 2 x 6000, nula 2 přeházení, kontrola jazyk pod klíčem
+
+== kontrola: jazyk pod náhodným klíčem: bity po výstupu | podíl ve slovech 4+ || přeházený: bity | podíl
+   latin       3.22 | 0.79 || 4.49 | 0.09
+   ofr         2.96 | 0.61 || 4.27 | 0.07
+   oldczech    3.22 | 0.45 || 3.60 | 0.26
+   frm         3.00 | 0.46 || 3.73 | 0.13
+   mhg         3.02 | 0.42 || 3.67 | 0.24
+   italianmed  3.14 | 0.69 || 4.39 | 0.09
+   castilian   3.14 | 0.78 || 4.43 | 0.16
+   enhg        3.23 | 0.46 || 3.76 | 0.28
+
+== proudy: jazyk, podíl ve slovech 4+ po nejlepší záměně (přeházený proud), bity (přeházený)
+-- ruka 2, řádky na d (171 řádků), poslední glyf (1564 slov, 18 symbolů)
+     castilian   words 0.40 (shuffled 0.36)  bits 3.71 (shuffled 3.69)  ssss sssa ssss rises rres desi sssio riia isis ssssui sssis seis ssii cres ueie seie uiiii csss ssus
+     latin       words 0.28 (shuffled 0.26)  bits 3.69 (shuffled 3.64)  suae uiii usus suus ssis sssiu ssiu sonis uisi uiii siue sssis esses ciues seni assus init uiues sui
+     oldczech    words 0.46 (shuffled 0.44)  bits 3.27 (shuffled 3.26)  iiii siii siii iiii iiei siiii ueie iiii iini iiii iiii iiii iini ieii siiii iies neiedie iiii ieii 
+     italianmed  words 0.12 (shuffled 0.11)  bits 3.61 (shuffled 3.68)  elli elli lolle elle lolli ella calli clie ella delle alla elli elle elli alle elle alli elle alla e
+     záměna: a=b b=m ch=f d=o e=c f=d g=t ii=g k=l l=a m=u n=e o=n p=h r=i s=r sh=q y=s
+-- ruka 2, řádky na d (171 řádků), koncovka (1564 slov, 18 symbolů)
+     latin       words 0.12 (shuffled 0.10)  bits 4.35 (shuffled 4.31)  tili rapa lucra casu amas sole eseas apis uiri rore tili iiii iiiia undis nimius soli sesu naso iiii
+     castilian   words 0.17 (shuffled 0.16)  bits 4.41 (shuffled 4.40)  tara aios pero uaro ssuso siii prisa lles lssu roda ansi pila guie ciii mulas roso disi pote raba sa
+     frm         words 0.07 (shuffled 0.07)  bits 4.38 (shuffled 4.37)  neant louee user lars ores dando alee pues oist espes elle isse sers sceu fame cens four issue ssise
+     italianmed  words 0.09 (shuffled 0.09)  bits 4.30 (shuffled 4.29)  onci noue dieci piii tore onse tora allo rana poni uaso tora aneso nere fere rode rara erra cera det
+     záměna: -=e aiiin=g aiin=s ain=r al=n am=b ar=a dy=c edy=i eedy=l eey=p ey=o l=t n=q ol=m or=f r=d y=u
+-- ruka 2, řádky na q (232 řádků), koncovka (2093 slov, 18 symbolů)
+     oldczech    words 0.30 (shuffled 0.27)  bits 3.60 (shuffled 3.60)  ueie ciii ciii iacs uine cala cecec uase caci ueie uasie uisi sisc ciii iiii ciii ieue iitci iini us
+     latin       words 0.12 (shuffled 0.11)  bits 4.32 (shuffled 4.34)  iari coetu fecis bene telum uiti potu curta inci mera eneas rana asiam aere more noto fero eram ciii
+     italianmed  words 0.09 (shuffled 0.08)  bits 4.28 (shuffled 4.30)  deue dopoi ninna alle neue pede ione gsss sete soie rode testi noue dure inan essa sana uite star as
+     frm         words 0.08 (shuffled 0.07)  bits 4.32 (shuffled 4.34)  asses suis tort plat mist seul ores deut osent aual lisle osts enfer cree tire loes uist mars ssie u
+     záměna: -=a aiiin=l aiin=n ain=s al=t am=t ar=c dy=c edy=i eedy=s eey=u ey=e l=u n=o ol=e or=n r=a y=i
+-- ruka 2, řádky na s (170 řádků), koncovka (1468 slov, 18 symbolů)
+     oldczech    words 0.32 (shuffled 0.30)  bits 3.60 (shuffled 3.58)  suei caii uiua siuu uimu euis cuice uese neiac uasimi ninei uciu tance uedu uecu siue ieste iina ies
+     latin       words 0.11 (shuffled 0.09)  bits 4.35 (shuffled 4.36)  uili ictu metu spem tale macre ligni iubes rare sunt sine ueri feruit albe ilii uiui uili init modi 
+     ofr         words 0.06 (shuffled 0.06)  bits 4.36 (shuffled 4.38)  pire paie liuer puis dure sens iaue uiue fiere elues duel pree dura mene aual uaut rire riue arse al
+     mhg         words 0.13 (shuffled 0.14)  bits 4.34 (shuffled 4.32)  sini puls geute uone sege heme eine eier dere uerre uuere dise rech niht csen sagin stic niun nach u
+     záměna: -=u aiiin=d aiin=i ain=s al=t am=m ar=u dy=c edy=i eedy=s eey=a ey=c l=e n=t ol=n or=n r=a y=e
+-- ruka 2, řádky na q (232 řádků), poslední glyf (2093 slov, 16 symbolů)
+     latin       words 0.29 (shuffled 0.26)  bits 3.64 (shuffled 3.62)  sesus usis uasis sssi suus usus sssis suii sesu esses uices escis scis sssis siii suas sssu ssis isa
+     oldczech    words 0.40 (shuffled 0.38)  bits 3.36 (shuffled 3.35)  liiii liii siui lsui ieii slii suiii umie umeii iiii siiii simu suemu uisli ieii sssis cisi uiiie ui
+     italianmed  words 0.14 (shuffled 0.14)  bits 3.54 (shuffled 3.54)  liti ella ella lssu sala alli elli elia ella alla alla alte lolli elli leua alle elli alla lolle all
+     castilian   words 0.35 (shuffled 0.35)  bits 3.60 (shuffled 3.63)  sssa essa sssio lsss essas ssssu sssu asas sisa assi arar asas essas sseis ssss assas ieras seas res
+     záměna: a=f d=a e=g g=o h=l k=r l=i m=n n=e o=c p=p r=u s=t sh=m t=b y=s
+-- ruka 2, řádky na s (170 řádků), poslední glyf (1468 slov, 13 symbolů)
+     enhg        words 0.43 (shuffled 0.36)  bits 3.53 (shuffled 3.58)  sesss usstelt tett stee istt sass stiss ssis isst ssss sees stest ists lssss sest sssis stiss sesse 
+     mhg         words 0.29 (shuffled 0.27)  bits 3.58 (shuffled 3.63)  suss suss sese suses stue deus susen dsee uisses selb suse suis sesse uuse suses sissi unts suss his
+     latin       words 0.30 (shuffled 0.27)  bits 3.57 (shuffled 3.62)  sssu sssu sssu seua suus usui sssu ssis sssis salse sesu suus sesus sssis suis esse suus ssis sesus 
+     oldczech    words 0.42 (shuffled 0.40)  bits 3.36 (shuffled 3.36)  iiti siiii uiii uiii uscu iini uisi iiii uitu suii iitci ieue siua siui suuc iiii siui siii ieii iii
+     záměna: a=o d=d e=b g=m k=a l=i m=l n=e o=n r=t s=u t=p y=s
+-- ruka 3, řádky na d (186 řádků), koncovka (1858 slov, 18 symbolů)
+     enhg        words 0.20 (shuffled 0.19)  bits 4.29 (shuffled 4.31)  brunn neen uhen aldus tums monen neen nant psma uaen lassn chnie nuss balt gene huue sueen mecs guen
+     italianmed  words 0.09 (shuffled 0.09)  bits 4.38 (shuffled 4.34)  nanfa agli cita sapi arte olio loto uita acci uole apri deua ceci fini gieta inuer alta ceci toui ii
+     mhg         words 0.11 (shuffled 0.11)  bits 4.36 (shuffled 4.35)  roub idir sins dunt mann inen atem calb erlos aine diese suei urens uins urri alre crie neme luit bi
+     ofr         words 0.06 (shuffled 0.06)  bits 4.45 (shuffled 4.45)  uens cors rome guis auie ieus enes tart preu passa iiii aloe lonc rois fais dois ualt tote suen trai
+     záměna: -=u aiiin=ß aiin=e ain=a al=r am=h ar=s dy=m edy=i eedy=t eey=d ey=l l=o n=p ol=c or=g r=b y=n
+-- ruka 3, řádky na o (161 řádků), koncovka (1557 slov, 18 symbolů)
+     italianmed  words 0.08 (shuffled 0.06)  bits 4.41 (shuffled 4.41)  sani csis cece erbe nata alti eiim simo ceso rara mole esce doui fico pede lini toue onsa lsiu iier 
+     enhg        words 0.19 (shuffled 0.18)  bits 4.41 (shuffled 4.42)  armi drig ghan thag uall neit liif suie isrl uarnd mued dest danc uael gilg tall diere pine uuln sit
+     oldczech    words 0.26 (shuffled 0.26)  bits 3.70 (shuffled 3.68)  matu uesmu senu nini cisi uistie usce uice uice iaca sase sisc suetu iinu stitu uase uise uini umii 
+     frm         words 0.06 (shuffled 0.07)  bits 4.57 (shuffled 4.53)  amis ceci uert rire clais pena rien trou ceci cerf pues aire etoit delie cest dont ostes route eaue 
+     záměna: -=o aiiin=h aiin=e ain=l al=n am=g ar=s dy=c edy=t eedy=u eey=i ey=r l=m n=f ol=p or=b r=d y=a
+-- ruka 3, řádky na d (186 řádků), poslední glyf (1858 slov, 16 symbolů)
+     italianmed  words 0.16 (shuffled 0.12)  bits 3.63 (shuffled 3.66)  alia sente elle tare iiia alli sali alle alta alla elle elli alla ella alla elli alle elli alla alle
+     enhg        words 0.40 (shuffled 0.37)  bits 3.59 (shuffled 3.61)  seet tete seitt test mutet eidt tett uise tett diss siet iiss uirts sass siete sesss sssii uisit dis
+     castilian   words 0.34 (shuffled 0.32)  bits 3.68 (shuffled 3.69)  siia sssia asia traia assada arde sssa seia seia siii ases eres ases essa eres esse lsssa sssi essas
+     mhg         words 0.25 (shuffled 0.24)  bits 3.66 (shuffled 3.63)  uuers uise suei uiii ueri uiis uuse uiii stun suse uese suss eset sure siii esse uusse eius sissi uu
+     záměna: a=g ch=f d=o e=b g=n k=r l=e m=s n=a o=u p=p r=i s=t t=c x=q y=l
+-- ruka 3, řádky na o (161 řádků), poslední glyf (1557 slov, 18 symbolů)
+     oldczech    words 0.49 (shuffled 0.38)  bits 3.28 (shuffled 3.26)  iesse iesisi ieiie siii sssi ieiie siiii iiii iiii siiii iini tisi iiii ciii iesse siiii siiii iiii 
+     enhg        words 0.42 (shuffled 0.40)  bits 3.61 (shuffled 3.60)  niit tiit isst ssis seist sete tiit stiss tent ssis sssi seit stiss sete setset thet secs ssss endt 
+     italianmed  words 0.14 (shuffled 0.13)  bits 3.69 (shuffled 3.67)  iiii alli elli elle elli ella alla ella alle dall elli alle elle ella tali elle galle alla salla ali
+     frm         words 0.11 (shuffled 0.11)  bits 3.59 (shuffled 3.53)  iiii tels este ioie isse sire seise osee este iiie iiiie sont tien sonnee esse issir ssii leesse tes
+     záměna: a=a d=n e=l f=o g=m k=c l=e m=e n=i o=u p=n r=s s=s sh=t t=m u=l x=c y=i
+-- ruka 3, řádky na p (163 řádků), koncovka (1736 slov, 18 symbolů)
+     oldczech    words 0.29 (shuffled 0.27)  bits 3.65 (shuffled 3.63)  iesise cusa euis ucti uiieu sussi casu nics ucis seuiu ieti sucus utec usau cusi ssii iist sussi uec
+     ofr         words 0.05 (shuffled 0.04)  bits 4.50 (shuffled 4.49)  ausi fist saut mise iiii seus iaue aise summe samis suen uost siut ueir faites uoel uoie aussi duel 
+     mhg         words 0.14 (shuffled 0.13)  bits 4.37 (shuffled 4.38)  uage rant nant uast uise dutet aias mire eide seet roren heren schar leut guis magit reede tunt eset
+     italianmed  words 0.09 (shuffled 0.09)  bits 4.43 (shuffled 4.40)  laua omne uerse meno mete mesi tola nome ossis arai esse dali alto anco pome nella auer onto core co
+     záměna: -=e aiiin=l aiin=i ain=c al=e am=t ar=s dy=s edy=i eedy=a eey=c ey=a l=t n=m ol=u or=n r=n y=u
+-- ruka 3, řádky na p (163 řádků), poslední glyf (1736 slov, 17 symbolů)
+     mhg         words 0.27 (shuffled 0.23)  bits 3.67 (shuffled 3.63)  sesse uede ueise sese sese esse sssii suss suse suss esse dusse uiii uues uissis usse unss sute unse
+     ofr         words 0.10 (shuffled 0.07)  bits 3.58 (shuffled 3.50)  nues eise teres itel uees siens seue liee suel tret sert test siue estuet eise seut tens liue tiens 
+     oldczech    words 0.46 (shuffled 0.43)  bits 3.25 (shuffled 3.24)  iiii uiiii ieti susis ieii siii ieii iiii iiii iiii sieui iiii iiii siiii iiii iiii ieii ieii ieii i
+     enhg        words 0.37 (shuffled 0.36)  bits 3.63 (shuffled 3.61)  sssi sesse sete susse setse dett sssis essest sssii sits ssss sesss sesss sssis ssss sets tsit stet 
+     záměna: a=a ch=m d=r e=f f=g k=b l=i m=n n=u o=t p=l r=e s=d sh=o t=c x=h y=s
+-- ruka 3, řádky na y (197 řádků), koncovka (1887 slov, 18 symbolů)
+     mhg         words 0.13 (shuffled 0.10)  bits 4.39 (shuffled 4.41)  sins mens iriu tuac mirren imni sien alme reit iude iohe mugi luge utit here durf geua ureu ecce teu
+     latin       words 0.12 (shuffled 0.10)  bits 4.48 (shuffled 4.49)  acci uana assit facta dant uuam rare ouans capi simus uisa pius dicti rius pini assi reti apio oras 
+     ofr         words 0.06 (shuffled 0.07)  bits 4.52 (shuffled 4.48)  uias agait sans neis seir aler ueir rues cras escu uert uens dite pues erre nauie iure munde pume ti
+     italianmed  words 0.06 (shuffled 0.07)  bits 4.40 (shuffled 4.42)  deasi pella gran nose pepe laua traila olla ella alta gera pella raso atta unii suco galla lssis cio
+     záměna: -=r aiiin=p aiin=e ain=d al=n am=b ar=u dy=s edy=a eedy=l eey=t ey=m l=g n=f ol=h or=c r=o y=i
+-- ruka 3, řádky na y (197 řádků), poslední glyf (1887 slov, 16 symbolů)
+     castilian   words 0.36 (shuffled 0.30)  bits 3.71 (shuffled 3.71)  ssssuii assas siio iiiio suii ssiio isis assas asso susios ssso ueas iasa assi ssis ssus seas sesos 
+     mhg         words 0.27 (shuffled 0.22)  bits 3.64 (shuffled 3.66)  siit uiii itis siit sitse deus suss sest suss iude esse stei siii usse sese suii sesse suse esse sei
+     italianmed  words 0.16 (shuffled 0.13)  bits 3.66 (shuffled 3.67)  elle iiii elle elli ella lieua alla elli ella elli alla alla alla sala elli elle uale alie ella iiia
+     enhg        words 0.36 (shuffled 0.35)  bits 3.61 (shuffled 3.62)  ssss ussse disss siit uiii usdi siit itse deus stis ssis susss uisss isss iude esse sess stei uiss s
+     záměna: a=p cth=m d=n e=d g=l k=g l=a m=o n=e o=r r=i s=u sh=t t=c x=f y=s
+-- ruka all, řádky na d (624 řádků), koncovka (3000 slov, 18 symbolů)
+     castilian   words 0.16 (shuffled 0.15)  bits 4.52 (shuffled 4.44)  leio rres iris eres gose uees lsis reos leon oiste esso titre ento rros noto ueie oleo celo roto ten
+     italianmed  words 0.08 (shuffled 0.08)  bits 4.33 (shuffled 4.32)  ssii ride siii sssi auara uada beui poco iiii piii aere dire mace aria date leua uoto iiia siii sian
+     latin       words 0.10 (shuffled 0.10)  bits 4.44 (shuffled 4.37)  tica uiciis uiua uiua minii imis fasia sciui cilim uiia niti iiiia risa apii suci maca uoci dura era
+     ofr         words 0.06 (shuffled 0.07)  bits 4.48 (shuffled 4.41)  oirs liee trit lies iesu sois plot iist iiii sois iiii sols rien iour setre sans cies iist rues pree
+     záměna: -=o aiiin=q aiin=s ain=d al=u am=f ar=i dy=l edy=a eedy=c eey=p ey=n l=b n=g ol=r or=t r=m y=e
+-- ruka all, řádky na d (624 řádků), poslední glyf (3000 slov, 22 symbolů)
+     ofr         words 0.10 (shuffled 0.06)  bits 3.47 (shuffled 3.41)  iiii teres issi sist isse sist isse eres isse tire iries isse issus eise estes sist sire isse liee i
+     mhg         words 0.26 (shuffled 0.22)  bits 3.61 (shuffled 3.53)  siii iiii siiii ssii sssii site sssii einis sessi sest ssii sessi sssii sisse iiii siii sisse sine s
+     enhg        words 0.47 (shuffled 0.43)  bits 3.46 (shuffled 3.46)  siii sesss siiii iiii siiii iiii iiii ssuiiii ssiiii iiii iiii iiii iiii iiss siii iesus siiii iiii 
+     oldczech    words 0.41 (shuffled 0.39)  bits 3.29 (shuffled 3.27)  iiei uesel sssii sire siiii ieii iiii ieiie iiii ciii siii iiii iiii ieii uiii iiii suei iiii siesi 
+     záměna: a=t b=c ch=a ckh=d cth=o d=i e=u f=a g=u ii=r k=l l=e m=t n=e o=r p=p r=i s=s sh=l t=g u=m y=s
+-- ruka all, řádky na o (547 řádků), koncovka (3000 slov, 18 symbolů)
+     italianmed  words 0.08 (shuffled 0.07)  bits 4.47 (shuffled 4.45)  iiii alla tienle doui uoce sssi pese fata cani iier alle meli allo alla elli cali aire uola ollo aer
+     ofr         words 0.05 (shuffled 0.04)  bits 4.60 (shuffled 4.54)  ferme noient sent cele sist sous miens lues tenes siui feist ains iuer menu fiere ains elle sunt uei
+     latin       words 0.10 (shuffled 0.10)  bits 4.55 (shuffled 4.50)  ebes cina uiso oliui uiuo uirum certe moti pori nata esse liiii iari usis ssiu tussi tuus totus niue
+     mhg         words 0.12 (shuffled 0.12)  bits 4.50 (shuffled 4.44)  sese suis uehset selt cusse aies uest cint entu urri uiur uirt uuid siten hoirde sese hisse hete ass
+     záměna: -=i aiiin=h aiin=a ain=t al=u am=g ar=r dy=n edy=s eedy=p eey=c ey=o l=b n=f ol=l or=m r=d y=e
+-- ruka all, řádky na o (547 řádků), poslední glyf (3000 slov, 23 symbolů)
+     oldczech    words 0.45 (shuffled 0.39)  bits 3.31 (shuffled 3.28)  sssi ieiie tieses ieii ssii ieii iiii ieiie riii siiii iedi sessi sieui miii lssiii sssii iiii ssii 
+     enhg        words 0.45 (shuffled 0.42)  bits 3.45 (shuffled 3.47)  riss iiii siiii sssis iiii sssiii iiii iiii seie sitis sssii siiii sssi sssiii sssii sssi isss isss 
+     frm         words 0.09 (shuffled 0.09)  bits 3.40 (shuffled 3.33)  ssse tres bete tenes test este teste esse esse sent teste ssse este este ssse ssse esse testes sente
+     latin       words 0.39 (shuffled 0.39)  bits 3.62 (shuffled 3.55)  sssiiii iiii ssis sssis sssuii ssis sssii ssii suis ssiiii ssiii ssiiii sssii ssii ssiii sssiu iiii 
+     záměna: a=l b=c ch=t ckh=p cth=h d=n e=c f=m g=u h=b i=d k=m l=i m=u n=e o=e p=n r=s s=s sh=r t=d x=h y=i
+-- ruka all, řádky na p (375 řádků), poslední glyf (3000 slov, 19 symbolů)
+     enhg        words 0.40 (shuffled 0.36)  bits 3.64 (shuffled 3.63)  seet tete teste stet stei steet seet ssss ssis uassss ssss ssss erst sere ssss sesss sesss sost sass
+     oldczech    words 0.46 (shuffled 0.43)  bits 3.26 (shuffled 3.25)  ssis iieti iiti siiii iiei siii siiii iiii ieii ieiie sssiiii uiiii siiii iiii ssiiii iiii iiti uiii
+     italianmed  words 0.12 (shuffled 0.12)  bits 3.68 (shuffled 3.72)  salla elli alle salla alle alli tale uola elli elle elli elle sale alle elli elli alle alle elle iii
+     mhg         words 0.23 (shuffled 0.24)  bits 3.59 (shuffled 3.52)  uern sese sese esse uene mess esse esse esse sese neus sesse heise suei sissi sehes sesse sissi sess
+     záměna: a=m ch=c d=a e=d f=ß g=b j=l k=g l=i m=n n=t o=r p=p r=e s=u sh=f t=h x=o y=s
+-- ruka all, řádky na p (375 řádků), koncovka (3000 slov, 18 symbolů)
+     italianmed  words 0.10 (shuffled 0.08)  bits 4.34 (shuffled 4.35)  cocia uasa topo siii acci uoua esso asse sans asse rara outo aire reni meua uuoi nate cssu asse seta
+     castilian   words 0.18 (shuffled 0.16)  bits 4.46 (shuffled 4.47)  nere seie dido desse sssis esta resl sisse pisis suert oter ioris alli sali otiella meto iuso ella d
+     oldczech    words 0.27 (shuffled 0.26)  bits 3.65 (shuffled 3.64)  ieiie nissi ieiie cinu sssi ssii lisci uesi cacs uinnu ssii siiii aias suucu uiec lssss cute ciesi u
+     frm         words 0.07 (shuffled 0.06)  bits 4.47 (shuffled 4.46)  couru siii este sein lars audit ssse iure sous uira fouir leurs uees uoue uous lier dire semees beut
+     záměna: -=u aiiin=f aiin=o ain=d al=n am=g ar=i dy=s edy=e eedy=m eey=l ey=r l=b n=q ol=t or=c r=p y=a
+-- ruka all, řádky na q (529 řádků), koncovka (3000 slov, 18 symbolů)
+     frm         words 0.08 (shuffled 0.07)  bits 4.47 (shuffled 4.49)  ueue uertus eure uiii estre cree ruer rone amer uerte ruer sous sssi ueue semees eues guet tuee uees
+     castilian   words 0.15 (shuffled 0.15)  bits 4.53 (shuffled 4.53)  arab dana urgi gaia gaga alli irian pari rura aiot tiro auia orror uipa uara rrala seed miden rria r
+     ofr         words 0.07 (shuffled 0.06)  bits 4.48 (shuffled 4.46)  mors lais lions issus solas fuis leua soie asses sals apaisa tente amis lais issi iiii uiii ueai iss
+     mhg         words 0.14 (shuffled 0.14)  bits 4.45 (shuffled 4.38)  hoen lies reite stir eimi seis sere rissen elee hoer irme sull ueir ober heri rege ersehe sime clere
+     záměna: -=u aiiin=h aiin=r ain=c al=d am=g ar=s dy=f edy=i eedy=l eey=n ey=a l=o n=b ol=t or=m r=p y=e
+-- ruka all, řádky na q (529 řádků), poslední glyf (3000 slov, 21 symbolů)
+     frm         words 0.58 (shuffled 0.10)  bits 3.25 (shuffled 3.31)  iiii iiie iiie sssii iiii ssuie siii siii iiii ssii sssii ssiiii sssiii sssuiii ssiiie uiii iiii iii
+     castilian   words 0.59 (shuffled 0.41)  bits 3.48 (shuffled 3.54)  iiii iiio ssii acia iiii isis sisa siii siiii ssii ssisa ssssii ssiiii sssiii sssa iiii ssiiio iiii 
+     enhg        words 0.49 (shuffled 0.41)  bits 3.43 (shuffled 3.47)  iiii ssss siit iiii isst siii siiii ssii ssiiii ssiii iiii ssiii iiii iiii iiii iiii ssii sssis sssi
+     italianmed  words 0.31 (shuffled 0.28)  bits 3.46 (shuffled 3.48)  iiii iiia iiia iiii iiii iiii iiii iiii iiii iiii iiii iiii iiii iiia iiii iiii alli iiii iiii iiii 
+     záměna: a=a b=c ch=u d=u e=o f=m g=l h=p i=d k=l l=i m=t n=s o=e p=p r=s s=e sh=d t=t u=r y=i
+-- ruka all, řádky na s (407 řádků), koncovka (3000 slov, 18 symbolů)
+     latin       words 0.13 (shuffled 0.11)  bits 4.46 (shuffled 4.46)  uiii suii siiii uuis bono luto uiii obit muni siti nasi ssii uoco sssu maio miti iiii uoci patre par
+     italianmed  words 0.08 (shuffled 0.06)  bits 4.40 (shuffled 4.42)  sodo belli simo pino elli pede ioua mole cioe meno molle neir fere fame uale nate tocca ponsi poni a
+     oldczech    words 0.27 (shuffled 0.27)  bits 3.70 (shuffled 3.66)  ieii iiii taii iiii teci canie iiii iiii iist iist uice siti ucil uies cies nisi iiii seni netic lca
+     enhg        words 0.17 (shuffled 0.17)  bits 4.45 (shuffled 4.39)  uugs busss ungs bunne sigt rest berunne gebr nipt ichs dise grun seug sige genn tuht suur usre erue 
+     záměna: -=o aiiin=h aiin=u ain=n al=r am=f ar=t dy=m edy=e eedy=l eey=c ey=a l=d n=g ol=s or=b r=p y=i
+-- ruka all, řádky na s (407 řádků), poslední glyf (3000 slov, 19 symbolů)
+     oldczech    words 0.47 (shuffled 0.44)  bits 3.28 (shuffled 3.26)  uisie siii iiii siiii miseie ciii ssii uiiii iiei siiii ssis sssii siie ssii iiii iiii iiii ieii sii
+     ofr         words 0.08 (shuffled 0.07)  bits 3.53 (shuffled 3.50)  enes siut tote este none este este sent senee enes este ensi enes sent estene estre este este sens u
+     frm         words 0.09 (shuffled 0.08)  bits 3.48 (shuffled 3.47)  eure suit este uenus este este sent ssse este sens esse sent este sein reste esse este sente esse se
+     italianmed  words 0.16 (shuffled 0.15)  bits 3.61 (shuffled 3.62)  tale nell olio alla elle elle iiii elle elli alla salle elle alle alle ella ella elle ella ella elli
+     záměna: a=t cth=c d=e e=u f=o g=a h=n i=m k=a l=i m=u n=s o=c r=e s=s sh=r t=m u=h y=i
+-- ruka all, řádky na sh (192 řádků), koncovka (1564 slov, 18 symbolů)
+     ofr         words 0.07 (shuffled 0.06)  bits 4.45 (shuffled 4.39)  alee aues leue fusse seue issi aues salu lues nule cros iiii cure uans nous lieu essil soes tant ces
+     mhg         words 0.12 (shuffled 0.12)  bits 4.37 (shuffled 4.33)  ureu tent suanne suse unsir geut usen uuge inme niuen neus uant uuat uenne nate niet uese suas nuui 
+     latin       words 0.09 (shuffled 0.11)  bits 4.43 (shuffled 4.36)  tibi arte mens dens erit teste scit miti stips indie ioco ciat ipos uiti uiii tute coco cursu aule l
+     italianmed  words 0.08 (shuffled 0.09)  bits 4.41 (shuffled 4.34)  tino nare tina cani fall scun uano atta pene piii lini passi pure solo rete arse lsss ssiu onta dita
+     záměna: -=s aiiin=h aiin=u ain=m al=t am=p ar=n dy=a edy=r eedy=q eey=c ey=o l=d n=g ol=i or=l r=f y=e
+-- ruka all, řádky na sh (192 řádků), poslední glyf (1564 slov, 17 symbolů)
+     oldczech    words 0.43 (shuffled 0.38)  bits 3.28 (shuffled 3.26)  iiei siue ieiie siiii siii usti iiii siiii siue usie siii siii ieiie ieii uiii uisi iiii ieiie iiii 
+     frm         words 0.08 (shuffled 0.08)  bits 3.56 (shuffled 3.54)  uent ssse ires rien ssie teste test tues iiie esles eust iiie ssse rere ssie tint seise iiii sssi se
+     enhg        words 0.35 (shuffled 0.36)  bits 3.62 (shuffled 3.60)  uies sate sest usses uute sted siit suits sties sets seit eissse ssss nesse item iesus snee siest si
+     castilian   words 0.33 (shuffled 0.34)  bits 3.73 (shuffled 3.73)  ueas misa uisis oias auisa slis sssis sseie iase assa sssa ssss assas roso ssss ssso ssui sssi ssss 
+     záměna: a=u b=t d=e e=a f=a g=o k=d l=i m=t n=e o=u r=s s=s sh=o t=m u=d y=i
+-- ruka all, řádky na t (391 řádků), poslední glyf (3000 slov, 19 symbolů)
+     castilian   words 0.33 (shuffled 0.33)  bits 3.78 (shuffled 3.74)  iles sssii sssis slia usar iiii ueis ssssii ssile sara seeia ssssi ssss ssis ssss asas lssiso sssi o
+     italianmed  words 0.12 (shuffled 0.12)  bits 3.72 (shuffled 3.69)  alli talli maso iiii tali leue alla leua sale elle alle allo ella alia alle lolli sala alte ella uol
+     frm         words 0.08 (shuffled 0.07)  bits 3.60 (shuffled 3.52)  seel siiie uist iiii estes rens este uins sssu siii uiss test esse seel eues elle estes iuer sert si
+     oldczech    words 0.42 (shuffled 0.42)  bits 3.27 (shuffled 3.26)  suei uisi siiii siesen sini snes ssiii iiii ssii ieii ieiie uiiii siii iiii iiii siii iiii iiii ieii
+     záměna: a=q ch=f d=r e=c f=p g=n k=d l=a m=u n=i o=o p=b r=e s=l sh=t t=m u=g x=h y=s
+-- ruka all, řádky na t (391 řádků), koncovka (3000 slov, 18 symbolů)
+     italianmed  words 0.11 (shuffled 0.09)  bits 4.37 (shuffled 4.34)  uiue mani acci csis iiii milsa iiii lssiu essa siii sena iiii mento cassa scii seno soie uoto siii r
+     castilian   words 0.17 (shuffled 0.17)  bits 4.49 (shuffled 4.46)  usne raro ssso lsss asas ssss ares abaso ella gola alba anna dalo aros taria uista alga rrio arse ro
+     frm         words 0.07 (shuffled 0.07)  bits 4.44 (shuffled 4.43)  osta elle sssii sssu alle file test pensa alee sale eure sssi mois uiel aille isle uire iiie poie si
+     enhg        words 0.19 (shuffled 0.19)  bits 4.36 (shuffled 4.32)  uelle uiteue sele seue lete stel eurs lede deut leest tsre thut else buut lets ruue eine uett tunn l
+     záměna: -=s aiiin=f aiin=e ain=r al=n am=m ar=o dy=u edy=t eedy=g eey=p ey=l l=b n=h ol=a or=c r=d y=i
+-- ruka all, řádky na y (590 řádků), koncovka (3000 slov, 18 symbolů)
+     castilian   words 0.17 (shuffled 0.17)  bits 4.41 (shuffled 4.38)  sisa otas mons sliso pese assa mais olia paul salac auil liii lise ioas leis tella sitio seis pele s
+     italianmed  words 0.08 (shuffled 0.09)  bits 4.30 (shuffled 4.29)  pese auro moue iiia iiii piti iiii stesa soie atta atti sito iiii iiii atta dipo ebbe sopr uiui rape
+     enhg        words 0.20 (shuffled 0.21)  bits 4.28 (shuffled 4.25)  soge asso sees uiuo gaen mins buse esse semei samet uess unte eies seint erne eine iens sehe nitt de
+     mhg         words 0.15 (shuffled 0.15)  bits 4.34 (shuffled 4.27)  sire sein eins sene uiue uein nuue urie unse enue euen cern uenus iene eige egenen suer siuen sine i
+     záměna: -=s aiiin=q aiin=e ain=g al=n am=m ar=o dy=c edy=r eedy=b eey=d ey=u l=p n=f ol=i or=l r=t y=a
+-- ruka all, řádky na y (590 řádků), poslední glyf (3000 slov, 20 symbolů)
+     italianmed  words 0.25 (shuffled 0.16)  bits 3.53 (shuffled 3.47)  iiii alla alli iiia sliii iiia iiii iiii iiia iiii alli iiia iiia iiii iiii iiii siiii iiii iiii iii
+     frm         words 0.11 (shuffled 0.08)  bits 3.39 (shuffled 3.34)  esse este teste ssis entente este seise seste este seste test tuer este este seste osee este esse es
+     latin       words 0.39 (shuffled 0.36)  bits 3.60 (shuffled 3.52)  sitis sssi suiii usis usis iustus uiii iiii usui iiii iuit usti ssiii uiii uiuus sssii sssii sssu ni
+     enhg        words 0.44 (shuffled 0.42)  bits 3.48 (shuffled 3.46)  sssii iiii ssii sssii sssiii isst uiii sssis sssis sties iiii seie iiii iiii uiiss siiii iiii iiii s
+     záměna: a=n b=p c=c ch=r ckh=b cth=m d=e e=t g=u i=o k=s l=l m=s n=l o=a r=i s=a sh=b t=g y=i
