@@ -566,6 +566,7 @@ Všechny zápisy (k 8. 10. je jich 64) o kole na f57v, o sloupcích jednotlivýc
 - [Je koncovka slova daná zbytkem slova a stavem?](remotefox_analyza_kola_pokusy.md#je-koncovka-slova-dana-zbytkem-slova-a-stavem): ne; zbytek slova určí třetinu, předchozí slovo nic.
 - [Který stav říká něco o začátku a o koncovce slova?](remotefox_analyza_kola_pokusy.md#ktery-stav-rika-neco-o-zacatku-a-o-koncovce-slova): předchozí slovo (začátek) a stránka (koncovka); první znak řádku u rukou 2 a 3 nic, u ruky 1 slabá stopa.
 - [Třetí lamač: posun stránky jako další neznámá](remotefox_analyza_kola_pokusy.md#treti-lamac-posun-stranky-jako-dalsi-neznama): zčásti a nespolehlivě; čísla jednoho běhu kolísají o desítky bodů.
+- [Je sloupec slov na f66r latina přepsaná znak za písmeno?](remotefox_analyza_kola_pokusy.md#je-sloupec-slov-na-f66r-latina-prepsana-znak-za-pismeno): ne, test by ji poznal (I92).
 
 - [Stojí znak `v` jinde než na kole?](remotefox_analyza_kola_pokusy.md#stoji-znak-v-jinde-nez-na-kole): skoro ne, 14 z 15 výskytů je na f57v; bez kontroly.
 - [Je na začátku prstenců nakreslená čára, a kde leží hranice čtvrtin?](remotefox_analyza_kola_pokusy.md#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin): ano, tři tahy na jedné přímce mimo střed; odečteno okem.

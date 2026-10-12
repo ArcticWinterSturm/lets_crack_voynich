@@ -1434,6 +1434,13 @@ Meze: 24 slov na jednom listu. Čtení kola vstupuje do měr, které mají pravi
 
 **Soubory:** `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/stavba/` (`structure.py`, `places.py`, `pairs.py`, `line_edges.py`, `endings_at_edges.py`, `material.py`, `figure.py` s výpisy, `poznamky.txt`), oponent `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/stavba/oponent/` (`build_check.py`, `context_check.py`, `own_share_check.py`, `labels_check.py`, `places_check.py`, `pairs_check.py`, `rest_check.py` s výpisy, `poznamky.txt`), obrázek `images/teorie/f57v_vlastni_slova_u_znacek.jpg`, FAKTA I89
 
+### Je sloupec slov na f66r latina přepsaná znak za písmeno?
+Otázka RemoteFox (12. 10. 2026): kdyby list byl ukázka, jak se šifruje, dávalo by smysl, že vlevo stojí otevřená slova, latina jen přepsaná do písma knihy. Hledala jsem to jako sudoku: patnáct slov sloupce (`rary` až `raral`, 14 různých znaků, glyfy podle `lines.GLYPHS`, čtení podle přepisu ZL), záměna znak → písmeno jedna ku jedné, a každé slovo musí být ve slovníku 20 284 slov z 25 středověkých latinských textů v `data/period` (`u` = `v`, `i` = `j`, četnost aspoň 2). Míra je, kolik slov z patnácti dá nejlepší záměna: nejdřív bez výjimky, pak s jedním a se dvěma slovy mimo slovník. Nula: 30 patnáctic různých slov odstavcového textu stejných délek. Kontrola: 15 patnáctic skutečných latinských slov stejných délek pod náhodnou záměnou. Předpověď před měřením: kontrola dá 15 z 15, sloupec ne.
+
+**Výsledek:** **ne; latinu písmeno za znak by test poznal.** Sloupec: žádná záměna nedá 13 a víc slov z 15 (úrovně s nula až dvěma slovy mimo slovník prošly celé bez řešení; v delším hledání se stropem 200 tisíc uzlů prošla bez řešení i úroveň se třemi, tedy nejvýš 11 z 15). Nula: z 29 patnáctic slov knihy nedosáhne 13 slov 25, dosáhnou 4. Kontrola: všech 15 patnáctic latinských slov dosáhne 14 nebo 15 z 15. Sloupec je tedy od latiny pod záměnou daleko a zapadá hůř než náhodná slova knihy. Meze: jen záměna jedna ku jedné (ne zkratky jako `9` za `-us`, ne víc znaků za písmeno, ne homofony); jen latina a jen tenhle slovník (jména rostlin v něm být nemusí, proto jsou dvě tři slova mimo slovník povolená); strop hledání 40 tisíc uzlů na úroveň, u sloupce nedosažen; nula má 29 vzorků, jedno semínko.
+
+**Soubory:** `scripts/f66r_column_latin.py`, `data/f66r_column_latin_run.txt`, FAKTA I92
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.

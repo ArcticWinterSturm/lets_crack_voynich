@@ -4934,3 +4934,10 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 - nepřevzato: `f57v_aligned_pair` (liší se hlavně tím, že přepis f66r z papíru je mezitím celý); nepuštěno: `f57v_ring_order`, `f66r_wheel_match`, `scribe_transitions` (výpisy držené ze starého čtení jako záznam měření)
 - `f57v_turntable.leaf_rows()` čte přepis listu z tabulky výpisu `f66r_figure_run.txt`; do té doby čekal blok textu a padal
 - → měření I88 a I89 jsou ze čtení `eeety` (zapsáno v `TODO.md`)
+
+### Sloupec slov f66r proti latině pod záměnou jedna ku jedné (`scripts/f66r_column_latin.py`, `data/f66r_column_latin_run.txt`; voynich-fa, 12. 10. 2026 ráno)
+- otázka RemoteFox: kdyby list byl ukázka šifrování, vlevo by stála otevřená slova, latina přepsaná do písma knihy; „nejde to constrainama odvodit jako sudoku?“
+- slovník 20 284 slov (četnost ≥ 2, u = v, i = j) z 25 textů `data/period/latin_*`; patnáct slov sloupce, 14 znaků; hledání záměny jedna ku jedné s nula, jedním, dvěma slovy mimo slovník, strop 40 000 uzlů na úroveň
+- sloupec: 13 a víc z 15 nedosáhne žádná záměna (úrovně 0 až 2 prošly celé); v delším běhu (strop 200 000, mimo výpis) prošla i úroveň 3, tedy nejvýš 11 z 15
+- nula: 29 patnáctic slov odstavců stejných délek: 25 pod 13, 4 na 13; kontrola: 15 patnáctic latinských slov pod náhodnou záměnou: 14 z 15 třikrát, 15 z 15 dvanáctkrát
+- → ne; latinu písmeno za znak by test poznal, sloupec zapadá hůř než náhodná slova knihy; nevidí zkratky, víc znaků za písmeno, jiný jazyk; FAKTA I92
