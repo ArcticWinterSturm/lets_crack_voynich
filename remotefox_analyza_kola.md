@@ -1343,7 +1343,9 @@ Co z toho plyne pro čtení kola (důsledky, ne měření):
 - **Co takového na kole je** (z oddílů výš): znaky, kterými kniha nepíše (`v`, 169, 170, 171, 172); 24 slov kola, která kniha jinde nemá, a ta stojí u skupin značek (hned před skupinou 12krát z 21, hned za ní 9krát z 21; [Čím je psané kolo samo](#cim-je-psane-kolo-samo), tam vedené jako slabý nález); tvary s `d` a `r` před vysokým znakem (`dkals`, `dkedar`, `rkedam`).
 - **Skupiny značek, jak je čteme:** dvojice `o d` (dvakrát), `s y` (dvakrát), `l m`, `f o`, `a r`, `v r`, `o k`, `l o`; dvojznaky psané dohromady `vs`, `ar`, `yf`, `vo`; trojice `d o l`; a samostatně `sh` (dvakrát), `k`, `x`, 172 a `v` u čáry začátku.
 
-**Kde na kole stojí to, co kniha nepíše** (vysvětlení k důsledkům výš, 11. 10. 2026).
+#### Kde na kole stojí to, co kniha nepíše
+
+[toggle] Vysvětlení k důsledkům výš (11. 10. 2026): obrázek, výčet a rozdíl obou směrů čtení na jednom místě
 
 ![Kolo na f57v: slova, která kniha jinde nemá, růžově, jinde nejvýš pětkrát oranžově; černý oblouk u slova, které stojí hned před skupinou značek](images/teorie/f57v_vlastni_slova_u_znacek.jpg)
 
@@ -1365,7 +1367,9 @@ Co to neříká: která strana pravidla je slovo a která značky, ani co která
 
 Skript `data/kolo_jako_navod_2026-10-10/hlavni/words_only_on_the_wheel_at_marks.py`, výpis `words_only_on_the_wheel_at_marks_run.txt` tamtéž.
 
-**Jak to potvrdit** (otázka RemoteFox, 11. 10. 2026). Tři kroky od nejlevnějšího. Udělaný není žádný; u druhého je jen první pohled.
+#### Jak to potvrdit
+
+Otázka RemoteFox (11. 10. 2026). Tři kroky od nejlevnějšího. Udělaný není žádný; u druhého je jen první pohled.
 
 1. **Je to díra, nebo jen vzácné slovo?** Že slovo v knize nestojí, samo nic neznamená: dvě třetiny různých slov knihy stojí jednou. Nahrazený tvar se pozná jako díra: kniha píše jeho sousedy (týž zbytek slova s jinými začátky, týž začátek s jinými zbytky) a jeho ne, ačkoli by podle nich stát měl. Že takový pohled díru vidí, se dá zkusit na věci, kterou známe: `-ar` a `-al` na konci řádku skoro chybí a `-am` tam přebývá.
 2. **Stejná dvojice značek musí dělat totéž všude, kde stojí.** K tomu nejsou potřeba žádné počty z textu. Čtyři skupiny stojí v obou prstencích:
@@ -1434,6 +1438,10 @@ Tentýž list se čtením v latince: slova modře, jednotlivé znaky červeně, 
 
 **List, který je s kolem z jednoho kusu pergamenu, má po okraji sloupec jednotlivých znaků, a ten sloupec používá znaky z kola, včetně dvou, které jinak v celé knize nejsou.**
 
+### Přepis listu a co na něm stojí
+
+[toggle] Podrobnosti: přepis listu, jak ho RemoteFox přečetl z papíru, a co na listu stojí
+
 Přepis listu, jak ho RemoteFox přečetl sám z papíru (11. 10. 2026). Řádek tabulky je řádek listu: jeho číslo, slovo sloupce slov, znak sloupce znaků a slova textu, každé ve své buňce. Řádek bez čísla je znak sloupce, u kterého žádný text nestojí. Celý přepis i s poznámkami RemoteFox je dokument [papir_prepis.txt](papir_prepis.txt); jak je zapsaný a čím se liší od přepisu ZL, je na stránce [f66r: přepis z papíru](remotefox_f66r_alt_prepis.md). Popisek u kresby dole v něm není.
 
 | ř. | slovo | znak | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
@@ -1473,7 +1481,7 @@ Přepis listu, jak ho RemoteFox přečetl sám z papíru (11. 10. 2026). Řádek
 | 31 | `raral` | `p` | `daiin` | `(sh)ey` | `qoteoly` | `raiin` | `(sh)eedy` | `(sh)(cth)y` | `lkeol` | `qokol` | `dkar` |  |  |
 | 32 |  | `d` | `l(ch)ey` | `lkeedy` | `(ch)ety` | `(sh)ekaly` | `(sh)(ckh)ar` |  |  |  |  |  |  |
 
-### Co na něm stojí
+#### Co na něm stojí
 
 1. Kolo je na listu f57. Ten list je jedna půlka přeloženého archu. Druhá půlka téhož archu je list f66.
 2. Na f66 je po levém okraji napsaný sloupec 34 samostatných znaků, jeden pod druhým. Žádná slova, jen znaky: `y o s sh y d o f 169 x air d sh y f f y o d s f e 172 x t o 195 l r t o x p d`. 27 z nich jsou znaky řady sedmnácti z kola.
