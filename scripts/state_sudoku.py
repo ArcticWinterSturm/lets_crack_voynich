@@ -21,7 +21,10 @@ with states assigned by the same rule from the fake words, every state enciphere
 signs; the breaker must bring it back near the bits of the plain text, and (2) must beat (3) there.
 Text: hands 2 and 3 (language B) unless HAND says otherwise.
 Environment: LANGS (comma list, default latin,ofr,frm,oldczech,mhg,italianmed), SAMPLE (lines, 400), MOVES (20000),
-RESTARTS (2), DRAWS (2), HAND ("23" or "1").
+RESTARTS (2), DRAWS (2), HAND ("23" or "1"); POSITION=1 gives every state three keys, one per part of the word
+(start, core, ending of word_parts), so that a replacement around the core can differ from one inside it
+(RemoteFox: "děláme i replacementy těch věcí kolem kořenů?"); MERGE=1 reads the family of `a` (aiin, ar, al, am)
+and `qo` as single signs.
 
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/state_sudoku.py > state_sudoku_run.txt
 """
@@ -30,6 +33,7 @@ from __future__ import annotations
 
 import math
 import os
+import re
 import random
 import sys
 from collections import Counter, defaultdict
@@ -40,6 +44,7 @@ from label_pages import read as read_pages  # noqa: E402
 from language_model import Language  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from quarter_walk import klass  # noqa: E402
+from word_parts import parts  # noqa: E402
 
 LANGS = os.environ.get("LANGS", "latin,ofr,frm,oldczech,mhg,italianmed").split(",")
 SAMPLE = int(os.environ.get("SAMPLE", 400))
@@ -47,13 +52,27 @@ MOVES = int(os.environ.get("MOVES", 20000))
 RESTARTS = int(os.environ.get("RESTARTS", 2))
 DRAWS = int(os.environ.get("DRAWS", 2))
 HAND = os.environ.get("HAND", "23")
+POSITION = os.environ.get("POSITION", "0") == "1"
+MERGE = os.environ.get("MERGE", "0") == "1"
+A_FAMILY = re.compile(r"ai*[nrlm]|c[ktpf]h|ch|sh|i+|.")
 BENCH_GALLOWS = {"ckh": "k", "cth": "t", "cph": "p", "cfh": "f"}
 PREV = {"y", "n", "r", "l", "o", "d", "s"}
 
 
 def signs_of(word: str) -> list[str]:
     out = []
-    for g in GLYPHS.findall(word):
+    tokens = A_FAMILY.findall(word) if MERGE else GLYPHS.findall(word)
+    if MERGE:
+        merged = []
+        for g in tokens:
+            if g[0] == "a" and len(g) > 1:
+                merged.append("aiin" if g.endswith("n") else "ar" if g.endswith("r") else "al" if g.endswith("l") else "am")
+            else:
+                merged.append(g)
+        tokens = merged
+        if len(tokens) >= 2 and tokens[0] == "q" and tokens[1] == "o":
+            tokens = ["qo"] + tokens[2:]
+    for g in tokens:
         if g in ("ch", "sh"):
             out += ["e", "e"]
         elif g in BENCH_GALLOWS:
@@ -92,7 +111,17 @@ def prepare(lines: list):
             st = state_of(w, i, len(words), prev)
             if st not in states:
                 states[st] = len(states)
-            row.append((states[st], signs_of(w)))
+            if POSITION:
+                g = GLYPHS.findall(w)
+                start, core, ending = parts(tuple(g))
+                for pi, part in enumerate((start, core, ending)):
+                    if part != "-":
+                        key = (st, pi)
+                        if key not in states:
+                            states[key] = len(states)
+                        row.append((states[key], signs_of(part)))
+            else:
+                row.append((states[st], signs_of(w)))
             g = GLYPHS.findall(w)
             prev = g[-1] if g else None
         items.append(row)
