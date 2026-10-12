@@ -1,0 +1,210 @@
+sets: {'sloupec f66r': 15, 'prstenec 1, první půlka': 15, 'prstenec 1, druhá půlka': 14, 'prstenec 3': 17, 'prstenec 4 a střed': 17}
+allowed outside the lexicon: {14: 3, 15: 3, 17: 3} ; node limit 40000 per level
+
+== latin: 20270 lexicon words
+   -- čtení: jak je psáno (192s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: sh = ch (184s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: rodina a jeden znak, sh = ch (544s)
+      sloupec f66r               ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: lavice ch = ee, sh = eye (6s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+== oldczech: 31726 lexicon words
+   -- čtení: jak je psáno (638s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: sh = ch (617s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: rodina a jeden znak, sh = ch (2262s)
+      sloupec f66r               ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ANO: 11 z 14 slov ve slovníku; nula téže velikosti: 2/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: lavice ch = ee, sh = eye (10s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+== mhg: 20819 lexicon words
+   -- čtení: jak je psáno (1351s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: sh = ch (1275s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: rodina a jeden znak, sh = ch (1706s)
+      sloupec f66r               ANO: 14 z 15 slov ve slovníku; nula téže velikosti: 6/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 6/10 dosáhne 12
+      prstenec 1, druhá půlka    ANO: 12 z 14 slov ve slovníku; nula téže velikosti: 7/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: lavice ch = ee, sh = eye (57s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+== enhg: 46252 lexicon words
+   -- čtení: jak je psáno (5950s)
+      sloupec f66r               ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 1/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 1/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..1 slov mimo slovník, seříznuto); nula téže velikosti: 5/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: sh = ch (5874s)
+      sloupec f66r               ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 1/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 1/10 dosáhne 12
+      prstenec 1, druhá půlka    ANO: 11 z 14 slov ve slovníku; nula téže velikosti: 5/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: rodina a jeden znak, sh = ch (4081s)
+      sloupec f66r               ANO: 15 z 15 slov ve slovníku; nula téže velikosti: 10/10 dosáhne 12
+      prstenec 1, první půlka    ANO: 13 z 15 slov ve slovníku; nula téže velikosti: 10/10 dosáhne 12
+      prstenec 1, druhá půlka    ANO: 13 z 14 slov ve slovníku; nula téže velikosti: 7/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 1/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 1/10 dosáhne 14
+   -- čtení: lavice ch = ee, sh = eye (209s)
+      sloupec f66r               ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+== italianmed: 6764 lexicon words
+   -- čtení: jak je psáno (27s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: sh = ch (25s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: rodina a jeden znak, sh = ch (77s)
+      sloupec f66r               ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: lavice ch = ee, sh = eye (1s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+== italian: 22860 lexicon words
+   -- čtení: jak je psáno (521s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: sh = ch (439s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: rodina a jeden znak, sh = ch (1128s)
+      sloupec f66r               ANO: 14 z 15 slov ve slovníku; nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ANO: 11 z 14 slov ve slovníku; nula téže velikosti: 4/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: lavice ch = ee, sh = eye (15s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+== frm: 8989 lexicon words
+   -- čtení: jak je psáno (44s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: sh = ch (43s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: rodina a jeden znak, sh = ch (90s)
+      sloupec f66r               ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ANO: 11 z 14 slov ve slovníku; nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: lavice ch = ee, sh = eye (2s)
+      sloupec f66r               ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+== occitan: 20305 lexicon words
+   -- čtení: jak je psáno (921s)
+      sloupec f66r               ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: sh = ch (957s)
+      sloupec f66r               ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: rodina a jeden znak, sh = ch (1449s)
+      sloupec f66r               ANO: 15 z 15 slov ve slovníku; nula téže velikosti: 6/10 dosáhne 12
+      prstenec 1, první půlka    ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 6/10 dosáhne 12
+      prstenec 1, druhá půlka    ANO: 12 z 14 slov ve slovníku; nula téže velikosti: 8/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+   -- čtení: lavice ch = ee, sh = eye (26s)
+      sloupec f66r               ANO: 12 z 15 slov ve slovníku; nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 12
+      prstenec 1, druhá půlka    ne: ani 11 z 14 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+== castilian: 51439 lexicon words
+   -- čtení: jak je psáno (2857s)
+      sloupec f66r               ANO: 13 z 15 slov ve slovníku; nula téže velikosti: 2/10 dosáhne 12
+      prstenec 1, první půlka    ne: ani 12 z 15 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 2/10 dosáhne 12
+      prstenec 1, druhá půlka    ANO: 11 z 14 slov ve slovníku; nula téže velikosti: 1/10 dosáhne 11
+      prstenec 3                 ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14
+      prstenec 4 a střed         ne: ani 14 z 17 žádná záměna nedá (prošlo 0..3 slov mimo slovník); nula téže velikosti: 0/10 dosáhne 14

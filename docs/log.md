@@ -4960,3 +4960,7 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 - šest čtení znaků, nejvýš dva nápisy mimo slovník, nula 100 osmic slov knihy s délkami po přečtení, kontrola 10 osmic slov jazyka pod záměnou
 - 0 zásahů z 60; nula 0/100 ve 49 kombinacích, nejvýš 15/100; kontrola 10/10 všude → I97
 - sloupec f66r pod čtením „rodina a jeden znak“: 12 z 15 v každém jazyce, 17 záměn ve čtyřech rodinách u ofr, `ykeol` `qotesy` `sals` nesedí nikdy: délka slov, ne jazyk
+
+### Slova prstenců kola proti deseti jazykům (`f66r_wheel_languages.py`; voynich-fa, 12. 10. 2026)
+- pět sad, čtyři čtení znaků, nula 10 sad slov knihy stejných délek v glyfech
+- prstence 3 a 4 se středem: 0 z 80; prstenec 1 druhá půlka 11–13 ze 14 v 7 jazycích, nula 2–8/10 → I98

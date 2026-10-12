@@ -1469,6 +1469,14 @@ Když je čtvrtina místo v řádku (I95), má s ním jít i to, co třetí prst
 
 **Soubory:** `scripts/line_position_profile.py`, `data/line_position_profile_run.txt`, FAKTA I96
 
+### Jsou slova na prstencích kola jazyk přepsaný znak za písmeno?
+
+Totéž sudoku jako u sloupce (RemoteFox 12. 10.: „to samé pro slova z kola, s tím, že dovolujeme nějakou chybovost“), pět sad: sloupec f66r (15), prstenec 1 v půlkách (15 a 14), prstenec 3 (17), prstenec 4 se středem a `dairal` (17); čtyři čtení znaků (jak je psáno; `sh` = `ch`; rodina `a` jeden znak; lavice `ch` = `ee`, `sh` = `eye`); deset jazyků včetně staré francouzštiny; nejvýš pětina sady mimo slovník. Nula: 10 sad různých slov knihy stejných délek v glyfech (slabší než nula středu, která drží délky po přečtení).
+
+**Výsledek:** **ne.** Prstenec 3 a prstenec 4 se středem nedají 14 ze 17 v žádném jazyce a čtení (80 kombinací). Prstenec 1 jen druhá půlka, čtrnáct krátkých slov (`ddal yty daiir otey dal okal`): 11 až 13 ze 14 ve staré češtině, mhg, enhg, italštině, okcitánštině, `frm` a kastilštině, a nula to dá ve 2 až 8 sadách z 10 (`frm` 0 z 10, kastilština 1 z 10). Sloupec pod čtením „rodina `a` jeden znak“ viz [střed](#je-osm-napisu-ve-stredu-kola-jazyk-prepsany-znak-za-pismeno); u `ofr` ho dá i nula s délkami po přečtení ve 3 sadách ze 100.
+
+**Soubory:** `scripts/f66r_wheel_languages.py`, `data/f66r_wheel_languages_run.txt`, `data/f66r_wheel_languages_ofr_run.txt`, FAKTA I98
+
 ### Je osm nápisů ve středu kola jazyk přepsaný znak za písmeno?
 
 RemoteFox (12. 10. odpoledne): slova na prstencích můžou být šifrovací slova beze smyslu, ale střed může být návod. Osm nápisů přechodového grafu (`otodaram`, `oparairdly`, `otardaly`, `aralarar`, `okeely`, `ocfhor`, `arkaldy`, `olkeedal`) zvlášť, šest čtení znaků (jak je psáno; `sh` = `ch`; rodina `a` jeden znak bez a s `sh` = `ch`; lavice `ch` = `ee`, `sh` = `eye` bez a s rodinou `a`), deset jazyků včetně staré francouzštiny, sudoku jako u sloupce, nejvýš dva nápisy mimo slovník. Nula: 100 osmic různých slov knihy se stejnými délkami **po přečtení** (slovo bohaté na rodinu `a` se tím čtením zkrátí a krátká slova sedí na každý slovník). Kontrola: 10 osmic slov jazyka pod náhodnou záměnou.
