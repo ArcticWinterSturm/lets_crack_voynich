@@ -13,7 +13,7 @@ Pracovní obraz šifry pro RemoteFox, stav k 12. 10. 2026 večer. Ne seznam poku
 2. **Dvě nezávislé složky stavu.** Hrubá (třída slova, `e` → `a`) a jemná (počítadlo po řádku, `k` → `t`). Jemná se při změně třídy nenuluje a jde s místem v řádku, ne s během třídy (I101).
 3. **Šev** (konec slova před → začátek slova, 0,26 bitu u rukou 2 a 3). Slovo je výstup svého stavu a posledního znaku slova před; přechod mezi stavy sám nic nenese, třída slova před nepřidá nad šev nic (Moore, ne Mealy; I101).
 4. **Písmeno navíc na začátku řádku** nastavuje první slovo stejným směrem jako šev, ale ostřeji a nikdy před `q` (I99). Je tam proto, že na začátku řádku není slovo před, kterým by se nastavilo.
-5. **Řádek má vlastní barvu** (12. 10. večer, zatím ruka 1): podíl rozptylu smyček vysokého znaku mezi řádky 0,188 proti 0,140 u slov přeházených napříč řádky (z +7), u počtu `e` 0,179 proti 0,142 (z +5). A uvnitř řádku drží jádro jako číslo (smyčky × počet `e`) vazbu mezi slovy do vzdálenosti asi čtyř slov, nad to, co dá šev a místo v řádku (0,04 bitu). Tedy něco se nastavuje po řádcích a něco pomalu uvnitř řádku; po slovech se nemění všechno.
+5. **Řádek má vlastní barvu** (I110): podíl rozptylu smyček vysokého znaku mezi řádky 0,19/0,19/0,17 proti 0,14/0,13/0,12 u slov přeházených napříč řádky (ruky 1/2/3, z +7/+11/+13), u počtu `e` z +5/+3/+6,5. A uvnitř řádku drží jádro jako číslo (smyčky × počet `e`) vazbu mezi slovy do vzdálenosti dvou až čtyř slov, nad to, co dá šev a místo v řádku (0,04 až 0,05 bitu). Tedy něco se nastavuje po řádcích a něco pomalu uvnitř řádku; po slovech se nemění všechno.
 
 ## Co je ve slově klíč a co obsah (odhad)
 
