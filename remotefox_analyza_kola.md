@@ -1486,6 +1486,8 @@ Ty dva listy k sobě tedy patří nejen pergamenem, ale i obsahem: f66 vypadá j
 
 ### Slova sloupce otočená
 
+[toggle] Obrázek: patnáct slov sloupce, každé jak stojí, zrcadlově, vzhůru nohama a vzhůru nohama zrcadlově
+
 ![Patnáct slov levého sloupce listu f66r vyříznutých ze skenu, každé čtyřikrát: jak stojí, zrcadlově, vzhůru nohama a vzhůru nohama zrcadlově](images/teorie/f66r_slova_otocena.jpg)
 
 Patnáct slov levého sloupce odshora dolů, každé vyříznuté ze skenu a čtyřikrát vedle sebe: jak stojí, zrcadlově, vzhůru nohama a vzhůru nohama zrcadlově (tedy otočené o půl kruhu). Slovo se otáčí samo a zůstává ve svém řádku. U prvních řádků je na pravém kraji výřezu vidět začátek znaku z druhého sloupce.
