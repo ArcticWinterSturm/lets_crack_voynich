@@ -1,0 +1,36 @@
+== Language('latin', fold='medieval', alphabet=25, symbols=3282717, lexicon=30578)
+   ioc of the language 0.0750; held-out window of 1500: ioc 0.0776, shuffled 0.0776
+   bits per symbol: own held-out 3.17, shuffled 4.38, threshold (5 % of 100 shuffles) 4.39
+   bits on oldczech held-out: 3.83
+   bits on mhg held-out: 4.03
+   bits on italianmed held-out: 3.61
+   segment of 300 own symbols: share in lexicon words >= 5: 0.71; first pieces: non autem maligno rum spirituum i uua mine sed in t elligendus
+   segment of 300 shuffled symbols: share 0.03; first pieces: t t d r et r ma um ortos nate m n
+
+== Language('oldczech', fold='medieval', alphabet=22, symbols=4326408, lexicon=33979)
+   ioc of the language 0.0793; held-out window of 1500: ioc 0.0778, shuffled 0.0778
+   bits per symbol: own held-out 3.26, shuffled 4.31, threshold (5 % of 100 shuffles) 4.28
+   bits on latin held-out: 4.01
+   bits on mhg held-out: 4.11
+   bits on italianmed held-out: 4.15
+   segment of 300 own symbols: share in lexicon words >= 5: 0.66; first pieces: neb bi toho sdraueho cloueca telesenstuie snesti nemohlo ale ielicos se iemu
+   segment of 300 shuffled symbols: share 0.04; first pieces: te o ii u s o a i t psa h c
+
+== Language('mhg', fold='medieval', alphabet=30, symbols=2178091, lexicon=19269)
+   ioc of the language 0.0810; held-out window of 1500: ioc 0.0730, shuffled 0.0730
+   bits per symbol: own held-out 3.23, shuffled 4.51, threshold (5 % of 100 shuffles) 4.46
+   bits on latin held-out: 3.94
+   bits on oldczech held-out: 4.00
+   bits on italianmed held-out: 3.94
+   segment of 300 own symbols: share in lexicon words >= 5: 0.38; first pieces: nt ein ritt stols uon schonen chirchen ot te er hies d
+   segment of 300 shuffled symbols: share 0.03; first pieces: r l d na ip an lait du h lihe su u
+
+== Language('italianmed', fold='medieval', alphabet=19, symbols=761574, lexicon=7722)
+   ioc of the language 0.0775; held-out window of 1500: ioc 0.0773, shuffled 0.0773
+   bits per symbol: own held-out 3.13, shuffled 4.38, threshold (5 % of 100 shuffles) 4.37
+   bits on latin held-out: 3.64
+   bits on oldczech held-out: 3.92
+   bits on mhg held-out: 3.96
+   segment of 300 own symbols: share in lexicon words >= 5: 0.55; first pieces: p r al ui una succa che sia pertusa t ad un
+   segment of 300 shuffled symbols: share 0.03; first pieces: na r g a se la e q q m rn n
+
