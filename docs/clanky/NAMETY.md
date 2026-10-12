@@ -721,7 +721,7 @@ Směr RemoteFox z 11. 10.: co bylo nahrazeno, v textu není, a pravidlo je pár 
 
 **Co jsme viděli.**
 
-- **Prstence 1 a 3 mají 17 slov, která kniha jinde nepíše, a 15 z nich stojí hned vedle skupiny značek;** obráceně má takové slovo vedle sebe 16 skupin z 21.
+- **Prstence 1 a 3 mají 16 slov, která kniha jinde nepíše, a 14 z nich stojí hned vedle skupiny značek;** obráceně má takové slovo vedle sebe 15 skupin z 21.
 - **Pět znaků je jen na kole** (`v`, 169 až 172), a každý stojí v řadě hned za znakem, kterým kniha píše.
 - **`x` kniha píše 33krát:** ve slově stojí jako obyčejný znak, v 82 % před `o` nebo `a`, okolím se nepodobá žádnému z 18 srovnaných znaků. Ruka 1 ho nenapsala ani jednou na 112 stránkách, a list s kolem, který se jí připisuje, ho má sedmkrát; ruka 4 devětkrát a všechno na růžicích.
 

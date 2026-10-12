@@ -12,15 +12,15 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 |---|---|---|---|---|---|---|---|---|
 | `o` | ![o](images/abeceda/o.png) | 25481 | 22065 | 1 | značka 4×; v `soeos`, `okees`, `soefchees`, `sos`, `okey`, `defo` a 9 dalších | značka 2×; v `otey`, `ofchey`, `okeeod`, `lkeeol`, `aros`, `deeodal` a 4 dalších | značka 2×; v `teodar`, `otodal`, `oteeody` | 5× |
 | `e` | ![e](images/abeceda/e.png) | 20313 | 14442 | 16 | v `soeos`, `okees`, `soefchees`, `okey`, `defo`, `rkedam` a 4 dalších | v `otey`, `ofchey`, `shes`, `okeeod`, `lkeeol`, `dkedar` a 4 dalších | značka 1×; v `teodar`, `sheky`, `oteeody` | 1× |
-| `y` | ![y](images/abeceda/y.png) | 17833 | 16821 | 15 | značka 1×; v `saly`, `okey`, `yty`, `otey`, `dshdy`, `oty` a 4 dalších | značka 1×; v `otey`, `ofchey`, `yf`, `eeety` | značka 3×; v `sheky`, `oteeody` | 4× |
+| `y` | ![y](images/abeceda/y.png) | 17833 | 16821 | 15 | značka 1×; v `saly`, `okey`, `yty`, `otey`, `dshdy`, `oty` a 4 dalších | značka 1×; v `otey`, `ofchey`, `yf`, `chety` | značka 3×; v `sheky`, `oteeody` | 4× |
 | `a` | ![a](images/abeceda/a.png) | 14715 | 13971 | – | značka 1×; v `saly`, `ar`, `rkedam`, `sar`, `ddal`, `daiir` a 11 dalších | v `daiin`, `dkedar`, `aros`, `chedaiin`, `deeodal`, `kedar` a 5 dalších | v `aiin`, `ar`, `dar`, `teodar`, `otodal` | – |
 | `d` | ![d](images/abeceda/d.png) | 13141 | 12652 | 3 | značka 2×; v `defo`, `rkedam`, `ddal`, `daiir`, `dshdy`, `dkals` a 4 dalších | značka 1×; v `daiin`, `okeeod`, `dkedar`, `chedaiin`, `deeodal`, `kedar` a 3 dalších | značka 2×; v `dar`, `teodar`, `otodal`, `oteeody` | 4× |
-| `ch` | ![ch](images/abeceda/ch.png) | 11031 | 10703 | – | v `soefchees`, `pchchy` | v `ofchey`, `chedaiin`, `tchor` | – | – |
+| `ch` | ![ch](images/abeceda/ch.png) | 11031 | 10703 | – | v `soefchees`, `pchchy` | v `ofchey`, `chedaiin`, `chety`, `tchor` | – | – |
 | `l` | ![l](images/abeceda/l.png) | 10609 | 10049 | 2 | značka 2×; v `saly`, `ofol`, `ddal`, `dkals`, `dal`, `okal` a 2 dalších | značka 1×; v `lkeeol`, `deeodal`, `dal`, `otal` | značka 5×; v `otodal` | 1× |
 | `k` | ![k](images/abeceda/k.png) | 10152 | 10067 | 7 | značka 1×; v `okees`, `okey`, `rkedam`, `dkals`, `karody`, `okeey` a 4 dalších | značka 1×; v `okeeod`, `lkeeol`, `dkedar`, `kedar` | značka 1×; v `sheky` | – |
 | `r` | ![r](images/abeceda/r.png) | 7558 | 7280 | 4, 12 | značka 2×; v `ar`, `rkedam`, `sar`, `daiir`, `karody`, `daram` a 2 dalších | v `dkedar`, `aros`, `tchor`, `kedar`, `daro` | značka 3×; v `ar`, `dar`, `teodar` | 1× |
 | `n` | ![n](images/abeceda/n.png) | 6153 | 6151 | – | v `opaiin`, `saiin` | v `daiin`, `chedaiin`, `daiin`, `aiin` | v `aiin` | – |
-| `t` | ![t](images/abeceda/t.png) | 6046 | 6002 | 11 | v `yty`, `otey`, `oty` | v `otey`, `eeety`, `tchor`, `otal` | značka 1×; v `teodar`, `otodal`, `oteeody` | 2× |
+| `t` | ![t](images/abeceda/t.png) | 6046 | 6002 | 11 | v `yty`, `otey`, `oty` | v `otey`, `chety`, `tchor`, `otal` | značka 1×; v `teodar`, `otodal`, `oteeody` | 2× |
 | `q` | ![q](images/abeceda/q.png) | 5417 | 5415 | – | v `qokar` | – | – | – |
 | `sh` | ![sh](images/abeceda/sh.png) | 4517 | 4480 | – | značka 1×; v `dshdy`, `shkeal`, `sher` | značka 1×; v `shes` | v `sheky` | 2× |
 | `ii` | ![ii](images/abeceda/ii.png) | 4373 | 4372 | – | v `daiir`, `opaiin`, `saiin` | v `daiin`, `chedaiin`, `daiin`, `aiin` | v `aiin` | – |
@@ -153,7 +153,7 @@ Jen v bězích uvnitř rodiny `a` (`ii` 4 373krát, `i` 2 591krát, `iii` 182kr�
 ## `k` a `t`
 
 - `k` sedmé místo řady, `t` jedenácté; `k` jednou značka v každém prstenci, `t` jednou ve čtvrtém; `t` ve sloupci f66r dvakrát, `k` ani jednou.
-- V hypotéze rámů je `k`/`t` s během `e` jádro slov obou prstenců (`okeeod`, `lkeeol`, `dkedar`, `rkedam`, `okees`; `otey`, `eeety`, `tchor`).
+- V hypotéze rámů je `k`/`t` s během `e` jádro slov obou prstenců (`okeeod`, `lkeeol`, `dkedar`, `rkedam`, `okees`; `otey`, `chety`, `tchor`).
 - Po `-l` píše kniha `k` 2,6krát častěji než jinde; `k` a `t` se v pravidlech kola berou jako jeden znak (dvojčata příkladů v knize).
 
 ## `l`
@@ -205,7 +205,7 @@ Jen uvnitř `aiin` a `daiin`; samo na kole ani ve sloupci f66r nestojí. Patří
 
 ## `ch`
 
-- **Lavice jsou dvě `e` spojené čárkou.** Na kole jako znak nestojí nikde, jen uvnitř pěti slov; ve sloupci f66r není. V knize 11 031krát. [Rámeček](#vysoky-znak-v-lavici-jako-slozenina).
+- **Lavice jsou dvě `e` spojené čárkou.** Na kole jako znak nestojí nikde, jen uvnitř šesti slov; ve sloupci f66r není. V knize 11 031krát. [Rámeček](#vysoky-znak-v-lavici-jako-slozenina).
 
 ## `sh`
 
@@ -249,12 +249,12 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 - **Kde kolo píše vysoký znak s lavicí, píše je vedle sebe:** `tchor` a `ofchey` ve třetím prstenci, `pchchy` a `soefchees` v prvním. Kniha zná obojí: `cthor` stojí 43krát a `tchor` 22krát.
 - **Jak znak vypadá.** RemoteFox ho na barevném tisku čte jako `e`, vysoký znak, `e`: u `cthdy` má v přepisu poznámku „looks more like `etedy`“. Přepis na kole váhá stejně, u `ofchey` vede vedle `che` druhé čtení `eee`.
 - **Z čeho je složený, počítání neurčí.** Rozepsaný jako vysoký znak a lavice dá slovo, které kniha píše i jinde, u 71 % slov, jako `e`, vysoký znak, `e` u 34 %. Jenže s lavicí prostě vypuštěnou to vyjde u 74 %: krátký tvar je slovem skoro vždy. Čtení `e`, vysoký znak, `e` má jeden důsledek navíc: složeným znakem začíná 822 slov knihy, na `e` jich začíná 137.
-- **`ee` po `k` a lavice po `t` jako dva zápisy téhož** ([pokus 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit), hypotéza 6). Třetí prstenec říká tutéž řadu šesti slov dvakrát, a kde má poprvé `k` a `ee` (`lkeeol`), má podruhé `t` a lavici (`tchor`); `che` v `chedaiin` stojí proti `eee` v `eeety`. S lavicí počítanou za dvě `e` jde počet v obou řadách 3 3 2 2 1 0. V textu jsou dva obloučky po `t` spojené do lavice asi dvakrát častěji než po `k` (ruka 1 89,5 % proti 67,0 %, ruka 2 53 proti 28). To sedí s tím, jak RemoteFox čte `cth`: `e`, vysoký znak, `e`. Přepočet po arších: arch, který píše po `k` a `t` víc `ee`, píše po nich míň lavic (korelace −0,74 u ruky 2, −0,46 u ruky 3, −0,72 u ruky 1).
+- **`ee` po `k` a lavice po `t` jako dva zápisy téhož** ([pokus 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit), hypotéza 6). Třetí prstenec říká tutéž řadu šesti slov dvakrát, a kde má poprvé `k` a `ee` (`lkeeol`), má podruhé `t` a lavici (`tchor`); `che` v `chedaiin` stojí proti `che` v `chety`. S lavicí počítanou za dvě `e` jde počet v obou řadách 3 3 2 2 1 0. V textu jsou dva obloučky po `t` spojené do lavice asi dvakrát častěji než po `k` (ruka 1 89,5 % proti 67,0 %, ruka 2 53 proti 28). To sedí s tím, jak RemoteFox čte `cth`: `e`, vysoký znak, `e`. Přepočet po arších: arch, který píše po `k` a `t` víc `ee`, píše po nich míň lavic (korelace −0,74 u ruky 2, −0,46 u ruky 3, −0,72 u ruky 1).
 - **Pod `e` řady stojí vysoký znak třetího prstence** ve třech čtvrtinách ze čtyř, do 2° (`k` slova `lkeeol`, značka `k` a vysoký znak slova `kedar`); při otáčení třetího prstence dokola to dá 10 poloh ze 720. Čtené jako „`e` a pod ním vysoký znak“ by to byl složený znak rozložený na dva pásy. Ve čtvrté čtvrtině stojí pod `e` zobáček, a na listu f66r se s tím nespojilo nic (pokus 27, další hypotézy). Znak (tehdy čtený `c`) byl vybrán až po prohlédnutí: některý ze 17 znaků řady má vysoký znak třetího prstence pod sebou ve třech čtvrtinách v 63 polohách ze 720.
 
 > !! **Lavice jsou dvě `e` spojená čárkou, a `cth` je `e t e` psané jedním tahem. Dvě věci, které stály každá jinde, říkají totéž** (11. 10. 2026, při čtení vedle sebe).
 >
-> 1. **Oko RemoteFox** ve vlastním přepisu listu (`papir_prepis.txt`, řádky f66r.52 a 53): `cthdy` „looks more like `etedy`“, `chcpheor` „looks more like `chepeeor`“. Na výřezech výš je to vidět: v `cthdy`, `chcthedy` i `qocthedy` stojí vysoký znak mezi dvěma obloučky a spojuje je táž čárka, jakou má lavice; `tchor` na kole má `t` a za ním dva obloučky s čárkou, `lkeeol` dva obloučky bez čárky, `eeety` tři obloučky bez čárky a za nimi `t`.
+> 1. **Oko RemoteFox** ve vlastním přepisu listu (`papir_prepis.txt`, řádky f66r.52 a 53): `cthdy` „looks more like `etedy`“, `chcpheor` „looks more like `chepeeor`“. Na výřezech výš je to vidět: v `cthdy`, `chcthedy` i `qocthedy` stojí vysoký znak mezi dvěma obloučky a spojuje je táž čárka, jakou má lavice; `tchor` na kole má `t` a za ním dva obloučky s čárkou, `lkeeol` dva obloučky bez čárky, `chety` lavici, `e` a za nimi `t`.
 > 2. **Počet z pokusu 27, hypotéza 6** ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit)): třetí prstenec dává řadu 3 3 2 2 1 0 dvakrát jen tehdy, když se lavice počítá za dvě `e` (`lkeeol` proti `tchor`, `okeeod` proti `deeodal`); v textu jdou dva obloučky po `t` do lavice dvakrát častěji než po `k` (ruka 1 89,5 % proti 67,0 %, ruka 2 53 proti 28); a arch, který píše víc `ee`, píše míň lavic (korelace −0,74, −0,46 a −0,72 u rukou 2, 3 a 1).
 >
 > Oko a počet se sešly, aniž o sobě věděly. Pro kolo to znamená: `ch`, `sh`, `cth`, `ckh`, `cph` a `cfh` nechybějí na prstencích znaků proto, že by byly zvláštní písmena, ale proto, že jsou to `e` a vysoký znak, které kolo má; čárka je zápis spojení, u `sh` k tomu háček. `e` samo kolo má taky: šestnácté místo řady a jedna položka čtvrtého prstence, které přepis čte `c` (prohlídka deseti holých `c` níž).

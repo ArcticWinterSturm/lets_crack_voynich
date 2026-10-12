@@ -67,7 +67,7 @@ Slova středu a slovo vně kruhu, která stojí i v prstencích: žádné
 | čtvrtina | přepis po směru hodinových ručiček | položek | znaků i se slovy |
 |---|---|---|---|
 | 1. | `daiin` `otey` `ofchey` `shes` **`o`** **`d`** `okeeod` **`l`** **`o`** `lkeeol` | 10 | 32 |
-| 2. | `dkedar` **`yf`** `aros` **`s`** **`y`** `chedaiin` **`k`** `eeety` | 8 | 26 |
+| 2. | `dkedar` **`yf`** `aros` **`s`** **`y`** `chedaiin` **`k`** `chety` | 8 | 25 |
 | 3. | **`x`** `deeodal` **`vo`** `tchor` **`sh`** `kedar` | 6 | 20 |
 | 4. | `dal` **`172`** `daiin` `aiin` `otal` `daro` **`v`** | 7 | 20 |
 

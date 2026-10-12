@@ -49,7 +49,7 @@ FRAMED = {
     "rkedam": ("r", "k e", "dam"),
     "soefchees": ("s", "o e f ee ee", "s"),
     "okees": ("o", "k ee", "s"),
-    "eeety": ("", "eee t", "y"),
+    "chety": ("", "eee t", "y"),
     "deeodal": ("d", "ee o", "dal"),
     "chedaiin": ("", "ee e", "d aiin"),
     "tchor": ("", "t ee", "or"),

@@ -89,6 +89,7 @@ SENTENCE = "gallia est omnis divisa in partes tres quarum unam incolunt belgae"
 SAMPLE_PAGES = ("f1r", "f49v", "f57r", "f58r", "f66r", "f75r", "f78r", "f103r", "f108v")
 SAMPLE_LINES = 3
 LEAF_PRINT = Path("f66r_figure_run.txt")
+PARAGRAPH_OPENS = {"8", "14", "18", "21"}
 LEAF_PICTURE = "../../images/teorie/f66r_sken_s_prepisem.jpg"
 LABELS = {"prstenec4": 618, "prstenec3": 798, "prstenec2": 1000, "prstenec1": 1168}
 OUTSIDE_LABEL = 1300
@@ -734,17 +735,16 @@ def samples() -> dict[str, str]:
 
 def leaf_rows() -> str:
     """
-    The leaf f66r as the rows of a table, from the print of f66r_figure.py: the word of the first column in
-    the first eight places of a printed row, the sign of the second column in the next five, then the line
-    of the text. An empty printed row parts two paragraphs.
+    The leaf f66r as the rows of a table, from the print of f66r_figure.py: a row of its table has the number
+    of the line, the word of the first column, the sign of the second and then the words of the line. A row
+    of PARAGRAPH_OPENS opens a paragraph of the leaf.
     """
-    printed = LEAF_PRINT.read_text().split("### Přepis listu")[1].split("```")[1].strip("\n").splitlines()
+    printed = LEAF_PRINT.read_text().split("### Přepis listu")[1].split("\n\n")[1].splitlines()[2:]
     rows = []
-    for place, row in enumerate(printed):
-        if row:
-            word, sign, line = row[:8].strip(), row[8:13].strip(), row[13:]
-            opens = ' class="opens"' if place and not printed[place - 1] else ""
-            rows.append(f'<tr{opens}><td class="word">{word}</td><td class="{"numbered" if sign.isdigit() else "sign"}">{sign}</td><td>{line}</td></tr>')
+    for row in printed:
+        number, word, sign, *line = [cell.strip().strip("`").replace("\\|", "|") for cell in row.strip().removeprefix("|").removesuffix("|").split(" | ")]
+        opens = ' class="opens"' if number in PARAGRAPH_OPENS else ""
+        rows.append(f'<tr{opens}><td class="word">{word}</td><td class="{"numbered" if sign.isdigit() else "sign"}">{sign}</td><td>{" ".join(cell for cell in line if cell)}</td></tr>')
 
     return "".join(rows)
 

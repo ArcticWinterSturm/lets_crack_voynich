@@ -6,7 +6,7 @@ Obecné testy, které se netýkají přímo těchto listů (kolo s periodou v te
 
 Zkratky ze zápisů testů teorie: **K1** je vnější kolo nastavené jednou na stránku nebo arch, **K2** vnitřní kolo nastavené na začátku řádku vymyšleným znakem a pak po každém slově jeho posledním znakem, **K3** kolo navíc, které se po každém slově pootočí o krok, a **z₀** ten vymyšlený znak na začátku řádku.
 
-Zápisy stojí na čtení kola, jaké platilo, když vznikly: do 8. 10. 2026 `sal` a `y` zvlášť, do 9. 10. dvojice značek `l g` (dnes `l m`), do 11. 10. `c` na šestnáctém místě řady a ve čtvrtém prstenci (dnes `e`).
+Zápisy stojí na čtení kola, jaké platilo, když vznikly: do 8. 10. 2026 `sal` a `y` zvlášť, do 9. 10. dvojice značek `l g` (dnes `l m`), do 11. 10. `c` na šestnáctém místě řady a ve čtvrtém prstenci (dnes `e`), do 12. 10. `eeety` ve třetím prstenci (dnes `chety`).
 
 
 Co na stránkách stojí, jaké tvary značky mají a jestli jsou jinde další.

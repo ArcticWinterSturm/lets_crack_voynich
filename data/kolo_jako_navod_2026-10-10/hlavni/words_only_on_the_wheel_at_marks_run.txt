@@ -25,18 +25,17 @@ prstenec3
    okeeod: right after marks and right before marks (d | l)
    dkedar: right before marks (lkeeol | yf)
    aros: right after marks and right before marks (yf | s)
-   eeety: right after marks and right before marks (k | x)
    deeodal: right after marks and right before marks (x | vo)
    daro: right before marks (otal | v)
    group o d: shes | okeeod; written nowhere else: okeeod
    group l o: okeeod | lkeeol; written nowhere else: okeeod
    group yf: dkedar | aros; written nowhere else: dkedar aros
    group s y: aros | chedaiin; written nowhere else: aros
-   group k: chedaiin | eeety; written nowhere else: eeety
-   group x: eeety | deeodal; written nowhere else: eeety deeodal
+   group k: chedaiin | chety; written nowhere else: neither
+   group x: chety | deeodal; written nowhere else: deeodal
    group vo: deeodal | tchor; written nowhere else: deeodal
    group sh: tchor | kedar; written nowhere else: neither
    group 172: dal | daiin; written nowhere else: neither
    group v: daro | daiin; written nowhere else: daro
-words written nowhere else: 17, of them right beside a group of marks 15
-groups of marks: 21, of them with such a word right beside 16
+words written nowhere else: 16, of them right beside a group of marks 14
+groups of marks: 21, of them with such a word right beside 15

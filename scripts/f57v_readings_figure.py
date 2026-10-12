@@ -59,6 +59,7 @@ BLOCKS = (
     ("7. třetí prstenec: přepis `{ch'}`; čteme `sh`", "prstenec3", "sh", 1, 1),
     ("11. čtvrtý prstenec, 111° až 115°: přepis `[a:?]`; čteme `y`", "prstenec4", ("y", 111.0), 3, 2),
     ("12. čtvrtý prstenec, 104° až 108°: přepis `r`; čteme `r?`", "prstenec4", ("r", 106.0), 3, 2),
+    ("13. třetí prstenec, 131° až 142°: přepis `eeety`; čteme `chety`", "prstenec3", "chety", 1, 1),
 )
 ROW_PLACES = ((9, "9 a 10. šestnácté místo řady ve čtyřech kopiích a e čtvrtého prstence: přepis `I` a `c`, čteme `e`", 16), (12, "12. dvanácté místo řady ve čtyřech kopiích: přepis `r`, čteme `r?`", 12))
 LEAF_WORDS = (("f66r.50", "oteedy"), ("f66r.50", "opchedy"), ("f66r.52", "cthdy"))

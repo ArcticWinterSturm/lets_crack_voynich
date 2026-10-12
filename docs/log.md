@@ -4925,3 +4925,12 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 - 473 odkazů ve 37 dokumentech přepsáno; ve skriptech zmínky v docstringech; `scripts/build_site.py` má novou stránku v menu místo spisu
 - nepřeneseno (jen v historii gitu, commit před tímhle): „Krátce“, „Co na listech je“ kromě literatury, „Formálně“, „Na čem měřit“, „Dvojice a slovo jako ukázka pravidla“, kroky z „Co dál“
 - smazáno `docs/stav_prace.md` (předávka z 6. 10.)
+
+### Třetí prstenec: `eeety` se čte `chety` (`scripts/f57v_reading.py`, čtení RemoteFox, nic se neměřilo)
+- `READ` má `("prstenec3", "eeety"): "chety"`; puštěno 36 kreslicích skriptů, změnilo se 37 obrázků v `images/teorie/`, `images/cisla/f57v_prepis.svg`, `images/teorie/f57v_kolo_prepis.svg` a otočné kolo (`tools/f57v_kolo/`)
+- převzaté výpisy, které se liší jen tímhle slovem nebo jeho důsledkem: `abeceda_table`, `f57v_frames_figure`, `f57v_quarters`, `f57v_readings_figure`, `f57v_two_wheels`, `f57v_words`, `f57v_words_elsewhere_figure`, `theory_page_figures`, `wheel_as_manual_figures`, `kolo_jako_navod_2026-10-10/hlavni/words_only_on_the_wheel_at_marks`
+- `f57v_words`: jen na kole 23 slov z 60 (dřív 24), `chety` jinde 22krát, z toho 20 v běžném textu, první ani poslední v řádku nikdy
+- `words_only_on_the_wheel_at_marks`: 16 slov, 14 vedle skupiny značek, 15 skupin z 21 (dřív 17, 15, 16)
+- nepřevzato: `f57v_aligned_pair` (liší se hlavně tím, že přepis f66r z papíru je mezitím celý); nepuštěno: `f57v_ring_order`, `f66r_wheel_match`, `scribe_transitions` (výpisy držené ze starého čtení jako záznam měření)
+- `f57v_turntable.leaf_rows()` čte přepis listu z tabulky výpisu `f66r_figure_run.txt`; do té doby čekal blok textu a padal
+- → měření I88 a I89 jsou ze čtení `eeety` (zapsáno v `TODO.md`)

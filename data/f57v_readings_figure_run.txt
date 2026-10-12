@@ -10,4 +10,5 @@
 9 a 10. šestnácté místo řady ve čtyřech kopiích a e čtvrtého prstence: přepis `I` a `c`, čteme `e`: 9 tiles
 11. čtvrtý prstenec, 111° až 115°: přepis `[a:?]`; čteme `y`: ar o r y t l from 84.9° over 46.0°
 12. čtvrtý prstenec, 104° až 108°: přepis `r`; čteme `r?`: @171; ar o r y t from 73.3° over 53.3°
+13. třetí prstenec, 131° až 142°: přepis `eeety`; čteme `chety`: k chety x from 123.2° over 28.3°
 written ../images/teorie/f57v_cteni_jinak.jpg

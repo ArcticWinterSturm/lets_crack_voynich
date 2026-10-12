@@ -25,7 +25,7 @@ Směr jednotlivých tahů (od vnějšího konce k vnitřnímu): prstenec 1 132°
 |---|---|---|---|---|---|---|---|---|
 | `aralarar` | ze středu skrz střed slova | 57.2° | 57.2° | 0 | 3. místo 2. čtvrtiny, `d` | `sh` | `dkedar` | `x` |
 | `aralarar` | osa slova | 58.5° | 59.6° | 5 | mezera | mezera | `dkedar` | mezera |
-| `okeely` | ze středu skrz střed slova | 134.6° | 134.6° | 0 | mezera | `dkals` | `eeety` | mezera |
+| `okeely` | ze středu skrz střed slova | 134.6° | 134.6° | 0 | mezera | `dkals` | `chety` | mezera |
 | `okeely` | osa slova | 135.8° | 142.7° | 23 | mezera | mezera | mezera | mezera |
 | `ocfhor okear` | ze středu skrz střed slova | 225.5° | 225.5° | 0 | 3. místo 4. čtvrtiny, `d` | `qokar` | `dal` | mezera |
 | `ocfhor okear` | osa slova | 226.3° | 236.2° | 45 | 5. místo 4. čtvrtiny, `v` | `okal` | `172` | `sheky` |
@@ -167,7 +167,7 @@ Na jedné přímce přes střed: 2 a 8 (1.6° od přímky).
 |---|---|---|---|
 | před 1. čtvrtinou, 304.3° | `saiin` | mezera | mezera |
 | před 2. čtvrtinou, 44.7° | `rkedam` | `lkeeol` | `k` |
-| před 3. čtvrtinou, 134.1° | `dkals` | `eeety` | mezera |
+| před 3. čtvrtinou, 134.1° | `dkals` | `chety` | mezera |
 | před 4. čtvrtinou, 219.1° | `daram` | `kedar` | `otodal` |
 
 ### Loukotě, 1. čtvrtina
@@ -212,14 +212,14 @@ Na jedné přímce přes střed: 2 a 8 (1.6° od přímky).
 | 14 | `171` | 114° | `otey` | `chedaiin` | `y` |
 | 15 | `y` | 121° | · | · | `t` |
 | 16 | `e` | 126° | `dshdy` | `k` | · |
-| 17 | `172` | 131° | · | `eeety` | · |
+| 17 | `172` | 131° | · | `chety` | · |
 
 ### Loukotě, 3. čtvrtina
 
 | místo | znak řady | úhel | prstenec 1 | prstenec 3 | prstenec 4 |
 |---|---|---|---|---|---|
-| 1 | `o` | 136° | `dkals` | `eeety` | `s` |
-| 2 | `l` | 141° | `dkals` | `eeety` | · |
+| 1 | `o` | 136° | `dkals` | `chety` | `s` |
+| 2 | `l` | 141° | `dkals` | `chety` | · |
 | 3 | `d` | 146° | `oty` | · | `d` |
 | 4 | `r` | 151° | `pchchy` | · | · |
 | 5 | `v` | 155° | `pchchy` | `deeodal` | · |

@@ -2,7 +2,7 @@
    no written mark before, begins with one of d y s t p: 22 of 37: saly soeos defo sar ddal yty dshdy dkals pchchy dal daram dydas saiin daiin dkedar deeodal tchor dal daiin daro teodar dairal
    no written mark before, begins otherwise: 15: okey otey oty karody qokar okal okal otey ofchey shes aiin otal otodal sheky oteeody
    right after a written mark, begins with one of d y s t p: 4 of 18: soefchees sos daiir dar
-   right after a written mark, begins otherwise: 14: okees rkedam ofol opaiin okeey shkeal sher okeeod lkeeol aros chedaiin eeety kedar aiin
+   right after a written mark, begins otherwise: 14: okees rkedam ofol opaiin okeey shkeal sher okeeod lkeeol aros chedaiin chety kedar aiin
    picture f57v_slova_bez_znacky.jpg
 
 2  the row, place by place; the book: 30945 words inside lines, 35075 words, 3380 first words of lines, 750 first words of paragraphs
@@ -40,7 +40,7 @@
    bound at 134.1
       prstenec1: dshdy 123.0 to 130.3, dkals 133.3 to 141.9
       prstenec2: 172 129.8 to 133.0, o 135.2 to 137.3, l 139.2 to 141.9
-      prstenec3: k 124.2 to 128.4, eeety 130.9 to 141.6
+      prstenec3: k 124.2 to 128.4, chety 130.9 to 141.6
       prstenec4: l 127.0 to 129.9, s 135.3 to 139.4
    bound at 219.1
       prstenec1: daram 211.6 to 220.1, qokar 222.3 to 231.4
@@ -58,20 +58,20 @@
 5  count of e in the words of a ring, a bench counted as two, clockwise from the start bar
    prstenec1: saly 0 soeos 1 okees 2 soefchees 5 sos 0 okey 1 defo 1 rkedam 1 ofol 0 sar 0 ddal 0 yty 0 daiir 0 otey 1 dshdy 2 dkals 0 oty 0 pchchy 4 opaiin 0 dal 0 karody 0 okeey 2 daram 0 qokar 0 okal 0 okal 0 shkeal 3 dydas 0 sher 3 saiin 0
       one down 1, one up 5, of 29 steps
-   prstenec3: daiin 0 otey 1 ofchey 3 shes 3 okeeod 2 lkeeol 2 dkedar 1 aros 0 chedaiin 3 eeety 3 deeodal 2 tchor 2 kedar 1 dal 0 daiin 0 aiin 0 otal 0 daro 0
+   prstenec3: daiin 0 otey 1 ofchey 3 shes 3 okeeod 2 lkeeol 2 dkedar 1 aros 0 chedaiin 3 chety 3 deeodal 2 tchor 2 kedar 1 dal 0 daiin 0 aiin 0 otal 0 daro 0
       one down 6, one up 1, of 17 steps
    prstenec4: aiin 0 dar 0 teodar 1 otodal 0 sheky 3 oteeody 2
       one down 2, one up 1, of 5 steps
    ring 3: the run 3 3 2 2 1 0 begins at word 3 and 9 of 18
    picture f57v_prstenec3_dvakrat.jpg
 
-6  words of ring 3 with k or t: otey@321 okeeod@14 lkeeol@39 dkedar@56 eeety@136 tchor@189 kedar@214 otal@273
+6  words of ring 3 with k or t: otey@321 okeeod@14 lkeeol@39 dkedar@56 chety@136 tchor@189 kedar@214 otal@273
    picture f57v_prstenec3_vysoke_znaky.jpg
 
 7  words of rings 1 and 3 with e and with a, by quarter of the row from the start bar
    quarter 1: 13 words; with e 10: soeos okees soefchees okey defo otey ofchey shes okeeod lkeeol; with a 2: saly daiin
    quarter 2: 11 words; with e 4: rkedam otey dkedar chedaiin; with a 7: rkedam sar ddal daiir dkedar aros chedaiin
-   quarter 3: 12 words; with e 4: okeey eeety deeodal kedar; with a 7: dkals opaiin dal karody daram deeodal kedar
+   quarter 3: 12 words; with e 4: okeey chety deeodal kedar; with a 7: dkals opaiin dal karody daram deeodal kedar
    quarter 4: 12 words; with e 2: shkeal sher; with a 11: qokar okal okal shkeal dydas saiin dal daiin aiin otal daro
    with both: 6: rkedam shkeal dkedar chedaiin deeodal kedar
    picture f57v_slova_s_e_a_s_a.jpg
@@ -79,7 +79,7 @@
 8  items with a tall sign, clockwise from the start bar (1 = one loop: k, f; 2 = two loops: t, p)
    prstenec1: okees@347:1 soefchees@3:1 okey@24:1 defo@33:1 f@39:1 rkedam@48:1 ofol@64:1 yty@92:2 otey@117:2 dkals@138:1 oty@146:2 pchchy@152:2 opaiin@170:2 karody@187:1 okeey@206:1 qokar@227:1 okal@236:1 okal@244:1 shkeal@263:1 k@286:1
    prstenec2: k@341:1 f@350:1 t@4:2 k@76:1 f@85:1 t@95:2 k@166:1 p@175:2 t@186:2 k@244:1 p@255:2 t@267:2
-   prstenec3: otey@321:2 ofchey@336:1 okeeod@14:1 lkeeol@39:1 dkedar@56:1 yf@71:1 k@126:1 eeety@136:2 tchor@189:2 kedar@214:1 otal@273:2
+   prstenec3: otey@321:2 ofchey@336:1 okeeod@14:1 lkeeol@39:1 dkedar@56:1 yf@71:1 k@126:1 chety@136:2 tchor@189:2 kedar@214:1 otal@273:2
    prstenec4: f@17:1 k@47:1 t@122:2 teodar@186:2 otodal@213:2 sheky@236:1 oteeody@259:2
    f or p of an item and the nearest ninth sign of the row: the same in 9 of 9: soefchees under f, defo under f, f under f, ofol under f, pchchy under p, opaiin under p, ofchey under f, yf under f, f under f
    picture f57v_smycky_vysokych_znaku.jpg
