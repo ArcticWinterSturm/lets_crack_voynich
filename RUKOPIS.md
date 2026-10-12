@@ -73,10 +73,6 @@ Několik věcí, které jsou na písmu vidět na první pohled:
 - **Řady krátkých čárek** zakončené obloučkem, na konci slov.
 - **Zdobené první řádky odstavců** s protaženými vysokými znaky.
 
-![znak q (tvar podobný čtyřce) na různých místech rukopisu](images/glyphs/eva_q.png)
-
-![řady čárek i na konci slov, výřezy z rukopisu](images/glyphs/eva_i.png)
-
 Jeden řádek rukopisu s písmeny přepisu pod každým znakem:
 
 ![f82r.6, znaky s přepisem](images/paralely/f82r.6_popis.png)
