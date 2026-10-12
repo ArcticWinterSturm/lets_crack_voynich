@@ -1,5 +1,5 @@
-row: o l d r v x k m f 169 t r? 170 171 y c 172
-alone on ring 4: 170 171 aiin ar c d f k l m o r r? s t v x y
+row: o l d r v x k m f 169 t r? 170 171 y e 172
+alone on ring 4: 170 171 aiin ar d e f k l m o r r? s t v x y
 
 15 blocks; signs and lines:
   rary     y o          lines 50, 51
@@ -10,15 +10,15 @@ alone on ring 4: 170 171 aiin ar c d f k l m o r r? s t v x y
   saly     d sh         lines 61, 62
   salf     y f          lines 63, 64
   fary     f y          lines 65, 66
-  qotesy   d s f        lines 67, 68, 69
-  ykaly    c 172        lines 70, 71
-  doly     x            lines 72
-  saiin    o 195 l      lines 73, 74, 75
+  qotesy   d s          lines 67, 68
+  ykaly    f e 172      lines 69, 70, 71
+  doly     x t          lines 72, 73
+  saiin    172 l        lines 74, 75
   qokal    r t          lines 76, 77
-  qolsa    o x f        lines 78, 79, 80
-  raral    d            lines 81
+  qolsa    o x          lines 78, 79
+  raral    f d          lines 80, 81
 
-coverage of the leaf by signs alone on ring 4: as written 51.3%, reduced 58.3% (of the reduced signs, e alone is 35.6%)
+coverage of the leaf by signs alone on ring 4: as written 62.2%, reduced 94.0% (of the reduced signs, e alone is 35.6%)
 
 real leaf, blocks with a setting:
   rary     turn   21.5° (both ways; 6 turns both ways, 20 one way), signs y o
@@ -26,44 +26,48 @@ real leaf, blocks with a setting:
   dary     turn  339.7° (one way; 0 turns both ways, 4 one way), signs f 169
   salf     turn  101.8° (both ways; 2 turns both ways, 16 one way), signs y f
   fary     turn  101.8° (both ways; 2 turns both ways, 16 one way), signs f y
-  qotesy   turn  355.2° (one way; 0 turns both ways, 36 one way), signs d s f
-  ykaly    turn   31.6° (one way; 0 turns both ways, 4 one way), signs c 172
-  saiin    turn  121.0° (both ways; 2 turns both ways, 28 one way), signs o 195 l
+  qotesy   turn    8.8° (one way; 0 turns both ways, 12 one way), signs d s
+  ykaly    turn   18.4° (one way; 0 turns both ways, 16 one way), signs f e 172
+  doly     turn   38.7° (both ways; 6 turns both ways, 12 one way), signs x t
+  saiin    turn    3.0° (one way; 0 turns both ways, 20 one way), signs 172 l
   qokal    turn   25.7° (one way; 0 turns both ways, 12 one way), signs r t
-  qolsa    turn   34.4° (both ways; 6 turns both ways, 40 one way), signs o x f
+  qolsa    turn   34.4° (both ways; 6 turns both ways, 16 one way), signs o x
+  raral    turn  355.2° (one way; 0 turns both ways, 12 one way), signs f d
 
-real: 10 blocks read, 623 row signs out; index of coincidence 0.0681; unwritten signs 46.2%; column word found in 1 blocks
-  most common out: y 71, 171 61, x 51, 172 49, t 44, v 44
-  dealt as high, index: 94.0%
-  dealt as high, unwritten: 89.0%
-  dealt as high, column: 21.0%
+real: 12 blocks read, 1040 row signs out; index of coincidence 0.0848; unwritten signs 44.4%; column word found in 1 blocks
+  most common out: y 179, 171 103, r? 97, e 81, 172 76, x 75
+  dealt as high, index: 14.5%
+  dealt as high, unwritten: 53.5%
+  dealt as high, column: 35.5%
 
-planted leaf: 10 blocks read, 460 row signs out; index of coincidence 0.0938; unwritten signs 62.4%; column word found in 0 blocks
-  most common out: 169 88, 170 54, 171 50, k 42, m 39, c 33
-  dealt as high, index: 0.0%
+planted leaf: 12 blocks read, 485 row signs out; index of coincidence 0.0875; unwritten signs 54.2%; column word found in 1 blocks
+  most common out: 169 97, 170 53, 171 41, k 37, m 30, e 30
+  dealt as high, index: 5.0%
 
 what comes out, block by block (row signs read from the lines; '.' is a sign without a place):
-  rary     50   170 t y l 170 l y 170 l l 170 170 l l o y x 170 y x 170 o
-  rary     51   o x l y x 170 y x y x 170 l y x 170 l y x y x 170 l y x 170
-  qor      54   y x y 170 l y x y 170 l y x y 170 l y x x l y x y 170 l y x 170 l x y 170 l
-  qor      55   l x y 170 l y x l y x y 170 l x y 170 l y x l 170 l x l l y m y l t
-  qor      56   170 y x y x t y 170 t
-  dary     57   r? m 169 r? x m c 171 m x r? m 171 m x r? m 171 r? m 169 r x x 171 m x t m 171 r? x
-  dary     58   x m c x x x 171 r? 171 r? m 171 r? 171 x m r? r? x x m 171 r? x r? r? 171 m c
-  salf     63   y 171 y 171 d y 171 v t f 171 l r? 171 l 171 v y t 172 v t 172 t r? 171 t r? 171 y r?
-  salf     64   t d 172 171 d t r? 171 t 172 d 172 t 172 d 171 d d 171 v 171 v
-  fary     65   t 171 v t 172 171 d r? t 172 d 171 t 172 v r? t 172 y t r? 171 v 172 v 172
-  fary     66   171 v d 171 t 172 t t 172 171 d 171 v c
-  qotesy   67   r? t f y r? t o t r? t o t 172 t f y t 172 f y y 171 f t f y f y f y f f
-  qotesy   68   170 f t o f x f x f f t o t f y f f y f f f t o f y f t d
-  qotesy   69   171 t t t 172 f y t 172 y t o 172 172 y t 172 y f f y t 172 170 t o y
-  ykaly    70   v 172 171 v m 172 171 v 171 v m 172 171 v 171 v m o v 171 v 172 m 172 m m 171 v 171 v
-  ykaly    71   d y 172 m m 172 171 v v 171 v 171 172 m 172 m 172 171 v 172 171 v m 172 171 v
-  saiin    73   r o 171 o k o 171 o k o k o k r k 171 r r 171 o k k r o 171 o f
-  saiin    74   r 171 170 171 r o k 171 r o k o r k o k 171 r k o 171 r o k r 171 170 o k
-  saiin    75   k o o f o k o 171 r k o d o k c k r o k r k k o k r k r f o k
-  qokal    76   r? c k c d d c x d k d c x d d d c d c d d
-  qokal    77   c x d 171 c k x c k c x c x d d x d c d c d c x d k d
-  qolsa    78   y 172 169 170 172 f f y v f y v y v m 172 f y 172 f f 172 y 170
-  qolsa    79   172 f 172 v v f y 170 172 m y v l y v m 172 y v 172 v y v l y v
-  qolsa    80   y 170 v 172 v 172 f v 169 170 y v v v f m 172 f 172 m 172 f y m c
+  rary     50   170 t y l y y 170 l y y y y 170 l y y y y y y y l y y 170 170 l l y y y o y y y x y y 170 y x y 170 o
+  rary     51   o y y y x y l y x y y 170 y x y x y 170 l y x y y 170 l y x y x y 170 l y x y y 170
+  qor      54   y x y y y 170 l y x y y 170 l y x y y 170 l y x y y y x l y x y y y 170 l y x y 170 l x y 170 l
+  qor      55   l x y y y 170 l y y y y x y y l y x y y 170 l y y y x y y 170 l y x y y l 170 l x l y y y l y y m y l t
+  qor      56   170 y y y y x y x t y y y y 170 t
+  dary     57   r? m f 169 f f f r? x m e 171 m x r? m 171 f m x r? m 171 f f r? m 169 r x x r? 171 m x t m 171 r? x
+  dary     58   x f f m e x x x 171 r? f f 171 r? m 171 r? f f f 171 x f f m r? r? x x m 171 f f r? f f x r? r? 171 m e
+  salf     63   y 171 171 171 y 171 171 171 d y 171 e t f 171 l r? 171 l 171 v y 171 171 171 t 172 e 171 171 171 t 172 t r? 171 t r? 171 y r?
+  salf     64   t 171 171 171 171 171 d 172 171 171 171 171 d t r? 171 t 172 171 171 171 d 171 171 172 171 171 171 t 172 d 171 171 171 171 d d 171 v 171 171 171 171 v 171 171 171
+  fary     65   t 171 v 171 171 171 t 172 171 d r? 171 171 171 t 172 d 171 171 171 171 t 172 171 171 v r? t 172 y 171 171 t r? 171 171 171 171 v 172 v 172
+  fary     66   171 171 171 v 171 171 171 d 171 171 171 t 172 t 171 171 171 t 172 171 d 171 v 171 171 171 e
+  qotesy   67   171 170 170 170 170 t 172 170 171 170 170 r 170 170 170 171 170 r 170 d 170 170 t 172 170 d t 172 172 172 r? 170 t 172 170 170 170 t 172 170 170 170 t 172 t r?
+  qotesy   68   e r? 170 r t f t f t t 170 r 170 170 170 170 t 172 t r? 172 t r? t 170 r r? 170 170 172 t 170 v
+  ykaly    69   l y y y v r? l v l x v y y y y v l v l r? 170 l v y y 172 x l
+  ykaly    70   l r? y y y l v y r? l y y r? l v y r? l y y y r? l y y y v y y e l y y r? l y y y x y y x v y r? l r? l
+  ykaly    71   k 170 y y y x v y y y r? l y y y l y y r? l r? y y x v y r? l y y r? l v y y y r? l
+  doly     72   r o o o e x o x o o e x x f o o o e x o o o o o x o x o 169 169 e 169 o o o e x o o o f o o x o o o f o x o o o x
+  doly     73   x o o o o o e o x o o o e o x o 169 o f x o o o f o o e x o o o x e o o o o 169 o o o f x o o o o e o t
+  saiin    74   e 169 m r? r? r? 169 e r? e r? r? r? 169 e r? e r? r? r? r? r? e e r? d r? r? r? 169 e d r? r? r? r? 169 e r? l e 169 m r? e
+  saiin    75   e r? r? r? r? r? r? r? r? r r? e r? r? 169 e d r? r? r? r? y r? d 169 l r? e r? e r? e d e r? r? r? d e r? r? r? r? e r? e r r? d
+  qokal    76   r? e e e e k e e d e e d e x e d k e e e d e x d e e e d e d e d e d e e d
+  qokal    77   e x e d 171 e k x e e k e x e e e e x d d x e e d e e e d e e e e d e x d k d
+  qolsa    78   y 172 169 170 172 172 172 172 172 f f 172 172 172 y v f 172 172 172 y v 172 172 172 172 y v 172 172 172 m 172 f y 172 f f 172 y 170
+  qolsa    79   172 172 172 172 f 172 v 172 172 v f y 170 172 m 172 172 172 y v l 172 172 172 y v m 172 y v 172 v 172 172 172 y v 172 l 172 172 y v
+  raral    80   f x t t t y t 171 t t o y d x t t t t f y t t t 171 t y o 172 t t o t 172 t o f 172 f
+  raral    81   o t t t y o 172 t t f y t t t 171 y t t t 172 y t t t 172 t f

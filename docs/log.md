@@ -4894,3 +4894,27 @@ RemoteFox: stránka Vlastnosti šifry (`SIFRA.md`) je zastaralá, přepsat hlavn
 - tabulka klíčů: řádek o kole přepsaný (vyloučené jsou způsoby obsluhy, ne kolo), nové řádky pokus 23, znak na okraji, natočení vnitřního kola; Jednotka: rodina `a` (P52), lavice, znaky, které znaky nejsou (P50, P51); Stav: řádek I90; Vyloučené: písmeno za znak přes řadu, dva řádky bloku, páry jako záměna; „Co šifra ještě být může“: rámec teorie RemoteFox nahoře, stroje před kolem pod vlastním nadpisem; „Kde testy nevidí“: inverze, natočení pod 10 až 20 % slov, ruka 1, přiřazení znaků k řádkům f66r
 - kotvy `#provedeni`, `#popisky`, `#co-je-jako-sifra-vyloucene`, `#co-sifra-jeste-byt-muze` zůstaly; čísla opsaná ze stránek analýzy kola, teorie a abecedy
 - → bez řádku FAKTA; `docs/gramatika/KATALOG.md` (rozdělaný jinou relací) nedotčen
+
+## 12. 10. 2026, noc (voynich, relace nad stránkami `remotefox_*.md`)
+
+RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě není; to už neplatí. Opraveno všude, kde to stálo, a pokus 28, který na tom měl závěr, je přepočítaný.
+
+### Pokus 28 znovu: list f66r přes řadu a čtvrtý prstenec se sníženou abecedou (`f66r_reduced_alphabet.py`, `data/f66r_reduced_alphabet_run.txt`)
+- změny ve skriptu: `c` už není mezi znaky, kterými kniha nepíše; bloky celé z přepisu RemoteFox z papíru přes `f57v_aligned_pair.blocks()` (dřív třináct řádků z přepisu a zbytek podle projektu; s celým přepisem se znaky od řádku 67 posouvaly o jeden, protože znak bez řádku šel jako řádek); znak sloupce `c` čten `e`, 195 čten 172; `p` řádku čteno jako `f` i při čtení přes kolo
+- pokrytí čtvrtým prstencem: jak je psán 62,2 %, po snížení 94,0 % (dřív 51,3 % a 58,3 %); `e` je 35,6 % znaků; bez místa `q` 44, `al` 32, holé `a` 7, `am` 2 z 1 409
+- natočení má 12 bloků z 15 (oběma směry `rary`, `qor`, `salf`, `fary`, `doly`, `qolsa`); 1 040 znaků výstupu
+- jedna abeceda: index 0,0848, rozdané stejně nebo víc 14,5 %; zasazený list 0,0875, rozdané 5,0 % (dřív 0 %)
+- inverze 44,4 %, rozdané 53,5 %; slovo sloupce 1 blok z 12, rozdané 35,5 %
+- → čtení znak za znak nevychází ani s 94 % pokrytím; kontrola je na hraně, „jedna abeceda: ne“ je slabé; bez řádku FAKTA
+
+### Sousední položky kola jako šev, přepočet s dnešním čtením (`f57v_seam_on_wheel.py`, `data/f57v_seam_on_wheel_run.txt`)
+- po směru hodin 13 silných a 11 proti z 97 dvojic (dřív z 93), proti směru 6 a 25, po paprsku ven 4 a 23, dovnitř 3 a 20; ruka 1 po směru 8 a 11 (dřív 7 a 7), proti směru 2 a 20
+- dvojici na kole má 54,0 % švů textu (dřív 53,9 %); po `y` 59,1 %, po `l` 56,7 %
+- → závěr se nemění; bez řádku FAKTA
+
+### Stránky (nic se neměřilo)
+- `remotefox_analyza_kola.md`: zelený rámeček u řady (čtyři znaky z pěti), střídání začátku a konce 8 z 10, tabulka listu f66r má u řádku 21 `e`, pryč poznámky „do 11. 10. čtené `c`“
+- `remotefox_analyza_spojeni_dokumentu.md`: `e` místo `c` u šestnáctého místa řady, znaku čtvrtého prstence a znaku 22 sloupce ve všech tabulkách a výčtech; věty, které stály na starém čtení (pokusy 17, 18, 19, 24, 25, 26, 27, teorie 4); samostatné znaky kola 72 % znaků textu; řádek teorie 4 pro `qotesy` z dnešního výpisu `f66r_column_words_run.txt`
+- `remotefox_abeceda.md`: oddíl `e` a rámeček o lavicích podle pokusu 28; pryč „do té doby čtené `c`“
+- otevřené: skripty pokusu 22 čtou přepis přes `his_lines()` a s celým přepisem by posunuly znaky (zapsáno v `TODO.md`)
+

@@ -27,32 +27,32 @@ Kolik dvojic sousedních položek je šev aspoň 2,0krát častější než náh
 
 | text | podoba | po obvodu po směru hodin | po obvodu proti směru | po paprsku ven | po paprsku dovnitř |
 |---|---|---|---|---|---|
-| podoba B | written | 13 silných, 11 proti, z 93 | 6 silných, 24 proti, z 97 | 4 silných, 23 proti, z 65 | 3 silných, 20 proti, z 63 |
-| podoba B | clean | 13 silných, 11 proti, z 93 | 6 silných, 24 proti, z 97 | 4 silných, 23 proti, z 65 | 3 silných, 20 proti, z 63 |
-| podoba B | careful | 13 silných, 15 proti, z 94 | 10 silných, 30 proti, z 102 | 6 silných, 27 proti, z 67 | 6 silných, 22 proti, z 66 |
-| podoba B | loose | 15 silných, 13 proti, z 96 | 10 silných, 29 proti, z 101 | 5 silných, 25 proti, z 68 | 7 silných, 18 proti, z 67 |
-| podoba B | standing | 14 silných, 11 proti, z 96 | 12 silných, 28 proti, z 102 | 5 silných, 24 proti, z 68 | 7 silných, 21 proti, z 67 |
-| podoba B | bucket | 14 silných, 9 proti, z 96 | 12 silných, 22 proti, z 98 | 5 silných, 22 proti, z 67 | 7 silných, 20 proti, z 66 |
-| ruka 1 | written | 7 silných, 7 proti, z 83 | 2 silných, 20 proti, z 92 | 2 silných, 17 proti, z 63 | 3 silných, 17 proti, z 56 |
-| ruka 1 | clean | 7 silných, 7 proti, z 79 | 2 silných, 18 proti, z 92 | 2 silných, 17 proti, z 61 | 3 silných, 16 proti, z 54 |
-| ruka 1 | careful | 12 silných, 8 proti, z 87 | 6 silných, 23 proti, z 96 | 2 silných, 17 proti, z 64 | 4 silných, 19 proti, z 60 |
-| ruka 1 | loose | 14 silných, 7 proti, z 86 | 10 silných, 20 proti, z 96 | 3 silných, 14 proti, z 64 | 5 silných, 16 proti, z 60 |
-| ruka 1 | standing | 12 silných, 7 proti, z 87 | 6 silných, 21 proti, z 95 | 3 silných, 15 proti, z 63 | 4 silných, 16 proti, z 60 |
-| ruka 1 | bucket | 10 silných, 7 proti, z 80 | 6 silných, 14 proti, z 92 | 3 silných, 13 proti, z 62 | 3 silných, 14 proti, z 59 |
+| podoba B | written | 13 silných, 11 proti, z 97 | 6 silných, 25 proti, z 98 | 4 silných, 23 proti, z 68 | 3 silných, 20 proti, z 65 |
+| podoba B | clean | 13 silných, 11 proti, z 97 | 6 silných, 25 proti, z 98 | 4 silných, 23 proti, z 68 | 3 silných, 20 proti, z 65 |
+| podoba B | careful | 13 silných, 15 proti, z 98 | 10 silných, 31 proti, z 103 | 6 silných, 29 proti, z 73 | 6 silných, 22 proti, z 71 |
+| podoba B | loose | 16 silných, 13 proti, z 101 | 10 silných, 30 proti, z 106 | 7 silných, 27 proti, z 74 | 9 silných, 19 proti, z 72 |
+| podoba B | standing | 14 silných, 11 proti, z 100 | 12 silných, 33 proti, z 107 | 7 silných, 25 proti, z 74 | 9 silných, 22 proti, z 72 |
+| podoba B | bucket | 14 silných, 9 proti, z 100 | 12 silných, 27 proti, z 103 | 7 silných, 23 proti, z 72 | 9 silných, 21 proti, z 71 |
+| ruka 1 | written | 8 silných, 11 proti, z 84 | 2 silných, 20 proti, z 92 | 2 silných, 17 proti, z 63 | 3 silných, 18 proti, z 56 |
+| ruka 1 | clean | 8 silných, 11 proti, z 84 | 2 silných, 18 proti, z 92 | 3 silných, 17 proti, z 63 | 4 silných, 17 proti, z 56 |
+| ruka 1 | careful | 12 silných, 12 proti, z 92 | 6 silných, 23 proti, z 96 | 2 silných, 17 proti, z 69 | 4 silných, 20 proti, z 62 |
+| ruka 1 | loose | 14 silných, 11 proti, z 91 | 10 silných, 20 proti, z 100 | 3 silných, 17 proti, z 70 | 7 silných, 17 proti, z 64 |
+| ruka 1 | standing | 12 silných, 11 proti, z 92 | 6 silných, 21 proti, z 95 | 4 silných, 18 proti, z 69 | 5 silných, 17 proti, z 62 |
+| ruka 1 | bucket | 10 silných, 11 proti, z 84 | 6 silných, 14 proti, z 92 | 4 silných, 16 proti, z 68 | 4 silných, 15 proti, z 61 |
 
 ### Kolo čtené jako tabulka: co přijde po čem
 
 | konec | na kole začíná další položka na | v textu začíná další slovo na (podíl, %) | švů textu s tím koncem, jejichž dvojice na kole stojí |
 |---|---|---|---|
-| `y` | `d` 6×, `c` 4×, `s` 2×, `o` 2×, `x` 2×, `p` 1×, `a` 1×, `v` 1×, `sh` 1×, `ch` 1×, `l` 1×, `t` 1× | `q` 32, `o` 20, `ch` 11, `l` 8, `d` 7, `sh` 5 | 59,0 % |
+| `y` | `d` 6×, `e` 4×, `s` 2×, `o` 2×, `x` 2×, `p` 1×, `a` 1×, `v` 1×, `sh` 1×, `ch` 1×, `l` 1×, `t` 1× | `q` 32, `o` 20, `ch` 11, `l` 8, `d` 7, `sh` 5 | 59,1 % |
 | `n` | `d` 2×, `o` 2×, `v` 1×, `k` 1×, `a` 1× | `o` 34, `ch` 27, `sh` 14, `q` 7, `a` 6, `y` 5 | 43,6 % |
 | `r` | `o` 7×, `v` 4×, `d` 2×, `y` 2×, `s` 1×, `sh` 1×, `m` 1×, `t` 1× | `o` 30, `a` 24, `ch` 17, `sh` 13, `q` 5, `y` 4 | 48,9 % |
-| `l` | `d` 8×, `o` 3×, `s` 2×, `k` 2×, `sh` 2×, `r` 2×, `g` 1×, `y` 1×, `v` 1× | `o` 21, `ch` 20, `sh` 14, `k` 10, `q` 9, `d` 7 | 56,8 % |
+| `l` | `d` 8×, `o` 3×, `s` 2×, `k` 2×, `sh` 2×, `r` 2×, `m` 1×, `y` 1×, `v` 1× | `o` 21, `ch` 20, `sh` 14, `k` 10, `q` 9, `d` 7 | 56,7 % |
 | `o` | `l` 6×, `d` 2×, `r` 2×, `v` 2×, `f` 1×, `k` 1×, `t` 1× | `l` 31, `r` 10, `d` 9, `q` 8, `o` 8, `k` 8 | 61,0 % |
 | `s` | `o` 5×, `y` 3×, `l` 2×, `v` 1×, `a` 1×, `s` 1×, `d` 1× | `a` 43, `o` 24, `ch` 11, `sh` 8, `q` 4, `y` 3 | 75,4 % |
 | `d` | `r` 4×, `o` 2×, `s` 1×, `l` 1×, `y` 1× | `q` 25, `o` 21, `ch` 11, `a` 10, `l` 9, `y` 9 | 41,8 % |
 
-Ze všech 20606 švů textu má dvojici na kole 11115, tedy 53,9 %.
+Ze všech 20606 švů textu má dvojici na kole 11127, tedy 54,0 %.
 
 | začátek | slov textu jím začíná | položek kola jím začíná |
 |---|---|---|

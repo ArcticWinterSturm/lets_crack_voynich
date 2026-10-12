@@ -2,20 +2,22 @@
 Does the leaf f66r read through the two wheels of f57v once the alphabet is reduced? (the chapter "Kolo je
 dešifrovací pomůcka" of remotefox_analyza_spojeni_dokumentu.md, trial 28)
 
-Trials 2 to 4, 22 and 24 read the leaf sign by sign through the row and ring 4 and died on one thing: 40 % of
-the signs of the leaf (e, ch, sh, q, the strokes, n) stand on neither ring of signs. The red box on the wheel
-page (11. 10. 2026) says the bench is two e joined by a bar and cth is e-t-e, and RemoteFox reads the family
-of a (aiin, ar, air ...) as one sign. With that alphabet nearly every sign of the leaf has a place on ring 4,
-and the old reading can be tried again.
+Trials 2 to 4, 22 and 24 read the leaf sign by sign through the row and ring 4 and died on one thing: a
+large part of the signs of the leaf (ch, sh, q, the strokes, n) stand on neither ring of signs. The red box
+on the alphabet page (11. 10. 2026) says the bench is two e joined by a bar and cth is e-t-e, RemoteFox reads
+the family of a (aiin, ar, air ...) as one sign, and the sign of the sixteenth place of the row and of ring 4
+that the transliteration writes c is e. With that alphabet nearly every sign of the leaf has a place on
+ring 4, and the old reading can be tried again.
 
 Alphabet  ch and sh become e e (the hook of sh is dropped, said so), cth ckh cph cfh become e t e, e k e,
           e p e, e f e; a with its strokes and closing sign is one sign, read as aiin (closing n) or ar
           (closing r) because those two stand on ring 4 as items; al and am stay as they are; p is read
-          as f (one place of the row), q stays q. e alone is kept as a sign and counted as missing.
-Blocks    A block is a word of the first column with the signs beside it and the lines of those signs.
-          Lines 61 to 66 go by the reading of RemoteFox (saly with d and sh, salf with y and f; trial 24),
-          the rest by the project's pairing of signs and lines. The first thirteen lines are from his
-          transcript (papir_prepis.txt, not in the repository), the rest as the project reads the leaf.
+          as f (one place of the row), q stays q. e is a sign of its own; ring 4 has it once.
+Blocks    A block is a word of the first column with the signs beside it and the lines of those signs, all
+          from the transcript RemoteFox made from paper (papir_prepis.txt in the root): words, signs,
+          lines and which sign goes with which line. A sign of the column with no line beside it (the o
+          under fary and under doly) is left out of the setting. The sign he writes c is read e, as on the
+          wheel, and 195 is read 172, as he reads it.
 Setting   The inner wheel (rings 3 and 4 as one piece) is turned so that one sign of the block, found alone
           on ring 4, stands under another sign of the block in the row. A turn where this holds both ways
           at once (A of ring 4 under B of the row and B of ring 4 under A of the row, as y and o do at
@@ -25,8 +27,8 @@ Reading   Every sign of a line that stands alone on ring 4 is replaced by the si
           first place clockwise from the first o of ring 4 (trial 22, "first"); signs without a place on
           ring 4 are skipped.
 Measures  (1) One alphabet: the index of coincidence of all signs of the row that come out of all blocks.
-          (2) The inverse: the share of those signs that the book does not write (v, x, c, the numbered
-          signs, the doubted r of the twelfth place). (3) The column word: the word of the block written
+          (2) The inverse: the share of those signs that the book does not write (v, x, the numbered signs, the
+          doubted r of the twelfth place). (3) The column word: the word of the block written
           through the wheels at its setting (row to ring 4) found as a run of signs in a line of the block,
           and the word found among the row signs read from its lines.
 Null      The lists of signs dealt among the blocks anew, DEALS times; the share of deals with a value at
@@ -53,7 +55,6 @@ import f57v_turntable as turntable
 import f57v_virtual_wheel as virtual
 import theory_page_figures as figures
 import f66r_setting_by_sign as setting22
-import f66r_line_decoding as decoding
 import f66r_ring_stretch_of_line as stretch
 from lines import GLYPHS
 from collections import Counter
@@ -61,8 +62,9 @@ from collections import Counter
 BENCH = {"ch": ("e", "e"), "sh": ("e", "e"), "cth": ("e", "t", "e"), "ckh": ("e", "k", "e"), "cph": ("e", "p", "e"), "cfh": ("e", "f", "e")}
 A_SIGN = re.compile(r"ai*[nrlm]")
 A_READ = {"n": "aiin", "r": "ar", "l": "al", "m": "am"}
-UNWRITTEN = {"v", "x", "c", "169", "170", "171", "172", "r?"}
-HIS_BLOCKS = {"saly": (61, 62), "salf": (63, 64), "fary": (65, 66)}
+UNWRITTEN = {"v", "x", "169", "170", "171", "172", "r?"}
+COLUMN_READ = {"c": "e", "195": "172"}
+FIRST_LINE = 50
 WITHIN = 3.0
 DEALS = 200
 SEED = 20261011
@@ -111,30 +113,21 @@ def main() -> None:
 
 def blocks_of_leaf() -> list[tuple[str, list[str], list[tuple[str, list[tuple[str, ...]]]]]]:
     """
-    Word of the column, its signs, and its lines as (line number, words as reduced units).
+    Word of the column, the signs of its lines, and its lines as (line number, words as reduced units).
     """
-    his = {str(50 + at): (sign, words) for at, (sign, words) in enumerate(stretch.his_lines())}
-    found = []
-    for block in decoding.blocks_of_leaf():
-        lines = []
-        for line in block.lines:
-            if not line.locus:
+    blocks = []
+    number = FIRST_LINE
+    for word, signs, lines in aligned.blocks():
+        kept = []
+        for sign, words in zip(signs, lines):
+            if not words:
                 continue
 
-            number = line.locus.split(".")[-1]
-            sign, words = his.get(number, (line.sign, ["".join(glyphs) for glyphs in line.written]))
-            RAW[number] = words
-            lines.append((number, sign, [reduced(word) for word in words]))
-        found.append((block.word, lines))
-
-    numbered = {number: (sign, words) for _, lines in found for number, sign, words in lines}
-    blocks = []
-    for word, lines in found:
-        wanted = HIS_BLOCKS.get(word)
-        numbers = [str(n) for n in range(wanted[0], wanted[1] + 1)] if wanted else [number for number, _, _ in lines if int(number) < 61 or int(number) > 66]
-        signs = [aligned.place_of(numbered[number][0]) for number in numbers]
-        blocks.append((word, signs, [(number, numbered[number][1]) for number in numbers]))
-    return [block for block in blocks if block[2]]
+            RAW[str(number)] = words
+            kept.append((aligned.place_of(COLUMN_READ.get(sign, sign)), str(number), [tuple(aligned.place_of(glyph) for glyph in reduced(text)) for text in words]))
+            number += 1
+        blocks.append((word, [sign for sign, _, _ in kept], [(line, words) for _, line, words in kept]))
+    return blocks
 
 
 def reduced(word: str) -> tuple[str, ...]:
