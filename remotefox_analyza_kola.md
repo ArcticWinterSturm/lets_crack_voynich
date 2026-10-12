@@ -1296,25 +1296,9 @@ Co z toho plyne:
 - **Rozhraní kol je řada a třetí prstenec.** Leží hned vedle sebe přes řez. Točením se mění jen to, které slovo nebo která dvojice značek třetího prstence stojí pod kterým znakem řady.
 - **Co stojí nad čím uvnitř jednoho kola, se točením nemění.** Vnitřní kolo je pevná tabulka: položka čtvrtého prstence a to, co nad ní má třetí. Celá je na pracovní stránce u [pokusu 20](remotefox_analyza_spojeni_dokumentu.md#pokus-20-dve-kola-po-dvou-pasech).
 
-Co je zkoušené:
+#### Začíná se zespodu: vnitřním kolem se točí, na vnějším se čte, a proto je řada čtyřikrát
 
-- **Vnitřní kolo otáčené vcelku dokola,** a u každé polohy počet položek, které stojí na jednom paprsku proti stejné položce vnějšího kola. Nakreslená poloha jich má pět, obvyklá tři, nejlepší osm. Žádná poloha nevyskočí.
-- **Meze.** Je to pohled bez zasazené kontroly a počítá jen stejné proti stejnému; u dvou abeced, z nichž jedna je přeházená, to nemusí být to pravé. Že kruhy v kresbě jsou kola pomůcky, je čtení kresby.
-
-**Co k tomu přidal pokus 27** (11. 10. 2026; [pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit), hypotéza 12 a postup 4):
-
-- **Dvě polohy vnitřního kola o čtvrt řady od sebe.** Zobáček, kterým třetí prstenec končí, pod znakem 169 nahoře (64°, z [pokusu 15](remotefox_analyza_spojeni_dokumentu.md#pokus-15-druha-poloha-tretiho-prstence)) a pod znakem 169 vpravo (157°). Při první stojí na paprscích znaku 171 pod sebou slova s opačným vysokým znakem (`okey` nad `otey`, `otey` nad `dkedar`, `okeey` nad `eeety`), při druhé se stejným (`otey` nad `otey`, `okeey` nad `lkeeol`).
-- **Při 157° leží začátek třetího prstence pod svým dvojčetem v prvním** (`daiin otey` pod `daiir otey`) a značky pod značkami. Čára začátku vnitřního kola pak stojí u skupiny `s y` prvního prstence (šikmý tah třetího prstence pod jejím `s`, `y` je o dva stupně dál), a řádek f66r.50 má na okraji `y`. Po paprscích té polohy nese řádek na svém místě tři celá slova z devíti, první tři; šesté a sedmé slovo (`shddy`, `ypches`) se drží třetího místa od čáry, kde nad `ofchey` stojí `dshdy`.
-- **Počtem žádná poloha nevyskočí ani tentokrát.** Čtyři agenti otáčeli vnitřním kolem každý se svou tabulkou (znak řádku, šev, slova s `e` nad slovy s `a`, konce slov) a nejlepší poloha nebyla nikdy lepší než u kola s položkami rozdanými znovu. Navržené polohy (nakreslená, 64°, 107,8° a 157°) se navzájem vylučují. Přepočet: s položkami třetího prstence rozdanými znovu vyjde „opačný znak a o čtvrt řady dál stejný“ na některém znaku řady ve 31 rozdáních z 300.
-- **Znak na okraji listu jako místo jde bez otáčení:** u 7 řádků f66r (57, 58, 67, 69, 75, 76, 79) stojí slovo řádku na kole, jak je nakreslené, pod některou kopií svého znaku. Bloky tedy nečtou kolo v jednom nastavení: `rary` chce vnitřní kolo o 157°, `dary`, `qotesy` a `ykaly` ho čtou nakreslené.
-
-Podrobně: pokusy 18 až 20 na [pracovní stránce](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit).
-
-**Soubory:** `scripts/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`, `scripts/f57v_empty_bands.py`, `data/f57v_empty_bands_run.txt`, `scripts/f57v_empty_bands_figure.py`
-
-### Začíná se zespodu: vnitřním kolem se točí, na vnějším se čte, a proto je řada čtyřikrát
-
-> !! **RemoteFox (11. 10. 2026), jak to myslí.** Že je kolo dvě kola po dvou pásech, bere jako dané ([Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)). Co k tomu došlo: **začíná se zespodu.** Vnitřní kolo (prstence 3 a 4, spojené) je to, čím se točí a kde se začíná: nastaví se, otočí se jím, a podle toho, kam dojede, se čte na vnějším kole (prstenec 1 a řada), tedy pokaždé v jiné čtvrtině. **Řada je na kole 2 čtyřikrát proto, aby řada vnitřního kola měla s čím lícovat, ať se skončí kdekoli.** Co se mezi čtvrtinami liší, je text prvního prstence; to je to, co se po otočení čte.
+> !! **RemoteFox (11. 10. 2026), jak to myslí.** Že je kolo dvě kola po dvou pásech, bere jako dané. Co k tomu došlo: **začíná se zespodu.** Vnitřní kolo (prstence 3 a 4, spojené) je to, čím se točí a kde se začíná: nastaví se, otočí se jím, a podle toho, kam dojede, se čte na vnějším kole (prstenec 1 a řada), tedy pokaždé v jiné čtvrtině. **Řada je na kole 2 čtyřikrát proto, aby řada vnitřního kola měla s čím lícovat, ať se skončí kdekoli.** Co se mezi čtvrtinami liší, je text prvního prstence; to je to, co se po otočení čte.
 >
 > Jeho slovy: „Spodek, kruh 4, je to, co se otáčí a kde se začíná (nevím, jestli u šifrování, nebo dešifrování). Proto je tam jednou a kruh 2 je tam 4×.“ „Je to kruh, proto se s tím točí nebo hraje hra. Jinak by to byla tabulka jak na protější straně. Tabulky očividně znají.“ „Otáčí se imho třetí a čtvrtej.“ A k tomu, že jsem to napsala jako hypotézu, co se otáčí: „Chtěl jsem říct, že je to prokázáno, a že co mi došlo je, že se asi začíná zezdola: kolo 3/4 jsou spojené a točí se jimi, začíná se dole a rotuje se tím spodním kolem, proto končíš v různých kvadrantech kola 1/2, a proto je na kole 2 čtyřikrát opakovaná abeceda, aby to mělo na co matchnout.“
 
@@ -1330,7 +1314,23 @@ Co k tomu na stránkách už stojí (nic z toho není nové měření):
 - **Žádný ze čtyř postupů [pokusu 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit) neuměl říct, proč je řada čtyřikrát.** Tohle čtení to říká.
 - **Čára začátku čtvrtým prstencem nakreslená nejde.** Je vedená přes první prstenec, řadu a třetí prstenec ([Čtyři čtvrtiny a čára na začátku](#ctyri-ctvrtiny-a-cara-na-zacatku)). Čtvrtý prstenec má u toho místa `o` (před čárou) a hned za ním zobáček `v`.
 - **Znaky bloku na listu f66r možná říkají polohu čtvrtého prstence proti řadě.** Při otočení o 107,8° stojí `y` čtvrtého prstence pod `o` řady a zároveň `o` pod `y`; stejně to vyjde u všech šesti bloků, kde to jde zkusit ([pokus 24](remotefox_analyza_spojeni_dokumentu.md#pokus-24-dva-radky-bloku-jako-tentyz-text-pres-dve-nastaveni-dvou-kol)).
-- **Je to vnitřní kolo z hypotézy o dvou kolech** ([Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)): třetí a čtvrtý prstenec drží pohromadě a točí se proti prvnímu prstenci a řadě. Tak už otáčely pokusy 15, 20, 24 a 27, a polohy, které z nich vyšly (64°, 107,8° a 157°), jsou polohy právě téhle dvojice. Nové je, že se začíná u čtvrtého prstence a že řada je čtyřikrát kvůli němu. Jestli se s nimi točí i střed, hypotéza neříká.
+- **Vnitřním kolem vcelku už otáčely pokusy 15, 20, 24 a 27,** a polohy, které z nich vyšly (64°, 107,8° a 157°), jsou polohy právě téhle dvojice. Nové je, že se začíná u čtvrtého prstence a že řada je čtyřikrát kvůli němu. Jestli se s nimi točí i střed, hypotéza neříká.
+
+Co je zkoušené:
+
+- **Vnitřní kolo otáčené vcelku dokola,** a u každé polohy počet položek, které stojí na jednom paprsku proti stejné položce vnějšího kola. Nakreslená poloha jich má pět, obvyklá tři, nejlepší osm. Žádná poloha nevyskočí.
+- **Meze.** Je to pohled bez zasazené kontroly a počítá jen stejné proti stejnému; u dvou abeced, z nichž jedna je přeházená, to nemusí být to pravé. Že kruhy v kresbě jsou kola pomůcky, je čtení kresby.
+
+**Co k tomu přidal pokus 27** (11. 10. 2026; [pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit), hypotéza 12 a postup 4):
+
+- **Dvě polohy vnitřního kola o čtvrt řady od sebe.** Zobáček, kterým třetí prstenec končí, pod znakem 169 nahoře (64°, z [pokusu 15](remotefox_analyza_spojeni_dokumentu.md#pokus-15-druha-poloha-tretiho-prstence)) a pod znakem 169 vpravo (157°). Při první stojí na paprscích znaku 171 pod sebou slova s opačným vysokým znakem (`okey` nad `otey`, `otey` nad `dkedar`, `okeey` nad `eeety`), při druhé se stejným (`otey` nad `otey`, `okeey` nad `lkeeol`).
+- **Při 157° leží začátek třetího prstence pod svým dvojčetem v prvním** (`daiin otey` pod `daiir otey`) a značky pod značkami. Čára začátku vnitřního kola pak stojí u skupiny `s y` prvního prstence (šikmý tah třetího prstence pod jejím `s`, `y` je o dva stupně dál), a řádek f66r.50 má na okraji `y`. Po paprscích té polohy nese řádek na svém místě tři celá slova z devíti, první tři; šesté a sedmé slovo (`shddy`, `ypches`) se drží třetího místa od čáry, kde nad `ofchey` stojí `dshdy`.
+- **Počtem žádná poloha nevyskočí ani tentokrát.** Čtyři agenti otáčeli vnitřním kolem každý se svou tabulkou (znak řádku, šev, slova s `e` nad slovy s `a`, konce slov) a nejlepší poloha nebyla nikdy lepší než u kola s položkami rozdanými znovu. Navržené polohy (nakreslená, 64°, 107,8° a 157°) se navzájem vylučují. Přepočet: s položkami třetího prstence rozdanými znovu vyjde „opačný znak a o čtvrt řady dál stejný“ na některém znaku řady ve 31 rozdáních z 300.
+- **Znak na okraji listu jako místo jde bez otáčení:** u 7 řádků f66r (57, 58, 67, 69, 75, 76, 79) stojí slovo řádku na kole, jak je nakreslené, pod některou kopií svého znaku. Bloky tedy nečtou kolo v jednom nastavení: `rary` chce vnitřní kolo o 157°, `dary`, `qotesy` a `ykaly` ho čtou nakreslené.
+
+Podrobně: pokusy 18 až 20 na [pracovní stránce](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit).
+
+**Soubory:** `scripts/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`, `scripts/f57v_empty_bands.py`, `data/f57v_empty_bands_run.txt`, `scripts/f57v_empty_bands_figure.py`
 
 ### Substituční pravidla jako inverze: co bylo nahrazeno, v textu není
 
@@ -1367,56 +1367,7 @@ Co to neříká: která strana pravidla je slovo a která značky, ani co která
 
 Skript `data/kolo_jako_navod_2026-10-10/hlavni/words_only_on_the_wheel_at_marks.py`, výpis `words_only_on_the_wheel_at_marks_run.txt` tamtéž.
 
-#### Jak to potvrdit
-
-Otázka RemoteFox (11. 10. 2026). Tři kroky od nejlevnějšího. Udělaný není žádný; u druhého je jen první pohled.
-
-1. **Je to díra, nebo jen vzácné slovo?** Že slovo v knize nestojí, samo nic neznamená: dvě třetiny různých slov knihy stojí jednou. Nahrazený tvar se pozná jako díra: kniha píše jeho sousedy (týž zbytek slova s jinými začátky, týž začátek s jinými zbytky) a jeho ne, ačkoli by podle nich stát měl. Že takový pohled díru vidí, se dá zkusit na věci, kterou známe: `-ar` a `-al` na konci řádku skoro chybí a `-am` tam přebývá.
-2. **Stejná dvojice značek musí dělat totéž všude, kde stojí.** K tomu nejsou potřeba žádné počty z textu. Čtyři skupiny stojí v obou prstencích:
-
-```
-skupina   1. prstenec                    3. prstenec
-v         saiin    v     saly            daro     v     daiin
-o d       okees    o d   soefchees       shes     o d   okeeod
-sh        rkedam   sh    ofol            tchor    sh    kedar
-s y       yty      s y   daiir           aros     s y   chedaiin
-```
-
-U `v`, `o d` a `sh` si slova odpovídají křížem. Slovo před značkami v prvním prstenci se podobá slovu za značkami ve třetím: `saiin` a `daiin`, `okees` a `okeeod`, `rkedam` a `kedar`. A slovo za značkami v prvním slovu před značkami ve třetím: `saly` a `daro`, `soefchees` a `shes` (konec `chees` proti `shes`), `ofol` a `tchor`; tahle půlka je volnější. U `s y` ne: tam se podobají slova za značkami (`daiir` a `chedaiin`). U `v` to stránka zná jako [spoj prstenců](#spoj-prstencu-1-a-3). Viděno okem, nepočítáno. Můj výklad, kdyby to drželo: jeden prstenec píše pravidlo jedním směrem a druhý opačným.
-
-3. **Pravidlo přečtené na jednom místě musí předpovědět druhé.** Na kole (táž skupina ve druhém prstenci, jiná skupina se stejnou značkou) a na listu f66r (slovo sloupce se znaky u něj, řádek vedle). Potvrzené je, až sedí na dvou věcech, které o sobě nevědí.
-
-Čím se to potvrdit nedá: počty toho, co v textu stojí po čem. Ty popisují výstup šifrování.
-
-**`x` v knize: 33krát; ve slovech stojí jako obyčejný znak, skoro vždy před `o` nebo `a`, a každá ruka s ním zachází jinak** (otázka RemoteFox, 12. 10. 2026: „Co to vypovídá o šifře; z nějakého důvodu to tahá `x` extrémně málo.“ `v` podle něj písmeno není; `x` ano, je to extrémně specifický znak, u kterého ruka neujede, a na místech, která prošel, stojí opravdu uprostřed slov.)
-
-| znak | kolikrát | bez něj zbyde slovo knihy | za ním `o` nebo `a` | z toho rukou 1 |
-|---|---|---|---|---|
-| `x` | 33 | 62 % | 82 % | 0 % |
-| `s` | 2 777 | 74 % | 66 % | 35 % |
-| `d` | 13 098 | 81 % | 37 % | 23 % |
-| `k` | 10 126 | 68 % | 39 % | 21 % |
-| `t` | 6 029 | 67 % | 40 % | 25 % |
-| `p` | 1 449 | 66 % | 32 % | 20 % |
-| `f` | 417 | 61 % | 36 % | 23 % |
-| `m` | 1 057 | 52 % | 34 % | 30 % |
-
-- **Ve slově stojí jako obyčejný znak.** Podle přepisu 10krát první, 11krát uvnitř, 8krát poslední a 4krát samo. Když se ze slova vyjme, zbyde slovo knihy u 18 míst z 29, stejně často jako u `f`, `p`, `t` nebo `k`. Znak vkládaný do hotových slov by stál jinde: místa mezi znaky slov vypadají jinak než místa `x` (z 2 000 tahů po 29 takových místech nebyl žádný tak daleko jako `x`).
-- **Za ním stojí `o` nebo `a`.** U 17 míst z 21 uvnitř slova (`xor`, `xar`, `xol`), a když `x` slovo končí, začíná `o` nebo `a` další slovo u 6 ze 7 (`shx ar`, `rokaix am`, `oihox arash`). Dohromady 23 z 28, ať přepis mezeru píše, nebo ne. Z ostatních znaků je mu nejblíž `q` (98 %, vždy `o`) a `s` (66 %).
-- **Co stojí před ním, nemá obdobu.** Začátek slova 10krát, `l` 4krát, `ch`, `r` a `o` po třech, `sh` dvakrát. Okolím z obou stran se `x` nepodobá žádnému z 18 znaků, se kterými jsem ho srovnala, ani žádné z 98 dvojic sousedních znaků, které kniha píše stokrát a víc. Jen tím, co následuje, se nedá odlišit od `s`.
-- **Každá ruka s ním zachází jinak.** Ruka 1 ho nenapsala ani jednou na svých 112 stránkách (čtvrtina znaků knihy), a přepis jí připisuje list s kolem, kde `x` stojí sedmkrát. Ruka 3 ho píše 14krát na 11 ze svých 33 stránek, rozhozeně jako z rozdání (dvojic na jedné stránce 3, rozdání uvnitř ruky dá 3,55). Ruka 4 devětkrát a všechno na růžicích (36 dvojic proti 1,85). Ruka 5 pětkrát a všechno na f66r, z toho třikrát ve sloupci znaků. Ruka 2 pětkrát na dvou stránkách ze 46 (f46r, f55r). Na jednom řádku stojí `x` dvakrát na třech místech, a to plyne už z toho, na kterých stránkách je (stránky samy dají 2,0 takové dvojice).
-- **Ve sloupci f66r patří ke slovům `ykeol`, `doly` a `qolsa`** (podle přepisu RemoteFox z papíru). Jsou to právě ta tři slova sloupce z patnácti, ve kterých je `ol`. Viděno až po faktu; tři a tři z patnácti se takhle kryjí v jednom rozdání ze 455.
-
-Co to říká o šifře (dvě čtení, rozhodnuté není žádné):
-
-1. **`x` je řádný znak, který šifra vydává zřídka, a ne všem rukám.** Sedí: ve slovech stojí jako jiné znaky a má své pravidlo (před `o` a `a`); ruka 3 ho píše stálým malým tempem, jednou na necelé čtyři tisíce znaků. Plyne z toho, že řada na kole není seznam znaků, které vycházejí stejně často (`x` v ní má místo v každé ze čtyř kopií jako `d`, a kniha píše `d` 13 098krát), a že ruce nepsaly z jedné tabulky stejně: ruka 1 by při tempu ruky 3 měla `x` jedenáctkrát a nemá ho. Nesedí: růžice, kde je ho na jednom listu devět.
-2. **Čtené jako inverze: `x` je strana pravidla, která se nahrazuje, a v knize zůstalo tam, kde se nenahradilo.** Sedí: na pomůcce je běžný a v knize skoro není, stejně jako `v` a 169 až 172; ruka 1 nahradila vždy; u ruky 3 je rozhozený tak, jak by byla občasná opomenutí. Nesedí: růžice (devět na jednom listu opomenutí není) a to, že místa `x` nevypadají jako místa žádného znaku ani dvojice, takže náhradu z nich vyčíst nejde. Zbývá náhrada, která mění i souseda, je delší než dva znaky, nebo vzniká i z něčeho jiného.
-
-Další pohled: růžice (devět `x`, čtyři v popiscích a pět v kruzích; jedno stojí mezi jednotlivými znaky, `s y o d esha x k r` na fRos.62). A sedm míst, kde `x` stojí hned za `l` nebo `r`, tedy za znakem, kterým slova končí (`lxor`, `salxar`, `cholxy`, `opalxy`, `arxor`, `kedarxy`, `oeesysarx`): je před `x` na skenu mezera?
-
-Meze: 33 míst je málo; při prahu 5 % projde ve srovnání okolí jeden znak z osmnácti i náhodou.
-
-Skripty `data/kolo_jako_navod_2026-10-10/hlavni/x_against_other_signs.py` (srovnání s ostatními znaky, výpis `x_against_other_signs_run.txt`) a `x_in_the_book.py` (všech 33 míst s lokusem, výpis `x_in_the_book_run.txt`).
+Jak by se to dalo potvrdit a co je spočítané o znaku `x` v knize: [zápis mezi pokusy](remotefox_analyza_kola_pokusy.md#pravidla-jako-inverze-jak-to-potvrdit-a-znak-x-v-knize).
 
 ## Šifrovací teorie
 
