@@ -26,7 +26,7 @@ Pracovní obraz šifry pro RemoteFox, stav k 12. 10. 2026 v noci. Ne seznam poku
 2. **Dvě nezávislé složky stavu.** Hrubá (třída slova, `e` → `a`) a jemná (počítadlo po řádku, `k` → `t`). Jemná se při změně třídy nenuluje: jde s tím, kolikáté slovo v řádku to je, ne s tím, kolikáté je ve své třídě (I101).
 3. **Šev** (0,26 bitu u rukou 2 a 3). Slovo je dané svým stavem a posledním znakem slova před; třída slova před k tomu nepřidá nic (I101). Jinými slovy: výstup závisí na stavu, ne na přechodu mezi stavy.
 4. **Písmeno navíc na začátku řádku** (`d`, `s`, `y`, `p` přilepené na první slovo) nastavuje první slovo stejným směrem jako šev, ale ostřeji, a nikdy před `q` (I99). Je tam proto, že na začátku řádku není slovo před, kterým by se nastavilo.
-5. **Řádek má vlastní barvu** (I110). Řádky se liší v tom, kolik mají slov s dvěma smyčkami a kolik `e`, víc než kdyby se slova rozházela napříč řádky (u smyček z +7, +11, +13 v rukách 1, 2, 3). A uvnitř řádku si jádro jako číslo (smyčky × počet `e`) drží vazbu mezi sousedními slovy na dvě až čtyři slova, i když nula drží šev i místo v řádku (0,04 až 0,05 bitu). Tedy: něco se nastavuje po řádcích, něco drží uvnitř řádku několik slov; po slovech se nemění všechno.
+5. **Stránka má vlastní barvu, řádek skoro ne** (I110, I112). Řádky se liší v tom, kolik mají slov s dvěma smyčkami a kolik `e`, ale skoro celý ten rozdíl je stránka (nebo odstavec): stránka vysvětlí 22 až 28 % rozptylu, a sousední řádky téže stránky si po odečtení jejího průměru nejsou podobnější než cizí. Takže něco se nastavuje po stránkách, a uvnitř řádku si jádro jako číslo (smyčky × počet `e`) drží vazbu mezi sousedními slovy na dvě až čtyři slova, i když nula drží šev i místo v řádku (0,04 až 0,05 bitu). Po slovech se nemění všechno; po řádcích asi taky ne, po stránkách ano.
 
 ## Co je ve slově klíč a co obsah (odhad)
 
@@ -54,6 +54,6 @@ Pracovní obraz šifry pro RemoteFox, stav k 12. 10. 2026 v noci. Ne seznam poku
 
 ## Kde to stojí
 
-Stroj: po řádcích nastavení (barva řádku); uvnitř řádku pomalý stav držící dvě až čtyři slova; hrubá třída jdoucí dopředu; jemné počítadlo; šev. Slovo: rám (začátek, koncovka) + jádro (vysoký znak a běh `e`); rám je z větší části klíč. Obsah: nejspíš v jádru jako celku nebo v tom, co řádek nastavuje; ne písmeno za slovo.
+Stroj: po stránkách nastavení (barva stránky); uvnitř řádku pomalý stav držící dvě až čtyři slova; hrubá třída jdoucí dopředu; jemné počítadlo; šev. Slovo: rám (začátek, koncovka) + jádro (vysoký znak a běh `e`); rám je z větší části klíč. Obsah: nejspíš v jádru jako celku nebo v tom, co řádek nastavuje; ne písmeno za slovo.
 
-Nejbližší krok: zjistit, co řádek nastavuje. Kandidáti, které už máme změřené zvlášť: písmeno navíc na začátku, první slovo, délka řádku, místo řádku v odstavci. Test je stejný jako u barvy řádku: podíl smyček a `e` v řádku proti každému z nich, s nulou přeházených řádků.
+Nejbližší krok: sudoku po stavech (volná záměna glyf → písmeno zvlášť pro každý stav, společné jazykové skóre) a zjistit, co nastavuje stránku.

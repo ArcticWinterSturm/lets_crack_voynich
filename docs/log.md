@@ -5006,3 +5006,6 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 
 ### Holé c (`bare_c_as_e.py`; voynich-fa, 12. 10. 2026 noc)
 - 110 výskytů, 48 % první ve slově, 64 % před t/k; profil nejblíž cth 0,32, od e 0,65 (vzorek e 0,07) → I111: načatá lavice, ne písmeno
+
+### Barva řádku je barva stránky (`line_colour_sources.py`; voynich-fa, 12. 10. 2026 noc)
+- stránka R² 0,22/0,26/0,27 (nula 0,06), odstavec totéž; řádek nad ním r +0,25–0,30, bez stránky +0,04 → I112, opravuje čtení I110

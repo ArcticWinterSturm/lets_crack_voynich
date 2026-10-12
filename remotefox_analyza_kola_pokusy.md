@@ -1593,6 +1593,14 @@ RemoteFox 12. 10.: holé `c` jako písmeno neexistuje, je to `e`, kterému ruka 
 
 **Soubory:** `scripts/bare_c_as_e.py`, `data/bare_c_as_e_run.txt`, FAKTA I111
 
+### Odkud se bere barva řádku: z řádku, nebo ze stránky?
+
+Po I110 (řádky se liší v podílu dvou smyček a počtu `e`). Barva řádku = podíl dvou smyček mezi vysokými, průměr počtu `e` (lavice za dvě), podíl slov třídy A, přes vnitřní slova řádku. Kandidáti: první glyf řádku, délka řádku, místo řádku v odstavci, odstavec, stránka, oddíl; míra R² (podíl rozptylu barvy mezi skupinami kandidáta) minus totéž s přeházenými hodnotami kandidáta (200×). Řádek nad ním: korelace barev sousedních řádků v odstavci, a totéž po odečtení průměru stránky.
+
+**Výsledek:** **barva je stránky.** Všechny ruky: stránka R² 0,22 / 0,26 / 0,27 (smyčky / `e` / A) proti nule 0,06; odstavec totéž (0,23 / 0,27 / 0,28); oddíl 0,05 / 0,01 / 0,07; místo v odstavci 0,045 u smyček (první řádky mají `p`/`f`); první glyf 0,047 / 0,014 / 0,010; délka 0,01 / 0,02 / 0,02. Řádek nad ním koreluje r +0,25 / +0,30 / +0,30 (z +14 až +18), ale po odečtení průměru stránky zbyde r +0,04 / +0,05 (z +2), v ruce 1 nic (−0,05, −0,03), v ruce 2 u smyček +0,15, v ruce 3 u `e` +0,13. Tedy to, co I110 četl jako barvu řádku (nula tam míchala řádky napříč stránkami), je barva stránky nebo odstavce; řádek sám k ní přidá skoro nic. Nastavení se mění po stránkách, ne po řádcích; uvnitř řádku zůstává vazba na dvě až čtyři slova (I110).
+
+**Soubory:** `scripts/line_colour_sources.py`, `data/line_colour_sources_run.txt`, FAKTA I112
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
