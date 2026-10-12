@@ -19,7 +19,7 @@ Reading   The lines of the text as RemoteFox read them himself from paper (papir
           in round brackets, an uncertain reading in braces, a comma for an uncertain space, |p| for the tall
           letter that opens a paragraph. The words of a line are his words, so the line is cut where he cuts
           it. The label by the drawing at the foot is not in his transliteration and stays as
-          data/ZL3b-n.txt has it. The two columns are read as the table has them (sals and qor, as he reads
+          data/ZL3b-n.txt has it, with its g read m (the sign g is a m; RemoteFox, 12 Oct 2026). The two columns are read as the table has them (sals and qor, as he reads
           them). read_lines() still gives the lines of ZL to the scripts that measure.
 Colours   Words blue, single signs red, signs written by a number violet, as on the pictures of the wheel.
 Ink       A point of the scan is ink when it is darker by DARKER than the parchment around it. A line is
@@ -414,7 +414,8 @@ def read_paper() -> list[list[str]]:
 
 
 def foot_reading() -> tuple[str, list[str]]:
-    return next((locus, words) for locus, kind, words in reversed(loci()) if kind == "L")
+    locus, words = next((locus, words) for locus, kind, words in reversed(loci()) if kind == "L")
+    return locus, [word.replace("g", "m") for word in words]
 
 
 def loci() -> list[tuple[str, str, list[str]]]:

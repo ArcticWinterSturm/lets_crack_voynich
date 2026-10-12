@@ -133,4 +133,4 @@ Na obrázku jsou čtyři místa z prvního bodu.
 
 ### Co v přepisu z papíru není
 
-Popisek u kresby dole pod textem. ZL ho čte `otcheo,daiin chty ykees,cheg`.
+Popisek u kresby dole pod textem. ZL ho čte `otcheo,daiin chty ykees,chem` (poslední slovo píše `cheg`; `g` je `m`).

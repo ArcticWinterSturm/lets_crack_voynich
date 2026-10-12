@@ -32,7 +32,7 @@
 | f66r.79 | 8 | 38 | 7 | 32 | (sh)eol oteey ldaiin okal(ch)edy p(ch)edy kody qot(ch)edy (cph)edy |
 | f66r.80 | 9 | 37 | 7 | 52 | daiin (sh)ey qoteoly raiin (sh)eedy (sh)(cth)y lkeol qokol dkar |
 | f66r.81 | 5 | 22 | 33 | 57 | l(ch)ey lkeedy (ch)ety (sh)ekaly (sh)(ckh)ar |
-| f66r.82 | 3 | 18 | 26 | 15 | otcheo,daiin chty ykees,cheg |
+| f66r.82 | 3 | 18 | 26 | 15 | otcheo,daiin chty ykees,chem |
 ### Přepis listu
 
 | ř. | slovo | znak | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |

@@ -1387,7 +1387,7 @@ Jak by se to dalo potvrdit a co je spočítané o znaku `x` v knize: [zápis mez
 
 ![List f66r se čtením v latince nad každým slovem](images/teorie/f66r_sken_s_prepisem.jpg)
 
-Tentýž list se čtením v latince: slova modře, jednotlivé znaky červeně, znaky psané číslem fialově, stejně jako na obrázcích kola. Nad slovem sloupce stojí jeho čtení, u znaku sloupce vlevo od něj, v textu nad každým slovem. Text je čtený tak, jak ho RemoteFox přečetl sám z papíru ([přepis a čím se liší od přepisu ZL](remotefox_f66r_alt_prepis.md)), a v jeho zápisu: lavice a vysoký znak v lavici v kulaté závorce, nejisté čtení ve složené, čárka je nejistá mezera, `|p|` je vysoké písmeno na začátku odstavce. Popisek u kresby dole v jeho přepisu není a je z přepisu ZL: `otcheo,daiin chty ykees,cheg`. Kde které slovo na řádku stojí, hledal skript z inkoustu a já to prošla okem; část řádků je vybledlá, takže popisek může místy stát o kus vedle středu slova.
+Tentýž list se čtením v latince: slova modře, jednotlivé znaky červeně, znaky psané číslem fialově, stejně jako na obrázcích kola. Nad slovem sloupce stojí jeho čtení, u znaku sloupce vlevo od něj, v textu nad každým slovem. Text je čtený tak, jak ho RemoteFox přečetl sám z papíru ([přepis a čím se liší od přepisu ZL](remotefox_f66r_alt_prepis.md)), a v jeho zápisu: lavice a vysoký znak v lavici v kulaté závorce, nejisté čtení ve složené, čárka je nejistá mezera, `|p|` je vysoké písmeno na začátku odstavce. Popisek u kresby dole v jeho přepisu není a je z přepisu ZL: `otcheo,daiin chty ykees,chem`. Kde které slovo na řádku stojí, hledal skript z inkoustu a já to prošla okem; část řádků je vybledlá, takže popisek může místy stát o kus vedle středu slova.
 
 **List, který je s kolem z jednoho kusu pergamenu, má po okraji sloupec jednotlivých znaků, a ten sloupec používá znaky z kola, včetně dvou, které jinak v celé knize nejsou.**
 
@@ -1453,7 +1453,7 @@ Ty dva listy k sobě tedy patří nejen pergamenem, ale i obsahem: f66 vypadá j
 
 Co je na skenu:
 
-- **Nápis voynichovým písmem** čte přepis `otcheo,daiin chty ykees,cheg`. Má dvě části: vlevo nad kruhy `otcheo`, `daiin`, `chty`, vpravo nad postavou `ykees`, `cheg`.
+- **Nápis voynichovým písmem** čte přepis `otcheo,daiin chty ykees,chem` (poslední slovo píše `cheg`; `g` je `m`). Má dvě části: vlevo nad kruhy `otcheo`, `daiin`, `chty`, vpravo nad postavou `ykees`, `chem`.
 - **Pod začátkem levé části stojí znak:** stříška a z její špičky tah dolů. RemoteFox ho čte jako šipku dolů, ne jako písmeno. Tvarem je to stříška `v` z kola, obrácená a s nožkou.
 - **Pod šipkou jsou tři slova latinkou,** tedy tolik, kolik má levá část nápisu nad nimi. Vedle nich dva nestejné kruhy a pod nimi nádoba ([Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)).
 
