@@ -11,6 +11,7 @@ Pozor na slovo „nové“. Znamená „při rešerši jsme to nenašli“, ne �
 - **Náměty 16 až 18** jsou z přepočtu z večera 5. 10. ([krajní korpusy](../pozorovani/krajni_korpusy.md)): jazyky vedené stejným poškozením jako rukopis, kontrola, kterou musí projít podoba textu, a pravítko pro podoby A a B. Od té doby je prošla [pátá recenze](../pozorovani/recenze_2026-10-05_e.md): námět 16 drží a je pevnější, 17 a 18 jsou slabší. Týž přepočet změnil náměty 2, 3, 7, 10 a 13; u každého je odstavec „Po přepočtu z 5. 10.“.
 - **Námět 22** je z 9. 10.: přepis, na kterém všechno stojí, čte na doložených místech jinak, než co je na skenu. Je to námět RemoteFox a zatím soupis s jedním výpisem; měření, které by řeklo, kolik to dělá, hotové není.
 - **Průchod z 9. 10. 2026 (kolo).** Náměty 21 a 22 mají nový stav k 9. 10. a přibyly náměty 23 a 24, oba z [pracovní stránky o spojení kola a listu f66r](../../remotefox_analyza_spojeni_dokumentu.md): hlouček znaků pod jedním místem řady, na kterém se scházejí oba listy se sloupcem znaků, a kolo proti Albertiho kotouči s pokusy, které jako postup nevyšly. Nezávislou recenzí neprošel ani jeden; oponenty měly jen noční pokusy. Do poznámky k metodě přibyl bod o hře rukou.
+- **Průchod z 12. 10. 2026.** Náměty 25 až 31 jsou nové, z 9. až 12. 10.: abeceda menší, než ji přepis vede, druhé čtení listu f66r, značky kola jako příklad švu, začátek třetího prstence opsaný v knize dvakrát, kolo jako dvě kola, pravidla jako inverze se znakem `x`, a řada sedmnácti jako seznam krajů. Žádný neprošel rešerší ani nezávislou recenzí; čísla jsou ze stránek o kole a abecedě. Starší náměty 1 až 24 tenhle průchod neprocházel a jsou ve stavu, jaký u nich stojí.
 - **Námět 21** je z 6. 10.: kolo na f57v a sloupce značek. Stojí na rešerši literatury a na pozorování o archu; měření, které by z něj udělalo článek, hotové není.
 - **Čtyři další kandidáti na námět jsou posouzení.** Námitka z praxe ručního šifrování je východiskem námětu 15. Nástroje (přepis nad skenem, galerie), šest čtenářů z roku 1450 a konec řádku samostatný článek nenesou a jsou s důvodem v oddílu [Co na článek není](#co-na-clanek-neni).
 - **Co se 5. 10. stáhlo nebo zeslabilo,** je sepsané zvlášť v oddílu [pod náměty](#co-se-5-10-2026-stahlo-nebo-zeslabilo), aby se o to žádný článek neopřel.
@@ -612,7 +613,7 @@ Z téže pracovní stránky ([Albertiho šifra](../../remotefox_analyza_spojeni_
 **Co jsme viděli.**
 
 - **Podobnosti s popisem v *De componendis cifris*** (čteno v latině, kapitoly II, III a IX až XIX): Albertiho pevný kotouč má mezi dvaceti písmeny čtyři políčka čísel, řada na kole má mezi znaky čtyři číslované, kterými kniha nepíše; spis končí dvěma kresbami, kotoučem a tabulkou vět s číslem na začátku řádku, arch má kolo a list, kde před každým řádkem stojí znak; Alberti radí vkládat prázdná slova „nejvíc na začátcích“, psát víc znaků pro jedno písmeno a přehazovat s řádkem jako jednotkou.
-- **Co nesedí už z popisu:** Alberti je písmeno za písmeno a z jeho kotouče vychází proud písmen bez tuhého slova; kotouč má abecedu jednou, řada čtyřikrát; a `ch`, `sh`, `e`, `a`, `q` na prstencích znaků nejsou, takže vnitřek slova z kotouče být nemůže.
+- **Co nesedí už z popisu:** Alberti je písmeno za písmeno a z jeho kotouče vychází proud písmen bez tuhého slova; kotouč má abecedu jednou, řada čtyřikrát; a `ch`, `sh`, `a`, `q` na prstencích znaků nejsou (`e` jen jednou v každé kopii řady a jednou ve čtvrtém prstenci), takže vnitřek slova z kotouče být nemůže.
 - **Žádný postup použití nevyšel.** Písmeno za písmeno přes řadu a čtvrtý prstenec dá jen přepsání do jiných znaků; Albertiho druhý způsob krok za krokem na listu neukáže nic; znak řádku jako nastavení, adresa ani čtvrtina neplatí přes všech 32 řádků listu.
 - **Záporný výsledek s kontrolou:** žádné z dvaadvaceti rozbalení slova na „písmena z kotouče“ se nečte v žádném z devíti jazyků, přitom latina zabalená týmž pravidlem se tímtéž postupem přečte celá. Postupy, které kolem jako tabulkou ženou latinu, nedají text s vlastnostmi knihy a zpátky se přečte nejvýš třetina až polovina.
 - **Co zbylo jako pozorování:** první řádek listu f66r začíná týmiž třemi slovy jako třetí prstenec kola (`daiin otey ofchey` proti `pdaiin oteedy opchedy`), a čára od `y` pod `171` přes střed končí u toho začátku; třetí prstenec má proti řadě dvě polohy; čtyři čtvrtiny prvního prstence nesou na stejném místě řady totéž slovo v jiné podobě (`okey`, `otey`, `okeey`, `o k`).
@@ -627,6 +628,125 @@ Z téže pracovní stránky ([Albertiho šifra](../../remotefox_analyza_spojeni_
 - **Recenze.** Oponenty měly noční směry mezi sebou; nezávislá recenze celku není.
 - **Datování a směr vlivu.** Podle literatury je Albertiho spis z let kolem 1466 a pergamen rukopisu se datuje do první půle 15. století; obojí bereme z literatury a neověřovaly jsme. Podobnost by pak nemohla znamenat „podle Albertiho“, nanejvýš společnou starší praxi (Fontana kolem 1430). Rešerše dobových kotoučů chybí.
 - **Podobnosti jsou vybrané po pohledu** a žádná není změřená proti jinému kruhovému listu knihy.
+
+## 25. Abeceda je menší, než ji přepis vede: šest znaků přepisu znaky nejsou a tři skupiny jsou složeniny
+
+Čtení RemoteFox ze skenů z 9. až 12. 10. 2026, znak po znaku na [stránce Abeceda](../../remotefox_abeceda.md). Navazuje na námět 22 (přepis jako nejslabší článek), ale říká víc: nejde o jednotlivá špatná místa, přepis rozlišuje tvary, které rozdílné znaky nejsou.
+
+**Co jsme viděli.**
+
+- **Šest znaků přepisu jsou jiné znaky psané jinou rukou nebo v jiném okolí:** `g` je `m` (150krát, vždy na konci slova), holé `h` je `e` (231krát), holé `c` a `I` jsou `e`, `b` je `-in` (15krát, pokaždé za během `e`), `u` je `-an`, `j` je `d` nebo `l`; `z` je nerozhodnuté. Přepis bez nich je `data/ZL3b-n_normalized.txt`, 712 míst na 566 řádcích.
+- **Koncový tah se řídí znakem před sebou:** za `i` a `a` stojí znak na čárce (`n`, `r`, `m`), za `e` znak na obloučku (`b`, `s`, `g`). Slov na běh `i` a jeden další znak je 4 445 a `b` v nich není ani jednou; `b` stojí jen za během `e` ([tabulka](../../remotefox_abeceda.md#znak-b-je-nejspis-n-za-behem-e)).
+- **Lavice jsou dvě `e` spojená čárkou a vysoký znak v lavici je `e`, vysoký znak, `e`** ([rámeček](../../remotefox_abeceda.md#vysoky-znak-v-lavici-jako-slozenina)). Sešly se dvě věci, které o sobě nevěděly: oko (`cthdy` „looks more like `etedy`“) a počet (arch, který píše po vysokém znaku víc `ee`, píše míň lavic: korelace −0,74, −0,46 a −0,72 u rukou 2, 3 a 1; po `t` jdou dva obloučky do lavice asi dvakrát častěji než po `k`). Přepisovatel sám váhá mezi lavicí a obloučky na 35 místech.
+- **`a` s čárkami a koncem (`aiin`, `ain`, `ar`, `al`, `am`, `air`) je jeden znak:** drží 96,3 % všech `a` knihy. Doklad z listů: `aiin` a `ar` stojí ve čtvrtém prstenci kola mezi jednotlivými znaky a `air` ve sloupci znaků na f66r, který je jinak tabulka po jednom znaku ([oddíl](../../remotefox_abeceda.md#ain-air-aiin-aiir-jako-jeden-znak)). Počet čárek jde po arších spolu u tvarů s `n` i s `r` (+0,76 a +0,79).
+- **Co to dělá s kolem:** samostatné znaky kola pak pokrývají 72 % znaků textu, a po snížení abecedy má na čtvrtém prstenci místo 94 % znaků listu f66r ([pokus 28](../../remotefox_analyza_spojeni_dokumentu.md#pokus-28-list-pres-dve-kola-se-snizenou-abecedou)).
+
+**Co je známé.** Že EVA dělí znaky schválně jemně a že jiné přepisy některé skupiny slévají, je obecně známé; že lavice a vysoké znaky v lavici můžou být slitky a `aiin` jeden znak, se podle toho, co si pamatuju, navrhovalo víckrát. Rešerše k tomu není, takže novost je neověřená.
+
+**Co by bylo nové, kdyby to vydrželo.** Tři nezávislé důvody pro totéž snížení abecedy: tabulka konců, která se vylučuje podle znaku před sebou, počet po arších, a hlavně dva listy rukopisu samého (kolo a sloupec), které ty skupiny vedou jako jednu položku. A přepis, se kterým se dají všechna měření pustit znovu.
+
+**Co chybí.**
+
+- **Rešerše,** co z toho je v literatuře.
+- **Kolik slov knihy po zápisu lavice jako `ee` a `cth` jako `ete` splyne** s jiným slovem a co to udělá se švem a se stavbou slova; pořadí uvnitř složeného znaku (`ete`, `eet`, `tee`) je otevřené.
+- **Čtení je jedno oko** na deseti náhodných místech na znak; druhý čtenář naslepo chybí.
+- **`al` a `am` na kole chybějí,** ačkoli je kniha píše 3 219krát a 806krát; neměřeno, čím to je.
+- **Gramatika nad normalizovaným přepisem** se teprve přepočítává.
+
+## 26. Druhé nezávislé čtení jednoho listu: f66r z papíru proti přepisu ZL
+
+RemoteFox přečetl list f66r sám z barevného tisku, znak po znaku a bez ohledu na přepis ([přepis a rozdíly](../../remotefox_f66r_alt_prepis.md)).
+
+**Co jsme viděli.**
+
+- **Pořadí slov i řádků je v obou čteních stejné;** v písmenech se liší 14 slov v 10 řádcích z 32 a dvě slova levého sloupce. Zbytek rozdílů jsou mezery.
+- **Největší skupina je háček `r` proti `s`,** devět míst: oba znaky mají nahoře stejný háček a váhají na něm oba přepisy, každý jinde. Čtyři čtenáři naslepo přečetli šest takových háčků kola jako jeden tvar (I79).
+- **Proti jisté mezeře přepisu jdou čtyři místa** (dvě slova spojuje, dvě dělí).
+- **Přepis ZL neříká, ke kterému řádku patří který znak sloupce;** čtení z papíru ano: 34 znaků, 32 řádků, dvě `o` stojí na řádku bez textu. Podle toho se mění bloky listu, se kterými pracovaly pokusy 24 až 28.
+
+**Co je známé.** Že se přepisy mezi sebou liší, je známé a soubor ZL sám vede nejistá čtení. Srovnání dvou nezávislých čtení celého listu s výřezy jsme nehledaly.
+
+**Co by bylo nové.** Odhad, jak moc se na přepis dá spolehnout tam, kde je každý znak jediný: jedno slovo z dvaceti jinak, a rozdíly nejsou rozházené, sedí na jednom druhu tahu.
+
+**Co chybí.** Je to jeden list a jeden čtenář; popisek u kresby v přepisu z papíru není; a čtení nebylo naslepo vůči kolu, které čtenář znal.
+
+## 27. Skupina značek a slovo za ní jako příklad pravidla švu, a kolo psané pravopisem kruhů
+
+Z [oddílu o značkách](../../remotefox_analyza_kola.md#znacky-a-slovo-jako-priklad-pravidla) a z pokusů 26 a 27 (I90). RemoteFox tohle čtení od 11. 10. pokládá za špatný směr: popisuje, co text dělá, a pravidla kola se mají číst jako inverze (námět 30). Nálezy o tom, co kde na kole stojí, platí tak jako tak.
+
+**Co jsme viděli.**
+
+- **Poslední značka skupiny čtená jako konec toho, co už stojí, a slovo za ní má začátek, jaký text po takovém konci píše nejčastěji:** 12 skupin ze 14, u ruky 1 11 ze 13; slova rozdaná znovu mezi skupiny dají 13 a víc z 15 ve 0,3 % rozdání.
+- **S tabulkou švu z kruhových textů knihy sedí 9 skupin z 9,** i `o d` `okeeod`, které proti tabulce z odstavců nesedí. Kruhy a popisky nepíšou `q` v žádné ruce (po `-y` před vysokým znakem `o` v 75 % a `qo` v 7 %, odstavce `qo` v 50 %); to je důvod, proč kolo `qo` nemá.
+- **Slovo kola, před kterým značka nestojí, je psané jako první slovo řádku:** 22 z 37 začíná na `d`, `y`, `s`, `t` nebo `p`, ze slov hned za značkou 4 z 18.
+- **Mimo kolo:** samostatný znak, který v kruzích knihy stojí jako slovo, se chová stejně, 58 případů ze 73.
+- **Tentýž spoj stojí v prvním prstenci čtyřikrát,** nad stejným místem každé kopie řady, dvakrát slovy a dvakrát značkami; ve třetí kopii stojí místo slova `v` `r` (čtení RemoteFox: `v` je „cokoliv“).
+
+**Co je známé.** Šev mezi slovy je v literatuře popsaný (námět 1). Čtení skupin značek na f57v proti němu jsme nenašly.
+
+**Co by bylo nové.** První čtení prstenců 1 a 3, které sedí na dvě věci, jež o sobě nevědí: na šev textu a na podobu začátku řádku.
+
+**Co chybí.** Skoro všechno bylo viděno po prohlédnutí; stojí to na našem dělení položek (s dělením přepisu vyjde druhý bod v 8,6 % rozdání); první značka skupiny nemá žádnou roli v sedmi zkoušených čteních; a nezávislá recenze celku není.
+
+## 28. Text kola stojí v knize ještě dvakrát: ustálený začátek odstavce
+
+**Co jsme viděli.** Třetí prstenec kola začíná `daiin otey ofchey` (ruka 1). Odstavec f66r.50 začíná `pdaiin oteedy opchedy` (ruka 5) a odstavec f86v5.7 `pdaiin qoteedy opchey` (ruka 2). Je to jediný začátek odstavce o třech slovech, který se v knize opakuje (ze 734 začátků, při všech 2 048 způsobech slučování tvarů); náhoda to dá v 0,4 až 1,7 % případů ([pokus 25](../../remotefox_analyza_spojeni_dokumentu.md#pokus-25-znacky-jako-prepisovaci-pravidla-co-z-kola-vyleze-jako-text)). Co se mezi třemi zápisy liší, je pravopis ruky: `-ey` proti `-edy`, `f` proti `p`, `q` před `o`, písmeno odstavce. Řádek f66r.50 jde po prstenci i dál: kde má prstenec značky `o d`, má list slovo končící na `d` a za ním `okedals` ([pokus 26](../../remotefox_analyza_spojeni_dokumentu.md#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude)).
+
+**Co je známé.** Nehledaly jsme.
+
+**Co by bylo nové.** Tři ruce píšou totéž třikrát, každá svým pravopisem: to je vzorek toho, co se při psaní mění a co drží, na materiálu, kde víme, že jde o tentýž text.
+
+**Co chybí.** Dvě ze tří slov jsou běžná slova prvních řádků (dvojici nese 57 řádků, 39 z nich první řádky odstavců), vzácné je jen `pdaiin`; dál než tři slova se zápisy neshodují; směr (kdo opisoval od koho) je otevřený; třetí slovo prstence stojí na čtení `ofchey` proti `ofeeey`.
+
+## 29. Kolo jako dvě kola po dvou pásech: prázdné pásy a kresba na listu naproti
+
+Hypotéza RemoteFox z 10. 10. ([oddíl](../../remotefox_analyza_kola.md#kolo-jako-dve-kola-po-dvou-pasech)).
+
+**Co jsme viděli.**
+
+- **Kolo je sedm pásů skoro stejné šířky a psaný je každý druhý;** v prázdných není nic (inkoust na necelém procentu plochy). Žádná z 25 dalších kruhových kreseb knihy takové pásy nemá.
+- **Kresba dole na f66r má dva nestejné kruhy:** menší má 0,71 průměru většího; řez kola prostředním prázdným pásem dá 0,66 až 0,74, řez jinde 0,51 až 0,57 nebo 0,82 až 0,90.
+- **Každé z obou kol má jeden pás znaků a jeden pás slov,** jako dobové kotouče (velké kolo pevné, malé otočné). Doložené obdoby stavby: klíč papežské kanceláře ze sedmnácti písmen s vlastním znakem pro prostřední, a kotouč kurie se stupnicí nastavení (Meister 1906).
+- **RemoteFox k tomu (11. 10.):** vnitřním kolem se točí a u něj se začíná; řada je na vnějším čtyřikrát, aby vnitřní mělo s čím lícovat, ať dojede kamkoli.
+
+**Co je známé.** Kresba na f66r se podle toho, co si pamatuju, vykládá jinak (německá slova vedle, ležící žena); neověřovaly jsme. Výklad f57v jako kotouče je v literatuře bez hlavního proudu (námět 21).
+
+**Co by bylo nové.** Měřitelný důvod, proč kolo dělit právě takhle, a první vysvětlení, proč je řada čtyřikrát.
+
+**Co chybí.** Žádná poloha vnitřního kola počtem nevyskočí (čtyři hledání, žádné lepší než kolo s položkami rozdanými znovu); kresba je malá (kruhy 51 a 72 bodů, jeden bod dělá skoro dvě setiny); jiný kruh od ruky 1 v knize není, takže pásy můžou být zvyk písaře; rešerše dobových kotoučů chybí.
+
+## 30. Co pomůcka má a kniha ne: pravidla jako inverze, a znak `x`
+
+Směr RemoteFox z 11. 10.: co bylo nahrazeno, v textu není, a pravidlo je pár ([oddíl](../../remotefox_analyza_kola.md#substitucni-pravidla-jako-inverze-co-bylo-nahrazeno-v-textu-neni)).
+
+**Co jsme viděli.**
+
+- **Prstence 1 a 3 mají 17 slov, která kniha jinde nepíše, a 15 z nich stojí hned vedle skupiny značek;** obráceně má takové slovo vedle sebe 16 skupin z 21.
+- **Pět znaků je jen na kole** (`v`, 169 až 172), a každý stojí v řadě hned za znakem, kterým kniha píše.
+- **`x` kniha píše 33krát:** ve slově stojí jako obyčejný znak, v 82 % před `o` nebo `a`, okolím se nepodobá žádnému z 18 srovnaných znaků. Ruka 1 ho nenapsala ani jednou na 112 stránkách, a list s kolem, který se jí připisuje, ho má sedmkrát; ruka 4 devětkrát a všechno na růžicích.
+
+**Co je známé.** Že `x` a `v` jsou vzácné, je vidět z každé tabulky četností; čtení pomůcky „co na ní stojí a v textu ne“ jsme nehledaly.
+
+**Co by bylo nové.** Obrácená otázka: místo hledání pravidla, které text vyrábí, hledat díry, které po sobě pravidlo nechalo.
+
+**Co chybí.** Je to slabé: slova rozdaná znovu dají stejně nebo víc v 0,5 % rozdání, po opravě na šestnáct zkoušených pohledů ve 3,5 % a s dělením podle přepisu v 17,4 %. Tři kroky, kterými by se to potvrdilo (díra proti vzácnému slovu, stejná dvojice dělá totéž v obou prstencích, pravidlo z jednoho místa předpoví druhé), udělané nejsou.
+
+## 31. Řada sedmnácti jako seznam krajů, a znak na okraji, podle kterého se řádek zavírá
+
+Z [pokusu 27](../../remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit), hypotézy 3 a 11.
+
+**Co jsme viděli.**
+
+- **Řada střídá znak, kterým se začíná, se znakem, kterým se končí:** na lichých místech `o`, `d`, `k`, `f` nebo `p`, `t`, `y`, na sudých `l`, `r`, `m`. Sedí 8 z 10 znaků řady, kterými kniha píše; nesedí `y` a `e`.
+- **Znaky pro začátek stojí souměrně kolem devátého místa a vzdálenost jde s velikostí začátku:** popisek a text v kruhu začíná `o` (osm míst od středu), řádek `d` nebo `y` (šest), odstavec `k`, `t` (dvě) a nejčastěji `p` nebo `f` (střed). Šest znaků rozdaných znovu po svých místech dá to pořadí jednou ze 180.
+- **Oba sloupce před řádky (f66r a f49v) berou z lichých míst 34 znaků z 37.**
+- **Znak na okraji a konec řádku:** z řádků obou listů, jejichž poslední slovo se zavřít dá, je se znakem z konce nebo ze středu řady (`y`, `e`, 172, 195, `f`, `p`) zavřeno 11 ze 14, s jiným znakem 0 z 11.
+
+**Co je známé.** Že řádek a odstavec začínají jinými znaky než slovo uvnitř řádku, je známé (námět 5). Řadu z f57v proti tomu jsme nenašly.
+
+**Co by bylo nové.** Čtení řady, které není abeceda ani klíč: seznam znaků krajů seřazený podle toho, jak velkou jednotku otvírají.
+
+**Co chybí.** Viděno po prohlédnutí a na deseti znacích; `s`, čtvrtý nejčastější znak řádku, v řadě není; sedm míst řady nese znaky, o kterých nejde říct nic. Nález o konci řádku visí na tom, ke kterému řádku patří znaky u řádků 73 a 74, a na dvou stránkách ruky 2 (f75v, f76r) končí tak i řádky s jiným znakem (4 ze 14).
 
 ## Co se 5. 10. 2026 stáhlo nebo zeslabilo
 
