@@ -31,6 +31,7 @@ NAMES = {
     "francoitalian": ("franko-italština", "verš, OCR"),
     "friulian": ("furlanština", ""),
     "frm": ("střední francouzština", ""),
+    "ofr": ("stará francouzština", ""),
     "geez": ("ge'ez (etiopština)", "Genesis, Exodus, Žalmy"),
     "georgian": ("gruzínština", "Rustaveli c. 1200, verš"),
     "greek": ("řečtina (byzantská, Dioskoridés)", ""),

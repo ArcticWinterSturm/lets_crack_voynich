@@ -1,0 +1,6 @@
+aragonese: 25 sets, found {12: 25}, cut 0, reaching 13+: 0 (210s)
+aragonese: 50 sets, found {12: 50}, cut 0, reaching 13+: 0 (540s)
+aragonese: 75 sets, found {12: 75}, cut 0, reaching 13+: 0 (917s)
+aragonese: 100 sets, found {12: 100}, cut 0, reaching 13+: 0 (1309s)
+aragonese: 125 sets, found {12: 125}, cut 0, reaching 13+: 0 (1558s)
+aragonese: 150 sets, found {12: 150}, cut 0, reaching 13+: 0 (1776s)

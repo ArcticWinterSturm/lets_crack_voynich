@@ -2,7 +2,7 @@
 
 Generováno skriptem `scripts/corpus_table.py` ze složky `data/period/` (z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus_table.py`). Ručně needitovat.
 
-Celkem 87 jazykových skupin, 675 textů, 40.3 milionu slov. Skupina = všechno před prvním podtržítkem v názvu souboru.
+Celkem 88 jazykových skupin, 678 textů, 40.4 milionu slov. Skupina = všechno před prvním podtržítkem v názvu souboru.
 
 - **Skeny po jednotlivých textech** (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12000 slovy; sloupec „do skenů“.
 - **Vzorky po skupinách** (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech.
@@ -61,6 +61,7 @@ Celkem 87 jazykových skupin, 675 textů, 40.3 milionu slov. Skupina = všechno 
 | `polish` | polština | 2 | 145 540 | 1 | latinka | north | OCR |
 | `swahili` | svahilština | 1 | 139 226 | 1 | latinka | exotic | MODERNÍ NÁHRADA (bible) |
 | `finnish` | finština | 1 | 134 021 | 1 | latinka | exotic | MODERNÍ NÁHRADA (bible) |
+| `ofr` | stará francouzština | 3 | 126 106 | 3 | latinka | north |  |
 | `leonese` | leonština | 1 | 125 103 | 1 | latinka | iberia |  |
 | `estonian` | estonština | 1 | 124 502 | 1 | latinka | exotic | MODERNÍ NÁHRADA (bible) |
 | `coptic` | koptština (bohairská) | 1 | 122 956 | 1 | koptské | mediterranean | Nový zákon; starý překlad užívaný v období |

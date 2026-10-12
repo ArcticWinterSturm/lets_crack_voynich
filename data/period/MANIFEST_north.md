@@ -320,6 +320,12 @@ Source: Project Gutenberg (Gallica-based proofread editions; catalog https://www
 
 Subtotal Middle French: 5 files, 412098 words.
 
+| ofr_villehardouin_conqueste_constantinople.txt | Geoffroi de Villehardouin, De la conqueste de Constantinople | c. 1207-1213 | chronicle | prose | Petitot 1819 (Collection complète des mémoires, 1re série, t. 1) via fr.wikisource, original text only (translation pages left out); year marks and headings removed | 46017 |
+| ofr_clari_estoires_constantinoble.txt | Robert de Clari, Li estoires de chiaus qui conquisent Coustantinoble | c. 1216 | chronicle | prose | Riant 1868 via fr.wikisource; footnote numbers removed; Picard dialect | 34380 |
+| ofr_chretien_lancelot_charrete.txt | Chrétien de Troyes, Li romans de la charrete (Lancelot) | c. 1177-1181 | romance | verse (~7100 lines) | Jonckbloet / Foulet-Uitti mixed edition via fr.wikisource (ms. Cangé 73); verse numbers and folio marks removed | 42583 |
+
+Subtotal Old French (ofr, added 12 Oct 2026 for the wheel breakers, RemoteFox: compare with Old French): 3 files, 122980 words.
+
 ## 6. Middle Dutch (+1 Middle Low German) - `mdu_*.txt`, `mnd_*.txt`
 
 Source: DBNL (https://www.dbnl.org, Digitale Bibliotheek voor de Nederlandse Letteren), epub / PDF downloads of the 'Middeleeuwen' collection (https://www.dbnl.org/titels/index.php?c=15). Most are early prints (incunabula 1477-1531) transcribed in original spelling; epub editorial colophon page skipped; italic expansions of abbreviations kept as plain text. The four verse texts come from the INL CD-ROM Middelnederlands via PDF (`pdftotext`; page headers, verse numbers removed). DBNL: personal/scholarly use; check https://www.dbnl.org/overdbnl/copyright.php before redistribution.

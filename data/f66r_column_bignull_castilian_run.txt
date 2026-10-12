@@ -1,0 +1,6 @@
+castilian: 25 sets, found {12: 24, 13: 1}, cut 0, reaching 13+: 1 (621s)
+castilian: 50 sets, found {12: 49, 13: 1}, cut 0, reaching 13+: 1 (1543s)
+castilian: 75 sets, found {12: 74, 13: 1}, cut 0, reaching 13+: 1 (2579s)
+castilian: 100 sets, found {12: 99, 13: 1}, cut 0, reaching 13+: 1 (3560s)
+castilian: 125 sets, found {12: 124, 13: 1}, cut 0, reaching 13+: 1 (4109s)
+castilian: 150 sets, found {12: 149, 13: 1}, cut 0, reaching 13+: 1 (4632s)
