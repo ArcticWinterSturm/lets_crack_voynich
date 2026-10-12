@@ -1447,7 +1447,7 @@ Ty dva listy k sobě tedy patří nejen pergamenem, ale i obsahem: f66 vypadá j
 
 ### Nápis latinkou u kresby dvou kol na f66r: `u en mue clef`
 
-> ?? **RemoteFox, hypotéza (12. 10. 2026):** V levém dolním rohu listu f66r leží postava a vedle ní je nákres dvou částí šifrovacího kola. Nad nákresem stojí nápis voynichovým písmem, od něj vede šipka dolů a pod šipkou je nápis latinkou, jen se dá špatně přečíst. O vdovách tam není nic. **Čtení: `u en mue clef`,** starofrancouzsky zhruba „kde se v tom mění klíč“. Jisté je `mue clef`, „změň klíč“ nebo „mění klíč“; první slovo je otevřené.
+> ?? **RemoteFox, hypotéza (12. 10. 2026):** V levém dolním rohu listu f66r leží postava a vedle ní je nákres dvou částí šifrovacího kola. Nad nákresem stojí nápis voynichovým písmem, od něj vede šipka dolů a pod šipkou je nápis latinkou, jen se dá špatně přečíst. O vdovách tam není nic. **Čtení: `u en mue clef`,** starofrancouzsky zhruba „kde se v tom mění klíč“. Jisté je `mue clef`, „změň klíč“ nebo „mění klíč“; první slovo je otevřené. **To pod kruhy nemusí být nádoba:** může to být prostě pařez nebo špalek, na který se ty dva šifrovací kotouče připíchnou. A zaráží, jak dobře je na něm perspektiva.
 
 ![Nahoře levý dolní roh listu f66r: nápis voynichovým písmem, pod jeho začátkem šipka dolů, pod ní tři slova latinkou, vedle dva kruhy, nádoba a ležící postava. Dole ta tři slova zvlášť, šestkrát zvětšená se zvednutým kontrastem](images/teorie/f66r_roh_napis.jpg)
 
@@ -1455,7 +1455,8 @@ Co je na skenu:
 
 - **Nápis voynichovým písmem** čte přepis `otcheo,daiin chty ykees,chem` (poslední slovo píše `cheg`; `g` je `m`). Má dvě části: vlevo nad kruhy `otcheo`, `daiin`, `chty`, vpravo nad postavou `ykees`, `chem`.
 - **Pod začátkem levé části stojí znak:** stříška a z její špičky tah dolů. RemoteFox ho čte jako šipku dolů, ne jako písmeno. Tvarem je to stříška `v` z kola, obrácená a s nožkou.
-- **Pod šipkou jsou tři slova latinkou,** tedy tolik, kolik má levá část nápisu nad nimi. Vedle nich dva nestejné kruhy a pod nimi nádoba ([Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)).
+- **Pod šipkou jsou tři slova latinkou,** tedy tolik, kolik má levá část nápisu nad nimi. Vedle nich dva nestejné kruhy a pod nimi válec ([Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)).
+- **Válec je stejně široký jako větší kruh** a je jediná věc v rohu kreslená zešikma: elipsa nahoře, rovné boky, zaoblené dno. Kruhy jsou kreslené zpříma a postava je plochá. Čtené jako rozložený nákres jsou to malý kotouč, velký kotouč a podstavec, na který velký přesně sedne. Čep uprostřed horní plochy nakreslený není, a elipsou nahoře kreslí kniha i nádoby ve farmaceutické části, takže perspektiva sama mezi špalkem a nádobou nerozhodne.
 
 Slova po písmenech (čtení RemoteFox z barevného tisku a moje z výřezů skenu):
 
