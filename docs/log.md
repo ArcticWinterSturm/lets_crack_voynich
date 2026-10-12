@@ -4972,3 +4972,7 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 ### Solver teorií nastavení nad páry znak–slovo (`wheel_pair_solver.py`; voynich-fa, 12. 10. 2026 odpoledne)
 - 825 teorií × 9 zdrojů; kontrola 60/60 z +14, ale 76 rovnocenných (otoč B na A a čti pod B = čti proti A)
 - listy a kolo: nejlepší z +2,3 až +3,2 (náhoda); kniha z až +12 (s→okal, d→aiin), proti přeházenému kolu z +1,3 až +3,0 → I100
+
+### Graf středu jako krok, Mealy proti Moore, jemný posun (`quarter_graph_walk.py`; voynich-fa, 12. 10. 2026 večer)
+- kroky mezi třídami E/EA/A/N: rozdíly 1–2 body od nuly; bity: třída 0,19–0,24, šev 0,11–0,23, třída+šev 0,28–0,46, + třída před nic
+- t po řádku 0,29 → 0,39, po běhu třídy plocho → I101

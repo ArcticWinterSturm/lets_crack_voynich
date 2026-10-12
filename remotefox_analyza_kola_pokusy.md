@@ -1501,6 +1501,14 @@ RemoteFox 12. 10.: constraint solver nad páry (znak, slovo vedle), který vyřa
 
 **Soubory:** `scripts/wheel_pair_solver.py`, `data/wheel_pair_solver_run.txt`, `scripts/wheel_pair_solver_null.py`, `data/wheel_pair_solver_null_run.txt`, FAKTA I100
 
+### Je přechodový graf středu krokem stroje, a je slovo výstup přechodu, nebo stavu?
+
+RemoteFox 12. 10.: „možná to skáče po čtvrtinách a zároveň po úhlech otáček“; původní teorie Mealyho stroj. Stav slova = třída podle obsahu čtvrtin (E, EA, A, N jako cyklus), krok mezi sousedními slovy = stání, k sousedovi dopředu, naproti, zpět. (1) Podíly druhů kroků proti řádkům s přeházenými slovy (100×). (2) Mealy nebo Moore: bity na slovo při předpovědi prvního glyfu slova z vlastní třídy (Moore), z třídy a třídy slova před (Mealy), z posledního glyfu slova před (šev), z třídy a švu, ze všeho; půlky řádků. (3) Jemný posun: podíl `t` proti `k` podle místa v řádku a podle místa v běhu stejné třídy, a obojí naráz. Ruky 1, 2, 3 a všechny.
+
+**Výsledek:** **ne.** (1) Druhy kroků se od nuly liší o 1 až 2 body (stání z +4,5 až +4,9, dopředu z −2 až −6, naproti ruka 2 +4,7 a ruka 3 −4,8): žádná sada skoků z nápisů, rukou ani pohledů. (2) Třída 0,19 až 0,24 bitu, šev 0,11 až 0,23, třída + šev 0,28 až 0,46, se třídou slova před navíc 0,27 až 0,44: třída slova před nepřidá nic nad šev; co vypadá jako Mealy, je šev. Slovo je výstup stavu a posledního znaku slova před, ne přechodu. (3) `t` roste s místem v řádku (všechny ruky 0,29 → 0,39), s místem v běhu třídy ne (0,35, 0,34, 0,35, 0,38) a při pevném místě v řádku běh nic nemění: posun se při změně třídy nenuluje, hrubý stav a jemný posun jsou nezávislé.
+
+**Soubory:** `scripts/quarter_graph_walk.py`, `data/quarter_graph_walk_run.txt`, FAKTA I101
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.

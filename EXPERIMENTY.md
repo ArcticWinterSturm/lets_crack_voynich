@@ -575,6 +575,7 @@ Všechny zápisy (k 8. 10. je jich 64) o kole na f57v, o sloupcích jednotlivýc
 - [Jsou slova na prstencích kola jazyk přepsaný znak za písmeno?](remotefox_analyza_kola_pokusy.md#jsou-slova-na-prstencich-kola-jazyk-prepsany-znak-za-pismeno): ne; prstenec 1 jen tam, kam dosáhne nula (I98).
 - [Je písmeno navíc na začátku řádku totéž co poslední znak slova před?](remotefox_analyza_kola_pokusy.md#je-pismeno-navic-na-zacatku-radku-totez-co-posledni-znak-slova-pred): zčásti; stejný směr, ostřejší, nikdy před `q`; f49v ne (I99).
 - [Vyrábí některé nastavení kola podle znaku slovo vedle něj?](remotefox_analyza_kola_pokusy.md#vyrabi-nektere-nastaveni-kola-podle-znaku-slovo-vedle-nej): ne, 825 teorií, listy náhoda, kniha jen tabulka písmene navíc (I100).
+- [Je přechodový graf středu krokem stroje, a je slovo výstup přechodu, nebo stavu?](remotefox_analyza_kola_pokusy.md#je-prechodovy-graf-stredu-krokem-stroje-a-je-slovo-vystup-prechodu-nebo-stavu): ne; Moore + šev, posun jde s řádkem (I101).
 
 - [Stojí znak `v` jinde než na kole?](remotefox_analyza_kola_pokusy.md#stoji-znak-v-jinde-nez-na-kole): skoro ne, 14 z 15 výskytů je na f57v; bez kontroly.
 - [Je na začátku prstenců nakreslená čára, a kde leží hranice čtvrtin?](remotefox_analyza_kola_pokusy.md#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin): ano, tři tahy na jedné přímce mimo střed; odečteno okem.

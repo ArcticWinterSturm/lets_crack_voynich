@@ -1,0 +1,51 @@
+== 1. druhy kroků mezi třídami sousedních slov (vnitřek řádku), podíl; nula = slova řádku přeházená
+   ruka 1     5945 kroků: stání 0.453 (nula 0.429, z +4.5); dopředu k sousedovi 0.211 (nula 0.228, z -3.8); naproti 0.102 (nula 0.115, z -3.9); zpět k sousedovi 0.234 (nula 0.228, z +1.5)
+   ruka 2     7113 kroků: stání 0.346 (nula 0.354, z -1.5); dopředu k sousedovi 0.195 (nula 0.208, z -3.6); naproti 0.251 (nula 0.231, z +4.7); zpět k sousedovi 0.208 (nula 0.207, z +0.0)
+   ruka 3     8120 kroků: stání 0.374 (nula 0.351, z +4.6); dopředu k sousedovi 0.183 (nula 0.192, z -2.2); naproti 0.246 (nula 0.266, z -4.8); zpět k sousedovi 0.197 (nula 0.191, z +1.4)
+   ruka all  22338 kroků: stání 0.386 (nula 0.372, z +4.9); dopředu k sousedovi 0.194 (nula 0.207, z -5.9); naproti 0.208 (nula 0.213, z -2.3); zpět k sousedovi 0.212 (nula 0.208, z +2.0)
+
+== 2. Mealy nebo Moore: bity na slovo při předpovědi prvního glyfu slova (půlky řádků, průměr obou směrů)
+   klíče: třída slova (Moore); + třída slova před (Mealy); poslední glyf slova před (šev); třída + poslední glyf; všechno
+   ruka 1   třída 0.187; třída+před 0.196; šev 0.111; třída+šev 0.281; vše 0.265
+   ruka 2   třída 0.236; třída+před 0.365; šev 0.233; třída+šev 0.458; vše 0.442
+   ruka 3   třída 0.222; třída+před 0.303; šev 0.215; třída+šev 0.397; vše 0.390
+   ruka all třída 0.225; třída+před 0.313; šev 0.182; třída+šev 0.401; vše 0.395
+
+== 3. jemný posun: podíl t mezi slovy s k nebo t, podle místa v řádku (1..6 od začátku) a podle místa v běhu stejné třídy (1..4)
+   ruka 1   podle místa v řádku: 1:0.37(279) 2:0.36(362) 3:0.39(347) 4:0.45(342) 5:0.52(337) 6:0.41(631)
+            podle místa v běhu třídy: 1:0.41(1154) 2:0.39(548) 3:0.44(272) 4:0.48(324)
+            místo v řádku × místo v běhu (podíl t, n):
+               místo 1: běh 1: 0.33(133) běh 2: 0.40(146)
+               místo 2: běh 1: 0.35(175) běh 2: 0.33(72) běh 3: 0.40(115)
+               místo 3: běh 1: 0.37(170) běh 2: 0.31(58) běh 3: 0.49(43) běh 4: 0.43(76)
+               místo 4: běh 1: 0.46(173) běh 2: 0.42(66) běh 3: 0.42(31) běh 4: 0.49(72)
+               místo 5: běh 1: 0.53(180) běh 2: 0.45(66) běh 4: 0.55(65)
+               místo 6: běh 1: 0.39(323) běh 2: 0.41(140) běh 3: 0.44(57) běh 4: 0.45(111)
+   ruka 2   podle místa v řádku: 1:0.28(415) 2:0.26(495) 3:0.29(471) 4:0.30(470) 5:0.30(471) 6:0.37(1341)
+            podle místa v běhu třídy: 1:0.31(2200) 2:0.31(911) 3:0.33(342) 4:0.36(210)
+            místo v řádku × místo v běhu (podíl t, n):
+               místo 1: běh 1: 0.29(233) běh 2: 0.27(182)
+               místo 2: běh 1: 0.24(289) běh 2: 0.26(102) běh 3: 0.32(104)
+               místo 3: běh 1: 0.28(285) běh 2: 0.32(96) běh 3: 0.29(42) běh 4: 0.31(48)
+               místo 4: běh 1: 0.29(293) běh 2: 0.28(102) běh 3: 0.38(32) běh 4: 0.35(43)
+               místo 5: běh 1: 0.30(285) běh 2: 0.26(100) běh 3: 0.35(52) běh 4: 0.29(34)
+               místo 6: běh 1: 0.36(815) běh 2: 0.37(329) běh 3: 0.34(112) běh 4: 0.41(85)
+   ruka 3   podle místa v řádku: 1:0.23(429) 2:0.26(561) 3:0.30(602) 4:0.33(583) 5:0.33(555) 6:0.40(1910)
+            podle místa v běhu třídy: 1:0.35(2665) 2:0.31(1096) 3:0.33(479) 4:0.32(400)
+            místo v řádku × místo v běhu (podíl t, n):
+               místo 1: běh 1: 0.25(248) běh 2: 0.20(181)
+               místo 2: běh 1: 0.26(322) běh 2: 0.24(136) běh 3: 0.30(103)
+               místo 3: běh 1: 0.32(322) běh 2: 0.28(149) běh 3: 0.26(76) běh 4: 0.29(55)
+               místo 4: běh 1: 0.34(331) běh 2: 0.31(124) běh 3: 0.27(60) běh 4: 0.31(68)
+               místo 5: běh 1: 0.34(317) běh 2: 0.39(115) běh 3: 0.28(58) běh 4: 0.20(65)
+               místo 6: běh 1: 0.41(1125) běh 2: 0.38(391) běh 3: 0.42(182) běh 4: 0.36(212)
+   ruka all podle místa v řádku: 1:0.29(1191) 2:0.29(1508) 3:0.32(1510) 4:0.35(1480) 5:0.36(1440) 6:0.39(4103)
+            podle místa v běhu třídy: 1:0.35(6375) 2:0.34(2710) 3:0.35(1158) 4:0.38(989)
+            místo v řádku × místo v běhu (podíl t, n):
+               místo 1: běh 1: 0.28(653) běh 2: 0.29(538)
+               místo 2: běh 1: 0.28(826) běh 2: 0.29(339) běh 3: 0.33(343)
+               místo 3: běh 1: 0.31(829) běh 2: 0.31(316) běh 3: 0.34(178) běh 4: 0.36(187)
+               místo 4: běh 1: 0.35(843) běh 2: 0.33(310) běh 3: 0.33(129) běh 4: 0.38(198)
+               místo 5: běh 1: 0.37(826) běh 2: 0.36(297) běh 3: 0.36(143) běh 4: 0.34(174)
+               místo 6: běh 1: 0.39(2398) běh 2: 0.39(910) běh 3: 0.39(365) běh 4: 0.39(430)
+
