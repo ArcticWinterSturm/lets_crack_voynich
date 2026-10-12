@@ -4,7 +4,7 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 ## Právě se dělá
 
-Stav k 12. 10. 2026, 17:40. Na pozadí neběží nic (voynich-fa). Dnešek prošel: detektor jazyka (`scripts/language_model.py`), stará francouzština v korpusu, sloupec, střed a prstence kola proti 19 jazykům (I92, I97, I98), texty stranou žíháním (I102), písmeno navíc proti švu (I99), solver nastavení nad páry (I100), graf středu jako krok (I101). Otevřené: lamač kola jako součin funkcí s detektorem na konci (navržený, nepsaný); stav = (čtvrtina řádku, konec slova před) a dva testy (opakovaná slova ve stejném stavu, rozdělení slova na klíč a obsah); mezera jako znak kola. Skripty na rozbor gramatiky nad přepisem bez znaků, které znaky nejsou, a stránka [Abeceda](remotefox_abeceda.md) jsou věc druhé relace.
+Stav k 12. 10. 2026, 23:00. Na VPS (kitakitsune, jeden proces) běží sudoku po stavech (`scripts/state_sudoku.py`, výpis `data/state_sudoku_run.txt`, odhad tři hodiny): volná záměna glyf → písmeno zvlášť pro každý z 64 stavů (třída slova × půlka řádku × poslední glyf slova před), jedno jazykové skóre, proti náhodnému rozdělení do stavů; šest jazyků, kontrola jazyk pod klíčem závislým na stavu. Dnešek je shrnutý na stránce [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md). Na Pi neběží nic.
 
 Hotové věci jsou hned níž.
 
