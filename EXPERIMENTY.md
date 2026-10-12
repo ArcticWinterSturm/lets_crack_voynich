@@ -570,6 +570,7 @@ Všechny zápisy (k 8. 10. je jich 64) o kole na f57v, o sloupcích jednotlivýc
 - [Je řada abeceda po pořádku a zobáček prstence 4 nastavení?](remotefox_analyza_kola_pokusy.md#je-rada-abeceda-po-poradku-a-zobacek-prstence-4-nastaveni): ne, ve třech podobách (I93).
 - [Jsou páry značek záměna, kterou je vidět ve slovníku?](remotefox_analyza_kola_pokusy.md#jsou-pary-znacek-zamena-kterou-je-videt-ve-slovniku): dvojího druhu, nerozhodnuto (I94).
 - [Jde čtvrtina kola po řádku dopředu?](remotefox_analyza_kola_pokusy.md#jde-ctvrtina-kola-po-radku-dopredu): slabě ano, ale jako místo v řádku, ne stav (I95).
+- [Jde s místem v řádku i počet `e` a smyčka vysokého znaku?](remotefox_analyza_kola_pokusy.md#jde-s-mistem-v-radku-i-pocet-e-a-smycka-vysokeho-znaku): počet `e` ne, `k`/`t` ano (I96).
 
 - [Stojí znak `v` jinde než na kole?](remotefox_analyza_kola_pokusy.md#stoji-znak-v-jinde-nez-na-kole): skoro ne, 14 z 15 výskytů je na f57v; bez kontroly.
 - [Je na začátku prstenců nakreslená čára, a kde leží hranice čtvrtin?](remotefox_analyza_kola_pokusy.md#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin): ano, tři tahy na jedné přímce mimo střed; odečteno okem.

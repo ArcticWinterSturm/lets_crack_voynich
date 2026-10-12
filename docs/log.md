@@ -4948,3 +4948,10 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 - páry (`mark_pairs_inverse.py`): překryv zbytků, 153 dvojic: `o d` vpředu −7,0 (3.), `o k` −4,8, `l o` +5,5, `y f` +5,8; vzadu `l m` +15,9, `o d` +15,0; `o`/`q` −17,7, `y`/`n` −32; I94
 - čtvrtiny (`quarter_walk.py`, `quarter_walk_position.py`): dopředu z měnících se kroků 53,4 % proti 50,0 ± 0,3 (z +11), ruce 56/52,5/53; nula se švem z +13,5; půlky řádku z +5; A po místě 33 → 52 %; nula držící místo z −2,0 až +0,9: místo, ne stav; I95
 - → slovo za písmeno a kolo jako abeceda ne; v řádku je spád od `e` k `a` daný místem slova
+
+### Počet `e` a smyčka vysokého znaku podle místa v řádku (`line_position_profile.py`; voynich-fa, 12. 10. 2026)
+- řádky 9+ slov, místa 1 až 8 od začátku a −2 až −9 od konce, nula slova přeházená uvnitř řádku
+- počet `e` ve slovech s `e`: 1,42 → 1,37 (z +2,2); s lavicí za dvě 2,58 → 2,39 (z +5,5, hlavně místo 1)
+- dvě smyčky mezi slovy s vysokým znakem: 0,30 → 0,44 (z −9,9 od začátku, +8,3 od konce); ruce −3,7 / −3,9 / −10,3
+- kontrola jen `k`/`t`, bez `p`/`f`, bez prvních řádků: 0,27 → 0,38 (z −8,9); uvnitř E 0,24 → 0,34 (−6,5); uvnitř A 0,25 → 0,38 (−5,3)
+- → `k`/`t` jde s místem v řádku, počet `e` ne; I96

@@ -1462,6 +1462,13 @@ RemoteFox (12. 10. 2026): stav pomůcky není políčko, ale čtvrtina; v jedné
 
 **Soubory:** `scripts/quarter_walk.py`, `data/quarter_walk_run.txt`, `scripts/quarter_walk_position.py`, `data/quarter_walk_position_run.txt`, FAKTA I95
 
+### Jde s místem v řádku i počet `e` a smyčka vysokého znaku?
+Když je čtvrtina místo v řádku (I95), má s ním jít i to, co třetí prstenec ukazuje jako řadu: počet `e` (3 3 2 2 1 0) a smyčka vysokého znaku (`k`, `f` jedna, `t`, `p` dvě; na prstencích jde `k` první a `t` druhé). Pro každé místo v řádku od začátku (1 až 8, první slovo vynecháno) a od konce (−2 až −9) průměrný počet `e` ve slovech, která `e` mají, a podíl dvou smyček mezi slovy s vysokým znakem; nula slova přeházená uvnitř řádku, z-skóre po místech a spád mezi prvními a posledními třemi místy. Řádky s devíti a více slovy, ruce 1, 2, 3. Kontrola: jen `k` proti `t`, bez `p`/`f`, bez prvních řádků odstavců, a zvlášť uvnitř slov s `e` a uvnitř slov s `a`.
+
+**Výsledek:** **počet `e` ne, smyčka ano.** Počet `e` po řádku skoro neklesá (1,42 → 1,37, spád z +2,2; s lavicí za dvě `e` z +5,5, hlavně druhé slovo řádku). Podíl dvou smyček roste od 30 % na druhém slově k 44 až 45 % u konce (spád z −9,9 od začátku, +8,3 od konce), u všech rukou (ruka 1 z −3,7, ruka 2 −3,9, ruka 3 −10,3). Kontrola drží: jen `k` proti `t`, bez `p`/`f` a bez prvních řádků: `t` 27 % na místech 1 až 3 a 38 % na 6 až 8 (z −8,9), uvnitř slov s `e` 24 → 34 % (z −6,5), uvnitř slov s `a` 25 → 38 % (z −5,3). Volba `k`/`t`, kterou B2 vedla jako volnou (rám slova, sousedé ani písař ji nepředpoví), tedy jde s místem slova v řádku, nezávisle na třídě slova. Sedí to na pořadí smyček na prstencích (třetí prstenec poprvé s `k`, podruhé s `t`; `t`/`p` v prvním prstenci v jednom oblouku) líp než spád `e` → `a`. Meze: míra je spád po místech, ne tvar řady; jestli jde o kolo cvakané po slovech, nebo o zvyk ruky, to neodliší; `p`/`f` vyloučeny jen v kontrole.
+
+**Soubory:** `scripts/line_position_profile.py`, `data/line_position_profile_run.txt`, FAKTA I96
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.
