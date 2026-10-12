@@ -585,6 +585,7 @@ Všechny zápisy (k 8. 10. je jich 64) o kole na f57v, o sloupcích jednotlivýc
 - [Nese nevázaná část slova jazyk, jedno písmeno na slovo?](remotefox_analyza_kola_pokusy.md#nese-nevazana-cast-slova-jazyk-jedno-pismeno-na-slovo): ne (I108).
 - [Čte řada jako abeceda po pořádku s některým otáčením list f66r?](remotefox_analyza_kola_pokusy.md#cte-rada-jako-abeceda-po-poradku-s-nekterym-otacenim-list-f66r): ne, 7040 hypotéz (I109).
 - [Má obsah slov v pořadí po řádku stavbu, bez jazyka?](remotefox_analyza_kola_pokusy.md#ma-obsah-slov-v-poradi-po-radku-stavbu-bez-jazyka): ano, malá; jádro jako číslo drží asi čtyři slova, řádek má barvu (I110).
+- [Je holé `c` přepisu `e`?](remotefox_analyza_kola_pokusy.md#je-hole-c-prepisu-e): ne, je to načatá lavice kolem vysokého znaku (I111).
 
 - [Stojí znak `v` jinde než na kole?](remotefox_analyza_kola_pokusy.md#stoji-znak-v-jinde-nez-na-kole): skoro ne, 14 z 15 výskytů je na f57v; bez kontroly.
 - [Je na začátku prstenců nakreslená čára, a kde leží hranice čtvrtin?](remotefox_analyza_kola_pokusy.md#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin): ano, tři tahy na jedné přímce mimo střed; odečteno okem.

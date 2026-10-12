@@ -1585,6 +1585,14 @@ RemoteFox 12. 10. večer: kolo není generátor; obsah může nést jádro jako 
 
 **Soubory:** `scripts/content_sequence_mi.py`, `data/content_sequence_mi_run.txt`, `scripts/content_distance_profile.py`, `data/content_distance_profile_run.txt`, FAKTA I110
 
+### Je holé `c` přepisu `e`?
+
+RemoteFox 12. 10.: holé `c` jako písmeno neexistuje, je to `e`, kterému ruka protáhla hlavičku do vysokého znaku vedle; `c` na kole se čte jako `e` na téže úvaze. Pro holé `c` (ne část `ch`, `sh`, `ckh`, `cth`, `cph`, `cfh`) a pro každý glyf od 150 výskytů profil: co stojí před ním, co za ním, místo ve slově (první, uvnitř, poslední); vzdálenost profilu `c` od profilu každého glyfu (total variation, průměr tří). Nula: 110 výskytů je málo, proto vzdálenost `c` od `e` proti vzdálenosti náhodného vzorku 110 výskytů samotného `e` od `e` (200×).
+
+**Výsledek:** **`c` není `e` na místě `e`, je to načatá lavice.** Holé `c` v odstavcích: 110 výskytů, 48 % na začátku slova, 64 % těsně před `t` (37 %) nebo `k` (27 %), před ním mezera (49 %) nebo `o` (16 %). Nejblíž je profil `cth` (0,32), pak `o` (0,36), `cph` (0,36), `ch` (0,39); `e` je daleko (0,65, vzorek `e` od `e` 0,07 ± 0,02, z +39). Úvaha o tahu sedí: je to první tah lavice kolem vysokého znaku bez druhého tahu, `ct…` je načaté `cth`; jako samostatné písmeno `c` neexistuje. Čtení `c` na kole jako `e` tím není podepřené ani vyvrácené; drží jen nepřímo přes to, že lavice se chovají jako běhy `e` (I107).
+
+**Soubory:** `scripts/bare_c_as_e.py`, `data/bare_c_as_e_run.txt`, FAKTA I111
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.

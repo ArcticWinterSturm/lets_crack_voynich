@@ -10,6 +10,7 @@ Hotové věci jsou hned níž.
 
 ## 12. 10. 2026
 
+- **Holé `c` není `e`, je to načatá lavice kolem vysokého znaku:** 64 % před `t`/`k`, profil nejblíž `cth`, od `e` daleko (z +39). Stránka [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md) přepsaná se slovníčkem pojmů. → `scripts/bare_c_as_e.py`, `docs/FAKTA.md` I111
 - **Nová stránka [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md):** celý pracovní obraz šifry pro RemoteFox (axiomy, co stroj po řádku dělá, klíč a obsah ve slově, čtení znaků, co padlo, kde to stojí).
 - **Obsah slov má v pořadí po řádku malou stavbu nad šev i drift:** jádro jako číslo (smyčky × počet `e`) 0,04 až 0,05 bitu mezi sousedy ve všech rukách, drží do čtyř slov; řádek má vlastní barvu (rozptyl smyček mezi řádky z +7). Něco se nastavuje po řádcích, něco drží uvnitř řádku. → `scripts/content_sequence_mi.py`, `scripts/content_distance_profile.py`, `docs/FAKTA.md` I110
 - **Nevázaná část slova nenese jazyk jako jedno písmeno na slovo:** proudy posledních glyfů, koncovek, počtu `e` i jádra mají po nejlepší záměně stejné bity jako přeházené, ve všech rukách i po skupinách řádků. → `scripts/content_stream_climb.py`, `docs/FAKTA.md` I108

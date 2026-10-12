@@ -1,0 +1,39 @@
+holé c: 110 výskytů; před ním: [('_', 54), ('o', 18), ('ch', 9), ('e', 9), ('k', 4), ('d', 4)]; za ním: [('t', 41), ('k', 30), ('y', 10), ('o', 10), ('f', 4), ('a', 4)]; místo ve slově: Counter({'inside': 55, 'first': 53, 'alone': 1, 'last': 1})
+
+vzdálenost profilu (před, za, místo ve slově) každého glyfu od profilu holého c, nejbližší první:
+    cth 0.322  (884 výskytů)
+      o 0.356  (22337 výskytů)
+    cph 0.363  (198 výskytů)
+     ch 0.392  (10139 výskytů)
+      p 0.399  (1293 výskytů)
+      f 0.450  (353 výskytů)
+     sh 0.460  (4252 výskytů)
+      d 0.464  (11861 výskytů)
+      s 0.485  (2257 výskytů)
+    ckh 0.492  (863 výskytů)
+      t 0.546  (5138 výskytů)
+      k 0.590  (9191 výskytů)
+      l 0.638  (9477 výskytů)
+      q 0.639  (5342 výskytů)
+      e 0.649  (18098 výskytů)
+      a 0.652  (12854 výskytů)
+      h 0.683  (206 výskytů)
+    iii 0.748  (172 výskytů)
+      r 0.784  (6543 výskytů)
+      i 0.790  (2400 výskytů)
+      y 0.793  (16106 výskytů)
+     ii 0.803  (4057 výskytů)
+      m 0.902  (934 výskytů)
+      n 0.974  (5800 výskytů)
+
+vzdálenost c od e 0.649; vzorek 110 výskytů samotného e od e: 0.072 ± 0.015 (z +39.3, podíl vzorků dál než c: 0.00)
+   pro srovnání ch: c od ch 0.392, vzorek ch od ch 0.079
+   pro srovnání sh: c od sh 0.460, vzorek sh od sh 0.070
+   pro srovnání  o: c od o 0.356, vzorek o od o 0.099
+   pro srovnání  a: c od a 0.652, vzorek a od a 0.082
+   pro srovnání  y: c od y 0.793, vzorek y od y 0.068
+
+profil c proti e a ch (před | za | místo):
+    c: před _:0.49 o:0.16 ch:0.08 e:0.08 k:0.04 | za t:0.37 k:0.27 y:0.09 o:0.09 f:0.04 | inside:0.50 first:0.48 alone:0.01 last:0.01
+    e: před ch:0.26 e:0.26 k:0.20 sh:0.14 t:0.08 | za d:0.27 e:0.26 y:0.21 o:0.16 a:0.02 | inside:0.99 first:0.01 last:0.00 alone:0.00
+   ch: před _:0.55 k:0.10 t:0.09 l:0.07 p:0.07 | za e:0.46 o:0.24 y:0.09 d:0.07 a:0.04 | first:0.55 inside:0.44 last:0.00 alone:0.00
