@@ -4883,3 +4883,14 @@ Devět agentů, jeden na každé hlášení o pravidelnosti a dva na postupy pou
 - v `e`-zápisu (lavice `ee`, `sh` `ee` s háčkem, `c` `e`) mají `okeeod`, `lkeeol`, `dkedar`, `rkedam` jádro `k` + běh `e` a rámy `o…od`, `l…ol`, `d…dar`, `r…dam`; vpředu místa 1 až 4 řady v pořadí, vzadu `d l r m` (místa 3, 2, 4, 8); dvojice značek = rám zvlášť (první značka začátek, obě konec)
 - první prstenec: `soeos` `vs ar` `okees` `o d` `soef(ch)ees` `l m` `sos` souměrné kolem `o d`, jádro `k ee` / `f eeee` v rámu `s…s`
 - → hypotéza na stránce analýzy kola, kapitola pod „Prstence 1 a 3: rewrite rules“, neměřeno, bez řádku FAKTA; tabulka čtení kola má čísla řádků a obrázek výřezů; `sh` čteme jako jeden znak
+
+## 12. 10. 2026, noc (voynich-fa)
+
+RemoteFox: stránka Vlastnosti šifry (`SIFRA.md`) je zastaralá, přepsat hlavně podle teorií v analýze kola. Přečteno předtím všech pět stránek `remotefox_*.md` celých a přepracovaný katalog gramatiky.
+
+### Stránka `SIFRA.md` přepsaná na stav k 12. 10. 2026 (voynich-fa; žádný skript, nic se neměřilo)
+- úvod a Krátce v novém rámci: kolo na f57v je stroj (axiom od 9. 10.), náhodnost pořadí slov je výchozí bod; odstavec o recenzích z úvodu pryč
+- nový oddíl „Kolo na f57v jako stroj“: stavba (dvě kola, vnitřním se točí a u něj se začíná, pět znaků kola, řada střídá začátek a konec), co stroj dělá s textem (I90, spoj čtyřikrát, rámy, 3 3 2 2 1 0, slova bez značky 22 z 37, smyčka 39 ze 40), inverze (17 slov jen z kola, 15 u značek), list f66r (11 ze 14 proti 0 z 11; 18 dvojic z 24), abeceda po opravě (12 znaků samo = 60 %, po snížení chybí jen `e`, 90 % na čtvrtém prstenci), co je otevřené
+- tabulka klíčů: řádek o kole přepsaný (vyloučené jsou způsoby obsluhy, ne kolo), nové řádky pokus 23, znak na okraji, natočení vnitřního kola; Jednotka: rodina `a` (P52), lavice, znaky, které znaky nejsou (P50, P51); Stav: řádek I90; Vyloučené: písmeno za znak přes řadu, dva řádky bloku, páry jako záměna; „Co šifra ještě být může“: rámec teorie RemoteFox nahoře, stroje před kolem pod vlastním nadpisem; „Kde testy nevidí“: inverze, natočení pod 10 až 20 % slov, ruka 1, přiřazení znaků k řádkům f66r
+- kotvy `#provedeni`, `#popisky`, `#co-je-jako-sifra-vyloucene`, `#co-sifra-jeste-byt-muze` zůstaly; čísla opsaná ze stránek analýzy kola, teorie a abecedy
+- → bez řádku FAKTA; `docs/gramatika/KATALOG.md` (rozdělaný jinou relací) nedotčen
