@@ -62,41 +62,6 @@ Přehled znaků a písmen, kterými je zapisuje přepis, k tisku na jednu strán
 
 ![tabulka písma k tisku](images/pismo/abeceda_k_tisku.png)
 
-### Kolikrát který znak v přepisu stojí
-
-Počítáno přes celý přepis (všechny druhy textu, u nejistých míst první čtení). Běh čárek je jeden znak: `ii` jsou dvě čárky, `iii` tři.
-
-**Běžné znaky**
-
-| znak | `o` | `e` | `y` | `a` | `d` | `ch` | `l` | `k` | `r` | `n` | `t` | `q` |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| kolikrát | 25 661 | 20 430 | 17 919 | 14 829 | 13 215 | 11 094 | 10 659 | 10 197 | 7 599 | 6 186 | 6 084 | 5 436 |
-
-| znak | `sh` | `ii` | `s` | `i` | `p` | `m` | `cth` | `ckh` | `f` | `cph` | `iii` | `g` |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| kolikrát | 4 534 | 4 398 | 2 825 | 2 617 | 1 465 | 1 071 | 923 | 898 | 429 | 211 | 184 | 154 |
-
-**Vzácné znaky**
-
-| znak | `h` | `c` | `cfh` | `x` | `v` | `b` | `j` | `u` | `z` | `I` | `iiii` |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| kolikrát | 278 | 179 | 74 | 41 | 15 | 15 | 14 | 9 | 9 | 1 | 1 |
-
-**Znaky bez písmene**
-
-Přepis je píše číslem (`@169;`). Různých je 85, z toho 51 stojí v celém rukopisu jednou. Čtyři z nich tvoří řadu na kole f57v a jinde než tam a ve sloupci na f66r nejsou (rozbor v [teorii kola](remotefox_analyza_kola.md#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady)):
-
-| znak | `169` | `170` | `171` | `172` |
-|---|---:|---:|---:|---:|
-| kolikrát | 5 | 5 | 5 | 6 |
-
-### Co v přehledu není samostatné písmeno
-
-- **`ckh`, `cth`, `cph`, `cfh`** jsou lavice (`ch`), do které je vepsán vysoký znak. Přepis je zapisuje třemi písmeny, ale píšou se jedním tahem pera jako jeden tvar. `cfh` je z nich nejvzácnější.
-- **`c` a `h` samotné** jsou levá a pravá půlka lavice, když stojí zvlášť nebo v neobvyklém spojení (`cto`, `chh`). V počtech nahoře jsou i ty, které přepis píše do složených závorek jako součást slitého znaku.
-- **Apostrof `'`** znamená háček nad znakem. Lavice s háčkem je `sh`; zápis `ch'` proto říká totéž co `sh`, jen že ho přepisovač viděl napsaný jinak.
-- **Velké písmeno** (`I`) znamená znak spojený s následujícím. `I` je čárka `i` s vodorovným tahem nahoře, opticky skoro `c`. V rukopisu je jednou, na kole f57v.
-
 ### Odkud přepis své znaky bere
 
 Abecedu přepisu (EVA) a její rozšíření o číslované znaky popisuje web René Zandbergena: [výklad přepisů](https://www.voynich.nu/transcr.html), [tabulka základních znaků](https://www.voynich.nu/img/extra/eva01.gif), [tabulka číslovaných znaků](https://www.voynich.nu/img/extra/eva01x_RZ.gif) a [popis formátu souboru](https://www.voynich.nu/software/ivtt/IVTFF_format.pdf). Tamní tabulky jsou kreslené písmem vyrobeným podle rukopisu; výřezy tady jsou přímo ze skenů.
