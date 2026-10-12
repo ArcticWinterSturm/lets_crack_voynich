@@ -4994,3 +4994,8 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 
 ### Lavice jako běhy e (`benches_as_e.py`; voynich-fa, 12. 10. 2026 večer)
 - dvojčata: ch→ee 253/2412 typů, ch→e 394; sh→eye 0, sh→ee 156/1072, sh→e 233; místo E 0,489, C 0,506, S 0,431 (z −9) → I107; modrý blok na abecedě
+
+### Obsahové proudy a lamač jako součin funkcí (`content_stream_climb.py`, `wheel_brute.py`; voynich-fa, 12. 10. 2026 večer, zčásti na VPS kitakitsune)
+- 16 proudů (poslední glyf, koncovka, počet e, jádro × ruky): bity po záměně = přeházené; skupiny podle prvního znaku totéž → I108
+- lamač 7040 hypotéz nad f66r a rukou 1: špička statická, jen koncovky, 3,8 bitu, salát; kontrola 4. z 5280 → I109
+- VPS: OOM při čtyřech procesech navíc zabil syncthing, commafeed a tmux (nahodily se jen první dva); od teď nejvýš dva procesy, nice 19

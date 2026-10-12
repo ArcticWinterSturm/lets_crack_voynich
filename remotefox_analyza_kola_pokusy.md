@@ -1561,6 +1561,22 @@ Totéž co u vysokého znaku v lavici: dvojčata (slovo s lavicí rozepsané, `c
 
 **Soubory:** `scripts/benches_as_e.py`, `data/benches_as_e_run.txt`, FAKTA I107
 
+### Nese nevázaná část slova jazyk, jedno písmeno na slovo?
+
+RemoteFox 12. 10.: když je klíčem slova začátek a vysoký znak (I103), je plaintext v tom, co stav neváže. Z textu proud, kde za každé slovo stojí jen jeho poslední glyf, nebo koncovka, nebo počet `e` (lavice za dvě, vysoký v lavici za vysoký a dvě), a pro kontrolu první glyf jádra (klíčová část, nemá vyjít); po rukách 1, 2, 3 a všech, okno 3000 slov. Na proud stejný lamač jako na texty stranou (I102): žíhání záměny symbol → písmeno s trigramy, slovník jako rozhodčí, 8 jazyků, nula přeházený proud (2×), kontrola jazyk pod klíčem. Druhé kolo (RemoteFox: šifra se mění po řádcích, vzít řádky se stejným prvním znakem): řádky seskupené podle prvního glyfu prvního slova, 15 skupin od 150 řádků, proudy koncovek a posledních glyfů.
+
+**Výsledek:** **ne.** Ve všech 16 proudech jsou bity po nejlepší záměně rovné přeházenému proudu (rozdíl do 0,05; např. ruka 1 poslední glyf 3,30 proti 3,29, všechny ruky koncovka 3,47 proti 3,43), slovníkový podíl 2 až 8 bodů nad přeházeným, u jádra totéž; kontrola jazyk pod klíčem se vrací na bity čistého textu. Skupiny podle prvního znaku: stejný obraz (zapsáno po doběhnutí). Proud „jedno písmeno na slovo“ nemá v pořadí slov žádnou stavbu, ať se ze slova vezme kterákoli část; obsah tedy není jedno písmeno na slovo v pořadí slov, ani pod pevným klíčem, ani po skupinách řádků.
+
+**Soubory:** `scripts/content_stream_climb.py`, `data/content_stream_climb_run.txt`, `data/content_stream_climb_skupiny_run.txt`, FAKTA I108
+
+### Čte řada jako abeceda po pořádku s některým otáčením list f66r?
+
+RemoteFox 12. 10. ráno: „vzít jednu větu a projet to všemi iteracemi kola s detektory“. Pole hypotéz jako součin funkcí: řada sedmnácti jako abeceda po pořádku (latinská 23 nebo italská 21 písmen, start 0 až 22, po směru nebo proti) × otáčení před slovem (staticky; podle místa posledního glyfu slova před v řadě; o jedno místo na slovo; o jedno na čtvrtinu řádku; podle písmene navíc na začátku řádku) × co se ze slova čte (vše; jen znaky s místem v řadě; jen koncovka; jen jádro) × čtení znaků (jak je psáno; lavice `ee`/`eye`; vysoký v lavici `k` + `ee`; rodina `a` jeden znak): 7040 hypotéz, každá udělá z f66r (294 slov) proud písmen, skóre bity trigramů v 8 jazycích a slovníkový podíl. Nula je pole samo (medián a rozptyl špatných hypotéz). Kontrola: stará francouzština zašifrovaná jednou hypotézou pole do znaků řady; totéž nad prvními 3000 slovy ruky 1.
+
+**Výsledek:** **ne.** Kontrola: zasazená hypotéza na 4. místě z 5280 (tři nad ní jsou na tom textu rovnocenné). f66r: nejlepší 3,80 bitu (+6,4 sd nad mediánem pole 5,41), „staticky, jen koncovka, italská abeceda od 18 pozpátku“, čte `dert sese dsee sese erde sese sere`; všech 15 nejlepších je statických a skoro všechny jen z koncovek, žádné otáčení podle švu, místa ani písmene navíc. Ruka 1: táž špička, `errer rere errer deut deut`, 3,76 bitu. Jazyk by měl 3,0 až 3,3 bitu a slova; tohle je přejmenování koncovek `y`/`dy`.
+
+**Soubory:** `scripts/wheel_brute.py`, `data/wheel_brute_run.txt`, `data/wheel_brute_ruka1_run.txt`, FAKTA I109
+
 ## Pokusy se stroji a koly
 
 Pomůcky postavené podle f57v a sloupců a to, co napíšou.

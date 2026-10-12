@@ -582,6 +582,8 @@ Všechny zápisy (k 8. 10. je jich 64) o kole na f57v, o sloupcích jednotlivýc
 - [Chová se některý glyf jako mezera?](remotefox_analyza_kola_pokusy.md#chova-se-nektery-glyf-jako-mezera): vysoké znaky a lavice přerušují paměť víc než mezera (I105).
 - [Je vysoký znak v lavici `e` + vysoký znak + `e`?](remotefox_analyza_kola_pokusy.md#je-vysoky-znak-v-lavici-e-vysoky-znak-e): sedí se složeninou (I106).
 - [Jsou lavice `ch` a `sh` běhy `e`?](remotefox_analyza_kola_pokusy.md#jsou-lavice-ch-a-sh-behy-e): `ch` jako `ee`/`e`; `sh` jako `ee`/`e` s něčím navíc, `eye` se nepíše (I107).
+- [Nese nevázaná část slova jazyk, jedno písmeno na slovo?](remotefox_analyza_kola_pokusy.md#nese-nevazana-cast-slova-jazyk-jedno-pismeno-na-slovo): ne (I108).
+- [Čte řada jako abeceda po pořádku s některým otáčením list f66r?](remotefox_analyza_kola_pokusy.md#cte-rada-jako-abeceda-po-poradku-s-nekterym-otacenim-list-f66r): ne, 7040 hypotéz (I109).
 
 - [Stojí znak `v` jinde než na kole?](remotefox_analyza_kola_pokusy.md#stoji-znak-v-jinde-nez-na-kole): skoro ne, 14 z 15 výskytů je na f57v; bez kontroly.
 - [Je na začátku prstenců nakreslená čára, a kde leží hranice čtvrtin?](remotefox_analyza_kola_pokusy.md#je-na-zacatku-prstencu-nakreslena-cara-a-kde-lezi-hranice-ctvrtin): ano, tři tahy na jedné přímce mimo střed; odečteno okem.

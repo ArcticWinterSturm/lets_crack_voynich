@@ -1,0 +1,109 @@
+16 proudů (okno 3000 slov), 8 jazyků, žíhání 2 x 6000, nula 2 přeházení, kontrola jazyk pod klíčem
+
+== kontrola: jazyk pod náhodným klíčem: bity po výstupu | podíl ve slovech 4+ || přeházený: bity | podíl
+   ofr         2.96 | 0.61 || 4.27 | 0.07
+   latin       3.22 | 0.79 || 4.49 | 0.09
+   frm         3.00 | 0.46 || 3.73 | 0.13
+   oldczech    3.22 | 0.45 || 3.60 | 0.26
+   mhg         3.02 | 0.42 || 3.67 | 0.24
+   italianmed  3.14 | 0.69 || 4.39 | 0.09
+   castilian   3.14 | 0.78 || 4.43 | 0.16
+   enhg        3.23 | 0.46 || 3.76 | 0.28
+
+== proudy: jazyk, podíl ve slovech 4+ po nejlepší záměně (přeházený proud), bity (přeházený)
+-- ruka 1, počet e (3000 slov, 6 symbolů)
+     oldczech    words 0.41 (shuffled 0.37)  bits 3.43 (shuffled 3.40)  siie ssis ssus ssus sssi siie ssti suii ssusis sssi siesi siuei ssis ssis uisie suise sssi siii sssi
+     enhg        words 0.41 (shuffled 0.37)  bits 3.51 (shuffled 3.52)  ssiii eisse siiii iiii iiii seet tsit siit siii seist siii iiii seit siit sitt ssii isse ueint itse 
+     mhg         words 0.29 (shuffled 0.28)  bits 3.59 (shuffled 3.57)  ssii siiii iiii uiiii iiii iesi siii suei siii iiii uiii sssii stein iiii ssiiii ueisse uiiii uiiii 
+     castilian   words 0.27 (shuffled 0.26)  bits 3.62 (shuffled 3.61)  essa esse essa ueses uase auses essa ssia essa seis uuas ause uase euas luses uuea asas uees lsss ss
+     záměna: 0=i 1=t 2=s 3=e 4=u 5=n
+-- ruka 1, koncovka (3000 slov, 18 symbolů)
+     castilian   words 0.24 (shuffled 0.16)  bits 4.10 (shuffled 4.09)  pasaie osan sssi esse sasos osseo sssa astas sare este miel sssa assi aues sisa osar pasas iiii tres
+     latin       words 0.18 (shuffled 0.14)  bits 4.07 (shuffled 3.98)  iiii iuit isti isti iiii iiii uiui iuit ursi tiua uiuit cies sistet siti usus diei uiii uiti iiii ic
+     oldczech    words 0.35 (shuffled 0.33)  bits 3.48 (shuffled 3.43)  caii iesu uiiti uisi iiii siii uset uiiii iies siii iiii uiii uiiii iiii iiii uiiii ususe ciii suisi
+     italianmed  words 0.10 (shuffled 0.09)  bits 4.07 (shuffled 4.02)  iiii iiii iiii iiii lolli uiti liti iiii elli iiii iiii iiii iiii utili ieta trai iiii piii iiii lit
+     záměna: -=a aiiin=g aiin=e ain=n al=l am=f ar=d dy=t edy=q eedy=b eey=c ey=r l=m n=p ol=i or=o r=u y=s
+-- ruka 1, poslední glyf (3000 slov, 20 symbolů)
+     oldczech    words 0.43 (shuffled 0.35)  bits 3.30 (shuffled 3.29)  iiii usie uies iste siiii ssti iiii uiieu uiii uidi siie siie sieui iesis ieii sssi ieii siie siesi 
+     frm         words 0.11 (shuffled 0.08)  bits 3.37 (shuffled 3.34)  ssse este test teste estes aient test esse isse ssis ssse este este esse esse este este ssie esse es
+     latin       words 0.39 (shuffled 0.37)  bits 3.58 (shuffled 3.54)  ssui ssiu ssis suus sssis esse disi esis ssis sssii uiuus sssi sssii ssii siii ssis ssuiii suis siii
+     castilian   words 0.30 (shuffled 0.28)  bits 3.54 (shuffled 3.50)  sssu esse esas ases sssu esse ases esse esse esse ssea ases esse ssss esse sssu esse esse esse ases 
+     záměna: a=c b=p ch=l ckh=m cth=o d=u e=d g=t i=a k=d l=i m=e n=e o=s p=r r=s s=t sh=a t=u y=i
+-- ruka 2, poslední glyf (3000 slov, 15 symbolů)
+     latin       words 0.33 (shuffled 0.30)  bits 3.61 (shuffled 3.62)  sssu usus usti uiii esse usui sssis esus sssiu esui uuis sssu uiii uisus sesus siue iussu ssis sssii
+     ofr         words 0.08 (shuffled 0.06)  bits 3.48 (shuffled 3.47)  tere tere tret erre sist entre tret tere teste treite sert estes eure este eres tere eust tere este 
+     oldczech    words 0.48 (shuffled 0.45)  bits 3.36 (shuffled 3.34)  siui suii siii iiti siui siie usie uesli siiii sini iiii siie ieii uiese ieii iiii lsuii ieii siii s
+     enhg        words 0.41 (shuffled 0.41)  bits 3.56 (shuffled 3.55)  sees etst setse stsne sete sesst seet tsit sssi siest stet seite eisse ssss ussss tesst seis ssss st
+     záměna: b=r d=a g=l h=d i=b k=q l=i m=n n=u o=m p=c r=e s=t t=o y=s
+-- ruka 1, jádro (3000 slov, 25 symbolů)
+     enhg        words 0.38 (shuffled 0.30)  bits 3.63 (shuffled 3.64)  ssiiii seis siii eius tust iiii ssis sssii susse iiii siii riss uisss susss sesss isst saste ssis sc
+     italianmed  words 0.14 (shuffled 0.12)  bits 3.69 (shuffled 3.71)  ella alle allo elle elle alle alle elle elle ella sana alla alla alle lieta elle elle ella stae ella
+     frm         words 0.12 (shuffled 0.10)  bits 3.50 (shuffled 3.49)  esse este ssse teste estes seste este aisee test osee esse test suros seste disette riue sente seste
+     oldczech    words 0.38 (shuffled 0.35)  bits 3.46 (shuffled 3.44)  iies iiii uesi sisci suei sssis ssui suisi ssis sssii siesi ssiii suimi ssiiii ciii siiii sliii uiii
+     záměna: -=i a=t c=a cfh=h ch=s ckh=d cph=u cth=u d=n e=r f=r g=b i=o ii=m k=i l=c m=o o=e p=t q=g r=a s=n sh=e t=s y=d
+-- ruka 2, koncovka (3000 slov, 18 symbolů)
+     castilian   words 0.19 (shuffled 0.16)  bits 4.36 (shuffled 4.41)  irie seia enel fino crac noua hito nuue sait cara guro haia rego lena eria traen eran star otra asar
+     ofr         words 0.07 (shuffled 0.06)  bits 4.28 (shuffled 4.31)  aies lies liee paia iesu nuit uaut iiii ains iurer ensi preu uiue liee leur trit iuer trit cair cuit
+     enhg        words 0.21 (shuffled 0.20)  bits 4.28 (shuffled 4.27)  aias part rorn olie mere dass nota lais orat esca iaur hadt sast gott antu else siet sect gegn uuil 
+     latin       words 0.10 (shuffled 0.09)  bits 4.31 (shuffled 4.31)  neue alie iste nisi ueni nego uitis nouo sint igni sani lion dicte uane nudi doli istis itali esit i
+     záměna: -=g aiiin=b aiin=u ain=r al=l am=f ar=t dy=d edy=e eedy=n eey=c ey=i l=o n=h ol=s or=m r=p y=a
+-- ruka 2, počet e (3000 slov, 6 symbolů)
+     oldczech    words 0.41 (shuffled 0.37)  bits 3.35 (shuffled 3.33)  iitie iisti ieiie sine ieii ieii siti ueie iesin sine ietie iene iinu neis tiese iiete stit ssui ieu
+     frm         words 0.11 (shuffled 0.09)  bits 3.40 (shuffled 3.39)  esse esse esse ester sire tente riens sent sers tres esse ssie ssie seste ssie teste sssi estes esse
+     italianmed  words 0.15 (shuffled 0.14)  bits 3.58 (shuffled 3.54)  alle alla alla aloe alta ella iola alla ella elle alli alla elle elli allo alla ella aloe alla alla 
+     mhg         words 0.26 (shuffled 0.25)  bits 3.60 (shuffled 3.57)  sssii sissi nisi uuse iiii suse sssii nisi sune uese sesse suis snit suss suei ueist ienes siii sint
+     záměna: 0=i 1=u 2=s 3=e 4=n 5=t
+-- ruka 2, jádro (3000 slov, 25 symbolů)
+     frm         words 0.12 (shuffled 0.10)  bits 3.44 (shuffled 3.45)  ssie eure ssse esse esse siie seste issi tuee teste este esse iiii test eust siie ssiie seise tuee s
+     italianmed  words 0.16 (shuffled 0.14)  bits 3.62 (shuffled 3.63)  elle alla ella alli elli ella lolle alla alia alla alla alla alle uale elli elia alle alle liti elli
+     ofr         words 0.10 (shuffled 0.08)  bits 3.46 (shuffled 3.49)  eise eise estes eust teste teste eles isse alese test tele tels test eise este alese este tele iiii 
+     mhg         words 0.26 (shuffled 0.26)  bits 3.57 (shuffled 3.56)  siten iens sese sene nist sueni seis iiii seet sere sein iiii sien seine sine iehn sint iene senen c
+     záměna: -=e a=u c=c cfh=m ch=s ckh=o cph=a cth=n d=l e=r f=d g=g i=p ii=r iii=a k=e l=t o=i p=l q=f r=t s=n sh=s t=i y=f
+-- ruka 3, poslední glyf (3000 slov, 17 symbolů)
+     castilian   words 0.29 (shuffled 0.23)  bits 3.76 (shuffled 3.77)  assi assas ssia sssa ssssi iris aloe ssss seie diesas ieres osas seies assa isla ssss asas sssi ssei
+     frm         words 0.13 (shuffled 0.08)  bits 3.54 (shuffled 3.54)  iiii siii estre este nuit tires estre seel tire iiie elle seel ssue test ssise siie eues ssie este s
+     enhg        words 0.35 (shuffled 0.31)  bits 3.65 (shuffled 3.66)  ssis suss usdn sssi uuss eius ueisss sitis iiss sesue sass ssss seie iesus ueiet reed sass uisss sei
+     latin       words 0.27 (shuffled 0.25)  bits 3.69 (shuffled 3.70)  esses esis eius sssui unus sssi ossis uini assi esse sese siue suis uiis sssui sssi usus meus sssu u
+     záměna: a=d ch=b d=o e=q g=f k=m l=a m=l n=e o=r p=g r=i s=u sh=p t=c x=t y=s
+-- ruka 3, koncovka (3000 slov, 18 symbolů)
+     frm         words 0.08 (shuffled 0.06)  bits 4.55 (shuffled 4.56)  sert uoir serui plas sara soit tous cree rues uertu ueue page ueau trie sens uers pers urai obei lou
+     italianmed  words 0.07 (shuffled 0.07)  bits 4.46 (shuffled 4.43)  cece boue elli nuouo aere aere agra rara uira sete asai porro fola fort ossi cita tire sssu nome cun
+     ofr         words 0.05 (shuffled 0.05)  bits 4.57 (shuffled 4.53)  ueue ueai mate liue rues chier aies uers rues pise sert maus arde tere cens emmi rois soie uont pors
+     enhg        words 0.17 (shuffled 0.18)  bits 4.44 (shuffled 4.41)  uets enge totn haut cupt tugt tett chal noit tagc auet ulna unus gunn glut unns gerte semt snit uund
+     záměna: -=s aiiin=h aiin=e ain=l al=r am=m ar=a dy=t edy=i eedy=c eey=n ey=o l=g n=f ol=p or=b r=d y=u
+-- ruka 3, počet e (3000 slov, 6 symbolů)
+     enhg        words 0.43 (shuffled 0.38)  bits 3.52 (shuffled 3.50)  sent stest sees uiit sten siins essest ssss isss suesss ssss sits sesss ssss sesse seste ssss esset 
+     oldczech    words 0.36 (shuffled 0.35)  bits 3.37 (shuffled 3.37)  ssti ieiie siii siii ieii iies iiii ieiie iiii iiii usie ieiie neiie ieiie uies siuu uies ieiie neis
+     ofr         words 0.10 (shuffled 0.09)  bits 3.47 (shuffled 3.44)  ietter enes este tente teres senee tens tire sens senee sist este sist este entr eise este senee ten
+     mhg         words 0.27 (shuffled 0.26)  bits 3.58 (shuffled 3.55)  suene sesse suis sese seste esse sesse sinses sesse sesse seisse sesse sene sessi seis suse seis ies
+     záměna: 0=s 1=n 2=i 3=e 4=t 5=u
+-- ruka 3, jádro (3000 slov, 21 symbolů)
+     oldczech    words 0.38 (shuffled 0.34)  bits 3.42 (shuffled 3.37)  ieiie sssis iiem siie usie stiesi sime uisie siui ssii uiti ieiie uiete siui uiii iiii siiii iitie u
+     italianmed  words 0.17 (shuffled 0.14)  bits 3.63 (shuffled 3.60)  alte ella alte alla alia alle alli alla alla alli etate ella tela alla alli alla ella alle alla sete
+     ofr         words 0.10 (shuffled 0.09)  bits 3.52 (shuffled 3.43)  uees uile estes isle ueue ueut iiii liee isse isse issi seue iert issi ensi isse isse iist eles isse
+     mhg         words 0.25 (shuffled 0.26)  bits 3.58 (shuffled 3.54)  eidi inen uenie ineine unsn niue inne inen uissen sunne inen inen sieni uene eini eini siiii inne ei
+     záměna: -=s a=t ch=i ckh=a cth=n d=u e=t f=r i=p ii=o k=i l=e m=o o=m p=e q=r r=a s=c sh=u t=s y=b
+-- ruka all, poslední glyf (3000 slov, 23 symbolů)
+     oldczech    words 0.44 (shuffled 0.39)  bits 3.28 (shuffled 3.27)  ieii siii siie siii ssii siiii siie sssi siii iens iesse sssiiii iiii ieii iiii liii uiiii iiii uies
+     mhg         words 0.26 (shuffled 0.24)  bits 3.61 (shuffled 3.56)  eini sien eisen sessi iiii issest ssiiii sssii sese nisi snit eide iene nisi niesse seine iiii sese 
+     enhg        words 0.42 (shuffled 0.41)  bits 3.48 (shuffled 3.48)  iiii sssiii ssii siiii suiii seit sssis ssii iiii ssiii sssiiii ssii ssss stis isst siii iiii siit s
+     ofr         words 0.07 (shuffled 0.06)  bits 3.44 (shuffled 3.41)  sist eise eise este teste estes sist issi estes eise isse eise sist eise isse isse eise issi eise ci
+     záměna: a=n ch=p ckh=l cth=m d=u e=o f=o g=l h=t i=b j=a k=r l=i m=u n=e o=e p=d r=s s=s sh=a t=p u=n y=i
+-- ruka all, koncovka (3000 slov, 18 symbolů)
+     oldczech    words 0.36 (shuffled 0.33)  bits 3.47 (shuffled 3.43)  ciii siui ssuse uili naiuice uieu iest siua sien iesis ieii iine iiesuu siie sisca mini uiiii ciii u
+     castilian   words 0.23 (shuffled 0.21)  bits 4.16 (shuffled 4.12)  olia iiio omni oios isac hiso ossa otas bieio suio risi omnia pici iiia uanda aios liio anos iiii ae
+     italianmed  words 0.09 (shuffled 0.08)  bits 4.09 (shuffled 4.08)  alli tolla elia oleo elli lito elli lsul tene tire alla olla elli uele iiii rete iola lolle iiii oss
+     mhg         words 0.20 (shuffled 0.20)  bits 4.02 (shuffled 3.94)  iene reuue euen enig eben siln shine euen huden neue niue ussene reine heue mege iere seis uede niss
+     záměna: -=i aiiin=l aiin=e ain=n al=t am=m ar=c dy=s edy=a eedy=n eey=u ey=e l=t n=a ol=s or=u r=c y=i
+-- ruka all, počet e (3000 slov, 6 symbolů)
+     enhg        words 0.43 (shuffled 0.37)  bits 3.53 (shuffled 3.52)  uete isst sien uiis seint uute essest sssi nens isss unsses iiii ssss inte eies eene seis esst seie 
+     ofr         words 0.10 (shuffled 0.07)  bits 3.54 (shuffled 3.48)  issi sist ensi neis isle eise ensi eslit elle este isse ensi lies issi eslis ensi isle sist sist iss
+     mhg         words 0.27 (shuffled 0.26)  bits 3.59 (shuffled 3.55)  stei sient sist iene site stent iesi seis stet siii sessi iene stin inne ssii sssii unss sinen niut 
+     castilian   words 0.29 (shuffled 0.29)  bits 3.69 (shuffled 3.66)  assi saia seie essa assas uees ueua aues sssis asas lssss suelua essa assu essas eleua usual seie ll
+     záměna: 0=s 1=n 2=i 3=e 4=t 5=u
+-- ruka all, jádro (3000 slov, 27 symbolů)
+     latin       words 0.33 (shuffled 0.25)  bits 3.69 (shuffled 3.65)  usus suii esis sssis iussu auis sssu uuis uini suis cies ssis suiii sssis missi tisis ssuiii ssis su
+     frm         words 0.17 (shuffled 0.13)  bits 3.54 (shuffled 3.48)  ssie iiie mette sssu uees esse esse ssise esse esse esse esse ssse iues ssse ssie sssu tues ueut ess
+     italianmed  words 0.14 (shuffled 0.13)  bits 3.71 (shuffled 3.71)  olla slii alla alli iiii iiii iiii alli iiii iiii iiii iiii uiii iiii elio elli iiii iiii olla olla 
+     ofr         words 0.10 (shuffled 0.09)  bits 3.57 (shuffled 3.51)  eise isle suii estes uees issi isse isse eres uees ester seir isse eise isles issus leue eusse senee
+     záměna: -=s a=t c=m cfh=n ch=s ckh=t cph=c cth=u d=a e=n f=c g=h i=p ii=d iii=r k=i l=e m=r o=e p=m q=d r=p s=a sh=u t=i x=l y=o

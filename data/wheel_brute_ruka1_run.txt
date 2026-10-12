@@ -1,0 +1,38 @@
+ruka 1: 447 řádků, 3005 slov; řada: o:1 l:2 d:3 r:4 ar:4 v:5 x:6 k:7 m:8 f:9 aiin:10 t:11 170:13 171:14 y:15 e:16 172:17
+pole hypotéz: 7040 (abeceda × start × směr × nastavení × jednotka × čtení); jazyky ['latin', 'ofr', 'frm', 'oldczech', 'mhg', 'enhg', 'italianmed', 'castilian']
+
+== kontrola: stará francouzština zašifrovaná hypotézou ('latina 23', 5, 1, 'šev', 'vše', 'jak je psáno'), 273 slov
+== kontrola, pole nad zašifrovaným textem: 5280 hypotéz; bity nejlepšího jazyka: medián 5.462, sd 0.106, min 4.144
+   4.144 (+12.4 sd) ofr        n   728 | latina 23, start 5, směr +, šev, jen s místem v řádě, jak je psáno | slovník 0.08 | lores mors tire cele iiii aues cheu mult eres auons orent uoit tere tote
+   4.144 (+12.4 sd) ofr        n   728 | latina 23, start 5, směr +, šev, jen s místem v řádě, lavice = ee | slovník 0.08 | lores mors tire cele iiii aues cheu mult eres auons orent uoit tere tote
+   4.144 (+12.4 sd) ofr        n   728 | latina 23, start 5, směr +, šev, jen s místem v řádě, vysoký v lavici = k ee | slovník 0.08 | lores mors tire cele iiii aues cheu mult eres auons orent uoit tere tote
+   4.144 (+12.4 sd) ofr        n   728 | latina 23, start 5, směr +, šev, vše, jak je psáno | slovník 0.08 | lores mors tire cele iiii aues cheu mult eres auons orent uoit tere tote
+   4.144 (+12.4 sd) ofr        n   728 | latina 23, start 5, směr +, šev, vše, lavice = ee | slovník 0.08 | lores mors tire cele iiii aues cheu mult eres auons orent uoit tere tote
+   4.144 (+12.4 sd) ofr        n   728 | latina 23, start 5, směr +, šev, vše, vysoký v lavici = k ee | slovník 0.08 | lores mors tire cele iiii aues cheu mult eres auons orent uoit tere tote
+   4.151 (+12.3 sd) ofr        n   763 | latina 23, start 5, směr +, šev, jen s místem v řádě, rodina a jeden znak | slovník 0.09 | lores mors tire cele trosqu aues cheu mult eres auons orent uoit fils tere tote
+   4.151 (+12.3 sd) ofr        n   763 | latina 23, start 5, směr +, šev, vše, rodina a jeden znak | slovník 0.09 | lores mors tire cele trosqu aues cheu mult eres auons orent uoit fils tere tote
+   4.189 (+12.0 sd) ofr        n   630 | latina 23, start 5, směr +, šev, jádro, jak je psáno | slovník 0.07 | lores mors tost iiii uile aues cheu mult eres auons orent
+   4.189 (+12.0 sd) ofr        n   630 | latina 23, start 5, směr +, šev, jádro, lavice = ee | slovník 0.07 | lores mors tost iiii uile aues cheu mult eres auons orent
+   4.189 (+12.0 sd) ofr        n   630 | latina 23, start 5, směr +, šev, jádro, vysoký v lavici = k ee | slovník 0.07 | lores mors tost iiii uile aues cheu mult eres auons orent
+   4.202 (+11.9 sd) ofr        n   654 | latina 23, start 5, směr +, šev, jádro, rodina a jeden znak | slovník 0.07 | lores mors tost uile aues cheu mult eres auons orent
+   4.921 (+5.1 sd) latin      n   728 | italština 21, start 18, směr -, staticky, jen s místem v řádě, jak je psáno | slovník 0.05 | ortos diros duos pomum mors nono ursi doni meum
+   4.921 (+5.1 sd) latin      n   728 | italština 21, start 18, směr -, staticky, jen s místem v řádě, lavice = ee | slovník 0.05 | ortos diros duos pomum mors nono ursi doni meum
+   4.921 (+5.1 sd) latin      n   728 | italština 21, start 18, směr -, staticky, jen s místem v řádě, vysoký v lavici = k ee | slovník 0.05 | ortos diros duos pomum mors nono ursi doni meum
+   zasazená hypotéza je na místě 4 z 5280
+
+== ruka 1: 7040 hypotéz; bity nejlepšího jazyka: medián 5.425, sd 0.214, min 3.762
+   3.762 (+7.8 sd) frm        n  3094 | italština 21, start 18, směr -, staticky, koncovka, jak je psáno | slovník 0.12 | errer rere errer deut deut erre seur eure eure deut tenu seur deut eure eure eur
+   3.762 (+7.8 sd) frm        n  3094 | italština 21, start 18, směr -, staticky, koncovka, lavice = ee | slovník 0.12 | errer rere errer deut deut erre seur eure eure deut tenu seur deut eure eure eur
+   3.762 (+7.8 sd) frm        n  3094 | italština 21, start 18, směr -, staticky, koncovka, vysoký v lavici = k ee | slovník 0.12 | errer rere errer deut deut erre seur eure eure deut tenu seur deut eure eure eur
+   3.792 (+7.6 sd) frm        n  3408 | italština 21, start 18, směr -, staticky, koncovka, rodina a jeden znak | slovník 0.11 | errer deut erre seur eure eure deut leur leur leur seur deut eure elle eure eure
+   3.966 (+6.8 sd) mhg        n  7151 | italština 21, start 18, směr -, staticky, jen s místem v řádě, jak je psáno | slovník 0.17 | urut rure urut uier uore reede urou uede susse uide sese uorde suts uuse urut ui
+   3.966 (+6.8 sd) mhg        n  7151 | italština 21, start 18, směr -, staticky, vše, jak je psáno | slovník 0.17 | urut rure urut uier uore reede urou uede susse uide sese uorde suts uuse urut ui
+   3.978 (+6.8 sd) italianmed n  3649 | italština 21, start 15, směr +, staticky, jádro, vysoký v lavici = k ee | slovník 0.18 | alla elli arte ella tura ella alla ella alla trar elle alli ella erra alle rara 
+   4.003 (+6.6 sd) mhg        n  8052 | italština 21, start 18, směr -, staticky, jen s místem v řádě, vysoký v lavici = k ee | slovník 0.16 | ture urut rure dure urut uore reede urou duse usti susse uide sese uorde urde uu
+   4.003 (+6.6 sd) mhg        n  8052 | italština 21, start 18, směr -, staticky, vše, vysoký v lavici = k ee | slovník 0.16 | ture urut rure dure urut uore reede urou duse usti susse uide sese uorde urde uu
+   4.020 (+6.6 sd) oldczech   n  6163 | italština 21, start 2, směr -, staticky, jádro, lavice = ee | slovník 0.40 | pili pili cili piii iitci cili pili cili ctili piti bili caii liti ciii iiti lic
+   4.024 (+6.5 sd) frm        n  7464 | italština 21, start 18, směr -, staticky, jen s místem v řádě, rodina a jeden znak | slovník 0.10 | seure eure lusure ueues deus ueue rous ueus uole tour dous deut deut uols loee e
+   4.024 (+6.5 sd) frm        n  7464 | italština 21, start 18, směr -, staticky, vše, rodina a jeden znak | slovník 0.10 | seure eure lusure ueues deus ueue rous ueus uole tour dous deut deut uols loee e
+   4.042 (+6.5 sd) enhg       n  3094 | italština 21, start 15, směr +, staticky, koncovka, jak je psáno | slovník 0.23 | uiuu uiill uiuu rurst itil slii irsti slii iurs sull illi list illis sili uiti i
+   4.042 (+6.5 sd) enhg       n  3094 | italština 21, start 15, směr +, staticky, koncovka, lavice = ee | slovník 0.23 | uiuu uiill uiuu rurst itil slii irsti slii iurs sull illi list illis sili uiti i
+   4.042 (+6.5 sd) enhg       n  3094 | italština 21, start 15, směr +, staticky, koncovka, vysoký v lavici = k ee | slovník 0.23 | uiuu uiill uiuu rurst itil slii irsti slii iurs sull illi list illis sili uiti i

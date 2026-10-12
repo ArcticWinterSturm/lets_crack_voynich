@@ -10,6 +10,8 @@ Hotové věci jsou hned níž.
 
 ## 12. 10. 2026
 
+- **Nevázaná část slova nenese jazyk jako jedno písmeno na slovo:** proudy posledních glyfů, koncovek, počtu `e` i jádra mají po nejlepší záměně stejné bity jako přeházené, ve všech rukách i po skupinách řádků. → `scripts/content_stream_climb.py`, `docs/FAKTA.md` I108
+- **Lamač jako součin funkcí (7040 hypotéz: řada jako abeceda × start × směr × otáčení × jednotka × čtení) f66r ani ruku 1 nečte;** nejlepší jsou statické a jen z koncovek, salát. Kontrola zasazený klíč najde. → `scripts/wheel_brute.py`, `docs/FAKTA.md` I109
 - **Lavice jako běhy `e`:** `ch` → `ee`/`e` má dvojče u 41–42 % výskytů, `sh` → `eye` nikdy (`eye` se v knize nepíše), `sh` → `ee`/`e` 45–49 %; slova se `sh` stojí v řádku vpředu. Měření k lavicím a vysokému v lavici modře nahoře na stránce abecedy. → `scripts/benches_as_e.py`, `docs/FAKTA.md` I107, `remotefox_abeceda.md`
 - **Vysoký znak v lavici se chová jako vysoký znak, který si nese `e`:** místo v řádku mezi slovy s `e` a slovy s holým vysokým, šev směs obou, drift dvou smyček po řádku jako u holých. Sedí s čtením `ckh` = `e` + `k` + `e` (RemoteFox). → `scripts/bench_gallows_as_e.py`, `docs/FAKTA.md` I106
 - **Vysoké znaky a lavice přerušují paměť textu víc než viditelná mezera:** přes mezeru zůstává 5,8 % entropie dalšího glyfu (šev), přes `a` 2,2 %, `sh` 3,4 %, `t` 3,7 %, `k` 4,3 %; `o`, `d`, `y`, `s`, `e` paměť nesou. → `scripts/hidden_space.py`, `data/hidden_space_run.txt`, `docs/FAKTA.md` I105
