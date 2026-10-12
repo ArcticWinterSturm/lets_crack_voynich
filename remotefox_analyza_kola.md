@@ -1445,6 +1445,48 @@ Přepis listu, jak ho RemoteFox přečetl sám z papíru (11. 10. 2026). Řádek
 
 Ty dva listy k sobě tedy patří nejen pergamenem, ale i obsahem: f66 vypadá jako místo, kde se znaky z kola používají.
 
+### Nápis latinkou u kresby dvou kol na f66r: `u en mue clef`
+
+> ?? **RemoteFox, hypotéza (12. 10. 2026):** V levém dolním rohu listu f66r leží postava a vedle ní je nákres dvou částí šifrovacího kola. Nad nákresem stojí nápis voynichovým písmem, od něj vede šipka dolů a pod šipkou je nápis latinkou, jen se dá špatně přečíst. O vdovách tam není nic. **Čtení: `u en mue clef`,** starofrancouzsky zhruba „kde se v tom mění klíč“. Jisté je `mue clef`, „změň klíč“ nebo „mění klíč“; první slovo je otevřené.
+
+![Nahoře levý dolní roh listu f66r: nápis voynichovým písmem, pod jeho začátkem šipka dolů, pod ní tři slova latinkou, vedle dva kruhy, nádoba a ležící postava. Dole ta tři slova zvlášť, šestkrát zvětšená se zvednutým kontrastem](images/teorie/f66r_roh_napis.jpg)
+
+Co je na skenu:
+
+- **Nápis voynichovým písmem** čte přepis `otcheo,daiin chty ykees,cheg`. Má dvě části: vlevo nad kruhy `otcheo`, `daiin`, `chty`, vpravo nad postavou `ykees`, `cheg`.
+- **Pod začátkem levé části stojí znak:** stříška a z její špičky tah dolů. RemoteFox ho čte jako šipku dolů, ne jako písmeno. Tvarem je to stříška `v` z kola, obrácená a s nožkou.
+- **Pod šipkou jsou tři slova latinkou,** tedy tolik, kolik má levá část nápisu nad nimi. Vedle nich dva nestejné kruhy a pod nimi nádoba ([Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)).
+
+Slova po písmenech (čtení RemoteFox z barevného tisku a moje z výřezů skenu):
+
+| slovo | co je vidět | čtení, o kterých byla řeč | bereme |
+|---|---|---|---|
+| 1. | velký tvar s bříškem dole vlevo a vysokým tahem, pak `a` nebo `e`, pak dva tahy (`n`, nebo `u`) | `jen`, `aen`, `alen`, `uen`, `clen`, `aien`, a totéž s `u` na konci; z výřezu i `dan` a `len` | otevřené; pracovně `u en` |
+| 2. | `m` jisté, pak nejspíš `u` nebo `v`, poslední znak je uzavřený tvar s příčkou | `mvo`, `muo`, `mus`, `mua`, `mue` | `mue` |
+| 3. | přetažený začátek (bříško a dlouhý šikmý tah), pak `e`, pak svislý tah s praporkem nahoře vpravo | `glep`, `glef`, `clef`, `clep`; z výřezu i `del` | `clef` |
+
+Co ta slova znamenají ve staré francouzštině (z hlavy, bez slovníku):
+
+- **`clef`** je klíč.
+- **`mue`** je tvar slovesa `muer`, měnit (z latinského `mutare`): „mění“ nebo „změň“.
+- **`u`** je v anglonormanštině „kde“ nebo „nebo“, **`en`** „v“ nebo „toho“. `u en mue clef` by bylo „kde se v tom mění klíč“. Gramaticky čistší by na místě prvního slova bylo `l'en` („člověk mění klíč“, starší podoba `l'on`) nebo `j'en` („měním u toho klíč“); mezi čteními z tisku nejsou.
+
+Co nesedí:
+
+- **Věta stojí na třech sporných písmenech naráz:** poslední znak druhého slova (`e` proti `o` a `s`), první a poslední znak třetího (`c` proti `g` a `d`, `f` proti `p` a `l`). Každé jsme četli nejmíň dvěma způsoby, a čtení jsme ladili, dokud nevyšla věta, která sedí ke kresbě.
+- **První slovo nemáme.** Žádné z čtení z tisku samo starofrancouzské slovo není; `u en` jsou dvě slova a drží jen volně.
+- **Jinde se nápis čte německy:** na fóru voynich.ninja nejčastěji `den mus del` nebo `y den mus del`, s výklady od kaše po vdovský díl zásob ([vlákno](https://www.voynich.ninja/printthread.php?tid=83)). Druhé slovo jako `mus` sedí na tvar stejně dobře jako `mue`.
+- **Sken je malý:** písmeno má na něm asi dvacet bodů.
+
+Co by rozhodlo:
+
+1. Větší sken rohu (knihovna Beinecke má list ve vyšším rozlišení) a na něm první a poslední znak každého slova.
+2. Čtení naslepo od někoho, kdo neví, co má vyjít.
+3. Slovník staré francouzštiny: `muer` s předmětem bez členu, `u` a `en` před slovesem.
+4. Jestli tři slova latinkou odpovídají třem voynichovým slovům nad nimi (`otcheo`, `daiin`, `chty`): bylo by to jediné místo knihy, kde stojí šifra a její čtení u sebe.
+
+Skript obrázku `scripts/f66r_corner_words_figure.py`, výpis `data/f66r_corner_words_figure_run.txt`.
+
 ### Slova sloupce otočená
 
 [toggle] Obrázek: patnáct slov sloupce, každé jak stojí, zrcadlově, vzhůru nohama a vzhůru nohama zrcadlově
@@ -1615,48 +1657,6 @@ Seznam věcí, které si RemoteFox o kole myslí a které zatím nikdo nezměři
 | 8 | **Slova přechodového grafu středu, a ideálně celé čtvrtiny kola, jdou podrtit statistikou.** | Vzít osm nápisů středu (přechody [grafu](#prechodovy-graf-stredu)) a všechny položky každé čtvrtiny a hledat, čím se čtvrtiny a přechody od sebe liší: začátky, kořeny a koncovky slov, zásoba znaků, které značky kde stojí; proti týmž položkám rozdaným mezi čtvrtiny náhodně. Co už je známo: ze slov středu stojí 7 z 9 v celé knize jen tady ([slova kola](#slova-ktera-jsou-jen-tady)); čtení „v téhle čtvrtině přidej koncovku“ jako celek od náhody rozeznat nešlo (62 slov na čtyři čtvrtiny, náhodné rozdání dá stejně silný vzor ve 22 až 32 % případů), jen první čtvrtina vyčnívá slovy na `-s` ([zápis](#dva-priklady-pravidla), rychlý počet bez skriptu). | změřeno, nic: čtvrtiny se neliší víc, než unese sedm zkoušených rysů, a nápisy středu se slovům svých čtvrtin nepodobají víc než cizím ([zápis](remotefox_analyza_kola_pokusy.md#lisi-se-ctvrtiny-kola-a-jdou-napisy-stredu-se-ctvrtinami-ktere-spojuji), I73) |
 | 9 | **S páry písmen z možných rewrite rules se v textu téhož písaře něco děje.** | Vzít dvojice značek z prstenců 1 a 3 (`o d`, `l o`, `s y`, `l m`, `f o`, `a r`, `v r`, `o k`, `l y` a trojici `d o l`; `l m` se při měření četlo ještě `l g`) a v textu téhož písaře spočítat, jak se chovají: jak často stojí oba znaky vedle sebe, na švu mezi dvěma slovy a na dvou krajích téhož slova, jestli se jeden druhým střídá ve slovech se stejným zbytkem, a jestli se to mění podél řádku nebo stránky. Proti jiným dvojicím stejně častých znaků. Co už je známo, ale jen nad celým textem, ne po písařích: jako záměna jednoho znaku na kraji slova dvojice nevycházejí ([zápis](remotefox_analyza_kola_pokusy.md#jsou-dvojice-znacek-zamena-a-jsou-to-znaky-ze-zacatku-slov), I37); poslední značka a první znak slova za ní se chovají jako šev ([zápis](remotefox_analyza_kola_pokusy.md#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri), I38); kraje `o…od` a `l…ol` nosí v knize tytéž středy ([dva příklady pravidla](#dva-priklady-pravidla), I68). | **slabé:** dvojice z kola stojí ve slovech vedle sebe (`ol`, `ok`, `od`, `ar`) častěji než jiné dvojice podobných znaků, v obou pořadích; jestli víc u písaře kola, test nerozliší; nic víc. Záměnu a oblékání test u kola nevidí, takže o nich neříká nic. [zápis](remotefox_analyza_kola_pokusy.md#deje-se-s-dvojicemi-znacek-z-kola-neco-v-textu-tehoz-pisare), I76 |
 | 10 | **Nápis latinkou u kresby dvou kol na f66r se čte `u en mue clef`,** starofrancouzsky „kde se v tom mění klíč“; voynichový nápis nad ním, šipka dolů a pod ní jeho čtení. | Větší sken rohu, čtení naslepo, slovník staré francouzštiny. | neověřeno; jisté je jen `m` a `u` druhého slova: [kapitola](#napis-latinkou-u-kresby-dvou-kol-na-f66r-u-en-mue-clef) |
-
-### Nápis latinkou u kresby dvou kol na f66r: `u en mue clef`
-
-> ?? **RemoteFox, hypotéza (12. 10. 2026):** V levém dolním rohu listu f66r leží postava a vedle ní je nákres dvou částí šifrovacího kola. Nad nákresem stojí nápis voynichovým písmem, od něj vede šipka dolů a pod šipkou je nápis latinkou, jen se dá špatně přečíst. O vdovách tam není nic. **Čtení: `u en mue clef`,** starofrancouzsky zhruba „kde se v tom mění klíč“. Jisté je `mue clef`, „změň klíč“ nebo „mění klíč“; první slovo je otevřené.
-
-![Nahoře levý dolní roh listu f66r: nápis voynichovým písmem, pod jeho začátkem šipka dolů, pod ní tři slova latinkou, vedle dva kruhy, nádoba a ležící postava. Dole ta tři slova zvlášť, šestkrát zvětšená se zvednutým kontrastem](images/teorie/f66r_roh_napis.jpg)
-
-Co je na skenu:
-
-- **Nápis voynichovým písmem** čte přepis `otcheo,daiin chty ykees,cheg`. Má dvě části: vlevo nad kruhy `otcheo`, `daiin`, `chty`, vpravo nad postavou `ykees`, `cheg`.
-- **Pod začátkem levé části stojí znak:** stříška a z její špičky tah dolů. RemoteFox ho čte jako šipku dolů, ne jako písmeno. Tvarem je to stříška `v` z kola, obrácená a s nožkou.
-- **Pod šipkou jsou tři slova latinkou,** tedy tolik, kolik má levá část nápisu nad nimi. Vedle nich dva nestejné kruhy a pod nimi nádoba ([Kolo jako dvě kola po dvou pásech](#kolo-jako-dve-kola-po-dvou-pasech)).
-
-Slova po písmenech (čtení RemoteFox z barevného tisku a moje z výřezů skenu):
-
-| slovo | co je vidět | čtení, o kterých byla řeč | bereme |
-|---|---|---|---|
-| 1. | velký tvar s bříškem dole vlevo a vysokým tahem, pak `a` nebo `e`, pak dva tahy (`n`, nebo `u`) | `jen`, `aen`, `alen`, `uen`, `clen`, `aien`, a totéž s `u` na konci; z výřezu i `dan` a `len` | otevřené; pracovně `u en` |
-| 2. | `m` jisté, pak nejspíš `u` nebo `v`, poslední znak je uzavřený tvar s příčkou | `mvo`, `muo`, `mus`, `mua`, `mue` | `mue` |
-| 3. | přetažený začátek (bříško a dlouhý šikmý tah), pak `e`, pak svislý tah s praporkem nahoře vpravo | `glep`, `glef`, `clef`, `clep`; z výřezu i `del` | `clef` |
-
-Co ta slova znamenají ve staré francouzštině (z hlavy, bez slovníku):
-
-- **`clef`** je klíč.
-- **`mue`** je tvar slovesa `muer`, měnit (z latinského `mutare`): „mění“ nebo „změň“.
-- **`u`** je v anglonormanštině „kde“ nebo „nebo“, **`en`** „v“ nebo „toho“. `u en mue clef` by bylo „kde se v tom mění klíč“. Gramaticky čistší by na místě prvního slova bylo `l'en` („člověk mění klíč“, starší podoba `l'on`) nebo `j'en` („měním u toho klíč“); mezi čteními z tisku nejsou.
-
-Co nesedí:
-
-- **Věta stojí na třech sporných písmenech naráz:** poslední znak druhého slova (`e` proti `o` a `s`), první a poslední znak třetího (`c` proti `g` a `d`, `f` proti `p` a `l`). Každé jsme četli nejmíň dvěma způsoby, a čtení jsme ladili, dokud nevyšla věta, která sedí ke kresbě.
-- **První slovo nemáme.** Žádné z čtení z tisku samo starofrancouzské slovo není; `u en` jsou dvě slova a drží jen volně.
-- **Jinde se nápis čte německy:** na fóru voynich.ninja nejčastěji `den mus del` nebo `y den mus del`, s výklady od kaše po vdovský díl zásob ([vlákno](https://www.voynich.ninja/printthread.php?tid=83)). Druhé slovo jako `mus` sedí na tvar stejně dobře jako `mue`.
-- **Sken je malý:** písmeno má na něm asi dvacet bodů.
-
-Co by rozhodlo:
-
-1. Větší sken rohu (knihovna Beinecke má list ve vyšším rozlišení) a na něm první a poslední znak každého slova.
-2. Čtení naslepo od někoho, kdo neví, co má vyjít.
-3. Slovník staré francouzštiny: `muer` s předmětem bez členu, `u` a `en` před slovesem.
-4. Jestli tři slova latinkou odpovídají třem voynichovým slovům nad nimi (`otcheo`, `daiin`, `chty`): bylo by to jediné místo knihy, kde stojí šifra a její čtení u sebe.
-
-Skript obrázku `scripts/f66r_corner_words_figure.py`, výpis `data/f66r_corner_words_figure_run.txt`.
 
 ### Popisky jako hlavní opora
 
