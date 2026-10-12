@@ -1484,6 +1484,14 @@ Přepis listu, jak ho RemoteFox přečetl sám z papíru (11. 10. 2026). Řádek
 
 Ty dva listy k sobě tedy patří nejen pergamenem, ale i obsahem: f66 vypadá jako místo, kde se znaky z kola používají.
 
+### Slova sloupce otočená
+
+![Patnáct slov levého sloupce listu f66r vyříznutých ze skenu, každé čtyřikrát: jak stojí, zrcadlově, vzhůru nohama a vzhůru nohama zrcadlově](images/teorie/f66r_slova_otocena.jpg)
+
+Patnáct slov levého sloupce odshora dolů, každé vyříznuté ze skenu a čtyřikrát vedle sebe: jak stojí, zrcadlově, vzhůru nohama a vzhůru nohama zrcadlově (tedy otočené o půl kruhu). Slovo se otáčí samo a zůstává ve svém řádku. U prvních řádků je na pravém kraji výřezu vidět začátek znaku z druhého sloupce.
+
+Skript `scripts/f66r_column_words_turned_figure.py`, výpis `data/f66r_column_words_turned_figure_run.txt`.
+
 ### Sloupec slov jde po čtvrtém prstenci
 
 > ?? **RemoteFox, hypotéza:** Nalevo je nějaké slovo, napravo od něj dvě nebo tři varianty. Nějak se to na kolo musí matchovat. Možná je to „nastav jedno kolo tak, že je na něm `y` a `o` srovnaný“; co je pak `rary`, nevím, možná střídání kvadrantů. Možná jsou to části těch slov.

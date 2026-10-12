@@ -1,0 +1,17 @@
+ 1 rary     cut 92..296 x 298..401
+ 2 sals     cut 92..296 x 458..536
+ 3 qor      cut 92..296 x 602..673
+ 4 dary     cut 92..296 x 757..838
+ 5 ykeol    cut 92..296 x 887..985
+ 6 saly     cut 92..296 x 1076..1158
+ 7 salf     cut 92..296 x 1236..1332
+ 8 fary     cut 92..296 x 1402..1504
+ 9 qotesy   cut 92..296 x 1591..1670
+10 ykaly    cut 92..296 x 1753..1831
+11 doly     cut 92..296 x 1919..2002
+12 saiin    cut 92..296 x 2058..2129
+13 qokal    cut 92..296 x 2207..2283
+14 qolsa    cut 92..296 x 2369..2444
+15 raral    cut 92..296 x 2520..2599
+
+f66r_slova_otocena.jpg: 1762 x 4060
