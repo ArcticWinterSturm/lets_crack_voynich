@@ -30,7 +30,9 @@ Score     bits per SIGN of the decoded text under the trigrams of a language (sc
 Compared  (1) one key for all states; (2) the keys by state; (3) the keys by a random partition into states of
           the same sizes, DRAWS draws; (4) the lexicon share after the best keys. Gain = (3) - (2).
 Control   held-out text of the language with four frequent bigrams written as single signs, cut into fake words,
-          states by the same rule, one base key and in every state 40 % of the cells changed at random; the
+          states by the same rule, one base key (letters among letters, bigram signs among bigram signs, so that
+          the breaker's big signs are exactly the planted two-letter ones) and in every state 40 % of the cells
+          swapped at random; the
           breaker passes when it comes back within 0.25 bits per sign of the plain text AND its gain over random
           states is at least 0.1 bits (the planted key differs between states in 40 % of the cells only, so its
           gain is smaller than a fully random key per state would give), else the run says NEPROŠLA. The share of planted cells given back is
@@ -213,6 +215,12 @@ def relabel_random(items: list, rng: random.Random) -> list:
     return out
 
 
+def shuffled_copy(group: list, rng: random.Random) -> list:
+    out = group[:]
+    rng.shuffle(out)
+    return out
+
+
 def control_items(lang: Language, variant: str, rng: random.Random) -> tuple[list, int, set, float, list[dict]]:
     """A held-out text of the language, four frequent bigrams as single signs, fake words, states by the same rule,
     a random key per state; returns the enciphered items, the number of states, the big signs, the plain bits."""
@@ -257,15 +265,17 @@ def control_items(lang: Language, variant: str, rng: random.Random) -> tuple[lis
         items.append(row)
     alphabet = sorted(set(tokens))
     names = {t: (f"S+{k}" if len(t) == 2 else f"S{k}") for k, t in enumerate(alphabet)}
-    base = alphabet[:]
-    rng.shuffle(base)
+    singles = [t for t in alphabet if len(t) == 1]
+    doubles = [t for t in alphabet if len(t) == 2]
+    base = {t: u for group in (singles, doubles) for t, u in zip(group, shuffled_copy(group, rng))}
     keys = []
     for _ in range(len(states)):
-        own = base[:]
-        for _k in range(int(0.4 * len(own))):
-            i, j = rng.randrange(len(own)), rng.randrange(len(own))
-            own[i], own[j] = own[j], own[i]
-        keys.append({t: names[u] for t, u in zip(alphabet, own)})
+        own = dict(base)
+        for group in (singles, doubles):
+            for _k in range(int(0.4 * len(group))):
+                a, b = rng.choice(group), rng.choice(group)
+                own[a], own[b] = own[b], own[a]
+        keys.append({t: names[own[t]] for t in alphabet})
     enc = [[(s, [keys[s][t] for t in w]) for s, w in row] for row in items]
     big = {n for n in names.values() if n.startswith("S+")}
     planted = [{sign: token for token, sign in key.items()} for key in keys]
@@ -522,7 +532,7 @@ class Job:
             print(f"   {name}: pokračuju od tahu {start}")
             sc.set_keys(keys)
         else:
-            keys = [{x: rng.choices(sc.letters, sc.weights)[0] for x in all_signs} for _ in range(n_states)]
+            keys = [starting_key(all_signs, sc.letters, rng) for _ in range(n_states)]
             start, best_bits, best_keys = 0, math.inf, None
             sc.set_keys(keys)
             start_bits = sc.score()
@@ -613,6 +623,13 @@ class Job:
                 print(f"      → {text}")
         sys.stdout.flush()
         return bs, ks, m - bs
+
+
+def starting_key(signs: list[str], letters: list[str], rng: random.Random) -> dict:
+    """A random key that keeps the constraints of a state: one letter per sign, every letter at most twice."""
+    pool = letters * (-(-len(signs) // len(letters)))
+    rng.shuffle(pool)
+    return dict(zip(signs, pool))
 
 
 def allowed(new: str, sign: str, key: dict, signs: set) -> bool:
