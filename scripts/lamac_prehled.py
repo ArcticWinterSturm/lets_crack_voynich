@@ -52,7 +52,7 @@ def main() -> None:
         for name in args.odloz:
             put_aside(name)
         return
-    rows = [describe(path, args.stale) for path in sorted(DATA.glob("checkpoints/*.json"))]
+    rows = merged([describe(path, args.stale) for path in sorted(DATA.glob("checkpoints/*.json"))])
     rows.sort(key=lambda r: (host_order(r.host), r.order, r.name))
     width = max(len(r.name) for r in rows) if rows else 20
     print(f"{time.strftime('%H:%M:%S')}  úloh {len(rows)}: běží {sum(r.order == 0 for r in rows)}, hotovo {sum(r.order == 2 for r in rows)}, ztichlo {sum(r.order == 1 for r in rows)}\n")
@@ -129,6 +129,45 @@ def lang_of(name: str) -> str:
 
 def pct(value: float | None, sign: str = "") -> str:
     return "-" if value is None else f"{value:{sign}.0f} %"
+
+
+def merged(rows: list[Row]) -> list[Row]:
+    """The control and the manuscript of one variant as one row: the test of the breaker and the result on the
+    Voynich text in one sentence."""
+    by_name = {r.name: r for r in rows}
+    out, used = [], set()
+    for r in rows:
+        if r.name in used:
+            continue
+        base = re.sub(r"_(kontrola|rukopis)$", "", r.name)
+        control = by_name.get(f"{base}_kontrola")
+        manuscript = by_name.get(f"{base}_rukopis") or (by_name.get(base) if base != r.name else None)
+        if r.name.endswith("_kontrola") and manuscript is not None:
+            used.update({r.name, manuscript.name})
+            out.append(join(manuscript, r))
+        elif r.name.endswith("_rukopis") and control is not None:
+            used.update({r.name, control.name})
+            out.append(join(r, control))
+        else:
+            used.add(r.name)
+            out.append(r)
+    return out
+
+
+def join(manuscript: Row, control: Row) -> Row:
+    """The manuscript row carrying the control's cells and test sentence; the state shows both jobs."""
+    row = manuscript
+    row.name = re.sub(r"_rukopis$", "", row.name)
+    row.cells = control.cells
+    row.state = f"{row.state}; zkouška: {control.state}"[:30]
+    test = control.verdict.split("  ")[0] if control.verdict else "KONTROLA běží"
+    own = [p for p in row.verdict.split("  ") if p.startswith("VOYNICH")]
+    row.verdict = "  ".join([test] + own)
+    if control.order == 2 and row.order == 2:
+        row.order = 2
+    elif row.order == 2 or control.order == 2:
+        row.order = 0
+    return row
 
 
 def host_order(host: str) -> tuple[int, str]:
@@ -258,7 +297,7 @@ def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cel
     if c_states is not None and c_nulls:
         c_gain = sum(c_nulls) / len(c_nulls) - c_states
         ok = c_gain >= 0.1 and (cells is None or cells >= 15)
-        parts.append("kdyby Voynich byl tahle šifra, lamač by ji našel" if ok else "lamač by tuhle šifru ani nenašel, výsledek na Voynichu neříká nic")
+        parts.append("KONTROLA prošla: kdyby Voynich byl tahle šifra, lamač by ji našel" if ok else "KONTROLA neprošla: lamač by tuhle šifru ani nenašel, výsledek na Voynichu neříká nic")
     m_single, m_states, m_nulls = manuscript
     if m_states is not None and m_nulls:
         mean = sum(m_nulls) / len(m_nulls)
@@ -272,6 +311,8 @@ def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cel
             parts.append("VOYNICH: nerozhodnuto, slabý rozdíl")
         if len(m_nulls) < 3 and "kontrola" not in name:
             parts[-1] += f" (zatím {len(m_nulls)} nuly ze 3)"
+    if "states" not in dict(manuscript[1:2] and [("states", manuscript[1])] or []) and manuscript[1] is None and "kontrola" not in name and not name.endswith("_kontrola"):
+        parts.append("VOYNICH: ještě se počítá")
     return gain, "  ".join(parts)
 
 
