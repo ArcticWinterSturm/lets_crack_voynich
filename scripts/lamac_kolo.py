@@ -85,8 +85,9 @@ def main() -> None:
         print(f"   šum (písmena, která kolo z žádného znaku nedá): {noise:.0%}; zasazený krok po znacích {planted_step}")
         bits, gain, turns = job.report("kontrola", enc, n_states, classes_c, plain_bits)
         used = {s for row in enc for s, _ in row}
-        right = sum(1 for s in used if turns[s] == planted_turns[s])
-        print(f"   zasazená otočení trefena v {right} z {len(used)} stavů")
+        offsets = Counter((turns[s] - planted_turns[s]) % TURNS for s in used)
+        shift, right = offsets.most_common(1)[0]
+        print(f"   zasazená otočení trefena v {right} z {len(used)} stavů (až na společný posun {shift}; posun otočení a klíče se vyrovnají)")
         ok = bits <= plain_bits + 0.25 and gain >= 0.1
         print("   kontrola " + ("prošla: zasazené otočení a klíč se vrací" if ok else "NEPROŠLA: čísla rukopisu níž nejsou důvěryhodná"))
         sys.stdout.flush()
@@ -383,7 +384,7 @@ class WheelJob(lamac.Job):
                     cur = sc.score()
                 else:
                     sc.undo_positions(undo)
-            elif r < 0.06 and n_states > 1:
+            elif r < 0.025 and n_states > 1:
                 s = rng.randrange(n_states)
                 if not sc.by_state[s]:
                     continue
