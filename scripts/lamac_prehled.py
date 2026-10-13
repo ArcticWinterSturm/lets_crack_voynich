@@ -52,7 +52,7 @@ def host_order(host: str) -> tuple[int, str]:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--stale", type=int, default=4, help="minutes after which a status without progress counts as dead")
+    p.add_argument("--stale", type=int, default=9, help="minutes after which a status without progress counts as dead")
     return p.parse_args()
 
 
@@ -104,7 +104,7 @@ def gauge_of(row: Row, status_text: str) -> str:
     if row.order == 0:
         m = GAUGE.search(status_text)
         if not m:
-            return ""
+            return "POD DNEM, podezřelé" if "POD DNEM" in status_text else ""
         floor, start, now, best = (float(v) for v in m.groups())
         return axis(floor, start, [(best, "●"), (now, "○")])
     values = [(row.single, "·"), (row.states, "●")] + [(b, "○") for b in row.nulls]
