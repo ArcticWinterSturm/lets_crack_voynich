@@ -63,6 +63,7 @@ SECTION_TITLES = {
     "remotefox": "RemoteFox výzkum",
     "docs": "Podklady",
     "tools": "Nástroje",
+    "scripts": "Skripty",
     "docs/pozorovani": "Pozorování",
     "docs/gramatika": "Gramatika",
     "docs/hypotezy_agenti": "Hypotézy agentů",
@@ -103,6 +104,7 @@ PINNED_DOCUMENTS = [
     "docs/gramatika/KATALOG.md",
     "docs/gramatika/PARALELY.md",
     "docs/gramatika/navod_pisare.md",
+    "scripts/INDEX.md",
     "data/KORPUSY.md",
     "data/JAZYKY.md",
 ]
