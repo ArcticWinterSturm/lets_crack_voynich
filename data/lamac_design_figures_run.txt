@@ -1,0 +1,1 @@
+obrázky: lamac_schema_tok.jpg, lamac_schema_jednotky.jpg, lamac_schema_stavy.jpg, lamac_schema_kolo.jpg

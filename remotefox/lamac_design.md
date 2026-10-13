@@ -1,111 +1,138 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 13:00. V každém oddílu nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané.
+Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 13:40. V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
-## 1. Vstupy: co lamač dostane
+## 1. Co lamač je
 
-**Dohodnuto**
+Hledá, jestli je text jazyk zapsaný záměnou, jejíž klíč závisí na stavu stroje. Nezná klíč ani jazyk: jazyky zkouší z `data/period`, klíč si hledá žíháním, zvlášť pro každý stav. Každá varianta se měří proti nule (náhodné stavy, přeházené kolo) a musí projít kontrolou (jazyk zašifrovaný přesně tou šifrou, kterou lamač hledá).
 
-- Text: odstavcové řádky rukou 2 a 3 (podoba B), bez listu f57v, řádky s aspoň pěti slovy; náhodný vzorek 250 řádků (asi 12 000 znaků). Řádky vcelku, slova bez mezer.
-- Znaky: každý glyf přepisu je znak. **Lavice `ch`, `sh`, `ckh`, `cth`, `cph`, `cfh` jsou vlastní znaky.** Rodina `a` jsou vlastní znaky, každý tvar zvlášť: `ain`, `aiin`, `air`, `aiir`, `al`, `ar`, `am`, `an`. **`air` ≠ `ain`, jistě:** nikdy se neslučují. Běh `i` je jeden znak. Volné tvary (`k`/`t`, `p`/`f`, `ch`/`sh`) se neslučují, lamač je smí poslat na totéž písmeno sám.
-- Čtení „lavice je `e e`“ je alternativa, ne hlavní teorie. Noční běh 12.–13. 10. jel jen pod ní; jeho výpisy se přejmenují na `data/state_sudoku_fast_ee_*`.
-- Stav slova, hlavní podoba (64 stavů): třída slova (E má `e`, A má rodinu `a`, EA obojí, N nic; třída = kde na kole slovo leží, I95) × půlka řádku (I96) × poslední znak slova před (`y n r l o d s`, jiný, nic na začátku řádku; šev, I101).
-- Stav slova, jemnější podoba (144 stavů): totéž, jen čtvrtina řádku místo půlky. Běží vedle hlavní, srovnají se.
-- Místo ve slově (248 stavů): slovo rozříznuté na začátek, jádro a koncovku, každá část má v daném stavu vlastní klíč, takže `o` na začátku slova smí být jiné písmeno než `o` v koncovce (otázka RemoteFox 12. 10., jestli děláme záměny i kolem jádra). Běží dál.
+![Tok lamače: text, jednotky, stav, klíč, písmena, skóre; nula, kontrola, výstup](images/teorie/lamac_schema_tok.jpg)
 
-**Otevřené**
-
-- Ruka 1 (podoba A) zvlášť: zatím ne, až hlavní běh něco ukáže.
-- Vzorek 250 řádků stačí? Víc řádků = pomalejší; 250 vrátí zasazený klíč, to je zatím měřítko.
-
-## 2. Algoritmy: jak hledá
+## 2. Vstup: text a jednotky
 
 **Dohodnuto**
 
-- Klíč: pro každý stav tabulka znak → písmena. **Lamač si sám vybírá, kolik písmen znak nese:** lavice a rodina `a` jedno až tři písmena (ne nutně `ee`, třeba `en`), ostatní znaky jedno. Dva znaky smějí sdílet písmeno.
-- Hledání: žíhání, dva miliony tahů na klíč. Tah změní jedno políčko jednoho stavu (jiné písmeno, jiný počet písmen, nebo prohození dvou znaků). Skóre jen z míst, kterých se tah dotkl (přírůstkově; pomalá verze s přeskórováním celého textu nekonvergovala a nepoužívá se).
-- Skóre: bity na písmeno z trigramů jazyka přes celý rozluštěný text. Slovník jazyka až na rozhodčí (kolik textu pokryjí slova o čtyřech a víc písmenech).
-- Kontrola před každým během: kus jazyka zašifrovaný klíčem závislým na stavu; lamač ho musí vrátit do 0,25 bitu od čistého textu. S volným klíčem se zasadí i lavice nesoucí dvě písmena, aby kontrola zkoušela to, co lamač smí.
+- **Text:** odstavcové řádky rukou 2 a 3 (podoba B), bez listu f57v, řádky s aspoň pěti slovy; náhodný vzorek 250 řádků (asi 12 000 znaků), řádky vcelku, slova bez mezer. Pro variantu stav = stránka místo toho 10 až 15 celých stránek. Vedle textu knihy i slova z listů (sloupec f66r, slova na kole f57v, f49v, f76r) jako pracovní příklady, u kterých je vidět, co má vyjít.
+- **Znaky:** každý glyf přepisu je znak. **Lavice `ch`, `sh`, `ckh`, `cth`, `cph`, `cfh` jsou vlastní znaky.** Rodina `a` jsou vlastní znaky, každý tvar zvlášť: `ain`, `aiin`, `air`, `aiir`, `al`, `ar`, `am`, `an`; **`air` ≠ `ain`, jistě**, nikdy se neslučují. Běh `i` je jeden znak. Volné tvary (`k`/`t`, `p`/`f`, `ch`/`sh`) se neslučují; lamač je smí poslat na totéž písmeno sám.
+- **Čtení „lavice je `e e`“ je alternativa, ne hlavní teorie.** Noční běh 12.–13. 10. jel jen pod ní; výpisy se přejmenují na `data/state_sudoku_fast_ee_*`.
+- **Jednotka** = jak velký kus textu je jedno políčko klíče. Hlavní: glyf (s lavicí a rodinou `a` jako znaky). Hrubší varianty: část slova (začátek, jádro, koncovka jako políčko, nebo uvnitř části po glyfech), celé slovo pro pár set častých slov (zbytek po glyfech). Celé slovo pro všechna slova nejde: dva tisíce typů na deset tisíc slov se nenaučí (past `class_seam`).
+
+![Jednotky klíče na jednom slově a co políčko smí dát](images/teorie/lamac_schema_jednotky.jpg)
 
 **Otevřené**
 
-- Horní mez písmen na znak: tři, nebo víc pro `aiin`/`aiir`.
-- Lepší skóre než trigramy (slovník přímo ve skóre): zatím ne, trigramy stačí na kontrolu; slovník sbírá odpad z krátkých slov (`iiii`, `sssiii`), a jako rozhodčí se mu věří jen u slov od pěti písmen.
+- Ruka 1 (podoba A) zvlášť: až hlavní běh něco ukáže.
 
-## 3. Porovnání a výstupy
+## 3. Kde se při dekódování nastavují písmena
+
+Stav = to, z čeho se vybírá klíč. Lamač nepředpokládá, co klíč mění; každé z míst níž je stav v jiné variantě a zisk nad nulou řekne, které klíč opravdu mění.
+
+![Jedna stránka s místy, kde se klíč může nastavovat: stránka, písmeno navíc, slovo před, místo v řádku, třída slova, část slova](images/teorie/lamac_schema_stavy.jpg)
 
 **Dohodnuto**
 
-- Pro každý jazyk čtyři čísla: jeden klíč (obyčejná záměna, všech 64 stavů stejný klíč), klíče po stavech, náhodné stavy (slova dostanou stavy zamíchané, stejné velikosti; co lamač najde tam, je jen volnost 64 klíčů), slovník. **Zisk = klíče po stavech proti náhodným stavům;** platí jen, co je nad tím. Stejnou volnost (počet písmen na znak) dostane i nula a jeden klíč.
-- **Nula třikrát**, ne jednou: aby bylo vidět, jak kolísá.
-- Jazyky: stará francouzština, latina, střední horní němčina (tři největší zisky z noci), stará čeština, střední francouzština. Všechny jsou v `data/period` přes osekanou abecedu („medieval“: `u`=`v`, `i`=`j`, bez diakritiky).
-- **Klíče na konci ano:** nejlepší klíč každého stavu se vypíše do výpisu (znak → písmena po stavech) a k tomu rozluštěný vzorek pár řádků, aby šlo číst očima, co lamač udělal. Noc je nevypisovala, to byla chyba.
-- Zápis: I113 za noc (alternativa `e e`), I114 za hlavní běh; výsledky krátce na stránce lamače v oddílu Výstupy, čísla z výpisů.
+| co nastavuje | z čeho | stavů | odkud to víme | stav |
+|---|---|---|---|---|
+| třída slova × půlka řádku × znak před | kolo (čtvrtina), počítadlo, šev | 64 | I95, I96, I101 | hlavní běh |
+| třída × čtvrtina řádku × znak před | jemnější počítadlo | 144 | I96 | hlavní běh, vedle 64 |
+| … × část slova (začátek, jádro, koncovka) | klíč na část slova | 248 | I103; otázka RemoteFox 12. 10. | hlavní běh (stará francouzština) |
+| stránka | barva stránky | 10 až 15 | I112 | další vlna, vzorek z celých stránek |
+| místo v řádku přímo (1. až 8. slovo) | počítadlo bez třídy | 8 × 9 | I96 | k výběru |
+| jen šev / jen třída | která složka nese zisk | 9 / 4 | I101, I95 | k výběru |
+| otočení kola po stavu | kolo nese závislost, viz kapitola 6 | 17 | | další vlna |
 
 **Otevřené**
 
-- Jestli vypisovat i klíč z nuly (náhodné stavy), aby šlo vidět, jak vypadá „jen volnost“. Navrhuju ano, jeden.
+- Jestli se po slovech nastavuje všechno, nebo jen část (I110: jádro drží vazbu dvě až čtyři slova): varianta, kde stav mění klíč jen pro část slova a zbytek drží.
 
-## 4. Varianty: odkud se bere klíč a jaká je šifra
-
-RemoteFox: rozhodně zkoušet víc variant, kde se bere klíč a/nebo šifra. Zatím zkoušené a plánované:
-
-| varianta | co je stav / klíč | stav |
-|---|---|---|
-| řada sedmnácti jako abeceda s otáčením | klíč pevný, daný kolem; 7040 kombinací | padlo (I109) |
-| volný klíč, jedno písmeno na slovo, bez stavu | klíč volný, stav žádný | padlo (I108) |
-| klíče po 64 stavech, lavice `e e` | stav = třída × půlka × znak před | ne (noc 12.–13. 10., I113) |
-| klíče po 64 stavech, lavice znak, volný počet písmen | totéž, hlavní čtení | **další běh** |
-| klíče po 144 stavech (čtvrtiny řádku) | jemnější počítadlo | **další běh** |
-| místo ve slově (248 stavů) | část slova má vlastní klíč | **další běh** |
-
-**Jednotka slovo** (otázka RemoteFox 13. 10.: co když to padne na slovo?). Dnešní lamač je na znacích; slovo jako jednotku (slovo = písmeno, slabika, položka slovníku) neuvidí. Padlo: jedno písmeno na slovo braný z části slova (I108). Nejde: celé slovo jako znak s volným klíčem, dva tisíce typů na deset tisíc slov se nenaučí (past `class_seam`). Jde a nabízím:
-
-- slovo jako znak jen pro častá slova (pár set typů, asi půlka textu), zbytek po znacích;
-- rám slova (začátek + koncovka, pod sto typů) jako znak a jádro zvlášť: střední jednotka mezi znakem a slovem.
-
-**Geometrie kola** (RemoteFox 13. 10.: jít i po boxících, co si na kole odpovídají, a po úhlech, co na co ukazuje). Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sobě a paprsky se zkoušely zvlášť a bez stavu: nastav kolo podle znaku a čti položku (825 teorií, I100), řada jako abeceda s otáčením (I109), virtuální kolo ve Hře s písmenky; nikdy spojené s klíčem po stavech. Návrh, **dvoustupňový lamač:**
-
-1. první stupeň je kolo, znak → znak: buď znak, který stojí naproti přes deváté místo čtvrtiny (páry `f57v_geometry_figure.PAIRS`), nebo znak na témž paprsku (úhel; paprsky středu a ruce postav, `f57v_virtual_wheel.on_ray`); stav říká, o kolik cvaknutí (0 až 16) je vnitřní kolo otočené;
-2. druhý stupeň je jeden volný klíč znak → písmena, společný všem stavům.
-
-Závislost na stavu nese kolo, ne 64 tabulek; hledá se jen otočení na stav a jeden klíč, prostor o řád menší, a je to přímější test kola. Stejný rám: nula (náhodná otočení), kontrola (jazyk zašifrovaný přes kolo).
-
-**Kde se na kole vstupuje a kde čte** (RemoteFox 13. 10.: obě varianty, vstup na kole 4, na kole 2, nebo někde mezi, a skákat přes to do dalších kruhů). První stupeň zkouší všechny dvojice **prstenec vstupu × prstenec výstupu**: vstupní znak se najde na prstenci 4 (17 znaků), na prstenci 2 (řada sedmnácti), nebo na prstencích 1 a 3 (tam jsou slova; zásah = položka, která znak obsahuje, s jejím úhlem); výstup se čte na jiném prstenci na témž paprsku, nebo naproti. **Když znak na zvoleném prstenci není, skáče se dál v daném pořadí** (třeba 2 → 1 → 3 → 4): něco matchne na kruhu 1, když nic nematchlo na kruhu 2. Když je výstupem položka prstence 1 nebo 3, je to celé slovo; jde dál do druhého stupně po svých znacích. Varianty prvního stupně tedy: vstupní prstenec a pořadí skoků × výstupní prstenec × naproti / paprsek × co se točí (vnitřní kolo, nebo řada) × směr. Každá kombinace jeden běh v tom samém rámu, výpis říká pro každý znak, na kterém prstenci se chytil.
-
-**Přepisovací pravidla** (RemoteFox 8. 10.: „nehledám generátor, hledám šifrovací a dešifrovací pomůcku; minimálně čekám, že tam budou rewrite rules“; pokus 25 ve Hře s písmenky je četl z patnácti párů f66r ručně, čitelný text nedaly, proti náhodě se nepočítaly). Do lamače jdou jako třetí režim prvního stupně, vedle „naproti“ a „paprsek“:
-
-- **kolo jako tabulka pravidel:** znak řady dává to, co stojí pod ním na jeho paprsku (prstence 1, 3, 4, střed), a v každé čtvrtině něco jiného; výstupem je běh jednoho až tří znaků, ne jeden znak;
-- **pravidla na částech slov:** jednotka pravidla je začátek, jádro nebo koncovka (`word_parts`), ne znak; pravidlo říká, co se s kterou částí dělá;
-- **pravidla jako páry, inverze:** co stojí na kole proti sobě, je pár „nahraď A za B“; co je na kole, v textu není (pokus z 11. 10.: páry jsou na krajích slov dvojího druhu, I94).
-
-Stav říká čtvrtinu (nebo otočení), ve které pravidlo platí; druhý stupeň je zase jeden volný klíč. Ve stejném rámu (nula: pravidla z přeházeného kola; kontrola: jazyk zašifrovaný přes pravidla). Skript `f66r_rewrite_rules.py` už tabulku z kola staví (oddíl Table), z něj se vyjde.
-
-**Další stavy, nabízím k výběru** (každá je jeden další běh se stejným rámem):
-
-- Stav = **stránka** místo půlky řádku (barva stránky, I112): klíč stejný pro celou stránku, jiný pro každou stránku; zjistí, jestli se klíč mění po stránkách.
-- Stav = **místo v řádku přímo** (1., 2., … 8. slovo) místo půlky: jemné počítadlo bez zprostředkování třídou.
-- Stav = **jen šev** (poslední znak slova před, 9 stavů) a **jen třída** (4 stavy): které složce stav vděčí za zisk.
-- Šifra ne záměna znak → písmena, ale **písmeno → znaky** (homofony: jedno písmeno jazyka má v daném stavu víc znaků); obrácený směr, jiný lamač nad stejným rámem.
-
-## 5. Běh: stroje, paralelismus, restart
+## 4. Klíč a šifra: co lamač smí
 
 **Dohodnuto**
 
-- VPS kitakitsune: nejvýš čtyři procesy naráz (4 GB RAM, každý 200 až 450 MB; při pěti a víc padl OOM a zabil jeho služby). Pi: tři procesy s `nice 19`. Každý proces jeden jazyk × jedna varianta, výstup `data/state_sudoku_fast_<varianta>_<jazyk>_run.txt`, průběžně.
-- Spuštění přes `nohup` s PID souborem; zabíjí se podle PID, nikdy podle jména procesu. Běh se nesleduje, stav se čte, až se RemoteFox ozve.
-- Před plným během krátký test (30 řádků, 150 000 tahů), že kontrola projde.
+- Klíč = tabulka jednotka → písmena, jedna na stav. **Políčko smí dát 0 až 3 písmena:** 0 = znak je jen nastavení a obsah nenese (lamač to zjistí sám, nepředpokládá se); 1 = obyčejná záměna; 2 až 3 jen pro lavici a rodinu `a` (ne nutně `ee`, třeba `en`). Dva znaky smějí sdílet písmeno.
+- **Omezení se neukládají, lamač je rozhoduje za běhu** (RemoteFox: kdyby to lamač uměl ověřit nebo vyvrátit žíháním, je to lepší než předpokládat). Co má být klíč a co obsah (I103) se nečte z předpokladu, ale z toho, co lamač vyškrtá na nulu písmen.
+- **Hypotézy o třídách písmen:** klíč napřed jen do tříd (znak → samohláska / souhláska), prostor malý, skóre proti vzoru souhlásek a samohlásek v jazyce; co projde, se rozepíše na písmena. Hypotézu („rodina `a` jsou samohlásky“) lze zadat ručně jako omezení, nebo nechat najít.
+- Stejnou volnost dostane nula i „jeden klíč“, jinak se zisk nafoukne.
 
 **Otevřené**
 
-- **Restart:** zatím nejde; když proces spadne, začíná od začátku. Navrhuju: každých N tahů uložit nejlepší klíče a stav žíhání do `data/checkpoints/<běh>.json`, při startu s `RESUME=1` pokračovat odtud. Hodina práce, vyplatí se při bězích přes noc.
-- Kolik běhů naráz: sedm míst (VPS 4, Pi 3). Hlavní návrh: 64 stavů × 3 jazyky, 144 stavů × 3 jazyky, místo ve slově × stará francouzština. Zbylé dva jazyky a varianty z oddílu 4 v další vlně.
-- Doba: volný klíč je pomalejší než noc (víc políček, víc dotčených míst), odhad do večera; změřím na testu a napíšu sem.
+- Směr šifry obráceně: písmeno → znaky (homofony, jedno písmeno má v daném stavu víc podob). Jiný lamač nad stejným rámem; sedí na „slova knihy se k sobě nehodí“.
+- Horní mez písmen na políčko: tři, nebo víc pro `aiin`/`aiir`.
 
-## Co z noci platí (alternativa `e e`)
+## 5. Algoritmus a skóre
+
+**Dohodnuto**
+
+- Žíhání, dva miliony tahů na klíč. Tah změní jedno políčko jednoho stavu (jiné písmeno, jiný počet písmen, prohození dvou znaků). Skóre jen z míst, kterých se tah dotkl; pomalá verze s přeskórováním celého textu nekonvergovala a nepoužívá se.
+- Skóre: bity na písmeno z trigramů jazyka přes celý rozluštěný text. **Slovník do skóre:** trigramy chválí i salát (`sssiii`, `iiii`), proto se přidá bonus za celá slova od pěti písmen; na kontrole se zjistí, které skóre vrátí zasazený klíč spolehlivěji.
+- Každá varianta nejdřív na 30 řádcích a 150 000 tazích: kontrola projde nebo ne za pár minut. Noc jen pro to, co projde.
+
+## 6. Kolo v lamači
+
+Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sobě, paprsky a pravidla se zkoušely zvlášť a bez stavu (I93, I100, I109, pokus 25) a nikdy spojené s klíčem po stavech.
+
+![Dvoustupňový lamač přes kolo](images/teorie/lamac_schema_kolo.jpg)
+
+**Dohodnuto**
+
+- **Dvoustupňový lamač.** První stupeň je kolo, znak → znak: výstup je znak naproti přes deváté místo čtvrtiny, znak na témž paprsku (úhel, co na co ukazuje; paprsky středu a ruce postav), nebo pravidlo (co stojí pod znakem, v každé čtvrtině jinak). Stav říká, o kolik je vnitřní kolo otočené (0 až 16). Druhý stupeň je jeden volný klíč znak → písmena, společný všem stavům. Závislost na stavu nese kolo, ne 64 tabulek; prostor o řád menší a přímější test kola.
+- **Kde se vstupuje a kde čte** (RemoteFox: obě varianty, vstup na kole 4, na kole 2, nebo někde mezi, a skákat přes to do dalších kruhů): všechny dvojice prstenec vstupu × prstenec výstupu. Vstupní znak se hledá na prstenci 4, na řadě (2), nebo na prstencích 1 a 3 (tam jsou slova; zásah = položka, která znak obsahuje, s jejím úhlem). **Když znak na zvoleném prstenci není, skáče se dál v daném pořadí** (2 → 1 → 3 → 4): něco matchne na kruhu 1, když nic nematchlo na kruhu 2. Když je výstupem položka prstence 1 nebo 3, je to celé slovo a jde do druhého stupně po svých znacích. Výpis říká pro každý znak, kde se chytil.
+- **Přepisovací pravidla** (RemoteFox 8. 10.: „nehledám generátor, hledám šifrovací a dešifrovací pomůcku; minimálně čekám, že tam budou rewrite rules“; pokus 25 je četl ručně z patnácti párů f66r). Tři podoby, všechny jako režim prvního stupně: kolo jako tabulka pravidel (znak řady dává, co stojí pod ním na paprsku, prstence 1, 3, 4 a střed, v každé čtvrtině jinak; výstup je běh jednoho až tří znaků); pravidla na částech slov (jednotka pravidla je začátek, jádro nebo koncovka); pravidla jako páry, inverze (co stojí na kole proti sobě, je „nahraď A za B“; co je na kole, v textu není, I94). Skript `f66r_rewrite_rules.py` tabulku z kola už staví, z něj se vyjde.
+- **Primitivní pravidla** (RemoteFox 13. 10.): skupina značek na kole, třeba `o d`, je pravidlo „`o` → `d`“; uplatní se ve slově od začátku po koncovku (koncovka se nechá), samo a spolu s dalšími páry do ±6 políček na témž prstenci. Měří se, jestli po přepisu vyjdou slova knihy častěji než po náhodném páru, a jestli text pod jedním klíčem sedí na jazyk líp. Levné, minuty; patří do první vlny.
+- Nula: položky kola přeházené na prstencích, nebo náhodná otočení po stavech. Kontrola: jazyk zašifrovaný přes kolo (stejný první stupeň pozpátku, náhodný druhý klíč).
+
+**Otevřené**
+
+- Jak se s kolem točí při šifrování (zobáček na znak vstupu, nebo zobáček stojí a nastavuje ho předchozí slovo; slova z listů jako vstup; po písmenech): další krok, mimo tenhle design.
+
+## 7. Porovnání, kontroly, výstupy
+
+**Dohodnuto**
+
+- Pro každý jazyk čtyři čísla: jeden klíč (obyčejná záměna, všechny stavy stejný klíč), klíče po stavech, náhodné stavy, slovník. **Zisk = klíče po stavech proti náhodným stavům;** platí jen, co je nad tím.
+- **Nula třikrát**, ne jednou. Noc měla jednu, a +0,24 u staré francouzštiny s místem ve slově se bez rozptylu nedá číst.
+- **Kontrola na míru každé variantě:** jazyk zašifrovaný přesně tou šifrou, kterou lamač hledá (stavy, 0 až 3 písmena, přes kolo, po částech slov). Jinak negativ neříká, jestli „není“, nebo „lamač to nevidí“. Práh: do 0,25 bitu od čistého textu.
+- Jazyky: stará francouzština, latina, střední horní němčina (tři největší zisky z noci), stará čeština, střední francouzština; všechny přes osekanou abecedu („medieval“: `u`=`v`, `i`=`j`, bez diakritiky).
+- **Klíče na konci ano:** nejlepší klíč každého stavu ve výpisu, pár rozluštěných řádků, u kolových variant pro každý znak, kde se chytil. Noc klíče nevypisovala, to byla chyba.
+- Zápis: I113 za noc (alternativa `e e`), I114 za hlavní běh; výsledky krátce na [stránce lamače](remotefox_bruteforcer.md) v oddílu Výstupy, čísla z výpisů.
+
+**Otevřené**
+
+- Vypsat i klíč z nuly, aby šlo vidět, jak vypadá „jen volnost“. Navrhuju ano, jeden.
+
+## 8. Co kde testujeme: plán vln
+
+| vlna | varianta | vstup | stav | klíč | kolik |
+|---|---|---|---|---|---|
+| 1 | hlavní běh, lavice jako znak, volný počet písmen | 250 řádků | 64 | 0–3 písmena po stavech | 3 jazyky |
+| 1 | totéž, čtvrtiny řádku | 250 řádků | 144 | totéž | 3 jazyky |
+| 1 | místo ve slově | 250 řádků | 248 | totéž | stará francouzština |
+| 1 | primitivní pravidla z párů na kole | řádky + listy | pár, ±6 políček | pravidlo + jeden klíč | minuty |
+| 2 | stav = stránka | 10–15 celých stránek | stránka | po stavech | 3 jazyky |
+| 2 | dvoustupňový přes kolo: naproti / paprsek / pravidlo × vstupní a výstupní prstenec | řádky + listy | otočení (17) | jeden klíč | po jedné kombinaci |
+| 2 | klíč do tříd písmen (samohláska / souhláska) | 250 řádků | 64 | třídy | 3 jazyky |
+| 3 | jen šev, jen třída, místo v řádku přímo | 250 řádků | 9 / 4 / 72 | po stavech | 1 jazyk |
+| 3 | část slova a časté slovo jako jednotka; homofony | 250 řádků | 64 | hrubší jednotka / obrácený směr | 1 jazyk |
+| 3 | jádro jako číslo | 250 řádků | | pořadí v abecedě, posun, index do řady | levné |
+
+Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč jedno písmeno na slovo bez stavu (I108), 64 stavů s lavicí `e e` (noc, I113).
+
+## 9. Běh
+
+**Dohodnuto**
+
+- VPS kitakitsune nejvýš čtyři procesy naráz (4 GB RAM, každý 200 až 450 MB; při pěti a víc padl OOM a zabil jeho služby). Pi tři procesy s `nice 19`. Sedm míst; první vlna: 64 × 3 jazyky, 144 × 3 jazyky, místo ve slově × stará francouzština. Výstup `data/state_sudoku_fast_<varianta>_<jazyk>_run.txt`, průběžně.
+- `nohup` s PID souborem; zabíjet podle PID, nikdy podle jména procesu. Běh se nesleduje; stav se čte, až se RemoteFox ozve.
+- **Restart:** každých pár minut uložit nejlepší klíče a stav žíhání do `data/checkpoints/<běh>.json`; se `RESUME=1` pokračovat odtud. Dnes nejde, hodina práce.
+
+**Otevřené**
+
+- Doba hlavního běhu: volný klíč je pomalejší než noc; změřím na testu a napíšu sem.
+
+## 10. Co z noci platí (alternativa `e e`)
 
 250 řádků, 2 000 000 tahů, kontrola prošla ve všech sedmi bězích. Zisk klíčů po stavech nad náhodnými stavy +0,06 až +0,13 bitu (kontrola +0,26 až +1,50); s místem ve slově latina +0,15, stará francouzština +0,24 (kontrola +1,33, +0,53). Slovník sbírá odpad z krátkých slov (`sssiii`, `iiii`, `uuen`), proto má stará čeština 0,52 nad svou kontrolou 0,41. **Čtení: ne**, s výhradou nuly z jednoho zamíchání u staré francouzštiny s místem ve slově. Rukopis se dostane na bity čistého jazyka (3,0 až 3,3) i pod jedním klíčem: text je málo entropický a samotné bity nic neříkají, jen zisk nad nulou a slovník.
 
-## Stav kódu
+## 11. Stav kódu
 
-`scripts/state_sudoku.py` a `scripts/state_sudoku_fast.py` jsou v commitnutém stavu (čtou lavici jako `e e`, jedno písmeno na znak, klíče nevypisují). Volný klíč, lavice jako znak, výpis klíčů, nula třikrát a restart nejsou napsané. Nic neběží.
+`scripts/state_sudoku.py` a `scripts/state_sudoku_fast.py` jsou v commitnutém stavu (lavice jako `e e`, jedno písmeno na znak, klíče nevypisují, nula jednou). Volný počet písmen, lavice jako znak, třídy písmen, slovník ve skóre, výpis klíčů, nula třikrát, kolové stupně, restart: nenapsané. Nic neběží. Schémata kreslí `scripts/lamac_design_figures.py`.
