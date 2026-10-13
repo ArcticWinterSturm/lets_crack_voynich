@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 14:26 (fronty běží). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
+Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 18:50 (I115 zapsáno; fronty běží). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
 ## 1. Co lamač je
 
@@ -83,6 +83,10 @@ Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sob
 - **Otočení po stavu, o kolik** (RemoteFox 13. 10.): nezadává se, zkouší se všechna. Otočení je políčko klíče per stav, 0 až 16 cvaknutí (řada má 17 míst, kolo 4 taky 17 znaků); lamač si pro každý stav vybere žíháním, nula = náhodná otočení po stavech. Jednotka cvaknutí ve dvou variantách: o jedno místo řady (17 na kruh), nebo o čtvrtinu (4 na kruh). Vedle toho **otočení dané znakem, bez hledání:** stav sám říká, kam otočit (třeba zobáček na poslední znak předchozího slova), jedna možnost místo sedmnácti; **obojí se zkouší**, volné otočení i otočení ze znaku (RemoteFox 13. 10.), každé jako vlastní běh.
 - **Skok mezi abecedami po stavu** (RemoteFox 13. 10.): vstupní prstenec není pevný pro celý běh, ale políčko per stav: v jednom stavu se vstup dává na kolo 2 (řadu), v jiném na kolo 4, a může se to po stavech prohazovat. Lamač si vybere per stav z {2, 4, 1, 3} stejně jako otočení; nula = náhodný prstenec po stavech. Totéž jde pro výstupní prstenec.
 - Nula: položky kola přeházené na prstencích, nebo náhodná otočení po stavech. Kontrola: jazyk zašifrovaný přes kolo (stejný první stupeň pozpátku, náhodný druhý klíč).
+
+**Hypotéza RemoteFox, 13. 10. večer: řetěz přes tři prstence.** Řada (kolo 2, zvenku druhé) je otevřená strana, latinka: proto na ní stojí i znaky, které kniha nikdy nepíše (`v`, 169v, 170, 171, 172; ty voynichština smaže), a proto je tam čtyřikrát, aby byla po ruce dokola. Šifrování: písmeno se najde v řadě, natočením a transpozicí se přenese na kolo 4 (jiné písmeno), a odtud se převede na slovo voynichštiny na prstenci 1 nebo 3. Během řádku se kolem možná netočí, jen se obchází dokola; točí se na začátku řádku (nastavení klíče), nebo na stránku. Dvanácté místo řady je možná `s` (pochybné `r`), `v` je pak písmeno.
+
+Co z toho běží: otočení per řádek s obcházením (`kolo: --state line --step 1`, a krok 0 a hledaný), dvanácté místo jako `s` (`--row12 s`), kolo jako tabulka pravidel po úhlu (`wheel_table_rules.py`, osm hypotéz: který prstenec, i střídavě). Co padá počítáním a neběží: čtení kola 4 pod otočeným místem (9 až 15 různých výstupů na natočení, kontrola složeného lamače `lamac_slozeny.py` má 81 % písmen bez položky) a převod na slovo z prstence 1 nebo 3 (60 slov kola proti 7 000 typům slov knihy; buď je kolo jen návod a tabulka slov jinde, nebo slovo nevzniká z kola). Co by řetěz zachránilo, je jiné čtení kola 4 než po úhlu (po místech: kolo 4 má 28 značek a 5 slov, ne 17) a tabulka slov mimo kolo; to je k rozhodnutí na skenu, ne v lamači.
 
 **Otevřené**
 
