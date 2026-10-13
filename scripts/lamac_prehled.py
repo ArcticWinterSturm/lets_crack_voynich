@@ -311,7 +311,7 @@ def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cel
             parts.append("VOYNICH: nerozhodnuto, slabý rozdíl")
         if len(m_nulls) < 3 and "kontrola" not in name:
             parts[-1] += f" (zatím {len(m_nulls)} nuly ze 3)"
-    if "states" not in dict(manuscript[1:2] and [("states", manuscript[1])] or []) and manuscript[1] is None and "kontrola" not in name and not name.endswith("_kontrola"):
+    if m_states is None and not name.endswith("_kontrola"):
         parts.append("VOYNICH: ještě se počítá")
     return gain, "  ".join(parts)
 
