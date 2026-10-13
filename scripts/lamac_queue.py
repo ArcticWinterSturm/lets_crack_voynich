@@ -90,6 +90,8 @@ def job_name(job: list[str]) -> str:
     if job and job[0] == "teorie:":
         walk = values.get("--walk", "word")
         return f"teorie_o{values.get('--open', '2')}_v{values.get('--out', '3')}_{values.get('--state', 'page')}" + ("" if walk == "word" else f"_{walk}") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
+    if job and job[0] == "jednotky:":
+        return f"jednotky_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "slovo:":
         return f"slovo_{values.get('--lang', 'latin')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "kolo:":
@@ -145,7 +147,7 @@ def launch(job: list[str], name: str, python: str) -> subprocess.Popen:
     out = open(f"lamac_{name}_run.txt", "a")
     err = open(f"lamac_{name}.err", "w")
     env = dict(os.environ, PYTHONPATH="../scripts")
-    scripts = {"kolo:": "../scripts/lamac_kolo.py", "slovo:": "../scripts/lamac_slovo.py", "prstenec3:": "../scripts/lamac_prstenec3.py", "teorie:": "../scripts/lamac_teorie.py"}
+    scripts = {"kolo:": "../scripts/lamac_kolo.py", "slovo:": "../scripts/lamac_slovo.py", "prstenec3:": "../scripts/lamac_prstenec3.py", "teorie:": "../scripts/lamac_teorie.py", "jednotky:": "../scripts/lamac_jednotky.py"}
     script = scripts.get(job[0], "../scripts/lamac.py") if job else "../scripts/lamac.py"
     args = job[1:] if job and job[0] in scripts else job
     return subprocess.Popen([python, script, *args, "--checkpoint", f"checkpoints/{name}.json"], stdout=out, stderr=err, env=env)

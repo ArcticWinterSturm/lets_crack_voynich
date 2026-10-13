@@ -103,7 +103,9 @@ def main() -> None:
     n_signs = sum(len(xs) for row in items for _, xs in row)
     print(f"ruka {args.hand}: {len(lines)} řádků, {sum(len(r) for r in items)} kusů, {n_signs} znaků; {n_states} stavů; varianta {args.variant}, lavice {args.bench}; jazyk {args.lang}; žíhání {args.restarts} x {args.moves}, nula {args.draws}x náhodné stavy")
     sys.stdout.flush()
-    lang = Language(args.lang, "medieval")
+    lang = Language(args.lang, "medieval", held_out_from=args.control_text)
+    if args.control_text:
+        print(f"   kontrolní text z jiného žánru: period/{args.control_text}.txt ({len(lang.held_out)} slov), model bez něj")
     drop_cost = unigram_entropy(lang)
     job = Job(args, lang, drop_cost)
 
@@ -147,6 +149,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--control-deviation", type=float, default=0.4, help="share of the cells swapped per state in the planted control key; 1 = a random key in every state")
     p.add_argument("--freq-cost", type=float, default=0.0, help="price in bits per letter for letter frequencies away from the language's; used with --cap above 2")
     p.add_argument("--lang", default="ofr")
+    p.add_argument("--control-text", default=None, help="stem of a file in data/period to draw the control's plain text from (another genre); the model is trained without it")
     p.add_argument("--bench", choices=("sign", "ee"), default="sign")
     p.add_argument("--hand", default="23")
     p.add_argument("--sample", type=int, default=250)
@@ -568,7 +571,7 @@ class Job:
         self.drop_cost = drop_cost
         self.floor = lang.bits(lang.control(20000, random.Random(1)))
         self.path = args.checkpoint
-        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.tie_cost == 0.5 else f"_tie{args.tie_cost:g}") + ("" if args.null == "random" else f"_null{args.null}") + ("" if args.part == "all" else f"_{args.part}")
+        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if not getattr(args, "control_text", None) else f"_ctext_{args.control_text.split('_')[1]}") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.tie_cost == 0.5 else f"_tie{args.tie_cost:g}") + ("" if args.null == "random" else f"_null{args.null}") + ("" if args.part == "all" else f"_{args.part}")
         self.started = time.time()
         self.status_at = 0.0
         control = [f"kontrola:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.control_draws)))]
@@ -677,8 +680,9 @@ class Job:
         if self.path:
             self.path.with_suffix(".lock").unlink(missing_ok=True)
 
-    def anneal(self, name: str, items: list, n_states: int, big: set, floor: float) -> tuple[float, list[dict], Scorer]:
-        """One annealing, resumed from the checkpoint when it is the running phase; its numbers kept when done."""
+    def anneal(self, name: str, items: list, n_states: int, big: set, floor: float, start_keys: list[dict] | None = None) -> tuple[float, list[dict], Scorer]:
+        """One annealing, resumed from the checkpoint when it is the running phase; its numbers kept when done.
+        `start_keys` warm-starts the keys (cells for signs they lack are drawn as usual)."""
         sc = Scorer(items, self.lang, self.drop_cost, self.args.freq_cost, self.args.tie_cost)
         signs_in = defaultdict(set)
         for s, x in zip(sc.states, sc.signs):
@@ -700,6 +704,11 @@ class Job:
             sc.set_keys(keys)
         else:
             keys = [starting_key(all_signs, sc.letters, rng, self.args.cap) for _ in range(n_states)]
+            if start_keys:
+                for key, warm in zip(keys, start_keys):
+                    for x in key:
+                        if x in warm and allowed(warm[x], x, key, set(all_signs), self.args.cap):
+                            key[x] = warm[x]
             start, best_bits, best_keys = 0, math.inf, None
             sc.set_keys(keys)
             start_bits = sc.score()
