@@ -52,6 +52,17 @@ Lamač s klíčem podle stavu, 250 řádků rukou 2 a 3, milion tahů, nula tři
 
 Co lamač umí: ze zasazeného klíče po stavech vrátí 20 až 50 % písmen (s tří až osmi výskyty na políčko se víc nedá), zisk zasazené šifry je +0,2 až +0,3; homofonní šifru nevrátí.
 
+## Co vyšlo: kolo řada → řada s otočením po stavech (13. 10. večer)
+
+Dva hotové běhy, stará francouzština, 250 řádků, otočení per stav (64 stavů), krok 0:
+
+| | bez kola | kolo s otočením | přeházené kolo (rozpětí) | zisk | slovník |
+|---|---|---|---|---|---|
+| dvanácté místo `r` | 3,06 | 3,72 | 3,74 (0,18) | +0,02 | 3 % |
+| dvanácté místo `s` | 3,06 | 3,59 | 3,81 (0,21) | +0,22 | 4 % |
+
+Kontrola prošla v obou (všechna zasazená otočení vrácena, zisk +0,54 a +0,40, kolo tam čte o 0,7 bitu líp než bez kola). Na rukopisu kolo čte o půl bitu **hůř** než jeden klíč bez kola; „zisk“ je jen, že přeházené kolo škodí ještě víc. Zisk +0,22 je na hraně rozpětí tří nul (0,21) a změna jednoho místa řady ho přepne z +0,02 na +0,22. Rozluštění `liees eslit alese alese liees liees tiens liees`: pár tvarů dokola. **Tahle šifra to není.**
+
 ## Co padá počítáním, bez běhu
 
 - Čtení kola po paprsku na prstence 1, 3 nebo 4 dá při jednom natočení jen 9 až 15 různých položek a žádnou ve všech natočeních; jazyk má 17 až 19 písmen. Jediné čtení se stálou abecedou je řada → řada po místech (17 míst, 16 různých znaků).

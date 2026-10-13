@@ -16,10 +16,15 @@ def rings():
 def test_every_piece_of_ring_3_lands_on_a_place_number(rings):
     device = teorie.Teorie(rings, 2, [3])
     assert device.turn_matters
+    mapped = 0
     for piece in device.pieces:
         for turn in (0, 5, 16):
             out, code = device.map(piece, 0, turn)
-            assert code == 3 and out[0] in device.signs
+            assert (code == 3 and out[0] in device.signs) or (code == 0 and out == [piece])
+            mapped += code == 3
+    assert mapped >= 2 * len(device.pieces)
+    assert device.over_gap(device.pieces) > 0
+    assert teorie.Teorie(rings, 2, [3], "nearest").over_gap(device.pieces) == 0
     assert device.map("q", 0, 0) == (["q"], 0)
     assert len(device.signs) == 17
 
@@ -31,12 +36,13 @@ def test_ring_1_and_open_side_4_do_not_need_the_turn(rings):
         assert fixed.map(piece, 0, 0) == fixed.map(piece, 0, 9)
     slots = teorie.Teorie(rings, 4, [3])
     assert not slots.turn_matters
-    assert all(device.map(p, 0, 3)[0][0] in slots.signs for device in (slots,) for p in slots.pieces)
+    assert all(slots.map(p, 0, 3)[0][0] in slots.signs for p in slots.pieces if slots.map(p, 0, 3)[1] == 3)
 
 
 def test_the_turn_moves_the_place_of_a_ring_3_item(rings):
     device = teorie.Teorie(rings, 2, [3])
-    places = {device.place_of(3, 0, turn) for turn in range(kolo.TURNS)}
+    item = next(i for i in range(len(device.written[3])) if device.place_of(3, i, 0) is not None)
+    places = {device.place_of(3, item, turn) for turn in range(kolo.TURNS)}
     assert len(places) >= 10
 
 
@@ -59,7 +65,7 @@ def test_shuffled_keeps_pieces_and_changes_geometry(rings):
 def test_control_decodes_with_the_planted_turns(rings, walk):
     device = teorie.Teorie(rings, 2, [3])
     lang = Language("ofr", "medieval")
-    items, plain_bits, noise, turns = teorie.control_items(lang, device, 6, random.Random(5), None, walk)
+    items, plain_bits, noise, turns = teorie.control_items(lang, device, list(range(6)), random.Random(5), None, walk)
     assert noise < 0.5
     seen = set()
     for row in items:
@@ -77,3 +83,25 @@ def test_walk_along_the_gazes():
 def test_queue_names_theory_jobs():
     assert lamac_queue.job_name(["teorie:", "--open", "4", "--out", "13", "--state", "pageline", "--lang", "latin"]) == "teorie_o4_v13_pageline_latin"
     assert lamac_queue.job_name(["teorie:", "--walk", "graph-sign"]) == "teorie_o2_v3_page_graph-sign_ofr"
+
+
+def test_control_pieces_come_back_to_their_place(rings):
+    device = teorie.Teorie(rings, 2, [3])
+    lang = Language("ofr", "medieval")
+    items, _, noise, turns = teorie.control_items(lang, device, [0, 0, 1, 1, 2, 2], random.Random(5))
+    assert noise < 0.35
+    by_symbol = {}
+    for row in items:
+        for state, pieces in row:
+            for p in pieces:
+                assert device.cut(p) == [p]
+                by_symbol.setdefault((state, p), set()).add(device.map(p, 0, turns[state])[0][0])
+    assert all(len(v) == 1 for v in by_symbol.values())
+
+
+def test_initial_turns_recover_the_planted_turns_up_to_a_shift(rings):
+    device = teorie.Teorie(rings, 2, [3])
+    lang = Language("ofr", "medieval")
+    items, _, _, planted = teorie.control_items(lang, device, [s for s in range(3) for _ in range(30)], random.Random(5))
+    guessed = device.initial_turns(items, 3, None)
+    assert len({(g - p) % kolo.TURNS for g, p in zip(guessed, planted)}) == 1

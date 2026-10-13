@@ -372,6 +372,9 @@ class WheelJob(lamac.Job):
                     offset = rng.randrange(TURNS)
                     for k, s in enumerate(group):
                         turns[s] = (offset + k) % TURNS
+            if hasattr(wheel, "initial_turns"):
+                turns = wheel.initial_turns(items, n_states, self.pages)
+                print(f"   {name}: otočení na start z četností symbolů: {' '.join(str(t) for t in turns[:40])}{' …' if n_states > 40 else ''}")
             step = fixed_step if fixed_step >= 0 else rng.randrange(TURNS)
             key = lamac.starting_key(all_out, sc.letters, rng, self.args.cap)
             start, best_bits, best = 0, math.inf, None

@@ -105,7 +105,7 @@ Dešifrovač k (b) běží na staging jako `lamac_prstenec3.py` (kus slova → p
 | `--state` | line / page / pageline | otočení per řádek volně / jednou na stránku / posun stránky + pořadí řádku |
 | `--walk` | sign / word / graph-sign / graph-word | obcházení čtvrtin uvnitř řádku, jen v kontrole: po znaku nebo po slově, dokola nebo po pohledech postav 1 → 2 → 3 → 4 → 3 → 4 (RemoteFox 13. 10. 22:00) |
 
-Do čtení obcházení nevstupuje (číslo místa je ve všech čtvrtinách stejné), proto je jen v kontrole. Dvě kombinace otočení nepotřebují (`--open 2 --out 1`, `--open 4 --out 3`: psaný prstenec sedí na otevřené straně napevno) a lamač to vypíše. Kusy jako u (b): znak, celé slovo, půlky slova. Nula: položky psaných prstenců přeházené po obloucích. Kontrola: jazyk zašifrovaný dopředu (písmeno → místo čtvrtiny, kam se došlo → slot pod ním při zasazeném otočení → položka nad slotem, celá nebo půlka; šum, když tam nic není), projde při 60 % vrácených otočení a zisku 0,1.
+Do čtení obcházení nevstupuje (číslo místa je ve všech čtvrtinách stejné), proto je jen v kontrole. Tři věci, které kontrola naučila (13. 10. večer): stejný text stojí na prstenci 3 víckrát (`o`, `da`, `y`), kus patří první položce, jejíž je celým textem, a šifrování smí psát jen kusy, které se ke své položce vrátí; položka nad mezerou kola 4 nemá písmeno z kola a jde dál jako vlastní znak (v rukopisu 38 % kusů prstence 3), `--gaps nearest` ji dosadí; a hledání otočení přes klíč z náhodného klíče nevyjde, otočení se napřed zarovnají bez klíče z četností symbolů (otočení o jedno posune čísla míst o jedno, srovnává se jen přes místa krytá u obou stavů), odtud žíhání. Písmena, která kolo při daném otočení nepoloží, píše kontrola pevným glyfem mimo kolo, jako to lamač předpokládá u rukopisu (55 % kusů čte pevným klíčem). Dvě kombinace otočení nepotřebují (`--open 2 --out 1`, `--open 4 --out 3`: psaný prstenec sedí na otevřené straně napevno) a lamač to vypíše. Kusy jako u (b): znak, celé slovo, půlky slova. Nula: položky psaných prstenců přeházené po obloucích. Kontrola: jazyk zašifrovaný dopředu (písmeno → místo čtvrtiny, kam se došlo → slot pod ním při zasazeném otočení → položka nad slotem, celá nebo půlka; šum, když tam nic není), projde při 60 % vrácených otočení a zisku 0,1.
 
 **Otevřené**
 
@@ -141,7 +141,7 @@ Do čtení obcházení nevstupuje (číslo místa je ve všech čtvrtinách stej
 | kolo řada → řada | řádky | otočení per stav / per řádek, krok 0 / 1 / hledaný, `row12` | kontrola vrací všechna otočení (+0,54); rukopis běží, zatím 3,72 proti 3,06 bez kola |
 | kolo řada → kolo 4 → slovo (řetěz) | řádky | část slova → prstenec | padá počítáním, neběží |
 | slovo = písmeno | celé ruce 2 a 3 | typ slova → písmeno | **ne** (I117) |
-| lamač teorie (`lamac_teorie.py`) | 12 stránek nebo 250 řádků | otevřená strana 2 / 4 × psaný prstenec 3 / 1 / oba × otočení řádek / stránka / stránka + řádek | napsaný, smoke test; do fronty staging |
+| lamač teorie (`lamac_teorie.py`) | 12 stránek nebo 250 řádků | otevřená strana 2 / 4 × psaný prstenec 3 / 1 / oba × otočení řádek / stránka / stránka + řádek | kontrola prošla (3 stránky, 150 000 tahů: per stránka 2 ze 3 otočení, zisk +0,47; stránka + řádek 111 ze 111, +0,20); per řádek volně neprochází (4 z 30); ve frontách od 13. 10. 22:45 |
 | třídy písmen (samohláska / souhláska), jen šev / jen třída, místo v řádku přímo, část slova jako jednotka, jádro jako číslo | | | nenapsané; po dnešním výsledku má smysl jen to, co nestaví na klíči podle stavu slova |
 
 Výsledky s čísly jsou na [stránce lamače](remotefox_bruteforcer.md).

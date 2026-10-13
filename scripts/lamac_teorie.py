@@ -9,6 +9,9 @@ with its open questions as variants:
   the turn (--state)       line      one turn per line, searched freely
                            page      one turn per page (the theory: "nebo jednou na stránku")
                            pageline  the page's offset plus the order of the line on the page
+  gaps (--gaps)            strict: an item of ring 3 over a gap of ring 4 (a third of the spokes, the theory page's
+                           "co nesedí") gets no letter from the wheel and passes through as its own sign; the run
+                           prints how many pieces of the text that is. nearest: the nearest slot instead.
   the walk (--walk)        how the quarters are walked inside a line, for the CONTROL only: sign / word (a quarter
                            further after every sign or every word, round and round), graph-sign / graph-word (along
                            the gazes of the four figures, 1 -> 2 -> 3 -> 4 -> 3 -> 4 ...). Decoding does not depend
@@ -23,14 +26,23 @@ Decoding, open side 2, written ring 3:  piece -> item of ring 3 -> the ring-4 sl
 Decoding, open side 4: ring 3 -> the slot below (fixed) -> the slot's text -> key; no turn. Ring 1 -> row place
     below -> the slot below that place at the turn -> text -> key.
 Pieces     the items of the written rings cut as lamac_prstenec3: a single sign whole, a word whole and as its two
-           halves; a glyph of the text that is no piece passes through as itself (its own key cell).
+           halves; a glyph of the text that is no piece passes through as itself (its own key cell). The same text
+           stands on ring 3 more than once (`o` alone and as a half of `vo`, `da` in `daro`, `daiin`, `dal`): a piece
+           belongs to the first item whose whole text it is, else to the first item it is a half of; the control
+           writes only pieces that come back to their item.
 Score      bits per piece as lamac.py (kolo.WheelJob: key moves and a scan of the seventeen turns per state).
 Compared   one key without the wheel on the pieces; the theory; the null: the written rings with their items shuffled
            among their arcs (DRAWS draws). Gain = null - theory.
-Control    a held-out text enciphered forwards: letter -> place number (random bijection of the commonest letters) ->
+Control    a held-out text enciphered forwards, one control line per manuscript line with the same state: letter -> place number (random bijection of the commonest letters) ->
            the place of the quarter being walked (--walk) -> the slot below at the planted turn
-           -> the ring-3 item above it (the whole item or a half); noise when nothing lies there. Passes when at least
-           60 % of the planted turns come back (up to a common shift) and the gain is 0.1.
+           -> the ring-3 item above it (the whole item or a half). A letter the wheel cannot place (nothing above
+           its place at this turn, or a letter beyond the commonest seventeen) is written with a STEADY glyph of its
+           own: a piece that stands over a gap of ring 4, or a glyph of the book that is no piece (q, ch, n, i ...).
+           That is what the breaker assumes of the manuscript, where 55 % of the pieces are read by the steady key
+           (27 % no piece, 28 % over a gap), and those glyphs are the anchor from which the search starts (without
+           them no turn is better than another under a random key, measured 13 Oct). The share of letters written
+           by the steady glyphs is printed as "šum". Passes when at least 60 % of the planted turns come back (up to a
+           common shift) and the gain is 0.1.
 
 Run from data/:
 PYTHONPATH=../scripts python ../scripts/lamac_teorie.py --open 2 --out 3 --state page --lang ofr --checkpoint checkpoints/teorie_o2_v3_page_ofr.json > lamac_teorie_o2_v3_page_ofr_run.txt
@@ -51,6 +63,7 @@ from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
 
 PLACES = 4 * kolo.ROW_PLACES
+PASS_THROUGH = ("q", "ch", "n", "i", "ii", "m", "e", "t", "p", "ckh", "cth", "cph", "g", "iii")
 
 
 def main() -> None:
@@ -65,7 +78,7 @@ def main() -> None:
         rng.shuffle(lines)
         lines = lines[:args.sample or 250]
         pages = None
-    device = Teorie(kolo.load_rings(), args.open, [int(r) for r in args.out])
+    device = Teorie(kolo.load_rings(), args.open, [int(r) for r in args.out], args.gaps)
     state_of_line = line_states(args.state, pages, len(lines))
     n_states = max(state_of_line) + 1
     items = [[(state_of_line[li], device.cut(w)) for w in words] for li, words in enumerate(lines)]
@@ -76,6 +89,8 @@ def main() -> None:
     known = sum(1 for row in items for _, ps in row for p in ps if p in device.item_of)
     print(f"ruka {args.hand}: {len(lines)} řádků, {sum(len(l) for l in lines)} slov, {n_pieces} kusů, z toho kusy prstenců {args.out} {known} ({known / n_pieces:.0%}); otevřená strana kruh {args.open}; otočení {args.state}, stavů {n_states}; jazyk {args.lang}; žíhání {args.moves} tahů, nula {args.draws}x přeházené prstence")
     print(f"   kusy: {' '.join(device.pieces)}")
+    gap = device.over_gap([p for row in items for _, ps in row for p in ps])
+    print(f"   kusy nad mezerou kola 4 (bez písmene z kola, jdou dál jako vlastní znak): {gap} ({gap / max(1, known):.0%} kusů prstenců)" + (" při otočení 0" if device.turn_matters and args.open == 4 else ""))
     if not device.turn_matters:
         print("   v téhle variantě otočení do čtení nevstupuje (výstupní prstenec sedí napevno na otevřené straně)")
     sys.stdout.flush()
@@ -85,8 +100,8 @@ def main() -> None:
 
     if args.part != "rukopis":
         print("\n== kontrola: jazyk zašifrovaný dopředu (písmeno → místo řady → slot kola 4 pod ním → položka nad ním)")
-        enc, plain_bits, noise, planted = control_items(lang, device, n_states, random.Random(5), job.pages, args.walk)
-        print(f"   šum (písmena bez položky nad slotem): {noise:.0%}")
+        enc, plain_bits, noise, planted = control_items(lang, device, state_of_line, random.Random(5), job.pages, args.walk)
+        print(f"   písmena psaná pevným glyfem mimo kolo (nad místem nic, nebo písmeno za sedmnácti nejčastějšími): {noise:.0%}")
         bits, gain, turns = job.report("kontrola", enc, n_states, classes, plain_bits)
         used = {s for row in enc for s, _ in row}
         if device.turn_matters:
@@ -120,6 +135,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--out", choices=("3", "1", "13"), default="3", help="the ring that is written: 3, 1, or both")
     p.add_argument("--state", choices=("line", "page", "pageline"), default="page")
     p.add_argument("--walk", choices=("sign", "word", "graph-sign", "graph-word"), default="word", help="how the control walks the quarters inside a line")
+    p.add_argument("--gaps", choices=("strict", "nearest"), default="strict", help="an item over a gap of ring 4: strict = no letter from the wheel, nearest = the nearest slot")
     args = p.parse_args()
     args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation, args.null, args.freq_cost = "teorie", "sign", 1, 0.5, 0.4, "random", 0.0
     args.mode, args.step, args.row12 = "shift", 0, "r"
@@ -138,11 +154,13 @@ def angular_distance(a: float, b: float) -> float:
     return min(d, 360 - d)
 
 
-def slot_at(angle: float, arcs: list[tuple[float, float]]) -> int:
-    """The arc containing the angle, else the nearest arc by its middle."""
+def slot_at(angle: float, arcs: list[tuple[float, float]], gaps: str = "nearest") -> int | None:
+    """The arc containing the angle; in a gap the nearest arc by its middle, or None when `gaps` is strict."""
     for i, (s, e) in enumerate(arcs):
         if (angle - s) % 360 <= (e - s) % 360:
             return i
+    if gaps == "strict":
+        return None
     return min(range(len(arcs)), key=lambda i: angular_distance(angle, kolo.middle(*arcs[i])))
 
 
@@ -150,9 +168,10 @@ class Teorie:
     """The wheel as the theory page describes it: an outer wheel (ring 1 over the row) and an inner wheel (ring 3
     over ring 4), turned against each other by whole row places."""
 
-    def __init__(self, rings: dict, open_ring: int = 2, out_rings: list[int] = (3,)):
+    def __init__(self, rings: dict, open_ring: int = 2, out_rings: list[int] = (3,), gaps: str = "strict"):
         self.open_ring = open_ring
         self.out_rings = list(out_rings)
+        self.gaps = gaps
         row = sorted(rings[2], key=lambda item: kolo.middle(item[1], item[2]))
         first = min(range(len(row)), key=lambda i: (kolo.middle(row[i][1], row[i][2]) - rings[2][0][1]) % 360)
         row = row[first:] + row[:first]
@@ -164,12 +183,17 @@ class Teorie:
         self.item_of: dict[str, tuple[int, int]] = {}
         for r in self.out_rings:
             for i, (text, _, _) in enumerate(self.written[r]):
-                g = GLYPHS.findall(text)
                 self.item_of.setdefault(text, (r, i))
+        for r in self.out_rings:
+            for i, (text, _, _) in enumerate(self.written[r]):
+                g = GLYPHS.findall(text)
                 if len(g) >= 2:
                     h = len(g) // 2
                     self.item_of.setdefault("".join(g[:h]), (r, i))
                     self.item_of.setdefault("".join(g[h:]), (r, i))
+        self.pieces_of: dict[tuple[int, int], list[str]] = {}
+        for piece, where in self.item_of.items():
+            self.pieces_of.setdefault(where, []).append(piece)
         self.pieces = sorted(self.item_of, key=lambda p: -len(GLYPHS.findall(p)))
         self.piece_glyphs = [tuple(GLYPHS.findall(p)) for p in self.pieces]
         if open_ring == 2:
@@ -203,35 +227,148 @@ class Teorie:
                 i += 1
         return out
 
-    def place_of(self, ring: int, item: int, turn: int) -> int:
+    def place_of(self, ring: int, item: int, turn: int) -> int | None:
         """The full row place (0 to 67) a written item points at: ring 3 through the slot below it and the turn,
-        ring 1 straight down."""
+        ring 1 straight down. None when the ring-3 item stands over a gap of ring 4."""
         _, s, e = self.written[ring][item]
         if ring == 1:
             return slot_at(kolo.middle(s, e), self.row_arcs)
-        slot = slot_at(kolo.middle(s, e), self.ring4_arcs)
+        slot = slot_at(kolo.middle(s, e), self.ring4_arcs, self.gaps)
+        if slot is None:
+            return None
         return slot_at(kolo.middle(*self.ring4_arcs[slot]) + turn * kolo.CLICK, self.row_arcs)
 
-    def slot_of(self, ring: int, item: int, turn: int) -> int:
-        """The ring-4 slot a written item points at: ring 3 straight down, ring 1 through the row place and the turn."""
+    def slot_of(self, ring: int, item: int, turn: int) -> int | None:
+        """The ring-4 slot a written item points at: ring 3 straight down, ring 1 through the row place and the
+        turn. None over a gap of ring 4."""
         _, s, e = self.written[ring][item]
         if ring == 3:
-            return slot_at(kolo.middle(s, e), self.ring4_arcs)
+            return slot_at(kolo.middle(s, e), self.ring4_arcs, self.gaps)
         place = slot_at(kolo.middle(s, e), self.row_arcs)
-        return slot_at(kolo.middle(*self.row_arcs[place]) - turn * kolo.CLICK, self.ring4_arcs)
+        return slot_at(kolo.middle(*self.row_arcs[place]) - turn * kolo.CLICK, self.ring4_arcs, self.gaps)
 
-    def symbol(self, ring: int, item: int, turn: int) -> str:
+    def symbol(self, ring: int, item: int, turn: int) -> str | None:
         if self.open_ring == 2:
-            return f"m{self.place_of(ring, item, turn) % kolo.ROW_PLACES + 1:02d}"
-        return self.ring4[self.slot_of(ring, item, turn)][0]
+            place = self.place_of(ring, item, turn)
+            return None if place is None else f"m{place % kolo.ROW_PLACES + 1:02d}"
+        slot = self.slot_of(ring, item, turn)
+        return None if slot is None else self.ring4[slot][0]
 
     def map(self, piece: str, quarter: int, turn: int, k: int = 0, step: int = 0) -> tuple[list[str], int]:
+        """The symbol of a piece at a turn (code 3), or the piece itself (code 0: no piece, or a piece over a gap)."""
         key = (piece, turn)
         if key in self.cache:
             return self.cache[key]
         where = self.item_of.get(piece)
-        self.cache[key] = ([piece], 0) if where is None else ([self.symbol(where[0], where[1], turn)], 3)
+        symbol = None if where is None else self.symbol(where[0], where[1], turn)
+        self.cache[key] = ([piece], 0) if symbol is None else ([symbol], 3)
         return self.cache[key]
+
+    def over_gap(self, pieces: list[str], turn: int = 0) -> int:
+        """How many of the pieces belong to an item that gives no symbol at the turn."""
+        return sum(1 for p in pieces if p in self.item_of and self.map(p, 0, turn)[1] == 0)
+
+    def initial_turns(self, items: list, n_states: int, pages: list[list[int]] | None) -> list[int]:
+        """Turns to start the annealing from, without a key: a turn shifts the place numbers of a state, so the
+        turn of a state is the one under which its symbol frequencies look like those of the states already
+        aligned (cosine of the frequency vectors; two passes). With pages, the page's offset is aligned with the
+        lines at offset + order. Without the turn in the reading, all zeros."""
+        if not self.turn_matters:
+            return [0] * n_states
+        pieces_of_state: dict[int, list[str]] = {s: [] for s in range(n_states)}
+        for row in items:
+            for s, ps in row:
+                pieces_of_state[s].extend(p for p in ps if p in self.item_of)
+        index = {z: i for i, z in enumerate(self.signs)}
+
+        def counts(state: int, turn: int) -> list[float]:
+            v = [0.0] * len(self.signs)
+            for p in pieces_of_state[state]:
+                out, code = self.map(p, 0, turn)
+                if code == 3:
+                    v[index[out[0]]] += 1
+            return v
+
+        groups = pages if pages else [[s] for s in range(n_states)]
+        table = {s: [counts(s, turn) for turn in range(kolo.TURNS)] for s in range(n_states)}
+        vectors = []
+        for group in groups:
+            at_offset = []
+            for offset in range(kolo.TURNS):
+                v = [0.0] * len(self.signs)
+                for k, s in enumerate(group):
+                    v = [a + b for a, b in zip(v, table[s][(offset + k) % kolo.TURNS])]
+                at_offset.append(v)
+            vectors.append(at_offset)
+        offsets = align_pairwise(vectors) if len(groups) <= 40 else align_to_reference(vectors)
+        turns = [0] * n_states
+        for g, group in enumerate(groups):
+            for k, s in enumerate(group):
+                turns[s] = (offsets[g] + k) % kolo.TURNS
+        return turns
+
+
+def align_pairwise(vectors: list[list[list[float]]]) -> list[int]:
+    """Offsets of the groups that make every pair of groups agree best, by coordinate ascent over the fits of all
+    pairs at all 17 x 17 offsets, from several starts."""
+    n = len(vectors)
+    fits = {}
+    for g in range(n):
+        for h in range(g + 1, n):
+            fits[g, h] = [[common_fit(vectors[g][a], vectors[h][b]) for b in range(kolo.TURNS)] for a in range(kolo.TURNS)]
+
+    def pair_fit(g: int, a: int, h: int, b: int) -> float:
+        return fits[g, h][a][b] if g < h else fits[h, g][b][a]
+
+    rng = random.Random(3)
+    best_total, best = -1.0, [0] * n
+    for start in range(6):
+        offsets = [0] * n if start == 0 else [rng.randrange(kolo.TURNS) for _ in range(n)]
+        for _ in range(8):
+            changed = False
+            for g in range(n):
+                scores = [sum(pair_fit(g, a, h, offsets[h]) for h in range(n) if h != g) for a in range(kolo.TURNS)]
+                a = max(range(kolo.TURNS), key=lambda a: scores[a])
+                if a != offsets[g]:
+                    offsets[g] = a
+                    changed = True
+            if not changed:
+                break
+        total = sum(pair_fit(g, offsets[g], h, offsets[h]) for g in range(n) for h in range(g + 1, n))
+        if total > best_total:
+            best_total, best = total, offsets[:]
+    shift = best[0]
+    return [(o - shift) % kolo.TURNS for o in best]
+
+
+def align_to_reference(vectors: list[list[list[float]]]) -> list[int]:
+    """Offsets for many groups: each aligned to the sum of the groups already placed, largest first, three passes."""
+    n = len(vectors)
+    offsets = [0] * n
+    reference = [0.0] * len(vectors[0][0])
+    order = sorted(range(n), key=lambda g: -sum(vectors[g][0]))
+    placed: set[int] = set()
+    for _ in range(3):
+        for g in order:
+            if g in placed:
+                reference = [a - b for a, b in zip(reference, vectors[g][offsets[g]])]
+            offsets[g] = max(range(kolo.TURNS), key=lambda o: common_fit(vectors[g][o], reference))
+            placed.add(g)
+            reference = [a + b for a, b in zip(reference, vectors[g][offsets[g]])]
+    return offsets
+
+
+def common_fit(v: list[float], reference: list[float]) -> float:
+    """Cosine of two frequency vectors over the symbols both of them have: which places the wheel reaches
+    depends on the turn of the reading alone, so the zeros sit at the same symbols whatever the planted turn, and
+    only the letters on the places reached by both tell the shift."""
+    both = [i for i, (a, b) in enumerate(zip(v, reference)) if a > 0 and b > 0]
+    if len(both) < 4:
+        return 0.0
+    a = [v[i] for i in both]
+    b = [reference[i] for i in both]
+    norm = (sum(x * x for x in a) * sum(x * x for x in b)) ** 0.5
+    return sum(x * y for x, y in zip(a, b)) / norm if norm else 0.0
 
 
 def quarter_walked(count: int, walk: str) -> int:
@@ -241,12 +378,19 @@ def quarter_walked(count: int, walk: str) -> int:
     return count % 4
 
 
-def control_items(lang: Language, device: Teorie, n_states: int, rng: random.Random, pages: list[list[int]] | None = None, walk: str = "word") -> tuple[list, float, float, list[int]]:
-    plain = lang.control(6000, rng)
-    letters = [c for c, _ in Counter(plain).most_common(len(device.signs))]
+def control_items(lang: Language, device: Teorie, states: list[int], rng: random.Random, pages: list[list[int]] | None = None, walk: str = "word") -> tuple[list, float, float, list[int]]:
+    """`states` is the state of every control line, as the manuscript's lines have them (a page holds many lines)."""
+    n_states = max(states) + 1
+    plain = lang.control(20000, rng)
+    by_count = [c for c, _ in Counter(plain).most_common()]
+    letters = by_count[:len(device.signs)]
     symbols = device.signs[:]
     rng.shuffle(symbols)
     to_symbol = dict(zip(letters, symbols))
+    steady = [p for p in device.pieces if device.map(p, 0, 0)[1] == 0 and not device.turn_matters or p in device.item_of and all(device.symbol(*device.item_of[p], turn) is None for turn in range(kolo.TURNS))]
+    steady += [g for g in PASS_THROUGH if g not in device.item_of]
+    rng.shuffle(steady)
+    to_glyph = {c: steady[i % len(steady)] for i, c in enumerate(by_count)}
     turns = [rng.randrange(kolo.TURNS) for _ in range(n_states)]
     if pages:
         for group in pages:
@@ -258,11 +402,14 @@ def control_items(lang: Language, device: Teorie, n_states: int, rng: random.Ran
     for turn in range(kolo.TURNS):
         for r in device.out_rings:
             for i in range(len(device.written[r])):
-                by_symbol.setdefault((device.symbol(r, i, turn), turn), []).append((r, i))
+                symbol = device.symbol(r, i, turn)
+                if symbol is None:
+                    continue
+                by_symbol.setdefault((symbol, turn), []).append((r, i))
                 if device.open_ring == 2:
                     by_place.setdefault((device.place_of(r, i, turn), turn), []).append((r, i))
     items, i, noise, total = [], 0, 0, 0
-    for state in range(n_states):
+    for state in states:
         if i >= len(plain) - 10:
             break
         row, steps = [], 0
@@ -281,18 +428,12 @@ def control_items(lang: Language, device: Teorie, n_states: int, rng: random.Ran
                     choices = by_place.get((q * kolo.ROW_PLACES + int(z[1:]) - 1, turns[state]))
                 if z and not choices:
                     choices = by_symbol.get((z, turns[state]))
-                if not choices:
+                writable = [p for where in choices or [] for p in device.pieces_of.get(where, [])]
+                if not writable:
                     noise += 1
-                    pieces.append(rng.choice(device.pieces))
+                    pieces.append(to_glyph[c])
                     continue
-                r, item = rng.choice(choices)
-                text = device.written[r][item][0]
-                g = GLYPHS.findall(text)
-                if len(g) >= 2 and rng.random() < 0.5:
-                    h = len(g) // 2
-                    pieces.append("".join(g[:h]) if rng.random() < 0.5 else "".join(g[h:]))
-                else:
-                    pieces.append(text)
+                pieces.append(rng.choice(writable))
             row.append((state, pieces))
             steps += walk.endswith("word")
         items.append(row)
