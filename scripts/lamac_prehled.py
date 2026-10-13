@@ -56,7 +56,8 @@ def main() -> None:
     rows.sort(key=lambda r: (host_order(r.host), r.order, r.name))
     width = max(len(r.name) for r in rows) if rows else 20
     print(f"{time.strftime('%H:%M:%S')}  úloh {len(rows)}: běží {sum(r.order == 0 for r in rows)}, hotovo {sum(r.order == 2 for r in rows)}, ztichlo {sum(r.order == 1 for r in rows)}\n")
-    print("jazykovost: 0 % = text bez struktury, 100 % = skutečný text jazyka; zisk = stavy − nuly v procentních bodech; slovník = podíl rozluštěného textu ve skutečných slovech; klíč vrácen = písmen kontroly správně\n")
+    print("jazykovost: 0 % = text bez struktury, 100 % = skutečný text jazyka (přes 100 % = modelu se to líbí víc než skutečná ukázka, u latiny a němčiny běžné);")
+    print("zisk = stavy − nuly v procentních bodech; slovník = podíl rozluštěného textu ve skutečných slovech; klíč vrácen = písmen kontroly správně\n")
     bits_head = f" {'jeden':>5} {'stavy':>5} {'nuly':>17}" if args.bity else ""
     print(f"{'úloha':<{width}}  {'kde':<12} {'stav':<30} {'stavy':>6} {'nuly':>6} {'zisk':>6} {'slovník':>8} {'klíč vrácen':>11}{bits_head}  verdikt")
     host = None
