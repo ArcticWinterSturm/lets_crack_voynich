@@ -38,6 +38,7 @@ def main() -> None:
     args = parse_args()
     running: dict[str, subprocess.Popen] = {}
     started: set[str] = set()
+    idle = False
     while True:
         for name, proc in list(running.items()):
             if proc.poll() is not None:
@@ -57,9 +58,9 @@ def main() -> None:
                 continue
             running[name] = launch(job, name, args.python)
             print(f"{time.strftime('%H:%M:%S')} spuštěna {name}, PID {running[name].pid}", flush=True)
-        if not running and next_job(args.jobs, started) is None:
-            print(f"{time.strftime('%H:%M:%S')} fronta prázdná, konec", flush=True)
-            return
+        if not running and next_job(args.jobs, started) is None and not idle:
+            print(f"{time.strftime('%H:%M:%S')} fronta prázdná, čekám na nové řádky", flush=True)
+        idle = not running and next_job(args.jobs, started) is None
         time.sleep(POLL_SECONDS)
 
 
@@ -98,6 +99,8 @@ def job_name(job: list[str]) -> str:
             name += f"_{values['--part']}"
         return name
     name = f"{values.get('--variant', 'states64')}_{values.get('--lang', 'ofr')}"
+    if values.get("--control-text"):
+        name += f"_ctext_{values['--control-text'].split('_')[1]}"
     if values.get("--bench", "sign") != "sign":
         name += "_ee"
     if values.get("--cap", "2") != "2":
