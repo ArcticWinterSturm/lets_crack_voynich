@@ -10,6 +10,12 @@ State     states64:  class of the word (E, EA, A, N by quarter_walk.klass) x hal
                      word before (y n r l o d s, other, none at the line start)
           states144: the same with the quarter of the line instead of the half
           position:  states64 x part of the word (start, core, ending of word_parts), every part its own key
+          page:      the page the line stands on (the sample is then whole pages, --sample of them), the colour of
+                     the page (I112) as the state
+Homophones  --cap N lets up to N signs of a state share one letter (default 2; the cipher letter -> several signs
+          reads back as several signs -> one letter). With a cap above 2 a price keeps the letter frequencies
+          of the decoded text near those of the language (--freq-cost bits per letter of divergence), or the
+          search collapses on the commonest letters.
 Key       one table per state, sign -> string of letters: 0 letters (the sign is a setting, carries nothing),
           1 letter, and for the benches and the family of a up to 3 letters. Within a state no two signs give the
           same string, a letter is the whole output of at most two signs, and at most a quarter of the signs of
@@ -83,9 +89,12 @@ STATUS_SECONDS = 30
 def main() -> None:
     args = parse_args()
     rng = random.Random(11)
-    lines = lines_of(args.hand)
-    rng.shuffle(lines)
-    lines = lines[:args.sample]
+    if args.variant == "page":
+        lines = page_lines(args.hand, args.sample, rng)
+    else:
+        lines = lines_of(args.hand)
+        rng.shuffle(lines)
+        lines = lines[:args.sample]
     items, n_states = prepare(lines, args.variant, args.bench)
     big = {x for row in items for _, xs in row for x in xs if is_big(x)}
     n_signs = sum(len(xs) for row in items for _, xs in row)
@@ -97,7 +106,7 @@ def main() -> None:
 
     if args.part != "rukopis":
         print(f"\n== kontrola: jazyk pod klíčem závislým na stavu, čtyři dvojice písmen jako jeden znak (vyhozený znak stojí {drop_cost:.2f} bitu)")
-        enc, n_st, big_c, control_bits, planted = control_items(lang, args.variant, random.Random(5))
+        enc, n_st, big_c, control_bits, planted = control_items(lang, args.variant, random.Random(5), args.cap)
         bs, ks, gain = job.report("kontrola", enc, n_st, big_c, control_bits, draws=args.control_draws)
         right = planted_share(planted, ks, enc)
         ok = bs <= control_bits + 0.25 and gain >= 0.1
@@ -129,7 +138,9 @@ def planted_share(planted: list[dict], keys: list[dict], enc: list) -> float:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--variant", choices=("states64", "states144", "position"), default="states64")
+    p.add_argument("--variant", choices=("states64", "states144", "position", "page"), default="states64")
+    p.add_argument("--cap", type=int, default=2, help="how many signs of a state may share one letter (homophones)")
+    p.add_argument("--freq-cost", type=float, default=0.0, help="price in bits per letter for letter frequencies away from the language's; used with --cap above 2")
     p.add_argument("--lang", default="ofr")
     p.add_argument("--bench", choices=("sign", "ee"), default="sign")
     p.add_argument("--hand", default="23")
@@ -145,6 +156,10 @@ def parse_args() -> argparse.Namespace:
 
 
 def lines_of(hand: str) -> list[list[str]]:
+    return [words for _page, words in lines_with_pages(hand)]
+
+
+def lines_with_pages(hand: str) -> list[tuple[str, list[str]]]:
     out = []
     for page in read_pages().values():
         if page.name == "f57v" or page.hand not in set(hand):
@@ -153,8 +168,19 @@ def lines_of(hand: str) -> list[list[str]]:
             if line.kind.startswith("P"):
                 words = ["".join(w) for w in line.words if "?" not in "".join(w) and GLYPHS.findall("".join(w))]
                 if len(words) >= 5:
-                    out.append(words)
+                    out.append((page.name, words))
     return out
+
+
+def page_lines(hand: str, n_pages: int, rng: random.Random) -> list[list[str]]:
+    """Whole pages, the largest first among a random draw, every line tagged with its page as the first word `@page`."""
+    by_page: dict = defaultdict(list)
+    for name, words in lines_with_pages(hand):
+        by_page[name].append(words)
+    names = sorted(by_page)
+    rng.shuffle(names)
+    chosen = sorted(names[:n_pages * 2], key=lambda n: -len(by_page[n]))[:n_pages]
+    return [["@" + name] + words for name in chosen for words in by_page[name]]
 
 
 def signs_of(word: str, bench: str) -> list[str]:
@@ -187,9 +213,12 @@ def prepare(lines: list[list[str]], variant: str, bench: str) -> tuple[list, int
     """Every word as (state number, signs); with position every part of the word is its own piece."""
     items, states = [], {}
     for words in lines:
+        page = None
+        if words and words[0].startswith("@"):
+            page, words = words[0][1:], words[1:]
         prev, row = None, []
         for i, w in enumerate(words):
-            st = state_of(w, i, len(words), prev, variant, bench)
+            st = page if variant == "page" else state_of(w, i, len(words), prev, variant, bench)
             if variant == "position":
                 g = GLYPHS.findall(w)
                 for pi, part in enumerate(parts(tuple(g))):
@@ -224,9 +253,11 @@ def shuffled_copy(group: list, rng: random.Random) -> list:
     return out
 
 
-def control_items(lang: Language, variant: str, rng: random.Random) -> tuple[list, int, set, float, list[dict]]:
+def control_items(lang: Language, variant: str, rng: random.Random, cap: int = 2) -> tuple[list, int, set, float, list[dict]]:
     """A held-out text of the language, four frequent bigrams as single signs, fake words, states by the same rule,
-    a random key per state; returns the enciphered items, the number of states, the big signs, the plain bits."""
+    a random key per state; with cap above 2 the six commonest letters get `cap - 1` signs each (homophones)
+    and every occurrence takes one at random. Returns the enciphered items, the number of states, the big signs,
+    the plain bits per token, the planted keys sign -> token."""
     plain = lang.control(6000, rng)
     bigrams = Counter(zip(plain, plain[1:]))
     digraphs = [a + b for (a, b), _ in bigrams.most_common(4)]
@@ -252,10 +283,10 @@ def control_items(lang: Language, variant: str, rng: random.Random) -> tuple[lis
             lines.append(words)
     bins = 4 if variant == "states144" else 2
     items, states = [], {}
-    for words in lines:
+    for li, words in enumerate(lines):
         prev, row = None, []
         for j, w in enumerate(words):
-            st = ("abcde".find(w[0][0]) % 4, min(bins - 1, j * bins // len(words)), prev if prev in VOWELS else ("none" if prev is None else "other"))
+            st = (li // 10,) if variant == "page" else ("abcde".find(w[0][0]) % 4, min(bins - 1, j * bins // len(words)), prev if prev in VOWELS else ("none" if prev is None else "other"))
             if variant == "position" and len(w) >= 3:
                 pieces = [(st, 0, w[:1]), (st, 1, w[1:-1]), (st, 2, w[-1:])]
             else:
@@ -267,7 +298,11 @@ def control_items(lang: Language, variant: str, rng: random.Random) -> tuple[lis
             prev = w[-1][-1]
         items.append(row)
     alphabet = sorted(set(tokens))
-    names = {t: (f"S+{k}" if len(t) == 2 else f"S{k}") for k, t in enumerate(alphabet)}
+    common = [t for t, _ in Counter(tokens).most_common(6) if len(t) == 1] if cap > 2 else []
+    slots = [t for t in alphabet for _ in range(cap - 1 if t in common else 1)]
+    names = {}
+    for k, t in enumerate(slots):
+        names.setdefault(t, []).append(f"S+{k}" if len(t) == 2 else f"S{k}")
     singles = [t for t in alphabet if len(t) == 1]
     doubles = [t for t in alphabet if len(t) == 2]
     base = {t: u for group in (singles, doubles) for t, u in zip(group, shuffled_copy(group, rng))}
@@ -279,9 +314,9 @@ def control_items(lang: Language, variant: str, rng: random.Random) -> tuple[lis
                 a, b = rng.choice(group), rng.choice(group)
                 own[a], own[b] = own[b], own[a]
         keys.append({t: names[own[t]] for t in alphabet})
-    enc = [[(s, [keys[s][t] for t in w]) for s, w in row] for row in items]
-    big = {n for n in names.values() if n.startswith("S+")}
-    planted = [{sign: token for token, sign in key.items()} for key in keys]
+    enc = [[(s, [rng.choice(keys[s][t]) for t in w]) for s, w in row] for row in items]
+    big = {n for group in names.values() for n in group if n.startswith("S+")}
+    planted = [{sign: token for token, group in key.items() for sign in group} for key in keys]
     n_tokens = sum(len(w) for row in lines for w in row)
     n_letters = sum(len(t) for row in lines for w in row for t in w)
     bits_per_token = lang.bits(plain[:n_letters]) * n_letters / n_tokens
@@ -292,9 +327,10 @@ class Scorer:
     """The decoded text as one string per sign occurrence, scored by trigrams; a change of some occurrences is
     scored only on the letters it touches: their own letters and the two letters after each of them."""
 
-    def __init__(self, items: list, lang: Language, drop_cost: float):
+    def __init__(self, items: list, lang: Language, drop_cost: float, freq_cost: float = 0.0):
         self.lang = lang
         self.drop_cost = drop_cost
+        self.freq_cost = freq_cost
         self.signs: list[str] = []
         self.states: list[int] = []
         self.row_of: list[int] = []
@@ -312,6 +348,9 @@ class Scorer:
         self.letters = [c for c, n in lang.uni.most_common() if n >= lang.n_uni * 0.002]
         self.weights = [lang.uni[c] for c in self.letters]
         self.cell_unit = math.log2(len(self.letters))
+        total = sum(lang.uni[c] for c in self.letters)
+        self.expected = {c: lang.uni[c] / total for c in self.letters}
+        self.counts: Counter = Counter()
         self.out: list[str] = [""] * self.n
         self.total_bits = 0.0
 
@@ -341,6 +380,23 @@ class Scorer:
                            + self.drop_cost * sum(1 for o in self.out if not o)
                            + sum(self.cell_cost(keys[s][x]) for s, x in self.cells)
                            + sum(self.tie_cost(x) for x in self.strings))
+        self.counts = Counter(c for o in self.out for c in o)
+        self.total_bits += self.freq_penalty(self.counts)
+
+    def freq_penalty(self, counts: Counter) -> float:
+        """Bits for letter frequencies of the decoded text away from the language's: freq_cost x letters x KL."""
+        if not self.freq_cost:
+            return 0.0
+        total = sum(counts.values())
+        if not total:
+            return 0.0
+        kl = 0.0
+        for c, n in counts.items():
+            if n <= 0:
+                continue
+            p = n / total
+            kl += p * math.log2(p / self.expected.get(c, 1e-6))
+        return self.freq_cost * total * kl
 
     def score(self) -> float:
         return self.total_bits / self.n
@@ -404,7 +460,16 @@ class Scorer:
         new_bits = sum(self.term(i, k) for i, k in new_positions)
         new_drops = sum(len(group) for _, group, _, new in changes if not new)
         cells = sum(self.cell_cost(new) - self.cell_cost(old) for _, _, old, new in changes)
-        bits = self.total_bits - old_bits + new_bits + self.drop_cost * (new_drops - old_drops) + cells + ties_after - ties_before
+        freq = 0.0
+        if self.freq_cost:
+            before = self.freq_penalty(self.counts)
+            for _, group, old, new in changes:
+                for c in old:
+                    self.counts[c] -= len(group)
+                for c in new:
+                    self.counts[c] += len(group)
+            freq = self.freq_penalty(self.counts) - before
+        bits = self.total_bits - old_bits + new_bits + self.drop_cost * (new_drops - old_drops) + cells + ties_after - ties_before + freq
         self.pending = changes
         return (bits - self.total_bits) / self.n, undo, bits
 
@@ -414,6 +479,12 @@ class Scorer:
         for x, _, old, new in self.pending:
             self.strings[x][old] += 1
             self.forget(x, new)
+        if self.freq_cost:
+            for _, group, old, new in self.pending:
+                for c in old:
+                    self.counts[c] += len(group)
+                for c in new:
+                    self.counts[c] -= len(group)
 
     def forget(self, sign: str, string: str) -> None:
         """One use of a string less; a string no state uses leaves the counter, or it grows with every move."""
@@ -442,7 +513,7 @@ class Job:
         self.drop_cost = drop_cost
         self.floor = lang.bits(lang.control(20000, random.Random(1)))
         self.path = args.checkpoint
-        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if args.part == "all" else f"_{args.part}")
+        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.part == "all" else f"_{args.part}")
         self.started = time.time()
         self.status_at = 0.0
         control = [f"kontrola:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.control_draws)))]
@@ -534,7 +605,7 @@ class Job:
 
     def anneal(self, name: str, items: list, n_states: int, big: set, floor: float) -> tuple[float, list[dict], Scorer]:
         """One annealing, resumed from the checkpoint when it is the running phase; its numbers kept when done."""
-        sc = Scorer(items, self.lang, self.drop_cost)
+        sc = Scorer(items, self.lang, self.drop_cost, self.args.freq_cost)
         signs_in = defaultdict(set)
         for s, x in zip(sc.states, sc.signs):
             signs_in[s].add(x)
@@ -554,7 +625,7 @@ class Job:
             print(f"   {name}: pokračuju od tahu {start}")
             sc.set_keys(keys)
         else:
-            keys = [starting_key(all_signs, sc.letters, rng) for _ in range(n_states)]
+            keys = [starting_key(all_signs, sc.letters, rng, self.args.cap) for _ in range(n_states)]
             start, best_bits, best_keys = 0, math.inf, None
             sc.set_keys(keys)
             start_bits = sc.score()
@@ -577,7 +648,7 @@ class Job:
                 changes = [(x, b), (x2, a)]
             else:
                 new = self.proposal(keys[s][x], x in big, sc, rng, keys[s], all_signs)
-                if new is None or not allowed(new, x, keys[s], signs_in[s]):
+                if new is None or not allowed(new, x, keys[s], signs_in[s], self.args.cap):
                     continue
                 changes = [(x, new)]
             d, undo, bits = sc.try_changes([(y, sc.where[(s, y)], keys[s][y], new) for y, new in changes])
@@ -647,19 +718,19 @@ class Job:
         return bs, ks, m - bs
 
 
-def starting_key(signs: list[str], letters: list[str], rng: random.Random) -> dict:
-    """A random key that keeps the constraints of a state: one letter per sign, every letter at most twice."""
-    pool = letters * (-(-len(signs) // len(letters)))
+def starting_key(signs: list[str], letters: list[str], rng: random.Random, cap: int = 2) -> dict:
+    """A random key that keeps the constraints of a state: one letter per sign, every letter at most `cap` times."""
+    pool = letters * max(cap, -(-len(signs) // len(letters)))
     rng.shuffle(pool)
     return dict(zip(signs, pool))
 
 
-def allowed(new: str, sign: str, key: dict, signs: set) -> bool:
-    """The constraints of one state: distinct strings, a letter whole for at most two signs, at most a quarter dropped."""
+def allowed(new: str, sign: str, key: dict, signs: set, cap: int = 2) -> bool:
+    """The constraints of one state: distinct strings, a letter whole for at most `cap` signs, at most a quarter dropped."""
     if not new:
         return sum(1 for y in signs if not key[y] and y != sign) + 1 <= max(1, len(signs) // 4)
     same = sum(1 for y in signs if y != sign and key[y] == new)
-    return same == 0 if len(new) > 1 else same < 2
+    return same == 0 if len(new) > 1 else same < cap
 
 
 def print_keys(title: str, keys: list[dict], sc: Scorer, n_states: int, limit: int = 1000) -> None:

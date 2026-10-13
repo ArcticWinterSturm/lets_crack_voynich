@@ -1,0 +1,102 @@
+"""
+A queue of breaker jobs for one machine: keeps up to --slots jobs of scripts/lamac.py running, takes the next
+one from the jobs file whenever a slot frees, skips jobs whose checkpoint says finished, and re-reads the jobs
+file every round, so that jobs appended later are picked up (RemoteFox, 13 Oct 2026: run everything at once,
+the only limit is the memory of the VPS).
+
+Jobs file  one job per line, the arguments of lamac.py after the script name, for example
+           --variant states64 --lang ofr --part rukopis
+           A line starting with # is skipped. The job's name (for the checkpoint and the output) is the variant,
+           the language and the extras that lamac.py puts in its own name; --checkpoint and the output are added
+           here: data/checkpoints/<name>.json and data/lamac_<name>_run.txt (appended).
+Stop       kill the queue by its PID file; the running jobs go on. Kill a job by its own PID (printed here).
+
+Run from data/: PYTHONPATH=../scripts nohup uv run --project .. python ../scripts/lamac_queue.py --jobs lamac_jobs_<host>.txt --slots 6 > lamac_queue.log 2>&1 &
+"""
+
+from __future__ import annotations
+
+import os
+import sys
+import json
+import time
+import shlex
+import argparse
+import subprocess
+from pathlib import Path
+
+POLL_SECONDS = 20
+
+
+def main() -> None:
+    args = parse_args()
+    running: dict[str, subprocess.Popen] = {}
+    started: set[str] = set()
+    while True:
+        for name, proc in list(running.items()):
+            if proc.poll() is not None:
+                print(f"{time.strftime('%H:%M:%S')} doběhla {name} (návratový kód {proc.returncode})", flush=True)
+                del running[name]
+        while len(running) < args.slots:
+            job = next_job(args.jobs, started)
+            if job is None:
+                break
+            name = job_name(job)
+            started.add(name)
+            if finished(Path("checkpoints") / f"{name}.json"):
+                print(f"{time.strftime('%H:%M:%S')} {name}: checkpoint říká hotovo, přeskočeno", flush=True)
+                continue
+            running[name] = launch(job, name, args.python)
+            print(f"{time.strftime('%H:%M:%S')} spuštěna {name}, PID {running[name].pid}", flush=True)
+        if not running and next_job(args.jobs, started) is None:
+            print(f"{time.strftime('%H:%M:%S')} fronta prázdná, konec", flush=True)
+            return
+        time.sleep(POLL_SECONDS)
+
+
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--jobs", type=Path, required=True)
+    p.add_argument("--slots", type=int, default=3)
+    p.add_argument("--python", default=sys.executable, help="the interpreter to run lamac.py with (the uv one by default)")
+    return p.parse_args()
+
+
+def next_job(path: Path, started: set[str]) -> list[str] | None:
+    for line in path.read_text().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        job = shlex.split(line)
+        if job_name(job) not in started:
+            return job
+    return None
+
+
+def job_name(job: list[str]) -> str:
+    values = {job[i]: job[i + 1] for i in range(len(job) - 1) if job[i].startswith("--")}
+    name = f"{values.get('--variant', 'states64')}_{values.get('--lang', 'ofr')}"
+    if values.get("--bench", "sign") != "sign":
+        name += "_ee"
+    if values.get("--cap", "2") != "2":
+        name += f"_cap{values['--cap']}"
+    if values.get("--part", "all") != "all":
+        name += f"_{values['--part']}"
+    return name
+
+
+def finished(checkpoint: Path) -> bool:
+    if not checkpoint.exists():
+        return False
+    return bool(json.loads(checkpoint.read_text()).get("finished"))
+
+
+def launch(job: list[str], name: str, python: str) -> subprocess.Popen:
+    out = open(f"lamac_{name}_run.txt", "a")
+    err = open(f"lamac_{name}.err", "w")
+    env = dict(os.environ, PYTHONPATH="../scripts")
+    return subprocess.Popen([python, "../scripts/lamac.py", *job, "--checkpoint", f"checkpoints/{name}.json"], stdout=out, stderr=err, env=env)
+
+
+if __name__ == "__main__":
+    main()

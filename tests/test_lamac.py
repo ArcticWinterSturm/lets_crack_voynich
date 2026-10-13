@@ -177,7 +177,7 @@ def test_gauge_handles_the_start_of_a_phase():
 def test_tiny_anneal_keeps_the_constraints_and_checkpoints(items, lang, tmp_path):
     rows, n_states = items
     args = argparse.Namespace(variant="states64", lang="ofr", bench="sign", hand="23", sample=12, moves=3000,
-                              restarts=1, draws=1, control_draws=1, checkpoint=tmp_path / "c.json", status_dir=tmp_path / "s", part="all")
+                              restarts=1, draws=1, control_draws=1, checkpoint=tmp_path / "c.json", status_dir=tmp_path / "s", part="all", cap=2, freq_cost=0.0)
     job = Job(args, lang, drop_cost=4.0)
     big = {x for row in rows for _, xs in row for x in xs if lamac.is_big(x)}
     bits, keys, sc = job.anneal("rukopis:states", rows, n_states, big, floor=3.3)
@@ -199,7 +199,7 @@ def test_tiny_anneal_keeps_the_constraints_and_checkpoints(items, lang, tmp_path
 
 def test_verdict_in_words(lang, tmp_path):
     args = argparse.Namespace(variant="states64", lang="ofr", bench="sign", hand="23", sample=12, moves=10,
-                              restarts=1, draws=3, control_draws=1, checkpoint=None, status_dir=tmp_path, part="all")
+                              restarts=1, draws=3, control_draws=1, checkpoint=None, status_dir=tmp_path, part="all", cap=2, freq_cost=0.0)
     job = Job(args, lang, drop_cost=4.0)
     assert "zatím nic" in job.verdict("rukopis", [("single", 3.3), ("states", 3.1)], 3.0)
     assert "zatím nic" in job.verdict("rukopis", [("states", 3.1), ("null0", 3.2)], 3.0)
@@ -211,3 +211,55 @@ def test_verdict_in_words(lang, tmp_path):
     assert "NEROZHODNUTO" in maybe
     assert "✔ PROŠLA" in job.verdict("kontrola", [("states", 3.1), ("null0", 3.4)], 3.0)
     assert "✖ NEPROŠLA" in job.verdict("kontrola", [("states", 3.5), ("null0", 3.7)], 3.0)
+
+
+def test_frequency_price_in_the_increment_equals_a_full_recount(items, lang):
+    rows, n_states = items
+    sc = Scorer(rows, lang, drop_cost=4.0, freq_cost=1.0)
+    rng = random.Random(4)
+    signs = sorted(set(sc.signs))
+    keys = [{x: rng.choice("estan") for x in signs} for _ in range(n_states)]
+    sc.set_keys(keys)
+    for step in range(40):
+        s = rng.randrange(n_states)
+        candidates = [x for x in signs if (s, x) in sc.where]
+        x = rng.choice(candidates)
+        new = rng.choice(["", "e", "s", "en", "a"])
+        if len(new) > 1 and not lamac.is_big(x):
+            new = new[0]
+        d, undo, bits = sc.try_changes([(x, sc.where[(s, x)], keys[s][x], new)])
+        if step % 3 == 0:
+            sc.undo_all(undo)
+        else:
+            keys[s][x] = new
+            sc.total_bits = bits
+        fresh = Scorer(rows, lang, drop_cost=4.0, freq_cost=1.0)
+        fresh.set_keys(keys)
+        assert math.isclose(sc.total_bits, fresh.total_bits, abs_tol=1e-6)
+        assert sc.counts == fresh.counts
+
+
+def test_frequency_price_punishes_everything_on_one_letter(items, lang):
+    rows, n_states = items
+    sc = Scorer(rows, lang, drop_cost=4.0, freq_cost=1.0)
+    signs = sorted(set(sc.signs))
+    sc.set_keys([{x: "e" for x in signs} for _ in range(n_states)])
+    assert sc.freq_penalty(sc.counts) > sc.n
+
+
+def test_cap_lets_more_signs_share_a_letter():
+    key = {"a": "e", "b": "e", "c": "s", "d": "t"}
+    assert not allowed("e", "c", key, set(key), cap=2)
+    assert allowed("e", "c", key, set(key), cap=3)
+    start = lamac.starting_key(list("abcdefghij"), list("es"), random.Random(1), cap=5)
+    assert max(list(start.values()).count(c) for c in "es") <= 5
+
+
+def test_page_variant_takes_whole_pages_and_the_page_as_state():
+    lines = lamac.page_lines("23", 3, random.Random(1))
+    pages = {w[0][1:] for w in lines}
+    assert len(pages) == 3
+    assert all(w[0].startswith("@") for w in lines)
+    items, n_states = prepare(lines, "page", "sign")
+    assert n_states == 3
+    assert sum(len(row) for row in items) == sum(len(w) - 1 for w in lines)
