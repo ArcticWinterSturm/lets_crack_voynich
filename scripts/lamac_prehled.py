@@ -3,7 +3,8 @@ One line per breaker job, across all machines: what runs, what is done, the gain
 
 Source of truth is the checkpoint (data/checkpoints/<job>.json: finished phases with their bits, `finished`);
 the status file (data/lamac_status/<job>.txt) only adds the live progress and the host, and is called dead when
-it is older than --stale minutes while the job is not finished. The verdict is computed here with the rules of
+it is older than --stale minutes while the job is not finished. The status of a finished job is moved to
+data/lamac_status/hotovo/, so that `watch cat data/lamac_status/*.txt` shows only what runs. The verdict is computed here with the rules of
 lamac.py: control passes with gain >= 0.1 over its null and at least 15 % of the planted cells given back
 (the bits against the plain text are not used: for languages with a mixed corpus the held-out text is far from
 the model and the breaker goes "below the floor" without cheating); manuscript gain >= 0.1 and above
@@ -91,6 +92,10 @@ def describe(checkpoint: Path, stale_minutes: int) -> Row:
     row.host = host.group(1) if host else "?"
     if saved.get("finished"):
         row.order, row.state = 2, "hotovo"
+        if status.exists():
+            done_dir = status.parent / "hotovo"
+            done_dir.mkdir(exist_ok=True)
+            status.replace(done_dir / status.name)
     elif age is not None and age < stale_minutes:
         m = PROGRESS.search(text)
         row.state = f"{m.group(1)} {m.group(2)}/{m.group(3)} {m.group(4)} {m.group(5)}%, {m.group(7)}" if m else "běží"
