@@ -4,7 +4,9 @@ One line per breaker job, across all machines: what runs, what is done, the gain
 Source of truth is the checkpoint (data/checkpoints/<job>.json: finished phases with their bits, `finished`);
 the status file (data/lamac_status/<job>.txt) only adds the live progress and the host, and is called dead when
 it is older than --stale minutes while the job is not finished. The status of a finished job is moved to
-data/lamac_status/hotovo/, so that `watch cat data/lamac_status/*.txt` shows only what runs. The verdict is computed here with the rules of
+data/lamac_status/hotovo/, so that `watch cat data/lamac_status/*.txt` shows only what runs. A finished job stays
+in the overview until it is read and written up; then `--odloz <job>` puts its checkpoint and status into
+zpracovano/ and it leaves the overview (RemoteFox, 13 Oct 2026). The verdict is computed here with the rules of
 lamac.py: control passes with gain >= 0.1 over its null and at least 15 % of the planted cells given back
 (the bits against the plain text are not used: for languages with a mixed corpus the held-out text is far from
 the model and the breaker goes "below the floor" without cheating); manuscript gain >= 0.1 and above
@@ -38,6 +40,10 @@ WIDTH = 22
 
 def main() -> None:
     args = parse_args()
+    if args.odloz:
+        for name in args.odloz:
+            put_aside(name)
+        return
     rows = [describe(path, args.stale) for path in sorted(DATA.glob("checkpoints/*.json"))]
     rows.sort(key=lambda r: (host_order(r.host), r.order, r.name))
     width = max(len(r.name) for r in rows) if rows else 20
@@ -50,6 +56,19 @@ def main() -> None:
             print(f"\n── {host} ──  běží {sum(1 for x in rows if x.host == host and x.order == 0)}, hotovo {sum(1 for x in rows if x.host == host and x.order == 2)}")
         nulls = " ".join(f"{b:.2f}" for b in r.nulls) or "-"
         print(f"{r.name:<{width}}  {r.host:<12} {r.state:<34} {r.gauge:<{WIDTH + 14}} {fmt(r.single):>5} {fmt(r.states):>5} {nulls:>17} {fmt(r.gain, '+'):>6}  {r.verdict}")
+
+
+def put_aside(name: str) -> None:
+    moved = []
+    for folder, suffixes in (("checkpoints", (".json", ".lock")), ("lamac_status", (".txt",)), ("lamac_status/hotovo", (".txt",))):
+        for suffix in suffixes:
+            path = DATA / folder / f"{name}{suffix}"
+            if path.exists():
+                target = DATA / "checkpoints" / "zpracovano" if folder == "checkpoints" else DATA / "lamac_status" / "zpracovano"
+                target.mkdir(parents=True, exist_ok=True)
+                path.replace(target / path.name)
+                moved.append(path.name)
+    print(f"{name}: odloženo {', '.join(moved) or 'nic'}")
 
 
 QUEUE_HOSTS = {"vps": "vps", "pi": "rpi5", "staging": "rfoxstaging"}
@@ -76,6 +95,7 @@ def host_order(host: str) -> tuple[int, str]:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--odloz", nargs="*", help="jobs read and written up: their checkpoint and status go to zpracovano/ and leave the overview; the run files stay")
     p.add_argument("--stale", type=int, default=9, help="minutes after which a status without progress counts as dead")
     return p.parse_args()
 
