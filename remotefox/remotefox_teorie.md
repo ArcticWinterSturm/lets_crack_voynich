@@ -142,6 +142,20 @@ Které ze dvou míst je `s`, šev nerozhodne:
 - **Test se stavem „místo slova v řádku“ u rukou 2 a 3 nic nenašel** (I42); měřil, jestli stav mění, co po slově následuje, ne střídání převodů.
 - **Při abecedním pořadí vyjde deváté místo na `l`,** ne na dvojici písmen.
 
+### Co z toho odvozuji (Claude, 13. 10. v noci)
+
+RemoteFox: „kdybych to chtěla jako člověk použít, tak asi nějak takhle, a zvládne to i blbej mnich ve 14. století“. Beru to jako sítko a dívám se, co z postupu plyne a co z toho text potvrdí.
+
+- **Všechny lamače po znacích padly stejně, a to je samo o sobě zpráva.** Deset variant kola a celá rodina „znak → písmeno, klíč podle stavu“ dávají s kolem horší čtení než bez kola a zisk v šumu. Kdyby jednotkou šifry bylo slovo (slabika na slovo, jak stojí výš: 4,4 znaku po 1,9 bitu = dvě tři latinská písmena), lamač po znacích nemá co vidět, ať je kolo jakékoli. Nerozhodnuté zůstává jen čtení přes prstence 1 a 3 (`lamac_teorie.py`, běží).
+- **Počty sedí na slabiku se stavem.** Kniha má 7 000 typů slov. Při 4 čtvrtinách × 17 otočeních je to 68 nastavení × 103 slabik; bez otáčení, jen s obcházením, 4 × 1 750. Rámů slova (začátek × koncovka) je 123 typů, účinně 58 (5,85 bitu); jader 1 904 typů, účinně 74 (6,2 bitu), 281 s pěti a více výskyty. Rám má velikost nastavení, jádro velikost slabikáře.
+- **Rám ale není nezávislá značka nastavení.** I(rám; jádro) = 2,29 bitu proti 0,97 se zpřeházenými jádry: jádra s `k` berou `qo·`, s `t` `o·`, `ch` a `sh` berou holý rám. Buď jádro nese kus polohy taky (tvůj přepínač `k`/`t`, `p`/`f` uprostřed čtvrtiny), nebo rám není nastavení.
+- **Obcházení čtvrtin po slovech v rámech vidět není.** Stejný rám ve vzdálenosti 4 slov: 3,83 % proti 3,72 % zpřeházeným (z = +0,7). Ve vzdálenosti 2 ano (4,26 % proti 3,76 %, z = +5), ve vzdálenosti 7 a 8 méně než náhodou (drift po řádku, I95, I96). Kdyby se šlo po čtvrtinách po písmenech, perioda by byla uvnitř slova, ne mezi slovy.
+- **Otočení o jedno na řádek v rámech vidět není.** I(rám; pořadí řádku na stránce) = 0,207 proti 0,196 (z = +3), a to je hlavně první řádek odstavce (`p`, `f`).
+- **Co by dělal mnich.** 35 000 slov po písmenech přes dvě kola s otáčením a obcházením je týdny práce a účetnictví, které by nechalo stopu v rámech. Co dobový písař umí rychle, je tabulka: slabika nebo slovo → značka, s pár sloupci podle polohy. Kolo pak není počítadlo, ale pomůcka paměti na **pořadí rámů**: po konci jakém jaký začátek (tabulka švu, kterou text drží celý), a dvojice značek na prstencích 1 a 3 jsou její příklady (I90). Moje čtení: šifra je slabikář s rozvrhem rámů; obsah sedí v jádře, rám říká, kde v rozvrhu jsme, a kolo je rozvrh.
+- **Co to rozhodne:** lamač jádro → slabika (klíč nad 300 nejčastějšími jádry, 1 až 3 písmena, rámy stranou; nula zpřeházená slova; kontrola jazyk psaný slabikou na slovo s rámy podle švu). Vedle toho tvoje oko: jsou popisky v herbáři jedno slovo? Slabika na slovo by z jednoslovného popisku dělala dvě tři písmena, jméno rostliny to být nemůže; slovo na slovo (nomenklátor) ano.
+
+→ `scripts/frame_core_counts.py`, `data/frame_core_counts_run.txt`, FAKTA I118
+
 ### Co se tím mění proti postupu z 6. 10.
 
 - **Kolo se po každém slově nenastavuje posledním znakem.** Nastaví se na začátku řádku a pak se obchází.

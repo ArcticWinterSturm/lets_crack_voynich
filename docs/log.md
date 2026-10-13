@@ -45,6 +45,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - čtvrtý prstenec: `l` 5krát, `y` 3krát, `s` 3krát, 35 položek na 68 míst řady
 → hypotéza zapsána, neměřeno proti náhodě; krok po řadě vysvětlí jen řádek `-o`
 
+### 13. 10. 23:35 · Rám a jádro slova, lamač jednotek (`frame_core_counts.py`, `lamac_jednotky.py`; voynich-fa)
+- rámy 123 typů (H 5,85), jádra 1 904 (H 6,20, 281 s ≥ 5 výskyty); I(rám; jádro) 2,294 proti 0,973 ± 0,005 → závislé
+- stejný rám ve vzdálenosti k: 1: 0,0399 (z +2,1), 2: 0,0426 (+5,3), 3: 0,0400 (+2,3), 4: 0,0383 (+0,7), 5: −0,9, 6: −0,7, 7: 0,0300 (−3,7), 8: 0,0313 (−2,6) → žádná perioda 4
+- I(rám; pořadí řádku na stránce) 0,2067 proti 0,1963 ± 0,0033 (z +3,2); mod 17 0,0667 → bez cvaknutí na řádek
+- lamač jednotek: kandidáti 40 dvojic + 20 trojic glyfů, vnější žíhání zapíná a vypíná jednotky, vnitřní klíč s teplým startem, bity na glyf, nula glyfy zpřeházené v řádku; kontrola = rozvláčná záměna (prefix-free skupiny 1 až 3 glyfů)
+
 ### 13. 10. 22:50 · Kolo řada → řada dopočítané, lamač teorie napsaný a ve frontách (`lamac_kolo.py`, `lamac_teorie.py`; voynich-fa)
 - kolo řada → řada per stav, ofr, krok 0: bez kola 3,061, kolo 3,723, přeházené 3,741 (rozpětí 0,176), zisk +0,018; dvanácté místo `s`: 3,061 / 3,588 / 3,805 (0,214), +0,218; kontroly: všechna otočení, zisk +0,543 / +0,398 → kolo čte hůř než žádné kolo: ne
 - postup (b) s volným otočením per řádek, ofr: prstenec 3 kontrola 15 ze 153 řádků, prstenec 3 + 1 15 ze 143 → kontrola neprošla; rukopis −0,37 a +0,04 (nic neříká)

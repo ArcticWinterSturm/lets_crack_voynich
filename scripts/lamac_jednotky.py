@@ -152,7 +152,7 @@ class UnitJob(lamac.Job):
         plain_items = items_of(glyph_lines, [])
         b0, keys0, sc0 = self.anneal(f"{label}:glyfy", plain_items, 1, big, floor)
         bits0 = b0 * sc0.n / n_glyphs
-        saved = self.state["done"].get(f"{label}:jednotky")
+        saved = self.state.setdefault("units", {}).get(label)
         if saved:
             active = [tuple(u) for u in saved["active"]]
             cur_bits, keys = saved["bits_glyph"], [dict(saved["key"])]
@@ -182,7 +182,7 @@ class UnitJob(lamac.Job):
                 off = [c for c in candidates if c not in active]
                 if cur_bits < best[0]:
                     best = (cur_bits, list(active), [dict(k) for k in keys])
-            self.state["done"][f"{label}:jednotky"] = {"active": [list(u) for u in active], "bits_glyph": cur_bits, "key": keys[0], "step": step + 1, "best": [list(u) for u in best[1]]}
+            self.state["units"][label] = {"active": [list(u) for u in active], "bits_glyph": cur_bits, "key": keys[0], "step": step + 1, "best": [list(u) for u in best[1]]}
             self.save(None)
             if step % 10 == 0:
                 print(f"   {label} krok {step}: jednotek {len(active)}, bity na glyf {cur_bits:.3f} (glyfy samy {bits0:.3f}); zapnuté {' '.join(''.join(u) for u in active)}")

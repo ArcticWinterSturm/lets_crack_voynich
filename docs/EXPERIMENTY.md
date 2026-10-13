@@ -1234,6 +1234,13 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Soubory:** `scripts/lamac.py`, `scripts/lamac_slovo.py`, `data/lamac_position_*_nullclasspart_*_run.txt`, `data/lamac_slovo_*_run.txt`, `data/lamac_page_*_run.txt`, FAKTA I117
 
+### Rám a jádro slova: je rám nezávislá značka nastavení a obchází se po slovech?
+**Výsledek:** **ne** obojí. I(rám; jádro) = 2,29 bitu proti 0,97 se zpřeházenými jádry (`k` bere `qo·`, `t` bere `o·`, `ch`/`sh` holý rám). Stejný rám ve vzdálenosti 4 slov jako náhodou (z +0,7), ve vzdálenosti 2 častěji (z +5), v 7 a 8 řidčeji (drift po řádku). Rám × pořadí řádku na stránce z +3, hlavně první řádek odstavce.
+
+**Meze:** rám podle `word_parts` (6 začátků, 18 koncovek); 20 zpřeházení.
+
+**Soubory:** `scripts/frame_core_counts.py`, `data/frame_core_counts_run.txt`, FAKTA I118
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

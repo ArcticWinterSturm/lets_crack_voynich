@@ -1,0 +1,19 @@
+ruce 2 a 3: 2277 řádků, 22064 slov; rámů 123 typů (10 nejčastějších kryjí 39%), jader 1904 typů (281 s pěti a více výskyty)
+   rámy: -·edy:1429 -·y:1339 -·-:1020 -·aiin:869 -·ar:842 -·ey:746 -·dy:665 -·ol:608 -·al:588 qo·edy:489 o·edy:488 o·aiin:471 -·eey:438 o·l:429 qo·eedy:421 o·y:407 -·ain:401 qo·aiin:389 qo·ain:369 o·ar:361
+   jádra: -:3569 k:3415 t:1807 ch:1414 sh:1084 lk:518 l:333 lch:323 kch:265 pch:255 r:236 tch:236 che:205 chckh:170 ke:158 ched:145 d:143 she:138 lsh:131 ai:129 s:124 o:120 al:115 p:106 cheo:101
+
+1. rám × jádro: I = 2.294 bitu; jádra zpřeházená 0.973 ± 0.005 (z = 259); H(rám) = 5.85, H(jádro) = 6.20
+   rámy nejčastějších jader: -: o·l -·aiin d·aiin -·ar; k: qo·eedy qo·ain qo·eey qo·edy; t: o·edy o·ar o·aiin o·al; ch: -·edy -·ey -·eey -·dy; sh: -·edy -·ey -·eey -·eedy; lk: -·aiin o·eedy o·eey -·eey
+
+2. stejný rám ve vzdálenosti k slov uvnitř řádku:
+   k = 1: 0.0399, zpřeházené 0.0376 ± 0.0011 (z = +2.1)
+   k = 2: 0.0426, zpřeházené 0.0376 ± 0.0009 (z = +5.3)
+   k = 3: 0.0400, zpřeházené 0.0375 ± 0.0011 (z = +2.3)
+   k = 4: 0.0383, zpřeházené 0.0372 ± 0.0014 (z = +0.7)
+   k = 5: 0.0362, zpřeházené 0.0376 ± 0.0015 (z = -0.9)
+   k = 6: 0.0364, zpřeházené 0.0375 ± 0.0016 (z = -0.7)
+   k = 7: 0.0300, zpřeházené 0.0382 ± 0.0022 (z = -3.7)
+   k = 8: 0.0313, zpřeházené 0.0380 ± 0.0025 (z = -2.6)
+
+3. rám × pořadí řádku na stránce (77 stránek): I = 0.2067 bitu; řádky zpřeházené uvnitř stránky 0.1963 ± 0.0033 (z = +3.2)
+   totéž s pořadím mod 17: I = 0.0667
