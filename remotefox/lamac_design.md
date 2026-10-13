@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 13:55. V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
+Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 14:05. V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
 ## 1. Co lamač je
 
@@ -79,7 +79,8 @@ Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sob
 - **Kde se vstupuje a kde čte** (RemoteFox: obě varianty, vstup na kole 4, na kole 2, nebo někde mezi, a skákat přes to do dalších kruhů): všechny dvojice prstenec vstupu × prstenec výstupu. Vstupní znak se hledá na prstenci 4, na řadě (2), nebo na prstencích 1 a 3 (tam jsou slova; zásah = položka, která znak obsahuje, s jejím úhlem). **Když znak na zvoleném prstenci není, skáče se dál v daném pořadí** (2 → 1 → 3 → 4): něco matchne na kruhu 1, když nic nematchlo na kruhu 2. Když je výstupem položka prstence 1 nebo 3, je to celé slovo a jde do druhého stupně po svých znacích. Výpis říká pro každý znak, kde se chytil.
 - **Přepisovací pravidla** (RemoteFox 8. 10.: „nehledám generátor, hledám šifrovací a dešifrovací pomůcku; minimálně čekám, že tam budou rewrite rules“; pokus 25 je četl ručně z patnácti párů f66r). Tři podoby, všechny jako režim prvního stupně: kolo jako tabulka pravidel (znak řady dává, co stojí pod ním na paprsku, prstence 1, 3, 4 a střed, v každé čtvrtině jinak; výstup je běh jednoho až tří znaků); pravidla na částech slov (jednotka pravidla je začátek, jádro nebo koncovka); pravidla jako páry, inverze (co stojí na kole proti sobě, je „nahraď A za B“; co je na kole, v textu není, I94). Skript `f66r_rewrite_rules.py` tabulku z kola už staví, z něj se vyjde.
 - **Primitivní pravidla** (RemoteFox 13. 10.): skupina značek na kole, třeba `o d`, je pravidlo „`o` → `d`“; uplatní se ve slově od začátku po koncovku (koncovka se nechá), samo a spolu s dalšími páry do ±6 políček na témž prstenci. Měří se, jestli po přepisu vyjdou slova knihy častěji než po náhodném páru, a jestli text pod jedním klíčem sedí na jazyk líp. Levné, minuty; patří do první vlny.
-- **Otočení po stavu, o kolik** (RemoteFox 13. 10.): nezadává se, zkouší se všechna. Otočení je políčko klíče per stav, 0 až 16 cvaknutí (řada má 17 míst, kolo 4 taky 17 znaků); lamač si pro každý stav vybere žíháním, nula = náhodná otočení po stavech. Jednotka cvaknutí ve dvou variantách: o jedno místo řady (17 na kruh), nebo o čtvrtinu (4 na kruh). Vedle toho **otočení dané znakem, bez hledání:** stav sám říká, kam otočit (třeba zobáček na poslední znak předchozího slova), jedna možnost místo sedmnácti; to je rotace z dalšího kroku a stojí tu vedle volného otočení.
+- **Otočení po stavu, o kolik** (RemoteFox 13. 10.): nezadává se, zkouší se všechna. Otočení je políčko klíče per stav, 0 až 16 cvaknutí (řada má 17 míst, kolo 4 taky 17 znaků); lamač si pro každý stav vybere žíháním, nula = náhodná otočení po stavech. Jednotka cvaknutí ve dvou variantách: o jedno místo řady (17 na kruh), nebo o čtvrtinu (4 na kruh). Vedle toho **otočení dané znakem, bez hledání:** stav sám říká, kam otočit (třeba zobáček na poslední znak předchozího slova), jedna možnost místo sedmnácti; **obojí se zkouší**, volné otočení i otočení ze znaku (RemoteFox 13. 10.), každé jako vlastní běh.
+- **Skok mezi abecedami po stavu** (RemoteFox 13. 10.): vstupní prstenec není pevný pro celý běh, ale políčko per stav: v jednom stavu se vstup dává na kolo 2 (řadu), v jiném na kolo 4, a může se to po stavech prohazovat. Lamač si vybere per stav z {2, 4, 1, 3} stejně jako otočení; nula = náhodný prstenec po stavech. Totéž jde pro výstupní prstenec.
 - Nula: položky kola přeházené na prstencích, nebo náhodná otočení po stavech. Kontrola: jazyk zašifrovaný přes kolo (stejný první stupeň pozpátku, náhodný druhý klíč).
 
 **Otevřené**
@@ -110,7 +111,7 @@ Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sob
 | 1 | místo ve slově | 250 řádků | 248 | totéž | stará francouzština |
 | 1 | primitivní pravidla z párů na kole | řádky + listy | pár, ±6 políček | pravidlo + jeden klíč | minuty |
 | 2 | stav = stránka | 10–15 celých stránek | stránka | po stavech | 3 jazyky |
-| 2 | dvoustupňový přes kolo: naproti / paprsek / pravidlo × vstupní a výstupní prstenec | řádky + listy | otočení (17) | jeden klíč | po jedné kombinaci |
+| 2 | dvoustupňový přes kolo: naproti / paprsek / pravidlo × vstupní a výstupní prstenec (i per stav) | řádky + listy | otočení volné (17) nebo ze znaku; vstupní prstenec per stav | jeden klíč | po jedné kombinaci |
 | 2 | klíč do tříd písmen (samohláska / souhláska) | 250 řádků | 64 | třídy | 3 jazyky |
 | 3 | jen šev, jen třída, místo v řádku přímo | 250 řádků | 9 / 4 / 72 | po stavech | 1 jazyk |
 | 3 | část slova a časté slovo jako jednotka; homofony | 250 řádků | 64 | hrubší jednotka / obrácený směr | 1 jazyk |
