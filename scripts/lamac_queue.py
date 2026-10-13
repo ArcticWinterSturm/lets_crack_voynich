@@ -84,6 +84,8 @@ def next_job(path: Path, started: set[str]) -> list[str] | None:
 
 def job_name(job: list[str]) -> str:
     values = {job[i]: job[i + 1] for i in range(len(job) - 1) if job[i].startswith("--")}
+    if job and job[0] == "prstenec3:":
+        return f"prstenec{values.get('--ring', '3')}_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "slovo:":
         return f"slovo_{values.get('--lang', 'latin')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "kolo:":
@@ -137,7 +139,7 @@ def launch(job: list[str], name: str, python: str) -> subprocess.Popen:
     out = open(f"lamac_{name}_run.txt", "a")
     err = open(f"lamac_{name}.err", "w")
     env = dict(os.environ, PYTHONPATH="../scripts")
-    scripts = {"kolo:": "../scripts/lamac_kolo.py", "slovo:": "../scripts/lamac_slovo.py"}
+    scripts = {"kolo:": "../scripts/lamac_kolo.py", "slovo:": "../scripts/lamac_slovo.py", "prstenec3:": "../scripts/lamac_prstenec3.py"}
     script = scripts.get(job[0], "../scripts/lamac.py") if job else "../scripts/lamac.py"
     args = job[1:] if job and job[0] in scripts else job
     return subprocess.Popen([python, script, *args, "--checkpoint", f"checkpoints/{name}.json"], stdout=out, stderr=err, env=env)
