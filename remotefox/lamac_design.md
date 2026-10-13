@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 12:20. V každém oddílu nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané.
+Co o lamači (sudoku po stavech, [popis](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 12:40. V každém oddílu nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané.
 
 ## 1. Vstupy: co lamač dostane
 
@@ -59,13 +59,24 @@ RemoteFox: rozhodně zkoušet víc variant, kde se bere klíč a/nebo šifra. Za
 | klíče po 144 stavech (čtvrtiny řádku) | jemnější počítadlo | **další běh** |
 | místo ve slově (248 stavů) | část slova má vlastní klíč | **další běh** |
 
-**Otevřené, nabízím k výběru** (každá je jeden další běh se stejným rámem):
+**Jednotka slovo** (otázka RemoteFox 13. 10.: co když to padne na slovo?). Dnešní lamač je na znacích; slovo jako jednotku (slovo = písmeno, slabika, položka slovníku) neuvidí. Padlo: jedno písmeno na slovo braný z části slova (I108). Nejde: celé slovo jako znak s volným klíčem, dva tisíce typů na deset tisíc slov se nenaučí (past `class_seam`). Jde a nabízím:
+
+- slovo jako znak jen pro častá slova (pár set typů, asi půlka textu), zbytek po znacích;
+- rám slova (začátek + koncovka, pod sto typů) jako znak a jádro zvlášť: střední jednotka mezi znakem a slovem.
+
+**Geometrie kola** (RemoteFox 13. 10.: jít i po boxících, co si na kole odpovídají, a po úhlech, co na co ukazuje). Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sobě a paprsky se zkoušely zvlášť a bez stavu: nastav kolo podle znaku a čti položku (825 teorií, I100), řada jako abeceda s otáčením (I109), virtuální kolo ve Hře s písmenky; nikdy spojené s klíčem po stavech. Návrh, **dvoustupňový lamač:**
+
+1. první stupeň je kolo, znak → znak: buď znak, který stojí naproti přes deváté místo čtvrtiny (páry `f57v_geometry_figure.PAIRS`), nebo znak na témž paprsku (úhel; paprsky středu a ruce postav, `f57v_virtual_wheel.on_ray`); stav říká, o kolik cvaknutí (0 až 16) je vnitřní kolo otočené;
+2. druhý stupeň je jeden volný klíč znak → písmena, společný všem stavům.
+
+Závislost na stavu nese kolo, ne 64 tabulek; hledá se jen otočení na stav a jeden klíč, prostor o řád menší, a je to přímější test kola. Stejný rám: nula (náhodná otočení), kontrola (jazyk zašifrovaný přes kolo). Varianty prvního stupně: naproti / paprsek / obojí; co se točí (vnitřní kolo, nebo řada); směr.
+
+**Další stavy, nabízím k výběru** (každá je jeden další běh se stejným rámem):
 
 - Stav = **stránka** místo půlky řádku (barva stránky, I112): klíč stejný pro celou stránku, jiný pro každou stránku; zjistí, jestli se klíč mění po stránkách.
 - Stav = **místo v řádku přímo** (1., 2., … 8. slovo) místo půlky: jemné počítadlo bez zprostředkování třídou.
 - Stav = **jen šev** (poslední znak slova před, 9 stavů) a **jen třída** (4 stavy): které složce stav vděčí za zisk.
-- Šifra ne záměna znak → písmena, ale **písmeno → znaky** (homofony: jedno písmeno jazyka má v daném stavu víc znaků); to je obrácený směr a jiný lamač, dá se napsat nad stejným rámem.
-- Klíč z **kola přímo**: pořadí položek na prstencích jako pořadí abecedy, s volným začátkem (I109 to zkoušel jen pro řadu sedmnácti a bez stavů).
+- Šifra ne záměna znak → písmena, ale **písmeno → znaky** (homofony: jedno písmeno jazyka má v daném stavu víc znaků); obrácený směr, jiný lamač nad stejným rámem.
 
 ## 5. Běh: stroje, paralelismus, restart
 
