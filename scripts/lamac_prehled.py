@@ -60,14 +60,14 @@ def main() -> None:
     print("jazykovost: 0 % = text bez struktury, 100 % = skutečný text jazyka (přes 100 % = modelu se to líbí víc než skutečná ukázka, u latiny a němčiny běžné);")
     print("zisk = stavy − nuly v procentních bodech; slovník = podíl rozluštěného textu ve skutečných slovech; klíč vrácen = písmen kontroly správně\n")
     bits_head = f" {'jeden':>5} {'stavy':>5} {'nuly':>17}" if args.bity else ""
-    print(f"{'úloha':<{width}}  {'kde':<12} {'stav':<30} {'stavy':>6} {'nuly':>6} {'zisk':>6} {'slovník':>8} {'klíč vrácen':>11}{bits_head}  verdikt")
+    print(f"{'úloha':<{width}}  {'kde':<12} {'stav':<30} {'bez kola':>8} {'stavy':>6} {'nuly':>6} {'zisk':>6} {'slovník':>8} {'klíč vrácen':>11}{bits_head}  verdikt")
     host = None
     for r in rows:
         if r.host != host:
             host = r.host
             print(f"\n── {host} ──  běží {sum(1 for x in rows if x.host == host and x.order == 0)}, hotovo {sum(1 for x in rows if x.host == host and x.order == 2)}")
         bits = f" {fmt(r.single):>5} {fmt(r.states):>5} {' '.join(f'{b:.2f}' for b in r.nulls) or '-':>17}" if args.bity else ""
-        print(f"{r.name:<{width}}  {r.host:<12} {r.state[:30]:<30} {pct(r.pct_states):>6} {pct(r.pct_nulls):>6} {pct(r.pct_gain, '+'):>6} {pct(None if r.lexicon is None else r.lexicon * 100):>8} {pct(r.cells):>11}{bits}  {r.verdict}")
+        print(f"{r.name:<{width}}  {r.host:<12} {r.state[:30]:<30} {pct(r.pct_single):>8} {pct(r.pct_states):>6} {pct(r.pct_nulls):>6} {pct(r.pct_gain, '+'):>6} {pct(None if r.lexicon is None else r.lexicon * 100):>8} {pct(r.cells):>11}{bits}  {r.verdict}")
 
 
 def put_aside(name: str) -> None:
@@ -195,6 +195,7 @@ class Row:
     gain: float | None = None
     verdict: str = ""
     gauge: str = ""
+    pct_single: float | None = None
     pct_states: float | None = None
     pct_nulls: float | None = None
     pct_gain: float | None = None
@@ -238,6 +239,7 @@ def describe(checkpoint: Path, stale_minutes: int) -> Row:
     if live is control and plain is not None:
         bottom = bottom * plain / top
         top = plain
+    row.pct_single = percent(row.single, top, bottom) if is_wheel(row.name) else None
     row.pct_states = percent(row.states, top, bottom)
     row.pct_nulls = percent(sum(row.nulls) / len(row.nulls), top, bottom) if row.nulls else None
     if row.pct_states is not None and row.pct_nulls is not None:
@@ -295,6 +297,11 @@ def run_file_plain(name: str) -> tuple[float | None, int | None, float | None]:
     return (float(plain[-1]) if plain else None), share, (float(lexicon[-1]) if lexicon else None)
 
 
+def is_wheel(name: str) -> bool:
+    """Families whose first stage is the wheel: there "jeden klíč bez kola" is a reading the wheel must beat."""
+    return name.startswith(("kolo_", "prstenec", "teorie_"))
+
+
 def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cells: int | None) -> tuple[float | None, str]:
     parts = []
     gain = None
@@ -308,7 +315,9 @@ def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cel
         mean = sum(m_nulls) / len(m_nulls)
         spread = max(m_nulls) - min(m_nulls)
         gain = mean - m_states
-        if gain >= 0.1 and gain > 2 * spread:
+        if is_wheel(name) and m_single is not None and m_states > m_single + 0.1:
+            parts.append(f"VOYNICH: tahle šifra to není, kolo čtení zhoršuje (bez kola {m_single:.2f}, s kolem {m_states:.2f} bitu)")
+        elif gain >= 0.1 and gain > 2 * spread:
             strong = ("nullclasspart" in name) if name.startswith("position") else ("nullclass" in name)
             parts.append("VOYNICH: stavy nesou klíč, číst klíče a řádky ve výpisu" if strong else "VOYNICH: něco tam je; jestli šifra, nebo jen nakreslené stavy (u místa ve slově i část slova), řekne silnější nula")
         elif gain < 0.05 or gain <= spread:
