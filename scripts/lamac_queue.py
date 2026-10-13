@@ -85,7 +85,7 @@ def job_name(job: list[str]) -> str:
     values = {job[i]: job[i + 1] for i in range(len(job) - 1) if job[i].startswith("--")}
     if job and job[0] == "kolo:":
         step = values.get("--step", "-1")
-        name = f"kolo_{values.get('--mode', 'shift')}_step{'x' if step == '-1' else step}" + ("" if values.get("--row12", "r") == "r" else f"_row12{values['--row12']}") + f"_{values.get('--lang', 'ofr')}"
+        name = f"kolo_{values.get('--mode', 'shift')}_step{'x' if step == '-1' else step}" + ("" if values.get("--row12", "r") == "r" else f"_row12{values['--row12']}") + ("" if values.get("--state", "states64") == "states64" else f"_{values['--state']}") + f"_{values.get('--lang', 'ofr')}"
         if values.get("--part", "all") != "all":
             name += f"_{values['--part']}"
         return name

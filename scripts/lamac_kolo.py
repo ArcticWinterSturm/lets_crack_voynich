@@ -64,8 +64,11 @@ def main() -> None:
     lines = lamac.lines_of(args.hand)
     rng.shuffle(lines)
     lines = lines[:args.sample]
-    items, n_states = lamac.prepare(lines, "states64", "sign")
-    classes = class_of_states(lines)
+    if args.state == "states64":
+        items, n_states = lamac.prepare(lines, "states64", "sign")
+        classes = class_of_states(lines)
+    else:
+        items, n_states, classes = prepare_by_line(lines, args.state, args.hand)
     wheel = Wheel(load_rings(), args.mode, args.row12)
     lang = Language(args.lang, "medieval")
     drop_cost = lamac.unigram_entropy(lang)
@@ -97,6 +100,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--mode", choices=("shift", "facing"), default="shift")
     p.add_argument("--step", type=int, default=-1, help="places the wheel clicks on per sign inside a word; -1 = searched")
     p.add_argument("--row12", default="r", help="reading of the twelfth place of the row (transcribed r, doubted; RemoteFox 13 Oct: maybe s)")
+    p.add_argument("--state", choices=("states64", "line", "page"), default="states64", help="what carries the turn: the state of the word, the line (the key set at the start of the line), or the page")
     p.add_argument("--lang", default="ofr")
     p.add_argument("--hand", default="23")
     p.add_argument("--sample", type=int, default=250)
@@ -118,6 +122,23 @@ def load_rings() -> dict[int, list[tuple[str, float, float]]]:
         rows = list(csv.DictReader(table, delimiter="\t"))
     raw = {f"prstenec{ring}": [(row["text"], float(row["uhel_zacatku"]), float(row["uhel_konce"])) for row in rows if row["prstenec"] == str(ring)] for ring in (1, 2, 3, 4)}
     return {ring: joined(raw)[f"prstenec{ring}"] for ring in (1, 2, 3, 4)}
+
+
+def prepare_by_line(lines: list[list[str]], state: str, hand: str) -> tuple[list, int, dict[int, int]]:
+    """Every line (or every page) its own state; the quarter of a word still comes from its class."""
+    pages = {}
+    if state == "page":
+        for name, words in lamac.lines_with_pages(hand):
+            pages[tuple(words)] = name
+    items, states, classes = [], {}, {}
+    for li, words in enumerate(lines):
+        key = pages.get(tuple(words), li) if state == "page" else li
+        states.setdefault(key, len(states))
+        row = []
+        for w in words:
+            row.append((states[key], lamac.signs_of(w, "sign")))
+        items.append(row)
+    return items, len(states), {s: 0 for s in range(len(states))}
 
 
 def class_of_states(lines: list[list[str]]) -> dict[int, int]:
@@ -301,7 +322,7 @@ class WheelJob(lamac.Job):
         self.classes = classes
         super().__init__(args, lang, drop_cost)
         self.floor = lang.bits(lang.control(20000, random.Random(1)))
-        self.name = f"kolo_{args.mode}_step{'x' if args.step < 0 else args.step}" + ("" if args.row12 == "r" else f"_row12{args.row12}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
+        self.name = f"kolo_{args.mode}_step{'x' if args.step < 0 else args.step}" + ("" if args.row12 == "r" else f"_row12{args.row12}") + ("" if args.state == "states64" else f"_{args.state}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
 
     def anneal_wheel(self, name: str, items: list, n_states: int, classes: dict[int, int], wheel: Wheel, floor: float) -> tuple[float, list[int], dict, WheelScorer]:
         sc = WheelScorer(items, self.lang, self.drop_cost, wheel, classes, self.args.freq_cost)

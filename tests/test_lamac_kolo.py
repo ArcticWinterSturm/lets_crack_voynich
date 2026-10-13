@@ -117,7 +117,7 @@ def test_tiny_wheel_anneal_runs_and_checkpoints(items, lang, wheel, tmp_path):
     rows, n_states, classes = items
     args = argparse.Namespace(mode="shift", step=0, lang="ofr", hand="23", sample=12, moves=2000, draws=1, control_draws=1,
                               part="all", checkpoint=tmp_path / "c.json", status_dir=tmp_path / "s", cap=2, freq_cost=0.0,
-                              variant="kolo", bench="sign", restarts=1, tie_cost=0.5, control_deviation=0.4, null="random", row12="r")
+                              variant="kolo", bench="sign", restarts=1, tie_cost=0.5, control_deviation=0.4, null="random", row12="r", state="states64")
     job = kolo.WheelJob(args, lang, 4.0, wheel, classes)
     bits, turns, key, sc = job.anneal_wheel("rukopis:states", rows, n_states, classes, wheel, 3.3)
     assert len(turns) == n_states and all(0 <= t < 17 for t in turns)
@@ -140,3 +140,12 @@ def test_twelfth_place_can_be_read_as_s():
     assert "s" in w.signs and w.quarters[0].count("r") == 1
     import lamac_queue
     assert lamac_queue.job_name(["kolo:", "--mode", "shift", "--step", "0", "--row12", "s", "--lang", "ofr"]) == "kolo_shift_step0_row12s_ofr"
+
+
+def test_turn_per_line():
+    lines = lamac.lines_of("23")[:10]
+    items, n_states, classes = kolo.prepare_by_line(lines, "line", "23")
+    assert n_states == 10
+    assert all(s == li for li, row in enumerate(items) for s, _ in row)
+    import lamac_queue
+    assert lamac_queue.job_name(["kolo:", "--mode", "shift", "--step", "1", "--state", "line", "--lang", "ofr"]) == "kolo_shift_step1_line_ofr"
