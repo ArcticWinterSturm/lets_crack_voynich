@@ -95,17 +95,19 @@ def main() -> None:
     drop_cost = unigram_entropy(lang)
     job = Job(args, lang, drop_cost)
 
-    print(f"\n== kontrola: jazyk pod klíčem závislým na stavu, čtyři dvojice písmen jako jeden znak (vyhozený znak stojí {drop_cost:.2f} bitu)")
-    enc, n_st, big_c, control_bits, planted = control_items(lang, args.variant, random.Random(5))
-    bs, ks, gain = job.report("kontrola", enc, n_st, big_c, control_bits, draws=args.control_draws)
-    right = planted_share(planted, ks, enc)
-    ok = bs <= control_bits + 0.25 and gain >= 0.1
-    print(f"   zasazených políček správně {right:.0%}")
-    print("   kontrola " + ("prošla: zasazený klíč se vrací" if ok else "NEPROŠLA: zasazený klíč se nevrací, čísla rukopisu níž nejsou důvěryhodná"))
-    sys.stdout.flush()
+    if args.part != "rukopis":
+        print(f"\n== kontrola: jazyk pod klíčem závislým na stavu, čtyři dvojice písmen jako jeden znak (vyhozený znak stojí {drop_cost:.2f} bitu)")
+        enc, n_st, big_c, control_bits, planted = control_items(lang, args.variant, random.Random(5))
+        bs, ks, gain = job.report("kontrola", enc, n_st, big_c, control_bits, draws=args.control_draws)
+        right = planted_share(planted, ks, enc)
+        ok = bs <= control_bits + 0.25 and gain >= 0.1
+        print(f"   zasazených políček správně {right:.0%}")
+        print("   kontrola " + ("prošla: zasazený klíč se vrací" if ok else "NEPROŠLA: zasazený klíč se nevrací, čísla rukopisu níž nejsou důvěryhodná"))
+        sys.stdout.flush()
 
-    print("\n== rukopis")
-    job.report("rukopis", items, n_states, big, None, lines, draws=args.draws)
+    if args.part != "kontrola":
+        print("\n== rukopis")
+        job.report("rukopis", items, n_states, big, None, lines, draws=args.draws)
     job.finish()
 
 
@@ -138,6 +140,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--control-draws", type=int, default=1)
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     p.add_argument("--checkpoint", type=Path, default=None)
+    p.add_argument("--part", choices=("all", "kontrola", "rukopis"), default="all", help="run only the control or only the manuscript (own checkpoint)")
     return p.parse_args()
 
 
@@ -432,10 +435,12 @@ class Job:
         self.drop_cost = drop_cost
         self.floor = lang.bits(lang.control(20000, random.Random(1)))
         self.path = args.checkpoint
-        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee")
+        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if args.part == "all" else f"_{args.part}")
         self.started = time.time()
         self.status_at = 0.0
-        self.phases = [f"kontrola:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.control_draws)))] + [f"rukopis:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.draws)))]
+        control = [f"kontrola:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.control_draws)))]
+        manuscript = [f"rukopis:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.draws)))]
+        self.phases = (control if args.part != "rukopis" else []) + (manuscript if args.part != "kontrola" else [])
         self.state: dict = {"done": {}, "phase": None}
         if self.path and self.path.exists():
             self.state = json.loads(self.path.read_text())

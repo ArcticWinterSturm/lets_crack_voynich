@@ -177,7 +177,7 @@ def test_gauge_handles_the_start_of_a_phase():
 def test_tiny_anneal_keeps_the_constraints_and_checkpoints(items, lang, tmp_path):
     rows, n_states = items
     args = argparse.Namespace(variant="states64", lang="ofr", bench="sign", hand="23", sample=12, moves=3000,
-                              restarts=1, draws=1, control_draws=1, checkpoint=tmp_path / "c.json", status_dir=tmp_path / "s")
+                              restarts=1, draws=1, control_draws=1, checkpoint=tmp_path / "c.json", status_dir=tmp_path / "s", part="all")
     job = Job(args, lang, drop_cost=4.0)
     big = {x for row in rows for _, xs in row for x in xs if lamac.is_big(x)}
     bits, keys, sc = job.anneal("rukopis:states", rows, n_states, big, floor=3.3)
