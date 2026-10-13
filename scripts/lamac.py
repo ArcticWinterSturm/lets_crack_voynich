@@ -397,8 +397,8 @@ class Scorer:
         for x, group, old, new in changes:
             for i in group:
                 self.out[i] = new
-            self.strings[x][old] -= 1
             self.strings[x][new] += 1
+            self.forget(x, old)
         ties_after = sum(self.tie_cost(x) for x, _, _, _ in changes)
         new_positions = self.touched(occurrences)
         new_bits = sum(self.term(i, k) for i, k in new_positions)
@@ -412,8 +412,15 @@ class Scorer:
         for i, s in undo:
             self.out[i] = s
         for x, _, old, new in self.pending:
-            self.strings[x][new] -= 1
             self.strings[x][old] += 1
+            self.forget(x, new)
+
+    def forget(self, sign: str, string: str) -> None:
+        """One use of a string less; a string no state uses leaves the counter, or it grows with every move."""
+        counts = self.strings[sign]
+        counts[string] -= 1
+        if counts[string] <= 0:
+            del counts[string]
 
     def decoded_rows(self, rows: list[int]) -> list[str]:
         text = defaultdict(list)
