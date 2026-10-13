@@ -1,0 +1,8 @@
+ruka 23: 250 řádků, 5595 kusů, 10203 znaků; 248 stavů; jazyky ['latin']; žíhání 1 x 2000000 (přírůstkové skóre), nula 1x náhodné stavy; místo ve slově True, sloučené znaky True
+
+== kontrola: jazyk pod klíčem závislým na stavu
+   latin      jeden klíč 4.979 | klíče po stavech 3.136 | náhodné stavy 4.466 | zisk stavů nad náhodnými +1.329 | slovník 0.75, čistý text 3.14 | toto leone tota toto leone erigi eius parte tota qualibet parte leonis totaliter pars qual
+   kontrola prošla: zasazený klíč se vrací
+
+== rukopis
+   latin      jeden klíč 3.390 | klíče po stavech 3.201 | náhodné stavy 3.348 | zisk stavů nad náhodnými +0.147 | slovník 0.25 | esse reti etre uidi istis ture iiii aere sitis uenti oris isti ausa tere tura tere stat ss

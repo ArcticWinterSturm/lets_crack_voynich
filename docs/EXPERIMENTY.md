@@ -1201,6 +1201,13 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Soubory:** `scripts/table_solver.py`, `scripts/table_cipher_bench.py`, `data/table_solver_bench.txt`, `data/table_solver_run.txt`, `data/table_solver_tail_run.txt`, `data/table_solver_twos_run.txt` (a totéž s `fours` a `backwards`), FAKTA F27, F29, F30
 
+### Sudoku po stavech: volný klíč glyf → písmeno pro každý stav, lavice čtená `e e`
+**Výsledek:** **ne.** Zisk klíčů po stavech nad náhodnými stavy +0,06 až +0,13 bitu v pěti jazycích (kontrola +0,26 až +1,50); s místem ve slově latina +0,15, stará francouzština +0,24 (kontrola +0,53). Rukopis dosáhne bitů čistého jazyka i pod jedním klíčem (text je málo entropický), samotné bity nic neříkají.
+
+**Meze:** lavice čtená jako `e e` je alternativa, ne hlavní čtení; nula jen z jednoho zamíchání; kontrola prošla jen na bity, zasazená políčka se neměřila; slovník sbírá odpad z krátkých slov.
+
+**Soubory:** `scripts/state_sudoku_fast.py`, `data/state_sudoku_fast_ee_*_run.txt`, FAKTA I113, [stránka lamače](../remotefox/remotefox_bruteforcer.md)
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

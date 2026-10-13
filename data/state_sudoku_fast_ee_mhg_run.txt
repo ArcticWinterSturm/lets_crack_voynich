@@ -1,0 +1,8 @@
+ruka 23: 250 řádků, 2443 kusů, 11965 znaků; 64 stavů; jazyky ['mhg']; žíhání 1 x 2000000 (přírůstkové skóre), nula 1x náhodné stavy; místo ve slově False, sloučené znaky False
+
+== kontrola: jazyk pod klíčem závislým na stavu
+   mhg        jeden klíč 3.961 | klíče po stavech 2.943 | náhodné stavy 3.603 | zisk stavů nad náhodnými +0.660 | slovník 0.40, čistý text 3.08 | rennen lise usen denne dese uege isen aides stat inde unde dene esen dene unde uden unses 
+   kontrola prošla: zasazený klíč se vrací
+
+== rukopis
+   mhg        jeden klíč 3.285 | klíče po stavech 3.098 | náhodné stavy 3.232 | zisk stavů nad náhodnými +0.133 | slovník 0.44 | uuen uiere lere uure uuers enge uuer eren uuude sundin nuue uuern dern uuer sere sien dien

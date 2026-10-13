@@ -1,0 +1,8 @@
+ruka 23: 250 řádků, 2443 kusů, 11965 znaků; 64 stavů; jazyky ['oldczech']; žíhání 1 x 2000000 (přírůstkové skóre), nula 1x náhodné stavy; místo ve slově False, sloučené znaky False
+
+== kontrola: jazyk pod klíčem závislým na stavu
+   oldczech   jeden klíč 3.728 | klíče po stavech 3.133 | náhodné stavy 3.389 | zisk stavů nad náhodnými +0.257 | slovník 0.41, čistý text 3.26 | uidi ueci ieho sene satec steti usne neuis suies ieste ester iesce ieii uesne usie uiec ci
+   kontrola prošla: zasazený klíč se vrací
+
+== rukopis
+   oldczech   jeden klíč 3.073 | klíče po stavech 2.981 | náhodné stavy 3.045 | zisk stavů nad náhodnými +0.064 | slovník 0.52 | siii iiii uiii siesti neni stoii nemni iies siii ieii uiiii ieii neste iiii ieho steci iit

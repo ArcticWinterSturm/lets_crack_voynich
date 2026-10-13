@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 14:25. V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
+Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 13:40 (běží první vlna). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
 ## 1. Co lamač je
 
@@ -132,7 +132,7 @@ Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč 
 
 **Otevřené**
 
-- Doba hlavního běhu: volný klíč je pomalejší než noc; změřím na testu a napíšu sem.
+- Doba hlavního běhu: VPS 720 tahů/s na kontrole (4 000 znaků), rukopis (12 000 znaků) pomaleji; milion tahů × osm fází, odhad do večera.
 - Notebook: jaké prostředí (uv, `data/period`); stejný strom přes Syncthing, nebo kopie.
 
 ## 10. Co z noci platí (alternativa `e e`)
@@ -141,4 +141,6 @@ Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč 
 
 ## 11. Stav kódu
 
-`scripts/state_sudoku.py` a `scripts/state_sudoku_fast.py` jsou v commitnutém stavu (lavice jako `e e`, jedno písmeno na znak, klíče nevypisují, nula jednou). Volný počet písmen, lavice jako znak, třídy písmen, slovník ve skóre, výpis klíčů, nula třikrát, kolové stupně, úlohy s checkpointem a pokračováním: nenapsané. Nic neběží. Schémata kreslí `scripts/lamac_design_figures.py`.
+`scripts/lamac.py` (13. 10. 13:30) umí: lavice a rodina `a` jako znaky (`--bench sign`, `ee` alternativa), stavy 64 / 144 / místo ve slově, políčko 0 až 3 písmena, cena za popis klíče a za políčko lišící se od společného klíče znaku, omezení per stav, skóre bity na znak s cenou za vyhozený znak, nula třikrát, kontrola se zasazeným klíčem (základ + 40 % políček jinak, čtyři dvojice písmen jako jeden znak), výpis klíčů všech stavů a tří rozluštěných řádků, checkpoint s pokračováním (`--checkpoint`), stavový soubor pro `watch` (`data/lamac_status/`). Co se při ladění ukázalo: bez cen za klíč najde lamač klíče s **lepšími** bity než čistý text a špatné (zasazená políčka 7 až 26 %); s cenami kontrola projde na bity a zisk, políčka přesně nevrátí (tři až osm výskytů na políčko), takže měřítkem je zisk nad náhodnými stavy, ne políčka.
+
+Nenapsané: třídy písmen, slovník ve skóre, kolové stupně, primitivní pravidla, směs jazyků. Běží první vlna (kapitola 9). Schémata kreslí `scripts/lamac_design_figures.py`.

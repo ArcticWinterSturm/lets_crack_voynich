@@ -1,0 +1,8 @@
+ruka 23: 250 řádků, 2443 kusů, 11965 znaků; 64 stavů; jazyky ['frm']; žíhání 1 x 2000000 (přírůstkové skóre), nula 1x náhodné stavy; místo ve slově False, sloučené znaky False
+
+== kontrola: jazyk pod klíčem závislým na stavu
+   frm        jeden klíč 5.063 | klíče po stavech 3.026 | náhodné stavy 4.526 | zisk stavů nad náhodnými +1.500 | slovník 0.65, čistý text 3.02 | soleil toutes teste uous espous lors conuient auoir ment meilleur fueille meilleur soit tr
+   kontrola prošla: zasazený klíč se vrací
+
+== rukopis
+   frm        jeden klíč 3.057 | klíče po stavech 3.090 | náhodné stavy 3.144 | zisk stavů nad náhodnými +0.055 | slovník 0.33 | queue estre ssiiiie siii soit sois trente auoit iiii triee soir sens aise oist tour rent u

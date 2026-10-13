@@ -1,0 +1,605 @@
+"""
+The breaker of 13 Oct 2026 (remotefox/lamac_design.md): a free key sign -> 0 to 3 letters for every state of the
+device, one language score, against random states, with a control and a checkpoint.
+
+Question  Is the text a language written by a substitution whose key depends on the state of the device?
+Signs     Every glyph of lines.GLYPHS is a sign; the benches ch sh ckh cth cph cfh and the family of a (ain aiin
+          air aiir al ar am an, every shape its own sign, never merged) are signs of their own (--bench sign, the
+          main reading); --bench ee reads the benches as runs of e (the alternative). Runs of i are one sign.
+State     states64:  class of the word (E, EA, A, N by quarter_walk.klass) x half of the line x last glyph of the
+                     word before (y n r l o d s, other, none at the line start)
+          states144: the same with the quarter of the line instead of the half
+          position:  states64 x part of the word (start, core, ending of word_parts), every part its own key
+Key       one table per state, sign -> string of letters: 0 letters (the sign is a setting, carries nothing),
+          1 letter, and for the benches and the family of a up to 3 letters. Within a state no two signs give the
+          same string, a letter is the whole output of at most two signs, and at most a quarter of the signs of
+          the state give nothing: without this the search collapses on the commonest trigrams of the language
+          (`estes entre teste`) and the control does not come back. And a price for describing the key (MDL): a
+          cell of one letter is free, every letter beyond the first and every dropped sign costs log2(letters)
+          bits once per cell, so that a frequent sign can earn a second letter by its occurrences and a rare
+          one stays at one letter; without it the breaker found keys scoring below the plain text and wrong.
+          And a price for a state's cell that differs from the commonest string of that sign across states
+          (half a letter), so that the states differ only where their occurrences pay for it: with three to
+          eight occurrences per cell nothing else keeps 64 free keys from fitting noise.
+Score     bits per SIGN of the decoded text under the trigrams of a language (scripts/language_model), lines
+          whole, words joined: the bits of all letters a sign gives, so that two letters cost what two letters
+          cost; a sign that gives no letter costs the bits of a letter without context (the unigram entropy of the
+          language), so that dropping a sign pays as a letter nothing predicts. Per letter the breaker cheated
+          (dropped nearly everything and kept `se`, `et`). Annealing over the cells of all states, MOVES moves,
+          only the letters a move touches are re-scored.
+Compared  (1) one key for all states; (2) the keys by state; (3) the keys by a random partition into states of
+          the same sizes, DRAWS draws; (4) the lexicon share after the best keys. Gain = (3) - (2).
+Control   held-out text of the language with four frequent bigrams written as single signs, cut into fake words,
+          states by the same rule, one base key and in every state 40 % of the cells changed at random; the
+          breaker passes when it comes back within 0.25 bits per sign of the plain text AND its gain over random
+          states is at least 0.1 bits (the planted key differs between states in 40 % of the cells only, so its
+          gain is smaller than a fully random key per state would give), else the run says NEPROŠLA. The share of planted cells given back is
+          printed as information: with a few occurrences per cell it cannot be high.
+Output    the four numbers, the key of every state (signs -> letters, states in order of size), three decoded
+          lines, one key of a null draw, index of coincidence of the decoded text.
+Status    data/lamac_status/<job>.txt every 30 s: phase, move, moves per second, time left, current and best
+          bits; `watch cat data/lamac_status/*.txt` shows every machine (the folder is synced).
+Checkpoint  --checkpoint data/checkpoints/<job>.json, written every five minutes: finished phases with their
+          numbers, the running phase with move, keys and random state. A run started again with the same checkpoint
+          continues; a finished job is skipped. Never run one job on two machines at once.
+
+Run from data/:
+PYTHONPATH=../scripts uv run --project .. python ../scripts/lamac.py --variant states64 --lang ofr --checkpoint checkpoints/states64_ofr.json > lamac_states64_ofr_run.txt
+Smoke test: --sample 30 --moves 150000 --draws 1
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+import json
+import math
+import time
+import random
+import argparse
+from pathlib import Path
+from collections import Counter
+from collections import defaultdict
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lines import GLYPHS  # noqa: E402
+from word_parts import parts  # noqa: E402
+from label_pages import read as read_pages  # noqa: E402
+from quarter_walk import klass  # noqa: E402
+from language_model import ioc  # noqa: E402
+from language_model import Language  # noqa: E402
+
+SIGNS = re.compile(r"ai*[nrlm]|c[ktpf]h|ch|sh|i+|.")
+BENCHES = {"ch", "sh", "ckh", "cth", "cph", "cfh"}
+BENCH_GALLOWS = {"ckh": "k", "cth": "t", "cph": "p", "cfh": "f"}
+PREV = {"y", "n", "r", "l", "o", "d", "s"}
+VOWELS = set("aeiou")
+CHECKPOINT_SECONDS = 300
+STATUS_SECONDS = 30
+
+
+def main() -> None:
+    args = parse_args()
+    rng = random.Random(11)
+    lines = lines_of(args.hand)
+    rng.shuffle(lines)
+    lines = lines[:args.sample]
+    items, n_states = prepare(lines, args.variant, args.bench)
+    big = {x for row in items for _, xs in row for x in xs if is_big(x)}
+    n_signs = sum(len(xs) for row in items for _, xs in row)
+    print(f"ruka {args.hand}: {len(lines)} řádků, {sum(len(r) for r in items)} kusů, {n_signs} znaků; {n_states} stavů; varianta {args.variant}, lavice {args.bench}; jazyk {args.lang}; žíhání {args.restarts} x {args.moves}, nula {args.draws}x náhodné stavy")
+    sys.stdout.flush()
+    lang = Language(args.lang, "medieval")
+    drop_cost = unigram_entropy(lang)
+    job = Job(args, lang, drop_cost)
+
+    print(f"\n== kontrola: jazyk pod klíčem závislým na stavu, čtyři dvojice písmen jako jeden znak (vyhozený znak stojí {drop_cost:.2f} bitu)")
+    enc, n_st, big_c, control_bits, planted = control_items(lang, args.variant, random.Random(5))
+    bs, ks, gain = job.report("kontrola", enc, n_st, big_c, control_bits, draws=args.control_draws)
+    right = planted_share(planted, ks, enc)
+    ok = bs <= control_bits + 0.25 and gain >= 0.1
+    print(f"   zasazených políček správně {right:.0%}")
+    print("   kontrola " + ("prošla: zasazený klíč se vrací" if ok else "NEPROŠLA: zasazený klíč se nevrací, čísla rukopisu níž nejsou důvěryhodná"))
+    sys.stdout.flush()
+
+    print("\n== rukopis")
+    job.report("rukopis", items, n_states, big, None, lines, draws=args.draws)
+    job.finish()
+
+
+def unigram_entropy(lang: Language) -> float:
+    total = sum(lang.uni.values())
+    return -sum(n / total * math.log2(n / total) for n in lang.uni.values())
+
+
+def planted_share(planted: list[dict], keys: list[dict], enc: list) -> float:
+    """How many sign occurrences of the control get back the letters they were planted with."""
+    right = total = 0
+    for row in enc:
+        for s, signs in row:
+            for x in signs:
+                total += 1
+                right += keys[s].get(x) == planted[s][x]
+    return right / total if total else 0.0
+
+
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--variant", choices=("states64", "states144", "position"), default="states64")
+    p.add_argument("--lang", default="ofr")
+    p.add_argument("--bench", choices=("sign", "ee"), default="sign")
+    p.add_argument("--hand", default="23")
+    p.add_argument("--sample", type=int, default=250)
+    p.add_argument("--moves", type=int, default=1000000)
+    p.add_argument("--restarts", type=int, default=1)
+    p.add_argument("--draws", type=int, default=3)
+    p.add_argument("--control-draws", type=int, default=1)
+    p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
+    p.add_argument("--checkpoint", type=Path, default=None)
+    return p.parse_args()
+
+
+def lines_of(hand: str) -> list[list[str]]:
+    out = []
+    for page in read_pages().values():
+        if page.name == "f57v" or page.hand not in set(hand):
+            continue
+        for line in page.lines:
+            if line.kind.startswith("P"):
+                words = ["".join(w) for w in line.words if "?" not in "".join(w) and GLYPHS.findall("".join(w))]
+                if len(words) >= 5:
+                    out.append(words)
+    return out
+
+
+def signs_of(word: str, bench: str) -> list[str]:
+    tokens = SIGNS.findall(word)
+    if bench == "sign":
+        return tokens
+
+    out = []
+    for g in tokens:
+        if g in ("ch", "sh"):
+            out += ["e", "e"]
+        elif g in BENCH_GALLOWS:
+            out += [BENCH_GALLOWS[g], "e", "e"]
+        else:
+            out.append(g)
+    return out
+
+
+def is_big(sign: str) -> bool:
+    return sign in BENCHES or (sign[0] == "a" and len(sign) > 1) or sign.startswith("S+")
+
+
+def state_of(word: str, place: int, n: int, prev: str | None, variant: str, bench: str) -> tuple:
+    last = "none" if prev is None else (prev if prev in PREV else "other")
+    bins = 4 if variant == "states144" else 2
+    return (klass(word, bench == "ee"), min(bins - 1, place * bins // n), last)
+
+
+def prepare(lines: list[list[str]], variant: str, bench: str) -> tuple[list, int]:
+    """Every word as (state number, signs); with position every part of the word is its own piece."""
+    items, states = [], {}
+    for words in lines:
+        prev, row = None, []
+        for i, w in enumerate(words):
+            st = state_of(w, i, len(words), prev, variant, bench)
+            if variant == "position":
+                g = GLYPHS.findall(w)
+                for pi, part in enumerate(parts(tuple(g))):
+                    if part != "-":
+                        key = (st, pi)
+                        states.setdefault(key, len(states))
+                        row.append((states[key], signs_of(part, bench)))
+            else:
+                states.setdefault(st, len(states))
+                row.append((states[st], signs_of(w, bench)))
+            prev = GLYPHS.findall(w)[-1]
+        items.append(row)
+    return items, len(states)
+
+
+def relabel_random(items: list, rng: random.Random) -> list:
+    labels = [s for row in items for s, _ in row]
+    rng.shuffle(labels)
+    out, k = [], 0
+    for row in items:
+        new = []
+        for _s, signs in row:
+            new.append((labels[k], signs))
+            k += 1
+        out.append(new)
+    return out
+
+
+def control_items(lang: Language, variant: str, rng: random.Random) -> tuple[list, int, set, float, list[dict]]:
+    """A held-out text of the language, four frequent bigrams as single signs, fake words, states by the same rule,
+    a random key per state; returns the enciphered items, the number of states, the big signs, the plain bits."""
+    plain = lang.control(6000, rng)
+    bigrams = Counter(zip(plain, plain[1:]))
+    digraphs = [a + b for (a, b), _ in bigrams.most_common(4)]
+    tokens, i = [], 0
+    while i < len(plain):
+        pair = plain[i] + plain[i + 1] if i + 1 < len(plain) else ""
+        if pair in digraphs:
+            tokens.append(pair)
+            i += 2
+        else:
+            tokens.append(plain[i])
+            i += 1
+    lines, i = [], 0
+    while i < len(tokens) - 10 and len(lines) < 120:
+        words = []
+        for _ in range(rng.randint(6, 10)):
+            n = rng.randint(3, 7)
+            if i + n > len(tokens):
+                break
+            words.append(tokens[i:i + n])
+            i += n
+        if len(words) >= 5:
+            lines.append(words)
+    bins = 4 if variant == "states144" else 2
+    items, states = [], {}
+    for words in lines:
+        prev, row = None, []
+        for j, w in enumerate(words):
+            st = ("abcde".find(w[0][0]) % 4, min(bins - 1, j * bins // len(words)), prev if prev in VOWELS else ("none" if prev is None else "other"))
+            if variant == "position" and len(w) >= 3:
+                pieces = [(st, 0, w[:1]), (st, 1, w[1:-1]), (st, 2, w[-1:])]
+            else:
+                pieces = [(st, 0, w)]
+            for key_state, pi, piece in pieces:
+                key = (key_state, pi)
+                states.setdefault(key, len(states))
+                row.append((states[key], piece))
+            prev = w[-1][-1]
+        items.append(row)
+    alphabet = sorted(set(tokens))
+    names = {t: (f"S+{k}" if len(t) == 2 else f"S{k}") for k, t in enumerate(alphabet)}
+    base = alphabet[:]
+    rng.shuffle(base)
+    keys = []
+    for _ in range(len(states)):
+        own = base[:]
+        for _k in range(int(0.4 * len(own))):
+            i, j = rng.randrange(len(own)), rng.randrange(len(own))
+            own[i], own[j] = own[j], own[i]
+        keys.append({t: names[u] for t, u in zip(alphabet, own)})
+    enc = [[(s, [keys[s][t] for t in w]) for s, w in row] for row in items]
+    big = {n for n in names.values() if n.startswith("S+")}
+    planted = [{sign: token for token, sign in key.items()} for key in keys]
+    n_tokens = sum(len(w) for row in lines for w in row)
+    n_letters = sum(len(t) for row in lines for w in row for t in w)
+    bits_per_token = lang.bits(plain[:n_letters]) * n_letters / n_tokens
+    return enc, len(states), big, bits_per_token, planted
+
+
+class Scorer:
+    """The decoded text as one string per sign occurrence, scored by trigrams; a change of some occurrences is
+    scored only on the letters it touches: their own letters and the two letters after each of them."""
+
+    def __init__(self, items: list, lang: Language, drop_cost: float):
+        self.lang = lang
+        self.drop_cost = drop_cost
+        self.signs: list[str] = []
+        self.states: list[int] = []
+        self.row_of: list[int] = []
+        for r, row in enumerate(items):
+            for s, xs in row:
+                for x in xs:
+                    self.signs.append(x)
+                    self.states.append(s)
+                    self.row_of.append(r)
+        self.n = len(self.signs)
+        self.where: dict = defaultdict(list)
+        for i, (s, x) in enumerate(zip(self.states, self.signs)):
+            self.where[(s, x)].append(i)
+        self.cache: dict = {}
+        self.letters = [c for c, n in lang.uni.most_common() if n >= lang.n_uni * 0.002]
+        self.weights = [lang.uni[c] for c in self.letters]
+        self.cell_unit = math.log2(len(self.letters))
+        self.out: list[str] = [""] * self.n
+        self.total_bits = 0.0
+
+    def logp(self, a, b, c) -> float:
+        key = (a, b, c)
+        v = self.cache.get(key)
+        if v is None:
+            v = -math.log2(self.lang.prob(a, b, c))
+            self.cache[key] = v
+        return v
+
+    def cell_cost(self, string: str) -> float:
+        return self.cell_unit * (1 if not string else len(string) - 1)
+
+    def tie_cost(self, sign: str) -> float:
+        """Half a letter for every state whose cell of the sign differs from the commonest string of the sign."""
+        counts = self.strings[sign]
+        return 0.5 * self.cell_unit * (sum(counts.values()) - max(counts.values()))
+
+    def set_keys(self, keys: list[dict]) -> None:
+        self.out = [keys[s][x] for s, x in zip(self.states, self.signs)]
+        self.cells = sorted({(s, x) for s, x in zip(self.states, self.signs)})
+        self.strings: dict = defaultdict(Counter)
+        for s, x in self.cells:
+            self.strings[x][keys[s][x]] += 1
+        self.total_bits = (sum(self.term(i, k) for i in range(self.n) for k in range(len(self.out[i])))
+                           + self.drop_cost * sum(1 for o in self.out if not o)
+                           + sum(self.cell_cost(keys[s][x]) for s, x in self.cells)
+                           + sum(self.tie_cost(x) for x in self.strings))
+
+    def score(self) -> float:
+        return self.total_bits / self.n
+
+    def before(self, i: int, k: int) -> tuple:
+        """The two letters before letter k of occurrence i (None where the text begins)."""
+        got: list = []
+        piece = self.out[i][:k]
+        j = i
+        while len(got) < 2:
+            for c in reversed(piece):
+                got.append(c)
+                if len(got) == 2:
+                    break
+            j -= 1
+            if j < 0 or len(got) == 2:
+                break
+            piece = self.out[j]
+        while len(got) < 2:
+            got.append(None)
+        return got[1], got[0]
+
+    def term(self, i: int, k: int) -> float:
+        a, b = self.before(i, k)
+        return self.logp(a, b, self.out[i][k])
+
+    def after(self, i: int, count: int = 2) -> list[tuple[int, int]]:
+        """The first `count` letter positions after occurrence i."""
+        got, j = [], i + 1
+        while len(got) < count and j < self.n:
+            for k in range(len(self.out[j])):
+                got.append((j, k))
+                if len(got) == count:
+                    break
+            j += 1
+        return got
+
+    def touched(self, occurrences: list[int]) -> set:
+        positions = set()
+        for i in occurrences:
+            positions.update((i, k) for k in range(len(self.out[i])))
+            positions.update(self.after(i))
+        return positions
+
+    def try_changes(self, changes: list[tuple[str, list[int], str, str]]) -> tuple[float, list[tuple[int, str]], float]:
+        """The change of the score when every occurrence of each group (of one sign) gives its new string instead
+        of the old; what to undo. The counts of strings per sign are updated and must be rolled back on undo."""
+        occurrences = [i for _, group, _, _ in changes for i in group]
+        old_positions = self.touched(occurrences)
+        old_bits = sum(self.term(i, k) for i, k in old_positions)
+        undo = [(i, self.out[i]) for i in occurrences]
+        old_drops = sum(1 for _, s in undo if not s)
+        ties_before = sum(self.tie_cost(x) for x, _, _, _ in changes)
+        for x, group, old, new in changes:
+            for i in group:
+                self.out[i] = new
+            self.strings[x][old] -= 1
+            self.strings[x][new] += 1
+        ties_after = sum(self.tie_cost(x) for x, _, _, _ in changes)
+        new_positions = self.touched(occurrences)
+        new_bits = sum(self.term(i, k) for i, k in new_positions)
+        new_drops = sum(len(group) for _, group, _, new in changes if not new)
+        cells = sum(self.cell_cost(new) - self.cell_cost(old) for _, _, old, new in changes)
+        bits = self.total_bits - old_bits + new_bits + self.drop_cost * (new_drops - old_drops) + cells + ties_after - ties_before
+        self.pending = changes
+        return (bits - self.total_bits) / self.n, undo, bits
+
+    def undo_all(self, undo: list[tuple[int, str]]) -> None:
+        for i, s in undo:
+            self.out[i] = s
+        for x, _, old, new in self.pending:
+            self.strings[x][new] -= 1
+            self.strings[x][old] += 1
+
+    def decoded_rows(self, rows: list[int]) -> list[str]:
+        text = defaultdict(list)
+        for i, o in enumerate(self.out):
+            if self.row_of[i] in rows:
+                text[self.row_of[i]].append(o)
+        return ["".join(text[r]) for r in rows]
+
+    def stream(self) -> list[str]:
+        return [c for o in self.out for c in o]
+
+
+class Job:
+    """The phases of one run with a checkpoint: every finished phase keeps its numbers, the running one its move."""
+
+    def __init__(self, args: argparse.Namespace, lang: Language, drop_cost: float):
+        self.args = args
+        self.lang = lang
+        self.drop_cost = drop_cost
+        self.path = args.checkpoint
+        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee")
+        self.started = time.time()
+        self.status_at = 0.0
+        self.phases = [f"kontrola:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.control_draws)))] + [f"rukopis:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.draws)))]
+        self.state: dict = {"done": {}, "phase": None}
+        if self.path and self.path.exists():
+            self.state = json.loads(self.path.read_text())
+            if self.state.get("finished"):
+                print("   checkpoint říká hotovo, nic se nepočítá")
+                sys.exit(0)
+            print(f"   checkpoint: hotové fáze {sorted(self.state['done'])}, rozdělaná {self.state.get('phase')}")
+        self.saved_at = time.time()
+
+    def status(self, phase: str, move: int, cur: float, best: float, phase_started: float, moves_done: int) -> None:
+        """A short state of the job for `watch`, in data/lamac_status/<job>.txt."""
+        now = time.time()
+        if now - self.status_at < STATUS_SECONDS:
+            return
+        self.status_at = now
+        speed = moves_done / max(1e-9, now - phase_started)
+        left = (self.args.moves - move) / max(1e-9, speed)
+        k = self.phases.index(phase) + 1 if phase in self.phases else 0
+        done = ", ".join(f"{p.split(':')[1]} {v['bits']:.3f}" for p, v in self.state["done"].items() if p.startswith(phase.split(":")[0]))
+        text = (f"{self.name}  fáze {k}/{len(self.phases)} {phase}  tah {move:,}/{self.args.moves:,} ({move / self.args.moves:.0%})  "
+                f"{speed:,.0f} tahů/s  zbývá {left / 60:.0f} min  bity {cur:.3f} (nejlepší {best:.3f})  "
+                f"běží {(now - self.started) / 60:.0f} min  {time.strftime('%H:%M:%S')}\n  hotové: {done or '-'}\n")
+        self.args.status_dir.mkdir(parents=True, exist_ok=True)
+        (self.args.status_dir / f"{self.name}.txt").write_text(text)
+
+    def save(self, running: dict | None = None) -> None:
+        if not self.path:
+            return
+        self.state["phase"] = running
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = self.path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(self.state))
+        tmp.replace(self.path)
+        self.saved_at = time.time()
+
+    def finish(self) -> None:
+        self.state["finished"] = True
+        self.save(None)
+
+    def anneal(self, name: str, items: list, n_states: int, big: set) -> tuple[float, list[dict], Scorer]:
+        """One annealing, resumed from the checkpoint when it is the running phase; its numbers kept when done."""
+        sc = Scorer(items, self.lang, self.drop_cost)
+        signs_in = defaultdict(set)
+        for s, x in zip(sc.states, sc.signs):
+            signs_in[s].add(x)
+        all_signs = sorted(set(sc.signs))
+        rng = random.Random(name)
+        running = self.state.get("phase")
+        if name in self.state["done"]:
+            keys = [dict(k) for k in self.state["done"][name]["keys"]]
+            sc.set_keys(keys)
+            return self.state["done"][name]["bits"], keys, sc
+        if running and running["name"] == name:
+            keys = [dict(k) for k in running["keys"]]
+            start = running["move"]
+            rng.setstate(json_to_rng(running["rng"]))
+            best_bits, best_keys = running["best_bits"], [dict(k) for k in running["best_keys"]]
+            print(f"   {name}: pokračuju od tahu {start}")
+        else:
+            keys = [{x: rng.choices(sc.letters, sc.weights)[0] for x in all_signs} for _ in range(n_states)]
+            start, best_bits, best_keys = 0, math.inf, None
+        sc.set_keys(keys)
+        cur = sc.score()
+        moves = self.args.moves
+        phase_started = time.time()
+        for m in range(start, moves):
+            if m % 2000 == 0:
+                self.status(name, m, cur, best_bits, phase_started, m - start)
+            t = 0.08 * (1 - m / moves) + 0.001
+            s = rng.randrange(n_states)
+            if not signs_in[s]:
+                continue
+            x = rng.choice(tuple(signs_in[s]))
+            if rng.random() < 0.4 and len(signs_in[s]) > 1:
+                x2 = rng.choice(tuple(signs_in[s]))
+                a, b = keys[s][x], keys[s][x2]
+                if x2 == x or a == b or len(a) > (3 if x2 in big else 1) or len(b) > (3 if x in big else 1):
+                    continue
+                changes = [(x, b), (x2, a)]
+            else:
+                new = self.proposal(keys[s][x], x in big, sc, rng, keys[s], all_signs)
+                if new is None or not allowed(new, x, keys[s], signs_in[s]):
+                    continue
+                changes = [(x, new)]
+            d, undo, bits = sc.try_changes([(y, sc.where[(s, y)], keys[s][y], new) for y, new in changes])
+            touched = sum(len(sc.where[(s, y)]) for y, _ in changes)
+            if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * max(1, touched))):
+                for y, new in changes:
+                    keys[s][y] = new
+                sc.total_bits = bits
+                cur = sc.score()
+                if cur < best_bits - 0.001:
+                    best_bits, best_keys = cur, [dict(k) for k in keys]
+            else:
+                sc.undo_all(undo)
+            if self.path and time.time() - self.saved_at > CHECKPOINT_SECONDS:
+                self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "best_bits": best_bits, "best_keys": best_keys or keys})
+        if best_keys is None or cur <= best_bits:
+            best_bits, best_keys = cur, [dict(k) for k in keys]
+        sc.set_keys(best_keys)
+        self.state["done"][name] = {"bits": best_bits, "keys": best_keys}
+        self.save(None)
+        return best_bits, best_keys, sc
+
+    @staticmethod
+    def proposal(current: str, big: bool, sc: Scorer, rng: random.Random, key: dict, all_signs: list[str]) -> str | None:
+        """A new string for one cell: one letter changed, a letter added or taken away, dropped or brought back."""
+        max_len = 3 if big else 1
+        r = rng.random()
+        if r < 0.5 and current:
+            k = rng.randrange(len(current))
+            new = current[:k] + rng.choices(sc.letters, sc.weights)[0] + current[k + 1:]
+        elif r < 0.75:
+            if current and (len(current) == max_len or rng.random() < 0.5):
+                new = current[:-1]
+            else:
+                new = current + rng.choices(sc.letters, sc.weights)[0]
+        else:
+            new = "" if current else rng.choices(sc.letters, sc.weights)[0]
+        if new == current or len(new) > max_len:
+            return None
+        return new
+
+    def report(self, label: str, items: list, n_states: int, big: set, plain_bits: float | None, lines: list | None = None, draws: int = 1) -> tuple[float, list[dict], float]:
+        single = [[(0, xs) for _, xs in row] for row in items]
+        b1, _k1, _ = self.anneal(f"{label}:single", single, 1, big)
+        bs, ks, sc = self.anneal(f"{label}:states", items, n_states, big)
+        decoded = sc.decoded_rows([0, 1, 2])
+        pieces, share = self.lang.segment(sc.stream(), min_len=5)
+        words = " ".join(p for p in pieces if len(p) >= 5 and p in self.lang.lexicon)[:120]
+        nulls, null_keys = [], None
+        for k in range(draws):
+            nb, nk, _ = self.anneal(f"{label}:null{k}", relabel_random(items, random.Random(1000 + k)), n_states, big)
+            nulls.append(nb)
+            null_keys = null_keys or nk
+        m = sum(nulls) / len(nulls)
+        spread = (max(nulls) - min(nulls)) if len(nulls) > 1 else 0.0
+        extra = f", čistý text {plain_bits:.2f} na znak" if plain_bits is not None else ""
+        print(f"   {self.args.lang:<10} jeden klíč {b1:.3f} | klíče po stavech {bs:.3f} | náhodné stavy {m:.3f} (rozpětí {spread:.3f}) | zisk stavů nad náhodnými {m - bs:+.3f} | slovník {share:.2f}{extra} | ioc {ioc(sc.stream()):.4f} | {words}")
+        print_keys("klíče po stavech", ks, sc, n_states)
+        if null_keys:
+            print_keys("klíč jedné nuly (jen volnost)", null_keys, sc, n_states, limit=3)
+        if lines:
+            for words_in, text in zip(lines[:3], decoded):
+                print(f"      {' '.join(words_in)}")
+                print(f"      → {text}")
+        sys.stdout.flush()
+        return bs, ks, m - bs
+
+
+def allowed(new: str, sign: str, key: dict, signs: set) -> bool:
+    """The constraints of one state: distinct strings, a letter whole for at most two signs, at most a quarter dropped."""
+    if not new:
+        return sum(1 for y in signs if not key[y] and y != sign) + 1 <= max(1, len(signs) // 4)
+    same = sum(1 for y in signs if y != sign and key[y] == new)
+    return same == 0 if len(new) > 1 else same < 2
+
+
+def print_keys(title: str, keys: list[dict], sc: Scorer, n_states: int, limit: int = 1000) -> None:
+    sizes = Counter(sc.states)
+    print(f"   {title}:")
+    for s, n in sizes.most_common(limit):
+        cells = " ".join(f"{x}→{keys[s][x] or '∅'}" for x in sorted(keys[s]) if (s, x) in sc.where)
+        print(f"      stav {s:>3} ({n:>5} znaků): {cells}")
+
+
+def rng_to_json(rng: random.Random) -> list:
+    version, state, gauss = rng.getstate()
+    return [version, list(state), gauss]
+
+
+def json_to_rng(saved: list) -> tuple:
+    version, state, gauss = saved
+    return version, tuple(state), gauss
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,8 @@
+ruka 23: 250 řádků, 2443 kusů, 11965 znaků; 64 stavů; jazyky ['ofr']; žíhání 1 x 2000000 (přírůstkové skóre), nula 1x náhodné stavy; místo ve slově False, sloučené znaky False
+
+== kontrola: jazyk pod klíčem závislým na stavu
+   ofr        jeden klíč 3.848 | klíče po stavech 2.964 | náhodné stavy 3.495 | zisk stavů nad náhodnými +0.531 | slovník 0.34, čistý text 3.02 | tels soie tres disent uenes ares trente sore quierent tant prie uile ueni rent seur leuer 
+   kontrola prošla: zasazený klíč se vrací
+
+== rukopis
+   ofr        jeden klíč 3.111 | klíče po stavech 3.033 | náhodné stavy 3.154 | zisk stavů nad náhodnými +0.122 | slovník 0.22 | ichis assis trai erent eres serre teres entr parti certes chis sent chies lors soit arde e

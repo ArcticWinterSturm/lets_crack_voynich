@@ -1,0 +1,8 @@
+ruka 23: 250 řádků, 5595 kusů, 10203 znaků; 248 stavů; jazyky ['ofr']; žíhání 1 x 2000000 (přírůstkové skóre), nula 1x náhodné stavy; místo ve slově True, sloučené znaky True
+
+== kontrola: jazyk pod klíčem závislým na stavu
+   ofr        jeden klíč 3.846 | klíče po stavech 2.959 | náhodné stavy 3.489 | zisk stavů nad náhodnými +0.530 | slovník 0.34, čistý text 3.02 | tres tels assise aient leuent tens tint tere ares trente uous rois quierent tant pris tien
+   kontrola prošla: zasazený klíč se vrací
+
+== rukopis
+   ofr        jeden klíč 3.260 | klíče po stavech 2.932 | náhodné stavy 3.173 | zisk stavů nad náhodnými +0.241 | slovník 0.23 | siens sire tente tiens entre entr senee teres senes issi iere sires erent tant eres estre 
