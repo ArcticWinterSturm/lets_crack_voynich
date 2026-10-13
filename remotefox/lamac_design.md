@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 19:40 (I115 zapsáno; fronty běží). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
+Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 20:05 (I115 zapsáno; fronty běží). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
 ## 1. Co lamač je
 
@@ -87,6 +87,14 @@ Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sob
 **Hypotéza RemoteFox, 13. 10. večer: řetěz přes tři prstence.** Řada (kolo 2, zvenku druhé) je otevřená strana, latinka: proto na ní stojí i znaky, které kniha nikdy nepíše (`v`, 169v, 170, 171, 172; ty voynichština smaže), a proto je tam čtyřikrát, aby byla po ruce dokola. Šifrování: písmeno se najde v řadě, natočením a transpozicí se přenese na kolo 4 (jiné písmeno), a odtud se převede na slovo voynichštiny na prstenci 1 nebo 3. Během řádku se kolem možná netočí, jen se obchází dokola; točí se na začátku řádku (nastavení klíče), nebo na stránku. Dvanácté místo řady je možná `s` (pochybné `r`), `v` je pak písmeno.
 
 Co z toho běží: otočení per řádek s obcházením (`kolo: --state line --step 1`, a krok 0 a hledaný), dvanácté místo jako `s` (`--row12 s`), kolo jako tabulka pravidel po úhlu (`wheel_table_rules.py`, osm hypotéz: který prstenec, i střídavě). Co padá počítáním a neběží: čtení kola 4 pod otočeným místem (9 až 15 různých výstupů na natočení, kontrola složeného lamače `lamac_slozeny.py` má 81 % písmen bez položky) a převod na slovo z prstence 1 nebo 3 (60 slov kola proti 7 000 typům slov knihy; buď je kolo jen návod a tabulka slov jinde, nebo slovo nevzniká z kola). Co by řetěz zachránilo, je jiné čtení kola 4 než po úhlu (po místech: kolo 4 má 28 značek a 5 slov, ne 17) a tabulka slov mimo kolo; to je k rozhodnutí na skenu, ne v lamači.
+
+**Postup RemoteFox, 13. 10. pozdě večer, a co na něj říká počítání.** Nastavit kolo (snad opsat jako první znak), písmeno latinky → znak řady, najít ho na kole 2; (a) opsat, co je pod ním na kole 4, nebo (b) najít tentýž znak na kole 4 a opsat, co je nad ním na prstenci 3 (u slova půlku); další písmeno v dalším kvadrantu; na novém řádku otočit kolo o jedno doprava (proto se první písmena nemusí poznamenávat). `x` z třetího kruhu; role prstence 1 nevysvětlená.
+
+- (b) má stálou abecedu: 15 ze 17 znaků řady má dvojníka na kole 4 (169v a 172 ne), a nad dvojníky leží při natočeních 0 až 16 vždy 10 až 17 různých položek prstence 3 z 15 vstupů.
+- Výstup (b) jsou kusy prstence 3 (10 znaků, 20 slov na půlky): slova knihy z nich jdou beze zbytku poskládat ve 43,5 %, ale půlky dvaceti **náhodných slov knihy** stejných délek dají 27 až 74 %, medián 41,5 %. Slova knihy nejsou ze slov prstence 3 poskládaná o nic víc než z kterýchkoli dvaceti slov.
+- (a) zůstává u 8, 9, 2, 2 samostatných položek pod místy řady ve čtyřech čtvrtinách.
+
+Dešifrovač k (b) napsat jde (kus slova → položka 3 → dvojník na kole 4 → místo řady → písmeno, otočení per řádek), ale měřil by totéž, co by měřil s dvaceti libovolnými slovy; nestaví se, dokud RemoteFox neřekne.
 
 **Otevřené**
 
