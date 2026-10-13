@@ -8,8 +8,8 @@ lamac.py: control passes within 0.25 bits of the plain text and gain >= 0.1; man
 twice the spread of the nulls is "nad nulou" (or ANO with a class null), below 0.05 or inside the spread is NE.
 
 Run from the repository root (the files are synced from every machine; the staging ones by lamac_pull.py):
-    uv run python scripts/lamac_prehled.py
-    watch -n 30 uv run python scripts/lamac_prehled.py
+    ~/voynich_venv/bin/python3 scripts/lamac_prehled.py   (a venv outside the synced tree; .venv in the tree is synced and gets broken)
+    watch -n 30 ~/voynich_venv/bin/python3 scripts/lamac_prehled.py
 """
 
 from __future__ import annotations
@@ -26,18 +26,28 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 HOST = re.compile(r"@(\S+)")
 PROGRESS = re.compile(r"(kontrola|rukopis) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,]+) tahů/s  zbývá (\S+( min)?)")
 PLAIN = re.compile(r"čistý text ([\d.]+) na znak")
+GAUGE = re.compile(r"dno ([\d.]+) ├.*?┤ ([\d.]+) náhodný klíč\s+teď ([\d.]+)\s+nejlepší ([\d.]+)")
+WIDTH = 22
 
 
 def main() -> None:
     args = parse_args()
     rows = [describe(path, args.stale) for path in sorted(DATA.glob("checkpoints/*.json"))]
-    rows.sort(key=lambda r: (r.order, r.name))
+    rows.sort(key=lambda r: (host_order(r.host), r.order, r.name))
     width = max(len(r.name) for r in rows) if rows else 20
     print(f"{time.strftime('%H:%M:%S')}  úloh {len(rows)}: běží {sum(r.order == 0 for r in rows)}, hotovo {sum(r.order == 2 for r in rows)}, ztichlo {sum(r.order == 1 for r in rows)}\n")
-    print(f"{'úloha':<{width}}  {'kde':<12} {'stav':<34} {'jeden':>5} {'stavy':>5} {'nuly':>17} {'zisk':>6}  verdikt")
+    print(f"{'úloha':<{width}}  {'kde':<12} {'stav':<34} {'bity: · jeden ● stavy/nejlepší ○ nuly/teď':<{WIDTH + 14}} {'jeden':>5} {'stavy':>5} {'nuly':>17} {'zisk':>6}  verdikt")
+    host = None
     for r in rows:
+        if r.host != host:
+            host = r.host
+            print(f"\n── {host} ──  běží {sum(1 for x in rows if x.host == host and x.order == 0)}, hotovo {sum(1 for x in rows if x.host == host and x.order == 2)}")
         nulls = " ".join(f"{b:.2f}" for b in r.nulls) or "-"
-        print(f"{r.name:<{width}}  {r.host:<12} {r.state:<34} {fmt(r.single):>5} {fmt(r.states):>5} {nulls:>17} {fmt(r.gain, '+'):>6}  {r.verdict}")
+        print(f"{r.name:<{width}}  {r.host:<12} {r.state:<34} {r.gauge:<{WIDTH + 14}} {fmt(r.single):>5} {fmt(r.states):>5} {nulls:>17} {fmt(r.gain, '+'):>6}  {r.verdict}")
+
+
+def host_order(host: str) -> tuple[int, str]:
+    return ({"vps": 0, "rpi5": 1, "rfoxstaging": 2}.get(host, 3), host)
 
 
 def parse_args() -> argparse.Namespace:
@@ -57,6 +67,7 @@ class Row:
     nulls: list[float] = field(default_factory=list)
     gain: float | None = None
     verdict: str = ""
+    gauge: str = ""
 
 
 def describe(checkpoint: Path, stale_minutes: int) -> Row:
@@ -83,7 +94,34 @@ def describe(checkpoint: Path, stale_minutes: int) -> Row:
     else:
         row.order, row.state = 1, f"ztichlo před {age:.0f} min" if age is not None else "bez stavu"
     row.gain, row.verdict = judge(row.name, control, manuscript, run_file_plain(row.name))
+    row.gauge = gauge_of(row, text)
     return row
+
+
+def gauge_of(row: Row, status_text: str) -> str:
+    """Running: the floor and the random key of the status with ● best and ○ now. Done: · one key, ● keys by
+    state and ○ every null on one axis from the lowest to the highest of them."""
+    if row.order == 0:
+        m = GAUGE.search(status_text)
+        if not m:
+            return ""
+        floor, start, now, best = (float(v) for v in m.groups())
+        return axis(floor, start, [(best, "●"), (now, "○")])
+    values = [(row.single, "·"), (row.states, "●")] + [(b, "○") for b in row.nulls]
+    values = [(v, mark) for v, mark in values if v is not None]
+    if len(values) < 2:
+        return ""
+    low, high = min(v for v, _ in values), max(v for v, _ in values)
+    return axis(low, high, values)
+
+
+def axis(low: float, high: float, marks: list[tuple[float, str]]) -> str:
+    span = max(0.05, high - low)
+    cells = [" "] * WIDTH
+    for value, mark in marks:
+        i = int(round((value - low) / span * (WIDTH - 1)))
+        cells[max(0, min(WIDTH - 1, i))] = mark
+    return f"{low:.2f} ├{''.join(cells).replace(' ', '─')}┤ {high:.2f}"
 
 
 def numbers(done: dict, part: str) -> tuple[float | None, float | None, list[float]]:
