@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 12:40. V každém oddílu nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané.
+Co o lamači (sudoku po stavech, [popis](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 12:50. V každém oddílu nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané.
 
 ## 1. Vstupy: co lamač dostane
 
@@ -69,7 +69,9 @@ RemoteFox: rozhodně zkoušet víc variant, kde se bere klíč a/nebo šifra. Za
 1. první stupeň je kolo, znak → znak: buď znak, který stojí naproti přes deváté místo čtvrtiny (páry `f57v_geometry_figure.PAIRS`), nebo znak na témž paprsku (úhel; paprsky středu a ruce postav, `f57v_virtual_wheel.on_ray`); stav říká, o kolik cvaknutí (0 až 16) je vnitřní kolo otočené;
 2. druhý stupeň je jeden volný klíč znak → písmena, společný všem stavům.
 
-Závislost na stavu nese kolo, ne 64 tabulek; hledá se jen otočení na stav a jeden klíč, prostor o řád menší, a je to přímější test kola. Stejný rám: nula (náhodná otočení), kontrola (jazyk zašifrovaný přes kolo). Varianty prvního stupně: naproti / paprsek / obojí; co se točí (vnitřní kolo, nebo řada); směr.
+Závislost na stavu nese kolo, ne 64 tabulek; hledá se jen otočení na stav a jeden klíč, prostor o řád menší, a je to přímější test kola. Stejný rám: nula (náhodná otočení), kontrola (jazyk zašifrovaný přes kolo).
+
+**Kde se na kole vstupuje a kde čte** (RemoteFox 13. 10.: obě varianty, vstup na kole 4, na kole 2, nebo někde mezi, a skákat přes to do dalších kruhů). První stupeň zkouší všechny dvojice **prstenec vstupu × prstenec výstupu**: vstupní znak se najde na prstenci 4 (17 znaků), na prstenci 2 (řada sedmnácti), nebo na prstencích 1 a 3 (tam jsou slova; zásah = položka, která znak obsahuje, s jejím úhlem); výstup se čte na jiném prstenci na témž paprsku, nebo naproti. **Když znak na zvoleném prstenci není, skáče se dál v daném pořadí** (třeba 2 → 1 → 3 → 4): něco matchne na kruhu 1, když nic nematchlo na kruhu 2. Když je výstupem položka prstence 1 nebo 3, je to celé slovo; jde dál do druhého stupně po svých znacích. Varianty prvního stupně tedy: vstupní prstenec a pořadí skoků × výstupní prstenec × naproti / paprsek × co se točí (vnitřní kolo, nebo řada) × směr. Každá kombinace jeden běh v tom samém rámu, výpis říká pro každý znak, na kterém prstenci se chytil.
 
 **Další stavy, nabízím k výběru** (každá je jeden další běh se stejným rámem):
 
