@@ -18,6 +18,7 @@ Run from the repository root (the files are synced from every machine; the stagi
 from __future__ import annotations
 
 import re
+import sys
 import json
 import time
 import argparse
@@ -26,6 +27,7 @@ from dataclasses import field
 from dataclasses import dataclass
 
 DATA = Path(__file__).resolve().parent.parent / "data"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 HOST = re.compile(r"@(\S+)")
 PROGRESS = re.compile(r"(kontrola|rukopis) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,]+) tahů/s  zbývá (\S+( min)?)")
 PLAIN = re.compile(r"čistý text ([\d.]+) na znak")
@@ -48,6 +50,24 @@ def main() -> None:
             print(f"\n── {host} ──  běží {sum(1 for x in rows if x.host == host and x.order == 0)}, hotovo {sum(1 for x in rows if x.host == host and x.order == 2)}")
         nulls = " ".join(f"{b:.2f}" for b in r.nulls) or "-"
         print(f"{r.name:<{width}}  {r.host:<12} {r.state:<34} {r.gauge:<{WIDTH + 14}} {fmt(r.single):>5} {fmt(r.states):>5} {nulls:>17} {fmt(r.gain, '+'):>6}  {r.verdict}")
+
+
+QUEUE_HOSTS = {"vps": "vps", "pi": "rpi5", "staging": "rfoxstaging"}
+
+
+def host_from_queues(name: str) -> str:
+    """The machine whose jobs file lists the job (for statuses written before the hostname was added)."""
+    import shlex
+    from lamac_queue import job_name
+    for key, host in QUEUE_HOSTS.items():
+        path = DATA / f"lamac_jobs_{key}.txt"
+        if not path.exists():
+            continue
+        for line in path.read_text().splitlines():
+            line = line.strip()
+            if line and not line.startswith("#") and job_name(shlex.split(line)) == name:
+                return host
+    return "?"
 
 
 def host_order(host: str) -> tuple[int, str]:
@@ -88,8 +108,9 @@ def describe(checkpoint: Path, stale_minutes: int) -> Row:
     status = DATA / "lamac_status" / f"{row.name}.txt"
     age = (time.time() - status.stat().st_mtime) / 60 if status.exists() else None
     text = status.read_text() if status.exists() else ""
-    host = HOST.search(text)
-    row.host = host.group(1) if host else "?"
+    moved = DATA / "lamac_status" / "hotovo" / f"{row.name}.txt"
+    host = HOST.search(text) or HOST.search(moved.read_text() if moved.exists() else "")
+    row.host = host.group(1) if host else host_from_queues(row.name)
     if saved.get("finished"):
         row.order, row.state = 2, "hotovo"
         if status.exists():
@@ -112,7 +133,8 @@ def gauge_of(row: Row, status_text: str) -> str:
     if row.order == 0:
         m = GAUGE.search(status_text)
         if not m:
-            return "POD DNEM, podezřelé" if "POD DNEM" in status_text else ""
+            under = re.search(r"teď ([\d.]+)\s+nejlepší ([\d.]+)\s+POD DNEM ([\d.]+)", status_text)
+            return f"pod dnem {under.group(3)}: teď {under.group(1)}, nejlepší {under.group(2)}" if under else ""
         floor, start, now, best = (float(v) for v in m.groups())
         return axis(floor, start, [(best, "●"), (now, "○")])
     values = [(row.single, "·"), (row.states, "●")] + [(b, "○") for b in row.nulls]
