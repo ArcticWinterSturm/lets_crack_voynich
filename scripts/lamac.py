@@ -546,7 +546,7 @@ class Job:
         label = {"single": "jeden klíč", "states": "klíče po stavech"}.get(sub, "nula " + sub[4:])
         head = (f"{self.name}  {part} {k}/{len(self.phases)} {label}  {move / self.args.moves:.0%}  {speed:,.0f} tahů/s  "
                 f"zbývá {left}  běží {(now - self.started) / 60:.0f} min  {time.strftime('%H:%M:%S')}")
-        gauge = self.gauge(cur, best, floor, start_bits)
+        gauge = self.gauge(cur, best, floor, start_bits, manuscript=part == "rukopis")
         done = [(p.split(":")[1], v["bits"]) for p, v in self.state["done"].items() if p.startswith(part + ":")]
         summary = " · ".join(f"{ {'single': 'jeden klíč', 'states': 'stavy'}.get(n, 'nula') } {b:.2f}" for n, b in done) or "–"
         verdict = self.verdict(part, done, floor)
@@ -557,7 +557,7 @@ class Job:
         (self.args.status_dir / f"{self.name}.txt").write_text(f"{head}\n{gauge}\nhotové fáze: {summary}{verdict}\n")
 
     @staticmethod
-    def gauge(cur: float, best: float, floor: float, start: float, width: int = 28) -> str:
+    def gauge(cur: float, best: float, floor: float, start: float, width: int = 28, manuscript: bool = False) -> str:
         best = min(best, cur)
         if best < floor - 0.05:
             return f"bity  teď {cur:.2f}  nejlepší {best:.2f}  POD DNEM {floor:.2f}: podezřelé, skóre se dá ošidit"
@@ -566,7 +566,8 @@ class Job:
         for value, mark in ((cur, "○"), (best, "●")):
             i = int(round((value - floor) / span * (width - 1)))
             cells[max(0, min(width - 1, i))] = mark
-        return f"bity  dno {floor:.2f} ├{''.join(cells).replace(' ', '─')}┤ {start:.2f} náhodný klíč    teď {cur:.2f}  nejlepší {best:.2f}  cíl ≤ {floor + 0.25:.2f}"
+        goal = f"cíl ≤ {floor + 0.25:.2f}" if manuscript is False else "u rukopisu bity samy nic neříkají, rozhodne zisk nad nulami"
+        return f"bity  dno {floor:.2f} ├{''.join(cells).replace(' ', '─')}┤ {start:.2f} náhodný klíč    teď {cur:.2f}  nejlepší {best:.2f}  {goal}"
 
     def verdict(self, part: str, done: list, floor: float) -> str:
         """What the finished phases say, in words: nothing yet, or the gain and a verdict."""

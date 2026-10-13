@@ -1,0 +1,5 @@
+# fronta Pi (3 místa, nice 19); runner: nice -n 19 ... lamac_queue.py --jobs lamac_jobs_pi.txt --slots 3
+--variant position --lang ofr --part rukopis
+--variant position --lang latin
+--variant position --lang ofr --cap 6 --freq-cost 0.3
+--variant position --lang ofr --part kontrola

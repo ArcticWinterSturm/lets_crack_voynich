@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 13:40 (běží první vlna). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
+Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 14:30 (fronty běží). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
 ## 1. Co lamač je
 
@@ -111,11 +111,12 @@ Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sob
 | 1 | totéž, čtvrtiny řádku | 250 řádků | 144 | totéž | 3 jazyky |
 | 1 | místo ve slově | 250 řádků | 248 | totéž | stará francouzština |
 | 1 | primitivní pravidla z párů na kole | řádky | pár, ±6 políček | pravidlo | hotovo: ne (I114) |
-| 2 | stav = stránka | 10–15 celých stránek | stránka | po stavech | 3 jazyky |
+| 1 | stav = stránka | 12 celých stránek | stránka | po stavech | 3 jazyky, ve frontě |
 | 2 | dvoustupňový přes kolo: naproti / paprsek / pravidlo × vstupní a výstupní prstenec (i per stav) | řádky + listy | otočení volné (17) nebo ze znaku; vstupní prstenec per stav | jeden klíč | po jedné kombinaci |
 | 2 | klíč do tříd písmen (samohláska / souhláska) | 250 řádků | 64 | třídy | 3 jazyky |
 | 3 | jen šev, jen třída, místo v řádku přímo | 250 řádků | 9 / 4 / 72 | po stavech | 1 jazyk |
-| 3 | část slova a časté slovo jako jednotka; homofony | 250 řádků | 64 | hrubší jednotka / obrácený směr | 1 jazyk |
+| 1 | homofony: až 6 znaků na písmeno, cena za četnosti písmen | 250 řádků | 64, místo ve slově | obrácený směr | 3 jazyky + ofr, ve frontě |
+| 3 | část slova a časté slovo jako jednotka | 250 řádků | 64 | hrubší jednotka | 1 jazyk |
 | 3 | jádro jako číslo | 250 řádků | | pořadí v abecedě, posun, index do řady | levné |
 
 Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč jedno písmeno na slovo bez stavu (I108), 64 stavů s lavicí `e e` (noc, I113).
@@ -125,6 +126,7 @@ Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč 
 **Dohodnuto** (RemoteFox 13. 10.)
 
 - **Stroje.** VPS kitakitsune na všech jádrech kromě posledních dvou: osm jader, tedy **šest procesů**. Zároveň Pi (tři procesy, `nice 19`) a případně notebook RemoteFox na některé běhy. Paměť na VPS je 4 GB v cgroupu a OOM už jednou při pěti procesech zabil jeho syncthing a irssi; šest procesů se vejde při 200 až 450 MB na proces (nuly jedou za sebou, ne naráz), před startem `free -m`, pod 1 GB rezervy jen pět.
+- **Fronta na stroj** (`scripts/lamac_queue.py`): seznam úloh v `data/lamac_jobs_<stroj>.txt`, runner drží N úloh naráz, hotové (checkpoint `finished`) přeskočí, nové řádky v souboru si vezme sám. Do fronty se dá všechno, co je napsané; RemoteFox 13. 10.: počítat všechno naráz, mez je jen RAM.
 - **Úloha = varianta × jazyk** (per jazyk je v pořádku). Každá úloha má vlastní výpis `data/state_sudoku_fast_<varianta>_<jazyk>_run.txt` a vlastní checkpoint `data/checkpoints/<varianta>_<jazyk>.json`: nejlepší klíče, číslo tahu, stav generátoru, hotové kusy (jeden klíč, klíče po stavech, kolikátá nula, kontrola).
 - **Pozastavit a pokračovat.** Běh se zabije podle PID (nikdy podle jména procesu); checkpoint se ukládá každých pár minut. Příští start téže úlohy na kterémkoli stroji pokračuje od checkpointu a hotové kusy neopakuje; hotová úloha má ve checkpointu značku `done` a přeskočí se. Checkpointy se synchronizují Syncthingem jako výpisy; jednu úlohu nikdy nespouštět na dvou strojích naráz (konflikt souboru). Úlohy strojům přiděluju jmenovitě při startu, žádné automatické braní z fronty.
 - `nohup` s PID souborem; běh se nesleduje, stav se čte, až se RemoteFox ozve. Před plným během krátký test (30 řádků, 150 000 tahů), že kontrola projde.
@@ -143,4 +145,4 @@ Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč 
 
 `scripts/lamac.py` (13. 10. 13:30) umí: lavice a rodina `a` jako znaky (`--bench sign`, `ee` alternativa), stavy 64 / 144 / místo ve slově, políčko 0 až 3 písmena, cena za popis klíče a za políčko lišící se od společného klíče znaku, omezení per stav, skóre bity na znak s cenou za vyhozený znak, nula třikrát, kontrola se zasazeným klíčem (základ + 40 % políček jinak, čtyři dvojice písmen jako jeden znak), výpis klíčů všech stavů a tří rozluštěných řádků, checkpoint s pokračováním (`--checkpoint`), stavový soubor pro `watch` (`data/lamac_status/`). Co se při ladění ukázalo: bez cen za klíč najde lamač klíče s **lepšími** bity než čistý text a špatné (zasazená políčka 7 až 26 %); s cenami kontrola projde na bity a zisk, políčka přesně nevrátí (tři až osm výskytů na políčko), takže měřítkem je zisk nad náhodnými stavy, ne políčka.
 
-Nenapsané: třídy písmen, slovník ve skóre, kolové stupně, směs jazyků. Primitivní pravidla hotová (`scripts/wheel_pair_rules.py`, I114: ne). Běží první vlna (kapitola 9). Schémata kreslí `scripts/lamac_design_figures.py`.
+Od 14:30 navíc: homofony (`--cap`, `--freq-cost`, kontrola se zasazenými homofony), stav = stránka (`--variant page`), fronta (`lamac_queue.py`), verdikt slovy ve stavu, 18 testů. Nenapsané: třídy písmen, slovník ve skóre, kolové stupně (píšou se), směs jazyků. Primitivní pravidla hotová (`scripts/wheel_pair_rules.py`, I114: ne). Běží první vlna (kapitola 9). Schémata kreslí `scripts/lamac_design_figures.py`.
