@@ -195,6 +195,7 @@ def describe(checkpoint: Path, stale_minutes: int) -> Row:
     row.gauge = gauge_of(row, text)
     top, bottom = anchors(lang_of(row.name))
     if live is control and plain is not None:
+        bottom = bottom * plain / top
         top = plain
     row.pct_states = percent(row.states, top, bottom)
     row.pct_nulls = percent(sum(row.nulls) / len(row.nulls), top, bottom) if row.nulls else None
