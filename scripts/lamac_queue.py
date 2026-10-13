@@ -107,6 +107,10 @@ def job_name(job: list[str]) -> str:
 
 
 def finished(checkpoint: Path) -> bool:
+    """Finished, or put aside after being written up (checkpoints/zpracovano, checkpoints/stare)."""
+    for folder in ("zpracovano", "stare"):
+        if (checkpoint.parent / folder / checkpoint.name).exists():
+            return True
     if not checkpoint.exists():
         return False
     return bool(json.loads(checkpoint.read_text()).get("finished"))
