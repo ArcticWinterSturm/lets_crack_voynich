@@ -98,6 +98,7 @@ def main() -> None:
         rng.shuffle(lines)
         lines = lines[:args.sample]
     items, n_states = prepare(lines, args.variant, args.bench)
+    groups = state_groups(lines, args.variant, args.bench, args.null)
     big = {x for row in items for _, xs in row for x in xs if is_big(x)}
     n_signs = sum(len(xs) for row in items for _, xs in row)
     print(f"ruka {args.hand}: {len(lines)} řádků, {sum(len(r) for r in items)} kusů, {n_signs} znaků; {n_states} stavů; varianta {args.variant}, lavice {args.bench}; jazyk {args.lang}; žíhání {args.restarts} x {args.moves}, nula {args.draws}x náhodné stavy")
@@ -109,7 +110,7 @@ def main() -> None:
     if args.part != "rukopis":
         print(f"\n== kontrola: jazyk pod klíčem závislým na stavu, čtyři dvojice písmen jako jeden znak (vyhozený znak stojí {drop_cost:.2f} bitu)")
         enc, n_st, big_c, control_bits, planted = control_items(lang, args.variant, random.Random(5), args.cap, args.control_deviation)
-        bs, ks, gain = job.report("kontrola", enc, n_st, big_c, control_bits, draws=args.control_draws)
+        bs, ks, gain = job.report("kontrola", enc, n_st, big_c, control_bits, draws=args.control_draws, groups=control_groups(enc, n_st, args.null))
         right = planted_share(planted, ks, enc)
         ok = bs <= control_bits + 0.25 and gain >= 0.1
         print(f"   zasazených políček správně {right:.0%}")
@@ -118,7 +119,7 @@ def main() -> None:
 
     if args.part != "kontrola":
         print("\n== rukopis")
-        job.report("rukopis", items, n_states, big, None, lines, draws=args.draws)
+        job.report("rukopis", items, n_states, big, None, lines, draws=args.draws, groups=groups)
     job.finish()
 
 
@@ -156,6 +157,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--part", choices=("all", "kontrola", "rukopis"), default="all", help="run only the control or only the manuscript (own checkpoint)")
+    p.add_argument("--null", choices=("random", "class", "classbin"), default="class", help="how the states are shuffled for the null: freely, within the class of the word, or within class x half")
     return p.parse_args()
 
 
@@ -238,9 +240,50 @@ def prepare(lines: list[list[str]], variant: str, bench: str) -> tuple[list, int
     return items, len(states)
 
 
-def relabel_random(items: list, rng: random.Random) -> list:
+def state_groups(lines: list[list[str]], variant: str, bench: str, null: str) -> list[int] | None:
+    """For the null: the group of every state (its class, or class x half), None for a free shuffle."""
+    if null == "random" or variant == "page":
+        return None
+    items, states = {}, {}
+    groups = {}
+    for words in lines:
+        page = None
+        if words and words[0].startswith("@"):
+            page, words = words[0][1:], words[1:]
+        prev = None
+        for i, w in enumerate(words):
+            st = state_of(w, i, len(words), prev, variant, bench)
+            keys = [(st, pi) for pi in range(3)] if variant == "position" else [st]
+            for key in keys:
+                if key not in states:
+                    states[key] = len(states)
+                    base = key[0] if variant == "position" else key
+                    groups[states[key]] = (base[0],) if null == "class" else (base[0], base[1])
+            prev = GLYPHS.findall(w)[-1]
+    names = {g: i for i, g in enumerate(sorted(set(groups.values())))}
+    return [names[groups[s]] for s in range(len(states))]
+
+
+def control_groups(enc: list, n_states: int, null: str) -> list[int] | None:
+    """The control's states are numbered in order of appearance; their class is not kept, so the control uses
+    a free shuffle (its gain is measured the same way the night's was)."""
+    return None
+
+
+def relabel_random(items: list, rng: random.Random, groups: list[int] | None = None) -> list:
+    """The states of the words shuffled: freely, or only among words whose states are in the same group."""
     labels = [s for row in items for s, _ in row]
-    rng.shuffle(labels)
+    if groups is None:
+        rng.shuffle(labels)
+    else:
+        by_group: dict = defaultdict(list)
+        for i, s in enumerate(labels):
+            by_group[groups[s]].append(i)
+        for positions in by_group.values():
+            drawn = [labels[i] for i in positions]
+            rng.shuffle(drawn)
+            for i, s in zip(positions, drawn):
+                labels[i] = s
     out, k = [], 0
     for row in items:
         new = []
@@ -521,7 +564,7 @@ class Job:
         self.drop_cost = drop_cost
         self.floor = lang.bits(lang.control(20000, random.Random(1)))
         self.path = args.checkpoint
-        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.tie_cost == 0.5 else f"_tie{args.tie_cost:g}") + ("" if args.part == "all" else f"_{args.part}")
+        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.tie_cost == 0.5 else f"_tie{args.tie_cost:g}") + ("" if args.null == "random" else f"_null{args.null}") + ("" if args.part == "all" else f"_{args.part}")
         self.started = time.time()
         self.status_at = 0.0
         control = [f"kontrola:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.control_draws)))]
@@ -594,7 +637,9 @@ class Job:
             why = "lamač umí vrátit zasazený klíč" if ok else ("bity nedošly k čistému textu" if bits["states"] > floor + 0.25 else "zisk pod 0,10, stavy nepomohly")
             return head + f"\nverdikt: {'✔ PROŠLA' if ok else '✖ NEPROŠLA'} — {why}" + ("" if ok else "; čísla rukopisu se tím pádem nedají číst")
         if gain >= 0.1 and gain > 2 * spread:
-            return head + "\nverdikt: ✔ ANO — klíč závislý na stavu vysvětlí text líp, než dá samotná volnost; číst klíče a rozluštěné řádky ve výpisu"
+            if self.args.null == "random":
+                return head + "\nverdikt: ? NAD NULOU náhodných stavů — ale ta nula je slabá (stavy jsou dané obsahem slova); rozhodne běh s nulou držící třídu (--null class)"
+            return head + f"\nverdikt: ✔ ANO — klíč závislý na stavu vysvětlí text líp než nula držící {'třídu' if self.args.null == 'class' else 'třídu i půlku'}; číst klíče a rozluštěné řádky ve výpisu"
         if gain < 0.05 or gain <= spread:
             return head + "\nverdikt: ✖ NE — zisk je v rozpětí nul nebo pod 0,05; stavy neříkají, jak číst znaky"
         return head + "\nverdikt: ? NEROZHODNUTO — zisk nad nulami, ale menší než vrací zasazený klíč (0,10); víc nul nebo delší běh"
@@ -703,7 +748,7 @@ class Job:
             return None
         return new
 
-    def report(self, label: str, items: list, n_states: int, big: set, plain_bits: float | None, lines: list | None = None, draws: int = 1) -> tuple[float, list[dict], float]:
+    def report(self, label: str, items: list, n_states: int, big: set, plain_bits: float | None, lines: list | None = None, draws: int = 1, groups: list[int] | None = None) -> tuple[float, list[dict], float]:
         floor = plain_bits if plain_bits is not None else self.floor
         single = [[(0, xs) for _, xs in row] for row in items]
         b1, _k1, _ = self.anneal(f"{label}:single", single, 1, big, floor)
@@ -713,7 +758,7 @@ class Job:
         words = " ".join(p for p in pieces if len(p) >= 5 and p in self.lang.lexicon)[:120]
         nulls, null_keys = [], None
         for k in range(draws):
-            nb, nk, _ = self.anneal(f"{label}:null{k}", relabel_random(items, random.Random(1000 + k)), n_states, big, floor)
+            nb, nk, _ = self.anneal(f"{label}:null{k}", relabel_random(items, random.Random(1000 + k), groups), n_states, big, floor)
             nulls.append(nb)
             null_keys = null_keys or nk
         m = sum(nulls) / len(nulls)

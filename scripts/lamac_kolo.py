@@ -105,7 +105,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--cap", type=int, default=2)
     p.add_argument("--freq-cost", type=float, default=0.0)
     args = p.parse_args()
-    args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation = "kolo", "sign", 1, 0.5, 0.4
+    args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation, args.null = "kolo", "sign", 1, 0.5, 0.4, "random"
     return args
 
 

@@ -116,7 +116,7 @@ def test_tiny_wheel_anneal_runs_and_checkpoints(items, lang, wheel, tmp_path):
     rows, n_states, classes = items
     args = argparse.Namespace(mode="shift", step=0, lang="ofr", hand="23", sample=12, moves=2000, draws=1, control_draws=1,
                               part="all", checkpoint=tmp_path / "c.json", status_dir=tmp_path / "s", cap=2, freq_cost=0.0,
-                              variant="kolo", bench="sign", restarts=1, tie_cost=0.5, control_deviation=0.4)
+                              variant="kolo", bench="sign", restarts=1, tie_cost=0.5, control_deviation=0.4, null="random")
     job = kolo.WheelJob(args, lang, 4.0, wheel, classes)
     bits, turns, key, sc = job.anneal_wheel("rukopis:states", rows, n_states, classes, wheel, 3.3)
     assert len(turns) == n_states and all(0 <= t < 17 for t in turns)

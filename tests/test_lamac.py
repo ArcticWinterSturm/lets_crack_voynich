@@ -177,7 +177,7 @@ def test_gauge_handles_the_start_of_a_phase():
 def test_tiny_anneal_keeps_the_constraints_and_checkpoints(items, lang, tmp_path):
     rows, n_states = items
     args = argparse.Namespace(variant="states64", lang="ofr", bench="sign", hand="23", sample=12, moves=3000,
-                              restarts=1, draws=1, control_draws=1, checkpoint=tmp_path / "c.json", status_dir=tmp_path / "s", part="all", cap=2, freq_cost=0.0, tie_cost=0.5, control_deviation=0.4)
+                              restarts=1, draws=1, control_draws=1, checkpoint=tmp_path / "c.json", status_dir=tmp_path / "s", part="all", cap=2, freq_cost=0.0, tie_cost=0.5, control_deviation=0.4, null="random")
     job = Job(args, lang, drop_cost=4.0)
     big = {x for row in rows for _, xs in row for x in xs if lamac.is_big(x)}
     bits, keys, sc = job.anneal("rukopis:states", rows, n_states, big, floor=3.3)
@@ -199,12 +199,15 @@ def test_tiny_anneal_keeps_the_constraints_and_checkpoints(items, lang, tmp_path
 
 def test_verdict_in_words(lang, tmp_path):
     args = argparse.Namespace(variant="states64", lang="ofr", bench="sign", hand="23", sample=12, moves=10,
-                              restarts=1, draws=3, control_draws=1, checkpoint=None, status_dir=tmp_path, part="all", cap=2, freq_cost=0.0, tie_cost=0.5, control_deviation=0.4)
+                              restarts=1, draws=3, control_draws=1, checkpoint=None, status_dir=tmp_path, part="all", cap=2, freq_cost=0.0, tie_cost=0.5, control_deviation=0.4, null="random")
     job = Job(args, lang, drop_cost=4.0)
     assert "zatím nic" in job.verdict("rukopis", [("single", 3.3), ("states", 3.1)], 3.0)
     assert "zatím nic" in job.verdict("rukopis", [("states", 3.1), ("null0", 3.2)], 3.0)
     yes = job.verdict("rukopis", [("states", 3.0), ("null0", 3.2), ("null1", 3.21), ("null2", 3.19)], 3.0)
-    assert "✔ ANO" in yes and "+0.20" in yes
+    assert "NAD NULOU" in yes and "+0.20" in yes
+    job.args.null = "class"
+    assert "✔ ANO" in job.verdict("rukopis", [("states", 3.0), ("null0", 3.2), ("null1", 3.21), ("null2", 3.19)], 3.0)
+    job.args.null = "random"
     no = job.verdict("rukopis", [("states", 3.18), ("null0", 3.2), ("null1", 3.21), ("null2", 3.19)], 3.0)
     assert "✖ NE" in no
     maybe = job.verdict("rukopis", [("states", 3.13), ("null0", 3.2), ("null1", 3.21), ("null2", 3.19)], 3.0)
@@ -270,3 +273,17 @@ def test_control_can_plant_a_fully_random_key_per_state(lang):
     differing = sum(1 for s in range(1, n_states) for x in planted[0] if planted[s].get(x) != planted[0][x])
     assert differing > 0.5 * (n_states - 1) * len(planted[0])
     assert planted_share(planted, planted, enc) == 1.0
+
+
+def test_class_null_shuffles_states_only_within_the_class():
+    lines = lamac.lines_of("23")[:40]
+    items, n_states = prepare(lines, "states64", "sign")
+    groups = lamac.state_groups(lines, "states64", "sign", "class")
+    assert len(groups) == n_states and len(set(groups)) == 4
+    shuffled = relabel_random(items, random.Random(1), groups)
+    for row, new in zip(items, shuffled):
+        for (s, _), (s2, _) in zip(row, new):
+            assert groups[s] == groups[s2]
+    assert [s for row in shuffled for s, _ in row] != [s for row in items for s, _ in row]
+    finer = lamac.state_groups(lines, "states64", "sign", "classbin")
+    assert len(set(finer)) == 8

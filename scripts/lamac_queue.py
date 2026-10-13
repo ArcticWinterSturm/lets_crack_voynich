@@ -88,6 +88,8 @@ def job_name(job: list[str]) -> str:
         name += f"_cap{values['--cap']}"
     if values.get("--tie-cost", "0.5") != "0.5":
         name += f"_tie{float(values['--tie-cost']):g}"
+    if values.get("--null", "class") != "random":
+        name += f"_null{values.get('--null', 'class')}"
     if values.get("--part", "all") != "all":
         name += f"_{values['--part']}"
     return name
