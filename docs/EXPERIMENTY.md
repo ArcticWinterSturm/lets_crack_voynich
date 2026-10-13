@@ -1227,6 +1227,13 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Soubory:** `scripts/wheel_table_rules.py`, `data/wheel_table_rules_*_run.txt`, FAKTA I116
 
+### Místo ve slově, volný klíč po stavech, stránka a slovo = písmeno proti správným nulám
+**Výsledek:** **ne** pro všechny čtyři. Místo ve slově nad nulou třída × část slova −0,02 / +0,03 / +0,02 (ofr, latin, oldczech); klíč jiný v každém stavu nad třídní nulou mhg +0,01; stránka frm +0,03, oldczech +0,03; slovo = písmeno latin +0,05, ofr +0,03 nad zpřeházenými slovy. Rozpětí nul do 0,08. Dřívější +0,33 u místa ve slově byla chyba nuly (míchala tabulku začátku s koncovkou).
+
+**Meze:** kontrola slovo = písmeno u latiny vrátila jen 1 % písmen (bity v pořádku); u místa ve slově vrací 17 až 18 % písmen.
+
+**Soubory:** `scripts/lamac.py`, `scripts/lamac_slovo.py`, `data/lamac_position_*_nullclasspart_*_run.txt`, `data/lamac_slovo_*_run.txt`, `data/lamac_page_*_run.txt`, FAKTA I117
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

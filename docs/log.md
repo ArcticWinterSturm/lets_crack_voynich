@@ -45,6 +45,14 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - čtvrtý prstenec: `l` 5krát, `y` 3krát, `s` 3krát, 35 položek na 68 míst řady
 → hypotéza zapsána, neměřeno proti náhodě; krok po řadě vysvětlí jen řádek `-o`
 
+### 13. 10. 21:30 · Zbytek rodiny „klíč podle stavu“ a slovo = písmeno (`lamac.py`, `lamac_slovo.py`; voynich-fa)
+- místo ve slově s nulou třída × část slova: ofr 2,881 proti 2,865 (−0,02), latin 3,087 proti 3,113 (+0,03), oldczech 2,911 proti 2,936 (+0,02) → I117: ne; dřívější +0,33 byla špatná nula
+- klíč jiný v každém stavu (tie0) s třídní nulou, mhg 2,908 proti 2,922 (+0,01) → ne
+- stav = stránka: frm 3,095 proti 3,127 (+0,03), oldczech 3,099 proti 3,130 (+0,03) → ne
+- slovo = písmeno (nula zpřeházená slova): latin 3,273 proti 3,319 (+0,05), ofr 3,091 proti 3,118 (+0,03); kontrola ofr 79 % písmen, latin 1 % (bity prošly) → ne
+- kolo řada → řada s otočením po stavech, kontrola ofr: krok 0 zisk +0,54 nad přeházeným kolem, dvanácté místo `s` +0,40, všechna otočení trefena; rukopis: kolo s otočením 3,72 proti jednomu klíči bez kola 3,06, nuly dopočítávají
+- volná otočení per řádek (kontroly 3 až 13 % otočení) odloženy, místo nich pageline (posun stránky + pořadí řádku) na staging
+
 ### 13. 10. 20:16 · Tabulka pravidel po úhlu a další třídní nuly (`wheel_table_rules.py`, `lamac.py`; voynich-fa)
 - tabulka: směr A (slovo → znaky) rozdíl proti zpřeházené tabulce r3 +0,02, r1 −0,02, r4 −0,04, r31 +0,01, r314 0,00, alt_parity −0,05, alt_class +0,04, alt_quarter −0,03; směr B (běh → položka) r3 +0,09, r1 −0,01, r4 0 (nic zasaženo), r31 −0,07, r314 −0,03, alt_parity −0,07, alt_class −0,02, alt_quarter −0,03 → I116: ne
 - klíč jiný v každém stavu (tie0) s třídní nulou, ofr: +0,01 → ne

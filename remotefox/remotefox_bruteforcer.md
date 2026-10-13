@@ -21,13 +21,13 @@ Kolik rodin: řádově dvacet. Miliony konkrétních klíčů prohledá lamač u
 | znak → písmena, klíč podle stavu slova (`lamac.py`) | třída slova (kde na kole leží) × půlka nebo čtvrtina řádku × poslední znak slova před; 64 nebo 144 tabulek, políčko 0 až 3 písmena | **ne** (I115) |
 | totéž, klíč na stránku | 12 celých stránek, tabulka na stránku | **ne** (I115) |
 | totéž, homofony (až 6 znaků na písmeno) | | kontrola neprošla, **neříká nic** |
-| totéž, klíč na část slova (začátek, jádro, koncovka; 248 tabulek) | | +0,3 nad volnou i třídní nulou, ale ta míchala tabulky začátku s koncovkou; **nula třída × část běží** |
-| totéž, klíč úplně jiný v každém stavu (bez ceny za odchylku) | | ofr s třídní nulou +0,01: **ne**; mhg běží |
+| totéž, klíč na část slova (začátek, jádro, koncovka; 248 tabulek) | | **ne** (I117): nad nulou třída × část slova −0,02 až +0,03 |
+| totéž, klíč úplně jiný v každém stavu (bez ceny za odchylku) | | **ne** (I116, I117): ofr +0,01, mhg +0,01 nad třídní nulou |
 | primitivní pravidla z párů značek (`wheel_pair_rules.py`) | `o d` = `o` → `d` v začátku a jádru, ±6 políček | **ne** (I114) |
 | kolo jako tabulka pravidel po úhlu (`wheel_table_rules.py`) | položka prstence ↔ místa řady nad ní, osm hypotéz (prstenec 3, 1, 4, dohromady, střídavě), oba směry | **ne** (I116): −0,07 až +0,09 proti zpřeházené tabulce, v šumu |
-| kolo řada → řada (`lamac_kolo.py`) | místo řady → místo řady posunem nebo naproti, otočení per stav nebo per řádek, krok po znacích 0 / 1 / hledaný, dvanácté místo `r` nebo `s`; jeden volný klíč míst → písmena | kontrola s novým tahem vrací 46 ze 47 otočení; **běží** na VPS, Pi, staging |
+| kolo řada → řada (`lamac_kolo.py`) | místo řady → místo řady posunem nebo naproti, otočení per stav nebo per řádek, krok po znacích 0 / 1 / hledaný, dvanácté místo `r` nebo `s`; jeden volný klíč míst → písmena | kontrola vrací všechna otočení (zisk +0,54; dvanácté místo `s` +0,40); rukopis **běží** na VPS, Pi; per řádek s volným otočením kontrolu nevrací (3 až 13 %), nahrazeno posunem stránky + pořadím řádku na staging |
 | kolo řada → kolo 4 → slovo podle části slova (`lamac_slozeny.py`) | řetěz RemoteFox | **padá počítáním** (viz níž); neběží |
-| slovo = písmeno (`lamac_slovo.py`) | typ slova → jedno písmeno, tisíce typů na písmeno, nula = slova zpřeházená | **běží** na staging |
+| slovo = písmeno (`lamac_slovo.py`) | typ slova → jedno písmeno, tisíce typů na písmeno, nula = slova zpřeházená | **ne** (I117): latin +0,05, ofr +0,03 |
 | postup RemoteFox (b) (`lamac_prstenec3.py`) | kus slova → položka prstence 3 (nebo 1, nebo obou) → znak kola 4 pod ní při otočení řádku → písmeno jedním klíčem | počítáním: 15 ze 17 znaků řady má dvojníka, 10 až 17 výstupů na natočení; kusy prstence 3 skládají slova knihy ve 43,5 %, půlky dvaceti náhodných slov knihy 27 až 74 % (nejsou zvláštní); **běží** na staging |
 
 ## Co vyšlo (I115)
@@ -42,8 +42,10 @@ Lamač s klíčem podle stavu, 250 řádků rukou 2 a 3, milion tahů, nula tři
 | stav = stránka, 12 stránek | +0,05 / +0,02 / +0,02 | | 59 / 43 / 35 % |
 | homofony | +0,12 / +0,10 / +0,13 | | 20 / 23 / 9 % (neprošla) |
 | další jazyky, 64 stavů (enhg / me / occitan / italianmed / castilian) | +0,17 / +0,13 / +0,09 / +0,10 / +0,09 | | 38 / 34 / 24 / 56 / 12 % |
-| místo ve slově (ofr / latin / frm / oldczech) | +0,28 / +0,33 / +0,32 / +0,30 | běží | 16 / 18 / 17 / 17 % |
-| klíč jiný v každém stavu (ofr / latin / mhg) | +0,16 / +0,09 / +0,19 | běží | 40 / 38 / 20 % |
+| místo ve slově (ofr / latin / frm / oldczech) | +0,28 / +0,33 / +0,32 / +0,30 | −0,02 / +0,03 / – / +0,02 (nula třída × část slova) | 16 / 18 / 17 / 17 % |
+| klíč jiný v každém stavu (ofr / latin / mhg) | +0,16 / +0,09 / +0,19 | +0,01 / – / +0,01 | 40 / 38 / 20 % |
+| stav = stránka, další jazyky (frm / oldczech) | +0,03 / +0,03 | | |
+| slovo = písmeno (latin / ofr), nula zpřeházená slova | +0,05 / +0,03 | | 1 / 79 % |
 
 Čtení: zisk nad volnou nulou je ve všech jazycích stejný a zmizí, jakmile nula míchá stavy jen uvnitř třídy slova. Stavy jsou dané obsahem slova (E má `e`, A má rodinu `a`), takže tabulka per stav vyhrává jen tím, že si přizpůsobí písmena znakům častým ve svém stavu. Rozluštěné řádky (`eeieetresiestsse…`) vypadají francouzsky stejně jako řádky z nuly; Gemini v nich čte věty, protože chce. Noční verze s lavicí čtenou `e e` dala totéž (I113).
 
@@ -57,6 +59,6 @@ Co lamač umí: ze zasazeného klíče po stavech vrátí 20 až 50 % písmen (s
 
 ## Co běží
 
-VPS: kolo řada → řada per stav (posun / naproti × krok 0 / hledaný × ofr, latina; dvanácté místo `s`). Pi: kolo naproti × latina, místo ve slově × ofr s třídní nulou. Staging (14 jader): kolo per řádek (krok 0 / 1 / hledaný), tabulka pravidel směr B, třídní nuly pro místo ve slově (latin, oldczech) a pro volný klíč po stavech (ofr, mhg), slovo = písmeno (latin, ofr).
+VPS a Pi: kolo řada → řada s otočením po stavech (posun / naproti × krok 0 / hledaný × ofr, latina; dvanácté místo `s`). Staging (14 jader): otočení = posun stránky + pořadí řádku, řada → řada (krok 0 / 1 × ofr, latina) a postup RemoteFox (b) přes prstenec 3, 1, oba (× ofr, latina).
 
 **Soubory:** `scripts/lamac.py`, `scripts/lamac_kolo.py`, `scripts/lamac_slovo.py`, `scripts/lamac_slozeny.py`, `scripts/wheel_pair_rules.py`, `scripts/wheel_table_rules.py`, `scripts/lamac_queue.py`, `scripts/lamac_prehled.py`, `scripts/lamac_pull.py`; výpisy `data/lamac_*_run.txt`, `data/wheel_table_rules_*_run.txt`; testy `tests/test_lamac.py`, `tests/test_lamac_kolo.py`. Obrázky stavu, znaků, architektury a tahu z noční verze: `images/teorie/lamac_*.jpg` (platí s tím, že lavice je dnes vlastní znak).
