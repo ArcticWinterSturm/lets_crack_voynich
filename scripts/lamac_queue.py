@@ -89,7 +89,7 @@ def job_name(job: list[str]) -> str:
         return f"prstenec{values.get('--ring', '3')}" + ("_pageline" if values.get("--state", "line") == "pageline" else "") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "teorie:":
         walk = values.get("--walk", "word")
-        return f"teorie_o{values.get('--open', '2')}_v{values.get('--out', '3')}_{values.get('--state', 'page')}" + ("" if walk == "word" else f"_{walk}") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
+        return f"teorie_o{values.get('--open', '2')}_v{values.get('--out', '3')}_{values.get('--state', 'page')}" + ("" if walk == "word" else f"_{walk}") + ("" if "--sample" not in values else f"_s{values['--sample']}") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "jednotky:":
         return f"jednotky_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "slovo:":

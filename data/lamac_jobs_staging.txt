@@ -32,3 +32,9 @@ teorie: --open 2 --out 3 --state pageline --lang ofr
 teorie: --open 2 --out 3 --state pageline --lang latin
 teorie: --open 2 --out 13 --state pageline --lang ofr
 teorie: --open 2 --out 13 --state pageline --lang latin
+teorie: --open 2 --out 3 --state page --lang ofr --sample 6 --moves 300000
+teorie: --open 2 --out 3 --state page --lang latin --sample 6 --moves 300000
+teorie: --open 2 --out 3 --state pageline --lang ofr --sample 6 --moves 300000
+teorie: --open 2 --out 3 --state pageline --lang latin --sample 6 --moves 300000
+teorie: --open 2 --out 13 --state page --lang ofr --sample 6 --moves 300000
+teorie: --open 2 --out 13 --state page --lang latin --sample 6 --moves 300000

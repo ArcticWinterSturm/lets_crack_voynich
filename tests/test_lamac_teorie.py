@@ -83,6 +83,7 @@ def test_walk_along_the_gazes():
 def test_queue_names_theory_jobs():
     assert lamac_queue.job_name(["teorie:", "--open", "4", "--out", "13", "--state", "pageline", "--lang", "latin"]) == "teorie_o4_v13_pageline_latin"
     assert lamac_queue.job_name(["teorie:", "--walk", "graph-sign"]) == "teorie_o2_v3_page_graph-sign_ofr"
+    assert lamac_queue.job_name(["teorie:", "--sample", "6", "--moves", "300000"]) == "teorie_o2_v3_page_s6_ofr"
 
 
 def test_control_pieces_come_back_to_their_place(rings):
