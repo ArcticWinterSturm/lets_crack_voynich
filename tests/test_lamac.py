@@ -177,7 +177,7 @@ def test_gauge_handles_the_start_of_a_phase():
 def test_tiny_anneal_keeps_the_constraints_and_checkpoints(items, lang, tmp_path):
     rows, n_states = items
     args = argparse.Namespace(variant="states64", lang="ofr", bench="sign", hand="23", sample=12, moves=3000,
-                              restarts=1, draws=1, control_draws=1, checkpoint=tmp_path / "c.json", status_dir=tmp_path / "s", part="all", cap=2, freq_cost=0.0)
+                              restarts=1, draws=1, control_draws=1, checkpoint=tmp_path / "c.json", status_dir=tmp_path / "s", part="all", cap=2, freq_cost=0.0, tie_cost=0.5, control_deviation=0.4)
     job = Job(args, lang, drop_cost=4.0)
     big = {x for row in rows for _, xs in row for x in xs if lamac.is_big(x)}
     bits, keys, sc = job.anneal("rukopis:states", rows, n_states, big, floor=3.3)
@@ -199,7 +199,7 @@ def test_tiny_anneal_keeps_the_constraints_and_checkpoints(items, lang, tmp_path
 
 def test_verdict_in_words(lang, tmp_path):
     args = argparse.Namespace(variant="states64", lang="ofr", bench="sign", hand="23", sample=12, moves=10,
-                              restarts=1, draws=3, control_draws=1, checkpoint=None, status_dir=tmp_path, part="all", cap=2, freq_cost=0.0)
+                              restarts=1, draws=3, control_draws=1, checkpoint=None, status_dir=tmp_path, part="all", cap=2, freq_cost=0.0, tie_cost=0.5, control_deviation=0.4)
     job = Job(args, lang, drop_cost=4.0)
     assert "zatím nic" in job.verdict("rukopis", [("single", 3.3), ("states", 3.1)], 3.0)
     assert "zatím nic" in job.verdict("rukopis", [("states", 3.1), ("null0", 3.2)], 3.0)
@@ -263,3 +263,10 @@ def test_page_variant_takes_whole_pages_and_the_page_as_state():
     items, n_states = prepare(lines, "page", "sign")
     assert n_states == 3
     assert sum(len(row) for row in items) == sum(len(w) - 1 for w in lines)
+
+
+def test_control_can_plant_a_fully_random_key_per_state(lang):
+    enc, n_states, big, _, planted = control_items(lang, "states64", random.Random(5), deviation=1.0)
+    differing = sum(1 for s in range(1, n_states) for x in planted[0] if planted[s].get(x) != planted[0][x])
+    assert differing > 0.5 * (n_states - 1) * len(planted[0])
+    assert planted_share(planted, planted, enc) == 1.0

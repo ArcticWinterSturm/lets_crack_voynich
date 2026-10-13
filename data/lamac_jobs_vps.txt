@@ -24,3 +24,6 @@
 # zbylé jazyky
 --variant states64 --lang oldczech
 --variant states64 --lang frm
+# klíč úplně jiný v každém stavu: cena za odchylku vypnutá, kontrola se zasazeným náhodným klíčem po stavech
+--variant states64 --lang ofr --tie-cost 0 --control-deviation 1
+--variant states64 --lang latin --tie-cost 0 --control-deviation 1

@@ -9,6 +9,8 @@ Jobs file  one job per line, the arguments of lamac.py after the script name, fo
            A line starting with # is skipped. The job's name (for the checkpoint and the output) is the variant,
            the language and the extras that lamac.py puts in its own name; --checkpoint and the output are added
            here: data/checkpoints/<name>.json and data/lamac_<name>_run.txt (appended).
+Lock       lamac.py keeps checkpoints/<name>.lock fresh with every checkpoint; a job whose lock is younger than
+           LOCK_MINUTES is running (here or on another machine) and is skipped, so the queue can be restarted.
 Stop       kill the queue by its PID file; the running jobs go on. Kill a job by its own PID (printed here).
 
 Run from data/: PYTHONPATH=../scripts nohup uv run --project .. python ../scripts/lamac_queue.py --jobs lamac_jobs_<host>.txt --slots 6 > lamac_queue.log 2>&1 &
@@ -26,6 +28,7 @@ import subprocess
 from pathlib import Path
 
 POLL_SECONDS = 20
+LOCK_MINUTES = 15
 
 
 def main() -> None:
@@ -45,6 +48,9 @@ def main() -> None:
             started.add(name)
             if finished(Path("checkpoints") / f"{name}.json"):
                 print(f"{time.strftime('%H:%M:%S')} {name}: checkpoint říká hotovo, přeskočeno", flush=True)
+                continue
+            if locked(Path("checkpoints") / f"{name}.lock"):
+                print(f"{time.strftime('%H:%M:%S')} {name}: běží jinde (čerstvý zámek), přeskočeno", flush=True)
                 continue
             running[name] = launch(job, name, args.python)
             print(f"{time.strftime('%H:%M:%S')} spuštěna {name}, PID {running[name].pid}", flush=True)
@@ -80,6 +86,8 @@ def job_name(job: list[str]) -> str:
         name += "_ee"
     if values.get("--cap", "2") != "2":
         name += f"_cap{values['--cap']}"
+    if values.get("--tie-cost", "0.5") != "0.5":
+        name += f"_tie{float(values['--tie-cost']):g}"
     if values.get("--part", "all") != "all":
         name += f"_{values['--part']}"
     return name
@@ -89,6 +97,10 @@ def finished(checkpoint: Path) -> bool:
     if not checkpoint.exists():
         return False
     return bool(json.loads(checkpoint.read_text()).get("finished"))
+
+
+def locked(lock: Path) -> bool:
+    return lock.exists() and time.time() - lock.stat().st_mtime < LOCK_MINUTES * 60
 
 
 def launch(job: list[str], name: str, python: str) -> subprocess.Popen:

@@ -58,6 +58,7 @@ Smoke test: --sample 30 --moves 150000 --draws 1
 
 from __future__ import annotations
 
+import os
 import re
 import sys
 import json
@@ -106,7 +107,7 @@ def main() -> None:
 
     if args.part != "rukopis":
         print(f"\n== kontrola: jazyk pod klíčem závislým na stavu, čtyři dvojice písmen jako jeden znak (vyhozený znak stojí {drop_cost:.2f} bitu)")
-        enc, n_st, big_c, control_bits, planted = control_items(lang, args.variant, random.Random(5), args.cap)
+        enc, n_st, big_c, control_bits, planted = control_items(lang, args.variant, random.Random(5), args.cap, args.control_deviation)
         bs, ks, gain = job.report("kontrola", enc, n_st, big_c, control_bits, draws=args.control_draws)
         right = planted_share(planted, ks, enc)
         ok = bs <= control_bits + 0.25 and gain >= 0.1
@@ -140,6 +141,8 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--variant", choices=("states64", "states144", "position", "page"), default="states64")
     p.add_argument("--cap", type=int, default=2, help="how many signs of a state may share one letter (homophones)")
+    p.add_argument("--tie-cost", type=float, default=0.5, help="price, in letters, of a cell differing from the common string of its sign; 0 lets every state have a key of its own")
+    p.add_argument("--control-deviation", type=float, default=0.4, help="share of the cells swapped per state in the planted control key; 1 = a random key in every state")
     p.add_argument("--freq-cost", type=float, default=0.0, help="price in bits per letter for letter frequencies away from the language's; used with --cap above 2")
     p.add_argument("--lang", default="ofr")
     p.add_argument("--bench", choices=("sign", "ee"), default="sign")
@@ -253,7 +256,7 @@ def shuffled_copy(group: list, rng: random.Random) -> list:
     return out
 
 
-def control_items(lang: Language, variant: str, rng: random.Random, cap: int = 2) -> tuple[list, int, set, float, list[dict]]:
+def control_items(lang: Language, variant: str, rng: random.Random, cap: int = 2, deviation: float = 0.4) -> tuple[list, int, set, float, list[dict]]:
     """A held-out text of the language, four frequent bigrams as single signs, fake words, states by the same rule,
     a random key per state; with cap above 2 the six commonest letters get `cap - 1` signs each (homophones)
     and every occurrence takes one at random. Returns the enciphered items, the number of states, the big signs,
@@ -310,7 +313,10 @@ def control_items(lang: Language, variant: str, rng: random.Random, cap: int = 2
     for _ in range(len(states)):
         own = dict(base)
         for group in (singles, doubles):
-            for _k in range(int(0.4 * len(group))):
+            if deviation >= 1:
+                own.update(zip(group, shuffled_copy([own[t] for t in group], rng)))
+                continue
+            for _k in range(int(deviation * len(group))):
                 a, b = rng.choice(group), rng.choice(group)
                 own[a], own[b] = own[b], own[a]
         keys.append({t: names[own[t]] for t in alphabet})
@@ -327,10 +333,11 @@ class Scorer:
     """The decoded text as one string per sign occurrence, scored by trigrams; a change of some occurrences is
     scored only on the letters it touches: their own letters and the two letters after each of them."""
 
-    def __init__(self, items: list, lang: Language, drop_cost: float, freq_cost: float = 0.0):
+    def __init__(self, items: list, lang: Language, drop_cost: float, freq_cost: float = 0.0, tie_cost: float = 0.5):
         self.lang = lang
         self.drop_cost = drop_cost
         self.freq_cost = freq_cost
+        self.tie_weight = tie_cost
         self.signs: list[str] = []
         self.states: list[int] = []
         self.row_of: list[int] = []
@@ -368,7 +375,7 @@ class Scorer:
     def tie_cost(self, sign: str) -> float:
         """Half a letter for every state whose cell of the sign differs from the commonest string of the sign."""
         counts = self.strings[sign]
-        return 0.5 * self.cell_unit * (sum(counts.values()) - max(counts.values()))
+        return self.tie_weight * self.cell_unit * (sum(counts.values()) - max(counts.values()))
 
     def set_keys(self, keys: list[dict]) -> None:
         self.out = [keys[s][x] for s, x in zip(self.states, self.signs)]
@@ -513,7 +520,7 @@ class Job:
         self.drop_cost = drop_cost
         self.floor = lang.bits(lang.control(20000, random.Random(1)))
         self.path = args.checkpoint
-        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.part == "all" else f"_{args.part}")
+        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.tie_cost == 0.5 else f"_tie{args.tie_cost:g}") + ("" if args.part == "all" else f"_{args.part}")
         self.started = time.time()
         self.status_at = 0.0
         control = [f"kontrola:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.control_draws)))]
@@ -528,6 +535,7 @@ class Job:
             running = self.state.get("phase")
             print(f"   checkpoint: hotové fáze {sorted(self.state['done'])}, rozdělaná {running['name'] + ' od tahu ' + str(running['move']) if running else 'žádná'}")
         self.saved_at = time.time()
+        self.save(self.state.get("phase"))
 
     def status(self, phase: str, move: int, cur: float, best: float, phase_started: float, moves_done: int, floor: float, start_bits: float) -> None:
         """
@@ -598,15 +606,18 @@ class Job:
         tmp = self.path.with_suffix(".tmp")
         tmp.write_text(json.dumps(self.state))
         tmp.replace(self.path)
+        self.path.with_suffix(".lock").write_text(f"{os.getpid()} {time.strftime('%Y-%m-%d %H:%M:%S')}\n")
         self.saved_at = time.time()
 
     def finish(self) -> None:
         self.state["finished"] = True
         self.save(None)
+        if self.path:
+            self.path.with_suffix(".lock").unlink(missing_ok=True)
 
     def anneal(self, name: str, items: list, n_states: int, big: set, floor: float) -> tuple[float, list[dict], Scorer]:
         """One annealing, resumed from the checkpoint when it is the running phase; its numbers kept when done."""
-        sc = Scorer(items, self.lang, self.drop_cost, self.args.freq_cost)
+        sc = Scorer(items, self.lang, self.drop_cost, self.args.freq_cost, self.args.tie_cost)
         signs_in = defaultdict(set)
         for s, x in zip(sc.states, sc.signs):
             signs_in[s].add(x)
