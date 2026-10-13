@@ -1,72 +1,37 @@
-# Lamač: sudoku po stavech
+# Lamač: co máme a co vyšlo
 
-Co dělá lamač, na čem stojí a co vidí. Dohody a plán jsou na stránce [Lamač: design a dohody](lamac_design.md); tady je stroj a jeho výstupy. Pojmy (nula, bit, šev, třída slova) jsou ve slovníčku na stránce [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md).
+Stav k 13. 10. 2026 večer. Lamač je sada programů, které zkoušejí rodinu po rodině, jestli je text knihy jazyk zapsaný nějakým postupem; každý postup se měří proti nule (co dá stejná volnost bez struktury) a prověřuje kontrolou (jazyk zašifrovaný tím postupem, který lamač musí najít naslepo). Dohody a plán jsou na stránce [Lamač: design a dohody](lamac_design.md), pojmy ve slovníčku na stránce [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md).
 
-Dvě verze: noční z 12. na 13. 10. (`scripts/state_sudoku_fast.py`, lavice čtená jako `e e`, jedno písmeno na znak) a dnešní `scripts/lamac.py` (lavice jako vlastní znak, políčko 0 až 3 písmena, ceny za klíč), která běží v první vlně. Obrázky níž jsou z noční verze; kde se dnešní liší, je to řečeno.
+## Jak to číst
 
-## Otázka
+Přehled všech úloh na všech strojích:
 
-Je text jazyk zapsaný záměnou znak → písmena, kde klíč záměny závisí na stavu stroje? Stav je to, co jsme změřili: čtvrtina kola (třída slova, I95), jemné počítadlo po řádku (I96) a šev (poslední znak slova před, I101). Lamač nezná klíč ani jazyk; zkouší jazyky z `data/period` a klíč si hledá sám, zvlášť pro každý stav.
+```
+watch -n 30 ~/voynich_venv/bin/python3 scripts/lamac_prehled.py
+```
 
-Je to třetí díl lamače. I109 zkoušel řadu sedmnácti jako abecedu s otáčením (klíč pevný, daný kolem): nic. I108 zkoušel volný klíč, ale jedno písmeno na slovo, bez stavu: nic. Tohle je volný klíč na úrovni znaků se stavem, který text ukazuje.
+Jedna řádka na variantu × jazyk. **Jazykovost** v procentech: 0 % = text bez struktury, 100 % = skutečný text jazyka. **Zisk** = o kolik procentních bodů je hledaný postup lepší než nula. **Slovník** = kolik rozluštěného textu pokryjí skutečná slova od pěti písmen. **Klíč vrácen** = kolik písmen zkušebního textu se v kontrole vrátilo správně. Dvě věty na konci: **KONTROLA prošla / neprošla** (jestli by lamač tuhle šifru vůbec našel; o Voynichu nic neříká) a **VOYNICH: …** (co to říká o rukopisu). Hotová úloha zůstane v přehledu, dokud ji nepřečtu a nezapíšu; pak zmizí (`--odloz`). Bity jen na `--bity`.
 
-## Stav slova
+Kolik rodin: řádově dvacet. Miliony konkrétních klíčů prohledá lamač uvnitř každé; rodina je jeden postup.
 
-![Stav slova: třída podle kola, půlka řádku, poslední znak slova před; jeden řádek ruky 2 rozložený do stavů](images/teorie/lamac_stav.jpg)
+## Rodiny a jejich stav
 
-Stav má tři složky a všechny jsou ze změřeného: třída slova (E za čárou začátku kola, A před ní, EA obojí, N nic; I95), půlka řádku (hrubý zástupce počítadla `k` → `t`, I96) a poslední znak slova před (`y n r l o d s`, jiný, nebo nic na začátku řádku; šev, I101). Dohromady 72 možných stavů, v textu 64. Varianta se čtvrtinami řádku místo půlek má 144 stavů. Varianta „místo ve slově“ dělí navíc každé slovo na začátek, jádro a koncovku a každá část má vlastní klíč (248 stavů).
+| rodina | postup | stav |
+|---|---|---|
+| znak → písmena, klíč podle stavu slova (`lamac.py`) | třída slova (kde na kole leží) × půlka nebo čtvrtina řádku × poslední znak slova před; 64 nebo 144 tabulek, políčko 0 až 3 písmena | **ne** (I115) |
+| totéž, klíč na stránku | 12 celých stránek, tabulka na stránku | **ne** (I115) |
+| totéž, homofony (až 6 znaků na písmeno) | | kontrola neprošla, **neříká nic** |
+| totéž, klíč na část slova (začátek, jádro, koncovka; 248 tabulek) | | +0,3 nad volnou nulou; **třídní nula běží** |
+| totéž, klíč úplně jiný v každém stavu (bez ceny za odchylku) | | +0,1 až +0,2 nad volnou nulou; **třídní nula běží** |
+| primitivní pravidla z párů značek (`wheel_pair_rules.py`) | `o d` = `o` → `d` v začátku a jádru, ±6 políček | **ne** (I114) |
+| kolo jako tabulka pravidel po úhlu (`wheel_table_rules.py`) | položka prstence ↔ místa řady nad ní, osm hypotéz (prstenec 3, 1, 4, dohromady, střídavě), oba směry | směr A **nic** (−0,05 až +0,04 proti zpřeházené tabulce, 3 až 10 % slov); směr B dobíhá |
+| kolo řada → řada (`lamac_kolo.py`) | místo řady → místo řady posunem nebo naproti, otočení per stav nebo per řádek, krok po znacích 0 / 1 / hledaný, dvanácté místo `r` nebo `s`; jeden volný klíč míst → písmena | kontrola s novým tahem vrací 46 ze 47 otočení; **běží** na VPS, Pi, staging |
+| kolo řada → kolo 4 → slovo podle části slova (`lamac_slozeny.py`) | řetěz RemoteFox | **padá počítáním** (viz níž); neběží |
+| slovo = písmeno (`lamac_slovo.py`) | typ slova → jedno písmeno, tisíce typů na písmeno, nula = slova zpřeházená | **běží** na staging |
 
-## Co lamač dostane
+## Co vyšlo (I115)
 
-![Slovo rozepsané na znaky a klíč jednoho stavu](images/teorie/lamac_znaky.jpg)
-
-Noční verze (na obrázku) četla lavici `ch`, `sh` jako `e e` a vysoký znak v lavici jako vysoký znak a `e e`. **To je alternativa, ne hlavní čtení.** Dnešní verze bere lavice `ch sh ckh cth cph cfh` jako vlastní znaky a rodinu `a` jako vlastní znaky, každý tvar zvlášť (`ain` ≠ `aiin` ≠ `air`, nikdy sloučené). Políčko klíče smí dát 0 písmen (znak je jen nastavení), 1 písmeno, a u lavice a rodiny `a` až 3. Dva znaky smějí sdílet písmeno, ale v jednom stavu nesmí dva znaky dát stejný řetězec, jedno písmeno patří nejvýš dvěma znakům a vyhozených je nejvýš čtvrtina. Vzorek 250 náhodných řádků rukou 2 a 3.
-
-## Jak hledá
-
-![Architektura: funkce lamače a co mezi nimi teče](images/teorie/lamac_architektura.jpg)
-
-Žíhání: na začátku náhodný klíč v každém stavu, pak milion tahů. Tah změní jedno políčko (jiné písmeno, písmeno navíc nebo míň, vyhození a vrácení) nebo prohodí výstupy dvou znaků v jednom stavu. Horší tah se přijme s pravděpodobností, která s časem klesá. Přepočítají se jen místa, kterých se tah dotkl.
-
-![Jeden tah žíhání s přírůstkovým skóre](images/teorie/lamac_tah.jpg)
-
-**Skóre** jsou bity na znak: bity všech písmen, která znak dá, podle trigramů jazyka; vyhozený znak stojí bity písmene bez kontextu (asi 4). K tomu dvě ceny za klíč, bez kterých lamač ošidil kontrolu: políčko s víc než jedním písmenem nebo s nulou stojí 4,2 bitu jednou za políčko (časté znaky to zaplatí výskyty, vzácné zůstanou u jednoho písmene), a políčko, které se liší od společného klíče znaku napříč stavy, stojí půl písmene (stavy se liší jen tam, kde to zaplatí). Bez těchto cen našel lamač klíče s lepšími bity než čistý text, a špatné.
-
-## S čím se srovnává
-
-Pro každý jazyk čtyři čísla: jeden klíč (všechny stavy stejný klíč, obyčejná záměna), klíče po stavech, náhodné stavy (slova dostanou stavy zamíchané a žíhá se znovu, třikrát; co lamač najde tam, je jen volnost 64 klíčů), slovník (kolik rozluštěného textu pokryjí slova jazyka od pěti písmen). **Zisk = náhodné stavy − klíče po stavech;** platí jen, co je nad tím.
-
-Kontrola před rukopisem: zádržný kus jazyka, čtyři časté dvojice písmen jako jeden znak, rozsekaný na falešná slova, stavy stejným pravidlem, jeden základní klíč a v každém stavu 40 % políček jinak. Lamač musí dojít do 0,25 bitu na znak od čistého textu a mít zisk aspoň 0,1; jinak výpis říká NEPROŠLA a čísla rukopisu neplatí. Procento vrácených políček se tiskne jako informace: se třemi až osmi výskyty na políčko přesný klíč nevrátí nikdo, měřítkem je zisk.
-
-Na konci výpisu je klíč každého stavu, klíč jedné nuly (jak vypadá „jen volnost“), tři rozluštěné řádky a index shody.
-
-## Co vidí a co ne
-
-**Vidí:** záměnu znak → 0 až 3 písmena, jejíž klíč závisí jen na těch stavech, v jazycích z `data/period` (latina, stará a střední francouzština, stará čeština, střední horní němčina), i když dva znaky sdílejí písmeno nebo některé znaky nenesou nic.
-
-**Nevidí:**
-
-- klíč, který se mění podle něčeho jiného (barva stránky, I112; počítadlo jemnější než čtvrtina řádku; poloha v odstavci): stav se rozmaže a klíče po stavech spadnou k náhodným stavům;
-- víc znaků za písmeno (homofony), přesmyčky, zkratky, slabiky; jazyk mimo seznam; obsah nesený jádrem jako číslem nebo nastavením stránky;
-- klíč, který se mezi stavy liší úplně: cena za odchylku od společného klíče ho tlačí k jednomu klíči; kontrola zasazuje 40 % odchylek a tu vrací.
-
-## Výstupy
-
-**Noc 12.–13. 10., lavice jako `e e` (alternativa), I113: ne.** 250 řádků, 2 000 000 tahů, kontrola prošla ve všech sedmi bězích na bity.
-
-| jazyk | jeden klíč | klíče po stavech | náhodné stavy | zisk | zisk kontroly | slovník / kontrola |
-|---|---|---|---|---|---|---|
-| latina | 3,27 | 3,26 | 3,32 | +0,06 | +1,29 | 0,35 / 0,74 |
-| stará francouzština | 3,11 | 3,03 | 3,15 | +0,12 | +0,53 | 0,22 / 0,34 |
-| stará čeština | 3,07 | 2,98 | 3,05 | +0,06 | +0,26 | 0,52 / 0,41 |
-| střední francouzština | 3,06 | 3,09 | 3,14 | +0,06 | +1,50 | 0,33 / 0,65 |
-| střední horní němčina | 3,29 | 3,10 | 3,23 | +0,13 | +0,66 | 0,44 / 0,40 |
-| místo ve slově, latina | 3,39 | 3,20 | 3,35 | +0,15 | +1,33 | 0,25 / 0,75 |
-| místo ve slově, stará francouzština | 3,26 | 2,93 | 3,17 | +0,24 | +0,53 | 0,23 / 0,34 |
-
-Zisk je pětina až desetina toho, co dá zasazený klíč. Slovník sbírá odpad z krátkých slov (`sssiii`, `iiii`, `uuen`), proto má stará čeština víc než svá kontrola. Rukopis dosáhne bitů čistého jazyka i pod jedním klíčem: text je málo entropický, samotné bity nic neříkají. Nula byla z jednoho zamíchání, takže +0,24 u staré francouzštiny s místem ve slově se nedá číst; první vlna to měří znovu s nulou třikrát. Výpisy `data/state_sudoku_fast_ee_*_run.txt`.
-
-**První vlna, `lamac.py`, 13. 10. odpoledne, I115: ne.** Lavice a rodina `a` jako znaky, políčko 0 až 3 písmena, 250 řádků, milion tahů, nula třikrát.
+Lamač s klíčem podle stavu, 250 řádků rukou 2 a 3, milion tahů, nula třikrát:
 
 | varianta | nad volnou nulou | nad nulou držící třídu | kontrola: písmen správně |
 |---|---|---|---|
@@ -74,10 +39,23 @@ Zisk je pětina až desetina toho, co dá zasazený klíč. Slovník sbírá odp
 | 144 stavů | +0,20 / +0,14 / +0,19 | +0,06 / +0,06 / +0,05 | 28 / 24 / 18 % |
 | 144 stavů, nula uvnitř třídy × půlky (ofr) | | +0,01 | |
 | stav = stránka, 12 stránek | +0,05 / +0,02 / +0,02 | | 59 / 43 / 35 % |
-| homofony, až 6 znaků na písmeno | +0,12 / +0,10 / +0,13 | | 20 / 23 / 9 % (neprošla) |
+| homofony | +0,12 / +0,10 / +0,13 | | 20 / 23 / 9 % (neprošla) |
+| další jazyky, 64 stavů (enhg / me / occitan / italianmed / castilian) | +0,17 / +0,13 / +0,09 / +0,10 / +0,09 | | 38 / 34 / 24 / 56 / 12 % |
 | místo ve slově (ofr / latin / frm / oldczech) | +0,28 / +0,33 / +0,32 / +0,30 | běží | 16 / 18 / 17 / 17 % |
-| klíč jiný v každém stavu | +0,16 / +0,09 / +0,19 | běží | 40 / 38 / 20 % |
+| klíč jiný v každém stavu (ofr / latin / mhg) | +0,16 / +0,09 / +0,19 | běží | 40 / 38 / 20 % |
 
-Čtení: zisk nad volnou nulou je ve všech jazycích stejný a zmizí, jakmile nula míchá stavy jen uvnitř třídy slova. Stavy jsou dané obsahem slova (E má `e`, A má rodinu `a`), takže klíč per stav vyhrává jen tím, že si přizpůsobí písmena znakům častým ve svém stavu. Klíč podle 64 nebo 144 stavů text nenese; ani klíč na stránku. Rozluštěné řádky (`eeieetresiestsse…`) vypadají francouzsky stejně jako řádky z nuly. Co zbývá z téhle rodiny: místo ve slově a klíč jiný v každém stavu, obojí s třídní nulou ve frontě. Výpisy `data/lamac_*_run.txt`, přehled `scripts/lamac_prehled.py`.
+Čtení: zisk nad volnou nulou je ve všech jazycích stejný a zmizí, jakmile nula míchá stavy jen uvnitř třídy slova. Stavy jsou dané obsahem slova (E má `e`, A má rodinu `a`), takže tabulka per stav vyhrává jen tím, že si přizpůsobí písmena znakům častým ve svém stavu. Rozluštěné řádky (`eeieetresiestsse…`) vypadají francouzsky stejně jako řádky z nuly; Gemini v nich čte věty, protože chce. Noční verze s lavicí čtenou `e e` dala totéž (I113).
 
-**Soubory:** `scripts/lamac.py`, `scripts/state_sudoku_fast.py`, `scripts/state_sudoku.py`, `scripts/language_model.py`, obrázky `scripts/bruteforcer_figures.py`.
+Co lamač umí: ze zasazeného klíče po stavech vrátí 20 až 50 % písmen (s tří až osmi výskyty na políčko se víc nedá), zisk zasazené šifry je +0,2 až +0,3; homofonní šifru nevrátí.
+
+## Co padá počítáním, bez běhu
+
+- Čtení kola po paprsku na prstence 1, 3 nebo 4 dá při jednom natočení jen 9 až 15 různých položek a žádnou ve všech natočeních; jazyk má 17 až 19 písmen. Jediné čtení se stálou abecedou je řada → řada po místech (17 míst, 16 různých znaků).
+- Slovo z prstence 1 nebo 3 jako výstup: kolo má 60 slov, kniha 7 000 typů; z těch šedesáti píše 37, většinou do pěti výskytů.
+- Pod otočeným místem řady leží samostatná položka jen u 2 až 9 míst ze 17 na čtvrtinu (prstenec 3: 3, 2, 2, 5; prstenec 4: 8, 9, 2, 2; prstenec 1: 8, 7, 5, 5); zbylá místa kryjí slova, která by chtěla přesně svoje dvě tři písmena za sebou. Kontrola složeného lamače má proto 79 % písmen nezapsatelných, i když slova prstenců šifrovat smí.
+
+## Co běží
+
+VPS: kolo řada → řada per stav (posun / naproti × krok 0 / hledaný × ofr, latina; dvanácté místo `s`). Pi: kolo naproti × latina, místo ve slově × ofr s třídní nulou. Staging (14 jader): kolo per řádek (krok 0 / 1 / hledaný), tabulka pravidel směr B, třídní nuly pro místo ve slově (latin, oldczech) a pro volný klíč po stavech (ofr, mhg), slovo = písmeno (latin, ofr).
+
+**Soubory:** `scripts/lamac.py`, `scripts/lamac_kolo.py`, `scripts/lamac_slovo.py`, `scripts/lamac_slozeny.py`, `scripts/wheel_pair_rules.py`, `scripts/wheel_table_rules.py`, `scripts/lamac_queue.py`, `scripts/lamac_prehled.py`, `scripts/lamac_pull.py`; výpisy `data/lamac_*_run.txt`, `data/wheel_table_rules_*_run.txt`; testy `tests/test_lamac.py`, `tests/test_lamac_kolo.py`. Obrázky stavu, znaků, architektury a tahu z noční verze: `images/teorie/lamac_*.jpg` (platí s tím, že lavice je dnes vlastní znak).

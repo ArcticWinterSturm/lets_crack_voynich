@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 18:50 (I115 zapsáno; fronty běží). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
+Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 19:40 (I115 zapsáno; fronty běží). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
 ## 1. Co lamač je
 
@@ -107,23 +107,24 @@ Co z toho běží: otočení per řádek s obcházením (`kolo: --state line --s
 
 - Vypsat i klíč z nuly, aby šlo vidět, jak vypadá „jen volnost“. Navrhuju ano, jeden.
 
-## 8. Co kde testujeme: plán vln
+## 8. Co kde testujeme: plán a stav
 
-| vlna | varianta | vstup | stav | klíč | kolik |
-|---|---|---|---|---|---|
-| 1 | hlavní běh, lavice jako znak, volný počet písmen | 250 řádků | 64 | 0–3 písmena po stavech | hotovo: ne (I115) |
-| 1 | totéž, čtvrtiny řádku | 250 řádků | 144 | totéž | hotovo: ne (I115) |
-| 1 | místo ve slově | 250 řádků | 248 | totéž | nad volnou nulou +0,3; třídní nula běží |
-| 1 | primitivní pravidla z párů na kole | řádky | pár, ±6 políček | pravidlo | hotovo: ne (I114) |
-| 1 | stav = stránka | 12 celých stránek | stránka | po stavech | hotovo: ne (I115) |
-| 2 | dvoustupňový přes kolo: naproti / paprsek / pravidlo × vstupní a výstupní prstenec (i per stav) | řádky + listy | otočení volné (17) nebo ze znaku; vstupní prstenec per stav | jeden klíč | po jedné kombinaci |
-| 2 | klíč do tříd písmen (samohláska / souhláska) | 250 řádků | 64 | třídy | 3 jazyky |
-| 3 | jen šev, jen třída, místo v řádku přímo | 250 řádků | 9 / 4 / 72 | po stavech | 1 jazyk |
-| 1 | homofony: až 6 znaků na písmeno, cena za četnosti písmen | 250 řádků | 64, místo ve slově | obrácený směr | hotovo: kontrola neprošla, nic neříká (I115) |
-| 3 | část slova a časté slovo jako jednotka | 250 řádků | 64 | hrubší jednotka | 1 jazyk |
-| 3 | jádro jako číslo | 250 řádků | | pořadí v abecedě, posun, index do řady | levné |
+| rodina | vstup | stav / klíč | stav k 13. 10. večer |
+|---|---|---|---|
+| klíč podle stavu slova, 64 a 144 stavů, 0–3 písmena | 250 řádků | po stavech | **ne** (I115) |
+| stav = stránka | 12 celých stránek | po stránkách | **ne** (I115) |
+| homofony, až 6 znaků na písmeno | 250 řádků | obrácený směr | kontrola neprošla, nic (I115) |
+| místo ve slově (248 stavů) | 250 řádků | po stavech | +0,3 nad volnou nulou, třídní nula běží |
+| klíč jiný v každém stavu (bez ceny za odchylku) | 250 řádků | po stavech | +0,1 až +0,2 nad volnou nulou, třídní nula běží |
+| další jazyky (enhg, me, occitan, italianmed, castilian) | 250 řádků | 64 stavů | stejný obrázek jako u prvních tří jazyků |
+| primitivní pravidla z párů značek | řádky | pár, ±6 políček | **ne** (I114) |
+| kolo jako tabulka pravidel po úhlu, osm hypotéz | řádky | prstenec 3 / 1 / 4 / dohromady / střídavě | směr A nic; směr B dobíhá |
+| kolo řada → řada | řádky | otočení per stav / per řádek, krok 0 / 1 / hledaný, `row12` | kontrola vrací 46 z 47 otočení; běží |
+| kolo řada → kolo 4 → slovo (řetěz) | řádky | část slova → prstenec | padá počítáním, neběží |
+| slovo = písmeno | celé ruce 2 a 3 | typ slova → písmeno | běží |
+| třídy písmen (samohláska / souhláska), jen šev / jen třída, místo v řádku přímo, část slova jako jednotka, jádro jako číslo | | | nenapsané; po dnešním výsledku má smysl jen to, co nestaví na klíči podle stavu slova |
 
-Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč jedno písmeno na slovo bez stavu (I108), 64 stavů s lavicí `e e` (noc, I113).
+Výsledky s čísly jsou na [stránce lamače](remotefox_bruteforcer.md).
 
 ## 9. Běh
 
@@ -141,12 +142,12 @@ Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč 
 - Doba hlavního běhu: VPS 720 tahů/s na kontrole (4 000 znaků), rukopis (12 000 znaků) pomaleji; milion tahů × osm fází, odhad do večera.
 - Notebook: jaké prostředí (uv, `data/period`); stejný strom přes Syncthing, nebo kopie.
 
-## 10. Co z noci platí (alternativa `e e`)
+## 10. Co je rozhodnuté
 
-250 řádků, 2 000 000 tahů, kontrola prošla ve všech sedmi bězích. Zisk klíčů po stavech nad náhodnými stavy +0,06 až +0,13 bitu (kontrola +0,26 až +1,50); s místem ve slově latina +0,15, stará francouzština +0,24 (kontrola +1,33, +0,53). Slovník sbírá odpad z krátkých slov (`sssiii`, `iiii`, `uuen`), proto má stará čeština 0,52 nad svou kontrolou 0,41. **Čtení: ne**, s výhradou nuly z jednoho zamíchání u staré francouzštiny s místem ve slově. Rukopis se dostane na bity čistého jazyka (3,0 až 3,3) i pod jedním klíčem: text je málo entropický a samotné bity nic neříkají, jen zisk nad nulou a slovník.
+- Klíč podle stavu slova (třída × místo v řádku × šev) text nenese: zisk nad volnou nulou +0,14 až +0,20 je volnost na četnostech znaků a nad nulou držící třídu slova je −0,03 až +0,07 (I115). Totéž s lavicí čtenou `e e` (I113). Klíč na stránku ne.
+- Čtení kola po paprsku na nerovnoměrné prstence (1, 3, 4) nemůže nést abecedu: 9 až 15 výstupů na natočení, žádný ve všech. Samostatná položka pod místem řady je jen u 2 až 9 míst ze 17 na čtvrtinu. Slov na kole je 60 proti 7 000 typům knihy. Z řetězu RemoteFox tedy zbývá k testu řada → řada (běží) a „slovo = písmeno“ bez kola (běží).
+- Rozluštěné řádky, které vypadají jako jazyk, vypadají tak i z nuly; čte se jen zisk nad nulou a slovník.
 
 ## 11. Stav kódu
 
-`scripts/lamac.py` (13. 10. 13:30) umí: lavice a rodina `a` jako znaky (`--bench sign`, `ee` alternativa), stavy 64 / 144 / místo ve slově, políčko 0 až 3 písmena, cena za popis klíče a za políčko lišící se od společného klíče znaku, omezení per stav, skóre bity na znak s cenou za vyhozený znak, nula třikrát, kontrola se zasazeným klíčem (základ + 40 % políček jinak, čtyři dvojice písmen jako jeden znak), výpis klíčů všech stavů a tří rozluštěných řádků, checkpoint s pokračováním (`--checkpoint`), stavový soubor pro `watch` (`data/lamac_status/`). Co se při ladění ukázalo: bez cen za klíč najde lamač klíče s **lepšími** bity než čistý text a špatné (zasazená políčka 7 až 26 %); s cenami kontrola projde na bity a zisk, políčka přesně nevrátí (tři až osm výskytů na políčko), takže měřítkem je zisk nad náhodnými stavy, ne políčka.
-
-Od 14:30 navíc: homofony (`--cap`, `--freq-cost`, kontrola se zasazenými homofony), stav = stránka (`--variant page`), fronta (`lamac_queue.py`), verdikt slovy ve stavu, 18 testů. Nenapsané: třídy písmen, slovník ve skóre, kolové stupně (píšou se), směs jazyků. Primitivní pravidla hotová (`scripts/wheel_pair_rules.py`, I114: ne). Běží první vlna (kapitola 9). Schémata kreslí `scripts/lamac_design_figures.py`.
+`scripts/lamac.py` (klíč podle stavu, 0–3 písmena, ceny za klíč, homofony, stránka, třídní nula `--null class`, kontrola se zasazeným klíčem, checkpoint, stav), `scripts/lamac_kolo.py` (řada → řada, otočení per stav / řádek / stránka, krok po znacích, `--row12`, tah prohledávající všech 17 otočení, kontrola na otočení až na společný posun), `scripts/lamac_slovo.py` (slovo = písmeno), `scripts/lamac_slozeny.py` (řetěz; kontrola padá počítáním), `scripts/wheel_pair_rules.py`, `scripts/wheel_table_rules.py`; `scripts/lamac_queue.py` (fronta na stroj, `kolo:` a `slovo:` řádky, zámky), `scripts/lamac_prehled.py` (přehled, procenta, věty KONTROLA / VOYNICH, `--odloz`), `scripts/lamac_pull.py` (stahování ze staging). Testy `tests/test_lamac.py`, `tests/test_lamac_kolo.py` (34). Stroje: VPS 6 míst, Pi 3, staging `rfoxstaging` 14; venv mimo synchronizovaný strom (`~/voynich_venv`), `.venv` ve stromu se přes Syncthing rozbíjí.
