@@ -38,7 +38,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 HOST = re.compile(r"@(\S+)")
 PROGRESS = re.compile(r"(kontrola|rukopis) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,]+) tahů/s  zbývá (\S+( min)?)")
 PLAIN = re.compile(r"čistý text ([\d.]+) na znak")
-CELLS = re.compile(r"zasazených políček správně (\d+)%")
+CELLS = re.compile(r"zasazených políček správně (\d+)%|zasazená otočení trefena v (\d+) z (\d+)")
 LEXICON = re.compile(r"slovník ([\d.]+)")
 FLOORS = DATA / "lamac_floors.json"
 LANGS = ("ofr", "latin", "mhg", "oldczech", "frm", "enhg", "me", "castilian", "occitan", "italianmed")
@@ -287,7 +287,11 @@ def run_file_plain(name: str) -> tuple[float | None, int | None, float | None]:
     plain = PLAIN.findall(text)
     cells = CELLS.findall(text)
     lexicon = LEXICON.findall(text)
-    return (float(plain[-1]) if plain else None), (int(cells[-1]) if cells else None), (float(lexicon[-1]) if lexicon else None)
+    share = None
+    if cells:
+        a, b, c = cells[-1]
+        share = int(a) if a else round(100 * int(b) / max(1, int(c)))
+    return (float(plain[-1]) if plain else None), share, (float(lexicon[-1]) if lexicon else None)
 
 
 def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cells: int | None) -> tuple[float | None, str]:

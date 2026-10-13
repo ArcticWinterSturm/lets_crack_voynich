@@ -88,7 +88,7 @@ def main() -> None:
         offsets = Counter((turns[s] - planted_turns[s]) % TURNS for s in used)
         shift, right = offsets.most_common(1)[0]
         print(f"   zasazená otočení trefena v {right} z {len(used)} stavů (až na společný posun {shift}; posun otočení a klíče se vyrovnají)")
-        ok = bits <= plain_bits + 0.25 and gain >= 0.1
+        ok = right >= 0.6 * len(used) and gain >= 0.1
         print("   kontrola " + ("prošla: zasazené otočení a klíč se vrací" if ok else "NEPROŠLA: čísla rukopisu níž nejsou důvěryhodná"))
         sys.stdout.flush()
     if args.part != "kontrola":
