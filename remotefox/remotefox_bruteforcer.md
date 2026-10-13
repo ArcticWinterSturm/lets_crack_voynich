@@ -66,6 +66,6 @@ Na konci výpisu je klíč každého stavu, klíč jedné nuly (jak vypadá „j
 
 Zisk je pětina až desetina toho, co dá zasazený klíč. Slovník sbírá odpad z krátkých slov (`sssiii`, `iiii`, `uuen`), proto má stará čeština víc než svá kontrola. Rukopis dosáhne bitů čistého jazyka i pod jedním klíčem: text je málo entropický, samotné bity nic neříkají. Nula byla z jednoho zamíchání, takže +0,24 u staré francouzštiny s místem ve slově se nedá číst; první vlna to měří znovu s nulou třikrát. Výpisy `data/state_sudoku_fast_ee_*_run.txt`.
 
-**První vlna, `lamac.py`, běží od 13. 10. 13:35:** VPS 64 a 144 stavů × stará francouzština, latina, střední horní němčina; Pi místo ve slově × stará francouzština. Stav `data/lamac_status/`, výpisy `data/lamac_<varianta>_<jazyk>_run.txt`. Výsledky sem doplním (I114).
+**První vlna, `lamac.py`, běží od 13. 10. 13:35:** VPS 64 a 144 stavů × stará francouzština, latina, střední horní němčina; Pi místo ve slově × stará francouzština. Stav `data/lamac_status/`, výpisy `data/lamac_<varianta>_<jazyk>_run.txt`. Výsledky sem doplním (I115).
 
 **Soubory:** `scripts/lamac.py`, `scripts/state_sudoku_fast.py`, `scripts/state_sudoku.py`, `scripts/language_model.py`, obrázky `scripts/bruteforcer_figures.py`.

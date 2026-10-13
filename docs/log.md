@@ -23,3 +23,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - smoke 30 řádků: bez cen lamač našel klíče pod čistým textem a špatné (14 %, 7 %, 13 %, 26 % políček); s cenami kontrola bity 3,40 proti 3,35, zisk +0,17; kritérium kontroly: bity do 0,25 a zisk ≥ 0,1
 - běží: VPS states64 a states144 × ofr, latin, mhg (720 tahů/s na kontrole); Pi position × ofr; checkpointy `data/checkpoints/`, stav `data/lamac_status/`
 
+### 13. 10. 13:41 · Primitivní pravidla z párů značek kola (`wheel_pair_rules.py`; voynich-fa)
+- 21 475 slov rukou 2 a 3, 7 022 typů knihy; nula 200 párů z 15 nejčastějších glyfů: průměr 0,186, sd 0,209, medián 0,099
+- `d`→`o` 0,498 (20/200), `s`→`y` 0,554 (12/200), `m`→`l` 0,610 (6/200, 105 slov); `o`→`d` 0,200, `l`→`o` 0,284, `a`→`r` 0,006; okna ±6 bez řádu → I114: ne
+

@@ -712,3 +712,13 @@ Deník je v archivu.
 - **Data:** `data/f57v_prstence.tsv`, `data/f57v_polozky.tsv`, `data/f66r_sloupce.tsv`, `data/f57v_wheels.tsv`, `data/readers_f57v/`, `data/corpus/tokens.tsv`.
 - **Literatura:** [rešerše k f57v, f49v a f66r](docs/reserse/f57v_literatura.md); námět na článek v [námětech](docs/clanky/NAMETY.md), číslo 21.
 - **Skeny:** `data/scans/f57v.jpg`, `data/scans/f49v.jpg`, `data/scans/f49v_full.jpg`, `data/scans/f66r.jpg`; výřezy v `images/cisla/` a `images/znacky/`.
+
+### Jsou páry značek kola primitivní přepisovací pravidla?
+RemoteFox (13. 10. 2026): „úplně primitivní debilní rewrite rules“: pár značek `o d` je pravidlo `o` → `d`, uplatněné od začátku slova po koncovku, obě strany, samo i s dalšími páry do ±6 políček na témž prstenci. Míra: z přepsaných slov podíl těch, která jsou slova knihy; nula 200 náhodných párů z 15 nejčastějších glyfů.
+
+**Výsledek:** **ne.** Nejlepší `d` → `o` 0,50 (20. z 200 náhodných), `s` → `y` 0,55 (12.), `m` → `l` 0,61 (6., jen 105 slov); při 24 testech jsou dva pod 5 % čekané. Ostatní páry 0,01 až 0,28, uprostřed nuly (průměr 0,19). Okna ±6 políček nepřidávají.
+
+**Meze:** jen záměna jednoho glyfu za jiný v začátku a jádru; slovo knihy jako měřítko říká, co text zná, ne co je čitelné; prstenec 4 a střed nezkoušené.
+
+**Soubory:** `scripts/wheel_pair_rules.py`, `data/wheel_pair_rules_run.txt`, FAKTA I114
+

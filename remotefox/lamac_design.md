@@ -97,7 +97,7 @@ Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sob
 - **Kontrola na míru každé variantě:** jazyk zašifrovaný přesně tou šifrou, kterou lamač hledá (stavy, 0 až 3 písmena, přes kolo, po částech slov). Jinak negativ neříká, jestli „není“, nebo „lamač to nevidí“. Práh: do 0,25 bitu od čistého textu.
 - Jazyky: stará francouzština, latina, střední horní němčina (tři největší zisky z noci), stará čeština, střední francouzština; všechny přes osekanou abecedu („medieval“: `u`=`v`, `i`=`j`, bez diakritiky).
 - **Klíče na konci ano:** nejlepší klíč každého stavu ve výpisu, pár rozluštěných řádků, u kolových variant pro každý znak, kde se chytil. Noc klíče nevypisovala, to byla chyba.
-- Zápis: I113 za noc (alternativa `e e`), I114 za hlavní běh; výsledky krátce na [stránce lamače](remotefox_bruteforcer.md) v oddílu Výstupy, čísla z výpisů.
+- Zápis: I113 za noc (alternativa `e e`), I114 primitivní pravidla, I115 za hlavní běh; výsledky krátce na [stránce lamače](remotefox_bruteforcer.md) v oddílu Výstupy, čísla z výpisů.
 
 **Otevřené**
 
@@ -110,7 +110,7 @@ Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sob
 | 1 | hlavní běh, lavice jako znak, volný počet písmen | 250 řádků | 64 | 0–3 písmena po stavech | 3 jazyky |
 | 1 | totéž, čtvrtiny řádku | 250 řádků | 144 | totéž | 3 jazyky |
 | 1 | místo ve slově | 250 řádků | 248 | totéž | stará francouzština |
-| 1 | primitivní pravidla z párů na kole | řádky + listy | pár, ±6 políček | pravidlo + jeden klíč | minuty |
+| 1 | primitivní pravidla z párů na kole | řádky | pár, ±6 políček | pravidlo | hotovo: ne (I114) |
 | 2 | stav = stránka | 10–15 celých stránek | stránka | po stavech | 3 jazyky |
 | 2 | dvoustupňový přes kolo: naproti / paprsek / pravidlo × vstupní a výstupní prstenec (i per stav) | řádky + listy | otočení volné (17) nebo ze znaku; vstupní prstenec per stav | jeden klíč | po jedné kombinaci |
 | 2 | klíč do tříd písmen (samohláska / souhláska) | 250 řádků | 64 | třídy | 3 jazyky |
@@ -143,4 +143,4 @@ Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč 
 
 `scripts/lamac.py` (13. 10. 13:30) umí: lavice a rodina `a` jako znaky (`--bench sign`, `ee` alternativa), stavy 64 / 144 / místo ve slově, políčko 0 až 3 písmena, cena za popis klíče a za políčko lišící se od společného klíče znaku, omezení per stav, skóre bity na znak s cenou za vyhozený znak, nula třikrát, kontrola se zasazeným klíčem (základ + 40 % políček jinak, čtyři dvojice písmen jako jeden znak), výpis klíčů všech stavů a tří rozluštěných řádků, checkpoint s pokračováním (`--checkpoint`), stavový soubor pro `watch` (`data/lamac_status/`). Co se při ladění ukázalo: bez cen za klíč najde lamač klíče s **lepšími** bity než čistý text a špatné (zasazená políčka 7 až 26 %); s cenami kontrola projde na bity a zisk, políčka přesně nevrátí (tři až osm výskytů na políčko), takže měřítkem je zisk nad náhodnými stavy, ne políčka.
 
-Nenapsané: třídy písmen, slovník ve skóre, kolové stupně, primitivní pravidla, směs jazyků. Běží první vlna (kapitola 9). Schémata kreslí `scripts/lamac_design_figures.py`.
+Nenapsané: třídy písmen, slovník ve skóre, kolové stupně, směs jazyků. Primitivní pravidla hotová (`scripts/wheel_pair_rules.py`, I114: ne). Běží první vlna (kapitola 9). Schémata kreslí `scripts/lamac_design_figures.py`.

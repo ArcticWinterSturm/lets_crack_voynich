@@ -1208,6 +1208,11 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Soubory:** `scripts/state_sudoku_fast.py`, `data/state_sudoku_fast_ee_*_run.txt`, FAKTA I113, [stránka lamače](../remotefox/remotefox_bruteforcer.md)
 
+### Primitivní přepisovací pravidla z párů značek kola
+**Výsledek:** **ne.** `d` → `o`, `s` → `y`, `m` → `l` v horních 10 % náhodných párů, ostatní uprostřed nuly; okna ±6 políček nepřidávají.
+
+**Soubory:** `scripts/wheel_pair_rules.py`, `data/wheel_pair_rules_run.txt`, FAKTA I114, [zápis](../remotefox/remotefox_analyza_kola_pokusy.md#jsou-pary-znacek-kola-primitivni-prepisovaci-pravidla)
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů
