@@ -2,7 +2,7 @@
 
 > !! **Text je šifra psaná jednoduchou pomůckou z otočných kol. Co slovo znamená, záleží na tom, jak jsou kola zrovna nastavená, a nastavení se bere z toho, co je už na stránce napsané.** Kolo na f57v je popis té pomůcky.
 
-Krátce, co si RemoteFox myslí (stav k 7. 10. 2026), a co to v měřeních podporuje a co ne. Podrobnosti a všechny pokusy jsou v [zápisech pokusů](remotefox_analyza_kola_pokusy.md). Kolo je hned pod tímhle odstavcem, na skenu i v přepisu.
+Krátce, co si RemoteFox myslí (stav k 7. 10. 2026; postup šifrování z 13. 10. 2026 je v oddílu [Latinka na řadě](#latinka-na-rade-postup-sifrovani)), a co to v měřeních podporuje a co ne. Podrobnosti a všechny pokusy jsou v [zápisech pokusů](remotefox_analyza_kola_pokusy.md). Kolo je hned pod tímhle odstavcem, na skenu i v přepisu.
 
 ## Kolo na f57v
 
@@ -15,6 +15,138 @@ Dva obrázky téhož: přepis do latinky a sken s latinkou napsanou hned vně ka
 > !! **Podrobný rozbor kola znak po znaku je na stránce [Analýza kola](remotefox_analyza_kola.md):** [kde ho čteme jinak než přepis](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis) · [řada sedmnácti znaků v prstencích 2 a 4](remotefox_analyza_kola.md#prstence-2-a-4-znaky) · [šestnáctý znak řady](remotefox_analyza_kola.md#sestnacty-znak-rady-ve-vsech-ctyrech-ctvrtinach) · [pět znaků, které jsou v celém rukopisu jen tady](remotefox_analyza_kola.md#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady) · [prstence 1 a 3](remotefox_analyza_kola.md#prstence-1-a-3-rewrite-rules) · [nápisy ve středu](remotefox_analyza_kola.md#stred-ctyri-postavy-a-osm-napisu) · [list naproti, f66r](remotefox_analyza_kola.md#list-naproti-kolu-f66r)
 
 > !! **List naproti kolu, f66r, přečetl RemoteFox znovu sám z papíru:** [přepis a čím se liší od přepisu ZL](remotefox_f66r_alt_prepis.md).
+
+## Latinka na řadě: postup šifrování
+
+> ?? **RemoteFox, 13. 10. 2026 (složeno z několika zpráv):** „Proto tam nikde ty znaky nejsou: když to šifruješ, tak mapuješ latinku na kolo 2 (zvenku). Proto dává smysl, že na řadě 2 jsou věci, co nikde v textu nejsou, a proto je tam čtyřikrát, aby byla dokola. Ty věci, co tam nejsou, jsou věci, co voynichština smaže. Něco jako: přelož na disku 2 (zvenku) písmeno na latinku, pak ho zamíchej natočením a transpozicí na kruhu 4, a pak převeď na voynichštinu na kruhu 1 nebo 3. A během šifrování řádku se kolem možná nerotuje, jen ho obcházíš dokola. Rotuješ s ním na začátku řádku, aby se nastavil klíč, nebo per stránku.“
+
+Hypotéza z 13. 10. 2026, proti náhodě neměřená. Čísla o švu jsou přečtená z hotové tabulky (`data/seam_table_figure_run.txt`, ruce 2 a 3); počty písmen abeced jsou z hlavy.
+
+![Kolo f57v rozdělené na dvě kola: vnější s prvním prstencem a řadou, vnitřní se třetím a čtvrtým prstencem a středem; vedle kresba z listu f66r](images/teorie/f57v_dve_kola.jpg)
+
+Kroky 1 a 3 přes první prstenec leží na vnějším kole (modře), krok 2 a krok 3 přes třetí prstenec na vnitřním (oranžově). Otáčení mění jen to, co stojí pod čím mezi řadou a čtvrtým prstencem ([dvě kola po dvou pásech](remotefox_analyza_kola.md#kolo-jako-dve-kola-po-dvou-pasech)).
+
+### Postup
+
+| krok | kde na kole | co se dělá | co k tomu na kole stojí |
+|---|---|---|---|
+| 0. klíč | vnitřní kolo, prstence 3 a 4 | natočí se na začátku řádku, nebo jednou na stránku; uvnitř řádku se netočí | znak před řádkem: sloupec na f66r, šestice `p o r y e ɔ` třikrát na f49v, znak navíc u 24 % řádků (A21) |
+| 1. písmeno na místo | řada sedmnácti, druhý prstenec | latinské písmeno se najde podle místa v řadě, 1 až 17 | řada čtyřikrát dokola, v každé čtvrtině stejná |
+| 2. zamíchání | čtvrtý prstenec | čte se položka, která po natočení leží pod tím místem | znaky řady jednou a v jiném pořadí: 15 míst ze 17, chybí 169 a 172 |
+| 3. převod do písma knihy | třetí prstenec nad položkou čtvrtého, nebo první nad místem řady | zapíše se, co tam stojí | slova a skupiny značek |
+| obcházení | celé kolo po směru hodin | po řádku se jde čtvrtinu za čtvrtinou, s novým řádkem znovu od čáry začátku | slova s `e` za čarou, slova s `a` před ní |
+
+- **Dělba práce:** písmeno vybírá místo v řadě, obcházení čtvrtinu, natočení to, co pod místem na vnitřním kole leží.
+- **Znaky řady se neopisují,** jsou to popisky míst. Proto `v`, 169, 170, 171 a 172 kniha nepíše ([pět znaků](remotefox_analyza_kola.md#pet-znaku-ktere-jsou-v-celem-rukopisu-jen-tady)).
+
+### Proč latinka
+
+| písmo | znaků |
+|---|---|
+| mladší futhark | 16 |
+| arabská kostra bez teček | 15 uvnitř slova, 18 samostatně |
+| irská latinka | 18 |
+| ogham | 20 |
+| italská latinka | 20 až 21 |
+| hebrejské, syrské | 22 |
+| latinka bez `j`, `w`, s `u` = `v` | 23 |
+| řecké | 24 |
+
+- **Do 17 míst řady se vejde latinka se samohláskami:** `a b c d e f g i l m n o p r s t v`. `k` a `q` jdou do `c`, `z` do `s`, bez `h` a `x`, `u` = `v`. Slévat znělost není potřeba.
+- **Do 13 znaků se vejde jen latinka se čtyřmi samohláskami a slitou znělostí:** `a e i o` a `p/b`, `t/d`, `c/g`, `f/v`, `l`, `m`, `n`, `r`, `s`. Stejně slévá mladší futhark (`k/g`, `t/d`, `p/b` jednou runou, čtyři samohláskové runy).
+- **Doložený vzor:** Fontana má abecedu šifry jako holou řadu znaků po pořádku, bez latinského písmene; otevřenou stranu dává jen pořadí ([čím je psané kolo samo](remotefox_analyza_kola.md#cim-je-psane-kolo-samo)).
+- **Abecední pořadí** (konstrukce, na kole pro ni nic není): místo k je k-té písmeno; pět míst, kterými kniha nepíše (5, 10, 13, 14, 17), by byla `e`, `m`, `p`, `r`, `v`.
+
+### Co s tím sedí
+
+- **Abeceda textu v řadě chybí:** `q`, `ch`, `sh`, `n`, `i`, `s` a rodina `a` v řadě nejsou. Výstup z řady nejde.
+- **Řada je čtyřikrát:** otevřená strana je po ruce v každé čtvrtině; vnitřní kolo má s čím lícovat, ať dojede kamkoli ([začíná se zespodu](remotefox_analyza_kola.md#zacina-se-zespodu-vnitrnim-kolem-se-toci-na-vnejsim-se-cte-a-proto-je-rada-ctyrikrat)).
+- **Obcházení po řádku je vidět v písmu:** slova s `e` u začátku řádku, slova s `a` u konce, `k` před `t`, na každém řádku znovu (I95, I96). Na prstencích 1 a 3 leží za čarou začátku slova s `e` (10 ze 13) a před ní slova s `a` (11 z 12).
+
+![Kolo f57v na skenu s přepisem; slova s e jsou modře, slova s a červeně, slova s obojím fialově. Čtyři paprsky ukazují hranice kopií řady](images/teorie/f57v_slova_s_e_a_s_a.jpg)
+
+- **Cestu říkají postavy:** pohledy 1 → 2 → 3 → 4 → 3; do čtvrtiny 1 neukazuje nikdo ([ruce a pohledy](remotefox_analyza_kola.md#ruce-a-pohledy-postav)).
+- **Klíč na řádek, ne na stránku:** na f66r chce `rary` vnitřní kolo o 157°, `dary`, `qotesy` a `ykaly` ho čtou nakreslené.
+
+### Co z toho plyne
+
+- **Prstence 1 a 3 nejsou zaměnitelné.** Slovo prvního stojí nad místem řady napevno a natočení na něj nesáhne. Slovo třetího stojí napevno nad položkou čtvrtého a k písmenu se dostane až přes natočení. Zamíchaný je jen výstup přes třetí prstenec.
+- **Čtvrtý prstenec slévá.** `l` v něm stojí pětkrát, `y` a `s` třikrát (`s` v řadě není), a má 35 položek proti 68 místům řady. Víc písmen padne na totéž: časté tvary a stejný popisek u různých věcí.
+- **Čtyři kopie řady dávají čtyři převody.** Pod týmž místem leží v každé čtvrtině jiná položka čtvrtého prstence ([loukotě](remotefox_analyza_kola.md#loukote-co-lezi-pod-kterym-znakem-rady)).
+- **Uvnitř řádku se střídají čtyři převody podle místa,** ne podle předchozího slova. Totéž písmeno dá na začátku řádku jiný výstup než na konci; na stejném místě dvou řádků se stejným znakem před sebou stejný.
+- **Psané slovo unese dvě až tři latinská písmena:** 4,4 znaku po 1,9 bitu proti 2,7 až 3,5 bitu na písmeno (A6, A2). Vychází slabika na slovo; jednoslovný popisek je slabika nebo zkratka.
+- **Šev přestává být klíč.** Konec slova nic nenastavuje. Dešifrování posledním znakem jako klíčem slova neprovázalo ([pokus 23](remotefox_analyza_spojeni_dokumentu.md#pokus-23-desifrovani-poslednim-znakem-predchoziho-slova-bez-znalosti-kola)).
+
+### Šev jako krok po řadě
+
+![Sedmnáct znaků jedné kopie řady vyříznutých ze skenu vedle sebe, pod každým číslo místa, čtení a čtyři čísla z textu knihy: kolik slov jím začíná, kolik jím končí, kolik prvních slov řádků a kolik prvních slov odstavců jím začíná](images/teorie/f57v_rada_zacina_konci.jpg)
+
+Kolikrát častěji než jinde začíná další slovo daným znakem, pro první čtyři místa řady:
+
+| konec \ začátek | `o` (1) | `l` (2) | `d` (3) | `r` (4) |
+|---|---|---|---|---|
+| `-o` (1) | 0,27 | **3,91** | **3,39** | **5,60** |
+| `-l` (2) | 0,86 | 0,78 | 1,17 | 0,81 |
+| `-d` (3) | 0,89 | 1,23 | 0,52 | 0,74 |
+| `-r` (4) | 1,24 | 0,25 | 0,33 | 0,23 |
+
+- **Po `-o` jdou `l`, `d`, `r`:** tři místa řady hned za `o`. 460 dvojic.
+- **Dozadu po řadě nic nad 1,3; tentýž znak všude pod 1.**
+- **Od `-l` a `-d` dopředu nic:** 1,17, 0,81, 0,74. Krok po řadě vysvětlí jeden řádek tabulky.
+- **Hypotéza k tomu: kraje slova nesou polohu, jádro zprávu.** Na třetím prstenci stojí jedno jádro v rámech po řadě `o`, `l`, `d`, `r` (`okeeod`, `lkeeol`, `dkedar`, `rkedam`), a kniha píše totéž slovo pod `o` a hned za ním pod `l` sedmkrát ([rámy](remotefox_analyza_kola.md#hypoteza-prstence-ukazuji-ramy-kolem-jednoho-jadra-a-dvojice-znacek-je-ram-napsany-zvlast)).
+- **Hlavní objem švu z řady není:** po `-y` jde `qo` (8 778 dvojic), po `-n` jde `ch` a `o`, po `-s`, `-r` a `-d` jde `a` (4,72, 3,28, 2,34). `q`, `ch`, `n` a `a` v řadě nejsou; tenhle šev by vznikal až v kroku 3.
+
+### Kde je v řadě `a` a které `r` je `s`
+
+> ?? **RemoteFox, 13. 10. 2026:** „`v` skoro určitě nebude `a`. `a` bude `169v`, 170, 171 nebo 172; `v` to teoreticky být taky může, ale nevím.“ A k dvěma `r` řady (4. a 12. místo): „Ono to oboje vypadá jako 2, reálně to nedává smysl a jedno z toho bude muset bejt `s`.“
+
+Pravidlo z řádku `-o`: další slovo začíná jedno až tři místa za koncem předchozího. `a` jde po `-s` 4,72krát, po `-r` 3,28krát, po `-d` 2,34krát, po `-e` 0,44krát, po `-y` 0,14krát.
+
+| kandidát na `a` | místo | co říká šev |
+|---|---|---|
+| `169v` | 10 | nesedí: `r` je šest míst před ním, druhé `r` dvě za ním |
+| 170 | 13 | sedí, když háček na konci slova je dvanácté místo: krok o jedno; `y` dvě místa za ním, `e` tři |
+| 171 | 14 | sedí stejně, krok o dvě; `y` hned za ním. Ve čtvrtém prstenci stojí `171` `ar` těsně u sebe |
+| 172 | 17 | proti: leží dvě místa za `y` a jedno za `e`, a po těch `a` skoro nejde |
+| `v` | 5 | sedí s `r` na čtvrtém místě: krok o jedno, od `d` o dvě |
+
+Které ze dvou míst je `s`, šev nerozhodne:
+
+| | 4 = `r`, 12 = `s` | 4 = `s`, 12 = `r` |
+|---|---|---|
+| po `-o` další slovo o tři místa dál | `r` 5,60 | `s` 2,34 |
+| háček a hned za ním `a` na 170 nebo 171 | `-s` → `a` 4,72 | `-r` → `a` 3,28 |
+| značky, které vyjdou jako sousedé | `s y` (12 a 15) | `a r` (13 a 12) |
+| co zůstane bez místa | `-o` → `s`, `-r` → `a` | `-o` → `r`, `-s` → `a` |
+
+- **První volba vysvětlí dvě nejsilnější dvojice, druhá dvě slabší.** Obě stojí na tom, že `a` je 170 nebo 171, a to je vybrané podle háčku na dvanáctém místě: zčásti kruh.
+- **Rámy třetího prstence jdou `o`, `l`, `d`, `r`:** čtvrté slovo, `rkedam`, začíná `r`.
+- **`r` a `s` se ve švu chovají stejně z obou stran:**
+
+| | `r` | `s` |
+|---|---|---|
+| začíná slovo po `-o` | 5,60 | 2,34 |
+| začíná slovo po `-y` | 1,57 | 1,40 |
+| jako konec, před `a` | 3,28 | 4,72 |
+| jako konec, před `o` | 1,24 | 1,16 |
+| jako konec, před `y` | 1,19 | 1,27 |
+
+- **Čtení, při kterém se vybírat nemusí:** háček je jeden znak na dvou místech řady. Čtvrté místo dává, že přichází po `-o`, dvanácté, že po něm jde `a`.
+- **Deváté místo, `f` / `p`:** jediné místo řady, které se mezi kopiemi mění, a spořádaně (`f`, `f`, `p`, `p`): jedno místo pro dvě písmena. `k`/`q` to spíš není (latinka má na ten zvuk tři písmena a slila by je do `c`); `u`/`v` nebo `i`/`j` jsou v dobovém písmu jedno písmeno ve dvou tvarech.
+
+### Co nesedí
+
+- **Znaky, kterými kniha nepíše, stojí i mimo řadu:** `v`, 170 a 171 ve čtvrtém prstenci, 172 a `vo` ve třetím, `v`, `vs` a `v r` v prvním.
+- **Dvanáct znaků řady kniha píše běžně.** Otevřená strana a výstup sdílejí písmo; znak řady v textu pak neznamená písmeno, na jehož místě v řadě stojí.
+- **Třetina míst nemá v nakreslené poloze na co padnout:** z 68 loukotí padne ve čtvrtém prstenci 24 na znak, 21 na slovo a 23 do mezery.
+- **Test se stavem „místo slova v řádku“ u rukou 2 a 3 nic nenašel** (I42); měřil, jestli stav mění, co po slově následuje, ne střídání převodů.
+- **Při abecedním pořadí vyjde deváté místo na `l`,** ne na dvojici písmen.
+
+### Co se tím mění proti postupu z 6. 10.
+
+- **Kolo se po každém slově nenastavuje posledním znakem.** Nastaví se na začátku řádku a pak se obchází.
+- **Prstence 1 a 3 do šifrování vstupují:** je to výstup kroku 3, ne jen pravidla stranou.
+- **Řada není zásoba znaků nastavení,** je to otevřená strana.
 
 ## Co si myslím
 

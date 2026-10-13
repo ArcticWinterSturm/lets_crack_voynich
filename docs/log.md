@@ -35,3 +35,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - volná nula ještě: místo ve slově ofr +0,28, latin +0,33, frm +0,32, oldczech +0,30; klíč jiný v každém stavu ofr +0,16, latin +0,09, mhg +0,19; třídní nuly pro ně ve frontě
 - stroje: VPS 6, Pi 3, staging rfoxstaging 14 jader; fronty `lamac_queue.py`, přehled `lamac_prehled.py`
 
+
+### 13. 10. 19:35 · Latinka na řadě: postup šifrování, hypotéza RemoteFox (čtení `seam_table_figure_run.txt`; voynich-73)
+- postup: písmeno → místo řady (1 až 17) → položka čtvrtého prstence po natočení → slovo nebo značky prstence 3 nebo 1; klíč na začátku řádku, uvnitř řádku se obchází
+- abecedy: latinka se samohláskami 17 (`k`, `q` → `c`, `z` → `s`, bez `h`, `x`, `u` = `v`); do 13 jen čtyři samohlásky a slitá znělost; futhark 16, arabská kostra 15 (počty z hlavy)
+- šev, ruce 2 a 3, první znak dalšího slova: po `-o` `l` 3,91, `d` 3,39, `r` 5,60 (460 dvojic); `-l` → `d` 1,17, `-l` → `r` 0,81, `-d` → `r` 0,74; dozadu nejvýš 1,24, tentýž znak 0,23 až 0,78
+- `a` po `-s` 4,72, `-r` 3,28, `-d` 2,34, `-e` 0,44, `-y` 0,14: 170 a 171 sedí s háčkem na 12. místě, 172 proti, `169v` ne
+- `r` proti `s`: po `-o` 5,60 / 2,34, před `a` 3,28 / 4,72, před `o` 1,24 / 1,16, před `y` 1,19 / 1,27 → šev je nerozliší
+- čtvrtý prstenec: `l` 5krát, `y` 3krát, `s` 3krát, 35 položek na 68 míst řady
+→ hypotéza zapsána, neměřeno proti náhodě; krok po řadě vysvětlí jen řádek `-o`

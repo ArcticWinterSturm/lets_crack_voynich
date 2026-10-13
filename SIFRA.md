@@ -29,6 +29,7 @@ Plné znění (105 kB, všechny tabulky a postupy) je v [archivu](docs/archiv/SI
 - **Na kole a ne v knize:** prstence 1 a 3 mají 16 slov, která kniha jinde nepíše, 14 u skupiny značek (rozdaná 0,5 %, po opravě 3,5 %). Potvrdit by to mohla díra v knize a předpověď z kola na list; neudělané.
 - **List f66r:** znak na okraji zavírá řádek (11 ze 14 proti 0 z 11) a jde po řadě dopředu (18 dvojic z 24); jako natočení čtené znak za znak nevychází (I72; pokusy 22, 24, 28).
 - **Abeceda:** 13 znaků stojí na kole samo a dělá 72 % textu; po snížení abecedy má čtvrtý prstenec místo pro 94 % znaků f66r, bez místa zůstává `q`, `al`, `am`, holé `a` ([pokus 28](remotefox_analyza_spojeni_dokumentu.md#pokus-28-list-pres-dve-kola-se-snizenou-abecedou)).
+- **Latinka na řadě** (hypotéza RemoteFox, 13. 10. 2026, neměřeno): řada je otevřená strana (17 míst = latinka se samohláskami), čtvrtý prstenec míchá, prstence 1 a 3 převádějí; klíč se nastaví na začátku řádku, pak se kolo obchází. Po `-o` jdou `l`, `d`, `r`, tři místa hned za `o` (3,91 / 3,39 / 5,60krát). [Stránka teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani).
 
 ## Jednotka
 
