@@ -253,7 +253,10 @@ def state_groups(lines: list[list[str]], variant: str, bench: str, null: str) ->
         prev = None
         for i, w in enumerate(words):
             st = state_of(w, i, len(words), prev, variant, bench)
-            keys = [(st, pi) for pi in range(3)] if variant == "position" else [st]
+            if variant == "position":
+                keys = [(st, pi) for pi, part in enumerate(parts(tuple(GLYPHS.findall(w)))) if part != "-"]
+            else:
+                keys = [st]
             for key in keys:
                 if key not in states:
                     states[key] = len(states)
