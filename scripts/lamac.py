@@ -157,7 +157,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--part", choices=("all", "kontrola", "rukopis"), default="all", help="run only the control or only the manuscript (own checkpoint)")
-    p.add_argument("--null", choices=("random", "class", "classbin"), default="class", help="how the states are shuffled for the null: freely, within the class of the word, or within class x half")
+    p.add_argument("--null", choices=("random", "class", "classbin"), default="random", help="how the states are shuffled for the null: freely, within the class of the word, or within class x half")
     return p.parse_args()
 
 
