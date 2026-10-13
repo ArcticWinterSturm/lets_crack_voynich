@@ -420,6 +420,7 @@ class Job:
         self.args = args
         self.lang = lang
         self.drop_cost = drop_cost
+        self.floor = lang.bits(lang.control(20000, random.Random(1)))
         self.path = args.checkpoint
         self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee")
         self.started = time.time()
@@ -434,21 +435,56 @@ class Job:
             print(f"   checkpoint: hotové fáze {sorted(self.state['done'])}, rozdělaná {self.state.get('phase')}")
         self.saved_at = time.time()
 
-    def status(self, phase: str, move: int, cur: float, best: float, phase_started: float, moves_done: int) -> None:
-        """A short state of the job for `watch`, in data/lamac_status/<job>.txt."""
+    def status(self, phase: str, move: int, cur: float, best: float, phase_started: float, moves_done: int, floor: float, start_bits: float) -> None:
+        """
+        The state of the job for `watch`, in data/lamac_status/<job>.txt: the phase, the move, the speed, and the
+        bits on a gauge from the floor (the plain text of the language) to the start (a random key); ● the best,
+        ○ the current; the goal is the floor plus 0.25. Finished phases with their numbers below.
+        """
         now = time.time()
         if now - self.status_at < STATUS_SECONDS:
             return
         self.status_at = now
         speed = moves_done / max(1e-9, now - phase_started)
-        left = (self.args.moves - move) / max(1e-9, speed)
+        left = f"{(self.args.moves - move) / speed / 60:.0f} min" if moves_done else "?"
         k = self.phases.index(phase) + 1 if phase in self.phases else 0
-        done = ", ".join(f"{p.split(':')[1]} {v['bits']:.3f}" for p, v in self.state["done"].items() if p.startswith(phase.split(":")[0]))
-        text = (f"{self.name}  fáze {k}/{len(self.phases)} {phase}  tah {move:,}/{self.args.moves:,} ({move / self.args.moves:.0%})  "
-                f"{speed:,.0f} tahů/s  zbývá {left / 60:.0f} min  bity {cur:.3f} (nejlepší {best:.3f})  "
-                f"běží {(now - self.started) / 60:.0f} min  {time.strftime('%H:%M:%S')}\n  hotové: {done or '-'}\n")
+        part, sub = phase.split(":")
+        label = {"single": "jeden klíč", "states": "klíče po stavech"}.get(sub, "nula " + sub[4:])
+        head = (f"{self.name}  {part} {k}/{len(self.phases)} {label}  {move / self.args.moves:.0%}  {speed:,.0f} tahů/s  "
+                f"zbývá {left}  běží {(now - self.started) / 60:.0f} min  {time.strftime('%H:%M:%S')}")
+        gauge = self.gauge(cur, best, floor, start_bits)
+        done = [(p.split(":")[1], v["bits"]) for p, v in self.state["done"].items() if p.startswith(part + ":")]
+        summary = " · ".join(f"{ {'single': 'jeden klíč', 'states': 'stavy'}.get(n, 'nula') } {b:.2f}" for n, b in done) or "–"
+        verdict = self.verdict(part, done, floor)
         self.args.status_dir.mkdir(parents=True, exist_ok=True)
-        (self.args.status_dir / f"{self.name}.txt").write_text(text)
+        (self.args.status_dir / f"{self.name}.txt").write_text(f"{head}\n{gauge}\nhotové fáze: {summary}{verdict}\n")
+
+    @staticmethod
+    def gauge(cur: float, best: float, floor: float, start: float, width: int = 28) -> str:
+        best = min(best, cur)
+        if best < floor - 0.05:
+            return f"bity  teď {cur:.2f}  nejlepší {best:.2f}  POD DNEM {floor:.2f}: podezřelé, skóre se dá ošidit"
+        span = max(0.3, start - floor)
+        cells = [" "] * width
+        for value, mark in ((cur, "○"), (best, "●")):
+            i = int(round((value - floor) / span * (width - 1)))
+            cells[max(0, min(width - 1, i))] = mark
+        return f"bity  dno {floor:.2f} ├{''.join(cells).replace(' ', '─')}┤ {start:.2f} náhodný klíč    teď {cur:.2f}  nejlepší {best:.2f}  cíl ≤ {floor + 0.25:.2f}"
+
+    @staticmethod
+    def verdict(part: str, done: list, floor: float) -> str:
+        bits = dict(done)
+        if "states" not in bits:
+            return ""
+        nulls = [b for n, b in done if n.startswith("null")]
+        if not nulls:
+            return ""
+        m = sum(nulls) / len(nulls)
+        gain = m - bits["states"]
+        if part == "kontrola":
+            ok = bits["states"] <= floor + 0.25 and gain >= 0.1
+            return f"\nzisk  náhodné stavy {m:.2f} → klíče po stavech {bits['states']:.2f} = {gain:+.2f}   (kontrola chce ≥ 0.10 a bity ≤ {floor + 0.25:.2f})  {'✔ prošla' if ok else '✖ neprošla'}"
+        return f"\nzisk  náhodné stavy {m:.2f} → klíče po stavech {bits['states']:.2f} = {gain:+.2f}   (noc dávala +0.06 až +0.13, kontroly +0.1 až +0.5)"
 
     def save(self, running: dict | None = None) -> None:
         if not self.path:
@@ -464,7 +500,7 @@ class Job:
         self.state["finished"] = True
         self.save(None)
 
-    def anneal(self, name: str, items: list, n_states: int, big: set) -> tuple[float, list[dict], Scorer]:
+    def anneal(self, name: str, items: list, n_states: int, big: set, floor: float) -> tuple[float, list[dict], Scorer]:
         """One annealing, resumed from the checkpoint when it is the running phase; its numbers kept when done."""
         sc = Scorer(items, self.lang, self.drop_cost)
         signs_in = defaultdict(set)
@@ -482,17 +518,20 @@ class Job:
             start = running["move"]
             rng.setstate(json_to_rng(running["rng"]))
             best_bits, best_keys = running["best_bits"], [dict(k) for k in running["best_keys"]]
+            start_bits = running.get("start_bits", best_bits)
             print(f"   {name}: pokračuju od tahu {start}")
+            sc.set_keys(keys)
         else:
             keys = [{x: rng.choices(sc.letters, sc.weights)[0] for x in all_signs} for _ in range(n_states)]
             start, best_bits, best_keys = 0, math.inf, None
-        sc.set_keys(keys)
+            sc.set_keys(keys)
+            start_bits = sc.score()
         cur = sc.score()
         moves = self.args.moves
         phase_started = time.time()
         for m in range(start, moves):
             if m % 2000 == 0:
-                self.status(name, m, cur, best_bits, phase_started, m - start)
+                self.status(name, m, cur, best_bits, phase_started, m - start, floor, start_bits)
             t = 0.08 * (1 - m / moves) + 0.001
             s = rng.randrange(n_states)
             if not signs_in[s]:
@@ -521,7 +560,7 @@ class Job:
             else:
                 sc.undo_all(undo)
             if self.path and time.time() - self.saved_at > CHECKPOINT_SECONDS:
-                self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "best_bits": best_bits, "best_keys": best_keys or keys})
+                self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "best_bits": best_bits, "best_keys": best_keys or keys, "start_bits": start_bits})
         if best_keys is None or cur <= best_bits:
             best_bits, best_keys = cur, [dict(k) for k in keys]
         sc.set_keys(best_keys)
@@ -549,15 +588,16 @@ class Job:
         return new
 
     def report(self, label: str, items: list, n_states: int, big: set, plain_bits: float | None, lines: list | None = None, draws: int = 1) -> tuple[float, list[dict], float]:
+        floor = plain_bits if plain_bits is not None else self.floor
         single = [[(0, xs) for _, xs in row] for row in items]
-        b1, _k1, _ = self.anneal(f"{label}:single", single, 1, big)
-        bs, ks, sc = self.anneal(f"{label}:states", items, n_states, big)
+        b1, _k1, _ = self.anneal(f"{label}:single", single, 1, big, floor)
+        bs, ks, sc = self.anneal(f"{label}:states", items, n_states, big, floor)
         decoded = sc.decoded_rows([0, 1, 2])
         pieces, share = self.lang.segment(sc.stream(), min_len=5)
         words = " ".join(p for p in pieces if len(p) >= 5 and p in self.lang.lexicon)[:120]
         nulls, null_keys = [], None
         for k in range(draws):
-            nb, nk, _ = self.anneal(f"{label}:null{k}", relabel_random(items, random.Random(1000 + k)), n_states, big)
+            nb, nk, _ = self.anneal(f"{label}:null{k}", relabel_random(items, random.Random(1000 + k)), n_states, big, floor)
             nulls.append(nb)
             null_keys = null_keys or nk
         m = sum(nulls) / len(nulls)
