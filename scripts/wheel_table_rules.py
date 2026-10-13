@@ -20,7 +20,8 @@ Measure   coverage: how many words (A) or runs (B) of the sample are touched; th
 Control   none beyond the shuffled table; the language model is the one of lamac.py.
 Text      250 lines of hands 2 and 3 as in lamac.py (sample 11), signs as lamac.signs_of with benches as signs.
 
-Run from data/: PYTHONPATH=../scripts python ../scripts/wheel_table_rules.py --lang ofr --hypotheses r3,r1,r4 > wheel_table_rules_r_run.txt
+Run from data/ (the checkpoint and status are named table_<hypotheses>_<lang>):
+PYTHONPATH=../scripts python ../scripts/wheel_table_rules.py --lang ofr --hypotheses r3 --checkpoint checkpoints/table_r3_ofr.json > wheel_table_rules_r3_run.txt
 """
 
 from __future__ import annotations
@@ -87,7 +88,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def fake_args(args: argparse.Namespace) -> argparse.Namespace:
-    return argparse.Namespace(variant="table", lang=args.lang, bench="sign", hand="23", sample=args.sample, moves=args.moves,
+    return argparse.Namespace(variant="table_" + args.hypotheses.replace(",", "-"), lang=args.lang, bench="sign", hand="23", sample=args.sample, moves=args.moves,
                               restarts=1, draws=args.draws, control_draws=0, part="rukopis", checkpoint=args.checkpoint,
                               status_dir=Path("lamac_status"), cap=2, freq_cost=0.0, tie_cost=0.5, control_deviation=0.4, null="random")
 
