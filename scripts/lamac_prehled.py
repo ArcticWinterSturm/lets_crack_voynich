@@ -258,20 +258,20 @@ def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cel
     if c_states is not None and c_nulls:
         c_gain = sum(c_nulls) / len(c_nulls) - c_states
         ok = c_gain >= 0.1 and (cells is None or cells >= 15)
-        parts.append(f"kontrola {'✔ prošla' if ok else '✖ neprošla'}")
+        parts.append("kdyby Voynich byl tahle šifra, lamač by ji našel" if ok else "lamač by tuhle šifru ani nenašel, výsledek na Voynichu neříká nic")
     m_single, m_states, m_nulls = manuscript
     if m_states is not None and m_nulls:
         mean = sum(m_nulls) / len(m_nulls)
         spread = max(m_nulls) - min(m_nulls)
         gain = mean - m_states
         if gain >= 0.1 and gain > 2 * spread:
-            parts.append("✔ ANO (třídní nula)" if "nullclass" in name else "? nad nulou (slabá nula)")
+            parts.append("VOYNICH: stavy nesou klíč, číst klíče a řádky ve výpisu" if "nullclass" in name else "VOYNICH: něco tam je; jestli šifra, nebo jen nakreslené stavy, řekne třídní nula")
         elif gain < 0.05 or gain <= spread:
-            parts.append("✖ NE")
+            parts.append("VOYNICH: tahle šifra to není")
         else:
-            parts.append("? nerozhodnuto")
+            parts.append("VOYNICH: nerozhodnuto, slabý rozdíl")
         if len(m_nulls) < 3 and "kontrola" not in name:
-            parts[-1] += f" [{len(m_nulls)}/3 nul]"
+            parts[-1] += f" (zatím {len(m_nulls)} nuly ze 3)"
     return gain, "  ".join(parts)
 
 
