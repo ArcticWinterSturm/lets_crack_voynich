@@ -308,7 +308,8 @@ def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cel
         spread = max(m_nulls) - min(m_nulls)
         gain = mean - m_states
         if gain >= 0.1 and gain > 2 * spread:
-            parts.append("VOYNICH: stavy nesou klíč, číst klíče a řádky ve výpisu" if "nullclass" in name else "VOYNICH: něco tam je; jestli šifra, nebo jen nakreslené stavy, řekne třídní nula")
+            strong = ("nullclasspart" in name) if name.startswith("position") else ("nullclass" in name)
+            parts.append("VOYNICH: stavy nesou klíč, číst klíče a řádky ve výpisu" if strong else "VOYNICH: něco tam je; jestli šifra, nebo jen nakreslené stavy (u místa ve slově i část slova), řekne silnější nula")
         elif gain < 0.05 or gain <= spread:
             parts.append("VOYNICH: tahle šifra to není")
         else:

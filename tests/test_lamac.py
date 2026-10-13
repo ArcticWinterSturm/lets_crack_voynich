@@ -287,3 +287,12 @@ def test_class_null_shuffles_states_only_within_the_class():
     assert [s for row in shuffled for s, _ in row] != [s for row in items for s, _ in row]
     finer = lamac.state_groups(lines, "states64", "sign", "classbin")
     assert len(set(finer)) == 8
+
+
+def test_classpart_null_keeps_the_part_of_the_word():
+    lines = lamac.lines_of("23")[:40]
+    items, n_states = prepare(lines, "position", "sign")
+    groups = lamac.state_groups(lines, "position", "sign", "classpart")
+    assert len(groups) == n_states and len(set(groups)) <= 12
+    coarse = lamac.state_groups(lines, "position", "sign", "class")
+    assert len(set(coarse)) == 4

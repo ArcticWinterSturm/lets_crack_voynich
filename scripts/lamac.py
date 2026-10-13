@@ -157,7 +157,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--part", choices=("all", "kontrola", "rukopis"), default="all", help="run only the control or only the manuscript (own checkpoint)")
-    p.add_argument("--null", choices=("random", "class", "classbin"), default="random", help="how the states are shuffled for the null: freely, within the class of the word, or within class x half")
+    p.add_argument("--null", choices=("random", "class", "classbin", "classpart"), default="random", help="how the states are shuffled for the null: freely, within the class of the word, within class x half, or (position) within class x part of the word")
     return p.parse_args()
 
 
@@ -258,7 +258,8 @@ def state_groups(lines: list[list[str]], variant: str, bench: str, null: str) ->
                 if key not in states:
                     states[key] = len(states)
                     base = key[0] if variant == "position" else key
-                    groups[states[key]] = (base[0],) if null == "class" else (base[0], base[1])
+                    part = key[1] if variant == "position" else 0
+                    groups[states[key]] = {"class": (base[0],), "classbin": (base[0], base[1]), "classpart": (base[0], part)}[null]
             prev = GLYPHS.findall(w)[-1]
     names = {g: i for i, g in enumerate(sorted(set(groups.values())))}
     return [names[groups[s]] for s in range(len(states))]
@@ -649,8 +650,8 @@ class Job:
             why = "lamač umí vrátit zasazený klíč" if ok else ("bity nedošly k čistému textu" if bits["states"] > floor + 0.25 else "zisk pod 0,10, stavy nepomohly")
             return head + f"\nverdikt: {'✔ PROŠLA' if ok else '✖ NEPROŠLA'} — {why}" + ("" if ok else "; čísla rukopisu se tím pádem nedají číst")
         if gain >= 0.1 and gain > 2 * spread:
-            if self.args.null == "random":
-                return head + "\nverdikt: ? NAD NULOU náhodných stavů — ale ta nula je slabá (stavy jsou dané obsahem slova); rozhodne běh s nulou držící třídu (--null class)"
+            if self.args.null == "random" or (self.args.variant == "position" and self.args.null != "classpart"):
+                return head + "\nverdikt: ? NAD NULOU — ale ta nula je slabá (stavy jsou dané obsahem a částí slova); rozhodne nula držící třídu, u místa ve slově třídu i část (--null classpart)"
             return head + f"\nverdikt: ✔ ANO — klíč závislý na stavu vysvětlí text líp než nula držící {'třídu' if self.args.null == 'class' else 'třídu i půlku'}; číst klíče a rozluštěné řádky ve výpisu"
         if gain < 0.05 or gain <= spread:
             return head + "\nverdikt: ✖ NE — zisk je v rozpětí nul nebo pod 0,05; stavy neříkají, jak číst znaky"
