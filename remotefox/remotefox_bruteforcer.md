@@ -66,6 +66,18 @@ Na konci výpisu je klíč každého stavu, klíč jedné nuly (jak vypadá „j
 
 Zisk je pětina až desetina toho, co dá zasazený klíč. Slovník sbírá odpad z krátkých slov (`sssiii`, `iiii`, `uuen`), proto má stará čeština víc než svá kontrola. Rukopis dosáhne bitů čistého jazyka i pod jedním klíčem: text je málo entropický, samotné bity nic neříkají. Nula byla z jednoho zamíchání, takže +0,24 u staré francouzštiny s místem ve slově se nedá číst; první vlna to měří znovu s nulou třikrát. Výpisy `data/state_sudoku_fast_ee_*_run.txt`.
 
-**První vlna, `lamac.py`, běží od 13. 10. 13:35:** VPS 64 a 144 stavů × stará francouzština, latina, střední horní němčina; Pi místo ve slově × stará francouzština. Stav `data/lamac_status/`, výpisy `data/lamac_<varianta>_<jazyk>_run.txt`. Výsledky sem doplním (I115).
+**První vlna, `lamac.py`, 13. 10. odpoledne, I115: ne.** Lavice a rodina `a` jako znaky, políčko 0 až 3 písmena, 250 řádků, milion tahů, nula třikrát.
+
+| varianta | nad volnou nulou | nad nulou držící třídu | kontrola: písmen správně |
+|---|---|---|---|
+| 64 stavů (ofr / latin / mhg) | +0,14 / +0,16 / +0,19 | −0,03 / +0,03 / +0,07 | 49 / 34 / 20 % |
+| 144 stavů | +0,20 / +0,14 / +0,19 | +0,06 / +0,06 / +0,05 | 28 / 24 / 18 % |
+| 144 stavů, nula uvnitř třídy × půlky (ofr) | | +0,01 | |
+| stav = stránka, 12 stránek | +0,05 / +0,02 / +0,02 | | 59 / 43 / 35 % |
+| homofony, až 6 znaků na písmeno | +0,12 / +0,10 / +0,13 | | 20 / 23 / 9 % (neprošla) |
+| místo ve slově (ofr / latin / frm / oldczech) | +0,28 / +0,33 / +0,32 / +0,30 | běží | 16 / 18 / 17 / 17 % |
+| klíč jiný v každém stavu | +0,16 / +0,09 / +0,19 | běží | 40 / 38 / 20 % |
+
+Čtení: zisk nad volnou nulou je ve všech jazycích stejný a zmizí, jakmile nula míchá stavy jen uvnitř třídy slova. Stavy jsou dané obsahem slova (E má `e`, A má rodinu `a`), takže klíč per stav vyhrává jen tím, že si přizpůsobí písmena znakům častým ve svém stavu. Klíč podle 64 nebo 144 stavů text nenese; ani klíč na stránku. Rozluštěné řádky (`eeieetresiestsse…`) vypadají francouzsky stejně jako řádky z nuly. Co zbývá z téhle rodiny: místo ve slově a klíč jiný v každém stavu, obojí s třídní nulou ve frontě. Výpisy `data/lamac_*_run.txt`, přehled `scripts/lamac_prehled.py`.
 
 **Soubory:** `scripts/lamac.py`, `scripts/state_sudoku_fast.py`, `scripts/state_sudoku.py`, `scripts/language_model.py`, obrázky `scripts/bruteforcer_figures.py`.

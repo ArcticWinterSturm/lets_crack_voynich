@@ -107,15 +107,15 @@ Dnešní lamač bere kolo jen přes čtvrtinu (třídu slova). Páry naproti sob
 
 | vlna | varianta | vstup | stav | klíč | kolik |
 |---|---|---|---|---|---|
-| 1 | hlavní běh, lavice jako znak, volný počet písmen | 250 řádků | 64 | 0–3 písmena po stavech | 3 jazyky |
-| 1 | totéž, čtvrtiny řádku | 250 řádků | 144 | totéž | 3 jazyky |
-| 1 | místo ve slově | 250 řádků | 248 | totéž | stará francouzština |
+| 1 | hlavní běh, lavice jako znak, volný počet písmen | 250 řádků | 64 | 0–3 písmena po stavech | hotovo: ne (I115) |
+| 1 | totéž, čtvrtiny řádku | 250 řádků | 144 | totéž | hotovo: ne (I115) |
+| 1 | místo ve slově | 250 řádků | 248 | totéž | nad volnou nulou +0,3; třídní nula běží |
 | 1 | primitivní pravidla z párů na kole | řádky | pár, ±6 políček | pravidlo | hotovo: ne (I114) |
-| 1 | stav = stránka | 12 celých stránek | stránka | po stavech | 3 jazyky, ve frontě |
+| 1 | stav = stránka | 12 celých stránek | stránka | po stavech | hotovo: ne (I115) |
 | 2 | dvoustupňový přes kolo: naproti / paprsek / pravidlo × vstupní a výstupní prstenec (i per stav) | řádky + listy | otočení volné (17) nebo ze znaku; vstupní prstenec per stav | jeden klíč | po jedné kombinaci |
 | 2 | klíč do tříd písmen (samohláska / souhláska) | 250 řádků | 64 | třídy | 3 jazyky |
 | 3 | jen šev, jen třída, místo v řádku přímo | 250 řádků | 9 / 4 / 72 | po stavech | 1 jazyk |
-| 1 | homofony: až 6 znaků na písmeno, cena za četnosti písmen | 250 řádků | 64, místo ve slově | obrácený směr | 3 jazyky + ofr, ve frontě |
+| 1 | homofony: až 6 znaků na písmeno, cena za četnosti písmen | 250 řádků | 64, místo ve slově | obrácený směr | hotovo: kontrola neprošla, nic neříká (I115) |
 | 3 | část slova a časté slovo jako jednotka | 250 řádků | 64 | hrubší jednotka | 1 jazyk |
 | 3 | jádro jako číslo | 250 řádků | | pořadí v abecedě, posun, index do řady | levné |
 

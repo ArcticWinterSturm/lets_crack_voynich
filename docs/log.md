@@ -27,3 +27,11 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - 21 475 slov rukou 2 a 3, 7 022 typů knihy; nula 200 párů z 15 nejčastějších glyfů: průměr 0,186, sd 0,209, medián 0,099
 - `d`→`o` 0,498 (20/200), `s`→`y` 0,554 (12/200), `m`→`l` 0,610 (6/200, 105 slov); `o`→`d` 0,200, `l`→`o` 0,284, `a`→`r` 0,006; okna ±6 bez řádu → I114: ne
 
+### 13. 10. 18:42 · Lamač s klíčem po stavech proti třídní nule (`lamac.py`; voynich-fa)
+- volná nula: 64 stavů ofr +0,14, latin +0,16, mhg +0,19; 144 stavů +0,20 / +0,14 / +0,19; rozpětí nul 0,01–0,06
+- třídní nula: 64 stavů −0,03 / +0,03 / +0,07; 144 stavů +0,06 / +0,06 / +0,05; třída × půlka +0,01 → I115: ne
+- stránka (12 stránek): +0,02 / +0,02 / +0,05, kontrola 35–59 % písmen → ne
+- kontroly (zasazený klíč po stavech): zisk +0,21–0,33, písmen správně 64 stavů 20–49 %, 144 stavů 18–28 %, místo ve slově 16–18 %, homofony 8–23 % (neprošly)
+- volná nula ještě: místo ve slově ofr +0,28, latin +0,33, frm +0,32, oldczech +0,30; klíč jiný v každém stavu ofr +0,16, latin +0,09, mhg +0,19; třídní nuly pro ně ve frontě
+- stroje: VPS 6, Pi 3, staging rfoxstaging 14 jader; fronty `lamac_queue.py`, přehled `lamac_prehled.py`
+

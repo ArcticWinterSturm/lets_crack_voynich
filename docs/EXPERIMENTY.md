@@ -1213,6 +1213,13 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Soubory:** `scripts/wheel_pair_rules.py`, `data/wheel_pair_rules_run.txt`, FAKTA I114, [zápis](../remotefox/remotefox_analyza_kola_pokusy.md#jsou-pary-znacek-kola-primitivni-prepisovaci-pravidla)
 
+### Lamač: znak → 0 až 3 písmena, klíč po stavech, proti nule držící třídu slova
+**Výsledek:** **ne** pro 64 a 144 stavů a pro stav = stránka. Nad volnou nulou +0,14 až +0,20 bitu, nad nulou míchající stavy jen uvnitř třídy slova −0,03 až +0,07: zisk byl volnost klíče na četnostech znaků. Stránka +0,02 až +0,05 s kontrolou v pořádku.
+
+**Meze:** homofony kontrolu nevrací (8 až 23 % písmen); místo ve slově a klíč jiný v každém stavu mají zatím jen volnou nulu; kontrola vrací 20 až 49 % písmen, přesný klíč z tří až osmi výskytů na políčko nejde.
+
+**Soubory:** `scripts/lamac.py`, `scripts/lamac_queue.py`, `scripts/lamac_prehled.py`, `data/lamac_*_run.txt`, FAKTA I115, [stránka lamače](../remotefox/remotefox_bruteforcer.md)
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů
