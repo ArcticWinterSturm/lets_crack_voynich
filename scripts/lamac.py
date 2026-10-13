@@ -454,7 +454,8 @@ class Job:
             if self.state.get("finished"):
                 print("   checkpoint říká hotovo, nic se nepočítá")
                 sys.exit(0)
-            print(f"   checkpoint: hotové fáze {sorted(self.state['done'])}, rozdělaná {self.state.get('phase')}")
+            running = self.state.get("phase")
+            print(f"   checkpoint: hotové fáze {sorted(self.state['done'])}, rozdělaná {running['name'] + ' od tahu ' + str(running['move']) if running else 'žádná'}")
         self.saved_at = time.time()
 
     def status(self, phase: str, move: int, cur: float, best: float, phase_started: float, moves_done: int, floor: float, start_bits: float) -> None:
@@ -478,6 +479,9 @@ class Job:
         done = [(p.split(":")[1], v["bits"]) for p, v in self.state["done"].items() if p.startswith(part + ":")]
         summary = " · ".join(f"{ {'single': 'jeden klíč', 'states': 'stavy'}.get(n, 'nula') } {b:.2f}" for n, b in done) or "–"
         verdict = self.verdict(part, done, floor)
+        sample = self.state["done"].get(f"{part}:states", {}).get("sample")
+        if sample:
+            verdict += f"\nrozluštěno (první řádek): {sample}   (čti: slova jazyka, nebo salát?)"
         self.args.status_dir.mkdir(parents=True, exist_ok=True)
         (self.args.status_dir / f"{self.name}.txt").write_text(f"{head}\n{gauge}\nhotové fáze: {summary}{verdict}\n")
 
@@ -493,20 +497,26 @@ class Job:
             cells[max(0, min(width - 1, i))] = mark
         return f"bity  dno {floor:.2f} ├{''.join(cells).replace(' ', '─')}┤ {start:.2f} náhodný klíč    teď {cur:.2f}  nejlepší {best:.2f}  cíl ≤ {floor + 0.25:.2f}"
 
-    @staticmethod
-    def verdict(part: str, done: list, floor: float) -> str:
+    def verdict(self, part: str, done: list, floor: float) -> str:
+        """What the finished phases say, in words: nothing yet, or the gain and a verdict."""
         bits = dict(done)
-        if "states" not in bits:
-            return ""
         nulls = [b for n, b in done if n.startswith("null")]
-        if not nulls:
-            return ""
+        wanted = self.args.control_draws if part == "kontrola" else self.args.draws
+        if "states" not in bits or len(nulls) < wanted:
+            return "\nco to znamená: zatím nic k posouzení, verdikt až po fázi nul (klíče po stavech proti náhodným stavům)"
         m = sum(nulls) / len(nulls)
+        spread = max(nulls) - min(nulls)
         gain = m - bits["states"]
+        head = f"\n{'KONTROLA' if part == 'kontrola' else 'VOYNICH'}: klíče po stavech {bits['states']:.2f} · náhodné stavy {m:.2f} (rozpětí {spread:.2f}) · zisk {gain:+.2f}"
         if part == "kontrola":
             ok = bits["states"] <= floor + 0.25 and gain >= 0.1
-            return f"\nzisk  náhodné stavy {m:.2f} → klíče po stavech {bits['states']:.2f} = {gain:+.2f}   (kontrola chce ≥ 0.10 a bity ≤ {floor + 0.25:.2f})  {'✔ prošla' if ok else '✖ neprošla'}"
-        return f"\nzisk  náhodné stavy {m:.2f} → klíče po stavech {bits['states']:.2f} = {gain:+.2f}   (noc dávala +0.06 až +0.13, kontroly +0.1 až +0.5)"
+            why = "lamač umí vrátit zasazený klíč" if ok else ("bity nedošly k čistému textu" if bits["states"] > floor + 0.25 else "zisk pod 0,10, stavy nepomohly")
+            return head + f"\nverdikt: {'✔ PROŠLA' if ok else '✖ NEPROŠLA'} — {why}" + ("" if ok else "; čísla rukopisu se tím pádem nedají číst")
+        if gain >= 0.1 and gain > 2 * spread:
+            return head + "\nverdikt: ✔ ANO — klíč závislý na stavu vysvětlí text líp, než dá samotná volnost; číst klíče a rozluštěné řádky ve výpisu"
+        if gain < 0.05 or gain <= spread:
+            return head + "\nverdikt: ✖ NE — zisk je v rozpětí nul nebo pod 0,05; stavy neříkají, jak číst znaky"
+        return head + "\nverdikt: ? NEROZHODNUTO — zisk nad nulami, ale menší než vrací zasazený klíč (0,10); víc nul nebo delší běh"
 
     def save(self, running: dict | None = None) -> None:
         if not self.path:
@@ -586,7 +596,7 @@ class Job:
         if best_keys is None or cur <= best_bits:
             best_bits, best_keys = cur, [dict(k) for k in keys]
         sc.set_keys(best_keys)
-        self.state["done"][name] = {"bits": best_bits, "keys": best_keys}
+        self.state["done"][name] = {"bits": best_bits, "keys": best_keys, "sample": sc.decoded_rows([0])[0][:70]}
         self.save(None)
         return best_bits, best_keys, sc
 

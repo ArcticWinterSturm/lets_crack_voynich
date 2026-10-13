@@ -195,3 +195,19 @@ def test_tiny_anneal_keeps_the_constraints_and_checkpoints(items, lang, tmp_path
     bits2, keys2, _ = again.anneal("rukopis:states", rows, n_states, big, floor=3.3)
     assert bits2 == bits and keys2 == keys
     assert (tmp_path / "s" / "states64_ofr.txt").exists()
+
+
+def test_verdict_in_words(lang, tmp_path):
+    args = argparse.Namespace(variant="states64", lang="ofr", bench="sign", hand="23", sample=12, moves=10,
+                              restarts=1, draws=3, control_draws=1, checkpoint=None, status_dir=tmp_path, part="all")
+    job = Job(args, lang, drop_cost=4.0)
+    assert "zatím nic" in job.verdict("rukopis", [("single", 3.3), ("states", 3.1)], 3.0)
+    assert "zatím nic" in job.verdict("rukopis", [("states", 3.1), ("null0", 3.2)], 3.0)
+    yes = job.verdict("rukopis", [("states", 3.0), ("null0", 3.2), ("null1", 3.21), ("null2", 3.19)], 3.0)
+    assert "✔ ANO" in yes and "+0.20" in yes
+    no = job.verdict("rukopis", [("states", 3.18), ("null0", 3.2), ("null1", 3.21), ("null2", 3.19)], 3.0)
+    assert "✖ NE" in no
+    maybe = job.verdict("rukopis", [("states", 3.13), ("null0", 3.2), ("null1", 3.21), ("null2", 3.19)], 3.0)
+    assert "NEROZHODNUTO" in maybe
+    assert "✔ PROŠLA" in job.verdict("kontrola", [("states", 3.1), ("null0", 3.4)], 3.0)
+    assert "✖ NEPROŠLA" in job.verdict("kontrola", [("states", 3.5), ("null0", 3.7)], 3.0)
