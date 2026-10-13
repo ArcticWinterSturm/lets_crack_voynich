@@ -21,13 +21,14 @@ Kolik rodin: řádově dvacet. Miliony konkrétních klíčů prohledá lamač u
 | znak → písmena, klíč podle stavu slova (`lamac.py`) | třída slova (kde na kole leží) × půlka nebo čtvrtina řádku × poslední znak slova před; 64 nebo 144 tabulek, políčko 0 až 3 písmena | **ne** (I115) |
 | totéž, klíč na stránku | 12 celých stránek, tabulka na stránku | **ne** (I115) |
 | totéž, homofony (až 6 znaků na písmeno) | | kontrola neprošla, **neříká nic** |
-| totéž, klíč na část slova (začátek, jádro, koncovka; 248 tabulek) | | +0,3 nad volnou nulou; **třídní nula běží** |
-| totéž, klíč úplně jiný v každém stavu (bez ceny za odchylku) | | +0,1 až +0,2 nad volnou nulou; **třídní nula běží** |
+| totéž, klíč na část slova (začátek, jádro, koncovka; 248 tabulek) | | +0,3 nad volnou i třídní nulou, ale ta míchala tabulky začátku s koncovkou; **nula třída × část běží** |
+| totéž, klíč úplně jiný v každém stavu (bez ceny za odchylku) | | ofr s třídní nulou +0,01: **ne**; mhg běží |
 | primitivní pravidla z párů značek (`wheel_pair_rules.py`) | `o d` = `o` → `d` v začátku a jádru, ±6 políček | **ne** (I114) |
-| kolo jako tabulka pravidel po úhlu (`wheel_table_rules.py`) | položka prstence ↔ místa řady nad ní, osm hypotéz (prstenec 3, 1, 4, dohromady, střídavě), oba směry | směr A **nic** (−0,05 až +0,04 proti zpřeházené tabulce, 3 až 10 % slov); směr B dobíhá |
+| kolo jako tabulka pravidel po úhlu (`wheel_table_rules.py`) | položka prstence ↔ místa řady nad ní, osm hypotéz (prstenec 3, 1, 4, dohromady, střídavě), oba směry | **ne** (I116): −0,07 až +0,09 proti zpřeházené tabulce, v šumu |
 | kolo řada → řada (`lamac_kolo.py`) | místo řady → místo řady posunem nebo naproti, otočení per stav nebo per řádek, krok po znacích 0 / 1 / hledaný, dvanácté místo `r` nebo `s`; jeden volný klíč míst → písmena | kontrola s novým tahem vrací 46 ze 47 otočení; **běží** na VPS, Pi, staging |
 | kolo řada → kolo 4 → slovo podle části slova (`lamac_slozeny.py`) | řetěz RemoteFox | **padá počítáním** (viz níž); neběží |
 | slovo = písmeno (`lamac_slovo.py`) | typ slova → jedno písmeno, tisíce typů na písmeno, nula = slova zpřeházená | **běží** na staging |
+| postup RemoteFox (b) (`lamac_prstenec3.py`) | kus slova → položka prstence 3 (nebo 1, nebo obou) → znak kola 4 pod ní při otočení řádku → písmeno jedním klíčem | počítáním: 15 ze 17 znaků řady má dvojníka, 10 až 17 výstupů na natočení; kusy prstence 3 skládají slova knihy ve 43,5 %, půlky dvaceti náhodných slov knihy 27 až 74 % (nejsou zvláštní); **běží** na staging |
 
 ## Co vyšlo (I115)
 

@@ -1220,6 +1220,13 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Soubory:** `scripts/lamac.py`, `scripts/lamac_queue.py`, `scripts/lamac_prehled.py`, `data/lamac_*_run.txt`, FAKTA I115, [stránka lamače](../remotefox/remotefox_bruteforcer.md)
 
+### Kolo jako tabulka pravidel po úhlu, osm hypotéz
+**Výsledek:** **ne.** Položka prstence proti místům řady nad ní jako přepisovací pravidlo oběma směry (prstenec 3, 1, 4, dohromady, střídavě po slovech / třídě / čtvrtině řádku) nedělá text pod jedním klíčem jazyku bližší než zpřeházená tabulka: −0,07 až +0,09 bitu, v rozpětí nul.
+
+**Meze:** pravidla jen jako doslovný přepis, bez otočení; zasaženo nejvýš 10 % slov nebo 330 běhů.
+
+**Soubory:** `scripts/wheel_table_rules.py`, `data/wheel_table_rules_*_run.txt`, FAKTA I116
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

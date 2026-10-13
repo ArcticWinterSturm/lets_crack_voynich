@@ -44,3 +44,11 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - `r` proti `s`: po `-o` 5,60 / 2,34, před `a` 3,28 / 4,72, před `o` 1,24 / 1,16, před `y` 1,19 / 1,27 → šev je nerozliší
 - čtvrtý prstenec: `l` 5krát, `y` 3krát, `s` 3krát, 35 položek na 68 míst řady
 → hypotéza zapsána, neměřeno proti náhodě; krok po řadě vysvětlí jen řádek `-o`
+
+### 13. 10. 20:16 · Tabulka pravidel po úhlu a další třídní nuly (`wheel_table_rules.py`, `lamac.py`; voynich-fa)
+- tabulka: směr A (slovo → znaky) rozdíl proti zpřeházené tabulce r3 +0,02, r1 −0,02, r4 −0,04, r31 +0,01, r314 0,00, alt_parity −0,05, alt_class +0,04, alt_quarter −0,03; směr B (běh → položka) r3 +0,09, r1 −0,01, r4 0 (nic zasaženo), r31 −0,07, r314 −0,03, alt_parity −0,07, alt_class −0,02, alt_quarter −0,03 → I116: ne
+- klíč jiný v každém stavu (tie0) s třídní nulou, ofr: +0,01 → ne
+- další jazyky, 64 stavů, volná nula: enhg +0,17, me +0,13, occitan +0,09, italianmed +0,10, castilian +0,09 (kontrola neprošla) → stejný obrázek jako I115
+- místo ve slově: třídní nula ofr dala +0,33, ale míchala tabulku začátku s tabulkou koncovky a podle špatně očíslovaných skupin (test); nová nula třída × část slova běží (Pi ofr, staging latin, oldczech)
+- postup RemoteFox (b): dvojník na kole 4, nad ním prstenec 3: 15 ze 17 znaků řady má dvojníka, 10 až 17 výstupů na natočení; slova knihy z kusů prstence 3 ve 43,5 %, půlky 20 náhodných slov knihy 27 až 74 % (medián 41,5 %) → kusy nejsou zvláštní; lamač `lamac_prstenec3.py` přesto ve frontě (prstenec 3 / 1 / oba × ofr, latin)
+
