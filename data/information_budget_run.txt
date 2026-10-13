@@ -1,0 +1,22 @@
+ruce 2 a 3: 2277 řádků, 22064 slov; odhad na každém pátém slovu z ostatních (17651 učení, 4413 zkouška)
+
+== slovo samo (bity na slovo)
+   H(slovo) 9.99 | H(rám) 5.85 | H(jádro) 6.30 | H(jádro | rám) 5.07 | H(rám | jádro) 4.48 | rám + jádro | rám = 10.92
+
+== co o rámu říká kontext
+   H(rám | šev) 5.69 | H(rám | místo v řádku) 5.74 | H(rám | šev, místo) 5.68 | H(rám | rám slova před) 5.78 | H(rám | šev, místo, rám před) 5.84
+
+== co o jádru říká kontext
+   H(jádro | šev) 6.37 | H(jádro | rám, šev, místo) 5.54 | H(jádro | jádro slova před) 6.51 | H(jádro | rám, šev, místo, jádro před) 5.84
+
+== rozpočet (bity na slovo; kontext = nejlepší z výše uvedených, řidší kontext nesmí stát víc než chudší)
+   slovo samo 9.99 = rám 5.85 + jádro | rám 5.07
+   kontext (šev, místo, slovo před) dává: z rámu 0.17, z jádra 0.00
+   volný obsah po kontextu: rám 5.68 + jádro 5.07 = 10.75 bitu na slovo
+
+== jednotky jazyků (bity na jednotku, odhad na odloženém textu; sám = bez kontextu, v textu = s jednou nebo dvěma jednotkami před)
+   latin      písmeno samo 4.01, v textu 3.15 | slabika sama 8.61, v textu 6.49 (2.5 písmen) | slovo samo 12.01, v textu 11.22 (5.7 písmen)
+   ofr        písmeno samo 3.97, v textu 2.98 | slabika sama 8.55, v textu 6.49 (2.7 písmen) | slovo samo 9.49, v textu 8.22 (4.0 písmen)
+   italianmed písmeno samo 4.01, v textu 3.15 | slabika sama 7.78, v textu 6.12 (2.3 písmen) | slovo samo 10.30, v textu 8.88 (4.3 písmen)
+   mhg        písmeno samo 4.12, v textu 3.19 | slabika sama 9.30, v textu 7.70 (2.8 písmen) | slovo samo 10.81, v textu 10.10 (4.1 písmen)
+   oldczech   písmeno samo 4.25, v textu 3.34 | slabika sama 8.41, v textu 6.63 (2.4 písmen) | slovo samo 11.14, v textu 9.59 (4.4 písmen)

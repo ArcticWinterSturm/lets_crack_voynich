@@ -1241,6 +1241,13 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Soubory:** `scripts/frame_core_counts.py`, `data/frame_core_counts_run.txt`, FAKTA I118
 
+### Rozpočet informace slova: kolik bitů nese a kde
+**Výsledek:** **platí.** Slovo rukou 2 a 3 nese 10,0 bitu (rám 5,85 + jádro | rám 5,07); šev ubere rámu 0,17 bitu, jádru nic; slovo před nic. To je velikost slova jazyka (9,5 až 12 bitů samo), ne slabiky (7,8 až 9,3) ani písmena (4,0); jenže slovo jazyka v textu ztrácí 1 až 2 bity z předchozího slova, slovo rukopisu 0,2.
+
+**Meze:** rám podle `word_parts`; kontext jen šev, místo v řádku, slovo před; slabiky jazyků hrubě (samohláskové běhy).
+
+**Soubory:** `scripts/information_budget.py`, `data/information_budget_run.txt`, FAKTA I119
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

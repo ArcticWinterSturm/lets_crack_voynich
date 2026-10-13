@@ -45,6 +45,13 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - čtvrtý prstenec: `l` 5krát, `y` 3krát, `s` 3krát, 35 položek na 68 míst řady
 → hypotéza zapsána, neměřeno proti náhodě; krok po řadě vysvětlí jen řádek `-o`
 
+### 14. 10. 01:10 · Rozpočet informace slova, kolové běhy dopočítané (`information_budget.py`; voynich-fa)
+- H(slovo) 9,99; H(rám) 5,85; H(jádro) 6,30; H(jádro | rám) 5,07; H(rám | jádro) 4,48
+- rám | šev 5,69, | místo 5,74, | šev, místo 5,68, | rám před 5,78; jádro | šev 6,37, | rám, šev, místo 5,54, | jádro před 6,51 → volný obsah 10,75
+- jazyky písmeno samo / v textu: latin 4,01 / 3,15, ofr 3,97 / 2,98, italianmed 4,01 / 3,15, mhg 4,12 / 3,19, oldczech 4,25 / 3,34; slabika: 8,61 / 6,49, 8,55 / 6,49, 7,78 / 6,12, 9,30 / 7,70, 8,41 / 6,63; slovo: 12,01 / 11,22, 9,49 / 8,22, 10,30 / 8,88, 10,81 / 10,10, 11,14 / 9,59
+- kolo řada → řada, zbylých sedm: naproti krok 0 ofr kontrola 43 z 62 (prošla), rukopis 3,06 / 3,80 / 3,93, +0,13; naproti hledaný ofr 27 z 62 (ne), 3,87 / 3,78, −0,09; posun hledaný ofr 15 z 62 (ne), +0,06; posun hledaný latin 17 z 62 (ne), −0,10; posun krok 0 `s` latin 10 z 62 (ne), −0,02; naproti krok 0 latin 14 z 62 (ne), −0,03; naproti hledaný latin 15 z 62 (ne), +0,07
+- žánrové kontroly (`--control-text`): herbář pod modelem latiny bez něj zisk +0,24, receptář pod italianmed +0,33, obě prošly
+
 ### 14. 10. 00:40 · Lamač jednotek: kontrola zapíná falešná sloučení (`lamac_jednotky.py`; voynich-fa)
 - smoke test 40 řádků, 16 kroků po 4 000 tazích: glyfy samy 3,115, s jednotkami 2,580 (čistý text 3,02), zpřeházený text získá 0,298, zisk +0,237; zasazené skupiny zapnuté 1 z 8, písmen správně 16 %
 - cesta sem: bity na glyf se dají ošidit sloučením → ∅ (opraveno váhou zahození podle délky), bity na symbol jsou ploché (pravá skupina ušetří 1,2 bitu na 1 800 pozic), teplý start klíče `allowed` odmítal (opraveno: přenesená políčka přímo); zbývá, že sloučení dvou písmen do jednoho symbolu zkrátí výstup a trigram to odmění stejně jako pravou skupinu

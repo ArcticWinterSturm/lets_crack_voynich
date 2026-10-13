@@ -54,14 +54,21 @@ Co lamač umí: ze zasazeného klíče po stavech vrátí 20 až 50 % písmen (s
 
 ## Co vyšlo: kolo řada → řada s otočením po stavech (13. 10. večer)
 
-Dva hotové běhy, stará francouzština, 250 řádků, otočení per stav (64 stavů), krok 0:
+Devět hotových běhů, 250 řádků, otočení per stav (64 stavů); bity na znak:
 
-| | bez kola | kolo s otočením | přeházené kolo (rozpětí) | zisk | slovník |
-|---|---|---|---|---|---|
-| dvanácté místo `r` | 3,06 | 3,72 | 3,74 (0,18) | +0,02 | 3 % |
-| dvanácté místo `s` | 3,06 | 3,59 | 3,81 (0,21) | +0,22 | 4 % |
+| varianta | jazyk | kontrola (otočení vrácena) | bez kola | kolo s otočením | přeházené kolo (rozpětí) | zisk | slovník |
+|---|---|---|---|---|---|---|---|
+| posun, krok 0, `r` | ofr | prošla (62 z 62, +0,54) | 3,06 | 3,72 | 3,74 (0,18) | +0,02 | 3 % |
+| posun, krok 0, `s` | ofr | prošla (62 z 62, +0,40) | 3,06 | 3,59 | 3,81 (0,21) | +0,22 | 4 % |
+| naproti, krok 0 | ofr | prošla (43 z 62) | 3,06 | 3,80 | 3,93 (0,09) | +0,13 | 2 % |
+| naproti, krok hledaný | ofr | neprošla (27 z 62) | 3,06 | 3,87 | 3,78 | −0,09 | 2 % |
+| posun, krok hledaný | ofr | neprošla (15 z 62) | 3,06 | 3,72 | 3,78 | +0,06 | 2 % |
+| posun, krok hledaný | latin | neprošla (17 z 62) | 3,18 | 3,89 | 3,79 | −0,10 | 8 % |
+| posun, krok 0, `s` | latin | neprošla (10 z 62) | 3,17 | 3,96 | 3,94 | −0,02 | 3 % |
+| naproti, krok 0 | latin | neprošla (14 z 62) | 3,18 | 3,93 | 3,90 | −0,03 | 4 % |
+| naproti, krok hledaný | latin | neprošla (15 z 62) | 3,17 | 3,80 | 3,87 | +0,07 | 5 % |
 
-Kontrola prošla v obou (všechna zasazená otočení vrácena, zisk +0,54 a +0,40, kolo tam čte o 0,7 bitu líp než bez kola). Na rukopisu kolo čte o půl bitu **hůř** než jeden klíč bez kola; „zisk“ je jen, že přeházené kolo škodí ještě víc. Zisk +0,22 je na hraně rozpětí tří nul (0,21) a změna jednoho místa řady ho přepne z +0,02 na +0,22. Rozluštění `liees eslit alese alese liees liees tiens liees`: pár tvarů dokola. **Tahle šifra to není.**
+Kde kontrola prošla, čte kolo na rukopisu o půl až tři čtvrtě bitu **hůř** než jeden klíč bez kola (v kontrole o 0,7 bitu líp); „zisk“ je jen, že přeházené kolo škodí ještě víc, a +0,22 je na hraně rozpětí nul. Kde kontrola neprošla (hledaný krok, latina: lamač otočení nevrátí), rukopis nic neříká. Rozluštění `liees eslit alese alese liees liees tiens liees`: pár tvarů dokola. **Tahle šifra to není.**
 
 ## Co padá počítáním, bez běhu
 

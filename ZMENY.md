@@ -10,6 +10,7 @@ Stav k 14. 10. 2026, 00:20. Fronty lamače na třech strojích ([přehled](scrip
 
 ## 14. 10. 2026
 
+- 01:10 · **Rozpočet informace slova (I119):** slovo nese 10 bitů (rám 5,85, jádro | rám 5,07), šev ubere rámu 0,17, jádru kontext nic; velikostí slovo jazyka (9,5 až 12), ne slabika (8 až 9), ale bez vazby na souseda (jazyk 1 až 2 bity, rukopis 0,2). Devět kolových běhů na stránce lamače: kontrola prošla třem, všechny čtou s kolem hůř; šest kontrolu nevrátilo. → `scripts/information_budget.py`, `docs/FAKTA.md` I119, [stránka teorie](remotefox/remotefox_teorie.md#co-z-toho-odvozuji-claude-13-10-v-noci)
 - 00:40 · **Lamač jednotek z více glyfů napsaný, ale odložený:** v kontrole zapne 1 z 8 zasazených skupin a 9 falešných sloučení častých párů písmen, protože trigramový model odmění každé zkrácení výstupu (2,58 bitu pod čistý text 3,02); stejná slabost míry jako „bez kola 97 %“. Cesta dál je jiná míra, ne ladění. → `scripts/lamac_jednotky.py`, `tests/test_lamac_jednotky.py`
 
 ## 13. 10. 2026
