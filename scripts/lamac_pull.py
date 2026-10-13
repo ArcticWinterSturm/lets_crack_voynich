@@ -30,12 +30,25 @@ def main() -> None:
         excludes = [arg for name in put_aside_names() for suffix in (".json", ".lock", ".txt") for arg in ("--exclude", f"{name}{suffix}")]
         try:
             rsync(*excludes, *includes, "--include", "*/", "--exclude", "*", f"{HOST}:{REMOTE}", "./")
-            print(f"{time.strftime('%H:%M:%S')} staženo", flush=True)
+            removed = forget_put_aside()
+            print(f"{time.strftime('%H:%M:%S')} staženo" + (f", smazáno odložených {removed}" if removed else ""), flush=True)
         except sh.ErrorReturnCode as error:
             print(f"{time.strftime('%H:%M:%S')} rsync selhal: {error.stderr.decode(errors='replace')[-300:]}", flush=True)
         if args.once:
             return
         time.sleep(args.every)
+
+
+def forget_put_aside() -> int:
+    """Copies of put-aside jobs that came back anyway are removed again."""
+    from pathlib import Path
+    removed = 0
+    for name in put_aside_names():
+        for path in (Path("checkpoints") / f"{name}.json", Path("checkpoints") / f"{name}.lock", Path("lamac_status") / f"{name}.txt", Path("lamac_status/hotovo") / f"{name}.txt"):
+            if path.exists():
+                path.unlink()
+                removed += 1
+    return removed
 
 
 def put_aside_names() -> list[str]:

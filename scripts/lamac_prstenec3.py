@@ -9,7 +9,7 @@ Units     every word of the text is cut into pieces of ring 3 (its single signs 
 Stage 1   a piece -> the item of ring 3 it belongs to (a half to its word) -> the sign of ring 4 that lies below
           the item (by angle) with the turn of the line (0 to 16 clicks of a row place, a cell per line, searched;
           the procedure says "one to the right per line", which the search can find); a ring-4 word below gives
-          its glyphs, one sign each.
+          nothing (the procedure finds "the same sign" on ring 4; a word of ring 4 is no sign).
 Stage 2   one key: sign of ring 4 (or a pass-through glyph) -> 0 or 1 letter, a letter whole for at most two signs.
 Score     bits per piece as lamac.py.
 Compared  one key without the wheel on the glyphs; the procedure; the null: ring 3 with its items shuffled among
@@ -44,9 +44,17 @@ from language_model import Language  # noqa: E402
 def main() -> None:
     args = parse_args()
     rng = random.Random(11)
-    lines = lamac.lines_of(args.hand)
-    rng.shuffle(lines)
-    lines = lines[:args.sample]
+    if args.state == "pageline":
+        tagged = lamac.page_lines(args.hand, args.sample, rng)
+        pages, lines = [], []
+        for words in tagged:
+            pages.append(words[0][1:])
+            lines.append(words[1:])
+    else:
+        lines = lamac.lines_of(args.hand)
+        rng.shuffle(lines)
+        lines = lines[:args.sample]
+        pages = None
     device = Ring3(kolo.load_rings(), [int(r) for r in args.ring])
     items = [[(li, device.cut(w)) for w in words] for li, words in enumerate(lines)]
     n_states = len(lines)
@@ -59,11 +67,14 @@ def main() -> None:
     print(f"   kusy prstence 3: {' '.join(device.pieces)}")
     sys.stdout.flush()
     job = kolo.WheelJob(args, lang, drop_cost, device, classes)
-    job.name = f"prstenec{args.ring}_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
+    job.pages = kolo.page_groups(pages) if pages else None
+    job.name = f"prstenec{args.ring}" + ("_pageline" if args.state == "pageline" else "") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
+    if pages:
+        print(f"   stránek {len(job.pages)}; otočení = posun stránky + pořadí řádku na stránce (hledá se jen posun)")
 
     if args.part != "rukopis":
         print("\n== kontrola: jazyk zašifrovaný dopředu (písmeno → znak kola 4 → položka prstence 3 nad ním, slovo jako půlka)")
-        enc, plain_bits, noise, planted = control_items(lang, device, n_states, random.Random(5))
+        enc, plain_bits, noise, planted = control_items(lang, device, n_states, random.Random(5), job.pages)
         print(f"   šum (písmena bez položky nad znakem): {noise:.0%}")
         bits, gain, turns = job.report("kontrola", enc, n_states, classes, plain_bits)
         used = {s for row in enc for s, _ in row}
@@ -91,10 +102,11 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     p.add_argument("--cap", type=int, default=2)
+    p.add_argument("--state", choices=("line", "pageline"), default="line", help="turn per line searched freely, or (pageline) the page's offset plus the order of the line on the page, whole pages sampled (--sample pages)")
     p.add_argument("--ring", default="3", help="which ring is read above the ring-4 twin: 3, 1, or 13 for both (RemoteFox: not sure whether ring 1 or ring 3)")
     args = p.parse_args()
     args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation, args.null, args.freq_cost = "prstenec3", "sign", 1, 0.5, 0.4, "random", 0.0
-    args.mode, args.step, args.row12, args.state = "shift", 0, "r", "line"
+    args.mode, args.step, args.row12 = "shift", 0, "r"
     return args
 
 
@@ -147,7 +159,8 @@ class Ring3:
         angle = (kolo.middle(s, e) + turn * kolo.CLICK) % 360
         for t, s4, e4 in self.ring4:
             if (angle - s4) % 360 <= (e4 - s4) % 360:
-                return [t] if any(ch.isdigit() for ch in t) else GLYPHS.findall(t)
+                glyphs = [t] if any(ch.isdigit() for ch in t) else GLYPHS.findall(t)
+                return glyphs if len(glyphs) == 1 else None
         return None
 
     def map(self, piece: str, quarter: int, turn: int, k: int = 0, step: int = 0) -> tuple[list[str], int]:
@@ -163,13 +176,18 @@ class Ring3:
         return self.cache[key]
 
 
-def control_items(lang: Language, device: Ring3, n_lines: int, rng: random.Random) -> tuple[list, float, float, list[int]]:
+def control_items(lang: Language, device: Ring3, n_lines: int, rng: random.Random, pages: list[list[int]] | None = None) -> tuple[list, float, float, list[int]]:
     plain = lang.control(6000, rng)
     letters = [c for c, _ in Counter(plain).most_common(len(device.signs))]
     signs = device.signs[:]
     rng.shuffle(signs)
     to_sign = dict(zip(letters, signs))
     turns = [rng.randrange(kolo.TURNS) for _ in range(n_lines)]
+    if pages:
+        for group in pages:
+            offset = rng.randrange(kolo.TURNS)
+            for k, s in enumerate(group):
+                turns[s] = (offset + k) % kolo.TURNS
     above: dict[tuple[str, int], list[int]] = {}
     for turn in range(kolo.TURNS):
         for i in range(len(device.ring3)):

@@ -85,7 +85,7 @@ def next_job(path: Path, started: set[str]) -> list[str] | None:
 def job_name(job: list[str]) -> str:
     values = {job[i]: job[i + 1] for i in range(len(job) - 1) if job[i].startswith("--")}
     if job and job[0] == "prstenec3:":
-        return f"prstenec{values.get('--ring', '3')}_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
+        return f"prstenec{values.get('--ring', '3')}" + ("_pageline" if values.get("--state", "line") == "pageline" else "") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "slovo:":
         return f"slovo_{values.get('--lang', 'latin')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "kolo:":

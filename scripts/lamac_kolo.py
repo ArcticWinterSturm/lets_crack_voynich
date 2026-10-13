@@ -62,14 +62,20 @@ ROW_PLACES = 17
 def main() -> None:
     args = parse_args()
     rng = random.Random(11)
-    lines = lamac.lines_of(args.hand)
-    rng.shuffle(lines)
-    lines = lines[:args.sample]
+    pages = None
+    if args.state == "pageline":
+        tagged = lamac.page_lines(args.hand, args.sample, rng)
+        pages = [words[0][1:] for words in tagged]
+        lines = [words[1:] for words in tagged]
+    else:
+        lines = lamac.lines_of(args.hand)
+        rng.shuffle(lines)
+        lines = lines[:args.sample]
     if args.state == "states64":
         items, n_states = lamac.prepare(lines, "states64", "sign")
         classes = class_of_states(lines)
     else:
-        items, n_states, classes = prepare_by_line(lines, args.state, args.hand)
+        items, n_states, classes = prepare_by_line(lines, "line" if args.state == "pageline" else args.state, args.hand)
     wheel = Wheel(load_rings(), args.mode, args.row12)
     lang = Language(args.lang, "medieval")
     drop_cost = lamac.unigram_entropy(lang)
@@ -78,10 +84,13 @@ def main() -> None:
     print(f"   znaky v řadě: {found[2]}, mimo řadu (projdou beze změny): {found[0]}")
     sys.stdout.flush()
     job = WheelJob(args, lang, drop_cost, wheel, classes)
+    job.pages = page_groups(pages) if pages else None
+    if pages:
+        print(f"   stránek {len(job.pages)}; otočení = posun stránky + pořadí řádku na stránce (hledá se jen posun)")
 
     if args.part != "rukopis":
         print("\n== kontrola: jazyk zašifrovaný pozpátku přes kolo")
-        enc, plain_bits, noise, classes_c, planted_turns, planted_step = control_items(lang, wheel, n_states, classes, random.Random(5), args.step)
+        enc, plain_bits, noise, classes_c, planted_turns, planted_step = control_items(lang, wheel, n_states, classes, random.Random(5), args.step, job.pages)
         print(f"   šum (písmena, která kolo z žádného znaku nedá): {noise:.0%}; zasazený krok po znacích {planted_step}")
         bits, gain, turns = job.report("kontrola", enc, n_states, classes_c, plain_bits)
         used = {s for row in enc for s, _ in row}
@@ -102,7 +111,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--mode", choices=("shift", "facing"), default="shift")
     p.add_argument("--step", type=int, default=-1, help="places the wheel clicks on per sign inside a word; -1 = searched")
     p.add_argument("--row12", default="r", help="reading of the twelfth place of the row (transcribed r, doubted; RemoteFox 13 Oct: maybe s)")
-    p.add_argument("--state", choices=("states64", "line", "page"), default="states64", help="what carries the turn: the state of the word, the line (the key set at the start of the line), or the page")
+    p.add_argument("--state", choices=("states64", "line", "page", "pageline"), default="states64", help="what carries the turn: the state of the word, the line (free), the page, or pageline: the page's offset plus the order of the line on the page (whole pages sampled, --sample pages)")
     p.add_argument("--lang", default="ofr")
     p.add_argument("--hand", default="23")
     p.add_argument("--sample", type=int, default=250)
@@ -141,6 +150,14 @@ def prepare_by_line(lines: list[list[str]], state: str, hand: str) -> tuple[list
             row.append((states[key], lamac.signs_of(w, "sign")))
         items.append(row)
     return items, len(states), {s: 0 for s in range(len(states))}
+
+
+def page_groups(pages: list[str]) -> list[list[int]]:
+    """The line states of every page in order: the turn of a line is the page's offset plus its order on the page."""
+    groups: dict[str, list[int]] = {}
+    for li, name in enumerate(pages):
+        groups.setdefault(name, []).append(li)
+    return list(groups.values())
 
 
 def class_of_states(lines: list[list[str]]) -> dict[int, int]:
@@ -323,6 +340,7 @@ class WheelJob(lamac.Job):
         self.wheel = wheel
         self.classes = classes
         super().__init__(args, lang, drop_cost)
+        self.pages: list[list[int]] | None = None
         self.floor = lang.bits(lang.control(20000, random.Random(1)))
         self.name = f"kolo_{args.mode}_step{'x' if args.step < 0 else args.step}" + ("" if args.row12 == "r" else f"_row12{args.row12}") + ("" if args.state == "states64" else f"_{args.state}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
 
@@ -349,6 +367,11 @@ class WheelJob(lamac.Job):
             sc.set_key(key)
         else:
             turns = [rng.randrange(TURNS) for _ in range(n_states)]
+            if self.pages:
+                for group in self.pages:
+                    offset = rng.randrange(TURNS)
+                    for k, s in enumerate(group):
+                        turns[s] = (offset + k) % TURNS
             step = fixed_step if fixed_step >= 0 else rng.randrange(TURNS)
             key = lamac.starting_key(all_out, sc.letters, rng, self.args.cap)
             start, best_bits, best = 0, math.inf, None
@@ -385,6 +408,36 @@ class WheelJob(lamac.Job):
                 else:
                     sc.undo_positions(undo)
             elif r < 0.025 and n_states > 1:
+                if self.pages:
+                    group = rng.choice(self.pages)
+                    positions = [i for s in group for i in sc.by_state[s]]
+                    if not positions:
+                        continue
+                    offset_now = turns[group[0]]
+                    scored = []
+                    for offset in range(TURNS):
+                        if offset == offset_now:
+                            continue
+                        trial = {s: (offset + k) % TURNS for k, s in enumerate(group)}
+                        outs = [wheel.map(sc.signs[i], classes.get(sc.states[i], 0), trial[sc.states[i]], sc.k[i], step)[0] for i in positions]
+                        d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in outs], 0.0)
+                        sc.undo_positions(undo)
+                        scored.append((d, offset, outs, bits, trial))
+                    d, _offset, new_outs, bits, trial = min(scored)
+                    if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
+                        for i, out in zip(positions, new_outs):
+                            sc.out[i] = "".join(key.get(z, "") for z in out)
+                        for s, turn in trial.items():
+                            turns[s] = turn
+                        for i, out in zip(positions, new_outs):
+                            for z in sc.wheel_out[i]:
+                                sc.by_out[z].discard(i)
+                            sc.wheel_out[i] = out
+                            for z in out:
+                                sc.by_out[z].add(i)
+                        sc.total_bits = bits
+                        cur = sc.score()
+                    continue
                 s = rng.randrange(n_states)
                 if not sc.by_state[s]:
                     continue
@@ -466,7 +519,7 @@ class WheelJob(lamac.Job):
         return bw, m - bw, turns
 
 
-def control_items(lang: Language, wheel: Wheel, n_states: int, classes: dict[int, int], rng: random.Random, step: int = -1) -> tuple[list, float, float, dict[int, int], list[int], int]:
+def control_items(lang: Language, wheel: Wheel, n_states: int, classes: dict[int, int], rng: random.Random, step: int = -1, pages: list[list[int]] | None = None) -> tuple[list, float, float, dict[int, int], list[int], int]:
     """A held-out text enciphered backwards through the row: the seventeen commonest letters -> signs of the row by
     a bijection, then per state (with a planted turn, and a planted step per sign) the input sign the row maps to
     that output sign; the rarest letters have no sign and are noise (their share is printed)."""
@@ -476,6 +529,11 @@ def control_items(lang: Language, wheel: Wheel, n_states: int, classes: dict[int
     rng.shuffle(signs)
     to_sign = dict(zip(common, signs))
     turns = [rng.randrange(TURNS) for _ in range(n_states)]
+    if pages:
+        for group in pages:
+            offset = rng.randrange(TURNS)
+            for k, s in enumerate(group):
+                turns[s] = (offset + k) % TURNS
     planted_step = step if step >= 0 else rng.randrange(TURNS)
     lines, i = [], 0
     while i < len(plain) - 10 and len(lines) < 120:
