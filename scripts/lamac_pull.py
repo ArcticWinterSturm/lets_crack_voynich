@@ -27,14 +27,21 @@ def main() -> None:
     rsync = sh.rsync.bake("-az", "--update", "--timeout=120", "-e", f"ssh -o BatchMode=yes -J {JUMP}", _env=env, _tty_out=False)
     while True:
         includes = [arg for pattern in PATTERNS for arg in ("--include", pattern)]
+        excludes = [arg for name in put_aside_names() for suffix in (".json", ".lock", ".txt") for arg in ("--exclude", f"{name}{suffix}")]
         try:
-            rsync(*includes, "--include", "*/", "--exclude", "*", f"{HOST}:{REMOTE}", "./")
+            rsync(*excludes, *includes, "--include", "*/", "--exclude", "*", f"{HOST}:{REMOTE}", "./")
             print(f"{time.strftime('%H:%M:%S')} staženo", flush=True)
         except sh.ErrorReturnCode as error:
             print(f"{time.strftime('%H:%M:%S')} rsync selhal: {error.stderr.decode(errors='replace')[-300:]}", flush=True)
         if args.once:
             return
         time.sleep(args.every)
+
+
+def put_aside_names() -> list[str]:
+    """Jobs put aside by lamac_prehled.py --odloz: never pulled back."""
+    from pathlib import Path
+    return sorted({p.stem for p in Path("checkpoints/zpracovano").glob("*.json")} | {p.stem for p in Path("checkpoints/stare").glob("*.json")})
 
 
 def parse_args() -> argparse.Namespace:
