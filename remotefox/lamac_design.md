@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 14:05. V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
+Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 14:15. V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
 ## 1. Co lamač je
 
@@ -121,15 +121,18 @@ Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč 
 
 ## 9. Běh
 
-**Dohodnuto**
+**Dohodnuto** (RemoteFox 13. 10.)
 
-- VPS kitakitsune nejvýš čtyři procesy naráz (4 GB RAM, každý 200 až 450 MB; při pěti a víc padl OOM a zabil jeho služby). Pi tři procesy s `nice 19`. Sedm míst; první vlna: 64 × 3 jazyky, 144 × 3 jazyky, místo ve slově × stará francouzština. Výstup `data/state_sudoku_fast_<varianta>_<jazyk>_run.txt`, průběžně.
-- `nohup` s PID souborem; zabíjet podle PID, nikdy podle jména procesu. Běh se nesleduje; stav se čte, až se RemoteFox ozve.
-- **Restart:** každých pár minut uložit nejlepší klíče a stav žíhání do `data/checkpoints/<běh>.json`; se `RESUME=1` pokračovat odtud. Dnes nejde, hodina práce.
+- **Stroje.** VPS kitakitsune na všech jádrech kromě posledních dvou: osm jader, tedy **šest procesů**. Zároveň Pi (tři procesy, `nice 19`) a případně notebook RemoteFox na některé běhy. Paměť na VPS je 4 GB v cgroupu a OOM už jednou při pěti procesech zabil jeho syncthing a irssi; šest procesů se vejde při 200 až 450 MB na proces (nuly jedou za sebou, ne naráz), před startem `free -m`, pod 1 GB rezervy jen pět.
+- **Úloha = varianta × jazyk** (per jazyk je v pořádku). Každá úloha má vlastní výpis `data/state_sudoku_fast_<varianta>_<jazyk>_run.txt` a vlastní checkpoint `data/checkpoints/<varianta>_<jazyk>.json`: nejlepší klíče, číslo tahu, stav generátoru, hotové kusy (jeden klíč, klíče po stavech, kolikátá nula, kontrola).
+- **Pozastavit a pokračovat.** Běh se zabije podle PID (nikdy podle jména procesu); checkpoint se ukládá každých pár minut. Příští start téže úlohy na kterémkoli stroji pokračuje od checkpointu a hotové kusy neopakuje; hotová úloha má ve checkpointu značku `done` a přeskočí se. Checkpointy se synchronizují Syncthingem jako výpisy; jednu úlohu nikdy nespouštět na dvou strojích naráz (konflikt souboru). Úlohy strojům přiděluju jmenovitě při startu, žádné automatické braní z fronty.
+- `nohup` s PID souborem; běh se nesleduje, stav se čte, až se RemoteFox ozve. Před plným během krátký test (30 řádků, 150 000 tahů), že kontrola projde.
+- První vlna: 64 × 3 jazyky, 144 × 3 jazyky, místo ve slově × stará francouzština, primitivní pravidla; VPS šest, Pi zbytek.
 
 **Otevřené**
 
 - Doba hlavního běhu: volný klíč je pomalejší než noc; změřím na testu a napíšu sem.
+- Notebook: jaké prostředí (uv, `data/period`); stejný strom přes Syncthing, nebo kopie.
 
 ## 10. Co z noci platí (alternativa `e e`)
 
@@ -137,4 +140,4 @@ Padlo dřív: řada sedmnácti jako abeceda s otáčením (I109), volný klíč 
 
 ## 11. Stav kódu
 
-`scripts/state_sudoku.py` a `scripts/state_sudoku_fast.py` jsou v commitnutém stavu (lavice jako `e e`, jedno písmeno na znak, klíče nevypisují, nula jednou). Volný počet písmen, lavice jako znak, třídy písmen, slovník ve skóre, výpis klíčů, nula třikrát, kolové stupně, restart: nenapsané. Nic neběží. Schémata kreslí `scripts/lamac_design_figures.py`.
+`scripts/state_sudoku.py` a `scripts/state_sudoku_fast.py` jsou v commitnutém stavu (lavice jako `e e`, jedno písmeno na znak, klíče nevypisují, nula jednou). Volný počet písmen, lavice jako znak, třídy písmen, slovník ve skóre, výpis klíčů, nula třikrát, kolové stupně, úlohy s checkpointem a pokračováním: nenapsané. Nic neběží. Schémata kreslí `scripts/lamac_design_figures.py`.
