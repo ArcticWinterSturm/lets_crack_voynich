@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 20:05 (I115 zapsáno; fronty běží). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
+Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 22:05 (I117 zapsáno; fronty běží; lamač teorie napsaný, smoke test). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
 ## 1. Co lamač je
 
@@ -94,7 +94,18 @@ Co z toho běží: otočení per řádek s obcházením (`kolo: --state line --s
 - Výstup (b) jsou kusy prstence 3 (10 znaků, 20 slov na půlky): slova knihy z nich jdou beze zbytku poskládat ve 43,5 %, ale půlky dvaceti **náhodných slov knihy** stejných délek dají 27 až 74 %, medián 41,5 %. Slova knihy nejsou ze slov prstence 3 poskládaná o nic víc než z kterýchkoli dvaceti slov.
 - (a) zůstává u 8, 9, 2, 2 samostatných položek pod místy řady ve čtyřech čtvrtinách.
 
-Dešifrovač k (b) napsat jde (kus slova → položka 3 → dvojník na kole 4 → místo řady → písmeno, otočení per řádek), ale měřil by totéž, co by měřil s dvaceti libovolnými slovy; nestaví se, dokud RemoteFox neřekne.
+Dešifrovač k (b) běží na staging jako `lamac_prstenec3.py` (kus slova → položka 3 → znak kola 4 pod ní při otočení → jeden klíč). Otáčí ale prstenec 3 proti prstenci 4; podle [stránky teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani) jsou 3 a 4 jedno vnitřní kolo a točí se proti řadě. Měří tedy jiný stroj, než stránka popisuje.
+
+**Lamač teorie, 13. 10. 22:00 (`lamac_teorie.py`): stroj přesně podle stránky teorie, s jejími otevřenými místy jako volbami.** Vnější kolo = prstenec 1 a řada, vnitřní = prstence 3 a 4; jediné otočení je mezi nimi, o celá místa řady (0 až 16). Čtení: kus slova → položka psaného prstence → co pod ní leží napevno → co nad tím leží při otočení → písmeno jedním klíčem.
+
+| volba | hodnoty | co znamená |
+|---|---|---|
+| `--open` | 2 / 4 | otevřená strana: písmeno = číslo místa řady (1 až 17, ve všech čtvrtinách stejné) / písmeno = položka kola 4 (stejný text, stejné písmeno) |
+| `--out` | 3 / 1 / 13 | co se píše: položka prstence 3 nad slotem kola 4 / položka prstence 1 nad místem řady / obojí, kus textu jde za svým prstencem |
+| `--state` | line / page / pageline | otočení per řádek volně / jednou na stránku / posun stránky + pořadí řádku |
+| `--walk` | sign / word / graph-sign / graph-word | obcházení čtvrtin uvnitř řádku, jen v kontrole: po znaku nebo po slově, dokola nebo po pohledech postav 1 → 2 → 3 → 4 → 3 → 4 (RemoteFox 13. 10. 22:00) |
+
+Do čtení obcházení nevstupuje (číslo místa je ve všech čtvrtinách stejné), proto je jen v kontrole. Dvě kombinace otočení nepotřebují (`--open 2 --out 1`, `--open 4 --out 3`: psaný prstenec sedí na otevřené straně napevno) a lamač to vypíše. Kusy jako u (b): znak, celé slovo, půlky slova. Nula: položky psaných prstenců přeházené po obloucích. Kontrola: jazyk zašifrovaný dopředu (písmeno → místo čtvrtiny, kam se došlo → slot pod ním při zasazeném otočení → položka nad slotem, celá nebo půlka; šum, když tam nic není), projde při 60 % vrácených otočení a zisku 0,1.
 
 **Otevřené**
 
@@ -122,14 +133,15 @@ Dešifrovač k (b) napsat jde (kus slova → položka 3 → dvojník na kole 4 �
 | klíč podle stavu slova, 64 a 144 stavů, 0–3 písmena | 250 řádků | po stavech | **ne** (I115) |
 | stav = stránka | 12 celých stránek | po stránkách | **ne** (I115) |
 | homofony, až 6 znaků na písmeno | 250 řádků | obrácený směr | kontrola neprošla, nic (I115) |
-| místo ve slově (248 stavů) | 250 řádků | po stavech | +0,3 nad volnou nulou, třídní nula běží |
-| klíč jiný v každém stavu (bez ceny za odchylku) | 250 řádků | po stavech | +0,1 až +0,2 nad volnou nulou, třídní nula běží |
+| místo ve slově (248 stavů) | 250 řádků | po stavech | **ne** (I117): nad nulou třída × část slova −0,02 až +0,03 |
+| klíč jiný v každém stavu (bez ceny za odchylku) | 250 řádků | po stavech | **ne** (I116, I117): +0,01 nad třídní nulou |
 | další jazyky (enhg, me, occitan, italianmed, castilian) | 250 řádků | 64 stavů | stejný obrázek jako u prvních tří jazyků |
 | primitivní pravidla z párů značek | řádky | pár, ±6 políček | **ne** (I114) |
-| kolo jako tabulka pravidel po úhlu, osm hypotéz | řádky | prstenec 3 / 1 / 4 / dohromady / střídavě | směr A nic; směr B dobíhá |
-| kolo řada → řada | řádky | otočení per stav / per řádek, krok 0 / 1 / hledaný, `row12` | kontrola vrací 46 z 47 otočení; běží |
+| kolo jako tabulka pravidel po úhlu, osm hypotéz | řádky | prstenec 3 / 1 / 4 / dohromady / střídavě | **ne** (I116) |
+| kolo řada → řada | řádky | otočení per stav / per řádek, krok 0 / 1 / hledaný, `row12` | kontrola vrací všechna otočení (+0,54); rukopis běží, zatím 3,72 proti 3,06 bez kola |
 | kolo řada → kolo 4 → slovo (řetěz) | řádky | část slova → prstenec | padá počítáním, neběží |
-| slovo = písmeno | celé ruce 2 a 3 | typ slova → písmeno | běží |
+| slovo = písmeno | celé ruce 2 a 3 | typ slova → písmeno | **ne** (I117) |
+| lamač teorie (`lamac_teorie.py`) | 12 stránek nebo 250 řádků | otevřená strana 2 / 4 × psaný prstenec 3 / 1 / oba × otočení řádek / stránka / stránka + řádek | napsaný, smoke test; do fronty staging |
 | třídy písmen (samohláska / souhláska), jen šev / jen třída, místo v řádku přímo, část slova jako jednotka, jádro jako číslo | | | nenapsané; po dnešním výsledku má smysl jen to, co nestaví na klíči podle stavu slova |
 
 Výsledky s čísly jsou na [stránce lamače](remotefox_bruteforcer.md).
@@ -158,4 +170,4 @@ Výsledky s čísly jsou na [stránce lamače](remotefox_bruteforcer.md).
 
 ## 11. Stav kódu
 
-`scripts/lamac.py` (klíč podle stavu, 0–3 písmena, ceny za klíč, homofony, stránka, třídní nula `--null class`, kontrola se zasazeným klíčem, checkpoint, stav), `scripts/lamac_kolo.py` (řada → řada, otočení per stav / řádek / stránka, krok po znacích, `--row12`, tah prohledávající všech 17 otočení, kontrola na otočení až na společný posun), `scripts/lamac_slovo.py` (slovo = písmeno), `scripts/lamac_slozeny.py` (řetěz; kontrola padá počítáním), `scripts/wheel_pair_rules.py`, `scripts/wheel_table_rules.py`; `scripts/lamac_queue.py` (fronta na stroj, `kolo:` a `slovo:` řádky, zámky), `scripts/lamac_prehled.py` (přehled, procenta, věty KONTROLA / VOYNICH, `--odloz`), `scripts/lamac_pull.py` (stahování ze staging). Testy `tests/test_lamac.py`, `tests/test_lamac_kolo.py` (34). Stroje: VPS 6 míst, Pi 3, staging `rfoxstaging` 14; venv mimo synchronizovaný strom (`~/voynich_venv`), `.venv` ve stromu se přes Syncthing rozbíjí.
+`scripts/lamac.py` (klíč podle stavu, 0–3 písmena, ceny za klíč, homofony, stránka, třídní nula `--null class`, kontrola se zasazeným klíčem, checkpoint, stav), `scripts/lamac_kolo.py` (řada → řada, otočení per stav / řádek / stránka, krok po znacích, `--row12`, tah prohledávající všech 17 otočení, kontrola na otočení až na společný posun), `scripts/lamac_slovo.py` (slovo = písmeno), `scripts/lamac_prstenec3.py` (postup (b)), `scripts/lamac_teorie.py` (stroj podle stránky teorie: `--open`, `--out`, `--state`, `--walk`), `scripts/lamac_slozeny.py` (řetěz; kontrola padá počítáním), `scripts/wheel_pair_rules.py`, `scripts/wheel_table_rules.py`; `scripts/lamac_queue.py` (fronta na stroj, `kolo:`, `slovo:`, `prstenec3:` a `teorie:` řádky, zámky), `scripts/lamac_prehled.py` (přehled, procenta, věty KONTROLA / VOYNICH, `--odloz`), `scripts/lamac_pull.py` (stahování ze staging). Testy `tests/test_lamac.py`, `tests/test_lamac_kolo.py`, `tests/test_lamac_teorie.py` (45). Stroje: VPS 6 míst, Pi 3, staging `rfoxstaging` 14; venv mimo synchronizovaný strom (`~/voynich_venv`), `.venv` ve stromu se přes Syncthing rozbíjí.

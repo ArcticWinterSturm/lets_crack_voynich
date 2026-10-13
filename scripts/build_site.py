@@ -1518,6 +1518,7 @@ def find_project_files() -> list[str]:
         relative = file.relative_to(ROOT)
         if (
             ".sync-conflict-" in file.name
+            or file.name.startswith(".syncthing.")
             or not file.is_file()
             or SKIPPED_DIRS & set(relative.parts)
             or relative.as_posix() in SKIPPED_FILES

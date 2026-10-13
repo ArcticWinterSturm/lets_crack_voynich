@@ -1,0 +1,79 @@
+import random
+
+import pytest
+
+import lamac_kolo as kolo
+import lamac_queue
+import lamac_teorie as teorie
+from language_model import Language
+
+
+@pytest.fixture(scope="module")
+def rings():
+    return kolo.load_rings()
+
+
+def test_every_piece_of_ring_3_lands_on_a_place_number(rings):
+    device = teorie.Teorie(rings, 2, [3])
+    assert device.turn_matters
+    for piece in device.pieces:
+        for turn in (0, 5, 16):
+            out, code = device.map(piece, 0, turn)
+            assert code == 3 and out[0] in device.signs
+    assert device.map("q", 0, 0) == (["q"], 0)
+    assert len(device.signs) == 17
+
+
+def test_ring_1_and_open_side_4_do_not_need_the_turn(rings):
+    fixed = teorie.Teorie(rings, 2, [1])
+    assert not fixed.turn_matters
+    for piece in fixed.pieces:
+        assert fixed.map(piece, 0, 0) == fixed.map(piece, 0, 9)
+    slots = teorie.Teorie(rings, 4, [3])
+    assert not slots.turn_matters
+    assert all(device.map(p, 0, 3)[0][0] in slots.signs for device in (slots,) for p in slots.pieces)
+
+
+def test_the_turn_moves_the_place_of_a_ring_3_item(rings):
+    device = teorie.Teorie(rings, 2, [3])
+    places = {device.place_of(3, 0, turn) for turn in range(kolo.TURNS)}
+    assert len(places) >= 10
+
+
+def test_cut_prefers_the_longest_piece_and_both_rings(rings):
+    device = teorie.Teorie(rings, 2, [1, 3])
+    whole = device.written[3][0][0]
+    assert device.cut(whole) == [whole]
+    assert any(ring == 1 for ring, _ in device.item_of.values())
+
+
+def test_shuffled_keeps_pieces_and_changes_geometry(rings):
+    device = teorie.Teorie(rings, 2, [3])
+    other = device.shuffled(random.Random(1))
+    assert other.pieces == device.pieces and other.signs == device.signs
+    assert [t for t, _, _ in other.written[3]] == [t for t, _, _ in device.written[3]]
+    assert [s for _, s, _ in other.written[3]] != [s for _, s, _ in device.written[3]]
+
+
+@pytest.mark.parametrize("walk", ["sign", "word", "graph-sign", "graph-word"])
+def test_control_decodes_with_the_planted_turns(rings, walk):
+    device = teorie.Teorie(rings, 2, [3])
+    lang = Language("ofr", "medieval")
+    items, plain_bits, noise, turns = teorie.control_items(lang, device, 6, random.Random(5), None, walk)
+    assert noise < 0.5
+    seen = set()
+    for row in items:
+        for state, pieces in row:
+            for p in pieces:
+                seen.add(device.map(p, 0, turns[state])[0][0])
+    assert len(seen) >= 12
+
+
+def test_walk_along_the_gazes():
+    assert [teorie.quarter_walked(n, "graph-word") for n in range(8)] == [0, 1, 2, 3, 2, 3, 2, 3]
+    assert [teorie.quarter_walked(n, "word") for n in range(6)] == [0, 1, 2, 3, 0, 1]
+
+
+def test_queue_names_theory_jobs():
+    assert lamac_queue.job_name(["teorie:", "--open", "4", "--out", "13", "--state", "pageline", "--lang", "latin"]) == "teorie_o4_v13_pageline_latin"
+    assert lamac_queue.job_name(["teorie:", "--walk", "graph-sign"]) == "teorie_o2_v3_page_graph-sign_ofr"
