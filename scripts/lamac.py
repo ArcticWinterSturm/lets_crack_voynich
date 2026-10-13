@@ -608,6 +608,18 @@ class Job:
         self.args.status_dir.mkdir(parents=True, exist_ok=True)
         (self.args.status_dir / f"{self.name}.txt").write_text(f"{head}\n{gauge}\nhotové fáze: {summary}{verdict}\n")
 
+    def final_status(self, part: str, floor: float) -> None:
+        """The status file after the last phase of a part: all phases done, the verdict."""
+        done = [(p.split(":")[1], v["bits"]) for p, v in self.state["done"].items() if p.startswith(part + ":")]
+        summary = " · ".join(f"{ {'single': 'jeden klíč', 'states': 'stavy'}.get(n, 'nula') } {b:.2f}" for n, b in done) or "–"
+        verdict = self.verdict(part, done, floor)
+        sample = self.state["done"].get(f"{part}:states", {}).get("sample")
+        if sample:
+            verdict += f"\nrozluštěno (první řádek): {sample}"
+        self.args.status_dir.mkdir(parents=True, exist_ok=True)
+        text = f"{self.name} @{socket.gethostname()}  {part} HOTOVO  {time.strftime('%H:%M:%S')}  (celý výpis: data/lamac_{self.name}_run.txt)\nhotové fáze: {summary}{verdict}\n"
+        (self.args.status_dir / f"{self.name}.txt").write_text(text)
+
     @staticmethod
     def gauge(cur: float, best: float, floor: float, start: float, width: int = 28, manuscript: bool = False) -> str:
         best = min(best, cur)
@@ -765,6 +777,7 @@ class Job:
         spread = (max(nulls) - min(nulls)) if len(nulls) > 1 else 0.0
         extra = f", čistý text {plain_bits:.2f} na znak" if plain_bits is not None else ""
         print(f"   {self.args.lang:<10} jeden klíč {b1:.3f} | klíče po stavech {bs:.3f} | náhodné stavy {m:.3f} (rozpětí {spread:.3f}) | zisk stavů nad náhodnými {m - bs:+.3f} | slovník {share:.2f}{extra} | ioc {ioc(sc.stream()):.4f} | {words}")
+        self.final_status(label, floor)
         print_keys("klíče po stavech", ks, sc, n_states)
         if null_keys:
             print_keys("klíč jedné nuly (jen volnost)", null_keys, sc, n_states, limit=3)
