@@ -18,7 +18,7 @@ import sh
 HOST = "root@[2a03:3b40:fe:74c::1]"
 JUMP = "bystrousak@shoggden.rfox.eu"
 REMOTE = "/root/voynich/data/"
-PATTERNS = ("lamac_status/***", "checkpoints/***", "lamac_*_run.txt", "lamac_*.err", "lamac_queue_*.log")
+PATTERNS = ("lamac_status/***", "checkpoints/***", "lamac_*_run.txt", "lamac_*.err", "lamac_queue_*.log", "wheel_table_rules_*")
 
 
 def main() -> None:
