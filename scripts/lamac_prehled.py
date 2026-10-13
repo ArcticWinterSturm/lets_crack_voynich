@@ -213,7 +213,7 @@ def describe(checkpoint: Path, stale_minutes: int) -> Row:
         part = "rukopis"
     control = numbers(done, "kontrola")
     manuscript = numbers(done, "rukopis")
-    live = manuscript if manuscript[1] is not None or manuscript[2] else control
+    live = manuscript if part == "rukopis" else control
     row.single, row.states, row.nulls = live
     status = DATA / "lamac_status" / f"{row.name}.txt"
     age = (time.time() - status.stat().st_mtime) / 60 if status.exists() else None
