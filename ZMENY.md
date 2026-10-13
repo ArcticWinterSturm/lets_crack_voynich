@@ -8,6 +8,10 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 Stav k 13. 10. 2026, 22:50. Fronty lamače na třech strojích ([přehled](scripts/lamac_prehled.py): `~/voynich_venv/bin/python3 scripts/lamac_prehled.py`): lamač teorie (staging otevřená strana 2, VPS otevřená strana 4; prstenec 3 / 1 / oba × stránka / stránka + řádek × ofr, latin), zbytek kola řada → řada (VPS, Pi) a postup (b) se stránkou + řádkem (staging). Přijde jako I118.
 
+## 14. 10. 2026
+
+- 00:40 · **Lamač jednotek z více glyfů napsaný, ale odložený:** v kontrole zapne 1 z 8 zasazených skupin a 9 falešných sloučení častých párů písmen, protože trigramový model odmění každé zkrácení výstupu (2,58 bitu pod čistý text 3,02); stejná slabost míry jako „bez kola 97 %“. Cesta dál je jiná míra, ne ladění. → `scripts/lamac_jednotky.py`, `tests/test_lamac_jednotky.py`
+
 ## 13. 10. 2026
 
 - 23:35 · **Co z teorie plyne a co z toho text potvrdí (I118):** rám slova má velikost nastavení (123 typů, 5,85 bitu) a jádro velikost slabikáře (1 904, 6,2 bitu), ale rám na jádru závisí (2,29 bitu proti 0,97) a obcházení čtvrtin po slovech ani otočení na řádek v rámech není; čtení: slabikář s rozvrhem rámů, kolo jako rozvrh; rozhodne lamač jádro → slabika. Lamač jednotek z více glyfů (`lamac_jednotky.py`) napsaný, smoke test. → [odvození na stránce teorie](remotefox/remotefox_teorie.md#co-z-toho-odvozuji-claude-13-10-v-noci), `scripts/frame_core_counts.py`, `docs/FAKTA.md` I118

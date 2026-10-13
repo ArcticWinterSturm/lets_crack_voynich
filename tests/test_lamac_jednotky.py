@@ -44,6 +44,7 @@ def test_control_is_prefix_free_and_decodable(glyph_lines):
         for b in keys:
             assert a == b or a[:len(b)] != b
     active = sorted([g for g in groups if len(g) >= 2], key=lambda g: -len(g))
+    assert len(active) >= 5
     for row in enc[:5]:
         for w in row:
             pieces = jednotky.cut(w, active)

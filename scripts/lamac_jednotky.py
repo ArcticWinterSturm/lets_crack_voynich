@@ -7,9 +7,11 @@ Units     a set of candidate groups: the commonest glyph bigrams and trigrams in
           Each candidate is on or off; the text is cut greedily, longest active unit first, the rest glyph by glyph.
 Key       one table unit -> 0 or 1 letter (lamac.py key, prices and constraints; a unit is one letter).
 Search    outer steps toggle one candidate (or swap one in for one out), re-cut the text and anneal the key from
-          the previous key (warm start, --inner moves); accepted by simulated annealing on the total bits per
-          GLYPH of the original text plus the key's cell prices (lamac.Scorer counts them). Bits per glyph, not per
-          unit, so that cuttings with different numbers of units compare.
+          the previous key (warm start, --inner moves); accepted by simulated annealing on the TOTAL bits of the
+          text per glyph: the key's cell prices and drop prices (lamac.Scorer), where a dropped unit of L glyphs
+          pays L drop prices (else merging two glyphs and dropping them would delete two letters for the price of
+          one). Merging frequent pairs shortens the output and so saves bits even in plain language; that is why
+          the null below merges too, and why the control is judged by the planted groups it turns on.
 Compared  glyph key (no units) and units + key, both on the text; the null: the same two on the text with the
           glyphs shuffled inside every line (word lengths kept; DRAWS draws). Gain = (glyph - units) on the text
           minus (glyph - units) on the null: how much the groups explain beyond what grouping random text buys.
@@ -58,7 +60,7 @@ def main() -> None:
         print("\n== kontrola: jazyk zapsaný rozvláčnou záměnou (písmeno = pevná skupina 1 až 3 glyfů)")
         enc, plain_bits, planted = control_lines(lang, glyph_lines, random.Random(5))
         enc_candidates = candidate_units(enc, args.bigrams, args.trigrams)
-        multi = {g for g in planted.values() if len(g) >= 2}
+        multi = {g for g in planted if len(g) >= 2}
         print(f"   zasazených skupin o dvou a třech glyfech {len(multi)}, z nich mezi kandidáty {sum(1 for g in multi if g in enc_candidates)}")
         gain, active, key = job.report("kontrola", enc, enc_candidates, plain_bits)
         found = sum(1 for g in multi if g in active)
@@ -141,7 +143,11 @@ def shuffle_in_lines(glyph_lines: list, rng: random.Random) -> list:
 
 
 class UnitJob(lamac.Job):
-    """lamac.Job with the outer search over the set of active units."""
+    """lamac.Job with the outer search over the set of active units; a dropped unit pays the drop price per glyph."""
+
+    def __init__(self, args: argparse.Namespace, lang: Language, drop_cost: float):
+        super().__init__(args, lang, drop_cost)
+        self.drop_weight = lambda x: max(1, len(GLYPHS.findall(x)))
 
     def search(self, label: str, glyph_lines: list, candidates: list[tuple[str, ...]], floor: float) -> tuple[float, float, list[tuple[str, ...]], dict, lamac.Scorer]:
         """Returns bits per glyph with the glyph key alone, bits per glyph with units, the active units, the key, the
@@ -190,8 +196,7 @@ class UnitJob(lamac.Job):
         active = best[1]
         items = items_of(glyph_lines, active)
         b, keys, sc = self.anneal(f"{label}:konec", items, 1, big, floor, start_keys=best[2])
-        bits = b * sc.n / n_glyphs
-        return bits0, bits, active, keys[0], sc
+        return bits0, b * sc.n / n_glyphs, active, keys[0], sc
 
     def report(self, label: str, glyph_lines: list, candidates: list[tuple[str, ...]], plain_bits: float | None, lines: list | None = None) -> tuple[float, list[tuple[str, ...]], dict]:
         floor = plain_bits if plain_bits is not None else self.floor
@@ -200,7 +205,7 @@ class UnitJob(lamac.Job):
         null_gaps = []
         for k in range(draws):
             shuffled = shuffle_in_lines(glyph_lines, random.Random(1000 + k))
-            n0, n1, _, _, _ = self.search(f"{label}:null{k}", shuffled, candidates, floor)
+            n0, n1, _, _, _ = self.search(f"{label}_null{k}", shuffled, candidates, floor)
             null_gaps.append(n0 - n1)
         null_gap = sum(null_gaps) / len(null_gaps)
         spread = (max(null_gaps) - min(null_gaps)) if len(null_gaps) > 1 else 0.0
@@ -233,11 +238,18 @@ def control_lines(lang: Language, glyph_lines: list, rng: random.Random) -> tupl
     weights = Counter(g for row in glyph_lines for w in row for g in w)
     pool = [g for g in glyphs for _ in range(max(1, weights[g] // 50))]
     letters = [c for c, _ in Counter(plain).most_common()]
+    rng.shuffle(letters)
+    n_multi = round(0.4 * len(letters))
+    heads = [g for g, _ in weights.most_common(6)]
+    tails = [g for g in glyphs if g not in heads]
     groups: dict[tuple[str, ...], str] = {}
-    for c in letters:
+    for i, c in enumerate(letters):
         for _ in range(1000):
-            n = 1 if rng.random() < 0.6 else (2 if rng.random() < 0.75 else 3)
-            g = tuple(rng.choice(pool) for _ in range(n))
+            if i < n_multi:
+                n = 2 if rng.random() < 0.75 else 3
+                g = (rng.choice(heads),) + tuple(rng.choice(pool) for _ in range(n - 1))
+            else:
+                g = (rng.choice(tails),)
             if g in groups or any(h[:len(g)] == g or g[:len(h)] == h for h in groups):
                 continue
             groups[g] = c

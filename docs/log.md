@@ -45,6 +45,11 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - čtvrtý prstenec: `l` 5krát, `y` 3krát, `s` 3krát, 35 položek na 68 míst řady
 → hypotéza zapsána, neměřeno proti náhodě; krok po řadě vysvětlí jen řádek `-o`
 
+### 14. 10. 00:40 · Lamač jednotek: kontrola zapíná falešná sloučení (`lamac_jednotky.py`; voynich-fa)
+- smoke test 40 řádků, 16 kroků po 4 000 tazích: glyfy samy 3,115, s jednotkami 2,580 (čistý text 3,02), zpřeházený text získá 0,298, zisk +0,237; zasazené skupiny zapnuté 1 z 8, písmen správně 16 %
+- cesta sem: bity na glyf se dají ošidit sloučením → ∅ (opraveno váhou zahození podle délky), bity na symbol jsou ploché (pravá skupina ušetří 1,2 bitu na 1 800 pozic), teplý start klíče `allowed` odmítal (opraveno: přenesená políčka přímo); zbývá, že sloučení dvou písmen do jednoho symbolu zkrátí výstup a trigram to odmění stejně jako pravou skupinu
+- rozhodnutí: neběží; chce míru, která vidí slova (slovník), nebo úplný model glyfů
+
 ### 13. 10. 23:35 · Rám a jádro slova, lamač jednotek (`frame_core_counts.py`, `lamac_jednotky.py`; voynich-fa)
 - rámy 123 typů (H 5,85), jádra 1 904 (H 6,20, 281 s ≥ 5 výskyty); I(rám; jádro) 2,294 proti 0,973 ± 0,005 → závislé
 - stejný rám ve vzdálenosti k: 1: 0,0399 (z +2,1), 2: 0,0426 (+5,3), 3: 0,0400 (+2,3), 4: 0,0383 (+0,7), 5: −0,9, 6: −0,7, 7: 0,0300 (−3,7), 8: 0,0313 (−2,6) → žádná perioda 4

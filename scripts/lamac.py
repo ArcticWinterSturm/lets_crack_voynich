@@ -384,7 +384,8 @@ class Scorer:
     """The decoded text as one string per sign occurrence, scored by trigrams; a change of some occurrences is
     scored only on the letters it touches: their own letters and the two letters after each of them."""
 
-    def __init__(self, items: list, lang: Language, drop_cost: float, freq_cost: float = 0.0, tie_cost: float = 0.5):
+    def __init__(self, items: list, lang: Language, drop_cost: float, freq_cost: float = 0.0, tie_cost: float = 0.5, drop_weight=None):
+        """`drop_weight(sign)` scales the drop price of a sign (a unit of several glyphs dropped pays for each)."""
         self.lang = lang
         self.drop_cost = drop_cost
         self.freq_cost = freq_cost
@@ -399,6 +400,7 @@ class Scorer:
                     self.states.append(s)
                     self.row_of.append(r)
         self.n = len(self.signs)
+        self.drop_w = [drop_weight(x) for x in self.signs] if drop_weight else [1] * self.n
         self.where: dict = defaultdict(list)
         for i, (s, x) in enumerate(zip(self.states, self.signs)):
             self.where[(s, x)].append(i)
@@ -435,7 +437,7 @@ class Scorer:
         for s, x in self.cells:
             self.strings[x][keys[s][x]] += 1
         self.total_bits = (sum(self.term(i, k) for i in range(self.n) for k in range(len(self.out[i])))
-                           + self.drop_cost * sum(1 for o in self.out if not o)
+                           + self.drop_cost * sum(w for w, o in zip(self.drop_w, self.out) if not o)
                            + sum(self.cell_cost(keys[s][x]) for s, x in self.cells)
                            + sum(self.tie_cost(x) for x in self.strings))
         self.counts = Counter(c for o in self.out for c in o)
@@ -506,7 +508,7 @@ class Scorer:
         old_positions = self.touched(occurrences)
         old_bits = sum(self.term(i, k) for i, k in old_positions)
         undo = [(i, self.out[i]) for i in occurrences]
-        old_drops = sum(1 for _, s in undo if not s)
+        old_drops = sum(self.drop_w[i] for i, s in undo if not s)
         ties_before = sum(self.tie_cost(x) for x, _, _, _ in changes)
         for x, group, old, new in changes:
             for i in group:
@@ -516,7 +518,7 @@ class Scorer:
         ties_after = sum(self.tie_cost(x) for x, _, _, _ in changes)
         new_positions = self.touched(occurrences)
         new_bits = sum(self.term(i, k) for i, k in new_positions)
-        new_drops = sum(len(group) for _, group, _, new in changes if not new)
+        new_drops = sum(self.drop_w[i] for _, group, _, new in changes if not new for i in group)
         cells = sum(self.cell_cost(new) - self.cell_cost(old) for _, _, old, new in changes)
         freq = 0.0
         if self.freq_cost:
@@ -569,6 +571,7 @@ class Job:
         self.args = args
         self.lang = lang
         self.drop_cost = drop_cost
+        self.drop_weight = None
         self.floor = lang.bits(lang.control(20000, random.Random(1)))
         self.path = args.checkpoint
         self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if not getattr(args, "control_text", None) else f"_ctext_{args.control_text.split('_')[1]}") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.tie_cost == 0.5 else f"_tie{args.tie_cost:g}") + ("" if args.null == "random" else f"_null{args.null}") + ("" if args.part == "all" else f"_{args.part}")
@@ -683,7 +686,7 @@ class Job:
     def anneal(self, name: str, items: list, n_states: int, big: set, floor: float, start_keys: list[dict] | None = None) -> tuple[float, list[dict], Scorer]:
         """One annealing, resumed from the checkpoint when it is the running phase; its numbers kept when done.
         `start_keys` warm-starts the keys (cells for signs they lack are drawn as usual)."""
-        sc = Scorer(items, self.lang, self.drop_cost, self.args.freq_cost, self.args.tie_cost)
+        sc = Scorer(items, self.lang, self.drop_cost, self.args.freq_cost, self.args.tie_cost, self.drop_weight)
         signs_in = defaultdict(set)
         for s, x in zip(sc.states, sc.signs):
             signs_in[s].add(x)
@@ -707,7 +710,7 @@ class Job:
             if start_keys:
                 for key, warm in zip(keys, start_keys):
                     for x in key:
-                        if x in warm and allowed(warm[x], x, key, set(all_signs), self.args.cap):
+                        if x in warm:
                             key[x] = warm[x]
             start, best_bits, best_keys = 0, math.inf, None
             sc.set_keys(keys)
