@@ -60,6 +60,7 @@ from __future__ import annotations
 
 import os
 import re
+import socket
 import sys
 import json
 import math
@@ -552,7 +553,7 @@ class Job:
         k = self.phases.index(phase) + 1 if phase in self.phases else 0
         part, sub = phase.split(":")
         label = {"single": "jeden klíč", "states": "klíče po stavech"}.get(sub, "nula " + sub[4:])
-        head = (f"{self.name}  {part} {k}/{len(self.phases)} {label}  {move / self.args.moves:.0%}  {speed:,.0f} tahů/s  "
+        head = (f"{self.name} @{socket.gethostname()}  {part} {k}/{len(self.phases)} {label}  {move / self.args.moves:.0%}  {speed:,.0f} tahů/s  "
                 f"zbývá {left}  běží {(now - self.started) / 60:.0f} min  {time.strftime('%H:%M:%S')}")
         gauge = self.gauge(cur, best, floor, start_bits, manuscript=part == "rukopis")
         done = [(p.split(":")[1], v["bits"]) for p, v in self.state["done"].items() if p.startswith(part + ":")]
