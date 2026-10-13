@@ -149,3 +149,9 @@ def test_turn_per_line():
     assert all(s == li for li, row in enumerate(items) for s, _ in row)
     import lamac_queue
     assert lamac_queue.job_name(["kolo:", "--mode", "shift", "--step", "1", "--state", "line", "--lang", "ofr"]) == "kolo_shift_step1_line_ofr"
+
+
+def test_queue_names_word_jobs():
+    import lamac_queue
+    assert lamac_queue.job_name(["slovo:", "--lang", "latin"]) == "slovo_latin"
+    assert lamac_queue.job_name(["slovo:", "--lang", "ofr", "--part", "kontrola"]) == "slovo_ofr_kontrola"

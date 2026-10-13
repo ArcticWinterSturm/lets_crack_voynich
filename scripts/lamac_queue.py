@@ -8,6 +8,7 @@ Jobs file  one job per line, the arguments of lamac.py after the script name, fo
            --variant states64 --lang ofr --part rukopis
            A line starting with `kolo:` is a job of lamac_kolo.py (the breaker through the wheel), for example
            kolo: --mode shift --step 0 --lang ofr
+           and `slovo:` one of lamac_slovo.py (the word as a letter).
            A line starting with # is skipped. The job's name (for the checkpoint and the output) is the variant,
            the language and the extras that lamac.py puts in its own name; --checkpoint and the output are added
            here: data/checkpoints/<name>.json and data/lamac_<name>_run.txt (appended).
@@ -83,6 +84,8 @@ def next_job(path: Path, started: set[str]) -> list[str] | None:
 
 def job_name(job: list[str]) -> str:
     values = {job[i]: job[i + 1] for i in range(len(job) - 1) if job[i].startswith("--")}
+    if job and job[0] == "slovo:":
+        return f"slovo_{values.get('--lang', 'latin')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "kolo:":
         step = values.get("--step", "-1")
         name = f"kolo_{values.get('--mode', 'shift')}_step{'x' if step == '-1' else step}" + ("" if values.get("--row12", "r") == "r" else f"_row12{values['--row12']}") + ("" if values.get("--state", "states64") == "states64" else f"_{values['--state']}") + f"_{values.get('--lang', 'ofr')}"
@@ -130,8 +133,9 @@ def launch(job: list[str], name: str, python: str) -> subprocess.Popen:
     out = open(f"lamac_{name}_run.txt", "a")
     err = open(f"lamac_{name}.err", "w")
     env = dict(os.environ, PYTHONPATH="../scripts")
-    script = "../scripts/lamac_kolo.py" if job and job[0] == "kolo:" else "../scripts/lamac.py"
-    args = job[1:] if job and job[0] == "kolo:" else job
+    scripts = {"kolo:": "../scripts/lamac_kolo.py", "slovo:": "../scripts/lamac_slovo.py"}
+    script = scripts.get(job[0], "../scripts/lamac.py") if job else "../scripts/lamac.py"
+    args = job[1:] if job and job[0] in scripts else job
     return subprocess.Popen([python, script, *args, "--checkpoint", f"checkpoints/{name}.json"], stdout=out, stderr=err, env=env)
 
 
