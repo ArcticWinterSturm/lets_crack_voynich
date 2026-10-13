@@ -4,7 +4,8 @@ One line per breaker job, across all machines: what runs, what is done, the gain
 Source of truth is the checkpoint (data/checkpoints/<job>.json: finished phases with their bits, `finished`);
 the status file (data/lamac_status/<job>.txt) only adds the live progress and the host, and is called dead when
 it is older than --stale minutes while the job is not finished. The verdict is computed here with the rules of
-lamac.py: control passes within 0.25 bits of the plain text and gain >= 0.1; manuscript gain >= 0.1 and above
+lamac.py: control passes within 0.25 bits of the plain text and gain >= 0.1, and is suspect (⚠) when it
+goes more than 0.1 below the plain text (the keys by state then fit the text, not the language); manuscript gain >= 0.1 and above
 twice the spread of the nulls is "nad nulou" (or ANO with a class null), below 0.05 or inside the spread is NE.
 
 Run from the repository root (the files are synced from every machine; the staging ones by lamac_pull.py):
@@ -146,7 +147,9 @@ def judge(name: str, control: tuple, manuscript: tuple, plain: float | None) -> 
     if c_states is not None and c_nulls:
         c_gain = sum(c_nulls) / len(c_nulls) - c_states
         ok = c_gain >= 0.1 and (plain is None or c_states <= plain + 0.25)
-        parts.append(f"kontrola {'✔' if ok else '✖'} ({c_gain:+.2f}{'' if plain is None else f', {c_states:.2f}/{plain:.2f}'})")
+        under = plain is not None and c_states < plain - 0.1
+        mark = "⚠ pod dnem" if under else ("✔" if ok else "✖")
+        parts.append(f"kontrola {mark} ({c_gain:+.2f}{'' if plain is None else f', {c_states:.2f}/{plain:.2f}'})")
     m_single, m_states, m_nulls = manuscript
     if m_states is not None and m_nulls:
         mean = sum(m_nulls) / len(m_nulls)
