@@ -42,7 +42,7 @@ def main() -> None:
             if proc.poll() is not None:
                 print(f"{time.strftime('%H:%M:%S')} doběhla {name} (návratový kód {proc.returncode})", flush=True)
                 del running[name]
-        while len(running) < args.slots:
+        while len(running) + locked_elsewhere(args.jobs, running) < args.slots:
             job = next_job(args.jobs, started)
             if job is None:
                 break
@@ -107,6 +107,19 @@ def finished(checkpoint: Path) -> bool:
     if not checkpoint.exists():
         return False
     return bool(json.loads(checkpoint.read_text()).get("finished"))
+
+
+def locked_elsewhere(path: Path, running: dict) -> int:
+    """Jobs of the file with a fresh lock that this queue did not start: they take slots too."""
+    count = 0
+    for line in path.read_text().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        name = job_name(shlex.split(line))
+        if name not in running and locked(Path("checkpoints") / f"{name}.lock"):
+            count += 1
+    return count
 
 
 def locked(lock: Path) -> bool:
