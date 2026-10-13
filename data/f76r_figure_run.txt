@@ -1,0 +1,49 @@
+| řádek | slov | mezer v inkoustu | nejužší mezera vzatá za mezeru | nejširší mezera uvnitř slova | čtení |
+|---|---|---|---|---|---|
+| f76r.1 | 11 | 46 | 18 | 18 | |p|ot(ch)okor (ch)(cfh)dy op(sh)dy qolp (ch)(cph)y (ch)(cph)dy op(sh)ey qof(sh)y op(ch)dy sain as,y |
+| f76r.2 | 11 | 38 | 19 | 15 | d(sh)edy qotddyar (cth)ar (ch)ep dain okain qokeor (sh)edy qol ain (sh)eals,qokeey |
+| f76r.3 | 11 | 42 | 6 | 23 | y(sh)ey qokeey qokey qokeed okedy (sh)ky qotedy otedy (sh)ol,qoty ol,(ch)edy aiiny |
+| f76r.5 | 12 | 35 | 19 | 17 | qokedy qokeey or,or or (ch)korol otey qokedy lkedy (ch)dy qok(ch)dy qokal (ch)dam |
+| f76r.6 | 13 | 34 | 10 | 15 | sol(ch)edy qokeedy qop(ch)edy qokeeo rol (sh)edy qokedy (sh)eey okees al al (ch)edain dar |
+| f76r.8 | 13 | 27 | 19 | 9 | qoaiin (ch)es okeedal qoked qokeey (sh)edy (ch)ey lkeedy okey dar aiin (ch)ekain oldy |
+| f76r.9 | 13 | 32 | 10 | 13 | (sh)ed al,(sh)(ckh)y {r/s},ain (ch)(cph)edy ain olkeey lkar ain ot(ch)y lkain (ch)edy dar daly |
+| f76r.11 | 11 | 34 | 9 | 17 | qoted(sh)edy qorain oteedy (ch)edy ol (ch)dy raiiin (ch)ekain dain (ch)(ckh)y,sal oty |
+| f76r.12 | 13 | 30 | 7 | 29 | sol(sh)edy qool q(cth)eed (sh)dy qa ol keey dain saiin s ar (sh)edy qokeor,okeedy |
+| f76r.13 | 11 | 30 | 7 | 33 | qokeedy (ch)e(cth)y (ch)(ckh)ey okal okaiin (sh)e(ckh)ey okeedy otey dal y,kal (ch)edy,sar |
+| f76r.15 | 10 | 30 | 20 | 18 | (ch)or(sh)edy qoked okees,al ar aiin ar,ain (ch)(ckh)eed,l(ch)edy (sh)edy qolair (ch)edy |
+| f76r.16 | 11 | 36 | 14 | 19 | qotes (ch)edy (sh)(ckh)y qokeey okeey kain (ch)e(ckh)y qokeedy qotey qotain (ch)ekair |
+| f76r.17 | 12 | 33 | 14 | 11 | (ch)ey (ch)(ckh) (sh)ey qeeey (ch)ol lkain (sh)edy qokeedy okain (ch)edy okeed qokaloro |
+| f76r.19 | 11 | 28 | 17 | 17 | d(ch)eedy qol(ch)ey qokeey qokeey (ch)edy qokar (sh)edy (sh)edy l(sh)edy qol(ch)edy otedyl |
+| f76r.20 | 12 | 32 | 14 | 22 | d(sh)edy qo (ch)edy l(ch)edy qokey qol(ch)ey qotain (ch)(ckh)y (sh)(ckh)y l(ch)ar okar al(ch)dy |
+| f76r.21 | 11 | 35 | 5 | 57 | qok(ch){s/?}dy okeey,l(ch)edy qo olain ot (sh)edy qotaly dar sain (sh)edy oleeed |
+| f76r.23 | 11 | 34 | 23 | 19 | (sh)eedy qokedy (ch)edy (ch)edy qokain (ch)(ckh)y ol(ch)y l,ain (sh)edy olaiin (ch)edy,qokey |
+| f76r.24 | 11 | 33 | 14 | 10 | dal(sh)edy qol,(sh)eedy qokaldy (ch)epy dain alolor olain (ch)edy (sh)e(cth)y qokey lor |
+| f76r.25 | 12 | 24 | 22 | 16 | qoloin (ch)ey qokeey l(ch)edy (ch)(ckh)y (ch)ey,ky (ch)ey qolal lkl(ch)ey l(ch)edy (ch)ey llaiir,y |
+| f76r.26 | 12 | 32 | 12 | 60 | (sh)edal (sh)ey qokey qol(ch)edy qolain ain (ch)ey qokaiin okain (ch)eedy l(ch)ey,l,oly dy |
+| f76r.28 | 11 | 34 | 25 | 22 | soin (sh)eey (ch)ear ol,aiin (ch)odaiin qokaiin (ch)ey qokal(ch)ey dal,(ch)dy dal ytal |
+| f76r.29 | 12 | 29 | 22 | 17 | qokar (sh)edy (sh)edy qokar (sh)edy qokain dar (sh)ey l(sh)(cth)y okar okain y,laiin,y |
+| f76r.30 | 12 | 31 | 18 | 13 | dar(ch)ey (ch)eol(ch)ey (sh)(cth)y (ch)edy qo qokey dalaiin (sh)eeky qokain olky sain (ch)y |
+| f76r.32 | 13 | 36 | 5 | 26 | (ch)e{o/a},r ain okaiin dain (ch)ey dal(sh)edy qokaiin (ch)e{o/a}l (sh)y (ch)edy rain (ch)edy (sh)y |
+| f76r.33 | 13 | 38 | 13 | 25 | qokedy lkey kal (sh)edy qop(ch)ey qo,l,p(ch)edy ok(ch)y (ch)(ckh)y (sh)ey lol r,ol (sh)eey dar |
+| f76r.34 | 11 | 35 | 6 | 25 | (ch)eor (sh)ey qoolkal,(sh)edy (sh)edy (sh)ey (sh)edy oll(ch)y (sh)l(ch)es (sh)(cth)y sain oly |
+| f76r.35 | 12 | 36 | 8 | 38 | sain (sh)edy l(sh)ey qokal (ch)(cth)y okeolor (ch)eol otar (ch)edy qol (ch)(cth)y (ch)(ckh)y |
+| f76r.36 | 11 | 37 | 16 | 39 | qok{a/o}l (sh)edy (sh)eol (ch)eol al(sh)y (ch)ol,(ch)dy talor ol,alor (ch)ol okeor,ar,o oly |
+| f76r.38 | 6 | 20 | 19 | 10 | oteey l(ch)ey (ch)ey ol(sh)eol qokal (ch)al |
+| f76r.39 | 9 | 37 | 24 | 19 | |p|olal(ch)dy p(sh)edy op(ch)edy qokas yk(sh)eol qokeedy oty,l(sh)ed (ch)p(sh)eedy ytal |
+| f76r.40 | 13 | 30 | 16 | 9 | qol(ch)ey (sh)(ckh)y qokey l(ch)y op(ch)ey dain (sh)dy qokedar ol(ch)dy sor oty dy l(ch)edy |
+| f76r.41 | 12 | 33 | 18 | 19 | sain ar okedy l(ch)eey qokey (sh)(ckh)y otedy qokal (sh)ey,qoky dain (ch)edy qok(ch)d{y/a}l |
+| f76r.42 | 12 | 31 | 15 | 26 | dain (ch)ey l(sh) daiin (ch)ey l(ch)edy qol{a/o}in qotal (sh)edy dy (sh)e(cth)y otalam |
+| f76r.43 | 10 | 30 | 5 | 72 | sor (sh)ey qokey qokar (sh)eeoldy (ch)ol oly (ch)aly lol (ch)dy |
+| f76r.44 | 11 | 35 | 23 | 14 | |p|oleedaran (sh)(ckh)y qoty ykar alol lkaiin ol,(sh)edy otain okar opar kolpy |
+| f76r.45 | 12 | 38 | 6 | 16 | y,(sh)edy qo or okain (sh)ey qokaiin okeedy qo(ch)y as {o/a}in (sh)eey (ch)(ckh)y |
+| f76r.46 | 10 | 42 | 11 | 18 | dain (sh)ear okedy otedy okedy l(ch)edy (ch)edy okar (ch)edy otarain |
+| f76r.47 | 10 | 34 | 13 | 25 | dain (ch)(ckh)y {o/a}r,aiin (sh)eey qo(ckh)ey ol(ch)dar (sh)eey otedy olain oky |
+| f76r.48 | 10 | 34 | 7 | 51 | saiin (sh)(ckh)y lkeedy qoky okain ytain oteedy okedor (sh)edy qokal |
+| f76r.49 | 11 | 35 | 13 | 22 | saiin olaiin oky (sh)ol sain oky l,kar (ch)edy lkar al loral |
+| f76r.50 | 9 | 29 | 37 | 26 | {p/f}(ch)edy 174 sal dol (sh)dy olkedy qokaiin otal rory |
+| f76r.51 | 10 | 38 | 24 | 25 | qkor (sh)edy (sh)ey keedy sal raiin op(ch)dy dar,(ch)edy qop(ch)edy ro{r/s}ol |
+| f76r.52 | 9 | 46 | 9 | 15 | ol(sh)eed qokedy qokeedy qokedy lkedy l(sh)eedy okar (sh)edy otain |
+| f76r.53 | 11 | 31 | 20 | 33 | saiin qol (sh)edy ol (ch)edor (ch)al (sh)ed qoteedy d(sh)dy okal (ch)edyl |
+| f76r.54 | 8 | 31 | 34 | 17 | dal,or,(ch)edy qolaiin okedal ol(ch)edy (ch)dol ol(ch)edy (ch)oly aiin,y |
+| f76r.55 | 10 | 41 | 32 | 28 | sain (sh)eey or ar al sol(sh)ey okeedy ldaiin (ch)e(ckh)ey okedalor |
+| f76r.56 | 6 | 18 | 31 | 13 | qokaiin ol (sh)edy qokeey or (sh)dy |

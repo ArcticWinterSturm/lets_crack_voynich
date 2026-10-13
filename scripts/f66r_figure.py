@@ -352,11 +352,11 @@ def extent(ink: np.ndarray, row: Row, column: tuple[int, int], ends: int, widest
     return column[0] + int(piece[0][0]), column[0] + int(piece[-1][-1])
 
 
-def label(pen: ImageDraw.ImageDraw, text: str, across: float, down: float, room: float, anchor: str, colour: str | None = None) -> None:
+def label(pen: ImageDraw.ImageDraw, text: str, across: float, down: float, room: float, anchor: str, colour: str | None = None, letter: int = LETTER, halo: int = 4) -> None:
     shown = text.replace("@", "").replace(";", "")
     colour = colour or (MARKED_INK if single(NOTATION.sub("", text)) else WORD_INK)
-    size = min(LETTER, max(14, (room + 24) / (WIDE * len(shown))))
-    pen.text((across, down), shown, font=ImageFont.truetype(MONO, round(size)), fill=colour, anchor=anchor, stroke_width=4, stroke_fill="#ffffff")
+    size = min(letter, max(14, (room + 24) / (WIDE * len(shown))))
+    pen.text((across, down), shown, font=ImageFont.truetype(MONO, round(size)), fill=colour, anchor=anchor, stroke_width=halo, stroke_fill="#ffffff")
 
 
 def read_rows() -> dict[str, list[Row]]:

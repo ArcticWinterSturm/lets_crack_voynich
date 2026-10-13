@@ -1666,9 +1666,9 @@ Podrobně: [řada značek](docs/pozorovani/rada_znacek.md#tri-mista), [značky n
 
 ![List f76r](images/teorie/f76r_sken.jpg)
 
-Levý okraj prvního odstavce se čtením každého znaku:
+Celý list s přepisem: nad každým slovem jeho čtení (notace jako u f66r), vlevo červeně čtení znaků okraje:
 
-![Levý okraj f76r se čtením každého znaku](images/teorie/f76r_okraj_s_prepisem.jpg)
+![List f76r s přepisem nad každým slovem a se čtením devíti znaků okraje](images/teorie/f76r_sken_s_prepisem.jpg)
 
 Co o tom víme: `s` je tam třikrát, takže to nejsou pořadová čísla, a rozestupy jsou nepravidelné. Šest z devíti znaků je v řadě sedmnácti na kole (`s d o l k r`), `q` na kole není vůbec. Pořadí `o l k r` se s řadou (`o l d r … k`) neshoduje ([měření sloupců jednotlivých znaků](docs/pozorovani/cisla.md#f76r-f75v-f69r)). Jestli jsou to značky úseků odstavce, nebo nastavení jako sloupec na f49v, změřené není; proti f49v je rozdíl v ruce (2 proti 1) a v tom, že tu znak není u každého řádku.
 
