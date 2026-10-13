@@ -6,10 +6,11 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 13. 10. 2026, 03:20. Na VPS ani na Pi neběží nic. Sudoku po stavech (`scripts/state_sudoku.py`) doběhlo neprůkazně a výpisy nejsou v gitu; chystá se rychlá verze `scripts/state_sudoku_fast.py` (relace voynich-fa, přijde jako I113).
+Stav k 13. 10. 2026, 03:15. Sudoku po stavech, rychlá verze (`scripts/state_sudoku_fast.py`, 250 řádků, 2 000 000 tahů na žíhání): na VPS latina, stará francouzština, stará čeština a střední francouzština, na Pi střední horní němčina a varianta s místem ve slově (stará francouzština, latina). Výpisy `data/state_sudoku_fast_*_run.txt`, odhad doběhu 10:30 až 12:00; přijde jako I113. Popis lamače je na stránce [Lamač: sudoku po stavech](remotefox_bruteforcer.md).
 
 ## 13. 10. 2026
 
+- 03:15 · **Nová stránka [Lamač: sudoku po stavech](remotefox_bruteforcer.md)** (RemoteFox): co lamač dělá, stav slova a co z kola do něj jde, slovo na znaky a klíč, architektura funkcí, jeden tah žíhání, čtyři srovnání a kontrola, co vidí a co ne; čtyři obrázky. Rychlá verze lamače spuštěná na noc (sedm procesů, VPS a Pi); smoke test kontroly prošel na 150 000 tazích (2,97 bitu, čistý text 3,02), na 20 000 ne. → `scripts/state_sudoku_fast.py`, `scripts/bruteforcer_figures.py`, `data/bruteforcer_figures_run.txt`
 - 03:20 · **Stavové dokumenty zkráceny na data: `KARTA`, `SIFRA`, `HYPOTEZY`, `VLASTNOSTI` a `TODO` z 348 kB na 55 kB.** Řádek = tvrzení, číslo, kód, odkaz; plná těla doslova v `docs/archiv/<jméno>_2026-10-13.md`. Tenhle log zůstává v plném znění, dny do 10. 10. jsou v [archivu](docs/archiv/ZMENY_do_2026-10-10.md). Nová vstupní stránka pro agenty: [`remotefox_load_instructions.md`](remotefox_load_instructions.md); zkrácen i skill `voynich`. Nic se neměřilo.
 
 ## 12. 10. 2026

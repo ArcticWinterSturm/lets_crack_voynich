@@ -1,0 +1,15 @@
+řádek: tarar cheey cheokeol chcheey cthes aiin ctheey ctharad shee qo tchey taram
+   tarar      ('A', 0, 'none')  t a r a r
+   cheey      ('E', 0, 'r')  e e e e y
+   cheokeol   ('E', 0, 'y')  e e e o k e o l
+   chcheey    ('E', 0, 'l')  e e e e e e y
+   cthes      ('E', 0, 'y')  t e e e s
+   aiin       ('A', 0, 's')  a ii n
+   ctheey     ('E', 1, 'n')  t e e e e y
+   ctharad    ('A', 1, 'y')  t e e a r a d
+   shee       ('E', 1, 'd')  e e e e
+   qo         ('N', 1, 'other')  q o
+   tchey      ('E', 1, 'o')  t e e e y
+   taram      ('A', 1, 'y')  t a r a m
+22 znaků, 19 písmen ofr; ukázkový náhodný klíč: a→q d→e e→o f→r g→o h→m i→b ii→t iii→g j→h k→n l→s m→l n→d o→h p→q q→b r→e s→l t→a u→g y→a
+obrázky: lamac_stav.jpg, lamac_znaky.jpg, lamac_architektura.jpg, lamac_tah.jpg

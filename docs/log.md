@@ -5009,3 +5009,13 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 
 ### 12. 10. 21:33 · Barva řádku je barva stránky (`line_colour_sources.py`; voynich-fa, 12. 10. 2026 noc)
 - stránka R² 0,22/0,26/0,27 (nula 0,06), odstavec totéž; řádek nad ním r +0,25–0,30, bez stránky +0,04 → I112, opravuje čtení I110
+
+## 13. 10. 2026, noc
+
+Nová relace po vyčerpání tokenů (restore z `/tmp`). Rychlá verze sudoku po stavech (`state_sudoku_fast.py`, přírůstkové skóre) prošla smoke testem a běží na noc; k tomu stránka pro RemoteFox, co lamač dělá a co vidí.
+
+### 13. 10. 03:15 · Smoke test rychlého sudoku a start nočního běhu (`state_sudoku_fast.py`; voynich-fa)
+- 30 řádků, ofr: 20 000 tahů kontrola NEPROŠLA (3,37 bitu, čistý text 3,02); 150 000 tahů prošla (2,97); rukopis zisk stavů +0,05, slovník 0,24; 3 700 tahů/s na 1 474 znacích
+- noc: SAMPLE=250 (11 965 znaků, 64 stavů), MOVES=2 000 000, DRAWS=1; VPS latin, ofr, oldczech, frm; Pi mhg a POSITION=1 MERGE=1 ofr, latin (10 203 znaků, 248 stavů)
+- stránka `remotefox_bruteforcer.md` se čtyřmi obrázky (`bruteforcer_figures.py`); bez řádku FAKTA, přijde I113 po doběhu
+
