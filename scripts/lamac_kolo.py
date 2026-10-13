@@ -9,7 +9,8 @@ Stage 1  the wheel, sign -> sign, by PLACES of the row of seventeen (ring 2), th
          4, RemoteFox: the state is the quarter). The input sign at place p of the quarter goes to place
            shift   (p + turn) mod 17
            facing  (16 - p + turn) mod 17, the place facing it across the ninth place, then the turn
-         of the same quarter; the turn is a cell per state (0 to 16, searched), and with --step the k-th sign of
+         of the same quarter; the turn is a cell per state (0 to 16; a move scans all seventeen for one state
+         and takes the best, random proposals never recovered the planted turns), and with --step the k-th sign of
          a word adds k * step places (the wheel clicking on under the word; step searched too, or --step 0 for
          a wheel that stands still inside a word). A sign that is not in the row (ch, sh, q, the family of a,
          ii ...) passes through unchanged.
@@ -384,13 +385,21 @@ class WheelJob(lamac.Job):
                     sc.undo_positions(undo)
             elif r < 0.06 and n_states > 1:
                 s = rng.randrange(n_states)
-                new_turn = rng.randrange(TURNS)
-                if new_turn == turns[s] or not sc.by_state[s]:
+                if not sc.by_state[s]:
                     continue
                 positions = sc.by_state[s]
-                new_outs = [wheel.map(sc.signs[i], classes.get(s, 0), new_turn, sc.k[i], step)[0] for i in positions]
-                d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in new_outs], 0.0)
+                scored = []
+                for candidate in range(TURNS):
+                    if candidate == turns[s]:
+                        continue
+                    outs = [wheel.map(sc.signs[i], classes.get(s, 0), candidate, sc.k[i], step)[0] for i in positions]
+                    d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in outs], 0.0)
+                    sc.undo_positions(undo)
+                    scored.append((d, candidate, outs, bits))
+                d, new_turn, new_outs, bits = min(scored)
                 if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
+                    for i, out in zip(positions, new_outs):
+                        sc.out[i] = "".join(key.get(z, "") for z in out)
                     turns[s] = new_turn
                     for i, out in zip(positions, new_outs):
                         for z in sc.wheel_out[i]:
@@ -400,8 +409,6 @@ class WheelJob(lamac.Job):
                             sc.by_out[z].add(i)
                     sc.total_bits = bits
                     cur = sc.score()
-                else:
-                    sc.undo_positions(undo)
             else:
                 z = rng.choice(all_out)
                 new = self.proposal(key[z], z in big, sc, rng, key, all_out)
