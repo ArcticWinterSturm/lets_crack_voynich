@@ -66,7 +66,7 @@ def main() -> None:
     lines = lines[:args.sample]
     items, n_states = lamac.prepare(lines, "states64", "sign")
     classes = class_of_states(lines)
-    wheel = Wheel(load_rings(), args.mode)
+    wheel = Wheel(load_rings(), args.mode, args.row12)
     lang = Language(args.lang, "medieval")
     drop_cost = lamac.unigram_entropy(lang)
     print(f"ruka {args.hand}: {len(lines)} řádků, {sum(len(r) for r in items)} slov, {sum(len(xs) for row in items for _, xs in row)} znaků; {n_states} stavů; kolo: řada → řada, režim {args.mode}, krok po znacích {'hledaný' if args.step < 0 else args.step}; jazyk {args.lang}; žíhání {args.moves} tahů, nula {args.draws}x přeházené kolo")
@@ -96,6 +96,7 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--mode", choices=("shift", "facing"), default="shift")
     p.add_argument("--step", type=int, default=-1, help="places the wheel clicks on per sign inside a word; -1 = searched")
+    p.add_argument("--row12", default="r", help="reading of the twelfth place of the row (transcribed r, doubted; RemoteFox 13 Oct: maybe s)")
     p.add_argument("--lang", default="ofr")
     p.add_argument("--hand", default="23")
     p.add_argument("--sample", type=int, default=250)
@@ -149,12 +150,14 @@ def middle(start: float, end: float) -> float:
 class Wheel:
     """The row of seventeen in its four quarters, and the map of stage one: (sign, quarter, turn, k) -> sign."""
 
-    def __init__(self, rings: dict[int, list[tuple[str, float, float]]], mode: str):
+    def __init__(self, rings: dict[int, list[tuple[str, float, float]]], mode: str, row12: str = "r"):
         self.mode = mode
         row = sorted(rings[2], key=lambda item: middle(item[1], item[2]))
         first = min(range(len(row)), key=lambda i: (middle(row[i][1], row[i][2]) - rings[2][0][1]) % 360)
         row = row[first:] + row[:first]
         self.quarters = [[text for text, _, _ in row[q * ROW_PLACES:(q + 1) * ROW_PLACES]] for q in range(4)]
+        for quarter in self.quarters:
+            quarter[11] = row12
         self.places = [first_places(quarter) for quarter in self.quarters]
         self.signs = sorted({t for quarter in self.quarters for t in quarter})
         self.cache: dict = {}
@@ -298,7 +301,7 @@ class WheelJob(lamac.Job):
         self.classes = classes
         super().__init__(args, lang, drop_cost)
         self.floor = lang.bits(lang.control(20000, random.Random(1)))
-        self.name = f"kolo_{args.mode}_step{'x' if args.step < 0 else args.step}_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
+        self.name = f"kolo_{args.mode}_step{'x' if args.step < 0 else args.step}" + ("" if args.row12 == "r" else f"_row12{args.row12}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
 
     def anneal_wheel(self, name: str, items: list, n_states: int, classes: dict[int, int], wheel: Wheel, floor: float) -> tuple[float, list[int], dict, WheelScorer]:
         sc = WheelScorer(items, self.lang, self.drop_cost, wheel, classes, self.args.freq_cost)
