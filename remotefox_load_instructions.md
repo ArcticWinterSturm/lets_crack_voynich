@@ -18,7 +18,7 @@ Dohromady asi 60 kB. Pravidla práce (protokol zápisu, měření, git) jsou ve 
 |---|---|---|
 | [`remotefox_analyza_kola.md`](remotefox_analyza_kola.md) | 272 kB | živý dokument RemoteFox, bude z něj článek. Číst oddíl podle kotvy z tabulky níž; celý jen při práci přímo na něm. Psát do něj jen na pokyn RemoteFox |
 | [`remotefox_abeceda.md`](remotefox_abeceda.md) | 43 kB | kanon abecedy; shrnutí je v `KARTA.md`, oddíl znaku podle kotvy (`#a`, `#sh`, `#169` …) |
-| `remotefox_analyza_kola_pokusy.md`, `remotefox_analyza_spojeni_dokumentu.md`, `EXPERIMENTY.md` | 350 až 400 kB | zápisy pokusů; hledat podle nadpisu nebo kódu FAKTA |
+| `remotefox_analyza_kola_pokusy.md`, `remotefox_analyza_spojeni_dokumentu.md`, `EXPERIMENTY.md` | 55 až 125 kB | zápisy pokusů zkrácené na data (výsledek, čísla, meze, soubory); hledat podle nadpisu nebo kódu FAKTA, plné znění pod stejným nadpisem v `docs/archiv/<jméno>_2026-10-13.md` |
 | `docs/FAKTA.md` | 284 kB | `grep '^| I90 '` podle kódu řádku |
 | `docs/log.md`, `docs/hypotezy_agenti/mechanismus.md`, `docs/archiv/` | 280 až 770 kB | jen grep |
 
