@@ -1,5 +1,9 @@
 """
-One line per breaker job, across all machines: what runs, what is done, the gain and the verdict.
+One line per breaker job, across all machines: what runs, what is done, the gain and the verdict, on a human
+scale: "jazykovost" in percent, 0 % = text without structure (the language model on shuffled text), 100 % = the
+real text of the language; the keys by state and the nulls both as percent, the gain in percentage points;
+"slovník" = share of the decoded text covered by real words of five letters or more; "klíč vrácen" = share of
+the letters of the control's text that come back right. Bits only with --bity.
 
 Source of truth is the checkpoint (data/checkpoints/<job>.json: finished phases with their bits, `finished`);
 the status file (data/lamac_status/<job>.txt) only adds the live progress and the host, and is called dead when
@@ -23,6 +27,7 @@ import re
 import sys
 import json
 import time
+import random
 import argparse
 from pathlib import Path
 from dataclasses import field
@@ -34,6 +39,9 @@ HOST = re.compile(r"@(\S+)")
 PROGRESS = re.compile(r"(kontrola|rukopis) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,]+) tahů/s  zbývá (\S+( min)?)")
 PLAIN = re.compile(r"čistý text ([\d.]+) na znak")
 CELLS = re.compile(r"zasazených políček správně (\d+)%")
+LEXICON = re.compile(r"slovník ([\d.]+)")
+FLOORS = DATA / "lamac_floors.json"
+LANGS = ("ofr", "latin", "mhg", "oldczech", "frm", "enhg", "me", "castilian", "occitan", "italianmed")
 GAUGE = re.compile(r"dno ([\d.]+) ├.*?┤ ([\d.]+) náhodný klíč\s+teď ([\d.]+)\s+nejlepší ([\d.]+)")
 WIDTH = 22
 
@@ -48,14 +56,16 @@ def main() -> None:
     rows.sort(key=lambda r: (host_order(r.host), r.order, r.name))
     width = max(len(r.name) for r in rows) if rows else 20
     print(f"{time.strftime('%H:%M:%S')}  úloh {len(rows)}: běží {sum(r.order == 0 for r in rows)}, hotovo {sum(r.order == 2 for r in rows)}, ztichlo {sum(r.order == 1 for r in rows)}\n")
-    print(f"{'úloha':<{width}}  {'kde':<12} {'stav':<34} {'bity: · jeden ● stavy/nejlepší ○ nuly/teď':<{WIDTH + 14}} {'jeden':>5} {'stavy':>5} {'nuly':>17} {'zisk':>6}  verdikt")
+    print("jazykovost: 0 % = text bez struktury, 100 % = skutečný text jazyka; zisk = stavy − nuly v procentních bodech; slovník = podíl rozluštěného textu ve skutečných slovech; klíč vrácen = písmen kontroly správně\n")
+    bits_head = f" {'jeden':>5} {'stavy':>5} {'nuly':>17}" if args.bity else ""
+    print(f"{'úloha':<{width}}  {'kde':<12} {'stav':<30} {'stavy':>6} {'nuly':>6} {'zisk':>6} {'slovník':>8} {'klíč vrácen':>11}{bits_head}  verdikt")
     host = None
     for r in rows:
         if r.host != host:
             host = r.host
             print(f"\n── {host} ──  běží {sum(1 for x in rows if x.host == host and x.order == 0)}, hotovo {sum(1 for x in rows if x.host == host and x.order == 2)}")
-        nulls = " ".join(f"{b:.2f}" for b in r.nulls) or "-"
-        print(f"{r.name:<{width}}  {r.host:<12} {r.state:<34} {r.gauge:<{WIDTH + 14}} {fmt(r.single):>5} {fmt(r.states):>5} {nulls:>17} {fmt(r.gain, '+'):>6}  {r.verdict}")
+        bits = f" {fmt(r.single):>5} {fmt(r.states):>5} {' '.join(f'{b:.2f}' for b in r.nulls) or '-':>17}" if args.bity else ""
+        print(f"{r.name:<{width}}  {r.host:<12} {r.state[:30]:<30} {pct(r.pct_states):>6} {pct(r.pct_nulls):>6} {pct(r.pct_gain, '+'):>6} {pct(None if r.lexicon is None else r.lexicon * 100):>8} {pct(r.cells):>11}{bits}  {r.verdict}")
 
 
 def put_aside(name: str) -> None:
@@ -89,6 +99,37 @@ def host_from_queues(name: str) -> str:
     return "?"
 
 
+def anchors(lang: str) -> tuple[float, float]:
+    """(100 %, 0 %) in bits: the language model on its own held-out text, and on that text shuffled; cached."""
+    cache = json.loads(FLOORS.read_text()) if FLOORS.exists() else {}
+    if lang not in cache:
+        from language_model import Language
+        from language_model import shuffled
+        model = Language(lang, "medieval")
+        text = model.control(20000, random.Random(1))
+        cache[lang] = [model.bits(text), model.bits(shuffled(text, random.Random(2)))]
+        FLOORS.write_text(json.dumps(cache, indent=1))
+    top, bottom = cache[lang]
+    return top, bottom
+
+
+def percent(bits: float | None, top: float, bottom: float) -> float | None:
+    if bits is None:
+        return None
+    return (bottom - bits) / (bottom - top) * 100
+
+
+def lang_of(name: str) -> str:
+    for token in name.split("_"):
+        if token in LANGS:
+            return token
+    return "ofr"
+
+
+def pct(value: float | None, sign: str = "") -> str:
+    return "-" if value is None else f"{value:{sign}.0f} %"
+
+
 def host_order(host: str) -> tuple[int, str]:
     return ({"vps": 0, "rpi5": 1, "rfoxstaging": 2}.get(host, 3), host)
 
@@ -96,6 +137,7 @@ def host_order(host: str) -> tuple[int, str]:
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--odloz", nargs="*", help="jobs read and written up: their checkpoint and status go to zpracovano/ and leave the overview; the run files stay")
+    p.add_argument("--bity", action="store_true", help="show the raw bits beside the percentages")
     p.add_argument("--stale", type=int, default=9, help="minutes after which a status without progress counts as dead")
     return p.parse_args()
 
@@ -112,6 +154,11 @@ class Row:
     gain: float | None = None
     verdict: str = ""
     gauge: str = ""
+    pct_states: float | None = None
+    pct_nulls: float | None = None
+    pct_gain: float | None = None
+    lexicon: float | None = None
+    cells: int | None = None
 
 
 def describe(checkpoint: Path, stale_minutes: int) -> Row:
@@ -142,8 +189,17 @@ def describe(checkpoint: Path, stale_minutes: int) -> Row:
         row.state = f"{m.group(1)} {m.group(2)}/{m.group(3)} {m.group(4)} {m.group(5)}%, {m.group(7)}" if m else "běží"
     else:
         row.order, row.state = 1, f"ztichlo před {age:.0f} min" if age is not None else "bez stavu"
-    row.gain, row.verdict = judge(row.name, control, manuscript, *run_file_plain(row.name))
+    plain, cells, lexicon = run_file_plain(row.name)
+    row.cells, row.lexicon = cells, lexicon
+    row.gain, row.verdict = judge(row.name, control, manuscript, plain, cells)
     row.gauge = gauge_of(row, text)
+    top, bottom = anchors(lang_of(row.name))
+    if live is control and plain is not None:
+        top = plain
+    row.pct_states = percent(row.states, top, bottom)
+    row.pct_nulls = percent(sum(row.nulls) / len(row.nulls), top, bottom) if row.nulls else None
+    if row.pct_states is not None and row.pct_nulls is not None:
+        row.pct_gain = row.pct_states - row.pct_nulls
     return row
 
 
@@ -181,15 +237,16 @@ def numbers(done: dict, part: str) -> tuple[float | None, float | None, list[flo
     return single, states, nulls
 
 
-def run_file_plain(name: str) -> tuple[float | None, int | None]:
-    """The plain-text bits and the share of planted cells recovered, from the run file."""
+def run_file_plain(name: str) -> tuple[float | None, int | None, float | None]:
+    """The plain-text bits, the share of planted cells recovered and the lexicon share, from the run file."""
     path = DATA / f"lamac_{name}_run.txt"
     if not path.exists():
-        return None, None
+        return None, None, None
     text = path.read_text(errors="replace")
     plain = PLAIN.findall(text)
     cells = CELLS.findall(text)
-    return (float(plain[-1]) if plain else None), (int(cells[-1]) if cells else None)
+    lexicon = LEXICON.findall(text)
+    return (float(plain[-1]) if plain else None), (int(cells[-1]) if cells else None), (float(lexicon[-1]) if lexicon else None)
 
 
 def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cells: int | None) -> tuple[float | None, str]:
@@ -199,7 +256,7 @@ def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cel
     if c_states is not None and c_nulls:
         c_gain = sum(c_nulls) / len(c_nulls) - c_states
         ok = c_gain >= 0.1 and (cells is None or cells >= 15)
-        parts.append(f"kontrola {'✔' if ok else '✖'} (zisk {c_gain:+.2f}, políček {cells}%)" if cells is not None else f"kontrola {'✔' if ok else '✖'} (zisk {c_gain:+.2f})")
+        parts.append(f"kontrola {'✔ prošla' if ok else '✖ neprošla'}")
     m_single, m_states, m_nulls = manuscript
     if m_states is not None and m_nulls:
         mean = sum(m_nulls) / len(m_nulls)
