@@ -22,3 +22,13 @@
 --variant position --lang mhg
 --variant position --lang oldczech
 --variant position --lang frm
+teorie: --open 2 --out 3 --state page --lang ofr
+teorie: --open 2 --out 3 --state page --lang latin
+teorie: --open 2 --out 13 --state page --lang ofr
+teorie: --open 2 --out 13 --state page --lang latin
+teorie: --open 2 --out 1 --state page --lang ofr
+teorie: --open 2 --out 1 --state page --lang latin
+teorie: --open 2 --out 3 --state pageline --lang ofr
+teorie: --open 2 --out 3 --state pageline --lang latin
+teorie: --open 2 --out 13 --state pageline --lang ofr
+teorie: --open 2 --out 13 --state pageline --lang latin
