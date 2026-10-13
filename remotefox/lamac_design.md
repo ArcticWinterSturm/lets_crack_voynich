@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 14:15. V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
+Co o lamači (sudoku po stavech, [popis dnešní verze](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 14:25. V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
 ## 1. Co lamač je
 
@@ -65,6 +65,7 @@ Stav = to, z čeho se vybírá klíč. Lamač nepředpokládá, co klíč mění
 
 - Žíhání, dva miliony tahů na klíč. Tah změní jedno políčko jednoho stavu (jiné písmeno, jiný počet písmen, prohození dvou znaků). Skóre jen z míst, kterých se tah dotkl; pomalá verze s přeskórováním celého textu nekonvergovala a nepoužívá se.
 - Skóre: bity na písmeno z trigramů jazyka přes celý rozluštěný text. **Slovník do skóre:** trigramy chválí i salát (`sssiii`, `iiii`), proto se přidá bonus za celá slova od pěti písmen; na kontrole se zjistí, které skóre vrátí zasazený klíč spolehlivěji.
+- **Detektor jazyka** je `scripts/language_model.py` (trigramy, index shody, slovník se segmentací, osekaná abeceda), jeden model na jazyk; lamač běží per jazyk. Univerzální detektor (otázka RemoteFox 13. 10.): jako **směs jazyků** (skóre = nejlepší z vybraných modelů naráz) jde, jeden běh místo pěti, ale každý tah se skóruje proti všem modelům; nad pěti jazyky by to neběželo. **Měřítka bez jazyka** (index shody, entropie, Zipf) jako cíl žíhání ne: lamač je ošidí (klíč „všechno na `e`“ má krásný index shody); tisknou se jen do výpisu. Cíl zůstává per jazyk, směs pěti jako varianta, když jazyk neznáme.
 - Každá varianta nejdřív na 30 řádcích a 150 000 tazích: kontrola projde nebo ne za pár minut. Noc jen pro to, co projde.
 
 ## 6. Kolo v lamači
