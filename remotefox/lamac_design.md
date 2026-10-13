@@ -1,6 +1,6 @@
 # Lamač: design a dohody
 
-Co o lamači (sudoku po stavech, [popis](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 12:50. V každém oddílu nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané.
+Co o lamači (sudoku po stavech, [popis](remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 13:00. V každém oddílu nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané.
 
 ## 1. Vstupy: co lamač dostane
 
@@ -72,6 +72,14 @@ RemoteFox: rozhodně zkoušet víc variant, kde se bere klíč a/nebo šifra. Za
 Závislost na stavu nese kolo, ne 64 tabulek; hledá se jen otočení na stav a jeden klíč, prostor o řád menší, a je to přímější test kola. Stejný rám: nula (náhodná otočení), kontrola (jazyk zašifrovaný přes kolo).
 
 **Kde se na kole vstupuje a kde čte** (RemoteFox 13. 10.: obě varianty, vstup na kole 4, na kole 2, nebo někde mezi, a skákat přes to do dalších kruhů). První stupeň zkouší všechny dvojice **prstenec vstupu × prstenec výstupu**: vstupní znak se najde na prstenci 4 (17 znaků), na prstenci 2 (řada sedmnácti), nebo na prstencích 1 a 3 (tam jsou slova; zásah = položka, která znak obsahuje, s jejím úhlem); výstup se čte na jiném prstenci na témž paprsku, nebo naproti. **Když znak na zvoleném prstenci není, skáče se dál v daném pořadí** (třeba 2 → 1 → 3 → 4): něco matchne na kruhu 1, když nic nematchlo na kruhu 2. Když je výstupem položka prstence 1 nebo 3, je to celé slovo; jde dál do druhého stupně po svých znacích. Varianty prvního stupně tedy: vstupní prstenec a pořadí skoků × výstupní prstenec × naproti / paprsek × co se točí (vnitřní kolo, nebo řada) × směr. Každá kombinace jeden běh v tom samém rámu, výpis říká pro každý znak, na kterém prstenci se chytil.
+
+**Přepisovací pravidla** (RemoteFox 8. 10.: „nehledám generátor, hledám šifrovací a dešifrovací pomůcku; minimálně čekám, že tam budou rewrite rules“; pokus 25 ve Hře s písmenky je četl z patnácti párů f66r ručně, čitelný text nedaly, proti náhodě se nepočítaly). Do lamače jdou jako třetí režim prvního stupně, vedle „naproti“ a „paprsek“:
+
+- **kolo jako tabulka pravidel:** znak řady dává to, co stojí pod ním na jeho paprsku (prstence 1, 3, 4, střed), a v každé čtvrtině něco jiného; výstupem je běh jednoho až tří znaků, ne jeden znak;
+- **pravidla na částech slov:** jednotka pravidla je začátek, jádro nebo koncovka (`word_parts`), ne znak; pravidlo říká, co se s kterou částí dělá;
+- **pravidla jako páry, inverze:** co stojí na kole proti sobě, je pár „nahraď A za B“; co je na kole, v textu není (pokus z 11. 10.: páry jsou na krajích slov dvojího druhu, I94).
+
+Stav říká čtvrtinu (nebo otočení), ve které pravidlo platí; druhý stupeň je zase jeden volný klíč. Ve stejném rámu (nula: pravidla z přeházeného kola; kontrola: jazyk zašifrovaný přes pravidla). Skript `f66r_rewrite_rules.py` už tabulku z kola staví (oddíl Table), z něj se vyjde.
 
 **Další stavy, nabízím k výběru** (každá je jeden další běh se stejným rámem):
 
