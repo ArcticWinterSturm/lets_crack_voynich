@@ -94,7 +94,7 @@ Ostatní K: buď enklitiky, nebo jen rozpadlá slova. Jistota: velká, že K nej
 
 ### Popisky
 
-`ytoail` (f2r.14), `ios an on` (f2r.15), `dd` (f11v.5), `oteeeon oiil` (f17r.13). Do žádné třídy nezapadají: `ios`, `on`, `oteeeon`, `oiil`, `ytoail` mají konce (`-os` po `i`, `-on`, `-il`), které v textu skoro nejsou. [Kdyby popisek byl jméno rostliny](../../HYPOTEZY.md#popisky-jako-jmena-cisla-nebo-nazvy), čekal bych ho v textu stránky; není tam (jen `an` f2r.12 a `ddy` f11v.6).
+`ytoail` (f2r.14), `ios an on` (f2r.15), `dd` (f11v.5), `oteeeon oiil` (f17r.13). Do žádné třídy nezapadají: `ios`, `on`, `oteeeon`, `oiil`, `ytoail` mají konce (`-os` po `i`, `-on`, `-il`), které v textu skoro nejsou. [Kdyby popisek byl jméno rostliny](docs/archiv/HYPOTEZY_2026-10-13.md#popisky-jako-jmena-cisla-nebo-nazvy), čekal bych ho v textu stránky; není tam (jen `an` f2r.12 a `ddy` f11v.6).
 
 ![f2r: herbářová stránka s popiskem u pravého okraje](../../data/scans/f2r.jpg)
 

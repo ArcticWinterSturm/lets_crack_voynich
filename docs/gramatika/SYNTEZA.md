@@ -254,7 +254,7 @@ Důvody:
 - řádek = značený začátek + střed bez pořadí + značený konec; odstavec = zdobený první řádek + řádky + krátký dojezd;
 - oblibu koncovek a jader určuje arch.
 
-**Co to říká o tom, čím text je.** Tenhle popis sedí na obě možnosti, které projekt nechal ve hře (`HYPOTEZY.md`): [postup bez čitelného obsahu](../../HYPOTEZY.md#postup-bez-citelneho-obsahu) i [hesla bez pořadí řeči](../../HYPOTEZY.md#hesla-ve-zkratce). Hesla by vysvětlila, proč K a D stojí u kreseb a proč skladba chybí. Proti nim mluví, že na skutečná jména je jader málo a liší se jedním koncem. Z gramatiky samotné mezi nimi rozhodnout nejde.
+**Co to říká o tom, čím text je.** Tenhle popis sedí na obě možnosti, které projekt nechal ve hře (`HYPOTEZY.md`): [postup bez čitelného obsahu](../../HYPOTEZY.md#postup-bez-citelneho-obsahu) i [hesla bez pořadí řeči](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce). Hesla by vysvětlila, proč K a D stojí u kreseb a proč skladba chybí. Proti nim mluví, že na skutečná jména je jader málo a liší se jedním koncem. Z gramatiky samotné mezi nimi rozhodnout nejde.
 
 **Co jsem hledal a nenašel:**
 

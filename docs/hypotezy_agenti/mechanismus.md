@@ -159,7 +159,7 @@ chey qoty qoto shy dy qokain okar pcho ol
 
 Zpět (počítá týž skript): `ACUAUITAEBISINDIEH`; lichý počet písmen se doplní písmenem H.
 
-**Co vyrobí.** Stavbu slova ze tří částí, šev, oblibu koncovek po arších napříč jádry, totéž slovo u různých věcí a tutéž věc pokaždé jinak, text, který [záměna znak za písmeno](../../HYPOTEZY.md#zamena-pismen-kazde-pismeno-jazyka-ma-svuj-znak) nerozlomí. Slovo ze dvou písmen umí nejvýš 18 × 18 = 324 různých slov.
+**Co vyrobí.** Stavbu slova ze tří částí, šev, oblibu koncovek po arších napříč jádry, totéž slovo u různých věcí a tutéž věc pokaždé jinak, text, který [záměna znak za písmeno](docs/archiv/HYPOTEZY_2026-10-13.md#zamena-pismen-kazde-pismeno-jazyka-ma-svuj-znak) nerozlomí. Slovo ze dvou písmen umí nejvýš 18 × 18 = 324 různých slov.
 
 **Co změřeno.** Kotoučem bylo zapsáno 574 srovnávacích textů (`scripts/disc_cipher.py`, `data/disc_cipher_run.txt`). Kolik jádro slova říká o jádru dalšího slova: medián 0,088 bitu, nejméně 0,008, u 5 % textů do 0,027, nejvýš 0,574; rukopis 0,000 (A) až 0,003 (B) a tak nízko se nedostal žádný text. Tatáž písmena zamíchaná před zápisem dají 0,000, míra tedy měří pořadí písmen. V rodině šifer (oddíl g, „dvojice písmen“, 63 textů): fakta 13, návaznost slov 0,151, jader 0,055, koncovka → jádro 0,022, čtyři jádra 50 %, délka 1,81.
 
@@ -216,7 +216,7 @@ Zpět to přečíst nejde: `qokar` je *calor*, *color*, *cor*, *guttur*, *crater
 
 **Co vyrobí.** Stavbu slova, nulovou návaznost (běžná slova jsou značky), těžkou hlavu slovníku ze značek. Nevyrobí čtyři jádra jako polovinu slov a shluky po arších místo po obrázcích (FAKTA H5, H6). O hesle nese asi tři až pět bitů z jádra a dva z třídy konce, tedy jedno až dvě písmena z pěti až šesti.
 
-**Co změřeno.** Medián 17 z 21 faktů přes 63 jazykových skupin; stejné skóre ale dá zkratka i nad šumem bez jazyka a v jádrech pořadí hesel zůstává (`HYPOTEZY.md`, oddíl „[Hesla ve zkratce](../../HYPOTEZY.md#hesla-ve-zkratce)“). Vzácné heslo psané úplněji nebo dvě hesla bez mezery opraví podíl jednorázových slov a rozbije jiné věci.
+**Co změřeno.** Medián 17 z 21 faktů přes 63 jazykových skupin; stejné skóre ale dá zkratka i nad šumem bez jazyka a v jádrech pořadí hesel zůstává (`HYPOTEZY.md`, oddíl „[Hesla ve zkratce](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce)“). Vzácné heslo psané úplněji nebo dvě hesla bez mezery opraví podíl jednorázových slov a rozbije jiné věci.
 
 **Test T2: slova, která se neřídí módou své koncovky.** M2 čeká malou stálou množinu značek, které se v blocích po 200 slovech shlukují míň, než předpovídají jejich části (četnost jádra krát četnost koncovky), stejnou u rukou 2 a 3. Měří `scripts/todo_mechanism.py t2` na 60 nejčastějších slovech každé ruky; „značka“ je slovo rovnoměrné a zároveň aspoň 2 odchylky pod předpovědí.
 
@@ -1743,7 +1743,7 @@ Podíl jednou stojících je u slov blíž rukopisu než u slabik ve 49 textech 
 | text, slova stojící jednou | 4 776 | 98 % | 2,43 | 5,83 |
 | popisky, které v textu nikde nestojí | 447 | 100 % | 2,60 | 6,19 |
 
-Popisky jsou složitější než běžný výskyt slova jen proto, že jsou vzácné; mezi stejně vzácnými slovy jsou spíš jednodušší (84 proti 92 %, losování nejvýš 95 %). Nejdelší jsou popisky, které v textu nejsou (2,6 kusu, 6,2 znaku), což sedí na [jména věcí](../../HYPOTEZY.md#popisky-jako-jmena-cisla-nebo-nazvy), která v řeči nepadnou.
+Popisky jsou složitější než běžný výskyt slova jen proto, že jsou vzácné; mezi stejně vzácnými slovy jsou spíš jednodušší (84 proti 92 %, losování nejvýš 95 %). Nejdelší jsou popisky, které v textu nejsou (2,6 kusu, 6,2 znaku), což sedí na [jména věcí](docs/archiv/HYPOTEZY_2026-10-13.md#popisky-jako-jmena-cisla-nebo-nazvy), která v řeči nepadnou.
 
 ### Stroje W1 až W8
 

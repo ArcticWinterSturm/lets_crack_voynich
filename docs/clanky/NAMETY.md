@@ -519,7 +519,7 @@ Souvisí s tím, co třetí recenze udělala s dosavadním nejbližším strojem
 - **Jedna úzká věc vyloučit jde, slabě:** u ruky 3 mřížka nad textem slovo za slovo s přesným počtem slov (zasazená 4,4 až 21,0 odchylky u šesti textů ze šesti, rukopis nejvýš 2,0).
 - **Předpověď byla zapsaná před měřením** a v bodě o síle nevyšla: čekaly jsme, že čistou mřížku test uvidí u všech rukou.
 
-**Co je známé.** Mřížka jako výklad rukopisu a testy publikovaných generátorů jsou v literatuře ([Hypotézy](../../HYPOTEZY.md#opisovani-s-obmenou-mrizky-hotove-generatory); `docs/reserse/anchors.md`). Jestli někdo měřil sílu testu periody v rozložení skutečného rukopisu, jsme nehledali.
+**Co je známé.** Mřížka jako výklad rukopisu a testy publikovaných generátorů jsou v literatuře ([Hypotézy](docs/archiv/HYPOTEZY_2026-10-13.md#opisovani-s-obmenou-mrizky-hotove-generatory); `docs/reserse/anchors.md`). Jestli někdo měřil sílu testu periody v rozložení skutečného rukopisu, jsme nehledali.
 
 **Co by bylo nové.** O rukopisu nic: mřížka po arších zůstává otevřená. Je to poučení o metodě se jmenovaným příkladem. Kontrola „zasadím signál a test ho najde“ nestačí, když se signál zasadí do pohodlného textu (stejné archy po 300 slovech, známá velikost). Sílu má smysl měřit až v rozložení zkoumaného textu, s jeho počtem archů, délkami řádků a chybami v počítání slov, a vedle textu se signálem mít tentýž text bez něj. Hodí se jako oddíl metodického článku k námětům 13, 14 a 17.
 

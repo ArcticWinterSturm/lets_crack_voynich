@@ -71,7 +71,7 @@ Ruka 3 píše obě podoby textu, A i B, a v obou má svůj šev a své `-am`. [S
 
 ## Ruka 2 je zvláštní
 
-Lázně (ruka 2) jsou nejpravidelnější část rukopisu: nejméně koncovek, nejsilnější šev, nejpředvídatelnější znaky. A jako jediná ruka má po srovnání mezer a sloučení volných tvarů [opakované řady čtyř až šesti slov](EXPERIMENTY.md#opakovane-rady-slov-ruky-2-co-to-je) v rozsahu skutečných textů (29 pozic z tisíce; ruce 1 a 3 mají 1). Ty řady jsou ale složené z šesti nejčastějších slov. [Pevný předpis](HYPOTEZY.md#pevny-predpis-u-ruky-2) („stejný kus obsahu se píše vždy stejně“) tedy u ruky 2 vyloučit nejde, u rukou 1 a 3 ano.
+Lázně (ruka 2) jsou nejpravidelnější část rukopisu: nejméně koncovek, nejsilnější šev, nejpředvídatelnější znaky. A jako jediná ruka má po srovnání mezer a sloučení volných tvarů [opakované řady čtyř až šesti slov](EXPERIMENTY.md#opakovane-rady-slov-ruky-2-co-to-je) v rozsahu skutečných textů (29 pozic z tisíce; ruce 1 a 3 mají 1). Ty řady jsou ale složené z šesti nejčastějších slov. [Pevný předpis](docs/archiv/HYPOTEZY_2026-10-13.md#pevny-predpis-u-ruky-2) („stejný kus obsahu se píše vždy stejně“) tedy u ruky 2 vyloučit nejde, u rukou 1 a 3 ano.
 
 ## Co jsme na rukou dělali
 

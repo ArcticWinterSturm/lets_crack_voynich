@@ -2712,7 +2712,7 @@ Kolik faktů písmo splní, když se odečtou ta daná konstrukcí a ta nemožn�
 **Soubory:** `scripts/todo_scripts.py fair`, `scripts/todo_scripts.py neighbour`
 
 ### Zkratka nad hesly: shluky a pokrytí častými slovy
-Padala [zkratka](HYPOTEZY.md#hesla-ve-zkratce) na shlucích jen kvůli blokům po 300? A proč jí deset nejčastějších slov pokrývá míň textu?
+Padala [zkratka](docs/archiv/HYPOTEZY_2026-10-13.md#hesla-ve-zkratce) na shlucích jen kvůli blokům po 300? A proč jí deset nejčastějších slov pokrývá míň textu?
 
 **Výsledek:** **zčásti**. Shluky byly artefakt bloku u podkladů, které shluky mají; strop zůstal 19 z 21. Pokrytí sráží volná koncovka, a ta zároveň vyrábí šev: v téhle stavbě jde jedno proti druhému.
 
@@ -3203,7 +3203,7 @@ Rozbor agenta-historika: Lullovy kruhy, Giovanni Fontana, paměťová slova, kni
 **Soubory:** `docs/hypotezy_agenti/historik.md`, `docs/log.md`
 
 ### Úvahy z první noci bez měření
-[Podvrh pro Rudolfa II.](HYPOTEZY.md#podvrh-pro-rudolfa-ii) (pergamen je starší); „nesmysl nikdo nekoupí“; šifra podle tabulky by nebyla plynulá.
+[Podvrh pro Rudolfa II.](docs/archiv/HYPOTEZY_2026-10-13.md#podvrh-pro-rudolfa-ii) (pergamen je starší); „nesmysl nikdo nekoupí“; šifra podle tabulky by nebyla plynulá.
 
 **Výsledek:** **otevřené.** Datování je vnější fakt. Úvaha proti textu bez obsahu neplatí jako závěr: [postup bez čitelného obsahu](HYPOTEZY.md#postup-bez-citelneho-obsahu) je dnes jedna z možností ve hře.
 
