@@ -6,7 +6,7 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 13. 10. 2026, 22:50. Fronty lamače na třech strojích ([přehled](scripts/lamac_prehled.py): `~/voynich_venv/bin/python3 scripts/lamac_prehled.py`): lamač teorie (staging otevřená strana 2, VPS otevřená strana 4; prstenec 3 / 1 / oba × stránka / stránka + řádek × ofr, latin), zbytek kola řada → řada (VPS, Pi) a postup (b) se stránkou + řádkem (staging). Přijde jako I118.
+Stav k 14. 10. 2026, 00:20. Fronty lamače na třech strojích ([přehled](scripts/lamac_prehled.py): `~/voynich_venv/bin/python3 scripts/lamac_prehled.py`, sloupec „šance“ 0 až 100): lamač teorie v plné velikosti (12 stránek, milion tahů; staging otevřená strana 2, VPS otevřená strana 4) je na 13 000 kusech pomalý (desítky tahů/s, dny), proto vedle něj běží menší varianty `_s6` (6 stránek, 300 000 tahů) na všech třech strojích; ty doběhnou první. Postup (b) se stránkou + řádkem (staging). Lamač jednotek z více glyfů odložený (kontrola zapíná falešná sloučení). Přijde jako I119.
 
 ## 14. 10. 2026
 
