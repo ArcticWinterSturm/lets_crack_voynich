@@ -45,6 +45,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - čtvrtý prstenec: `l` 5krát, `y` 3krát, `s` 3krát, 35 položek na 68 míst řady
 → hypotéza zapsána, neměřeno proti náhodě; krok po řadě vysvětlí jen řádek `-o`
 
+### 13. 10. 22:50 · Kolo řada → řada dopočítané, lamač teorie napsaný a ve frontách (`lamac_kolo.py`, `lamac_teorie.py`; voynich-fa)
+- kolo řada → řada per stav, ofr, krok 0: bez kola 3,061, kolo 3,723, přeházené 3,741 (rozpětí 0,176), zisk +0,018; dvanácté místo `s`: 3,061 / 3,588 / 3,805 (0,214), +0,218; kontroly: všechna otočení, zisk +0,543 / +0,398 → kolo čte hůř než žádné kolo: ne
+- postup (b) s volným otočením per řádek, ofr: prstenec 3 kontrola 15 ze 153 řádků, prstenec 3 + 1 15 ze 143 → kontrola neprošla; rukopis −0,37 a +0,04 (nic neříká)
+- lamač teorie, smoke testy na 3 stránkách a 150 000 tazích: per řádek 4 z 30 otočení (ne); per stránka 2 ze 3, zisk +0,47; stránka + řádek 111 ze 111, +0,20; kusy prstence 3 nad mezerou kola 4 v rukopisu 912 z 2 381 (38 %)
+- cesta ke kontrole, která projde: kus patří jedné položce (45 z 210 kusů se vracelo jinam), kontrola píše jen kusy, které se vrátí; mezery přísně; kontrola se stavbou řádků jako rukopis (3 stavy × 1 řádek = 111 kusů nestačí); nepoložená písmena pevným glyfem (29 %), ne šumem; otočení zarovnaná bez klíče z četností symbolů přes společně krytá místa (25 z 30 u pěti stavů), žíhání odtud
+
 ### 13. 10. 21:30 · Zbytek rodiny „klíč podle stavu“ a slovo = písmeno (`lamac.py`, `lamac_slovo.py`; voynich-fa)
 - místo ve slově s nulou třída × část slova: ofr 2,881 proti 2,865 (−0,02), latin 3,087 proti 3,113 (+0,03), oldczech 2,911 proti 2,936 (+0,02) → I117: ne; dřívější +0,33 byla špatná nula
 - klíč jiný v každém stavu (tie0) s třídní nulou, mhg 2,908 proti 2,922 (+0,01) → ne
