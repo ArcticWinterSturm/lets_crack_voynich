@@ -1,5 +1,53 @@
 # MANIFEST_exotic
 
+## Stav k 13. 10. 2026
+
+Manifest pokrývá 36 skupin od `amharic` po `zulu` (seznam v tabulce); všech 57 souborů těchto skupin na disku v manifestu je. Dva soubory, které manifest popisoval, ve složce `data/period/` nejsou (viz „Není na disku“ na konci).
+
+| skupina | souborů | slov (`\w+`, jako v `data/JAZYKY.md`) | slov (`wc -w`) | do skenů |
+|---|---|---|---|---|
+| amharic | 1 | 99903 | 99902 | 1 |
+| breton | 1 | 89317 | 89757 | 1 |
+| chinese | 4 | 518865 | 519070 | 4 |
+| cornish | 1 | 10167 | 10164 | 0 |
+| estonian | 1 | 124502 | 124645 | 1 |
+| finnish | 1 | 134021 | 134170 | 1 |
+| gaelic | 1 | 15823 | 15532 | 1 |
+| gothic | 1 | 56344 | 56315 | 1 |
+| hausa | 1 | 185294 | 182423 | 1 |
+| hawaiian | 1 | 249993 | 247173 | 1 |
+| irish | 4 | 166642 | 178187 | 4 |
+| kannada | 1 | 117651 | 115613 | 1 |
+| korean | 1 | 110089 | 110078 | 1 |
+| lithuanian | 1 | 119051 | 118829 | 1 |
+| malay | 2 | 47196 | 40682 | 2 |
+| manchu | 1 | 14988 | 14749 | 1 |
+| manx | 1 | 100102 | 93286 | 1 |
+| maori | 1 | 233171 | 233162 | 1 |
+| mongolian | 1 | 36685 | 29780 | 1 |
+| nahuatl | 2 | 184035 | 184094 | 1 |
+| oldenglish | 2 | 26799 | 28300 | 2 |
+| oldnorse | 1 | 99874 | 99801 | 1 |
+| pali | 2 | 210706 | 208050 | 2 |
+| quechua | 1 | 116861 | 116863 | 1 |
+| romani | 1 | 183282 | 183320 | 1 |
+| sanskrit | 3 | 146851 | 180825 | 3 |
+| swahili | 1 | 139226 | 139028 | 1 |
+| tagalog | 1 | 198084 | 189321 | 1 |
+| tamil | 3 | 67248 | 68116 | 2 |
+| telugu | 1 | 102902 | 102749 | 1 |
+| tibetan | 3 | 842513 | 934936 | 3 |
+| vietnamese | 3 | 248225 | 242406 | 3 |
+| welsh | 4 | 189473 | 187456 | 3 |
+| xhosa | 1 | 110618 | 110309 | 1 |
+| yoruba | 1 | 209526 | 208529 | 1 |
+| zulu | 1 | 97638 | 96745 | 1 |
+| celkem | 57 | 5603665 | 5694365 | 53 |
+
+Počty slov v manifestu jsou regex `\w+` a sedí s diskem u všech 57 souborů; proti `wc -w` se liší hlavně u sanskrtu, tibetštiny, mongolštiny a irštiny (přepis letters-only s pomlčkami a tečkami). Žádný počet jsem neměnila.
+
+Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `data/JAZYKY.md`.
+
 Typologically 'exotic' comparison languages (agent: exotic, downloaded 2026-10-01): monosyllabic tonal languages, written sandhi, initial mutation, agglutinating/polysynthetic, Polynesian, Bantu, designed. Historical plausibility for 15th-c. Italy was NOT a criterion. Cleaned: headers, licences, page/verse/chapter numbers, digits, markup, footnotes, apparatus, translations removed; punctuation and line breaks kept; NFC; one script per file. Words = regex `\w+` tokens of the saved file. Scripts needing it are re-encoded letters-only (schemes below). MODERN PROXY = modern text standing in for an unavailable premodern one.
 
 | file | language | script | work | author | date (CE) | genre | source | words | notes |
@@ -40,8 +88,6 @@ Typologically 'exotic' comparison languages (agent: exotic, downloaded 2026-10-0
 | swahili_bible_nt.txt | Swahili | Latin | New Testament | Bible translators | 20th c. | Bible, prose | https://github.com/christos-c/bible-corpus bibles/Swahili-NT.xml | 139226 | MODERN PROXY. |
 | quechua_bible_nt_quichua.txt | Quichua (Ecuadorian Quechua) | Latin | New Testament | Bible translators | 20th c. | Bible, prose | https://github.com/christos-c/bible-corpus bibles/Quichua-NT.xml | 116861 | MODERN PROXY. Spanish-based orthography; ñ>nh, stress accents dropped. |
 | yoruba_bible_nt.txt | Yoruba | Latin (re-encoded: underdot q, tones x/z/c after the vowel) | New Testament (Yoruba Contemporary Bible) | Bible translators | 20th-21st c. | Bible, prose | https://ebible.org/Scriptures/yor_vpl.zip | 209526 | MODERN PROXY. Fully tone-marked source; mid tone unmarked. |
-| esperanto_fundamenta_krestomatio.txt | Esperanto | Latin (x-system: cx gx hx jx sx ux, as in the source e-text) | Fundamenta Krestomatio (exercises, fables, tales, science, articles, verse) | L. L. Zamenhof (ed.) and early Esperantists | 1903 | anthology: prose (c.75%) and verse | https://www.gutenberg.org/ebooks/8224 | 120405 | Original and translated early Esperanto. Last quarter is verse. Poem index at the end removed if present. |
-| esperanto_sorcxisto_de_oz.txt | Esperanto | Latin (x-system) | La Mirinda Sorcxisto de Oz | L. Frank Baum, tr. Donald Broadribb | 1900, translation late 20th c. | novel (translated) | https://www.gutenberg.org/ebooks/31348 | 34786 | Modern Esperanto prose. |
 | cornish_pascon_agan_arluth.txt | Middle Cornish | Latin (manuscript spelling with yogh) | Pascon agan Arluth (The Passion of Our Lord), 259 stanzas | anonymous | c.1375-1450 | religious verse | https://wikisource.org/wiki/Pascon_Agan_Arluth | 10167 | PERIOD TEXT. Only 9k words (under the 12k per-file threshold) - the Ordinalia and Beunans Meriasek were not found as free e-texts. Editorial ( ) letters kept without brackets. Yogh (ȝ = dh/th) kept as a letter. |
 | breton_sarmoniou_quere.txt | Breton (Leon dialect, pre-reform spelling) | Latin (c'h > x, n-tilde > nh, accents dropped) | Sarmoniou an Aotrou Quere (sermons), vol. 1 | Jean Quere, ed. Jezegou | 1906 (sermons 19th c.) | sermons, prose | https://www.gutenberg.org/ebooks/23685 | 89317 | MODERN PROXY for Middle Breton (none obtained). Mutations written as in the source. A few French lines (approbation letters) at the start. |
 | gaelic_bible_mark_part.txt | Scottish Gaelic | Latin | Gospel portion (bible-corpus 'Gaelic-PART') | Bible translators | 19th-20th c. | Bible, prose | https://github.com/christos-c/bible-corpus bibles/Gaelic-PART.xml | 15823 | MODERN PROXY. Source lacks grave accents (vowel length unmarked) and has some stray spaces after initial capitals (T oiseachd). |
@@ -84,7 +130,6 @@ Typologically 'exotic' comparison languages (agent: exotic, downloaded 2026-10-0
 | swahili | 1 | 139226 | MODERN PROXY |
 | quechua | 1 | 116861 | MODERN PROXY |
 | yoruba | 1 | 209526 | MODERN PROXY |
-| esperanto | 2 | 155191 | 1903 anthology + modern novel |
 | cornish | 1 | 10167 | period text (c.1400), 10k words only |
 | breton | 1 | 89317 | MODERN PROXY (1906) |
 | gaelic | 1 | 15823 | MODERN PROXY, 16k words only |
@@ -155,3 +200,9 @@ All schemes are letters-only and case-insensitive-safe, so they survive `NFD -> 
 - **lithuanian (Mazvydas, Dauksa), finnish/estonian oldest prose, oldenglish beyond ISWOC**: lower priority, modern Bible / treebank texts only.
 - **sanskrit (Susruta, Mahabharata)**: not needed after Vagbhata/Pancatantra/Caraka; GRETIL's Caraka is only a selection with commentary.
 - **welsh (cy.wikisource Brut y Tywysogion, modernised)**: available, not saved (Red Book version used).
+
+## Není na disku
+
+- `esperanto_fundamenta_krestomatio.txt` (Fundamenta Krestomatio, 1903, Gutenberg 8224, 120405 slov `\w+`): ve `data/period/` není; kopie je v `data/controls/esperanto_fundamenta_krestomatio.txt` (120120 slov `wc -w`). Řádek byl v tabulce souborů.
+- `esperanto_sorcxisto_de_oz.txt` (La Mirinda Sorcxisto de Oz, Gutenberg 31348, 34786 slov `\w+`): ve `data/period/` není; kopie je v `data/controls/esperanto_sorcxisto_de_oz.txt` (34721 slov `wc -w`). Řádek byl v tabulce souborů.
+- Skupina `esperanto` (2 soubory, 155191 slov, „1903 anthology + modern novel“): řádek tabulky Totals; ve `data/period/` není a `data/JAZYKY.md` ji nepočítá. Schéma přepisu `esperanto` v oddílu Re-encoding schemes platí jen pro kopie v `data/controls/`.

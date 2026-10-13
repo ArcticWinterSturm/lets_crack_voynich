@@ -1,5 +1,15 @@
 # MANIFEST_italianmed
 
+## Stav k 13. 10. 2026
+
+Manifest popisuje skupinu `italianmed`: 18 souborů, všechny na disku a všechny v tabulce níže, nic nechybí ani nepřebývá. Soubory `italian_*` zmíněné v oddílu „Checked and NOT taken“ (`italian_libro_della_cucina_sec14.txt`, `italian_rusio_mascalcia_siciliano.txt`) jsou popsané v `MANIFEST_italic.md` a `MANIFEST_candidates.md`.
+
+| skupina | souborů | slov (`wc -w`) | slov (`\w+`) |
+|---|---|---|---|
+| `italianmed` | 18 | 197 848 | 197 167 |
+
+Počty slov v tabulce níže jsou `\w+` tokeny, jak říká úvod, a s dnešními soubory se shodují přesně; `wc -w` dává u čtyř souborů o víc než 2 % jiné číslo jen kvůli jinému dělení slov, ne kvůli změně textu, proto je v řádcích souborů nahrazeno nebylo. `italianmed_ricettario_galante_sec16.txt` je stejné vydání (Guerrini 1883, `ricettariogalant00gueruoft`) jako `northitalian_ricettario_galante_bologna_1500_1520.txt` v `MANIFEST_apocope.md`. Čtou to skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`; berou texty s aspoň 12 000 slovy, z tohoto manifestu jich je 6) a vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`; 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech).
+
 Italian vernacular medical / herbal / pharmaceutical / recipe / lapidary / physiognomy / "secrets" texts, 14th-early 16th c., for the Voynich statistics project. Downloaded 2026-09-30. All files UTF-8, line breaks kept, words = regex `\w+` tokens of the saved file. Total 18 files, 197,167 words (prose except where noted). Northern apocopating dialects and Sardinian were left to another agent; three files here are nevertheless northern/Venetian-tinged (Frati cookbook, Libro dei colori, Ricettario galante) because they were explicitly requested (Anonimo Veneziano cookbook) or the editors could not localise them.
 
 Cleaning applied to every file (Python, regex): Google/IA boilerplate, editors' prefaces, notes, glossaries, indices and page numbers cut; end-of-line hyphenation joined (continuation word moved up to the previous line, line count otherwise preserved); footnote/variant apparatus removed heuristically (paragraph level); Latin paragraphs / French paragraphs removed by stop-word scoring where the edition prints them alongside. No spelling normalisation was done by me; spelling is that of the 19th-c. edition (see per-file notes: several Crusca-oriented editions normalised to modern graphy).

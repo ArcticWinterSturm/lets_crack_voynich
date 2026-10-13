@@ -1,5 +1,22 @@
 # MANIFEST_orient
 
+## Stav k 13. 10. 2026
+
+Manifest pokrývá skupiny `arabic`, `persian`, `hebrew`, `judeoarabic` a z `greek` jeden soubor (Anna Komnéna); druhý soubor skupiny `greek`, `greek_dioscorides_materia_medica.txt`, je popsaný v `MANIFEST_mediterranean.md`, tabulka výše ho nepočítá.
+
+| skupina | souborů | slov (`\w+`, jako v `data/JAZYKY.md`) | slov (`wc -w`) | do skenů |
+|---|---|---|---|---|
+| arabic | 20 | 3366095 | 3503567 | 20 |
+| greek | 1 | 145836 | 146887 | 1 |
+| hebrew | 17 | 2268747 | 2249011 | 17 |
+| judeoarabic | 2 | 215405 | 189140 | 2 |
+| persian | 8 | 740032 | 749706 | 8 |
+| celkem | 48 | 6736115 | 6838311 | 48 |
+
+Počty slov v manifestu jsou `wc -w` (bílé znaky) a s diskem sedí u všech 48 souborů; sloupec `\w+` je ten, který čtou skripty. Žádný počet jsem neměnila.
+
+Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `data/JAZYKY.md`.
+
 Oriental/Greek period corpora (agent: orient). Cleaned: headers, page/milestone markers, HTML, footnotes, diacritics/nikud/tatweel, Latin script, digits stripped; punctuation and paragraph breaks kept. Words = whitespace tokens.
 
 | file | language | script | work | author | date (CE) | genre | source | words | notes |

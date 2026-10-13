@@ -12,21 +12,21 @@ Stav k 13. 10. 2026. Vstupní stránka: co platí, jedním řádkem na fakt, s k
 
 | soubor | co v něm je | velikost |
 |---|---|---|
-| [`remotefox_load_instructions.md`](remotefox_load_instructions.md) | vstup pro agenta: co číst, kolo f57v a f66r v datech, rejstřík analýzy kola | krátké |
-| [`remotefox_sifra_zjisteni.md`](remotefox_sifra_zjisteni.md) | pracovní obraz stroje a slovníček | 9 kB |
-| [`remotefox_abeceda.md`](remotefox_abeceda.md) | **kanon abecedy**, znak po znaku | 43 kB |
-| [`remotefox_analyza_kola.md`](remotefox_analyza_kola.md) | popis stroje: kolo f57v a list f66r, s obrázky | 272 kB |
-| [`remotefox_teorie.md`](remotefox_teorie.md) | teorie RemoteFox, co ji podporuje a co ne | 13 kB |
+| [`remotefox/remotefox_load_instructions.md`](remotefox/remotefox_load_instructions.md) | vstup pro agenta: co číst, kolo f57v a f66r v datech, rejstřík analýzy kola | krátké |
+| [`remotefox/remotefox_sifra_zjisteni.md`](remotefox/remotefox_sifra_zjisteni.md) | pracovní obraz stroje a slovníček | 9 kB |
+| [`remotefox/remotefox_abeceda.md`](remotefox/remotefox_abeceda.md) | **kanon abecedy**, znak po znaku | 43 kB |
+| [`remotefox/remotefox_analyza_kola.md`](remotefox/remotefox_analyza_kola.md) | popis stroje: kolo f57v a list f66r, s obrázky | 272 kB |
+| [`remotefox/remotefox_teorie.md`](remotefox/remotefox_teorie.md) | teorie RemoteFox, co ji podporuje a co ne | 13 kB |
 | [`SIFRA.md`](SIFRA.md) | vlastnosti šifry s kódy | krátké |
 | [`VLASTNOSTI.md`](VLASTNOSTI.md) | co text dělá | krátké |
-| [`HYPOTEZY.md`](HYPOTEZY.md) | hypotézy se stavem | krátké |
+| [`docs/HYPOTEZY.md`](docs/HYPOTEZY.md) | hypotézy se stavem | krátké |
 | [`TODO.md`](TODO.md) | co je otevřené | krátké |
 | [`ZMENY.md`](ZMENY.md) | log: co je nového, jen čerstvé dny | 38 kB |
 | [`RUKOPIS.md`](RUKOPIS.md), [`PISARI.md`](PISARI.md), [`SYSTEM.md`](SYSTEM.md), [`DIVNE.md`](DIVNE.md) | rukopis a přepis, pět rukou, jak měříme, zvláštnosti | 9 až 25 kB |
 
-Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měření), `EXPERIMENTY.md`, `remotefox_analyza_kola_pokusy.md`, `remotefox_analyza_spojeni_dokumentu.md` (zápisy pokusů), `docs/hypotezy_agenti/mechanismus.md` (74 strojů), `docs/log.md`, `docs/archiv/`.
+Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měření), `docs/EXPERIMENTY.md`, `remotefox/remotefox_analyza_kola_pokusy.md`, `remotefox/remotefox_analyza_spojeni_dokumentu.md` (zápisy pokusů), `docs/hypotezy_agenti/mechanismus.md` (74 strojů), `docs/archiv/` (i starý log, `log_01.md` až `log_07.md`).
 
-## Abeceda (kanon: `remotefox_abeceda.md`)
+## Abeceda (kanon: `remotefox/remotefox_abeceda.md`)
 
 - Lavice `ch` = `ee` spojené čárkou; `sh` = `ee` s háčkem, jeden znak (I107).
 - `cth`, `ckh`, `cph`, `cfh` = vysoký znak, který si nese `e`; pořadí uvnitř (`ete`, `eet`, `tee`) otevřené (I106).

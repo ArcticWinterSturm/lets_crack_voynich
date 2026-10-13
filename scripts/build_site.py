@@ -60,6 +60,7 @@ TOC_MAX_LEVEL = 3
 LAST_SECTION = "Náměty na články"
 SECTION_TITLES = {
     ".": "Čtení",
+    "remotefox": "RemoteFox výzkum",
     "docs": "Podklady",
     "tools": "Nástroje",
     "docs/pozorovani": "Pozorování",
@@ -75,19 +76,21 @@ PINNED_DOCUMENTS = [
     "RUKOPIS.md",
     "DIVNE.md",
     "ZMENY.md",
-    "remotefox_teorie.md",
-    "remotefox_analyza_kola.md",
-    "remotefox_analyza_kola_pokusy.md",
-    "remotefox_analyza_spojeni_dokumentu.md",
-    "remotefox_abeceda.md",
-    "remotefox_f66r_alt_prepis.md",
+    "remotefox/INDEX.md",
+    "remotefox/remotefox_load_instructions.md",
+    "remotefox/remotefox_teorie.md",
+    "remotefox/remotefox_analyza_kola.md",
+    "remotefox/remotefox_analyza_kola_pokusy.md",
+    "remotefox/remotefox_analyza_spojeni_dokumentu.md",
+    "remotefox/remotefox_abeceda.md",
+    "remotefox/remotefox_f66r_alt_prepis.md",
     "SYSTEM.md",
     "VLASTNOSTI.md",
-    "HYPOTEZY.md",
+    "docs/HYPOTEZY.md",
     "SIFRA.md",
     "PISARI.md",
     "TODO.md",
-    "EXPERIMENTY.md",
+    "docs/EXPERIMENTY.md",
     "docs/FAKTA.md",
     "docs/log.md",
     "docs/pozorovani/SOUHRN.md",
@@ -100,6 +103,7 @@ PINNED_DOCUMENTS = [
     "docs/gramatika/KATALOG.md",
     "docs/gramatika/PARALELY.md",
     "docs/gramatika/navod_pisare.md",
+    "data/KORPUSY.md",
     "data/JAZYKY.md",
 ]
 HOME_CARDS = [
@@ -107,19 +111,19 @@ HOME_CARDS = [
     ("DIVNE.md", "Co je na rukopisu divné", "vypadá to jako jazyk, šifra i nesmysl, a není to nic z toho"),
     ("ZMENY.md", "Co je nového", "výsledky podle data, nejnovější nahoře"),
     ("VLASTNOSTI.md", "Vlastnosti", "co text dělá a nedělá"),
-    ("HYPOTEZY.md", "Hypotézy", "co to není, co to může být a proč"),
+    ("docs/HYPOTEZY.md", "Hypotézy", "co to není, co to může být a proč"),
     ("SIFRA.md", "Vlastnosti šifry", "co by šifra musela umět: jednotka, stav, klíč, pořadí"),
     ("PISARI.md", "Písaři", "pět rukou a čím se liší"),
-    ("remotefox_teorie.md", "RemoteFoxova teorie", "krátce: co si myslí, co to podporuje a co ne"),
-    ("remotefox_analyza_kola.md", "Analýza kola", "kolo na f57v znak po znaku: naše čtení, řada značek, střed, list naproti a co je změřeno"),
-    ("remotefox_analyza_kola_pokusy.md", "Analýza kola: pokusy", "zápisy všech pokusů o kole, sloupcích značek a teorii kola"),
-    ("remotefox_analyza_spojeni_dokumentu.md", "Spojení kola a listu f66r", "jak k sobě kolo a list naproti patří: hra s písmenky, teorie a co z nich zbylo"),
-    ("remotefox_abeceda.md", "Abeceda", "co víme o každém znaku EVA: kde je na kole, kde chybí, kde přepis čte jinak"),
-    ("remotefox_f66r_alt_prepis.md", "f66r: přepis z papíru", "list f66r, jak ho RemoteFox přečetl sám, a čím se liší od přepisu ZL"),
+    ("remotefox/remotefox_teorie.md", "RemoteFoxova teorie", "krátce: co si myslí, co to podporuje a co ne"),
+    ("remotefox/remotefox_analyza_kola.md", "Analýza kola", "kolo na f57v znak po znaku: naše čtení, řada značek, střed, list naproti a co je změřeno"),
+    ("remotefox/remotefox_analyza_kola_pokusy.md", "Analýza kola: pokusy", "zápisy všech pokusů o kole, sloupcích značek a teorii kola"),
+    ("remotefox/remotefox_analyza_spojeni_dokumentu.md", "Spojení kola a listu f66r", "jak k sobě kolo a list naproti patří: hra s písmenky, teorie a co z nich zbylo"),
+    ("remotefox/remotefox_abeceda.md", "Abeceda", "co víme o každém znaku EVA: kde je na kole, kde chybí, kde přepis čte jinak"),
+    ("remotefox/remotefox_f66r_alt_prepis.md", "f66r: přepis z papíru", "list f66r, jak ho RemoteFox přečetl sám, a čím se liší od přepisu ZL"),
     ("tools/reverse_index/index.html", "Slova po stránkách", "kde které slovo stojí: na stránce, v odstavci, v popisku, v kruhu, na okraji řádku"),
     ("SYSTEM.md", "Jak měříme", "korpusy, míry, tabulky a stroje: jedna cesta měření"),
     ("TODO.md", "Co dál", "otevřené otázky a plány"),
-    ("EXPERIMENTY.md", "Experimenty", "všechny pokusy a jak dopadly"),
+    ("docs/EXPERIMENTY.md", "Experimenty", "všechny pokusy a jak dopadly"),
     ("docs/FAKTA.md", "Tabulky měření", "čísla ke každému tvrzení"),
     ("docs/log.md", "Log", "vyprávění po nocích a záznamy měření"),
     ("docs/pozorovani/SOUHRN.md", "Pozorování", "čtení rukopisu po částech"),
@@ -140,19 +144,19 @@ UNLINKED_SOURCES = (
 CODED_SOURCES = (
     "KARTA.md",
     "DIVNE.md",
-    "remotefox_teorie.md",
-    "remotefox_analyza_kola.md",
-    "remotefox_analyza_kola_pokusy.md",
-    "remotefox_analyza_spojeni_dokumentu.md",
-    "remotefox_abeceda.md",
-    "remotefox_f66r_alt_prepis.md",
+    "remotefox/remotefox_teorie.md",
+    "remotefox/remotefox_analyza_kola.md",
+    "remotefox/remotefox_analyza_kola_pokusy.md",
+    "remotefox/remotefox_analyza_spojeni_dokumentu.md",
+    "remotefox/remotefox_abeceda.md",
+    "remotefox/remotefox_f66r_alt_prepis.md",
     "ZMENY.md",
     "VLASTNOSTI.md",
-    "HYPOTEZY.md",
+    "docs/HYPOTEZY.md",
     "SIFRA.md",
     "PISARI.md",
     "TODO.md",
-    "EXPERIMENTY.md",
+    "docs/EXPERIMENTY.md",
     "RUKOPIS.md",
     "docs/FAKTA.md",
     "docs/hypotezy_agenti/mechanismus.md",
@@ -198,7 +202,7 @@ DERIVED_FROM = {
     "images/cisla/sloupec_kruh_e_obloucek.jpg": ["f49v", "f57v", "f66r"],
 }
 OPEN_GROUP_SIZE = 24
-EXPERIMENTS_SOURCE = "EXPERIMENTY.md"
+EXPERIMENTS_SOURCE = "docs/EXPERIMENTY.md"
 MAX_ANALYSES = 3
 CAPTION_SLOT = re.compile("\x02(\\d+)\x03")
 # Who writes which pictures: the pattern of the path (`*` runs across folders too, the first pattern that fits
@@ -851,10 +855,11 @@ class Site:
                 return candidate
 
         same_name = self.paths_by_name.get(posixpath.basename(cleaned), [])
+        suffix = re.sub(r"^(\.\./)+", "", cleaned)
         matching = [
             path
             for path in same_name
-            if path == cleaned or path.endswith("/" + cleaned)
+            if path == suffix or path.endswith("/" + suffix)
         ]
         if len(matching) == 1:
             return matching[0]

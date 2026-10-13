@@ -1,5 +1,23 @@
 # MANIFEST_apocope
 
+## Stav k 13. 10. 2026
+
+Manifest popisuje 17 souborů ve 8 skupinách; všechny jsou na disku a všechny jsou v tabulce níže, nic nechybí ani nepřebývá. Skupiny `lombard` a `northitalian` mají další soubory v `MANIFEST_candidates.md` (`lombard_bonvesin_opere_minori.txt` a sedm souborů `northitalian_*`: pět `genovese`, `piedmontese_alione` a `short_verse`).
+
+| skupina | souborů | slov (`wc -w`) | slov (`\w+`) |
+|---|---|---|---|
+| `northitalian` | 2 | 87 367 | 85 090 |
+| `friulian` | 1 | 20 209 | 20 664 |
+| `romansh` | 2 | 101 897 | 103 644 |
+| `lombardapoc` | 2 | 9 825 | 9 695 |
+| `lombard` | 6 | 365 169 | 354 777 |
+| `ligurianapoc` | 2 | 59 237 | 59 399 |
+| `piedmontese` | 1 | 5 174 | 5 290 |
+| `sardinian` | 1 | 34 716 | 32 976 |
+| celkem | 17 | 683 594 | 671 535 |
+
+Počty slov v tabulkách níže jsou `\w+` tokeny, jak říká úvod, a s dnešními soubory se shodují přesně; `wc -w` dává u osmi souborů o víc než 2 % jiné číslo jen kvůli jinému dělení slov (apostrofy, spojovníky), ne kvůli změně textu, proto je v řádcích souborů nahrazeno nebylo. `northitalian_ricettario_galante_bologna_1500_1520.txt` je stejné vydání (Guerrini 1883, `ricettariogalant00gueruoft`) jako `italianmed_ricettario_galante_sec16.txt` v `MANIFEST_italianmed.md`; počty slov se liší (18 637 a 18 536 podle `wc -w`). Čtou to skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`; berou texty s aspoň 12 000 slovy, z tohoto manifestu jich je 12) a vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`; 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech).
+
 Period corpora for apocope-oriented northern Italo-Romance / Rhaeto-Romance / Sardinian, Voynich project. Downloaded 2026-09-30. UTF-8, original spelling as in the source edition; editorial apparatus, notes, translations, page numbers removed heuristically (Python). Word = regex \w+ token; 'cons.-final' = share of tokens whose last letter is not a vowel (aeiou + accented), computed on the saved file. Prose is stored as paragraphs (OCR blocks joined, hyphenation repaired), verse one line per line.
 
 ## Totals per prefix

@@ -1,5 +1,32 @@
 # MANIFEST_mediterranean
 
+## Stav k 13. 10. 2026
+
+Manifest popisuje 53 souborů v 17 skupinách; všechny jsou na disku a všechny jsou v tabulce níže, nic nechybí ani nepřebývá. Skupina `greek` má na disku 2 soubory: `greek_dioscorides_materia_medica.txt` je popsaný tady, `greek_anna_comnena_alexiad.txt` v `MANIFEST_orient.md`.
+
+| skupina | souborů | slov (`wc -w`) | slov (`\w+`) |
+|---|---|---|---|
+| `cuman` | 1 | 4 308 | 4 365 |
+| `turkish` | 3 | 54 762 | 55 154 |
+| `armenian` | 4 | 204 169 | 205 136 |
+| `greekvern` | 8 | 211 029 | 211 815 |
+| `greek` | 1 | 94 668 | 94 555 |
+| `croatian` | 6 | 74 273 | 74 626 |
+| `ocs` | 3 | 187 134 | 187 523 |
+| `albanian` | 3 | 231 498 | 231 961 |
+| `hungarian` | 7 | 211 153 | 208 374 |
+| `maltese` | 2 | 481 541 | 585 008 |
+| `berber` | 3 | 314 423 | 422 080 |
+| `coptic` | 1 | 122 964 | 122 956 |
+| `syriac` | 1 | 109 721 | 109 720 |
+| `geez` | 3 | 56 632 | 53 534 |
+| `georgian` | 1 | 23 919 | 24 331 |
+| `basque` | 3 | 215 391 | 216 624 |
+| `sicilian` | 3 | 48 628 | 48 888 |
+| celkem | 53 | 2 646 213 | 2 856 650 |
+
+Počty slov v tabulkách níže jsou `\w+` tokeny, jak říká úvod, a s dnešními soubory se shodují přesně; `wc -w` dává u 11 souborů o víc než 2 % jiné číslo jen kvůli jinému dělení slov, ne kvůli změně textu, proto je v řádcích souborů nahrazeno nebylo. Největší rozdíl je u berberských a maltských souborů, kde spojovníky a apostrofy dělí slova (`berber_tachelhit_new_testament.txt`: 180 080 podle `\w+`, 104 830 podle `wc -w`). Čtou to skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`; berou texty s aspoň 12 000 slovy, z tohoto manifestu jich je 38) a vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`; 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech).
+
 Mediterranean / Near Eastern language groups missing from the earlier batches (agent: mediterranean, downloaded 2026-10-01). Cleaned: headers, licences, page/verse/line numbers, digits, wiki/XML markup, footnotes, editorial apparatus, translations and modern-language commentary removed; punctuation and line/paragraph breaks kept; NFC-normalised; one script per file (exceptions noted). Words = regex `\w+` tokens of the saved file.
 
 | file | language | script | work | author | date (CE) | genre | source | words | notes |

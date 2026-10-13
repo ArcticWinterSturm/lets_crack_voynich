@@ -1,5 +1,20 @@
 # MANIFEST_magic
 
+## Stav k 13. 10. 2026
+
+Manifest popisuje 12 souborů `*.txt` ve složce `data/controls/magic/`; všechny jsou na disku a všechny jsou v tabulce níže, nic nechybí ani nepřebývá. Skupina = název souboru před prvním podtržítkem.
+
+| skupina | souborů | slov (`wc -w`) | slov (`\w+`) |
+|---|---|---|---|
+| `arsnotoria` | 3 | 19 604 | 18 442 |
+| `magicnames` | 5 | 8 831 | 8 823 |
+| `voces` | 1 | 460 | 460 |
+| `enochian` | 2 | 6 310 | 6 397 |
+| `starnames` | 1 | 59 | 59 |
+| celkem | 12 | 35 264 | 34 181 |
+
+Počty slov v tabulce níže jsou `\w+` tokeny, jak říká úvod, a s dnešními soubory se shodují přesně; `wc -w` dává jiné číslo o víc než 2 % jen u `arsnotoria_agrippa_1620_latin_full.txt` (18 343) a jen kvůli jinému dělení slov, proto v řádku souboru nahrazeno nebylo. Soubory čte jediný skript, `scripts/small_texts.py` (`CONTROLS.glob("magic/*.txt")`): tokenizuje je stejně jako úvod (NFD, bez kombinujících znaků, `[^\W\d_]+`), bere jen soubory s aspoň 2 000 slovy (čtyři: `arsnotoria_agrippa_1620_latin_full`, `magicnames_liber_iuratus_honorii`, `magicnames_trithemius_steganographia`, `enochian_dee_liber_loagaeth_1583`) a měří prvních 2 000 slov proti stejně dlouhým oknům Voynichova textu a prvním 2 000 slovům každého textu z `data/period/`. Do skenů po textech (12 000 slov) ani do vzorků po skupinách z `data/period/` nepatří.
+
 Texts made of "unknown words": verba ignota / voces magicae, name lists of angels and spirits, invented languages (agent: magic, downloaded 2026-10-01). All files are short: only 4 of 12 pass the loader minimum of 2 000 words and only ONE (the full Latin Ars Notoria, which is ordinary Latin with embedded voces) passes 12 000. Nothing was padded or repeated. Words = regex `\w+` tokens of the saved file; verified equal (or nearly) to the loader tokenization (NFD, combining marks removed, `[^\W\d_]+`). NFC, Latin script only, punctuation and line breaks kept; one line = one extracted passage / list / paragraph, in source order.
 
 Copyright: Esoteric Archives transcriptions are (c) Joseph H. Peterson - the Ars Notoria and Lemegeton pages carry "Transcription license CC-BY 4.0", the others are for private study only. sacred-texts.com: Griffith & Thompson 1904 is public domain. Do not redistribute these files.

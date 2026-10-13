@@ -1,5 +1,19 @@
 # MANIFEST_italic
 
+## Stav k 13. 10. 2026
+
+Manifest popisuje 49 souborů ve 4 skupinách; všechny jsou na disku a všechny jsou v tabulce níže, nic nechybí ani nepřebývá. Skupina `italian` má dalších 3 soubory v `MANIFEST_candidates.md` (`italian_moise_*`, `italian_rusio_*`, `italian_zambrini_*`) a skupina `occitan` dalších 19 tamtéž.
+
+| skupina | souborů | slov (`wc -w`) | slov (`\w+`) |
+|---|---|---|---|
+| `latin` | 25 | 649 069 | 649 188 |
+| `italian` | 15 | 1 071 201 | 1 107 663 |
+| `occitan` | 3 | 349 294 | 343 808 |
+| `catalan` | 6 | 654 010 | 656 866 |
+| celkem | 49 | 2 723 574 | 2 757 525 |
+
+Počty slov v tabulkách níže jsou `\w+` tokeny, jak říká úvod, a s dnešními soubory se shodují přesně; `wc -w` dává u 15 souborů o víc než 2 % jiné číslo jen kvůli jinému dělení slov (apostrofy, spojovníky), ne kvůli změně textu, proto je v řádcích souborů nahrazeno nebylo. Věta „No Italian medical/herbal prose found“ níže platí jen pro tento manifest; italské lékařské texty jsou v `MANIFEST_italianmed.md`. Čtou to skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`; berou texty s aspoň 12 000 slovy, z tohoto manifestu jich je 40) a vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`; 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech).
+
 Corpus for the Voynich statistics project: Italian, Latin, Occitan, Catalan of c. 1250-1500 (some entries flagged EARLY/OUTSIDE). Word count = regex \w+ tokens of the saved file. Downloaded 2026-09-29. All files UTF-8, prose paragraphs as paragraphs, verse one line per line.
 
 ## Totals

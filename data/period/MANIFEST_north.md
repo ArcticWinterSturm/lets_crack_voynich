@@ -1,5 +1,26 @@
 # Period corpora, north set (Germanic/Slavic/French) - MANIFEST
 
+## Stav k 13. 10. 2026
+
+Manifest pokrývá skupiny `enhg`, `mhg`, `oldczech`, `me`, `frm`, `ofr`, `mdu`, `mnd` a `polish`; všechny soubory těchto skupin na disku v manifestu jsou.
+
+| skupina | souborů | slov (`\w+`, jako v `data/JAZYKY.md`) | slov (`wc -w`) | do skenů |
+|---|---|---|---|---|
+| enhg | 98 | 1668540 | 1579489 | 73 |
+| frm | 5 | 436409 | 412098 | 5 |
+| mdu | 13 | 1214654 | 1207818 | 9 |
+| me | 33 | 3257600 | 3379354 | 32 |
+| mhg | 47 | 618400 | 579163 | 30 |
+| mnd | 1 | 44728 | 44757 | 1 |
+| ofr | 3 | 126106 | 122980 | 3 |
+| oldczech | 90 | 1070061 | 1070473 | 40 |
+| polish | 2 | 145540 | 146131 | 1 |
+| celkem | 292 | 8582038 | 8542263 | 194 |
+
+Počty slov v tabulkách níže jsou `wc -w` (bílé znaky) a s diskem sedí; sloupec `\w+` je ten, který čtou skripty. Skupina `ofr` (stará francouzština) je v oddílu 5 a přibyla 12. 10. 2026; v tabulce Totals na konci chyběl její řádek, doplněn. Oddíl 8 (maďarština) říká „not delivered“, ale na disku je sedm souborů `hungarian_*.txt`; jsou popsané v `MANIFEST_mediterranean.md`, ne tady.
+
+Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `data/JAZYKY.md`.
+
 Generated for the Voynich statistics project. Word counts = whitespace-separated tokens of the delivered file (punctuation tokens attached to words; ReF/ReM texts contain original punctuation only). All files UTF-8, medieval spelling as in the edition (see per-row notes).
 
 ## 1. Early New High German (ReF, 1350-1500 + 3 early-16c practical texts) - `enhg_*.txt`
@@ -371,6 +392,7 @@ Only OCR of Nyelvemléktár (Bécsi/Müncheni/Érdy codices, archive.org `nyelve
 | Old Czech | 90 | 1070473 |
 | Middle English | 33 | 3379354 |
 | Middle French | 5 | 412098 |
+| Old French | 3 | 122980 |
 | Middle Dutch | 14 | 1252575 |
 | Middle Polish | 2 | 146131 |
 
