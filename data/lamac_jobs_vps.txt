@@ -1,5 +1,5 @@
 # fronta VPS kitakitsune (6 míst); runner: lamac_queue.py --jobs lamac_jobs_vps.txt --slots 6
-# vlna 1: rukopis (kontroly zvlášť níž)
+# vlna 1: rukopis (kontroly běží na staging)
 --variant states64 --lang ofr --part rukopis
 --variant states64 --lang latin --part rukopis
 --variant states64 --lang mhg --part rukopis
@@ -14,16 +14,3 @@
 --variant page --lang ofr --sample 12
 --variant page --lang latin --sample 12
 --variant page --lang mhg --sample 12
-# kontroly vlny 1 s opraveným zasazeným klíčem
---variant states64 --lang ofr --part kontrola
---variant states64 --lang latin --part kontrola
---variant states64 --lang mhg --part kontrola
---variant states144 --lang ofr --part kontrola
---variant states144 --lang latin --part kontrola
---variant states144 --lang mhg --part kontrola
-# zbylé jazyky
---variant states64 --lang oldczech
---variant states64 --lang frm
-# klíč úplně jiný v každém stavu: cena za odchylku vypnutá, kontrola se zasazeným náhodným klíčem po stavech
---variant states64 --lang ofr --tie-cost 0 --control-deviation 1
---variant states64 --lang latin --tie-cost 0 --control-deviation 1

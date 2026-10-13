@@ -6,7 +6,7 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 13. 10. 2026, 14:26. **Lamač `scripts/lamac.py` jede přes fronty** (`scripts/lamac_queue.py`, [design](remotefox/lamac_design.md)): VPS šest míst nad `data/lamac_jobs_vps.txt` (rukopis 64 a 144 stavů × stará francouzština, latina, sthn. němčina; pak homofony `--cap 6`, stav = stránka, kontroly s opraveným zasazeným klíčem, stará čeština a střední francouzština), Pi tři místa nad `data/lamac_jobs_pi.txt` (místo ve slově × ofr, latin, homofony). Stav s verdiktem slovy: `watch cat data/lamac_status/*.txt`. Výpisy `data/lamac_<úloha>_run.txt`, checkpointy `data/checkpoints/`. Přijde jako I115. Rozepsaný: dvoustupňový lamač přes kolo.
+Stav k 13. 10. 2026, 14:45. **Lamač `scripts/lamac.py` jede přes fronty na třech strojích** (29 úloh): dočasná staging VPS `rfoxstaging` (14 jader, 30 GB, dvanáct míst, `data/lamac_jobs_staging.txt`; kontroly první vlny, klíč úplně jiný v každém stavu, stará čeština, střední francouzština, homofony, stránka, další jazyky; výpisy stahuje `scripts/lamac_pull.py`), VPS kitakitsune a Pi jako níž. Původně: (`scripts/lamac_queue.py`, [design](remotefox/lamac_design.md)): VPS šest míst nad `data/lamac_jobs_vps.txt` (rukopis 64 a 144 stavů × stará francouzština, latina, sthn. němčina; pak homofony `--cap 6`, stav = stránka, kontroly s opraveným zasazeným klíčem, stará čeština a střední francouzština), Pi tři místa nad `data/lamac_jobs_pi.txt` (místo ve slově × ofr, latin, homofony). Stav s verdiktem slovy: `watch cat data/lamac_status/*.txt`. Výpisy `data/lamac_<úloha>_run.txt`, checkpointy `data/checkpoints/`. Přijde jako I115. Rozepsaný: dvoustupňový lamač přes kolo.
 
 ## 13. 10. 2026
 
