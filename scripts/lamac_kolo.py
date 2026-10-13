@@ -77,9 +77,12 @@ def main() -> None:
 
     if args.part != "rukopis":
         print("\n== kontrola: jazyk zašifrovaný pozpátku přes kolo")
-        enc, plain_bits, noise, classes_c = control_items(lang, wheel, n_states, classes, random.Random(5), args.step)
-        print(f"   šum (písmena, která kolo z žádného znaku nedá): {noise:.0%}")
-        bits, gain = job.report("kontrola", enc, n_states, classes_c, plain_bits)
+        enc, plain_bits, noise, classes_c, planted_turns, planted_step = control_items(lang, wheel, n_states, classes, random.Random(5), args.step)
+        print(f"   šum (písmena, která kolo z žádného znaku nedá): {noise:.0%}; zasazený krok po znacích {planted_step}")
+        bits, gain, turns = job.report("kontrola", enc, n_states, classes_c, plain_bits)
+        used = {s for row in enc for s, _ in row}
+        right = sum(1 for s in used if turns[s] == planted_turns[s])
+        print(f"   zasazená otočení trefena v {right} z {len(used)} stavů")
         ok = bits <= plain_bits + 0.25 and gain >= 0.1
         print("   kontrola " + ("prošla: zasazené otočení a klíč se vrací" if ok else "NEPROŠLA: čísla rukopisu níž nejsou důvěryhodná"))
         sys.stdout.flush()
@@ -406,7 +409,7 @@ class WheelJob(lamac.Job):
         self.save(None)
         return best_bits, best[0], best[1], sc
 
-    def report(self, label: str, items: list, n_states: int, classes: dict[int, int], plain_bits: float | None, lines: list | None = None) -> tuple[float, float]:
+    def report(self, label: str, items: list, n_states: int, classes: dict[int, int], plain_bits: float | None, lines: list | None = None) -> tuple[float, float, list[int]]:
         floor = plain_bits if plain_bits is not None else self.floor
         single = [[(0, xs) for _, xs in row] for row in items]
         big = {x for row in items for _, xs in row for x in xs if lamac.is_big(x)}
@@ -426,11 +429,12 @@ class WheelJob(lamac.Job):
             for words_in, text in zip(lines[:3], sc.decoded_rows([0, 1, 2])):
                 print(f"      {' '.join(words_in)}")
                 print(f"      → {text}")
+        self.final_status(label, floor)
         sys.stdout.flush()
-        return bw, m - bw
+        return bw, m - bw, turns
 
 
-def control_items(lang: Language, wheel: Wheel, n_states: int, classes: dict[int, int], rng: random.Random, step: int = -1) -> tuple[list, float, float, dict[int, int]]:
+def control_items(lang: Language, wheel: Wheel, n_states: int, classes: dict[int, int], rng: random.Random, step: int = -1) -> tuple[list, float, float, dict[int, int], list[int], int]:
     """A held-out text enciphered backwards through the row: the seventeen commonest letters -> signs of the row by
     a bijection, then per state (with a planted turn, and a planted step per sign) the input sign the row maps to
     that output sign; the rarest letters have no sign and are noise (their share is printed)."""
@@ -470,7 +474,7 @@ def control_items(lang: Language, wheel: Wheel, n_states: int, classes: dict[int
             row.append((s, out))
         items.append(row)
     n_letters = sum(len(w) for row in lines for w in row)
-    return items, lang.bits(plain[:n_letters]), noise / max(1, total), classes
+    return items, lang.bits(plain[:n_letters]), noise / max(1, total), classes, turns, planted_step
 
 
 if __name__ == "__main__":

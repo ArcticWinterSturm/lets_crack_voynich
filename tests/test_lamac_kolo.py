@@ -106,7 +106,8 @@ def test_wheel_scorer_increment_equals_full_recount(items, lang, wheel):
 
 def test_control_is_decodable_with_the_planted_setting(lang, wheel, items):
     _, n_states, classes = items
-    enc, plain_bits, noise, _ = kolo.control_items(lang, wheel, n_states, classes, random.Random(5), step=0)
+    enc, plain_bits, noise, _, turns, step = kolo.control_items(lang, wheel, n_states, classes, random.Random(5), step=0)
+    assert step == 0 and len(turns) == n_states
     assert noise < 0.1
     assert 2.5 < plain_bits < 4.0
     assert all(x in wheel.signs for row in enc for _, xs in row for x in xs)
@@ -124,3 +125,10 @@ def test_tiny_wheel_anneal_runs_and_checkpoints(items, lang, wheel, tmp_path):
     again = kolo.WheelJob(args, lang, 4.0, wheel, classes)
     bits2, turns2, key2, _ = again.anneal_wheel("rukopis:states", rows, n_states, classes, wheel, 3.3)
     assert (bits2, turns2, key2) == (bits, turns, key)
+
+
+def test_queue_names_wheel_jobs():
+    import lamac_queue
+    assert lamac_queue.job_name(["kolo:", "--mode", "shift", "--step", "0", "--lang", "ofr"]) == "kolo_shift_step0_ofr"
+    assert lamac_queue.job_name(["kolo:", "--mode", "facing", "--lang", "latin", "--part", "kontrola"]) == "kolo_facing_stepx_latin_kontrola"
+    assert lamac_queue.job_name(["--variant", "states64", "--lang", "ofr", "--null", "class"]) == "states64_ofr_nullclass"
