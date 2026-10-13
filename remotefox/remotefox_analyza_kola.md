@@ -735,6 +735,30 @@ Co z grafu plyne a co ne:
 - **Ruce postav říkají něco jiného než nápisy.** Podle rukou ([výš](#ruce-postav-a-hranice-ctvrtin)) do první čtvrtiny nevede nic: horní postava sahá k oběma svým hranicím, pravá a levá jen ke spodní, spodní k oběma. Podle nápisů vedou do první čtvrtiny tři cesty. Obojí naráz platit nemusí; graf v tabulce stojí na nápisech.
 - **Je to čtení, ne měření.** Že nápis znamená přechod, z listu neplyne; plyne z něj jen, kde nápisy leží.
 
+### Ruce a pohledy postav
+
+> !! **RemoteFox, čtení očima (12. 10. 2026 odpoledne), nejisté:** obrázek nemá jednoznačný výklad, perspektiva je divná. Ruce nejspíš neukazují na čtvrtiny, ale na to, co drží postava ve čtvrtině 2 v ruce: něco kulatého, možná jablko, možná šifrovací kruh.
+
+Kam ukazují ruce:
+
+| postava ve čtvrtině | ukazuje |
+|---|---|
+| 1 | do 2 a do 4 |
+| 2 | do středu, tedy asi do 4; v ruce drží něco kulatého |
+| 3 | zcela určitě do 4; možná do 2, možná na střed (= do 1) |
+| 4 | jednoznačně jen do 3 |
+
+Kam se postavy dívají:
+
+| postava ve čtvrtině | dívá se |
+|---|---|
+| 1 | není vidět; do 2 nebo do 3 |
+| 2 | rozhodně na 3 |
+| 3 | rozhodně na 4 |
+| 4 | na 3 |
+
+Pohledy dávají řetěz 1 → 2 → 3 → 4 → 3: po čtvrtinách dopředu a na konci mezi 3 a 4. Ruce do středu sedí s paprsky nápisů (2 → 4 `aralarar`, 3 → 1 `okeely`). Obojí jde do prostoru teorií kroku jako další sady skoků vedle grafu z nápisů ([zápisy pokusů](remotefox_analyza_kola_pokusy.md)).
+
 ## Čtvrtiny narovnané do řádků
 
 Každá čtvrtina vyříznutá ze skenu a narovnaná: úhel běží doprava, vnější prstenec je nahoře, vnitřní dole. Co na kole stojí na jednom paprsku, stojí tady nad sebou. Nad každou položkou je její čtení (značky červeně, slova modře, číslované znaky fialově), nahoře stupnice úhlů, svislé černé čáry jsou hranice čtvrtiny. Výřez začíná 7° před hranicí a končí 3° za další, takže se sousední obrázky na krajích překrývají.
@@ -821,30 +845,6 @@ Krátké slovo je tu položka o dvou a více znacích, která na kole stojí i s
 - **Meze.** Poloha podbarvené části uvnitř slova je odhad úměrný pořadí znaků, ne měření inkoustu. Čára vede jen k nejbližšímu samostatnému výskytu; kde jdou dvě čáry téže barvy skoro stejným směrem, překrývají se. `ar` v prvním prstenci čtu jako značku. Proti náhodě nic z toho změřené není: `ar` je v celém rukopisu běžná koncovka a běžné slovo.
 
 Rozdělení kola na čtyři čtvrtiny a čára nakreslená na začátku jsou [u středu](#ctyri-ctvrtiny-a-cara-na-zacatku); hranice čtvrtin se v oddílech níž berou odtamtud.
-
-### Ruce a pohledy postav
-
-> !! **RemoteFox, čtení očima (12. 10. 2026 odpoledne), nejisté:** obrázek nemá jednoznačný výklad, perspektiva je divná. Ruce nejspíš neukazují na čtvrtiny, ale na to, co drží postava ve čtvrtině 2 v ruce: něco kulatého, možná jablko, možná šifrovací kruh.
-
-Kam ukazují ruce:
-
-| postava ve čtvrtině | ukazuje |
-|---|---|
-| 1 | do 2 a do 4 |
-| 2 | do středu, tedy asi do 4; v ruce drží něco kulatého |
-| 3 | zcela určitě do 4; možná do 2, možná na střed (= do 1) |
-| 4 | jednoznačně jen do 3 |
-
-Kam se postavy dívají:
-
-| postava ve čtvrtině | dívá se |
-|---|---|
-| 1 | není vidět; do 2 nebo do 3 |
-| 2 | rozhodně na 3 |
-| 3 | rozhodně na 4 |
-| 4 | na 3 |
-
-Pohledy dávají řetěz 1 → 2 → 3 → 4 → 3: po čtvrtinách dopředu a na konci mezi 3 a 4. Ruce do středu sedí s paprsky nápisů (2 → 4 `aralarar`, 3 → 1 `okeely`). Obojí jde do prostoru teorií kroku jako další sady skoků vedle grafu z nápisů ([zápisy pokusů](remotefox_analyza_kola_pokusy.md)).
 
 ### Čáry ze středu skrz nápisy
 

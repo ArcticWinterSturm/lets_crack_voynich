@@ -628,7 +628,12 @@ def transition_graph(steps: list[tuple[int, str, int, str]]) -> str:
 
     notes = ("šedá čára: nápis psaný obloukem, vede oběma směry", "barevná čára: nápis psaný paprskem, vede jedním směrem")
     shapes += [f'<text x="24" y="{GRAPH_SIDE - 50 + 28 * number}" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#333333">{note}</text>' for number, note in enumerate(notes)]
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {GRAPH_SIDE} {GRAPH_SIDE}">' + "".join(shapes) + "</svg>"
+    shown = round(GRAPH_SIDE * 0.6)
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{shown}" height="{shown}" viewBox="0 0 {GRAPH_SIDE} {GRAPH_SIDE}">'
+        + "".join(shapes)
+        + "</svg>"
+    )
 
 
 def arrow(start: np.ndarray, end: np.ndarray, colour: str) -> str:
