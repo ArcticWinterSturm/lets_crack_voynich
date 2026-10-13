@@ -1,8 +1,8 @@
-# Skripty: Slovo
+# Scripty: Slovo
 
-50 skriptů (stavba slova, koncovky, glyfy, varianty, mezery); 42× měření, 5× obrázek, 3× nástroj. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+50 scriptů (stavba slova, koncovky, glyfy, varianty, mezery); 42× měření, 5× obrázek, 3× nástroj. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
-| skript | druh | co dělá | čte | píše | FAKTA | importuje ho |
+| script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
 | `scripts/abeceda_table.py` | obrázek | Vyrábí tabulku znaků EVA abecedy: četnost znaku v knize, jeho místo na kole f57v, výskyt ve sloupci znaků f66r a vzorky znaku vystřižené ze skenů (pro stránku remotefox_abeceda.md). | ZL3b-n.txt, f66r_figure, alphabet_sheet | ../images/abeceda/<znak>.png, stdout | - |  |
 | `scripts/a_family.py` | měření | Počítá, co stojí za každým `a` ve slově (počet čárek `i`, uzavírající znak `n`/`r`), a ptá se, zda `a` s čárkami a koncem tvoří jednu rodinu znaků; srovnává s `o`. | přepis, metrics | data/a_family_run.txt | P52 |  |
@@ -15,7 +15,7 @@
 | `scripts/bit_channel.py` | měření | Hledá zprávu ve volných variantách (jeden bit na slovo, pevný počet bitů na písmeno): entropie skupin po G volbách na nejlepším posunu proti ostatním posunům; kalibrace dobovými texty. | přepis, period/*.txt | stdout | B8 |  |
 | `scripts/coin_test.py` | měření | Testuje volbu mezi `k`/`t` a `i`/`ii`/`iii` jako hod mincí: podíl po písařích, opakování po sobě jdoucích voleb na řádku a trojice vzájemně zaměnitelných jednotek. | ZL3b-n.txt, markov_match, merge_test | stdout | B3, B4 |  |
 | `scripts/cut_endings.py` | měření | Ptá se, zda koncovka nebo začátek třídí slovo po rozříznutí (P12): kosinus vektorů levých a pravých sousedů u slov se stejnou koncovkou; srovnání se skutečnými jazyky po stejném poškození. | corpus, grammar_tests2 | data/cut_endings_run.txt | P45 |  |
-| `scripts/cut_grammar_tests.py` | měření | Pouští znovu existující gramatické testy P9 až P14 a třídní skripty na textu s rozříznutými slepenými slovy (čtyři podoby) a kontroluje, že podoba `written` dává čísla originálů. | corpus, grammar_tests, cut_texts | data/cut_grammar_tests_run.txt | P44 |  |
+| `scripts/cut_grammar_tests.py` | měření | Pouští znovu existující gramatické testy P9 až P14 a třídní scripty na textu s rozříznutými slepenými slovy (čtyři podoby) a kontroluje, že podoba `written` dává čísla originálů. | corpus, grammar_tests, cut_texts | data/cut_grammar_tests_run.txt | P44 |  |
 | `scripts/cut_parallels.py` | měření | Hledá opakující se pasáže slov v textu s rozříznutými slepenými slovy a ptá se, zda se pasáží i shodných slov najde víc a jak často je slovo XY v jedné pasáži a X Y ve druhé. | přepis, cut_texts, parallels | stdout, data/cut_parallels_run.txt | P48,P49 |  |
 | `scripts/ending_fidelity.py` | měření | Ptá se, zda vzácný kmen drží svou koncovku, když se vrátí na jiném listu: podíl shodných koncovek párů výskytů proti náhodnému rozdělení koncovek. | přepis, word_parts, data/period | stdout | G12 |  |
 | `scripts/ending_channel.py` | měření | Bere proud koncovek jako vlastní kanál: kolik bitů pomáhá předchozí koncovka, jaká je kapacita koncovky po zbytku slova a stránce, a kalibruje na textech z data/period. | přepis, pages, data/period | stdout | G9 | 5 |

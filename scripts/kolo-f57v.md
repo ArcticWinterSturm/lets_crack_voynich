@@ -1,8 +1,8 @@
-# Skripty: Kolo f57v
+# Scripty: Kolo f57v
 
-65 skriptů (čtení kola, prstence, značky, natočení); 38× měření, 26× obrázek, 1× knihovna. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+65 scriptů (čtení kola, prstence, značky, natočení); 38× měření, 26× obrázek, 1× knihovna. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
-| skript | druh | co dělá | čte | píše | FAKTA | importuje ho |
+| script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
 | `scripts/alberti_formula_figure.py` | obrázek | Kreslí Albertiho šifrovací kotouč podle De componendis cifris v jednom nastavení, s vytištěnými abecedami a zašifrovaným příkladem (do kapitoly o kole jako šifrovací pomůcce). | stdout | ../images/teorie/alberti_formula.png, data/alberti_formula_figure_run.txt | - |  |
 | `scripts/f57v_aligned_pair.py` | měření | Otáčí vnitřní kola (prstence 3 a 4) tak, aby proti sobě stály dva znaky před řádky slova ze sloupce f66r, a pro každé místo řady vypíše, co stojí na paprsku ve čtyřech čtvrtinách. | papir_prepis.txt, f57v_prstence.tsv, přepis | data/f57v_aligned_pair_run.txt, images/teorie/f57v_srovnane_y_o.jpg, images/teorie/f57v_o_pod_y.jpg | - | 3 |

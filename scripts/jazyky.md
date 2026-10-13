@@ -1,8 +1,8 @@
-# Skripty: Jazyky
+# Scripty: Jazyky
 
-27 skriptů (srovnání s jazyky a srovnávacími texty); 26× měření, 1× nástroj. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+27 scriptů (srovnání s jazyky a srovnávacími texty); 26× měření, 1× nástroj. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
-| skript | druh | co dělá | čte | píše | FAKTA | importuje ho |
+| script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
 | `scripts/agglutinative.py` | měření | Srovnává shodu slov Voynichova B s maďarštinou, finštinou a baskičtinou a zkouší, zda sloučení variant slov (po šifře dva kódy na písmeno) vrátí aglutinační obraz. | markov_match, merge_test, hungarian.txt | stdout | - | 2 |
 | `scripts/burst_scan.py` | měření | Aplikuje míry z 1. 10. 2026 (shluky častých slov, klima koncovek a začátků, počet koncovek pro 90 %) na každý dobový text z alespoň 12 tisíc slov proti třem skupinám Voynicha. | period/*.txt, burst | data/burst_scan.tsv | G5, G7, H3 |  |
@@ -22,7 +22,7 @@
 | `scripts/merge_test.py` | měření | Slije rodinu `qok-` ve Voynichově B do jednoho symbolu a porovná shodu sudých a lichých stránek s jazyky a s náhodným slitím stejně početných typů. | ZL3b-n.txt, markov_match.py, q_marker.py | stdout | - | 11 |
 | `scripts/order_asymmetry.py` | měření | Ptá se, má-li pořadí sousedních slov směr: asymetrie dvojic u a v, dvojice na jeden znak a směr jednoznakových změn; kalibrace na textech z period/ a generátoru gen_a. | přepis, period/ | data/order_asymmetry.tsv, stdout | F14 | 1 |
 | `scripts/period_battery.py` | měření | Pouští hlavní měření na dobové korpusy: dvanáctirysý otisk a vzdálenost k Voynichovu A a B, shoda koncovek sousedů, grafová podobnost a simulované písmo H13 až H16. | period/, ZL3b-n.txt, forward.py | stdout | G1 | 19 |
-| `scripts/posforms.py` | měření | Hledá polohové tvary znaků jako v arabštině a hebrejštině: páry znaků s podobným kontextem a odlišnou polohou ve slově, srovnané s pravými skripty. | ZL3b-n.txt, real_scripts.py, markov_match.py | stdout | - |  |
+| `scripts/posforms.py` | měření | Hledá polohové tvary znaků jako v arabštině a hebrejštině: páry znaků s podobným kontextem a odlišnou polohou ve slově, srovnané s pravými scripty. | ZL3b-n.txt, real_scripts.py, markov_match.py | stdout | - |  |
 | `scripts/real_scripts.py` | měření | Porovnává otisk Voynichova B se skutečnými písmy (hebrejština s koncovými tvary i bez, arabština s polohovými tvary i bez) a řadí vzdálenosti všech hypotéz. | forward.py, markov_match.py, Leipzig korpusy | stdout | A3 | 3 |
 | `scripts/sanskrit_check.py` | měření | Měří stejné veličiny (velikost slovníku, jednou psané jednotky, opakované dvojice, co jednotka říká o další) na sanskrtu, páli a tibetštině po slovech i po slabikách proti rukopisu. | period/ (sanskrit, pali, tibetan), syllable_units | data/sanskrit_check_run.txt | C11 |  |
 | `scripts/seam_languages.py` | měření | Srovnává rukopis se šesti jazyky, které mají šev v rozsahu jazyka B (amharština, geez, maltština, sardština, tagalog, velština), pěti otázkami včetně shody 36 měr. | metrics, period/ | data/seam_languages_run.txt, seam_languages/sources.jsonl | C16, C17, C18 |  |

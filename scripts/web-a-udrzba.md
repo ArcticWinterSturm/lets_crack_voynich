@@ -1,10 +1,10 @@
-# Skripty: Web a údržba
+# Scripty: Web a údržba
 
-6 skriptů (prezentace, nástroje, úklid); 5× nástroj, 1× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+6 scriptů (prezentace, nástroje, úklid); 5× nástroj, 1× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
-| skript | druh | co dělá | čte | píše | FAKTA | importuje ho |
+| script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
-| `scripts/build_site.py` | nástroj | Staví statickou offline HTML prezentaci projektu: index.html do kořene a stránky do site/ z dokumentů, obrázků, tabulek a skriptů. | docs, images, data | index.html, site/ | - | 1 |
+| `scripts/build_site.py` | nástroj | Staví statickou offline HTML prezentaci projektu: index.html do kořene a stránky do site/ z dokumentů, obrázků, tabulek a scriptů. | docs, images, data | index.html, site/ | - | 1 |
 | `scripts/clean_sync.py` | nástroj | Maže konfliktní kopie Syncthingu, jejichž obsah už je v živém souboru nebo v gitu; ostatní vypíše. | kořen projektu, git | stdout | - |  |
 | `scripts/paper_transcript_pdf.py` | nástroj | Z papírového přepisu listu f66r od RemoteFox (papir_prepis.txt v kořeni) vyrobí tabulku k vytištění jako PDF na výšku A4 na šířku. | papir_prepis.txt | papir_prepis.pdf | - |  |
 | `scripts/reading_files.py` | nástroj | Vyrobí soubory pro čtení očima: celý přepis v surovém EVA po stránkách s adresou každého řádku, rozříznutý na části zhruba po PART slovech. | ZL3b-n.txt | data/cteni/cast_N.txt | - |  |

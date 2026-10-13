@@ -1,8 +1,8 @@
-# Skripty: Šev a stav
+# Scripty: Šev a stav
 
-42 skriptů (šev mezi slovy, stav, klíč po slovech); 40× měření, 2× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+42 scriptů (šev mezi slovy, stav, klíč po slovech); 40× měření, 2× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
-| skript | druh | co dělá | čte | píše | FAKTA | importuje ho |
+| script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
 | `scripts/boundary_direction.py` | měření | Ptá se, která strana hranice slov se přizpůsobuje: konec prvního slova podle začátku druhého (regresivně), nebo začátek druhého podle konce prvního (progresivně), uvnitř téhož kmene. | přepis, period/*.txt | stdout | D6 | 1 |
 | `scripts/class_seam.py` | měření | Hledá skrytý proud symbolů za slovy po odstranění švu: rozdělení slovních typů do tříd poměřuje s nulou, která šev přesně zachovává; kontrola latinským textem napsaným jedno písmeno na slovo. | order_beyond_seam, class_search | data/class_seam_run.txt, data/class_seam_run_all_types.txt | D18 |  |

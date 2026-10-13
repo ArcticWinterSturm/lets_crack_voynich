@@ -1,8 +1,8 @@
-# Skripty: Popisky
+# Scripty: Popisky
 
-14 skriptů (popisky, zodiak, rostliny, číslice); 9× měření, 2× obrázek, 1× lamač, 1× nástroj, 1× generátor. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+14 scriptů (popisky, zodiak, rostliny, číslice); 9× měření, 2× obrázek, 1× lamač, 1× nástroj, 1× generátor. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
-| skript | druh | co dělá | čte | píše | FAKTA | importuje ho |
+| script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
 | `scripts/balneo_labels.py` | měření | Ptá se, zda se popisky nymf (Ln) a trubek (Lt) v balneologické sekci liší tvarem: profil obou druhů, naivní Bayes uvnitř stránek proti zamíchání druhů a slova společná oběma druhům. | ZL3b-n.txt | stdout | I12, I13 |  |
 | `scripts/label_crib.py` | lamač | Hledá hrubou silou, zda popisky zodiaku a astronomie hláskují známá jména (znamení, měsíce, planety, hvězdy): sbírá z párů popisek-jméno shodné díly klíče glyf-písmeno. | labels/*.json, names/*.tsv | data/label_crib.tsv, crib_read/, crib_read_key.txt | I20 |  |
@@ -12,7 +12,7 @@
 | `scripts/label_images.py` | obrázek | Kreslí pro stránky s popisky mapu stránky s očíslovanými popisky v kroužcích a detail každého popisku podle data/labels/<stránka>.json. | labels/<stránka>.json, scans | images/popisky/<stránka>.jpg, images/popisky/<stránka>_<n>.jpg | - |  |
 | `scripts/label_key.py` | měření | Ptá se, zda jsou popisky jména věcí psaná klíčem závislým na stránce: porovnává popisek na místě k mezi stránkami zodiaku a další míry proti nulám a zasazeným klíčům. | ZL3b-n.txt, plants/rating/labels.tsv, plants/label_test.py | data/label_key_run.txt | I29 |  |
 | `scripts/label_links.py` | měření | Mluví text stránky o věcech nakreslených na téže stránce? Slova popisků hledá v odstavcovém textu stejné stránky, archu, oddílu, jazyka a ruky; permutační test přiřazení popisků ke stránkám archu. | přepis, label_pages | stdout | I10, I11, I13 |  |
-| `scripts/label_pages.py` | nástroj | Vyrábí stránku pro každý list s popisky: sken s očíslovanými popisky, u každého slova řádky textu se stejným slovem, přehled a slovník popisků, čtení po stránkách s vyznačenými popisky. Funkce `read` čtou i jiné skripty. | přepis, images/popisky | docs/popisky/<list>.md, docs/popisky/PREHLED.md, cteni_popisky/<list>.txt | - | 65 |
+| `scripts/label_pages.py` | nástroj | Vyrábí stránku pro každý list s popisky: sken s očíslovanými popisky, u každého slova řádky textu se stejným slovem, přehled a slovník popisků, čtení po stránkách s vyznačenými popisky. Funkce `read` čtou i jiné scripty. | přepis, images/popisky | docs/popisky/<list>.md, docs/popisky/PREHLED.md, cteni_popisky/<list>.txt | - | 65 |
 | `scripts/numerals_hunt.py` | měření | Hledá čísla v rukopisu čtyřmi cestami: vzácné znaky, sloupce jednotlivých znaků (okraje f49v, f66r, f76r, prstence f57v), číslovková slova 1 až 12 a tahy `i`/`e`. | ZL3b-n.txt, period/ | data/numerals_hunt.tsv, stdout | E18 |  |
 | `scripts/numerals.py` | generátor | Vyrobí text z čísel psaných římskými číslicemi (tři druhy proudů čísel) a zkouší, kolik faktů o rukopisu takový text splní. | facts.py, ending_typology.py, lines.py | stdout | - |  |
 | `scripts/ring_start.py` | měření | Ptá se, zda text prstence či paprsku začíná slovem, které je popiskem téže stránky: jedno z prvních tří slov proti oknům jinde v prstencích a popiskům jiných stránek. | přepis | stdout | P34 |  |

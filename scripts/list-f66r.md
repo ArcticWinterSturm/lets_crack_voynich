@@ -1,8 +1,8 @@
-# Skripty: List f66r a sloupce značek
+# Scripty: List f66r a sloupce značek
 
-46 skriptů (f66r, f49v, f76r a spojení s kolem); 34× měření, 10× obrázek, 2× lamač. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+46 scriptů (f66r, f49v, f76r a spojení s kolem); 34× měření, 10× obrázek, 2× lamač. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
-| skript | druh | co dělá | čte | píše | FAKTA | importuje ho |
+| script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
 | `scripts/column_f49v.py` | měření | Ptá se, co říká okrajový glyf f49v o svém řádku: sdílí řádky pod stejným glyfem skupinu glyfů v prvním či libovolném slově a jsou si řádky na stejném místě tří cyklů podobnější. | ZL3b-n.txt | data/column_f49v_run.txt | E18 | 6 |
 | `scripts/column_f66r.py` | měření | Ptá se, zda sloupec jednotlivých glyfů na f66r jde v pořadí prstence f57v: počet kroků zpět, kroků vpřed a nejdelší běh vpřed; srovnává se sloupcem f49v a se zamíchanými glyfy. | f57v_reading, f66r sloupce | data/column_f66r_run.txt | E22 |  |

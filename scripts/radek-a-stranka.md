@@ -1,8 +1,8 @@
-# Skripty: Řádek a stránka
+# Scripty: Řádek a stránka
 
-39 skriptů (řádek, odstavec, stránka, arch, písaři); 38× měření, 1× nástroj. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+39 scriptů (řádek, odstavec, stránka, arch, písaři); 38× měření, 1× nástroj. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
-| skript | druh | co dělá | čte | píše | FAKTA | importuje ho |
+| script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
 | `scripts/acrostic_order2.py` | měření | Ptá se, zda sloupec prvních glyfů řádků má paměť delší než jeden řádek: kolik bitů přidá glyf o dva řádky výš. Srovnává se simulací návyku na jeden řádek a s písmeny dobových textů. | přepis, period/*.txt, repeats | stdout | E16 |  |
 | `scripts/acrostic.py` | měření | Testuje hypotézu akrostichu (zpráva v prvních glyfech řádků): entropie a řád proudů prvních a posledních glyfů řádků a odstavců proti zamíchání uvnitř stránek a proti dobovým textům. | ZL3b-n.txt, period/*.txt | stdout | E12, E16 |  |
@@ -30,7 +30,7 @@
 | `scripts/line_key_relations.py` | měření | Mění první glyf řádku vztahy uvnitř řádku (začátek-jádro, jádro-koncovka, šev, sousedé) při nezměněných četnostech? Podmíněná informace I(Y; první glyf podmíněně X) minus I(Y; první glyf). | přepis | line_key_relations_run.txt | - |  |
 | `scripts/line_letter.py` | měření | Nastavuje písmeno navíc na začátku řádku první slovo, nebo je jím jen vybráno? Základ prvního slova proti slovům uvnitř řádku v koncovce, počtu `e` a délce; kontroly a zasazený signál. | přepis, extra_letter, word_parts | line_letter_run.txt | - |  |
 | `scripts/line_shape.py` | měření | Je-li každý řádek vlastní jednotka, jak se vejde do šířky stránky? Rozptyl délky řádku, délka a koncovka slova podle místa; kontroly italštiny sázené do šířky a po větách. | ZL3b-n.txt, italian_boccaccio.txt | stdout | E2 |  |
-| `scripts/lines.py` | měření | Je řádek samostatná jednotka, nebo zalomená próza? Dvojice slov uvnitř řádku proti dvojicím přes zalomení, pravidlo `-y` až `qo-`, rýmový zisk. Funkce `voynich_paragraphs` a `GLYPHS` importují stovky skriptů. | ZL3b-n.txt, italian_boccaccio.txt, czech_dalimil.txt | stdout | D1, E1 | 138 |
+| `scripts/lines.py` | měření | Je řádek samostatná jednotka, nebo zalomená próza? Dvojice slov uvnitř řádku proti dvojicím přes zalomení, pravidlo `-y` až `qo-`, rýmový zisk. Funkce `voynich_paragraphs` a `GLYPHS` importují stovky scriptů. | ZL3b-n.txt, italian_boccaccio.txt, czech_dalimil.txt | stdout | D1, E1 | 138 |
 | `scripts/line_start.py` | měření | Začíná řádek slovem se začátkem, nebo holým? Každé slovo odstavcového textu jako začátek, vysoký glyf nebo holé, podle místa v řádku a podle ruky. | přepis, word_parts | line_start_run.txt | A25, E3 |  |
 | `scripts/line_start_under.py` | měření | Vyhýbá se začátek řádku začátku řádku nad ním, a která část (první glyf řádku, nebo slova bez písmene navíc)? Počet shod pod sebou proti rozdaným hodnotám v rámci stránky. | corpus | line_start_under_run.txt | I46 |  |
 | `scripts/line_unit.py` | měření | Řádek jako jednotka: co o slově říká jeho místo v řádku, co se děje s posledním slovem a zda perioda mřížkového testu je víc než místo v řádku. Bity místa proti slovům promíchaným v řádku. | přepis, metrics | line_unit_run.txt | A26, A27, A28 |  |

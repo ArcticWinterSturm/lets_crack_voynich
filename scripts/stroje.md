@@ -1,8 +1,8 @@
-# Skripty: Stroje
+# Scripty: Stroje
 
-50 skriptů (generátory a šifry, které mají text vyrobit); 24× generátor, 22× měření, 4× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+50 scriptů (generátory a šifry, které mají text vyrobit); 24× generátor, 22× měření, 4× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
-| skript | druh | co dělá | čte | píše | FAKTA | importuje ho |
+| script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
 | `scripts/bruteforce.py` | generátor | Hrubou silou zkouší mechanismy (jazyk, jednotka, počet homofonů, volba homofonu, nuly, transpozice) šifrující skutečný dobový text a skóruje výsledek sítem faktů. | period/*.txt, gen_a, facts | data/bruteforce.tsv, data/bruteforceN.tsv | - | 6 |
 | `scripts/cipher_family.py` | generátor | Zkouší rodinu úsporných šifer na třech částech slova (dvojice, slabiky, trojice, souhlásky, otáčení kruhů, běžící klíč), které z dobového textu píší slova začátek + jádro + konec, a porovnává s rukopisem. | period/*.txt, core_gain | data/cipher_family_run1.txt, data/cipher_family_run2.txt | - | 15 |
@@ -49,7 +49,7 @@
 | `scripts/todo_mechanism.py` | měření | Testy T1 až T7 mechanismu (paleta s oknem, zkratky, slovo jako buňka tabulky, šev jako klíč) na rukopisu, na textu vyrobeném mechanismem, na generátorech bez obsahu a na zamíchaném textu. | přepis, names/*.tsv, mechanismus.md | data/todo_mechanism_run.txt | E18, E21, I27 | 2 |
 | `scripts/topic_locality.py` | měření | Skryje stroj míchající celá slova i téma textu? Měří vlastní a vázaná slova dokumentů proti slovům rozdaným znovu, na rukopisu, strojích a skutečných textech. | přepis, todo_anchors, grammar_tests2 | data/topic_locality_run.txt | P43 | 5 |
 | `scripts/transposition.py` | měření | Je text rukopisu napsaný sloupcovou transpozicí? Porovnává vzájemnou informaci dvojic slov v latině, v transponované latině a ve Voynichovi B. | markov_match, q_marker, variants | stdout | E8 | 1 |
-| `scripts/unglued_machines.py` | měření | Měří 74 strojů, kompaktní šifry, Naibbe a recept písaře znovu proti rukopisu s rozříznutými slepenými slovy; staré skripty se pouští beze změny. | unglued, facts, gen_e | stdout | - | 1 |
+| `scripts/unglued_machines.py` | měření | Měří 74 strojů, kompaktní šifry, Naibbe a recept písaře znovu proti rukopisu s rozříznutými slepenými slovy; staré scripty se pouští beze změny. | unglued, facts, gen_e | stdout | - | 1 |
 | `scripts/variant_script_sieve.py` | měření | Může obyčejný text zapsaný písmem s více tvary na písmeno vypadat jako Voynich B? Zapisuje první dlouhé texty jazykových skupin do rodiny takových písem a pouští je sítem faktů. | period/*.txt, facts, sieve_scan | stdout | - | 2 |
 | `scripts/vocabulary_of_discs.py` | měření | Mohou dva malé disky dát slovník rukopisu? Počítá na slabikách skutečných textů, kolik různých a jednou psaných slov vyjde čtyřmi způsoby nastavení slabik. | period/*.txt, syllable_id, lm_gain | data/vocabulary_of_discs_run.txt | - |  |
 | `scripts/wheel_device_step2.py` | generátor | Zařízení s kolem, krok 2: začátek psaného slova určuje tabulka posledního glyfu předchozího slova a prvního glyfu zbytku, zkopírovaná z textu jazyka B. | přepis, word_parts, wheel_device_trial | data/wheel_device_step2_run.txt | I40 | 5 |

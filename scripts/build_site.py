@@ -63,7 +63,7 @@ SECTION_TITLES = {
     "remotefox": "RemoteFox výzkum",
     "docs": "Podklady",
     "tools": "Nástroje",
-    "scripts": "Skripty",
+    "scripts": "Scripty",
     "docs/pozorovani": "Pozorování",
     "docs/gramatika": "Gramatika",
     "docs/hypotezy_agenti": "Hypotézy agentů",

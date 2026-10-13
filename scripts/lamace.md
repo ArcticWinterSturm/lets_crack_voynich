@@ -1,8 +1,8 @@
-# Skripty: Lamače
+# Scripty: Lamače
 
-39 skriptů (hledání klíče nebo otevřeného textu); 28× lamač, 6× měření, 4× nástroj, 1× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+39 scriptů (hledání klíče nebo otevřeného textu); 28× lamač, 6× měření, 4× nástroj, 1× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
-| skript | druh | co dělá | čte | píše | FAKTA | importuje ho |
+| script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
 | `scripts/acrostic_solve.py` | lamač | Čte sloupec prvních glyfů řádků jako zprávu v jednoduché substituci a řeší ji přísným solverem proti trigramovému modelu jazyků; kalibrace vlastním zašifrovaným textem a simulací návyku. | přepis, period/*.txt | stdout | E16 |  |
 | `scripts/bruteforcer_figures.py` | obrázek | Kreslí obrázky pro stránku o lamači: stav slova na kole, jak se slovo stává znaky a klíčem stavu, architekturu funkcí lamače a jeden tah žíhání. | ZL3b-n.txt, f57v_kolo_ctvrtiny.jpg | ../images/teorie/lamac_*.jpg, data/bruteforcer_figures_run.txt | - |  |
@@ -23,7 +23,7 @@
 | `scripts/read_samples_partial.py` | nástroj | Vyrobí kontrolu slepého čtení: pravý text s částí písmen systematicky vyměněných (asi 40 a 60 procent) vedle dekódovaného Voynichova B; klíč do partial_read_key.txt. | homophone_read/, homophone_read_key.txt | data/partial_read/*.txt, data/partial_read_key.txt | - |  |
 | `scripts/read_samples_strict.py` | nástroj | Vyrobí vzorky pro slepé čtení po přísném řešiči: Voynich B vyřešený pod modelem jazyka, zašifrovaný cizí text a pravý text s osmi procenty chybných písmen; klíč do substitution_read_key.txt. | substitution/, lm_gain.py | data/substitution_read/*.txt, data/substitution_read_key.txt | - |  |
 | `scripts/read_samples_variants.py` | nástroj | Vyrobí vzorky pro slepé čtení po řešiči s více znaky na písmeno (homophone_solver.py): Voynich B, bezobsahový recept gen_e a pravý text s osmi procenty chyb; klíč do homophone_read_key.txt. | homophone_solver.py | data/homophone_read/*.txt, data/homophone_read_key.txt | - |  |
-| `scripts/recheck_exclusions.py` | měření | Znovu pouští staré skripty čtyř vyloučených tříd šifer na přepisu a na obou řezech rozdělených slepených slov (opatrném a volném), včetně přeuspořádání písmen, slov a sloupců. | unglued/, corpus/tokens.tsv, transposition.py | data/recheck/*.txt, data/recheck/line_order.txt | - |  |
+| `scripts/recheck_exclusions.py` | měření | Znovu pouští staré scripty čtyř vyloučených tříd šifer na přepisu a na obou řezech rozdělených slepených slov (opatrném a volném), včetně přeuspořádání písmen, slov a sloupců. | unglued/, corpus/tokens.tsv, transposition.py | data/recheck/*.txt, data/recheck/line_order.txt | - |  |
 | `scripts/running_key.py` | měření | Zkouší běžící klíč, který se restartuje: MI jádra slova a pořadí od začátku odstavce či stránky proti promíchání; kontrola latinou pod klíčem 60 písmen. | přepis, word_parts.py | stdout | - |  |
 | `scripts/solver_tokens.py` | lamač | Řeší substituci pro B proti prvnímu textu každé jazykové skupiny při čtyřech způsobech řezání textu na značky (každý znak EVA zvlášť, ch a sh jako jedna značka a další). | substitution_solver, period/ | stdout | - |  |
 | `scripts/state_sudoku_fast.py` | lamač | Sudoku po stavech s postupným bodováním: tah mění písmeno jednoho znaku v jednom stavu a přepočítají se jen dotčené pozice dešifrovaného textu; stejná data a stavy jako state_sudoku.py. | state_sudoku, language_model | data/state_sudoku_fast_*_run.txt | - |  |

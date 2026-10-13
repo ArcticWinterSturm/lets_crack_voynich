@@ -1,12 +1,12 @@
-# Skripty: co který dělá
+# Scripty: co který dělá
 
-Stav k 13. 10. 2026. 400 skriptů ve `scripts/`, jeden řádek na skript, roztříděné podle tématu. Popisy psali agenti z docstringu a začátku skriptu; nikdo je proti kódu řádek po řádku nekontroloval. Sloupec „importuje ho“ je počet jiných skriptů, které modul importují (spočítáno strojově).
+Stav k 13. 10. 2026. 400 scriptů ve `scripts/`, jeden řádek na script, roztříděné podle tématu. Popisy psali agenti z docstringu a začátku scriptu; nikdo je proti kódu řádek po řádku nekontroloval. Sloupec „importuje ho“ je počet jiných scriptů, které modul importují (spočítáno strojově).
 
-Skripty se pouští z `data/`: `cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/<skript>.py > <skript>_run.txt`.
+Scripty se pouští z `data/`: `cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/<script>.py > <script>_run.txt`.
 
 ## Témata
 
-| téma | skriptů | co tam je |
+| téma | scriptů | co tam je |
 |---|---|---|
 | [Kolo f57v](scripts/kolo-f57v.md) | 65 | čtení kola, prstence, značky, natočení |
 | [List f66r a sloupce značek](scripts/list-f66r.md) | 46 | f66r, f49v, f76r a spojení s kolem |
@@ -25,22 +25,22 @@ Podle druhu: 262× měření, 51× obrázek, 31× lamač, 25× generátor, 16× 
 
 ## Moduly, na kterých stojí ostatní
 
-Importuje je aspoň deset jiných skriptů.
+Importuje je aspoň deset jiných scriptů.
 
 | modul | importuje ho | téma | co dělá |
 |---|---|---|---|
-| `scripts/lines.py` | 138 | [Řádek a stránka](scripts/radek-a-stranka.md) | Je řádek samostatná jednotka, nebo zalomená próza? Dvojice slov uvnitř řádku proti dvojicím přes zalomení, pravidlo `-y` až `qo-`, rýmový zisk. Funkce `voynich_paragraphs` a `GLYPHS` importují stovky skriptů. |
+| `scripts/lines.py` | 138 | [Řádek a stránka](scripts/radek-a-stranka.md) | Je řádek samostatná jednotka, nebo zalomená próza? Dvojice slov uvnitř řádku proti dvojicím přes zalomení, pravidlo `-y` až `qo-`, rýmový zisk. Funkce `voynich_paragraphs` a `GLYPHS` importují stovky scriptů. |
 | `scripts/word_parts.py` | 102 | [Knihovna](scripts/knihovna.md) | Řeže slovo (n-tici glyfů) na předponu, jádro a příponu; tabulky PREFIXES a ENDINGS a funkce split a parts. |
 | `scripts/lm_gain.py` | 94 | [Jazyky](scripts/jazyky.md) | Held-out bity na slovo pod třemi interpolovanými modely (unigram, třídový bigram, slovní bigram); zisk slovního bigramu nad třídovým pro rukopis a srovnávací texty. |
-| `scripts/corpus.py` | 78 | [Knihovna](scripts/knihovna.md) | Staví normalizovaný korpus: tabulku slov rukopisu s místem a vrstvami normalizace (šum, písmena, opatrné dělení slepených slov), ze které skripty berou text; příkaz `build`. |
+| `scripts/corpus.py` | 78 | [Knihovna](scripts/knihovna.md) | Staví normalizovaný korpus: tabulku slov rukopisu s místem a vrstvami normalizace (šum, písmena, opatrné dělení slepených slov), ze které scripty berou text; příkaz `build`. |
 | `scripts/f57v_reading.py` | 73 | [Knihovna](scripts/knihovna.md) | Drží čtení kola f57v tak, jak ho čte RemoteFox, kde se liší od přepisu: JOINED (sloučená a rozdělená slova), PIECES (kusy mezi mezerami), čtené znaky a střed; vrstva přes tabulku úhlů. |
-| `scripts/f57v_turntable.py` | 68 | [Knihovna](scripts/knihovna.md) | Kolo f57v rozřezané na střed a čtyři prstence k ručnímu otáčení v prohlížeči; zapisuje stránku, SVG vrstvy a obrázky prstenců, nabízí `ring_items()` ostatním skriptům. |
-| `scripts/label_pages.py` | 65 | [Popisky](scripts/popisky.md) | Vyrábí stránku pro každý list s popisky: sken s očíslovanými popisky, u každého slova řádky textu se stejným slovem, přehled a slovník popisků, čtení po stránkách s vyznačenými popisky. Funkce `read` čtou i jiné skripty. |
-| `scripts/q_marker.py` | 58 | [Knihovna](scripts/knihovna.md) | Čte přepis ZL3b-n.txt: regulární výrazy hlavičky stránky, lokusu a proměnných stránky, řádky s lokusem, tokenizace; základ ostatních skriptů. |
+| `scripts/f57v_turntable.py` | 68 | [Knihovna](scripts/knihovna.md) | Kolo f57v rozřezané na střed a čtyři prstence k ručnímu otáčení v prohlížeči; zapisuje stránku, SVG vrstvy a obrázky prstenců, nabízí `ring_items()` ostatním scriptům. |
+| `scripts/label_pages.py` | 65 | [Popisky](scripts/popisky.md) | Vyrábí stránku pro každý list s popisky: sken s očíslovanými popisky, u každého slova řádky textu se stejným slovem, přehled a slovník popisků, čtení po stránkách s vyznačenými popisky. Funkce `read` čtou i jiné scripty. |
+| `scripts/q_marker.py` | 58 | [Knihovna](scripts/knihovna.md) | Čte přepis ZL3b-n.txt: regulární výrazy hlavičky stránky, lokusu a proměnných stránky, řádky s lokusem, tokenizace; základ ostatních scriptů. |
 | `scripts/theory_page_figures.py` | 53 | [Kolo f57v](scripts/kolo-f57v.md) | Kreslí obrázky a tabulky kola f57v pro stránky teorie a analýzy kola: kolo na skenu, přepis na bílé, přepis přes sken, pásy prstenců, stejná slova v prstencích, sken f66r. |
 | `scripts/metrics.py` | 47 | [Stroje](scripts/stroje.md) | Měří jednou sadou měr všechny podoby korpusu a stroje, ukládá tabulky rozsahů pro jazyky A a B, proti nimž se stroje testují; podpříkazy tables, machines, languages, markdown. |
 | `scripts/pages.py` | 35 | [Knihovna](scripts/knihovna.md) | Vrací text rukopisu po stránkách s proměnnými stránky přepisu (sekce, jazyk A/B, písař), slova normalizovaná jako v lines.voynich_paragraphs. |
-| `scripts/f66r_figure.py` | 33 | [Knihovna](scripts/knihovna.md) | List f66r s přepisem napsaným přes sken: čtení slov, sloupce slov a znaků; poskytuje `read_rows()`, `paired_off` a polohy slov podél řádků pro skripty o f66r. |
+| `scripts/f66r_figure.py` | 33 | [Knihovna](scripts/knihovna.md) | List f66r s přepisem napsaným přes sken: čtení slov, sloupce slov a znaků; poskytuje `read_rows()`, `paired_off` a polohy slov podél řádků pro scripty o f66r. |
 | `scripts/facts.py` | 31 | [Knihovna](scripts/knihovna.md) | Měřená fakta o Voynichovi B jako kontroly s tolerancemi (rozsah z B, čistá italština musí propadnout); score(lines) řekne, která fakta splňuje kandidátní text. |
 | `scripts/markov_match.py` | 30 | [Lamače](scripts/lamace.md) | Páruje slova jednoho bloku textu se slovy druhého podle markovské struktury (kvadratické přiřazení nad bigramovými maticemi); kontrola: dvě poloviny téhož jazyka a promíchaný blok. |
 | `scripts/f57v_virtual_wheel.py` | 29 | [Knihovna](scripts/knihovna.md) | Virtuální kolo f57v k ručnímu otáčení v kódu: čtyři prstence a nápisy středu, kroky `show`, `find`, `ray`, `turn`, `step`, `align`, `same`, `word`, `clicks`, `settings` z příkazové řádky. |
