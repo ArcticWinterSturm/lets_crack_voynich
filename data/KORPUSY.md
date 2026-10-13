@@ -16,8 +16,8 @@ Podoby, vrstvy a jejich kontroly: [korpusy](docs/system/korpusy.md), [normalizov
 
 ## Srovnávací texty
 
-- `data/period/`: 678 textů, 88 jazykových skupin, 40,4 milionu slov. Skupina = název souboru před prvním podtržítkem. Tabulka po skupinách: [JAZYKY](data/JAZYKY.md) (generuje `scripts/corpus_table.py`).
-- Do skenů po jednotlivých textech (`scripts/lm_scan.py`, `scripts/burst_scan.py`, `MINIMUM` = 12 000 slov) jde 510 textů, 168 je pod prahem.
+- `data/period/`: 677 textů, 88 jazykových skupin, 40,4 milionu slov. Skupina = název souboru před prvním podtržítkem. Tabulka po skupinách: [JAZYKY](data/JAZYKY.md) (generuje `scripts/corpus_table.py`).
+- Do skenů po jednotlivých textech (`scripts/lm_scan.py`, `scripts/burst_scan.py`, `MINIMUM` = 12 000 slov) jde 509 textů, 168 je pod prahem.
 - Vzorky po skupinách (`period_battery.load_period_samples`): `SAMPLE` = 30 000 slov na skupinu v kusech po `CHUNK` = 2 000; text kratší než `CHUNK` se vynechá (29 textů).
 - Mimo `data/period/` leží 13 starších textů: `data/italian_boccaccio.txt`, `latin_caesar.txt`, `spanish_lucanor.txt`, `czech_dalimil.txt`, `czech_babicka.txt`, `german_ackermann.html.txt`, `hungarian.txt`, `finnish.txt`, `basque_gero.txt`, `occitan.txt`, `catalan.txt`, `hebrew.txt`, `arabic.txt` (a `arabic.tar.gz`, `hebrew.tar.gz`). Čtou je mj. `scripts/lines.py` (Boccaccio), `scripts/core_cipher.py`, `scripts/forward.py`, `scripts/real_scripts.py`.
 
@@ -73,7 +73,7 @@ Texty skupiny čte `language_model.Language(group, "medieval")` a `f66r_column_l
 
 - 35 skupin z 88 má jediný text (např. `hawaiian`, `maori`, `finnish`, `amharic`, `leonese`, `sardinian`).
 - `ofr` má 3 texty (126 106 slov) a `frm` 5 (436 409), přitom obě jsou v `LANGS` sudoku.
-- 168 textů z 678 je pod prahem 12 000 slov a do skenů nejde; skupiny `cornish`, `lombardapoc`, `piedmontese`, `cuman` nemají do skenů žádný text.
+- 168 textů z 677 je pod prahem 12 000 slov a do skenů nejde; skupiny `cornish`, `lombardapoc`, `piedmontese`, `cuman` nemají do skenů žádný text.
 - 29 textů je pod `CHUNK` = 2 000 slov (nejkratší `mhg_weingartner_reisesegen` 82 slov, `oldczech_hus_devet_zlatych_kusu` 288) a do vzorků po skupinách se nedostanou.
 - `oldczech` má 90 textů, ale jen 40 jde do skenů; zdroj nelze šířit.
 - Esperanto je na disku, ale nic ho dnes nečte.

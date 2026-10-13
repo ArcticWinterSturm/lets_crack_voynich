@@ -2,7 +2,7 @@
 
 Generováno skriptem `scripts/corpus_table.py` ze složky `data/period/` (z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus_table.py`). Ručně needitovat.
 
-Celkem 88 jazykových skupin, 678 textů, 40.4 milionu slov. Skupina = všechno před prvním podtržítkem v názvu souboru.
+Celkem 88 jazykových skupin, 677 textů, 40.4 milionu slov. Skupina = všechno před prvním podtržítkem v názvu souboru.
 
 - **Skeny po jednotlivých textech** (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12000 slovy; sloupec „do skenů“.
 - **Vzorky po skupinách** (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech.
@@ -37,10 +37,10 @@ Celkem 88 jazykových skupin, 678 textů, 40.4 milionu slov. Skupina = všechno 
 | `hawaiian` | havajština | 1 | 249 993 | 1 | latinka | exotic | bible 19. st.; délky samohlásek neznačeny |
 | `vietnamese` | vietnamština | 3 | 248 225 | 3 | latinka | exotic | Telex, tón jako poslední písmeno slabiky; verš c. 1815–1850 + moderní próza |
 | `greek` | řečtina (byzantská, Dioskoridés) | 2 | 240 391 | 2 | řecké | mediterranean, orient |  |
-| `northitalian` | severoitalské texty (janovština, piemontština, padovština) | 9 | 233 905 | 6 | latinka | apocope, candidates |  |
 | `maori` | maorština | 1 | 233 171 | 1 | latinka | exotic | bible 19. st.; délky samohlásek neznačeny |
 | `albanian` | albánština | 3 | 231 961 | 3 | latinka | mediterranean | Buzuku 1555, Bogdani 1685 — nejstarší dostupné, mimo období; licence TITUS: jen soukromá analýza |
 | `basque` | baskičtina | 3 | 216 624 | 2 | latinka | mediterranean | Etxepare 1545, Leizarraga 1571, Axular 1643 — mimo období |
+| `northitalian` | severoitalské texty (janovština, piemontština, padovština) | 8 | 216 489 | 5 | latinka | apocope, candidates |  |
 | `judeoarabic` | židovská arabština (hebrejským písmem) | 2 | 215 405 | 2 | hebrejské | orient |  |
 | `greekvern` | lidová středověká řečtina | 8 | 211 815 | 2 | řecké | mediterranean | 12.–15. st. |
 | `pali` | páli | 2 | 210 706 | 2 | latinka | exotic | premoderní próza |

@@ -2,11 +2,11 @@
 
 ## Stav k 13. 10. 2026
 
-Manifest popisuje 17 souborů ve 8 skupinách; všechny jsou na disku a všechny jsou v tabulce níže, nic nechybí ani nepřebývá. Skupiny `lombard` a `northitalian` mají další soubory v `MANIFEST_candidates.md` (`lombard_bonvesin_opere_minori.txt` a sedm souborů `northitalian_*`: pět `genovese`, `piedmontese_alione` a `short_verse`).
+Manifest popisuje 16 souborů ve 8 skupinách; všechny jsou na disku a všechny jsou v tabulce níže, nic nechybí ani nepřebývá. Skupiny `lombard` a `northitalian` mají další soubory v `MANIFEST_candidates.md` (`lombard_bonvesin_opere_minori.txt` a sedm souborů `northitalian_*`: pět `genovese`, `piedmontese_alione` a `short_verse`).
 
 | skupina | souborů | slov (`wc -w`) | slov (`\w+`) |
 |---|---|---|---|
-| `northitalian` | 2 | 87 367 | 85 090 |
+| `northitalian` | 1 | 68 730 | 67 674 |
 | `friulian` | 1 | 20 209 | 20 664 |
 | `romansh` | 2 | 101 897 | 103 644 |
 | `lombardapoc` | 2 | 9 825 | 9 695 |
@@ -14,9 +14,9 @@ Manifest popisuje 17 souborů ve 8 skupinách; všechny jsou na disku a všechny
 | `ligurianapoc` | 2 | 59 237 | 59 399 |
 | `piedmontese` | 1 | 5 174 | 5 290 |
 | `sardinian` | 1 | 34 716 | 32 976 |
-| celkem | 17 | 683 594 | 671 535 |
+| celkem | 16 | 664 957 | 654 119 |
 
-Počty slov v tabulkách níže jsou `\w+` tokeny, jak říká úvod, a s dnešními soubory se shodují přesně; `wc -w` dává u osmi souborů o víc než 2 % jiné číslo jen kvůli jinému dělení slov (apostrofy, spojovníky), ne kvůli změně textu, proto je v řádcích souborů nahrazeno nebylo. `northitalian_ricettario_galante_bologna_1500_1520.txt` je stejné vydání (Guerrini 1883, `ricettariogalant00gueruoft`) jako `italianmed_ricettario_galante_sec16.txt` v `MANIFEST_italianmed.md`; počty slov se liší (18 637 a 18 536 podle `wc -w`). Čtou to skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`; berou texty s aspoň 12 000 slovy, z tohoto manifestu jich je 12) a vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`; 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech).
+Počty slov v tabulkách níže jsou `\w+` tokeny, jak říká úvod, a s dnešními soubory se shodují přesně; `wc -w` dává u několika souborů o víc než 2 % jiné číslo jen kvůli jinému dělení slov (apostrofy, spojovníky), ne kvůli změně textu, proto je v řádcích souborů nahrazeno nebylo. Ricettario galante (Guerrini 1883) tu byl do 13. 10. 2026 jako `northitalian_ricettario_galante_bologna_1500_1520.txt`; bylo to druhé zpracování téhož vydání, které je v `MANIFEST_italianmed.md`, a soubor je smazaný. Čtou to skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`; berou texty s aspoň 12 000 slovy, z tohoto manifestu jich je 11) a vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`; 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech).
 
 Period corpora for apocope-oriented northern Italo-Romance / Rhaeto-Romance / Sardinian, Voynich project. Downloaded 2026-09-30. UTF-8, original spelling as in the source edition; editorial apparatus, notes, translations, page numbers removed heuristically (Python). Word = regex \w+ token; 'cons.-final' = share of tokens whose last letter is not a vowel (aeiou + accented), computed on the saved file. Prose is stored as paragraphs (OCR blocks joined, hyphenation repaired), verse one line per line.
 
@@ -24,7 +24,7 @@ Period corpora for apocope-oriented northern Italo-Romance / Rhaeto-Romance / Sa
 
 | prefix | files | words | cons.-final share |
 |---|---|---|---|
-| northitalian | 2 | 85090 | 14.8% |
+| northitalian | 1 | 67674 | 13.6% |
 | friulian | 1 | 20664 | 48.3% |
 | romansh | 2 | 103644 | 67.9% |
 | lombardapoc | 2 | 9695 | 21.4% |
@@ -49,7 +49,6 @@ Period corpora for apocope-oriented northern Italo-Romance / Rhaeto-Romance / Sa
 | lombard_grumello_cronaca_pavese_1467_1529.txt | Lombard-koine (Pavia/Pizzighettone) | Cronaca (Antonio Grumello, pavese) | 1467-1529 | chronicle | prose | https://archive.org/details/cronacadiantoni00grumgoog (ed. G. Müller, Milano 1856) | 133037 | 19.0% | Latinizing Lombard ('Di la prexa', 'lassato', 'hserede'). OCR moderate; footnotes cut by page-position heuristic; alphabetical index removed. Largest single file. |
 | lombard_schivenoglia_cronaca_mantovana_1445_1484.txt | Mantuan (Lombard-Emilian) | Cronaca mantovana (Andrea Schivenoglia) | 1445-1484 | chronicle | prose | https://archive.org/details/raccoltadicroni00mlgoog (Raccolta di cronisti lombardi II, 1857) | 16947 | 23.2% | True dialect spelling ('luij', 'chosij', 'adij', 'milanexi', 'chavaij'); OCR ok but 'ch' often OCRed 'cb'. Editor footnotes removed by position (may lose a few text lines at page bottoms). |
 | lombard_salvioni_statuti_volgari_disciplini.txt | Lombard (Como area codex) | Statuti volgari della confraternita dei Disciplini | 15th c. | confraternity statutes | prose | https://archive.org/details/SalvioniStatutiVolgari (Salvioni 1904) | 3061 | 11.0% | Lombard-koine of Como area, very regular ('zaschaduno', 'uoyamo', 'uole'); u for v. Salvioni 1904 edition. Only the 15th-c. statutes (3k words) kept; editor's linguistic commentary/glossary cut; OCR good. |
-| northitalian_ricettario_galante_bologna_1500_1520.txt | North Italian (Bolognese codex, koine) | Ricettario galante (cosmetic/medical/perfume recipes; ed. O. Guerrini 1883) | c. 1500-1520 | recipes (cosmetics, medicines) | prose | https://archive.org/details/ricettariogalant00gueruoft | 17416 | 19.9% | Northern koine leaning Tuscan ('Et', 'libre', 'nocie'); OCR OK; editor intro, glossary, index excluded; quantity tables OCR-flattened. |
 | ligurianapoc_anonimo_genovese_rime_lagomaggiore.txt | Genoese (Ligurian) | Anonimo Genovese, rime (140 poems, ed. Lagomaggiore in AGI II 1876) | late 13th - early 14th c. | didactic/moral/political verse | verse | https://it.wikisource.org/wiki/Archivio_Glottologico_Italiano,_vol._II,_1876 (subpages; Wikisource, ~75% proofread) | 48316 | 26.2% | Wikisource transcription, original spelling ('chi', 'zo', 'De', 'vem'); line numbers, Latin rubrics, ms. folio refs removed; lacunae dots removed. Consonant-final share includes short function words. Overlaps in theme with existing northitalian_genovese_* files but is distinct text (verse rime). |
 | ligurianapoc_rime_genovesi_parodi.txt | Genoese (Ligurian) | Rime genovesi (ed. E. G. Parodi, AGI 10, 1886-88) | late 13th - early 14th c. | verse | verse | https://it.wikisource.org/wiki/Archivio_Glottologico_Italiano,_vol._10,_1886-88 | 11083 | 26.3% | As above; 9 poems; partly overlaps edition-wise with the Anonimo. |
 | piedmontese_sermoni_subalpini_sec12.txt | Old Piedmontese (Franco-Provençal-tinged) | Sermoni subalpini (sermons/exempla) | 12th c. (EARLY) | sermons | prose | https://it.wikisource.org/wiki/Sermoni_subalpini | 5290 | 51.6% | Latin italic headings/lemmata removed; only ~5k words; language strongly French-like ('les desmes', 'feel Deu'), not Lombard-type apocope. |
