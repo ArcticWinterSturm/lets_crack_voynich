@@ -4,8 +4,9 @@ One line per breaker job, across all machines: what runs, what is done, the gain
 Source of truth is the checkpoint (data/checkpoints/<job>.json: finished phases with their bits, `finished`);
 the status file (data/lamac_status/<job>.txt) only adds the live progress and the host, and is called dead when
 it is older than --stale minutes while the job is not finished. The verdict is computed here with the rules of
-lamac.py: control passes within 0.25 bits of the plain text and gain >= 0.1, and is suspect (⚠) when it
-goes more than 0.1 below the plain text (the keys by state then fit the text, not the language); manuscript gain >= 0.1 and above
+lamac.py: control passes with gain >= 0.1 over its null and at least 15 % of the planted cells given back
+(the bits against the plain text are not used: for languages with a mixed corpus the held-out text is far from
+the model and the breaker goes "below the floor" without cheating); manuscript gain >= 0.1 and above
 twice the spread of the nulls is "nad nulou" (or ANO with a class null), below 0.05 or inside the spread is NE.
 
 Run from the repository root (the files are synced from every machine; the staging ones by lamac_pull.py):
@@ -27,6 +28,7 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 HOST = re.compile(r"@(\S+)")
 PROGRESS = re.compile(r"(kontrola|rukopis) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,]+) tahů/s  zbývá (\S+( min)?)")
 PLAIN = re.compile(r"čistý text ([\d.]+) na znak")
+CELLS = re.compile(r"zasazených políček správně (\d+)%")
 GAUGE = re.compile(r"dno ([\d.]+) ├.*?┤ ([\d.]+) náhodný klíč\s+teď ([\d.]+)\s+nejlepší ([\d.]+)")
 WIDTH = 22
 
@@ -94,7 +96,7 @@ def describe(checkpoint: Path, stale_minutes: int) -> Row:
         row.state = f"{m.group(1)} {m.group(2)}/{m.group(3)} {m.group(4)} {m.group(5)}%, {m.group(7)}" if m else "běží"
     else:
         row.order, row.state = 1, f"ztichlo před {age:.0f} min" if age is not None else "bez stavu"
-    row.gain, row.verdict = judge(row.name, control, manuscript, run_file_plain(row.name))
+    row.gain, row.verdict = judge(row.name, control, manuscript, *run_file_plain(row.name))
     row.gauge = gauge_of(row, text)
     return row
 
@@ -132,24 +134,25 @@ def numbers(done: dict, part: str) -> tuple[float | None, float | None, list[flo
     return single, states, nulls
 
 
-def run_file_plain(name: str) -> float | None:
+def run_file_plain(name: str) -> tuple[float | None, int | None]:
+    """The plain-text bits and the share of planted cells recovered, from the run file."""
     path = DATA / f"lamac_{name}_run.txt"
     if not path.exists():
-        return None
-    found = PLAIN.findall(path.read_text(errors="replace"))
-    return float(found[-1]) if found else None
+        return None, None
+    text = path.read_text(errors="replace")
+    plain = PLAIN.findall(text)
+    cells = CELLS.findall(text)
+    return (float(plain[-1]) if plain else None), (int(cells[-1]) if cells else None)
 
 
-def judge(name: str, control: tuple, manuscript: tuple, plain: float | None) -> tuple[float | None, str]:
+def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cells: int | None) -> tuple[float | None, str]:
     parts = []
     gain = None
     c_single, c_states, c_nulls = control
     if c_states is not None and c_nulls:
         c_gain = sum(c_nulls) / len(c_nulls) - c_states
-        ok = c_gain >= 0.1 and (plain is None or c_states <= plain + 0.25)
-        under = plain is not None and c_states < plain - 0.1
-        mark = "⚠ pod dnem" if under else ("✔" if ok else "✖")
-        parts.append(f"kontrola {mark} ({c_gain:+.2f}{'' if plain is None else f', {c_states:.2f}/{plain:.2f}'})")
+        ok = c_gain >= 0.1 and (cells is None or cells >= 15)
+        parts.append(f"kontrola {'✔' if ok else '✖'} (zisk {c_gain:+.2f}, políček {cells}%)" if cells is not None else f"kontrola {'✔' if ok else '✖'} (zisk {c_gain:+.2f})")
     m_single, m_states, m_nulls = manuscript
     if m_states is not None and m_nulls:
         mean = sum(m_nulls) / len(m_nulls)
