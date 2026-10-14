@@ -1255,6 +1255,28 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Soubory:** `scripts/wheel_programs.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_rank.py`, `data/wheel_programs_run.txt`, FAKTA I120
 
+### Jádro slova jako písmeno nebo slabika (I121)
+
+Otázka (RemoteFox 14. 10.: „buď slabiky nebo písmena“): je posloupnost jader slov (slovo bez rámu začátek × koncovka, `word_parts`) jazyk, kde jedno jádro = jedno písmeno, nebo jedno jádro = slabika 1 až 3 písmen? Lamač `lamac_jadro.py`: klíč jádro → 0 až 1 písmeno (`--unit letter`) nebo 0 až 3 písmena (`--unit syllable`), homofony dovoleny, cena za popis klíče; míra trigramové bity na slovo proudu písmen (řádky celé); nula = jádra zpřeházená přes celý text (tytéž četnosti, bez pořadí), 3 tahy; kontrola = text jazyka napsaný jedno písmeno (slabika) na slovo s jádry přidělenými podle četností, lamač musí získat 0,10 nad nulou.
+
+**Výsledek:** ne. Kontrola prošla ve všech devíti bězích (zisk nad nulou +0,20 až +0,62), rukopis dává +0,00 až +0,05 bitu, v rozpětí nul (0,002 až 0,012) nebo těsně nad ním, pod prahem 0,10; podíl slov rozluštěného textu ve slovníku jazyka 3 až 16 % (kontrola 3 až 42 %).
+
+| jednotka | jazyk | kontrola: zisk | rukopis: jádro / nula / zisk | slovník |
+|---|---|---|---|---|
+| písmeno | ofr | +0,27 | 3,587 / 3,599 / +0,01 | 0,03 |
+| písmeno | latina | +0,55 | 3,800 / 3,811 / +0,01 | 0,08 |
+| písmeno | mhg | +0,62 | 3,664 / 3,690 / +0,03 | 0,11 |
+| písmeno | stará čeština | +0,30 | 3,516 / 3,564 / +0,05 | 0,16 |
+| slabika | ofr | +0,38 | 3,594 / 3,596 / +0,00 | 0,03 |
+| slabika | latina | +0,37 | 3,796 / 3,813 / +0,02 | 0,07 |
+| slabika | italština | +0,37 | 3,862 / 3,859 / −0,00 | 0,04 |
+| slabika | stará čeština | +0,20 | 3,527 / 3,561 / +0,03 | 0,15 |
+| slabika | mhg | +0,41 | 3,662 / 3,690 / +0,03 | 0,11 |
+
+**Meze:** devět z dvaceti běhů (zbylých šest jazyků pro písmeno i slabiku doběhne, zápis se doplní); nula drží jen četnosti jader, ne stránku ani šev; jádro vzaté podle `word_parts` (volné tvary sloučené).
+
+**Soubory:** `scripts/lamac_jadro.py`, `data/lamac_jadro_<unit>_<jazyk>_run.txt`, `data/checkpoints/zpracovano/jadro_*.json`, `docs/FAKTA.md` I121.
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

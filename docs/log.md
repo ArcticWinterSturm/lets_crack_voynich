@@ -59,6 +59,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - kolo řada → řada, zbylých sedm: naproti krok 0 ofr kontrola 43 z 62 (prošla), rukopis 3,06 / 3,80 / 3,93, +0,13; naproti hledaný ofr 27 z 62 (ne), 3,87 / 3,78, −0,09; posun hledaný ofr 15 z 62 (ne), +0,06; posun hledaný latin 17 z 62 (ne), −0,10; posun krok 0 `s` latin 10 z 62 (ne), −0,02; naproti krok 0 latin 14 z 62 (ne), −0,03; naproti hledaný latin 15 z 62 (ne), +0,07
 - žánrové kontroly (`--control-text`): herbář pod modelem latiny bez něj zisk +0,24, receptář pod italianmed +0,33, obě prošly
 
+### 14. 10. 22:45 · Jádro slova jako písmeno nebo slabika (`lamac_jadro.py`; voynich-bf)
+- písmeno (kontrola / rukopis zisk nad nulou): ofr +0,266 / +0,012, latin +0,552 / +0,011, mhg +0,619 / +0,026, oldczech +0,303 / +0,048; rozpětí nul 0,006 až 0,011
+- slabika: ofr +0,383 / +0,001, latin +0,373 / +0,017, italianmed +0,369 / −0,003, oldczech +0,199 / +0,034, mhg +0,414 / +0,028; rozpětí nul 0,002 až 0,012
+- slovník rozluštěného rukopisu 0,03 až 0,16 (kontroly 0,03 až 0,42)
+- → závěr: jádro není písmeno ani slabika (I121); zbylých 6 jazyků doběhne
+
 ### 14. 10. 00:40 · Lamač jednotek: kontrola zapíná falešná sloučení (`lamac_jednotky.py`; voynich-fa)
 - smoke test 40 řádků, 16 kroků po 4 000 tazích: glyfy samy 3,115, s jednotkami 2,580 (čistý text 3,02), zpřeházený text získá 0,298, zisk +0,237; zasazené skupiny zapnuté 1 z 8, písmen správně 16 %
 - cesta sem: bity na glyf se dají ošidit sloučením → ∅ (opraveno váhou zahození podle délky), bity na symbol jsou ploché (pravá skupina ušetří 1,2 bitu na 1 800 pozic), teplý start klíče `allowed` odmítal (opraveno: přenesená políčka přímo); zbývá, že sloučení dvou písmen do jednoho symbolu zkrátí výstup a trigram to odmění stejně jako pravou skupinu
