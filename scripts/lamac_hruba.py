@@ -8,10 +8,10 @@ Per program  the pieces of the table (all turns); the text (6 pages, hands 2 and
              one key item -> 0 or 1 letter; the turn per page (offset), per line (offset + line order), or
              nothing when the program never crosses the seam. Skipped when fewer than --min-cover of the text's
              pieces are pieces of the table.
-Score        bits per piece (kolo.WheelJob), --moves annealing moves, against ONE null: with the turn, the table
-             with an independent permutation of the start items at every turn; without it, the pieces regrouped
-             at random into items of the same group sizes (a single relabeling the free key absorbs, so it is no
-             null). Gain = null - program. Written as one line per program to the run
+Score        bits per piece (kolo.WheelJob), --moves annealing moves, against ONE null: the same program on the
+             wheel with the texts of every ring shuffled among its arcs (the null of the theory breaker; a mere
+             relabeling of items the key absorbs, a relabeling per turn is freer than the program). The null's
+             pieces differ from the program's, so the null cuts the text its own way. Gain = null - program. Written as one line per program to the run
              file; lamac_hruba_rank.py sorts the shards. The winners then get the full run with the control
              through lamac_teorie-like settings.
 
@@ -158,28 +158,18 @@ class ProgramDevice:
         self.cache: dict = {}
 
     def shuffled(self, rng: random.Random) -> ProgramDevice:
-        """The null. A program whose table changes with the turn: an independent permutation of the start items at
-        every turn (the key, one table over items, can absorb one relabeling, not seventeen). A program without the
-        turn: the pieces regrouped at random into items of the same group sizes (the key absorbs any relabeling of
-        items, so only the grouping of pieces under one item can carry anything)."""
-        other = ProgramDevice.__new__(ProgramDevice)
-        other.__dict__.update(self.__dict__)
-        if self.turn_matters:
-            tables = []
-            for d in self.by_turn:
-                perm = list(range(self.n_items))
-                rng.shuffle(perm)
-                tables.append({p: perm[i] for p, i in d.items()})
-            other.by_turn = tables
-        else:
-            d = self.by_turn[0]
-            pieces = list(d)
-            items = [d[p] for p in pieces]
-            rng.shuffle(items)
-            regrouped = dict(zip(pieces, items))
-            other.by_turn = [regrouped for _ in self.by_turn]
-        other.cache = {}
-        return other
+        """The null: the same program run on the wheel with the texts of every ring shuffled among that ring's arcs
+        (the geometry and the program stay, what stands where does not), as the theory breaker's null. A mere
+        relabeling of items the free key absorbs; an independent relabeling per turn gives the turn scan more
+        freedom than the program has (measured 14 Oct: the null then beat every program by half a bit)."""
+        rings = {}
+        for r, items in self.wheel.rings.items():
+            texts = [t for t, _, _ in items]
+            rng.shuffle(texts)
+            rings[r] = [(t, s, e) for t, (_, s, e) in zip(texts, items)]
+        wheel = wp.Wheel(rings)
+        key = tuple(tuple(p for _, p in row) for row in wheel.table(self.program))
+        return ProgramDevice(wheel, self.program, key)
 
     def cut(self, word: str) -> list[str]:
         glyphs = GLYPHS.findall(word)
