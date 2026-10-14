@@ -113,3 +113,51 @@ def test_rank_histogram_and_verdicts():
 def test_only_breaker_families_are_jobs():
     assert prehled.is_job_name("teorie_o2_v13_page_s6_ofr") and prehled.is_job_name("hruba_0of4_latin") and prehled.is_job_name("states64_ofr_kontrola")
     assert not prehled.is_job_name("c") and not prehled.is_job_name("smoke_x")
+
+
+def test_shard_label_and_current_program():
+    assert prehled.shard_label("sito_36of120_ofr_c23-12") == "síto řezy 2/3 + 1/2, střípek 37/120"
+    assert prehled.shard_label("hruba_2of4_latin_v2") == "hrubá síla latina, střípek 3/4 (v2)"
+    assert prehled.current_program(Row("sito_0of12_ofr_c23", phase_text="sito 381/9321 · k2 above facing sign")) == "k2 above facing sign"
+    assert prehled.current_program(Row("sito_0of12_ofr_c23", phase_text="běží, stav ještě nepíše")) == ""
+
+
+def test_program_words():
+    assert prehled.program_words("k4 opposite opposite sign") == "písmeno najdi na kruhu 4 → naproti → naproti → opiš značku"
+    assert prehled.program_words("k2 below half1 + twin next whole") == "písmeno najdi na kruhu 2 → dovnitř → opiš první půlku a k tomu přidej: od téhož písmene → na stejný text jiného kruhu → o položku dál → opiš celou položku"
+
+
+def test_sieve_null_that_failed_or_found_no_word_is_not_ranked():
+    assert prehled.null_failed({"null_inside": 0, "null_known_share": 0.0})
+    assert not prehled.null_failed({"null_inside": 3, "null_known_share": 0.0})
+    assert prehled.null_wordless({"null_inside": 3, "null_known_share": 0.0})
+    good = {"program": "k2 below sign", "inside": 10, "null_inside": 3, "gain": 7, "known_share": 0.25, "null_known_share": 0.18, "frames_ratio": 0.9, "cover": 0.8}
+    wordless = {"program": "k4 above sign", "inside": 8, "null_inside": 2, "gain": 6, "known_share": 0.40, "null_known_share": 0.0, "frames_ratio": 0.9, "cover": 0.8}
+    failed = {"program": "k1 next whole", "inside": 30, "null_inside": 0, "gain": 30, "known_share": 0.30, "null_known_share": 0.0, "frames_ratio": 0.9, "cover": 0.8}
+    rows = [Row("sito_0of12_ofr_c23", host="vps", order=0, records=[good, wordless, failed])]
+    text = "\n".join(prehled.sieve_lines(rows, 300, top=5))
+    assert "nula selhala u 1" in text
+    assert "nejlepší zisk +7 měr (10/36 proti 3): k2 below sign" in text
+    assert "slova knihy nejvíc nad nulou +7.0 b. (25.0% proti 18.0%): k2 below sign" in text
+    assert "nula bez slov knihy u 1" in text
+    assert "k4 above sign" not in text.split("nejlepších podle")[1]
+
+
+def test_host_header_counts_families_and_waiting_line_groups(monkeypatch):
+    rows = [Row("sito_1of120_ofr_c23", host="t14", order=0), Row("sito_2of120_ofr_c23", host="t14", order=0), Row("teorie_o2_v1_page_ofr", host="t14", order=0), Row("jadro_letter_me", host="t14", order=3), Row("hruba_0of4_latin", host="rfoxstaging", order=3)]
+    assert prehled.host_header(rows, "t14") == "── t14 ──  běží 3: síto 2, teorie 1"
+    monkeypatch.setattr(prehled, "queue_waiting", lambda: 190)
+    assert prehled.waiting_lines(rows) == ["── ve frontě čeká 190 úloh: hrubá síla 1, jádra 1, nových bez checkpointu 188 ──"]
+    monkeypatch.setattr(prehled, "queue_waiting", lambda: None)
+    assert prehled.waiting_lines([]) == []
+
+
+def test_job_lines_put_shards_under_their_machine_and_finished_apart(monkeypatch):
+    monkeypatch.setattr(prehled, "queue_waiting", lambda: 0)
+    shard = Row("sito_5of120_ofr_c23", host="vps", order=0, phase_text="sito 100/932 · k2 above sign", pct=11.0, elapsed=5.0, left=40.0)
+    done = Row("jadro_letter_ofr", host="rpi5", order=2, verdict="KONTROLA prošla: x  VOYNICH: tahle šifra to není")
+    lines = prehled.job_lines([shard, done], 230)
+    assert lines[0] == "── vps ──  běží 1: síto 1"
+    assert lines[1].startswith("  síto řezy 2/3, střípek 6/120") and "teď: k2 above sign = písmeno najdi na kruhu 2 → ven → opiš značku" in lines[1]
+    assert lines[2] == "── hotovo, čeká na zápis: 1 ──"
+    assert "jádro slova → písmeno, stará francouzština" in lines[3] and "○○○○" in lines[3]

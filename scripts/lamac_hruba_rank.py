@@ -23,6 +23,7 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lamac_prehled import bar  # noqa: E402
 from lamac_prehled import balls  # noqa: E402
+from lamac_prehled import program_words  # noqa: E402
 from lamac_prehled import LANGUAGE_NAMES  # noqa: E402
 from lamac_prehled import checkpoint_states  # noqa: E402
 
@@ -57,25 +58,6 @@ def main() -> None:
         for r in records[: args.top]:
             print(f"   {balls(LEVELS[verdict(r)])}  {program_words(r['program'])}   [{r['program']}]")
             print(f"         {LANGUAGE_NAMES.get(r['lang'], r['lang'])}: kolo umí napsat {r['cover']:.0%} kusů textu · s kolem {r['program_bits']:.2f} bitu, bez kola {r['single']:.2f}, zpřeházené kolo {r['null']:.2f} · ve slovech jazyka {r['lexicon']:.0%} textu")
-
-
-MOVE_WORDS = {"below": "dovnitř", "above": "ven", "opposite": "naproti", "quarter": "o čtvrtinu dál", "facing": "zrcadlově ve čtvrtině", "next": "o položku dál", "prev": "o položku zpět", "twin": "na stejný text jiného kruhu", "·": "zůstaň"}
-EMIT_WORDS = {"whole": "opiš celou položku", "half1": "opiš první půlku", "half2": "opiš druhou půlku", "sign": "opiš značku", "first2": "opiš první 2 glyfy", "first3": "opiš první 3 glyfy", "last2": "opiš poslední 2 glyfy", "last3": "opiš poslední 3 glyfy", "proj_above": "opiš, co leží nad tím na vnějším kruhu", "proj_below": "opiš, co leží pod tím na vnitřním kruhu"}
-
-
-def program_words(code: str) -> str:
-    """`k4 opposite opposite sign` -> `písmeno najdi na kruhu 4 → naproti → naproti → opiš značku`."""
-    branches = []
-    joiner = " | " if " | " in code else " + "
-    for branch in code.split(joiner):
-        tokens = branch.split()
-        if tokens[0].startswith("k"):
-            head, tokens = f"písmeno najdi na kruhu {tokens[0][1:]}", tokens[1:]
-        else:
-            head = "od téhož písmene"
-        moves = [MOVE_WORDS.get(t, t) for t in tokens[:-1] if t != "·"]
-        branches.append(" → ".join([head, *moves, EMIT_WORDS.get(tokens[-1], tokens[-1])]))
-    return (" a k tomu přidej: " if joiner == " + " else ", a když tam nic není: ").join(branches)
 
 
 def read_shards(lang: str | None) -> list[dict]:

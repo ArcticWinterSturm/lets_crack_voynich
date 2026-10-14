@@ -1,9 +1,12 @@
 """
-The watch screen of the breakers across all machines: what runs, in Czech words, with a progress bar of the phase
-and of the whole job, the time run and the time left, and one line of "naděje" (hope): does this job say
-anything about the Voynich text yet. Finished jobs take one line each with their verdict; a machine whose jobs
-all went quiet is one line ("vypadl"); the shards of the brute force are one line per language. The old table
-(jazykovost in percent, states, nulls, gain, lexicon, key given back, chance) is kept under --tabulka.
+The watch screen of the breakers across all machines. Under every machine what runs there right now: a job in
+Czech words with a progress bar, the time run and the time left and one line of "naděje" (hope: does this job
+say anything about the Voynich text yet); a shard of the sieve or of the brute force on one line with the
+program it is on, in words. Then the finished jobs waiting for their write-up, the queue in one line by family,
+and below the results by family, each opened by the sentence of what it computes: the brute force per language,
+the sieve per cuts with the best programs over their null (a program whose null failed or found no book word is
+counted, never ranked). A machine whose jobs all went quiet is one line ("vypadl"). The old table (jazykovost
+in percent, states, nulls, gain, lexicon, key given back, chance) is kept under --tabulka.
 
 Source of truth is the checkpoint (data/checkpoints/<job>.json: finished phases with their bits and seconds,
 `finished`); the status file (data/lamac_status/<job>.txt) adds the live progress and the host, and is called
@@ -69,6 +72,67 @@ LANGUAGE_NAMES = {
     "castilian": "kastilština",
     "occitan": "okcitánština",
 }
+MOVE_WORDS = {"below": "dovnitř", "above": "ven", "opposite": "naproti", "quarter": "o čtvrtinu dál", "facing": "zrcadlově ve čtvrtině", "next": "o položku dál", "prev": "o položku zpět", "twin": "na stejný text jiného kruhu", "·": "zůstaň"}
+EMIT_WORDS = {"whole": "opiš celou položku", "half1": "opiš první půlku", "half2": "opiš druhou půlku", "sign": "opiš značku", "first2": "opiš první 2 glyfy", "first3": "opiš první 3 glyfy", "last2": "opiš poslední 2 glyfy", "last3": "opiš poslední 3 glyfy", "proj_above": "opiš, co leží nad tím na vnějším kruhu", "proj_below": "opiš, co leží pod tím na vnitřním kruhu"}
+FAMILY_WORDS = (("sito_", "síto"), ("hruba_", "hrubá síla"), ("jadro_", "jádra"), ("teorie_", "teorie"), ("kolo_", "kolo"), ("prstenec", "dvojník"), ("slovo_", "slovo"), ("jednotky_", "jednotky"))
+SIEVE_SENTENCE = "francouzštinu zašifruj programem kola a změř: druhy koncovek a rámů proti rukopisu (víc než 2× = ven), 36 měr v rozpětí podoby B, podíl slov knihy; nula = totéž se zamíchanými prstenci; platí jen odstup od nuly"
+BRUTE_SENTENCE = "pro každý program kola žíhej klíč na rukopisu; zisk = bity nad zamíchanou nulou, a musí číst líp než jeden klíč bez kola"
+
+
+def program_words(code: str) -> str:
+    """`k4 opposite opposite sign` -> `písmeno najdi na kruhu 4 → naproti → naproti → opiš značku`."""
+    branches = []
+    joiner = " | " if " | " in code else " + "
+    for branch in code.split(joiner):
+        tokens = branch.split()
+        if tokens[0].startswith("k"):
+            head, tokens = f"písmeno najdi na kruhu {tokens[0][1:]}", tokens[1:]
+        else:
+            head = "od téhož písmene"
+        moves = [MOVE_WORDS.get(t, t) for t in tokens[:-1] if t != "·"]
+        branches.append(" → ".join([head, *moves, EMIT_WORDS.get(tokens[-1], tokens[-1])]))
+    return (" a k tomu přidej: " if joiner == " + " else ", a když tam nic není: ").join(branches)
+
+
+def family_word(name: str) -> str:
+    for prefix, word in FAMILY_WORDS:
+        if name.startswith(prefix):
+            return word
+    return "jiné"
+
+
+def is_shard(name: str) -> bool:
+    return name.startswith(("hruba_", "sito_"))
+
+
+def shard_label(name: str) -> str:
+    """`síto řezy 2/3 + 1/2, střípek 37/120` or `hrubá síla latina, střípek 3/4 (v2)`."""
+    m = re.match(r"sito_(\d+)of(\d+)_[a-z]+_c([\d-]+)", name)
+    if m:
+        cuts = m.group(3).replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
+        return f"síto řezy {cuts}, střípek {int(m.group(1)) + 1}/{m.group(2)}"
+    m = re.match(r"hruba_(\d+)of(\d+)_([a-z]+)(?:_(\w+))?$", name)
+    if m:
+        return f"hrubá síla {LANGUAGE_NAMES.get(m.group(3), m.group(3))}, střípek {int(m.group(1)) + 1}/{m.group(2)}" + (f" ({m.group(4)})" if m.group(4) else "")
+    return name
+
+
+def current_program(r: Row) -> str:
+    """The program code a shard is on right now, from its status line (`sito 381/9321 · k1 below sign`)."""
+    m = re.match(r"(?:sito|hruba) \d+/\d+ · (.+)$", r.phase_text)
+    return m.group(1).strip() if m else ""
+
+
+def null_failed(rec: dict) -> bool:
+    """The sieve's null (the shuffled wheel) gave no text or no measures: the record has 0 measures and 0 % book
+    words for the null, so its gain would be against nothing. Such a program is counted, not ranked."""
+    return rec.get("null_inside", 0) == 0 and rec.get("null_known_share", 0.0) == 0.0
+
+
+def null_wordless(rec: dict) -> bool:
+    """The null measured, but not one of its words is in the book: the book-word margin is then against nothing
+    and the program stays out of the book-word ranking (the calibration null had 17 to 20 %)."""
+    return rec.get("null_known_share", 0.0) == 0.0
 
 
 def main() -> None:
@@ -89,7 +153,7 @@ def main() -> None:
     if width >= 200:
         print_columns(rows, width, height)
     else:
-        print_overview(rows)
+        print_overview(rows, width)
 
 
 def load_rows(stale_minutes: int) -> list[Row]:
@@ -135,46 +199,10 @@ def checkpoint_states(skip: set[str]) -> dict[str, dict | None]:
     return states
 
 
-def print_overview(rows: list[Row]) -> None:
-    jobs = [r for r in rows if not r.name.startswith("hruba_")]
-    dead = dead_hosts(rows)
-    alive = [r for r in jobs if r.host not in dead]
-    counts = f"běží {sum(r.order == 0 for r in alive)} · hotovo {sum(r.order == 2 for r in alive)} · ve frontě {sum(r.order == 3 for r in alive)} · ztichlo {sum(r.order == 1 for r in alive)}"
-    print(f"{time.strftime('%H:%M:%S')}  {counts}   (naděje: ○○○○ žádná · ●○○○ nejasná · ●●○○ malá · ●●●○ je · ●●●● velká · ···· ještě neví)")
-    q = queue_counts()
-    if q:
-        print(f"   fronta: čeká {q['ceka']} · běží {q['bezi']} · hotových k zápisu {q['vysledky']} · DLQ {q['dlq']}" + ("   ← spadlé úlohy čekají na opravu" if q["dlq"] else ""))
-    for line in machine_lines():
-        print(line)
-    for host, host_rows in dead.items():
-        last = max(r.age for r in host_rows if r.age is not None)
-        print(f"{host} vypadl: {len(host_rows)} úloh stojí, poslední stav před {span(last)}")
-
-    host = None
-    for r in alive:
-        if r.host != host:
-            host = r.host
-            running = sum(1 for x in alive if x.host == host and x.order == 0)
-            print(f"\n── {host} ──  běží {running}")
-        if r.order == 0:
-            print_running(r)
-        elif r.order == 3:
-            print(f"{human_name(r.name)}   ({r.name})\n   ve frontě, čeká na stroj (checkpoint uložen)")
-        elif r.order == 1:
-            print(f"{human_name(r.name)}   ({r.name})\n   ztichlo před {span(r.age)}, poslední stav: {r.phase_text or '?'}")
-        else:
-            marks, text = hope(r)
-            print(f"{human_name(r.name)}   ({r.name})\n   hotovo · naděje {marks}  {text}")
-
-    waiting = queue_waiting()
-    if waiting:
-        print(f"\n── ve frontě čeká na volný stroj: {waiting} úloh ──  (scripts/lamac_api.py add … přidá další)")
-
-    shards = [r for r in rows if r.name.startswith("hruba_")] + put_aside_shards()
-    if shards:
-        print("\n── hrubá síla přes programy kola ──  (podrobně: scripts/lamac_hruba_rank.py)")
-        for line in brute_force_lines(shards, dead):
-            print(line)
+def print_overview(rows: list[Row], width: int) -> None:
+    """Narrow screen: the header, every running job under its machine, the results below, all cut to the width."""
+    for line in header_lines(rows) + job_blocks(rows, width) + [""] + result_lines(rows, width, rich=True):
+        print(line[:width])
 
 
 def screen_size() -> tuple[int, int]:
@@ -226,39 +254,67 @@ def print_columns(rows: list[Row], width: int, height: int) -> None:
 
 
 def job_blocks(rows: list[Row], width: int) -> list[str]:
-    """The full form: three lines a running job (name, bar with times, hope), one line a finished or quiet one."""
+    """The full form: under every machine what runs there right now, three lines a job (name, bar with times,
+    hope) and one line a shard (what program it is on); a quiet job one line. Then the finished jobs waiting
+    for their write-up, and the queue in one line."""
     dead = dead_hosts(rows)
-    alive = [r for r in rows if r.host not in dead and not r.name.startswith(("hruba_", "sito_"))]
+    alive = [r for r in rows if r.host not in dead and r.order in (0, 1)]
     bar_w = max(28, min(80, width - 100))
     lines, host = [], None
     for r in alive:
         if r.host != host:
             host = r.host
-            lines.append(host_header(rows, alive, host))
-        marks, text = hope(r)
-        if r.order == 0:
+            lines.append(host_header(alive, host))
+        if is_shard(r.name) and r.order == 0:
+            lines.append(shard_line(r, 24, width))
+        elif r.order == 0:
+            marks, text = hope(r)
             whole = whole_job_left(r)
             times = f"běží {span(r.elapsed)} · zbývá {span(r.left)}" + (f" · celá úloha ~ {span(whole)}" if whole is not None and whole != r.left else "")
             lines.append(f"{human_name(r.name)}   ({r.name})")
             lines.append(f"   {r.phase_text[:34]:<34} {bar(r.pct, bar_w)} {r.pct:>3.0f} %   {times}")
             lines.append(f"   naděje {marks}  {text}")
-        elif r.order == 3:
-            lines.append(f"{human_name(r.name)}   ({r.name})  ·  ve frontě, čeká na stroj (checkpoint uložen)")
-        elif r.order == 1:
-            lines.append(f"{human_name(r.name)}   ({r.name})  ·  ztichlo před {span(r.age)}, poslední stav: {r.phase_text or '?'}")
         else:
-            lines.append(f"{human_name(r.name)}   ({r.name})  ·  hotovo · naděje {marks}  {text}")
-    waiting = queue_waiting()
-    if waiting:
-        lines.append(f"── ve frontě čeká {waiting} úloh ──")
+            lines.append(f"  {human_name(r.name)}   ({r.name})  ·  ztichlo před {span(r.age)}, poslední stav: {r.phase_text or '?'}")
+    return lines + finished_lines(rows, width) + waiting_lines(rows)
+
+
+def finished_lines(rows: list[Row], width: int) -> list[str]:
+    """Jobs that ended and wait for their verdict to be read and written up; shards are in the results instead."""
+    done = [r for r in rows if r.order == 2 and not is_shard(r.name)]
+    if not done:
+        return []
+    lines = [f"── hotovo, čeká na zápis: {len(done)} ──"]
+    for r in done:
+        marks, text = hope(r)
+        lines.append(f"  {human_name(r.name)}   ({r.name})  ·  naděje {marks}  {text}"[:width])
     return lines
 
 
+def waiting_lines(rows: list[Row]) -> list[str]:
+    """One line: how many jobs wait for a machine, by family for those with a checkpoint, the rest new."""
+    waiting = [r for r in rows if r.order == 3]
+    total = queue_waiting()
+    if not waiting and not total:
+        return []
+    by_family = Counter(family_word(r.name) for r in waiting)
+    parts = [f"{family} {n}" for family, n in sorted(by_family.items(), key=lambda kv: (-kv[1], kv[0]))]
+    if total is not None and total > len(waiting):
+        parts.append(f"nových bez checkpointu {total - len(waiting)}")
+    return [f"── ve frontě čeká {total if total is not None else len(waiting)} úloh: {', '.join(parts)} ──"]
+
+
+def shard_line(r: Row, bar_w: int, width: int) -> str:
+    """`síto řezy 2/3, střípek 37/120 ████░░ 49 %  12m / zbývá 48m  teď: k2 above facing sign = písmeno najdi …`"""
+    code = current_program(r)
+    now = f"  teď: {code} = {program_words(code)}" if code else (f"  {r.phase_text}" if r.phase_text else "")
+    return f"  {shard_label(r.name):<38} {bar(r.pct, bar_w)} {r.pct:3.0f} %  {short(r.elapsed):>6} / zbývá {short(r.left):>6}{now}"[:width]
+
+
 def header_lines(rows: list[Row]) -> list[str]:
-    jobs = [r for r in rows if not r.name.startswith(("hruba_", "sito_"))]
     dead = dead_hosts(rows)
-    alive = [r for r in jobs if r.host not in dead]
-    lines = [f"{time.strftime('%H:%M:%S')}  běží {sum(r.order == 0 for r in alive)} · hotovo {sum(r.order == 2 for r in alive)} · ve frontě {sum(r.order == 3 for r in alive)} · ztichlo {sum(r.order == 1 for r in alive)}   naděje: ○○○○ žádná · ●●●● velká · ···· neví"]
+    alive = [r for r in rows if r.host not in dead]
+    lines = [f"{time.strftime('%H:%M:%S')}  běží {sum(r.order == 0 for r in alive)} · hotovo k zápisu {sum(r.order == 2 for r in alive if not is_shard(r.name))} · ztichlo {sum(r.order == 1 for r in alive)}   naděje: ○○○○ žádná · ●●●● velká · ···· neví"]
     q = queue_counts()
     if q:
         lines.append(f"   fronta: čeká {q['ceka']} · běží {q['bezi']} · hotových k zápisu {q['vysledky']} · DLQ {q['dlq']}" + ("   ← spadlé čekají na opravu" if q["dlq"] else ""))
@@ -268,12 +324,12 @@ def header_lines(rows: list[Row]) -> list[str]:
     return lines
 
 
-def host_header(rows: list[Row], alive: list[Row], host: str) -> str:
-    """`── vps ──  běží 4 + 3 střípky (síto 3)`: the jobs listed here plus the shards shown in the results below."""
-    shards = [r for r in rows if r.host == host and r.order == 0 and r.name.startswith(("hruba_", "sito_"))]
-    kinds = ", ".join(f"{kind} {n}" for kind, n in (("síto", sum(r.name.startswith("sito_") for r in shards)), ("hrubá síla", sum(r.name.startswith("hruba_") for r in shards))) if n)
-    extra = f" + {len(shards)} střípků ({kinds})" if shards else ""
-    return f"── {host} ──  běží {sum(1 for x in alive if x.host == host and x.order == 0)}{extra}"
+def host_header(alive: list[Row], host: str) -> str:
+    """`── t14 ──  běží 13: síto 12, teorie 1`."""
+    running = [r for r in alive if r.host == host and r.order == 0]
+    by_family = Counter(family_word(r.name) for r in running)
+    kinds = ", ".join(f"{family} {n}" for family, n in sorted(by_family.items(), key=lambda kv: (-kv[1], kv[0])))
+    return f"── {host} ──  běží {len(running)}" + (f": {kinds}" if kinds else "")
 
 
 def job_lines(rows: list[Row], width: int) -> list[str]:
@@ -282,86 +338,77 @@ def job_lines(rows: list[Row], width: int) -> list[str]:
     name_w = min(80, max(40, width - bar_w - 56 - 44))
     hope_w = max(30, width - name_w - bar_w - 56)
     dead = dead_hosts(rows)
-    alive = [r for r in rows if r.host not in dead and not r.name.startswith(("hruba_", "sito_"))]
+    alive = [r for r in rows if r.host not in dead and r.order in (0, 1)]
     lines, host = [], None
     for r in alive:
         if r.host != host:
             host = r.host
-            lines.append(host_header(rows, alive, host))
+            lines.append(host_header(alive, host))
         name = human_name(r.name)
-        marks, text = hope(r)
-        if r.order == 0:
+        if is_shard(r.name) and r.order == 0:
+            lines.append(shard_line(r, bar_w, width))
+        elif r.order == 0:
+            marks, text = hope(r)
             whole = whole_job_left(r)
             times = f"{short(r.elapsed):>6} / zbývá {short(r.left):>6}" + (f" / celá ~{short(whole):>6}" if whole is not None and whole != r.left else " " * 14)
             lines.append(f"  {name[:name_w]:<{name_w}} {bar(r.pct, bar_w)} {r.pct:3.0f} %  {times}  {marks} {text[:hope_w]}")
-        elif r.order == 3:
-            lines.append(f"  {name[:name_w]:<{name_w}} ve frontě, čeká na stroj (checkpoint uložen)")
-        elif r.order == 1:
-            lines.append(f"  {name[:name_w]:<{name_w}} ztichlo před {span(r.age)}, poslední stav: {r.phase_text or '?'}")
         else:
-            lines.append(f"  {name[:name_w]:<{name_w}} hotovo  {marks} {text[:hope_w + 40]}")
-    waiting = queue_waiting()
-    if waiting:
-        lines.append(f"── ve frontě čeká {waiting} úloh ──")
-    return lines
+            lines.append(f"  {name[:name_w]:<{name_w}} ztichlo před {span(r.age)}, poslední stav: {r.phase_text or '?'}")
+    return lines + finished_lines(rows, width) + waiting_lines(rows)
 
 
 def result_lines(rows: list[Row], width: int, rich: bool = False) -> list[str]:
-    lines = ["── hrubá síla přes programy kola ──"]
+    """What the shards found so far, by family, each family opened by the sentence of what it computes."""
+    lines = [f"── hrubá síla přes programy kola ──  {BRUTE_SENTENCE}"[:width]]
     shards = [r for r in rows if r.name.startswith("hruba_")] + put_aside_shards()
     dead = dead_hosts(rows)
     for line in brute_force_lines(shards, dead, with_shards=rich, width=width):
         lines += [part[:width] for part in line.split("\n")]
     lines.append("")
-    lines.append("── síto programů kola (šifruj a změř) ──")
-    lines += sieve_lines([r for r in rows if r.name.startswith("sito_")], width, top=8 if rich else 0)
+    lines.append(f"── síto programů kola ──  {SIEVE_SENTENCE}"[:width])
+    lines += sieve_lines([r for r in rows if r.name.startswith("sito_")], width, top=5 if rich else 0)
     return lines
 
 
 def sieve_lines(rows: list[Row], width: int, top: int = 0) -> list[str]:
-    """Per cut layout: the shards' bar, programs sieved, how many beat their null, the best program by gain over
-    the null and by the share of book words over the null's."""
+    """Per cut: the bar over all programs, how many are sieved, measured and without a null, where the shards
+    run; then how many programs beat their null, the best by gain and by book words, and the top programs in
+    words. A program whose null failed (null_failed) is counted and never ranked."""
     by_cuts: dict[str, list[Row]] = {}
     for r in rows:
         m = re.search(r"_c([\d-]+)$", r.name)
         by_cuts.setdefault(m.group(1) if m else "?", []).append(r)
     lines = []
     for cuts, rs in sorted(by_cuts.items()):
-        total = int(re.search(r"of(\d+)_", rs[0].name).group(1))
-        done = [r for r in rs if r.order == 2]
         records = [rec for r in rs for rec in r.records]
         measured = [rec for rec in records if "inside" in rec]
-        progress = sum(len(r.records) for r in rs) / (PROGRAMS_TOTAL or 1)
+        ranked = [rec for rec in measured if not null_failed(rec)]
+        progress = len(records) / (PROGRAMS_TOTAL or 1)
         label = cuts.replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
         running_hosts = Counter(r.host for r in rs if r.order == 0)
-        where = " · běží " + ", ".join(f"{h} {n}" for h, n in sorted(running_hosts.items())) if running_hosts else ""
-        lines.append(f"   řezy {label:<11} {bar(100 * progress, 20)} {100 * progress:3.0f} %  střípků hotovo {len(done)}/{total} · programů {len(records):,} · s mírami {len(measured):,}".replace(",", " ") + where)
+        where = " · běží " + ", ".join(f"{h} {n}" for h, n in sorted(running_hosts.items())) if running_hosts else " · neběží"
+        lines.append(f"   řezy {label:<11} {bar(100 * progress, 20)} {100 * progress:3.0f} %  programů {len(records):,} z {PROGRAMS_TOTAL:,} · s mírami {len(measured):,} · nula selhala u {len(measured) - len(ranked):,}".replace(",", " ") + where)
+        if not ranked:
+            lines.append("      zatím nic s platnou nulou")
+            continue
+        over = sum(1 for rec in ranked if rec["gain"] > 0)
+        best_gain = max(ranked, key=lambda rec: (rec["gain"], rec["known_share"] - rec["null_known_share"]))
+        lines.append(f"      nad nulou {over} z {len(ranked)} · nejlepší zisk {best_gain['gain']:+d} měr ({best_gain['inside']}/36 proti {best_gain['null_inside']}): {best_gain['program']}"[:width])
+        worded = [rec for rec in ranked if not null_wordless(rec)]
+        if not worded:
+            lines.append(f"      slova knihy: nula bez slov knihy u všech {len(ranked)}, odstup se nedá měřit")
+            continue
+        best_known = max(worded, key=lambda rec: (rec["known_share"] - rec["null_known_share"], rec["gain"]))
+        lines.append(f"      slova knihy nejvíc nad nulou {100 * (best_known['known_share'] - best_known['null_known_share']):+.1f} b. ({best_known['known_share']:.1%} proti {best_known['null_known_share']:.1%}): {best_known['program']}   (nula bez slov knihy u {len(ranked) - len(worded)}, ty se neřadí)"[:width])
         if top:
-            lines += packed(shard_lines(rs, total, "sito"), width)
-        if measured:
-            over = sum(1 for rec in measured if rec["gain"] > 0)
-            best_gain = max(measured, key=lambda rec: rec["gain"])
-            best_known = max(measured, key=lambda rec: rec["known_share"] - rec["null_known_share"])
-            lines.append(f"      nad nulou {over} z {len(measured)} · nejlepší zisk {best_gain['gain']:+d} měr: {best_gain['program'][:50]}"[:width])
-            lines.append(f"      slova knihy nejvíc nad nulou {100 * (best_known['known_share'] - best_known['null_known_share']):+.1f} b.: {best_known['program'][:40]} ({best_known['known_share']:.1%} proti {best_known['null_known_share']:.1%})"[:width])
-            if top:
-                lines.append("      nejlepších podle slov knihy nad nulou (●●●● ≥ 20 b., ●●●○ ≥ 10, ●●○○ ≥ 5, ●○○○ > 0):")
-                for rec in sorted(measured, key=lambda rec: (-(rec["known_share"] - rec["null_known_share"]), -rec["gain"]))[:top]:
-                    delta = 100 * (rec["known_share"] - rec["null_known_share"])
-                    level = 4 if delta >= 20 else 3 if delta >= 10 else 2 if delta >= 5 else 1 if delta > 0 else 0
-                    lines.append(f"      {balls(level)}  slova knihy {rec['known_share']:5.1%} (nula {rec['null_known_share']:5.1%}, {delta:+5.1f} b.) · měr {rec['inside']:2d}/36 (nula {rec['null_inside']:2d}) · rámy ×{rec['frames_ratio']:.2f} · krytí {rec['cover']:3.0%}   {rec['program'][:70]}"[:width])
-                lines.append("")
+            lines.append("      nejlepších podle slov knihy nad nulou (●●●● ≥ 20 b., ●●●○ ≥ 10, ●●○○ ≥ 5, ●○○○ > 0):")
+            for rec in sorted(worded, key=lambda rec: (-(rec["known_share"] - rec["null_known_share"]), -rec["gain"]))[:top]:
+                delta = 100 * (rec["known_share"] - rec["null_known_share"])
+                level = 4 if delta >= 20 else 3 if delta >= 10 else 2 if delta >= 5 else 1 if delta > 0 else 0
+                lines.append(f"      {balls(level)}  slova knihy {rec['known_share']:5.1%} (nula {rec['null_known_share']:5.1%}, {delta:+5.1f} b.) · měr {rec['inside']:2d}/36 (nula {rec['null_inside']:2d}) · rámy ×{rec['frames_ratio']:.2f} · krytí {rec['cover']:3.0%}   {rec['program']}"[:width])
+                lines.append(f"            = {program_words(rec['program'])}"[:width])
+            lines.append("")
     return lines or ["   zatím nic"]
-
-
-def print_running(r: Row) -> None:
-    """Three lines: the name, the phase with its bar and times, the hope."""
-    print(f"{human_name(r.name)}   ({r.name})")
-    whole = whole_job_left(r)
-    times = f"běží {span(r.elapsed)} · zbývá {span(r.left)}" + (f" · celá úloha ~ {span(whole)}" if whole is not None else "")
-    print(f"   {r.phase_text:<30} {bar(r.pct)} {r.pct:>3.0f} %   {times}")
-    marks, text = hope(r)
-    print(f"   naděje {marks}  {text}")
 
 
 def hope(r: Row) -> tuple[str, str]:
