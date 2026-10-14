@@ -9,3 +9,4 @@ RELACE.md
 data/metrics/texts/
 data/cut_cache/
 data/scans/*.pkl
+data/wheel_programs_tables.jsonl
