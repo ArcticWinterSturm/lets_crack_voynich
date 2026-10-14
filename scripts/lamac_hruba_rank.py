@@ -32,12 +32,13 @@ def main() -> None:
                 skipped += 1
             else:
                 records.append(r)
-    records.sort(key=lambda r: -r["gain"])
+    records.sort(key=lambda r: -min(r["gain"], r["vs_single"]))
     print(f"střípků {shards}, programů prožíhaných {len(records)}, vynechaných pro malé krytí {skipped}")
-    print(f"{'program':<58} {'jazyk':<6} {'krytí':>6} {'bez':>6} {'prog':>6} {'nula':>6} {'zisk':>7} {'slovn':>6} {'otočení'}")
+    print("řazeno podle menšího ze dvou zisků: nad nulou (nula − prog) a nad čtením bez kola (bez − prog); hledaný program má oba kladné")
+    print(f"{'program':<58} {'jazyk':<6} {'krytí':>6} {'bez':>6} {'prog':>6} {'nula':>6} {'nad nulou':>9} {'nad bez':>8} {'slovn':>6} {'otočení'}")
     for r in records[:args.top]:
         turns = " ".join(f"{t}×{n}" for t, n in r.get("turns", [])[:3])
-        print(f"{r['program']:<58} {r['lang']:<6} {r['cover']:>6.0%} {r['single']:>6.3f} {r['program_bits']:>6.3f} {r['null']:>6.3f} {r['gain']:>+7.3f} {r['lexicon']:>6.2f} {turns}")
+        print(f"{r['program']:<58} {r['lang']:<6} {r['cover']:>6.0%} {r['single']:>6.3f} {r['program_bits']:>6.3f} {r['null']:>6.3f} {r['gain']:>+9.3f} {r['vs_single']:>+8.3f} {r['lexicon']:>6.2f} {turns}")
     if records:
         gains = sorted(r["gain"] for r in records)
         print(f"\nzisk: medián {gains[len(gains) // 2]:+.3f}, 90. percentil {gains[int(len(gains) * 0.9)]:+.3f}, nejvyšší {gains[-1]:+.3f}; program lepší než bez kola: {sum(1 for r in records if r['vs_single'] > 0)} z {len(records)}")
