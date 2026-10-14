@@ -16,10 +16,10 @@ Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint is
            (a theory job takes about 1 GB; the VPS died of OOM on 12 Oct); a launched job gets a few seconds to
            settle before the memory is read again. A job that failed here is left to the other machines
            for an hour (FAIL_COOLDOWN), so a crash does not loop every round.
-Locks      checkpoints/<job>.lock.<host> stays as the local truth: a fresh lock with a live pid of this machine
-           takes a slot (a job started by hand, or by the runner before a restart), and a job that finds a fresh
-           lock of an older holder on another machine gives up (exit 3) in case the reaper put back a job that
-           was still alive. The job's name (checkpoint, output) is derived from its arguments as lamac.py does.
+Store      the job's status and checkpoint go into the store, not onto the disk (RemoteFox 14 Oct); a job of this
+           machine the store lists with a live pid takes a slot even outside this runner, and a job that finds
+           another live holder with an older start in the store gives up (exit 3). The job's name (checkpoint,
+           output) is derived from its arguments as lamac.py does.
 Stop       stop the runner by its PID or service (KillMode=process: the jobs go on; a runner that starts again
            adopts them). Kill a job by its own PID: its message is put back when the runner sees it end; SIGTERM
            makes a job save its checkpoint first (exit STOPPED). `lamac_queue.py --drain` (SIGUSR1 to the runner)
@@ -134,14 +134,15 @@ class Adopted:
     by pid, so it keeps its heartbeat; its exit code is unknown, so when it ends it counts as finished when its
     checkpoint says so and as killed otherwise."""
 
-    def __init__(self, pid: int, name: str):
+    def __init__(self, pid: int, name: str, is_finished):
         self.pid = pid
         self.name = name
+        self.is_finished = is_finished
         self.returncode: int | None = None
 
     def poll(self) -> int | None:
         if self.returncode is None and not lamac.pid_alive(str(self.pid)):
-            self.returncode = 0 if finished(Path("checkpoints") / f"{self.name}.json") else -1
+            self.returncode = 0 if self.is_finished(self.name) else -1
         return self.returncode
 
 
@@ -163,7 +164,7 @@ class Runner:
     def adopt_running(self) -> None:
         for name, info in self.api.inflight().items():
             if info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", ""))):
-                self.running[name] = Running(Job([]), Adopted(int(info["pid"]), name), info["receipt"])
+                self.running[name] = Running(Job([]), Adopted(int(info["pid"]), name, self.is_finished), info["receipt"])
                 log(f"{name}: běží tu z dřívějška (PID {info['pid']}), hlídám ji dál")
 
     def drain(self) -> None:
@@ -198,9 +199,8 @@ class Runner:
             if r.proc.poll() is None:
                 continue
             del self.running[name]
-            if r.proc.returncode == 0 and finished(Path("checkpoints") / f"{name}.json"):
-                status = Path("lamac_status") / f"{name}.txt"
-                self.api.post_result(name, shlex.join(r.job.args), status.read_text() if status.exists() else "")
+            if r.proc.returncode == 0 and self.is_finished(name):
+                self.api.post_result(name, shlex.join(r.job.args), status_text(self.api, name))
                 self.api.ack(r.receipt)
                 self.api.clear_inflight(name)
                 log(f"hotovo {name}, odškrtnuto ve frontě, výsledek čeká na zápis")
@@ -226,9 +226,6 @@ class Runner:
     def heartbeats(self) -> None:
         for name in self.running:
             self.api.beat(name)
-            status = Path("lamac_status") / f"{name}.txt"
-            if status.exists():
-                self.api.put_status(name, status.read_text())
 
     def reap_dead(self) -> None:
         """A job in flight without a heartbeat: its machine died (or its runner did). Back into the queue; a
@@ -243,8 +240,13 @@ class Runner:
             self.api.clear_inflight(name)
             log(f"{name}: bez tepu (naposled {info.get('host', '?')}), " + ("vrácena do fronty" if returned else "zpráva už byla vyřízena, záznam smazán"))
 
+    def is_finished(self, name: str) -> bool:
+        """Finished on this disk (a phase end or a put-aside file) or in the store."""
+        return finished(Path("checkpoints") / f"{name}.json") or self.api.checkpoint_finished(name)
+
     def fill_slots(self) -> None:
-        busy = len(self.running) + sum(1 for cp in Path("checkpoints").glob("*.json") if cp.stem not in self.running and locked_here(cp))
+        held_here = [name for name, info in self.api.inflight().items() if name not in self.running and info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", "")))]
+        busy = len(self.running) + len(held_here)
         priority = self.api.priority()
         offered = {"cpu", "pomalu", *self.tables}
         topics = [t for t in priority["topics"] if t in offered] + [t for t in ("cpu", *self.tables, "pomalu") if t not in priority["topics"]]
@@ -270,14 +272,13 @@ class Runner:
                 self.api.requeue_as(receipt, line, "pomalu")
                 self.note(job.name, "rodina je pomalá podle priority, zpráva přeznačena na pomalu")
                 continue
-            if finished(Path("checkpoints") / f"{job.name}.json"):
-                status = Path("lamac_status") / f"{job.name}.txt"
-                self.api.post_result(job.name, line, status.read_text() if status.exists() else "")
+            if self.is_finished(job.name):
+                self.api.post_result(job.name, line, status_text(self.api, job.name))
                 self.api.ack(receipt)
                 self.api.clear_inflight(job.name)
                 log(f"{job.name}: checkpoint říká hotovo, odškrtnuto, výsledek čeká na zápis")
                 continue
-            if job.name in self.running or locked_here(Path("checkpoints") / f"{job.name}.json"):
+            if job.name in self.running or job.name in held_here:
                 self.api.put_back(receipt)
                 self.note(job.name, "už tu běží, zprávu vracím")
                 break
@@ -364,15 +365,13 @@ def finished(checkpoint: Path) -> bool:
     return bool(json.loads(checkpoint.read_text()).get("finished"))
 
 
-def locked_here(checkpoint: Path) -> bool:
-    """The job runs on this machine outside this runner (started by hand, or by the runner before its restart):
-    it takes a slot here. The older one-file lock counts when its pid is alive here."""
-    for lock in (lamac.lock_path(checkpoint), checkpoint.with_suffix(".lock")):
-        if lock.exists() and time.time() - lock.stat().st_mtime < LOCK_MINUTES * 60:
-            fields = lock.read_text().split()
-            if fields and lamac.pid_alive(fields[0]):
-                return True
-    return False
+def status_text(api: Api, name: str) -> str:
+    """The last status of a job from the store (what the job wrote), for the result message."""
+    try:
+        value = api.kv_get(f"voynich/status/{name}")
+    except (OSError, ValueError):
+        return ""
+    return value.get("text", "") if isinstance(value, dict) else ""
 
 
 def launch(job: Job, python: str) -> subprocess.Popen:

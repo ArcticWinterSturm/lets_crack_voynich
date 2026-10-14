@@ -1,8 +1,7 @@
 """
 Keeps the machines that are not in the Syncthing folder (the staging VPS rfoxstaging, reached through shoggden)
-in step with data/ here, every few minutes: the checkpoints with their locks (so the machine can take over a job
-another machine dropped) and the scripts go there,
-the breaker's status files, checkpoints, locks and outputs come back. Only files newer on one side than on the
+in step with data/ here, every quarter hour: the scripts go there,
+the breaker's run outputs come back (status and checkpoints live in the store). Only files newer on one side than on the
 other move (rsync --update). The queue of jobs itself lives in rfox_api (lamac_api.py), not in files. A machine that does not answer is skipped this round (the notebook on the tunnel).
 
 Run from data/ (the Pi runs it as the user unit voynich-lamac-pull):
@@ -19,7 +18,7 @@ from dataclasses import dataclass
 
 import sh
 
-PULL_PATTERNS = ("lamac_status/***", "checkpoints/***", "lamac_*_run.txt", "lamac_*.err", "lamac_queue_*.log", "wheel_table_rules_*")
+PULL_PATTERNS = ("lamac_*_run.txt", "lamac_*.err", "lamac_queue_*.log", "wheel_table_rules_*")
 
 
 @dataclass(frozen=True)
@@ -52,7 +51,6 @@ def sync(machine: Machine) -> None:
     ssh = "ssh -o BatchMode=yes -o ConnectTimeout=20" + (f" -J {machine.jump}" if machine.jump else "")
     rsync = sh.rsync.bake("-az", "--update", "--timeout=120", "-e", ssh, _env=env, _tty_out=False)
     try:
-        rsync("--exclude", "*.sync-conflict-*", "--exclude", "*.tmp", "checkpoints/", f"{machine.host}:{machine.data}checkpoints/")
         rsync("--exclude", "__pycache__", "--exclude", "*.sync-conflict-*", "../scripts/", f"{machine.host}:{machine.scripts}")
         includes = [arg for pattern in PULL_PATTERNS for arg in ("--include", pattern)]
         excludes = [arg for name in put_aside_names() for suffix in (".json", ".lock*", ".txt") for arg in ("--exclude", f"{name}{suffix}")]
@@ -81,7 +79,7 @@ def put_aside_names() -> list[str]:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--every", type=int, default=300, help="seconds between rounds")
+    p.add_argument("--every", type=int, default=900, help="seconds between rounds")
     p.add_argument("--once", action="store_true")
     return p.parse_args()
 

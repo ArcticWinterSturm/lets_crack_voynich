@@ -79,7 +79,6 @@ def main() -> None:
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
         lamac.yield_to_older_holder(args.checkpoint, started_at)
-        lamac.write_lock(args.checkpoint, started_at)
     programs = read_programs(Path(args.programs), args.shard, args.shards) if args.programs else [wp.Program(2, ("below",), "proj_below")]
     print(f"programů v střípku {len(programs)}, řezy {args.cuts}, jazyk {args.lang}, slov {len(plain)}", flush=True)
     lamac.install_stop()
@@ -104,7 +103,6 @@ def main() -> None:
             save(args.checkpoint, records, False, started_at)
     if args.checkpoint:
         save(args.checkpoint, records, True, started_at)
-        lamac.lock_path(args.checkpoint).unlink(missing_ok=True)
 
 
 def read_programs(path: Path, shard: int, shards: int) -> list[wp.Program]:
@@ -287,17 +285,18 @@ def write_status(args, k: int, n: int, program: str, run_started: float, run_don
     best = max(measured, key=lambda r: (r["gain"], r["known_share"] - r["null_known_share"]), default=None)
     summary = f"hotových fází: programů {len(records)}, s mírami {len(measured)}, vyřazeno počty {len(records) - len(measured)}"
     verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk {best['gain']:+d} měr nad nulou, slov knihy {best['known_share']:.1%} proti nule {best['null_known_share']:.1%}" if best else "co to znamená: zatím nic k posouzení"
-    args.status_dir.mkdir(parents=True, exist_ok=True)
-    (args.status_dir / f"{args.checkpoint.stem}.txt").write_text(f"{head}\n{summary}\n{verdict}\n")
+    lamac.put_status(args.checkpoint.stem, f"{head}\n{summary}\n{verdict}\n", args.status_dir)
 
 
 def save(path: Path, records: list[dict], finished: bool, started_at: str) -> None:
+    """Into the store after every program; onto the disk only at the end, on a clean stop, or without a store."""
     lamac.yield_to_older_holder(path, started_at)
-    tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps({"records": records, "finished": finished, "done": {}}, ensure_ascii=False))
-    tmp.replace(path)
-    lamac.write_lock(path, started_at)
-    lamac.push_checkpoint(path)
+    data = json.dumps({"records": records, "finished": finished, "done": {}}, ensure_ascii=False).encode()
+    if finished or lamac.stop_requested() or lamac.remote_store() is None:
+        tmp = path.with_suffix(".tmp")
+        tmp.write_bytes(data)
+        tmp.replace(path)
+    lamac.push_checkpoint_bytes(path.stem, data)
 
 
 def parse_args() -> argparse.Namespace:

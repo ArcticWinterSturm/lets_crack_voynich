@@ -25,7 +25,10 @@ Store  `voynich/inflight/<job>` = {"receipt", "host", "pid", "started"} while a 
        `voynich/machine/<host>` = {"time", "slots", "running", "available_mb"}, TTL two minutes: which machines
        are alive right now, so the overview shows an idle machine and misses a dead one;
        `voynich/checkpoint/<job>` = the checkpoint gzipped, TTL 30 days, refreshed with every save: a machine
-       that takes a job over starts from it, and what nobody touches for a month disappears by itself.
+       that takes a job over starts from it, and what nobody touches for a month disappears by itself. The
+       jobs write their status and their checkpoints HERE, not to local files (RemoteFox 14 Oct: the API is
+       atomic, two processes never overwrite each other there, and the machines' disks are spared); a local
+       checkpoint file is written only when a phase ends, and the run output stays local.
 
 Run from anywhere; a quick check:
 python scripts/lamac_api.py stats
@@ -326,7 +329,33 @@ class Api:
         return {key[len(prefix):]: self.kv_get(key) for key in self.kv_keys(prefix)}
 
     def put_checkpoint(self, job: str, path: Path) -> None:
-        self.kv_put_bytes(f"voynich/checkpoint/{job}", gzip.compress(path.read_bytes()), "application/gzip", ttl=CHECKPOINT_TTL)
+        self.put_checkpoint_bytes(job, path.read_bytes())
+
+    def put_checkpoint_bytes(self, job: str, data: bytes) -> None:
+        self.kv_put_bytes(f"voynich/checkpoint/{job}", gzip.compress(data), "application/gzip", ttl=CHECKPOINT_TTL)
+
+    def checkpoint_state(self, job: str) -> dict | None:
+        data = self.fetch_checkpoint(job)
+        if data is None:
+            return None
+        try:
+            return json.loads(data)
+        except ValueError:
+            return None
+
+    def checkpoint_finished(self, job: str) -> bool:
+        state = self.checkpoint_state(job)
+        return bool(state and state.get("finished"))
+
+    def held_by_me(self, job: str, started_at: str) -> tuple[str, str, str] | None:
+        """(host, pid, started) of another live holder of the job that started before `started_at`, else None:
+        the job itself asks this before every save and gives up when there is one."""
+        info = self.kv_get(f"voynich/inflight/{job}")
+        if not isinstance(info, dict) or (info.get("host") == self.host and str(info.get("pid")) == str(os.getpid())):
+            return None
+        if self.heartbeat(job) is None or not info.get("started") or info["started"] >= started_at:
+            return None
+        return info.get("host", "?"), str(info.get("pid", "?")), info["started"]
 
     def fetch_checkpoint(self, job: str) -> bytes | None:
         data = self.kv_get_bytes(f"voynich/checkpoint/{job}")

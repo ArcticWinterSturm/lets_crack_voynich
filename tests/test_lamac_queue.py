@@ -1,7 +1,6 @@
 import os
 import json
 import time
-import socket
 from pathlib import Path
 from dataclasses import field
 from dataclasses import dataclass
@@ -34,6 +33,7 @@ class FakeApi:
     dlq: list[dict] = field(default_factory=list)
     results: list[dict] = field(default_factory=list)
     prio: dict | None = None
+    checkpoints: dict[str, dict] = field(default_factory=dict)
 
     def add(self, line: str) -> str:
         receipt = f"r{len(self.visible) + len(self.in_flight) + len(self.acked)}"
@@ -94,6 +94,12 @@ class FakeApi:
 
     def put_status(self, job, text):
         self.kv[f"voynich/status/{job}"] = {"host": self.host, "time": time.time(), "text": text}
+
+    def kv_get(self, key):
+        return self.kv.get(key)
+
+    def checkpoint_finished(self, job):
+        return bool(self.checkpoints.get(job, {}).get("finished"))
 
     def post_result(self, name, line, status):
         self.results.append({"name": name, "line": line, "status": status})
@@ -217,56 +223,18 @@ def test_reaper_keeps_a_live_local_job_and_refreshes_its_heartbeat(data_dir):
     assert api.visible == [] and api.heartbeat("teorie_o2_v13_page_ofr") is not None
 
 
-def test_heartbeat_carries_the_status_file(data_dir):
+def test_heartbeat_and_machine_record(data_dir):
     api = FakeApi()
     api.add("jadro: --unit letter --lang ofr")
     r, procs = runner(api)
     r.round()
-    (data_dir / "lamac_status" / "jadro_letter_ofr.txt").write_text("jadro_letter_ofr @here  kontrola 1/8\n")
     r.round()
-    assert api.kv["voynich/status/jadro_letter_ofr"]["text"].startswith("jadro_letter_ofr @here")
+    assert api.heartbeat("jadro_letter_ofr") is not None
     assert api.kv["voynich/machine/here"]["running"] == 1 and api.kv["voynich/machine/here"]["slots"] == 2
 
 
-def test_locked_here_needs_a_live_pid(tmp_path: Path):
-    cp = tmp_path / "x.json"
-    lamac.write_lock(cp, "2026-10-14T16:00:00")
-    assert queue.locked_here(cp)
-    lamac.lock_path(cp).write_text("999999 2026-10-14 17:00:00 2026-10-14T16:00:00\n")
-    assert not queue.locked_here(cp)
-    legacy = tmp_path / "x.lock"
-    legacy.write_text(f"{os.getpid()} 2026-10-14 17:00:00\n")
-    assert queue.locked_here(cp)
 
 
-def test_later_starter_gives_up_to_a_fresh_older_lock(tmp_path: Path):
-    cp = tmp_path / "job.json"
-    (tmp_path / "job.lock.otherhost").write_text("4242 2026-10-14 17:00:00 2026-10-14T16:00:00\n")
-    with pytest.raises(SystemExit) as stop:
-        lamac.yield_to_older_holder(cp, "2026-10-14T16:30:00")
-    assert stop.value.code == 3
-
-
-def test_older_starter_keeps_the_job(tmp_path: Path):
-    cp = tmp_path / "job.json"
-    other = tmp_path / "job.lock.otherhost"
-    other.write_text("4242 2026-10-14 17:00:00 2026-10-14T16:30:00\n")
-    lamac.yield_to_older_holder(cp, "2026-10-14T16:00:00")
-    lamac.write_lock(cp, "2026-10-14T16:30:00")
-    lamac.yield_to_older_holder(cp, "2026-10-14T16:30:00")
-    other.write_text("4242 2026-10-14 17:00:00 2026-10-14T16:00:00\n")
-    old = time.time() - (lamac.LOCK_MINUTES + 1) * 60
-    os.utime(other, (old, old))
-    lamac.yield_to_older_holder(cp, "2026-10-14T16:30:00")
-
-
-def test_write_lock_names_the_host_in_the_file_name(tmp_path: Path):
-    cp = tmp_path / "job.json"
-    lamac.write_lock(cp, "2026-10-14T16:00:00")
-    lock = tmp_path / f"job.lock.{socket.gethostname()}"
-    fields = lock.read_text().split()
-    assert len(fields) == 4 and fields[0] == str(os.getpid()) and fields[3] == "2026-10-14T16:00:00"
-    assert lamac.other_locks(cp) == []
 
 
 def test_finished_reads_the_checkpoint_or_the_put_aside_folders(tmp_path: Path):
@@ -444,3 +412,13 @@ def test_reaper_survives_a_record_whose_message_is_gone(data_dir):
     r, procs = runner(api, slots=1)
     r.round()
     assert "ghost_job" not in api.inflight() and [j.name for j, _ in procs] == ["jadro_letter_ofr"]
+
+
+def test_finished_in_the_store_counts(data_dir):
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.checkpoints["jadro_letter_ofr"] = {"finished": True}
+    api.kv["voynich/status/jadro_letter_ofr"] = {"host": "x", "time": 0, "text": "hotovo text"}
+    r, procs = runner(api)
+    r.round()
+    assert procs == [] and api.acked == ["r0"] and api.results[0]["status"] == "hotovo text"

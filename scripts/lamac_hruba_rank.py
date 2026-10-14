@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lamac_prehled import bar  # noqa: E402
 from lamac_prehled import balls  # noqa: E402
 from lamac_prehled import LANGUAGE_NAMES  # noqa: E402
-from lamac_prehled import pull_checkpoints_from_store  # noqa: E402
+from lamac_prehled import checkpoint_states  # noqa: E402
 
 STALE_MINUTES = 9
 TABLES_TOTAL = {"": 111859}
@@ -35,7 +35,6 @@ LEVELS = {"velmi dobrý": 4, "dobrý": 3, "nevíme": 2, "meh": 1, "špatný": 0}
 
 def main() -> None:
     args = parse_args()
-    pull_checkpoints_from_store({p.stem for folder in ("zpracovano", "stare") for p in (DATA / "checkpoints" / folder).glob("*.json")})
     shards = read_shards(args.lang)
     records = [r for shard in shards for r in shard["records"] if "skipped" not in r]
     skipped = sum(1 for shard in shards for r in shard["records"] if "skipped" in r)
@@ -80,15 +79,19 @@ def program_words(code: str) -> str:
 
 
 def read_shards(lang: str | None) -> list[dict]:
-    """Every shard checkpoint with its language, state (hotovo, běží, stojí) and records."""
-    shards = []
-    for folder in ("", "zpracovano", "stare"):
+    """Every shard with its language, state (hotovo, běží, stojí) and records: from the store and the local
+    files (checkpoint_states), plus the put-aside files."""
+    states = dict(checkpoint_states(set()))
+    for folder in ("zpracovano", "stare"):
         for path in sorted((DATA / "checkpoints" / folder).glob("hruba_*.json")):
-            if ".sync-conflict-" in path.name or (lang and not path.stem.endswith(f"_{lang}")):
-                continue
-            saved = json.loads(path.read_text())
-            m = re.match(r"hruba_(\d+)of(\d+)_([a-z]+)(?:_(\w+))?$", path.stem)
-            shards.append({"name": path.stem, "shard": int(m.group(1)), "shards": int(m.group(2)), "lang": m.group(3), "tag": m.group(4) or "", "state": shard_state(path.stem, saved), "host": shard_host(path.stem), "records": saved.get("records", [])})
+            if ".sync-conflict-" not in path.name:
+                states[path.stem] = json.loads(path.read_text())
+    shards = []
+    for name, saved in sorted(states.items()):
+        m = re.match(r"hruba_(\d+)of(\d+)_([a-z]+)(?:_(\w+))?$", name)
+        if not m or saved is None or (lang and m.group(3) != lang):
+            continue
+        shards.append({"name": name, "shard": int(m.group(1)), "shards": int(m.group(2)), "lang": m.group(3), "tag": m.group(4) or "", "state": shard_state(name, saved), "host": shard_host(name), "records": saved.get("records", [])})
     for shard in shards:
         for r in shard["records"]:
             r["lang"] = shard["lang"]

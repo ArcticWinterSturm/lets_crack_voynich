@@ -93,13 +93,46 @@ def main() -> None:
 
 
 def load_rows(stale_minutes: int) -> list[Row]:
+    """Every job's state from the store (the jobs write there) with the local checkpoint files as the fallback;
+    nothing is written to the disk here."""
     aside = {p.stem for folder in ("zpracovano", "stare") for p in (DATA / "checkpoints" / folder).glob("*.json")}
-    pull_checkpoints_from_store(aside)
+    states = checkpoint_states(aside)
     remote = remote_statuses()
     inflight = remote_inflight()
-    rows = merged([describe(path, stale_minutes, remote.get(path.stem), inflight.get(path.stem), remote_known=bool(remote or inflight)) for path in sorted(DATA.glob("checkpoints/*.json")) if path.stem not in aside and ".sync-conflict-" not in path.name and is_job_name(path.stem)])
+    rows = merged([describe(name, saved, stale_minutes, remote.get(name), inflight.get(name), remote_known=bool(remote or inflight)) for name, saved in sorted(states.items())])
     rows.sort(key=lambda r: (host_order(r.host), r.order, r.name))
     return rows
+
+
+def checkpoint_states(skip: set[str]) -> dict[str, dict | None]:
+    """{job: checkpoint} from the store and from data/checkpoints (the store's copy wins when it got further);
+    None marks a file that is not JSON."""
+    from lamac_api import Api
+    from lamac_api import checkpoint_progress
+    states: dict[str, dict | None] = {}
+    for path in sorted(DATA.glob("checkpoints/*.json")):
+        if path.stem in skip or ".sync-conflict-" in path.name or not is_job_name(path.stem):
+            continue
+        try:
+            states[path.stem] = json.loads(path.read_text())
+        except ValueError:
+            states[path.stem] = None
+    api = Api.from_config_or_none()
+    if api is None:
+        return states
+    try:
+        for job in api.checkpoint_jobs():
+            if job in skip or not is_job_name(job):
+                continue
+            remote = api.checkpoint_state(job)
+            if remote is None:
+                continue
+            local = states.get(job)
+            if local is None or checkpoint_progress(remote) > checkpoint_progress(local):
+                states[job] = remote
+    except (OSError, ValueError):
+        pass
+    return states
 
 
 def print_overview(rows: list[Row]) -> None:
@@ -425,41 +458,6 @@ def dead_hosts(rows: list[Row]) -> dict[str, list[Row]]:
     return {host: rs for host, rs in by_host.items() if rs and all(r.order == 1 and (r.age or 0) > DEAD_MINUTES for r in rs)}
 
 
-def pull_checkpoints_from_store(skip: set[str]) -> None:
-    """Checkpoints other machines pushed into the store, when they got further than the local copies."""
-    from lamac_api import Api
-    api = Api.from_config_or_none()
-    if api is None:
-        return
-    try:
-        api.sync_checkpoints_to(DATA / "checkpoints", skip)
-    except (OSError, ValueError):
-        return
-
-
-KNOWN_MACHINES = ("rpi5", "vps", "rfoxstaging", "shoggden", "t14")
-
-
-def machine_lines() -> list[str]:
-    """One line per machine from the store: alive with its slots and memory, or silent (no runner, or dead)."""
-    from lamac_api import Api
-    api = Api.from_config_or_none()
-    if api is None:
-        return []
-    try:
-        alive = api.machines()
-    except (OSError, ValueError):
-        return []
-    lines = []
-    for host in sorted(set(KNOWN_MACHINES) | set(alive)):
-        m = alive.get(host)
-        if m:
-            lines.append(f"   {host:<12} běží {m['running']}/{m['slots']} · volná paměť {m['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, time.time() - m['time']):.0f} s" + (" · všechna jádra" if m.get("all_cores") else ""))
-        else:
-            lines.append(f"   {host:<12} nehlásí se (runner neběží, nebo stroj spadl)")
-    return lines
-
-
 def remote_inflight() -> dict[str, dict]:
     """{job: {"host", "fresh"}} for every job some runner holds right now (the store's inflight and heartbeat)."""
     from lamac_api import Api
@@ -760,17 +758,10 @@ def parse_args() -> argparse.Namespace:
     return p.parse_args()
 
 
-def locked_alive(checkpoint: Path) -> bool:
-    """A fresh lock of this machine with a live pid: the job runs here by hand, outside any runner."""
-    import lamac_queue
-    return lamac_queue.locked_here(checkpoint)
-
-
-def describe(checkpoint: Path, stale_minutes: int, remote: dict | None = None, held: dict | None = None, remote_known: bool = False) -> Row:
-    row = Row(checkpoint.stem)
-    try:
-        saved = json.loads(checkpoint.read_text())
-    except ValueError:
+def describe(name: str, saved: dict | None, stale_minutes: int, remote: dict | None = None, held: dict | None = None, remote_known: bool = False) -> Row:
+    row = Row(name)
+    checkpoint = DATA / "checkpoints" / f"{name}.json"
+    if saved is None:
         row.state, row.order, row.verdict = "checkpoint poškozen (JSON), čeká na opravu kopie", 1, ""
         return row
     done = saved.get("done", {})
@@ -795,11 +786,7 @@ def describe(checkpoint: Path, stale_minutes: int, remote: dict | None = None, h
     read_progress(row, text)
     if saved.get("finished"):
         row.order, row.state = 2, "hotovo"
-        if status.exists():
-            done_dir = status.parent / "hotovo"
-            done_dir.mkdir(exist_ok=True)
-            status.replace(done_dir / status.name)
-    elif held is None and remote_known and not locked_alive(checkpoint):
+    elif held is None and remote_known:
         row.order, row.state, row.phase_text = 3, "ve frontě, čeká na stroj", "ve frontě, čeká na stroj"
     elif row.age is not None and row.age < stale_minutes:
         row.state = f"{row.phase_text} {row.pct:.0f}%, {span(row.left)}" if row.phase_k else "běží"

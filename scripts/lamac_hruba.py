@@ -64,7 +64,6 @@ def main() -> None:
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     if args.checkpoint:
         lamac.yield_to_older_holder(args.checkpoint, started_at)
-        lamac.write_lock(args.checkpoint, started_at)
     lamac.install_stop()
     for key in keys:
         if lamac.stop_requested():
@@ -107,7 +106,6 @@ def main() -> None:
     if args.checkpoint:
         args.checkpoint.write_text(json.dumps({"records": records, "finished": True, "done": {}}, ensure_ascii=False))
         lamac.push_checkpoint(args.checkpoint)
-        lamac.lock_path(args.checkpoint).unlink(missing_ok=True)
     print("hotovo")
 
 
@@ -140,11 +138,12 @@ def record(args: argparse.Namespace, records: list[dict], line: dict, started_at
     records.append(line)
     if args.checkpoint:
         lamac.yield_to_older_holder(args.checkpoint, started_at)
-        tmp = args.checkpoint.with_suffix(".tmp")
-        tmp.write_text(json.dumps({"records": records, "finished": False, "done": {}}, ensure_ascii=False))
-        tmp.replace(args.checkpoint)
-        lamac.write_lock(args.checkpoint, started_at)
-        lamac.push_checkpoint(args.checkpoint)
+        data = json.dumps({"records": records, "finished": False, "done": {}}, ensure_ascii=False).encode()
+        if lamac.remote_store() is None or lamac.stop_requested():
+            tmp = args.checkpoint.with_suffix(".tmp")
+            tmp.write_bytes(data)
+            tmp.replace(args.checkpoint)
+        lamac.push_checkpoint_bytes(args.checkpoint.stem, data)
 
 
 def line_states(state: str, pages: list[str], n_lines: int, turn_matters: bool) -> list[int]:

@@ -618,45 +618,18 @@ def pull_checkpoint(path: Path) -> None:
 
 
 def push_checkpoint(path: Path) -> None:
-    """After a save: the checkpoint into the store, so any machine can take the job over."""
+    """A checkpoint file into the store, so any machine can take the job over."""
+    push_checkpoint_bytes(path.stem, path.read_bytes())
+
+
+def push_checkpoint_bytes(job: str, data: bytes) -> None:
     api = remote_store()
     if api is None:
         return
     try:
-        api.put_checkpoint(path.stem, path)
+        api.put_checkpoint_bytes(job, data)
     except (OSError, ValueError) as error:
         print(f"   checkpoint do store nejde uložit: {str(error)[:100]}", flush=True)
-
-
-def lock_path(checkpoint: Path, host: str | None = None) -> Path:
-    """checkpoints/<job>.lock.<host>: every machine writes only its own, so synced copies never collide."""
-    return checkpoint.with_name(f"{checkpoint.stem}.lock.{host or socket.gethostname()}")
-
-
-def write_lock(checkpoint: Path, started_at: str) -> None:
-    """pid, time of writing, start of the process; fresh = the job runs on this machine."""
-    lock_path(checkpoint).write_text(f"{os.getpid()} {time.strftime('%Y-%m-%d %H:%M:%S')} {started_at}\n")
-
-
-def other_locks(checkpoint: Path) -> list[tuple[str, str, str, float]]:
-    """(host, pid, started_at, age in minutes) of every lock of another machine; a lock of the older one-file
-    form (<job>.lock, no host) counts as another machine's when its pid is not alive here."""
-    found = []
-    me = socket.gethostname()
-    for lock in checkpoint.parent.glob(f"{checkpoint.stem}.lock*"):
-        if ".sync-conflict-" in lock.name:
-            continue
-        fields = lock.read_text().split()
-        age = (time.time() - lock.stat().st_mtime) / 60
-        host = lock.name[len(checkpoint.stem) + 6:]
-        if host == me or not fields:
-            continue
-        if host == "":
-            if pid_alive(fields[0]):
-                continue
-            host = "?"
-        found.append((host, fields[0], fields[-1] if len(fields) >= 3 else "", age))
-    return found
 
 
 def pid_alive(pid: str) -> bool:
@@ -669,14 +642,34 @@ def pid_alive(pid: str) -> bool:
 
 def yield_to_older_holder(checkpoint: Path, started_at: str) -> None:
     """
-    Two machines may start the same job inside the window in which the shared folder has not synced yet.
-    The one that started later gives up at its next save: a fresh lock of another machine names a start older
-    than ours. Exit code 3 tells the queue runner "taken by another machine".
+    Two machines may hold the same job for a moment (a reaper that put back a job still alive). The one that
+    started later gives up at its next save: the store names another live holder with an older start. Exit
+    code 3 tells the queue runner "taken by another machine".
     """
-    for host, pid, started, age in other_locks(checkpoint):
-        if age < LOCK_MINUTES and started and started < started_at:
-            print(f"   úlohu drží {host} (PID {pid}, od {started}), končím", flush=True)
-            sys.exit(3)
+    api = remote_store()
+    if api is None:
+        return
+    try:
+        other = api.held_by_me(checkpoint.stem, started_at)
+    except (OSError, ValueError):
+        return
+    if other:
+        host, pid, started = other
+        print(f"   úlohu drží {host} (PID {pid}, od {started}), končím", flush=True)
+        sys.exit(3)
+
+
+def put_status(name: str, text: str, status_dir: Path) -> None:
+    """The status of a job: into the store; into data/lamac_status/<job>.txt only without the store."""
+    api = remote_store()
+    if api is not None:
+        try:
+            api.put_status(name, text)
+            return
+        except (OSError, ValueError) as error:
+            print(f"   stav do store nejde uložit: {str(error)[:100]}", flush=True)
+    status_dir.mkdir(parents=True, exist_ok=True)
+    (status_dir / f"{name}.txt").write_text(text)
 
 
 class Job:
@@ -734,8 +727,7 @@ class Job:
         sample = self.state["done"].get(f"{part}:states", {}).get("sample")
         if sample:
             verdict += f"\nrozluštěno (první řádek): {sample}   (čti: slova jazyka, nebo salát?)"
-        self.args.status_dir.mkdir(parents=True, exist_ok=True)
-        (self.args.status_dir / f"{self.name}.txt").write_text(f"{head}\n{gauge}\nhotové fáze: {summary}{verdict}\n")
+        put_status(self.name, f"{head}\n{gauge}\nhotové fáze: {summary}{verdict}\n", self.args.status_dir)
 
     def final_status(self, part: str, floor: float) -> None:
         """The status file after the last phase of a part: all phases done, the verdict."""
@@ -745,9 +737,8 @@ class Job:
         sample = self.state["done"].get(f"{part}:states", {}).get("sample")
         if sample:
             verdict += f"\nrozluštěno (první řádek): {sample}"
-        self.args.status_dir.mkdir(parents=True, exist_ok=True)
         text = f"{self.name} @{socket.gethostname()}  {part} HOTOVO  {time.strftime('%H:%M:%S')}  (celý výpis: data/lamac_{self.name}_run.txt)\nhotové fáze: {summary}{verdict}\n"
-        (self.args.status_dir / f"{self.name}.txt").write_text(text)
+        put_status(self.name, text, self.args.status_dir)
 
     @staticmethod
     def gauge(cur: float, best: float, floor: float, start: float, width: int = 28, manuscript: bool = False) -> str:
@@ -786,23 +777,24 @@ class Job:
         return head + "\nverdikt: ? NEROZHODNUTO — zisk nad nulami, ale menší než vrací zasazený klíč (0,10); víc nul nebo delší běh"
 
     def save(self, running: dict | None = None) -> None:
+        """The checkpoint into the store; onto the local disk only when a phase ends (running is None), on a
+        clean stop, or when there is no store at all (RemoteFox 14 Oct: spare the disks, the API is atomic)."""
         if not self.path:
             return
         yield_to_older_holder(self.path, self.started_at)
         self.state["phase"] = running
-        self.path.parent.mkdir(parents=True, exist_ok=True)
-        tmp = self.path.with_suffix(".tmp")
-        tmp.write_text(json.dumps(self.state))
-        tmp.replace(self.path)
-        write_lock(self.path, self.started_at)
+        data = json.dumps(self.state).encode()
+        if running is None or STOP_REQUESTED or remote_store() is None:
+            self.path.parent.mkdir(parents=True, exist_ok=True)
+            tmp = self.path.with_suffix(".tmp")
+            tmp.write_bytes(data)
+            tmp.replace(self.path)
         self.saved_at = time.time()
-        push_checkpoint(self.path)
+        push_checkpoint_bytes(self.path.stem, data)
 
     def finish(self) -> None:
         self.state["finished"] = True
         self.save(None)
-        if self.path:
-            lock_path(self.path).unlink(missing_ok=True)
 
     def anneal(self, name: str, items: list, n_states: int, big: set, floor: float, start_keys: list[dict] | None = None) -> tuple[float, list[dict], Scorer]:
         """One annealing, resumed from the checkpoint when it is the running phase; its numbers kept when done.
