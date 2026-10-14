@@ -1277,6 +1277,16 @@ Otázka (RemoteFox 14. 10.: „buď slabiky nebo písmena“): je posloupnost ja
 
 **Soubory:** `scripts/lamac_jadro.py`, `data/lamac_jadro_<unit>_<jazyk>_run.txt`, `data/checkpoints/zpracovano/jadro_*.json`, `docs/FAKTA.md` I121.
 
+### Síto programů kola: šifruj a změř (I122, běží)
+
+Otázka (RemoteFox 14. 10.: „generovat tím šifry a podívat se na statistické properties“): který z 111 859 postupů na kole f57v (I120) dá ze staré francouzštiny text, který se chová jako rukopis? Každý program × řezy kola (2/3; 2/3 + 1/2; 2/3 + 3/4): 3 000 slov zašifrovat, počty druhů koncovek a rámů proti rukopisu (víc než 2× = ven; méně než ×0,2 = zdegenerovaný, jeden glyf dokola, ven), 36 měr v rozpětí podoby B, podíl slov knihy. Nula = totéž se zamíchanými texty prstenců, přes stejnou bránu. Verdikt programu = odstup od vlastní nuly (zisk měr, slova knihy nad nulou), nikdy holé číslo.
+
+**Kalibrace (15. 10.):** síto zasazenou šifru najde. Reference místo rukopisu = vlastní text zašifrovaný známým programem `k2 below proj_below` (jiný vzorek jazyka, klíč podle užití); síto přes 60 náhodných programů plus ten zasazený ho dalo na 1. místo ze 44 posouzených (zisk +11 měr: 27/36 proti nule 16; slova knihy 37,1 % proti 11,2 %), druhý v pořadí +0. Brána ×0,2 známý program nevyhodí: nejnižší poměr druhů přes 5 seedů × 3 klíče ×0,25 (`tests/test_lamac_sito.py`). Na rukopisu: rukopis sám 36/36, prostá substituce 5/36, známý program 2 až 4/36 = jeho nula.
+
+**Meze:** první verze (14. 10.) nulu branou neprohnala a zdegenerované programy pouštěla; u 8 457 z 29 487 záznamů měla nula 0 % slov knihy a program „vyhrával proti ničemu“ (`k4 above quarter sign` +39 b. byl artefakt). Od 15. 10. 00:10 záznamy verze 2, staré se zahodily a všech 39 střípků přepočítává; i tak nula neprojde branou u asi čtvrtiny programů (16 z 61 ve vzorku) a ty zůstávají bez verdiktu. Výsledek I122 až po doběhnutí 3 × 120 střípků.
+
+**Soubory:** `scripts/lamac_sito.py` (`--plant`, `--calibrate`), `data/lamac_sito_plant_run.txt`, `scripts/lamac_prehled.py` (žebříček).
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

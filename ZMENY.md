@@ -6,7 +6,11 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 14. 10. 2026, 22:15. Jádro → písmeno / slabika: 9 z 20 jazyků hotové (I121, všechny bez zisku), zbytek běží, střípky hrubé síly latiny a italštiny, síto programů kola (36 střípků, tři varianty řezů); tři běhy teorie `_s6` odložené (1 tah/s). Jádro přijde jako I121, síto jako I122.
+Stav k 15. 10. 2026, 00:30. Síto programů kola (I122) jede přednostně na všech strojích v hodinových střípcích (3 řezy × 120), od 00:10 s nulou přes stejnou bránu a bez zdegenerovaných programů (záznamy v2, staré se přepočítávají). Jádra zbylých jazyků (I121, dokončení tabulky), střípky hrubé síly latiny a italštiny a tři běhy teorie `_s6` čekají ve frontě za sítem.
+
+## 15. 10. 2026
+
+- 00:27 · **Síto programů zasazenou šifru najde.** Reference = vlastní text zašifrovaný `k2 below proj_below`; mezi 60 náhodnými programy 1. místo ze 44 posouzených, zisk +11 měr (27/36 proti nule 16), slova knihy 37,1 % proti 11,2 %, druhý +0. Oprava síta: nula přes stejnou bránu počtů, zdegenerované programy (druhů pod ×0,2 knihy) ven; dřívější žebříček „+39 b.“ byl artefakt nuly bez slov (8 457 z 29 487 záznamů). Známý program branou projde na 5 seedech (nejníž ×0,25). → `scripts/lamac_sito.py --plant`, `data/lamac_sito_plant_run.txt`, `docs/FAKTA.md` I122
 
 ## 14. 10. 2026
 

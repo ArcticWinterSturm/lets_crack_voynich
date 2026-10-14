@@ -97,3 +97,8 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - místo ve slově: třídní nula ofr dala +0,33, ale míchala tabulku začátku s tabulkou koncovky a podle špatně očíslovaných skupin (test); nová nula třída × část slova běží (Pi ofr, staging latin, oldczech)
 - postup RemoteFox (b): dvojník na kole 4, nad ním prstenec 3: 15 ze 17 znaků řady má dvojníka, 10 až 17 výstupů na natočení; slova knihy z kusů prstence 3 ve 43,5 %, půlky 20 náhodných slov knihy 27 až 74 % (medián 41,5 %) → kusy nejsou zvláštní; lamač `lamac_prstenec3.py` přesto ve frontě (prstenec 3 / 1 / oba × ofr, latin)
 
+### 15. 10. 00:27 · Síto programů kola: nula přes bránu, integrační test se zasazenou šifrou (`lamac_sito.py --plant`; voynich-bf)
+- zasazený `k2 below proj_below` jako kniha, 60 náhodných programů + on: 1. ze 44 posouzených, zisk +11 (27/36 proti 16), slova knihy 37,1 % proti 11,2 %; druhý +0 → síto šifru najde
+- známý program přes bránu druhů ×0,2: nejnižší poměr přes 5 seedů × 3 klíče ×0,25 → projde, těsně
+- stará verze: 8 457 z 29 487 záznamů s nulou bez slov knihy (zdegenerovaný text „ototeo teoteo“, nula „d d d“); žebříček „+39 b.“ artefakt → záznamy v2, 39 střípků zastaveno a přepočítává se
+- nula bez verdiktu i ve v2 u 16 z 61 programů vzorku
