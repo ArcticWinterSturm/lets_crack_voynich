@@ -127,11 +127,7 @@ class Device:
                 found.append((tuple(GLYPHS.findall(text)), quarter, places))
             found.sort(key=lambda f: -len(f[0]))
             self.items[ring] = found
-        self.by_place: dict[int, dict[tuple[int, int], list]] = {ring: defaultdict(list) for ring in RING_CHOICES}
-        for ring, found in self.items.items():
-            for glyphs, quarter, places in found:
-                if len(places) == 1:
-                    self.by_place[ring][(quarter, places[0])].append(glyphs)
+        self.by_places = places_index(self.items)
 
     def shuffled(self, rng: random.Random) -> Device:
         other = Device.__new__(Device)
@@ -141,11 +137,7 @@ class Device:
             geometry = [(quarter, places) for _, quarter, places in found]
             rng.shuffle(geometry)
             other.items[ring] = sorted([(glyphs, q, p) for (glyphs, _, _), (q, p) in zip(found, geometry)], key=lambda f: -len(f[0]))
-        other.by_place = {ring: defaultdict(list) for ring in RING_CHOICES}
-        for ring, found in other.items.items():
-            for glyphs, quarter, places in found:
-                if len(places) == 1:
-                    other.by_place[ring][(quarter, places[0])].append(glyphs)
+        other.by_places = places_index(other.items)
         return other
 
     def cut(self, glyphs: tuple[str, ...], ring: int) -> list[tuple[str, list[tuple[int, int]] | None]]:
@@ -162,6 +154,15 @@ class Device:
                 units.append((glyphs[i], None))
                 i += 1
         return units
+
+
+def places_index(items: dict) -> dict[int, dict[tuple[int, tuple[int, ...]], list]]:
+    """For every ring: (quarter, the row places over an item) -> the items there, words with several places too."""
+    index: dict = {ring: defaultdict(list) for ring in items}
+    for ring, found in items.items():
+        for glyphs, quarter, places in found:
+            index[ring][(quarter, tuple(places))].append(glyphs)
+    return index
 
 
 def units_of(words: list[list[str]], rings: tuple[int, int, int], device: Device) -> list[list[list[tuple[str, list | None]]]]:
@@ -292,8 +293,14 @@ class ComposedJob(lamac.Job):
         phase_started = time.time()
         cells_set = set(cells)
         for m in range(start, moves):
-            if m % 2000 == 0:
+            if m % 20 == 0:
                 self.status(name, m, cur, best_bits, phase_started, m - start, floor, start_bits)
+            if lamac.STOP_REQUESTED:
+                self.save({"name": name, "move": m, "rings": list(rings), "turns": turns, "key": key, "rng": lamac.rng_to_json(rng), "best_bits": best_bits, "best": best or {"rings": list(rings), "turns": list(turns), "key": dict(key)}, "start_bits": start_bits})
+                print(f"   zastaveno na požádání v tahu {m}, checkpoint uložen", flush=True)
+                sys.exit(lamac.STOPPED)
+            if self.path and time.time() - self.saved_at > lamac.CHECKPOINT_SECONDS:
+                self.save({"name": name, "move": m, "rings": list(rings), "turns": turns, "key": key, "rng": lamac.rng_to_json(rng), "best_bits": best_bits, "best": best or {"rings": list(rings), "turns": list(turns), "key": dict(key)}, "start_bits": start_bits})
             t = 0.08 * (1 - m / moves) + 0.001
             r = rng.random()
             if r < 0.005 and self.args.rings is None:
@@ -350,8 +357,6 @@ class ComposedJob(lamac.Job):
                     sc.undo_positions(undo)
             if cur < best_bits - 0.001:
                 best_bits, best = cur, {"rings": list(rings), "turns": list(turns), "key": dict(key)}
-            if self.path and time.time() - self.saved_at > lamac.CHECKPOINT_SECONDS:
-                self.save({"name": name, "move": m, "rings": list(rings), "turns": turns, "key": key, "rng": lamac.rng_to_json(rng), "best_bits": best_bits, "best": best or {"rings": list(rings), "turns": list(turns), "key": dict(key)}, "start_bits": start_bits})
         if best is None or cur <= best_bits:
             best_bits, best = cur, {"rings": list(rings), "turns": list(turns), "key": dict(key)}
         sc = ComposedScorer(units_of(words, tuple(best["rings"]), device), states_rows, self.lang, self.drop_cost)
@@ -393,8 +398,9 @@ def sc_letters(lang: Language) -> list[str]:
 
 def control_words(lang: Language, device: Device, n_states: int, classes: dict[int, int], rng: random.Random, rings: tuple | None):
     """Held-out text enciphered forwards: letter -> row place (random key over the 17 commonest letters) -> turned
-    by the state -> an item under that place on the ring of the part; words of 3 to 7 letters, first letter
-    the start, last the ending, the rest the core."""
+    by the state -> an item under that place on the ring of the part, and inside the core an item lying under two
+    or three places takes two or three letters at once (a word of the ring); words of 3 to 7 letters, first
+    letter the start, last the ending, the rest the core."""
     plain = lang.control(6000, rng)
     common = [c for c, _ in Counter(plain).most_common(kolo.ROW_PLACES)]
     places = list(range(kolo.ROW_PLACES))
@@ -411,17 +417,30 @@ def control_words(lang: Language, device: Device, n_states: int, classes: dict[i
         s = (len(words) * 7 + len(line_words)) % n_states
         q = classes.get(s, 0)
         glyphs = []
-        for k, c in enumerate(w):
+        k = 0
+        while k < len(w):
             part = 0 if k == 0 else (2 if k == len(w) - 1 else 1)
             ring = planted_rings[part]
-            total += 1
-            p = to_place.get(c)
-            choices = device.by_place[ring].get((q, (p + turns[s]) % kolo.ROW_PLACES)) if p is not None else None
-            if not choices:
+            written = False
+            for length in (3, 2, 1):
+                if k + length > len(w) or (length > 1 and part != 1):
+                    continue
+                chunk = w[k:k + length]
+                if any(c not in to_place for c in chunk):
+                    continue
+                turned = tuple((to_place[c] + turns[s]) % kolo.ROW_PLACES for c in chunk)
+                choices = device.by_places[ring].get((q, turned))
+                if choices:
+                    glyphs.extend(rng.choice(choices))
+                    total += length
+                    k += length
+                    written = True
+                    break
+            if not written:
+                total += 1
                 noise += 1
                 glyphs.extend(rng.choice(device.items[ring])[0])
-            else:
-                glyphs.extend(rng.choice(choices))
+                k += 1
         line_words.append("".join(glyphs))
         line_states.append(s)
         if len(line_words) >= rng.randint(6, 10):

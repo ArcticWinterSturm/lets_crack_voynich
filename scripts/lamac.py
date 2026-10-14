@@ -78,6 +78,7 @@ from label_pages import read as read_pages  # noqa: E402
 from quarter_walk import klass  # noqa: E402
 from language_model import ioc  # noqa: E402
 from language_model import Language  # noqa: E402
+from lamac_api import checkpoint_progress  # noqa: E402
 
 SIGNS = re.compile(r"ai*[nrlm]|c[ktpf]h|ch|sh|i+|.")
 BENCHES = {"ch", "sh", "ckh", "cth", "cph", "cfh"}
@@ -85,6 +86,9 @@ BENCH_GALLOWS = {"ckh": "k", "cth": "t", "cph": "p", "cfh": "f"}
 PREV = {"y", "n", "r", "l", "o", "d", "s"}
 VOWELS = set("aeiou")
 CHECKPOINT_SECONDS = 300
+LOCK_MINUTES = 15
+STOPPED = 4
+STOP_REQUESTED = False
 STATUS_SECONDS = 30
 
 
@@ -564,6 +568,117 @@ class Scorer:
         return [c for o in self.out for c in o]
 
 
+def install_stop() -> None:
+    """SIGTERM asks the job to stop cleanly: the move loop saves its checkpoint at the next move and exits with
+    STOPPED, so a machine can be taken out of the pool (the notebook) without losing anything."""
+    import signal
+
+    def request(signum, frame):
+        global STOP_REQUESTED
+        STOP_REQUESTED = True
+
+    signal.signal(signal.SIGTERM, request)
+
+
+def stop_requested() -> bool:
+    return STOP_REQUESTED
+
+
+def remote_store():
+    """The rfox_api client (lamac_api.Api) when this machine has credentials, else None; one per process."""
+    global _REMOTE
+    if _REMOTE is False:
+        from lamac_api import Api
+        _REMOTE = Api.from_config_or_none()
+    return _REMOTE
+
+
+_REMOTE = False
+
+
+def pull_checkpoint(path: Path) -> None:
+    """Before a job starts: the copy in the store replaces the local file when it got further (another machine
+    ran the job last), or when there is no local file at all."""
+    api = remote_store()
+    if api is None:
+        return
+    try:
+        remote = api.fetch_checkpoint(path.stem)
+    except (OSError, ValueError) as error:
+        print(f"   checkpoint ze store nejde stáhnout: {str(error)[:100]}", flush=True)
+        return
+    if remote is None:
+        return
+    remote_state = json.loads(remote)
+    local_state = json.loads(path.read_text()) if path.exists() else None
+    if local_state is None or checkpoint_progress(remote_state) > checkpoint_progress(local_state):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(remote)
+        print(f"   checkpoint vzat ze store ({checkpoint_progress(remote_state)} proti {checkpoint_progress(local_state) if local_state else 'nic'} tady)", flush=True)
+
+
+def push_checkpoint(path: Path) -> None:
+    """After a save: the checkpoint into the store, so any machine can take the job over."""
+    api = remote_store()
+    if api is None:
+        return
+    try:
+        api.put_checkpoint(path.stem, path)
+    except (OSError, ValueError) as error:
+        print(f"   checkpoint do store nejde uložit: {str(error)[:100]}", flush=True)
+
+
+def lock_path(checkpoint: Path, host: str | None = None) -> Path:
+    """checkpoints/<job>.lock.<host>: every machine writes only its own, so synced copies never collide."""
+    return checkpoint.with_name(f"{checkpoint.stem}.lock.{host or socket.gethostname()}")
+
+
+def write_lock(checkpoint: Path, started_at: str) -> None:
+    """pid, time of writing, start of the process; fresh = the job runs on this machine."""
+    lock_path(checkpoint).write_text(f"{os.getpid()} {time.strftime('%Y-%m-%d %H:%M:%S')} {started_at}\n")
+
+
+def other_locks(checkpoint: Path) -> list[tuple[str, str, str, float]]:
+    """(host, pid, started_at, age in minutes) of every lock of another machine; a lock of the older one-file
+    form (<job>.lock, no host) counts as another machine's when its pid is not alive here."""
+    found = []
+    me = socket.gethostname()
+    for lock in checkpoint.parent.glob(f"{checkpoint.stem}.lock*"):
+        if ".sync-conflict-" in lock.name:
+            continue
+        fields = lock.read_text().split()
+        age = (time.time() - lock.stat().st_mtime) / 60
+        host = lock.name[len(checkpoint.stem) + 6:]
+        if host == me or not fields:
+            continue
+        if host == "":
+            if pid_alive(fields[0]):
+                continue
+            host = "?"
+        found.append((host, fields[0], fields[-1] if len(fields) >= 3 else "", age))
+    return found
+
+
+def pid_alive(pid: str) -> bool:
+    try:
+        os.kill(int(pid), 0)
+    except (OSError, ValueError):
+        return False
+    return True
+
+
+def yield_to_older_holder(checkpoint: Path, started_at: str) -> None:
+    """
+    Two machines may start the same job inside the window in which the shared folder has not synced yet.
+    The one that started later gives up at its next save: a fresh lock of another machine names a start older
+    than ours. Exit code 3 tells the queue runner "taken by another machine".
+    """
+    for host, pid, started, age in other_locks(checkpoint):
+        if age < LOCK_MINUTES and started and started < started_at:
+            print(f"   úlohu drží {host} (PID {pid}, od {started}), končím", flush=True)
+            sys.exit(3)
+
+
 class Job:
     """The phases of one run with a checkpoint: every finished phase keeps its numbers, the running one its move."""
 
@@ -576,11 +691,15 @@ class Job:
         self.path = args.checkpoint
         self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if not getattr(args, "control_text", None) else f"_ctext_{args.control_text.split('_')[1]}") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.tie_cost == 0.5 else f"_tie{args.tie_cost:g}") + ("" if args.null == "random" else f"_null{args.null}") + ("" if args.part == "all" else f"_{args.part}")
         self.started = time.time()
+        self.started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
         self.status_at = 0.0
+        install_stop()
         control = [f"kontrola:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.control_draws)))]
         manuscript = [f"rukopis:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.draws)))]
         self.phases = (control if args.part != "rukopis" else []) + (manuscript if args.part != "kontrola" else [])
         self.state: dict = {"done": {}, "phase": None}
+        if self.path:
+            pull_checkpoint(self.path)
         if self.path and self.path.exists():
             self.state = json.loads(self.path.read_text())
             if self.state.get("finished"):
@@ -669,19 +788,21 @@ class Job:
     def save(self, running: dict | None = None) -> None:
         if not self.path:
             return
+        yield_to_older_holder(self.path, self.started_at)
         self.state["phase"] = running
         self.path.parent.mkdir(parents=True, exist_ok=True)
         tmp = self.path.with_suffix(".tmp")
         tmp.write_text(json.dumps(self.state))
         tmp.replace(self.path)
-        self.path.with_suffix(".lock").write_text(f"{os.getpid()} {time.strftime('%Y-%m-%d %H:%M:%S')}\n")
+        write_lock(self.path, self.started_at)
         self.saved_at = time.time()
+        push_checkpoint(self.path)
 
     def finish(self) -> None:
         self.state["finished"] = True
         self.save(None)
         if self.path:
-            self.path.with_suffix(".lock").unlink(missing_ok=True)
+            lock_path(self.path).unlink(missing_ok=True)
 
     def anneal(self, name: str, items: list, n_states: int, big: set, floor: float, start_keys: list[dict] | None = None) -> tuple[float, list[dict], Scorer]:
         """One annealing, resumed from the checkpoint when it is the running phase; its numbers kept when done.
@@ -719,8 +840,14 @@ class Job:
         moves = self.args.moves
         phase_started = time.time()
         for m in range(start, moves):
-            if m % 2000 == 0:
+            if m % 20 == 0:
                 self.status(name, m, cur, best_bits, phase_started, m - start, floor, start_bits)
+            if STOP_REQUESTED:
+                self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "best_bits": best_bits, "best_keys": best_keys or keys, "start_bits": start_bits})
+                print(f"   zastaveno na požádání v tahu {m}, checkpoint uložen", flush=True)
+                sys.exit(STOPPED)
+            if self.path and time.time() - self.saved_at > CHECKPOINT_SECONDS:
+                self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "best_bits": best_bits, "best_keys": best_keys or keys, "start_bits": start_bits})
             t = 0.08 * (1 - m / moves) + 0.001
             s = rng.randrange(n_states)
             if not signs_in[s]:
@@ -748,12 +875,10 @@ class Job:
                     best_bits, best_keys = cur, [dict(k) for k in keys]
             else:
                 sc.undo_all(undo)
-            if self.path and time.time() - self.saved_at > CHECKPOINT_SECONDS:
-                self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "best_bits": best_bits, "best_keys": best_keys or keys, "start_bits": start_bits})
         if best_keys is None or cur <= best_bits:
             best_bits, best_keys = cur, [dict(k) for k in keys]
         sc.set_keys(best_keys)
-        self.state["done"][name] = {"bits": best_bits, "keys": best_keys, "sample": sc.decoded_rows([0])[0][:70]}
+        self.state["done"][name] = {"bits": best_bits, "keys": best_keys, "sample": sc.decoded_rows([0])[0][:70], "seconds": time.time() - phase_started}
         self.save(None)
         return best_bits, best_keys, sc
 

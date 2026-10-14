@@ -1,49 +1,74 @@
 """
-One line per breaker job, across all machines: what runs, what is done, the gain and the verdict, on a human
-scale: "jazykovost" in percent, 0 % = text without structure (the language model on shuffled text), 100 % = the
-real text of the language; the keys by state and the nulls both as percent, the gain in percentage points;
-"slovník" = share of the decoded text covered by real words of five letters or more; "klíč vrácen" = share of
-the letters of the control's text that come back right. Bits only with --bity.
+The watch screen of the breakers across all machines: what runs, in Czech words, with a progress bar of the phase
+and of the whole job, the time run and the time left, and one line of "naděje" (hope): does this job say
+anything about the Voynich text yet. Finished jobs take one line each with their verdict; a machine whose jobs
+all went quiet is one line ("vypadl"); the shards of the brute force are one line per language. The old table
+(jazykovost in percent, states, nulls, gain, lexicon, key given back, chance) is kept under --tabulka.
 
-Source of truth is the checkpoint (data/checkpoints/<job>.json: finished phases with their bits, `finished`);
-the status file (data/lamac_status/<job>.txt) only adds the live progress and the host, and is called dead when
-it is older than --stale minutes while the job is not finished. The status of a finished job is moved to
-data/lamac_status/hotovo/, so that `watch cat data/lamac_status/*.txt` shows only what runs. A finished job stays
-in the overview until it is read and written up; then `--odloz <job>` puts its checkpoint and status into
-zpracovano/ and it leaves the overview (RemoteFox, 13 Oct 2026). The verdict is computed here with the rules of
-lamac.py: control passes with gain >= 0.1 over its null and at least 15 % of the planted cells given back
-(the bits against the plain text are not used: for languages with a mixed corpus the held-out text is far from
-the model and the breaker goes "below the floor" without cheating); manuscript gain >= 0.1 and above
-twice the spread of the nulls is "nad nulou" (or ANO with a class null), below 0.05 or inside the spread is NE.
+Source of truth is the checkpoint (data/checkpoints/<job>.json: finished phases with their bits and seconds,
+`finished`); the status file (data/lamac_status/<job>.txt) adds the live progress and the host, and is called
+quiet when it is older than --stale minutes while the job is not finished. The status of a finished job is
+moved to data/lamac_status/hotovo/. A finished job stays in the overview until it is read and written up; then
+`--odloz <job>` puts its checkpoint and status into zpracovano/ and it leaves the overview (RemoteFox, 13 Oct
+2026). The verdict follows the rules of lamac.py: control passes with gain >= 0.1 over its null and at least
+15 % of the planted cells given back; manuscript gain >= 0.1 and above twice the spread of the nulls is "nad
+nulou", below 0.05 or inside the spread is NE; a wheel family reading worse with the wheel than with one key
+without it is NE as well.
+
+The time left of the whole job: the rest of the running phase plus the phases to come times the length of a
+phase (the mean of the finished phases' seconds when the checkpoint has them, else the running phase's
+projected length). It is a tilde estimate: null phases and key phases take about the same number of moves.
 
 Run from the repository root (the files are synced from every machine; the staging ones by lamac_pull.py):
     ~/voynich_venv/bin/python3 scripts/lamac_prehled.py   (a venv outside the synced tree; .venv in the tree is synced and gets broken)
     watch -n 30 ~/voynich_venv/bin/python3 scripts/lamac_prehled.py
+    ~/voynich_venv/bin/python3 scripts/lamac_prehled.py --tabulka [--bity]
 """
 
 from __future__ import annotations
 
+import os
 import re
 import sys
 import json
 import time
+import shlex
 import random
+import shutil
 import argparse
 from pathlib import Path
+from collections import Counter
 from dataclasses import field
 from dataclasses import dataclass
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 HOST = re.compile(r"@(\S+)")
-PROGRESS = re.compile(r"(kontrola|rukopis) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,]+) tahů/s  zbývá (\S+( min)?)")
+PROGRESS = re.compile(r"@\S+  (\S+) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,.]+) tahů/s  zbývá (\?|\d+)(?: min)?  běží (\d+) min  (\d\d:\d\d):\d\d")
+PROGRAMS_TOTAL = 111859
 PLAIN = re.compile(r"čistý text ([\d.]+) na znak")
 CELLS = re.compile(r"zasazených políček správně (\d+)%|zasazená otočení trefena v (\d+) z (\d+)")
 LEXICON = re.compile(r"slovník ([\d.]+)")
 FLOORS = DATA / "lamac_floors.json"
 LANGS = ("ofr", "latin", "mhg", "oldczech", "frm", "enhg", "me", "castilian", "occitan", "italianmed")
 GAUGE = re.compile(r"dno ([\d.]+) ├.*?┤ ([\d.]+) náhodný klíč\s+teď ([\d.]+)\s+nejlepší ([\d.]+)")
+GOAL = re.compile(r"cíl ≤ ([\d.]+)")
 WIDTH = 22
+BAR = 28
+DEAD_MINUTES = 120
+QUEUE_HOSTS = {"vps": "vps", "pi": "rpi5", "staging": "rfoxstaging", "nb": "t14"}
+LANGUAGE_NAMES = {
+    "ofr": "stará francouzština",
+    "latin": "latina",
+    "italianmed": "italština",
+    "mhg": "středohornoněmčina",
+    "oldczech": "stará čeština",
+    "frm": "střední francouzština",
+    "enhg": "raná nová horní němčina",
+    "me": "střední angličtina",
+    "castilian": "kastilština",
+    "occitan": "okcitánština",
+}
 
 
 def main() -> None:
@@ -52,30 +77,583 @@ def main() -> None:
         for name in args.odloz:
             put_aside(name)
         return
+
+    rows = load_rows(args.stale)
+    if args.tabulka:
+        print_table(rows, args.bity)
+        return
+
+    width, height = screen_size()
+    width = args.sirka or width
+    height = args.vyska or height
+    if width >= 200:
+        print_columns(rows, width, height)
+    else:
+        print_overview(rows)
+
+
+def load_rows(stale_minutes: int) -> list[Row]:
     aside = {p.stem for folder in ("zpracovano", "stare") for p in (DATA / "checkpoints" / folder).glob("*.json")}
-    rows = merged([describe(path, args.stale) for path in sorted(DATA.glob("checkpoints/*.json")) if path.stem not in aside and ".sync-conflict-" not in path.name])
+    pull_checkpoints_from_store(aside)
+    remote = remote_statuses()
+    inflight = remote_inflight()
+    rows = merged([describe(path, stale_minutes, remote.get(path.stem), inflight.get(path.stem), remote_known=bool(remote or inflight)) for path in sorted(DATA.glob("checkpoints/*.json")) if path.stem not in aside and ".sync-conflict-" not in path.name and is_job_name(path.stem)])
     rows.sort(key=lambda r: (host_order(r.host), r.order, r.name))
+    return rows
+
+
+def print_overview(rows: list[Row]) -> None:
+    jobs = [r for r in rows if not r.name.startswith("hruba_")]
+    dead = dead_hosts(rows)
+    alive = [r for r in jobs if r.host not in dead]
+    counts = f"běží {sum(r.order == 0 for r in alive)} · hotovo {sum(r.order == 2 for r in alive)} · ve frontě {sum(r.order == 3 for r in alive)} · ztichlo {sum(r.order == 1 for r in alive)}"
+    print(f"{time.strftime('%H:%M:%S')}  {counts}   (naděje: ○○○○ žádná · ●○○○ nejasná · ●●○○ malá · ●●●○ je · ●●●● velká · ···· ještě neví)")
+    q = queue_counts()
+    if q:
+        print(f"   fronta: čeká {q['ceka']} · běží {q['bezi']} · hotových k zápisu {q['vysledky']} · DLQ {q['dlq']}" + ("   ← spadlé úlohy čekají na opravu" if q["dlq"] else ""))
+    for line in machine_lines():
+        print(line)
+    for host, host_rows in dead.items():
+        last = max(r.age for r in host_rows if r.age is not None)
+        print(f"{host} vypadl: {len(host_rows)} úloh stojí, poslední stav před {span(last)}")
+
+    host = None
+    for r in alive:
+        if r.host != host:
+            host = r.host
+            running = sum(1 for x in alive if x.host == host and x.order == 0)
+            print(f"\n── {host} ──  běží {running}")
+        if r.order == 0:
+            print_running(r)
+        elif r.order == 3:
+            print(f"{human_name(r.name)}   ({r.name})\n   ve frontě, čeká na stroj (checkpoint uložen)")
+        elif r.order == 1:
+            print(f"{human_name(r.name)}   ({r.name})\n   ztichlo před {span(r.age)}, poslední stav: {r.phase_text or '?'}")
+        else:
+            marks, text = hope(r)
+            print(f"{human_name(r.name)}   ({r.name})\n   hotovo · naděje {marks}  {text}")
+
+    waiting = queue_waiting()
+    if waiting:
+        print(f"\n── ve frontě čeká na volný stroj: {waiting} úloh ──  (scripts/lamac_api.py add … přidá další)")
+
+    shards = [r for r in rows if r.name.startswith("hruba_")] + put_aside_shards()
+    if shards:
+        print("\n── hrubá síla přes programy kola ──  (podrobně: scripts/lamac_hruba_rank.py)")
+        for line in brute_force_lines(shards, dead):
+            print(line)
+
+
+def screen_size() -> tuple[int, int]:
+    """(columns, rows) of the terminal: from the controlling tty (watch pipes stdout, so stdout knows nothing),
+    else COLUMNS and LINES, else a wide default."""
+    import fcntl
+    import struct
+    import termios
+    try:
+        with open("/dev/tty") as tty:
+            lines, cols, _, _ = struct.unpack("hhhh", fcntl.ioctl(tty, termios.TIOCGWINSZ, b"\0" * 8))
+            if cols > 0 and lines > 0:
+                return cols, lines
+    except OSError:
+        pass
+    size = shutil.get_terminal_size((230, 50))
+    return int(os.environ.get("COLUMNS", 0) or 0) or size.columns, int(os.environ.get("LINES", 0) or 0) or size.lines
+
+
+JOB_COLUMN = 128
+
+
+def print_columns(rows: list[Row], width: int, height: int) -> None:
+    """Wide screen, top to bottom: the header, the jobs, the results at full width below them. The jobs take the
+    fullest form the height allows: three lines a job with long bars, else one line a job across the width, else
+    one line a job in as many columns as needed."""
+    head = header_lines(rows)
+    rich, lean = result_lines(rows, width, rich=True), result_lines(rows, width, rich=False)
+    full = job_blocks(rows, width)
+    single = job_lines(rows, width)
+    fits = lambda body, results: len(head) + len(body) + len(results) + 2 <= height
+    if fits(full, rich):
+        body, results = full, rich
+    elif fits(single, rich):
+        body, results = single, rich
+    elif fits(single, lean):
+        body, results = single, lean
+    else:
+        room = max(5, height - len(head) - len(lean) - 2)
+        columns_by_width = max(1, width // (JOB_COLUMN + 3))
+        n_columns = max(1, min(columns_by_width, -(-len(single) // room)))
+        narrow = job_lines(rows, JOB_COLUMN)
+        per_column = -(-len(narrow) // n_columns)
+        chunks = [narrow[i * per_column : (i + 1) * per_column] for i in range(n_columns)]
+        body = [" │ ".join((c[k] if k < len(c) else "")[:JOB_COLUMN].ljust(JOB_COLUMN) for c in chunks).rstrip() for k in range(max(len(c) for c in chunks))]
+        results = lean
+    for line in head + body + [""] + results:
+        print(line[:width])
+
+
+def job_blocks(rows: list[Row], width: int) -> list[str]:
+    """The full form: three lines a running job (name, bar with times, hope), one line a finished or quiet one."""
+    dead = dead_hosts(rows)
+    alive = [r for r in rows if r.host not in dead and not r.name.startswith(("hruba_", "sito_"))]
+    bar_w = max(28, min(80, width - 100))
+    lines, host = [], None
+    for r in alive:
+        if r.host != host:
+            host = r.host
+            lines.append(host_header(rows, alive, host))
+        marks, text = hope(r)
+        if r.order == 0:
+            whole = whole_job_left(r)
+            times = f"běží {span(r.elapsed)} · zbývá {span(r.left)}" + (f" · celá úloha ~ {span(whole)}" if whole is not None and whole != r.left else "")
+            lines.append(f"{human_name(r.name)}   ({r.name})")
+            lines.append(f"   {r.phase_text[:34]:<34} {bar(r.pct, bar_w)} {r.pct:>3.0f} %   {times}")
+            lines.append(f"   naděje {marks}  {text}")
+        elif r.order == 3:
+            lines.append(f"{human_name(r.name)}   ({r.name})  ·  ve frontě, čeká na stroj (checkpoint uložen)")
+        elif r.order == 1:
+            lines.append(f"{human_name(r.name)}   ({r.name})  ·  ztichlo před {span(r.age)}, poslední stav: {r.phase_text or '?'}")
+        else:
+            lines.append(f"{human_name(r.name)}   ({r.name})  ·  hotovo · naděje {marks}  {text}")
+    waiting = queue_waiting()
+    if waiting:
+        lines.append(f"── ve frontě čeká {waiting} úloh ──")
+    return lines
+
+
+def header_lines(rows: list[Row]) -> list[str]:
+    jobs = [r for r in rows if not r.name.startswith(("hruba_", "sito_"))]
+    dead = dead_hosts(rows)
+    alive = [r for r in jobs if r.host not in dead]
+    lines = [f"{time.strftime('%H:%M:%S')}  běží {sum(r.order == 0 for r in alive)} · hotovo {sum(r.order == 2 for r in alive)} · ve frontě {sum(r.order == 3 for r in alive)} · ztichlo {sum(r.order == 1 for r in alive)}   naděje: ○○○○ žádná · ●●●● velká · ···· neví"]
+    q = queue_counts()
+    if q:
+        lines.append(f"   fronta: čeká {q['ceka']} · běží {q['bezi']} · hotových k zápisu {q['vysledky']} · DLQ {q['dlq']}" + ("   ← spadlé čekají na opravu" if q["dlq"] else ""))
+    lines += machine_lines()
+    for host, host_rows in dead.items():
+        lines.append(f"   {host} vypadl: {len(host_rows)} úloh stojí, poslední stav před {span(max(r.age for r in host_rows if r.age is not None))}")
+    return lines
+
+
+def host_header(rows: list[Row], alive: list[Row], host: str) -> str:
+    """`── vps ──  běží 4 + 3 střípky (síto 3)`: the jobs listed here plus the shards shown in the results below."""
+    shards = [r for r in rows if r.host == host and r.order == 0 and r.name.startswith(("hruba_", "sito_"))]
+    kinds = ", ".join(f"{kind} {n}" for kind, n in (("síto", sum(r.name.startswith("sito_") for r in shards)), ("hrubá síla", sum(r.name.startswith("hruba_") for r in shards))) if n)
+    extra = f" + {len(shards)} střípků ({kinds})" if shards else ""
+    return f"── {host} ──  běží {sum(1 for x in alive if x.host == host and x.order == 0)}{extra}"
+
+
+def job_lines(rows: list[Row], width: int) -> list[str]:
+    """One line per job, grouped by machine; shards of the brute force and the sieve are on the right side."""
+    bar_w = 16 if width < 200 else 24
+    name_w = min(80, max(40, width - bar_w - 56 - 44))
+    hope_w = max(30, width - name_w - bar_w - 56)
+    dead = dead_hosts(rows)
+    alive = [r for r in rows if r.host not in dead and not r.name.startswith(("hruba_", "sito_"))]
+    lines, host = [], None
+    for r in alive:
+        if r.host != host:
+            host = r.host
+            lines.append(host_header(rows, alive, host))
+        name = human_name(r.name)
+        marks, text = hope(r)
+        if r.order == 0:
+            whole = whole_job_left(r)
+            times = f"{short(r.elapsed):>6} / zbývá {short(r.left):>6}" + (f" / celá ~{short(whole):>6}" if whole is not None and whole != r.left else " " * 14)
+            lines.append(f"  {name[:name_w]:<{name_w}} {bar(r.pct, bar_w)} {r.pct:3.0f} %  {times}  {marks} {text[:hope_w]}")
+        elif r.order == 3:
+            lines.append(f"  {name[:name_w]:<{name_w}} ve frontě, čeká na stroj (checkpoint uložen)")
+        elif r.order == 1:
+            lines.append(f"  {name[:name_w]:<{name_w}} ztichlo před {span(r.age)}, poslední stav: {r.phase_text or '?'}")
+        else:
+            lines.append(f"  {name[:name_w]:<{name_w}} hotovo  {marks} {text[:hope_w + 40]}")
+    waiting = queue_waiting()
+    if waiting:
+        lines.append(f"── ve frontě čeká {waiting} úloh ──")
+    return lines
+
+
+def result_lines(rows: list[Row], width: int, rich: bool = False) -> list[str]:
+    lines = ["── hrubá síla přes programy kola ──"]
+    shards = [r for r in rows if r.name.startswith("hruba_")] + put_aside_shards()
+    dead = dead_hosts(rows)
+    for line in brute_force_lines(shards, dead, with_shards=rich, width=width):
+        lines += [part[:width] for part in line.split("\n")]
+    lines.append("")
+    lines.append("── síto programů kola (šifruj a změř) ──")
+    lines += sieve_lines([r for r in rows if r.name.startswith("sito_")], width, top=8 if rich else 0)
+    return lines
+
+
+def sieve_lines(rows: list[Row], width: int, top: int = 0) -> list[str]:
+    """Per cut layout: the shards' bar, programs sieved, how many beat their null, the best program by gain over
+    the null and by the share of book words over the null's."""
+    by_cuts: dict[str, list[Row]] = {}
+    for r in rows:
+        m = re.search(r"_c([\d-]+)$", r.name)
+        by_cuts.setdefault(m.group(1) if m else "?", []).append(r)
+    lines = []
+    for cuts, rs in sorted(by_cuts.items()):
+        total = int(re.search(r"of(\d+)_", rs[0].name).group(1))
+        done = [r for r in rs if r.order == 2]
+        records = [rec for r in rs for rec in r.records]
+        measured = [rec for rec in records if "inside" in rec]
+        progress = sum(len(r.records) for r in rs) / (PROGRAMS_TOTAL or 1)
+        label = cuts.replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
+        running_hosts = Counter(r.host for r in rs if r.order == 0)
+        where = " · běží " + ", ".join(f"{h} {n}" for h, n in sorted(running_hosts.items())) if running_hosts else ""
+        lines.append(f"   řezy {label:<11} {bar(100 * progress, 20)} {100 * progress:3.0f} %  střípků hotovo {len(done)}/{total} · programů {len(records):,} · s mírami {len(measured):,}".replace(",", " ") + where)
+        if top:
+            lines += packed(shard_lines(rs, total, "sito"), width)
+        if measured:
+            over = sum(1 for rec in measured if rec["gain"] > 0)
+            best_gain = max(measured, key=lambda rec: rec["gain"])
+            best_known = max(measured, key=lambda rec: rec["known_share"] - rec["null_known_share"])
+            lines.append(f"      nad nulou {over} z {len(measured)} · nejlepší zisk {best_gain['gain']:+d} měr: {best_gain['program'][:50]}"[:width])
+            lines.append(f"      slova knihy nejvíc nad nulou {100 * (best_known['known_share'] - best_known['null_known_share']):+.1f} b.: {best_known['program'][:40]} ({best_known['known_share']:.1%} proti {best_known['null_known_share']:.1%})"[:width])
+            if top:
+                lines.append("      nejlepších podle slov knihy nad nulou (●●●● ≥ 20 b., ●●●○ ≥ 10, ●●○○ ≥ 5, ●○○○ > 0):")
+                for rec in sorted(measured, key=lambda rec: (-(rec["known_share"] - rec["null_known_share"]), -rec["gain"]))[:top]:
+                    delta = 100 * (rec["known_share"] - rec["null_known_share"])
+                    level = 4 if delta >= 20 else 3 if delta >= 10 else 2 if delta >= 5 else 1 if delta > 0 else 0
+                    lines.append(f"      {balls(level)}  slova knihy {rec['known_share']:5.1%} (nula {rec['null_known_share']:5.1%}, {delta:+5.1f} b.) · měr {rec['inside']:2d}/36 (nula {rec['null_inside']:2d}) · rámy ×{rec['frames_ratio']:.2f} · krytí {rec['cover']:3.0%}   {rec['program'][:70]}"[:width])
+                lines.append("")
+    return lines or ["   zatím nic"]
+
+
+def print_running(r: Row) -> None:
+    """Three lines: the name, the phase with its bar and times, the hope."""
+    print(f"{human_name(r.name)}   ({r.name})")
+    whole = whole_job_left(r)
+    times = f"běží {span(r.elapsed)} · zbývá {span(r.left)}" + (f" · celá úloha ~ {span(whole)}" if whole is not None else "")
+    print(f"   {r.phase_text:<30} {bar(r.pct)} {r.pct:>3.0f} %   {times}")
+    marks, text = hope(r)
+    print(f"   naděje {marks}  {text}")
+
+
+def hope(r: Row) -> tuple[str, str]:
+    """Four balls (○○○○ none to ●●●● big, ···· unknown) and one sentence: what the job says about the Voynich text, now."""
+    v = r.verdict
+    if r.name.startswith("sito_"):
+        meaning = r.sieve_meaning or "síto šifruje a měří; verdikt až ze žebříčku (zisk nad nulou, slova knihy)"
+        return balls(None), meaning
+    if "KONTROLA neprošla" in v:
+        return balls(0), "žádná: lamač by tuhle šifru ani nenašel, výsledek na rukopisu neříká nic"
+    if "stavy nesou klíč" in v:
+        return balls(4), "VELKÁ: stavy nesou klíč, čti klíče a řádky ve výpisu"
+    if "něco tam je" in v:
+        return balls(2), "malá: něco tam je, jestli šifra nebo jen nakreslené stavy, řekne silnější nula"
+    if "kolo čtení zhoršuje" in v:
+        return balls(0), "žádná: s kolem čte hůř než bez něj" + (f" ({r.single:.2f} bez, {r.states:.2f} s kolem)" if r.single is not None and r.states is not None else "")
+    if "tahle šifra to není" in v:
+        return balls(0), "žádná: tahle šifra to není"
+    if "nerozhodnuto" in v:
+        return balls(1), "nejasná: slabý rozdíl proti nulám"
+
+    control = "kontrola prošla, " if "KONTROLA prošla" in v else ""
+    if r.live_part != "rukopis":
+        return balls(None), control + "zkouší sama sebe; jestli by šifru vůbec našla, řekne až po kontrole"
+    if is_wheel(r.name) and r.single is not None and r.best is not None and r.best > r.single + 0.1:
+        return balls(0), control + f"zatím žádná: s kolem čte hůř než bez něj ({r.single:.2f} bez, {r.best:.2f} s kolem)"
+    if r.states is not None and r.nulls:
+        gain = sum(r.nulls) / len(r.nulls) - r.states
+        level, word = (1, "slabá") if gain < 0.1 else (3, "je")
+        return balls(level), control + f"zatím {word}: nad nulou o {gain:+.2f} bitu ({len(r.nulls)} nuly ze 3)"
+    if r.best is not None:
+        return balls(None), control + f"zatím nic: počítá klíče po stavech, nejlepší {r.best:.2f}" + (f", cíl ≤ {r.goal:.2f}" if r.goal is not None else "")
+    return balls(None), control + "zatím nic k posouzení"
+
+
+def balls(level: int | None) -> str:
+    """0 to 4 filled balls; None = not known yet."""
+    if level is None:
+        return "····"
+    return "●" * level + "○" * (4 - level)
+
+
+def whole_job_left(r: Row) -> float | None:
+    """Minutes to the end of the job: the rest of this phase plus the phases to come times a phase's length."""
+    if r.phase_k is None or r.left is None:
+        return None
+    if r.name.startswith(("sito_", "hruba_")):
+        return r.left
+    phases_left = r.phase_n - r.phase_k
+    if r.done_seconds:
+        phase_minutes = sum(r.done_seconds) / len(r.done_seconds) / 60
+    elif r.pct > 0:
+        phase_minutes = r.left / (1 - r.pct / 100)
+    else:
+        return None
+    return r.left + phases_left * phase_minutes
+
+
+def bar(pct: float, width: int = BAR) -> str:
+    full = int(round(pct / 100 * width))
+    return "█" * full + "░" * (width - full)
+
+
+def short(minutes: float | None) -> str:
+    """`2h23m`, `41m`, `3d2h` for the one-line form."""
+    if minutes is None:
+        return "?"
+    if minutes < 60:
+        return f"{minutes:.0f}m"
+    hours, rest = divmod(minutes, 60)
+    if hours < 24:
+        return f"{hours:.0f}h{rest:02.0f}m"
+    days, hours = divmod(hours, 24)
+    return f"{days:.0f}d{hours:.0f}h"
+
+
+def span(minutes: float | None) -> str:
+    if minutes is None:
+        return "?"
+    if minutes < 60:
+        return f"{minutes:.0f} min"
+    hours, rest = divmod(minutes, 60)
+    if hours < 24:
+        return f"{hours:.0f} h {rest:.0f} min"
+    days, hours = divmod(hours, 24)
+    return f"{days:.0f} d {hours:.0f} h"
+
+
+def dead_hosts(rows: list[Row]) -> dict[str, list[Row]]:
+    """Hosts whose every job went quiet hours ago: the machine is gone, not the jobs."""
+    by_host: dict[str, list[Row]] = {}
+    for r in rows:
+        by_host.setdefault(r.host, []).append(r)
+    return {host: rs for host, rs in by_host.items() if rs and all(r.order == 1 and (r.age or 0) > DEAD_MINUTES for r in rs)}
+
+
+def pull_checkpoints_from_store(skip: set[str]) -> None:
+    """Checkpoints other machines pushed into the store, when they got further than the local copies."""
+    from lamac_api import Api
+    api = Api.from_config_or_none()
+    if api is None:
+        return
+    try:
+        api.sync_checkpoints_to(DATA / "checkpoints", skip)
+    except (OSError, ValueError):
+        return
+
+
+KNOWN_MACHINES = ("rpi5", "vps", "rfoxstaging", "shoggden", "t14")
+
+
+def machine_lines() -> list[str]:
+    """One line per machine from the store: alive with its slots and memory, or silent (no runner, or dead)."""
+    from lamac_api import Api
+    api = Api.from_config_or_none()
+    if api is None:
+        return []
+    try:
+        alive = api.machines()
+    except (OSError, ValueError):
+        return []
+    lines = []
+    for host in sorted(set(KNOWN_MACHINES) | set(alive)):
+        m = alive.get(host)
+        if m:
+            lines.append(f"   {host:<12} běží {m['running']}/{m['slots']} · volná paměť {m['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, time.time() - m['time']):.0f} s" + (" · všechna jádra" if m.get("all_cores") else ""))
+        else:
+            lines.append(f"   {host:<12} nehlásí se (runner neběží, nebo stroj spadl)")
+    return lines
+
+
+def remote_inflight() -> dict[str, dict]:
+    """{job: {"host", "fresh"}} for every job some runner holds right now (the store's inflight and heartbeat)."""
+    from lamac_api import Api
+    api = Api.from_config_or_none()
+    if api is None:
+        return {}
+    try:
+        return {job: {"host": info.get("host", "?"), "fresh": api.heartbeat(job) is not None} for job, info in api.inflight().items() if isinstance(info, dict)}
+    except (OSError, ValueError):
+        return {}
+
+
+def remote_statuses() -> dict[str, dict]:
+    """{job: {"host", "time", "text"}} from the store of rfox_api (written by every runner each round), or nothing
+    when this machine has no credentials or the API is down: then the synced status files serve."""
+    from lamac_api import Api
+    api = Api.from_config_or_none()
+    if api is None:
+        return {}
+    try:
+        return {job: v for job, v in api.statuses().items() if isinstance(v, dict) and "text" in v}
+    except (OSError, ValueError):
+        return {}
+
+
+def queue_counts() -> dict[str, int]:
+    """The queues of rfox_api (waiting, running, results unread, DLQ); empty when this machine has no credentials."""
+    from lamac_api import Api
+    api = Api.from_config_or_none()
+    if api is None:
+        return {}
+    try:
+        return api.queue_counts()
+    except (OSError, ValueError):
+        return {}
+
+
+def queue_waiting() -> int | None:
+    return queue_counts().get("ceka")
+
+
+def put_aside_shards() -> list[Row]:
+    """Shards already written up (checkpoints/zpracovano, stare): finished, they still count in the bar."""
+    rows = []
+    for folder in ("zpracovano", "stare"):
+        for path in sorted((DATA / "checkpoints" / folder).glob("hruba_*.json")):
+            row = Row(path.stem, order=2)
+            row.records = json.loads(path.read_text()).get("records", [])
+            rows.append(row)
+    return rows
+
+
+def brute_force_lines(shards: list[Row], dead: dict[str, list[Row]], with_shards: bool = False, width: int = 120) -> list[str]:
+    """One line per language: the shards' bar, the programs annealed, how many beat no wheel, the hope; with
+    with_shards a line and a bar for every shard that is not finished."""
+    by_lang: dict[str, list[Row]] = {}
+    for r in shards:
+        by_lang.setdefault(lang_of(r.name), []).append(r)
+
+    lines = []
+    for lang, rs in sorted(by_lang.items()):
+        total = int(re.search(r"of(\d+)_", rs[0].name).group(1))
+        done = [r for r in rs if r.order == 2]
+        running = [r for r in rs if r.order == 0]
+        stalled = [r for r in rs if r.order == 1]
+        records = [rec for r in rs for rec in r.records if "skipped" not in rec]
+        better = sum(1 for rec in records if rec["vs_single"] > 0 and rec["gain"] > 0)
+        best = max((min(rec["gain"], rec["vs_single"]) for rec in records), default=None)
+        per_shard = max((sum(1 for rec in r.records if "skipped" not in rec) for r in done), default=0)
+        progress = len(done) + (sum(min(1.0, sum(1 for rec in r.records if "skipped" not in rec) / per_shard) for r in running + stalled) if per_shard else 0)
+        hosts = ", ".join(sorted({r.host for r in stalled if r.host in dead}))
+        state = f"{len(done)}/{total} střípků hotovo · běží {len(running)}" + (f" · stojí {len(stalled)}" + (f" ({hosts} vypadl)" if hosts else "") if stalled else "")
+        numbers = f"prožíháno {len(records):,}".replace(",", " ") + f" · lepší než bez kola {better}" + (f" · nejlepší {best:+.2f}" if best is not None else "")
+        word = "je co číst, pusť lamac_hruba_rank.py" if better else ("žádná: každý program čte hůř než bez kola" if records else "zatím nic")
+        lines.append(f"   {LANGUAGE_NAMES.get(lang, lang):<24} {bar(100 * progress / total)} {state}\n   {'':<24} {numbers}   naděje: {word}")
+        if with_shards:
+            lines += packed(shard_lines(rs, total, "hruba"), width)
+    return lines
+
+
+def shard_lines(rs: list[Row], total: int, family: str) -> list[str]:
+    """A bar for every shard that is not finished: programs done against the shard's share, the machine."""
+    out = []
+    for r in sorted((r for r in rs if r.order != 2), key=lambda r: int(re.search(rf"{family}_(\d+)of", r.name).group(1))):
+        done_all = len(r.records)
+        expected_all = PROGRAMS_TOTAL // int(re.search(r"of(\d+)_", r.name).group(1))
+        shard_no = int(re.search(rf"{family}_(\d+)of", r.name).group(1)) + 1
+        out.append(f"střípek {shard_no:>2}/{total} {bar(100 * min(1.0, done_all / expected_all), 16)} {100 * done_all / expected_all:3.0f} % {done_all:>5,}/{expected_all:,} {'běží' if r.order == 0 else 'stojí'} @{r.host:<11}".replace(",", " "))
+    return out
+
+
+def packed(items: list[str], width: int, cell: int = 72) -> list[str]:
+    """Short lines side by side, as many per line as the width takes."""
+    per_line = max(1, (width - 6) // (cell + 2))
+    return ["      " + "  ".join(item[:cell].ljust(cell) for item in items[i : i + per_line]).rstrip() for i in range(0, len(items), per_line)]
+
+
+FAMILIES = ("teorie_", "hruba_", "sito_", "jadro_", "kolo_", "prstenec", "slovo_", "slozeny_", "jednotky_", "table_", "states64_", "states144_", "position_", "page_")
+
+
+def is_job_name(name: str) -> bool:
+    """A checkpoint of a breaker family; anything else in checkpoints/ (a stray test file) is not shown."""
+    return name.startswith(FAMILIES)
+
+
+def human_name(name: str) -> str:
+    """The job in Czech words: the family, its settings, the language."""
+    lang = lang_of(name)
+    language = LANGUAGE_NAMES.get(lang, lang)
+    extras = []
+    if name.endswith("_kontrola"):
+        extras.append("jen kontrola")
+    if name.endswith("_rukopis"):
+        extras.append("jen rukopis")
+    if "_cap6" in name:
+        extras.append("homofony 6")
+    if "_tie0" in name:
+        extras.append("klíč volný per stav")
+    if "_nullclass" in name:
+        extras.append("nula drží třídu slova")
+    if "_ctext_" in name:
+        extras.append("kontrola z jiného žánru")
+    if "_ee" in name:
+        extras.append("lavice jako e e")
+    tail = f", {language}" + (f" ({', '.join(extras)})" if extras else "")
+
+    m = re.match(r"jadro_(letter|syllable)_", name)
+    if m:
+        return f"jádro slova → {'písmeno' if m.group(1) == 'letter' else 'slabika'}" + tail
+    m = re.match(r"teorie_o(\d)_v(\d+)_(pageline|page|line)(_proj)?(?:_(?!s\d+_)([a-z][a-z0-9]*?))?(?:_s(\d+))?_" + lang, name)
+    if m:
+        side = "řada sedmnácti" if m.group(1) == "2" else "kruh 4"
+        written = {"1": "1", "3": "3", "13": "1 i 3"}[m.group(2)]
+        turning = {"line": "řádek", "page": "stránka", "pageline": "stránka + řádek"}[m.group(3)]
+        sample = f", {m.group(6)} stránek" if m.group(6) else ""
+        return f"stroj z teorie: otevřená strana {side}, psaný prstenec {written}, otočení per {turning}{sample}" + tail
+    m = re.match(r"hruba_(\d+)of(\d+)_", name)
+    if m:
+        return f"hrubá síla přes programy kola, střípek {int(m.group(1)) + 1}/{m.group(2)}" + tail
+    m = re.match(r"sito_(\d+)of(\d+)_[a-z]+_c([\d-]+)", name)
+    if m:
+        cuts = m.group(3).replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
+        return f"síto programů kola (šifruj a změř), řezy {cuts}, střípek {int(m.group(1)) + 1}/{m.group(2)}" + tail
+    m = re.match(r"kolo_(shift|facing)_step(x|\d+)(_row12s)?(?:_(line|page|pageline))?_", name)
+    if m:
+        mode = "otočení" if m.group(1) == "shift" else "proti sobě"
+        step = "krok hledaný" if m.group(2) == "x" else f"krok {m.group(2)}"
+        turning = {"line": "řádek", "page": "stránka", "pageline": "stránka + řádek", None: "stav slova"}[m.group(4)]
+        row12 = ", dvanácté místo s" if m.group(3) else ""
+        return f"kolo řada → řada, {mode}, {step}, otočení per {turning}{row12}" + tail
+    m = re.match(r"prstenec(1|3|13)(_pageline)?_", name)
+    if m:
+        written = {"1": "1", "3": "3", "13": "1 i 3"}[m.group(1)]
+        return f"dvojník na kole 4, psaný prstenec {written}, otočení per {'stránka + řádek' if m.group(2) else 'řádek'}" + tail
+    if name.startswith("slovo_"):
+        return "slovo = písmeno" + tail
+    if name.startswith("slozeny_"):
+        return "složený stroj z prstenců" + tail
+    if name.startswith("jednotky_"):
+        return "jednotky z více glyfů" + tail
+    if name.startswith("table_"):
+        return f"kolo jako tabulka pravidel ({name[6:]})"
+    m = re.match(r"(states64|states144|position|page)_", name)
+    if m:
+        state = {"states64": "64 stavů slova", "states144": "144 stavů slova", "position": "místo ve slově", "page": "stránka"}[m.group(1)]
+        return f"klíč podle stavu: {state}" + tail
+    return name
+
+
+def print_table(rows: list[Row], bits_too: bool) -> None:
     width = max(len(r.name) for r in rows) if rows else 20
     print(f"{time.strftime('%H:%M:%S')}  úloh {len(rows)}: běží {sum(r.order == 0 for r in rows)}, hotovo {sum(r.order == 2 for r in rows)}, ztichlo {sum(r.order == 1 for r in rows)}\n")
     print("jazykovost: 0 % = text bez struktury, 100 % = skutečný text jazyka (přes 100 % = modelu se to líbí víc než skutečná ukázka, u latiny a němčiny běžné);")
     print("zisk = stavy − nuly v procentních bodech; slovník = podíl rozluštěného textu ve skutečných slovech; klíč vrácen = písmen kontroly správně\n")
-    bits_head = f" {'jeden':>5} {'stavy':>5} {'nuly':>17}" if args.bity else ""
+    bits_head = f" {'jeden':>5} {'stavy':>5} {'nuly':>17}" if bits_too else ""
     print(f"{'úloha':<{width}}  {'kde':<12} {'stav':<30} {'bez kola':>8} {'stavy':>6} {'nuly':>6} {'zisk':>6} {'slovník':>8} {'klíč vrácen':>11} {'šance':>6}{bits_head}  verdikt")
     host = None
     for r in rows:
         if r.host != host:
             host = r.host
             print(f"\n── {host} ──  běží {sum(1 for x in rows if x.host == host and x.order == 0)}, hotovo {sum(1 for x in rows if x.host == host and x.order == 2)}")
-        bits = f" {fmt(r.single):>5} {fmt(r.states):>5} {' '.join(f'{b:.2f}' for b in r.nulls) or '-':>17}" if args.bity else ""
+        bits = f" {fmt(r.single):>5} {fmt(r.states):>5} {' '.join(f'{b:.2f}' for b in r.nulls) or '-':>17}" if bits_too else ""
         print(f"{r.name:<{width}}  {r.host:<12} {r.state[:30]:<30} {pct(r.pct_single):>8} {pct(r.pct_states):>6} {pct(r.pct_nulls):>6} {pct(r.pct_gain, '+'):>6} {pct(None if r.lexicon is None else r.lexicon * 100):>8} {pct(r.cells):>11} {('-' if r.score is None else f'{r.score:.0f}'):>6}{bits}  {r.verdict}")
 
 
 def put_aside(name: str) -> None:
+    from lamac_api import Api
+    api = Api.from_config_or_none()
+    if api is not None:
+        api.forget_job(name)
     moved = []
-    for folder, suffixes in (("checkpoints", (".json", ".lock")), ("lamac_status", (".txt",)), ("lamac_status/hotovo", (".txt",))):
-        for suffix in suffixes:
-            path = DATA / folder / f"{name}{suffix}"
-            if path.exists():
+    for folder, patterns in (("checkpoints", (f"{name}.json", f"{name}.lock*")), ("lamac_status", (f"{name}.txt",)), ("lamac_status/hotovo", (f"{name}.txt",))):
+        for pattern in patterns:
+            for path in (DATA / folder).glob(pattern):
                 target = DATA / "checkpoints" / "zpracovano" if folder == "checkpoints" else DATA / "lamac_status" / "zpracovano"
                 target.mkdir(parents=True, exist_ok=True)
                 path.replace(target / path.name)
@@ -83,12 +661,8 @@ def put_aside(name: str) -> None:
     print(f"{name}: odloženo {', '.join(moved) or 'nic'}")
 
 
-QUEUE_HOSTS = {"vps": "vps", "pi": "rpi5", "staging": "rfoxstaging"}
-
-
 def host_from_queues(name: str) -> str:
     """The machine whose jobs file lists the job (for statuses written before the hostname was added)."""
-    import shlex
     from lamac_queue import job_name
     for key, host in QUEUE_HOSTS.items():
         path = DATA / f"lamac_jobs_{key}.txt"
@@ -178,60 +752,58 @@ def host_order(host: str) -> tuple[int, str]:
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--odloz", nargs="*", help="jobs read and written up: their checkpoint and status go to zpracovano/ and leave the overview; the run files stay")
-    p.add_argument("--bity", action="store_true", help="show the raw bits beside the percentages")
-    p.add_argument("--stale", type=int, default=9, help="minutes after which a status without progress counts as dead")
+    p.add_argument("--tabulka", action="store_true", help="the old table of percentages instead of the blocks")
+    p.add_argument("--bity", action="store_true", help="with --tabulka: show the raw bits beside the percentages")
+    p.add_argument("--stale", type=int, default=9, help="minutes after which a status without progress counts as quiet")
+    p.add_argument("--sirka", type=int, default=None, help="columns of the screen (job columns from 200 up); default from the terminal")
+    p.add_argument("--vyska", type=int, default=None, help="rows of the screen (how many job columns are needed); default from the terminal")
     return p.parse_args()
 
 
-@dataclass
-class Row:
-    name: str
-    host: str = "?"
-    state: str = ""
-    order: int = 0
-    single: float | None = None
-    states: float | None = None
-    nulls: list[float] = field(default_factory=list)
-    gain: float | None = None
-    verdict: str = ""
-    gauge: str = ""
-    pct_single: float | None = None
-    pct_states: float | None = None
-    pct_nulls: float | None = None
-    pct_gain: float | None = None
-    lexicon: float | None = None
-    cells: int | None = None
-    score: float | None = None
+def locked_alive(checkpoint: Path) -> bool:
+    """A fresh lock of this machine with a live pid: the job runs here by hand, outside any runner."""
+    import lamac_queue
+    return lamac_queue.locked_here(checkpoint)
 
 
-def describe(checkpoint: Path, stale_minutes: int) -> Row:
+def describe(checkpoint: Path, stale_minutes: int, remote: dict | None = None, held: dict | None = None, remote_known: bool = False) -> Row:
     row = Row(checkpoint.stem)
     saved = json.loads(checkpoint.read_text())
     done = saved.get("done", {})
+    row.records = saved.get("records", [])
     part = "rukopis" if any(k.startswith("rukopis:") for k in done) or saved.get("phase", {}) and saved["phase"]["name"].startswith("rukopis") else "kontrola"
     if "rukopis:states" in done or any(k.startswith("rukopis:null") for k in done):
         part = "rukopis"
+    row.live_part = part
     control = numbers(done, "kontrola")
     manuscript = numbers(done, "rukopis")
     live = manuscript if part == "rukopis" else control
     row.single, row.states, row.nulls = live
+    row.done_seconds = [v["seconds"] for v in done.values() if isinstance(v, dict) and "seconds" in v]
     status = DATA / "lamac_status" / f"{row.name}.txt"
-    age = (time.time() - status.stat().st_mtime) / 60 if status.exists() else None
+    row.age = (time.time() - status.stat().st_mtime) / 60 if status.exists() else None
     text = status.read_text() if status.exists() else ""
+    if remote and (row.age is None or (time.time() - remote["time"]) / 60 < row.age):
+        row.age, text = (time.time() - remote["time"]) / 60, remote["text"]
     moved = DATA / "lamac_status" / "hotovo" / f"{row.name}.txt"
     host = HOST.search(text) or HOST.search(moved.read_text() if moved.exists() else "")
-    row.host = host.group(1) if host else host_from_queues(row.name)
+    row.host = host.group(1) if host else (remote or {}).get("host") or (held or {}).get("host") or host_from_queues(row.name)
+    read_progress(row, text)
     if saved.get("finished"):
         row.order, row.state = 2, "hotovo"
         if status.exists():
             done_dir = status.parent / "hotovo"
             done_dir.mkdir(exist_ok=True)
             status.replace(done_dir / status.name)
-    elif age is not None and age < stale_minutes:
-        m = PROGRESS.search(text)
-        row.state = f"{m.group(1)} {m.group(2)}/{m.group(3)} {m.group(4)} {m.group(5)}%, {m.group(7)}" if m else "běží"
+    elif held is None and remote_known and not locked_alive(checkpoint):
+        row.order, row.state, row.phase_text = 3, "ve frontě, čeká na stroj", "ve frontě, čeká na stroj"
+    elif row.age is not None and row.age < stale_minutes:
+        row.state = f"{row.phase_text} {row.pct:.0f}%, {span(row.left)}" if row.phase_k else "běží"
+    elif held and held.get("fresh"):
+        row.state, row.phase_text, row.age = "běží (bez stavu)", "běží, stav ještě nepíše", 0.0
+        shard_progress_from_checkpoint(row)
     else:
-        row.order, row.state = 1, f"ztichlo před {age:.0f} min" if age is not None else "bez stavu"
+        row.order, row.state = 1, f"ztichlo před {row.age:.0f} min" if row.age is not None else "bez stavu"
     plain, cells, lexicon = run_file_plain(row.name)
     row.cells, row.lexicon = cells, lexicon
     row.gain, row.verdict = judge(row.name, control, manuscript, plain, cells)
@@ -247,6 +819,46 @@ def describe(checkpoint: Path, stale_minutes: int) -> Row:
     if row.pct_states is not None and row.pct_nulls is not None:
         row.pct_gain = row.pct_states - row.pct_nulls
     return row
+
+
+def shard_progress_from_checkpoint(row: Row) -> None:
+    """A shard (sieve, brute force) that writes no status yet: its progress from the records of its checkpoint,
+    the programs done against the programs of the shard, the time from the seconds the records carry."""
+    m = re.match(r"(?:sito|hruba)_(\d+)of(\d+)_", row.name)
+    if not m or not row.records:
+        return
+    expected = PROGRAMS_TOTAL // int(m.group(2))
+    done = len(row.records)
+    seconds = [r.get("seconds", 0) for r in row.records if "seconds" in r]
+    row.pct = min(100.0, 100.0 * done / max(1, expected))
+    row.phase_k, row.phase_n = 1, 1
+    row.phase_text = f"programů {done:,}/{expected:,}".replace(",", " ")
+    if seconds:
+        row.elapsed = sum(seconds) / 60
+        row.left = (expected - done) * (sum(seconds) / len(seconds)) / 60
+
+
+def read_progress(row: Row, status_text: str) -> None:
+    """The live numbers of the status head and gauge into the row: phase, percent, times, best bits, goal."""
+    m = PROGRESS.search(status_text)
+    if m:
+        part, k, n, label, pct_, speed, left, elapsed, stamp = m.groups()
+        row.phase_k, row.phase_n = int(k), int(n)
+        row.phase_text = f"{part} {k}/{n} · {label}"
+        row.pct = float(pct_)
+        row.speed = float(speed.replace(",", ""))
+        row.left = None if left == "?" else float(left)
+        row.elapsed = float(elapsed)
+        row.stamp = stamp
+    g = GAUGE.search(status_text)
+    if g:
+        row.floor, row.start_bits, row.now, row.best = (float(v) for v in g.groups())
+    goal = GOAL.search(status_text)
+    if goal:
+        row.goal = float(goal.group(1))
+    meaning = re.search(r"co to znamená: (.+)", status_text)
+    if meaning:
+        row.sieve_meaning = meaning.group(1).strip()
 
 
 def gauge_of(row: Row, status_text: str) -> str:
@@ -268,10 +880,10 @@ def gauge_of(row: Row, status_text: str) -> str:
 
 
 def axis(low: float, high: float, marks: list[tuple[float, str]]) -> str:
-    span = max(0.05, high - low)
+    span_ = max(0.05, high - low)
     cells = [" "] * WIDTH
     for value, mark in marks:
-        i = int(round((value - low) / span * (WIDTH - 1)))
+        i = int(round((value - low) / span_ * (WIDTH - 1)))
         cells[max(0, min(WIDTH - 1, i))] = mark
     return f"{low:.2f} ├{''.join(cells).replace(' ', '─')}┤ {high:.2f}"
 
@@ -352,6 +964,45 @@ def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cel
 
 def fmt(value: float | None, sign: str = "") -> str:
     return "-" if value is None else f"{value:{sign}.2f}"
+
+
+@dataclass
+class Row:
+    name: str
+    host: str = "?"
+    state: str = ""
+    order: int = 0
+    live_part: str = "kontrola"
+    single: float | None = None
+    states: float | None = None
+    nulls: list[float] = field(default_factory=list)
+    gain: float | None = None
+    verdict: str = ""
+    gauge: str = ""
+    pct_single: float | None = None
+    pct_states: float | None = None
+    pct_nulls: float | None = None
+    pct_gain: float | None = None
+    lexicon: float | None = None
+    cells: int | None = None
+    score: float | None = None
+    records: list[dict] = field(default_factory=list)
+    done_seconds: list[float] = field(default_factory=list)
+    age: float | None = None
+    phase_k: int | None = None
+    phase_n: int = 0
+    phase_text: str = ""
+    pct: float = 0.0
+    speed: float | None = None
+    left: float | None = None
+    elapsed: float | None = None
+    stamp: str = ""
+    floor: float | None = None
+    start_bits: float | None = None
+    now: float | None = None
+    best: float | None = None
+    goal: float | None = None
+    sieve_meaning: str = ""
 
 
 if __name__ == "__main__":

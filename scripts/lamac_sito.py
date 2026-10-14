@@ -1,0 +1,321 @@
+"""
+The sieve of wheel procedures run forwards (RemoteFox, 14 Oct 2026 evening: "zkusit to opačně; generovat tím šifry
+a podívat se na jejich statistické properties; pokud nedělají voynichštinu, tak víme, že to nebude ono"). For a
+program on the wheel of f57v and a device variant (where the wheel is cut), real Old French is enciphered with the
+program, and the text that comes out is held against the manuscript: first the cheap counts that a key cannot
+change (how many kinds of endings, beginnings and frames the device produces against the manuscript's), then, for
+the programs that survive, the 38 measures of metrics.py against the range of language B. A program that writes
+three times as many frames as the book has, or misses most of the measures, is out before any annealing.
+
+Device   the cut between rings 2 and 3 is sure (RemoteFox); the second cut, if any, is between 1 and 2 or
+         between 3 and 4 (--cuts 23, 23+12, 23+34): every cut is one more turn. The centre goes with ring 4.
+Text     the held-out text of the language, as many words as the manuscript sample (--words), shaped into the
+         paragraphs and lines of language B (metrics.in_lines_of_b); the turns are set per paragraph (page) and
+         advance one click per line (pageline, as the breakers run).
+Key      letter -> item of the start ring: random keys (--keys) and one by frequency (the commonest letters on the
+         items that write the commonest pieces); the best key counts. A letter whose piece is None is dropped.
+Counts   kinds of endings, beginnings and frames (word_parts) in the enciphered text against the manuscript's on
+         the same number of words; a program that makes MORE kinds than --ratio times the manuscript's is out
+         (RemoteFox: a turn that multiplies the endings is not it); fewer kinds never put a program out, since
+         the key uses only as many items as the alphabet has letters.
+Measures metrics.measured on the stack "careful" against metrics.ranges("careful", "B"): how many of the measures
+         fall inside, and the share of the enciphered words that are words of the book ("words found in B").
+Null     the same program on the wheel with the text of every ring shuffled among its arcs (as lamac_hruba); the
+         verdict of a program is its distance from its null (gain = inside - null_inside, and the known share
+         against the null's), never the bare count: the calibration program scores 4 of 36 and so does its null,
+         so the measures alone see the lengths of the pieces, not the text of the wheel. A sieve where every
+         program ties with its null has not seen the wheel; it says nothing about the book.
+Calibration (--calibrate): the manuscript's own pages must pass both verdicts, Old French under a plain random
+         substitution of letters by glyphs must fail the measures, and Old French enciphered with the program of
+         the I120 calibration (k2 below proj_below) must not be put out by the counts; its measures are the
+         baseline of what a wheel program scores.
+
+Run from data/:
+PYTHONPATH=../scripts python ../scripts/lamac_sito.py --calibrate
+PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs $VOYNICH_PROGRAMS --shard 0 --shards 12 --lang ofr --cuts 23+12 --checkpoint checkpoints/sito_0of12_ofr_c23-12.json
+"""
+
+from __future__ import annotations
+
+import sys
+import json
+import time
+import random
+import argparse
+from pathlib import Path
+from collections import Counter
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lamac  # noqa: E402
+import metrics  # noqa: E402
+import lamac_kolo as kolo  # noqa: E402
+import wheel_programs as wp  # noqa: E402
+from lines import GLYPHS  # noqa: E402
+from word_parts import parts  # noqa: E402
+from language_model import Language  # noqa: E402
+
+STACK = "careful"
+CUTS = {"23": ((2, 3),), "23+12": ((2, 3), (1, 2)), "23+34": ((2, 3), (3, 4))}
+
+
+def main() -> None:
+    args = parse_args()
+    rng = random.Random(args.seed)
+    wheel = wp.Wheel(kolo.load_rings())
+    book = manuscript_reference(args.words)
+    bounds = metrics.ranges(STACK, "B")
+    known = metrics.known_words(STACK)
+    print(f"rukopis ({book['words']} slov): koncovek {book['endings']}, začátků {book['beginnings']}, rámů {book['frames']}; měr v rozpětí {len(bounds)}", flush=True)
+    if args.calibrate:
+        calibrate(book, bounds, known, args, rng)
+        return
+
+    lang = Language(args.lang, "medieval")
+    plain = plain_words(lang, args.words, rng)
+    cuts = CUTS[args.cuts]
+    records = json.loads(args.checkpoint.read_text()).get("records", []) if args.checkpoint and args.checkpoint.exists() else []
+    done = {r["program"] for r in records}
+    started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
+    if args.checkpoint:
+        lamac.pull_checkpoint(args.checkpoint)
+        lamac.yield_to_older_holder(args.checkpoint, started_at)
+        lamac.write_lock(args.checkpoint, started_at)
+    programs = read_programs(Path(args.programs), args.shard, args.shards) if args.programs else [wp.Program(2, ("below",), "proj_below")]
+    print(f"programů v střípku {len(programs)}, řezy {args.cuts}, jazyk {args.lang}, slov {len(plain)}", flush=True)
+    lamac.install_stop()
+    run_started, run_done = time.time(), 0
+    for k, prog in enumerate(programs):
+        if lamac.stop_requested():
+            print("   zastaveno na požádání mezi programy, checkpoint uložen", flush=True)
+            sys.exit(lamac.STOPPED)
+        name = str(prog)
+        if name in done:
+            continue
+        if args.checkpoint:
+            write_status(args, k, len(programs), name, run_started, run_done, records)
+        t = time.time()
+        line = sieve(wheel, prog, cuts, plain, book, bounds, known, args, rng)
+        line["program"] = name
+        line["seconds"] = round(time.time() - t, 1)
+        records.append(line)
+        run_done += 1
+        print(f"   {name:<60} koncovky ×{line['endings_ratio']:.2f} rámy ×{line['frames_ratio']:.2f} | " + (f"měr v rozpětí {line['inside']}/{line['measures']} (nula {line['null_inside']}, zisk {line['gain']:+d}) | slov knihy {line['known_share']:.1%} (nula {line['null_known_share']:.1%})" if "inside" in line else ("měření selhalo (text příliš chudý)" if line.get("measured_failed") else "vynechán: víc druhů než kniha")) + f" | {line['seconds']} s", flush=True)
+        if args.checkpoint:
+            save(args.checkpoint, records, False, started_at)
+    if args.checkpoint:
+        save(args.checkpoint, records, True, started_at)
+        lamac.lock_path(args.checkpoint).unlink(missing_ok=True)
+
+
+def read_programs(path: Path, shard: int, shards: int) -> list[wp.Program]:
+    """Every shards-th program of the list (wheel_programs_list.jsonl: the tables file without the tables, or the
+    tables file itself) from the shard-th."""
+    out = []
+    with path.open() as f:
+        for k, line in enumerate(f):
+            if k % shards != shard:
+                continue
+            d = json.loads(line)
+            out.append(wp.Program(d["start"], tuple(d["path1"]), d["emit1"], tuple(d["path2"]) if d.get("path2") is not None else None, d.get("emit2"), d.get("join", "cat")))
+    return out
+
+
+def sieve(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], book: dict, bounds: dict, known, args, rng: random.Random) -> dict:
+    """The program on the real wheel: the counts for every key, the best key's measures when the counts allow."""
+    best = None
+    for key in keys_for(wheel, prog, plain, args.keys, rng):
+        text = encipher(wheel, prog, cuts, plain, key, rng)
+        counts = count_kinds(text)
+        line = {"cuts": args.cuts, "words": counts["words"], "endings": counts["endings"], "beginnings": counts["beginnings"], "frames": counts["frames"],
+                "endings_ratio": counts["endings"] / max(1, book["endings"]), "frames_ratio": counts["frames"] / max(1, book["frames"]), "cover": counts["words"] / max(1, len(plain))}
+        if best is None or abs(line["frames_ratio"] - 1) < abs(best[0]["frames_ratio"] - 1):
+            best = (line, text, key)
+    line, text, key = best
+    if max(line["endings_ratio"], line["frames_ratio"]) > args.ratio or line["cover"] < 0.3:
+        return line
+    values = measure(text, known)
+    if values is None:
+        line["measured_failed"] = True
+        return line
+    line["inside"] = len(metrics.inside(values, bounds))
+    line["measures"] = len(bounds)
+    line["known_share"] = round(float(values.get("words found in B", 0.0)), 4)
+    shuffled = encipher(shuffled_wheel(wheel, rng), prog, cuts, plain, key, rng)
+    null_values = measure(shuffled, known) if count_kinds(shuffled)["words"] else None
+    if null_values is not None:
+        line["null_inside"] = len(metrics.inside(null_values, bounds))
+        line["null_known_share"] = round(float(null_values.get("words found in B", 0.0)), 4)
+    else:
+        line["null_inside"], line["null_known_share"] = 0, 0.0
+    line["gain"] = line["inside"] - line["null_inside"]
+    return line
+
+
+def measure(text: metrics.Text, known) -> dict | None:
+    """The measures, or None when the text is too degenerate for them (a measure without a data point)."""
+    import statistics
+    try:
+        return metrics.measured(text, known)
+    except (statistics.StatisticsError, ZeroDivisionError, ValueError):
+        return None
+
+
+def encipher(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], key: dict[str, int], rng: random.Random) -> metrics.Text:
+    """Every word of the plain text as the pieces of its letters; the turns per paragraph, one click more per
+    line; letters without a piece are dropped, words that come out empty are dropped."""
+    out: list[tuple[str, ...]] = []
+    shape = metrics.shape_of_b()
+    at = 0
+    text: metrics.Text = []
+    for paragraph in shape:
+        offsets = {cut: rng.randrange(kolo.TURNS) for cut in cuts}
+        lines_out = []
+        for k, size in enumerate(paragraph):
+            if at >= len(plain):
+                break
+            turn = {cut: (offsets[cut] + k) % kolo.TURNS for cut in cuts}
+            words = []
+            for word in plain[at : at + size]:
+                glyphs: list[str] = []
+                for letter in word:
+                    if letter not in key:
+                        continue
+                    piece = wheel.run(prog, key[letter], turn)
+                    if piece:
+                        glyphs.extend(GLYPHS.findall(piece))
+                if glyphs:
+                    words.append(tuple(glyphs))
+            at += size
+            if words:
+                lines_out.append(words)
+        if lines_out:
+            text.append(lines_out)
+        if at >= len(plain):
+            break
+    return text
+
+
+def keys_for(wheel: wp.Wheel, prog: wp.Program, plain: list[str], n_random: int, rng: random.Random) -> list[dict[str, int]]:
+    """Random keys plus one by frequency: the commonest letters on the items that write pieces most often."""
+    letters = [l for l, _ in Counter(c for w in plain for c in w).most_common()]
+    items = list(range(len(wheel.rings[prog.start])))
+    writing = [i for i in items if any(wheel.run(prog, i, t) for t in range(kolo.TURNS))]
+    keys = []
+    for _ in range(n_random):
+        shuffled = list(writing)
+        rng.shuffle(shuffled)
+        keys.append({l: i for l, i in zip(letters, shuffled)})
+    by_use = sorted(writing, key=lambda i: -sum(1 for t in range(kolo.TURNS) if wheel.run(prog, i, t)))
+    keys.append({l: i for l, i in zip(letters, by_use)})
+    return keys
+
+
+def count_kinds(text: metrics.Text) -> dict[str, int]:
+    words = [w for paragraph in text for line in paragraph for w in line]
+    begins, ends, frames = set(), set(), set()
+    for w in words:
+        b, _, e = parts(w)
+        if b:
+            begins.add(b)
+        if e:
+            ends.add(e)
+        frames.add((b, e))
+    return {"words": len(words), "endings": len(ends), "beginnings": len(begins), "frames": len(frames)}
+
+
+def manuscript_reference(n_words: int) -> dict[str, int]:
+    """The counts of the manuscript (language B, stack careful) on the first n words."""
+    text = metrics.sample_text(STACK, "B")
+    kept, taken = [], 0
+    for paragraph in text:
+        kept.append([])
+        for line in paragraph:
+            if taken >= n_words:
+                break
+            kept[-1].append(line)
+            taken += len(line)
+    return count_kinds([p for p in kept if p])
+
+
+def plain_words(lang: Language, n_words: int, rng: random.Random) -> list[str]:
+    words = list(lang.held_out)
+    if len(words) <= n_words:
+        return words
+    start = rng.randrange(len(words) - n_words)
+    return words[start : start + n_words]
+
+
+def shuffled_wheel(wheel: wp.Wheel, rng: random.Random) -> wp.Wheel:
+    """The null device: the text of every ring shuffled among its arcs (the geometry stays)."""
+    rings = {}
+    for r, items in wheel.rings.items():
+        texts = [t for t, _, _ in items]
+        rng.shuffle(texts)
+        rings[r] = [(t, s, e) for t, (_, s, e) in zip(texts, items)]
+    return wp.Wheel(rings)
+
+
+def calibrate(book: dict, bounds: dict, known, args, rng: random.Random) -> None:
+    """The manuscript passes, a plain substitution of Old French fails: otherwise the sieve says nothing."""
+    text = metrics.sample_text(STACK, "B")
+    own = metrics.measured(text, known)
+    print(f"rukopis sám: měr v rozpětí {len(metrics.inside(own, bounds))}/{len(bounds)} (musí být skoro vše)")
+    lang = Language(args.lang, "medieval")
+    plain = plain_words(lang, args.words, rng)
+    glyphs = ["o", "e", "ch", "d", "y", "a", "k", "l", "r", "s", "t", "q", "n", "i", "m", "sh", "p", "f", "g", "x", "v", "c", "ii", "ee", "ckh", "cth"]
+    letters = sorted({c for w in plain for c in w})
+    rng.shuffle(glyphs)
+    key = {l: glyphs[i % len(glyphs)] for i, l in enumerate(letters)}
+    subst = metrics.in_lines_of_b([tuple(key[c] for c in w) for w in plain])
+    counts = count_kinds(subst)
+    print(f"francouzština prostou substitucí: koncovky ×{counts['endings'] / max(1, book['endings']):.2f}, rámy ×{counts['frames'] / max(1, book['frames']):.2f}, měr v rozpětí {len(metrics.inside(metrics.measured(subst, known), bounds))}/{len(bounds)} (musí být málo)")
+    wheel = wp.Wheel(kolo.load_rings())
+    for cuts_name in ("23", "23+12", "23+34"):
+        line = sieve(wheel, wp.Program(2, ("below",), "proj_below"), CUTS[cuts_name], plain, book, bounds, known, args, rng)
+        print(f"známý program k2 below proj_below, řezy {cuts_name}: koncovky ×{line['endings_ratio']:.2f}, rámy ×{line['frames_ratio']:.2f}, krytí {line['cover']:.0%}, " + (f"měr v rozpětí {line['inside']}/{line['measures']} (nula {line['null_inside']}), slov knihy {line['known_share']:.1%} (nula {line['null_known_share']:.1%})" if "inside" in line else "VYŘAZEN počty: síto je špatně"))
+
+
+def write_status(args, k: int, n: int, program: str, run_started: float, run_done: int, records: list[dict]) -> None:
+    """data/lamac_status/<job>.txt in the head form the overview reads: the program as the phase, programs per
+    second as the speed, minutes left from the programs done in this run; below, how the sieve goes so far."""
+    import socket
+    now = time.time()
+    speed = run_done / max(1e-9, now - run_started)
+    left = f"{(n - k) / speed / 60:.0f} min" if run_done else "?"
+    head = f"{args.checkpoint.stem} @{socket.gethostname()}  sito {k + 1}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+    measured = [r for r in records if "inside" in r]
+    best = max(measured, key=lambda r: (r["gain"], r["known_share"] - r["null_known_share"]), default=None)
+    summary = f"hotových fází: programů {len(records)}, s mírami {len(measured)}, vyřazeno počty {len(records) - len(measured)}"
+    verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk {best['gain']:+d} měr nad nulou, slov knihy {best['known_share']:.1%} proti nule {best['null_known_share']:.1%}" if best else "co to znamená: zatím nic k posouzení"
+    args.status_dir.mkdir(parents=True, exist_ok=True)
+    (args.status_dir / f"{args.checkpoint.stem}.txt").write_text(f"{head}\n{summary}\n{verdict}\n")
+
+
+def save(path: Path, records: list[dict], finished: bool, started_at: str) -> None:
+    lamac.yield_to_older_holder(path, started_at)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps({"records": records, "finished": finished, "done": {}}, ensure_ascii=False))
+    tmp.replace(path)
+    lamac.write_lock(path, started_at)
+    lamac.push_checkpoint(path)
+
+
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--lang", default="ofr")
+    p.add_argument("--programs", default=None, help="jsonl of programs (wheel_programs_list.jsonl, or the tables file); without it one known program, for a smoke test")
+    p.add_argument("--shard", type=int, default=0)
+    p.add_argument("--shards", type=int, default=1)
+    p.add_argument("--cuts", choices=list(CUTS), default="23")
+    p.add_argument("--words", type=int, default=3000, help="words of plain text, about six pages")
+    p.add_argument("--keys", type=int, default=2, help="random keys per program beside the one by frequency")
+    p.add_argument("--ratio", type=float, default=2.0, help="a program that makes more kinds of endings or frames than this many times the manuscript's is out before the measures (fewer kinds may be the key's doing, not the program's: never out for fewer)")
+    p.add_argument("--seed", type=int, default=7)
+    p.add_argument("--calibrate", action="store_true")
+    p.add_argument("--checkpoint", type=Path, default=None)
+    p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
+    return p.parse_args()
+
+
+if __name__ == "__main__":
+    main()

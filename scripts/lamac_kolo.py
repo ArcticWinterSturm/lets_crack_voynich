@@ -57,6 +57,20 @@ CLICK = 360 / 68
 TURNS = 17
 QUARTER_OF_CLASS = {"E": 0, "EA": 1, "A": 2, "N": 3}
 ROW_PLACES = 17
+LINE_STEPS: list[int] | None = None
+
+
+def set_line_step(step: int) -> None:
+    """The step per line as a constant number of row places (--click search): LINE_STEPS = 0, step, 2 step ..."""
+    global LINE_STEPS
+    LINE_STEPS = [(k * step) % TURNS for k in range(400)]
+
+
+def line_turn(offset: int, k: int) -> int:
+    """The turn of the k-th line of a page: the page's offset plus k clicks, or plus the k-th entry of LINE_STEPS
+    (clicks of row places) when another unit of the step per line is set (--click item3)."""
+    step = LINE_STEPS[min(k, len(LINE_STEPS) - 1)] if LINE_STEPS else k
+    return (offset + step) % TURNS
 
 
 def main() -> None:
@@ -371,7 +385,7 @@ class WheelJob(lamac.Job):
                 for group in self.pages:
                     offset = rng.randrange(TURNS)
                     for k, s in enumerate(group):
-                        turns[s] = (offset + k) % TURNS
+                        turns[s] = line_turn(offset, k)
             if hasattr(wheel, "initial_turns"):
                 turns = wheel.initial_turns(items, n_states, self.pages)
                 print(f"   {name}: otočení na start z četností symbolů: {' '.join(str(t) for t in turns[:40])}{' …' if n_states > 40 else ''}")
@@ -386,10 +400,45 @@ class WheelJob(lamac.Job):
         phase_started = time.time()
         signs_set = set(all_out)
         for m in range(start, moves):
-            if m % 2000 == 0:
+            if m % 20 == 0:
                 self.status(name, m, cur, best_bits, phase_started, m - start, floor, start_bits)
+            if lamac.STOP_REQUESTED:
+                snapshot = best or (turns, key, step)
+                self.save({"name": name, "move": m, "turns": turns, "key": key, "step": step, "rng": lamac.rng_to_json(rng), "best_bits": best_bits, "best_turns": snapshot[0], "best_key": snapshot[1], "best_step": snapshot[2], "start_bits": start_bits})
+                print(f"   zastaveno na požádání v tahu {m}, checkpoint uložen", flush=True)
+                sys.exit(lamac.STOPPED)
+            if self.path and time.time() - self.saved_at > lamac.CHECKPOINT_SECONDS:
+                snapshot = best or (turns, key, step)
+                self.save({"name": name, "move": m, "turns": turns, "key": key, "step": step, "rng": lamac.rng_to_json(rng), "best_bits": best_bits, "best_turns": snapshot[0], "best_key": snapshot[1], "best_step": snapshot[2], "start_bits": start_bits})
             t = 0.08 * (1 - m / moves) + 0.001
             r = rng.random()
+            if r < 0.01 and getattr(self.args, "click", "row") == "search" and self.pages:
+                old_steps, new_line_step = LINE_STEPS, rng.randrange(TURNS)
+                if old_steps and new_line_step == old_steps[1]:
+                    continue
+                set_line_step(new_line_step)
+                new_turns = list(turns)
+                for group in self.pages:
+                    for k, s in enumerate(group):
+                        new_turns[s] = line_turn(turns[group[0]], k)
+                positions = list(range(sc.n))
+                new_outs = [wheel.map(sc.signs[i], classes.get(sc.states[i], 0), new_turns[sc.states[i]], sc.k[i], step)[0] for i in positions]
+                d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in new_outs], 0.0)
+                if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
+                    turns = new_turns
+                    sc.turns = list(turns)
+                    for i, out in zip(positions, new_outs):
+                        for z in sc.wheel_out[i]:
+                            sc.by_out[z].discard(i)
+                        sc.wheel_out[i] = out
+                        for z in out:
+                            sc.by_out[z].add(i)
+                    sc.total_bits = bits
+                    cur = sc.score()
+                else:
+                    sc.undo_positions(undo)
+                    globals()["LINE_STEPS"] = old_steps
+                continue
             if r < 0.01 and fixed_step < 0:
                 new_step = rng.randrange(TURNS)
                 if new_step == step:
@@ -421,7 +470,7 @@ class WheelJob(lamac.Job):
                     for offset in range(TURNS):
                         if offset == offset_now:
                             continue
-                        trial = {s: (offset + k) % TURNS for k, s in enumerate(group)}
+                        trial = {s: line_turn(offset, k) for k, s in enumerate(group)}
                         outs = [wheel.map(sc.signs[i], classes.get(sc.states[i], 0), trial[sc.states[i]], sc.k[i], step)[0] for i in positions]
                         d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in outs], 0.0)
                         sc.undo_positions(undo)
@@ -486,14 +535,11 @@ class WheelJob(lamac.Job):
                     sc.undo_positions(undo)
             if cur < best_bits - 0.001:
                 best_bits, best = cur, (list(turns), dict(key), step)
-            if self.path and time.time() - self.saved_at > lamac.CHECKPOINT_SECONDS:
-                snapshot = best or (turns, key, step)
-                self.save({"name": name, "move": m, "turns": turns, "key": key, "step": step, "rng": lamac.rng_to_json(rng), "best_bits": best_bits, "best_turns": snapshot[0], "best_key": snapshot[1], "best_step": snapshot[2], "start_bits": start_bits})
         if best is None or cur <= best_bits:
             best_bits, best = cur, (list(turns), dict(key), step)
         sc.set_turns(best[0], best[2])
         sc.set_key(best[1])
-        self.state["done"][name] = {"bits": best_bits, "turns": best[0], "key": best[1], "step": best[2], "sample": sc.decoded_rows([0])[0][:70]}
+        self.state["done"][name] = {"bits": best_bits, "turns": best[0], "key": best[1], "step": best[2], "sample": sc.decoded_rows([0])[0][:70], "seconds": time.time() - phase_started}
         self.save(None)
         return best_bits, best[0], best[1], sc
 
@@ -536,7 +582,7 @@ def control_items(lang: Language, wheel: Wheel, n_states: int, classes: dict[int
         for group in pages:
             offset = rng.randrange(TURNS)
             for k, s in enumerate(group):
-                turns[s] = (offset + k) % TURNS
+                turns[s] = line_turn(offset, k)
     planted_step = step if step >= 0 else rng.randrange(TURNS)
     lines, i = [], 0
     while i < len(plain) - 10 and len(lines) < 120:

@@ -72,15 +72,23 @@ def threshold(score: Callable[[Sequence], float], stream: Sequence[Hashable], rn
 
 
 class Language:
-    def __init__(self, group: str, fold: dict[str, str] | str = "none", min_word: int = 1, max_word: int = 12):
+    def __init__(self, group: str, fold: dict[str, str] | str = "none", min_word: int = 1, max_word: int = 12, held_out_from: str | None = None):
+        """`held_out_from` names one file of period/ (its stem): that file is never trained on and its whole text is
+        the held-out text, so a control can be drawn from another genre than the model is trained on."""
         self.group = group
         self.fold = FOLDS[fold] if isinstance(fold, str) else dict(fold)
         self.fold_name = fold if isinstance(fold, str) else "custom"
-        words = self._words()
+        self.held_out_from = held_out_from
+        words = self._words(exclude=held_out_from)
         if not words:
             raise ValueError(f"no words for group {group!r} in period/")
-        cut = int(len(words) * (1 - HELD_OUT))
-        train, self.held_out = words[:cut], words[cut:]
+        if held_out_from:
+            train, self.held_out = words, self._words(only=held_out_from)
+            if not self.held_out:
+                raise ValueError(f"no words in period/{held_out_from}.txt")
+        else:
+            cut = int(len(words) * (1 - HELD_OUT))
+            train, self.held_out = words[:cut], words[cut:]
         self.lexicon: Counter = Counter(w for w in train if min_word <= len(w) <= max_word)
         self.lexicon = Counter({w: c for w, c in self.lexicon.items() if c >= 2})
         self._lex_total = sum(self.lexicon.values())
@@ -97,9 +105,12 @@ class Language:
         self.ioc = ioc(stream)
         self.train_symbols = self.n_uni
 
-    def _words(self) -> list[str]:
+    def _words(self, exclude: str | None = None, only: str | None = None) -> list[str]:
         words = []
-        for path in sorted(Path("period").glob(f"{self.group}_*.txt")):
+        paths = [Path("period") / f"{only}.txt"] if only else sorted(Path("period").glob(f"{self.group}_*.txt"))
+        for path in paths:
+            if exclude and path.stem == exclude:
+                continue
             text = strip_diacritics(path.read_text(encoding="utf-8", errors="replace").lower())
             for raw in WORD.findall(text):
                 w = self.fold_word(raw)

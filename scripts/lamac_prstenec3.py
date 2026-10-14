@@ -187,7 +187,7 @@ def control_items(lang: Language, device: Ring3, n_lines: int, rng: random.Rando
         for group in pages:
             offset = rng.randrange(kolo.TURNS)
             for k, s in enumerate(group):
-                turns[s] = (offset + k) % kolo.TURNS
+                turns[s] = kolo.line_turn(offset, k)
     above: dict[tuple[str, int], list[int]] = {}
     for turn in range(kolo.TURNS):
         for i in range(len(device.ring3)):

@@ -1,0 +1,431 @@
+import os
+import json
+import time
+import socket
+from pathlib import Path
+from dataclasses import field
+from dataclasses import dataclass
+
+import pytest
+
+import lamac
+import lamac_api
+import lamac_queue as queue
+from lamac_queue import Runner
+
+
+def test_job_name_families():
+    assert queue.job_name(["teorie:", "--open", "2", "--out", "13", "--state", "pageline", "--lang", "ofr", "--sample", "6"]) == "teorie_o2_v13_pageline_s6_ofr"
+    assert queue.job_name(["hruba:", "--shard", "3", "--shards", "8", "--lang", "italianmed"]) == "hruba_3of8_italianmed"
+    assert queue.job_name(["jadro:", "--unit", "syllable", "--lang", "ofr"]) == "jadro_syllable_ofr"
+    assert queue.job_name(["--variant", "states64", "--lang", "latin", "--part", "kontrola"]) == "states64_latin_kontrola"
+
+
+@dataclass
+class FakeApi:
+    """The queue and the store in memory, with the same methods as lamac_api.Api."""
+
+    host: str = "here"
+    url: str = "fake"
+    visible: list[tuple[str, str, str]] = field(default_factory=list)
+    in_flight: dict[str, tuple[str, str]] = field(default_factory=dict)
+    kv: dict[str, object] = field(default_factory=dict)
+    acked: list[str] = field(default_factory=list)
+    dlq: list[dict] = field(default_factory=list)
+    results: list[dict] = field(default_factory=list)
+    prio: dict | None = None
+
+    def add(self, line: str) -> str:
+        receipt = f"r{len(self.visible) + len(self.in_flight) + len(self.acked)}"
+        self.visible.append((receipt, line, "hruba" if line.startswith("hruba:") else "cpu"))
+        return receipt
+
+    def take_job(self, topic):
+        for i, (receipt, line, t) in enumerate(self.visible):
+            if t == topic:
+                self.visible.pop(i)
+                self.in_flight[receipt] = (line, t)
+                return receipt, line
+        return None
+
+    def priority(self):
+        return self.prio or {"topics": ["cpu", "hruba", "hruba_v2", "sito", "pomalu"], "pomalu": []}
+
+    def requeue_as(self, receipt, line, topic):
+        self.ack(receipt)
+        new = f"q{len(self.visible) + len(self.in_flight) + len(self.acked)}"
+        self.visible.append((new, line, topic))
+        return new
+
+    def ack(self, receipt):
+        del self.in_flight[receipt]
+        self.acked.append(receipt)
+
+    def put_back(self, receipt):
+        line, t = self.in_flight.pop(receipt)
+        self.visible.append((receipt, line, t))
+
+    def mark_inflight(self, job, receipt, pid, started):
+        self.kv[f"voynich/inflight/{job}"] = {"receipt": receipt, "host": self.host, "pid": pid, "started": started}
+        self.beat(job)
+
+    def beat(self, job):
+        self.kv[f"voynich/heartbeat/{job}"] = time.time()
+
+    def machine_beat(self, slots, running, available_mb, all_cores):
+        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores}
+
+    def heartbeat(self, job):
+        return self.kv.get(f"voynich/heartbeat/{job}")
+
+    def inflight(self):
+        prefix = "voynich/inflight/"
+        return {k[len(prefix):]: v for k, v in self.kv.items() if k.startswith(prefix)}
+
+    def clear_inflight(self, job):
+        self.kv.pop(f"voynich/inflight/{job}", None)
+        self.kv.pop(f"voynich/heartbeat/{job}", None)
+
+    def put_status(self, job, text):
+        self.kv[f"voynich/status/{job}"] = {"host": self.host, "time": time.time(), "text": text}
+
+    def post_result(self, name, line, status):
+        self.results.append({"name": name, "line": line, "status": status})
+        return f"v{len(self.results)}"
+
+    def dead_letter(self, name, line, code, traceback):
+        self.dlq.append({"name": name, "line": line, "code": code, "traceback": traceback})
+        return f"d{len(self.dlq)}"
+
+
+class FakeProc:
+    def __init__(self, pid: int):
+        self.pid = pid
+        self.returncode = None
+
+    def poll(self):
+        return self.returncode
+
+
+@pytest.fixture
+def data_dir(tmp_path, monkeypatch):
+    monkeypatch.setattr(queue, "LAUNCH_SETTLE_SECONDS", 0)
+    (tmp_path / "checkpoints").mkdir()
+    (tmp_path / "lamac_status").mkdir()
+    monkeypatch.chdir(tmp_path)
+    return tmp_path
+
+
+def runner(api, slots=2, tables=False, free_mb=None):
+    procs = []
+
+    def fake_launch(job, python):
+        proc = FakeProc(1000 + len(procs))
+        procs.append((job, proc))
+        return proc
+
+    r = Runner(api, slots, "python", tables if isinstance(tables, list) else (["hruba"] if tables else []), launch=fake_launch, free_mb=free_mb or (lambda: 8000))
+    return r, procs
+
+
+def test_takes_jobs_up_to_the_slots_and_marks_them_in_flight(data_dir):
+    api = FakeApi()
+    for line in ("jadro: --unit letter --lang ofr", "jadro: --unit syllable --lang ofr", "teorie: --open 2 --out 13 --lang ofr"):
+        api.add(line)
+    r, procs = runner(api, slots=2)
+    r.round()
+    assert [j.name for j, _ in procs] == ["jadro_letter_ofr", "jadro_syllable_ofr"]
+    assert set(api.inflight()) == {"jadro_letter_ofr", "jadro_syllable_ofr"}
+    assert len(api.visible) == 1 and len(api.in_flight) == 2
+
+
+def test_without_tables_the_brute_force_stays_in_the_queue(data_dir):
+    api = FakeApi()
+    api.add("hruba: --shard 0 --shards 4 --lang latin")
+    r, procs = runner(api, slots=2, tables=False)
+    r.round()
+    assert procs == [] and len(api.visible) == 1
+    r2, procs2 = runner(api, slots=2, tables=True)
+    r2.round()
+    assert [j.name for j, _ in procs2] == ["hruba_0of4_latin"]
+
+
+def test_finished_job_is_acked_and_failed_job_put_back(data_dir):
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.add("jadro: --unit syllable --lang ofr")
+    r, procs = runner(api, slots=2)
+    r.round()
+    (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
+    procs[0][1].returncode = 0
+    procs[1][1].returncode = -15
+    r.round()
+    assert api.acked == ["r0"]
+    assert [line for _, line, _ in api.visible] == ["jadro: --unit syllable --lang ofr"]
+    assert api.inflight() == {} and len(procs) == 2
+    assert api.results[0]["name"] == "jadro_letter_ofr" and api.results[0]["line"] == "jadro: --unit letter --lang ofr"
+    r.failed_at["jadro_syllable_ofr"] = 0
+    r.round()
+    assert len(procs) == 3
+
+
+def test_traceback_goes_to_the_dead_letter_queue(data_dir):
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api)
+    r.round()
+    (data_dir / "lamac_jadro_letter_ofr.err").write_text("Traceback (most recent call last):\n  File x\nValueError: boom\n")
+    procs[0][1].returncode = 1
+    r.round()
+    assert api.visible == [] and api.acked == ["r0"] and api.inflight() == {}
+    assert api.dlq[0]["name"] == "jadro_letter_ofr" and api.dlq[0]["code"] == 1 and "ValueError: boom" in api.dlq[0]["traceback"]
+    assert api.dlq[0]["line"] == "jadro: --unit letter --lang ofr"
+
+
+def test_already_finished_checkpoint_is_acked_with_a_result_without_running(data_dir):
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
+    r, procs = runner(api)
+    r.round()
+    assert procs == [] and api.acked == ["r0"] and api.results[0]["name"] == "jadro_letter_ofr"
+
+
+def test_reaper_puts_back_a_job_whose_heartbeat_is_gone(data_dir):
+    api = FakeApi()
+    receipt = api.add("teorie: --open 2 --out 13 --lang ofr")
+    api.take_job("cpu")
+    api.kv["voynich/inflight/teorie_o2_v13_page_ofr"] = {"receipt": receipt, "host": "deadhost", "pid": 1, "started": "x"}
+    r, procs = runner(api, slots=0)
+    r.round()
+    assert [rc for rc, _, _ in api.visible] == [receipt] and api.inflight() == {}
+
+
+def test_reaper_keeps_a_live_local_job_and_refreshes_its_heartbeat(data_dir):
+    api = FakeApi()
+    receipt = api.add("teorie: --open 2 --out 13 --lang ofr")
+    api.take_job("cpu")
+    api.kv["voynich/inflight/teorie_o2_v13_page_ofr"] = {"receipt": receipt, "host": "here", "pid": os.getpid(), "started": "x"}
+    r, procs = runner(api, slots=0)
+    r.round()
+    assert api.visible == [] and api.heartbeat("teorie_o2_v13_page_ofr") is not None
+
+
+def test_heartbeat_carries_the_status_file(data_dir):
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api)
+    r.round()
+    (data_dir / "lamac_status" / "jadro_letter_ofr.txt").write_text("jadro_letter_ofr @here  kontrola 1/8\n")
+    r.round()
+    assert api.kv["voynich/status/jadro_letter_ofr"]["text"].startswith("jadro_letter_ofr @here")
+    assert api.kv["voynich/machine/here"]["running"] == 1 and api.kv["voynich/machine/here"]["slots"] == 2
+
+
+def test_locked_here_needs_a_live_pid(tmp_path: Path):
+    cp = tmp_path / "x.json"
+    lamac.write_lock(cp, "2026-10-14T16:00:00")
+    assert queue.locked_here(cp)
+    lamac.lock_path(cp).write_text("999999 2026-10-14 17:00:00 2026-10-14T16:00:00\n")
+    assert not queue.locked_here(cp)
+    legacy = tmp_path / "x.lock"
+    legacy.write_text(f"{os.getpid()} 2026-10-14 17:00:00\n")
+    assert queue.locked_here(cp)
+
+
+def test_later_starter_gives_up_to_a_fresh_older_lock(tmp_path: Path):
+    cp = tmp_path / "job.json"
+    (tmp_path / "job.lock.otherhost").write_text("4242 2026-10-14 17:00:00 2026-10-14T16:00:00\n")
+    with pytest.raises(SystemExit) as stop:
+        lamac.yield_to_older_holder(cp, "2026-10-14T16:30:00")
+    assert stop.value.code == 3
+
+
+def test_older_starter_keeps_the_job(tmp_path: Path):
+    cp = tmp_path / "job.json"
+    other = tmp_path / "job.lock.otherhost"
+    other.write_text("4242 2026-10-14 17:00:00 2026-10-14T16:30:00\n")
+    lamac.yield_to_older_holder(cp, "2026-10-14T16:00:00")
+    lamac.write_lock(cp, "2026-10-14T16:30:00")
+    lamac.yield_to_older_holder(cp, "2026-10-14T16:30:00")
+    other.write_text("4242 2026-10-14 17:00:00 2026-10-14T16:00:00\n")
+    old = time.time() - (lamac.LOCK_MINUTES + 1) * 60
+    os.utime(other, (old, old))
+    lamac.yield_to_older_holder(cp, "2026-10-14T16:30:00")
+
+
+def test_write_lock_names_the_host_in_the_file_name(tmp_path: Path):
+    cp = tmp_path / "job.json"
+    lamac.write_lock(cp, "2026-10-14T16:00:00")
+    lock = tmp_path / f"job.lock.{socket.gethostname()}"
+    fields = lock.read_text().split()
+    assert len(fields) == 4 and fields[0] == str(os.getpid()) and fields[3] == "2026-10-14T16:00:00"
+    assert lamac.other_locks(cp) == []
+
+
+def test_finished_reads_the_checkpoint_or_the_put_aside_folders(tmp_path: Path):
+    cp = tmp_path / "checkpoints" / "a.json"
+    cp.parent.mkdir()
+    assert not queue.finished(cp)
+    cp.write_text(json.dumps({"finished": True}))
+    assert queue.finished(cp)
+    aside = tmp_path / "checkpoints" / "zpracovano" / "b.json"
+    aside.parent.mkdir()
+    aside.write_text("{}")
+    assert queue.finished(tmp_path / "checkpoints" / "b.json")
+
+
+def test_checkpoint_progress_orders_states():
+    assert lamac_api.checkpoint_progress({"finished": True}) > lamac_api.checkpoint_progress({"done": {"a": 1, "b": 2}, "phase": {"move": 5}})
+    assert lamac_api.checkpoint_progress({"done": {"a": 1}, "phase": {"move": 900}}) < lamac_api.checkpoint_progress({"done": {"a": 1, "b": 2}, "phase": {"move": 5}})
+    assert lamac_api.checkpoint_progress({"records": [1, 2, 3]}) > lamac_api.checkpoint_progress({"records": [1]})
+
+
+def test_pull_checkpoint_takes_the_further_remote_copy(tmp_path: Path, monkeypatch):
+    class Store:
+        def __init__(self, data):
+            self.data = data
+
+        def fetch_checkpoint(self, job):
+            return self.data
+
+    cp = tmp_path / "job.json"
+    cp.write_text(json.dumps({"done": {"a": 1}, "phase": {"move": 10}}))
+    monkeypatch.setattr(lamac, "_REMOTE", Store(json.dumps({"done": {"a": 1, "b": 2}, "phase": {"move": 3}}).encode()))
+    lamac.pull_checkpoint(cp)
+    assert len(json.loads(cp.read_text())["done"]) == 2
+    monkeypatch.setattr(lamac, "_REMOTE", Store(json.dumps({"done": {}, "phase": {"move": 999}}).encode()))
+    lamac.pull_checkpoint(cp)
+    assert len(json.loads(cp.read_text())["done"]) == 2
+    monkeypatch.setattr(lamac, "_REMOTE", None)
+    lamac.pull_checkpoint(cp)
+
+
+def test_sync_checkpoints_to_writes_only_what_got_further(tmp_path: Path):
+    class Store(lamac_api.Api):
+        def __init__(self):
+            self.data = {"a": json.dumps({"done": {"x": 1}, "phase": {"move": 1}}).encode(), "b": json.dumps({"records": [1, 2]}).encode(), "c": json.dumps({"finished": True}).encode()}
+
+        def checkpoint_jobs(self):
+            return list(self.data)
+
+        def fetch_checkpoint(self, job):
+            return self.data.get(job)
+
+    (tmp_path / "a.json").write_text(json.dumps({"done": {"x": 1, "y": 2}, "phase": {"move": 0}}))
+    (tmp_path / "b.json").write_text(json.dumps({"records": [1]}))
+    written = Store().sync_checkpoints_to(tmp_path, skip={"c"})
+    assert written == ["b"]
+    assert len(json.loads((tmp_path / "a.json").read_text())["done"]) == 2
+    assert not (tmp_path / "c.json").exists()
+
+
+def test_runner_adopts_jobs_its_machine_already_runs(data_dir):
+    api = FakeApi()
+    receipt = api.add("teorie: --open 2 --out 13 --lang ofr")
+    api.take_job("cpu")
+    api.kv["voynich/inflight/teorie_o2_v13_page_ofr"] = {"receipt": receipt, "host": "here", "pid": os.getpid(), "started": "x"}
+    api.kv["voynich/inflight/other_job"] = {"receipt": "rX", "host": "elsewhere", "pid": 1, "started": "x"}
+    api.beat("other_job")
+    r, procs = runner(api, slots=1)
+    r.adopt_running()
+    assert list(r.running) == ["teorie_o2_v13_page_ofr"]
+    r.round()
+    assert api.heartbeat("teorie_o2_v13_page_ofr") is not None and procs == []
+    r.running["teorie_o2_v13_page_ofr"].proc.pid = 999999
+    r.round()
+    assert [rc for rc, _, _ in api.visible] == [receipt] and "teorie_o2_v13_page_ofr" not in api.inflight()
+
+
+def test_adopted_job_that_finished_is_acked_with_a_result(data_dir):
+    api = FakeApi()
+    receipt = api.add("jadro: --unit letter --lang ofr")
+    api.take_job("cpu")
+    api.kv["voynich/inflight/jadro_letter_ofr"] = {"receipt": receipt, "host": "here", "pid": os.getpid(), "started": "x"}
+    r, procs = runner(api, slots=1)
+    r.adopt_running()
+    (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
+    r.running["jadro_letter_ofr"].proc.pid = 999999
+    r.round()
+    assert api.acked == [receipt] and api.results[0]["name"] == "jadro_letter_ofr"
+    assert api.already_finished_results == [] if hasattr(api, "already_finished_results") else True
+
+
+def test_memory_floor_stops_launching(data_dir, monkeypatch):
+    monkeypatch.setattr(queue, "LAUNCH_SETTLE_SECONDS", 0)
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.add("jadro: --unit syllable --lang ofr")
+    memory = [3000, 3000, 900]
+    r, procs = runner(api, slots=2, free_mb=lambda: memory.pop(0) if memory else 900)
+    r.round()
+    assert [j.name for j, _ in procs] == ["jadro_letter_ofr"]
+    assert len(api.visible) == 1
+
+
+def test_tagged_brute_force_has_its_own_name_and_topic():
+    import lamac_api
+    assert queue.job_name(["hruba:", "--shard", "1", "--shards", "12", "--lang", "ofr", "--tag", "v2", "--tables", "x.jsonl"]) == "hruba_1of12_ofr_v2"
+    assert lamac_api.topic_of("hruba: --shard 1 --shards 12 --lang ofr --tag v2 --tables x.jsonl") == "hruba_v2"
+    assert lamac_api.topic_of("hruba: --shard 1 --shards 12 --lang ofr") == "hruba"
+    assert lamac_api.topic_of("jadro: --unit letter --lang ofr") == "cpu"
+
+
+def test_table_topics_follow_the_files(tmp_path, monkeypatch):
+    monkeypatch.setattr(queue, "TABLES_FILE", tmp_path / "none.jsonl")
+    v2 = tmp_path / "v2.jsonl"
+    v2.write_text("")
+    monkeypatch.setenv("VOYNICH_TABLES_V2", str(v2))
+    assert queue.table_topics() == ["hruba_v2"]
+
+
+def test_sieve_job_name_and_topic(tmp_path, monkeypatch):
+    import lamac_api
+    assert queue.job_name(["sito:", "--shard", "2", "--shards", "12", "--lang", "ofr", "--cuts", "23+12"]) == "sito_2of12_ofr_c23-12"
+    assert lamac_api.topic_of("sito: --shard 2 --shards 12 --lang ofr --cuts 23+12") == "sito"
+    monkeypatch.setattr(queue, "TABLES_FILE", tmp_path / "none.jsonl")
+    lst = tmp_path / "list.jsonl"
+    lst.write_text("")
+    monkeypatch.setattr(queue, "PROGRAMS_FILE", lst)
+    assert queue.table_topics() == ["sito"]
+
+
+def test_stopped_job_goes_back_without_cooldown(data_dir):
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.round()
+    procs[0][1].returncode = queue.STOPPED
+    r.round()
+    assert api.acked == [] and "jadro_letter_ofr" not in r.failed_at
+    assert len(procs) == 2 and api.visible == [] and set(api.inflight()) == {"jadro_letter_ofr"}
+
+
+def test_drain_puts_everything_back(data_dir, monkeypatch):
+    monkeypatch.setattr(queue, "DRAIN_SECONDS", 0)
+    monkeypatch.setattr(queue.os, "kill", lambda pid, sig: None)
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.add("jadro: --unit syllable --lang ofr")
+    r, procs = runner(api, slots=2)
+    r.round()
+    procs[0][1].returncode = queue.STOPPED
+    r.drain()
+    assert r.running == {} and len(api.visible) == 2 and api.inflight() == {}
+
+
+def test_priority_orders_topics_and_slows_a_family(data_dir):
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.add("sito: --shard 0 --shards 12 --lang ofr --cuts 23")
+    api.visible[-1] = (api.visible[-1][0], api.visible[-1][1], "sito")
+    api.add("teorie: --open 2 --out 13 --lang ofr")
+    api.prio = {"topics": ["sito", "cpu", "pomalu"], "pomalu": ["teorie_"]}
+    r, procs = runner(api, slots=1, tables=["sito"])
+    r.round()
+    assert [j.name for j, _ in procs] == ["sito_0of12_ofr_c23"]
+    r2, procs2 = runner(api, slots=3, tables=["sito"])
+    r2.round()
+    names = [j.name for j, _ in procs2]
+    assert "jadro_letter_ofr" in names and "teorie_o2_v13_page_ofr" in names
+    assert any(t == "pomalu" for _, _, t in api.visible) or api.in_flight

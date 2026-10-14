@@ -44,10 +44,11 @@ def main() -> None:
     pages = [words[0][1:] for words in tagged]
     lines = [words[1:] for words in tagged]
     wheel = wp.Wheel(kolo.load_rings())
-    if not wp.TABLES_FILE.exists():
-        raise FileNotFoundError(f"{wp.TABLES_FILE}: run wheel_programs.py first (it writes the tables once; a shard must not build them all)")
-    n_tables = wp.count_lines()
-    mine = list(wp.read_tables(wp.TABLES_FILE, args.shard, args.shards))
+    tables = Path(args.tables) if args.tables else wp.TABLES_FILE
+    if not tables.exists():
+        raise FileNotFoundError(f"{tables}: run wheel_programs.py first (it writes the tables once; a shard must not build them all)")
+    n_tables = wp.count_lines(tables)
+    mine = list(wp.read_tables(tables, args.shard, args.shards))
     tables = {key: prog for prog, key in mine}
     keys = [key for _, key in mine]
     lang = Language(args.lang, "medieval")
@@ -56,9 +57,19 @@ def main() -> None:
     n_glyphs = sum(len(w) for row in glyph_lines for w in row)
     print(f"ruka {args.hand}: {len(lines)} řádků na {len(set(pages))} stránkách, {n_glyphs} glyfů; tabulek celkem {n_tables}, v tomhle střípku {len(keys)}; jazyk {args.lang}; {args.moves} tahů na program, otočení {args.state}")
     sys.stdout.flush()
+    if args.checkpoint:
+        lamac.pull_checkpoint(args.checkpoint)
     records = json.loads(args.checkpoint.read_text()).get("records", []) if args.checkpoint and args.checkpoint.exists() else []
     done = {r["program"] for r in records}
+    started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
+    if args.checkpoint:
+        lamac.yield_to_older_holder(args.checkpoint, started_at)
+        lamac.write_lock(args.checkpoint, started_at)
+    lamac.install_stop()
     for key in keys:
+        if lamac.stop_requested():
+            print("   zastaveno na požádání mezi programy, checkpoint uložen", flush=True)
+            sys.exit(lamac.STOPPED)
         prog = tables[key]
         name = str(prog)
         if name in done:
@@ -71,7 +82,7 @@ def main() -> None:
         line = {"program": name, "start": prog.start, "turn_matters": device.turn_matters, "pieces": len(device.pieces), "cover": round(cover, 3)}
         if cover < args.min_cover:
             line["skipped"] = "málo kusů"
-            record(args, records, line)
+            record(args, records, line, started_at)
             continue
         state_of_line = line_states(args.state, pages, len(lines), device.turn_matters)
         n_states = max(state_of_line) + 1
@@ -81,7 +92,7 @@ def main() -> None:
         job_args.status_dir = args.status_dir
         job = kolo.WheelJob(job_args, lang, drop_cost, device, {s: 0 for s in range(n_states)})
         job.pages = kolo.page_groups(pages) if args.state == "pageline" and device.turn_matters else None
-        job.name = f"hruba_{args.shard}of{args.shards}_{args.lang}"
+        job.name = f"hruba_{args.shard}of{args.shards}_{args.lang}" + (f"_{args.tag}" if args.tag else "")
         job.state = {"done": {}, "phase": None}
         started = time.time()
         single = [[(0, ps) for _, ps in row] for row in items]
@@ -90,11 +101,13 @@ def main() -> None:
         null = job.anneal_wheel("p:null0", items, n_states, {s: 0 for s in range(n_states)}, device.shuffled(random.Random(1000)), job.floor)[0]
         pieces, share = lang.segment(sc.stream(), min_len=5)
         line.update({"single": round(b1, 3), "program_bits": round(bw, 3), "null": round(null, 3), "gain": round(null - bw, 3), "vs_single": round(b1 - bw, 3), "lexicon": round(share, 3), "seconds": round(time.time() - started), "turns": Counter(turns).most_common(3)})
-        record(args, records, line)
+        record(args, records, line, started_at)
         print(f"   {name:<60} krytí {cover:.0%} | bez {b1:.3f} | program {bw:.3f} | nula {null:.3f} | zisk {null - bw:+.3f} | slovník {share:.2f} | {time.time() - started:.0f} s")
         sys.stdout.flush()
     if args.checkpoint:
         args.checkpoint.write_text(json.dumps({"records": records, "finished": True, "done": {}}, ensure_ascii=False))
+        lamac.push_checkpoint(args.checkpoint)
+        lamac.lock_path(args.checkpoint).unlink(missing_ok=True)
     print("hotovo")
 
 
@@ -108,6 +121,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--shards", type=int, default=1)
     p.add_argument("--state", choices=("page", "pageline"), default="pageline")
     p.add_argument("--min-cover", type=float, default=0.4)
+    p.add_argument("--tables", default=None, help="the tables file to read instead of VOYNICH_TABLES (the second round: wheel_programs_tables_v2.jsonl)")
+    p.add_argument("--tag", default=None, help="suffix of the job name, so a second round over other tables does not collide with the first (v2)")
     p.add_argument("--checkpoint", type=Path, default=None, help="JSON with the records so far; programs already in it are skipped")
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     p.add_argument("--cap", type=int, default=2)
@@ -120,12 +135,16 @@ def parse_args() -> argparse.Namespace:
     return args
 
 
-def record(args: argparse.Namespace, records: list[dict], line: dict) -> None:
+def record(args: argparse.Namespace, records: list[dict], line: dict, started_at: str) -> None:
+    """One program's line into the checkpoint; the lock refreshed with it (a program takes minutes)."""
     records.append(line)
     if args.checkpoint:
+        lamac.yield_to_older_holder(args.checkpoint, started_at)
         tmp = args.checkpoint.with_suffix(".tmp")
         tmp.write_text(json.dumps({"records": records, "finished": False, "done": {}}, ensure_ascii=False))
         tmp.replace(args.checkpoint)
+        lamac.write_lock(args.checkpoint, started_at)
+        lamac.push_checkpoint(args.checkpoint)
 
 
 def line_states(state: str, pages: list[str], n_lines: int, turn_matters: bool) -> list[int]:

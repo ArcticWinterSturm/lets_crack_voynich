@@ -80,25 +80,25 @@ class Wheel:
     def nearest(self, ring: int, angle: float) -> int:
         return min(range(len(self.rings[ring])), key=lambda i: min((angle - self.mid[ring][i]) % 360, (self.mid[ring][i] - angle) % 360))
 
-    def move(self, pos: tuple[int, int], name: str, turn: int) -> tuple[int, int] | None:
-        """One move from (ring, item); the turn applies when crossing between ring 2 and ring 3 (the inner wheel
-        turned by `turn` clicks clockwise against the outer)."""
+    def move(self, pos: tuple[int, int], name: str, turn) -> tuple[int, int] | None:
+        """One move from (ring, item); a turn applies when crossing a cut between rings. `turn` is the number of
+        clicks of the inner wheel (rings 3 and 4) against the outer (the one cut between 2 and 3), or a dict
+        {(outer ring, inner ring): clicks} for a device cut in more places (RemoteFox, 14 Oct: the cut between
+        2 and 3 is sure, a second one may be between 1 and 2 or between 3 and 4)."""
         r, i = pos
         a = self.mid[r][i]
         if name == "below":
             if r == 4:
                 return None
             target = r + 1
-            if r == 2:
-                a = (a - turn * kolo.CLICK) % 360
+            a = (a - cut_turn(turn, r) * kolo.CLICK) % 360
             j = self.at_angle(target, a)
             return (target, j) if j is not None else None
         if name == "above":
             if r == 1:
                 return None
             target = r - 1
-            if r == 3:
-                a = (a + turn * kolo.CLICK) % 360
+            a = (a + cut_turn(turn, target) * kolo.CLICK) % 360
             j = self.at_angle(target, a)
             return (target, j) if j is not None else None
         if name == "opposite":
@@ -117,7 +117,7 @@ class Wheel:
             return others[0] if others else None
         raise ValueError(name)
 
-    def emit(self, pos: tuple[int, int], name: str, turn: int) -> str | None:
+    def emit(self, pos: tuple[int, int], name: str, turn) -> str | None:
         r, i = pos
         g = self.glyphs[r][i]
         if name == "whole":
@@ -138,11 +138,7 @@ class Wheel:
             if target not in self.rings:
                 return None
             _, s, e = self.rings[r][i]
-            shift = 0.0
-            if r == 3 and target == 2:
-                shift = turn * kolo.CLICK
-            if r == 2 and target == 3:
-                shift = -turn * kolo.CLICK
+            shift = cut_turn(turn, target) * kolo.CLICK if target < r else -cut_turn(turn, r) * kolo.CLICK
             s, e = (s + shift) % 360, (e + shift) % 360
             out = []
             for j, (t, s2, e2) in enumerate(self.rings[target]):
@@ -155,7 +151,7 @@ class Wheel:
             return "".join(glyph for _, glyph in sorted(out, key=lambda x: (x[0] - s) % 360)) or None
         raise ValueError(name)
 
-    def run(self, program: Program, start_item: int, turn: int) -> str | None:
+    def run(self, program: Program, start_item: int, turn) -> str | None:
         piece = self.branch(program.start, start_item, program.path1, program.emit1, turn)
         if piece is None and program.join != "or":
             return None
@@ -168,7 +164,7 @@ class Wheel:
             return piece or second
         return piece + second if second else None
 
-    def branch(self, start: int, item: int, path: tuple[str, ...], emit: str, turn: int) -> str | None:
+    def branch(self, start: int, item: int, path: tuple[str, ...], emit: str, turn) -> str | None:
         pos: tuple[int, int] | None = (start, item)
         for name in path:
             pos = self.move(pos, name, turn)
@@ -180,6 +176,13 @@ class Wheel:
         """For every turn (0 to 16), for every start item, the piece; the identity of the program."""
         n = len(self.rings[program.start])
         return tuple(tuple((i, self.run(program, i, turn)) for i in range(n)) for turn in range(kolo.TURNS))
+
+
+def cut_turn(turn, outer: int) -> int:
+    """The clicks at the cut between ring `outer` and ring outer + 1: an int turn sits at the cut 2/3 only."""
+    if isinstance(turn, dict):
+        return turn.get((outer, outer + 1), 0)
+    return turn if outer == 2 else 0
 
 
 def programs(max_path: int = MAX_PATH, second: bool = True):
