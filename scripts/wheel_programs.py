@@ -13,8 +13,9 @@ Moves      below (inward, by angle), above (outward), opposite (+180 degrees), q
 Emits      whole (the item's text), half1, half2 (its halves), sign (only when the item is a single sign),
            first2, first3, last2, last3 (the first or last glyphs of a longer item: RemoteFox, "1 až 3 písmena
            voynichu"), proj_above / proj_below (the stretch of the neighbouring ring's text over this item's arc).
-Program    START, path 1 (0 to 2 moves), emit 1, and optionally path 2 (0 to 2 moves from the start) and emit 2;
-           the written piece is emit 1 + emit 2.
+Program    START, path 1 (0 to 2 moves), emit 1, and optionally path 2 (0 to 2 moves from the start) and emit 2,
+           joined "cat" (the written piece is emit 1 + emit 2) or "or" (emit 1 where it exists, else emit 2:
+           RemoteFox, 14 Oct: the scribe writes from ring 3 or from ring 1; the decoder need not know the rule).
 Table      for every start item and every turn, the piece written. Programs with the same table are one.
 
 The tables file is 676 MB: it lives OUTSIDE the synced tree (VOYNICH_TABLES=~/voynich_tables/wheel_programs_tables.jsonl
@@ -49,10 +50,13 @@ class Program:
     emit1: str
     path2: tuple[str, ...] | None = None
     emit2: str | None = None
+    join: str = "cat"
 
     def __str__(self) -> str:
         a = f"k{self.start} {' '.join(self.path1) or '·'} {self.emit1}"
-        return a if self.path2 is None else a + f" + {' '.join(self.path2) or '·'} {self.emit2}"
+        if self.path2 is None:
+            return a
+        return a + (" + " if self.join == "cat" else " | ") + f"{' '.join(self.path2) or '·'} {self.emit2}"
 
 
 class Wheel:
@@ -153,11 +157,15 @@ class Wheel:
 
     def run(self, program: Program, start_item: int, turn: int) -> str | None:
         piece = self.branch(program.start, start_item, program.path1, program.emit1, turn)
-        if piece is None:
+        if piece is None and program.join != "or":
             return None
+        if piece is None:
+            return self.branch(program.start, start_item, program.path2, program.emit2, turn)
         if program.path2 is None:
             return piece
         second = self.branch(program.start, start_item, program.path2, program.emit2, turn)
+        if program.join == "or":
+            return piece or second
         return piece + second if second else None
 
     def branch(self, start: int, item: int, path: tuple[str, ...], emit: str, turn: int) -> str | None:
@@ -220,6 +228,8 @@ def distinct(wheel: Wheel, max_path: int = MAX_PATH, second: bool = True, min_it
                 key_b, prog_b = items[b]
                 key = tuple(tuple((x + y) if x and y else None for x, y in zip(row_a, row_b)) for row_a, row_b in zip(key_a, key_b))
                 keep(key, Program(start, prog_a.path1, prog_a.emit1, prog_b.path1, prog_b.emit1))
+                key = tuple(tuple(x if x else y for x, y in zip(row_a, row_b)) for row_a, row_b in zip(key_a, key_b))
+                keep(key, Program(start, prog_a.path1, prog_a.emit1, prog_b.path1, prog_b.emit1, "or"))
     return seen
 
 
@@ -234,7 +244,7 @@ def write_tables(wheel: Wheel, path: Path = TABLES_FILE) -> int:
     with path.open("w") as f:
         for key in order:
             prog = tables[key]
-            f.write(json.dumps({"program": str(prog), "start": prog.start, "path1": prog.path1, "emit1": prog.emit1, "path2": prog.path2, "emit2": prog.emit2, "table": key}, ensure_ascii=False) + "\n")
+            f.write(json.dumps({"program": str(prog), "start": prog.start, "path1": prog.path1, "emit1": prog.emit1, "path2": prog.path2, "emit2": prog.emit2, "join": prog.join, "table": key}, ensure_ascii=False) + "\n")
     return len(order)
 
 
@@ -245,7 +255,7 @@ def read_tables(path: Path = TABLES_FILE, shard: int = 0, shards: int = 1):
             if i % shards != shard:
                 continue
             d = json.loads(line)
-            prog = Program(d["start"], tuple(d["path1"]), d["emit1"], tuple(d["path2"]) if d["path2"] is not None else None, d["emit2"])
+            prog = Program(d["start"], tuple(d["path1"]), d["emit1"], tuple(d["path2"]) if d["path2"] is not None else None, d["emit2"], d.get("join", "cat"))
             yield prog, tuple(tuple(row) for row in d["table"])
 
 
