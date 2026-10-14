@@ -53,7 +53,7 @@ def main() -> None:
             put_aside(name)
         return
     aside = {p.stem for folder in ("zpracovano", "stare") for p in (DATA / "checkpoints" / folder).glob("*.json")}
-    rows = merged([describe(path, args.stale) for path in sorted(DATA.glob("checkpoints/*.json")) if path.stem not in aside])
+    rows = merged([describe(path, args.stale) for path in sorted(DATA.glob("checkpoints/*.json")) if path.stem not in aside and ".sync-conflict-" not in path.name])
     rows.sort(key=lambda r: (host_order(r.host), r.order, r.name))
     width = max(len(r.name) for r in rows) if rows else 20
     print(f"{time.strftime('%H:%M:%S')}  úloh {len(rows)}: běží {sum(r.order == 0 for r in rows)}, hotovo {sum(r.order == 2 for r in rows)}, ztichlo {sum(r.order == 1 for r in rows)}\n")
