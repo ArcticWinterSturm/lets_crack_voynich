@@ -1251,7 +1251,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Hrubá síla přes postupy na kole: čte některý postup rukopis líp než žádné kolo?
 **Výsledek:** **ne.** Program = písmeno na kruhu 1 až 4, až dva tahy (pod, nad, naproti, o čtvrtinu, zrcadlově, vedle, dvojník), opis (celá položka, půlka, znak, průmět na sousední prstenec), případně druhá cesta sloučená; 384 564 programů dává 111 859 různých tabulek. Prožíháno 3 909 (všech 1 031 jednoduchých cest, dvojice s krytím aspoň 40 %), nula = tentýž program na kole se zpřeházeným textem položek. Nad čtením bez kola kladných 0 z 3 909; nad nulou medián −0,02. Stroj podle stránky teorie (`lamac_teorie.py`, 6 stránek) a řada → řada se stránkou + řádkem: kde kontrola prošla, čte kolo o 0,9 až 1,4 bitu hůř než bez kola.
 
-**Meze:** 6 stránek, 20 000 tahů, jedna nula na program; dvojice s krytím pod 40 % neprožíhané; kontrola jen u stroje teorie (u hrubé síly se verdikt opírá o „nad bez kola“, které kontrola nepotřebuje).
+**Meze:** 6 stránek, 20 000 tahů, jedna nula na program; dvojice s krytím pod 40 % neprožíhané; kontrola jen u stroje teorie; kalibrace krátkého hledání na zasazeném programu prošla (kolo +0,32 nad bez kola při 20 000 tazích). Jen tři jazyky.
 
 **Soubory:** `scripts/wheel_programs.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_rank.py`, `data/wheel_programs_run.txt`, FAKTA I120
 

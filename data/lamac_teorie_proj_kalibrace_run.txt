@@ -1,0 +1,13 @@
+ruka 23: 248 řádků, 2355 slov, 9337 kusů, z toho kusy prstenců 3 3964 (42%); otevřená strana kruh 2; otočení pageline, stavů 248; jazyk ofr; žíhání 20000 tahů, nula 1x přeházené prstence
+   kusy: shkedard iinaiino odalv otchor eyshe alda iino tey ofch oke eod kee old ked aro daii ety dee tal da so lo ar yf ss che kch ro v d l y n x
+   kusy nad mezerou kola 4 (bez písmene z kola, jdou dál jako vlastní znak): 0 (0% kusů prstenců)
+
+== kontrola: jazyk zašifrovaný dopředu (písmeno → místo řady → slot kola 4 pod ním → položka nad ním)
+   písmena psaná pevným glyfem mimo kolo (nad místem nic, nebo písmeno za sedmnácti nejčastějšími): 10%
+   kontrola:states: otočení na start z četností symbolů: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 …
+   kontrola:null0: otočení na start z četností symbolů: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 …
+   ofr        jeden klíč bez kola 4.235 | kolo s otočením po stavech 3.916 | přeházené kolo 4.363 (rozpětí 0.000) | zisk kola nad přeházeným +0.447 | slovník 0.00, čistý text 3.03 na znak | 
+   otočení po stavech: 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 0 1 2 3 4; krok po znacích 0
+   klíč stupně 2: ch→p ckh→es cph→∅ cth→n e→∅ g→p i→s iii→∅ m→d m01→l m02→∅ m03→∅ m04→e m05→∅ m06→∅ m07→∅ m08→g m09→∅ m10→∅ m11→∅ m12→t m13→∅ m14→∅ m15→∅ m16→n m17→e p→r q→∅ t→f
+   zasazená otočení trefena v 248 z 248 stavů (až na společný posun 16)
+   kontrola prošla
