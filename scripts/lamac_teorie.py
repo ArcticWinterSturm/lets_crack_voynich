@@ -12,6 +12,13 @@ with its open questions as variants:
   gaps (--gaps)            strict: an item of ring 3 over a gap of ring 4 (a third of the spokes, the theory page's
                            "co nesedí") gets no letter from the wheel and passes through as its own sign; the run
                            prints how many pieces of the text that is. nearest: the nearest slot instead.
+  the pieces (--pieces)    items: a piece is an item of the written ring, whole or as one of its two halves.
+                           projection (RemoteFox, 14 Oct 2 a.m.: "padneš na políčko a opíšeš, co je nad ním"):
+                           rings 3 and 4 are one wheel, so above every slot of ring 4 lies a fixed stretch of the
+                           text of ring 3; the piece is exactly that stretch (every glyph of ring 3, its angle
+                           spread evenly along its item's arc, goes to the slot whose arc holds it, else to the
+                           nearest slot; checked against RemoteFox's reading e -> oke, f -> eod, aiin -> shes). A letter -> its slot
+                           -> the stretch above it; the next letter takes the next stretch. Implies --open 2 --out 3.
   the walk (--walk)        how the quarters are walked inside a line, for the CONTROL only: sign / word (a quarter
                            further after every sign or every word, round and round), graph-sign / graph-word (along
                            the gazes of the four figures, 1 -> 2 -> 3 -> 4 -> 3 -> 4 ...). Decoding does not depend
@@ -78,7 +85,7 @@ def main() -> None:
         rng.shuffle(lines)
         lines = lines[:args.sample or 250]
         pages = None
-    device = Teorie(kolo.load_rings(), args.open, [int(r) for r in args.out], args.gaps)
+    device = Projection(kolo.load_rings()) if args.pieces == "projection" else Teorie(kolo.load_rings(), args.open, [int(r) for r in args.out], args.gaps)
     state_of_line = line_states(args.state, pages, len(lines))
     n_states = max(state_of_line) + 1
     items = [[(state_of_line[li], device.cut(w)) for w in words] for li, words in enumerate(lines)]
@@ -96,7 +103,7 @@ def main() -> None:
     sys.stdout.flush()
     job = kolo.WheelJob(args, lang, drop_cost, device, classes)
     job.pages = kolo.page_groups(pages) if args.state == "pageline" else None
-    job.name = f"teorie_o{args.open}_v{args.out}_{args.state}" + ("" if args.walk == "word" else f"_{args.walk}") + ("" if args.sample is None else f"_s{args.sample}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
+    job.name = f"teorie_o{args.open}_v{args.out}_{args.state}" + ("" if args.pieces == "items" else "_proj") + ("" if args.walk == "word" else f"_{args.walk}") + ("" if args.sample is None else f"_s{args.sample}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
 
     if args.part != "rukopis":
         print("\n== kontrola: jazyk zašifrovaný dopředu (písmeno → místo řady → slot kola 4 pod ním → položka nad ním)")
@@ -136,6 +143,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--state", choices=("line", "page", "pageline"), default="page")
     p.add_argument("--walk", choices=("sign", "word", "graph-sign", "graph-word"), default="word", help="how the control walks the quarters inside a line")
     p.add_argument("--gaps", choices=("strict", "nearest"), default="strict", help="an item over a gap of ring 4: strict = no letter from the wheel, nearest = the nearest slot")
+    p.add_argument("--pieces", choices=("items", "projection"), default="items", help="items = whole items and halves of the written ring; projection = the stretch of ring 3 above every slot of ring 4")
     args = p.parse_args()
     args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation, args.null, args.freq_cost = "teorie", "sign", 1, 0.5, 0.4, "random", 0.0
     args.mode, args.step, args.row12 = "shift", 0, "r"
@@ -369,6 +377,59 @@ def common_fit(v: list[float], reference: list[float]) -> float:
     b = [reference[i] for i in both]
     norm = (sum(x * x for x in a) * sum(x * x for x in b)) ** 0.5
     return sum(x * y for x, y in zip(a, b)) / norm if norm else 0.0
+
+
+class Projection(Teorie):
+    """Rings 3 and 4 as one wheel read straight up: the piece of slot j is the stretch of ring-3 text above the
+    slot's arc. The open side is the row (a letter is a place number), the written ring is 3."""
+
+    def __init__(self, rings: dict):
+        super().__init__(rings, 2, [3], "strict")
+        glyph_angles: list[tuple[float, str]] = []
+        for text, s, e in rings[3]:
+            if any(ch.isdigit() for ch in text):
+                continue
+            g = GLYPHS.findall(text)
+            span = (e - s) % 360
+            for k, glyph in enumerate(g):
+                glyph_angles.append(((s + span * (k + 0.5) / len(g)) % 360, glyph))
+        self.written = {4: []}
+        self.item_of = {}
+        self.pieces_of = {}
+        self.chunks: list[str] = []
+        above: dict[int, list[str]] = {j: [] for j in range(len(self.ring4))}
+        for a, glyph in sorted(glyph_angles):
+            inside = [j for j, (_, s4, e4) in enumerate(self.ring4) if (a - s4) % 360 <= (e4 - s4) % 360]
+            j = inside[0] if inside else min(range(len(self.ring4)), key=lambda j: angular_distance(a, kolo.middle(*self.ring4_arcs[j])))
+            above[j].append(glyph)
+        for j, (text, s4, e4) in enumerate(self.ring4):
+            chunk = "".join(above[j])
+            self.written[4].append((chunk, s4, e4))
+            self.chunks.append(chunk)
+            if chunk and chunk not in self.item_of:
+                self.item_of[chunk] = (4, j)
+                self.pieces_of[(4, j)] = [chunk]
+        self.out_rings = [4]
+        self.pieces = sorted(self.item_of, key=lambda p: -len(GLYPHS.findall(p)))
+        self.piece_glyphs = [tuple(GLYPHS.findall(p)) for p in self.pieces]
+        self.turn_matters = True
+        self.cache = {}
+
+    def shuffled(self, rng: random.Random) -> Projection:
+        other = Projection.__new__(Projection)
+        other.__dict__.update(self.__dict__)
+        slots = list(range(len(self.ring4)))
+        rng.shuffle(slots)
+        other.written = {4: [(self.written[4][j][0], self.ring4[k][1], self.ring4[k][2]) for j, k in zip(range(len(slots)), slots)]}
+        other.cache = {}
+        return other
+
+    def place_of(self, ring: int, item: int, turn: int) -> int | None:
+        _, s4, e4 = self.written[4][item]
+        return slot_at(kolo.middle(s4, e4) + turn * kolo.CLICK, self.row_arcs)
+
+    def slot_of(self, ring: int, item: int, turn: int) -> int | None:
+        return item
 
 
 def quarter_walked(count: int, walk: str) -> int:

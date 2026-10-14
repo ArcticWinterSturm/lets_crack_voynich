@@ -106,3 +106,16 @@ def test_initial_turns_recover_the_planted_turns_up_to_a_shift(rings):
     items, _, _, planted = teorie.control_items(lang, device, [s for s in range(3) for _ in range(30)], random.Random(5))
     guessed = device.initial_turns(items, 3, None)
     assert len({(g - p) % kolo.TURNS for g, p in zip(guessed, planted)}) == 1
+
+
+def test_projection_pieces_match_the_hand_reading(rings):
+    device = teorie.Projection(rings)
+    by_sign = {}
+    for (t, _, _), c in zip(device.ring4, device.chunks):
+        by_sign.setdefault(t, []).append(c)
+    assert "oke" in by_sign["e"]
+    assert "eod" in by_sign["f"]
+    assert any(c.endswith("she") or c.startswith("she") for c in by_sign["aiin"])
+    assert device.cut("okeeod") == ["oke", "eod"]
+    assert device.turn_matters and device.out_rings == [4]
+    assert len(device.shuffled(random.Random(1)).written[4]) == len(device.ring4)
