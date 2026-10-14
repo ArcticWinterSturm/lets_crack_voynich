@@ -227,14 +227,17 @@ class Api:
         self.call("POST", f"/queue/sqs/{DLQ}/message/{receipt}/put_back")
 
     def retry_dead_letter(self, receipt: str) -> str:
-        """The job of a DLQ message back into the queue; the DLQ message is gone."""
-        for r, info in self.dead_letters():
-            if r == receipt:
-                new = self.add_jobs([info["line"]])[0]
-                self.call("GET", f"/queue/sqs/{DLQ}/messages?amount=50")
-                self.call("DELETE", f"/queue/sqs/{DLQ}/message/{receipt}")
-                return f"{info['name']} znovu ve frontě ({new})"
-        raise ValueError(f"receipt {receipt} v DLQ není")
+        """The job of a DLQ message back into the queue; the DLQ message is gone, the others go back."""
+        taken = self._read_all(DLQ, keep=False)
+        target = next((info for r, info in taken if r == receipt), None)
+        for r, _ in taken:
+            if r != receipt:
+                self.put_back_dlq(r)
+        if target is None:
+            raise ValueError(f"receipt {receipt} v DLQ není")
+        new = self.add_jobs([target["line"]])[0]
+        self.call("DELETE", f"/queue/sqs/{DLQ}/message/{receipt}")
+        return f"{target['name']} znovu ve frontě ({new})"
 
     def kv_get(self, key: str) -> object:
         try:
