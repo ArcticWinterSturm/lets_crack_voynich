@@ -6,10 +6,11 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 14. 10. 2026, 00:20. Fronty lamače na třech strojích ([přehled](scripts/lamac_prehled.py): `~/voynich_venv/bin/python3 scripts/lamac_prehled.py`, sloupec „šance“ 0 až 100): lamač teorie v plné velikosti (12 stránek, milion tahů; staging otevřená strana 2, VPS otevřená strana 4) je na 13 000 kusech pomalý (desítky tahů/s, dny), proto vedle něj běží menší varianty `_s6` (6 stránek, 300 000 tahů) na všech třech strojích; ty doběhnou první. Postup (b) se stránkou + řádkem (staging). Lamač jednotek z více glyfů odložený (kontrola zapíná falešná sloučení). Přijde jako I119.
+Stav k 14. 10. 2026, 13:50. Hrubá síla dojíždí dvojice (staging 6 střípků); notebook `t14` vypadl (napájení), jeho střípky latiny a italštiny stojí. Pi: dvě varianty teorie `_s6`, pak jádro → písmeno / slabika (ofr); VPS: jádro (latin). Lamač jednotek z více glyfů odložený. Přijde jako I121.
 
 ## 14. 10. 2026
 
+- 13:50 · **Hrubá síla přes postupy na kole a stroj teorie text nečtou (I120):** 111 859 různých tabulek programů (písmeno na kruhu 1 až 4, až dva tahy, opis kusu, dvě cesty), prožíháno 3 909, 0 z nich čte líp než bez kola; stroj teorie na 6 stránkách: kontrola prošla u 2 z 9 variant, tam kolo o 0,9 až 1,4 bitu horší; řada → řada a postup (b) se stránkou + řádkem totéž. Nula = program na kole se zpřeházeným textem položek (dvě dřívější nuly byly chybné). → `scripts/wheel_programs.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_rank.py`, `docs/FAKTA.md` I120, [stránka lamače](remotefox/remotefox_bruteforcer.md#hruba-sila-pres-postupy-na-kole-i120)
 - 01:10 · **Rozpočet informace slova (I119):** slovo nese 10 bitů (rám 5,85, jádro | rám 5,07), šev ubere rámu 0,17, jádru kontext nic; velikostí slovo jazyka (9,5 až 12), ne slabika (8 až 9), ale bez vazby na souseda (jazyk 1 až 2 bity, rukopis 0,2). Devět kolových běhů na stránce lamače: kontrola prošla třem, všechny čtou s kolem hůř; šest kontrolu nevrátilo. → `scripts/information_budget.py`, `docs/FAKTA.md` I119, [stránka teorie](remotefox/remotefox_teorie.md#co-z-toho-odvozuji-claude-13-10-v-noci)
 - 00:40 · **Lamač jednotek z více glyfů napsaný, ale odložený:** v kontrole zapne 1 z 8 zasazených skupin a 9 falešných sloučení častých párů písmen, protože trigramový model odmění každé zkrácení výstupu (2,58 bitu pod čistý text 3,02); stejná slabost míry jako „bez kola 97 %“. Cesta dál je jiná míra, ne ladění. → `scripts/lamac_jednotky.py`, `tests/test_lamac_jednotky.py`
 

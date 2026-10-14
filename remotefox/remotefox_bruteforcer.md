@@ -28,7 +28,8 @@ Kolik rodin: řádově dvacet. Miliony konkrétních klíčů prohledá lamač u
 | kolo řada → řada (`lamac_kolo.py`) | místo řady → místo řady posunem nebo naproti, otočení per stav nebo per řádek, krok po znacích 0 / 1 / hledaný, dvanácté místo `r` nebo `s`; jeden volný klíč míst → písmena | kontrola vrací všechna otočení (zisk +0,54; dvanácté místo `s` +0,40); rukopis **běží** na VPS, Pi; per řádek s volným otočením kontrolu nevrací (3 až 13 %), nahrazeno posunem stránky + pořadím řádku na staging |
 | kolo řada → kolo 4 → slovo podle části slova (`lamac_slozeny.py`) | řetěz RemoteFox | **padá počítáním** (viz níž); neběží |
 | slovo = písmeno (`lamac_slovo.py`) | typ slova → jedno písmeno, tisíce typů na písmeno, nula = slova zpřeházená | **ne** (I117): latin +0,05, ofr +0,03 |
-| stroj podle [stránky teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani) (`lamac_teorie.py`) | kus slova → položka prstence 3 (nebo 1) → slot kola 4 pod ní napevno → místo řady nad ním při otočení řádku nebo stránky → písmeno podle čísla místa (nebo podle položky kola 4), jeden klíč; obcházení čtvrtin jen v kontrole (po znaku / po slově / po pohledech postav) | napsaný 13. 10. 22:00, smoke test; prstence 3 a 4 jsou jedno kolo, otáčí se proti řadě (lamač (b) níž otáčí 3 proti 4, tedy jiný stroj) |
+| hrubá síla přes postupy na kole (`wheel_programs.py`, `lamac_hruba.py`) | písmeno na kruhu 1 až 4, až dva tahy, opis kusu, případně dvě cesty; 111 859 tabulek | **ne** (I120): 0 z 3 909 programů čte líp než bez kola; dvojice s malým krytím běží dál |
+| stroj podle [stránky teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani) (`lamac_teorie.py`) | kus slova → položka prstence 3 (nebo 1) → slot kola 4 pod ní napevno → místo řady nad ním při otočení řádku nebo stránky → písmeno podle čísla místa (nebo podle položky kola 4), jeden klíč; obcházení čtvrtin jen v kontrole (po znaku / po slově / po pohledech postav) | **ne** (I120) na 6 stránkách: kde kontrola prošla, čte kolo o 1,4 a 0,9 bitu hůř než bez kola |
 | postup RemoteFox (b) (`lamac_prstenec3.py`) | kus slova → položka prstence 3 (nebo 1, nebo obou) → znak kola 4 pod ní při otočení řádku → písmeno jedním klíčem | počítáním: 15 ze 17 znaků řady má dvojníka, 10 až 17 výstupů na natočení; kusy prstence 3 skládají slova knihy ve 43,5 %, půlky dvaceti náhodných slov knihy 27 až 74 % (nejsou zvláštní); **běží** na staging |
 
 ## Co vyšlo (I115)
@@ -69,6 +70,26 @@ Devět hotových běhů, 250 řádků, otočení per stav (64 stavů); bity na z
 | naproti, krok hledaný | latin | neprošla (15 z 62) | 3,17 | 3,80 | 3,87 | +0,07 | 5 % |
 
 Kde kontrola prošla, čte kolo na rukopisu o půl až tři čtvrtě bitu **hůř** než jeden klíč bez kola (v kontrole o 0,7 bitu líp); „zisk“ je jen, že přeházené kolo škodí ještě víc, a +0,22 je na hraně rozpětí nul. Kde kontrola neprošla (hledaný krok, latina: lamač otočení nevrátí), rukopis nic neříká. Rozluštění `liees eslit alese alese liees liees tiens liees`: pár tvarů dokola. **Tahle šifra to není.**
+
+## Hrubá síla přes postupy na kole (I120)
+
+RemoteFox 14. 10. v noci: „hrubá síla vymrdá řešení, chci VŠECHNO“. Program na kole = kde je písmeno (kruh 1, 2, 3, 4), až dva tahy (pod, nad, naproti, o čtvrtinu, zrcadlově, vedle, dvojník), co se opíše (celá položka, půlka, znak, průmět textu sousedního prstence nad položkou), případně druhá cesta a její kus přilepený. Programů 384 564, různých tabulek 111 859 (`scripts/wheel_programs.py`); každá tabulka je zařízení pro lamač kola, otočení vnitřního kola na stránku + pořadí řádku, jeden klíč položka → písmeno, 6 stránek, 20 000 tahů, nula = tentýž program na kole se zpřeházeným textem položek (`scripts/lamac_hruba.py`, střípky ve frontách; žebříček `scripts/lamac_hruba_rank.py`).
+
+Verdikt na program ze dvou zisků: nad nulou (nula − program) a nad čtením bez kola (bez − program); hledaný program má oba kladné, kontrola lamače kola měla +0,5 a +0,7. Po 3 909 programech (všech 1 031 jednoduchých cest a dvojic s krytím ≥ 40 %): nad bez kola 0 z 3 909 kladných, nejlepší −0,44; nad nulou medián −0,02, nejvyšší +1,07 (jen proto, že přeházené kolo škodí ještě víc). **Žádné čtení kola po kusech nečte rukopis líp než žádné kolo.**
+
+Stroj podle stránky teorie na 6 stránkách, 300 000 tahů (`lamac_teorie.py`, `_s6`), bity na kus:
+
+| varianta | jazyk | kontrola | bez kola | kolo | přeházené | zisk |
+|---|---|---|---|---|---|---|
+| prstenec 3, otočení na stránku | latin | prošla (4 ze 6) | 3,33 | 4,69 | 4,21 | −0,48 |
+| prstenec 3, stránka + řádek | ofr | prošla (248 z 248) | 3,27 | 4,14 | 4,62 | +0,48 |
+| prstenec 3, stránka + řádek | latin | ne (127 z 248) | 3,36 | 4,57 | 4,53 | −0,04 |
+| prstenec 3, otočení na stránku | ofr | ne (5 ze 6) | 3,24 | 4,65 | 4,36 | −0,29 |
+| kruh 4 jako písmeno, prstence 1 + 3 | ofr / latin | ne (2 ze 6) | 3,18 / 3,29 | 4,02 / 4,22 | 4,44 / 4,35 | +0,42 / +0,13 |
+| kruh 4 jako písmeno, prstenec 1 | ofr / latin | ne (2 ze 6) | 3,21 / 3,23 | 4,47 / 4,44 | 4,56 / 4,45 | +0,09 / +0,01 |
+| kruh 4 jako písmeno, prstenec 3 (bez otočení) | ofr | ne | 3,35 | 4,52 | 4,55 | +0,04 |
+
+Řada → řada se stránkou + řádkem (kontroly 484 až 520 z 520 otočení): ofr krok 0 3,07 / 4,32 / 4,30 (−0,03), ofr krok 1 3,04 / 4,23 / 4,33 (+0,09), latin krok 1 3,21 / 4,35 / 4,39 (+0,04). Postup (b) se stránkou + řádkem: kontroly neprošly nebo jen těsně (52 až 101 ze 150 řádků), kolo 4,57 až 5,17 proti 3,19 až 3,34 bez kola. Všude totéž: kolo čtení zhoršuje o bit a víc.
 
 ## Co padá počítáním, bez běhu
 

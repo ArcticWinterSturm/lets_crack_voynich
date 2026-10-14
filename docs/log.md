@@ -45,6 +45,13 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - čtvrtý prstenec: `l` 5krát, `y` 3krát, `s` 3krát, 35 položek na 68 míst řady
 → hypotéza zapsána, neměřeno proti náhodě; krok po řadě vysvětlí jen řádek `-o`
 
+### 14. 10. 13:50 · Hrubá síla a teorie `_s6` dopočítané (`lamac_hruba.py`, `lamac_teorie.py`; voynich-fa)
+- hrubá síla: 384 564 programů, 111 859 tabulek; prožíháno 3 909 (1 031 jednoduchých, zbytek dvojice s krytím ≥ 40 %; 114 873 vynecháno); nad bez kola 0 z 3 909, nejlepší −0,443; nad nulou medián −0,018, 90. percentil +0,325, nejvyšší +1,067; slovník do 0,07
+- nula hrubé síly třikrát: permutace položek (klíč ji vstřebá, zisky ±šum), permutace per otočení (sken otočení dostane 17 náhodných tabulek, nula poráží program o 0,5), nakonec program na kole se zpřeházeným textem položek po obloucích
+- teorie `_s6` (6 stránek, 300 000 tahů), kontrola / rukopis bez kola / kolo / přeházené: o2 v3 page latin prošla 4 ze 6 / 3,327 / 4,689 / 4,209; o2 v3 pageline ofr prošla 248 z 248 / 3,270 / 4,137 / 4,620; o2 v3 page ofr ne 5 ze 6 / 3,244 / 4,646 / 4,358; o2 v3 pageline latin ne 127 z 248 / 3,356 / 4,573 / 4,531; o4 v13 page ofr ne / 3,184 / 4,015 / 4,437; o4 v13 page latin ne / 3,288 / 4,221 / 4,347; o4 v1 page ofr ne / 3,213 / 4,472 / 4,557; o4 v1 page latin ne / 3,231 / 4,439 / 4,454; o4 v3 page ofr ne / 3,351 / 4,517 / 4,553
+- řada → řada pageline: step0 ofr 520 z 520 / 3,070 / 4,323 / 4,295; step1 ofr 520 z 520 / 3,039 / 4,234 / 4,326; step1 latin 484 z 520 / 3,210 / 4,348 / 4,387; postup (b) pageline: prstenec 13 ofr 101 ze 146 / 3,326 / 4,566 / 4,891; 13 latin 52 ze 150 (ne) / 3,344 / 4,573 / 4,881; 1 ofr 52 ze 154 (ne) / 3,225 / 5,165 / 4,808; 3 ofr 101 ze 148 (ne) / 3,191 / 4,616 / 4,860
+- provoz: notebook `t14` (Mint z flashky, 14 jader) připojen tunelem, 12 střípků bez nice a po 3 GB (každý si stavěl všech 112 000 tabulek) ho shodil; tabulky teď v souboru mimo synchronizovaný strom (676 MB, `VOYNICH_TABLES`), střípek 300 MB; v 6:00 notebook vypadl (napájení); na Pi ráno tři runnery a jedna úloha třikrát (`pgrep -f` v jednořádkovém ssh zabíjel vlastní shell; od teď jen `lamac_restart.py`)
+
 ### 14. 10. 01:10 · Rozpočet informace slova, kolové běhy dopočítané (`information_budget.py`; voynich-fa)
 - H(slovo) 9,99; H(rám) 5,85; H(jádro) 6,30; H(jádro | rám) 5,07; H(rám | jádro) 4,48
 - rám | šev 5,69, | místo 5,74, | šev, místo 5,68, | rám před 5,78; jádro | šev 6,37, | rám, šev, místo 5,54, | jádro před 6,51 → volný obsah 10,75

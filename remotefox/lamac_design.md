@@ -142,7 +142,9 @@ Do čtení obcházení nevstupuje (číslo místa je ve všech čtvrtinách stej
 | kolo řada → kolo 4 → slovo (řetěz) | řádky | část slova → prstenec | padá počítáním, neběží |
 | slovo = písmeno | celé ruce 2 a 3 | typ slova → písmeno | **ne** (I117) |
 | jednotky z více glyfů (`lamac_jednotky.py`) | 250 řádků | 40 dvojic + 20 trojic glyfů zapínaných žíháním, jeden klíč, bity na glyf, nula glyfy zpřeházené v řádku | napsaný, **neběží**: kontrola (rozvláčná záměna) zapne 1 z 8 zasazených skupin a 9 falešných sloučení častých párů písmen; trigram odmění každé zkrácení výstupu stejně (2,58 bitu pod čistým textem 3,02). Chce jinou míru (slovník, nebo úplný model glyfů), ne další ladění |
-| lamač teorie (`lamac_teorie.py`) | 12 stránek nebo 250 řádků | otevřená strana 2 / 4 × psaný prstenec 3 / 1 / oba × otočení řádek / stránka / stránka + řádek | kontrola prošla (3 stránky, 150 000 tahů: per stránka 2 ze 3 otočení, zisk +0,47; stránka + řádek 111 ze 111, +0,20); per řádek volně neprochází (4 z 30); ve frontách od 13. 10. 22:45 |
+| lamač teorie (`lamac_teorie.py`) | 6 stránek | otevřená strana 2 / 4 × psaný prstenec 3 / 1 / oba × otočení stránka / stránka + řádek; `--pieces projection`, `--click item3/search` | **ne** (I120): kontrola prošla 2 z 9 variant, tam kolo čte o 0,9 až 1,4 bitu hůř než bez kola |
+| hrubá síla přes postupy (`wheel_programs.py`, `lamac_hruba.py`) | 6 stránek | 111 859 tabulek programů (písmeno na kruhu 1–4, až dva tahy, opis kusu, dvě cesty), nula = program na zpřeházeném kole | **ne** (I120): 0 z 3 909 lepší než bez kola; dvojice s krytím pod 40 % neprožíhané |
+| jádro → písmeno / slabika (`lamac_jadro.py`) | celé ruce 2 a 3 | klíč jádro → 0–1 písmeno nebo 0–3 písmena, rámy stranou, nula zpřeházená jádra | smoke: slabika kontrola prošla (30 %), písmeno ne (1 %, 400 řádků); ve frontách Pi a VPS |
 | třídy písmen (samohláska / souhláska), jen šev / jen třída, místo v řádku přímo, část slova jako jednotka, jádro jako číslo | | | nenapsané; po dnešním výsledku má smysl jen to, co nestaví na klíči podle stavu slova |
 
 Výsledky s čísly jsou na [stránce lamače](remotefox_bruteforcer.md).
