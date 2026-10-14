@@ -43,7 +43,8 @@ def main() -> None:
     lines = [words[1:] for words in tagged]
     wheel = wp.Wheel(kolo.load_rings())
     tables = wp.distinct(wheel, wp.MAX_PATH, True)
-    keys = list(tables)[args.shard::args.shards]
+    ordered = sorted(tables, key=lambda k: (tables[k].path2 is not None, str(tables[k])))
+    keys = ordered[args.shard::args.shards]
     lang = Language(args.lang, "medieval")
     drop_cost = lamac.unigram_entropy(lang)
     glyph_lines = [[tuple(GLYPHS.findall(w)) for w in words] for words in lines]
@@ -97,11 +98,11 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--lang", default="ofr")
     p.add_argument("--hand", default="23")
     p.add_argument("--sample", type=int, default=6, help="pages")
-    p.add_argument("--moves", type=int, default=60000)
+    p.add_argument("--moves", type=int, default=20000)
     p.add_argument("--shard", type=int, default=0)
     p.add_argument("--shards", type=int, default=1)
     p.add_argument("--state", choices=("page", "pageline"), default="pageline")
-    p.add_argument("--min-cover", type=float, default=0.25)
+    p.add_argument("--min-cover", type=float, default=0.4)
     p.add_argument("--checkpoint", type=Path, default=None, help="JSON with the records so far; programs already in it are skipped")
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     p.add_argument("--cap", type=int, default=2)
