@@ -37,6 +37,7 @@ PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs $VOYNICH_PROGRA
 
 from __future__ import annotations
 
+import os
 import sys
 import json
 import time
@@ -79,7 +80,7 @@ def main() -> None:
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
         lamac.yield_to_older_holder(args.checkpoint, started_at)
-    programs = read_programs(Path(args.programs), args.shard, args.shards) if args.programs else [wp.Program(2, ("below",), "proj_below")]
+    programs = read_programs(programs_file(args.programs), args.shard, args.shards) if args.programs != "smoke" else [wp.Program(2, ("below",), "proj_below")]
     print(f"programů v střípku {len(programs)}, řezy {args.cuts}, jazyk {args.lang}, slov {len(plain)}", flush=True)
     lamac.install_stop()
     run_started, run_done = time.time(), 0
@@ -103,6 +104,18 @@ def main() -> None:
             save(args.checkpoint, records, False, started_at)
     if args.checkpoint:
         save(args.checkpoint, records, True, started_at)
+
+
+def programs_file(given: str | None) -> Path:
+    """The list of programs on this machine: the path given when it exists here, else VOYNICH_PROGRAMS, else
+    wheel_programs_list.jsonl in data/ (a job line must not carry one machine's path)."""
+    candidates = [Path(given)] if given else []
+    candidates += [Path(os.environ["VOYNICH_PROGRAMS"])] if os.environ.get("VOYNICH_PROGRAMS") else []
+    candidates.append(Path("wheel_programs_list.jsonl"))
+    for path in candidates:
+        if path.exists():
+            return path
+    raise FileNotFoundError(f"no list of programs here: tried {', '.join(str(c) for c in candidates)}")
 
 
 def read_programs(path: Path, shard: int, shards: int) -> list[wp.Program]:
@@ -302,7 +315,7 @@ def save(path: Path, records: list[dict], finished: bool, started_at: str) -> No
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--lang", default="ofr")
-    p.add_argument("--programs", default=None, help="jsonl of programs (wheel_programs_list.jsonl, or the tables file); without it one known program, for a smoke test")
+    p.add_argument("--programs", default=None, help="jsonl of programs; when missing here, VOYNICH_PROGRAMS or wheel_programs_list.jsonl in data/; `smoke` = one known program")
     p.add_argument("--shard", type=int, default=0)
     p.add_argument("--shards", type=int, default=1)
     p.add_argument("--cuts", choices=list(CUTS), default="23")
