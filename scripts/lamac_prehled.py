@@ -768,7 +768,11 @@ def locked_alive(checkpoint: Path) -> bool:
 
 def describe(checkpoint: Path, stale_minutes: int, remote: dict | None = None, held: dict | None = None, remote_known: bool = False) -> Row:
     row = Row(checkpoint.stem)
-    saved = json.loads(checkpoint.read_text())
+    try:
+        saved = json.loads(checkpoint.read_text())
+    except ValueError:
+        row.state, row.order, row.verdict = "checkpoint poškozen (JSON), čeká na opravu kopie", 1, ""
+        return row
     done = saved.get("done", {})
     row.records = saved.get("records", [])
     part = "rukopis" if any(k.startswith("rukopis:") for k in done) or saved.get("phase", {}) and saved["phase"]["name"].startswith("rukopis") else "kontrola"

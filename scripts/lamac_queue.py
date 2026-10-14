@@ -94,7 +94,7 @@ def main() -> None:
         try:
             runner.round()
         except (urllib.error.URLError, OSError, ValueError) as error:
-            runner.note("api", f"API neodpovídá, zkusím za chvíli: {str(error)[:120]}")
+            log(f"kolo neprošlo, zkusím za chvíli: {type(error).__name__}: {str(error)[:120]}")
         time.sleep(POLL_SECONDS)
 
 
@@ -231,16 +231,17 @@ class Runner:
                 self.api.put_status(name, status.read_text())
 
     def reap_dead(self) -> None:
-        """A job in flight without a heartbeat: its machine died (or its runner did). Back into the queue."""
+        """A job in flight without a heartbeat: its machine died (or its runner did). Back into the queue; a
+        receipt the queue no longer holds was settled already, its record just goes."""
         for name, info in self.api.inflight().items():
             if name in self.running or self.api.heartbeat(name) is not None:
                 continue
             if info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", ""))):
                 self.api.beat(name)
                 continue
-            self.api.put_back(info["receipt"])
+            returned = self.api.put_back(info["receipt"])
             self.api.clear_inflight(name)
-            log(f"{name}: bez tepu (naposled {info.get('host', '?')}), vrácena do fronty")
+            log(f"{name}: bez tepu (naposled {info.get('host', '?')}), " + ("vrácena do fronty" if returned else "zpráva už byla vyřízena, záznam smazán"))
 
     def fill_slots(self) -> None:
         busy = len(self.running) + sum(1 for cp in Path("checkpoints").glob("*.json") if cp.stem not in self.running and locked_here(cp))

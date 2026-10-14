@@ -161,11 +161,21 @@ class Api:
             return None
         return msg["receipt"], msg["content_str"].strip()
 
-    def ack(self, receipt: str) -> None:
-        self.call("DELETE", f"/queue/sqs/{QUEUE}/message/{receipt}")
+    def ack(self, receipt: str) -> bool:
+        """False when the queue no longer holds the receipt (already acked or put back): nothing to do."""
+        return self._settle("DELETE", f"/queue/sqs/{QUEUE}/message/{receipt}")
 
-    def put_back(self, receipt: str) -> None:
-        self.call("POST", f"/queue/sqs/{QUEUE}/message/{receipt}/put_back")
+    def put_back(self, receipt: str) -> bool:
+        return self._settle("POST", f"/queue/sqs/{QUEUE}/message/{receipt}/put_back")
+
+    def _settle(self, method: str, path: str) -> bool:
+        try:
+            self.call(method, path)
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                return False
+            raise
+        return True
 
     def dead_letter(self, name: str, line: str, code: int, traceback: str) -> str:
         """The job into the DLQ with everything needed to read why; returns the DLQ receipt."""
@@ -295,8 +305,14 @@ class Api:
         return float(value) if value is not None else None
 
     def inflight(self) -> dict[str, dict]:
+        """Jobs some runner holds; a key that vanished between the listing and the read is left out."""
         prefix = "voynich/inflight/"
-        return {key[len(prefix):]: self.kv_get(key) for key in self.kv_keys(prefix)}
+        found = {}
+        for key in self.kv_keys(prefix):
+            info = self.kv_get(key)
+            if isinstance(info, dict) and "receipt" in info:
+                found[key[len(prefix):]] = info
+        return found
 
     def clear_inflight(self, job: str) -> None:
         self.kv_delete(f"voynich/inflight/{job}")
@@ -331,9 +347,15 @@ class Api:
             if remote is None:
                 continue
             path = folder / f"{job}.json"
-            local = json.loads(path.read_text()) if path.exists() else None
-            if local is None or checkpoint_progress(json.loads(remote)) > checkpoint_progress(local):
-                path.write_bytes(remote)
+            try:
+                local = json.loads(path.read_text()) if path.exists() else None
+                remote_state = json.loads(remote)
+            except ValueError:
+                continue
+            if local is None or checkpoint_progress(remote_state) > checkpoint_progress(local):
+                tmp = path.with_suffix(".tmp")
+                tmp.write_bytes(remote)
+                tmp.replace(path)
                 written.append(job)
         return written
 

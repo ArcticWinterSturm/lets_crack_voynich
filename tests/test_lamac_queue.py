@@ -58,12 +58,18 @@ class FakeApi:
         return new
 
     def ack(self, receipt):
+        if receipt not in self.in_flight:
+            return False
         del self.in_flight[receipt]
         self.acked.append(receipt)
+        return True
 
     def put_back(self, receipt):
+        if receipt not in self.in_flight:
+            return False
         line, t = self.in_flight.pop(receipt)
         self.visible.append((receipt, line, t))
+        return True
 
     def mark_inflight(self, job, receipt, pid, started):
         self.kv[f"voynich/inflight/{job}"] = {"receipt": receipt, "host": self.host, "pid": pid, "started": started}
@@ -429,3 +435,12 @@ def test_priority_orders_topics_and_slows_a_family(data_dir):
     names = [j.name for j, _ in procs2]
     assert "jadro_letter_ofr" in names and "teorie_o2_v13_page_ofr" in names
     assert any(t == "pomalu" for _, _, t in api.visible) or api.in_flight
+
+
+def test_reaper_survives_a_record_whose_message_is_gone(data_dir):
+    api = FakeApi()
+    api.kv["voynich/inflight/ghost_job"] = {"receipt": "nope", "host": "deadhost", "pid": 1, "started": "x"}
+    api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.round()
+    assert "ghost_job" not in api.inflight() and [j.name for j, _ in procs] == ["jadro_letter_ofr"]
