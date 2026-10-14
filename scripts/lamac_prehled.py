@@ -458,6 +458,29 @@ def dead_hosts(rows: list[Row]) -> dict[str, list[Row]]:
     return {host: rs for host, rs in by_host.items() if rs and all(r.order == 1 and (r.age or 0) > DEAD_MINUTES for r in rs)}
 
 
+KNOWN_MACHINES = ("rpi5", "vps", "rfoxstaging", "shoggden", "t14")
+
+
+def machine_lines() -> list[str]:
+    """One line per machine from the store: alive with its slots and memory, or silent (no runner, or dead)."""
+    from lamac_api import Api
+    api = Api.from_config_or_none()
+    if api is None:
+        return []
+    try:
+        alive = api.machines()
+    except (OSError, ValueError):
+        return []
+    lines = []
+    for host in sorted(set(KNOWN_MACHINES) | set(alive)):
+        m = alive.get(host)
+        if m:
+            lines.append(f"   {host:<12} běží {m['running']}/{m['slots']} · volná paměť {m['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, time.time() - m['time']):.0f} s" + (" · všechna jádra" if m.get("all_cores") else ""))
+        else:
+            lines.append(f"   {host:<12} nehlásí se (runner neběží, nebo stroj spadl)")
+    return lines
+
+
 def remote_inflight() -> dict[str, dict]:
     """{job: {"host", "fresh"}} for every job some runner holds right now (the store's inflight and heartbeat)."""
     from lamac_api import Api
