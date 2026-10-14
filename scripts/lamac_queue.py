@@ -11,7 +11,8 @@ Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint is
            (3) the reaper: a job marked in flight whose heartbeat is gone (the machine died) is put back by
            whoever notices; (4) free slots are filled from the queue in the order of topics the store's `voynich/priorita` gives
            (lamac_api.py priorita), topic `hruba` only on a machine with the tables file (VOYNICH_TABLES),
-           `sito` only with the programs list, `pomalu` last; a job of a family the priority calls slow is
+           `sito` only with the programs list, `test` (a small end-to-end check, `lamac_api.py add --topic test`,
+           taken first when the priority puts it first) everywhere, `pomalu` last; a job of a family the priority calls slow is
            requeued under `pomalu` when taken; and only while MemAvailable stays above --mem-floor
            (a theory job takes about 1 GB; the VPS died of OOM on 12 Oct); a launched job gets a few seconds to
            settle before the memory is read again. A job that failed here is left to the other machines
@@ -285,7 +286,7 @@ class Runner:
         held_here = [name for name, info in self.api.inflight().items() if name not in self.running and info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", "")))]
         busy = len(self.running) + len(held_here)
         priority = self.api.priority()
-        offered = {"cpu", "pomalu", *self.tables}
+        offered = {"cpu", "pomalu", "test", *self.tables}
         topics = [t for t in priority["topics"] if t in offered] + [t for t in ("cpu", *self.tables, "pomalu") if t not in priority["topics"]]
         slow = tuple(priority.get("pomalu", []))
         took_any = False
@@ -361,7 +362,7 @@ def job_name(job: list[str]) -> str:
         walk = values.get("--walk", "word")
         return f"teorie_o{values.get('--open', '2')}_v{values.get('--out', '3')}_{values.get('--state', 'page')}" + ("" if values.get("--pieces", "items") == "items" else "_proj") + ("" if values.get("--click", "row") == "row" else f"_{values['--click']}") + ("" if walk == "word" else f"_{walk}") + ("" if "--sample" not in values else f"_s{values['--sample']}") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "sito:":
-        return f"sito_{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}_c{values.get('--cuts', '23').replace('+', '-')}"
+        return f"sito_{'plant_' if '--plant' in values else ''}{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}_c{values.get('--cuts', '23').replace('+', '-')}"
     if job and job[0] == "hruba:":
         return f"hruba_{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
     if job and job[0] == "jadro:":

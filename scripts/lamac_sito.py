@@ -61,6 +61,7 @@ from language_model import Language  # noqa: E402
 
 STACK = "careful"
 RECORD_VERSION = 2
+PLANT = ""
 CUTS = {"23": ((2, 3),), "23+12": ((2, 3), (1, 2)), "23+34": ((2, 3), (3, 4))}
 
 
@@ -80,6 +81,8 @@ def main() -> None:
     plain = plain_words(lang, args.words, rng)
     cuts = CUTS[args.cuts]
     if args.plant:
+        global PLANT
+        PLANT = args.plant
         planted = parse_program(args.plant)
         book, bounds, known = planted_reference(wheel, planted, cuts, lang, args)
         print(f"planted {planted} as the book: endings {book['endings']}, beginnings {book['beginnings']}, frames {book['frames']}; measures ranged {len(bounds)}", flush=True)
@@ -113,10 +116,12 @@ def main() -> None:
         print(f"   {name:<60} koncovky ×{line['endings_ratio']:.2f} rámy ×{line['frames_ratio']:.2f} | " + describe(line) + f" | {line['seconds']} s", flush=True)
         if args.checkpoint:
             save(args.checkpoint, records, False, started_at)
-    if args.checkpoint:
-        save(args.checkpoint, records, True, started_at)
     if args.plant:
         print(plant_verdict(records, args.plant), flush=True)
+        if args.checkpoint:
+            write_status(args, len(programs), len(programs), "hotovo", run_started, run_done, records)
+    if args.checkpoint:
+        save(args.checkpoint, records, True, started_at)
 
 
 def parse_program(code: str) -> wp.Program:
@@ -392,13 +397,15 @@ def write_status(args, k: int, n: int, program: str, run_started: float, run_don
     best = max(judged, key=lambda r: (r["gain"], r["known_share"] - r["null_known_share"]), default=None)
     summary = f"hotových fází: programů {len(records)}, s mírami {len(measured)}, vyřazeno počty {len(records) - len(measured)}, nula selhala {len(measured) - len(judged)}"
     verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk {best['gain']:+d} měr nad nulou, slov knihy {best['known_share']:.1%} proti nule {best['null_known_share']:.1%}" if best else "co to znamená: zatím nic k posouzení"
+    if args.plant:
+        verdict = "co to znamená: " + plant_verdict(records, args.plant)
     lamac.put_status(args.checkpoint.stem, f"{head}\n{summary}\n{verdict}\n", args.status_dir)
 
 
 def save(path: Path, records: list[dict], finished: bool, started_at: str) -> None:
     """Into the store after every program; onto the disk only at the end, on a clean stop, or without a store."""
     lamac.yield_to_older_holder(path, started_at)
-    data = json.dumps({"records": records, "finished": finished, "done": {}}, ensure_ascii=False).encode()
+    data = json.dumps({"records": records, "finished": finished, "done": {}, "plant": PLANT}, ensure_ascii=False).encode()
     if finished or lamac.stop_requested() or lamac.remote_store() is None:
         tmp = path.with_suffix(".tmp")
         tmp.write_bytes(data)

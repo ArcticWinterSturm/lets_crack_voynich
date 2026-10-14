@@ -122,10 +122,10 @@ def is_shard(name: str) -> bool:
 
 def shard_label(name: str) -> str:
     """`síto řezy 2/3 + 1/2, střípek 37/120` or `hrubá síla latina, střípek 3/4 (v2)`."""
-    m = re.match(r"sito_(\d+)of(\d+)_[a-z]+_c([\d-]+)", name)
+    m = re.match(r"sito_(plant_)?(\d+)of(\d+)_[a-z]+_c([\d-]+)", name)
     if m:
-        cuts = m.group(3).replace("-", "+").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
-        return f"síto {cuts}, střípek {int(m.group(1)) + 1}/{m.group(2)}"
+        cuts = m.group(4).replace("-", "+").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
+        return f"síto {cuts}, {'zasazená šifra, ' if m.group(1) else ''}střípek {int(m.group(2)) + 1}/{m.group(3)}"
     m = re.match(r"hruba_(\d+)of(\d+)_([a-z]+)(?:_(\w+))?$", name)
     if m:
         return f"hrubá síla {LANGUAGE_NAMES.get(m.group(3), m.group(3))}, střípek {int(m.group(1)) + 1}/{m.group(2)}" + (f" ({m.group(4)})" if m.group(4) else "")
@@ -394,7 +394,11 @@ def result_lines(rows: list[Row], width: int, rich: bool = False) -> list[str]:
         lines += [part[:width] for part in line.split("\n")]
     lines.append("")
     lines.append(f"── síto programů kola ──  {SIEVE_SENTENCE}"[:width])
-    lines += sieve_lines([r for r in rows if r.name.startswith("sito_")], width, top=5 if rich else 0)
+    lines += sieve_lines([r for r in rows if r.name.startswith("sito_") and not r.name.startswith("sito_plant_")], width, top=5 if rich else 0)
+    for r in rows:
+        if r.name.startswith("sito_plant_"):
+            state = {0: "běží", 1: "ztichlo", 2: "hotovo", 3: "ve frontě"}.get(r.order, "?")
+            lines.append(f"   zasazená šifra (integrační test, {r.name}): {state} · {r.sieve_meaning or 'zatím bez verdiktu'}"[:width])
     return lines
 
 

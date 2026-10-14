@@ -368,6 +368,7 @@ def test_table_topics_follow_the_files(tmp_path, monkeypatch):
 def test_sieve_job_name_and_topic(tmp_path, monkeypatch):
     import lamac_api
     assert queue.job_name(["sito:", "--shard", "2", "--shards", "12", "--lang", "ofr", "--cuts", "23+12"]) == "sito_2of12_ofr_c23-12"
+    assert queue.job_name(["sito:", "--plant", "k2 below proj_below", "--shard", "0", "--shards", "1800", "--lang", "ofr", "--cuts", "23"]) == "sito_plant_0of1800_ofr_c23"
     assert lamac_api.topic_of("sito: --shard 2 --shards 12 --lang ofr --cuts 23+12") == "sito"
     monkeypatch.setattr(queue, "TABLES_FILE", tmp_path / "none.jsonl")
     lst = tmp_path / "list.jsonl"
@@ -486,3 +487,13 @@ def test_order_for_another_machine_is_ignored(data_dir):
     api.send_command("elsewhere", "drain")
     assert r.obey() is None
     assert "voynich/command/elsewhere" in api.kv
+
+
+def test_test_topic_is_offered_everywhere_and_taken_first_when_the_priority_says_so(data_dir):
+    api = FakeApi()
+    api.add("--variant states64 --lang ofr")
+    api.visible.append(("t1", "sito: --plant k2 --shard 0 --shards 1800 --lang ofr --cuts 23", "test"))
+    api.prio = {"topics": ["test", "sito", "cpu", "pomalu"], "pomalu": []}
+    r, procs = runner(api, slots=1)
+    r.round()
+    assert [job.name for job, _ in procs] == ["sito_plant_0of1800_ofr_c23"]

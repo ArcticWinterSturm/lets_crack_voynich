@@ -86,7 +86,7 @@ def main() -> None:
     elif args.command == "add":
         lines = [line.strip() for line in Path(args.file).read_text().splitlines()] if args.file else [args.line]
         lines = [line for line in lines if line and not line.startswith("#")]
-        receipts = api.add_jobs(lines)
+        receipts = api.add_jobs(lines, args.topic)
         for line, receipt in zip(lines, receipts):
             print(f"{receipt}  {line}")
     elif args.command == "list-inflight":
@@ -179,8 +179,8 @@ class Api:
         q = self.call("GET", f"/queue/sqs/{QUEUE}/stats")
         return {"ceka": q["visible"], "bezi": q["in_flight"], "vysledky": self.call("GET", f"/queue/sqs/{RESULTS}/stats")["visible"], "dlq": self.call("GET", f"/queue/sqs/{DLQ}/stats")["visible"]}
 
-    def add_jobs(self, lines: list[str]) -> list[str]:
-        messages = [{"content": line, "topic": topic_of(line), "timeout": 0} for line in lines]
+    def add_jobs(self, lines: list[str], topic: str | None = None) -> list[str]:
+        messages = [{"content": line, "topic": (topic or topic_of(line)), "timeout": 0} for line in lines]
         return self.call("POST", f"/queue/sqs/{QUEUE}/messages", messages)["receipts"]
 
     def take_job(self, topic: str) -> tuple[str, str] | None:
@@ -496,6 +496,7 @@ def parse_args() -> argparse.Namespace:
     a = sub.add_parser("add")
     a.add_argument("line", nargs="?", default=None)
     a.add_argument("--file", default=None, help="one job line per file line, # comments skipped")
+    a.add_argument("--topic", default=None, help="force the topic (e.g. `test`: taken first when `priorita test …` says so) instead of deriving it from the line")
     args = p.parse_args()
     if args.command == "add" and not (args.line or args.file):
         p.error("add needs a job line or --file")

@@ -118,6 +118,7 @@ def test_only_breaker_families_are_jobs():
 def test_shard_label_and_current_program():
     assert prehled.shard_label("sito_36of120_ofr_c23-12") == "síto 2/3+1/2, střípek 37/120"
     assert prehled.shard_label("hruba_2of4_latin_v2") == "hrubá síla latina, střípek 3/4 (v2)"
+    assert prehled.shard_label("sito_plant_0of1800_ofr_c23") == "síto 2/3, zasazená šifra, střípek 1/1800"
     assert prehled.current_program(Row("sito_0of12_ofr_c23", phase_text="sito 381/9321 · k2 above facing sign")) == "k2 above facing sign"
     assert prehled.current_program(Row("sito_0of12_ofr_c23", phase_text="běží, stav ještě nepíše")) == ""
 
