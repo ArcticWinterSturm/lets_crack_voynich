@@ -16,12 +16,15 @@ Program    START, path 1 (0 to 2 moves), emit 1, and optionally path 2 (0 to 2 m
            the written piece is emit 1 + emit 2.
 Table      for every start item and every turn, the piece written. Programs with the same table are one.
 
+The tables file is 676 MB: it lives OUTSIDE the synced tree (VOYNICH_TABLES=~/voynich_tables/wheel_programs_tables.jsonl
+on the Pi and the notebook; /root/voynich/data on staging), else Syncthing would copy it to every device.
 Run from data/ to count the programs and tables:
 PYTHONPATH=../scripts python ../scripts/wheel_programs.py > wheel_programs_run.txt
 """
 
 from __future__ import annotations
 
+import os
 import sys
 import json
 import itertools
@@ -214,7 +217,7 @@ def distinct(wheel: Wheel, max_path: int = MAX_PATH, second: bool = True, min_it
     return seen
 
 
-TABLES_FILE = Path("wheel_programs_tables.jsonl")
+TABLES_FILE = Path(os.environ.get("VOYNICH_TABLES", "wheel_programs_tables.jsonl"))
 
 
 def write_tables(wheel: Wheel, path: Path = TABLES_FILE) -> int:
