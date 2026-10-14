@@ -116,7 +116,7 @@ def test_only_breaker_families_are_jobs():
 
 
 def test_shard_label_and_current_program():
-    assert prehled.shard_label("sito_36of120_ofr_c23-12") == "síto řezy 2/3 + 1/2, střípek 37/120"
+    assert prehled.shard_label("sito_36of120_ofr_c23-12") == "síto 2/3+1/2, střípek 37/120"
     assert prehled.shard_label("hruba_2of4_latin_v2") == "hrubá síla latina, střípek 3/4 (v2)"
     assert prehled.current_program(Row("sito_0of12_ofr_c23", phase_text="sito 381/9321 · k2 above facing sign")) == "k2 above facing sign"
     assert prehled.current_program(Row("sito_0of12_ofr_c23", phase_text="běží, stav ještě nepíše")) == ""
@@ -125,6 +125,11 @@ def test_shard_label_and_current_program():
 def test_program_words():
     assert prehled.program_words("k4 opposite opposite sign") == "písmeno najdi na kruhu 4 → naproti → naproti → opiš značku"
     assert prehled.program_words("k2 below half1 + twin next whole") == "písmeno najdi na kruhu 2 → dovnitř → opiš první půlku a k tomu přidej: od téhož písmene → na stejný text jiného kruhu → o položku dál → opiš celou položku"
+
+
+def test_program_short():
+    assert prehled.program_short("k2 opposite next whole + facing opposite proj_above") == "k2: naproti · dál · opiš celé + od téhož: zrcadlo · naproti · opiš nad"
+    assert prehled.program_short("k4 · sign | k1 below half1") == "k4: opiš značku, jinak k1: dovnitř · opiš 1. půl"
 
 
 def test_sieve_null_that_failed_or_found_no_word_is_not_ranked():
@@ -158,6 +163,6 @@ def test_job_lines_put_shards_under_their_machine_and_finished_apart(monkeypatch
     done = Row("jadro_letter_ofr", host="rpi5", order=2, verdict="KONTROLA prošla: x  VOYNICH: tahle šifra to není")
     lines = prehled.job_lines([shard, done], 230)
     assert lines[0] == "── vps ──  běží 1: síto 1"
-    assert lines[1].startswith("  síto řezy 2/3, střípek 6/120") and "teď: k2 above sign = písmeno najdi na kruhu 2 → ven → opiš značku" in lines[1]
+    assert lines[1].startswith("  síto 2/3, střípek 6/120") and "· k2 above sign = k2: ven · opiš značku" in lines[1]
     assert lines[2] == "── hotovo, čeká na zápis: 1 ──"
     assert "jádro slova → písmeno, stará francouzština" in lines[3] and "○○○○" in lines[3]

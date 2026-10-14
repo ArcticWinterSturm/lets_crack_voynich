@@ -74,8 +74,10 @@ LANGUAGE_NAMES = {
 }
 MOVE_WORDS = {"below": "dovnitř", "above": "ven", "opposite": "naproti", "quarter": "o čtvrtinu dál", "facing": "zrcadlově ve čtvrtině", "next": "o položku dál", "prev": "o položku zpět", "twin": "na stejný text jiného kruhu", "·": "zůstaň"}
 EMIT_WORDS = {"whole": "opiš celou položku", "half1": "opiš první půlku", "half2": "opiš druhou půlku", "sign": "opiš značku", "first2": "opiš první 2 glyfy", "first3": "opiš první 3 glyfy", "last2": "opiš poslední 2 glyfy", "last3": "opiš poslední 3 glyfy", "proj_above": "opiš, co leží nad tím na vnějším kruhu", "proj_below": "opiš, co leží pod tím na vnitřním kruhu"}
+SHORT_MOVES = {"below": "dovnitř", "above": "ven", "opposite": "naproti", "quarter": "čtvrt dál", "facing": "zrcadlo", "next": "dál", "prev": "zpět", "twin": "dvojník", "·": "stůj"}
+SHORT_EMITS = {"whole": "opiš celé", "half1": "opiš 1. půl", "half2": "opiš 2. půl", "sign": "opiš značku", "first2": "opiš první 2", "first3": "opiš první 3", "last2": "opiš poslední 2", "last3": "opiš poslední 3", "proj_above": "opiš nad", "proj_below": "opiš pod"}
 FAMILY_WORDS = (("sito_", "síto"), ("hruba_", "hrubá síla"), ("jadro_", "jádra"), ("teorie_", "teorie"), ("kolo_", "kolo"), ("prstenec", "dvojník"), ("slovo_", "slovo"), ("jednotky_", "jednotky"))
-SIEVE_SENTENCE = "francouzštinu zašifruj programem kola a změř: druhy koncovek a rámů proti rukopisu (víc než 2× = ven), 36 měr v rozpětí podoby B, podíl slov knihy; nula = totéž se zamíchanými prstenci; platí jen odstup od nuly"
+SIEVE_SENTENCE = "francouzštinu zašifruj programem kola a změř: koncovky a rámy proti rukopisu (víc než 2× = ven), 36 měr v rozpětí B, slova knihy; nula = zamíchané prstence; platí jen odstup od nuly"
 BRUTE_SENTENCE = "pro každý program kola žíhej klíč na rukopisu; zisk = bity nad zamíchanou nulou, a musí číst líp než jeden klíč bez kola"
 
 
@@ -94,6 +96,19 @@ def program_words(code: str) -> str:
     return (" a k tomu přidej: " if joiner == " + " else ", a když tam nic není: ").join(branches)
 
 
+def program_short(code: str) -> str:
+    """`k2 opposite next whole + facing opposite proj_above` -> `k2: naproti · dál · opiš celé + od téhož: zrcadlo · naproti
+    · opiš nad (vnější)`: the program in a few words, for one line of the screen."""
+    joiner = " | " if " | " in code else " + "
+    branches = []
+    for branch in code.split(joiner):
+        tokens = branch.split()
+        head, tokens = (f"{tokens[0]}:", tokens[1:]) if tokens[0].startswith("k") else ("od téhož:", tokens)
+        steps = [SHORT_MOVES.get(t, t) for t in tokens[:-1] if t != "·"] + [SHORT_EMITS.get(tokens[-1], tokens[-1])]
+        branches.append(head + " " + " · ".join(steps))
+    return (" + " if joiner == " + " else ", jinak ").join(branches)
+
+
 def family_word(name: str) -> str:
     for prefix, word in FAMILY_WORDS:
         if name.startswith(prefix):
@@ -109,8 +124,8 @@ def shard_label(name: str) -> str:
     """`síto řezy 2/3 + 1/2, střípek 37/120` or `hrubá síla latina, střípek 3/4 (v2)`."""
     m = re.match(r"sito_(\d+)of(\d+)_[a-z]+_c([\d-]+)", name)
     if m:
-        cuts = m.group(3).replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
-        return f"síto řezy {cuts}, střípek {int(m.group(1)) + 1}/{m.group(2)}"
+        cuts = m.group(3).replace("-", "+").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
+        return f"síto {cuts}, střípek {int(m.group(1)) + 1}/{m.group(2)}"
     m = re.match(r"hruba_(\d+)of(\d+)_([a-z]+)(?:_(\w+))?$", name)
     if m:
         return f"hrubá síla {LANGUAGE_NAMES.get(m.group(3), m.group(3))}, střípek {int(m.group(1)) + 1}/{m.group(2)}" + (f" ({m.group(4)})" if m.group(4) else "")
@@ -244,13 +259,16 @@ def print_columns(rows: list[Row], width: int, height: int) -> None:
         room = max(5, height - len(head) - len(lean) - 2)
         columns_by_width = max(1, width // (JOB_COLUMN + 3))
         n_columns = max(1, min(columns_by_width, -(-len(single) // room)))
-        narrow = job_lines(rows, JOB_COLUMN)
-        per_column = -(-len(narrow) // n_columns)
-        chunks = [narrow[i * per_column : (i + 1) * per_column] for i in range(n_columns)]
-        body = [" │ ".join((c[k] if k < len(c) else "")[:JOB_COLUMN].ljust(JOB_COLUMN) for c in chunks).rstrip() for k in range(max(len(c) for c in chunks))]
-        results = lean
+        if n_columns == 1:
+            body, results = single, lean
+        else:
+            narrow = job_lines(rows, JOB_COLUMN)
+            per_column = -(-len(narrow) // n_columns)
+            chunks = [narrow[i * per_column : (i + 1) * per_column] for i in range(n_columns)]
+            body = [" │ ".join((c[k] if k < len(c) else "")[:JOB_COLUMN].ljust(JOB_COLUMN) for c in chunks).rstrip() for k in range(max(len(c) for c in chunks))]
+            results = lean
     for line in head + body + [""] + results:
-        print(line[:width])
+        print(line)
 
 
 def job_blocks(rows: list[Row], width: int) -> list[str]:
@@ -305,10 +323,11 @@ def waiting_lines(rows: list[Row]) -> list[str]:
 
 
 def shard_line(r: Row, bar_w: int, width: int) -> str:
-    """`síto řezy 2/3, střípek 37/120 ████░░ 49 %  12m / zbývá 48m  teď: k2 above facing sign = písmeno najdi …`"""
+    """`síto řezy 2/3, střípek 37/120   49 % · zbývá 48m · k2 above sign = k2: ven · opiš značku`: whole, never cut
+    (RemoteFox 14 Oct: the line must not end in the middle of the program)."""
     code = current_program(r)
-    now = f"  teď: {code} = {program_words(code)}" if code else (f"  {r.phase_text}" if r.phase_text else "")
-    return f"  {shard_label(r.name):<38} {bar(r.pct, bar_w)} {r.pct:3.0f} %  {short(r.elapsed):>6} / zbývá {short(r.left):>6}{now}"[:width]
+    now = f" · {code} = {program_short(code)}" if code else (f" · {r.phase_text}" if r.phase_text else "")
+    return f"  {shard_label(r.name):<30} {r.pct:3.0f} % · zbývá {short(r.left):>6}{now}"
 
 
 def header_lines(rows: list[Row]) -> list[str]:
