@@ -65,7 +65,7 @@ def test_shuffled_keeps_pieces_and_changes_geometry(rings):
 def test_control_decodes_with_the_planted_turns(rings, walk):
     device = teorie.Teorie(rings, 2, [3])
     lang = Language("ofr", "medieval")
-    items, plain_bits, noise, turns = teorie.control_items(lang, device, list(range(6)), random.Random(5), None, walk)
+    items, plain_bits, noise, turns, _ = teorie.control_items(lang, device, list(range(6)), random.Random(5), None, walk)
     assert noise < 0.5
     seen = set()
     for row in items:
@@ -89,7 +89,7 @@ def test_queue_names_theory_jobs():
 def test_control_pieces_come_back_to_their_place(rings):
     device = teorie.Teorie(rings, 2, [3])
     lang = Language("ofr", "medieval")
-    items, _, noise, turns = teorie.control_items(lang, device, [0, 0, 1, 1, 2, 2], random.Random(5))
+    items, _, noise, turns, _ = teorie.control_items(lang, device, [0, 0, 1, 1, 2, 2], random.Random(5))
     assert noise < 0.35
     by_symbol = {}
     for row in items:
@@ -103,7 +103,7 @@ def test_control_pieces_come_back_to_their_place(rings):
 def test_initial_turns_recover_the_planted_turns_up_to_a_shift(rings):
     device = teorie.Teorie(rings, 2, [3])
     lang = Language("ofr", "medieval")
-    items, _, _, planted = teorie.control_items(lang, device, [s for s in range(3) for _ in range(30)], random.Random(5))
+    items, _, _, planted, _ = teorie.control_items(lang, device, [s for s in range(3) for _ in range(30)], random.Random(5))
     guessed = device.initial_turns(items, 3, None)
     assert len({(g - p) % kolo.TURNS for g, p in zip(guessed, planted)}) == 1
 
@@ -119,3 +119,19 @@ def test_projection_pieces_match_the_hand_reading(rings):
     assert device.cut("okeeod") == ["oke", "eod"]
     assert device.turn_matters and device.out_rings == [4]
     assert len(device.shuffled(random.Random(1)).written[4]) == len(device.ring4)
+
+
+def test_item_steps_and_line_turn(rings):
+    steps = teorie.item_steps(rings[3])
+    assert steps[0] == 0 and 1 <= steps[1] <= 5
+    kolo.LINE_STEPS = steps
+    try:
+        assert kolo.line_turn(3, 1) == (3 + steps[1]) % kolo.TURNS
+        kolo.set_line_step(2)
+        assert kolo.line_turn(3, 2) == 7
+    finally:
+        kolo.LINE_STEPS = None
+    assert kolo.line_turn(3, 1) == 4
+    assert lamac_queue.job_name(["teorie:", "--pieces", "projection", "--click", "item3", "--state", "pageline"]) == "teorie_o2_v3_pageline_proj_item3_ofr"
+    assert lamac_queue.job_name(["teorie:", "--click", "search", "--state", "pageline", "--sample", "6"]) == "teorie_o2_v3_pageline_search_s6_ofr"
+

@@ -86,6 +86,12 @@ def main() -> None:
         lines = lines[:args.sample or 250]
         pages = None
     device = Projection(kolo.load_rings()) if args.pieces == "projection" else Teorie(kolo.load_rings(), args.open, [int(r) for r in args.out], args.gaps)
+    if args.click == "item3":
+        kolo.LINE_STEPS = item_steps(kolo.load_rings()[3])
+        print(f"   krok na řádek = položka prstence 3: posuny v místech řady {' '.join(str(x) for x in kolo.LINE_STEPS[:20])} …")
+    elif args.click == "search":
+        kolo.set_line_step(1)
+        print("   krok na řádek = společné číslo míst řady, hledá se žíháním (start 1)")
     state_of_line = line_states(args.state, pages, len(lines))
     n_states = max(state_of_line) + 1
     items = [[(state_of_line[li], device.cut(w)) for w in words] for li, words in enumerate(lines)]
@@ -103,13 +109,15 @@ def main() -> None:
     sys.stdout.flush()
     job = kolo.WheelJob(args, lang, drop_cost, device, classes)
     job.pages = kolo.page_groups(pages) if args.state == "pageline" else None
-    job.name = f"teorie_o{args.open}_v{args.out}_{args.state}" + ("" if args.pieces == "items" else "_proj") + ("" if args.walk == "word" else f"_{args.walk}") + ("" if args.sample is None else f"_s{args.sample}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
+    job.name = f"teorie_o{args.open}_v{args.out}_{args.state}" + ("" if args.pieces == "items" else "_proj") + ("" if args.click == "row" else f"_{args.click}") + ("" if args.walk == "word" else f"_{args.walk}") + ("" if args.sample is None else f"_s{args.sample}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
 
     if args.part != "rukopis":
         print("\n== kontrola: jazyk zašifrovaný dopředu (písmeno → místo řady → slot kola 4 pod ním → položka nad ním)")
-        enc, plain_bits, noise, planted = control_items(lang, device, state_of_line, random.Random(5), job.pages, args.walk)
+        enc, plain_bits, noise, planted, planted_key = control_items(lang, device, state_of_line, random.Random(5), job.pages, args.walk)
         print(f"   písmena psaná pevným glyfem mimo kolo (nad místem nic, nebo písmeno za sedmnácti nejčastějšími): {noise:.0%}")
         bits, gain, turns = job.report("kontrola", enc, n_states, classes, plain_bits)
+        found = job.state["done"]["kontrola:states"]["key"]
+        shift = 0
         used = {s for row in enc for s, _ in row}
         if device.turn_matters:
             offsets = Counter((turns[s] - planted[s]) % kolo.TURNS for s in used)
@@ -118,6 +126,15 @@ def main() -> None:
             ok = right >= 0.6 * len(used) and gain >= 0.1
         else:
             ok = gain >= 0.1
+        symbols = [z for z in device.signs if z in planted_key]
+        if args.open == 2 and shift:
+            shifted = {f"m{(int(z[1:]) - 1 + shift) % kolo.ROW_PLACES + 1:02d}": planted_key[z] for z in symbols}
+        else:
+            shifted = {z: planted_key[z] for z in symbols}
+        right_letters = sum(1 for z, c in shifted.items() if found.get(z) == c)
+        steady = [g for g in planted_key if g not in device.signs]
+        right_steady = sum(1 for g in steady if found.get(g) == planted_key[g])
+        print(f"   klíč vrácen: písmena kola {right_letters} z {len(shifted)} (až na posun), pevné glyfy {right_steady} z {len(steady)}")
         print("   kontrola " + ("prošla" if ok else "NEPROŠLA: čísla rukopisu níž nejsou důvěryhodná"))
         sys.stdout.flush()
     if args.part != "kontrola":
@@ -144,6 +161,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--walk", choices=("sign", "word", "graph-sign", "graph-word"), default="word", help="how the control walks the quarters inside a line")
     p.add_argument("--gaps", choices=("strict", "nearest"), default="strict", help="an item over a gap of ring 4: strict = no letter from the wheel, nearest = the nearest slot")
     p.add_argument("--pieces", choices=("items", "projection"), default="items", help="items = whole items and halves of the written ring; projection = the stretch of ring 3 above every slot of ring 4")
+    p.add_argument("--click", choices=("row", "item3", "search"), default="row", help="pageline: the step per line is one row place (row), one item of ring 3 (item3), or a constant number of places searched (search)")
     args = p.parse_args()
     args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation, args.null, args.freq_cost = "teorie", "sign", 1, 0.5, 0.4, "random", 0.0
     args.mode, args.step, args.row12 = "shift", 0, "r"
@@ -305,14 +323,14 @@ class Teorie:
             for offset in range(kolo.TURNS):
                 v = [0.0] * len(self.signs)
                 for k, s in enumerate(group):
-                    v = [a + b for a, b in zip(v, table[s][(offset + k) % kolo.TURNS])]
+                    v = [a + b for a, b in zip(v, table[s][kolo.line_turn(offset, k)])]
                 at_offset.append(v)
             vectors.append(at_offset)
         offsets = align_pairwise(vectors) if len(groups) <= 40 else align_to_reference(vectors)
         turns = [0] * n_states
         for g, group in enumerate(groups):
             for k, s in enumerate(group):
-                turns[s] = (offsets[g] + k) % kolo.TURNS
+                turns[s] = kolo.line_turn(offsets[g], k)
         return turns
 
 
@@ -432,6 +450,17 @@ class Projection(Teorie):
         return item
 
 
+def item_steps(ring3: list[tuple[str, float, float]]) -> list[int]:
+    """The turn of the k-th line in row places when the inner wheel moves one item of ring 3 per line: the angle
+    from the middle of the first item to the middle of the k-th, going round as often as needed."""
+    middles = sorted(kolo.middle(s, e) % 360 for _, s, e in ring3)
+    steps = []
+    for k in range(400):
+        angle = (middles[k % len(middles)] - middles[0]) % 360 + 360 * (k // len(middles))
+        steps.append(round(angle / kolo.CLICK) % kolo.TURNS)
+    return steps
+
+
 def quarter_walked(count: int, walk: str) -> int:
     """The quarter (0 to 3) after `count` steps: round and round, or along the gazes 1 -> 2 -> 3 -> 4 -> 3 -> 4 ..."""
     if walk.startswith("graph"):
@@ -439,7 +468,7 @@ def quarter_walked(count: int, walk: str) -> int:
     return count % 4
 
 
-def control_items(lang: Language, device: Teorie, states: list[int], rng: random.Random, pages: list[list[int]] | None = None, walk: str = "word") -> tuple[list, float, float, list[int]]:
+def control_items(lang: Language, device: Teorie, states: list[int], rng: random.Random, pages: list[list[int]] | None = None, walk: str = "word") -> tuple[list, float, float, list[int], dict[str, str]]:
     """`states` is the state of every control line, as the manuscript's lines have them (a page holds many lines)."""
     n_states = max(states) + 1
     plain = lang.control(20000, rng)
@@ -457,7 +486,7 @@ def control_items(lang: Language, device: Teorie, states: list[int], rng: random
         for group in pages:
             offset = rng.randrange(kolo.TURNS)
             for k, s in enumerate(group):
-                turns[s] = (offset + k) % kolo.TURNS
+                turns[s] = kolo.line_turn(offset, k)
     by_symbol: dict[tuple[str, int], list[tuple[int, int]]] = {}
     by_place: dict[tuple[int, int], list[tuple[int, int]]] = {}
     for turn in range(kolo.TURNS):
@@ -499,7 +528,9 @@ def control_items(lang: Language, device: Teorie, states: list[int], rng: random
             steps += walk.endswith("word")
         items.append(row)
     n_letters = sum(len(ps) for row in items for _, ps in row)
-    return items, lang.bits(plain[:n_letters]), noise / max(1, total), turns
+    planted_key = {z: c for c, z in to_symbol.items()}
+    planted_key.update({g: c for c, g in to_glyph.items() if g not in planted_key})
+    return items, lang.bits(plain[:n_letters]), noise / max(1, total), turns, planted_key
 
 
 if __name__ == "__main__":
