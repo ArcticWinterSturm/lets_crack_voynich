@@ -30,6 +30,10 @@ Calibration (--calibrate): the manuscript's own pages must pass both verdicts, O
          the I120 calibration (k2 below proj_below) must not be put out by the counts; its measures are the
          baseline of what a wheel program scores.
 
+Plant    `--plant "k2 below proj_below" --programs sample.jsonl`: the integration test. The book is replaced by a
+         text we encipher ourselves with that program, and the sieve over the sample (plus the program) must put
+         it first; the last line says FOUND / close / MISSED with its rank.
+
 Run from data/:
 PYTHONPATH=../scripts python ../scripts/lamac_sito.py --calibrate
 PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs $VOYNICH_PROGRAMS --shard 0 --shards 12 --lang ofr --cuts 23+12 --checkpoint checkpoints/sito_0of12_ofr_c23-12.json
@@ -75,6 +79,10 @@ def main() -> None:
     lang = Language(args.lang, "medieval")
     plain = plain_words(lang, args.words, rng)
     cuts = CUTS[args.cuts]
+    if args.plant:
+        planted = parse_program(args.plant)
+        book, bounds, known = planted_reference(wheel, planted, cuts, lang, args)
+        print(f"planted {planted} as the book: endings {book['endings']}, beginnings {book['beginnings']}, frames {book['frames']}; measures ranged {len(bounds)}", flush=True)
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
@@ -82,6 +90,8 @@ def main() -> None:
     records = current_records(json.loads(args.checkpoint.read_text()).get("records", [])) if args.checkpoint and args.checkpoint.exists() else []
     done = {r["program"] for r in records}
     programs = read_programs(programs_file(args.programs), args.shard, args.shards) if args.programs != "smoke" else [wp.Program(2, ("below",), "proj_below")]
+    if args.plant and args.plant not in {str(p) for p in programs}:
+        programs.append(parse_program(args.plant))
     print(f"programů v střípku {len(programs)}, řezy {args.cuts}, jazyk {args.lang}, slov {len(plain)}", flush=True)
     lamac.install_stop()
     run_started, run_done = time.time(), 0
@@ -105,6 +115,51 @@ def main() -> None:
             save(args.checkpoint, records, False, started_at)
     if args.checkpoint:
         save(args.checkpoint, records, True, started_at)
+    if args.plant:
+        print(plant_verdict(records, args.plant), flush=True)
+
+
+def parse_program(code: str) -> wp.Program:
+    """The inverse of str(Program): `k2 below proj_below + facing prev whole`."""
+    join = "cat" if " + " in code else ("first" if " | " in code else "cat")
+    branches = code.split(" + " if " + " in code else " | ")
+    head = branches[0].split()
+    start, path1, emit1 = int(head[0][1:]), tuple(t for t in head[1:-1] if t != "·"), head[-1]
+    if len(branches) == 1:
+        return wp.Program(start, path1, emit1)
+    tail = branches[1].split()
+    return wp.Program(start, path1, emit1, tuple(t for t in tail[:-1] if t != "·"), tail[-1], join)
+
+
+def planted_reference(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, lang: Language, args) -> tuple[dict, dict, frozenset]:
+    """The integration test of the sieve (RemoteFox 15 Oct: "poslat tam něco, co zašifrujeme sami, a zkusit to
+    najít"): the book is not the manuscript but another sample of the language enciphered by `prog` with its
+    key by use; its counts, its ranges (over three interleaved thirds, as the manuscript's ranges come from its
+    pieces) and its words serve as the reference, and the sieve over any programs must put `prog` on top."""
+    rng = random.Random(args.seed + 1000)
+    plain = plain_words(lang, args.words, rng)
+    key = keys_for(wheel, prog, plain, 0, rng)[0]
+    text = encipher(wheel, prog, cuts, plain, key, rng)
+    known = frozenset(w for paragraph in text for line in paragraph for w in line)
+    thirds = [[p for i, p in enumerate(text) if i % 3 == k] for k in range(3)]
+    values = [measure(third, known) for third in thirds]
+    if any(v is None for v in values):
+        raise ValueError(f"the planted program {prog} gives a text too poor to measure; plant another")
+    bounds = {name: metrics.range_of([v[name] for v in values]) for name in values[0] if metrics.ranged(STACK, name)}
+    return count_kinds(text), bounds, known
+
+
+def plant_verdict(records: list[dict], plant: str) -> str:
+    """Where the planted program ended among the judged ones, by gain over the null and then by book words."""
+    mine = next((r for r in records if r["program"] == plant), None)
+    if mine is None:
+        return f"PLANT {plant}: not sieved"
+    if "inside" not in mine or mine.get("gain") is None:
+        return f"PLANT {plant}: FAILED, " + describe(mine)
+    judged = sorted((r for r in records if r.get("gain") is not None), key=lambda r: (-r["gain"], -(r["known_share"] - r["null_known_share"])))
+    rank = 1 + judged.index(mine)
+    word = "FOUND" if rank == 1 else ("close" if rank <= 3 else "MISSED")
+    return f"PLANT {plant}: {word}, rank {rank} of {len(judged)} judged ({len(records)} sieved); " + describe(mine)
 
 
 def describe(line: dict) -> str:
@@ -364,6 +419,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--min-ratio", type=float, default=0.2, help="and one that makes fewer kinds than this share of the manuscript's is out as degenerate (one glyph over and over; a key narrows the kinds a little, not to a fifth)")
     p.add_argument("--seed", type=int, default=7)
     p.add_argument("--calibrate", action="store_true")
+    p.add_argument("--plant", default=None, metavar="PROGRAM", help="integration test: the book is our own text enciphered by this program (e.g. 'k2 below proj_below'); the sieve must rank it first")
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     return p.parse_args()
