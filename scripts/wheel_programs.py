@@ -11,7 +11,8 @@ Start      the letter sits on ring START as an item (the key is letter <-> item,
 Moves      below (inward, by angle), above (outward), opposite (+180 degrees), quarter (+90), facing (mirror inside
            the quarter), next, prev (neighbouring item of the ring), twin (the same text on another ring).
 Emits      whole (the item's text), half1, half2 (its halves), sign (only when the item is a single sign),
-           proj_above / proj_below (the stretch of the neighbouring ring's text over this item's arc).
+           first2, first3, last2, last3 (the first or last glyphs of a longer item: RemoteFox, "1 až 3 písmena
+           voynichu"), proj_above / proj_below (the stretch of the neighbouring ring's text over this item's arc).
 Program    START, path 1 (0 to 2 moves), emit 1, and optionally path 2 (0 to 2 moves from the start) and emit 2;
            the written piece is emit 1 + emit 2.
 Table      for every start item and every turn, the piece written. Programs with the same table are one.
@@ -36,7 +37,7 @@ import lamac_kolo as kolo  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 
 MOVES = ("below", "above", "opposite", "quarter", "facing", "next", "prev", "twin")
-EMITS = ("whole", "half1", "half2", "sign", "proj_above", "proj_below")
+EMITS = ("whole", "half1", "half2", "sign", "first2", "first3", "last2", "last3", "proj_above", "proj_below")
 OUTER = {1, 2}
 MAX_PATH = 2
 
@@ -123,6 +124,11 @@ class Wheel:
             return "".join(g[max(1, len(g) // 2):]) if len(g) >= 2 else None
         if name == "sign":
             return g[0] if len(g) == 1 else None
+        if name in ("first2", "first3", "last2", "last3"):
+            n = int(name[-1])
+            if len(g) <= n:
+                return None
+            return "".join(g[:n]) if name.startswith("first") else "".join(g[-n:])
         if name in ("proj_above", "proj_below"):
             target = r - 1 if name == "proj_above" else r + 1
             if target not in self.rings:

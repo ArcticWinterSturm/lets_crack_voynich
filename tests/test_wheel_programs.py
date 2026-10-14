@@ -34,6 +34,8 @@ def test_emits(wheel):
     whole = wheel.emit((3, item), "whole", 0)
     assert wheel.emit((3, item), "half1", 0) + wheel.emit((3, item), "half2", 0) == whole
     assert wheel.emit((3, item), "sign", 0) is None
+    assert wheel.emit((3, item), "first2", 0) == whole[:len(wheel.emit((3, item), "first2", 0))] and len(wheel.glyphs[3][item][:2]) == 2
+    assert whole.endswith(wheel.emit((3, item), "last3", 0))
     proj = wheel.emit((4, 0), "proj_above", 0)
     assert proj is None or isinstance(proj, str)
 
