@@ -36,6 +36,10 @@ LOCK_MINUTES = 15
 
 def main() -> None:
     args = parse_args()
+    free = max(1, (os.cpu_count() or 2) - 1)
+    if args.slots > free:
+        print(f"{time.strftime('%H:%M:%S')} míst {args.slots} -> {free}: jedno jádro zůstává volné (RemoteFox 14. 10.)", flush=True)
+        args.slots = free
     running: dict[str, subprocess.Popen] = {}
     started: set[str] = set()
     idle = False
