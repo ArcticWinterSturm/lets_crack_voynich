@@ -1,0 +1,228 @@
+"""
+Brute force over PROCEDURES on the wheel of f57v (RemoteFox, 14 Oct 2026, 3 a.m.: "najdu písmeno na kruhu 2, najdu
+protiklad na kruhu 4, vyberu půlku slova z kruhu 3 a přidám druhou půlku slova z kruhu 1 ... VŠECHNO"). A procedure
+is a small program over the wheel; every program up to a given length is enumerated, programs that give the same
+table are merged, and each table is a device for the wheel breaker (lamac_hruba.py).
+
+Geometry   rings 1 (outermost) to 4 (innermost) from f57v_prstence.tsv, every item with its arc; the inner wheel
+           (rings 3 and 4) turns against the outer (1 and 2) by TURN clicks of a row place; a move crossing the
+           seam between 2 and 3 applies the turn.
+Start      the letter sits on ring START as an item (the key is letter <-> item, free): 1, 2, 3 or 4.
+Moves      below (inward, by angle), above (outward), opposite (+180 degrees), quarter (+90), facing (mirror inside
+           the quarter), next, prev (neighbouring item of the ring), twin (the same text on another ring).
+Emits      whole (the item's text), half1, half2 (its halves), sign (only when the item is a single sign),
+           proj_above / proj_below (the stretch of the neighbouring ring's text over this item's arc).
+Program    START, path 1 (0 to 2 moves), emit 1, and optionally path 2 (0 to 2 moves from the start) and emit 2;
+           the written piece is emit 1 + emit 2.
+Table      for every start item and every turn, the piece written. Programs with the same table are one.
+
+Run from data/ to count the programs and tables:
+PYTHONPATH=../scripts python ../scripts/wheel_programs.py > wheel_programs_run.txt
+"""
+
+from __future__ import annotations
+
+import sys
+import itertools
+from pathlib import Path
+from dataclasses import dataclass
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lamac_kolo as kolo  # noqa: E402
+from lines import GLYPHS  # noqa: E402
+
+MOVES = ("below", "above", "opposite", "quarter", "facing", "next", "prev", "twin")
+EMITS = ("whole", "half1", "half2", "sign", "proj_above", "proj_below")
+OUTER = {1, 2}
+MAX_PATH = 2
+
+
+@dataclass(frozen=True)
+class Program:
+    start: int
+    path1: tuple[str, ...]
+    emit1: str
+    path2: tuple[str, ...] | None = None
+    emit2: str | None = None
+
+    def __str__(self) -> str:
+        a = f"k{self.start} {' '.join(self.path1) or '·'} {self.emit1}"
+        return a if self.path2 is None else a + f" + {' '.join(self.path2) or '·'} {self.emit2}"
+
+
+class Wheel:
+    """The four rings with their items and arcs, and the primitive moves and emits."""
+
+    def __init__(self, rings: dict[int, list[tuple[str, float, float]]]):
+        self.rings = {r: [(t, s, e) for t, s, e in rings[r]] for r in (1, 2, 3, 4)}
+        self.mid = {r: [kolo.middle(s, e) for _, s, e in self.rings[r]] for r in self.rings}
+        self.glyphs = {r: [([t] if any(ch.isdigit() for ch in t) else GLYPHS.findall(t)) for t, _, _ in self.rings[r]] for r in self.rings}
+        self.text_index = {}
+        for r in self.rings:
+            for i, (t, _, _) in enumerate(self.rings[r]):
+                self.text_index.setdefault(t, []).append((r, i))
+
+    def at_angle(self, ring: int, angle: float) -> int | None:
+        for i, (_, s, e) in enumerate(self.rings[ring]):
+            if (angle - s) % 360 <= (e - s) % 360:
+                return i
+        return None
+
+    def nearest(self, ring: int, angle: float) -> int:
+        return min(range(len(self.rings[ring])), key=lambda i: min((angle - self.mid[ring][i]) % 360, (self.mid[ring][i] - angle) % 360))
+
+    def move(self, pos: tuple[int, int], name: str, turn: int) -> tuple[int, int] | None:
+        """One move from (ring, item); the turn applies when crossing between ring 2 and ring 3 (the inner wheel
+        turned by `turn` clicks clockwise against the outer)."""
+        r, i = pos
+        a = self.mid[r][i]
+        if name == "below":
+            if r == 4:
+                return None
+            target = r + 1
+            if r == 2:
+                a = (a - turn * kolo.CLICK) % 360
+            j = self.at_angle(target, a)
+            return (target, j) if j is not None else None
+        if name == "above":
+            if r == 1:
+                return None
+            target = r - 1
+            if r == 3:
+                a = (a + turn * kolo.CLICK) % 360
+            j = self.at_angle(target, a)
+            return (target, j) if j is not None else None
+        if name == "opposite":
+            return (r, self.nearest(r, (a + 180) % 360))
+        if name == "quarter":
+            return (r, self.nearest(r, (a + 90) % 360))
+        if name == "facing":
+            q = int(a // 90)
+            return (r, self.nearest(r, (q * 90 + (90 - (a - q * 90))) % 360))
+        if name == "next":
+            return (r, (i + 1) % len(self.rings[r]))
+        if name == "prev":
+            return (r, (i - 1) % len(self.rings[r]))
+        if name == "twin":
+            others = [(rr, ii) for rr, ii in self.text_index.get(self.rings[r][i][0], []) if rr != r]
+            return others[0] if others else None
+        raise ValueError(name)
+
+    def emit(self, pos: tuple[int, int], name: str, turn: int) -> str | None:
+        r, i = pos
+        g = self.glyphs[r][i]
+        if name == "whole":
+            return "".join(g)
+        if name == "half1":
+            return "".join(g[:max(1, len(g) // 2)]) if len(g) >= 2 else None
+        if name == "half2":
+            return "".join(g[max(1, len(g) // 2):]) if len(g) >= 2 else None
+        if name == "sign":
+            return g[0] if len(g) == 1 else None
+        if name in ("proj_above", "proj_below"):
+            target = r - 1 if name == "proj_above" else r + 1
+            if target not in self.rings:
+                return None
+            _, s, e = self.rings[r][i]
+            shift = 0.0
+            if r == 3 and target == 2:
+                shift = turn * kolo.CLICK
+            if r == 2 and target == 3:
+                shift = -turn * kolo.CLICK
+            s, e = (s + shift) % 360, (e + shift) % 360
+            out = []
+            for j, (t, s2, e2) in enumerate(self.rings[target]):
+                gl = self.glyphs[target][j]
+                span = (e2 - s2) % 360
+                for k, glyph in enumerate(gl):
+                    a = (s2 + span * (k + 0.5) / len(gl)) % 360
+                    if (a - s) % 360 <= (e - s) % 360:
+                        out.append((a, glyph))
+            return "".join(glyph for _, glyph in sorted(out, key=lambda x: (x[0] - s) % 360)) or None
+        raise ValueError(name)
+
+    def run(self, program: Program, start_item: int, turn: int) -> str | None:
+        piece = self.branch(program.start, start_item, program.path1, program.emit1, turn)
+        if piece is None:
+            return None
+        if program.path2 is None:
+            return piece
+        second = self.branch(program.start, start_item, program.path2, program.emit2, turn)
+        return piece + second if second else None
+
+    def branch(self, start: int, item: int, path: tuple[str, ...], emit: str, turn: int) -> str | None:
+        pos: tuple[int, int] | None = (start, item)
+        for name in path:
+            pos = self.move(pos, name, turn)
+            if pos is None:
+                return None
+        return self.emit(pos, emit, turn)
+
+    def table(self, program: Program) -> tuple[tuple[tuple[int, str | None], ...], ...]:
+        """For every turn (0 to 16), for every start item, the piece; the identity of the program."""
+        n = len(self.rings[program.start])
+        return tuple(tuple((i, self.run(program, i, turn)) for i in range(n)) for turn in range(kolo.TURNS))
+
+
+def programs(max_path: int = MAX_PATH, second: bool = True):
+    paths = [()] + [p for n in range(1, max_path + 1) for p in itertools.product(MOVES, repeat=n)]
+    for start in (1, 2, 3, 4):
+        for path1 in paths:
+            for emit1 in EMITS:
+                yield Program(start, path1, emit1)
+                if second:
+                    for path2 in paths:
+                        for emit2 in EMITS:
+                            if (path2, emit2) <= (path1, emit1):
+                                continue
+                            yield Program(start, path1, emit1, path2, emit2)
+
+
+def distinct(wheel: Wheel, max_path: int = MAX_PATH, second: bool = True, min_items: int = 8) -> dict[tuple, Program]:
+    """Programs merged by their table. Single branches first (start, path, emit), merged by table; then every pair
+    of distinct single branches with the same start is a two-branch program (pieces concatenated), merged again.
+    Tables that write pieces for fewer than `min_items` start items at turn 0, or fewer than 4 different pieces,
+    are dropped."""
+    singles: dict[int, dict[tuple, Program]] = {1: {}, 2: {}, 3: {}, 4: {}}
+    for prog in programs(max_path, second=False):
+        tab = wheel.table(prog)
+        key = tuple(tuple(p for _, p in row) for row in tab)
+        if all(p is None for p in key[0]):
+            continue
+        singles[prog.start].setdefault(key, prog)
+    seen: dict[tuple, Program] = {}
+
+    def keep(key: tuple, prog: Program) -> None:
+        pieces0 = [p for p in key[0] if p]
+        if len(pieces0) < min_items or len(set(pieces0)) < 4:
+            return
+        seen.setdefault(key, prog)
+
+    for start, table in singles.items():
+        items = list(table.items())
+        for key, prog in items:
+            keep(key, prog)
+        if not second:
+            continue
+        for a in range(len(items)):
+            key_a, prog_a = items[a]
+            for b in range(a + 1, len(items)):
+                key_b, prog_b = items[b]
+                key = tuple(tuple((x + y) if x and y else None for x, y in zip(row_a, row_b)) for row_a, row_b in zip(key_a, key_b))
+                keep(key, Program(start, prog_a.path1, prog_a.emit1, prog_b.path1, prog_b.emit1))
+    return seen
+
+
+def main() -> None:
+    wheel = Wheel(kolo.load_rings())
+    total = sum(1 for _ in programs())
+    print(f"programů do délky {MAX_PATH} + druhá cesta: {total}", flush=True)
+    tables = distinct(wheel)
+    print(f"různých tabulek (aspoň 8 položek s kusem, aspoň 4 různé kusy): {len(tables)}; jednoduchých cest: {len(distinct(wheel, second=False))}", flush=True)
+    for key, prog in list(tables.items())[:40]:
+        pieces = [p for p in key[0] if p]
+        print(f"   {prog}: {len(pieces)} kusů, {len(set(pieces))} různých, např. {' '.join(sorted(set(pieces))[:8])}")
+
+
+if __name__ == "__main__":
+    main()

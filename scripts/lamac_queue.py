@@ -89,7 +89,9 @@ def job_name(job: list[str]) -> str:
         return f"prstenec{values.get('--ring', '3')}" + ("_pageline" if values.get("--state", "line") == "pageline" else "") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "teorie:":
         walk = values.get("--walk", "word")
-        return f"teorie_o{values.get('--open', '2')}_v{values.get('--out', '3')}_{values.get('--state', 'page')}" + ("" if walk == "word" else f"_{walk}") + ("" if "--sample" not in values else f"_s{values['--sample']}") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
+        return f"teorie_o{values.get('--open', '2')}_v{values.get('--out', '3')}_{values.get('--state', 'page')}" + ("" if values.get("--pieces", "items") == "items" else "_proj") + ("" if values.get("--click", "row") == "row" else f"_{values['--click']}") + ("" if walk == "word" else f"_{walk}") + ("" if "--sample" not in values else f"_s{values['--sample']}") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
+    if job and job[0] == "hruba:":
+        return f"hruba_{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}"
     if job and job[0] == "jadro:":
         return f"jadro_{values.get('--unit', 'letter')}_{values.get('--lang', 'latin')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "jednotky:":
@@ -149,7 +151,7 @@ def launch(job: list[str], name: str, python: str) -> subprocess.Popen:
     out = open(f"lamac_{name}_run.txt", "a")
     err = open(f"lamac_{name}.err", "w")
     env = dict(os.environ, PYTHONPATH="../scripts")
-    scripts = {"kolo:": "../scripts/lamac_kolo.py", "slovo:": "../scripts/lamac_slovo.py", "prstenec3:": "../scripts/lamac_prstenec3.py", "teorie:": "../scripts/lamac_teorie.py", "jednotky:": "../scripts/lamac_jednotky.py", "jadro:": "../scripts/lamac_jadro.py"}
+    scripts = {"kolo:": "../scripts/lamac_kolo.py", "slovo:": "../scripts/lamac_slovo.py", "prstenec3:": "../scripts/lamac_prstenec3.py", "teorie:": "../scripts/lamac_teorie.py", "jednotky:": "../scripts/lamac_jednotky.py", "jadro:": "../scripts/lamac_jadro.py", "hruba:": "../scripts/lamac_hruba.py"}
     script = scripts.get(job[0], "../scripts/lamac.py") if job else "../scripts/lamac.py"
     args = job[1:] if job and job[0] in scripts else job
     return subprocess.Popen([python, script, *args, "--checkpoint", f"checkpoints/{name}.json"], stdout=out, stderr=err, env=env)

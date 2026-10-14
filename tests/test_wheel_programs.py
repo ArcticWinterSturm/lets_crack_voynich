@@ -1,0 +1,65 @@
+import random
+
+import pytest
+
+import lamac_kolo as kolo
+import lamac_queue
+import wheel_programs as wp
+from lamac_hruba import ProgramDevice
+
+
+@pytest.fixture(scope="module")
+def wheel():
+    return wp.Wheel(kolo.load_rings())
+
+
+def test_moves_stay_on_the_wheel(wheel):
+    pos = (2, 0)
+    for name in wp.MOVES:
+        out = wheel.move(pos, name, 0)
+        assert out is None or (out[0] in (1, 2, 3, 4) and 0 <= out[1] < len(wheel.rings[out[0]]))
+    assert wheel.move((4, 0), "below", 0) is None
+    assert wheel.move((1, 0), "above", 0) is None
+    assert wheel.move((2, 5), "next", 0) == (2, 6)
+
+
+def test_turn_moves_the_crossing(wheel):
+    a = wheel.move((2, 10), "below", 0)
+    b = wheel.move((2, 10), "below", 6)
+    assert a is not None and b is not None and a != b
+
+
+def test_emits(wheel):
+    item = next(i for i, g in enumerate(wheel.glyphs[3]) if len(g) >= 4)
+    whole = wheel.emit((3, item), "whole", 0)
+    assert wheel.emit((3, item), "half1", 0) + wheel.emit((3, item), "half2", 0) == whole
+    assert wheel.emit((3, item), "sign", 0) is None
+    proj = wheel.emit((4, 0), "proj_above", 0)
+    assert proj is None or isinstance(proj, str)
+
+
+def test_programs_are_enumerated_and_merged(wheel):
+    progs = list(wp.programs(max_path=1, second=False))
+    assert len(progs) == 4 * (1 + len(wp.MOVES)) * len(wp.EMITS)
+    tables = wp.distinct(wheel, max_path=1, second=False)
+    assert 1 < len(tables) < len(progs)
+    prog = wp.Program(2, ("below",), "proj_above")
+    tab = wheel.table(prog)
+    assert len(tab) == kolo.TURNS and len(tab[0]) == len(wheel.rings[2])
+
+
+def test_program_device_cuts_and_maps(wheel):
+    prog = wp.Program(2, ("below",), "proj_above")
+    key = tuple(tuple(p for _, p in row) for row in wheel.table(prog))
+    device = ProgramDevice(wheel, prog, key)
+    assert device.turn_matters
+    piece = device.pieces[0]
+    out, code = device.map(piece, 0, 0)
+    assert code in (0, 3)
+    assert device.cut(piece) == [piece]
+    other = device.shuffled(random.Random(1))
+    assert other.pieces == device.pieces
+
+
+def test_queue_names_brute_jobs():
+    assert lamac_queue.job_name(["hruba:", "--shard", "3", "--shards", "14", "--lang", "latin"]) == "hruba_3of14_latin"

@@ -8,3 +8,5 @@
 teorie: --open 2 --out 1 --state page --lang ofr --sample 6 --moves 300000
 teorie: --open 4 --out 3 --state page --lang ofr --sample 6 --moves 300000
 teorie: --open 2 --out 13 --state pageline --lang ofr --sample 6 --moves 300000
+jadro: --unit letter --lang ofr
+jadro: --unit syllable --lang ofr

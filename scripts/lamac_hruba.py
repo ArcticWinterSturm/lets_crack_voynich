@@ -1,0 +1,187 @@
+"""
+Brute force over the procedures of wheel_programs.py (RemoteFox, 14 Oct 2026: "hrubá síla vymrdá řešení"): every
+distinct table a program gives becomes a device for the wheel breaker, scored on the manuscript with a short
+annealing, and the list is ranked. Runs in shards for the queue (--shard i --shards n).
+
+Per program  the pieces of the table (all turns); the text (6 pages, hands 2 and 3) cut greedily longest-first into
+             them; a piece at the line's turn -> the start item (first start item that writes it at that turn) ->
+             one key item -> 0 or 1 letter; the turn per page (offset), per line (offset + line order), or
+             nothing when the program never crosses the seam. Skipped when fewer than --min-cover of the text's
+             pieces are pieces of the table.
+Score        bits per piece (kolo.WheelJob), --moves annealing moves, against ONE null: the table with its pieces
+             shuffled among the start items. Gain = null - program. Written as one line per program to the run
+             file; lamac_hruba_rank.py sorts the shards. The winners then get the full run with the control
+             through lamac_teorie-like settings.
+
+Run from data/:
+PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --shard 0 --shards 14 --lang ofr --checkpoint checkpoints/hruba_0of14_ofr.json > lamac_hruba_0of14_ofr_run.txt
+"""
+
+from __future__ import annotations
+
+import sys
+import json
+import time
+import random
+import argparse
+from pathlib import Path
+from collections import Counter
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lamac  # noqa: E402
+import lamac_kolo as kolo  # noqa: E402
+import wheel_programs as wp  # noqa: E402
+from lines import GLYPHS  # noqa: E402
+from language_model import Language  # noqa: E402
+
+
+def main() -> None:
+    args = parse_args()
+    rng = random.Random(11)
+    tagged = lamac.page_lines(args.hand, args.sample, rng)
+    pages = [words[0][1:] for words in tagged]
+    lines = [words[1:] for words in tagged]
+    wheel = wp.Wheel(kolo.load_rings())
+    tables = wp.distinct(wheel, wp.MAX_PATH, True)
+    keys = list(tables)[args.shard::args.shards]
+    lang = Language(args.lang, "medieval")
+    drop_cost = lamac.unigram_entropy(lang)
+    glyph_lines = [[tuple(GLYPHS.findall(w)) for w in words] for words in lines]
+    n_glyphs = sum(len(w) for row in glyph_lines for w in row)
+    print(f"ruka {args.hand}: {len(lines)} řádků na {len(set(pages))} stránkách, {n_glyphs} glyfů; tabulek celkem {len(tables)}, v tomhle střípku {len(keys)}; jazyk {args.lang}; {args.moves} tahů na program, otočení {args.state}")
+    sys.stdout.flush()
+    records = json.loads(args.checkpoint.read_text()).get("records", []) if args.checkpoint and args.checkpoint.exists() else []
+    done = {r["program"] for r in records}
+    for key in keys:
+        prog = tables[key]
+        name = str(prog)
+        if name in done:
+            continue
+        device = ProgramDevice(wheel, prog, key)
+        items = [[(li, device.cut(w)) for w in words] for li, words in enumerate(lines)]
+        n_pieces = sum(len(ps) for row in items for _, ps in row)
+        covered = sum(1 for row in items for _, ps in row for p in ps if p in device.item_of)
+        cover = covered / max(1, n_pieces)
+        line = {"program": name, "start": prog.start, "turn_matters": device.turn_matters, "pieces": len(device.pieces), "cover": round(cover, 3)}
+        if cover < args.min_cover:
+            line["skipped"] = "málo kusů"
+            record(args, records, line)
+            continue
+        state_of_line = line_states(args.state, pages, len(lines), device.turn_matters)
+        n_states = max(state_of_line) + 1
+        items = [[(state_of_line[li], ps) for _, ps in row] for li, row in enumerate(items)]
+        job_args = argparse.Namespace(**vars(args))
+        job_args.checkpoint = None
+        job_args.status_dir = args.status_dir
+        job = kolo.WheelJob(job_args, lang, drop_cost, device, {s: 0 for s in range(n_states)})
+        job.pages = kolo.page_groups(pages) if args.state == "pageline" and device.turn_matters else None
+        job.name = f"hruba_{args.shard}of{args.shards}_{args.lang}"
+        job.state = {"done": {}, "phase": None}
+        started = time.time()
+        single = [[(0, ps) for _, ps in row] for row in items]
+        b1 = job.anneal("p:single", single, 1, set(), job.floor)[0]
+        bw, turns, key_found, sc = job.anneal_wheel("p:states", items, n_states, {s: 0 for s in range(n_states)}, device, job.floor)
+        null = job.anneal_wheel("p:null0", items, n_states, {s: 0 for s in range(n_states)}, device.shuffled(random.Random(1000)), job.floor)[0]
+        pieces, share = lang.segment(sc.stream(), min_len=5)
+        line.update({"single": round(b1, 3), "program_bits": round(bw, 3), "null": round(null, 3), "gain": round(null - bw, 3), "vs_single": round(b1 - bw, 3), "lexicon": round(share, 3), "seconds": round(time.time() - started), "turns": Counter(turns).most_common(3)})
+        record(args, records, line)
+        print(f"   {name:<60} krytí {cover:.0%} | bez {b1:.3f} | program {bw:.3f} | nula {null:.3f} | zisk {null - bw:+.3f} | slovník {share:.2f} | {time.time() - started:.0f} s")
+        sys.stdout.flush()
+    if args.checkpoint:
+        args.checkpoint.write_text(json.dumps({"records": records, "finished": True, "done": {}}, ensure_ascii=False))
+    print("hotovo")
+
+
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--lang", default="ofr")
+    p.add_argument("--hand", default="23")
+    p.add_argument("--sample", type=int, default=6, help="pages")
+    p.add_argument("--moves", type=int, default=60000)
+    p.add_argument("--shard", type=int, default=0)
+    p.add_argument("--shards", type=int, default=1)
+    p.add_argument("--state", choices=("page", "pageline"), default="pageline")
+    p.add_argument("--min-cover", type=float, default=0.25)
+    p.add_argument("--checkpoint", type=Path, default=None, help="JSON with the records so far; programs already in it are skipped")
+    p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
+    p.add_argument("--cap", type=int, default=2)
+    p.add_argument("--draws", type=int, default=1)
+    p.add_argument("--control-draws", type=int, default=1)
+    p.add_argument("--part", default="rukopis")
+    args = p.parse_args()
+    args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation, args.null, args.freq_cost = "hruba", "sign", 1, 0.5, 0.4, "random", 0.0
+    args.mode, args.step, args.row12, args.click = "shift", 0, "r", "row"
+    return args
+
+
+def record(args: argparse.Namespace, records: list[dict], line: dict) -> None:
+    records.append(line)
+    if args.checkpoint:
+        tmp = args.checkpoint.with_suffix(".tmp")
+        tmp.write_text(json.dumps({"records": records, "finished": False, "done": {}}, ensure_ascii=False))
+        tmp.replace(args.checkpoint)
+
+
+def line_states(state: str, pages: list[str], n_lines: int, turn_matters: bool) -> list[int]:
+    if not turn_matters:
+        return [0] * n_lines
+    if state == "pageline":
+        return list(range(n_lines))
+    numbers: dict[str, int] = {}
+    return [numbers.setdefault(name, len(numbers)) for name in pages]
+
+
+class ProgramDevice:
+    """A program's table as a device for kolo.WheelJob: piece -> start item at the turn -> symbol."""
+
+    def __init__(self, wheel: wp.Wheel, program: wp.Program, table: tuple):
+        self.wheel, self.program, self.table = wheel, program, table
+        self.n_items = len(table[0])
+        self.by_turn: list[dict[str, int]] = []
+        for row in table:
+            d: dict[str, int] = {}
+            for i, piece in enumerate(row):
+                if piece and piece not in d:
+                    d[piece] = i
+            self.by_turn.append(d)
+        self.turn_matters = any(self.by_turn[t] != self.by_turn[0] for t in range(1, kolo.TURNS))
+        self.item_of = {p: i for d in self.by_turn for p, i in d.items()}
+        self.pieces = sorted(self.item_of, key=lambda p: -len(GLYPHS.findall(p)))
+        self.piece_glyphs = [tuple(GLYPHS.findall(p)) for p in self.pieces]
+        self.signs = [f"i{i:02d}" for i in range(self.n_items)]
+        self.cache: dict = {}
+
+    def shuffled(self, rng: random.Random) -> ProgramDevice:
+        other = ProgramDevice.__new__(ProgramDevice)
+        other.__dict__.update(self.__dict__)
+        perm = list(range(self.n_items))
+        rng.shuffle(perm)
+        other.by_turn = [{p: perm[i] for p, i in d.items()} for d in self.by_turn]
+        other.cache = {}
+        return other
+
+    def cut(self, word: str) -> list[str]:
+        glyphs = GLYPHS.findall(word)
+        out, i = [], 0
+        while i < len(glyphs):
+            for piece, pg in zip(self.pieces, self.piece_glyphs):
+                if tuple(glyphs[i:i + len(pg)]) == pg:
+                    out.append(piece)
+                    i += len(pg)
+                    break
+            else:
+                out.append(glyphs[i])
+                i += 1
+        return out
+
+    def map(self, piece: str, quarter: int, turn: int, k: int = 0, step: int = 0) -> tuple[list[str], int]:
+        key = (piece, turn)
+        if key in self.cache:
+            return self.cache[key]
+        i = self.by_turn[turn % kolo.TURNS].get(piece)
+        self.cache[key] = ([piece], 0) if i is None else ([self.signs[i]], 3)
+        return self.cache[key]
+
+
+if __name__ == "__main__":
+    main()
