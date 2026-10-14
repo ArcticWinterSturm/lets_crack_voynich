@@ -537,7 +537,7 @@ def dead_hosts(rows: list[Row]) -> dict[str, list[Row]]:
     return {host: rs for host, rs in by_host.items() if rs and all(r.order == 1 and (r.age or 0) > DEAD_MINUTES for r in rs)}
 
 
-KNOWN_MACHINES = ("rpi5", "vps", "rfoxstaging", "shoggden", "t14")
+KNOWN_MACHINES = ("rpi5", "vps", "rfoxstaging", "shoggden", "t14", "rfoxplayground")
 
 
 def machine_lines() -> list[str]:
