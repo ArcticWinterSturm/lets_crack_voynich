@@ -185,10 +185,16 @@ class Runner:
     idle: bool = False
 
     def adopt_running(self) -> None:
+        """Every job the store says this machine holds: alive, it is watched on; ended meanwhile (a child that
+        ended while the runner was being re-executed, left a zombie), it is reaped now and settled in the first
+        round, so its message and its slot are not stuck for the reaper's quarter of an hour."""
         for name, info in self.api.inflight().items():
-            if info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", ""))):
-                self.running[name] = Running(Job([]), Adopted(int(info["pid"]), name, self.is_finished), info["receipt"])
-                log(f"{name}: běží tu z dřívějška (PID {info['pid']}), hlídám ji dál")
+            if info.get("host") != self.api.host or not str(info.get("pid", "")).isdigit():
+                continue
+            proc = Adopted(int(info["pid"]), name, self.is_finished)
+            ended = proc.poll()
+            self.running[name] = Running(Job([]), proc, info["receipt"])
+            log(f"{name}: běží tu z dřívějška (PID {info['pid']}), hlídám ji dál" if ended is None else f"{name}: skončila tu mezitím (PID {info['pid']}, kód {ended}), vyřídím ji")
 
     def drain(self) -> None:
         """Every running job is asked to stop (SIGTERM: it saves its checkpoint and exits STOPPED), the messages

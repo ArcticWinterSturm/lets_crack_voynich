@@ -515,3 +515,16 @@ def test_adopted_stranger_is_watched_by_pid(monkeypatch):
     assert queue.Adopted(7, "x", lambda name: False).poll() is None
     assert queue.Adopted(8, "x", lambda name: True).poll() == 0
     assert queue.Adopted(9, "x", lambda name: False).poll() == -1
+
+
+def test_adopt_settles_a_job_that_ended_meanwhile(monkeypatch):
+    api = FakeApi()
+    api.add("--variant states64 --lang ofr")
+    receipt, line = api.take_job("cpu")
+    api.mark_inflight("states64_ofr", receipt, 4242, "t")
+    monkeypatch.setattr(queue.os, "waitpid", lambda pid, flags: (pid, queue.STOPPED << 8))
+    r, _ = runner(api, slots=1)
+    r.adopt_running()
+    assert "states64_ofr" in r.running
+    r.settle_ended()
+    assert r.running == {} and [l for _, l, _ in api.visible] == [line] and "voynich/inflight/states64_ofr" not in api.kv
