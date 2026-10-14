@@ -2,3 +2,11 @@ hruba: --shard 0 --shards 4 --lang latin
 hruba: --shard 1 --shards 4 --lang latin
 hruba: --shard 2 --shards 4 --lang latin
 hruba: --shard 3 --shards 4 --lang latin
+hruba: --shard 0 --shards 8 --lang italianmed
+hruba: --shard 1 --shards 8 --lang italianmed
+hruba: --shard 2 --shards 8 --lang italianmed
+hruba: --shard 3 --shards 8 --lang italianmed
+hruba: --shard 4 --shards 8 --lang italianmed
+hruba: --shard 5 --shards 8 --lang italianmed
+hruba: --shard 6 --shards 8 --lang italianmed
+hruba: --shard 7 --shards 8 --lang italianmed
