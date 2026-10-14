@@ -1,12 +1,12 @@
-hruba: --shard 0 --shards 4 --lang latin
-hruba: --shard 1 --shards 4 --lang latin
-hruba: --shard 2 --shards 4 --lang latin
-hruba: --shard 3 --shards 4 --lang latin
-hruba: --shard 0 --shards 8 --lang italianmed
-hruba: --shard 1 --shards 8 --lang italianmed
-hruba: --shard 2 --shards 8 --lang italianmed
-hruba: --shard 3 --shards 8 --lang italianmed
-hruba: --shard 4 --shards 8 --lang italianmed
-hruba: --shard 5 --shards 8 --lang italianmed
-hruba: --shard 6 --shards 8 --lang italianmed
-hruba: --shard 7 --shards 8 --lang italianmed
+# → staging 14. 10. 17:30: hruba: --shard 0 --shards 4 --lang latin
+# → staging 14. 10. 17:30: hruba: --shard 1 --shards 4 --lang latin
+# → staging 14. 10. 17:30: hruba: --shard 2 --shards 4 --lang latin
+# → staging 14. 10. 17:30: hruba: --shard 3 --shards 4 --lang latin
+# → staging 14. 10. 17:30: hruba: --shard 0 --shards 8 --lang italianmed
+# → staging 14. 10. 17:30: hruba: --shard 1 --shards 8 --lang italianmed
+# → staging 14. 10. 17:30: hruba: --shard 2 --shards 8 --lang italianmed
+# → staging 14. 10. 17:30: hruba: --shard 3 --shards 8 --lang italianmed
+# → staging 14. 10. 17:30: hruba: --shard 4 --shards 8 --lang italianmed
+# → staging 14. 10. 17:30: hruba: --shard 5 --shards 8 --lang italianmed
+# → staging 14. 10. 17:30: hruba: --shard 6 --shards 8 --lang italianmed
+# → staging 14. 10. 17:30: hruba: --shard 7 --shards 8 --lang italianmed

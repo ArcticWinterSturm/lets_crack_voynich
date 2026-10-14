@@ -40,3 +40,16 @@ hruba: --shard 8 --shards 12 --lang ofr
 hruba: --shard 9 --shards 12 --lang ofr
 hruba: --shard 10 --shards 12 --lang ofr
 hruba: --shard 11 --shards 12 --lang ofr
+# převzato z t14 (vypadl 14. 10. 06:00)
+hruba: --shard 0 --shards 4 --lang latin
+hruba: --shard 1 --shards 4 --lang latin
+hruba: --shard 2 --shards 4 --lang latin
+hruba: --shard 3 --shards 4 --lang latin
+hruba: --shard 0 --shards 8 --lang italianmed
+hruba: --shard 1 --shards 8 --lang italianmed
+hruba: --shard 2 --shards 8 --lang italianmed
+hruba: --shard 3 --shards 8 --lang italianmed
+hruba: --shard 4 --shards 8 --lang italianmed
+hruba: --shard 5 --shards 8 --lang italianmed
+hruba: --shard 6 --shards 8 --lang italianmed
+hruba: --shard 7 --shards 8 --lang italianmed

@@ -1,12 +1,20 @@
-programů do délky 2 + druhá cesta: 384564
-různých tabulek (aspoň 8 položek s kusem, aspoň 4 různé kusy): 111859, zapsáno do wheel_programs_tables.jsonl; jednoduchých cest: 1031
+programů do délky 2 + druhá cesta: 1067260
+různých tabulek (aspoň 8 položek s kusem, aspoň 4 různé kusy): 631256, zapsáno do /home/bystrousak/voynich_tables/wheel_programs_tables_v2.jsonl; jednoduchých cest: 1544
+   k1 below above first2: 17 kusů, 11 různých, např. da dsh ka of ok op ot qo
+   k1 below above first3: 14 kusů, 11 různých, např. daii dar dshd kar ofo oka oke opa
    k1 below above half1: 18 kusů, 13 různých, např. da dsh kar o of ok op ot
    k1 below above half2: 18 kusů, 14 různých, např. aiin al ar chees dy ees ey iir
+   k1 below above last2: 17 kusů, 10 různých, např. al am ar dy es ey iin iir
+   k1 below above last3: 14 kusů, 11 různých, např. aiin aiir ees fol kal kar key ody
    k1 below above proj_below: 26 kusů, 17 různých, např. @169;v @170; @171; @172; d e k ldr
    k1 below above sign: 8 kusů, 6 různých, např. a d l o sh v
    k1 below above whole: 26 kusů, 22 různých, např. a d daiir daram dshdy karody l o
+   k1 below below first2: 18 kusů, 10 různých, např. che da de dk ke lk of ok
+   k1 below below first3: 15 kusů, 10 různých, např. ched daii dar dee dke ked lke ofch
    k1 below below half1: 19 kusů, 12 různých, např. ched d da dee dke ke lke of
    k1 below below half2: 19 kusů, 12 různých, např. aiin al chey dar eod eol es f
+   k1 below below last2: 18 kusů, 9 různých, např. al ar es ey iin od ol or
+   k1 below below last3: 15 kusů, 8 různých, např. aiin aro chey chor dal dar eod eol
    k1 below below proj_above: 25 kusů, 16 různých, např. @169;v @170;@171; @171; d e e@172; km ldr
    k1 below below proj_below: 22 kusů, 17 různých, např. @170; da e ef l ma n odar
    k1 below below whole: 25 kusů, 19 různých, např. @172; chedaiin d daiin dal daro deeodal dkedar
@@ -32,11 +40,3 @@ různých tabulek (aspoň 8 položek s kusem, aspoň 4 různé kusy): 111859, za
    k1 below whole: 33 kusů, 15 různých, např. @169;v @170; @171; @172; d e f k
    k1 facing below proj_above: 31 kusů, 23 různých, např. al aro da ds k ka l o
    k1 facing below proj_below: 24 kusů, 14 různých, např. @172; a aii ch che d dar k
-   k1 facing below whole: 31 kusů, 13 různých, např. @169;v @170; @171; @172; d e k m
-   k1 facing facing half1: 33 kusů, 23 různých, např. a d da dd de dk dsh dy
-   k1 facing facing half2: 33 kusů, 25 různých, např. aiin al als ar chy dam das dy
-   k1 facing facing proj_below: 35 kusů, 21 různých, např. @169;v @169;vt @170; @171; @172; d e k
-   k1 facing facing sign: 18 kusů, 7 různých, např. d l o r sh v y
-   k1 facing facing whole: 51 kusů, 36 různých, např. ar d daiir dal daram ddal defo dkals
-   k1 facing half1: 39 kusů, 23 různých, např. a d da dd de dk dsh dy
-   k1 facing half2: 39 kusů, 25 různých, např. aiin al als ar chy dam das dy
