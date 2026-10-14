@@ -29,6 +29,12 @@ Store  `voynich/inflight/<job>` = {"receipt", "host", "pid", "started"} while a 
        jobs write their status and their checkpoints HERE, not to local files (RemoteFox 14 Oct: the API is
        atomic, two processes never overwrite each other there, and the machines' disks are spared); a local
        checkpoint file is written only when a phase ends, and the run output stays local.
+Control `voynich/command/<host>` = {"id", "command", "job", "time"}: one pending order for that machine's runner,
+       which reads it every round and answers in `voynich/command_ack/<host>` (RemoteFox 14 Oct: "abys mohla
+       prostě poslat t14, že se má drainnout, restartovat a načíst novej kód"). Commands: `drain` (stop every
+       job cleanly, put the messages back, leave the pool), `restart` (the runner re-executes itself with the
+       same arguments, so it runs the code the synced tree holds now; its jobs go on and are adopted), `stop <job>`
+       (SIGTERM to that job: checkpoint saved, message back into the queue).
 
 Run from anywhere; a quick check:
 python scripts/lamac_api.py stats
@@ -39,6 +45,8 @@ python scripts/lamac_api.py dlq            (what died on a traceback)
 python scripts/lamac_api.py dlq-retry <receipt>
 python scripts/lamac_api.py vysledky        (finished jobs waiting to be verified and written up)
 python scripts/lamac_api.py vysledek-hotovo <receipt>
+python scripts/lamac_api.py command t14 restart        (also: drain, stop <job>)
+python scripts/lamac_api.py commands                   (pending orders and the last answers)
 """
 
 from __future__ import annotations
@@ -66,6 +74,8 @@ DEFAULT_TOPICS = ["cpu", "hruba", "hruba_v2", "sito", "pomalu"]
 MACHINE_TTL = 120
 STATUS_TTL = 86400
 CHECKPOINT_TTL = 30 * 86400
+COMMAND_TTL = 86400
+COMMANDS = ("drain", "restart", "stop")
 
 
 def main() -> None:
@@ -105,6 +115,22 @@ def main() -> None:
             api.set_priority(args.topics, args.pomalu)
         pr = api.priority()
         print("pořadí topiců: " + ", ".join(pr["topics"]) + (f"   pomalu (až když nic jiného není): {', '.join(pr['pomalu'])}" if pr.get("pomalu") else "   pomalu: nic"))
+    elif args.command == "command":
+        order = api.send_command(args.host, args.order, args.job)
+        print(f"{args.host}: {describe_order(order)} sent ({order['id']}); the runner answers within a round, see `commands`")
+    elif args.command == "commands":
+        pending, acks = api.commands(), api.command_acks()
+        for host in sorted(set(pending) | set(acks)):
+            if host in pending:
+                print(f"{host:12} pending: {describe_order(pending[host])} since {pending[host].get('time', '?')}")
+            if host in acks:
+                print(f"{host:12} answered: {describe_order(acks[host])} at {acks[host].get('time', '?')}: {acks[host].get('text', '')}")
+        if not pending and not acks:
+            print("no orders pending, no answers kept")
+
+
+def describe_order(order: dict) -> str:
+    return order.get("command", "?") + (f" {order['job']}" if order.get("job") else "")
 
 
 @dataclass(frozen=True)
@@ -391,6 +417,34 @@ class Api:
                 written.append(job)
         return written
 
+    def send_command(self, host: str, command: str, job: str | None = None) -> dict:
+        """One pending order for the runner of `host`; a newer order replaces an older unanswered one."""
+        if command not in COMMANDS:
+            raise ValueError(f"unknown command {command!r}; one of {', '.join(COMMANDS)}")
+        if (command == "stop") != bool(job):
+            raise ValueError("`stop` needs the job name, the other commands take none")
+        order = {"id": f"{host}-{int(time.time())}", "command": command, "job": job, "time": time.strftime("%Y-%m-%dT%H:%M:%S")}
+        self.kv_put(f"voynich/command/{host}", order, ttl=COMMAND_TTL)
+        return order
+
+    def command(self) -> dict | None:
+        """The order pending for this machine, if any."""
+        value = self.kv_get(f"voynich/command/{self.host}")
+        return value if isinstance(value, dict) and "command" in value else None
+
+    def ack_command(self, order: dict, text: str) -> None:
+        """The order is done (or refused): the answer stays a day, the order goes."""
+        self.kv_put(f"voynich/command_ack/{self.host}", {**order, "text": text, "time": time.strftime("%Y-%m-%dT%H:%M:%S")}, ttl=COMMAND_TTL)
+        self.kv_delete(f"voynich/command/{self.host}")
+
+    def commands(self) -> dict[str, dict]:
+        prefix = "voynich/command/"
+        return {key[len(prefix):]: self.kv_get(key) for key in self.kv_keys(prefix)}
+
+    def command_acks(self) -> dict[str, dict]:
+        prefix = "voynich/command_ack/"
+        return {key[len(prefix):]: self.kv_get(key) for key in self.kv_keys(prefix)}
+
     def forget_job(self, job: str) -> None:
         """Written up and put aside: nothing of it stays in the store."""
         for key in (f"voynich/checkpoint/{job}", f"voynich/status/{job}", f"voynich/inflight/{job}", f"voynich/heartbeat/{job}"):
@@ -434,6 +488,11 @@ def parse_args() -> argparse.Namespace:
     done.add_argument("receipt")
     retry = sub.add_parser("dlq-retry")
     retry.add_argument("receipt")
+    c = sub.add_parser("command", help="an order for one machine's runner: drain, restart (re-exec with the current code), stop <job>")
+    c.add_argument("host")
+    c.add_argument("order", choices=list(COMMANDS))
+    c.add_argument("job", nargs="?", default=None)
+    sub.add_parser("commands", help="pending orders and the last answers of the runners")
     a = sub.add_parser("add")
     a.add_argument("line", nargs="?", default=None)
     a.add_argument("--file", default=None, help="one job line per file line, # comments skipped")

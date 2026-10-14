@@ -24,6 +24,10 @@ Stop       stop the runner by its PID or service (KillMode=process: the jobs go 
            adopts them). Kill a job by its own PID: its message is put back when the runner sees it end; SIGTERM
            makes a job save its checkpoint first (exit STOPPED). `lamac_queue.py --drain` (SIGUSR1 to the runner)
            stops every job cleanly, puts the messages back and ends the runner: the machine leaves the pool.
+Orders     every round the runner reads `voynich/command/<host>` in the store (`lamac_api.py command <host> …`):
+           `drain` as above, `restart` re-executes the runner with the same arguments (the code the synced tree
+           holds now; running jobs go on and are adopted), `stop <job>` sends SIGTERM to one job here. The answer
+           goes to `voynich/command_ack/<host>`, so no ssh is needed to reload a machine (RemoteFox 14 Oct).
 
 Run from data/ (the Pi and the VPS run it as the user unit voynich-lamac-queue):
 PYTHONPATH=../scripts python ../scripts/lamac_queue.py [--slots 3] [--python ~/voynich_venv/bin/python3]
@@ -92,6 +96,12 @@ def main() -> None:
             runner.drain()
             return
         try:
+            order = runner.obey()
+            if order == "exit":
+                return
+            if order == "exec":
+                log(f"restarting: {sys.executable} {' '.join(sys.argv)}")
+                os.execv(sys.executable, [sys.executable, *sys.argv])
             runner.round()
         except (urllib.error.URLError, OSError, ValueError) as error:
             log(f"kolo neprošlo, zkusím za chvíli: {type(error).__name__}: {str(error)[:120]}")
@@ -156,6 +166,7 @@ class Runner:
     mem_floor_mb: int = 1200
     free_mb: object = None
     all_cores: bool = False
+    kill: object = None
     running: dict[str, Running] = field(default_factory=dict)
     failed_at: dict[str, float] = field(default_factory=dict)
     noted: set[str] = field(default_factory=set)
@@ -186,6 +197,32 @@ class Runner:
             self.api.clear_inflight(name)
             log(f"{name}: nezastavila se včas, zpráva vrácena do fronty (checkpoint z posledního uložení)")
         self.running.clear()
+
+    def obey(self) -> str | None:
+        """The order pending for this machine in the store, answered: "exit" after a drain, "exec" for a restart
+        (the caller re-executes the runner), None when there was nothing to do or a job was stopped."""
+        order = self.api.command()
+        if order is None:
+            return None
+        command, job = order.get("command"), order.get("job")
+        if command == "drain":
+            self.api.ack_command(order, f"draining {len(self.running)} jobs, leaving the pool")
+            self.drain()
+            return "exit"
+        if command == "restart":
+            self.api.ack_command(order, f"re-executing the runner, {len(self.running)} jobs go on")
+            return "exec"
+        if command == "stop":
+            if job not in self.running:
+                self.api.ack_command(order, f"{job} is not running here")
+                return None
+            (self.kill or os.kill)(self.running[job].proc.pid, signal.SIGTERM)
+            self.failed_at[job] = time.time()
+            self.api.ack_command(order, f"SIGTERM sent to {job}, its message returns when it has saved; not taken here for an hour")
+            log(f"{job}: stopped on request, SIGTERM sent")
+            return None
+        self.api.ack_command(order, f"unknown command {command!r}")
+        return None
 
     def round(self) -> None:
         self.settle_ended()

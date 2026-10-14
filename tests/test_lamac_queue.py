@@ -109,6 +109,18 @@ class FakeApi:
         self.dlq.append({"name": name, "line": line, "code": code, "traceback": traceback})
         return f"d{len(self.dlq)}"
 
+    def send_command(self, host, command, job=None):
+        order = {"id": f"{host}-1", "command": command, "job": job, "time": "t"}
+        self.kv[f"voynich/command/{host}"] = order
+        return order
+
+    def command(self):
+        return self.kv.get(f"voynich/command/{self.host}")
+
+    def ack_command(self, order, text):
+        self.kv[f"voynich/command_ack/{self.host}"] = {**order, "text": text}
+        self.kv.pop(f"voynich/command/{self.host}", None)
+
 
 class FakeProc:
     def __init__(self, pid: int):
@@ -316,7 +328,7 @@ def test_adopted_job_that_finished_is_acked_with_a_result(data_dir):
     receipt = api.add("jadro: --unit letter --lang ofr")
     api.take_job("cpu")
     api.kv["voynich/inflight/jadro_letter_ofr"] = {"receipt": receipt, "host": "here", "pid": os.getpid(), "started": "x"}
-    r, procs = runner(api, slots=1)
+    r, _ = runner(api, slots=1)
     r.adopt_running()
     (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
     r.running["jadro_letter_ofr"].proc.pid = 999999
@@ -422,3 +434,55 @@ def test_finished_in_the_store_counts(data_dir):
     r, procs = runner(api)
     r.round()
     assert procs == [] and api.acked == ["r0"] and api.results[0]["status"] == "hotovo text"
+
+
+def test_stop_order_signals_the_job_and_is_answered(data_dir):
+    api = FakeApi()
+    api.add("--variant states64 --lang ofr")
+    r, procs = runner(api, slots=1)
+    sent = []
+    r.kill = lambda pid, sig: sent.append((pid, sig))
+    r.round()
+    api.send_command("here", "stop", "states64_ofr")
+    assert r.obey() is None
+    assert sent == [(1000, queue.signal.SIGTERM)]
+    assert api.kv["voynich/command_ack/here"]["text"].startswith("SIGTERM sent to states64_ofr")
+    assert "states64_ofr" in r.failed_at
+    assert "voynich/command/here" not in api.kv
+    procs[0][1].returncode = queue.STOPPED
+    r.round()
+    assert [line for _, line, _ in api.visible] == ["--variant states64 --lang ofr"]
+
+
+def test_stop_order_for_a_job_not_here_is_refused(data_dir):
+    api = FakeApi()
+    r, _ = runner(api)
+    api.send_command("here", "stop", "nothing")
+    assert r.obey() is None
+    assert api.kv["voynich/command_ack/here"]["text"] == "nothing is not running here"
+
+
+def test_restart_order_asks_for_an_exec_and_drain_for_an_exit(data_dir, monkeypatch):
+    monkeypatch.setattr(queue, "DRAIN_SECONDS", 0)
+    api = FakeApi()
+    api.add("--variant states64 --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.kill = lambda pid, sig: None
+    r.round()
+    api.send_command("here", "restart")
+    assert r.obey() == "exec"
+    assert api.kv["voynich/command_ack/here"]["command"] == "restart"
+    assert len(r.running) == 1
+    api.send_command("here", "drain")
+    monkeypatch.setattr(queue.os, "kill", lambda pid, sig: None)
+    assert r.obey() == "exit"
+    assert r.running == {}
+    assert [line for _, line, _ in api.visible] == ["--variant states64 --lang ofr"]
+
+
+def test_order_for_another_machine_is_ignored(data_dir):
+    api = FakeApi()
+    r, _ = runner(api)
+    api.send_command("elsewhere", "drain")
+    assert r.obey() is None
+    assert "voynich/command/elsewhere" in api.kv
