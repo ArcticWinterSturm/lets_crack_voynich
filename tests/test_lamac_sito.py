@@ -48,3 +48,10 @@ def test_known_program_passes_the_gate_on_five_seeds():
             assert sito.gate(line, 2.0, 0.2) == "", (seed, line)
     print(f"known program: lowest kinds ratio over 5 seeds x 3 keys {worst:.2f} (gate at 0.20)")
     assert worst >= 0.25
+
+
+def test_plant_verdict_ranks_by_book_words_over_the_null_first():
+    plant = {"program": "k2 below proj_below", "inside": 27, "measures": 36, "null_inside": 23, "gain": 4, "known_share": 0.408, "null_known_share": 0.11}
+    noise = [{"program": f"p{i}", "inside": 17, "measures": 36, "null_inside": 10, "gain": 7, "known_share": 0.0, "null_known_share": 0.0} for i in range(5)]
+    assert sito.plant_verdict(noise + [plant], "k2 below proj_below").startswith("PLANT k2 below proj_below: FOUND, rank 1 of 6 judged (6 sieved)")
+    assert sito.plant_verdict(noise, "k2 below proj_below") == "PLANT k2 below proj_below: not sieved"

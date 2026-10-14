@@ -154,14 +154,21 @@ def planted_reference(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, lang: Lang
     return count_kinds(text), bounds, known
 
 
+def ranking_key(r: dict) -> tuple[float, int]:
+    """Programs are ranked by the share of book words over their null first (the one measure that sees the text
+    of the wheel) and by the gain of measures second (the measures mostly see the lengths of the pieces: the
+    planted cipher's own null kept 23 of 36 on 15 Oct)."""
+    return (r["known_share"] - r["null_known_share"], r["gain"])
+
+
 def plant_verdict(records: list[dict], plant: str) -> str:
-    """Where the planted program ended among the judged ones, by gain over the null and then by book words."""
+    """Where the planted program ended among the judged ones, by ranking_key."""
     mine = next((r for r in records if r["program"] == plant), None)
     if mine is None:
         return f"PLANT {plant}: not sieved"
     if "inside" not in mine or mine.get("gain") is None:
         return f"PLANT {plant}: FAILED, " + describe(mine)
-    judged = sorted((r for r in records if r.get("gain") is not None), key=lambda r: (-r["gain"], -(r["known_share"] - r["null_known_share"])))
+    judged = sorted((r for r in records if r.get("gain") is not None), key=ranking_key, reverse=True)
     rank = 1 + judged.index(mine)
     word = "FOUND" if rank == 1 else ("close" if rank <= 3 else "MISSED")
     return f"PLANT {plant}: {word}, rank {rank} of {len(judged)} judged ({len(records)} sieved); " + describe(mine)
@@ -394,7 +401,7 @@ def write_status(args, k: int, n: int, program: str, run_started: float, run_don
     head = f"{args.checkpoint.stem} @{socket.gethostname()}  sito {k + 1}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
     measured = [r for r in records if "inside" in r]
     judged = [r for r in measured if r.get("gain") is not None]
-    best = max(judged, key=lambda r: (r["gain"], r["known_share"] - r["null_known_share"]), default=None)
+    best = max(judged, key=ranking_key, default=None)
     summary = f"hotových fází: programů {len(records)}, s mírami {len(measured)}, vyřazeno počty {len(records) - len(measured)}, nula selhala {len(measured) - len(judged)}"
     verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk {best['gain']:+d} měr nad nulou, slov knihy {best['known_share']:.1%} proti nule {best['null_known_share']:.1%}" if best else "co to znamená: zatím nic k posouzení"
     if args.plant:
