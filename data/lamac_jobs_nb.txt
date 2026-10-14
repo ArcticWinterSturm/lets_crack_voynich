@@ -1,0 +1,4 @@
+hruba: --shard 0 --shards 4 --lang latin
+hruba: --shard 1 --shards 4 --lang latin
+hruba: --shard 2 --shards 4 --lang latin
+hruba: --shard 3 --shards 4 --lang latin
