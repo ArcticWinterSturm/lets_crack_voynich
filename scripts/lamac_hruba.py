@@ -8,8 +8,10 @@ Per program  the pieces of the table (all turns); the text (6 pages, hands 2 and
              one key item -> 0 or 1 letter; the turn per page (offset), per line (offset + line order), or
              nothing when the program never crosses the seam. Skipped when fewer than --min-cover of the text's
              pieces are pieces of the table.
-Score        bits per piece (kolo.WheelJob), --moves annealing moves, against ONE null: the table with its pieces
-             shuffled among the start items. Gain = null - program. Written as one line per program to the run
+Score        bits per piece (kolo.WheelJob), --moves annealing moves, against ONE null: with the turn, the table
+             with an independent permutation of the start items at every turn; without it, the pieces regrouped
+             at random into items of the same group sizes (a single relabeling the free key absorbs, so it is no
+             null). Gain = null - program. Written as one line per program to the run
              file; lamac_hruba_rank.py sorts the shards. The winners then get the full run with the control
              through lamac_teorie-like settings.
 
@@ -153,11 +155,26 @@ class ProgramDevice:
         self.cache: dict = {}
 
     def shuffled(self, rng: random.Random) -> ProgramDevice:
+        """The null. A program whose table changes with the turn: an independent permutation of the start items at
+        every turn (the key, one table over items, can absorb one relabeling, not seventeen). A program without the
+        turn: the pieces regrouped at random into items of the same group sizes (the key absorbs any relabeling of
+        items, so only the grouping of pieces under one item can carry anything)."""
         other = ProgramDevice.__new__(ProgramDevice)
         other.__dict__.update(self.__dict__)
-        perm = list(range(self.n_items))
-        rng.shuffle(perm)
-        other.by_turn = [{p: perm[i] for p, i in d.items()} for d in self.by_turn]
+        if self.turn_matters:
+            tables = []
+            for d in self.by_turn:
+                perm = list(range(self.n_items))
+                rng.shuffle(perm)
+                tables.append({p: perm[i] for p, i in d.items()})
+            other.by_turn = tables
+        else:
+            d = self.by_turn[0]
+            pieces = list(d)
+            items = [d[p] for p in pieces]
+            rng.shuffle(items)
+            regrouped = dict(zip(pieces, items))
+            other.by_turn = [regrouped for _ in self.by_turn]
         other.cache = {}
         return other
 

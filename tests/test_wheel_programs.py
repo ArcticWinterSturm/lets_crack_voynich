@@ -63,3 +63,17 @@ def test_program_device_cuts_and_maps(wheel):
 
 def test_queue_names_brute_jobs():
     assert lamac_queue.job_name(["hruba:", "--shard", "3", "--shards", "14", "--lang", "latin"]) == "hruba_3of14_latin"
+
+
+def test_null_differs_per_turn_or_regroups(wheel):
+    prog = wp.Program(2, ("below",), "proj_above")
+    key = tuple(tuple(p for _, p in row) for row in wheel.table(prog))
+    device = ProgramDevice(wheel, prog, key)
+    other = device.shuffled(random.Random(1))
+    assert len({tuple(sorted(d.items())) for d in other.by_turn}) > 1
+    prog2 = wp.Program(3, (), "whole")
+    key2 = tuple(tuple(p for _, p in row) for row in wheel.table(prog2))
+    fixed = ProgramDevice(wheel, prog2, key2)
+    assert not fixed.turn_matters
+    null = fixed.shuffled(random.Random(1))
+    assert sorted(null.by_turn[0].values()) == sorted(fixed.by_turn[0].values())
