@@ -139,9 +139,18 @@ def current_program(r: Row) -> str:
 
 
 def null_failed(rec: dict) -> bool:
-    """The sieve's null (the shuffled wheel) gave no text or no measures: the record has 0 measures and 0 % book
-    words for the null, so its gain would be against nothing. Such a program is counted, not ranked."""
+    """The sieve's null (the shuffled wheel) did not pass the gate of counts (records of version 2 say so), or,
+    in an older record, gave no measures and no book word: the gain would be against nothing. Such a program
+    is counted, never ranked."""
+    if rec.get("v", 1) >= 2:
+        return bool(rec.get("null_failed")) or rec.get("gain") is None
     return rec.get("null_inside", 0) == 0 and rec.get("null_known_share", 0.0) == 0.0
+
+
+def degenerate(rec: dict) -> bool:
+    """A program whose text has fewer kinds of endings or frames than a fifth of the book's: one glyph over and
+    over, no content; version 2 of the sieve keeps it out before measuring, older records are judged here."""
+    return rec.get("out") == "degenerate" or min(rec.get("endings_ratio", 1.0), rec.get("frames_ratio", 1.0)) < 0.2
 
 
 def null_wordless(rec: dict) -> bool:
@@ -400,13 +409,13 @@ def sieve_lines(rows: list[Row], width: int, top: int = 0) -> list[str]:
     lines = []
     for cuts, rs in sorted(by_cuts.items()):
         records = [rec for r in rs for rec in r.records]
-        measured = [rec for rec in records if "inside" in rec]
+        measured = [rec for rec in records if "inside" in rec and not degenerate(rec)]
         ranked = [rec for rec in measured if not null_failed(rec)]
         progress = len(records) / (PROGRAMS_TOTAL or 1)
         label = cuts.replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
         running_hosts = Counter(r.host for r in rs if r.order == 0)
         where = " · běží " + ", ".join(f"{h} {n}" for h, n in sorted(running_hosts.items())) if running_hosts else " · neběží"
-        lines.append(f"   řezy {label:<11} {bar(100 * progress, 20)} {100 * progress:3.0f} %  programů {len(records):,} z {PROGRAMS_TOTAL:,} · s mírami {len(measured):,} · nula selhala u {len(measured) - len(ranked):,}".replace(",", " ") + where)
+        lines.append(f"   řezy {label:<11} {bar(100 * progress, 20)} {100 * progress:3.0f} %  programů {len(records):,} z {PROGRAMS_TOTAL:,} · zdegenerovaných {sum(1 for rec in records if degenerate(rec)):,} · s mírami {len(measured):,} · nula selhala u {len(measured) - len(ranked):,}".replace(",", " ") + where)
         if not ranked:
             lines.append("      zatím nic s platnou nulou")
             continue

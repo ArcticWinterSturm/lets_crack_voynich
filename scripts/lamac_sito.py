@@ -56,6 +56,7 @@ from word_parts import parts  # noqa: E402
 from language_model import Language  # noqa: E402
 
 STACK = "careful"
+RECORD_VERSION = 2
 CUTS = {"23": ((2, 3),), "23+12": ((2, 3), (1, 2)), "23+34": ((2, 3), (3, 4))}
 
 
@@ -74,12 +75,12 @@ def main() -> None:
     lang = Language(args.lang, "medieval")
     plain = plain_words(lang, args.words, rng)
     cuts = CUTS[args.cuts]
-    records = json.loads(args.checkpoint.read_text()).get("records", []) if args.checkpoint and args.checkpoint.exists() else []
-    done = {r["program"] for r in records}
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
         lamac.yield_to_older_holder(args.checkpoint, started_at)
+    records = current_records(json.loads(args.checkpoint.read_text()).get("records", [])) if args.checkpoint and args.checkpoint.exists() else []
+    done = {r["program"] for r in records}
     programs = read_programs(programs_file(args.programs), args.shard, args.shards) if args.programs != "smoke" else [wp.Program(2, ("below",), "proj_below")]
     print(f"programů v střípku {len(programs)}, řezy {args.cuts}, jazyk {args.lang}, slov {len(plain)}", flush=True)
     lamac.install_stop()
@@ -99,11 +100,26 @@ def main() -> None:
         line["seconds"] = round(time.time() - t, 1)
         records.append(line)
         run_done += 1
-        print(f"   {name:<60} koncovky ×{line['endings_ratio']:.2f} rámy ×{line['frames_ratio']:.2f} | " + (f"měr v rozpětí {line['inside']}/{line['measures']} (nula {line['null_inside']}, zisk {line['gain']:+d}) | slov knihy {line['known_share']:.1%} (nula {line['null_known_share']:.1%})" if "inside" in line else ("měření selhalo (text příliš chudý)" if line.get("measured_failed") else "vynechán: víc druhů než kniha")) + f" | {line['seconds']} s", flush=True)
+        print(f"   {name:<60} koncovky ×{line['endings_ratio']:.2f} rámy ×{line['frames_ratio']:.2f} | " + describe(line) + f" | {line['seconds']} s", flush=True)
         if args.checkpoint:
             save(args.checkpoint, records, False, started_at)
     if args.checkpoint:
         save(args.checkpoint, records, True, started_at)
+
+
+def describe(line: dict) -> str:
+    """One record in words for the run output."""
+    if "inside" not in line:
+        return "measuring failed (text too poor)" if line.get("measured_failed") else {"kinds": "out: more kinds than the book", "cover": "out: writes under 30 % of the text", "degenerate": "out: too few kinds (no content)"}.get(line.get("out"), "out")
+    if line.get("null_failed"):
+        return f"measures in range {line['inside']}/{line['measures']}, book words {line['known_share']:.1%} | NULL FAILED ({line['null_failed']}: cover {line['null_cover']:.2f}, endings x{line['null_endings_ratio']:.2f}, frames x{line['null_frames_ratio']:.2f}), no verdict"
+    return f"measures in range {line['inside']}/{line['measures']} (null {line['null_inside']}, gain {line['gain']:+d}) | book words {line['known_share']:.1%} (null {line['null_known_share']:.1%})"
+
+
+def current_records(records: list[dict]) -> list[dict]:
+    """Records of the current RECORD_VERSION only: older ones (before the null went through the same gates and
+    the degenerate programs were kept out, 15 Oct 2026) are dropped and their programs sieved again."""
+    return [r for r in records if r.get("v") == RECORD_VERSION]
 
 
 def programs_file(given: str | None) -> Path:
@@ -142,7 +158,10 @@ def sieve(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], book
         if best is None or abs(line["frames_ratio"] - 1) < abs(best[0]["frames_ratio"] - 1):
             best = (line, text, key)
     line, text, key = best
-    if max(line["endings_ratio"], line["frames_ratio"]) > args.ratio or line["cover"] < 0.3:
+    line["v"] = RECORD_VERSION
+    verdict = gate(line, args.ratio, args.min_ratio)
+    if verdict:
+        line["out"] = verdict
         return line
     values = measure(text, known)
     if values is None:
@@ -152,14 +171,33 @@ def sieve(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], book
     line["measures"] = len(bounds)
     line["known_share"] = round(float(values.get("words found in B", 0.0)), 4)
     shuffled = encipher(shuffled_wheel(wheel, rng), prog, cuts, plain, key, rng)
-    null_values = measure(shuffled, known) if count_kinds(shuffled)["words"] else None
-    if null_values is not None:
-        line["null_inside"] = len(metrics.inside(null_values, bounds))
-        line["null_known_share"] = round(float(null_values.get("words found in B", 0.0)), 4)
-    else:
-        line["null_inside"], line["null_known_share"] = 0, 0.0
+    null_counts = count_kinds(shuffled)
+    null_line = {"cover": null_counts["words"] / max(1, len(plain)), "endings_ratio": null_counts["endings"] / max(1, book["endings"]), "frames_ratio": null_counts["frames"] / max(1, book["frames"])}
+    line["null_cover"], line["null_endings_ratio"], line["null_frames_ratio"] = round(null_line["cover"], 3), round(null_line["endings_ratio"], 3), round(null_line["frames_ratio"], 3)
+    null_out = gate(null_line, args.ratio, args.min_ratio)
+    null_values = measure(shuffled, known) if not null_out else None
+    if null_values is None:
+        line["null_failed"] = null_out or "measure"
+        line["null_inside"], line["null_known_share"], line["gain"] = None, None, None
+        return line
+    line["null_inside"] = len(metrics.inside(null_values, bounds))
+    line["null_known_share"] = round(float(null_values.get("words found in B", 0.0)), 4)
     line["gain"] = line["inside"] - line["null_inside"]
     return line
+
+
+def gate(line: dict, ratio: float, min_ratio: float) -> str:
+    """Why a text does not get measured, or "": more kinds of endings or frames than `ratio` times the book's
+    ("kinds"), less than 30 % of the plain text written ("cover"), or fewer kinds than `min_ratio` times the
+    book's ("degenerate": one glyph over and over is not a key's doing, it is a program without content). The
+    real text and its null go through the same gate."""
+    if max(line["endings_ratio"], line["frames_ratio"]) > ratio:
+        return "kinds"
+    if line["cover"] < 0.3:
+        return "cover"
+    if min(line["endings_ratio"], line["frames_ratio"]) < min_ratio:
+        return "degenerate"
+    return ""
 
 
 def measure(text: metrics.Text, known) -> dict | None:
@@ -295,8 +333,9 @@ def write_status(args, k: int, n: int, program: str, run_started: float, run_don
     left = f"{(n - k) / speed / 60:.0f} min" if run_done else "?"
     head = f"{args.checkpoint.stem} @{socket.gethostname()}  sito {k + 1}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
     measured = [r for r in records if "inside" in r]
-    best = max(measured, key=lambda r: (r["gain"], r["known_share"] - r["null_known_share"]), default=None)
-    summary = f"hotových fází: programů {len(records)}, s mírami {len(measured)}, vyřazeno počty {len(records) - len(measured)}"
+    judged = [r for r in measured if r.get("gain") is not None]
+    best = max(judged, key=lambda r: (r["gain"], r["known_share"] - r["null_known_share"]), default=None)
+    summary = f"hotových fází: programů {len(records)}, s mírami {len(measured)}, vyřazeno počty {len(records) - len(measured)}, nula selhala {len(measured) - len(judged)}"
     verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk {best['gain']:+d} měr nad nulou, slov knihy {best['known_share']:.1%} proti nule {best['null_known_share']:.1%}" if best else "co to znamená: zatím nic k posouzení"
     lamac.put_status(args.checkpoint.stem, f"{head}\n{summary}\n{verdict}\n", args.status_dir)
 
@@ -321,7 +360,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--cuts", choices=list(CUTS), default="23")
     p.add_argument("--words", type=int, default=3000, help="words of plain text, about six pages")
     p.add_argument("--keys", type=int, default=2, help="random keys per program beside the one by frequency")
-    p.add_argument("--ratio", type=float, default=2.0, help="a program that makes more kinds of endings or frames than this many times the manuscript's is out before the measures (fewer kinds may be the key's doing, not the program's: never out for fewer)")
+    p.add_argument("--ratio", type=float, default=2.0, help="a program that makes more kinds of endings or frames than this many times the manuscript's is out before the measures")
+    p.add_argument("--min-ratio", type=float, default=0.2, help="and one that makes fewer kinds than this share of the manuscript's is out as degenerate (one glyph over and over; a key narrows the kinds a little, not to a fifth)")
     p.add_argument("--seed", type=int, default=7)
     p.add_argument("--calibrate", action="store_true")
     p.add_argument("--checkpoint", type=Path, default=None)

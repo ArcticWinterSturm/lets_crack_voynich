@@ -136,12 +136,16 @@ def test_sieve_null_that_failed_or_found_no_word_is_not_ranked():
     assert prehled.null_failed({"null_inside": 0, "null_known_share": 0.0})
     assert not prehled.null_failed({"null_inside": 3, "null_known_share": 0.0})
     assert prehled.null_wordless({"null_inside": 3, "null_known_share": 0.0})
+    assert prehled.null_failed({"v": 2, "null_failed": "cover", "gain": None})
+    assert not prehled.null_failed({"v": 2, "null_inside": 0, "null_known_share": 0.0, "gain": 5})
+    assert prehled.degenerate({"out": "degenerate", "endings_ratio": 0.5, "frames_ratio": 0.5}) and prehled.degenerate({"endings_ratio": 0.5, "frames_ratio": 0.1}) and not prehled.degenerate({"endings_ratio": 0.5, "frames_ratio": 0.3})
     good = {"program": "k2 below sign", "inside": 10, "null_inside": 3, "gain": 7, "known_share": 0.25, "null_known_share": 0.18, "frames_ratio": 0.9, "cover": 0.8}
     wordless = {"program": "k4 above sign", "inside": 8, "null_inside": 2, "gain": 6, "known_share": 0.40, "null_known_share": 0.0, "frames_ratio": 0.9, "cover": 0.8}
     failed = {"program": "k1 next whole", "inside": 30, "null_inside": 0, "gain": 30, "known_share": 0.30, "null_known_share": 0.0, "frames_ratio": 0.9, "cover": 0.8}
-    rows = [Row("sito_0of12_ofr_c23", host="vps", order=0, records=[good, wordless, failed])]
+    degenerate = {"program": "k4 next quarter half1", "inside": 6, "null_inside": 3, "gain": 3, "known_share": 0.01, "null_known_share": 0.84, "frames_ratio": 0.02, "endings_ratio": 0.05, "cover": 1.0}
+    rows = [Row("sito_0of12_ofr_c23", host="vps", order=0, records=[good, wordless, failed, degenerate])]
     text = "\n".join(prehled.sieve_lines(rows, 300, top=5))
-    assert "nula selhala u 1" in text
+    assert "zdegenerovaných 1" in text and "nula selhala u 1" in text and "k4 next quarter half1" not in text
     assert "nejlepší zisk +7 měr (10/36 proti 3): k2 below sign" in text
     assert "slova knihy nejvíc nad nulou +7.0 b. (25.0% proti 18.0%): k2 below sign" in text
     assert "nula bez slov knihy u 1" in text
