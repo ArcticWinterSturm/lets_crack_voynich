@@ -633,11 +633,13 @@ def push_checkpoint_bytes(job: str, data: bytes) -> None:
 
 
 def pid_alive(pid: str) -> bool:
+    """Running, and not a zombie (a child nobody has reaped answers a signal but does nothing any more)."""
     try:
         os.kill(int(pid), 0)
-    except (OSError, ValueError):
+        state = Path(f"/proc/{int(pid)}/stat").read_text().rsplit(")", 1)[1].split()[0]
+    except (OSError, ValueError, IndexError):
         return False
-    return True
+    return state != "Z"
 
 
 def yield_to_older_holder(checkpoint: Path, started_at: str) -> None:

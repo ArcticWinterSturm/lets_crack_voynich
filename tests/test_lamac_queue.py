@@ -497,3 +497,21 @@ def test_test_topic_is_offered_everywhere_and_taken_first_when_the_priority_says
     r, procs = runner(api, slots=1)
     r.round()
     assert [job.name for job, _ in procs] == ["sito_plant_0of1800_ofr_c23"]
+
+
+def test_adopted_child_is_reaped_with_its_exit_code(monkeypatch):
+    calls = []
+    monkeypatch.setattr(queue.os, "waitpid", lambda pid, flags: calls.append(pid) or (pid, 4 << 8))
+    adopted = queue.Adopted(4242, "x", lambda name: False)
+    assert adopted.poll() == queue.STOPPED and calls == [4242]
+    assert adopted.poll() == queue.STOPPED and calls == [4242]
+
+
+def test_adopted_stranger_is_watched_by_pid(monkeypatch):
+    def not_ours(pid, flags):
+        raise ChildProcessError
+    monkeypatch.setattr(queue.os, "waitpid", not_ours)
+    monkeypatch.setattr(queue.lamac, "pid_alive", lambda pid: pid == "7")
+    assert queue.Adopted(7, "x", lambda name: False).poll() is None
+    assert queue.Adopted(8, "x", lambda name: True).poll() == 0
+    assert queue.Adopted(9, "x", lambda name: False).poll() == -1

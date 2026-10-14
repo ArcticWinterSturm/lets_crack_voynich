@@ -152,8 +152,19 @@ class Adopted:
         self.returncode: int | None = None
 
     def poll(self) -> int | None:
-        if self.returncode is None and not lamac.pid_alive(str(self.pid)):
-            self.returncode = 0 if self.is_finished(self.name) else -1
+        """Our own child (the runner re-executed itself, so the jobs it launched before are still its children):
+        waitpid reaps it and gives the real exit code, else it would stay a zombie that /proc calls alive and
+        the slot would never free (15 Oct 2026). Somebody else's process: watched by pid only."""
+        if self.returncode is not None:
+            return self.returncode
+        try:
+            pid, status = os.waitpid(self.pid, os.WNOHANG)
+        except ChildProcessError:
+            if not lamac.pid_alive(str(self.pid)):
+                self.returncode = 0 if self.is_finished(self.name) else -1
+            return self.returncode
+        if pid == self.pid:
+            self.returncode = os.waitstatus_to_exitcode(status)
         return self.returncode
 
 
