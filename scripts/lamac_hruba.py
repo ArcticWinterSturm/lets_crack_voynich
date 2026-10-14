@@ -44,14 +44,17 @@ def main() -> None:
     pages = [words[0][1:] for words in tagged]
     lines = [words[1:] for words in tagged]
     wheel = wp.Wheel(kolo.load_rings())
-    tables = wp.distinct(wheel, wp.MAX_PATH, True)
-    ordered = sorted(tables, key=lambda k: (tables[k].path2 is not None, str(tables[k])))
-    keys = ordered[args.shard::args.shards]
+    if not wp.TABLES_FILE.exists():
+        raise FileNotFoundError(f"{wp.TABLES_FILE}: run wheel_programs.py first (it writes the tables once; a shard must not build them all)")
+    n_tables = wp.count_lines()
+    mine = list(wp.read_tables(wp.TABLES_FILE, args.shard, args.shards))
+    tables = {key: prog for prog, key in mine}
+    keys = [key for _, key in mine]
     lang = Language(args.lang, "medieval")
     drop_cost = lamac.unigram_entropy(lang)
     glyph_lines = [[tuple(GLYPHS.findall(w)) for w in words] for words in lines]
     n_glyphs = sum(len(w) for row in glyph_lines for w in row)
-    print(f"ruka {args.hand}: {len(lines)} řádků na {len(set(pages))} stránkách, {n_glyphs} glyfů; tabulek celkem {len(tables)}, v tomhle střípku {len(keys)}; jazyk {args.lang}; {args.moves} tahů na program, otočení {args.state}")
+    print(f"ruka {args.hand}: {len(lines)} řádků na {len(set(pages))} stránkách, {n_glyphs} glyfů; tabulek celkem {n_tables}, v tomhle střípku {len(keys)}; jazyk {args.lang}; {args.moves} tahů na program, otočení {args.state}")
     sys.stdout.flush()
     records = json.loads(args.checkpoint.read_text()).get("records", []) if args.checkpoint and args.checkpoint.exists() else []
     done = {r["program"] for r in records}

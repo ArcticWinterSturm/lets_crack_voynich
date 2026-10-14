@@ -23,6 +23,7 @@ PYTHONPATH=../scripts python ../scripts/wheel_programs.py > wheel_programs_run.t
 from __future__ import annotations
 
 import sys
+import json
 import itertools
 from pathlib import Path
 from dataclasses import dataclass
@@ -213,12 +214,44 @@ def distinct(wheel: Wheel, max_path: int = MAX_PATH, second: bool = True, min_it
     return seen
 
 
+TABLES_FILE = Path("wheel_programs_tables.jsonl")
+
+
+def write_tables(wheel: Wheel, path: Path = TABLES_FILE) -> int:
+    """Every distinct table as one JSON line, single branches first: the shards of lamac_hruba.py read their share
+    of the lines instead of building all tables in memory."""
+    tables = distinct(wheel)
+    order = sorted(tables, key=lambda k: (tables[k].path2 is not None, str(tables[k])))
+    with path.open("w") as f:
+        for key in order:
+            prog = tables[key]
+            f.write(json.dumps({"program": str(prog), "start": prog.start, "path1": prog.path1, "emit1": prog.emit1, "path2": prog.path2, "emit2": prog.emit2, "table": key}, ensure_ascii=False) + "\n")
+    return len(order)
+
+
+def read_tables(path: Path = TABLES_FILE, shard: int = 0, shards: int = 1):
+    """(Program, key) for every `shards`-th line from `shard` on."""
+    with path.open() as f:
+        for i, line in enumerate(f):
+            if i % shards != shard:
+                continue
+            d = json.loads(line)
+            prog = Program(d["start"], tuple(d["path1"]), d["emit1"], tuple(d["path2"]) if d["path2"] is not None else None, d["emit2"])
+            yield prog, tuple(tuple(row) for row in d["table"])
+
+
+def count_lines(path: Path = TABLES_FILE) -> int:
+    with path.open() as f:
+        return sum(1 for _ in f)
+
+
 def main() -> None:
     wheel = Wheel(kolo.load_rings())
     total = sum(1 for _ in programs())
     print(f"programů do délky {MAX_PATH} + druhá cesta: {total}", flush=True)
-    tables = distinct(wheel)
-    print(f"různých tabulek (aspoň 8 položek s kusem, aspoň 4 různé kusy): {len(tables)}; jednoduchých cest: {len(distinct(wheel, second=False))}", flush=True)
+    n = write_tables(wheel)
+    print(f"různých tabulek (aspoň 8 položek s kusem, aspoň 4 různé kusy): {n}, zapsáno do {TABLES_FILE}; jednoduchých cest: {len(distinct(wheel, second=False))}", flush=True)
+    tables = dict((k, p) for p, k in read_tables())
     for key, prog in list(tables.items())[:40]:
         pieces = [p for p in key[0] if p]
         print(f"   {prog}: {len(pieces)} kusů, {len(set(pieces))} různých, např. {' '.join(sorted(set(pieces))[:8])}")
