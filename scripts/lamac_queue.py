@@ -62,6 +62,12 @@ Settle     a message keeps one receipt for its whole life (a re-take after the v
            record and acts only while the record still names this machine and the job's PID; otherwise another
            machine runs that message now, and the job is dropped here without touching the queue. The reaper
            acts only while the record still names the holder whose heartbeat it found gone.
+Metrics    every METRIC_EVERY seconds (the first one METRIC_EVERY after the start) the jobs alive at that
+           moment go to rfox_api's metrics as core-ten-minutes: `voynich_core_10min` with the tag host and
+           `voynich_core_10min_total` for the pool, each incremented by that count (RemoteFox 15 Oct 2026:
+           "každé jádro jednou za deset minut inc by 1"); nothing when no job runs. A failure is logged once an
+           hour and never stops the round; a token without METRICS_ALL is said once. The machine's beat carries
+           the time and the count of the last report (`metric_at`, `metric_cores`).
 Log        the last LOG_LINES lines of this runner's log go to `voynich/log/<host>` at most once a minute
            (`lamac_api.py logs <host>`); a job's traceback goes to the DLQ.
 
@@ -98,7 +104,10 @@ import lamac  # noqa: E402
 from lamac_api import Api  # noqa: E402
 from lamac_api import code_files  # noqa: E402
 from lamac_api import NICE_RANGE  # noqa: E402
+from lamac_api import METRIC_CORES  # noqa: E402
+from lamac_api import METRIC_EVERY  # noqa: E402
 from lamac_api import SKIPPED_TOPIC  # noqa: E402
+from lamac_api import METRIC_CORES_TOTAL  # noqa: E402
 
 POLL_SECONDS = 20
 REAP_EVERY = 300
@@ -112,6 +121,7 @@ STOPPED = 4
 DRAIN_SECONDS = 120
 LOG_LINES = 200
 LOG_EVERY = 60
+METRIC_FAILURE_EVERY = 3600
 LOG_TAIL: deque[str] = deque(maxlen=LOG_LINES)
 CODE_DIR = Path(__file__).resolve().parent
 SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py"}
@@ -257,6 +267,10 @@ class Runner:
     paused: bool = False
     log_sent_at: float = 0.0
     log_sent: str = ""
+    metric_due: float = field(default_factory=lambda: time.time() + METRIC_EVERY)
+    metric_failed_at: float = 0.0
+    metric_at: float | None = None
+    metric_cores: int | None = None
 
     def adopt_running(self) -> None:
         """Every job the store says this machine holds: alive, it is watched on; ended meanwhile (a child that
@@ -440,7 +454,8 @@ class Runner:
         round: that reading was half of the API's load.
         """
         self.settle_ended()
-        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0))
+        self.report_cores()
+        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0), self.metric_at, self.metric_cores)
         if not self.beating:
             self.heartbeats()
         if time.time() - self.swept_at >= self.reap_every:
@@ -452,6 +467,35 @@ class Runner:
         else:
             self.fill_slots()
         self.send_log()
+
+    def report_cores(self) -> None:
+        """
+        Once every METRIC_EVERY seconds: the jobs alive right now, as core-ten-minutes, into the host's metric and
+        the pool's. The ticks keep their cadence; ticks missed while the machine stood (a suspended notebook) are
+        skipped, not caught up, since its jobs stood too. Nothing is sent with no job running. A failure does not
+        reach the round: a token without METRICS_ALL is said once, anything else once an hour.
+        """
+        now = time.time()
+        if now < self.metric_due:
+            return
+        self.metric_due += METRIC_EVERY
+        if self.metric_due <= now:
+            self.metric_due = now + METRIC_EVERY
+
+        cores = sum(1 for r in self.running.values() if r.proc.poll() is None)
+        if not cores:
+            return
+        try:
+            self.api.increment_metric(METRIC_CORES, cores, {"host": self.api.host})
+            self.api.increment_metric(METRIC_CORES_TOTAL, cores)
+            self.metric_at, self.metric_cores = now, cores
+        except (OSError, ValueError) as error:
+            if isinstance(error, urllib.error.HTTPError) and error.code == 403:
+                self.note("metrics", "token lacks METRICS_ALL, see lamac_api_setup.py claims")
+                return
+            if now - self.metric_failed_at >= METRIC_FAILURE_EVERY:
+                self.metric_failed_at = now
+                log(f"metrics: reporting {cores} cores failed, next report in {METRIC_EVERY} s: {type(error).__name__}: {str(error)[:120]}")
 
     def send_log(self) -> None:
         """The tail of this runner's log into the store, at most once in LOG_EVERY seconds and only when it changed."""

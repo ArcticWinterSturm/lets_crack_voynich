@@ -2,6 +2,7 @@ import os
 import gzip
 import json
 import time
+import urllib.error
 from pathlib import Path
 from dataclasses import field
 from dataclasses import dataclass
@@ -35,6 +36,13 @@ class FakeApi:
     results: list[dict] = field(default_factory=list)
     prio: dict | None = None
     checkpoints: dict[str, dict] = field(default_factory=dict)
+    metric_calls: list[tuple] = field(default_factory=list)
+    metric_error: Exception | None = None
+
+    def increment_metric(self, name, value=1, tags=None):
+        if self.metric_error is not None:
+            raise self.metric_error
+        self.metric_calls.append((name, value, tags))
 
     def add(self, line: str) -> str:
         receipt = f"r{len(self.visible) + len(self.in_flight) + len(self.acked)}"
@@ -79,8 +87,8 @@ class FakeApi:
     def beat(self, job):
         self.kv[f"voynich/heartbeat/{job}"] = time.time()
 
-    def machine_beat(self, slots, running, available_mb, all_cores, state="running", nice=None):
-        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice}
+    def machine_beat(self, slots, running, available_mb, all_cores, state="running", nice=None, metric_at=None, metric_cores=None):
+        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores}
 
     def runner_setting(self, name):
         value = self.kv.get(f"voynich/{name}/{self.host}")
@@ -1332,3 +1340,131 @@ def test_out_of_range_orders_are_refused(data_dir, monkeypatch, command, value, 
     assert r.obey() is None
     assert api.kv["voynich/command_ack/here"]["text"] == answer
     assert calls == [] and r.slots == 2 and api.runner_setting(command) is None
+
+
+@pytest.fixture
+def clock(monkeypatch):
+    now = [1_000_000.0]
+    monkeypatch.setattr(queue.time, "time", lambda: now[0])
+    return now
+
+
+def test_core_time_is_reported_every_ten_minutes_by_the_running_jobs(data_dir, clock):
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.add("jadro: --unit syllable --lang ofr")
+    r, _ = runner(api, slots=2)
+    start = clock[0]
+    r.round()
+    clock[0] = start + queue.METRIC_EVERY - 1
+    r.round()
+    assert api.metric_calls == []
+
+    clock[0] = start + queue.METRIC_EVERY
+    r.round()
+    assert api.metric_calls == [("voynich_core_10min", 2, {"host": "here"}), ("voynich_core_10min_total", 2, None)]
+    beat = api.kv["voynich/machine/here"]
+    assert beat["metric_at"] == start + queue.METRIC_EVERY and beat["metric_cores"] == 2
+
+    clock[0] = start + queue.METRIC_EVERY + 300
+    r.round()
+    assert len(api.metric_calls) == 2
+    clock[0] = start + 2 * queue.METRIC_EVERY
+    r.round()
+    assert len(api.metric_calls) == 4
+
+
+def test_ticks_missed_while_the_machine_stood_are_not_caught_up(data_dir, clock):
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    r, _ = runner(api, slots=1)
+    r.round()
+    clock[0] += 5 * 3600
+    r.round()
+    r.round()
+    assert api.metric_calls == [("voynich_core_10min", 1, {"host": "here"}), ("voynich_core_10min_total", 1, None)]
+    assert r.metric_due == clock[0] + queue.METRIC_EVERY
+
+
+def test_no_core_time_is_sent_without_running_jobs(data_dir, clock):
+    api = FakeApi()
+    r, _ = runner(api)
+    r.paused = True
+    r.round()
+    clock[0] += queue.METRIC_EVERY
+    r.round()
+    assert api.metric_calls == [] and api.kv["voynich/machine/here"]["metric_at"] is None
+
+
+def test_a_failing_report_is_logged_once_an_hour_and_the_round_goes_on(data_dir, clock, monkeypatch):
+    lines = []
+    monkeypatch.setattr(queue, "log", lines.append)
+    api = FakeApi(metric_error=urllib.error.HTTPError("fake", 502, "Bad Gateway", None, None))
+    api.add("jadro: --unit letter --lang ofr")
+    r, _ = runner(api, slots=1)
+    r.round()
+    for _ in range(3):
+        clock[0] += queue.METRIC_EVERY
+        r.round()
+        assert api.kv["voynich/machine/here"]["time"] == clock[0]
+    failures = [line for line in lines if line.startswith("metrics:")]
+    assert len(failures) == 1 and "HTTPError" in failures[0]
+
+    clock[0] += queue.METRIC_FAILURE_EVERY
+    r.round()
+    assert len([line for line in lines if line.startswith("metrics:")]) == 2
+    assert api.kv["voynich/machine/here"]["metric_at"] is None
+
+
+def test_a_token_without_the_metrics_claim_is_said_once(data_dir, clock, monkeypatch):
+    lines = []
+    monkeypatch.setattr(queue, "log", lines.append)
+    api = FakeApi(metric_error=urllib.error.HTTPError("fake", 403, "Forbidden", None, None))
+    api.add("jadro: --unit letter --lang ofr")
+    r, _ = runner(api, slots=1)
+    r.round()
+    for _ in range(2):
+        clock[0] += queue.METRIC_FAILURE_EVERY
+        r.round()
+    assert [line for line in lines if line.startswith("metrics")] == ["metrics: token lacks METRICS_ALL, see lamac_api_setup.py claims"]
+
+
+class FakeMetricsApi:
+    def __init__(self, latest: dict, ticks: list[str]):
+        self.latest = latest
+        self.ticks = ticks
+        self.ranges = []
+
+    def kv_get(self, key):
+        return ["kamos1"] if key == "voynich/hosts" else None
+
+    def metric_values(self, name, since=None, tags=None, limit=1000):
+        self.ranges.append((name, since))
+        return [{"timestamp": since + i, "value": 1.0, "tags": {"host": host}} for i, host in enumerate(self.ticks)]
+
+    def metric_latest(self, name, tags=None):
+        key = (name, (tags or {}).get("host"))
+        return {"timestamp": 1.0, "value": self.latest[key], "tags": tags} if key in self.latest else None
+
+
+def test_metrics_cli_shows_core_time_per_host_and_the_pool(capsys):
+    api = FakeMetricsApi({("voynich_core_10min", "rpi5"): 120.0, ("voynich_core_10min", "kamos1"): 30.0, ("voynich_core_10min_total", None): 150.0}, ["rpi5", "rpi5", "kamos1", "rpi5"])
+    lamac_api.show_core_time(api)
+    assert capsys.readouterr().out.splitlines() == [
+        "core time: one core busy for 10 minutes = 1, core-hours = value / 6",
+        "host              core-10min  core-hours  ticks today",
+        "rpi5                     120        20.0            3",
+        "kamos1                    30         5.0            1",
+        "total                    150        25.0            4",
+    ]
+    assert len(api.ranges) == 1 and api.ranges[0][1] <= time.time()
+
+
+def test_metrics_cli_flags_a_pool_total_that_differs_from_the_hosts(capsys):
+    lamac_api.show_core_time(FakeMetricsApi({("voynich_core_10min", "vps"): 12.0, ("voynich_core_10min_total", None): 9.0}, []))
+    assert capsys.readouterr().out.splitlines()[-1] == "total                      9         1.5            0  (hosts sum 12)"
+
+
+def test_metrics_cli_without_any_report(capsys):
+    lamac_api.show_core_time(FakeMetricsApi({}, []))
+    assert capsys.readouterr().out.splitlines()[-1] == "no core time reported yet"

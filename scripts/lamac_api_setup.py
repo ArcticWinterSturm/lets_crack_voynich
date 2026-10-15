@@ -1,6 +1,6 @@
 """
-One-time setup of the breaker machines against rfox_api (api.rfox.eu): one API token per machine (claims QS_ALL
-and KV_ALL, created on the VPS through the local port with the admin token that lives there, so the admin token
+One-time setup of the breaker machines against rfox_api (api.rfox.eu): one API token per machine (claims QS_ALL,
+KV_ALL and METRICS_ALL, created on the VPS through the local port with the admin token that lives there, so the admin token
 never leaves the VPS), and the credentials file ~/.config/voynich/rfox_api.toml (mode 600, outside the synced
 tree) on the Pi, the VPS and the staging VPS. The notebook's token is kept in the Pi's file as `token_t14` until
 the notebook is back. Run by RemoteFox from the Pi (the assistant may not touch credentials):
@@ -10,6 +10,8 @@ python scripts/lamac_api_setup.py one --host shoggden --password <...>   (a mach
 python scripts/lamac_api_setup.py one --host kamos1   (any other name: prints the token and the bootstrap command)
 python scripts/lamac_api_setup.py create-tokens [--hosts shoggden]   (on the VPS: prints `host token` lines)
 python scripts/lamac_api_setup.py write-config --host rpi5 --token ... --password ... [--extra token_t14=...]
+python scripts/lamac_api_setup.py claims --add METRICS_ALL [--host rpi5 vps]   (adds claims to the existing tokens
+    `voynich-<host>` of every known host, through the VPS like create-tokens; idempotent, one line per token)
 
 A new machine joins without ssh (lamac_bootstrap.py): `one --host <name>` creates its token, adds the name to
 `voynich/hosts` in the store (the machines the overview and `command all` know beside HOSTS) and prints the line
@@ -60,6 +62,14 @@ def main() -> None:
             print(host, token)
     elif args.command == "write-config":
         write_config(args.host, args.token, args.password, dict(kv.split("=", 1) for kv in args.extra))
+    elif args.command == "claims":
+        from lamac_api import Api
+
+        hosts = args.host or known_hosts(Api.from_config())
+        print(run_on_vps("add-claims", "--add", *args.add, "--hosts", *hosts), end="")
+    elif args.command == "add-claims":
+        for line in add_claims(args.add, args.hosts, admin_token()):
+            print(line)
     elif args.command == "one":
         setup_one(args.host, args.password)
     elif args.command == "publish-bootstrap":
@@ -214,16 +224,21 @@ def setup_all(password: str) -> None:
 
 
 def tokens_from_vps(hosts: list[str]) -> dict[str, str]:
-    env = dict(os.environ, SSH_AUTH_SOCK="")
-    run = subprocess.run(["ssh", "-o", "BatchMode=yes", VPS, "python3", "-", "create-tokens", "--hosts", *hosts], input=Path(__file__).read_bytes(), capture_output=True, env=env)
-    if run.returncode != 0:
-        raise ValueError(f"create-tokens on the VPS failed:\n{run.stderr.decode(errors='replace')[-1500:]}")
-    out = run.stdout.decode()
+    out = run_on_vps("create-tokens", "--hosts", *hosts)
     tokens = dict(line.split() for line in out.splitlines() if line.strip())
     missing = [h for h in hosts if h not in tokens]
     if missing:
         raise ValueError(f"tokens missing for {missing}; output was:\n{out}")
     return tokens
+
+
+def run_on_vps(*args: str) -> str:
+    """This script run on the VPS (from stdin) with `args`, where the admin token lives; its stdout."""
+    env = dict(os.environ, SSH_AUTH_SOCK="")
+    run = subprocess.run(["ssh", "-o", "BatchMode=yes", VPS, "python3", "-", *args], input=Path(__file__).read_bytes(), capture_output=True, env=env)
+    if run.returncode != 0:
+        raise ValueError(f"{args[0]} on the VPS failed:\n{run.stderr.decode(errors='replace')[-1500:]}")
+    return run.stdout.decode()
 
 
 def write_config_on(host: str, token: str, password: str) -> None:
@@ -235,8 +250,7 @@ def write_config_on(host: str, token: str, password: str) -> None:
 
 def create_tokens(hosts: tuple[str, ...] | list[str]) -> dict[str, str]:
     """On the VPS: a token per host; a stale token of the same name is deleted first (its value cannot be read back)."""
-    claims = json.loads(Path(CLAIMS_FILE).read_text())
-    admin = next(t for t, v in claims.items() if "ADMIN" in v.get("claims", []))
+    admin = admin_token()
     existing = set(call("GET", "/auth/", token=admin).keys())
     tokens = {}
     for host in hosts:
@@ -244,9 +258,42 @@ def create_tokens(hosts: tuple[str, ...] | list[str]) -> dict[str, str]:
         if name in existing:
             call("DELETE", "/auth/", {"name": name}, token=admin)
             print(f"{name}: starý token smazán (hodnota se zpětně zjistit nedá), zakládám nový", file=sys.stderr)
-        answer = call("POST", "/auth/", {"name": name, "claims": ["QS_ALL", "KV_ALL"], "description": "runner lamače voynich"}, token=admin)
+        answer = call("POST", "/auth/", {"name": name, "claims": ["QS_ALL", "KV_ALL", "METRICS_ALL"], "description": "runner lamače voynich"}, token=admin)
         tokens[host] = answer if isinstance(answer, str) else answer["token"]
     return tokens
+
+
+def admin_token() -> str:
+    """On the VPS: the admin token from the API's claims file; it never leaves the VPS."""
+    claims = json.loads(Path(CLAIMS_FILE).read_text())
+    return next(t for t, v in claims.items() if "ADMIN" in v.get("claims", []))
+
+
+def add_claims(added: list[str], hosts: list[str], admin: str, transport=None) -> list[str]:
+    """
+    On the VPS: every runner token `voynich-<host>` gets the union of its claims and `added` (PATCH /auth/
+    with the admin token); a token that has them all already is left alone.
+
+    Returns:
+        One line per host: what changed, that nothing had to, or that the token does not exist.
+    """
+    send = transport or call
+    tokens = send("GET", "/auth/", token=admin)
+    lines = []
+    for host in hosts:
+        name = f"voynich-{host}"
+        if name not in tokens:
+            lines.append(f"{name}: no such token")
+            continue
+
+        have = sorted(tokens[name].get("claims", []))
+        wanted = sorted(set(have) | set(added))
+        if wanted == have:
+            lines.append(f"{name}: already {' '.join(have)}")
+            continue
+        send("PATCH", "/auth/", {"name": name, "claims": wanted}, token=admin)
+        lines.append(f"{name}: {' '.join(have)} -> {' '.join(wanted)}")
+    return lines
 
 
 def call(method: str, path: str, body: dict | None = None, token: str = "") -> dict:
@@ -282,6 +329,12 @@ def parse_args() -> argparse.Namespace:
     pd.add_argument("--version", required=True)
     pd.add_argument("--sha256", required=True)
     pd.add_argument("--size", type=int, required=True)
+    cl = sub.add_parser("claims", help="add claims to the runner tokens of the known hosts (through the VPS)")
+    cl.add_argument("--add", nargs="+", required=True, help="claims to add, e.g. METRICS_ALL")
+    cl.add_argument("--host", nargs="+", default=None, help="only these hosts; default HOSTS plus the ones registered in the store")
+    ac = sub.add_parser("add-claims", help="on the VPS: the part of `claims` that holds the admin token")
+    ac.add_argument("--add", nargs="+", required=True)
+    ac.add_argument("--hosts", nargs="+", required=True)
     w = sub.add_parser("write-config")
     w.add_argument("--host", required=True)
     w.add_argument("--token", required=True)
@@ -291,7 +344,7 @@ def parse_args() -> argparse.Namespace:
     a.add_argument("--password", required=True)
     args = p.parse_args()
     if args.command is None:
-        p.error("command needed: all, one, create-tokens, write-config, publish-bootstrap, data-bundle, publish-data")
+        p.error("command needed: all, one, create-tokens, claims, write-config, publish-bootstrap, data-bundle, publish-data")
     if args.command == "one" and not HOST_NAME.fullmatch(args.host):
         p.error(f"host {args.host!r}: lowercase letters, digits and dashes only")
     return args

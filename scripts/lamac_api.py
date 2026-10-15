@@ -74,6 +74,12 @@ Code   `lamac_api.py deploy` packs scripts/*.py into a tar.gz with a manifest {"
        Pi, where the bundle comes from) is not touched. Running jobs go on as children on the code they
        started with, so a fix of a measurement needs `pause` -> `deploy` -> `resume`. An older version still
        in the store is a rollback: `command all deploy <version>`.
+Metrics compute accounting in rfox_api's metrics (claim METRICS_ALL, `lamac_api_setup.py claims --add
+       METRICS_ALL`): every METRIC_EVERY seconds each runner increments `voynich_core_10min` (tag `host`) and
+       `voynich_core_10min_total` (no tag) by the jobs it runs at that moment, so one core busy for ten minutes
+       is 1 and core-hours are the value / 6. The server keeps a running total per tag set (an increment reads
+       the last value of the rows carrying its tags); an untagged increment would read the last row of any
+       host, so the pool total is a metric of its own. `lamac_api.py metrics` shows both.
 
 Run from anywhere; a quick check:
 python scripts/lamac_api.py stats
@@ -93,6 +99,7 @@ python scripts/lamac_api.py command all pause
 python scripts/lamac_api.py commands                   (pending orders and the last answers)
 python scripts/lamac_api.py deploy [--only rpi5,vps]   (the code of this tree to every runner)
 python scripts/lamac_api.py logs vps [--lines 50]
+python scripts/lamac_api.py metrics                    (core-ten-minutes and core-hours per host and for the pool)
 VOYNICH_API_TRACE=1 logs every request to stderr (method, path, status, bytes, milliseconds).
 """
 
@@ -111,6 +118,7 @@ import hashlib
 import tarfile
 import tomllib
 import argparse
+import datetime
 import threading
 import subprocess
 import http.client
@@ -118,8 +126,10 @@ import urllib.error
 import urllib.parse
 from pathlib import Path
 from dataclasses import field
+from collections import Counter
 from dataclasses import dataclass
 from lamac_api_setup import HOSTS
+from lamac_api_setup import known_hosts
 
 QUEUE = "voynich_lamac"
 DLQ = "voynich_lamac_dlq"
@@ -144,6 +154,10 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 PEEK_LIMIT = 5000
 ORPHAN_GRACE = 300
 TRACE = bool(os.environ.get("VOYNICH_API_TRACE"))
+METRIC_EVERY = 600
+METRIC_CORES = "voynich_core_10min"
+METRIC_CORES_TOTAL = "voynich_core_10min_total"
+TICKS_TODAY_LIMIT = 100_000
 
 
 def main() -> None:
@@ -219,6 +233,8 @@ def main() -> None:
                 print(f"{host:12} answered: {describe_order(acks[host])} at {acks[host].get('time', '?')}: {acks[host].get('text', '')}")
         if not pending and not acks:
             print("no orders pending, no answers kept")
+    elif args.command == "metrics":
+        show_core_time(api)
 
 
 def show_inflight_messages(api: Api, put_back: bool) -> None:
@@ -270,6 +286,34 @@ def show_waiting(api: Api, topic: str | None, lines: int) -> None:
         print(f"\n{family}: {len(msgs)}  (topic {', '.join(topics)})")
         for m in msgs[:lines]:
             print(f"   {m['receipt']}  {(m['content_str'] or '<binary or oversized>').strip()}")
+
+
+def show_core_time(api: Api) -> None:
+    """
+    The core-ten-minutes the runners reported, per host and for the pool, with core-hours and the ticks since
+    local midnight (one request for every host's ticks of the day). A pool total that differs from the sum of
+    the hosts says so: an increment of the total failed after the host's own went through (the server
+    serialises increments, one worker with a lock per metric, so the hosts do not race).
+    """
+    midnight = datetime.datetime.combine(datetime.date.today(), datetime.time()).timestamp()
+    ticks = Counter((point.get("tags") or {}).get("host") for point in api.metric_values(METRIC_CORES, since=midnight, limit=TICKS_TODAY_LIMIT))
+    per_hour = 3600 / METRIC_EVERY
+    print(f"core time: one core busy for {METRIC_EVERY // 60} minutes = 1, core-hours = value / {per_hour:g}")
+    print(f"{'host':16} {'core-10min':>11} {'core-hours':>11} {'ticks today':>12}")
+    hosts_sum = 0.0
+    for host in dict.fromkeys([*known_hosts(api), *sorted(h for h in ticks if h)]):
+        latest = api.metric_latest(METRIC_CORES, {"host": host})
+        if latest is None:
+            continue
+        hosts_sum += latest["value"]
+        print(f"{host:16} {latest['value']:11.0f} {latest['value'] / per_hour:11.1f} {ticks[host]:12}")
+
+    total = api.metric_latest(METRIC_CORES_TOTAL)
+    if total is None:
+        print("no core time reported yet" if not hosts_sum else "total: no data in the pool metric")
+        return
+    differs = f"  (hosts sum {hosts_sum:.0f})" if total["value"] != hosts_sum else ""
+    print(f"{'total':16} {total['value']:11.0f} {total['value'] / per_hour:11.1f} {sum(ticks.values()):12}{differs}")
 
 
 def describe_order(order: dict) -> str:
@@ -729,10 +773,11 @@ class Api:
         self.ack(receipt)
         return new
 
-    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running", nice: int | None = None) -> None:
+    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running", nice: int | None = None, metric_at: float | None = None, metric_cores: int | None = None) -> None:
         """Every runner, every round: the machine is alive, how many jobs it runs, how much memory it has,
-        whether it takes jobs ("running") or idles on an order ("paused") and its niceness."""
-        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice}, ttl=MACHINE_TTL)
+        whether it takes jobs ("running") or idles on an order ("paused"), its niceness, and when it last
+        reported core time and how many cores that was."""
+        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores}, ttl=MACHINE_TTL)
 
     def is_paused(self) -> bool:
         """The order `pause` stands for this machine; kept without a TTL so it survives a restart and a deploy."""
@@ -899,6 +944,34 @@ class Api:
     def command_acks(self) -> dict[str, dict]:
         return self.kv_values_by_name("voynich/command_ack/")
 
+    def increment_metric(self, name: str, value: float = 1, tags: dict[str, str] | None = None) -> None:
+        """The metric's running total for this tag set (the server reads its last value) raised by `value`."""
+        body = {"timestamp": time.time(), "value": value}
+        if tags:
+            body["tags"] = tags
+        self.call("POST", f"/metrics/{name}/increment", body)
+
+    def metric_latest(self, name: str, tags: dict[str, str] | None = None) -> dict | None:
+        """{"timestamp", "value", "tags"} of the newest point carrying the tags; None when there is none or no such metric."""
+        try:
+            return self.call("GET", f"/metrics/{name}/latest" + query(**tag_params(tags)))
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                return None
+            raise
+
+    def metric_values(self, name: str, since: float | None = None, tags: dict[str, str] | None = None, limit: int = 1000) -> list[dict]:
+        """[{"timestamp", "value", "tags"}] from `since` on, oldest first, at most `limit`; [] for no such metric."""
+        try:
+            return self.call("GET", f"/metrics/{name}" + query(**{"from": since, "limit": limit, **tag_params(tags)}))
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                return []
+            raise
+
+    def metrics(self) -> list[str]:
+        return self.call("GET", "/metrics/")
+
     def forget_job(self, job: str) -> None:
         """Written up and put aside: nothing of it stays in the store."""
         for key in (f"voynich/checkpoint/{job}", f"voynich/status/{job}", f"voynich/inflight/{job}", f"voynich/heartbeat/{job}"):
@@ -909,6 +982,11 @@ def query(**params: object) -> str:
     """`?a=1&b=x` of the parameters that are not None, "" when none is."""
     given = {key: value for key, value in params.items() if value is not None}
     return "?" + urllib.parse.urlencode(given) if given else ""
+
+
+def tag_params(tags: dict[str, str] | None) -> dict[str, str]:
+    """The metrics' tag filter as query parameters, `tag.<key>=<value>`."""
+    return {f"tag.{key}": value for key, value in (tags or {}).items()}
 
 
 def bytes_of_marker(value: object) -> object:
@@ -969,6 +1047,7 @@ def parse_args() -> argparse.Namespace:
     sub.add_parser("commands", help="pending orders and the last answers of the runners")
     d = sub.add_parser("deploy", help="pack scripts/*.py into the store and order every runner to install it and re-execute")
     d.add_argument("--only", default=None, help="comma-separated machine names; default every host of lamac_api_setup.HOSTS")
+    sub.add_parser("metrics", help="core-ten-minutes and core-hours the runners reported, per host and for the pool")
     lg = sub.add_parser("logs", help="the last lines of a runner's log, from the store")
     lg.add_argument("host")
     lg.add_argument("--lines", type=int, default=200)

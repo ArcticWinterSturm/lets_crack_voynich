@@ -227,3 +227,24 @@ def test_repo_copy_refuses_to_run(monkeypatch, tmp_path):
     monkeypatch.setattr(sys, "argv", ["-", "kamos1", "tok", "--tree", str(tmp_path)])
     with pytest.raises(ValueError, match="repo copy"):
         bootstrap.main()
+
+
+def test_add_claims_patches_only_the_tokens_missing_a_claim():
+    tokens = {"voynich-rpi5": {"claims": ["QS_ALL", "KV_ALL"]}, "voynich-vps": {"claims": ["KV_ALL", "METRICS_ALL", "QS_ALL"]}, "admin": {"claims": ["ADMIN"]}}
+    sent = []
+
+    def transport(method, path, body=None, token=""):
+        sent.append((method, path, body, token))
+        if method == "PATCH":
+            tokens[body["name"]]["claims"] = body["claims"]
+            return True
+        return tokens
+
+    lines = lamac_api_setup.add_claims(["METRICS_ALL"], ["rpi5", "vps", "nope"], "adm", transport)
+    assert lines == ["voynich-rpi5: KV_ALL QS_ALL -> KV_ALL METRICS_ALL QS_ALL", "voynich-vps: already KV_ALL METRICS_ALL QS_ALL", "voynich-nope: no such token"]
+    assert sent == [("GET", "/auth/", None, "adm"), ("PATCH", "/auth/", {"name": "voynich-rpi5", "claims": ["KV_ALL", "METRICS_ALL", "QS_ALL"]}, "adm")]
+
+    sent.clear()
+    again = lamac_api_setup.add_claims(["METRICS_ALL"], ["rpi5", "vps"], "adm", transport)
+    assert again == ["voynich-rpi5: already KV_ALL METRICS_ALL QS_ALL", "voynich-vps: already KV_ALL METRICS_ALL QS_ALL"]
+    assert [method for method, *_ in sent] == ["GET"]
