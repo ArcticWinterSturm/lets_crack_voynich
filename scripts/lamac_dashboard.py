@@ -60,6 +60,7 @@ def render_page(rows: list[Row], store_up: bool) -> str:
     generated = time.strftime("%Y-%m-%d %H:%M:%S")
     body = [
         header_html(rows, generated, store_up),
+        INTRO,
         machines_html(),
         core_time_html(),
         queue_html(rows),
@@ -71,7 +72,7 @@ def render_page(rows: list[Row], store_up: bool) -> str:
 
 
 def header_html(rows: list[Row], generated: str, store_up: bool) -> str:
-    """The summary line of the terminal header, the queue counts, the machines that fell out, the legend."""
+    """The summary line of the terminal header, the queue counts, the machines that fell out."""
     head = lamac_prehled.header_lines(rows)
     summary = head[0][10:].partition("   naděje:")[0]
     others = [line.strip() for line in head[1:] if line.startswith("   fronta:") or " vypadl: " in line]
@@ -80,7 +81,7 @@ def header_html(rows: list[Row], generated: str, store_up: bool) -> str:
         out.append(f'<p class="notice">{esc(STORE_DOWN)}</p>')
     out.append(f'<p class="summary">{esc(summary)}</p>')
     out += [f'<p class="{"warn" if "←" in line or "vypadl" in line else "line"}">{esc(line)}</p>' for line in others]
-    out.append(f'<p class="legend">naděje: {dots(0)} žádná · {dots(4)} velká · {dots(None)} neví</p></header>')
+    out.append("</header>")
     return "\n".join(out)
 
 
@@ -111,7 +112,7 @@ def machines_html() -> str:
     busy, slots, alive = lamac_prehled.pool_cores(view.machines)
     cells.append(f'<tr class="total"><td>celkem</td><td></td><td class="num">{busy}/{slots}</td><td colspan="3">počítá {busy} jader z {slots} na {alive} strojích</td></tr>')
     head = "<tr><th>stroj</th><th>stav</th><th>běží/sloty</th><th>volná paměť</th><th>nice</th><th>hlásí se</th></tr>"
-    return f'<section><h2>Stroje</h2><div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div></section>'
+    return f'<section><h2>Stroje</h2>{hint("machines")}<div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div></section>'
 
 
 def core_time_html() -> str:
@@ -133,7 +134,7 @@ def core_time_html() -> str:
         return ""
     pool = lamac_prehled.pool_core_time()
     if not per_host and pool is None:
-        return '<section><h2>Výpočetní čas</h2><p class="line">metriky zatím nic</p></section>'
+        return f'<section><h2>Výpočetní čas</h2>{hint("core_time")}<p class="line">metriky zatím nic</p></section>'
 
     head = "<tr><th>stroj</th><th>jádra teď</th><th>jádro-hodiny dnes</th><th>jádro-hodiny celkem</th></tr>"
     cells = [core_time_row(esc(host), busy_now(view.machines.get(host)), core.today, core.total) for host, core in per_host.items()]
@@ -146,7 +147,7 @@ def core_time_html() -> str:
     colours = {host: series_slot(host) for host in per_host}
     chart = cores_chart_svg({host: lamac_metrics.hourly_cores(core.ticks, hours) for host, core in per_host.items()}, hours, colours)
     legend = "".join(f'<span class="key"><span class="swatch s{colours[host]}"></span>{esc(host)}</span>' for host in per_host)
-    return f'<section><h2>Výpočetní čas</h2>{table}<h3>posledních 24 hodin <span class="sub">průměr počítajících jader za hodinu, běžící hodina světleji</span></h3><div class="scroll">{chart}</div><p class="legend">{legend}</p></section>'
+    return f'<section><h2>Výpočetní čas</h2>{hint("core_time")}{table}<h3>posledních 24 hodin <span class="sub">průměr počítajících jader za hodinu, běžící hodina světleji</span></h3><div class="scroll">{chart}</div><p class="legend">{legend}</p></section>'
 
 
 def core_time_row(host: str, busy: str, today: float, total: float, note: str = "", row_class: str = "") -> str:
@@ -231,10 +232,11 @@ def jobs_html(rows: list[Row]) -> str:
     """Under every machine what runs there right now, as lamac_prehled.job_blocks lists it."""
     dead = lamac_prehled.dead_hosts(rows)
     alive = [r for r in rows if r.host not in dead and r.order in (0, 1)]
+    opening = f"<section><h2>Běží</h2>{hint('jobs')}{legend_html()}"
     if not alive:
-        return '<section><h2>Běží</h2><p class="line">nic neběží</p></section>'
+        return f'{opening}<p class="line">nic neběží</p></section>'
 
-    out = ["<section><h2>Běží</h2>"]
+    out = [opening]
     for host in dict.fromkeys(r.host for r in alive):
         title = lamac_prehled.host_header(alive, host).removeprefix(f"── {host} ──").strip()
         out.append(f'<h3>{esc(host)} <span class="sub">{esc(title)}</span></h3><div class="scroll"><table class="jobs">')
@@ -273,7 +275,7 @@ def queue_html(rows: list[Row]) -> str:
     lines = [line.strip("─ ") for line in lamac_prehled.waiting_lines(rows)]
     if not lines:
         return ""
-    return '<section class="queue">' + "".join(f'<p class="line">{esc(line)}</p>' for line in lines) + "</section>"
+    return f'<section class="queue"><h2>Fronta</h2>{hint("queue")}' + "".join(f'<p class="line">{esc(line)}</p>' for line in lines) + "</section>"
 
 
 def results_html(rows: list[Row]) -> str:
@@ -291,11 +293,11 @@ def results_html(rows: list[Row]) -> str:
         if r.name.startswith("sito_plant_")
     ]
     sections = [
-        result_section("hrubá síla přes programy kola", lamac_prehled.BRUTE_SENTENCE, brute or ["   zatím nic"]),
-        result_section("síto programů kola", lamac_prehled.SIEVE_SENTENCE, sieve + plants),
+        result_section("hrubá síla přes programy kola", "brute", lamac_prehled.BRUTE_SENTENCE, brute or ["   zatím nic"]),
+        result_section("síto programů kola", "sieve", lamac_prehled.SIEVE_SENTENCE, sieve + plants),
     ]
     if pieces:
-        sections.append(result_section("teorie a jádra po kusech", lamac_prehled.PIECES_SENTENCE, ["   " + line for line in pieces]))
+        sections.append(result_section("teorie a jádra po kusech", "pieces", lamac_prehled.PIECES_SENTENCE, ["   " + line for line in pieces]))
     return "\n".join(sections)
 
 
@@ -304,9 +306,9 @@ def indent_brute_part(part: str) -> str:
     return part if part.startswith("   ") and not part.startswith("    ") else "      " + part.strip()
 
 
-def result_section(title: str, sentence: str, lines: list[str]) -> str:
+def result_section(title: str, section: str, sentence: str, lines: list[str]) -> str:
     body = "".join(text_line(line) for line in lines if line.strip())
-    return f'<section class="results"><h2>{esc(title)}</h2><p class="sentence">{esc(sentence)}</p>{body}</section>'
+    return f'<section class="results"><h2>{esc(title)}</h2>{hint(section)}<p class="sentence">{esc(sentence)}</p>{body}</section>'
 
 
 def finished_html(rows: list[Row]) -> str:
@@ -315,7 +317,7 @@ def finished_html(rows: list[Row]) -> str:
     if not lines:
         return ""
     title = lines[0].strip("─ ")
-    return f'<section class="finished"><h2>{esc(title)}</h2>' + "".join(text_line(line) for line in lines[1:]) + "</section>"
+    return f'<section class="finished"><h2>{esc(title)}</h2>{hint("finished")}' + "".join(text_line(line) for line in lines[1:]) + "</section>"
 
 
 def text_line(line: str) -> str:
@@ -351,6 +353,22 @@ def dots(level: int | None, sentence: str = "") -> str:
     return f'<span class="dots" title="{esc(title)}">{inner}</span>'
 
 
+def hint(section: str) -> str:
+    return f'<p class="hint">{HINTS[section]}</p>'
+
+
+def legend_html() -> str:
+    """The bar and the hope dots explained once, above the first running job."""
+    return (
+        '<div class="legendbox">'
+        f"<p>{bar_div(60)} pruh = kolik má hotovo tahle úloha, ne celý výpočet</p>"
+        '<p>naděje = jak slibně úloha vypadá právě teď: '
+        f'<span class="item">{dots(0)} nic</span> <span class="item">{dots(2)} trochu</span> '
+        f'<span class="item">{dots(4)} hodně</span> <span class="item">{dots(None)} zatím se neví</span></p>'
+        "</div>"
+    )
+
+
 def esc(value: object) -> str:
     return html.escape(str(value))
 
@@ -360,6 +378,25 @@ def write_atomically(path: Path, text: str) -> None:
     tmp.write_text(text, encoding="utf-8")
     tmp.replace(path)
 
+
+SITE = "http://kitakitsune.org/sync/tmp/voynich"
+
+INTRO = f"""<section class="intro"><h2>Co se tu počítá</h2>
+<p>Voynichův rukopis je kniha z 15. století psaná písmem, které dodnes nikdo nepřečetl. RemoteFox má hypotézu, že kolo nakreslené na listu f57v je šifrovací pomůcka: písmeno textu se najde na jednom z kruhů kola a do knihy se zapíše to, co stojí vedle něj. Nevíme, jak přesně se kolem šifrovalo, a tak tyhle stroje hrubou silou zkoušejí statisíce možných postupů.</p>
+<p>Úlohy jsou tří druhů. <b>Síto</b> jde dopředu: zašifruje známý starofrancouzský text jedním postupem kola a změří, jestli se výsledek chová jako rukopis. <b>Lamač kola</b> jde pozpátku: vezme rukopis a hledá klíč, pod kterým se čte jako jazyk; <b>jádra</b> zkoušejí, jestli jádro slova není jedno písmeno nebo slabika. Každé číslo se porovnává s <b>nulou</b> (tentýž postup na kole s přeházenými texty) a platí jen tam, kde prošla <b>kontrola</b> (známý text zašifrovaný známým klíčem, který lamač musí najít zpátky).</p>
+<p class="links">Víc: <a href="{SITE}/site/d/remotefox/remotefox_bruteforcer.html">Lamač: co měří a co vyšlo</a> · <a href="{SITE}/site/d/remotefox/lamac_design.html">Lamač: jak běží</a> · <a href="{SITE}/index.html">celý projekt</a></p>
+</section>"""
+
+HINTS = {
+    "machines": "Každý řádek je jeden půjčený stroj. „běží/sloty“ = kolik úloh teď počítá z kolika, které smí vzít (jedna úloha = jedno jádro); „hlásí se“ = kdy stroj naposledy poslal znamení, že žije. Šedý řádek = stroj se teď neozývá.",
+    "core_time": "Kolik práce stroje odvedly. Jádro-hodina = jedno jádro počítalo hodinu. Graf ukazuje po hodinách, kolik jader v průměru počítalo; barva = stroj, po najetí myší se ukáže rozpis.",
+    "queue": "Úlohy čekají ve společné frontě a první volné jádro na kterémkoli stroji si vezme další; kolik čeká, je nahoře v řádku „fronta“. Tady jsou rozdělané úlohy, které teď žádný stroj nepočítá: dopočítají se z uloženého stavu (checkpointu).",
+    "jobs": "Pod každým strojem úlohy, které právě počítá: co dělá, jak daleko je, jak dlouho běží a kolik zbývá. Síto je rozdělené na střípky, každý je balík programů kola na zhruba hodinu.",
+    "brute": "Lamač kola pro každý program kola hledá klíč, pod kterým se rukopis čte nejvíc jako jazyk. Měří se v bitech na znak: méně bitů = podobnější jazyku. Zisk = o kolik bitů je kolo lepší než nula; počítá se jen kladný zisk a jen s prošlou kontrolou.",
+    "sieve": "Program kola je jedno pravidlo: na kterém kruhu písmeno hledat, kam se posunout a co opsat. Síto jím zašifruje francouzský text a spočítá, kolik z 36 statistik padne do rozpětí rukopisu a kolik vyjde jeho slov; řez = kde se kolo dělí mezi kruhy. „nad nulou“ = kolik programů dopadlo líp než tentýž program na přeházeném kole.",
+    "pieces": "Teorie = jedno konkrétní čtení stránky s kolem podle RemoteFox; jádra = jádro slova jako písmeno nebo slabika. Běh je rozřezaný na kusy (fáze × seed, seed = jiný náhodný start), z každé fáze platí nejlepší seed a pod tím je složený verdikt: nejdřív musí projít kontrola, teprve pak se počítá rukopis.",
+    "finished": "Úlohy, které doběhly a čekají, až je RemoteFox projde a zapíše do projektu; pak z přehledu zmizí.",
+}
 
 PAGE = """<!doctype html>
 <html lang="cs">
@@ -400,6 +437,11 @@ p { margin: 3px 0; }
 .when, .legend, .job, .sentence { color: var(--muted); }
 .job { font-size: .8em; font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; }
 .sentence { font-style: italic; margin-bottom: 8px; }
+.hint { color: var(--muted); font-size: .9em; margin: 0 0 8px; max-width: 80ch; }
+.intro p { margin: 4px 0 8px; max-width: 80ch; }
+.intro a, .links a { color: var(--accent); }
+.legendbox { border: 1px dashed var(--line); border-radius: 6px; padding: 6px 10px; margin: 0 0 10px; font-size: .9em; color: var(--muted); }
+.legendbox .item { white-space: nowrap; margin-right: 10px; }
 .summary { font-weight: 600; }
 .notice { background: var(--warn); color: #fff; padding: 6px 10px; border-radius: 6px; font-weight: 600; }
 .warn { color: var(--warn); }

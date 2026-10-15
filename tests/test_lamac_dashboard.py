@@ -87,3 +87,32 @@ def test_text_line_draws_bars_and_balls():
     assert 'style="width:50.0%"' in line
     assert '<span class="job">(sito_0of4_ofr_c23)</span>' in line
     assert 'class="line d2"' in line
+
+
+def test_intro_explains_the_page_and_links_out(page):
+    intro = page[page.index('<section class="intro">') :]
+    intro = intro[: intro.index("</section>")]
+    assert "<h2>Co se tu počítá</h2>" in intro and "f57v" in intro
+    assert "site/d/remotefox/remotefox_bruteforcer.html" in intro
+    assert "site/d/remotefox/lamac_design.html" in intro
+    assert "voynich/index.html" in intro
+    assert page.index("</header>") < page.index('<section class="intro">') < page.index("<h2>Stroje</h2>")
+
+
+def test_every_section_has_its_hint_right_under_the_heading(page):
+    headings = re.findall(r"<h2>([^<]*)</h2>(<p class=\"hint\">)?", page)
+    unhinted = [title for title, hinted in headings if not hinted and title != "Co se tu počítá"]
+    assert unhinted == []
+    for title in ("hrubá síla přes programy kola", "síto programů kola", "hotovo, čeká na zápis: 1"):
+        assert f'<h2>{title}</h2><p class="hint">' in page
+
+
+def test_bar_and_dots_legend_appears_once(page):
+    assert page.count('class="legendbox"') == 1
+    assert page.index('class="legendbox"') < page.index('<table class="jobs">')
+    assert "zatím se neví" in page
+
+
+def test_hints_do_not_break_escaping(page):
+    assert "teorie_&lt;b&gt;x&lt;/b&gt;_ofr" in page
+    assert "<b>x</b>" not in page
