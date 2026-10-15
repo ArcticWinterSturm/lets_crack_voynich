@@ -159,16 +159,44 @@ def test_sieve_null_that_failed_or_found_no_word_is_not_ranked():
 def test_host_header_counts_families_and_waiting_line_groups(monkeypatch):
     rows = [Row("sito_1of120_ofr_c23", host="t14", order=0), Row("sito_2of120_ofr_c23", host="t14", order=0), Row("teorie_o2_v1_page_ofr", host="t14", order=0), Row("jadro_letter_me", host="t14", order=3), Row("hruba_0of4_latin", host="rfoxstaging", order=3)]
     assert prehled.host_header(rows, "t14") == "── t14 ──  běží 3: síto 2, teorie 1"
-    monkeypatch.setattr(prehled, "queue_waiting", lambda: 190)
-    assert prehled.waiting_lines(rows) == ["── fronta: čeká 190 úloh ──", "── rozdělané checkpointy bez běžícího stroje: hrubá síla 1, jádra 1 ──"]
-    assert prehled.waiting_lines(rows[:3]) == ["── fronta: čeká 190 úloh ──"]
-    monkeypatch.setattr(prehled, "queue_waiting", lambda: None)
+    view(monkeypatch, ["hruba: --shard 0 --shards 4 --lang latin", "jadro: --unit letter --lang me"])
+    assert prehled.waiting_lines(rows) == ["── fronta: čeká 2 úloh: hrubá síla 1, jádra 1 ──", "── rozdělané checkpointy bez běžícího stroje: hrubá síla 1, jádra 1 ──"]
+    assert prehled.waiting_lines(rows[:3]) == ["── fronta: čeká 2 úloh: hrubá síla 1, jádra 1 ──"]
+    monkeypatch.setattr(prehled, "store", lambda: None)
     assert prehled.waiting_lines(rows) == ["── rozdělané checkpointy bez běžícího stroje: hrubá síla 1, jádra 1 ──"]
     assert prehled.waiting_lines([]) == []
 
 
+def view(monkeypatch, lines: list[str], topics: list[str] | None = None, in_flight: list[dict] = (), inflight: dict | None = None) -> prehled.StoreView:
+    """The store as the overview reads it: `lines` waiting in the queue (all of them peeked)."""
+    topics = topics or [lamac_api.topic_of(line) for line in lines]
+    waiting = [{"receipt": f"r{i}", "topic": t, "content_str": line} for i, (line, t) in enumerate(zip(lines, topics))]
+    v = prehled.StoreView(None, {"ceka": len(lines), "bezi": len(in_flight), "vysledky": 0, "dlq": 0, "topics": {}}, {}, {}, inflight or {}, {}, waiting, list(in_flight))
+    monkeypatch.setattr(prehled, "store", lambda: v)
+    return v
+
+
+def test_queue_line_is_exact_by_family_and_names_checkpoints_without_a_message(monkeypatch):
+    rows = [Row("hruba_0of4_latin", host="?", order=3), Row("hruba_1of4_latin", host="?", order=3), Row("teorie_o2_v13_page_s6_ofr", host="?", order=3)]
+    lines = ["hruba: --shard 0 --shards 4 --lang latin", "teorie: --open 2 --out 13 --state page --sample 6 --lang ofr", "teorie: --open 2 --out 13 --state page --sample 6 --lang latin", "sito: --shard 3 --shards 120 --lang ofr --cuts 23"]
+    view(monkeypatch, lines, ["hruba", "pomalu", "skipped", "sito"])
+    assert prehled.waiting_lines(rows) == [
+        "── fronta: čeká 4 úloh: teorie 2, hrubá síla 1, síto 1 · z toho odložených (skip) 1 ──",
+        "── rozdělané checkpointy bez běžícího stroje: hrubá síla 2, teorie 1 ──",
+        "── checkpointy bez zprávy ve frontě: hrubá síla 1 ──",
+    ]
+    view(monkeypatch, [])
+    assert prehled.waiting_lines([]) == ["── fronta: čeká 0 úloh ──"]
+
+
+def test_a_message_in_flight_without_a_record_is_counted(monkeypatch):
+    in_flight = [{"receipt": "a", "topic": "cpu", "age_s": 4000.0, "timeout_s": 0}, {"receipt": "b", "topic": "cpu", "age_s": 4000.0, "timeout_s": 0}, {"receipt": "c", "topic": "cpu", "age_s": 5.0, "timeout_s": 0}]
+    view(monkeypatch, [], in_flight=in_flight, inflight={"jadro_letter_ofr": {"receipt": "a", "host": "vps", "pid": 1}})
+    assert prehled.waiting_lines([])[-1] == "── v letu bez záznamu: 1 (vrátit: lamac_api.py in-flight --put-back) ──"
+
+
 def test_job_lines_put_shards_under_their_machine_and_leave_finished_out(monkeypatch):
-    monkeypatch.setattr(prehled, "queue_waiting", lambda: 0)
+    view(monkeypatch, [])
     shard = Row("sito_5of120_ofr_c23", host="vps", order=0, phase_text="sito 100/932 · k2 above sign", pct=11.0, elapsed=5.0, left=40.0)
     done = Row("jadro_letter_ofr", host="rpi5", order=2, verdict="KONTROLA prošla: x  VOYNICH: tahle šifra to není")
     lines = prehled.job_lines([shard, done], 230)
@@ -178,7 +206,8 @@ def test_job_lines_put_shards_under_their_machine_and_leave_finished_out(monkeyp
 
 
 def offline(monkeypatch):
-    monkeypatch.setattr(prehled, "queue_counts", lambda: {"ceka": 5, "bezi": 1, "vysledky": 0, "dlq": 0})
+    v = view(monkeypatch, ["jadro: --unit letter --lang me"] * 5)
+    v.counts["bezi"] = 1
     monkeypatch.setattr(prehled, "machine_lines", list)
     monkeypatch.setattr(prehled, "put_aside_shards", list)
 
@@ -193,7 +222,7 @@ def test_finished_section_closes_both_layouts(monkeypatch):
     for lines in (prehled.overview_lines(rows, 200), prehled.column_lines(rows, 200, 200), prehled.column_lines(rows, 200, 10)):
         assert lines[0].split("  ", 1)[1].startswith("běží 1 · hotových, čeká na zápis 1 · ztichlo 0")
         assert lines[1].startswith("   fronta: čeká 5 · v letu 1 · výsledků k vyzvednutí 0 · DLQ 0")
-        order = [next(i for i, line in enumerate(lines) if line.startswith(head)) for head in ("── rpi5 ──", "── fronta: čeká 5 úloh ──", "── rozdělané checkpointy bez běžícího stroje: hrubá síla 1 ──", "── hrubá síla přes programy kola ──", "── síto programů kola ──", "── hotovo, čeká na zápis: 1 ──")]
+        order = [next(i for i, line in enumerate(lines) if line.startswith(head)) for head in ("── rpi5 ──", "── fronta: čeká 5 úloh: jádra 5 ──", "── rozdělané checkpointy bez běžícího stroje: hrubá síla 1 ──", "── hrubá síla přes programy kola ──", "── síto programů kola ──", "── hotovo, čeká na zápis: 1 ──")]
         assert order == sorted(order)
         assert "jádro slova → písmeno" in lines[-1] and lines[-2] == "── hotovo, čeká na zápis: 1 ──"
 
@@ -350,3 +379,51 @@ def test_put_aside_with_nothing_anywhere_deletes_nothing(tmp_path, monkeypatch, 
     assert api.forgotten == []
     assert (tmp_path / "lamac_status" / "sito_0of4_ofr_c23.txt").exists()
     assert "nothing deleted" in capsys.readouterr().out
+
+
+def test_checkpoints_due_come_one_by_one_and_many_in_one_read(tmp_path, monkeypatch):
+    import gzip
+    import time
+
+    monkeypatch.setattr(prehled, "CHECKPOINT_CACHE", tmp_path)
+
+    class Store:
+        def __init__(self, jobs):
+            self.blobs = {job: gzip.compress(json.dumps({"records": [job]}).encode()) for job in jobs}
+            self.asked = []
+
+        def checkpoint_jobs(self):
+            return list(self.blobs)
+
+        def kv_get_bytes(self, key):
+            self.asked.append(key)
+            return self.blobs.get(key.rsplit("/", 1)[1])
+
+        def checkpoint_blobs(self):
+            self.asked.append("all")
+            return dict(self.blobs)
+
+    few = Store([f"hruba_{i}of4_latin" for i in range(2)])
+    assert prehled.remote_checkpoints(few, set(), {})["hruba_1of4_latin"] == {"records": ["hruba_1of4_latin"]}
+    assert few.asked == ["voynich/checkpoint/hruba_0of4_latin", "voynich/checkpoint/hruba_1of4_latin"]
+    few.asked.clear()
+    prehled.remote_checkpoints(few, set(), {job: time.time() + 60 for job in few.blobs})
+    assert few.asked == [], "a copy younger than CACHE_SECONDS is not fetched again"
+
+    import os
+
+    stale = time.time() - prehled.STATUSLESS_SECONDS - 1
+    for job in few.blobs:
+        os.utime(prehled.cache_path(job), (stale, stale))
+    few.blobs["hruba_0of4_latin"] = gzip.compress(json.dumps({"records": [], "finished": True}).encode())
+    assert prehled.remote_checkpoints(few, set(), {})["hruba_0of4_latin"]["finished"] is True
+    assert len(few.asked) == 2, "unfinished copies without a status are fetched again after STATUSLESS_SECONDS"
+    few.asked.clear()
+    for job in few.blobs:
+        os.utime(prehled.cache_path(job), (stale, stale))
+    prehled.remote_checkpoints(few, set(), {})
+    assert few.asked == ["voynich/checkpoint/hruba_1of4_latin"], "a finished copy is not fetched again"
+
+    many = Store([f"hruba_{i}of8_latin" for i in range(8)])
+    states = prehled.remote_checkpoints(many, {"hruba_7of8_latin"}, {})
+    assert many.asked == ["all"] and len(states) == 7

@@ -71,6 +71,8 @@ python scripts/lamac_api.py stats
 python scripts/lamac_api.py add "teorie: --open 2 --out 13 --state pageline --lang ofr --sample 6 --moves 300000"
 python scripts/lamac_api.py add --file jobs.txt
 python scripts/lamac_api.py list-inflight
+python scripts/lamac_api.py in-flight [--put-back]   (the queue's messages in flight; --put-back returns those no record names)
+python scripts/lamac_api.py peek [--topic hruba]     (the waiting messages by family, without taking them)
 python scripts/lamac_api.py dlq            (what died on a traceback)
 python scripts/lamac_api.py dlq-retry <receipt>
 python scripts/lamac_api.py results          (finished jobs waiting to be collected and written up)
@@ -82,6 +84,7 @@ python scripts/lamac_api.py command all pause
 python scripts/lamac_api.py commands                   (pending orders and the last answers)
 python scripts/lamac_api.py deploy [--only rpi5,vps]   (the code of this tree to every runner)
 python scripts/lamac_api.py logs vps [--lines 50]
+VOYNICH_API_TRACE=1 logs every request to stderr (method, path, status, bytes, milliseconds).
 """
 
 from __future__ import annotations
@@ -128,12 +131,16 @@ CODE_TTL = 30 * 86400
 LOG_TTL = 86400
 DEPLOY_WAIT = 180
 SCRIPTS_DIR = Path(__file__).resolve().parent
+PEEK_LIMIT = 5000
+ORPHAN_GRACE = 300
+TRACE = bool(os.environ.get("VOYNICH_API_TRACE"))
 
 
 def main() -> None:
     args = parse_args()
     api = Api.from_config()
     if args.command == "stats":
+        print(f"rfox_api {api.version()}")
         print(json.dumps(api.stats(), ensure_ascii=False))
     elif args.command == "add":
         lines = [line.strip() for line in Path(args.file).read_text().splitlines()] if args.file else [args.line]
@@ -142,9 +149,14 @@ def main() -> None:
         for line, receipt in zip(lines, receipts):
             print(f"{receipt}  {line}")
     elif args.command == "list-inflight":
+        beats = api.heartbeats()
         for job, info in sorted(api.inflight().items()):
-            beat = api.heartbeat(job)
+            beat = beats.get(job)
             print(f"{job:40} {info.get('host', '?'):12} since {info.get('started', '?')}  heartbeat {str(round((time.time() - beat) / 60)) + ' min ago' if beat else 'none'}")
+    elif args.command == "in-flight":
+        show_inflight_messages(api, args.put_back)
+    elif args.command == "peek":
+        show_waiting(api, args.topic, args.lines)
     elif args.command == "create-queue":
         print(api.create_queue())
     elif args.command == "dlq":
@@ -197,6 +209,57 @@ def main() -> None:
                 print(f"{host:12} answered: {describe_order(acks[host])} at {acks[host].get('time', '?')}: {acks[host].get('text', '')}")
         if not pending and not acks:
             print("no orders pending, no answers kept")
+
+
+def show_inflight_messages(api: Api, put_back: bool) -> None:
+    """
+    Every message the queue holds in flight, with its age and the job whose in-flight record names its receipt.
+    A message no record names and taken more than ORPHAN_GRACE seconds ago is an orphan: no runner will settle
+    it, and it would come back only after its visibility timeout; `put_back` returns the orphans now.
+    """
+    owners = {info["receipt"]: (job, info) for job, info in api.inflight().items()}
+    messages = api.inflight_messages()
+    print(f"{len(messages)} messages in flight")
+    orphans = []
+    for msg in messages:
+        timeout = f"timeout {msg['timeout_s'] / 3600:.0f} h" if msg["timeout_s"] else "no timeout"
+        head = f"{msg['receipt']}  {msg['topic']:8} {msg['age_s'] / 60:6.0f} min  {timeout:12}"
+        if msg["receipt"] in owners:
+            job, info = owners[msg["receipt"]]
+            print(f"{head}  {job} @{info.get('host', '?')} PID {info.get('pid', '?')}")
+            continue
+
+        if msg["age_s"] < ORPHAN_GRACE:
+            print(f"{head}  no record yet (just taken)")
+            continue
+        orphans.append(msg["receipt"])
+        print(f"{head}  NO RECORD")
+
+    if not put_back:
+        if orphans:
+            print(f"{len(orphans)} without a record; `in-flight --put-back` returns them into the queue")
+        return
+    for receipt in orphans:
+        print(f"{receipt}: " + ("put back" if api.put_back(receipt) else "already settled"))
+
+
+def show_waiting(api: Api, topic: str | None, lines: int) -> None:
+    """The waiting messages (not taken, so nothing changes), grouped by family (the job name up to its first `_`)
+    with their count and first lines."""
+    from lamac_queue import job_name
+
+    by_family: dict[str, list[dict]] = {}
+    messages = api.peek(PEEK_LIMIT, topic)
+    for msg in messages:
+        line = (msg["content_str"] or "").strip()
+        family = job_name(shlex.split(line)).split("_")[0] if line else "?"
+        by_family.setdefault(family, []).append(msg)
+    print(f"{len(messages)} messages waiting" + (f" under the topic {topic}" if topic else ""))
+    for family, msgs in sorted(by_family.items(), key=lambda item: (-len(item[1]), item[0])):
+        topics = sorted({m["topic"] for m in msgs})
+        print(f"\n{family}: {len(msgs)}  (topic {', '.join(topics)})")
+        for m in msgs[:lines]:
+            print(f"   {m['receipt']}  {(m['content_str'] or '<binary or oversized>').strip()}")
 
 
 def describe_order(order: dict) -> str:
@@ -414,6 +477,7 @@ class Api:
         base = urllib.parse.urlsplit(self.url)
         for attempt in (1, 2):
             connection = self.connection(base)
+            began = time.time()
             try:
                 connection.request(method, base.path + path, body=body, headers=headers)
                 response = connection.getresponse()
@@ -423,6 +487,8 @@ class Api:
                 if attempt == 2 or method == "POST":
                     raise
                 continue
+            if TRACE:
+                print(f"api {method} {path} {response.status} {len(data)} B {1000 * (time.time() - began):.0f} ms", file=sys.stderr, flush=True)
             if response.status >= 400:
                 raise urllib.error.HTTPError(self.url + path, response.status, response.reason, response.headers, None)
             return data
@@ -443,13 +509,29 @@ class Api:
                 made.append(self.call("POST", "/queue/sqs/", {"name": name, "default_timeout": 0}))
         return made or {"existed": [QUEUE, DLQ]}
 
+    def version(self) -> str:
+        """The rfox_api version installed on the server, e.g. "0.6.19"."""
+        return self.call("GET", "/version")
+
     def stats(self) -> dict:
+        """{"visible", "in_flight", "empty", "topics": {topic: {"visible", "in_flight"}}}; a topic without messages is absent."""
         return self.call("GET", f"/queue/sqs/{QUEUE}/stats")
 
-    def queue_counts(self) -> dict[str, int]:
-        """{"ceka", "bezi", "vysledky", "dlq"}: what waits, what runs, what is finished and unread, what died."""
-        q = self.call("GET", f"/queue/sqs/{QUEUE}/stats")
-        return {"ceka": q["visible"], "bezi": q["in_flight"], "vysledky": self.call("GET", f"/queue/sqs/{RESULTS}/stats")["visible"], "dlq": self.call("GET", f"/queue/sqs/{DLQ}/stats")["visible"]}
+    def queue_counts(self) -> dict:
+        """{"ceka", "bezi", "vysledky", "dlq", "topics"}: what waits, what runs, what is finished and unread, what
+        died, and the job queue's {topic: {"visible", "in_flight"}}."""
+        q = self.stats()
+        return {"ceka": q["visible"], "bezi": q["in_flight"], "vysledky": self.call("GET", f"/queue/sqs/{RESULTS}/stats")["visible"], "dlq": self.call("GET", f"/queue/sqs/{DLQ}/stats")["visible"], "topics": q.get("topics", {})}
+
+    def peek(self, amount: int = 50, topic: str | None = None) -> list[dict]:
+        """Up to `amount` visible job messages in queue order without taking them: [{"receipt", "topic",
+        "content_str"}], content_str None for a binary or oversized content."""
+        return self.call("GET", f"/queue/sqs/{QUEUE}/peek" + query(amount=amount, topic=topic))
+
+    def inflight_messages(self, topic: str | None = None) -> list[dict]:
+        """The job messages taken and not settled, oldest first, without their content: [{"receipt", "topic",
+        "age_s", "timeout_s"}]; age_s counts from the take, timeout_s 0 never times out."""
+        return self.call("GET", f"/queue/sqs/{QUEUE}/in_flight" + query(topic=topic))
 
     def add_jobs(self, lines: list[str], topic: str | None = None) -> list[str]:
         """
@@ -591,7 +673,23 @@ class Api:
                 raise
 
     def kv_keys(self, prefix: str) -> list[str]:
-        return self.call("GET", f"/kv/?prefix={prefix}")
+        return self.call("GET", "/kv/" + query(prefix=prefix))
+
+    def kv_values(self, prefix: str) -> dict[str, object]:
+        """
+        {key: value} of every key under the prefix in one request: JSON parsed, text as str, anything else (a
+        gzipped checkpoint, a code bundle) as bytes again.
+        """
+        values = self.call("GET", "/kv/" + query(prefix=prefix, values=1))
+        return {key: bytes_of_marker(value) for key, value in values.items()}
+
+    def kv_values_by_name(self, prefix: str) -> dict[str, object]:
+        """kv_values with the prefix cut off the keys: {job or host: value}."""
+        return {key[len(prefix):]: value for key, value in self.kv_values(prefix).items()}
+
+    def inflight_record(self, job: str) -> dict | None:
+        value = self.kv_get(f"voynich/inflight/{job}")
+        return value if isinstance(value, dict) else None
 
     def mark_inflight(self, job: str, receipt: str, pid: int, started: str) -> None:
         self.kv_put(f"voynich/inflight/{job}", {"receipt": receipt, "host": self.host, "pid": pid, "started": started})
@@ -649,8 +747,7 @@ class Api:
         return self.kv_get_bytes(f"voynich/code/{version}"), self.kv_get(f"voynich/code/{version}/manifest")
 
     def machines(self) -> dict[str, dict]:
-        prefix = "voynich/machine/"
-        return {key[len(prefix):]: self.kv_get(key) for key in self.kv_keys(prefix)}
+        return self.kv_values_by_name("voynich/machine/")
 
     def beat(self, job: str) -> None:
         self.kv_put(f"voynich/heartbeat/{job}", time.time(), ttl=HEARTBEAT_TTL)
@@ -659,15 +756,13 @@ class Api:
         value = self.kv_get(f"voynich/heartbeat/{job}")
         return float(value) if value is not None else None
 
+    def heartbeats(self) -> dict[str, float]:
+        """{job: time of its last heartbeat} of every job whose heartbeat has not expired."""
+        return {job: float(value) for job, value in self.kv_values_by_name("voynich/heartbeat/").items()}
+
     def inflight(self) -> dict[str, dict]:
-        """Jobs some runner holds; a key that vanished between the listing and the read is left out."""
-        prefix = "voynich/inflight/"
-        found = {}
-        for key in self.kv_keys(prefix):
-            info = self.kv_get(key)
-            if isinstance(info, dict) and "receipt" in info:
-                found[key[len(prefix):]] = info
-        return found
+        """Jobs some runner holds: {job: {"receipt", "host", "pid", "started"}}."""
+        return {job: info for job, info in self.kv_values_by_name("voynich/inflight/").items() if isinstance(info, dict) and "receipt" in info}
 
     def clear_inflight(self, job: str) -> None:
         self.kv_delete(f"voynich/inflight/{job}")
@@ -677,8 +772,7 @@ class Api:
         self.kv_put(f"voynich/status/{job}", {"host": self.host, "time": time.time(), "text": text}, ttl=STATUS_TTL)
 
     def statuses(self) -> dict[str, dict]:
-        prefix = "voynich/status/"
-        return {key[len(prefix):]: self.kv_get(key) for key in self.kv_keys(prefix)}
+        return self.kv_values_by_name("voynich/status/")
 
     def put_checkpoint(self, job: str, path: Path) -> None:
         self.put_checkpoint_bytes(job, path.read_bytes())
@@ -717,16 +811,19 @@ class Api:
         prefix = "voynich/checkpoint/"
         return [key[len(prefix):] for key in self.kv_keys(prefix)]
 
+    def checkpoint_blobs(self) -> dict[str, bytes]:
+        """{job: gzipped checkpoint} of every checkpoint in the store in one request (341 of them were 8.5 MB
+        and 0.23 s on 15 Oct 2026)."""
+        return {job: blob for job, blob in self.kv_values_by_name("voynich/checkpoint/").items() if isinstance(blob, bytes)}
+
     def sync_checkpoints_to(self, folder: Path, skip: set[str] = frozenset()) -> list[str]:
         """Every checkpoint of the store that got further than the local file (or has none) is written into
-        the folder; the names written are returned. The overview runs this, so it needs no synced folder."""
+        the folder; the names written are returned."""
         written = []
-        for job in self.checkpoint_jobs():
+        for job, blob in self.checkpoint_blobs().items():
             if job in skip:
                 continue
-            remote = self.fetch_checkpoint(job)
-            if remote is None:
-                continue
+            remote = gzip.decompress(blob)
             path = folder / f"{job}.json"
             try:
                 local = json.loads(path.read_text()) if path.exists() else None
@@ -766,17 +863,28 @@ class Api:
         self.kv_delete(f"voynich/command/{self.host}")
 
     def commands(self) -> dict[str, dict]:
-        prefix = "voynich/command/"
-        return {key[len(prefix):]: self.kv_get(key) for key in self.kv_keys(prefix)}
+        return self.kv_values_by_name("voynich/command/")
 
     def command_acks(self) -> dict[str, dict]:
-        prefix = "voynich/command_ack/"
-        return {key[len(prefix):]: self.kv_get(key) for key in self.kv_keys(prefix)}
+        return self.kv_values_by_name("voynich/command_ack/")
 
     def forget_job(self, job: str) -> None:
         """Written up and put aside: nothing of it stays in the store."""
         for key in (f"voynich/checkpoint/{job}", f"voynich/status/{job}", f"voynich/inflight/{job}", f"voynich/heartbeat/{job}"):
             self.kv_delete(key)
+
+
+def query(**params: object) -> str:
+    """`?a=1&b=x` of the parameters that are not None, "" when none is."""
+    given = {key: value for key, value in params.items() if value is not None}
+    return "?" + urllib.parse.urlencode(given) if given else ""
+
+
+def bytes_of_marker(value: object) -> object:
+    """A value kv sends as {"base64", "content_type"} (anything neither JSON nor text) back as its bytes."""
+    if isinstance(value, dict) and value.keys() == {"base64", "content_type"}:
+        return base64.b64decode(value["base64"])
+    return value
 
 
 def checkpoint_progress(state: dict) -> tuple[int, int]:
@@ -807,6 +915,11 @@ def parse_args() -> argparse.Namespace:
     sub.add_parser("stats")
     sub.add_parser("create-queue")
     sub.add_parser("list-inflight")
+    fl = sub.add_parser("in-flight", help="the queue's messages in flight with their age and in-flight record")
+    fl.add_argument("--put-back", action="store_true", help=f"return the messages no record names and taken more than {ORPHAN_GRACE} s ago")
+    pk = sub.add_parser("peek", help="the waiting messages by family, without taking them")
+    pk.add_argument("--topic", default=None)
+    pk.add_argument("--lines", type=int, default=3, help="first lines shown per family")
     sub.add_parser("dlq")
     pr = sub.add_parser("priority", help="show or set the order of topics every runner asks in, and the families that go slow")
     pr.add_argument("topics", nargs="*", help="e.g. sito cpu hruba_v2 hruba pomalu")

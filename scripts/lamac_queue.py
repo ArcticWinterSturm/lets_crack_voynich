@@ -49,6 +49,11 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
 Skip       a job whose name starts with a prefix of the priority's `skip` list is parked under the topic
            `skipped`, which no runner asks ("tohle neprocesuj"); `lamac_api.py priority --skip …` moves the
            parked messages that no longer match back.
+Settle     a message keeps one receipt for its whole life (a re-take after the visibility timeout does not change
+           it), so before the runner acks, puts back or posts the result of a job it re-reads the job's in-flight
+           record and acts only while the record still names this machine and the job's PID; otherwise another
+           machine runs that message now, and the job is dropped here without touching the queue. The reaper
+           acts only while the record still names the holder whose heartbeat it found gone.
 Log        the last LOG_LINES lines of this runner's log go to `voynich/log/<host>` at most once a minute
            (`lamac_api.py logs <host>`); a job's traceback goes to the DLQ.
 
@@ -284,6 +289,8 @@ class Runner:
                 kill(r.proc.pid, signal.SIGKILL)
             except OSError:
                 pass
+            if not self.still_holds(name, self.api.host, r.proc.pid):
+                continue
             self.api.put_back(r.receipt)
             self.api.clear_inflight(name)
             log(f"{name}: did not stop in {DRAIN_SECONDS} s, SIGKILL, message put back into the queue (checkpoint from the last save)")
@@ -394,6 +401,8 @@ class Runner:
             if r.proc.poll() is None:
                 continue
             del self.running[name]
+            if not self.still_holds(name, self.api.host, r.proc.pid):
+                continue
             if r.proc.returncode == 0 and self.is_finished(name):
                 self.api.post_result(name, shlex.join(r.job.args), status_text(self.api, name))
                 self.api.ack(r.receipt)
@@ -428,14 +437,32 @@ class Runner:
         for name in self.running:
             self.api.beat(name)
 
+    def still_holds(self, name: str, host: str, pid: int | str) -> bool:
+        """
+        The job's in-flight record, read again now, still names `host` and `pid`. The receipt is the message's
+        for life, so a holder whose record was taken over would otherwise ack or put back the message another
+        machine runs.
+        """
+        info = self.api.inflight_record(name)
+        if info is not None and info.get("host") == host and str(info.get("pid")) == str(pid):
+            return True
+
+        holder = f"now {info.get('host', '?')} PID {info.get('pid', '?')}" if info is not None else "its record is gone"
+        whose = "mine" if host == self.api.host else f"held by {host} PID {pid}"
+        log(f"{name}: no longer {whose} ({holder}), leaving the message alone")
+        return False
+
     def reap_dead(self, inflight: dict[str, dict]) -> None:
         """A job in flight without a heartbeat: its machine died (or its runner did). Back into the queue; a
         receipt the queue no longer holds was settled already, its record just goes."""
+        beats = self.api.heartbeats() if inflight else {}
         for name, info in inflight.items():
-            if name in self.running or self.api.heartbeat(name) is not None:
+            if name in self.running or name in beats:
                 continue
             if info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", ""))):
                 self.api.beat(name)
+                continue
+            if not self.still_holds(name, info.get("host"), info.get("pid")):
                 continue
             returned = self.api.put_back(info["receipt"])
             self.api.clear_inflight(name)

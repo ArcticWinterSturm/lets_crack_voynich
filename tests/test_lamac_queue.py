@@ -1,4 +1,5 @@
 import os
+import gzip
 import json
 import time
 from pathlib import Path
@@ -104,6 +105,13 @@ class FakeApi:
 
     def heartbeat(self, job):
         return self.kv.get(f"voynich/heartbeat/{job}")
+
+    def heartbeats(self):
+        prefix = "voynich/heartbeat/"
+        return {k[len(prefix):]: v for k, v in self.kv.items() if k.startswith(prefix)}
+
+    def inflight_record(self, job):
+        return self.kv.get(f"voynich/inflight/{job}")
 
     def inflight(self):
         prefix = "voynich/inflight/"
@@ -315,11 +323,8 @@ def test_sync_checkpoints_to_writes_only_what_got_further(tmp_path: Path):
         def __init__(self):
             self.data = {"a": json.dumps({"done": {"x": 1}, "phase": {"move": 1}}).encode(), "b": json.dumps({"records": [1, 2]}).encode(), "c": json.dumps({"finished": True}).encode()}
 
-        def checkpoint_jobs(self):
-            return list(self.data)
-
-        def fetch_checkpoint(self, job):
-            return self.data.get(job)
+        def checkpoint_blobs(self):
+            return {job: gzip.compress(data) for job, data in self.data.items()}
 
     (tmp_path / "a.json").write_text(json.dumps({"done": {"x": 1, "y": 2}, "phase": {"move": 0}}))
     (tmp_path / "b.json").write_text(json.dumps({"records": [1]}))
@@ -342,6 +347,7 @@ def test_runner_adopts_jobs_its_machine_already_runs(data_dir):
     r.round()
     assert api.heartbeat("teorie_o2_v13_page_ofr") is not None and procs == []
     r.running["teorie_o2_v13_page_ofr"].proc.pid = 999999
+    api.kv["voynich/inflight/teorie_o2_v13_page_ofr"]["pid"] = 999999
     r.round()
     assert api.visible == [] and [j.name for j, _ in procs] == ["teorie_o2_v13_page_ofr"]
     assert api.inflight()["teorie_o2_v13_page_ofr"]["pid"] == procs[0][1].pid
@@ -356,6 +362,7 @@ def test_adopted_job_that_finished_is_acked_with_a_result(data_dir):
     r.adopt_running()
     (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
     r.running["jadro_letter_ofr"].proc.pid = 999999
+    api.kv["voynich/inflight/jadro_letter_ofr"]["pid"] = 999999
     r.round()
     assert api.acked == [receipt] and api.results[0]["name"] == "jadro_letter_ofr"
     assert api.already_finished_results == [] if hasattr(api, "already_finished_results") else True
@@ -998,3 +1005,135 @@ def test_command_all_writes_the_order_for_every_host(monkeypatch, capsys):
     monkeypatch.setattr(lamac_api.sys, "argv", ["lamac_api.py", "command", "all", "pause"])
     lamac_api.main()
     assert sent == [(host, "pause") for host in lamac_api.HOSTS]
+
+
+def take_over(api: FakeApi, name: str) -> None:
+    """Another machine now holds the job: the message timed out here, was taken there under the same receipt."""
+    record = api.kv[f"voynich/inflight/{name}"]
+    api.kv[f"voynich/inflight/{name}"] = {**record, "host": "elsewhere", "pid": 77}
+
+
+def test_a_finished_job_taken_over_by_another_host_is_not_acked(data_dir, capsys):
+    api = FakeApi()
+    receipt = api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.round()
+    take_over(api, "jadro_letter_ofr")
+    (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
+    procs[0][1].returncode = 0
+    r.round()
+    assert api.acked == [] and api.results == [] and receipt in api.in_flight
+    assert api.inflight()["jadro_letter_ofr"]["host"] == "elsewhere" and "jadro_letter_ofr" not in r.running
+    assert "no longer mine (now elsewhere PID 77), leaving the message alone" in capsys.readouterr().out
+
+
+def test_a_killed_job_whose_record_is_gone_is_not_put_back(data_dir):
+    api = FakeApi()
+    receipt = api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.round()
+    del api.kv["voynich/inflight/jadro_letter_ofr"]
+    procs[0][1].returncode = -queue.signal.SIGKILL
+    r.settle_ended()
+    assert api.visible == [] and receipt in api.in_flight and r.running == {}
+
+
+def test_drain_leaves_a_taken_over_job_alone(data_dir, monkeypatch):
+    monkeypatch.setattr(queue, "DRAIN_SECONDS", 0)
+    monkeypatch.setattr(queue.os, "kill", lambda pid, sig: None)
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.add("jadro: --unit syllable --lang ofr")
+    r, _ = runner(api, slots=2)
+    r.round()
+    take_over(api, "jadro_syllable_ofr")
+    r.drain()
+    assert r.running == {} and [line for _, line, _ in api.visible] == ["jadro: --unit letter --lang ofr"]
+    assert list(api.inflight()) == ["jadro_syllable_ofr"]
+
+
+def test_reaper_leaves_a_record_another_host_took_since_the_sweep(data_dir):
+    api = FakeApi()
+    receipt = api.add("teorie: --open 2 --out 13 --lang ofr")
+    api.take_job("cpu")
+    api.kv["voynich/inflight/teorie_o2_v13_page_ofr"] = {"receipt": receipt, "host": "fresh", "pid": 5, "started": "y"}
+    r, _ = runner(api, slots=0)
+    r.reap_dead({"teorie_o2_v13_page_ofr": {"receipt": receipt, "host": "deadhost", "pid": 1, "started": "x"}})
+    assert api.visible == [] and api.inflight()["teorie_o2_v13_page_ofr"]["host"] == "fresh"
+
+
+class Recorded(lamac_api.Api):
+    """An Api whose requests are answered from `answers` by path and recorded."""
+
+    def __init__(self, answers: dict[str, bytes]):
+        object.__setattr__(self, "answers", answers)
+        object.__setattr__(self, "asked", [])
+
+    def request(self, method, path, body=None, content_type="application/json"):
+        self.asked.append(f"{method} {path}")
+        return self.answers[path]
+
+
+def test_kv_values_is_one_request_and_gives_bytes_back():
+    blob = gzip.compress(b'{"finished": true}')
+    answer = {
+        "voynich/checkpoint/a": {"base64": lamac_api.base64.b64encode(blob).decode(), "content_type": "application/gzip"},
+        "voynich/checkpoint/b": {"base64": "AAE=", "content_type": "application/octet-stream"},
+    }
+    api = Recorded({"/kv/?prefix=voynich%2Fcheckpoint%2F&values=1": json.dumps(answer).encode()})
+    assert api.checkpoint_blobs() == {"a": blob, "b": b"\x00\x01"}
+    assert api.asked == ["GET /kv/?prefix=voynich%2Fcheckpoint%2F&values=1"]
+
+
+def test_statuses_machines_inflight_and_heartbeats_read_their_prefix_once():
+    answers = {
+        "/kv/?prefix=voynich%2Fstatus%2F&values=1": {"voynich/status/a": {"host": "x", "time": 1.0, "text": "t"}},
+        "/kv/?prefix=voynich%2Fmachine%2F&values=1": {"voynich/machine/vps": {"time": 2.0, "slots": 3}},
+        "/kv/?prefix=voynich%2Finflight%2F&values=1": {"voynich/inflight/a": {"receipt": "r", "host": "x", "pid": 1}, "voynich/inflight/junk": "text"},
+        "/kv/?prefix=voynich%2Fheartbeat%2F&values=1": {"voynich/heartbeat/a": 12.5},
+        "/kv/?prefix=voynich%2Fcommand%2F&values=1": {"voynich/command/t14": {"command": "pause"}},
+        "/kv/?prefix=voynich%2Fcommand_ack%2F&values=1": {"voynich/command_ack/t14": {"command": "pause", "text": "ok"}},
+    }
+    api = Recorded({path: json.dumps(value).encode() for path, value in answers.items()})
+    assert api.statuses() == {"a": {"host": "x", "time": 1.0, "text": "t"}}
+    assert api.machines() == {"vps": {"time": 2.0, "slots": 3}}
+    assert api.inflight() == {"a": {"receipt": "r", "host": "x", "pid": 1}}
+    assert api.heartbeats() == {"a": 12.5}
+    assert api.commands() == {"t14": {"command": "pause"}} and api.command_acks()["t14"]["text"] == "ok"
+    assert len(api.asked) == 6
+
+
+def test_peek_in_flight_and_version_shapes():
+    api = Recorded({
+        "/queue/sqs/voynich_lamac/peek?amount=2000&topic=hruba": json.dumps([{"receipt": "r1", "topic": "hruba", "content_str": "hruba: --shard 0"}]).encode(),
+        "/queue/sqs/voynich_lamac/peek?amount=50": b"[]",
+        "/queue/sqs/voynich_lamac/in_flight": json.dumps([{"receipt": "r2", "topic": "cpu", "age_s": 81.5, "timeout_s": 172800}]).encode(),
+        "/version": b'"0.6.19"',
+    })
+    assert api.peek(2000, "hruba")[0]["content_str"] == "hruba: --shard 0"
+    assert api.peek() == []
+    assert api.inflight_messages() == [{"receipt": "r2", "topic": "cpu", "age_s": 81.5, "timeout_s": 172800}]
+    assert api.version() == "0.6.19"
+
+
+def test_in_flight_lists_orphans_and_puts_back_only_old_ones(capsys):
+    class Queue(lamac_api.Api):
+        def __init__(self):
+            object.__setattr__(self, "returned", [])
+
+        def inflight(self):
+            return {"jadro_letter_ofr": {"receipt": "r1", "host": "vps", "pid": 9}}
+
+        def inflight_messages(self, topic=None):
+            return [{"receipt": "r1", "topic": "cpu", "age_s": 900.0, "timeout_s": 172800}, {"receipt": "r2", "topic": "cpu", "age_s": 4000.0, "timeout_s": 0}, {"receipt": "r3", "topic": "hruba", "age_s": 10.0, "timeout_s": 172800}]
+
+        def put_back(self, receipt):
+            self.returned.append(receipt)
+            return True
+
+    api = Queue()
+    lamac_api.show_inflight_messages(api, put_back=False)
+    out = capsys.readouterr().out
+    assert "jadro_letter_ofr @vps PID 9" in out and "NO RECORD" in out and "just taken" in out and api.returned == []
+    lamac_api.show_inflight_messages(api, put_back=True)
+    assert api.returned == ["r2"]

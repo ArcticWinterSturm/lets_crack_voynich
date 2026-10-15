@@ -2,8 +2,9 @@
 The watch screen of the breakers across all machines. Under every machine what runs there right now: a job in
 Czech words with a progress bar, the time run and the time left and one line of "naděje" (hope: does this job
 say anything about the Voynich text yet); a shard of the sieve or of the brute force on one line with the
-program it is on, in words. Then the queue count and the unfinished checkpoints no machine runs, by family,
-then the results by family, each opened by the sentence of what it computes: the brute force per language,
+program it is on, in words. Then the waiting messages by family (peeked, nothing taken), the unfinished
+checkpoints no machine runs by family, those no waiting message names, and the messages in flight no record
+names; then the results by family, each opened by the sentence of what it computes: the brute force per language,
 the sieve per cuts with the best programs over their null (a program whose null failed or found no book word is
 counted, never ranked); the finished jobs waiting for their write-up close the screen. A machine whose jobs all
 went quiet is one line ("vypadl"). The old table (jazykovost in percent, states, nulls, gain, lexicon, key given
@@ -42,6 +43,7 @@ import random
 import shutil
 import argparse
 import tempfile
+import functools
 from pathlib import Path
 from collections import Counter
 from typing import TYPE_CHECKING
@@ -201,34 +203,44 @@ def load_rows(stale_minutes: int) -> list[Row]:
 
 CHECKPOINT_CACHE = Path(tempfile.gettempdir()) / "voynich_prehled"
 CACHE_SECONDS = 300
+STATUSLESS_SECONDS = 1800
+SINGLE_FETCHES = 3
 
 
-def cached_checkpoint(api, job: str, status_time: float) -> dict | None:
-    """The job's checkpoint from the store, fetched again only when the cached copy is older than CACHE_SECONDS
-    and the job's status moved since (a watch every 30 s pulled every gzipped checkpoint every time, a third of
-    the API's traffic); a finished job is fetched once."""
-    path = CHECKPOINT_CACHE / f"{job}.json.gz"
-    age = time.time() - path.stat().st_mtime if path.exists() else None
-    if age is not None and (age < CACHE_SECONDS or status_time <= path.stat().st_mtime):
-        raw = path.read_bytes()
-    else:
-        raw = api.kv_get_bytes(f"voynich/checkpoint/{job}")
-        if raw is None:
-            return None
-        CHECKPOINT_CACHE.mkdir(parents=True, exist_ok=True)
-        tmp = path.with_suffix(".tmp")
-        tmp.write_bytes(raw)
-        tmp.replace(path)
+@functools.cache
+def store() -> StoreView | None:
+    """
+    Everything the overview reads from rfox_api, read once per refresh over one connection; None without
+    credentials or when the API does not answer (then the synced files serve). A refresh read every status,
+    machine and in-flight record key by key, 368 requests on 15 Oct 2026, when the API fell over at 87 a
+    second; now it is ten at most, plus the checkpoints whose cached copy is due.
+    """
+    from lamac_api import Api
+    from lamac_api import PEEK_LIMIT
+
+    api = Api.from_config_or_none()
+    if api is None:
+        return None
     try:
-        return json.loads(gzip.decompress(raw))
-    except (ValueError, OSError):
+        counts = api.queue_counts()
+        inflight = api.inflight()
+        return StoreView(
+            api=api,
+            counts=counts,
+            statuses={job: v for job, v in api.statuses().items() if isinstance(v, dict) and "text" in v},
+            machines=api.machines(),
+            inflight=inflight,
+            heartbeats=api.heartbeats() if inflight else {},
+            waiting=api.peek(min(counts["ceka"], PEEK_LIMIT)) if counts["ceka"] else [],
+            in_flight=api.inflight_messages() if counts["bezi"] else [],
+        )
+    except (OSError, ValueError):
         return None
 
 
 def checkpoint_states(skip: set[str], status_times: dict[str, float] | None = None) -> dict[str, dict | None]:
     """{job: checkpoint} from the store and from data/checkpoints (the store's copy wins when it got further);
     None marks a file that is not JSON."""
-    from lamac_api import Api
     from lamac_api import checkpoint_progress
     states: dict[str, dict | None] = {}
     for path in sorted(DATA.glob("checkpoints/*.json")):
@@ -238,22 +250,75 @@ def checkpoint_states(skip: set[str], status_times: dict[str, float] | None = No
             states[path.stem] = json.loads(path.read_text())
         except ValueError:
             states[path.stem] = None
-    api = Api.from_config_or_none()
-    if api is None:
+    view = store()
+    if view is None:
         return states
     try:
-        for job in api.checkpoint_jobs():
-            if job in skip or not is_job_name(job):
-                continue
-            remote = cached_checkpoint(api, job, (status_times or {}).get(job, 0.0))
-            if remote is None:
-                continue
-            local = states.get(job)
-            if local is None or checkpoint_progress(remote) > checkpoint_progress(local):
-                states[job] = remote
+        remote_states = remote_checkpoints(view.api, skip, status_times or {})
     except (OSError, ValueError):
-        pass
+        return states
+    for job, remote in remote_states.items():
+        local = states.get(job)
+        if local is None or checkpoint_progress(remote) > checkpoint_progress(local):
+            states[job] = remote
     return states
+
+
+def remote_checkpoints(api: Api, skip: set[str], status_times: dict[str, float]) -> dict[str, dict]:
+    """
+    {job: checkpoint} of every checkpoint in the store, through the cache in CHECKPOINT_CACHE: a cached copy is
+    fetched again only when it is older than CACHE_SECONDS and the job's status moved since (a watch every 30 s
+    pulled every gzipped checkpoint every time, a third of the API's traffic); a finished job is fetched once.
+    An unfinished copy of a job with no status in the store is fetched again after STATUSLESS_SECONDS (pieces
+    whose status had expired stayed unfinished here for hours while the store had them finished). Up to
+    SINGLE_FETCHES due copies come one by one, more in one read of all checkpoints (341 were 8.5 MB in 0.23 s
+    on 15 Oct 2026, cheaper than a few dozen requests).
+    """
+    jobs = [job for job in api.checkpoint_jobs() if job not in skip and is_job_name(job)]
+    cached = {job: read_cached(cache_path(job)) for job in jobs}
+    due = [job for job in jobs if cache_is_due(cache_path(job), cached[job], status_times.get(job, 0.0))]
+    if len(due) > SINGLE_FETCHES:
+        fresh = api.checkpoint_blobs()
+    else:
+        fresh = {job: blob for job in due if (blob := api.kv_get_bytes(f"voynich/checkpoint/{job}")) is not None}
+    CHECKPOINT_CACHE.mkdir(parents=True, exist_ok=True)
+    for job, blob in fresh.items():
+        if job not in cached:
+            continue
+        path = cache_path(job)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_bytes(blob)
+        tmp.replace(path)
+        cached[job] = read_cached(path)
+    return {job: state for job, state in cached.items() if state is not None}
+
+
+def cache_path(job: str) -> Path:
+    return CHECKPOINT_CACHE / f"{job}.json.gz"
+
+
+def read_cached(path: Path) -> dict | None:
+    """The cached checkpoint, None when there is none or it does not decode."""
+    if not path.exists():
+        return None
+    try:
+        return json.loads(gzip.decompress(path.read_bytes()))
+    except (ValueError, OSError):
+        return None
+
+
+def cache_is_due(path: Path, state: dict | None, status_time: float) -> bool:
+    """No usable cached copy, or one older than CACHE_SECONDS while the job's status moved after it was cached,
+    or an unfinished one older than STATUSLESS_SECONDS of a job that has no status to say it moved."""
+    if state is None:
+        return True
+    mtime = path.stat().st_mtime
+    age = time.time() - mtime
+    if age < CACHE_SECONDS:
+        return False
+    if status_time:
+        return status_time > mtime
+    return not state.get("finished") and age >= STATUSLESS_SECONDS
 
 
 def print_overview(rows: list[Row], width: int) -> None:
@@ -377,18 +442,49 @@ def finished_lines(rows: list[Row], width: int) -> list[str]:
 
 
 def waiting_lines(rows: list[Row]) -> list[str]:
-    """The queue's count of waiting messages, and apart from it the unfinished checkpoints no machine runs, by
-    family. The two are not the same set: the queue cannot be listed without taking its messages, so whether a
-    checkpoint has a message waiting is unknown (prepared shards, pieces not yet queued have none)."""
+    """
+    The queue's waiting messages by family (read with peek, nothing taken), the unfinished checkpoints no machine
+    runs by family, those of them no waiting message names, and the messages in flight that no in-flight record
+    names (no runner will settle them; they come back only after their visibility timeout).
+    """
+    from lamac_api import ORPHAN_GRACE
+
+    view = store()
+    idle = [r.name for r in rows if r.order == 3]
     lines = []
-    total = queue_waiting()
-    if total is not None:
-        lines.append(f"── fronta: čeká {total} úloh ──")
-    idle = Counter(family_word(r.name) for r in rows if r.order == 3)
+    if view is not None:
+        waiting = waiting_names(view)
+        total = view.counts["ceka"]
+        families = Counter(family_word(name) for name, _ in waiting)
+        parked = sum(topic == "skipped" for _, topic in waiting)
+        lines.append(f"── fronta: čeká {total} úloh" + (f": {by_count(families)}" if families else "") + (f" · z toho odložených (skip) {parked}" if parked else "") + " ──")
     if idle:
-        parts = [f"{family} {n}" for family, n in sorted(idle.items(), key=lambda kv: (-kv[1], kv[0]))]
-        lines.append(f"── rozdělané checkpointy bez běžícího stroje: {', '.join(parts)} ──")
+        lines.append(f"── rozdělané checkpointy bez běžícího stroje: {by_count(Counter(family_word(name) for name in idle))} ──")
+    if view is None:
+        return lines
+
+    queued = {name for name, _ in waiting}
+    if len(waiting) == view.counts["ceka"]:
+        lost = Counter(family_word(name) for name in idle if name not in queued)
+        if lost:
+            lines.append(f"── checkpointy bez zprávy ve frontě: {by_count(lost)} ──")
+    receipts = {info.get("receipt") for info in view.inflight.values()}
+    orphans = [m for m in view.in_flight if m["receipt"] not in receipts and m["age_s"] >= ORPHAN_GRACE]
+    if orphans:
+        lines.append(f"── v letu bez záznamu: {len(orphans)} (vrátit: lamac_api.py in-flight --put-back) ──")
     return lines
+
+
+def waiting_names(view: StoreView) -> list[tuple[str, str]]:
+    """(job name, topic) of every waiting message the peek returned."""
+    from lamac_queue import job_name
+
+    return [(job_name(shlex.split(m["content_str"] or "")), m["topic"]) for m in view.waiting]
+
+
+def by_count(counts: Counter) -> str:
+    """`teorie 16, hrubá síla 12`: most first, a tie alphabetically."""
+    return ", ".join(f"{key} {n}" for key, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])))
 
 
 def shard_line(r: Row, bar_w: int, width: int) -> str:
@@ -669,15 +765,10 @@ KNOWN_MACHINES = ("rpi5", "vps", "rfoxstaging", "shoggden", "t14", "rfoxplaygrou
 
 def machine_lines() -> list[str]:
     """One line per machine from the store: alive with its slots and memory, or silent (no runner, or dead)."""
-    from lamac_api import Api
-    api = Api.from_config_or_none()
-    if api is None:
+    view = store()
+    if view is None:
         return []
-    try:
-        alive = api.machines()
-    except (OSError, ValueError):
-        return []
-    return [machine_line(host, alive.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(alive))]
+    return [machine_line(host, view.machines.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(view.machines))]
 
 
 def machine_line(host: str, beat: dict | None, now: float) -> str:
@@ -691,43 +782,23 @@ def machine_line(host: str, beat: dict | None, now: float) -> str:
 
 def remote_inflight() -> dict[str, dict]:
     """{job: {"host", "fresh"}} for every job some runner holds right now (the store's inflight and heartbeat)."""
-    from lamac_api import Api
-    api = Api.from_config_or_none()
-    if api is None:
+    view = store()
+    if view is None:
         return {}
-    try:
-        return {job: {"host": info.get("host", "?"), "fresh": api.heartbeat(job) is not None} for job, info in api.inflight().items() if isinstance(info, dict)}
-    except (OSError, ValueError):
-        return {}
+    return {job: {"host": info.get("host", "?"), "fresh": job in view.heartbeats} for job, info in view.inflight.items()}
 
 
 def remote_statuses() -> dict[str, dict]:
     """{job: {"host", "time", "text"}} from the store of rfox_api (written by every runner each round), or nothing
     when this machine has no credentials or the API is down: then the synced status files serve."""
-    from lamac_api import Api
-    api = Api.from_config_or_none()
-    if api is None:
-        return {}
-    try:
-        return {job: v for job, v in api.statuses().items() if isinstance(v, dict) and "text" in v}
-    except (OSError, ValueError):
-        return {}
+    view = store()
+    return view.statuses if view is not None else {}
 
 
-def queue_counts() -> dict[str, int]:
-    """The queues of rfox_api (waiting, running, results unread, DLQ); empty when this machine has no credentials."""
-    from lamac_api import Api
-    api = Api.from_config_or_none()
-    if api is None:
-        return {}
-    try:
-        return api.queue_counts()
-    except (OSError, ValueError):
-        return {}
-
-
-def queue_waiting() -> int | None:
-    return queue_counts().get("ceka")
+def queue_counts() -> dict:
+    """The queues of rfox_api (waiting, running, results unread, DLQ, per topic); empty without the API."""
+    view = store()
+    return view.counts if view is not None else {}
 
 
 def put_aside_shards() -> list[Row]:
@@ -1217,6 +1288,20 @@ def judge(name: str, control: tuple, manuscript: tuple, plain: float | None, cel
 
 def fmt(value: float | None, sign: str = "") -> str:
     return "-" if value is None else f"{value:{sign}.2f}"
+
+
+@dataclass
+class StoreView:
+    """One refresh's reading of rfox_api (store())."""
+
+    api: Api
+    counts: dict
+    statuses: dict[str, dict]
+    machines: dict[str, dict]
+    inflight: dict[str, dict]
+    heartbeats: dict[str, float]
+    waiting: list[dict]
+    in_flight: list[dict]
 
 
 @dataclass
