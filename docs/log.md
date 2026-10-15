@@ -113,3 +113,8 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - nad nulou 9 146 z 30 407 / 14 181 z 43 652 / 13 763 z 44 767; nejlepší zisk +7 / +9 / +9 měr (7/36 proti 0; 11/36 proti 2; 11/36 proti 2); zasazená šifra 27/36, rukopis 36/36
 - slova knihy nejvýš +26,1 / +32,3 / +28,4 b. nad nulou; vedou opisy celé položky (`whole`) a průmětu
 - → I122: ne pro první seznam; druhý seznam (opisy 1 až 3 znaků, slepení, 631 256 tabulek) neměřen
+
+### 15. 10. 14:20 · Kontrola lamače kola (`lamac_teorie.py`, `lamac_kolo.py`; voynich-bf)
+- díra v kvótě zahazování: 26 z 23 výstupních znaků smělo pryč; kontrola od ~1 000. tahu prázdný text, 3,833 bitu u všech seedů i strojů; rukopis 11 až 14 z 18 znaků zahozeno → opraveno, čtvrtina z výstupních znaků v textu (commit 71548582)
+- po opravě, kontrola `o2_v1_page_s6_ofr`, 75 000 tahů: zahazování jak je 3,825 (2/17 písmen), vypnuté 3,993 (0/17), 2× 4,256 (1/17), 4× 3,952 (0/17); seed 1 3,721 (2/17); 300 000 tahů 3,792 (2/17); zasazený klíč ve stejném skóre 3,129
+- → hledání, ne cena: I120 a teorie ⚠ do přepočtu; jádra a síto neovlivněny

@@ -1255,6 +1255,8 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Soubory:** `scripts/wheel_programs.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_rank.py`, `data/wheel_programs_run.txt`, FAKTA I120
 
+**Stav 15. 10. 14:20, staženo do přepočtu:** kontrola lamače (zasazená šifra) nevrací klíč: kvóta zahazování znaků se počítala ze všech položek klíče (opraveno, commit 71548582) a žíhání nenajde zasazený klíč (3,13 bitu) ani po opravě, končí na 3,7 až 4,3 bitu při každé ceně zahození i 300 000 tazích; čísla níž jsou bez výpovědi, dokud kontrola neprojde. Totéž platí pro všechny běhy lamače teorie a `lamac_slozeny` (všechny přes `kolo.WheelJob`); jádra (I121) a síto (I122) žíhají jinak nebo nežíhají a platí. Oprava hledání (tah prohození dvou písmen, start podle četností) se měří; po ní se I120 a teorie pustí znovu po kusech.
+
 ### Jádro slova jako písmeno nebo slabika (I121)
 
 Otázka (RemoteFox 14. 10.: „buď slabiky nebo písmena“): je posloupnost jader slov (slovo bez rámu začátek × koncovka, `word_parts`) jazyk, kde jedno jádro = jedno písmeno, nebo jedno jádro = slabika 1 až 3 písmen? Lamač `lamac_jadro.py`: klíč jádro → 0 až 1 písmeno (`--unit letter`) nebo 0 až 3 písmena (`--unit syllable`), homofony dovoleny, cena za popis klíče; míra trigramové bity na slovo proudu písmen (řádky celé); nula = jádra zpřeházená přes celý text (tytéž četnosti, bez pořadí), 3 tahy; kontrola = text jazyka napsaný jedno písmeno (slabika) na slovo s jádry přidělenými podle četností, lamač musí získat 0,10 nad nulou.
