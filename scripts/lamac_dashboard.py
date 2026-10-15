@@ -148,7 +148,7 @@ def core_time_html() -> str:
     chart = cores_chart_svg({host: lamac_metrics.hourly_cores(core.ticks, hours) for host, core in per_host.items()}, hours, colours)
     legend = "".join(f'<span class="key"><span class="swatch s{colours[host]}"></span>{esc(host)}</span>' for host in per_host)
     first = min((t for core in per_host.values() for t, _ in core.ticks), default=None)
-    since = f'<p class="hint">Měří se od {time.strftime("%d. %m. %H:%M", time.localtime(first))}; co běželo dřív, tady není.</p>' if first else ""
+    since = f'<p class="line">Měří se od {time.strftime("%d. %m. %H:%M", time.localtime(first))}; co běželo dřív, tady není.</p>' if first else ""
     return f'<section><h2>Výpočetní čas</h2>{hint("core_time")}{since}{table}<h3>posledních 24 hodin <span class="sub">průměr počítajících jader za hodinu, běžící hodina světleji</span></h3><div class="scroll">{chart}</div><p class="legend">{legend}</p></section>'
 
 
