@@ -155,3 +155,17 @@ def test_queue_names_word_jobs():
     import lamac_queue
     assert lamac_queue.job_name(["slovo:", "--lang", "latin"]) == "slovo_latin"
     assert lamac_queue.job_name(["slovo:", "--lang", "ofr", "--part", "kontrola"]) == "slovo_ofr_kontrola"
+
+
+def test_free_drops_stop_at_a_quarter_of_the_output_signs_that_occur(items, lang, wheel, tmp_path):
+    rows, _, _ = items
+    one_state = [[(0, xs) for _, xs in row] for row in rows]
+    args = argparse.Namespace(mode="shift", step=0, lang="ofr", hand="23", sample=12, moves=3000, draws=1, control_draws=1,
+                              part="all", checkpoint=None, status_dir=None, cap=2, freq_cost=0.0,
+                              variant="kolo", bench="sign", restarts=1, tie_cost=0.5, control_deviation=0.4, null="random", row12="r", state="states64")
+    job = kolo.WheelJob(args, lang, 0.0, wheel, {0: 0})
+    _, _, key, sc = job.anneal_wheel("rukopis:states", one_state, 1, {0: 0}, wheel, 3.3)
+    signs = lamac.occurring(sc.by_out)
+    assert len(set(key)) > len(signs)
+    dropped = sum(1 for z in signs if not key[z])
+    assert 0 < dropped <= max(1, len(signs) // 4)

@@ -296,3 +296,34 @@ def test_classpart_null_keeps_the_part_of_the_word():
     assert len(groups) == n_states and len(set(groups)) <= 12
     coarse = lamac.state_groups(lines, "position", "sign", "class")
     assert len(set(coarse)) == 4
+
+
+def old_touched(sc: Scorer, occurrences: list[int]) -> set:
+    positions = set()
+    for i in occurrences:
+        positions.update((i, k) for k in range(len(sc.out[i])))
+        positions.update(sc.after(i))
+    return positions
+
+
+def test_touched_equals_the_walk_per_occurrence_on_many_empty_outputs():
+    rng = random.Random(0)
+    for _ in range(3000):
+        sc = Scorer.__new__(Scorer)
+        sc.n = rng.randint(1, 60)
+        sc.out = [rng.choice(["", "", "", "a", "bc", "def"]) for _ in range(sc.n)]
+        occurrences = sorted(rng.sample(range(sc.n), rng.randint(1, sc.n)))
+        assert sc.touched(occurrences) == old_touched(sc, occurrences), (sc.out, occurrences)
+
+
+def test_quarter_dropped_counts_only_signs_that_occur():
+    key = {f"never{i}": "e" for i in range(100)} | {f"z{i}": c for i, c in enumerate("abcdefgh")}
+    by_out = {f"never{i}": set() for i in range(100)} | {f"z{i}": {i} for i in range(8)}
+    signs = lamac.occurring(by_out)
+    assert signs == {f"z{i}" for i in range(8)}
+    dropped = 0
+    for z in sorted(signs):
+        if allowed("", z, key, signs):
+            key[z] = ""
+            dropped += 1
+    assert dropped == 2

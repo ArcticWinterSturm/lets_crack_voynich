@@ -291,7 +291,6 @@ class ComposedJob(lamac.Job):
         cur = sc.score()
         moves = self.args.moves
         phase_started = time.time()
-        cells_set = set(cells)
         for m in range(start, moves):
             if m % 20 == 0:
                 self.status(name, m, cur, best_bits, phase_started, m - start, floor, start_bits)
@@ -340,7 +339,7 @@ class ComposedJob(lamac.Job):
             else:
                 c = rng.choice(cells)
                 new = self.proposal(key[c], False, sc, rng, key, cells)
-                if new is None or not lamac.allowed(new, c, key, cells_set, self.args.cap):
+                if new is None or not lamac.allowed(new, c, key, lamac.occurring(sc.by_cell), self.args.cap):
                     continue
                 positions = sorted(sc.by_cell.get(c, ()))
                 if not positions:

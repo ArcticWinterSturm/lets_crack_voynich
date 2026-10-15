@@ -505,10 +505,39 @@ class Scorer:
         return got
 
     def touched(self, occurrences: list[int]) -> set:
+        """
+        The letter positions whose term depends on the outputs of `occurrences`: their own letters and the first
+        two letters after each. A run of empty outputs is walked once per call, not once per occurrence before it.
+        """
+        out, n = self.out, self.n
+        next_full: dict[int, int] = {}
+
+        def full_from(j: int) -> int:
+            walked = []
+            while j < n and not out[j]:
+                hit = next_full.get(j)
+                if hit is not None:
+                    j = hit
+                    break
+                walked.append(j)
+                j += 1
+            for w in walked:
+                next_full[w] = j
+            return j
+
         positions = set()
         for i in occurrences:
-            positions.update((i, k) for k in range(len(self.out[i])))
-            positions.update(self.after(i))
+            positions.update((i, k) for k in range(len(out[i])))
+            j = full_from(i + 1)
+            if j >= n:
+                continue
+            positions.add((j, 0))
+            if len(out[j]) > 1:
+                positions.add((j, 1))
+                continue
+            j2 = full_from(j + 1)
+            if j2 < n:
+                positions.add((j2, 0))
         return positions
 
     def try_changes(self, changes: list[tuple[str, list[int], str, str]]) -> tuple[float, list[tuple[int, str]], float]:
@@ -993,11 +1022,20 @@ def starting_key(signs: list[str], letters: list[str], rng: random.Random, cap: 
 
 
 def allowed(new: str, sign: str, key: dict, signs: set, cap: int = 2) -> bool:
-    """The constraints of one state: distinct strings, a letter whole for at most `cap` signs, at most a quarter dropped."""
+    """
+    The constraints of one state: distinct strings, a letter whole for at most `cap` signs, at most a quarter dropped.
+    `signs` are the signs that occur in the text being scored (`occurring`), never key entries without an occurrence:
+    those would raise the quarter above what the text has and let the annealer drop every sign it reads.
+    """
     if not new:
         return sum(1 for y in signs if not key[y] and y != sign) + 1 <= max(1, len(signs) // 4)
     same = sum(1 for y in signs if y != sign and key[y] == new)
     return same == 0 if len(new) > 1 else same < cap
+
+
+def occurring(by_sign: dict) -> set:
+    """The signs of a sign -> positions index that have at least one position in the text."""
+    return {x for x, at in by_sign.items() if at}
 
 
 def print_keys(title: str, keys: list[dict], sc: Scorer, n_states: int, limit: int = 1000) -> None:

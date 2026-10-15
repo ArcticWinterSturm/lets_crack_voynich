@@ -401,7 +401,6 @@ class WheelJob(lamac.Job):
             return math.nan, turns, key, sc
         moves = self.args.moves
         phase_started = time.time()
-        signs_set = set(all_out)
         for m in range(start, moves):
             if m % 20 == 0:
                 self.status(name, m, cur, best_bits, phase_started, m - start, floor, start_bits)
@@ -521,7 +520,7 @@ class WheelJob(lamac.Job):
             else:
                 z = rng.choice(all_out)
                 new = self.proposal(key[z], z in big, sc, rng, key, all_out)
-                if new is None or not lamac.allowed(new, z, key, signs_set, self.args.cap):
+                if new is None or not lamac.allowed(new, z, key, lamac.occurring(sc.by_out), self.args.cap):
                     continue
                 positions = sorted(sc.by_out.get(z, ()))
                 if not positions:
