@@ -34,6 +34,7 @@ MACHINES = (
     Machine("rfoxstaging", "root@[2a03:3b40:fe:74c::1]", "bystrousak@shoggden.rfox.eu", "/root/voynich/data/", "/root/voynich/scripts/"),
     Machine("shoggden", "bystrousak@shoggden.rfox.eu", None, "/home/bystrousak/voynich/data/", "/home/bystrousak/voynich/scripts/"),
     Machine("rfoxplayground", "root@185.8.164.57", "bystrousak@shoggden.rfox.eu", "/root/voynich/data/", "/root/voynich/scripts/"),
+    Machine("bherzet", "bherzet", None, "/home/remotefox/voynich/data/", "/home/remotefox/voynich/scripts/"),
 )
 
 

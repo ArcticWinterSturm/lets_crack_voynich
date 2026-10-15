@@ -22,8 +22,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-HOSTS = ("rpi5", "vps", "rfoxstaging", "t14", "shoggden", "rfoxplayground")
-SSH_TARGETS = {"vps": ["bystrousak@rfox.eu"], "rfoxstaging": ["-J", "bystrousak@shoggden.rfox.eu", "root@2a03:3b40:fe:74c::1"], "shoggden": ["bystrousak@shoggden.rfox.eu"], "t14": ["-J", "bystrousak@rfox.eu", "-p", "2223", "bystrousak@localhost"], "rfoxplayground": ["-J", "bystrousak@shoggden.rfox.eu", "root@185.8.164.57"]}
+HOSTS = ("rpi5", "vps", "rfoxstaging", "t14", "shoggden", "rfoxplayground", "bherzet")
+SSH_TARGETS = {"vps": ["bystrousak@rfox.eu"], "rfoxstaging": ["-J", "bystrousak@shoggden.rfox.eu", "root@2a03:3b40:fe:74c::1"], "shoggden": ["bystrousak@shoggden.rfox.eu"], "t14": ["-J", "bystrousak@rfox.eu", "-p", "2223", "bystrousak@localhost"], "rfoxplayground": ["-J", "bystrousak@shoggden.rfox.eu", "root@185.8.164.57"], "bherzet": ["bherzet"]}
 API_URL = "https://api.rfox.eu"
 VPS = "bystrousak@rfox.eu"
 CLAIMS_FILE = "/var/lib/rfox-api/auth_claims.json"
