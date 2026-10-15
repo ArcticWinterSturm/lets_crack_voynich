@@ -22,7 +22,7 @@ Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint is
            an hour on the machines with the tables).
 Store      the job's status and checkpoint go into the store, not onto the disk (RemoteFox 14 Oct); a job of this
            machine the store lists with a live pid takes a slot even outside this runner, and a job that finds
-           another live holder with an older start in the store gives up (exit 3). The job's name (checkpoint,
+           another live holder named in the store's in-flight record gives up (exit 3). The job's name (checkpoint,
            output) is derived from its arguments as lamac.py does.
 Stop       every machine runs exactly one runner, the unit voynich-lamac-queue, and the unit stays running: the
            pool is operated through the control plane below, ssh is for debugging and bootstrapping (RemoteFox

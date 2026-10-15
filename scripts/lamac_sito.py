@@ -105,7 +105,7 @@ def main() -> None:
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
-        lamac.yield_to_older_holder(args.checkpoint, started_at)
+        lamac.yield_to_holder(args.checkpoint, started_at)
     records = current_records(json.loads(args.checkpoint.read_text()).get("records", [])) if args.checkpoint and args.checkpoint.exists() else []
     done = {r["program"] for r in records}
     programs = read_programs(programs_file(args.programs), args.shard, args.shards) if args.programs != "smoke" else [wp.Program(2, ("below",), "proj_below")]
@@ -471,7 +471,7 @@ def save(path: Path, records: list[dict], finished: bool, started_at: str) -> No
     force = finished or lamac.stop_requested() or lamac.remote_store() is None
     if not lamac.push_due(path.stem, force):
         return
-    lamac.yield_to_older_holder(path, started_at)
+    lamac.yield_to_holder(path, started_at)
     data = json.dumps({"records": records, "finished": finished, "done": {}, "plant": PLANT}, ensure_ascii=False).encode()
     if force:
         tmp = path.with_suffix(".tmp")

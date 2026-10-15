@@ -708,11 +708,11 @@ def pid_alive(pid: str) -> bool:
     return state != "Z"
 
 
-def yield_to_older_holder(checkpoint: Path, started_at: str) -> None:
+def yield_to_holder(checkpoint: Path, started_at: str) -> None:
     """
-    Two machines may hold the same job for a moment (a reaper that put back a job still alive). The one that
-    started later gives up at its next save: the store names another live holder with an older start. Exit
-    code 3 tells the queue runner "taken by another machine".
+    Two machines may hold the same job for a moment (a reaper that put back a job whose machine stood or whose
+    heartbeat lapsed). The in-flight record is the lease: the one it does not name gives up at its next save,
+    whoever started first. Exit code 3 tells the queue runner "taken by another machine".
     """
     api = remote_store()
     if api is None:
@@ -870,7 +870,7 @@ class Job:
         force = running is None or STOP_REQUESTED or remote_store() is None
         if not push_due(self.path.stem, force):
             return
-        yield_to_older_holder(self.path, self.started_at)
+        yield_to_holder(self.path, self.started_at)
         self.state["phase"] = running
         data = json.dumps(self.state).encode()
         if force:

@@ -857,14 +857,20 @@ class Api:
         return bool(state and state.get("finished"))
 
     def held_by_me(self, job: str, started_at: str) -> tuple[str, str, str] | None:
-        """(host, pid, started) of another live holder of the job that started before `started_at`, else None:
-        the job itself asks this before every save and gives up when there is one."""
+        """
+        (host, pid, started) of another live holder of the job, else None: the job itself asks this before every
+        save and gives up when there is one. The in-flight record is the lease, whoever it names runs the job,
+        no matter who started first: a notebook woken after a long suspend started earlier than the machine
+        that took the job over after its heartbeat expired, and until 15 Oct 2026 it ran on to the end for
+        nothing and overwrote the live holder's checkpoint with its older state. `started_at` is kept for the
+        message; a holder without a heartbeat is not live and does not count.
+        """
         info = self.kv_get(f"voynich/inflight/{job}")
         if not isinstance(info, dict) or (info.get("host") == self.host and str(info.get("pid")) == str(os.getpid())):
             return None
-        if self.heartbeat(job) is None or not info.get("started") or info["started"] >= started_at:
+        if self.heartbeat(job) is None:
             return None
-        return info.get("host", "?"), str(info.get("pid", "?")), info["started"]
+        return info.get("host", "?"), str(info.get("pid", "?")), str(info.get("started") or "?")
 
     def fetch_checkpoint(self, job: str) -> bytes | None:
         data = self.kv_get_bytes(f"voynich/checkpoint/{job}")

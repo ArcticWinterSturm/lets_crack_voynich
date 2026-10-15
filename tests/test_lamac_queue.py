@@ -1002,6 +1002,24 @@ def test_the_runner_log_tail_goes_to_the_store_once_a_minute(data_dir, monkeypat
     assert api.kv["voynich/log/here"].endswith("line 5")
 
 
+def test_the_inflight_record_is_the_lease_whoever_started_first():
+    class Store(lamac_api.Api):
+        def __init__(self, kv):
+            super().__init__("http://x", "b", "t", "notebook")
+            self.kv = kv
+
+        def kv_get(self, key):
+            return self.kv.get(key)
+
+    taken_over = {"voynich/inflight/sito_1": {"receipt": "r", "host": "vps", "pid": 5, "started": "2026-10-15T20:00"}, "voynich/heartbeat/sito_1": 1.0}
+    assert Store(taken_over).held_by_me("sito_1", "2026-10-15T08:00") == ("vps", "5", "2026-10-15T20:00")
+    assert Store(taken_over).held_by_me("sito_1", "2026-10-15T21:00") == ("vps", "5", "2026-10-15T20:00")
+    no_beat = {"voynich/inflight/sito_1": {"receipt": "r", "host": "vps", "pid": 5, "started": "2026-10-15T20:00"}}
+    assert Store(no_beat).held_by_me("sito_1", "2026-10-15T08:00") is None
+    mine = {"voynich/inflight/sito_1": {"receipt": "r", "host": "notebook", "pid": os.getpid(), "started": "x"}, "voynich/heartbeat/sito_1": 1.0}
+    assert Store(mine).held_by_me("sito_1", "x") is None
+
+
 def test_send_command_checks_the_argument():
     class Store(lamac_api.Api):
         def kv_put(self, key, value, ttl=None):

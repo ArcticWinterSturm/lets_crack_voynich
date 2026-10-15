@@ -64,7 +64,7 @@ def main() -> None:
     done = {r["program"] for r in records}
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     if args.checkpoint:
-        lamac.yield_to_older_holder(args.checkpoint, started_at)
+        lamac.yield_to_holder(args.checkpoint, started_at)
     lamac.install_stop()
     run_started, run_done = time.time(), 0
     for k, (prog, key) in enumerate(mine):
@@ -182,7 +182,7 @@ def record(args: argparse.Namespace, records: list[dict], line: dict, started_at
         force = lamac.remote_store() is None or lamac.stop_requested()
         if not lamac.push_due(args.checkpoint.stem, force):
             return
-        lamac.yield_to_older_holder(args.checkpoint, started_at)
+        lamac.yield_to_holder(args.checkpoint, started_at)
         data = json.dumps({"records": records, "finished": False, "done": {}}, ensure_ascii=False).encode()
         if force:
             tmp = args.checkpoint.with_suffix(".tmp")
