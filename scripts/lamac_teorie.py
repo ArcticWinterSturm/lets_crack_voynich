@@ -109,7 +109,7 @@ def main() -> None:
     sys.stdout.flush()
     job = kolo.WheelJob(args, lang, drop_cost, device, classes)
     job.pages = kolo.page_groups(pages) if args.state == "pageline" else None
-    job.name = f"teorie_o{args.open}_v{args.out}_{args.state}" + ("" if args.pieces == "items" else "_proj") + ("" if args.click == "row" else f"_{args.click}") + ("" if args.walk == "word" else f"_{args.walk}") + ("" if args.sample is None else f"_s{args.sample}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}") + lamac.piece_suffix(args)
+    job.name = f"teorie_o{args.open}_v{args.out}_{args.state}" + ("" if args.pieces == "items" else "_proj") + ("" if args.click == "row" else f"_{args.click}") + ("" if args.walk == "word" else f"_{args.walk}") + ("" if args.sample is None else f"_s{args.sample}") + f"_{args.lang}" + lamac.piece_suffix(args)
 
     if args.part != "rukopis":
         print("\n== kontrola: jazyk zašifrovaný dopředu (písmeno → místo řady → slot kola 4 pod ním → položka nad ním)")

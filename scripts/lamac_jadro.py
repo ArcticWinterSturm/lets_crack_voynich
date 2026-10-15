@@ -54,7 +54,7 @@ def main() -> None:
     lang = Language(args.lang, "medieval")
     drop_cost = lamac.unigram_entropy(lang)
     job = lamac.Job(args, lang, drop_cost)
-    job.name = f"jadro_{args.unit}_{args.lang}" + ("" if args.part == "all" else f"_{args.part}") + lamac.piece_suffix(args)
+    job.name = f"jadro_{args.unit}_{args.lang}" + lamac.piece_suffix(args)
     n_words = sum(len(l) for l in lines)
     print(f"ruka {args.hand}: {len(lines)} řádků, {n_words} slov; jader {len(counts)} typů, s {args.min}+ výskyty {len(frequent)} (kryjí {sum(counts[c] for c in frequent) / n_words:.0%} slov), prázdné jádro {counts[EMPTY] / n_words:.0%}, vzácná {sum(n for c, n in counts.items() if c not in frequent and c != EMPTY) / n_words:.0%}; jednotka {args.unit}; jazyk {args.lang}; žíhání {args.moves} tahů, nula {args.draws}x zpřeházená jádra, cena za četnosti {args.freq_cost}")
     sys.stdout.flush()

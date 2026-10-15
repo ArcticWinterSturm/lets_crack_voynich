@@ -394,11 +394,10 @@ def calibrate(book: dict, bounds: dict, known, args, rng: random.Random) -> None
 def write_status(args, k: int, n: int, program: str, run_started: float, run_done: int, records: list[dict]) -> None:
     """data/lamac_status/<job>.txt in the head form the overview reads: the program as the phase, programs per
     second as the speed, minutes left from the programs done in this run; below, how the sieve goes so far."""
-    import socket
     now = time.time()
     speed = run_done / max(1e-9, now - run_started)
     left = f"{(n - k) / speed / 60:.0f} min" if run_done else "?"
-    head = f"{args.checkpoint.stem} @{socket.gethostname()}  sito {k + 1}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+    head = f"{args.checkpoint.stem} @{lamac.machine_name()}  sito {k + 1}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
     measured = [r for r in records if "inside" in r]
     judged = [r for r in measured if r.get("gain") is not None]
     best = max(judged, key=ranking_key, default=None)

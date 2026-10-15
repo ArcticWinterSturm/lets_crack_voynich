@@ -65,7 +65,8 @@ def main() -> None:
     if args.checkpoint:
         lamac.yield_to_older_holder(args.checkpoint, started_at)
     lamac.install_stop()
-    for key in keys:
+    run_started, run_done = time.time(), 0
+    for k, key in enumerate(keys):
         if lamac.stop_requested():
             print("   zastaveno na požádání mezi programy, checkpoint uložen", flush=True)
             sys.exit(lamac.STOPPED)
@@ -73,6 +74,9 @@ def main() -> None:
         name = str(prog)
         if name in done:
             continue
+        if args.checkpoint:
+            write_status(args, k, len(keys), name, run_started, run_done, records)
+        run_done += 1
         device = ProgramDevice(wheel, prog, key)
         items = [[(li, device.cut(w)) for w in words] for li, words in enumerate(lines)]
         n_pieces = sum(len(ps) for row in items for _, ps in row)
@@ -88,7 +92,7 @@ def main() -> None:
         items = [[(state_of_line[li], ps) for _, ps in row] for li, row in enumerate(items)]
         job_args = argparse.Namespace(**vars(args))
         job_args.checkpoint = None
-        job_args.status_dir = args.status_dir
+        job_args.status_dir = None
         job = kolo.WheelJob(job_args, lang, drop_cost, device, {s: 0 for s in range(n_states)})
         job.pages = kolo.page_groups(pages) if args.state == "pageline" and device.turn_matters else None
         job.name = f"hruba_{args.shard}of{args.shards}_{args.lang}" + (f"_{args.tag}" if args.tag else "")
@@ -106,7 +110,23 @@ def main() -> None:
     if args.checkpoint:
         args.checkpoint.write_text(json.dumps({"records": records, "finished": True, "done": {}}, ensure_ascii=False))
         lamac.push_checkpoint(args.checkpoint)
+        write_status(args, len(keys), len(keys), "hotovo", run_started, run_done, records, final=True)
     print("hotovo")
+
+
+def write_status(args: argparse.Namespace, k: int, n: int, program: str, run_started: float, run_done: int, records: list[dict], final: bool = False) -> None:
+    """The status of the shard in the head form the overview reads: the program being annealed as the phase,
+    the percent and the minutes left of the shard (programs done against the programs of the shard, at the
+    pace of this run, skipped ones counted), not of the program's own anneal; below, the best program so far."""
+    now = time.time()
+    speed = run_done / max(1e-9, now - run_started)
+    left = f"{(n - k) / speed / 60:.0f} min" if run_done else "?"
+    head = f"{args.checkpoint.stem} @{lamac.machine_name()}  hruba {min(k + 1, n)}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+    annealed = [r for r in records if "skipped" not in r]
+    best = max(annealed, key=lambda r: min(r["gain"], r["vs_single"]), default=None)
+    summary = f"hotových fází: programů {len(records)}, prožíháno {len(annealed)}, vynecháno pro malé krytí {len(records) - len(annealed)}"
+    verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk proti nule {best['gain']:+.2f}, proti čtení bez kola {best['vs_single']:+.2f}" if best else "co to znamená: zatím nic k posouzení"
+    lamac.put_status(args.checkpoint.stem, f"{head}\n{summary}\n{verdict}\n", args.status_dir, force=final)
 
 
 def parse_args() -> argparse.Namespace:

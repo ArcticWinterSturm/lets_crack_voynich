@@ -188,3 +188,23 @@ def test_piece_lines_assemble_the_verdict_from_the_best_seed_of_every_phase():
     assert line.startswith("jadro_letter_ofr · kusů hotovo 6 z 6, chybí kontrola:single, rukopis:single")
     assert "kontrola: stavy 3.20 / nula 3.70 / zisk +0.50, klíč vrácen 10% → NEPROŠLA" in line
     assert "rukopis: stavy 3.70 / nula 3.72 / zisk +0.02 (rozpětí 0.00) → ✖ NE" in line
+
+
+def test_shard_line_says_what_the_estimate_is_of():
+    row = Row("hruba_0of4_latin")
+    prehled.read_progress(row, "hruba_0of4_latin @rpi5  hruba 11169/27964 k1 below sign  40%  0.05 tahů/s  zbývá 130 min  běží 200 min  12:06:44\n")
+    line = prehled.shard_line(row, 20, 200)
+    assert line.startswith("  hrubá síla latina, střípek 1/4  40 % · programů 11 168/27 964 · zbývá ")
+    assert line.endswith(" · k1 below sign = " + prehled.program_short("k1 below sign"))
+
+
+def test_rank_shard_state_and_host_come_from_the_store_statuses():
+    import time
+    fresh = {"time": time.time() - 60, "text": "hruba_0of4_latin @rpi5  hruba 1/2 x  0%"}
+    old = {"time": time.time() - 3600, "text": "hruba_1of4_latin @rfoxstaging  hruba 1/2 x  0%"}
+    assert rank.shard_state({"finished": True}, None) == "hotovo"
+    assert rank.shard_state({}, fresh) == "běží"
+    assert rank.shard_state({}, old) == "stojí"
+    assert rank.shard_state({}, None) == "stojí"
+    assert rank.shard_host(fresh) == "rpi5"
+    assert rank.shard_host(None) == ""

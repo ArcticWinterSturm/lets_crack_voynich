@@ -360,11 +360,14 @@ def waiting_lines(rows: list[Row]) -> list[str]:
 
 
 def shard_line(r: Row, bar_w: int, width: int) -> str:
-    """`síto řezy 2/3, střípek 37/120   49 % · zbývá 48m · k2 above sign = k2: ven · opiš značku`: whole, never cut
-    (RemoteFox 14 Oct: the line must not end in the middle of the program)."""
+    """`síto řezy 2/3, střípek 37/120   49 % · programů 4 560/9 321 · zbývá 48m · k2 above sign = k2: ven · opiš
+    značku`: the percent and the time left are the shard's (programs done of its programs), the program at the end
+    is the one running now; whole, never cut (RemoteFox 14 Oct: the line must not end in the middle of the program)."""
     code = current_program(r)
     now = f" · {code} = {program_short(code)}" if code else (f" · {r.phase_text}" if r.phase_text else "")
-    return f"  {shard_label(r.name):<30} {r.pct:3.0f} % · zbývá {short(r.left):>6}{now}"
+    m = re.match(r"(?:sito|hruba) (\d+)/(\d+)", r.phase_text)
+    programs = f" · programů {int(m.group(1)) - 1:,}/{int(m.group(2)):,}".replace(",", " ") if m else ""
+    return f"  {shard_label(r.name):<30} {r.pct:3.0f} %{programs} · zbývá {short(r.left):>6}{now}"
 
 
 def header_lines(rows: list[Row]) -> list[str]:

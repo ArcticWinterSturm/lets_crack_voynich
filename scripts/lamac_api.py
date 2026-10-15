@@ -137,6 +137,16 @@ def describe_order(order: dict) -> str:
     return order.get("command", "?") + (f" {order['job']}" if order.get("job") else "")
 
 
+def machine_name(path: Path = CONFIG) -> str:
+    """How this machine calls itself in heartbeats, in-flight records and the statuses of its jobs: `host` of the
+    config, the hostname only without one (15 Oct 2026: a borrowed box called itself debian)."""
+    if path.exists():
+        host = tomllib.loads(path.read_text()).get("host")
+        if host:
+            return host
+    return socket.gethostname()
+
+
 @dataclass(frozen=True)
 class Api:
     url: str
@@ -159,7 +169,7 @@ class Api:
             raise FileNotFoundError(f"{path}: run scripts/lamac_api_setup.py first")
         cfg = tomllib.loads(path.read_text())
         basic = base64.b64encode(f"{cfg['basic_user']}:{cfg['basic_password']}".encode()).decode()
-        return cls(cfg["url"].rstrip("/"), basic, cfg["token"], cfg.get("host") or socket.gethostname())
+        return cls(cfg["url"].rstrip("/"), basic, cfg["token"], machine_name(path))
 
     def call(self, method: str, path: str, body: dict | list | bytes | None = None, content_type: str = "application/json") -> object:
         data = body if isinstance(body, bytes) or body is None else json.dumps(body, ensure_ascii=False).encode()

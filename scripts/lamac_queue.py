@@ -460,8 +460,9 @@ def part_suffix(values: dict[str, str]) -> str:
 
 
 def breaker_processes() -> dict[int, str]:
-    """Every breaker job process of this user on this machine (a scripts/lamac_*.py other than the runner):
-    pid -> the job's name from its --checkpoint, "?" without one."""
+    """Every breaker job process of this user on this machine: a scripts/lamac_*.py with a --checkpoint, pid -> the
+    job's name from it. The runner, the puller, the overview and a run by hand without a checkpoint are not jobs
+    and are left alone (15 Oct 2026: the first version killed the puller on the Pi)."""
     me, uid, found = os.getpid(), os.getuid(), {}
     for d in Path("/proc").iterdir():
         if not d.name.isdigit() or int(d.name) == me:
@@ -472,10 +473,9 @@ def breaker_processes() -> dict[int, str]:
             parts = (d / "cmdline").read_bytes().decode(errors="replace").split("\0")
         except OSError:
             continue
-        if not any(re.search(r"scripts/lamac_(?!queue\.py)\w+\.py$", p) for p in parts):
+        if not any(re.search(r"scripts/lamac_(?!queue\.py)\w+\.py$", p) for p in parts) or "--checkpoint" not in parts[:-1]:
             continue
-        name = Path(parts[parts.index("--checkpoint") + 1]).stem if "--checkpoint" in parts[:-1] else "?"
-        found[int(d.name)] = name
+        found[int(d.name)] = Path(parts[parts.index("--checkpoint") + 1]).stem
     return found
 
 

@@ -633,3 +633,34 @@ def test_orphan_breaker_processes_get_sigterm_at_start_and_drain(data_dir):
     procs[0][1].returncode = queue.STOPPED
     r.drain()
     assert sorted(sent) == [(1000, queue.signal.SIGTERM), (4242, queue.signal.SIGTERM)]
+
+
+def test_job_name_tail_is_the_same_in_the_runner_and_in_the_job():
+    """The runner names the checkpoint from the command line, the job names its status from its args: one name."""
+    import argparse
+    import lamac
+    for values, args in ((
+        {"--part": "kontrola"}, argparse.Namespace(part="kontrola")),
+        ({"--phase": "rukopis:null1", "--seed": "2"}, argparse.Namespace(part="rukopis", phase="rukopis:null1", seed=2)),
+        ({"--phase": "kontrola:states"}, argparse.Namespace(part="kontrola", phase="kontrola:states", seed=None)),
+        ({}, argparse.Namespace(part="all")),
+    ):
+        assert queue.part_suffix(values) == lamac.piece_suffix(args), values
+    assert queue.job_name(["teorie:", "--open", "2", "--out", "1", "--state", "page", "--lang", "ofr", "--sample", "6", "--phase", "kontrola:null0", "--seed", "0"]) == "teorie_o2_v1_page_s6_ofr_kontrola-null0_s0"
+
+
+def test_hruba_status_is_the_shards_progress_not_the_programs(tmp_path, monkeypatch):
+    import argparse
+    import lamac_prehled
+    import lamac_hruba
+    monkeypatch.setenv("VOYNICH_OFFLINE", "1")
+    args = argparse.Namespace(checkpoint=tmp_path / "hruba_0of4_latin.json", status_dir=tmp_path)
+    records = [{"program": "k1 below sign", "gain": -0.5, "vs_single": -1.2}, {"program": "k2 next whole", "skipped": "málo kusů"}]
+    lamac_hruba.write_status(args, 7000, 27964, "k1 above half1", time.time() - 600, 10, records)
+    text = (tmp_path / "hruba_0of4_latin.txt").read_text()
+    row = lamac_prehled.Row("hruba_0of4_latin")
+    lamac_prehled.read_progress(row, text)
+    assert row.phase_text == "hruba 7001/27964 · k1 above half1"
+    assert row.pct == 25.0
+    assert 20000 < row.left < 22000
+    assert "nejlepší zatím k1 below sign" in text

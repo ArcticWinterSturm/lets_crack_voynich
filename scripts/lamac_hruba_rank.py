@@ -26,6 +26,7 @@ from lamac_prehled import balls  # noqa: E402
 from lamac_prehled import program_words  # noqa: E402
 from lamac_prehled import LANGUAGE_NAMES  # noqa: E402
 from lamac_prehled import checkpoint_states  # noqa: E402
+from lamac_prehled import remote_statuses  # noqa: E402
 
 STALE_MINUTES = 9
 TABLES_TOTAL = {"": 111859}
@@ -62,8 +63,9 @@ def main() -> None:
 
 def read_shards(lang: str | None) -> list[dict]:
     """Every shard with its language, state (hotovo, běží, stojí) and records: from the store and the local
-    files (checkpoint_states), plus the put-aside files."""
-    states = dict(checkpoint_states(set()))
+    files (checkpoint_states), plus the put-aside files; the state and the machine from the statuses in the store."""
+    statuses = remote_statuses()
+    states = dict(checkpoint_states(set(), {job: float(v.get("time") or 0) for job, v in statuses.items()}))
     for folder in ("zpracovano", "stare"):
         for path in sorted((DATA / "checkpoints" / folder).glob("hruba_*.json")):
             if ".sync-conflict-" not in path.name:
@@ -73,30 +75,26 @@ def read_shards(lang: str | None) -> list[dict]:
         m = re.match(r"hruba_(\d+)of(\d+)_([a-z]+)(?:_(\w+))?$", name)
         if not m or saved is None or (lang and m.group(3) != lang):
             continue
-        shards.append({"name": name, "shard": int(m.group(1)), "shards": int(m.group(2)), "lang": m.group(3), "tag": m.group(4) or "", "state": shard_state(name, saved), "host": shard_host(name), "records": saved.get("records", [])})
+        shards.append({"name": name, "shard": int(m.group(1)), "shards": int(m.group(2)), "lang": m.group(3), "tag": m.group(4) or "", "state": shard_state(saved, statuses.get(name)), "host": shard_host(statuses.get(name)), "records": saved.get("records", [])})
     for shard in shards:
         for r in shard["records"]:
             r["lang"] = shard["lang"]
     return shards
 
 
-def shard_state(name: str, saved: dict) -> str:
+def shard_state(saved: dict, status: dict | None) -> str:
+    """hotovo by the checkpoint; běží with a status fresher than STALE_MINUTES; stojí otherwise."""
     if saved.get("finished"):
         return "hotovo"
-    status = DATA / "lamac_status" / f"{name}.txt"
-    if status.exists() and (time.time() - status.stat().st_mtime) / 60 < STALE_MINUTES:
+    if status and (time.time() - float(status.get("time") or 0)) / 60 < STALE_MINUTES:
         return "běží"
     return "stojí"
 
 
-def shard_host(name: str) -> str:
-    """The machine named in the shard's status file, or nothing."""
-    for folder in ("", "hotovo"):
-        status = DATA / "lamac_status" / folder / f"{name}.txt"
-        if status.exists():
-            m = re.search(r"@(\S+)", status.read_text())
-            return m.group(1) if m else ""
-    return ""
+def shard_host(status: dict | None) -> str:
+    """The machine named in the shard's status (`job @host ...`), or nothing."""
+    m = re.search(r"@(\S+)", status["text"]) if status else None
+    return m.group(1) if m else ""
 
 
 def shard_lines(shards: list[dict]) -> list[str]:

@@ -60,7 +60,6 @@ from __future__ import annotations
 
 import os
 import re
-import socket
 import sys
 import json
 import math
@@ -78,6 +77,7 @@ from label_pages import read as read_pages  # noqa: E402
 from quarter_walk import klass  # noqa: E402
 from language_model import ioc  # noqa: E402
 from language_model import Language  # noqa: E402
+from lamac_api import machine_name  # noqa: E402
 from lamac_api import checkpoint_progress  # noqa: E402
 
 SIGNS = re.compile(r"ai*[nrlm]|c[ktpf]h|ch|sh|i+|.")
@@ -624,9 +624,13 @@ def pull_checkpoint(path: Path) -> None:
 
 
 def piece_suffix(args: argparse.Namespace) -> str:
-    """What a piece of a run (one phase, one seed) adds to the job's name: `_rukopis-null1_s2`."""
+    """What a part or a piece of a run adds to the job's name: `_kontrola` for a part, `_rukopis-null1_s2` for a
+    piece (one phase, one seed; the part is in the phase). The runner's part_suffix builds the same from the
+    command line, so the checkpoint and the status of a job share one name."""
     phase, seed = getattr(args, "phase", None), getattr(args, "seed", None)
-    return ("" if not phase else f"_{phase.replace(':', '-')}") + ("" if seed is None else f"_s{seed}")
+    if phase:
+        return f"_{phase.replace(':', '-')}" + ("" if seed is None else f"_s{seed}")
+    return "" if getattr(args, "part", "all") == "all" else f"_{args.part}"
 
 
 def is_my_phase(args: argparse.Namespace, name: str) -> bool:
@@ -724,7 +728,7 @@ class Job:
         self.path = args.checkpoint
         if getattr(args, "phase", None):
             args.part = args.phase.split(":")[0]
-        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if not getattr(args, "control_text", None) else f"_ctext_{args.control_text.split('_')[1]}") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.tie_cost == 0.5 else f"_tie{args.tie_cost:g}") + ("" if args.null == "random" else f"_null{args.null}") + ("" if args.part == "all" else f"_{args.part}")
+        self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if not getattr(args, "control_text", None) else f"_ctext_{args.control_text.split('_')[1]}") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.tie_cost == 0.5 else f"_tie{args.tie_cost:g}") + ("" if args.null == "random" else f"_null{args.null}") + piece_suffix(args)
         self.started = time.time()
         self.started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
         self.status_at = 0.0
@@ -757,10 +761,11 @@ class Job:
         """
         The state of the job for `watch`, in data/lamac_status/<job>.txt: the phase, the move, the speed, and the
         bits on a gauge from the floor (the plain text of the language) to the start (a random key); ● the best,
-        ○ the current; the goal is the floor plus 0.25. Finished phases with their numbers below.
+        ○ the current; the goal is the floor plus 0.25. Finished phases with their numbers below. A job run
+        inside another one (the brute force anneals a job per program) has no status dir and writes nothing.
         """
         now = time.time()
-        if now - self.status_at < STATUS_SECONDS:
+        if self.args.status_dir is None or now - self.status_at < STATUS_SECONDS:
             return
         self.status_at = now
         speed = moves_done / max(1e-9, now - phase_started)
@@ -768,7 +773,7 @@ class Job:
         k = self.phases.index(phase) + 1 if phase in self.phases else 0
         part, sub = phase.split(":")
         label = {"single": "jeden klíč", "states": "klíče po stavech"}.get(sub, "nula " + sub[4:])
-        head = (f"{self.name} @{socket.gethostname()}  {part} {k}/{len(self.phases)} {label}  {move / self.args.moves:.0%}  {speed:,.0f} tahů/s  "
+        head = (f"{self.name} @{machine_name()}  {part} {k}/{len(self.phases)} {label}  {move / self.args.moves:.0%}  {speed:,.0f} tahů/s  "
                 f"zbývá {left}  běží {(now - self.started) / 60:.0f} min  {time.strftime('%H:%M:%S')}")
         gauge = self.gauge(cur, best, floor, start_bits, manuscript=part == "rukopis")
         done = [(p.split(":")[1], v["bits"]) for p, v in self.state["done"].items() if p.startswith(part + ":")]
@@ -781,13 +786,15 @@ class Job:
 
     def final_status(self, part: str, floor: float) -> None:
         """The status file after the last phase of a part: all phases done, the verdict."""
+        if self.args.status_dir is None:
+            return
         done = [(p.split(":")[1], v["bits"]) for p, v in self.state["done"].items() if p.startswith(part + ":")]
         summary = " · ".join(f"{ {'single': 'jeden klíč', 'states': 'stavy'}.get(n, 'nula') } {b:.2f}" for n, b in done) or "–"
         verdict = self.verdict(part, done, floor)
         sample = self.state["done"].get(f"{part}:states", {}).get("sample")
         if sample:
             verdict += f"\nrozluštěno (první řádek): {sample}"
-        text = f"{self.name} @{socket.gethostname()}  {part} HOTOVO  {time.strftime('%H:%M:%S')}  (celý výpis: data/lamac_{self.name}_run.txt)\nhotové fáze: {summary}{verdict}\n"
+        text = f"{self.name} @{machine_name()}  {part} HOTOVO  {time.strftime('%H:%M:%S')}  (celý výpis: data/lamac_{self.name}_run.txt)\nhotové fáze: {summary}{verdict}\n"
         put_status(self.name, text, self.args.status_dir, force=True)
 
     @staticmethod
