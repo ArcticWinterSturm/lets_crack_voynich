@@ -6,10 +6,11 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 15. 10. 2026, 09:18. Síto programů kola (I122) dobíhá: první seznam (111 859 programů, 3 řezy) má 65 / 90 / 87 % programů změřeno, zbytek doběhne během dne; pak souhrn. Druhý seznam (opisy 1 až 3 znaků, slepení „z kruhu 3 nebo 1“, 631 256 tabulek) pro síto teprve vznikne. Tabulka I121 je hotová. Střípky hrubé síly latiny a italštiny a tři běhy teorie `_s6` jedou po sítu.
+Stav k 15. 10. 2026, 12:50. Síto programů kola (I122) nad prvním seznamem je hotové a zapsané (ne). Druhý seznam (opisy 1 až 3 znaků, slepení „z kruhu 3 nebo 1“, 631 256 tabulek) pro síto teprve vznikne. Střípky hrubé síly latiny a italštiny jedou; tři teorie `_s6` jedou po kusech (fáze × seed), verdikt skládá přehled.
 
 ## 15. 10. 2026
 
+- 12:50 · **Síto programů kola (I122) nad prvním seznamem: ne.** 111 859 programů × 3 řezy; nejlepší zisk +7 / +9 / +9 měr (7/36 proti nule 0; 11/36 proti 2; 11/36 proti 2), zasazená šifra dala 27/36, rukopis 36/36. Slova knihy nejvýš +26,1 / +32,3 / +28,4 b. nad nulou (`k4 next facing whole`, `k3 above next proj_below`, `k4 above opposite half1 + above next half2`): opis celé položky dává slova knihy, ne její statistiku. Nula bez verdiktu u čtvrtiny programů. Druhý seznam (opisy 1 až 3 znaků, slepení) neměřen. → `scripts/lamac_sito.py`, `data/lamac_sito_summary_run.txt`, FAKTA I122
 - 09:18 · **Jádro slova jako písmeno ani slabika text nečte, tabulka I121 dokončena (20 z 20 běhů):** zbylých 11 běhů dává rukopis −0,01 až +0,03 bitu nad nulou (rozpětí nul do 0,018), slovník 3 až 16 %; kontrola prošla u 6 z nich (+0,33 až +0,69), u 5 klíč nevrácen (písmeno frm, castilian; slabika castilian, me, enhg), ty jsou slabé. → `scripts/lamac_jadro.py`, `data/lamac_jadro_*_run.txt`, `docs/FAKTA.md` I121, [zápis](docs/EXPERIMENTY.md#jadro-slova-jako-pismeno-nebo-slabika-i121)
 - 00:27 · **Síto programů zasazenou šifru najde.** Reference = vlastní text zašifrovaný `k2 below proj_below`; mezi 60 náhodnými programy 1. místo ze 44 posouzených, zisk +11 měr (27/36 proti nule 16), slova knihy 37,1 % proti 11,2 %, druhý +0. Oprava síta: nula přes stejnou bránu počtů, zdegenerované programy (druhů pod ×0,2 knihy) ven; dřívější žebříček „+39 b.“ byl artefakt nuly bez slov (8 457 z 29 487 záznamů). Známý program branou projde na 5 seedech (nejníž ×0,25). → `scripts/lamac_sito.py --plant`, `data/lamac_sito_plant_run.txt`, `docs/FAKTA.md` I122
 

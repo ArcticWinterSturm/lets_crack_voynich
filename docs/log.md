@@ -107,3 +107,9 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - písmeno: italianmed 3,848 / nula 3,856 / +0,01 (kontrola +0,69, slovník 0,05); frm 3,549 / 3,578 / +0,03 (+0,21, klíč nevrácen; 0,03); enhg 3,746 / 3,759 / +0,01 (+0,53; 0,14); occitan 3,706 / 3,738 / +0,03 (+0,50; 0,11); me 3,926 / 3,931 / +0,01 (+0,66; 0,12); castilian 3,765 / 3,795 / +0,03 (+0,41, klíč nevrácen; 0,07)
 - slabika: frm 3,585 / 3,576 / −0,01 (+0,39; 0,03); occitan 3,710 / 3,733 / +0,02 (+0,33; 0,11); castilian 3,786 / 3,790 / +0,00 (+0,42, klíč nevrácen; 0,09); me 3,905 / 3,931 / +0,03 (+0,36, klíč nevrácen; 0,11); enhg 3,717 / 3,751 / +0,03 (+0,41, klíč nevrácen; 0,16)
 - rozpětí nul 0,003 až 0,018; práh 0,10 → I121: ne (15 běhů s prošlou kontrolou), slabé (5 bez vráceného klíče); tabulka 20 z 20 hotová
+
+### 15. 10. 12:50 · Síto programů kola, první seznam celý (`lamac_sito.py`, `data/lamac_sito_summary_run.txt`; voynich-bf)
+- řezy 2/3; 2/3 + 1/2; 2/3 + 3/4: s mírami 58 911 / 70 772 / 70 546, zdegenerovaných 52 948 / 41 041 / 41 313, nula bez verdiktu 28 504 / 27 120 / 25 779
+- nad nulou 9 146 z 30 407 / 14 181 z 43 652 / 13 763 z 44 767; nejlepší zisk +7 / +9 / +9 měr (7/36 proti 0; 11/36 proti 2; 11/36 proti 2); zasazená šifra 27/36, rukopis 36/36
+- slova knihy nejvýš +26,1 / +32,3 / +28,4 b. nad nulou; vedou opisy celé položky (`whole`) a průmětu
+- → I122: ne pro první seznam; druhý seznam (opisy 1 až 3 znaků, slepení, 631 256 tabulek) neměřen

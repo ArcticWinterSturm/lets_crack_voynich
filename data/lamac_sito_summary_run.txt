@@ -1,0 +1,10 @@
+── síto programů kola ──  francouzštinu zašifruj programem kola a změř: koncovky a rámy proti rukopisu (víc než 2× = ven), 36 měr v rozpětí B, slova knihy; nula = zamíchané prstence; platí jen odstup od nuly
+   řezy 2/3         ████████████████████ 100 %  programů 111 859 z 111 859 · zdegenerovaných 52 948 · s mírami 58 911 · nula selhala u 28 504 · neběží
+      nad nulou 9146 z 30407 · nejlepší zisk +7 měr (7/36 proti 0): k3 above next proj_above + facing above proj_above
+      slova knihy nejvíc nad nulou +26.1 b. (28.2% proti 2.1%): k4 next facing whole   (nula bez slov knihy u 4040, ty se neřadí)
+   řezy 2/3 + 1/2   ████████████████████ 100 %  programů 111 859 z 111 859 · zdegenerovaných 41 041 · s mírami 70 772 · nula selhala u 27 120 · neběží
+      nad nulou 14181 z 43652 · nejlepší zisk +9 měr (11/36 proti 2): k2 below below whole + quarter opposite proj_below
+      slova knihy nejvíc nad nulou +32.3 b. (55.7% proti 23.4%): k3 above next proj_below   (nula bez slov knihy u 3451, ty se neřadí)
+   řezy 2/3 + 3/4   ████████████████████ 100 %  programů 111 859 z 111 859 · zdegenerovaných 41 313 · s mírami 70 546 · nula selhala u 25 779 · neběží
+      nad nulou 13763 z 44767 · nejlepší zisk +9 měr (11/36 proti 2): k3 below quarter proj_above + next next proj_below
+      slova knihy nejvíc nad nulou +28.4 b. (32.2% proti 3.8%): k4 above opposite half1 + above next half2   (nula bez slov knihy u 3169, ty se neřadí)

@@ -83,3 +83,4 @@ Dál v tomhle pořadí:
 
 - **`.venv` v Syncthingu** (věc RemoteFox); **konfliktní kopie po `clean_sync.py`** ručně; **`ruff`/`black`** nejsou.
 - **Mimo axiom, nedělá se, dokud RemoteFox neřekne** ([archiv](docs/archiv/TODO_2026-10-13.md#ted)): úkoly o tom, zda je to šifra či generátor a zda slova navazují: N1 stroj, kde pravidla padají sama; N10 šev proti jazykům; T11 přeházení slov v řádku (F25, F28); N9 (c) kolo jako návod bez obsahu; oddíl 3: stroj lepící kusy, zdroj vzácných tvarů, obliba archu, kontrola s umělým vstupem, lokalita bez obsahu, M10, návod pro písaře.
+- Síto programů kola nad druhým seznamem (opisy 1 až 3 znaků, slepení „z kruhu 3 nebo 1“, 631 256 tabulek): seznam vygenerovat a prosít jako první (I122).
