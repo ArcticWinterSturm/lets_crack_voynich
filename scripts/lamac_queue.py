@@ -15,8 +15,11 @@ Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint is
            taken first when the priority puts it first) everywhere, `pomalu` last; a job of a family the priority calls slow is
            requeued under `pomalu` when taken; and only while MemAvailable stays above --mem-floor
            (a theory job takes about 1 GB; the VPS died of OOM on 12 Oct); a launched job gets a few seconds to
-           settle before the memory is read again. A job that failed here is left to the other machines
-           for an hour (FAIL_COOLDOWN), so a crash does not loop every round.
+           settle before the memory is read again. A job this runner stopped itself (make_room, the order
+           `stop`) or that died unasked (SIGKILL: the OOM killer) is left to the other machines for an hour
+           (FAIL_COOLDOWN), so it does not loop every round; one stopped by SIGTERM from outside (drain, deploy)
+           or found gone at adoption is taken again at once (15 Oct 2026: every deploy cost the brute force
+           an hour on the machines with the tables).
 Store      the job's status and checkpoint go into the store, not onto the disk (RemoteFox 14 Oct); a job of this
            machine the store lists with a live pid takes a slot even outside this runner, and a job that finds
            another live holder with an older start in the store gives up (exit 3). The job's name (checkpoint,
@@ -61,6 +64,7 @@ HEARTBEAT_EVERY = 60
 LAUNCH_SETTLE_SECONDS = 8
 LOCK_MINUTES = 15
 FAIL_COOLDOWN = 3600
+VANISHED = -1000
 TAKEN_ELSEWHERE = 3
 STOPPED = 4
 DRAIN_SECONDS = 120
@@ -171,7 +175,7 @@ class Adopted:
             pid, status = os.waitpid(self.pid, os.WNOHANG)
         except ChildProcessError:
             if not lamac.pid_alive(str(self.pid)):
-                self.returncode = 0 if self.is_finished(self.name) else -1
+                self.returncode = 0 if self.is_finished(self.name) else VANISHED
             return self.returncode
         if pid == self.pid:
             self.returncode = os.waitstatus_to_exitcode(status)
@@ -316,11 +320,17 @@ class Runner:
                 self.api.ack(r.receipt)
                 self.api.clear_inflight(name)
                 log(f"spadla {name} (návratový kód {r.proc.returncode}), uložena do DLQ {receipt}; čeká na opravu")
+            elif r.proc.returncode == VANISHED:
+                self.api.put_back(r.receipt)
+                self.api.clear_inflight(name)
+                log(f"{name} tu už neběží (adoptovaná, bez návratového kódu), vrácena do fronty")
             else:
                 self.api.put_back(r.receipt)
                 self.api.clear_inflight(name)
-                self.failed_at[name] = time.time()
-                log(f"zabita {name} (signál {-r.proc.returncode}), vrácena do fronty; tady ji hodinu neberu")
+                asked = -r.proc.returncode == signal.SIGTERM
+                if not asked:
+                    self.failed_at[name] = time.time()
+                log(f"zabita {name} (signál {-r.proc.returncode}), vrácena do fronty" + ("" if asked else "; tady ji hodinu neberu"))
 
     def heartbeats(self) -> None:
         for name in self.running:

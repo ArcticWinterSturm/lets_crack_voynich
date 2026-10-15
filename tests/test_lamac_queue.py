@@ -182,7 +182,7 @@ def test_finished_job_is_acked_and_failed_job_put_back(data_dir):
     r.round()
     (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
     procs[0][1].returncode = 0
-    procs[1][1].returncode = -15
+    procs[1][1].returncode = -queue.signal.SIGKILL
     r.round()
     assert api.acked == ["r0"]
     assert [line for _, line, _ in api.visible] == ["jadro: --unit syllable --lang ofr"]
@@ -320,7 +320,8 @@ def test_runner_adopts_jobs_its_machine_already_runs(data_dir):
     assert api.heartbeat("teorie_o2_v13_page_ofr") is not None and procs == []
     r.running["teorie_o2_v13_page_ofr"].proc.pid = 999999
     r.round()
-    assert [rc for rc, _, _ in api.visible] == [receipt] and "teorie_o2_v13_page_ofr" not in api.inflight()
+    assert api.visible == [] and [j.name for j, _ in procs] == ["teorie_o2_v13_page_ofr"]
+    assert api.inflight()["teorie_o2_v13_page_ofr"]["pid"] == procs[0][1].pid
 
 
 def test_adopted_job_that_finished_is_acked_with_a_result(data_dir):
@@ -514,7 +515,7 @@ def test_adopted_stranger_is_watched_by_pid(monkeypatch):
     monkeypatch.setattr(queue.lamac, "pid_alive", lambda pid: pid == "7")
     assert queue.Adopted(7, "x", lambda name: False).poll() is None
     assert queue.Adopted(8, "x", lambda name: True).poll() == 0
-    assert queue.Adopted(9, "x", lambda name: False).poll() == -1
+    assert queue.Adopted(9, "x", lambda name: False).poll() == queue.VANISHED
 
 
 def test_adopt_settles_a_job_that_ended_meanwhile(monkeypatch):
@@ -664,6 +665,24 @@ def test_hruba_status_is_the_shards_progress_not_the_programs(tmp_path, monkeypa
     assert row.pct == 25.0
     assert 20000 < row.left < 22000
     assert "nejlepší zatím k1 below sign" in text
+
+
+def test_only_an_unasked_death_or_the_runners_own_stop_cools_a_job_down(data_dir):
+    """SIGTERM from outside (drain, deploy) and a process found gone at adoption: back into the queue, taken again
+    at once. SIGKILL (the OOM killer): an hour elsewhere."""
+    api = FakeApi()
+    api.add("--variant states64 --lang ofr")
+    api.add("--variant states64 --lang latin")
+    api.add("--variant states64 --lang italianmed")
+    r, procs = runner(api, slots=3)
+    r.round()
+    procs[0][1].returncode = -queue.signal.SIGTERM
+    procs[1][1].returncode = queue.VANISHED
+    procs[2][1].returncode = -queue.signal.SIGKILL
+    r.round()
+    assert "states64_ofr" not in r.failed_at
+    assert "states64_latin" not in r.failed_at
+    assert "states64_italianmed" in r.failed_at
 
 
 def test_a_job_in_cooldown_does_not_block_the_jobs_behind_it(data_dir):
