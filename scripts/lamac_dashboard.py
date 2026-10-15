@@ -40,13 +40,21 @@ BALL_GLYPHS = re.compile(r"[●○]{4}|·{4}")
 JOB_IN_PARENS = re.compile(r"\(([a-z][a-z0-9.\-]*_[a-z0-9_.\-]*)\)")
 LEVEL_WORDS = {0: "žádná", 1: "nejasná", 2: "malá", 3: "je", 4: "velká", None: "neví"}
 STORE_DOWN = "store nedostupný, poslední stav z lokálních checkpointů"
-CHART_WIDTH = 760
+CHART_WIDTH = 1100
 CHART_HEIGHT = 220
 CHART_MARGIN = {"left": 34, "right": 6, "top": 10, "bottom": 22}
 PLOT_AREA = (CHART_MARGIN["left"], CHART_MARGIN["top"], CHART_WIDTH - CHART_MARGIN["left"] - CHART_MARGIN["right"], CHART_HEIGHT - CHART_MARGIN["top"] - CHART_MARGIN["bottom"])
 SERIES_SLOTS = 8
 QUEUE_TOPICS = ("sito", "hruba", "hruba_v2", "pomalu", "cpu", "test", "skipped")
 QUEUE_TOPIC_WORDS = {"sito": "síto", "hruba": "hrubá síla", "hruba_v2": "hrubá síla v2", "pomalu": "teorie/pomalé", "skipped": "odložené"}
+HEX_ACROSS = 26.0
+HEX_RADIUS = 15.0
+HEX_HUE_START = 120
+HEX_HUE_END = 55
+HEX_SATURATION_LIGHTNESS = "70%,45%"
+HEX_LABEL_HEIGHT = 16.0
+HEX_CLUSTER_GAP = 22.0
+HEX_LABEL_CHAR = 6.2
 
 
 def main() -> None:
@@ -119,7 +127,7 @@ def machines_html() -> str:
         return ""
 
     now = time.time()
-    hosts = sorted(set(lamac_prehled.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []), key=lamac_prehled.host_order)
+    hosts = pool_hosts(view)
     cells = []
     for host in hosts:
         beat = view.machines.get(host)
@@ -142,6 +150,11 @@ def machines_html() -> str:
     return f'<section><h2>Stroje</h2>{hint("machines")}<div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div></section>'
 
 
+def pool_hosts(view: lamac_prehled.StoreView) -> list[str]:
+    """The known machines, those beating and those the store lists, in the overview's machine order."""
+    return sorted(set(lamac_prehled.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []), key=lamac_prehled.host_order)
+
+
 def core_time_html() -> str:
     """
     The core time the runners report (lamac_metrics): per machine the cores busy now (its beat), core-hours
@@ -154,7 +167,7 @@ def core_time_html() -> str:
 
     now = time.time()
     hours = lamac_metrics.chart_hours(now)
-    hosts = sorted(set(lamac_prehled.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []), key=lamac_prehled.host_order)
+    hosts = pool_hosts(view)
     try:
         per_host = lamac_metrics.read_core_time(view.api, hosts, lamac_metrics.midnight(now), hours[0])
     except (OSError, ValueError):
@@ -207,7 +220,7 @@ def cores_chart_svg(series: dict[str, list[float]], hours: list[float], colours:
     slot = plot_w / len(hours)
     bar = max(1.0, slot - 2)
 
-    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" width="{CHART_WIDTH}" height="{CHART_HEIGHT}" role="img" aria-label="počítající jádra po hodinách za posledních 24 hodin">', grid]
+    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" role="img" aria-label="počítající jádra po hodinách za posledních 24 hodin">', grid]
 
     base = [0.0] * len(hours)
     for host, values in series.items():
@@ -301,7 +314,7 @@ def queue_chart_svg(waiting: dict[str, list[float]], in_flight: list[float | Non
     slot = plot_w / len(starts)
     bar = max(1.0, slot - 1)
 
-    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" width="{CHART_WIDTH}" height="{CHART_HEIGHT}" role="img" aria-label="čekající úlohy po deseti minutách za posledních 24 hodin">', grid]
+    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" role="img" aria-label="čekající úlohy po deseti minutách za posledních 24 hodin">', grid]
     base = [0.0] * len(starts)
     for topic, values in waiting.items():
         rects = []
@@ -354,7 +367,7 @@ def jobs_html(rows: list[Row]) -> str:
     """Under every machine what runs there right now, as lamac_prehled.job_blocks lists it."""
     dead = lamac_prehled.dead_hosts(rows)
     alive = [r for r in rows if r.host not in dead and r.order in (0, 1)]
-    opening = f"<section><h2>Běží</h2>{hint('jobs')}{legend_html()}"
+    opening = f"<section><h2>Běží</h2>{hint('jobs')}{honeycomb_html(rows)}{legend_html()}"
     if not alive:
         return f'{opening}<p class="line">nic neběží</p></section>'
 
@@ -366,6 +379,97 @@ def jobs_html(rows: list[Row]) -> str:
         out.append("</table></div>")
     out.append("</section>")
     return "\n".join(out)
+
+
+def honeycomb_html(rows: list[Row]) -> str:
+    """The pool as a honeycomb over the beats: one hexagon per slot, its job's progress as colour; nothing without the store."""
+    view = lamac_prehled.store()
+    if view is None:
+        return ""
+
+    running = [r for r in rows if r.order == 0]
+    svg = honeycomb_svg(pool_hosts(view), view.machines, running)
+    return f"<h3>plást jader</h3>{hint('honeycomb')}{svg}{honeycomb_legend()}"
+
+
+def honeycomb_svg(hosts: list[str], machines: dict[str, dict], running: list[Row]) -> str:
+    """
+    One labelled cluster per machine, left to right and wrapping at the chart width; the hexagon is one <path>
+    in <defs> and every slot a <use> of it with its own fill or class and a hover title. The viewBox is always
+    the chart width, so at the page's full width a hexagon stays about HEX_ACROSS pixels across.
+    """
+    clusters = [hex_cluster(host, machines.get(host), sorted((r for r in running if r.host == host), key=lambda r: r.name)) for host in hosts]
+
+    x = y = row_height = 0.0
+    out = []
+    for width, height, body in clusters:
+        if x > 0 and x + width > CHART_WIDTH:
+            x, y, row_height = 0.0, y + row_height + HEX_CLUSTER_GAP, 0.0
+        out.append(f'<g transform="translate({x:.0f},{y:.0f})">{body}</g>')
+        row_height = max(row_height, height)
+        x += width + HEX_CLUSTER_GAP
+
+    half = HEX_ACROSS / 2
+    hexagon = f"M0 {-HEX_RADIUS:g}L{half:g} {-HEX_RADIUS / 2:g}V{HEX_RADIUS / 2:g}L0 {HEX_RADIUS:g}L{-half:g} {HEX_RADIUS / 2:g}V{-HEX_RADIUS / 2:g}Z"
+    return (
+        f'<svg class="honeycomb" viewBox="-2 -2 {CHART_WIDTH + 4} {y + row_height + 4:.0f}" role="img" aria-label="jádra strojů, barva podle toho, jak daleko je úloha">'
+        f'<defs><path id="hx" d="{hexagon}"/></defs>{"".join(out)}</svg>'
+    )
+
+
+def hex_cluster(host: str, beat: dict | None, jobs: list[Row]) -> tuple[float, float, str]:
+    """
+    A machine's label and its hexagons packed in offset rows: its jobs by name, then the slots its beat says are
+    busy with a job the rows do not know, then the free ones. A paused machine's hexagons are dashed; a machine
+    without a beat is one dotted hexagon. Returns (width, height, svg body).
+    """
+    if not beat:
+        label = host
+        cells = [("silent", "", f"{host}: nehlásí se")]
+    else:
+        paused = " paused" if beat.get("state") == "paused" else ""
+        slots, busy = int(beat.get("slots") or 0), int(beat.get("running") or 0)
+        label = f"{host} {busy}/{slots}" + (" pozastaven" if paused else "")
+        cells = [(paused.strip(), progress_fill(r.pct), job_hex_title(host, r)) for r in jobs]
+        cells += [(f"busy{paused}", "", f"{host}: běží úloha, kterou přehled nezná")] * max(0, min(busy, slots) - len(jobs))
+        cells += [(f"idle{paused}", "", f"{host}: volné místo")] * max(0, slots - len(cells))
+
+    columns = max(1, math.ceil(math.sqrt(len(cells))))
+    rows = math.ceil(len(cells) / columns)
+    body = [f'<text x="0" y="{HEX_LABEL_HEIGHT - 5:g}">{esc(label)}</text>']
+    for i, (classes, fill, title) in enumerate(cells):
+        row, column = divmod(i, columns)
+        cx = HEX_ACROSS / 2 + column * HEX_ACROSS + (HEX_ACROSS / 2 if row % 2 else 0)
+        cy = HEX_LABEL_HEIGHT + HEX_RADIUS + row * 1.5 * HEX_RADIUS
+        attributes = (f' class="{classes}"' if classes else "") + (f' fill="{fill}"' if fill else "")
+        body.append(f'<use href="#hx" x="{cx:g}" y="{cy:g}"{attributes}><title>{esc(title)}</title></use>')
+
+    width = max(columns * HEX_ACROSS + (HEX_ACROSS / 2 if rows > 1 else 0), len(label) * HEX_LABEL_CHAR)
+    height = HEX_LABEL_HEIGHT + 2 * HEX_RADIUS + max(0, rows - 1) * 1.5 * HEX_RADIUS
+    return width, height, "".join(body)
+
+
+def progress_fill(pct: float) -> str:
+    """Green at 0 %, yellow at 100 %: the hue walks from HEX_HUE_START to HEX_HUE_END at one saturation and lightness."""
+    share = max(0.0, min(100.0, pct)) / 100
+    return f"hsl({HEX_HUE_START + (HEX_HUE_END - HEX_HUE_START) * share:.0f},{HEX_SATURATION_LIGHTNESS})"
+
+
+def job_hex_title(host: str, r: Row) -> str:
+    name = lamac_prehled.shard_label(r.name) if lamac_prehled.is_shard(r.name) else lamac_prehled.human_name(r.name)
+    left = f" · zbývá {lamac_prehled.span(r.left)}" if r.left is not None else ""
+    return f"{host} · {name} · {r.pct:.0f} %{left}"
+
+
+def honeycomb_legend() -> str:
+    return (
+        '<p class="legend"><span class="key"><span class="gradient"></span>0 % … 100 % hotovo</span>'
+        f'<span class="key">{hex_key("idle")}volné</span><span class="key">{hex_key("idle paused")}pozastaveno</span></p>'
+    )
+
+
+def hex_key(classes: str) -> str:
+    return f'<svg class="hexkey" viewBox="-16 -17 32 34" width="12" height="13"><use href="#hx" class="{classes}"/></svg>'
 
 
 def job_row(r: Row) -> str:
@@ -514,6 +618,7 @@ HINTS = {
     "core_time": "Kolik práce stroje odvedly. Jádro-hodina = jedno jádro počítalo hodinu. Graf ukazuje po hodinách, kolik jader v průměru počítalo; barva = stroj, po najetí myší se ukáže rozpis.",
     "queue_time": "Kolik úloh čekalo ve frontě během posledních 24 hodin: sloupec = průměr za 10 minut, barva = druh úloh, po najetí myší rozpis; čára = kolik úloh stroje právě počítaly. Zaznamenává se jednou za minutu od prvního bodu.",
     "queue": "Úlohy čekají ve společné frontě a první volné jádro na kterémkoli stroji si vezme další; kolik čeká, je nahoře v řádku „fronta“. Tady jsou rozdělané úlohy, které teď žádný stroj nepočítá: dopočítají se z uloženého stavu (checkpointu).",
+    "honeycomb": "Jeden šestiúhelník = jedno místo pro úlohu na stroji (jedno jádro). Barva = jak daleko je úloha na něm: zelená teprve začala, žlutá končí; šedá = volné; čárkovaně = stroj je pozastavený. Po najetí myší název úlohy a kolik zbývá.",
     "jobs": "Pod každým strojem úlohy, které právě počítá: co dělá, jak daleko je, jak dlouho běží a kolik zbývá. Síto je rozdělené na střípky, každý je balík programů kola na zhruba hodinu.",
     "brute": "Lamač kola pro každý program kola hledá klíč, pod kterým se rukopis čte nejvíc jako jazyk. Měří se v bitech na znak: méně bitů = podobnější jazyku. Zisk = o kolik bitů je kolo lepší než nula; počítá se jen kladný zisk a jen s prošlou kontrolou.",
     "sieve": "Program kola je jedno pravidlo: na kterém kruhu písmeno hledat, kam se posunout a co opsat. Síto jím zašifruje francouzský text a spočítá, kolik z 36 statistik padne do rozpětí rukopisu a kolik vyjde jeho slov; řez = kde se kolo dělí mezi kruhy. „nad nulou“ = kolik programů dopadlo líp než tentýž program na přeházeném kole.",
@@ -541,6 +646,7 @@ PAGE = """<!doctype html>
 CSS = """
 tr.total td { font-weight: 600; border-top: 2px solid var(--line, #ccc); }
 :root { --bg: #f6f5f1; --card: #ffffff; --ink: #24282d; --muted: #7a7f86; --line: #e2e0d9; --accent: #3c6e8f; --hope: #c08a2e; --warn: #a8473a; }
+:root { --hex-start: hsl(120,70%,45%); --hex-end: hsl(55,70%,45%); }
 :root { --s0: #2a78d6; --s1: #eb6834; --s2: #1baf7a; --s3: #eda100; --s4: #e87ba4; --s5: #008300; --s6: #6250d6; --s7: #e34948; }
 @media (prefers-color-scheme: dark) {
   :root { --s0: #3987e5; --s1: #d95926; --s2: #199e70; --s3: #c98500; --s4: #d55181; --s5: #008300; --s6: #9085e9; --s7: #e66767; }
@@ -590,7 +696,7 @@ td.times { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .line.d1 { margin-left: 0; }
 .line.d2 { margin-left: 1.2em; }
 .line.d3 { margin-left: 2.4em; color: var(--muted); }
-svg.chart { display: block; max-width: 100%; height: auto; font-size: 11px; }
+svg.chart { display: block; width: 100%; height: auto; font-size: 11px; }
 svg.chart .grid { stroke: var(--line); stroke-width: 1; }
 svg.chart .axis { stroke: var(--muted); stroke-width: 1; }
 svg.chart .tick { fill: var(--muted); }
@@ -607,6 +713,15 @@ svg.chart .s4 { fill: var(--s4); } .swatch.s4 { background: var(--s4); }
 svg.chart .s5 { fill: var(--s5); } .swatch.s5 { background: var(--s5); }
 svg.chart .s6 { fill: var(--s6); } .swatch.s6 { background: var(--s6); }
 svg.chart .s7 { fill: var(--s7); } .swatch.s7 { background: var(--s7); }
+svg.honeycomb { display: block; width: 100%; height: auto; font-size: 11px; margin-bottom: 4px; }
+svg.honeycomb text { fill: var(--ink); }
+:is(svg.honeycomb, svg.hexkey) use { stroke: var(--card); stroke-width: 1.5; }
+:is(svg.honeycomb, svg.hexkey) use.idle { fill: var(--muted); fill-opacity: .3; }
+:is(svg.honeycomb, svg.hexkey) use.busy { fill: var(--accent); fill-opacity: .6; }
+:is(svg.honeycomb, svg.hexkey) use.paused { stroke: var(--hope); stroke-dasharray: 3 2; }
+svg.honeycomb use.silent { fill: none; stroke: var(--muted); stroke-dasharray: 1 2.5; }
+svg.hexkey { vertical-align: -2px; margin-right: 5px; overflow: visible; }
+.gradient { display: inline-block; width: 60px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; background: linear-gradient(to right, var(--hex-start), var(--hex-end)); background: linear-gradient(in hsl to right, var(--hex-start), var(--hex-end)); }
 .key { margin-right: 14px; white-space: nowrap; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
 .swatch.line { height: 2px; border-radius: 0; background: var(--ink); vertical-align: 3px; }

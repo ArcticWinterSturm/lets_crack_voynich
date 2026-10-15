@@ -116,3 +116,91 @@ def test_bar_and_dots_legend_appears_once(page):
 def test_hints_do_not_break_escaping(page):
     assert "teorie_&lt;b&gt;x&lt;/b&gt;_ofr" in page
     assert "<b>x</b>" not in page
+
+
+def honeycomb_view() -> StoreView:
+    now = time.time()
+    machines = {
+        "rpi5": {"running": 3, "slots": 3, "available_mb": 2048, "time": now, "cores": 4},
+        "vps": {"running": 0, "slots": 2, "available_mb": 1024, "time": now, "state": "paused"},
+    }
+    counts = {"ceka": 0, "bezi": 0, "vysledky": 0, "dlq": 0}
+    return StoreView(api=NoMetricsApi(), counts=counts, statuses={}, machines=machines, inflight={}, heartbeats={}, waiting=[], in_flight=[])
+
+
+def honeycomb_rows() -> list[Row]:
+    return [
+        Row("teorie_o2_v1_line_ofr", host="rpi5", order=0, pct=100.0, left=1.0),
+        Row("teorie_<b>y</b>_ofr", host="rpi5", order=0, pct=50.0),
+        Row("slovo_ofr", host="rpi5", order=0, pct=0.0, left=40.0),
+    ]
+
+
+@pytest.fixture
+def honeycomb(monkeypatch) -> str:
+    view = honeycomb_view()
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    monkeypatch.setattr(lamac_prehled, "KNOWN_MACHINES", ("rpi5", "vps"))
+    svg = lamac_dashboard.honeycomb_svg(lamac_dashboard.pool_hosts(view), view.machines, honeycomb_rows())
+    return svg
+
+
+def hexes(svg: str) -> list[str]:
+    return re.findall(r"<use [^>]*>.*?</use>", svg)
+
+
+def test_honeycomb_has_one_hexagon_per_slot(honeycomb):
+    assert len(hexes(honeycomb)) == 5
+    assert honeycomb.count('<path id="hx"') == 1
+
+
+def test_honeycomb_colours_progress_green_to_yellow(honeycomb):
+    by_title = {re.search("<title>(.*)</title>", h).group(1): h for h in hexes(honeycomb)}
+    done = next(h for t, h in by_title.items() if "100 %" in t)
+    fresh = next(h for t, h in by_title.items() if " 0 %" in t)
+    fill = re.compile(r'fill="([^"]+)"')
+    assert fill.search(done).group(1) == lamac_dashboard.progress_fill(100) != fill.search(fresh).group(1)
+    assert fill.search(fresh).group(1) == lamac_dashboard.progress_fill(0)
+    assert f"--hex-start: {lamac_dashboard.progress_fill(0)};" in lamac_dashboard.CSS
+    assert f"--hex-end: {lamac_dashboard.progress_fill(100)};" in lamac_dashboard.CSS
+
+
+def test_honeycomb_idle_and_paused(honeycomb):
+    vps = [h for h in hexes(honeycomb) if "<title>vps:" in h]
+    assert len(vps) == 2
+    assert all('class="idle paused"' in h and "volné místo" in h for h in vps)
+    assert not any("paused" in h for h in hexes(honeycomb) if "<title>rpi5" in h)
+
+
+def test_honeycomb_titles_name_percent_and_escape(honeycomb):
+    titles = re.findall("<title>(.*?)</title>", honeycomb)
+    assert any(lamac_prehled.human_name("teorie_o2_v1_line_ofr") in t and "100 %" in t and "zbývá 1 min" in t for t in titles)
+    assert any("50 %" in t for t in titles)
+    assert "<b>y</b>" not in honeycomb and "&lt;b&gt;y&lt;/b&gt;" in honeycomb
+
+
+def test_honeycomb_order_is_stable(monkeypatch):
+    view = honeycomb_view()
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    rows = honeycomb_rows()
+    assert lamac_dashboard.honeycomb_svg(["rpi5"], view.machines, rows) == lamac_dashboard.honeycomb_svg(["rpi5"], view.machines, rows[::-1])
+
+
+def test_silent_machine_is_one_dotted_hexagon():
+    svg = lamac_dashboard.honeycomb_svg(["t14"], {}, [])
+    assert len(hexes(svg)) == 1 and 'class="silent"' in svg
+
+
+def test_honeycomb_sits_above_the_legend_in_running_section(page):
+    running = page[page.index("<h2>Běží</h2>") :]
+    assert running.index("<h3>plást jader</h3>") < running.index('<svg class="honeycomb"') < running.index('class="legendbox"')
+    assert "0 % … 100 % hotovo" in running
+
+
+def test_charts_stretch_to_the_section_width(honeycomb):
+    hours = [3600.0 * i for i in range(24)]
+    cores = lamac_dashboard.cores_chart_svg({"rpi5": [1.0] * 24}, hours, {"rpi5": 0})
+    queue = lamac_dashboard.queue_chart_svg({"sito": [2.0] * 24}, [1.0] * 24, hours, {"sito": 0})
+    tags = [re.match(r"<svg [^>]*>", svg).group(0) for svg in (cores, queue, honeycomb)]
+    assert all("viewBox=" in tag and not re.search(r"\swidth=", tag) for tag in tags)
+    assert "svg.chart { display: block; width: 100%;" in lamac_dashboard.CSS
