@@ -469,8 +469,19 @@ class Runner:
             log(f"{name}: no heartbeat (last on {info.get('host', '?')}), " + ("put back into the queue" if returned else "message already settled, record deleted"))
 
     def is_finished(self, name: str) -> bool:
-        """Finished on this disk (a phase end or a put-aside file) or in the store."""
+        """A job that ended here: finished on this disk (its last save) or in the store."""
         return finished(Path("checkpoints") / f"{name}.json") or self.api.checkpoint_finished(name)
+
+    def finished_before_start(self, name: str) -> bool:
+        """A job just taken from the queue: the store decides. A local copy of a job the store does not know is
+        stale (the job was put aside and queued again under the same name; 15 Oct 2026: 43 theory pieces were
+        acked as done from the morning's copies left on other machines) and is removed, so the job starts afresh."""
+        state = self.api.checkpoint_state(name)
+        local = Path("checkpoints") / f"{name}.json"
+        if state is None and local.exists():
+            local.unlink()
+            log(f"{name}: stale local checkpoint removed, the store knows no such job")
+        return bool(state and state.get("finished"))
 
     def fill_slots(self) -> None:
         held_here = [name for name, info in self.held.items() if name not in self.running and info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", "")))]
@@ -508,7 +519,7 @@ class Runner:
                 self.api.requeue_as(receipt, line, "pomalu")
                 self.note(job.name, "the priority calls this family slow, message requeued under pomalu")
                 continue
-            if self.is_finished(job.name):
+            if self.finished_before_start(job.name):
                 self.api.post_result(job.name, line, status_text(self.api, job.name))
                 self.api.ack(receipt)
                 self.api.clear_inflight(job.name)

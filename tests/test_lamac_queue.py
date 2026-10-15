@@ -130,6 +130,9 @@ class FakeApi:
     def checkpoint_finished(self, job):
         return bool(self.checkpoints.get(job, {}).get("finished"))
 
+    def checkpoint_state(self, job):
+        return self.checkpoints.get(job)
+
     def post_result(self, name, line, status):
         self.results.append({"name": name, "line": line, "status": status})
         return f"v{len(self.results)}"
@@ -241,6 +244,7 @@ def test_already_finished_checkpoint_is_acked_with_a_result_without_running(data
     api = FakeApi()
     api.add("jadro: --unit letter --lang ofr")
     (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
+    api.checkpoints["jadro_letter_ofr"] = {"finished": True}
     r, procs = runner(api)
     r.round()
     assert procs == [] and api.acked == ["r0"] and api.results[0]["name"] == "jadro_letter_ofr"
@@ -1148,3 +1152,21 @@ def test_tagged_sieve_has_its_own_name_and_stays_in_the_sieve_topic():
     assert queue.job_name(["sito:", "--plant", "k2 below proj_below", "--shards", "1800", "--tag", "v2"]) == "sito_plant_0of1800_ofr_c23_v2"
     assert lamac_api.topic_of(line) == "sito"
     assert queue.topic_of_name("sito_599of600_ofr_c23-12_v2", ()) == "sito"
+
+
+def test_a_stale_local_checkpoint_of_a_job_the_store_forgot_is_removed_and_the_job_runs(data_dir):
+    """The job was put aside (forgotten in the store) and queued again under the same name; another machine still
+    holds the old finished copy on disk. It must not be acked as done from that copy."""
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    stale = data_dir / "checkpoints" / "jadro_letter_ofr.json"
+    stale.write_text(json.dumps({"finished": True, "done": {"rukopis:states": {"bits": 3.0}}}))
+    r, procs = runner(api, slots=1)
+    r.round()
+    assert [j.name for j, _ in procs] == ["jadro_letter_ofr"]
+    assert not stale.exists() and api.results == []
+    api.add("jadro: --unit syllable --lang ofr")
+    api.checkpoints["jadro_syllable_ofr"] = {"finished": True}
+    r2, procs2 = runner(api, slots=1)
+    r2.round()
+    assert procs2 == [] and api.results[-1]["name"] == "jadro_syllable_ofr"
