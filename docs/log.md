@@ -128,3 +128,6 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - každý program jednou; s mírami 58 866 / 70 774 / 70 575, zdegenerovaných 52 993 / 41 032 / 41 284, nula bez verdiktu 27 013 / 25 093 / 25 014
 - nad nulou 9 499 z 31 853 / 14 511 z 45 681 / 14 026 z 45 561; nejlepší zisk +8 / +9 / +9 měr (10/36 proti 2; 11/36 proti 2; 11/36 proti 2)
 - slova knihy nejvýš +26,1 / +32,3 / +28,4 b.; → I122 ✖, druhý seznam běží
+
+### 15. 10. 21:20 · `o2_v13_pageline_s6_ofr` s 12 seedy (`lamac_teorie.py`; voynich-bf)
+- rukopis: stavy 3,30 / nula 3,33 / zisk +0,04, rozpětí nul 0,02 (4 seedy: +0,05 / 0,01) → ne; I123 = čtyři ne

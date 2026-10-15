@@ -48,10 +48,10 @@ Běh teorie by na jednom jádru trval dny. Proto je rozřezaný: každá fáze �
 |---|---|---|---|---|
 | `o2_v1_page_s6_ofr` | 3,01 / 3,40 / +0,39 | 13 ze 17 písmen | 3,19 / 3,35 / 3,35 / −0,01 (rozpětí nul 0,10) | **ne** |
 | `o2_v13_page_s6_ofr` | 3,03 / 3,48 / +0,46 | 6 z 6 otočení | 3,23 / 3,25 / 3,28 / +0,02 (0,05) | **ne** |
-| `o2_v13_pageline_s6_ofr` | 3,03 / 3,53 / +0,50 | 248 z 248 otočení | 3,28 / 3,30 / 3,35 / +0,05 (0,01) | nerozhodnuto |
+| `o2_v13_pageline_s6_ofr` | 3,03 / 3,53 / +0,50 | 248 z 248 otočení | 3,28 / 3,30 / 3,33 / +0,04 (0,02; 12 seedů) | **ne** |
 | `o2_v13_page_s6_latin` | 3,27 / 3,69 / +0,42 | 6 z 6 otočení | 3,36 / 3,42 / 3,43 / +0,01 (0,10) | **ne** |
 
-Všechny čtyři kontroly prošly (zisk +0,39 až +0,50, klíč zpět), takže kdyby šifra byla tahle, lamač by ji našel. Na rukopisu kolo nečte líp než přeházené kolo (zisk −0,01 až +0,05) a hůř než jeden klíč bez kola: tři běhy **ne**, běh s otočením na stránku i řádek **nerozhodnuto** (+0,05 při rozpětí nul 0,01, pod prahem 0,10). → FAKTA I123, výpisy `data/lamac_teorie_*_run.txt`, 16:35.
+Všechny čtyři kontroly prošly (zisk +0,39 až +0,50, klíč zpět), takže kdyby šifra byla tahle, lamač by ji našel. Na rukopisu kolo nečte líp než přeházené kolo (zisk −0,01 až +0,04) a hůř než jeden klíč bez kola: všechny čtyři běhy **ne**. Běh s otočením na stránku i řádek měl se 4 seedy +0,05 při rozpětí nul 0,01; s 12 seedy (21:15) je to +0,04 při rozpětí 0,02, tedy stejné ne jako ostatní. → FAKTA I123, výpisy `data/lamac_teorie_*_run.txt`.
 
 ## Hrubá síla přes postupy na kole (I120)
 
