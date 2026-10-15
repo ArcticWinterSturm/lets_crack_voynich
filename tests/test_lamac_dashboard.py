@@ -1,3 +1,4 @@
+import re
 import time
 import pytest
 import lamac_prehled
@@ -6,10 +7,21 @@ from lamac_prehled import Row
 from lamac_prehled import StoreView
 
 
+class NoMetricsApi:
+    def kv_get(self, key):
+        return None
+
+    def metric_values(self, name, since=None, tags=None, limit=1000):
+        return []
+
+    def metric_latest(self, name, tags=None):
+        return None
+
+
 def fake_view() -> StoreView:
-    machines = {"rpi5": {"running": 3, "slots": 4, "available_mb": 2048, "time": time.time() - 12, "nice": 10}}
+    machines = {"rpi5": {"running": 3, "slots": 4, "available_mb": 2048, "time": time.time() - 12, "nice": 10, "cores": 4, "all_cores": True}}
     counts = {"ceka": 0, "bezi": 0, "vysledky": 0, "dlq": 0}
-    return StoreView(api=None, counts=counts, statuses={}, machines=machines, inflight={}, heartbeats={}, waiting=[], in_flight=[])
+    return StoreView(api=NoMetricsApi(), counts=counts, statuses={}, machines=machines, inflight={}, heartbeats={}, waiting=[], in_flight=[])
 
 
 def fake_rows() -> list[Row]:
@@ -24,6 +36,7 @@ def page(monkeypatch) -> str:
     view = fake_view()
     monkeypatch.setattr(lamac_prehled, "store", lambda: view)
     monkeypatch.setattr(lamac_prehled, "put_aside_shards", lambda family: [])
+    lamac_prehled.pool_core_time.cache_clear()
     return lamac_dashboard.render_page(fake_rows(), store_up=True)
 
 
@@ -31,7 +44,7 @@ def test_page_has_title_refresh_and_machine_table(page):
     assert "<title>Lamač: přehled</title>" in page
     assert '<meta http-equiv="refresh" content="30">' in page
     assert '<table class="machines">' in page
-    assert "<td>rpi5</td>" in page and "3/4" in page and "2.0 GB" in page and "před 12 s" in page
+    assert "<td>rpi5</td>" in page and "3/4 · jader 4<" in page and "všechna jádra" not in page and "2.0 GB" in page and re.search("před 1[23] s", page)
     assert "nehlásí se (runner neběží, nebo stroj spadl)" in page
     assert "<script" not in page
 
@@ -44,7 +57,7 @@ def test_running_job_has_bar_width_times_and_hope(page):
 
 
 def test_sections_in_order_finished_last(page):
-    order = ["<h2>Stroje</h2>", "<h2>Běží</h2>", "<h2>hrubá síla přes programy kola</h2>", "<h2>síto programů kola</h2>", "<h2>hotovo, čeká na zápis: 1</h2>"]
+    order = ["<h2>Stroje</h2>", "<h2>Výpočetní čas</h2>", "<h2>Běží</h2>", "<h2>hrubá síla přes programy kola</h2>", "<h2>síto programů kola</h2>", "<h2>hotovo, čeká na zápis: 1</h2>"]
     positions = [page.index(heading) for heading in order]
     assert positions == sorted(positions)
     assert page.rindex("<h2>") == positions[-1]

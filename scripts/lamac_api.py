@@ -126,7 +126,6 @@ import urllib.parse
 from pathlib import Path
 from dataclasses import field
 from dataclasses import dataclass
-from lamac_api_setup import HOSTS
 from lamac_api_setup import known_hosts
 
 QUEUE = "voynich_lamac"

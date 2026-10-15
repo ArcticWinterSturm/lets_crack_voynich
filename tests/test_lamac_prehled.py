@@ -210,6 +210,7 @@ def offline(monkeypatch):
     v = view(monkeypatch, ["jadro: --unit letter --lang me"] * 5)
     v.counts["bezi"] = 1
     monkeypatch.setattr(prehled, "machine_lines", list)
+    monkeypatch.setattr(prehled, "core_time_lines", list)
     monkeypatch.setattr(prehled, "put_aside_shards", lambda family: [])
 
 
@@ -237,10 +238,11 @@ def test_machine_line_says_paused_instead_of_slots():
 
 
 def test_machine_line_shows_the_niceness_when_the_beat_has_it():
-    beat = {"running": 2, "slots": 4, "available_mb": 2048, "time": 100.0, "all_cores": True}
-    assert prehled.machine_line("t14", beat | {"nice": 19}, 130.0) == "   t14          běží 2/4 · volná paměť 2.0 GB · hlásí se před 30 s · všechna jádra · nice 19"
-    assert prehled.machine_line("t14", beat | {"nice": 0}, 130.0).endswith("všechna jádra · nice 0")
-    assert prehled.machine_line("t14", beat | {"nice": None}, 130.0).endswith("všechna jádra")
+    beat = {"running": 2, "slots": 4, "available_mb": 2048, "time": 100.0, "all_cores": True, "cores": 8}
+    assert prehled.machine_line("t14", beat | {"nice": 19}, 130.0) == "   t14          běží 2/4 · jader 8 · volná paměť 2.0 GB · hlásí se před 30 s · nice 19"
+    assert prehled.machine_line("t14", beat | {"nice": 0}, 130.0).endswith("před 30 s · nice 0")
+    assert prehled.machine_line("t14", beat | {"nice": None}, 130.0).endswith("před 30 s")
+    assert prehled.machine_line("t14", {k: v for k, v in beat.items() if k != "cores"}, 130.0).startswith("   t14          běží 2/4 · volná paměť")
 
 
 def test_piece_lines_assemble_the_verdict_from_the_best_seed_of_every_phase():

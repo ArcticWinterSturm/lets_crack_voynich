@@ -1,0 +1,191 @@
+import re
+import time
+import pytest
+import datetime
+import lamac_api
+import lamac_metrics
+import lamac_prehled
+import lamac_dashboard
+from lamac_metrics import CoreTime
+from lamac_prehled import StoreView
+
+CORES = "voynich_core_10min"
+TOTAL = "voynich_core_10min_total"
+
+
+class FakeMetricsApi:
+    """rfox_api's metrics in memory: points per metric, filtered and ordered as the server does; every call recorded."""
+
+    def __init__(self, points: dict[str, list[tuple[float, float, str | None]]], hosts: list[str] | None = None):
+        self.points = {name: [{"timestamp": ts, "value": v, "tags": {"host": h} if h else None} for ts, v, h in rows] for name, rows in points.items()}
+        self.hosts = hosts or []
+        self.calls = []
+
+    def kv_get(self, key):
+        return self.hosts if key == "voynich/hosts" else None
+
+    def matching(self, name, tags):
+        return sorted((p for p in self.points.get(name, []) if all((p["tags"] or {}).get(k) == v for k, v in (tags or {}).items())), key=lambda p: p["timestamp"])
+
+    def metric_values(self, name, since=None, tags=None, limit=1000):
+        self.calls.append(("values", name, since, tags))
+        return [p for p in self.matching(name, tags) if since is None or p["timestamp"] >= since][:limit]
+
+    def metric_latest(self, name, tags=None):
+        self.calls.append(("latest", name, tags))
+        found = self.matching(name, tags)
+        return found[-1] if found else None
+
+
+@pytest.fixture(autouse=True)
+def fresh_pool_cache():
+    lamac_prehled.pool_core_time.cache_clear()
+    yield
+    lamac_prehled.pool_core_time.cache_clear()
+
+
+def points(*rows):
+    return [{"timestamp": ts, "value": v} for ts, v in rows]
+
+
+def test_increase_since_the_last_point_before_the_day_and_ticks_from_the_window():
+    core = lamac_metrics.core_time_of(points((100, 10), (700, 12), (1300, 15), (1900, 15)), since=1000, start=500, before_first=None)
+    assert core == CoreTime(total=15, today=3, ticks=[(700, 2), (1300, 3), (1900, 0)])
+
+
+def test_a_series_born_in_the_window_counts_whole_one_silent_across_it_loses_its_first_tick():
+    born = lamac_metrics.core_time_of(points((1300, 4), (1900, 6)), since=1000, start=500, before_first=0.0)
+    silent = lamac_metrics.core_time_of(points((1300, 4), (1900, 6)), since=1000, start=500, before_first=None)
+    assert born == CoreTime(total=6, today=6, ticks=[(1300, 4), (1900, 2)])
+    assert silent == CoreTime(total=6, today=2, ticks=[(1900, 2)])
+
+
+def test_read_core_time_one_range_request_and_one_per_silent_or_unanchored_host():
+    api = FakeMetricsApi({CORES: [
+        (-5000, 1, "vps"),
+        (400, 20, "rpi5"), (700, 23, "rpi5"), (1300, 26, "rpi5"),
+        (1300, 2, "kamos1"), (1900, 4, "kamos1"),
+    ]})
+    got = lamac_metrics.read_core_time(api, ["rpi5", "vps", "t14"], since=1000, start=600)
+    assert list(got) == ["rpi5", "vps", "kamos1"]
+    assert got["rpi5"] == CoreTime(total=26, today=3, ticks=[(700, 3), (1300, 3)])
+    assert got["vps"] == CoreTime(total=1, today=0, ticks=[])
+    assert got["kamos1"] == CoreTime(total=4, today=4, ticks=[(1300, 2), (1900, 2)])
+    assert api.calls == [
+        ("values", CORES, 600 - lamac_metrics.BASELINE_MARGIN, None),
+        ("latest", CORES, {"host": "vps"}),
+        ("latest", CORES, {"host": "t14"}),
+        ("values", CORES, 0, {"host": "kamos1"}),
+    ]
+
+
+def test_pool_is_one_request_when_a_point_precedes_the_day():
+    api = FakeMetricsApi({TOTAL: [(-300, 30, None), (300, 33, None), (900, 36, None)]})
+    assert lamac_metrics.read_pool_core_time(api, since=0) == CoreTime(total=36, today=6, ticks=[(300, 3), (900, 3)])
+    assert len(api.calls) == 1
+
+
+def test_pool_without_any_point_is_none():
+    assert lamac_metrics.read_pool_core_time(FakeMetricsApi({}), since=0) is None
+
+
+def test_hourly_cores_are_core_hours_of_the_ticks_in_each_hour():
+    ticks = [(10, 6), (610, 6), (3599, 6), (3600, 3), (9000, 6)]
+    assert lamac_metrics.hourly_cores(ticks, [0, 3600]) == [3.0, 0.5]
+
+
+def today_points() -> dict:
+    day = lamac_metrics.midnight()
+    return {
+        CORES: [(day - 300, 60, "rpi5"), (day + 300, 63, "rpi5"), (day + 900, 66, "rpi5"), (day + 300, 12, "kamos1")],
+        TOTAL: [(day - 300, 60, None), (day + 300, 75, None), (day + 900, 78, None)],
+    }
+
+
+def test_metrics_cli_shows_core_hours_today_per_host_and_the_pool(capsys):
+    api = FakeMetricsApi(today_points(), hosts=["kamos1"])
+    lamac_api.show_core_time(api)
+    assert capsys.readouterr().out.splitlines() == [
+        "core time: one core busy for 10 minutes = 1, core-hours = value / 6",
+        "host              core-10min  core-hours  core-h today  ticks today",
+        "rpi5                      66        11.0           1.0            2",
+        "kamos1                    12         2.0           2.0            1",
+        "total                     78        13.0           3.0            3",
+    ]
+
+
+def test_metrics_cli_flags_a_pool_total_that_differs_from_the_hosts(capsys):
+    day = lamac_metrics.midnight()
+    lamac_api.show_core_time(FakeMetricsApi({CORES: [(day + 60, 12, "vps")], TOTAL: [(day + 60, 9, None)]}))
+    assert capsys.readouterr().out.splitlines()[-1] == "total                      9         1.5           1.5            1  (hosts sum 12)"
+
+
+def test_metrics_cli_without_any_report(capsys):
+    lamac_api.show_core_time(FakeMetricsApi({}))
+    assert capsys.readouterr().out.splitlines()[-1] == "no core time reported yet"
+
+
+def view_with(api, machines=None) -> StoreView:
+    counts = {"ceka": 0, "bezi": 0, "vysledky": 0, "dlq": 0}
+    return StoreView(api=api, counts=counts, statuses={}, machines=machines or {}, inflight={}, heartbeats={}, waiting=[], in_flight=[])
+
+
+def test_overview_header_line_after_the_machines_read_once(monkeypatch):
+    api = FakeMetricsApi(today_points())
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(api))
+    lines = lamac_prehled.header_lines([])
+    assert lines[-1] == "   výpočetní čas  dnes 3,0 jádro-hodin · celkem 13,0"
+    assert lines[-2].startswith("   celkem       počítá")
+    lamac_prehled.header_lines([])
+    assert len(api.calls) == 1
+
+
+def test_overview_header_has_no_line_without_data(monkeypatch):
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(FakeMetricsApi({})))
+    assert not any("výpočetní čas" in line for line in lamac_prehled.header_lines([]))
+
+
+def chart_hours_at_13_30() -> list[float]:
+    return lamac_metrics.chart_hours(datetime.datetime(2026, 10, 15, 13, 30).timestamp())
+
+
+def test_chart_has_one_group_per_host_hour_labels_and_whole_core_ticks():
+    hours = chart_hours_at_13_30()
+    series = {"rpi5": [3.0] * 24, "vps": [0.0] * 23 + [4.0]}
+    svg = lamac_dashboard.cores_chart_svg(series, hours, {"rpi5": 0, "vps": 1})
+    assert re.findall(r'<g class="host s(\d)" data-host="(\w+)">', svg) == [("0", "rpi5"), ("1", "vps")]
+    assert re.findall(r'text-anchor="middle">(\d\d)<', svg) == ["15", "18", "21", "00", "03", "06", "09", "12"]
+    assert re.findall(r'text-anchor="end">([\d,]+)<', svg) == ["0", "2", "4", "6", "8"]
+    vps = svg.split('data-host="vps">')[1].split("</g>")[0]
+    assert vps.count("<path") == 1 and 'class="running"' in vps
+    assert "13:00–14:00: rpi5 3,0 · vps 4,0 · celkem 7,0 jader" in svg
+
+
+def test_axis_step_is_round_and_covers_the_peak():
+    assert lamac_dashboard.axis_step(0) == (1.0, 1.0)
+    assert lamac_dashboard.axis_step(7) == (2.0, 8.0)
+    assert lamac_dashboard.axis_step(23) == (5.0, 25.0)
+
+
+def test_dashboard_section_table_total_and_chart(monkeypatch):
+    api = FakeMetricsApi(today_points())
+    machines = {"rpi5": {"running": 3, "slots": 4, "available_mb": 2048, "time": time.time(), "nice": 10}}
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(api, machines))
+    html = lamac_dashboard.core_time_html()
+    assert html.startswith("<section><h2>Výpočetní čas</h2>")
+    assert '<tr class=""><td>rpi5</td><td class="num">3</td><td class="num">1,0</td><td class="num">11,0</td></tr>' in html
+    assert '<td>kamos1</td><td class="num">–</td>' in html
+    assert '<tr class="total"><td>celkem</td><td class="num">3</td><td class="num">3,0</td><td class="num">13,0</td></tr>' in html
+    assert html.count('<g class="host') == 2 and "<svg" in html and "<script" not in html
+
+
+def test_dashboard_section_says_nothing_yet_and_vanishes_when_the_api_fails(monkeypatch):
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(FakeMetricsApi({})))
+    assert "metriky zatím nic" in lamac_dashboard.core_time_html()
+
+    class DownApi(FakeMetricsApi):
+        def metric_values(self, name, since=None, tags=None, limit=1000):
+            raise OSError("down")
+
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(DownApi({})))
+    assert lamac_dashboard.core_time_html() == ""

@@ -52,6 +52,7 @@ from dataclasses import dataclass
 
 if TYPE_CHECKING:
     from lamac_api import Api
+    from lamac_metrics import CoreTime
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -522,6 +523,7 @@ def header_lines(rows: list[Row]) -> list[str]:
     if q:
         lines.append(f"   fronta: čeká {q['ceka']}{queue_families()} · v letu {q['bezi']} · výsledků k vyzvednutí {q['vysledky']} · DLQ {q['dlq']}" + ("   ← spadlé čekají na opravu" if q["dlq"] else ""))
     lines += machine_lines()
+    lines += core_time_lines()
     for host, host_rows in dead.items():
         lines.append(f"   {host} vypadl: {len(host_rows)} úloh stojí, poslední stav před {span(max(r.age for r in host_rows if r.age is not None))}")
     return lines
@@ -807,9 +809,34 @@ def machine_lines() -> list[str]:
     view = store()
     if view is None:
         return []
-    lines = [machine_line(host, view.machines.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(view.machines), key=host_order)]
+    lines = [machine_line(host, view.machines.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []), key=host_order)]
     busy, slots, alive = pool_cores(view.machines)
     return lines + [f"   celkem       počítá {busy} jader z {slots} na {alive} strojích"]
+
+
+def core_time_lines() -> list[str]:
+    """The pool's core-hours today and in all, from rfox_api's metrics; nothing without data or API."""
+    from lamac_metrics import core_hours
+
+    core = pool_core_time()
+    if core is None:
+        return []
+    today, total = (f"{core_hours(value):.1f}".replace(".", ",") for value in (core.today, core.total))
+    return [f"   výpočetní čas  dnes {today} jádro-hodin · celkem {total}"]
+
+
+@functools.cache
+def pool_core_time() -> CoreTime | None:
+    """The pool metric read once per process (one request, two on a day it has no point before)."""
+    import lamac_metrics
+
+    view = store()
+    if view is None:
+        return None
+    try:
+        return lamac_metrics.read_pool_core_time(view.api, lamac_metrics.midnight())
+    except (OSError, ValueError):
+        return None
 
 
 def pool_cores(machines: dict[str, dict]) -> tuple[int, int, int]:
@@ -819,12 +846,12 @@ def pool_cores(machines: dict[str, dict]) -> tuple[int, int, int]:
 
 
 def machine_line(host: str, beat: dict | None, now: float) -> str:
-    """One machine from its beat record: slots in use (or paused), free memory, age of the beat, niceness."""
+    """One machine from its beat record: slots in use and its cores (or paused), free memory, age of the beat, niceness."""
     if not beat:
         return f"   {host:<12} nehlásí se (runner neběží, nebo stroj spadl)"
 
-    load = "pozastaven" if beat.get("state") == "paused" else f"běží {beat['running']}/{beat['slots']}"
-    return f"   {host:<12} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (" · všechna jádra" if beat.get("all_cores") else "") + (f" · nice {beat['nice']}" if beat.get("nice") is not None else "")
+    load = "pozastaven" if beat.get("state") == "paused" else f"běží {beat['running']}/{beat['slots']}" + (f" · jader {beat['cores']}" if beat.get("cores") else "")
+    return f"   {host:<12} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (f" · nice {beat['nice']}" if beat.get("nice") is not None else "")
 
 
 def remote_inflight() -> dict[str, dict]:

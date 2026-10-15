@@ -18,8 +18,12 @@ from __future__ import annotations
 
 import re
 import html
+import math
 import time
 import argparse
+import datetime
+import itertools
+import lamac_metrics
 import lamac_prehled
 from pathlib import Path
 from lamac_prehled import Row
@@ -31,6 +35,10 @@ BALL_GLYPHS = re.compile(r"[●○]{4}|·{4}")
 JOB_IN_PARENS = re.compile(r"\(([a-z][a-z0-9.\-]*_[a-z0-9_.\-]*)\)")
 LEVEL_WORDS = {0: "žádná", 1: "nejasná", 2: "malá", 3: "je", 4: "velká", None: "neví"}
 STORE_DOWN = "store nedostupný, poslední stav z lokálních checkpointů"
+CHART_WIDTH = 760
+CHART_HEIGHT = 220
+CHART_MARGIN = {"left": 34, "right": 6, "top": 10, "bottom": 22}
+SERIES_SLOTS = 8
 
 
 def main() -> None:
@@ -53,6 +61,7 @@ def render_page(rows: list[Row], store_up: bool) -> str:
     body = [
         header_html(rows, generated, store_up),
         machines_html(),
+        core_time_html(),
         queue_html(rows),
         jobs_html(rows),
         results_html(rows),
@@ -82,7 +91,7 @@ def machines_html() -> str:
         return ""
 
     now = time.time()
-    hosts = sorted(set(lamac_prehled.KNOWN_MACHINES) | set(view.machines), key=lamac_prehled.host_order)
+    hosts = sorted(set(lamac_prehled.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []), key=lamac_prehled.host_order)
     cells = []
     for host in hosts:
         beat = view.machines.get(host)
@@ -91,7 +100,7 @@ def machines_html() -> str:
             continue
         paused = beat.get("state") == "paused"
         state = "pozastaven" if paused else "běží"
-        cores = " · všechna jádra" if beat.get("all_cores") else ""
+        cores = f" · jader {beat['cores']}" if beat.get("cores") else ""
         nice = esc(beat["nice"]) if beat.get("nice") is not None else "–"
         cells.append(
             f'<tr><td>{esc(host)}</td><td><span class="state {"paused" if paused else "running"}">{state}</span></td>'
@@ -103,6 +112,119 @@ def machines_html() -> str:
     cells.append(f'<tr class="total"><td>celkem</td><td></td><td class="num">{busy}/{slots}</td><td colspan="3">počítá {busy} jader z {slots} na {alive} strojích</td></tr>')
     head = "<tr><th>stroj</th><th>stav</th><th>běží/sloty</th><th>volná paměť</th><th>nice</th><th>hlásí se</th></tr>"
     return f'<section><h2>Stroje</h2><div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div></section>'
+
+
+def core_time_html() -> str:
+    """
+    The core time the runners report (lamac_metrics): per machine the cores busy now (its beat), core-hours
+    today and in all, the pool's row; under it the last 24 hours as stacked bars of mean busy cores per hour.
+    Nothing when the store is down or the metrics do not answer; one sentence when they hold nothing yet.
+    """
+    view = lamac_prehled.store()
+    if view is None:
+        return ""
+
+    now = time.time()
+    hours = lamac_metrics.chart_hours(now)
+    hosts = sorted(set(lamac_prehled.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []), key=lamac_prehled.host_order)
+    try:
+        per_host = lamac_metrics.read_core_time(view.api, hosts, lamac_metrics.midnight(now), hours[0])
+    except (OSError, ValueError):
+        return ""
+    pool = lamac_prehled.pool_core_time()
+    if not per_host and pool is None:
+        return '<section><h2>Výpočetní čas</h2><p class="line">metriky zatím nic</p></section>'
+
+    head = "<tr><th>stroj</th><th>jádra teď</th><th>jádro-hodiny dnes</th><th>jádro-hodiny celkem</th></tr>"
+    cells = [core_time_row(esc(host), busy_now(view.machines.get(host)), core.today, core.total) for host, core in per_host.items()]
+    busy, _, _ = lamac_prehled.pool_cores(view.machines)
+    if pool is not None:
+        hosts_sum = sum(core.total for core in per_host.values())
+        differs = "" if pool.total == hosts_sum else f' <span class="sub">(součet strojů {decimal(lamac_metrics.core_hours(hosts_sum))})</span>'
+        cells.append(core_time_row("celkem", str(busy), pool.today, pool.total, differs, row_class="total"))
+    table = f'<div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div>'
+    colours = {host: series_slot(host) for host in per_host}
+    chart = cores_chart_svg({host: lamac_metrics.hourly_cores(core.ticks, hours) for host, core in per_host.items()}, hours, colours)
+    legend = "".join(f'<span class="key"><span class="swatch s{colours[host]}"></span>{esc(host)}</span>' for host in per_host)
+    return f'<section><h2>Výpočetní čas</h2>{table}<h3>posledních 24 hodin <span class="sub">průměr počítajících jader za hodinu, běžící hodina světleji</span></h3><div class="scroll">{chart}</div><p class="legend">{legend}</p></section>'
+
+
+def core_time_row(host: str, busy: str, today: float, total: float, note: str = "", row_class: str = "") -> str:
+    return f'<tr class="{row_class}"><td>{host}</td><td class="num">{busy}</td><td class="num">{decimal(lamac_metrics.core_hours(today))}</td><td class="num">{decimal(lamac_metrics.core_hours(total))}{note}</td></tr>'
+
+
+def busy_now(beat: dict | None) -> str:
+    if not beat:
+        return "–"
+    return "pozastaven" if beat.get("state") == "paused" else str(beat["running"])
+
+
+def series_slot(host: str) -> int:
+    """A machine's colour follows the machine (its place among the known ones), not its rank in the chart."""
+    known = lamac_prehled.KNOWN_MACHINES
+    return known.index(host) if host in known else SERIES_SLOTS - 1
+
+
+def cores_chart_svg(series: dict[str, list[float]], hours: list[float], colours: dict[str, int]) -> str:
+    """
+    Stacked bars of the hosts' mean busy cores per hour, the first host at the bottom; one <g> per host with
+    its full hours as one path and the running hour as another, a hover title per hour, hour labels on x and
+    whole cores on y.
+    """
+    left, top = CHART_MARGIN["left"], CHART_MARGIN["top"]
+    plot_w = CHART_WIDTH - left - CHART_MARGIN["right"]
+    plot_h = CHART_HEIGHT - top - CHART_MARGIN["bottom"]
+    stacks = [sum(values[i] for values in series.values()) for i in range(len(hours))]
+    step, y_max = axis_step(max(stacks, default=0.0))
+    slot = plot_w / len(hours)
+    bar = max(1.0, slot - 2)
+
+    def y(value: float) -> float:
+        return top + plot_h - plot_h * value / y_max
+
+    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" width="{CHART_WIDTH}" height="{CHART_HEIGHT}" role="img" aria-label="počítající jádra po hodinách za posledních 24 hodin">']
+    for k in range(int(round(y_max / step)) + 1):
+        value = k * step
+        out.append(f'<line class="grid" x1="{left}" x2="{left + plot_w}" y1="{y(value):.1f}" y2="{y(value):.1f}"/>')
+        out.append(f'<text class="tick" x="{left - 5}" y="{y(value) + 4:.1f}" text-anchor="end">{decimal(value, 0 if step >= 1 else 1)}</text>')
+    out.append(f'<text class="tick" x="{left - 5}" y="{top - 1}" text-anchor="end">jader</text>')
+
+    base = [0.0] * len(hours)
+    for host, values in series.items():
+        full, running = [], []
+        for i, value in enumerate(values):
+            if value <= 0:
+                continue
+            x = left + i * slot + (slot - bar) / 2
+            rect = f"M{x:.1f} {y(base[i] + value):.1f}h{bar:.1f}V{y(base[i]):.1f}h{-bar:.1f}Z"
+            (running if i == len(hours) - 1 else full).append(rect)
+            base[i] += value
+        paths = "".join(f'<path class="{kind}" d="{"".join(d)}"/>' for kind, d in (("full", full), ("running", running)) if d)
+        out.append(f'<g class="host s{colours[host]}" data-host="{esc(host)}">{paths}</g>')
+
+    for i, start in enumerate(hours):
+        hour = datetime.datetime.fromtimestamp(start)
+        if hour.hour % 3 == 0:
+            out.append(f'<text class="tick" x="{left + i * slot + slot / 2:.1f}" y="{CHART_HEIGHT - 6}" text-anchor="middle">{hour:%H}</text>')
+        parts = " · ".join(f"{host} {decimal(values[i])}" for host, values in series.items() if values[i] > 0)
+        title = f"{hour:%H}:00–{hour.hour + 1:02d}:00: " + (f"{parts} · celkem {decimal(stacks[i])} jader" if parts else "nic")
+        out.append(f'<rect class="hit" x="{left + i * slot:.1f}" y="{top}" width="{slot:.1f}" height="{plot_h}"><title>{esc(title)}</title></rect>')
+    out.append(f'<line class="axis" x1="{left}" x2="{left + plot_w}" y1="{top + plot_h}" y2="{top + plot_h}"/></svg>')
+    return "".join(out)
+
+
+def axis_step(peak: float) -> tuple[float, float]:
+    """A round grid step (1, 2, 5 × 10^n cores, at least 1) and the axis top, at most five steps over the peak."""
+    for magnitude in itertools.count():
+        for base in (1, 2, 5):
+            step = float(base * 10**magnitude)
+            if peak <= 5 * step:
+                return step, max(step, step * math.ceil(peak / step))
+    raise AssertionError("unreachable")
+
+
+def decimal(value: float, digits: int = 1) -> str:
+    return f"{value:.{digits}f}".replace(".", ",")
 
 
 def jobs_html(rows: list[Row]) -> str:
@@ -149,8 +271,6 @@ def job_row(r: Row) -> str:
 def queue_html(rows: list[Row]) -> str:
     """The queue line, the checkpoints no machine runs, those no message names, the messages in flight unnamed."""
     lines = [line.strip("─ ") for line in lamac_prehled.waiting_lines(rows)]
-    if not lines:
-        return ""
     if not lines:
         return ""
     return '<section class="queue">' + "".join(f'<p class="line">{esc(line)}</p>' for line in lines) + "</section>"
@@ -261,6 +381,10 @@ PAGE = """<!doctype html>
 CSS = """
 tr.total td { font-weight: 600; border-top: 2px solid var(--line, #ccc); }
 :root { --bg: #f6f5f1; --card: #ffffff; --ink: #24282d; --muted: #7a7f86; --line: #e2e0d9; --accent: #3c6e8f; --hope: #c08a2e; --warn: #a8473a; }
+:root { --s0: #2a78d6; --s1: #eb6834; --s2: #1baf7a; --s3: #eda100; --s4: #e87ba4; --s5: #008300; --s6: #6250d6; --s7: #e34948; }
+@media (prefers-color-scheme: dark) {
+  :root { --s0: #3987e5; --s1: #d95926; --s2: #199e70; --s3: #c98500; --s4: #d55181; --s5: #008300; --s6: #9085e9; --s7: #e66767; }
+}
 @media (prefers-color-scheme: dark) {
   :root { --bg: #1b1d20; --card: #23262a; --ink: #e3e1dc; --muted: #8d9198; --line: #34383d; --accent: #6fa3c4; --hope: #d9a548; --warn: #d0715f; }
 }
@@ -301,6 +425,24 @@ td.times { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .line.d1 { margin-left: 0; }
 .line.d2 { margin-left: 1.2em; }
 .line.d3 { margin-left: 2.4em; color: var(--muted); }
+svg.chart { display: block; max-width: 100%; height: auto; font-size: 11px; }
+svg.chart .grid { stroke: var(--line); stroke-width: 1; }
+svg.chart .axis { stroke: var(--muted); stroke-width: 1; }
+svg.chart .tick { fill: var(--muted); }
+svg.chart path { stroke: var(--card); stroke-width: 1; }
+svg.chart path.running { opacity: .5; }
+svg.chart .hit { fill: transparent; }
+svg.chart .hit:hover { fill: var(--line); fill-opacity: .35; }
+svg.chart .s0 { fill: var(--s0); } .swatch.s0 { background: var(--s0); }
+svg.chart .s1 { fill: var(--s1); } .swatch.s1 { background: var(--s1); }
+svg.chart .s2 { fill: var(--s2); } .swatch.s2 { background: var(--s2); }
+svg.chart .s3 { fill: var(--s3); } .swatch.s3 { background: var(--s3); }
+svg.chart .s4 { fill: var(--s4); } .swatch.s4 { background: var(--s4); }
+svg.chart .s5 { fill: var(--s5); } .swatch.s5 { background: var(--s5); }
+svg.chart .s6 { fill: var(--s6); } .swatch.s6 { background: var(--s6); }
+svg.chart .s7 { fill: var(--s7); } .swatch.s7 { background: var(--s7); }
+.key { margin-right: 14px; white-space: nowrap; }
+.swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
 @media (max-width: 700px) {
   main { padding: 8px; }
   table.jobs tr { display: block; border-bottom: 1px solid var(--line); padding: 6px 0; }

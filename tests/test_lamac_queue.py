@@ -1036,7 +1036,8 @@ def test_command_all_writes_the_order_for_every_host(monkeypatch, capsys):
     monkeypatch.setattr(lamac_api.Api, "from_config", staticmethod(Store))
     monkeypatch.setattr(lamac_api.sys, "argv", ["lamac_api.py", "command", "all", "pause"])
     lamac_api.main()
-    assert sent == [(host, "pause") for host in (*lamac_api.HOSTS, "kamos1")]
+    from lamac_api_setup import HOSTS
+    assert sent == [(host, "pause") for host in (*HOSTS, "kamos1")]
 
 
 def take_over(api: FakeApi, name: str) -> None:
