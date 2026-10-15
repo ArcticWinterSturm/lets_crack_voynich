@@ -33,12 +33,14 @@ from __future__ import annotations
 import os
 import re
 import sys
+import gzip
 import json
 import time
 import shlex
 import random
 import shutil
 import argparse
+import tempfile
 from pathlib import Path
 from collections import Counter
 from dataclasses import field
@@ -184,15 +186,41 @@ def load_rows(stale_minutes: int) -> list[Row]:
     """Every job's state from the store (the jobs write there) with the local checkpoint files as the fallback;
     nothing is written to the disk here."""
     aside = {p.stem for folder in ("zpracovano", "stare") for p in (DATA / "checkpoints" / folder).glob("*.json")}
-    states = checkpoint_states(aside)
     remote = remote_statuses()
+    states = checkpoint_states(aside, {job: float(v.get("time") or 0) for job, v in remote.items()})
     inflight = remote_inflight()
     rows = merged([describe(name, saved, stale_minutes, remote.get(name), inflight.get(name), remote_known=bool(remote or inflight)) for name, saved in sorted(states.items())])
     rows.sort(key=lambda r: (host_order(r.host), r.order, r.name))
     return rows
 
 
-def checkpoint_states(skip: set[str]) -> dict[str, dict | None]:
+CHECKPOINT_CACHE = Path(tempfile.gettempdir()) / "voynich_prehled"
+CACHE_SECONDS = 300
+
+
+def cached_checkpoint(api, job: str, status_time: float) -> dict | None:
+    """The job's checkpoint from the store, fetched again only when the cached copy is older than CACHE_SECONDS
+    and the job's status moved since (a watch every 30 s pulled every gzipped checkpoint every time, a third of
+    the API's traffic); a finished job is fetched once."""
+    path = CHECKPOINT_CACHE / f"{job}.json.gz"
+    age = time.time() - path.stat().st_mtime if path.exists() else None
+    if age is not None and (age < CACHE_SECONDS or status_time <= path.stat().st_mtime):
+        raw = path.read_bytes()
+    else:
+        raw = api.kv_get_bytes(f"voynich/checkpoint/{job}")
+        if raw is None:
+            return None
+        CHECKPOINT_CACHE.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_bytes(raw)
+        tmp.replace(path)
+    try:
+        return json.loads(gzip.decompress(raw))
+    except (ValueError, OSError):
+        return None
+
+
+def checkpoint_states(skip: set[str], status_times: dict[str, float] | None = None) -> dict[str, dict | None]:
     """{job: checkpoint} from the store and from data/checkpoints (the store's copy wins when it got further);
     None marks a file that is not JSON."""
     from lamac_api import Api
@@ -212,7 +240,7 @@ def checkpoint_states(skip: set[str]) -> dict[str, dict | None]:
         for job in api.checkpoint_jobs():
             if job in skip or not is_job_name(job):
                 continue
-            remote = api.checkpoint_state(job)
+            remote = cached_checkpoint(api, job, (status_times or {}).get(job, 0.0))
             if remote is None:
                 continue
             local = states.get(job)

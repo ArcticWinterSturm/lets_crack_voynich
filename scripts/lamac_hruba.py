@@ -137,13 +137,16 @@ def record(args: argparse.Namespace, records: list[dict], line: dict, started_at
     """One program's line into the checkpoint; the lock refreshed with it (a program takes minutes)."""
     records.append(line)
     if args.checkpoint:
+        force = lamac.remote_store() is None or lamac.stop_requested()
+        if not lamac.push_due(args.checkpoint.stem, force):
+            return
         lamac.yield_to_older_holder(args.checkpoint, started_at)
         data = json.dumps({"records": records, "finished": False, "done": {}}, ensure_ascii=False).encode()
-        if lamac.remote_store() is None or lamac.stop_requested():
+        if force:
             tmp = args.checkpoint.with_suffix(".tmp")
             tmp.write_bytes(data)
             tmp.replace(args.checkpoint)
-        lamac.push_checkpoint_bytes(args.checkpoint.stem, data)
+        lamac.push_checkpoint_bytes(args.checkpoint.stem, data, force=True)
 
 
 def line_states(state: str, pages: list[str], n_lines: int, turn_matters: bool) -> list[int]:

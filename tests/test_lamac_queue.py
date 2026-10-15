@@ -37,7 +37,7 @@ class FakeApi:
 
     def add(self, line: str) -> str:
         receipt = f"r{len(self.visible) + len(self.in_flight) + len(self.acked)}"
-        self.visible.append((receipt, line, "hruba" if line.startswith("hruba:") else "cpu"))
+        self.visible.append((receipt, line, lamac_api.topic_of(line)))
         return receipt
 
     def take_job(self, topic):
@@ -148,7 +148,7 @@ def runner(api, slots=2, tables=False, free_mb=None):
         procs.append((job, proc))
         return proc
 
-    r = Runner(api, slots, "python", tables if isinstance(tables, list) else (["hruba"] if tables else []), launch=fake_launch, free_mb=free_mb or (lambda: 8000))
+    r = Runner(api, slots, "python", tables if isinstance(tables, list) else (["hruba"] if tables else []), launch=fake_launch, free_mb=free_mb or (lambda: 8000), reap_every=0)
     return r, procs
 
 
@@ -528,3 +528,55 @@ def test_adopt_settles_a_job_that_ended_meanwhile(monkeypatch):
     assert "states64_ofr" in r.running
     r.settle_ended()
     assert r.running == {} and [l for _, l, _ in api.visible] == [line] and "voynich/inflight/states64_ofr" not in api.kv
+
+
+def test_inflight_is_read_once_per_reap_interval(tmp_path, monkeypatch):
+    """The in-flight records are read from the store once in reap_every seconds, not three times a round."""
+    monkeypatch.chdir(tmp_path)
+    api = FakeApi()
+    api.add("hruba: --shard 0 --shards 4 --lang ofr")
+    r, procs = runner(api, slots=2)
+    r.reap_every = 1000
+    reads = []
+    original = api.inflight
+    api.inflight = lambda: (reads.append(1), original())[1]
+    r.round()
+    r.round()
+    r.round()
+    assert len(reads) == 1
+
+
+def test_checkpoint_push_is_throttled_per_job(monkeypatch):
+    """At most one push a minute per job; a forced push (phase end, stop) always goes."""
+    monkeypatch.setattr(lamac, "PUSHED_AT", {})
+    now = [1000.0]
+    monkeypatch.setattr(lamac.time, "time", lambda: now[0])
+    assert lamac.push_due("job_a")
+    assert not lamac.push_due("job_a")
+    assert lamac.push_due("job_b")
+    assert lamac.push_due("job_a", force=True)
+    now[0] += lamac.PUSH_EVERY
+    assert lamac.push_due("job_a")
+
+
+def test_lower_topic_job_yields_to_a_waiting_higher_one(data_dir):
+    """All slots busy with a sieve shard; a cpu job arrives (higher in the priority): the shard is stopped, its
+    message returns once it has saved, and the cpu job takes the slot."""
+    api = FakeApi()
+    api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
+    r, procs = runner(api, slots=1, tables=["sito"])
+    sent = []
+    r.kill = lambda pid, sig: sent.append((pid, sig))
+    r.round()
+    assert r.running["sito_0of120_ofr_c23"].topic == "sito"
+    api.add("jadro: --unit letter --lang ofr")
+    r.round()
+    assert sent == [(1000, queue.signal.SIGTERM)]
+    assert r.running["sito_0of120_ofr_c23"].stopping
+    assert [line for _, line, _ in api.visible] == ["jadro: --unit letter --lang ofr"]
+    r.round()
+    assert sent == [(1000, queue.signal.SIGTERM)]
+    procs[0][1].returncode = queue.STOPPED
+    r.round()
+    assert "jadro_letter_ofr" in r.running
+    assert [line for _, line, _ in api.visible] == ["sito: --shard 0 --shards 120 --lang ofr --cuts 23"]

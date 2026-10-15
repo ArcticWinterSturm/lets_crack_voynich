@@ -43,6 +43,7 @@ import time
 import shlex
 import signal
 import argparse
+import threading
 import subprocess
 import urllib.error
 from pathlib import Path
@@ -54,6 +55,8 @@ import lamac  # noqa: E402
 from lamac_api import Api  # noqa: E402
 
 POLL_SECONDS = 20
+REAP_EVERY = 300
+HEARTBEAT_EVERY = 60
 LAUNCH_SETTLE_SECONDS = 8
 LOCK_MINUTES = 15
 FAIL_COOLDOWN = 3600
@@ -90,6 +93,7 @@ def main() -> None:
     runner = Runner(Api.from_config(), args.slots, args.python, table_topics(), mem_floor_mb=args.mem_floor, all_cores=args.all_cores)
     log(f"fronta {runner.api.url}, stroj {runner.api.host}, míst {args.slots}, tabulky {', '.join(runner.tables) or 'ne'}, paměť teď {available_mb()} MB, práh {args.mem_floor} MB")
     runner.adopt_running()
+    runner.start_heartbeats(Api.from_config())
     draining = []
     signal.signal(signal.SIGUSR1, lambda signum, frame: draining.append(True))
     while True:
@@ -138,6 +142,8 @@ class Running:
     job: Job
     proc: subprocess.Popen | Adopted
     receipt: str
+    topic: str = ""
+    stopping: bool = False
 
 
 class Adopted:
@@ -183,12 +189,18 @@ class Runner:
     failed_at: dict[str, float] = field(default_factory=dict)
     noted: set[str] = field(default_factory=set)
     idle: bool = False
+    reap_every: float = REAP_EVERY
+    swept_at: float = 0.0
+    held: dict[str, dict] = field(default_factory=dict)
+    beating: bool = False
 
     def adopt_running(self) -> None:
         """Every job the store says this machine holds: alive, it is watched on; ended meanwhile (a child that
         ended while the runner was being re-executed, left a zombie), it is reaped now and settled in the first
         round, so its message and its slot are not stuck for the reaper's quarter of an hour."""
-        for name, info in self.api.inflight().items():
+        self.held = self.api.inflight()
+        self.swept_at = time.time()
+        for name, info in self.held.items():
             if info.get("host") != self.api.host or not str(info.get("pid", "")).isdigit():
                 continue
             proc = Adopted(int(info["pid"]), name, self.is_finished)
@@ -243,11 +255,35 @@ class Runner:
         return None
 
     def round(self) -> None:
+        """
+        Every POLL_SECONDS: ended jobs settled, the machine's beat, free slots filled. The jobs' heartbeats go
+        from their own thread (a round slower than the heartbeat's life once lost every job of the notebook to
+        the other machines), and the store's in-flight records are read once in REAP_EVERY, not three times a
+        round: that reading was half of the API's load.
+        """
         self.settle_ended()
         self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores)
-        self.heartbeats()
-        self.reap_dead()
+        if not self.beating:
+            self.heartbeats()
+        if time.time() - self.swept_at >= self.reap_every:
+            self.held = self.api.inflight()
+            self.swept_at = time.time()
+            self.reap_dead(self.held)
         self.fill_slots()
+
+    def start_heartbeats(self, api: Api) -> None:
+        """A daemon thread with its own connection beats every running job each HEARTBEAT_EVERY seconds."""
+        def loop() -> None:
+            while True:
+                time.sleep(HEARTBEAT_EVERY)
+                for name in list(self.running):
+                    try:
+                        api.beat(name)
+                    except (urllib.error.URLError, OSError, ValueError) as error:
+                        log(f"tep {name} neprošel: {type(error).__name__}: {str(error)[:80]}")
+                        break
+        self.beating = True
+        threading.Thread(target=loop, name="heartbeats", daemon=True).start()
 
     def settle_ended(self) -> None:
         for name, r in list(self.running.items()):
@@ -282,10 +318,10 @@ class Runner:
         for name in self.running:
             self.api.beat(name)
 
-    def reap_dead(self) -> None:
+    def reap_dead(self, inflight: dict[str, dict]) -> None:
         """A job in flight without a heartbeat: its machine died (or its runner did). Back into the queue; a
         receipt the queue no longer holds was settled already, its record just goes."""
-        for name, info in self.api.inflight().items():
+        for name, info in inflight.items():
             if name in self.running or self.api.heartbeat(name) is not None:
                 continue
             if info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", ""))):
@@ -300,13 +336,15 @@ class Runner:
         return finished(Path("checkpoints") / f"{name}.json") or self.api.checkpoint_finished(name)
 
     def fill_slots(self) -> None:
-        held_here = [name for name, info in self.api.inflight().items() if name not in self.running and info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", "")))]
+        held_here = [name for name, info in self.held.items() if name not in self.running and info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", "")))]
         busy = len(self.running) + len(held_here)
         priority = self.api.priority()
         offered = {"cpu", "pomalu", "test", *self.tables}
         topics = [t for t in priority["topics"] if t in offered] + [t for t in ("cpu", *self.tables, "pomalu") if t not in priority["topics"]]
         slow = tuple(priority.get("pomalu", []))
         took_any = False
+        if busy >= self.slots:
+            self.make_room(topics)
         while busy < self.slots:
             available = (self.free_mb or available_mb)()
             if available < self.mem_floor_mb:
@@ -341,7 +379,7 @@ class Runner:
                 self.api.put_back(receipt)
                 break
             proc = (self.launch or launch)(job, self.python)
-            self.running[job.name] = Running(job, proc, receipt)
+            self.running[job.name] = Running(job, proc, receipt, taken_topic)
             self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"))
             busy += 1
             self.noted.discard("pamet")
@@ -351,6 +389,29 @@ class Runner:
         if empty and not self.idle:
             log("fronta prázdná, čekám na nové úlohy")
         self.idle = empty
+
+    def make_room(self, topics: list[str]) -> None:
+        """
+        Every slot busy: when a job of a higher topic waits than the lowest topic running here, the lowest job is
+        stopped (SIGTERM: it saves its checkpoint, its message returns, this machine leaves it alone for an hour)
+        and the freed slot takes the higher job next round (RemoteFox 15 Oct 2026: "pokud se objeví věci s větší
+        prioritou, ty runnery by měly odložit věci s menší prioritou ... mělo by se to dít samo"). The waiting
+        job is only looked at, taken and put straight back, so any machine may end up running it. One job a round.
+        """
+        candidates = [r for r in self.running.values() if r.topic in topics and not r.stopping]
+        if not candidates:
+            return
+        lowest = max(candidates, key=lambda r: topics.index(r.topic))
+        for topic in topics[:topics.index(lowest.topic)]:
+            taken = self.api.take_job(topic)
+            if taken is None:
+                continue
+            self.api.put_back(taken[0])
+            (self.kill or os.kill)(lowest.proc.pid, signal.SIGTERM)
+            lowest.stopping = True
+            self.failed_at[lowest.job.name] = time.time()
+            log(f"{lowest.job.name} ({lowest.topic}) ustupuje čekající úloze {Job(shlex.split(taken[1])).name} ({topic}): SIGTERM, zpráva se vrátí po uložení")
+            return
 
     def note(self, key: str, text: str) -> None:
         """A remark once, not every round."""

@@ -60,9 +60,12 @@ import base64
 import socket
 import tomllib
 import argparse
+import threading
+import http.client
 import urllib.error
-import urllib.request
+import urllib.parse
 from pathlib import Path
+from dataclasses import field
 from dataclasses import dataclass
 
 QUEUE = "voynich_lamac"
@@ -70,6 +73,7 @@ DLQ = "voynich_lamac_dlq"
 RESULTS = "voynich_lamac_vysledky"
 CONFIG = Path.home() / ".config" / "voynich" / "rfox_api.toml"
 HEARTBEAT_TTL = 900
+REQUEST_TIMEOUT = 60
 DEFAULT_TOPICS = ["cpu", "hruba", "hruba_v2", "sito", "pomalu"]
 MACHINE_TTL = 120
 STATUS_TTL = 86400
@@ -139,6 +143,7 @@ class Api:
     basic: str
     token: str
     host: str
+    link: list = field(default_factory=list, compare=False, repr=False)
 
     @classmethod
     def from_config_or_none(cls, path: Path = CONFIG) -> Api | None:
@@ -158,10 +163,40 @@ class Api:
 
     def call(self, method: str, path: str, body: dict | list | bytes | None = None, content_type: str = "application/json") -> object:
         data = body if isinstance(body, bytes) or body is None else json.dumps(body, ensure_ascii=False).encode()
-        req = urllib.request.Request(self.url + path, data=data, method=method, headers={"Authorization": f"Basic {self.basic}", "X-API-Key": self.token, "Content-Type": content_type})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            text = r.read().decode()
+        text = self.request(method, path, data, content_type).decode()
         return json.loads(text) if text else None
+
+    def request(self, method: str, path: str, body: bytes | None = None, content_type: str = "application/json") -> bytes:
+        """
+        One request over a connection kept open between calls: a TLS handshake per call was most of what the
+        API's server did (15 Oct 2026, 87 requests a second from the breakers). A connection the server closed
+        meanwhile is opened again and the request repeated once, for the idempotent methods only. An answer of
+        400 and up raises HTTPError as urllib did, so the callers' 404 handling stays.
+        """
+        headers = {"Authorization": f"Basic {self.basic}", "X-API-Key": self.token, "Content-Type": content_type}
+        base = urllib.parse.urlsplit(self.url)
+        for attempt in (1, 2):
+            connection = self.connection(base)
+            try:
+                connection.request(method, base.path + path, body=body, headers=headers)
+                response = connection.getresponse()
+                data = response.read()
+            except (http.client.HTTPException, OSError):
+                self.link.clear()
+                if attempt == 2 or method == "POST":
+                    raise
+                continue
+            if response.status >= 400:
+                raise urllib.error.HTTPError(self.url + path, response.status, response.reason, response.headers, None)
+            return data
+        raise AssertionError("unreachable")
+
+    def connection(self, base: urllib.parse.SplitResult) -> http.client.HTTPConnection:
+        """The open connection of this client (one per Api instance; a thread takes its own instance)."""
+        if not self.link:
+            make = http.client.HTTPSConnection if base.scheme == "https" else http.client.HTTPConnection
+            self.link.append(make(base.hostname, base.port, timeout=REQUEST_TIMEOUT))
+        return self.link[0]
 
     def create_queue(self) -> object:
         existing = self.call("GET", "/queue/sqs/")
@@ -274,10 +309,8 @@ class Api:
             raise
 
     def kv_get_bytes(self, key: str) -> bytes | None:
-        req = urllib.request.Request(f"{self.url}/kv/{key}", headers={"Authorization": f"Basic {self.basic}", "X-API-Key": self.token})
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return r.read()
+            return self.request("GET", f"/kv/{key}")
         except urllib.error.HTTPError as error:
             if error.code == 404:
                 return None

@@ -406,18 +406,22 @@ def write_status(args, k: int, n: int, program: str, run_started: float, run_don
     verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk {best['gain']:+d} měr nad nulou, slov knihy {best['known_share']:.1%} proti nule {best['null_known_share']:.1%}" if best else "co to znamená: zatím nic k posouzení"
     if args.plant:
         verdict = "co to znamená: " + plant_verdict(records, args.plant)
-    lamac.put_status(args.checkpoint.stem, f"{head}\n{summary}\n{verdict}\n", args.status_dir)
+    lamac.put_status(args.checkpoint.stem, f"{head}\n{summary}\n{verdict}\n", args.status_dir, force=k + 1 >= n)
 
 
 def save(path: Path, records: list[dict], finished: bool, started_at: str) -> None:
-    """Into the store after every program; onto the disk only at the end, on a clean stop, or without a store."""
+    """Into the store at most once a minute (lamac.PUSH_EVERY) and at the end or on a stop; onto the disk only
+    at the end, on a clean stop, or without a store."""
+    force = finished or lamac.stop_requested() or lamac.remote_store() is None
+    if not lamac.push_due(path.stem, force):
+        return
     lamac.yield_to_older_holder(path, started_at)
     data = json.dumps({"records": records, "finished": finished, "done": {}, "plant": PLANT}, ensure_ascii=False).encode()
-    if finished or lamac.stop_requested() or lamac.remote_store() is None:
+    if force:
         tmp = path.with_suffix(".tmp")
         tmp.write_bytes(data)
         tmp.replace(path)
-    lamac.push_checkpoint_bytes(path.stem, data)
+    lamac.push_checkpoint_bytes(path.stem, data, force=True)
 
 
 def parse_args() -> argparse.Namespace:

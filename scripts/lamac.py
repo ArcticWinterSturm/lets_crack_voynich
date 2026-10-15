@@ -89,6 +89,10 @@ CHECKPOINT_SECONDS = 300
 LOCK_MINUTES = 15
 STOPPED = 4
 STOP_REQUESTED = False
+PUSH_EVERY = 60
+STATUS_EVERY = 20
+PUSHED_AT: dict[str, float] = {}
+STATUS_AT: dict[str, float] = {}
 STATUS_SECONDS = 30
 
 
@@ -619,12 +623,23 @@ def pull_checkpoint(path: Path) -> None:
 
 def push_checkpoint(path: Path) -> None:
     """A checkpoint file into the store, so any machine can take the job over."""
-    push_checkpoint_bytes(path.stem, path.read_bytes())
+    push_checkpoint_bytes(path.stem, path.read_bytes(), force=True)
 
 
-def push_checkpoint_bytes(job: str, data: bytes) -> None:
+def push_due(job: str, force: bool = False) -> bool:
+    """Whether the store gets this job's checkpoint now: at most once in PUSH_EVERY seconds per job unless
+    forced (a phase end, a stop). The sieve pushed after every program, eleven gzipped checkpoints a second
+    across the machines (15 Oct 2026), and the API's server fell behind."""
+    now = time.time()
+    if not force and now - PUSHED_AT.get(job, 0.0) < PUSH_EVERY:
+        return False
+    PUSHED_AT[job] = now
+    return True
+
+
+def push_checkpoint_bytes(job: str, data: bytes, force: bool = False) -> None:
     api = remote_store()
-    if api is None:
+    if api is None or not push_due(job, force):
         return
     try:
         api.put_checkpoint_bytes(job, data)
@@ -661,8 +676,13 @@ def yield_to_older_holder(checkpoint: Path, started_at: str) -> None:
         sys.exit(3)
 
 
-def put_status(name: str, text: str, status_dir: Path) -> None:
-    """The status of a job: into the store; into data/lamac_status/<job>.txt only without the store."""
+def put_status(name: str, text: str, status_dir: Path, force: bool = False) -> None:
+    """The status of a job: into the store; into data/lamac_status/<job>.txt only without the store. At most
+    once in STATUS_EVERY seconds per job unless forced (the final status)."""
+    now = time.time()
+    if not force and now - STATUS_AT.get(name, 0.0) < STATUS_EVERY:
+        return
+    STATUS_AT[name] = now
     api = remote_store()
     if api is not None:
         try:
@@ -740,7 +760,7 @@ class Job:
         if sample:
             verdict += f"\nrozluštěno (první řádek): {sample}"
         text = f"{self.name} @{socket.gethostname()}  {part} HOTOVO  {time.strftime('%H:%M:%S')}  (celý výpis: data/lamac_{self.name}_run.txt)\nhotové fáze: {summary}{verdict}\n"
-        put_status(self.name, text, self.args.status_dir)
+        put_status(self.name, text, self.args.status_dir, force=True)
 
     @staticmethod
     def gauge(cur: float, best: float, floor: float, start: float, width: int = 28, manuscript: bool = False) -> str:
@@ -783,16 +803,19 @@ class Job:
         clean stop, or when there is no store at all (RemoteFox 14 Oct: spare the disks, the API is atomic)."""
         if not self.path:
             return
+        force = running is None or STOP_REQUESTED or remote_store() is None
+        if not push_due(self.path.stem, force):
+            return
         yield_to_older_holder(self.path, self.started_at)
         self.state["phase"] = running
         data = json.dumps(self.state).encode()
-        if running is None or STOP_REQUESTED or remote_store() is None:
+        if force:
             self.path.parent.mkdir(parents=True, exist_ok=True)
             tmp = self.path.with_suffix(".tmp")
             tmp.write_bytes(data)
             tmp.replace(self.path)
         self.saved_at = time.time()
-        push_checkpoint_bytes(self.path.stem, data)
+        push_checkpoint_bytes(self.path.stem, data, force=True)
 
     def finish(self) -> None:
         self.state["finished"] = True
