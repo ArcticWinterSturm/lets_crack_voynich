@@ -208,3 +208,12 @@ def test_rank_shard_state_and_host_come_from_the_store_statuses():
     assert rank.shard_state({}, None) == "stojí"
     assert rank.shard_host(fresh) == "rpi5"
     assert rank.shard_host(None) == ""
+
+
+def test_finished_pieces_fold_into_one_line_per_run():
+    rows = [Row("teorie_o2_v1_page_s6_ofr_rukopis-null1_s1", order=2), Row("teorie_o2_v1_page_s6_ofr_kontrola-single_s2", order=2), Row("jadro_letter_ofr", order=2)]
+    lines = prehled.finished_lines(rows, 300)
+    assert lines[0] == "── hotovo, čeká na zápis: 3 ──"
+    assert len(lines) == 3
+    assert "(jadro_letter_ofr)  ·  naděje ····  zkouší sama sebe" in lines[1]
+    assert lines[2].endswith("(teorie_o2_v1_page_s6_ofr)  ·  hotových kusů 2, verdikt v oddílu po kusech")

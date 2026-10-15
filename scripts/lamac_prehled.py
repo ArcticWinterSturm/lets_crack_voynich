@@ -335,14 +335,22 @@ def job_blocks(rows: list[Row], width: int) -> list[str]:
 
 
 def finished_lines(rows: list[Row], width: int) -> list[str]:
-    """Jobs that ended and wait for their verdict to be read and written up; shards are in the results instead."""
+    """Jobs that ended and wait for their verdict to be read and written up; shards are in the results instead,
+    and the pieces of a run (one phase each, no verdict of their own) are one line per run."""
     done = [r for r in rows if r.order == 2 and not is_shard(r.name)]
     if not done:
         return []
     lines = [f"── hotovo, čeká na zápis: {len(done)} ──"]
+    pieces: dict[str, int] = {}
     for r in done:
+        m = PIECE.match(r.name)
+        if m:
+            pieces[m["base"]] = pieces.get(m["base"], 0) + 1
+            continue
         marks, text = hope(r)
         lines.append(f"  {human_name(r.name)}   ({r.name})  ·  naděje {marks}  {text}"[:width])
+    for base, n in sorted(pieces.items()):
+        lines.append(f"  {human_name(base)}   ({base})  ·  hotových kusů {n}, verdikt v oddílu po kusech"[:width])
     return lines
 
 
