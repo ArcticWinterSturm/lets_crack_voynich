@@ -285,7 +285,7 @@ nejvýš {slots} naráz (jedna úloha = jedno jádro). Kód a data jsou v `{tree
 
 ## Co to žere
 
-- CPU: až {slots} jader, všechno s `nice 19`, takže cokoli jiného na stroji dostane přednost.
+- CPU: počet úloh naráz = {slots}, každá na jednom jádru, všechno s `nice 19`, takže cokoli jiného na stroji dostane přednost.
 - Paměť: zhruba 0,3 až 1 GB na úlohu; když volné paměti zbývá pod 1,2 GB, runner další úlohu nebere.
 - Disk: pár set MB v `{tree}`. Síť: jen malé zprávy do fronty, žádné stahování dat za běhu.
 
@@ -319,7 +319,7 @@ ukončí do pár sekund. Po restartu stroje se služba spustí sama.
 ```
 ./voynich-stop.sh
 {ctl} disable {UNIT}
-rm -rf {tree} {unit_path(root)}{"" if root else " && loginctl disable-linger"}
+rm -rf {tree} {"/etc/systemd/system/" + UNIT + ".service" if root else "~/.config/systemd/user/" + UNIT + ".service && loginctl disable-linger"}
 rm -f ~/.config/voynich/rfox_api.toml ~/voynich-start.sh ~/voynich-stop.sh ~/voynich-slots.sh
 ```
 
