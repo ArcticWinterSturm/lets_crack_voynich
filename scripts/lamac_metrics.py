@@ -8,12 +8,18 @@ The day's increase is the running total now minus the last point before `since` 
 window has no earlier point costs one more request (its first point ever): when that is the window's first point,
 the host started inside the window and its total counts whole; else it was silent across the window's start and
 the first tick of the window serves only as the baseline.
+
+The queue in time: the page generator (lamac_dashboard.py) writes `voynich_queue` at most once per QUEUE_EVERY
+seconds, one set_values request with a point per topic (tag `topic`, the waiting messages), `in_flight` (the
+messages runners hold) and `results` (the results not yet collected), all with one timestamp (a snapshot). A topic
+without messages is absent from the queue's stats and so from its snapshot: there it counts as 0.
 """
 
 from __future__ import annotations
 
 import time
 import datetime
+from pathlib import Path
 from dataclasses import dataclass
 from lamac_api import METRIC_CORES
 from lamac_api import METRIC_EVERY
@@ -24,6 +30,12 @@ from lamac_api import METRIC_CORES_TOTAL
 TICKS_PER_HOUR = 3600 / METRIC_EVERY
 BASELINE_MARGIN = 1.5 * METRIC_EVERY
 CHART_HOURS = 24
+METRIC_QUEUE = "voynich_queue"
+QUEUE_EVERY = 60
+QUEUE_BUCKET = 600
+QUEUE_LIMIT = 20_000
+IN_FLIGHT = "in_flight"
+RESULTS = "results"
 
 
 def midnight(now: float | None = None) -> float:
@@ -128,6 +140,69 @@ def chart_hours(now: float) -> list[float]:
     """Starts of the last CHART_HOURS local hours, the running one last."""
     hour = datetime.datetime.fromtimestamp(now).replace(minute=0, second=0, microsecond=0).timestamp()
     return [hour - 3600 * back for back in range(CHART_HOURS - 1, -1, -1)]
+
+
+def record_queue(api: object, counts: dict, stamp: Path, now: float) -> bool:
+    """
+    One snapshot of the queue as one set_values request, unless the last one (its time in `stamp`) is younger
+    than QUEUE_EVERY: the timer runs every 30 s, a point a minute is enough and halves the chart's read.
+
+    Returns:
+        Whether a snapshot was written. A failing request raises (OSError, HTTPError) and leaves `stamp` as it was.
+    """
+    try:
+        last = float(stamp.read_text())
+    except FileNotFoundError:
+        last = 0.0
+    if now - last < QUEUE_EVERY:
+        return False
+
+    api.call("POST", f"/metrics/{METRIC_QUEUE}/set_values", queue_points(counts, now))
+    stamp.write_text(f"{now}\n")
+    return True
+
+
+def queue_points(counts: dict, now: float) -> list[dict]:
+    """The snapshot's points: the waiting messages per topic, then the in-flight ones and the results."""
+    waiting = [(topic, c["visible"]) for topic, c in counts.get("topics", {}).items()]
+    return [{"timestamp": now, "value": value, "tags": {"topic": topic}} for topic, value in [*waiting, (IN_FLIGHT, counts["bezi"]), (RESULTS, counts["vysledky"])]]
+
+
+def read_queue(api: object, start: float) -> list[dict]:
+    """Every queue point from `start` on, oldest first: one request."""
+    return api.metric_values(METRIC_QUEUE, since=start, limit=QUEUE_LIMIT)
+
+
+def queue_buckets(points: list[dict], starts: list[float]) -> tuple[dict[str, list[float]], list[float | None]]:
+    """
+    Mean waiting messages per topic and mean in-flight messages in each QUEUE_BUCKET-long bucket, over the
+    snapshots that fall in it (a topic missing in a snapshot counts 0 there).
+
+    Returns:
+        (topic -> mean waiting per bucket, in the order the topics first appear; in flight per bucket, None
+        where no snapshot fell).
+    """
+    snapshots = defaultdict(dict)
+    for point in points:
+        snapshots[point["timestamp"]][(point.get("tags") or {}).get("topic")] = point["value"]
+
+    per_bucket = [[] for _ in starts]
+    for timestamp, snapshot in sorted(snapshots.items()):
+        index = int((timestamp - starts[0]) // QUEUE_BUCKET)
+        if 0 <= index < len(starts):
+            per_bucket[index].append(snapshot)
+
+    topics = [t for t in dict.fromkeys(t for s in snapshots.values() for t in s) if t not in (IN_FLIGHT, RESULTS, None)]
+    waiting = {topic: [sum(s.get(topic, 0) for s in b) / len(b) if b else 0.0 for b in per_bucket] for topic in topics}
+    in_flight = [sum(s.get(IN_FLIGHT, 0) for s in b) / len(b) if b else None for b in per_bucket]
+    return waiting, in_flight
+
+
+def queue_bucket_starts(now: float) -> list[float]:
+    """Starts of the QUEUE_BUCKET-long buckets of the last CHART_HOURS, the running one last."""
+    last = now // QUEUE_BUCKET * QUEUE_BUCKET
+    count = CHART_HOURS * 3600 // QUEUE_BUCKET
+    return [last - QUEUE_BUCKET * back for back in range(count - 1, -1, -1)]
 
 
 @dataclass

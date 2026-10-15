@@ -1,4 +1,5 @@
 import re
+import sys
 import time
 import pytest
 import datetime
@@ -35,6 +36,11 @@ class FakeMetricsApi:
         self.calls.append(("latest", name, tags))
         found = self.matching(name, tags)
         return found[-1] if found else None
+
+    def call(self, method, path, body=None):
+        self.calls.append((method, path))
+        name = path.split("/")[2]
+        self.points.setdefault(name, []).extend(body)
 
 
 @pytest.fixture(autouse=True)
@@ -189,3 +195,128 @@ def test_dashboard_section_says_nothing_yet_and_vanishes_when_the_api_fails(monk
 
     monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(DownApi({})))
     assert lamac_dashboard.core_time_html() == ""
+
+
+QUEUE = lamac_metrics.METRIC_QUEUE
+COUNTS = {"ceka": 30, "bezi": 4, "vysledky": 2, "dlq": 0, "topics": {"sito": {"visible": 20, "in_flight": 4}, "hruba": {"visible": 10, "in_flight": 0}}}
+
+
+def test_queue_snapshot_is_one_set_values_request_and_waits_a_minute(tmp_path):
+    api = FakeMetricsApi({})
+    stamp = tmp_path / "dash.html.queue_stamp"
+    assert lamac_metrics.record_queue(api, COUNTS, stamp, 1000.0)
+    assert api.calls == [("POST", f"/metrics/{QUEUE}/set_values")]
+    assert api.points[QUEUE] == [
+        {"timestamp": 1000.0, "value": 20, "tags": {"topic": "sito"}},
+        {"timestamp": 1000.0, "value": 10, "tags": {"topic": "hruba"}},
+        {"timestamp": 1000.0, "value": 4, "tags": {"topic": "in_flight"}},
+        {"timestamp": 1000.0, "value": 2, "tags": {"topic": "results"}},
+    ]
+
+    assert not lamac_metrics.record_queue(api, COUNTS, stamp, 1059.0)
+    assert lamac_metrics.record_queue(api, COUNTS, stamp, 1060.0)
+    assert len(api.calls) == 2 and float(stamp.read_text()) == 1060.0
+
+
+def test_failed_snapshot_leaves_the_stamp(tmp_path):
+    class DownApi(FakeMetricsApi):
+        def call(self, method, path, body=None):
+            raise OSError("down")
+
+    stamp = tmp_path / "stamp"
+    with pytest.raises(OSError):
+        lamac_metrics.record_queue(DownApi({}), COUNTS, stamp, 1000.0)
+    assert not stamp.exists()
+
+
+def test_queue_buckets_average_snapshots_a_missing_topic_is_zero_an_empty_bucket_has_no_line():
+    starts = [0.0, 600.0, 1200.0]
+    pts = [
+        *lamac_metrics.queue_points(COUNTS, 10),
+        *lamac_metrics.queue_points({**COUNTS, "bezi": 8, "topics": {"sito": {"visible": 40}}}, 70),
+        *lamac_metrics.queue_points(COUNTS, 1300),
+    ]
+    waiting, in_flight = lamac_metrics.queue_buckets(pts, starts)
+    assert waiting == {"sito": [30.0, 0.0, 20.0], "hruba": [5.0, 0.0, 10.0]}
+    assert in_flight == [6.0, None, 4.0]
+
+
+def bucket_starts_at_13_30() -> list[float]:
+    return lamac_metrics.queue_bucket_starts(datetime.datetime(2026, 10, 15, 13, 30).timestamp())
+
+
+def test_queue_chart_has_one_group_per_topic_and_the_in_flight_line():
+    starts = bucket_starts_at_13_30()
+    assert len(starts) == 144
+    n = len(starts)
+    waiting = {"sito": [20.0] * n, "hruba": [0.0] * (n - 1) + [10.0]}
+    in_flight = [None] * 10 + [4.0] * (n - 10)
+    svg = lamac_dashboard.queue_chart_svg(waiting, in_flight, starts, {"sito": 0, "hruba": 1})
+    assert re.findall(r'<g class="topic s(\d)" data-topic="(\w+)">', svg) == [("0", "sito"), ("1", "hruba")]
+    line = re.search(r'<path class="inflight" d="([^"]*)"', svg).group(1)
+    assert line.count("M") == 1 and line.count("L") == n - 11
+    assert re.findall(r'text-anchor="middle">(\d\d)<', svg) == ["15", "18", "21", "00", "03", "06", "09", "12"]
+    assert re.findall(r'text-anchor="end">([^<]+)<', svg)[-1] == "úloh"
+    assert "13:30: čeká 30 (síto 20 · hrubá síla 10) · běží 4" in svg
+    assert "13:40: nic nezaznamenáno" in svg
+
+
+def test_queue_section_from_recorded_snapshots(monkeypatch, tmp_path):
+    api = FakeMetricsApi({})
+    now = time.time()
+    lamac_metrics.record_queue(api, {**COUNTS, "topics": {**COUNTS["topics"], "skipped": {"visible": 3}}}, tmp_path / "s", now - 120)
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(api))
+    html = lamac_dashboard.queue_chart_html()
+    assert html.startswith('<section><h2>Fronta v čase</h2><p class="hint">')
+    assert html.count('<g class="topic') == 3 and 'class="inflight"' in html
+    assert ">síto<" in html and ">hrubá síla<" in html and ">odložené<" in html and "běží (vzaté stroji)" in html
+    assert "Zaznamenává se od" in html
+    assert api.calls[-1] == ("values", QUEUE, lamac_metrics.queue_bucket_starts(now)[0], None)
+
+
+def test_queue_section_says_nothing_yet_and_vanishes_when_the_api_fails(monkeypatch):
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(FakeMetricsApi({})))
+    assert "zatím nic" in lamac_dashboard.queue_chart_html()
+
+    class DownApi(FakeMetricsApi):
+        def metric_values(self, name, since=None, tags=None, limit=1000):
+            raise OSError("down")
+
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(DownApi({})))
+    assert lamac_dashboard.queue_chart_html() == ""
+
+
+def run_generator(monkeypatch, tmp_path, api, *flags) -> str:
+    view = view_with(api)
+    view.counts = COUNTS
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    monkeypatch.setattr(lamac_prehled, "load_rows", lambda stale: [])
+    monkeypatch.setattr(lamac_prehled, "put_aside_shards", lambda family: [])
+    out = tmp_path / "dash.html"
+    monkeypatch.setattr(sys, "argv", ["lamac_dashboard.py", "--out", str(out), *flags])
+    lamac_dashboard.main()
+    return out.read_text(encoding="utf-8")
+
+
+def test_generator_records_by_default_and_not_with_no_record_queue(monkeypatch, tmp_path):
+    api = FakeMetricsApi({})
+    run_generator(monkeypatch, tmp_path, api, "--no-record-queue")
+    assert not any(c[0] == "POST" for c in api.calls) and not (tmp_path / "dash.html.queue_stamp").exists()
+
+    page = run_generator(monkeypatch, tmp_path, api)
+    assert [c for c in api.calls if c[0] == "POST"] == [("POST", f"/metrics/{QUEUE}/set_values")]
+    assert (tmp_path / "dash.html.queue_stamp").exists()
+    assert page.count('<g class="topic') == 2
+
+
+def test_failed_write_is_a_notice_and_the_page_still_renders(monkeypatch, tmp_path):
+    class DownApi(FakeMetricsApi):
+        def call(self, method, path, body=None):
+            raise OSError("connection refused")
+
+        def metric_values(self, name, since=None, tags=None, limit=1000):
+            raise OSError("connection refused")
+
+    page = run_generator(monkeypatch, tmp_path, DownApi({}))
+    assert '<p class="notice">fronta v čase se nezapsala: connection refused</p>' in page
+    assert "<h2>Fronta v čase</h2>" not in page and "<h2>Stroje</h2>" in page

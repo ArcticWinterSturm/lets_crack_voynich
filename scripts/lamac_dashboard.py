@@ -8,7 +8,11 @@ It always runs once and exits 0, also when the store does not answer: the page t
 state of the local checkpoints.
 
 Run from data/:
-    PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/lamac_dashboard.py [--out lamac_dashboard.html] [--stale 9]
+    PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/lamac_dashboard.py [--out lamac_dashboard.html] [--stale 9] [--no-record-queue]
+
+Each run also records the queue for the chart "Fronta v čase" (lamac_metrics.record_queue: one snapshot a minute
+at most, the time of the last one in `<out>.queue_stamp`); --no-record-queue only reads. Only this generator writes;
+the terminal overview does not. A failed write is a notice on the page, never a crash.
 
 Every 30 s: `watch -n 30 <the command above>` in a terminal, or a systemd user timer (OnUnitActiveSec=30s) with a
 oneshot service running the command. The output is a plain file and can be copied to any static web host.
@@ -27,6 +31,7 @@ import lamac_metrics
 import lamac_prehled
 from pathlib import Path
 from lamac_prehled import Row
+from collections.abc import Callable
 
 DEFAULT_OUT = lamac_prehled.DATA / "lamac_dashboard.html"
 REFRESH_SECONDS = 30
@@ -38,31 +43,51 @@ STORE_DOWN = "store nedostupný, poslední stav z lokálních checkpointů"
 CHART_WIDTH = 760
 CHART_HEIGHT = 220
 CHART_MARGIN = {"left": 34, "right": 6, "top": 10, "bottom": 22}
+PLOT_AREA = (CHART_MARGIN["left"], CHART_MARGIN["top"], CHART_WIDTH - CHART_MARGIN["left"] - CHART_MARGIN["right"], CHART_HEIGHT - CHART_MARGIN["top"] - CHART_MARGIN["bottom"])
 SERIES_SLOTS = 8
+QUEUE_TOPICS = ("sito", "hruba", "hruba_v2", "pomalu", "cpu", "test", "skipped")
+QUEUE_TOPIC_WORDS = {"sito": "síto", "hruba": "hrubá síla", "hruba_v2": "hrubá síla v2", "pomalu": "teorie/pomalé", "skipped": "odložené"}
 
 
 def main() -> None:
     args = parse_args()
+    out = Path(args.out)
     rows = lamac_prehled.load_rows(args.stale)
-    page = render_page(rows, store_up=lamac_prehled.store() is not None)
-    write_atomically(Path(args.out), page)
+    notice = record_queue(out.with_name(out.name + ".queue_stamp")) if args.record_queue else ""
+    page = render_page(rows, store_up=lamac_prehled.store() is not None, notice=notice)
+    write_atomically(out, page)
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--out", default=str(DEFAULT_OUT), help="the HTML file to write (default data/lamac_dashboard.html)")
     p.add_argument("--stale", type=int, default=9, help="minutes after which a status without progress counts as quiet")
+    p.add_argument("--record-queue", action=argparse.BooleanOptionalAction, default=True, help="write the queue snapshot for the chart (default on)")
     return p.parse_args()
 
 
-def render_page(rows: list[Row], store_up: bool) -> str:
+def record_queue(stamp: Path) -> str:
+    """The queue's snapshot written to the metrics; the page's notice when that failed, else empty."""
+    view = lamac_prehled.store()
+    if view is None:
+        return ""
+
+    try:
+        lamac_metrics.record_queue(view.api, view.counts, stamp, time.time())
+    except (OSError, ValueError) as e:
+        return f"fronta v čase se nezapsala: {e}"
+    return ""
+
+
+def render_page(rows: list[Row], store_up: bool, notice: str = "") -> str:
     """The whole page: header, machines, running jobs, queue, results, finished jobs."""
     generated = time.strftime("%Y-%m-%d %H:%M:%S")
     body = [
-        header_html(rows, generated, store_up),
+        header_html(rows, generated, store_up, notice),
         INTRO,
         machines_html(),
         core_time_html(),
+        queue_chart_html(),
         queue_html(rows),
         jobs_html(rows),
         results_html(rows),
@@ -71,7 +96,7 @@ def render_page(rows: list[Row], store_up: bool) -> str:
     return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, body="\n".join(part for part in body if part))
 
 
-def header_html(rows: list[Row], generated: str, store_up: bool) -> str:
+def header_html(rows: list[Row], generated: str, store_up: bool, notice: str = "") -> str:
     """The summary line of the terminal header, the queue counts, the machines that fell out."""
     head = lamac_prehled.header_lines(rows)
     summary = head[0][10:].partition("   naděje:")[0]
@@ -79,6 +104,8 @@ def header_html(rows: list[Row], generated: str, store_up: bool) -> str:
     out = [f'<header><h1>Lamač: přehled</h1><p class="when">vygenerováno {esc(generated)} · obnova po {REFRESH_SECONDS} s</p>']
     if not store_up:
         out.append(f'<p class="notice">{esc(STORE_DOWN)}</p>')
+    if notice:
+        out.append(f'<p class="notice">{esc(notice)}</p>')
     out.append(f'<p class="summary">{esc(summary)}</p>')
     out += [f'<p class="{"warn" if "←" in line or "vypadl" in line else "line"}">{esc(line)}</p>' for line in others]
     out.append("</header>")
@@ -174,23 +201,13 @@ def cores_chart_svg(series: dict[str, list[float]], hours: list[float], colours:
     its full hours as one path and the running hour as another, a hover title per hour, hour labels on x and
     whole cores on y.
     """
-    left, top = CHART_MARGIN["left"], CHART_MARGIN["top"]
-    plot_w = CHART_WIDTH - left - CHART_MARGIN["right"]
-    plot_h = CHART_HEIGHT - top - CHART_MARGIN["bottom"]
+    left, top, plot_w, plot_h = PLOT_AREA
     stacks = [sum(values[i] for values in series.values()) for i in range(len(hours))]
-    step, y_max = axis_step(max(stacks, default=0.0))
+    y, grid = y_axis(max(stacks, default=0.0), "jader")
     slot = plot_w / len(hours)
     bar = max(1.0, slot - 2)
 
-    def y(value: float) -> float:
-        return top + plot_h - plot_h * value / y_max
-
-    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" width="{CHART_WIDTH}" height="{CHART_HEIGHT}" role="img" aria-label="počítající jádra po hodinách za posledních 24 hodin">']
-    for k in range(int(round(y_max / step)) + 1):
-        value = k * step
-        out.append(f'<line class="grid" x1="{left}" x2="{left + plot_w}" y1="{y(value):.1f}" y2="{y(value):.1f}"/>')
-        out.append(f'<text class="tick" x="{left - 5}" y="{y(value) + 4:.1f}" text-anchor="end">{decimal(value, 0 if step >= 1 else 1)}</text>')
-    out.append(f'<text class="tick" x="{left - 5}" y="{top - 1}" text-anchor="end">jader</text>')
+    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" width="{CHART_WIDTH}" height="{CHART_HEIGHT}" role="img" aria-label="počítající jádra po hodinách za posledních 24 hodin">', grid]
 
     base = [0.0] * len(hours)
     for host, values in series.items():
@@ -211,6 +228,109 @@ def cores_chart_svg(series: dict[str, list[float]], hours: list[float], colours:
             out.append(f'<text class="tick" x="{left + i * slot + slot / 2:.1f}" y="{CHART_HEIGHT - 6}" text-anchor="middle">{hour:%H}</text>')
         parts = " · ".join(f"{host} {decimal(values[i])}" for host, values in series.items() if values[i] > 0)
         title = f"{hour:%H}:00–{hour.hour + 1:02d}:00: " + (f"{parts} · celkem {decimal(stacks[i])} jader" if parts else "nic")
+        out.append(f'<rect class="hit" x="{left + i * slot:.1f}" y="{top}" width="{slot:.1f}" height="{plot_h}"><title>{esc(title)}</title></rect>')
+    out.append(f'<line class="axis" x1="{left}" x2="{left + plot_w}" y1="{top + plot_h}" y2="{top + plot_h}"/></svg>')
+    return "".join(out)
+
+
+def y_axis(peak: float, unit: str) -> tuple[Callable[[float], float], str]:
+    """The value -> y mapping of the plot area and its grid: round steps (axis_step) labelled, the unit on top."""
+    left, top, plot_w, plot_h = PLOT_AREA
+    step, y_max = axis_step(peak)
+
+    def y(value: float) -> float:
+        return top + plot_h - plot_h * value / y_max
+
+    out = []
+    for k in range(int(round(y_max / step)) + 1):
+        value = k * step
+        out.append(f'<line class="grid" x1="{left}" x2="{left + plot_w}" y1="{y(value):.1f}" y2="{y(value):.1f}"/>')
+        out.append(f'<text class="tick" x="{left - 5}" y="{y(value) + 4:.1f}" text-anchor="end">{decimal(value, 0 if step >= 1 else 1)}</text>')
+    out.append(f'<text class="tick" x="{left - 5}" y="{top - 1}" text-anchor="end">{unit}</text>')
+    return y, "".join(out)
+
+
+def queue_chart_html() -> str:
+    """
+    The queue in the last 24 hours (lamac_metrics.read_queue, one request): stacked bars of the mean waiting
+    messages per topic in every 10 minutes and a line of the messages in flight. Nothing when the store is down
+    or the metrics do not answer; one sentence when they hold nothing yet.
+    """
+    view = lamac_prehled.store()
+    if view is None:
+        return ""
+
+    starts = lamac_metrics.queue_bucket_starts(time.time())
+    try:
+        points = lamac_metrics.read_queue(view.api, starts[0])
+    except (OSError, ValueError):
+        return ""
+    opening = f'<section><h2>Fronta v čase</h2>{hint("queue_time")}'
+    if not points:
+        return f'{opening}<p class="line">zatím nic</p></section>'
+
+    waiting, in_flight = lamac_metrics.queue_buckets(points, starts)
+    order = sorted(waiting, key=topic_order)
+    colours = {topic: min(topic_order(topic), SERIES_SLOTS - 1) for topic in order}
+    chart = queue_chart_svg({topic: waiting[topic] for topic in order}, in_flight, starts, colours)
+    keys = [f'<span class="key"><span class="swatch s{colours[topic]}"></span>{esc(topic_word(topic))}</span>' for topic in order]
+    keys.append('<span class="key"><span class="swatch line"></span>běží (vzaté stroji)</span>')
+    first = points[0]["timestamp"]
+    since = f'<p class="line">Zaznamenává se od {time.strftime("%d. %m. %H:%M", time.localtime(first))}; co bylo dřív, tady není.</p>' if first >= starts[0] + lamac_metrics.QUEUE_BUCKET else ""
+    return f'{opening}{since}<h3>posledních 24 hodin <span class="sub">průměr čekajících úloh za 10 minut podle fronty, čára = úlohy, které stroje právě počítají</span></h3><div class="scroll">{chart}</div><p class="legend">{"".join(keys)}</p></section>'
+
+
+def topic_order(topic: str) -> int:
+    """A topic's place in the stack and its colour: the known ones in QUEUE_TOPICS's order, any other after them."""
+    return QUEUE_TOPICS.index(topic) if topic in QUEUE_TOPICS else len(QUEUE_TOPICS)
+
+
+def topic_word(topic: str) -> str:
+    return QUEUE_TOPIC_WORDS.get(topic, topic)
+
+
+def queue_chart_svg(waiting: dict[str, list[float]], in_flight: list[float | None], starts: list[float], colours: dict[str, int]) -> str:
+    """
+    Stacked bars of the waiting messages per topic (the first topic at the bottom), one <g> per topic as one
+    path, the in-flight line over them (broken where no snapshot fell), a hover title per bucket, hour labels
+    every three hours on x and messages on y.
+    """
+    left, top, plot_w, plot_h = PLOT_AREA
+    stacks = [sum(values[i] for values in waiting.values()) for i in range(len(starts))]
+    y, grid = y_axis(max([*stacks, *(v for v in in_flight if v is not None)], default=0.0), "úloh")
+    slot = plot_w / len(starts)
+    bar = max(1.0, slot - 1)
+
+    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" width="{CHART_WIDTH}" height="{CHART_HEIGHT}" role="img" aria-label="čekající úlohy po deseti minutách za posledních 24 hodin">', grid]
+    base = [0.0] * len(starts)
+    for topic, values in waiting.items():
+        rects = []
+        for i, value in enumerate(values):
+            if value <= 0:
+                continue
+            x = left + i * slot + (slot - bar) / 2
+            rects.append(f"M{x:.1f} {y(base[i] + value):.1f}h{bar:.1f}V{y(base[i]):.1f}h{-bar:.1f}Z")
+            base[i] += value
+        out.append(f'<g class="topic s{colours[topic]}" data-topic="{esc(topic)}"><path d="{"".join(rects)}"/></g>')
+
+    line, pen = [], "M"
+    for i, value in enumerate(in_flight):
+        if value is None:
+            pen = "M"
+            continue
+        line.append(f"{pen}{left + i * slot + slot / 2:.1f} {y(value):.1f}")
+        pen = "L"
+    out.append(f'<path class="inflight" d="{"".join(line)}"/>')
+
+    for i, start in enumerate(starts):
+        moment = datetime.datetime.fromtimestamp(start)
+        if moment.minute == 0 and moment.hour % 3 == 0:
+            out.append(f'<text class="tick" x="{left + i * slot + slot / 2:.1f}" y="{CHART_HEIGHT - 6}" text-anchor="middle">{moment:%H}</text>')
+        if in_flight[i] is None:
+            title = f"{moment:%H:%M}: nic nezaznamenáno"
+        else:
+            parts = " · ".join(f"{topic_word(topic)} {values[i]:.0f}" for topic, values in waiting.items() if values[i] > 0)
+            title = f"{moment:%H:%M}: čeká {stacks[i]:.0f}" + (f" ({parts})" if parts else "") + f" · běží {in_flight[i]:.0f}"
         out.append(f'<rect class="hit" x="{left + i * slot:.1f}" y="{top}" width="{slot:.1f}" height="{plot_h}"><title>{esc(title)}</title></rect>')
     out.append(f'<line class="axis" x1="{left}" x2="{left + plot_w}" y1="{top + plot_h}" y2="{top + plot_h}"/></svg>')
     return "".join(out)
@@ -390,8 +510,9 @@ INTRO = f"""<section class="intro"><h2>Co se tu počítá</h2>
 </section>"""
 
 HINTS = {
-    "machines": "Každý řádek je jeden půjčený stroj. „běží/sloty“ = kolik úloh teď počítá z kolika, které smí vzít (jedna úloha = jedno jádro); „hlásí se“ = kdy stroj naposledy poslal znamení, že žije. Šedý řádek = stroj se teď neozývá.",
+    "machines": "Každý řádek je jeden stroj v poolu (RemoteFoxovy vlastní i půjčené od kamarádů). „běží/sloty“ = kolik úloh teď počítá z kolika, které smí vzít (jedna úloha = jedno jádro); „hlásí se“ = kdy stroj naposledy poslal znamení, že žije. Šedý řádek = stroj se teď neozývá.",
     "core_time": "Kolik práce stroje odvedly. Jádro-hodina = jedno jádro počítalo hodinu. Graf ukazuje po hodinách, kolik jader v průměru počítalo; barva = stroj, po najetí myší se ukáže rozpis.",
+    "queue_time": "Kolik úloh čekalo ve frontě během posledních 24 hodin: sloupec = průměr za 10 minut, barva = druh úloh, po najetí myší rozpis; čára = kolik úloh stroje právě počítaly. Zaznamenává se jednou za minutu od prvního bodu.",
     "queue": "Úlohy čekají ve společné frontě a první volné jádro na kterémkoli stroji si vezme další; kolik čeká, je nahoře v řádku „fronta“. Tady jsou rozdělané úlohy, které teď žádný stroj nepočítá: dopočítají se z uloženého stavu (checkpointu).",
     "jobs": "Pod každým strojem úlohy, které právě počítá: co dělá, jak daleko je, jak dlouho běží a kolik zbývá. Síto je rozdělené na střípky, každý je balík programů kola na zhruba hodinu.",
     "brute": "Lamač kola pro každý program kola hledá klíč, pod kterým se rukopis čte nejvíc jako jazyk. Měří se v bitech na znak: méně bitů = podobnější jazyku. Zisk = o kolik bitů je kolo lepší než nula; počítá se jen kladný zisk a jen s prošlou kontrolou.",
@@ -475,6 +596,7 @@ svg.chart .axis { stroke: var(--muted); stroke-width: 1; }
 svg.chart .tick { fill: var(--muted); }
 svg.chart path { stroke: var(--card); stroke-width: 1; }
 svg.chart path.running { opacity: .5; }
+svg.chart path.inflight { fill: none; stroke: var(--ink); stroke-width: 1.5; }
 svg.chart .hit { fill: transparent; }
 svg.chart .hit:hover { fill: var(--line); fill-opacity: .35; }
 svg.chart .s0 { fill: var(--s0); } .swatch.s0 { background: var(--s0); }
@@ -487,6 +609,7 @@ svg.chart .s6 { fill: var(--s6); } .swatch.s6 { background: var(--s6); }
 svg.chart .s7 { fill: var(--s7); } .swatch.s7 { background: var(--s7); }
 .key { margin-right: 14px; white-space: nowrap; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+.swatch.line { height: 2px; border-radius: 0; background: var(--ink); vertical-align: 3px; }
 @media (max-width: 700px) {
   main { padding: 8px; }
   table.jobs tr { display: block; border-bottom: 1px solid var(--line); padding: 6px 0; }

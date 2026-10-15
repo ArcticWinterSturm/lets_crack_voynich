@@ -57,7 +57,7 @@ def test_running_job_has_bar_width_times_and_hope(page):
 
 
 def test_sections_in_order_finished_last(page):
-    order = ["<h2>Stroje</h2>", "<h2>Výpočetní čas</h2>", "<h2>Běží</h2>", "<h2>hrubá síla přes programy kola</h2>", "<h2>síto programů kola</h2>", "<h2>hotovo, čeká na zápis: 1</h2>"]
+    order = ["<h2>Stroje</h2>", "<h2>Výpočetní čas</h2>", "<h2>Fronta v čase</h2>", "<h2>Běží</h2>", "<h2>hrubá síla přes programy kola</h2>", "<h2>síto programů kola</h2>", "<h2>hotovo, čeká na zápis: 1</h2>"]
     positions = [page.index(heading) for heading in order]
     assert positions == sorted(positions)
     assert page.rindex("<h2>") == positions[-1]
