@@ -2,8 +2,10 @@
 Pictures for the two pages about the breaker, remotefox/remotefox_bruteforcer.md (what it measures) and
 remotefox/lamac_design.md (how it runs), for a reader who has never seen the system:
 
-  architektura.svg     the machines, the one runner service on each, the queue and the store in rfox_api, the overview
-                       and the control plane on the Pi, and where the results go (d2)
+  architektura.svg     the breaker as icons: the seven machines with their cores at the bottom, rfox_api with its three
+                       stores (the queue, kv, the metrics) in the middle, Claude, the control plane and the results on
+                       the Pi above, the overview page and the storage of the bootstrap at the side (d2; icons from
+                       https://icons.terrastruct.com, kept in images/lamac/icons/ and embedded into the SVG)
   zivot_ulohy.svg      the life of one job: message -> taken -> running (checkpoint, status) -> finished -> collected
                        -> written up -> put aside, and the ways back into the queue (d2)
   tri_rodiny.svg       the three families of the breaker: the sieve, the wheel breaker, the cores (d2)
@@ -35,6 +37,7 @@ from lamac_prehled import piece_verdict
 from matplotlib.ticker import FuncFormatter
 
 OUT = Path("../images/lamac")
+ICONS = OUT / "icons"
 CHECKPOINTS = Path("checkpoints")
 PIECES_RUN = "o2_v13_page_s6_ofr"
 CONTROL_RUNS = (
@@ -72,6 +75,7 @@ def main() -> None:
         ("zivot_ulohy", JOB_LIFE),
         ("tri_rodiny", FAMILIES),
     ):
+        source = source.replace("@icons/", f"{ICONS.resolve()}/")
         render_d2(D2_HEAD + source, OUT / f"{name}.svg")
         print(f"{name}.svg")
 
@@ -354,7 +358,7 @@ def read_pieces(run: str) -> list[Piece]:
         rf"^teorie_{re.escape(run)}_(?P<part>kontrola|rukopis)-(?P<phase>\w+?)_s(?P<seed>\d+)\.json$"
     )
     pieces = []
-    for path in sorted(CHECKPOINTS.glob(f"teorie_{run}_*.json")):
+    for path in sorted(CHECKPOINTS.rglob(f"teorie_{run}_*.json")):
         m = pattern.match(path.name)
         if not m:
             continue
@@ -428,40 +432,56 @@ classes: {
 """
 
 ARCHITECTURE = """
-pool: "Stroje: 36 míst + notebook" {
-  class: group
-  grid-columns: 1
-  grid-gap: 10
-  rfoxstaging: "rfoxstaging\\n14 míst" {class: machine; width: 170; height: 64}
-  rfoxplayground: "rfoxplayground\\n8 míst" {class: machine; width: 170; height: 64}
-  vps: "vps\\n7 míst" {class: machine; width: 170; height: 64}
-  rpi5: "rpi5\\n3 místa" {class: machine; width: 170; height: 64}
-  shoggden: "shoggden\\n2 místa" {class: machine; width: 170; height: 64}
-  bherzet: "bherzet\\n2 místa" {class: machine; width: 170; height: 64}
-  t14: "t14\\nnotebook" {class: machine; width: 170; height: 64}
+direction: down
+classes: {
+  icon: {shape: image; width: 56; height: 56; style: {font-size: 14; font-color: "#1F2A37"}}
+  big: {shape: image; width: 64; height: 64; style: {font-size: 15; font-color: "#1F2A37"}}
+  area: {style: {fill: "#F6F8FB"; stroke: "#9AA5B1"; stroke-dash: 3; border-radius: 14; font-color: "#1F2A37"; font-size: 17; bold: true}}
 }
-runner: "Na každém stroji jedna služba\\nvoynich-lamac-queue\\n\\nbere úlohy podle priority témat,\\nspouští lamače, uvolní místo vyššímu tématu,\\nna SIGTERM vše uloží a vrátí do fronty" {class: machine}
+
+pi: "Pi (rpi5)" {
+  class: area
+  claude: "Claude\\nhodinová kontrola" {class: big; icon: @icons/robot.svg}
+  ctl: "řídicí rovina\\nlamac_api.py" {class: big; icon: @icons/terminal.svg}
+  data: "data/checkpoints/" {class: big; icon: @icons/folder.svg}
+  pages: "zápisy, stránky" {class: big; icon: @icons/notepad.svg}
+}
+
 api: "rfox_api" {
-  class: group
-  queue: "Fronta úloh\\nzpráva = řádek úlohy + téma\\ntest · cpu · sito · hruba · pomalu" {class: store}
-  results: "Fronta výsledků\\nhotové úlohy" {class: store}
-  dlq: "Fronta pádů\\ntraceback" {class: store}
-  kv: "Store\\ncheckpointy · stavy · tepy\\nrozkazy · logy · balík kódu\\npriorita témat" {class: store}
+  class: area
+  icon: @icons/cloud.svg
+  queue: "fronta voynich_lamac\\ntémata · v letu\\nvýsledky · pády" {class: big; icon: @icons/queue.svg}
+  kv: "kv\\nbalík kódu · stroje · pauza\\nrozkazy · checkpointy" {class: big; icon: @icons/database.svg}
+  metrics: "metriky\\njádro-čas · fronta v čase" {class: big; icon: @icons/chart.svg}
 }
-pi: "Pi" {
-  class: group
-  prehled: "Přehled\\nlamac_prehled.py\\n8 dotazů na obnovení" {class: pi}
-  ctl: "Řídicí rovina\\nlamac_api.py command, deploy\\npause · resume · drain · stop" {class: pi}
-  collect: "collect-results\\ndata do data/checkpoints/\\npak zápis a --put-aside" {class: pi}
+
+dash: "přehled\\nlamac_dashboard.py\\n(na Pi)" {class: big; icon: @icons/browser.svg}
+
+storage: "storage\\nbootstrap · datový balík" {class: icon; icon: @icons/box.svg}
+
+pool: "Stroje: 53 jader, na každém jedna služba voynich-lamac-queue" {
+  class: area
+  grid-columns: 7
+  grid-gap: 28
+  rfoxstaging: "rfoxstaging\\n14" {class: icon; icon: @icons/server.svg}
+  t14: "t14\\n13" {class: icon; icon: @icons/laptop.svg}
+  rfoxplayground: "rfoxplayground\\n8" {class: icon; icon: @icons/server.svg}
+  vps: "vps\\n7" {class: icon; icon: @icons/server.svg}
+  jirkavpsfree: "jirkavpsfree\\n6" {class: icon; icon: @icons/server.svg}
+  rpi5: "rpi5\\n3" {class: icon; icon: @icons/server.svg}
+  shoggden: "shoggden\\n2" {class: icon; icon: @icons/server.svg}
 }
-pool -> runner: "na každém" {class: flow}
-api.queue -> runner: "vezmi úlohu" {class: flow}
-runner -> api.kv: "checkpoint, stav, tep" {class: flow}
-runner -> api.results: "hotovo" {class: flow}
-runner -> api.dlq: "pád" {class: flow}
-api.kv -> pi.prehled: "čte" {class: flow}
-pi.ctl -> api.kv: "rozkazy, kód" {class: flow}
-api.results -> pi.collect: "vyzvedni" {class: flow}
+
+pi.claude -> pi.ctl: "ovládá" {class: flow}
+pi.ctl -> api.queue: "add" {class: flow}
+pi.ctl -> api.kv: "rozkazy:\\ndeploy · pause · nice\\nslots · drain" {class: flow}
+pi.data <- api.queue: "collect-results" {class: back}
+pi.data -> pi.pages: "Claude ověří\\na zapíše" {class: flow}
+dash <-> api.metrics: "čte API co 30 s,\\npíše frontu v čase" {class: flow}
+api.queue <-> pool: "úloha / hotovo · pád" {class: flow}
+api.kv <-> pool: "rozkaz · kód / checkpoint · tep" {class: flow}
+api.metrics <- pool: "jádro-čas" {class: back}
+storage -> pool: "připojení stroje" {class: flow}
 """
 
 JOB_LIFE = """

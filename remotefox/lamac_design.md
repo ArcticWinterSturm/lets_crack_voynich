@@ -4,7 +4,7 @@ Stav k 15. 10. 2026, 16:30. Tahle stránka je pro člověka, který systém nikd
 
 ## Celek
 
-![Architektura: sedm strojů se 36 místy a notebook; na každém jedna služba voynich-lamac-queue, která si bere úlohy z fronty v rfox_api, píše checkpointy, stavy a tepy do store, hotové úlohy posílá do fronty výsledků a pády do fronty pádů. Na Pi běží přehled (čte store), řídicí rovina (posílá rozkazy a kód) a collect-results (vyzvedává výsledky).](images/lamac/architektura.svg)
+![Architektura: dole sedm strojů s 53 jádry (rfoxstaging 14, t14 13, rfoxplayground 8, vps 7, jirkavpsfree 6, rpi5 3, shoggden 2), na každém jedna služba voynich-lamac-queue; uprostřed rfox_api se třemi úložišti: fronta voynich_lamac (témata, zprávy v letu, výsledky, pády), kv (balík kódu, stroje, pauza, rozkazy, checkpointy) a metriky (jádro-čas, fronta v čase). Stroje si z fronty berou úlohy a vracejí hotové i pády, z kv čtou rozkazy a kód a píšou do něj checkpointy a tepy, do metrik hlásí jádro-čas; při připojení si stáhnou bootstrap a datový balík ze storage. Nahoře Pi: Claude ovládá řídicí rovinu lamac_api.py (add do fronty, rozkazy deploy, pause, nice, slots, drain do kv), collect-results přenese výsledky a checkpointy do data/checkpoints/ a Claude je ověří a zapíše. Přehled lamac_dashboard.py čte API každých 30 s a zapisuje frontu v čase.](images/lamac/architektura.svg)
 
 Úloha je jeden řádek argumentů lamače, například `teorie: --open 2 --out 13 --state page --lang ofr --sample 6 --phase rukopis:states --seed 2`. Řádek se pošle do fronty a první volné místo na kterémkoli stroji si ho vezme. Stroj počítá a průběžně ukládá checkpoint do úložiště, takže úlohu může dopočítat kdokoli jiný. Hotový výsledek čeká ve frontě výsledků, než si ho vyzvednu a zapíšu.
 
@@ -16,9 +16,10 @@ Stav k 15. 10. 2026, 16:30. Tahle stránka je pro člověka, který systém nikd
 | rfoxplayground | 8 | půjčený na měsíc od 15. 10. |
 | vps | 7 | paměť ho drží na zhruba třech teoriích naráz |
 | rpi5 | 3 | Raspberry Pi 5; tady běží i přehled, řídicí rovina a zápis výsledků |
+| jirkavpsfree | 6 | VPS kamaráda, 8 jader, dvě nechává volná; od 15. 10. večer |
 | shoggden | 2 | |
-| bherzet | 2 | VPS kamaráda, od 15. 10. |
-| t14 | podle potřeby | notebook, počítá, když je zapnutý |
+| t14 | 13 | notebook, počítá, když je zapnutý |
+| bherzet | 2 | malá VPS; od rána 15. 10. mimo |
 
 Míst je 36 a notebook navíc. Runner nepustí víc úloh, než má stroj jader (bez `--all-cores` nechá jedno jádro volné), a další úlohu spustí jen tehdy, když zůstane volných aspoň 1 200 MB paměti; jedna úloha teorie bere asi 1 GB.
 
