@@ -1,6 +1,6 @@
 # Scripty: Lamače
 
-41 scriptů (hledání klíče nebo otevřeného textu); 28× lamač, 6× měření, 5× nástroj, 2× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+42 scriptů (hledání klíče nebo otevřeného textu); 28× lamač, 6× měření, 6× nástroj, 2× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
 | script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | `scripts/f66r_column_languages.py` | lamač | Mohlo by být patnáct slov levého sloupce f66r slovy evropského jazyka přepsaného znak za písmeno? Hledá injektivní zobrazení znak na písmeno do lexika skupiny z `data/period` proti nule a kontrole. | data/period, f66r_column_latin | data/f66r_column_languages_run.txt | I92 | 3 |
 | `scripts/f66r_column_latin.py` | lamač | Je zobrazení znak na latinské písmeno, při kterém jsou slova sloupce f66r slovy středověké latiny, vzácnější než u náhodných slov knihy a stejně časté jako u šifrovaných latinských slov? | data/period/latin_*.txt, lines | data/f66r_column_latin_run.txt | I92 | 4 |
 | `scripts/homophone_solver.py` | lamač | Řeší písmo, v němž má písmeno víc znaků: klíč je libovolná funkce znak-písmeno hledaná žíháním proti trigramovému modelu kandidátního jazyka; kalibruje na dobových textech s variantami znaků. | period/*.txt, substitution_solver | stdout | - | 2 |
+| `scripts/lamac_dashboard.py` | nástroj | Přehled lamače (`lamac_prehled.py`) jako jedna statická HTML stránka bez JavaScriptu, obnova po 30 s: tabulka strojů, běžící úlohy po strojích s pruhem, časy a naději, fronta, výsledky (hrubá síla, síto po řezech, teorie po kusech) a hotové úlohy nakonec; data a věty bere z `lamac_prehled`, jen je vykreslí; bez úložiště ukáže poslední stav z lokálních checkpointů s upozorněním. | lamac_prehled (rfox_api, data/checkpoints) | data/lamac_dashboard.html | - |  |
 | `scripts/lamac_deploy.py` | nástroj | Nasadí scripty lamače na všechny stroje načisto, na každém naráz a jen přes systemd unit `voynich-lamac-queue` (user nebo systémový): `systemctl stop` (SIGTERM = drain, úlohy uloží checkpoint a vrátí se do fronty), rsync `scripts/`, md5 každého scriptu, `systemctl start`, kontrola, že běží právě jeden runner a je to MainPID; nic nezabíjí po PID; stroj s nezdařenou kopií zůstane vypnutý. | `scripts/` | stroje | – | – |
 | `scripts/lamac_system_figures.py` | obrázek | Kreslí obrázky pro stránky o lamači: architekturu (stroje, služba runneru, fronta a úložiště v rfox_api, přehled a řídicí rovina) a život jedné úlohy v d2, tři rodiny lamače, síto (měr z 36 proti nule), kontrolu lamače kola před opravou a po ní a jeden běh teorie po kusech s verdiktem. | data/checkpoints/teorie_*.json, lamac_prehled | ../images/lamac/*, data/lamac_system_figures_run.txt | I122, I120 |  |
 | `scripts/letter_hmm.py` | lamač | Útok na hypotézu, že každé slovo píše jedno písmeno s volnou výplní: HMM, jehož skryté stavy jsou písmena jazyka, emise slov se učí EM; porovnává jazyky podle bitů na slovo na držených odstavcích. | přepis, period/, lines | stdout | - | 3 |

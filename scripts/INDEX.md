@@ -1,6 +1,6 @@
 # Scripty: co který dělá
 
-Stav k 13. 10. 2026. 401 scriptů ve `scripts/`, jeden řádek na script, roztříděné podle tématu. Popisy psali agenti z docstringu a začátku scriptu; nikdo je proti kódu řádek po řádku nekontroloval. Sloupec „importuje ho“ je počet jiných scriptů, které modul importují (spočítáno strojově).
+Stav k 13. 10. 2026. 402 scriptů ve `scripts/`, jeden řádek na script, roztříděné podle tématu. Popisy psali agenti z docstringu a začátku scriptu; nikdo je proti kódu řádek po řádku nekontroloval. Sloupec „importuje ho“ je počet jiných scriptů, které modul importují (spočítáno strojově).
 
 Scripty se pouští z `data/`: `cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/<script>.py > <script>_run.txt`.
 
@@ -14,14 +14,14 @@ Scripty se pouští z `data/`: `cd data && PYTHONPATH=../scripts uv run --projec
 | [Řádek a stránka](scripts/radek-a-stranka.md) | 39 | řádek, odstavec, stránka, arch, písaři |
 | [Slovo](scripts/slovo.md) | 50 | stavba slova, koncovky, glyfy, varianty, mezery |
 | [Jazyky](scripts/jazyky.md) | 27 | srovnání s jazyky a srovnávacími texty |
-| [Lamače](scripts/lamace.md) | 41 | hledání klíče nebo otevřeného textu |
+| [Lamače](scripts/lamace.md) | 42 | hledání klíče nebo otevřeného textu |
 | [Stroje](scripts/stroje.md) | 50 | generátory a šifry, které mají text vyrobit |
 | [Popisky](scripts/popisky.md) | 14 | popisky, zodiak, rostliny, číslice |
 | [Knihovna](scripts/knihovna.md) | 15 | sdílené moduly |
 | [Web a údržba](scripts/web-a-udrzba.md) | 6 | prezentace, nástroje, úklid |
 | [Jiné](scripts/jine.md) | 7 | co jinam nepadlo |
 
-Podle druhu: 262× měření, 52× obrázek, 31× lamač, 25× generátor, 16× nástroj, 15× knihovna.
+Podle druhu: 262× měření, 52× obrázek, 31× lamač, 25× generátor, 17× nástroj, 15× knihovna.
 
 ## Moduly, na kterých stojí ostatní
 
