@@ -25,6 +25,7 @@ from lamac_prehled import bar  # noqa: E402
 from lamac_prehled import balls  # noqa: E402
 from lamac_prehled import program_words  # noqa: E402
 from lamac_prehled import LANGUAGE_NAMES  # noqa: E402
+from lamac_prehled import remote_inflight  # noqa: E402
 from lamac_prehled import checkpoint_states  # noqa: E402
 from lamac_prehled import remote_statuses  # noqa: E402
 
@@ -62,9 +63,12 @@ def main() -> None:
 
 
 def read_shards(lang: str | None) -> list[dict]:
-    """Every shard with its language, state (hotovo, běží, stojí) and records: from the store and the local
-    files (checkpoint_states), plus the put-aside files; the state and the machine from the statuses in the store."""
+    """Every shard with its language, state (hotovo, běží, stojí, čeká) and records: from the store and the local
+    files (checkpoint_states), plus the put-aside files; the state and the machine from the statuses and the
+    in-flight records in the store. Of a language split more than one way (coarse shards re-split into fine ones,
+    lamac_hruba_resplit.py) only the finest split counts: it carries every record of the coarser one."""
     statuses = remote_statuses()
+    inflight = remote_inflight()
     states = dict(checkpoint_states(set(), {job: float(v.get("time") or 0) for job, v in statuses.items()}))
     for folder in ("zpracovano", "stare"):
         for path in sorted((DATA / "checkpoints" / folder).glob("hruba_*.json")):
@@ -75,17 +79,24 @@ def read_shards(lang: str | None) -> list[dict]:
         m = re.match(r"hruba_(\d+)of(\d+)_([a-z]+)(?:_(\w+))?$", name)
         if not m or saved is None or (lang and m.group(3) != lang):
             continue
-        shards.append({"name": name, "shard": int(m.group(1)), "shards": int(m.group(2)), "lang": m.group(3), "tag": m.group(4) or "", "state": shard_state(saved, statuses.get(name)), "host": shard_host(statuses.get(name)), "records": saved.get("records", [])})
+        shards.append({"name": name, "shard": int(m.group(1)), "shards": int(m.group(2)), "lang": m.group(3), "tag": m.group(4) or "", "state": shard_state(saved, statuses.get(name), name in inflight if inflight else None), "host": shard_host(statuses.get(name)), "records": saved.get("records", [])})
+    finest: dict[tuple[str, str], int] = {}
+    for shard in shards:
+        finest[shard["lang"], shard["tag"]] = max(finest.get((shard["lang"], shard["tag"]), 0), shard["shards"])
+    shards = [s for s in shards if s["shards"] == finest[s["lang"], s["tag"]]]
     for shard in shards:
         for r in shard["records"]:
             r["lang"] = shard["lang"]
     return shards
 
 
-def shard_state(saved: dict, status: dict | None) -> str:
-    """hotovo by the checkpoint; běží with a status fresher than STALE_MINUTES; stojí otherwise."""
+def shard_state(saved: dict, status: dict | None, held: bool | None = None) -> str:
+    """hotovo by the checkpoint; čeká when no runner holds it (`held` False; None when the store is not known);
+    běží with a status fresher than STALE_MINUTES; stojí otherwise."""
     if saved.get("finished"):
         return "hotovo"
+    if held is False:
+        return "čeká"
     if status and (time.time() - float(status.get("time") or 0)) / 60 < STALE_MINUTES:
         return "běží"
     return "stojí"
@@ -98,28 +109,45 @@ def shard_host(status: dict | None) -> str:
 
 
 def shard_lines(shards: list[dict]) -> list[str]:
-    """One line per language: the bar of the shards, how many are done, run and stand."""
+    """One line per language: the bar of the shards, how many are done, run, stand and wait; below it a line for
+    every shard that runs or stands (a waiting one is only counted: a fine split has hundreds)."""
     lines = []
     for lang in sorted({s["lang"] for s in shards}):
         own = [s for s in shards if s["lang"] == lang]
         total = own[0]["shards"]
         done = [s for s in own if s["state"] == "hotovo"]
-        per_shard = max((sum(1 for r in s["records"] if "skipped" not in r) for s in done), default=0)
-        partial = sum(min(1.0, sum(1 for r in s["records"] if "skipped" not in r) / per_shard) for s in own if s["state"] != "hotovo") if per_shard else 0
+        per_shard = TABLES_TOTAL.get(own[0]["tag"], 0) // total
+        annealed_per_shard = max((annealed(s) for s in done), default=0)
+        partial = sum(shard_share(s, per_shard, annealed_per_shard) for s in own if s["state"] != "hotovo")
         standing = [s for s in own if s["state"] == "stojí"]
         hosts = ", ".join(sorted({s["host"] for s in standing if s["host"]}))
         counts = [f"běží {sum(1 for s in own if s['state'] == 'běží')}"] if any(s["state"] == "běží" for s in own) else []
         if standing:
             counts.append(f"stojí {len(standing)}" + (f" ({hosts} vypadl)" if hosts else ""))
+        waiting = sum(1 for s in own if s["state"] == "čeká")
+        if waiting:
+            counts.append(f"čeká {waiting}")
         if len(own) < total:
             counts.append(f"nezačato {total - len(own)}")
         lines.append(f"   {LANGUAGE_NAMES.get(lang, lang):<24} {bar(100 * (len(done) + partial) / total)} {len(done)}/{total} střípků hotovo" + "".join(f" · {c}" for c in counts))
-        for s in sorted((s for s in own if s["state"] != "hotovo"), key=lambda s: s["shard"]):
+        for s in sorted((s for s in own if s["state"] in ("běží", "stojí")), key=lambda s: s["shard"]):
             seen = len(s["records"])
-            expected = per_shard or (TABLES_TOTAL.get(s["tag"], 0) // s["shards"] if TABLES_TOTAL.get(s["tag"]) else 0)
+            expected = per_shard or annealed_per_shard
             progress = f"{bar(100 * min(1.0, seen / expected), 20)} {100 * seen / expected:3.0f} %  {seen:,}/{expected:,} tabulek".replace(",", " ") if expected else f"{seen} tabulek"
             lines.append(f"      střípek {s['shard'] + 1:>2}/{s['shards']}  {progress}  {s['state']}" + (f" @{s['host']}" if s["host"] else ""))
     return lines
+
+
+def shard_share(shard: dict, per_shard: int, annealed_per_shard: int) -> float:
+    """How much of an unfinished shard is done: its records against the programs of a shard when the tables'
+    total is known, else its annealed programs against those of a finished shard (a tagged round)."""
+    if per_shard:
+        return min(1.0, len(shard["records"]) / per_shard)
+    return min(1.0, annealed(shard) / annealed_per_shard) if annealed_per_shard else 0.0
+
+
+def annealed(shard: dict) -> int:
+    return sum(1 for r in shard["records"] if "skipped" not in r)
 
 
 def histogram(gains: list[float]) -> str:

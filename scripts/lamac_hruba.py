@@ -15,8 +15,14 @@ Score        bits per piece (kolo.WheelJob), --moves annealing moves, against ON
              file; lamac_hruba_rank.py sorts the shards. The winners then get the full run with the control
              through lamac_teorie-like settings.
 
+Source     the list of programs (--programs, else VOYNICH_PROGRAMS, else wheel_programs_list.jsonl in data/; 19 MB,
+             on every machine), the shard's programs by the same modulo split as the tables file, each program's
+             table built right before it is annealed (25 ms); --tables reads the prebuilt tables of a tagged round
+             instead (v2). The list and the tables file hold the programs in the same order (checked 15 Oct 2026
+             over all 111 859 lines), so a shard's programs are the same from either.
+
 Run from data/:
-PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --shard 0 --shards 14 --lang ofr --checkpoint checkpoints/hruba_0of14_ofr.json > lamac_hruba_0of14_ofr_run.txt
+PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --shard 0 --shards 480 --lang ofr --checkpoint checkpoints/hruba_0of480_ofr.json > lamac_hruba_0of480_ofr_run.txt
 """
 
 from __future__ import annotations
@@ -32,6 +38,7 @@ from collections import Counter
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
+import lamac_sito as sito  # noqa: E402
 import wheel_programs as wp  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
@@ -44,18 +51,12 @@ def main() -> None:
     pages = [words[0][1:] for words in tagged]
     lines = [words[1:] for words in tagged]
     wheel = wp.Wheel(kolo.load_rings())
-    tables = Path(args.tables) if args.tables else wp.TABLES_FILE
-    if not tables.exists():
-        raise FileNotFoundError(f"{tables}: run wheel_programs.py first (it writes the tables once; a shard must not build them all)")
-    n_tables = wp.count_lines(tables)
-    mine = list(wp.read_tables(tables, args.shard, args.shards))
-    tables = {key: prog for prog, key in mine}
-    keys = [key for _, key in mine]
+    mine, n_tables = shard_programs(args)
     lang = Language(args.lang, "medieval")
     drop_cost = lamac.unigram_entropy(lang)
     glyph_lines = [[tuple(GLYPHS.findall(w)) for w in words] for words in lines]
     n_glyphs = sum(len(w) for row in glyph_lines for w in row)
-    print(f"ruka {args.hand}: {len(lines)} řádků na {len(set(pages))} stránkách, {n_glyphs} glyfů; tabulek celkem {n_tables}, v tomhle střípku {len(keys)}; jazyk {args.lang}; {args.moves} tahů na program, otočení {args.state}")
+    print(f"ruka {args.hand}: {len(lines)} řádků na {len(set(pages))} stránkách, {n_glyphs} glyfů; tabulek celkem {n_tables}, v tomhle střípku {len(mine)}; jazyk {args.lang}; {args.moves} tahů na program, otočení {args.state}")
     sys.stdout.flush()
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
@@ -66,18 +67,17 @@ def main() -> None:
         lamac.yield_to_older_holder(args.checkpoint, started_at)
     lamac.install_stop()
     run_started, run_done = time.time(), 0
-    for k, key in enumerate(keys):
+    for k, (prog, key) in enumerate(mine):
         if lamac.stop_requested():
             print("   zastaveno na požádání mezi programy, checkpoint uložen", flush=True)
             sys.exit(lamac.STOPPED)
-        prog = tables[key]
         name = str(prog)
         if name in done:
             continue
         if args.checkpoint:
-            write_status(args, k, len(keys), name, run_started, run_done, records)
+            write_status(args, k, len(mine), name, run_started, run_done, records)
         run_done += 1
-        device = ProgramDevice(wheel, prog, key)
+        device = ProgramDevice(wheel, prog, key if key is not None else table_key(wheel, prog))
         items = [[(li, device.cut(w)) for w in words] for li, words in enumerate(lines)]
         n_pieces = sum(len(ps) for row in items for _, ps in row)
         covered = sum(1 for row in items for _, ps in row for p in ps if p in device.item_of)
@@ -110,8 +110,29 @@ def main() -> None:
     if args.checkpoint:
         args.checkpoint.write_text(json.dumps({"records": records, "finished": True, "done": {}}, ensure_ascii=False))
         lamac.push_checkpoint(args.checkpoint)
-        write_status(args, len(keys), len(keys), "hotovo", run_started, run_done, records, final=True)
+        write_status(args, len(mine), len(mine), "hotovo", run_started, run_done, records, final=True)
     print("hotovo")
+
+
+def shard_programs(args: argparse.Namespace) -> tuple[list[tuple[wp.Program, tuple | None]], int]:
+    """
+    The shard's (program, table) pairs and the programs in the whole source: from the list of programs with the
+    table left None (built when its turn comes, so a shard never holds them all), or from a tables file
+    (--tables, a tagged round) with the prebuilt tables.
+    """
+    if args.tables:
+        source = Path(args.tables)
+        if not source.exists():
+            raise FileNotFoundError(f"{source}: no tables file here")
+        return list(wp.read_tables(source, args.shard, args.shards)), wp.count_lines(source)
+
+    source = sito.programs_file(args.programs)
+    return [(prog, None) for prog in sito.read_programs(source, args.shard, args.shards)], wp.count_lines(source)
+
+
+def table_key(wheel: wp.Wheel, prog: wp.Program) -> tuple:
+    """The program's table as the tables file stores it: per turn, the piece of every start item."""
+    return tuple(tuple(p for _, p in row) for row in wheel.table(prog))
 
 
 def write_status(args: argparse.Namespace, k: int, n: int, program: str, run_started: float, run_done: int, records: list[dict], final: bool = False) -> None:
@@ -139,7 +160,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--shards", type=int, default=1)
     p.add_argument("--state", choices=("page", "pageline"), default="pageline")
     p.add_argument("--min-cover", type=float, default=0.4)
-    p.add_argument("--tables", default=None, help="the tables file to read instead of VOYNICH_TABLES (the second round: wheel_programs_tables_v2.jsonl)")
+    p.add_argument("--programs", default=None, help="jsonl of programs; when missing here, VOYNICH_PROGRAMS or wheel_programs_list.jsonl in data/")
+    p.add_argument("--tables", default=None, help="a prebuilt tables file to read instead of the list of programs (the second round: wheel_programs_tables_v2.jsonl)")
     p.add_argument("--tag", default=None, help="suffix of the job name, so a second round over other tables does not collide with the first (v2)")
     p.add_argument("--checkpoint", type=Path, default=None, help="JSON with the records so far; programs already in it are skipped")
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
@@ -209,8 +231,7 @@ class ProgramDevice:
             rng.shuffle(texts)
             rings[r] = [(t, s, e) for t, (_, s, e) in zip(texts, items)]
         wheel = wp.Wheel(rings)
-        key = tuple(tuple(p for _, p in row) for row in wheel.table(self.program))
-        return ProgramDevice(wheel, self.program, key)
+        return ProgramDevice(wheel, self.program, table_key(wheel, self.program))
 
     def cut(self, word: str) -> list[str]:
         glyphs = GLYPHS.findall(word)

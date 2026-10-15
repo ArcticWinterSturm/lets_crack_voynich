@@ -721,24 +721,28 @@ def put_aside_shards() -> list[Row]:
 
 def brute_force_lines(shards: list[Row], dead: dict[str, list[Row]], with_shards: bool = False, width: int = 120) -> list[str]:
     """One line per language: the shards' bar, the programs annealed, how many beat no wheel, the hope; with
-    with_shards a line and a bar for every shard that is not finished."""
+    with_shards a line and a bar for every shard that runs or stands (waiting ones are only counted). Of a
+    language split more than one way (coarse shards re-split, lamac_hruba_resplit.py) only the finest split
+    counts: it carries every record of the coarser one."""
     by_lang: dict[str, list[Row]] = {}
     for r in shards:
         by_lang.setdefault(lang_of(r.name), []).append(r)
 
     lines = []
-    for lang, rs in sorted(by_lang.items()):
-        total = int(re.search(r"of(\d+)_", rs[0].name).group(1))
+    for lang, all_rs in sorted(by_lang.items()):
+        total = max(split_of(r.name) for r in all_rs)
+        rs = [r for r in all_rs if split_of(r.name) == total]
         done = [r for r in rs if r.order == 2]
         running = [r for r in rs if r.order == 0]
         stalled = [r for r in rs if r.order == 1]
+        waiting = [r for r in rs if r.order == 3]
         records = [rec for r in rs for rec in r.records if "skipped" not in rec]
         better = sum(1 for rec in records if rec["vs_single"] > 0 and rec["gain"] > 0)
         best = max((min(rec["gain"], rec["vs_single"]) for rec in records), default=None)
-        per_shard = max((sum(1 for rec in r.records if "skipped" not in rec) for r in done), default=0)
-        progress = len(done) + (sum(min(1.0, sum(1 for rec in r.records if "skipped" not in rec) / per_shard) for r in running + stalled) if per_shard else 0)
+        per_shard = PROGRAMS_TOTAL // total
+        progress = len(done) + sum(min(1.0, len(r.records) / per_shard) for r in rs if r.order != 2)
         hosts = ", ".join(sorted({r.host for r in stalled if r.host in dead}))
-        state = f"{len(done)}/{total} střípků hotovo · běží {len(running)}" + (f" · stojí {len(stalled)}" + (f" ({hosts} vypadl)" if hosts else "") if stalled else "")
+        state = f"{len(done)}/{total} střípků hotovo · běží {len(running)}" + (f" · stojí {len(stalled)}" + (f" ({hosts} vypadl)" if hosts else "") if stalled else "") + (f" · čeká {len(waiting)}" if waiting else "")
         numbers = f"prožíháno {len(records):,}".replace(",", " ") + f" · lepší než bez kola {better}" + (f" · nejlepší {best:+.2f}" if best is not None else "")
         word = "je co číst, pusť lamac_hruba_rank.py" if better else ("žádná: každý program čte hůř než bez kola" if records else "zatím nic")
         lines.append(f"   {LANGUAGE_NAMES.get(lang, lang):<24} {bar(100 * progress / total)} {state}\n   {'':<24} {numbers}   naděje: {word}")
@@ -747,10 +751,15 @@ def brute_force_lines(shards: list[Row], dead: dict[str, list[Row]], with_shards
     return lines
 
 
+def split_of(name: str) -> int:
+    """The number of shards in a shard's name (`hruba_3of480_latin` -> 480)."""
+    return int(re.search(r"of(\d+)_", name).group(1))
+
+
 def shard_lines(rs: list[Row], total: int, family: str) -> list[str]:
-    """A bar for every shard that is not finished: programs done against the shard's share, the machine."""
+    """A bar for every shard that runs or stands: programs done against the shard's share, the machine."""
     out = []
-    for r in sorted((r for r in rs if r.order != 2), key=lambda r: int(re.search(rf"{family}_(\d+)of", r.name).group(1))):
+    for r in sorted((r for r in rs if r.order in (0, 1)), key=lambda r: int(re.search(rf"{family}_(\d+)of", r.name).group(1))):
         done_all = len(r.records)
         expected_all = PROGRAMS_TOTAL // int(re.search(r"of(\d+)_", r.name).group(1))
         shard_no = int(re.search(rf"{family}_(\d+)of", r.name).group(1)) + 1

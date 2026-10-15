@@ -10,8 +10,8 @@ Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint is
            into the store for every running job, and its status file into the store for the overview;
            (3) the reaper: a job marked in flight whose heartbeat is gone (the machine died) is put back by
            whoever notices; (4) free slots are filled from the queue in the order of topics the store's `voynich/priorita` gives
-           (lamac_api.py priority), topic `hruba` only on a machine with the tables file (VOYNICH_TABLES),
-           `sito` only with the programs list, `test` (a small end-to-end check, `lamac_api.py add --topic test`,
+           (lamac_api.py priority), topics `hruba` and `sito` only on a machine with the programs list
+           (VOYNICH_PROGRAMS), `hruba_<tag>` only with that round's tables file, `test` (a small end-to-end check, `lamac_api.py add --topic test`,
            taken first when the priority puts it first) everywhere, `pomalu` last; a job of a family the priority calls slow is
            requeued under `pomalu` when taken; and only while MemAvailable stays above --mem-floor
            (a theory job takes about 1 GB; the VPS died of OOM on 12 Oct); a launched job gets a few seconds to
@@ -73,16 +73,13 @@ TAKEN_ELSEWHERE = 3
 STOPPED = 4
 DRAIN_SECONDS = 120
 SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py"}
-TABLES_FILE = Path(os.environ.get("VOYNICH_TABLES", "wheel_programs_tables.jsonl"))
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 
 
 def table_topics() -> list[str]:
-    """`hruba` when the first-round tables are here, `hruba_<tag>` for every VOYNICH_TABLES_<TAG> that exists,
-    `sito` when the list of programs (VOYNICH_PROGRAMS) is here."""
-    topics = ["hruba"] if TABLES_FILE.exists() else []
-    if PROGRAMS_FILE.exists():
-        topics.append("sito")
+    """`hruba` and `sito` when the list of programs (VOYNICH_PROGRAMS) is here (the brute force builds its tables
+    from it, 15 Oct 2026), `hruba_<tag>` for every VOYNICH_TABLES_<TAG> that exists."""
+    topics = ["hruba", "sito"] if PROGRAMS_FILE.exists() else []
     for key, value in os.environ.items():
         if key.startswith("VOYNICH_TABLES_") and Path(value).exists():
             topics.append(f"hruba_{key[len('VOYNICH_TABLES_'):].lower()}")

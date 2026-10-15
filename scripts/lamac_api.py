@@ -5,7 +5,7 @@ hands out jobs, and the key-value store that holds who runs what. Credentials co
 the file never enters the synced tree.
 
 Queue  `voynich_lamac`: one message = one job line (the arguments of the breaker, as in lamac_fronta/*.job);
-       topic `hruba` for brute-force shards (only machines with the tables file ask for it), `cpu` otherwise.
+       topic `hruba` for brute-force shards (only machines with the programs list ask for it), `cpu` otherwise.
        `voynich/priorita` in the store says in which order the runners ask the topics and which families are
        slow (topic `pomalu`, taken last); `lamac_api.py priority sito cpu hruba_v2 hruba pomalu --slow teorie_`.
        Messages have timeout 0: a taken job never comes back by itself; the runner that took it acks it when
@@ -592,8 +592,8 @@ def checkpoint_progress(state: dict) -> tuple[int, int]:
 
 
 def topic_of(line: str) -> str:
-    """`cpu` for everything but brute-force shards; those need a tables file: `hruba` the first-round file
-    (VOYNICH_TABLES), `hruba_<tag>` the file of a tagged round (VOYNICH_TABLES_<TAG>, e.g. v2)."""
+    """`cpu` for everything but brute-force shards; those need a source file: `hruba` the programs list
+    (VOYNICH_PROGRAMS), `hruba_<tag>` the file of a tagged round (VOYNICH_TABLES_<TAG>, e.g. v2)."""
     if line.startswith("sito:"):
         return "sito"
     if not line.startswith("hruba:"):

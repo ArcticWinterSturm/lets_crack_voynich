@@ -359,7 +359,7 @@ def test_tagged_brute_force_has_its_own_name_and_topic():
 
 
 def test_table_topics_follow_the_files(tmp_path, monkeypatch):
-    monkeypatch.setattr(queue, "TABLES_FILE", tmp_path / "none.jsonl")
+    monkeypatch.setattr(queue, "PROGRAMS_FILE", tmp_path / "none.jsonl")
     v2 = tmp_path / "v2.jsonl"
     v2.write_text("")
     monkeypatch.setenv("VOYNICH_TABLES_V2", str(v2))
@@ -371,11 +371,10 @@ def test_sieve_job_name_and_topic(tmp_path, monkeypatch):
     assert queue.job_name(["sito:", "--shard", "2", "--shards", "12", "--lang", "ofr", "--cuts", "23+12"]) == "sito_2of12_ofr_c23-12"
     assert queue.job_name(["sito:", "--plant", "k2 below proj_below", "--shard", "0", "--shards", "1800", "--lang", "ofr", "--cuts", "23"]) == "sito_plant_0of1800_ofr_c23"
     assert lamac_api.topic_of("sito: --shard 2 --shards 12 --lang ofr --cuts 23+12") == "sito"
-    monkeypatch.setattr(queue, "TABLES_FILE", tmp_path / "none.jsonl")
     lst = tmp_path / "list.jsonl"
     lst.write_text("")
     monkeypatch.setattr(queue, "PROGRAMS_FILE", lst)
-    assert queue.table_topics() == ["sito"]
+    assert queue.table_topics() == ["hruba", "sito"]
 
 
 def test_stopped_job_goes_back_without_cooldown(data_dir):
