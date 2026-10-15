@@ -1,0 +1,20 @@
+architektura.svg
+zivot_ulohy.svg
+tri_rodiny.svg
+sieve  prostá záměna písmen                     inside  5  null None
+sieve  nejlepší program, řez 2/3                inside  7  null 0
+sieve  nejlepší program, řezy 2/3 + 3/4         inside 11  null 2
+sieve  nejlepší program, řezy 2/3 + 1/2         inside 11  null 2
+sieve  zasazená šifra k2 below proj_below       inside 27  null 16
+sieve  rukopis sám                              inside 36  null None
+sito_miry.png
+control  před opravou (v1_page)       letters back [2, 0, 1, 0, 2, 2]
+control  v1_page ofr                  letters back [13, 15, 13, 13]
+control  v13_page ofr                 letters back [15, 15, 0, 17]
+control  v13_pageline ofr             letters back [15, 17, 15, 17]
+control  v13_page latin               letters back [12, 12, 12, 12]
+control  planted 3.129  clean text 3.025  after best 3.015
+kontrola_oprava.png
+pieces  o2_v13_page_s6_ofr  kontrola: stavy 3.03 / nula 3.48 / zisk +0.46, otočení trefena 6 z 6 → prošla
+pieces  o2_v13_page_s6_ofr  rukopis: stavy 3.25 / nula 3.28 / zisk +0.02 (rozpětí 0.05) → ✖ NE
+kusy_teorie.png

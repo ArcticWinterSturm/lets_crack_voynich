@@ -118,3 +118,8 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - díra v kvótě zahazování: 26 z 23 výstupních znaků smělo pryč; kontrola od ~1 000. tahu prázdný text, 3,833 bitu u všech seedů i strojů; rukopis 11 až 14 z 18 znaků zahozeno → opraveno, čtvrtina z výstupních znaků v textu (commit 71548582)
 - po opravě, kontrola `o2_v1_page_s6_ofr`, 75 000 tahů: zahazování jak je 3,825 (2/17 písmen), vypnuté 3,993 (0/17), 2× 4,256 (1/17), 4× 3,952 (0/17); seed 1 3,721 (2/17); 300 000 tahů 3,792 (2/17); zasazený klíč ve stejném skóre 3,129
 - → hledání, ne cena: I120 a teorie ⚠ do přepočtu; jádra a síto neovlivněny
+
+### 15. 10. 16:35 · Stroj podle teorie po kusech, opravený lamač (`lamac_teorie.py`; voynich-bf)
+- kontrola (kolo / nula / zisk, klíč zpět): v1_page ofr 3,01 / 3,40 / +0,39, 13 ze 17; v13_page ofr 3,03 / 3,48 / +0,46, 6 z 6 otočení; v13_pageline ofr 3,03 / 3,53 / +0,50, 248 z 248; v13_page latin 3,27 / 3,69 / +0,42, 6 z 6 → všechny prošly
+- rukopis (bez kola / kolo / nula / zisk, rozpětí nul): 3,19 / 3,35 / 3,35 / −0,01 (0,10); 3,23 / 3,25 / 3,28 / +0,02 (0,05); 3,28 / 3,30 / 3,35 / +0,05 (0,01); 3,36 / 3,42 / 3,43 / +0,01 (0,10)
+- → I123: tři ne, pageline nerozhodnuto; kolo všude čte hůř než jeden klíč bez kola

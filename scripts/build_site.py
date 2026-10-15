@@ -229,6 +229,7 @@ IMAGE_ORIGINS = [
     ("data/plants/montage_*", "", ["scripts/plants/report.py"]),
     ("data/plants/rating/sheet_*", "", ["scripts/plants/rating_sheets.py"]),
     ("docs/system/system.svg", "", ["scripts/system_diagram.py"]),
+    ("images/lamac/*", "", ["scripts/lamac_system_figures.py"]),
     ("images/popisky/*", "", ["scripts/label_images.py"]),
     ("images/popisky_opakovane/*", "", ["scripts/label_crops.py"]),
     ("images/cisla/f57v_pasy.jpg", "", ["scripts/ring_strips.py"]),

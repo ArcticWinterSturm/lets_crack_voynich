@@ -1,6 +1,6 @@
 # Scripty: Lamače
 
-40 scriptů (hledání klíče nebo otevřeného textu); 28× lamač, 6× měření, 5× nástroj, 1× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+41 scriptů (hledání klíče nebo otevřeného textu); 28× lamač, 6× měření, 5× nástroj, 2× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
 | script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@
 | `scripts/f66r_column_latin.py` | lamač | Je zobrazení znak na latinské písmeno, při kterém jsou slova sloupce f66r slovy středověké latiny, vzácnější než u náhodných slov knihy a stejně časté jako u šifrovaných latinských slov? | data/period/latin_*.txt, lines | data/f66r_column_latin_run.txt | I92 | 4 |
 | `scripts/homophone_solver.py` | lamač | Řeší písmo, v němž má písmeno víc znaků: klíč je libovolná funkce znak-písmeno hledaná žíháním proti trigramovému modelu kandidátního jazyka; kalibruje na dobových textech s variantami znaků. | period/*.txt, substitution_solver | stdout | - | 2 |
 | `scripts/lamac_deploy.py` | nástroj | Nasadí scripty lamače na všechny stroje načisto, na každém naráz a jen přes systemd unit `voynich-lamac-queue` (user nebo systémový): `systemctl stop` (SIGTERM = drain, úlohy uloží checkpoint a vrátí se do fronty), rsync `scripts/`, md5 každého scriptu, `systemctl start`, kontrola, že běží právě jeden runner a je to MainPID; nic nezabíjí po PID; stroj s nezdařenou kopií zůstane vypnutý. | `scripts/` | stroje | – | – |
+| `scripts/lamac_system_figures.py` | obrázek | Kreslí obrázky pro stránky o lamači: architekturu (stroje, služba runneru, fronta a úložiště v rfox_api, přehled a řídicí rovina) a život jedné úlohy v d2, tři rodiny lamače, síto (měr z 36 proti nule), kontrolu lamače kola před opravou a po ní a jeden běh teorie po kusech s verdiktem. | data/checkpoints/teorie_*.json, lamac_prehled | ../images/lamac/*, data/lamac_system_figures_run.txt | I122, I120 |  |
 | `scripts/letter_hmm.py` | lamač | Útok na hypotézu, že každé slovo píše jedno písmeno s volnou výplní: HMM, jehož skryté stavy jsou písmena jazyka, emise slov se učí EM; porovnává jazyky podle bitů na slovo na držených odstavcích. | přepis, period/, lines | stdout | - | 3 |
 | `scripts/markov_match.py` | lamač | Páruje slova jednoho bloku textu se slovy druhého podle markovské struktury (kvadratické přiřazení nad bigramovými maticemi); kontrola: dvě poloviny téhož jazyka a promíchaný blok. | latin_caesar.txt, german_ackermann.html.txt, czech_dalimil.txt | stdout | - | 30 |
 | `scripts/null_hmm.py` | lamač | Útok na šifru písmen s prázdnými slovy: HMM, kde písmenový řetěz běží i přes výplňová slova a emise se učí EM na sudých odstavcích; skóre proti modelu s nezávislými písmeny. | přepis, period/ | stdout | - |  |

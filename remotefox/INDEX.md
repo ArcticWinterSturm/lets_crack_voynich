@@ -16,8 +16,8 @@ Agenti: do těchhle souborů píše jen relace, kterou vede RemoteFox, a jen na 
 | [`remotefox_analyza_kola_pokusy.md`](remotefox/remotefox_analyza_kola_pokusy.md) | zápisy pokusů o kole, sloupcích značek a teorii kola |
 | [`remotefox_analyza_spojeni_dokumentu.md`](remotefox/remotefox_analyza_spojeni_dokumentu.md) | zápisy pokusů o spojení kola a listu f66r |
 | [`remotefox_f66r_alt_prepis.md`](remotefox/remotefox_f66r_alt_prepis.md) | list f66r, jak ho RemoteFox přečetl z papíru |
-| [`remotefox_bruteforcer.md`](remotefox/remotefox_bruteforcer.md) | lamač: sudoku po stavech |
-| [`lamac_design.md`](remotefox/lamac_design.md) | lamač: dohody, co platí, návrh dalšího běhu, otevřené body |
+| [`remotefox_bruteforcer.md`](remotefox/remotefox_bruteforcer.md) | lamač: co měří (síto, lamač kola, jádra), kontroly a co vyšlo |
+| [`lamac_design.md`](remotefox/lamac_design.md) | lamač: jak běží (stroje, fronta a úložiště, runner, řídicí rovina, přehled, připojení stroje) |
 
 ## Axiomy
 

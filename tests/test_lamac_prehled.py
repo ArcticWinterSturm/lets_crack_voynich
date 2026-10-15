@@ -435,7 +435,8 @@ def test_sieve_lists_have_their_own_totals_labels_and_blocks():
     assert prehled.human_name("sito_5of600_ofr_c23-12_v2") == "síto programů kola (šifruj a změř), řezy 2/3 + 1/2, střípek 6/600, seznam v2, stará francouzština"
     assert prehled.is_job_name("sito_5of600_ofr_c23-12_v2")
     record = {"program": "k1 below sign", "out": "kinds", "endings_ratio": 3.0, "frames_ratio": 3.0}
-    rows = [Row("sito_0of120_ofr_c23", host="vps", order=2, records=[record] * 1119), Row("sito_0of600_ofr_c23_v2", host="rpi5", order=0, records=[record] * 6313)]
+    distinct = lambda n: [{**record, "program": f"k1 below sign {i}"} for i in range(n)]
+    rows = [Row("sito_0of120_ofr_c23", host="vps", order=2, records=distinct(1119) + distinct(3)), Row("sito_0of600_ofr_c23_v2", host="rpi5", order=0, records=distinct(6313))]
     lines = prehled.sieve_lines(rows, 300)
     v1 = next(line for line in lines if line.startswith("   řezy 2/3 ") and "seznam" not in line)
     v2 = next(line for line in lines if "seznam v2" in line)

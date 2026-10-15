@@ -1,104 +1,86 @@
-# Lamač: co máme a co vyšlo
+# Lamač: co měří a co vyšlo
 
-Stav k 13. 10. 2026 večer. Lamač je sada programů, které zkoušejí rodinu po rodině, jestli je text knihy jazyk zapsaný nějakým postupem; každý postup se měří proti nule (co dá stejná volnost bez struktury) a prověřuje kontrolou (jazyk zašifrovaný tím postupem, který lamač musí najít naslepo). Dohody a plán jsou na stránce [Lamač: design a dohody](lamac_design.md), pojmy ve slovníčku na stránce [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md).
+Stav k 15. 10. 2026, 16:40. Lamač je sada programů, které zkoušejí, jak by se kolem z f57v dalo šifrovat: buď text zašifrují a porovnají s rukopisem, nebo z rukopisu hledají klíč. Každé číslo se čte jen jako odstup od **nuly** (stejný kód, ale kolo s přeházenými texty) a platí jen tam, kde prošla **kontrola** (náš vlastní text zašifrovaný se známým klíčem, který lamač musí najít naslepo). Jak to běží na strojích, je na stránce [Lamač: jak běží](lamac_design.md); pojmy ve slovníčku na stránce [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md). Starší znění téhle stránky je v [archivu](../docs/archiv/remotefox_bruteforcer_2026-10-15.md).
 
-## Jak to číst
+## Tři rodiny
 
-Přehled všech úloh na všech strojích:
+![Tři rodiny lamače: síto šifruje francouzštinu programem kola a měří 36 měr proti rukopisu; lamač kola hledá žíháním otočení a klíč položka → písmeno; jádra hledají klíč jádro slova → písmeno nebo slabika. Každá má nulu a kontrolu.](images/lamac/tri_rodiny.svg)
 
-```
-watch -n 30 ~/voynich_venv/bin/python3 scripts/lamac_prehled.py
-```
+Síto jde dopředu: vezme francouzštinu, zašifruje ji programem kola a ptá se, jestli z toho vyjde něco, co se chová jako voynichština. Lamač kola jde pozpátku: vezme rukopis a hledá otočení kola a klíč, pod kterým se čte jako jazyk. Jádra kolo nepotřebují: berou slovo bez rámu (začátku a koncovky) a ptají se, jestli je to písmeno nebo slabika. **Program kola** je jeden konkrétní postup: kde na kole leží písmeno (kruh 1 až 4), až dva tahy (pod, nad, naproti, o čtvrtinu, zrcadlově, vedle, dvojník) a co se opíše (celá položka, půlka, znak, kus sousedního prstence nad ní).
 
-Jedna řádka na variantu × jazyk. **Jazykovost** v procentech: 0 % = text bez struktury, 100 % = skutečný text jazyka. **Bez kola** (jen u kolových rodin) = totéž pro jeden volný klíč bez kola; vychází kolem 97 %, protože volný klíč znak → písmena si četnosti vždycky napasuje, a proto se u rukopisu nikdy nečtou bity samy, ale rozdíly. Kolo, které čte hůř než žádné kolo, je vyřízené bez ohledu na zisk nad nulou. **Zisk** = o kolik procentních bodů je hledaný postup lepší než nula. **Slovník** = kolik rozluštěného textu pokryjí skutečná slova od pěti písmen. **Klíč vrácen** = kolik písmen zkušebního textu se v kontrole vrátilo správně. **Šance** 0 až 100 = jedno číslo za celý řádek: jak moc se rukopis chová jako kontrola. 100 = zisk rukopisu nad nulou je stejný, jako dala tahle šifra zasazená do skutečného jazyka; 0 = žádný zisk, nebo kolo čte hůř než žádné kolo; pomlčka = ještě se počítá, nebo kontrola neprošla (pak číslo nemá smysl). Nad 50 stojí za pohled, pod 20 je vyřízeno. Dvě věty na konci: **KONTROLA prošla / neprošla** (jestli by lamač tuhle šifru vůbec našel; o Voynichu nic neříká) a **VOYNICH: …** (co to říká o rukopisu). Hotová úloha zůstane v přehledu, dokud ji nepřečtu a nezapíšu; pak zmizí (`--put-aside`). Bity jen na `--table --bits`.
+## Síto: šifruj a změř (I122)
 
-Kolik rodin: řádově dvacet. Miliony konkrétních klíčů prohledá lamač uvnitř každé; rodina je jeden postup.
+![Síto: kolik z 36 měr padne do rozpětí rukopisu. Rukopis sám 36, zasazená šifra 27 proti své nule 16, nejlepší program kola 11 proti 2 (řezy 2/3 + 1/2 i 2/3 + 3/4) a 7 proti 0 (řez 2/3), prostá záměna písmen 5.](images/lamac/sito_miry.png)
 
-## Rodiny a jejich stav
+Každý program zašifruje 3 000 slov staré francouzštiny ve třech podobách kola (řez mezi prstenci 2 a 3 je jistý, druhý řez buď mezi 1 a 2, nebo mezi 3 a 4). Nejdřív levná brána: kolik druhů koncovek a rámů text má proti rukopisu (víc než dvakrát = ven, skoro žádné = zdegenerovaný program). Co projde, dostane 36 měr rukopisu (délky slov, opakování, šev, informace na znak …) a podíl slov, která jsou slovy knihy. Totéž projde nula: tentýž program na kole se zamíchanými texty prstenců. Verdikt programu je odstup od jeho nuly.
 
-| rodina | postup | stav |
-|---|---|---|
-| znak → písmena, klíč podle stavu slova (`lamac.py`) | třída slova (kde na kole leží) × půlka nebo čtvrtina řádku × poslední znak slova před; 64 nebo 144 tabulek, políčko 0 až 3 písmena | **ne** (I115) |
-| totéž, klíč na stránku | 12 celých stránek, tabulka na stránku | **ne** (I115) |
-| totéž, homofony (až 6 znaků na písmeno) | | kontrola neprošla, **neříká nic** |
-| totéž, klíč na část slova (začátek, jádro, koncovka; 248 tabulek) | | **ne** (I117): nad nulou třída × část slova −0,02 až +0,03 |
-| totéž, klíč úplně jiný v každém stavu (bez ceny za odchylku) | | **ne** (I116, I117): ofr +0,01, mhg +0,01 nad třídní nulou |
-| primitivní pravidla z párů značek (`wheel_pair_rules.py`) | `o d` = `o` → `d` v začátku a jádru, ±6 políček | **ne** (I114) |
-| kolo jako tabulka pravidel po úhlu (`wheel_table_rules.py`) | položka prstence ↔ místa řady nad ní, osm hypotéz (prstenec 3, 1, 4, dohromady, střídavě), oba směry | **ne** (I116): −0,07 až +0,09 proti zpřeházené tabulce, v šumu |
-| kolo řada → řada (`lamac_kolo.py`) | místo řady → místo řady posunem nebo naproti, otočení per stav nebo per řádek, krok po znacích 0 / 1 / hledaný, dvanácté místo `r` nebo `s`; jeden volný klíč míst → písmena | kontrola vrací všechna otočení (zisk +0,54; dvanácté místo `s` +0,40); rukopis **běží** na VPS, Pi; per řádek s volným otočením kontrolu nevrací (3 až 13 %), nahrazeno posunem stránky + pořadím řádku na staging |
-| kolo řada → kolo 4 → slovo podle části slova (`lamac_slozeny.py`) | řetěz RemoteFox | **padá počítáním** (viz níž); neběží |
-| slovo = písmeno (`lamac_slovo.py`) | typ slova → jedno písmeno, tisíce typů na písmeno, nula = slova zpřeházená | **ne** (I117): latin +0,05, ofr +0,03 |
-| hrubá síla přes postupy na kole (`wheel_programs.py`, `lamac_hruba.py`) | písmeno na kruhu 1 až 4, až dva tahy, opis kusu, případně dvě cesty; 111 859 tabulek | **ne** (I120): 0 z 3 909 programů čte líp než bez kola; dvojice s malým krytím běží dál |
-| stroj podle [stránky teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani) (`lamac_teorie.py`) | kus slova → položka prstence 3 (nebo 1) → slot kola 4 pod ní napevno → místo řady nad ním při otočení řádku nebo stránky → písmeno podle čísla místa (nebo podle položky kola 4), jeden klíč; obcházení čtvrtin jen v kontrole (po znaku / po slově / po pohledech postav) | **ne** (I120) na 6 stránkách: kde kontrola prošla, čte kolo o 1,4 a 0,9 bitu hůř než bez kola |
-| postup RemoteFox (b) (`lamac_prstenec3.py`) | kus slova → položka prstence 3 (nebo 1, nebo obou) → znak kola 4 pod ní při otočení řádku → písmeno jedním klíčem | počítáním: 15 ze 17 znaků řady má dvojníka, 10 až 17 výstupů na natočení; kusy prstence 3 skládají slova knihy ve 43,5 %, půlky dvaceti náhodných slov knihy 27 až 74 % (nejsou zvláštní); **běží** na staging |
+Síto šifru najde: když místo rukopisu dostane náš text zašifrovaný programem `k2 below proj_below`, dá ten program na 1. místo ze 44 (27/36 proti nule 16). **Na rukopisu: ne.** Nejlepší program prvního seznamu dá 11/36 proti nule 2; programy, které opisují celé položky, dávají slova knihy (až o 32 bodů víc než nula), ale ne její statistiku (4 až 9 měr z 36).
+
+- První seznam: 111 859 různých tabulek. Změřeno 90 / 73 / 86 % programů (řez 2/3; 2/3 + 1/2; 2/3 + 3/4), zbytek (57 077 programů) se dopočítává a souhrn se pak přepíše. U zhruba čtvrtiny programů neprojde branou nula a ty jsou bez verdiktu.
+- Druhý seznam: 631 256 programů (opisy 1 až 3 znaků, slepení „z kruhu 3, nebo z 1“), 3 × 600 střípků, běží.
+
+Čísla: [zápis I122](../docs/EXPERIMENTY.md#sito-programu-kola-sifruj-a-zmer-i122-bezi), `data/lamac_sito_summary_run.txt`, kalibrace `data/lamac_sito_plant_run.txt`.
+
+## Lamač kola: oprava z 15. 10.
+
+![Kontrola lamače kola před opravou a po ní. Vlevo bity na konci žíhání: před opravou 3,72 až 4,26 při každém nastavení, nad zasazeným klíčem 3,13; po opravě 3,01. Vpravo vrácená písmena klíče: před opravou 0 až 2 ze 17, po opravě 12 až 17 ze 17 podle běhu.](images/lamac/kontrola_oprava.png)
+
+Lamač kola rozřeže text na kusy kola, žíháním hledá otočení kola (na stránku, nebo na stránku a řádek) a klíč položka → písmeno a skóruje bity na kus podle trigramů jazyka. Kontrola: francouzština zašifrovaná zasazeným klíčem; lamač musí vrátit aspoň 60 % otočení a dát zisk 0,1 nad nulou.
+
+15. 10. se ukázalo, že kontrola klíč nevrací, a byly za tím dvě chyby:
+
+- **Kvóta zahazování.** Lamač smí čtvrtinu znaků prohlásit za „nic“, ale čtvrtina se počítala ze všech 106 položek klíče, i těch, které v textu nejsou. Kontrola tak směla zahodit všech 23 výstupních znaků a od tisícího tahu neměřila nic; rukopis zahazoval 11 až 14 z 18. Teď se kvóta počítá jen ze znaků, které v textu jsou.
+- **Hledání bez prohození.** Tah měnil jedno políčko klíče; prohodit dvě písmena neuměl. Ani s opravenou kvótou žíhání nedošlo pod 3,72 bitu, zasazený klíč má 3,13. Teď je každý třetí tah prohození dvou písmen a start je klíč podle četností.
+
+Po opravě končí kontrola na 3,01 až 3,03 bitu, u čistého textu (3,03), a vrací 12 až 17 ze 17 písmen a všechna otočení. **Hrubá síla (I120) a verdikty teorií z 14. a 15. 10. jely přes tutéž chybu a jsou stažené do přepočtu**; jádra (I121) a síto (I122) žíhají jinak nebo nežíhají vůbec a platí.
+
+## Kusy: jak se skládá verdikt
+
+![Jeden běh teorie po kusech: osm fází (kontrola bez kola, s kolem, s přeházeným kolem; rukopis bez kola, s kolem, se třemi nulami) × čtyři seedy. Z každé fáze platí nejlepší seed. Kontrola: stavy 3,03, nula 3,48, zisk +0,46, otočení 6 z 6, prošla. Rukopis: stavy 3,25, nula 3,30, zisk +0,05, ne.](images/lamac/kusy_teorie.png)
+
+Běh teorie by na jednom jádru trval dny. Proto je rozřezaný: každá fáze × seed je vlastní úloha řádově na hodinu, jede kdekoli a naráz. Z každé fáze platí nejlepší seed; jeden seed se může zaseknout (na obrázku seed 2 kontroly, 3,45 bitu), proto čtyři. Verdikt skládá přehled stejně jako u celého běhu: kontrola prošla, když zisk nad nulou je aspoň 0,10, kolo je do 0,25 bitu od čistého textu a klíč se vrátil; rukopis je „ano“ jen se ziskem aspoň 0,10 a nad dvojnásobkem rozpětí nul.
+
+## Stroj podle teorie: první verdikty s prošlou kontrolou
+
+Čtyři běhy [stroje podle stránky teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani) (`lamac_teorie.py`, 6 stránek): otevřená strana = číslo místa řady (`o2`), psaný prstenec 1 (`v1`) nebo oba 1 a 3 (`v13`), otočení na stránku (`page`) nebo posun stránky + pořadí řádku (`pageline`). Bity na kus, nejlepší seed fáze; „bez kola“ = jeden klíč na kusech bez kola.
+
+| běh | kontrola: kolo / nula / zisk | klíč zpět | rukopis: bez kola / kolo / nula / zisk | verdikt |
+|---|---|---|---|---|
+| `o2_v1_page_s6_ofr` | 3,01 / 3,40 / +0,39 | 13 ze 17 písmen | 3,19 / 3,35 / 3,35 / −0,01 (rozpětí nul 0,10) | **ne** |
+| `o2_v13_page_s6_ofr` | 3,03 / 3,48 / +0,46 | 6 z 6 otočení | 3,23 / 3,25 / 3,28 / +0,02 (0,05) | **ne** |
+| `o2_v13_pageline_s6_ofr` | 3,03 / 3,53 / +0,50 | 248 z 248 otočení | 3,28 / 3,30 / 3,35 / +0,05 (0,01) | nerozhodnuto |
+| `o2_v13_page_s6_latin` | 3,27 / 3,69 / +0,42 | 6 z 6 otočení | 3,36 / 3,42 / 3,43 / +0,01 (0,10) | **ne** |
+
+Všechny čtyři kontroly prošly (zisk +0,39 až +0,50, klíč zpět), takže kdyby šifra byla tahle, lamač by ji našel. Na rukopisu kolo nečte líp než přeházené kolo (zisk −0,01 až +0,05) a hůř než jeden klíč bez kola: tři běhy **ne**, běh s otočením na stránku i řádek **nerozhodnuto** (+0,05 při rozpětí nul 0,01, pod prahem 0,10). → FAKTA I123, výpisy `data/lamac_teorie_*_run.txt`, 16:35.
+
+## Hrubá síla přes postupy na kole (I120)
+
+Každý program kola dá tabulku a ta je zařízením pro lamač kola: krátké žíhání (20 000 tahů, 6 stránek), nula = tentýž program na přeházeném kole, verdikt = zisk nad nulou a nad čtením bez kola. Dosavadní čísla (0 z 3 909 programů lepší než bez kola) **jsou stažená**: jela přes chybu kvóty a hledání bez prohození. Přepočet je připravený od nuly po hodinových střípcích (480 na jazyk; ofr, latina, italianmed) a čeká, až doběhne síto.
+
+## Jádra: písmeno, nebo slabika (I121)
+
+Klíč jádro slova → jedno písmeno, nebo 1 až 3 písmena, celé ruce 2 a 3, nula = jádra zpřeházená přes celý text. **Ne:** v 20 bězích (10 jazyků × písmeno, slabika) dává rukopis −0,01 až +0,05 bitu nad nulou, v rozpětí nul; kontrola prošla v 15 z nich (+0,20 až +0,69). V pěti se klíč v kontrole nevrátil, ty jsou slabé. Tabulka v [zápisu I121](../docs/EXPERIMENTY.md#jadro-slova-jako-pismeno-nebo-slabika-i121).
 
 ## Co vyšlo (I115)
 
-Lamač s klíčem podle stavu, 250 řádků rukou 2 a 3, milion tahů, nula třikrát:
+Starší rodina: klíč znak → 0 až 3 písmena zvlášť pro každý stav slova (třída slova na kole × půlka nebo čtvrtina řádku × znak před), 250 řádků, milion tahů, nula třikrát (`lamac.py`; kolo nežíhá, oprava z 15. 10. se jí netýká):
 
 | varianta | nad volnou nulou | nad nulou držící třídu | kontrola: písmen správně |
 |---|---|---|---|
 | 64 stavů (ofr / latin / mhg) | +0,14 / +0,16 / +0,19 | −0,03 / +0,03 / +0,07 | 49 / 34 / 20 % |
 | 144 stavů | +0,20 / +0,14 / +0,19 | +0,06 / +0,06 / +0,05 | 28 / 24 / 18 % |
-| 144 stavů, nula uvnitř třídy × půlky (ofr) | | +0,01 | |
 | stav = stránka, 12 stránek | +0,05 / +0,02 / +0,02 | | 59 / 43 / 35 % |
 | homofony | +0,12 / +0,10 / +0,13 | | 20 / 23 / 9 % (neprošla) |
-| další jazyky, 64 stavů (enhg / me / occitan / italianmed / castilian) | +0,17 / +0,13 / +0,09 / +0,10 / +0,09 | | 38 / 34 / 24 / 56 / 12 % |
-| místo ve slově (ofr / latin / frm / oldczech) | +0,28 / +0,33 / +0,32 / +0,30 | −0,02 / +0,03 / – / +0,02 (nula třída × část slova) | 16 / 18 / 17 / 17 % |
-| klíč jiný v každém stavu (ofr / latin / mhg) | +0,16 / +0,09 / +0,19 | +0,01 / – / +0,01 | 40 / 38 / 20 % |
-| stav = stránka, další jazyky (frm / oldczech) | +0,03 / +0,03 | | |
+| místo ve slově (ofr / latin / oldczech) | | −0,02 / +0,03 / +0,02 (nula třída × část slova) | 16 / 18 / 17 % |
+| klíč jiný v každém stavu (ofr / mhg) | +0,16 / +0,19 | +0,01 / +0,01 | 40 / 20 % |
 | slovo = písmeno (latin / ofr), nula zpřeházená slova | +0,05 / +0,03 | | 1 / 79 % |
 
-Čtení: zisk nad volnou nulou je ve všech jazycích stejný a zmizí, jakmile nula míchá stavy jen uvnitř třídy slova. Stavy jsou dané obsahem slova (E má `e`, A má rodinu `a`), takže tabulka per stav vyhrává jen tím, že si přizpůsobí písmena znakům častým ve svém stavu. Rozluštěné řádky (`eeieetresiestsse…`) vypadají francouzsky stejně jako řádky z nuly; Gemini v nich čte věty, protože chce. Noční verze s lavicí čtenou `e e` dala totéž (I113).
-
-Co lamač umí: ze zasazeného klíče po stavech vrátí 20 až 50 % písmen (s tří až osmi výskyty na políčko se víc nedá), zisk zasazené šifry je +0,2 až +0,3; homofonní šifru nevrátí.
-
-## Co vyšlo: kolo řada → řada s otočením po stavech (13. 10. večer)
-
-Devět hotových běhů, 250 řádků, otočení per stav (64 stavů); bity na znak:
-
-| varianta | jazyk | kontrola (otočení vrácena) | bez kola | kolo s otočením | přeházené kolo (rozpětí) | zisk | slovník |
-|---|---|---|---|---|---|---|---|
-| posun, krok 0, `r` | ofr | prošla (62 z 62, +0,54) | 3,06 | 3,72 | 3,74 (0,18) | +0,02 | 3 % |
-| posun, krok 0, `s` | ofr | prošla (62 z 62, +0,40) | 3,06 | 3,59 | 3,81 (0,21) | +0,22 | 4 % |
-| naproti, krok 0 | ofr | prošla (43 z 62) | 3,06 | 3,80 | 3,93 (0,09) | +0,13 | 2 % |
-| naproti, krok hledaný | ofr | neprošla (27 z 62) | 3,06 | 3,87 | 3,78 | −0,09 | 2 % |
-| posun, krok hledaný | ofr | neprošla (15 z 62) | 3,06 | 3,72 | 3,78 | +0,06 | 2 % |
-| posun, krok hledaný | latin | neprošla (17 z 62) | 3,18 | 3,89 | 3,79 | −0,10 | 8 % |
-| posun, krok 0, `s` | latin | neprošla (10 z 62) | 3,17 | 3,96 | 3,94 | −0,02 | 3 % |
-| naproti, krok 0 | latin | neprošla (14 z 62) | 3,18 | 3,93 | 3,90 | −0,03 | 4 % |
-| naproti, krok hledaný | latin | neprošla (15 z 62) | 3,17 | 3,80 | 3,87 | +0,07 | 5 % |
-
-Kde kontrola prošla, čte kolo na rukopisu o půl až tři čtvrtě bitu **hůř** než jeden klíč bez kola (v kontrole o 0,7 bitu líp); „zisk“ je jen, že přeházené kolo škodí ještě víc, a +0,22 je na hraně rozpětí nul. Kde kontrola neprošla (hledaný krok, latina: lamač otočení nevrátí), rukopis nic neříká. Rozluštění `liees eslit alese alese liees liees tiens liees`: pár tvarů dokola. **Tahle šifra to není.**
-
-## Hrubá síla přes postupy na kole (I120)
-
-RemoteFox 14. 10. v noci: „hrubá síla vymrdá řešení, chci VŠECHNO“. Program na kole = kde je písmeno (kruh 1, 2, 3, 4), až dva tahy (pod, nad, naproti, o čtvrtinu, zrcadlově, vedle, dvojník), co se opíše (celá položka, půlka, znak, průmět textu sousedního prstence nad položkou), případně druhá cesta a její kus přilepený. Programů 384 564, různých tabulek 111 859 (`scripts/wheel_programs.py`); každá tabulka je zařízení pro lamač kola, otočení vnitřního kola na stránku + pořadí řádku, jeden klíč položka → písmeno, 6 stránek, 20 000 tahů, nula = tentýž program na kole se zpřeházeným textem položek (`scripts/lamac_hruba.py`, střípky ve frontách; žebříček `scripts/lamac_hruba_rank.py`).
-
-Verdikt na program ze dvou zisků: nad nulou (nula − program) a nad čtením bez kola (bez − program); hledaný program má oba kladné, kontrola lamače kola měla +0,5 a +0,7. Po 3 909 programech (všech 1 031 jednoduchých cest a dvojic s krytím ≥ 40 %): nad bez kola 0 z 3 909 kladných, nejlepší −0,44; nad nulou medián −0,02, nejvyšší +1,07 (jen proto, že přeházené kolo škodí ještě víc). **Žádné čtení kola po kusech nečte rukopis líp než žádné kolo.** Že to krátké hledání pozná, říká kalibrace: francouzština zašifrovaná jedním z programů (řada → políčko pod ním → průmět prstence 3) dá při týchž 20 000 tazích kolo 3,92 proti 4,24 bez kola, oba zisky kladné, všech 248 otočení vrácených. Platí pro tři jazyky (ofr, latin, italianmed); pro ostatní skupiny `data/period` se to má pustit zvlášť.
-
-Stroj podle stránky teorie na 6 stránkách, 300 000 tahů (`lamac_teorie.py`, `_s6`), bity na kus:
-
-| varianta | jazyk | kontrola | bez kola | kolo | přeházené | zisk |
-|---|---|---|---|---|---|---|
-| prstenec 3, otočení na stránku | latin | prošla (4 ze 6) | 3,33 | 4,69 | 4,21 | −0,48 |
-| prstenec 3, stránka + řádek | ofr | prošla (248 z 248) | 3,27 | 4,14 | 4,62 | +0,48 |
-| prstenec 3, stránka + řádek | latin | ne (127 z 248) | 3,36 | 4,57 | 4,53 | −0,04 |
-| prstenec 3, otočení na stránku | ofr | ne (5 ze 6) | 3,24 | 4,65 | 4,36 | −0,29 |
-| kruh 4 jako písmeno, prstence 1 + 3 | ofr / latin | ne (2 ze 6) | 3,18 / 3,29 | 4,02 / 4,22 | 4,44 / 4,35 | +0,42 / +0,13 |
-| kruh 4 jako písmeno, prstenec 1 | ofr / latin | ne (2 ze 6) | 3,21 / 3,23 | 4,47 / 4,44 | 4,56 / 4,45 | +0,09 / +0,01 |
-| kruh 4 jako písmeno, prstenec 3 (bez otočení) | ofr | ne | 3,35 | 4,52 | 4,55 | +0,04 |
-
-Řada → řada se stránkou + řádkem (kontroly 484 až 520 z 520 otočení): ofr krok 0 3,07 / 4,32 / 4,30 (−0,03), ofr krok 1 3,04 / 4,23 / 4,33 (+0,09), latin krok 1 3,21 / 4,35 / 4,39 (+0,04). Postup (b) se stránkou + řádkem: kontroly neprošly nebo jen těsně (52 až 101 ze 150 řádků), kolo 4,57 až 5,17 proti 3,19 až 3,34 bez kola. Všude totéž: kolo čtení zhoršuje o bit a víc.
+Zisk nad volnou nulou zmizí, jakmile nula míchá stavy jen uvnitř třídy slova: stavy jsou dané obsahem slova a tabulka per stav vyhrává jen tím, že si přizpůsobí písmena znakům častým ve svém stavu (I115, I117). Kolo jako tabulka pravidel po úhlu (I116) a primitivní pravidla z párů značek (I114) taky ne.
 
 ## Co padá počítáním, bez běhu
 
-- Čtení kola po paprsku na prstence 1, 3 nebo 4 dá při jednom natočení jen 9 až 15 různých položek a žádnou ve všech natočeních; jazyk má 17 až 19 písmen. Jediné čtení se stálou abecedou je řada → řada po místech (17 míst, 16 různých znaků).
+- Čtení kola po paprsku na prstence 1, 3 nebo 4 dá při jednom natočení jen 9 až 15 různých položek a žádnou ve všech natočeních; jazyk má 17 až 19 písmen.
 - Slovo z prstence 1 nebo 3 jako výstup: kolo má 60 slov, kniha 7 000 typů; z těch šedesáti píše 37, většinou do pěti výskytů.
-- Pod otočeným místem řady leží samostatná položka jen u 2 až 9 míst ze 17 na čtvrtinu (prstenec 3: 3, 2, 2, 5; prstenec 4: 8, 9, 2, 2; prstenec 1: 8, 7, 5, 5); zbylá místa kryjí slova, která by chtěla přesně svoje dvě tři písmena za sebou. Kontrola složeného lamače má proto 79 % písmen nezapsatelných, i když slova prstenců šifrovat smí.
+- Pod otočeným místem řady leží samostatná položka jen u 2 až 9 míst ze 17 na čtvrtinu; zbylá místa kryjí slova, která by chtěla přesně svoje dvě tři písmena za sebou.
 
-## Co běží
-
-VPS a Pi: kolo řada → řada s otočením po stavech (posun / naproti × krok 0 / hledaný × ofr, latina; dvanácté místo `s`). Staging (14 jader): otočení = posun stránky + pořadí řádku, řada → řada (krok 0 / 1 × ofr, latina) a postup RemoteFox (b) přes prstenec 3, 1, oba (× ofr, latina).
-
-**Soubory:** `scripts/lamac.py`, `scripts/lamac_kolo.py`, `scripts/lamac_teorie.py`, `scripts/lamac_prstenec3.py`, `scripts/lamac_slovo.py`, `scripts/lamac_slozeny.py`, `scripts/wheel_pair_rules.py`, `scripts/wheel_table_rules.py`, `scripts/lamac_queue.py`, `scripts/lamac_prehled.py`, `scripts/lamac_pull.py`; výpisy `data/lamac_*_run.txt`, `data/wheel_table_rules_*_run.txt`; testy `tests/test_lamac.py`, `tests/test_lamac_kolo.py`, `tests/test_lamac_teorie.py`. Obrázky stavu, znaků, architektury a tahu z noční verze: `images/teorie/lamac_*.jpg` (platí s tím, že lavice je dnes vlastní znak).
+**Soubory:** `scripts/lamac_sito.py`, `scripts/lamac_teorie.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_resplit.py`, `scripts/lamac_jadro.py`, `scripts/wheel_programs.py`, `scripts/lamac.py`, `scripts/lamac_kolo.py`, `scripts/lamac_prehled.py`; obrázky `scripts/lamac_system_figures.py` → `images/lamac/`, výpis `data/lamac_system_figures_run.txt`; výpisy `data/lamac_*_run.txt`.

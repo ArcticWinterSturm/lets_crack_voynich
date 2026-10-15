@@ -631,14 +631,15 @@ def piece_verdict(part: str, g: dict, expected: list[str]) -> str:
 def sieve_lines(rows: list[Row], width: int, top: int = 0) -> list[str]:
     """Per cut: the bar over all programs, how many are sieved, measured and without a null, where the shards
     run; then how many programs beat their null, the best by gain and by book words, and the top programs in
-    words. A program whose null failed (null_failed) is counted and never ranked."""
+    words. A program whose null failed (null_failed) is counted and never ranked. A program sieved by two shards
+    (a coarse one and the fine one that completed its residue) counts once (15 Oct 2026: 101 %)."""
     by_cuts: dict[tuple[str, str], list[Row]] = {}
     for r in rows:
         m = SIEVE_NAME.match(r.name)
         by_cuts.setdefault((m.group(6) or "v1", m.group(5)) if m else ("v1", "?"), []).append(r)
     lines = []
     for (programs_list, cuts), rs in sorted(by_cuts.items()):
-        records = [rec for r in rs for rec in r.records]
+        records = list({rec["program"]: rec for r in rs for rec in r.records}.values())
         measured = [rec for rec in records if "inside" in rec and not degenerate(rec)]
         ranked = [rec for rec in measured if not null_failed(rec)]
         total = SIEVE_PROGRAMS.get(programs_list, PROGRAMS_TOTAL)
@@ -832,6 +833,8 @@ def put_aside_shards(family: str) -> list[Row]:
     rows = []
     for folder in ("zpracovano", "stare"):
         for path in sorted((DATA / "checkpoints" / folder).glob(f"{family}_*.json")):
+            if path.stem.startswith("sito_plant_"):
+                continue
             row = Row(path.stem, order=2)
             row.records = json.loads(path.read_text()).get("records", [])
             rows.append(row)
