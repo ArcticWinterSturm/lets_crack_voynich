@@ -44,7 +44,7 @@ Control the control plane is the only way to operate the pool; ssh is for debugg
        order for that machine's runner, which reads it every round and answers in `voynich/command_ack/<host>`
        (RemoteFox 14 Oct: "abys mohla prostě poslat t14, že se má drainnout, restartovat a načíst novej kód";
        15 Oct: "systemd service zůstane běžet, akorát při stopu prostě nic nedělá"). `command all <order>`
-       writes the order for every host of lamac_api_setup.HOSTS. Orders:
+       writes the order for every known host (lamac_api_setup.HOSTS plus the machines registered in the store). Orders:
          pause          stop every job cleanly (SIGTERM: checkpoint saved, message back into the queue), then
                         idle: beat, obey orders, take no job. The flag `voynich/paused/<host>` (no TTL) keeps
                         it paused across a restart or a deploy.
@@ -118,7 +118,6 @@ import hashlib
 import tarfile
 import tomllib
 import argparse
-import datetime
 import threading
 import subprocess
 import http.client
@@ -126,7 +125,6 @@ import urllib.error
 import urllib.parse
 from pathlib import Path
 from dataclasses import field
-from collections import Counter
 from dataclasses import dataclass
 from lamac_api_setup import HOSTS
 from lamac_api_setup import known_hosts
@@ -212,12 +210,12 @@ def main() -> None:
         print("slow (only when nothing else waits): " + (", ".join(pr["pomalu"]) or "none"))
         print("skipped (never taken): " + (", ".join(pr["skip"]) or "none"))
     elif args.command == "command":
-        hosts = HOSTS if args.host == "all" else (args.host,)
+        hosts = known_hosts(api) if args.host == "all" else (args.host,)
         for host in hosts:
             order = api.send_command(host, args.order, args.argument)
             print(f"{host}: {describe_order(order)} sent ({order['id']}); the runner answers within a round, see `commands`")
     elif args.command == "deploy":
-        deploy(api, args.only.split(",") if args.only else list(HOSTS))
+        deploy(api, args.only.split(",") if args.only else known_hosts(api))
     elif args.command == "logs":
         text = api.runner_log(args.host)
         if text is None:
@@ -290,30 +288,29 @@ def show_waiting(api: Api, topic: str | None, lines: int) -> None:
 
 def show_core_time(api: Api) -> None:
     """
-    The core-ten-minutes the runners reported, per host and for the pool, with core-hours and the ticks since
-    local midnight (one request for every host's ticks of the day). A pool total that differs from the sum of
-    the hosts says so: an increment of the total failed after the host's own went through (the server
-    serialises increments, one worker with a lock per metric, so the hosts do not race).
+    The core-ten-minutes the runners reported, per host and for the pool, with core-hours in all and since
+    local midnight and the ticks since midnight (lamac_metrics: one request for every host's ticks of the day,
+    one for the pool, one per host with no tick today). A pool total that differs from the sum of the hosts
+    says so: an increment of the total failed after the host's own went through (the server serialises
+    increments, one worker with a lock per metric, so the hosts do not race).
     """
-    midnight = datetime.datetime.combine(datetime.date.today(), datetime.time()).timestamp()
-    ticks = Counter((point.get("tags") or {}).get("host") for point in api.metric_values(METRIC_CORES, since=midnight, limit=TICKS_TODAY_LIMIT))
-    per_hour = 3600 / METRIC_EVERY
-    print(f"core time: one core busy for {METRIC_EVERY // 60} minutes = 1, core-hours = value / {per_hour:g}")
-    print(f"{'host':16} {'core-10min':>11} {'core-hours':>11} {'ticks today':>12}")
-    hosts_sum = 0.0
-    for host in dict.fromkeys([*known_hosts(api), *sorted(h for h in ticks if h)]):
-        latest = api.metric_latest(METRIC_CORES, {"host": host})
-        if latest is None:
-            continue
-        hosts_sum += latest["value"]
-        print(f"{host:16} {latest['value']:11.0f} {latest['value'] / per_hour:11.1f} {ticks[host]:12}")
+    import lamac_metrics
 
-    total = api.metric_latest(METRIC_CORES_TOTAL)
-    if total is None:
-        print("no core time reported yet" if not hosts_sum else "total: no data in the pool metric")
+    since = lamac_metrics.midnight()
+    hosts = lamac_metrics.read_core_time(api, known_hosts(api), since, since)
+    pool = lamac_metrics.read_pool_core_time(api, since)
+    print(f"core time: one core busy for {METRIC_EVERY // 60} minutes = 1, core-hours = value / {lamac_metrics.TICKS_PER_HOUR:g}")
+    print(f"{'host':16} {'core-10min':>11} {'core-hours':>11} {'core-h today':>13} {'ticks today':>12}")
+    for host, core in hosts.items():
+        print(f"{host:16} {core.total:11.0f} {lamac_metrics.core_hours(core.total):11.1f} {lamac_metrics.core_hours(core.today):13.1f} {len(core.ticks):12}")
+
+    hosts_sum = sum(core.total for core in hosts.values())
+    if pool is None:
+        print("no core time reported yet" if not hosts else "total: no data in the pool metric")
         return
-    differs = f"  (hosts sum {hosts_sum:.0f})" if total["value"] != hosts_sum else ""
-    print(f"{'total':16} {total['value']:11.0f} {total['value'] / per_hour:11.1f} {sum(ticks.values()):12}{differs}")
+    differs = f"  (hosts sum {hosts_sum:.0f})" if pool.total != hosts_sum else ""
+    ticks = sum(len(core.ticks) for core in hosts.values())
+    print(f"{'total':16} {pool.total:11.0f} {lamac_metrics.core_hours(pool.total):11.1f} {lamac_metrics.core_hours(pool.today):13.1f} {ticks:12}{differs}")
 
 
 def describe_order(order: dict) -> str:
@@ -1041,12 +1038,12 @@ def parse_args() -> argparse.Namespace:
     retry = sub.add_parser("dlq-retry")
     retry.add_argument("receipt")
     c = sub.add_parser("command", help="an order for one machine's runner (or `all`): pause, resume, restart, deploy <version>, stop <job>, drain, nice <0..19>, slots <n>")
-    c.add_argument("host", help="a machine name, or `all` for every host of lamac_api_setup.HOSTS")
+    c.add_argument("host", help="a machine name, or `all` for every known host (HOSTS plus the store)")
     c.add_argument("order", choices=list(COMMANDS))
     c.add_argument("argument", nargs="?", default=None, help="the job of `stop`, the version of `deploy`, the number of `nice` and `slots`")
     sub.add_parser("commands", help="pending orders and the last answers of the runners")
     d = sub.add_parser("deploy", help="pack scripts/*.py into the store and order every runner to install it and re-execute")
-    d.add_argument("--only", default=None, help="comma-separated machine names; default every host of lamac_api_setup.HOSTS")
+    d.add_argument("--only", default=None, help="comma-separated machine names; default every known host (HOSTS plus the store)")
     sub.add_parser("metrics", help="core-ten-minutes and core-hours the runners reported, per host and for the pool")
     lg = sub.add_parser("logs", help="the last lines of a runner's log, from the store")
     lg.add_argument("host")

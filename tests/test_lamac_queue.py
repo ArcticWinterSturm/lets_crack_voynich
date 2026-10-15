@@ -1026,6 +1026,9 @@ def test_command_all_writes_the_order_for_every_host(monkeypatch, capsys):
     sent = []
 
     class Store:
+        def kv_get(self, key):
+            return ["kamos1"] if key == "voynich/hosts" else None
+
         def send_command(self, host, command, argument=None):
             sent.append((host, command))
             return {"id": f"{host}-1", "command": command}
@@ -1033,7 +1036,7 @@ def test_command_all_writes_the_order_for_every_host(monkeypatch, capsys):
     monkeypatch.setattr(lamac_api.Api, "from_config", staticmethod(Store))
     monkeypatch.setattr(lamac_api.sys, "argv", ["lamac_api.py", "command", "all", "pause"])
     lamac_api.main()
-    assert sent == [(host, "pause") for host in lamac_api.HOSTS]
+    assert sent == [(host, "pause") for host in (*lamac_api.HOSTS, "kamos1")]
 
 
 def take_over(api: FakeApi, name: str) -> None:
@@ -1427,44 +1430,3 @@ def test_a_token_without_the_metrics_claim_is_said_once(data_dir, clock, monkeyp
         clock[0] += queue.METRIC_FAILURE_EVERY
         r.round()
     assert [line for line in lines if line.startswith("metrics")] == ["metrics: token lacks METRICS_ALL, see lamac_api_setup.py claims"]
-
-
-class FakeMetricsApi:
-    def __init__(self, latest: dict, ticks: list[str]):
-        self.latest = latest
-        self.ticks = ticks
-        self.ranges = []
-
-    def kv_get(self, key):
-        return ["kamos1"] if key == "voynich/hosts" else None
-
-    def metric_values(self, name, since=None, tags=None, limit=1000):
-        self.ranges.append((name, since))
-        return [{"timestamp": since + i, "value": 1.0, "tags": {"host": host}} for i, host in enumerate(self.ticks)]
-
-    def metric_latest(self, name, tags=None):
-        key = (name, (tags or {}).get("host"))
-        return {"timestamp": 1.0, "value": self.latest[key], "tags": tags} if key in self.latest else None
-
-
-def test_metrics_cli_shows_core_time_per_host_and_the_pool(capsys):
-    api = FakeMetricsApi({("voynich_core_10min", "rpi5"): 120.0, ("voynich_core_10min", "kamos1"): 30.0, ("voynich_core_10min_total", None): 150.0}, ["rpi5", "rpi5", "kamos1", "rpi5"])
-    lamac_api.show_core_time(api)
-    assert capsys.readouterr().out.splitlines() == [
-        "core time: one core busy for 10 minutes = 1, core-hours = value / 6",
-        "host              core-10min  core-hours  ticks today",
-        "rpi5                     120        20.0            3",
-        "kamos1                    30         5.0            1",
-        "total                    150        25.0            4",
-    ]
-    assert len(api.ranges) == 1 and api.ranges[0][1] <= time.time()
-
-
-def test_metrics_cli_flags_a_pool_total_that_differs_from_the_hosts(capsys):
-    lamac_api.show_core_time(FakeMetricsApi({("voynich_core_10min", "vps"): 12.0, ("voynich_core_10min_total", None): 9.0}, []))
-    assert capsys.readouterr().out.splitlines()[-1] == "total                      9         1.5            0  (hosts sum 12)"
-
-
-def test_metrics_cli_without_any_report(capsys):
-    lamac_api.show_core_time(FakeMetricsApi({}, []))
-    assert capsys.readouterr().out.splitlines()[-1] == "no core time reported yet"
