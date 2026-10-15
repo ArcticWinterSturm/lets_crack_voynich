@@ -135,7 +135,7 @@ def test_overview_header_line_after_the_machines_read_once(monkeypatch):
     monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(api))
     lines = lamac_prehled.header_lines([])
     assert lines[-1] == "   výpočetní čas  dnes 3,0 jádro-hodin · celkem 13,0"
-    assert lines[-2].startswith("   celkem       počítá")
+    assert lines[-2].startswith("   celkem         počítá")
     lamac_prehled.header_lines([])
     assert len(api.calls) == 1
 

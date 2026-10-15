@@ -804,6 +804,9 @@ def dead_hosts(rows: list[Row]) -> dict[str, list[Row]]:
 KNOWN_MACHINES = ("rpi5", "vps", "rfoxstaging", "shoggden", "t14", "rfoxplayground", "bherzet")
 
 
+HOST_WIDTH = 14
+
+
 def machine_lines() -> list[str]:
     """One line per machine from the store: alive with its slots and memory, or silent (no runner, or dead)."""
     view = store()
@@ -811,7 +814,7 @@ def machine_lines() -> list[str]:
         return []
     lines = [machine_line(host, view.machines.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []), key=host_order)]
     busy, slots, alive = pool_cores(view.machines)
-    return lines + [f"   celkem       počítá {busy} jader z {slots} na {alive} strojích"]
+    return lines + [f"   {'celkem':<{HOST_WIDTH}} počítá {busy} jader z {slots} na {alive} strojích"]
 
 
 def core_time_lines() -> list[str]:
@@ -822,7 +825,7 @@ def core_time_lines() -> list[str]:
     if core is None:
         return []
     today, total = (f"{core_hours(value):.1f}".replace(".", ",") for value in (core.today, core.total))
-    return [f"   výpočetní čas  dnes {today} jádro-hodin · celkem {total}"]
+    return [f"   {'výpočetní čas':<{HOST_WIDTH}} dnes {today} jádro-hodin · celkem {total}"]
 
 
 @functools.cache
@@ -848,10 +851,10 @@ def pool_cores(machines: dict[str, dict]) -> tuple[int, int, int]:
 def machine_line(host: str, beat: dict | None, now: float) -> str:
     """One machine from its beat record: slots in use and its cores (or paused), free memory, age of the beat, niceness."""
     if not beat:
-        return f"   {host:<12} nehlásí se (runner neběží, nebo stroj spadl)"
+        return f"   {host:<{HOST_WIDTH}} nehlásí se (runner neběží, nebo stroj spadl)"
 
     load = "pozastaven" if beat.get("state") == "paused" else f"běží {beat['running']}/{beat['slots']}" + (f" · jader {beat['cores']}" if beat.get("cores") else "")
-    return f"   {host:<12} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (f" · nice {beat['nice']}" if beat.get("nice") is not None else "")
+    return f"   {host:<{HOST_WIDTH}} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (f" · nice {beat['nice']}" if beat.get("nice") is not None else "")
 
 
 def remote_inflight() -> dict[str, dict]:
