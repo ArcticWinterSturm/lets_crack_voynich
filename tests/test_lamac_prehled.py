@@ -209,7 +209,7 @@ def offline(monkeypatch):
     v = view(monkeypatch, ["jadro: --unit letter --lang me"] * 5)
     v.counts["bezi"] = 1
     monkeypatch.setattr(prehled, "machine_lines", list)
-    monkeypatch.setattr(prehled, "put_aside_shards", list)
+    monkeypatch.setattr(prehled, "put_aside_shards", lambda family: [])
 
 
 def test_finished_section_closes_both_layouts(monkeypatch):

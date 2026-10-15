@@ -550,13 +550,13 @@ def job_lines(rows: list[Row], width: int) -> list[str]:
 def result_lines(rows: list[Row], width: int, rich: bool = False) -> list[str]:
     """What the shards found so far, by family, each family opened by the sentence of what it computes."""
     lines = [f"── hrubá síla přes programy kola ──  {BRUTE_SENTENCE}"[:width]]
-    shards = [r for r in rows if r.name.startswith("hruba_")] + put_aside_shards()
+    shards = [r for r in rows if r.name.startswith("hruba_")] + put_aside_shards("hruba")
     dead = dead_hosts(rows)
     for line in brute_force_lines(shards, dead, with_shards=rich, width=width):
         lines += [part[:width] for part in line.split("\n")]
     lines.append("")
     lines.append(f"── síto programů kola ──  {SIEVE_SENTENCE}"[:width])
-    lines += sieve_lines([r for r in rows if r.name.startswith("sito_") and not r.name.startswith("sito_plant_")], width, top=5 if rich else 0)
+    lines += sieve_lines([r for r in rows if r.name.startswith("sito_") and not r.name.startswith("sito_plant_")] + put_aside_shards("sito"), width, top=5 if rich else 0)
     pieces = piece_lines(rows, width)
     if pieces:
         lines.append(f"── teorie a jádra po kusech ──  {PIECES_SENTENCE}"[:width])
@@ -808,11 +808,12 @@ def queue_counts() -> dict:
     return view.counts if view is not None else {}
 
 
-def put_aside_shards() -> list[Row]:
-    """Shards already written up (checkpoints/zpracovano, stare): finished, they still count in the bar."""
+def put_aside_shards(family: str) -> list[Row]:
+    """Shards already written up (checkpoints/zpracovano, stare), brute force and sieve: finished, they still count
+    in the bars. Archived copies of a retired run carry a prefix (`resplit_`, `old_`) and are not shards."""
     rows = []
     for folder in ("zpracovano", "stare"):
-        for path in sorted((DATA / "checkpoints" / folder).glob("hruba_*.json")):
+        for path in sorted((DATA / "checkpoints" / folder).glob(f"{family}_*.json")):
             row = Row(path.stem, order=2)
             row.records = json.loads(path.read_text()).get("records", [])
             rows.append(row)
