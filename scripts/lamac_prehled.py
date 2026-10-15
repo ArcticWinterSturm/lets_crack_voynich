@@ -194,9 +194,11 @@ def main() -> None:
 
 def load_rows(stale_minutes: int) -> list[Row]:
     """Every job's state from the store (the jobs write there) with the local checkpoint files as the fallback;
-    nothing is written to the disk here."""
-    aside = {p.stem for folder in ("zpracovano", "stare") for p in (DATA / "checkpoints" / folder).glob("*.json")}
+    nothing is written to the disk here. A put-aside name hides its checkpoint only while no run of that name is
+    alive (a status or an in-flight record): a shard queued again under a written-up name must show (15 Oct 2026)."""
     remote = remote_statuses()
+    live = set(remote) | set(remote_inflight())
+    aside = {p.stem for folder in ("zpracovano", "stare") for p in (DATA / "checkpoints" / folder).glob("*.json")} - live
     states = checkpoint_states(aside, {job: float(v.get("time") or 0) for job, v in remote.items()})
     inflight = remote_inflight()
     rows = merged([describe(name, saved, stale_minutes, remote.get(name), inflight.get(name), remote_known=bool(remote or inflight)) for name, saved in sorted(states.items())])
