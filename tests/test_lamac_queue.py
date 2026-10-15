@@ -87,7 +87,7 @@ class FakeApi:
     def beat(self, job):
         self.kv[f"voynich/heartbeat/{job}"] = time.time()
 
-    def machine_beat(self, slots, running, available_mb, all_cores, state="running", nice=None, metric_at=None, metric_cores=None):
+    def machine_beat(self, slots, running, available_mb, all_cores, state="running", nice=None, metric_at=None, metric_cores=None, cores=None):
         self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores}
 
     def runner_setting(self, name):

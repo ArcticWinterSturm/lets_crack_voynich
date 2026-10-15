@@ -770,11 +770,11 @@ class Api:
         self.ack(receipt)
         return new
 
-    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running", nice: int | None = None, metric_at: float | None = None, metric_cores: int | None = None) -> None:
+    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running", nice: int | None = None, metric_at: float | None = None, metric_cores: int | None = None, cores: int | None = None) -> None:
         """Every runner, every round: the machine is alive, how many jobs it runs, how much memory it has,
         whether it takes jobs ("running") or idles on an order ("paused"), its niceness, and when it last
         reported core time and how many cores that was."""
-        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores}, ttl=MACHINE_TTL)
+        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores, "cores": cores}, ttl=MACHINE_TTL)
 
     def is_paused(self) -> bool:
         """The order `pause` stands for this machine; kept without a TTL so it survives a restart and a deploy."""

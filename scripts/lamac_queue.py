@@ -455,7 +455,7 @@ class Runner:
         """
         self.settle_ended()
         self.report_cores()
-        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0), self.metric_at, self.metric_cores)
+        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0), self.metric_at, self.metric_cores, cores=os.cpu_count())
         if not self.beating:
             self.heartbeats()
         if time.time() - self.swept_at >= self.reap_every:
