@@ -160,20 +160,50 @@ def test_host_header_counts_families_and_waiting_line_groups(monkeypatch):
     rows = [Row("sito_1of120_ofr_c23", host="t14", order=0), Row("sito_2of120_ofr_c23", host="t14", order=0), Row("teorie_o2_v1_page_ofr", host="t14", order=0), Row("jadro_letter_me", host="t14", order=3), Row("hruba_0of4_latin", host="rfoxstaging", order=3)]
     assert prehled.host_header(rows, "t14") == "── t14 ──  běží 3: síto 2, teorie 1"
     monkeypatch.setattr(prehled, "queue_waiting", lambda: 190)
-    assert prehled.waiting_lines(rows) == ["── ve frontě čeká 190 úloh: hrubá síla 1, jádra 1, nových bez checkpointu 188 ──"]
+    assert prehled.waiting_lines(rows) == ["── fronta: čeká 190 úloh ──", "── rozdělané checkpointy bez běžícího stroje: hrubá síla 1, jádra 1 ──"]
+    assert prehled.waiting_lines(rows[:3]) == ["── fronta: čeká 190 úloh ──"]
     monkeypatch.setattr(prehled, "queue_waiting", lambda: None)
+    assert prehled.waiting_lines(rows) == ["── rozdělané checkpointy bez běžícího stroje: hrubá síla 1, jádra 1 ──"]
     assert prehled.waiting_lines([]) == []
 
 
-def test_job_lines_put_shards_under_their_machine_and_finished_apart(monkeypatch):
+def test_job_lines_put_shards_under_their_machine_and_leave_finished_out(monkeypatch):
     monkeypatch.setattr(prehled, "queue_waiting", lambda: 0)
     shard = Row("sito_5of120_ofr_c23", host="vps", order=0, phase_text="sito 100/932 · k2 above sign", pct=11.0, elapsed=5.0, left=40.0)
     done = Row("jadro_letter_ofr", host="rpi5", order=2, verdict="KONTROLA prošla: x  VOYNICH: tahle šifra to není")
     lines = prehled.job_lines([shard, done], 230)
     assert lines[0] == "── vps ──  běží 1: síto 1"
     assert lines[1].startswith("  síto 2/3, střípek 6/120") and "· k2 above sign = k2: ven · opiš značku" in lines[1]
-    assert lines[2] == "── hotovo, čeká na zápis: 1 ──"
-    assert "jádro slova → písmeno, stará francouzština" in lines[3] and "○○○○" in lines[3]
+    assert lines[2:] == ["── fronta: čeká 0 úloh ──"]
+
+
+def offline(monkeypatch):
+    monkeypatch.setattr(prehled, "queue_counts", lambda: {"ceka": 5, "bezi": 1, "vysledky": 0, "dlq": 0})
+    monkeypatch.setattr(prehled, "machine_lines", list)
+    monkeypatch.setattr(prehled, "put_aside_shards", list)
+
+
+def test_finished_section_closes_both_layouts(monkeypatch):
+    offline(monkeypatch)
+    rows = [
+        Row("teorie_o2_v1_page_s6_ofr", host="rpi5", order=0, phase_text="kontrola 1/8", pct=10.0, elapsed=5.0, left=40.0),
+        Row("hruba_0of4_latin", host="rpi5", order=3),
+        Row("jadro_letter_ofr", host="rpi5", order=2, verdict="KONTROLA prošla: x  VOYNICH: tahle šifra to není"),
+    ]
+    for lines in (prehled.overview_lines(rows, 200), prehled.column_lines(rows, 200, 200), prehled.column_lines(rows, 200, 10)):
+        assert lines[0].split("  ", 1)[1].startswith("běží 1 · hotových, čeká na zápis 1 · ztichlo 0")
+        assert lines[1].startswith("   fronta: čeká 5 · v letu 1 · výsledků k vyzvednutí 0 · DLQ 0")
+        order = [next(i for i, line in enumerate(lines) if line.startswith(head)) for head in ("── rpi5 ──", "── fronta: čeká 5 úloh ──", "── rozdělané checkpointy bez běžícího stroje: hrubá síla 1 ──", "── hrubá síla přes programy kola ──", "── síto programů kola ──", "── hotovo, čeká na zápis: 1 ──")]
+        assert order == sorted(order)
+        assert "jádro slova → písmeno" in lines[-1] and lines[-2] == "── hotovo, čeká na zápis: 1 ──"
+
+
+def test_machine_line_says_paused_instead_of_slots():
+    beat = {"running": 2, "slots": 4, "available_mb": 2048, "time": 100.0}
+    assert prehled.machine_line("t14", beat, 130.0) == "   t14          běží 2/4 · volná paměť 2.0 GB · hlásí se před 30 s"
+    assert prehled.machine_line("t14", beat | {"state": "running"}, 130.0) == "   t14          běží 2/4 · volná paměť 2.0 GB · hlásí se před 30 s"
+    assert prehled.machine_line("t14", beat | {"state": "paused"}, 130.0) == "   t14          pozastaven · volná paměť 2.0 GB · hlásí se před 30 s"
+    assert prehled.machine_line("t14", None, 130.0).endswith("nehlásí se (runner neběží, nebo stroj spadl)")
 
 
 def test_piece_lines_assemble_the_verdict_from_the_best_seed_of_every_phase():

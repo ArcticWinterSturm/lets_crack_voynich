@@ -2,11 +2,12 @@
 The watch screen of the breakers across all machines. Under every machine what runs there right now: a job in
 Czech words with a progress bar, the time run and the time left and one line of "naděje" (hope: does this job
 say anything about the Voynich text yet); a shard of the sieve or of the brute force on one line with the
-program it is on, in words. Then the finished jobs waiting for their write-up, the queue in one line by family,
-and below the results by family, each opened by the sentence of what it computes: the brute force per language,
+program it is on, in words. Then the queue count and the unfinished checkpoints no machine runs, by family,
+then the results by family, each opened by the sentence of what it computes: the brute force per language,
 the sieve per cuts with the best programs over their null (a program whose null failed or found no book word is
-counted, never ranked). A machine whose jobs all went quiet is one line ("vypadl"). The old table (jazykovost
-in percent, states, nulls, gain, lexicon, key given back, chance) is kept under --table.
+counted, never ranked); the finished jobs waiting for their write-up close the screen. A machine whose jobs all
+went quiet is one line ("vypadl"). The old table (jazykovost in percent, states, nulls, gain, lexicon, key given
+back, chance) is kept under --table.
 
 Source of truth is the checkpoint (data/checkpoints/<job>.json: finished phases with their bits and seconds,
 `finished`); the status file (data/lamac_status/<job>.txt) adds the live progress and the host, and is called
@@ -256,9 +257,21 @@ def checkpoint_states(skip: set[str], status_times: dict[str, float] | None = No
 
 
 def print_overview(rows: list[Row], width: int) -> None:
-    """Narrow screen: the header, every running job under its machine, the results below, all cut to the width."""
-    for line in header_lines(rows) + job_blocks(rows, width) + [""] + result_lines(rows, width, rich=True):
-        print(line[:width])
+    for line in overview_lines(rows, width):
+        print(line)
+
+
+def overview_lines(rows: list[Row], width: int) -> list[str]:
+    """Narrow screen: the header, every running job under its machine, the queue, the results, the finished jobs
+    waiting for their write-up last, all cut to the width."""
+    lines = header_lines(rows) + job_blocks(rows, width) + [""] + result_lines(rows, width, rich=True) + finished_tail(rows, width)
+    return [line[:width] for line in lines]
+
+
+def finished_tail(rows: list[Row], width: int) -> list[str]:
+    """The finished section closes the screen, one empty line above it."""
+    finished = finished_lines(rows, width)
+    return [""] + finished if finished else []
 
 
 def screen_size() -> tuple[int, int]:
@@ -282,14 +295,20 @@ JOB_COLUMN = 128
 
 
 def print_columns(rows: list[Row], width: int, height: int) -> None:
-    """Wide screen, top to bottom: the header, the jobs, the results at full width below them. The jobs take the
-    fullest form the height allows: three lines a job with long bars, else one line a job across the width, else
-    one line a job in as many columns as needed."""
+    for line in column_lines(rows, width, height):
+        print(line)
+
+
+def column_lines(rows: list[Row], width: int, height: int) -> list[str]:
+    """Wide screen, top to bottom: the header, the jobs, the results at full width below them, the finished jobs
+    last. The jobs take the fullest form the height allows: three lines a job with long bars, else one line a job
+    across the width, else one line a job in as many columns as needed."""
     head = header_lines(rows)
+    tail = finished_tail(rows, width)
     rich, lean = result_lines(rows, width, rich=True), result_lines(rows, width, rich=False)
     full = job_blocks(rows, width)
     single = job_lines(rows, width)
-    fits = lambda body, results: len(head) + len(body) + len(results) + 2 <= height
+    fits = lambda body, results: len(head) + len(body) + len(results) + len(tail) + 2 <= height
     if fits(full, rich):
         body, results = full, rich
     elif fits(single, rich):
@@ -297,7 +316,7 @@ def print_columns(rows: list[Row], width: int, height: int) -> None:
     elif fits(single, lean):
         body, results = single, lean
     else:
-        room = max(5, height - len(head) - len(lean) - 2)
+        room = max(5, height - len(head) - len(lean) - len(tail) - 2)
         columns_by_width = max(1, width // (JOB_COLUMN + 3))
         n_columns = max(1, min(columns_by_width, -(-len(single) // room)))
         if n_columns == 1:
@@ -308,14 +327,13 @@ def print_columns(rows: list[Row], width: int, height: int) -> None:
             chunks = [narrow[i * per_column : (i + 1) * per_column] for i in range(n_columns)]
             body = [" │ ".join((c[k] if k < len(c) else "")[:JOB_COLUMN].ljust(JOB_COLUMN) for c in chunks).rstrip() for k in range(max(len(c) for c in chunks))]
             results = lean
-    for line in head + body + [""] + results:
-        print(line)
+    return head + body + [""] + results + tail
 
 
 def job_blocks(rows: list[Row], width: int) -> list[str]:
     """The full form: under every machine what runs there right now, three lines a job (name, bar with times,
-    hope) and one line a shard (what program it is on); a quiet job one line. Then the finished jobs waiting
-    for their write-up, and the queue in one line."""
+    hope) and one line a shard (what program it is on); a quiet job one line. Then the queue and the checkpoints
+    no machine runs."""
     dead = dead_hosts(rows)
     alive = [r for r in rows if r.host not in dead and r.order in (0, 1)]
     bar_w = max(28, min(80, width - 100))
@@ -335,7 +353,7 @@ def job_blocks(rows: list[Row], width: int) -> list[str]:
             lines.append(f"   naděje {marks}  {text}")
         else:
             lines.append(f"  {human_name(r.name)}   ({r.name})  ·  ztichlo před {span(r.age)}, poslední stav: {r.phase_text or '?'}")
-    return lines + finished_lines(rows, width) + waiting_lines(rows)
+    return lines + waiting_lines(rows)
 
 
 def finished_lines(rows: list[Row], width: int) -> list[str]:
@@ -359,16 +377,18 @@ def finished_lines(rows: list[Row], width: int) -> list[str]:
 
 
 def waiting_lines(rows: list[Row]) -> list[str]:
-    """One line: how many jobs wait for a machine, by family for those with a checkpoint, the rest new."""
-    waiting = [r for r in rows if r.order == 3]
+    """The queue's count of waiting messages, and apart from it the unfinished checkpoints no machine runs, by
+    family. The two are not the same set: the queue cannot be listed without taking its messages, so whether a
+    checkpoint has a message waiting is unknown (prepared shards, pieces not yet queued have none)."""
+    lines = []
     total = queue_waiting()
-    if not waiting and not total:
-        return []
-    by_family = Counter(family_word(r.name) for r in waiting)
-    parts = [f"{family} {n}" for family, n in sorted(by_family.items(), key=lambda kv: (-kv[1], kv[0]))]
-    if total is not None and total > len(waiting):
-        parts.append(f"nových bez checkpointu {total - len(waiting)}")
-    return [f"── ve frontě čeká {total if total is not None else len(waiting)} úloh: {', '.join(parts)} ──"]
+    if total is not None:
+        lines.append(f"── fronta: čeká {total} úloh ──")
+    idle = Counter(family_word(r.name) for r in rows if r.order == 3)
+    if idle:
+        parts = [f"{family} {n}" for family, n in sorted(idle.items(), key=lambda kv: (-kv[1], kv[0]))]
+        lines.append(f"── rozdělané checkpointy bez běžícího stroje: {', '.join(parts)} ──")
+    return lines
 
 
 def shard_line(r: Row, bar_w: int, width: int) -> str:
@@ -385,10 +405,10 @@ def shard_line(r: Row, bar_w: int, width: int) -> str:
 def header_lines(rows: list[Row]) -> list[str]:
     dead = dead_hosts(rows)
     alive = [r for r in rows if r.host not in dead]
-    lines = [f"{time.strftime('%H:%M:%S')}  běží {sum(r.order == 0 for r in alive)} · hotovo k zápisu {sum(r.order == 2 for r in alive if not is_shard(r.name))} · ztichlo {sum(r.order == 1 for r in alive)}   naděje: ○○○○ žádná · ●●●● velká · ···· neví"]
+    lines = [f"{time.strftime('%H:%M:%S')}  běží {sum(r.order == 0 for r in alive)} · hotových, čeká na zápis {sum(r.order == 2 for r in alive if not is_shard(r.name))} · ztichlo {sum(r.order == 1 for r in alive)}   naděje: ○○○○ žádná · ●●●● velká · ···· neví"]
     q = queue_counts()
     if q:
-        lines.append(f"   fronta: čeká {q['ceka']} · běží {q['bezi']} · hotových k zápisu {q['vysledky']} · DLQ {q['dlq']}" + ("   ← spadlé čekají na opravu" if q["dlq"] else ""))
+        lines.append(f"   fronta: čeká {q['ceka']} · v letu {q['bezi']} · výsledků k vyzvednutí {q['vysledky']} · DLQ {q['dlq']}" + ("   ← spadlé čekají na opravu" if q["dlq"] else ""))
     lines += machine_lines()
     for host, host_rows in dead.items():
         lines.append(f"   {host} vypadl: {len(host_rows)} úloh stojí, poslední stav před {span(max(r.age for r in host_rows if r.age is not None))}")
@@ -425,7 +445,7 @@ def job_lines(rows: list[Row], width: int) -> list[str]:
             lines.append(f"  {name[:name_w]:<{name_w}} {bar(r.pct, bar_w)} {r.pct:3.0f} %  {times}  {marks} {text[:hope_w]}")
         else:
             lines.append(f"  {name[:name_w]:<{name_w}} ztichlo před {span(r.age)}, poslední stav: {r.phase_text or '?'}")
-    return lines + finished_lines(rows, width) + waiting_lines(rows)
+    return lines + waiting_lines(rows)
 
 
 def result_lines(rows: list[Row], width: int, rich: bool = False) -> list[str]:
@@ -657,14 +677,16 @@ def machine_lines() -> list[str]:
         alive = api.machines()
     except (OSError, ValueError):
         return []
-    lines = []
-    for host in sorted(set(KNOWN_MACHINES) | set(alive)):
-        m = alive.get(host)
-        if m:
-            lines.append(f"   {host:<12} běží {m['running']}/{m['slots']} · volná paměť {m['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, time.time() - m['time']):.0f} s" + (" · všechna jádra" if m.get("all_cores") else ""))
-        else:
-            lines.append(f"   {host:<12} nehlásí se (runner neběží, nebo stroj spadl)")
-    return lines
+    return [machine_line(host, alive.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(alive))]
+
+
+def machine_line(host: str, beat: dict | None, now: float) -> str:
+    """One machine from its beat record: slots in use (or paused), free memory, age of the beat."""
+    if not beat:
+        return f"   {host:<12} nehlásí se (runner neběží, nebo stroj spadl)"
+
+    load = "pozastaven" if beat.get("state") == "paused" else f"běží {beat['running']}/{beat['slots']}"
+    return f"   {host:<12} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (" · všechna jádra" if beat.get("all_cores") else "")
 
 
 def remote_inflight() -> dict[str, dict]:
