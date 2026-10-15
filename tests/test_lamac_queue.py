@@ -742,6 +742,7 @@ def test_sigterm_from_systemctl_stop_drains_like_sigusr1(data_dir, monkeypatch, 
     monkeypatch.setattr(queue, "POLL_SECONDS", 0)
     monkeypatch.setattr(Runner, "adopt_running", lambda self: None)
     monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
+    monkeypatch.setattr(queue, "stop_orphans", lambda *a, **k: [])
     monkeypatch.setattr(Runner, "round", lambda self: os.kill(os.getpid(), signum))
     monkeypatch.setattr(Runner, "drain", lambda self: drained.append(True))
     try:
@@ -796,6 +797,7 @@ def test_a_restarted_runner_stays_paused(data_dir, monkeypatch):
     monkeypatch.setattr(queue, "POLL_SECONDS", 0)
     monkeypatch.setattr(Runner, "adopt_running", lambda self: None)
     monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
+    monkeypatch.setattr(queue, "stop_orphans", lambda *a, **k: [])
     monkeypatch.setattr(Runner, "round", lambda self: (seen.append(self.paused), os.kill(os.getpid(), queue.signal.SIGTERM)))
     monkeypatch.setattr(Runner, "drain", lambda self: None)
     try:
@@ -1137,3 +1139,12 @@ def test_in_flight_lists_orphans_and_puts_back_only_old_ones(capsys):
     assert "jadro_letter_ofr @vps PID 9" in out and "NO RECORD" in out and "just taken" in out and api.returned == []
     lamac_api.show_inflight_messages(api, put_back=True)
     assert api.returned == ["r2"]
+
+
+def test_tagged_sieve_has_its_own_name_and_stays_in_the_sieve_topic():
+    line = "sito: --shard 599 --shards 600 --lang ofr --cuts 23+12 --programs wheel_programs_list_v2.jsonl --tag v2"
+    assert queue.job_name(line.split()) == "sito_599of600_ofr_c23-12_v2"
+    assert queue.job_name(["sito:", "--shard", "3", "--shards", "120", "--lang", "ofr", "--cuts", "23"]) == "sito_3of120_ofr_c23"
+    assert queue.job_name(["sito:", "--plant", "k2 below proj_below", "--shards", "1800", "--tag", "v2"]) == "sito_plant_0of1800_ofr_c23_v2"
+    assert lamac_api.topic_of(line) == "sito"
+    assert queue.topic_of_name("sito_599of600_ofr_c23-12_v2", ()) == "sito"

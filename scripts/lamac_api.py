@@ -1,7 +1,8 @@
 """
 The breaker machines' client of rfox_api (api.rfox.eu, RemoteFox's personal REST API): the SQS-like queue that
 hands out jobs, and the key-value store that holds who runs what. Credentials come from
-~/.config/voynich/rfox_api.toml (url, basic_user, basic_password, token, host), written by lamac_api_setup.py;
+~/.config/voynich/rfox_api.toml (url, token, host, and basic_user + basic_password where nginx asks for them;
+a worker joined by lamac_bootstrap.py has none), written by lamac_api_setup.py or lamac_bootstrap.py;
 the file never enters the synced tree.
 
 Queue  `voynich_lamac`: one message = one job line (the arguments of the breaker, as in lamac_fronta/*.job);
@@ -458,7 +459,9 @@ class Api:
         if not path.exists():
             raise FileNotFoundError(f"{path}: run scripts/lamac_api_setup.py first")
         cfg = tomllib.loads(path.read_text())
-        basic = base64.b64encode(f"{cfg['basic_user']}:{cfg['basic_password']}".encode()).decode()
+        basic = ""
+        if "basic_user" in cfg:
+            basic = base64.b64encode(f"{cfg['basic_user']}:{cfg['basic_password']}".encode()).decode()
         return cls(cfg["url"].rstrip("/"), basic, cfg["token"], machine_name(path))
 
     def call(self, method: str, path: str, body: dict | list | bytes | None = None, content_type: str = "application/json") -> object:
@@ -473,7 +476,9 @@ class Api:
         meanwhile is opened again and the request repeated once, for the idempotent methods only. An answer of
         400 and up raises HTTPError as urllib did, so the callers' 404 handling stays.
         """
-        headers = {"Authorization": f"Basic {self.basic}", "X-API-Key": self.token, "Content-Type": content_type}
+        headers = {"X-API-Key": self.token, "Content-Type": content_type}
+        if self.basic:
+            headers["Authorization"] = f"Basic {self.basic}"
         base = urllib.parse.urlsplit(self.url)
         for attempt in (1, 2):
             connection = self.connection(base)
