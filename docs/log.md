@@ -102,3 +102,8 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - známý program přes bránu druhů ×0,2: nejnižší poměr přes 5 seedů × 3 klíče ×0,25 → projde, těsně
 - stará verze: 8 457 z 29 487 záznamů s nulou bez slov knihy (zdegenerovaný text „ototeo teoteo“, nula „d d d“); žebříček „+39 b.“ artefakt → záznamy v2, 39 střípků zastaveno a přepočítává se
 - nula bez verdiktu i ve v2 u 16 z 61 programů vzorku
+
+### 15. 10. 09:18 · Jádro slova jako písmeno nebo slabika, zbylých 11 běhů (`lamac_jadro.py`; voynich-bf)
+- písmeno: italianmed 3,848 / nula 3,856 / +0,01 (kontrola +0,69, slovník 0,05); frm 3,549 / 3,578 / +0,03 (+0,21, klíč nevrácen; 0,03); enhg 3,746 / 3,759 / +0,01 (+0,53; 0,14); occitan 3,706 / 3,738 / +0,03 (+0,50; 0,11); me 3,926 / 3,931 / +0,01 (+0,66; 0,12); castilian 3,765 / 3,795 / +0,03 (+0,41, klíč nevrácen; 0,07)
+- slabika: frm 3,585 / 3,576 / −0,01 (+0,39; 0,03); occitan 3,710 / 3,733 / +0,02 (+0,33; 0,11); castilian 3,786 / 3,790 / +0,00 (+0,42, klíč nevrácen; 0,09); me 3,905 / 3,931 / +0,03 (+0,36, klíč nevrácen; 0,11); enhg 3,717 / 3,751 / +0,03 (+0,41, klíč nevrácen; 0,16)
+- rozpětí nul 0,003 až 0,018; práh 0,10 → I121: ne (15 běhů s prošlou kontrolou), slabé (5 bez vráceného klíče); tabulka 20 z 20 hotová

@@ -1259,7 +1259,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 Otázka (RemoteFox 14. 10.: „buď slabiky nebo písmena“): je posloupnost jader slov (slovo bez rámu začátek × koncovka, `word_parts`) jazyk, kde jedno jádro = jedno písmeno, nebo jedno jádro = slabika 1 až 3 písmen? Lamač `lamac_jadro.py`: klíč jádro → 0 až 1 písmeno (`--unit letter`) nebo 0 až 3 písmena (`--unit syllable`), homofony dovoleny, cena za popis klíče; míra trigramové bity na slovo proudu písmen (řádky celé); nula = jádra zpřeházená přes celý text (tytéž četnosti, bez pořadí), 3 tahy; kontrola = text jazyka napsaný jedno písmeno (slabika) na slovo s jádry přidělenými podle četností, lamač musí získat 0,10 nad nulou.
 
-**Výsledek:** ne. Kontrola prošla ve všech devíti bězích (zisk nad nulou +0,20 až +0,62), rukopis dává +0,00 až +0,05 bitu, v rozpětí nul (0,002 až 0,012) nebo těsně nad ním, pod prahem 0,10; podíl slov rozluštěného textu ve slovníku jazyka 3 až 16 % (kontrola 3 až 42 %).
+**Výsledek:** ne. Dvacet běhů (10 jazyků × písmeno, slabika): rukopis dává −0,01 až +0,05 bitu nad nulou, v rozpětí nul (0,002 až 0,018) nebo těsně nad ním, pod prahem 0,10; podíl slov rozluštěného textu ve slovníku jazyka 3 až 16 %. Kontrola prošla v 15 bězích (zisk +0,20 až +0,69, klíč vrátil jádra k písmenům); v pěti (písmeno frm, castilian; slabika castilian, me, enhg) kontrola zisk dala (+0,21 až +0,42), ale klíč se k písmenům nevrátil, ty běhy jsou slabé, ne záporné.
 
 | jednotka | jazyk | kontrola: zisk | rukopis: jádro / nula / zisk | slovník |
 |---|---|---|---|---|
@@ -1272,8 +1272,19 @@ Otázka (RemoteFox 14. 10.: „buď slabiky nebo písmena“): je posloupnost ja
 | slabika | italština | +0,37 | 3,862 / 3,859 / −0,00 | 0,04 |
 | slabika | stará čeština | +0,20 | 3,527 / 3,561 / +0,03 | 0,15 |
 | slabika | mhg | +0,41 | 3,662 / 3,690 / +0,03 | 0,11 |
+| písmeno | italianmed | +0,69 | 3,848 / 3,856 / +0,01 | 0,05 |
+| písmeno | frm | +0,21 (klíč nevrácen) | 3,549 / 3,578 / +0,03 | 0,03 |
+| písmeno | enhg | +0,53 | 3,746 / 3,759 / +0,01 | 0,14 |
+| písmeno | occitan | +0,50 | 3,706 / 3,738 / +0,03 | 0,11 |
+| písmeno | me | +0,66 | 3,926 / 3,931 / +0,01 | 0,12 |
+| písmeno | castilian | +0,41 (klíč nevrácen) | 3,765 / 3,795 / +0,03 | 0,07 |
+| slabika | frm | +0,39 | 3,585 / 3,576 / −0,01 | 0,03 |
+| slabika | occitan | +0,33 | 3,710 / 3,733 / +0,02 | 0,11 |
+| slabika | castilian | +0,42 (klíč nevrácen) | 3,786 / 3,790 / +0,00 | 0,09 |
+| slabika | me | +0,36 (klíč nevrácen) | 3,905 / 3,931 / +0,03 | 0,11 |
+| slabika | enhg | +0,41 (klíč nevrácen) | 3,717 / 3,751 / +0,03 | 0,16 |
 
-**Meze:** devět z dvaceti běhů (zbylých šest jazyků pro písmeno i slabiku doběhne, zápis se doplní); nula drží jen četnosti jader, ne stránku ani šev; jádro vzaté podle `word_parts` (volné tvary sloučené).
+**Meze:** nula drží jen četnosti jader, ne stránku ani šev; jádro vzaté podle `word_parts` (volné tvary sloučené); pět běhů bez vráceného klíče v kontrole je slabých (lamač tam klíč neumí najít ani na zasazeném textu). Tabulka doplněna 15. 10.
 
 **Soubory:** `scripts/lamac_jadro.py`, `data/lamac_jadro_<unit>_<jazyk>_run.txt`, `data/checkpoints/zpracovano/jadro_*.json`, `docs/FAKTA.md` I121.
 
