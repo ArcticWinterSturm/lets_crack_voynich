@@ -360,7 +360,7 @@ class WheelJob(lamac.Job):
 
     def anneal_wheel(self, name: str, items: list, n_states: int, classes: dict[int, int], wheel: Wheel, floor: float) -> tuple[float, list[int], dict, WheelScorer]:
         sc = WheelScorer(items, self.lang, self.drop_cost, wheel, classes, self.args.freq_cost)
-        rng = random.Random(name)
+        rng = random.Random(lamac.chain_seed(self.args, name))
         running = self.state.get("phase")
         if name in self.state["done"]:
             done = self.state["done"][name]
@@ -396,6 +396,9 @@ class WheelJob(lamac.Job):
             sc.set_key(key)
             start_bits = sc.score()
         cur = sc.score()
+        if not lamac.is_my_phase(self.args, name):
+            print(f"   {name}: jiný kus, přeskočeno", flush=True)
+            return math.nan, turns, key, sc
         moves = self.args.moves
         phase_started = time.time()
         signs_set = set(all_out)

@@ -167,6 +167,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--control-draws", type=int, default=1)
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     p.add_argument("--checkpoint", type=Path, default=None)
+    p.add_argument("--phase", default=None, help="run one phase only, e.g. rukopis:null1 (a piece of a run cut up for the queue; --part follows)")
+    p.add_argument("--seed", type=int, default=None, help="the chain's seed: pieces with different seeds are independent annealings, the best counts")
     p.add_argument("--part", choices=("all", "kontrola", "rukopis"), default="all", help="run only the control or only the manuscript (own checkpoint)")
     p.add_argument("--null", choices=("random", "class", "classbin", "classpart"), default="random", help="how the states are shuffled for the null: freely, within the class of the word, within class x half, or (position) within class x part of the word")
     return p.parse_args()
@@ -621,6 +623,22 @@ def pull_checkpoint(path: Path) -> None:
         print(f"   checkpoint vzat ze store ({checkpoint_progress(remote_state)} proti {checkpoint_progress(local_state) if local_state else 'nic'} tady)", flush=True)
 
 
+def piece_suffix(args: argparse.Namespace) -> str:
+    """What a piece of a run (one phase, one seed) adds to the job's name: `_rukopis-null1_s2`."""
+    phase, seed = getattr(args, "phase", None), getattr(args, "seed", None)
+    return ("" if not phase else f"_{phase.replace(':', '-')}") + ("" if seed is None else f"_s{seed}")
+
+
+def is_my_phase(args: argparse.Namespace, name: str) -> bool:
+    """Without --phase every phase runs; with it only that one, the others are set up and skipped."""
+    phase = getattr(args, "phase", None)
+    return phase is None or phase == name
+
+
+def chain_seed(args: argparse.Namespace, name: str) -> str:
+    return name if getattr(args, "seed", None) is None else f"{name}#{args.seed}"
+
+
 def push_checkpoint(path: Path) -> None:
     """A checkpoint file into the store, so any machine can take the job over."""
     push_checkpoint_bytes(path.stem, path.read_bytes(), force=True)
@@ -704,6 +722,8 @@ class Job:
         self.drop_weight = None
         self.floor = lang.bits(lang.control(20000, random.Random(1)))
         self.path = args.checkpoint
+        if getattr(args, "phase", None):
+            args.part = args.phase.split(":")[0]
         self.name = f"{args.variant}_{args.lang}" + ("" if args.bench == "sign" else "_ee") + ("" if not getattr(args, "control_text", None) else f"_ctext_{args.control_text.split('_')[1]}") + ("" if args.cap == 2 else f"_cap{args.cap}") + ("" if args.tie_cost == 0.5 else f"_tie{args.tie_cost:g}") + ("" if args.null == "random" else f"_null{args.null}") + ("" if args.part == "all" else f"_{args.part}")
         self.started = time.time()
         self.started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
@@ -711,12 +731,20 @@ class Job:
         install_stop()
         control = [f"kontrola:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.control_draws)))]
         manuscript = [f"rukopis:{p}" for p in ("single", "states", *(f"null{k}" for k in range(args.draws)))]
+        self.all_phases = control + manuscript
         self.phases = (control if args.part != "rukopis" else []) + (manuscript if args.part != "kontrola" else [])
-        self.state: dict = {"done": {}, "phase": None}
+        if getattr(args, "phase", None):
+            if args.phase not in self.all_phases:
+                raise ValueError(f"--phase {args.phase}: not one of {self.all_phases}")
+            self.phases = [args.phase]
+        self.state: dict = {"done": {}, "phase": None, "phases": self.all_phases, "floor": self.floor, "seed": getattr(args, "seed", None)}
         if self.path:
             pull_checkpoint(self.path)
         if self.path and self.path.exists():
             self.state = json.loads(self.path.read_text())
+            self.state.setdefault("phases", self.all_phases)
+            self.state.setdefault("floor", self.floor)
+            self.state.setdefault("seed", getattr(args, "seed", None))
             if self.state.get("finished"):
                 print("   checkpoint říká hotovo, nic se nepočítá")
                 sys.exit(0)
@@ -829,7 +857,7 @@ class Job:
         for s, x in zip(sc.states, sc.signs):
             signs_in[s].add(x)
         all_signs = sorted(set(sc.signs))
-        rng = random.Random(name)
+        rng = random.Random(chain_seed(self.args, name))
         running = self.state.get("phase")
         if name in self.state["done"]:
             keys = [dict(k) for k in self.state["done"][name]["keys"]]
@@ -854,6 +882,9 @@ class Job:
             sc.set_keys(keys)
             start_bits = sc.score()
         cur = sc.score()
+        if not is_my_phase(self.args, name):
+            print(f"   {name}: jiný kus, přeskočeno", flush=True)
+            return math.nan, keys, sc
         moves = self.args.moves
         phase_started = time.time()
         for m in range(start, moves):

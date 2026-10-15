@@ -171,3 +171,20 @@ def test_job_lines_put_shards_under_their_machine_and_finished_apart(monkeypatch
     assert lines[1].startswith("  síto 2/3, střípek 6/120") and "· k2 above sign = k2: ven · opiš značku" in lines[1]
     assert lines[2] == "── hotovo, čeká na zápis: 1 ──"
     assert "jádro slova → písmeno, stará francouzština" in lines[3] and "○○○○" in lines[3]
+
+
+def test_piece_lines_assemble_the_verdict_from_the_best_seed_of_every_phase():
+    from lamac_prehled import Row
+    from lamac_prehled import piece_lines
+    phases = ["kontrola:single", "kontrola:states", "kontrola:null0", "rukopis:single", "rukopis:states", "rukopis:null0", "rukopis:null1"]
+    base = "jadro_letter_ofr"
+    def piece(phase, seed, bits, **extra):
+        return Row(f"{base}_{phase.replace(':', '-')}_s{seed}", done={phase: {"bits": bits, **extra}}, floor=3.0, phases=phases)
+    rows = [
+        piece("kontrola:states", 0, 3.40, key_back={"units_right": 0.8}), piece("kontrola:states", 1, 3.20, key_back={"units_right": 0.1}),
+        piece("kontrola:null0", 0, 3.70), piece("rukopis:states", 0, 3.70), piece("rukopis:null0", 0, 3.72), piece("rukopis:null1", 0, 3.72),
+    ]
+    (line,) = piece_lines(rows, 400)
+    assert line.startswith("jadro_letter_ofr · kusů hotovo 6 z 6, chybí kontrola:single, rukopis:single")
+    assert "kontrola: stavy 3.20 / nula 3.70 / zisk +0.50, klíč vrácen 10% → NEPROŠLA" in line
+    assert "rukopis: stavy 3.70 / nula 3.72 / zisk +0.02 (rozpětí 0.00) → ✖ NE" in line

@@ -54,7 +54,7 @@ def main() -> None:
     lang = Language(args.lang, "medieval")
     drop_cost = lamac.unigram_entropy(lang)
     job = lamac.Job(args, lang, drop_cost)
-    job.name = f"jadro_{args.unit}_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
+    job.name = f"jadro_{args.unit}_{args.lang}" + ("" if args.part == "all" else f"_{args.part}") + lamac.piece_suffix(args)
     n_words = sum(len(l) for l in lines)
     print(f"ruka {args.hand}: {len(lines)} řádků, {n_words} slov; jader {len(counts)} typů, s {args.min}+ výskyty {len(frequent)} (kryjí {sum(counts[c] for c in frequent) / n_words:.0%} slov), prázdné jádro {counts[EMPTY] / n_words:.0%}, vzácná {sum(n for c, n in counts.items() if c not in frequent and c != EMPTY) / n_words:.0%}; jednotka {args.unit}; jazyk {args.lang}; žíhání {args.moves} tahů, nula {args.draws}x zpřeházená jádra, cena za četnosti {args.freq_cost}")
     sys.stdout.flush()
@@ -63,11 +63,16 @@ def main() -> None:
         print(f"\n== kontrola: jazyk zapsaný {'písmenem' if args.unit == 'letter' else 'slabikou'} na slovo, jádra jako homofony")
         enc, plain_bits, planted = control_lines(lang, random.Random(5), len(lines), sorted(frequent), args.unit)
         bits, keys, gain = report(job, "kontrola", enc, plain_bits, args.unit)
-        n = sum(len(l) for l in enc)
-        right = sum(1 for line in enc for s in line if keys[0].get(s) == planted.get(s)) / n
-        ok = gain >= 0.1 and right >= 0.3
-        print(f"   jednotek správně {right:.0%}")
-        print("   kontrola " + ("prošla: jádra se vrátila k písmenům" if ok else "NEPROŠLA: čísla rukopisu níž nejsou důvěryhodná"))
+        if "kontrola:states" not in job.state["done"]:
+            print("   kus bez fáze kontrola:states, porovnání s klíčem dělá jiný kus")
+        else:
+            n = sum(len(l) for l in enc)
+            right = sum(1 for line in enc for s in line if keys[0].get(s) == planted.get(s)) / n
+            ok = gain >= 0.1 and right >= 0.3
+            print(f"   jednotek správně {right:.0%}")
+            print("   kontrola " + ("prošla: jádra se vrátila k písmenům" if ok else "NEPROŠLA: čísla rukopisu níž nejsou důvěryhodná"))
+            job.state["done"]["kontrola:states"]["key_back"] = {"units_right": right, "ok": bool(ok)}
+            job.save(None)
         sys.stdout.flush()
     if args.part != "kontrola":
         print("\n== rukopis")
@@ -87,6 +92,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--control-draws", type=int, default=1)
     p.add_argument("--freq-cost", type=float, default=0.3)
     p.add_argument("--part", choices=("all", "kontrola", "rukopis"), default="all")
+    p.add_argument("--phase", default=None, help="one phase only, e.g. rukopis:null1 (a piece for the queue)")
+    p.add_argument("--seed", type=int, default=None, help="the chain's seed of a piece")
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     args = p.parse_args()

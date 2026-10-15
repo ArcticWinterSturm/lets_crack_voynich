@@ -37,6 +37,7 @@ PYTHONPATH=../scripts python ../scripts/lamac_queue.py [--slots 3] [--python ~/v
 from __future__ import annotations
 
 import os
+import re
 import sys
 import json
 import time
@@ -84,6 +85,8 @@ def main() -> None:
     args = parse_args()
     if args.drain:
         drain_running_runner()
+        for name in stop_orphans(set(), "odhlášení stroje"):
+            print(f"osiřelý proces {name} dostal SIGTERM", flush=True)
         return
     cores = os.cpu_count() or 2
     free = cores if args.all_cores else max(1, cores - 1)
@@ -127,7 +130,8 @@ def drain_running_runner() -> None:
         if b"lamac_queue.py" in cmd and b"--drain" not in cmd:
             pids.append(int(d.name))
     if not pids:
-        raise ValueError("žádný runner tu neběží")
+        print("žádný runner tu neběží", flush=True)
+        return
     for pid in pids:
         os.kill(pid, signal.SIGUSR1)
     waited = 0
@@ -185,6 +189,7 @@ class Runner:
     free_mb: object = None
     all_cores: bool = False
     kill: object = None
+    processes: object = None
     running: dict[str, Running] = field(default_factory=dict)
     failed_at: dict[str, float] = field(default_factory=dict)
     noted: set[str] = field(default_factory=set)
@@ -208,6 +213,7 @@ class Runner:
             ended = proc.poll()
             self.running[name] = Running(Job([]), proc, info["receipt"], topic_of_name(name, slow))
             log(f"{name}: běží tu z dřívějška (PID {info['pid']}), hlídám ji dál" if ended is None else f"{name}: skončila tu mezitím (PID {info['pid']}, kód {ended}), vyřídím ji")
+        stop_orphans({r.proc.pid for r in self.running.values()}, "start runneru", self.kill or os.kill, self.processes or breaker_processes)
 
     def drain(self) -> None:
         """Every running job is asked to stop (SIGTERM: it saves its checkpoint and exits STOPPED), the messages
@@ -215,9 +221,10 @@ class Runner:
         log(f"odhlašuji stroj: zastavuji {len(self.running)} úloh")
         for r in self.running.values():
             try:
-                os.kill(r.proc.pid, signal.SIGTERM)
+                (self.kill or os.kill)(r.proc.pid, signal.SIGTERM)
             except OSError:
                 pass
+        stop_orphans({r.proc.pid for r in self.running.values()}, "odhlášení stroje", self.kill or os.kill, self.processes or breaker_processes)
         waited = 0
         while any(r.proc.poll() is None for r in self.running.values()) and waited < DRAIN_SECONDS:
             time.sleep(2)
@@ -445,19 +452,63 @@ def topic_of_name(name: str, slow: tuple[str, ...]) -> str:
     return "pomalu" if slow and name.startswith(slow) else "cpu"
 
 
+def part_suffix(values: dict[str, str]) -> str:
+    """`_kontrola` for a part, `_rukopis-null1_s2` for a piece (one phase, one seed), as lamac.piece_suffix."""
+    if "--phase" in values:
+        return f"_{values['--phase'].replace(':', '-')}" + ("" if "--seed" not in values else f"_s{values['--seed']}")
+    return "" if values.get("--part", "all") == "all" else f"_{values['--part']}"
+
+
+def breaker_processes() -> dict[int, str]:
+    """Every breaker job process of this user on this machine (a scripts/lamac_*.py other than the runner):
+    pid -> the job's name from its --checkpoint, "?" without one."""
+    me, uid, found = os.getpid(), os.getuid(), {}
+    for d in Path("/proc").iterdir():
+        if not d.name.isdigit() or int(d.name) == me:
+            continue
+        try:
+            if d.stat().st_uid != uid:
+                continue
+            parts = (d / "cmdline").read_bytes().decode(errors="replace").split("\0")
+        except OSError:
+            continue
+        if not any(re.search(r"scripts/lamac_(?!queue\.py)\w+\.py$", p) for p in parts):
+            continue
+        name = Path(parts[parts.index("--checkpoint") + 1]).stem if "--checkpoint" in parts[:-1] else "?"
+        found[int(d.name)] = name
+    return found
+
+
+def stop_orphans(known: set[int], why: str, kill=os.kill, processes=breaker_processes) -> list[str]:
+    """SIGTERM to every breaker process this runner does not hold: a job whose message went to another machine
+    meanwhile (15 Oct 2026: the notebook kept running jobs the drain could not see, and as the older holder
+    they threw the legitimate copies out elsewhere). They save their checkpoint and exit STOPPED."""
+    stopped = []
+    for pid, name in processes().items():
+        if pid in known:
+            continue
+        try:
+            kill(pid, signal.SIGTERM)
+        except OSError:
+            continue
+        log(f"{name} (PID {pid}): osiřelý proces, tenhle runner ho nedrží, SIGTERM ({why})")
+        stopped.append(name)
+    return stopped
+
+
 def job_name(job: list[str]) -> str:
     values = {job[i]: job[i + 1] for i in range(len(job) - 1) if job[i].startswith("--")}
     if job and job[0] == "prstenec3:":
         return f"prstenec{values.get('--ring', '3')}" + ("_pageline" if values.get("--state", "line") == "pageline" else "") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "teorie:":
         walk = values.get("--walk", "word")
-        return f"teorie_o{values.get('--open', '2')}_v{values.get('--out', '3')}_{values.get('--state', 'page')}" + ("" if values.get("--pieces", "items") == "items" else "_proj") + ("" if values.get("--click", "row") == "row" else f"_{values['--click']}") + ("" if walk == "word" else f"_{walk}") + ("" if "--sample" not in values else f"_s{values['--sample']}") + f"_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
+        return f"teorie_o{values.get('--open', '2')}_v{values.get('--out', '3')}_{values.get('--state', 'page')}" + ("" if values.get("--pieces", "items") == "items" else "_proj") + ("" if values.get("--click", "row") == "row" else f"_{values['--click']}") + ("" if walk == "word" else f"_{walk}") + ("" if "--sample" not in values else f"_s{values['--sample']}") + f"_{values.get('--lang', 'ofr')}" + part_suffix(values)
     if job and job[0] == "sito:":
         return f"sito_{'plant_' if '--plant' in values else ''}{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}_c{values.get('--cuts', '23').replace('+', '-')}"
     if job and job[0] == "hruba:":
         return f"hruba_{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
     if job and job[0] == "jadro:":
-        return f"jadro_{values.get('--unit', 'letter')}_{values.get('--lang', 'latin')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
+        return f"jadro_{values.get('--unit', 'letter')}_{values.get('--lang', 'latin')}" + part_suffix(values)
     if job and job[0] == "jednotky:":
         return f"jednotky_{values.get('--lang', 'ofr')}" + ("" if values.get("--part", "all") == "all" else f"_{values['--part']}")
     if job and job[0] == "slovo:":

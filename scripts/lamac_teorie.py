@@ -109,33 +109,38 @@ def main() -> None:
     sys.stdout.flush()
     job = kolo.WheelJob(args, lang, drop_cost, device, classes)
     job.pages = kolo.page_groups(pages) if args.state == "pageline" else None
-    job.name = f"teorie_o{args.open}_v{args.out}_{args.state}" + ("" if args.pieces == "items" else "_proj") + ("" if args.click == "row" else f"_{args.click}") + ("" if args.walk == "word" else f"_{args.walk}") + ("" if args.sample is None else f"_s{args.sample}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
+    job.name = f"teorie_o{args.open}_v{args.out}_{args.state}" + ("" if args.pieces == "items" else "_proj") + ("" if args.click == "row" else f"_{args.click}") + ("" if args.walk == "word" else f"_{args.walk}") + ("" if args.sample is None else f"_s{args.sample}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}") + lamac.piece_suffix(args)
 
     if args.part != "rukopis":
         print("\n== kontrola: jazyk zašifrovaný dopředu (písmeno → místo řady → slot kola 4 pod ním → položka nad ním)")
         enc, plain_bits, noise, planted, planted_key = control_items(lang, device, state_of_line, random.Random(5), job.pages, args.walk)
         print(f"   písmena psaná pevným glyfem mimo kolo (nad místem nic, nebo písmeno za sedmnácti nejčastějšími): {noise:.0%}")
         bits, gain, turns = job.report("kontrola", enc, n_states, classes, plain_bits)
-        found = job.state["done"]["kontrola:states"]["key"]
-        shift = 0
-        used = {s for row in enc for s, _ in row}
-        if device.turn_matters:
-            offsets = Counter((turns[s] - planted[s]) % kolo.TURNS for s in used)
-            shift, right = offsets.most_common(1)[0]
-            print(f"   zasazená otočení trefena v {right} z {len(used)} stavů (až na společný posun {shift})")
-            ok = right >= 0.6 * len(used) and gain >= 0.1
+        if "kontrola:states" not in job.state["done"]:
+            print("   kus bez fáze kontrola:states, porovnání s klíčem dělá jiný kus")
         else:
-            ok = gain >= 0.1
-        symbols = [z for z in device.signs if z in planted_key]
-        if args.open == 2 and shift:
-            shifted = {f"m{(int(z[1:]) - 1 + shift) % kolo.ROW_PLACES + 1:02d}": planted_key[z] for z in symbols}
-        else:
-            shifted = {z: planted_key[z] for z in symbols}
-        right_letters = sum(1 for z, c in shifted.items() if found.get(z) == c)
-        steady = [g for g in planted_key if g not in device.signs]
-        right_steady = sum(1 for g in steady if found.get(g) == planted_key[g])
-        print(f"   klíč vrácen: písmena kola {right_letters} z {len(shifted)} (až na posun), pevné glyfy {right_steady} z {len(steady)}")
-        print("   kontrola " + ("prošla" if ok else "NEPROŠLA: čísla rukopisu níž nejsou důvěryhodná"))
+            found = job.state["done"]["kontrola:states"]["key"]
+            shift = 0
+            used = {s for row in enc for s, _ in row}
+            if device.turn_matters:
+                offsets = Counter((turns[s] - planted[s]) % kolo.TURNS for s in used)
+                shift, right = offsets.most_common(1)[0]
+                print(f"   zasazená otočení trefena v {right} z {len(used)} stavů (až na společný posun {shift})")
+                ok = right >= 0.6 * len(used) and gain >= 0.1
+            else:
+                ok = gain >= 0.1
+            symbols = [z for z in device.signs if z in planted_key]
+            if args.open == 2 and shift:
+                shifted = {f"m{(int(z[1:]) - 1 + shift) % kolo.ROW_PLACES + 1:02d}": planted_key[z] for z in symbols}
+            else:
+                shifted = {z: planted_key[z] for z in symbols}
+            right_letters = sum(1 for z, c in shifted.items() if found.get(z) == c)
+            steady = [g for g in planted_key if g not in device.signs]
+            right_steady = sum(1 for g in steady if found.get(g) == planted_key[g])
+            print(f"   klíč vrácen: písmena kola {right_letters} z {len(shifted)} (až na posun), pevné glyfy {right_steady} z {len(steady)}")
+            print("   kontrola " + ("prošla" if ok else "NEPROŠLA: čísla rukopisu níž nejsou důvěryhodná"))
+            job.state["done"]["kontrola:states"]["key_back"] = {"turns_right": int(right) if device.turn_matters else None, "turns_of": len(used), "letters_right": right_letters, "letters_of": len(shifted), "ok": bool(ok)}
+            job.save(None)
         sys.stdout.flush()
     if args.part != "kontrola":
         print("\n== rukopis")
@@ -152,6 +157,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--draws", type=int, default=3)
     p.add_argument("--control-draws", type=int, default=1)
     p.add_argument("--part", choices=("all", "kontrola", "rukopis"), default="all")
+    p.add_argument("--phase", default=None, help="one phase only, e.g. rukopis:null1 (a piece for the queue)")
+    p.add_argument("--seed", type=int, default=None, help="the chain's seed of a piece")
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     p.add_argument("--cap", type=int, default=2)

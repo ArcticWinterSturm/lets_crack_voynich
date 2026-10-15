@@ -608,3 +608,28 @@ def test_memory_floor_also_makes_room_for_a_higher_topic(data_dir):
     r.round()
     assert sent == [(1000, queue.signal.SIGTERM)]
     assert r.running["jadro_letter_ofr"].stopping
+
+
+def test_job_name_of_a_piece_carries_phase_and_seed():
+    assert queue.job_name(["teorie:", "--open", "2", "--out", "13", "--state", "page", "--sample", "6", "--lang", "ofr", "--phase", "rukopis:null1", "--seed", "2"]) == "teorie_o2_v13_page_s6_ofr_rukopis-null1_s2"
+    assert queue.job_name(["jadro:", "--unit", "letter", "--lang", "ofr", "--phase", "kontrola:states"]) == "jadro_letter_ofr_kontrola-states"
+    assert queue.job_name(["jadro:", "--unit", "letter", "--lang", "ofr", "--part", "rukopis"]) == "jadro_letter_ofr_rukopis"
+
+
+def test_orphan_breaker_processes_get_sigterm_at_start_and_drain(data_dir):
+    """A breaker process the runner does not hold (its message went elsewhere) is stopped at start and at drain."""
+    api = FakeApi()
+    api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
+    r, procs = runner(api, slots=1, tables=["sito"])
+    sent = []
+    r.kill = lambda pid, sig: sent.append((pid, sig))
+    r.processes = lambda: {4242: "sito_7of12_ofr_c23"}
+    r.adopt_running()
+    assert sent == [(4242, queue.signal.SIGTERM)]
+    r.round()
+    r.processes = lambda: {4242: "sito_7of12_ofr_c23", 1000: "sito_0of120_ofr_c23"}
+    assert r.running["sito_0of120_ofr_c23"].proc.pid == 1000
+    sent.clear()
+    procs[0][1].returncode = queue.STOPPED
+    r.drain()
+    assert sorted(sent) == [(1000, queue.signal.SIGTERM), (4242, queue.signal.SIGTERM)]

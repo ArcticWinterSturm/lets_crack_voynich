@@ -423,11 +423,75 @@ def result_lines(rows: list[Row], width: int, rich: bool = False) -> list[str]:
     lines.append("")
     lines.append(f"── síto programů kola ──  {SIEVE_SENTENCE}"[:width])
     lines += sieve_lines([r for r in rows if r.name.startswith("sito_") and not r.name.startswith("sito_plant_")], width, top=5 if rich else 0)
+    pieces = piece_lines(rows, width)
+    if pieces:
+        lines.append(f"── teorie a jádra po kusech ──  {PIECES_SENTENCE}"[:width])
+        lines += pieces
     for r in rows:
         if r.name.startswith("sito_plant_"):
             state = {0: "běží", 1: "ztichlo", 2: "hotovo", 3: "ve frontě"}.get(r.order, "?")
             lines.append(f"   zasazená šifra (integrační test, {r.name}): {state} · {r.sieve_meaning or 'zatím bez verdiktu'}"[:width])
     return lines
+
+
+PIECES_SENTENCE = "každá fáze × seed je vlastní úloha; z fáze platí nejlepší seed, verdikt jako u celého běhu (kontrola i s vráceným klíčem)"
+PIECE = re.compile(r"^(?P<base>.+)_(?P<part>kontrola|rukopis)-(?P<phase>single|states|null\d+)(?:_s(?P<seed>\d+))?$")
+
+
+def piece_lines(rows: list[Row], width: int) -> list[str]:
+    """One line per run cut into pieces: pieces done, phases missing, and the verdict assembled from the best seed
+    of every phase: the control as lamac.Job.verdict plus the key given back (key_back of kontrola:states), the
+    manuscript as lamac.Job.verdict."""
+    groups: dict[str, dict] = {}
+    for r in rows:
+        m = PIECE.match(r.name)
+        if not m:
+            continue
+        g = groups.setdefault(m["base"], {"bits": {}, "key_back": {}, "phases": [], "floor": None, "pieces": 0, "done": 0})
+        g["pieces"] += 1
+        g["phases"] = g["phases"] or r.phases
+        g["floor"] = g["floor"] if g["floor"] is not None else r.floor
+        phase = f"{m['part']}:{m['phase']}"
+        v = r.done.get(phase) if isinstance(r.done, dict) else None
+        if not isinstance(v, dict) or "bits" not in v:
+            continue
+        g["done"] += 1
+        if phase not in g["bits"] or v["bits"] < g["bits"][phase]:
+            g["bits"][phase] = v["bits"]
+            if phase == "kontrola:states":
+                g["key_back"] = v.get("key_back", {})
+    lines = []
+    for base, g in sorted(groups.items()):
+        expected = g["phases"] or sorted(g["bits"])
+        missing = [p for p in expected if p not in g["bits"]]
+        head = f"{base} · kusů hotovo {g['done']} z {g['pieces']}" + (f", chybí {', '.join(missing)}" if missing else ", všechny fáze")
+        lines.append((head + " · " + " · ".join(piece_verdict(part, g, expected) for part in ("kontrola", "rukopis")))[:width])
+    return lines
+
+
+def piece_verdict(part: str, g: dict, expected: list[str]) -> str:
+    states = g["bits"].get(f"{part}:states")
+    nulls = [b for p, b in g["bits"].items() if p.startswith(f"{part}:null")]
+    wanted = sum(1 for p in expected if p.startswith(f"{part}:null"))
+    if states is None or len(nulls) < max(1, wanted):
+        return f"{part}: čeká"
+    mean = sum(nulls) / len(nulls)
+    spread = max(nulls) - min(nulls)
+    gain = mean - states
+    text = f"{part}: stavy {states:.2f} / nula {mean:.2f} / zisk {gain:+.2f}"
+    if part == "rukopis":
+        verdict = "✔ ANO" if gain >= 0.1 and gain > 2 * spread else ("✖ NE" if gain < 0.05 or gain <= spread else "? NEROZHODNUTO")
+        return text + f" (rozpětí {spread:.2f}) → {verdict}"
+    back = g["key_back"]
+    units, turns, of = back.get("units_right"), back.get("turns_right"), back.get("turns_of")
+    if units is not None:
+        key_ok, key_text = units >= 0.3, f", klíč vrácen {units:.0%}"
+    elif turns is not None and of:
+        key_ok, key_text = turns >= 0.6 * of, f", otočení trefena {turns} z {of}"
+    else:
+        key_ok, key_text = True, ""
+    ok = gain >= 0.1 and (g["floor"] is None or states <= g["floor"] + 0.25) and key_ok
+    return text + key_text + (" → prošla" if ok else " → NEPROŠLA, rukopis slabý")
 
 
 def sieve_lines(rows: list[Row], width: int, top: int = 0) -> list[str]:
@@ -896,6 +960,7 @@ def describe(name: str, saved: dict | None, stale_minutes: int, remote: dict | N
         return row
     done = saved.get("done", {})
     row.records = saved.get("records", [])
+    row.done, row.floor, row.phases = done, saved.get("floor"), saved.get("phases", [])
     part = "rukopis" if any(k.startswith("rukopis:") for k in done) or saved.get("phase", {}) and saved["phase"]["name"].startswith("rukopis") else "kontrola"
     if "rukopis:states" in done or any(k.startswith("rukopis:null") for k in done):
         part = "rukopis"
@@ -1108,6 +1173,9 @@ class Row:
     cells: int | None = None
     score: float | None = None
     records: list[dict] = field(default_factory=list)
+    done: dict = field(default_factory=dict)
+    floor: float | None = None
+    phases: list[str] = field(default_factory=list)
     done_seconds: list[float] = field(default_factory=list)
     age: float | None = None
     phase_k: int | None = None
