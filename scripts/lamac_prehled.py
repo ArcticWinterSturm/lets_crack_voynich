@@ -595,7 +595,7 @@ def whole_job_left(r: Row) -> float | None:
     phases_left = r.phase_n - r.phase_k
     if r.done_seconds:
         phase_minutes = sum(r.done_seconds) / len(r.done_seconds) / 60
-    elif r.pct > 0:
+    elif 0 < r.pct < 100:
         phase_minutes = r.left / (1 - r.pct / 100)
     else:
         return None

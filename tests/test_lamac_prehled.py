@@ -217,3 +217,8 @@ def test_finished_pieces_fold_into_one_line_per_run():
     assert len(lines) == 3
     assert "(jadro_letter_ofr)  ·  naděje ····  zkouší sama sebe" in lines[1]
     assert lines[2].endswith("(teorie_o2_v1_page_s6_ofr)  ·  hotových kusů 2, verdikt v oddílu po kusech")
+
+
+def test_whole_job_left_at_the_last_move_of_a_phase():
+    row = Row("teorie_o2_v1_page_s6_ofr_kontrola-states_s0", phase_k=1, phase_n=1, pct=100.0, left=0.0)
+    assert prehled.whole_job_left(row) is None
