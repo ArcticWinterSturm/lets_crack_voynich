@@ -676,6 +676,9 @@ def sieve_lines(rows: list[Row], width: int, top: int = 0) -> list[str]:
 def hope(r: Row) -> tuple[str, str]:
     """Four balls (○○○○ none to ●●●● big, ···· unknown) and one sentence: what the job says about the Voynich text, now."""
     v = r.verdict
+    piece = PIECE.match(r.name)
+    if piece:
+        return piece_hope(r, piece["part"], piece["phase"], piece["seed"])
     if r.name.startswith("sito_"):
         meaning = r.sieve_meaning or "síto šifruje a měří; verdikt až ze žebříčku (zisk nad nulou, slova knihy)"
         return balls(None), meaning
@@ -704,6 +707,21 @@ def hope(r: Row) -> tuple[str, str]:
     if r.best is not None:
         return balls(None), control + f"zatím nic: počítá klíče po stavech, nejlepší {r.best:.2f}" + (f", cíl ≤ {r.goal:.2f}" if r.goal is not None else "")
     return balls(None), control + "zatím nic k posouzení"
+
+
+def piece_hope(r: Row, part: str, phase: str, seed: str | None) -> tuple[str, str]:
+    """One piece of a run (one phase, one seed) has no verdict of its own; the balls say how close its best bits are
+    to the control's goal (floor + 0.25) on the way from a random key, and the text names the piece and its bits.
+    A manuscript piece says only its bits: its verdict needs the null pieces, assembled in the pieces section."""
+    label = {"single": "jeden klíč", "states": "klíče po stavech"}.get(phase, "nula " + phase[4:])
+    who = f"{'kontrola' if part == 'kontrola' else 'rukopis'}, {label}" + (f", seed {seed}" if seed is not None else "")
+    if r.best is None or r.order != 0:
+        return balls(None), f"{who}: bity ještě nehlásí" if r.order == 0 else f"{who}: hotovo, verdikt v oddílu po kusech"
+    if part == "kontrola" and r.goal is not None and r.start_bits is not None and r.start_bits > r.goal:
+        reached = (r.start_bits - r.best) / (r.start_bits - r.goal)
+        level = 4 if r.best <= r.goal else max(0, min(3, int(4 * reached)))
+        return balls(level), f"{who}: nejlepší {r.best:.2f} bitu, cíl ≤ {r.goal:.2f}" + (" (dosažen)" if level == 4 else "")
+    return balls(None), f"{who}: nejlepší {r.best:.2f} bitu; verdikt až proti nule v oddílu po kusech"
 
 
 def balls(level: int | None) -> str:

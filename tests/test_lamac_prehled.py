@@ -457,3 +457,15 @@ def test_sieve_status_head_with_a_tag_parses():
     row = Row("sito_0of600_ofr_c23_v2")
     prehled.read_progress(row, "sito_0of600_ofr_c23_v2 @rpi5  sito 3/1052 k1 below above first2  0%  0.25 tahů/s  zbývá 70 min  běží 0 min  16:49:33\n")
     assert (row.phase_k, row.phase_n) == (3, 1052) and prehled.current_program(row) == "k1 below above first2"
+
+
+def test_piece_hope_measures_the_control_against_its_goal():
+    row = Row("teorie_o2_v1_page_s6_ofr_kontrola-states_s2", order=0, best=3.4, goal=3.28, start_bits=5.34)
+    marks, text = prehled.hope(row)
+    assert marks == "●●●○" and text.startswith("kontrola, klíče po stavech, seed 2: nejlepší 3.40 bitu, cíl ≤ 3.28")
+    row.best = 3.2
+    assert prehled.hope(row)[0] == "●●●●"
+    manuscript = Row("teorie_o2_v1_page_s6_ofr_rukopis-null1_s0", order=0, best=3.9, goal=3.28, start_bits=5.3)
+    marks, text = prehled.hope(manuscript)
+    assert marks == "····" and text.startswith("rukopis, nula 1, seed 0: nejlepší 3.90 bitu")
+    assert prehled.hope(Row("teorie_o2_v1_page_s6_ofr_rukopis-single_s3", order=0))[1].endswith("bity ještě nehlásí")
