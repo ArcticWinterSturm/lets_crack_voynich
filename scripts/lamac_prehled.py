@@ -58,6 +58,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 HOST = re.compile(r"@(\S+)")
 PROGRESS = re.compile(r"@\S+  (\S+) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,.]+) tahů/s  zbývá (\?|\d+)(?: min)?  běží (\d+) min  (\d\d:\d\d):\d\d")
 PROGRAMS_TOTAL = 111859
+SIEVE_PROGRAMS = {"v1": PROGRAMS_TOTAL, "v2": 631256}
+SIEVE_LIST_WORDS = {"v2": "opisy 1 až 3 znaků, slepení"}
+SIEVE_NAME = re.compile(r"sito_(plant_)?(\d+)of(\d+)_([a-z]+)_c([\d-]+)(?:_([a-z0-9]+))?$")
 PLAIN = re.compile(r"čistý text ([\d.]+) na znak")
 CELLS = re.compile(r"zasazených políček správně (\d+)%|zasazená otočení trefena v (\d+) z (\d+)")
 LEXICON = re.compile(r"slovník ([\d.]+)")
@@ -130,11 +133,11 @@ def is_shard(name: str) -> bool:
 
 
 def shard_label(name: str) -> str:
-    """`síto řezy 2/3 + 1/2, střípek 37/120` or `hrubá síla latina, střípek 3/4 (v2)`."""
-    m = re.match(r"sito_(plant_)?(\d+)of(\d+)_[a-z]+_c([\d-]+)", name)
+    """`síto 2/3+1/2, střípek 37/120`, `síto 2/3, střípek 1/600 (v2)` or `hrubá síla latina, střípek 3/4 (v2)`."""
+    m = SIEVE_NAME.match(name)
     if m:
-        cuts = m.group(4).replace("-", "+").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
-        return f"síto {cuts}, {'zasazená šifra, ' if m.group(1) else ''}střípek {int(m.group(2)) + 1}/{m.group(3)}"
+        cuts = m.group(5).replace("-", "+").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
+        return f"síto {cuts}, {'zasazená šifra, ' if m.group(1) else ''}střípek {int(m.group(2)) + 1}/{m.group(3)}" + (f" ({m.group(6)})" if m.group(6) else "")
     m = re.match(r"hruba_(\d+)of(\d+)_([a-z]+)(?:_(\w+))?$", name)
     if m:
         return f"hrubá síla {LANGUAGE_NAMES.get(m.group(3), m.group(3))}, střípek {int(m.group(1)) + 1}/{m.group(2)}" + (f" ({m.group(4)})" if m.group(4) else "")
@@ -629,20 +632,24 @@ def sieve_lines(rows: list[Row], width: int, top: int = 0) -> list[str]:
     """Per cut: the bar over all programs, how many are sieved, measured and without a null, where the shards
     run; then how many programs beat their null, the best by gain and by book words, and the top programs in
     words. A program whose null failed (null_failed) is counted and never ranked."""
-    by_cuts: dict[str, list[Row]] = {}
+    by_cuts: dict[tuple[str, str], list[Row]] = {}
     for r in rows:
-        m = re.search(r"_c([\d-]+)$", r.name)
-        by_cuts.setdefault(m.group(1) if m else "?", []).append(r)
+        m = SIEVE_NAME.match(r.name)
+        by_cuts.setdefault((m.group(6) or "v1", m.group(5)) if m else ("v1", "?"), []).append(r)
     lines = []
-    for cuts, rs in sorted(by_cuts.items()):
+    for (programs_list, cuts), rs in sorted(by_cuts.items()):
         records = [rec for r in rs for rec in r.records]
         measured = [rec for rec in records if "inside" in rec and not degenerate(rec)]
         ranked = [rec for rec in measured if not null_failed(rec)]
-        progress = len(records) / (PROGRAMS_TOTAL or 1)
+        total = SIEVE_PROGRAMS.get(programs_list, PROGRAMS_TOTAL)
+        progress = len(records) / total
         label = cuts.replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
+        if programs_list != "v1":
+            words = SIEVE_LIST_WORDS.get(programs_list)
+            label += f" (seznam {programs_list}" + (f": {words})" if words else ")")
         running_hosts = Counter(r.host for r in rs if r.order == 0)
         where = " · běží " + ", ".join(f"{h} {n}" for h, n in sorted(running_hosts.items())) if running_hosts else " · neběží"
-        lines.append(f"   řezy {label:<11} {bar(100 * progress, 20)} {100 * progress:3.0f} %  programů {len(records):,} z {PROGRAMS_TOTAL:,} · zdegenerovaných {sum(1 for rec in records if degenerate(rec)):,} · s mírami {len(measured):,} · nula selhala u {len(measured) - len(ranked):,}".replace(",", " ") + where)
+        lines.append(f"   řezy {label:<11} " + f"{bar(100 * progress, 20)} {100 * progress:3.0f} %  programů {len(records):,} z {total:,} · zdegenerovaných {sum(1 for rec in records if degenerate(rec)):,} · s mírami {len(measured):,} · nula selhala u {len(measured) - len(ranked):,}".replace(",", " ") + where)
         if not ranked:
             lines.append("      zatím nic s platnou nulou")
             continue
@@ -908,10 +915,10 @@ def human_name(name: str) -> str:
     m = re.match(r"hruba_(\d+)of(\d+)_", name)
     if m:
         return f"hrubá síla přes programy kola, střípek {int(m.group(1)) + 1}/{m.group(2)}" + tail
-    m = re.match(r"sito_(\d+)of(\d+)_[a-z]+_c([\d-]+)", name)
-    if m:
-        cuts = m.group(3).replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
-        return f"síto programů kola (šifruj a změř), řezy {cuts}, střípek {int(m.group(1)) + 1}/{m.group(2)}" + tail
+    m = SIEVE_NAME.match(name)
+    if m and not m.group(1):
+        cuts = m.group(5).replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
+        return f"síto programů kola (šifruj a změř), řezy {cuts}, střípek {int(m.group(2)) + 1}/{m.group(3)}" + (f", seznam {m.group(6)}" if m.group(6) else "") + tail
     m = re.match(r"kolo_(shift|facing)_step(x|\d+)(_row12s)?(?:_(line|page|pageline))?_", name)
     if m:
         mode = "otočení" if m.group(1) == "shift" else "proti sobě"
@@ -1151,7 +1158,8 @@ def shard_progress_from_checkpoint(row: Row) -> None:
     m = re.match(r"(?:sito|hruba)_(\d+)of(\d+)_", row.name)
     if not m or not row.records:
         return
-    expected = PROGRAMS_TOTAL // int(m.group(2))
+    sieve = SIEVE_NAME.match(row.name)
+    expected = (SIEVE_PROGRAMS.get(sieve.group(6) or "v1", PROGRAMS_TOTAL) if sieve else PROGRAMS_TOTAL) // int(m.group(2))
     done = len(row.records)
     seconds = [r.get("seconds", 0) for r in row.records if "seconds" in r]
     row.pct = min(100.0, 100.0 * done / max(1, expected))

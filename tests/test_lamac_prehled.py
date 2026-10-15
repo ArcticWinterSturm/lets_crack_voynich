@@ -427,3 +427,33 @@ def test_checkpoints_due_come_one_by_one_and_many_in_one_read(tmp_path, monkeypa
     many = Store([f"hruba_{i}of8_latin" for i in range(8)])
     states = prehled.remote_checkpoints(many, {"hruba_7of8_latin"}, {})
     assert many.asked == ["all"] and len(states) == 7
+
+
+def test_sieve_lists_have_their_own_totals_labels_and_blocks():
+    assert prehled.shard_label("sito_0of600_ofr_c23_v2") == "síto 2/3, střípek 1/600 (v2)"
+    assert prehled.shard_label("sito_plant_0of1800_ofr_c23-34_v2") == "síto 2/3+3/4, zasazená šifra, střípek 1/1800 (v2)"
+    assert prehled.human_name("sito_5of600_ofr_c23-12_v2") == "síto programů kola (šifruj a změř), řezy 2/3 + 1/2, střípek 6/600, seznam v2, stará francouzština"
+    assert prehled.is_job_name("sito_5of600_ofr_c23-12_v2")
+    record = {"program": "k1 below sign", "out": "kinds", "endings_ratio": 3.0, "frames_ratio": 3.0}
+    rows = [Row("sito_0of120_ofr_c23", host="vps", order=2, records=[record] * 1119), Row("sito_0of600_ofr_c23_v2", host="rpi5", order=0, records=[record] * 6313)]
+    lines = prehled.sieve_lines(rows, 300)
+    v1 = next(line for line in lines if line.startswith("   řezy 2/3 ") and "seznam" not in line)
+    v2 = next(line for line in lines if "seznam v2" in line)
+    assert "programů 1 119 z 111 859" in v1 and "neběží" in v1
+    assert "řezy 2/3 (seznam v2: opisy 1 až 3 znaků, slepení)" in v2 and "programů 6 313 z 631 256" in v2 and "běží rpi5 1" in v2
+    assert lines.index(v1) < lines.index(v2)
+
+
+def test_sieve_shard_without_status_counts_against_its_own_list():
+    v1 = Row("sito_0of120_ofr_c23", records=[{"seconds": 4.0}] * 466)
+    v2 = Row("sito_0of600_ofr_c23_v2", records=[{"seconds": 4.0}] * 526)
+    prehled.shard_progress_from_checkpoint(v1)
+    prehled.shard_progress_from_checkpoint(v2)
+    assert v1.phase_text == "programů 466/932" and v2.phase_text == "programů 526/1 052"
+    assert round(v2.pct) == 50
+
+
+def test_sieve_status_head_with_a_tag_parses():
+    row = Row("sito_0of600_ofr_c23_v2")
+    prehled.read_progress(row, "sito_0of600_ofr_c23_v2 @rpi5  sito 3/1052 k1 below above first2  0%  0.25 tahů/s  zbývá 70 min  běží 0 min  16:49:33\n")
+    assert (row.phase_k, row.phase_n) == (3, 1052) and prehled.current_program(row) == "k1 below above first2"

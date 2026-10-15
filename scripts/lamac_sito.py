@@ -34,18 +34,31 @@ Plant    `--plant "k2 below proj_below" --programs sample.jsonl`: the integratio
          text we encipher ourselves with that program, and the sieve over the sample (plus the program) must put
          it first; the last line says FOUND / close / MISSED with its rank.
 
+Programs `--programs <path or name>`, resolved in this order: the path as given when it exists here; a file of
+         that name beside VOYNICH_PROGRAMS; data/<name>; else, with a store, voynich/programs/<name>.gz from the kv
+         store, gunzipped, checked against the sha256 of voynich/programs/<stem>.meta when there is one, and kept
+         as data/<name> for the next shard. Without --programs: VOYNICH_PROGRAMS, else
+         data/wheel_programs_list.jsonl. A job line names the list by its file name, never by one machine's path.
+Lists    `--tag v2` marks a run over another list (the second: emits first2/first3/last2/last3 and the `or`
+         join, 631 256 programs): the job is sito_<k>of<n>_<lang>_c<cuts>_<tag> and every record carries
+         "list": "<tag>" ("v1" without a tag), so the overview and a rank keep the lists apart.
+
 Run from data/:
 PYTHONPATH=../scripts python ../scripts/lamac_sito.py --calibrate
 PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs $VOYNICH_PROGRAMS --shard 0 --shards 12 --lang ofr --cuts 23+12 --checkpoint checkpoints/sito_0of12_ofr_c23-12.json
+PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs wheel_programs_list_v2.jsonl --tag v2 --shard 0 --shards 600 --lang ofr --cuts 23 --checkpoint checkpoints/sito_0of600_ofr_c23_v2.json
 """
 
 from __future__ import annotations
 
+import io
 import os
 import sys
+import gzip
 import json
 import time
 import random
+import hashlib
 import argparse
 from pathlib import Path
 from collections import Counter
@@ -63,6 +76,9 @@ STACK = "careful"
 RECORD_VERSION = 2
 PLANT = ""
 CUTS = {"23": ((2, 3),), "23+12": ((2, 3), (1, 2)), "23+34": ((2, 3), (3, 4))}
+DATA = Path(__file__).resolve().parent.parent / "data"
+DEFAULT_PROGRAMS = "wheel_programs_list.jsonl"
+STORE_PROGRAMS = "voynich/programs"
 
 
 def main() -> None:
@@ -110,6 +126,7 @@ def main() -> None:
         t = time.time()
         line = sieve(wheel, prog, cuts, plain, book, bounds, known, args, rng)
         line["program"] = name
+        line["list"] = args.tag or "v1"
         line["seconds"] = round(time.time() - t, 1)
         records.append(line)
         run_done += 1
@@ -126,7 +143,7 @@ def main() -> None:
 
 def parse_program(code: str) -> wp.Program:
     """The inverse of str(Program): `k2 below proj_below + facing prev whole`."""
-    join = "cat" if " + " in code else ("first" if " | " in code else "cat")
+    join = "or" if " | " in code else "cat"
     branches = code.split(" + " if " + " in code else " | ")
     head = branches[0].split()
     start, path1, emit1 = int(head[0][1:]), tuple(t for t in head[1:-1] if t != "·"), head[-1]
@@ -190,15 +207,55 @@ def current_records(records: list[dict]) -> list[dict]:
 
 
 def programs_file(given: str | None) -> Path:
-    """The list of programs on this machine: the path given when it exists here, else VOYNICH_PROGRAMS, else
-    wheel_programs_list.jsonl in data/ (a job line must not carry one machine's path)."""
+    """
+    The list of programs on this machine (a job line must not carry one machine's path): the path given when it
+    exists here, else a file of that name beside VOYNICH_PROGRAMS, else data/<name>, else downloaded from the
+    store into data/<name>. Without a name: VOYNICH_PROGRAMS itself, else data/wheel_programs_list.jsonl.
+    """
+    name = Path(given).name if given else DEFAULT_PROGRAMS
     candidates = [Path(given)] if given else []
-    candidates += [Path(os.environ["VOYNICH_PROGRAMS"])] if os.environ.get("VOYNICH_PROGRAMS") else []
-    candidates.append(Path("wheel_programs_list.jsonl"))
+    if os.environ.get("VOYNICH_PROGRAMS"):
+        beside = Path(os.environ["VOYNICH_PROGRAMS"])
+        candidates.append(beside.with_name(name) if given else beside)
+    candidates.append(DATA / name)
     for path in candidates:
         if path.exists():
             return path
-    raise FileNotFoundError(f"no list of programs here: tried {', '.join(str(c) for c in candidates)}")
+
+    api = lamac.remote_store()
+    if api is None:
+        raise FileNotFoundError(f"no list of programs here and no store: tried {', '.join(str(c) for c in candidates)}")
+    return download_programs(api, name)
+
+
+def download_programs(api, name: str) -> Path:
+    """
+    voynich/programs/<name>.gz from the kv store, gunzipped into data/<name> through a temporary file, checked
+    against the sha256 in voynich/programs/<stem>.meta when the store has one.
+
+    Raises:
+        FileNotFoundError: When the store has no such list.
+        ValueError: When the gunzipped list does not match the sha256 of its meta.
+    """
+    packed = api.kv_get_bytes(f"{STORE_PROGRAMS}/{name}.gz")
+    if packed is None:
+        raise FileNotFoundError(f"no list of programs {name} here nor in the store ({STORE_PROGRAMS}/{name}.gz)")
+
+    meta = api.kv_get(f"{STORE_PROGRAMS}/{Path(name).stem}.meta")
+    target = DATA / name
+    tmp = target.with_name(f"{name}.{os.getpid()}.tmp")
+    digest = hashlib.sha256()
+    with gzip.open(io.BytesIO(packed)) as source, tmp.open("wb") as out:
+        while chunk := source.read(1 << 20):
+            digest.update(chunk)
+            out.write(chunk)
+    if meta and meta.get("sha256") and digest.hexdigest() != meta["sha256"]:
+        tmp.unlink()
+        raise ValueError(f"{name} from the store: sha256 {digest.hexdigest()} is not the meta's {meta['sha256']}")
+
+    tmp.replace(target)
+    print(f"   seznam programů {name} stažen ze store do {target} ({target.stat().st_size:,} B)".replace(",", " "), flush=True)
+    return target
 
 
 def read_programs(path: Path, shard: int, shards: int) -> list[wp.Program]:
@@ -426,7 +483,8 @@ def save(path: Path, records: list[dict], finished: bool, started_at: str) -> No
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--lang", default="ofr")
-    p.add_argument("--programs", default=None, help="jsonl of programs; when missing here, VOYNICH_PROGRAMS or wheel_programs_list.jsonl in data/; `smoke` = one known program")
+    p.add_argument("--programs", default=None, help="jsonl of programs, a path or a file name (beside VOYNICH_PROGRAMS, in data/, else downloaded from the store); left out: VOYNICH_PROGRAMS or data/wheel_programs_list.jsonl; `smoke` = one known program")
+    p.add_argument("--tag", default=None, help="the list a tagged run goes over (v2): the job's name ends in _<tag>, every record carries it as `list`")
     p.add_argument("--shard", type=int, default=0)
     p.add_argument("--shards", type=int, default=1)
     p.add_argument("--cuts", choices=list(CUTS), default="23")

@@ -1,4 +1,8 @@
+import gzip
 import random
+import hashlib
+
+import pytest
 
 import lamac_sito as sito
 import wheel_programs as wp
@@ -55,3 +59,67 @@ def test_plant_verdict_ranks_by_book_words_over_the_null_first():
     noise = [{"program": f"p{i}", "inside": 17, "measures": 36, "null_inside": 10, "gain": 7, "known_share": 0.0, "null_known_share": 0.0} for i in range(5)]
     assert sito.plant_verdict(noise + [plant], "k2 below proj_below").startswith("PLANT k2 below proj_below: FOUND, rank 1 of 6 judged (6 sieved)")
     assert sito.plant_verdict(noise, "k2 below proj_below") == "PLANT k2 below proj_below: not sieved"
+
+
+def test_parse_program_reads_the_or_join():
+    prog = sito.parse_program("k1 below above first2 | below above proj_below")
+    assert prog.join == "or" and prog.path2 == ("below", "above") and prog.emit2 == "proj_below"
+
+
+class ProgramsStore:
+    def __init__(self, data: bytes, sha: str | None):
+        self.packed = gzip.compress(data)
+        self.sha = sha
+        self.asked: list[str] = []
+
+    def kv_get_bytes(self, key: str) -> bytes | None:
+        self.asked.append(key)
+        return self.packed if key == "voynich/programs/list_v9.jsonl.gz" else None
+
+    def kv_get(self, key: str) -> object:
+        self.asked.append(key)
+        return {"sha256": self.sha} if self.sha and key == "voynich/programs/list_v9.meta" else None
+
+
+def test_programs_file_order_given_path_beside_env_data_then_store(tmp_path, monkeypatch):
+    data, tables = tmp_path / "data", tmp_path / "tables"
+    data.mkdir()
+    tables.mkdir()
+    monkeypatch.setattr(sito, "DATA", data)
+    monkeypatch.setenv("VOYNICH_PROGRAMS", str(tables / "wheel_programs_list.jsonl"))
+    plain = b'{"program": "k2 below proj_below", "start": 2, "path1": ["below"], "emit1": "proj_below", "path2": null, "emit2": null, "join": "cat"}\n'
+    store = ProgramsStore(plain, hashlib.sha256(plain).hexdigest())
+    monkeypatch.setattr(sito.lamac, "remote_store", lambda: store)
+
+    assert sito.programs_file("list_v9.jsonl") == data / "list_v9.jsonl"
+    assert (data / "list_v9.jsonl").read_bytes() == plain and not list(data.glob("*.tmp"))
+    assert store.asked == ["voynich/programs/list_v9.jsonl.gz", "voynich/programs/list_v9.meta"]
+
+    (tables / "list_v9.jsonl").write_bytes(plain)
+    assert sito.programs_file("list_v9.jsonl") == tables / "list_v9.jsonl"
+    assert sito.programs_file("/elsewhere/list_v9.jsonl") == tables / "list_v9.jsonl", "a path missing here falls back by its name"
+    given = tmp_path / "list_v9.jsonl"
+    given.write_bytes(plain)
+    assert sito.programs_file(str(given)) == given
+    assert len(store.asked) == 2, "the store is asked only when nothing is here"
+
+    (tables / "wheel_programs_list.jsonl").write_bytes(plain)
+    assert sito.programs_file(None) == tables / "wheel_programs_list.jsonl"
+    monkeypatch.delenv("VOYNICH_PROGRAMS")
+    (data / "wheel_programs_list.jsonl").write_bytes(plain)
+    assert sito.programs_file(None) == data / "wheel_programs_list.jsonl"
+    assert [str(p) for p in sito.read_programs(sito.programs_file("list_v9.jsonl"), 0, 1)] == ["k2 below proj_below"]
+
+
+def test_programs_from_the_store_are_checked_and_missing_ones_fail_loud(tmp_path, monkeypatch):
+    monkeypatch.setattr(sito, "DATA", tmp_path)
+    monkeypatch.delenv("VOYNICH_PROGRAMS", raising=False)
+    monkeypatch.setattr(sito.lamac, "remote_store", lambda: ProgramsStore(b"x\n", "0" * 64))
+    with pytest.raises(ValueError, match="sha256"):
+        sito.programs_file("list_v9.jsonl")
+    assert not list(tmp_path.iterdir()), "a list that fails its check leaves nothing behind"
+    with pytest.raises(FileNotFoundError, match="nor in the store"):
+        sito.programs_file("list_v8.jsonl")
+    monkeypatch.setattr(sito.lamac, "remote_store", lambda: None)
+    with pytest.raises(FileNotFoundError, match="no store"):
+        sito.programs_file("list_v9.jsonl")
