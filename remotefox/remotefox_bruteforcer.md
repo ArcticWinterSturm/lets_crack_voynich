@@ -16,7 +16,7 @@ Každý program zašifruje 3 000 slov staré francouzštiny ve třech podobách 
 
 Síto šifru najde: když místo rukopisu dostane náš text zašifrovaný programem `k2 below proj_below`, dá ten program na 1. místo ze 44 (27/36 proti nule 16). **Na rukopisu: ne.** Nejlepší program prvního seznamu dá 11/36 proti nule 2; programy, které opisují celé položky, dávají slova knihy (až o 32 bodů víc než nula), ale ne její statistiku (4 až 9 měr z 36).
 
-- První seznam: 111 859 různých tabulek. Změřeno 90 / 73 / 86 % programů (řez 2/3; 2/3 + 1/2; 2/3 + 3/4), zbytek (57 077 programů) se dopočítává a souhrn se pak přepíše. U zhruba čtvrtiny programů neprojde branou nula a ty jsou bez verdiktu.
+- První seznam: 111 859 různých tabulek, všechny tři řezy celé (každý program jednou). U zhruba čtvrtiny programů neprojde branou počtů jejich vlastní nula, ty zůstávají bez verdiktu. Nejlepší zisk +8 / +9 / +9 měr (10 až 11 z 36 proti nule 2); slova knihy nejvýš +26,1 / +32,3 / +28,4 bodu nad nulou, vždy u opisu celé položky nebo průmětu.
 - Druhý seznam: 631 256 programů (opisy 1 až 3 znaků, slepení „z kruhu 3, nebo z 1“), 3 × 600 střípků, běží.
 
 Čísla: [zápis I122](../docs/EXPERIMENTY.md#sito-programu-kola-sifruj-a-zmer-i122-bezi), `data/lamac_sito_summary_run.txt`, kalibrace `data/lamac_sito_plant_run.txt`.

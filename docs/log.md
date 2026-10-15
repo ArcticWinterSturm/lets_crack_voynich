@@ -123,3 +123,8 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - kontrola (kolo / nula / zisk, klíč zpět): v1_page ofr 3,01 / 3,40 / +0,39, 13 ze 17; v13_page ofr 3,03 / 3,48 / +0,46, 6 z 6 otočení; v13_pageline ofr 3,03 / 3,53 / +0,50, 248 z 248; v13_page latin 3,27 / 3,69 / +0,42, 6 z 6 → všechny prošly
 - rukopis (bez kola / kolo / nula / zisk, rozpětí nul): 3,19 / 3,35 / 3,35 / −0,01 (0,10); 3,23 / 3,25 / 3,28 / +0,02 (0,05); 3,28 / 3,30 / 3,35 / +0,05 (0,01); 3,36 / 3,42 / 3,43 / +0,01 (0,10)
 - → I123: tři ne, pageline nerozhodnuto; kolo všude čte hůř než jeden klíč bez kola
+
+### 15. 10. 19:25 · Síto programů kola, první seznam dopočítán (`lamac_sito.py`, `data/lamac_sito_summary_run.txt`; voynich-bf)
+- každý program jednou; s mírami 58 866 / 70 774 / 70 575, zdegenerovaných 52 993 / 41 032 / 41 284, nula bez verdiktu 27 013 / 25 093 / 25 014
+- nad nulou 9 499 z 31 853 / 14 511 z 45 681 / 14 026 z 45 561; nejlepší zisk +8 / +9 / +9 měr (10/36 proti 2; 11/36 proti 2; 11/36 proti 2)
+- slova knihy nejvýš +26,1 / +32,3 / +28,4 b.; → I122 ✖, druhý seznam běží

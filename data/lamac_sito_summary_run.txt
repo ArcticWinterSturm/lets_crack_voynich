@@ -1,10 +1,60 @@
-── síto programů kola ──  francouzštinu zašifruj programem kola a změř: koncovky a rámy proti rukopisu (víc než 2× = ven), 36 měr v rozpětí B, slova knihy; nula = zamíchané prstence; platí jen odstup od nuly
-   řezy 2/3         ████████████████████ 100 %  programů 111 859 z 111 859 · zdegenerovaných 52 948 · s mírami 58 911 · nula selhala u 28 504 · neběží
-      nad nulou 9146 z 30407 · nejlepší zisk +7 měr (7/36 proti 0): k3 above next proj_above + facing above proj_above
-      slova knihy nejvíc nad nulou +26.1 b. (28.2% proti 2.1%): k4 next facing whole   (nula bez slov knihy u 4040, ty se neřadí)
-   řezy 2/3 + 1/2   ████████████████████ 100 %  programů 111 859 z 111 859 · zdegenerovaných 41 041 · s mírami 70 772 · nula selhala u 27 120 · neběží
-      nad nulou 14181 z 43652 · nejlepší zisk +9 měr (11/36 proti 2): k2 below below whole + quarter opposite proj_below
-      slova knihy nejvíc nad nulou +32.3 b. (55.7% proti 23.4%): k3 above next proj_below   (nula bez slov knihy u 3451, ty se neřadí)
-   řezy 2/3 + 3/4   ████████████████████ 100 %  programů 111 859 z 111 859 · zdegenerovaných 41 313 · s mírami 70 546 · nula selhala u 25 779 · neběží
-      nad nulou 13763 z 44767 · nejlepší zisk +9 měr (11/36 proti 2): k3 below quarter proj_above + next next proj_below
-      slova knihy nejvíc nad nulou +28.4 b. (32.2% proti 3.8%): k4 above opposite half1 + above next half2   (nula bez slov knihy u 3169, ty se neřadí)
+── síto programů kola ──  francouzštinu zašifruj programem kola a změř: koncovky a rámy proti rukopisu (víc než 2× = ven), 36 měr v rozpětí B, slova k
+   řezy 2/3         ████████████████████ 100 %  programů 111 859 z 111 859 · zdegenerovaných 52 993 · s mírami 58 866 · nula selhala u 27 013 · neběží
+      nad nulou 9499 z 31853 · nejlepší zisk +8 měr (10/36 proti 2): k2 below below whole + below facing half2
+      slova knihy nejvíc nad nulou +26.1 b. (28.2% proti 2.1%): k4 next facing whole   (nula bez slov knihy u 4529, ty se neřadí)
+      nejlepších podle slov knihy nad nulou (●●●● ≥ 20 b., ●●●○ ≥ 10, ●●○○ ≥ 5, ●○○○ > 0):
+      ●●●●  slova knihy 28.2% (nula  2.1%, +26.1 b.) · měr  4/36 (nula  6) · rámy ×0.34 · krytí 100%   k4 next facing whole
+            = písmeno najdi na kruhu 4 → o položku dál → zrcadlově ve čtvrtině → opiš celou položku
+      ●●●●  slova knihy 29.2% (nula  7.7%, +21.5 b.) · měr  8/36 (nula  3) · rámy ×0.35 · krytí 53%   k2 below twin whole + above next half2
+            = písmeno najdi na kruhu 2 → dovnitř → na stejný text jiného kruhu → opiš celou položku a k tomu přidej: od téhož písmene → ven → o položk
+      ●●●●  slova knihy 25.0% (nula  5.0%, +20.0 b.) · měr  5/36 (nula  5) · rámy ×0.45 · krytí 72%   k3 above prev proj_below + next opposite half2
+            = písmeno najdi na kruhu 3 → ven → o položku zpět → opiš, co leží pod tím na vnitřním kruhu a k tomu přidej: od téhož písmene → o položku 
+      ●●●○  slova knihy 30.5% (nula 13.8%, +16.7 b.) · měr  4/36 (nula  6) · rámy ×0.28 · krytí 90%   k3 prev above proj_below
+            = písmeno najdi na kruhu 3 → o položku zpět → ven → opiš, co leží pod tím na vnitřním kruhu
+      ●●●○  slova knihy 16.4% (nula  1.1%, +15.3 b.) · měr  5/36 (nula  5) · rámy ×0.28 · krytí 98%   k4 quarter twin proj_below + next quarter whole
+            = písmeno najdi na kruhu 4 → o čtvrtinu dál → na stejný text jiného kruhu → opiš, co leží pod tím na vnitřním kruhu a k tomu přidej: od té
+
+   řezy 2/3 + 1/2   ████████████████████ 100 %  programů 111 859 z 111 859 · zdegenerovaných 41 032 · s mírami 70 774 · nula selhala u 25 093 · neběží
+      nad nulou 14511 z 45681 · nejlepší zisk +9 měr (11/36 proti 2): k2 below below whole + quarter opposite proj_below
+      slova knihy nejvíc nad nulou +32.3 b. (55.7% proti 23.4%): k3 above next proj_below   (nula bez slov knihy u 3943, ty se neřadí)
+      nejlepších podle slov knihy nad nulou (●●●● ≥ 20 b., ●●●○ ≥ 10, ●●○○ ≥ 5, ●○○○ > 0):
+      ●●●●  slova knihy 55.7% (nula 23.4%, +32.3 b.) · měr  9/36 (nula  4) · rámy ×0.47 · krytí 78%   k3 above next proj_below
+            = písmeno najdi na kruhu 3 → ven → o položku dál → opiš, co leží pod tím na vnitřním kruhu
+      ●●●●  slova knihy 52.6% (nula 22.8%, +29.8 b.) · měr  8/36 (nula  9) · rámy ×0.32 · krytí 76%   k3 above prev proj_below
+            = písmeno najdi na kruhu 3 → ven → o položku zpět → opiš, co leží pod tím na vnitřním kruhu
+      ●●●●  slova knihy 25.7% (nula  1.3%, +24.4 b.) · měr  3/36 (nula  6) · rámy ×0.34 · krytí 100%   k4 quarter whole
+            = písmeno najdi na kruhu 4 → o čtvrtinu dál → opiš celou položku
+      ●●●●  slova knihy 21.9% (nula  0.1%, +21.8 b.) · měr  9/36 (nula  5) · rámy ×0.40 · krytí 76%   k3 · whole + above next proj_below
+            = písmeno najdi na kruhu 3 → opiš celou položku a k tomu přidej: od téhož písmene → ven → o položku dál → opiš, co leží pod tím na vnitřní
+      ●●●●  slova knihy 35.3% (nula 14.3%, +21.0 b.) · měr  3/36 (nula  4) · rámy ×0.47 · krytí 83%   k4 quarter twin proj_below
+            = písmeno najdi na kruhu 4 → o čtvrtinu dál → na stejný text jiného kruhu → opiš, co leží pod tím na vnitřním kruhu
+
+   řezy 2/3 + 3/4   ████████████████████ 100 %  programů 111 859 z 111 859 · zdegenerovaných 41 284 · s mírami 70 575 · nula selhala u 25 014 · běží r
+      nad nulou 14026 z 45561 · nejlepší zisk +9 měr (11/36 proti 2): k3 below quarter proj_above + next next proj_below
+      slova knihy nejvíc nad nulou +28.4 b. (32.2% proti 3.8%): k4 above opposite half1 + above next half2   (nula bez slov knihy u 3414, ty se neřadí
+      nejlepších podle slov knihy nad nulou (●●●● ≥ 20 b., ●●●○ ≥ 10, ●●○○ ≥ 5, ●○○○ > 0):
+      ●●●●  slova knihy 32.2% (nula  3.8%, +28.4 b.) · měr  8/36 (nula  7) · rámy ×0.32 · krytí 65%   k4 above opposite half1 + above next half2
+            = písmeno najdi na kruhu 4 → ven → naproti → opiš první půlku a k tomu přidej: od téhož písmene → ven → o položku dál → opiš druhou půlku
+      ●●●●  slova knihy 25.7% (nula  0.1%, +25.6 b.) · měr  1/36 (nula  2) · rámy ×0.24 · krytí 55%   k4 above next sign + twin next whole
+            = písmeno najdi na kruhu 4 → ven → o položku dál → opiš značku a k tomu přidej: od téhož písmene → na stejný text jiného kruhu → o položku
+      ●●●○  slova knihy 20.6% (nula  0.8%, +19.8 b.) · měr  3/36 (nula  6) · rámy ×0.33 · krytí 66%   k2 below quarter sign + above facing whole
+            = písmeno najdi na kruhu 2 → dovnitř → o čtvrtinu dál → opiš značku a k tomu přidej: od téhož písmene → ven → zrcadlově ve čtvrtině → opiš
+      ●●●○  slova knihy 31.9% (nula 12.8%, +19.1 b.) · měr  6/36 (nula  7) · rámy ×0.36 · krytí 56%   k2 below prev sign + opposite below half2
+            = písmeno najdi na kruhu 2 → dovnitř → o položku zpět → opiš značku a k tomu přidej: od téhož písmene → naproti → dovnitř → opiš druhou pů
+      ●●●○  slova knihy 21.4% (nula  3.9%, +17.5 b.) · měr  5/36 (nula  6) · rámy ×0.53 · krytí 100%   k1 prev whole
+            = písmeno najdi na kruhu 1 → o položku zpět → opiš celou položku
+
+   řezy 2/3 (seznam v2: opisy 1 až 3 znaků, slepení) █░░░░░░░░░░░░░░░░░░░   6 %  programů 38 216 z 631 256 · zdegenerovaných 15 674 · s mírami 22 542 
+      nad nulou 4458 z 12755 · nejlepší zisk +8 měr (11/36 proti 3): k2 below quarter half1 + next below whole
+      slova knihy nejvíc nad nulou +29.4 b. (38.3% proti 8.9%): k2 below above proj_above | facing twin proj_below   (nula bez slov knihy u 421, ty se
+      nejlepších podle slov knihy nad nulou (●●●● ≥ 20 b., ●●●○ ≥ 10, ●●○○ ≥ 5, ●○○○ > 0):
+      ●●●●  slova knihy 38.3% (nula  8.9%, +29.4 b.) · měr  7/36 (nula  4) · rámy ×0.42 · krytí 90%   k2 below above proj_above | facing twin proj_bel
+            = písmeno najdi na kruhu 2 → dovnitř → ven → opiš, co leží nad tím na vnějším kruhu, a když tam nic není: od téhož písmene → zrcadlově ve 
+      ●●●●  slova knihy 31.3% (nula  5.1%, +26.2 b.) · měr  4/36 (nula  5) · rámy ×0.35 · krytí 100%   k4 quarter twin whole | prev above first3
+            = písmeno najdi na kruhu 4 → o čtvrtinu dál → na stejný text jiného kruhu → opiš celou položku, a když tam nic není: od téhož písmene → o 
+      ●●●●  slova knihy 46.4% (nula 21.0%, +25.4 b.) · měr 10/36 (nula  8) · rámy ×0.30 · krytí 79%   k2 below below last3 | below twin whole
+            = písmeno najdi na kruhu 2 → dovnitř → dovnitř → opiš poslední 3 glyfy, a když tam nic není: od téhož písmene → dovnitř → na stejný text j
+      ●●●●  slova knihy 51.3% (nula 27.1%, +24.2 b.) · měr 12/36 (nula  8) · rámy ×0.32 · krytí 74%   k2 below below last3 | facing below sign
+            = písmeno najdi na kruhu 2 → dovnitř → dovnitř → opiš poslední 3 glyfy, a když tam nic není: od téhož písmene → zrcadlově ve čtvrtině → do
+      ●●●●  slova knihy 25.6% (nula  1.7%, +23.9 b.) · měr  4/36 (nula  4) · rámy ×0.46 · krytí 100%   k4 twin proj_below | above quarter sign
+            = písmeno najdi na kruhu 4 → na stejný text jiného kruhu → opiš, co leží pod tím na vnitřním kruhu, a když tam nic není: od téhož písmene 
