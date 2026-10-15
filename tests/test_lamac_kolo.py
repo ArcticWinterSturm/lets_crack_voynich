@@ -169,3 +169,24 @@ def test_free_drops_stop_at_a_quarter_of_the_output_signs_that_occur(items, lang
     assert len(set(key)) > len(signs)
     dropped = sum(1 for z in signs if not key[z])
     assert 0 < dropped <= max(1, len(signs) // 4)
+
+
+def test_swap_exchanges_two_entries_and_keeps_cap_and_quarter():
+    key = {"a": "e", "b": "e", "c": "s", "d": "", "e": "t", "qo": "ou"}
+    signs = set(key)
+    changes = kolo.swapped(key, "c", "d", big={"qo"})
+    assert changes == {"c": "", "d": "s"}
+    after = key | changes
+    assert sum(1 for z in key if key[z] != after[z]) == 2
+    assert sorted(after.values()) == sorted(key.values())
+    assert all(lamac.allowed(after[z], z, after, signs) for z in signs)
+    assert kolo.swapped(key, "a", "b", big=set()) is None
+    assert kolo.swapped(key, "c", "c", big=set()) is None
+    assert kolo.swapped(key, "c", "qo", big={"qo"}) is None
+    assert kolo.swapped(key, "qo", "e", big={"qo", "e"}) == {"qo": "t", "e": "ou"}
+
+
+def test_frequency_key_gives_the_commonest_sign_the_commonest_letter():
+    by_out = {"x": {0, 1, 2}, "y": {3}, "z": {4, 5}, "w": set()}
+    key = kolo.frequency_key({"x": "a", "y": "b", "z": "c", "w": "d"}, by_out, ["e", "s"])
+    assert key == {"x": "e", "z": "s", "y": "e", "w": "d"}

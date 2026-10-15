@@ -57,6 +57,7 @@ CLICK = 360 / 68
 TURNS = 17
 QUARTER_OF_CLASS = {"E": 0, "EA": 1, "A": 2, "N": 3}
 ROW_PLACES = 17
+SWAP_SHARE = 1 / 3
 LINE_STEPS: list[int] | None = None
 
 
@@ -393,6 +394,7 @@ class WheelJob(lamac.Job):
             key = lamac.starting_key(all_out, sc.letters, rng, self.args.cap)
             start, best_bits, best = 0, math.inf, None
             sc.set_turns(turns, step)
+            key = frequency_key(key, sc.by_out, sc.letters)
             sc.set_key(key)
             start_bits = sc.score()
         cur = sc.score()
@@ -518,22 +520,28 @@ class WheelJob(lamac.Job):
                     sc.total_bits = bits
                     cur = sc.score()
             else:
-                z = rng.choice(all_out)
-                new = self.proposal(key[z], z in big, sc, rng, key, all_out)
-                if new is None or not lamac.allowed(new, z, key, lamac.occurring(sc.by_out), self.args.cap):
-                    continue
-                positions = sorted(sc.by_out.get(z, ()))
-                if not positions:
-                    continue
-                old = key[z]
-                key[z] = new
+                occurring = lamac.occurring(sc.by_out)
+                z = rng.choice(sorted(occurring))
+                if rng.random() < SWAP_SHARE:
+                    changes = swapped(key, z, rng.choice(sorted(occurring)), big)
+                    if changes is None:
+                        continue
+                else:
+                    new = self.proposal(key[z], z in big, sc, rng, key, all_out)
+                    if new is None or not lamac.allowed(new, z, key, occurring, self.args.cap):
+                        continue
+                    changes = {z: new}
+                positions = sorted(set().union(*(sc.by_out[y] for y in changes)))
+                old = {y: key[y] for y in changes}
+                key.update(changes)
                 new_outs = [sc.render(key, i) for i in positions]
-                d, undo, bits = sc.try_positions(positions, new_outs, sc.cell_cost(new) - sc.cell_cost(old))
+                cell_delta = sum(sc.cell_cost(v) - sc.cell_cost(old[y]) for y, v in changes.items())
+                d, undo, bits = sc.try_positions(positions, new_outs, cell_delta)
                 if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
                     sc.total_bits = bits
                     cur = sc.score()
                 else:
-                    key[z] = old
+                    key.update(old)
                     sc.undo_positions(undo)
             if cur < best_bits - 0.001:
                 best_bits, best = cur, (list(turns), dict(key), step)
@@ -568,6 +576,28 @@ class WheelJob(lamac.Job):
         self.final_status(label, floor)
         sys.stdout.flush()
         return bw, m - bw, turns
+
+
+def frequency_key(key: dict, by_out: dict, letters: list[str]) -> dict:
+    """
+    The starting key with the output signs that occur given letters by rank: the commonest sign the commonest
+    letter of the language, the next the next; past the last letter the letters go round again. Entries without an
+    occurrence keep their strings.
+    """
+    ranked = sorted(lamac.occurring(by_out), key=lambda z: (-len(by_out[z]), z))
+    return key | {z: letters[i % len(letters)] for i, z in enumerate(ranked)}
+
+
+def swapped(key: dict, z: str, other: str, big: set) -> dict | None:
+    """
+    The strings of two output signs exchanged, as the changes to the key; None when nothing would change or a
+    string of several letters would land on a sign that is not big. The strings stay the same multiset, so the cap
+    on a letter and the quarter of drops hold after the swap as they held before.
+    """
+    a, b = key[z], key[other]
+    if z == other or a == b or len(a) > (3 if other in big else 1) or len(b) > (3 if z in big else 1):
+        return None
+    return {z: b, other: a}
 
 
 def control_items(lang: Language, wheel: Wheel, n_states: int, classes: dict[int, int], rng: random.Random, step: int = -1, pages: list[list[int]] | None = None) -> tuple[list, float, float, dict[int, int], list[int], int]:
