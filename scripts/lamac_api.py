@@ -7,10 +7,14 @@ the file never enters the synced tree.
 Queue  `voynich_lamac`: one message = one job line (the arguments of the breaker, as in lamac_fronta/*.job);
        topic `hruba` for brute-force shards (only machines with the programs list ask for it), `cpu` otherwise.
        `voynich/priorita` in the store says in which order the runners ask the topics and which families are
-       slow (topic `pomalu`, taken last); `lamac_api.py priority sito cpu hruba_v2 hruba pomalu --slow teorie_`.
-       Messages have timeout 0: a taken job never comes back by itself; the runner that took it acks it when
-       the job is finished, puts it back when the job was killed (by hand, by the kernel), and any runner puts
-       back a job whose heartbeat in the store is gone (the machine died).
+       slow (topic `pomalu`, taken last) and which families no runner takes (`--skip`: such a message is parked
+       under the topic `skipped`, which no runner asks; changing the skip list moves the parked messages that no
+       longer match back to their topic); `lamac_api.py priority sito cpu hruba_v2 hruba pomalu --slow teorie_`.
+       Job messages have a visibility timeout of 48 hours (MESSAGE_TIMEOUT): the runner that took a job acks it
+       when the job is finished, puts it back when the job was killed (by hand, by the kernel), any runner puts
+       back a job whose heartbeat in the store is gone (the machine died), and a message whose in-flight record
+       got lost comes back by itself after 48 hours. So no job may run longer than that: the pieces are
+       hour-sized by design. Messages added before 15 Oct 2026 evening still carry timeout 0.
 Results `voynich_lamac_vysledky`: every finished job lands here (name, line, host, time, final status) and
        leaves its finished checkpoint in the store; `collect-results` copies that checkpoint into
        data/checkpoints/ here and logs the message into data/results_log.jsonl, and only then acks it (RemoteFox
@@ -24,19 +28,43 @@ Store  `voynich/inflight/<job>` = {"receipt", "host", "pid", "started"} while a 
        `voynich/heartbeat/<job>` = time, with a TTL, refreshed by the runner every round;
        `voynich/status/<job>` = {"host", "time", "text"}: the job's status file, TTL a day, so the overview
        reads it without a synced folder or ssh;
-       `voynich/machine/<host>` = {"time", "slots", "running", "available_mb"}, TTL two minutes: which machines
-       are alive right now, so the overview shows an idle machine and misses a dead one;
+       `voynich/machine/<host>` = {"time", "slots", "running", "available_mb", "all_cores", "state"}, TTL two
+       minutes: which machines are alive right now and whether they are "running" or "paused", so the overview
+       shows an idle machine and misses a dead one;
+       `voynich/log/<host>` = the last 200 lines of that runner's log as text, TTL a day, refreshed at most
+       once a minute (`lamac_api.py logs <host>`);
        `voynich/checkpoint/<job>` = the checkpoint gzipped, TTL 30 days, refreshed with every save: a machine
        that takes a job over starts from it, and what nobody touches for a month disappears by itself. The
        jobs write their status and their checkpoints HERE, not to local files (RemoteFox 14 Oct: the API is
        atomic, two processes never overwrite each other there, and the machines' disks are spared); a local
        checkpoint file is written only when a phase ends, and the run output stays local.
-Control `voynich/command/<host>` = {"id", "command", "job", "time"}: one pending order for that machine's runner,
-       which reads it every round and answers in `voynich/command_ack/<host>` (RemoteFox 14 Oct: "abys mohla
-       prostě poslat t14, že se má drainnout, restartovat a načíst novej kód"). Commands: `drain` (stop every
-       job cleanly, put the messages back, leave the pool), `restart` (the runner re-executes itself with the
-       same arguments, so it runs the code the synced tree holds now; its jobs go on and are adopted), `stop <job>`
-       (SIGTERM to that job: checkpoint saved, message back into the queue).
+Control the control plane is the only way to operate the pool; ssh is for debugging and for bootstrapping
+       (lamac_deploy.py). `voynich/command/<host>` = {"id", "command", "job" | "version", "time"}: one pending
+       order for that machine's runner, which reads it every round and answers in `voynich/command_ack/<host>`
+       (RemoteFox 14 Oct: "abys mohla prostě poslat t14, že se má drainnout, restartovat a načíst novej kód";
+       15 Oct: "systemd service zůstane běžet, akorát při stopu prostě nic nedělá"). `command all <order>`
+       writes the order for every host of lamac_api_setup.HOSTS. Orders:
+         pause          stop every job cleanly (SIGTERM: checkpoint saved, message back into the queue), then
+                        idle: beat, obey orders, take no job. The flag `voynich/paused/<host>` (no TTL) keeps
+                        it paused across a restart or a deploy.
+         resume         take jobs again.
+         restart        the runner re-executes itself with the same arguments and the code on its disk; its
+                        jobs go on and are adopted.
+         deploy <ver>   install the code bundle <ver> from the store and re-execute (below).
+         stop <job>     SIGTERM to that one job: checkpoint saved, message back, not taken there for an hour.
+         drain          stop every job cleanly and leave: the runner ends (maintenance; systemd restarts it
+                        only when told to).
+Code   `lamac_api.py deploy` packs scripts/*.py into a tar.gz with a manifest {"version", "sha256": {file:
+       hash}}, stores them as `voynich/code/<version>` and `voynich/code/<version>/manifest` (TTL 30 days),
+       sets `voynich/code/current` and sends `deploy <version>` to every host. The runner downloads both,
+       checks every file of the tarball against the manifest, builds `scripts.new` (the current tree without
+       its top-level .py files, plus the bundle's), checks it again, swaps it in (`scripts` -> `scripts.old`,
+       `scripts.new` -> `scripts`), checks the installed files a third time (a mismatch swaps the old tree
+       back), removes `scripts.old`, answers `deployed <version>` and re-executes; a failure answers
+       `deploy failed: <why>` and leaves the old tree as it was. A tree already equal to the manifest (the
+       Pi, where the bundle comes from) is not touched. Running jobs go on as children on the code they
+       started with, so a fix of a measurement needs `pause` -> `deploy` -> `resume`. An older version still
+       in the store is a rollback: `command all deploy <version>`.
 
 Run from anywhere; a quick check:
 python scripts/lamac_api.py stats
@@ -48,29 +76,38 @@ python scripts/lamac_api.py dlq-retry <receipt>
 python scripts/lamac_api.py results          (finished jobs waiting to be collected and written up)
 python scripts/lamac_api.py collect-results  (run from data/: their checkpoints into checkpoints/, then acked)
 python scripts/lamac_api.py result-done <receipt>
-python scripts/lamac_api.py priority [topics ...] [--slow prefixes ...]
-python scripts/lamac_api.py command t14 restart        (also: drain, stop <job>)
+python scripts/lamac_api.py priority [topics ...] [--slow prefixes ...] [--skip prefixes ...]
+python scripts/lamac_api.py command t14 restart        (also: pause, resume, drain, stop <job>, deploy <version>)
+python scripts/lamac_api.py command all pause
 python scripts/lamac_api.py commands                   (pending orders and the last answers)
+python scripts/lamac_api.py deploy [--only rpi5,vps]   (the code of this tree to every runner)
+python scripts/lamac_api.py logs vps [--lines 50]
 """
 
 from __future__ import annotations
 
+import io
 import os
 import sys
+import gzip
 import json
 import time
-import gzip
+import shlex
 import base64
 import socket
+import hashlib
+import tarfile
 import tomllib
 import argparse
 import threading
+import subprocess
 import http.client
 import urllib.error
 import urllib.parse
 from pathlib import Path
 from dataclasses import field
 from dataclasses import dataclass
+from lamac_api_setup import HOSTS
 
 QUEUE = "voynich_lamac"
 DLQ = "voynich_lamac_dlq"
@@ -83,7 +120,14 @@ MACHINE_TTL = 120
 STATUS_TTL = 86400
 CHECKPOINT_TTL = 30 * 86400
 COMMAND_TTL = 86400
-COMMANDS = ("drain", "restart", "stop")
+COMMANDS = ("pause", "resume", "restart", "deploy", "stop", "drain")
+ARGUMENT_OF = {"stop": "job", "deploy": "version"}
+MESSAGE_TIMEOUT = 48 * 3600
+SKIPPED_TOPIC = "skipped"
+CODE_TTL = 30 * 86400
+LOG_TTL = 86400
+DEPLOY_WAIT = 180
+SCRIPTS_DIR = Path(__file__).resolve().parent
 
 
 def main() -> None:
@@ -122,13 +166,28 @@ def main() -> None:
         for name, verdict in collect_results(api, Path("checkpoints")).items():
             print(f"{name}: {verdict}")
     elif args.command == "priority":
-        if args.topics:
-            api.set_priority(args.topics, args.slow)
+        if args.topics or args.slow is not None or args.skip is not None:
+            current = api.priority()
+            api.set_priority(args.topics or current["topics"], current["pomalu"] if args.slow is None else args.slow, current["skip"] if args.skip is None else args.skip)
+            released, parked = release_skipped(api, api.priority()["skip"])
+            print(f"parked messages: {released} moved back to their topic, {parked} stay under `{SKIPPED_TOPIC}`")
         pr = api.priority()
-        print("topic order: " + ", ".join(pr["topics"]) + (f"   slow (only when nothing else waits): {', '.join(pr['pomalu'])}" if pr.get("pomalu") else "   slow: none"))
+        print("topic order: " + ", ".join(pr["topics"]))
+        print("slow (only when nothing else waits): " + (", ".join(pr["pomalu"]) or "none"))
+        print("skipped (never taken): " + (", ".join(pr["skip"]) or "none"))
     elif args.command == "command":
-        order = api.send_command(args.host, args.order, args.job)
-        print(f"{args.host}: {describe_order(order)} sent ({order['id']}); the runner answers within a round, see `commands`")
+        hosts = HOSTS if args.host == "all" else (args.host,)
+        for host in hosts:
+            order = api.send_command(host, args.order, args.argument)
+            print(f"{host}: {describe_order(order)} sent ({order['id']}); the runner answers within a round, see `commands`")
+    elif args.command == "deploy":
+        deploy(api, args.only.split(",") if args.only else list(HOSTS))
+    elif args.command == "logs":
+        text = api.runner_log(args.host)
+        if text is None:
+            print(f"no log of {args.host} in the store (its runner has not written one for a day)")
+        else:
+            print("\n".join(text.splitlines()[-args.lines:]))
     elif args.command == "commands":
         pending, acks = api.commands(), api.command_acks()
         for host in sorted(set(pending) | set(acks)):
@@ -141,7 +200,95 @@ def main() -> None:
 
 
 def describe_order(order: dict) -> str:
-    return order.get("command", "?") + (f" {order['job']}" if order.get("job") else "")
+    argument = order.get(ARGUMENT_OF.get(order.get("command"), ""))
+    return order.get("command", "?") + (f" {argument}" if argument else "")
+
+
+def deploy(api: Api, hosts: list[str]) -> None:
+    """
+    The code of this tree into the store and the order `deploy <version>` to every host; then up to DEPLOY_WAIT
+    seconds for the answers of the hosts that beat, one line per host as it answers. A host that does not
+    beat keeps the order for a day and installs it when its runner comes back.
+    """
+    version = code_version(SCRIPTS_DIR)
+    tarball, manifest = build_bundle(SCRIPTS_DIR, version)
+    api.put_bundle(version, tarball, manifest)
+    print(f"{version}: {len(manifest['sha256'])} scripts, {len(tarball) // 1024} kB in the store", flush=True)
+
+    alive = api.machines()
+    orders = {host: api.send_command(host, "deploy", version) for host in hosts}
+    waiting = {host for host in hosts if host in alive}
+    for host in sorted(set(hosts) - waiting):
+        print(f"{host:15} not beating: the order waits a day for its runner", flush=True)
+
+    deadline = time.time() + DEPLOY_WAIT
+    while waiting and time.time() < deadline:
+        time.sleep(5)
+        acks = api.command_acks()
+        for host in sorted(waiting):
+            ack = acks.get(host)
+            if ack and ack.get("id") == orders[host]["id"]:
+                print(f"{host:15} {ack.get('text', '')}", flush=True)
+                waiting.discard(host)
+    for host in sorted(waiting):
+        print(f"{host:15} NO ANSWER within {DEPLOY_WAIT} s (the order stays pending, see `commands`)", flush=True)
+
+
+def code_version(scripts: Path) -> str:
+    """UTC time plus the git short hash, `+dirty` when scripts/ differs from that commit; the time alone outside git."""
+    stamp = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())
+    try:
+        commit = subprocess.run(["git", "-C", str(scripts), "rev-parse", "--short", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
+        dirty = subprocess.run(["git", "-C", str(scripts), "status", "--porcelain", "--", "."], capture_output=True, text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return stamp
+    return f"{stamp}-{commit}" + ("+dirty" if dirty else "")
+
+
+def build_bundle(scripts: Path, version: str) -> tuple[bytes, dict]:
+    """
+    A tar.gz of the top-level scripts/*.py (no sync-conflict copies) and its manifest {"version", "sha256":
+    {file: hash}}; every file is read once, so the hash is of the very bytes packed.
+    """
+    buffer = io.BytesIO()
+    hashes = {}
+    with tarfile.open(fileobj=buffer, mode="w:gz") as tar:
+        for path in code_files(scripts):
+            data = path.read_bytes()
+            hashes[path.name] = hashlib.sha256(data).hexdigest()
+            info = tarfile.TarInfo(path.name)
+            info.size = len(data)
+            info.mtime = int(path.stat().st_mtime)
+            info.mode = path.stat().st_mode & 0o777
+            tar.addfile(info, io.BytesIO(data))
+    return buffer.getvalue(), {"version": version, "sha256": hashes}
+
+
+def code_files(scripts: Path) -> list[Path]:
+    """The files a bundle carries: the top-level .py files, without Syncthing's conflict copies."""
+    return sorted(p for p in scripts.glob("*.py") if ".sync-conflict-" not in p.name)
+
+
+def release_skipped(api: Api, skip: list[str]) -> tuple[int, int]:
+    """
+    Every message parked under SKIPPED_TOPIC whose job no longer matches the skip list goes back to its topic
+    (topic_of its line: a message forced into `test` returns to its own topic); the rest stays parked.
+
+    Returns:
+        (moved back, still parked).
+    """
+    from lamac_queue import job_name
+
+    released = parked = 0
+    for receipt, line in api.take_all(SKIPPED_TOPIC):
+        if skip and job_name(shlex.split(line)).startswith(tuple(skip)):
+            api.put_back(receipt)
+            parked += 1
+            continue
+
+        api.requeue_as(receipt, line, topic_of(line))
+        released += 1
+    return released, parked
 
 
 def collect_results(api: Api, folder: Path) -> dict[str, str]:
@@ -305,7 +452,13 @@ class Api:
         return {"ceka": q["visible"], "bezi": q["in_flight"], "vysledky": self.call("GET", f"/queue/sqs/{RESULTS}/stats")["visible"], "dlq": self.call("GET", f"/queue/sqs/{DLQ}/stats")["visible"]}
 
     def add_jobs(self, lines: list[str], topic: str | None = None) -> list[str]:
-        messages = [{"content": line, "topic": (topic or topic_of(line)), "timeout": 0} for line in lines]
+        """
+        The job lines into the queue, each with the visibility timeout MESSAGE_TIMEOUT: a message whose
+        in-flight record got lost comes back by itself after 48 hours, so no job may run longer than that (the
+        pieces are hour-sized by design; the queue counts the timeout from the take, a heartbeat does not
+        extend it).
+        """
+        messages = [{"content": line, "topic": (topic or topic_of(line)), "timeout": MESSAGE_TIMEOUT} for line in lines]
         return self.call("POST", f"/queue/sqs/{QUEUE}/messages", messages)["receipts"]
 
     def take_job(self, topic: str) -> tuple[str, str] | None:
@@ -314,6 +467,16 @@ class Api:
         if not msg:
             return None
         return msg["receipt"], msg["content_str"].strip()
+
+    def take_all(self, topic: str) -> list[tuple[str, str]]:
+        """(receipt, job line) of every visible job of the topic, all held in flight for the caller to settle."""
+        taken = []
+        while True:
+            msgs = self.call("GET", f"/queue/sqs/{QUEUE}/messages?amount=50&topic={topic}") or []
+            if not msgs:
+                break
+            taken.extend((m["receipt"], m["content_str"].strip()) for m in msgs)
+        return taken
 
     def ack(self, receipt: str) -> bool:
         """False when the queue no longer holds the receipt (already acked or put back): nothing to do."""
@@ -435,24 +598,55 @@ class Api:
         self.beat(job)
 
     def priority(self) -> dict:
-        """{"topics": [...], "pomalu": [family prefixes]}: in which order every runner asks the queue, and which
-        families go to the topic `pomalu` that runners take only when nothing else is there. Set with
-        `lamac_api.py priority`; the default when nothing is set."""
+        """
+        {"topics": [...], "pomalu": [family prefixes], "skip": [job name prefixes]}: in which order every runner
+        asks the queue, which families go to the topic `pomalu` that runners take only when nothing else is
+        there, and which jobs no runner takes. Set with `lamac_api.py priority`; the default when nothing is set.
+        """
         value = self.kv_get("voynich/priorita")
-        return value if isinstance(value, dict) and "topics" in value else {"topics": DEFAULT_TOPICS, "pomalu": []}
+        if not isinstance(value, dict) or "topics" not in value:
+            value = {"topics": DEFAULT_TOPICS}
+        return {"pomalu": [], "skip": [], **value}
 
-    def set_priority(self, topics: list[str], pomalu: list[str]) -> None:
-        self.kv_put("voynich/priorita", {"topics": topics, "pomalu": pomalu, "time": time.strftime("%Y-%m-%dT%H:%M:%S")})
+    def set_priority(self, topics: list[str], pomalu: list[str], skip: list[str]) -> None:
+        self.kv_put("voynich/priorita", {"topics": topics, "pomalu": pomalu, "skip": skip, "time": time.strftime("%Y-%m-%dT%H:%M:%S")})
 
     def requeue_as(self, receipt: str, line: str, topic: str) -> str:
-        """The job line under another topic; the message held under `receipt` leaves the queue."""
-        new = self.call("POST", f"/queue/sqs/{QUEUE}/messages", [{"content": line, "topic": topic, "timeout": 0}])["receipts"][0]
+        """The job line under another topic (with the MESSAGE_TIMEOUT of add_jobs); the message held under `receipt` leaves the queue."""
+        new = self.call("POST", f"/queue/sqs/{QUEUE}/messages", [{"content": line, "topic": topic, "timeout": MESSAGE_TIMEOUT}])["receipts"][0]
         self.ack(receipt)
         return new
 
-    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool) -> None:
-        """Every runner, every round: the machine is alive, how many jobs it runs and how much memory it has."""
-        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores}, ttl=MACHINE_TTL)
+    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running") -> None:
+        """Every runner, every round: the machine is alive, how many jobs it runs, how much memory it has and
+        whether it takes jobs ("running") or idles on an order ("paused")."""
+        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state}, ttl=MACHINE_TTL)
+
+    def is_paused(self) -> bool:
+        """The order `pause` stands for this machine; kept without a TTL so it survives a restart and a deploy."""
+        return self.kv_get(f"voynich/paused/{self.host}") is not None
+
+    def set_paused(self, paused: bool) -> None:
+        if paused:
+            self.kv_put(f"voynich/paused/{self.host}", {"time": time.strftime("%Y-%m-%dT%H:%M:%S")})
+        else:
+            self.kv_delete(f"voynich/paused/{self.host}")
+
+    def put_log(self, text: str) -> None:
+        self.kv_put_bytes(f"voynich/log/{self.host}", text.encode(), "text/plain; charset=utf-8", ttl=LOG_TTL)
+
+    def runner_log(self, host: str) -> str | None:
+        data = self.kv_get_bytes(f"voynich/log/{host}")
+        return data.decode(errors="replace") if data is not None else None
+
+    def put_bundle(self, version: str, tarball: bytes, manifest: dict) -> None:
+        """A code bundle and its manifest into the store for CODE_TTL; `voynich/code/current` names it."""
+        self.kv_put_bytes(f"voynich/code/{version}", tarball, "application/gzip", ttl=CODE_TTL)
+        self.kv_put(f"voynich/code/{version}/manifest", manifest, ttl=CODE_TTL)
+        self.kv_put("voynich/code/current", version)
+
+    def fetch_bundle(self, version: str) -> tuple[bytes | None, dict | None]:
+        return self.kv_get_bytes(f"voynich/code/{version}"), self.kv_get(f"voynich/code/{version}/manifest")
 
     def machines(self) -> dict[str, dict]:
         prefix = "voynich/machine/"
@@ -546,13 +740,18 @@ class Api:
                 written.append(job)
         return written
 
-    def send_command(self, host: str, command: str, job: str | None = None) -> dict:
-        """One pending order for the runner of `host`; a newer order replaces an older unanswered one."""
+    def send_command(self, host: str, command: str, argument: str | None = None) -> dict:
+        """
+        One pending order for the runner of `host`; a newer order replaces an older unanswered one. `stop`
+        takes the job name (stored as "job"), `deploy` the version (stored as "version"), the others nothing.
+        """
         if command not in COMMANDS:
             raise ValueError(f"unknown command {command!r}; one of {', '.join(COMMANDS)}")
-        if (command == "stop") != bool(job):
-            raise ValueError("`stop` needs the job name, the other commands take none")
-        order = {"id": f"{host}-{int(time.time())}", "command": command, "job": job, "time": time.strftime("%Y-%m-%dT%H:%M:%S")}
+        if (command in ARGUMENT_OF) != bool(argument):
+            raise ValueError("`stop` needs the job name and `deploy` the version, the other commands take nothing")
+        order = {"id": f"{host}-{int(time.time())}", "command": command, "job": argument if command == "stop" else None, "time": time.strftime("%Y-%m-%dT%H:%M:%S")}
+        if command == "deploy":
+            order["version"] = argument
         self.kv_put(f"voynich/command/{host}", order, ttl=COMMAND_TTL)
         return order
 
@@ -611,18 +810,24 @@ def parse_args() -> argparse.Namespace:
     sub.add_parser("dlq")
     pr = sub.add_parser("priority", help="show or set the order of topics every runner asks in, and the families that go slow")
     pr.add_argument("topics", nargs="*", help="e.g. sito cpu hruba_v2 hruba pomalu")
-    pr.add_argument("--slow", nargs="*", default=[], help="family prefixes taken only when nothing else waits (topic `pomalu`), e.g. teorie_")
+    pr.add_argument("--slow", nargs="*", default=None, help="family prefixes taken only when nothing else waits (topic `pomalu`), e.g. teorie_; left out = kept, given empty = cleared")
+    pr.add_argument("--skip", nargs="*", default=None, help="job name prefixes no runner takes (parked under the topic `skipped`), e.g. hruba_ teorie_o2_v13; left out = kept, given empty = cleared and every parked message goes back")
     sub.add_parser("results", help="finished jobs waiting to be collected and written up")
     sub.add_parser("collect-results", help="run from data/: every finished job's checkpoint from the store into checkpoints/ here, its result message logged into results_log.jsonl and acked only once the copy is on disk (RemoteFox 15 Oct: the jobs send their data through the API, it is collected here)")
     done = sub.add_parser("result-done", help="ack one result message by hand")
     done.add_argument("receipt")
     retry = sub.add_parser("dlq-retry")
     retry.add_argument("receipt")
-    c = sub.add_parser("command", help="an order for one machine's runner: drain, restart (re-exec with the current code), stop <job>")
-    c.add_argument("host")
+    c = sub.add_parser("command", help="an order for one machine's runner (or `all`): pause, resume, restart, deploy <version>, stop <job>, drain")
+    c.add_argument("host", help="a machine name, or `all` for every host of lamac_api_setup.HOSTS")
     c.add_argument("order", choices=list(COMMANDS))
-    c.add_argument("job", nargs="?", default=None)
+    c.add_argument("argument", nargs="?", default=None, help="the job of `stop`, the version of `deploy`")
     sub.add_parser("commands", help="pending orders and the last answers of the runners")
+    d = sub.add_parser("deploy", help="pack scripts/*.py into the store and order every runner to install it and re-execute")
+    d.add_argument("--only", default=None, help="comma-separated machine names; default every host of lamac_api_setup.HOSTS")
+    lg = sub.add_parser("logs", help="the last lines of a runner's log, from the store")
+    lg.add_argument("host")
+    lg.add_argument("--lines", type=int, default=200)
     a = sub.add_parser("add")
     a.add_argument("line", nargs="?", default=None)
     a.add_argument("--file", default=None, help="one job line per file line, # comments skipped")

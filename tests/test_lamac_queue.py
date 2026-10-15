@@ -78,8 +78,29 @@ class FakeApi:
     def beat(self, job):
         self.kv[f"voynich/heartbeat/{job}"] = time.time()
 
-    def machine_beat(self, slots, running, available_mb, all_cores):
-        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores}
+    def machine_beat(self, slots, running, available_mb, all_cores, state="running"):
+        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state}
+
+    def is_paused(self):
+        return f"voynich/paused/{self.host}" in self.kv
+
+    def set_paused(self, paused):
+        if paused:
+            self.kv[f"voynich/paused/{self.host}"] = {"time": "t"}
+        else:
+            self.kv.pop(f"voynich/paused/{self.host}", None)
+
+    def put_log(self, text):
+        self.kv[f"voynich/log/{self.host}"] = text
+
+    def fetch_bundle(self, version):
+        return self.kv.get(f"voynich/code/{version}"), self.kv.get(f"voynich/code/{version}/manifest")
+
+    def take_all(self, topic):
+        taken = []
+        while (job := self.take_job(topic)) is not None:
+            taken.append(job)
+        return taken
 
     def heartbeat(self, job):
         return self.kv.get(f"voynich/heartbeat/{job}")
@@ -110,7 +131,9 @@ class FakeApi:
         return f"d{len(self.dlq)}"
 
     def send_command(self, host, command, job=None):
-        order = {"id": f"{host}-1", "command": command, "job": job, "time": "t"}
+        order = {"id": f"{host}-1", "command": command, "job": job if command == "stop" else None, "time": "t"}
+        if command == "deploy":
+            order["version"] = job
         self.kv[f"voynich/command/{host}"] = order
         return order
 
@@ -720,3 +743,258 @@ def test_sigterm_from_systemctl_stop_drains_like_sigusr1(data_dir, monkeypatch, 
         for s, handler in previous.items():
             queue.signal.signal(s, handler)
     assert drained == [True]
+
+
+def test_pause_stops_the_jobs_takes_none_and_resume_takes_again(data_dir, monkeypatch):
+    monkeypatch.setattr(queue, "DRAIN_SECONDS", 0)
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.add("jadro: --unit syllable --lang ofr")
+    r, procs = runner(api, slots=2)
+    sent = []
+    r.kill = lambda pid, sig: sent.append((pid, sig))
+    r.processes = dict
+    r.round()
+    procs[0][1].returncode = queue.STOPPED
+    api.send_command("here", "pause")
+    assert r.obey() is None
+    assert r.paused and api.is_paused() and r.running == {}
+    assert (1000, queue.signal.SIGTERM) in sent and (1001, queue.signal.SIGKILL) in sent
+    assert len(api.visible) == 2 and api.inflight() == {} and r.failed_at == {}
+    assert api.kv["voynich/command_ack/here"]["text"].startswith("paused: 2 jobs stopped")
+    r.round()
+    r.round()
+    assert len(procs) == 2 and api.kv["voynich/machine/here"]["state"] == "paused"
+    api.send_command("here", "pause")
+    r.obey()
+    assert api.kv["voynich/command_ack/here"]["text"] == "already paused"
+    api.send_command("here", "resume")
+    assert r.obey() is None
+    assert not r.paused and not api.is_paused()
+    r.round()
+    assert len(procs) == 4 and api.kv["voynich/machine/here"]["state"] == "running"
+
+
+def test_a_restarted_runner_stays_paused(data_dir, monkeypatch):
+    """The flag lives in the store, so a re-exec (restart, deploy) comes back paused."""
+    import argparse
+    seen = []
+    previous = queue.signal.getsignal(queue.signal.SIGTERM)
+    api = FakeApi()
+    api.set_paused(True)
+    monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=1, all_cores=True, mem_floor=0, python="python3"))
+    monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
+    monkeypatch.setattr(queue, "table_topics", list)
+    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(queue, "POLL_SECONDS", 0)
+    monkeypatch.setattr(Runner, "adopt_running", lambda self: None)
+    monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
+    monkeypatch.setattr(Runner, "round", lambda self: (seen.append(self.paused), os.kill(os.getpid(), queue.signal.SIGTERM)))
+    monkeypatch.setattr(Runner, "drain", lambda self: None)
+    try:
+        queue.main()
+    finally:
+        queue.signal.signal(queue.signal.SIGTERM, previous)
+    assert seen == [True]
+
+
+def test_skipped_jobs_are_parked_and_released_when_the_skip_list_changes(data_dir):
+    api = FakeApi()
+    api.add("hruba: --shard 0 --shards 4 --lang latin")
+    api.add("hruba: --shard 1 --shards 4 --lang latin")
+    api.add("hruba: --shard 0 --shards 4 --lang ofr")
+    api.prio = {"topics": ["hruba", "cpu"], "pomalu": [], "skip": ["hruba_0of4", "teorie_"]}
+    r, procs = runner(api, slots=2, tables=True)
+    r.round()
+    assert [j.name for j, _ in procs] == ["hruba_1of4_latin"]
+    assert sorted(line for _, line, t in api.visible if t == lamac_api.SKIPPED_TOPIC) == ["hruba: --shard 0 --shards 4 --lang latin", "hruba: --shard 0 --shards 4 --lang ofr"]
+    r.round()
+    assert len(procs) == 1
+    assert lamac_api.release_skipped(api, ["hruba_0of4_ofr"]) == (1, 1)
+    assert [line for _, line, t in api.visible if t == "hruba"] == ["hruba: --shard 0 --shards 4 --lang latin"]
+    assert lamac_api.release_skipped(api, []) == (1, 0)
+    assert all(t == "hruba" for _, _, t in api.visible)
+
+
+def test_a_skipped_job_does_not_make_room(data_dir):
+    api = FakeApi()
+    api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
+    r, _ = runner(api, slots=1, tables=["sito"])
+    sent = []
+    r.kill = lambda pid, sig: sent.append((pid, sig))
+    r.round()
+    api.prio = {"topics": ["cpu", "sito"], "pomalu": [], "skip": ["jadro_"]}
+    api.add("jadro: --unit letter --lang ofr")
+    r.round()
+    assert sent == [] and [t for _, _, t in api.visible] == [lamac_api.SKIPPED_TOPIC]
+
+
+def test_priority_keeps_what_is_not_given(monkeypatch, capsys):
+    stored = {}
+
+    class Store:
+        def priority(self):
+            return {"pomalu": [], "skip": [], **stored.get("p", {"topics": ["cpu"]})}
+
+        def set_priority(self, topics, pomalu, skip):
+            stored["p"] = {"topics": topics, "pomalu": pomalu, "skip": skip}
+
+        def take_all(self, topic):
+            return []
+
+    monkeypatch.setattr(lamac_api.Api, "from_config", staticmethod(Store))
+    for argv in (["sito", "cpu", "--slow", "teorie_"], ["--skip", "hruba_"], ["cpu", "sito"], ["--skip"], []):
+        monkeypatch.setattr(lamac_api.sys, "argv", ["lamac_api.py", "priority", *argv])
+        lamac_api.main()
+        if argv == ["--skip", "hruba_"]:
+            assert stored["p"] == {"topics": ["sito", "cpu"], "pomalu": ["teorie_"], "skip": ["hruba_"]}
+    assert stored["p"] == {"topics": ["cpu", "sito"], "pomalu": ["teorie_"], "skip": []}
+    assert "skipped (never taken): none" in capsys.readouterr().out
+
+
+def make_tree(root: Path, files: dict[str, str]) -> Path:
+    for name, text in files.items():
+        path = root / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text)
+    return root
+
+
+def tree_snapshot(root: Path) -> dict[str, bytes]:
+    return {str(p.relative_to(root)): p.read_bytes() for p in sorted(root.rglob("*")) if p.is_file()}
+
+
+def bundle_api(tmp_path: Path, files: dict[str, str], version: str = "v1") -> FakeApi:
+    source = make_tree(tmp_path / "source", files)
+    tarball, manifest = lamac_api.build_bundle(source, version)
+    api = FakeApi()
+    api.kv[f"voynich/code/{version}"] = tarball
+    api.kv[f"voynich/code/{version}/manifest"] = manifest
+    return api
+
+
+def test_build_bundle_carries_the_top_level_scripts_only(tmp_path):
+    source = make_tree(tmp_path / "s", {"a.py": "A", "b.py": "B", "a.sync-conflict-20261015-1.py": "X", "notes.md": "n", "sub/c.py": "C"})
+    tarball, manifest = lamac_api.build_bundle(source, "v9")
+    assert manifest["version"] == "v9" and sorted(manifest["sha256"]) == ["a.py", "b.py"]
+    assert {name: data for name, (data, _) in queue.unpack_bundle(tarball).items()} == {"a.py": b"A", "b.py": b"B"}
+
+
+def test_deploy_installs_the_bundle_and_keeps_the_rest_of_the_tree(tmp_path):
+    api = bundle_api(tmp_path, {"lamac.py": "new lamac", "lamac_queue.py": "new runner"})
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "old lamac", "gone.py": "old", "INDEX.md": "doc", "glyphs/hmm.py": "g", "__pycache__/x.pyc": "c"})
+    text = queue.install_bundle(api, "v1", scripts)
+    assert text == "deployed v1: 2 scripts verified, tree swapped"
+    assert tree_snapshot(scripts) == {"INDEX.md": b"doc", "glyphs/hmm.py": b"g", "lamac.py": b"new lamac", "lamac_queue.py": b"new runner"}
+    assert sorted(p.name for p in scripts.parent.iterdir()) == ["scripts"]
+
+
+def test_deploy_leaves_a_tree_already_in_place_alone(tmp_path):
+    api = bundle_api(tmp_path, {"lamac.py": "same"})
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "same", "__pycache__/x.pyc": "c"})
+    assert queue.install_bundle(api, "v1", scripts) == "deployed v1: all 1 scripts were already in place"
+    assert (scripts / "__pycache__" / "x.pyc").exists()
+
+
+def test_a_corrupted_bundle_leaves_the_old_tree_intact(tmp_path):
+    api = bundle_api(tmp_path, {"lamac.py": "new lamac", "lamac_queue.py": "new runner"})
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "old lamac", "INDEX.md": "doc"})
+    before = tree_snapshot(scripts)
+    good = api.kv["voynich/code/v1"]
+    forged, _ = lamac_api.build_bundle(make_tree(tmp_path / "forged", {"lamac.py": "evil lamac", "lamac_queue.py": "new runner"}), "v1")
+    api.kv["voynich/code/v1"] = forged
+    with pytest.raises(ValueError, match="lamac.py differs"):
+        queue.install_bundle(api, "v1", scripts)
+    api.kv["voynich/code/v1"] = good[: len(good) // 2]
+    with pytest.raises((EOFError, OSError, queue.tarfile.TarError, queue.zlib.error)):
+        queue.install_bundle(api, "v1", scripts)
+    with pytest.raises(ValueError, match="not in the store"):
+        queue.install_bundle(api, "v2", scripts)
+    assert tree_snapshot(scripts) == before
+    assert sorted(p.name for p in scripts.parent.iterdir()) == ["scripts"]
+
+
+def test_a_mismatch_after_the_swap_puts_the_old_tree_back(tmp_path, monkeypatch):
+    api = bundle_api(tmp_path, {"lamac.py": "new lamac"})
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "old lamac"})
+    real = queue.installed_hashes
+    monkeypatch.setattr(queue, "installed_hashes", lambda path: {"lamac.py": "bad"} if path == scripts and (path / "lamac.py").read_text() == "new lamac" else real(path))
+    with pytest.raises(ValueError, match="the installed tree"):
+        queue.install_bundle(api, "v1", scripts)
+    assert tree_snapshot(scripts) == {"lamac.py": b"old lamac"}
+    assert sorted(p.name for p in scripts.parent.iterdir()) == ["scripts"]
+
+
+def test_deploy_order_answers_and_asks_for_an_exec(data_dir, tmp_path, monkeypatch):
+    api = bundle_api(tmp_path, {"lamac.py": "new lamac"})
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "old lamac"})
+    monkeypatch.setattr(queue, "CODE_DIR", scripts)
+    r, _ = runner(api)
+    api.send_command("here", "deploy", "nope")
+    assert r.obey() is None
+    assert api.kv["voynich/command_ack/here"]["text"].startswith("deploy failed: ValueError: bundle nope")
+    api.send_command("here", "deploy", "v1")
+    assert r.obey() == "exec"
+    assert api.kv["voynich/command_ack/here"]["text"].startswith("deployed v1: 1 scripts verified")
+    assert (scripts / "lamac.py").read_text() == "new lamac"
+
+
+def test_job_messages_carry_the_48_hour_timeout():
+    sent = []
+
+    class Wire(lamac_api.Api):
+        def call(self, method, path, body=None, content_type="application/json"):
+            sent.append(body)
+            return {"receipts": [f"r{i}" for i in range(len(body))]}
+
+        def ack(self, receipt):
+            return True
+
+    api = Wire("http://x", "b", "t", "here")
+    api.add_jobs(["jadro: --unit letter --lang ofr", "hruba: --shard 0 --shards 4 --lang ofr"])
+    api.requeue_as("r0", "teorie: --open 2 --out 13 --lang ofr", "pomalu")
+    assert [m["timeout"] for body in sent for m in body] == [172800, 172800, 172800]
+
+
+def test_the_runner_log_tail_goes_to_the_store_once_a_minute(data_dir, monkeypatch):
+    monkeypatch.setattr(queue, "LOG_TAIL", queue.deque(maxlen=3))
+    api = FakeApi()
+    r, _ = runner(api, slots=0)
+    for i in range(5):
+        queue.log(f"line {i}")
+    r.round()
+    assert [line.split(" ", 1)[1] for line in api.kv["voynich/log/here"].splitlines()] == ["line 2", "line 3", "line 4"]
+    queue.log("line 5")
+    r.round()
+    assert "line 5" not in api.kv["voynich/log/here"]
+    r.log_sent_at = 0
+    r.round()
+    assert api.kv["voynich/log/here"].endswith("line 5")
+
+
+def test_send_command_checks_the_argument():
+    class Store(lamac_api.Api):
+        def kv_put(self, key, value, ttl=None):
+            pass
+
+    api = Store("http://x", "b", "t", "here")
+    assert api.send_command("vps", "deploy", "v1")["version"] == "v1"
+    assert lamac_api.describe_order(api.send_command("vps", "stop", "job_a")) == "stop job_a"
+    with pytest.raises(ValueError):
+        api.send_command("vps", "deploy")
+    with pytest.raises(ValueError):
+        api.send_command("vps", "pause", "x")
+
+
+def test_command_all_writes_the_order_for_every_host(monkeypatch, capsys):
+    sent = []
+
+    class Store:
+        def send_command(self, host, command, argument=None):
+            sent.append((host, command))
+            return {"id": f"{host}-1", "command": command}
+
+    monkeypatch.setattr(lamac_api.Api, "from_config", staticmethod(Store))
+    monkeypatch.setattr(lamac_api.sys, "argv", ["lamac_api.py", "command", "all", "pause"])
+    lamac_api.main()
+    assert sent == [(host, "pause") for host in lamac_api.HOSTS]

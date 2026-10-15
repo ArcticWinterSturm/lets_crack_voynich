@@ -1,5 +1,9 @@
 """
-Deploy the breaker scripts to every machine the clean way, all machines at once (one thread per machine). Every
+The ssh fallback of a deploy: for bootstrapping a machine (no runner yet, or a runner too old to know the order
+`deploy`) or when the control plane is down. The normal path is `lamac_api.py deploy`: the code goes through the
+store and every runner installs it itself, verified against the manifest, with no ssh (see lamac_api.py).
+
+Deploy the breaker scripts to every machine over ssh, all machines at once (one thread per machine). Every
 machine runs exactly one runner, the unit voynich-lamac-queue (a user unit or a system unit), and the deploy
 touches it only through systemctl (RemoteFox 15 Oct 2026: one runner, a restart is a stop of the service, never a
 kill). The steps, one line per machine per step:

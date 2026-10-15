@@ -17,24 +17,40 @@ Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint is
            (a theory job takes about 1 GB; the VPS died of OOM on 12 Oct); a launched job gets a few seconds to
            settle before the memory is read again. A job this runner stopped itself (make_room, the order
            `stop`) or that died unasked (SIGKILL: the OOM killer) is left to the other machines for an hour
-           (FAIL_COOLDOWN), so it does not loop every round; one stopped by SIGTERM from outside (drain, deploy)
+           (FAIL_COOLDOWN), so it does not loop every round; one stopped by SIGTERM from outside (drain, pause)
            or found gone at adoption is taken again at once (15 Oct 2026: every deploy cost the brute force
            an hour on the machines with the tables).
 Store      the job's status and checkpoint go into the store, not onto the disk (RemoteFox 14 Oct); a job of this
            machine the store lists with a live pid takes a slot even outside this runner, and a job that finds
            another live holder with an older start in the store gives up (exit 3). The job's name (checkpoint,
            output) is derived from its arguments as lamac.py does.
-Stop       every machine runs exactly one runner, the unit voynich-lamac-queue, and stops it only by
-           `systemctl stop` (RemoteFox 15 Oct 2026: a restart is a stop of the service, never a kill): SIGTERM
-           to the runner is a drain, every job is asked to stop (SIGTERM: it saves its checkpoint, exit STOPPED),
-           the messages go back into the queue and the runner ends; KillMode=mixed then kills whatever of the
-           unit is left, TimeoutStopSec covers the DRAIN_SECONDS wait. `lamac_queue.py --drain` (SIGUSR1) does the
-           same drain by hand. Kill a single job by its own PID: its message is put back when the runner sees
+Stop       every machine runs exactly one runner, the unit voynich-lamac-queue, and the unit stays running: the
+           pool is operated through the control plane below, ssh is for debugging and bootstrapping (RemoteFox
+           15 Oct 2026: "systemd service zůstane běžet, akorát při stopu prostě nic nedělá"). `systemctl stop`
+           (SIGTERM to the runner) is a drain: every job is asked to stop (SIGTERM: it saves its checkpoint, exit
+           STOPPED), a job still alive after DRAIN_SECONDS gets SIGKILL (its store checkpoint is from its last
+           save), the messages go back into the queue and the runner ends. `lamac_queue.py --drain` (SIGUSR1)
+           does the same by hand. Kill a single job by its own PID: its message is put back when the runner sees
            it end.
-Orders     every round the runner reads `voynich/command/<host>` in the store (`lamac_api.py command <host> …`):
-           `drain` as above, `restart` re-executes the runner with the same arguments (the code the synced tree
-           holds now; running jobs go on and are adopted), `stop <job>` sends SIGTERM to one job here. The answer
-           goes to `voynich/command_ack/<host>`, so no ssh is needed to reload a machine (RemoteFox 14 Oct).
+Orders     every round the runner reads `voynich/command/<host>` in the store (`lamac_api.py command <host>|all …`)
+           and answers in `voynich/command_ack/<host>`:
+             pause          the jobs stopped as in a drain, then the runner idles: it beats (state "paused"),
+                            obeys orders, reaps, takes no job. `voynich/paused/<host>` keeps it paused across
+                            a re-exec.
+             resume         takes jobs again.
+             restart        re-executes the runner with the same arguments and the code on its disk; running
+                            jobs go on and are adopted.
+             deploy <ver>   installs the bundle <ver> from the store (install_bundle: sha256 of every file
+                            against the manifest before, during and after the swap of scripts/), then the
+                            restart path. Running jobs go on as children on the code they started with: a fix
+                            of a measurement needs pause -> deploy -> resume.
+             stop <job>     SIGTERM to one job here; its message returns, not taken here for an hour.
+             drain          as `systemctl stop`, the runner ends (maintenance).
+Skip       a job whose name starts with a prefix of the priority's `skip` list is parked under the topic
+           `skipped`, which no runner asks ("tohle neprocesuj"); `lamac_api.py priority --skip …` moves the
+           parked messages that no longer match back.
+Log        the last LOG_LINES lines of this runner's log go to `voynich/log/<host>` at most once a minute
+           (`lamac_api.py logs <host>`); a job's traceback goes to the DLQ.
 
 Run from data/ (user unit voynich-lamac-queue on rpi5, vps, shoggden, bherzet; system unit on rfoxplayground
 and rfoxstaging):
@@ -43,24 +59,32 @@ PYTHONPATH=../scripts python ../scripts/lamac_queue.py [--slots 3] [--python ~/v
 
 from __future__ import annotations
 
+import io
 import os
 import re
 import sys
 import json
 import time
+import zlib
 import shlex
+import shutil
 import signal
+import hashlib
+import tarfile
 import argparse
 import threading
 import subprocess
 import urllib.error
 from pathlib import Path
+from collections import deque
 from dataclasses import field
 from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
 from lamac_api import Api  # noqa: E402
+from lamac_api import code_files  # noqa: E402
+from lamac_api import SKIPPED_TOPIC  # noqa: E402
 
 POLL_SECONDS = 20
 REAP_EVERY = 300
@@ -72,6 +96,10 @@ VANISHED = -1000
 TAKEN_ELSEWHERE = 3
 STOPPED = 4
 DRAIN_SECONDS = 120
+LOG_LINES = 200
+LOG_EVERY = 60
+LOG_TAIL: deque[str] = deque(maxlen=LOG_LINES)
+CODE_DIR = Path(__file__).resolve().parent
 SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py"}
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 
@@ -99,7 +127,8 @@ def main() -> None:
         log(f"slots {args.slots} -> {free}: " + ("that many cores" if args.all_cores else "one core stays free (RemoteFox 14 Oct)"))
         args.slots = free
     runner = Runner(Api.from_config(), args.slots, args.python, table_topics(), mem_floor_mb=args.mem_floor, all_cores=args.all_cores)
-    log(f"queue {runner.api.url}, machine {runner.api.host}, slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {available_mb()} MB, floor {args.mem_floor} MB")
+    runner.paused = runner.api.is_paused()
+    log(f"queue {runner.api.url}, machine {runner.api.host}, slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {available_mb()} MB, floor {args.mem_floor} MB" + (", PAUSED (resume with `lamac_api.py command <host> resume`)" if runner.paused else ""))
     draining = []
     signal.signal(signal.SIGUSR1, lambda signum, frame: draining.append(signum))
     signal.signal(signal.SIGTERM, lambda signum, frame: draining.append(signum))
@@ -205,6 +234,9 @@ class Runner:
     swept_at: float = 0.0
     held: dict[str, dict] = field(default_factory=dict)
     beating: bool = False
+    paused: bool = False
+    log_sent_at: float = 0.0
+    log_sent: str = ""
 
     def adopt_running(self) -> None:
         """Every job the store says this machine holds: alive, it is watched on; ended meanwhile (a child that
@@ -223,33 +255,76 @@ class Runner:
         stop_orphans({r.proc.pid for r in self.running.values()}, "runner start", self.kill or os.kill, self.processes or breaker_processes)
 
     def drain(self) -> None:
-        """Every running job is asked to stop (SIGTERM: it saves its checkpoint and exits STOPPED), the messages
-        go back into the queue, then the runner ends: the machine leaves the pool with nothing lost."""
+        """Every running job is stopped and its message goes back, then the runner ends (the caller returns):
+        the machine leaves the pool with nothing lost."""
         log(f"leaving the pool: stopping {len(self.running)} jobs")
+        self.stop_jobs("machine leaving the pool")
+
+    def stop_jobs(self, why: str) -> None:
+        """
+        Every running job (and every orphan breaker process) is asked to stop (SIGTERM: it saves its checkpoint
+        and exits STOPPED) and settled; one still alive after DRAIN_SECONDS gets SIGKILL and its message goes
+        back with the checkpoint of its last save. Without the SIGKILL it would run on beside the copy another
+        machine takes, and as the older holder it would throw that copy out.
+        """
+        kill = self.kill or os.kill
         for r in self.running.values():
             try:
-                (self.kill or os.kill)(r.proc.pid, signal.SIGTERM)
+                kill(r.proc.pid, signal.SIGTERM)
             except OSError:
                 pass
-        stop_orphans({r.proc.pid for r in self.running.values()}, "machine leaving the pool", self.kill or os.kill, self.processes or breaker_processes)
+        stop_orphans({r.proc.pid for r in self.running.values()}, why, kill, self.processes or breaker_processes)
         waited = 0
         while any(r.proc.poll() is None for r in self.running.values()) and waited < DRAIN_SECONDS:
             time.sleep(2)
             waited += 2
         self.settle_ended()
         for name, r in list(self.running.items()):
+            try:
+                kill(r.proc.pid, signal.SIGKILL)
+            except OSError:
+                pass
             self.api.put_back(r.receipt)
             self.api.clear_inflight(name)
-            log(f"{name}: did not stop in time, message put back into the queue (checkpoint from the last save)")
+            log(f"{name}: did not stop in {DRAIN_SECONDS} s, SIGKILL, message put back into the queue (checkpoint from the last save)")
         self.running.clear()
 
     def obey(self) -> str | None:
         """The order pending for this machine in the store, answered: "exit" after a drain, "exec" for a restart
-        (the caller re-executes the runner), None when there was nothing to do or a job was stopped."""
+        or an installed deploy (the caller re-executes the runner), None otherwise."""
         order = self.api.command()
         if order is None:
             return None
         command, job = order.get("command"), order.get("job")
+        if command == "pause":
+            if self.paused:
+                self.api.ack_command(order, "already paused")
+                return None
+            self.api.set_paused(True)
+            self.paused = True
+            count = len(self.running)
+            log(f"pausing: stopping {count} jobs, then taking no job until resume")
+            self.stop_jobs("runner paused")
+            self.api.ack_command(order, f"paused: {count} jobs stopped and put back, no job taken until resume")
+            return None
+        if command == "resume":
+            self.api.set_paused(False)
+            self.noted.discard("paused")
+            self.api.ack_command(order, "resumed, taking jobs" if self.paused else "was not paused, taking jobs")
+            self.paused = False
+            log("resumed, taking jobs")
+            return None
+        if command == "deploy":
+            version = order.get("version")
+            try:
+                text = install_bundle(self.api, version, CODE_DIR)
+            except (ValueError, OSError, EOFError, tarfile.TarError, zlib.error) as error:
+                self.api.ack_command(order, f"deploy failed: {type(error).__name__}: {error}")
+                log(f"deploy {version} failed, the code stays as it was: {type(error).__name__}: {error}")
+                return None
+            self.api.ack_command(order, f"{text}; re-executing the runner, {len(self.running)} jobs go on with the code they started with")
+            log(text)
+            return "exec"
         if command == "drain":
             self.api.ack_command(order, f"draining {len(self.running)} jobs, leaving the pool")
             self.drain()
@@ -277,14 +352,28 @@ class Runner:
         round: that reading was half of the API's load.
         """
         self.settle_ended()
-        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores)
+        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running")
         if not self.beating:
             self.heartbeats()
         if time.time() - self.swept_at >= self.reap_every:
             self.held = self.api.inflight()
             self.swept_at = time.time()
             self.reap_dead(self.held)
-        self.fill_slots()
+        if self.paused:
+            self.note("paused", "paused on order, taking no job until resume")
+        else:
+            self.fill_slots()
+        self.send_log()
+
+    def send_log(self) -> None:
+        """The tail of this runner's log into the store, at most once in LOG_EVERY seconds and only when it changed."""
+        if time.time() - self.log_sent_at < LOG_EVERY:
+            return
+        text = "\n".join(LOG_TAIL)
+        if text == self.log_sent:
+            return
+        self.api.put_log(text)
+        self.log_sent, self.log_sent_at = text, time.time()
 
     def start_heartbeats(self, api: Api) -> None:
         """A daemon thread with its own connection beats every running job each HEARTBEAT_EVERY seconds."""
@@ -363,15 +452,16 @@ class Runner:
         offered = {"cpu", "pomalu", "test", *self.tables}
         topics = [t for t in priority["topics"] if t in offered] + [t for t in ("cpu", *self.tables, "pomalu") if t not in priority["topics"]]
         slow = tuple(priority.get("pomalu", []))
+        skip = tuple(priority.get("skip", []))
         took_any = False
         cooled: list[str] = []
         if busy >= self.slots:
-            self.make_room(topics)
+            self.make_room(topics, skip)
         while busy < self.slots:
             available = (self.free_mb or available_mb)()
             if available < self.mem_floor_mb:
                 self.note("memory", f"free {available} MB, floor {self.mem_floor_mb} MB: no further job launched, so the machine does not hit OOM")
-                self.make_room(topics)
+                self.make_room(topics, skip)
                 break
             taken, taken_topic = None, None
             for topic in topics:
@@ -384,6 +474,9 @@ class Runner:
             receipt, line = taken
             job = Job(shlex.split(line))
             took_any = True
+            if skip and job.name.startswith(skip):
+                self.park(receipt, line, job.name)
+                continue
             if slow and job.name.startswith(slow) and taken_topic != "pomalu":
                 self.api.requeue_as(receipt, line, "pomalu")
                 self.note(job.name, "the priority calls this family slow, message requeued under pomalu")
@@ -416,7 +509,7 @@ class Runner:
             log("queue empty, waiting for new jobs")
         self.idle = empty
 
-    def make_room(self, topics: list[str]) -> None:
+    def make_room(self, topics: list[str], skip: tuple[str, ...] = ()) -> None:
         """
         Every slot busy: when a job of a higher topic waits than the lowest topic running here, the lowest job is
         stopped (SIGTERM: it saves its checkpoint, its message returns, this machine leaves it alone for an hour)
@@ -432,12 +525,21 @@ class Runner:
             taken = self.api.take_job(topic)
             if taken is None:
                 continue
+            waiting = Job(shlex.split(taken[1])).name
+            if skip and waiting.startswith(skip):
+                self.park(taken[0], taken[1], waiting)
+                continue
             self.api.put_back(taken[0])
             (self.kill or os.kill)(lowest.proc.pid, signal.SIGTERM)
             lowest.stopping = True
             self.failed_at[name] = time.time()
-            log(f"{name} ({lowest.topic}) yields to the waiting job {Job(shlex.split(taken[1])).name} ({topic}): SIGTERM, its message returns after the save")
+            log(f"{name} ({lowest.topic}) yields to the waiting job {waiting} ({topic}): SIGTERM, its message returns after the save")
             return
+
+    def park(self, receipt: str, line: str, name: str) -> None:
+        """A job the priority's skip list names: its message moves to SKIPPED_TOPIC, which no runner asks."""
+        self.api.requeue_as(receipt, line, SKIPPED_TOPIC)
+        log(f"{name}: the priority skips it, message parked under the topic {SKIPPED_TOPIC}")
 
     def note(self, key: str, text: str) -> None:
         """A remark once, not every round."""
@@ -455,7 +557,86 @@ def available_mb() -> int:
 
 
 def log(text: str) -> None:
-    print(f"{time.strftime('%H:%M:%S')} {text}", flush=True)
+    line = f"{time.strftime('%H:%M:%S')} {text}"
+    LOG_TAIL.append(line)
+    print(line, flush=True)
+
+
+def install_bundle(api: Api, version: str | None, scripts: Path) -> str:
+    """
+    The code bundle `version` from the store installed as `scripts`. Its files are checked against the
+    manifest's sha256 three times: in the tarball, in `<scripts>.new` (the current tree without its top-level
+    .py files, plus the bundle's), and once swapped in (`scripts` -> `<scripts>.old`, `<scripts>.new` ->
+    `scripts`); a mismatch after the swap swaps the old tree back. A tree already equal to the manifest is
+    left alone (the machine the bundle comes from, a synced copy of it). Any failure raises and leaves the
+    old tree in place.
+
+    Returns:
+        The answer for the order, `deployed <version> …`.
+    """
+    if not version:
+        raise ValueError("the order carries no version")
+    tarball, manifest = api.fetch_bundle(version)
+    if tarball is None or not isinstance(manifest, dict) or "sha256" not in manifest:
+        raise ValueError(f"bundle {version} or its manifest is not in the store")
+
+    wanted = manifest["sha256"]
+    files = unpack_bundle(tarball)
+    check_hashes({name: hashlib.sha256(data).hexdigest() for name, (data, _) in files.items()}, wanted, "the tarball")
+    if installed_hashes(scripts) == wanted:
+        return f"deployed {version}: all {len(wanted)} scripts were already in place"
+
+    new = scripts.with_name(scripts.name + ".new")
+    old = scripts.with_name(scripts.name + ".old")
+    for leftover in (new, old):
+        if leftover.exists():
+            shutil.rmtree(leftover)
+    shutil.copytree(scripts, new, ignore=shutil.ignore_patterns("__pycache__", ".ruff_cache", "*.sync-conflict-*"))
+    for path in new.glob("*.py"):
+        path.unlink()
+    for name, (data, mode) in files.items():
+        (new / name).write_bytes(data)
+        (new / name).chmod(mode)
+    try:
+        check_hashes(installed_hashes(new), wanted, f"the unpacked {new.name}")
+    except ValueError:
+        shutil.rmtree(new)
+        raise
+
+    scripts.rename(old)
+    new.rename(scripts)
+    try:
+        check_hashes(installed_hashes(scripts), wanted, "the installed tree")
+    except ValueError:
+        scripts.rename(new)
+        old.rename(scripts)
+        shutil.rmtree(new)
+        raise
+    shutil.rmtree(old)
+    return f"deployed {version}: {len(wanted)} scripts verified, tree swapped"
+
+
+def unpack_bundle(tarball: bytes) -> dict[str, tuple[bytes, int]]:
+    """{file: (bytes, mode)} of a bundle; anything but flat .py files is refused, nothing touches the disk."""
+    files = {}
+    with tarfile.open(fileobj=io.BytesIO(tarball), mode="r:gz") as tar:
+        for member in tar.getmembers():
+            if not member.isfile() or "/" in member.name or not member.name.endswith(".py"):
+                raise ValueError(f"the tarball holds {member.name!r}, not a flat .py file")
+            files[member.name] = (tar.extractfile(member).read(), member.mode & 0o777 or 0o644)
+    return files
+
+
+def installed_hashes(scripts: Path) -> dict[str, str]:
+    return {path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in code_files(scripts)}
+
+
+def check_hashes(found: dict[str, str], wanted: dict[str, str], where: str) -> None:
+    """ValueError naming every file of `where` that is missing, differs from the manifest or is not in it."""
+    wrong = sorted(name for name in wanted if found.get(name) != wanted[name])
+    extra = sorted(set(found) - set(wanted))
+    if wrong or extra:
+        raise ValueError(f"{where} does not match the manifest: " + ", ".join([*(f"{n} differs or is missing" for n in wrong), *(f"{n} is not in it" for n in extra)]))
 
 
 def topic_of_name(name: str, slow: tuple[str, ...]) -> str:
