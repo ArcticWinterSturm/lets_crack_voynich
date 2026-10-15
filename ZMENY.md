@@ -6,7 +6,12 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 15. 10. 2026, 12:50. Síto programů kola (I122) nad prvním seznamem je hotové a zapsané (ne). Druhý seznam (opisy 1 až 3 znaků, slepení „z kruhu 3 nebo 1“, 631 256 tabulek) pro síto teprve vznikne. Střípky hrubé síly latiny a italštiny jedou; tři teorie `_s6` jedou po kusech (fáze × seed), verdikt skládá přehled.
+Stav k 16. 10. 2026, 03:00. Síto programů kola nad druhým seznamem (631 256 programů; opisy 1 až 3 znaků, slepení) běží: řez 2/3 z 58 %, řezy 2/3 + 1/2 a 2/3 + 3/4 ve frontě, nejlepší zatím +10 měr (13/36 proti nule 3), nic jako kniha. Za ním ve frontě homofonní síto (I124): 29 298 programů prvního seznamu, které vyšly nad nulou, × písmeno → 2 nebo 3 položky kruhu × volba položky `cycle` / `prev` / `pos`, řez 2/3. Pak teorie `o2_v13_page` a `o2_v13_pageline` pro zbylých osm jazyků (512 kusů). Hrubá síla nad druhým seznamem zůstává zaparkovaná, poběží jen nad programy, které síto pustí nad nulu.
+
+## 16. 10. 2026
+
+- 02:55 · **Síto umí homofony: jedno písmeno → 2 nebo 3 položky startovního kruhu (z opakovaných textů kruhu: `l` 5×, `r`/`s`/`y` 3×), položka se volí dokola (`cycle`), podle předchozího písmene (`prev`) nebo podle místa ve slově (`pos`); `prev` a `pos` jsou nejmenší šifra se stavem.** Brána drží: zasazená šifra s homofony 28 až 31 měr z 36 (bez nich 23 v témže běhu), nula jde stejnou cestou, bez homofonů je výstup bit po bitu stejný jako dřív; čas na program stejný. Do fronty 180 střípků: 29 298 programů v1 nad nulou × 6 variant, řez 2/3. → `scripts/lamac_sito.py --homophones --choose`, `tests/test_lamac_sito.py`
+- 02:40 · **Teorie pro zbylých osm jazyků ve frontě** (`o2_v13_page`, `o2_v13_pageline` × mhg, oldczech, frm, enhg, me, castilian, occitan, italianmed; 8 fází × 4 seedy = 512 kusů). Jeden běh teorie stojí 2 až 3 jádro-hodiny (kus 1 až 23 min), ne 544, jak říkal ranní odhad z 1,2 tahu/s. → `docs/EXPERIMENTY.md` až po verdiktech
 
 ## 15. 10. 2026
 
