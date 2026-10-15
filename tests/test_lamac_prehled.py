@@ -160,8 +160,9 @@ def test_host_header_counts_families_and_waiting_line_groups(monkeypatch):
     rows = [Row("sito_1of120_ofr_c23", host="t14", order=0), Row("sito_2of120_ofr_c23", host="t14", order=0), Row("teorie_o2_v1_page_ofr", host="t14", order=0), Row("jadro_letter_me", host="t14", order=3), Row("hruba_0of4_latin", host="rfoxstaging", order=3)]
     assert prehled.host_header(rows, "t14") == "── t14 ──  běží 3: síto 2, teorie 1"
     view(monkeypatch, ["hruba: --shard 0 --shards 4 --lang latin", "jadro: --unit letter --lang me"])
-    assert prehled.waiting_lines(rows) == ["── fronta: čeká 2 úloh: hrubá síla 1, jádra 1 ──", "── rozdělané checkpointy bez běžícího stroje: hrubá síla 1, jádra 1 ──"]
-    assert prehled.waiting_lines(rows[:3]) == ["── fronta: čeká 2 úloh: hrubá síla 1, jádra 1 ──"]
+    assert prehled.queue_families() == " (hrubá síla 1, jádra 1)"
+    assert prehled.waiting_lines(rows) == ["── rozdělané checkpointy bez běžícího stroje: hrubá síla 1, jádra 1 ──"]
+    assert prehled.waiting_lines(rows[:3]) == []
     monkeypatch.setattr(prehled, "store", lambda: None)
     assert prehled.waiting_lines(rows) == ["── rozdělané checkpointy bez běžícího stroje: hrubá síla 1, jádra 1 ──"]
     assert prehled.waiting_lines([]) == []
@@ -180,13 +181,13 @@ def test_queue_line_is_exact_by_family_and_names_checkpoints_without_a_message(m
     rows = [Row("hruba_0of4_latin", host="?", order=3), Row("hruba_1of4_latin", host="?", order=3), Row("teorie_o2_v13_page_s6_ofr", host="?", order=3)]
     lines = ["hruba: --shard 0 --shards 4 --lang latin", "teorie: --open 2 --out 13 --state page --sample 6 --lang ofr", "teorie: --open 2 --out 13 --state page --sample 6 --lang latin", "sito: --shard 3 --shards 120 --lang ofr --cuts 23"]
     view(monkeypatch, lines, ["hruba", "pomalu", "skipped", "sito"])
+    assert prehled.queue_families() == " (teorie 2, hrubá síla 1, síto 1 · odložených (skip) 1)"
     assert prehled.waiting_lines(rows) == [
-        "── fronta: čeká 4 úloh: teorie 2, hrubá síla 1, síto 1 · z toho odložených (skip) 1 ──",
         "── rozdělané checkpointy bez běžícího stroje: hrubá síla 2, teorie 1 ──",
         "── checkpointy bez zprávy ve frontě: hrubá síla 1 ──",
     ]
     view(monkeypatch, [])
-    assert prehled.waiting_lines([]) == ["── fronta: čeká 0 úloh ──"]
+    assert prehled.waiting_lines([]) == [] and prehled.queue_families() == ""
 
 
 def test_a_message_in_flight_without_a_record_is_counted(monkeypatch):
@@ -202,7 +203,7 @@ def test_job_lines_put_shards_under_their_machine_and_leave_finished_out(monkeyp
     lines = prehled.job_lines([shard, done], 230)
     assert lines[0] == "── vps ──  běží 1: síto 1"
     assert lines[1].startswith("  síto 2/3, střípek 6/120") and "· k2 above sign = k2: ven · opiš značku" in lines[1]
-    assert lines[2:] == ["── fronta: čeká 0 úloh ──"]
+    assert lines[2:] == []
 
 
 def offline(monkeypatch):
@@ -221,8 +222,8 @@ def test_finished_section_closes_both_layouts(monkeypatch):
     ]
     for lines in (prehled.overview_lines(rows, 200), prehled.column_lines(rows, 200, 200), prehled.column_lines(rows, 200, 10)):
         assert lines[0].split("  ", 1)[1].startswith("běží 1 · hotových, čeká na zápis 1 · ztichlo 0")
-        assert lines[1].startswith("   fronta: čeká 5 · v letu 1 · výsledků k vyzvednutí 0 · DLQ 0")
-        order = [next(i for i, line in enumerate(lines) if line.startswith(head)) for head in ("── rpi5 ──", "── fronta: čeká 5 úloh: jádra 5 ──", "── rozdělané checkpointy bez běžícího stroje: hrubá síla 1 ──", "── hrubá síla přes programy kola ──", "── síto programů kola ──", "── hotovo, čeká na zápis: 1 ──")]
+        assert lines[1].startswith("   fronta: čeká 5 (jádra 5) · v letu 1 · výsledků k vyzvednutí 0 · DLQ 0")
+        order = [next(i for i, line in enumerate(lines) if line.startswith(head)) for head in ("── rpi5 ──", "── rozdělané checkpointy bez běžícího stroje: hrubá síla 1 ──", "── hrubá síla přes programy kola ──", "── síto programů kola ──", "── hotovo, čeká na zápis: 1 ──")]
         assert order == sorted(order)
         assert "jádro slova → písmeno" in lines[-1] and lines[-2] == "── hotovo, čeká na zápis: 1 ──"
 

@@ -446,6 +446,18 @@ def finished_lines(rows: list[Row], width: int) -> list[str]:
     return lines
 
 
+def queue_families() -> str:
+    """` (síto 1742, hrubá síla 1440 · odložených (skip) 3)` for the queue line of the header, from peek; empty without a store."""
+    view = store()
+    if view is None:
+        return ""
+    waiting = waiting_names(view)
+    families = Counter(family_word(name) for name, _ in waiting)
+    parked = sum(topic == "skipped" for _, topic in waiting)
+    inside = by_count(families) + (f" · odložených (skip) {parked}" if parked else "")
+    return f" ({inside})" if inside else ""
+
+
 def waiting_lines(rows: list[Row]) -> list[str]:
     """
     The queue's waiting messages by family (read with peek, nothing taken), the unfinished checkpoints no machine
@@ -462,7 +474,6 @@ def waiting_lines(rows: list[Row]) -> list[str]:
         total = view.counts["ceka"]
         families = Counter(family_word(name) for name, _ in waiting)
         parked = sum(topic == "skipped" for _, topic in waiting)
-        lines.append(f"── fronta: čeká {total} úloh" + (f": {by_count(families)}" if families else "") + (f" · z toho odložených (skip) {parked}" if parked else "") + " ──")
     if idle:
         lines.append(f"── rozdělané checkpointy bez běžícího stroje: {by_count(Counter(family_word(name) for name in idle))} ──")
     if view is None:
@@ -509,7 +520,7 @@ def header_lines(rows: list[Row]) -> list[str]:
     lines = [f"{time.strftime('%H:%M:%S')}  běží {sum(r.order == 0 for r in alive)} · hotových, čeká na zápis {sum(r.order == 2 for r in alive if not is_shard(r.name))} · ztichlo {sum(r.order == 1 for r in alive)}   naděje: ○○○○ žádná · ●●●● velká · ···· neví"]
     q = queue_counts()
     if q:
-        lines.append(f"   fronta: čeká {q['ceka']} · v letu {q['bezi']} · výsledků k vyzvednutí {q['vysledky']} · DLQ {q['dlq']}" + ("   ← spadlé čekají na opravu" if q["dlq"] else ""))
+        lines.append(f"   fronta: čeká {q['ceka']}{queue_families()} · v letu {q['bezi']} · výsledků k vyzvednutí {q['vysledky']} · DLQ {q['dlq']}" + ("   ← spadlé čekají na opravu" if q["dlq"] else ""))
     lines += machine_lines()
     for host, host_rows in dead.items():
         lines.append(f"   {host} vypadl: {len(host_rows)} úloh stojí, poslední stav před {span(max(r.age for r in host_rows if r.age is not None))}")
@@ -796,7 +807,15 @@ def machine_lines() -> list[str]:
     view = store()
     if view is None:
         return []
-    return [machine_line(host, view.machines.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(view.machines), key=host_order)]
+    lines = [machine_line(host, view.machines.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(view.machines), key=host_order)]
+    busy, slots, alive = pool_cores(view.machines)
+    return lines + [f"   celkem       počítá {busy} jader z {slots} na {alive} strojích"]
+
+
+def pool_cores(machines: dict[str, dict]) -> tuple[int, int, int]:
+    """(busy cores, slots, machines beating) over every machine with a beat."""
+    beating = [b for b in machines.values() if b]
+    return sum(int(b.get("running") or 0) for b in beating), sum(int(b.get("slots") or 0) for b in beating), len(beating)
 
 
 def machine_line(host: str, beat: dict | None, now: float) -> str:

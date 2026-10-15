@@ -99,6 +99,8 @@ def machines_html() -> str:
             f'<td class="num">{beat["available_mb"] / 1024:.1f} GB</td><td class="num">{nice}</td>'
             f'<td class="num">před {max(0, now - beat["time"]):.0f} s</td></tr>'
         )
+    busy, slots, alive = lamac_prehled.pool_cores(view.machines)
+    cells.append(f'<tr class="total"><td>celkem</td><td></td><td class="num">{busy}/{slots}</td><td colspan="3">počítá {busy} jader z {slots} na {alive} strojích</td></tr>')
     head = "<tr><th>stroj</th><th>stav</th><th>běží/sloty</th><th>volná paměť</th><th>nice</th><th>hlásí se</th></tr>"
     return f'<section><h2>Stroje</h2><div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div></section>'
 
@@ -149,7 +151,9 @@ def queue_html(rows: list[Row]) -> str:
     lines = [line.strip("─ ") for line in lamac_prehled.waiting_lines(rows)]
     if not lines:
         return ""
-    return '<section class="queue"><h2>Fronta</h2>' + "".join(f'<p class="line">{esc(line)}</p>' for line in lines) + "</section>"
+    if not lines:
+        return ""
+    return '<section class="queue">' + "".join(f'<p class="line">{esc(line)}</p>' for line in lines) + "</section>"
 
 
 def results_html(rows: list[Row]) -> str:
@@ -255,6 +259,7 @@ PAGE = """<!doctype html>
 """
 
 CSS = """
+tr.total td { font-weight: 600; border-top: 2px solid var(--line, #ccc); }
 :root { --bg: #f6f5f1; --card: #ffffff; --ink: #24282d; --muted: #7a7f86; --line: #e2e0d9; --accent: #3c6e8f; --hope: #c08a2e; --warn: #a8473a; }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #1b1d20; --card: #23262a; --ink: #e3e1dc; --muted: #8d9198; --line: #34383d; --accent: #6fa3c4; --hope: #d9a548; --warn: #d0715f; }
