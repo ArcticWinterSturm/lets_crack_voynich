@@ -437,8 +437,8 @@ p { margin: 3px 0; }
 .when, .legend, .job, .sentence { color: var(--muted); }
 .job { font-size: .8em; font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; }
 .sentence { font-style: italic; margin-bottom: 8px; }
-.hint { color: var(--muted); font-size: .9em; margin: 0 0 8px; max-width: 80ch; }
-.intro p { margin: 4px 0 8px; max-width: 80ch; }
+.hint { color: var(--muted); font-size: .9em; margin: 0 0 8px; }
+.intro p { margin: 4px 0 8px; }
 .intro a, .links a { color: var(--accent); }
 .legendbox { border: 1px dashed var(--line); border-radius: 6px; padding: 6px 10px; margin: 0 0 10px; font-size: .9em; color: var(--muted); }
 .legendbox .item { white-space: nowrap; margin-right: 10px; }
