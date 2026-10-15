@@ -128,6 +128,31 @@ def test_bootstrap_installs_everything_and_is_idempotent(machine, monkeypatch):
     assert "--slots 2 --python" in unit and unit.count("ExecStart=") == 1
 
 
+def test_owner_notes_and_scripts(tmp_path):
+    tree = tmp_path / "voynich"
+    written = bootstrap.write_owner_notes(tmp_path, tree, "kamos1", 2, root=False)
+    assert [p.name for p in written] == ["README.md", "voynich-start.sh", "voynich-stop.sh", "voynich-slots.sh"]
+    readme = (tmp_path / "README.md").read_text()
+    assert readme.startswith(bootstrap.NOTES_MARK)
+    assert "systemctl --user stop voynich-lamac-queue" in readme and "nejvýš 2 naráz" in readme
+    assert "lamac_dashboard.html" in readme and "loginctl disable-linger" in readme
+    for name in ("voynich-start.sh", "voynich-stop.sh", "voynich-slots.sh"):
+        assert stat.S_IMODE((tmp_path / name).stat().st_mode) == 0o755
+        assert (tmp_path / name).read_text().startswith("#!/bin/sh\n")
+    assert "systemctl --user start voynich-lamac-queue" in (tmp_path / "voynich-start.sh").read_text()
+    assert f"lamac_api.py command kamos1 slots \"$1\"" in (tmp_path / "voynich-slots.sh").read_text()
+    assert f"cd {tree / 'data'}" in (tmp_path / "voynich-slots.sh").read_text()
+
+    bootstrap.write_owner_notes(tmp_path, tree, "kamos1", 2, root=False)
+    assert not (tmp_path / "README-voynich.md").exists(), "our own README is rewritten in place"
+    (tmp_path / "README.md").write_text("the owner's own notes\n")
+    written = bootstrap.write_owner_notes(tmp_path, tree, "kamos1", 2, root=False)
+    assert written[0].name == "README-voynich.md" and (tmp_path / "README.md").read_text() == "the owner's own notes\n"
+
+    as_root = bootstrap.owner_readme(Path("/root/voynich"), "kamos2", 8, root=True)
+    assert "systemctl stop voynich-lamac-queue" in as_root and "--user" not in as_root and "disable-linger" not in as_root
+
+
 def test_root_gets_a_system_unit(tmp_path):
     unit = bootstrap.unit_text(Path("/root/voynich"), "kamos2", 8, True, root=True)
     assert "WantedBy=multi-user.target" in unit

@@ -16,7 +16,12 @@ Steps, each one idempotent (a second run updates config, code, data and unit, du
 5. `uv sync --python 3.14` in <tree>, 3.13 when 3.14 fails.
 6. The systemd unit voynich-lamac-queue: a user unit plus `loginctl enable-linger` for a normal user, a system
    unit for root; daemon-reload, enable, restart (SIGTERM drains the jobs, their checkpoints are kept).
-7. The unit's state and the last lines of the runner's log.
+7. Notes for the machine's owner in the home directory: README.md (Czech: what runs here, what it costs, how
+   to stop, start, throttle, sleep and remove it; a README.md that is not ours is left alone and the notes go
+   to README-voynich.md) and the scripts voynich-start.sh, voynich-stop.sh, voynich-slots.sh (RemoteFox
+   15 Oct 2026: "hoď mu tam README.md s infem jak to stopnout, nastartovat, throttlovat … pridej mu tam
+   start a stop sh scripty").
+8. The unit's state and the last lines of the runner's log.
 
 On the new machine (the token comes from `lamac_api_setup.py one --host <host>`):
 curl -fsS https://storage.rfox.eu/voynich_bootstrap.py | python3 - <host> <token> [--slots N] [--no-all-cores] [--tree ~/voynich] [--url https://api.rfox.eu]
@@ -78,6 +83,8 @@ def main() -> None:
     unit.parent.mkdir(parents=True, exist_ok=True)
     unit.write_text(unit_text(tree, args.host, args.slots, args.all_cores, root))
     print(f"unit: {unit}", flush=True)
+    for path in write_owner_notes(Path.home(), tree, args.host, args.slots, root):
+        print(f"notes: {path}", flush=True)
     start_unit(root)
     show_state(root, tree / "data" / f"lamac_queue_{args.host}.log")
 
@@ -243,6 +250,101 @@ StandardError=inherit
 [Install]
 WantedBy={"multi-user.target" if root else "default.target"}
 """
+
+
+NOTES_MARK = "<!-- voynich breaker notes -->"
+
+
+def write_owner_notes(home: Path, tree: Path, host: str, slots: int, root: bool) -> list[Path]:
+    """README.md (or README-voynich.md when a foreign README.md is there) and the three scripts, mode 755."""
+    readme = home / "README.md"
+    if readme.exists() and NOTES_MARK not in readme.read_text(errors="replace"):
+        readme = home / "README-voynich.md"
+    readme.write_text(owner_readme(tree, host, slots, root))
+    written = [readme]
+    for name, body in owner_scripts(tree, host, root).items():
+        path = home / name
+        path.write_text(body)
+        path.chmod(0o755)
+        written.append(path)
+    return written
+
+
+def owner_readme(tree: Path, host: str, slots: int, root: bool) -> str:
+    ctl = " ".join(systemctl(root))
+    log = tree / "data" / f"lamac_queue_{host}.log"
+    return f"""{NOTES_MARK}
+# Co tu běží: lamač Voynichova rukopisu
+
+Tenhle stroj (`{host}`) je jedním z počítačů, které hrubou silou zkoušejí postupy šifrování Voynichova
+rukopisu (projekt RemoteFoxe, https://github.com/Bystroushaak/lets_crack_voynich). Co se právě počítá a jak
+je na tom tenhle stroj, ukazuje stránka http://kitakitsune.org/sync/tmp/voynich/data/lamac_dashboard.html.
+
+Všechno běží pod jednou systemd službou `{UNIT}`. Ta si z fronty bere úlohy a pouští je jako podprocesy,
+nejvýš {slots} naráz (jedna úloha = jedno jádro). Kód a data jsou v `{tree}`, log v `{log}`.
+
+## Co to žere
+
+- CPU: až {slots} jader, všechno s `nice 19`, takže cokoli jiného na stroji dostane přednost.
+- Paměť: zhruba 0,3 až 1 GB na úlohu; když volné paměti zbývá pod 1,2 GB, runner další úlohu nebere.
+- Disk: pár set MB v `{tree}`. Síť: jen malé zprávy do fronty, žádné stahování dat za běhu.
+
+## Zastavit a spustit
+
+```
+./voynich-stop.sh      # zastaví službu; běžící úlohy se do 200 s uloží a vrátí do fronty, nic se neztratí
+./voynich-start.sh     # spustí službu znova, úlohy pokračují tam, kde skončily
+```
+
+Totéž ručně: `{ctl} stop {UNIT}` a `{ctl} start {UNIT}`. Stav: `{ctl} status {UNIT}`,
+poslední řádky logu: `tail -n 30 {log}`.
+
+## Přiškrtit
+
+```
+./voynich-slots.sh 1   # nejvýš jedna úloha naráz (1 jádro); přebytečné úlohy se uloží a vrátí do fronty
+./voynich-slots.sh {slots}   # zpátky na plný počet
+```
+
+Změna platí do další změny, přežije i restart služby. Úplné ticho = `./voynich-stop.sh`.
+
+## Uspání, restart, výpadek sítě
+
+Nic není potřeba řešit. Výpadek nebo spánek do 15 minut si úlohy nevšimnou a dopočítají se. Po delším
+výpadku si rozdělanou úlohu vezme jiný stroj z posledního uloženého stavu a tady se po probuzení sama
+ukončí do pár sekund. Po restartu stroje se služba spustí sama.
+
+## Úplně odstranit
+
+```
+./voynich-stop.sh
+{ctl} disable {UNIT}
+rm -rf {tree} {unit_path(root)}{"" if root else " && loginctl disable-linger"}
+rm -f ~/.config/voynich/rfox_api.toml ~/voynich-start.sh ~/voynich-stop.sh ~/voynich-slots.sh
+```
+
+Kdyby cokoli: RemoteFox.
+"""
+
+
+def owner_scripts(tree: Path, host: str, root: bool) -> dict[str, str]:
+    ctl = " ".join(systemctl(root))
+    python = tree / ".venv" / "bin" / "python"
+    return {
+        "voynich-start.sh": f"""#!/bin/sh
+# Voynich breaker: start the runner service; the jobs go on from their saved state.
+{ctl} start {UNIT} && {ctl} --no-pager status {UNIT} | head -n 5
+""",
+        "voynich-stop.sh": f"""#!/bin/sh
+# Voynich breaker: stop the runner service; running jobs save their state (up to 200 s) and go back to the queue.
+{ctl} stop {UNIT} && {ctl} --no-pager status {UNIT} | head -n 3
+""",
+        "voynich-slots.sh": f"""#!/bin/sh
+# Voynich breaker: at most N jobs at once on this machine (N = cores used); the order goes through the queue's store.
+[ -n "$1" ] || {{ echo "usage: $0 N"; exit 2; }}
+cd {tree / "data"} && PYTHONPATH=../scripts exec {python} ../scripts/lamac_api.py command {host} slots "$1"
+""",
+    }
 
 
 def start_unit(root: bool) -> None:
