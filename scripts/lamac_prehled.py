@@ -6,14 +6,14 @@ program it is on, in words. Then the finished jobs waiting for their write-up, t
 and below the results by family, each opened by the sentence of what it computes: the brute force per language,
 the sieve per cuts with the best programs over their null (a program whose null failed or found no book word is
 counted, never ranked). A machine whose jobs all went quiet is one line ("vypadl"). The old table (jazykovost
-in percent, states, nulls, gain, lexicon, key given back, chance) is kept under --tabulka.
+in percent, states, nulls, gain, lexicon, key given back, chance) is kept under --table.
 
 Source of truth is the checkpoint (data/checkpoints/<job>.json: finished phases with their bits and seconds,
 `finished`); the status file (data/lamac_status/<job>.txt) adds the live progress and the host, and is called
 quiet when it is older than --stale minutes while the job is not finished. The status of a finished job is
 moved to data/lamac_status/hotovo/. A finished job stays in the overview until it is read and written up; then
-`--odloz <job>` puts its checkpoint and status into zpracovano/ and it leaves the overview (RemoteFox, 13 Oct
-2026). The verdict follows the rules of lamac.py: control passes with gain >= 0.1 over its null and at least
+`--put-aside <job>` puts its checkpoint and status into zpracovano/ and it leaves the overview (RemoteFox, 13 Oct
+2026); the job is deleted from the store only once its checkpoint lies in zpracovano/. The verdict follows the rules of lamac.py: control passes with gain >= 0.1 over its null and at least
 15 % of the planted cells given back; manuscript gain >= 0.1 and above twice the spread of the nulls is "nad
 nulou", below 0.05 or inside the spread is NE; a wheel family reading worse with the wheel than with one key
 without it is NE as well.
@@ -25,7 +25,7 @@ projected length). It is a tilde estimate: null phases and key phases take about
 Run from the repository root (the files are synced from every machine; the staging ones by lamac_pull.py):
     ~/voynich_venv/bin/python3 scripts/lamac_prehled.py   (a venv outside the synced tree; .venv in the tree is synced and gets broken)
     watch -n 30 ~/voynich_venv/bin/python3 scripts/lamac_prehled.py
-    ~/voynich_venv/bin/python3 scripts/lamac_prehled.py --tabulka [--bity]
+    ~/voynich_venv/bin/python3 scripts/lamac_prehled.py --table [--bits]
 """
 
 from __future__ import annotations
@@ -43,8 +43,12 @@ import argparse
 import tempfile
 from pathlib import Path
 from collections import Counter
+from typing import TYPE_CHECKING
 from dataclasses import field
 from dataclasses import dataclass
+
+if TYPE_CHECKING:
+    from lamac_api import Api
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -163,19 +167,19 @@ def null_wordless(rec: dict) -> bool:
 
 def main() -> None:
     args = parse_args()
-    if args.odloz:
-        for name in args.odloz:
+    if args.put_aside:
+        for name in args.put_aside:
             put_aside(name)
         return
 
     rows = load_rows(args.stale)
-    if args.tabulka:
-        print_table(rows, args.bity)
+    if args.table:
+        print_table(rows, args.bits)
         return
 
     width, height = screen_size()
-    width = args.sirka or width
-    height = args.vyska or height
+    width = args.width or width
+    height = args.height or height
     if width >= 200:
         print_columns(rows, width, height)
     else:
@@ -848,11 +852,30 @@ def print_table(rows: list[Row], bits_too: bool) -> None:
         print(f"{r.name:<{width}}  {r.host:<12} {r.state[:30]:<30} {pct(r.pct_single):>8} {pct(r.pct_states):>6} {pct(r.pct_nulls):>6} {pct(r.pct_gain, '+'):>6} {pct(None if r.lexicon is None else r.lexicon * 100):>8} {pct(r.cells):>11} {('-' if r.score is None else f'{r.score:.0f}'):>6}{bits}  {r.verdict}")
 
 
-def put_aside(name: str) -> None:
+def put_aside(name: str, api: Api | None = None) -> None:
+    """
+    A written-up job out of the overview: its checkpoint (the store's first, when it got further than the local
+    one or there is no local one) and status files into zpracovano/, and only once the checkpoint lies there the
+    job is deleted from the store. With no checkpoint here or in the store nothing is moved and nothing deleted
+    (15 Oct 2026: the old order deleted 23 finished sieve shards from the store that had no local copy).
+    """
     from lamac_api import Api
-    api = Api.from_config_or_none()
-    if api is not None:
-        api.forget_job(name)
+    from lamac_api import checkpoint_progress
+
+    if api is None:
+        api = Api.from_config_or_none()
+    checkpoint = DATA / "checkpoints" / f"{name}.json"
+    aside = DATA / "checkpoints" / "zpracovano" / checkpoint.name
+    remote = api.fetch_checkpoint(name) if api is not None and not aside.exists() else None
+    if remote is None and not checkpoint.exists() and not aside.exists():
+        print(f"{name}: no checkpoint here or in the store, nothing moved, nothing deleted")
+        return
+
+    if remote is not None and (not checkpoint.exists() or checkpoint_progress(json.loads(remote)) > checkpoint_progress(json.loads(checkpoint.read_text()))):
+        tmp = checkpoint.with_suffix(".tmp")
+        tmp.write_bytes(remote)
+        tmp.replace(checkpoint)
+
     moved = []
     for folder, patterns in (("checkpoints", (f"{name}.json", f"{name}.lock*")), ("lamac_status", (f"{name}.txt",)), ("lamac_status/hotovo", (f"{name}.txt",))):
         for pattern in patterns:
@@ -861,7 +884,9 @@ def put_aside(name: str) -> None:
                 target.mkdir(parents=True, exist_ok=True)
                 path.replace(target / path.name)
                 moved.append(path.name)
-    print(f"{name}: odloženo {', '.join(moved) or 'nic'}")
+    if api is not None and aside.exists():
+        api.forget_job(name)
+    print(f"{name}: put aside {', '.join(moved) or 'nothing'}" + ("" if aside.exists() else "; NOT deleted from the store, no checkpoint in zpracovano/"))
 
 
 def host_from_queues(name: str) -> str:
@@ -954,12 +979,12 @@ def host_order(host: str) -> tuple[int, str]:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--odloz", nargs="*", help="jobs read and written up: their checkpoint and status go to zpracovano/ and leave the overview; the run files stay")
-    p.add_argument("--tabulka", action="store_true", help="the old table of percentages instead of the blocks")
-    p.add_argument("--bity", action="store_true", help="with --tabulka: show the raw bits beside the percentages")
+    p.add_argument("--put-aside", nargs="*", help="jobs read and written up: their checkpoint and status go to zpracovano/ and leave the overview; the run files stay")
+    p.add_argument("--table", action="store_true", help="the old table of percentages instead of the blocks")
+    p.add_argument("--bits", action="store_true", help="with --table: show the raw bits beside the percentages")
     p.add_argument("--stale", type=int, default=9, help="minutes after which a status without progress counts as quiet")
-    p.add_argument("--sirka", type=int, default=None, help="columns of the screen (job columns from 200 up); default from the terminal")
-    p.add_argument("--vyska", type=int, default=None, help="rows of the screen (how many job columns are needed); default from the terminal")
+    p.add_argument("--width", type=int, default=None, help="columns of the screen (job columns from 200 up); default from the terminal")
+    p.add_argument("--height", type=int, default=None, help="rows of the screen (how many job columns are needed); default from the terminal")
     return p.parse_args()
 
 

@@ -10,7 +10,7 @@ Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint is
            into the store for every running job, and its status file into the store for the overview;
            (3) the reaper: a job marked in flight whose heartbeat is gone (the machine died) is put back by
            whoever notices; (4) free slots are filled from the queue in the order of topics the store's `voynich/priorita` gives
-           (lamac_api.py priorita), topic `hruba` only on a machine with the tables file (VOYNICH_TABLES),
+           (lamac_api.py priority), topic `hruba` only on a machine with the tables file (VOYNICH_TABLES),
            `sito` only with the programs list, `test` (a small end-to-end check, `lamac_api.py add --topic test`,
            taken first when the priority puts it first) everywhere, `pomalu` last; a job of a family the priority calls slow is
            requeued under `pomalu` when taken; and only while MemAvailable stays above --mem-floor
@@ -24,16 +24,20 @@ Store      the job's status and checkpoint go into the store, not onto the disk 
            machine the store lists with a live pid takes a slot even outside this runner, and a job that finds
            another live holder with an older start in the store gives up (exit 3). The job's name (checkpoint,
            output) is derived from its arguments as lamac.py does.
-Stop       stop the runner by its PID or service (KillMode=process: the jobs go on; a runner that starts again
-           adopts them). Kill a job by its own PID: its message is put back when the runner sees it end; SIGTERM
-           makes a job save its checkpoint first (exit STOPPED). `lamac_queue.py --drain` (SIGUSR1 to the runner)
-           stops every job cleanly, puts the messages back and ends the runner: the machine leaves the pool.
+Stop       every machine runs exactly one runner, the unit voynich-lamac-queue, and stops it only by
+           `systemctl stop` (RemoteFox 15 Oct 2026: a restart is a stop of the service, never a kill): SIGTERM
+           to the runner is a drain, every job is asked to stop (SIGTERM: it saves its checkpoint, exit STOPPED),
+           the messages go back into the queue and the runner ends; KillMode=mixed then kills whatever of the
+           unit is left, TimeoutStopSec covers the DRAIN_SECONDS wait. `lamac_queue.py --drain` (SIGUSR1) does the
+           same drain by hand. Kill a single job by its own PID: its message is put back when the runner sees
+           it end.
 Orders     every round the runner reads `voynich/command/<host>` in the store (`lamac_api.py command <host> …`):
            `drain` as above, `restart` re-executes the runner with the same arguments (the code the synced tree
            holds now; running jobs go on and are adopted), `stop <job>` sends SIGTERM to one job here. The answer
            goes to `voynich/command_ack/<host>`, so no ssh is needed to reload a machine (RemoteFox 14 Oct).
 
-Run from data/ (the Pi and the VPS run it as the user unit voynich-lamac-queue):
+Run from data/ (user unit voynich-lamac-queue on rpi5, vps, shoggden, bherzet; system unit on rfoxplayground
+and rfoxstaging):
 PYTHONPATH=../scripts python ../scripts/lamac_queue.py [--slots 3] [--python ~/voynich_venv/bin/python3]
 """
 
@@ -89,22 +93,24 @@ def main() -> None:
     args = parse_args()
     if args.drain:
         drain_running_runner()
-        for name in stop_orphans(set(), "odhlášení stroje"):
-            print(f"osiřelý proces {name} dostal SIGTERM", flush=True)
+        for name in stop_orphans(set(), "machine leaving the pool"):
+            print(f"orphan process {name} got SIGTERM", flush=True)
         return
     cores = os.cpu_count() or 2
     free = cores if args.all_cores else max(1, cores - 1)
     if args.slots > free:
-        log(f"míst {args.slots} -> {free}: " + ("tolik je jader" if args.all_cores else "jedno jádro zůstává volné (RemoteFox 14. 10.)"))
+        log(f"slots {args.slots} -> {free}: " + ("that many cores" if args.all_cores else "one core stays free (RemoteFox 14 Oct)"))
         args.slots = free
     runner = Runner(Api.from_config(), args.slots, args.python, table_topics(), mem_floor_mb=args.mem_floor, all_cores=args.all_cores)
-    log(f"fronta {runner.api.url}, stroj {runner.api.host}, míst {args.slots}, tabulky {', '.join(runner.tables) or 'ne'}, paměť teď {available_mb()} MB, práh {args.mem_floor} MB")
+    log(f"queue {runner.api.url}, machine {runner.api.host}, slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {available_mb()} MB, floor {args.mem_floor} MB")
+    draining = []
+    signal.signal(signal.SIGUSR1, lambda signum, frame: draining.append(signum))
+    signal.signal(signal.SIGTERM, lambda signum, frame: draining.append(signum))
     runner.adopt_running()
     runner.start_heartbeats(Api.from_config())
-    draining = []
-    signal.signal(signal.SIGUSR1, lambda signum, frame: draining.append(True))
     while True:
         if draining:
+            log(f"{signal.Signals(draining[0]).name}: draining")
             runner.drain()
             return
         try:
@@ -116,7 +122,7 @@ def main() -> None:
                 os.execv(sys.executable, [sys.executable, *sys.argv])
             runner.round()
         except (urllib.error.URLError, OSError, ValueError) as error:
-            log(f"kolo neprošlo, zkusím za chvíli: {type(error).__name__}: {str(error)[:120]}")
+            log(f"round failed, retrying shortly: {type(error).__name__}: {str(error)[:120]}")
         time.sleep(POLL_SECONDS)
 
 
@@ -134,7 +140,7 @@ def drain_running_runner() -> None:
         if b"lamac_queue.py" in cmd and b"--drain" not in cmd:
             pids.append(int(d.name))
     if not pids:
-        print("žádný runner tu neběží", flush=True)
+        print("no runner running here", flush=True)
         return
     for pid in pids:
         os.kill(pid, signal.SIGUSR1)
@@ -142,7 +148,7 @@ def drain_running_runner() -> None:
     while any(lamac.pid_alive(str(pid)) for pid in pids) and waited < DRAIN_SECONDS + 30:
         time.sleep(2)
         waited += 2
-    print("stroj odhlášen" if not any(lamac.pid_alive(str(pid)) for pid in pids) else "runner se nezastavil včas", flush=True)
+    print("machine left the pool" if not any(lamac.pid_alive(str(pid)) for pid in pids) else "the runner did not stop in time", flush=True)
 
 
 @dataclass
@@ -216,19 +222,19 @@ class Runner:
             proc = Adopted(int(info["pid"]), name, self.is_finished)
             ended = proc.poll()
             self.running[name] = Running(Job([]), proc, info["receipt"], topic_of_name(name, slow))
-            log(f"{name}: běží tu z dřívějška (PID {info['pid']}), hlídám ji dál" if ended is None else f"{name}: skončila tu mezitím (PID {info['pid']}, kód {ended}), vyřídím ji")
-        stop_orphans({r.proc.pid for r in self.running.values()}, "start runneru", self.kill or os.kill, self.processes or breaker_processes)
+            log(f"{name}: running here from before (PID {info['pid']}), watching it" if ended is None else f"{name}: ended here meanwhile (PID {info['pid']}, code {ended}), settling it")
+        stop_orphans({r.proc.pid for r in self.running.values()}, "runner start", self.kill or os.kill, self.processes or breaker_processes)
 
     def drain(self) -> None:
         """Every running job is asked to stop (SIGTERM: it saves its checkpoint and exits STOPPED), the messages
         go back into the queue, then the runner ends: the machine leaves the pool with nothing lost."""
-        log(f"odhlašuji stroj: zastavuji {len(self.running)} úloh")
+        log(f"leaving the pool: stopping {len(self.running)} jobs")
         for r in self.running.values():
             try:
                 (self.kill or os.kill)(r.proc.pid, signal.SIGTERM)
             except OSError:
                 pass
-        stop_orphans({r.proc.pid for r in self.running.values()}, "odhlášení stroje", self.kill or os.kill, self.processes or breaker_processes)
+        stop_orphans({r.proc.pid for r in self.running.values()}, "machine leaving the pool", self.kill or os.kill, self.processes or breaker_processes)
         waited = 0
         while any(r.proc.poll() is None for r in self.running.values()) and waited < DRAIN_SECONDS:
             time.sleep(2)
@@ -237,7 +243,7 @@ class Runner:
         for name, r in list(self.running.items()):
             self.api.put_back(r.receipt)
             self.api.clear_inflight(name)
-            log(f"{name}: nezastavila se včas, zpráva vrácena do fronty (checkpoint z posledního uložení)")
+            log(f"{name}: did not stop in time, message put back into the queue (checkpoint from the last save)")
         self.running.clear()
 
     def obey(self) -> str | None:
@@ -292,7 +298,7 @@ class Runner:
                     try:
                         api.beat(name)
                     except (urllib.error.URLError, OSError, ValueError) as error:
-                        log(f"tep {name} neprošel: {type(error).__name__}: {str(error)[:80]}")
+                        log(f"heartbeat of {name} failed: {type(error).__name__}: {str(error)[:80]}")
                         break
         self.beating = True
         threading.Thread(target=loop, name="heartbeats", daemon=True).start()
@@ -306,31 +312,31 @@ class Runner:
                 self.api.post_result(name, shlex.join(r.job.args), status_text(self.api, name))
                 self.api.ack(r.receipt)
                 self.api.clear_inflight(name)
-                log(f"hotovo {name}, odškrtnuto ve frontě, výsledek čeká na zápis")
+                log(f"finished {name}, acked in the queue, the result waits to be written up")
             elif r.proc.returncode == TAKEN_ELSEWHERE:
                 self.api.ack(r.receipt)
-                log(f"{name}: vzal si ji jiný stroj, nechávám mu ji")
+                log(f"{name}: another machine took it, leaving it there")
             elif r.proc.returncode == STOPPED:
                 self.api.put_back(r.receipt)
                 self.api.clear_inflight(name)
-                log(f"{name} zastavena na požádání, checkpoint uložen, vrácena do fronty")
+                log(f"{name} stopped on request, checkpoint saved, put back into the queue")
             elif r.proc.returncode > 0:
                 err = Path(f"lamac_{name}.err")
                 receipt = self.api.dead_letter(name, shlex.join(r.job.args), r.proc.returncode, err.read_text(errors="replace") if err.exists() else "")
                 self.api.ack(r.receipt)
                 self.api.clear_inflight(name)
-                log(f"spadla {name} (návratový kód {r.proc.returncode}), uložena do DLQ {receipt}; čeká na opravu")
+                log(f"{name} crashed (exit code {r.proc.returncode}), stored in the DLQ as {receipt}; waits for a fix")
             elif r.proc.returncode == VANISHED:
                 self.api.put_back(r.receipt)
                 self.api.clear_inflight(name)
-                log(f"{name} tu už neběží (adoptovaná, bez návratového kódu), vrácena do fronty")
+                log(f"{name} no longer runs here (adopted, no exit code), put back into the queue")
             else:
                 self.api.put_back(r.receipt)
                 self.api.clear_inflight(name)
                 asked = -r.proc.returncode == signal.SIGTERM
                 if not asked:
                     self.failed_at[name] = time.time()
-                log(f"zabita {name} (signál {-r.proc.returncode}), vrácena do fronty" + ("" if asked else "; tady ji hodinu neberu"))
+                log(f"{name} killed (signal {-r.proc.returncode}), put back into the queue" + ("" if asked else "; not taken here for an hour"))
 
     def heartbeats(self) -> None:
         for name in self.running:
@@ -347,7 +353,7 @@ class Runner:
                 continue
             returned = self.api.put_back(info["receipt"])
             self.api.clear_inflight(name)
-            log(f"{name}: bez tepu (naposled {info.get('host', '?')}), " + ("vrácena do fronty" if returned else "zpráva už byla vyřízena, záznam smazán"))
+            log(f"{name}: no heartbeat (last on {info.get('host', '?')}), " + ("put back into the queue" if returned else "message already settled, record deleted"))
 
     def is_finished(self, name: str) -> bool:
         """Finished on this disk (a phase end or a put-aside file) or in the store."""
@@ -367,7 +373,7 @@ class Runner:
         while busy < self.slots:
             available = (self.free_mb or available_mb)()
             if available < self.mem_floor_mb:
-                self.note("pamet", f"volné paměti {available} MB, práh {self.mem_floor_mb} MB: další úlohu nespouštím, aby stroj nespadl na OOM")
+                self.note("memory", f"free {available} MB, floor {self.mem_floor_mb} MB: no further job launched, so the machine does not hit OOM")
                 self.make_room(topics)
                 break
             taken, taken_topic = None, None
@@ -383,34 +389,34 @@ class Runner:
             took_any = True
             if slow and job.name.startswith(slow) and taken_topic != "pomalu":
                 self.api.requeue_as(receipt, line, "pomalu")
-                self.note(job.name, "rodina je pomalá podle priority, zpráva přeznačena na pomalu")
+                self.note(job.name, "the priority calls this family slow, message requeued under pomalu")
                 continue
             if self.is_finished(job.name):
                 self.api.post_result(job.name, line, status_text(self.api, job.name))
                 self.api.ack(receipt)
                 self.api.clear_inflight(job.name)
-                log(f"{job.name}: checkpoint říká hotovo, odškrtnuto, výsledek čeká na zápis")
+                log(f"{job.name}: checkpoint says finished, acked, the result waits to be written up")
                 continue
             if job.name in self.running or job.name in held_here:
                 self.api.put_back(receipt)
-                self.note(job.name, "už tu běží, zprávu vracím")
+                self.note(job.name, "already running here, message put back")
                 break
             if time.time() - self.failed_at.get(job.name, 0) < FAIL_COOLDOWN:
                 cooled.append(receipt)
-                self.note(job.name, "zabita tu před chvílí, hodinu ji sem nepouštím; zprávu vrátím na konci kola")
+                self.note(job.name, "stopped or killed here recently, not taken here for an hour; message put back at the end of the round")
                 continue
             proc = (self.launch or launch)(job, self.python)
             self.running[job.name] = Running(job, proc, receipt, taken_topic)
             self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"))
             busy += 1
-            self.noted.discard("pamet")
-            log(f"spuštěna {job.name}, PID {proc.pid}")
+            self.noted.discard("memory")
+            log(f"launched {job.name}, PID {proc.pid}")
             time.sleep(LAUNCH_SETTLE_SECONDS)
         for receipt in cooled:
             self.api.put_back(receipt)
         empty = busy < self.slots and not took_any
         if empty and not self.idle:
-            log("fronta prázdná, čekám na nové úlohy")
+            log("queue empty, waiting for new jobs")
         self.idle = empty
 
     def make_room(self, topics: list[str]) -> None:
@@ -433,7 +439,7 @@ class Runner:
             (self.kill or os.kill)(lowest.proc.pid, signal.SIGTERM)
             lowest.stopping = True
             self.failed_at[name] = time.time()
-            log(f"{name} ({lowest.topic}) ustupuje čekající úloze {Job(shlex.split(taken[1])).name} ({topic}): SIGTERM, zpráva se vrátí po uložení")
+            log(f"{name} ({lowest.topic}) yields to the waiting job {Job(shlex.split(taken[1])).name} ({topic}): SIGTERM, its message returns after the save")
             return
 
     def note(self, key: str, text: str) -> None:
@@ -505,7 +511,7 @@ def stop_orphans(known: set[int], why: str, kill=os.kill, processes=breaker_proc
             kill(pid, signal.SIGTERM)
         except OSError:
             continue
-        log(f"{name} (PID {pid}): osiřelý proces, tenhle runner ho nedrží, SIGTERM ({why})")
+        log(f"{name} (PID {pid}): orphan process, not held by this runner, SIGTERM ({why})")
         stopped.append(name)
     return stopped
 
@@ -580,7 +586,7 @@ def launch(job: Job, python: str) -> subprocess.Popen:
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--slots", type=int, default=3)
-    p.add_argument("--drain", action="store_true", help="take this machine out of the pool: the running runner stops its jobs cleanly (checkpoints saved), puts them back into the queue and ends")
+    p.add_argument("--drain", action="store_true", help="take this machine out of the pool by hand (SIGUSR1, the same drain as systemctl stop): the running runner stops its jobs cleanly (checkpoints saved), puts them back into the queue and ends")
     p.add_argument("--all-cores", action="store_true", help="slots may use every core (staging, shoggden: RemoteFox 14 Oct); default keeps one core free")
     p.add_argument("--mem-floor", type=int, default=1200, help="MB of MemAvailable that must stay free before another job is launched (a theory job takes about 1 GB)")
     p.add_argument("--python", default=sys.executable, help="the interpreter to run the breakers with")

@@ -697,3 +697,27 @@ def test_a_job_in_cooldown_does_not_block_the_jobs_behind_it(data_dir):
     r.round()
     assert [job.name for job, _ in procs] == ["teorie_o2_v1_page_s6_ofr_kontrola-null0_s2"]
     assert [line.split("--seed ")[1] for _, line, _ in api.visible] == ["1"]
+
+
+@pytest.mark.parametrize("signum", [queue.signal.SIGTERM, queue.signal.SIGUSR1])
+def test_sigterm_from_systemctl_stop_drains_like_sigusr1(data_dir, monkeypatch, signum):
+    """`systemctl stop` sends SIGTERM to the runner: it must drain (jobs save, messages go back), not die."""
+    import argparse
+    drained = []
+    previous = {s: queue.signal.getsignal(s) for s in (queue.signal.SIGTERM, queue.signal.SIGUSR1)}
+    args = argparse.Namespace(drain=False, slots=1, all_cores=True, mem_floor=0, python="python3")
+    monkeypatch.setattr(queue, "parse_args", lambda: args)
+    monkeypatch.setattr(queue.Api, "from_config", staticmethod(FakeApi))
+    monkeypatch.setattr(queue, "table_topics", list)
+    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(queue, "POLL_SECONDS", 0)
+    monkeypatch.setattr(Runner, "adopt_running", lambda self: None)
+    monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
+    monkeypatch.setattr(Runner, "round", lambda self: os.kill(os.getpid(), signum))
+    monkeypatch.setattr(Runner, "drain", lambda self: drained.append(True))
+    try:
+        queue.main()
+    finally:
+        for s, handler in previous.items():
+            queue.signal.signal(s, handler)
+    assert drained == [True]

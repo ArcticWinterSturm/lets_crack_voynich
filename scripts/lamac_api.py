@@ -7,13 +7,15 @@ the file never enters the synced tree.
 Queue  `voynich_lamac`: one message = one job line (the arguments of the breaker, as in lamac_fronta/*.job);
        topic `hruba` for brute-force shards (only machines with the tables file ask for it), `cpu` otherwise.
        `voynich/priorita` in the store says in which order the runners ask the topics and which families are
-       slow (topic `pomalu`, taken last); `lamac_api.py priorita sito cpu hruba_v2 hruba pomalu --pomalu teorie_`.
+       slow (topic `pomalu`, taken last); `lamac_api.py priority sito cpu hruba_v2 hruba pomalu --slow teorie_`.
        Messages have timeout 0: a taken job never comes back by itself; the runner that took it acks it when
        the job is finished, puts it back when the job was killed (by hand, by the kernel), and any runner puts
        back a job whose heartbeat in the store is gone (the machine died).
-Results `voynich_lamac_vysledky`: every finished job lands here (name, line, host, time, final status); the
-       assistant reads the queue now and then, verifies the result, writes it up (FAKTA, EXPERIMENTY, ZMENY) and
-       acks the message; the runner that finished it already took the next job, nothing waits for the write-up.
+Results `voynich_lamac_vysledky`: every finished job lands here (name, line, host, time, final status) and
+       leaves its finished checkpoint in the store; `collect-results` copies that checkpoint into
+       data/checkpoints/ here and logs the message into data/results_log.jsonl, and only then acks it (RemoteFox
+       15 Oct: the jobs send their data through the API, it is collected here). The assistant then verifies the
+       result and writes it up (FAKTA, EXPERIMENTY, ZMENY); the runner that finished it already took the next job.
 DLQ    `voynich_lamac_dlq`: a job that died on a traceback goes here as JSON (job line, name, host, time, exit
        code, tail of its .err) and leaves the main queue, so a bug does not loop through the machines; the
        assistant reads it with `lamac_api.py dlq` now and then, fixes the cause and `dlq-retry <receipt>` sends
@@ -43,8 +45,10 @@ python scripts/lamac_api.py add --file jobs.txt
 python scripts/lamac_api.py list-inflight
 python scripts/lamac_api.py dlq            (what died on a traceback)
 python scripts/lamac_api.py dlq-retry <receipt>
-python scripts/lamac_api.py vysledky        (finished jobs waiting to be verified and written up)
-python scripts/lamac_api.py vysledek-hotovo <receipt>
+python scripts/lamac_api.py results          (finished jobs waiting to be collected and written up)
+python scripts/lamac_api.py collect-results  (run from data/: their checkpoints into checkpoints/, then acked)
+python scripts/lamac_api.py result-done <receipt>
+python scripts/lamac_api.py priority [topics ...] [--slow prefixes ...]
 python scripts/lamac_api.py command t14 restart        (also: drain, stop <job>)
 python scripts/lamac_api.py commands                   (pending orders and the last answers)
 """
@@ -96,29 +100,32 @@ def main() -> None:
     elif args.command == "list-inflight":
         for job, info in sorted(api.inflight().items()):
             beat = api.heartbeat(job)
-            print(f"{job:40} {info.get('host', '?'):12} od {info.get('started', '?')}  tep {'před ' + str(round((time.time() - beat) / 60)) + ' min' if beat else 'žádný'}")
+            print(f"{job:40} {info.get('host', '?'):12} since {info.get('started', '?')}  heartbeat {str(round((time.time() - beat) / 60)) + ' min ago' if beat else 'none'}")
     elif args.command == "create-queue":
         print(api.create_queue())
     elif args.command == "dlq":
         dead = api.dead_letters()
-        print(f"v DLQ {len(dead)} úloh" + ("" if dead else ", nic k opravě"))
+        print(f"{len(dead)} jobs in the DLQ" + ("" if dead else ", nothing to fix"))
         for receipt, info in dead:
-            print(f"\n{receipt}  {info.get('name', '?')} @{info.get('host', '?')} {info.get('time', '?')}  kód {info.get('code', '?')}\n   {info.get('line', '')}\n   " + "\n   ".join(info.get("traceback", "").strip().splitlines()[-6:]))
+            print(f"\n{receipt}  {info.get('name', '?')} @{info.get('host', '?')} {info.get('time', '?')}  code {info.get('code', '?')}\n   {info.get('line', '')}\n   " + "\n   ".join(info.get("traceback", "").strip().splitlines()[-6:]))
     elif args.command == "dlq-retry":
         print(api.retry_dead_letter(args.receipt))
-    elif args.command == "vysledky":
+    elif args.command == "results":
         done = api.results()
-        print(f"hotových úloh k zápisu {len(done)}" + ("" if done else ", nic nového"))
+        print(f"{len(done)} finished jobs to write up" + ("" if done else ", nothing new"))
         for receipt, info in done:
             print(f"\n{receipt}  {info.get('name', '?')} @{info.get('host', '?')} {info.get('time', '?')}\n   {info.get('line', '')}\n   " + "\n   ".join(info.get("status", "").strip().splitlines()[-4:]))
-    elif args.command == "vysledek-hotovo":
+    elif args.command == "result-done":
         api.result_done(args.receipt)
-        print("odškrtnuto")
-    elif args.command == "priorita":
+        print("acked")
+    elif args.command == "collect-results":
+        for name, verdict in collect_results(api, Path("checkpoints")).items():
+            print(f"{name}: {verdict}")
+    elif args.command == "priority":
         if args.topics:
-            api.set_priority(args.topics, args.pomalu)
+            api.set_priority(args.topics, args.slow)
         pr = api.priority()
-        print("pořadí topiců: " + ", ".join(pr["topics"]) + (f"   pomalu (až když nic jiného není): {', '.join(pr['pomalu'])}" if pr.get("pomalu") else "   pomalu: nic"))
+        print("topic order: " + ", ".join(pr["topics"]) + (f"   slow (only when nothing else waits): {', '.join(pr['pomalu'])}" if pr.get("pomalu") else "   slow: none"))
     elif args.command == "command":
         order = api.send_command(args.host, args.order, args.job)
         print(f"{args.host}: {describe_order(order)} sent ({order['id']}); the runner answers within a round, see `commands`")
@@ -135,6 +142,79 @@ def main() -> None:
 
 def describe_order(order: dict) -> str:
     return order.get("command", "?") + (f" {order['job']}" if order.get("job") else "")
+
+
+def collect_results(api: Api, folder: Path) -> dict[str, str]:
+    """
+    Every message of the results queue: the job's finished checkpoint copied from the store into
+    `<folder>/<name>.json`, the message appended to `<folder>/../results_log.jsonl`, and only then the message
+    acked. A message whose data is not here and not in the store stays in the queue.
+
+    Returns:
+        {job name: what happened to its message}; a name with a second message gets ` <receipt>` appended.
+    """
+    folder.mkdir(parents=True, exist_ok=True)
+    log = folder.parent / "results_log.jsonl"
+    verdicts = {}
+    for receipt, info in api.results():
+        name = info.get("name") or "?"
+        key = name if name not in verdicts else f"{name} {receipt}"
+        verdict = copy_result_here(api, folder, name)
+        if not verdict.startswith("NOT acked"):
+            with log.open("a") as f:
+                f.write(json.dumps({"receipt": receipt, **info, "collected": time.strftime("%Y-%m-%dT%H:%M:%S")}, ensure_ascii=False) + "\n")
+            api.result_done(receipt)
+            verdict += ", acked"
+        verdicts[key] = verdict
+    return verdicts
+
+
+def copy_result_here(api: Api, folder: Path, name: str) -> str:
+    """
+    The finished checkpoint of the job onto the local disk, unless a finished local copy with at least as many
+    records is already here (in the folder or put aside in its zpracovano/). A verdict starting with
+    "NOT acked" means the data is not safely here.
+    """
+    if name == "?":
+        return "NOT acked: the message carries no job name"
+
+    path = folder / f"{name}.json"
+    local = max((read_finished(p) for p in (path, folder / "zpracovano" / path.name)), key=record_count, default=None)
+    data = api.fetch_checkpoint(name)
+    if data is None:
+        return "already here" if local is not None else "NOT acked: no checkpoint in the store and none here"
+
+    try:
+        remote = json.loads(data)
+    except ValueError:
+        return "NOT acked: the store's checkpoint is not JSON"
+    if not isinstance(remote, dict) or not remote.get("finished"):
+        return "NOT acked: the store's checkpoint is not finished"
+    if local is not None and record_count(local) >= record_count(remote):
+        return "already here"
+
+    tmp = path.with_suffix(".tmp")
+    tmp.write_bytes(data)
+    tmp.replace(path)
+    return f"saved {record_count(remote)} records"
+
+
+def read_finished(path: Path) -> dict | None:
+    """The checkpoint at `path` when it exists, parses and says it is finished, else None."""
+    if not path.exists():
+        return None
+    try:
+        state = json.loads(path.read_text())
+    except ValueError:
+        return None
+    return state if isinstance(state, dict) and state.get("finished") else None
+
+
+def record_count(state: dict | None) -> int:
+    """Records of a shard's checkpoint, finished phases of a whole job's; -1 for no checkpoint."""
+    if state is None:
+        return -1
+    return len(state.get("records") or state.get("done") or {})
 
 
 def machine_name(path: Path = CONFIG) -> str:
@@ -266,8 +346,14 @@ class Api:
         return self._read_all(RESULTS)
 
     def result_done(self, receipt: str) -> None:
-        """A result written up: its message leaves the results queue."""
-        self._read_all(RESULTS, keep=False)
+        """
+        A result collected: its message leaves the results queue. Every message is taken so the receipt is in
+        flight for the delete, and the others go back: with timeout 0 a taken message never returns by itself.
+        """
+        taken = self._read_all(RESULTS, keep=False)
+        for r, _ in taken:
+            if r != receipt:
+                self.call("POST", f"/queue/sqs/{RESULTS}/message/{r}/put_back")
         self.call("DELETE", f"/queue/sqs/{RESULTS}/message/{receipt}")
 
     def _read_all(self, queue: str, keep: bool = True) -> list[tuple[str, dict]]:
@@ -305,10 +391,10 @@ class Api:
             if r != receipt:
                 self.put_back_dlq(r)
         if target is None:
-            raise ValueError(f"receipt {receipt} v DLQ není")
+            raise ValueError(f"receipt {receipt} is not in the DLQ")
         new = self.add_jobs([target["line"]])[0]
         self.call("DELETE", f"/queue/sqs/{DLQ}/message/{receipt}")
-        return f"{target['name']} znovu ve frontě ({new})"
+        return f"{target['name']} back in the queue ({new})"
 
     def kv_get(self, key: str) -> object:
         try:
@@ -351,7 +437,7 @@ class Api:
     def priority(self) -> dict:
         """{"topics": [...], "pomalu": [family prefixes]}: in which order every runner asks the queue, and which
         families go to the topic `pomalu` that runners take only when nothing else is there. Set with
-        `lamac_api.py priorita`; the default when nothing is set."""
+        `lamac_api.py priority`; the default when nothing is set."""
         value = self.kv_get("voynich/priorita")
         return value if isinstance(value, dict) and "topics" in value else {"topics": DEFAULT_TOPICS, "pomalu": []}
 
@@ -523,11 +609,12 @@ def parse_args() -> argparse.Namespace:
     sub.add_parser("create-queue")
     sub.add_parser("list-inflight")
     sub.add_parser("dlq")
-    pr = sub.add_parser("priorita", help="show or set the order of topics every runner asks in, and the families that go slow")
+    pr = sub.add_parser("priority", help="show or set the order of topics every runner asks in, and the families that go slow")
     pr.add_argument("topics", nargs="*", help="e.g. sito cpu hruba_v2 hruba pomalu")
-    pr.add_argument("--pomalu", nargs="*", default=[], help="family prefixes taken only when nothing else waits, e.g. teorie_")
-    sub.add_parser("vysledky")
-    done = sub.add_parser("vysledek-hotovo")
+    pr.add_argument("--slow", nargs="*", default=[], help="family prefixes taken only when nothing else waits (topic `pomalu`), e.g. teorie_")
+    sub.add_parser("results", help="finished jobs waiting to be collected and written up")
+    sub.add_parser("collect-results", help="run from data/: every finished job's checkpoint from the store into checkpoints/ here, its result message logged into results_log.jsonl and acked only once the copy is on disk (RemoteFox 15 Oct: the jobs send their data through the API, it is collected here)")
+    done = sub.add_parser("result-done", help="ack one result message by hand")
     done.add_argument("receipt")
     retry = sub.add_parser("dlq-retry")
     retry.add_argument("receipt")
@@ -539,7 +626,7 @@ def parse_args() -> argparse.Namespace:
     a = sub.add_parser("add")
     a.add_argument("line", nargs="?", default=None)
     a.add_argument("--file", default=None, help="one job line per file line, # comments skipped")
-    a.add_argument("--topic", default=None, help="force the topic (e.g. `test`: taken first when `priorita test …` says so) instead of deriving it from the line")
+    a.add_argument("--topic", default=None, help="force the topic (e.g. `test`: taken first when `priority test …` says so) instead of deriving it from the line")
     args = p.parse_args()
     if args.command == "add" and not (args.line or args.file):
         p.error("add needs a job line or --file")
