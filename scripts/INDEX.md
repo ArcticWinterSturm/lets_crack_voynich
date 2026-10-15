@@ -14,7 +14,7 @@ Scripty se pouští z `data/`: `cd data && PYTHONPATH=../scripts uv run --projec
 | [Řádek a stránka](scripts/radek-a-stranka.md) | 39 | řádek, odstavec, stránka, arch, písaři |
 | [Slovo](scripts/slovo.md) | 50 | stavba slova, koncovky, glyfy, varianty, mezery |
 | [Jazyky](scripts/jazyky.md) | 27 | srovnání s jazyky a srovnávacími texty |
-| [Lamače](scripts/lamace.md) | 39 | hledání klíče nebo otevřeného textu |
+| [Lamače](scripts/lamace.md) | 40 | hledání klíče nebo otevřeného textu |
 | [Stroje](scripts/stroje.md) | 50 | generátory a šifry, které mají text vyrobit |
 | [Popisky](scripts/popisky.md) | 14 | popisky, zodiak, rostliny, číslice |
 | [Knihovna](scripts/knihovna.md) | 15 | sdílené moduly |

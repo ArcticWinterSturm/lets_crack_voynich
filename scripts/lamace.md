@@ -1,6 +1,6 @@
 # Scripty: Lamače
 
-39 scriptů (hledání klíče nebo otevřeného textu); 28× lamač, 6× měření, 4× nástroj, 1× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+40 scriptů (hledání klíče nebo otevřeného textu); 28× lamač, 6× měření, 5× nástroj, 1× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
 | script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | `scripts/f66r_column_languages.py` | lamač | Mohlo by být patnáct slov levého sloupce f66r slovy evropského jazyka přepsaného znak za písmeno? Hledá injektivní zobrazení znak na písmeno do lexika skupiny z `data/period` proti nule a kontrole. | data/period, f66r_column_latin | data/f66r_column_languages_run.txt | I92 | 3 |
 | `scripts/f66r_column_latin.py` | lamač | Je zobrazení znak na latinské písmeno, při kterém jsou slova sloupce f66r slovy středověké latiny, vzácnější než u náhodných slov knihy a stejně časté jako u šifrovaných latinských slov? | data/period/latin_*.txt, lines | data/f66r_column_latin_run.txt | I92 | 4 |
 | `scripts/homophone_solver.py` | lamač | Řeší písmo, v němž má písmeno víc znaků: klíč je libovolná funkce znak-písmeno hledaná žíháním proti trigramovému modelu kandidátního jazyka; kalibruje na dobových textech s variantami znaků. | period/*.txt, substitution_solver | stdout | - | 2 |
+| `scripts/lamac_deploy.py` | nástroj | Nasadí scripty lamače na všechny stroje načisto: na každém naráz vypne runner (drain, stop, zbytky po PID), nakopíruje `scripts/` rsyncem, ověří md5 každého scriptu a runner zase spustí způsobem toho stroje; stroj s nezdařenou kopií zůstane vypnutý. | `scripts/` | stroje | – | – |
 | `scripts/letter_hmm.py` | lamač | Útok na hypotézu, že každé slovo píše jedno písmeno s volnou výplní: HMM, jehož skryté stavy jsou písmena jazyka, emise slov se učí EM; porovnává jazyky podle bitů na slovo na držených odstavcích. | přepis, period/, lines | stdout | - | 3 |
 | `scripts/markov_match.py` | lamač | Páruje slova jednoho bloku textu se slovy druhého podle markovské struktury (kvadratické přiřazení nad bigramovými maticemi); kontrola: dvě poloviny téhož jazyka a promíchaný blok. | latin_caesar.txt, german_ackermann.html.txt, czech_dalimil.txt | stdout | - | 30 |
 | `scripts/null_hmm.py` | lamač | Útok na šifru písmen s prázdnými slovy: HMM, kde písmenový řetěz běží i přes výplňová slova a emise se učí EM na sudých odstavcích; skóre proti modelu s nezávislými písmeny. | přepis, period/ | stdout | - |  |
