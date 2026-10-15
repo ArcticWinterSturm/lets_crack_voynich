@@ -775,7 +775,7 @@ def machine_lines() -> list[str]:
     view = store()
     if view is None:
         return []
-    return [machine_line(host, view.machines.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(view.machines))]
+    return [machine_line(host, view.machines.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(view.machines), key=host_order)]
 
 
 def machine_line(host: str, beat: dict | None, now: float) -> str:
@@ -1084,7 +1084,11 @@ def join(manuscript: Row, control: Row) -> Row:
 
 
 def host_order(host: str) -> tuple[int, str]:
-    return ({"vps": 0, "rpi5": 1, "rfoxstaging": 2}.get(host, 3), host)
+    """Machines by slots, the biggest pool first, the name as the tie-breaker; a silent machine (no beat) last.
+    The order is stable between refreshes, so the screen does not jump (RemoteFox 15 Oct 2026)."""
+    view = store()
+    beat = (view.machines.get(host) if view else None) or {}
+    return (-int(beat.get("slots") or 0), host)
 
 
 def parse_args() -> argparse.Namespace:
