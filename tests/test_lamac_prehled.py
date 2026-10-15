@@ -231,18 +231,18 @@ def test_finished_section_closes_both_layouts(monkeypatch):
 
 def test_machine_line_says_paused_instead_of_slots():
     beat = {"running": 2, "slots": 4, "available_mb": 2048, "time": 100.0}
-    assert prehled.machine_line("t14", beat, 130.0) == "   t14          běží 2/4 · volná paměť 2.0 GB · hlásí se před 30 s"
-    assert prehled.machine_line("t14", beat | {"state": "running"}, 130.0) == "   t14          běží 2/4 · volná paměť 2.0 GB · hlásí se před 30 s"
-    assert prehled.machine_line("t14", beat | {"state": "paused"}, 130.0) == "   t14          pozastaven · volná paměť 2.0 GB · hlásí se před 30 s"
+    assert prehled.machine_line("t14", beat, 130.0) == "   t14            běží 2/4 · volná paměť 2.0 GB · hlásí se před 30 s"
+    assert prehled.machine_line("t14", beat | {"state": "running"}, 130.0) == "   t14            běží 2/4 · volná paměť 2.0 GB · hlásí se před 30 s"
+    assert prehled.machine_line("t14", beat | {"state": "paused"}, 130.0) == "   t14            pozastaven · volná paměť 2.0 GB · hlásí se před 30 s"
     assert prehled.machine_line("t14", None, 130.0).endswith("nehlásí se (runner neběží, nebo stroj spadl)")
 
 
 def test_machine_line_shows_the_niceness_when_the_beat_has_it():
     beat = {"running": 2, "slots": 4, "available_mb": 2048, "time": 100.0, "all_cores": True, "cores": 8}
-    assert prehled.machine_line("t14", beat | {"nice": 19}, 130.0) == "   t14          běží 2/4 · jader 8 · volná paměť 2.0 GB · hlásí se před 30 s · nice 19"
+    assert prehled.machine_line("t14", beat | {"nice": 19}, 130.0) == "   t14            běží 2/4 · jader 8 · volná paměť 2.0 GB · hlásí se před 30 s · nice 19"
     assert prehled.machine_line("t14", beat | {"nice": 0}, 130.0).endswith("před 30 s · nice 0")
     assert prehled.machine_line("t14", beat | {"nice": None}, 130.0).endswith("před 30 s")
-    assert prehled.machine_line("t14", {k: v for k, v in beat.items() if k != "cores"}, 130.0).startswith("   t14          běží 2/4 · volná paměť")
+    assert prehled.machine_line("t14", {k: v for k, v in beat.items() if k != "cores"}, 130.0).startswith("   t14            běží 2/4 · volná paměť")
 
 
 def test_piece_lines_assemble_the_verdict_from_the_best_seed_of_every_phase():
