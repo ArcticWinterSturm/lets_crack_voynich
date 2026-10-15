@@ -1,6 +1,8 @@
+import sys
 import gzip
 import random
 import hashlib
+from collections import Counter
 
 import pytest
 
@@ -123,3 +125,64 @@ def test_programs_from_the_store_are_checked_and_missing_ones_fail_loud(tmp_path
     monkeypatch.setattr(sito.lamac, "remote_store", lambda: None)
     with pytest.raises(FileNotFoundError, match="no store"):
         sito.programs_file("list_v9.jsonl")
+
+
+@pytest.fixture(scope="module")
+def wheel_and_plain():
+    rng = random.Random(7)
+    return wp.Wheel(kolo.load_rings()), sito.plain_words(Language("ofr", "medieval"), 3000, rng), rng
+
+
+@pytest.mark.parametrize("homophones", [2, 3])
+def test_homophone_slots_are_deterministic_cover_every_letter_and_share_one_text(wheel_and_plain, homophones):
+    wheel, plain, _ = wheel_and_plain
+    prog = sito.parse_program("k4 · whole")
+    letters = {c for w in plain for c in w}
+    first = sito.keys_for(wheel, prog, plain, 2, random.Random(1), homophones)
+    again = sito.keys_for(wheel, prog, plain, 2, random.Random(1), homophones)
+    assert first == again
+    for key in first:
+        assert set(key) == letters
+        items = [i for slot in key.values() for i in slot]
+        assert len(items) == len(set(items)), "an item is in one slot only"
+        assert all(1 <= len(slot) <= homophones and len({wheel.rings[4][i][0] for i in slot}) == 1 for slot in key.values())
+        wide = [len(key[l]) > 1 for l, _ in Counter(c for w in plain for c in w).most_common()]
+        assert wide == sorted(wide, reverse=True), "a rarer letter never has a wide slot while a commoner one has a single"
+    by_use = [len(first[-1][l]) for l, _ in Counter(c for w in plain for c in w).most_common()]
+    assert by_use == sorted(by_use, reverse=True) and by_use[0] == homophones
+
+
+def test_cycle_alternates_over_the_text():
+    seen = Counter()
+    picks = [sito.choose_item((5, 9), "cycle", "ee", k, seen) for k in range(2)] + [sito.choose_item((5, 9), "cycle", "e", 0, seen)]
+    assert picks == [5, 9, 5]
+    assert sito.choose_item((4,), "cycle", "e", 0, seen) == 4
+
+
+def test_prev_and_pos_follow_their_state():
+    seen = Counter()
+    assert sito.choose_item((5, 9), "prev", "ae", 1, seen) == 5
+    assert sito.choose_item((5, 9), "prev", "be", 1, seen) == 9
+    assert sito.choose_item((5, 9), "prev", "ea", 0, seen) == 5
+    assert [sito.choose_item((1, 2, 3), "pos", "eee", k, seen) for k in range(3)] == [1, 2, 3]
+    assert [sito.choose_item((1, 2), "pos", "eeee", k, seen) for k in range(4)] == [1, 2, 2, 1]
+    assert not seen
+
+
+def test_one_homophone_is_the_plain_sieve(wheel_and_plain):
+    """The enciphered text of k2 below proj_below (seed 7, key by use) as the sieve gave it before homophones."""
+    wheel, _, _ = wheel_and_plain
+    rng = random.Random(7)
+    plain = sito.plain_words(Language("ofr", "medieval"), 3000, rng)
+    prog = sito.parse_program("k2 below proj_below")
+    key = sito.keys_for(wheel, prog, plain, 2, rng)[-1]
+    text = sito.encipher(wheel, prog, sito.CUTS["23"], plain, key, rng)
+    assert hashlib.sha256(repr(text).encode()).hexdigest() == "713da53858cd8de73a3fda7ca099fa0ad7e34a5e8cb6ab545cf8b158ad982bdc"
+
+
+def test_homophones_need_a_tag(monkeypatch):
+    monkeypatch.setattr(sys, "argv", ["lamac_sito.py", "--homophones", "2"])
+    with pytest.raises(SystemExit):
+        sito.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_sito.py", "--homophones", "2", "--choose", "prev", "--tag", "h2prev"])
+    assert (sito.parse_args().homophones, sito.parse_args().choose) == (2, "prev")

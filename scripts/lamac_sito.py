@@ -42,11 +42,28 @@ Programs `--programs <path or name>`, resolved in this order: the path as given 
 Lists    `--tag v2` marks a run over another list (the second: emits first2/first3/last2/last3 and the `or`
          join, 631 256 programs): the job is sito_<k>of<n>_<lang>_c<cuts>_<tag> and every record carries
          "list": "<tag>" ("v1" without a tag), so the overview and a rank keep the lists apart.
+Homophones `--homophones H --choose cycle|prev|pos --tag h2cycle` (RemoteFox, 16 Oct 2026: "ty homofonní síta tam
+         narvi"): a letter maps to up to H items of the start ring instead of one. The slots are the ring's own
+         repeated texts (ring 4: l 5x, r s y 3x, o d x 2x): among the items that write a piece under the program,
+         the items of one text form a group in ring order, cut into slots of at most H items (l with H=2: two
+         pairs and a single). While there are fewer slots than plaintext letters, the first widest slot gives
+         its last item away as a single slot, so every letter gets one before any gets two. The key by use
+         gives the slots ordered by width, then by how many turns they write over all items, then by ring
+         position, to the letters by frequency (the commonest letters on the widest slots); a random key
+         shuffles the wide slots among themselves and the single ones among themselves, so a rare letter never
+         takes a wide slot while a commoner one has a single. Which item of its slot a letter takes at an
+         occurrence (--choose): cycle = round robin per letter over the whole text (no state from the text);
+         prev = the alphabet index of the previous plaintext letter in the word (ord - ord("a")), slot 0 at the
+         start of a word; pos = first letter 0, middle 1, last 2, mod the slot's width. prev and pos are the
+         smallest cipher with state. The null and the plant go through the same slots and the same choice;
+         records carry "homophones" and "choose". A homophone run needs --tag, so its job and checkpoint
+         (sito_..._<tag>) never meet the plain run of the same programs. --homophones 1 is today's sieve.
 
 Run from data/:
 PYTHONPATH=../scripts python ../scripts/lamac_sito.py --calibrate
 PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs $VOYNICH_PROGRAMS --shard 0 --shards 12 --lang ofr --cuts 23+12 --checkpoint checkpoints/sito_0of12_ofr_c23-12.json
 PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs wheel_programs_list_v2.jsonl --tag v2 --shard 0 --shards 600 --lang ofr --cuts 23 --checkpoint checkpoints/sito_0of600_ofr_c23_v2.json
+PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs wheel_programs_list.jsonl --homophones 2 --choose cycle --tag h2cycle --shard 0 --shards 600 --lang ofr --cuts 23 --checkpoint checkpoints/sito_0of600_ofr_c23_h2cycle.json
 """
 
 from __future__ import annotations
@@ -75,6 +92,7 @@ from language_model import Language  # noqa: E402
 STACK = "careful"
 RECORD_VERSION = 2
 PLANT = ""
+CHOOSE = ("cycle", "prev", "pos")
 CUTS = {"23": ((2, 3),), "23+12": ((2, 3), (1, 2)), "23+34": ((2, 3), (3, 4))}
 DATA = Path(__file__).resolve().parent.parent / "data"
 DEFAULT_PROGRAMS = "wheel_programs_list.jsonl"
@@ -127,6 +145,8 @@ def main() -> None:
         line = sieve(wheel, prog, cuts, plain, book, bounds, known, args, rng)
         line["program"] = name
         line["list"] = args.tag or "v1"
+        line["homophones"] = args.homophones
+        line["choose"] = args.choose if args.homophones > 1 else None
         line["seconds"] = round(time.time() - t, 1)
         records.append(line)
         run_done += 1
@@ -160,8 +180,8 @@ def planted_reference(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, lang: Lang
     pieces) and its words serve as the reference, and the sieve over any programs must put `prog` on top."""
     rng = random.Random(args.seed + 1000)
     plain = plain_words(lang, args.words, rng)
-    key = keys_for(wheel, prog, plain, 0, rng)[0]
-    text = encipher(wheel, prog, cuts, plain, key, rng)
+    key = keys_for(wheel, prog, plain, 0, rng, args.homophones)[0]
+    text = encipher(wheel, prog, cuts, plain, key, rng, args.choose)
     known = frozenset(w for paragraph in text for line in paragraph for w in line)
     thirds = [[p for i, p in enumerate(text) if i % 3 == k] for k in range(3)]
     values = [measure(third, known) for third in thirds]
@@ -274,8 +294,8 @@ def read_programs(path: Path, shard: int, shards: int) -> list[wp.Program]:
 def sieve(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], book: dict, bounds: dict, known, args, rng: random.Random) -> dict:
     """The program on the real wheel: the counts for every key, the best key's measures when the counts allow."""
     best = None
-    for key in keys_for(wheel, prog, plain, args.keys, rng):
-        text = encipher(wheel, prog, cuts, plain, key, rng)
+    for key in keys_for(wheel, prog, plain, args.keys, rng, args.homophones):
+        text = encipher(wheel, prog, cuts, plain, key, rng, args.choose)
         counts = count_kinds(text)
         line = {"cuts": args.cuts, "words": counts["words"], "endings": counts["endings"], "beginnings": counts["beginnings"], "frames": counts["frames"],
                 "endings_ratio": counts["endings"] / max(1, book["endings"]), "frames_ratio": counts["frames"] / max(1, book["frames"]), "cover": counts["words"] / max(1, len(plain))}
@@ -294,7 +314,7 @@ def sieve(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], book
     line["inside"] = len(metrics.inside(values, bounds))
     line["measures"] = len(bounds)
     line["known_share"] = round(float(values.get("words found in B", 0.0)), 4)
-    shuffled = encipher(shuffled_wheel(wheel, rng), prog, cuts, plain, key, rng)
+    shuffled = encipher(shuffled_wheel(wheel, rng), prog, cuts, plain, key, rng, args.choose)
     null_counts = count_kinds(shuffled)
     null_line = {"cover": null_counts["words"] / max(1, len(plain)), "endings_ratio": null_counts["endings"] / max(1, book["endings"]), "frames_ratio": null_counts["frames"] / max(1, book["frames"])}
     line["null_cover"], line["null_endings_ratio"], line["null_frames_ratio"] = round(null_line["cover"], 3), round(null_line["endings_ratio"], 3), round(null_line["frames_ratio"], 3)
@@ -333,13 +353,15 @@ def measure(text: metrics.Text, known) -> dict | None:
         return None
 
 
-def encipher(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], key: dict[str, int], rng: random.Random) -> metrics.Text:
+def encipher(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], key: dict[str, tuple[int, ...]], rng: random.Random, choose: str = "cycle") -> metrics.Text:
     """Every word of the plain text as the pieces of its letters; the turns per paragraph, one click more per
-    line; letters without a piece are dropped, words that come out empty are dropped."""
+    line; letters without a piece are dropped, words that come out empty are dropped. A letter with several
+    items in its slot takes the one `choose` picks (see choose_item)."""
     out: list[tuple[str, ...]] = []
     shape = metrics.shape_of_b()
     at = 0
     text: metrics.Text = []
+    seen: Counter[str] = Counter()
     for paragraph in shape:
         offsets = {cut: rng.randrange(kolo.TURNS) for cut in cuts}
         lines_out = []
@@ -350,10 +372,10 @@ def encipher(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], k
             words = []
             for word in plain[at : at + size]:
                 glyphs: list[str] = []
-                for letter in word:
+                for k, letter in enumerate(word):
                     if letter not in key:
                         continue
-                    piece = wheel.run(prog, key[letter], turn)
+                    piece = wheel.run(prog, choose_item(key[letter], choose, word, k, seen), turn)
                     if piece:
                         glyphs.extend(GLYPHS.findall(piece))
                 if glyphs:
@@ -368,19 +390,70 @@ def encipher(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], k
     return text
 
 
-def keys_for(wheel: wp.Wheel, prog: wp.Program, plain: list[str], n_random: int, rng: random.Random) -> list[dict[str, int]]:
-    """Random keys plus one by frequency: the commonest letters on the items that write pieces most often."""
+def choose_item(slot: tuple[int, ...], choose: str, word: str, k: int, seen: Counter[str]) -> int:
+    """
+    The item of a letter's slot at the k-th letter of `word`: cycle = the letter's occurrences so far in the
+    text (counted in `seen`), prev = the alphabet index of the previous letter of the word (0 at its start),
+    pos = 0 first, 1 middle, 2 last; all mod the slot's width.
+    """
+    if len(slot) == 1:
+        return slot[0]
+
+    letter = word[k]
+    if choose == "cycle":
+        index = seen[letter]
+        seen[letter] += 1
+    elif choose == "prev":
+        index = ord(word[k - 1]) - ord("a") if k else 0
+    else:
+        index = 0 if k == 0 else (2 if k == len(word) - 1 else 1)
+    return slot[index % len(slot)]
+
+
+def keys_for(wheel: wp.Wheel, prog: wp.Program, plain: list[str], n_random: int, rng: random.Random, homophones: int = 1) -> list[dict[str, tuple[int, ...]]]:
+    """Random keys plus one by frequency: the commonest letters on the slots that write pieces most often (one
+    item each, or up to `homophones` items of one repeated text of the ring, see homophone_slots)."""
     letters = [l for l, _ in Counter(c for w in plain for c in w).most_common()]
-    items = list(range(len(wheel.rings[prog.start])))
-    writing = [i for i in items if any(wheel.run(prog, i, t) for t in range(kolo.TURNS))]
+    use = {i: sum(1 for t in range(kolo.TURNS) if wheel.run(prog, i, t)) for i in range(len(wheel.rings[prog.start]))}
+    writing = [i for i in use if use[i]]
+    if homophones == 1:
+        keys = []
+        for _ in range(n_random):
+            shuffled = list(writing)
+            rng.shuffle(shuffled)
+            keys.append({l: (i,) for l, i in zip(letters, shuffled)})
+        by_use = sorted(writing, key=lambda i: -use[i])
+        keys.append({l: (i,) for l, i in zip(letters, by_use)})
+        return keys
+
+    slots = homophone_slots(wheel, prog.start, writing, use, len(letters), homophones)
     keys = []
     for _ in range(n_random):
-        shuffled = list(writing)
-        rng.shuffle(shuffled)
-        keys.append({l: i for l, i in zip(letters, shuffled)})
-    by_use = sorted(writing, key=lambda i: -sum(1 for t in range(kolo.TURNS) if wheel.run(prog, i, t)))
-    keys.append({l: i for l, i in zip(letters, by_use)})
+        wide = [s for s in slots if len(s) > 1]
+        single = [s for s in slots if len(s) == 1]
+        rng.shuffle(wide)
+        rng.shuffle(single)
+        keys.append(dict(zip(letters, wide + single)))
+    keys.append(dict(zip(letters, slots)))
     return keys
+
+
+def homophone_slots(wheel: wp.Wheel, ring: int, writing: list[int], use: dict[int, int], n_letters: int, homophones: int) -> list[tuple[int, ...]]:
+    """
+    The writing items of `ring` grouped by their text in ring order, each group cut into slots of at most
+    `homophones` items; while there are fewer slots than letters, the first widest slot gives its last item
+    away as a slot of its own. Ordered by width, then by the turns its items write, then by ring position.
+    """
+    groups: dict[str, list[int]] = {}
+    for i in writing:
+        groups.setdefault(wheel.rings[ring][i][0], []).append(i)
+    slots = [tuple(items[k : k + homophones]) for items in groups.values() for k in range(0, len(items), homophones)]
+
+    while len(slots) < n_letters and any(len(s) > 1 for s in slots):
+        widest = max(range(len(slots)), key=lambda k: len(slots[k]))
+        slots.append(slots[widest][-1:])
+        slots[widest] = slots[widest][:-1]
+    return sorted(slots, key=lambda s: (-len(s), -sum(use[i] for i in s), s[0]))
 
 
 def count_kinds(text: metrics.Text) -> dict[str, int]:
@@ -495,9 +568,14 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--seed", type=int, default=7)
     p.add_argument("--calibrate", action="store_true")
     p.add_argument("--plant", default=None, metavar="PROGRAM", help="integration test: the book is our own text enciphered by this program (e.g. 'k2 below proj_below'); the sieve must rank it first")
+    p.add_argument("--homophones", type=int, choices=(1, 2, 3), default=1, help="items of the start ring per letter, taken from the ring's repeated texts (1 = one item per letter, today's sieve)")
+    p.add_argument("--choose", choices=CHOOSE, default="cycle", help="which item of its slot a letter takes: cycle (round robin), prev (by the previous plaintext letter), pos (first / middle / last in the word)")
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
-    return p.parse_args()
+    args = p.parse_args()
+    if args.homophones > 1 and not args.tag:
+        p.error("--homophones needs a --tag (e.g. h2cycle), so the job and checkpoint differ from the plain run of the same programs")
+    return args
 
 
 if __name__ == "__main__":
