@@ -351,6 +351,7 @@ class Runner:
         topics = [t for t in priority["topics"] if t in offered] + [t for t in ("cpu", *self.tables, "pomalu") if t not in priority["topics"]]
         slow = tuple(priority.get("pomalu", []))
         took_any = False
+        cooled: list[str] = []
         if busy >= self.slots:
             self.make_room(topics)
         while busy < self.slots:
@@ -385,8 +386,9 @@ class Runner:
                 self.note(job.name, "už tu běží, zprávu vracím")
                 break
             if time.time() - self.failed_at.get(job.name, 0) < FAIL_COOLDOWN:
-                self.api.put_back(receipt)
-                break
+                cooled.append(receipt)
+                self.note(job.name, "zabita tu před chvílí, hodinu ji sem nepouštím; zprávu vrátím na konci kola")
+                continue
             proc = (self.launch or launch)(job, self.python)
             self.running[job.name] = Running(job, proc, receipt, taken_topic)
             self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"))
@@ -394,6 +396,8 @@ class Runner:
             self.noted.discard("pamet")
             log(f"spuštěna {job.name}, PID {proc.pid}")
             time.sleep(LAUNCH_SETTLE_SECONDS)
+        for receipt in cooled:
+            self.api.put_back(receipt)
         empty = busy < self.slots and not took_any
         if empty and not self.idle:
             log("fronta prázdná, čekám na nové úlohy")

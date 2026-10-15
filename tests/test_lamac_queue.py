@@ -664,3 +664,17 @@ def test_hruba_status_is_the_shards_progress_not_the_programs(tmp_path, monkeypa
     assert row.pct == 25.0
     assert 20000 < row.left < 22000
     assert "nejlepší zatím k1 below sign" in text
+
+
+def test_a_job_in_cooldown_does_not_block_the_jobs_behind_it(data_dir):
+    """15 Oct 2026: after a drain the eight put-back jobs stood at the head of the queue; the runner took the first,
+    put it back for its cooldown and ended the round, every round, so the machine idled for an hour. The cooled
+    messages are held until the round is over, so the take behind them gets the next job."""
+    api = FakeApi()
+    api.add("teorie: --open 2 --out 1 --state page --lang ofr --sample 6 --phase kontrola:null0 --seed 1")
+    api.add("teorie: --open 2 --out 1 --state page --lang ofr --sample 6 --phase kontrola:null0 --seed 2")
+    r, procs = runner(api, slots=1)
+    r.failed_at["teorie_o2_v1_page_s6_ofr_kontrola-null0_s1"] = time.time()
+    r.round()
+    assert [job.name for job, _ in procs] == ["teorie_o2_v1_page_s6_ofr_kontrola-null0_s2"]
+    assert [line.split("--seed ")[1] for _, line, _ in api.visible] == ["1"]
