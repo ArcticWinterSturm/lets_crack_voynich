@@ -79,8 +79,15 @@ class FakeApi:
     def beat(self, job):
         self.kv[f"voynich/heartbeat/{job}"] = time.time()
 
-    def machine_beat(self, slots, running, available_mb, all_cores, state="running"):
-        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state}
+    def machine_beat(self, slots, running, available_mb, all_cores, state="running", nice=None):
+        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice}
+
+    def runner_setting(self, name):
+        value = self.kv.get(f"voynich/{name}/{self.host}")
+        return value["value"] if value else None
+
+    def set_runner_setting(self, name, value):
+        self.kv[f"voynich/{name}/{self.host}"] = {"value": value, "time": "t"}
 
     def is_paused(self):
         return f"voynich/paused/{self.host}" in self.kv
@@ -145,6 +152,8 @@ class FakeApi:
         order = {"id": f"{host}-1", "command": command, "job": job if command == "stop" else None, "time": "t"}
         if command == "deploy":
             order["version"] = job
+        if command in ("nice", "slots"):
+            order["value"] = job
         self.kv[f"voynich/command/{host}"] = order
         return order
 
@@ -997,6 +1006,12 @@ def test_send_command_checks_the_argument():
         api.send_command("vps", "deploy")
     with pytest.raises(ValueError):
         api.send_command("vps", "pause", "x")
+    assert api.send_command("vps", "nice", "19")["value"] == 19
+    assert lamac_api.describe_order(api.send_command("vps", "nice", "0")) == "nice 0"
+    assert lamac_api.describe_order(api.send_command("vps", "slots", "2")) == "slots 2"
+    for command, argument in (("nice", "20"), ("nice", "-1"), ("slots", "0"), ("slots", "two"), ("nice", None)):
+        with pytest.raises(ValueError):
+            api.send_command("vps", command, argument)
 
 
 def test_command_all_writes_the_order_for_every_host(monkeypatch, capsys):
@@ -1170,3 +1185,150 @@ def test_a_stale_local_checkpoint_of_a_job_the_store_forgot_is_removed_and_the_j
     r2, procs2 = runner(api, slots=1)
     r2.round()
     assert procs2 == [] and api.results[-1]["name"] == "jadro_syllable_ofr"
+
+
+def record_setpriority(monkeypatch, refused: set[int] = frozenset(), in_effect: int = 7) -> list[tuple[int, int]]:
+    """os.setpriority recorded as (pid, niceness), PermissionError for the pids in `refused` (0 is the runner)."""
+    calls = []
+
+    def setpriority(which, pid, nice):
+        assert which == queue.os.PRIO_PROCESS
+        if pid in refused:
+            raise PermissionError(13, "Permission denied")
+        calls.append((pid, nice))
+
+    monkeypatch.setattr(queue.os, "setpriority", setpriority)
+    monkeypatch.setattr(queue.os, "getpriority", lambda which, pid: in_effect)
+    return calls
+
+
+def three_topics_running(slots: int = 3) -> tuple[FakeApi, Runner, list, list]:
+    """A cpu job, a brute-force shard and a sieve shard running (launched in this order: PIDs 1000, 1001, 1002)."""
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.add("hruba: --shard 0 --shards 4 --lang latin")
+    api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
+    r, procs = runner(api, slots=slots, tables=["hruba", "sito"])
+    r.all_cores = True
+    sent = []
+    r.kill = lambda pid, sig: sent.append((pid, sig))
+    r.round()
+    return api, r, procs, sent
+
+
+def test_nice_order_renices_the_runner_and_every_running_job(data_dir, monkeypatch):
+    calls = record_setpriority(monkeypatch)
+    api, r, _, _ = three_topics_running()
+    api.send_command("here", "nice", 7)
+    assert r.obey() is None
+    assert calls == [(0, 7), (1000, 7), (1001, 7), (1002, 7)]
+    assert api.kv["voynich/command_ack/here"]["text"] == "nice 7 runner set, 3 jobs set; in effect 7"
+    assert api.runner_setting("nice") == 7
+    r.round()
+    assert api.kv["voynich/machine/here"]["nice"] == 7
+
+
+def test_nice_lowered_unprivileged_is_answered_not_crashed(data_dir, monkeypatch):
+    """Under systemd Nice=19 the runner may not go back down: the kernel refuses, the order is answered."""
+    calls = record_setpriority(monkeypatch, refused={0, 1001}, in_effect=19)
+    api, r, _, _ = three_topics_running()
+    api.send_command("here", "nice", 5)
+    r.obey()
+    assert calls == [(1000, 5), (1002, 5)]
+    assert api.kv["voynich/command_ack/here"]["text"] == "nice 5 refused for the runner (unprivileged), 2 jobs set, 1 refused (unprivileged); in effect 19"
+
+
+def test_slots_lowered_stops_the_surplus_lowest_topic_first_without_cooldown(data_dir):
+    api, r, procs, sent = three_topics_running()
+    api.send_command("here", "slots", 1)
+    r.obey()
+    assert r.slots == 1 and api.runner_setting("slots") == 1
+    assert api.kv["voynich/command_ack/here"]["text"] == "slots 1; 2 of 3 running jobs stop one a round, lowest topic first"
+    r.round()
+    assert sent == [(1002, queue.signal.SIGTERM)]
+    assert api.kv["voynich/machine/here"]["slots"] == 1
+    r.round()
+    assert sent == [(1002, queue.signal.SIGTERM), (1001, queue.signal.SIGTERM)]
+    r.round()
+    assert len(sent) == 2
+    procs[1][1].returncode = queue.STOPPED
+    procs[2][1].returncode = queue.STOPPED
+    r.round()
+    assert list(r.running) == ["jadro_letter_ofr"] and r.failed_at == {} and len(procs) == 3
+    assert sorted(t for _, _, t in api.visible) == ["hruba", "sito"]
+    assert api.kv["voynich/machine/here"]["running"] == 1
+
+
+def test_slots_raised_fills_the_next_round_and_is_capped_at_the_cores(data_dir, monkeypatch):
+    monkeypatch.setattr(queue.os, "cpu_count", lambda: 4)
+    api = FakeApi()
+    for unit in ("letter", "syllable", "word"):
+        api.add(f"jadro: --unit {unit} --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.round()
+    assert len(procs) == 1
+    api.send_command("here", "slots", 2)
+    r.obey()
+    assert api.kv["voynich/command_ack/here"]["text"] == "slots 2"
+    r.round()
+    assert len(procs) == 2 and api.kv["voynich/machine/here"]["slots"] == 2
+    api.send_command("here", "slots", 9)
+    r.obey()
+    assert r.slots == 3 and api.runner_setting("slots") == 3
+    assert api.kv["voynich/command_ack/here"]["text"] == "slots 3 (asked 9: one core stays free)"
+
+
+def test_nice_and_slots_outlive_the_runner(data_dir, monkeypatch):
+    """A re-exec (restart, deploy) builds a fresh runner: it reads both from the store, the slots override --slots."""
+    calls = record_setpriority(monkeypatch)
+    api, r, _, _ = three_topics_running()
+    api.send_command("here", "slots", 2)
+    r.obey()
+    api.send_command("here", "nice", 12)
+    r.obey()
+    fresh, _ = runner(api, slots=3)
+    fresh.all_cores = True
+    calls.clear()
+    fresh.restore_settings()
+    assert fresh.slots == 2 and calls == [(0, 12)]
+
+
+def test_main_restores_the_stored_settings(data_dir, monkeypatch):
+    import argparse
+    calls = record_setpriority(monkeypatch)
+    seen = []
+    previous = queue.signal.getsignal(queue.signal.SIGTERM)
+    api = FakeApi()
+    api.set_runner_setting("slots", 1)
+    api.set_runner_setting("nice", 15)
+    monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=3, all_cores=True, mem_floor=0, python="python3"))
+    monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
+    monkeypatch.setattr(queue, "table_topics", list)
+    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(queue, "POLL_SECONDS", 0)
+    monkeypatch.setattr(Runner, "adopt_running", lambda self: None)
+    monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
+    monkeypatch.setattr(Runner, "round", lambda self: (seen.append(self.slots), os.kill(os.getpid(), queue.signal.SIGTERM)))
+    monkeypatch.setattr(Runner, "drain", lambda self: None)
+    try:
+        queue.main()
+    finally:
+        queue.signal.signal(queue.signal.SIGTERM, previous)
+    assert seen == [1] and calls == [(0, 15)]
+
+
+@pytest.mark.parametrize(("command", "value", "answer"), [
+    ("nice", 20, "nice 20 refused: the niceness is 0..19"),
+    ("nice", -3, "nice -3 refused: the niceness is 0..19"),
+    ("nice", "x", "nice 'x' refused: the niceness is 0..19"),
+    ("slots", 0, "slots 0 refused: at least 1"),
+    ("slots", None, "slots None refused: at least 1"),
+])
+def test_out_of_range_orders_are_refused(data_dir, monkeypatch, command, value, answer):
+    calls = record_setpriority(monkeypatch)
+    api = FakeApi()
+    r, _ = runner(api, slots=2)
+    api.send_command("here", command, value)
+    assert r.obey() is None
+    assert api.kv["voynich/command_ack/here"]["text"] == answer
+    assert calls == [] and r.slots == 2 and api.runner_setting(command) is None

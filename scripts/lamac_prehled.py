@@ -800,12 +800,12 @@ def machine_lines() -> list[str]:
 
 
 def machine_line(host: str, beat: dict | None, now: float) -> str:
-    """One machine from its beat record: slots in use (or paused), free memory, age of the beat."""
+    """One machine from its beat record: slots in use (or paused), free memory, age of the beat, niceness."""
     if not beat:
         return f"   {host:<12} nehlásí se (runner neběží, nebo stroj spadl)"
 
     load = "pozastaven" if beat.get("state") == "paused" else f"běží {beat['running']}/{beat['slots']}"
-    return f"   {host:<12} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (" · všechna jádra" if beat.get("all_cores") else "")
+    return f"   {host:<12} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (" · všechna jádra" if beat.get("all_cores") else "") + (f" · nice {beat['nice']}" if beat.get("nice") is not None else "")
 
 
 def remote_inflight() -> dict[str, dict]:

@@ -29,9 +29,9 @@ Store  `voynich/inflight/<job>` = {"receipt", "host", "pid", "started"} while a 
        `voynich/heartbeat/<job>` = time, with a TTL, refreshed by the runner every round;
        `voynich/status/<job>` = {"host", "time", "text"}: the job's status file, TTL a day, so the overview
        reads it without a synced folder or ssh;
-       `voynich/machine/<host>` = {"time", "slots", "running", "available_mb", "all_cores", "state"}, TTL two
-       minutes: which machines are alive right now and whether they are "running" or "paused", so the overview
-       shows an idle machine and misses a dead one;
+       `voynich/machine/<host>` = {"time", "slots", "running", "available_mb", "all_cores", "state", "nice"},
+       TTL two minutes: which machines are alive right now, whether they are "running" or "paused" and the
+       runner's niceness in effect, so the overview shows an idle machine and misses a dead one;
        `voynich/log/<host>` = the last 200 lines of that runner's log as text, TTL a day, refreshed at most
        once a minute (`lamac_api.py logs <host>`);
        `voynich/checkpoint/<job>` = the checkpoint gzipped, TTL 30 days, refreshed with every save: a machine
@@ -55,6 +55,14 @@ Control the control plane is the only way to operate the pool; ssh is for debugg
          stop <job>     SIGTERM to that one job: checkpoint saved, message back, not taken there for an hour.
          drain          stop every job cleanly and leave: the runner ends (maintenance; systemd restarts it
                         only when told to).
+         nice <n>       niceness 0..19 for the runner and every running job; new jobs inherit it. Lowering it
+                        below the current value is refused by the kernel for an unprivileged runner (the units
+                        with Nice=19): the answer says so and gives the value in effect.
+         slots <n>      at least 1; the runner caps it at the cores (minus one without --all-cores) and says
+                        so. Lowered below the running jobs, the surplus is stopped one a round, lowest topic
+                        first, without the hour's cooldown; raised, the next round fills.
+       `voynich/nice/<host>` and `voynich/slots/<host>` = {"value", "time"} (no TTL) keep the last `nice` and
+       `slots` across a restart or a deploy; the stored slots override --slots at the runner's start.
 Code   `lamac_api.py deploy` packs scripts/*.py into a tar.gz with a manifest {"version", "sha256": {file:
        hash}}, stores them as `voynich/code/<version>` and `voynich/code/<version>/manifest` (TTL 30 days),
        sets `voynich/code/current` and sends `deploy <version>` to every host. The runner downloads both,
@@ -80,7 +88,7 @@ python scripts/lamac_api.py results          (finished jobs waiting to be collec
 python scripts/lamac_api.py collect-results  (run from data/: their checkpoints into checkpoints/, then acked)
 python scripts/lamac_api.py result-done <receipt>
 python scripts/lamac_api.py priority [topics ...] [--slow prefixes ...] [--skip prefixes ...]
-python scripts/lamac_api.py command t14 restart        (also: pause, resume, drain, stop <job>, deploy <version>)
+python scripts/lamac_api.py command t14 restart        (also: pause, resume, drain, stop <job>, deploy <version>, nice <n>, slots <n>)
 python scripts/lamac_api.py command all pause
 python scripts/lamac_api.py commands                   (pending orders and the last answers)
 python scripts/lamac_api.py deploy [--only rpi5,vps]   (the code of this tree to every runner)
@@ -124,8 +132,9 @@ MACHINE_TTL = 120
 STATUS_TTL = 86400
 CHECKPOINT_TTL = 30 * 86400
 COMMAND_TTL = 86400
-COMMANDS = ("pause", "resume", "restart", "deploy", "stop", "drain")
-ARGUMENT_OF = {"stop": "job", "deploy": "version"}
+COMMANDS = ("pause", "resume", "restart", "deploy", "stop", "drain", "nice", "slots")
+ARGUMENT_OF = {"stop": "job", "deploy": "version", "nice": "value", "slots": "value"}
+NICE_RANGE = (0, 19)
 MESSAGE_TIMEOUT = 48 * 3600
 SKIPPED_TOPIC = "skipped"
 CODE_TTL = 30 * 86400
@@ -265,7 +274,7 @@ def show_waiting(api: Api, topic: str | None, lines: int) -> None:
 
 def describe_order(order: dict) -> str:
     argument = order.get(ARGUMENT_OF.get(order.get("command"), ""))
-    return order.get("command", "?") + (f" {argument}" if argument else "")
+    return order.get("command", "?") + (f" {argument}" if argument is not None else "")
 
 
 def deploy(api: Api, hosts: list[str]) -> None:
@@ -720,10 +729,10 @@ class Api:
         self.ack(receipt)
         return new
 
-    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running") -> None:
-        """Every runner, every round: the machine is alive, how many jobs it runs, how much memory it has and
-        whether it takes jobs ("running") or idles on an order ("paused")."""
-        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state}, ttl=MACHINE_TTL)
+    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running", nice: int | None = None) -> None:
+        """Every runner, every round: the machine is alive, how many jobs it runs, how much memory it has,
+        whether it takes jobs ("running") or idles on an order ("paused") and its niceness."""
+        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice}, ttl=MACHINE_TTL)
 
     def is_paused(self) -> bool:
         """The order `pause` stands for this machine; kept without a TTL so it survives a restart and a deploy."""
@@ -734,6 +743,14 @@ class Api:
             self.kv_put(f"voynich/paused/{self.host}", {"time": time.strftime("%Y-%m-%dT%H:%M:%S")})
         else:
             self.kv_delete(f"voynich/paused/{self.host}")
+
+    def runner_setting(self, name: str) -> int | None:
+        """The last `nice` or `slots` ordered to this machine's runner; kept without a TTL, read at its start."""
+        value = self.kv_get(f"voynich/{name}/{self.host}")
+        return value.get("value") if isinstance(value, dict) else None
+
+    def set_runner_setting(self, name: str, value: int) -> None:
+        self.kv_put(f"voynich/{name}/{self.host}", {"value": value, "time": time.strftime("%Y-%m-%dT%H:%M:%S")})
 
     def put_log(self, text: str) -> None:
         self.kv_put_bytes(f"voynich/log/{self.host}", text.encode(), "text/plain; charset=utf-8", ttl=LOG_TTL)
@@ -845,15 +862,24 @@ class Api:
     def send_command(self, host: str, command: str, argument: str | None = None) -> dict:
         """
         One pending order for the runner of `host`; a newer order replaces an older unanswered one. `stop`
-        takes the job name (stored as "job"), `deploy` the version (stored as "version"), the others nothing.
+        takes the job name (stored as "job"), `deploy` the version (stored as "version"), `nice` 0..19 and
+        `slots` at least 1 (stored as "value"; the runner caps slots at its cores), the others nothing.
         """
         if command not in COMMANDS:
             raise ValueError(f"unknown command {command!r}; one of {', '.join(COMMANDS)}")
         if (command in ARGUMENT_OF) != bool(argument):
-            raise ValueError("`stop` needs the job name and `deploy` the version, the other commands take nothing")
+            raise ValueError("`stop` needs the job name, `deploy` the version, `nice` and `slots` a number; the other commands take nothing")
         order = {"id": f"{host}-{int(time.time())}", "command": command, "job": argument if command == "stop" else None, "time": time.strftime("%Y-%m-%dT%H:%M:%S")}
         if command == "deploy":
             order["version"] = argument
+        if command == "nice":
+            order["value"] = int(argument)
+            if not NICE_RANGE[0] <= order["value"] <= NICE_RANGE[1]:
+                raise ValueError(f"nice {argument}: the niceness is {NICE_RANGE[0]}..{NICE_RANGE[1]}")
+        if command == "slots":
+            order["value"] = int(argument)
+            if order["value"] < 1:
+                raise ValueError(f"slots {argument}: at least 1")
         self.kv_put(f"voynich/command/{host}", order, ttl=COMMAND_TTL)
         return order
 
@@ -936,10 +962,10 @@ def parse_args() -> argparse.Namespace:
     done.add_argument("receipt")
     retry = sub.add_parser("dlq-retry")
     retry.add_argument("receipt")
-    c = sub.add_parser("command", help="an order for one machine's runner (or `all`): pause, resume, restart, deploy <version>, stop <job>, drain")
+    c = sub.add_parser("command", help="an order for one machine's runner (or `all`): pause, resume, restart, deploy <version>, stop <job>, drain, nice <0..19>, slots <n>")
     c.add_argument("host", help="a machine name, or `all` for every host of lamac_api_setup.HOSTS")
     c.add_argument("order", choices=list(COMMANDS))
-    c.add_argument("argument", nargs="?", default=None, help="the job of `stop`, the version of `deploy`")
+    c.add_argument("argument", nargs="?", default=None, help="the job of `stop`, the version of `deploy`, the number of `nice` and `slots`")
     sub.add_parser("commands", help="pending orders and the last answers of the runners")
     d = sub.add_parser("deploy", help="pack scripts/*.py into the store and order every runner to install it and re-execute")
     d.add_argument("--only", default=None, help="comma-separated machine names; default every host of lamac_api_setup.HOSTS")

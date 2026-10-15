@@ -46,6 +46,14 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
                             of a measurement needs pause -> deploy -> resume.
              stop <job>     SIGTERM to one job here; its message returns, not taken here for an hour.
              drain          as `systemctl stop`, the runner ends (maintenance).
+             nice <n>       niceness 0..19 for the runner (os.setpriority) and every running job; new jobs
+                            inherit the runner's. Lowering it is refused by the kernel for an unprivileged
+                            runner (units with Nice=19): the answer says so and gives the value in effect.
+             slots <n>      the slots at once, capped as --slots is. Below the running jobs, the surplus is
+                            stopped one a round, lowest topic first, without the hour's cooldown (as a pause);
+                            raised, the next round fills.
+           `voynich/nice/<host>` and `voynich/slots/<host>` keep the last of both across a re-exec; at start
+           the stored slots override --slots and the stored niceness is applied to the adopted jobs.
 Skip       a job whose name starts with a prefix of the priority's `skip` list is parked under the topic
            `skipped`, which no runner asks ("tohle neprocesuj"); `lamac_api.py priority --skip …` moves the
            parked messages that no longer match back.
@@ -89,6 +97,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
 from lamac_api import Api  # noqa: E402
 from lamac_api import code_files  # noqa: E402
+from lamac_api import NICE_RANGE  # noqa: E402
 from lamac_api import SKIPPED_TOPIC  # noqa: E402
 
 POLL_SECONDS = 20
@@ -126,8 +135,7 @@ def main() -> None:
         for name in stop_orphans(set(), "machine leaving the pool"):
             print(f"orphan process {name} got SIGTERM", flush=True)
         return
-    cores = os.cpu_count() or 2
-    free = cores if args.all_cores else max(1, cores - 1)
+    free = slot_cap(args.all_cores)
     if args.slots > free:
         log(f"slots {args.slots} -> {free}: " + ("that many cores" if args.all_cores else "one core stays free (RemoteFox 14 Oct)"))
         args.slots = free
@@ -138,6 +146,7 @@ def main() -> None:
     signal.signal(signal.SIGUSR1, lambda signum, frame: draining.append(signum))
     signal.signal(signal.SIGTERM, lambda signum, frame: draining.append(signum))
     runner.adopt_running()
+    runner.restore_settings()
     runner.start_heartbeats(Api.from_config())
     while True:
         if draining:
@@ -155,6 +164,12 @@ def main() -> None:
         except (urllib.error.URLError, OSError, ValueError) as error:
             log(f"round failed, retrying shortly: {type(error).__name__}: {str(error)[:120]}")
         time.sleep(POLL_SECONDS)
+
+
+def slot_cap(all_cores: bool) -> int:
+    """The most slots this machine may run: every core with --all-cores, else one stays free (RemoteFox 14 Oct)."""
+    cores = os.cpu_count() or 2
+    return cores if all_cores else max(1, cores - 1)
 
 
 def drain_running_runner() -> None:
@@ -259,6 +274,50 @@ class Runner:
             log(f"{name}: running here from before (PID {info['pid']}), watching it" if ended is None else f"{name}: ended here meanwhile (PID {info['pid']}, code {ended}), settling it")
         stop_orphans({r.proc.pid for r in self.running.values()}, "runner start", self.kill or os.kill, self.processes or breaker_processes)
 
+    def restore_settings(self) -> None:
+        """The `slots` and `nice` last ordered to this machine, from the store: they outlive a re-exec."""
+        slots = self.api.runner_setting("slots")
+        if slots is not None:
+            log(f"{self.set_slots(slots)}, from the store (order `slots`), overrides --slots")
+        nice = self.api.runner_setting("nice")
+        if nice is not None:
+            log(f"{self.apply_nice(nice)}, from the store (order `nice`)")
+
+    def set_slots(self, wanted: int) -> str:
+        """The slots at once, capped as main() caps --slots; the surplus of running jobs is stopped by fill_slots."""
+        cap = slot_cap(self.all_cores)
+        self.slots = min(wanted, cap)
+        if wanted <= cap:
+            return f"slots {self.slots}"
+        return f"slots {self.slots} (asked {wanted}: " + ("that many cores)" if self.all_cores else "one core stays free)")
+
+    def apply_nice(self, nice: int) -> str:
+        """
+        The niceness of the runner and of every running job; jobs launched later inherit the runner's. An
+        unprivileged process may raise its niceness but not lower it (the kernel's PermissionError), so a lower
+        value is refused for whatever already sits higher.
+
+        Returns:
+            The answer: what was set, what was refused, the runner's niceness in effect.
+        """
+        try:
+            os.setpriority(os.PRIO_PROCESS, 0, nice)
+            runner = "runner set"
+        except PermissionError:
+            runner = "refused for the runner (unprivileged)"
+        jobs_set, jobs_refused = 0, 0
+        for r in self.running.values():
+            try:
+                os.setpriority(os.PRIO_PROCESS, r.proc.pid, nice)
+                jobs_set += 1
+            except PermissionError:
+                jobs_refused += 1
+            except ProcessLookupError:
+                continue
+
+        refused = f", {jobs_refused} refused (unprivileged)" if jobs_refused else ""
+        return f"nice {nice} {runner}, {jobs_set} jobs set{refused}; in effect {os.getpriority(os.PRIO_PROCESS, 0)}"
+
     def drain(self) -> None:
         """Every running job is stopped and its message goes back, then the runner ends (the caller returns):
         the machine leaves the pool with nothing lost."""
@@ -348,6 +407,28 @@ class Runner:
             self.api.ack_command(order, f"SIGTERM sent to {job}, its message returns when it has saved; not taken here for an hour")
             log(f"{job}: stopped on request, SIGTERM sent")
             return None
+        if command == "nice":
+            value = order.get("value")
+            if not isinstance(value, int) or not NICE_RANGE[0] <= value <= NICE_RANGE[1]:
+                self.api.ack_command(order, f"nice {value!r} refused: the niceness is {NICE_RANGE[0]}..{NICE_RANGE[1]}")
+                return None
+            text = self.apply_nice(value)
+            self.api.set_runner_setting("nice", value)
+            self.api.ack_command(order, text)
+            log(text)
+            return None
+        if command == "slots":
+            value = order.get("value")
+            if not isinstance(value, int) or value < 1:
+                self.api.ack_command(order, f"slots {value!r} refused: at least 1")
+                return None
+            text = self.set_slots(value)
+            self.api.set_runner_setting("slots", self.slots)
+            surplus = len(self.running) - self.slots
+            text += f"; {surplus} of {len(self.running)} running jobs stop one a round, lowest topic first" if surplus > 0 else ""
+            self.api.ack_command(order, text)
+            log(text)
+            return None
         self.api.ack_command(order, f"unknown command {command!r}")
         return None
 
@@ -359,7 +440,7 @@ class Runner:
         round: that reading was half of the API's load.
         """
         self.settle_ended()
-        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running")
+        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0))
         if not self.beating:
             self.heartbeats()
         if time.time() - self.swept_at >= self.reap_every:
@@ -493,7 +574,10 @@ class Runner:
         skip = tuple(priority.get("skip", []))
         took_any = False
         cooled: list[str] = []
-        if busy >= self.slots:
+        active = [name for name, r in self.running.items() if not r.stopping]
+        if len(active) + len(held_here) > self.slots:
+            self.stop_surplus(topics)
+        elif busy >= self.slots:
             self.make_room(topics, skip)
         while busy < self.slots:
             available = (self.free_mb or available_mb)()
@@ -573,6 +657,20 @@ class Runner:
             self.failed_at[name] = time.time()
             log(f"{name} ({lowest.topic}) yields to the waiting job {waiting} ({topic}): SIGTERM, its message returns after the save")
             return
+
+    def stop_surplus(self, topics: list[str]) -> None:
+        """
+        More jobs run than the order `slots` allows: the job of the lowest topic gets SIGTERM (it saves its
+        checkpoint, its message returns). No cooldown, as with a pause: the job is not at fault, any machine
+        (this one too, once a slot frees) may take it again. One job a round.
+        """
+        candidates = [(name, r) for name, r in self.running.items() if not r.stopping]
+        if not candidates:
+            return
+        name, lowest = max(candidates, key=lambda item: topics.index(item[1].topic) if item[1].topic in topics else len(topics))
+        (self.kill or os.kill)(lowest.proc.pid, signal.SIGTERM)
+        lowest.stopping = True
+        log(f"{name} ({lowest.topic}): above the {self.slots} slots, SIGTERM, its message returns after the save")
 
     def park(self, receipt: str, line: str, name: str) -> None:
         """A job the priority's skip list names: its message moves to SKIPPED_TOPIC, which no runner asks."""

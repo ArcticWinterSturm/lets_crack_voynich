@@ -235,6 +235,13 @@ def test_machine_line_says_paused_instead_of_slots():
     assert prehled.machine_line("t14", None, 130.0).endswith("nehlásí se (runner neběží, nebo stroj spadl)")
 
 
+def test_machine_line_shows_the_niceness_when_the_beat_has_it():
+    beat = {"running": 2, "slots": 4, "available_mb": 2048, "time": 100.0, "all_cores": True}
+    assert prehled.machine_line("t14", beat | {"nice": 19}, 130.0) == "   t14          běží 2/4 · volná paměť 2.0 GB · hlásí se před 30 s · všechna jádra · nice 19"
+    assert prehled.machine_line("t14", beat | {"nice": 0}, 130.0).endswith("všechna jádra · nice 0")
+    assert prehled.machine_line("t14", beat | {"nice": None}, 130.0).endswith("všechna jádra")
+
+
 def test_piece_lines_assemble_the_verdict_from_the_best_seed_of_every_phase():
     from lamac_prehled import Row
     from lamac_prehled import piece_lines
