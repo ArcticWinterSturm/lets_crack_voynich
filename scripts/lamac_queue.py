@@ -200,12 +200,13 @@ class Runner:
         round, so its message and its slot are not stuck for the reaper's quarter of an hour."""
         self.held = self.api.inflight()
         self.swept_at = time.time()
+        slow = tuple(self.api.priority().get("pomalu", []))
         for name, info in self.held.items():
             if info.get("host") != self.api.host or not str(info.get("pid", "")).isdigit():
                 continue
             proc = Adopted(int(info["pid"]), name, self.is_finished)
             ended = proc.poll()
-            self.running[name] = Running(Job([]), proc, info["receipt"])
+            self.running[name] = Running(Job([]), proc, info["receipt"], topic_of_name(name, slow))
             log(f"{name}: běží tu z dřívějška (PID {info['pid']}), hlídám ji dál" if ended is None else f"{name}: skončila tu mezitím (PID {info['pid']}, kód {ended}), vyřídím ji")
 
     def drain(self) -> None:
@@ -349,6 +350,7 @@ class Runner:
             available = (self.free_mb or available_mb)()
             if available < self.mem_floor_mb:
                 self.note("pamet", f"volné paměti {available} MB, práh {self.mem_floor_mb} MB: další úlohu nespouštím, aby stroj nespadl na OOM")
+                self.make_room(topics)
                 break
             taken, taken_topic = None, None
             for topic in topics:
@@ -398,10 +400,10 @@ class Runner:
         prioritou, ty runnery by měly odložit věci s menší prioritou ... mělo by se to dít samo"). The waiting
         job is only looked at, taken and put straight back, so any machine may end up running it. One job a round.
         """
-        candidates = [r for r in self.running.values() if r.topic in topics and not r.stopping]
+        candidates = [(name, r) for name, r in self.running.items() if r.topic in topics and not r.stopping]
         if not candidates:
             return
-        lowest = max(candidates, key=lambda r: topics.index(r.topic))
+        name, lowest = max(candidates, key=lambda item: topics.index(item[1].topic))
         for topic in topics[:topics.index(lowest.topic)]:
             taken = self.api.take_job(topic)
             if taken is None:
@@ -409,8 +411,8 @@ class Runner:
             self.api.put_back(taken[0])
             (self.kill or os.kill)(lowest.proc.pid, signal.SIGTERM)
             lowest.stopping = True
-            self.failed_at[lowest.job.name] = time.time()
-            log(f"{lowest.job.name} ({lowest.topic}) ustupuje čekající úloze {Job(shlex.split(taken[1])).name} ({topic}): SIGTERM, zpráva se vrátí po uložení")
+            self.failed_at[name] = time.time()
+            log(f"{name} ({lowest.topic}) ustupuje čekající úloze {Job(shlex.split(taken[1])).name} ({topic}): SIGTERM, zpráva se vrátí po uložení")
             return
 
     def note(self, key: str, text: str) -> None:
@@ -430,6 +432,17 @@ def available_mb() -> int:
 
 def log(text: str) -> None:
     print(f"{time.strftime('%H:%M:%S')} {text}", flush=True)
+
+
+def topic_of_name(name: str, slow: tuple[str, ...]) -> str:
+    """The topic a job's message sits in, from its name (a job adopted after a restart has no line kept): sieve
+    shards `sito`, brute-force shards `hruba` or `hruba_<tag>`, the slow families `pomalu`, the rest `cpu`."""
+    if name.startswith("sito_"):
+        return "sito"
+    if name.startswith("hruba_"):
+        parts = name.split("_")[1:]
+        return f"hruba_{parts[2]}" if len(parts) >= 3 else "hruba"
+    return "pomalu" if slow and name.startswith(slow) else "cpu"
 
 
 def job_name(job: list[str]) -> str:

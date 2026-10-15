@@ -580,3 +580,31 @@ def test_lower_topic_job_yields_to_a_waiting_higher_one(data_dir):
     r.round()
     assert "jadro_letter_ofr" in r.running
     assert [line for _, line, _ in api.visible] == ["sito: --shard 0 --shards 120 --lang ofr --cuts 23"]
+
+
+def test_topic_of_name_for_adopted_jobs():
+    slow = ("teorie_",)
+    assert queue.topic_of_name("sito_3of120_ofr_c23-12", slow) == "sito"
+    assert queue.topic_of_name("hruba_0of4_latin", slow) == "hruba"
+    assert queue.topic_of_name("hruba_2of14_ofr_v2", slow) == "hruba_v2"
+    assert queue.topic_of_name("teorie_o2_v13_page_s6_ofr", slow) == "pomalu"
+    assert queue.topic_of_name("jadro_letter_ofr", slow) == "cpu"
+    assert queue.topic_of_name("teorie_o2_v13_page_s6_ofr", ()) == "cpu"
+
+
+def test_memory_floor_also_makes_room_for_a_higher_topic(data_dir):
+    """A free slot the memory floor keeps empty: a waiting sieve shard still displaces the running cpu job."""
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    free = [8000]
+    r, procs = runner(api, slots=2, tables=["sito"], free_mb=lambda: free[0])
+    api.prio = {"topics": ["sito", "cpu"], "pomalu": []}
+    sent = []
+    r.kill = lambda pid, sig: sent.append((pid, sig))
+    r.round()
+    assert "jadro_letter_ofr" in r.running
+    free[0] = 500
+    api.add("sito: --shard 1 --shards 120 --lang ofr --cuts 23")
+    r.round()
+    assert sent == [(1000, queue.signal.SIGTERM)]
+    assert r.running["jadro_letter_ofr"].stopping
