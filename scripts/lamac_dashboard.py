@@ -53,8 +53,8 @@ def render_page(rows: list[Row], store_up: bool) -> str:
     body = [
         header_html(rows, generated, store_up),
         machines_html(),
-        jobs_html(rows),
         queue_html(rows),
+        jobs_html(rows),
         results_html(rows),
         finished_html(rows),
     ]
