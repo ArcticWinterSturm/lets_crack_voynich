@@ -25,6 +25,9 @@ class FakeMetricsApi:
     def kv_get(self, key):
         return self.hosts if key == "voynich/hosts" else None
 
+    def kv_values(self, prefix):
+        return {}
+
     def matching(self, name, tags):
         return sorted((p for p in self.points.get(name, []) if all((p["tags"] or {}).get(k) == v for k, v in (tags or {}).items())), key=lambda p: p["timestamp"])
 

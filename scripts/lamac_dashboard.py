@@ -24,8 +24,11 @@ import re
 import html
 import math
 import time
+import base64
 import argparse
 import datetime
+import textwrap
+import functools
 import itertools
 import lamac_metrics
 import lamac_prehled
@@ -55,6 +58,16 @@ HEX_SATURATION_LIGHTNESS = "70%,45%"
 HEX_LABEL_HEIGHT = 16.0
 HEX_CLUSTER_GAP = 22.0
 HEX_LABEL_CHAR = 6.2
+ICONS = Path(__file__).resolve().parent.parent / "images" / "lamac" / "icons"
+FLOW_ICONS = ("server", "laptop", "cloud", "queue", "database", "chart", "terminal", "robot", "browser", "box", "folder", "notepad")
+FLOW_WIDTH = 1100
+FLOW_ICON = 40
+FLOW_LINE = 14
+FLOW_WRAP = 36
+FLOW_MACHINES_TOP = 470
+FLOW_HEX_ACROSS = 12.0
+FLOW_HEX_RADIUS = 7.0
+FLOW_ORDER_ARGUMENT = 16
 
 
 def main() -> None:
@@ -88,11 +101,12 @@ def record_queue(stamp: Path) -> str:
 
 
 def render_page(rows: list[Row], store_up: bool, notice: str = "") -> str:
-    """The whole page: header, machines, running jobs, queue, results, finished jobs."""
+    """The whole page: header, the flow picture, machines, running jobs, queue, results, finished jobs."""
     generated = time.strftime("%Y-%m-%d %H:%M:%S")
     body = [
         header_html(rows, generated, store_up, notice),
         INTRO,
+        flow_html(rows, generated),
         machines_html(),
         core_time_html(),
         queue_chart_html(),
@@ -118,6 +132,176 @@ def header_html(rows: list[Row], generated: str, store_up: bool, notice: str = "
     out += [f'<p class="{"warn" if "←" in line or "vypadl" in line else "line"}">{esc(line)}</p>' for line in others]
     out.append("</header>")
     return "\n".join(out)
+
+
+def flow_html(rows: list[Row], generated: str) -> str:
+    """The breaker's architecture (images/lamac/architektura.svg) drawn live: nothing without the store."""
+    view = lamac_prehled.store()
+    if view is None:
+        return ""
+    svg = flow_svg(view, rows, generated[-8:], read_orders(view))
+    return f'<section><h2>Jak to teče</h2>{hint("flow")}<div class="scroll">{svg}</div></section>'
+
+
+def read_orders(view: lamac_prehled.StoreView) -> tuple[dict, dict] | None:
+    """(pending orders, last answers) per machine, both under `voynich/command` in one request; None when it fails."""
+    try:
+        values = view.api.kv_values("voynich/command")
+    except (OSError, ValueError):
+        return None
+
+    pending = {key.removeprefix("voynich/command/"): v for key, v in values.items() if key.startswith("voynich/command/") and isinstance(v, dict)}
+    answered = {key.removeprefix("voynich/command_ack/"): v for key, v in values.items() if key.startswith("voynich/command_ack/") and isinstance(v, dict)}
+    return pending, answered
+
+
+def flow_svg(view: lamac_prehled.StoreView, rows: list[Row], clock: str, orders: tuple[dict, dict] | None) -> str:
+    """
+    A fixed layout in a FLOW_WIDTH-wide viewBox: the Pi on top, rfox_api's three stores under it, the overview
+    and the storage on the right, the machines in a row at the bottom. Every number is a value the page prints
+    elsewhere: the header's queue line, the machines table and its total, the finished jobs' title.
+    """
+    counts = view.counts
+    hosts = pool_hosts(view)
+    busy, slots, alive = lamac_prehled.pool_cores(view.machines)
+    paused = sum(1 for beat in view.machines.values() if beat and beat.get("state") == "paused")
+    families = lamac_prehled.queue_families().strip().removeprefix("(").removesuffix(")")
+    finished = lamac_prehled.finished_lines(rows, 10**6)
+    pool = lamac_prehled.pool_core_time()
+    machines, machines_height = flow_machines(hosts, view.machines, [r for r in rows if r.order == 0])
+    height = FLOW_MACHINES_TOP + machines_height
+
+    queue_lines = ["fronta voynich_lamac", f"čeká {counts['ceka']}", *textwrap.wrap(families, FLOW_WRAP, max_lines=3, placeholder=" …")]
+    queue_lines += [f"v letu {counts['bezi']} · k vyzvednutí {counts['vysledky']}", f"pády (DLQ) {counts['dlq']}"]
+    kv_lines = ["kv", f"strojů {len(hosts)} · pozastaveno {paused}"]
+    kv_lines += ["rozkazy" if orders is None else f"čekajících rozkazů {len(orders[0])}", "balík kódu · checkpointy"]
+    metric_lines = ["metriky", f"počítá teď {busy}/{slots} jader"]
+    if pool is not None and pool.ticks:
+        moment, cores = last_round(pool.ticks)
+        metric_lines.append(f"10 min do {time.strftime('%H:%M', time.localtime(moment))}: Ø {decimal(cores)} jader")
+    metric_lines.append("jádro-čas · fronta v čase")
+
+    nodes = [
+        flow_group(10, 8, 660, 172, "Pi (rpi5)"),
+        flow_group(60, 232, 800, 186, "rfox_api", end=True),
+        '<use href="#fl-cloud" x="70" y="238" width="30" height="30"/>',
+        flow_group(10, FLOW_MACHINES_TOP, FLOW_WIDTH - 20, machines_height - 4, f"Stroje: počítá {busy} jader z {slots} na {alive} strojích"),
+        flow_node(80, 34, "notepad", ["zápisy, stránky"], "Claude ověří výpis a zapíše výsledek do EXPERIMENTY, FAKTA, ZMENY a stránek projektu."),
+        flow_node(250, 34, "folder", ["data/checkpoints/", finished[0].strip("─ ") if finished else "nic nečeká na zápis"], "Hotové úlohy vyzvednuté z fronty výsledků (collect-results); čekají, až je Claude ověří a zapíše."),
+        flow_node(430, 34, "terminal", ["řídicí rovina", "lamac_api.py", *last_order_lines(orders)], "lamac_api.py: add (úlohy do fronty) · deploy · pause · nice · slots · drain (rozkazy strojům přes kv)"),
+        flow_node(590, 34, "robot", ["Claude", "hodinová kontrola"], "Claude jednou za hodinu projde frontu, výsledky a pády a sype další úlohy."),
+        flow_node(960, 34, "browser", ["přehled", "lamac_dashboard.py", f"obnoveno {clock}"], "Tahle stránka: na Pi ji co 30 s přegeneruje časovač z API rfox_api."),
+        flow_node(1040, 300, "box", ["storage", "bootstrap ·", "datový balík"], "storage: bootstrap nového stroje a datový balík (korpusy), který si runner stáhne při připojení."),
+        flow_node(230, 250, "queue", queue_lines, f"Fronta voynich_lamac: čeká {counts['ceka']}" + (f" ({families})" if families else "") + f"; v letu {counts['bezi']}; výsledků k vyzvednutí {counts['vysledky']}; DLQ {counts['dlq']}"),
+        flow_node(470, 250, "database", kv_lines, "kv: balík kódu, seznam strojů, pauzy, rozkazy a jejich odpovědi, checkpointy rozdělaných úloh, tepy."),
+        flow_node(700, 250, "chart", metric_lines, "metriky: jádro-čas, který hlásí runnery, a fronta v čase, kterou zapisuje tahle stránka."),
+    ]
+    edges = [
+        flow_edge([(566, 54), (456, 54)], ["ovládá"], (511, 47)),
+        flow_edge([(226, 54), (104, 54)], ["Claude ověří", "a zapíše"], (165, 34)),
+        flow_edge([(420, 134), (420, 200), (250, 200), (250, 246)], ["add"], (335, 195)),
+        flow_edge([(440, 134), (440, 200), (470, 200), (470, 246)], ["rozkazy"], (476, 222), anchor="start"),
+        flow_edge([(210, 246), (210, 108)], ["collect-results", f"k vyzvednutí {counts['vysledky']}"], (204, 190), back=True, anchor="end"),
+        flow_edge([(960, 122), (960, 270), (724, 270)], ["čte API co 30 s,", "píše frontu v čase"], (968, 190), both=True, anchor="start"),
+        flow_edge([(1040, 388), (1040, FLOW_MACHINES_TOP - 2)], ["připojení stroje"], (1034, 446), anchor="end"),
+        flow_edge([(230, 424), (230, FLOW_MACHINES_TOP - 2)], ["úloha / hotovo · pád", f"v letu {counts['bezi']}"], (236, 440), both=True, anchor="start"),
+        flow_edge([(470, 424), (470, FLOW_MACHINES_TOP - 2)], ["rozkaz · kód /", "checkpoint · tep"], (476, 440), both=True, anchor="start"),
+        flow_edge([(700, FLOW_MACHINES_TOP - 2), (700, 424)], ["jádro-čas"], (706, 448), back=True, anchor="start"),
+    ]
+    return (
+        f'<svg class="flow" viewBox="0 0 {FLOW_WIDTH} {height:.0f}" role="img" aria-label="jak tečou úlohy mezi Pi, rfox_api a stroji">'
+        f"{flow_defs()}{''.join(nodes)}{''.join(edges)}{machines}</svg>"
+    )
+
+
+def last_round(ticks: list[tuple[float, float]]) -> tuple[float, float]:
+    """
+    The pool's busy cores over its last 10 minutes: every runner adds its own point to the pool series, so one round
+    is the points within half a period of the newest one, and their sum is the round's mean busy cores.
+    """
+    newest = ticks[-1][0]
+    return newest, sum(cores for moment, cores in ticks if moment > newest - lamac_metrics.METRIC_EVERY / 2)
+
+
+def last_order_lines(orders: tuple[dict, dict] | None) -> list[str]:
+    """The newest answered order (`naposled pause` / `→ vps 21:03`), else the commands the control plane knows."""
+    answered = orders[1] if orders else {}
+    if not answered:
+        return ["add · deploy · pause", "nice · slots · drain"]
+
+    host, order = max(answered.items(), key=lambda item: str(item[1].get("time", "")))
+    argument = str(next((order[key] for key in ("value", "version", "job") if order.get(key) is not None), ""))
+    argument = argument if len(argument) <= FLOW_ORDER_ARGUMENT else argument[: FLOW_ORDER_ARGUMENT - 1] + "…"
+    return [f"naposled {order.get('command', '?')} {argument}".rstrip(), f"→ {host} {str(order.get('time', ''))[11:16]}".rstrip()]
+
+
+def flow_machines(hosts: list[str], machines: dict[str, dict], running: list[Row]) -> tuple[str, float]:
+    """The machines left to right in the table's order, each a box of equal size. Returns (svg, the group's height)."""
+    width = (FLOW_WIDTH - 40) / max(1, len(hosts))
+    boxes = [flow_machine(host, machines.get(host), running_on(running, host), width - 8) for host in hosts]
+    box_height = max((h for _, h, _ in boxes), default=0.0)
+    now = time.time()
+    out = []
+    for i, (host, (body, _, state)) in enumerate(zip(hosts, boxes, strict=True)):
+        tooltip = " ".join(lamac_prehled.machine_line(host, machines.get(host), now).split())
+        out.append(
+            f'<g class="machine {state}" transform="translate({20 + i * width:.1f},{FLOW_MACHINES_TOP + 26})"><title>{esc(tooltip)}</title>'
+            f'<rect class="box" width="{width - 8:.1f}" height="{box_height:.0f}" rx="6"/>{body}</g>'
+        )
+    return "".join(out), 26 + box_height + 14
+
+
+def flow_machine(host: str, beat: dict | None, jobs: list[Row], width: float) -> tuple[str, float, str]:
+    """A machine's icon, name, `běží r/s` and its cores as small hexagons. Returns (svg, height, state class)."""
+    if not beat:
+        state, line = "silent", "nehlásí se"
+    else:
+        state = "paused" if beat.get("state") == "paused" else "running"
+        line = ("pozastaven · " if state == "paused" else "") + f"běží {int(beat.get('running') or 0)}/{int(beat.get('slots') or 0)}"
+
+    hexes, hex_width, hex_height = place_hexagons(core_cells(host, beat, jobs), "#fl-hx", FLOW_HEX_ACROSS, FLOW_HEX_RADIUS, 0)
+    icon = "laptop" if host == "t14" else "server"
+    body = (
+        f'<use href="#fl-{icon}" x="{width / 2 - 16:.1f}" y="6" width="32" height="32"/>'
+        f'<text class="name" x="{width / 2:.1f}" y="51">{esc(host)}</text><text class="info" x="{width / 2:.1f}" y="64">{esc(line)}</text>'
+        f'<g class="cells" transform="translate({(width - hex_width) / 2:.1f},72)">{hexes}</g>'
+    )
+    return body, 72 + hex_height + 8, state
+
+
+def flow_group(x: float, y: float, width: float, height: float, label: str, end: bool = False) -> str:
+    label_x = x + width - 10 if end else x + 10
+    return f'<rect class="area" x="{x:g}" y="{y:g}" width="{width:g}" height="{height:g}" rx="10"/><text class="area {"end" if end else "start"}" x="{label_x:g}" y="{y + 18:g}">{esc(label)}</text>'
+
+
+def flow_node(x: float, y: float, icon: str, lines: list[str], tooltip: str) -> str:
+    """An icon centred on x with its top at y, the lines under it (the first one bold), the tooltip over all of it."""
+    texts = "".join(f'<text class="{"name" if i == 0 else "info"}" x="{x:g}" y="{y + FLOW_ICON + 12 + FLOW_LINE * i:g}">{esc(line)}</text>' for i, line in enumerate(lines))
+    return f'<g class="node"><title>{esc(tooltip)}</title><use href="#fl-{icon}" x="{x - FLOW_ICON / 2:g}" y="{y:g}" width="{FLOW_ICON}" height="{FLOW_ICON}"/>{texts}</g>'
+
+
+def flow_edge(points: list[tuple[float, float]], label: list[str], at: tuple[float, float], back: bool = False, both: bool = False, anchor: str = "middle") -> str:
+    """A polyline arrow from the first point to the last (both ends with `both`), dashed in the hope colour when it carries results back; its label lines from `at` down."""
+    arrow = "url(#fl-back)" if back else "url(#fl-arrow)"
+    d = "M" + "L".join(f"{x:g} {y:g}" for x, y in points)
+    start = f' marker-start="{arrow}"' if both else ""
+    texts = "".join(f'<text class="edge {anchor}" x="{at[0]:g}" y="{at[1] + 13 * i:g}">{esc(line)}</text>' for i, line in enumerate(label))
+    return f'<path class="edge{" back" if back else ""}" d="{d}" marker-end="{arrow}"{start}/>{texts}'
+
+
+def flow_defs() -> str:
+    """Each icon once as a <symbol> (the file as a data: image), the small hexagon and the two arrowheads."""
+    symbols = "".join(
+        f'<symbol id="fl-{name}" viewBox="0 0 1 1"><image width="1" height="1" href="data:image/svg+xml;base64,{data}"/></symbol>' for name, data in icon_data().items()
+    )
+    marker = '<marker id="fl-{id}" class="{id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z"/></marker>'
+    return f'<defs>{symbols}<path id="fl-hx" d="{hexagon_path(FLOW_HEX_ACROSS, FLOW_HEX_RADIUS)}"/>{marker.format(id="arrow")}{marker.format(id="back")}</defs>'
+
+
+@functools.cache
+def icon_data() -> dict[str, str]:
+    """The icons of images/lamac/icons/ as base64, read once per run."""
+    return {name: base64.b64encode((ICONS / f"{name}.svg").read_bytes()).decode("ascii") for name in FLOW_ICONS}
 
 
 def machines_html() -> str:
@@ -395,10 +579,10 @@ def honeycomb_html(rows: list[Row]) -> str:
 def honeycomb_svg(hosts: list[str], machines: dict[str, dict], running: list[Row]) -> str:
     """
     One labelled cluster per machine, left to right and wrapping at the chart width; the hexagon is one <path>
-    in <defs> and every slot a <use> of it with its own fill or class and a hover title. The viewBox is always
+    in <defs> and every core a <use> of it with its own fill or class and a hover title. The viewBox is always
     the chart width, so at the page's full width a hexagon stays about HEX_ACROSS pixels across.
     """
-    clusters = [hex_cluster(host, machines.get(host), sorted((r for r in running if r.host == host), key=lambda r: r.name)) for host in hosts]
+    clusters = [hex_cluster(host, machines.get(host), running_on(running, host)) for host in hosts]
 
     x = y = row_height = 0.0
     out = []
@@ -409,44 +593,70 @@ def honeycomb_svg(hosts: list[str], machines: dict[str, dict], running: list[Row
         row_height = max(row_height, height)
         x += width + HEX_CLUSTER_GAP
 
-    half = HEX_ACROSS / 2
-    hexagon = f"M0 {-HEX_RADIUS:g}L{half:g} {-HEX_RADIUS / 2:g}V{HEX_RADIUS / 2:g}L0 {HEX_RADIUS:g}L{-half:g} {HEX_RADIUS / 2:g}V{-HEX_RADIUS / 2:g}Z"
     return (
         f'<svg class="honeycomb" viewBox="-2 -2 {CHART_WIDTH + 4} {y + row_height + 4:.0f}" role="img" aria-label="jádra strojů, barva podle toho, jak daleko je úloha">'
-        f'<defs><path id="hx" d="{hexagon}"/></defs>{"".join(out)}</svg>'
+        f'<defs><path id="hx" d="{hexagon_path(HEX_ACROSS, HEX_RADIUS)}"/></defs>{"".join(out)}</svg>'
     )
 
 
+def hexagon_path(across: float, radius: float) -> str:
+    """A pointy-top hexagon centred on 0,0."""
+    half = across / 2
+    return f"M0 {-radius:g}L{half:g} {-radius / 2:g}V{radius / 2:g}L0 {radius:g}L{-half:g} {radius / 2:g}V{-radius / 2:g}Z"
+
+
+def running_on(running: list[Row], host: str) -> list[Row]:
+    """A machine's running jobs by name, the order its hexagons take."""
+    return sorted((r for r in running if r.host == host), key=lambda r: r.name)
+
+
 def hex_cluster(host: str, beat: dict | None, jobs: list[Row]) -> tuple[float, float, str]:
-    """
-    A machine's label and its hexagons packed in offset rows: its jobs by name, then the slots its beat says are
-    busy with a job the rows do not know, then the free ones. A paused machine's hexagons are dashed; a machine
-    without a beat is one dotted hexagon. Returns (width, height, svg body).
-    """
+    """A machine's label over its hexagons (slot_cells, place_hexagons). Returns (width, height, svg body)."""
     if not beat:
         label = host
-        cells = [("silent", "", f"{host}: nehlásí se")]
     else:
-        paused = " paused" if beat.get("state") == "paused" else ""
-        slots, busy = int(beat.get("slots") or 0), int(beat.get("running") or 0)
-        label = f"{host} {busy}/{slots}" + (" pozastaven" if paused else "")
-        cells = [(paused.strip(), progress_fill(r.pct), job_hex_title(host, r)) for r in jobs]
-        cells += [(f"busy{paused}", "", f"{host}: běží úloha, kterou přehled nezná")] * max(0, min(busy, slots) - len(jobs))
-        cells += [(f"idle{paused}", "", f"{host}: volné místo")] * max(0, slots - len(cells))
+        paused = " pozastaven" if beat.get("state") == "paused" else ""
+        label = f"{host} {int(beat.get('running') or 0)}/{int(beat.get('slots') or 0)}{paused}"
 
+    hexes, width, height = place_hexagons(core_cells(host, beat, jobs), "#hx", HEX_ACROSS, HEX_RADIUS, HEX_LABEL_HEIGHT)
+    body = f'<text x="0" y="{HEX_LABEL_HEIGHT - 5:g}">{esc(label)}</text>{hexes}'
+    return max(width, len(label) * HEX_LABEL_CHAR), height, body
+
+
+def core_cells(host: str, beat: dict | None, jobs: list[Row]) -> list[tuple[str, str, str]]:
+    """
+    (classes, fill, title) per core: its jobs by name, then the slots its beat says are busy with a job the rows
+    do not know, then the free slots, last the cores left out of the pool (beat's `cores` over its `slots`; without
+    `cores` there are none). A paused machine's slots are dashed; a machine without a beat is one dotted cell.
+    """
+    if not beat:
+        return [("silent", "", f"{host}: nehlásí se")]
+
+    paused = " paused" if beat.get("state") == "paused" else ""
+    slots, busy = int(beat.get("slots") or 0), int(beat.get("running") or 0)
+    cores = int(beat.get("cores") or slots)
+    cells = [(paused.strip(), progress_fill(r.pct), job_hex_title(host, r)) for r in jobs]
+    cells += [(f"busy{paused}", "", f"{host}: běží úloha, kterou přehled nezná")] * max(0, min(busy, slots) - len(cells))
+    cells += [(f"idle{paused}", "", f"{host}: volné místo")] * max(0, slots - len(cells))
+    cells += [("unused", "", f"{host}: jádro mimo pool")] * max(0, cores - slots)
+    return cells
+
+
+def place_hexagons(cells: list[tuple[str, str, str]], href: str, across: float, radius: float, top: float) -> tuple[str, float, float]:
+    """The cells as <use>s of the hexagon `href`, packed in offset rows from `top` down. Returns (svg, width, height from 0)."""
     columns = max(1, math.ceil(math.sqrt(len(cells))))
     rows = math.ceil(len(cells) / columns)
-    body = [f'<text x="0" y="{HEX_LABEL_HEIGHT - 5:g}">{esc(label)}</text>']
+    out = []
     for i, (classes, fill, title) in enumerate(cells):
         row, column = divmod(i, columns)
-        cx = HEX_ACROSS / 2 + column * HEX_ACROSS + (HEX_ACROSS / 2 if row % 2 else 0)
-        cy = HEX_LABEL_HEIGHT + HEX_RADIUS + row * 1.5 * HEX_RADIUS
+        cx = across / 2 + column * across + (across / 2 if row % 2 else 0)
+        cy = top + radius + row * 1.5 * radius
         attributes = (f' class="{classes}"' if classes else "") + (f' fill="{fill}"' if fill else "")
-        body.append(f'<use href="#hx" x="{cx:g}" y="{cy:g}"{attributes}><title>{esc(title)}</title></use>')
+        out.append(f'<use href="{href}" x="{cx:g}" y="{cy:g}"{attributes}><title>{esc(title)}</title></use>')
 
-    width = max(columns * HEX_ACROSS + (HEX_ACROSS / 2 if rows > 1 else 0), len(label) * HEX_LABEL_CHAR)
-    height = HEX_LABEL_HEIGHT + 2 * HEX_RADIUS + max(0, rows - 1) * 1.5 * HEX_RADIUS
-    return width, height, "".join(body)
+    width = columns * across + (across / 2 if rows > 1 else 0)
+    height = top + 2 * radius + max(0, rows - 1) * 1.5 * radius
+    return "".join(out), width, height
 
 
 def progress_fill(pct: float) -> str:
@@ -464,7 +674,7 @@ def job_hex_title(host: str, r: Row) -> str:
 def honeycomb_legend() -> str:
     return (
         '<p class="legend"><span class="key"><span class="gradient"></span>0 % … 100 % hotovo</span>'
-        f'<span class="key">{hex_key("idle")}volné</span><span class="key">{hex_key("idle paused")}pozastaveno</span></p>'
+        f'<span class="key">{hex_key("idle")}volné</span><span class="key">{hex_key("idle paused")}pozastaveno</span><span class="key">{hex_key("unused")}mimo pool</span></p>'
     )
 
 
@@ -614,11 +824,12 @@ INTRO = f"""<section class="intro"><h2>Co se tu počítá</h2>
 </section>"""
 
 HINTS = {
+    "flow": "Celý lamač na jednom obrázku a živě: Claude na Pi sype úlohy do fronty v rfox_api, stroje dole si je berou a vracejí výsledky, které Pi vyzvedne a zapíše; čísla jsou tatáž jako ve zbytku stránky, po najetí myší víc.",
     "machines": "Každý řádek je jeden stroj v poolu (RemoteFoxovy vlastní i půjčené od kamarádů). „běží/sloty“ = kolik úloh teď počítá z kolika, které smí vzít (jedna úloha = jedno jádro); „hlásí se“ = kdy stroj naposledy poslal znamení, že žije. Šedý řádek = stroj se teď neozývá.",
     "core_time": "Kolik práce stroje odvedly. Jádro-hodina = jedno jádro počítalo hodinu. Graf ukazuje po hodinách, kolik jader v průměru počítalo; barva = stroj, po najetí myší se ukáže rozpis.",
     "queue_time": "Kolik úloh čekalo ve frontě během posledních 24 hodin: sloupec = průměr za 10 minut, barva = druh úloh, po najetí myší rozpis; čára = kolik úloh stroje právě počítaly. Zaznamenává se jednou za minutu od prvního bodu.",
     "queue": "Úlohy čekají ve společné frontě a první volné jádro na kterémkoli stroji si vezme další; kolik čeká, je nahoře v řádku „fronta“. Tady jsou rozdělané úlohy, které teď žádný stroj nepočítá: dopočítají se z uloženého stavu (checkpointu).",
-    "honeycomb": "Jeden šestiúhelník = jedno místo pro úlohu na stroji (jedno jádro). Barva = jak daleko je úloha na něm: zelená teprve začala, žlutá končí; šedá = volné; čárkovaně = stroj je pozastavený. Po najetí myší název úlohy a kolik zbývá.",
+    "honeycomb": "Jeden šestiúhelník = jedno místo pro úlohu na stroji (jedno jádro). Barva = jak daleko je úloha na něm: zelená teprve začala, žlutá končí; světle šedá = volné; tmavě šedá = jádro, které stroji necháváme (mimo pool); čárkovaně = stroj je pozastavený. Po najetí myší název úlohy a kolik zbývá.",
     "jobs": "Pod každým strojem úlohy, které právě počítá: co dělá, jak daleko je, jak dlouho běží a kolik zbývá. Síto je rozdělené na střípky, každý je balík programů kola na zhruba hodinu.",
     "brute": "Lamač kola pro každý program kola hledá klíč, pod kterým se rukopis čte nejvíc jako jazyk. Měří se v bitech na znak: méně bitů = podobnější jazyku. Zisk = o kolik bitů je kolo lepší než nula; počítá se jen kladný zisk a jen s prošlou kontrolou.",
     "sieve": "Program kola je jedno pravidlo: na kterém kruhu písmeno hledat, kam se posunout a co opsat. Síto jím zašifruje francouzský text a spočítá, kolik z 36 statistik padne do rozpětí rukopisu a kolik vyjde jeho slov; řez = kde se kolo dělí mezi kruhy. „nad nulou“ = kolik programů dopadlo líp než tentýž program na přeházeném kole.",
@@ -720,9 +931,33 @@ svg.honeycomb text { fill: var(--ink); }
 :is(svg.honeycomb, svg.hexkey) use.busy { fill: var(--accent); fill-opacity: .6; }
 :is(svg.honeycomb, svg.hexkey) use.paused { stroke: var(--hope); stroke-dasharray: 3 2; }
 svg.honeycomb use.silent { fill: none; stroke: var(--muted); stroke-dasharray: 1 2.5; }
+:is(svg.honeycomb, svg.hexkey) use.unused { fill: var(--muted); fill-opacity: .6; }
 svg.hexkey { vertical-align: -2px; margin-right: 5px; overflow: visible; }
 .gradient { display: inline-block; width: 60px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; background: linear-gradient(to right, var(--hex-start), var(--hex-end)); background: linear-gradient(in hsl to right, var(--hex-start), var(--hex-end)); }
 .key { margin-right: 14px; white-space: nowrap; }
+svg.flow { display: block; width: 100%; height: auto; font-size: 11px; }
+svg.flow text { fill: var(--ink); text-anchor: middle; }
+svg.flow text.name { font-weight: 600; font-size: 12px; }
+svg.flow text.area { font-weight: 600; font-size: 13px; }
+svg.flow text.edge { fill: var(--muted); font-style: italic; }
+svg.flow text.start { text-anchor: start; }
+svg.flow text.end { text-anchor: end; }
+svg.flow rect.area { fill: var(--bg); stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 3; }
+svg.flow path.edge { fill: none; stroke: var(--muted); stroke-width: 1.5; }
+svg.flow path.edge.back { stroke: var(--hope); stroke-dasharray: 5 3; }
+svg.flow marker.arrow path { fill: var(--muted); }
+svg.flow marker.back path { fill: var(--hope); }
+svg.flow .machine rect.box { fill: var(--card); stroke: var(--line); stroke-width: 1; }
+svg.flow .machine.paused { opacity: .7; }
+svg.flow .machine.paused rect.box { stroke: var(--hope); stroke-dasharray: 4 3; }
+svg.flow .machine.silent { opacity: .5; }
+svg.flow .machine.silent rect.box { stroke: var(--muted); stroke-dasharray: 1 3; }
+svg.flow .cells use { stroke: var(--card); stroke-width: 1; }
+svg.flow .cells use.idle { fill: var(--muted); fill-opacity: .3; }
+svg.flow .cells use.busy { fill: var(--accent); fill-opacity: .6; }
+svg.flow .cells use.paused { stroke: var(--hope); stroke-dasharray: 2 1.5; }
+svg.flow .cells use.silent { fill: none; stroke: var(--muted); stroke-dasharray: 1 2; }
+svg.flow .cells use.unused { fill: var(--muted); fill-opacity: .6; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
 .swatch.line { height: 2px; border-radius: 0; background: var(--ink); vertical-align: 3px; }
 @media (max-width: 700px) {

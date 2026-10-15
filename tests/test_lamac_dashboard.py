@@ -17,6 +17,9 @@ class NoMetricsApi:
     def metric_latest(self, name, tags=None):
         return None
 
+    def kv_values(self, prefix):
+        return {}
+
 
 def fake_view() -> StoreView:
     machines = {"rpi5": {"running": 3, "slots": 4, "available_mb": 2048, "time": time.time() - 12, "nice": 10, "cores": 4, "all_cores": True}}
@@ -149,8 +152,8 @@ def hexes(svg: str) -> list[str]:
     return re.findall(r"<use [^>]*>.*?</use>", svg)
 
 
-def test_honeycomb_has_one_hexagon_per_slot(honeycomb):
-    assert len(hexes(honeycomb)) == 5
+def test_honeycomb_has_one_hexagon_per_core(honeycomb):
+    assert len(hexes(honeycomb)) == 6
     assert honeycomb.count('<path id="hx"') == 1
 
 
@@ -204,3 +207,122 @@ def test_charts_stretch_to_the_section_width(honeycomb):
     tags = [re.match(r"<svg [^>]*>", svg).group(0) for svg in (cores, queue, honeycomb)]
     assert all("viewBox=" in tag and not re.search(r"\swidth=", tag) for tag in tags)
     assert "svg.chart { display: block; width: 100%;" in lamac_dashboard.CSS
+
+
+class OrdersApi(NoMetricsApi):
+    def kv_values(self, prefix):
+        assert prefix == "voynich/command"
+        return {
+            "voynich/command/vps": {"command": "nice", "value": 15, "time": "2026-10-15T21:10:00"},
+            "voynich/command_ack/rpi5": {"command": "pause", "time": "2026-10-15T21:03:41", "text": "ok"},
+            "voynich/command_ack/vps": {"command": "deploy", "version": "20261015T185258Z-380215da", "time": "2026-10-15T20:53:00", "text": "ok"},
+        }
+
+
+def flow_view() -> StoreView:
+    view = fake_view()
+    view.api = OrdersApi()
+    view.counts = {"ceka": 3, "bezi": 2, "vysledky": 4, "dlq": 1}
+    view.waiting = [
+        {"content_str": "sito: --shard 0 --shards 4 --lang ofr", "topic": "sito"},
+        {"content_str": "sito: --shard 1 --shards 4 --lang ofr", "topic": "sito"},
+        {"content_str": "hruba: --shard 1 --shards 12 --lang ofr", "topic": "hruba"},
+    ]
+    return view
+
+
+@pytest.fixture
+def flow_page(monkeypatch) -> str:
+    view = flow_view()
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    monkeypatch.setattr(lamac_prehled, "put_aside_shards", lambda family: [])
+    lamac_prehled.pool_core_time.cache_clear()
+    return lamac_dashboard.render_page(fake_rows(), store_up=True)
+
+
+def flow_svg_of(page: str) -> str:
+    return re.search(r'<svg class="flow".*?</svg>(?=</div></section>)', page, re.DOTALL).group(0)
+
+
+def test_flow_sits_between_the_intro_and_the_machines(flow_page):
+    assert flow_page.index("</header>") < flow_page.index('<section class="intro">') < flow_page.index("<h2>Jak to teče</h2>") < flow_page.index("<h2>Stroje</h2>")
+    assert '<h2>Jak to teče</h2><p class="hint">' in flow_page
+
+
+def test_flow_has_one_box_per_machine_in_table_order(flow_page):
+    svg = flow_svg_of(flow_page)
+    hosts = lamac_dashboard.pool_hosts(flow_view())
+    boxes = re.findall(r'<g class="machine (\w+)"[^>]*><title>([^<]*)</title>', svg)
+    assert [title.split()[0] for _, title in boxes] == hosts
+    assert {title.split()[0]: state for state, title in boxes}["rpi5"] == "running"
+    assert "běží 3/4" in svg and svg.count("nehlásí se</text>") == len(hosts) - 1
+    rpi5 = svg[svg.index('<g class="machine running"') :]
+    rpi5 = rpi5[: rpi5.index("</g></g>")]
+    assert len(re.findall(r'<use href="#fl-hx"', rpi5)) == 4 and 'fill="hsl(' in rpi5
+
+
+def test_flow_queue_box_prints_the_header_totals(flow_page):
+    header = flow_page[: flow_page.index("</header>")]
+    families = re.search(r"fronta: čeká 3 \(([^)]*)\)", header).group(1)
+    assert families == "síto 2, hrubá síla 1"
+    svg = flow_svg_of(flow_page)
+    for text in ("čeká 3", families, "v letu 2 · k vyzvednutí 4", "pády (DLQ) 1"):
+        assert f">{text}</text>" in svg
+    assert ">k vyzvednutí 4</text>" in svg and ">v letu 2</text>" in svg
+
+
+def test_flow_kv_and_control_plane_read_the_orders(flow_page):
+    svg = flow_svg_of(flow_page)
+    assert ">čekajících rozkazů 1</text>" in svg
+    assert ">naposled pause</text>" in svg and ">→ rpi5 21:03</text>" in svg
+    assert ">hodinová kontrola</text>" in svg and re.search(r">obnoveno \d\d:\d\d:\d\d</text>", svg)
+
+
+def test_flow_long_order_argument_is_cut():
+    lines = lamac_dashboard.last_order_lines(({}, {"vps": {"command": "deploy", "version": "20261015T185258Z-380215da", "time": "2026-10-15T20:53:00"}}))
+    assert lines == ["naposled deploy 20261015T185258…", "→ vps 20:53"]
+    assert lamac_dashboard.last_order_lines(None) == ["add · deploy · pause", "nice · slots · drain"]
+
+
+def test_flow_icons_are_embedded_once_and_nothing_points_out(flow_page):
+    svg = flow_svg_of(flow_page)
+    symbols = re.findall(r'<symbol id="([^"]+)"', svg)
+    assert len(symbols) == len(set(symbols)) == len(lamac_dashboard.FLOW_ICONS)
+    assert svg.count("data:image/svg+xml;base64,") == len(lamac_dashboard.FLOW_ICONS)
+    hrefs = re.findall(r'href="([^"]*)"', svg)
+    assert hrefs and all(h.startswith(("#", "data:image/svg+xml;base64,")) for h in hrefs)
+    ids = re.findall(r' id="([^"]+)"', flow_page)
+    assert len(ids) == len(set(ids))
+
+
+def test_flow_grows_the_page_by_less_than_120_kb(flow_page, monkeypatch):
+    monkeypatch.setattr(lamac_dashboard, "flow_html", lambda rows, generated: "")
+    without = lamac_dashboard.render_page(fake_rows(), store_up=True)
+    assert 0 < len(flow_page.encode()) - len(without.encode()) < 120_000
+
+
+def test_flow_last_round_sums_the_runners_points():
+    ticks = [(1000.0, 7.0), (1003.0, 6.0), (1600.0, 3.0), (1605.0, 14.0), (1620.0, 8.0)]
+    assert lamac_dashboard.last_round(ticks) == (1620.0, 25.0)
+
+
+def test_flow_is_absent_without_the_store(monkeypatch):
+    monkeypatch.setattr(lamac_prehled, "store", lambda: None)
+    monkeypatch.setattr(lamac_prehled, "put_aside_shards", lambda family: [])
+    assert "Jak to teče" not in lamac_dashboard.render_page(fake_rows(), store_up=False)
+
+
+def test_cores_left_out_of_the_pool_come_last_as_outlines():
+    beat = {"running": 2, "slots": 3, "cores": 4, "time": time.time()}
+    jobs = [Row("teorie_o2_v1_line_ofr", host="vps", order=0, pct=10.0), Row("slovo_ofr", host="vps", order=0, pct=60.0)]
+    cells = lamac_dashboard.core_cells("vps", beat, jobs)
+    assert [classes for classes, _, _ in cells] == ["", "", "idle", "unused"]
+    assert cells[-1] == ("unused", "", "vps: jádro mimo pool")
+    assert [c for c, _, _ in lamac_dashboard.core_cells("vps", {"running": 0, "slots": 3}, [])] == ["idle"] * 3
+    svg = lamac_dashboard.honeycomb_svg(["vps"], {"vps": beat}, jobs)
+    assert len(hexes(svg)) == 4 and 'class="unused"' in svg
+
+
+def test_legend_and_css_know_the_unused_core(page):
+    assert "mimo pool</span>" in page and 'class="unused"' in lamac_dashboard.honeycomb_legend()
+    assert "use.unused { fill: var(--muted); fill-opacity: .6;" in lamac_dashboard.CSS
