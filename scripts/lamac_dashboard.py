@@ -125,12 +125,12 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "") 
     body = [
         header_html(view, running, generated, notice),
         machines_html(view, hosts, running),
+        core_time_html(view, hosts),
+        queue_chart_html(view),
         running_html(running),
         queue_html(view),
         families_html(view, active, running, summaries),
         finished_families_html(active),
-        core_time_html(view, hosts),
-        queue_chart_html(view),
     ]
     return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, body="\n".join(part for part in body if part))
 
@@ -758,7 +758,7 @@ def job_hex_title(host: str, r: Row) -> str:
 
 def honeycomb_legend() -> str:
     return (
-        '<p class="legend"><span class="key"><span class="gradient"></span>0 % … 100 % done</span>'
+        '<p class="legend"><span class="key">0 %<span class="gradient"></span>100 % done</span>'
         f'<span class="key">{hex_key("idle")}free</span><span class="key">{hex_key("idle paused")}paused</span><span class="key">{hex_key("unused")}out of the pool</span></p>'
     )
 
@@ -878,7 +878,7 @@ svg.honeycomb text { fill: var(--ink); }
 svg.honeycomb use.silent { fill: none; stroke: var(--muted); stroke-dasharray: 1 2.5; }
 :is(svg.honeycomb, svg.hexkey) use.unused { fill: var(--muted); fill-opacity: .6; }
 svg.hexkey { vertical-align: -2px; margin-right: 5px; overflow: visible; }
-.gradient { display: inline-block; width: 60px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; background: linear-gradient(to right, var(--hex-start), var(--hex-end)); }
+.gradient { display: inline-block; width: 60px; height: 10px; border-radius: 2px; margin: 0 5px; vertical-align: -1px; background: linear-gradient(to right, var(--hex-start), var(--hex-end)); }
 .key { margin-right: 14px; white-space: nowrap; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
 .swatch.line { height: 2px; border-radius: 0; background: var(--ink); vertical-align: 3px; }
