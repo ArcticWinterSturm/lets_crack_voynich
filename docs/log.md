@@ -148,3 +148,8 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - řádků s čtením / medián otočení, rukopis / nula slov / nula prstenců: stupeň 2: 21,6 % / 0 · 17,9 % / 0 · 12,5 % / 0; 3a strop: 67,4 % / 13 · 66,9 % / 4 · 47,3 % / 0; 3a žíhané: 63,8 % / 3 · 64,6 % / 1 · 42,4 % / 0; 3b: 100 % / 13 · 100 % / 17 · 100 % / 6; stupeň 4 slovník: 96,7 % tokenů, 91,8 % různých slov
 - kontrola: stupeň 2 pár drží 66/66, ale medián 17 otočení; 3a tabulka drží 67/67, medián 1, žíhač 52/67; 3b pár drží, žíhač 15/67, nuly 100 %
 - → I126 ✖; slabé: 13 proti 4 otočení na stropu 3a bez nuly pro podobnost slov v řádku
+
+### 16. 10. 03:41 · I126 staženo k přeměření (voynich-bf)
+- nepostavitelná slova 165 různých / 858 tokenů, všechna s `ckh`/`cph`; prstence f57v 0 výskytů; po kánonu (`ckh` → `e k e`, `cph` → `e p e`) 0 nepostavitelných
+- řádků s takovým slovem 708 z 2 328 (30,4 %) → bez čtení na všech stupních
+- → žebřík znovu s kánonem (pořadí `ete`/`eet`/`tee` jako parametr); u síta prověřit totéž na straně rukopisu

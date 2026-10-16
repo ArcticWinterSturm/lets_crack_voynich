@@ -1343,7 +1343,7 @@ Otázka (RemoteFox 16. 10., 03:40): místo šifrovat dopředu a měřit statisti
 
 **Soubory:** `scripts/reverzni_solver.py`, `data/reverzni_solver_run.txt`, `tests/test_reverzni_solver.py`.
 
-### Reverzní solver, žebřík volnosti (I126)
+### Reverzní solver, žebřík volnosti (I126, přeměřuje se)
 
 Otázka (RemoteFox 16. 10.): I125 zkoušel jeden recept na celý text; přidat stupně volnosti a najít, kde se rukopis od nul odlepí: 2) recept per řádek, 3a) tabulka ≤ 10 receptů, slovo si bere jeden (žíhá se výběr), 3b) totéž + přepisová tabulka ≤ 10 řádků (záměna glyfu, obrácení slova či části, prohození částí, přepis začátku a koncovky; žíhá se spolu s recepty), 4) volno per kousek (strop slovníku kola). Míra, nuly, kontrola a sloučení jako v I125; všech 2 328 řádků, celý seznam v1 (107 062 různých po sloučení podle toho, co píšou), řez 2/3.
 
@@ -1351,7 +1351,7 @@ Otázka (RemoteFox 16. 10.): I125 zkoušel jeden recept na celý text; přidat s
 
 **Slabé, ne nález:** na stropu 3a přežívá rukopis při víc otočeních než zpřeházená slova (medián 13 proti 4) a než zpřeházené prstence (67 % proti 47 % řádků). Nula slov ruší podobnost slov uvnitř řádku, kterou rukopis má; dokud není nula, která ji zachová, nejde říct, že je to stav kola a ne známá vlastnost řádku.
 
-**Meze:** řez 2/3, 17 otočení; žíhání 6 000 / 3 000 kroků; 3b s obrácením koncovky nezkoušeno (po rozdělení slova není inverzní). Pro gramatiku dalšího hledání: přepisová vrstva s volnou záměnou glyfů je ven (nemá zuby), stupeň 4 říká, že čisté opisování textů kola nenapíše 8 % různých slov.
+**Oprava (03:41), celý žebřík se měří znovu:** „8 % různých slov nejde poskládat“ byla chyba zápisu, ne vlastnost šifry. Všech 165 nepostavitelných slov (858 tokenů) obsahuje `ckh` nebo `cph`, které čtení kola nemá (0 výskytů na prstencích), a solver je nechal jako jeden glyf místo kánonu abecedy (lavice s vysokým znakem = `e` + vysoký znak + `e`, RemoteFox 12. 10.). Po přepisu podle kánonu je nepostavitelných 0. Slova s lavicovým vysokým znakem leží na 708 z 2 328 řádků (30,4 %), a ty řádky neměly čtení na žádném stupni; čísla výš jsou tím stažená dolů a nejsou platná. **Meze:** řez 2/3, 17 otočení; žíhání 6 000 / 3 000 kroků; pořadí uvnitř `cth` (`ete` / `eet` / `tee`, TODO T2) je otevřené, nový běh ho bere jako parametr.
 
 **Soubory:** `scripts/reverzni_solver.py --ladder`, `data/reverzni_solver_ladder_run.txt`, `tests/test_reverzni_solver.py`.
 
