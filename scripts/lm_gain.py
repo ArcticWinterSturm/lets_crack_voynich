@@ -13,7 +13,7 @@ Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/lm_g
 from __future__ import annotations
 
 import re
-import math
+import numpy
 import unicodedata
 from pathlib import Path
 from collections import Counter
@@ -22,6 +22,7 @@ from lines import voynich_paragraphs
 from period_battery import load_period_samples
 
 CHUNK = 200
+GRID = (0, 0.005, 0.01, 0.02, 0.03) + tuple(i / 20 for i in range(1, 20))
 TEXTS = (
     "latin_platearius_practica",
     "latin_herbarium_egerton747",
@@ -76,6 +77,11 @@ def report(name: str, lines: list[Line], cls) -> None:
 
 
 def evaluate(train: list[Line], test: list[Line], cls, context=lambda w: w) -> tuple[float, float, float]:
+    """
+    Held-out bits per word of the unigram, the class bigram (its weight mu best on GRID) and the word bigram (its
+    weight lambda best on GRID, over the class bigram at that mu). Every test event's counts are read once; the
+    grid is a matrix over the events.
+    """
     words = Counter(w for line in train for w in line)
     total = sum(words.values())
     in_class = defaultdict(Counter)
@@ -88,40 +94,45 @@ def evaluate(train: list[Line], test: list[Line], cls, context=lambda w: w) -> t
         for a, b in zip(line, line[1:]):
             transitions[cls(a)][cls(b)] += 1
             successors[context(a)][b] += 1
+    transition_totals = {k: sum(row.values()) for k, row in transitions.items()}
+    successor_totals = {k: sum(row.values()) for k, row in successors.items()}
     classes = Counter(cls(w) for line in train for w in line)
     class_total = sum(classes.values())
     vocabulary = len(words) + 1
 
-    def p_unigram(w: str) -> float:
-        return (words[w] + 0.5) / (total + 0.5 * vocabulary)
-
-    def p_in_class(w: str) -> float:
-        k = cls(w)
-        size = len(in_class[k]) + 1
-        return (in_class[k][w] + 0.5) / (class_count.get(k, 0) + 0.5 * size)
-
-    def p_class(k: str, previous: str | None, mu: float) -> float:
-        base = (classes[k] + 0.5) / (class_total + 0.5 * (len(classes) + 1))
-        row = transitions[cls(previous)] if previous else None
-        if not row:
-            return base
-        return mu * row[k] / sum(row.values()) + (1 - mu) * base
-
-    def p_word(w: str, previous: str | None, mu: float, lam: float) -> float:
-        backoff = p_class(cls(w), previous, mu) * p_in_class(w)
-        row = successors.get(context(previous)) if previous else None
-        if not row or not lam:
-            return backoff
-        return lam * row[w] / sum(row.values()) + (1 - lam) * backoff
-
     events = [(previous, w) for line in test for previous, w in zip([None] + line[:-1], line)]
-    bits = lambda f: -sum(math.log2(f(prev, w)) for prev, w in events) / len(events)
-    grid = [0, 0.005, 0.01, 0.02, 0.03] + [i / 20 for i in range(1, 20)]
-    unigram = bits(lambda prev, w: p_unigram(w))
-    mu = min(grid, key=lambda m: bits(lambda prev, w: p_word(w, prev, m, 0)))
-    class_bigram = bits(lambda prev, w: p_word(w, prev, mu, 0))
-    word_bigram = min(bits(lambda prev, w: p_word(w, prev, mu, lam)) for lam in grid)
-    return unigram, class_bigram, word_bigram
+    if not events:
+        raise ZeroDivisionError("no test words")
+
+    n = len(events)
+    unigram_p, in_class_p, base_p = numpy.empty(n), numpy.empty(n), numpy.empty(n)
+    class_hits, class_rows = numpy.zeros(n), numpy.ones(n)
+    word_hits, word_rows = numpy.zeros(n), numpy.ones(n)
+    has_class_row, has_word_row = numpy.zeros(n, dtype=bool), numpy.zeros(n, dtype=bool)
+    for e, (previous, w) in enumerate(events):
+        k = cls(w)
+        members = in_class.get(k, {})
+        unigram_p[e] = (words[w] + 0.5) / (total + 0.5 * vocabulary)
+        in_class_p[e] = (members.get(w, 0) + 0.5) / (class_count.get(k, 0) + 0.5 * (len(members) + 1))
+        base_p[e] = (classes[k] + 0.5) / (class_total + 0.5 * (len(classes) + 1))
+        if not previous:
+            continue
+
+        row = transitions.get(cls(previous))
+        if row:
+            has_class_row[e], class_hits[e], class_rows[e] = True, row[k], transition_totals[cls(previous)]
+        row = successors.get(context(previous))
+        if row:
+            has_word_row[e], word_hits[e], word_rows[e] = True, row[w], successor_totals[context(previous)]
+
+    grid = numpy.array(GRID)[:, None]
+    bits = lambda p: -numpy.log2(p).sum(axis=-1) / n
+    class_p = numpy.where(has_class_row, grid * class_hits / class_rows + (1 - grid) * base_p, base_p)
+    by_mu = bits(class_p * in_class_p)
+    best = int(numpy.argmin(by_mu))
+    backoff = class_p[best] * in_class_p
+    word_p = numpy.where(has_word_row & (grid != 0), grid * word_hits / word_rows + (1 - grid) * backoff, backoff)
+    return float(bits(unigram_p)), float(by_mu[best]), float(bits(word_p).min())
 
 
 if __name__ == "__main__":
