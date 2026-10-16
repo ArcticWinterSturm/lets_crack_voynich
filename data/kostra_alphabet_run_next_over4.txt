@@ -1,14 +1,14 @@
-== floor 3, alphabet on the row: device k2c23copy3wholernexto4, group 2-4, form B, language latin; 103 alphabets x 2 orientations
-   control vword_e0 seamfwdov60      k0 34: 3.05 bits (nulls 3.08, plain 3.46), letters right 41%: FAILED
-   control vword_e0 seamfwdov80      k0 50: 2.98 bits (nulls 3.10, plain 3.39), letters right 54%: passed
-   control vword_e0 seamfwdov100     k0 45: 3.09 bits (nulls 3.13, plain 3.45), letters right 31%: FAILED
-   control vword_e0 seamfwdpr60      k0 21: 2.99 bits (nulls 3.12, plain 3.46), letters right 57%: passed
-   control vword_e0 seamfwdpr80      k0 21: 3.01 bits (nulls 3.14, plain 3.50), letters right 41%: passed
-   control vword_e0 seamfwdpr100     k0 47: 2.99 bits (nulls 3.14, plain 3.43), letters right 56%: passed
-   control vword_e0 seamnone         k0 3: 3.07 bits (nulls 3.15, plain 3.41), letters right 35%: FAILED
-   control vword_e0 seamrevov60      k0 10: 3.00 bits (nulls 3.11, plain 3.52), letters right 51%: passed
-   control vword_e0 seamrevov80      k0 63: 2.97 bits (nulls 3.12, plain 3.45), letters right 52%: passed
-   control vword_e0 seamrevov100     k0 5: 2.96 bits (nulls 3.07, plain 3.41), letters right 53%: passed
-   control vword_e0 seamrevpr60      k0 39: 3.09 bits (nulls 3.10, plain 3.42), letters right 46%: FAILED
-   control vword_e0 seamrevpr80      k0 8: 3.07 bits (nulls 3.15, plain 3.42), letters right 44%: passed
-   control vword_e0 seamrevpr100     k0 30: 3.01 bits (nulls 3.13, plain 3.42), letters right 56%: passed
+== floor 3, alphabet on the row: device k2c23copy3wholernexto4, group 2-4, form B, language latin; 14008 readings (alphabet x orientation x page offset), the TOP 20 of the prescore by Viterbi, chosen on the even pages
+   control vword_e0 seamfwdov60      k0 34: bits even/odd/hands 3.01/3.04/3.04 (nulls 3.21/3.39/3.39 | 3.19/3.21/3.21 | 3.03/3.20/3.20), reading ['abcdefhilmnoprstv', 'fwd'], letters right 49%: FAILED
+   control vword_e0 seamfwdov80      k0 50: bits even/odd/hands 3.00/2.97/2.97 (nulls 3.37/3.45/3.45 | 3.28/3.35/3.35 | 3.10/3.08/3.08), reading ['abcdefhilmnoprstv', 'fwd'], letters right 56%: passed
+   control vword_e0 seamfwdov100     k0 45: bits even/odd/hands 3.07/3.02/3.02 (nulls 3.38/3.45/3.45 | 3.29/3.36/3.36 | 3.11/3.12/3.12), reading ['abcdefhilmnoprstv', 'fwd'], letters right 52%: FAILED
+   control vword_e0 seamfwdpr60      k0 21: bits even/odd/hands 3.01/2.99/2.99 (nulls 3.43/3.43/3.43 | 3.33/3.47/3.47 | 3.08/3.06/3.06), reading ['abcdefhilmnoprstv', 'fwd'], letters right 56%: passed
+   control vword_e0 seamfwdpr80      k0 21: bits even/odd/hands 3.12/3.21/3.21 (nulls 3.37/3.42/3.42 | 3.33/3.39/3.39 | 3.11/3.13/3.13), reading ['abcdefgilmnoqrstv', 'fwd'], letters right 34%: FAILED
+   control vword_e0 seamfwdpr100     k0 47: bits even/odd/hands 3.02/3.02/3.02 (nulls 3.43/3.48/3.48 | 3.34/3.41/3.41 | 3.11/3.13/3.13), reading ['abcdefhilmnoprstv', 'fwd'], letters right 52%: passed
+   control vword_e0 seamnone         k0 3: bits even/odd/hands 3.01/3.10/3.10 (nulls 3.41/3.45/3.45 | 3.37/3.43/3.43 | 3.07/3.09/3.09), reading ['abcdefhilmnoprstv', 'fwd'], letters right 44%: FAILED
+   control vword_e0 seamrevov60      k0 10: bits even/odd/hands 2.98/3.00/3.00 (nulls 3.42/3.57/3.57 | 3.40/3.52/3.52 | 3.07/3.19/3.19), reading ['abcdefhilmnoprstv', 'fwd'], letters right 54%: passed
+   control vword_e0 seamrevov80      k0 63: bits even/odd/hands 2.98/3.02/3.02 (nulls 3.39/3.42/3.42 | 3.32/3.39/3.39 | 3.08/3.16/3.16), reading ['abcdefgilmnoprtvx', 'fwd'], letters right 48%: passed
+   control vword_e0 seamrevov100     k0 5: bits even/odd/hands 2.95/3.04/3.04 (nulls 3.43/3.36/3.36 | 3.36/3.31/3.31 | 3.07/3.10/3.10), reading ['abcdefhilmnoprstv', 'fwd'], letters right 45%: passed
+   control vword_e0 seamrevpr60      k0 39: bits even/odd/hands 3.06/3.06/3.06 (nulls 3.38/3.43/3.43 | 3.31/3.29/3.29 | 3.10/3.15/3.15), reading ['abcdefhilmnoprstv', 'fwd'], letters right 52%: FAILED
+   control vword_e0 seamrevpr80      k0 8: bits even/odd/hands 3.02/3.05/3.05 (nulls 3.40/3.50/3.50 | 3.32/3.41/3.41 | 3.09/3.06/3.06), reading ['abcdefhilmnoprstv', 'fwd'], letters right 52%: FAILED
+   control vword_e0 seamrevpr100     k0 30: bits even/odd/hands 3.01/3.00/3.00 (nulls 3.39/3.47/3.47 | 3.32/3.39/3.39 | 3.11/3.11/3.11), reading ['abcdefgilmnoprstv', 'fwd'], letters right 61%: passed
