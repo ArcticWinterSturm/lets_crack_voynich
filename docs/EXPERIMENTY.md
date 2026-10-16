@@ -1420,6 +1420,16 @@ Otázka ([studie a](studie/f66r_a_latinsky_napis.md); bezstavový model nápis v
 
 **Soubory:** `scripts/f66r_stateful_wheel.py`, `data/f66r_stateful_wheel_run.txt`, `tests/test_f66r_stateful_wheel.py`, `scripts/lamac_f66r.py` (plný běh po střípcích), FAKTA I129.
 
+### Latinský nápis na f66r kostrou kola se stavem (I130)
+
+Otázka: složí některá konfigurace kostry kola (`scripts/kostra.py`: 384 zařízení × otočení po řádku / slově knihy / písmenu × každý krok vstupního kruhu × 13 podob švu × písmeno smí psát nic ano/ne × `p`/`f`, `r`/`s` sloučené ano/ne × každý start) některé z 300 čtení latinky pod šipkou na f66r (slovo 1: 15, slovo 2: 4, slovo 3: 5) do nápisu `otcheodaiin chty ykeeschem` / `ykeischem`, latinské slovo → slovo nápisu, s klíčem písmeno → jiná položka? Nuly (3 zamíchaná kola, 5 náhodných cílů) se počítají jen při zásahu rukopisu.
+
+**Výsledek: ne.** 0 z 2 950 272 konfigurací nápis nesloží z žádného čtení pro žádný cíl, 0 hledání nedokončených; u 64 524 konfigurací se část čtení nevejde (víc různých písmen než položek, které píšou). Kontrola: zasazený nápis nalezen 14 011×, minut 0×, v 1 004 větvích zasadit nešlo. Patro 0 kostry (tabulka švu, `seam_constraints.py`, 30 výpisů × 4 způsoby nastavení): celé slovo jako jednotka odříznuté ve všech 120 rodinách aspoň v 1 z 5 rozdělení (81 v 5 z 5), kontrola prošla 115 ze 120; písmeno 0 ze 120 při slepé kontrole.
+
+**Meze:** čtení latinky nejisté; homofony, dvě cesty po kole a jiné jednotky mimo test; nápis nemusí být přepis; kombinace pokrytá Rosettou (I129: `uen mue clef`, kruh 2, řez 2/3, bez švu) tu vynechaná, Rosetta zatím 364 ze 715 kusů, 0 zásahů.
+
+**Soubory:** `scripts/kostra_inscription.py`, `scripts/kostra_inscription_report.py`, `data/kostra_inscription_run.txt`, `data/kostra_inscription_report_run.txt`, `scripts/seam_constraints.py`, `data/lamac_seamc_*_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I130.
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

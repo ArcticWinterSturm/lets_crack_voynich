@@ -74,6 +74,20 @@ Od 14. 10. se kolo zkouší strojově: místo jednoho nápadu najednou se vypí�
 - **d) Bytecode stroj kola, žíhání v C** ([studie](../docs/studie/d_bytecode_stroj_kola.md)). Úzké hrdlo není kolo (0,2 % času hrubé síly), ale skóre jazyka při hledání klíče (90 %); zrychlit to má smysl, kolo ne.
 - **e) Audit testů** ([studie](../docs/studie/e_audit_testu_lamacu.md)). Viz kontrola výš: síto a hrubá síla zatím neprokázaly, že pravou šifru poznají.
 
+## Nápis latinkou na f66r se stavovým kolem (16. a 17. 10.)
+
+**Myšlenka.** Pod šipkou na f66r stojí latinkou tři slova a nad nimi slova písmem knihy (`otcheodaiin chty ykeeschem`). Kdyby latinka byla otevřený text toho nápisu, je to jediné místo knihy, kde máme otevřený text i šifru vedle sebe. Kolo bez stavu to vylučuje už úvahou (studie a výš), proto tu se kolo během psaní točí a stroj je poskládaný z „kostry“ odečtené z kola ([rodina kostra](../docs/rodiny/kostra.md)).
+
+**Jak.** Zkouší se 300 čtení latinky (první slovo `jen aen alen uen clen aien`, totéž s `u` na konci, `dan len den`; druhé `muo mus mua mue`; třetí `glep glef clef clep del`) proti oběma čtením posledního slova (`ykeeschem`, `ykeischem`). Latinské slovo dává jedno slovo nápisu. Stroj je každá varianta kostry: vstupní kruh 2 nebo 4, kde se kolo otáčí (řez 2/3 nebo 3/4), co se opisuje (celá položka, první nebo poslední 1 až 3 znaky, půlka, značka, kus sousedního prstence; nebo jen značky), co písař vezme, když pod místem nic není (nic, nejbližší, další položku), jak se čte přes řez, kdy se kolo otočí (po řádku, po slově knihy, po písmenu), o kolik (každý krok vstupního kruhu), všech 13 podob švu z prstenců 1 a 3, písmeno smí nebo nesmí psát nic, sloučené nebo nesloučené `p`/`f` a `r`/`s`, a každý start kola. Pro každou takovou konfiguraci se hledá klíč (písmeno → položka, každé písmeno jiná), pod kterým čtení dá přesně nápis.
+
+**Kontrola.** Do každé větve se zasadí nápis, který jsme sami zašifrovali náhodnou konfigurací, čtením a klíčem; hledání ho musí najít. Našlo ho ve všech 14 011 případech, nevynechalo žádný (v 1 004 větvích zasadit nešlo: zařízení nemá dost položek, které píšou, nebo nenapíše všechna tři slova).
+
+**Výsledek: 0 z 2 950 272 konfigurací.** Žádná konfigurace kostry nesloží nápis z žádného ze 300 čtení, pro žádné čtení posledního slova; žádné hledání nezůstalo nedokončené. U 64 524 konfigurací se část čtení nevejde vůbec (víc různých písmen než položek, které píšou). Rosetta (vymyšlená pravidla otáčení, [Stateful Wheel](../docs/rodiny/stateful_wheel.md)) se počítá, zatím 364 ze 715 kusů, 0 zásahů.
+
+**Co plyne.** Hypotéza „latinka pod šipkou je přepis nápisu nad ní“ v rodinách se stavovým kolem a kostrou z kola neplatí pro žádné ze 300 čtení. Nápis tedy buď nevznikl kostrou kola, nebo latinka není jeho otevřený text.
+
+**Meze.** Čtení latinky je nejisté a 300 čtení nemusí obsahovat pravé. Jiné rodiny šifrování (homofony, jednotka jiná než písmeno, dvě cesty po kole) nejsou v testu. Nápis může být něco jiného než přepis (jméno, popisek kresby, poznámka). Kombinace, kterou pokrývá Rosetta (čtení `uen mue clef`, kruh 2, řez 2/3, bez švu), tu není a rozhodne ji Rosetta.
+
 ## Co padlo (nevracet se)
 
 - Žádný text knihy není jazyk přepsaný znak za písmeno: sloupec f66r (19 jazyků, I92), střed kola (I97), prstence (I98), 126 kruhů, paprsků a popisků (I102).
@@ -88,6 +102,6 @@ Od 14. 10. se kolo zkouší strojově: místo jednoho nápadu najednou se vypí�
 
 Stroj: po stránkách nastavení (barva stránky); uvnitř řádku pomalý stav držící dvě až čtyři slova; hrubá třída jdoucí dopředu; jemné počítadlo; šev. Slovo: rám (začátek, koncovka) + jádro (vysoký znak a běh `e`); rám je z větší části klíč. Obsah: nejspíš v jádru jako celku nebo v tom, co řádek nastavuje; ne písmeno za slovo, ne jádro za písmeno.
 
-Z hrubé síly plyne, jak obsah na kole nesen není: písmeno → jedna položka s otočením jen na stránku a řádek (teorie v deseti jazycích, I123), ani s homofony a nejmenším stavem (I124), ani s programem nebo tabulkou programů rozsekávající slova (I125, I126). Síto na tom stojí slabě, dokud jeho kontrola neukáže, že pravý program pozná na textu, který nezná.
+Z hrubé síly plyne, jak obsah na kole nesen není: písmeno → jedna položka s otočením jen na stránku a řádek (teorie v deseti jazycích, I123), ani s homofony a nejmenším stavem (I124), ani s programem nebo tabulkou programů rozsekávající slova (I125, I126). Kostra kola se stavem nesloží latinský nápis na f66r z žádného ze 300 čtení (I130). Síto na tom stojí slabě, dokud jeho kontrola neukáže, že pravý program pozná na textu, který nezná.
 
 Nejbližší krok: dojede síto nad druhým seznamem; hrubá síla poběží jen nad programy, které síto pustí nad nulu. Pro síto chybí kontrola, která zasadí program do jiného textu, než ze kterého je reference (návrh v [auditu](../docs/studie/e_audit_testu_lamacu.md)).

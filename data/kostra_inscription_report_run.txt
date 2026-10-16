@@ -1,0 +1,29 @@
+== floor 0: seam table against families (seam_constraints, 30 outputs: form x q x rs x 10 languages, 4 groupings each)
+   unit letter families cut in k of 5 cuts: 0/5 120; controls FAILED 119, passed 1
+   unit word   families cut in k of 5 cuts: 1/5 4, 2/5 1, 3/5 16, 4/5 18, 5/5 81; controls FAILED 5, passed 115
+
+== floor 4: Latin inscription of f66r through the skeleton of the wheel (kostra_p4)
+   jobs finished 385 of 385 (the control job + 384 devices)
+   readings 300 (word 1: 15, word 2: 4, word 3: 5) x targets 2 (ykeeschem, ykeischem); unit: Latin word -> Voynich word
+   configurations 2950272; with impossible readings 64524 (some readings have more distinct letters than usable items, the rest searched)
+   composing on the manuscript 0; searches left open 0
+   controls found 14011, missed 0, no plant 1004
+== space (configurations per value)
+   ring       2 2346864, 4 603408
+   cut        23 1355172, 34 1595100
+   family+out copy3 1950312, copy4 840528, signs2 93912, signs4 65520
+   emit       first1 211692, first2 211692, first3 211692, half1 211692, half2 211692, last1 211692, last2 211692, last3 211692, proj_above 362700, proj_below 229164, sign 349908, whole 314964
+   reach      at 838656, nearest 1055808, next 1055808
+   read       angle 1931904, over4 1018368
+   turn       char 983424, line 983424, vword 983424
+   seam       fwdov100 226944, fwdov60 226944, fwdov80 226944, fwdpr100 226944, fwdpr60 226944, fwdpr80 226944, none 226944, revov100 226944, revov60 226944, revov80 226944, revpr100 226944, revpr60 226944, revpr80 226944
+   empty      0 543348, 1 2406924
+   pf         asis 1475136, merge 1475136
+   rs         asis 1475136, merge 1475136
+
+== Rosetta (Stateful Wheel f66r, invented rules)
+   shards finished 364 of 715: ring 2 364/625, ring 4 0/90
+   manuscript merged  configurations tried 1257959472, composing 0
+   manuscript words   configurations tried 2368884720, composing 0
+   null       merged  configurations tried 6918777096, composing 0
+   null       words   configurations tried 13028865960, composing 0

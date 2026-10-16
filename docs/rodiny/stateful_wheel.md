@@ -22,11 +22,12 @@ Prostor: programy kruhu 2 i 4 s cestami do 5 kroků (370 678 různých tabulek) 
 
 ## Co vyšlo
 
-- Rosetta, vzorek každého 2000. programu: **0 zásahů** na rukopisu, na zamíchaných kolech i na náhodných cílech. Plný běh přes všechny programy se počítá; výsledek až po doběhnutí.
+- Rosetta, vzorek každého 2000. programu: **0 zásahů** na rukopisu, na zamíchaných kolech i na náhodných cílech.
+- Rosetta, plný běh přes všechny programy: počítá se, zatím 364 ze 715 kusů (kruh 2: 364 z 625, kruh 4: 0 z 90), **0 zásahů** na rukopisu (1,26·10⁹ zkoušených konfigurací slitě, 2,37·10⁹ po slovech) i na nulách.
 - Parallel Line, vzorek (44 dvojic program × pravidlo): 0 párů na rukopisu, 0 na nule.
 - Page Key: bez prošlé kontroly, bez verdiktu.
 
-Verdikt: **ve vzorku nic**, rozhodne plný běh Rosetty.
+Verdikt: **zatím nic**, rozhodne doběhnutý plný běh Rosetty.
 
 ## Co z toho plyne pro stroj
 
@@ -34,9 +35,9 @@ Zatím nic nového: vzorek nenašel konfiguraci, která by nápis složila, ale 
 
 ## Meze
 
-- Jen vzorky; dvouvětvové programy (asi 1,4·10¹¹) se nevyčíslují.
+- Plný běh Rosetty zatím jen z části (kruh 4 nezačal); Parallel Line jen vzorek; dvouvětvové programy (asi 1,4·10¹¹) se nevyčíslují.
 - Page Key nemá soudce, který by prošel kontrolou.
-- Nápis se čte dvěma způsoby (`ykeeschem` / `ykeischem`); jiná čtení latinky (`muo`, `mus`, `mua`) nejsou v testu.
+- Nápis se čte dvěma způsoby (`ykeeschem` / `ykeischem`); Rosetta zkouší jen čtení `u en mue clef`. Ostatních 299 čtení latinky zkouší [kostra kola](kostra.md) (0 z 2 950 272 konfigurací).
 
 ## Soubory a kódy
 

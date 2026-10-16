@@ -6,7 +6,11 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 16. 10. 2026, 16:32. Plný běh Rosetty ze Stateful Wheel (I129) běží. Ve stavbě: míra z otisků mechanismu (šev, drift po řádku I95/I96, dvě složky stavu I101) jako soudce místo 36 měr, které otáčení nevidí (I128).
+Stav k 17. 10. 2026, 01:24. Plný běh Rosetty ze Stateful Wheel (I129) běží (364 ze 715 kusů). Kostra kola se stavem: patra 1, 2, 3 a 5 se počítají. Ve stavbě: míra z otisků mechanismu (šev, drift po řádku I95/I96, dvě složky stavu I101) jako soudce místo 36 měr, které otáčení nevidí (I128).
+
+## 17. 10. 2026
+
+- 01:24 · **Latinský nápis na f66r kostra kola se stavem nesloží: 0 z 2 950 272 konfigurací pro 300 čtení latinky (I130).** Cíle `ykeeschem` / `ykeischem`, latinské slovo → slovo nápisu, všechna zařízení, otočení, kroky, švy a starty; kontrola 14 011 nalezeno / 0 minuto. Patro 0 (tabulka švu): celé slovo jako jednotka odříznuté (120 ze 120 rodin), písmeno bez verdiktu (slepá kontrola). Rosetta zatím 364 ze 715 kusů, 0 zásahů. Meze: nejisté čtení latinky, jiné rodiny šifrování, nápis nemusí být přepis. → `scripts/kostra_inscription_report.py`, `data/kostra_inscription_report_run.txt`, [rodina kostra](docs/rodiny/kostra.md), [stránka šifry](remotefox/remotefox_sifra_zjisteni.md#napis-latinkou-na-f66r-se-stavovym-kolem-16-a-17-10), FAKTA I130
 
 ## 16. 10. 2026
 
