@@ -1,0 +1,496 @@
+== floor 4 with dictated readings: set main, mode words: 1920 readings in 41 patterns
+   pattern abc dae fgbh: 40 readings, e.g. uen muo glef, uen muo glep, uen muo gIef
+   pattern abc dae fghi: 32 readings, e.g. uen muo glaf, uen muo glap, uen muo gIaf
+   pattern abc dae fgfh: 8 readings, e.g. uen muo alaf, uen muo alap, uen muo aIaf
+   pattern abc def ghbi: 400 readings, e.g. uen mvo glef, uen mvo glep, uen mvo gIef
+   pattern abc def ghij: 272 readings, e.g. uen mvo glaf, uen mvo glap, uen mvo gIaf
+   pattern abc def ghgi: 80 readings, e.g. uen mvo alaf, uen mvo alap, uen mvo aIaf
+   pattern aba cad efbg: 40 readings, e.g. ueu muo glef, ueu muo glep, ueu muo gIef
+   pattern aba cad efgh: 32 readings, e.g. ueu muo glaf, ueu muo glap, ueu muo gIaf
+   pattern aba cad efeg: 8 readings, e.g. ueu muo alaf, ueu muo alap, ueu muo aIaf
+   pattern aba cde fgbh: 40 readings, e.g. ueu mvo glef, ueu mvo glep, ueu mvo gIef
+   pattern aba cde fghi: 32 readings, e.g. ueu mvo glaf, ueu mvo glap, ueu mvo gIaf
+   pattern aba cde fgfh: 8 readings, e.g. ueu mvo alaf, ueu mvo alap, ueu mvo aIaf
+   pattern abc dae bfgh: 8 readings, e.g. uan muo alef, uan muo alep, uan muo aIef
+   pattern abc dae bfbg: 8 readings, e.g. uan muo alaf, uan muo alap, uan muo aIaf
+   pattern abc def bghi: 80 readings, e.g. uan mvo alef, uan mvo alep, uan mvo aIef
+   pattern abc def bgbh: 80 readings, e.g. uan mvo alaf, uan mvo alap, uan mvo aIaf
+   pattern aba cad befg: 8 readings, e.g. uau muo alef, uau muo alep, uau muo aIef
+   pattern aba cad bebf: 8 readings, e.g. uau muo alaf, uau muo alap, uau muo aIaf
+   pattern aba cde bfgh: 8 readings, e.g. uau mvo alef, uau mvo alep, uau mvo aIef
+   pattern aba cde bfbg: 8 readings, e.g. uau mvo alaf, uau mvo alap, uau mvo aIaf
+   pattern abc def ghai: 48 readings, e.g. aen muo glaf, aen muo glap, aen muo gIaf
+   pattern abc def agbh: 72 readings, e.g. aen muo alef, aen muo alep, aen muo aIef
+   pattern abc def agah: 24 readings, e.g. aen muo alaf, aen muo alap, aen muo aIaf
+   pattern abc dce fgbh: 120 readings, e.g. aeu muo glef, aeu muo glep, aeu muo gIef
+   pattern abc dce fgah: 16 readings, e.g. aeu muo glaf, aeu muo glap, aeu muo gIaf
+   pattern abc dce afbg: 24 readings, e.g. aeu muo alef, aeu muo alep, aeu muo aIef
+   pattern abc dce afag: 8 readings, e.g. aeu muo alaf, aeu muo alap, aeu muo aIaf
+   pattern aab cde fghi: 48 readings, e.g. aan muo glef, aan muo glep, aan muo gIef
+   pattern aab cde fgah: 48 readings, e.g. aan muo glaf, aan muo glap, aan muo gIaf
+   pattern aab cde afgh: 24 readings, e.g. aan muo alef, aan muo alep, aan muo aIef
+   pattern aab cde afag: 24 readings, e.g. aan muo alaf, aan muo alap, aan muo aIaf
+   pattern aab cbd efgh: 16 readings, e.g. aau muo glef, aau muo glep, aau muo gIef
+   pattern aab cbd efag: 16 readings, e.g. aau muo glaf, aau muo glap, aau muo gIaf
+   pattern aab cbd aefg: 8 readings, e.g. aau muo alef, aau muo alep, aau muo aIef
+   pattern aab cbd aeaf: 8 readings, e.g. aau muo alaf, aau muo alap, aau muo aIaf
+   pattern abc def aghi: 48 readings, e.g. cen muo claf, cen muo clap, cen muo cIaf
+   pattern abc dce fghi: 80 readings, e.g. ceu muo glaf, ceu muo glap, ceu muo gIaf
+   pattern abc dce afgh: 16 readings, e.g. ceu muo claf, ceu muo clap, ceu muo cIaf
+   pattern abc dce fgfh: 24 readings, e.g. ceu muo alaf, ceu muo alap, ceu muo aIaf
+   pattern abc dce bfgh: 24 readings, e.g. cau muo alef, cau muo alep, cau muo aIef
+   pattern abc dce bfbg: 24 readings, e.g. cau muo alaf, cau muo alap, cau muo aIaf
+== floor 4, inscription of f66r: device k2c23copy4whole; 41 readings x 2 targets
+   control: planted k2c23copy4whole_vword23_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 32 reading abc/dce/bfbg target y teodar f: FOUND
+   control: planted k2c23copy4whole_vword58_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading aab/cbd/aeaf target yy dm sars: FOUND
+   control: planted k2c23copy4whole_vword65_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading abc/dce/fgbh target shekyx ds sxr: FOUND
+   control: planted k2c23copy4whole_vword47_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 1 reading aba/cde/fghi target teodarteodar ooteeodyain olotodal: FOUND
+   control: planted k2c23copy4whole_vword38_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 17 reading abc/dce/fgfh target oteeodyaroteeody d oo: FOUND
+   control: planted k2c23copy4whole_vword41_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading aba/cad/efbg target teodarsteodar ootodal shekyrotodal: FOUND
+   control: planted k2c23copy4whole_vword8_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 21 reading aba/cde/fgfh target voteeodyv teodaroteeody dxx: FOUND
+   control: planted k2c23copy4whole_vword5_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 32 reading abc/dce/fgah target smf sdteodar sshekyd: FOUND
+   control: planted k2c23copy4whole_vword58_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 8 reading abc/def/ghij target ty shekysheky y: FOUND
+   control: planted k2c23copy4whole_vword46_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 67 reading aba/cde/bfgh target r otodalain shekyotodaloteeody: FOUND
+   control: planted k2c23copy4whole_vword35_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 45 reading aba/cad/efbg target l ytoteeody aintl: FOUND
+   control: planted k2c23copy4whole_vword8_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 59 reading aba/cad/efeg target rsr shekyx l: FOUND
+   control: planted k2c23copy4whole_vword48_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 46 reading abc/def/ghai target oteeodyk ain seteodar: FOUND
+   control: planted k2c23copy4whole_char16_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 35 reading abc/dce/afgh target darotodalteodar eoteeody mteodarx: FOUND
+   control: planted k2c23copy4whole_char56_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 7 reading abc/dae/bfbg target otodal teodart darrsheky: FOUND
+   control: planted k2c23copy4whole_char62_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 25 reading aab/cbd/efgh target xsheky d mteodar: FOUND
+   control: planted k2c23copy4whole_char49_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 66 reading abc/dce/bfbg target teodarteodark oteeodyoteeody dkdarsheky: FOUND
+   control: planted k2c23copy4whole_char22_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 19 reading abc/dae/fgfh target ymd yoteeody dxteodar: FOUND
+   control: planted k2c23copy4whole_char55_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 33 reading abc/dce/fgfh target motodal ainy dmyv: FOUND
+   control: planted k2c23copy4whole_char63_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 28 reading abc/def/aghi target d ddsheky dlos: FOUND
+   control: planted k2c23copy4whole_char38_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 16 reading abc/dce/afbg target otodalm shekyoteeody shekym: FOUND
+   control: planted k2c23copy4whole_char38_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 14 reading abc/def/ghbi target  teodarr otodalo: FOUND
+   control: planted k2c23copy4whole_char35_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 57 reading aba/cad/bebf target otodaloteeodyteodar teodar xkk: FOUND
+   control: planted k2c23copy4whole_char10_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 55 reading aba/cde/fghi target otodal sx ely: FOUND
+   control: planted k2c23copy4whole_char46_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 61 reading abc/dae/fgfh target ooteeodyain teodarl lsheky: FOUND
+   control: planted k2c23copy4whole_char22_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading aab/cde/fghi target shekyo teodarar loteeodyd: FOUND
+   control: planted k2c23copy4whole_line58_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 40 reading aba/cde/fgbh target shekyesheky mx tyesheky: FOUND
+   control: planted k2c23copy4whole_line28_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 34 reading abc/def/ghgi target steodar oeodarr odx: FOUND
+   control: planted k2c23copy4whole_line11_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 53 reading aab/cde/fgah target arar otsheky dararr: FOUND
+   control: planted k2c23copy4whole_line30_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 67 reading abc/dce/fgbh target oteeodyotodal otodaldar d: FOUND
+   control: planted k2c23copy4whole_line9_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading aba/cad/befg target kotodalk dkain otodalom: FOUND
+   control: planted k2c23copy4whole_line66_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 18 reading abc/def/aghi target otodalks  otodalkry: FOUND
+   control: planted k2c23copy4whole_line12_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 11 reading abc/dae/bfbg target shekyotodal lsheky dotodalotodalsheky: FOUND
+   control: planted k2c23copy4whole_line59_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 52 reading abc/dae/fghi target mshekyteodar otodalmdar dl: FOUND
+   control: planted k2c23copy4whole_line49_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 50 reading abc/dce/fgfh target l shekyll ain: FOUND
+   control: planted k2c23copy4whole_line4_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 5 reading abc/def/bghi target xr shekys xoteeody: FOUND
+   control: planted k2c23copy4whole_line32_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 21 reading aba/cde/bfgh target xlx teodar lain: FOUND
+   control: planted k2c23copy4whole_line41_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 27 reading aab/cbd/efgh target   otodal: FOUND
+   control: planted k2c23copy4whole_line45_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 51 reading abc/def/bgbh target otodal mrr otodalteodarotodall: FOUND
+   controls found 39, missed 0, no plant 0
+== floor 4 with dictated readings: set main, mode merged: 1920 readings in 41 patterns
+   pattern abc dae fgbh: 40 readings, e.g. uen muo glef, uen muo glep, uen muo gIef
+   pattern abc dae fghi: 32 readings, e.g. uen muo glaf, uen muo glap, uen muo gIaf
+   pattern abc dae fgfh: 8 readings, e.g. uen muo alaf, uen muo alap, uen muo aIaf
+   pattern abc def ghbi: 400 readings, e.g. uen mvo glef, uen mvo glep, uen mvo gIef
+   pattern abc def ghij: 272 readings, e.g. uen mvo glaf, uen mvo glap, uen mvo gIaf
+   pattern abc def ghgi: 80 readings, e.g. uen mvo alaf, uen mvo alap, uen mvo aIaf
+   pattern aba cad efbg: 40 readings, e.g. ueu muo glef, ueu muo glep, ueu muo gIef
+   pattern aba cad efgh: 32 readings, e.g. ueu muo glaf, ueu muo glap, ueu muo gIaf
+   pattern aba cad efeg: 8 readings, e.g. ueu muo alaf, ueu muo alap, ueu muo aIaf
+   pattern aba cde fgbh: 40 readings, e.g. ueu mvo glef, ueu mvo glep, ueu mvo gIef
+   pattern aba cde fghi: 32 readings, e.g. ueu mvo glaf, ueu mvo glap, ueu mvo gIaf
+   pattern aba cde fgfh: 8 readings, e.g. ueu mvo alaf, ueu mvo alap, ueu mvo aIaf
+   pattern abc dae bfgh: 8 readings, e.g. uan muo alef, uan muo alep, uan muo aIef
+   pattern abc dae bfbg: 8 readings, e.g. uan muo alaf, uan muo alap, uan muo aIaf
+   pattern abc def bghi: 80 readings, e.g. uan mvo alef, uan mvo alep, uan mvo aIef
+   pattern abc def bgbh: 80 readings, e.g. uan mvo alaf, uan mvo alap, uan mvo aIaf
+   pattern aba cad befg: 8 readings, e.g. uau muo alef, uau muo alep, uau muo aIef
+   pattern aba cad bebf: 8 readings, e.g. uau muo alaf, uau muo alap, uau muo aIaf
+   pattern aba cde bfgh: 8 readings, e.g. uau mvo alef, uau mvo alep, uau mvo aIef
+   pattern aba cde bfbg: 8 readings, e.g. uau mvo alaf, uau mvo alap, uau mvo aIaf
+   pattern abc def ghai: 48 readings, e.g. aen muo glaf, aen muo glap, aen muo gIaf
+   pattern abc def agbh: 72 readings, e.g. aen muo alef, aen muo alep, aen muo aIef
+   pattern abc def agah: 24 readings, e.g. aen muo alaf, aen muo alap, aen muo aIaf
+   pattern abc dce fgbh: 120 readings, e.g. aeu muo glef, aeu muo glep, aeu muo gIef
+   pattern abc dce fgah: 16 readings, e.g. aeu muo glaf, aeu muo glap, aeu muo gIaf
+   pattern abc dce afbg: 24 readings, e.g. aeu muo alef, aeu muo alep, aeu muo aIef
+   pattern abc dce afag: 8 readings, e.g. aeu muo alaf, aeu muo alap, aeu muo aIaf
+   pattern aab cde fghi: 48 readings, e.g. aan muo glef, aan muo glep, aan muo gIef
+   pattern aab cde fgah: 48 readings, e.g. aan muo glaf, aan muo glap, aan muo gIaf
+   pattern aab cde afgh: 24 readings, e.g. aan muo alef, aan muo alep, aan muo aIef
+   pattern aab cde afag: 24 readings, e.g. aan muo alaf, aan muo alap, aan muo aIaf
+   pattern aab cbd efgh: 16 readings, e.g. aau muo glef, aau muo glep, aau muo gIef
+   pattern aab cbd efag: 16 readings, e.g. aau muo glaf, aau muo glap, aau muo gIaf
+   pattern aab cbd aefg: 8 readings, e.g. aau muo alef, aau muo alep, aau muo aIef
+   pattern aab cbd aeaf: 8 readings, e.g. aau muo alaf, aau muo alap, aau muo aIaf
+   pattern abc def aghi: 48 readings, e.g. cen muo claf, cen muo clap, cen muo cIaf
+   pattern abc dce fghi: 80 readings, e.g. ceu muo glaf, ceu muo glap, ceu muo gIaf
+   pattern abc dce afgh: 16 readings, e.g. ceu muo claf, ceu muo clap, ceu muo cIaf
+   pattern abc dce fgfh: 24 readings, e.g. ceu muo alaf, ceu muo alap, ceu muo aIaf
+   pattern abc dce bfgh: 24 readings, e.g. cau muo alef, cau muo alep, cau muo aIef
+   pattern abc dce bfbg: 24 readings, e.g. cau muo alaf, cau muo alap, cau muo aIaf
+== floor 4, inscription of f66r: device k2c23copy4whole; 41 readings x 2 targets
+   control: planted k2c23copy4whole_vword23_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 32 reading abcdcebfbg target yykshekyoteeody: FOUND
+   control: planted k2c23copy4whole_vword58_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading aabcbdaeaf target yyshekyyainy: FOUND
+   control: planted k2c23copy4whole_vword65_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading abcdcefgbh target shekyxoteeodyxtarshekyr: FOUND
+   control: planted k2c23copy4whole_vword34_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 5 reading abcdaefgfh target oteeodydartdar: FOUND
+   control: planted k2c23copy4whole_vword38_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 17 reading abcdcefgfh target oteeodyaroteeodyteodaroteeodystsdar: FOUND
+   control: planted k2c23copy4whole_vword41_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading abacadefbg target teodarsteodarteodardarls: FOUND
+   control: planted k2c23copy4whole_vword8_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 21 reading abacdefgfh target voteeodyvshekyyossl: FOUND
+   control: planted k2c23copy4whole_vword5_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 32 reading abcdcefgah target smfdarfotodalms: FOUND
+   control: planted k2c23copy4whole_vword58_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 8 reading abcdefghij target tyteodarteodarain: FOUND
+   control: planted k2c23copy4whole_vword46_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 67 reading abacdebfgh target oteeodyshekyd: FOUND
+   control: planted k2c23copy4whole_vword35_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 45 reading abacadefbg target lainarl: FOUND
+   control: planted k2c23copy4whole_vword8_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 59 reading abacadefeg target rsrlrteodarotodalteodark: FOUND
+   control: planted k2c23copy4whole_vword48_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 46 reading abcdefghai target oteeodykteodarshekydaro: FOUND
+   control: planted k2c23copy4whole_char16_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 35 reading abcdceafgh target darotodalteodareoteeodymteodarx: FOUND
+   control: planted k2c23copy4whole_char56_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 7 reading abcdaebfbg target otodalteodartdarrsheky: FOUND
+   control: planted k2c23copy4whole_char62_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 25 reading aabcbdefgh target xshekylmteodar: FOUND
+   control: planted k2c23copy4whole_char49_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 66 reading abcdcebfbg target teodarteodarkoteeodyoteeodymkdarsheky: FOUND
+   control: planted k2c23copy4whole_char22_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 19 reading abcdaefgfh target ymdyoteeodyxteodar: FOUND
+   control: planted k2c23copy4whole_char55_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 33 reading abcdcefgfh target motodalainymyv: FOUND
+   control: planted k2c23copy4whole_char63_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 28 reading abcdefaghi target dddshekylos: FOUND
+   control: planted k2c23copy4whole_char38_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 16 reading abcdceafbg target otodalmshekyoteeodyshekym: FOUND
+   control: planted k2c23copy4whole_char38_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 14 reading abcdefghbi target teodarkotodalo: FOUND
+   control: planted k2c23copy4whole_char35_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 57 reading abacadbebf target otodaloteeodyteodarteodarxkk: FOUND
+   control: planted k2c23copy4whole_char10_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 55 reading abacdefghi target otodalsxely: FOUND
+   control: planted k2c23copy4whole_char46_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 61 reading abcdaefgfh target ooteeodyainteodarllsheky: FOUND
+   control: planted k2c23copy4whole_char22_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading aabcdefghi target shekyoteodararloteeodyd: FOUND
+   control: planted k2c23copy4whole_line58_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 40 reading abacdefgbh target shekyeshekymxtyesheky: FOUND
+   control: planted k2c23copy4whole_line28_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 34 reading abcdefghgi target steodarteodarrxdx: FOUND
+   control: planted k2c23copy4whole_line11_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 53 reading aabcdefgah target ararltshekydararr: FOUND
+   control: planted k2c23copy4whole_line30_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 67 reading abcdcefgbh target oteeodyotodalotodaldard: FOUND
+   control: planted k2c23copy4whole_line9_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading abacadbefg target kotodalkdkainotodalom: FOUND
+   control: planted k2c23copy4whole_line66_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 18 reading abcdefaghi target otodalksotodalkry: FOUND
+   control: planted k2c23copy4whole_line12_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 11 reading abcdaebfbg target shekyotodallshekyotodalotodalsheky: FOUND
+   control: planted k2c23copy4whole_line59_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 52 reading abcdaefghi target mshekyteodarotodalmdardl: FOUND
+   control: planted k2c23copy4whole_line49_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 50 reading abcdcefgfh target lshekyllain: FOUND
+   control: planted k2c23copy4whole_line4_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 5 reading abcdefbghi target xrshekysxoteeody: FOUND
+   control: planted k2c23copy4whole_line32_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 21 reading abacdebfgh target xlxteodarlain: FOUND
+   control: planted k2c23copy4whole_line41_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 27 reading aabcbdefgh target otodal: FOUND
+   control: planted k2c23copy4whole_line45_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 51 reading abcdefbgbh target otodalmrotodalteodarotodall: FOUND
+   controls found 39, missed 0, no plant 0
+== floor 4 with dictated readings: set abbr, mode words: 2880 readings in 123 patterns
+   pattern abc daZ efbg: 20 readings, e.g. uen muZ glef, uen muZ glep, uen muZ gIef
+   pattern abc daZ efgh: 16 readings, e.g. uen muZ glaf, uen muZ glap, uen muZ gIaf
+   pattern abc daZ efeg: 4 readings, e.g. uen muZ alaf, uen muZ alap, uen muZ aIaf
+   pattern abc daZY efbg: 20 readings, e.g. uen muZY glef, uen muZY glep, uen muZY gIef
+   pattern abc daZY efgh: 16 readings, e.g. uen muZY glaf, uen muZY glap, uen muZY gIaf
+   pattern abc daZY efeg: 4 readings, e.g. uen muZY alaf, uen muZY alap, uen muZY aIaf
+   pattern abc daZYX efbg: 20 readings, e.g. uen muZYX glef, uen muZYX glep, uen muZYX gIef
+   pattern abc daZYX efgh: 16 readings, e.g. uen muZYX glaf, uen muZYX glap, uen muZYX gIaf
+   pattern abc daZYX efeg: 4 readings, e.g. uen muZYX alaf, uen muZYX alap, uen muZYX aIaf
+   pattern abc deZ fgbh: 200 readings, e.g. uen mvZ glef, uen mvZ glep, uen mvZ gIef
+   pattern abc deZ fghi: 136 readings, e.g. uen mvZ glaf, uen mvZ glap, uen mvZ gIaf
+   pattern abc deZ fgfh: 40 readings, e.g. uen mvZ alaf, uen mvZ alap, uen mvZ aIaf
+   pattern abc deZY fgbh: 200 readings, e.g. uen mvZY glef, uen mvZY glep, uen mvZY gIef
+   pattern abc deZY fghi: 136 readings, e.g. uen mvZY glaf, uen mvZY glap, uen mvZY gIaf
+   pattern abc deZY fgfh: 40 readings, e.g. uen mvZY alaf, uen mvZY alap, uen mvZY aIaf
+   pattern abc deZYX fgbh: 200 readings, e.g. uen mvZYX glef, uen mvZYX glep, uen mvZYX gIef
+   pattern abc deZYX fghi: 136 readings, e.g. uen mvZYX glaf, uen mvZYX glap, uen mvZYX gIaf
+   pattern abc deZYX fgfh: 40 readings, e.g. uen mvZYX alaf, uen mvZYX alap, uen mvZYX aIaf
+   pattern aba caZ debf: 20 readings, e.g. ueu muZ glef, ueu muZ glep, ueu muZ gIef
+   pattern aba caZ defg: 16 readings, e.g. ueu muZ glaf, ueu muZ glap, ueu muZ gIaf
+   pattern aba caZ dedf: 4 readings, e.g. ueu muZ alaf, ueu muZ alap, ueu muZ aIaf
+   pattern aba caZY debf: 20 readings, e.g. ueu muZY glef, ueu muZY glep, ueu muZY gIef
+   pattern aba caZY defg: 16 readings, e.g. ueu muZY glaf, ueu muZY glap, ueu muZY gIaf
+   pattern aba caZY dedf: 4 readings, e.g. ueu muZY alaf, ueu muZY alap, ueu muZY aIaf
+   pattern aba caZYX debf: 20 readings, e.g. ueu muZYX glef, ueu muZYX glep, ueu muZYX gIef
+   pattern aba caZYX defg: 16 readings, e.g. ueu muZYX glaf, ueu muZYX glap, ueu muZYX gIaf
+   pattern aba caZYX dedf: 4 readings, e.g. ueu muZYX alaf, ueu muZYX alap, ueu muZYX aIaf
+   pattern aba cdZ efbg: 20 readings, e.g. ueu mvZ glef, ueu mvZ glep, ueu mvZ gIef
+   pattern aba cdZ efgh: 16 readings, e.g. ueu mvZ glaf, ueu mvZ glap, ueu mvZ gIaf
+   pattern aba cdZ efeg: 4 readings, e.g. ueu mvZ alaf, ueu mvZ alap, ueu mvZ aIaf
+   pattern aba cdZY efbg: 20 readings, e.g. ueu mvZY glef, ueu mvZY glep, ueu mvZY gIef
+   pattern aba cdZY efgh: 16 readings, e.g. ueu mvZY glaf, ueu mvZY glap, ueu mvZY gIaf
+   pattern aba cdZY efeg: 4 readings, e.g. ueu mvZY alaf, ueu mvZY alap, ueu mvZY aIaf
+   pattern aba cdZYX efbg: 20 readings, e.g. ueu mvZYX glef, ueu mvZYX glep, ueu mvZYX gIef
+   pattern aba cdZYX efgh: 16 readings, e.g. ueu mvZYX glaf, ueu mvZYX glap, ueu mvZYX gIaf
+   pattern aba cdZYX efeg: 4 readings, e.g. ueu mvZYX alaf, ueu mvZYX alap, ueu mvZYX aIaf
+   pattern abc daZ befg: 4 readings, e.g. uan muZ alef, uan muZ alep, uan muZ aIef
+   pattern abc daZ bebf: 4 readings, e.g. uan muZ alaf, uan muZ alap, uan muZ aIaf
+   pattern abc daZY befg: 4 readings, e.g. uan muZY alef, uan muZY alep, uan muZY aIef
+   pattern abc daZY bebf: 4 readings, e.g. uan muZY alaf, uan muZY alap, uan muZY aIaf
+   pattern abc daZYX befg: 4 readings, e.g. uan muZYX alef, uan muZYX alep, uan muZYX aIef
+   pattern abc daZYX bebf: 4 readings, e.g. uan muZYX alaf, uan muZYX alap, uan muZYX aIaf
+   pattern abc deZ bfgh: 40 readings, e.g. uan mvZ alef, uan mvZ alep, uan mvZ aIef
+   pattern abc deZ bfbg: 40 readings, e.g. uan mvZ alaf, uan mvZ alap, uan mvZ aIaf
+   pattern abc deZY bfgh: 40 readings, e.g. uan mvZY alef, uan mvZY alep, uan mvZY aIef
+   pattern abc deZY bfbg: 40 readings, e.g. uan mvZY alaf, uan mvZY alap, uan mvZY aIaf
+   pattern abc deZYX bfgh: 40 readings, e.g. uan mvZYX alef, uan mvZYX alep, uan mvZYX aIef
+   pattern abc deZYX bfbg: 40 readings, e.g. uan mvZYX alaf, uan mvZYX alap, uan mvZYX aIaf
+   pattern aba caZ bdef: 4 readings, e.g. uau muZ alef, uau muZ alep, uau muZ aIef
+   pattern aba caZ bdbe: 4 readings, e.g. uau muZ alaf, uau muZ alap, uau muZ aIaf
+   pattern aba caZY bdef: 4 readings, e.g. uau muZY alef, uau muZY alep, uau muZY aIef
+   pattern aba caZY bdbe: 4 readings, e.g. uau muZY alaf, uau muZY alap, uau muZY aIaf
+   pattern aba caZYX bdef: 4 readings, e.g. uau muZYX alef, uau muZYX alep, uau muZYX aIef
+   pattern aba caZYX bdbe: 4 readings, e.g. uau muZYX alaf, uau muZYX alap, uau muZYX aIaf
+   pattern aba cdZ befg: 4 readings, e.g. uau mvZ alef, uau mvZ alep, uau mvZ aIef
+   pattern aba cdZ bebf: 4 readings, e.g. uau mvZ alaf, uau mvZ alap, uau mvZ aIaf
+   pattern aba cdZY befg: 4 readings, e.g. uau mvZY alef, uau mvZY alep, uau mvZY aIef
+   pattern aba cdZY bebf: 4 readings, e.g. uau mvZY alaf, uau mvZY alap, uau mvZY aIaf
+   pattern aba cdZYX befg: 4 readings, e.g. uau mvZYX alef, uau mvZYX alep, uau mvZYX aIef
+   pattern aba cdZYX bebf: 4 readings, e.g. uau mvZYX alaf, uau mvZYX alap, uau mvZYX aIaf
+   pattern abc deZ fgah: 24 readings, e.g. aen muZ glaf, aen muZ glap, aen muZ gIaf
+   pattern abc deZ afbg: 36 readings, e.g. aen muZ alef, aen muZ alep, aen muZ aIef
+   pattern abc deZ afag: 12 readings, e.g. aen muZ alaf, aen muZ alap, aen muZ aIaf
+   pattern abc deZY fgah: 24 readings, e.g. aen muZY glaf, aen muZY glap, aen muZY gIaf
+   pattern abc deZY afbg: 36 readings, e.g. aen muZY alef, aen muZY alep, aen muZY aIef
+   pattern abc deZY afag: 12 readings, e.g. aen muZY alaf, aen muZY alap, aen muZY aIaf
+   pattern abc deZYX fgah: 24 readings, e.g. aen muZYX glaf, aen muZYX glap, aen muZYX gIaf
+   pattern abc deZYX afbg: 36 readings, e.g. aen muZYX alef, aen muZYX alep, aen muZYX aIef
+   pattern abc deZYX afag: 12 readings, e.g. aen muZYX alaf, aen muZYX alap, aen muZYX aIaf
+   pattern abc dcZ efbg: 60 readings, e.g. aeu muZ glef, aeu muZ glep, aeu muZ gIef
+   pattern abc dcZ efag: 8 readings, e.g. aeu muZ glaf, aeu muZ glap, aeu muZ gIaf
+   pattern abc dcZ aebf: 12 readings, e.g. aeu muZ alef, aeu muZ alep, aeu muZ aIef
+   pattern abc dcZ aeaf: 4 readings, e.g. aeu muZ alaf, aeu muZ alap, aeu muZ aIaf
+   pattern abc dcZY efbg: 60 readings, e.g. aeu muZY glef, aeu muZY glep, aeu muZY gIef
+   pattern abc dcZY efag: 8 readings, e.g. aeu muZY glaf, aeu muZY glap, aeu muZY gIaf
+   pattern abc dcZY aebf: 12 readings, e.g. aeu muZY alef, aeu muZY alep, aeu muZY aIef
+   pattern abc dcZY aeaf: 4 readings, e.g. aeu muZY alaf, aeu muZY alap, aeu muZY aIaf
+   pattern abc dcZYX efbg: 60 readings, e.g. aeu muZYX glef, aeu muZYX glep, aeu muZYX gIef
+   pattern abc dcZYX efag: 8 readings, e.g. aeu muZYX glaf, aeu muZYX glap, aeu muZYX gIaf
+   pattern abc dcZYX aebf: 12 readings, e.g. aeu muZYX alef, aeu muZYX alep, aeu muZYX aIef
+   pattern abc dcZYX aeaf: 4 readings, e.g. aeu muZYX alaf, aeu muZYX alap, aeu muZYX aIaf
+   pattern aab cdZ efgh: 24 readings, e.g. aan muZ glef, aan muZ glep, aan muZ gIef
+   pattern aab cdZ efag: 24 readings, e.g. aan muZ glaf, aan muZ glap, aan muZ gIaf
+   pattern aab cdZ aefg: 12 readings, e.g. aan muZ alef, aan muZ alep, aan muZ aIef
+   pattern aab cdZ aeaf: 12 readings, e.g. aan muZ alaf, aan muZ alap, aan muZ aIaf
+   pattern aab cdZY efgh: 24 readings, e.g. aan muZY glef, aan muZY glep, aan muZY gIef
+   pattern aab cdZY efag: 24 readings, e.g. aan muZY glaf, aan muZY glap, aan muZY gIaf
+   pattern aab cdZY aefg: 12 readings, e.g. aan muZY alef, aan muZY alep, aan muZY aIef
+   pattern aab cdZY aeaf: 12 readings, e.g. aan muZY alaf, aan muZY alap, aan muZY aIaf
+   pattern aab cdZYX efgh: 24 readings, e.g. aan muZYX glef, aan muZYX glep, aan muZYX gIef
+   pattern aab cdZYX efag: 24 readings, e.g. aan muZYX glaf, aan muZYX glap, aan muZYX gIaf
+   pattern aab cdZYX aefg: 12 readings, e.g. aan muZYX alef, aan muZYX alep, aan muZYX aIef
+   pattern aab cdZYX aeaf: 12 readings, e.g. aan muZYX alaf, aan muZYX alap, aan muZYX aIaf
+   pattern aab cbZ defg: 8 readings, e.g. aau muZ glef, aau muZ glep, aau muZ gIef
+   pattern aab cbZ deaf: 8 readings, e.g. aau muZ glaf, aau muZ glap, aau muZ gIaf
+   pattern aab cbZ adef: 4 readings, e.g. aau muZ alef, aau muZ alep, aau muZ aIef
+   pattern aab cbZ adae: 4 readings, e.g. aau muZ alaf, aau muZ alap, aau muZ aIaf
+   pattern aab cbZY defg: 8 readings, e.g. aau muZY glef, aau muZY glep, aau muZY gIef
+   pattern aab cbZY deaf: 8 readings, e.g. aau muZY glaf, aau muZY glap, aau muZY gIaf
+   pattern aab cbZY adef: 4 readings, e.g. aau muZY alef, aau muZY alep, aau muZY aIef
+   pattern aab cbZY adae: 4 readings, e.g. aau muZY alaf, aau muZY alap, aau muZY aIaf
+   pattern aab cbZYX defg: 8 readings, e.g. aau muZYX glef, aau muZYX glep, aau muZYX gIef
+   pattern aab cbZYX deaf: 8 readings, e.g. aau muZYX glaf, aau muZYX glap, aau muZYX gIaf
+   pattern aab cbZYX adef: 4 readings, e.g. aau muZYX alef, aau muZYX alep, aau muZYX aIef
+   pattern aab cbZYX adae: 4 readings, e.g. aau muZYX alaf, aau muZYX alap, aau muZYX aIaf
+   pattern abc deZ afgh: 24 readings, e.g. cen muZ claf, cen muZ clap, cen muZ cIaf
+   pattern abc deZY afgh: 24 readings, e.g. cen muZY claf, cen muZY clap, cen muZY cIaf
+   pattern abc deZYX afgh: 24 readings, e.g. cen muZYX claf, cen muZYX clap, cen muZYX cIaf
+   pattern abc dcZ efgh: 40 readings, e.g. ceu muZ glaf, ceu muZ glap, ceu muZ gIaf
+   pattern abc dcZ aefg: 8 readings, e.g. ceu muZ claf, ceu muZ clap, ceu muZ cIaf
+   pattern abc dcZ efeg: 12 readings, e.g. ceu muZ alaf, ceu muZ alap, ceu muZ aIaf
+   pattern abc dcZY efgh: 40 readings, e.g. ceu muZY glaf, ceu muZY glap, ceu muZY gIaf
+   pattern abc dcZY aefg: 8 readings, e.g. ceu muZY claf, ceu muZY clap, ceu muZY cIaf
+   pattern abc dcZY efeg: 12 readings, e.g. ceu muZY alaf, ceu muZY alap, ceu muZY aIaf
+   pattern abc dcZYX efgh: 40 readings, e.g. ceu muZYX glaf, ceu muZYX glap, ceu muZYX gIaf
+   pattern abc dcZYX aefg: 8 readings, e.g. ceu muZYX claf, ceu muZYX clap, ceu muZYX cIaf
+   pattern abc dcZYX efeg: 12 readings, e.g. ceu muZYX alaf, ceu muZYX alap, ceu muZYX aIaf
+   pattern abc dcZ befg: 12 readings, e.g. cau muZ alef, cau muZ alep, cau muZ aIef
+   pattern abc dcZ bebf: 12 readings, e.g. cau muZ alaf, cau muZ alap, cau muZ aIaf
+   pattern abc dcZY befg: 12 readings, e.g. cau muZY alef, cau muZY alep, cau muZY aIef
+   pattern abc dcZY bebf: 12 readings, e.g. cau muZY alaf, cau muZY alap, cau muZY aIaf
+   pattern abc dcZYX befg: 12 readings, e.g. cau muZYX alef, cau muZYX alep, cau muZYX aIef
+   pattern abc dcZYX bebf: 12 readings, e.g. cau muZYX alaf, cau muZYX alap, cau muZYX aIaf
+== floor 4, inscription of f66r: device k2c23copy4whole; 123 readings x 2 targets
+   control: planted k2c23copy4whole_vword23_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 32 reading aab/cdZ/efgh target y teodar fteodarar: FOUND
+   control: planted k2c23copy4whole_vword58_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading abc/deZYX/afag target ain teodarlm l: FOUND
+   control: planted k2c23copy4whole_vword65_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading abc/deZYX/bfbg target oteeodyt aroteeodydar o: FOUND
+   control: planted k2c23copy4whole_vword34_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 5 reading abc/daZY/efgh target oteeody ainlotodall toteodar: FOUND
+   control: planted k2c23copy4whole_vword38_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 17 reading abc/dcZYX/bebf target teodars oteeodyr ooteeodyoteeodyf: FOUND
+   control: planted k2c23copy4whole_vword41_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading abc/dcZYX/befg target ll otodalkk o: FOUND
+   control: planted k2c23copy4whole_vword8_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 21 reading aba/caZY/dedf target shekyysheky doteeodyteodarotodaloteeody dxx: FOUND
+   control: planted k2c23copy4whole_vword5_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 32 reading aba/caZ/bdef target mfm soteeody mdars: FOUND
+   control: planted k2c23copy4whole_vword58_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 8 reading abc/dcZY/bebf target yteodar shekysheky kk: FOUND
+   control: planted k2c23copy4whole_vword46_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 67 reading abc/daZ/bebf target oteeody ainteodar mshekymotodal: FOUND
+   control: planted k2c23copy4whole_vword35_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 45 reading abc/dcZY/bebf target ainar daroteeodyt rlr: FOUND
+   control: planted k2c23copy4whole_vword8_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 59 reading abc/deZYX/fgfh target teodarotodal teodarshekyshekyx rmrotodal: FOUND
+   control: planted k2c23copy4whole_vword48_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 46 reading abc/dcZY/efeg target kteodar ainoteeody ssteodar: FOUND
+   control: planted k2c23copy4whole_char16_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 35 reading abc/dcZYX/bebf target roteeodyl oteeodyotodaldar fxotodalsheky: FOUND
+   control: planted k2c23copy4whole_char56_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 7 reading aba/caZYX/dedf target otodalshekyain oteeodydar oeodaroteeody: FOUND
+   control: planted k2c23copy4whole_char62_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 25 reading abc/dcZ/befg target r oeodarar soteeodyfx: FOUND
+   control: planted k2c23copy4whole_char49_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 66 reading aab/cdZ/efgh target teodark oteeodyr o: FOUND
+   control: planted k2c23copy4whole_char32_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 59 reading abc/deZ/bfbg target oteeodyshekyotodal oteeody rtx: FOUND
+   control: planted k2c23copy4whole_char55_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 33 reading abc/dcZY/aeaf target lxl arshekydar oteodarme: FOUND
+   control: planted k2c23copy4whole_char63_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 28 reading abc/dcZ/aebf target motodalm syotodal slm: FOUND
+   control: planted k2c23copy4whole_char38_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 16 reading aba/caZY/bdef target air oteeody dym: FOUND
+   control: planted k2c23copy4whole_char38_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 14 reading abc/daZYX/efgh target xdarl mdar oteeodyo: FOUND
+   control: planted k2c23copy4whole_char35_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 57 reading aba/cdZYX/efeg target arsheky oteeodyl shekyoteeodyotodal: FOUND
+   control: planted k2c23copy4whole_char10_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 55 reading aba/caZY/debf target teodar fshekyain shekyteodarr: FOUND
+   control: planted k2c23copy4whole_char46_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 61 reading aab/cdZY/aeaf target lsheky tr otodald: FOUND
+   control: planted k2c23copy4whole_char22_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading aba/cdZ/bebf target o rl lrf: FOUND
+   control: planted k2c23copy4whole_line58_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 40 reading aba/caZ/debf target eme xesheky tmy: FOUND
+   control: planted k2c23copy4whole_line28_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 34 reading abc/deZ/fgfh target steodarteodar or odx: FOUND
+   control: planted k2c23copy4whole_line11_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 53 reading aba/cdZY/befg target ltl shekyar odarrx: FOUND
+   control: planted k2c23copy4whole_line30_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 67 reading abc/dcZYX/efgh target darteodar dteodar otodallshekysheky: FOUND
+   control: planted k2c23copy4whole_line9_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading aba/cdZYX/efbg target ainain omdotodalk e: FOUND
+   control: planted k2c23copy4whole_line66_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 18 reading aab/cbZY/deaf target ss kotodal ksr: FOUND
+   control: planted k2c23copy4whole_line12_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 11 reading aba/cdZ/efbg target otodalotodal lsheky dsheky: FOUND
+   control: planted k2c23copy4whole_line59_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 52 reading abc/daZ/efeg target shekyteodarotodal darshekym dld: FOUND
+   control: planted k2c23copy4whole_line49_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 50 reading abc/dcZY/aeaf target lshekyl l llain: FOUND
+   control: planted k2c23copy4whole_line4_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 5 reading aba/cdZ/efeg target xrx sheky soteeodys: FOUND
+   control: planted k2c23copy4whole_line32_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 21 reading abc/dcZ/efgh target teodarl x rain: FOUND
+   control: planted k2c23copy4whole_line3_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading abc/daZ/efgh target ar d e: FOUND
+   control: planted k2c23copy4whole_line45_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 51 reading aba/cdZY/efgh target  mrotodal teodarlteodar: FOUND
+   controls found 39, missed 0, no plant 0
+== floor 4 with dictated readings: set abbr, mode merged: 2880 readings in 123 patterns
+   pattern abc daZ efbg: 20 readings, e.g. uen muZ glef, uen muZ glep, uen muZ gIef
+   pattern abc daZ efgh: 16 readings, e.g. uen muZ glaf, uen muZ glap, uen muZ gIaf
+   pattern abc daZ efeg: 4 readings, e.g. uen muZ alaf, uen muZ alap, uen muZ aIaf
+   pattern abc daZY efbg: 20 readings, e.g. uen muZY glef, uen muZY glep, uen muZY gIef
+   pattern abc daZY efgh: 16 readings, e.g. uen muZY glaf, uen muZY glap, uen muZY gIaf
+   pattern abc daZY efeg: 4 readings, e.g. uen muZY alaf, uen muZY alap, uen muZY aIaf
+   pattern abc daZYX efbg: 20 readings, e.g. uen muZYX glef, uen muZYX glep, uen muZYX gIef
+   pattern abc daZYX efgh: 16 readings, e.g. uen muZYX glaf, uen muZYX glap, uen muZYX gIaf
+   pattern abc daZYX efeg: 4 readings, e.g. uen muZYX alaf, uen muZYX alap, uen muZYX aIaf
+   pattern abc deZ fgbh: 200 readings, e.g. uen mvZ glef, uen mvZ glep, uen mvZ gIef
+   pattern abc deZ fghi: 136 readings, e.g. uen mvZ glaf, uen mvZ glap, uen mvZ gIaf
+   pattern abc deZ fgfh: 40 readings, e.g. uen mvZ alaf, uen mvZ alap, uen mvZ aIaf
+   pattern abc deZY fgbh: 200 readings, e.g. uen mvZY glef, uen mvZY glep, uen mvZY gIef
+   pattern abc deZY fghi: 136 readings, e.g. uen mvZY glaf, uen mvZY glap, uen mvZY gIaf
+   pattern abc deZY fgfh: 40 readings, e.g. uen mvZY alaf, uen mvZY alap, uen mvZY aIaf
+   pattern abc deZYX fgbh: 200 readings, e.g. uen mvZYX glef, uen mvZYX glep, uen mvZYX gIef
+   pattern abc deZYX fghi: 136 readings, e.g. uen mvZYX glaf, uen mvZYX glap, uen mvZYX gIaf
+   pattern abc deZYX fgfh: 40 readings, e.g. uen mvZYX alaf, uen mvZYX alap, uen mvZYX aIaf
+   pattern aba caZ debf: 20 readings, e.g. ueu muZ glef, ueu muZ glep, ueu muZ gIef
+   pattern aba caZ defg: 16 readings, e.g. ueu muZ glaf, ueu muZ glap, ueu muZ gIaf
+   pattern aba caZ dedf: 4 readings, e.g. ueu muZ alaf, ueu muZ alap, ueu muZ aIaf
+   pattern aba caZY debf: 20 readings, e.g. ueu muZY glef, ueu muZY glep, ueu muZY gIef
+   pattern aba caZY defg: 16 readings, e.g. ueu muZY glaf, ueu muZY glap, ueu muZY gIaf
+   pattern aba caZY dedf: 4 readings, e.g. ueu muZY alaf, ueu muZY alap, ueu muZY aIaf
+   pattern aba caZYX debf: 20 readings, e.g. ueu muZYX glef, ueu muZYX glep, ueu muZYX gIef
+   pattern aba caZYX defg: 16 readings, e.g. ueu muZYX glaf, ueu muZYX glap, ueu muZYX gIaf
+   pattern aba caZYX dedf: 4 readings, e.g. ueu muZYX alaf, ueu muZYX alap, ueu muZYX aIaf
+   pattern aba cdZ efbg: 20 readings, e.g. ueu mvZ glef, ueu mvZ glep, ueu mvZ gIef
+   pattern aba cdZ efgh: 16 readings, e.g. ueu mvZ glaf, ueu mvZ glap, ueu mvZ gIaf
+   pattern aba cdZ efeg: 4 readings, e.g. ueu mvZ alaf, ueu mvZ alap, ueu mvZ aIaf
+   pattern aba cdZY efbg: 20 readings, e.g. ueu mvZY glef, ueu mvZY glep, ueu mvZY gIef
+   pattern aba cdZY efgh: 16 readings, e.g. ueu mvZY glaf, ueu mvZY glap, ueu mvZY gIaf
+   pattern aba cdZY efeg: 4 readings, e.g. ueu mvZY alaf, ueu mvZY alap, ueu mvZY aIaf
+   pattern aba cdZYX efbg: 20 readings, e.g. ueu mvZYX glef, ueu mvZYX glep, ueu mvZYX gIef
+   pattern aba cdZYX efgh: 16 readings, e.g. ueu mvZYX glaf, ueu mvZYX glap, ueu mvZYX gIaf
+   pattern aba cdZYX efeg: 4 readings, e.g. ueu mvZYX alaf, ueu mvZYX alap, ueu mvZYX aIaf
+   pattern abc daZ befg: 4 readings, e.g. uan muZ alef, uan muZ alep, uan muZ aIef
+   pattern abc daZ bebf: 4 readings, e.g. uan muZ alaf, uan muZ alap, uan muZ aIaf
+   pattern abc daZY befg: 4 readings, e.g. uan muZY alef, uan muZY alep, uan muZY aIef
+   pattern abc daZY bebf: 4 readings, e.g. uan muZY alaf, uan muZY alap, uan muZY aIaf
+   pattern abc daZYX befg: 4 readings, e.g. uan muZYX alef, uan muZYX alep, uan muZYX aIef
+   pattern abc daZYX bebf: 4 readings, e.g. uan muZYX alaf, uan muZYX alap, uan muZYX aIaf
+   pattern abc deZ bfgh: 40 readings, e.g. uan mvZ alef, uan mvZ alep, uan mvZ aIef
+   pattern abc deZ bfbg: 40 readings, e.g. uan mvZ alaf, uan mvZ alap, uan mvZ aIaf
+   pattern abc deZY bfgh: 40 readings, e.g. uan mvZY alef, uan mvZY alep, uan mvZY aIef
+   pattern abc deZY bfbg: 40 readings, e.g. uan mvZY alaf, uan mvZY alap, uan mvZY aIaf
+   pattern abc deZYX bfgh: 40 readings, e.g. uan mvZYX alef, uan mvZYX alep, uan mvZYX aIef
+   pattern abc deZYX bfbg: 40 readings, e.g. uan mvZYX alaf, uan mvZYX alap, uan mvZYX aIaf
+   pattern aba caZ bdef: 4 readings, e.g. uau muZ alef, uau muZ alep, uau muZ aIef
+   pattern aba caZ bdbe: 4 readings, e.g. uau muZ alaf, uau muZ alap, uau muZ aIaf
+   pattern aba caZY bdef: 4 readings, e.g. uau muZY alef, uau muZY alep, uau muZY aIef
+   pattern aba caZY bdbe: 4 readings, e.g. uau muZY alaf, uau muZY alap, uau muZY aIaf
+   pattern aba caZYX bdef: 4 readings, e.g. uau muZYX alef, uau muZYX alep, uau muZYX aIef
+   pattern aba caZYX bdbe: 4 readings, e.g. uau muZYX alaf, uau muZYX alap, uau muZYX aIaf
+   pattern aba cdZ befg: 4 readings, e.g. uau mvZ alef, uau mvZ alep, uau mvZ aIef
+   pattern aba cdZ bebf: 4 readings, e.g. uau mvZ alaf, uau mvZ alap, uau mvZ aIaf
+   pattern aba cdZY befg: 4 readings, e.g. uau mvZY alef, uau mvZY alep, uau mvZY aIef
+   pattern aba cdZY bebf: 4 readings, e.g. uau mvZY alaf, uau mvZY alap, uau mvZY aIaf
+   pattern aba cdZYX befg: 4 readings, e.g. uau mvZYX alef, uau mvZYX alep, uau mvZYX aIef
+   pattern aba cdZYX bebf: 4 readings, e.g. uau mvZYX alaf, uau mvZYX alap, uau mvZYX aIaf
+   pattern abc deZ fgah: 24 readings, e.g. aen muZ glaf, aen muZ glap, aen muZ gIaf
+   pattern abc deZ afbg: 36 readings, e.g. aen muZ alef, aen muZ alep, aen muZ aIef
+   pattern abc deZ afag: 12 readings, e.g. aen muZ alaf, aen muZ alap, aen muZ aIaf
+   pattern abc deZY fgah: 24 readings, e.g. aen muZY glaf, aen muZY glap, aen muZY gIaf
+   pattern abc deZY afbg: 36 readings, e.g. aen muZY alef, aen muZY alep, aen muZY aIef
+   pattern abc deZY afag: 12 readings, e.g. aen muZY alaf, aen muZY alap, aen muZY aIaf
+   pattern abc deZYX fgah: 24 readings, e.g. aen muZYX glaf, aen muZYX glap, aen muZYX gIaf
+   pattern abc deZYX afbg: 36 readings, e.g. aen muZYX alef, aen muZYX alep, aen muZYX aIef
+   pattern abc deZYX afag: 12 readings, e.g. aen muZYX alaf, aen muZYX alap, aen muZYX aIaf
+   pattern abc dcZ efbg: 60 readings, e.g. aeu muZ glef, aeu muZ glep, aeu muZ gIef
+   pattern abc dcZ efag: 8 readings, e.g. aeu muZ glaf, aeu muZ glap, aeu muZ gIaf
+   pattern abc dcZ aebf: 12 readings, e.g. aeu muZ alef, aeu muZ alep, aeu muZ aIef
+   pattern abc dcZ aeaf: 4 readings, e.g. aeu muZ alaf, aeu muZ alap, aeu muZ aIaf
+   pattern abc dcZY efbg: 60 readings, e.g. aeu muZY glef, aeu muZY glep, aeu muZY gIef
+   pattern abc dcZY efag: 8 readings, e.g. aeu muZY glaf, aeu muZY glap, aeu muZY gIaf
+   pattern abc dcZY aebf: 12 readings, e.g. aeu muZY alef, aeu muZY alep, aeu muZY aIef
+   pattern abc dcZY aeaf: 4 readings, e.g. aeu muZY alaf, aeu muZY alap, aeu muZY aIaf
+   pattern abc dcZYX efbg: 60 readings, e.g. aeu muZYX glef, aeu muZYX glep, aeu muZYX gIef
+   pattern abc dcZYX efag: 8 readings, e.g. aeu muZYX glaf, aeu muZYX glap, aeu muZYX gIaf
+   pattern abc dcZYX aebf: 12 readings, e.g. aeu muZYX alef, aeu muZYX alep, aeu muZYX aIef
+   pattern abc dcZYX aeaf: 4 readings, e.g. aeu muZYX alaf, aeu muZYX alap, aeu muZYX aIaf
+   pattern aab cdZ efgh: 24 readings, e.g. aan muZ glef, aan muZ glep, aan muZ gIef
+   pattern aab cdZ efag: 24 readings, e.g. aan muZ glaf, aan muZ glap, aan muZ gIaf
+   pattern aab cdZ aefg: 12 readings, e.g. aan muZ alef, aan muZ alep, aan muZ aIef
+   pattern aab cdZ aeaf: 12 readings, e.g. aan muZ alaf, aan muZ alap, aan muZ aIaf
+   pattern aab cdZY efgh: 24 readings, e.g. aan muZY glef, aan muZY glep, aan muZY gIef
+   pattern aab cdZY efag: 24 readings, e.g. aan muZY glaf, aan muZY glap, aan muZY gIaf
+   pattern aab cdZY aefg: 12 readings, e.g. aan muZY alef, aan muZY alep, aan muZY aIef
+   pattern aab cdZY aeaf: 12 readings, e.g. aan muZY alaf, aan muZY alap, aan muZY aIaf
+   pattern aab cdZYX efgh: 24 readings, e.g. aan muZYX glef, aan muZYX glep, aan muZYX gIef
+   pattern aab cdZYX efag: 24 readings, e.g. aan muZYX glaf, aan muZYX glap, aan muZYX gIaf
+   pattern aab cdZYX aefg: 12 readings, e.g. aan muZYX alef, aan muZYX alep, aan muZYX aIef
+   pattern aab cdZYX aeaf: 12 readings, e.g. aan muZYX alaf, aan muZYX alap, aan muZYX aIaf
+   pattern aab cbZ defg: 8 readings, e.g. aau muZ glef, aau muZ glep, aau muZ gIef
+   pattern aab cbZ deaf: 8 readings, e.g. aau muZ glaf, aau muZ glap, aau muZ gIaf
+   pattern aab cbZ adef: 4 readings, e.g. aau muZ alef, aau muZ alep, aau muZ aIef
+   pattern aab cbZ adae: 4 readings, e.g. aau muZ alaf, aau muZ alap, aau muZ aIaf
+   pattern aab cbZY defg: 8 readings, e.g. aau muZY glef, aau muZY glep, aau muZY gIef
+   pattern aab cbZY deaf: 8 readings, e.g. aau muZY glaf, aau muZY glap, aau muZY gIaf
+   pattern aab cbZY adef: 4 readings, e.g. aau muZY alef, aau muZY alep, aau muZY aIef
+   pattern aab cbZY adae: 4 readings, e.g. aau muZY alaf, aau muZY alap, aau muZY aIaf
+   pattern aab cbZYX defg: 8 readings, e.g. aau muZYX glef, aau muZYX glep, aau muZYX gIef
+   pattern aab cbZYX deaf: 8 readings, e.g. aau muZYX glaf, aau muZYX glap, aau muZYX gIaf
+   pattern aab cbZYX adef: 4 readings, e.g. aau muZYX alef, aau muZYX alep, aau muZYX aIef
+   pattern aab cbZYX adae: 4 readings, e.g. aau muZYX alaf, aau muZYX alap, aau muZYX aIaf
+   pattern abc deZ afgh: 24 readings, e.g. cen muZ claf, cen muZ clap, cen muZ cIaf
+   pattern abc deZY afgh: 24 readings, e.g. cen muZY claf, cen muZY clap, cen muZY cIaf
+   pattern abc deZYX afgh: 24 readings, e.g. cen muZYX claf, cen muZYX clap, cen muZYX cIaf
+   pattern abc dcZ efgh: 40 readings, e.g. ceu muZ glaf, ceu muZ glap, ceu muZ gIaf
+   pattern abc dcZ aefg: 8 readings, e.g. ceu muZ claf, ceu muZ clap, ceu muZ cIaf
+   pattern abc dcZ efeg: 12 readings, e.g. ceu muZ alaf, ceu muZ alap, ceu muZ aIaf
+   pattern abc dcZY efgh: 40 readings, e.g. ceu muZY glaf, ceu muZY glap, ceu muZY gIaf
+   pattern abc dcZY aefg: 8 readings, e.g. ceu muZY claf, ceu muZY clap, ceu muZY cIaf
+   pattern abc dcZY efeg: 12 readings, e.g. ceu muZY alaf, ceu muZY alap, ceu muZY aIaf
+   pattern abc dcZYX efgh: 40 readings, e.g. ceu muZYX glaf, ceu muZYX glap, ceu muZYX gIaf
+   pattern abc dcZYX aefg: 8 readings, e.g. ceu muZYX claf, ceu muZYX clap, ceu muZYX cIaf
+   pattern abc dcZYX efeg: 12 readings, e.g. ceu muZYX alaf, ceu muZYX alap, ceu muZYX aIaf
+   pattern abc dcZ befg: 12 readings, e.g. cau muZ alef, cau muZ alep, cau muZ aIef
+   pattern abc dcZ bebf: 12 readings, e.g. cau muZ alaf, cau muZ alap, cau muZ aIaf
+   pattern abc dcZY befg: 12 readings, e.g. cau muZY alef, cau muZY alep, cau muZY aIef
+   pattern abc dcZY bebf: 12 readings, e.g. cau muZY alaf, cau muZY alap, cau muZY aIaf
+   pattern abc dcZYX befg: 12 readings, e.g. cau muZYX alef, cau muZYX alep, cau muZYX aIef
+   pattern abc dcZYX bebf: 12 readings, e.g. cau muZYX alaf, cau muZYX alap, cau muZYX aIaf
+== floor 4, inscription of f66r: device k2c23copy4whole; 123 readings x 2 targets
+   control: planted k2c23copy4whole_vword23_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 32 reading aabcdZefgh target ykshekyoteeodyrr: FOUND
+   control: planted k2c23copy4whole_vword58_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading abcdeZYXafag target ainoteeodyshekyyotodalr: FOUND
+   control: planted k2c23copy4whole_vword65_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading abcdeZYXbfbg target oteeodytarrxshekytt: FOUND
+   control: planted k2c23copy4whole_vword34_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 5 reading abcdaZYefgh target oteeodydartoteodar: FOUND
+   control: planted k2c23copy4whole_vword38_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 17 reading abcdcZYXbebf target teodarstsoteeodyaroteeodydarx: FOUND
+   control: planted k2c23copy4whole_vword41_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading abcdcZYXbefg target lllotodalxdarteodar: FOUND
+   control: planted k2c23copy4whole_vword8_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 21 reading abacaZYdedf target shekyyshekyoshekyoteeodyvssl: FOUND
+   control: planted k2c23copy4whole_vword5_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 32 reading abacaZbdef target mfmdarmsfotodalm: FOUND
+   control: planted k2c23copy4whole_vword58_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 8 reading abcdcZYbebf target yteodarteodarteodaroteeodytain: FOUND
+   control: planted k2c23copy4whole_vword46_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 67 reading abcdaZbebf target oteeodyshekyd: FOUND
+   control: planted k2c23copy4whole_vword35_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 45 reading abcdcZYbebf target ainararl: FOUND
+   control: planted k2c23copy4whole_vword8_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 59 reading abcdeZYXfgfh target teodarotodalkotodallsrteodarteodar: FOUND
+   control: planted k2c23copy4whole_vword48_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 46 reading abcdcZYefeg target kteodarshekyteodaroteeodydarodar: FOUND
+   control: planted k2c23copy4whole_char16_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 35 reading abcdcZYXbebf target roteeodyloteeodyotodaldarfxotodalsheky: FOUND
+   control: planted k2c23copy4whole_char56_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 7 reading abacaZYXdedf target otodalshekyainoteeodydarteodaroteeody: FOUND
+   control: planted k2c23copy4whole_char62_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 25 reading abcdcZbefg target rteodararsoteeodyfx: FOUND
+   control: planted k2c23copy4whole_char49_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 66 reading aabcdZefgh target teodarkoteeodyro: FOUND
+   control: planted k2c23copy4whole_char22_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 19 reading abcdaZYefeg target oteeodyshekyteodar: FOUND
+   control: planted k2c23copy4whole_char55_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 33 reading abcdcZYaeaf target lxlarshekydarteodarme: FOUND
+   control: planted k2c23copy4whole_char63_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 28 reading abcdcZaebf target motodalmyotodalslm: FOUND
+   control: planted k2c23copy4whole_char38_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 16 reading abacaZYbdef target ainoteeodydym: FOUND
+   control: planted k2c23copy4whole_char38_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 14 reading abcdaZYXefgh target xdarlmdaroteeodyo: FOUND
+   control: planted k2c23copy4whole_char35_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 57 reading abacdZYXefeg target arshekyoteeodylshekyoteeodyotodal: FOUND
+   control: planted k2c23copy4whole_char10_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 55 reading abacaZYdebf target teodarfshekyainshekyteodarr: FOUND
+   control: planted k2c23copy4whole_char46_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 61 reading aabcdZYaeaf target lshekytotodald: FOUND
+   control: planted k2c23copy4whole_char22_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading abacdZbebf target orllrf: FOUND
+   control: planted k2c23copy4whole_line58_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 40 reading abacaZdebf target emexeshekytmy: FOUND
+   control: planted k2c23copy4whole_line28_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 34 reading abcdeZfgfh target steodarteodarrxdx: FOUND
+   control: planted k2c23copy4whole_line11_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 53 reading abacdZYbefg target ltlshekyartdarrx: FOUND
+   control: planted k2c23copy4whole_line30_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 67 reading abcdcZYXefgh target darteodardteodarotodallshekysheky: FOUND
+   control: planted k2c23copy4whole_line9_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading abacdZYXefbg target ainainomdotodalke: FOUND
+   control: planted k2c23copy4whole_line66_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 18 reading aabcbZYdeaf target sskotodalksr: FOUND
+   control: planted k2c23copy4whole_line12_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 11 reading abacdZefbg target otodalotodallshekysheky: FOUND
+   control: planted k2c23copy4whole_line59_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 52 reading abcdaZefeg target shekyteodarotodaldarshekymdld: FOUND
+   control: planted k2c23copy4whole_line49_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 50 reading abcdcZYaeaf target lshekyllllain: FOUND
+   control: planted k2c23copy4whole_line4_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 5 reading abacdZefeg target xrxshekysoteeodys: FOUND
+   control: planted k2c23copy4whole_line32_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 21 reading abcdcZefgh target teodarlxrain: FOUND
+   control: planted k2c23copy4whole_line41_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 27 reading abcdeZYfgah target otodaloteeody: FOUND
+   control: planted k2c23copy4whole_line45_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 51 reading abacdZYefgh target mrotodalteodarlteodar: FOUND
+   controls found 39, missed 0, no plant 0

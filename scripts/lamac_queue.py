@@ -144,7 +144,7 @@ LOG_EVERY = 60
 METRIC_FAILURE_EVERY = 3600
 LOG_TAIL: deque[str] = deque(maxlen=LOG_LINES)
 CODE_DIR = Path(__file__).resolve().parent
-SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py", "f66r_stateful:": "lamac_f66r.py", "sito_stateful:": "sito_stateful.py", "seam_constraints:": "seam_constraints.py", "kostra_p1:": "kostra_fingerprints.py", "kostra_p2:": "kostra_unwind.py", "kostra_p3:": "kostra_alphabet.py", "kostra_p4:": "kostra_inscription.py", "kostra_p5:": "kostra_anneal.py"}
+SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py", "f66r_stateful:": "lamac_f66r.py", "sito_stateful:": "sito_stateful.py", "seam_constraints:": "seam_constraints.py", "kostra_p1:": "kostra_fingerprints.py", "kostra_p2:": "kostra_unwind.py", "kostra_p3:": "kostra_alphabet.py", "kostra_p4:": "kostra_inscription.py", "kostra_p4v:": "kostra_inscription_variants.py", "kostra_p5:": "kostra_anneal.py"}
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 # lamac_sito.MEASURE_MARK, not imported: the sieve pulls in every measure module (test_lamac_sito checks they agree)
 SIEVE_MEASURE_MARK = "_m3"

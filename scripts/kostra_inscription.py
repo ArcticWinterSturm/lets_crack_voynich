@@ -383,7 +383,7 @@ def control(base: kostra.Skeleton, turn: str, variant: tuple[str, str, float]) -
         if not all(words):
             continue
         target = kostra.apply_seam(words, sk, kostra.seam_tables(sk.pf, sk.rs), rng)
-        options = [kostra.variants(target, g, sk, kostra.seam_tables(sk.pf, sk.rs)) for g in range(3)]
+        options = [kostra.variants(target, g, sk, kostra.seam_tables(sk.pf, sk.rs)) for g in range(len(target))]
         found = composes(device, sk, s0, reading, options, {}) == "yes"
         return {"planted": sk.name, "start": s0, "reading": "/".join(reading), "target": " ".join("".join(w) for w in target), "found": found}
     return {"planted": f"{base.device_name} {turn} {variant}", "found": None, "why": "no plant writes all three words in 50 draws"}
