@@ -594,3 +594,10 @@ def test_piece_hope_measures_the_control_against_its_goal():
     marks, text = prehled.hope(manuscript)
     assert marks == "····" and text.startswith("rukopis, nula 1, seed 0: nejlepší 3.90 bitu")
     assert prehled.hope(Row("teorie_o2_v1_page_s6_ofr_rukopis-single_s3", order=0))[1].endswith("bity ještě nehlásí")
+
+
+def test_sieve_name_carries_the_list_and_the_mark_of_the_measures():
+    assert prehled.SIEVE_NAME.match("sito_0of600_ofr_c23_v2_m3").groups()[5:] == ("v2", "3")
+    assert prehled.SIEVE_NAME.match("sito_0of600_ofr_c23-12_m3").groups()[5:] == (None, "3")
+    assert prehled.SIEVE_NAME.match("sito_0of600_ofr_c23_v2").groups()[5:] == ("v2", None)
+    assert prehled.SIEVE_NAME.match("sito_plant_0of1800_ofr_c23_h2cycle_m3").groups()[5:] == ("h2cycle", "3")

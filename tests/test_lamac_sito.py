@@ -6,7 +6,11 @@ from collections import Counter
 
 import pytest
 
+import metrics
 import lamac_sito as sito
+import canon_alphabet as canon
+from lines import GLYPHS
+import lamac_queue as queue
 import wheel_programs as wp
 import lamac_kolo as kolo
 from language_model import Language
@@ -40,7 +44,7 @@ def test_known_program_passes_the_gate_on_five_seeds():
     """The only program known to be right must never fall out as degenerate: its margin over the threshold is
     printed, and the gate must stay open on every seed and key (the side agent's warning of 15 Oct)."""
     wheel = wp.Wheel(kolo.load_rings())
-    book = sito.manuscript_reference(3000)
+    book = sito.manuscript_reference(3000).counts
     lang = Language("ofr", "medieval")
     prog = sito.parse_program("k2 below proj_below")
     worst = 9.0
@@ -52,8 +56,9 @@ def test_known_program_passes_the_gate_on_five_seeds():
             line = {"cover": counts["words"] / len(plain), "endings_ratio": counts["endings"] / book["endings"], "frames_ratio": counts["frames"] / book["frames"]}
             worst = min(worst, line["endings_ratio"], line["frames_ratio"])
             assert sito.gate(line, 2.0, 0.2) == "", (seed, line)
-    print(f"known program: lowest kinds ratio over 5 seeds x 3 keys {worst:.2f} (gate at 0.20)")
-    assert worst >= 0.25
+    print(f"known program: lowest kinds ratio over 5 seeds x 3 keys {worst:.3f} (gate at 0.20)")
+    # 0.247 since v3: the manuscript in the alphabet of the wheel has 93 kinds of frames (92 in the transcription's)
+    assert worst >= 0.24
 
 
 def test_plant_verdict_ranks_by_book_words_over_the_null_first():
@@ -169,15 +174,33 @@ def test_prev_and_pos_follow_their_state():
     assert not seen
 
 
-def test_one_homophone_is_the_plain_sieve(wheel_and_plain):
-    """The enciphered text of k2 below proj_below (seed 7, key by use) as the sieve gave it before homophones."""
+class TranscriptionPieces(sito.Pieces):
+    """The pieces cut as the sieve cut them up to v2: the glyphs of the transcription, nothing converted."""
+
+    def glyphs(self, item: int, turn) -> tuple[str, ...] | None:
+        piece = self.wheel.run(self.prog, item, turn)
+        return tuple(GLYPHS.findall(piece)) if piece else None
+
+
+def test_one_homophone_is_the_plain_sieve_and_v3_only_converts_it(wheel_and_plain):
+    """
+    The enciphered text of k2 below proj_below (seed 7, key by use) cut as before v3 still has the hash it had
+    before homophones (713da538...), and the text of v3 is exactly that text in the alphabet of the wheel: the
+    hash of v3 changed (bbaa24d0...) by the conversion and nothing else. The words are joined before converting
+    because v2 cut a numbered sign (@171;) into five glyphs, and v3 keeps it as one.
+    """
     wheel, _, _ = wheel_and_plain
-    rng = random.Random(7)
-    plain = sito.plain_words(Language("ofr", "medieval"), 3000, rng)
-    prog = sito.parse_program("k2 below proj_below")
-    key = sito.keys_for(wheel, prog, plain, 2, rng)[-1]
-    text = sito.encipher(wheel, prog, sito.CUTS["23"], plain, key, rng)
-    assert hashlib.sha256(repr(text).encode()).hexdigest() == "713da53858cd8de73a3fda7ca099fa0ad7e34a5e8cb6ab545cf8b158ad982bdc"
+    texts = []
+    for pieces in (TranscriptionPieces, sito.Pieces):
+        rng = random.Random(7)
+        plain = sito.plain_words(Language("ofr", "medieval"), 3000, rng)
+        prog = sito.parse_program("k2 below proj_below")
+        key = sito.keys_for(wheel, prog, plain, 2, rng)[-1]
+        texts.append(sito.encipher(wheel, prog, sito.CUTS["23"], plain, key, rng, pieces=pieces(wheel, prog)))
+    before, now = texts
+    assert hashlib.sha256(repr(before).encode()).hexdigest() == "713da53858cd8de73a3fda7ca099fa0ad7e34a5e8cb6ab545cf8b158ad982bdc"
+    assert now == [[[canon.wheel_glyphs("".join(w)) for w in line] for line in paragraph] for paragraph in before]
+    assert hashlib.sha256(repr(now).encode()).hexdigest() == "bbaa24d0070d72409ecbdff85fdf22f4b675278f249b5985a957523c53c2fc68"
 
 
 def test_homophones_need_a_tag(monkeypatch):
@@ -186,3 +209,31 @@ def test_homophones_need_a_tag(monkeypatch):
         sito.parse_args()
     monkeypatch.setattr(sys, "argv", ["lamac_sito.py", "--homophones", "2", "--choose", "prev", "--tag", "h2prev"])
     assert (sito.parse_args().homophones, sito.parse_args().choose) == (2, "prev")
+
+
+TRANSCRIPTION_ONLY = {"ch", "t", "f", "ckh", "cth", "cph", "cfh", "ii", "iii", "iiii", "g", "c", "h"}
+
+
+def test_manuscript_and_cipher_are_in_one_alphabet(wheel_and_plain):
+    """Before v3 the book was in the alphabet of the transcription (ch, merged sh -> ch) and the cipher in the wheel's (e e, sh, t)."""
+    wheel, plain, _ = wheel_and_plain
+    ref = sito.manuscript_reference(3000)
+    book_glyphs = {g for paragraph in ref.text for line in paragraph for w in line for g in w}
+    assert not book_glyphs & TRANSCRIPTION_ONLY
+    assert {"e", "sh", "k", "p", "i"} <= book_glyphs
+    assert all(not set(w) & TRANSCRIPTION_ONLY for w in ref.known)
+    prog = sito.parse_program("k1 below sign + facing facing whole")
+    for key in sito.keys_for(wheel, prog, plain, 1, random.Random(3)):
+        text = sito.encipher(wheel, prog, sito.CUTS["23+12"], plain, key, random.Random(3))
+        assert not {g for paragraph in text for line in paragraph for w in line for g in w} & TRANSCRIPTION_ONLY
+    assert len(metrics.inside(metrics.measured(ref.text, ref.known), ref.bounds)) == len(ref.bounds), "B falls inside its own ranges remade in the new alphabet"
+
+
+def test_the_mark_of_the_measures_is_on_the_job_and_the_checkpoint(monkeypatch):
+    assert queue.SIEVE_MEASURE_MARK == sito.MEASURE_MARK == f"_m{sito.RECORD_VERSION}"
+    assert queue.job_name(["sito:", "--shard", "2", "--shards", "600", "--lang", "ofr", "--cuts", "23", "--tag", "v2"]).endswith("_v2" + sito.MEASURE_MARK)
+    monkeypatch.setattr(sys, "argv", ["lamac_sito.py", "--checkpoint", "checkpoints/sito_0of600_ofr_c23_v2.json"])
+    with pytest.raises(SystemExit):
+        sito.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_sito.py", "--checkpoint", f"checkpoints/sito_0of600_ofr_c23_v2{sito.MEASURE_MARK}.json"])
+    assert sito.parse_args().bench == "tee"

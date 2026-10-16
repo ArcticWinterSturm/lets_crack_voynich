@@ -1,0 +1,20 @@
+200 random programs of wheel_programs_list.jsonl beside P = k2 below proj_below; writing what P writes: none
+
+unseen text, reference = P's cipher of plain seed 1: 150 of 201 programs with a verdict
+  P k2 below proj_below: measures in range 29/36 (null 21, gain +8) | book words 38.9% (null 11.5%) | rank 1, lead +7 measures over the next
+  next best k2 below whole + quarter below proj_below: measures in range 22/36 (null 21, gain +1) | book words 1.9% (null 0.9%)
+  gains over the null, highest ten: [11, 10, 8, 8, 8, 8, 8, 7, 7, 7]; programs 3 or more over their null: 30 (k2 below proj_below, k4 twin below whole + twin quarter proj_below, k2 prev below half1 + twin below whole, k4 next proj_above + above facing half1, k3 facing above whole + twin below whole, k2 quarter below proj_above + twin twin proj_below)
+
+shuffled reference (glyphs of P's cipher shuffled over the text): 124 of 201 programs with a verdict
+  P k2 below proj_below: measures in range 14/36 (null 10, gain +4) | book words 24.8% (null 29.6%) | rank 3, lead -2 measures over the next
+  next best k3 quarter proj_above + below above half2: measures in range 16/36 (null 14, gain +2) | book words 0.4% (null 0.0%)
+  gains over the null, highest ten: [5, 4, 4, 3, 3, 3, 2, 2, 2, 2]; programs 3 or more over their null: 6 (k2 below proj_below, k2 below half2 + next proj_above, k2 above opposite whole + opposite quarter proj_below, k1 opposite facing whole + facing opposite proj_below, k1 below below half2 + below next whole, k2 above prev half2 + facing below whole)
+
+manuscript half: even pages of B, 3010 words counted, 36 measures ranged; odd pages against it 36/36 in range
+
+manuscript (even pages of B) as the reference: 50 of 201 programs with a verdict
+  P k2 below proj_below: measures in range 5/36 (null 9, gain -4) | book words 12.3% (null 17.1%) | rank 31, lead -3 measures over the next
+  next best k1 opposite facing half1 + facing quarter half2: measures in range 8/36 (null 9, gain -1) | book words 5.4% (null 5.6%)
+  gains over the null, highest ten: [3, 3, 2, 2, 2, 1, 1, 1, 1, 1]; programs 3 or more over their null: 2 (k2 facing prev proj_below + prev below whole, k3 opposite proj_above + facing opposite whole)
+
+runtime 1180 s
