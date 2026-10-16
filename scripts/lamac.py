@@ -71,6 +71,7 @@ from collections import Counter
 from collections import defaultdict
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lamac_native  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from word_parts import parts  # noqa: E402
 from label_pages import read as read_pages  # noqa: E402
@@ -91,6 +92,7 @@ STOPPED = 4
 STOP_REQUESTED = False
 PUSH_EVERY = 60
 STATUS_EVERY = 20
+NATIVE_CHUNK = 2000
 PUSHED_AT: dict[str, float] = {}
 STATUS_AT: dict[str, float] = {}
 STATUS_SECONDS = 30
@@ -923,48 +925,85 @@ class Job:
             return math.nan, keys, sc
         moves = self.args.moves
         phase_started = time.time()
-        for m in range(start, moves):
-            if m % 20 == 0:
-                self.status(name, m, cur, best_bits, phase_started, m - start, floor, start_bits)
-            if STOP_REQUESTED:
-                self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "best_bits": best_bits, "best_keys": best_keys or keys, "start_bits": start_bits})
-                print(f"   zastaveno na požádání v tahu {m}, checkpoint uložen", flush=True)
-                sys.exit(STOPPED)
-            if self.path and time.time() - self.saved_at > CHECKPOINT_SECONDS:
-                self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "best_bits": best_bits, "best_keys": best_keys or keys, "start_bits": start_bits})
-            t = 0.08 * (1 - m / moves) + 0.001
-            s = rng.randrange(n_states)
-            if not signs_in[s]:
-                continue
-            x = rng.choice(tuple(signs_in[s]))
-            if rng.random() < 0.4 and len(signs_in[s]) > 1:
-                x2 = rng.choice(tuple(signs_in[s]))
-                a, b = keys[s][x], keys[s][x2]
-                if x2 == x or a == b or len(a) > (3 if x2 in big else 1) or len(b) > (3 if x in big else 1):
+        annealer = self.native_single(sc, n_states, keys, big, rng, running if running and running["name"] == name else None)
+        if annealer is not None:
+            self.anneal_single_native(annealer, name, start, moves, rng, start_bits, floor, phase_started)
+            keys, cur, best_bits = [annealer.key()], annealer.cur, annealer.best_bits
+            best_keys = None if annealer.best() is None else [annealer.best()[1]]
+        else:
+            for m in range(start, moves):
+                if m % 20 == 0:
+                    self.status(name, m, cur, best_bits, phase_started, m - start, floor, start_bits)
+                if STOP_REQUESTED:
+                    self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "best_bits": best_bits, "best_keys": best_keys or keys, "start_bits": start_bits})
+                    print(f"   zastaveno na požádání v tahu {m}, checkpoint uložen", flush=True)
+                    sys.exit(STOPPED)
+                if self.path and time.time() - self.saved_at > CHECKPOINT_SECONDS:
+                    self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "best_bits": best_bits, "best_keys": best_keys or keys, "start_bits": start_bits})
+                t = 0.08 * (1 - m / moves) + 0.001
+                s = rng.randrange(n_states)
+                if not signs_in[s]:
                     continue
-                changes = [(x, b), (x2, a)]
-            else:
-                new = self.proposal(keys[s][x], x in big, sc, rng, keys[s], all_signs)
-                if new is None or not allowed(new, x, keys[s], signs_in[s], self.args.cap):
-                    continue
-                changes = [(x, new)]
-            d, undo, bits = sc.try_changes([(y, sc.where[(s, y)], keys[s][y], new) for y, new in changes])
-            touched = sum(len(sc.where[(s, y)]) for y, _ in changes)
-            if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * max(1, touched))):
-                for y, new in changes:
-                    keys[s][y] = new
-                sc.total_bits = bits
-                cur = sc.score()
-                if cur < best_bits - 0.001:
-                    best_bits, best_keys = cur, [dict(k) for k in keys]
-            else:
-                sc.undo_all(undo)
+                x = rng.choice(tuple(signs_in[s]))
+                if rng.random() < 0.4 and len(signs_in[s]) > 1:
+                    x2 = rng.choice(tuple(signs_in[s]))
+                    a, b = keys[s][x], keys[s][x2]
+                    if x2 == x or a == b or len(a) > (3 if x2 in big else 1) or len(b) > (3 if x in big else 1):
+                        continue
+                    changes = [(x, b), (x2, a)]
+                else:
+                    new = self.proposal(keys[s][x], x in big, sc, rng, keys[s], all_signs)
+                    if new is None or not allowed(new, x, keys[s], signs_in[s], self.args.cap):
+                        continue
+                    changes = [(x, new)]
+                d, undo, bits = sc.try_changes([(y, sc.where[(s, y)], keys[s][y], new) for y, new in changes])
+                touched = sum(len(sc.where[(s, y)]) for y, _ in changes)
+                if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * max(1, touched))):
+                    for y, new in changes:
+                        keys[s][y] = new
+                    sc.total_bits = bits
+                    cur = sc.score()
+                    if cur < best_bits - 0.001:
+                        best_bits, best_keys = cur, [dict(k) for k in keys]
+                else:
+                    sc.undo_all(undo)
         if best_keys is None or cur <= best_bits:
             best_bits, best_keys = cur, [dict(k) for k in keys]
         sc.set_keys(best_keys)
+        if annealer is not None and abs(sc.score() - best_bits) > 1e-6:
+            raise RuntimeError(f"{name}: the native annealer's best {best_bits!r} is {sc.score()!r} recomputed in Python")
         self.state["done"][name] = {"bits": best_bits, "keys": best_keys, "sample": sc.decoded_rows([0])[0][:70], "seconds": time.time() - phase_started}
         self.save(None)
         return best_bits, best_keys, sc
+
+    def native_single(self, sc: Scorer, n_states: int, keys: list[dict], big: set, rng: random.Random, running: dict | None) -> lamac_native.Annealer | None:
+        """
+        The moves of a one-state phase in native code, or None for the Python loop: no native library, several
+        states (their tie price is not in the native scorer), a frequency price or weighted drops.
+        """
+        lamac_native.announce()
+        if lamac_native.LIB is None or n_states != 1 or self.args.freq_cost or self.drop_weight is not None:
+            return None
+
+        seeds = running["native_rng"] if running and "native_rng" in running else [rng.getrandbits(64) for _ in range(4)]
+        annealer = lamac_native.Annealer(lamac_native.single_spec(sc, keys[0], big, self.args.cap, seeds))
+        if running and math.isfinite(running["best_bits"]):
+            annealer.set_best(running["best_bits"], [0], running["best_keys"][0])
+        return annealer
+
+    def anneal_single_native(self, annealer: lamac_native.Annealer, name: str, start: int, moves: int, rng: random.Random, start_bits: float, floor: float, phase_started: float) -> None:
+        """The moves NATIVE_CHUNK at a time; between chunks the status, the stop and the checkpoint of the Python loop."""
+        for m in range(start, moves, NATIVE_CHUNK):
+            self.status(name, m, annealer.cur, annealer.best_bits, phase_started, m - start, floor, start_bits)
+            if STOP_REQUESTED or (self.path and time.time() - self.saved_at > CHECKPOINT_SECONDS):
+                keys = [annealer.key()]
+                best = annealer.best()
+                self.save({"name": name, "move": m, "keys": keys, "rng": rng_to_json(rng), "native_rng": annealer.rng_state(), "best_bits": annealer.best_bits,
+                           "best_keys": keys if best is None else [best[1]], "start_bits": start_bits})
+                if STOP_REQUESTED:
+                    print(f"   zastaveno na požádání v tahu {m}, checkpoint uložen", flush=True)
+                    sys.exit(STOPPED)
+            annealer.run(m, min(moves, m + NATIVE_CHUNK), moves)
 
     @staticmethod
     def proposal(current: str, big: bool, sc: Scorer, rng: random.Random, key: dict, all_signs: list[str]) -> str | None:

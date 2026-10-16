@@ -48,6 +48,7 @@ from collections import defaultdict
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
+import lamac_native  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from f57v_reading import joined  # noqa: E402
 from language_model import Language  # noqa: E402
@@ -59,6 +60,7 @@ QUARTER_OF_CLASS = {"E": 0, "EA": 1, "A": 2, "N": 3}
 ROW_PLACES = 17
 SWAP_SHARE = 1 / 3
 LINE_STEPS: list[int] | None = None
+NATIVE_CHUNK = 2000
 
 
 def set_line_step(step: int) -> None:
@@ -403,88 +405,41 @@ class WheelJob(lamac.Job):
             return math.nan, turns, key, sc
         moves = self.args.moves
         phase_started = time.time()
-        for m in range(start, moves):
-            if m % 20 == 0:
-                self.status(name, m, cur, best_bits, phase_started, m - start, floor, start_bits)
-            if lamac.STOP_REQUESTED:
-                snapshot = best or (turns, key, step)
-                self.save({"name": name, "move": m, "turns": turns, "key": key, "step": step, "rng": lamac.rng_to_json(rng), "best_bits": best_bits, "best_turns": snapshot[0], "best_key": snapshot[1], "best_step": snapshot[2], "start_bits": start_bits})
-                print(f"   zastaveno na požádání v tahu {m}, checkpoint uložen", flush=True)
-                sys.exit(lamac.STOPPED)
-            if self.path and time.time() - self.saved_at > lamac.CHECKPOINT_SECONDS:
-                snapshot = best or (turns, key, step)
-                self.save({"name": name, "move": m, "turns": turns, "key": key, "step": step, "rng": lamac.rng_to_json(rng), "best_bits": best_bits, "best_turns": snapshot[0], "best_key": snapshot[1], "best_step": snapshot[2], "start_bits": start_bits})
-            t = 0.08 * (1 - m / moves) + 0.001
-            r = rng.random()
-            if r < 0.01 and getattr(self.args, "click", "row") == "search" and self.pages:
-                old_steps, new_line_step = LINE_STEPS, rng.randrange(TURNS)
-                if old_steps and new_line_step == old_steps[1]:
-                    continue
-                set_line_step(new_line_step)
-                new_turns = list(turns)
-                for group in self.pages:
-                    for k, s in enumerate(group):
-                        new_turns[s] = line_turn(turns[group[0]], k)
-                positions = list(range(sc.n))
-                new_outs = [wheel.map(sc.signs[i], classes.get(sc.states[i], 0), new_turns[sc.states[i]], sc.k[i], step)[0] for i in positions]
-                d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in new_outs], 0.0)
-                if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
-                    turns = new_turns
-                    sc.turns = list(turns)
-                    for i, out in zip(positions, new_outs):
-                        for z in sc.wheel_out[i]:
-                            sc.by_out[z].discard(i)
-                        sc.wheel_out[i] = out
-                        for z in out:
-                            sc.by_out[z].add(i)
-                    sc.total_bits = bits
-                    cur = sc.score()
-                else:
-                    sc.undo_positions(undo)
-                    globals()["LINE_STEPS"] = old_steps
-                continue
-            if r < 0.01 and fixed_step < 0:
-                new_step = rng.randrange(TURNS)
-                if new_step == step:
-                    continue
-                positions = list(range(sc.n))
-                new_outs = [wheel.map(sc.signs[i], classes.get(sc.states[i], 0), turns[sc.states[i]], sc.k[i], new_step)[0] for i in positions]
-                d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in new_outs], 0.0)
-                if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
-                    step = new_step
-                    sc.step = step
-                    for i, out in zip(positions, new_outs):
-                        for z in sc.wheel_out[i]:
-                            sc.by_out[z].discard(i)
-                        sc.wheel_out[i] = out
-                        for z in out:
-                            sc.by_out[z].add(i)
-                    sc.total_bits = bits
-                    cur = sc.score()
-                else:
-                    sc.undo_positions(undo)
-            elif r < 0.025 and n_states > 1:
-                if self.pages:
-                    group = rng.choice(self.pages)
-                    positions = [i for s in group for i in sc.by_state[s]]
-                    if not positions:
+        annealer = self.native_annealer(sc, wheel, classes, turns, key, step, big, rng, running if running and running["name"] == name else None)
+        if annealer is not None:
+            self.anneal_wheel_native(annealer, name, start, moves, step, rng, start_bits, floor, phase_started)
+            turns, key, cur = annealer.turns(), annealer.key(), annealer.cur
+            best_bits, best = annealer.best_bits, annealer.best()
+            best = None if best is None else (*best, step)
+        else:
+            for m in range(start, moves):
+                if m % 20 == 0:
+                    self.status(name, m, cur, best_bits, phase_started, m - start, floor, start_bits)
+                if lamac.STOP_REQUESTED:
+                    snapshot = best or (turns, key, step)
+                    self.save({"name": name, "move": m, "turns": turns, "key": key, "step": step, "rng": lamac.rng_to_json(rng), "best_bits": best_bits, "best_turns": snapshot[0], "best_key": snapshot[1], "best_step": snapshot[2], "start_bits": start_bits})
+                    print(f"   zastaveno na požádání v tahu {m}, checkpoint uložen", flush=True)
+                    sys.exit(lamac.STOPPED)
+                if self.path and time.time() - self.saved_at > lamac.CHECKPOINT_SECONDS:
+                    snapshot = best or (turns, key, step)
+                    self.save({"name": name, "move": m, "turns": turns, "key": key, "step": step, "rng": lamac.rng_to_json(rng), "best_bits": best_bits, "best_turns": snapshot[0], "best_key": snapshot[1], "best_step": snapshot[2], "start_bits": start_bits})
+                t = 0.08 * (1 - m / moves) + 0.001
+                r = rng.random()
+                if r < 0.01 and getattr(self.args, "click", "row") == "search" and self.pages:
+                    old_steps, new_line_step = LINE_STEPS, rng.randrange(TURNS)
+                    if old_steps and new_line_step == old_steps[1]:
                         continue
-                    offset_now = turns[group[0]]
-                    scored = []
-                    for offset in range(TURNS):
-                        if offset == offset_now:
-                            continue
-                        trial = {s: line_turn(offset, k) for k, s in enumerate(group)}
-                        outs = [wheel.map(sc.signs[i], classes.get(sc.states[i], 0), trial[sc.states[i]], sc.k[i], step)[0] for i in positions]
-                        d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in outs], 0.0)
-                        sc.undo_positions(undo)
-                        scored.append((d, offset, outs, bits, trial))
-                    d, _offset, new_outs, bits, trial = min(scored)
+                    set_line_step(new_line_step)
+                    new_turns = list(turns)
+                    for group in self.pages:
+                        for k, s in enumerate(group):
+                            new_turns[s] = line_turn(turns[group[0]], k)
+                    positions = list(range(sc.n))
+                    new_outs = [wheel.map(sc.signs[i], classes.get(sc.states[i], 0), new_turns[sc.states[i]], sc.k[i], step)[0] for i in positions]
+                    d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in new_outs], 0.0)
                     if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
-                        for i, out in zip(positions, new_outs):
-                            sc.out[i] = "".join(key.get(z, "") for z in out)
-                        for s, turn in trial.items():
-                            turns[s] = turn
+                        turns = new_turns
+                        sc.turns = list(turns)
                         for i, out in zip(positions, new_outs):
                             for z in sc.wheel_out[i]:
                                 sc.by_out[z].discard(i)
@@ -493,65 +448,154 @@ class WheelJob(lamac.Job):
                                 sc.by_out[z].add(i)
                         sc.total_bits = bits
                         cur = sc.score()
+                    else:
+                        sc.undo_positions(undo)
+                        globals()["LINE_STEPS"] = old_steps
                     continue
-                s = rng.randrange(n_states)
-                if not sc.by_state[s]:
-                    continue
-                positions = sc.by_state[s]
-                scored = []
-                for candidate in range(TURNS):
-                    if candidate == turns[s]:
+                if r < 0.01 and fixed_step < 0:
+                    new_step = rng.randrange(TURNS)
+                    if new_step == step:
                         continue
-                    outs = [wheel.map(sc.signs[i], classes.get(s, 0), candidate, sc.k[i], step)[0] for i in positions]
-                    d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in outs], 0.0)
-                    sc.undo_positions(undo)
-                    scored.append((d, candidate, outs, bits))
-                d, new_turn, new_outs, bits = min(scored)
-                if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
-                    for i, out in zip(positions, new_outs):
-                        sc.out[i] = "".join(key.get(z, "") for z in out)
-                    turns[s] = new_turn
-                    for i, out in zip(positions, new_outs):
-                        for z in sc.wheel_out[i]:
-                            sc.by_out[z].discard(i)
-                        sc.wheel_out[i] = out
-                        for z in out:
-                            sc.by_out[z].add(i)
-                    sc.total_bits = bits
-                    cur = sc.score()
-            else:
-                occurring = lamac.occurring(sc.by_out)
-                z = rng.choice(sorted(occurring))
-                if rng.random() < SWAP_SHARE:
-                    changes = swapped(key, z, rng.choice(sorted(occurring)), big)
-                    if changes is None:
+                    positions = list(range(sc.n))
+                    new_outs = [wheel.map(sc.signs[i], classes.get(sc.states[i], 0), turns[sc.states[i]], sc.k[i], new_step)[0] for i in positions]
+                    d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in new_outs], 0.0)
+                    if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
+                        step = new_step
+                        sc.step = step
+                        for i, out in zip(positions, new_outs):
+                            for z in sc.wheel_out[i]:
+                                sc.by_out[z].discard(i)
+                            sc.wheel_out[i] = out
+                            for z in out:
+                                sc.by_out[z].add(i)
+                        sc.total_bits = bits
+                        cur = sc.score()
+                    else:
+                        sc.undo_positions(undo)
+                elif r < 0.025 and n_states > 1:
+                    if self.pages:
+                        group = rng.choice(self.pages)
+                        positions = [i for s in group for i in sc.by_state[s]]
+                        if not positions:
+                            continue
+                        offset_now = turns[group[0]]
+                        scored = []
+                        for offset in range(TURNS):
+                            if offset == offset_now:
+                                continue
+                            trial = {s: line_turn(offset, k) for k, s in enumerate(group)}
+                            outs = [wheel.map(sc.signs[i], classes.get(sc.states[i], 0), trial[sc.states[i]], sc.k[i], step)[0] for i in positions]
+                            d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in outs], 0.0)
+                            sc.undo_positions(undo)
+                            scored.append((d, offset, outs, bits, trial))
+                        d, _offset, new_outs, bits, trial = min(scored)
+                        if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
+                            for i, out in zip(positions, new_outs):
+                                sc.out[i] = "".join(key.get(z, "") for z in out)
+                            for s, turn in trial.items():
+                                turns[s] = turn
+                            for i, out in zip(positions, new_outs):
+                                for z in sc.wheel_out[i]:
+                                    sc.by_out[z].discard(i)
+                                sc.wheel_out[i] = out
+                                for z in out:
+                                    sc.by_out[z].add(i)
+                            sc.total_bits = bits
+                            cur = sc.score()
                         continue
+                    s = rng.randrange(n_states)
+                    if not sc.by_state[s]:
+                        continue
+                    positions = sc.by_state[s]
+                    scored = []
+                    for candidate in range(TURNS):
+                        if candidate == turns[s]:
+                            continue
+                        outs = [wheel.map(sc.signs[i], classes.get(s, 0), candidate, sc.k[i], step)[0] for i in positions]
+                        d, undo, bits = sc.try_positions(positions, ["".join(key.get(z, "") for z in out) for out in outs], 0.0)
+                        sc.undo_positions(undo)
+                        scored.append((d, candidate, outs, bits))
+                    d, new_turn, new_outs, bits = min(scored)
+                    if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
+                        for i, out in zip(positions, new_outs):
+                            sc.out[i] = "".join(key.get(z, "") for z in out)
+                        turns[s] = new_turn
+                        for i, out in zip(positions, new_outs):
+                            for z in sc.wheel_out[i]:
+                                sc.by_out[z].discard(i)
+                            sc.wheel_out[i] = out
+                            for z in out:
+                                sc.by_out[z].add(i)
+                        sc.total_bits = bits
+                        cur = sc.score()
                 else:
-                    new = self.proposal(key[z], z in big, sc, rng, key, all_out)
-                    if new is None or not lamac.allowed(new, z, key, occurring, self.args.cap):
-                        continue
-                    changes = {z: new}
-                positions = sorted(set().union(*(sc.by_out[y] for y in changes)))
-                old = {y: key[y] for y in changes}
-                key.update(changes)
-                new_outs = [sc.render(key, i) for i in positions]
-                cell_delta = sum(sc.cell_cost(v) - sc.cell_cost(old[y]) for y, v in changes.items())
-                d, undo, bits = sc.try_positions(positions, new_outs, cell_delta)
-                if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
-                    sc.total_bits = bits
-                    cur = sc.score()
-                else:
-                    key.update(old)
-                    sc.undo_positions(undo)
-            if cur < best_bits - 0.001:
-                best_bits, best = cur, (list(turns), dict(key), step)
+                    occurring = lamac.occurring(sc.by_out)
+                    z = rng.choice(sorted(occurring))
+                    if rng.random() < SWAP_SHARE:
+                        changes = swapped(key, z, rng.choice(sorted(occurring)), big)
+                        if changes is None:
+                            continue
+                    else:
+                        new = self.proposal(key[z], z in big, sc, rng, key, all_out)
+                        if new is None or not lamac.allowed(new, z, key, occurring, self.args.cap):
+                            continue
+                        changes = {z: new}
+                    positions = sorted(set().union(*(sc.by_out[y] for y in changes)))
+                    old = {y: key[y] for y in changes}
+                    key.update(changes)
+                    new_outs = [sc.render(key, i) for i in positions]
+                    cell_delta = sum(sc.cell_cost(v) - sc.cell_cost(old[y]) for y, v in changes.items())
+                    d, undo, bits = sc.try_positions(positions, new_outs, cell_delta)
+                    if d <= 0 or rng.random() < math.exp(-d * sc.n / (t * 3 * len(positions))):
+                        sc.total_bits = bits
+                        cur = sc.score()
+                    else:
+                        key.update(old)
+                        sc.undo_positions(undo)
+                if cur < best_bits - 0.001:
+                    best_bits, best = cur, (list(turns), dict(key), step)
         if best is None or cur <= best_bits:
             best_bits, best = cur, (list(turns), dict(key), step)
         sc.set_turns(best[0], best[2])
         sc.set_key(best[1])
+        if annealer is not None and abs(sc.score() - best_bits) > 1e-6:
+            raise RuntimeError(f"{name}: the native annealer's best {best_bits!r} is {sc.score()!r} recomputed in Python")
         self.state["done"][name] = {"bits": best_bits, "turns": best[0], "key": best[1], "step": best[2], "sample": sc.decoded_rows([0])[0][:70], "seconds": time.time() - phase_started}
         self.save(None)
         return best_bits, best[0], best[1], sc
+
+    def native_annealer(self, sc: WheelScorer, wheel: Wheel, classes: dict[int, int], turns: list[int], key: dict, step: int, big: set, rng: random.Random, running: dict | None) -> lamac_native.Annealer | None:
+        """
+        The moves of this phase in native code, or None for the Python loop: no native library, a searched step or
+        line step, a frequency price, or a device that writes other than one key symbol per sign. A resumed phase
+        goes on with its native generator and best when the checkpoint has them.
+        """
+        lamac_native.announce()
+        if lamac_native.LIB is None or self.args.freq_cost or self.args.step < 0 or getattr(self.args, "click", "row") == "search":
+            return None
+
+        seeds = running["native_rng"] if running and "native_rng" in running else [rng.getrandbits(64) for _ in range(4)]
+        spec = lamac_native.wheel_spec(sc, wheel, classes, turns, key, step, self.pages, line_turn, self.args.cap, big, seeds)
+        if spec is None:
+            return None
+        annealer = lamac_native.Annealer(spec)
+        if running and math.isfinite(running["best_bits"]):
+            annealer.set_best(running["best_bits"], running["best_turns"], running["best_key"])
+        return annealer
+
+    def anneal_wheel_native(self, annealer: lamac_native.Annealer, name: str, start: int, moves: int, step: int, rng: random.Random, start_bits: float, floor: float, phase_started: float) -> None:
+        """The moves NATIVE_CHUNK at a time; between chunks the status, the stop and the checkpoint of the Python loop."""
+        for m in range(start, moves, NATIVE_CHUNK):
+            self.status(name, m, annealer.cur, annealer.best_bits, phase_started, m - start, floor, start_bits)
+            if lamac.STOP_REQUESTED or (self.path and time.time() - self.saved_at > lamac.CHECKPOINT_SECONDS):
+                turns, key = annealer.turns(), annealer.key()
+                best_turns, best_key = annealer.best() or (turns, key)
+                self.save({"name": name, "move": m, "turns": turns, "key": key, "step": step, "rng": lamac.rng_to_json(rng), "native_rng": annealer.rng_state(),
+                           "best_bits": annealer.best_bits, "best_turns": best_turns, "best_key": best_key, "best_step": step, "start_bits": start_bits})
+                if lamac.STOP_REQUESTED:
+                    print(f"   zastaveno na požádání v tahu {m}, checkpoint uložen", flush=True)
+                    sys.exit(lamac.STOPPED)
+            annealer.run(m, min(moves, m + NATIVE_CHUNK), moves)
 
     def report(self, label: str, items: list, n_states: int, classes: dict[int, int], plain_bits: float | None, lines: list | None = None) -> tuple[float, float, list[int]]:
         floor = plain_bits if plain_bits is not None else self.floor
