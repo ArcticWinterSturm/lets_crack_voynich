@@ -1,0 +1,14 @@
+== floor 2, unwinding: device k2c23copy4wholernearest, group 2-4, form B; configurations from floor 1: all
+   control vword_e0 seamfwdov60      k0 59: items entropy 5.830 (nulls [6.024, 6.033]), coverage 1.000 (nulls [0.9966, 0.9929]), continuity z +18.6 (nulls [4.7, 8.25]) passed; power 100%
+   control vword_e0 seamfwdov80      k0 30: items entropy 5.810 (nulls [6.016, 6.01]), coverage 0.992 (nulls [0.9985, 0.9932]), continuity z +15.9 (nulls [11.17, 11.9]) passed; power 100%
+   control vword_e0 seamfwdov100     k0 38: items entropy 5.873 (nulls [6.002, 6.028]), coverage 0.999 (nulls [1.0, 0.9729]), continuity z +13.5 (nulls [11.15, 9.23]) passed; power 100%
+   control vword_e0 seamfwdpr60      k0 38: items entropy 5.718 (nulls [6.001, 6.011]), coverage 1.000 (nulls [1.0, 0.9748]), continuity z +13.7 (nulls [18.37, 17.01]) passed; power 100%
+   control vword_e0 seamfwdpr80      k0 36: items entropy 5.841 (nulls [6.016, 6.013]), coverage 0.988 (nulls [1.0, 0.9898]), continuity z +21.5 (nulls [10.31, 10.33]) passed; power 100%
+   control vword_e0 seamfwdpr100     k0 12: items entropy 5.793 (nulls [5.992, 6.019]), coverage 0.998 (nulls [1.0, 0.9955]), continuity z +19.9 (nulls [14.89, 12.44]) passed; power 100%
+   control vword_e0 seamnone         k0 17: items entropy 5.643 (nulls [5.903, 5.941]), coverage 0.991 (nulls [1.0, 0.9962]), continuity z +24.3 (nulls [18.13, 21.77]) passed; power 100%
+   control vword_e0 seamrevov60      k0 43: items entropy 5.649 (nulls [5.997, 5.997]), coverage 0.999 (nulls [0.9962, 0.9763]), continuity z +16.2 (nulls [12.76, 14.24]) passed; power 50%
+   control vword_e0 seamrevov80      k0 4: items entropy 5.722 (nulls [6.004, 5.991]), coverage 1.000 (nulls [1.0, 0.9692]), continuity z +19.5 (nulls [18.21, 11.63]) passed; power 100%
+   control vword_e0 seamrevov100     k0 45: items entropy 5.693 (nulls [5.984, 5.978]), coverage 1.000 (nulls [0.9921, 0.9771]), continuity z +23.4 (nulls [7.34, 15.09]) passed; power 75%
+   control vword_e0 seamrevpr60      k0 15: items entropy 5.816 (nulls [6.004, 6.0]), coverage 1.000 (nulls [0.985, 0.9658]), continuity z +17.0 (nulls [12.98, 10.69]) passed; power 100%
+   control vword_e0 seamrevpr80      k0 8: items entropy 5.705 (nulls [6.005, 5.987]), coverage 0.973 (nulls [1.0, 0.9786]), continuity z +34.2 (nulls [19.58, 23.19]) passed; power 100%
+   control vword_e0 seamrevpr100     k0 1: items entropy 5.737 (nulls [5.965, 5.931]), coverage 0.998 (nulls [1.0, 0.9752]), continuity z +16.9 (nulls [7.93, 9.65]) passed; power 100%

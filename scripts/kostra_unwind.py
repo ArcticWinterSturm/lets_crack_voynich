@@ -4,16 +4,20 @@ the wheel, without a key. Under a configuration that floor 1 left standing, does
 split into the pieces the device writes at the setting the schedule gives it) better than on a shuffled wheel, and
 do the unwound words run on into each other as the letters of one running text do?
 
-Unwind    kostra.Unwinder: every page at the setting that parses the most of its words, every line from the
-          page's setting, the seam undone. Coverage = share of the words parsed. The manuscript: about
-          MANUSCRIPT_PAGES pages of the form by stride (turn char with empty letters costs ~1 min per 1 000 words).
-Continuity  over the pairs of neighbouring parsed words of a line: the item(s) of the last written letter of the
+Unwind    kostra.Unwinder.unwind_aligned: every page unwound at every setting (every line from the page's setting,
+          the seam undone), the settings chosen without a key by aligning the item histograms of the pages (right
+          up to one common offset); choosing by the words parsed fails (a null wheel parses a plant as fully).
+          Coverage = share of the words parsed. The manuscript: about MANUSCRIPT_PAGES pages of the form by stride.
+Concentration  the entropy (bits) of the pooled items of the aligned pages: one substitution of a language under
+          the right configuration, a mixture on a wrong one.
+Continuity  (printed) over the pairs of neighbouring parsed words of a line: the item(s) of the last written letter of the
           first word and of the first written letter of the second (several candidate items share a unit weight);
           mutual information of the pair, as z against SHUFFLES shuffles of the parsed words inside every line (the
           plain letters run on across the word boundary, so the right unwinding has letter-pair information there;
           a shuffle inside the line removes it, and so does a wrong unwinding).
 Nulls     the same configuration on NULL_WHEELS shuffled wheels (lamac_sito.shuffled_wheel), unwound the same way.
-Verdict   stands out = coverage above every null's AND continuity z above every null's. A configuration that does
+Verdict   stands out = item entropy below every null's by ENTROPY_MARGIN (under reach at, the first version's
+          coverage and continuity failed the control: null wheels parse 91-100 % of a plant). A configuration that does
           not stand out is ruled out only where the control of its branch passed; else "weak".
 Control   per branch (turn x empty x seam; pf, rs asis, q strip): a plain text enciphered by the branch at a random
           k0 into the layout of the first CONTROL_PAGES pages of the form, unwound by the same procedure (page
@@ -54,6 +58,7 @@ import kostra_fingerprints as p1  # noqa: E402
 
 FAMILY = "kostra_p2"
 SHUFFLES = 20
+ENTROPY_MARGIN = 0.05
 NULL_WHEELS = 2
 CONTROL_PAGES = 20
 POWER_STEPS = 4
@@ -141,7 +146,7 @@ def run(args: argparse.Namespace) -> None:
             p1.save(args, state, False, started_at)
         c = record["controls"][branch.seam_name]
         print(
-            f"   control {key} {branch.seam_name:<16} k0 {c['k0']}: plant coverage {c['coverage']:.3f} (nulls {c['null_coverage']}), continuity z {c['z']:+.1f} (nulls {c['null_z']}) {'passed' if c['passed'] else 'FAILED'}; power {c['power']:.0%}",
+            f"   control {key} {branch.seam_name:<16} k0 {c['k0']}: items entropy {c['entropy']:.3f} (nulls {c['null_entropy']}), coverage {c['coverage']:.3f} (nulls {c['null_coverage']}), continuity z {c['z']:+.1f} (nulls {c['null_z']}) {'passed' if c['passed'] else 'FAILED'}; power {c['power']:.0%}",
             flush=True,
         )
     if args.check:
@@ -160,7 +165,7 @@ def run(args: argparse.Namespace) -> None:
         r = record["configs"][cell]
         controlled = record["controls"][sk.seam_name]["passed"]
         verdict = "stands out" if r["stands_out"] else ("ruled out" if controlled else "weak")
-        print(f"   {key} k {sk.step:>2} {name:<34} coverage {r['coverage']:.3f} (nulls {r['null_coverage']}), z {r['z']:+.1f} (nulls {r['null_z']}): {verdict}", flush=True)
+        print(f"   {key} k {sk.step:>2} {name:<34} entropy {r['entropy']:.3f} (nulls {r['null_entropy']}), coverage {r['coverage']:.3f}, z {r['z']:+.1f} (nulls {r['null_z']}): {verdict}", flush=True)
         write_status(args, len(todo), sum(len(b.get("configs", {})) for b in state["branches"].values()), run_started, done_here)
         p1.save(args, state, False, started_at)
         if lamac.stop_requested():
@@ -206,15 +211,30 @@ def judge(sk: kostra.Skeleton, pages: list[kostra.Page]) -> dict:
     return verdict(real, nulls)
 
 
-def measure(device: kostra.Device, sk: kostra.Skeleton, pages: list[kostra.Page], rng: random.Random) -> tuple[float, float]:
-    unwound = kostra.Unwinder(device, sk).unwind(pages)
-    return unwound.coverage, continuity(unwound.lines, rng)
+def measure(device: kostra.Device, sk: kostra.Skeleton, pages: list[kostra.Page], rng: random.Random) -> tuple[float, float, float]:
+    """Coverage, boundary continuity z and the entropy of the pooled items, the pages at their aligned settings."""
+    unwound = kostra.Unwinder(device, sk).unwind_aligned(pages)
+    return unwound.coverage, continuity(unwound.lines, rng), entropy(kostra.item_histogram(unwound.lines))
 
 
-def verdict(real: tuple[float, float], nulls: list[tuple[float, float]]) -> dict:
-    coverage, z = real
-    stands_out = all(coverage > c for c, _ in nulls) and all(z > zz for _, zz in nulls)
-    return {"coverage": round(coverage, 4), "z": round(z, 2), "null_coverage": [round(c, 4) for c, _ in nulls], "null_z": [round(zz, 2) for _, zz in nulls], "stands_out": stands_out}
+def entropy(histogram) -> float:
+    total = sum(histogram.values())
+    return -sum(c / total * math.log2(c / total) for c in histogram.values() if c) if total else math.inf
+
+
+def verdict(real: tuple[float, float, float], nulls: list[tuple[float, float, float]]) -> dict:
+    """Stands out: the pooled items of the aligned pages are more concentrated than on every null wheel by ENTROPY_MARGIN."""
+    coverage, z, h = real
+    stands_out = all(h < hh - ENTROPY_MARGIN for _, _, hh in nulls)
+    return {
+        "coverage": round(coverage, 4),
+        "z": round(z, 2),
+        "entropy": round(h, 3),
+        "null_coverage": [round(c, 4) for c, _, _ in nulls],
+        "null_z": [round(zz, 2) for _, zz, _ in nulls],
+        "null_entropy": [round(hh, 3) for _, _, hh in nulls],
+        "stands_out": stands_out,
+    }
 
 
 def continuity(lines: list[list], rng: random.Random) -> float:
@@ -300,8 +320,8 @@ def write_status(args: argparse.Namespace, total: int, done: int, run_started: f
 
 
 def write_jobs() -> None:
-    rows = [row.replace(p1.FAMILY, FAMILY) for row in p1.job_lines()]
-    check = f"{FAMILY}: --job {FAMILY}_check --ring 2 --cut 23 --family copy --out 4 --emit whole --group 2-4 --form B --check"
+    rows = [row.replace(p1.FAMILY, FAMILY) for row in p1.job_lines() if " --reach " in row]
+    check = f"{FAMILY}: --job {FAMILY}_check --ring 2 --cut 23 --family copy --out 4 --emit whole --reach nearest --group 2-4 --form B --check"
     JOBS.write_text(
         "# kostra_unwind.py (floor 2): the controls of one shard first, then the shards of floor 1 (each reads what floor 1 left standing; queue after floor 1)\n" + "\n".join([check, *rows]) + "\n"
     )

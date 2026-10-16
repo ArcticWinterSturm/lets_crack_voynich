@@ -19,7 +19,8 @@ Nulls     the same alphabet decoding the unwinding on NULL_WHEELS shuffled wheel
           MARGIN. Not standing out rules nothing out unless the branch's control passed.
 Control   per branch (turn x empty x seam; pf, rs asis, q strip): the language's held-out text in BASE, enciphered
           with the row key (letter at place k, copy drawn per letter) into CONTROL_PAGES pages of the form, decoded
-          the same way: it must stand out, and the letters right are printed.
+          the same way: it must stand out by MARGIN and read RIGHT of its letters right (a margin alone passes
+          by chance: silent letters let the reading take any letter).
 Input     what floor 2 left standing (stands out, or weak), from the floor 2 checkpoint of the same shard, pulled
           from the store; ring 2 devices only (the row is ring 2). --all: every configuration.
 Merges    kostra's alphabet, pf and rs on both sides, q on the manuscript; j -> i, u -> v on the plain side.
@@ -60,6 +61,7 @@ ROW = 17
 NULL_WHEELS = 2
 SCRAMBLES = 5
 MARGIN = 0.05
+RIGHT = 0.30
 CONTROL_PAGES = 12
 LANGS = ("latin", "ofr", "italianmed", "frm")
 DATA = Path(__file__).resolve().parent.parent / "data"
@@ -234,7 +236,7 @@ def control(branch: kostra.Skeleton, lang: str) -> dict:
         "k0": k0,
         "bits": round(value, 3),
         "null": round(floor, 3),
-        "passed": value < floor - MARGIN,
+        "passed": value < floor - MARGIN and right / max(1, len(decoded)) >= RIGHT,
         "right": round(right / max(1, len(decoded)), 3),
         "plain_bits": round(sum(bits[a, b] for a, b in zip([None, *letters], letters)) / max(1, len(letters)), 3),
     }

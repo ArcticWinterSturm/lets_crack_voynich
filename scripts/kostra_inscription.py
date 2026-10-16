@@ -389,8 +389,8 @@ def print_summary(state: dict) -> None:
 
 def write_jobs() -> None:
     rows = []
-    for ring, cut, family, out, emit in kostra.devices():
-        rows.append(f"{FAMILY}: --job {FAMILY}_k{ring}c{cut}{family}{out}{emit} --ring {ring} --cut {cut} --family {family} --out {out} --emit {emit}")
+    for variant in kostra.device_variants():
+        rows.append(p1.device_row(FAMILY, variant, "", ""))
     check = f"{FAMILY}: --job {FAMILY}_check --ring 2 --cut 23 --family copy --out 4 --emit whole --check"
     JOBS.write_text(
         "# kostra_inscription.py (floor 4): the control first, then one device per job (turns, empty, steps, starts, seams, folds, 300 readings x 2 targets inside)\n"

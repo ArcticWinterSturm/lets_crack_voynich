@@ -104,3 +104,283 @@ kostra_p4: --job kostra_p4_k4c34copy4proj_above --ring 4 --cut 34 --family copy 
 kostra_p4: --job kostra_p4_k4c34copy4proj_below --ring 4 --cut 34 --family copy --out 4 --emit proj_below
 kostra_p4: --job kostra_p4_k4c34signs2sign --ring 4 --cut 34 --family signs --out 2 --emit sign
 kostra_p4: --job kostra_p4_k4c34signs4sign --ring 4 --cut 34 --family signs --out 4 --emit sign
+kostra_p4: --job kostra_p4_k2c23copy3wholeo4 --ring 2 --cut 23 --family copy --out 3 --emit whole --read over4
+kostra_p4: --job kostra_p4_k2c23copy3first1o4 --ring 2 --cut 23 --family copy --out 3 --emit first1 --read over4
+kostra_p4: --job kostra_p4_k2c23copy3first2o4 --ring 2 --cut 23 --family copy --out 3 --emit first2 --read over4
+kostra_p4: --job kostra_p4_k2c23copy3first3o4 --ring 2 --cut 23 --family copy --out 3 --emit first3 --read over4
+kostra_p4: --job kostra_p4_k2c23copy3last1o4 --ring 2 --cut 23 --family copy --out 3 --emit last1 --read over4
+kostra_p4: --job kostra_p4_k2c23copy3last2o4 --ring 2 --cut 23 --family copy --out 3 --emit last2 --read over4
+kostra_p4: --job kostra_p4_k2c23copy3last3o4 --ring 2 --cut 23 --family copy --out 3 --emit last3 --read over4
+kostra_p4: --job kostra_p4_k2c23copy3half1o4 --ring 2 --cut 23 --family copy --out 3 --emit half1 --read over4
+kostra_p4: --job kostra_p4_k2c23copy3half2o4 --ring 2 --cut 23 --family copy --out 3 --emit half2 --read over4
+kostra_p4: --job kostra_p4_k2c23copy3signo4 --ring 2 --cut 23 --family copy --out 3 --emit sign --read over4
+kostra_p4: --job kostra_p4_k2c23copy3proj_aboveo4 --ring 2 --cut 23 --family copy --out 3 --emit proj_above --read over4
+kostra_p4: --job kostra_p4_k2c23copy3proj_belowo4 --ring 2 --cut 23 --family copy --out 3 --emit proj_below --read over4
+kostra_p4: --job kostra_p4_k2c34copy3wholeo4 --ring 2 --cut 34 --family copy --out 3 --emit whole --read over4
+kostra_p4: --job kostra_p4_k2c34copy3first1o4 --ring 2 --cut 34 --family copy --out 3 --emit first1 --read over4
+kostra_p4: --job kostra_p4_k2c34copy3first2o4 --ring 2 --cut 34 --family copy --out 3 --emit first2 --read over4
+kostra_p4: --job kostra_p4_k2c34copy3first3o4 --ring 2 --cut 34 --family copy --out 3 --emit first3 --read over4
+kostra_p4: --job kostra_p4_k2c34copy3last1o4 --ring 2 --cut 34 --family copy --out 3 --emit last1 --read over4
+kostra_p4: --job kostra_p4_k2c34copy3last2o4 --ring 2 --cut 34 --family copy --out 3 --emit last2 --read over4
+kostra_p4: --job kostra_p4_k2c34copy3last3o4 --ring 2 --cut 34 --family copy --out 3 --emit last3 --read over4
+kostra_p4: --job kostra_p4_k2c34copy3half1o4 --ring 2 --cut 34 --family copy --out 3 --emit half1 --read over4
+kostra_p4: --job kostra_p4_k2c34copy3half2o4 --ring 2 --cut 34 --family copy --out 3 --emit half2 --read over4
+kostra_p4: --job kostra_p4_k2c34copy3signo4 --ring 2 --cut 34 --family copy --out 3 --emit sign --read over4
+kostra_p4: --job kostra_p4_k2c34copy3proj_aboveo4 --ring 2 --cut 34 --family copy --out 3 --emit proj_above --read over4
+kostra_p4: --job kostra_p4_k2c34copy3proj_belowo4 --ring 2 --cut 34 --family copy --out 3 --emit proj_below --read over4
+kostra_p4: --job kostra_p4_k2c23copy3wholernearest --ring 2 --cut 23 --family copy --out 3 --emit whole --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3first1rnearest --ring 2 --cut 23 --family copy --out 3 --emit first1 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3first2rnearest --ring 2 --cut 23 --family copy --out 3 --emit first2 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3first3rnearest --ring 2 --cut 23 --family copy --out 3 --emit first3 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3last1rnearest --ring 2 --cut 23 --family copy --out 3 --emit last1 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3last2rnearest --ring 2 --cut 23 --family copy --out 3 --emit last2 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3last3rnearest --ring 2 --cut 23 --family copy --out 3 --emit last3 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3half1rnearest --ring 2 --cut 23 --family copy --out 3 --emit half1 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3half2rnearest --ring 2 --cut 23 --family copy --out 3 --emit half2 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3signrnearest --ring 2 --cut 23 --family copy --out 3 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3proj_abovernearest --ring 2 --cut 23 --family copy --out 3 --emit proj_above --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3proj_belowrnearest --ring 2 --cut 23 --family copy --out 3 --emit proj_below --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4wholernearest --ring 2 --cut 23 --family copy --out 4 --emit whole --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4first1rnearest --ring 2 --cut 23 --family copy --out 4 --emit first1 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4first2rnearest --ring 2 --cut 23 --family copy --out 4 --emit first2 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4first3rnearest --ring 2 --cut 23 --family copy --out 4 --emit first3 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4last1rnearest --ring 2 --cut 23 --family copy --out 4 --emit last1 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4last2rnearest --ring 2 --cut 23 --family copy --out 4 --emit last2 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4last3rnearest --ring 2 --cut 23 --family copy --out 4 --emit last3 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4half1rnearest --ring 2 --cut 23 --family copy --out 4 --emit half1 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4half2rnearest --ring 2 --cut 23 --family copy --out 4 --emit half2 --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4signrnearest --ring 2 --cut 23 --family copy --out 4 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4proj_abovernearest --ring 2 --cut 23 --family copy --out 4 --emit proj_above --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy4proj_belowrnearest --ring 2 --cut 23 --family copy --out 4 --emit proj_below --reach nearest
+kostra_p4: --job kostra_p4_k2c23signs2signrnearest --ring 2 --cut 23 --family signs --out 2 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k2c23signs4signrnearest --ring 2 --cut 23 --family signs --out 4 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3wholernearest --ring 2 --cut 34 --family copy --out 3 --emit whole --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3first1rnearest --ring 2 --cut 34 --family copy --out 3 --emit first1 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3first2rnearest --ring 2 --cut 34 --family copy --out 3 --emit first2 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3first3rnearest --ring 2 --cut 34 --family copy --out 3 --emit first3 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3last1rnearest --ring 2 --cut 34 --family copy --out 3 --emit last1 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3last2rnearest --ring 2 --cut 34 --family copy --out 3 --emit last2 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3last3rnearest --ring 2 --cut 34 --family copy --out 3 --emit last3 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3half1rnearest --ring 2 --cut 34 --family copy --out 3 --emit half1 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3half2rnearest --ring 2 --cut 34 --family copy --out 3 --emit half2 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3signrnearest --ring 2 --cut 34 --family copy --out 3 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3proj_abovernearest --ring 2 --cut 34 --family copy --out 3 --emit proj_above --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy3proj_belowrnearest --ring 2 --cut 34 --family copy --out 3 --emit proj_below --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4wholernearest --ring 2 --cut 34 --family copy --out 4 --emit whole --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4first1rnearest --ring 2 --cut 34 --family copy --out 4 --emit first1 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4first2rnearest --ring 2 --cut 34 --family copy --out 4 --emit first2 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4first3rnearest --ring 2 --cut 34 --family copy --out 4 --emit first3 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4last1rnearest --ring 2 --cut 34 --family copy --out 4 --emit last1 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4last2rnearest --ring 2 --cut 34 --family copy --out 4 --emit last2 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4last3rnearest --ring 2 --cut 34 --family copy --out 4 --emit last3 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4half1rnearest --ring 2 --cut 34 --family copy --out 4 --emit half1 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4half2rnearest --ring 2 --cut 34 --family copy --out 4 --emit half2 --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4signrnearest --ring 2 --cut 34 --family copy --out 4 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4proj_abovernearest --ring 2 --cut 34 --family copy --out 4 --emit proj_above --reach nearest
+kostra_p4: --job kostra_p4_k2c34copy4proj_belowrnearest --ring 2 --cut 34 --family copy --out 4 --emit proj_below --reach nearest
+kostra_p4: --job kostra_p4_k2c34signs2signrnearest --ring 2 --cut 34 --family signs --out 2 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k2c34signs4signrnearest --ring 2 --cut 34 --family signs --out 4 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3wholernearest --ring 4 --cut 23 --family copy --out 3 --emit whole --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3first1rnearest --ring 4 --cut 23 --family copy --out 3 --emit first1 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3first2rnearest --ring 4 --cut 23 --family copy --out 3 --emit first2 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3first3rnearest --ring 4 --cut 23 --family copy --out 3 --emit first3 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3last1rnearest --ring 4 --cut 23 --family copy --out 3 --emit last1 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3last2rnearest --ring 4 --cut 23 --family copy --out 3 --emit last2 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3last3rnearest --ring 4 --cut 23 --family copy --out 3 --emit last3 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3half1rnearest --ring 4 --cut 23 --family copy --out 3 --emit half1 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3half2rnearest --ring 4 --cut 23 --family copy --out 3 --emit half2 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3signrnearest --ring 4 --cut 23 --family copy --out 3 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3proj_abovernearest --ring 4 --cut 23 --family copy --out 3 --emit proj_above --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy3proj_belowrnearest --ring 4 --cut 23 --family copy --out 3 --emit proj_below --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4wholernearest --ring 4 --cut 23 --family copy --out 4 --emit whole --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4first1rnearest --ring 4 --cut 23 --family copy --out 4 --emit first1 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4first2rnearest --ring 4 --cut 23 --family copy --out 4 --emit first2 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4first3rnearest --ring 4 --cut 23 --family copy --out 4 --emit first3 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4last1rnearest --ring 4 --cut 23 --family copy --out 4 --emit last1 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4last2rnearest --ring 4 --cut 23 --family copy --out 4 --emit last2 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4last3rnearest --ring 4 --cut 23 --family copy --out 4 --emit last3 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4half1rnearest --ring 4 --cut 23 --family copy --out 4 --emit half1 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4half2rnearest --ring 4 --cut 23 --family copy --out 4 --emit half2 --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4signrnearest --ring 4 --cut 23 --family copy --out 4 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4proj_abovernearest --ring 4 --cut 23 --family copy --out 4 --emit proj_above --reach nearest
+kostra_p4: --job kostra_p4_k4c23copy4proj_belowrnearest --ring 4 --cut 23 --family copy --out 4 --emit proj_below --reach nearest
+kostra_p4: --job kostra_p4_k4c23signs2signrnearest --ring 4 --cut 23 --family signs --out 2 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k4c23signs4signrnearest --ring 4 --cut 23 --family signs --out 4 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3wholernearest --ring 4 --cut 34 --family copy --out 3 --emit whole --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3first1rnearest --ring 4 --cut 34 --family copy --out 3 --emit first1 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3first2rnearest --ring 4 --cut 34 --family copy --out 3 --emit first2 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3first3rnearest --ring 4 --cut 34 --family copy --out 3 --emit first3 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3last1rnearest --ring 4 --cut 34 --family copy --out 3 --emit last1 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3last2rnearest --ring 4 --cut 34 --family copy --out 3 --emit last2 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3last3rnearest --ring 4 --cut 34 --family copy --out 3 --emit last3 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3half1rnearest --ring 4 --cut 34 --family copy --out 3 --emit half1 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3half2rnearest --ring 4 --cut 34 --family copy --out 3 --emit half2 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3signrnearest --ring 4 --cut 34 --family copy --out 3 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3proj_abovernearest --ring 4 --cut 34 --family copy --out 3 --emit proj_above --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy3proj_belowrnearest --ring 4 --cut 34 --family copy --out 3 --emit proj_below --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4wholernearest --ring 4 --cut 34 --family copy --out 4 --emit whole --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4first1rnearest --ring 4 --cut 34 --family copy --out 4 --emit first1 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4first2rnearest --ring 4 --cut 34 --family copy --out 4 --emit first2 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4first3rnearest --ring 4 --cut 34 --family copy --out 4 --emit first3 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4last1rnearest --ring 4 --cut 34 --family copy --out 4 --emit last1 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4last2rnearest --ring 4 --cut 34 --family copy --out 4 --emit last2 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4last3rnearest --ring 4 --cut 34 --family copy --out 4 --emit last3 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4half1rnearest --ring 4 --cut 34 --family copy --out 4 --emit half1 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4half2rnearest --ring 4 --cut 34 --family copy --out 4 --emit half2 --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4signrnearest --ring 4 --cut 34 --family copy --out 4 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4proj_abovernearest --ring 4 --cut 34 --family copy --out 4 --emit proj_above --reach nearest
+kostra_p4: --job kostra_p4_k4c34copy4proj_belowrnearest --ring 4 --cut 34 --family copy --out 4 --emit proj_below --reach nearest
+kostra_p4: --job kostra_p4_k4c34signs2signrnearest --ring 4 --cut 34 --family signs --out 2 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k4c34signs4signrnearest --ring 4 --cut 34 --family signs --out 4 --emit sign --reach nearest
+kostra_p4: --job kostra_p4_k2c23copy3wholernearesto4 --ring 2 --cut 23 --family copy --out 3 --emit whole --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3first1rnearesto4 --ring 2 --cut 23 --family copy --out 3 --emit first1 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3first2rnearesto4 --ring 2 --cut 23 --family copy --out 3 --emit first2 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3first3rnearesto4 --ring 2 --cut 23 --family copy --out 3 --emit first3 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3last1rnearesto4 --ring 2 --cut 23 --family copy --out 3 --emit last1 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3last2rnearesto4 --ring 2 --cut 23 --family copy --out 3 --emit last2 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3last3rnearesto4 --ring 2 --cut 23 --family copy --out 3 --emit last3 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3half1rnearesto4 --ring 2 --cut 23 --family copy --out 3 --emit half1 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3half2rnearesto4 --ring 2 --cut 23 --family copy --out 3 --emit half2 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3signrnearesto4 --ring 2 --cut 23 --family copy --out 3 --emit sign --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3proj_abovernearesto4 --ring 2 --cut 23 --family copy --out 3 --emit proj_above --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3proj_belowrnearesto4 --ring 2 --cut 23 --family copy --out 3 --emit proj_below --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3wholernearesto4 --ring 2 --cut 34 --family copy --out 3 --emit whole --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3first1rnearesto4 --ring 2 --cut 34 --family copy --out 3 --emit first1 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3first2rnearesto4 --ring 2 --cut 34 --family copy --out 3 --emit first2 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3first3rnearesto4 --ring 2 --cut 34 --family copy --out 3 --emit first3 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3last1rnearesto4 --ring 2 --cut 34 --family copy --out 3 --emit last1 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3last2rnearesto4 --ring 2 --cut 34 --family copy --out 3 --emit last2 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3last3rnearesto4 --ring 2 --cut 34 --family copy --out 3 --emit last3 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3half1rnearesto4 --ring 2 --cut 34 --family copy --out 3 --emit half1 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3half2rnearesto4 --ring 2 --cut 34 --family copy --out 3 --emit half2 --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3signrnearesto4 --ring 2 --cut 34 --family copy --out 3 --emit sign --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3proj_abovernearesto4 --ring 2 --cut 34 --family copy --out 3 --emit proj_above --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c34copy3proj_belowrnearesto4 --ring 2 --cut 34 --family copy --out 3 --emit proj_below --reach nearest --read over4
+kostra_p4: --job kostra_p4_k2c23copy3wholernext --ring 2 --cut 23 --family copy --out 3 --emit whole --reach next
+kostra_p4: --job kostra_p4_k2c23copy3first1rnext --ring 2 --cut 23 --family copy --out 3 --emit first1 --reach next
+kostra_p4: --job kostra_p4_k2c23copy3first2rnext --ring 2 --cut 23 --family copy --out 3 --emit first2 --reach next
+kostra_p4: --job kostra_p4_k2c23copy3first3rnext --ring 2 --cut 23 --family copy --out 3 --emit first3 --reach next
+kostra_p4: --job kostra_p4_k2c23copy3last1rnext --ring 2 --cut 23 --family copy --out 3 --emit last1 --reach next
+kostra_p4: --job kostra_p4_k2c23copy3last2rnext --ring 2 --cut 23 --family copy --out 3 --emit last2 --reach next
+kostra_p4: --job kostra_p4_k2c23copy3last3rnext --ring 2 --cut 23 --family copy --out 3 --emit last3 --reach next
+kostra_p4: --job kostra_p4_k2c23copy3half1rnext --ring 2 --cut 23 --family copy --out 3 --emit half1 --reach next
+kostra_p4: --job kostra_p4_k2c23copy3half2rnext --ring 2 --cut 23 --family copy --out 3 --emit half2 --reach next
+kostra_p4: --job kostra_p4_k2c23copy3signrnext --ring 2 --cut 23 --family copy --out 3 --emit sign --reach next
+kostra_p4: --job kostra_p4_k2c23copy3proj_abovernext --ring 2 --cut 23 --family copy --out 3 --emit proj_above --reach next
+kostra_p4: --job kostra_p4_k2c23copy3proj_belowrnext --ring 2 --cut 23 --family copy --out 3 --emit proj_below --reach next
+kostra_p4: --job kostra_p4_k2c23copy4wholernext --ring 2 --cut 23 --family copy --out 4 --emit whole --reach next
+kostra_p4: --job kostra_p4_k2c23copy4first1rnext --ring 2 --cut 23 --family copy --out 4 --emit first1 --reach next
+kostra_p4: --job kostra_p4_k2c23copy4first2rnext --ring 2 --cut 23 --family copy --out 4 --emit first2 --reach next
+kostra_p4: --job kostra_p4_k2c23copy4first3rnext --ring 2 --cut 23 --family copy --out 4 --emit first3 --reach next
+kostra_p4: --job kostra_p4_k2c23copy4last1rnext --ring 2 --cut 23 --family copy --out 4 --emit last1 --reach next
+kostra_p4: --job kostra_p4_k2c23copy4last2rnext --ring 2 --cut 23 --family copy --out 4 --emit last2 --reach next
+kostra_p4: --job kostra_p4_k2c23copy4last3rnext --ring 2 --cut 23 --family copy --out 4 --emit last3 --reach next
+kostra_p4: --job kostra_p4_k2c23copy4half1rnext --ring 2 --cut 23 --family copy --out 4 --emit half1 --reach next
+kostra_p4: --job kostra_p4_k2c23copy4half2rnext --ring 2 --cut 23 --family copy --out 4 --emit half2 --reach next
+kostra_p4: --job kostra_p4_k2c23copy4signrnext --ring 2 --cut 23 --family copy --out 4 --emit sign --reach next
+kostra_p4: --job kostra_p4_k2c23copy4proj_abovernext --ring 2 --cut 23 --family copy --out 4 --emit proj_above --reach next
+kostra_p4: --job kostra_p4_k2c23copy4proj_belowrnext --ring 2 --cut 23 --family copy --out 4 --emit proj_below --reach next
+kostra_p4: --job kostra_p4_k2c23signs2signrnext --ring 2 --cut 23 --family signs --out 2 --emit sign --reach next
+kostra_p4: --job kostra_p4_k2c23signs4signrnext --ring 2 --cut 23 --family signs --out 4 --emit sign --reach next
+kostra_p4: --job kostra_p4_k2c34copy3wholernext --ring 2 --cut 34 --family copy --out 3 --emit whole --reach next
+kostra_p4: --job kostra_p4_k2c34copy3first1rnext --ring 2 --cut 34 --family copy --out 3 --emit first1 --reach next
+kostra_p4: --job kostra_p4_k2c34copy3first2rnext --ring 2 --cut 34 --family copy --out 3 --emit first2 --reach next
+kostra_p4: --job kostra_p4_k2c34copy3first3rnext --ring 2 --cut 34 --family copy --out 3 --emit first3 --reach next
+kostra_p4: --job kostra_p4_k2c34copy3last1rnext --ring 2 --cut 34 --family copy --out 3 --emit last1 --reach next
+kostra_p4: --job kostra_p4_k2c34copy3last2rnext --ring 2 --cut 34 --family copy --out 3 --emit last2 --reach next
+kostra_p4: --job kostra_p4_k2c34copy3last3rnext --ring 2 --cut 34 --family copy --out 3 --emit last3 --reach next
+kostra_p4: --job kostra_p4_k2c34copy3half1rnext --ring 2 --cut 34 --family copy --out 3 --emit half1 --reach next
+kostra_p4: --job kostra_p4_k2c34copy3half2rnext --ring 2 --cut 34 --family copy --out 3 --emit half2 --reach next
+kostra_p4: --job kostra_p4_k2c34copy3signrnext --ring 2 --cut 34 --family copy --out 3 --emit sign --reach next
+kostra_p4: --job kostra_p4_k2c34copy3proj_abovernext --ring 2 --cut 34 --family copy --out 3 --emit proj_above --reach next
+kostra_p4: --job kostra_p4_k2c34copy3proj_belowrnext --ring 2 --cut 34 --family copy --out 3 --emit proj_below --reach next
+kostra_p4: --job kostra_p4_k2c34copy4wholernext --ring 2 --cut 34 --family copy --out 4 --emit whole --reach next
+kostra_p4: --job kostra_p4_k2c34copy4first1rnext --ring 2 --cut 34 --family copy --out 4 --emit first1 --reach next
+kostra_p4: --job kostra_p4_k2c34copy4first2rnext --ring 2 --cut 34 --family copy --out 4 --emit first2 --reach next
+kostra_p4: --job kostra_p4_k2c34copy4first3rnext --ring 2 --cut 34 --family copy --out 4 --emit first3 --reach next
+kostra_p4: --job kostra_p4_k2c34copy4last1rnext --ring 2 --cut 34 --family copy --out 4 --emit last1 --reach next
+kostra_p4: --job kostra_p4_k2c34copy4last2rnext --ring 2 --cut 34 --family copy --out 4 --emit last2 --reach next
+kostra_p4: --job kostra_p4_k2c34copy4last3rnext --ring 2 --cut 34 --family copy --out 4 --emit last3 --reach next
+kostra_p4: --job kostra_p4_k2c34copy4half1rnext --ring 2 --cut 34 --family copy --out 4 --emit half1 --reach next
+kostra_p4: --job kostra_p4_k2c34copy4half2rnext --ring 2 --cut 34 --family copy --out 4 --emit half2 --reach next
+kostra_p4: --job kostra_p4_k2c34copy4signrnext --ring 2 --cut 34 --family copy --out 4 --emit sign --reach next
+kostra_p4: --job kostra_p4_k2c34copy4proj_abovernext --ring 2 --cut 34 --family copy --out 4 --emit proj_above --reach next
+kostra_p4: --job kostra_p4_k2c34copy4proj_belowrnext --ring 2 --cut 34 --family copy --out 4 --emit proj_below --reach next
+kostra_p4: --job kostra_p4_k2c34signs2signrnext --ring 2 --cut 34 --family signs --out 2 --emit sign --reach next
+kostra_p4: --job kostra_p4_k2c34signs4signrnext --ring 2 --cut 34 --family signs --out 4 --emit sign --reach next
+kostra_p4: --job kostra_p4_k4c23copy3wholernext --ring 4 --cut 23 --family copy --out 3 --emit whole --reach next
+kostra_p4: --job kostra_p4_k4c23copy3first1rnext --ring 4 --cut 23 --family copy --out 3 --emit first1 --reach next
+kostra_p4: --job kostra_p4_k4c23copy3first2rnext --ring 4 --cut 23 --family copy --out 3 --emit first2 --reach next
+kostra_p4: --job kostra_p4_k4c23copy3first3rnext --ring 4 --cut 23 --family copy --out 3 --emit first3 --reach next
+kostra_p4: --job kostra_p4_k4c23copy3last1rnext --ring 4 --cut 23 --family copy --out 3 --emit last1 --reach next
+kostra_p4: --job kostra_p4_k4c23copy3last2rnext --ring 4 --cut 23 --family copy --out 3 --emit last2 --reach next
+kostra_p4: --job kostra_p4_k4c23copy3last3rnext --ring 4 --cut 23 --family copy --out 3 --emit last3 --reach next
+kostra_p4: --job kostra_p4_k4c23copy3half1rnext --ring 4 --cut 23 --family copy --out 3 --emit half1 --reach next
+kostra_p4: --job kostra_p4_k4c23copy3half2rnext --ring 4 --cut 23 --family copy --out 3 --emit half2 --reach next
+kostra_p4: --job kostra_p4_k4c23copy3signrnext --ring 4 --cut 23 --family copy --out 3 --emit sign --reach next
+kostra_p4: --job kostra_p4_k4c23copy3proj_abovernext --ring 4 --cut 23 --family copy --out 3 --emit proj_above --reach next
+kostra_p4: --job kostra_p4_k4c23copy3proj_belowrnext --ring 4 --cut 23 --family copy --out 3 --emit proj_below --reach next
+kostra_p4: --job kostra_p4_k4c23copy4wholernext --ring 4 --cut 23 --family copy --out 4 --emit whole --reach next
+kostra_p4: --job kostra_p4_k4c23copy4first1rnext --ring 4 --cut 23 --family copy --out 4 --emit first1 --reach next
+kostra_p4: --job kostra_p4_k4c23copy4first2rnext --ring 4 --cut 23 --family copy --out 4 --emit first2 --reach next
+kostra_p4: --job kostra_p4_k4c23copy4first3rnext --ring 4 --cut 23 --family copy --out 4 --emit first3 --reach next
+kostra_p4: --job kostra_p4_k4c23copy4last1rnext --ring 4 --cut 23 --family copy --out 4 --emit last1 --reach next
+kostra_p4: --job kostra_p4_k4c23copy4last2rnext --ring 4 --cut 23 --family copy --out 4 --emit last2 --reach next
+kostra_p4: --job kostra_p4_k4c23copy4last3rnext --ring 4 --cut 23 --family copy --out 4 --emit last3 --reach next
+kostra_p4: --job kostra_p4_k4c23copy4half1rnext --ring 4 --cut 23 --family copy --out 4 --emit half1 --reach next
+kostra_p4: --job kostra_p4_k4c23copy4half2rnext --ring 4 --cut 23 --family copy --out 4 --emit half2 --reach next
+kostra_p4: --job kostra_p4_k4c23copy4signrnext --ring 4 --cut 23 --family copy --out 4 --emit sign --reach next
+kostra_p4: --job kostra_p4_k4c23copy4proj_abovernext --ring 4 --cut 23 --family copy --out 4 --emit proj_above --reach next
+kostra_p4: --job kostra_p4_k4c23copy4proj_belowrnext --ring 4 --cut 23 --family copy --out 4 --emit proj_below --reach next
+kostra_p4: --job kostra_p4_k4c23signs2signrnext --ring 4 --cut 23 --family signs --out 2 --emit sign --reach next
+kostra_p4: --job kostra_p4_k4c23signs4signrnext --ring 4 --cut 23 --family signs --out 4 --emit sign --reach next
+kostra_p4: --job kostra_p4_k4c34copy3wholernext --ring 4 --cut 34 --family copy --out 3 --emit whole --reach next
+kostra_p4: --job kostra_p4_k4c34copy3first1rnext --ring 4 --cut 34 --family copy --out 3 --emit first1 --reach next
+kostra_p4: --job kostra_p4_k4c34copy3first2rnext --ring 4 --cut 34 --family copy --out 3 --emit first2 --reach next
+kostra_p4: --job kostra_p4_k4c34copy3first3rnext --ring 4 --cut 34 --family copy --out 3 --emit first3 --reach next
+kostra_p4: --job kostra_p4_k4c34copy3last1rnext --ring 4 --cut 34 --family copy --out 3 --emit last1 --reach next
+kostra_p4: --job kostra_p4_k4c34copy3last2rnext --ring 4 --cut 34 --family copy --out 3 --emit last2 --reach next
+kostra_p4: --job kostra_p4_k4c34copy3last3rnext --ring 4 --cut 34 --family copy --out 3 --emit last3 --reach next
+kostra_p4: --job kostra_p4_k4c34copy3half1rnext --ring 4 --cut 34 --family copy --out 3 --emit half1 --reach next
+kostra_p4: --job kostra_p4_k4c34copy3half2rnext --ring 4 --cut 34 --family copy --out 3 --emit half2 --reach next
+kostra_p4: --job kostra_p4_k4c34copy3signrnext --ring 4 --cut 34 --family copy --out 3 --emit sign --reach next
+kostra_p4: --job kostra_p4_k4c34copy3proj_abovernext --ring 4 --cut 34 --family copy --out 3 --emit proj_above --reach next
+kostra_p4: --job kostra_p4_k4c34copy3proj_belowrnext --ring 4 --cut 34 --family copy --out 3 --emit proj_below --reach next
+kostra_p4: --job kostra_p4_k4c34copy4wholernext --ring 4 --cut 34 --family copy --out 4 --emit whole --reach next
+kostra_p4: --job kostra_p4_k4c34copy4first1rnext --ring 4 --cut 34 --family copy --out 4 --emit first1 --reach next
+kostra_p4: --job kostra_p4_k4c34copy4first2rnext --ring 4 --cut 34 --family copy --out 4 --emit first2 --reach next
+kostra_p4: --job kostra_p4_k4c34copy4first3rnext --ring 4 --cut 34 --family copy --out 4 --emit first3 --reach next
+kostra_p4: --job kostra_p4_k4c34copy4last1rnext --ring 4 --cut 34 --family copy --out 4 --emit last1 --reach next
+kostra_p4: --job kostra_p4_k4c34copy4last2rnext --ring 4 --cut 34 --family copy --out 4 --emit last2 --reach next
+kostra_p4: --job kostra_p4_k4c34copy4last3rnext --ring 4 --cut 34 --family copy --out 4 --emit last3 --reach next
+kostra_p4: --job kostra_p4_k4c34copy4half1rnext --ring 4 --cut 34 --family copy --out 4 --emit half1 --reach next
+kostra_p4: --job kostra_p4_k4c34copy4half2rnext --ring 4 --cut 34 --family copy --out 4 --emit half2 --reach next
+kostra_p4: --job kostra_p4_k4c34copy4signrnext --ring 4 --cut 34 --family copy --out 4 --emit sign --reach next
+kostra_p4: --job kostra_p4_k4c34copy4proj_abovernext --ring 4 --cut 34 --family copy --out 4 --emit proj_above --reach next
+kostra_p4: --job kostra_p4_k4c34copy4proj_belowrnext --ring 4 --cut 34 --family copy --out 4 --emit proj_below --reach next
+kostra_p4: --job kostra_p4_k4c34signs2signrnext --ring 4 --cut 34 --family signs --out 2 --emit sign --reach next
+kostra_p4: --job kostra_p4_k4c34signs4signrnext --ring 4 --cut 34 --family signs --out 4 --emit sign --reach next
+kostra_p4: --job kostra_p4_k2c23copy3wholernexto4 --ring 2 --cut 23 --family copy --out 3 --emit whole --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3first1rnexto4 --ring 2 --cut 23 --family copy --out 3 --emit first1 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3first2rnexto4 --ring 2 --cut 23 --family copy --out 3 --emit first2 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3first3rnexto4 --ring 2 --cut 23 --family copy --out 3 --emit first3 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3last1rnexto4 --ring 2 --cut 23 --family copy --out 3 --emit last1 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3last2rnexto4 --ring 2 --cut 23 --family copy --out 3 --emit last2 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3last3rnexto4 --ring 2 --cut 23 --family copy --out 3 --emit last3 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3half1rnexto4 --ring 2 --cut 23 --family copy --out 3 --emit half1 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3half2rnexto4 --ring 2 --cut 23 --family copy --out 3 --emit half2 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3signrnexto4 --ring 2 --cut 23 --family copy --out 3 --emit sign --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3proj_abovernexto4 --ring 2 --cut 23 --family copy --out 3 --emit proj_above --reach next --read over4
+kostra_p4: --job kostra_p4_k2c23copy3proj_belowrnexto4 --ring 2 --cut 23 --family copy --out 3 --emit proj_below --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3wholernexto4 --ring 2 --cut 34 --family copy --out 3 --emit whole --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3first1rnexto4 --ring 2 --cut 34 --family copy --out 3 --emit first1 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3first2rnexto4 --ring 2 --cut 34 --family copy --out 3 --emit first2 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3first3rnexto4 --ring 2 --cut 34 --family copy --out 3 --emit first3 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3last1rnexto4 --ring 2 --cut 34 --family copy --out 3 --emit last1 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3last2rnexto4 --ring 2 --cut 34 --family copy --out 3 --emit last2 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3last3rnexto4 --ring 2 --cut 34 --family copy --out 3 --emit last3 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3half1rnexto4 --ring 2 --cut 34 --family copy --out 3 --emit half1 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3half2rnexto4 --ring 2 --cut 34 --family copy --out 3 --emit half2 --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3signrnexto4 --ring 2 --cut 34 --family copy --out 3 --emit sign --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3proj_abovernexto4 --ring 2 --cut 34 --family copy --out 3 --emit proj_above --reach next --read over4
+kostra_p4: --job kostra_p4_k2c34copy3proj_belowrnexto4 --ring 2 --cut 34 --family copy --out 3 --emit proj_below --reach next --read over4
