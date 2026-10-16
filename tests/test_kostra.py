@@ -88,9 +88,32 @@ def test_reading_over_ring_4_differs_only_from_ring_2_to_ring_3():
     assert all(v[3] == 3 and v[0] == 2 for v in kostra.device_variants() if v[6] == "over4")
 
 
-@pytest.mark.parametrize("sk", [kostra.Skeleton(2, "23", "copy", 3, "whole", "char", 5, "fwd", "prepend", 0.8, False, "2-4", reach="next", read="over4"), kostra.Skeleton(4, "34", "copy", 3, "whole", "vword", 4, "rev", "overwrite", 1.0, False, "3", reach="nearest")], ids=lambda sk: sk.name)
+@pytest.mark.parametrize(
+    "sk",
+    [
+        kostra.Skeleton(2, "23", "copy", 3, "whole", "char", 5, "fwd", "prepend", 0.8, False, "2-4", reach="next", read="over4"),
+        kostra.Skeleton(4, "34", "copy", 3, "whole", "vword", 4, "rev", "overwrite", 1.0, False, "3", reach="nearest"),
+    ],
+    ids=lambda sk: sk.name,
+)
 def test_plants_unwind_with_reach_and_read(sk):
     assert kostra.check(sk, n_pages=2)["passed"]
+
+
+def test_page_settings_align_without_a_key_up_to_one_offset():
+    from collections import Counter
+
+    sk = kostra.Skeleton(2, "23", "copy", 4, "whole", "vword", 7, reach="nearest")
+    rng = random.Random(5)
+    device = kostra.Device(sk)
+    layout = kostra.shape(kostra.manuscript("B", "strip", "asis", "asis")[:10])
+    letters = kostra.plain_letters(kostra.plain_language(), 20000, rng)
+    key = kostra.random_key(device, letters, rng)
+    settings = [rng.randrange(device.n_settings) for _ in layout]
+    pages, _ = kostra.encipher(device, sk, key, letters, layout, settings, rng)
+    found = kostra.Unwinder(device, sk).unwind_aligned(pages).settings
+    offsets = Counter((a - b) % device.n_settings for a, b in zip(found, settings))
+    assert offsets.most_common(1)[0][1] >= 8
 
 
 def test_a_device_with_fewer_items_than_letters_is_impossible_not_an_error():

@@ -67,11 +67,13 @@ PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra.py --every 25
 from __future__ import annotations
 
 import sys
+import math
 import random
 import argparse
 import itertools
 from pathlib import Path
 from functools import lru_cache
+from collections import Counter
 from dataclasses import field
 from dataclasses import dataclass
 
@@ -103,6 +105,7 @@ RS = {"asis": {}, "r": {"s": "r"}, "s": {"r": "s"}, "merge": {"s": "r"}}
 SENT_PF = ("asis", "merge")
 SENT_RS = ("asis", "merge")
 STACK = "careful"
+ALIGN_ROUNDS = 4
 PLAIN_LANG = "ofr"
 
 Word = tuple[str, ...]
@@ -217,7 +220,26 @@ def add_arguments(p: argparse.ArgumentParser) -> None:
 
 
 def from_args(args: argparse.Namespace, step: int = 0) -> Skeleton:
-    return Skeleton(args.ring, args.cut, args.family, args.out, args.emit, args.turn, step, args.seam, args.seam_mode, args.seam_prob, args.empty, args.group, args.pf, args.rs, args.q, args.form, args.reach, args.read)
+    return Skeleton(
+        args.ring,
+        args.cut,
+        args.family,
+        args.out,
+        args.emit,
+        args.turn,
+        step,
+        args.seam,
+        args.seam_mode,
+        args.seam_prob,
+        args.empty,
+        args.group,
+        args.pf,
+        args.rs,
+        args.q,
+        args.form,
+        args.reach,
+        args.read,
+    )
 
 
 def devices() -> list[tuple[int, str, str, int, str]]:
@@ -297,7 +319,6 @@ class Device:
             return None
         text = emitted(w, sk.out, j, sk.emit, lambda r: self.rotation(r, setting))
         return folded(fp.piece_glyphs(text), self.fold) if text else None
-
 
     def locate(self, ring: int, angle: float) -> int | None:
         """The item of the ring at the angle (in the ring's own frame); in a gap as reach says: nothing, the nearest
@@ -435,6 +456,7 @@ def apply_seam(line: Line, sk: Skeleton, tables: SeamTables, rng: random.Random)
 class Page:
     name: str
     paragraphs: list[list[Line]]
+    hand: str = ""
 
     @property
     def lines(self) -> list[Line]:
@@ -452,7 +474,7 @@ def raw_pages(form: str) -> tuple[Page, ...]:
         if not lines:
             continue
         name = paragraph[0][0].page
-        pages.setdefault(name, Page(name, [])).paragraphs.append(lines)
+        pages.setdefault(name, Page(name, [], paragraph[0][0].hand)).paragraphs.append(lines)
     return tuple(pages.values())
 
 
@@ -468,7 +490,7 @@ def manuscript(form: str, q: str, pf: str, rs: str) -> list[Page]:
             if lines:
                 paragraphs.append(lines)
         if paragraphs:
-            out.append(Page(page.name, paragraphs))
+            out.append(Page(page.name, paragraphs, page.hand))
     return out
 
 
@@ -705,6 +727,36 @@ class Unwinder:
             parsed += score
         return Unwound(settings, lines, words, parsed)
 
+    def unwind_aligned(self, pages: list[Page], rounds: int = ALIGN_ROUNDS) -> Unwound:
+        """
+        The page settings without a key: at a wrong setting the unwound items of a page are (nearly) the true ones
+        shifted round the ring, so every page takes the setting whose item histogram is the likeliest under the
+        pooled histogram of the other pages (rounds of it, from setting 0), as a Vigenere text is aligned. The
+        settings come out right up to one offset common to all pages, which only renames the items.
+        """
+        n = self.device.n_settings
+        per_setting = [[self.unwind([page], [s]) for s in range(n)] for page in pages]
+        histograms = [[item_histogram(u.lines) for u in row] for row in per_setting]
+        chosen = [0] * len(pages)
+        for _ in range(rounds):
+            for p in range(len(pages)):
+                pool: Counter = Counter()
+                for q, s in enumerate(chosen):
+                    if q != p:
+                        pool.update(histograms[q][s])
+                total = sum(pool.values()) + 0.5 * self.device.n_items
+                chosen[p] = max(range(n), key=lambda s: likelihood(histograms[p][s], pool, total))
+        self.aligned = (chosen, per_setting)
+        return self.aligned_at(0)
+
+    def aligned_at(self, offset: int, pages: list[int] | None = None) -> Unwound:
+        """The aligned pages (all, or the given indices) with every setting moved by one common offset (after unwind_aligned)."""
+        chosen, per_setting = self.aligned
+        n = self.device.n_settings
+        indices = range(len(chosen)) if pages is None else pages
+        picked = [per_setting[p][(chosen[p] + offset) % n] for p in indices]
+        return Unwound([(chosen[p] + offset) % n for p in indices], [line for u in picked for line in u.lines], sum(u.words for u in picked), sum(u.parsed for u in picked))
+
     def unwind_line(self, line: Line, start: int) -> list[Parse | None]:
         """
         The most words of the line parsed: a dynamic programme over the setting before every word; a word not
@@ -754,6 +806,23 @@ class Unwinder:
         if self.sk.turn == "vword":
             return (s + self.sk.step) % self.device.n_settings
         return s
+
+
+def item_histogram(lines: list[list[Parse | None]]) -> Counter:
+    """Items of the written letters of the parsed words, a letter with several candidate items split evenly."""
+    out: Counter = Counter()
+    for line in lines:
+        for parse in line:
+            for cands in parse or ():
+                for item in cands or ():
+                    out[item] += 1 / len(cands)
+    return out
+
+
+def likelihood(histogram: Counter, pool: Counter, total: float) -> float:
+    """Mean log likelihood of a histogram under the pooled one (add one half)."""
+    n = sum(histogram.values())
+    return sum(c * math.log((pool[x] + 0.5) / total) for x, c in histogram.items()) / n if n else -math.inf
 
 
 def check(sk: Skeleton, n_pages: int = 6, seed: int = 1) -> dict:

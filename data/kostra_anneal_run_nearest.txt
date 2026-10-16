@@ -1,0 +1,15 @@
+   anneal backend: native (aarch64, lib 2f1a9c435ba3)
+== floor 5, annealing: device k2c23copy4wholernearest, group 2-4, form B, language latin, 200000 moves x 2 chains
+   control vword_e0 seamfwdov60      k0 21: 3.83 bits (nulls [3.856, 3.869], plain 3.26): FAILED  iinetneepuesmetumiomateeeprea
+   control vword_e0 seamfwdov80      k0 37: 3.81 bits (nulls [3.94, 3.918], plain 3.19): passed  idecincuiflliillesecuifluul
+   control vword_e0 seamfwdov100     k0 65: 3.77 bits (nulls [3.902, 3.927], plain 3.10): passed  arapiindebiiiiplumbdecctmueueooc
+   control vword_e0 seamfwdpr60      k0 29: 3.78 bits (nulls [3.885, 3.904], plain 3.17): passed  iusnoepebuncoopullnactompemo
+   control vword_e0 seamfwdpr80      k0 40: 3.78 bits (nulls [4.054, 3.842], plain 3.25): FAILED  tperetmmulliinallllunquraceprd
+   control vword_e0 seamfwdpr100     k0 22: 3.80 bits (nulls [3.981, 3.857], plain 3.17): FAILED  usuboritsttedendiiiiiiustitsp
+   control vword_e0 seamnone         k0 23: 3.73 bits (nulls [3.784, 3.859], plain 3.24): FAILED  iitiicersemetaueuuisteamprt
+   control vword_e0 seamrevov60      k0 59: 3.81 bits (nulls [3.878, 3.934], plain 3.19): FAILED  trassentiutaseossaponficinatuara
+   control vword_e0 seamrevov80      k0 58: 3.90 bits (nulls [3.851, 3.937], plain 3.11): FAILED  tulunntentesisteapostisemmeis
+   control vword_e0 seamrevov100     k0 60: 3.60 bits (nulls [4.045, 4.062], plain 3.24): passed  tituereatetiscusuesesseinicesres
+   control vword_e0 seamrevpr60      k0 23: 3.70 bits (nulls [3.82, 3.849], plain 3.23): passed  nitaeroennabentcustistste
+   control vword_e0 seamrevpr80      k0 28: 3.85 bits (nulls [4.044, 4.052], plain 3.24): passed  eumledsiliciesisstpeatterrif
+   control vword_e0 seamrevpr100     k0 22: 3.85 bits (nulls [3.895, 3.978], plain 3.27): FAILED  genprodinnineefertsensessuin
