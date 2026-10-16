@@ -99,7 +99,7 @@ def test_dry_run_takes_and_deletes_nothing(capsys):
     out = capsys.readouterr().out
     assert "3 waiting jobs match (dry run" in out
     assert "hruba_*of480_ofr (topic skipped)" in out
-    assert "sito_*of600_ofr_c23-34_v2 (topic sito)" in out
+    assert "sito_*of600_ofr_c23-34_v2_m3 (topic sito)" in out
 
 
 def test_regex_matches_from_the_start_and_prefix_is_a_prefix():
