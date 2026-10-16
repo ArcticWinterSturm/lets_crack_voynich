@@ -349,7 +349,7 @@ def planted_lines(wheel: wp.Wheel, program: wp.Program, offset: int, n_words: in
     rng = random.Random(seed)
     plain = lamac_sito.plain_words(lamac_sito.Language("ofr", "medieval"), n_words, rng)
     key = lamac_sito.keys_for(wheel, program, plain, 0, rng)[0]
-    text = lamac_sito.encipher(wheel, program, lamac_sito.CUTS["23"], plain, key, FixedOffset(offset))
+    text = lamac_sito.encipher(wheel, program, lamac_sito.CUTS["23"], plain, key, FixedOffset(offset), pieces=lamac_sito.Pieces(wheel, program, convert=False))
     shape = encipher_shape(len(plain))
     if [len(p) for p in text] != [len(p) for p in shape[: len(text)]]:
         raise ValueError("encipher dropped a line: the true turns of the planted lines are unknown")

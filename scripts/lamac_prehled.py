@@ -61,7 +61,7 @@ PROGRESS = re.compile(r"@\S+  (\S+) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,.]+) tahů/s
 PROGRAMS_TOTAL = 111859
 SIEVE_PROGRAMS = {"v1": PROGRAMS_TOTAL, "v2": 631256}
 SIEVE_LIST_WORDS = {"v2": "opisy 1 až 3 znaků, slepení"}
-SIEVE_NAME = re.compile(r"sito_(plant_)?(\d+)of(\d+)_([a-z]+)_c([\d-]+)(?:_([a-z0-9]+))?$")
+SIEVE_NAME = re.compile(r"sito_(plant_)?(\d+)of(\d+)_([a-z]+)_c([\d-]+)(?:_(?!m\d+$)([a-z0-9]+))?(?:_m(\d+))?$")
 PLAIN = re.compile(r"čistý text ([\d.]+) na znak")
 CELLS = re.compile(r"zasazených políček správně (\d+)%|zasazená otočení trefena v (\d+) z (\d+)")
 LEXICON = re.compile(r"slovník ([\d.]+)")
@@ -140,7 +140,7 @@ def shard_label(name: str) -> str:
     m = SIEVE_NAME.match(name)
     if m:
         cuts = m.group(5).replace("-", "+").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
-        return f"síto {cuts}, {'zasazená šifra, ' if m.group(1) else ''}střípek {int(m.group(2)) + 1}/{m.group(3)}" + (f" ({m.group(6)})" if m.group(6) else "")
+        return f"síto {cuts}, {'zasazená šifra, ' if m.group(1) else ''}střípek {int(m.group(2)) + 1}/{m.group(3)}" + (f" ({m.group(6)})" if m.group(6) else "") + (f" [m{m.group(7)}]" if m.group(7) else "")
     m = re.match(r"hruba_(\d+)of(\d+)_([a-z]+)(?:_(\w+))?$", name)
     if m:
         return f"hrubá síla {LANGUAGE_NAMES.get(m.group(3), m.group(3))}, střípek {int(m.group(1)) + 1}/{m.group(2)}" + (f" ({m.group(4)})" if m.group(4) else "")
@@ -665,12 +665,12 @@ def sieve_lines(rows: list[Row], width: int, top: int = 0) -> list[str]:
     run; then how many programs beat their null, the best by gain and by book words, and the top programs in
     words. A program whose null failed (null_failed) is counted and never ranked. A program sieved by two shards
     (a coarse one and the fine one that completed its residue) counts once (15 Oct 2026: 101 %)."""
-    by_cuts: dict[tuple[str, str], list[Row]] = {}
+    by_cuts: dict[tuple[str, str, str], list[Row]] = {}
     for r in rows:
         m = SIEVE_NAME.match(r.name)
-        by_cuts.setdefault((m.group(6) or "v1", m.group(5)) if m else ("v1", "?"), []).append(r)
+        by_cuts.setdefault((m.group(7) or "2", m.group(6) or "v1", m.group(5)) if m else ("2", "v1", "?"), []).append(r)
     lines = []
-    for (programs_list, cuts), rs in sorted(by_cuts.items()):
+    for (measures, programs_list, cuts), rs in sorted(by_cuts.items(), key=lambda item: (-int(item[0][0]), item[0][1], item[0][2])):
         records = list({rec["program"]: rec for r in rs for rec in r.records}.values())
         measured = [rec for rec in records if "inside" in rec and not degenerate(rec)]
         ranked = [rec for rec in measured if not null_failed(rec)]
@@ -680,6 +680,7 @@ def sieve_lines(rows: list[Row], width: int, top: int = 0) -> list[str]:
         if programs_list != "v1":
             words = SIEVE_LIST_WORDS.get(programs_list)
             label += f" (seznam {programs_list}" + (f": {words})" if words else ")")
+        label += f" [měření m{measures}]"
         running_hosts = Counter(r.host for r in rs if r.order == 0)
         where = " · běží " + ", ".join(f"{h} {n}" for h, n in sorted(running_hosts.items())) if running_hosts else " · neběží"
         lines.append(f"   řezy {label:<11} " + f"{bar(100 * progress, 20)} {100 * progress:3.0f} %  programů {len(records):,} z {total:,} · zdegenerovaných {sum(1 for rec in records if degenerate(rec)):,} · s mírami {len(measured):,} · nula selhala u {len(measured) - len(ranked):,}".replace(",", " ") + where)
@@ -1014,7 +1015,7 @@ def human_name(name: str) -> str:
     m = SIEVE_NAME.match(name)
     if m and not m.group(1):
         cuts = m.group(5).replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
-        return f"síto programů kola (šifruj a změř), řezy {cuts}, střípek {int(m.group(2)) + 1}/{m.group(3)}" + (f", seznam {m.group(6)}" if m.group(6) else "") + tail
+        return f"síto programů kola (šifruj a změř), řezy {cuts}, střípek {int(m.group(2)) + 1}/{m.group(3)}" + (f", seznam {m.group(6)}" if m.group(6) else "") + (f", měření m{m.group(7)} (obě strany v abecedě kola)" if m.group(7) else "") + tail
     m = re.match(r"kolo_(shift|facing)_step(x|\d+)(_row12s)?(?:_(line|page|pageline))?_", name)
     if m:
         mode = "otočení" if m.group(1) == "shift" else "proti sobě"

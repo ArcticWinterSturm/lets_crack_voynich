@@ -28,7 +28,7 @@ LIST = Path(os.environ.get("VOYNICH_PROGRAMS", Path.home() / "voynich_tables" / 
 class UnmemoisedPieces(sito.Pieces):
     def glyphs(self, item: int, turn) -> tuple[str, ...] | None:
         piece = self.wheel.run(self.prog, item, turn)
-        return tuple(sito.GLYPHS.findall(piece)) if piece else None
+        return sito.canon.wheel_glyphs(piece) if piece else None
 
 
 @pytest.fixture(scope="module")

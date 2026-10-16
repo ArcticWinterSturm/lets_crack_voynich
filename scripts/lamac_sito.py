@@ -18,8 +18,15 @@ Counts   kinds of endings, beginnings and frames (word_parts) in the enciphered 
          the same number of words; a program that makes MORE kinds than --ratio times the manuscript's is out
          (RemoteFox: a turn that multiplies the endings is not it); fewer kinds never put a program out, since
          the key uses only as many items as the alphabet has letters.
-Measures metrics.measured on the stack "careful" against metrics.ranges("careful", "B"): how many of the measures
-         fall inside, and the share of the enciphered words that are words of the book ("words found in B").
+Alphabet both sides in the alphabet of the wheel before any count or measure (canon_alphabet.to_wheel, one
+         function): ch -> e e, a bench gallows -> gallows e e (--bench tee, the default; ete, eet), t -> k, f -> p,
+         runs of i -> i, sh kept as a glyph; the manuscript is read without the corpus's own merging (which makes
+         sh -> ch) and converted, the cipher and its null are converted as the wheel writes them. Before v3 the
+         manuscript was in the alphabet of the transcription and the cipher in the wheel's, so a book word with
+         ch never met a cipher word with e e (records v2 and older).
+Measures metrics.measured on the stack "careful", converted, against ranges made again in the alphabet of the
+         wheel from B, B1, B2 as metrics.tables makes the stored ones: how many of the measures fall inside, and
+         the share of the enciphered words that are words of the book ("words found in B", converted).
 Null     the same program on the wheel with the text of every ring shuffled among its arcs (as lamac_hruba); the
          verdict of a program is its distance from its null (gain = inside - null_inside, and the known share
          against the null's), never the bare count: the calibration program scores 4 of 36 and so does its null,
@@ -61,9 +68,10 @@ Homophones `--homophones H --choose cycle|prev|pos --tag h2cycle` (RemoteFox, 16
 
 Run from data/:
 PYTHONPATH=../scripts python ../scripts/lamac_sito.py --calibrate
-PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs $VOYNICH_PROGRAMS --shard 0 --shards 12 --lang ofr --cuts 23+12 --checkpoint checkpoints/sito_0of12_ofr_c23-12.json
-PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs wheel_programs_list_v2.jsonl --tag v2 --shard 0 --shards 600 --lang ofr --cuts 23 --checkpoint checkpoints/sito_0of600_ofr_c23_v2.json
-PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs wheel_programs_list.jsonl --homophones 2 --choose cycle --tag h2cycle --shard 0 --shards 600 --lang ofr --cuts 23 --checkpoint checkpoints/sito_0of600_ofr_c23_h2cycle.json
+PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs $VOYNICH_PROGRAMS --shard 0 --shards 12 --lang ofr --cuts 23+12 --checkpoint checkpoints/sito_0of12_ofr_c23-12_m3.json
+PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs wheel_programs_list_v2.jsonl --tag v2 --shard 0 --shards 600 --lang ofr --cuts 23 --checkpoint checkpoints/sito_0of600_ofr_c23_v2_m3.json
+PYTHONPATH=../scripts python ../scripts/lamac_sito.py --programs wheel_programs_list.jsonl --homophones 2 --choose cycle --tag h2cycle --shard 0 --shards 600 --lang ofr --cuts 23 --checkpoint checkpoints/sito_0of600_ofr_c23_h2cycle_m3.json
+A checkpoint (and the job, lamac_queue.job_name) ends in _m<RECORD_VERSION>: the version of the measures.
 """
 
 from __future__ import annotations
@@ -77,25 +85,29 @@ import time
 import random
 import hashlib
 import argparse
+import functools
 from pathlib import Path
 from collections import Counter
+from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
 import metrics  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import wheel_programs as wp  # noqa: E402
-from lines import GLYPHS  # noqa: E402
+import canon_alphabet as canon  # noqa: E402
 from word_parts import parts  # noqa: E402
 from language_model import Language  # noqa: E402
 
 STACK = "careful"
-RECORD_VERSION = 2
+RECORD_VERSION = 3
+MEASURE_MARK = f"_m{RECORD_VERSION}"
 PLANT = ""
 CHOOSE = ("cycle", "prev", "pos")
 CUTS = {"23": ((2, 3),), "23+12": ((2, 3), (1, 2)), "23+34": ((2, 3), (3, 4))}
 DATA = Path(__file__).resolve().parent.parent / "data"
 DEFAULT_PROGRAMS = "wheel_programs_list.jsonl"
+RANGE_PIECES = ("B", "B1", "B2")
 STORE_PROGRAMS = "voynich/programs"
 
 
@@ -103,12 +115,11 @@ def main() -> None:
     args = parse_args()
     rng = random.Random(args.seed)
     wheel = wp.Wheel(kolo.load_rings())
-    book = manuscript_reference(args.words)
-    bounds = metrics.ranges(STACK, "B")
-    known = metrics.known_words(STACK)
-    print(f"rukopis ({book['words']} slov): koncovek {book['endings']}, začátků {book['beginnings']}, rámů {book['frames']}; měr v rozpětí {len(bounds)}", flush=True)
+    ref = manuscript_reference(args.words, args.bench)
+    book, bounds, known = ref.counts, ref.bounds, ref.known
+    print(f"manuscript in the alphabet of the wheel (bench gallows {args.bench}, {book['words']} words): endings {book['endings']}, beginnings {book['beginnings']}, frames {book['frames']}; measures ranged {len(bounds)}", flush=True)
     if args.calibrate:
-        calibrate(book, bounds, known, args, rng)
+        calibrate(ref, args, rng)
         return
 
     lang = Language(args.lang, "medieval")
@@ -147,6 +158,7 @@ def main() -> None:
         line["list"] = args.tag or "v1"
         line["homophones"] = args.homophones
         line["choose"] = args.choose if args.homophones > 1 else None
+        line["bench"] = args.bench
         line["seconds"] = round(time.time() - t, 1)
         records.append(line)
         run_done += 1
@@ -394,13 +406,16 @@ def encipher(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], k
 
 class Pieces:
     """
-    What one program writes on one wheel, cut into glyphs, memoised per (start item, turn): Wheel.run is a pure
-    function of the three, and one text asks for the same few hundred pairs some 12 000 times.
+    What one program writes on one wheel, cut into glyphs in the alphabet of the wheel (canon_alphabet; the
+    manuscript side goes through the same conversion), memoised per (start item, turn): Wheel.run is a pure
+    function of the three, and one text asks for the same few hundred pairs some 12 000 times. `convert=False`
+    keeps the glyphs of the transcription (reverzni_solver matches pieces in that alphabet).
     """
 
-    def __init__(self, wheel: wp.Wheel, prog: wp.Program):
+    def __init__(self, wheel: wp.Wheel, prog: wp.Program, convert: bool = True):
         self.wheel = wheel
         self.prog = prog
+        self.cut = canon.wheel_glyphs if convert else lambda piece: tuple(canon.GLYPHS.findall(piece))
         self.memo: dict[tuple, tuple[str, ...] | None] = {}
 
     def glyphs(self, item: int, turn) -> tuple[str, ...] | None:
@@ -409,7 +424,7 @@ class Pieces:
         key = (item, ((2, 3), turn)) if isinstance(turn, int) else (item, *turn.items())
         if key not in self.memo:
             piece = self.wheel.run(self.prog, item, turn)
-            self.memo[key] = tuple(GLYPHS.findall(piece)) if piece else None
+            self.memo[key] = self.cut(piece) if piece else None
         return self.memo[key]
 
 
@@ -493,9 +508,38 @@ def count_kinds(text: metrics.Text) -> dict[str, int]:
     return {"words": len(words), "endings": len(ends), "beginnings": len(begins), "frames": len(frames)}
 
 
-def manuscript_reference(n_words: int) -> dict[str, int]:
-    """The counts of the manuscript (language B, stack careful) on the first n words."""
-    text = metrics.sample_text(STACK, "B")
+@dataclass(frozen=True)
+class Reference:
+    """What a cipher is held against: kinds of parts on the first words, the ranges of the measures, the known words."""
+
+    counts: dict[str, int]
+    bounds: dict[str, tuple[float, float]]
+    known: frozenset
+    text: metrics.Text
+
+
+@functools.cache
+def manuscript_reference(n_words: int, bench: str = canon.DEFAULT_ORDER) -> Reference:
+    """
+    Language B, stack careful, read without the corpus's merging of free variants and converted by
+    canon_alphabet.to_wheel (bench gallows in the order `bench`), as the cipher is: the counts of kinds on the
+    first n words, the ranges made again in this alphabet from B, B1 and B2 as metrics.tables makes the stored
+    ones, and the words of B in this alphabet.
+    """
+    texts = {piece: canon.text_to_wheel(metrics.sample_text(STACK, piece, merged=False), bench) for piece in RANGE_PIECES}
+    return reference_of(texts["B"], [texts[piece] for piece in RANGE_PIECES], n_words)
+
+
+def reference_of(text: metrics.Text, pieces: list[metrics.Text], n_words: int) -> Reference:
+    """A reference from a text already in the alphabet of the wheel: counts on its first n words, ranges over `pieces` (the whole first), its words."""
+    known = frozenset(w for paragraph in text for line in paragraph for w in line)
+    values = [metrics.measured(piece, known) for piece in pieces]
+    bounds = {name: metrics.range_of([v[name] for v in values]) for name in values[0] if metrics.ranged(STACK, name)}
+    return Reference(count_kinds(first_words(text, n_words)), bounds, known, text)
+
+
+def first_words(text: metrics.Text, n_words: int) -> metrics.Text:
+    """The paragraphs of `text` up to the line that reaches n words."""
     kept, taken = [], 0
     for paragraph in text:
         kept.append([])
@@ -504,7 +548,7 @@ def manuscript_reference(n_words: int) -> dict[str, int]:
                 break
             kept[-1].append(line)
             taken += len(line)
-    return count_kinds([p for p in kept if p])
+    return [p for p in kept if p]
 
 
 def plain_words(lang: Language, n_words: int, rng: random.Random) -> list[str]:
@@ -525,24 +569,24 @@ def shuffled_wheel(wheel: wp.Wheel, rng: random.Random) -> wp.Wheel:
     return wp.Wheel(rings)
 
 
-def calibrate(book: dict, bounds: dict, known, args, rng: random.Random) -> None:
+def calibrate(ref: Reference, args, rng: random.Random) -> None:
     """The manuscript passes, a plain substitution of Old French fails: otherwise the sieve says nothing."""
-    text = metrics.sample_text(STACK, "B")
-    own = metrics.measured(text, known)
-    print(f"rukopis sám: měr v rozpětí {len(metrics.inside(own, bounds))}/{len(bounds)} (musí být skoro vše)")
+    book, bounds, known = ref.counts, ref.bounds, ref.known
+    own = metrics.measured(ref.text, known)
+    print(f"manuscript itself: measures in range {len(metrics.inside(own, bounds))}/{len(bounds)} (must be nearly all)")
     lang = Language(args.lang, "medieval")
     plain = plain_words(lang, args.words, rng)
-    glyphs = ["o", "e", "ch", "d", "y", "a", "k", "l", "r", "s", "t", "q", "n", "i", "m", "sh", "p", "f", "g", "x", "v", "c", "ii", "ee", "ckh", "cth"]
+    glyphs = [g for g, _ in Counter(g for paragraph in ref.text for line in paragraph for w in line for g in w).most_common()]
     letters = sorted({c for w in plain for c in w})
     rng.shuffle(glyphs)
     key = {l: glyphs[i % len(glyphs)] for i, l in enumerate(letters)}
     subst = metrics.in_lines_of_b([tuple(key[c] for c in w) for w in plain])
     counts = count_kinds(subst)
-    print(f"francouzština prostou substitucí: koncovky ×{counts['endings'] / max(1, book['endings']):.2f}, rámy ×{counts['frames'] / max(1, book['frames']):.2f}, měr v rozpětí {len(metrics.inside(metrics.measured(subst, known), bounds))}/{len(bounds)} (musí být málo)")
+    print(f"Old French by plain substitution over the {len(glyphs)} glyphs of the reference: endings x{counts['endings'] / max(1, book['endings']):.2f}, frames x{counts['frames'] / max(1, book['frames']):.2f}, measures in range {len(metrics.inside(metrics.measured(subst, known), bounds))}/{len(bounds)} (must be few)")
     wheel = wp.Wheel(kolo.load_rings())
     for cuts_name in ("23", "23+12", "23+34"):
         line = sieve(wheel, wp.Program(2, ("below",), "proj_below"), CUTS[cuts_name], plain, book, bounds, known, args, rng)
-        print(f"známý program k2 below proj_below, řezy {cuts_name}: koncovky ×{line['endings_ratio']:.2f}, rámy ×{line['frames_ratio']:.2f}, krytí {line['cover']:.0%}, " + (f"měr v rozpětí {line['inside']}/{line['measures']} (nula {line['null_inside']}), slov knihy {line['known_share']:.1%} (nula {line['null_known_share']:.1%})" if "inside" in line else "VYŘAZEN počty: síto je špatně"))
+        print(f"known program k2 below proj_below, cuts {cuts_name}: endings x{line['endings_ratio']:.2f}, frames x{line['frames_ratio']:.2f}, cover {line['cover']:.0%}, " + (f"measures in range {line['inside']}/{line['measures']} (null {line['null_inside']}), book words {line['known_share']:.1%} (null {line['null_known_share']:.1%})" if "inside" in line else "PUT OUT by the counts: the sieve is wrong"))
 
 
 def write_status(args, k: int, n: int, program: str, run_started: float, run_done: int, records: list[dict]) -> None:
@@ -594,11 +638,14 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--plant", default=None, metavar="PROGRAM", help="integration test: the book is our own text enciphered by this program (e.g. 'k2 below proj_below'); the sieve must rank it first")
     p.add_argument("--homophones", type=int, choices=(1, 2, 3), default=1, help="items of the start ring per letter, taken from the ring's repeated texts (1 = one item per letter, today's sieve)")
     p.add_argument("--choose", choices=CHOOSE, default="cycle", help="which item of its slot a letter takes: cycle (round robin), prev (by the previous plaintext letter), pos (first / middle / last in the word)")
-    p.add_argument("--checkpoint", type=Path, default=None)
+    p.add_argument("--bench", choices=canon.ORDERS, default=canon.DEFAULT_ORDER, help="the order of a bench gallows in the alphabet of the wheel: tee = gallows e e (ckh -> k e e)")
+    p.add_argument("--checkpoint", type=Path, default=None, help=f"its name must end in {MEASURE_MARK} (the version of the measures), so records of another version never share a job")
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     args = p.parse_args()
     if args.homophones > 1 and not args.tag:
         p.error("--homophones needs a --tag (e.g. h2cycle), so the job and checkpoint differ from the plain run of the same programs")
+    if args.checkpoint and not args.checkpoint.stem.endswith(MEASURE_MARK):
+        p.error(f"the checkpoint {args.checkpoint.name} lacks the mark of the measures {MEASURE_MARK} (records v{RECORD_VERSION}: both texts in the alphabet of the wheel)")
     return args
 
 
