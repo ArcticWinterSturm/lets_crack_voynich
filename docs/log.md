@@ -136,3 +136,10 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - 25 receptů × rukopis / nula slov / nula prstenců: řádků s ≥ 1 čtením nejvýš 1,7 % / 1,4 % / 4,1 % (`k3 prev above proj_below`), ostatní 0 až 1,4 %; medián čtení 0 všude; slov vysvětlených nejvýš 78,1 %
 - kontrola: zasazený text s pevným otočením řádku, 67 z 67 řádků drží otočení u tří receptů; zúžení jen u řídkého (medián 2, jediné čtení 22 z 67)
 - → I125 ✖: pro jeden recept a jedno otočení na řádek vazba nemá zuby
+
+### 16. 10. 03:23 · Stroj podle teorie, osm dalších jazyků (`lamac_teorie.py`, přehled po kusech; voynich-bf)
+- 16 běhů `o2_v13_page` / `pageline` × mhg, oldczech, frm, enhg, me, castilian, occitan, italianmed; 8 fází × 4 seedy, frm `page` 12 seedů
+- kontrola (zisk): page 0,59 / 0,45 / 0,62 / 0,62 / 0,42 / 0,32 / 0,42 / 0,16 (castilian, enhg, frm, italianmed, me, mhg, occitan, oldczech); pageline 0,62 / 0,41 / 0,54 / 0,67 / 0,41 / 0,41 / 0,41 / 0,20; otočení 6 z 6 a 248 z 248; me neprošla (stavy 3,36 > 3,08 + 0,25)
+- rukopis (zisk, rozpětí): page −0,01 (0,06) / +0,04 (0,08) / +0,06 (0,03) / +0,05 (0,02) / +0,06 (0,09) / +0,01 (0,08) / −0,00 (0,03) / +0,00 (0,03); pageline +0,01 (0,05) / +0,02 (0,05) / +0,05 (0,02) / −0,00 (0,06) / +0,00 (0,08) / +0,01 (0,05) / −0,02 (0,03) / −0,00 (0,07)
+- bez kola 3,03 až 3,40, kolo 3,23 až 3,54: kolo všude hůř
+- → I123: 12 ne, nerozhodnuto page frm a page italianmed (pod 0,10), me slabé

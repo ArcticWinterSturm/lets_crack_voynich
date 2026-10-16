@@ -53,6 +53,29 @@ Běh teorie by na jednom jádru trval dny. Proto je rozřezaný: každá fáze �
 
 Všechny čtyři kontroly prošly (zisk +0,39 až +0,50, klíč zpět), takže kdyby šifra byla tahle, lamač by ji našel. Na rukopisu kolo nečte líp než přeházené kolo (zisk −0,01 až +0,04) a hůř než jeden klíč bez kola: všechny čtyři běhy **ne**. Běh s otočením na stránku i řádek měl se 4 seedy +0,05 při rozpětí nul 0,01; s 12 seedy (21:15) je to +0,04 při rozpětí 0,02, tedy stejné ne jako ostatní. → FAKTA I123, výpisy `data/lamac_teorie_*_run.txt`.
 
+**Dalších osm jazyků (16. 10. 2026, 03:23):** `o2_v13_page` a `o2_v13_pageline`, 8 fází × 4 seedy (frm `page` 12 seedů).
+
+| běh | kontrola: kolo / nula / zisk | klíč zpět | rukopis: bez kola / kolo / nula / zisk | verdikt |
+|---|---|---|---|---|
+| `o2_v13_page_s6_castilian` | 3,10 / 3,69 / +0,59 | 6 z 6 | 3,33 / 3,40 / 3,39 / −0,01 (0,06) | **ne** |
+| `o2_v13_page_s6_enhg` | 3,15 / 3,60 / +0,45 | 6 z 6 | 3,20 / 3,30 / 3,35 / +0,04 (0,08) | **ne** |
+| `o2_v13_page_s6_frm` | 3,01 / 3,64 / +0,62 | 6 z 6 | 3,19 / 3,23 / 3,29 / +0,06 (0,03; 12 seedů) | **nerozhodnuto** |
+| `o2_v13_page_s6_italianmed` | 3,14 / 3,76 / +0,62 | 6 z 6 | 3,38 / 3,46 / 3,52 / +0,05 (0,02) | **nerozhodnuto** |
+| `o2_v13_page_s6_me` | 3,36 / 3,79 / +0,42, neprošla (stavy nad dnem 3,08 + 0,25) | 6 z 6 | 3,34 / 3,44 / 3,50 / +0,06 (0,09) | **slabé** |
+| `o2_v13_page_s6_mhg` | 3,21 / 3,52 / +0,32 | 6 z 6 | 3,19 / 3,30 / 3,31 / +0,01 (0,08) | **ne** |
+| `o2_v13_page_s6_occitan` | 3,28 / 3,70 / +0,42 | 6 z 6 | 3,34 / 3,42 / 3,41 / −0,00 (0,03) | **ne** |
+| `o2_v13_page_s6_oldczech` | 3,23 / 3,39 / +0,16 | 6 z 6 | 3,10 / 3,25 / 3,25 / +0,00 (0,03) | **ne** |
+| `o2_v13_pageline_s6_castilian` | 3,11 / 3,73 / +0,62 | 248 z 248 | 3,32 / 3,42 / 3,43 / +0,01 (0,05) | **ne** |
+| `o2_v13_pageline_s6_enhg` | 3,15 / 3,56 / +0,41 | 248 z 248 | 3,18 / 3,37 / 3,39 / +0,02 (0,05) | **ne** |
+| `o2_v13_pageline_s6_frm` | 3,01 / 3,55 / +0,54 | 248 z 248 | 3,26 / 3,31 / 3,36 / +0,05 (0,02) | **ne** |
+| `o2_v13_pageline_s6_italianmed` | 3,14 / 3,81 / +0,67 | 248 z 248 | 3,40 / 3,53 / 3,53 / −0,00 (0,06) | **ne** |
+| `o2_v13_pageline_s6_me` | 3,36 / 3,77 / +0,41, neprošla (stavy nad dnem 3,08 + 0,25) | 248 z 248 | 3,37 / 3,54 / 3,54 / +0,00 (0,08) | **slabé** |
+| `o2_v13_pageline_s6_mhg` | 3,12 / 3,54 / +0,41 | 248 z 248 | 3,20 / 3,36 / 3,37 / +0,01 (0,05) | **ne** |
+| `o2_v13_pageline_s6_occitan` | 3,28 / 3,69 / +0,41 | 248 z 248 | 3,27 / 3,47 / 3,44 / −0,02 (0,03) | **ne** |
+| `o2_v13_pageline_s6_oldczech` | 3,22 / 3,42 / +0,20 | 248 z 248 | 3,03 / 3,30 / 3,30 / −0,00 (0,07) | **ne** |
+
+Kontrola prošla u 14 z 16 (zisk +0,16 až +0,67, otočení 6 z 6 a 248 z 248); střední angličtina neprošla v obou variantách (stavy 3,36 nad dnem zasazeného klíče), proto **slabé**. Rukopis: 12× **ne** (zisk −0,02 až +0,04), `page` frm +0,06 při rozpětí 0,03 (12 seedů) a `page` italianmed +0,05 při rozpětí 0,02 **nerozhodnuto**: nad nulami, ale pod 0,10, které vrací zasazený klíč. Kolo čte všude hůř než jeden klíč bez kola (kolo 3,23 až 3,54 proti bez kola 3,03 až 3,40). → FAKTA I123.
+
 ## Hrubá síla přes postupy na kole (I120)
 
 Každý program kola dá tabulku a ta je zařízením pro lamač kola: krátké žíhání (20 000 tahů, 6 stránek), nula = tentýž program na přeházeném kole, verdikt = zisk nad nulou a nad čtením bez kola. Dosavadní čísla (0 z 3 909 programů lepší než bez kola) **jsou stažená**: jela přes chybu kvóty a hledání bez prohození. Přepočet je připravený od nuly po hodinových střípcích (480 na jazyk; ofr, latina, italianmed) a čeká, až doběhne síto.

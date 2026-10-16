@@ -1302,6 +1302,37 @@ Otázka (RemoteFox 14. 10.: „generovat tím šifry a podívat se na statistick
 
 **Soubory:** `scripts/lamac_sito.py` (`--plant`, `--calibrate`), `data/lamac_sito_plant_run.txt`, `scripts/lamac_prehled.py` (žebříček).
 
+### Stroj podle teorie s prošlou kontrolou (I123)
+
+Stroj ze [stránky teorie](../remotefox/remotefox_teorie.md#latinka-na-rade-postup-sifrovani) (`lamac_teorie.py`, 6 stránek, 75 000 tahů, 8 fází × 4 seedy, z fáze nejlepší seed): otevřená strana = místo řady (`o2`), psaný prstenec 1 (`v1`) nebo 1 i 3 (`v13`), otočení na stránku (`page`) nebo stránku + řádek (`pageline`). Verdikt = zisk rukopisu nad nulou téhož kódu; tabulka po bězích na [stránce lamače](../remotefox/remotefox_bruteforcer.md#stroj-podle-teorie-prvni-verdikty-s-proslou-kontrolou).
+
+**Výsledek (15. 10., 21:20): ne.** ofr `v1_page`, `v13_page`, `v13_pageline` (12 seedů) a latina `v13_page`: kontrola prošla (+0,39 až +0,50), rukopis −0,01 až +0,04.
+
+**Výsledek (16. 10., 03:23): ne, dvakrát nerozhodnuto, střední angličtina slabé.** `v13_page` a `v13_pageline` pro mhg, oldczech, frm, enhg, me, castilian, occitan, italianmed (16 běhů):
+
+| jazyk | varianta | kontrola: stavy / nula / zisk, otočení | rukopis: stavy / nula / zisk (rozpětí) | verdikt |
+|---|---|---|---|---|
+| castilian | page | 3,10 / 3,69 / +0,59, 6 z 6, prošla | 3,40 / 3,39 / −0,01 (0,06) | ne |
+| enhg | page | 3,15 / 3,60 / +0,45, 6 z 6, prošla | 3,30 / 3,35 / +0,04 (0,08) | ne |
+| frm | page | 3,01 / 3,64 / +0,62, 6 z 6, prošla | 3,23 / 3,29 / +0,06 (0,03; 12 seedů) | nerozhodnuto |
+| italianmed | page | 3,14 / 3,76 / +0,62, 6 z 6, prošla | 3,46 / 3,52 / +0,05 (0,02) | nerozhodnuto |
+| me | page | 3,36 / 3,79 / +0,42, 6 z 6, neprošla | 3,44 / 3,50 / +0,06 (0,09) | slabé |
+| mhg | page | 3,21 / 3,52 / +0,32, 6 z 6, prošla | 3,30 / 3,31 / +0,01 (0,08) | ne |
+| occitan | page | 3,28 / 3,70 / +0,42, 6 z 6, prošla | 3,42 / 3,41 / −0,00 (0,03) | ne |
+| oldczech | page | 3,23 / 3,39 / +0,16, 6 z 6, prošla | 3,25 / 3,25 / +0,00 (0,03) | ne |
+| castilian | pageline | 3,11 / 3,73 / +0,62, 248 z 248, prošla | 3,42 / 3,43 / +0,01 (0,05) | ne |
+| enhg | pageline | 3,15 / 3,56 / +0,41, 248 z 248, prošla | 3,37 / 3,39 / +0,02 (0,05) | ne |
+| frm | pageline | 3,01 / 3,55 / +0,54, 248 z 248, prošla | 3,31 / 3,36 / +0,05 (0,02) | ne |
+| italianmed | pageline | 3,14 / 3,81 / +0,67, 248 z 248, prošla | 3,53 / 3,53 / −0,00 (0,06) | ne |
+| me | pageline | 3,36 / 3,77 / +0,41, 248 z 248, neprošla | 3,54 / 3,54 / +0,00 (0,08) | slabé |
+| mhg | pageline | 3,12 / 3,54 / +0,41, 248 z 248, prošla | 3,36 / 3,37 / +0,01 (0,05) | ne |
+| occitan | pageline | 3,28 / 3,69 / +0,41, 248 z 248, prošla | 3,47 / 3,44 / −0,02 (0,03) | ne |
+| oldczech | pageline | 3,22 / 3,42 / +0,20, 248 z 248, prošla | 3,30 / 3,30 / −0,00 (0,07) | ne |
+
+**Meze:** kontrola me neprošla (stavy 3,36 nad dnem zasazeného klíče 3,08 + 0,25). Nerozhodnuto = zisk nad rozpětím nul, ale pod 0,10, které dává zasazený klíč. Kolo čte ve všech 16 bězích hůř než jeden klíč bez kola (3,23 až 3,54 proti 3,03 až 3,40). Jen 6 stránek, jen otevřená strana `o2`.
+
+**Soubory:** `scripts/lamac_teorie.py`, `scripts/lamac_prehled.py` (oddíl po kusech), `data/checkpoints/zpracovano/teorie_*`, FAKTA I123.
+
 ### Reverzní solver: slova rozsekaná na položky kola, otočení sdílené na řádku (I125, brána)
 
 Otázka (RemoteFox 16. 10., 03:40): místo šifrovat dopředu a měřit statistiku vzít slovo rukopisu, rozsekat ho na kousky, které daný recept kola umí napsat, a ke každému kousku najít otočení, při kterém vznikl; slova na jednom řádku musí otočení sdílet (průnik množin). Tvrdá vazba místo měkkého skóre: řádek, který při žádném otočení nejde rozsekat, recept zabíjí. Míra: podíl řádků s aspoň jedním čtením a medián čtení na řádek, rukopis (ruce 2 a 3, podoba B, 2 328 řádků) proti dvěma nulám (slova zpřeházená přes celý text; zpřeházené prstence). Otočení jako v sítu: 17 cvaknutí na řez, jedno otočení na řádek. Slučuje se `t`/`k`, `f`/`p`, `sh`/`ch`, `cth`/`ckh`, běhy `i`, na kouscích i na slovech. Kontrola: francouzština zašifrovaná sítem s pevným otočením řádku.
