@@ -1,6 +1,6 @@
 # Scripty: Lamače
 
-42 scriptů (hledání klíče nebo otevřeného textu); 28× lamač, 6× měření, 6× nástroj, 2× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+43 scriptů (hledání klíče nebo otevřeného textu); 28× lamač, 7× měření, 6× nástroj, 2× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
 | script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
@@ -32,6 +32,7 @@
 | `scripts/read_samples_variants.py` | nástroj | Vyrobí vzorky pro slepé čtení po řešiči s více znaky na písmeno (homophone_solver.py): Voynich B, bezobsahový recept gen_e a pravý text s osmi procenty chyb; klíč do homophone_read_key.txt. | homophone_solver.py | data/homophone_read/*.txt, data/homophone_read_key.txt | - |  |
 | `scripts/recheck_exclusions.py` | měření | Znovu pouští staré scripty čtyř vyloučených tříd šifer na přepisu a na obou řezech rozdělených slepených slov (opatrném a volném), včetně přeuspořádání písmen, slov a sloupců. | unglued/, corpus/tokens.tsv, transposition.py | data/recheck/*.txt, data/recheck/line_order.txt | - |  |
 | `scripts/running_key.py` | měření | Zkouší běžící klíč, který se restartuje: MI jádra slova a pořadí od začátku odstavce či stránky proti promíchání; kontrola latinou pod klíčem 60 písmen. | přepis, word_parts.py | stdout | - |  |
+| `scripts/seam_constraints.py` | měření | Odřezávání rodin bez klíče (RemoteFox 16. 10.: „inverzně, constrainty“): rodina „písmeno → kus, nastavení společné páru slov“ (text, stránka, řádek, stránka × místo = krok po slově s návratem na stránku, každý krok a úhel, oba vstupní kruhy, každý program, emise a klíč) musí šev rukopisu (potlačené a zesílené dvojice konec → začátek) vyrobit z tabulky jazyka; mez Lmin/Lmax přes všechny množiny písmen, buňky vybrané na sudých stránkách, test na lichých, kontroly člen rodiny / šev se stavem / krajní člen. | přepis (corpus), period/ | data/seam_constraints_run.txt | – | – |
 | `scripts/sito_check.py` | měření | Kontrola síta (test 2 auditu): zasazený program mezi 200 náhodnými na neviděném textu, zamíchaná reference, pak polovina rukopisu jako reference (liché stránky v rozsazích sudých) a tytéž programy proti ní. | seznam programů v1 (`wheel_programs`), přepis, period/ofr | data/sito_check_run.txt | I127 |  |
 | `scripts/solver_tokens.py` | lamač | Řeší substituci pro B proti prvnímu textu každé jazykové skupiny při čtyřech způsobech řezání textu na značky (každý znak EVA zvlášť, ch a sh jako jedna značka a další). | substitution_solver, period/ | stdout | - |  |
 | `scripts/state_sudoku_fast.py` | lamač | Sudoku po stavech s postupným bodováním: tah mění písmeno jednoho znaku v jednom stavu a přepočítají se jen dotčené pozice dešifrovaného textu; stejná data a stavy jako state_sudoku.py. | state_sudoku, language_model | data/state_sudoku_fast_*_run.txt | - |  |
