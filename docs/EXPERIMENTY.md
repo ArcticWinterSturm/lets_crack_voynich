@@ -1343,6 +1343,18 @@ Otázka (RemoteFox 16. 10., 03:40): místo šifrovat dopředu a měřit statisti
 
 **Soubory:** `scripts/reverzni_solver.py`, `data/reverzni_solver_run.txt`, `tests/test_reverzni_solver.py`.
 
+### Reverzní solver, žebřík volnosti (I126)
+
+Otázka (RemoteFox 16. 10.): I125 zkoušel jeden recept na celý text; přidat stupně volnosti a najít, kde se rukopis od nul odlepí: 2) recept per řádek, 3a) tabulka ≤ 10 receptů, slovo si bere jeden (žíhá se výběr), 3b) totéž + přepisová tabulka ≤ 10 řádků (záměna glyfu, obrácení slova či části, prohození částí, přepis začátku a koncovky; žíhá se spolu s recepty), 4) volno per kousek (strop slovníku kola). Míra, nuly, kontrola a sloučení jako v I125; všech 2 328 řádků, celý seznam v1 (107 062 různých po sloučení podle toho, co píšou), řez 2/3.
+
+**Výsledek (03:34): ne, žádný stupeň neoddělí rukopis od obou nul.** Podíl řádků s čtením / medián otočení: stupeň 2 rukopis 21,6 % / 0, nula slov 17,9 % / 0, nula prstenců 12,5 % / 0; stupeň 3a (strop, celý seznam per slovo) 67,4 % / 13 proti 66,9 % / 4 a 47,3 % / 0; 3a žíhaných 10 receptů 63,8 % / 3 proti 64,6 % / 1 a 42,4 % / 0; 3b 100 % / 13 proti 100 % / 17 a 100 % / 6; stupeň 4 (slovník) 96,7 % tokenů a 91,8 % různých slov rukopisu se vůbec dá poskládat z textů kola, nula prstenců totéž. Kontrola: na stupni 2 přežije zasazený pár (recept, otočení) na 66 z 66 řádků, ale při každém otočení se najde nějaký recept (medián 17 otočení, 137 párů), tady otočení přestává mít zuby; na 3a zasazená tabulka drží otočení na 67 z 67 s mediánem 1, studený žíhač ji najde zčásti (52 z 67); na 3b zasazený pár drží, ale přepisová vrstva vysvětlí cokoli (100 % i na nulách), žíhač pár nenajde (15 z 67). Přepisy, které si žíhání vybírá, jsou na rukopisu i nulách stejné povahy: vzácné glyfy (`cph`, `ckh`, `m`, `q`) přepsat na běžné, aby slova šla z jednoglyfových projekcí.
+
+**Slabé, ne nález:** na stropu 3a přežívá rukopis při víc otočeních než zpřeházená slova (medián 13 proti 4) a než zpřeházené prstence (67 % proti 47 % řádků). Nula slov ruší podobnost slov uvnitř řádku, kterou rukopis má; dokud není nula, která ji zachová, nejde říct, že je to stav kola a ne známá vlastnost řádku.
+
+**Meze:** řez 2/3, 17 otočení; žíhání 6 000 / 3 000 kroků; 3b s obrácením koncovky nezkoušeno (po rozdělení slova není inverzní). Pro gramatiku dalšího hledání: přepisová vrstva s volnou záměnou glyfů je ven (nemá zuby), stupeň 4 říká, že čisté opisování textů kola nenapíše 8 % různých slov.
+
+**Soubory:** `scripts/reverzni_solver.py --ladder`, `data/reverzni_solver_ladder_run.txt`, `tests/test_reverzni_solver.py`.
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

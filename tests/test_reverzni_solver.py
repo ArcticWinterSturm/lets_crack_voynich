@@ -81,3 +81,63 @@ def test_word_null_keeps_words_and_line_lengths(solver):
     out = rs.shuffled_words(lines, random.Random(0))
     assert [len(line) for line in out] == [2, 1, 3]
     assert sorted(w for line in out for w in line) == sorted(w for line in lines for w in line)
+
+
+@pytest.fixture(scope="module")
+def ladder(solver):
+    rs, wheel, *_ = solver
+    listed = rs.listed_programs(300, random.Random(5))
+    plants = rs.planted_texts(wheel, listed, 5)
+    universe = sorted({w for p in plants.values() for line in p.lines for w in line})
+    pool = rs.RecipePool(wheel, listed, rs.substrings(universe))
+    truths = {"plant 2": [(pool.of_listed[r], t) for r, t in zip(plants["2"].recipes, plants["2"].turns)]}
+    ex = rs.explain(pool, universe, {"plant 2": plants["2"].lines}, truths, 64)
+    return rs, wheel, plants, pool, ex
+
+
+def test_rung_two_planted_lines_keep_their_recipe_and_turn(ladder):
+    rs, wheel, plants, pool, ex = ladder
+    assert ex.stats["plant 2"].truth.all()
+
+
+@pytest.mark.parametrize("name", ["3a", "3b"])
+def test_planted_table_explains_its_own_cipher_at_the_true_turn(ladder, name):
+    rs, wheel, plants, pool, ex = ladder
+    plant = plants[name]
+    tix = rs.text_index(plant.lines, ex.index)
+    search = rs.TableSearch(pool, ex, tix)
+    W = search.word_masks([pool.of_listed[r] for r in plant.recipes], plant.rules)
+    lm = rs.np.bitwise_and.reduceat(W[tix.tok], tix.starts)
+    kept = sum(int(m) >> t & 1 for m, t in zip(lm, plant.turns))
+    assert kept >= 0.95 * len(plant.lines)
+
+
+def test_annealing_recovers_a_planted_table_on_a_small_pool(solver):
+    rs, wheel, *_ = solver
+    listed = rs.listed_programs(30, random.Random(6))
+    plant = rs.planted_texts(wheel, listed, 6)["3a"]
+    plant.lines, plant.turns = plant.lines[:15], plant.turns[:15]
+    universe = sorted({w for line in plant.lines for w in line})
+    pool = rs.RecipePool(wheel, listed, rs.substrings(universe))
+    ex = rs.explain(pool, universe, {}, {}, 64)
+    search = rs.TableSearch(pool, ex, rs.text_index(plant.lines, ex.index))
+    found = search.anneal(1500, random.Random(1), False)
+    assert found.score[0] == len(plant.lines)
+
+
+def test_rung_four_vocabulary_covers_the_planted_text(ladder):
+    rs, wheel, plants, *_ = ladder
+    masks = rs.branch_vocabulary(wheel)
+    longest = max(len(p) for p in masks)
+    words = {w for line in plants["3a"].lines + plants["2"].lines for w in line}
+    assert all(rs.word_turns(w, masks, longest, (1 << rs.NT) - 1) for w in words)
+
+
+def test_rewrite_rows(solver):
+    rs, *_ = solver
+    word = ("q", "o", "k", "e", "d", "y")
+    assert rs.rewrite(word, (("glyph", "k", "d"), ("glyph", "d", "k"))) == ("q", "o", "d", "e", "k", "y")
+    assert rs.rewrite(word, (("reverse", "word", ""),)) == word[::-1]
+    assert rs.rewrite(word, (("reverse", "core", ""),)) == ("q", "o", "k", "e", "d", "y")
+    assert rs.rewrite(word, (("ending", ("e", "d", "y"), ("e", "y")),)) == ("q", "o", "k", "e", "y")
+    assert rs.rewrite(word, (("swap", "beginning", "ending"),)) == ("e", "d", "y", "k", "q", "o")

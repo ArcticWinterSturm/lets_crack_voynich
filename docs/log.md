@@ -143,3 +143,8 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - rukopis (zisk, rozpětí): page −0,01 (0,06) / +0,04 (0,08) / +0,06 (0,03) / +0,05 (0,02) / +0,06 (0,09) / +0,01 (0,08) / −0,00 (0,03) / +0,00 (0,03); pageline +0,01 (0,05) / +0,02 (0,05) / +0,05 (0,02) / −0,00 (0,06) / +0,00 (0,08) / +0,01 (0,05) / −0,02 (0,03) / −0,00 (0,07)
 - bez kola 3,03 až 3,40, kolo 3,23 až 3,54: kolo všude hůř
 - → I123: 12 ne, nerozhodnuto page frm a page italianmed (pod 0,10), me slabé
+
+### 16. 10. 03:34 · Reverzní solver, žebřík (`reverzni_solver.py --ladder`, `data/reverzni_solver_ladder_run.txt`; voynich-bf)
+- řádků s čtením / medián otočení, rukopis / nula slov / nula prstenců: stupeň 2: 21,6 % / 0 · 17,9 % / 0 · 12,5 % / 0; 3a strop: 67,4 % / 13 · 66,9 % / 4 · 47,3 % / 0; 3a žíhané: 63,8 % / 3 · 64,6 % / 1 · 42,4 % / 0; 3b: 100 % / 13 · 100 % / 17 · 100 % / 6; stupeň 4 slovník: 96,7 % tokenů, 91,8 % různých slov
+- kontrola: stupeň 2 pár drží 66/66, ale medián 17 otočení; 3a tabulka drží 67/67, medián 1, žíhač 52/67; 3b pár drží, žíhač 15/67, nuly 100 %
+- → I126 ✖; slabé: 13 proti 4 otočení na stropu 3a bez nuly pro podobnost slov v řádku
