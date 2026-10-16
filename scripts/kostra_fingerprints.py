@@ -443,10 +443,10 @@ NULL_JOBS = DATA / "kostra_p1null_jobs.txt"
 
 
 def null_rows() -> list[str]:
-    """The null run of every floor 1 row of reach nearest / next and read over4 (shuffled with seed 1), reach
-    nearest first, group-major as the rows of floor 1."""
+    """The null run of every 10th floor 1 row of reach nearest / next and read over4 (shuffled with seed 1; a sample:
+    how many configurations come out close by chance), reach nearest first, group-major as the rows of floor 1."""
     rows = [row.replace(f"--job {FAMILY}_", f"--job {FAMILY}null_") + " --null-wheel 1" for row in job_lines(new_only=True)]
-    return sorted(rows, key=lambda r: (kostra.GROUPS_ORDER.index(r.split(" --group ")[1].split()[0]), " --reach nearest" not in r))
+    return sorted(rows, key=lambda r: (kostra.GROUPS_ORDER.index(r.split(" --group ")[1].split()[0]), " --reach nearest" not in r))[::10]
 
 
 def write_jobs() -> None:
@@ -458,7 +458,7 @@ def write_jobs() -> None:
     REACH_JOBS.write_text("# kostra_fingerprints.py (floor 1): only the rows of reach nearest / next and read over4 (the rows of reach at, read angle went to the queue first)\n" + "\n".join(new) + "\n")
     print(f"{len(new)} job rows into {REACH_JOBS}")
     nulls = null_rows()
-    NULL_JOBS.write_text("# kostra_fingerprints.py --null-wheel (floor 1 null run): the grid of every reach nearest / next, read over4 shard on a shuffled wheel, same keys and attempts; reach nearest first\n" + "\n".join(nulls) + "\n")
+    NULL_JOBS.write_text("# kostra_fingerprints.py --null-wheel (floor 1 null run): the grid of every reach nearest / next, read over4 shard on a shuffled wheel, same keys and attempts; every 10th shard (a sample), reach nearest first\n" + "\n".join(nulls) + "\n")
     print(f"{len(nulls)} job rows into {NULL_JOBS}")
 
 

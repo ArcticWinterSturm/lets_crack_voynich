@@ -240,8 +240,14 @@ def configurations(base: kostra.Skeleton, turns: list[str], max_steps: int):
                             yield replace(branch, step=k, seam=seam, seam_mode=mode, seam_prob=prob), device
 
 
+def fits(device: kostra.Device, sk: kostra.Skeleton, reading: tuple[str, str, str]) -> bool:
+    """Whether every distinct letter of the reading can get its own item (empty no: of the items writing at every setting)."""
+    return len(set("".join(reading))) <= len(device.writing if sk.empty else device.always)
+
+
 def count_hits(device: kostra.Device, sk: kostra.Skeleton, targets: list[list[kostra.Word]], skip_rosetta: bool) -> list[Counter]:
-    """Per target: reading -> number of start settings under which it composes ('open' counted as key 'open')."""
+    """Per target: reading -> number of start settings under which it composes ('open' counted as key 'open',
+    readings with more distinct letters than usable items as key 'impossible')."""
     out = []
     tables = kostra.seam_tables(sk.pf, sk.rs)
     for target in targets:
@@ -253,6 +259,9 @@ def count_hits(device: kostra.Device, sk: kostra.Skeleton, targets: list[list[ko
         cache: dict = {}
         for reading in readings():
             if skip_rosetta and rosetta_covers(sk, reading):
+                continue
+            if not fits(device, sk, reading):
+                hits["impossible"] += 1
                 continue
             for s0 in range(device.n_settings):
                 result = composes(device, sk, s0, reading, options, cache)
@@ -299,12 +308,14 @@ def run(args: argparse.Namespace) -> None:
             nulls_of[sk.pf, sk.rs] = null_targets(fold, rng)
         manuscript = count_hits(device, sk, targets, not args.with_rosetta)
         record = {"manuscript": [dict(h) for h in manuscript]}
-        if any(sum(v for r, v in h.items() if r != "open") for h in manuscript):
+        if any(h.get("impossible") for h in manuscript):
+            record["impossible"] = f"{max(h.get('impossible', 0) for h in manuscript)} readings have more distinct letters than the {len(device.writing if sk.empty else device.always)} usable items"
+        if any(sum(v for r, v in h.items() if r not in ("open", "impossible")) for h in manuscript):
             wheels = [count_hits(kostra.shuffled_device(sk, seed), sk, targets, not args.with_rosetta) for seed in range(1, NULL_WHEELS + 1)]
-            record["null_wheels"] = [sum(sum(v for r, v in h.items() if r != "open") for h in w) for w in wheels]
-            record["null_targets"] = [sum(v for r, v in h.items() if r != "open") for h in count_hits(device, sk, nulls_of[sk.pf, sk.rs], False)]
+            record["null_wheels"] = [sum(sum(v for r, v in h.items() if r not in ("open", "impossible")) for h in w) for w in wheels]
+            record["null_targets"] = [sum(v for r, v in h.items() if r not in ("open", "impossible")) for h in count_hits(device, sk, nulls_of[sk.pf, sk.rs], False)]
             print(
-                f"   {sk.name}: manuscript {[sum(v for r, v in h.items() if r != 'open') for h in manuscript]} composing (reading x start), nulls: wheels {record['null_wheels']}, targets {record['null_targets']}",
+                f"   {sk.name}: manuscript {[sum(v for r, v in h.items() if r not in ('open', 'impossible')) for h in manuscript]} composing (reading x start), nulls: wheels {record['null_wheels']}, targets {record['null_targets']}",
                 flush=True,
             )
         state["configs"][sk.name] = record
@@ -351,7 +362,10 @@ def control(base: kostra.Skeleton, turn: str, variant: tuple[str, str, float]) -
         device = kostra.Device(branch)
         k = rng.choice(list(kostra.steps(device)))
         sk = replace(branch, step=k, seam=seam, seam_mode=mode, seam_prob=prob)
-        reading = rng.choice(readings())
+        possible = [r for r in readings() if fits(device, sk, r)]
+        if not possible:
+            return {"planted": f"{base.device_name} {turn} {variant}", "found": None, "why": f"impossible: {len(device.writing)} writing items, every reading has more distinct letters"}
+        reading = rng.choice(possible)
         letters = sorted(set("".join(reading)))
         items = list(device.writing)
         rng.shuffle(items)
@@ -378,12 +392,12 @@ def control(base: kostra.Skeleton, turn: str, variant: tuple[str, str, float]) -
 def print_summary(state: dict) -> None:
     rows = []
     for name, r in state["configs"].items():
-        book = sum(sum(v for k, v in h.items() if k != "open") for h in r["manuscript"])
+        book = sum(sum(v for k, v in h.items() if k not in ("open", "impossible")) for h in r["manuscript"])
         if book:
             rows.append((book, name, r))
     print(f"\n== summary: configurations {len(state['configs'])}, composing on the manuscript {len(rows)}", flush=True)
     for book, name, r in sorted(rows, reverse=True)[:SHOW]:
-        readings_hit = sorted({k for h in r["manuscript"] for k in h if k != "open"})
+        readings_hit = sorted({k for h in r["manuscript"] for k in h if k not in ("open", "impossible")})
         print(f"   {name}: {book} (reading x start); null wheels {r.get('null_wheels')}, null targets {r.get('null_targets')}; readings {readings_hit[:5]}", flush=True)
 
 
