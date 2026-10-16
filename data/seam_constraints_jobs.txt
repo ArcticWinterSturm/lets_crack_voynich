@@ -1,0 +1,30 @@
+seam_constraints: --form A --languages ofr
+seam_constraints: --form A --languages latin
+seam_constraints: --form A --languages frm
+seam_constraints: --form A --languages italianmed
+seam_constraints: --form A --languages castilian
+seam_constraints: --form A --languages occitan
+seam_constraints: --form A --languages mhg
+seam_constraints: --form A --languages oldczech
+seam_constraints: --form A --languages enhg
+seam_constraints: --form A --languages me
+seam_constraints: --form B --rs merge --languages ofr
+seam_constraints: --form B --rs merge --languages latin
+seam_constraints: --form B --rs merge --languages frm
+seam_constraints: --form B --rs merge --languages italianmed
+seam_constraints: --form B --rs merge --languages castilian
+seam_constraints: --form B --rs merge --languages occitan
+seam_constraints: --form B --rs merge --languages mhg
+seam_constraints: --form B --rs merge --languages oldczech
+seam_constraints: --form B --rs merge --languages enhg
+seam_constraints: --form B --rs merge --languages me
+seam_constraints: --form B --q keep --languages ofr
+seam_constraints: --form B --q keep --languages latin
+seam_constraints: --form B --q keep --languages frm
+seam_constraints: --form B --q keep --languages italianmed
+seam_constraints: --form B --q keep --languages castilian
+seam_constraints: --form B --q keep --languages occitan
+seam_constraints: --form B --q keep --languages mhg
+seam_constraints: --form B --q keep --languages oldczech
+seam_constraints: --form B --q keep --languages enhg
+seam_constraints: --form B --q keep --languages me

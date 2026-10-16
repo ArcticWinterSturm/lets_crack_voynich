@@ -1,0 +1,614 @@
+language tables: rows enumerated / letters, share of the rare rows bounded (delta); lift bounds at shares x = z = 0.2 and 0.4
+   ofr         letter rows 20/27, delta 0.015; Lmin 0.10 / 0.37, Lmax 2.88 / 1.74
+   ofr         word   rows 17/26, delta 0.004; Lmin 0.65 / 0.79, Lmax 1.65 / 1.23
+   latin       letter rows 20/28, delta 0.007; Lmin 0.10 / 0.34, Lmax 2.31 / 1.74
+   latin       word   rows 14/26, delta 0.004; Lmin 0.76 / 0.85, Lmax 1.37 / 1.14
+   frm         letter rows 20/27, delta 0.023; Lmin 0.05 / 0.34, Lmax 3.37 / 1.78
+   frm         word   rows 17/23, delta 0.004; Lmin 0.62 / 0.75, Lmax 1.70 / 1.23
+   italianmed  letter rows 20/26, delta 0.011; Lmin 0.03 / 0.30, Lmax 2.51 / 1.76
+   italianmed  word   rows 17/26, delta 0.005; Lmin 0.66 / 0.84, Lmax 1.52 / 1.20
+
+########## form B (hands 23), cut careful, q strip, rs keep: 11342 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 23: -d>a 5.57, -l>k 2.73, -n>y 2.16, -o>k 2.10, -r>a 2.59, -s>a 4.05, -d>e 0.32, -d>k 0.05, -d>sh 0.27, -k>o 0.46, -l>y 0.49, -n>k 0.12, -n>l 0.26, -n>s 0.42, -o>e 0.30, -o>o 0.24, -o>sh 0.20, -r>d 0.32, -r>k 0.25, -r>l 0.23, -r>s 0.43, -s>e 0.49, -y>a 0.12
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       ofr         letter open 
+      text       ofr         word   CUT  -n>k R 0.19 < 0.47 (ext R 0.46); -n>l R 0.18 < 0.40 (ext R 0.44); -r>k R 0.19 < 0.47 (ext R 0.47); -y>a R 0.10 < 0.59 (ext R 0.59)
+      text       latin       letter open 
+      text       latin       word   CUT  -l>k R 2.53 > 1.66 (ext R 1.21); -d>e R 0.25 < 0.57 (ext R 0.80); -d>k R 0.09 < 0.54 (ext R 0.67); -n>k R 0.19 < 0.67 (ext R 0.76); -n>l R 0.18 < 0.60 (ext R 0.83); -o>e R 0.24 < 0.54 (ext R 0.80); -r>l R 0.33 < 0.59 (ext R 0.72); -y>a R 0.10 < 0.73 (ext R 0.88); dropped, cut their own extreme: -r>d (ext R 0.26), -r>k (ext R 0.44)
+      text       frm         letter open 
+      text       frm         word   CUT  -n>k R 0.19 < 0.42 (ext R 0.48); -n>l R 0.18 < 0.36 (ext R 0.22); -r>k R 0.19 < 0.41 (ext R 0.51); -y>a R 0.10 < 0.53 (ext R 0.57)
+      text       italianmed  letter open 
+      text       italianmed  word   CUT  -l>k R 2.53 > 2.03 (ext R 1.57); -n>k R 0.19 < 0.44 (ext R 0.31); -n>l R 0.18 < 0.41 (ext R 0.39); dropped, cut their own extreme: -r>k (ext R 0.16), -y>a (ext R 0.67)
+      page       ofr         letter open 
+      page       ofr         word   CUT  -n>k R 0.19 < 0.47 (ext R 0.47); -n>l R 0.18 < 0.40 (ext R 0.58); -r>k R 0.19 < 0.47 (ext R 0.47); -y>a R 0.10 < 0.59 (ext R 0.57)
+      page       latin       letter open 
+      page       latin       word   CUT  -l>k R 2.53 > 1.66 (ext R 1.32); -d>e R 0.25 < 0.57 (ext R 0.46); -d>k R 0.09 < 0.54 (ext R 0.47); -n>k R 0.19 < 0.67 (ext R 0.83); -n>l R 0.18 < 0.60 (ext R 0.80); -o>e R 0.24 < 0.54 (ext R 0.66); -r>d R 0.34 < 0.60 (ext R 0.90); -r>l R 0.33 < 0.59 (ext R 0.69); -y>a R 0.10 < 0.73 (ext R 0.87); dropped, cut their own extreme: -r>k (ext R 0.55)
+      page       frm         letter open 
+      page       frm         word   CUT  -n>k R 0.19 < 0.42 (ext R 0.51); -n>l R 0.18 < 0.36 (ext R 0.39); -r>k R 0.19 < 0.41 (ext R 0.39); -y>a R 0.10 < 0.53 (ext R 0.55)
+      page       italianmed  letter open 
+      page       italianmed  word   CUT  -l>k R 2.53 > 2.03 (ext R 1.57); -n>k R 0.19 < 0.44 (ext R 0.26); -n>l R 0.18 < 0.41 (ext R 0.42); -r>k R 0.19 < 0.43 (ext R 0.31); -y>a R 0.10 < 0.68 (ext R 0.76)
+      line       ofr         letter open 
+      line       ofr         word   CUT  -n>k R 0.20 < 0.43 (ext R 0.50); -r>k R 0.20 < 0.44 (ext R 0.56); -y>a R 0.12 < 0.54 (ext R 0.60)
+      line       latin       letter open 
+      line       latin       word   CUT  -d>a R 3.73 > 2.74 (ext R 0.99); -l>k R 2.37 > 1.90 (ext R 1.46); -d>e R 0.25 < 0.65 (ext R 0.80); -n>l R 0.21 < 0.63 (ext R 0.78); -o>e R 0.25 < 0.65 (ext R 0.52); -o>o R 0.44 < 0.69 (ext R 0.73); -r>k R 0.20 < 0.66 (ext R 0.80); -y>a R 0.12 < 0.71 (ext R 0.92); dropped, cut their own extreme: -n>k (ext R 0.45), -r>d (ext R 0.29)
+      line       frm         letter open 
+      line       frm         word   CUT  -n>k R 0.20 < 0.38 (ext R 0.47); -r>k R 0.20 < 0.39 (ext R 0.38); -y>a R 0.12 < 0.48 (ext R 0.47)
+      line       italianmed  letter open 
+      line       italianmed  word   CUT  -y>a R 0.12 < 0.58 (ext R 0.71); dropped, cut their own extreme: -n>k (ext R 0.24), -r>k (ext R 0.25)
+      page_place ofr         letter open 
+      page_place ofr         word   CUT  -n>k R 0.20 < 0.42 (ext R 0.50); -n>l R 0.19 < 0.37 (ext R 0.51); -r>k R 0.20 < 0.41 (ext R 0.45); -y>a R 0.11 < 0.55 (ext R 0.62)
+      page_place latin       letter open 
+      page_place latin       word   CUT  -d>e R 0.26 < 0.57 (ext R 0.95); -d>k R 0.10 < 0.51 (ext R 0.36); -n>k R 0.20 < 0.64 (ext R 0.67); -n>l R 0.19 < 0.58 (ext R 0.78); -o>e R 0.24 < 0.58 (ext R 0.61); -r>k R 0.20 < 0.63 (ext R 0.55); -r>l R 0.33 < 0.58 (ext R 0.76); dropped, cut their own extreme: -y>a (ext R 0.42)
+      page_place frm         letter open 
+      page_place frm         word   CUT  -n>k R 0.20 < 0.37 (ext R 0.44); -y>a R 0.11 < 0.49 (ext R 0.48)
+      page_place italianmed  letter open 
+      page_place italianmed  word   CUT  -n>k R 0.20 < 0.41 (ext R 0.35); -n>l R 0.19 < 0.37 (ext R 0.39); -y>a R 0.11 < 0.61 (ext R 0.69)
+
+   controls on the skeleton of the odd pages: sound must stay open, power must be CUT
+      text       ofr         letter sound open, power CUT -> passed
+      page       ofr         letter sound open, power open (blind) -> FAILED
+      line       ofr         letter sound open, power open (blind) -> FAILED
+      page_place ofr         letter sound open, power open (blind) -> FAILED
+      text       ofr         word   sound open, power CUT -> passed
+      page       ofr         word   sound open, power CUT -> passed
+      line       ofr         word   sound open, power CUT -> passed
+      page_place ofr         word   sound open, power CUT -> passed
+      text       latin       letter sound open, power open (blind) -> FAILED
+      page       latin       letter sound open, power open (blind) -> FAILED
+      line       latin       letter sound open, power open (blind) -> FAILED
+      page_place latin       letter sound open, power open (blind) -> FAILED
+      text       latin       word   sound open, power CUT -> passed
+      page       latin       word   sound open, power CUT -> passed
+      line       latin       word   sound open, power CUT -> passed
+      page_place latin       word   sound open, power CUT -> passed
+      text       frm         letter sound open, power open (blind) -> FAILED
+      page       frm         letter sound open, power open (blind) -> FAILED
+      line       frm         letter sound open, power open (blind) -> FAILED
+      page_place frm         letter sound open, power open (blind) -> FAILED
+      text       frm         word   sound open, power CUT -> passed
+      page       frm         word   sound open, power CUT -> passed
+      line       frm         word   sound open, power CUT -> passed
+      page_place frm         word   sound open, power CUT -> passed
+      text       italianmed  letter sound open, power open (blind) -> FAILED
+      page       italianmed  letter sound open, power open (blind) -> FAILED
+      line       italianmed  letter sound open, power open (blind) -> FAILED
+      page_place italianmed  letter sound open, power open (blind) -> FAILED
+      text       italianmed  word   sound open, power CUT -> passed
+      page       italianmed  word   sound open, power CUT -> passed
+      line       italianmed  word   sound open, power CUT -> passed
+      page_place italianmed  word   sound open, power CUT -> passed
+
+########## form B (hands 23), cut loose, q strip, rs keep: 11810 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 23: -e>d 3.50, -e>k 3.51, -l>k 2.47, -o>d 4.99, -r>a 3.25, -d>k 0.09, -e>a 0.04, -e>e 0.43, -e>l 0.03, -e>o 0.49, -e>sh 0.26, -l>y 0.45, -n>k 0.10, -n>l 0.27, -n>s 0.42, -o>e 0.27, -o>o 0.23, -o>sh 0.20, -r>d 0.21, -r>k 0.21, -r>l 0.24, -r>s 0.43, -y>a 0.15
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       ofr         letter open 
+      text       ofr         word   CUT  -e>a R 0.03 < 0.28 (ext R 0.52); -n>k R 0.16 < 0.48 (ext R 0.61); -n>l R 0.20 < 0.39 (ext R 0.55); -r>d R 0.24 < 0.42 (ext R 0.43); -r>k R 0.17 < 0.47 (ext R 0.62); -y>a R 0.12 < 0.55 (ext R 0.56)
+      text       latin       letter open 
+      text       latin       word   CUT  -l>k R 2.30 > 1.61 (ext R 1.57); -e>a R 0.03 < 0.58 (ext R 0.68); -e>e R 0.37 < 0.61 (ext R 0.61); -n>l R 0.20 < 0.59 (ext R 0.95); -o>e R 0.24 < 0.55 (ext R 0.58); -y>a R 0.12 < 0.70 (ext R 0.93); dropped, cut their own extreme: -n>k (ext R 0.44), -r>d (ext R 0.39), -r>k (ext R 0.40)
+      text       frm         letter open 
+      text       frm         word   CUT  -e>a R 0.03 < 0.23 (ext R 0.28); -n>k R 0.16 < 0.42 (ext R 0.46); -r>k R 0.17 < 0.41 (ext R 0.29); -y>a R 0.12 < 0.50 (ext R 0.46)
+      text       italianmed  letter open 
+      text       italianmed  word   CUT  -e>a R 0.03 < 0.18 (ext R 0.19); -n>k R 0.16 < 0.42 (ext R 0.42); -n>l R 0.20 < 0.39 (ext R 0.28); -r>k R 0.17 < 0.40 (ext R 0.28); -y>a R 0.12 < 0.64 (ext R 0.79)
+      page       ofr         letter open 
+      page       ofr         word   CUT  -e>a R 0.03 < 0.28 (ext R 0.37); -n>k R 0.16 < 0.48 (ext R 0.48); -n>l R 0.20 < 0.39 (ext R 0.45); -r>d R 0.24 < 0.42 (ext R 0.44); -r>k R 0.17 < 0.47 (ext R 0.54); dropped, cut their own extreme: -y>a (ext R 0.49)
+      page       latin       letter open 
+      page       latin       word   CUT  -l>k R 2.30 > 1.61 (ext R 1.34); -e>a R 0.03 < 0.58 (ext R 0.60); -e>e R 0.37 < 0.61 (ext R 0.72); -n>l R 0.20 < 0.59 (ext R 0.68); -o>e R 0.24 < 0.55 (ext R 0.71); -r>d R 0.24 < 0.65 (ext R 0.75); -y>a R 0.12 < 0.70 (ext R 0.96); dropped, cut their own extreme: -n>k (ext R 0.37), -r>k (ext R 0.54)
+      page       frm         letter open 
+      page       frm         word   CUT  -e>a R 0.03 < 0.23 (ext R 0.14); -n>k R 0.16 < 0.42 (ext R 0.45); -r>k R 0.17 < 0.41 (ext R 0.33); -y>a R 0.12 < 0.50 (ext R 0.48)
+      page       italianmed  letter open 
+      page       italianmed  word   CUT  -e>a R 0.03 < 0.18 (ext R 0.27); -n>k R 0.16 < 0.42 (ext R 0.29); -n>l R 0.20 < 0.39 (ext R 0.35); -r>k R 0.17 < 0.40 (ext R 0.29); -y>a R 0.12 < 0.64 (ext R 0.85)
+      line       ofr         letter open 
+      line       ofr         word   CUT  -e>a R 0.04 < 0.31 (ext R 0.70); -n>k R 0.17 < 0.44 (ext R 0.63); -r>d R 0.25 < 0.45 (ext R 0.43); -r>k R 0.18 < 0.44 (ext R 0.38); -y>a R 0.15 < 0.51 (ext R 0.56)
+      line       latin       letter open 
+      line       latin       word   CUT  -r>a R 2.42 > 2.09 (ext R 1.09); -e>a R 0.04 < 0.60 (ext R 0.76); -e>e R 0.32 < 0.67 (ext R 0.60); -n>k R 0.17 < 0.66 (ext R 0.85); -o>e R 0.25 < 0.63 (ext R 0.63); -o>o R 0.43 < 0.68 (ext R 0.70); -r>k R 0.18 < 0.66 (ext R 0.89); -y>a R 0.15 < 0.69 (ext R 0.84); dropped, cut their own extreme: -n>l (ext R 0.42), -r>d (ext R 0.49)
+      line       frm         letter open 
+      line       frm         word   CUT  -e>a R 0.04 < 0.25 (ext R 0.32); -n>k R 0.17 < 0.38 (ext R 0.40); -r>k R 0.18 < 0.38 (ext R 0.34); -y>a R 0.15 < 0.46 (ext R 0.49)
+      line       italianmed  letter open 
+      line       italianmed  word   CUT  -e>a R 0.04 < 0.24 (ext R 0.14); -n>k R 0.17 < 0.40 (ext R 0.36); -r>d R 0.25 < 0.42 (ext R 0.36); -r>k R 0.18 < 0.41 (ext R 0.25); -y>a R 0.15 < 0.56 (ext R 0.87)
+      page_place ofr         letter open 
+      page_place ofr         word   CUT  -e>a R 0.04 < 0.27 (ext R 0.30); -n>k R 0.17 < 0.43 (ext R 0.49); -r>d R 0.24 < 0.41 (ext R 0.45); -r>k R 0.18 < 0.41 (ext R 0.55); -y>a R 0.14 < 0.51 (ext R 0.56)
+      page_place latin       letter open 
+      page_place latin       word   CUT  -e>a R 0.04 < 0.56 (ext R 0.73); -e>e R 0.38 < 0.59 (ext R 0.70); -n>k R 0.17 < 0.65 (ext R 0.73); -n>l R 0.20 < 0.56 (ext R 0.75); -o>e R 0.25 < 0.57 (ext R 0.50); -r>d R 0.24 < 0.62 (ext R 0.75); -r>k R 0.18 < 0.64 (ext R 0.79); -y>a R 0.14 < 0.67 (ext R 0.94)
+      page_place frm         letter open 
+      page_place frm         word   CUT  -e>a R 0.04 < 0.23 (ext R 0.22); -n>k R 0.17 < 0.38 (ext R 0.36); -r>k R 0.18 < 0.35 (ext R 0.32); -y>a R 0.14 < 0.45 (ext R 0.45)
+      page_place italianmed  letter open 
+      page_place italianmed  word   CUT  -n>k R 0.17 < 0.39 (ext R 0.34); -y>a R 0.14 < 0.58 (ext R 0.94); dropped, cut their own extreme: -e>a (ext R 0.03), -r>k (ext R 0.17)
+
+########## form B (hands 23), cut pieces, q strip, rs keep: 12256 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 25: -e>d 3.70, -e>k 3.21, -l>k 2.36, -n>y 2.28, -o>d 4.74, -r>a 3.36, -d>k 0.23, -e>a 0.04, -e>l 0.02, -e>o 0.41, -e>sh 0.29, -l>y 0.50, -n>d 0.49, -n>k 0.10, -n>l 0.28, -n>s 0.42, -o>e 0.29, -o>o 0.21, -o>sh 0.17, -r>d 0.21, -r>k 0.20, -r>l 0.25, -r>s 0.45, -s>e 0.49, -y>a 0.15
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       ofr         letter open 
+      text       ofr         word   CUT  -e>a R 0.03 < 0.32 (ext R 0.40); -n>k R 0.16 < 0.48 (ext R 0.51); -n>l R 0.20 < 0.39 (ext R 0.56); -r>d R 0.22 < 0.43 (ext R 0.52); -r>k R 0.16 < 0.47 (ext R 0.70); -y>a R 0.12 < 0.55 (ext R 0.61)
+      text       latin       letter open 
+      text       latin       word   CUT  -e>a R 0.03 < 0.59 (ext R 0.67); -e>l R 0.06 < 0.51 (ext R 0.79); -e>o R 0.38 < 0.68 (ext R 0.69); -n>k R 0.16 < 0.68 (ext R 0.84); -n>l R 0.20 < 0.60 (ext R 0.72); -o>e R 0.25 < 0.58 (ext R 0.69); -r>d R 0.22 < 0.65 (ext R 0.60); dropped, cut their own extreme: -l>k (ext R 1.76), -r>k (ext R 0.42), -r>l (ext R 0.51), -y>a (ext R 0.40)
+      text       frm         letter open 
+      text       frm         word   CUT  -e>a R 0.03 < 0.25 (ext R 0.36); -n>k R 0.16 < 0.42 (ext R 0.34); -r>d R 0.22 < 0.39 (ext R 0.40); -r>k R 0.16 < 0.41 (ext R 0.28); -y>a R 0.12 < 0.49 (ext R 0.46)
+      text       italianmed  letter open 
+      text       italianmed  word   CUT  -e>a R 0.03 < 0.20 (ext R 0.62); -r>d R 0.22 < 0.39 (ext R 0.18); -r>k R 0.16 < 0.39 (ext R 0.30); -y>a R 0.12 < 0.64 (ext R 0.73); dropped, cut their own extreme: -n>k (ext R 0.16)
+      page       ofr         letter open 
+      page       ofr         word   CUT  -e>a R 0.03 < 0.32 (ext R 0.34); -n>k R 0.16 < 0.48 (ext R 0.70); -n>l R 0.20 < 0.39 (ext R 0.50); -r>d R 0.22 < 0.43 (ext R 0.42); -r>k R 0.16 < 0.47 (ext R 0.44); -y>a R 0.12 < 0.55 (ext R 0.53)
+      page       latin       letter open 
+      page       latin       word   CUT  -l>k R 2.17 > 1.57 (ext R 1.42); -e>a R 0.03 < 0.59 (ext R 0.61); -e>l R 0.06 < 0.51 (ext R 0.70); -e>o R 0.38 < 0.68 (ext R 0.71); -n>k R 0.16 < 0.68 (ext R 0.84); -n>l R 0.20 < 0.60 (ext R 0.88); -o>e R 0.25 < 0.58 (ext R 0.62); -r>d R 0.22 < 0.65 (ext R 0.81); -r>k R 0.16 < 0.68 (ext R 0.78); -y>a R 0.12 < 0.70 (ext R 0.86); dropped, cut their own extreme: -r>l (ext R 0.52)
+      page       frm         letter open 
+      page       frm         word   CUT  -e>a R 0.03 < 0.25 (ext R 0.29); -n>k R 0.16 < 0.42 (ext R 0.47); -r>d R 0.22 < 0.39 (ext R 0.29); -r>k R 0.16 < 0.41 (ext R 0.29); -y>a R 0.12 < 0.49 (ext R 0.54)
+      page       italianmed  letter open 
+      page       italianmed  word   CUT  -e>a R 0.03 < 0.20 (ext R 0.72); -n>k R 0.16 < 0.40 (ext R 0.23); -r>d R 0.22 < 0.39 (ext R 0.20); -r>k R 0.16 < 0.39 (ext R 0.20); -y>a R 0.12 < 0.64 (ext R 0.78)
+      line       ofr         letter open 
+      line       ofr         word   CUT  -e>a R 0.04 < 0.31 (ext R 0.51); -n>k R 0.17 < 0.43 (ext R 0.49); -r>d R 0.23 < 0.45 (ext R 0.49); -r>k R 0.17 < 0.44 (ext R 0.64); -y>a R 0.15 < 0.51 (ext R 0.65)
+      line       latin       letter open 
+      line       latin       word   CUT  -r>a R 2.54 > 2.12 (ext R 1.02); -e>a R 0.04 < 0.60 (ext R 0.80); -e>o R 0.42 < 0.68 (ext R 0.71); -n>d R 0.44 < 0.67 (ext R 0.86); -n>k R 0.17 < 0.66 (ext R 0.58); -n>l R 0.23 < 0.62 (ext R 0.81); -o>e R 0.25 < 0.63 (ext R 1.34); -o>o R 0.40 < 0.67 (ext R 0.88); -r>d R 0.23 < 0.66 (ext R 0.88); dropped, cut their own extreme: -r>k (ext R 0.42), -y>a (ext R 0.43)
+      line       frm         letter open 
+      line       frm         word   CUT  -e>a R 0.04 < 0.26 (ext R 0.25); -n>k R 0.17 < 0.38 (ext R 0.40); -r>d R 0.23 < 0.39 (ext R 0.29); -r>k R 0.17 < 0.39 (ext R 0.34); -y>a R 0.15 < 0.46 (ext R 0.50)
+      line       italianmed  letter open 
+      line       italianmed  word   CUT  -n>k R 0.17 < 0.39 (ext R 0.28); -r>d R 0.23 < 0.43 (ext R 0.33); -r>k R 0.17 < 0.41 (ext R 0.32); -y>a R 0.15 < 0.56 (ext R 0.64); dropped, cut their own extreme: -e>a (ext R 0.04)
+      page_place ofr         letter open 
+      page_place ofr         word   CUT  -e>a R 0.03 < 0.27 (ext R 0.38); -n>k R 0.17 < 0.43 (ext R 0.54); -r>d R 0.23 < 0.41 (ext R 0.56); -r>k R 0.17 < 0.42 (ext R 0.44); -y>a R 0.14 < 0.51 (ext R 0.59)
+      page_place latin       letter open 
+      page_place latin       word   CUT  -e>a R 0.03 < 0.56 (ext R 0.67); -e>l R 0.07 < 0.48 (ext R 0.81); -e>o R 0.38 < 0.66 (ext R 0.91); -n>k R 0.17 < 0.65 (ext R 0.81); -n>l R 0.20 < 0.56 (ext R 0.88); -o>e R 0.25 < 0.60 (ext R 0.86); -r>d R 0.23 < 0.63 (ext R 0.77); -r>k R 0.17 < 0.65 (ext R 0.87); -y>a R 0.14 < 0.67 (ext R 0.99)
+      page_place frm         letter open 
+      page_place frm         word   CUT  -e>a R 0.03 < 0.23 (ext R 0.23); -n>k R 0.17 < 0.38 (ext R 0.35); -r>k R 0.17 < 0.36 (ext R 0.42); -y>a R 0.14 < 0.45 (ext R 0.53)
+      page_place italianmed  letter open 
+      page_place italianmed  word   CUT  -e>a R 0.03 < 0.20 (ext R 0.24); -n>k R 0.17 < 0.38 (ext R 0.25); -r>d R 0.23 < 0.38 (ext R 0.33); -r>k R 0.17 < 0.37 (ext R 0.31); -y>a R 0.14 < 0.58 (ext R 0.77)
+
+########## form B (hands 23), cut standing, q strip, rs keep: 10470 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 14: -l>k 2.55, -r>a 3.08, -e>e 0.29, -n>k 0.15, -n>l 0.23, -n>s 0.41, -o>e 0.36, -o>o 0.28, -o>sh 0.26, -r>d 0.32, -r>k 0.33, -r>l 0.23, -r>s 0.45, -y>a 0.16
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       ofr         letter open 
+      text       ofr         word   CUT  -n>k R 0.24 < 0.44 (ext R 0.47); -n>l R 0.17 < 0.43 (ext R 0.51); -y>a R 0.14 < 0.56 (ext R 0.58)
+      text       latin       letter open 
+      text       latin       word   CUT  -n>l R 0.17 < 0.62 (ext R 0.76); -o>e R 0.28 < 0.55 (ext R 0.79); -r>d R 0.33 < 0.61 (ext R 0.95); -r>k R 0.26 < 0.66 (ext R 0.63); -r>l R 0.33 < 0.60 (ext R 0.57); dropped, cut their own extreme: -n>k (ext R 0.44), -y>a (ext R 0.62)
+      text       frm         letter open 
+      text       frm         word   CUT  -n>k R 0.24 < 0.41 (ext R 0.38); -n>l R 0.17 < 0.40 (ext R 0.40); -y>a R 0.14 < 0.48 (ext R 0.50)
+      text       italianmed  letter open 
+      text       italianmed  word   CUT  -n>k R 0.24 < 0.46 (ext R 0.45); -n>l R 0.17 < 0.44 (ext R 0.39); -y>a R 0.14 < 0.66 (ext R 0.81)
+      page       ofr         letter open 
+      page       ofr         word   CUT  -n>k R 0.24 < 0.44 (ext R 0.43); -n>l R 0.17 < 0.43 (ext R 0.51); -y>a R 0.14 < 0.56 (ext R 0.61)
+      page       latin       letter open 
+      page       latin       word   CUT  -o>e R 0.28 < 0.55 (ext R 0.52); -r>d R 0.33 < 0.61 (ext R 0.80); -r>k R 0.26 < 0.66 (ext R 0.89); -r>l R 0.33 < 0.60 (ext R 0.61); -y>a R 0.14 < 0.70 (ext R 0.85); dropped, cut their own extreme: -n>k (ext R 0.37), -n>l (ext R 0.51)
+      page       frm         letter open 
+      page       frm         word   CUT  -n>k R 0.24 < 0.41 (ext R 0.35); -y>a R 0.14 < 0.48 (ext R 0.47); dropped, cut their own extreme: -n>l (ext R 0.29)
+      page       italianmed  letter open 
+      page       italianmed  word   CUT  -n>k R 0.24 < 0.46 (ext R 0.42); -n>l R 0.17 < 0.44 (ext R 0.36); -y>a R 0.14 < 0.66 (ext R 0.80)
+      line       ofr         letter open 
+      line       ofr         word   CUT  -n>k R 0.27 < 0.43 (ext R 0.45); -n>l R 0.19 < 0.44 (ext R 0.57); -r>k R 0.26 < 0.44 (ext R 0.46); -y>a R 0.16 < 0.53 (ext R 0.63)
+      line       latin       letter open 
+      line       latin       word   CUT  -r>a R 2.33 > 1.97 (ext R 1.62); -n>l R 0.19 < 0.66 (ext R 0.70); -o>e R 0.29 < 0.66 (ext R 0.37); -o>o R 0.48 < 0.70 (ext R 0.71); -r>d R 0.33 < 0.66 (ext R 0.82); -y>a R 0.16 < 0.70 (ext R 1.02); dropped, cut their own extreme: -n>k (ext R 0.48), -r>k (ext R 0.26)
+      line       frm         letter open 
+      line       frm         word   CUT  -y>a R 0.16 < 0.47 (ext R 0.56); dropped, cut their own extreme: -n>l (ext R 0.29)
+      line       italianmed  letter open 
+      line       italianmed  word   CUT  -n>l R 0.19 < 0.44 (ext R 0.41); -y>a R 0.16 < 0.59 (ext R 0.67)
+      page_place ofr         letter open 
+      page_place ofr         word   CUT  -n>k R 0.25 < 0.40 (ext R 0.52); -n>l R 0.17 < 0.40 (ext R 0.51); -y>a R 0.15 < 0.51 (ext R 0.63)
+      page_place latin       letter open 
+      page_place latin       word   CUT  -n>l R 0.17 < 0.61 (ext R 0.53); -o>e R 0.29 < 0.58 (ext R 0.52); -r>d R 0.33 < 0.59 (ext R 0.66); -r>l R 0.33 < 0.59 (ext R 0.82); -y>a R 0.15 < 0.66 (ext R 0.85); dropped, cut their own extreme: -n>k (ext R 0.51), -r>k (ext R 0.25)
+      page_place frm         letter open 
+      page_place frm         word   CUT  -n>l R 0.17 < 0.36 (ext R 0.36); -y>a R 0.15 < 0.46 (ext R 0.48)
+      page_place italianmed  letter open 
+      page_place italianmed  word   CUT  -n>k R 0.25 < 0.42 (ext R 0.34); -n>l R 0.17 < 0.42 (ext R 0.37); -y>a R 0.15 < 0.60 (ext R 0.65)
+
+########## form B (hands 23), cut bucket, q strip, rs keep: 9278 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 12: -l>k 2.61, -r>a 3.27, -e>e 0.29, -n>k 0.18, -n>l 0.23, -o>e 0.36, -o>o 0.17, -r>d 0.34, -r>k 0.39, -r>l 0.21, -s>e 0.50, -y>a 0.17
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       ofr         letter open 
+      text       ofr         word   CUT  -n>l R 0.15 < 0.44 (ext R 0.61); -y>a R 0.14 < 0.58 (ext R 0.69)
+      text       latin       letter open 
+      text       latin       word   CUT  -n>l R 0.15 < 0.63 (ext R 0.79); -o>o R 0.37 < 0.63 (ext R 0.72); -r>d R 0.33 < 0.61 (ext R 0.93); -r>k R 0.31 < 0.62 (ext R 0.92); -r>l R 0.30 < 0.60 (ext R 1.05); -y>a R 0.14 < 0.71 (ext R 0.74); dropped, cut their own extreme: -n>k (ext R 0.40)
+      text       frm         letter open 
+      text       frm         word   CUT  -n>l R 0.15 < 0.40 (ext R 0.54); -y>a R 0.14 < 0.49 (ext R 0.48)
+      text       italianmed  letter open 
+      text       italianmed  word   CUT  -n>k R 0.30 < 0.49 (ext R 0.45); -n>l R 0.15 < 0.47 (ext R 0.51); -y>a R 0.14 < 0.67 (ext R 0.77)
+      page       ofr         letter open 
+      page       ofr         word   CUT  -n>l R 0.15 < 0.44 (ext R 0.49); -y>a R 0.14 < 0.58 (ext R 0.72)
+      page       latin       letter open 
+      page       latin       word   CUT  -n>k R 0.30 < 0.62 (ext R 0.75); -n>l R 0.15 < 0.63 (ext R 0.89); -o>o R 0.37 < 0.63 (ext R 0.91); -r>d R 0.33 < 0.61 (ext R 0.82); -r>k R 0.31 < 0.62 (ext R 0.69); -r>l R 0.30 < 0.60 (ext R 0.68); dropped, cut their own extreme: -y>a (ext R 0.53)
+      page       frm         letter open 
+      page       frm         word   CUT  -n>l R 0.15 < 0.40 (ext R 0.47); -y>a R 0.14 < 0.49 (ext R 0.48)
+      page       italianmed  letter open 
+      page       italianmed  word   CUT  -n>k R 0.30 < 0.49 (ext R 0.54); -n>l R 0.15 < 0.47 (ext R 0.76); dropped, cut their own extreme: -y>a (ext R 0.63)
+      line       ofr         letter open 
+      line       ofr         word   CUT  -n>l R 0.16 < 0.47 (ext R 0.56); -y>a R 0.17 < 0.55 (ext R 0.74)
+      line       latin       letter open 
+      line       latin       word   CUT  -r>a R 2.23 > 1.78 (ext R 1.36); -n>l R 0.16 < 0.67 (ext R 0.53); -o>o R 0.40 < 0.70 (ext R 0.78); -r>d R 0.34 < 0.66 (ext R 0.61); -r>k R 0.32 < 0.66 (ext R 0.73); -r>l R 0.37 < 0.64 (ext R 0.72); -y>a R 0.17 < 0.72 (ext R 0.73); dropped, cut their own extreme: -n>k (ext R 0.37)
+      line       frm         letter open 
+      line       frm         word   CUT  -n>l R 0.16 < 0.42 (ext R 0.53); -y>a R 0.17 < 0.49 (ext R 0.53)
+      line       italianmed  letter open 
+      line       italianmed  word   CUT  -n>l R 0.16 < 0.48 (ext R 0.42); -y>a R 0.17 < 0.61 (ext R 0.68)
+      page_place ofr         letter open 
+      page_place ofr         word   CUT  -n>l R 0.15 < 0.40 (ext R 0.48); -y>a R 0.16 < 0.53 (ext R 0.74)
+      page_place latin       letter open 
+      page_place latin       word   CUT  -n>l R 0.15 < 0.60 (ext R 0.65); -r>d R 0.34 < 0.59 (ext R 0.64); -r>k R 0.32 < 0.59 (ext R 0.80); -r>l R 0.30 < 0.59 (ext R 0.66); -y>a R 0.16 < 0.68 (ext R 0.76); dropped, cut their own extreme: -n>k (ext R 0.53)
+      page_place frm         letter open 
+      page_place frm         word   CUT  -n>l R 0.15 < 0.36 (ext R 0.43); -y>a R 0.16 < 0.47 (ext R 0.61)
+      page_place italianmed  letter open 
+      page_place italianmed  word   CUT  -n>l R 0.15 < 0.42 (ext R 0.68); -y>a R 0.16 < 0.60 (ext R 0.64)
+
+########## summary: in how many of the 5 cuts (careful, loose, pieces, standing, bucket) the family is CUT
+   text       letter ofr 0/5  latin 0/5  frm 0/5  italianmed 0/5
+   text       word   ofr 5/5  latin 5/5  frm 5/5  italianmed 5/5
+   page       letter ofr 0/5  latin 0/5  frm 0/5  italianmed 0/5
+   page       word   ofr 5/5  latin 5/5  frm 5/5  italianmed 5/5
+   line       letter ofr 0/5  latin 0/5  frm 0/5  italianmed 0/5
+   line       word   ofr 5/5  latin 5/5  frm 5/5  italianmed 5/5
+   page_place letter ofr 0/5  latin 0/5  frm 0/5  italianmed 0/5
+   page_place word   ofr 5/5  latin 5/5  frm 5/5  italianmed 5/5
+language tables: rows enumerated / letters, share of the rare rows bounded (delta); lift bounds at shares x = z = 0.2 and 0.4
+   castilian   letter rows 20/26, delta 0.023; Lmin 0.02 / 0.18, Lmax 3.35 / 2.03
+   castilian   word   rows 13/24, delta 0.005; Lmin 0.67 / 0.85, Lmax 1.42 / 1.17
+   occitan     letter rows 20/26, delta 0.020; Lmin 0.09 / 0.22, Lmax 2.94 / 1.85
+   occitan     word   rows 19/26, delta 0.004; Lmin 0.53 / 0.79, Lmax 1.58 / 1.22
+   mhg         letter rows 20/34, delta 0.019; Lmin 0.09 / 0.33, Lmax 3.17 / 1.84
+   mhg         word   rows 20/34, delta 0.008; Lmin 0.67 / 0.87, Lmax 1.47 / 1.16
+
+########## form B (hands 23), cut careful, q strip, rs keep: 11342 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 23: -d>a 5.57, -l>k 2.73, -n>y 2.16, -o>k 2.10, -r>a 2.59, -s>a 4.05, -d>e 0.32, -d>k 0.05, -d>sh 0.27, -k>o 0.46, -l>y 0.49, -n>k 0.12, -n>l 0.26, -n>s 0.42, -o>e 0.30, -o>o 0.24, -o>sh 0.20, -r>d 0.32, -r>k 0.25, -r>l 0.23, -r>s 0.43, -s>e 0.49, -y>a 0.12
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       castilian   letter open 
+      text       castilian   word   CUT  -l>k R 2.53 > 1.93 (ext R 1.43); -n>k R 0.19 < 0.58 (ext R 0.57); -n>l R 0.18 < 0.52 (ext R 0.63); -r>k R 0.19 < 0.55 (ext R 0.42); -y>a R 0.10 < 0.67 (ext R 0.72)
+      text       occitan     letter open 
+      text       occitan     word   CUT  -l>k R 2.53 > 1.92 (ext R 1.58); -n>k R 0.19 < 0.49 (ext R 0.71); -n>l R 0.18 < 0.44 (ext R 0.66); dropped, cut their own extreme: -r>k (ext R 0.23), -y>a (ext R 0.34)
+      text       mhg         letter open 
+      text       mhg         word   CUT  -l>k R 2.53 > 2.05 (ext R 1.23); -n>k R 0.19 < 0.54 (ext R 0.69); -n>l R 0.18 < 0.49 (ext R 0.45); -y>a R 0.10 < 0.70 (ext R 0.75); dropped, cut their own extreme: -r>k (ext R 0.43)
+      page       castilian   letter open 
+      page       castilian   word   CUT  -l>k R 2.53 > 1.93 (ext R 1.49); -n>k R 0.19 < 0.58 (ext R 0.73); -n>l R 0.18 < 0.52 (ext R 0.61); -r>k R 0.19 < 0.55 (ext R 0.54); -y>a R 0.10 < 0.67 (ext R 0.74)
+      page       occitan     letter open 
+      page       occitan     word   CUT  -l>k R 2.53 > 1.92 (ext R 1.55); -n>l R 0.18 < 0.44 (ext R 0.49); -y>a R 0.10 < 0.59 (ext R 0.69); dropped, cut their own extreme: -n>k (ext R 0.21), -r>k (ext R 0.21)
+      page       mhg         letter open 
+      page       mhg         word   CUT  -l>k R 2.53 > 2.05 (ext R 1.41); -n>k R 0.19 < 0.54 (ext R 0.54); -r>k R 0.19 < 0.55 (ext R 0.55); -y>a R 0.10 < 0.70 (ext R 0.78); dropped, cut their own extreme: -n>l (ext R 0.32)
+      line       castilian   letter open 
+      line       castilian   word   CUT  -n>k R 0.20 < 0.54 (ext R 0.69); -n>l R 0.21 < 0.52 (ext R 0.58); -r>k R 0.20 < 0.54 (ext R 0.76); -y>a R 0.12 < 0.62 (ext R 0.68)
+      line       occitan     letter open 
+      line       occitan     word   CUT  -n>k R 0.20 < 0.46 (ext R 0.56); -n>l R 0.21 < 0.44 (ext R 0.40); -r>k R 0.20 < 0.46 (ext R 0.57); -y>a R 0.12 < 0.55 (ext R 0.84)
+      line       mhg         letter open 
+      line       mhg         word   CUT  -d>e R 0.25 < 0.48 (ext R 0.88); -n>k R 0.20 < 0.53 (ext R 0.52); -n>l R 0.21 < 0.50 (ext R 0.63); -y>a R 0.12 < 0.64 (ext R 0.77); dropped, cut their own extreme: -r>k (ext R 0.40)
+      page_place castilian   letter open 
+      page_place castilian   word   CUT  -n>k R 0.20 < 0.53 (ext R 0.61); -n>l R 0.19 < 0.49 (ext R 0.62); -r>k R 0.20 < 0.51 (ext R 0.74); -y>a R 0.11 < 0.63 (ext R 0.71)
+      page_place occitan     letter open 
+      page_place occitan     word   CUT  -n>l R 0.19 < 0.41 (ext R 0.41); dropped, cut their own extreme: -n>k (ext R 0.24), -r>k (ext R 0.19), -y>a (ext R 0.35)
+      page_place mhg         letter open 
+      page_place mhg         word   CUT  -n>k R 0.20 < 0.50 (ext R 0.53); -n>l R 0.19 < 0.45 (ext R 0.38); -r>k R 0.20 < 0.49 (ext R 0.53); -y>a R 0.11 < 0.65 (ext R 0.77)
+
+   controls on the skeleton of the odd pages: sound must stay open, power must be CUT
+      text       castilian   letter sound open, power open (blind) -> FAILED
+      page       castilian   letter sound open, power open (blind) -> FAILED
+      line       castilian   letter sound open, power open (blind) -> FAILED
+      page_place castilian   letter sound open, power open (blind) -> FAILED
+      text       castilian   word   sound open, power CUT -> passed
+      page       castilian   word   sound open, power CUT -> passed
+      line       castilian   word   sound open, power CUT -> passed
+      page_place castilian   word   sound open, power CUT -> passed
+      text       occitan     letter sound open, power open (blind) -> FAILED
+      page       occitan     letter sound open, power open (blind) -> FAILED
+      line       occitan     letter sound open, power open (blind) -> FAILED
+      page_place occitan     letter sound open, power open (blind) -> FAILED
+      text       occitan     word   sound open, power CUT -> passed
+      page       occitan     word   sound open, power CUT -> passed
+      line       occitan     word   sound open, power CUT -> passed
+      page_place occitan     word   sound open, power CUT -> passed
+      text       mhg         letter sound open, power open (blind) -> FAILED
+      page       mhg         letter sound open, power open (blind) -> FAILED
+      line       mhg         letter sound open, power open (blind) -> FAILED
+      page_place mhg         letter sound open, power open (blind) -> FAILED
+      text       mhg         word   sound open, power CUT -> passed
+      page       mhg         word   sound open, power CUT -> passed
+      line       mhg         word   sound open, power CUT -> passed
+      page_place mhg         word   sound open, power CUT -> passed
+
+########## form B (hands 23), cut loose, q strip, rs keep: 11810 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 23: -e>d 3.50, -e>k 3.51, -l>k 2.47, -o>d 4.99, -r>a 3.25, -d>k 0.09, -e>a 0.04, -e>e 0.43, -e>l 0.03, -e>o 0.49, -e>sh 0.26, -l>y 0.45, -n>k 0.10, -n>l 0.27, -n>s 0.42, -o>e 0.27, -o>o 0.23, -o>sh 0.20, -r>d 0.21, -r>k 0.21, -r>l 0.24, -r>s 0.43, -y>a 0.15
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       castilian   letter open 
+      text       castilian   word   CUT  -l>k R 2.30 > 1.86 (ext R 1.42); -e>a R 0.03 < 0.39 (ext R 0.18); -n>k R 0.16 < 0.58 (ext R 0.78); -n>l R 0.20 < 0.52 (ext R 0.61); -r>d R 0.24 < 0.54 (ext R 0.45); -r>k R 0.17 < 0.56 (ext R 0.46); -y>a R 0.12 < 0.64 (ext R 0.58)
+      text       occitan     letter open 
+      text       occitan     word   CUT  -l>k R 2.30 > 1.87 (ext R 1.52); -e>a R 0.03 < 0.32 (ext R 0.37); -n>k R 0.16 < 0.48 (ext R 0.52); -n>l R 0.20 < 0.44 (ext R 0.62); -r>d R 0.24 < 0.47 (ext R 0.43); -r>k R 0.17 < 0.47 (ext R 0.60); -y>a R 0.12 < 0.57 (ext R 0.79)
+      text       mhg         letter open 
+      text       mhg         word   CUT  -e>a R 0.03 < 0.37 (ext R 0.06); -n>k R 0.16 < 0.54 (ext R 0.71); -n>l R 0.20 < 0.48 (ext R 0.69); -r>d R 0.24 < 0.51 (ext R 0.63); -r>k R 0.17 < 0.54 (ext R 0.64); -y>a R 0.12 < 0.66 (ext R 0.67)
+      page       castilian   letter open 
+      page       castilian   word   CUT  -l>k R 2.30 > 1.86 (ext R 1.53); -e>a R 0.03 < 0.39 (ext R 0.40); -n>k R 0.16 < 0.58 (ext R 0.60); -n>l R 0.20 < 0.52 (ext R 0.75); -r>d R 0.24 < 0.54 (ext R 0.49); -r>k R 0.17 < 0.56 (ext R 0.53); -y>a R 0.12 < 0.64 (ext R 0.72)
+      page       occitan     letter open 
+      page       occitan     word   CUT  -l>k R 2.30 > 1.87 (ext R 1.43); -e>a R 0.03 < 0.32 (ext R 0.18); -n>l R 0.20 < 0.44 (ext R 0.86); -r>d R 0.24 < 0.47 (ext R 0.59); -r>k R 0.17 < 0.47 (ext R 0.59); -y>a R 0.12 < 0.57 (ext R 0.69); dropped, cut their own extreme: -n>k (ext R 0.25)
+      page       mhg         letter open 
+      page       mhg         word   CUT  -e>a R 0.03 < 0.37 (ext R 0.56); -n>k R 0.16 < 0.54 (ext R 0.52); -n>l R 0.20 < 0.48 (ext R 0.50); -r>d R 0.24 < 0.51 (ext R 0.67); -r>k R 0.17 < 0.54 (ext R 0.57); -y>a R 0.12 < 0.66 (ext R 0.68)
+      line       castilian   letter open 
+      line       castilian   word   CUT  -e>a R 0.04 < 0.43 (ext R 0.53); -n>k R 0.17 < 0.54 (ext R 0.59); -n>l R 0.23 < 0.52 (ext R 0.68); -r>d R 0.25 < 0.54 (ext R 0.45); -r>k R 0.18 < 0.54 (ext R 0.72); -y>a R 0.15 < 0.61 (ext R 0.66)
+      line       occitan     letter open 
+      line       occitan     word   CUT  -e>a R 0.04 < 0.35 (ext R 0.46); -r>d R 0.25 < 0.46 (ext R 0.40); -r>k R 0.18 < 0.46 (ext R 0.66); -y>a R 0.15 < 0.53 (ext R 0.46); dropped, cut their own extreme: -n>k (ext R 0.27)
+      line       mhg         letter open 
+      line       mhg         word   CUT  -e>a R 0.04 < 0.40 (ext R 0.38); -n>k R 0.17 < 0.53 (ext R 0.53); -n>l R 0.23 < 0.49 (ext R 0.41); -r>d R 0.25 < 0.53 (ext R 0.46); -r>k R 0.18 < 0.53 (ext R 0.64); -y>a R 0.15 < 0.62 (ext R 0.80)
+      page_place castilian   letter open 
+      page_place castilian   word   CUT  -e>a R 0.04 < 0.39 (ext R 0.38); -n>k R 0.17 < 0.54 (ext R 0.55); -n>l R 0.20 < 0.48 (ext R 0.59); -r>d R 0.24 < 0.51 (ext R 0.53); -r>k R 0.18 < 0.51 (ext R 0.40); -y>a R 0.14 < 0.60 (ext R 0.67)
+      page_place occitan     letter open 
+      page_place occitan     word   CUT  -e>a R 0.04 < 0.31 (ext R 0.50); -n>k R 0.17 < 0.45 (ext R 0.55); -n>l R 0.20 < 0.40 (ext R 0.84); -r>d R 0.24 < 0.44 (ext R 0.48); -r>k R 0.18 < 0.43 (ext R 0.53); -y>a R 0.14 < 0.53 (ext R 0.70)
+      page_place mhg         letter open 
+      page_place mhg         word   CUT  -e>a R 0.04 < 0.36 (ext R 0.39); -n>k R 0.17 < 0.51 (ext R 0.52); -r>d R 0.24 < 0.50 (ext R 0.45); -r>k R 0.18 < 0.50 (ext R 0.60); -y>a R 0.14 < 0.61 (ext R 0.67); dropped, cut their own extreme: -n>l (ext R 0.30)
+
+########## form B (hands 23), cut pieces, q strip, rs keep: 12256 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 25: -e>d 3.70, -e>k 3.21, -l>k 2.36, -n>y 2.28, -o>d 4.74, -r>a 3.36, -d>k 0.23, -e>a 0.04, -e>l 0.02, -e>o 0.41, -e>sh 0.29, -l>y 0.50, -n>d 0.49, -n>k 0.10, -n>l 0.28, -n>s 0.42, -o>e 0.29, -o>o 0.21, -o>sh 0.17, -r>d 0.21, -r>k 0.20, -r>l 0.25, -r>s 0.45, -s>e 0.49, -y>a 0.15
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       castilian   letter open 
+      text       castilian   word   CUT  -e>l R 0.06 < 0.33 (ext R 0.39); -n>k R 0.16 < 0.58 (ext R 0.61); -n>l R 0.20 < 0.52 (ext R 0.57); -r>d R 0.22 < 0.54 (ext R 0.67); -r>k R 0.16 < 0.56 (ext R 0.50); -y>a R 0.12 < 0.63 (ext R 0.69); dropped, cut their own extreme: -e>a (ext R 0.36)
+      text       occitan     letter open 
+      text       occitan     word   CUT  -e>a R 0.03 < 0.33 (ext R 0.46); -n>k R 0.16 < 0.48 (ext R 0.52); -n>l R 0.20 < 0.44 (ext R 0.33); -r>d R 0.22 < 0.46 (ext R 0.66); -r>k R 0.16 < 0.48 (ext R 0.50); dropped, cut their own extreme: -y>a (ext R 0.35)
+      text       mhg         letter open 
+      text       mhg         word   CUT  -e>a R 0.03 < 0.38 (ext R 0.25); -n>k R 0.16 < 0.55 (ext R 0.65); -r>d R 0.22 < 0.52 (ext R 0.61); -r>k R 0.16 < 0.55 (ext R 0.68); -y>a R 0.12 < 0.65 (ext R 0.66); dropped, cut their own extreme: -n>l (ext R 0.34)
+      page       castilian   letter open 
+      page       castilian   word   CUT  -e>a R 0.03 < 0.40 (ext R 0.44); -e>l R 0.06 < 0.33 (ext R 0.77); -n>k R 0.16 < 0.58 (ext R 0.58); -n>l R 0.20 < 0.52 (ext R 0.41); -r>d R 0.22 < 0.54 (ext R 0.51); -r>k R 0.16 < 0.56 (ext R 0.63); -y>a R 0.12 < 0.63 (ext R 0.63)
+      page       occitan     letter open 
+      page       occitan     word   CUT  -e>a R 0.03 < 0.33 (ext R 0.38); -n>l R 0.20 < 0.44 (ext R 0.43); -r>k R 0.16 < 0.48 (ext R 0.64); dropped, cut their own extreme: -n>k (ext R 0.21), -r>d (ext R 0.32), -y>a (ext R 0.30)
+      page       mhg         letter open 
+      page       mhg         word   CUT  -e>a R 0.03 < 0.38 (ext R 0.26); -n>k R 0.16 < 0.55 (ext R 0.60); -n>l R 0.20 < 0.48 (ext R 0.41); -r>d R 0.22 < 0.52 (ext R 0.71); -r>k R 0.16 < 0.55 (ext R 0.68); -y>a R 0.12 < 0.65 (ext R 0.64)
+      line       castilian   letter open 
+      line       castilian   word   CUT  -e>a R 0.04 < 0.43 (ext R 0.44); -n>k R 0.17 < 0.53 (ext R 0.77); -n>l R 0.23 < 0.51 (ext R 0.62); -r>d R 0.23 < 0.54 (ext R 0.57); dropped, cut their own extreme: -r>k (ext R 0.35), -y>a (ext R 0.53)
+      line       occitan     letter open 
+      line       occitan     word   CUT  -e>a R 0.04 < 0.35 (ext R 0.43); -n>k R 0.17 < 0.45 (ext R 0.58); -r>d R 0.23 < 0.46 (ext R 0.69); -r>k R 0.17 < 0.46 (ext R 0.72); dropped, cut their own extreme: -y>a (ext R 0.27)
+      line       mhg         letter open 
+      line       mhg         word   CUT  -e>a R 0.04 < 0.40 (ext R 0.75); -n>k R 0.17 < 0.52 (ext R 0.68); -r>d R 0.23 < 0.53 (ext R 0.62); -r>k R 0.17 < 0.53 (ext R 0.64); -y>a R 0.15 < 0.61 (ext R 0.69); dropped, cut their own extreme: -n>l (ext R 0.31)
+      page_place castilian   letter open 
+      page_place castilian   word   CUT  -e>a R 0.03 < 0.39 (ext R 0.50); -n>k R 0.17 < 0.54 (ext R 0.55); -n>l R 0.20 < 0.47 (ext R 0.61); -r>d R 0.23 < 0.51 (ext R 0.61); -y>a R 0.14 < 0.59 (ext R 0.61); dropped, cut their own extreme: -r>k (ext R 0.36)
+      page_place occitan     letter open 
+      page_place occitan     word   CUT  -e>a R 0.03 < 0.30 (ext R 0.57); -n>l R 0.20 < 0.40 (ext R 0.80); -r>d R 0.23 < 0.44 (ext R 0.59); -r>k R 0.17 < 0.44 (ext R 0.53); dropped, cut their own extreme: -n>k (ext R 0.22), -y>a (ext R 0.30)
+      page_place mhg         letter open 
+      page_place mhg         word   CUT  -n>k R 0.17 < 0.51 (ext R 0.52); -n>l R 0.20 < 0.43 (ext R 0.52); -r>d R 0.23 < 0.50 (ext R 0.68); -r>k R 0.17 < 0.51 (ext R 0.55); -y>a R 0.14 < 0.61 (ext R 0.90); dropped, cut their own extreme: -e>a (ext R 0.24)
+
+########## form B (hands 23), cut standing, q strip, rs keep: 10470 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 14: -l>k 2.55, -r>a 3.08, -e>e 0.29, -n>k 0.15, -n>l 0.23, -n>s 0.41, -o>e 0.36, -o>o 0.28, -o>sh 0.26, -r>d 0.32, -r>k 0.33, -r>l 0.23, -r>s 0.45, -y>a 0.16
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       castilian   letter open 
+      text       castilian   word   CUT  -n>k R 0.24 < 0.58 (ext R 0.69); -n>l R 0.17 < 0.55 (ext R 0.71); -r>k R 0.26 < 0.55 (ext R 0.58); -y>a R 0.14 < 0.62 (ext R 0.77)
+      text       occitan     letter open 
+      text       occitan     word   CUT  -n>k R 0.24 < 0.49 (ext R 0.53); -n>l R 0.17 < 0.46 (ext R 0.76); -r>k R 0.26 < 0.48 (ext R 0.51); dropped, cut their own extreme: -y>a (ext R 0.42)
+      text       mhg         letter open 
+      text       mhg         word   CUT  -n>k R 0.24 < 0.52 (ext R 0.58); -n>l R 0.17 < 0.50 (ext R 0.46); -r>k R 0.26 < 0.53 (ext R 0.46); -y>a R 0.14 < 0.67 (ext R 0.81)
+      page       castilian   letter open 
+      page       castilian   word   CUT  -n>k R 0.24 < 0.58 (ext R 0.59); -n>l R 0.17 < 0.55 (ext R 0.55); -r>k R 0.26 < 0.55 (ext R 0.62); -y>a R 0.14 < 0.62 (ext R 0.70)
+      page       occitan     letter open 
+      page       occitan     word   CUT  -r>k R 0.26 < 0.48 (ext R 0.51); dropped, cut their own extreme: -n>k (ext R 0.23), -n>l (ext R 0.21), -y>a (ext R 0.40)
+      page       mhg         letter open 
+      page       mhg         word   CUT  -n>k R 0.24 < 0.52 (ext R 0.49); -r>k R 0.26 < 0.53 (ext R 0.54); -y>a R 0.14 < 0.67 (ext R 0.79); dropped, cut their own extreme: -n>l (ext R 0.33)
+      line       castilian   letter open 
+      line       castilian   word   CUT  -n>k R 0.27 < 0.54 (ext R 0.58); -r>d R 0.33 < 0.55 (ext R 0.74); -r>k R 0.26 < 0.55 (ext R 0.64); dropped, cut their own extreme: -n>l (ext R 0.42), -y>a (ext R 0.58)
+      line       occitan     letter open 
+      line       occitan     word   CUT  -n>k R 0.27 < 0.46 (ext R 0.58); -n>l R 0.19 < 0.47 (ext R 0.63); -y>a R 0.16 < 0.55 (ext R 0.73); dropped, cut their own extreme: -r>k (ext R 0.17)
+      line       mhg         letter open 
+      line       mhg         word   CUT  -n>k R 0.27 < 0.53 (ext R 0.57); -n>l R 0.19 < 0.54 (ext R 0.55); -r>k R 0.26 < 0.53 (ext R 0.48); -y>a R 0.16 < 0.64 (ext R 0.86)
+      page_place castilian   letter open 
+      page_place castilian   word   CUT  -n>k R 0.25 < 0.53 (ext R 0.53); -n>l R 0.17 < 0.52 (ext R 0.75); -r>k R 0.27 < 0.51 (ext R 0.41); -y>a R 0.15 < 0.60 (ext R 0.71)
+      page_place occitan     letter open 
+      page_place occitan     word   CUT  -y>a R 0.15 < 0.53 (ext R 0.74); dropped, cut their own extreme: -n>k (ext R 0.22), -n>l (ext R 0.24)
+      page_place mhg         letter open 
+      page_place mhg         word   CUT  -n>k R 0.25 < 0.49 (ext R 0.44); -n>l R 0.17 < 0.49 (ext R 0.58); -r>k R 0.27 < 0.48 (ext R 0.47); -y>a R 0.15 < 0.62 (ext R 0.80)
+
+########## form B (hands 23), cut bucket, q strip, rs keep: 9278 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 12: -l>k 2.61, -r>a 3.27, -e>e 0.29, -n>k 0.18, -n>l 0.23, -o>e 0.36, -o>o 0.17, -r>d 0.34, -r>k 0.39, -r>l 0.21, -s>e 0.50, -y>a 0.17
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       castilian   letter open 
+      text       castilian   word   CUT  -n>k R 0.30 < 0.56 (ext R 0.71); -n>l R 0.15 < 0.56 (ext R 0.64); -y>a R 0.14 < 0.65 (ext R 0.61)
+      text       occitan     letter open 
+      text       occitan     word   CUT  -n>k R 0.30 < 0.47 (ext R 0.62); -n>l R 0.15 < 0.48 (ext R 0.55); dropped, cut their own extreme: -y>a (ext R 0.48)
+      text       mhg         letter open 
+      text       mhg         word   CUT  -n>k R 0.30 < 0.51 (ext R 0.49); -y>a R 0.14 < 0.69 (ext R 0.83); dropped, cut their own extreme: -n>l (ext R 0.31)
+      page       castilian   letter open 
+      page       castilian   word   CUT  -n>k R 0.30 < 0.56 (ext R 0.56); -n>l R 0.15 < 0.56 (ext R 0.73); dropped, cut their own extreme: -y>a (ext R 0.61)
+      page       occitan     letter open 
+      page       occitan     word   CUT  -n>l R 0.15 < 0.48 (ext R 0.82); -y>a R 0.14 < 0.59 (ext R 0.73); dropped, cut their own extreme: -n>k (ext R 0.20)
+      page       mhg         letter open 
+      page       mhg         word   CUT  -n>k R 0.30 < 0.51 (ext R 0.42); -n>l R 0.15 < 0.52 (ext R 0.54); -y>a R 0.14 < 0.69 (ext R 0.86)
+      line       castilian   letter open 
+      line       castilian   word   CUT  -r>d R 0.34 < 0.56 (ext R 0.57); -r>k R 0.32 < 0.56 (ext R 0.65); -y>a R 0.17 < 0.64 (ext R 0.70); dropped, cut their own extreme: -n>k (ext R 0.38), -n>l (ext R 0.43)
+      line       occitan     letter open 
+      line       occitan     word   CUT  -n>l R 0.16 < 0.51 (ext R 0.53); -y>a R 0.17 < 0.57 (ext R 0.76)
+      line       mhg         letter open 
+      line       mhg         word   CUT  -n>l R 0.16 < 0.57 (ext R 0.48); -r>k R 0.32 < 0.55 (ext R 0.65); -y>a R 0.17 < 0.66 (ext R 0.71)
+      page_place castilian   letter open 
+      page_place castilian   word   CUT  -n>k R 0.31 < 0.51 (ext R 0.74); -y>a R 0.16 < 0.61 (ext R 0.78); dropped, cut their own extreme: -n>l (ext R 0.39)
+      page_place occitan     letter open 
+      page_place occitan     word   open dropped, cut their own extreme: -n>l (ext R 0.26), -y>a (ext R 0.42)
+      page_place mhg         letter open 
+      page_place mhg         word   CUT  -n>k R 0.31 < 0.49 (ext R 0.59); -n>l R 0.15 < 0.49 (ext R 0.51); -y>a R 0.16 < 0.64 (ext R 0.81)
+
+########## summary: in how many of the 5 cuts (careful, loose, pieces, standing, bucket) the family is CUT
+   text       letter castilian 0/5  occitan 0/5  mhg 0/5
+   text       word   castilian 5/5  occitan 5/5  mhg 5/5
+   page       letter castilian 0/5  occitan 0/5  mhg 0/5
+   page       word   castilian 5/5  occitan 5/5  mhg 5/5
+   line       letter castilian 0/5  occitan 0/5  mhg 0/5
+   line       word   castilian 5/5  occitan 5/5  mhg 5/5
+   page_place letter castilian 0/5  occitan 0/5  mhg 0/5
+   page_place word   castilian 5/5  occitan 4/5  mhg 5/5
+language tables: rows enumerated / letters, share of the rare rows bounded (delta); lift bounds at shares x = z = 0.2 and 0.4
+   oldczech    letter rows 20/26, delta 0.027; Lmin 0.03 / 0.21, Lmax 3.12 / 1.94
+   oldczech    word   rows 20/24, delta 0.006; Lmin 0.65 / 0.86, Lmax 1.61 / 1.16
+   enhg        letter rows 20/30, delta 0.034; Lmin 0.10 / 0.33, Lmax 3.66 / 1.97
+   enhg        word   rows 20/30, delta 0.016; Lmin 0.67 / 0.83, Lmax 1.72 / 1.22
+   me          letter rows 20/32, delta 0.047; Lmin 0.03 / 0.29, Lmax 3.91 / 2.02
+   me          word   rows 20/32, delta 0.018; Lmin 0.50 / 0.72, Lmax 2.10 / 1.38
+
+########## form B (hands 23), cut careful, q strip, rs keep: 11342 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 23: -d>a 5.57, -l>k 2.73, -n>y 2.16, -o>k 2.10, -r>a 2.59, -s>a 4.05, -d>e 0.32, -d>k 0.05, -d>sh 0.27, -k>o 0.46, -l>y 0.49, -n>k 0.12, -n>l 0.26, -n>s 0.42, -o>e 0.30, -o>o 0.24, -o>sh 0.20, -r>d 0.32, -r>k 0.25, -r>l 0.23, -r>s 0.43, -s>e 0.49, -y>a 0.12
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       oldczech    letter open 
+      text       oldczech    word   CUT  -l>k R 2.53 > 2.09 (ext R 1.30); -n>k R 0.19 < 0.44 (ext R 0.34); -n>l R 0.18 < 0.40 (ext R 0.61); -r>k R 0.19 < 0.42 (ext R 0.37); -y>a R 0.10 < 0.60 (ext R 0.55)
+      text       enhg        letter open 
+      text       enhg        word   CUT  -n>k R 0.19 < 0.56 (ext R 0.86); -n>l R 0.18 < 0.50 (ext R 0.73); -r>k R 0.19 < 0.56 (ext R 0.55); -y>a R 0.10 < 0.68 (ext R 0.74)
+      text       me          letter open 
+      text       me          word   CUT  -y>a R 0.10 < 0.51 (ext R 0.58)
+      page       oldczech    letter open 
+      page       oldczech    word   CUT  -l>k R 2.53 > 2.09 (ext R 1.62); -n>k R 0.19 < 0.44 (ext R 0.55); -n>l R 0.18 < 0.40 (ext R 0.38); -r>k R 0.19 < 0.42 (ext R 0.30); -y>a R 0.10 < 0.60 (ext R 0.63)
+      page       enhg        letter open 
+      page       enhg        word   CUT  -n>k R 0.19 < 0.56 (ext R 0.90); -n>l R 0.18 < 0.50 (ext R 0.59); -r>k R 0.19 < 0.56 (ext R 0.86); -y>a R 0.10 < 0.68 (ext R 0.95)
+      page       me          letter open 
+      page       me          word   CUT  -y>a R 0.10 < 0.51 (ext R 0.54)
+      line       oldczech    letter open 
+      line       oldczech    word   CUT  -n>k R 0.20 < 0.41 (ext R 0.49); -r>k R 0.20 < 0.42 (ext R 0.65); -y>a R 0.12 < 0.55 (ext R 0.59)
+      line       enhg        letter open 
+      line       enhg        word   CUT  -n>k R 0.20 < 0.52 (ext R 0.88); -n>l R 0.21 < 0.49 (ext R 0.52); -r>k R 0.20 < 0.52 (ext R 0.79); -y>a R 0.12 < 0.62 (ext R 0.77)
+      line       me          letter open 
+      line       me          word   CUT  -y>a R 0.12 < 0.43 (ext R 0.63)
+      page_place oldczech    letter open 
+      page_place oldczech    word   CUT  -n>k R 0.20 < 0.40 (ext R 0.44); -n>l R 0.19 < 0.36 (ext R 0.29); -r>k R 0.20 < 0.37 (ext R 0.38); -y>a R 0.11 < 0.57 (ext R 0.57)
+      page_place enhg        letter open 
+      page_place enhg        word   CUT  -n>k R 0.20 < 0.50 (ext R 0.80); -n>l R 0.19 < 0.45 (ext R 0.82); -r>k R 0.20 < 0.49 (ext R 0.62); -y>a R 0.11 < 0.64 (ext R 0.85)
+      page_place me          letter open 
+      page_place me          word   CUT  -y>a R 0.11 < 0.46 (ext R 0.53)
+
+   controls on the skeleton of the odd pages: sound must stay open, power must be CUT
+      text       oldczech    letter sound open, power open (blind) -> FAILED
+      page       oldczech    letter sound open, power open (blind) -> FAILED
+      line       oldczech    letter sound open, power open (blind) -> FAILED
+      page_place oldczech    letter sound open, power open (blind) -> FAILED
+      text       oldczech    word   sound open, power CUT -> passed
+      page       oldczech    word   sound open, power CUT -> passed
+      line       oldczech    word   sound open, power CUT -> passed
+      page_place oldczech    word   sound open, power CUT -> passed
+      text       enhg        letter sound open, power open (blind) -> FAILED
+      page       enhg        letter sound open, power open (blind) -> FAILED
+      line       enhg        letter sound open, power open (blind) -> FAILED
+      page_place enhg        letter sound open, power open (blind) -> FAILED
+      text       enhg        word   sound open, power CUT -> passed
+      page       enhg        word   sound open, power CUT -> passed
+      line       enhg        word   sound open, power CUT -> passed
+      page_place enhg        word   sound open, power CUT -> passed
+      text       me          letter sound open, power open (blind) -> FAILED
+      page       me          letter sound open, power open (blind) -> FAILED
+      line       me          letter sound open, power open (blind) -> FAILED
+      page_place me          letter sound open, power open (blind) -> FAILED
+      text       me          word   sound open, power CUT -> passed
+      page       me          word   sound open, power CUT -> passed
+      line       me          word   sound open, power CUT -> passed
+      page_place me          word   sound open, power CUT -> passed
+
+########## form B (hands 23), cut loose, q strip, rs keep: 11810 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 23: -e>d 3.50, -e>k 3.51, -l>k 2.47, -o>d 4.99, -r>a 3.25, -d>k 0.09, -e>a 0.04, -e>e 0.43, -e>l 0.03, -e>o 0.49, -e>sh 0.26, -l>y 0.45, -n>k 0.10, -n>l 0.27, -n>s 0.42, -o>e 0.27, -o>o 0.23, -o>sh 0.20, -r>d 0.21, -r>k 0.21, -r>l 0.24, -r>s 0.43, -y>a 0.15
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       oldczech    letter open 
+      text       oldczech    word   CUT  -e>a R 0.03 < 0.17 (ext R 0.19); -n>k R 0.16 < 0.44 (ext R 0.42); -n>l R 0.20 < 0.39 (ext R 0.37); -r>k R 0.17 < 0.41 (ext R 0.43); -y>a R 0.12 < 0.56 (ext R 0.62)
+      text       enhg        letter open 
+      text       enhg        word   CUT  -e>a R 0.03 < 0.33 (ext R 0.36); -n>k R 0.16 < 0.56 (ext R 0.56); -n>l R 0.20 < 0.48 (ext R 0.80); -r>d R 0.24 < 0.52 (ext R 0.75); -r>k R 0.17 < 0.55 (ext R 0.66); -y>a R 0.12 < 0.64 (ext R 0.79)
+      text       me          letter open 
+      text       me          word   CUT  -n>k R 0.16 < 0.32 (ext R 0.44); -y>a R 0.12 < 0.48 (ext R 0.52)
+      page       oldczech    letter open 
+      page       oldczech    word   CUT  -e>a R 0.03 < 0.17 (ext R 0.18); -n>k R 0.16 < 0.44 (ext R 0.58); -n>l R 0.20 < 0.39 (ext R 0.56); -r>k R 0.17 < 0.41 (ext R 0.40); -y>a R 0.12 < 0.56 (ext R 0.60)
+      page       enhg        letter open 
+      page       enhg        word   CUT  -e>a R 0.03 < 0.33 (ext R 0.36); -n>k R 0.16 < 0.56 (ext R 0.76); -n>l R 0.20 < 0.48 (ext R 0.52); -r>d R 0.24 < 0.52 (ext R 0.58); -r>k R 0.17 < 0.55 (ext R 0.54); -y>a R 0.12 < 0.64 (ext R 0.72)
+      page       me          letter open 
+      page       me          word   CUT  -n>k R 0.16 < 0.32 (ext R 0.48); -y>a R 0.12 < 0.48 (ext R 0.53)
+      line       oldczech    letter open 
+      line       oldczech    word   CUT  -e>a R 0.04 < 0.24 (ext R 0.17); -n>k R 0.17 < 0.41 (ext R 0.66); -r>d R 0.25 < 0.42 (ext R 0.29); -r>k R 0.18 < 0.41 (ext R 0.40); -y>a R 0.15 < 0.53 (ext R 0.61)
+      line       enhg        letter open 
+      line       enhg        word   CUT  -e>a R 0.04 < 0.37 (ext R 0.54); -n>k R 0.17 < 0.52 (ext R 0.68); -n>l R 0.23 < 0.48 (ext R 0.79); -r>d R 0.25 < 0.52 (ext R 0.58); -r>k R 0.18 < 0.51 (ext R 0.75); -y>a R 0.15 < 0.60 (ext R 0.77)
+      line       me          letter open 
+      line       me          word   CUT  -y>a R 0.15 < 0.41 (ext R 0.58)
+      page_place oldczech    letter open 
+      page_place oldczech    word   CUT  -e>a R 0.04 < 0.22 (ext R 0.03); -n>k R 0.17 < 0.40 (ext R 0.31); -r>k R 0.18 < 0.37 (ext R 0.40); -y>a R 0.14 < 0.53 (ext R 0.61)
+      page_place enhg        letter open 
+      page_place enhg        word   CUT  -e>a R 0.04 < 0.33 (ext R 0.38); -n>k R 0.17 < 0.51 (ext R 0.57); -n>l R 0.20 < 0.44 (ext R 0.53); -r>d R 0.24 < 0.49 (ext R 0.71); -r>k R 0.18 < 0.49 (ext R 0.86); -y>a R 0.14 < 0.60 (ext R 0.69)
+      page_place me          letter open 
+      page_place me          word   CUT  -y>a R 0.14 < 0.42 (ext R 0.55)
+
+########## form B (hands 23), cut pieces, q strip, rs keep: 12256 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 25: -e>d 3.70, -e>k 3.21, -l>k 2.36, -n>y 2.28, -o>d 4.74, -r>a 3.36, -d>k 0.23, -e>a 0.04, -e>l 0.02, -e>o 0.41, -e>sh 0.29, -l>y 0.50, -n>d 0.49, -n>k 0.10, -n>l 0.28, -n>s 0.42, -o>e 0.29, -o>o 0.21, -o>sh 0.17, -r>d 0.21, -r>k 0.20, -r>l 0.25, -r>s 0.45, -s>e 0.49, -y>a 0.15
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       oldczech    letter open 
+      text       oldczech    word   CUT  -e>a R 0.03 < 0.19 (ext R 0.21); -n>k R 0.16 < 0.43 (ext R 0.57); -n>l R 0.20 < 0.39 (ext R 0.40); -r>d R 0.22 < 0.40 (ext R 0.34); -r>k R 0.16 < 0.41 (ext R 0.41); -y>a R 0.12 < 0.56 (ext R 0.61)
+      text       enhg        letter open 
+      text       enhg        word   CUT  -e>a R 0.03 < 0.35 (ext R 0.61); -n>k R 0.16 < 0.56 (ext R 0.75); -n>l R 0.20 < 0.49 (ext R 0.54); -r>d R 0.22 < 0.53 (ext R 0.52); -r>k R 0.16 < 0.56 (ext R 0.72); -y>a R 0.12 < 0.64 (ext R 0.66)
+      text       me          letter open 
+      text       me          word   CUT  -n>k R 0.16 < 0.32 (ext R 0.56); -y>a R 0.12 < 0.48 (ext R 0.49)
+      page       oldczech    letter open 
+      page       oldczech    word   CUT  -e>a R 0.03 < 0.19 (ext R 0.13); -n>k R 0.16 < 0.43 (ext R 0.36); -n>l R 0.20 < 0.39 (ext R 0.36); -r>d R 0.22 < 0.40 (ext R 0.25); -r>k R 0.16 < 0.41 (ext R 0.52); -y>a R 0.12 < 0.56 (ext R 0.63)
+      page       enhg        letter open 
+      page       enhg        word   CUT  -e>a R 0.03 < 0.35 (ext R 0.84); -n>k R 0.16 < 0.56 (ext R 0.77); -n>l R 0.20 < 0.49 (ext R 0.78); -r>d R 0.22 < 0.53 (ext R 0.91); -r>k R 0.16 < 0.56 (ext R 0.78); -y>a R 0.12 < 0.64 (ext R 0.88)
+      page       me          letter open 
+      page       me          word   CUT  -n>k R 0.16 < 0.32 (ext R 0.46); -y>a R 0.12 < 0.48 (ext R 0.54)
+      line       oldczech    letter open 
+      line       oldczech    word   CUT  -e>a R 0.04 < 0.24 (ext R 0.10); -n>k R 0.17 < 0.41 (ext R 0.66); -r>d R 0.23 < 0.43 (ext R 0.46); -r>k R 0.17 < 0.42 (ext R 0.43); -y>a R 0.15 < 0.52 (ext R 0.62)
+      line       enhg        letter open 
+      line       enhg        word   CUT  -e>a R 0.04 < 0.38 (ext R 0.67); -n>k R 0.17 < 0.51 (ext R 0.65); -n>l R 0.23 < 0.47 (ext R 0.65); -r>d R 0.23 < 0.52 (ext R 0.86); -r>k R 0.17 < 0.52 (ext R 0.64); -y>a R 0.15 < 0.60 (ext R 0.75)
+      line       me          letter open 
+      line       me          word   CUT  -y>a R 0.15 < 0.40 (ext R 0.53)
+      page_place oldczech    letter open 
+      page_place oldczech    word   CUT  -e>a R 0.03 < 0.22 (ext R 0.23); -n>k R 0.17 < 0.39 (ext R 0.62); -r>k R 0.17 < 0.38 (ext R 0.46); -y>a R 0.14 < 0.53 (ext R 0.59)
+      page_place enhg        letter open 
+      page_place enhg        word   CUT  -e>a R 0.03 < 0.34 (ext R 0.60); -n>k R 0.17 < 0.51 (ext R 0.75); -n>l R 0.20 < 0.44 (ext R 0.54); -r>d R 0.23 < 0.49 (ext R 0.72); -r>k R 0.17 < 0.51 (ext R 0.74); -y>a R 0.14 < 0.59 (ext R 0.83)
+      page_place me          letter open 
+      page_place me          word   CUT  -y>a R 0.14 < 0.42 (ext R 0.52)
+
+########## form B (hands 23), cut standing, q strip, rs keep: 10470 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 14: -l>k 2.55, -r>a 3.08, -e>e 0.29, -n>k 0.15, -n>l 0.23, -n>s 0.41, -o>e 0.36, -o>o 0.28, -o>sh 0.26, -r>d 0.32, -r>k 0.33, -r>l 0.23, -r>s 0.45, -y>a 0.16
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       oldczech    letter open 
+      text       oldczech    word   CUT  -n>k R 0.24 < 0.45 (ext R 0.38); -n>l R 0.17 < 0.43 (ext R 0.64); -y>a R 0.14 < 0.58 (ext R 0.65)
+      text       enhg        letter open 
+      text       enhg        word   CUT  -n>k R 0.24 < 0.53 (ext R 0.57); -n>l R 0.17 < 0.51 (ext R 0.61); -r>k R 0.26 < 0.54 (ext R 0.63); -y>a R 0.14 < 0.65 (ext R 0.80)
+      text       me          letter open 
+      text       me          word   CUT  -n>l R 0.17 < 0.34 (ext R 0.47); -y>a R 0.14 < 0.49 (ext R 0.57)
+      page       oldczech    letter open 
+      page       oldczech    word   CUT  -n>k R 0.24 < 0.45 (ext R 0.72); -n>l R 0.17 < 0.43 (ext R 0.37); -y>a R 0.14 < 0.58 (ext R 0.56)
+      page       enhg        letter open 
+      page       enhg        word   CUT  -n>k R 0.24 < 0.53 (ext R 0.52); -n>l R 0.17 < 0.51 (ext R 0.75); -r>k R 0.26 < 0.54 (ext R 0.52); -y>a R 0.14 < 0.65 (ext R 0.81)
+      page       me          letter open 
+      page       me          word   CUT  -n>l R 0.17 < 0.34 (ext R 0.39); -y>a R 0.14 < 0.49 (ext R 0.53)
+      line       oldczech    letter open 
+      line       oldczech    word   CUT  -n>l R 0.19 < 0.43 (ext R 0.37); -y>a R 0.16 < 0.55 (ext R 0.62)
+      line       enhg        letter open 
+      line       enhg        word   CUT  -n>k R 0.27 < 0.51 (ext R 0.80); -n>l R 0.19 < 0.53 (ext R 0.70); -r>k R 0.26 < 0.53 (ext R 0.54); -y>a R 0.16 < 0.62 (ext R 0.89)
+      line       me          letter open 
+      line       me          word   CUT  -y>a R 0.16 < 0.43 (ext R 0.48)
+      page_place oldczech    letter open 
+      page_place oldczech    word   CUT  -n>k R 0.25 < 0.40 (ext R 0.33); -n>l R 0.17 < 0.41 (ext R 0.46); -y>a R 0.15 < 0.55 (ext R 0.59)
+      page_place enhg        letter open 
+      page_place enhg        word   CUT  -n>k R 0.25 < 0.49 (ext R 0.54); -n>l R 0.17 < 0.49 (ext R 0.88); -r>k R 0.27 < 0.48 (ext R 0.81); -y>a R 0.15 < 0.60 (ext R 0.82)
+      page_place me          letter open 
+      page_place me          word   CUT  -y>a R 0.15 < 0.44 (ext R 0.62)
+
+########## form B (hands 23), cut bucket, q strip, rs keep: 9278 pairs on 37 odd pages, cells chosen on 37 even pages
+   cells (even pages, lift): 12: -l>k 2.61, -r>a 3.27, -e>e 0.29, -n>k 0.18, -n>l 0.23, -o>e 0.36, -o>o 0.17, -r>d 0.34, -r>k 0.39, -r>l 0.21, -s>e 0.50, -y>a 0.17
+   manuscript (odd pages): family = language x unit x grouping; CUT by the cells listed (R against the bound),
+   each cell tried on the family's own extreme first (ext R = the extreme member's R, must stay inside the bound)
+      text       oldczech    letter open 
+      text       oldczech    word   CUT  -n>l R 0.15 < 0.45 (ext R 0.50); -y>a R 0.14 < 0.59 (ext R 0.64)
+      text       enhg        letter open 
+      text       enhg        word   CUT  -n>k R 0.30 < 0.52 (ext R 0.66); -n>l R 0.15 < 0.52 (ext R 0.58); -y>a R 0.14 < 0.67 (ext R 0.88)
+      text       me          letter open 
+      text       me          word   CUT  -n>l R 0.15 < 0.36 (ext R 0.47); -y>a R 0.14 < 0.51 (ext R 0.58)
+      page       oldczech    letter open 
+      page       oldczech    word   CUT  -n>l R 0.15 < 0.45 (ext R 0.50); -y>a R 0.14 < 0.59 (ext R 0.69)
+      page       enhg        letter open 
+      page       enhg        word   CUT  -n>k R 0.30 < 0.52 (ext R 0.56); -n>l R 0.15 < 0.52 (ext R 0.51); -y>a R 0.14 < 0.67 (ext R 0.82)
+      page       me          letter open 
+      page       me          word   CUT  -n>l R 0.15 < 0.36 (ext R 0.44); -y>a R 0.14 < 0.51 (ext R 0.60)
+      line       oldczech    letter open 
+      line       oldczech    word   CUT  -n>l R 0.16 < 0.46 (ext R 0.46); -y>a R 0.17 < 0.58 (ext R 0.63)
+      line       enhg        letter open 
+      line       enhg        word   CUT  -n>l R 0.16 < 0.56 (ext R 0.74); -r>k R 0.32 < 0.54 (ext R 0.74); -y>a R 0.17 < 0.65 (ext R 0.91)
+      line       me          letter open 
+      line       me          word   CUT  -n>l R 0.16 < 0.35 (ext R 0.43); -y>a R 0.17 < 0.45 (ext R 0.54)
+      page_place oldczech    letter open 
+      page_place oldczech    word   CUT  -n>l R 0.15 < 0.41 (ext R 0.54); -y>a R 0.16 < 0.57 (ext R 0.61)
+      page_place enhg        letter open 
+      page_place enhg        word   CUT  -n>k R 0.31 < 0.48 (ext R 0.54); -n>l R 0.15 < 0.49 (ext R 0.76); -y>a R 0.16 < 0.62 (ext R 0.92)
+      page_place me          letter open 
+      page_place me          word   CUT  -n>l R 0.15 < 0.31 (ext R 0.38); -y>a R 0.16 < 0.46 (ext R 0.54)
+
+########## summary: in how many of the 5 cuts (careful, loose, pieces, standing, bucket) the family is CUT
+   text       letter oldczech 0/5  enhg 0/5  me 0/5
+   text       word   oldczech 5/5  enhg 5/5  me 5/5
+   page       letter oldczech 0/5  enhg 0/5  me 0/5
+   page       word   oldczech 5/5  enhg 5/5  me 5/5
+   line       letter oldczech 0/5  enhg 0/5  me 0/5
+   line       word   oldczech 5/5  enhg 5/5  me 5/5
+   page_place letter oldczech 0/5  enhg 0/5  me 0/5
+   page_place word   oldczech 5/5  enhg 5/5  me 5/5
