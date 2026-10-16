@@ -63,6 +63,7 @@ SOUND_WINDOWS = 8
 KEYS = 3
 DATA = Path(__file__).resolve().parent.parent / "data"
 JOBS = DATA / "kostra_p1_jobs.txt"
+REACH_JOBS = DATA / "kostra_p1_reach_jobs.txt"
 FAMILY = "kostra_p1"
 
 
@@ -407,24 +408,33 @@ def impossible_why(device: kostra.Device) -> str | None:
     return None
 
 
-def job_lines() -> list[str]:
-    """One row per device x group x form, in the order of the hypotheses (kostra.branches); the check row first."""
+def job_lines(new_only: bool = False) -> list[str]:
+    """One row per device (x reach x read) x group x form, in the order of the hypotheses; new_only: without reach at, read angle (queued first)."""
     rows = []
     for group in kostra.GROUPS_ORDER:
         for form in ("B", "A"):
-            for ring, cut, family, out, emit in kostra.devices():
-                name = f"{FAMILY}_k{ring}c{cut}{family}{out}{emit}_g{group}_{form}"
-                rows.append(f"{FAMILY}: --job {name} --ring {ring} --cut {cut} --family {family} --out {out} --emit {emit} --group {group} --form {form}")
+            for variant in kostra.device_variants():
+                if not new_only or variant[5:] != ("at", "angle"):
+                    rows.append(device_row(FAMILY, variant, f"--group {group} --form {form}", f"_g{group}_{form}"))
     return rows
+
+
+def device_row(family: str, variant: tuple, extra: str, suffix: str) -> str:
+    """A queue row of one device: its job name (the device name, so later floors find the checkpoint) and options."""
+    ring, cut, fam, out, emit, reach, read = variant
+    name = kostra.Skeleton(ring, cut, fam, out, emit, reach=reach, read=read).device_name
+    options = f"--ring {ring} --cut {cut} --family {fam} --out {out} --emit {emit}" + ("" if reach == "at" else f" --reach {reach}") + ("" if read == "angle" else f" --read {read}")
+    return f"{family}: --job {family}_{name}{suffix} {options} {extra}".rstrip()
 
 
 def write_jobs() -> None:
     rows = job_lines()
     check = f"{FAMILY}: --job {FAMILY}_check --ring 2 --cut 23 --family copy --out 4 --emit whole --group 2-4 --form B --check"
-    JOBS.write_text(
-        "# kostra_fingerprints.py (floor 1): the controls of one shard first, then device x group x form (turns, empty, steps, folds, seams, q inside)\n" + "\n".join([check, *rows]) + "\n"
-    )
+    JOBS.write_text("# kostra_fingerprints.py (floor 1): the controls of one shard first, then device x reach x read x group x form (turns, empty, steps, folds, seams, q inside)\n" + "\n".join([check, *rows]) + "\n")
     print(f"{1 + len(rows)} job rows into {JOBS}")
+    new = job_lines(new_only=True)
+    REACH_JOBS.write_text("# kostra_fingerprints.py (floor 1): only the rows of reach nearest / next and read over4 (the rows of reach at, read angle went to the queue first)\n" + "\n".join(new) + "\n")
+    print(f"{len(new)} job rows into {REACH_JOBS}")
 
 
 if __name__ == "__main__":

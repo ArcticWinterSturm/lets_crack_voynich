@@ -72,6 +72,27 @@ def test_the_skeleton_goes_through_queue_arguments_and_back():
     assert kostra.from_args(p.parse_args(sk.args())) == sk
 
 
+@pytest.mark.parametrize("reach", ["nearest", "next"])
+def test_reaching_over_a_gap_leaves_no_letter_silent(reach):
+    at = kostra.Device(kostra.Skeleton(2, "23", "copy", 4, "whole"))
+    over = kostra.Device(kostra.Skeleton(2, "23", "copy", 4, "whole", reach=reach))
+    assert not at.always
+    assert len(over.always) == over.n_items
+    assert all(a == b for ta, tb in zip(at.tables, over.tables) for a, b in zip(ta, tb) if a is not None)
+
+
+def test_reading_over_ring_4_differs_only_from_ring_2_to_ring_3():
+    plain = kostra.Device(kostra.Skeleton(2, "23", "copy", 3, "whole", reach="nearest"))
+    over = kostra.Device(kostra.Skeleton(2, "23", "copy", 3, "whole", reach="nearest", read="over4"))
+    assert plain.tables != over.tables
+    assert all(v[3] == 3 and v[0] == 2 for v in kostra.device_variants() if v[6] == "over4")
+
+
+@pytest.mark.parametrize("sk", [kostra.Skeleton(2, "23", "copy", 3, "whole", "char", 5, "fwd", "prepend", 0.8, False, "2-4", reach="next", read="over4"), kostra.Skeleton(4, "34", "copy", 3, "whole", "vword", 4, "rev", "overwrite", 1.0, False, "3", reach="nearest")], ids=lambda sk: sk.name)
+def test_plants_unwind_with_reach_and_read(sk):
+    assert kostra.check(sk, n_pages=2)["passed"]
+
+
 def test_a_device_with_fewer_items_than_letters_is_impossible_not_an_error():
     import kostra_fingerprints as p1
 
