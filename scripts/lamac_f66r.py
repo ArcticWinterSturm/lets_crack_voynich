@@ -162,6 +162,10 @@ def run(args, shard: Shard) -> None:
             if lamac.stop_requested():
                 raise Stopped
             hits += sw.search(grids[null], progs[i : i + CHUNK], rules, sw.LATIN, groups, mode, args)
+            for prog in progs[i : i + CHUNK]:
+                # Program._matches keeps a 68 x target table per target: kept over 26 units and 4 wheels the shard
+                # grew ~0.5 MB/s and 4 GB machines killed it (16 Oct)
+                prog._matches.clear()
             shard.tick(label, mode, (i + CHUNK) / max(len(progs), 1))
         shard.add(record(args, mode, label, groups, hits, len(progs) * len(rules) * sw.FULL_TURNS, time.time() - t))
 
