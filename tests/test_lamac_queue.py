@@ -142,6 +142,29 @@ class FakeApi:
     def kv_get(self, key):
         return self.kv.get(key)
 
+    def kv_put(self, key, value, ttl=None):
+        self.kv[key] = value
+
+    def kv_delete(self, key):
+        self.kv.pop(key, None)
+
+    def call(self, method, path, body=None, content_type="application/json"):
+        assert method == "POST" and path.endswith("/messages"), (method, path)
+        receipts = []
+        for m in body:
+            receipts.append(f"l{len(self.visible) + len(self.in_flight) + len(self.acked)}")
+            self.visible.append((receipts[-1], m["content"], m["topic"]))
+        return {"receipts": receipts}
+
+    defer = lamac_api.Api.defer
+    take_due = lamac_api.Api.take_due
+
+    def expire(self, topic):
+        """The visibility timeout of every in-flight message of the topic runs out."""
+        for receipt, (line, t) in list(self.in_flight.items()):
+            if t == topic:
+                self.put_back(receipt)
+
     def checkpoint_finished(self, job):
         return bool(self.checkpoints.get(job, {}).get("finished"))
 
@@ -1449,3 +1472,44 @@ def test_a_token_without_the_metrics_claim_is_said_once(data_dir, clock, monkeyp
         clock[0] += queue.METRIC_FAILURE_EVERY
         r.round()
     assert [line for line in lines if line.startswith("metrics")] == ["metrics: token lacks METRICS_ALL, see lamac_api_setup.py claims"]
+
+
+def test_not_yet_is_deferred_and_returns_after_its_delay(data_dir, monkeypatch):
+    api = FakeApi()
+    api.add("kostra_p2: --job kostra_p2_d_g2_f")
+    r, procs = runner(api, slots=1)
+    r.round()
+    (data_dir / f"lamac_{procs[0][0].name}.err").write_text("not yet: floor 1 has no checkpoint x: queue floor 2 after floor 1\n")
+    procs[0][1].returncode = queue.NOT_YET
+    r.round()
+    assert api.dlq == [] and api.inflight() == {} and len(procs) == 1
+    assert api.visible == [] and [t for _, t in api.in_flight.values()] == [lamac_api.LATER_TOPIC]
+    assert api.kv[f"voynich/deferred/{procs[0][0].name}"]["count"] == 1
+    r.round()
+    assert len(procs) == 1
+
+    api.expire(lamac_api.LATER_TOPIC)
+    monkeypatch.setattr(lamac_api.time, "time", lambda: time.monotonic() + 10 ** 10)
+    r.round()
+    assert len(procs) == 2 and procs[1][0].args == procs[0][0].args and procs[1][0].name == procs[0][0].name
+
+
+def test_not_yet_too_often_goes_to_the_dlq(data_dir):
+    api = FakeApi()
+    api.add("kostra_p3: --job kostra_p3_d_g2_f")
+    r, procs = runner(api, slots=1)
+    r.round()
+    name = procs[0][0].name
+    api.kv[f"voynich/deferred/{name}"] = {"count": queue.DEFER_LIMIT}
+    procs[0][1].returncode = queue.NOT_YET
+    r.round()
+    assert api.visible == [] and api.in_flight == {} and api.inflight() == {}
+    assert api.dlq[0]["name"] == name and api.dlq[0]["code"] == queue.NOT_YET and "never came" in api.dlq[0]["traceback"]
+    assert f"voynich/deferred/{name}" not in api.kv
+
+
+def test_a_deferred_message_not_yet_due_stays_out_of_sight():
+    api = FakeApi()
+    api.defer("jadro: --unit letter --lang ofr", "cpu", 900)
+    api.expire(lamac_api.LATER_TOPIC)
+    assert api.take_due() == [] and api.visible == []

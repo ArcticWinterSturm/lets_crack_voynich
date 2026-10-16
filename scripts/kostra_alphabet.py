@@ -407,7 +407,7 @@ def floor2_standing(base: kostra.Skeleton) -> dict[str, set[str]]:
     path = Path("checkpoints") / f"kostra_p2_{base.device_name}_g{base.group}_{base.form}.json"
     lamac.pull_checkpoint(path)
     if not path.exists():
-        raise ValueError(f"floor 2 has no checkpoint {path}: queue floor 3 after floor 2")
+        lamac.not_yet(f"floor 2 has no checkpoint {path}: queue floor 3 after floor 2")
     data = json.loads(path.read_text())
     if not data.get("finished"):
         raise ValueError(f"floor 2 checkpoint {path} is not finished")

@@ -25,7 +25,7 @@ Control   per branch (turn x empty x seam; pf, rs asis, q strip): a plain text e
           (printed): the share of POWER_STEPS other steps under which the plant does not stand out.
 Input     the configurations floor 1 did not rule out: the checkpoint of the floor 1 job of the same device, group
           and form (checkpoints/kostra_p1_<device>_g<group>_<form>.json, pulled from the store), close or weak;
-          the job fails when that checkpoint is missing or unfinished (queue floor 2 after floor 1). --all takes
+          the job exits NOT_YET when that checkpoint is missing (the runner returns it later) and fails when it is unfinished. --all takes
           every configuration (local runs).
 Merges    kostra's alphabet, pf and rs folds on both sides, q on the manuscript.
 
@@ -181,7 +181,7 @@ def floor1_standing(base: kostra.Skeleton) -> dict[tuple[str, str], set[str]]:
     path = Path("checkpoints") / f"kostra_p1_{base.device_name}_g{base.group}_{base.form}.json"
     lamac.pull_checkpoint(path)
     if not path.exists():
-        raise ValueError(f"floor 1 has no checkpoint {path}: queue floor 2 after floor 1")
+        lamac.not_yet(f"floor 1 has no checkpoint {path}: queue floor 2 after floor 1")
     data = json.loads(path.read_text())
     if not data.get("finished"):
         raise ValueError(f"floor 1 checkpoint {path} is not finished")

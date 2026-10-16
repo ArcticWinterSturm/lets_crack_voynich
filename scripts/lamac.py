@@ -89,6 +89,7 @@ VOWELS = set("aeiou")
 CHECKPOINT_SECONDS = 300
 LOCK_MINUTES = 15
 STOPPED = 4
+NOT_YET = 5
 STOP_REQUESTED = False
 PUSH_EVERY = 60
 STATUS_EVERY = 20
@@ -631,6 +632,15 @@ def remote_store():
 
 
 _REMOTE = False
+
+
+def not_yet(why: str) -> None:
+    """
+    The job cannot start yet (a lower floor's checkpoint is missing): exit NOT_YET, which the runner answers by
+    returning the message into the queue later, not into the DLQ.
+    """
+    print(f"not yet: {why}", file=sys.stderr)
+    sys.exit(NOT_YET)
 
 
 def pull_checkpoint(path: Path) -> None:

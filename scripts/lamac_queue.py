@@ -74,6 +74,11 @@ Try        a line `try: <sha256> <name> <timeout> <hosts> args…` (`lamac_api.p
            from data/ with the deployed scripts/ on PYTHONPATH under `timeout`. Whatever way it ends (but SIGTERM:
            a pause or drain puts it back), its stdout and stderr go to the results queue and the folder is removed.
            A try for other hosts (`<hosts>` not `any`) is put back and the topic left alone for the round.
+Not yet    a job that exits NOT_YET (lamac.not_yet: a lower floor's checkpoint is missing) is neither crashed nor
+           done: its line goes under the topic `later` out of sight for DEFER_SECONDS (lamac_api.Api.defer: the
+           queue's visibility timeout returns it) and every round any runner moves the due ones back to their
+           topic (Api.take_due). `voynich/deferred/<job>` counts the deferrals; past DEFER_LIMIT (12 hours) the
+           job goes to the DLQ saying the lower floor never came.
 Log        the last LOG_LINES lines of this runner's log go to `voynich/log/<host>` at most once a minute
            (`lamac_api.py logs <host>`); a job's traceback goes to the DLQ.
 
@@ -110,6 +115,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
 from lamac_api import Api  # noqa: E402
 from lamac_api import TRY_TOPIC  # noqa: E402
+from lamac_api import topic_of  # noqa: E402
 from lamac_api import code_files  # noqa: E402
 from lamac_api import TRY_PREFIX  # noqa: E402
 from lamac_api import TRY_ANY_HOST  # noqa: E402
@@ -128,6 +134,10 @@ FAIL_COOLDOWN = 3600
 VANISHED = -1000
 TAKEN_ELSEWHERE = 3
 STOPPED = 4
+NOT_YET = 5
+DEFER_SECONDS = 900
+DEFER_LIMIT = 48
+DEFER_TTL = 3 * 86400
 DRAIN_SECONDS = 120
 LOG_LINES = 200
 LOG_EVERY = 60
@@ -470,6 +480,8 @@ class Runner:
         round: that reading was half of the API's load.
         """
         self.settle_ended()
+        for line in self.api.take_due():
+            log(f"deferred job due, back into its topic: {line}")
         self.report_cores()
         self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0), self.metric_at, self.metric_cores, cores=os.cpu_count())
         if not self.beating:
@@ -560,6 +572,8 @@ class Runner:
                 self.api.put_back(r.receipt)
                 self.api.clear_inflight(name)
                 log(f"{name} stopped on request, checkpoint saved, put back into the queue")
+            elif r.proc.returncode == NOT_YET:
+                self.defer(name, r)
             elif r.proc.returncode > 0:
                 err = Path(f"lamac_{name}.err")
                 receipt = self.api.dead_letter(name, shlex.join(r.job.args), r.proc.returncode, err.read_text(errors="replace") if err.exists() else "")
@@ -577,6 +591,28 @@ class Runner:
                 if not asked:
                     self.failed_at[name] = time.time()
                 log(f"{name} killed (signal {-r.proc.returncode}), put back into the queue" + ("" if asked else "; not taken here for an hour"))
+
+    def defer(self, name: str, r: Running) -> None:
+        """A job whose lower floor is missing: back into the queue after DEFER_SECONDS, into the DLQ after DEFER_LIMIT deferrals."""
+        line = shlex.join(r.job.args)
+        key = f"voynich/deferred/{name}"
+        count = (self.api.kv_get(key) or {}).get("count", 0) + 1
+        err = Path(f"lamac_{name}.err")
+        why = err.read_text(errors="replace").strip().splitlines()[-1:] if err.exists() else []
+        if count > DEFER_LIMIT:
+            text = f"not ready after {DEFER_LIMIT} deferrals of {DEFER_SECONDS // 60} min: the lower floor never came\n" + "\n".join(why)
+            receipt = self.api.dead_letter(name, line, NOT_YET, text)
+            self.api.ack(r.receipt)
+            self.api.clear_inflight(name)
+            self.api.kv_delete(key)
+            log(f"{name}: not ready after {DEFER_LIMIT} deferrals, stored in the DLQ as {receipt}")
+            return
+        self.api.kv_put(key, {"count": count, "time": time.strftime("%Y-%m-%dT%H:%M:%S")}, DEFER_TTL)
+        topic = r.topic or topic_of(line)
+        self.api.defer(line, topic, DEFER_SECONDS)
+        self.api.ack(r.receipt)
+        self.api.clear_inflight(name)
+        log(f"{name}: not yet ({' '.join(why) or 'exit NOT_YET'}), back into {topic} in {DEFER_SECONDS // 60} min (deferral {count} of {DEFER_LIMIT})")
 
     def settle_try(self, name: str, r: Running) -> None:
         """

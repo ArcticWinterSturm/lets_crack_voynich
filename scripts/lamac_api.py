@@ -158,6 +158,7 @@ ARGUMENT_OF = {"stop": "job", "deploy": "version", "nice": "value", "slots": "va
 NICE_RANGE = (0, 19)
 MESSAGE_TIMEOUT = 48 * 3600
 SKIPPED_TOPIC = "skipped"
+LATER_TOPIC = "later"
 CODE_TTL = 30 * 86400
 LOG_TTL = 86400
 DEPLOY_WAIT = 180
@@ -306,6 +307,9 @@ def show_inflight_messages(api: Api, put_back: bool) -> None:
     for msg in messages:
         timeout = f"timeout {msg['timeout_s'] / 3600:.0f} h" if msg["timeout_s"] else "no timeout"
         head = f"{msg['receipt']}  {msg['topic']:8} {msg['age_s'] / 60:6.0f} min  {timeout:12}"
+        if msg["topic"] == LATER_TOPIC:
+            print(f"{head}  deferred (a lower floor missing), returns by its timeout")
+            continue
         if msg["receipt"] in owners:
             job, info = owners[msg["receipt"]]
             print(f"{head}  {job} @{info.get('host', '?')} PID {info.get('pid', '?')}")
@@ -991,6 +995,32 @@ class Api:
         new = self.call("POST", f"/queue/sqs/{QUEUE}/messages", [{"content": line, "topic": topic, "timeout": MESSAGE_TIMEOUT}])["receipts"][0]
         self.ack(receipt)
         return new
+
+    def defer(self, line: str, topic: str, delay: int) -> str:
+        """
+        The job line out of sight for `delay` seconds: posted under LATER_TOPIC with that visibility timeout as
+        {"line", "topic", "not_before"} and taken at once by take_due, so the queue itself returns it after the
+        delay. Returns the new receipt.
+        """
+        body = {"line": line, "topic": topic, "not_before": time.time() + delay}
+        receipt = self.call("POST", f"/queue/sqs/{QUEUE}/messages", [{"content": json.dumps(body), "topic": LATER_TOPIC, "timeout": delay}])["receipts"][0]
+        self.take_due()
+        return receipt
+
+    def take_due(self) -> list[str]:
+        """
+        Every visible message of LATER_TOPIC taken: a due one goes back to its topic as a plain job line, one not
+        yet due stays in flight until its visibility timeout returns it. Returns the lines put back.
+        """
+        released = []
+        while (taken := self.take_job(LATER_TOPIC)) is not None:
+            receipt, content = taken
+            body = json.loads(content)
+            if body["not_before"] > time.time():
+                continue
+            self.requeue_as(receipt, body["line"], body["topic"])
+            released.append(body["line"])
+        return released
 
     def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running", nice: int | None = None, metric_at: float | None = None, metric_cores: int | None = None, cores: int | None = None) -> None:
         """Every runner, every round: the machine is alive, how many jobs it runs, how much memory it has,
