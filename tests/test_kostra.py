@@ -1,0 +1,72 @@
+import sys
+import random
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import kostra  # noqa: E402
+import lamac_queue  # noqa: E402
+
+BRANCHES = [
+    kostra.Skeleton(2, "23", "copy", 4, "whole", "vword", 3, empty=True),
+    kostra.Skeleton(2, "23", "copy", 3, "half1", "char", 5, "fwd", "overwrite", 1.0, True, "2-4"),
+    kostra.Skeleton(2, "23", "copy", 4, "proj_above", "line", 7, "fwd", "prepend", 0.8, True, "3"),
+    kostra.Skeleton(4, "34", "copy", 3, "last2", "char", 2, "rev", "overwrite", 1.0, True, "2", pf="merge", rs="merge"),
+    kostra.Skeleton(4, "34", "copy", 3, "whole", "vword", 9, "rev", "prepend", 0.6, True, "4", q="keep", form="A"),
+    kostra.Skeleton(2, "23", "signs", 4, "sign", "char", 11, "fwd", "overwrite", 1.0, True, "1"),
+    kostra.Skeleton(4, "23", "signs", 2, "sign", "vword", 13, "rev", "overwrite", 0.8, True, "2-4"),
+    kostra.Skeleton(2, "23", "signs", 2, "sign", "vword", 0, empty=False),
+]
+
+
+@pytest.mark.parametrize("sk", BRANCHES, ids=lambda sk: sk.name)
+def test_every_plant_unwinds_at_its_true_settings(sk):
+    result = kostra.check(sk, n_pages=2)
+    assert result["passed"], result
+    assert result["coverage"] == 1.0
+
+
+def test_empty_no_needs_items_that_always_write():
+    device = kostra.Device(kostra.Skeleton(2, "23", "copy", 4, "whole", "vword", 1))
+    with pytest.raises(ValueError):
+        kostra.random_key(device, "abcdefghilmnoprstuv", random.Random(0))
+
+
+def test_seam_tables_leave_out_the_row_without_a_start_and_ties():
+    tables = kostra.seam_tables()
+    assert all(start != "-" for _, start in tables.pairs)
+    assert "d" in tables.undecided_fwd and "d" not in tables.fwd
+    assert tables.rev == {"o": "r"}
+
+
+@pytest.mark.parametrize("seam,mode,prob", [(s, m, p) for s, m, p in kostra.seam_variants() if p == 1.0])
+def test_unwinding_the_seam_gives_back_the_written_word(seam, mode, prob):
+    sk = kostra.Skeleton(seam=seam, seam_mode=mode, seam_prob=prob)
+    tables = kostra.seam_tables()
+    written = [("d", "a", "r"), ("o", "k", "y"), ("o", "l"), ("s", "a", "m"), ("o", "r")]
+    line = kostra.apply_seam(written, sk, tables, random.Random(0))
+    for k, word in enumerate(written):
+        options = kostra.variants(line, k, sk, tables)
+        assert any(fits(v, word) for v in options), (k, line, options)
+
+
+def fits(v: kostra.Variant, word: tuple) -> bool:
+    if len(v.core) != len(word):
+        return False
+    return all(a == b or (v.open_first and i == 0) or (v.open_last and i == len(word) - 1) for i, (a, b) in enumerate(zip(v.core, word)))
+
+
+def test_the_queue_names_a_kostra_job_by_its_job_option():
+    row = "kostra_p1: --job kostra_p1_x --ring 2 --cut 23 --family copy --out 4 --emit whole --group 2-4 --form B".split()
+    assert lamac_queue.job_name(row) == "kostra_p1_x"
+    assert lamac_queue.SCRIPTS["kostra_p1:"] == "kostra_fingerprints.py"
+
+
+def test_the_skeleton_goes_through_queue_arguments_and_back():
+    import argparse
+
+    sk = kostra.Skeleton(4, "34", "copy", 3, "last2", "char", 0, "rev", "prepend", 0.8, True, "3", "merge", "s", "keep", "A")
+    p = argparse.ArgumentParser()
+    kostra.add_arguments(p)
+    assert kostra.from_args(p.parse_args(sk.args())) == sk
