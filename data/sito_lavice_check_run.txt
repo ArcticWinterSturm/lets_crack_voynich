@@ -1,0 +1,107 @@
+census of B (stack careful, free variants merged): 27485 words, 2478 lines
+  bench gallows glyphs {'ckh': 822, 'cph': 96}; words holding one 918 (3.3%); lines holding one 758 (30.6%)
+  commonest such words: chckhy 268, checkhy 87, ckhy 77, chckhey 45, chckhedy 25, chckhdy 23, checkhey 18, ckhedy 17
+  kinds of beginnings: 7, holding a bench gallows 0
+  kinds of endings: 16, holding a bench gallows 0
+  kinds of frames: 105, holding a bench gallows 0
+  kinds of cores: 907, holding a bench gallows 81 (commonest: chckh, ckh, checkh, cph, chcph, chockh)
+
+manuscript as today: endings 16, beginnings 7, frames 92; B itself 36/36 in range; 35 s
+   as today cipher as is  cuts 23    measures in range 4/36 (null 4, gain +0) | book words 11.7% (null 18.6%)
+   as today cipher as is  cuts 23+12 measures in range 3/36 (null 5, gain -2) | book words 16.8% (null 16.6%)
+   as today cipher as is  cuts 23+34 measures in range 3/36 (null 4, gain -1) | book words 16.2% (null 19.9%)
+   as today cipher merged cuts 23    measures in range 4/36 (null 4, gain +0) | book words 16.4% (null 19.9%)
+   as today cipher merged cuts 23+12 measures in range 3/36 (null 5, gain -2) | book words 18.7% (null 26.5%)
+   as today cipher merged cuts 23+34 measures in range 3/36 (null 3, gain +0) | book words 21.7% (null 24.5%)
+
+manuscript ete: endings 16, beginnings 7, frames 92; B itself 36/36 in range; 103 s
+   ete      cipher as is  cuts 23    measures in range 5/36 (null 4, gain +1) | book words 11.7% (null 18.6%)
+   ete      cipher as is  cuts 23+12 measures in range 3/36 (null 5, gain -2) | book words 16.8% (null 16.6%)
+   ete      cipher as is  cuts 23+34 measures in range 3/36 (null 4, gain -1) | book words 16.2% (null 19.9%)
+   ete      cipher merged cuts 23    measures in range 4/36 (null 4, gain +0) | book words 16.4% (null 19.9%)
+   ete      cipher merged cuts 23+12 measures in range 3/36 (null 5, gain -2) | book words 18.7% (null 26.5%)
+   ete      cipher merged cuts 23+34 measures in range 3/36 (null 4, gain -1) | book words 21.7% (null 24.5%)
+
+manuscript eet: endings 16, beginnings 7, frames 92; B itself 36/36 in range; 177 s
+   eet      cipher as is  cuts 23    measures in range 5/36 (null 4, gain +1) | book words 11.7% (null 18.6%)
+   eet      cipher as is  cuts 23+12 measures in range 3/36 (null 5, gain -2) | book words 16.8% (null 16.6%)
+   eet      cipher as is  cuts 23+34 measures in range 3/36 (null 4, gain -1) | book words 16.2% (null 19.9%)
+   eet      cipher merged cuts 23    measures in range 4/36 (null 4, gain +0) | book words 16.4% (null 19.9%)
+   eet      cipher merged cuts 23+12 measures in range 3/36 (null 5, gain -2) | book words 18.7% (null 26.5%)
+   eet      cipher merged cuts 23+34 measures in range 4/36 (null 4, gain +0) | book words 21.7% (null 24.5%)
+
+manuscript tee: endings 16, beginnings 7, frames 92; B itself 36/36 in range; 243 s
+   tee      cipher as is  cuts 23    measures in range 5/36 (null 4, gain +1) | book words 11.7% (null 18.6%)
+   tee      cipher as is  cuts 23+12 measures in range 3/36 (null 5, gain -2) | book words 16.8% (null 16.6%)
+   tee      cipher as is  cuts 23+34 measures in range 4/36 (null 4, gain +0) | book words 16.2% (null 19.9%)
+   tee      cipher merged cuts 23    measures in range 5/36 (null 4, gain +1) | book words 16.4% (null 19.9%)
+   tee      cipher merged cuts 23+12 measures in range 3/36 (null 5, gain -2) | book words 18.7% (null 26.5%)
+   tee      cipher merged cuts 23+34 measures in range 4/36 (null 4, gain +0) | book words 21.8% (null 24.5%)
+
+variant   cipher   cuts   in range  null  gain  book words (null)   endings x  frames x  substitution
+as today  as is    23        4/36     4    +0   11.7% (18.6%)       0.44     0.30     5
+as today  as is    23+12     3/36     5    -2   16.8% (16.6%)       0.44     0.29     5
+as today  as is    23+34     3/36     4    -1   16.2% (19.9%)       0.88     0.60     5
+as today  merged   23        4/36     4    +0   16.4% (19.9%)       0.44     0.30     5
+as today  merged   23+12     3/36     5    -2   18.7% (26.5%)       0.44     0.29     5
+as today  merged   23+34     3/36     3    +0   21.7% (24.5%)       0.88     0.60     5
+ete       as is    23        5/36     4    +1   11.7% (18.6%)       0.44     0.30     4
+ete       as is    23+12     3/36     5    -2   16.8% (16.6%)       0.44     0.29     4
+ete       as is    23+34     3/36     4    -1   16.2% (19.9%)       0.88     0.60     4
+ete       merged   23        4/36     4    +0   16.4% (19.9%)       0.44     0.30     4
+ete       merged   23+12     3/36     5    -2   18.7% (26.5%)       0.44     0.29     4
+ete       merged   23+34     3/36     4    -1   21.7% (24.5%)       0.88     0.60     4
+eet       as is    23        5/36     4    +1   11.7% (18.6%)       0.44     0.30     4
+eet       as is    23+12     3/36     5    -2   16.8% (16.6%)       0.44     0.29     4
+eet       as is    23+34     3/36     4    -1   16.2% (19.9%)       0.88     0.60     4
+eet       merged   23        4/36     4    +0   16.4% (19.9%)       0.44     0.30     4
+eet       merged   23+12     3/36     5    -2   18.7% (26.5%)       0.44     0.29     4
+eet       merged   23+34     4/36     4    +0   21.7% (24.5%)       0.88     0.60     4
+tee       as is    23        5/36     4    +1   11.7% (18.6%)       0.44     0.30     4
+tee       as is    23+12     3/36     5    -2   16.8% (16.6%)       0.44     0.29     4
+tee       as is    23+34     4/36     4    +0   16.2% (19.9%)       0.88     0.60     4
+tee       merged   23        5/36     4    +1   16.4% (19.9%)       0.44     0.30     4
+tee       merged   23+12     3/36     5    -2   18.7% (26.5%)       0.44     0.29     4
+tee       merged   23+34     4/36     4    +0   21.8% (24.5%)       0.88     0.60     4
+
+measure                              B as today  range as today       B ete   range ete             B eet   range eet             B tee   range tee           
+ bits per glyph                           1.791  [1.701, 1.941]                1.778 [1.689, 1.934]           1.789 [1.7, 1.941]             1.772 [1.684, 1.921]       shift 0.08 widths
+ positional rigidity                      0.815  [0.7555, 0.8558]             0.8192 [0.758, 0.8601]         0.8192 [0.758, 0.8601]         0.8192 [0.758, 0.8601]      shift 0.03 widths
+ word length spread                       1.577  [1.447, 1.837]                1.622 [1.508, 1.85]            1.622 [1.508, 1.85]            1.622 [1.508, 1.85]        shift 0.10 widths
+ hapax share                             0.6132  [0.5825, 0.6495]             0.6129 [0.5823, 0.6484]        0.6103 [0.5798, 0.6503]        0.6128 [0.5822, 0.6494]     shift 0.01 widths
+ type/token (9000 words)                 0.1046  [0.07733, 0.159]             0.1033 [0.07556, 0.1589]       0.1038 [0.07633, 0.1587]       0.1024 [0.07578, 0.1558]    shift 0.03 widths
+ word boundary coupling                   0.291  [0.2189, 0.4352]             0.2859 [0.2124, 0.4329]        0.2861 [0.2129, 0.4326]        0.2759 [0.1973, 0.4329]     shift 0.05 widths
+ ending agreement (neighbours)           0.9907  [0.9297, 1.078]              0.9907 [0.9298, 1.078]         0.9908 [0.9299, 1.078]         0.9907 [0.9289, 1.079]      shift 0.00 widths
+ coupling inside line (mbit)              352.7  [293.6, 426]                  349.5 [291, 421.8]             349.6 [291.6, 421.5]           340.8 [274.7, 422.1]       shift 0.09 widths
+ coupling across line (mbit)              7.903  [-23.98, 28.39]               8.059 [-22.86, 28.38]          8.059 [-22.86, 28.38]          6.922 [-23.35, 26.54]      shift 0.01 widths
+ last glyph / word as predictor           1.167  [0.8656, 1.405]               1.164 [0.8726, 1.381]          1.161 [0.8685, 1.383]          1.151 [0.8796, 1.371]      shift 0.02 widths
+ Zipf top-20 length ratio                0.9427  [0.8631, 0.9919]             0.9525 [0.8701, 1]             0.9525 [0.8701, 1]             0.9525 [0.8701, 1]          shift 0.06 widths
+ word entropy (bits)                      7.498  [6.962, 8.019]                7.488 [6.951, 8.015]           7.488 [6.951, 8.013]           7.471 [6.936, 7.991]       shift 0.03 widths
+ top-10 word coverage                    0.3393  [0.2916, 0.3632]             0.3393 [0.2916, 0.3632]        0.3393 [0.2916, 0.3632]        0.3393 [0.2916, 0.3632]     shift 0.00 widths
+ k-stems: qok after -y                   0.5805  [0.534, 0.6203]              0.5805 [0.534, 0.6203]         0.5805 [0.534, 0.6203]         0.5772 [0.5336, 0.6153]     shift 0.03 widths
+ k-stems: ok after -n                    0.7393  [0.6274, 0.8635]             0.7393 [0.6274, 0.8635]        0.7393 [0.6274, 0.8635]         0.727 [0.633, 0.8301]      shift 0.06 widths
+ ch-stems with a prefix                 0.00867  [0.00668, 0.01094]          0.00867 [0.00668, 0.01094]     0.00867 [0.00668, 0.01094]     0.00867 [0.00668, 0.01094]   shift 0.00 widths
+ repeated bigrams vs shuffled             1.126  [1.053, 1.271]                1.126 [1.053, 1.271]           1.126 [1.054, 1.269]           1.122 [1.048, 1.27]        shift 0.01 widths
+ word-bigram gain (bits)                0.03091  [0.005551, 0.04359]          0.0323 [0.005119, 0.04589]    0.03217 [0.004502, 0.04601]    0.03443 [0.002199, 0.05055]  shift 0.05 widths
+ ABA vs last-glyph chain                   2.27  [1.436, 2.686]                2.204 [1.421, 2.595]           2.206 [1.482, 2.568]           2.237 [1.425, 2.643]       shift 0.04 widths
+ frequent words in bursts                 1.345  [1.25, 1.535]                 1.342 [1.25, 1.527]            1.342 [1.251, 1.524]           1.344 [1.247, 1.539]       shift 0.02 widths
+ ending climate (mbit)                    160.7  [81.39, 200.4]                160.9 [79.62, 201.5]           160.7 [81.39, 200.4]           154.3 [86.86, 188]         shift 0.03 widths
+*core gain (bits)                       0.01121  [0.002868, 0.01538]         0.01084 [0.001084, 0.01572]    0.01167 [0.001564, 0.01672]   0.008365 [0.003039, 0.01103]  shift 0.17 widths
+*ending -> next core (bits)              0.1156  [0.0955, 0.139]              0.1141 [0.09688, 0.1355]       0.1154 [0.09579, 0.1373]       0.1093 [0.08751, 0.1354]    shift 0.13 widths
+ four commonest cores                    0.7016  [0.5862, 0.8052]             0.7016 [0.5837, 0.8102]        0.7016 [0.5862, 0.8052]        0.7058 [0.5874, 0.8123]     shift 0.02 widths
+ different words in 9000                    941  [696, 1431]                     930 [680, 1430]                934 [687, 1428]                922 [682, 1402]          shift 0.03 widths
+ of them once                            0.6132  [0.5825, 0.6495]             0.6129 [0.5823, 0.6484]        0.6103 [0.5798, 0.6503]        0.6128 [0.5822, 0.6494]     shift 0.01 widths
+ words written once                     0.04937  [0.02486, 0.09839]          0.04897 [0.0245, 0.09792]      0.04904 [0.02438, 0.09837]     0.04843 [0.02419, 0.09691]   shift 0.01 widths
+ once: line start / inside                2.568  [1.963, 2.87]                  2.59 [1.984, 2.893]           2.579 [2.006, 2.866]            2.57 [1.928, 2.891]       shift 0.02 widths
+*word length                              3.713  [3.495, 3.943]                 3.78 [3.57, 3.997]             3.78 [3.57, 3.997]             3.78 [3.57, 3.997]        shift 0.14 widths
+ word length spread (all words)           1.633  [1.442, 1.842]                1.672 [1.507, 1.854]           1.672 [1.507, 1.854]           1.672 [1.507, 1.854]       shift 0.10 widths
+*outside the pattern                    0.08019  [0.06274, 0.09961]           0.1059 [0.1003, 0.1118]        0.1059 [0.1003, 0.1118]        0.0807 [0.0628, 0.1006]     shift 0.67 widths
+ seam (bits)                             0.3516  [0.2928, 0.4249]             0.3483 [0.2892, 0.4218]        0.3484 [0.2897, 0.4215]        0.3395 [0.2734, 0.4213]     shift 0.09 widths
+*front ~ back piece (bits)               0.7243  [0.5229, 0.9101]             0.6776 [0.5021, 0.8442]        0.6776 [0.5021, 0.8442]        0.7123 [0.5149, 0.8985]     shift 0.11 widths
+ own repeated words                    0.009836  [-0.01158, 0.05266]        0.009836 [-0.01158, 0.05266]   0.009836 [-0.01158, 0.05266]   0.009836 [-0.003765, 0.03704]  shift 0.06 widths
+ words bound to a paragraph               1.038  [0.8985, 1.107]               1.037 [0.8912, 1.11]           1.037 [0.8855, 1.113]          1.036 [0.8945, 1.107]      shift 0.02 widths
+ sheet -> back piece (bits)              0.1251  [0.06161, 0.1568]            0.1251 [0.06161, 0.1568]       0.1251 [0.06161, 0.1568]       0.1251 [0.06161, 0.1568]    shift 0.00 widths
+
+plant mode (manuscript not read, the same in every variant): k2 below proj_below cuts 23: measures in range 23/36 (null 20, gain +3) | book words 36.7% (null 12.3%)
+
+runtime 279 s
