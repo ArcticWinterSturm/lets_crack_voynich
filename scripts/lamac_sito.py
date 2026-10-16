@@ -294,8 +294,9 @@ def read_programs(path: Path, shard: int, shards: int) -> list[wp.Program]:
 def sieve(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], book: dict, bounds: dict, known, args, rng: random.Random) -> dict:
     """The program on the real wheel: the counts for every key, the best key's measures when the counts allow."""
     best = None
-    for key in keys_for(wheel, prog, plain, args.keys, rng, args.homophones):
-        text = encipher(wheel, prog, cuts, plain, key, rng, args.choose)
+    pieces = Pieces(wheel, prog)
+    for key in keys_for(wheel, prog, plain, args.keys, rng, args.homophones, pieces):
+        text = encipher(wheel, prog, cuts, plain, key, rng, args.choose, pieces)
         counts = count_kinds(text)
         line = {"cuts": args.cuts, "words": counts["words"], "endings": counts["endings"], "beginnings": counts["beginnings"], "frames": counts["frames"],
                 "endings_ratio": counts["endings"] / max(1, book["endings"]), "frames_ratio": counts["frames"] / max(1, book["frames"]), "cover": counts["words"] / max(1, len(plain))}
@@ -353,11 +354,12 @@ def measure(text: metrics.Text, known) -> dict | None:
         return None
 
 
-def encipher(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], key: dict[str, tuple[int, ...]], rng: random.Random, choose: str = "cycle") -> metrics.Text:
+def encipher(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], key: dict[str, tuple[int, ...]], rng: random.Random, choose: str = "cycle", pieces: Pieces | None = None) -> metrics.Text:
     """Every word of the plain text as the pieces of its letters; the turns per paragraph, one click more per
     line; letters without a piece are dropped, words that come out empty are dropped. A letter with several
-    items in its slot takes the one `choose` picks (see choose_item)."""
-    out: list[tuple[str, ...]] = []
+    items in its slot takes the one `choose` picks (see choose_item). `pieces` is the memo of `prog` on
+    `wheel` to share between keys; a new one when not given."""
+    pieces = pieces or Pieces(wheel, prog)
     shape = metrics.shape_of_b()
     at = 0
     text: metrics.Text = []
@@ -375,9 +377,9 @@ def encipher(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], k
                 for k, letter in enumerate(word):
                     if letter not in key:
                         continue
-                    piece = wheel.run(prog, choose_item(key[letter], choose, word, k, seen), turn)
+                    piece = pieces.glyphs(choose_item(key[letter], choose, word, k, seen), turn)
                     if piece:
-                        glyphs.extend(GLYPHS.findall(piece))
+                        glyphs.extend(piece)
                 if glyphs:
                     words.append(tuple(glyphs))
             at += size
@@ -388,6 +390,27 @@ def encipher(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], k
         if at >= len(plain):
             break
     return text
+
+
+class Pieces:
+    """
+    What one program writes on one wheel, cut into glyphs, memoised per (start item, turn): Wheel.run is a pure
+    function of the three, and one text asks for the same few hundred pairs some 12 000 times.
+    """
+
+    def __init__(self, wheel: wp.Wheel, prog: wp.Program):
+        self.wheel = wheel
+        self.prog = prog
+        self.memo: dict[tuple, tuple[str, ...] | None] = {}
+
+    def glyphs(self, item: int, turn) -> tuple[str, ...] | None:
+        """The glyphs of Wheel.run(prog, item, turn), None where it writes nothing (an empty piece included)."""
+        # An int turn is the clicks at the cut 2/3 (wheel_programs.cut_turn), the same as {(2, 3): turn}.
+        key = (item, ((2, 3), turn)) if isinstance(turn, int) else (item, *turn.items())
+        if key not in self.memo:
+            piece = self.wheel.run(self.prog, item, turn)
+            self.memo[key] = tuple(GLYPHS.findall(piece)) if piece else None
+        return self.memo[key]
 
 
 def choose_item(slot: tuple[int, ...], choose: str, word: str, k: int, seen: Counter[str]) -> int:
@@ -410,11 +433,12 @@ def choose_item(slot: tuple[int, ...], choose: str, word: str, k: int, seen: Cou
     return slot[index % len(slot)]
 
 
-def keys_for(wheel: wp.Wheel, prog: wp.Program, plain: list[str], n_random: int, rng: random.Random, homophones: int = 1) -> list[dict[str, tuple[int, ...]]]:
+def keys_for(wheel: wp.Wheel, prog: wp.Program, plain: list[str], n_random: int, rng: random.Random, homophones: int = 1, pieces: Pieces | None = None) -> list[dict[str, tuple[int, ...]]]:
     """Random keys plus one by frequency: the commonest letters on the slots that write pieces most often (one
     item each, or up to `homophones` items of one repeated text of the ring, see homophone_slots)."""
+    pieces = pieces or Pieces(wheel, prog)
     letters = [l for l, _ in Counter(c for w in plain for c in w).most_common()]
-    use = {i: sum(1 for t in range(kolo.TURNS) if wheel.run(prog, i, t)) for i in range(len(wheel.rings[prog.start]))}
+    use = {i: sum(1 for t in range(kolo.TURNS) if pieces.glyphs(i, t) is not None) for i in range(len(wheel.rings[prog.start]))}
     writing = [i for i in use if use[i]]
     if homophones == 1:
         keys = []
