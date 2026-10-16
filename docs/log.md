@@ -173,3 +173,16 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - rukopis: stavy 3,464 / nuly 3,464, 3,466, 3,477 (průměr 3,469) / zisk +0,00, rozpětí 0,013; jeden klíč bez kola 3,38
 - kontrola (seedy 0 až 3): stavy 3,14 / nula 3,76 / +0,62, otočení 6 z 6, prošla
 - → I123: italianmed `page` ne (dřív nerozhodnuto +0,05 při 0,02 ze 4 seedů); nerozhodnuté zůstává jen `page` frm
+
+### 16. 10. 10:24 · Reverzní solver, žebřík 3a z poolu (`lamac_solver.py`, 144 střípků; voynich-bf)
+- 3 řezy × `ete`/`eet`/`tee` × v1/v2 × seedy 0 až 7, žíhaná tabulka ≤ 10 receptů, rukopis + nula slov + nula prstenců + zasazená šifra v každém
+- řádků s čtením / medián otočení, rukopis · nula slov · nula prstenců: 2/3 v1 90,9–94,6 % / 11–15 · 88,8–94,3 % / 11–15 · 48,5–63,3 % / 0–1; 2/3 v2 100 % / 17 všude; 2/3+1/2 v1 98,2–100 % / 36–132 · 97,0–100 % / 35–118 · 99,5–99,9 % / 21–68; 2/3+1/2 v2 100 % / 267–289 · 240–289 · 252–289; 2/3+3/4 v1 92,0–95,0 % / 187–244 · 90,9–94,8 % / 183–254 · 52,0–64,9 % / 1–17; 2/3+3/4 v2 100 % / 289 · 289 · 272–289
+- zasazená šifra drží 144 ze 144; odděleno 1 ze 144: `c23-12 eet v1 s6` (rukopis 100 % / 94, nula slov 96,9 % / 35, nula prstenců 99,7 % / 21; ostatní seedy nula slov 68–118, rukopis 70–123)
+- → I126 ✖; rozsekatelnost jako míra odložena, assembly jen s dopřednou mírou
+
+### 16. 10. 10:24 · Homofonní síto (`lamac_sito.py --homophones`, 180 střípků; voynich-bf)
+- 29 298 programů v1 nad nulou, řez 2/3, ofr; H2/H3 × `cycle`/`prev`/`pos`, každá varianta celá
+- nejlepší zisk měr (míry proti nule): H2 cycle +8 (9/1), H2 prev +7 (9/2), H2 pos +8 (10/2), H3 cycle +7 (7/0), H3 prev +7 (10/3), H3 pos +7 (11/4)
+- slova knihy nad nulou: +16,8 / +17,1 / +16,4 / +17,8 / +17,8 / +21,6 b.; nad nulou 5 690 až 6 896 z 18 612 až 20 262 posouzených; nula bez verdiktu 5 773 až 6 324
+- bez homofonů, týž řez: +8 měr (10/2), +26,1 b.; v1 přes řezy +9 / +32,3 b., v2 (70 %) +10 / +38,3 b.
+- → I124 ✖: žádná varianta nepřevýší síto bez homofonů

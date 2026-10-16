@@ -1333,6 +1333,28 @@ Stroj ze [stránky teorie](../remotefox/remotefox_teorie.md#latinka-na-rade-post
 
 **Soubory:** `scripts/lamac_teorie.py`, `scripts/lamac_prehled.py` (oddíl po kusech), `data/checkpoints/zpracovano/teorie_*`, FAKTA I123.
 
+### Homofonní síto (I124)
+
+Otázka (RemoteFox 16. 10.: homofony): síto I122, ale písmeno smí mít 2 nebo 3 položky startovního kruhu (z opakovaných textů kruhu: `l` 5×, `r`/`s`/`y` 3×) a položka se volí dokola (`cycle`), podle předchozího písmene (`prev`) nebo podle místa ve slově (`pos`); `prev` a `pos` jsou nejmenší šifra se stavem. Programy: 29 298 z prvního seznamu, které vyšly nad nulou (`wheel_programs_list_v1_nad_nulou.jsonl`) × H ∈ {2, 3} × volba, řez 2/3, ofr, 180 střípků. Míra, brána a nula jako v I122.
+
+**Výsledek (10:24): ne.** Všech 6 variant celé (29 298 programů každá); žádná nepřekoná síto bez homofonů na týchž programech a řezu:
+
+| varianta | zdegenerovaných | s mírami | nula selhala | nad nulou | nejlepší zisk měr | slova knihy nad nulou |
+|---|---|---|---|---|---|---|
+| H2 `cycle` | 3 330 | 25 968 | 6 000 | 6 896 z 19 968 | +8 (9/36 proti 1) | +16,8 b. (18,6 % proti 1,8 %) |
+| H2 `prev` | 3 787 | 25 511 | 6 324 | 5 900 z 19 187 | +7 (9/36 proti 2) | +17,1 b. (20,2 % proti 3,1 %) |
+| H2 `pos` | 4 393 | 24 905 | 6 293 | 5 690 z 18 612 | +8 (10/36 proti 2) | +16,4 b. (22,4 % proti 5,9 %) |
+| H3 `cycle` | 3 263 | 26 035 | 5 773 | 6 614 z 20 262 | +7 (7/36 proti 0) | +17,8 b. (20,0 % proti 2,2 %) |
+| H3 `prev` | 3 630 | 25 668 | 6 082 | 6 005 z 19 586 | +7 (10/36 proti 3) | +17,8 b. (20,0 % proti 2,2 %) |
+| H3 `pos` | 4 294 | 25 004 | 6 214 | 5 782 z 18 790 | +7 (11/36 proti 4) | +21,6 b. (25,4 % proti 3,8 %) |
+| bez homofonů, v1 celý, řez 2/3 | 52 993 | 58 866 | 27 013 | 9 499 z 31 853 | +8 (10/36 proti 2) | +26,1 b. (28,2 % proti 2,1 %) |
+
+Pravidlo: varianta vyhrává, když nejlepší zisk měr nebo slov knihy převýší síto bez homofonů na týchž programech a řezu. Měr +7 až +8 proti +8, slova knihy o 4,5 až 9,7 b. níž; stav (`prev`, `pos`) nedá víc než `cycle`. Pro srovnání v1 přes všechny řezy +9 měr / +32,3 b., v2 (70 % seznamu, běží) +10 / +38,3 b.
+
+**Meze:** jen řez 2/3, jen ofr, jen programy v1 nad nulou; homofony jen pro písmena s opakovaným textem na startovním kruhu. Zasazená šifra s homofony dala 28 až 31/36, ale `--plant` měří proti vlastní referenci, ne proti rukopisu (poznámka u FAKTA I122), takže kontrola říká jen, že síto homofonní šifru pozná, ne že by mohla padnout do rozsahu rukopisu. Nula neprojde branou u 5 773 až 6 324 programů na variantu, ty jsou bez verdiktu.
+
+**Soubory:** `scripts/lamac_sito.py` (`--homophones`, `--choose`, `--tag`), `data/wheel_programs_list_v1_nad_nulou.jsonl`, `data/lamac_sito_*of30_ofr_c23_h*_run.txt`, `data/checkpoints/zpracovano/sito_*of30_ofr_c23_h*.json`, `scripts/lamac_prehled.py` (žebříček), FAKTA I124.
+
 ### Reverzní solver: slova rozsekaná na položky kola, otočení sdílené na řádku (I125, brána)
 
 Otázka (RemoteFox 16. 10., 03:40): místo šifrovat dopředu a měřit statistiku vzít slovo rukopisu, rozsekat ho na kousky, které daný recept kola umí napsat, a ke každému kousku najít otočení, při kterém vznikl; slova na jednom řádku musí otočení sdílet (průnik množin). Tvrdá vazba místo měkkého skóre: řádek, který při žádném otočení nejde rozsekat, recept zabíjí. Míra: podíl řádků s aspoň jedním čtením a medián čtení na řádek, rukopis (ruce 2 a 3, podoba B, 2 328 řádků) proti dvěma nulám (slova zpřeházená přes celý text; zpřeházené prstence). Otočení jako v sítu: 17 cvaknutí na řez, jedno otočení na řádek. Slučuje se `t`/`k`, `f`/`p`, `sh`/`ch`, `cth`/`ckh`, běhy `i`, na kouscích i na slovech. Kontrola: francouzština zašifrovaná sítem s pevným otočením řádku.
@@ -1343,15 +1365,28 @@ Otázka (RemoteFox 16. 10., 03:40): místo šifrovat dopředu a měřit statisti
 
 **Soubory:** `scripts/reverzni_solver.py`, `data/reverzni_solver_run.txt`, `tests/test_reverzni_solver.py`.
 
-### Reverzní solver, žebřík volnosti (I126, běží)
+### Reverzní solver, žebřík volnosti (I126)
 
 Otázka (RemoteFox 16. 10.): I125 zkoušel jeden recept na celý text; přidat stupně volnosti a najít, kde se rukopis od nul odlepí: 2) recept per řádek, 3a) tabulka ≤ 10 receptů, slovo si bere jeden (žíhá se výběr), 3b) totéž + přepisová tabulka ≤ 10 řádků (záměna glyfu, obrácení slova či části, prohození částí, přepis začátku a koncovky; žíhá se spolu s recepty), 4) volno per kousek (strop slovníku kola). Míra, nuly, kontrola a sloučení jako v I125; všech 2 328 řádků, celý seznam v1 (107 062 různých po sloučení podle toho, co píšou), řez 2/3.
 
 **Brána s kánonem (04:12): prošla, běh jde do fronty.** Řez 2/3, stupně bez žíhané tabulky (1, 2, strop 3a, 4), `ckh`/`cph` rozvinuté na `e`+`k`+`e` / `e`+`p`+`e` (pořadí `ete`, `eet`, `tee` dávají na rukopisu i nule slov totéž, nula prstenců na stropu 3a 68,4 / 68,3 / 67,5 %): nepostavitelné není žádné slovo, strop slovníku na stupni 4 je 100 %. Čísla brány, řádků s aspoň jedním čtením / medián otočení, rukopis · nula slov · nula prstenců: stupeň 1 17,3 % / 0 · 14,9 % / 0 · 17,3 % / 0; stupeň 2 29,7 % / 0 · 24,9 % / 0 · 17,5 % / 0; strop 3a 96,5 % / 17 · 96,4 % / 17 · 68,4 % / 1; stupeň 4 100 % / 17 všude. Kontroly drží: zasazené otočení 67 z 67 řádků (stupeň 1), zasazený pár (recept, otočení) 66 z 66 (stupeň 2), zasazené texty 100 % (stupeň 4). Dřívější slabý signál (medián 13 proti 4 otočení na stropu 3a) dělalo 30 % řádků se slovem s lavicovým vysokým znakem, které bez kánonu neměly čtení. Žíhané tabulky 3a a 3b se v bráně nepouštěly; měření jde do fronty: 3 řezy × pořadí `ete`/`eet`/`tee` × žíhané 3a/3b s mnoha seedy, seznamy v1 a v2.
 
-**Meze:** brána je jeden řez, 17 otočení, jedno otočení na řádek, seznam v1, seed 7; stav uvnitř slova a homofony mimo (jako I125). Žíhané 3a/3b zatím jen v běhu bez kánonu (výpis výš v souboru). Běh brány 388 / 411 / 323 s.
+**Výsledek z poolu (10:24): ne.** Žíhaná tabulka 3a (≤ 10 receptů, slovo si bere jeden), 144 střípků: 3 řezy × lavice `ete`/`eet`/`tee` × seznam v1/v2 × seedy 0 až 7, každý s rukopisem, oběma nulami a zasazenou šifrou. Rozsahy přes lavice a seedy, řádků s ≥ 1 čtením / medián otočení na řádek:
 
-**Soubory:** `scripts/reverzni_solver.py --ladder`, `data/reverzni_solver_ladder_run.txt`, `tests/test_reverzni_solver.py`.
+| řez (otočení) | seznam | rukopis | nula slov | nula prstenců | zasazená drží | odděleno |
+|---|---|---|---|---|---|---|
+| 2/3 (17) | v1 | 90,9 až 94,6 % / 11 až 15 | 88,8 až 94,3 % / 11 až 15 | 48,5 až 63,3 % / 0 až 1 | 24 z 24 | 0 z 24 |
+| 2/3 (17) | v2 | 100 % / 17 | 100 % / 17 | 100 % / 17 | 24 z 24 | 0 z 24 |
+| 2/3 + 1/2 (289) | v1 | 98,2 až 100 % / 36 až 132 | 97,0 až 100 % / 35 až 118 | 99,5 až 99,9 % / 21 až 68 | 24 z 24 | 1 z 24 |
+| 2/3 + 1/2 (289) | v2 | 100 % / 267 až 289 | 100 % / 240 až 289 | 100 % / 252 až 289 | 24 z 24 | 0 z 24 |
+| 2/3 + 3/4 (289) | v1 | 92,0 až 95,0 % / 187 až 244 | 90,9 až 94,8 % / 183 až 254 | 52,0 až 64,9 % / 1 až 17 | 24 z 24 | 0 z 24 |
+| 2/3 + 3/4 (289) | v2 | 100 % / 289 | 100 % / 289 | 100 % / 272 až 289 | 24 z 24 | 0 z 24 |
+
+Pravidlo oddělení: rukopis se od obou nul liší aspoň 2× v podílu řádků (≥ 20 řádků) nebo v mediánu (oba > 0). Odděleno 1 ze 144: `c23-12 eet v1 s6` (rukopis 100 % / 94, nula slov 96,9 % / 35, nula prstenců 99,7 % / 21); ostatní seedy téže lavice mají nulu slov 68 až 118 a rukopis 70 až 123, takže je to nejspíš zaseknuté žíhání nuly, ne signál. Rukopis nad nulou prstenců (řezy 2/3 a 2/3 + 3/4, v1) drží stejně i nula slov: dělá to slovník rukopisu, ne pořadí. Seznam v2 saturuje na každém řezu (100 % u každého textu včetně nuly prstenců), dva řezy v1 mají u rukopisu i nuly slov medián 35 až 254 z 289 otočení: otočení tam nemá zuby.
+
+**Meze:** brána je jeden řez, 17 otočení, jedno otočení na řádek, seznam v1, seed 7; stav uvnitř slova a homofony mimo (jako I125). Z poolu jen 3a; 3b (přepisová tabulka) se nepouštěl. Běh brány 388 / 411 / 323 s.
+
+**Soubory:** `scripts/reverzni_solver.py --ladder`, `scripts/lamac_solver.py`, `data/reverzni_solver_ladder_run.txt`, `data/checkpoints/zpracovano/solver_c*_3a_s*.json`, `tests/test_reverzni_solver.py`, FAKTA I126.
 
 ## 13. Generátory a síto faktů
 
