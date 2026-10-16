@@ -2,24 +2,39 @@
 Build the static, offline HTML presentation of the project.
 
 Writes `index.html` into the project root and everything else into `site/`.
-Run from the project root: `uv run python scripts/build_site.py`.
+Run from the project root: `uv run python scripts/build_site.py [--jobs N] [--full]`.
+
+A build is incremental. `site/.cache/build.pickle` keeps what is costly to compute again, each under a
+key of everything its result depends on: the rendered markdown of a document (sha256 of the source plus a
+fingerprint of what links resolve against: the list of files and their pages, FAKTA, the page of machines,
+the SVGs, which pictures get previews, this script and label_pages.py), the anchors and links of every
+generated page (sha256 of the page), and the sizes of pictures (size and mtime of the file). Every page is
+still put together in memory on every build and written only when its text changed, so the menu, captions
+and backlinks never go stale, and the check of links runs over all pages. Previews of pictures are made
+again only when the picture is newer than the preview, as before. `--full` ignores the cache.
 """
 
 from __future__ import annotations
 
+import os
 import re
 import csv
 import sys
 import html
 import json
+import pickle
 import fnmatch
+import hashlib
 import logging
 import argparse
 import posixpath
 import unicodedata
+import multiprocessing
 from pathlib import Path
+from typing import TypeVar
 from datetime import datetime
 from html.parser import HTMLParser
+from collections.abc import Callable
 from urllib.parse import quote
 from urllib.parse import unquote
 from dataclasses import field
@@ -32,13 +47,20 @@ from label_pages import SCANS
 from label_pages import read as read_loci
 
 log = logging.getLogger("build_site")
+Item = TypeVar("Item")
+Result = TypeVar("Result")
+WORKER_SITE: Site | None = None
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE_DIR = "site"
 SITE_NAME = "Voynich"
 HOME_SOURCE = "KARTA.md"
 
+CACHE_FILE = f"{SITE_DIR}/.cache/build.pickle"
+DEFAULT_JOBS = 2
+
 SKIPPED_DIRS = {
+    ".claude",
     ".venv",
     ".pytest_cache",
     ".ruff_cache",
@@ -272,12 +294,58 @@ MODULE_DOCSTRING = re.compile(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.parse_args()
+    parser.add_argument(
+        "--jobs",
+        type=int,
+        default=DEFAULT_JOBS,
+        help=f"worker processes for previews, markdown and the check of links (default {DEFAULT_JOBS})",
+    )
+    parser.add_argument("--full", action="store_true", help="ignore the cache and render everything again")
+    arguments = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     Image.MAX_IMAGE_PIXELS = None
 
-    site = Site()
+    site = build(jobs=arguments.jobs, full=arguments.full)
+
+    log.info("documents (md): %d, rendered again: %d", len(site.documents), site.documents_rendered)
+    log.info("file pages: %d", len(site.viewable_files))
+    log.info("files only listed: %d", len(site.listed_files) - len(site.viewable_files))
+    log.info("pictures in the gallery: %d in %d folders", len(site.images), len(site.image_dirs()))
+    log.info("previews created: %d", site.thumbnails_created)
+    log.info(
+        "pictures assigned to a scan: %d, with a page in the name but unassigned: %d",
+        len(site.scans_behind),
+        len(site.unassigned_images),
+    )
+    log.info("links in md to a missing target (shown as text): %d", len(site.missing_references))
+    log.info("stale files removed from site/: %d", site.removed)
+    log.info(
+        "HTML pages: %d, files rewritten: %d, pages parsed again for the check of links: %d",
+        sum(1 for out in site.written if out.endswith(".html")),
+        site.rewritten,
+        site.pages_parsed,
+    )
+    log.info("broken links and pictures: %d", len(site.broken))
+
+    if site.broken:
+        raise ValueError(f"{len(site.broken)} broken references in generated HTML")
+
+
+def build(jobs: int = DEFAULT_JOBS, full: bool = False) -> Site:
+    """
+    Build the whole site and check its links.
+
+    Args:
+        jobs: Worker processes; 1 runs everything in this process.
+        full: Ignore the cache of the previous build.
+
+    Returns:
+        The site with its counters and the list of broken references in `broken`.
+    """
+    cache = BuildCache() if full else BuildCache.load(ROOT / CACHE_FILE)
+    site = Site(cache=cache, jobs=jobs)
     site.discover_sources()
+    site.make_thumbnails()
     site.render_documents()
     site.write_document_pages()
     site.write_file_pages()
@@ -285,44 +353,30 @@ def main() -> None:
     site.write_gallery()
     site.write_search_index()
     site.write_assets()
-    removed = site.remove_stale_outputs()
+    site.removed = site.remove_stale_outputs()
 
-    broken = find_broken_references(site.written)
-    for page, reference in broken:
-        log.info("rozbitý odkaz: %s -> %s", page, reference)
+    site.broken = find_broken_references(site.collect_references())
+    for page, reference in site.broken:
+        log.info("broken link: %s -> %s", page, reference)
 
-    log.info("dokumentů (md): %d", len(site.documents))
-    log.info("stránek souborů: %d", len(site.viewable_files))
-    log.info(
-        "souborů jen vyjmenovaných: %d",
-        len(site.listed_files) - len(site.viewable_files),
-    )
-    log.info(
-        "obrázků v galerii: %d ve %d složkách", len(site.images), len(site.image_dirs())
-    )
-    log.info("náhledů nově vytvořeno: %d", site.thumbnails_created)
-    log.info(
-        "obrázků přiřazených ke skenu: %d, s listem v názvu bez přiřazení: %d",
-        len(site.scans_behind),
-        len(site.unassigned_images),
-    )
-    log.info(
-        "odkazů v md na neexistující cíl (vypsány jako text): %d",
-        len(site.missing_references),
-    )
-    log.info("zastaralých souborů v site/ odstraněno: %d", removed)
-    log.info(
-        "HTML stránek celkem: %d",
-        sum(1 for out in site.written if out.endswith(".html")),
-    )
-    log.info("rozbitých odkazů a obrázků: %d", len(broken))
-
-    if broken:
-        raise ValueError(f"{len(broken)} broken references in generated HTML")
+    site.save_cache()
+    return site
 
 
 class Site:
-    def __init__(self) -> None:
+    def __init__(self, cache: BuildCache | None = None, jobs: int = 1) -> None:
+        self.cache = cache or BuildCache()
+        self.next_cache = BuildCache()
+        self.jobs = jobs
+        self.rendering = RenderedDocument()
+        self.thumbnails: dict[str, tuple[int, int]] = {}
+        self.pages: dict[str, tuple[str, str]] = {}
+        self.navigation_texts: dict[str, str] = {}
+        self.documents_rendered = 0
+        self.rewritten = 0
+        self.pages_parsed = 0
+        self.removed = 0
+        self.broken: list[tuple[str, str]] = []
         self.documents: list[Document] = []
         self.images: list[str] = []
         self.listed_files: list[str] = []
@@ -331,8 +385,6 @@ class Site:
         self.dir_targets: dict[str, tuple[str, str]] = {}
         self.paths_by_name: dict[str, list[str]] = {}
         self.missing_references: list[tuple[str, str]] = []
-        self.linked_codes = 0
-        self.linked_folios = 0
         self.scans_behind: dict[str, list[str]] = {}
         self.derived_images: dict[str, list[str]] = {}
         self.transliteration: dict[str, list[str]] = {}
@@ -344,7 +396,6 @@ class Site:
         self.unassigned_images: list[str] = []
         self.image_uses: dict[str, list[ImageUse]] = {}
         self.scan_mentions: dict[str, list[ImageUse]] = {}
-        self.captioned_images: list[tuple[Document, str, str]] = []
         self.experiments: list[tuple[Heading, str]] = []
         self.analyses: dict[str, list[Heading]] = {}
         self.home_pages: dict[str, Document] = {}
@@ -501,17 +552,101 @@ class Site:
 
         return None
 
+    def make_thumbnails(self) -> None:
+        """
+        Make every preview the pages will ask for before any page is put together, in the workers: a small
+        one of every picture for the gallery and a larger one of every heavy picture for the pages that show
+        it. A preview newer than its picture is kept.
+        """
+        wanted = []
+        for path in self.images:
+            if suffix_of(path) == ".svg":
+                continue
+
+            wanted.append((path, THUMBNAIL_SIZE, f"{SITE_DIR}/t/{path}.jpg"))
+            if (ROOT / path).stat().st_size > ARTICLE_IMAGE_BYTES:
+                wanted.append((path, ARTICLE_IMAGE_SIZE, f"{SITE_DIR}/p/{path}.jpg"))
+
+        stale = []
+        for path, size, out in wanted:
+            self.written.add(out)
+            preview = ROOT / out
+            if preview.exists() and preview.stat().st_mtime >= (ROOT / path).stat().st_mtime:
+                self.thumbnails[out] = self.image_size(out)
+            else:
+                stale.append((path, size, out))
+
+        for (_, _, out), dimensions in zip(stale, map_in_workers(self, create_thumbnail, stale)):
+            self.thumbnails[out] = dimensions
+        self.thumbnails_created = len(stale)
+
     def render_documents(self) -> None:
+        """
+        Render the markdown of every document whose text or whose surroundings (`render_fingerprint`)
+        changed since the last build, in the workers; take the others from the cache. The captions under
+        pictures name things found only after all documents are read, so they are filled in afterwards for
+        every document.
+        """
         self.index_codes()
-        for document in self.documents:
-            self.render_document(document)
+        fingerprint = self.render_fingerprint()
+        keys = [(sha256_of((ROOT / document.source).read_bytes()), fingerprint) for document in self.documents]
+        stale = [
+            position
+            for position, document in enumerate(self.documents)
+            if self.cache.documents.get(document.source, (None, None))[0] != keys[position]
+        ]
+        rendered = dict(zip(stale, map_in_workers(self, render_in_worker, stale)))
+        self.documents_rendered = len(stale)
+
+        for position, document in enumerate(self.documents):
+            record = rendered[position] if position in rendered else self.cache.documents[document.source][1]
+            self.next_cache.documents[document.source] = (keys[position], record)
+            self.take_rendered(document, record)
 
         self.index_experiments()
         self.find_home_pages()
         for document in self.documents:
             document.body = CAPTION_SLOT.sub(
-                lambda slot: self.render_caption(*self.captioned_images[int(slot.group(1))]), document.body
+                lambda slot, document=document: self.render_caption(document, *document.captions[int(slot.group(1))]),
+                document.body,
             )
+
+    def render_fingerprint(self) -> str:
+        """
+        Everything besides its own text that the markdown of a document is rendered against: where every
+        file and folder of the project leads (links, bare file names, scans of pages), the rows of FAKTA and
+        the page of machines (codes), the SVGs that go inline and which pictures are shown as previews.
+        """
+        svgs = [(path, *file_signature(path)) for path in self.images if suffix_of(path) == ".svg"]
+        previewed = [
+            path
+            for path in self.images
+            if suffix_of(path) != ".svg" and (ROOT / path).stat().st_size > ARTICLE_IMAGE_BYTES
+        ]
+        sources = [
+            (ROOT / source).read_bytes() for source in (FACTS_SOURCE, MACHINES_SOURCE) if (ROOT / source).is_file()
+        ]
+        state = (sorted(self.targets.items()), sorted(self.dir_targets.items()), svgs, previewed, sources)
+        return sha256_of(repr(state).encode())
+
+    def take_rendered(self, document: Document, record: RenderedDocument) -> None:
+        document.title = record.title
+        document.body = record.body
+        document.headings = record.headings
+        document.sections = record.sections
+        document.captions = record.captions
+        for note in record.image_notes:
+            uses = self.scan_mentions if note.mentioned else self.image_uses
+            uses.setdefault(note.image, []).append(
+                ImageUse(
+                    document=document,
+                    anchor=note.anchor,
+                    heading=note.heading,
+                    caption=note.caption,
+                    embedded=note.embedded,
+                )
+            )
+        self.missing_references += record.missing_references
 
     def index_codes(self) -> None:
         """
@@ -597,8 +732,7 @@ class Site:
                         continue
 
                     link = f'<a class="folio" href="{relative_href(document.out, self.targets[scan])}" target="_blank" title="sken {posixpath.basename(scan)}">{name}</a>'
-                    self.note_image(self.scan_mentions, scan, document)
-                    self.linked_folios += 1
+                    self.note_image(scan, document, mentioned=True)
                 else:
                     target = self.code_target(document, name, child.content[: found.start()], context)
                     if target is None:
@@ -606,7 +740,6 @@ class Site:
 
                     out, anchor, title = target
                     link = f'<a class="ref" href="{relative_href(document.out, out, anchor)}" title="{html.escape(title, quote=True)}">{name}</a>'
-                    self.linked_codes += 1
 
                 pieces.append(html.escape(child.content[last : found.start()]))
                 pieces.append(link)
@@ -622,7 +755,12 @@ class Site:
             children.append(linked)
         inline.children = children
 
-    def render_document(self, document: Document) -> None:
+    def render_document(self, document: Document) -> RenderedDocument:
+        """
+        Render the markdown of a fresh document. Nothing of the site changes: what the document tells about
+        the others (the pictures it uses, links to nowhere, captions to fill in) comes back in the record.
+        """
+        self.rendering = RenderedDocument()
         text = (ROOT / document.source).read_text(encoding="utf-8")
         tokens = MARKDOWN.parse(text)
         used_slugs: set[str] = set()
@@ -676,22 +814,34 @@ class Site:
             MARKDOWN.renderer.render(folded(tokens), MARKDOWN.options, {})
         ).replace("<blockquote>\n<p>!! ", '<blockquote class="alert">\n<p>').replace("<blockquote>\n<p>++ ", '<blockquote class="confirmed">\n<p>').replace("<blockquote>\n<p>?? ", '<blockquote class="hypothesis">\n<p>')
 
+        record = self.rendering
+        record.title = document.title
+        record.body = document.body
+        record.headings = document.headings
+        record.sections = document.sections
+        return record
+
     def note_image(
         self,
-        uses: dict[str, list[ImageUse]],
         image: str,
         document: Document,
         caption: str = "",
         embedded: bool = False,
+        mentioned: bool = False,
     ) -> None:
+        """
+        Note that the document uses a picture (`mentioned`: names the page of its scan) under the heading
+        being rendered.
+        """
         section = document.headings[-1] if document.headings else Heading(level=1, text="", anchor="")
-        uses.setdefault(image, []).append(
-            ImageUse(
-                document=document,
+        self.rendering.image_notes.append(
+            ImageNote(
+                image=image,
                 anchor=section.anchor,
                 heading=section.text,
                 caption=caption,
                 embedded=embedded,
+                mentioned=mentioned,
             )
         )
 
@@ -702,7 +852,7 @@ class Site:
                 inside_link = True
                 image = self.rewrite_link(document, child)
                 if image is not None:
-                    self.note_image(self.image_uses, image, document, link_text(inline.children, position))
+                    self.note_image(image, document, link_text(inline.children, position))
             elif child.type == "link_close":
                 inside_link = False
             elif child.type == "image":
@@ -731,8 +881,8 @@ class Site:
             framed = [html_token(f'<a href="{href}">'), shown, html_token("</a>")]
 
         if captioned:
-            framed.append(html_token(f"\x02{len(self.captioned_images)}\x03"))
-            self.captioned_images.append((document, image, caption))
+            framed.append(html_token(f"\x02{len(self.rendering.captions)}\x03"))
+            self.rendering.captions.append((image, caption))
 
         return framed
 
@@ -750,7 +900,7 @@ class Site:
         path, _, fragment = reference.partition("#")
         found = self.find_referenced_path(document, unquote(path))
         if found is None:
-            self.missing_references.append((document.source, reference))
+            self.rendering.missing_references.append((document.source, reference))
             link.attrs.pop("href")
             link.attrSet("class", "missing")
             link.attrSet("title", "Cíl odkazu v projektu neexistuje")
@@ -775,12 +925,12 @@ class Site:
 
         source = self.find_referenced_path(document, unquote(reference))
         if source is None or not is_image(source):
-            self.missing_references.append((document.source, reference))
+            self.rendering.missing_references.append((document.source, reference))
             image.type = "text"
             image.content = f"[obrázek chybí: {reference}]"
             return None
 
-        self.note_image(self.image_uses, source, document, caption, embedded=True)
+        self.note_image(source, document, caption, embedded=True)
         if suffix_of(source) == ".svg" and "<a " in (ROOT / source).read_text(encoding="utf-8"):
             image.type = "html_inline"
             image.content = self.inline_diagram(document, source)
@@ -809,11 +959,11 @@ class Site:
             path, _, fragment = found.group(1).partition("#")
             linked = self.find_referenced_path(document, unquote(path))
             if linked is None:
-                self.missing_references.append((source, found.group(1)))
+                self.rendering.missing_references.append((source, found.group(1)))
                 return 'class="missing"'
 
             if is_image(linked):
-                self.note_image(self.image_uses, linked, document)
+                self.note_image(linked, document)
 
             target = self.target_of(linked)
             return f'href="{relative_href(document.out, target[0], fragment or target[1])}"'
@@ -830,7 +980,7 @@ class Site:
             return
 
         if is_image(found):
-            self.note_image(self.image_uses, found, document)
+            self.note_image(found, document)
 
         href = relative_href(document.out, *self.target_of(found))
         code.type = "html_inline"
@@ -1068,8 +1218,9 @@ class Site:
             "velké korpusy a binární soubory jsou jen vyjmenované s odkazem na originál.</p>",
             '<input id="ui-filter" type="search" placeholder="Filtrovat podle názvu…">',
         ]
+        by_directory = group_by_folder(self.listed_files)
         for directory in self.file_dirs():
-            paths = [path for path in self.listed_files if parent_of(path) == directory]
+            paths = by_directory[directory]
             total = sum((ROOT / path).stat().st_size for path in paths)
             rows = "".join(
                 self.render_file_row(out, path)
@@ -1102,11 +1253,9 @@ class Site:
     def write_gallery(self) -> None:
         index_out = f"{SITE_DIR}/g/index.html"
         groups = []
+        by_directory = group_by_folder(self.images)
         for directory in self.image_dirs():
-            paths = sorted(
-                (path for path in self.images if parent_of(path) == directory),
-                key=natural_key,
-            )
+            paths = sorted(by_directory[directory], key=natural_key)
             out = gallery_out_path(directory)
             self.write_image_pages(paths)
             figures = "".join(self.render_thumbnail(out, path) for path in paths)
@@ -1157,7 +1306,7 @@ class Site:
             f'<p class="crumbs"><a href="{relative_href(out, SITE_DIR + "/g/index.html")}">Galerie</a>'
             f' / <a href="{relative_href(out, gallery_out_path(directory))}">{html.escape(directory)}/</a></p>'
             f"<h1>{name}</h1>"
-            f'<p class="meta">{html.escape(path)} · {describe_image(path)}'
+            f'<p class="meta">{html.escape(path)} · {self.describe_image(path)}'
             f' · <a href="{relative_href(out, path)}">původní soubor</a></p>'
             f'<div class="about">{self.render_descriptions(out, path)}{self.render_origin_section(out, path)}</div>'
             f'<p class="steps">{steps}</p>'
@@ -1229,10 +1378,32 @@ class Site:
 
     def scan_size(self, scan: str) -> tuple[int, int]:
         if scan not in self.scan_sizes:
-            with Image.open(ROOT / scan) as image:
-                self.scan_sizes[scan] = image.size
+            self.scan_sizes[scan] = self.image_size(scan)
 
         return self.scan_sizes[scan]
+
+    def image_size(self, path: str) -> tuple[int, int]:
+        """
+        Width and height of a picture, read from the file only when its size or mtime changed.
+        """
+        signature = file_signature(path)
+        cached = self.cache.images.get(path)
+        if cached is not None and cached[0] == signature:
+            size = cached[1]
+        else:
+            with Image.open(ROOT / path) as image:
+                size = image.size
+
+        self.next_cache.images[path] = (signature, size)
+        return size
+
+    def describe_image(self, path: str) -> str:
+        size = format_size((ROOT / path).stat().st_size)
+        if suffix_of(path) == ".svg":
+            return size
+
+        width, height = self.image_size(path)
+        return f"{size} · {width} × {height} px"
 
     def render_transliteration(self, page_out: str, scan: str) -> str:
         """
@@ -1367,7 +1538,7 @@ class Site:
         self, path: str, size: tuple[int, int] = THUMBNAIL_SIZE, folder: str = "t"
     ) -> tuple[str, int, int]:
         """
-        Create a small JPEG preview of an image unless an up-to-date one exists.
+        The JPEG preview of an image, made beforehand by `make_thumbnails`.
 
         Returns:
             Output path of the preview from the project root, its width and height.
@@ -1376,25 +1547,8 @@ class Site:
             return path, size[0], size[1]
 
         out = f"{SITE_DIR}/{folder}/{path}.jpg"
-        self.written.add(out)
-        source_file = ROOT / path
-        thumbnail_file = ROOT / out
-        if (
-            thumbnail_file.exists()
-            and thumbnail_file.stat().st_mtime >= source_file.stat().st_mtime
-        ):
-            with Image.open(thumbnail_file) as existing:
-                return out, existing.width, existing.height
-
-        thumbnail_file.parent.mkdir(parents=True, exist_ok=True)
-        with Image.open(source_file) as image:
-            image.draft("RGB", size)
-            preview = image.convert("RGB")
-            preview.thumbnail(size)
-            preview.save(thumbnail_file, "JPEG", quality=80, optimize=True)
-
-        self.thumbnails_created += 1
-        return out, preview.width, preview.height
+        width, height = self.thumbnails[out]
+        return out, width, height
 
     def add_search_page(
         self, out: str, title: str, sections: list[SearchSection]
@@ -1433,15 +1587,19 @@ class Site:
     ) -> None:
         root_prefix = relative_href(out, ".") + "/" if "/" in out else ""
         full_title = SITE_NAME if out == "index.html" else f"{title} · {SITE_NAME}"
+        navigation = self.render_navigation(out)
         page = PAGE_TEMPLATE.format(
             title=html.escape(full_title),
             root=root_prefix,
-            navigation=self.render_navigation(out),
+            navigation=navigation,
             classes="content wide" if wide else "content",
             toc=toc,
             body=body,
         )
-        self.write_text(out, page)
+        if navigation not in self.navigation_texts:
+            self.navigation_texts[navigation] = sha256_of(navigation.encode("utf-8"))
+        digest = self.write_text(out, page)
+        self.pages[out] = (digest, self.navigation_texts[navigation])
 
     def render_navigation(self, page_out: str) -> str:
         """
@@ -1491,16 +1649,30 @@ class Site:
         )
         return "".join(parts)
 
-    def write_text(self, out: str, content: str) -> None:
+    def write_text(self, out: str, content: str) -> str:
+        """
+        Write a file of the site unless it already holds the text: known from the cache, or else read.
+
+        Returns:
+            sha256 of the text.
+        """
         self.written.add(out)
+        digest = sha256_of(content.encode("utf-8"))
+        self.next_cache.written[out] = digest
         file = ROOT / out
+        if self.cache.written.get(out) == digest and file.exists():
+            return digest
+
         if file.exists() and file.read_text(encoding="utf-8") == content:
-            return
+            return digest
 
         file.parent.mkdir(parents=True, exist_ok=True)
         file.write_text(content, encoding="utf-8")
+        self.rewritten += 1
+        return digest
 
     def remove_stale_outputs(self) -> int:
+        self.written.add(CACHE_FILE)
         removed = 0
         site_root = ROOT / SITE_DIR
         for file in sorted(site_root.rglob("*"), reverse=True):
@@ -1512,23 +1684,136 @@ class Site:
 
         return removed
 
+    def collect_references(self) -> dict[str, PageReferences]:
+        """
+        The anchors and links of every generated page: parsed again, in the workers, only where the text of
+        the page changed since the last build. The navigation at the side is the same text on most pages of
+        a folder and is parsed once for each text.
+        """
+        outs = sorted(out for out in self.written if out.endswith(".html"))
+        stale = [out for out in outs if self.cache.references.get(out, (None,))[0] != self.pages[out][0]]
+        parsed = dict(zip(stale, map_in_workers(self, parse_page, stale)))
+        self.pages_parsed = len(stale)
+
+        navigations = {digest: text for text, digest in self.navigation_texts.items()}
+        pages = {}
+        for out in outs:
+            digest, navigation = self.pages[out]
+            anchors, references = parsed[out] if out in parsed else self.cache.references[out][1:]
+            self.next_cache.references[out] = (digest, anchors, references)
+            side = self.next_cache.navigations.get(navigation) or self.cache.navigations.get(navigation)
+            if side is None:
+                side = parse_navigation(navigations[navigation])
+            self.next_cache.navigations[navigation] = side
+            pages[out] = PageReferences(anchors=anchors, references=references + side)
+
+        return pages
+
+    def save_cache(self) -> None:
+        self.next_cache.version = code_version()
+        file = ROOT / CACHE_FILE
+        file.parent.mkdir(parents=True, exist_ok=True)
+        partial = file.with_suffix(".partial")
+        partial.write_bytes(pickle.dumps(self.next_cache, protocol=pickle.HIGHEST_PROTOCOL))
+        partial.replace(file)
+
 
 def find_project_files() -> list[str]:
+    """
+    Every file of the project, without the folders in `SKIPPED_DIRS` (not entered at all) and the
+    copies Syncthing leaves behind.
+    """
     found = []
-    for file in ROOT.rglob("*"):
-        relative = file.relative_to(ROOT)
-        if (
-            ".sync-conflict-" in file.name
-            or file.name.startswith(".syncthing.")
-            or not file.is_file()
-            or SKIPPED_DIRS & set(relative.parts)
-            or relative.as_posix() in SKIPPED_FILES
-        ):
-            continue
+    for directory, subdirectories, files in os.walk(ROOT):
+        subdirectories[:] = [name for name in subdirectories if name not in SKIPPED_DIRS]
+        prefix = os.path.relpath(directory, ROOT).replace(os.sep, "/") + "/"
+        prefix = prefix.removeprefix("./")
+        for name in files:
+            relative = prefix + name
+            if (
+                name in SKIPPED_DIRS
+                or ".sync-conflict-" in name
+                or name.startswith(".syncthing.")
+                or relative in SKIPPED_FILES
+                or not os.path.isfile(os.path.join(directory, name))
+            ):
+                continue
 
-        found.append(relative.as_posix())
+            found.append(relative)
 
     return sorted(found, key=natural_key)
+
+
+def map_in_workers(site: Site, function: Callable[[Item], Result], items: list[Item]) -> list[Result]:
+    """
+    `function` over the items in `site.jobs` forked workers, which see the site as it is now through
+    `WORKER_SITE`; in this process when there is one job or one item. The results keep the order of items.
+    """
+    global WORKER_SITE
+    WORKER_SITE = site
+    if site.jobs <= 1 or len(items) < 2:
+        return [function(item) for item in items]
+
+    with multiprocessing.get_context("fork").Pool(site.jobs) as pool:
+        return pool.map(function, items, chunksize=max(1, len(items) // (8 * site.jobs)))
+
+
+def render_in_worker(position: int) -> RenderedDocument:
+    document = WORKER_SITE.documents[position]
+    return WORKER_SITE.render_document(Document(source=document.source, out=document.out))
+
+
+def create_thumbnail(job: tuple[str, tuple[int, int], str]) -> tuple[int, int]:
+    path, size, out = job
+    thumbnail_file = ROOT / out
+    thumbnail_file.parent.mkdir(parents=True, exist_ok=True)
+    with Image.open(ROOT / path) as image:
+        image.draft("RGB", size)
+        preview = image.convert("RGB")
+        preview.thumbnail(size)
+        preview.save(thumbnail_file, "JPEG", quality=80, optimize=True)
+
+    return preview.width, preview.height
+
+
+def parse_page(out: str) -> tuple[set[str], list[str]]:
+    """
+    Returns:
+        The anchors and the links of a generated page, without its navigation at the side.
+    """
+    text = (ROOT / out).read_text(encoding="utf-8")
+    navigation = SIDE_NAVIGATION.search(text)
+    collector = ReferenceCollector()
+    collector.feed(text[: navigation.start()] + text[navigation.end() :])
+    return collector.anchors, collector.references
+
+
+def parse_navigation(navigation: str) -> list[str]:
+    collector = ReferenceCollector()
+    collector.feed(f"<nav>{navigation}</nav>")
+    return collector.references
+
+
+def code_version() -> str:
+    script = Path(__file__)
+    return sha256_of(script.read_bytes() + script.with_name("label_pages.py").read_bytes())
+
+
+def group_by_folder(paths: list[str]) -> dict[str, list[str]]:
+    groups: dict[str, list[str]] = {}
+    for path in paths:
+        groups.setdefault(parent_of(path), []).append(path)
+
+    return groups
+
+
+def file_signature(path: str) -> tuple[int, int]:
+    stats = (ROOT / path).stat()
+    return stats.st_size, stats.st_mtime_ns
+
+
+def sha256_of(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
 
 
 def document_out_path(source: str) -> str:
@@ -1622,15 +1907,6 @@ def render_located_locus(locus: LocatedLocus, text: str) -> str:
 def name_located(located: list[LocatedLocus], line: str, label: str, joined: str = "a") -> str:
     kinds = [word for word, is_label in ((line, False), (label, True)) if any(locus.is_label == is_label for locus in located)]
     return f" {joined} ".join(kinds)
-
-
-def describe_image(path: str) -> str:
-    size = format_size((ROOT / path).stat().st_size)
-    if suffix_of(path) == ".svg":
-        return size
-
-    with Image.open(ROOT / path) as image:
-        return f"{size} · {image.width} × {image.height} px"
 
 
 def render_use_link(page_out: str, use: ImageUse) -> str:
@@ -1873,33 +2149,13 @@ def format_time(timestamp: float) -> str:
     return f"{moment.day}. {moment.month}. {moment.year} {moment:%H:%M}"
 
 
-def find_broken_references(written: set[str]) -> list[tuple[str, str]]:
+def find_broken_references(pages: dict[str, PageReferences]) -> list[tuple[str, str]]:
     """
-    Check every href and src in the generated HTML against the filesystem.
-
-    The navigation at the side is the same text on most pages of a folder and is read once for each text.
+    Check every href and src of every generated page against the filesystem and the anchors of the pages.
 
     Returns:
         Pairs of (page, reference) whose target file or anchor does not exist.
     """
-    pages: dict[str, ReferenceCollector] = {}
-    navigations: dict[str, list[str]] = {}
-    for out in sorted(written):
-        if not out.endswith(".html"):
-            continue
-
-        text = (ROOT / out).read_text(encoding="utf-8")
-        navigation = SIDE_NAVIGATION.search(text)
-        if navigation.group() not in navigations:
-            side = ReferenceCollector()
-            side.feed(navigation.group())
-            navigations[navigation.group()] = side.references
-
-        collector = ReferenceCollector()
-        collector.feed(text[: navigation.start()] + text[navigation.end() :])
-        collector.references += navigations[navigation.group()]
-        pages[out] = collector
-
     broken = []
     targets: dict[tuple[str, str], str] = {}
     existing: dict[str, bool] = {}
@@ -1983,6 +2239,62 @@ class Document:
     body: str = ""
     headings: list[Heading] = field(default_factory=list)
     sections: list[SearchSection] = field(default_factory=list)
+    captions: list[tuple[str, str]] = field(default_factory=list)
+
+
+@dataclass
+class ImageNote:
+    image: str
+    anchor: str
+    heading: str
+    caption: str
+    embedded: bool
+    mentioned: bool
+
+
+@dataclass
+class RenderedDocument:
+    """
+    The markdown of one document rendered, with what it tells about the rest of the site. The body holds
+    numbered slots for the captions under pictures, which are filled in once all documents are read.
+    """
+
+    title: str = ""
+    body: str = ""
+    headings: list[Heading] = field(default_factory=list)
+    sections: list[SearchSection] = field(default_factory=list)
+    image_notes: list[ImageNote] = field(default_factory=list)
+    captions: list[tuple[str, str]] = field(default_factory=list)
+    missing_references: list[tuple[str, str]] = field(default_factory=list)
+
+
+@dataclass
+class PageReferences:
+    anchors: set[str]
+    references: list[str]
+
+
+@dataclass
+class BuildCache:
+    """
+    What the previous build computed, each value under the key it was computed from (see the docstring of
+    the module). A cache written by another version of the script is not used.
+    """
+
+    version: str = ""
+    documents: dict[str, tuple[tuple[str, str], RenderedDocument]] = field(default_factory=dict)
+    written: dict[str, str] = field(default_factory=dict)
+    references: dict[str, tuple[str, set[str], list[str]]] = field(default_factory=dict)
+    navigations: dict[str, list[str]] = field(default_factory=dict)
+    images: dict[str, tuple[tuple[int, int], tuple[int, int]]] = field(default_factory=dict)
+
+    @classmethod
+    def load(cls, file: Path) -> BuildCache:
+        if not file.exists():
+            return cls()
+
+        cache = pickle.loads(file.read_bytes())
+        return cache if cache.version == code_version() else cls()
 
 
 PAGE_TEMPLATE = """<!doctype html>
@@ -2431,8 +2743,12 @@ SCRIPT = """
 
 
 if __name__ == "__main__":
+    # The cache pickles the classes of this module; run them as build_site.X, not __main__.X, so that a
+    # cache written by a build loads in the tests and the other way round.
+    import build_site
+
     try:
-        main()
+        build_site.main()
     except ValueError as error:
         log.error("%s", error)
         sys.exit(1)
