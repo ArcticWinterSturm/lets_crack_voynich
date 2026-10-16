@@ -758,7 +758,7 @@ def job_hex_title(host: str, r: Row) -> str:
 
 def honeycomb_legend() -> str:
     return (
-        '<p class="legend"><span class="key">0 %<span class="gradient"></span>100 % done</span>'
+        '<p class="legend"><span class="key"><span class="gradient"><span>0 %</span><span>100 %</span></span>done</span>'
         f'<span class="key">{hex_key("idle")}free</span><span class="key">{hex_key("idle paused")}paused</span><span class="key">{hex_key("unused")}out of the pool</span></p>'
     )
 
@@ -878,7 +878,8 @@ svg.honeycomb text { fill: var(--ink); }
 svg.honeycomb use.silent { fill: none; stroke: var(--muted); stroke-dasharray: 1 2.5; }
 :is(svg.honeycomb, svg.hexkey) use.unused { fill: var(--muted); fill-opacity: .6; }
 svg.hexkey { vertical-align: -2px; margin-right: 5px; overflow: visible; }
-.gradient { display: inline-block; width: 60px; height: 10px; border-radius: 2px; margin: 0 5px; vertical-align: -1px; background: linear-gradient(to right, var(--hex-start), var(--hex-end)); }
+.gradient { display: inline-flex; justify-content: space-between; width: 110px; height: 16px; padding: 0 4px; box-sizing: border-box; align-items: center; font-size: 11px; font-weight: 600; border-radius: 2px; margin-right: 5px; vertical-align: middle; background: linear-gradient(to right, var(--hex-start), var(--hex-end)); }
+.gradient > span { color: #fff; text-shadow: 0 0 2px #000, 0 0 2px #000; }
 .key { margin-right: 14px; white-space: nowrap; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
 .swatch.line { height: 2px; border-radius: 0; background: var(--ink); vertical-align: 3px; }
