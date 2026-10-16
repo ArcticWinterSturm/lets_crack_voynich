@@ -19,6 +19,10 @@ Verdict   per configuration (step k x pf x rs x seam x q): close (distance <= th
           configuration out only where the branch's control passed (otherwise "weak", nothing ruled out).
 Null      the same configuration on the shuffled wheel (lamac_sito.shuffled_wheel, same key and settings) and the
           same branch at k = 0; printed beside, they rule nothing out.
+Null run  --null-wheel SEED: the whole grid of the shard (every step, fold, seam, q, the closest of the same KEYS
+          random keys) on the wheel shuffled with SEED, against the same references and thresholds, no controls:
+          the number of close configurations a wheel without content reaches with the same attempts. Its own
+          checkpoint (job kostra_p1null_...); the floors above never read it.
 Control   per branch (turn x empty x seam, pf and rs asis): the plant = the branch at a random k0 with one key,
           enciphered into the GROUPS layouts with fresh plain windows, is the reference; its threshold is the plant
           against itself. Sound: SOUND_WINDOWS fresh trials of the same configuration, each scored as a candidate (the closest
@@ -85,6 +89,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--empties", nargs="+", default=["no", "yes"], choices=("no", "yes"))
     p.add_argument("--check", action="store_true", help="the controls of the shard only (the Pi check before the pool)")
     p.add_argument("--max-steps", type=int, default=0, help="a smaller run: this many steps per branch (0 = all)")
+    p.add_argument("--null-wheel", type=int, default=0, help="the null run: the grid on the wheel shuffled with this seed (0 = the real wheel)")
     p.add_argument("--write-jobs", action="store_true")
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
@@ -95,24 +100,26 @@ def run(args: argparse.Namespace) -> None:
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     state = load(args, started_at)
     base = kostra.from_args(args)
-    print(f"== floor 1, fingerprints: device {base.device_name}, group {base.group}, form {base.form}; fingerprints {', '.join(NAMES)}", flush=True)
+    print(f"== floor 1, fingerprints: device {base.device_name}, group {base.group}, form {base.form}; fingerprints {', '.join(NAMES)}" + (f"; NULL RUN, wheel shuffled with seed {args.null_wheel}" if args.null_wheel else ""), flush=True)
     refs = references(base.form)
     for (q, pf, rs), (ref, threshold) in refs.items():
         print(f"   reference form {base.form} q {q} pf {pf} rs {rs}: threshold (manuscript against itself, max of {GROUPS} groups) {threshold:.2f}", flush=True)
 
     run_started, done_here = time.time(), 0
     branches = [replace(base, turn=t, empty=e == "yes") for t in args.turns for e in args.empties]
-    total = sum(n_steps(b, args.max_steps) for b in branches)
+    total = sum(n_steps(b, args.max_steps, args.null_wheel) for b in branches)
     write_status(args, state, total, run_started, done_here, "steps (starting)")
     for i, branch in enumerate(branches, start=1):
         key = f"{branch.turn}_e{int(branch.empty)}"
         record = state["branches"].setdefault(key, {"controls": None, "steps": {}})
         device = kostra.Device(branch)
-        if not n_steps(branch, 0):
+        if not n_steps(branch, 0, args.null_wheel):
             record["impossible"] = impossible_why(device)
             print(f"\n-- branch {branch.turn}, empty {'yes' if branch.empty else 'no'}: impossible ({record['impossible']})", flush=True)
             continue
 
+        if record["controls"] is None and args.null_wheel:
+            record["controls"] = {"null_wheel": args.null_wheel}
         if record["controls"] is None:
             write_status(args, state, total, run_started, done_here, f"steps (controls of branch {i}/{len(branches)} {key})")
             try:
@@ -122,7 +129,8 @@ def run(args: argparse.Namespace) -> None:
                 print(f"\n-- branch {branch.turn}, empty {'yes' if branch.empty else 'no'}: impossible ({e})", flush=True)
                 continue
             save(args, state, False, started_at)
-        print_controls(branch, record["controls"])
+        if not args.null_wheel:
+            print_controls(branch, record["controls"])
         write_status(args, state, total, run_started, done_here, f"steps (branch {i}/{len(branches)} {key})")
         if args.check:
             continue
@@ -134,7 +142,7 @@ def run(args: argparse.Namespace) -> None:
             if str(k) in record["steps"]:
                 continue
             try:
-                record["steps"][str(k)] = measure_step(replace(branch, step=k), refs)
+                record["steps"][str(k)] = measure_step(replace(branch, step=k), refs, args.null_wheel)
             except ValueError as e:
                 record["steps"][str(k)] = {"impossible": str(e)}
             done_here += 1
@@ -225,19 +233,20 @@ def seamed(pages: list[kostra.Page], sk: kostra.Skeleton, rng: random.Random) ->
     return [[kostra.apply_seam(line, sk, tables, rng) for line in paragraph] for page in pages for paragraph in page.paragraphs]
 
 
-def measure_step(sk: kostra.Skeleton, refs: dict) -> dict:
-    """Every fold, seam and q at one step: distance, the shuffled wheel's distance, close or far."""
+def measure_step(sk: kostra.Skeleton, refs: dict, null_wheel: int = 0) -> dict:
+    """Every fold, seam and q at one step: distance, the shuffled wheel's distance, close or far (null_wheel: the
+    grid itself on the wheel shuffled with that seed, without the side null)."""
     out = {}
     rng = random.Random(hash_seed(sk.name))
     for pf in kostra.SENT_PF:
         for rs in kostra.SENT_RS:
             folded = replace(sk, pf=pf, rs=rs)
-            device = kostra.Device(folded)
+            device = kostra.shuffled_device(folded, null_wheel) if null_wheel else kostra.Device(folded)
             null_device = kostra.shuffled_device(folded, rng.randrange(1 << 30))
             layout = layouts(sk.form)[0]
             seeds = [rng.randrange(1 << 30) for _ in range(KEYS)]
             texts = [cipher(folded, device, layout, random.Random(seed)) for seed in seeds]
-            null_pages, _ = cipher(folded, null_device, layout, random.Random(seeds[0]), key=usable_key(null_device, texts[0][1], folded))
+            null_pages = None if null_wheel else cipher(folded, null_device, layout, random.Random(seeds[0]), key=usable_key(null_device, texts[0][1], folded))[0]
             for seam, mode, prob in kostra.seam_variants():
                 variant = replace(folded, seam=seam, seam_mode=mode, seam_prob=prob)
                 values = [fp.measure(seamed(pages, variant, random.Random(seed))) for (pages, _), seed in zip(texts, seeds)]
@@ -342,10 +351,13 @@ def print_summary(state: dict) -> None:
                 seam = name.split("_")[2]
                 if v["close"]:
                     close += 1
-                elif record["controls"]["seams"][seam]["passed"]:
+                elif "null_wheel" in record["controls"] or record["controls"]["seams"][seam]["passed"]:
                     ruled += 1
                 else:
                     weak += 1
+        if "null_wheel" in record["controls"]:
+            print(f"   {key}: close {close}, far {ruled} (null wheel {record['controls']['null_wheel']})", flush=True)
+            continue
         print(f"   {key}: close {close}, ruled out {ruled}, weak {weak}", flush=True)
 
 
@@ -390,9 +402,9 @@ def status(args: argparse.Namespace, family: str, done: int, total: int, what: s
     lamac.put_status(args.checkpoint.stem, head + "\n", args.status_dir, force=done >= total)
 
 
-def n_steps(sk: kostra.Skeleton, max_steps: int) -> int:
+def n_steps(sk: kostra.Skeleton, max_steps: int, null_wheel: int = 0) -> int:
     """The steps a branch runs; 0 when no key can be made (fewer usable items than letters of the plain language)."""
-    device = kostra.Device(sk)
+    device = kostra.shuffled_device(sk, null_wheel) if null_wheel else kostra.Device(sk)
     if impossible_why(device):
         return 0
     n = len(kostra.steps(device))
@@ -427,6 +439,16 @@ def device_row(family: str, variant: tuple, extra: str, suffix: str) -> str:
     return f"{family}: --job {family}_{name}{suffix} {options} {extra}".rstrip()
 
 
+NULL_JOBS = DATA / "kostra_p1null_jobs.txt"
+
+
+def null_rows() -> list[str]:
+    """The null run of every floor 1 row of reach nearest / next and read over4 (shuffled with seed 1), reach
+    nearest first, group-major as the rows of floor 1."""
+    rows = [row.replace(f"--job {FAMILY}_", f"--job {FAMILY}null_") + " --null-wheel 1" for row in job_lines(new_only=True)]
+    return sorted(rows, key=lambda r: (kostra.GROUPS_ORDER.index(r.split(" --group ")[1].split()[0]), " --reach nearest" not in r))
+
+
 def write_jobs() -> None:
     rows = job_lines()
     check = f"{FAMILY}: --job {FAMILY}_check --ring 2 --cut 23 --family copy --out 4 --emit whole --group 2-4 --form B --check"
@@ -435,6 +457,9 @@ def write_jobs() -> None:
     new = job_lines(new_only=True)
     REACH_JOBS.write_text("# kostra_fingerprints.py (floor 1): only the rows of reach nearest / next and read over4 (the rows of reach at, read angle went to the queue first)\n" + "\n".join(new) + "\n")
     print(f"{len(new)} job rows into {REACH_JOBS}")
+    nulls = null_rows()
+    NULL_JOBS.write_text("# kostra_fingerprints.py --null-wheel (floor 1 null run): the grid of every reach nearest / next, read over4 shard on a shuffled wheel, same keys and attempts; reach nearest first\n" + "\n".join(nulls) + "\n")
+    print(f"{len(nulls)} job rows into {NULL_JOBS}")
 
 
 if __name__ == "__main__":
