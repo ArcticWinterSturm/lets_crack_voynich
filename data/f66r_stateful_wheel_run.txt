@@ -1,0 +1,74 @@
+Stateful Wheel on f66r, 16 Oct 2026. Pi under load 10 to 15 (runner + other agents): times are pessimistic.
+Pieces of the runs below; the Rosetta sample was stopped after the merged half (19 min cap), the homophonic judge before its first line.
+
+== space: cut 23, 68 turns, paths up to 5 moves
+ring 2: 68 items, 29801 distinct paths, 298010 path x emit, 206256 distinct tables; writing a first piece of the target at some turn: ykeeschem 164703, ykeischem 164703 (1185 s)
+ring 4: 35 items, 21878 distinct paths, 218780 path x emit, 164422 distinct tables; writing a first piece of the target at some turn: ykeeschem 124370, ykeischem 124370 (466 s)
+rules (merged): 77: static, char+1, char+2 ... glyph+, glyph-, length+, length-, letter+, letter-
+configurations (merged) = programs 370678 x rules 77 x starts 68 = 1.94e+09 per target
+rules (words): 145: static, char+1, char+2 ... glyph+, glyph-, length+, length-, letter+, letter-
+configurations (words) = programs 370678 x rules 145 x starts 68 = 3.65e+09 per target
+two-branch programs over these branches (cat, or): ~1.4e+11: not enumerated
+
+runtime 1657 s
+
+== plant (Rosetta control; step 2 here with the first decoder, injective free key)
+== plant: ring 2, program k2 below whole, rule char+17, start 5
+step 1 over 41 programs x 77 rules x 68 starts: 89 composing configurations; planted FOUND
+keys of the planted configuration: 20 (cap), the planted one among them: False
+step 2 sanity (5 lines, 51 letters): whole planted key 49/51 letters right; planted key of u e n m c l f only, 3000 steps 13/51, 15000 steps 32/51 (3.79 bits a letter)
+
+== Rosetta step 1 (stopped during the word half)
+== step 1: cut 23 (second cut at 0), every 2000th program, shard 0/1, mute False, homophones 1
+prediction (written before the run): the stateful rules compose the inscription under some configurations on the wheel,
+  but as often on the shuffled wheels and for random targets of the same lengths: the count does not separate them.
+
+-- merged, input ring 2: 104 programs x 77 rules x 68 starts = 544,544 configurations per target
+manuscript ykeeschem                                              0 configs     0 programs    0 rules  (31 s, 56.3 us/config)
+  shuffled wheel 1                                                0 configs     0 programs    0 rules
+  shuffled wheel 2                                                0 configs     0 programs    0 rules
+  shuffled wheel 3                                                0 configs     0 programs    0 rules
+manuscript ykeischem                                              0 configs     0 programs    0 rules  (31 s, 57.0 us/config)
+  shuffled wheel 1                                                0 configs     0 programs    0 rules
+  shuffled wheel 2                                                0 configs     0 programs    0 rules
+  shuffled wheel 3                                                0 configs     0 programs    0 rules
+random target 1 qokedydy eeey okeeykeey                           0 configs     0 programs    0 rules
+random target 2 ypeeeyol aryly deeeoeeey                          0 configs     0 programs    0 rules
+random target 3 teeodyor eeed okeolekey                           0 configs     0 programs    0 rules
+random target 4 opeeorkaiin eedy teedareeol                       0 configs     0 programs    0 rules
+random target 5 oeeedysaiin qotar oteeyeeol                       0 configs     0 programs    0 rules
+   by rule family (manuscript, both targets | mean of 11 nulls): 
+
+-- merged, input ring 4: 83 programs x 77 rules x 68 starts = 434,588 configurations per target
+manuscript ykeeschem                                              0 configs     0 programs    0 rules  (3 s, 8.0 us/config)
+  shuffled wheel 1                                                0 configs     0 programs    0 rules
+  shuffled wheel 2                                                0 configs     0 programs    0 rules
+  shuffled wheel 3                                                0 configs     0 programs    0 rules
+manuscript ykeischem                                              0 configs     0 programs    0 rules  (4 s, 8.7 us/config)
+  shuffled wheel 1                                                0 configs     0 programs    0 rules
+  shuffled wheel 2                                                0 configs     0 programs    0 rules
+  shuffled wheel 3                                                0 configs     0 programs    0 rules
+random target 1 qokedydy eeey okeeykeey                           0 configs     0 programs    0 rules
+random target 2 ypeeeyol aryly deeeoeeey                          0 configs     0 programs    0 rules
+random target 3 teeodyor eeed okeolekey                           0 configs     0 programs    0 rules
+random target 4 opeeorkaiin eedy teedareeol                       0 configs     0 programs    0 rules
+random target 5 oeeedysaiin qotar oteeyeeol                       0 configs     0 programs    0 rules
+   by rule family (manuscript, both targets | mean of 11 nulls): 
+
+
+== Parallel Line Hypothesis (smoke sample: every 20000th program, every 20th rule, ring 2)
+pairs inside blocks by difference of word counts: 0: 6, 1: 7, 2: 2, 3: 1, 4: 1, 5: 2; kept (difference <= 1, both lines over 3 words): 13; null pairs: 13
+plant: 'liroisasoncasteluinte' under k2 below whole, char+17, starts [5, 22]: PASSED
+input ring 2: 11 programs x 4 rules = 44 (program, rule); passing pairs: manuscript 0, null pairs 0, shuffled wheel 0  (69 s, 525.1 ms per (program, rule) and text of 13 pairs)
+
+== Page Key Hypothesis (smoke sample: every 20000th program, every 20th rule, ring 2; q dropped)
+32 lines, 287 words (paper transcription)
+input ring 2: 11 programs x 4 rules = 44; all 32 lines writable: manuscript 0, shuffled words 0, shuffled wheel 0; most lines: 0 / 0 / 0  (97 ms per (program, rule) and text)
+   (that run kept q: no line with qo is writable; q is dropped by default since)
+judge with the injective free key, 5000 steps:
+judge, plant, 12 lines, 120 letters: decoded 5.95 bits a letter (plain 3.06), letters right 9; 5000 annealing steps in 164 s (33 ms a step)
+judge, plant, letters shuffled, 12 lines, 120 letters: decoded 4.17 bits a letter (plain 4.19), letters right 7; 5000 annealing steps in 144 s (29 ms a step)
+judge, plant, 39 lines, 400 letters: decoded 11.74 bits a letter (plain 2.98), letters right 64; 5000 annealing steps in 345 s (69 ms a step)
+judge, plant, letters shuffled, 39 lines, 400 letters: decoded 9.42 bits a letter (plain 4.29), letters right 24; 5000 annealing steps in 274 s (55 ms a step)
+
+judge with the homophonic free key: stopped before its first line (> 17 min for 2 x 5000 steps at 120 letters under load)
