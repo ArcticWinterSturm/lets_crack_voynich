@@ -79,7 +79,9 @@ PYTHONPATH=../scripts uv run --project .. python ../scripts/sito_stateful.py --m
 from __future__ import annotations
 
 import sys
+import gzip
 import json
+import hashlib
 import math
 import time
 import random
@@ -259,7 +261,7 @@ def majority(table: dict[str, Counter]) -> dict[str, str]:
 
 
 def read_sample() -> list[wp.Program]:
-    return [sito.parse_program(json.loads(line)["program"]) for line in SAMPLE.read_text().splitlines()]
+    return [sito.parse_program(json.loads(line)["program"]) for line in sito.programs_file(SAMPLE.name).read_text().splitlines()]
 
 
 def print_reference(title: str, reference: fp.Reference) -> None:
@@ -805,7 +807,10 @@ def write_status(args: argparse.Namespace, k: int, n: int, current: str, run_sta
     head = f"{args.checkpoint.stem} @{lamac.machine_name()}  sitostav {k}/{n} {current}  {100 * k / max(1, n):.0f}%  {speed:,.3f} conf/s  left {left}  running {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
     gains = [(v["gain"], r["config"], name) for r in records for name, v in r.get("variants", {}).items() if v.get("gain") is not None]
     best = max(gains, default=None)
-    verdict = f"best so far: {best[1]} / {best[2]}, gain {best[0]:+d} measures over the null" if best else "nothing judged yet"
+    verdict = "nothing judged yet"
+    if best:
+        gain = f"{best[0]:+d} measures" if isinstance(best[0], int) else f"{best[0]:+.2f} in distance"
+        verdict = f"best so far: {best[1]} / {best[2]}, gain {gain} over the null"
     lamac.put_status(args.checkpoint.stem, f"{head}\n{verdict}\n", args.status_dir, force=k >= n)
 
 
@@ -821,8 +826,14 @@ def write_sample() -> None:
             picked.append(str(prog))
     if PLANT_PROGRAM not in picked:
         picked.append(PLANT_PROGRAM)
-    SAMPLE.write_text("".join(json.dumps({"program": p}) + "\n" for p in picked))
+    data = "".join(json.dumps({"program": p}) + "\n" for p in picked).encode()
+    SAMPLE.write_bytes(data)
     print(f"{len(picked)} programs into {SAMPLE}")
+    api = lamac.remote_store()
+    if api is not None:
+        api.kv_put_bytes(f"{sito.STORE_PROGRAMS}/{SAMPLE.name}.gz", gzip.compress(data), "application/gzip")
+        api.kv_put(f"{sito.STORE_PROGRAMS}/{SAMPLE.stem}.meta", {"sha256": hashlib.sha256(data).hexdigest(), "programs": len(picked)})
+        print(f"   uploaded to {sito.STORE_PROGRAMS}/{SAMPLE.name}.gz")
 
 
 def write_jobs(args: argparse.Namespace) -> None:

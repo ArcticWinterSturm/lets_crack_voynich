@@ -122,3 +122,13 @@ def test_a_planted_stateful_cipher_gives_its_program_but_not_its_rule(shared, tm
     result = control(tmp_path, st.PLANT_PROGRAM, st.PLANT_RULE)
     assert result["verdict"]["program_rank"][0] == 1
     assert len(result["manuscript"]) == 2 * len(st.UNITS)
+
+
+def test_status_line_takes_the_float_gain_of_the_fingerprints(tmp_path, monkeypatch):
+    monkeypatch.setattr(lamac, "_REMOTE", None)
+    seen = []
+    monkeypatch.setattr(lamac, "put_status", lambda name, text, *a, **k: seen.append(text))
+    args = argparse.Namespace(checkpoint=tmp_path / "sitostav_fp1_fs_0of8_ofr.json", status_dir=tmp_path)
+    records = [{"config": "k2 below whole", "variants": {"word+2": {"gain": 1.61}}}]
+    st.write_status(args, 1, 2, "k2 below whole", 0.0, 1, records)
+    assert "gain +1.61 in distance over the null" in seen[0]
