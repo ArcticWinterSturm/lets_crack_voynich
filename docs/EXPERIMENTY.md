@@ -1302,6 +1302,16 @@ Otázka (RemoteFox 14. 10.: „generovat tím šifry a podívat se na statistick
 
 **Soubory:** `scripts/lamac_sito.py` (`--plant`, `--calibrate`), `data/lamac_sito_plant_run.txt`, `scripts/lamac_prehled.py` (žebříček).
 
+### Reverzní solver: slova rozsekaná na položky kola, otočení sdílené na řádku (I125, brána)
+
+Otázka (RemoteFox 16. 10., 03:40): místo šifrovat dopředu a měřit statistiku vzít slovo rukopisu, rozsekat ho na kousky, které daný recept kola umí napsat, a ke každému kousku najít otočení, při kterém vznikl; slova na jednom řádku musí otočení sdílet (průnik množin). Tvrdá vazba místo měkkého skóre: řádek, který při žádném otočení nejde rozsekat, recept zabíjí. Míra: podíl řádků s aspoň jedním čtením a medián čtení na řádek, rukopis (ruce 2 a 3, podoba B, 2 328 řádků) proti dvěma nulám (slova zpřeházená přes celý text; zpřeházené prstence). Otočení jako v sítu: 17 cvaknutí na řez, jedno otočení na řádek. Slučuje se `t`/`k`, `f`/`p`, `sh`/`ch`, `cth`/`ckh`, běhy `i`, na kouscích i na slovech. Kontrola: francouzština zašifrovaná sítem s pevným otočením řádku.
+
+**Výsledek ({now}): ne, vazba nemá zuby.** 25 receptů (nejlepší ze síta podle měr i slov knihy, 10 náhodných, všechny čtyři startovní kruhy): žádný není oddělený od obou nul. Důvod je řídkost, ne hustota: jeden recept při jednom otočení píše nejvýš 35 textů, takže vysvětlí nejvýš 78,1 % slov rukopisu (`k3 prev above proj_below`), a jedno nevysvětlené slovo zabije řádek; s aspoň jedním čtením zůstává nejvýš 1,7 % řádků (nuly 0 až 4,1 %), medián čtení 0 všude. Kontrola prošla: zasazený text drží své otočení na 67 z 67 řádků u tří receptů, ale zúžit otočení umí jen řídký recept (`k3 prev above proj_below`: medián 2 čtení, jediné na 22 z 67 řádků); recepty, které při každém otočení píšou jednotlivé glyfy, nechají všech 17 otočení. Mezi „řídký, zabije rukopis“ a „hustý, nic neořeže“ není pro jeden recept pásmo, kde by vazba měřila.
+
+**Meze:** jeden recept na celý text a jedno otočení na řádek, jak to dělá síto; stav uvnitř slova, recept měnící se po slovech ani homofony se nezkoušely (to by vazbu dál uvolnilo, ne utáhlo). Sporné `r`/`s` na kole jako dnes (`r`). 12 s běhu.
+
+**Soubory:** `scripts/reverzni_solver.py`, `data/reverzni_solver_run.txt`, `tests/test_reverzni_solver.py`.
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

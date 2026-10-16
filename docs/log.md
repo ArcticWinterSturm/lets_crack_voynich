@@ -131,3 +131,8 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 
 ### 15. 10. 21:20 · `o2_v13_pageline_s6_ofr` s 12 seedy (`lamac_teorie.py`; voynich-bf)
 - rukopis: stavy 3,30 / nula 3,33 / zisk +0,04, rozpětí nul 0,02 (4 seedy: +0,05 / 0,01) → ne; I123 = čtyři ne
+
+### 16. 10. 02:39 · Reverzní solver, brána (`reverzni_solver.py`, `data/reverzni_solver_run.txt`; voynich-bf)
+- 25 receptů × rukopis / nula slov / nula prstenců: řádků s ≥ 1 čtením nejvýš 1,7 % / 1,4 % / 4,1 % (`k3 prev above proj_below`), ostatní 0 až 1,4 %; medián čtení 0 všude; slov vysvětlených nejvýš 78,1 %
+- kontrola: zasazený text s pevným otočením řádku, 67 z 67 řádků drží otočení u tří receptů; zúžení jen u řídkého (medián 2, jediné čtení 22 z 67)
+- → I125 ✖: pro jeden recept a jedno otočení na řádek vazba nemá zuby

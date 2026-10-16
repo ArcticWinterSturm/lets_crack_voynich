@@ -10,6 +10,7 @@ Stav k 16. 10. 2026, 03:00. Síto programů kola nad druhým seznamem (631 256 p
 
 ## 16. 10. 2026
 
+- 02:39 · **Reverzní solver, brána: ne (I125).** Slovo rukopisu rozsekat na texty, které recept kola píše, otočení sdílené na řádku jako tvrdá vazba. 25 receptů: jeden recept vysvětlí nejvýš 78,1 % slov, jedno nevysvětlené slovo zabije řádek, s čtením zůstává nejvýš 1,7 % řádků, stejně jako u nul. Kontrola zasazeným textem drží (67 z 67 řádků). Pro jeden recept není pásmo mezi „zabije rukopis“ a „neořeže nic“. → `scripts/reverzni_solver.py`, `data/reverzni_solver_run.txt`, FAKTA I125
 - 02:55 · **Síto umí homofony: jedno písmeno → 2 nebo 3 položky startovního kruhu (z opakovaných textů kruhu: `l` 5×, `r`/`s`/`y` 3×), položka se volí dokola (`cycle`), podle předchozího písmene (`prev`) nebo podle místa ve slově (`pos`); `prev` a `pos` jsou nejmenší šifra se stavem.** Brána drží: zasazená šifra s homofony 28 až 31 měr z 36 (bez nich 23 v témže běhu), nula jde stejnou cestou, bez homofonů je výstup bit po bitu stejný jako dřív; čas na program stejný. Do fronty 180 střípků: 29 298 programů v1 nad nulou × 6 variant, řez 2/3. → `scripts/lamac_sito.py --homophones --choose`, `tests/test_lamac_sito.py`
 - 02:40 · **Teorie pro zbylých osm jazyků ve frontě** (`o2_v13_page`, `o2_v13_pageline` × mhg, oldczech, frm, enhg, me, castilian, occitan, italianmed; 8 fází × 4 seedy = 512 kusů). Jeden běh teorie stojí 2 až 3 jádro-hodiny (kus 1 až 23 min), ne 544, jak říkal ranní odhad z 1,2 tahu/s. → `docs/EXPERIMENTY.md` až po verdiktech
 

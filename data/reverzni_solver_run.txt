@@ -1,0 +1,116 @@
+manuscript: 2328 lines, 25884 words, 2010 distinct (hands 2+3, language B, careful cut, free variants merged)
+turn convention: wheel_programs.Wheel.run(prog, item, turn); turn = clicks 0..16 (360/68 deg each) at every cut of the variant: cut 23 = 17 turns, 23+12 / 23+34 = 289 turn pairs; one turn per line, as the sieve
+readings of a line = turns under which every word of the line is a concatenation of pieces the recipe emits at that turn (any start item)
+
+PLANT k2 below proj_below: true turn among the readings in 67 of 67 lines; readings per planted line median 17, exactly one 0 lines
+PLANT k4 next facing whole: true turn among the readings in 67 of 67 lines; readings per planted line median 17, exactly one 0 lines
+PLANT k3 prev above proj_below: true turn among the readings in 67 of 67 lines; readings per planted line median 2, exactly one 22 lines
+
+recipe                                                   cut    turns text        words ok     >=1 median        0       1     2-5      >5
+------------------------------------------------------------------------------------------------------------------------------------------
+k2 below below whole + below facing half2                23        17 book            0.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      0.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      0.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k4 next facing whole                                     23        17 book           45.8%    0.5%      0    99.5%    0.0%    0.0%    0.5%
+                                                                      null words     45.8%    0.5%      0    99.5%    0.0%    0.0%    0.5%
+                                                                      null rings     45.8%    0.5%      0    99.5%    0.0%    0.0%    0.5%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k2 below twin whole + above next half2                   23        17 book            3.4%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      3.4%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      5.6%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k3 above prev proj_below + next opposite half2           23        17 book            2.8%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      2.8%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      1.5%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k3 prev above proj_below                                 23        17 book           78.1%    1.7%      0    98.3%    0.8%    0.6%    0.3%
+                                                                      null words     78.1%    1.4%      0    98.6%    0.5%    0.6%    0.3%
+                                                                      null rings     78.7%    4.1%      0    95.9%    1.9%    2.0%    0.2%
+                                                                      separated   vs null words: alike, vs null rings: below -> not separated from both
+k4 quarter twin proj_below + next quarter whole          23        17 book           10.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words     10.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      8.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k2 below below whole + quarter opposite proj_below       23+12    289 book            0.3%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      0.3%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      0.1%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k3 above next proj_below                                 23+12    289 book           62.1%    1.1%      0    98.9%    0.0%    0.0%    1.1%
+                                                                      null words     62.1%    0.9%      0    99.1%    0.0%    0.0%    0.9%
+                                                                      null rings     65.5%    0.4%      0    99.6%    0.0%    0.0%    0.4%
+                                                                      separated   vs null words: alike, vs null rings: above -> not separated from both
+k4 quarter whole                                         23+12    289 book           34.9%    0.2%      0    99.8%    0.0%    0.0%    0.2%
+                                                                      null words     34.9%    0.2%      0    99.8%    0.0%    0.0%    0.2%
+                                                                      null rings     45.0%    0.5%      0    99.5%    0.0%    0.0%    0.5%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k3 below quarter proj_above + next next proj_below       23+34    289 book           17.9%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words     17.9%    0.1%      0    99.9%    0.0%    0.0%    0.1%
+                                                                      null rings      7.7%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k4 above opposite half1 + above next half2               23+34    289 book            2.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      2.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      1.1%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k1 prev whole                                            23+34    289 book           43.0%    0.6%      0    99.4%    0.0%    0.0%    0.6%
+                                                                      null words     43.0%    0.6%      0    99.4%    0.0%    0.0%    0.6%
+                                                                      null rings     43.0%    0.6%      0    99.4%    0.0%    0.0%    0.6%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k2 below above proj_above | facing twin proj_below       23        17 book           71.2%    1.4%      0    98.6%    0.5%    0.8%    0.1%
+                                                                      null words     71.2%    1.4%      0    98.6%    0.5%    0.7%    0.2%
+                                                                      null rings     56.1%    0.9%      0    99.1%    0.3%    0.3%    0.3%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k2 below below last3 | facing below sign                 23        17 book           23.7%    0.1%      0    99.9%    0.0%    0.1%    0.0%
+                                                                      null words     23.7%    0.2%      0    99.8%    0.0%    0.1%    0.1%
+                                                                      null rings     23.5%    0.1%      0    99.9%    0.0%    0.0%    0.1%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k2 below proj_below                                      23        17 book           10.8%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words     10.8%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings     15.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k3 above opposite whole + opposite opposite proj_below   23        17 book            2.3%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      2.3%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      8.2%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k3 opposite whole + below quarter sign                   23        17 book            0.6%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      0.6%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      0.3%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k2 opposite proj_below + above next whole                23        17 book           10.3%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words     10.3%    0.1%      0    99.9%    0.0%    0.0%    0.0%
+                                                                      null rings     12.8%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k2 below next whole + above facing half1                 23        17 book            0.4%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      0.4%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      1.3%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k1 prev prev proj_below + twin quarter sign              23        17 book            0.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      0.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      0.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k1 · half2 + below twin whole                            23        17 book            0.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      0.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      0.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k3 · half1 + quarter opposite whole                      23        17 book            0.2%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      0.2%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      0.2%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k4 facing half2                                          23        17 book            5.8%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      5.8%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      5.8%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k2 next proj_above + above quarter proj_below            23        17 book            0.9%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      0.9%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      0.0%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+k3 below quarter sign + below next proj_above            23        17 book            0.7%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null words      0.7%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      null rings      0.3%    0.0%      0   100.0%    0.0%    0.0%    0.0%
+                                                                      separated   vs null words: alike, vs null rings: alike -> not separated from both
+
+Decision rule (fixed before the run): a recipe is SEPARATED when the book differs from BOTH nulls in the same direction, by >= 2x in the share of lines with >= 1 reading (the larger share covering >= 20 lines) or >= 2x in the median (both > 0). POSITIVE: >= 3 recipes separated. NEGATIVE: no recipe separated. Otherwise WEAK.
+Separated recipes: 0 of 25: none
+DECISION: NEGATIVE
+
+runtime 12 s
