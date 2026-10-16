@@ -24,7 +24,10 @@ Merged    the manuscript is corpus.lines(noise, letters, careful, merged), hands
           cut carefully and the free variants merged (t->k, f->p, sh->ch, cth->ckh, i runs -> i); every emitted
           piece goes through the same merge (corpus.glyphs_of(piece, merged=True)), so pieces and words are
           tuples of the same glyphs (ch, sh, c?h and i+ as one glyph). A piece ending in i next to one starting
-          with i stays two glyphs, as in the sieve's encipher.
+          with i stays two glyphs, as in the sieve's encipher. --bench (ladder): the bench gallows ckh, cph (the
+          wheel has none) stay one glyph (glyph) or become e + gallows + e per the alphabet canon, in the order
+          ete, eet or tee (remotefox_abeceda.md; the order is open, TODO T2), on the manuscript (and so on both
+          nulls), the planted texts and every wheel piece alike.
 Decision  printed at the end of the run (see decide()).
 
 The freedom LADDER (--ladder; RemoteFox, 16 Oct: "every degree of freedom per piece, only the turn shared along
@@ -34,13 +37,13 @@ null words and the null rings (the wheel of the null rings is one shuffled_wheel
 planted control, and judged by separated() against both nulls.
 Rung 1   one recipe for the whole text: the best single recipe of the list per text (the run above measures 25).
 Rung 2   a recipe per LINE: a line's readings are the (recipe, turn) pairs that explain every word of it.
+Ceiling  the ceiling of rung 3a, no annealing: the whole list per word, the turn shared along the line.
 Rung 3a  a table of <= 10 recipes, one recipe of the table per WORD, the turn shared along the line; the table is
          annealed (swap a row for a recipe of the list, uniformly or one that explains a word of a failing line;
          add or remove a row). Objective: lines with >= 1 reading, ties by the median of readings, then by the
          mean over lines of the largest share of the line's words explained at one turn (a tie-breaker added
          because the first two are flat at zero from a cold start; it is the same for every text). The same
-         annealer, budget and seeds run on the nulls and on a planted text. The ceiling of the rung: the whole
-         list per word.
+         annealer, budget and seeds run on the nulls and on a planted text.
 Rung 3b  3a plus a REWRITE table of <= 10 rows applied to the manuscript word before the decomposition, annealed
          jointly with the recipe table. Rows: glyph x -> y (applied simultaneously, the first row of an x wins),
          reverse the word or one part, swap two parts, beginning X -> Y and ending X -> Y (Y empty = drop), parts
@@ -50,8 +53,8 @@ Rung 4   free per PIECE: a word is any concatenation of texts of any branch (sta
 
 Run from data/:
 PYTHONPATH=../scripts python ../scripts/reverzni_solver.py > reverzni_solver_run.txt
-PYTHONPATH=../scripts python ../scripts/reverzni_solver.py --ladder --rungs 1,2,3a,4 > reverzni_solver_ladder_run.txt
-PYTHONPATH=../scripts python ../scripts/reverzni_solver.py --ladder --rungs 3b --steps-3b 3000 >> reverzni_solver_ladder_run.txt
+PYTHONPATH=../scripts python ../scripts/reverzni_solver.py --ladder --bench ete --rungs 1,2,ceiling,4 >> reverzni_solver_ladder_run.txt
+PYTHONPATH=../scripts python ../scripts/reverzni_solver.py --ladder --bench ete --rungs 3a,3b >> reverzni_solver_ladder_run.txt
 """
 
 from __future__ import annotations
@@ -100,13 +103,18 @@ POP = np.array([i.bit_count() for i in range(1 << NT)], dtype=np.int64)
 SHIFTS = np.arange(NT, dtype=np.uint32)
 PARTS = ("beginning", "core", "ending")
 RULE_ORDER = {"glyph": 0, "reverse": 1, "swap": 1, "beginning": 2, "ending": 2}
+BENCHES = {"glyph": None, "ete": "e{}e", "eet": "ee{}", "tee": "{}ee"}
+BENCH_GALLOWS = {"ckh": "k", "cph": "p"}
+bench = "glyph"
 
 Word = tuple[str, ...]
 Line = list[Word]
 
 
 def main() -> None:
+    global bench
     args = parse_args()
+    bench = args.bench
     if args.ladder:
         ladder(args)
         return
@@ -151,7 +159,28 @@ def main() -> None:
 
 
 def manuscript_lines() -> list[Line]:
-    return corpus.lines(LAYERS, kind="P", hands="23", language="B")
+    return [[expanded(w) for w in line] for line in corpus.lines(LAYERS, kind="P", hands="23", language="B")]
+
+
+def merged_glyphs(piece: str) -> Word:
+    """A wheel or planted text in the manuscript's glyphs: merged as the manuscript, benches expanded by --bench."""
+    return expanded(corpus.glyphs_of(piece, True))
+
+
+def expanded(word: Word) -> Word:
+    """
+    The bench gallows (ckh, cph after merging cth, cfh) as e + gallows + e in the --bench order (alphabet canon,
+    remotefox_abeceda.md; the order inside is open, TODO T2); unchanged under --bench glyph.
+    """
+    order = BENCHES[bench]
+    if order is None:
+        return word
+
+    out: list[str] = []
+    for g in word:
+        gallows = BENCH_GALLOWS.get(g)
+        out.extend(order.format(gallows) if gallows else (g,))
+    return tuple(out)
 
 
 def shuffled_words(lines: list[Line], rng: random.Random) -> list[Line]:
@@ -196,7 +225,7 @@ def piece_masks(wheel: wp.Wheel, program: wp.Program, turns: list) -> dict[Word,
         for item in range(len(wheel.rings[program.start])):
             piece = wheel.run(program, item, turn)
             if piece:
-                glyphs = corpus.glyphs_of(piece, True)
+                glyphs = merged_glyphs(piece)
                 masks[glyphs] = masks.get(glyphs, 0) | (1 << k)
     return masks
 
@@ -328,7 +357,7 @@ def planted_lines(wheel: wp.Wheel, program: wp.Program, offset: int, n_words: in
     lines, truth = [], []
     for paragraph in text:
         for k, line in enumerate(paragraph):
-            lines.append([corpus.glyphs_of("".join(w), True) for w in line])
+            lines.append([merged_glyphs("".join(w)) for w in line])
             truth.append((offset + k) % kolo.TURNS)
     return lines, truth
 
@@ -363,13 +392,15 @@ def ladder(args) -> None:
 
     print(f"LADDER, rungs {','.join(sorted(rungs))}; manuscript {len(lines)} lines{' (random subsample, seed ' + str(args.seed) + ')' if args.lines else ''}, {sum(len(x) for x in lines)} words, {len({w for x in lines for w in x})} distinct")
     print(f"recipes: {len(listed)} of {PROGRAMS_LIST.name}; cut 2/3 only, {kolo.TURNS} turns; one turn per line; free variants merged in words and pieces")
+    shape = "one glyph" if BENCHES[bench] is None else f"{expanded(('ckh',))} / {expanded(('cph',))}"
+    print(f"bench gallows ckh / cph (--bench {bench}): {shape}, in the manuscript, the nulls, the planted texts and the wheel's pieces")
     for name, plant in plants.items():
         print(f"planted {name}: {len(plant.lines)} lines, {sum(len(x) for x in plant.lines)} words; {plant.note}")
     print()
 
     rows: dict[str, dict[str, Readings]] = {}
     real, null = None, None
-    if rungs & {"1", "2", "3a", "3b"}:
+    if rungs & {"1", "2", "ceiling", "3a", "3b"}:
         universe = sorted({w for text in [lines, *(p.lines for p in plants.values())] for line in text for w in line})
         real = timed("recipe pool, wheel", lambda: RecipePool(wheel, listed, substrings(universe)))
         null = timed("recipe pool, null rings", lambda: RecipePool(null_wheel, listed, substrings(sorted({w for x in lines for w in x}))))
@@ -385,13 +416,12 @@ def ladder(args) -> None:
         rows["1 one recipe per text (best of the list)"] = rung_one(by_text, wheel, args.seed)
     if "2" in rungs:
         rows["2 recipe per line"] = rung_two(ex_real, ex_null, plants["2"])
+    if "ceiling" in rungs:
+        rows["3a ceiling: the whole list per word"] = rung_ceiling(by_text)
     if "3a" in rungs:
-        ceiling, annealed = rung_three(by_text, {"book": real, "null words": real, "null rings": null}, plants["3a"], real, ex_real, args.steps, args.seed, rewrite=False)
-        rows["3a ceiling: the whole list per word"] = ceiling
-        rows["3a <= 10 recipes per word, annealed"] = annealed
+        rows["3a <= 10 recipes per word, annealed"] = rung_three(by_text, {"book": real, "null words": real, "null rings": null}, plants["3a"], real, ex_real, args.steps, args.seed, rewrite=False)
     if "3b" in rungs:
-        _, annealed = rung_three(by_text, {"book": real, "null words": real, "null rings": null}, plants["3b"], real, ex_real, args.steps_3b, args.seed, rewrite=True)
-        rows["3b 3a + <= 10 rewrite rows, annealed"] = annealed
+        rows["3b 3a + <= 10 rewrite rows, annealed"] = rung_three(by_text, {"book": real, "null words": real, "null rings": null}, plants["3b"], real, ex_real, args.steps_3b, args.seed, rewrite=True)
     if "4" in rungs:
         rows["4 free per piece"] = rung_four(wheel, null_wheel, texts, lines, plants)
 
@@ -470,7 +500,7 @@ def encipher_planted(wheel: wp.Wheel, listed: list[wp.Program], plain: list[str]
                     item = keys[program.start].get(letter)
                     piece = wheel.run(program, item, turns[turn]) if item is not None else None
                     if piece:
-                        glyphs += corpus.glyphs_of(piece, True)
+                        glyphs += merged_glyphs(piece)
                 if glyphs:
                     words.append(glyphs)
             at += size
@@ -601,18 +631,23 @@ def rung_two(ex_real: Explained, ex_null: Explained, plant: Planted) -> dict[str
     return {k: v for k, v in out.items() if k != "plant 2"}
 
 
-def rung_three(by_text: dict, pools: dict, plant: Planted, real: RecipePool, ex_real: Explained, steps: int, seed: int, rewrite: bool) -> tuple[dict[str, Readings], dict[str, Readings]]:
-    """The ceiling (whole list per word) and the annealed table of <= 10 recipes (with rewrite rows for 3b)."""
+def rung_ceiling(by_text: dict) -> dict[str, Readings]:
+    """The ceiling of rung 3a: the whole list per word, the turn shared along the line."""
+    print("RUNG 3a CEILING: the whole list per word, the turn shared along the line")
+    ceiling = {}
+    for name, (ex, lines) in by_text.items():
+        tix = text_index(lines, ex.index)
+        union = np.array([np.bitwise_or.reduce(m) if len(m) else 0 for m in ex.masks], dtype=np.uint32)
+        ceiling[name] = readings_of(union, tix)
+        print(f"  ceiling {name:<11} {describe_readings(ceiling[name])}")
+    print()
+    return ceiling
+
+
+def rung_three(by_text: dict, pools: dict, plant: Planted, real: RecipePool, ex_real: Explained, steps: int, seed: int, rewrite: bool) -> dict[str, Readings]:
+    """The annealed table of <= 10 recipes (with rewrite rows for 3b)."""
     tag = "3b" if rewrite else "3a"
     print(f"RUNG {tag}: a table of <= 10 recipes, one per word, the turn shared along the line{' + a rewrite table of <= 10 rows' if rewrite else ''}; {steps} annealing steps per text, seed {seed}")
-    ceiling = {}
-    if not rewrite:
-        for name, (ex, lines) in by_text.items():
-            tix = text_index(lines, ex.index)
-            union = np.array([np.bitwise_or.reduce(m) if len(m) else 0 for m in ex.masks], dtype=np.uint32)
-            ceiling[name] = readings_of(union, tix)
-            print(f"  ceiling {name:<11} {describe_readings(ceiling[name])}")
-
     plant_ex = ex_real
     tix = text_index(plant.lines, plant_ex.index)
     search = TableSearch(real, plant_ex, tix)
@@ -636,7 +671,7 @@ def rung_three(by_text: dict, pools: dict, plant: Planted, real: RecipePool, ex_
         print(f"  {name:<11} annealed: {describe_score(found.score)}; {describe_readings(annealed[name])} ({time.time() - t:.0f} s)")
         print_table(found, pools[name])
     print()
-    return ceiling, annealed
+    return annealed
 
 
 def print_table(found: Found, pool: RecipePool) -> None:
@@ -691,7 +726,7 @@ def branch_vocabulary(wheel: wp.Wheel) -> dict[Word, int]:
                     for item in range(len(wheel.rings[start])):
                         piece = wheel.branch(start, item, path, emit, turn)
                         if piece:
-                            g = corpus.glyphs_of(piece, True)
+                            g = merged_glyphs(piece)
                             masks[g] = masks.get(g, 0) | (1 << k)
     return masks
 
@@ -850,7 +885,7 @@ class RecipePool:
 
     def merged(self, piece: str) -> Word:
         if piece not in self.glyphs:
-            self.glyphs[piece] = corpus.glyphs_of(piece, True)
+            self.glyphs[piece] = merged_glyphs(piece)
         return self.glyphs[piece]
 
     def masks(self, q: int) -> tuple[dict[Word, int], int]:
@@ -997,7 +1032,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--seed", type=int, default=7)
     p.add_argument("--lines", type=int, default=0, help="subsample this many manuscript lines (0 = all)")
     p.add_argument("--ladder", action="store_true", help="measure the freedom ladder instead of single recipes")
-    p.add_argument("--rungs", default="1,2,3a,3b,4", help="ladder rungs to measure")
+    p.add_argument("--rungs", default="1,2,ceiling,3a,3b,4", help="ladder rungs to measure (ceiling = the 3a ceiling, no annealing)")
+    p.add_argument("--bench", choices=tuple(BENCHES), default="glyph", help="bench gallows ckh / cph: one glyph, or e + gallows + e in this order (k for ckh, p for cph)")
     p.add_argument("--list-size", type=int, default=0, help="ladder: random subsample of the recipe list (0 = all)")
     p.add_argument("--steps", type=int, default=6000, help="ladder: annealing steps per text, rung 3a")
     p.add_argument("--steps-3b", type=int, default=3000, help="ladder: annealing steps per text, rung 3b")

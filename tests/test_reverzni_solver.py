@@ -141,3 +141,21 @@ def test_rewrite_rows(solver):
     assert rs.rewrite(word, (("reverse", "core", ""),)) == ("q", "o", "k", "e", "d", "y")
     assert rs.rewrite(word, (("ending", ("e", "d", "y"), ("e", "y")),)) == ("q", "o", "k", "e", "y")
     assert rs.rewrite(word, (("swap", "beginning", "ending"),)) == ("e", "d", "y", "k", "q", "o")
+
+
+@pytest.mark.parametrize(("order", "ckh", "cph"), [("glyph", ("ckh",), ("cph",)), ("ete", ("e", "k", "e"), ("e", "p", "e")), ("eet", ("e", "e", "k"), ("e", "e", "p")), ("tee", ("k", "e", "e"), ("p", "e", "e"))])
+def test_bench_gallows_expand_in_the_chosen_order(solver, monkeypatch, order, ckh, cph):
+    rs, *_ = solver
+    monkeypatch.setattr(rs, "bench", order)
+    assert rs.expanded(("q", "o", "ckh", "y")) == ("q", "o", *ckh, "y")
+    assert rs.merged_glyphs("ocfhy") == ("o", *cph, "y")
+    assert rs.merged_glyphs("chol") == ("ch", "o", "l")
+
+
+@pytest.mark.parametrize("order", ["ete", "eet", "tee"])
+def test_expanded_manuscript_has_no_bench_gallows(solver, monkeypatch, order):
+    rs, *_ = solver
+    monkeypatch.setattr(rs, "bench", order)
+    lines = rs.manuscript_lines()
+    assert len(lines) == 2328
+    assert not {g for line in lines for w in line for g in w} & {"ckh", "cth", "cph", "cfh"}

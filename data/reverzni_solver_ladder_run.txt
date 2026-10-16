@@ -188,3 +188,201 @@ Decision rule (fixed before the run): a rung is SEPARATED when the book differs 
 Separated rungs: none
 
 runtime 970 s
+
+
+========================================================================================================================
+==== 16 říj 2026 04:05: bench gallows expanded per the alphabet canon (--bench ete / eet / tee), rungs without an annealed table (1, 2, 3a ceiling, 4) ====
+Command per order: --ladder --bench <order> --rungs 1,2,ceiling,4 (all 2328 lines, the whole recipe list, seed 7)
+
+---- --bench ete ----
+LADDER, rungs 1,2,4,ceiling; manuscript 2328 lines, 25884 words, 1996 distinct
+recipes: 111859 of wheel_programs_list.jsonl; cut 2/3 only, 17 turns; one turn per line; free variants merged in words and pieces
+bench gallows ckh / cph (--bench ete): ('e', 'k', 'e') / ('e', 'p', 'e'), in the manuscript, the nulls, the planted texts and the wheel's pieces
+planted 2: 66 lines, 481 words; a recipe of the list drawn per line
+planted 3a: 67 lines, 513 words; 10 planted recipes, one drawn per word
+planted 3b: 67 lines, 513 words; the 3a cipher rewritten by the inverse of glyph substitution e -> d; glyph substitution d -> e; glyph substitution a -> k; glyph substitution k -> a; reverse the word; beginning o- -> y-; beginning y- -> o-
+
+  [recipe pool, wheel: 87 s]
+  [recipe pool, null rings: 87 s]
+  [explain words, wheel: 21 s]
+  [explain words, null rings: 11 s]
+recipes merged by emitted texts: 107062 (wheel), 105936 (null rings); (word, recipe) pairs that explain: 2275662 / 1049081
+
+RUNG 1: one recipe for the whole text, the best of the list per text
+PLANT k2 below proj_below: true turn among the readings in 67 of 67 lines; readings per planted line median 17, exactly one 0 lines
+PLANT k4 next facing whole: true turn among the readings in 67 of 67 lines; readings per planted line median 17, exactly one 0 lines
+PLANT k3 prev above proj_below: true turn among the readings in 67 of 67 lines; readings per planted line median 2, exactly one 22 lines
+  book        best recipe k2 facing facing proj_below: words explained 82.9%, lines with >= 1 reading 17.3%, median 0, bins 0 82.7% 1 0.0% 2-5 1.4% >5 15.9%
+  null words  best recipe k2 facing facing proj_below: words explained 82.9%, lines with >= 1 reading 14.9%, median 0, bins 0 85.1% 1 0.0% 2-5 1.2% >5 13.7%
+  null rings  best recipe k2 facing facing proj_below: words explained 82.9%, lines with >= 1 reading 17.3%, median 0, bins 0 82.7% 1 0.6% 2-5 13.1% >5 3.6%
+
+RUNG 2: a recipe per line; readings of a line = (recipe, turn) pairs explaining every word
+  book        lines with >= 1 pair 29.7%; median pairs 0, median surviving turns 0, median surviving recipes 0; lines with exactly one turn 0
+  null words  lines with >= 1 pair 24.9%; median pairs 0, median surviving turns 0, median surviving recipes 0; lines with exactly one turn 0
+  null rings  lines with >= 1 pair 17.5%; median pairs 0, median surviving turns 0, median surviving recipes 0; lines with exactly one turn 0
+  plant 2     lines with >= 1 pair 100.0%; median pairs 137.5, median surviving turns 17, median surviving recipes 19; lines with exactly one turn 7
+  plant 2: true (recipe, turn) among the readings in 66 of 66 lines
+
+RUNG 3a CEILING: the whole list per word, the turn shared along the line
+  ceiling book        words explained 99.7%, lines with >= 1 reading 96.5%, median 17, bins 0 3.5% 1 0.4% 2-5 23.6% >5 72.4%
+  ceiling null words  words explained 99.7%, lines with >= 1 reading 96.4%, median 17, bins 0 3.6% 1 0.6% 2-5 24.2% >5 71.6%
+  ceiling null rings  words explained 96.9%, lines with >= 1 reading 68.4%, median 1, bins 0 31.6% 1 20.7% 2-5 3.3% >5 44.3%
+
+RUNG 4: free per piece; a word is any concatenation of texts of any branch (start ring, <= 2 moves, emit) at the line's turn
+  [all branch texts, wheel: 53 s]
+  [all branch texts, null rings: 53 s]
+  wheel: 236 distinct texts, 194 written at every turn, 42 only at some; per turn 203 to 207
+  null rings: 306 distinct texts, 195 written at every turn, 111 only at some; per turn 206 to 213
+  book        vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 99.5% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  null words  vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 99.5% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  null rings  vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 100.0% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  plant 3a    vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 96.5% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  plant 2     vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 99.0% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+
+THE LADDER (share of lines with >= 1 reading; median readings: turns, at rung 2 (recipe, turn) pairs)
+rung                                                     book       null words       null rings   verdict
+1 one recipe per text (best of the list)        17.3% / 0        14.9% / 0        17.3% / 0       vs null words: alike, vs null rings: alike -> not separated from both
+2 recipe per line                               29.7% / 0        24.9% / 0        17.5% / 0       vs null words: alike, vs null rings: alike -> not separated from both
+3a ceiling: the whole list per word             96.5% / 17       96.4% / 17       68.4% / 1       vs null words: alike, vs null rings: above -> not separated from both
+4 free per piece                               100.0% / 17      100.0% / 17      100.0% / 17      vs null words: alike, vs null rings: alike -> not separated from both
+
+Decision rule (fixed before the run): a rung is SEPARATED when the book differs from BOTH nulls in the same direction, by >= 2x in the share of lines with >= 1 reading (the larger share covering >= 20 lines) or by >= 2x in the median (both > 0); for 3a and 3b the annealed tables are compared.
+Separated rungs: none
+
+runtime 388 s
+
+---- --bench eet ----
+LADDER, rungs 1,2,4,ceiling; manuscript 2328 lines, 25884 words, 2001 distinct
+recipes: 111859 of wheel_programs_list.jsonl; cut 2/3 only, 17 turns; one turn per line; free variants merged in words and pieces
+bench gallows ckh / cph (--bench eet): ('e', 'e', 'k') / ('e', 'e', 'p'), in the manuscript, the nulls, the planted texts and the wheel's pieces
+planted 2: 66 lines, 481 words; a recipe of the list drawn per line
+planted 3a: 67 lines, 513 words; 10 planted recipes, one drawn per word
+planted 3b: 67 lines, 513 words; the 3a cipher rewritten by the inverse of glyph substitution e -> d; glyph substitution d -> e; glyph substitution a -> k; glyph substitution k -> a; reverse the word; beginning o- -> y-; beginning y- -> o-
+
+  [recipe pool, wheel: 82 s]
+  [recipe pool, null rings: 108 s]
+  [explain words, wheel: 19 s]
+  [explain words, null rings: 9 s]
+recipes merged by emitted texts: 107062 (wheel), 105936 (null rings); (word, recipe) pairs that explain: 2276383 / 1048337
+
+RUNG 1: one recipe for the whole text, the best of the list per text
+PLANT k2 below proj_below: true turn among the readings in 67 of 67 lines; readings per planted line median 17, exactly one 0 lines
+PLANT k4 next facing whole: true turn among the readings in 67 of 67 lines; readings per planted line median 17, exactly one 0 lines
+PLANT k3 prev above proj_below: true turn among the readings in 67 of 67 lines; readings per planted line median 2, exactly one 22 lines
+  book        best recipe k2 facing facing proj_below: words explained 82.9%, lines with >= 1 reading 17.3%, median 0, bins 0 82.7% 1 0.0% 2-5 1.4% >5 15.9%
+  null words  best recipe k2 facing facing proj_below: words explained 82.9%, lines with >= 1 reading 14.9%, median 0, bins 0 85.1% 1 0.0% 2-5 1.2% >5 13.7%
+  null rings  best recipe k2 facing facing proj_below: words explained 82.9%, lines with >= 1 reading 17.3%, median 0, bins 0 82.7% 1 0.6% 2-5 12.9% >5 3.8%
+
+RUNG 2: a recipe per line; readings of a line = (recipe, turn) pairs explaining every word
+  book        lines with >= 1 pair 29.7%; median pairs 0, median surviving turns 0, median surviving recipes 0; lines with exactly one turn 0
+  null words  lines with >= 1 pair 24.9%; median pairs 0, median surviving turns 0, median surviving recipes 0; lines with exactly one turn 0
+  null rings  lines with >= 1 pair 17.5%; median pairs 0, median surviving turns 0, median surviving recipes 0; lines with exactly one turn 0
+  plant 2     lines with >= 1 pair 100.0%; median pairs 137.5, median surviving turns 17, median surviving recipes 19; lines with exactly one turn 7
+  plant 2: true (recipe, turn) among the readings in 66 of 66 lines
+
+RUNG 3a CEILING: the whole list per word, the turn shared along the line
+  ceiling book        words explained 99.7%, lines with >= 1 reading 96.5%, median 17, bins 0 3.5% 1 0.4% 2-5 23.6% >5 72.5%
+  ceiling null words  words explained 99.7%, lines with >= 1 reading 96.4%, median 17, bins 0 3.6% 1 0.6% 2-5 24.2% >5 71.6%
+  ceiling null rings  words explained 96.9%, lines with >= 1 reading 68.3%, median 1, bins 0 31.7% 1 20.7% 2-5 3.4% >5 44.3%
+
+RUNG 4: free per piece; a word is any concatenation of texts of any branch (start ring, <= 2 moves, emit) at the line's turn
+  [all branch texts, wheel: 58 s]
+  [all branch texts, null rings: 46 s]
+  wheel: 236 distinct texts, 194 written at every turn, 42 only at some; per turn 203 to 207
+  null rings: 306 distinct texts, 195 written at every turn, 111 only at some; per turn 206 to 213
+  book        vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 99.5% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  null words  vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 99.5% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  null rings  vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 100.0% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  plant 3a    vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 96.5% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  plant 2     vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 99.0% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+
+THE LADDER (share of lines with >= 1 reading; median readings: turns, at rung 2 (recipe, turn) pairs)
+rung                                                     book       null words       null rings   verdict
+1 one recipe per text (best of the list)        17.3% / 0        14.9% / 0        17.3% / 0       vs null words: alike, vs null rings: alike -> not separated from both
+2 recipe per line                               29.7% / 0        24.9% / 0        17.5% / 0       vs null words: alike, vs null rings: alike -> not separated from both
+3a ceiling: the whole list per word             96.5% / 17       96.4% / 17       68.3% / 1       vs null words: alike, vs null rings: above -> not separated from both
+4 free per piece                               100.0% / 17      100.0% / 17      100.0% / 17      vs null words: alike, vs null rings: alike -> not separated from both
+
+Decision rule (fixed before the run): a rung is SEPARATED when the book differs from BOTH nulls in the same direction, by >= 2x in the share of lines with >= 1 reading (the larger share covering >= 20 lines) or by >= 2x in the median (both > 0); for 3a and 3b the annealed tables are compared.
+Separated rungs: none
+
+runtime 411 s
+
+---- --bench tee ----
+LADDER, rungs 1,2,4,ceiling; manuscript 2328 lines, 25884 words, 1972 distinct
+recipes: 111859 of wheel_programs_list.jsonl; cut 2/3 only, 17 turns; one turn per line; free variants merged in words and pieces
+bench gallows ckh / cph (--bench tee): ('k', 'e', 'e') / ('p', 'e', 'e'), in the manuscript, the nulls, the planted texts and the wheel's pieces
+planted 2: 66 lines, 481 words; a recipe of the list drawn per line
+planted 3a: 67 lines, 513 words; 10 planted recipes, one drawn per word
+planted 3b: 67 lines, 513 words; the 3a cipher rewritten by the inverse of glyph substitution e -> d; glyph substitution d -> e; glyph substitution a -> k; glyph substitution k -> a; reverse the word; beginning o- -> y-; beginning y- -> o-
+
+  [recipe pool, wheel: 76 s]
+  [recipe pool, null rings: 69 s]
+  [explain words, wheel: 18 s]
+  [explain words, null rings: 9 s]
+recipes merged by emitted texts: 107062 (wheel), 105936 (null rings); (word, recipe) pairs that explain: 2268891 / 1045475
+
+RUNG 1: one recipe for the whole text, the best of the list per text
+PLANT k2 below proj_below: true turn among the readings in 67 of 67 lines; readings per planted line median 17, exactly one 0 lines
+PLANT k4 next facing whole: true turn among the readings in 67 of 67 lines; readings per planted line median 17, exactly one 0 lines
+PLANT k3 prev above proj_below: true turn among the readings in 67 of 67 lines; readings per planted line median 2, exactly one 22 lines
+  book        best recipe k2 facing facing proj_below: words explained 82.9%, lines with >= 1 reading 17.3%, median 0, bins 0 82.7% 1 0.0% 2-5 1.4% >5 15.9%
+  null words  best recipe k2 facing facing proj_below: words explained 82.9%, lines with >= 1 reading 14.9%, median 0, bins 0 85.1% 1 0.0% 2-5 1.2% >5 13.7%
+  null rings  best recipe k2 facing facing proj_below: words explained 82.9%, lines with >= 1 reading 17.3%, median 0, bins 0 82.7% 1 0.6% 2-5 13.2% >5 3.5%
+
+RUNG 2: a recipe per line; readings of a line = (recipe, turn) pairs explaining every word
+  book        lines with >= 1 pair 29.7%; median pairs 0, median surviving turns 0, median surviving recipes 0; lines with exactly one turn 0
+  null words  lines with >= 1 pair 24.9%; median pairs 0, median surviving turns 0, median surviving recipes 0; lines with exactly one turn 0
+  null rings  lines with >= 1 pair 17.5%; median pairs 0, median surviving turns 0, median surviving recipes 0; lines with exactly one turn 0
+  plant 2     lines with >= 1 pair 100.0%; median pairs 137.5, median surviving turns 17, median surviving recipes 19; lines with exactly one turn 7
+  plant 2: true (recipe, turn) among the readings in 66 of 66 lines
+
+RUNG 3a CEILING: the whole list per word, the turn shared along the line
+  ceiling book        words explained 99.7%, lines with >= 1 reading 96.5%, median 17, bins 0 3.5% 1 0.4% 2-5 23.6% >5 72.4%
+  ceiling null words  words explained 99.7%, lines with >= 1 reading 96.4%, median 17, bins 0 3.6% 1 0.6% 2-5 24.2% >5 71.6%
+  ceiling null rings  words explained 96.9%, lines with >= 1 reading 67.5%, median 1, bins 0 32.5% 1 19.9% 2-5 3.7% >5 43.9%
+
+RUNG 4: free per piece; a word is any concatenation of texts of any branch (start ring, <= 2 moves, emit) at the line's turn
+  [all branch texts, wheel: 49 s]
+  [all branch texts, null rings: 43 s]
+  wheel: 236 distinct texts, 194 written at every turn, 42 only at some; per turn 203 to 207
+  null rings: 306 distinct texts, 195 written at every turn, 111 only at some; per turn 206 to 213
+  book        vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 99.5% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  null words  vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 99.5% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  null rings  vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 100.0% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  plant 3a    vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 96.5% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+  plant 2     vocabulary ceiling: 100.0% of words (100.0% of distinct words) are concatenations of wheel texts, 99.0% of those at all 17 turns; words explained 100.0%, lines with >= 1 reading 100.0%, median 17, bins 0 0.0% 1 0.0% 2-5 0.0% >5 100.0%
+
+THE LADDER (share of lines with >= 1 reading; median readings: turns, at rung 2 (recipe, turn) pairs)
+rung                                                     book       null words       null rings   verdict
+1 one recipe per text (best of the list)        17.3% / 0        14.9% / 0        17.3% / 0       vs null words: alike, vs null rings: alike -> not separated from both
+2 recipe per line                               29.7% / 0        24.9% / 0        17.5% / 0       vs null words: alike, vs null rings: alike -> not separated from both
+3a ceiling: the whole list per word             96.5% / 17       96.4% / 17       67.5% / 1       vs null words: alike, vs null rings: above -> not separated from both
+4 free per piece                               100.0% / 17      100.0% / 17      100.0% / 17      vs null words: alike, vs null rings: alike -> not separated from both
+
+Decision rule (fixed before the run): a rung is SEPARATED when the book differs from BOTH nulls in the same direction, by >= 2x in the share of lines with >= 1 reading (the larger share covering >= 20 lines) or by >= 2x in the median (both > 0); for 3a and 3b the annealed tables are compared.
+Separated rungs: none
+
+runtime 323 s
+
+---- comparison, share of lines with >= 1 reading / median readings (book | null words | null rings) ----
+1 one recipe per text (best of the list)
+    glyph (old run above)        12.3% / 0 |       10.9% / 0 |       12.3% / 0
+    ete                          17.3% / 0 |       14.9% / 0 |       17.3% / 0
+    eet                          17.3% / 0 |       14.9% / 0 |       17.3% / 0
+    tee                          17.3% / 0 |       14.9% / 0 |       17.3% / 0
+2 recipe per line
+    glyph (old run above)        21.6% / 0 |       17.9% / 0 |       12.5% / 0
+    ete                          29.7% / 0 |       24.9% / 0 |       17.5% / 0
+    eet                          29.7% / 0 |       24.9% / 0 |       17.5% / 0
+    tee                          29.7% / 0 |       24.9% / 0 |       17.5% / 0
+3a ceiling: the whole list per word
+    glyph (old run above)       67.4% / 13 |       66.9% / 4 |       47.3% / 0
+    ete                         96.5% / 17 |      96.4% / 17 |       68.4% / 1
+    eet                         96.5% / 17 |      96.4% / 17 |       68.3% / 1
+    tee                         96.5% / 17 |      96.4% / 17 |       67.5% / 1
+4 free per piece
+    glyph (old run above)       69.6% / 17 |      69.3% / 17 |      69.6% / 17
+    ete                        100.0% / 17 |     100.0% / 17 |     100.0% / 17
+    eet                        100.0% / 17 |     100.0% / 17 |     100.0% / 17
+    tee                        100.0% / 17 |     100.0% / 17 |     100.0% / 17

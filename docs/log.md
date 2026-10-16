@@ -160,3 +160,10 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - `--plant` měří proti třetinám zasazeného textu, ne proti rukopisu: odtud 23 až 27/36
 - šifra nesloučená (`t` 15×, `f` 9×, `sh` 7× na kole): slova knihy +5 bodů po sloučení u programu i nuly, měry beze změny
 - → strop brány lavicemi ne; věta o 27/36 proti 36/36 opravena v FAKTA
+
+### 16. 10. 04:12 · Reverzní solver, brána žebříku s kánonem (`reverzni_solver.py --ladder --bench ete|eet|tee --rungs 1,2,ceiling,4`, `data/reverzni_solver_ladder_run.txt`; voynich-bf)
+- `ckh`/`cph` → `e k e` / `e p e` (a `eet`, `tee`) v rukopisu, nulách, zasazených textech i kouscích kola; nepostavitelných slov 0, strop slovníku 100 % slov i různých slov
+- řez 2/3, řádků s čtením / medián otočení, rukopis · nula slov · nula prstenců: 1) 17,3 % / 0 · 14,9 % / 0 · 17,3 % / 0; 2) 29,7 % / 0 · 24,9 % / 0 · 17,5 % / 0; strop 3a 96,5 % / 17 · 96,4 % / 17 · 68,4 % (eet 68,3, tee 67,5) / 1; 4) 100 % / 17 všude
+- kontrola: zasazené otočení 67/67 (stupeň 1, tři recepty), pár 66/66 (stupeň 2), zasazené texty 100 % (stupeň 4); běh 388 / 411 / 323 s
+- medián 13 proti 4 z 03:34 byl artefakt 708 mrtvých řádků
+- → brána prošla; do fronty 3 řezy × `ete`/`eet`/`tee` × žíhané 3a/3b s mnoha seedy, seznamy v1 a v2; I126 ⚠ do jejich doběhnutí
