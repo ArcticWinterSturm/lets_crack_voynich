@@ -250,8 +250,9 @@ def sample_row(job: tuple[str, str]) -> dict[str, float]:
     return measured(sample_text(stack, sample), known_words(stack))
 
 
-def sample_text(stack: str, sample: str) -> Text:
-    layers = LAYERS[stack] + ("merged",)
+def sample_text(stack: str, sample: str, merged: bool = True) -> Text:
+    """The sample in the stack, with the free variants merged unless `merged` is False (canon_alphabet merges them its own way)."""
+    layers = LAYERS[stack] + (("merged",) if merged else ())
     if sample.startswith("hand"):
         return corpus.paragraphs(layers, hands=sample[-1])
 

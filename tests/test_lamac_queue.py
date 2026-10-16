@@ -419,8 +419,8 @@ def test_table_topics_follow_the_files(tmp_path, monkeypatch):
 
 def test_sieve_job_name_and_topic(tmp_path, monkeypatch):
     import lamac_api
-    assert queue.job_name(["sito:", "--shard", "2", "--shards", "12", "--lang", "ofr", "--cuts", "23+12"]) == "sito_2of12_ofr_c23-12"
-    assert queue.job_name(["sito:", "--plant", "k2 below proj_below", "--shard", "0", "--shards", "1800", "--lang", "ofr", "--cuts", "23"]) == "sito_plant_0of1800_ofr_c23"
+    assert queue.job_name(["sito:", "--shard", "2", "--shards", "12", "--lang", "ofr", "--cuts", "23+12"]) == "sito_2of12_ofr_c23-12_m3"
+    assert queue.job_name(["sito:", "--plant", "k2 below proj_below", "--shard", "0", "--shards", "1800", "--lang", "ofr", "--cuts", "23"]) == "sito_plant_0of1800_ofr_c23_m3"
     assert lamac_api.topic_of("sito: --shard 2 --shards 12 --lang ofr --cuts 23+12") == "sito"
     lst = tmp_path / "list.jsonl"
     lst.write_text("")
@@ -461,7 +461,7 @@ def test_priority_orders_topics_and_slows_a_family(data_dir):
     api.prio = {"topics": ["sito", "cpu", "pomalu"], "pomalu": ["teorie_"]}
     r, procs = runner(api, slots=1, tables=["sito"])
     r.round()
-    assert [j.name for j, _ in procs] == ["sito_0of12_ofr_c23"]
+    assert [j.name for j, _ in procs] == ["sito_0of12_ofr_c23_m3"]
     r2, procs2 = runner(api, slots=3, tables=["sito"])
     r2.round()
     names = [j.name for j, _ in procs2]
@@ -547,7 +547,7 @@ def test_test_topic_is_offered_everywhere_and_taken_first_when_the_priority_says
     api.prio = {"topics": ["test", "sito", "cpu", "pomalu"], "pomalu": []}
     r, procs = runner(api, slots=1)
     r.round()
-    assert [job.name for job, _ in procs] == ["sito_plant_0of1800_ofr_c23"]
+    assert [job.name for job, _ in procs] == ["sito_plant_0of1800_ofr_c23_m3"]
 
 
 def test_adopted_child_is_reaped_with_its_exit_code(monkeypatch):
@@ -619,11 +619,11 @@ def test_lower_topic_job_yields_to_a_waiting_higher_one(data_dir):
     sent = []
     r.kill = lambda pid, sig: sent.append((pid, sig))
     r.round()
-    assert r.running["sito_0of120_ofr_c23"].topic == "sito"
+    assert r.running["sito_0of120_ofr_c23_m3"].topic == "sito"
     api.add("jadro: --unit letter --lang ofr")
     r.round()
     assert sent == [(1000, queue.signal.SIGTERM)]
-    assert r.running["sito_0of120_ofr_c23"].stopping
+    assert r.running["sito_0of120_ofr_c23_m3"].stopping
     assert [line for _, line, _ in api.visible] == ["jadro: --unit letter --lang ofr"]
     r.round()
     assert sent == [(1000, queue.signal.SIGTERM)]
@@ -678,8 +678,8 @@ def test_orphan_breaker_processes_get_sigterm_at_start_and_drain(data_dir):
     r.adopt_running()
     assert sent == [(4242, queue.signal.SIGTERM)]
     r.round()
-    r.processes = lambda: {4242: "sito_7of12_ofr_c23", 1000: "sito_0of120_ofr_c23"}
-    assert r.running["sito_0of120_ofr_c23"].proc.pid == 1000
+    r.processes = lambda: {4242: "sito_7of12_ofr_c23", 1000: "sito_0of120_ofr_c23_m3"}
+    assert r.running["sito_0of120_ofr_c23_m3"].proc.pid == 1000
     sent.clear()
     procs[0][1].returncode = queue.STOPPED
     r.drain()
@@ -1192,11 +1192,11 @@ def test_in_flight_lists_orphans_and_puts_back_only_old_ones(capsys):
 
 def test_tagged_sieve_has_its_own_name_and_stays_in_the_sieve_topic():
     line = "sito: --shard 599 --shards 600 --lang ofr --cuts 23+12 --programs wheel_programs_list_v2.jsonl --tag v2"
-    assert queue.job_name(line.split()) == "sito_599of600_ofr_c23-12_v2"
-    assert queue.job_name(["sito:", "--shard", "3", "--shards", "120", "--lang", "ofr", "--cuts", "23"]) == "sito_3of120_ofr_c23"
-    assert queue.job_name(["sito:", "--plant", "k2 below proj_below", "--shards", "1800", "--tag", "v2"]) == "sito_plant_0of1800_ofr_c23_v2"
+    assert queue.job_name(line.split()) == "sito_599of600_ofr_c23-12_v2_m3"
+    assert queue.job_name(["sito:", "--shard", "3", "--shards", "120", "--lang", "ofr", "--cuts", "23"]) == "sito_3of120_ofr_c23_m3"
+    assert queue.job_name(["sito:", "--plant", "k2 below proj_below", "--shards", "1800", "--tag", "v2"]) == "sito_plant_0of1800_ofr_c23_v2_m3"
     assert lamac_api.topic_of(line) == "sito"
-    assert queue.topic_of_name("sito_599of600_ofr_c23-12_v2", ()) == "sito"
+    assert queue.topic_of_name("sito_599of600_ofr_c23-12_v2_m3", ()) == "sito"
 
 
 def test_a_stale_local_checkpoint_of_a_job_the_store_forgot_is_removed_and_the_job_runs(data_dir):
