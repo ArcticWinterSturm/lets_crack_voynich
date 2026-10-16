@@ -1,0 +1,44 @@
+== floor 4, inscription of f66r: device k2c23copy4whole; 300 readings x 2 targets
+   Stateful Wheel rules_for('words'): 145: static, char+1..67 (clicks of 360/68 after every letter), word+1..67 (after every Latin word), quarter/char, quarter/word, item+-, glyph+-, length+-, letter+-
+   kostra steps: k = 0..N-1 places of the input ring (ring 2: 68 glyph places, ring 4: 59, not even), after every line (static here), every Voynich word (= group), every Latin letter; seam rules, silent letters, first1 / last1, 300 readings
+   left out as covered by the Stateful Wheel's full run: ring 2, cut 23, turn char / line, no seam, every letter writing, emits of wheel_programs, reading uen mue clef
+   control: planted k2c23copy4whole_vword23_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 6 reading alen/mua/glep target smll oteeodyoteeody sarteodar: FOUND
+   control: planted k2c23copy4whole_vword58_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading len/mue/glep target shekyyain teodar sains: FOUND
+   control: planted k2c23copy4whole_vword65_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading uenu/mus/clep target rshekytr oar oeodarxs: FOUND
+   control: planted k2c23copy4whole_vword47_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 1 reading clen/mus/glep target teodarx dino tefo: FOUND
+   control: planted k2c23copy4whole_vword38_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 17 reading aenu/muo/glef target oteeodytl shekyy doteeody: FOUND
+   control: planted k2c23copy4whole_vword41_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading alen/mua/glep target teodardarsl o otodal: FOUND
+   control: planted k2c23copy4whole_vword8_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 21 reading clen/mue/glep target vyoteeodys oteeodyotodal dar: FOUND
+   control: planted k2c23copy4whole_vword5_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 32 reading uenu/mue/glep target sotodal steodaroteeody lmshekys: FOUND
+   control: planted k2c23copy4whole_vword58_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 8 reading aen/mua/del target tyteodar shekyr k: FOUND
+   control: planted k2c23copy4whole_vword46_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 67 reading aenu/mus/clep target  ainx tmotodal: FOUND
+   control: planted k2c23copy4whole_vword35_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 45 reading alen/mua/clep target ainr oteeodyt trml: FOUND
+   control: planted k2c23copy4whole_vword8_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 59 reading uen/mua/glep target otodalsotodal teodarx teodarxteodarl: FOUND
+   control: planted k2c23copy4whole_vword48_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 46 reading alenu/muo/clep target ksheky x xoteeody: FOUND
+   control: planted k2c23copy4whole_char16_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 35 reading clenu/mua/clef target roteeodyloteeody ddar m: FOUND
+   control: planted k2c23copy4whole_char56_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 7 reading aien/mus/clef target shekyoteeody dd shekydl: FOUND
+   control: planted k2c23copy4whole_char62_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 25 reading dan/mua/glef target teodar oeky mteodar: FOUND
+   control: planted k2c23copy4whole_char49_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 66 reading alen/mua/glep target teodar r otodaloteeodyain: FOUND
+   control: planted k2c23copy4whole_char22_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 19 reading aen/muo/clep target yoteeodydar otl redar: FOUND
+   control: planted k2c23copy4whole_char55_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 33 reading uenu/mue/glef target oteeodyy darsheky teodarkain: FOUND
+   control: planted k2c23copy4whole_char63_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 28 reading den/mus/glef target d teodarf teodar: FOUND
+   control: planted k2c23copy4whole_char38_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 16 reading clenu/muo/clep target otodaltl teodarssheky lainr: FOUND
+   control: planted k2c23copy4whole_char38_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 14 reading aen/mus/clep target l totodal teodarm: FOUND
+   control: planted k2c23copy4whole_char35_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 57 reading aenu/muo/glep target otodaloteeodyr oteeodyl sotodalotodal: FOUND
+   control: planted k2c23copy4whole_char10_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 55 reading clen/mus/glep target dar mteodar teodarshekyl: FOUND
+   control: planted k2c23copy4whole_char46_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 61 reading jen/mue/clef target daroteeodydar f ain: FOUND
+   control: planted k2c23copy4whole_char22_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading aienu/muo/clef target f t tkain: FOUND
+   control: planted k2c23copy4whole_line58_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 40 reading uen/mua/clep target shekymt shekysheky exmy: FOUND
+   control: planted k2c23copy4whole_line28_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 34 reading alen/mus/clef target teodarx dd steodarteodar: FOUND
+   control: planted k2c23copy4whole_line11_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 53 reading aienu/mus/glep target artdarotodal otodalx dshekyr: FOUND
+   control: planted k2c23copy4whole_line30_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 67 reading uenu/mus/glep target oteeodydar d otodaloteeody: FOUND
+   control: planted k2c23copy4whole_line9_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading jenu/mua/del target aindm sok otodald: FOUND
+   control: planted k2c23copy4whole_line66_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 18 reading den/mus/glef target otodalkk yr oks: FOUND
+   control: planted k2c23copy4whole_line12_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 11 reading aien/mua/glep target shekylotodalsheky dsheky dotodal: FOUND
+   control: planted k2c23copy4whole_line59_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 52 reading jen/mus/del target teodarshekyd darl mshekyotodal: FOUND
+   control: planted k2c23copy4whole_line49_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 50 reading alenu/mus/del target shekyl lm rlsheky: FOUND
+   control: planted k2c23copy4whole_line4_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 5 reading aien/mue/clep target roteeody sr xshekyr: FOUND
+   control: planted k2c23copy4whole_line32_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 21 reading aenu/mus/del target x teodarain l: FOUND
+   control: planted k2c23copy4whole_line41_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 27 reading dan/mue/glep target  oteeodyr otodal: FOUND
+   control: planted k2c23copy4whole_line45_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 51 reading jenu/muo/del target otodalrl mlteodarr otodal: FOUND
+   controls found 39, missed 0, no plant 0

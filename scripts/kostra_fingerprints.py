@@ -102,19 +102,27 @@ def run(args: argparse.Namespace) -> None:
     run_started, done_here = time.time(), 0
     branches = [replace(base, turn=t, empty=e == "yes") for t in args.turns for e in args.empties]
     total = sum(n_steps(b, args.max_steps) for b in branches)
-    for branch in branches:
+    write_status(args, state, total, run_started, done_here, "steps (starting)")
+    for i, branch in enumerate(branches, start=1):
         key = f"{branch.turn}_e{int(branch.empty)}"
         record = state["branches"].setdefault(key, {"controls": None, "steps": {}})
         device = kostra.Device(branch)
         if not n_steps(branch, 0):
-            record["impossible"] = f"{branch.device_name} empty no: no item writes at every setting"
+            record["impossible"] = impossible_why(device)
             print(f"\n-- branch {branch.turn}, empty {'yes' if branch.empty else 'no'}: impossible ({record['impossible']})", flush=True)
             continue
 
         if record["controls"] is None:
-            record["controls"] = controls(branch, device)
+            write_status(args, state, total, run_started, done_here, f"steps (controls of branch {i}/{len(branches)} {key})")
+            try:
+                record["controls"] = controls(branch, device)
+            except ValueError as e:
+                record["impossible"] = str(e)
+                print(f"\n-- branch {branch.turn}, empty {'yes' if branch.empty else 'no'}: impossible ({e})", flush=True)
+                continue
             save(args, state, False, started_at)
         print_controls(branch, record["controls"])
+        write_status(args, state, total, run_started, done_here, f"steps (branch {i}/{len(branches)} {key})")
         if args.check:
             continue
 
@@ -130,14 +138,14 @@ def run(args: argparse.Namespace) -> None:
                 record["steps"][str(k)] = {"impossible": str(e)}
             done_here += 1
             print_step(branch, k, record["steps"][str(k)], record["controls"])
-            write_status(args, state, total, run_started, done_here)
+            write_status(args, state, total, run_started, done_here, f"steps (branch {i}/{len(branches)} {key} k {k})")
             save(args, state, False, started_at)
             if lamac.stop_requested():
                 save(args, state, False, started_at, force=True)
                 print("   stopped on request, checkpoint saved", flush=True)
                 sys.exit(lamac.STOPPED)
     state["finished"] = True
-    write_status(args, state, total, run_started, done_here)
+    write_status(args, state, total, run_started, done_here, "steps (done)")
     save(args, state, True, started_at, force=True)
     print_summary(state)
 
@@ -365,26 +373,38 @@ def save(args: argparse.Namespace, state: dict, finished: bool, started_at: str,
     lamac.push_checkpoint_bytes(args.checkpoint.stem, data, force=True)
 
 
-def write_status(args: argparse.Namespace, state: dict, total: int, run_started: float, done_here: int) -> None:
+def write_status(args: argparse.Namespace, state: dict, total: int, run_started: float, done_here: int, what: str) -> None:
+    done = sum(len(r.get("steps", {})) for r in state["branches"].values())
+    status(args, FAMILY, done, total, what, run_started, done_here)
+
+
+def status(args: argparse.Namespace, family: str, done: int, total: int, what: str, run_started: float, done_here: int) -> None:
+    """The status line of every kostra floor, in the form lamac_prehled.PROGRESS reads (what: one word or more, no double space)."""
     if not args.checkpoint:
         return
-    done = sum(len(r["steps"]) for r in state["branches"].values())
     now = time.time()
     speed = done_here / max(1e-9, now - run_started)
     left = f"{(total - done) / speed / 60:.0f} min" if done_here else "?"
-    head = f"{args.checkpoint.stem} @{lamac.machine_name()}  {FAMILY} {done}/{total} steps  {100 * done / max(1, total):.0f}%  left {left}  running {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+    head = f"{args.checkpoint.stem} @{lamac.machine_name()}  {family} {done}/{total} {what}  {100 * done / max(1, total):.0f}%  {speed:,.3f} conf/s  left {left}  running {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
     lamac.put_status(args.checkpoint.stem, head + "\n", args.status_dir, force=done >= total)
 
 
 def n_steps(sk: kostra.Skeleton, max_steps: int) -> int:
-    """The steps a branch runs; 0 when its key cannot be made (empty no on a device without items writing always)."""
+    """The steps a branch runs; 0 when no key can be made (fewer usable items than letters of the plain language)."""
     device = kostra.Device(sk)
-    try:
-        kostra.random_key(device, kostra.plain_letters(kostra.plain_language(), 5000, random.Random(0)), random.Random(0))
-    except ValueError:
+    if impossible_why(device):
         return 0
     n = len(kostra.steps(device))
     return min(n, max_steps) if max_steps else n
+
+
+def impossible_why(device: kostra.Device) -> str | None:
+    """Why no key fits the device (every letter of the whole plain text needs its own usable item), or None."""
+    letters = kostra.plain_alphabet()
+    items = device.writing if device.sk.empty else device.always
+    if len(items) < len(letters):
+        return f"{device.sk.device_name} empty {'yes' if device.sk.empty else 'no'}: {len(items)} usable items for {len(letters)} letters"
+    return None
 
 
 def job_lines() -> list[str]:

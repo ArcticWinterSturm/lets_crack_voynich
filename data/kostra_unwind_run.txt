@@ -1,0 +1,14 @@
+== floor 2, unwinding: device k2c23copy4whole, group 2-4, form B; configurations from floor 1: all
+   control vword_e1 seamfwdov60      k0 35: plant coverage 1.000 (nulls [0.9351, 0.9633]), continuity z +2.1 (nulls [11.49, 12.05]) FAILED; power 100%
+   control vword_e1 seamfwdov80      k0 8: plant coverage 1.000 (nulls [0.9235, 0.9632]), continuity z +9.1 (nulls [15.61, 12.13]) FAILED; power 100%
+   control vword_e1 seamfwdov100     k0 32: plant coverage 1.000 (nulls [0.9336, 0.9642]), continuity z +5.0 (nulls [10.14, 16.44]) FAILED; power 100%
+   control vword_e1 seamfwdpr60      k0 9: plant coverage 1.000 (nulls [0.9313, 0.9534]), continuity z +4.6 (nulls [9.41, 13.42]) FAILED; power 100%
+   control vword_e1 seamfwdpr80      k0 32: plant coverage 1.000 (nulls [0.9263, 0.9588]), continuity z +9.8 (nulls [14.24, 11.31]) FAILED; power 100%
+   control vword_e1 seamfwdpr100     k0 34: plant coverage 1.000 (nulls [1.0, 0.9996]), continuity z +14.2 (nulls [15.0, 19.29]) FAILED; power 100%
+   control vword_e1 seamnone         k0 39: plant coverage 1.000 (nulls [0.9383, 0.9548]), continuity z +3.7 (nulls [7.23, 12.87]) FAILED; power 100%
+   control vword_e1 seamrevov60      k0 65: plant coverage 1.000 (nulls [0.9272, 0.9453]), continuity z +10.5 (nulls [8.06, 11.0]) FAILED; power 100%
+   control vword_e1 seamrevov80      k0 54: plant coverage 1.000 (nulls [0.9074, 0.9595]), continuity z +13.1 (nulls [8.14, 11.21]) passed; power 75%
+   control vword_e1 seamrevov100     k0 34: plant coverage 1.000 (nulls [0.9992, 1.0]), continuity z +14.7 (nulls [16.28, 26.28]) FAILED; power 100%
+   control vword_e1 seamrevpr60      k0 59: plant coverage 1.000 (nulls [0.9418, 0.9568]), continuity z +5.2 (nulls [16.72, 12.82]) FAILED; power 100%
+   control vword_e1 seamrevpr80      k0 11: plant coverage 1.000 (nulls [0.9348, 0.9545]), continuity z +7.1 (nulls [12.57, 16.92]) FAILED; power 100%
+   control vword_e1 seamrevpr100     k0 56: plant coverage 1.000 (nulls [0.912, 0.9546]), continuity z +8.1 (nulls [10.18, 11.95]) FAILED; power 100%

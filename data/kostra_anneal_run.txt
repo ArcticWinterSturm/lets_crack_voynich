@@ -1,0 +1,15 @@
+   anneal backend: native (aarch64, lib 2f1a9c435ba3)
+== floor 5, annealing: device k2c23copy4whole, group 2-4, form B, language latin, 200000 moves x 2 chains
+   control vword_e1 seamfwdov60      k0 25: 3.78 bits (nulls [3.825, 3.856], plain 3.22): FAILED  sanaccasimumdtmn
+   control vword_e1 seamfwdov80      k0 30: 3.79 bits (nulls [3.827, 3.809], plain 3.19): FAILED  fnnuiingrtisphiaillrerl
+   control vword_e1 seamfwdov100     k0 54: 3.86 bits (nulls [3.819, 3.787], plain 3.27): FAILED  docoreoinggfnnguu
+   control vword_e1 seamfwdpr60      k0 53: 3.92 bits (nulls [3.826, 3.935], plain 3.16): FAILED  econaapplaeceet
+   control vword_e1 seamfwdpr80      k0 60: 3.83 bits (nulls [3.789, 3.817], plain 3.19): FAILED  ssecemnerueetmaginubr
+   control vword_e1 seamfwdpr100     k0 60: 3.81 bits (nulls [3.852, 3.838], plain 3.19): FAILED  sssudiennoarrapp
+   control vword_e1 seamnone         k0 22: 3.87 bits (nulls [3.783, 3.8], plain 3.22): FAILED  onilibeesmcerrstata
+   control vword_e1 seamrevov60      k0 28: 3.77 bits (nulls [3.802, 3.774], plain 3.21): FAILED  mmaeecdacileuisquie
+   control vword_e1 seamrevov80      k0 24: 3.83 bits (nulls [3.751, 3.785], plain 3.17): FAILED  iaaltrintsosouehisetc
+   control vword_e1 seamrevov100     k0 41: 3.83 bits (nulls [3.771, 3.795], plain 3.34): FAILED  tnocrrcusisqussarset
+   control vword_e1 seamrevpr60      k0 12: 3.88 bits (nulls [3.77, 3.857], plain 3.16): FAILED  nnsdesdecimosuistsullii
+   control vword_e1 seamrevpr80      k0 20: 3.90 bits (nulls [3.799, 3.801], plain 3.19): FAILED  eraquaumipraeedinmb
+   control vword_e1 seamrevpr100     k0 66: 3.84 bits (nulls [3.84, 3.747], plain 3.23): FAILED  inuitescumcorpu
