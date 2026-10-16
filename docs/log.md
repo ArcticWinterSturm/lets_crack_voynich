@@ -153,3 +153,10 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - nepostavitelná slova 165 různých / 858 tokenů, všechna s `ckh`/`cph`; prstence f57v 0 výskytů; po kánonu (`ckh` → `e k e`, `cph` → `e p e`) 0 nepostavitelných
 - řádků s takovým slovem 708 z 2 328 (30,4 %) → bez čtení na všech stupních
 - → žebřík znovu s kánonem (pořadí `ete`/`eet`/`tee` jako parametr); u síta prověřit totéž na straně rukopisu
+
+### 16. 10. 03:56 · Síto, lavicové šibenice a reference brány (`sito_lavice_check.py`, `data/sito_lavice_check_run.txt`; voynich-bf)
+- `ckh`/`cph`: 918 slov z 27 485 (3,3 %), 758 z 2 478 řádků; v druzích začátků/koncovek/rámů 0, v jádrech 81 z 907
+- `k2 below proj_below`, seed 7, proti rozsahům rukopisu: řez 23 / 23+12 / 23+34 = 4 / 3 / 3 měr (nula 4 / 5 / 4), po rozvinutí ete/eet/tee nejvýš +1
+- `--plant` měří proti třetinám zasazeného textu, ne proti rukopisu: odtud 23 až 27/36
+- šifra nesloučená (`t` 15×, `f` 9×, `sh` 7× na kole): slova knihy +5 bodů po sloučení u programu i nuly, měry beze změny
+- → strop brány lavicemi ne; věta o 27/36 proti 36/36 opravena v FAKTA
