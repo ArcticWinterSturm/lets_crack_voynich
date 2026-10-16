@@ -68,6 +68,12 @@ Metrics    every METRIC_EVERY seconds (the first one METRIC_EVERY after the star
            "každé jádro jednou za deset minut inc by 1"); nothing when no job runs. A failure is logged once an
            hour and never stops the round; a token without METRICS_ALL is said once. The machine's beat carries
            the time and the count of the last report (`metric_at`, `metric_cores`).
+Try        a line `try: <sha256> <name> <timeout> <hosts> args…` (`lamac_api.py try`, topic `urgent`, asked before
+           every other topic, never on NO_TRY_HOSTS) runs a script from the store, not from scripts/: fetched from
+           `voynich/scratch/<sha256>`, refused unless its sha256 matches, written into a temporary folder and run
+           from data/ with the deployed scripts/ on PYTHONPATH under `timeout`. Whatever way it ends (but SIGTERM:
+           a pause or drain puts it back), its stdout and stderr go to the results queue and the folder is removed.
+           A try for other hosts (`<hosts>` not `any`) is put back and the topic left alone for the round.
 Log        the last LOG_LINES lines of this runner's log go to `voynich/log/<host>` at most once a minute
            (`lamac_api.py logs <host>`); a job's traceback goes to the DLQ.
 
@@ -91,6 +97,7 @@ import signal
 import hashlib
 import tarfile
 import argparse
+import tempfile
 import threading
 import subprocess
 import urllib.error
@@ -102,7 +109,10 @@ from dataclasses import dataclass
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
 from lamac_api import Api  # noqa: E402
+from lamac_api import TRY_TOPIC  # noqa: E402
 from lamac_api import code_files  # noqa: E402
+from lamac_api import TRY_PREFIX  # noqa: E402
+from lamac_api import TRY_ANY_HOST  # noqa: E402
 from lamac_api import NICE_RANGE  # noqa: E402
 from lamac_api import METRIC_CORES  # noqa: E402
 from lamac_api import METRIC_EVERY  # noqa: E402
@@ -128,6 +138,10 @@ SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 # lamac_sito.MEASURE_MARK, not imported: the sieve pulls in every measure module (test_lamac_sito checks they agree)
 SIEVE_MEASURE_MARK = "_m3"
+NO_TRY_HOSTS = ("rpi5",)
+TRY_OUTPUT_LIMIT = 40_000
+TRY_KILL_AFTER = 30
+TIMED_OUT = 124
 
 
 def table_topics() -> list[str]:
@@ -529,8 +543,12 @@ class Runner:
                 continue
             del self.running[name]
             if not self.still_holds(name, self.api.host, r.proc.pid):
+                if name.startswith(TRY_PREFIX):
+                    remove_try_folder(name)
                 continue
-            if r.proc.returncode == 0 and self.is_finished(name):
+            if name.startswith(TRY_PREFIX):
+                self.settle_try(name, r)
+            elif r.proc.returncode == 0 and self.is_finished(name):
                 self.api.post_result(name, shlex.join(r.job.args), status_text(self.api, name))
                 self.api.ack(r.receipt)
                 self.api.clear_inflight(name)
@@ -559,6 +577,28 @@ class Runner:
                 if not asked:
                     self.failed_at[name] = time.time()
                 log(f"{name} killed (signal {-r.proc.returncode}), put back into the queue" + ("" if asked else "; not taken here for an hour"))
+
+    def settle_try(self, name: str, r: Running) -> None:
+        """
+        A try that ended: stopped by SIGTERM (pause, drain, make_room) it is put back and starts afresh elsewhere;
+        any other end, a crash and the timeout included, is its result. The temporary folder goes either way.
+        """
+        code = r.proc.returncode
+        if code == -signal.SIGTERM:
+            self.api.put_back(r.receipt)
+            self.api.clear_inflight(name)
+            remove_try_folder(name)
+            log(f"{name} stopped, put back into the queue (a try keeps no checkpoint)")
+            return
+
+        folder = try_folder(name)
+        output = (folder / "output.txt").read_text(errors="replace") if folder is not None and (folder / "output.txt").exists() else ""
+        how = f"timed out after {r.job.args[3]} s" if code == TIMED_OUT and r.job.args else f"exit code {code}"
+        self.api.post_result(name, shlex.join(r.job.args), f"{how} on {self.api.host}\n{shorten(output, TRY_OUTPUT_LIMIT)}", TRY_OUTPUT_LIMIT)
+        self.api.ack(r.receipt)
+        self.api.clear_inflight(name)
+        remove_try_folder(name)
+        log(f"try {name} ended ({how}), output posted as its result")
 
     def heartbeats(self) -> None:
         for name in self.running:
@@ -616,6 +656,9 @@ class Runner:
         priority = self.api.priority()
         offered = {"cpu", "pomalu", "test", *self.tables}
         topics = [t for t in priority["topics"] if t in offered] + [t for t in ("cpu", *self.tables, "pomalu") if t not in priority["topics"]]
+        if self.api.host not in NO_TRY_HOSTS:
+            topics.insert(0, TRY_TOPIC)
+        left_alone: set[str] = set()
         slow = tuple(priority.get("pomalu", []))
         skip = tuple(priority.get("skip", []))
         took_any = False
@@ -633,6 +676,8 @@ class Runner:
                 break
             taken, taken_topic = None, None
             for topic in topics:
+                if topic in left_alone:
+                    continue
                 taken = self.api.take_job(topic)
                 if taken:
                     taken_topic = topic
@@ -642,6 +687,11 @@ class Runner:
             receipt, line = taken
             job = Job(shlex.split(line))
             took_any = True
+            if job.is_try and not job.may_run_on(self.api.host):
+                self.api.put_back(receipt)
+                left_alone.add(taken_topic)
+                self.note(job.name, f"a try for {job.args[4]}, not this machine: put back")
+                continue
             if skip and job.name.startswith(skip):
                 self.park(receipt, line, job.name)
                 continue
@@ -663,7 +713,16 @@ class Runner:
                 cooled.append(receipt)
                 self.note(job.name, "stopped or killed here recently, not taken here for an hour; message put back at the end of the round")
                 continue
-            proc = (self.launch or launch)(job, self.python)
+            if job.is_try:
+                try:
+                    proc = launch_try(self.api, job, self.python)
+                except ValueError as error:
+                    self.api.post_result(job.name, line, f"REFUSED on {self.api.host}: {error}", TRY_OUTPUT_LIMIT)
+                    self.api.ack(receipt)
+                    log(f"{job.name}: refused, {error}")
+                    continue
+            else:
+                proc = (self.launch or launch)(job, self.python)
             self.running[job.name] = Running(job, proc, receipt, taken_topic)
             self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"))
             busy += 1
@@ -693,9 +752,13 @@ class Runner:
             taken = self.api.take_job(topic)
             if taken is None:
                 continue
-            waiting = Job(shlex.split(taken[1])).name
+            waiting_job = Job(shlex.split(taken[1]))
+            waiting = waiting_job.name
             if skip and waiting.startswith(skip):
                 self.park(taken[0], taken[1], waiting)
+                continue
+            if waiting_job.is_try and not waiting_job.may_run_on(self.api.host):
+                self.api.put_back(taken[0])
                 continue
             self.api.put_back(taken[0])
             (self.kill or os.kill)(lowest.proc.pid, signal.SIGTERM)
@@ -728,6 +791,47 @@ class Runner:
         if key not in self.noted:
             self.noted.add(key)
             log(f"{key}: {text}")
+
+
+def launch_try(api: Api, job: Job, python: str) -> subprocess.Popen:
+    """
+    The try's script from the store, checked against its sha256, into a temporary folder of its own, run from
+    here (data/) with the deployed scripts/ on PYTHONPATH and killed after its timeout. ValueError when the
+    script is gone from the store or its hash differs: nothing is run.
+    """
+    sha, name, timeout = job.args[1], job.name, int(job.args[3])
+    script = api.fetch_scratch(sha)
+    if script is None:
+        raise ValueError(f"script {sha} is not in the store (its TTL ran out?)")
+    if hashlib.sha256(script).hexdigest() != sha:
+        raise ValueError(f"sha256 of the stored script is {hashlib.sha256(script).hexdigest()}, the line says {sha}")
+
+    folder = Path(tempfile.mkdtemp(prefix=f"{name}.", dir=tempfile.gettempdir()))
+    path = folder / f"{name}.py"
+    path.write_bytes(script)
+    env = dict(os.environ, PYTHONPATH=str(CODE_DIR))
+    with open(folder / "output.txt", "w") as output:
+        return subprocess.Popen(["timeout", f"--kill-after={TRY_KILL_AFTER}", str(timeout), python, str(path), *job.args[5:]], stdout=output, stderr=subprocess.STDOUT, env=env)
+
+
+def try_folder(name: str) -> Path | None:
+    """The temporary folder of a try; found by its name, so an adopted try (no Popen kept) finds it too."""
+    found = sorted(Path(tempfile.gettempdir()).glob(f"{name}.*"))
+    return found[0] if found else None
+
+
+def remove_try_folder(name: str) -> None:
+    folder = try_folder(name)
+    if folder is not None:
+        shutil.rmtree(folder)
+
+
+def shorten(text: str, limit: int) -> str:
+    """The text as it is up to `limit` characters, else its head and tail with the count of what was cut."""
+    if len(text) <= limit:
+        return text
+    half = limit // 2
+    return f"{text[:half]}\n… {len(text) - 2 * half} characters cut …\n{text[-half:]}"
 
 
 def available_mb() -> int:
@@ -826,6 +930,8 @@ def topic_of_name(name: str, slow: tuple[str, ...]) -> str:
     shards `sito`, brute-force shards `hruba` or `hruba_<tag>`, the slow families `pomalu`, the rest `cpu`."""
     if name.startswith("sito_"):
         return "sito"
+    if name.startswith(TRY_PREFIX):
+        return TRY_TOPIC
     if name.startswith("hruba_"):
         parts = name.split("_")[1:]
         return f"hruba_{parts[2]}" if len(parts) >= 3 else "hruba"
@@ -883,6 +989,8 @@ def job_name(job: list[str]) -> str:
     if job and job[0] == "teorie:":
         walk = values.get("--walk", "word")
         return f"teorie_o{values.get('--open', '2')}_v{values.get('--out', '3')}_{values.get('--state', 'page')}" + ("" if values.get("--pieces", "items") == "items" else "_proj") + ("" if values.get("--click", "row") == "row" else f"_{values['--click']}") + ("" if walk == "word" else f"_{walk}") + ("" if "--sample" not in values else f"_s{values['--sample']}") + f"_{values.get('--lang', 'ofr')}" + part_suffix(values)
+    if job and job[0] == "try:":
+        return job[2]
     if job and job[0] == "sito:":
         return f"sito_{'plant_' if '--plant' in values else ''}{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}_c{values.get('--cuts', '23').replace('+', '-')}" + (f"_{values['--tag']}" if values.get("--tag") else "") + SIEVE_MEASURE_MARK
     if job and job[0] == "solver:":
@@ -980,6 +1088,14 @@ class Job:
     @property
     def name(self) -> str:
         return job_name(self.args)
+
+    @property
+    def is_try(self) -> bool:
+        return bool(self.args) and self.args[0] == "try:"
+
+    def may_run_on(self, host: str) -> bool:
+        """A try: its hosts field is `any` or names this machine; never one of NO_TRY_HOSTS."""
+        return host not in NO_TRY_HOSTS and (self.args[4] == TRY_ANY_HOST or host in self.args[4].split(","))
 
 
 if __name__ == "__main__":

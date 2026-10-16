@@ -102,6 +102,14 @@ python scripts/lamac_api.py commands                   (pending orders and the l
 python scripts/lamac_api.py deploy [--only rpi5,vps]   (the code of this tree to every runner)
 python scripts/lamac_api.py logs vps [--lines 50]
 python scripts/lamac_api.py metrics                    (core-ten-minutes and core-hours per host and for the pool)
+python scripts/lamac_api.py try [--hosts vps,rfoxstaging] probe.py [args…]   (a quick test on the pool, no deploy)
+python scripts/lamac_api.py try --wait <name>           (waits for its output and prints it)
+Try    `try` uploads a script into the store (`voynich/scratch/<sha256>`, TTL a day) and queues the line
+       `try: <sha256> <name> <timeout> <hosts> args…` under the topic `urgent`, which every runner but rpi5's asks
+       before everything else. The runner fetches the script, checks its sha256, runs it from a temporary folder
+       with data/ as the working directory and the deployed scripts/ on PYTHONPATH, and posts its stdout and
+       stderr as the result; `collect-results` saves that into data/try/<name>.txt. No checkpoint: a stopped try
+       is put back and starts afresh.
 VOYNICH_API_TRACE=1 logs every request to stderr (method, path, status, bytes, milliseconds).
 """
 
@@ -166,6 +174,15 @@ TICKS_TODAY_LIMIT = 100_000
 PARALLEL = 8
 FEW_CHECKPOINTS = 5
 BATCH_ACK_SINCE = (0, 6, 22)
+TRY_TOPIC = "urgent"
+TRY_PREFIX = "try_"
+TRY_SCRATCH = "voynich/scratch/"
+TRY_TTL = 86400
+TRY_TIMEOUT = 1800
+TRY_ANY_HOST = "any"
+TRY_WAIT = 600
+TRY_POLL_SECONDS = 10
+RESULT_STATUS_LIMIT = 3000
 
 
 def main() -> None:
@@ -245,6 +262,35 @@ def main() -> None:
             print("no orders pending, no answers kept")
     elif args.command == "metrics":
         show_core_time(api)
+    elif args.command == "try":
+        if args.wait:
+            wait_for_try(api, args.wait, args.wait_timeout)
+        else:
+            submit_try(api, Path(args.script), args.args, args.hosts, args.ttl, args.timeout)
+
+
+def submit_try(api: Api, script: Path, args: list[str], hosts: str | None, ttl: int, timeout: int) -> None:
+    """The script into the store and its line into the topic `urgent`; prints the job's name and how to wait."""
+    sha = api.put_scratch(script.read_bytes(), ttl)
+    stem = re.sub(r"[^A-Za-z0-9-]", "-", script.stem)
+    name = f"{TRY_PREFIX}{stem}_{time.strftime('%Y%m%dT%H%M%S', time.gmtime())}"
+    line = shlex.join(["try:", sha, name, str(timeout), hosts or TRY_ANY_HOST, *args])
+    receipt = api.add_jobs([line], TRY_TOPIC)[0]
+    print(f"{name}  queued under `{TRY_TOPIC}` ({receipt}), script {sha[:12]} in the store for {ttl} s")
+    print(f"wait: scripts/lamac_api.py try --wait {name}   (or later from data/: scripts/lamac_api.py collect-results -> data/try/{name}.txt)")
+
+
+def wait_for_try(api: Api, name: str, timeout: int) -> None:
+    """Polls the results queue for the try's message and prints its output; the message stays for collect-results."""
+    deadline = time.time() + timeout
+    while True:
+        for _, info in api.results():
+            if info.get("name") == name:
+                print(f"{name} on {info.get('host', '?')} at {info.get('time', '?')}:\n{info.get('status', '')}")
+                return
+        if time.time() >= deadline:
+            raise ValueError(f"{name}: no result within {timeout} s (see `stats`, `list-inflight`, `logs <host>`)")
+        time.sleep(TRY_POLL_SECONDS)
 
 
 def show_inflight_messages(api: Api, put_back: bool) -> None:
@@ -539,14 +585,18 @@ def collect_results(api: Api, folder: Path) -> dict[str, str]:
     folder.mkdir(parents=True, exist_ok=True)
     log = folder.parent / "results_log.jsonl"
     messages = api.results()
-    checkpoints = fetch_checkpoints(api, {info.get("name") or "?" for _, info in messages} - {"?"})
+    names = {info.get("name") or "?" for _, info in messages}
+    checkpoints = fetch_checkpoints(api, {name for name in names if not name.startswith(TRY_PREFIX)} - {"?"})
     verdicts = {}
     collected = []
     with log.open("a") as f:
         for receipt, info in messages:
             name = info.get("name") or "?"
             key = name if name not in verdicts else f"{name} {receipt}"
-            verdict = copy_result_here(folder, name, checkpoints.get(name))
+            if name.startswith(TRY_PREFIX):
+                verdict = save_try_output(folder.parent / "try", name, info.get("status", ""))
+            else:
+                verdict = copy_result_here(folder, name, checkpoints.get(name))
             if not verdict.startswith("NOT acked"):
                 f.write(json.dumps({"receipt": receipt, **info, "collected": time.strftime("%Y-%m-%dT%H:%M:%S")}, ensure_ascii=False) + "\n")
                 collected.append((key, receipt))
@@ -556,6 +606,13 @@ def collect_results(api: Api, folder: Path) -> dict[str, str]:
     for key, _ in collected:
         verdicts[key] += ", acked"
     return verdicts
+
+
+def save_try_output(folder: Path, name: str, output: str) -> str:
+    """The output of a try (its result message carries it, there is no checkpoint) into `<folder>/<name>.txt`."""
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / f"{name}.txt").write_text(output)
+    return f"output saved to {folder / name}.txt"
 
 
 def fetch_checkpoints(api: Api, jobs: set[str]) -> dict[str, bytes]:
@@ -782,9 +839,9 @@ class Api:
         body = {"name": name, "line": line, "host": self.host, "time": time.strftime("%Y-%m-%dT%H:%M:%S"), "code": code, "traceback": traceback[-4000:]}
         return self.call("POST", f"/queue/sqs/{DLQ}/messages", [{"content": json.dumps(body, ensure_ascii=False), "topic": topic_of(line), "timeout": 0}])["receipts"][0]
 
-    def post_result(self, name: str, line: str, status: str) -> str:
+    def post_result(self, name: str, line: str, status: str, limit: int = RESULT_STATUS_LIMIT) -> str:
         """A finished job into the results queue: the assistant reads these, verifies, writes up, then acks."""
-        body = {"name": name, "line": line, "host": self.host, "time": time.strftime("%Y-%m-%dT%H:%M:%S"), "status": status[-3000:]}
+        body = {"name": name, "line": line, "host": self.host, "time": time.strftime("%Y-%m-%dT%H:%M:%S"), "status": status[-limit:]}
         return self.call("POST", f"/queue/sqs/{RESULTS}/messages", [{"content": json.dumps(body, ensure_ascii=False), "topic": "", "timeout": 0}])["receipts"][0]
 
     def results(self) -> list[tuple[str, dict]]:
@@ -971,6 +1028,15 @@ class Api:
         self.kv_put_bytes(f"voynich/code/{version}", tarball, "application/gzip", ttl=CODE_TTL)
         self.kv_put(f"voynich/code/{version}/manifest", manifest, ttl=CODE_TTL)
         self.kv_put("voynich/code/current", version)
+
+    def put_scratch(self, script: bytes, ttl: int = TRY_TTL) -> str:
+        """A try's script into the store under its sha256, which is returned."""
+        sha = hashlib.sha256(script).hexdigest()
+        self.kv_put_bytes(f"{TRY_SCRATCH}{sha}", script, "application/octet-stream", ttl=ttl)
+        return sha
+
+    def fetch_scratch(self, sha: str) -> bytes | None:
+        return self.kv_get_bytes(f"{TRY_SCRATCH}{sha}")
 
     def fetch_bundle(self, version: str) -> tuple[bytes | None, dict | None]:
         return self.kv_get_bytes(f"voynich/code/{version}"), self.kv_get(f"voynich/code/{version}/manifest")
@@ -1199,6 +1265,8 @@ def topic_of(line: str) -> str:
     (VOYNICH_PROGRAMS), `hruba_<tag>` the file of a tagged round (VOYNICH_TABLES_<TAG>, e.g. v2)."""
     if line.startswith("sito:"):
         return "sito"
+    if line.startswith("try:"):
+        return TRY_TOPIC
     if not line.startswith("hruba:"):
         return "cpu"
     words = line.split()
@@ -1247,7 +1315,17 @@ def parse_args() -> argparse.Namespace:
     a.add_argument("line", nargs="?", default=None)
     a.add_argument("--file", default=None, help="one job line per file line, # comments skipped")
     a.add_argument("--topic", default=None, help="force the topic (e.g. `test`: taken first when `priority test …` says so) instead of deriving it from the line")
+    t = sub.add_parser("try", help="a quick test on the pool without a deploy: the script into the store, its run queued under `urgent` (options before the script)")
+    t.add_argument("--hosts", default=None, help="comma-separated machines that may run it; default any but rpi5")
+    t.add_argument("--ttl", type=int, default=TRY_TTL, help="seconds the script stays in the store")
+    t.add_argument("--timeout", type=int, default=TRY_TIMEOUT, help="seconds the run may take, then it is killed")
+    t.add_argument("--wait", default=None, metavar="NAME", help="wait for the output of the try NAME and print it")
+    t.add_argument("--wait-timeout", type=int, default=TRY_WAIT)
+    t.add_argument("script", nargs="?", default=None)
+    t.add_argument("args", nargs=argparse.REMAINDER)
     args = p.parse_args()
+    if args.command == "try" and not (args.wait or args.script):
+        p.error("try needs a script or --wait <name>")
     if args.command == "add" and not (args.line or args.file):
         p.error("add needs a job line or --file")
     return args
