@@ -695,8 +695,13 @@ class Api:
         if not receipts:
             return
         if self.server_has(BATCH_ACK_SINCE):
-            self.call("POST", f"/queue/sqs/{RESULTS}/messages/ack", {"receipts": receipts})
-            return
+            try:
+                self.call("POST", f"/queue/sqs/{RESULTS}/messages/ack", {"receipts": receipts})
+                return
+            except urllib.error.HTTPError as error:
+                if error.code != 404:
+                    raise
+                print(f"batch ack: rfox_api {self.version()} has no /messages/ack yet, acking one by one", flush=True)
         run_concurrently(self, lambda api, receipt: api.result_done(receipt), receipts)
 
     def _read_all(self, queue: str, keep: bool = True) -> list[tuple[str, dict]]:
