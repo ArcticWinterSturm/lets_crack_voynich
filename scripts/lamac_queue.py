@@ -124,7 +124,7 @@ LOG_EVERY = 60
 METRIC_FAILURE_EVERY = 3600
 LOG_TAIL: deque[str] = deque(maxlen=LOG_LINES)
 CODE_DIR = Path(__file__).resolve().parent
-SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py"}
+SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py"}
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 
 
@@ -883,6 +883,8 @@ def job_name(job: list[str]) -> str:
         return f"teorie_o{values.get('--open', '2')}_v{values.get('--out', '3')}_{values.get('--state', 'page')}" + ("" if values.get("--pieces", "items") == "items" else "_proj") + ("" if values.get("--click", "row") == "row" else f"_{values['--click']}") + ("" if walk == "word" else f"_{walk}") + ("" if "--sample" not in values else f"_s{values['--sample']}") + f"_{values.get('--lang', 'ofr')}" + part_suffix(values)
     if job and job[0] == "sito:":
         return f"sito_{'plant_' if '--plant' in values else ''}{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}_c{values.get('--cuts', '23').replace('+', '-')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
+    if job and job[0] == "solver:":
+        return f"solver_c{values.get('--cuts', '23').replace('+', '-')}_{values.get('--bench', 'ete')}_{solver_list_tag(values.get('--programs'))}_{values.get('--rung', '3a')}_s{values.get('--seed', '0')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
     if job and job[0] == "hruba:":
         return f"hruba_{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
     if job and job[0] == "jadro:":
@@ -911,6 +913,12 @@ def job_name(job: list[str]) -> str:
     if values.get("--part", "all") != "all":
         name += f"_{values['--part']}"
     return name
+
+
+def solver_list_tag(programs: str | None) -> str:
+    """The recipe list of a solver shard in its name: wheel_programs_list.jsonl (or none) = v1, wheel_programs_list_<x>.jsonl = <x>."""
+    stem = Path(programs).name.removesuffix(".jsonl") if programs else "wheel_programs_list"
+    return "v1" if stem == "wheel_programs_list" else stem.removeprefix("wheel_programs_list_")
 
 
 def finished(checkpoint: Path) -> bool:

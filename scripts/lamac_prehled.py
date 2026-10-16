@@ -89,8 +89,10 @@ MOVE_WORDS = {"below": "dovnitř", "above": "ven", "opposite": "naproti", "quart
 EMIT_WORDS = {"whole": "opiš celou položku", "half1": "opiš první půlku", "half2": "opiš druhou půlku", "sign": "opiš značku", "first2": "opiš první 2 glyfy", "first3": "opiš první 3 glyfy", "last2": "opiš poslední 2 glyfy", "last3": "opiš poslední 3 glyfy", "proj_above": "opiš, co leží nad tím na vnějším kruhu", "proj_below": "opiš, co leží pod tím na vnitřním kruhu"}
 SHORT_MOVES = {"below": "dovnitř", "above": "ven", "opposite": "naproti", "quarter": "čtvrt dál", "facing": "zrcadlo", "next": "dál", "prev": "zpět", "twin": "dvojník", "·": "stůj"}
 SHORT_EMITS = {"whole": "opiš celé", "half1": "opiš 1. půl", "half2": "opiš 2. půl", "sign": "opiš značku", "first2": "opiš první 2", "first3": "opiš první 3", "last2": "opiš poslední 2", "last3": "opiš poslední 3", "proj_above": "opiš nad", "proj_below": "opiš pod"}
-FAMILY_WORDS = (("sito_", "síto"), ("hruba_", "hrubá síla"), ("jadro_", "jádra"), ("teorie_", "teorie"), ("kolo_", "kolo"), ("prstenec", "dvojník"), ("slovo_", "slovo"), ("jednotky_", "jednotky"))
+FAMILY_WORDS = (("sito_", "síto"), ("hruba_", "hrubá síla"), ("jadro_", "jádra"), ("teorie_", "teorie"), ("kolo_", "kolo"), ("prstenec", "dvojník"), ("slovo_", "slovo"), ("jednotky_", "jednotky"), ("solver_", "reverzní solver"))
 SIEVE_SENTENCE = "francouzštinu zašifruj programem kola a změř: koncovky a rámy proti rukopisu (víc než 2× = ven), 36 měr v rozpětí B, slova knihy; nula = zamíchané prstence; platí jen odstup od nuly"
+SOLVER_SENTENCE = "žíhej tabulku ≤ 10 receptů (3b i s přepisem) per slovo, otočení sdílené řádkem; rukopis proti nule slov a nule prstenců, zasazená šifra jako kontrola"
+SOLVER_NAME = re.compile(r"solver_c([\d-]+)_([a-z]+)_(\w+)_(3a|3b)_s(\d+)(?:_(\w+))?$")
 BRUTE_SENTENCE = "pro každý program kola žíhej klíč na rukopisu; zisk = bity nad zamíchanou nulou, a musí číst líp než jeden klíč bez kola"
 
 
@@ -571,6 +573,10 @@ def result_lines(rows: list[Row], width: int, rich: bool = False) -> list[str]:
     lines.append("")
     lines.append(f"── síto programů kola ──  {SIEVE_SENTENCE}"[:width])
     lines += sieve_lines([r for r in rows if r.name.startswith("sito_") and not r.name.startswith("sito_plant_")] + put_aside_shards("sito"), width, top=5 if rich else 0)
+    solver = [r for r in rows if r.name.startswith("solver_")]
+    if solver:
+        lines.append(f"── reverzní solver po střípcích ──  {SOLVER_SENTENCE}"[:width])
+        lines += solver_lines(solver, width)
     pieces = piece_lines(rows, width)
     if pieces:
         lines.append(f"── teorie a jádra po kusech ──  {PIECES_SENTENCE}"[:width])
@@ -579,6 +585,18 @@ def result_lines(rows: list[Row], width: int, rich: bool = False) -> list[str]:
         if r.name.startswith("sito_plant_"):
             state = {0: "běží", 1: "ztichlo", 2: "hotovo", 3: "ve frontě"}.get(r.order, "?")
             lines.append(f"   zasazená šifra (integrační test, {r.name}): {state} · {r.sieve_meaning or 'zatím bez verdiktu'}"[:width])
+    return lines
+
+
+def solver_lines(rows: list[Row], width: int) -> list[str]:
+    """One line per solver shard: its settings, its state, and the decision (finished) or the texts annealed so far."""
+    lines = []
+    for r in sorted(rows, key=lambda r: r.name):
+        state = {0: "běží", 1: "ztichlo", 2: "hotovo", 3: "ve frontě"}.get(r.order, "?")
+        decided = next((x["decision"]["text"] for x in r.records if isinstance(x.get("decision"), dict)), None)
+        plant = next((x for x in r.records if x.get("text") == "plant"), None)
+        meaning = decided + (f"; zasazená šifra {'drží' if plant.get('plant_holds') else 'NEDRŽÍ'}" if plant else "") if decided else r.sieve_meaning or "zatím nic"
+        lines.append(f"   {human_name(r.name)}: {state} · {meaning}"[:width])
     return lines
 
 
@@ -694,6 +712,8 @@ def hope(r: Row) -> tuple[str, str]:
     piece = PIECE.match(r.name)
     if piece:
         return piece_hope(r, piece["part"], piece["phase"], piece["seed"])
+    if r.name.startswith("solver_"):
+        return balls(None), r.sieve_meaning or "solver žíhá tabulku receptů; verdikt až po rukopisu a obou nulách"
     if r.name.startswith("sito_"):
         meaning = r.sieve_meaning or "síto šifruje a měří; verdikt až ze žebříčku (zisk nad nulou, slova knihy)"
         return balls(None), meaning
@@ -945,7 +965,7 @@ def packed(items: list[str], width: int, cell: int = 72) -> list[str]:
     return ["      " + "  ".join(item[:cell].ljust(cell) for item in items[i : i + per_line]).rstrip() for i in range(0, len(items), per_line)]
 
 
-FAMILIES = ("teorie_", "hruba_", "sito_", "jadro_", "kolo_", "prstenec", "slovo_", "slozeny_", "jednotky_", "table_", "states64_", "states144_", "position_", "page_")
+FAMILIES = ("teorie_", "hruba_", "sito_", "solver_", "jadro_", "kolo_", "prstenec", "slovo_", "slozeny_", "jednotky_", "table_", "states64_", "states144_", "position_", "page_")
 
 
 def is_job_name(name: str) -> bool:
@@ -984,6 +1004,10 @@ def human_name(name: str) -> str:
         turning = {"line": "řádek", "page": "stránka", "pageline": "stránka + řádek"}[m.group(3)]
         sample = f", {m.group(6)} stránek" if m.group(6) else ""
         return f"stroj z teorie: otevřená strana {side}, psaný prstenec {written}, otočení per {turning}{sample}" + tail
+    m = SOLVER_NAME.match(name)
+    if m:
+        cuts = m.group(1).replace("-", " + ").replace("23", "2/3").replace("12", "1/2").replace("34", "3/4")
+        return f"reverzní solver {m.group(4)}, řezy {cuts}, lavice {m.group(2)}, seznam {m.group(3)}, seed {m.group(5)}" + (f" ({m.group(6)})" if m.group(6) else "")
     m = re.match(r"hruba_(\d+)of(\d+)_", name)
     if m:
         return f"hrubá síla přes programy kola, střípek {int(m.group(1)) + 1}/{m.group(2)}" + tail
