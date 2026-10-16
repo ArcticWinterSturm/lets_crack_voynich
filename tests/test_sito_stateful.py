@@ -64,7 +64,7 @@ def test_free_table_moves_the_seams_towards_the_target():
 
 @pytest.fixture(scope="module")
 def shared():
-    st.setup(argparse.Namespace(lang="ofr"))
+    st.setup(argparse.Namespace(lang="ofr", measure="sieve", fixed_start=False))
     return st.SHARED
 
 
@@ -84,7 +84,7 @@ def test_the_state_moves_the_turn_and_static_does_not(shared):
 def test_tiny_shard_writes_a_finished_checkpoint(shared, tmp_path, monkeypatch):
     monkeypatch.setattr(lamac, "_REMOTE", None)
     path = tmp_path / "sitostav_0of90000_ofr.json"
-    args = argparse.Namespace(shard=0, shards=90000, workers=1, checkpoint=path, status_dir=tmp_path / "status", lang="ofr")
+    args = argparse.Namespace(shard=0, shards=90000, workers=1, checkpoint=path, status_dir=tmp_path / "status", lang="ofr", measure="sieve")
     st.run_shard(args)
     saved = json.loads(path.read_text())
     assert saved["finished"] and len(saved["records"]) == 1
@@ -97,7 +97,7 @@ def test_tiny_shard_writes_a_finished_checkpoint(shared, tmp_path, monkeypatch):
 def control(tmp_path, program: str, rule: str) -> dict:
     """A smaller control than the queue's: static, the plant rule and 8 other rules for the plant program; 30 programs."""
     path = tmp_path / f"control_{rule}.json"
-    args = argparse.Namespace(control_rules=8, control_programs=30, workers=3, checkpoint=path, status_dir=tmp_path, lang="ofr", plant_program=program, plant_rule=rule)
+    args = argparse.Namespace(control_rules=8, control_programs=30, workers=3, checkpoint=path, status_dir=tmp_path, lang="ofr", plant_program=program, plant_rule=rule, measure="sieve")
     st.run_control(args)
     return json.loads(path.read_text())["records"][0]
 

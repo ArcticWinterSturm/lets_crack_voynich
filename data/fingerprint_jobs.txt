@@ -1,0 +1,10 @@
+# sito_stateful.py --measure fingerprints (fp1): the control first, then the shards (programs x rules, unit word, all rewrites and nulls inside)
+sito_stateful: --measure fingerprints --fixed-start --lang ofr --control --plant-rule word+2
+sito_stateful: --measure fingerprints --fixed-start --lang ofr --shard 0 --shards 8
+sito_stateful: --measure fingerprints --fixed-start --lang ofr --shard 1 --shards 8
+sito_stateful: --measure fingerprints --fixed-start --lang ofr --shard 2 --shards 8
+sito_stateful: --measure fingerprints --fixed-start --lang ofr --shard 3 --shards 8
+sito_stateful: --measure fingerprints --fixed-start --lang ofr --shard 4 --shards 8
+sito_stateful: --measure fingerprints --fixed-start --lang ofr --shard 5 --shards 8
+sito_stateful: --measure fingerprints --fixed-start --lang ofr --shard 6 --shards 8
+sito_stateful: --measure fingerprints --fixed-start --lang ofr --shard 7 --shards 8

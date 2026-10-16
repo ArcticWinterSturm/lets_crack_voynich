@@ -52,22 +52,40 @@ Queue     `sito_stateful: --shard K --shards N` (lamac_queue.SCRIPTS; job sitost
           and nulls inside; checkpoint after every configuration, status for the overview, summary at the end.
           `--report checkpoints/sitostav_*.json` merges the shards into the family table.
 
+Fingerprints (--measure fingerprints, version FP_VERSION in the job name: sitostav_fp1_<K>of<N>_<lang>, with --fixed-start sitostav_fp1_fs_...): the
+          same encipherment scored by scripts/fingerprints.py instead of the 36 measures: the distance of the
+          cipher from the manuscript in units of the manuscript's own spread over ten fingerprints of the
+          mechanism (seam, q after -y, tall after -y/-n, seam across the line end, the drifts A and t along the
+          line, the fine counter, the colour of a paragraph), against its null (the same program, rule, unit and
+          rewrite on the shuffled wheel) and against the same program without state (rule static, merged from
+          the shards by --report). The lamac_sito gate (kinds of endings and frames, cover) only puts out a
+          degenerate text, it does not score. Unit word only; every key of keys_for for the real and for the null
+          wheel, the closest kept. Control (--control --measure fingerprints): the planted cipher in FP_WINDOWS
+          plain windows is the reference (mean and spread), a window it has not seen is scored under every rule of
+          the plant program; the plant rule must come first and closer than its null and than static; then the
+          same with a stateless plant, where no rule with state may come out ahead of static.
+
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/sito_stateful.py --control --workers 3 > sito_stateful_run.txt
 PYTHONPATH=../scripts uv run --project .. python ../scripts/sito_stateful.py --shard 0 --shards 600 --workers 3 >> sito_stateful_run.txt
 PYTHONPATH=../scripts uv run --project .. python ../scripts/sito_stateful.py --report checkpoints/sitostav_*.json
 PYTHONPATH=../scripts uv run --project .. python ../scripts/sito_stateful.py --write-sample   (data/sito_stateful_programs.jsonl)
 PYTHONPATH=../scripts uv run --project .. python ../scripts/sito_stateful.py --write-jobs     (data/sito_stateful_jobs.txt)
+PYTHONPATH=../scripts uv run --project .. python ../scripts/sito_stateful.py --measure fingerprints --control --workers 3 > fingerprints_run.txt
+PYTHONPATH=../scripts uv run --project .. python ../scripts/sito_stateful.py --measure fingerprints --write-jobs   (data/fingerprint_jobs.txt)
+PYTHONPATH=../scripts uv run --project .. python ../scripts/sito_stateful.py --measure fingerprints --report checkpoints/sitostav_fp1_*.json
 """
 
 from __future__ import annotations
 
 import sys
 import json
+import math
 import time
 import random
 import argparse
 import itertools
+import statistics
 from pathlib import Path
 from collections import Counter
 from multiprocessing import Pool
@@ -78,6 +96,7 @@ import metrics  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import lamac_sito as sito  # noqa: E402
 import wheel_programs as wp  # noqa: E402
+import fingerprints as fp  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 import f66r_stateful_wheel as sw  # noqa: E402
 import f57v_mark_readings as marks  # noqa: E402
@@ -99,12 +118,19 @@ PLANT_RULE = "char+17"
 DATA = Path(__file__).resolve().parent.parent / "data"
 SAMPLE = DATA / "sito_stateful_programs.jsonl"
 JOBS = DATA / "sito_stateful_jobs.txt"
+FP_JOBS = DATA / "fingerprint_jobs.txt"
+FP_VERSION = "fp1"
+FP_SHARDS = 8
+FP_PLANT_RULE = "word+2"
+FP_UNITS = ("word",)
+FP_WINDOWS = 8
 SAMPLE_SOURCE = "wheel_programs_list.jsonl"
 SIEVE_ARGS = argparse.Namespace(ratio=2.0, min_ratio=0.2)
 RULE_KINDS = {r.name: r.kind for r in sw.rules_for("words")}
 PLACE = {}
 for _glyph, _place in sorted(sw.ROW_PLACE.items(), key=lambda kv: kv[1]):
     PLACE.setdefault(canon.wheel_glyphs(_glyph)[0], _place)
+    PLACE.setdefault(fp.piece_glyphs(_glyph)[0], _place)
 
 SHARED: dict = {}
 
@@ -119,11 +145,17 @@ def main() -> None:
         return
     if args.report:
         records = [r for path in args.report for r in json.loads(Path(path).read_text()).get("records", [])]
+        if args.measure == "fingerprints":
+            print_fingerprint_report(records)
+            return
         print_report(records)
         return
 
     lamac.install_stop()
     setup(args)
+    if args.control and args.measure == "fingerprints":
+        run_fingerprint_control(args)
+        return
     if args.control:
         run_control(args)
         return
@@ -149,7 +181,12 @@ def setup(args: argparse.Namespace) -> None:
         rules={r.name: r for r in sw.rules_for("words")},
         programs=read_sample(),
         pieces={},
+        fp_pieces={},
+        fixed_start=args.fixed_start,
     )
+    if args.measure == "fingerprints":
+        SHARED["fp_reference"] = fp.manuscript_reference()
+        print_reference("manuscript (B, careful, pages in 8 groups by stride)", SHARED["fp_reference"])
     print(f"reference: odd pages of B, {reference.counts['words']} words counted, {len(reference.bounds)} measures ranged; even pages against it {SHARED['even_inside']}/{len(reference.bounds)} in range", flush=True)
     for name in ("seam_next", "end_fwd", "end_rev"):
         print(f"wheel rewrite {name}: " + ", ".join(f"{k}->{v}" for k, v in SHARED["tables"][name].items()), flush=True)
@@ -225,8 +262,15 @@ def read_sample() -> list[wp.Program]:
     return [sito.parse_program(json.loads(line)["program"]) for line in SAMPLE.read_text().splitlines()]
 
 
+def print_reference(title: str, reference: fp.Reference) -> None:
+    print(f"fingerprints of the {title}: mean, spread over the groups", flush=True)
+    for name in fp.NAMES:
+        print(f"   {name:<26} {reference.mean[name]:+.4f}  sd {reference.spread[name]:.4f}", flush=True)
+
+
 def run_shard(args: argparse.Namespace) -> None:
-    configs = all_configs()
+    fingerprints = args.measure == "fingerprints"
+    configs = all_configs(FP_UNITS if fingerprints else UNITS)
     mine = [c for k, c in enumerate(configs) if k % args.shards == args.shard]
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     records = load(args, started_at)
@@ -235,10 +279,10 @@ def run_shard(args: argparse.Namespace) -> None:
     print(f"shard {args.shard}/{args.shards}: {len(mine)} of {len(configs)} configurations, {len(todo)} to do", flush=True)
 
     run_started, run_done = time.time(), 0
-    for record in imap(sieve_config, todo, args.workers):
+    for record in imap(fingerprint_config if fingerprints else sieve_config, todo, args.workers):
         records.append(record)
         run_done += 1
-        print("   " + describe(record), flush=True)
+        print("   " + (describe_fingerprints(record) if fingerprints else describe(record)), flush=True)
         if args.checkpoint:
             write_status(args, len(records), len(mine), record["config"], run_started, run_done, records)
             save(args.checkpoint, records, False, started_at)
@@ -250,12 +294,15 @@ def run_shard(args: argparse.Namespace) -> None:
     if args.checkpoint:
         write_status(args, len(records), len(mine), "done", run_started, run_done, records)
         save(args.checkpoint, records, True, started_at, force=True)
+    if fingerprints:
+        print_fingerprint_report(records)
+        return
     print_report(records)
 
 
-def all_configs() -> list[tuple[int, str, str, str]]:
+def all_configs(units: tuple[str, ...] = UNITS) -> list[tuple[int, str, str, str]]:
     """(index, program, rule, name) in a fixed order: programs x rules x units; the name ends in the unit."""
-    product = itertools.product((str(p) for p in SHARED["programs"]), SHARED["rules"], UNITS)
+    product = itertools.product((str(p) for p in SHARED["programs"]), SHARED["rules"], units)
     return [(k, prog, rule, f"{prog} | {rule} | {unit}") for k, (prog, rule, unit) in enumerate(product)]
 
 
@@ -275,6 +322,65 @@ def sieve_config(config: tuple[int, str, str, str]) -> dict:
     record = sieve_one(sito.parse_program(prog_code), SHARED["rules"][rule_name], unit, SHARED["units"][unit], SHARED["reference"], random.Random(1000 + index), REWRITES)
     record.update(config=name, program=prog_code, rule=rule_name, unit=unit, seconds=round(time.time() - t, 1), v=1)
     return record
+
+
+def fingerprint_config(config: tuple[int, str, str, str]) -> dict:
+    """One configuration scored by the fingerprints, every rewrite, with its null."""
+    t = time.time()
+    index, prog_code, rule_name, name = config
+    unit = name.rsplit(" | ", 1)[1]
+    record = fingerprint_one(sito.parse_program(prog_code), SHARED["rules"][rule_name], SHARED["units"][unit], SHARED["fp_reference"], random.Random(1000 + index), REWRITES)
+    record.update(config=name, program=prog_code, rule=rule_name, unit=unit, seconds=round(time.time() - t, 2), v=FP_VERSION)
+    return record
+
+
+def fingerprint_one(prog: wp.Program, rule: sw.Rule, units: list[str], reference: fp.Reference, rng: random.Random, rewrites: tuple[str, ...]) -> dict:
+    """
+    Every key of keys_for on the real wheel and on its shuffled null; per rewrite the distance of the closest key
+    (fingerprints.distance), its z, and the gain = null distance - distance (positive: the wheel beats its null).
+    A text the lamac_sito gate puts out (counted in the sieve's alphabet) is not scored.
+    """
+    wheel = SHARED["wheel"]
+    pieces = fingerprint_pieces(wheel, prog)
+    keys = keys_for(wheel, prog, units, rng, pieces)
+    null_wheel = sito.shuffled_wheel(wheel, rng)
+    null_pieces = sito.Pieces(null_wheel, prog)
+    null_pieces.cut = fp.piece_glyphs
+    seeds = [rng.random() for _ in keys]
+    fixed = SHARED.get("fixed_start", False)
+    real = [encipher(wheel, prog, rule, units, key, random.Random(s), pieces, fixed) for key, s in zip(keys, seeds)]
+    null = [encipher(null_wheel, prog, rule, units, key, random.Random(s), null_pieces, fixed) for key, s in zip(keys, seeds)]
+    lines = [kinds_line(fp.as_wheel(text), SHARED["reference"], len(units)) for text in real]
+    best_line = min(lines, key=lambda line: abs(line["frames_ratio"] - 1))
+    record = {"frames_ratio": round(best_line["frames_ratio"], 3), "endings_ratio": round(best_line["endings_ratio"], 3), "cover": round(best_line["cover"], 3)}
+    real = [text for text, line in zip(real, lines) if not sito.gate(line, SIEVE_ARGS.ratio, SIEVE_ARGS.min_ratio)]
+    null = [text for text in null if not sito.gate(kinds_line(fp.as_wheel(text), SHARED["reference"], len(units)), SIEVE_ARGS.ratio, SIEVE_ARGS.min_ratio)]
+    if not real:
+        return record | {"out": sito.gate(best_line, SIEVE_ARGS.ratio, SIEVE_ARGS.min_ratio)}
+
+    record["variants"] = {}
+    for rewrite in rewrites:
+        d, z = closest(real, rewrite, reference)
+        v = {"distance": round(d, 3), "z": {n: round(x, 2) for n, x in z.items()}}
+        if null:
+            v["null_distance"] = round(closest(null, rewrite, reference)[0], 3)
+            v["gain"] = round(v["null_distance"] - v["distance"], 3)
+        record["variants"][rewrite] = v
+    return record
+
+
+def closest(texts: list[metrics.Text], rewrite: str, reference: fp.Reference) -> tuple[float, dict[str, float]]:
+    return min((fp.distance(fp.measure(rewritten(t, rewrite)), reference) for t in texts), key=lambda dz: dz[0])
+
+
+def fingerprint_pieces(wheel: wp.Wheel, prog: wp.Program) -> sito.Pieces:
+    """As pieces_of, the pieces in the alphabet of the fingerprints (t and f kept)."""
+    key = str(prog)
+    if key not in SHARED["fp_pieces"]:
+        pieces = sito.Pieces(wheel, prog)
+        pieces.cut = fp.piece_glyphs
+        SHARED["fp_pieces"][key] = pieces
+    return SHARED["fp_pieces"][key]
 
 
 def sieve_one(prog: wp.Program, rule: sw.Rule, unit: str, units: list[str], reference: sito.Reference, rng: random.Random, rewrites: tuple[str, ...]) -> dict:
@@ -337,11 +443,12 @@ def keys_for(wheel: wp.Wheel, prog: wp.Program, units: list[str], rng: random.Ra
     return keys
 
 
-def encipher(wheel: wp.Wheel, prog: wp.Program, rule: sw.Rule, units: list[str], key: dict[str, int], rng: random.Random, pieces: sito.Pieces | None = None) -> metrics.Text:
+def encipher(wheel: wp.Wheel, prog: wp.Program, rule: sw.Rule, units: list[str], key: dict[str, int], rng: random.Random, pieces: sito.Pieces | None = None, fixed_start: bool = False) -> metrics.Text:
     """
     Every unit as the pieces of its letters, in the lines of B; a line starts at its paragraph's offset plus one
     click per line, input walk 0, and the rule moves turn and walk after every letter (a letter without an item
     in the key is skipped and moves nothing; one whose piece is empty writes nothing and moves the state).
+    `fixed_start`: every line starts at turn 0 instead (the start line of the wheel), no offset, no line click.
     """
     pieces = pieces or sito.Pieces(wheel, prog)
     quarter = quarter_map(wheel, prog.start)
@@ -353,7 +460,7 @@ def encipher(wheel: wp.Wheel, prog: wp.Program, rule: sw.Rule, units: list[str],
         for k, size in enumerate(paragraph):
             if at >= len(units):
                 break
-            turn, walk = (offset + k) % TURNS, 0
+            turn, walk = (0 if fixed_start else (offset + k) % TURNS), 0
             words = []
             for unit in units[at : at + size]:
                 glyphs: list[str] = []
@@ -466,6 +573,68 @@ def distance(joint: Counter, total: int, want: dict) -> float:
     return sum(abs(joint.get(k, 0) / total - want.get(k, 0.0)) for k in keys)
 
 
+def run_fingerprint_control(args: argparse.Namespace) -> None:
+    """The planted cipher as the manuscript, once with state (args.plant_rule) and once without (static)."""
+    results = {}
+    for plant_rule in dict.fromkeys((args.plant_rule, "static")):
+        results[plant_rule] = fingerprint_control(args.plant_program, plant_rule, args.workers, args.control_rules)
+    if args.checkpoint:
+        save(args.checkpoint, [results], True, time.strftime("%Y-%m-%dT%H:%M:%S"), force=True)
+
+
+def fingerprint_control(plant_program: str, plant_rule: str, workers: int, sample: int = 0) -> dict:
+    """
+    Reference: the plant (key by use) on FP_WINDOWS plain windows drawn from the held-out text after the first
+    WORDS words; candidates: the first WORDS words (never in the reference) under every rule of the plant
+    program (or static, PLANT_RULE, the plant rule and `sample` others), each against its null. Verdict printed: the rank of the plant rule by distance, its lead, its gain
+    over its null and over static; for a stateless plant, the best rule with state against static.
+    """
+    plant = sito.parse_program(plant_program)
+    words = list(SHARED["lang"].held_out)
+    candidate, rest = words[:WORDS], words[WORDS:]
+    rng = random.Random(11)
+    pieces = fingerprint_pieces(SHARED["wheel"], plant)
+    key = keys_for(SHARED["wheel"], plant, candidate, rng, pieces)[-1]
+    windows = []
+    for _ in range(FP_WINDOWS):
+        start = rng.randrange(len(rest) - WORDS)
+        windows.append(encipher(SHARED["wheel"], plant, SHARED["rules"][plant_rule], rest[start : start + WORDS], key, random.Random(rng.random()), pieces, SHARED["fixed_start"]))
+    SHARED["fp_plant_reference"] = fp.reference_of(windows)
+    SHARED["fp_candidate"] = candidate
+    jobs = [(k, plant_program, rule) for k, rule in enumerate(SHARED["rules"])]
+    if sample:
+        kept = {"static", PLANT_RULE, plant_rule, *random.Random(4).sample([r for r in SHARED["rules"] if r not in ("static", PLANT_RULE, plant_rule)], sample)}
+        jobs = [job for job in jobs if job[2] in kept]
+    print(f"\ncontrol: the planted cipher {plant_program} under {plant_rule} (unit word, key by use{', every line from turn 0' if SHARED['fixed_start'] else ''}) in {FP_WINDOWS} windows is the reference; a window it has not seen under {len(jobs)} rules of {plant_program}, each against its null", flush=True)
+    print_reference(f"plant {plant_program} | {plant_rule}", SHARED["fp_plant_reference"])
+
+    records = {r["rule"]: r for r in imap(fingerprint_plant_candidate, jobs, workers)}
+    scored = sorted((r for r in records.values() if "distance" in r), key=lambda r: r["distance"])
+    for r in scored[:8]:
+        print(f"   {r['rule']:<14} distance {r['distance']:6.2f}  null {r.get('null_distance', math.nan):6.2f}  gain {r.get('gain', math.nan):+6.2f}", flush=True)
+    mine, static = records[plant_rule], records["static"]
+    rank = 1 + sum(1 for r in scored if r["rule"] != plant_rule and r["distance"] <= mine.get("distance", math.inf))
+    best_other = next(r for r in scored if r["rule"] != plant_rule)
+    print(f"   put out by the gate: {sum(1 for r in records.values() if 'distance' not in r)} rules", flush=True)
+    print(f"   plant rule {plant_rule}: distance {mine.get('distance', math.nan):.2f}, null {mine.get('null_distance', math.nan):.2f} (gain {mine.get('gain', math.nan):+.2f}), static {static.get('distance', math.nan):.2f}; rank {rank} of {len(scored)}, lead {best_other['distance'] - mine.get('distance', math.inf):+.2f} over {best_other['rule']}", flush=True)
+    print("   z of the plant rule: " + ", ".join(f"{n} {x:+.1f}" for n, x in mine.get("z", {}).items()), flush=True)
+    print("   z of static:         " + ", ".join(f"{n} {x:+.1f}" for n, x in static.get("z", {}).items()), flush=True)
+    stateful = [r for r in scored if r["rule"] != "static"]
+    others = [r for r in stateful if r["rule"] != plant_rule]
+    print("   by fingerprint, z: plant rule / static / mean of the other rules with state (a fingerprint that sees the plant's state keeps the plant near 0 and the others away)", flush=True)
+    for name in fp.NAMES:
+        print(f"      {name:<26} {mine.get('z', {}).get(name, math.nan):+6.1f} {static.get('z', {}).get(name, math.nan):+6.1f} {statistics.fmean(r['z'][name] for r in others):+6.1f}", flush=True)
+    if plant_rule == "static":
+        print(f"   stateless plant: the closest rule with state {stateful[0]['rule']} at {stateful[0]['distance']:.2f} against static {static.get('distance', math.nan):.2f} (static must be closer)", flush=True)
+    return {"records": records, "rank": rank, "of": len(scored)}
+
+
+def fingerprint_plant_candidate(job: tuple[int, str, str]) -> dict:
+    k, prog_code, rule_name = job
+    record = fingerprint_one(sito.parse_program(prog_code), SHARED["rules"][rule_name], SHARED["fp_candidate"], SHARED["fp_plant_reference"], random.Random(5000 + k), ("none",))
+    return record.get("variants", {}).get("none", {}) | {"rule": rule_name, "out": record.get("out")}
+
+
 def run_control(args: argparse.Namespace) -> None:
     """The planted stateful cipher: found on unseen text among programs and rules, then held against the manuscript."""
     plant_program, plant_rule = args.plant_program, args.plant_rule
@@ -553,6 +722,36 @@ def describe(record: dict) -> str:
     return head + " | " + "  ".join(f"{name} {v['inside']}/{v.get('null_inside', '?')}" if "inside" in v else f"{name} failed" for name, v in record["variants"].items()) + (f" | {record['seconds']} s" if "seconds" in record else "")
 
 
+def describe_fingerprints(record: dict) -> str:
+    head = f"{record['config']:<58}"
+    if record.get("out"):
+        return head + f" out ({record['out']}: endings x{record['endings_ratio']:.2f}, frames x{record['frames_ratio']:.2f}, cover {record['cover']:.0%})"
+    return head + " | " + "  ".join(f"{name} {v['distance']:.2f}/{v.get('null_distance', math.nan):.2f}" for name, v in record["variants"].items()) + f" | {record['seconds']} s"
+
+
+def print_fingerprint_report(records: list[dict]) -> None:
+    """
+    Per rewrite and kind of rule: the closest configuration, the mean gain over the null and the mean gain over the
+    same program, unit and rewrite under static (when the merged shards hold it).
+    """
+    rows = [(r, name, v) for r in records if "variants" in r for name, v in r["variants"].items()]
+    static = {(r["program"], r["unit"], name): v["distance"] for r, name, v in rows if r["rule"] == "static"}
+    print(f"\nconfigurations {len(records)}, put out by the gate {sum(1 for r in records if r.get('out'))}, scored {len({r['config'] for r, _, _ in rows})}")
+    print(f"{'kind of rule / rewrite':<34} {'n':>6} {'closest':>8} {'mean gain':>10} {'mean vs static':>15}  closest configuration")
+    for rewrite in REWRITES:
+        for kind in dict.fromkeys(RULE_KINDS.values()):
+            picked = [(r, v) for r, name, v in rows if name == rewrite and RULE_KINDS[r["rule"]] == kind]
+            if not picked:
+                continue
+
+            best = min(picked, key=lambda x: x[1]["distance"])
+            gains = [v["gain"] for _, v in picked if "gain" in v]
+            versus = [static[r["program"], r["unit"], rewrite] - v["distance"] for r, v in picked if (r["program"], r["unit"], rewrite) in static]
+            mean_gain = f"{statistics.fmean(gains):+.2f}" if gains else "-"
+            mean_versus = f"{statistics.fmean(versus):+.2f}" if versus and kind != "static" else "-"
+            print(f"{kind + ' / ' + rewrite:<34} {len(picked):>6} {best[1]['distance']:>8.2f} {mean_gain:>10} {mean_versus:>15}  {best[0]['config']}")
+
+
 def print_report(records: list[dict]) -> None:
     """Family -> measures in range (max), gain over the null (max, mean, how many MARGIN or more), the best configuration."""
     rows = [(r, name, v) for r in records if "variants" in r for name, v in r["variants"].items() if v.get("gain") is not None]
@@ -627,6 +826,14 @@ def write_sample() -> None:
 
 
 def write_jobs(args: argparse.Namespace) -> None:
+    if args.measure == "fingerprints":
+        shards = args.shards if args.shards != SHARDS else FP_SHARDS
+        head = f"sito_stateful: --measure fingerprints{' --fixed-start' if args.fixed_start else ''} --lang {args.lang}"
+        lines = [f"{head} --control --plant-rule {FP_PLANT_RULE}"] + [f"{head} --shard {k} --shards {shards}" for k in range(shards)]
+        FP_JOBS.write_text(f"# sito_stateful.py --measure fingerprints ({FP_VERSION}): the control first, then the shards (programs x rules, unit word, all rewrites and nulls inside)\n" + "\n".join(lines) + "\n")
+        print(f"{len(lines)} job lines into {FP_JOBS}")
+        return
+
     lines = [f"sito_stateful: --control --lang {args.lang}"] + [f"sito_stateful: --shard {k} --shards {args.shards} --lang {args.lang}" for k in range(args.shards)]
     JOBS.write_text("# sito_stateful.py: the control and the shards (programs x rules x units, all rewrites and nulls inside)\n" + "\n".join(lines) + "\n")
     print(f"{len(lines)} job lines into {JOBS}")
@@ -638,6 +845,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--shard", type=int, default=0)
     p.add_argument("--shards", type=int, default=SHARDS)
     p.add_argument("--workers", type=int, default=1)
+    p.add_argument("--measure", choices=("sieve", "fingerprints"), default="sieve", help="score by the 36 measures (sieve) or by the fingerprints of the mechanism")
+    p.add_argument("--fixed-start", action="store_true", help="fingerprints: every line starts at turn 0 (the start line of the wheel), not at its paragraph's offset plus a click per line")
     p.add_argument("--control", action="store_true", help="the planted stateful cipher: found among programs and rules, then against the manuscript")
     p.add_argument("--plant-program", default=PLANT_PROGRAM)
     p.add_argument("--plant-rule", default=PLANT_RULE)

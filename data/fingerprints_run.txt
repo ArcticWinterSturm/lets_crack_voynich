@@ -1,0 +1,115 @@
+fingerprints of the manuscript (B, careful, pages in 8 groups by stride): mean, spread over the groups
+   seam bits                  +0.3471  sd 0.0199
+   q after -y                 +0.2614  sd 0.0226
+   tall after -y -n vs -l     +0.1562  sd 0.0288
+   seam across line end       +0.0079  sd 0.0260
+   A drift                    +0.0567  sd 0.0289
+   t drift                    +0.0706  sd 0.0537
+   t drift inside a class     +0.0768  sd 0.0472
+   t by run of a class        +0.0328  sd 0.0568
+   colour by paragraph: A     +0.1949  sd 0.0419
+   colour by paragraph: e     +0.1808  sd 0.0683
+reference: odd pages of B, 3007 words counted, 36 measures ranged; even pages against it 35/36 in range
+wheel rewrite seam_next: o->r, s->d, -->o, d->y
+wheel rewrite end_fwd: s->y, o->d, l->m, p->o, a->r, v->r, d->l, y->p
+wheel rewrite end_rev: r->s, d->o, m->l, o->p, y->s, l->d, k->o, p->y
+programs 201, rules 145, units word, syllable, chunk, rewrites none, seam_next, end_fwd, end_rev, free; set up in 14 s
+
+control: the planted cipher k2 below whole under word+2 (unit word, key by use, every line from turn 0) in 8 windows is the reference; a window it has not seen under 43 rules of k2 below whole, each against its null
+fingerprints of the plant k2 below whole | word+2: mean, spread over the groups
+   seam bits                  +0.0777  sd 0.0057
+   q after -y                 +0.0000  sd 0.0000
+   tall after -y -n vs -l     -0.0003  sd 0.0212
+   seam across line end       +0.0058  sd 0.0138
+   A drift                    +0.2403  sd 0.0153
+   t drift                    +0.1685  sd 0.0382
+   t drift inside a class     +nan  sd nan
+   t by run of a class        -0.0466  sd 0.0385
+   colour by paragraph: A     +0.0210  sd 0.0549
+   colour by paragraph: e     +0.0317  sd 0.0204
+   word+2         distance   3.38  null   4.98  gain  +1.61
+   word+58        distance   3.94  null   6.80  gain  +2.86
+   word+16        distance   4.73  null   4.23  gain  -0.51
+   word+38        distance   4.95  null   6.19  gain  +1.25
+   word+39        distance   5.08  null   6.98  gain  +1.90
+   word+41        distance   5.38  null   5.87  gain  +0.48
+   word+56        distance   5.43  null   5.11  gain  -0.31
+   word+29        distance   5.55  null   6.12  gain  +0.57
+   put out by the gate: 0 rules
+   plant rule word+2: distance 3.38, null 4.98 (gain +1.61), static 6.41; rank 1 of 43, lead +0.57 over word+58
+   z of the plant rule: seam bits +2.3, q after -y +0.0, tall after -y -n vs -l +0.8, seam across line end +0.7, A drift +1.5, t drift +1.5, t drift inside a class +10.0, t by run of a class -1.4, colour by paragraph: A +0.7, colour by paragraph: e +0.7
+   z of static:         seam bits -6.6, q after -y +0.0, tall after -y -n vs -l +1.7, seam across line end +4.3, A drift -14.9, t drift -4.0, t drift inside a class +10.0, t by run of a class -1.9, colour by paragraph: A +0.4, colour by paragraph: e -2.0
+   by fingerprint, z: plant rule / static / mean of the other rules with state (a fingerprint that sees the plant's state keeps the plant near 0 and the others away)
+      seam bits                    +2.3   -6.6   -2.5
+      q after -y                   +0.0   +0.0   +0.0
+      tall after -y -n vs -l       +0.8   +1.7   +0.3
+      seam across line end         +0.7   +4.3   -0.6
+      A drift                      +1.5  -14.9  -13.1
+      t drift                      +1.5   -4.0   -3.6
+      t drift inside a class      +10.0  +10.0  +10.0
+      t by run of a class          -1.4   -1.9   -1.0
+      colour by paragraph: A       +0.7   +0.4   -0.6
+      colour by paragraph: e       +0.7   -2.0   -0.7
+
+control: the planted cipher k2 below whole under static (unit word, key by use, every line from turn 0) in 8 windows is the reference; a window it has not seen under 42 rules of k2 below whole, each against its null
+fingerprints of the plant k2 below whole | static: mean, spread over the groups
+   seam bits                  +0.0070  sd 0.0020
+   q after -y                 +0.0000  sd 0.0000
+   tall after -y -n vs -l     +0.0441  sd 0.0397
+   seam across line end       +0.0082  sd 0.0144
+   A drift                    -0.0176  sd 0.0205
+   t drift                    -0.0228  sd 0.0284
+   t drift inside a class     +nan  sd nan
+   t by run of a class        -0.1269  sd 0.0521
+   colour by paragraph: A     +0.0508  sd 0.0591
+   colour by paragraph: e     +0.0091  sd 0.0365
+   char+45        distance   3.26  null   5.20  gain  +1.94
+   letter+        distance   3.30  null   3.62  gain  +0.32
+   char+29        distance   3.30  null   4.27  gain  +0.97
+   char+46        distance   3.33  null   4.16  gain  +0.82
+   char+14        distance   3.36  null   4.36  gain  +1.00
+   static         distance   3.46  null   3.73  gain  +0.28
+   char+41        distance   3.63  null   4.11  gain  +0.48
+   char+19        distance   3.76  null   3.34  gain  -0.42
+   put out by the gate: 0 rules
+   plant rule static: distance 3.46, null 3.73 (gain +0.28), static 3.46; rank 6 of 42, lead -0.20 over char+45
+   z of the plant rule: seam bits -2.5, q after -y +0.0, tall after -y -n vs -l -3.0, seam across line end -1.1, A drift +1.2, t drift +0.5, t drift inside a class +10.0, t by run of a class +0.4, colour by paragraph: A -1.2, colour by paragraph: e -0.4
+   z of static:         seam bits -2.5, q after -y +0.0, tall after -y -n vs -l -3.0, seam across line end -1.1, A drift +1.2, t drift +0.5, t drift inside a class +10.0, t by run of a class +0.4, colour by paragraph: A -1.2, colour by paragraph: e -0.4
+   by fingerprint, z: plant rule / static / mean of the other rules with state (a fingerprint that sees the plant's state keeps the plant near 0 and the others away)
+      seam bits                    -2.5   -2.5  +21.4
+      q after -y                   +0.0   +0.0   +0.0
+      tall after -y -n vs -l       -3.0   -3.0   -1.1
+      seam across line end         -1.1   -1.1   -0.2
+      A drift                      +1.2   +1.2   +1.1
+      t drift                      +0.5   +0.5   +1.4
+      t drift inside a class      +10.0  +10.0  +10.0
+      t by run of a class          +0.4   +0.4   +0.6
+      colour by paragraph: A       -1.2   -1.2   -0.9
+      colour by paragraph: e       -0.4   -0.4   +0.2
+   stateless plant: the closest rule with state char+45 at 3.26 against static 3.46 (static must be closer)
+
+== sample shard against the manuscript (local, not the pool run): --measure fingerprints --fixed-start --shard 0 --shards 3000
+shard 0/3000: 10 of 29145 configurations, 10 to do
+   k4 twin below whole + twin quarter proj_below | static | word out (degenerate: endings x0.19, frames x0.07, cover 97%)
+   k4 next opposite half1 + prev prev sign | word+33 | word   out (degenerate: endings x0.25, frames x0.13, cover 100%)
+   k2 twin quarter half1 + twin facing half1 | char+55 | word out (degenerate: endings x0.12, frames x0.09, cover 100%)
+   k3 quarter quarter whole + facing below sign | char+10 | word out (degenerate: endings x0.25, frames x0.13, cover 100%)
+   k3 above below half1 + quarter opposite half2 | word+43 | word | none 7.51/nan  seam_next 17.90/nan  end_fwd 7.66/nan  end_rev 7.57/nan  free 5.27/nan | 1.04 s
+   k2 below proj_above + quarter above whole | char+65 | word | none 6.83/6.89  seam_next 10.10/11.53  end_fwd 7.01/7.22  end_rev 7.21/6.84  free 4.83/5.93 | 2.62 s
+   k3 · proj_above + above quarter proj_below | char+20 | word | none 6.53/6.64  seam_next 6.19/7.04  end_fwd 7.11/7.17  end_rev 6.86/6.97  free 6.85/6.77 | 2.46 s
+   k2 above opposite half2 + twin next proj_below | word+53 | word out (degenerate: endings x0.06, frames x0.04, cover 100%)
+   k2 next next proj_above + twin opposite proj_above | word+8 | word | none 8.06/nan  seam_next 16.66/nan  end_fwd 8.03/nan  end_rev 8.08/nan  free 7.79/nan | 1.07 s
+   k2 above opposite whole + quarter opposite proj_above | char+30 | word out (degenerate: endings x0.31, frames x0.19, cover 100%)
+
+configurations 10, put out by the gate 6, scored 4
+kind of rule / rewrite                  n  closest  mean gain  mean vs static  closest configuration
+char / none                             2     6.53      +0.09               -  k3 · proj_above + above quarter proj_below | char+20 | word
+word / none                             2     7.51          -               -  k3 above below half1 + quarter opposite half2 | word+43 | word
+char / seam_next                        2     6.19      +1.14               -  k3 · proj_above + above quarter proj_below | char+20 | word
+word / seam_next                        2    16.66          -               -  k2 next next proj_above + twin opposite proj_above | word+8 | word
+char / end_fwd                          2     7.01      +0.14               -  k2 below proj_above + quarter above whole | char+65 | word
+word / end_fwd                          2     7.66          -               -  k3 above below half1 + quarter opposite half2 | word+43 | word
+char / end_rev                          2     6.86      -0.13               -  k3 · proj_above + above quarter proj_below | char+20 | word
+word / end_rev                          2     7.57          -               -  k3 above below half1 + quarter opposite half2 | word+43 | word
+char / free                             2     4.83      +0.51               -  k2 below proj_above + quarter above whole | char+65 | word
+word / free                             2     5.27          -               -  k3 above below half1 + quarter opposite half2 | word+43 | word

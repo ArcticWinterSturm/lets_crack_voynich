@@ -891,7 +891,8 @@ def job_name(job: list[str]) -> str:
         second = f"_t{values.get('--second-turn', '0')}" if values.get("--cuts", "23") != "23" else ""
         return f"f66r_k{values.get('--ring', '2')}_c{values.get('--cuts', '23').replace('+', '-')}{second}_{values.get('--shard', '0')}of{values.get('--shards', '1')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
     if job and job[0] == "sito_stateful:":
-        return "sitostav_" + ("control" if "--control" in job else f"{values.get('--shard', '0')}of{values.get('--shards', '600')}") + f"_{values.get('--lang', 'ofr')}"
+        version = ("fp1_" + ("fs_" if "--fixed-start" in job else "")) if values.get("--measure") == "fingerprints" else ""
+        return "sitostav_" + version + ("control" if "--control" in job else f"{values.get('--shard', '0')}of{values.get('--shards', '600')}") + f"_{values.get('--lang', 'ofr')}"
     if job and job[0] == "hruba:":
         return f"hruba_{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
     if job and job[0] == "jadro:":
