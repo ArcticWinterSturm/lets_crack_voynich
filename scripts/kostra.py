@@ -754,6 +754,12 @@ def plain_language(lang: str = PLAIN_LANG) -> Language:
     return Language(lang, "medieval")
 
 
+@lru_cache(maxsize=4)
+def plain_alphabet(lang: str = PLAIN_LANG) -> str:
+    """Every letter of the held-out text the plain windows are cut from: the most a key ever has to place."""
+    return "".join(sorted(set("".join(plain_language(lang).held_out))))
+
+
 def shuffled_device(sk: Skeleton, seed: int) -> Device:
     """The null device: every ring's texts shuffled among its arcs (lamac_sito.shuffled_wheel)."""
     return Device(sk, sito.shuffled_wheel(wheel(), random.Random(seed)))

@@ -70,3 +70,55 @@ def test_the_skeleton_goes_through_queue_arguments_and_back():
     p = argparse.ArgumentParser()
     kostra.add_arguments(p)
     assert kostra.from_args(p.parse_args(sk.args())) == sk
+
+
+def test_a_device_with_fewer_items_than_letters_is_impossible_not_an_error():
+    import kostra_fingerprints as p1
+
+    sk = kostra.Skeleton(4, "23", "copy", 3, "first2", "vword", 0)
+    device = kostra.Device(sk)
+    assert len(device.always) < len(kostra.plain_alphabet())
+    assert p1.n_steps(sk, 0) == 0
+    assert "usable items" in p1.impossible_why(device)
+
+
+def test_the_status_line_is_read_by_the_overview(monkeypatch, tmp_path):
+    import argparse
+    import time
+
+    import lamac
+    import lamac_prehled
+    import kostra_fingerprints as p1
+
+    seen = {}
+    monkeypatch.setattr(lamac, "put_status", lambda name, text, status_dir, force=False: seen.update(text=text))
+    args = argparse.Namespace(checkpoint=tmp_path / "kostra_p1_x.json", status_dir=tmp_path)
+    for done, what in ((0, "steps (controls of branch 1/6 vword_e1)"), (12, "steps (branch 2/6 vword_e1 k 11)")):
+        p1.status(args, "kostra_p1", done, 204, what, time.time() - 60, done)
+        m = lamac_prehled.PROGRESS.search(seen["text"])
+        assert m and m.group(2) == str(done) and m.group(4) == what
+
+
+def test_the_inscription_has_three_hundred_readings_and_finds_its_plants():
+    import kostra_inscription as p4
+
+    assert len(p4.readings()) == 300
+    found = [p4.control(kostra.Skeleton(2, "23", "copy", 4, "whole"), turn, variant) for turn in kostra.TURNS for variant in kostra.seam_variants()[:3]]
+    assert all(c["found"] for c in found), found
+
+
+def test_distinct_items_needs_a_matching():
+    import kostra_inscription as p4
+
+    assert p4.distinct_items({"a": frozenset({1, 2}), "b": frozenset({1})})
+    assert not p4.distinct_items({"a": frozenset({1}), "b": frozenset({1})})
+
+
+def test_the_row_alphabets_are_seventeen_letters_in_order():
+    import kostra_alphabet as p3
+
+    variants = p3.alphabets()
+    assert variants[0] == "abcdefgilmnoprstv"
+    assert all(len(a) == 17 and list(a) == sorted(a) for a in variants)
+    assert len(set(variants)) == len(variants)
+    assert p3.fold_word("quiz", p3.BASE) == "cvis"

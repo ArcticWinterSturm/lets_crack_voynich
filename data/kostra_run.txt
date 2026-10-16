@@ -1,0 +1,111 @@
+seam pairs (last mark, start of the word after; row '-' left out): [('r', 'o'), ('d', 's'), ('m', 's'), ('sh', 'o'), ('y', 'd'), ('r', 'o'), ('r', 'o'), ('d', 'o'), ('x', 'd'), ('\ue0ac', 'd')]
+   fwd {'r': 'o', 'm': 's', 'sh': 'o', 'y': 'd', 'x': 'd', '\ue0ac': 'd'} (no majority: ['d']); rev {'o': 'r'} (no majority: ['d', 's'])
+
+== devices: settings, items, items writing at some / every setting, stateful
+   k2c23copy3whole            N 68  items 68  writing 68  always  0  stateful  longest 7
+   k2c23copy3first1           N 68  items 68  writing 68  always  0  stateful  longest 2
+   k2c23copy3first2           N 68  items 68  writing 68  always  0  stateful  longest 3
+   k2c23copy3first3           N 68  items 68  writing 68  always  0  stateful  longest 4
+   k2c23copy3last1            N 68  items 68  writing 68  always  0  stateful  longest 1
+   k2c23copy3last2            N 68  items 68  writing 68  always  0  stateful  longest 2
+   k2c23copy3last3            N 68  items 68  writing 68  always  0  stateful  longest 4
+   k2c23copy3half1            N 68  items 68  writing 68  always  0  stateful  longest 4
+   k2c23copy3half2            N 68  items 68  writing 68  always  0  stateful  longest 4
+   k2c23copy3sign             N 68  items 68  writing 68  always  0  stateful  longest 1
+   k2c23copy3proj_above       N 68  items 68  writing 68  always  0  stateful  longest 5
+   k2c23copy3proj_below       N 68  items 68  writing 68  always  0  stateful  longest 4
+   k2c23copy4whole            N 68  items 68  writing 68  always  0  stateful  longest 7
+   k2c23copy4first1           N 68  items 68  writing 68  always  0  stateful  longest 1
+   k2c23copy4first2           N 68  items 68  writing 68  always  0  stateful  longest 2
+   k2c23copy4first3           N 68  items 68  writing 68  always  0  stateful  longest 3
+   k2c23copy4last1            N 68  items 68  writing 68  always  0  stateful  longest 1
+   k2c23copy4last2            N 68  items 68  writing 68  always  0  stateful  longest 2
+   k2c23copy4last3            N 68  items 68  writing 68  always  0  stateful  longest 3
+   k2c23copy4half1            N 68  items 68  writing 68  always  0  stateful  longest 3
+   k2c23copy4half2            N 68  items 68  writing 68  always  0  stateful  longest 4
+   k2c23copy4sign             N 68  items 68  writing 68  always  0  stateful  longest 1
+   k2c23copy4proj_above       N 68  items 68  writing 68  always  0  stateful  longest 6
+   k2c23copy4proj_below       N 68  items 68  writing  0  always  0  no state  longest 1
+   k2c23signs2sign            N 68  items 68  writing 68  always 68  no state  longest 2
+   k2c23signs4sign            N 68  items 68  writing 68  always  0  stateful  longest 1
+   k2c34copy3whole            N 68  items 68  writing 46  always 46  no state  longest 7
+   k2c34copy3first1           N 68  items 68  writing 39  always 39  no state  longest 2
+   k2c34copy3first2           N 68  items 68  writing 37  always 37  no state  longest 3
+   k2c34copy3first3           N 68  items 68  writing 33  always 33  no state  longest 4
+   k2c34copy3last1            N 68  items 68  writing 39  always 39  no state  longest 1
+   k2c34copy3last2            N 68  items 68  writing 37  always 37  no state  longest 2
+   k2c34copy3last3            N 68  items 68  writing 33  always 33  no state  longest 4
+   k2c34copy3half1            N 68  items 68  writing 39  always 39  no state  longest 4
+   k2c34copy3half2            N 68  items 68  writing 39  always 39  no state  longest 4
+   k2c34copy3sign             N 68  items 68  writing  7  always  7  no state  longest 1
+   k2c34copy3proj_above       N 68  items 68  writing 46  always 46  no state  longest 3
+   k2c34copy3proj_below       N 68  items 68  writing 46  always 21  stateful  longest 6
+   k2c34copy4whole            N 68  items 68  writing 68  always  0  stateful  longest 7
+   k2c34copy4first1           N 68  items 68  writing 68  always  0  stateful  longest 1
+   k2c34copy4first2           N 68  items 68  writing 68  always  0  stateful  longest 2
+   k2c34copy4first3           N 68  items 68  writing 68  always  0  stateful  longest 3
+   k2c34copy4last1            N 68  items 68  writing 68  always  0  stateful  longest 1
+   k2c34copy4last2            N 68  items 68  writing 68  always  0  stateful  longest 2
+   k2c34copy4last3            N 68  items 68  writing 68  always  0  stateful  longest 3
+   k2c34copy4half1            N 68  items 68  writing 68  always  0  stateful  longest 3
+   k2c34copy4half2            N 68  items 68  writing 68  always  0  stateful  longest 4
+   k2c34copy4sign             N 68  items 68  writing 68  always  0  stateful  longest 1
+   k2c34copy4proj_above       N 68  items 68  writing 68  always  0  stateful  longest 9
+   k2c34copy4proj_below       N 68  items 68  writing  0  always  0  no state  longest 1
+   k2c34signs2sign            N 68  items 68  writing 68  always 68  no state  longest 2
+   k2c34signs4sign            N 68  items 68  writing 68  always  0  stateful  longest 1
+   k4c23copy3whole            N 59  items 35  writing 23  always 23  no state  longest 7
+   k4c23copy3first1           N 59  items 35  writing 20  always 20  no state  longest 2
+   k4c23copy3first2           N 59  items 35  writing 19  always 19  no state  longest 3
+   k4c23copy3first3           N 59  items 35  writing 18  always 18  no state  longest 4
+   k4c23copy3last1            N 59  items 35  writing 20  always 20  no state  longest 1
+   k4c23copy3last2            N 59  items 35  writing 19  always 19  no state  longest 2
+   k4c23copy3last3            N 59  items 35  writing 18  always 18  no state  longest 4
+   k4c23copy3half1            N 59  items 35  writing 20  always 20  no state  longest 4
+   k4c23copy3half2            N 59  items 35  writing 20  always 20  no state  longest 4
+   k4c23copy3sign             N 59  items 35  writing  3  always  3  no state  longest 1
+   k4c23copy3proj_above       N 59  items 35  writing 23  always 20  stateful  longest 5
+   k4c23copy3proj_below       N 59  items 35  writing 23  always 23  no state  longest 4
+   k4c23copy4whole            N 59  items 35  writing 35  always 35  no state  longest 7
+   k4c23copy4first1           N 59  items 35  writing  7  always  7  no state  longest 1
+   k4c23copy4first2           N 59  items 35  writing  6  always  6  no state  longest 2
+   k4c23copy4first3           N 59  items 35  writing  4  always  4  no state  longest 3
+   k4c23copy4last1            N 59  items 35  writing  7  always  7  no state  longest 1
+   k4c23copy4last2            N 59  items 35  writing  6  always  6  no state  longest 2
+   k4c23copy4last3            N 59  items 35  writing  4  always  4  no state  longest 3
+   k4c23copy4half1            N 59  items 35  writing  7  always  7  no state  longest 3
+   k4c23copy4half2            N 59  items 35  writing  7  always  7  no state  longest 4
+   k4c23copy4sign             N 59  items 35  writing 28  always 28  no state  longest 1
+   k4c23copy4proj_above       N 59  items 35  writing 29  always 29  no state  longest 6
+   k4c23copy4proj_below       N 59  items 35  writing  0  always  0  no state  longest 1
+   k4c23signs2sign            N 59  items 35  writing 35  always  0  stateful  longest 2
+   k4c23signs4sign            N 59  items 35  writing 28  always 28  no state  longest 1
+   k4c34copy3whole            N 59  items 35  writing 35  always  0  stateful  longest 7
+   k4c34copy3first1           N 59  items 35  writing 35  always  0  stateful  longest 2
+   k4c34copy3first2           N 59  items 35  writing 35  always  0  stateful  longest 3
+   k4c34copy3first3           N 59  items 35  writing 35  always  0  stateful  longest 4
+   k4c34copy3last1            N 59  items 35  writing 35  always  0  stateful  longest 1
+   k4c34copy3last2            N 59  items 35  writing 35  always  0  stateful  longest 2
+   k4c34copy3last3            N 59  items 35  writing 35  always  0  stateful  longest 4
+   k4c34copy3half1            N 59  items 35  writing 35  always  0  stateful  longest 4
+   k4c34copy3half2            N 59  items 35  writing 35  always  0  stateful  longest 4
+   k4c34copy3sign             N 59  items 35  writing 35  always  0  stateful  longest 1
+   k4c34copy3proj_above       N 59  items 35  writing 35  always  0  stateful  longest 3
+   k4c34copy3proj_below       N 59  items 35  writing 35  always  0  stateful  longest 6
+   k4c34copy4whole            N 59  items 35  writing 35  always 35  no state  longest 7
+   k4c34copy4first1           N 59  items 35  writing  7  always  7  no state  longest 1
+   k4c34copy4first2           N 59  items 35  writing  6  always  6  no state  longest 2
+   k4c34copy4first3           N 59  items 35  writing  4  always  4  no state  longest 3
+   k4c34copy4last1            N 59  items 35  writing  7  always  7  no state  longest 1
+   k4c34copy4last2            N 59  items 35  writing  6  always  6  no state  longest 2
+   k4c34copy4last3            N 59  items 35  writing  4  always  4  no state  longest 3
+   k4c34copy4half1            N 59  items 35  writing  7  always  7  no state  longest 3
+   k4c34copy4half2            N 59  items 35  writing  7  always  7  no state  longest 4
+   k4c34copy4sign             N 59  items 35  writing 28  always 28  no state  longest 1
+   k4c34copy4proj_above       N 59  items 35  writing 35  always  7  stateful  longest 9
+   k4c34copy4proj_below       N 59  items 35  writing  0  always  0  no state  longest 1
+   k4c34signs2sign            N 59  items 35  writing 35  always  0  stateful  longest 2
+   k4c34signs4sign            N 59  items 35  writing 28  always 28  no state  longest 1
+
+== control of every 100th branch (a plain text enciphered by the branch, unwound at its true settings): coverage must be 1
+passed 113, failed 0, impossible (empty no, no item writes at every setting) 293
