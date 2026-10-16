@@ -94,6 +94,8 @@ python scripts/lamac_api.py results          (finished jobs waiting to be collec
 python scripts/lamac_api.py collect-results  (run from data/: their checkpoints into checkpoints/, then acked)
 python scripts/lamac_api.py result-done <receipt>
 python scripts/lamac_api.py priority [topics ...] [--slow prefixes ...] [--skip prefixes ...]
+python scripts/lamac_api.py purge hruba_ 're:^sito_\\d+of600_ofr_c23-' [--topic skipped] [--yes]
+                                       (deletes waiting jobs by name prefix or regex; without --yes a dry run)
 python scripts/lamac_api.py command t14 restart        (also: pause, resume, drain, stop <job>, deploy <version>, nice <n>, slots <n>)
 python scripts/lamac_api.py command all pause
 python scripts/lamac_api.py commands                   (pending orders and the last answers)
@@ -107,6 +109,7 @@ from __future__ import annotations
 
 import io
 import os
+import re
 import sys
 import gzip
 import json
@@ -152,6 +155,8 @@ LOG_TTL = 86400
 DEPLOY_WAIT = 180
 SCRIPTS_DIR = Path(__file__).resolve().parent
 PEEK_LIMIT = 5000
+PURGE_PEEK_LIMIT = 100_000
+PURGE_EXAMPLES = 5
 ORPHAN_GRACE = 300
 TRACE = bool(os.environ.get("VOYNICH_API_TRACE"))
 METRIC_EVERY = 600
@@ -214,6 +219,8 @@ def main() -> None:
         print("topic order: " + ", ".join(pr["topics"]))
         print("slow (only when nothing else waits): " + (", ".join(pr["pomalu"]) or "none"))
         print("skipped (never taken): " + (", ".join(pr["skip"]) or "none"))
+    elif args.command == "purge":
+        show_purge(api, args.patterns, args.topic, delete=args.yes and not args.dry_run)
     elif args.command == "command":
         hosts = known_hosts(api) if args.host == "all" else (args.host,)
         for host in hosts:
@@ -408,6 +415,111 @@ def release_skipped(api: Api, skip: list[str]) -> tuple[int, int]:
         api.requeue_as(receipt, line, topic_of(line))
         released += 1
     return released, parked
+
+
+def show_purge(api: Api, patterns: list[str], topics: list[str] | None, delete: bool) -> None:
+    """
+    The waiting jobs the patterns name, counted by family with a few names; with `delete` they leave the queue,
+    and either way the skip list without the prefixes only they needed is printed as a command (not set).
+    """
+    matches = name_matcher(patterns)
+    found, kept = scan_waiting(api, matches, topics)
+    names = sorted(name for _, name in found)
+    print(f"{len(found)} waiting jobs match" + ("" if delete else " (dry run, nothing deleted; --yes deletes)") + f", {len(kept)} other waiting jobs seen")
+    by_family: dict[str, list[str]] = {}
+    for topic, name in found:
+        by_family.setdefault(f"{job_family(name)} (topic {topic})", []).append(name)
+    for family, members in sorted(by_family.items(), key=lambda item: (-len(item[1]), item[0])):
+        print(f"   {len(members):6}  {family}")
+    if names:
+        print("e.g. " + ", ".join(names[:: max(1, len(names) // PURGE_EXAMPLES)][:PURGE_EXAMPLES]))
+    if not found:
+        return
+
+    if delete:
+        deleted, returned = purge_waiting(api, matches, sorted({topic for topic, _ in found}), topics)
+        print(f"deleted {len(deleted)}, put back {returned}")
+        names = deleted
+    skip = api.priority()["skip"]
+    rest = skip_without(skip, names, kept)
+    if rest == skip:
+        print("skip list unchanged: no skip prefix served only the purged jobs")
+        return
+    print(f"skip list without the {len(skip) - len(rest)} prefixes only the purged jobs needed (not set, run it yourself):")
+    print("scripts/lamac_api.py priority --skip" + ("" if not rest else " " + shlex.join(rest)))
+
+
+def name_matcher(patterns: list[str]) -> Callable[[str], bool]:
+    """A job name matches a pattern that is its prefix, or a `re:` pattern whose regex matches from its start."""
+    prefixes = tuple(p for p in patterns if not p.startswith("re:"))
+    regexes = [re.compile(p[3:]) for p in patterns if p.startswith("re:")]
+    return lambda name: name.startswith(prefixes) or any(r.match(name) for r in regexes)
+
+
+def scan_waiting(api: Api, matches: Callable[[str], bool], topics: list[str] | None) -> tuple[list[tuple[str, str]], list[str]]:
+    """
+    Every visible job message of the topics, read with peek (nothing is taken, so nothing goes invisible).
+    Without `topics`: every topic of the queue, and a message counts only under `skipped` or under its own
+    topic (topic_of its line), so a job forced into e.g. `test` is left alone.
+
+    Returns:
+        ([(topic, job name)] of the matching messages, [job name] of the others).
+    """
+    found, kept = [], []
+    for topic in topics or sorted(api.stats().get("topics", {})):
+        messages = api.peek(PURGE_PEEK_LIMIT, topic)
+        if len(messages) >= PURGE_PEEK_LIMIT:
+            raise ValueError(f"topic {topic} has {PURGE_PEEK_LIMIT}+ waiting messages, more than one peek reads")
+        for msg in messages:
+            line = (msg["content_str"] or "").strip()
+            name = name_of(line)
+            if matches(name) and is_purgeable(msg["topic"], line, topics):
+                found.append((msg["topic"], name))
+            else:
+                kept.append(name)
+    return found, kept
+
+
+def purge_waiting(api: Api, matches: Callable[[str], bool], take: list[str], topics: list[str] | None) -> tuple[list[str], int]:
+    """
+    Takes every visible message of each topic in `take`, puts the ones that do not match back at once, then acks the
+    matching ones. Only visible messages are taken, so a job in flight (someone else's receipt) is never
+    touched; neither are the results and the DLQ, which are other queues.
+
+    Returns:
+        (names of the deleted jobs, number of messages put back).
+    """
+    deleted, returned = [], 0
+    for topic in take:
+        taken = api.take_all(topic)
+        doomed = [(receipt, name_of(line)) for receipt, line in taken if matches(name_of(line)) and is_purgeable(topic, line, topics)]
+        doomed_receipts = {receipt for receipt, _ in doomed}
+        back = [receipt for receipt, _ in taken if receipt not in doomed_receipts]
+        returned += sum(run_concurrently(api, lambda client, receipt: client.put_back(receipt), back))
+        acked = run_concurrently(api, lambda client, receipt: client.ack(receipt), [receipt for receipt, _ in doomed])
+        deleted.extend(name for (_, name), ok in zip(doomed, acked) if ok)
+    return deleted, returned
+
+
+def is_purgeable(topic: str, line: str, topics: list[str] | None) -> bool:
+    """Topics given by hand take any message; by default only `skipped` and the job's own topic do."""
+    return topics is not None or topic in (SKIPPED_TOPIC, topic_of(line))
+
+
+def name_of(line: str) -> str:
+    from lamac_queue import job_name
+
+    return job_name(shlex.split(line)) if line else ""
+
+
+def job_family(name: str) -> str:
+    """The job name with its shard number starred: `sito_12of600_ofr_c23-12_v2` -> `sito_*of600_ofr_c23-12_v2`."""
+    return re.sub(r"\d+of(\d+)", r"*of\1", name)
+
+
+def skip_without(skip: list[str], purged: list[str], kept: list[str]) -> list[str]:
+    """The skip list without the prefixes that matched a purged job and match none of the jobs still waiting."""
+    return [s for s in skip if not any(n.startswith(s) for n in purged) or any(n.startswith(s) for n in kept)]
 
 
 def collect_results(api: Api, folder: Path) -> dict[str, str]:
@@ -1037,10 +1149,10 @@ class Api:
         self.kv_delete_many([f"voynich/{kind}/{job}" for job in jobs for kind in ("checkpoint", "status", "inflight", "heartbeat")])
 
 
-def run_concurrently(api: Api, work: Callable[[Api, str], object], items: list[str]) -> None:
+def run_concurrently(api: Api, work: Callable[[Api, str], object], items: list[str]) -> list[object]:
     """
     work(client, item) for every item on PARALLEL threads, each thread with a clone of the client: one Api keeps
-    one connection and is not thread-safe. The first failure is raised once the others have run.
+    one connection and is not thread-safe. Returns the results in the order of the items.
     """
     local = threading.local()
 
@@ -1050,7 +1162,7 @@ def run_concurrently(api: Api, work: Callable[[Api, str], object], items: list[s
         return work(local.api, item)
 
     with ThreadPoolExecutor(max_workers=PARALLEL) as pool:
-        list(pool.map(run, items))
+        return list(pool.map(run, items))
 
 
 def query(**params: object) -> str:
@@ -1109,6 +1221,11 @@ def parse_args() -> argparse.Namespace:
     pr.add_argument("topics", nargs="*", help="e.g. sito cpu hruba_v2 hruba pomalu")
     pr.add_argument("--slow", nargs="*", default=None, help="family prefixes taken only when nothing else waits (topic `pomalu`), e.g. teorie_; left out = kept, given empty = cleared")
     pr.add_argument("--skip", nargs="*", default=None, help="job name prefixes no runner takes (parked under the topic `skipped`), e.g. hruba_ teorie_o2_v13; left out = kept, given empty = cleared and every parked message goes back")
+    pg = sub.add_parser("purge", help="delete waiting jobs (never ones in flight, never results or the DLQ) by job name; without --yes a dry run")
+    pg.add_argument("patterns", nargs="+", help="job name prefixes, or regexes as `re:<regex>` matched from the start of the name")
+    pg.add_argument("--topic", nargs="+", default=None, help=f"only these topics, any message in them; default every topic, a message counting under `{SKIPPED_TOPIC}` or its own topic")
+    pg.add_argument("--dry-run", action="store_true", help="only count (the default without --yes); wins over --yes")
+    pg.add_argument("--yes", action="store_true", help="really delete")
     sub.add_parser("results", help="finished jobs waiting to be collected and written up")
     sub.add_parser("collect-results", help="run from data/: every finished job's checkpoint from the store into checkpoints/ here, its result message logged into results_log.jsonl and acked only once the copy is on disk (RemoteFox 15 Oct: the jobs send their data through the API, it is collected here)")
     done = sub.add_parser("result-done", help="ack one result message by hand")
