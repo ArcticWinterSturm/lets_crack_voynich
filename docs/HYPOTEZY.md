@@ -28,6 +28,7 @@ Vyškrtnuto proti textu, jak je psán; po rozdělení slitých slov drží, kde 
 - **Záměna písmen 1:1** ✖ (A1, A2): znaky nesou 1,9 bitu; [lamač](EXPERIMENTY.md#lamac-prisne-zameny-proti-463-textum) rozlomil všech 463 textů, Voynich žádný.
 - **Jazyk vlastním písmem slovo za slovo** ✖ (F1, G1, G5, C13, C14): v 503 textech nejméně 0,020 bitu návaznosti, Voynich 0,005; po řezu mezi plnými slovy 0,006, dvojice 1,13 až 1,15krát proti nejméně 1,35krát (A19, C10).
 - **Kódová kniha, záměna celých slov** ✖ pro ruce 1 a 3 (F1, F18): čtveřice slov se nevrací (0 až 1 z tisíce, texty typicky 87).
+- **Kolo bez stavu** ✖ (I122, I124, I127; písmeno = položka, otočení jen na stránku a řádek): z francouzštiny text tvaru rukopisu nevyrobí: síto 743 tisíc programů ne, zasazená šifra proti rukopisu 5/36, nejlepší z 200 programů 8/36 (I122, I124, I127). Stav je nutný; síto se stavem zatím nemá míru, která otáčení vidí (I128).
 - **Slabika = slovo** ✖ (C2, I1, C10): po řezu drží jen pořadí (dvojice 1,13 až 1,15krát, slabiky nejméně 1,57krát), velikost slovníku už ne.
 - **Přeskládání, svisle, šikmo, trasa přes mřížku 4 × 17** ✖ (A2, E8, E15, F26); přeházení slov v řádku je otevřené (F25).
 - **`q` nebo vysoký znak jako skrytá mezera** ✖ (I9, D10, D19).

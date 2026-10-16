@@ -1298,7 +1298,9 @@ Otázka (RemoteFox 14. 10.: „generovat tím šifry a podívat se na statistick
 
 **Výsledek (15. 10., 19:25): ne.** Celý první seznam, 111 859 programů × 3 řezy (řez 2/3; 2/3 + 1/2; 2/3 + 3/4), každý program jednou. S mírami 58 866 / 70 774 / 70 575, zdegenerovaných 52 993 / 41 032 / 41 284, nula neprošla branou u 27 013 / 25 093 / 25 014. Z posouzených je nad nulou 9 499 z 31 853 / 14 511 z 45 681 / 14 026 z 45 561, ale nejlepší zisk je +8 / +9 / +9 měr (10/36 proti 2; 11/36 proti 2; 11/36 proti 2): žádný program nedá text, který by držel rozpětí rukopisu, když zasazená šifra dala 27/36 a rukopis sám 36/36. Slova knihy nejvýš +26,1 / +32,3 / +28,4 b. nad nulou (`k4 next facing whole`; `k3 above next proj_below`; `k4 above opposite half1 + above next half2`): programy opisující celé položky nebo průmět dávají slova knihy, ne její statistiku (měr 4 až 9 z 36). → `data/lamac_sito_summary_run.txt`.
 
-**Meze:** jen první seznam (opis celé položky, půlek, značky, průmětů; bez opisů 1 až 3 znaků a bez slepení „z kruhu 3 nebo 1“, 631 256 tabulek, zatím neměřeno). Nula neprojde branou u čtvrtiny programů, ty jsou bez verdiktu. První verze (14. 10.) nulu branou neprohnala a zdegenerované programy pouštěla; u 8 457 z 29 487 záznamů měla nula 0 % slov knihy a program „vyhrával proti ničemu“ (`k4 above quarter sign` +39 b. byl artefakt). Od 15. 10. 00:10 záznamy verze 2, staré se zahodily a všech 39 střípků přepočítává; i tak nula neprojde branou u asi čtvrtiny programů (16 z 61 ve vzorku).
+**Výsledek, druhý seznam (16. 10.): ne.** 631 256 programů (opisy 1 až 3 znaků, slepení), řez 2/3, míry m2: s mírami 365 438, zdegenerovaných 265 818, nula neprošla branou u 160 263, nad nulou 70 512 z 205 175. Nejlepší zisk +10 měr (13/36 proti 3, `k2 below facing half1 + prev below last2`), slova knihy nejvýš +38,3 b. (47,9 % proti 9,6 %, `k3 above next proj_below | quarter twin half2`); první seznam +9 měr / +32,3 b. Řezy 2/3 + 1/2 a 2/3 + 3/4 se pro v2 nepočítaly. Co verdikt „ne“ znamená, říká [kontrola síta](#kontrola-sita-na-nevidenem-textu-a-proti-rukopisu-i127): rodina programů písmeno = položka francouzštinu do tvaru rukopisu nedostane.
+
+**Meze:** první seznam bez opisů 1 až 3 znaků a bez slepení „z kruhu 3 nebo 1“; druhý seznam jen řez 2/3 a v mírách m2 (před abecedou kola). Nula neprojde branou u čtvrtiny programů, ty jsou bez verdiktu. První verze (14. 10.) nulu branou neprohnala a zdegenerované programy pouštěla; u 8 457 z 29 487 záznamů měla nula 0 % slov knihy a program „vyhrával proti ničemu“ (`k4 above quarter sign` +39 b. byl artefakt). Od 15. 10. 00:10 záznamy verze 2, staré se zahodily a všech 39 střípků přepočítává; i tak nula neprojde branou u asi čtvrtiny programů (16 z 61 ve vzorku).
 
 **Soubory:** `scripts/lamac_sito.py` (`--plant`, `--calibrate`), `data/lamac_sito_plant_run.txt`, `scripts/lamac_prehled.py` (žebříček).
 
@@ -1387,6 +1389,36 @@ Pravidlo oddělení: rukopis se od obou nul liší aspoň 2× v podílu řádků
 **Meze:** brána je jeden řez, 17 otočení, jedno otočení na řádek, seznam v1, seed 7; stav uvnitř slova a homofony mimo (jako I125). Z poolu jen 3a; 3b (přepisová tabulka) se nepouštěl. Běh brány 388 / 411 / 323 s.
 
 **Soubory:** `scripts/reverzni_solver.py --ladder`, `scripts/lamac_solver.py`, `data/reverzni_solver_ladder_run.txt`, `data/checkpoints/zpracovano/solver_c*_3a_s*.json`, `tests/test_reverzni_solver.py`, FAKTA I126.
+
+### Kontrola síta na neviděném textu a proti rukopisu (I127)
+
+Otázka (test 2 auditu, [studie e](studie/e_audit_testu_lamacu.md)): pozná síto správný program, když reference není jeho vlastní text, a padne vůbec nějaká šifra francouzštiny do rozsahů rukopisu? Zasazený program P = `k2 below proj_below` mezi 200 náhodnými programy v1, řez 2/3. Síto i rukopis v abecedě kola (míry m3, `canon_alphabet.to_wheel`: `ch` → `e e`, `cXh` → vysoký znak + `e e` v pořadí `tee`, volné tvary sloučené na obou stranách, `sh` zůstává glyf); důvod: míra slov knihy dřív nespárovala `ee` šifry s `ch` rukopisu.
+
+**Výsledek: síto program pozná; francouzština kolem do tvaru rukopisu nepadne.** Neviděný text (reference = šifra P z jiného vzorku ofr): P první z 201, 29/36 proti nule 21, o 7 měr před druhým. Zamíchaná reference: P třetí, žádný program o víc než +5. Rukopis: liché stránky B v rozsazích sudých 36/36; P proti rukopisu 5/36 při nule 9, nejlepší z 200 programů 8/36, zisk nejvýš +3. Výklad: rodina „písmeno = položka, kolo otočené jen na stránku a řádek“ z francouzštiny text tvaru rukopisu v 36 měrách nevyrobí; I122 a I124 tím platí jako „ne“ pro tuhle rodinu, ne pro kolo obecně.
+
+**Meze:** jednotka písmeno → položka, jen ofr; 36 měr měří tvar textu (jazyk, dělení na slova), otáčení kola nevidí ([síto se stavem](#sito-se-stavem-i128)).
+
+**Soubory:** `scripts/sito_check.py`, `data/sito_check_run.txt`, `tests/test_sito_check.py`, `scripts/canon_alphabet.py`, FAKTA I127.
+
+### Síto se stavem (I128)
+
+Otázka: síto, ve kterém se kolo otáčí během psaní (145 pravidel otáčení: po znaku, slovu, čtvrtině, položce, glyfu, délce, písmeni), jednotka slovo, slabika nebo kus, a pět přepisů koncovek (žádný, `seam_next`, `end_fwd`, `end_rev` z párů kola I90, volná tabulka). 201 programů × 145 pravidel × 3 jednotky, nuly uvnitř, reference liché stránky B.
+
+**Výsledek: slabé.** Kontrola neprošla: zasazená stavová šifra `k2 below whole | char+17` 27/36 a její nula také 27/36, zasazený program mezi programy pod `char+17` první ze 117, ale zasazené pravidlo 126. ze 145 → 36 měr najdou program, otáčení nevidí. Zasazená šifra proti rukopisu ve všech 30 kombinacích (bez stavu / se stavem × slovo / slabika / kus × 5 přepisů) 1 až 6/36. Zkušební střípek 15 konfigurací (4 vyřazeny počty, 6 s nulou): nejlepší 10/36 při nule 5 (`k4 above next whole + facing above half2 | quarter/word`, slovo, `end_rev`); rukopis sám 35/36.
+
+**Meze:** bez prošlé kontroly; potřebuje míru, která otáčení vidí (otisky mechanismu, `TODO.md`). Kód zatím mimo hlavní větev.
+
+**Soubory:** `scripts/sito_stateful.py`, `data/sito_stateful_run.txt`, `tests/test_sito_stateful.py` (commit c84ebd0a, zatím mimo main), FAKTA I128.
+
+### Stateful Wheel na f66r (I129)
+
+Otázka ([studie a](studie/f66r_a_latinsky_napis.md); bezstavový model nápis vylučuje analyticky): kolo se točí během psaní. Prostor: programy kruhu 2 i 4 s cestami do 5 tahů, 370 678 různých tabulek (206 256 + 164 422), × 77 pravidel otáčení slitě / 145 po slovech × 68 startů (1,94·10⁹ / 3,65·10⁹ konfigurací na cíl). Tři testy: Rosetta (latinka `u en mue clef` → `otcheodaiin chty ykeeschem` / `ykeischem`, klíč jako constraint search), Parallel Line (13 párů řádků bloku s rozdílem ≤ 1 slovo z přepisu z papíru jako tatáž posloupnost položek ze dvou startů), Page Key (jeden program a klíč na celou stránku). Nuly: tři zamíchaná kola, pět náhodných cílů, zamíchané páry.
+
+**Výsledek: vzorek nic, plný běh Rosetty běží.** Rosetta: kontrola našla zasazenou konfiguraci (`k2 below whole`, `char+17`, start 5) mezi 89 skládajícími; vzorek každý 2000. program (slitě, kruh 2: 544 544 konfigurací na cíl, kruh 4: 434 588) 0 zásahů na rukopisu, zamíchaných kolech i náhodných cílech; polovina po slovech nedoběhla. Parallel Line: kontrola prošla, vzorek (44 dvojic program × pravidlo) 0 párů na rukopisu, 0 na nule. Page Key: jazykový soudce kontrolou neprošel (zasazený klíč nenajde: 5,95 bitu na písmeno proti 3,06 otevřeného textu, 9 písmen správně ze 120).
+
+**Meze:** jen vzorky; dvouvětvové programy (~1,4·10¹¹) nevyčísleny; homofonní soudce nedoběhl.
+
+**Soubory:** `scripts/f66r_stateful_wheel.py`, `data/f66r_stateful_wheel_run.txt`, `tests/test_f66r_stateful_wheel.py`, `scripts/lamac_f66r.py` (plný běh po střípcích), FAKTA I129.
 
 ## 13. Generátory a síto faktů
 

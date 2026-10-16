@@ -186,3 +186,10 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - slova knihy nad nulou: +16,8 / +17,1 / +16,4 / +17,8 / +17,8 / +21,6 b.; nad nulou 5 690 až 6 896 z 18 612 až 20 262 posouzených; nula bez verdiktu 5 773 až 6 324
 - bez homofonů, týž řez: +8 měr (10/2), +26,1 b.; v1 přes řezy +9 / +32,3 b., v2 (70 %) +10 / +38,3 b.
 - → I124 ✖: žádná varianta nepřevýší síto bez homofonů
+
+### 16. 10. 16:32 · Síto v2, kontrola síta, síto se stavem, Stateful Wheel na f66r (`lamac_sito.py`, `sito_check.py`, `sito_stateful.py`, `f66r_stateful_wheel.py`; voynich-95)
+- síto v2, řez 2/3, 631 256 programů (m2): s mírami 365 438, zdegenerovaných 265 818, nula bez verdiktu 160 263, nad nulou 70 512 z 205 175; nejlepší +10 měr (13/3, `k2 below facing half1 + prev below last2`), slova knihy +38,3 b. (47,9 / 9,6 %); v1 +9 / +32,3 b.; dva řezy v2 nepočítány → I122 ✖
+- kontrola síta (m3, abeceda kola): neviděný text P první z 201, 29/36 proti nule 21, o 7 před druhým; zamíchaná reference P třetí; rukopis: liché v rozsazích sudých 36/36, P 5/36 při nule 9, nejlepší z 200 8/36, zisk ≤ +3 → I127 ✔; I122 a I124 = ne pro rodinu písmeno = položka, ne pro kolo
+- síto se stavem: zasazená `k2 below whole | char+17` 27/36, nula 27/36, pravidlo 126. ze 145, program 1. ze 117; proti rukopisu 30 kombinací 1–6/36; střípek 15 konfigurací, nejlepší 10/36 při nule 5 (`quarter/word`, `end_rev`); rukopis 35/36 → I128 ⚠ (36 měr otáčení nevidí; kód zatím mimo main)
+- Stateful Wheel: 370 678 programů × 77 / 145 pravidel × 68 startů; Rosetta kontrola našla zasazenou konfiguraci, vzorek každý 2000. program 0 zásahů na rukopisu i nulách; Parallel Line kontrola prošla, vzorek 0 / 0; Page Key soudce zasazený klíč nenajde (5,95 proti 3,06 bitu) → I129 ⚠; plný běh Rosetty běží
+- → stav nutný; bez stavu vyloučeno ve 36 měrách; další soudce = otisky mechanismu (šev, drift po řádku, dvě složky stavu)

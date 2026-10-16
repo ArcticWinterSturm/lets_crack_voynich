@@ -93,6 +93,7 @@ Drží i po rozdělení slitých slov. Důvody: [archiv](docs/archiv/SIFRA_2026-
 - Jeden znak za písmeno: lamač rozlomí každý ze 463 textů (A1, A2). Slovo za slovo, kódová kniha (F1, F18). Slabika na slovo (C2, C10). Výplň (A10). Písmeno na slovo z jedné tabulky (C3, H3).
 - Přeskládání písmen a sloupců (E8, E15, F26). Klíč po slovech nebo řádcích (F20). Šifra v pořadí řeči nad třemi částmi slova: návaznost 0,07 až 0,94 proti 0,031 až 0,045 (C13). Stav měněný po každém slově: čtyři jádra 70 až 73 % proti 9 až 34 % u šifer.
 - Klíč po stránkách nebo arších přejmenující koncovky (H17); dvojice „znak řádku × stránka“ není (A24).
+- Kolo bez stavu (písmeno = položka, otočení jen na stránku a řádek) z francouzštiny text tvaru rukopisu nevyrobí: síto 743 tisíc programů ne, zasazená šifra proti rukopisu 5/36, nejlepší z 200 programů 8/36 (I122, I124, I127). Stav je nutný; síto se stavem zatím nemá míru, která otáčení vidí (I128).
 - Ze 74 strojů v [přehledu](docs/hypotezy_agenti/mechanismus.md#souhrnna-tabulka-vsech-stroju-proti-rukopisu-jak-je-psan) nevyrobí celý rukopis žádný.
 
 ## Co šifra ještě být může

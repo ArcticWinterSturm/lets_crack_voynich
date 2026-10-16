@@ -32,6 +32,7 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 - `cth`, `ckh`, `cph`, `cfh` = vysoký znak, který si nese `e`; pořadí uvnitř (`ete`, `eet`, `tee`) otevřené (I106).
 - Rodina `a`: `aiin`, `ain`, `ar`, `al`, `am`, `air`, `aiir` je jeden znak; drží 96 % všech `a` (P52).
 - Znaky nejsou: `g` (= `m`), holé `h` (= `e`), `b` (= `-in`), `u` (= `-an`), `j` (= `d`, někdy `l`), `I` (= `e`). Holé `c` je načatá lavice (I111). `z` nerozhodnuto.
+- Čtení znaků 16. 10.: všechny `cXh` = `e` + vysoký znak + `e` (pořadí spíš `tee`), `sh` nejspíš lavice s vepsaným `s`/`r`/`d`, `I` a holé `c` = `e`; nástroje porovnávají v abecedě kola (`scripts/canon_alphabet.py`).
 - Přepis bez těch znaků: `data/ZL3b-n_normalized.txt`. Měření do 12. 10. jsou počítaná v EVA.
 - Na kole chybí: `a` jako písmeno, `q`, `ch`, `n`, `p` samo, vysoké znaky v lavici, `al`, `am`.
 
@@ -67,6 +68,7 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 - Přeskládání písmen a pevné trasy slov přes mřížku (F26).
 - Klíč posouvaný nebo přepínaný po slovech, řádcích, stránkách, arších nad koncovkami a jádry (A23, A24, H17).
 - Řada sedmnácti jako abeceda s otáčením: 7040 kombinací (I109, I93). Nastavit kolo podle znaku a přečíst položku: 825 způsobů (I100).
+- Kolo bez stavu (písmeno = položka, otočení jen na stránku a řádek) z francouzštiny text tvaru rukopisu nevyrobí: síto 743 tisíc programů ne, zasazená šifra proti rukopisu 5/36, nejlepší z 200 programů 8/36 (I122, I124, I127). Stav je nutný; síto se stavem zatím nemá míru, která otáčení vidí (I128).
 - Znaky před řádky na f49v, f76r, f66r neříkají nic o řádku (I99, I104). Čtvrtina kola jako stav tažený slovy před: je to místo v řádku (I95).
 - Řídká zpráva ve volných tvarech (B9), slabika jako slovo (C10, C11), gramatika jazyka (P46), číslice, popisky jako názvy.
 - Ze 74 strojů nevyrobí rukopis celý žádný ([`mechanismus.md`](docs/hypotezy_agenti/mechanismus.md)).
