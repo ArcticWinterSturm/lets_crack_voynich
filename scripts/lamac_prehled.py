@@ -89,7 +89,7 @@ MOVE_WORDS = {"below": "dovnitř", "above": "ven", "opposite": "naproti", "quart
 EMIT_WORDS = {"whole": "opiš celou položku", "half1": "opiš první půlku", "half2": "opiš druhou půlku", "sign": "opiš značku", "first2": "opiš první 2 glyfy", "first3": "opiš první 3 glyfy", "last2": "opiš poslední 2 glyfy", "last3": "opiš poslední 3 glyfy", "proj_above": "opiš, co leží nad tím na vnějším kruhu", "proj_below": "opiš, co leží pod tím na vnitřním kruhu"}
 SHORT_MOVES = {"below": "dovnitř", "above": "ven", "opposite": "naproti", "quarter": "čtvrt dál", "facing": "zrcadlo", "next": "dál", "prev": "zpět", "twin": "dvojník", "·": "stůj"}
 SHORT_EMITS = {"whole": "opiš celé", "half1": "opiš 1. půl", "half2": "opiš 2. půl", "sign": "opiš značku", "first2": "opiš první 2", "first3": "opiš první 3", "last2": "opiš poslední 2", "last3": "opiš poslední 3", "proj_above": "opiš nad", "proj_below": "opiš pod"}
-FAMILY_WORDS = (("sito_", "síto"), ("hruba_", "hrubá síla"), ("jadro_", "jádra"), ("teorie_", "teorie"), ("kolo_", "kolo"), ("prstenec", "dvojník"), ("slovo_", "slovo"), ("jednotky_", "jednotky"), ("solver_", "reverzní solver"), ("f66r_", "f66r stavové kolo"))
+FAMILY_WORDS = (("sito_", "síto"), ("hruba_", "hrubá síla"), ("jadro_", "jádra"), ("teorie_", "teorie"), ("kolo_", "kolo"), ("prstenec", "dvojník"), ("slovo_", "slovo"), ("jednotky_", "jednotky"), ("solver_", "reverzní solver"), ("f66r_", "f66r stavové kolo"), ("sitostav_", "síto se stavem"))
 SIEVE_SENTENCE = "francouzštinu zašifruj programem kola a změř: koncovky a rámy proti rukopisu (víc než 2× = ven), 36 měr v rozpětí B, slova knihy; nula = zamíchané prstence; platí jen odstup od nuly"
 SOLVER_SENTENCE = "žíhej tabulku ≤ 10 receptů (3b i s přepisem) per slovo, otočení sdílené řádkem; rukopis proti nule slov a nule prstenců, zasazená šifra jako kontrola"
 SOLVER_NAME = re.compile(r"solver_c([\d-]+)_([a-z]+)_(\w+)_(3a|3b)_s(\d+)(?:_(\w+))?$")
@@ -966,7 +966,7 @@ def packed(items: list[str], width: int, cell: int = 72) -> list[str]:
     return ["      " + "  ".join(item[:cell].ljust(cell) for item in items[i : i + per_line]).rstrip() for i in range(0, len(items), per_line)]
 
 
-FAMILIES = ("teorie_", "hruba_", "sito_", "solver_", "f66r_", "jadro_", "kolo_", "prstenec", "slovo_", "slozeny_", "jednotky_", "table_", "states64_", "states144_", "position_", "page_")
+FAMILIES = ("teorie_", "hruba_", "sito_", "sitostav_", "solver_", "f66r_", "jadro_", "kolo_", "prstenec", "slovo_", "slozeny_", "jednotky_", "table_", "states64_", "states144_", "position_", "page_")
 
 
 def is_job_name(name: str) -> bool:
