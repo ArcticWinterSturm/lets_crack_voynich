@@ -1,0 +1,104 @@
+== shards
+   shard 0: finished True, configurations 3644, put out (degenerate) 1807, scored 1837
+   shard 1: finished True, configurations 3643, put out (degenerate) 1798, scored 1845
+   shard 2: finished True, configurations 3643, put out (degenerate) 1804, scored 1839
+   shard 3: finished True, configurations 3643, put out (degenerate) 1830, scored 1813
+   shard 4: finished True, configurations 3643, put out (degenerate) 1840, scored 1803
+   shard 5: finished True, configurations 3643, put out (degenerate) 1788, scored 1855
+   shard 6: finished True, configurations 3643, put out (degenerate) 1808, scored 1835
+   shard 7: finished True, configurations 3643, put out (degenerate) 1831, scored 1812
+   all: 29145 records, 29145 distinct configurations, scored 14639
+
+== (1) by rewrite: distance and null (scored configurations with a null)
+   rewrite         n  med dist  med null  null>10  closer than null   median z: seam bits, q after -y, tall after -y -n vs -l
+   none         9557      6.90      6.98       13     5413 (56.6%)    -16.0   -11.6    -4.8
+   seam_next    9557     15.92     16.49     7634     5070 (53.1%)    +46.7   -11.6    -3.4
+   end_fwd      9557      7.13      7.22       13     5362 (56.1%)    -16.2   -11.6    -0.3
+   end_rev      9557      7.14      7.22       16     5372 (56.2%)    -16.3   +10.0   +10.0
+   free         9557      6.71      6.76        6     5108 (53.4%)    -14.8   -11.6    -5.3
+
+== (2) free: what the table moves (median |z|, the three seam fingerprints against the other seven)
+   the table is fitted to the seam joint of the EVEN pages (sito_stateful.setup: target=seam_joint(texts['even'])),
+   the fingerprint reference is ALL pages of B in 8 groups (fingerprints.manuscript_texts): not held out
+   none   seam fingerprints 10.80   other seven  2.43   median distance  6.96
+   free   seam fingerprints 10.44   other seven  2.45   median distance  6.73
+   closest 10 under free, and the same configuration without a rewrite (mean |z| of the seam fingerprints / of the other seven):
+      free  2.19 ( 2.12 / 1.94)   none  6.56 (10.54 / 1.92)   k2 above half1 + next above half2 | word+42 | word
+      free  2.27 ( 2.05 / 1.90)   none  6.68 (10.79 / 2.00)   k2 above half1 + next above half2 | word+55 | word
+      free  2.40 ( 2.96 / 1.76)   none  6.90 (10.91 / 1.80)   k2 above half1 + next above half2 | word+14 | word
+      free  2.54 ( 1.67 / 2.02)   none  6.71 (10.47 / 2.02)   k1 opposite half1 + opposite next whole | word+21 | word
+      free  2.56 ( 2.82 / 1.74)   none  6.91 (11.22 / 1.70)   k1 opposite facing half1 + facing quarter half2 | word+59 | word
+      free  2.64 ( 3.12 / 1.84)   none  7.03 (11.07 / 1.84)   k2 above half1 + next above half2 | word+21 | word
+      free  2.71 ( 3.52 / 1.61)   none  6.10 ( 8.85 / 1.87)   k2 above half1 + next above half2 | char+31 | word
+      free  2.75 ( 2.48 / 2.14)   none  6.22 ( 9.47 / 2.10)   k1 opposite opposite half1 + prev facing half2 | char+3 | word
+      free  2.89 ( 3.59 / 1.93)   none  6.70 (10.29 / 1.87)   k2 above half1 + next above half2 | char+45 | word
+      free  2.91 ( 2.85 / 2.11)   none  7.03 (11.03 / 2.08)   k2 above half1 + next above half2 | word+23 | word
+   q after -y without a rewrite, z rounded: {-12: 13218, 10: 740, -11: 310, -10: 136} (the wheel rarely writes q: a floor of |z| 11.6 the free table removes)
+
+== (3) the manuscript against itself, at the size of a cipher
+   each page group against the other seven: 1.31, 1.34, 2.00, 1.19, 0.83, 0.97, 1.18, 1.42; median 1.25, max 2.00
+   half v. half (groups of even page index against the odd ones and back): 1.10, 1.73, 0.66, 0.94, 1.04, 1.24, 0.98, 1.47; median 1.07, max 1.73
+
+== (3) the planted cipher against windows of itself (control checkpoint)
+   plant word+2   distance 3.38, null 4.98, static 6.41; rank 1 of 145
+            fingerprints the plant cannot have (|z| = 10 on every text): ['t drift inside a class']; distance over the other 9: 1.24
+   plant static   distance 3.46, null 3.73, static 3.46; rank 12 of 145
+            fingerprints the plant cannot have (|z| = 10 on every text): ['t drift inside a class']; distance over the other 9: 1.48
+
+== (4) without seam_next and free (rewrites none, end_fwd, end_rev)
+   closest 10 with state:
+   distance   null  static  configuration / rewrite
+       3.79   4.78    7.06  k1 opposite below proj_above + prev prev whole | quarter/word | word / end_rev
+       4.23   6.62     nan  k2 quarter proj_above + opposite opposite proj_below | quarter/word | word / none
+       4.26   6.02     nan  k2 below whole + quarter below proj_below | word+60 | word / none
+       4.27   6.12     nan  k2 below above proj_below + quarter prev proj_below | word+1 | word / none
+       4.28   6.04    6.91  k4 quarter opposite whole + next opposite proj_above | quarter/char | word / none
+       4.35   5.22     nan  k3 above quarter proj_below + facing quarter proj_above | word+30 | word / end_rev
+       4.37   6.79     nan  k2 below whole + quarter below proj_below | word+12 | word / none
+       4.41   4.65     nan  k2 quarter below proj_above + twin twin proj_below | glyph+ | word / none
+       4.45   5.91    6.64  k1 quarter below whole + facing next whole | quarter/word | word / end_rev
+       4.51   5.93     nan  k2 quarter proj_above + opposite opposite proj_below | quarter/word | word / end_fwd
+
+   rewrite none:
+      static closer than its null: 19 of 27 (70.4%)  <- the share a wheel without state already has
+      with state closer than null:   5394 of 9530 (56.6%)
+      with state closer than static: 3323 of 7346 (45.2%)
+      closer than both:              1385 of 4168 (33.2%)
+      by program: median gain over static > 0 in 23 of 54 programs (sign test z -1.1); medians from -1.14 to +0.94, middle +0.00
+
+   rewrite end_fwd:
+      static closer than its null: 15 of 27 (55.6%)  <- the share a wheel without state already has
+      with state closer than null:   5347 of 9530 (56.1%)
+      with state closer than static: 3374 of 7346 (45.9%)
+      closer than both:              1397 of 4168 (33.5%)
+      by program: median gain over static > 0 in 26 of 54 programs (sign test z -0.3); medians from -1.09 to +1.21, middle +0.00
+
+   rewrite end_rev:
+      static closer than its null: 19 of 27 (70.4%)  <- the share a wheel without state already has
+      with state closer than null:   5353 of 9530 (56.2%)
+      with state closer than static: 3210 of 7346 (43.7%)
+      closer than both:              1265 of 4168 (30.4%)
+      by program: median gain over static > 0 in 20 of 54 programs (sign test z -1.9); medians from -0.97 to +0.79, middle +0.00
+
+== (1) probe: 20 random scored configurations of shards 0 and 1 again, three seam_next tables
+fingerprints of the manuscript (B, careful, pages in 8 groups by stride): mean, spread over the groups
+   seam bits                  +0.3471  sd 0.0199
+   q after -y                 +0.2614  sd 0.0226
+   tall after -y -n vs -l     +0.1562  sd 0.0288
+   seam across line end       +0.0079  sd 0.0260
+   A drift                    +0.0567  sd 0.0289
+   t drift                    +0.0706  sd 0.0537
+   t drift inside a class     +0.0768  sd 0.0472
+   t by run of a class        +0.0328  sd 0.0568
+   colour by paragraph: A     +0.1949  sd 0.0419
+   colour by paragraph: e     +0.1808  sd 0.0683
+reference: odd pages of B, 3007 words counted, 36 measures ranged; even pages against it 35/36 in range
+wheel rewrite seam_next: o->r, s->d, -->o, d->y
+wheel rewrite end_fwd: s->y, o->d, l->m, p->o, a->r, v->r, d->l, y->p
+wheel rewrite end_rev: r->s, d->o, m->l, o->p, y->s, l->d, k->o, p->y
+programs 201, rules 145, units word, syllable, chunk, rewrites none, seam_next, end_fwd, end_rev, free; set up in 12 s
+   wheel examples by start of the next word: {'o': {'r': 3, 'sh': 1, 'd': 1}, 's': {'d': 1, 'm': 1}, '-': {'o': 3, 'l': 1, 'k': 2, 'p': 1, 'y': 1, 'sh': 1}, 'd': {'y': 1, 'x': 1, '\ue0ac': 1}}; table as run: {'o': 'r', 's': 'd', '-': 'o', 'd': 'y'}
+   none        n 20  median distance  6.84  median null  7.02  null > 10: 0  closer than null: 12
+   as run      n 20  median distance 15.34  median null 15.50  null > 10: 17  closer than null: 10
+   no '-' row  n 20  median distance  8.46  median null  8.90  null > 10: 7  closer than null: 13
+   soft        n 20  median distance  5.69  median null  6.69  null > 10: 0  closer than null: 15
