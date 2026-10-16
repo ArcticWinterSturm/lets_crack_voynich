@@ -1,0 +1,60 @@
+reference: odd pages of B, 3007 words counted, 36 measures ranged; even pages against it 35/36 in range
+wheel rewrite seam_next: o->r, s->d, -->o, d->y
+wheel rewrite end_fwd: s->y, o->d, l->m, p->o, a->r, v->r, d->l, y->p
+wheel rewrite end_rev: r->s, d->o, m->l, o->p, y->s, l->d, k->o, p->y
+programs 201, rules 145, units word, syllable, chunk, rewrites none, seam_next, end_fwd, end_rev, free; set up in 12 s
+
+control (i): reference = k2 below whole under char+17 on plain window 1 (unit word, key by use); sieve on window 2 over 345 configurations (the plant program under every rule, the programs under the plant rule)
+  plant k2 below whole | char+17: in range 27/36 (null 27, gain +0), book words 39.4% (null 31.6%) | rank 126, lead -7 over the next (k2 below whole | char+2: in range 34/36 (null 28, gain +6), book words 31.7% (null 28.9%))
+  the plant program among the programs under char+17: rank 1 of 117; the plant rule among the rules of k2 below whole: rank 126 (by measures in range)
+  the plant program without state (static): in range 26/36 (null 21, gain +5), book words 31.5% (null 28.5%)
+  gains over the null, highest ten: [13, 11, 10, 9, 9, 9, 9, 9, 9, 9]; 3 or more over the null: 150 of 261; rank by book words over the null 2; verdict by measures: MISSED, by book words: MISSED
+
+control (ii): the same planted cipher (window 2, same program and rule) against the manuscript (odd pages of B); even pages against the same ranges 35/36
+   k2 below whole | static | word                             | none 6/5  seam_next 1/4  end_fwd 6/6  end_rev 2/4  free 6/8
+   k2 below whole | char+17 | word                            | none 4/5  seam_next 5/5  end_fwd 2/5  end_rev 2/6  free 4/4
+   k2 below whole | static | syllable                         | none 5/4  seam_next 5/4  end_fwd 6/5  end_rev 2/3  free 3/6
+   k2 below whole | char+17 | syllable                        | none 3/3  seam_next 3/3  end_fwd 3/5  end_rev 3/4  free 3/6
+   k2 below whole | static | chunk                            | none 3/5  seam_next 3/2  end_fwd 3/3  end_rev 3/5  free 4/4
+   k2 below whole | char+17 | chunk                           | none 4/4  seam_next 3/5  end_fwd 5/5  end_rev 4/3  free 6/6
+
+== smoke shard (local, not the pool run): shard 0 of 6000
+shard 0/6000: 15 of 87435 configurations, 15 to do
+   k4 twin below whole + twin quarter proj_below | static | word | none 5/10  seam_next 3/7  end_fwd 5/5  end_rev 4/7  free 5/8 | 13.3 s
+   k2 opposite facing proj_above + prev opposite proj_below | word+48 | word | none 4/3  seam_next 4/5  end_fwd 6/4  end_rev 4/3  free 4/3 | 16.1 s
+   k4 prev sign + next next sign | word+18 | word             | none 5/?  seam_next 6/?  end_fwd 7/?  end_rev 6/?  free 5/? | 7.9 s
+   k2 twin quarter half1 + twin facing half1 | char+55 | word out (degenerate: endings x0.12, frames x0.09, cover 100%)
+   k1 opposite below proj_below + twin opposite sign | char+25 | word | none 5/4  seam_next 5/2  end_fwd 3/4  end_rev 5/4  free 5/3 | 10.5 s
+   k2 next below whole + twin opposite proj_above | glyph- | word | none 4/?  seam_next 4/?  end_fwd 3/?  end_rev 4/?  free 5/? | 9.0 s
+   k3 above below half1 + quarter opposite half2 | word+43 | word | none 7/?  seam_next 3/?  end_fwd 7/?  end_rev 7/?  free 6/? | 6.8 s
+   k4 quarter above half2 + quarter facing half1 | word+13 | word out (degenerate: endings x0.06, frames x0.03, cover 98%)
+   k3 opposite facing proj_below + facing opposite half1 | char+50 | word out (degenerate: endings x0.19, frames x0.07, cover 100%)
+   k3 · proj_above + above quarter proj_below | char+20 | word | none 3/2  seam_next 3/3  end_fwd 3/2  end_rev 4/2  free 5/3 | 12.0 s
+   k4 above next whole + facing above half2 | quarter/word | word | none 9/6  seam_next 4/5  end_fwd 9/6  end_rev 10/5  free 7/5 | 10.6 s
+   k3 above below proj_below + facing facing proj_below | word+38 | word | none 6/?  seam_next 3/?  end_fwd 6/?  end_rev 6/?  free 5/? | 6.1 s
+   k2 next next proj_above + twin opposite proj_above | word+8 | word | none 3/?  seam_next 3/?  end_fwd 5/?  end_rev 4/?  free 5/? | 7.5 s
+   k2 quarter twin proj_below + twin below whole | char+45 | word out (degenerate: endings x0.19, frames x0.07, cover 98%)
+   k3 · proj_below + above above half2 | char+15 | word       | none 4/4  seam_next 3/2  end_fwd 4/5  end_rev 6/5  free 4/4 | 6.7 s
+
+configurations 15, put out by the counts 4, measured with a null 6
+family                                        n  max in  max gain  mean gain  gain>=3  best
+no state (static), no rewrite                 1       5        -5      -5.00        0  k4 twin below whole + twin quarter proj_below | static | word / none: 5/36, null 10
+state char, no rewrite                        3       5        +1      +0.67        0  k1 opposite below proj_below + twin opposite sign | char+25 | word / none: 5/36, null 4
+state word, no rewrite                        1       4        +1      +1.00        0  k2 opposite facing proj_above + prev opposite proj_below | word+48 | word / none: 4/36, null 3
+state quarter_char, no rewrite                0
+state quarter_word, no rewrite                1       9        +3      +3.00        1  k4 above next whole + facing above half2 | quarter/word | word / none: 9/36, null 6
+state item, no rewrite                        0
+state glyph, no rewrite                       0
+state length, no rewrite                      0
+state letter, no rewrite                      0
+seam_next, no state                           1       3        -4      -4.00        0  k4 twin below whole + twin quarter proj_below | static | word / seam_next: 3/36, null 7
+seam_next, with state                         5       5        +3      +0.40        1  k1 opposite below proj_below + twin opposite sign | char+25 | word / seam_next: 5/36, null 2
+end_fwd, no state                             1       5        +0      +0.00        0  k4 twin below whole + twin quarter proj_below | static | word / end_fwd: 5/36, null 5
+end_fwd, with state                           5       9        +3      +0.80        1  k4 above next whole + facing above half2 | quarter/word | word / end_fwd: 9/36, null 6
+end_rev, no state                             1       4        -3      -3.00        0  k4 twin below whole + twin quarter proj_below | static | word / end_rev: 4/36, null 7
+end_rev, with state                           5      10        +5      +2.00        1  k4 above next whole + facing above half2 | quarter/word | word / end_rev: 10/36, null 5
+free, no state                                1       5        -3      -3.00        0  k4 twin below whole + twin quarter proj_below | static | word / free: 5/36, null 8
+free, with state                              5       7        +2      +1.40        0  k4 above next whole + facing above half2 | quarter/word | word / free: 7/36, null 5
+unit word, any rule and rewrite              30      10        +5      +0.47        4  k4 above next whole + facing above half2 | quarter/word | word / end_rev: 10/36, null 5
+unit syllable, any rule and rewrite           0
+unit chunk, any rule and rewrite              0
