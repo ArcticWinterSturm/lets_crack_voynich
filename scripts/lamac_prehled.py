@@ -175,8 +175,7 @@ def null_wordless(rec: dict) -> bool:
 def main() -> None:
     args = parse_args()
     if args.put_aside:
-        for name in args.put_aside:
-            put_aside(name)
+        put_aside_jobs(args.put_aside)
         return
 
     rows = load_rows(args.stale)
@@ -1035,23 +1034,42 @@ def print_table(rows: list[Row], bits_too: bool) -> None:
 
 
 def put_aside(name: str, api: Api | None = None) -> None:
+    """One job put aside, see put_aside_jobs."""
+    put_aside_jobs([name], api)
+
+
+def put_aside_jobs(names: list[str], api: Api | None = None) -> None:
     """
-    A written-up job out of the overview: its checkpoint (the store's first, when it got further than the local
-    one or there is no local one) and status files into zpracovano/, and only once the checkpoint lies there the
-    job is deleted from the store. With no checkpoint here or in the store nothing is moved and nothing deleted
-    (15 Oct 2026: the old order deleted 23 finished sieve shards from the store that had no local copy).
+    Written-up jobs out of the overview: their checkpoints and status files into zpracovano/, and only the jobs
+    whose checkpoint lies there are deleted from the store. A job with no checkpoint here or in the store is
+    neither moved nor deleted (15 Oct 2026: the old order deleted 23 finished sieve shards from the store that
+    had no local copy). Any number of jobs costs two requests: the store's checkpoints read in one go, the
+    jobs' keys deleted in one (until 16 Oct 2026 five requests a job, one after another).
     """
     from lamac_api import Api
-    from lamac_api import checkpoint_progress
+    from lamac_api import fetch_checkpoints
 
     if api is None:
         api = Api.from_config_or_none()
+    missing = {name for name in names if not (DATA / "checkpoints" / "zpracovano" / f"{name}.json").exists()}
+    remote = fetch_checkpoints(api, missing) if api is not None else {}
+    aside = [name for name in names if move_aside(name, remote.get(name))]
+    if api is not None:
+        api.forget_jobs(aside)
+
+
+def move_aside(name: str, remote: bytes | None) -> bool:
+    """
+    The job's checkpoint (the store's copy `remote` first, when it got further than the local one or there is no
+    local one) and status files into zpracovano/, with its line printed; True when the checkpoint lies there.
+    """
+    from lamac_api import checkpoint_progress
+
     checkpoint = DATA / "checkpoints" / f"{name}.json"
     aside = DATA / "checkpoints" / "zpracovano" / checkpoint.name
-    remote = api.fetch_checkpoint(name) if api is not None and not aside.exists() else None
     if remote is None and not checkpoint.exists() and not aside.exists():
         print(f"{name}: no checkpoint here or in the store, nothing moved, nothing deleted")
-        return
+        return False
 
     if remote is not None and (not checkpoint.exists() or checkpoint_progress(json.loads(remote)) > checkpoint_progress(json.loads(checkpoint.read_text()))):
         tmp = checkpoint.with_suffix(".tmp")
@@ -1066,9 +1084,8 @@ def put_aside(name: str, api: Api | None = None) -> None:
                 target.mkdir(parents=True, exist_ok=True)
                 path.replace(target / path.name)
                 moved.append(path.name)
-    if api is not None and aside.exists():
-        api.forget_job(name)
     print(f"{name}: put aside {', '.join(moved) or 'nothing'}" + ("" if aside.exists() else "; NOT deleted from the store, no checkpoint in zpracovano/"))
+    return aside.exists()
 
 
 def host_from_queues(name: str) -> str:

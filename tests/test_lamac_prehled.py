@@ -1,5 +1,9 @@
+import gzip
 import json
+import base64
+import pytest
 import lamac_api
+import threading
 import lamac_prehled as prehled
 import lamac_hruba_rank as rank
 from pathlib import Path
@@ -312,13 +316,14 @@ class FakeApi:
     def fetch_checkpoint(self, job: str) -> bytes | None:
         return self.store.get(job)
 
-    def result_done(self, receipt: str) -> None:
-        self.acked.append(receipt)
+    def results_done(self, receipts: list[str]) -> None:
+        self.acked.extend(receipts)
 
-    def forget_job(self, job: str) -> None:
-        assert (self.aside / f"{job}.json").exists(), "deleted from the store before the copy was put aside"
-        self.forgotten.append(job)
-        self.store.pop(job, None)
+    def forget_jobs(self, jobs: list[str]) -> None:
+        for job in jobs:
+            assert (self.aside / f"{job}.json").exists(), "deleted from the store before the copy was put aside"
+            self.forgotten.append(job)
+            self.store.pop(job, None)
 
 
 def message(name: str) -> dict:
@@ -389,6 +394,115 @@ def test_put_aside_with_nothing_anywhere_deletes_nothing(tmp_path, monkeypatch, 
     assert api.forgotten == []
     assert (tmp_path / "lamac_status" / "sito_0of4_ofr_c23.txt").exists()
     assert "nothing deleted" in capsys.readouterr().out
+
+
+class WireApi(lamac_api.Api):
+    """
+    The server at the level of requests: the results queue, the checkpoints in the store and the kv batch, every
+    request recorded. Acking a message whose checkpoint is not on the disk with its log line fails the test.
+    """
+
+    def __init__(self, version: str, folder: Path, checkpoints: dict[str, dict], results: list[tuple[str, dict]]):
+        object.__setattr__(self, "server", version)
+        object.__setattr__(self, "folder", folder)
+        object.__setattr__(self, "kv", {f"voynich/checkpoint/{job}": gzip.compress(json.dumps(state).encode()) for job, state in checkpoints.items()})
+        object.__setattr__(self, "queue", {receipt: info for receipt, info in results})
+        object.__setattr__(self, "asked", [])
+        object.__setattr__(self, "lock", threading.Lock())
+
+    def clone(self):
+        return self
+
+    def request(self, method, path, body=None, content_type="application/json"):
+        with self.lock:
+            self.asked.append(f"{method} {path}")
+            if method == "GET" and path.startswith("/kv/voynich/"):
+                if path[4:] not in self.kv:
+                    raise lamac_api.urllib.error.HTTPError(path, 404, "Not Found", None, None)
+                return self.kv[path[4:]]
+            return json.dumps(self.answer(method, path, json.loads(body) if body else None)).encode()
+
+    def answer(self, method, path, body):
+        results = f"/queue/sqs/{lamac_api.RESULTS}"
+        if path == "/version":
+            return self.server
+        if path == f"{results}/peek?amount={lamac_api.PEEK_LIMIT}":
+            return [{"receipt": r, "topic": "", "content_str": json.dumps(info)} for r, info in self.queue.items()]
+        if path == "/kv/?prefix=voynich%2Fcheckpoint%2F&values=1":
+            return {key: {"base64": base64.b64encode(blob).decode(), "content_type": "application/gzip"} for key, blob in self.kv.items()}
+        if method == "DELETE" and path.startswith(f"{results}/message/"):
+            self.ack(path.rsplit("/", 1)[1])
+            return True
+        if path == f"{results}/messages/ack":
+            assert self.server >= "0.6.22"
+            for receipt in body["receipts"]:
+                self.ack(receipt)
+            return True
+        if path == "/kv/_batch":
+            for op in body["operations"]:
+                assert op["op"] == "delete"
+                self.kv.pop(op["key"], None)
+            return True
+        raise AssertionError(f"unexpected {method} {path}")
+
+    def ack(self, receipt: str) -> None:
+        name = self.queue.pop(receipt)["name"]
+        assert (self.folder / f"{name}.json").exists(), "acked before the checkpoint was on the disk"
+        assert receipt in (self.folder.parent / "results_log.jsonl").read_text(), "acked before the log line"
+
+
+def many_results(n: int, unfinished: set[int]) -> tuple[dict[str, dict], list[tuple[str, dict]]]:
+    checkpoints = {f"sito_{i}of{n}_ofr_c23": {"finished": i not in unfinished, "records": list(range(i % 7 + 1))} for i in range(n)}
+    return checkpoints, [(f"r{i}", message(f"sito_{i}of{n}_ofr_c23")) for i in range(n)]
+
+
+@pytest.mark.parametrize("version", ["0.6.21", "0.6.22"])
+def test_collecting_500_results_is_a_handful_of_requests_and_acks_only_what_is_on_the_disk(tmp_path, version):
+    folder = tmp_path / "checkpoints"
+    checkpoints, results = many_results(500, unfinished={3, 250})
+    api = WireApi(version, folder, checkpoints, results)
+    verdicts = lamac_api.collect_results(api, folder)
+    assert verdicts["sito_3of500_ofr_c23"] == "NOT acked: the store's checkpoint is not finished"
+    assert sum(v.endswith(", acked") for v in verdicts.values()) == 498
+    assert set(api.queue) == {"r3", "r250"}
+    reads = ["GET /queue/sqs/voynich_lamac_vysledky/peek?amount=5000", "GET /kv/?prefix=voynich%2Fcheckpoint%2F&values=1", "GET /version"]
+    if version == "0.6.22":
+        assert api.asked == [*reads, "POST /queue/sqs/voynich_lamac_vysledky/messages/ack"]
+    else:
+        assert api.asked[:3] == reads
+        assert len(api.asked) == 3 + 498
+        assert all(a.startswith("DELETE /queue/sqs/voynich_lamac_vysledky/message/") for a in api.asked[3:])
+    assert len((tmp_path / "results_log.jsonl").read_text().splitlines()) == 498
+
+
+def test_collecting_a_few_results_reads_their_checkpoints_one_by_one(tmp_path):
+    folder = tmp_path / "checkpoints"
+    checkpoints, results = many_results(3, unfinished=set())
+    api = WireApi("0.6.21", folder, checkpoints, results)
+    assert all(v.startswith("saved") for v in lamac_api.collect_results(api, folder).values())
+    assert sorted(a for a in api.asked if "checkpoint" in a) == [f"GET /kv/voynich/checkpoint/sito_{i}of3_ofr_c23" for i in range(3)]
+    assert api.queue == {}
+
+
+def test_put_aside_of_many_jobs_is_two_requests_and_skips_a_job_with_no_checkpoint(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(prehled, "DATA", tmp_path)
+    (tmp_path / "checkpoints").mkdir()
+    checkpoints, _ = many_results(20, unfinished=set())
+    api = WireApi("0.6.21", tmp_path / "checkpoints", checkpoints, [])
+    names = [*checkpoints, "sito_nowhere"]
+    prehled.put_aside_jobs(names, api)
+    assert api.asked == ["GET /kv/?prefix=voynich%2Fcheckpoint%2F&values=1", "POST /kv/_batch"]
+    assert api.kv == {}
+    assert all((tmp_path / "checkpoints" / "zpracovano" / f"{name}.json").exists() for name in checkpoints)
+    assert "sito_nowhere: no checkpoint here or in the store, nothing moved, nothing deleted" in capsys.readouterr().out
+
+
+def test_put_aside_with_nothing_anywhere_sends_no_delete(tmp_path, monkeypatch):
+    monkeypatch.setattr(prehled, "DATA", tmp_path)
+    (tmp_path / "checkpoints").mkdir()
+    api = WireApi("0.6.21", tmp_path / "checkpoints", {}, [])
+    prehled.put_aside_jobs(["sito_nowhere"], api)
+    assert api.asked == ["GET /kv/voynich/checkpoint/sito_nowhere"]
 
 
 def test_checkpoints_due_come_one_by_one_and_many_in_one_read(tmp_path, monkeypatch):

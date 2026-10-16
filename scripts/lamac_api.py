@@ -125,8 +125,11 @@ import urllib.error
 import urllib.parse
 from pathlib import Path
 from dataclasses import field
+from dataclasses import replace
 from dataclasses import dataclass
+from collections.abc import Callable
 from lamac_api_setup import known_hosts
+from concurrent.futures import ThreadPoolExecutor
 
 QUEUE = "voynich_lamac"
 DLQ = "voynich_lamac_dlq"
@@ -155,6 +158,9 @@ METRIC_EVERY = 600
 METRIC_CORES = "voynich_core_10min"
 METRIC_CORES_TOTAL = "voynich_core_10min_total"
 TICKS_TODAY_LIMIT = 100_000
+PARALLEL = 8
+FEW_CHECKPOINTS = 5
+BATCH_ACK_SINCE = (0, 6, 22)
 
 
 def main() -> None:
@@ -410,37 +416,58 @@ def collect_results(api: Api, folder: Path) -> dict[str, str]:
     `<folder>/<name>.json`, the message appended to `<folder>/../results_log.jsonl`, and only then the message
     acked. A message whose data is not here and not in the store stays in the queue.
 
+    A handful of requests for any number of messages: the queue peeked once, the checkpoints read in one go,
+    the acks in one batch (one DELETE each on PARALLEL threads where the server has no batch ack). Until
+    16 Oct 2026 every message cost a checkpoint read and an ack that took and put back the whole queue, so 500
+    messages took ten minutes.
+
     Returns:
         {job name: what happened to its message}; a name with a second message gets ` <receipt>` appended.
     """
     folder.mkdir(parents=True, exist_ok=True)
     log = folder.parent / "results_log.jsonl"
+    messages = api.results()
+    checkpoints = fetch_checkpoints(api, {info.get("name") or "?" for _, info in messages} - {"?"})
     verdicts = {}
-    for receipt, info in api.results():
-        name = info.get("name") or "?"
-        key = name if name not in verdicts else f"{name} {receipt}"
-        verdict = copy_result_here(api, folder, name)
-        if not verdict.startswith("NOT acked"):
-            with log.open("a") as f:
+    collected = []
+    with log.open("a") as f:
+        for receipt, info in messages:
+            name = info.get("name") or "?"
+            key = name if name not in verdicts else f"{name} {receipt}"
+            verdict = copy_result_here(folder, name, checkpoints.get(name))
+            if not verdict.startswith("NOT acked"):
                 f.write(json.dumps({"receipt": receipt, **info, "collected": time.strftime("%Y-%m-%dT%H:%M:%S")}, ensure_ascii=False) + "\n")
-            api.result_done(receipt)
-            verdict += ", acked"
-        verdicts[key] = verdict
+                collected.append((key, receipt))
+            verdicts[key] = verdict
+
+    api.results_done([receipt for _, receipt in collected])
+    for key, _ in collected:
+        verdicts[key] += ", acked"
     return verdicts
 
 
-def copy_result_here(api: Api, folder: Path, name: str) -> str:
+def fetch_checkpoints(api: Api, jobs: set[str]) -> dict[str, bytes]:
     """
-    The finished checkpoint of the job onto the local disk, unless a finished local copy with at least as many
-    records is already here (in the folder or put aside in its zpracovano/). A verdict starting with
-    "NOT acked" means the data is not safely here.
+    The store's checkpoints of these jobs, unzipped; a job without one is absent. More than FEW_CHECKPOINTS come
+    in one read of the whole store (341 checkpoints were 8.5 MB and 0.23 s on 15 Oct 2026), fewer one by one.
+    """
+    if len(jobs) > FEW_CHECKPOINTS:
+        return {job: gzip.decompress(blob) for job, blob in api.checkpoint_blobs().items() if job in jobs and blob}
+    found = {job: api.fetch_checkpoint(job) for job in jobs}
+    return {job: data for job, data in found.items() if data is not None}
+
+
+def copy_result_here(folder: Path, name: str, data: bytes | None) -> str:
+    """
+    The finished checkpoint of the job (`data`, the store's copy unzipped, None when the store has none) onto
+    the local disk, unless a finished local copy with at least as many records is already here (in the folder
+    or put aside in its zpracovano/). A verdict starting with "NOT acked" means the data is not safely here.
     """
     if name == "?":
         return "NOT acked: the message carries no job name"
 
     path = folder / f"{name}.json"
     local = max((read_finished(p) for p in (path, folder / "zpracovano" / path.name)), key=record_count, default=None)
-    data = api.fetch_checkpoint(name)
     if data is None:
         return "already here" if local is not None else "NOT acked: no checkpoint in the store and none here"
 
@@ -502,6 +529,10 @@ class Api:
         if os.environ.get("VOYNICH_OFFLINE") or not path.exists():
             return None
         return cls.from_config(path)
+
+    def clone(self) -> Api:
+        """The same client with a connection of its own, for another thread."""
+        return replace(self, link=[])
 
     @classmethod
     def from_config(cls, path: Path = CONFIG) -> Api:
@@ -566,6 +597,10 @@ class Api:
     def version(self) -> str:
         """The rfox_api version installed on the server, e.g. "0.6.19"."""
         return self.call("GET", "/version")
+
+    def server_has(self, since: tuple[int, ...]) -> bool:
+        """Whether the server's rfox_api is at least `since`, e.g. (0, 6, 22)."""
+        return tuple(int(part) for part in self.version().split(".")) >= since
 
     def stats(self) -> dict:
         """{"visible", "in_flight", "empty", "topics": {topic: {"visible", "in_flight"}}}; a topic without messages is absent."""
@@ -641,19 +676,28 @@ class Api:
         return self.call("POST", f"/queue/sqs/{RESULTS}/messages", [{"content": json.dumps(body, ensure_ascii=False), "topic": "", "timeout": 0}])["receipts"][0]
 
     def results(self) -> list[tuple[str, dict]]:
-        """Every message of the results queue, read and put straight back."""
-        return self._read_all(RESULTS)
+        """
+        The messages of the results queue (up to PEEK_LIMIT, the rest on the next call) in one read that takes
+        none of them.
+        """
+        msgs = self.call("GET", f"/queue/sqs/{RESULTS}/peek" + query(amount=PEEK_LIMIT))
+        return [(m["receipt"], json.loads(m["content_str"])) for m in msgs]
 
     def result_done(self, receipt: str) -> None:
         """
-        A result collected: its message leaves the results queue. Every message is taken so the receipt is in
-        flight for the delete, and the others go back: with timeout 0 a taken message never returns by itself.
+        A result collected: its message leaves the results queue. The server deletes a message in any state,
+        visible too (SimpleSqliteQueue.ack, read 16 Oct 2026 in 0.6.21), so nothing is taken first.
         """
-        taken = self._read_all(RESULTS, keep=False)
-        for r, _ in taken:
-            if r != receipt:
-                self.call("POST", f"/queue/sqs/{RESULTS}/message/{r}/put_back")
         self.call("DELETE", f"/queue/sqs/{RESULTS}/message/{receipt}")
+
+    def results_done(self, receipts: list[str]) -> None:
+        """Results collected: one request where the server has the batch ack, else one DELETE each on PARALLEL threads."""
+        if not receipts:
+            return
+        if self.server_has(BATCH_ACK_SINCE):
+            self.call("POST", f"/queue/sqs/{RESULTS}/messages/ack", {"receipts": receipts})
+            return
+        run_concurrently(self, lambda api, receipt: api.result_done(receipt), receipts)
 
     def _read_all(self, queue: str, keep: bool = True) -> list[tuple[str, dict]]:
         taken = []
@@ -725,6 +769,11 @@ class Api:
         except urllib.error.HTTPError as error:
             if error.code != 404:
                 raise
+
+    def kv_delete_many(self, keys: list[str]) -> None:
+        """The keys deleted in one atomic request (`/kv/_batch`); a key that is not there is no error."""
+        if keys:
+            self.call("POST", "/kv/_batch", {"operations": [{"op": "delete", "key": key} for key in keys]})
 
     def kv_keys(self, prefix: str) -> list[str]:
         return self.call("GET", "/kv/" + query(prefix=prefix))
@@ -976,8 +1025,27 @@ class Api:
 
     def forget_job(self, job: str) -> None:
         """Written up and put aside: nothing of it stays in the store."""
-        for key in (f"voynich/checkpoint/{job}", f"voynich/status/{job}", f"voynich/inflight/{job}", f"voynich/heartbeat/{job}"):
-            self.kv_delete(key)
+        self.forget_jobs([job])
+
+    def forget_jobs(self, jobs: list[str]) -> None:
+        """forget_job for many jobs in one request."""
+        self.kv_delete_many([f"voynich/{kind}/{job}" for job in jobs for kind in ("checkpoint", "status", "inflight", "heartbeat")])
+
+
+def run_concurrently(api: Api, work: Callable[[Api, str], object], items: list[str]) -> None:
+    """
+    work(client, item) for every item on PARALLEL threads, each thread with a clone of the client: one Api keeps
+    one connection and is not thread-safe. The first failure is raised once the others have run.
+    """
+    local = threading.local()
+
+    def run(item: str) -> object:
+        if not hasattr(local, "api"):
+            local.api = api.clone()
+        return work(local.api, item)
+
+    with ThreadPoolExecutor(max_workers=PARALLEL) as pool:
+        list(pool.map(run, items))
 
 
 def query(**params: object) -> str:

@@ -49,9 +49,10 @@ class FakeApi:
     def add_jobs(self, lines, topic):
         self.added += lines
 
-    def forget_job(self, job):
-        self.forgotten.append(job)
-        self.store.pop(job, None)
+    def forget_jobs(self, jobs):
+        for job in jobs:
+            self.forgotten.append(job)
+            self.store.pop(job, None)
 
 
 def programs_list(path, n):
