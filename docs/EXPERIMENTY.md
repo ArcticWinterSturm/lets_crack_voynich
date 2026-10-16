@@ -1308,14 +1308,14 @@ Stroj ze [stránky teorie](../remotefox/remotefox_teorie.md#latinka-na-rade-post
 
 **Výsledek (15. 10., 21:20): ne.** ofr `v1_page`, `v13_page`, `v13_pageline` (12 seedů) a latina `v13_page`: kontrola prošla (+0,39 až +0,50), rukopis −0,01 až +0,04.
 
-**Výsledek (16. 10., 03:23): ne, dvakrát nerozhodnuto, střední angličtina slabé.** `v13_page` a `v13_pageline` pro mhg, oldczech, frm, enhg, me, castilian, occitan, italianmed (16 běhů):
+**Výsledek (16. 10., 03:23; italianmed `page` s 12 seedy 04:21): ne, jednou nerozhodnuto (frm `page`), střední angličtina slabé.** `v13_page` a `v13_pageline` pro mhg, oldczech, frm, enhg, me, castilian, occitan, italianmed (16 běhů):
 
 | jazyk | varianta | kontrola: stavy / nula / zisk, otočení | rukopis: stavy / nula / zisk (rozpětí) | verdikt |
 |---|---|---|---|---|
 | castilian | page | 3,10 / 3,69 / +0,59, 6 z 6, prošla | 3,40 / 3,39 / −0,01 (0,06) | ne |
 | enhg | page | 3,15 / 3,60 / +0,45, 6 z 6, prošla | 3,30 / 3,35 / +0,04 (0,08) | ne |
 | frm | page | 3,01 / 3,64 / +0,62, 6 z 6, prošla | 3,23 / 3,29 / +0,06 (0,03; 12 seedů) | nerozhodnuto |
-| italianmed | page | 3,14 / 3,76 / +0,62, 6 z 6, prošla | 3,46 / 3,52 / +0,05 (0,02) | nerozhodnuto |
+| italianmed | page | 3,14 / 3,76 / +0,62, 6 z 6, prošla | 3,46 / 3,47 / +0,00 (0,01; 12 seedů) | ne |
 | me | page | 3,36 / 3,79 / +0,42, 6 z 6, neprošla | 3,44 / 3,50 / +0,06 (0,09) | slabé |
 | mhg | page | 3,21 / 3,52 / +0,32, 6 z 6, prošla | 3,30 / 3,31 / +0,01 (0,08) | ne |
 | occitan | page | 3,28 / 3,70 / +0,42, 6 z 6, prošla | 3,42 / 3,41 / −0,00 (0,03) | ne |

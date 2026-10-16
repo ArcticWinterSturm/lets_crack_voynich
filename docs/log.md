@@ -167,3 +167,9 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - kontrola: zasazené otočení 67/67 (stupeň 1, tři recepty), pár 66/66 (stupeň 2), zasazené texty 100 % (stupeň 4); běh 388 / 411 / 323 s
 - medián 13 proti 4 z 03:34 byl artefakt 708 mrtvých řádků
 - → brána prošla; do fronty 3 řezy × `ete`/`eet`/`tee` × žíhané 3a/3b s mnoha seedy, seznamy v1 a v2; I126 ⚠ do jejich doběhnutí
+
+### 16. 10. 04:21 · Stroj podle teorie, italianmed `page` s 12 seedy (`lamac_teorie.py`, přehled po kusech; voynich-bf)
+- 32 kusů navíc (stavy + 3 nuly, seedy 4 až 11) spojeno se 32 kusy seedů 0 až 3 ze `zpracovano/`; z fáze nejlepší seed
+- rukopis: stavy 3,464 / nuly 3,464, 3,466, 3,477 (průměr 3,469) / zisk +0,00, rozpětí 0,013; jeden klíč bez kola 3,38
+- kontrola (seedy 0 až 3): stavy 3,14 / nula 3,76 / +0,62, otočení 6 z 6, prošla
+- → I123: italianmed `page` ne (dřív nerozhodnuto +0,05 při 0,02 ze 4 seedů); nerozhodnuté zůstává jen `page` frm

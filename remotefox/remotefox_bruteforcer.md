@@ -60,7 +60,7 @@ Všechny čtyři kontroly prošly (zisk +0,39 až +0,50, klíč zpět), takže k
 | `o2_v13_page_s6_castilian` | 3,10 / 3,69 / +0,59 | 6 z 6 | 3,33 / 3,40 / 3,39 / −0,01 (0,06) | **ne** |
 | `o2_v13_page_s6_enhg` | 3,15 / 3,60 / +0,45 | 6 z 6 | 3,20 / 3,30 / 3,35 / +0,04 (0,08) | **ne** |
 | `o2_v13_page_s6_frm` | 3,01 / 3,64 / +0,62 | 6 z 6 | 3,19 / 3,23 / 3,29 / +0,06 (0,03; 12 seedů) | **nerozhodnuto** |
-| `o2_v13_page_s6_italianmed` | 3,14 / 3,76 / +0,62 | 6 z 6 | 3,38 / 3,46 / 3,52 / +0,05 (0,02) | **nerozhodnuto** |
+| `o2_v13_page_s6_italianmed` | 3,14 / 3,76 / +0,62 | 6 z 6 | 3,38 / 3,46 / 3,47 / +0,00 (0,01; 12 seedů) | **ne** |
 | `o2_v13_page_s6_me` | 3,36 / 3,79 / +0,42, neprošla (stavy nad dnem 3,08 + 0,25) | 6 z 6 | 3,34 / 3,44 / 3,50 / +0,06 (0,09) | **slabé** |
 | `o2_v13_page_s6_mhg` | 3,21 / 3,52 / +0,32 | 6 z 6 | 3,19 / 3,30 / 3,31 / +0,01 (0,08) | **ne** |
 | `o2_v13_page_s6_occitan` | 3,28 / 3,70 / +0,42 | 6 z 6 | 3,34 / 3,42 / 3,41 / −0,00 (0,03) | **ne** |
@@ -74,7 +74,7 @@ Všechny čtyři kontroly prošly (zisk +0,39 až +0,50, klíč zpět), takže k
 | `o2_v13_pageline_s6_occitan` | 3,28 / 3,69 / +0,41 | 248 z 248 | 3,27 / 3,47 / 3,44 / −0,02 (0,03) | **ne** |
 | `o2_v13_pageline_s6_oldczech` | 3,22 / 3,42 / +0,20 | 248 z 248 | 3,03 / 3,30 / 3,30 / −0,00 (0,07) | **ne** |
 
-Kontrola prošla u 14 z 16 (zisk +0,16 až +0,67, otočení 6 z 6 a 248 z 248); střední angličtina neprošla v obou variantách (stavy 3,36 nad dnem zasazeného klíče), proto **slabé**. Rukopis: 12× **ne** (zisk −0,02 až +0,04), `page` frm +0,06 při rozpětí 0,03 (12 seedů) a `page` italianmed +0,05 při rozpětí 0,02 **nerozhodnuto**: nad nulami, ale pod 0,10, které vrací zasazený klíč. Kolo čte všude hůř než jeden klíč bez kola (kolo 3,23 až 3,54 proti bez kola 3,03 až 3,40). → FAKTA I123.
+Kontrola prošla u 14 z 16 (zisk +0,16 až +0,67, otočení 6 z 6 a 248 z 248); střední angličtina neprošla v obou variantách (stavy 3,36 nad dnem zasazeného klíče), proto **slabé**. Rukopis: 13× **ne** (zisk −0,02 až +0,04; `page` italianmed s 12 seedy +0,00 při rozpětí 0,01), `page` frm +0,06 při rozpětí 0,03 (12 seedů) **nerozhodnuto**: nad nulami, ale pod 0,10, které vrací zasazený klíč. Kolo čte všude hůř než jeden klíč bez kola (kolo 3,23 až 3,54 proti bez kola 3,03 až 3,40). → FAKTA I123.
 
 ## Hrubá síla přes postupy na kole (I120)
 
