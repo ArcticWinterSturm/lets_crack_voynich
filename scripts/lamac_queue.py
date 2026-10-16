@@ -124,7 +124,7 @@ LOG_EVERY = 60
 METRIC_FAILURE_EVERY = 3600
 LOG_TAIL: deque[str] = deque(maxlen=LOG_LINES)
 CODE_DIR = Path(__file__).resolve().parent
-SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py"}
+SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py", "sito_stateful:": "sito_stateful.py"}
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 # lamac_sito.MEASURE_MARK, not imported: the sieve pulls in every measure module (test_lamac_sito checks they agree)
 SIEVE_MEASURE_MARK = "_m3"
@@ -887,6 +887,8 @@ def job_name(job: list[str]) -> str:
         return f"sito_{'plant_' if '--plant' in values else ''}{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}_c{values.get('--cuts', '23').replace('+', '-')}" + (f"_{values['--tag']}" if values.get("--tag") else "") + SIEVE_MEASURE_MARK
     if job and job[0] == "solver:":
         return f"solver_c{values.get('--cuts', '23').replace('+', '-')}_{values.get('--bench', 'ete')}_{solver_list_tag(values.get('--programs'))}_{values.get('--rung', '3a')}_s{values.get('--seed', '0')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
+    if job and job[0] == "sito_stateful:":
+        return "sitostav_" + ("control" if "--control" in job else f"{values.get('--shard', '0')}of{values.get('--shards', '600')}") + f"_{values.get('--lang', 'ofr')}"
     if job and job[0] == "hruba:":
         return f"hruba_{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
     if job and job[0] == "jadro:":
