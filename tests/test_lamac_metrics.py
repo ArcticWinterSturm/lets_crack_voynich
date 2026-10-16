@@ -167,7 +167,7 @@ def test_chart_has_one_group_per_host_hour_labels_and_whole_core_ticks():
     assert re.findall(r'text-anchor="end">([\d,]+)<', svg) == ["0", "2", "4", "6", "8"]
     vps = svg.split('data-host="vps">')[1].split("</g>")[0]
     assert vps.count("<path") == 1 and 'class="running"' in vps
-    assert "13:00–14:00: rpi5 3,0 · vps 4,0 · celkem 7,0 jader" in svg
+    assert "13:00–14:00: rpi5 3.0 · vps 4.0 · total 7.0 cores" in svg
 
 
 def test_axis_step_is_round_and_covers_the_peak():
@@ -179,25 +179,28 @@ def test_axis_step_is_round_and_covers_the_peak():
 def test_dashboard_section_table_total_and_chart(monkeypatch):
     api = FakeMetricsApi(today_points())
     machines = {"rpi5": {"running": 3, "slots": 4, "available_mb": 2048, "time": time.time(), "nice": 10}}
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(api, machines))
-    html = lamac_dashboard.core_time_html()
-    assert html.startswith("<section><h2>Výpočetní čas</h2>")
-    assert '<tr class=""><td>rpi5</td><td class="num">3</td><td class="num">1,0</td><td class="num">11,0</td></tr>' in html
+    view = view_with(api, machines)
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    html = lamac_dashboard.core_time_html(view, lamac_dashboard.pool_hosts(view))
+    assert html.startswith("<section><h2>Core time</h2>")
+    assert '<tr class=""><td>rpi5</td><td class="num">3</td><td class="num">1.0</td><td class="num">11.0</td></tr>' in html
     assert '<td>kamos1</td><td class="num">–</td>' in html
-    assert '<tr class="total"><td>celkem</td><td class="num">3</td><td class="num">3,0</td><td class="num">13,0</td></tr>' in html
+    assert '<tr class="total"><td>total</td><td class="num">3</td><td class="num">3.0</td><td class="num">13.0</td></tr>' in html
     assert html.count('<g class="host') == 2 and "<svg" in html and "<script" not in html
 
 
 def test_dashboard_section_says_nothing_yet_and_vanishes_when_the_api_fails(monkeypatch):
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(FakeMetricsApi({})))
-    assert "metriky zatím nic" in lamac_dashboard.core_time_html()
+    view = view_with(FakeMetricsApi({}))
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    assert "no metrics yet" in lamac_dashboard.core_time_html(view, ["rpi5"])
 
     class DownApi(FakeMetricsApi):
         def metric_values(self, name, since=None, tags=None, limit=1000):
             raise OSError("down")
 
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(DownApi({})))
-    assert lamac_dashboard.core_time_html() == ""
+    view = view_with(DownApi({}))
+    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    assert lamac_dashboard.core_time_html(view, ["rpi5"]) == ""
 
 
 QUEUE = lamac_metrics.METRIC_QUEUE
@@ -259,42 +262,37 @@ def test_queue_chart_has_one_group_per_topic_and_the_in_flight_line():
     line = re.search(r'<path class="inflight" d="([^"]*)"', svg).group(1)
     assert line.count("M") == 1 and line.count("L") == n - 11
     assert re.findall(r'text-anchor="middle">(\d\d)<', svg) == ["15", "18", "21", "00", "03", "06", "09", "12"]
-    assert re.findall(r'text-anchor="end">([^<]+)<', svg)[-1] == "úloh"
-    assert "13:30: čeká 30 (síto 20 · hrubá síla 10) · běží 4" in svg
-    assert "13:40: nic nezaznamenáno" in svg
+    assert re.findall(r'text-anchor="end">([^<]+)<', svg)[-1] == "jobs"
+    assert "13:30: waiting 30 (sito 20 · hruba 10) · in flight 4" in svg
+    assert "13:40: nothing recorded" in svg
 
 
 def test_queue_section_from_recorded_snapshots(monkeypatch, tmp_path):
     api = FakeMetricsApi({})
     now = time.time()
     lamac_metrics.record_queue(api, {**COUNTS, "topics": {**COUNTS["topics"], "skipped": {"visible": 3}}}, tmp_path / "s", now - 120)
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(api))
-    html = lamac_dashboard.queue_chart_html()
-    assert html.startswith('<section><h2>Fronta v čase</h2><p class="hint">')
+    html = lamac_dashboard.queue_chart_html(view_with(api))
+    assert html.startswith("<section><h2>Queue over time</h2><h3>")
     assert html.count('<g class="topic') == 3 and 'class="inflight"' in html
-    assert ">síto<" in html and ">hrubá síla<" in html and ">odložené<" in html and "běží (vzaté stroji)" in html
-    assert "Zaznamenává se od" in html
+    assert ">sito<" in html and ">hruba<" in html and ">skipped<" in html and "in flight</span>" in html
     assert api.calls[-1] == ("values", QUEUE, lamac_metrics.queue_bucket_starts(now)[0], None)
 
 
 def test_queue_section_says_nothing_yet_and_vanishes_when_the_api_fails(monkeypatch):
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(FakeMetricsApi({})))
-    assert "zatím nic" in lamac_dashboard.queue_chart_html()
+    assert "nothing recorded yet" in lamac_dashboard.queue_chart_html(view_with(FakeMetricsApi({})))
 
     class DownApi(FakeMetricsApi):
         def metric_values(self, name, since=None, tags=None, limit=1000):
             raise OSError("down")
 
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(DownApi({})))
-    assert lamac_dashboard.queue_chart_html() == ""
+    assert lamac_dashboard.queue_chart_html(view_with(DownApi({}))) == ""
 
 
 def run_generator(monkeypatch, tmp_path, api, *flags) -> str:
     view = view_with(api)
     view.counts = COUNTS
     monkeypatch.setattr(lamac_prehled, "store", lambda: view)
-    monkeypatch.setattr(lamac_prehled, "load_rows", lambda stale: [])
-    monkeypatch.setattr(lamac_prehled, "put_aside_shards", lambda family: [])
+    monkeypatch.setattr(lamac_dashboard, "SUMMARY_CACHE", tmp_path / "summaries.json")
     out = tmp_path / "dash.html"
     monkeypatch.setattr(sys, "argv", ["lamac_dashboard.py", "--out", str(out), *flags])
     lamac_dashboard.main()
@@ -321,5 +319,5 @@ def test_failed_write_is_a_notice_and_the_page_still_renders(monkeypatch, tmp_pa
             raise OSError("connection refused")
 
     page = run_generator(monkeypatch, tmp_path, DownApi({}))
-    assert '<p class="notice">fronta v čase se nezapsala: connection refused</p>' in page
-    assert "<h2>Fronta v čase</h2>" not in page and "<h2>Stroje</h2>" in page
+    assert '<p class="notice">queue over time not recorded: connection refused</p>' in page
+    assert "<h2>Queue over time</h2>" not in page and "<h2>Machines</h2>" in page

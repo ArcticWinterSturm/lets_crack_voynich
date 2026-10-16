@@ -1,55 +1,58 @@
 """
-The overview of the breakers (lamac_prehled.py) as one static HTML page: the machines as a table, the running
-jobs per machine with their bars, times and hope, the queue, the results (brute force, sieve per cuts, pieces of
-theories) and the finished jobs last. The data and the Czech sentences are lamac_prehled's; this script only
-renders them. The page is self-contained (inline CSS, no JavaScript) and reloads itself every 30 s.
+The breakers' operations page, one static HTML file that reloads itself every 30 s: the machines (slots, memory,
+beat, pause) with their cores as a honeycomb, what runs where, the queue by topic and by family, the in-flight
+messages, the DLQ and the results waiting to be collected, the core time and the queue over 24 hours. Under it one
+compact block per ACTIVE family (a family with jobs waiting or in flight): done / running / waiting, an estimate
+of its end and its numbers so far. Finished families are one line of links to their write-ups (FAMILIES); their
+checkpoints are never read.
 
-It always runs once and exits 0, also when the store does not answer: the page then says so and shows the last
-state of the local checkpoints.
+Cost: a checkpoint of an active family is summarised once per (path, mtime, size) into SUMMARY_CACHE (summarize);
+a store copy is downloaded into lamac_prehled's CHECKPOINT_CACHE only when lamac_prehled.cache_is_due says so,
+and more than lamac_prehled.SINGLE_FETCHES due copies of a family come in one request. A run in which no
+checkpoint changed parses none and reads the API in about 25 requests.
+
+It always runs once and exits 0, also when the store does not answer: the page then says so.
 
 Run from data/:
-    PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/lamac_dashboard.py [--out lamac_dashboard.html] [--stale 9] [--no-record-queue]
+    ~/voynich_venv/bin/python3 ../scripts/lamac_dashboard.py [--out lamac_dashboard.html] [--no-record-queue]
 
-Each run also records the queue for the chart "Fronta v čase" (lamac_metrics.record_queue: one snapshot a minute
-at most, the time of the last one in `<out>.queue_stamp`); --no-record-queue only reads. Only this generator writes;
-the terminal overview does not. A failed write is a notice on the page, never a crash.
-
-Every 30 s: `watch -n 30 <the command above>` in a terminal, or a systemd user timer (OnUnitActiveSec=30s) with a
-oneshot service running the command. The output is a plain file and can be copied to any static web host.
+Each run also records the queue for the chart "Queue over time" (lamac_metrics.record_queue: one snapshot a
+minute at most, the time of the last one in `<out>.queue_stamp`); --no-record-queue only reads. On the Pi a
+systemd user timer (voynich-lamac-dashboard.timer) runs it every 30 s.
 """
 
 from __future__ import annotations
 
-import re
+import gzip
 import html
+import json
 import math
 import time
-import base64
 import argparse
 import datetime
-import textwrap
-import functools
 import itertools
 import lamac_metrics
 import lamac_prehled
 from pathlib import Path
 from lamac_prehled import Row
+from collections import Counter
+from dataclasses import dataclass
+from lamac_prehled import StoreView
 from collections.abc import Callable
 
 DEFAULT_OUT = lamac_prehled.DATA / "lamac_dashboard.html"
+SUMMARY_CACHE = lamac_prehled.CHECKPOINT_CACHE / "dashboard_summaries.json"
+SUMMARY_VERSION = 2
 REFRESH_SECONDS = 30
-BAR_GLYPHS = re.compile(r"[█░]{4,}")
-BALL_GLYPHS = re.compile(r"[●○]{4}|·{4}")
-JOB_IN_PARENS = re.compile(r"\(([a-z][a-z0-9.\-]*_[a-z0-9_.\-]*)\)")
-LEVEL_WORDS = {0: "žádná", 1: "nejasná", 2: "malá", 3: "je", 4: "velká", None: "neví"}
-STORE_DOWN = "store nedostupný, poslední stav z lokálních checkpointů"
+STORE_DOWN = "the store does not answer: nothing to show"
+WRITEUPS = "../site/d/docs/rodiny"
+TOP = 5
 CHART_WIDTH = 1100
-CHART_HEIGHT = 220
+CHART_HEIGHT = 200
 CHART_MARGIN = {"left": 34, "right": 6, "top": 10, "bottom": 22}
 PLOT_AREA = (CHART_MARGIN["left"], CHART_MARGIN["top"], CHART_WIDTH - CHART_MARGIN["left"] - CHART_MARGIN["right"], CHART_HEIGHT - CHART_MARGIN["top"] - CHART_MARGIN["bottom"])
 SERIES_SLOTS = 8
 QUEUE_TOPICS = ("sito", "hruba", "hruba_v2", "pomalu", "cpu", "test", "skipped")
-QUEUE_TOPIC_WORDS = {"sito": "síto", "hruba": "hrubá síla", "hruba_v2": "hrubá síla v2", "pomalu": "teorie/pomalé", "skipped": "odložené"}
 HEX_ACROSS = 26.0
 HEX_RADIUS = 15.0
 HEX_HUE_START = 120
@@ -58,332 +61,473 @@ HEX_SATURATION_LIGHTNESS = "70%,45%"
 HEX_LABEL_HEIGHT = 16.0
 HEX_CLUSTER_GAP = 22.0
 HEX_LABEL_CHAR = 6.2
-ICONS = Path(__file__).resolve().parent.parent / "images" / "lamac" / "icons"
-FLOW_ICONS = ("server", "laptop", "cloud", "queue", "database", "chart", "terminal", "robot", "browser", "box", "folder", "notepad")
-FLOW_WIDTH = 1100
-FLOW_ICON = 40
-FLOW_LINE = 14
-FLOW_WRAP = 36
-FLOW_MACHINES_TOP = 470
-FLOW_HEX_ACROSS = 12.0
-FLOW_HEX_RADIUS = 7.0
-FLOW_ORDER_ARGUMENT = 16
+
+
+@dataclass(frozen=True)
+class Family:
+    """A breaker family: its job names start with `prefix`, its queue lines with `line`; its write-up is docs/rodiny/<writeup>.md."""
+
+    prefix: str
+    line: str
+    title: str
+    writeup: str
+
+
+FAMILIES = (
+    Family("f66r_", "f66r_stateful:", "Rosetta: stateful wheel on f66r", "stateful_wheel"),
+    Family("sitostav_", "sito_stateful:", "sieve with state, fingerprints", "sito_stavove"),
+    Family("sito_", "sito:", "sieve of wheel programs", "sito"),
+    Family("solver_", "solver:", "reverse solver", "solver"),
+    Family("hruba_", "hruba:", "brute force over wheel programs", "hruba_sila"),
+    Family("teorie_", "teorie:", "theories of the wheel", "teorie"),
+    Family("jadro_", "jadro:", "word core as a letter or syllable", "jadro"),
+)
+OTHER = Family("", "", "other breakers", "README")
 
 
 def main() -> None:
     args = parse_args()
     out = Path(args.out)
-    rows = lamac_prehled.load_rows(args.stale)
-    notice = record_queue(out.with_name(out.name + ".queue_stamp")) if args.record_queue else ""
-    page = render_page(rows, store_up=lamac_prehled.store() is not None, notice=notice)
+    view = lamac_prehled.store()
+    notice = record_queue(view, out.with_name(out.name + ".queue_stamp")) if args.record_queue and view is not None else ""
+    summaries = Summaries(SUMMARY_CACHE)
+    page = render_page(view, summaries, notice)
+    summaries.save()
     write_atomically(out, page)
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--out", default=str(DEFAULT_OUT), help="the HTML file to write (default data/lamac_dashboard.html)")
-    p.add_argument("--stale", type=int, default=9, help="minutes after which a status without progress counts as quiet")
     p.add_argument("--record-queue", action=argparse.BooleanOptionalAction, default=True, help="write the queue snapshot for the chart (default on)")
     return p.parse_args()
 
 
-def record_queue(stamp: Path) -> str:
+def record_queue(view: StoreView, stamp: Path) -> str:
     """The queue's snapshot written to the metrics; the page's notice when that failed, else empty."""
-    view = lamac_prehled.store()
-    if view is None:
-        return ""
-
     try:
         lamac_metrics.record_queue(view.api, view.counts, stamp, time.time())
     except (OSError, ValueError) as e:
-        return f"fronta v čase se nezapsala: {e}"
+        return f"queue over time not recorded: {e}"
     return ""
 
 
-def render_page(rows: list[Row], store_up: bool, notice: str = "") -> str:
-    """The whole page: header, the flow picture, machines, running jobs, queue, results, finished jobs."""
+def render_page(view: StoreView | None, summaries: Summaries, notice: str = "") -> str:
+    """The whole page; without the store only the header with the notice."""
     generated = time.strftime("%Y-%m-%d %H:%M:%S")
+    if view is None:
+        body = [header_html(None, [], generated, STORE_DOWN)]
+        return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, body="\n".join(body))
+
+    hosts = pool_hosts(view)
+    running = running_rows(view)
+    active = active_families(view)
     body = [
-        header_html(rows, generated, store_up, notice),
-        INTRO,
-        flow_html(rows, generated),
-        machines_html(),
-        core_time_html(),
-        queue_chart_html(),
-        queue_html(rows),
-        jobs_html(rows),
-        results_html(rows),
-        finished_html(rows),
+        header_html(view, running, generated, notice),
+        machines_html(view, hosts, running),
+        running_html(running),
+        queue_html(view),
+        families_html(view, active, running, summaries),
+        finished_families_html(active),
+        core_time_html(view, hosts),
+        queue_chart_html(view),
     ]
     return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, body="\n".join(part for part in body if part))
 
 
-def header_html(rows: list[Row], generated: str, store_up: bool, notice: str = "") -> str:
-    """The summary line of the terminal header, the queue counts, the machines that fell out."""
-    head = lamac_prehled.header_lines(rows)
-    summary = head[0][10:].partition("   naděje:")[0]
-    others = [line.strip() for line in head[1:] if line.startswith("   fronta:") or " vypadl: " in line]
-    out = [f'<header><h1>Lamač: přehled</h1><p class="when">vygenerováno {esc(generated)} · obnova po {REFRESH_SECONDS} s</p>']
-    if not store_up:
-        out.append(f'<p class="notice">{esc(STORE_DOWN)}</p>')
-    if notice:
-        out.append(f'<p class="notice">{esc(notice)}</p>')
-    out.append(f'<p class="summary">{esc(summary)}</p>')
-    out += [f'<p class="{"warn" if "←" in line or "vypadl" in line else "line"}">{esc(line)}</p>' for line in others]
-    out.append("</header>")
-    return "\n".join(out)
-
-
-def flow_html(rows: list[Row], generated: str) -> str:
-    """The breaker's architecture (images/lamac/architektura.svg) drawn live: nothing without the store."""
-    view = lamac_prehled.store()
-    if view is None:
-        return ""
-    svg = flow_svg(view, rows, generated[-8:], read_orders(view))
-    return f'<section><h2>Jak to teče</h2>{hint("flow")}<div class="scroll">{svg}</div></section>'
-
-
-def read_orders(view: lamac_prehled.StoreView) -> tuple[dict, dict] | None:
-    """(pending orders, last answers) per machine, both under `voynich/command` in one request; None when it fails."""
-    try:
-        values = view.api.kv_values("voynich/command")
-    except (OSError, ValueError):
-        return None
-
-    pending = {key.removeprefix("voynich/command/"): v for key, v in values.items() if key.startswith("voynich/command/") and isinstance(v, dict)}
-    answered = {key.removeprefix("voynich/command_ack/"): v for key, v in values.items() if key.startswith("voynich/command_ack/") and isinstance(v, dict)}
-    return pending, answered
-
-
-def flow_svg(view: lamac_prehled.StoreView, rows: list[Row], clock: str, orders: tuple[dict, dict] | None) -> str:
-    """
-    A fixed layout in a FLOW_WIDTH-wide viewBox: the Pi on top, rfox_api's three stores under it, the overview
-    and the storage on the right, the machines in a row at the bottom. Every number is a value the page prints
-    elsewhere: the header's queue line, the machines table and its total, the finished jobs' title.
-    """
-    counts = view.counts
-    hosts = pool_hosts(view)
-    busy, slots, alive = lamac_prehled.pool_cores(view.machines)
-    paused = sum(1 for beat in view.machines.values() if beat and beat.get("state") == "paused")
-    families = lamac_prehled.queue_families().strip().removeprefix("(").removesuffix(")")
-    finished = lamac_prehled.finished_lines(rows, 10**6)
-    pool = lamac_prehled.pool_core_time()
-    machines, machines_height = flow_machines(hosts, view.machines, [r for r in rows if r.order == 0])
-    height = FLOW_MACHINES_TOP + machines_height
-
-    queue_lines = ["fronta voynich_lamac", f"čeká {counts['ceka']}", *textwrap.wrap(families, FLOW_WRAP, max_lines=3, placeholder=" …")]
-    queue_lines += [f"v letu {counts['bezi']} · k vyzvednutí {counts['vysledky']}", f"pády (DLQ) {counts['dlq']}"]
-    kv_lines = ["kv", f"strojů {len(hosts)} · pozastaveno {paused}"]
-    kv_lines += ["rozkazy" if orders is None else f"čekajících rozkazů {len(orders[0])}", "balík kódu · checkpointy"]
-    metric_lines = ["metriky", f"počítá teď {busy}/{slots} jader"]
-    if pool is not None and pool.ticks:
-        moment, cores = last_round(pool.ticks)
-        metric_lines.append(f"10 min do {time.strftime('%H:%M', time.localtime(moment))}: Ø {decimal(cores)} jader")
-    metric_lines.append("jádro-čas · fronta v čase")
-
-    nodes = [
-        flow_group(10, 8, 660, 172, "Pi (rpi5)"),
-        flow_group(60, 232, 800, 186, "rfox_api", end=True),
-        '<use href="#fl-cloud" x="70" y="238" width="30" height="30"/>',
-        flow_group(10, FLOW_MACHINES_TOP, FLOW_WIDTH - 20, machines_height - 4, f"Stroje: počítá {busy} jader z {slots} na {alive} strojích"),
-        flow_node(80, 34, "notepad", ["zápisy, stránky"], "Claude ověří výpis a zapíše výsledek do EXPERIMENTY, FAKTA, ZMENY a stránek projektu."),
-        flow_node(250, 34, "folder", ["data/checkpoints/", finished[0].strip("─ ") if finished else "nic nečeká na zápis"], "Hotové úlohy vyzvednuté z fronty výsledků (collect-results); čekají, až je Claude ověří a zapíše."),
-        flow_node(430, 34, "terminal", ["řídicí rovina", "lamac_api.py", *last_order_lines(orders)], "lamac_api.py: add (úlohy do fronty) · deploy · pause · nice · slots · drain (rozkazy strojům přes kv)"),
-        flow_node(590, 34, "robot", ["Claude", "hodinová kontrola"], "Claude jednou za hodinu projde frontu, výsledky a pády a sype další úlohy."),
-        flow_node(960, 34, "browser", ["přehled", "lamac_dashboard.py", f"obnoveno {clock}"], "Tahle stránka: na Pi ji co 30 s přegeneruje časovač z API rfox_api."),
-        flow_node(1040, 300, "box", ["storage", "bootstrap ·", "datový balík"], "storage: bootstrap nového stroje a datový balík (korpusy), který si runner stáhne při připojení."),
-        flow_node(230, 250, "queue", queue_lines, f"Fronta voynich_lamac: čeká {counts['ceka']}" + (f" ({families})" if families else "") + f"; v letu {counts['bezi']}; výsledků k vyzvednutí {counts['vysledky']}; DLQ {counts['dlq']}"),
-        flow_node(470, 250, "database", kv_lines, "kv: balík kódu, seznam strojů, pauzy, rozkazy a jejich odpovědi, checkpointy rozdělaných úloh, tepy."),
-        flow_node(700, 250, "chart", metric_lines, "metriky: jádro-čas, který hlásí runnery, a fronta v čase, kterou zapisuje tahle stránka."),
-    ]
-    edges = [
-        flow_edge([(566, 54), (456, 54)], ["ovládá"], (511, 47)),
-        flow_edge([(226, 54), (104, 54)], ["Claude ověří", "a zapíše"], (165, 34)),
-        flow_edge([(420, 134), (420, 200), (250, 200), (250, 246)], ["add"], (335, 195)),
-        flow_edge([(440, 134), (440, 200), (470, 200), (470, 246)], ["rozkazy"], (476, 222), anchor="start"),
-        flow_edge([(210, 246), (210, 108)], ["collect-results", f"k vyzvednutí {counts['vysledky']}"], (204, 190), back=True, anchor="end"),
-        flow_edge([(960, 122), (960, 270), (724, 270)], ["čte API co 30 s,", "píše frontu v čase"], (968, 190), both=True, anchor="start"),
-        flow_edge([(1040, 388), (1040, FLOW_MACHINES_TOP - 2)], ["připojení stroje"], (1034, 446), anchor="end"),
-        flow_edge([(230, 424), (230, FLOW_MACHINES_TOP - 2)], ["úloha / hotovo · pád", f"v letu {counts['bezi']}"], (236, 440), both=True, anchor="start"),
-        flow_edge([(470, 424), (470, FLOW_MACHINES_TOP - 2)], ["rozkaz · kód /", "checkpoint · tep"], (476, 440), both=True, anchor="start"),
-        flow_edge([(700, FLOW_MACHINES_TOP - 2), (700, 424)], ["jádro-čas"], (706, 448), back=True, anchor="start"),
-    ]
-    return (
-        f'<svg class="flow" viewBox="0 0 {FLOW_WIDTH} {height:.0f}" role="img" aria-label="jak tečou úlohy mezi Pi, rfox_api a stroji">'
-        f"{flow_defs()}{''.join(nodes)}{''.join(edges)}{machines}</svg>"
-    )
-
-
-def last_round(ticks: list[tuple[float, float]]) -> tuple[float, float]:
-    """
-    The pool's busy cores over its last 10 minutes: every runner adds its own point to the pool series, so one round
-    is the points within half a period of the newest one, and their sum is the round's mean busy cores.
-    """
-    newest = ticks[-1][0]
-    return newest, sum(cores for moment, cores in ticks if moment > newest - lamac_metrics.METRIC_EVERY / 2)
-
-
-def last_order_lines(orders: tuple[dict, dict] | None) -> list[str]:
-    """The newest answered order (`naposled pause` / `→ vps 21:03`), else the commands the control plane knows."""
-    answered = orders[1] if orders else {}
-    if not answered:
-        return ["add · deploy · pause", "nice · slots · drain"]
-
-    host, order = max(answered.items(), key=lambda item: str(item[1].get("time", "")))
-    argument = str(next((order[key] for key in ("value", "version", "job") if order.get(key) is not None), ""))
-    argument = argument if len(argument) <= FLOW_ORDER_ARGUMENT else argument[: FLOW_ORDER_ARGUMENT - 1] + "…"
-    return [f"naposled {order.get('command', '?')} {argument}".rstrip(), f"→ {host} {str(order.get('time', ''))[11:16]}".rstrip()]
-
-
-def flow_machines(hosts: list[str], machines: dict[str, dict], running: list[Row]) -> tuple[str, float]:
-    """The machines left to right in the table's order, each a box of equal size. Returns (svg, the group's height)."""
-    width = (FLOW_WIDTH - 40) / max(1, len(hosts))
-    boxes = [flow_machine(host, machines.get(host), running_on(running, host), width - 8) for host in hosts]
-    box_height = max((h for _, h, _ in boxes), default=0.0)
-    now = time.time()
-    out = []
-    for i, (host, (body, _, state)) in enumerate(zip(hosts, boxes, strict=True)):
-        tooltip = " ".join(lamac_prehled.machine_line(host, machines.get(host), now).split())
-        out.append(
-            f'<g class="machine {state}" transform="translate({20 + i * width:.1f},{FLOW_MACHINES_TOP + 26})"><title>{esc(tooltip)}</title>'
-            f'<rect class="box" width="{width - 8:.1f}" height="{box_height:.0f}" rx="6"/>{body}</g>'
-        )
-    return "".join(out), 26 + box_height + 14
-
-
-def flow_machine(host: str, beat: dict | None, jobs: list[Row], width: float) -> tuple[str, float, str]:
-    """A machine's icon, name, `běží r/s` and its cores as small hexagons. Returns (svg, height, state class)."""
-    if not beat:
-        state, line = "silent", "nehlásí se"
-    else:
-        state = "paused" if beat.get("state") == "paused" else "running"
-        line = ("pozastaven · " if state == "paused" else "") + f"běží {int(beat.get('running') or 0)}/{int(beat.get('slots') or 0)}"
-
-    hexes, hex_width, hex_height = place_hexagons(core_cells(host, beat, jobs), "#fl-hx", FLOW_HEX_ACROSS, FLOW_HEX_RADIUS, 0)
-    icon = "laptop" if host == "t14" else "server"
-    body = (
-        f'<use href="#fl-{icon}" x="{width / 2 - 16:.1f}" y="6" width="32" height="32"/>'
-        f'<text class="name" x="{width / 2:.1f}" y="51">{esc(host)}</text><text class="info" x="{width / 2:.1f}" y="64">{esc(line)}</text>'
-        f'<g class="cells" transform="translate({(width - hex_width) / 2:.1f},72)">{hexes}</g>'
-    )
-    return body, 72 + hex_height + 8, state
-
-
-def flow_group(x: float, y: float, width: float, height: float, label: str, end: bool = False) -> str:
-    label_x = x + width - 10 if end else x + 10
-    return f'<rect class="area" x="{x:g}" y="{y:g}" width="{width:g}" height="{height:g}" rx="10"/><text class="area {"end" if end else "start"}" x="{label_x:g}" y="{y + 18:g}">{esc(label)}</text>'
-
-
-def flow_node(x: float, y: float, icon: str, lines: list[str], tooltip: str) -> str:
-    """An icon centred on x with its top at y, the lines under it (the first one bold), the tooltip over all of it."""
-    texts = "".join(f'<text class="{"name" if i == 0 else "info"}" x="{x:g}" y="{y + FLOW_ICON + 12 + FLOW_LINE * i:g}">{esc(line)}</text>' for i, line in enumerate(lines))
-    return f'<g class="node"><title>{esc(tooltip)}</title><use href="#fl-{icon}" x="{x - FLOW_ICON / 2:g}" y="{y:g}" width="{FLOW_ICON}" height="{FLOW_ICON}"/>{texts}</g>'
-
-
-def flow_edge(points: list[tuple[float, float]], label: list[str], at: tuple[float, float], back: bool = False, both: bool = False, anchor: str = "middle") -> str:
-    """A polyline arrow from the first point to the last (both ends with `both`), dashed in the hope colour when it carries results back; its label lines from `at` down."""
-    arrow = "url(#fl-back)" if back else "url(#fl-arrow)"
-    d = "M" + "L".join(f"{x:g} {y:g}" for x, y in points)
-    start = f' marker-start="{arrow}"' if both else ""
-    texts = "".join(f'<text class="edge {anchor}" x="{at[0]:g}" y="{at[1] + 13 * i:g}">{esc(line)}</text>' for i, line in enumerate(label))
-    return f'<path class="edge{" back" if back else ""}" d="{d}" marker-end="{arrow}"{start}/>{texts}'
-
-
-def flow_defs() -> str:
-    """Each icon once as a <symbol> (the file as a data: image), the small hexagon and the two arrowheads."""
-    symbols = "".join(
-        f'<symbol id="fl-{name}" viewBox="0 0 1 1"><image width="1" height="1" href="data:image/svg+xml;base64,{data}"/></symbol>' for name, data in icon_data().items()
-    )
-    marker = '<marker id="fl-{id}" class="{id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z"/></marker>'
-    return f'<defs>{symbols}<path id="fl-hx" d="{hexagon_path(FLOW_HEX_ACROSS, FLOW_HEX_RADIUS)}"/>{marker.format(id="arrow")}{marker.format(id="back")}</defs>'
-
-
-@functools.cache
-def icon_data() -> dict[str, str]:
-    """The icons of images/lamac/icons/ as base64, read once per run."""
-    return {name: base64.b64encode((ICONS / f"{name}.svg").read_bytes()).decode("ascii") for name in FLOW_ICONS}
-
-
-def machines_html() -> str:
-    """One table row per machine from its beat, in the overview's machine order."""
-    view = lamac_prehled.store()
-    if view is None:
-        return ""
-
-    now = time.time()
-    hosts = pool_hosts(view)
-    cells = []
-    for host in hosts:
-        beat = view.machines.get(host)
-        if not beat:
-            cells.append(f'<tr class="silent"><td>{esc(host)}</td><td colspan="5">nehlásí se (runner neběží, nebo stroj spadl)</td></tr>')
-            continue
-        paused = beat.get("state") == "paused"
-        state = "pozastaven" if paused else "běží"
-        cores = f" · jader {beat['cores']}" if beat.get("cores") else ""
-        nice = esc(beat["nice"]) if beat.get("nice") is not None else "–"
-        cells.append(
-            f'<tr><td>{esc(host)}</td><td><span class="state {"paused" if paused else "running"}">{state}</span></td>'
-            f'<td class="num">{esc(beat["running"])}/{esc(beat["slots"])}{esc(cores)}</td>'
-            f'<td class="num">{beat["available_mb"] / 1024:.1f} GB</td><td class="num">{nice}</td>'
-            f'<td class="num">před {max(0, now - beat["time"]):.0f} s</td></tr>'
-        )
-    busy, slots, alive = lamac_prehled.pool_cores(view.machines)
-    cells.append(f'<tr class="total"><td>celkem</td><td></td><td class="num">{busy}/{slots}</td><td colspan="3">počítá {busy} jader z {slots} na {alive} strojích</td></tr>')
-    head = "<tr><th>stroj</th><th>stav</th><th>běží/sloty</th><th>volná paměť</th><th>nice</th><th>hlásí se</th></tr>"
-    return f'<section><h2>Stroje</h2>{hint("machines")}<div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div></section>'
-
-
-def pool_hosts(view: lamac_prehled.StoreView) -> list[str]:
+def pool_hosts(view: StoreView) -> list[str]:
     """The known machines, those beating and those the store lists, in the overview's machine order."""
     return sorted(set(lamac_prehled.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []), key=lamac_prehled.host_order)
 
 
-def core_time_html() -> str:
+def running_rows(view: StoreView) -> list[Row]:
     """
-    The core time the runners report (lamac_metrics): per machine the cores busy now (its beat), core-hours
-    today and in all, the pool's row; under it the last 24 hours as stacked bars of mean busy cores per hour.
-    Nothing when the store is down or the metrics do not answer; one sentence when they hold nothing yet.
+    One row per job some runner holds (its in-flight record), its progress from its status; order 0 with a
+    fresh heartbeat, 1 without one. No checkpoint is read.
     """
-    view = lamac_prehled.store()
+    now = time.time()
+    rows = []
+    for job, info in sorted(view.inflight.items()):
+        row = Row(job, host=info.get("host", "?"), order=0 if job in view.heartbeats else 1)
+        status = view.statuses.get(job)
+        if status:
+            lamac_prehled.read_progress(row, status["text"])
+            row.age = (now - float(status.get("time") or now)) / 60
+        rows.append(row)
+    return rows
+
+
+def active_families(view: StoreView) -> dict[Family, dict[str, int]]:
+    """{family: {"waiting", "in_flight"}} of every family with a waiting message (peek) or an in-flight record."""
+    active: dict[Family, dict[str, int]] = {}
+    for message in view.waiting:
+        if message.get("topic") == "skipped":
+            continue
+        family = family_of_line(message.get("content_str") or "")
+        active.setdefault(family, {"waiting": 0, "in_flight": 0})["waiting"] += 1
+    for job in view.inflight:
+        active.setdefault(family_of_job(job), {"waiting": 0, "in_flight": 0})["in_flight"] += 1
+    return dict(sorted(active.items(), key=lambda item: family_rank(item[0])))
+
+
+def family_of_job(name: str) -> Family:
+    return next((f for f in FAMILIES if name.startswith(f.prefix)), OTHER)
+
+
+def family_of_line(line: str) -> Family:
+    first = line.split(maxsplit=1)[0] if line.strip() else ""
+    return next((f for f in FAMILIES if first == f.line), OTHER)
+
+
+def family_rank(family: Family) -> int:
+    return FAMILIES.index(family) if family in FAMILIES else len(FAMILIES)
+
+
+def header_html(view: StoreView | None, running: list[Row], generated: str, notice: str = "") -> str:
+    """The title, the time, the pool and queue totals in one line, the warnings."""
+    out = [f'<header><h1>Breakers: operations</h1><p class="when">generated {esc(generated)} · reloads every {REFRESH_SECONDS} s</p>']
+    if notice:
+        out.append(f'<p class="notice">{esc(notice)}</p>')
     if view is None:
+        out.append("</header>")
+        return "\n".join(out)
+
+    from lamac_api import ORPHAN_GRACE
+
+    counts = view.counts
+    busy, slots, alive = lamac_prehled.pool_cores(view.machines)
+    out.append(f'<p class="summary">{busy}/{slots} slots busy on {alive} machines · waiting {counts["ceka"]} · in flight {counts["bezi"]} · results to collect {counts["vysledky"]} · DLQ {counts["dlq"]}</p>')
+    if counts["dlq"]:
+        out.append(f'<p class="warn">DLQ {counts["dlq"]}: crashed jobs wait for a fix (lamac_api.py dlq)</p>')
+    receipts = {info.get("receipt") for info in view.inflight.values()}
+    orphans = [m for m in view.in_flight if m["receipt"] not in receipts and m["age_s"] >= ORPHAN_GRACE]
+    if orphans:
+        out.append(f'<p class="warn">in flight without a record: {len(orphans)} (lamac_api.py in-flight --put-back)</p>')
+    quiet = [r.name for r in running if r.order == 1]
+    if quiet:
+        out.append(f'<p class="warn">no heartbeat: {esc(", ".join(quiet[:8]))}' + (f" and {len(quiet) - 8} more" if len(quiet) > 8 else "") + "</p>")
+    out.append("</header>")
+    return "\n".join(out)
+
+
+def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
+    """One table row per machine from its beat, the pool's total, and the cores as a honeycomb."""
+    now = time.time()
+    cells = []
+    for host in hosts:
+        beat = view.machines.get(host)
+        if not beat:
+            cells.append(f'<tr class="silent"><td>{esc(host)}</td><td colspan="5">silent (no runner, or the machine is down)</td></tr>')
+            continue
+        paused = beat.get("state") == "paused"
+        cores = f" of {beat['cores']} cores" if beat.get("cores") else ""
+        nice = esc(beat["nice"]) if beat.get("nice") is not None else "–"
+        cells.append(
+            f'<tr><td>{esc(host)}</td><td><span class="state {"paused" if paused else "running"}">{"paused" if paused else "running"}</span></td>'
+            f'<td class="num">{esc(beat["running"])}/{esc(beat["slots"])}{esc(cores)}</td>'
+            f'<td class="num">{beat["available_mb"] / 1024:.1f} GB</td><td class="num">{nice}</td>'
+            f'<td class="num">{max(0, now - beat["time"]):.0f} s ago</td></tr>'
+        )
+    busy, slots, alive = lamac_prehled.pool_cores(view.machines)
+    cells.append(f'<tr class="total"><td>total</td><td></td><td class="num">{busy}/{slots}</td><td colspan="3">{alive} machines beating</td></tr>')
+    head = "<tr><th>machine</th><th>state</th><th>jobs/slots</th><th>free memory</th><th>nice</th><th>beat</th></tr>"
+    svg = honeycomb_svg(hosts, view.machines, [r for r in running if r.order == 0])
+    return f'<section><h2>Machines</h2><div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div>{svg}{honeycomb_legend()}</section>'
+
+
+def running_html(running: list[Row]) -> str:
+    """Per machine the jobs it holds: name, phase, bar, time left; a job without a heartbeat greyed."""
+    if not running:
+        return '<section><h2>Running</h2><p class="line">nothing runs</p></section>'
+
+    out = ["<section><h2>Running</h2>"]
+    by_host: dict[str, list[Row]] = {}
+    for r in running:
+        by_host.setdefault(r.host, []).append(r)
+    for host in sorted(by_host, key=lamac_prehled.host_order):
+        rows = by_host[host]
+        families = Counter(family_of_job(r.name).title for r in rows)
+        kinds = ", ".join(f"{title} {n}" for title, n in families.most_common())
+        out.append(f'<h3>{esc(host)} <span class="sub">{len(rows)}: {esc(kinds)}</span></h3><div class="scroll"><table class="jobs">')
+        out += [job_row(r) for r in sorted(rows, key=lambda r: r.name)]
+        out.append("</table></div>")
+    out.append("</section>")
+    return "\n".join(out)
+
+
+def job_row(r: Row) -> str:
+    progress = f'<td class="progress">{bar_div(r.pct)}<span class="pct">{r.pct:.0f} %</span></td>'
+    left = f"left {duration(r.left)}" if r.left is not None else ""
+    state = "" if r.order == 0 else "no heartbeat"
+    if r.age is not None and r.age > 10:
+        state = (state + " · " if state else "") + f"status {duration(r.age)} old"
+    css = ' class="quiet"' if r.order else ""
+    return f'<tr{css}><td class="job">{esc(r.name)}</td><td>{esc(r.phase_text or "no status yet")}</td>{progress}<td class="times">{esc(left)}</td><td class="times">{esc(state)}</td></tr>'
+
+
+def queue_html(view: StoreView) -> str:
+    """The job queue per topic (waiting, in flight) and the waiting messages by family (peek)."""
+    from lamac_api import PEEK_LIMIT
+
+    topics = view.counts.get("topics", {})
+    rows = "".join(f'<tr><td>{esc(topic)}</td><td class="num">{t.get("visible", 0)}</td><td class="num">{t.get("in_flight", 0)}</td></tr>' for topic, t in sorted(topics.items(), key=lambda kv: topic_order(kv[0])))
+    table = f'<table class="machines"><tr><th>topic</th><th>waiting</th><th>in flight</th></tr>{rows}</table>' if rows else ""
+    families = Counter(family_of_line(m.get("content_str") or "").title + (" (parked)" if m.get("topic") == "skipped" else "") for m in view.waiting)
+    seen = " (first " + str(PEEK_LIMIT) + " looked at)" if len(view.waiting) < view.counts["ceka"] else ""
+    by_family = ", ".join(f"{title} {n}" for title, n in families.most_common())
+    line = f'<p class="line">waiting by family{seen}: {esc(by_family)}</p>' if by_family else ""
+    return f'<section><h2>Queue</h2><div class="scroll">{table}</div>{line}</section>'
+
+
+def families_html(view: StoreView, active: dict[Family, dict[str, int]], running: list[Row], summaries: Summaries) -> str:
+    """One block per active family; the store's checkpoint list is read once for all of them."""
+    if not active:
         return ""
 
+    store_jobs = view.api.checkpoint_jobs()
+    blocks = [family_block(view, family, counts, [r for r in running if family_of_job(r.name) == family], store_jobs, summaries) for family, counts in active.items()]
+    return "<section><h2>Active families</h2>" + "".join(blocks) + "</section>"
+
+
+def family_block(view: StoreView, family: Family, counts: dict[str, int], running: list[Row], store_jobs: list[str], summaries: Summaries) -> str:
+    """Progress (done, running, waiting, the end estimated) and the numbers so far of one family."""
+    jobs = family_checkpoints(view, family, store_jobs, summaries) if family is not OTHER else {}
+    done = sum(1 for s in jobs.values() if s["finished"] and s["name"] not in view.inflight)
+    total = done + counts["in_flight"] + counts["waiting"]
+    eta = estimate_end(running, counts["waiting"])
+    end = "end: ?" if eta is None else f"end ~{time.strftime('%H:%M', time.localtime(time.time() + 60 * eta))} (in {duration(eta)})"
+    head = f"{done} done · {counts['in_flight']} in flight · {counts['waiting']} waiting · {end}"
+    lines = [f'<p class="line">{bar_div(100 * done / max(1, total))}<span class="pct">{esc(head)}</span></p>']
+    lines += [f'<p class="line d2">{esc(line)}</p>' for line in family_numbers(list(jobs.values()))]
+    link = f' <a class="sub" href="{WRITEUPS}/{family.writeup}.html">write-up</a>'
+    return f'<div class="family"><h3>{esc(family.title)} <span class="sub">{esc(family.prefix)}*</span>{link}</h3>{"".join(lines)}</div>'
+
+
+def family_checkpoints(view: StoreView, family: Family, store_jobs: list[str], summaries: Summaries) -> dict[str, dict]:
+    """
+    {job: summary} of every checkpoint of the family, the local files (data/checkpoints and zpracovano/) and the
+    store's copies (refreshed when due); of two copies the finished one, else the one with more records.
+    """
+    in_store = [job for job in store_jobs if job.startswith(family.prefix)]
+    refresh_store_copies(view, family, in_store, summaries)
+    paths = [lamac_prehled.cache_path(job) for job in in_store]
+    for folder in ("checkpoints", "checkpoints/zpracovano"):
+        paths += [p for p in sorted((lamac_prehled.DATA / folder).glob(f"{family.prefix}*.json")) if ".sync-conflict-" not in p.name]
+
+    jobs: dict[str, dict] = {}
+    for path in paths:
+        summary = summaries.of(path)
+        if summary is None:
+            continue
+        name = path.name.removesuffix(".gz").removesuffix(".json")
+        known = jobs.get(name)
+        if known is None or (summary["finished"], summary["records"]) > (known["finished"], known["records"]):
+            jobs[name] = {**summary, "name": name}
+    return jobs
+
+
+def refresh_store_copies(view: StoreView, family: Family, jobs: list[str], summaries: Summaries) -> None:
+    """The family's store copies that lamac_prehled.cache_is_due calls due, one by one or all in one request."""
+    due = []
+    for job in jobs:
+        path = lamac_prehled.cache_path(job)
+        summary = summaries.of(path)
+        state = None if summary is None else {"finished": summary["finished"]}
+        status_time = float((view.statuses.get(job) or {}).get("time") or 0.0)
+        if lamac_prehled.cache_is_due(path, state, status_time):
+            due.append(job)
+    if not due:
+        return
+
+    if len(due) > lamac_prehled.SINGLE_FETCHES:
+        prefix = f"voynich/checkpoint/{family.prefix}"
+        fresh = {job: blob for job, blob in view.api.kv_values_by_name(prefix).items() if isinstance(blob, bytes)}
+        fresh = {family.prefix + job: blob for job, blob in fresh.items()}
+    else:
+        fresh = {job: blob for job in due if (blob := view.api.kv_get_bytes(f"voynich/checkpoint/{job}")) is not None}
+    lamac_prehled.CHECKPOINT_CACHE.mkdir(parents=True, exist_ok=True)
+    for job in due:
+        if job not in fresh:
+            continue
+        path = lamac_prehled.cache_path(job)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_bytes(fresh[job])
+        tmp.replace(path)
+
+
+def estimate_end(running: list[Row], waiting: int) -> float | None:
+    """
+    Minutes to the family's end: the mean time left of its running jobs, plus the waiting jobs in rounds of as
+    many as run now, each round as long as a running job's whole run (elapsed + left). None without numbers.
+    """
+    timed = [r for r in running if r.left is not None and r.elapsed is not None]
+    if not timed:
+        return None
+    left = sum(r.left for r in timed) / len(timed)
+    whole = sum(r.left + r.elapsed for r in timed) / len(timed)
+    return left + math.ceil(waiting / len(running)) * whole
+
+
+def family_numbers(summaries: list[dict]) -> list[str]:
+    """What the family found so far, a line or two: composing configurations against the nulls, and the best by gain."""
+    lines = []
+    texts = [s for s in summaries if "book" in s]
+    if texts:
+        configs, programs, book_texts = (sum(s["book"][i] for s in texts) for i in range(3))
+        null_configs, null_hits, null_texts = (sum(s["nulls"][i] for s in texts) for i in range(3))
+        lines.append(f"manuscript: {configs:,} composing configs in {programs:,} programs over {book_texts:,} texts · nulls: {null_configs:,} configs over {null_texts:,} texts ({null_hits:,} with any)")
+    best: dict[str, float] = {}
+    for s in summaries:
+        for gain, label in s.get("top", []):
+            best[label] = max(gain, best.get(label, -math.inf))
+    if best:
+        top = sorted(best.items(), key=lambda kv: -kv[1])[:TOP]
+        lines.append("best by gain over the null: " + " · ".join(f"{label} ({gain:+g})" for label, gain in top))
+    for rule, rank, of, lead in (c for s in summaries for c in s.get("controls", [])):
+        lines.append(f"control: planted {rule} ranks {rank} of {of}" + ("" if lead is None else f", lead {lead:+.2f} over the closest other rule"))
+    printed = [s["fingerprints"] for s in summaries if "fingerprints" in s]
+    if printed:
+        scored, over = sum(p[0] for p in printed), sum(p[1] for p in printed)
+        closest = sorted(tuple(c) for p in printed for c in p[2])[:TOP]
+        tail = "; closest: " + " · ".join(f"{label} d {distance:.2f} ({gain:+.2f})" for distance, gain, label in closest) if closest else ""
+        lines.append(f"fingerprints: {over:,} of {scored:,} configs closer than their null{tail}")
+    return lines
+
+
+def finished_families_html(active: dict[Family, dict[str, int]]) -> str:
+    """The families with nothing waiting and nothing in flight: one line of links to their write-ups."""
+    finished = [f for f in FAMILIES if f not in active]
+    if not finished:
+        return ""
+    links = " · ".join(f'<a href="{WRITEUPS}/{f.writeup}.html">{esc(f.title)}</a>' for f in finished)
+    return f'<section><p class="line">finished (not read here): {links} · <a href="{WRITEUPS}/README.html">all families</a></p></section>'
+
+
+class Summaries:
+    """
+    The summary (summarize) of every checkpoint file read, keyed by its path and valid while its mtime and size
+    stay; kept as JSON between runs under SUMMARY_VERSION (a cache of another version is dropped whole). A file
+    that does not decode has the summary None. Entries no run asked for are dropped on save.
+    """
+
+    def __init__(self, path: Path) -> None:
+        self.path = path
+        try:
+            kept = json.loads(path.read_text())
+        except (OSError, ValueError):
+            kept = {}
+        self.old = kept.get("files", {}) if isinstance(kept, dict) and kept.get("version") == SUMMARY_VERSION else {}
+        self.used: dict[str, list] = {}
+        self.parsed = 0
+
+    def of(self, path: Path) -> dict | None:
+        try:
+            stat = path.stat()
+        except FileNotFoundError:
+            return None
+
+        key = str(path)
+        entry = self.old.get(key) or self.used.get(key)
+        if not entry or entry[0] != stat.st_mtime_ns or entry[1] != stat.st_size:
+            state = read_state(path)
+            self.parsed += 1
+            entry = [stat.st_mtime_ns, stat.st_size, None if state is None else summarize(state)]
+        self.used[key] = entry
+        return entry[2]
+
+    def save(self) -> None:
+        if self.used == self.old:
+            return
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        write_atomically(self.path, json.dumps({"version": SUMMARY_VERSION, "files": self.used}))
+
+
+def read_state(path: Path) -> dict | None:
+    """A checkpoint, plain JSON or gzipped; None when it does not decode."""
+    try:
+        raw = gzip.decompress(path.read_bytes()) if path.suffix == ".gz" else path.read_bytes()
+        state = json.loads(raw)
+    except (OSError, EOFError, ValueError):
+        return None
+    return state if isinstance(state, dict) else None
+
+
+def summarize(state: dict) -> dict:
+    """
+    What the page needs of one checkpoint: finished, the number of records, and, when the records carry them,
+    the composing configurations of the manuscript texts against the null texts (f66r: [configs, programs or
+    texts with any, texts]) and the TOP records by gain over their null (a degenerate one or one whose null
+    failed is left out).
+    """
+    records = [r for r in state.get("records") or [] if isinstance(r, dict)]
+    summary: dict = {"finished": bool(state.get("finished")), "records": len(records)}
+    texts = [r for r in records if "configs" in r and "label" in r]
+    if texts:
+        book = [r for r in texts if str(r["label"]).startswith("manuscript")]
+        nulls = [r for r in texts if not str(r["label"]).startswith("manuscript")]
+        summary["book"] = [sum(r["configs"] for r in book), sum(r.get("programs", 0) for r in book), len(book)]
+        summary["nulls"] = [sum(r["configs"] for r in nulls), sum(1 for r in nulls if r["configs"]), len(nulls)]
+    ranked = [r for r in records if is_number(r.get("gain")) and r.get("out") != "degenerate" and not r.get("null_failed")]
+    if ranked:
+        summary["top"] = [[r["gain"], str(r.get("config") or r.get("program") or "?")] for r in sorted(ranked, key=lambda r: -r["gain"])[:TOP]]
+    scored = [(v, r, rewrite) for r in records for rewrite, v in (r.get("variants") or {}).items() if isinstance(v, dict) and is_number(v.get("distance"))]
+    if scored:
+        over = sorted((v["distance"], v["gain"], str(r.get("config", "?")) + ("" if rewrite == "none" else f" / {rewrite}")) for v, r, rewrite in scored if is_number(v.get("gain")) and v["gain"] > 0)
+        summary["fingerprints"] = [len(scored), len(over), [list(c) for c in over[:TOP]]]
+    controls = [control_line(rule, result) for r in records for rule, result in r.items() if isinstance(result, dict) and "rank" in result]
+    if controls:
+        summary["controls"] = controls
+    return summary
+
+
+def control_line(rule: str, result: dict) -> list:
+    """[rule, rank, of, lead] of a fingerprint control (sito_stateful --control): the lead is the distance of the closest other rule minus the planted rule's."""
+    records = result.get("records") or {}
+    mine = (records.get(rule) or {}).get("distance")
+    others = [r["distance"] for name, r in records.items() if name != rule and isinstance(r, dict) and is_number(r.get("distance"))]
+    lead = round(min(others) - mine, 3) if is_number(mine) and others else None
+    return [rule, result["rank"], result.get("of"), lead]
+
+
+def is_number(value: object) -> bool:
+    return isinstance(value, (int, float)) and not isinstance(value, bool) and value == value
+
+
+def core_time_html(view: StoreView, hosts: list[str]) -> str:
+    """
+    The core time the runners report (lamac_metrics): per machine its busy slots now, core-hours today and in
+    all, the pool's row; under it the last 24 hours as stacked bars of mean busy cores per hour.
+    """
     now = time.time()
     hours = lamac_metrics.chart_hours(now)
-    hosts = pool_hosts(view)
     try:
         per_host = lamac_metrics.read_core_time(view.api, hosts, lamac_metrics.midnight(now), hours[0])
     except (OSError, ValueError):
         return ""
     pool = lamac_prehled.pool_core_time()
     if not per_host and pool is None:
-        return f'<section><h2>Výpočetní čas</h2>{hint("core_time")}<p class="line">metriky zatím nic</p></section>'
+        return '<section><h2>Core time</h2><p class="line">no metrics yet</p></section>'
 
-    head = "<tr><th>stroj</th><th>jádra teď</th><th>jádro-hodiny dnes</th><th>jádro-hodiny celkem</th></tr>"
+    head = "<tr><th>machine</th><th>busy now</th><th>core-hours today</th><th>core-hours in all</th></tr>"
     cells = [core_time_row(esc(host), busy_now(view.machines.get(host)), core.today, core.total) for host, core in per_host.items()]
     busy, _, _ = lamac_prehled.pool_cores(view.machines)
     if pool is not None:
-        hosts_sum = sum(core.total for core in per_host.values())
-        differs = "" if pool.total == hosts_sum else f' <span class="sub">(součet strojů {decimal(lamac_metrics.core_hours(hosts_sum))})</span>'
-        cells.append(core_time_row("celkem", str(busy), pool.today, pool.total, differs, row_class="total"))
+        cells.append(core_time_row("total", str(busy), pool.today, pool.total, row_class="total"))
     table = f'<div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div>'
     colours = {host: series_slot(host) for host in per_host}
     chart = cores_chart_svg({host: lamac_metrics.hourly_cores(core.ticks, hours) for host, core in per_host.items()}, hours, colours)
     legend = "".join(f'<span class="key"><span class="swatch s{colours[host]}"></span>{esc(host)}</span>' for host in per_host)
-    first = min((t for core in per_host.values() for t, _ in core.ticks), default=None)
-    since = f'<p class="line">Měří se od {time.strftime("%d. %m. %H:%M", time.localtime(first))}; co běželo dřív, tady není.</p>' if first else ""
-    return f'<section><h2>Výpočetní čas</h2>{hint("core_time")}{since}{table}<h3>posledních 24 hodin <span class="sub">průměr počítajících jader za hodinu, běžící hodina světleji</span></h3><div class="scroll">{chart}</div><p class="legend">{legend}</p></section>'
+    return f'<section><h2>Core time</h2>{table}<h3>last 24 hours <span class="sub">mean busy cores per hour</span></h3><div class="scroll">{chart}</div><p class="legend">{legend}</p></section>'
 
 
-def core_time_row(host: str, busy: str, today: float, total: float, note: str = "", row_class: str = "") -> str:
-    return f'<tr class="{row_class}"><td>{host}</td><td class="num">{busy}</td><td class="num">{decimal(lamac_metrics.core_hours(today))}</td><td class="num">{decimal(lamac_metrics.core_hours(total))}{note}</td></tr>'
+def core_time_row(host: str, busy: str, today: float, total: float, row_class: str = "") -> str:
+    return f'<tr class="{row_class}"><td>{host}</td><td class="num">{busy}</td><td class="num">{lamac_metrics.core_hours(today):.1f}</td><td class="num">{lamac_metrics.core_hours(total):.1f}</td></tr>'
 
 
 def busy_now(beat: dict | None) -> str:
     if not beat:
         return "–"
-    return "pozastaven" if beat.get("state") == "paused" else str(beat["running"])
+    return "paused" if beat.get("state") == "paused" else str(beat["running"])
 
 
 def series_slot(host: str) -> int:
@@ -393,19 +537,14 @@ def series_slot(host: str) -> int:
 
 
 def cores_chart_svg(series: dict[str, list[float]], hours: list[float], colours: dict[str, int]) -> str:
-    """
-    Stacked bars of the hosts' mean busy cores per hour, the first host at the bottom; one <g> per host with
-    its full hours as one path and the running hour as another, a hover title per hour, hour labels on x and
-    whole cores on y.
-    """
+    """Stacked bars of the hosts' mean busy cores per hour, the running hour lighter, a hover title per hour."""
     left, top, plot_w, plot_h = PLOT_AREA
     stacks = [sum(values[i] for values in series.values()) for i in range(len(hours))]
-    y, grid = y_axis(max(stacks, default=0.0), "jader")
+    y, grid = y_axis(max(stacks, default=0.0), "cores")
     slot = plot_w / len(hours)
     bar = max(1.0, slot - 2)
 
-    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" role="img" aria-label="počítající jádra po hodinách za posledních 24 hodin">', grid]
-
+    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" role="img" aria-label="busy cores per hour over the last 24 hours">', grid]
     base = [0.0] * len(hours)
     for host, values in series.items():
         full, running = [], []
@@ -423,58 +562,30 @@ def cores_chart_svg(series: dict[str, list[float]], hours: list[float], colours:
         hour = datetime.datetime.fromtimestamp(start)
         if hour.hour % 3 == 0:
             out.append(f'<text class="tick" x="{left + i * slot + slot / 2:.1f}" y="{CHART_HEIGHT - 6}" text-anchor="middle">{hour:%H}</text>')
-        parts = " · ".join(f"{host} {decimal(values[i])}" for host, values in series.items() if values[i] > 0)
-        title = f"{hour:%H}:00–{hour.hour + 1:02d}:00: " + (f"{parts} · celkem {decimal(stacks[i])} jader" if parts else "nic")
+        parts = " · ".join(f"{host} {values[i]:.1f}" for host, values in series.items() if values[i] > 0)
+        title = f"{hour:%H}:00–{hour.hour + 1:02d}:00: " + (f"{parts} · total {stacks[i]:.1f} cores" if parts else "nothing")
         out.append(f'<rect class="hit" x="{left + i * slot:.1f}" y="{top}" width="{slot:.1f}" height="{plot_h}"><title>{esc(title)}</title></rect>')
     out.append(f'<line class="axis" x1="{left}" x2="{left + plot_w}" y1="{top + plot_h}" y2="{top + plot_h}"/></svg>')
     return "".join(out)
 
 
-def y_axis(peak: float, unit: str) -> tuple[Callable[[float], float], str]:
-    """The value -> y mapping of the plot area and its grid: round steps (axis_step) labelled, the unit on top."""
-    left, top, plot_w, plot_h = PLOT_AREA
-    step, y_max = axis_step(peak)
-
-    def y(value: float) -> float:
-        return top + plot_h - plot_h * value / y_max
-
-    out = []
-    for k in range(int(round(y_max / step)) + 1):
-        value = k * step
-        out.append(f'<line class="grid" x1="{left}" x2="{left + plot_w}" y1="{y(value):.1f}" y2="{y(value):.1f}"/>')
-        out.append(f'<text class="tick" x="{left - 5}" y="{y(value) + 4:.1f}" text-anchor="end">{decimal(value, 0 if step >= 1 else 1)}</text>')
-    out.append(f'<text class="tick" x="{left - 5}" y="{top - 1}" text-anchor="end">{unit}</text>')
-    return y, "".join(out)
-
-
-def queue_chart_html() -> str:
-    """
-    The queue in the last 24 hours (lamac_metrics.read_queue, one request): stacked bars of the mean waiting
-    messages per topic in every 10 minutes and a line of the messages in flight. Nothing when the store is down
-    or the metrics do not answer; one sentence when they hold nothing yet.
-    """
-    view = lamac_prehled.store()
-    if view is None:
-        return ""
-
+def queue_chart_html(view: StoreView) -> str:
+    """The queue in the last 24 hours (lamac_metrics.read_queue, one request): waiting per topic, the in-flight line."""
     starts = lamac_metrics.queue_bucket_starts(time.time())
     try:
         points = lamac_metrics.read_queue(view.api, starts[0])
     except (OSError, ValueError):
         return ""
-    opening = f'<section><h2>Fronta v čase</h2>{hint("queue_time")}'
     if not points:
-        return f'{opening}<p class="line">zatím nic</p></section>'
+        return '<section><h2>Queue over time</h2><p class="line">nothing recorded yet</p></section>'
 
     waiting, in_flight = lamac_metrics.queue_buckets(points, starts)
     order = sorted(waiting, key=topic_order)
     colours = {topic: min(topic_order(topic), SERIES_SLOTS - 1) for topic in order}
     chart = queue_chart_svg({topic: waiting[topic] for topic in order}, in_flight, starts, colours)
-    keys = [f'<span class="key"><span class="swatch s{colours[topic]}"></span>{esc(topic_word(topic))}</span>' for topic in order]
-    keys.append('<span class="key"><span class="swatch line"></span>běží (vzaté stroji)</span>')
-    first = points[0]["timestamp"]
-    since = f'<p class="line">Zaznamenává se od {time.strftime("%d. %m. %H:%M", time.localtime(first))}; co bylo dřív, tady není.</p>' if first >= starts[0] + lamac_metrics.QUEUE_BUCKET else ""
-    return f'{opening}{since}<h3>posledních 24 hodin <span class="sub">průměr čekajících úloh za 10 minut podle fronty, čára = úlohy, které stroje právě počítají</span></h3><div class="scroll">{chart}</div><p class="legend">{"".join(keys)}</p></section>'
+    keys = [f'<span class="key"><span class="swatch s{colours[topic]}"></span>{esc(topic)}</span>' for topic in order]
+    keys.append('<span class="key"><span class="swatch line"></span>in flight</span>')
+    return f'<section><h2>Queue over time</h2><h3>last 24 hours <span class="sub">mean waiting jobs per 10 minutes by topic, the line = in flight</span></h3><div class="scroll">{chart}</div><p class="legend">{"".join(keys)}</p></section>'
 
 
 def topic_order(topic: str) -> int:
@@ -482,23 +593,15 @@ def topic_order(topic: str) -> int:
     return QUEUE_TOPICS.index(topic) if topic in QUEUE_TOPICS else len(QUEUE_TOPICS)
 
 
-def topic_word(topic: str) -> str:
-    return QUEUE_TOPIC_WORDS.get(topic, topic)
-
-
 def queue_chart_svg(waiting: dict[str, list[float]], in_flight: list[float | None], starts: list[float], colours: dict[str, int]) -> str:
-    """
-    Stacked bars of the waiting messages per topic (the first topic at the bottom), one <g> per topic as one
-    path, the in-flight line over them (broken where no snapshot fell), a hover title per bucket, hour labels
-    every three hours on x and messages on y.
-    """
+    """Stacked bars of the waiting messages per topic, the in-flight line over them, a hover title per bucket."""
     left, top, plot_w, plot_h = PLOT_AREA
     stacks = [sum(values[i] for values in waiting.values()) for i in range(len(starts))]
-    y, grid = y_axis(max([*stacks, *(v for v in in_flight if v is not None)], default=0.0), "úloh")
+    y, grid = y_axis(max([*stacks, *(v for v in in_flight if v is not None)], default=0.0), "jobs")
     slot = plot_w / len(starts)
     bar = max(1.0, slot - 1)
 
-    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" role="img" aria-label="čekající úlohy po deseti minutách za posledních 24 hodin">', grid]
+    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" role="img" aria-label="waiting jobs per 10 minutes over the last 24 hours">', grid]
     base = [0.0] * len(starts)
     for topic, values in waiting.items():
         rects = []
@@ -524,17 +627,34 @@ def queue_chart_svg(waiting: dict[str, list[float]], in_flight: list[float | Non
         if moment.minute == 0 and moment.hour % 3 == 0:
             out.append(f'<text class="tick" x="{left + i * slot + slot / 2:.1f}" y="{CHART_HEIGHT - 6}" text-anchor="middle">{moment:%H}</text>')
         if in_flight[i] is None:
-            title = f"{moment:%H:%M}: nic nezaznamenáno"
+            title = f"{moment:%H:%M}: nothing recorded"
         else:
-            parts = " · ".join(f"{topic_word(topic)} {values[i]:.0f}" for topic, values in waiting.items() if values[i] > 0)
-            title = f"{moment:%H:%M}: čeká {stacks[i]:.0f}" + (f" ({parts})" if parts else "") + f" · běží {in_flight[i]:.0f}"
+            parts = " · ".join(f"{topic} {values[i]:.0f}" for topic, values in waiting.items() if values[i] > 0)
+            title = f"{moment:%H:%M}: waiting {stacks[i]:.0f}" + (f" ({parts})" if parts else "") + f" · in flight {in_flight[i]:.0f}"
         out.append(f'<rect class="hit" x="{left + i * slot:.1f}" y="{top}" width="{slot:.1f}" height="{plot_h}"><title>{esc(title)}</title></rect>')
     out.append(f'<line class="axis" x1="{left}" x2="{left + plot_w}" y1="{top + plot_h}" y2="{top + plot_h}"/></svg>')
     return "".join(out)
 
 
+def y_axis(peak: float, unit: str) -> tuple[Callable[[float], float], str]:
+    """The value -> y mapping of the plot area and its grid: round steps (axis_step) labelled, the unit on top."""
+    left, top, plot_w, plot_h = PLOT_AREA
+    step, y_max = axis_step(peak)
+
+    def y(value: float) -> float:
+        return top + plot_h - plot_h * value / y_max
+
+    out = []
+    for k in range(int(round(y_max / step)) + 1):
+        value = k * step
+        out.append(f'<line class="grid" x1="{left}" x2="{left + plot_w}" y1="{y(value):.1f}" y2="{y(value):.1f}"/>')
+        out.append(f'<text class="tick" x="{left - 5}" y="{y(value) + 4:.1f}" text-anchor="end">{value:.{0 if step >= 1 else 1}f}</text>')
+    out.append(f'<text class="tick" x="{left - 5}" y="{top - 1}" text-anchor="end">{unit}</text>')
+    return y, "".join(out)
+
+
 def axis_step(peak: float) -> tuple[float, float]:
-    """A round grid step (1, 2, 5 × 10^n cores, at least 1) and the axis top, at most five steps over the peak."""
+    """A round grid step (1, 2, 5 × 10^n, at least 1) and the axis top, at most five steps over the peak."""
     for magnitude in itertools.count():
         for base in (1, 2, 5):
             step = float(base * 10**magnitude)
@@ -543,44 +663,10 @@ def axis_step(peak: float) -> tuple[float, float]:
     raise AssertionError("unreachable")
 
 
-def decimal(value: float, digits: int = 1) -> str:
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-def jobs_html(rows: list[Row]) -> str:
-    """Under every machine what runs there right now, as lamac_prehled.job_blocks lists it."""
-    dead = lamac_prehled.dead_hosts(rows)
-    alive = [r for r in rows if r.host not in dead and r.order in (0, 1)]
-    opening = f"<section><h2>Běží</h2>{hint('jobs')}{honeycomb_html(rows)}{legend_html()}"
-    if not alive:
-        return f'{opening}<p class="line">nic neběží</p></section>'
-
-    out = [opening]
-    for host in dict.fromkeys(r.host for r in alive):
-        title = lamac_prehled.host_header(alive, host).removeprefix(f"── {host} ──").strip()
-        out.append(f'<h3>{esc(host)} <span class="sub">{esc(title)}</span></h3><div class="scroll"><table class="jobs">')
-        out += [job_row(r) for r in alive if r.host == host]
-        out.append("</table></div>")
-    out.append("</section>")
-    return "\n".join(out)
-
-
-def honeycomb_html(rows: list[Row]) -> str:
-    """The pool as a honeycomb over the beats: one hexagon per slot, its job's progress as colour; nothing without the store."""
-    view = lamac_prehled.store()
-    if view is None:
-        return ""
-
-    running = [r for r in rows if r.order == 0]
-    svg = honeycomb_svg(pool_hosts(view), view.machines, running)
-    return f"<h3>plást jader</h3>{hint('honeycomb')}{svg}{honeycomb_legend()}"
-
-
 def honeycomb_svg(hosts: list[str], machines: dict[str, dict], running: list[Row]) -> str:
     """
     One labelled cluster per machine, left to right and wrapping at the chart width; the hexagon is one <path>
-    in <defs> and every core a <use> of it with its own fill or class and a hover title. The viewBox is always
-    the chart width, so at the page's full width a hexagon stays about HEX_ACROSS pixels across.
+    in <defs> and every core a <use> of it with its own fill or class and a hover title.
     """
     clusters = [hex_cluster(host, machines.get(host), running_on(running, host)) for host in hosts]
 
@@ -594,7 +680,7 @@ def honeycomb_svg(hosts: list[str], machines: dict[str, dict], running: list[Row
         x += width + HEX_CLUSTER_GAP
 
     return (
-        f'<svg class="honeycomb" viewBox="-2 -2 {CHART_WIDTH + 4} {y + row_height + 4:.0f}" role="img" aria-label="jádra strojů, barva podle toho, jak daleko je úloha">'
+        f'<svg class="honeycomb" viewBox="-2 -2 {CHART_WIDTH + 4} {y + row_height + 4:.0f}" role="img" aria-label="the machines\' cores, coloured by how far their job is">'
         f'<defs><path id="hx" d="{hexagon_path(HEX_ACROSS, HEX_RADIUS)}"/></defs>{"".join(out)}</svg>'
     )
 
@@ -611,11 +697,11 @@ def running_on(running: list[Row], host: str) -> list[Row]:
 
 
 def hex_cluster(host: str, beat: dict | None, jobs: list[Row]) -> tuple[float, float, str]:
-    """A machine's label over its hexagons (slot_cells, place_hexagons). Returns (width, height, svg body)."""
+    """A machine's label over its hexagons. Returns (width, height, svg body)."""
     if not beat:
         label = host
     else:
-        paused = " pozastaven" if beat.get("state") == "paused" else ""
+        paused = " paused" if beat.get("state") == "paused" else ""
         label = f"{host} {int(beat.get('running') or 0)}/{int(beat.get('slots') or 0)}{paused}"
 
     hexes, width, height = place_hexagons(core_cells(host, beat, jobs), "#hx", HEX_ACROSS, HEX_RADIUS, HEX_LABEL_HEIGHT)
@@ -625,20 +711,20 @@ def hex_cluster(host: str, beat: dict | None, jobs: list[Row]) -> tuple[float, f
 
 def core_cells(host: str, beat: dict | None, jobs: list[Row]) -> list[tuple[str, str, str]]:
     """
-    (classes, fill, title) per core: its jobs by name, then the slots its beat says are busy with a job the rows
-    do not know, then the free slots, last the cores left out of the pool (beat's `cores` over its `slots`; without
-    `cores` there are none). A paused machine's slots are dashed; a machine without a beat is one dotted cell.
+    (classes, fill, title) per core: its jobs by name, then the slots its beat says are busy with a job the page
+    does not know, then the free slots, last the cores left out of the pool (beat's `cores` over its `slots`). A
+    paused machine's slots are dashed; a machine without a beat is one dotted cell.
     """
     if not beat:
-        return [("silent", "", f"{host}: nehlásí se")]
+        return [("silent", "", f"{host}: silent")]
 
     paused = " paused" if beat.get("state") == "paused" else ""
     slots, busy = int(beat.get("slots") or 0), int(beat.get("running") or 0)
     cores = int(beat.get("cores") or slots)
     cells = [(paused.strip(), progress_fill(r.pct), job_hex_title(host, r)) for r in jobs]
-    cells += [(f"busy{paused}", "", f"{host}: běží úloha, kterou přehled nezná")] * max(0, min(busy, slots) - len(cells))
-    cells += [(f"idle{paused}", "", f"{host}: volné místo")] * max(0, slots - len(cells))
-    cells += [("unused", "", f"{host}: jádro mimo pool")] * max(0, cores - slots)
+    cells += [(f"busy{paused}", "", f"{host}: a job the page does not know")] * max(0, min(busy, slots) - len(cells))
+    cells += [(f"idle{paused}", "", f"{host}: free slot")] * max(0, slots - len(cells))
+    cells += [("unused", "", f"{host}: core left out of the pool")] * max(0, cores - slots)
     return cells
 
 
@@ -666,15 +752,14 @@ def progress_fill(pct: float) -> str:
 
 
 def job_hex_title(host: str, r: Row) -> str:
-    name = lamac_prehled.shard_label(r.name) if lamac_prehled.is_shard(r.name) else lamac_prehled.human_name(r.name)
-    left = f" · zbývá {lamac_prehled.span(r.left)}" if r.left is not None else ""
-    return f"{host} · {name} · {r.pct:.0f} %{left}"
+    left = f" · left {duration(r.left)}" if r.left is not None else ""
+    return f"{host} · {r.name} · {r.pct:.0f} %{left}"
 
 
 def honeycomb_legend() -> str:
     return (
-        '<p class="legend"><span class="key"><span class="gradient"></span>0 % … 100 % hotovo</span>'
-        f'<span class="key">{hex_key("idle")}volné</span><span class="key">{hex_key("idle paused")}pozastaveno</span><span class="key">{hex_key("unused")}mimo pool</span></p>'
+        '<p class="legend"><span class="key"><span class="gradient"></span>0 % … 100 % done</span>'
+        f'<span class="key">{hex_key("idle")}free</span><span class="key">{hex_key("idle paused")}paused</span><span class="key">{hex_key("unused")}out of the pool</span></p>'
     )
 
 
@@ -682,127 +767,22 @@ def hex_key(classes: str) -> str:
     return f'<svg class="hexkey" viewBox="-16 -17 32 34" width="12" height="13"><use href="#hx" class="{classes}"/></svg>'
 
 
-def job_row(r: Row) -> str:
-    """A running job (name, phase, bar, times, hope), a running shard (its program and time left), a quiet job."""
-    if r.order != 0:
-        quiet = f"ztichlo před {lamac_prehled.span(r.age)}, poslední stav: {r.phase_text or '?'}"
-        return f'<tr class="quiet"><td>{name_cell(lamac_prehled.human_name(r.name), r.name)}</td><td colspan="4">{esc(quiet)}</td></tr>'
-
-    progress = f'<td class="progress">{bar_div(r.pct)}<span class="pct">{r.pct:.0f} %</span></td>'
-    if lamac_prehled.is_shard(r.name):
-        tail = lamac_prehled.shard_line(r, 24, 0).partition(" %")[2].removeprefix(" · ")
-        parts = tail.split(" · ")
-        left = next((i for i, p in enumerate(parts) if p.startswith("zbývá")), None)
-        times = "" if left is None else " ".join(parts.pop(left).split())
-        what = " · ".join(parts)
-        return f'<tr><td>{name_cell(lamac_prehled.shard_label(r.name), r.name)}</td><td>{esc(what)}</td>{progress}<td class="times">{esc(times)}</td><td></td></tr>'
-
-    marks, text = lamac_prehled.hope(r)
-    whole = lamac_prehled.whole_job_left(r)
-    times = f"běží {lamac_prehled.span(r.elapsed)} · zbývá {lamac_prehled.span(r.left)}"
-    if whole is not None and whole != r.left:
-        times += f" · celá úloha ~ {lamac_prehled.span(whole)}"
-    hope = f'<td class="hope">{balls_to_dots(marks, text)} {esc(text)}</td>'
-    return f'<tr><td>{name_cell(lamac_prehled.human_name(r.name), r.name)}</td><td>{esc(r.phase_text)}</td>{progress}<td class="times">{esc(times)}</td>{hope}</tr>'
-
-
-def queue_html(rows: list[Row]) -> str:
-    """The queue line, the checkpoints no machine runs, those no message names, the messages in flight unnamed."""
-    lines = [line.strip("─ ") for line in lamac_prehled.waiting_lines(rows)]
-    if not lines:
-        return ""
-    return f'<section class="queue"><h2>Fronta</h2>{hint("queue")}' + "".join(f'<p class="line">{esc(line)}</p>' for line in lines) + "</section>"
-
-
-def results_html(rows: list[Row]) -> str:
-    """The results by family, as lamac_prehled.result_lines composes them, each opened by its sentence."""
-    dead = lamac_prehled.dead_hosts(rows)
-    wide = 10**6
-    brute_shards = [r for r in rows if r.name.startswith("hruba_")] + lamac_prehled.put_aside_shards("hruba")
-    brute = [indent_brute_part(part) for line in lamac_prehled.brute_force_lines(brute_shards, dead, with_shards=True, width=80) for part in line.split("\n")]
-    sieve_rows = [r for r in rows if r.name.startswith("sito_") and not r.name.startswith("sito_plant_")]
-    sieve = lamac_prehled.sieve_lines(sieve_rows + lamac_prehled.put_aside_shards("sito"), wide, top=5)
-    pieces = lamac_prehled.piece_lines(rows, wide)
-    plants = [
-        f"   zasazená šifra (integrační test, {r.name}): {({0: 'běží', 1: 'ztichlo', 2: 'hotovo', 3: 've frontě'}).get(r.order, '?')} · {r.sieve_meaning or 'zatím bez verdiktu'}"
-        for r in rows
-        if r.name.startswith("sito_plant_")
-    ]
-    sections = [
-        result_section("hrubá síla přes programy kola", "brute", lamac_prehled.BRUTE_SENTENCE, brute or ["   zatím nic"]),
-        result_section("síto programů kola", "sieve", lamac_prehled.SIEVE_SENTENCE, sieve + plants),
-    ]
-    if pieces:
-        sections.append(result_section("teorie a jádra po kusech", "pieces", lamac_prehled.PIECES_SENTENCE, ["   " + line for line in pieces]))
-    return "\n".join(sections)
-
-
-def indent_brute_part(part: str) -> str:
-    """The second line of a language is aligned under its name with spaces; here it is one level deeper."""
-    return part if part.startswith("   ") and not part.startswith("    ") else "      " + part.strip()
-
-
-def result_section(title: str, section: str, sentence: str, lines: list[str]) -> str:
-    body = "".join(text_line(line) for line in lines if line.strip())
-    return f'<section class="results"><h2>{esc(title)}</h2>{hint(section)}<p class="sentence">{esc(sentence)}</p>{body}</section>'
-
-
-def finished_html(rows: list[Row]) -> str:
-    """The finished jobs waiting for their write-up close the page."""
-    lines = lamac_prehled.finished_lines(rows, 10**6)
-    if not lines:
-        return ""
-    title = lines[0].strip("─ ")
-    return f'<section class="finished"><h2>{esc(title)}</h2>{hint("finished")}' + "".join(text_line(line) for line in lines[1:]) + "</section>"
-
-
-def text_line(line: str) -> str:
-    """One line of the terminal overview: indented by its leading spaces, its bars and balls drawn, a job name in
-    parentheses small and grey."""
-    depth = min(3, (len(line) - len(line.lstrip(" "))) // 3)
-    content = esc(line.strip())
-    content = BAR_GLYPHS.sub(lambda m: bar_div(100 * m.group(0).count("█") / len(m.group(0))), content)
-    content = BALL_GLYPHS.sub(lambda m: balls_to_dots(m.group(0), ""), content)
-    content = JOB_IN_PARENS.sub(lambda m: f'<span class="job">({m.group(1)})</span>', content)
-    return f'<p class="line d{depth}">{content}</p>'
-
-
-def name_cell(human: str, job: str) -> str:
-    return f'{esc(human)}<br><span class="job">{esc(job)}</span>'
-
-
 def bar_div(pct: float) -> str:
     width = max(0.0, min(100.0, pct))
     return f'<span class="bar" title="{width:.0f} %"><span style="width:{width:.1f}%"></span></span>'
 
 
-def balls_to_dots(marks: str, sentence: str) -> str:
-    """`●●○○` of lamac_prehled.balls as four coloured dots; `····` as unknown."""
-    level = None if marks == "····" else marks.count("●")
-    return dots(level, sentence)
-
-
-def dots(level: int | None, sentence: str = "") -> str:
-    title = f"naděje {LEVEL_WORDS.get(level, level)}" + (f": {sentence}" if sentence else "")
-    kinds = ["unknown"] * 4 if level is None else ["on"] * level + ["off"] * (4 - level)
-    inner = "".join(f'<span class="dot {kind}"></span>' for kind in kinds)
-    return f'<span class="dots" title="{esc(title)}">{inner}</span>'
-
-
-def hint(section: str) -> str:
-    return f'<p class="hint">{HINTS[section]}</p>'
-
-
-def legend_html() -> str:
-    """The bar and the hope dots explained once, above the first running job."""
-    return (
-        '<div class="legendbox">'
-        f"<p>{bar_div(60)} pruh = kolik má hotovo tahle úloha, ne celý výpočet</p>"
-        '<p>naděje = jak slibně úloha vypadá právě teď: '
-        f'<span class="item">{dots(0)} nic</span> <span class="item">{dots(2)} trochu</span> '
-        f'<span class="item">{dots(4)} hodně</span> <span class="item">{dots(None)} zatím se neví</span></p>'
-        "</div>"
-    )
+def duration(minutes: float | None) -> str:
+    """`41 min`, `2 h 05 min`, `3 d 2 h`."""
+    if minutes is None:
+        return "?"
+    if minutes < 60:
+        return f"{minutes:.0f} min"
+    hours, rest = divmod(minutes, 60)
+    if hours < 24:
+        return f"{hours:.0f} h {rest:02.0f} min"
+    days, hours = divmod(hours, 24)
+    return f"{days:.0f} d {hours:.0f} h"
 
 
 def esc(value: object) -> str:
@@ -815,35 +795,13 @@ def write_atomically(path: Path, text: str) -> None:
     tmp.replace(path)
 
 
-SITE = "http://kitakitsune.org/sync/tmp/voynich"
-
-INTRO = f"""<section class="intro"><h2>Co se tu počítá</h2>
-<p>Voynichův rukopis je kniha z 15. století psaná písmem, které dodnes nikdo nepřečetl. RemoteFox má hypotézu, že kolo nakreslené na listu f57v je šifrovací pomůcka: písmeno textu se najde na jednom z kruhů kola a do knihy se zapíše to, co stojí vedle něj. Nevíme, jak přesně se kolem šifrovalo, a tak tyhle stroje hrubou silou zkoušejí statisíce možných postupů.</p>
-<p>Úlohy jsou tří druhů. <b>Síto</b> jde dopředu: zašifruje známý starofrancouzský text jedním postupem kola a změří, jestli se výsledek chová jako rukopis. <b>Lamač kola</b> jde pozpátku: vezme rukopis a hledá klíč, pod kterým se čte jako jazyk; <b>jádra</b> zkoušejí, jestli jádro slova není jedno písmeno nebo slabika. Každé číslo se porovnává s <b>nulou</b> (tentýž postup na kole s přeházenými texty) a platí jen tam, kde prošla <b>kontrola</b> (známý text zašifrovaný známým klíčem, který lamač musí najít zpátky).</p>
-<p class="links">Víc: <a href="{SITE}/site/d/remotefox/remotefox_bruteforcer.html">Lamač: co měří a co vyšlo</a> · <a href="{SITE}/site/d/remotefox/lamac_design.html">Lamač: jak běží</a> · <a href="{SITE}/index.html">celý projekt</a></p>
-</section>"""
-
-HINTS = {
-    "flow": "Celý lamač na jednom obrázku a živě: Claude na Pi sype úlohy do fronty v rfox_api, stroje dole si je berou a vracejí výsledky, které Pi vyzvedne a zapíše; čísla jsou tatáž jako ve zbytku stránky, po najetí myší víc.",
-    "machines": "Každý řádek je jeden stroj v poolu (RemoteFoxovy vlastní i půjčené od kamarádů). „běží/sloty“ = kolik úloh teď počítá z kolika, které smí vzít (jedna úloha = jedno jádro); „hlásí se“ = kdy stroj naposledy poslal znamení, že žije. Šedý řádek = stroj se teď neozývá.",
-    "core_time": "Kolik práce stroje odvedly. Jádro-hodina = jedno jádro počítalo hodinu. Graf ukazuje po hodinách, kolik jader v průměru počítalo; barva = stroj, po najetí myší se ukáže rozpis.",
-    "queue_time": "Kolik úloh čekalo ve frontě během posledních 24 hodin: sloupec = průměr za 10 minut, barva = druh úloh, po najetí myší rozpis; čára = kolik úloh stroje právě počítaly. Zaznamenává se jednou za minutu od prvního bodu.",
-    "queue": "Úlohy čekají ve společné frontě a první volné jádro na kterémkoli stroji si vezme další; kolik čeká, je nahoře v řádku „fronta“. Tady jsou rozdělané úlohy, které teď žádný stroj nepočítá: dopočítají se z uloženého stavu (checkpointu).",
-    "honeycomb": "Jeden šestiúhelník = jedno místo pro úlohu na stroji (jedno jádro). Barva = jak daleko je úloha na něm: zelená teprve začala, žlutá končí; světle šedá = volné; tmavě šedá = jádro, které stroji necháváme (mimo pool); čárkovaně = stroj je pozastavený. Po najetí myší název úlohy a kolik zbývá.",
-    "jobs": "Pod každým strojem úlohy, které právě počítá: co dělá, jak daleko je, jak dlouho běží a kolik zbývá. Síto je rozdělené na střípky, každý je balík programů kola na zhruba hodinu.",
-    "brute": "Lamač kola pro každý program kola hledá klíč, pod kterým se rukopis čte nejvíc jako jazyk. Měří se v bitech na znak: méně bitů = podobnější jazyku. Zisk = o kolik bitů je kolo lepší než nula; počítá se jen kladný zisk a jen s prošlou kontrolou.",
-    "sieve": "Program kola je jedno pravidlo: na kterém kruhu písmeno hledat, kam se posunout a co opsat. Síto jím zašifruje francouzský text a spočítá, kolik z 36 statistik padne do rozpětí rukopisu a kolik vyjde jeho slov; řez = kde se kolo dělí mezi kruhy. „nad nulou“ = kolik programů dopadlo líp než tentýž program na přeházeném kole.",
-    "pieces": "Teorie = jedno konkrétní čtení stránky s kolem podle RemoteFox; jádra = jádro slova jako písmeno nebo slabika. Běh je rozřezaný na kusy (fáze × seed, seed = jiný náhodný start), z každé fáze platí nejlepší seed a pod tím je složený verdikt: nejdřív musí projít kontrola, teprve pak se počítá rukopis.",
-    "finished": "Úlohy, které doběhly a čekají, až je RemoteFox projde a zapíše do projektu; pak z přehledu zmizí.",
-}
-
 PAGE = """<!doctype html>
-<html lang="cs">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="{refresh}">
-<title>Lamač: přehled</title>
+<title>Breakers: operations</title>
 <style>{css}</style>
 </head>
 <body>
@@ -855,42 +813,35 @@ PAGE = """<!doctype html>
 """
 
 CSS = """
-tr.total td { font-weight: 600; border-top: 2px solid var(--line, #ccc); }
 :root { --bg: #f6f5f1; --card: #ffffff; --ink: #24282d; --muted: #7a7f86; --line: #e2e0d9; --accent: #3c6e8f; --hope: #c08a2e; --warn: #a8473a; }
 :root { --hex-start: hsl(120,70%,45%); --hex-end: hsl(55,70%,45%); }
 :root { --s0: #2a78d6; --s1: #eb6834; --s2: #1baf7a; --s3: #eda100; --s4: #e87ba4; --s5: #008300; --s6: #6250d6; --s7: #e34948; }
 @media (prefers-color-scheme: dark) {
+  :root { --bg: #1b1d20; --card: #23262a; --ink: #e3e1dc; --muted: #8d9198; --line: #34383d; --accent: #6fa3c4; --hope: #d9a548; --warn: #d0715f; }
   :root { --s0: #3987e5; --s1: #d95926; --s2: #199e70; --s3: #c98500; --s4: #d55181; --s5: #008300; --s6: #9085e9; --s7: #e66767; }
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #1b1d20; --card: #23262a; --ink: #e3e1dc; --muted: #8d9198; --line: #34383d; --accent: #6fa3c4; --hope: #d9a548; --warn: #d0715f; }
-}
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif; }
-main { max-width: 1200px; margin: 0 auto; padding: 16px; }
-header, section { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; margin-bottom: 14px; }
-h1 { font-size: 1.35rem; margin: 0 0 2px; }
-h2 { font-size: 1.05rem; margin: 0 0 8px; color: var(--accent); }
-h3 { font-size: .95rem; margin: 14px 0 6px; }
-h3 .sub { font-weight: normal; color: var(--muted); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif; }
+main { max-width: 1200px; margin: 0 auto; padding: 12px 16px; }
+header, section { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin-bottom: 10px; }
+h1 { font-size: 1.25rem; margin: 0 0 2px; }
+h2 { font-size: 1rem; margin: 0 0 6px; color: var(--accent); }
+h3 { font-size: .92rem; margin: 10px 0 4px; }
+.sub { font-weight: normal; color: var(--muted); }
+a { color: var(--accent); }
 p { margin: 3px 0; }
-.when, .legend, .job, .sentence { color: var(--muted); }
-.job { font-size: .8em; font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; }
-.sentence { font-style: italic; margin-bottom: 8px; }
-.hint { color: var(--muted); font-size: .9em; margin: 0 0 8px; }
-.intro p { margin: 4px 0 8px; }
-.intro a, .links a { color: var(--accent); }
-.legendbox { border: 1px dashed var(--line); border-radius: 6px; padding: 6px 10px; margin: 0 0 10px; font-size: .9em; color: var(--muted); }
-.legendbox .item { white-space: nowrap; margin-right: 10px; }
+.when, .legend { color: var(--muted); }
+.job { font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; font-size: .88em; }
 .summary { font-weight: 600; }
 .notice { background: var(--warn); color: #fff; padding: 6px 10px; border-radius: 6px; font-weight: 600; }
 .warn { color: var(--warn); }
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; }
-th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-weight: 600; color: var(--muted); font-size: .85em; }
 td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 tr.silent td, tr.quiet td { color: var(--muted); }
+tr.total td { font-weight: 600; border-top: 2px solid var(--line); }
 .state.running { color: var(--accent); font-weight: 600; }
 .state.paused { color: var(--hope); font-weight: 600; }
 td.progress { white-space: nowrap; min-width: 150px; }
@@ -898,15 +849,9 @@ td.times { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .pct { margin-left: 6px; font-variant-numeric: tabular-nums; }
 .bar { display: inline-block; vertical-align: middle; width: 110px; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
 .bar > span { display: block; height: 100%; background: var(--accent); }
-.dots { display: inline-flex; gap: 3px; vertical-align: middle; }
-.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
-.dot.on { background: var(--hope); }
-.dot.off { border: 1.5px solid var(--hope); }
-.dot.unknown { background: var(--line); }
 .line { font-variant-numeric: tabular-nums; }
-.line.d1 { margin-left: 0; }
 .line.d2 { margin-left: 1.2em; }
-.line.d3 { margin-left: 2.4em; color: var(--muted); }
+.family + .family { border-top: 1px solid var(--line); margin-top: 6px; }
 svg.chart { display: block; width: 100%; height: auto; font-size: 11px; }
 svg.chart .grid { stroke: var(--line); stroke-width: 1; }
 svg.chart .axis { stroke: var(--muted); stroke-width: 1; }
@@ -924,7 +869,7 @@ svg.chart .s4 { fill: var(--s4); } .swatch.s4 { background: var(--s4); }
 svg.chart .s5 { fill: var(--s5); } .swatch.s5 { background: var(--s5); }
 svg.chart .s6 { fill: var(--s6); } .swatch.s6 { background: var(--s6); }
 svg.chart .s7 { fill: var(--s7); } .swatch.s7 { background: var(--s7); }
-svg.honeycomb { display: block; width: 100%; height: auto; font-size: 11px; margin-bottom: 4px; }
+svg.honeycomb { display: block; width: 100%; height: auto; font-size: 11px; margin: 8px 0 4px; }
 svg.honeycomb text { fill: var(--ink); }
 :is(svg.honeycomb, svg.hexkey) use { stroke: var(--card); stroke-width: 1.5; }
 :is(svg.honeycomb, svg.hexkey) use.idle { fill: var(--muted); fill-opacity: .3; }
@@ -933,38 +878,14 @@ svg.honeycomb text { fill: var(--ink); }
 svg.honeycomb use.silent { fill: none; stroke: var(--muted); stroke-dasharray: 1 2.5; }
 :is(svg.honeycomb, svg.hexkey) use.unused { fill: var(--muted); fill-opacity: .6; }
 svg.hexkey { vertical-align: -2px; margin-right: 5px; overflow: visible; }
-.gradient { display: inline-block; width: 60px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; background: linear-gradient(to right, var(--hex-start), var(--hex-end)); background: linear-gradient(in hsl to right, var(--hex-start), var(--hex-end)); }
+.gradient { display: inline-block; width: 60px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; background: linear-gradient(to right, var(--hex-start), var(--hex-end)); }
 .key { margin-right: 14px; white-space: nowrap; }
-svg.flow { display: block; width: 100%; height: auto; font-size: 11px; }
-svg.flow text { fill: var(--ink); text-anchor: middle; }
-svg.flow text.name { font-weight: 600; font-size: 12px; }
-svg.flow text.area { font-weight: 600; font-size: 13px; }
-svg.flow text.edge { fill: var(--muted); font-style: italic; }
-svg.flow text.start { text-anchor: start; }
-svg.flow text.end { text-anchor: end; }
-svg.flow rect.area { fill: var(--bg); stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 3; }
-svg.flow path.edge { fill: none; stroke: var(--muted); stroke-width: 1.5; }
-svg.flow path.edge.back { stroke: var(--hope); stroke-dasharray: 5 3; }
-svg.flow marker.arrow path { fill: var(--muted); }
-svg.flow marker.back path { fill: var(--hope); }
-svg.flow .machine rect.box { fill: var(--card); stroke: var(--line); stroke-width: 1; }
-svg.flow .machine.paused { opacity: .7; }
-svg.flow .machine.paused rect.box { stroke: var(--hope); stroke-dasharray: 4 3; }
-svg.flow .machine.silent { opacity: .5; }
-svg.flow .machine.silent rect.box { stroke: var(--muted); stroke-dasharray: 1 3; }
-svg.flow .cells use { stroke: var(--card); stroke-width: 1; }
-svg.flow .cells use.idle { fill: var(--muted); fill-opacity: .3; }
-svg.flow .cells use.busy { fill: var(--accent); fill-opacity: .6; }
-svg.flow .cells use.paused { stroke: var(--hope); stroke-dasharray: 2 1.5; }
-svg.flow .cells use.silent { fill: none; stroke: var(--muted); stroke-dasharray: 1 2; }
-svg.flow .cells use.unused { fill: var(--muted); fill-opacity: .6; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
 .swatch.line { height: 2px; border-radius: 0; background: var(--ink); vertical-align: 3px; }
 @media (max-width: 700px) {
   main { padding: 8px; }
   table.jobs tr { display: block; border-bottom: 1px solid var(--line); padding: 6px 0; }
   table.jobs td { display: block; border: 0; padding: 2px 4px; }
-  .line.d2, .line.d3 { margin-left: .6em; }
 }
 """
 

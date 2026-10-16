@@ -57,7 +57,7 @@ if TYPE_CHECKING:
 DATA = Path(__file__).resolve().parent.parent / "data"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 HOST = re.compile(r"@(\S+)")
-PROGRESS = re.compile(r"@\S+  (\S+) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,.]+) tahů/s  zbývá (\?|\d+)(?: min)?  běží (\d+) min  (\d\d:\d\d):\d\d")
+PROGRESS = re.compile(r"@\S+  (\S+) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,.]+) (?:tahů|conf)/s  (?:zbývá|left) (\?|\d+)(?: min)?  (?:běží|running) (\d+) min  (\d\d:\d\d):\d\d")
 PROGRAMS_TOTAL = 111859
 SIEVE_PROGRAMS = {"v1": PROGRAMS_TOTAL, "v2": 631256}
 SIEVE_LIST_WORDS = {"v2": "opisy 1 až 3 znaků, slepení"}
