@@ -1,0 +1,86 @@
+== floor 4 with dictated readings and the substitution table: mode words: 1920 readings in 41 patterns
+   pairs (12): a-r d-l d-o f-o f-y k-o l-m l-o o-v r-v s-v s-y
+== device k2c23copy4whole; 41 patterns x 2 targets, 3 null tables per configuration
+   control: planted k2c23copy4whole_vword13_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 11 reading abc/def/ghij target m teodar vtodrl (2 replaced): FOUND
+   control: planted k2c23copy4whole_vword36_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 46 reading aba/cde/bfbg target o o svtdoals (5 replaced): FOUND
+   control: planted k2c23copy4whole_vword21_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 17 reading abc/dae/bfbg target orr osheks shekyrsheksm (4 replaced): FOUND
+   control: planted k2c23copy4whole_vword61_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 25 reading aba/cad/efbg target yos or lvtfdro (8 replaced): FOUND
+   control: planted k2c23copy4whole_vword49_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 54 reading aab/cbd/efag target drv lteeldy dtd (4 replaced): FOUND
+   control: planted k2c23copy4whole_vword30_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 0 reading abc/dae/fghi target tefdavfotolrm ysrin rinvteekdslrvl (16 replaced): FOUND
+   control: planted k2c23copy4whole_vword23_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading aba/cde/fgfh target sheofotldrlsheoy dktodrdlteodaa oteeodyo (10 replaced): FOUND
+   control: planted k2c23copy4whole_vword27_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 7 reading aba/cde/fgfh target rinain ss morr (4 replaced): FOUND
+   control: planted k2c23copy4whole_vword55_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 24 reading aab/cbd/efgh target oteeodyfteeldf r lvteeodyshekf (5 replaced): FOUND
+   control: planted k2c23copy4whole_vword54_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 29 reading aba/cde/bfbg target ftodam d eoteekoyev (5 replaced): FOUND
+   control: planted k2c23copy4whole_vword39_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 37 reading abc/dae/bfbg target f teooar lm (2 replaced): FOUND
+   control: planted k2c23copy4whole_vword22_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 35 reading abc/def/ghai target daa sheoytevdrv sheofdar (8 replaced): FOUND
+   control: planted k2c23copy4whole_vword9_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 58 reading aab/cde/fghi target rvrry t fotodrl (5 replaced): FOUND
+   control: planted k2c23copy4whole_char25_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 29 reading abc/def/aghi target ktodrm ll teldavd (6 replaced): FOUND
+   control: planted k2c23copy4whole_char41_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 44 reading abc/def/bgbh target dteeodyx dteodrv ainrxtevdar (5 replaced): FOUND
+   control: planted k2c23copy4whole_char5_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 13 reading aba/cde/fgbh target oteeodyotolrd ain ttefdaateodra (7 replaced): FOUND
+   control: planted k2c23copy4whole_char11_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 38 reading aab/cbd/efgh target daateoorv teodrr o (6 replaced): FOUND
+   control: planted k2c23copy4whole_char33_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 61 reading aba/cad/efeg target aaotodal ry dsfa (2 replaced): FOUND
+   control: planted k2c23copy4whole_char57_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 4 reading abc/dce/fgah target o oteooaro vtolrll (7 replaced): FOUND
+   control: planted k2c23copy4whole_char5_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 60 reading abc/dae/fgbh target yshekys oteeddy rd (3 replaced): FOUND
+   control: planted k2c23copy4whole_char52_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 14 reading abc/dce/fghi target l m ftolama (6 replaced): FOUND
+   control: planted k2c23copy4whole_char24_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 6 reading aab/cde/fgah target e dar otodrl (1 replaced): FOUND
+   control: planted k2c23copy4whole_char46_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 52 reading abc/def/ghai target sheoyoaa teldrvxsheoy rrrvt (9 replaced): FOUND
+   control: planted k2c23copy4whole_char22_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 25 reading aab/cbd/aefg target oteevosvteeody y ftdlrlrftooal (10 replaced): FOUND
+   control: planted k2c23copy4whole_char36_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 28 reading aab/cbd/aefg target shekyo r drrlteeody (3 replaced): FOUND
+   control: planted k2c23copy4whole_char62_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 18 reading aba/cde/bfgh target drasheks foteevof lteevosteolrasheofsheos (17 replaced): FOUND
+   control: planted k2c23copy4whole_line14_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 15 reading abc/def/ghgi target f lktvlrmf omy (9 replaced): FOUND
+   control: planted k2c23copy4whole_line56_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 40 reading abc/dce/fghi target r otoordav dvt (7 replaced): FOUND
+   control: planted k2c23copy4whole_line42_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading abc/def/ghij target xk rinmd rotodadotodrl (5 replaced): FOUND
+   control: planted k2c23copy4whole_line33_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 24 reading abc/dae/bfbg target lrarr olrrr aravrrm (9 replaced): FOUND
+   control: planted k2c23copy4whole_line5_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 14 reading aab/cde/afag target kk dteolavotodao orf (6 replaced): FOUND
+   control: planted k2c23copy4whole_line61_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 53 reading aab/cde/afag target oyshekf rsheksain fvtddrlf (7 replaced): FOUND
+   control: planted k2c23copy4whole_line46_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 9 reading abc/dce/bfgh target k shekyot dtforlshekf (6 replaced): FOUND
+   control: planted k2c23copy4whole_line34_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 25 reading abc/dce/fgah target xr ora x (3 replaced): FOUND
+   control: planted k2c23copy4whole_line24_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading abc/dae/bfbg target av rv d (4 replaced): FOUND
+   control: planted k2c23copy4whole_line37_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 8 reading aab/cde/afgh target laa teddavo tain (5 replaced): FOUND
+   control: planted k2c23copy4whole_line54_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 52 reading aba/cde/fgbh target shekslsheosr oteelosl ainld (6 replaced): FOUND
+   control: planted k2c23copy4whole_line60_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading abc/def/ghgi target oar oteeodfteodavotodal fteelds (6 replaced): FOUND
+   control: planted k2c23copy4whole_line41_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading abc/def/bgbh target oteedof vtkdrmoteodrr drv (11 replaced): FOUND
+   controls found 39, missed 0, no plant 0
+== floor 4 with dictated readings and the substitution table: mode merged: 1920 readings in 41 patterns
+   pairs (12): a-r d-l d-o f-o f-y k-o l-m l-o o-v r-v s-v s-y
+== device k2c23copy4whole; 41 patterns x 2 targets, 3 null tables per configuration
+   control: planted k2c23copy4whole_vword13_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 11 reading abcdefghij target moteeodyrrtrinotldrldaarin (6 replaced): FOUND
+   control: planted k2c23copy4whole_vword36_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 46 reading abacdebfbg target oxlotvlrlkshekfok (7 replaced): FOUND
+   control: planted k2c23copy4whole_vword21_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 17 reading abcdaebfbg target orraintekdar (3 replaced): FOUND
+   control: planted k2c23copy4whole_vword61_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 25 reading abacadefbg target yosoyfteevlysheosyv (10 replaced): FOUND
+   control: planted k2c23copy4whole_vword49_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 54 reading aabcbdefag target drvrinoarotolrl (6 replaced): FOUND
+   control: planted k2c23copy4whole_vword30_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 0 reading abcdaefghi target tefdavfotolrmteloravtkdroto (14 replaced): FOUND
+   control: planted k2c23copy4whole_vword23_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 62 reading abacdefgfh target sheofotldrlsheoyodavdtodalvtodal (9 replaced): FOUND
+   control: planted k2c23copy4whole_vword27_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 7 reading abacdefgfh target rinainlteldrvoteeooyvteelof (9 replaced): FOUND
+   control: planted k2c23copy4whole_vword55_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 24 reading aabcbdefgh target oteeodyfteeldfotolallaaas (6 replaced): FOUND
+   control: planted k2c23copy4whole_vword54_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 29 reading abacdebfbg target ftodamshekyyvotddalvltkdamrin (10 replaced): FOUND
+   control: planted k2c23copy4whole_vword39_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 37 reading abcdaebfbg target foteekdyootldrmd (5 replaced): FOUND
+   control: planted k2c23copy4whole_vword62_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 8 reading abacdebfbg target xtekdrv (3 replaced): FOUND
+   control: planted k2c23copy4whole_vword9_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 58 reading aabcdefghi target rvrrydartlteddav (6 replaced): FOUND
+   control: planted k2c23copy4whole_char25_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 29 reading abcdefaghi target ktodrmllteldavd (6 replaced): FOUND
+   control: planted k2c23copy4whole_char41_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 44 reading abcdefbgbh target dteeodyxvteodrvainrxtevdar (5 replaced): FOUND
+   control: planted k2c23copy4whole_char5_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 13 reading abacdefgbh target oteeodyotolrdainttefdaateodra (7 replaced): FOUND
+   control: planted k2c23copy4whole_char11_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 38 reading aabcbdefgh target daateoorvteodrrv (6 replaced): FOUND
+   control: planted k2c23copy4whole_char33_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 61 reading abacadefeg target aaotodalrysfa (2 replaced): FOUND
+   control: planted k2c23copy4whole_char57_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 4 reading abcdcefgah target ooteooarovtolrll (7 replaced): FOUND
+   control: planted k2c23copy4whole_char5_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 60 reading abcdaefgbh target yshekysoteeddyrd (3 replaced): FOUND
+   control: planted k2c23copy4whole_char52_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 14 reading abcdcefghi target lmftolama (6 replaced): FOUND
+   control: planted k2c23copy4whole_char24_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 6 reading aabcdefgah target edarotodrl (1 replaced): FOUND
+   control: planted k2c23copy4whole_char46_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 52 reading abcdefghai target sheoyoaateldrvxsheoyrrrvt (9 replaced): FOUND
+   control: planted k2c23copy4whole_char22_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 25 reading aabcbdaefg target oteevosvteeodyyftdlrlrftooal (10 replaced): FOUND
+   control: planted k2c23copy4whole_char36_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 28 reading aabcbdaefg target shekyordrrlteeody (3 replaced): FOUND
+   control: planted k2c23copy4whole_char62_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 18 reading abacdebfgh target drasheksfoteevoflteevosteolrasheofsheos (17 replaced): FOUND
+   control: planted k2c23copy4whole_line14_seamnone_e1_g2-4_pfasis_rsasis_qstrip_B start 15 reading abcdefghgi target flktvlrmfomy (9 replaced): FOUND
+   control: planted k2c23copy4whole_line56_seamfwdov100_e1_g2-4_pfasis_rsasis_qstrip_B start 40 reading abcdcefghi target rftoordavdvt (7 replaced): FOUND
+   control: planted k2c23copy4whole_line42_seamfwdov80_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading abcdefghij target xkrinmdrotodadotodrl (5 replaced): FOUND
+   control: planted k2c23copy4whole_line33_seamfwdov60_e1_g2-4_pfasis_rsasis_qstrip_B start 24 reading abcdaebfbg target lrarrxlrrraravrrm (9 replaced): FOUND
+   control: planted k2c23copy4whole_line5_seamfwdpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 14 reading aabcdeafag target kkdteolavotodaoorf (6 replaced): FOUND
+   control: planted k2c23copy4whole_line61_seamfwdpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 53 reading aabcdeafag target oyshekfrsheksainfvtddrlf (7 replaced): FOUND
+   control: planted k2c23copy4whole_line46_seamfwdpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 9 reading abcdcebfgh target kshekyotdtforlshekf (6 replaced): FOUND
+   control: planted k2c23copy4whole_line4_seamrevov100_e1_g2-4_pfasis_rsasis_qstrip_B start 23 reading abacdebfgh target xxt (0 replaced): FOUND
+   control: planted k2c23copy4whole_line24_seamrevov80_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading abcdaebfbg target avrvd (4 replaced): FOUND
+   control: planted k2c23copy4whole_line37_seamrevov60_e1_g2-4_pfasis_rsasis_qstrip_B start 8 reading aabcdeafgh target laateddavotain (5 replaced): FOUND
+   control: planted k2c23copy4whole_line54_seamrevpr100_e1_g2-4_pfasis_rsasis_qstrip_B start 52 reading abacdefgbh target shekslsheosoteeloslainld (6 replaced): FOUND
+   control: planted k2c23copy4whole_line60_seamrevpr80_e1_g2-4_pfasis_rsasis_qstrip_B start 47 reading abcdefghgi target oaroteeodfteodavotodalfteelds (6 replaced): FOUND
+   control: planted k2c23copy4whole_line41_seamrevpr60_e1_g2-4_pfasis_rsasis_qstrip_B start 36 reading abcdefbgbh target oteedofvtkdrmoteodrrdrv (11 replaced): FOUND
+   controls found 39, missed 0, no plant 0
