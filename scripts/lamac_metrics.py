@@ -1,5 +1,5 @@
 """
-The core time the runners report to rfox_api's metrics, read for the overviews (lamac_prehled.py, lamac_dashboard.py,
+The core time the runners report to rfox_api's metrics, read for the overviews (lamac_dashboard.py,
 `lamac_api.py metrics`). Every METRIC_EVERY seconds a runner raises `voynich_core_10min` (tag `host`) and
 `voynich_core_10min_total` (no tag) by the jobs it runs at that moment; the values are running totals, so the busy
 cores of a tick are the increase over the host's previous point and core-hours are a value / 6.

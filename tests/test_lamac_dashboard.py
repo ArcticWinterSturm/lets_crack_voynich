@@ -3,11 +3,11 @@ import gzip
 import json
 import time
 import pytest
-import lamac_prehled
+import lamac_view
 import lamac_dashboard
-from lamac_prehled import Row
+from lamac_view import Row
 from lamac_dashboard import Summaries
-from lamac_prehled import StoreView
+from lamac_view import StoreView
 
 ROSETTA_STATUS = "f66r_k2_c23_1of625 @vps  f66r 17/26 words manuscript ykeischem  66%  0.00 tahů/s  zbývá 7 min  běží 10 min  17:00:00\n"
 FINGERPRINT_STATUS = "sitostav_fp1_fs_0of8_ofr @rpi5  sitostav 1/3644 k4 twin below whole  5%  2.448 conf/s  left 68 min  running 4 min  17:16:42\n"
@@ -86,16 +86,16 @@ def data(tmp_path, monkeypatch):
     (folder / "zpracovano").mkdir(parents=True)
     (folder / "f66r_k2_c23_0of625.json").write_text(json.dumps(rosetta(0)))
     (folder / "sito_0of600_ofr_c23_v2.json").write_text(json.dumps({"records": [{"program": "k1 · whole", "gain": 9}], "finished": True}))
-    monkeypatch.setattr(lamac_prehled, "DATA", tmp_path / "data")
-    monkeypatch.setattr(lamac_prehled, "CHECKPOINT_CACHE", tmp_path / "cache")
-    monkeypatch.setattr(lamac_prehled, "KNOWN_MACHINES", ("vps", "t14"))
-    lamac_prehled.pool_core_time.cache_clear()
+    monkeypatch.setattr(lamac_view, "DATA", tmp_path / "data")
+    monkeypatch.setattr(lamac_view, "CHECKPOINT_CACHE", tmp_path / "cache")
+    monkeypatch.setattr(lamac_view, "KNOWN_MACHINES", ("vps", "t14"))
+    lamac_view.pool_core_time.cache_clear()
     yield tmp_path
-    lamac_prehled.pool_core_time.cache_clear()
+    lamac_view.pool_core_time.cache_clear()
 
 
 def render(view: StoreView, summaries: Summaries, monkeypatch) -> str:
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    monkeypatch.setattr(lamac_view, "store", lambda: view)
     return lamac_dashboard.render_page(view, summaries)
 
 
@@ -104,12 +104,13 @@ def page(data, monkeypatch) -> str:
     return render(fake_view(), Summaries(data / "summaries.json"), monkeypatch)
 
 
-def test_page_has_title_refresh_machines_and_no_script(page):
+def test_page_has_title_refresh_machines_and_only_the_age_script(page):
     assert "<title>Breakers: operations</title>" in page
     assert '<meta http-equiv="refresh" content="30">' in page
     assert "<td>vps</td>" in page and "2/2 of 4 cores<" in page and "2.0 GB" in page and re.search("1[23] s ago", page)
     assert "silent (no runner, or the machine is down)" in page
-    assert "<script" not in page
+    assert page.count("<script") == 1 and "<script>" + lamac_dashboard.AGE_SCRIPT + "</script>" in page
+    assert re.search(r'reloads every 30 s <span class="age" data-generated="\d{10}"></span>', page)
 
 
 def test_header_totals_and_warnings(page):
@@ -409,26 +410,26 @@ def test_done_per_machine_counts_each_job_and_host_once(data):
         + json.dumps({"receipt": "n", "name": "d", "note": "stale result, acked without data"})
         + "\n"
     )
-    done = lamac_prehled.done_by_host(NOON)
+    done = lamac_view.done_by_host(NOON)
     assert done.total == {"vps": 2, "t14": 1, "bherzet": 1} and done.recent == {"vps": 1, "t14": 1} and done.jobs == 3
 
 
 def test_done_reads_only_the_appended_lines_and_a_rewritten_log_again(data):
     log = data / "data" / "results_log.jsonl"
     log.write_text(result("a", "vps", "2026-10-17T10:00:00") + result("b", "vps", "2026-10-17T10:00:00"))
-    assert lamac_prehled.done_by_host(NOON).total == {"vps": 2}
+    assert lamac_view.done_by_host(NOON).total == {"vps": 2}
 
     log.write_text(log.read_text().replace('"name": "b"', '"name": "x"'))
     with log.open("a") as f:
         f.write(result("c", "t14", "2026-10-17T11:30:00") + '{"receipt": "half')
-    assert lamac_prehled.done_by_host(NOON).total == {"vps": 2, "t14": 1}
+    assert lamac_view.done_by_host(NOON).total == {"vps": 2, "t14": 1}
     with log.open("a") as f:
         f.write('", "name": "d", "host": "t14", "time": "2026-10-17T11:40:00"}\n')
-    done = lamac_prehled.done_by_host(NOON)
+    done = lamac_view.done_by_host(NOON)
     assert done.total == {"vps": 2, "t14": 2} and done.jobs == 4
 
     log.write_text(result("z", "rpi5", "2026-10-17T10:00:00"))
-    assert lamac_prehled.done_by_host(NOON).total == {"rpi5": 1}
+    assert lamac_view.done_by_host(NOON).total == {"rpi5": 1}
 
 
 def test_machines_table_shows_done_per_machine_the_ones_out_of_the_pool_and_the_total(data, monkeypatch):

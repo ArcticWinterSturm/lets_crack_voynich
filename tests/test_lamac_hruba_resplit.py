@@ -1,6 +1,6 @@
 import json
 import itertools
-import lamac_prehled as prehled
+import lamac_view
 import wheel_programs as wp
 import lamac_hruba_resplit as resplit
 from lamac_hruba import shard_programs
@@ -62,7 +62,7 @@ def programs_list(path, n):
 
 
 def test_records_go_to_the_fine_shard_of_their_line_and_lines_keep_their_arguments(tmp_path, monkeypatch):
-    monkeypatch.setattr(prehled, "DATA", tmp_path)
+    monkeypatch.setattr(lamac_view, "DATA", tmp_path)
     monkeypatch.setattr(resplit, "SWEEP_SECONDS", 0)
     (tmp_path / "checkpoints").mkdir()
     names = programs_list(tmp_path / "list.jsonl", 24)
@@ -113,7 +113,7 @@ def test_fine_line_adds_missing_shard_arguments():
 
 
 def test_fresh_acks_coarse_messages_adds_fine_lines_and_archives_without_seeding(tmp_path, monkeypatch):
-    monkeypatch.setattr(prehled, "DATA", tmp_path)
+    monkeypatch.setattr(lamac_view, "DATA", tmp_path)
     aside = tmp_path / "checkpoints" / "zpracovano"
     aside.mkdir(parents=True)
     (aside / "hruba_0of2_ofr.json").write_text(json.dumps({"records": [{"program": "k1 · whole"}], "finished": True}))
@@ -138,7 +138,7 @@ def test_fresh_acks_coarse_messages_adds_fine_lines_and_archives_without_seeding
 
 
 def test_fresh_dry_run_touches_nothing(tmp_path, monkeypatch):
-    monkeypatch.setattr(prehled, "DATA", tmp_path)
+    monkeypatch.setattr(lamac_view, "DATA", tmp_path)
     (tmp_path / "checkpoints").mkdir()
     api = FakeApi({"hruba_0of2_xx": {"records": [], "finished": False}}, {}, others=["hruba: --shard 0 --shards 2 --lang xx"])
     resplit.start_fresh(api, {"xx": ["hruba_0of2_xx"]}, 6, queue=False)

@@ -418,7 +418,7 @@ class Shard:
         self.status(k + 1, name, 100 * done / total, minutes_left(done, total, seconds), done / max(1e-9, seconds))
 
     def status(self, k: int, phase: str, pct: float = 0.0, left: str = "?", speed: float = 0.0, force: bool = False) -> None:
-        """The head line the overview parses (lamac_prehled.PROGRESS), the shard in words, what it means so far."""
+        """The head line the overview parses (lamac_view.PROGRESS), the shard in words, what it means so far."""
         if not self.args.checkpoint:
             return
         now = time.time()

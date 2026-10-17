@@ -1,5 +1,5 @@
 """
-The breakers' operations page, one static HTML file that reloads itself every 30 s: the machines (slots, memory,
+The breakers' operations page, one static HTML file that reloads itself every 30 s (one script only counts its age): the machines (slots, memory,
 beat, pause) with their cores as a honeycomb, the core time and the queue over 24 hours, what runs where. Then
 the families: a family is a program and its phase and variant taken from the job name (family_of_name:
 `kostra p2`, `kostra p2 e1`, `f66r`), one table row each for those running or waiting, in the order the
@@ -9,8 +9,8 @@ from checkpoint names alone (the store's list and data/checkpoints); the numbers
 checkpoints only for an active family of a program that carries them (PROGRAMS). Finished families fold below.
 
 Cost: a checkpoint of an active family is summarised once per (path, mtime, size) into SUMMARY_CACHE (summarize);
-a store copy is downloaded into lamac_prehled's CHECKPOINT_CACHE only when lamac_prehled.cache_is_due says so,
-and more than lamac_prehled.SINGLE_FETCHES due copies of a family come in one request. A run in which no
+a store copy is downloaded into lamac_view's CHECKPOINT_CACHE only when lamac_view.cache_is_due says so,
+and more than lamac_view.SINGLE_FETCHES due copies of a family come in one request. A run in which no
 checkpoint changed parses none and reads the API in about 25 requests.
 
 It always runs once and exits 0, also when the store does not answer: the page then says so.
@@ -37,17 +37,17 @@ import functools
 import datetime
 import itertools
 import lamac_metrics
-import lamac_prehled
+import lamac_view
 from pathlib import Path
-from lamac_prehled import Row
+from lamac_view import Row
 from collections import Counter
 from dataclasses import field
 from dataclasses import dataclass
-from lamac_prehled import StoreView
+from lamac_view import StoreView
 from collections.abc import Callable
 
-DEFAULT_OUT = lamac_prehled.DATA / "lamac_dashboard.html"
-SUMMARY_CACHE = lamac_prehled.CHECKPOINT_CACHE / "dashboard_summaries.json"
+DEFAULT_OUT = lamac_view.DATA / "lamac_dashboard.html"
+SUMMARY_CACHE = lamac_view.CHECKPOINT_CACHE / "dashboard_summaries.json"
 SUMMARY_VERSION = 2
 REFRESH_SECONDS = 30
 STORE_DOWN = "the store does not answer: nothing to show"
@@ -121,7 +121,7 @@ class FamilyRow:
 def main() -> None:
     args = parse_args()
     out = Path(args.out)
-    view = lamac_prehled.store()
+    view = lamac_view.store()
     notice = record_queue(view, out.with_name(out.name + ".queue_stamp")) if args.record_queue and view is not None else ""
     summaries = Summaries(SUMMARY_CACHE)
     page = render_page(view, summaries, notice)
@@ -147,10 +147,10 @@ def record_queue(view: StoreView, stamp: Path) -> str:
 
 def render_page(view: StoreView | None, summaries: Summaries, notice: str = "") -> str:
     """The whole page; without the store only the header with the notice."""
-    generated = time.strftime("%Y-%m-%d %H:%M:%S")
+    generated = time.time()
     if view is None:
         body = [header_html(None, [], generated, STORE_DOWN)]
-        return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, body="\n".join(body))
+        return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, age_script=AGE_SCRIPT, body="\n".join(body))
 
     hosts = pool_hosts(view)
     running = running_rows(view)
@@ -164,12 +164,12 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "") 
         families_html(view, families, order, notes, running, store_jobs, summaries),
         running_html(running),
     ]
-    return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, body="\n".join(part for part in body if part))
+    return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, age_script=AGE_SCRIPT, body="\n".join(part for part in body if part))
 
 
 def pool_hosts(view: StoreView) -> list[str]:
     """The known machines, those beating and those the store lists, in the overview's machine order."""
-    return sorted(set(lamac_prehled.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []) | set(view.occupancy.by_host), key=lamac_prehled.host_order)
+    return sorted(set(lamac_view.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []) | set(view.occupancy.by_host), key=lamac_view.host_order)
 
 
 def running_rows(view: StoreView) -> list[Row]:
@@ -183,7 +183,7 @@ def running_rows(view: StoreView) -> list[Row]:
         row = Row(job, host=host)
         status = view.statuses.get(job)
         if status:
-            lamac_prehled.read_progress(row, status["text"])
+            lamac_view.read_progress(row, status["text"])
             row.age = (now - float(status.get("time") or now)) / 60
         rows.append(row)
     return rows
@@ -329,7 +329,7 @@ def dlq_names(view: StoreView) -> list[str]:
 def local_checkpoints() -> dict[str, os.DirEntry]:
     """{job: directory entry} of the checkpoints in data/checkpoints and its zpracovano/, listed without reading them."""
     found: dict[str, os.DirEntry] = {}
-    for folder in (lamac_prehled.DATA / "checkpoints", lamac_prehled.DATA / "checkpoints" / "zpracovano"):
+    for folder in (lamac_view.DATA / "checkpoints", lamac_view.DATA / "checkpoints" / "zpracovano"):
         try:
             entries = list(os.scandir(folder))
         except FileNotFoundError:
@@ -357,9 +357,14 @@ def planned(r: FamilyRow) -> int:
     return max(counted, sum(plans.values()))
 
 
-def header_html(view: StoreView | None, running: list[Row], generated: str, notice: str = "") -> str:
-    """The title, the time, the pool and queue totals in one line, the warnings."""
-    out = [f'<header><h1>Breakers: operations</h1><p class="when">generated {esc(generated)} · reloads every {REFRESH_SECONDS} s</p>']
+def header_html(view: StoreView | None, running: list[Row], generated: float, notice: str = "") -> str:
+    """
+    The title, the time, the pool and queue totals in one line, the warnings. Beside the time the page's age
+    counts up in red from `generated` (AGE_SCRIPT): the browser reloads it slower than every 30 s, and the timer
+    on the Pi may lag too. Without JavaScript the span stays empty.
+    """
+    stamp = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(generated))
+    out = [f'<header><h1>Breakers: operations</h1><p class="when">generated {esc(stamp)} · reloads every {REFRESH_SECONDS} s <span class="age" data-generated="{generated:.0f}"></span></p>']
     if notice:
         out.append(f'<p class="notice">{esc(notice)}</p>')
     if view is None:
@@ -368,7 +373,7 @@ def header_html(view: StoreView | None, running: list[Row], generated: str, noti
 
     counts = view.counts
     occupancy = view.occupancy
-    busy, slots, alive = lamac_prehled.pool_cores(view.machines, occupancy)
+    busy, slots, alive = lamac_view.pool_cores(view.machines, occupancy)
     out.append(f'<p class="summary">{busy}/{slots} slots busy on {alive} machines · waiting {counts["ceka"]} · in flight {counts["bezi"]} · results to collect {counts["vysledky"]} · DLQ {counts["dlq"]}</p>')
     if counts["dlq"]:
         out.append(f'<p class="warn">DLQ {counts["dlq"]}: crashed jobs wait for a fix (lamac_api.py dlq)</p>')
@@ -386,12 +391,12 @@ def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
     The latest deploy under the heading, then one table row per machine: its code by the name (marked when it
     is not the latest), its running jobs by the records (the same rows as the honeycomb and the Running
     list) with a mark where the machine's own beat says otherwise, its slots, memory and beat, the jobs it
-    finished in the last 24 hours and in all (lamac_prehled.done_by_host); a machine out of the pool that has
+    finished in the last 24 hours and in all (lamac_view.done_by_host); a machine out of the pool that has
     results greyed below; the pool's total, and the cores as a honeycomb.
     """
     now = time.time()
-    done = lamac_prehled.done_by_host(now)
-    latest = lamac_prehled.latest_release(view.latest)
+    done = lamac_view.done_by_host(now)
+    latest = lamac_view.latest_release(view.latest)
     cells = []
     for host in hosts:
         finished = done_cells(done, host)
@@ -412,7 +417,7 @@ def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
         )
     for host in sorted(set(done.total) - set(hosts)):
         cells.append(f'<tr class="silent"><td>{esc(host)}</td><td colspan="5">not in the pool</td>{done_cells(done, host)}</tr>')
-    busy, slots, alive = lamac_prehled.pool_cores(view.machines, view.occupancy)
+    busy, slots, alive = lamac_view.pool_cores(view.machines, view.occupancy)
     runs = sum(done.total.values())
     jobs = f" · {done.jobs} distinct jobs done ({runs - done.jobs} finished on two machines too)" if runs > done.jobs else ""
     cells.append(
@@ -425,26 +430,26 @@ def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
     return f'<section><h2>Machines</h2>{newest}<div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div>{svg}{honeycomb_legend()}</section>'
 
 
-def done_cells(done: lamac_prehled.DoneCounts, host: str) -> str:
+def done_cells(done: lamac_view.DoneCounts, host: str) -> str:
     return f'<td class="num">{done.recent[host]}</td><td class="num">{done.total[host]}</td>'
 
 
 def release_mark(beat: dict, latest: str | None) -> str:
     """
-    ` (v37)` by the machine's name (its git revision without a release, lamac_prehled.code_label), its long
+    ` (v37)` by the machine's name (its git revision without a release, lamac_view.code_label), its long
     version in the tooltip; in the warning colour when it is not the latest.
     """
     if not latest and not beat.get("release") and not beat.get("version"):
         return ""
     title = beat.get("version") or "the runner does not report its code (older than the version in the beat)"
-    behind = lamac_prehled.behind_latest(beat, latest)
+    behind = lamac_view.behind_latest(beat, latest)
     title += f"; not the latest {latest}" if behind else ""
-    return f'&nbsp;<span class="release{" behind" if behind else ""}" title="{esc(title)}">({esc(lamac_prehled.code_label(beat))})</span>'
+    return f'&nbsp;<span class="release{" behind" if behind else ""}" title="{esc(title)}">({esc(lamac_view.code_label(beat))})</span>'
 
 
 def reported_mark(beat: dict, count: int) -> str:
     """A small mark where the machine's own count (its beat, a runner's round behind) differs from the records'."""
-    if not lamac_prehled.reported_differs(beat, count):
+    if not lamac_view.reported_differs(beat, count):
         return ""
     reported = int(beat.get("running") or 0)
     return f' <span class="differs" title="the machine itself reports {reported} running (its beat lags a runner round)">≠{reported}</span>'
@@ -462,7 +467,7 @@ def running_html(running: list[Row]) -> str:
     by_host: dict[str, list[Row]] = {}
     for r in running:
         by_host.setdefault(r.host, []).append(r)
-    for host in sorted(by_host, key=lamac_prehled.host_order):
+    for host in sorted(by_host, key=lamac_view.host_order):
         rows = by_host[host]
         families = Counter(family_title(family_of_name(r.name)) for r in rows)
         kinds = ", ".join(f"{title} {n}" for title, n in families.most_common())
@@ -518,7 +523,7 @@ def family_row(r: FamilyRow, running: list[Row]) -> str:
     """One active family: hosts, topics, queue place, progress with the end estimated, last done, DLQ, write-up."""
     from lamac_api import SKIPPED_TOPIC
 
-    hosts = ", ".join(f"{host} {n}" for host, n in sorted(r.running.items(), key=lambda kv: lamac_prehled.host_order(kv[0])))
+    hosts = ", ".join(f"{host} {n}" for host, n in sorted(r.running.items(), key=lambda kv: lamac_view.host_order(kv[0])))
     runs = f'{sum(r.running.values())} <span class="sub">{esc(hosts)}</span>' if r.running else "–"
     topics = " · ".join(f"{n} {topic}" + (" (parked)" if topic == SKIPPED_TOPIC else "") for topic, n in r.waiting.most_common())
     waits = esc(topics) + (f' <span class="sub">({r.beyond} beyond the window)</span>' if r.beyond else "") if r.waiting else "–"
@@ -548,9 +553,9 @@ def family_checkpoints(view: StoreView, prefix: str, store_jobs: list[str], summ
     """
     in_store = [job for job in store_jobs if job.startswith(prefix)]
     refresh_store_copies(view, prefix, in_store, summaries)
-    paths = [lamac_prehled.cache_path(job) for job in in_store]
+    paths = [lamac_view.cache_path(job) for job in in_store]
     for folder in ("checkpoints", "checkpoints/zpracovano"):
-        paths += [p for p in sorted((lamac_prehled.DATA / folder).glob(f"{prefix}*.json")) if ".sync-conflict-" not in p.name]
+        paths += [p for p in sorted((lamac_view.DATA / folder).glob(f"{prefix}*.json")) if ".sync-conflict-" not in p.name]
 
     jobs: dict[str, dict] = {}
     for path in paths:
@@ -565,28 +570,28 @@ def family_checkpoints(view: StoreView, prefix: str, store_jobs: list[str], summ
 
 
 def refresh_store_copies(view: StoreView, prefix: str, jobs: list[str], summaries: Summaries) -> None:
-    """The store copies that lamac_prehled.cache_is_due calls due, one by one or all of the prefix in one request."""
+    """The store copies that lamac_view.cache_is_due calls due, one by one or all of the prefix in one request."""
     due = []
     for job in jobs:
-        path = lamac_prehled.cache_path(job)
+        path = lamac_view.cache_path(job)
         summary = summaries.of(path)
         state = None if summary is None else {"finished": summary["finished"]}
         status_time = float((view.statuses.get(job) or {}).get("time") or 0.0)
-        if lamac_prehled.cache_is_due(path, state, status_time):
+        if lamac_view.cache_is_due(path, state, status_time):
             due.append(job)
     if not due:
         return
 
-    if len(due) > lamac_prehled.SINGLE_FETCHES:
+    if len(due) > lamac_view.SINGLE_FETCHES:
         fresh = {job: blob for job, blob in view.api.kv_values_by_name(f"voynich/checkpoint/{prefix}").items() if isinstance(blob, bytes)}
         fresh = {prefix + job: blob for job, blob in fresh.items()}
     else:
         fresh = {job: blob for job in due if (blob := view.api.kv_get_bytes(f"voynich/checkpoint/{job}")) is not None}
-    lamac_prehled.CHECKPOINT_CACHE.mkdir(parents=True, exist_ok=True)
+    lamac_view.CHECKPOINT_CACHE.mkdir(parents=True, exist_ok=True)
     for job in due:
         if job not in fresh:
             continue
-        path = lamac_prehled.cache_path(job)
+        path = lamac_view.cache_path(job)
         tmp = path.with_suffix(".tmp")
         tmp.write_bytes(fresh[job])
         tmp.replace(path)
@@ -742,13 +747,13 @@ def core_time_html(view: StoreView, hosts: list[str]) -> str:
         per_host = lamac_metrics.read_core_time(view.api, hosts, lamac_metrics.midnight(now), hours[0])
     except (OSError, ValueError):
         return ""
-    pool = lamac_prehled.pool_core_time()
+    pool = lamac_view.pool_core_time()
     if not per_host and pool is None:
         return '<section><h2>Core time</h2><p class="line">no metrics yet</p></section>'
 
     head = "<tr><th>machine</th><th>busy now</th><th>core-hours today</th><th>core-hours in all</th></tr>"
     cells = [core_time_row(esc(host), busy_now(view.machines.get(host), view.occupancy.on(host)), core.today, core.total) for host, core in per_host.items()]
-    busy, _, _ = lamac_prehled.pool_cores(view.machines, view.occupancy)
+    busy, _, _ = lamac_view.pool_cores(view.machines, view.occupancy)
     if pool is not None:
         cells.append(core_time_row("total", str(busy), pool.today, pool.total, row_class="total"))
     table = f'<div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div>'
@@ -770,7 +775,7 @@ def busy_now(beat: dict | None, count: int) -> str:
 
 def series_slot(host: str) -> int:
     """A machine's colour follows the machine (its place among the known ones), not its rank in the chart."""
-    known = lamac_prehled.KNOWN_MACHINES
+    known = lamac_view.KNOWN_MACHINES
     return known.index(host) if host in known else SERIES_SLOTS - 1
 
 
@@ -1033,6 +1038,11 @@ def write_atomically(path: Path, text: str) -> None:
     tmp.replace(path)
 
 
+AGE_SCRIPT = (
+    'const age = document.querySelector(".age");'
+    " const tick = () => { age.textContent = `+${Math.max(0, Math.round(Date.now() / 1000 - age.dataset.generated))} s`; };"
+    " tick(); setInterval(tick, 1000);"
+)
 PAGE = """<!doctype html>
 <html lang="en">
 <head>
@@ -1046,6 +1056,7 @@ PAGE = """<!doctype html>
 <main>
 {body}
 </main>
+<script>{age_script}</script>
 </body>
 </html>
 """
@@ -1069,6 +1080,7 @@ h3 { font-size: .92rem; margin: 10px 0 4px; }
 a { color: var(--accent); }
 p { margin: 3px 0; }
 .when, .legend { color: var(--muted); }
+.age { color: #d62d20; font-weight: 600; font-variant-numeric: tabular-nums; }
 .job { font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; font-size: .88em; }
 .summary { font-weight: 600; }
 .notice { background: var(--warn); color: #fff; padding: 6px 10px; border-radius: 6px; font-weight: 600; }

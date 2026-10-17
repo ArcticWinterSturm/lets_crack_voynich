@@ -75,7 +75,7 @@ def forget_put_aside() -> int:
 
 
 def put_aside_names() -> list[str]:
-    """Jobs put aside by lamac_prehled.py --put-aside: never pulled back."""
+    """Jobs put aside by lamac_put_aside.py: never pulled back."""
     return sorted({p.stem for p in Path("checkpoints/zpracovano").glob("*.json")} | {p.stem for p in Path("checkpoints/stare").glob("*.json")})
 
 

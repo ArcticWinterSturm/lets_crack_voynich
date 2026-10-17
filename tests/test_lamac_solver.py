@@ -136,17 +136,3 @@ def test_rewrite_plant_holds_with_the_planted_rows(programs_file, tmp_path):
     plant = records[-1]
     assert plant["plant_holds"] and plant["turns"] == 289
     assert len(plant["planted_rewrite"]) == 7
-
-
-def test_overview_lists_a_solver_shard_with_its_decision():
-    os.chdir(ROOT / "data")
-    import lamac_prehled as prehled
-
-    decision = {"text": "vs null words: alike, vs null rings: above -> not separated from both", "separated": False}
-    saved = {"records": [{"text": "manuscript", "decision": decision}, {"text": "plant", "plant_holds": True, "decision": decision}], "finished": True, "done": {}}
-    row = prehled.describe("solver_c23-34_tee_v2_3a_s3", saved, 9)
-    status = "solver_c23-34_tee_v2_3a_s3 @rpi5  solver 2/4 null words  45%  3.10 tahů/s  zbývá 12 min  běží 20 min  05:20:00\nsolver 3a · c23-34 tee v2 s3 · 45 % · zbývá 12m\nco to znamená: manuscript 60.0% / 3\n"
-    prehled.read_progress(row, status)
-    assert prehled.is_job_name(row.name) and row.order == 2 and row.pct == 45.0 and row.left == 12.0
-    assert prehled.human_name(row.name) == "reverzní solver 3a, řezy 2/3 + 3/4, lavice tee, seznam v2, seed 3"
-    assert prehled.solver_lines([row], 300) == ["   reverzní solver 3a, řezy 2/3 + 3/4, lavice tee, seznam v2, seed 3: hotovo · vs null words: alike, vs null rings: above -> not separated from both; zasazená šifra drží"]

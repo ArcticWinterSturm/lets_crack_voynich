@@ -106,4 +106,4 @@ Zisk nad volnou nulou zmizí, jakmile nula míchá stavy jen uvnitř třídy slo
 - Slovo z prstence 1 nebo 3 jako výstup: kolo má 60 slov, kniha 7 000 typů; z těch šedesáti píše 37, většinou do pěti výskytů.
 - Pod otočeným místem řady leží samostatná položka jen u 2 až 9 míst ze 17 na čtvrtinu; zbylá místa kryjí slova, která by chtěla přesně svoje dvě tři písmena za sebou.
 
-**Soubory:** `scripts/lamac_sito.py`, `scripts/lamac_teorie.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_resplit.py`, `scripts/lamac_jadro.py`, `scripts/wheel_programs.py`, `scripts/lamac.py`, `scripts/lamac_kolo.py`, `scripts/lamac_prehled.py`; obrázky `scripts/lamac_system_figures.py` → `images/lamac/`, výpis `data/lamac_system_figures_run.txt`; výpisy `data/lamac_*_run.txt`.
+**Soubory:** `scripts/lamac_sito.py`, `scripts/lamac_teorie.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_resplit.py`, `scripts/lamac_jadro.py`, `scripts/wheel_programs.py`, `scripts/lamac.py`, `scripts/lamac_kolo.py`, `scripts/lamac_dashboard.py`; obrázky `scripts/lamac_system_figures.py` → `images/lamac/`, výpis `data/lamac_system_figures_run.txt`; výpisy `data/lamac_*_run.txt`.

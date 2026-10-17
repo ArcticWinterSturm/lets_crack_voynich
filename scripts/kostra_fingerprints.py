@@ -392,7 +392,7 @@ def write_status(args: argparse.Namespace, state: dict, total: int, run_started:
 
 
 def status(args: argparse.Namespace, family: str, done: int, total: int, what: str, run_started: float, done_here: int) -> None:
-    """The status line of every kostra floor, in the form lamac_prehled.PROGRESS reads (what: one word or more, no double space)."""
+    """The status line of every kostra floor, in the form lamac_view.PROGRESS reads (what: one word or more, no double space)."""
     if not args.checkpoint:
         return
     now = time.time()

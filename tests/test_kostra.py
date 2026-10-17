@@ -131,7 +131,7 @@ def test_the_status_line_is_read_by_the_overview(monkeypatch, tmp_path):
     import time
 
     import lamac
-    import lamac_prehled
+    import lamac_view
     import kostra_fingerprints as p1
 
     seen = {}
@@ -139,7 +139,7 @@ def test_the_status_line_is_read_by_the_overview(monkeypatch, tmp_path):
     args = argparse.Namespace(checkpoint=tmp_path / "kostra_p1_x.json", status_dir=tmp_path)
     for done, what in ((0, "steps (controls of branch 1/6 vword_e1)"), (12, "steps (branch 2/6 vword_e1 k 11)")):
         p1.status(args, "kostra_p1", done, 204, what, time.time() - 60, done)
-        m = lamac_prehled.PROGRESS.search(seen["text"])
+        m = lamac_view.PROGRESS.search(seen["text"])
         assert m and m.group(2) == str(done) and m.group(4) == what
 
 

@@ -42,7 +42,7 @@ V rfox_api jsou tři fronty a úložiště klíč → hodnota:
 
 ## Život jedné úlohy
 
-![Život úlohy: ve frontě → vzatá (záznam v letu, tep každou minutu) → běží (checkpoint do store nejvýš jednou za minutu) → hotovo (zpráva do fronty výsledků) → vyzvednutá (collect-results) → zapsaná → odložená (--put-aside). Zastavená, ztracená nebo po pádu opravená úloha se vrací do fronty a pokračuje z checkpointu.](images/lamac/zivot_ulohy.svg)
+![Život úlohy: ve frontě → vzatá (záznam v letu, tep každou minutu) → běží (checkpoint do store nejvýš jednou za minutu) → hotovo (zpráva do fronty výsledků) → vyzvednutá (collect-results) → zapsaná → odložená (lamac_put_aside.py). Zastavená, ztracená nebo po pádu opravená úloha se vrací do fronty a pokračuje z checkpointu.](images/lamac/zivot_ulohy.svg)
 
 Úloha, která se zastaví (stroj se vypíná, nasazuje se nový kód, nebo čeká úloha vyššího tématu), uloží checkpoint a její zpráva jde zpět do fronty. Když stroj zmizí, jeho tep do čtvrt hodiny vyprší a zprávu vrátí kterýkoli jiný runner. Úloha, která spadne s chybou, jde do fronty pádů, ne zpátky: chyba by jinak obcházela stroje dokola.
 
@@ -77,17 +77,11 @@ Pool se ovládá zprávami z Pi (`lamac_api.py command <stroj>|all <rozkaz>`), n
 
 ## Přehled
 
-`scripts/lamac_prehled.py` je obrazovka, ze které se čte, co se děje. Jedno obnovení stojí 8 dotazů na API (dřív 368). Pořadí oddílů:
-
-1. stroje podle počtu míst, pod každým jeho běžící úlohy: co počítají česky, pruh fáze, jak dlouho běží a kolik zbývá, a řádek „naděje“ (●●●● = úloha už něco říká o rukopisu);
-2. čekající zprávy po rodinách, nedokončené checkpointy, které nikdo nepočítá, a zprávy v letu bez záznamu;
-3. výsledky po rodinách: hrubá síla po jazycích, síto po řezech kola s nejlepšími programy nad jejich nulou;
-4. teorie a jádra po kusech: z každé fáze nejlepší seed a verdikt kontroly a rukopisu;
-5. na konci hotové úlohy, které čekají na zápis.
+`scripts/lamac_dashboard.py` → `data/lamac_dashboard.html` je stránka, ze které se čte, co se děje: stroje a jejich jádra, výpočetní čas, fronta za 24 hodin, rodiny úloh a co kde běží. Generuje ji timer na rpi5 každých 30 s; vedle času vygenerování červeně počítá, jak je obsah starý. Čtení z API (jeden průchod za obnovení), checkpointy a postup úloh sdílí `scripts/lamac_view.py`. Textová obrazovka `lamac_prehled.py` zmizela 17. 10. 2026.
 
 ## Výsledky: od hotové úlohy k zápisu
 
-`lamac_api.py collect-results` (z `data/`) projde frontu výsledků: checkpoint každé hotové úlohy zkopíruje z úložiště do `data/checkpoints/`, zprávu zapíše do `data/results_log.jsonl` a teprve potom ji z fronty potvrdí. Pak výsledek ověřím (výpis, kontrola prošla?, verdikt) a zapíšu podle protokolu (EXPERIMENTY, FAKTA, ZMENY). Nakonec `lamac_prehled.py --put-aside <úloha>`: nejdřív lokální kopie checkpointu, pak přesun do `data/checkpoints/zpracovano/`, a až potom smazání z úložiště. Úloha tím zmizí z přehledu.
+`lamac_api.py collect-results` (z `data/`) projde frontu výsledků: checkpoint každé hotové úlohy zkopíruje z úložiště do `data/checkpoints/`, zprávu zapíše do `data/results_log.jsonl` a teprve potom ji z fronty potvrdí. Pak výsledek ověřím (výpis, kontrola prošla?, verdikt) a zapíšu podle protokolu (EXPERIMENTY, FAKTA, ZMENY). Nakonec `lamac_put_aside.py <úloha>`: nejdřív lokální kopie checkpointu, pak přesun do `data/checkpoints/zpracovano/`, a až potom smazání z úložiště. Úloha tím zmizí z přehledu.
 
 ## Jak se připojí nový stroj
 
@@ -112,4 +106,4 @@ Kdo stroj půjčuje: úlohy běží pod jeho běžným uživatelem s nejnižší
 - **Data mazat až po vyzvednutí.** Výsledek se potvrdí až poté, co je jeho checkpoint tady; z úložiště se maže až po zápisu.
 - **Šetřit API.** Ráno 15. 10. stroje posílaly přes 80 dotazů za sekundu a API přestávalo odpovídat. Teď drží runner jedno spojení, tepe z vlákna jednou za minutu a checkpoint pošle nejvýš jednou za minutu.
 
-**Soubory:** `scripts/lamac_queue.py` (runner), `scripts/lamac_api.py` (fronta, úložiště, řídicí rovina, výsledky), `scripts/lamac_api_setup.py`, `scripts/lamac_bootstrap.py` (připojení stroje), `scripts/lamac_prehled.py` (přehled), `scripts/lamac_deploy.py` (záložní nasazení, když řídicí rovina leží), `scripts/lamac_hruba_resplit.py` (dělení hrubé síly na hodinové střípky); obrázky `scripts/lamac_system_figures.py` → `images/lamac/`.
+**Soubory:** `scripts/lamac_queue.py` (runner), `scripts/lamac_api.py` (fronta, úložiště, řídicí rovina, výsledky), `scripts/lamac_api_setup.py`, `scripts/lamac_bootstrap.py` (připojení stroje), `scripts/lamac_dashboard.py` (přehled), `scripts/lamac_view.py` (co přehledy čtou), `scripts/lamac_put_aside.py` (odložení po zápisu), `scripts/lamac_deploy.py` (záložní nasazení, když řídicí rovina leží), `scripts/lamac_hruba_resplit.py` (dělení hrubé síly na hodinové střípky); obrázky `scripts/lamac_system_figures.py` → `images/lamac/`.

@@ -224,7 +224,7 @@ class Shard:
         self.status(f"{mode} {label}", pct, left, done * 1000 / max(elapsed, 1e-9))
 
     def status(self, phase: str, pct: float = 0.0, left: str = "?", speed: float = 0.0, force: bool = False) -> None:
-        """The head line the overview parses (lamac_prehled.PROGRESS), the shard in words, what it means so far."""
+        """The head line the overview parses (lamac_view.PROGRESS), the shard in words, what it means so far."""
         if not self.args.checkpoint:
             return
         stem = self.args.checkpoint.stem

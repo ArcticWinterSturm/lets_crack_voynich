@@ -39,7 +39,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac_sito as sito  # noqa: E402
-import lamac_prehled as prehled  # noqa: E402
+import lamac_view  # noqa: E402
 from lamac_api import Api  # noqa: E402
 from lamac_api import checkpoint_progress  # noqa: E402
 
@@ -240,7 +240,7 @@ def set_aside_coarse(name: str, api: Api) -> None:
     """The coarse checkpoint into zpracovano/ and out of the store (the overview's put-aside), renamed to
     resplit_<name>.json so the globs of the overview and the ranking (hruba_*.json) do not count it again; its
     sync-conflict echoes in checkpoints/ go too."""
-    prehled.put_aside(name, api)
+    lamac_view.put_aside(name, api)
     aside = checkpoints_dir() / "zpracovano" / f"{name}.json"
     if aside.exists():
         aside.replace(aside.with_name(f"resplit_{name}.json"))
@@ -249,7 +249,7 @@ def set_aside_coarse(name: str, api: Api) -> None:
 
 
 def checkpoints_dir() -> Path:
-    return prehled.DATA / "checkpoints"
+    return lamac_view.DATA / "checkpoints"
 
 
 def job_name_of(line: str) -> str:

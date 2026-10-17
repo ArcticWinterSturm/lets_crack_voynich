@@ -21,13 +21,13 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from lamac_prehled import bar  # noqa: E402
-from lamac_prehled import balls  # noqa: E402
-from lamac_prehled import program_words  # noqa: E402
-from lamac_prehled import LANGUAGE_NAMES  # noqa: E402
-from lamac_prehled import remote_inflight  # noqa: E402
-from lamac_prehled import checkpoint_states  # noqa: E402
-from lamac_prehled import remote_statuses  # noqa: E402
+from lamac_view import bar  # noqa: E402
+from lamac_view import balls  # noqa: E402
+from lamac_view import program_words  # noqa: E402
+from lamac_view import LANGUAGE_NAMES  # noqa: E402
+from lamac_view import remote_inflight  # noqa: E402
+from lamac_view import checkpoint_states  # noqa: E402
+from lamac_view import remote_statuses  # noqa: E402
 
 STALE_MINUTES = 9
 TABLES_TOTAL = {"": 111859}

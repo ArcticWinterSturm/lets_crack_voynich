@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 os.environ.setdefault("VOYNICH_OFFLINE", "1")
 
 import lamac_queue as queue  # noqa: E402
-import lamac_prehled as prehled  # noqa: E402
+import lamac_view  # noqa: E402
 
 CODES = ((["below"], "whole"), ([], "sign"), (["below", "next"], "half1"), (["quarter", "below"], "first2"))
 
@@ -19,7 +19,7 @@ def test_job_name_of_a_shard():
     assert queue.job_name(shlex.split("f66r_stateful: --ring 2 --shard 7 --shards 625")) == "f66r_k2_c23_7of625"
     assert queue.job_name(shlex.split("f66r_stateful: --ring 4 --shard 0 --shards 90 --tag again")) == "f66r_k4_c23_0of90_again"
     assert queue.job_name(shlex.split("f66r_stateful: --ring 2 --cuts 23+12 --second-turn 5 --shard 1 --shards 3")) == "f66r_k2_c23-12_t5_1of3"
-    assert prehled.is_job_name("f66r_k2_c23_7of625")
+    assert lamac_view.is_job_name("f66r_k2_c23_7of625")
 
 
 def test_a_small_shard_runs_saves_and_resumes(tmp_path, monkeypatch):
@@ -38,7 +38,7 @@ def test_a_small_shard_runs_saves_and_resumes(tmp_path, monkeypatch):
     assert len(labels) == 2 * (2 * 2 + 1) and len(set(labels)) == len(labels)
     assert all(r["configs_tried"] == 2 * len(lamac_f66r.sw.rules_for(r["mode"])) * 68 for r in state["records"])
     status = (tmp_path / "f66r_k4_c23_0of2.txt").read_text()
-    assert prehled.PROGRESS.search(status.splitlines()[0])
+    assert lamac_view.PROGRESS.search(status.splitlines()[0])
 
     before = checkpoint.read_text()
     lamac_f66r.main()

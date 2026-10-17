@@ -15,7 +15,7 @@ remotefox/lamac_design.md (how it runs), for a reader who has never seen the sys
                        annealing against the planted key, and letters of the key given back per seed (before: the log
                        of 15 Oct 14:20; after: the control pieces in data/checkpoints/)
   kusy_teorie.png      one theory run cut into pieces (8 phases x 4 seeds) and the verdict assembled from the best seed
-                       of every phase, as lamac_prehled.piece_verdict does it (data/checkpoints/teorie_<run>_*.json)
+                       of every phase, as lamac_view.piece_verdict does it (data/checkpoints/teorie_<run>_*.json)
 
 The d2 diagrams need the d2 binary (https://d2lang.com) on the PATH or in ~/.local/bin.
 
@@ -33,7 +33,7 @@ import tempfile
 import matplotlib.pyplot as plt
 from pathlib import Path
 from dataclasses import dataclass
-from lamac_prehled import piece_verdict
+from lamac_view import piece_verdict
 from matplotlib.ticker import FuncFormatter
 
 OUT = Path("../images/lamac")
@@ -280,7 +280,7 @@ def draw_control_fix(target: Path) -> None:
 def draw_pieces(run: str, target: Path) -> None:
     """
     One theory run cut into its 8 phases x 4 seeds, each a job of its own; the best seed of every phase is framed,
-    and the verdict on the right is lamac_prehled.piece_verdict over those best seeds.
+    and the verdict on the right is lamac_view.piece_verdict over those best seeds.
     """
     cells = {(p.phase, p.seed): p for p in read_pieces(run)}
     best = {}
@@ -491,7 +491,7 @@ run: "Běží\\ncheckpoint do store\\nnejvýš jednou za minutu\\nstav pro přeh
 done: "Hotovo\\nzpráva do fronty výsledků,\\nmísto bere další úloha" {class: machine}
 collected: "Vyzvednutá\\ncollect-results: checkpoint\\ndo data/checkpoints/, pak ack" {class: pi}
 written: "Zapsaná\\nvýpis ověřen;\\nEXPERIMENTY, FAKTA, ZMENY" {class: pi}
-aside: "Odložená\\n--put-aside: do zpracovano/,\\naž pak smazat ze store" {class: pi}
+aside: "Odložená\\nlamac_put_aside.py: do zpracovano/,\\naž pak smazat ze store" {class: pi}
 q -> taken: "runner vezme" {class: flow}
 taken -> run {class: flow}
 run -> done {class: flow}

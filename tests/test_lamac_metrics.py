@@ -5,10 +5,10 @@ import pytest
 import datetime
 import lamac_api
 import lamac_metrics
-import lamac_prehled
+import lamac_view
 import lamac_dashboard
 from lamac_metrics import CoreTime
-from lamac_prehled import StoreView
+from lamac_view import StoreView
 
 CORES = "voynich_core_10min"
 TOTAL = "voynich_core_10min_total"
@@ -54,9 +54,9 @@ class FakeMetricsApi:
 
 @pytest.fixture(autouse=True)
 def fresh_pool_cache():
-    lamac_prehled.pool_core_time.cache_clear()
+    lamac_view.pool_core_time.cache_clear()
     yield
-    lamac_prehled.pool_core_time.cache_clear()
+    lamac_view.pool_core_time.cache_clear()
 
 
 def points(*rows):
@@ -147,21 +147,6 @@ def view_with(api, machines=None) -> StoreView:
     return StoreView(api=api, counts=counts, statuses={}, machines=machines or {}, inflight=inflight, heartbeats=dict.fromkeys(inflight, 1.0), waiting=[], in_flight=[])
 
 
-def test_overview_header_line_after_the_machines_read_once(monkeypatch):
-    api = FakeMetricsApi(today_points())
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(api))
-    lines = lamac_prehled.header_lines([])
-    assert lines[-1] == "   výpočetní čas  dnes 3,0 jádro-hodin · celkem 13,0"
-    assert lines[-2].startswith("   celkem         počítá")
-    lamac_prehled.header_lines([])
-    assert len(api.calls) == 1
-
-
-def test_overview_header_has_no_line_without_data(monkeypatch):
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view_with(FakeMetricsApi({})))
-    assert not any("výpočetní čas" in line for line in lamac_prehled.header_lines([]))
-
-
 def chart_hours_at_13_30() -> list[float]:
     return lamac_metrics.chart_hours(datetime.datetime(2026, 10, 15, 13, 30).timestamp())
 
@@ -188,7 +173,7 @@ def test_dashboard_section_table_total_and_chart(monkeypatch):
     api = FakeMetricsApi(today_points())
     machines = {"rpi5": {"running": 3, "slots": 4, "available_mb": 2048, "time": time.time(), "nice": 10}}
     view = view_with(api, machines)
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    monkeypatch.setattr(lamac_view, "store", lambda: view)
     html = lamac_dashboard.core_time_html(view, lamac_dashboard.pool_hosts(view))
     assert html.startswith("<section><h2>Core time</h2>")
     assert '<tr class=""><td>rpi5</td><td class="num">3</td><td class="num">1.0</td><td class="num">11.0</td></tr>' in html
@@ -199,7 +184,7 @@ def test_dashboard_section_table_total_and_chart(monkeypatch):
 
 def test_dashboard_section_says_nothing_yet_and_vanishes_when_the_api_fails(monkeypatch):
     view = view_with(FakeMetricsApi({}))
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    monkeypatch.setattr(lamac_view, "store", lambda: view)
     assert "no metrics yet" in lamac_dashboard.core_time_html(view, ["rpi5"])
 
     class DownApi(FakeMetricsApi):
@@ -207,7 +192,7 @@ def test_dashboard_section_says_nothing_yet_and_vanishes_when_the_api_fails(monk
             raise OSError("down")
 
     view = view_with(DownApi({}))
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    monkeypatch.setattr(lamac_view, "store", lambda: view)
     assert lamac_dashboard.core_time_html(view, ["rpi5"]) == ""
 
 
@@ -299,7 +284,7 @@ def test_queue_section_says_nothing_yet_and_vanishes_when_the_api_fails(monkeypa
 def run_generator(monkeypatch, tmp_path, api, *flags) -> str:
     view = view_with(api)
     view.counts = COUNTS
-    monkeypatch.setattr(lamac_prehled, "store", lambda: view)
+    monkeypatch.setattr(lamac_view, "store", lambda: view)
     monkeypatch.setattr(lamac_dashboard, "SUMMARY_CACHE", tmp_path / "summaries.json")
     out = tmp_path / "dash.html"
     monkeypatch.setattr(sys, "argv", ["lamac_dashboard.py", "--out", str(out), *flags])
