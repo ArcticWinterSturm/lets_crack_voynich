@@ -166,3 +166,26 @@ def test_the_row_alphabets_are_seventeen_letters_in_order():
     assert all(len(a) == 17 and list(a) == sorted(a) for a in variants)
     assert len(set(variants)) == len(variants)
     assert p3.fold_word("quiz", p3.BASE) == "cvis"
+
+
+def test_item_em_resolves_a_letter_whose_partners_change():
+    from collections import Counter
+
+    sets = Counter({(0, 1): 50, (0, 2): 50})
+    p = kostra.item_em(sets, 3, iters=60)
+    assert p[0] > 0.95
+    assert -kostra.set_loglik(sets, p) / 100 < 0.1
+
+
+def test_coverage_alignment_finds_the_true_page_settings_of_a_plant():
+    sk = kostra.Skeleton(4, "34", "signs", 2, "sign", "vword", 3, reach="nearest")
+    rng = random.Random(7)
+    device = kostra.Device(sk)
+    layout = kostra.shape(kostra.manuscript("B", "strip", "asis", "asis")[:4])
+    letters = kostra.plain_letters(kostra.plain_language(), 20000, rng)
+    key = kostra.random_key(device, letters, rng)
+    settings = [rng.randrange(device.n_settings) for _ in layout]
+    pages, _ = kostra.encipher(device, sk, key, letters, layout, settings, rng)
+    unwound = kostra.Unwinder(device, sk, align="coverage").unwind_aligned(pages)
+    assert unwound.settings == settings
+    assert unwound.coverage == 1.0

@@ -107,6 +107,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--after", type=int, choices=(1, 2), default=2, help="read what floor 1 or floor 2 left standing")
     p.add_argument("--floor2-parts", type=int, default=0, help="floor 2 ran the shard in this many parts (--part i/n of kostra_unwind): join <prefix>_<shard>_<i>of<n>")
     p.add_argument("--floor2", default=p2.FAMILY, help="job prefix of the floor 2 checkpoint read with --after 2 (kostra_p2e1 for the e1 rows of floor 2)")
+    p.add_argument("--align", choices=kostra.ALIGNS, default="histogram", help="the page settings: histogram (default) or coverage (kostra.align_by_coverage)")
     p.add_argument("--max-steps", type=int, default=0)
     p.add_argument("--pages", type=int, default=0, help="about this many pages of the form, by stride (0 = all)")
     p.add_argument("--write-jobs", action="store_true")
@@ -300,23 +301,23 @@ def verdict(real: dict, nulls: list[dict]) -> bool:
     return True
 
 
-def aligned(device: kostra.Device, sk: kostra.Skeleton, pages: list[kostra.Page]) -> kostra.Unwinder:
-    unwinder = kostra.Unwinder(device, sk)
+def aligned(device: kostra.Device, sk: kostra.Skeleton, pages: list[kostra.Page], align: str = "histogram") -> kostra.Unwinder:
+    unwinder = kostra.Unwinder(device, sk, align=align)
     unwinder.unwind_aligned(pages)
     return unwinder
 
 
-def judge(sk: kostra.Skeleton, pages: list[kostra.Page], lang: str) -> dict:
-    return judged(sk, pages, lang)[0]
+def judge(sk: kostra.Skeleton, pages: list[kostra.Page], lang: str, align: str = "histogram") -> dict:
+    return judged(sk, pages, lang, align)[0]
 
 
-def judged(sk: kostra.Skeleton, pages: list[kostra.Page], lang: str) -> tuple[dict, kostra.Unwinder]:
+def judged(sk: kostra.Skeleton, pages: list[kostra.Page], lang: str, align: str = "histogram") -> tuple[dict, kostra.Unwinder]:
     """The real unwinding and its nulls (same attempts each), chosen on the even pages, scored on the odd ones."""
     rng = random.Random(p1.hash_seed(sk.name + lang))
     parts = split([p.hand for p in pages])
-    real_unwinder = aligned(kostra.Device(sk), sk, pages)
+    real_unwinder = aligned(kostra.Device(sk), sk, pages, align)
     real = judged_side(real_unwinder, parts, lang)
-    nulls = [judged_side(aligned(kostra.shuffled_device(sk, seed), sk, pages), parts, lang) for seed in range(1, NULL_WHEELS + 1)]
+    nulls = [judged_side(aligned(kostra.shuffled_device(sk, seed), sk, pages, align), parts, lang) for seed in range(1, NULL_WHEELS + 1)]
     nulls.append(judged_side(real_unwinder, parts, lang, rng))
     reading = tuple(x if not isinstance(x, list) else tuple(x) for x in real["reading"])
     sample = decode_bits(real_unwinder.aligned_at(reading[2], parts["test"][:2]).lines, letters_of(reading), bigram_bits(lang, reading[0])[0])[2]
@@ -358,7 +359,7 @@ def viterbi(run: list[list[str]], bits: dict) -> tuple[float, str]:
     return min(best.values())
 
 
-def control(branch: kostra.Skeleton, lang: str) -> dict:
+def control(branch: kostra.Skeleton, lang: str, align: str = "histogram") -> dict:
     """The row key on the language's text in BASE (see the module): it must stand out and read the letters right."""
     rng = random.Random(p1.hash_seed(branch.name + "alphabet" + lang))
     device = kostra.Device(branch)
@@ -379,7 +380,7 @@ def control(branch: kostra.Skeleton, lang: str) -> dict:
     pages, truth = kostra.encipher(device, plant, key, letters, layout, settings, rng)
     for page, s in zip(pages, source):
         page.hand = s.hand
-    r, unwinder = judged(plant, pages, lang)
+    r, unwinder = judged(plant, pages, lang, align)
     parts = split([p.hand for p in pages])
     reading = tuple(x if not isinstance(x, list) else tuple(x) for x in r["real"]["reading"])
     right = letters_right(unwinder, [truth[i] for i in parts["test"]], parts["test"], reading[2], letters_of(reading), bigram_bits(lang, reading[0])[0])
@@ -490,7 +491,7 @@ def run(args: argparse.Namespace) -> None:
         if branch.seam_name not in record["controls"]:
             p1.status(args, FAMILY, 0, len(todo), f"configurations (control {n}/{len(seams)} {turn}_e{int(empty)} {branch.seam_name})", run_started, 0)
             try:
-                record["controls"][branch.seam_name] = control(branch, args.lang)
+                record["controls"][branch.seam_name] = control(branch, args.lang, args.align)
             except ValueError as e:
                 record["impossible"] = str(e)
                 print(f"   control {turn}_e{int(empty)} {branch.seam_name}: impossible ({e})", flush=True)
@@ -511,7 +512,7 @@ def run(args: argparse.Namespace) -> None:
         if cell in record["configs"] or "impossible" in record:
             continue
         pages = pages_cache.setdefault((sk.q, sk.pf, sk.rs), p2.pages_of(sk, args.pages))
-        r = judge(sk, pages, args.lang)
+        r = judge(sk, pages, args.lang, args.align)
         record["configs"][cell] = r
         done_here += 1
         controlled = record["controls"][sk.seam_name]["passed"]

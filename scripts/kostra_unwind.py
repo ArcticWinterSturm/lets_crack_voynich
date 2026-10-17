@@ -23,6 +23,16 @@ Control   per branch (turn x empty x seam; pf, rs asis, q strip): a plain text e
           k0 into the layout of the first CONTROL_PAGES pages of the form, unwound by the same procedure (page
           settings searched) on the true wheel and on the null wheels: the plant must stand out (sound). Power
           (printed): the share of POWER_STEPS other steps under which the plant does not stand out.
+Measure v2 (--measure v2; v1 above stays the default). v1 is blind: on a plant the histogram alignment loses the
+          true page settings (signs: 15 of 20 pages on the common offset, coverage 1.0 -> 0.81), and the even split
+          of a letter's 2.3-2.9 candidate items adds 1-1.5 bits and pushes every wheel to the ceiling log2(items).
+          v2: every page at a setting that parses the most of its words, ties by hard EM (kostra.align_by_coverage;
+          only the true setting parses a plant wholly on signs); bits per letter = - log2 likelihood of the letters'
+          candidate sets under the EM item distribution (kostra.item_em: a plain letter is one item at every
+          setting, its partners in a piece change with the setting), an unparsed word counted as the group's mean
+          letters at log2(items) each. Stands out: fewer bits than all NULL_WHEELS_V2 nulls; per branch the summary
+          also gives the max statistic (the best configuration of the real wheel against the best of every null
+          wheel over the same configurations). Continuity is not computed. The control and its power as in v1.
 Input     the configurations floor 1 did not rule out: the checkpoint of the floor 1 job of the same device, group
           and form (checkpoints/kostra_p1_<device>_g<group>_<form>.json, pulled from the store), close or weak;
           the job exits NOT_YET when that checkpoint is missing (the runner returns it later) and fails when it is unfinished. --all takes
@@ -69,6 +79,9 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 JOBS = DATA / "kostra_p2_jobs.txt"
 JOBS_E1 = DATA / "kostra_p2e1_jobs.txt"
 PART_CONFIGS = 60
+MEASURES = ("v1", "v2")
+NULL_WHEELS_V2 = 19
+EM_FINAL_ITERS = 60
 
 
 def main() -> None:
@@ -94,6 +107,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--all", action="store_true", help="every configuration, not only what floor 1 left standing")
     p.add_argument("--close-only", action="store_true", help="of what floor 1 left standing only the close configurations (not the weak ones)")
     p.add_argument("--part", default=None, help="i/n: the i-th of n parts of the shard's configurations (ordered by branch and seam, so a part carries few controls)")
+    p.add_argument("--measure", choices=MEASURES, default="v1", help="v1: item entropy on the histogram alignment against NULL_WHEELS; v2: see the module")
     p.add_argument("--max-steps", type=int, default=0)
     p.add_argument("--pages", type=int, default=MANUSCRIPT_PAGES, help="about this many pages of the form, by stride (0 = all)")
     p.add_argument("--write-jobs", action="store_true")
@@ -106,6 +120,8 @@ def parse_args() -> argparse.Namespace:
 def run(args: argparse.Namespace) -> None:
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     state = p1.load(args, started_at)
+    if state.setdefault("measure", args.measure if not state["branches"] else "v1") != args.measure:
+        raise ValueError(f"the checkpoint holds measure {state['measure']}, not {args.measure}: another --job or --checkpoint")
     base = kostra.from_args(args)
     standing = None if args.all or args.check else floor1_standing(base, args.close_only)
     print(
@@ -150,17 +166,14 @@ def run(args: argparse.Namespace) -> None:
         if branch.seam_name not in record["controls"]:
             p1.status(args, FAMILY, 0, len(todo), f"configurations (control {n}/{len(seams)} {key} {branch.seam_name})", run_started, 0)
             try:
-                record["controls"][branch.seam_name] = control(branch)
+                record["controls"][branch.seam_name] = control(branch) if args.measure == "v1" else control_v2(branch)
             except ValueError as e:
                 record["impossible"] = str(e)
                 print(f"   control {key} {branch.seam_name}: impossible ({e})", flush=True)
                 continue
             p1.save(args, state, False, started_at)
         c = record["controls"][branch.seam_name]
-        print(
-            f"   control {key} {branch.seam_name:<16} k0 {c['k0']}: items entropy {c['entropy']:.3f} (nulls {c['null_entropy']}), coverage {c['coverage']:.3f} (nulls {c['null_coverage']}), continuity z {c['z']:+.1f} (nulls {c['null_z']}) {'passed' if c['passed'] else 'FAILED'}; power {c['power']:.0%}",
-            flush=True,
-        )
+        print(f"   control {key} {branch.seam_name:<16} k0 {c['k0']}: {shown(c)} {'passed' if c['passed'] else 'FAILED'}; power {c['power']:.0%}", flush=True)
     if args.check:
         p1.save(args, state | {"finished": True}, True, started_at, force=True)
         return
@@ -172,20 +185,20 @@ def run(args: argparse.Namespace) -> None:
         if cell in record["configs"] or "impossible" in record or sk.seam_name not in record["controls"]:
             continue
         manuscript = pages_cache.setdefault((sk.q, sk.pf, sk.rs), pages_of(sk, args.pages))
-        record["configs"][cell] = judge(sk, manuscript)
+        record["configs"][cell] = judge(sk, manuscript) if args.measure == "v1" else judge_v2(sk, manuscript)
         done_here += 1
         r = record["configs"][cell]
         controlled = record["controls"][sk.seam_name]["passed"]
         verdict = "stands out" if r["stands_out"] else ("ruled out" if controlled else "weak")
-        print(f"   {key} k {sk.step:>2} {name:<34} entropy {r['entropy']:.3f} (nulls {r['null_entropy']}), coverage {r['coverage']:.3f}, z {r['z']:+.1f} (nulls {r['null_z']}): {verdict}", flush=True)
+        print(f"   {key} k {sk.step:>2} {name:<34} {shown(r)}: {verdict}", flush=True)
         write_status(args, len(todo), sum(len(b.get("configs", {})) for b in state["branches"].values()), run_started, done_here)
         p1.save(args, state, False, started_at)
         if lamac.stop_requested():
             p1.save(args, state, False, started_at, force=True)
             print("   stopped on request, checkpoint saved", flush=True)
             sys.exit(lamac.STOPPED)
-    p1.save(args, state, True, started_at, force=True)
     print_summary(state)
+    p1.save(args, state, True, started_at, force=True)
 
 
 def floor1_standing(base: kostra.Skeleton, close_only: bool = False) -> dict[tuple[str, str], set[str]]:
@@ -336,6 +349,74 @@ def control(branch: kostra.Skeleton) -> dict:
     return out | {"k0": k0, "passed": out["stands_out"], "power": round(sum(not w for w in wrong) / max(1, len(wrong)), 3)}
 
 
+def measure_v2(device: kostra.Device, sk: kostra.Skeleton, pages: list[kostra.Page]) -> tuple[float, float]:
+    """Bits per letter (see the module) and coverage, the pages at the settings align_by_coverage chooses."""
+    unwound = kostra.Unwinder(device, sk, align="coverage").unwind_aligned(pages)
+    sets = kostra.letter_sets(unwound.lines)
+    p = kostra.item_em(sets, device.n_items, EM_FINAL_ITERS)
+    letters = sum(sets.values())
+    lo, hi = kostra.GROUPS[sk.group]
+    missing = (unwound.words - unwound.parsed) * (lo + hi) / 2
+    bits = -kostra.set_loglik(sets, p) + missing * math.log2(device.n_items)
+    return bits / max(1.0, letters + missing), unwound.coverage
+
+
+def verdict_v2(real: tuple[float, float], nulls: list[tuple[float, float]]) -> dict:
+    """Stands out: fewer bits per letter than every one of the NULL_WHEELS_V2 null wheels (p < 1/20)."""
+    return {
+        "bits": round(real[0], 4),
+        "coverage": round(real[1], 4),
+        "null_bits": [round(b, 4) for b, _ in nulls],
+        "null_coverage": [round(c, 4) for _, c in nulls],
+        "stands_out": all(real[0] < b for b, _ in nulls),
+    }
+
+
+def judge_v2(sk: kostra.Skeleton, pages: list[kostra.Page]) -> dict:
+    real = measure_v2(kostra.Device(sk), sk, pages)
+    return verdict_v2(real, [measure_v2(kostra.shuffled_device(sk, seed), sk, pages) for seed in range(1, NULL_WHEELS_V2 + 1)])
+
+
+def control_v2(branch: kostra.Skeleton) -> dict:
+    """The plant of control(), measured by measure_v2 against NULL_WHEELS_V2 null wheels; power as in control()."""
+    rng = random.Random(p1.hash_seed(branch.name + "unwind"))
+    device = kostra.Device(branch)
+    steps = list(kostra.steps(device))
+    k0 = rng.choice(steps[1:]) if len(steps) > 1 else 0
+    plant = replace(branch, step=k0, pf="asis", rs="asis", q="strip")
+    layout = kostra.shape(kostra.manuscript(branch.form, "strip", "asis", "asis")[:CONTROL_PAGES])
+    words = sum(sum(sum(p) for p in page) for page in layout)
+    letters = kostra.plain_letters(kostra.plain_language(), words * kostra.GROUPS[branch.group][1] + 10, rng)
+    key = kostra.random_key(device, letters, rng)
+    settings = [rng.randrange(device.n_settings) for _ in layout]
+    pages, _ = kostra.encipher(device, plant, key, letters, layout, settings, rng)
+    nulls = [measure_v2(kostra.shuffled_device(plant, seed), plant, pages) for seed in range(1, NULL_WHEELS_V2 + 1)]
+    out = verdict_v2(measure_v2(device, plant, pages), nulls)
+    others = [k for k in steps if k != k0]
+    rng.shuffle(others)
+    wrong = [measure_v2(device, replace(plant, step=k), pages)[0] for k in others[:POWER_STEPS]]
+    power = sum(w >= out["bits"] for w in wrong) / max(1, len(wrong))
+    return out | {"k0": k0, "passed": out["stands_out"], "power": round(power, 3), "wrong_steps_bits": [round(w, 4) for w in wrong]}
+
+
+def shown(r: dict) -> str:
+    """One record (control or configuration) of either measure, for the log."""
+    if "bits" in r:
+        return f"bits/letter {r['bits']:.3f} (nulls {min(r['null_bits']):.3f}..{max(r['null_bits']):.3f}), coverage {r['coverage']:.3f} (nulls {min(r['null_coverage']):.2f}..{max(r['null_coverage']):.2f})"
+    return f"items entropy {r['entropy']:.3f} (nulls {r['null_entropy']}), coverage {r['coverage']:.3f} (nulls {r['null_coverage']}), continuity z {r['z']:+.1f} (nulls {r['null_z']})"
+
+
+def max_statistic(configs: list[dict]) -> tuple[float, list[float], float]:
+    """
+    The best (fewest bits) configuration of the real wheel against the best of every null wheel over the same
+    configurations (null wheel j is the same shuffled wheel in every configuration): p = (1 + #nulls at or below
+    the real best) / (1 + nulls).
+    """
+    real = min(r["bits"] for r in configs)
+    nulls = [min(r["null_bits"][j] for r in configs) for j in range(len(configs[0]["null_bits"]))]
+    return real, nulls, (1 + sum(b <= real for b in nulls)) / (1 + len(nulls))
+
+
 def print_summary(state: dict) -> None:
     print("\n== summary: stands out / ruled out (control passed) / weak (control failed)", flush=True)
     for key, record in state["branches"].items():
@@ -347,6 +428,11 @@ def print_summary(state: dict) -> None:
             seam = cell.split("|")[1].split("_")[2]
             counts["stands out" if r["stands_out"] else "ruled out" if record["controls"][seam]["passed"] else "weak"] += 1
         print(f"   {key}: " + ", ".join(f"{k} {v}" for k, v in counts.items()), flush=True)
+        configs = [r for r in record.get("configs", {}).values() if "bits" in r]
+        if configs:
+            real, nulls, p = max_statistic(configs)
+            record["max_statistic"] = {"bits": round(real, 4), "null_bits": [round(b, 4) for b in nulls], "p": round(p, 4)}
+            print(f"   {key}: best of {len(configs)} configurations {real:.3f} bits/letter, best of each null wheel {min(nulls):.3f}..{max(nulls):.3f}: p {p:.2f}", flush=True)
 
 
 def write_status(args: argparse.Namespace, total: int, done: int, run_started: float, done_here: int, family: str = FAMILY) -> None:

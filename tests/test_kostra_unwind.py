@@ -56,3 +56,16 @@ def test_parts_cover_the_configurations_once_with_seams_together():
     parts = [kostra_unwind.part_of(todo, f"{i}/3") for i in (1, 2, 3)]
     assert sorted(name for part in parts for _, _, name in part) == sorted(name for _, _, name in todo)
     assert [len({sk.seam_name for _, sk, _ in part}) for part in parts] == [1, 2, 2]
+
+
+def test_v2_stands_out_only_below_every_null():
+    nulls = [(4.0 + j / 100, 0.9) for j in range(19)]
+    assert kostra_unwind.verdict_v2((3.9, 1.0), nulls)["stands_out"]
+    assert not kostra_unwind.verdict_v2((4.05, 1.0), nulls)["stands_out"]
+
+
+def test_max_statistic_compares_the_best_of_each_null_wheel():
+    configs = [{"bits": 3.0, "null_bits": [3.5, 2.9, 3.6]}, {"bits": 3.2, "null_bits": [3.1, 3.3, 3.4]}]
+    real, nulls, p = kostra_unwind.max_statistic(configs)
+    assert (real, nulls) == (3.0, [3.1, 2.9, 3.4])
+    assert p == 0.5

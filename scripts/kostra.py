@@ -106,6 +106,9 @@ SENT_PF = ("asis", "merge")
 SENT_RS = ("asis", "merge")
 STACK = "careful"
 ALIGN_ROUNDS = 4
+ALIGNS = ("histogram", "coverage")
+EM_ITERS = 30
+EM_PRIOR = 0.01
 PLAIN_LANG = "ofr"
 
 Word = tuple[str, ...]
@@ -687,14 +690,17 @@ class Unwinder:
     device: Device
     sk: Skeleton
     cache: dict = field(default_factory=dict)
+    align: str = "histogram"
 
     def __post_init__(self) -> None:
+        if self.align not in ALIGNS:
+            raise ValueError(f"unknown alignment {self.align}")
         self.tables = seam_tables(self.sk.pf, self.sk.rs)
         self.lo, self.hi = GROUPS[self.sk.group]
 
     def at(self, sk: Skeleton) -> Unwinder:
         """The same device and branch at another step (the cache kept where it does not depend on the step)."""
-        out = Unwinder(self.device, sk, self.cache if sk.turn != "char" else {})
+        out = Unwinder(self.device, sk, self.cache if sk.turn != "char" else {}, self.align)
         return out
 
     def parses(self, variant_set: tuple[Variant, ...], entry: int) -> dict[int, Parse]:
@@ -732,10 +738,15 @@ class Unwinder:
         The page settings without a key: at a wrong setting the unwound items of a page are (nearly) the true ones
         shifted round the ring, so every page takes the setting whose item histogram is the likeliest under the
         pooled histogram of the other pages (rounds of it, from setting 0), as a Vigenere text is aligned. The
-        settings come out right up to one offset common to all pages, which only renames the items.
+        settings come out right up to one offset common to all pages, which only renames the items. With align
+        "coverage" the settings are chosen by align_by_coverage instead (the histogram alignment loses the true
+        settings of a plant: the even split of the candidates flattens the histograms).
         """
         n = self.device.n_settings
         per_setting = [[self.unwind([page], [s]) for s in range(n)] for page in pages]
+        if self.align == "coverage":
+            self.aligned = (align_by_coverage(per_setting, self.device.n_items, rounds), per_setting)
+            return self.aligned_at(0)
         histograms = [[item_histogram(u.lines) for u in row] for row in per_setting]
         chosen = [0] * len(pages)
         for _ in range(rounds):
@@ -817,6 +828,62 @@ def item_histogram(lines: list[list[Parse | None]]) -> Counter:
                 for item in cands or ():
                     out[item] += 1 / len(cands)
     return out
+
+
+def letter_sets(lines: list[list[Parse | None]]) -> Counter:
+    """The candidate item sets of the written letters of the parsed words, counted."""
+    return Counter(cands for line in lines for parse in line for cands in parse or () if cands)
+
+
+def item_em(sets: Counter, n_items: int, iters: int = EM_ITERS, start: dict | None = None) -> dict[int, float]:
+    """
+    The item distribution that makes the letters likeliest when every letter is one of its candidate items (EM; a
+    little added to every item). Unlike the even split of item_histogram it resolves a candidate set to the item
+    that the other letters favour: on the true wheel a plain letter is one item at every setting, while the items
+    it shares a piece with change with the setting.
+    """
+    n = sum(sets.values())
+    p = dict(start) if start else dict.fromkeys(range(n_items), 1 / n_items)
+    if not n:
+        return p
+    for _ in range(iters):
+        new = Counter()
+        for cands, m in sets.items():
+            z = sum(p[i] for i in cands)
+            for i in cands:
+                new[i] += m * p[i] / z
+        p = {i: (new[i] + EM_PRIOR) / (n + EM_PRIOR * n_items) for i in range(n_items)}
+    return p
+
+
+def set_loglik(sets: Counter, p: dict[int, float]) -> float:
+    """Log2 likelihood of the letters under p (a letter: the sum over its candidates)."""
+    return sum(m * math.log2(sum(p[i] for i in cands)) for cands, m in sets.items())
+
+
+def align_by_coverage(per_setting: list[list[Unwound]], n_items: int, rounds: int = ALIGN_ROUNDS) -> list[int]:
+    """
+    Every page at a setting that parses the most of its words (a plant parses wholly at its true setting only on
+    most devices); among those ties, rounds of hard EM: the setting whose letters are likeliest under the item
+    distribution of the pooled pages (item_em).
+    """
+    sets = [[letter_sets(u.lines) for u in row] for row in per_setting]
+    tops = []
+    for row in per_setting:
+        best = max(u.parsed for u in row)
+        tops.append([s for s, u in enumerate(row) if u.parsed == best])
+    chosen = [t[0] for t in tops]
+    p = None
+    for _ in range(rounds):
+        pool: Counter = Counter()
+        for q, s in enumerate(chosen):
+            pool.update(sets[q][s])
+        p = item_em(pool, n_items, start=p)
+        new = [max(t, key=lambda s: set_loglik(sets[q][s], p)) for q, t in enumerate(tops)]
+        if new == chosen:
+            break
+        chosen = new
+    return chosen
 
 
 def likelihood(histogram: Counter, pool: Counter, total: float) -> float:
