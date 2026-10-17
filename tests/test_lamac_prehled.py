@@ -241,6 +241,24 @@ def test_machine_line_says_paused_instead_of_slots():
     assert prehled.machine_line("t14", None, 130.0).endswith("nehlásí se (runner neběží, nebo stroj spadl)")
 
 
+def test_machine_line_counts_the_records_and_marks_the_machines_own_count():
+    beat = {"running": 3, "slots": 4, "available_mb": 2048, "time": 100.0}
+    assert prehled.machine_line("t14", beat, 130.0, 2).startswith("   t14            běží 2/4 (stroj hlásí 3) · volná")
+    assert prehled.machine_line("t14", beat, 130.0, 3).startswith("   t14            běží 3/4 · volná")
+    assert prehled.machine_line("t14", None, 130.0, 1).endswith("· podle záznamů běží 1")
+
+
+def test_occupancy_runs_only_records_with_a_heartbeat_and_counts_the_rest_apart():
+    inflight = {"a": {"host": "vps", "receipt": "r1"}, "b": {"host": "vps", "receipt": "r2"}, "c": {"host": "t14", "receipt": "r3"}}
+    in_flight = [{"receipt": r, "age_s": 900} for r in ("r1", "r2", "r3", "lost")] + [{"receipt": "young", "age_s": 10}]
+    view = prehled.StoreView(None, {}, {}, {"vps": {"running": 3, "slots": 4}}, inflight, {"a": 1.0, "b": 1.0}, [], in_flight)
+    occ = view.occupancy
+    assert occ.jobs == {"a": "vps", "b": "vps"} and occ.on("vps") == 2 and occ.on("t14") == 0
+    assert occ.stale == ["c"] and occ.orphans == 1
+    assert view.occupancy is occ
+    assert prehled.pool_cores(view.machines, occ) == (2, 4, 1)
+
+
 def test_machine_line_shows_the_niceness_when_the_beat_has_it():
     beat = {"running": 2, "slots": 4, "available_mb": 2048, "time": 100.0, "all_cores": True, "cores": 8}
     assert prehled.machine_line("t14", beat | {"nice": 19}, 130.0) == "   t14            běží 2/4 · jader 8 · volná paměť 2.0 GB · hlásí se před 30 s · nice 19"

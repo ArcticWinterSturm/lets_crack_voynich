@@ -125,6 +125,43 @@ def test_running_jobs_come_from_the_records_in_flight_and_their_statuses(page):
     assert "sitostav_fp1_fs_0of8_ofr" in running and "5 %" in running and "left 1 h 08 min" in running
 
 
+def section(page: str, title: str) -> str:
+    part = page[page.index(f"<h2>{title}</h2>") :]
+    return part[: part.index("</section>")]
+
+
+def views_of_vps(page: str) -> tuple[str, int, int, int]:
+    """The vps row's jobs cell in the machines table, its honeycomb job cells, its Running rows, the total's busy."""
+    machines = section(page, "Machines")
+    cell = re.search(r"<td>vps</td><td>.*?</td><td class=\"num\">(.*?)</td>", machines).group(1)
+    jobs = len(re.findall(r'<use [^>]*fill="hsl[^>]*><title>vps · ', machines))
+    rows = len(re.findall(r'<td class="job">', section(page, "Running")))
+    total = int(re.search(r'<tr class="total"><td>total</td><td></td><td class="num">(\d+)/', machines).group(1))
+    return cell, jobs, rows, total
+
+
+@pytest.mark.parametrize("reported", [3, 1])
+def test_all_views_count_the_records_with_a_heartbeat_and_mark_the_machines_own_count(data, monkeypatch, reported):
+    view = fake_view()
+    view.machines["vps"] |= {"running": reported, "slots": 4}
+    view.inflight["kostra_p2_stale"] = {"host": "vps", "receipt": "r3"}
+    view.in_flight.append({"receipt": "orphan", "age_s": 900})
+    page = render(view, Summaries(data / "summaries.json"), monkeypatch)
+
+    cell, jobs, rows, total = views_of_vps(page)
+    assert cell.startswith("2/4 of 4 cores") and f"≠{reported}</span>" in cell
+    assert jobs == rows == total == 2
+    assert "kostra_p2_stale" not in section(page, "Running")
+    header = page[: page.index("</header>")]
+    assert "2/4 slots busy" in header
+    assert "in flight without record: 1" in header and "records without heartbeat: 1" in header
+
+
+def test_no_mark_when_the_machine_agrees(page):
+    cell, jobs, rows, total = views_of_vps(page)
+    assert cell.startswith("2/2") and "≠" not in cell and jobs == rows == total == 2
+
+
 def families_section(page: str) -> str:
     section = page[page.index("<h2>Families</h2>") :]
     return section[: section.index("</section>")]

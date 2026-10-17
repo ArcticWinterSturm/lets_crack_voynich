@@ -219,7 +219,9 @@ WAITING_WINDOW = 20_000
 def store() -> StoreView | None:
     """
     Everything the overview reads from rfox_api, read once per refresh over one connection; None without
-    credentials or when the API does not answer (then the synced files serve). A refresh read every status,
+    credentials or when the API does not answer (then the synced files serve). The heartbeats are read before the
+    in-flight records: a job that ends between the two reads loses its record too and is not counted, where the
+    other order showed it as a record without a heartbeat. A refresh read every status,
     machine and in-flight record key by key, 368 requests on 15 Oct 2026, when the API fell over at 87 a
     second; now it is ten at most, plus the checkpoints whose cached copy is due.
     """
@@ -230,14 +232,15 @@ def store() -> StoreView | None:
         return None
     try:
         counts = api.queue_counts()
-        inflight = api.inflight()
+        machines = api.machines()
+        heartbeats = api.heartbeats()
         return StoreView(
             api=api,
             counts=counts,
             statuses={job: v for job, v in api.statuses().items() if isinstance(v, dict) and "text" in v},
-            machines=api.machines(),
-            inflight=inflight,
-            heartbeats=api.heartbeats() if inflight else {},
+            machines=machines,
+            inflight=api.inflight(),
+            heartbeats=heartbeats,
             waiting=waiting_by_topic(api, counts),
             in_flight=api.inflight_messages() if counts["bezi"] else [],
         )
@@ -475,8 +478,6 @@ def waiting_lines(rows: list[Row]) -> list[str]:
     runs by family, those of them no waiting message names, and the messages in flight that no in-flight record
     names (no runner will settle them; they come back only after their visibility timeout).
     """
-    from lamac_api import ORPHAN_GRACE
-
     view = store()
     idle = [r.name for r in rows if r.order == 3]
     lines = []
@@ -495,10 +496,8 @@ def waiting_lines(rows: list[Row]) -> list[str]:
         lost = Counter(family_word(name) for name in idle if name not in queued)
         if lost:
             lines.append(f"── checkpointy bez zprávy ve frontě: {by_count(lost)} ──")
-    receipts = {info.get("receipt") for info in view.inflight.values()}
-    orphans = [m for m in view.in_flight if m["receipt"] not in receipts and m["age_s"] >= ORPHAN_GRACE]
-    if orphans:
-        lines.append(f"── v letu bez záznamu: {len(orphans)} (vrátit: lamac_api.py in-flight --put-back) ──")
+    if view.occupancy.orphans:
+        lines.append(f"── v letu bez záznamu: {view.occupancy.orphans} (vrátit: lamac_api.py in-flight --put-back) ──")
     return lines
 
 
@@ -841,8 +840,9 @@ def machine_lines() -> list[str]:
     view = store()
     if view is None:
         return []
-    lines = [machine_line(host, view.machines.get(host), time.time()) for host in sorted(set(KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []), key=host_order)]
-    busy, slots, alive = pool_cores(view.machines)
+    hosts = sorted(set(KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []) | set(view.occupancy.by_host), key=host_order)
+    lines = [machine_line(host, view.machines.get(host), time.time(), view.occupancy.on(host)) for host in hosts]
+    busy, slots, alive = pool_cores(view.machines, view.occupancy)
     return lines + [f"   {'celkem':<{HOST_WIDTH}} počítá {busy} jader z {slots} na {alive} strojích"]
 
 
@@ -871,18 +871,28 @@ def pool_core_time() -> CoreTime | None:
         return None
 
 
-def pool_cores(machines: dict[str, dict]) -> tuple[int, int, int]:
-    """(busy cores, slots, machines beating) over every machine with a beat."""
+def pool_cores(machines: dict[str, dict], occupancy: Occupancy) -> tuple[int, int, int]:
+    """(jobs running by the records, slots of the machines beating, machines beating)."""
     beating = [b for b in machines.values() if b]
-    return sum(int(b.get("running") or 0) for b in beating), sum(int(b.get("slots") or 0) for b in beating), len(beating)
+    return len(occupancy.jobs), sum(int(b.get("slots") or 0) for b in beating), len(beating)
 
 
-def machine_line(host: str, beat: dict | None, now: float) -> str:
-    """One machine from its beat record: slots in use and its cores (or paused), free memory, age of the beat, niceness."""
+def reported_differs(beat: dict | None, count: int) -> bool:
+    """The machine's own count of its running jobs (its beat) disagrees with the records' count."""
+    return bool(beat) and int(beat.get("running") or 0) != count
+
+
+def machine_line(host: str, beat: dict | None, now: float, count: int | None = None) -> str:
+    """
+    One machine from its beat record: its running jobs (the records' count when given, the beat's own as a
+    check) and slots and cores (or paused), free memory, age of the beat, niceness.
+    """
     if not beat:
-        return f"   {host:<{HOST_WIDTH}} nehlásí se (runner neběží, nebo stroj spadl)"
+        return f"   {host:<{HOST_WIDTH}} nehlásí se (runner neběží, nebo stroj spadl)" + (f" · podle záznamů běží {count}" if count else "")
 
-    load = "pozastaven" if beat.get("state") == "paused" else f"běží {beat['running']}/{beat['slots']}" + (f" · jader {beat['cores']}" if beat.get("cores") else "")
+    running = beat["running"] if count is None else count
+    check = f" (stroj hlásí {beat['running']})" if count is not None and reported_differs(beat, count) else ""
+    load = "pozastaven" if beat.get("state") == "paused" else f"běží {running}/{beat['slots']}{check}" + (f" · jader {beat['cores']}" if beat.get("cores") else "")
     return f"   {host:<{HOST_WIDTH}} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (f" · nice {beat['nice']}" if beat.get("nice") is not None else "")
 
 
@@ -891,7 +901,7 @@ def remote_inflight() -> dict[str, dict]:
     view = store()
     if view is None:
         return {}
-    return {job: {"host": info.get("host", "?"), "fresh": job in view.heartbeats} for job, info in view.inflight.items()}
+    return {job: {"host": info.get("host", "?"), "fresh": job in view.occupancy.jobs} for job, info in view.inflight.items()}
 
 
 def remote_statuses() -> dict[str, dict]:
@@ -1438,6 +1448,41 @@ class StoreView:
     heartbeats: dict[str, float]
     waiting: list[dict]
     in_flight: list[dict]
+
+    @functools.cached_property
+    def occupancy(self) -> Occupancy:
+        """What runs where, computed once per refresh; every view of the running jobs counts from this."""
+        return occupancy_of(self)
+
+
+@dataclass
+class Occupancy:
+    """
+    The one source of "running": an in-flight record (who holds which job) whose heartbeat is alive. A record
+    without a heartbeat and a queue message in flight that no record names are not running; they are counted
+    apart. The machines' own counts (their beats) lag a runner's round and serve only as a check.
+    """
+
+    jobs: dict[str, str]
+    stale: list[str]
+    orphans: int
+
+    @functools.cached_property
+    def by_host(self) -> Counter:
+        return Counter(self.jobs.values())
+
+    def on(self, host: str) -> int:
+        return self.by_host[host]
+
+
+def occupancy_of(view: StoreView) -> Occupancy:
+    from lamac_api import ORPHAN_GRACE
+
+    jobs = {job: info.get("host", "?") for job, info in sorted(view.inflight.items()) if job in view.heartbeats}
+    stale = sorted(job for job in view.inflight if job not in view.heartbeats)
+    receipts = {info.get("receipt") for info in view.inflight.values()}
+    orphans = sum(1 for m in view.in_flight if m["receipt"] not in receipts and m["age_s"] >= ORPHAN_GRACE)
+    return Occupancy(jobs, stale, orphans)
 
 
 @dataclass

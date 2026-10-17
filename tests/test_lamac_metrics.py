@@ -141,8 +141,10 @@ def test_metrics_cli_without_any_report(capsys):
 
 
 def view_with(api, machines=None) -> StoreView:
+    """Every machine's beat's running jobs also as in-flight records with a heartbeat (the count the pages show)."""
     counts = {"ceka": 0, "bezi": 0, "vysledky": 0, "dlq": 0}
-    return StoreView(api=api, counts=counts, statuses={}, machines=machines or {}, inflight={}, heartbeats={}, waiting=[], in_flight=[])
+    inflight = {f"{host}_job{i}": {"host": host, "receipt": f"{host}{i}"} for host, beat in (machines or {}).items() for i in range(beat["running"])}
+    return StoreView(api=api, counts=counts, statuses={}, machines=machines or {}, inflight=inflight, heartbeats=dict.fromkeys(inflight, 1.0), waiting=[], in_flight=[])
 
 
 def test_overview_header_line_after_the_machines_read_once(monkeypatch):

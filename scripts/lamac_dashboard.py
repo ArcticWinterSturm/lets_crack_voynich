@@ -169,18 +169,18 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "") 
 
 def pool_hosts(view: StoreView) -> list[str]:
     """The known machines, those beating and those the store lists, in the overview's machine order."""
-    return sorted(set(lamac_prehled.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []), key=lamac_prehled.host_order)
+    return sorted(set(lamac_prehled.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []) | set(view.occupancy.by_host), key=lamac_prehled.host_order)
 
 
 def running_rows(view: StoreView) -> list[Row]:
     """
-    One row per job some runner holds (its in-flight record), its progress from its status; order 0 with a
-    fresh heartbeat, 1 without one. No checkpoint is read.
+    One row per running job (view.occupancy: an in-flight record with a live heartbeat), its progress from its
+    status. The machines table, the honeycomb and the Running list all draw these rows. No checkpoint is read.
     """
     now = time.time()
     rows = []
-    for job, info in sorted(view.inflight.items()):
-        row = Row(job, host=info.get("host", "?"), order=0 if job in view.heartbeats else 1)
+    for job, host in view.occupancy.jobs.items():
+        row = Row(job, host=host)
         status = view.statuses.get(job)
         if status:
             lamac_prehled.read_progress(row, status["text"])
@@ -288,10 +288,11 @@ def family_rows(view: StoreView, store_jobs: list[str]) -> tuple[dict[str, Famil
                 position += unseen
             notes.append(f"{topic}: {unseen} waiting beyond the peek window, counted to {family_title(r.key)} (the last family seen there)")
 
-    for job, info in view.inflight.items():
+    for job in view.inflight:
         r = row(family_of_name(job))
-        r.running[info.get("host", "?")] += 1
         r.names.add(job)
+        if job in view.occupancy.jobs:
+            r.running[view.occupancy.jobs[job]] += 1
 
     dead = dlq_names(view)
     for name in dead:
@@ -365,51 +366,62 @@ def header_html(view: StoreView | None, running: list[Row], generated: str, noti
         out.append("</header>")
         return "\n".join(out)
 
-    from lamac_api import ORPHAN_GRACE
-
     counts = view.counts
-    busy, slots, alive = lamac_prehled.pool_cores(view.machines)
+    occupancy = view.occupancy
+    busy, slots, alive = lamac_prehled.pool_cores(view.machines, occupancy)
     out.append(f'<p class="summary">{busy}/{slots} slots busy on {alive} machines · waiting {counts["ceka"]} · in flight {counts["bezi"]} · results to collect {counts["vysledky"]} · DLQ {counts["dlq"]}</p>')
     if counts["dlq"]:
         out.append(f'<p class="warn">DLQ {counts["dlq"]}: crashed jobs wait for a fix (lamac_api.py dlq)</p>')
-    receipts = {info.get("receipt") for info in view.inflight.values()}
-    orphans = [m for m in view.in_flight if m["receipt"] not in receipts and m["age_s"] >= ORPHAN_GRACE]
-    if orphans:
-        out.append(f'<p class="warn">in flight without a record: {len(orphans)} (lamac_api.py in-flight --put-back)</p>')
-    quiet = [r.name for r in running if r.order == 1]
+    if occupancy.orphans:
+        out.append(f'<p class="warn">in flight without record: {occupancy.orphans} (not counted as running; lamac_api.py in-flight --put-back)</p>')
+    quiet = occupancy.stale
     if quiet:
-        out.append(f'<p class="warn">no heartbeat: {esc(", ".join(quiet[:8]))}' + (f" and {len(quiet) - 8} more" if len(quiet) > 8 else "") + "</p>")
+        out.append(f'<p class="warn">records without heartbeat: {len(quiet)} (not counted as running): {esc(", ".join(quiet[:8]))}' + (f" and {len(quiet) - 8} more" if len(quiet) > 8 else "") + "</p>")
     out.append("</header>")
     return "\n".join(out)
 
 
 def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
-    """One table row per machine from its beat, the pool's total, and the cores as a honeycomb."""
+    """
+    One table row per machine: its running jobs by the records (the same rows as the honeycomb and the Running
+    list) with a mark where the machine's own beat says otherwise, its slots, memory and beat; the pool's total,
+    and the cores as a honeycomb.
+    """
     now = time.time()
     cells = []
     for host in hosts:
         beat = view.machines.get(host)
+        count = view.occupancy.on(host)
         if not beat:
-            cells.append(f'<tr class="silent"><td>{esc(host)}</td><td colspan="5">silent (no runner, or the machine is down)</td></tr>')
+            jobs = f" · {count} running by the records" if count else ""
+            cells.append(f'<tr class="silent"><td>{esc(host)}</td><td colspan="5">silent (no runner, or the machine is down){jobs}</td></tr>')
             continue
         paused = beat.get("state") == "paused"
         cores = f" of {beat['cores']} cores" if beat.get("cores") else ""
         nice = esc(beat["nice"]) if beat.get("nice") is not None else "–"
         cells.append(
             f'<tr><td>{esc(host)}</td><td><span class="state {"paused" if paused else "running"}">{"paused" if paused else "running"}</span></td>'
-            f'<td class="num">{esc(beat["running"])}/{esc(beat["slots"])}{esc(cores)}</td>'
+            f'<td class="num">{count}/{esc(beat["slots"])}{esc(cores)}{reported_mark(beat, count)}</td>'
             f'<td class="num">{beat["available_mb"] / 1024:.1f} GB</td><td class="num">{nice}</td>'
             f'<td class="num">{max(0, now - beat["time"]):.0f} s ago</td></tr>'
         )
-    busy, slots, alive = lamac_prehled.pool_cores(view.machines)
+    busy, slots, alive = lamac_prehled.pool_cores(view.machines, view.occupancy)
     cells.append(f'<tr class="total"><td>total</td><td></td><td class="num">{busy}/{slots}</td><td colspan="3">{alive} machines beating</td></tr>')
     head = "<tr><th>machine</th><th>state</th><th>jobs/slots</th><th>free memory</th><th>nice</th><th>beat</th></tr>"
-    svg = honeycomb_svg(hosts, view.machines, [r for r in running if r.order == 0])
+    svg = honeycomb_svg(hosts, view.machines, running)
     return f'<section><h2>Machines</h2><div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div>{svg}{honeycomb_legend()}</section>'
 
 
+def reported_mark(beat: dict, count: int) -> str:
+    """A small mark where the machine's own count (its beat, a runner's round behind) differs from the records'."""
+    if not lamac_prehled.reported_differs(beat, count):
+        return ""
+    reported = int(beat.get("running") or 0)
+    return f' <span class="differs" title="the machine itself reports {reported} running (its beat lags a runner round)">≠{reported}</span>'
+
+
 def running_html(running: list[Row]) -> str:
-    """Per machine the jobs it holds: name, phase, bar, time left; a job without a heartbeat greyed."""
+    """Per machine the jobs it runs: name, phase, bar, time left."""
     if not running:
         return '<section><h2>Running</h2><p class="line">nothing runs</p></section>'
 
@@ -431,11 +443,8 @@ def running_html(running: list[Row]) -> str:
 def job_row(r: Row) -> str:
     progress = f'<td class="progress">{bar_div(r.pct)}<span class="pct">{r.pct:.0f} %</span></td>'
     left = f"left {duration(r.left)}" if r.left is not None else ""
-    state = "" if r.order == 0 else "no heartbeat"
-    if r.age is not None and r.age > 10:
-        state = (state + " · " if state else "") + f"status {duration(r.age)} old"
-    css = ' class="quiet"' if r.order else ""
-    return f'<tr{css}><td class="job">{esc(r.name)}</td><td>{esc(r.phase_text or "no status yet")}</td>{progress}<td class="times">{esc(left)}</td><td class="times">{esc(state)}</td></tr>'
+    state = f"status {duration(r.age)} old" if r.age is not None and r.age > 10 else ""
+    return f'<tr><td class="job">{esc(r.name)}</td><td>{esc(r.phase_text or "no status yet")}</td>{progress}<td class="times">{esc(left)}</td><td class="times">{esc(state)}</td></tr>'
 
 
 def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str], notes: list[str], running: list[Row], store_jobs: list[str], summaries: Summaries) -> str:
@@ -706,8 +715,8 @@ def core_time_html(view: StoreView, hosts: list[str]) -> str:
         return '<section><h2>Core time</h2><p class="line">no metrics yet</p></section>'
 
     head = "<tr><th>machine</th><th>busy now</th><th>core-hours today</th><th>core-hours in all</th></tr>"
-    cells = [core_time_row(esc(host), busy_now(view.machines.get(host)), core.today, core.total) for host, core in per_host.items()]
-    busy, _, _ = lamac_prehled.pool_cores(view.machines)
+    cells = [core_time_row(esc(host), busy_now(view.machines.get(host), view.occupancy.on(host)), core.today, core.total) for host, core in per_host.items()]
+    busy, _, _ = lamac_prehled.pool_cores(view.machines, view.occupancy)
     if pool is not None:
         cells.append(core_time_row("total", str(busy), pool.today, pool.total, row_class="total"))
     table = f'<div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div>'
@@ -721,10 +730,10 @@ def core_time_row(host: str, busy: str, today: float, total: float, row_class: s
     return f'<tr class="{row_class}"><td>{host}</td><td class="num">{busy}</td><td class="num">{lamac_metrics.core_hours(today):.1f}</td><td class="num">{lamac_metrics.core_hours(total):.1f}</td></tr>'
 
 
-def busy_now(beat: dict | None) -> str:
-    if not beat:
-        return "–"
-    return "paused" if beat.get("state") == "paused" else str(beat["running"])
+def busy_now(beat: dict | None, count: int) -> str:
+    if beat and beat.get("state") == "paused":
+        return "paused"
+    return str(count) if beat or count else "–"
 
 
 def series_slot(host: str) -> int:
@@ -899,7 +908,7 @@ def hex_cluster(host: str, beat: dict | None, jobs: list[Row]) -> tuple[float, f
         label = host
     else:
         paused = " paused" if beat.get("state") == "paused" else ""
-        label = f"{host} {int(beat.get('running') or 0)}/{int(beat.get('slots') or 0)}{paused}"
+        label = f"{host} {len(jobs)}/{int(beat.get('slots') or 0)}{paused}"
 
     hexes, width, height = place_hexagons(core_cells(host, beat, jobs), "#hx", HEX_ACROSS, HEX_RADIUS, HEX_LABEL_HEIGHT)
     body = f'<text x="0" y="{HEX_LABEL_HEIGHT - 5:g}">{esc(label)}</text>{hexes}'
@@ -908,18 +917,18 @@ def hex_cluster(host: str, beat: dict | None, jobs: list[Row]) -> tuple[float, f
 
 def core_cells(host: str, beat: dict | None, jobs: list[Row]) -> list[tuple[str, str, str]]:
     """
-    (classes, fill, title) per core: its jobs by name, then the slots its beat says are busy with a job the page
-    does not know, then the free slots, last the cores left out of the pool (beat's `cores` over its `slots`). A
-    paused machine's slots are dashed; a machine without a beat is one dotted cell.
+    (classes, fill, title) per core: its running jobs by name (the rows of the Running list), then the free
+    slots, last the cores left out of the pool (beat's `cores` over its `slots`). The beat's own count of running
+    jobs is not drawn. A paused machine's slots are dashed; a machine without a beat is one dotted cell, or its
+    jobs when the records name some.
     """
     if not beat:
-        return [("silent", "", f"{host}: silent")]
+        return [("", progress_fill(r.pct), job_hex_title(host, r)) for r in jobs] or [("silent", "", f"{host}: silent")]
 
     paused = " paused" if beat.get("state") == "paused" else ""
-    slots, busy = int(beat.get("slots") or 0), int(beat.get("running") or 0)
+    slots = int(beat.get("slots") or 0)
     cores = int(beat.get("cores") or slots)
     cells = [(paused.strip(), progress_fill(r.pct), job_hex_title(host, r)) for r in jobs]
-    cells += [(f"busy{paused}", "", f"{host}: a job the page does not know")] * max(0, min(busy, slots) - len(cells))
     cells += [(f"idle{paused}", "", f"{host}: free slot")] * max(0, slots - len(cells))
     cells += [("unused", "", f"{host}: core left out of the pool")] * max(0, cores - slots)
     return cells
@@ -1032,12 +1041,13 @@ p { margin: 3px 0; }
 .summary { font-weight: 600; }
 .notice { background: var(--warn); color: #fff; padding: 6px 10px; border-radius: 6px; font-weight: 600; }
 .warn { color: var(--warn); }
+.differs { color: var(--warn); font-size: 85%; cursor: help; }
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; }
 th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-weight: 600; color: var(--muted); font-size: .85em; }
 td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
-tr.silent td, tr.quiet td { color: var(--muted); }
+tr.silent td { color: var(--muted); }
 tr.total td { font-weight: 600; border-top: 2px solid var(--line); }
 .state.running { color: var(--accent); font-weight: 600; }
 .state.paused { color: var(--hope); font-weight: 600; }
@@ -1075,7 +1085,6 @@ svg.honeycomb { display: block; width: 100%; height: auto; font-size: 11px; marg
 svg.honeycomb text { fill: var(--ink); }
 :is(svg.honeycomb, svg.hexkey) use { stroke: var(--card); stroke-width: 1.5; }
 :is(svg.honeycomb, svg.hexkey) use.idle { fill: var(--muted); fill-opacity: .3; }
-:is(svg.honeycomb, svg.hexkey) use.busy { fill: var(--accent); fill-opacity: .6; }
 :is(svg.honeycomb, svg.hexkey) use.paused { stroke: var(--hope); stroke-dasharray: 3 2; }
 svg.honeycomb use.silent { fill: none; stroke: var(--muted); stroke-dasharray: 1 2.5; }
 :is(svg.honeycomb, svg.hexkey) use.unused { fill: var(--muted); fill-opacity: .6; }
