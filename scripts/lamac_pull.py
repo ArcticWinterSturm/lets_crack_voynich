@@ -1,8 +1,13 @@
 """
-Keeps the machines that are not in the Syncthing folder (the staging VPS rfoxstaging, reached through shoggden)
-in step with data/ here, every quarter hour: the scripts go there,
-the breaker's run outputs come back (status and checkpoints live in the store). Only files newer on one side than on the
-other move (rsync --update). The queue of jobs itself lives in rfox_api (lamac_api.py), not in files. A machine that does not answer is skipped this round (the notebook on the tunnel).
+Pulls the breaker's run outputs (lamac_*_run.txt, lamac_*.err, runner logs) from the machines that run outside
+this repository (rfoxstaging and rfoxplayground through shoggden, shoggden, bherzet) into data/ here, every
+quarter hour; full outputs are read here by the reports (kostra_inscription_report.py reads lamac_seamc_*_run.txt).
+Only files newer there than here move (rsync --update). Checkpoints and results come through `lamac_api.py
+collect-results`, logs also through `lamac_api.py logs`. A machine that does not answer is skipped this round.
+
+Nothing goes the other way: until 17 Oct 2026 this also pushed ../scripts/ to the machines, so the uncommitted
+working tree of the repository reached the runners past deploy (shoggden reported v6+dirty). Code reaches the
+machines only through `lamac_api.py deploy` and the runner's catch-up with voynich/code/current at a fresh start.
 
 Run from data/ (the Pi runs it as the user unit voynich-lamac-pull):
 PYTHONPATH=../scripts python ../scripts/lamac_pull.py [--every 300] [--once]
@@ -27,14 +32,13 @@ class Machine:
     host: str
     jump: str | None
     data: str
-    scripts: str
 
 
 MACHINES = (
-    Machine("rfoxstaging", "root@[2a03:3b40:fe:74c::1]", "bystrousak@shoggden.rfox.eu", "/root/voynich/data/", "/root/voynich/scripts/"),
-    Machine("shoggden", "bystrousak@shoggden.rfox.eu", None, "/home/bystrousak/voynich/data/", "/home/bystrousak/voynich/scripts/"),
-    Machine("rfoxplayground", "root@185.8.164.57", "bystrousak@shoggden.rfox.eu", "/root/voynich/data/", "/root/voynich/scripts/"),
-    Machine("bherzet", "bherzet", None, "/home/remotefox/voynich/data/", "/home/remotefox/voynich/scripts/"),
+    Machine("rfoxstaging", "root@[2a03:3b40:fe:74c::1]", "bystrousak@shoggden.rfox.eu", "/root/voynich/data/"),
+    Machine("shoggden", "bystrousak@shoggden.rfox.eu", None, "/home/bystrousak/voynich/data/"),
+    Machine("rfoxplayground", "root@185.8.164.57", "bystrousak@shoggden.rfox.eu", "/root/voynich/data/"),
+    Machine("bherzet", "bherzet", None, "/home/remotefox/voynich/data/"),
 )
 
 
@@ -53,12 +57,11 @@ def sync(machine: Machine) -> None:
     ssh = "ssh -o BatchMode=yes -o ConnectTimeout=20" + (f" -J {machine.jump}" if machine.jump else "")
     rsync = sh.rsync.bake("-az", "--update", "--timeout=120", "-e", ssh, _env=env, _tty_out=False)
     try:
-        rsync("--exclude", "__pycache__", "--exclude", "*.sync-conflict-*", "../scripts/", f"{machine.host}:{machine.scripts}")
         includes = [arg for pattern in PULL_PATTERNS for arg in ("--include", pattern)]
         excludes = [arg for name in put_aside_names() for suffix in (".json", ".lock*", ".txt") for arg in ("--exclude", f"{name}{suffix}")]
         rsync(*excludes, *includes, "--include", "*/", "--exclude", "*", f"{machine.host}:{machine.data}", "./")
         removed = forget_put_aside()
-        print(f"{time.strftime('%H:%M:%S')} {machine.name}: fond a scripty tam, výsledky sem" + (f", smazáno odložených {removed}" if removed else ""), flush=True)
+        print(f"{time.strftime('%H:%M:%S')} {machine.name}: výpisy sem" + (f", smazáno odložených {removed}" if removed else ""), flush=True)
     except sh.ErrorReturnCode as error:
         print(f"{time.strftime('%H:%M:%S')} {machine.name}: rsync selhal: {error.stderr.decode(errors='replace')[-300:]}", flush=True)
 
