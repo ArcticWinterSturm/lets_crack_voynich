@@ -238,8 +238,14 @@ def verdict(real: tuple[float, float, float], nulls: list[tuple[float, float, fl
 
 
 def continuity(lines: list[list], rng: random.Random) -> float:
-    """z of the boundary mutual information against SHUFFLES shuffles of the parses inside every line (0 when too few pairs)."""
+    """
+    z of the boundary mutual information against SHUFFLES shuffles of the parses inside every line; 0 (undetermined)
+    when the unwinding has too few pairs, or fewer than two shuffles have enough of them (a shuffle moves the
+    unparsed words, so its pair count differs; the short ones are left out of the null).
+    """
     real = boundary_information(lines)
+    if math.isnan(real):
+        return 0.0
     shuffled = []
     for _ in range(SHUFFLES):
         mixed = []
@@ -248,8 +254,11 @@ def continuity(lines: list[list], rng: random.Random) -> float:
             rng.shuffle(line)
             mixed.append(line)
         shuffled.append(boundary_information(mixed))
+    shuffled = [s for s in shuffled if not math.isnan(s)]
+    if len(shuffled) < 2:
+        return 0.0
     spread = statistics.pstdev(shuffled)
-    if not spread or math.isnan(real):
+    if not spread:
         return 0.0
     return (real - statistics.fmean(shuffled)) / spread
 
