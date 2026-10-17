@@ -110,6 +110,7 @@ def install(which: str, mode: str) -> dict:
     table = patterns(which)
     keys = list(table) if mode == "words" else [("".join(k),) for k in table]
     ki.FAMILY = FAMILY
+    ki.UNKNOWN = UNKNOWN
     ki.readings = lambda: keys
     ki.key_search = key_search
     ki.fits = fits

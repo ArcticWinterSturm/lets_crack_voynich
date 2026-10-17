@@ -11,7 +11,7 @@ import kostra_inscription as ki  # noqa: E402
 import kostra_inscription_subst as p4s  # noqa: E402
 import kostra_inscription_variants as kv  # noqa: E402
 
-PATCHED = ("FAMILY", "readings", "key_search", "fits", "rosetta_covers", "print_rules", "TARGETS", "null_targets")
+PATCHED = ("FAMILY", "readings", "key_search", "fits", "rosetta_covers", "print_rules", "TARGETS", "null_targets", "UNKNOWN")
 
 
 @pytest.fixture
@@ -74,3 +74,13 @@ def test_the_table_only_adds_composing_starts(installed):
     assert empty == plain
     for a, b in zip(plain, table):
         assert all(b[k] >= v for k, v in Counter(a).items() if k != "open")
+
+
+def test_abbreviation_plants_give_the_unknowns_an_item(monkeypatch):
+    for name in PATCHED:
+        monkeypatch.setattr(ki, name, getattr(ki, name))
+    kv.install("abbr", "words")
+    base = kostra.Skeleton(4, "23", "copy", 4, "first2")
+    found = [ki.control(base, turn, variant) for turn in kostra.TURNS for variant in kostra.seam_variants()[:3]]
+    assert any("Z" in c.get("reading", "") for c in found), found
+    assert all(c["found"] or c["why"] for c in found), found

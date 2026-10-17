@@ -65,6 +65,8 @@ NULL_WHEELS = 3
 NULL_TARGETS = 5
 NODES = 20000
 SHOW = 20
+# letters a wrapper treats as unknown (any item, also one a known letter has); kostra_inscription_variants sets them
+UNKNOWN = ""
 DATA = Path(__file__).resolve().parent.parent / "data"
 JOBS = DATA / "kostra_p4_jobs.txt"
 
@@ -366,10 +368,11 @@ def control(base: kostra.Skeleton, turn: str, variant: tuple[str, str, float]) -
         if not possible:
             return {"planted": f"{base.device_name} {turn} {variant}", "found": None, "why": f"impossible: {len(device.writing)} writing items, every reading has more distinct letters"}
         reading = rng.choice(possible)
-        letters = sorted(set("".join(reading)))
+        letters = sorted({c for c in "".join(reading) if c not in UNKNOWN})
         items = list(device.writing)
         rng.shuffle(items)
         key = dict(zip(letters, items))
+        key |= {c: rng.choice(items) for c in sorted(set("".join(reading)) & set(UNKNOWN))}
         s0 = rng.randrange(device.n_settings)
         lengths = [len(w) for w in reading]
         starts = entries(sk, s0, lengths, device.n_settings)
