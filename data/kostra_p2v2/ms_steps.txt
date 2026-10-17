@@ -1,0 +1,4 @@
+c3whole e0 steps 68 close seamnone asis strip: [] | close any config: 0 []
+c3first1 e1 steps 68 close seamnone asis strip: [] | close any config: 5 [17, 18, 21, 43, 45]
+c4above e1 steps 68 close seamnone asis strip: [] | close any config: 4 [13, 16, 17, 54]
+signs e0 steps 59 close seamnone asis strip: [] | close any config: 0 []

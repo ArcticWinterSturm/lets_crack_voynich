@@ -37,9 +37,15 @@ Co otisky vyrábí, ukazují zasazené šifry:
 - **Krok po slově s resetem na začátku řádku** vyrábí drift po řádku: zasazené `word+2` má drift třídy `a` +0,240 a `t` +0,169 (rukopis +0,057 a +0,071); stejný program bez otáčení −0,018 a −0,023.
 - **Šev** kolo bez přepisu koncovek skoro nedělá: zasazená šifra bez otáčení 0,007 bitu, s `word+2` 0,078, rukopis 0,347.
 
-Proti rukopisu s 36 měrami: zasazená šifra ve všech 30 kombinacích (bez stavu a se stavem × slovo, slabika, kus × pět přepisů) 1 až 6 ze 36; zkušební vzorek 15 konfigurací nejlépe 10 ze 36 při nule 5 (`quarter/word`, přepis z kola obráceně). Běh s otisky a pevným startem nad celým vzorkem je v přípravě; výsledek až po doběhnutí.
+Proti rukopisu s 36 měrami: zasazená šifra ve všech 30 kombinacích (bez stavu a se stavem × slovo, slabika, kus × pět přepisů) 1 až 6 ze 36; zkušební vzorek 15 konfigurací nejlépe 10 ze 36 při nule 5 (`quarter/word`, přepis z kola obráceně).
 
-Verdikt: **slabé** (kontrola s 36 měrami neprošla, otisky zatím jen s pevným startem).
+**Proti rukopisu s otisky, pevný start řádku**, celý běh: 29 145 konfigurací v osmi kusech, 14 639 s mírou (ostatní zdegenerované). Měřítko: kus rukopisu (skupina stránek) má od zbytku vzdálenost s mediánem 1,25 a nejvýš 2,00; zasazená šifra `word+2` od sebe 3,38 (nula 4,98, bez otáčení 6,41, první ze 145 pravidel).
+
+- Nejbližší konfigurace se stavem bez volné tabulky: 3,79 (nula 4,78, bez otáčení 7,06; `k1 opposite below proj_above + prev prev whole`, otáčení `quarter/word`, přepis z kola obráceně). Žádná se nedostane do rozpětí rukopisu.
+- Volná tabulka koncovek dá nejblíž 2,19, ale je přizpůsobená švu sudých stránek a reference ty stránky obsahuje, takže to není výsledek na textu stranou.
+- Otáčení nepomáhá: blíž než vlastní nula je 56 % konfigurací se stavem, kolo bez stavu má 56 až 70 %; blíž než týž program bez otáčení je 44 až 46 %; medián zisku nad kolem bez stavu je kladný ve 20 až 26 z 54 programů (znaménkový test z −1,9 až −0,3).
+
+Verdikt: **slabé**. S otisky a pevným startem se rukopis od nul neodlepí a otáčení nepřibližuje víc než kolo bez stavu; kontrola ale prošla jen s pevným startem, start podle odstavce otisky nevidí.
 
 ## Co z toho plyne pro stroj
 
@@ -49,11 +55,14 @@ Drift po řádku, který rukopis má, umí vyrobit kolo, které se posouvá po s
 
 - Kontrola s otisky prošla jen s pevným startem řádku; se startem podle odstavce otisky otáčení nevidí.
 - Že přepis koncovek z kola vyrábí šev a že drift i šev vznikají i na zamíchaném kole, se ukázalo při ladění; výpis s čísly zatím v repu není.
+- Celý běh s otisky zatím nemá zápis v `EXPERIMENTY.md` ani řádek FAKTA; čísla jsou z výpisu `data/fingerprints_report_run.txt`.
 - Jen stará francouzština, jen řez 2/3, jednotka slovo u otisků.
 
 ## Soubory a kódy
 
-- Scripty: `scripts/sito_stateful.py` (`--measure fingerprints`, `--fixed-start`), `scripts/fingerprints.py`.
-- Výpisy: `data/sito_stateful_run.txt` (36 měr), `data/fingerprints_run.txt` (otisky rukopisu, kontrola, zkušební kus).
+- Scripty: `scripts/sito_stateful.py` (`--measure fingerprints`, `--fixed-start`), `scripts/fingerprints.py`, `scripts/fingerprints_report.py` (součet celého běhu).
+- Výpisy: `data/sito_stateful_run.txt` (36 měr), `data/fingerprints_run.txt` (otisky rukopisu, kontrola, zkušební kus), `data/fingerprints_report_run.txt` (celý běh s pevným startem).
 - FAKTA: I128 v [tabulkách měření](../FAKTA.md); otisky stojí na řádcích D1, D2, D18, E1, I95, I96, I101, I112.
 - Zápis: [síto se stavem](../EXPERIMENTY.md#sito-se-stavem-i128).
+
+Stav: **hotovo** pro 36 měr a pro otisky s pevným startem (16. 10.); míra z otisků jako soudce bez pevného startu se staví.

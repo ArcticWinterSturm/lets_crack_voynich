@@ -13,3 +13,4 @@ data/wheel_programs_tables.jsonl
 data/lamac_dashboard.html
 data/lamac_dashboard.html.queue_stamp
 scripts.deployed.json
+data/kostra_p2v2/*queued*.txt

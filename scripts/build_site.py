@@ -91,6 +91,7 @@ SECTION_TITLES = {
     "docs/hypotezy_agenti": "Hypotézy agentů",
     "docs/reserse": "Rešerše",
     "docs/popisky": "Popisky",
+    "docs/rodiny": "Rodiny pokusů",
     "docs/clanky": LAST_SECTION,
 }
 MANIFEST_SECTION = "Korpusy"
@@ -116,6 +117,7 @@ PINNED_DOCUMENTS = [
     "docs/EXPERIMENTY.md",
     "docs/FAKTA.md",
     "docs/log.md",
+    "docs/rodiny/README.md",
     "docs/pozorovani/SOUHRN.md",
     "docs/pozorovani/poradi_slov.md",
     "docs/pozorovani/hranice_slov.md",

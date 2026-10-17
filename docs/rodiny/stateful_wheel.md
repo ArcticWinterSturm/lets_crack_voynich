@@ -23,7 +23,7 @@ Prostor: programy kruhu 2 i 4 s cestami do 5 kroků (370 678 různých tabulek) 
 ## Co vyšlo
 
 - Rosetta, vzorek každého 2000. programu: **0 zásahů** na rukopisu, na zamíchaných kolech i na náhodných cílech.
-- Rosetta, plný běh přes všechny programy: počítá se, zatím 364 ze 715 kusů (kruh 2: 364 z 625, kruh 4: 0 z 90), **0 zásahů** na rukopisu (1,26·10⁹ zkoušených konfigurací slitě, 2,37·10⁹ po slovech) i na nulách.
+- Rosetta, plný běh přes všechny programy: počítá se; v `data/` je výpis 606 ze 715 kusů (kruh 2: 529 z 625, kruh 4: 77 z 90) a každý má **0 zásahů** na rukopisu i na nulách. Devět hotových kusů kruhu 2 přepsal 17. 10. nedokončený stav a počítají se znovu; chyba je opravená (commit 19d42905).
 - Parallel Line, vzorek (44 dvojic program × pravidlo): 0 párů na rukopisu, 0 na nule.
 - Page Key: bez prošlé kontroly, bez verdiktu.
 
@@ -35,13 +35,15 @@ Zatím nic nového: vzorek nenašel konfiguraci, která by nápis složila, ale 
 
 ## Meze
 
-- Plný běh Rosetty zatím jen z části (kruh 4 nezačal); Parallel Line jen vzorek; dvouvětvové programy (asi 1,4·10¹¹) se nevyčíslují.
+- Plný běh Rosetty zatím jen z části; Parallel Line jen vzorek; dvouvětvové programy (asi 1,4·10¹¹) se nevyčíslují.
 - Page Key nemá soudce, který by prošel kontrolou.
-- Nápis se čte dvěma způsoby (`ykeeschem` / `ykeischem`); Rosetta zkouší jen čtení `u en mue clef`. Ostatních 299 čtení latinky zkouší [kostra kola](kostra.md) (0 z 2 950 272 konfigurací).
+- Nápis se čte dvěma způsoby (`ykeeschem` / `ykeischem`); Rosetta zkouší jen čtení `u en mue clef`. Ostatních 299 čtení latinky a čtení písmeno po písmenu zkouší [kostra kola](kostra.md) (0 z 2 950 272 a 0 z 11 801 088 konfigurací).
 
 ## Soubory a kódy
 
 - Scripty: `scripts/f66r_stateful_wheel.py`, `scripts/lamac_f66r.py` (plný běh po kusech).
-- Výpis: `data/f66r_stateful_wheel_run.txt`.
+- Výpisy: `data/f66r_stateful_wheel_run.txt` (kontroly a vzorek), `data/lamac_f66r_k*_c23_*_run.txt` (kusy plného běhu, řádek `SUMMARY`).
 - FAKTA: I129 v [tabulkách měření](../FAKTA.md).
 - Zápis: [Stateful Wheel na f66r](../EXPERIMENTY.md#stateful-wheel-na-f66r-i129); studie [a nápis](../studie/f66r_a_latinsky_napis.md), [b stejný text dvakrát](../studie/f66r_b_stejny_text_dvakrat.md), [c otočení per řádek](../studie/f66r_c_rotace_per_radek.md).
+
+Stav: **běží** (od 16. 10.; plný běh Rosetty).

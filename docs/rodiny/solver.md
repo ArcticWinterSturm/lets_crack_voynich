@@ -38,3 +38,5 @@ Na každém řezu se rukopis chová jako zpřeházená slova: solver vidí jen s
 - Výpisy: `data/reverzni_solver_run.txt`, `data/reverzni_solver_ladder_run.txt`.
 - FAKTA: I125, I126 v [tabulkách měření](../FAKTA.md).
 - Zápisy: [reverzní solver](../EXPERIMENTY.md#reverzni-solver-slova-rozsekana-na-polozky-kola-otoceni-sdilene-na-radku-i125-brana), [žebřík volnosti](../EXPERIMENTY.md#reverzni-solver-zebrik-volnosti-i126); kánon abecedy `../../remotefox/remotefox_abeceda.md`.
+
+Stav: **hotovo** (16. 10.).

@@ -43,3 +43,5 @@ V téhle podobě (písmeno = položka, otočení jen se stránkou a řádkem) ko
 - Výpisy: `data/lamac_teorie_*_run.txt`.
 - FAKTA: I123 v [tabulkách měření](../FAKTA.md).
 - Zápisy: [stroj podle teorie](../EXPERIMENTY.md#stroj-podle-teorie-s-proslou-kontrolou-i123), tabulka po bězích na [stránce lamače](../../remotefox/remotefox_bruteforcer.md#stroj-podle-teorie-prvni-verdikty-s-proslou-kontrolou).
+
+Stav: **hotovo** (14. až 16. 10.; platí běhy po opravě lamače z 15. 10.).

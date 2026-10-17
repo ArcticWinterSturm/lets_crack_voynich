@@ -38,3 +38,5 @@ Samostatně nic. Co platí pro rodinu „písmeno = položka, otočení jen na s
 - Výpis: `data/wheel_programs_run.txt`.
 - FAKTA: I120 (stažené) v [tabulkách měření](../FAKTA.md).
 - Zápisy: [hrubá síla přes postupy na kole](../EXPERIMENTY.md#hruba-sila-pres-postupy-na-kole-cte-nektery-postup-rukopis-lip-nez-zadne-kolo), [stránka lamače](../../remotefox/remotefox_bruteforcer.md#hruba-sila-pres-postupy-na-kole-i120), [audit kontrol](../studie/e_audit_testu_lamacu.md), [studie žíhání v C](../studie/d_bytecode_stroj_kola.md).
+
+Stav: **staženo** (14. a 15. 10.), přepočet se nepouští.

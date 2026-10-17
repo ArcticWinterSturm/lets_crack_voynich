@@ -6,41 +6,56 @@ Jeden postup (program kola + klíč) pro celou knihu; mění se jen nastavení o
 
 ## Jak
 
-Prostor: vstupní kruh 2 (řada sedmnácti) nebo 4; řez 2/3 nebo 3/4; opis z kruhu 3 nebo 4 (celá položka, první nebo poslední 1 až 3 znaky, půlka, značka, kus sousedního prstence) nebo jen značky z kruhu 2 nebo 4; co písař vezme, když pod místem nic není (nic, nejbližší, další položku); čtení přes řez (pod úhlem, nebo kruh 3 nad položkou kruhu 4); otočení po řádku, po slově knihy nebo po písmenu, o každý krok vstupního kruhu; 13 podob švu (žádný, dopředu nebo dozadu, přepsat nebo předsadit, vždy / 80 % / 60 %); písmeno smí nebo nesmí psát nic; `p`/`f` a `r`/`s` sloučené nebo ne. Celkem 384 zařízení.
+Prostor: vstupní kruh 2 (řada sedmnácti) nebo 4; řez 2/3 nebo 3/4; opis z kruhu 3 nebo 4 (celá položka, první nebo poslední 1 až 3 znaky, půlka, značka, kus sousedního prstence) nebo jen značky z kruhu 2 nebo 4; co písař vezme, když pod místem nic není (nic, nejbližší, další položku); čtení přes řez (pod úhlem, nebo kruh 3 nad položkou kruhu 4); otočení po řádku, po slově knihy nebo po písmenu, o každý krok vstupního kruhu; 13 podob švu (žádný, dopředu nebo dozadu, přepsat nebo předsadit, vždy / 80 % / 60 %); písmeno smí nebo nesmí psát nic (prázdné písmeno); `p`/`f` a `r`/`s` sloučené nebo ne. Celkem 384 zařízení.
 
-Patra jdou od nejlevnějšího:
+Patra jdou od nejlevnějšího; každé má vlastní kontrolu, zasazený text zašifrovaný týmž zařízením:
 
-| patro | co se ptá | stav |
-|---|---|---|
-| 0 | tabulka švu proti celým rodinám, bez klíče | hotovo |
-| 1 | otisky mechanismu (šev, drift po řádku) jako rukopis, bez klíče | počítá se: 1 683 ze 3 841 kusů |
-| 2 | rukopis rozvinutý na místa kola, lépe než na zamíchaném kole | počítá se: 324 z 1 041 kusů bez prázdného písmene; varianta s jedním prázdným písmenem se zakládá (patro 1 nechává stát hlavně ji) |
-| 3 | latinka na řadě sedmnácti po abecedě, bez hledání klíče | čeká na patro 2 |
-| 4 | nápis latinkou na f66r | 300 čtení a čtení písmeno po písmenu hotovo; substituční tabulka z prstenců 1 a 3 čeká na řadu |
-| 5 | klíč žíhaný pod detektorem jazyka | nepouštěno: kontrola neprošla (zasazený klíč nenajde), hledání klíče nad položkami kola chybí |
+| patro | co se ptá | kontrola | stav |
+|---|---|---|---|
+| 0 | tabulka švu proti celým rodinám, bez klíče | slovo 115 ze 120 rodin, písmeno slepá | hotovo |
+| 1 | otisky mechanismu (šev, drift po řádku) jako rukopis, bez klíče | prošla, rozlišovací síla malá | počítá se |
+| 2 | rukopis rozvinutý na místa kola lépe než na zamíchaném kole | míra v1 slepá, míra v2 prošla (jen při pokrytí 1,00) | slabé (max-statistika nic, kontrola v režimu rukopisu chybí) |
+| 3 | latinka na řadě sedmnácti po abecedě, bez hledání klíče | prošla zčásti (7 a 8 ze 13 větví) | čeká na patro 2 |
+| 4 | nápis latinkou na f66r | prošla | 300 čtení a čtení písmeno po písmenu hotovo (ne); substituční tabulka se počítá |
+| 5 | klíč žíhaný pod detektorem jazyka | neprošla (0 a 6 ze 13 větví) | nepouštěno |
 
 ## Kontrola
 
-- Patro 0: kontrola s jednotkou slovo prošla ve 115 ze 120 rodin; s jednotkou písmeno je slepá (119 ze 120 neprošlo).
-- Patro 4, 300 čtení: zasazený nápis nalezen ve 14 011 ze 14 011 případů, 0 minuto (v 1 004 větvích zasadit nešlo).
-- Patro 4, čtení písmeno po písmenu: nalezen 55 916×, 0 minuto (3 988 větví bez zasazení); kontrolní úloha 39 z 39.
+- **Patro 0**: s jednotkou slovo prošla ve 115 ze 120 rodin; s jednotkou písmeno je slepá (119 ze 120 neprošlo).
+- **Patro 1** (zařízení opis celé položky z kruhu 4, s prázdným písmenem): prošla ve všech 39 větvích otočení a švu, ale správný krok kola odliší jen od jednoho z devíti jiných (síla 11 %, v jedné větvi 22 %).
+- **Patro 2, míra v1**: s prázdným písmenem prošla v 1 ze 13 podob švu, s „nejbližší položkou“ ve 13 ze 13. Míra v1 je ale u části zařízení slepá: zarovnání stránek ztratí pravé nastavení (u zařízení jen se značkami sedí na společném posunu jen 15 z 20 stránek, pokrytí klesne z 1,00 na 0,81) a rovné dělení písmene mezi 2,3 až 2,9 kandidátních položek přidá 1 až 1,5 bitu, takže každé kolo skončí u stropu log₂(položky).
+- **Patro 2, míra v2** (17. 10.): stránky se zarovnají na nastavení, které rozvine nejvíc jejich slov, a rozdělení položek se odhadne věrohodností (EM). Zasazený text vyjde pod všemi 19 nulami ve všech 32 změřených větvích čtyř zařízení, pokrytí 1,00; například bez švu, otočení po slově: opis celé položky z kruhu 3 4,12 bitu na písmeno proti nulám 4,73 až 4,82, první znak z kruhu 3 2,85 proti 3,27 až 3,52, průmět nad z kruhu 4 4,14 proti 5,82 až 6,04, jen značky (kruh 4, řez 3/4) 3,14 proti 4,05 až 4,12. Krok kola určí v části větví jen zčásti (síla 25 až 100 %).
+- **Patro 3**: s prázdným písmenem neprošla (0 ze 13, písmen správně 7 až 8 %). Bez prázdného písmene: s „nejbližší položkou“ 8 ze 13 (písmen správně 30 až 52 %), s „další položkou“ 7 ze 13 (34 až 61 %).
+- **Patro 4, 300 čtení**: zasazený nápis nalezen ve 14 011 ze 14 011 případů, 0 minuto (v 1 004 větvích zasadit nešlo).
+- **Patro 4, čtení písmeno po písmenu**: nalezen 55 916×, 0 minuto (3 988 větví bez zasazení); kontrola 39 z 39.
+- **Patro 4, substituční tabulka** (12 párů z prstenců 1 a 3: `a-r d-l d-o f-o f-y k-o l-m l-o o-v r-v s-v s-y`): zasazený nápis nalezen 39×, 0 minuto.
+- **Patro 5**: s prázdným písmenem neprošla v žádné ze 13 větví; s „nejbližší položkou“ v 6 ze 13. Žíhání končí na 3,60 až 3,92 bitu, otevřený text má 3,10 až 3,34.
 
 ## Co vyšlo
 
 - **Patro 0, tabulka švu: celé slovo otevřeného textu jako jednotka na slovo knihy je odříznuté.** 30 výpisů (podoba A a B, 10 jazyků), 4 způsoby, jak se nastavení mění (text, stránka, řádek, místo na řádku): všech 120 rodin odříznuto aspoň v jednom z pěti rozdělení korpusu, 81 ve všech pěti. Písmeno nebo skupina 2 až 3 písmen na slovo: odříznuté 0 ze 120, ale kontrola je slepá, tedy bez verdiktu.
-- **Patro 4, nápis na f66r: 0 z 2 950 272 konfigurací** nesloží nápis z žádného ze 300 čtení latinky, pro `ykeeschem` ani `ykeischem`; žádné hledání nezůstalo nedokončené. Čtení písmeno po písmenu (RemoteFox: `[uacdj][ea][nu] m[uv][os] [gca][lI][ea][fp]`, 1 920 čtení v 41 vzorech rovnosti; nula jako zkratka za 1 až 3 neznámá písmena, 2 880 čtení v 123 vzorech), po slovech i slitě: **0 z 11 801 088 konfigurací**, 0 nedokončených. Rozepsané na [stránce šifry](../../remotefox/remotefox_sifra_zjisteni.md#napis-latinkou-na-f66r-se-stavovym-kolem-16-a-17-10).
+- **Patro 2, míra v2, rukopis: slabé (max-statistika nic, kontrola v režimu rukopisu chybí).** Rukopis (40 stran, otočení po slově, bez švu), 3 až 4 kroky kola na každém ze čtyř zařízení. Jednotlivě vystoupí první znak z kruhu 3 s kroky 21 a 43 (0 z 19 nul níž), ale max-statistika přes změřené kroky to smaže: nejlepší krok rukopisu je 17 (5,167 bitu) a jedna nula má 5,145, p ≈ 0,10 na zařízení; přes čtyři zařízení je takové p u nejlepšího čekané. Ostatní zařízení p 0,35 až 1,00. Rukopis se ale rozvine jen z 20 až 37 % slov a u opisu z kruhu 3 rozvinou nuly stejný podíl jako pravé kolo, takže bity jsou hlavně pokuta za nerozvinutá slova. Výsledek: [souhrn](../../data/kostra_p2v2/summary.md).
+- **Patro 4, nápis na f66r: 0 z 2 950 272 konfigurací** nesloží nápis z žádného ze 300 čtení latinky, pro `ykeeschem` ani `ykeischem`; žádné hledání nezůstalo nedokončené. Čtení písmeno po písmenu (RemoteFox: `[uacdj][ea][nu] m[uv][os] [gca][lI][ea][fp]`, 1 920 čtení v 41 vzorech rovnosti; nula jako zkratka za 1 až 3 neznámá písmena, 2 880 čtení v 123 vzorech), po slovech i slitě, na všech 384 zařízeních: **0 z 11 801 088 konfigurací**, 0 nedokončených. Rozepsané na [stránce šifry](../../remotefox/remotefox_sifra_zjisteni.md#napis-latinkou-na-f66r-se-stavovym-kolem-16-a-17-10).
+
+Verdikt: **ne** pro slovo jako jednotku (patro 0) a pro nápis latinkou na f66r s klíčem písmeno → jedna položka (patro 4); patro 2 **slabé (max-statistika nic, kontrola v režimu rukopisu chybí)**; patra 1 a 3 zatím bez výsledku; patro 5 bez prošlé kontroly.
 
 ## Co z toho plyne pro stroj
 
-Slovo knihy nenese celé slovo otevřeného textu (šev to nepustí). Latinka pod šipkou na f66r není přepis nápisu nad ní pod žádnou variantou kostry s klíčem písmeno → jedna položka, pro 300 čtení ani pro čtení písmeno po písmenu (i s nulou jako zkratkou). Varianta se substituční tabulkou párů z prstenců 1 a 3 se počítá.
+Slovo knihy nenese celé slovo otevřeného textu (šev to nepustí). Latinka pod šipkou na f66r není přepis nápisu nad ní pod žádnou variantou kostry s klíčem písmeno → jedna položka, pro 300 čtení ani pro čtení písmeno po písmenu (i s nulou jako zkratkou). Varianta se substituční tabulkou párů z prstenců 1 a 3 se počítá. Rozvinutí rukopisu na místa kola (patro 2) má od 17. 10. míru, která zasazený text pozná; aby rozhodla o rukopisu, potřebuje kontrolu při stejně nízkém pokrytí, jaké má rukopis.
 
 ## Meze
 
 - Patro 0 nerozhodne jednotku písmeno, dokud kontrola nevidí.
-- Patro 4: klíč písmeno → jedna položka; homofony, dvě cesty po kole a jiné jednotky nejsou v testu; nápis může být něco jiného než přepis. Kombinaci `uen mue clef`, kruh 2, řez 2/3, bez švu rozhodne Rosetta ([Stateful Wheel](stateful_wheel.md)).
+- Patro 1: rozlišovací síla kontroly 11 až 22 %.
+- Patro 2: kontrola běží při pokrytí 1,00, rukopis se rozvine z 20 až 37 %; kontrola v režimu rukopisu chybí. Rukopis jen otočení po slově bez švu a 3 až 4 kroky na zařízení (ne všech 68 / 59); max-statistika platí jen pro tenhle výběr kroků.
+- Patro 3 a 5: kontrola prošla jen zčásti nebo vůbec; zařízení s prázdným písmenem je pro ně slepé.
+- Patro 4: klíč písmeno → jedna položka; homofony, dvě cesty po kole a jiné jednotky nejsou v testu; nápis může být něco jiného než přepis.
 
 ## Soubory a kódy
 
-- Scripty: `scripts/kostra.py` (kostra), `scripts/seam_constraints.py` (patro 0), `scripts/kostra_fingerprints.py`, `scripts/kostra_unwind.py`, `scripts/kostra_alphabet.py`, `scripts/kostra_inscription.py`, `scripts/kostra_inscription_variants.py`, `scripts/kostra_anneal.py` (patra 1 až 5), `scripts/kostra_inscription_report.py` (součet).
-- Výpisy: `data/lamac_seamc_*_run.txt` (patro 0), `data/kostra_inscription_run.txt` (kontrola patra 4), `data/kostra_inscription_report_run.txt` (součet), `data/kostra_inscription_variants_run.txt` (kontrola čtení písmeno po písmenu), `data/kostra_inscription_variants_report_run.txt` (jejich součet).
+- Scripty: `scripts/kostra.py` (kostra), `scripts/seam_constraints.py` (patro 0), `scripts/kostra_fingerprints.py` (1), `scripts/kostra_unwind.py` (2, `--measure v2`), `scripts/kostra_alphabet.py` (3), `scripts/kostra_inscription.py`, `scripts/kostra_inscription_variants.py` (4), `scripts/kostra_anneal.py` (5), `scripts/kostra_inscription_report.py` (součet patra 4).
+- Výpisy: `data/kostra_run.txt` (kostra), `data/lamac_seamc_*_run.txt` (patro 0), `data/kostra_fingerprints_run.txt` (kontrola 1), `data/kostra_unwind_run.txt`, `data/kostra_unwind_run_nearest.txt` (kontrola 2, míra v1), `data/kostra_p2v2/summary.md` (2, míra v2), `data/kostra_alphabet_run*.txt` (kontrola 3), `data/kostra_inscription_run.txt`, `data/kostra_inscription_report_run.txt`, `data/kostra_inscription_variants_run.txt`, `data/kostra_inscription_variants_report_run.txt`, `data/kostra_inscription_subst_run.txt` (4), `data/kostra_anneal_run*.txt` (kontrola 5).
 - FAKTA: I130, I131 v [tabulkách měření](../FAKTA.md).
+- Zápisy: [nápis, 300 čtení](../EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-se-stavem-i130), [nápis, čtení písmeno po písmenu](../EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-cteni-pismeno-po-pismenu-i131).
+
+Stav: **běží** (od 16. 10.; patra 1 a 2 a substituční tabulka patra 4 se počítají).

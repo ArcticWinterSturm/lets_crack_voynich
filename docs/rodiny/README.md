@@ -1,18 +1,25 @@
 # Rodiny pokusů s kolem
 
-**Rodina** je jedna představa o tom, jak se kolem z f57v šifruje, a k ní nástroj, který ji zkouší naplno: všechny programy kola, všechna otočení, všechny klíče. **Kontrola** je náš vlastní text zašifrovaný známým klíčem, který nástroj musí najít naslepo; dokud ho nenajde, jeho „rukopis nečte“ nic neznamená a verdikt je jen „slabé“.
+**Rodina** je jedna představa o tom, jak se kolem z f57v (nebo klíčem, který kolo nastavuje) šifruje, a k ní nástroj, který ji zkouší naplno: všechny programy kola, všechna otočení, všechny klíče. **Kontrola** je náš vlastní text zašifrovaný známým klíčem, který nástroj musí najít naslepo; dokud ho nenajde, jeho „rukopis nečte“ nic neznamená a verdikt je jen „slabé“.
 
 Každé číslo se čte jako odstup od **nuly**: tentýž výpočet na kole, jehož položky jsou zpřeházené (nebo na zpřeházeném textu). Pojmy kola (program, řez, položka) vysvětluje [Šifra: co o ní odhadujeme](../../remotefox/remotefox_sifra_zjisteni.md#hruba-sila-pres-kolo-14-az-16-10).
 
-| rodina | co testuje, jednou větou | kontrola | verdikt | stránka |
-|---|---|---|---|---|
-| Síto programů kola | zašifruje francouzštinu každým programem kola a ptá se, jestli výsledek vypadá jako rukopis | prošla na neviděném textu (I127) | **ne** pro rodinu písmeno = položka | [sito](sito.md) |
-| Stroj podle teorie | latinka na řadě sedmnácti, kolo otočené na stránku nebo řádek, deset jazyků | prošla v 18 z 20 běhů | **ne** (1× nerozhodnuto, 2× slabé) | [teorie](teorie.md) |
-| Jádro slova | slovo bez začátku a koncovky je jedno písmeno nebo jedna slabika | prošla v 15 z 20 běhů | **ne** | [jadro](jadro.md) |
-| Reverzní solver | rozseká slova rukopisu na kousky kola a hledá otočení řádku, při kterém vznikla | prošla | **ne** | [solver](solver.md) |
-| Hrubá síla po programech | každý program kola jako stroj pro luštění, hledá klíč a otočení | chyběla, čísla stažena | **staženo**, nepřepočítáno | [hruba_sila](hruba_sila.md) |
-| Stateful Wheel na f66r | kolo se otáčí během psaní; zkouší nápis, dvojice řádků a klíč stránky f66r | prošla u dvou testů ze tří | **zatím nic**: plný běh se dopočítává, 364 ze 715 kusů, 0 zásahů | [stateful_wheel](stateful_wheel.md) |
-| Kostra kola se stavem | jeden postup na celou knihu poskládaný z kola, mění se jen nastavení; patra od tabulky švu po žíhání klíče | patro 0 prošla pro slovo, patro 4 ve všech 14 011 a 55 916 | **ne** pro slovo jako jednotku a pro nápis latinkou na f66r (0 z 2 950 272 pro 300 čtení, 0 z 11 801 088 pro čtení písmeno po písmenu), patra 1 a 2 se počítají, patro 3 čeká na patro 2, substituční tabulka nápisu čeká na řadu, patro 5 nemá prošlou kontrolu | [kostra](kostra.md) |
-| Síto se stavem a otisky | kolo se otáčí během psaní, celá kniha; nová míra z otisků mechanismu | s 36 měrami neprošla, s otisky prošla jen s pevným startem řádku | **slabé**, míra v přípravě | [sito_stavove](sito_stavove.md) |
+<!-- Pořadí tabulky: vždy od nejnovější rodiny po nejstarší, podle data, kdy rodina začala. Nová rodina se přidává jako první řádek; řádky se nepřeřazují podle verdiktu ani tématu. -->
 
-Společný výsledek prvních pěti řádků: kolo, kde jedno písmeno = jedna položka a kolo se otočí jen se stránkou nebo řádkem, rukopis nevyrobí ani nepřečte. Otevřené zůstává kolo, které se otáčí během psaní (poslední tři řádky).
+| datum | rodina | otázka jednou větou | verdikt | stránka |
+|---|---|---|---|---|
+| 16. až 17. 10. | Kostra kola se stavem | Poskládá jeden postup z dílů kola, kde se mění jen nastavení, rukopis nebo nápis latinkou na f66r? | **ne** pro slovo jako jednotku a pro nápis na f66r (0 z 2 950 272 a 0 z 11 801 088 konfigurací); patro 2 slabé (max-statistika nic, kontrola v režimu rukopisu chybí); běží | [kostra](kostra.md) |
+| 16. 10. | Stateful Wheel na f66r | Složí kolo, které se otáčí během psaní, z latinky `u en mue clef` nápis nad ní? | **zatím nic**: 606 ze 715 kusů, 0 zásahů; běží | [stateful_wheel](stateful_wheel.md) |
+| 16. 10. | Síto se stavem a otisky | Dostane francouzština kolem, které se otáčí během psaní, tvar a otisky rukopisu? | **slabé**: nic nad nulou, kontrola jen s pevným startem řádku | [sito_stavove](sito_stavove.md) |
+| 16. 10. | Reverzní solver | Dají se slova řádku složit z kousků kola při jednom společném otočení líp než zpřeházená slova? | **ne** | [solver](solver.md) |
+| 16. 10. | Homofonní síto | Pomůže, když písmeno smí mít 2 nebo 3 položky kola a písař je střídá? | **ne** | [homofonni_sito](homofonni_sito.md) |
+| 15. 10. | Síto programů kola | Vypadá francouzština zašifrovaná některým programem kola jako rukopis? | **ne** pro rodinu písmeno = položka | [sito](sito.md) |
+| 14. až 15. 10. | Jádro slova | Je jádro slova (bez začátku a koncovky) jedno písmeno nebo slabika? | **ne** | [jadro](jadro.md) |
+| 14. až 16. 10. | Stroj podle teorie | Čte se rukopis jako jazyk pod strojem ze stránky teorie (latinka na řadě, kolo otočené na stránku nebo řádek)? | **ne** (1× nerozhodnuto, 2× slabé) | [teorie](teorie.md) |
+| 14. 10. | Hrubá síla po programech | Čte některý program kola s hledaným klíčem rukopis líp než žádné kolo? | **staženo**, nepřepočítáno | [hruba_sila](hruba_sila.md) |
+| 13. 10. | Kolo jako přepisovací pravidla | Jsou dvojice na kole (páry značek, položka a řada nad ní) pravidla „tohle místo tamtoho“? | **ne** | [kolo_pravidla](kolo_pravidla.md) |
+| 13. 10. | Klíč podle stavu | Má každý stav slova (třída, část řádku, znak před, stránka) vlastní záměnu glyf → písmeno? | **ne** | [klic_podle_stavu](klic_podle_stavu.md) |
+| 12. 10. | Řada jako abeceda s otáčením | Je řada sedmnácti abeceda po pořádku, kterou kolo před slovem posouvá? | **ne** | [rada_abeceda](rada_abeceda.md) |
+| 12. 10. | Nastav kolo podle znaku a čti | Ukáže kolo nastavené znakem (před řádkem, ve sloupci, na kole) slovo vedle znaku? | **ne** | [nastaveni_znakem](nastaveni_znakem.md) |
+
+Společný výsledek hotových řádků: kolo, kde jedno písmeno = jedna položka (i se 2 až 3 položkami) a kolo se otočí jen se stránkou nebo řádkem, rukopis nevyrobí ani nepřečte; nepřečte ho ani záměna podle stavu slova, ani kolo jako tabulka přepisů. Otevřené zůstává kolo, které se otáčí během psaní (první tři řádky).
