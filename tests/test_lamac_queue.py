@@ -723,6 +723,51 @@ def test_memory_family_stars_the_shard_and_the_piece():
     assert queue.memory_family("jadro_letter_ofr") == "jadro_letter_ofr"
 
 
+def test_skeleton_shards_share_their_floors_family():
+    assert queue.memory_family("kostra_p2v2_k2c23copy3first1rnearest_g2-4_A") == "kostra_p2v2"
+    assert queue.memory_family("kostra_p2v2_d_g7_B") == "kostra_p2v2"
+    assert queue.memory_family("kostra_p1_d_g2_f") == "kostra_p1"
+    assert queue.program_family(["kostra_p2:", "--job", "kostra_p2v2_d_g7_B"]) == "program/kostra_p2"
+    assert queue.program_family(["--variant", "states64"]) == "program/lamac"
+    assert queue.program_family([]) is None
+
+
+def test_a_heavy_family_on_top_does_not_starve_a_lighter_one_below(data_dir):
+    """Hundreds of 700 MB p2v2 shards in urgent and 1500 free less the 1200 floor: one look at urgent, then the
+    p1 shard in test (230 MB, known) runs; urgent is not looked at again this round."""
+    api = FakeApi()
+    api.prio = {"topics": ["urgent", "test"], "pomalu": []}
+    api.kv["voynich/mem/kostra_p2v2"] = {"peak_mb": 700, "samples": 100}
+    api.kv["voynich/mem/kostra_p1"] = {"peak_mb": 230, "samples": 100}
+    for i in range(10):
+        api.visible.append((f"u{i}", f"kostra_p2: --job kostra_p2v2_d_g{i}_A", "urgent"))
+    api.visible.append(("t0", "kostra_p1: --job kostra_p1_d_g2_f", "test"))
+    r, procs = runner(api, slots=2, tables=["urgent"], free_mb=lambda: 1500)
+    r.round()
+    assert [j.name for j, _ in procs] == ["kostra_p1_d_g2_f"]
+    assert r.mem_skipped == 1 and len(api.visible) == 10 and list(api.in_flight) == ["t0"]
+
+
+def test_short_jobs_write_their_peak_when_they_end(data_dir):
+    """Three p2v2 shards measured once each (300 MB) and finished: the family and its program are trusted at 300
+    MB though far from MEM_MIN_SAMPLES; a new machine expects 300 MB of an unseen p2v2 shard and of any p2 one."""
+    api = FakeApi()
+    for i in range(3):
+        api.add(f"kostra_p2: --job kostra_p2v2_d_g{i}_A")
+    r, procs = runner(api, slots=3, rss=lambda pid: 300)
+    r.round()
+    r.round()
+    for _, proc in procs:
+        proc.returncode = 0
+    r.round()
+    assert api.kv["voynich/mem/kostra_p2v2"]["peak_mb"] == 300 and api.kv["voynich/mem/kostra_p2v2"]["jobs"] == 3
+    assert api.kv["voynich/mem/program/kostra_p2"]["jobs"] == 3
+    other, _ = runner(api, slots=1)
+    assert other.need_mb("kostra_p2v2_x_g9_B", ["kostra_p2:", "--job", "kostra_p2v2_x_g9_B"]) == 300
+    assert other.need_mb("kostra_p2v3_x_g9_B", ["kostra_p2:", "--job", "kostra_p2v3_x_g9_B"]) == 300
+    assert other.need_mb("kostra_p3_x_g9_B", ["kostra_p3:", "--job", "kostra_p3_x_g9_B"]) == queue.MEM_DEFAULT_MB
+
+
 def test_heavy_job_on_top_waits_and_a_lighter_one_below_is_taken(data_dir):
     """The cpu job's family peaked at 2000 MB elsewhere (the store); 3000 MB free less the 1200 MB floor leaves
     1800: it goes back into its topic untouched (no ack, no DLQ, no cooldown) and the sieve shard below runs."""
@@ -757,10 +802,10 @@ def test_nothing_fits_nothing_is_taken_and_the_queue_is_left_alone_for_a_while(d
     api.take_job = counted
     r.round()
     assert procs == [] and len(api.visible) == 2 and api.in_flight == {}
-    assert r.mem_skipped == 2
+    assert r.mem_skipped == 1
     looked = len(takes)
     r.round()
-    assert len(takes) == looked and r.mem_skipped == 2
+    assert len(takes) == looked and r.mem_skipped == 1
 
 
 def test_running_jobs_peaks_are_measured_and_shared(data_dir, monkeypatch):

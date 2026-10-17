@@ -65,14 +65,17 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
 Memory     every round the RSS of every running job (VmRSS of its process and its descendants) is read, and the
            peak is kept per family (lamac_api.job_family with a piece's phase and seed starred as well, `*` written
            `N`: `sito_Nof600_ofr_c23_m3`, `teorie_o2_v13_page_s6_ofr_N`). The peak is shared in the store as
-           `voynich/mem/<family>` = {peak_mb, samples, time, host}, written at most once in MEM_PUSH_EVERY per
+           `voynich/mem/<family>` = {peak_mb, samples, jobs, time, host}, written at most once in MEM_PUSH_EVERY per
            family while it grows and once in MEM_REFRESH_EVERY otherwise, read at most once in MEM_READ_EVERY, so a
-           new machine starts from what the pool learnt. A family without MEM_MIN_SAMPLES samples counts at least
-           MEM_DEFAULT_MB. The room for a job is MemAvailable minus --mem-floor (the floor stays: the VPS's other
+           new machine starts from what the pool learnt. A skeleton job's family is its floor (`kostra_p2v2`), its
+           shards have no NofM. Every job counts in its program's key too (`voynich/mem/program/kostra_p2`, from the
+           line's `<program>:`). A family is trusted after MEM_MIN_SAMPLES samples or MEM_MIN_JOBS measured jobs
+           that ended well (short shards never reach the samples); one not trusted counts its program's peak when
+           that is trusted, else at least MEM_DEFAULT_MB. The room for a job is MemAvailable minus --mem-floor (the floor stays: the VPS's other
            services take their own peaks) minus what the running jobs may still grow to their family's peak (one
            just launched has not grown yet). A job that does not fit is held to the end of the round and put back
-           (no cooldown) and the next waiting one is taken, of a lower topic or another family; a second job of a
-           family that did not fit leaves its topic alone for the round, at most MEM_SKIPS_PER_ROUND are held, and
+           (no cooldown) and its topic is left alone for the round, so the next look goes to a lower topic (one heavy
+           family on top must not use up the round's MEM_SKIPS_PER_ROUND looks on its own pieces), and
            a round that found nothing to fit waits MEM_RETRY_SECONDS before it asks again unless the room grew
            enough for the smallest of them (each look is a take and a put back on the API). make_room stops a lower
            job only for a waiting one that fits once it is gone. The skips are logged once a round (the same
@@ -183,6 +186,8 @@ TIMED_OUT = 124
 MEM_PREFIX = "voynich/mem/"
 MEM_DEFAULT_MB = 600
 MEM_MIN_SAMPLES = 30
+MEM_MIN_JOBS = 3
+MEM_PROGRAM_PREFIX = "program/"
 MEM_READ_EVERY = 1800
 MEM_PUSH_EVERY = 300
 MEM_REFRESH_EVERY = 3600
@@ -280,6 +285,8 @@ class Running:
     receipt: str
     topic: str = ""
     stopping: bool = False
+    peak_mb: int = 0
+    samples: int = 0
 
 
 @dataclass
@@ -288,8 +295,10 @@ class Peak:
 
     peak_mb: int = 0
     samples: int = 0
+    jobs: int = 0
     new_samples: int = 0
     grew: bool = False
+    urgent: bool = False
     read_at: float = 0.0
     pushed_at: float = 0.0
 
@@ -606,12 +615,33 @@ class Runner:
             if mb is None:
                 continue
             self.rss_now[name] = mb
-            peak = self.peak(memory_family(name))
-            peak.samples += 1
-            peak.new_samples += 1
-            if mb > peak.peak_mb:
-                peak.peak_mb, peak.grew = mb, True
+            r.peak_mb, r.samples = max(r.peak_mb, mb), r.samples + 1
+            for family in self.families(name, r.job.args):
+                peak = self.peak(family)
+                peak.samples += 1
+                peak.new_samples += 1
+                if mb > peak.peak_mb:
+                    peak.peak_mb, peak.grew = mb, True
         self.push_peaks()
+
+    def families(self, name: str, args: list[str]) -> list[str]:
+        """The store keys a job's memory counts in: its family and, when its line is known, its program's."""
+        program = program_family(args)
+        return [memory_family(name)] + ([program] if program else [])
+
+    def count_finished(self, name: str, r: Running) -> None:
+        """
+        A job that ended well and was measured at least once is one more job behind its families' peaks: a family
+        of short jobs (a p2v2 shard ends within a minute) is trusted after MEM_MIN_JOBS of them, not only after
+        MEM_MIN_SAMPLES samples it would never reach.
+        """
+        if not r.samples:
+            return
+        for family in self.families(name, r.job.args):
+            peak = self.peak(family)
+            peak.jobs += 1
+            peak.new_samples += 1
+            peak.urgent = peak.urgent or peak.jobs <= MEM_MIN_JOBS
 
     def peak(self, family: str) -> Peak:
         """The family's peak, merged with the store's value when that was last read MEM_READ_EVERY ago or never."""
@@ -623,29 +653,39 @@ class Runner:
         if isinstance(stored, dict):
             peak.peak_mb = max(peak.peak_mb, int(stored.get("peak_mb", 0)))
             peak.samples = max(peak.samples, int(stored.get("samples", 0)))
+            peak.jobs = max(peak.jobs, int(stored.get("jobs", 0)))
         return peak
 
     def push_peaks(self) -> None:
         """
         Only families measured here since the last write: a peak that grew at most once in MEM_PUSH_EVERY, an
-        unchanged one once in MEM_REFRESH_EVERY (it keeps the key alive within its TTL). The value written is the
+        unchanged one once in MEM_REFRESH_EVERY (it keeps the key alive within its TTL), one of the first
+        MEM_MIN_JOBS finished jobs at once. The value written is the
         maximum of this runner's samples and the store's as last read.
         """
         now = time.time()
         for family, peak in self.peaks.items():
-            if not peak.new_samples or now - peak.pushed_at < (MEM_PUSH_EVERY if peak.grew else MEM_REFRESH_EVERY):
+            if not peak.new_samples or (not peak.urgent and now - peak.pushed_at < (MEM_PUSH_EVERY if peak.grew else MEM_REFRESH_EVERY)):
                 continue
-            self.api.kv_put(MEM_PREFIX + family, {"peak_mb": peak.peak_mb, "samples": peak.samples, "time": time.strftime("%Y-%m-%dT%H:%M:%S"), "host": self.api.host}, MEM_TTL)
-            peak.pushed_at, peak.new_samples, peak.grew = now, 0, False
+            self.api.kv_put(MEM_PREFIX + family, {"peak_mb": peak.peak_mb, "samples": peak.samples, "jobs": peak.jobs, "time": time.strftime("%Y-%m-%dT%H:%M:%S"), "host": self.api.host}, MEM_TTL)
+            peak.pushed_at, peak.new_samples, peak.grew, peak.urgent = now, 0, False, False
 
-    def need_mb(self, name: str) -> int:
-        """The memory a job of this name is expected to take at its peak; MEM_DEFAULT_MB at least while its family has few samples."""
+    def need_mb(self, name: str, args: list[str] = ()) -> int:
+        """
+        The memory a job is expected to take at its peak: its family's once that is trusted, else its program's
+        (from the line's `<program>:`) once that is, else MEM_DEFAULT_MB at least.
+        """
         peak = self.peak(memory_family(name))
-        return peak.peak_mb if peak.samples >= MEM_MIN_SAMPLES else max(peak.peak_mb, MEM_DEFAULT_MB)
+        if trusted(peak):
+            return peak.peak_mb
+        program = program_family(args)
+        if program and trusted(self.peak(program)):
+            return max(peak.peak_mb, self.peak(program).peak_mb)
+        return max(peak.peak_mb, MEM_DEFAULT_MB)
 
     def growth_mb(self, skip: str | None = None) -> int:
         """What the running jobs (but `skip`) may still grow to their families' peaks, from this round's RSS."""
-        return sum(max(0, self.need_mb(name) - self.rss_now.get(name, 0)) for name in self.running if name != skip)
+        return sum(max(0, self.need_mb(name, r.job.args) - self.rss_now.get(name, 0)) for name, r in self.running.items() if name != skip)
 
     def room_mb(self, skip: str | None = None) -> tuple[int, int]:
         """(room, free): MemAvailable minus the floor and the running jobs' growth; with `skip`, as if that job had stopped."""
@@ -682,6 +722,8 @@ class Runner:
             if r.proc.poll() is None:
                 continue
             del self.running[name]
+            if r.proc.returncode == 0:
+                self.count_finished(name, r)
             if not self.still_holds(name, self.api.host, r.proc.pid):
                 if name.startswith(TRY_PREFIX):
                     remove_try_folder(name)
@@ -909,13 +951,11 @@ class Runner:
                 cooled.append(receipt)
                 self.note(job.name, "stopped or killed here recently, not taken here for an hour; message put back at the end of the round")
                 continue
-            need = self.need_mb(job.name)
+            need = self.need_mb(job.name, job.args)
             if need > room:
                 too_big.append(receipt)
-                family = memory_family(job.name)
-                if family in unfit:
-                    left_alone.add(taken_topic)
-                unfit[family] = need
+                left_alone.add(taken_topic)
+                unfit[memory_family(job.name)] = need
                 continue
             if job.is_try:
                 try:
@@ -971,7 +1011,7 @@ class Runner:
                 self.api.put_back(taken[0])
                 continue
             self.api.put_back(taken[0])
-            need, room = self.need_mb(waiting), self.room_mb(name)[0]
+            need, room = self.need_mb(waiting, waiting_job.args), self.room_mb(name)[0]
             if need > room:
                 self.note(f"no room for {waiting}", f"needs ~{need} MB, {room} MB even once {name} stopped: {name} goes on")
                 continue
@@ -1057,8 +1097,25 @@ def available_mb() -> int:
 
 
 def memory_family(name: str) -> str:
-    """The jobs that take about the same memory: lamac_api.job_family, a piece's phase and seed starred too, `*` as `N` (a store key)."""
+    """
+    The jobs that take about the same memory: a skeleton job by its floor (`kostra_p2v2_k2c23_g2-4_A` ->
+    `kostra_p2v2`: its shards carry no NofM), any other by lamac_api.job_family with a piece's phase and seed
+    starred too, `*` as `N` (a store key).
+    """
+    if name.startswith("kostra_"):
+        return "_".join(name.split("_")[:2])
     return PIECE_TAIL.sub("_*", job_family(name)).replace("*", "N")
+
+
+def program_family(args: list[str]) -> str | None:
+    """The store key of the program a job line runs (`kostra_p2: ...` -> `program/kostra_p2`, a bare line lamac.py's); None for an adopted job, whose line is unknown."""
+    if not args:
+        return None
+    return MEM_PROGRAM_PREFIX + (args[0][:-1] if args[0].endswith(":") else "lamac")
+
+
+def trusted(peak: Peak) -> bool:
+    return peak.samples >= MEM_MIN_SAMPLES or peak.jobs >= MEM_MIN_JOBS
 
 
 def tree_rss_mb(pid: int) -> int | None:
