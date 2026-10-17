@@ -184,10 +184,10 @@ METRIC_CORES = "voynich_core_10min"
 METRIC_CORES_TOTAL = "voynich_core_10min_total"
 TICKS_TODAY_LIMIT = 100_000
 PARALLEL = 8
-FEW_CHECKPOINTS = 5
 BATCH_ACK_SINCE = (0, 6, 22)
 TRY_TOPIC = "urgent"
 TRY_PREFIX = "try_"
+CHECKPOINT_PREFIX = "voynich/checkpoint/"
 TRY_SCRATCH = "voynich/scratch/"
 TRY_TTL = 86400
 TRY_TIMEOUT = 1800
@@ -635,10 +635,10 @@ def collect_results(api: Api, folder: Path) -> dict[str, str]:
     `<folder>/<name>.json`, the message appended to `<folder>/../results_log.jsonl`, and only then the message
     acked. A message whose data is not here and not in the store stays in the queue.
 
-    A handful of requests for any number of messages: the queue peeked once, the checkpoints read in one go,
-    the acks in one batch (one DELETE each on PARALLEL threads where the server has no batch ack). Until
-    16 Oct 2026 every message cost a checkpoint read and an ack that took and put back the whole queue, so 500
-    messages took ten minutes.
+    The queue peeked once, each message's checkpoint read on its own over the kept connection and dropped
+    after it is written, the acks in one batch (one DELETE each on PARALLEL threads where the server has no
+    batch ack). Until 16 Oct 2026 every ack took and put back the whole queue, so 500 messages took ten
+    minutes; until 17 Oct 2026 the checkpoints came in one read of the whole store, 400 MB every hour.
 
     Returns:
         {job name: what happened to its message}; a name with a second message gets ` <receipt>` appended.
@@ -646,8 +646,6 @@ def collect_results(api: Api, folder: Path) -> dict[str, str]:
     folder.mkdir(parents=True, exist_ok=True)
     log = folder.parent / "results_log.jsonl"
     messages = api.results()
-    names = {info.get("name") or "?" for _, info in messages}
-    checkpoints = fetch_checkpoints(api, {name for name in names if not name.startswith(TRY_PREFIX)} - {"?"})
     verdicts = {}
     collected = []
     with log.open("a") as f:
@@ -657,7 +655,7 @@ def collect_results(api: Api, folder: Path) -> dict[str, str]:
             if name.startswith(TRY_PREFIX):
                 verdict = save_try_output(folder.parent / "try", name, info.get("status", ""))
             else:
-                verdict = copy_result_here(folder, name, checkpoints.get(name))
+                verdict = copy_result_here(folder, name, None if name == "?" else api.fetch_checkpoint(name))
             if not verdict.startswith("NOT acked"):
                 f.write(json.dumps({"receipt": receipt, **info, "collected": time.strftime("%Y-%m-%dT%H:%M:%S")}, ensure_ascii=False) + "\n")
                 collected.append((key, receipt))
@@ -674,17 +672,6 @@ def save_try_output(folder: Path, name: str, output: str) -> str:
     folder.mkdir(parents=True, exist_ok=True)
     (folder / f"{name}.txt").write_text(output)
     return f"output saved to {folder / name}.txt"
-
-
-def fetch_checkpoints(api: Api, jobs: set[str]) -> dict[str, bytes]:
-    """
-    The store's checkpoints of these jobs, unzipped; a job without one is absent. More than FEW_CHECKPOINTS come
-    in one read of the whole store (341 checkpoints were 8.5 MB and 0.23 s on 15 Oct 2026), fewer one by one.
-    """
-    if len(jobs) > FEW_CHECKPOINTS:
-        return {job: gzip.decompress(blob) for job, blob in api.checkpoint_blobs().items() if job in jobs and blob}
-    found = {job: api.fetch_checkpoint(job) for job in jobs}
-    return {job: data for job, data in found.items() if data is not None}
 
 
 def copy_result_here(folder: Path, name: str, data: bytes | None) -> str:
@@ -1016,8 +1003,11 @@ class Api:
     def kv_values(self, prefix: str) -> dict[str, object]:
         """
         {key: value} of every key under the prefix in one request: JSON parsed, text as str, anything else (a
-        gzipped checkpoint, a code bundle) as bytes again.
+        code bundle) as bytes again. Never the checkpoints: all of them in one answer were 400 MB on 17 Oct 2026
+        and the API's server held 1.4 GB for it; they are read one by one (fetch_checkpoint).
         """
+        if prefix.startswith(CHECKPOINT_PREFIX):
+            raise ValueError(f"{prefix}: checkpoints are read one by one, not with their values under a prefix")
         values = self.call("GET", "/kv/" + query(prefix=prefix, values=1))
         return {key: bytes_of_marker(value) for key, value in values.items()}
 
@@ -1210,34 +1200,7 @@ class Api:
         return gzip.decompress(data) if data else None
 
     def checkpoint_jobs(self) -> list[str]:
-        prefix = "voynich/checkpoint/"
-        return [key[len(prefix):] for key in self.kv_keys(prefix)]
-
-    def checkpoint_blobs(self) -> dict[str, bytes]:
-        """{job: gzipped checkpoint} of every checkpoint in the store in one request (341 of them were 8.5 MB
-        and 0.23 s on 15 Oct 2026)."""
-        return {job: blob for job, blob in self.kv_values_by_name("voynich/checkpoint/").items() if isinstance(blob, bytes)}
-
-    def sync_checkpoints_to(self, folder: Path, skip: set[str] = frozenset()) -> list[str]:
-        """Every checkpoint of the store that got further than the local file (or has none) is written into
-        the folder; the names written are returned."""
-        written = []
-        for job, blob in self.checkpoint_blobs().items():
-            if job in skip:
-                continue
-            remote = gzip.decompress(blob)
-            path = folder / f"{job}.json"
-            try:
-                local = json.loads(path.read_text()) if path.exists() else None
-                remote_state = json.loads(remote)
-            except ValueError:
-                continue
-            if local is None or checkpoint_progress(remote_state) > checkpoint_progress(local):
-                tmp = path.with_suffix(".tmp")
-                tmp.write_bytes(remote)
-                tmp.replace(path)
-                written.append(job)
-        return written
+        return [key[len(CHECKPOINT_PREFIX):] for key in self.kv_keys(CHECKPOINT_PREFIX)]
 
     def send_command(self, host: str, command: str, argument: str | None = None) -> dict:
         """

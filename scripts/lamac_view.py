@@ -74,7 +74,6 @@ def program_words(code: str) -> str:
 CHECKPOINT_CACHE = Path(tempfile.gettempdir()) / "voynich_prehled"
 CACHE_SECONDS = 300
 STATUSLESS_SECONDS = 1800
-SINGLE_FETCHES = 3
 WAITING_WINDOW = 20_000
 
 
@@ -153,20 +152,16 @@ def remote_checkpoints(api: Api, skip: set[str], status_times: dict[str, float])
     fetched again only when it is older than CACHE_SECONDS and the job's status moved since (a watch every 30 s
     pulled every gzipped checkpoint every time, a third of the API's traffic); a finished job is fetched once.
     An unfinished copy of a job with no status in the store is fetched again after STATUSLESS_SECONDS (pieces
-    whose status had expired stayed unfinished here for hours while the store had them finished). Up to
-    SINGLE_FETCHES due copies come one by one, more in one read of all checkpoints (341 were 8.5 MB in 0.23 s
-    on 15 Oct 2026, cheaper than a few dozen requests).
+    whose status had expired stayed unfinished here for hours while the store had them finished). The due
+    copies come one by one, never all checkpoints in one read (400 MB on 17 Oct 2026).
     """
     jobs = [job for job in api.checkpoint_jobs() if job not in skip and is_job_name(job)]
     cached = {job: read_cached(cache_path(job)) for job in jobs}
     due = [job for job in jobs if cache_is_due(cache_path(job), cached[job], status_times.get(job, 0.0))]
-    if len(due) > SINGLE_FETCHES:
-        fresh = api.checkpoint_blobs()
-    else:
-        fresh = {job: blob for job in due if (blob := api.kv_get_bytes(f"voynich/checkpoint/{job}")) is not None}
     CHECKPOINT_CACHE.mkdir(parents=True, exist_ok=True)
-    for job, blob in fresh.items():
-        if job not in cached:
+    for job in due:
+        blob = api.kv_get_bytes(f"voynich/checkpoint/{job}")
+        if blob is None:
             continue
         path = cache_path(job)
         tmp = path.with_suffix(".tmp")
@@ -390,17 +385,19 @@ def put_aside_jobs(names: list[str], api: Api | None = None) -> None:
     Written-up jobs out of the overview: their checkpoints and status files into zpracovano/, and only the jobs
     whose checkpoint lies there are deleted from the store. A job with no checkpoint here or in the store is
     neither moved nor deleted (15 Oct 2026: the old order deleted 23 finished sieve shards from the store that
-    had no local copy). Any number of jobs costs two requests: the store's checkpoints read in one go, the
-    jobs' keys deleted in one (until 16 Oct 2026 five requests a job, one after another).
+    had no local copy). The checkpoint of a job not yet in zpracovano/ is read from the store on its own, the
+    jobs' keys are deleted in one request (until 16 Oct 2026 five requests a job; until 17 Oct 2026 the
+    checkpoints of more than five jobs came in one read of the whole store, 400 MB).
     """
     from lamac_api import Api
-    from lamac_api import fetch_checkpoints
 
     if api is None:
         api = Api.from_config_or_none()
-    missing = {name for name in names if not (DATA / "checkpoints" / "zpracovano" / f"{name}.json").exists()}
-    remote = fetch_checkpoints(api, missing) if api is not None else {}
-    aside = [name for name in names if move_aside(name, remote.get(name))]
+    aside = []
+    for name in names:
+        done = (DATA / "checkpoints" / "zpracovano" / f"{name}.json").exists()
+        if move_aside(name, None if done or api is None else api.fetch_checkpoint(name)):
+            aside.append(name)
     if api is not None:
         api.forget_jobs(aside)
 

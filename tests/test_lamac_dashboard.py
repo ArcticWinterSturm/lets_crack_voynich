@@ -246,13 +246,13 @@ def test_second_run_parses_nothing_unchanged_and_a_changed_checkpoint_again(data
     assert third.parsed == 1 and "manuscript: 12 composing configs in 1 programs" in page
 
 
-def test_store_copies_of_an_active_family_come_in_one_request_and_only_when_due(data, monkeypatch):
+def test_store_copies_of_an_active_family_come_one_by_one_and_only_when_due(data, monkeypatch):
     blobs = {f"f66r_k2_c23_{i}of625": gzip.compress(json.dumps(rosetta(i)).encode()) for i in range(5, 10)}
     blobs["sito_9of600_ofr_c23_v2"] = gzip.compress(b'{"finished": true, "records": []}')
     api = FakeApi(blobs)
     summaries = Summaries(data / "summaries.json")
     page = render(fake_view(api), summaries, monkeypatch)
-    assert [c for c in api.calls if c != "checkpoint_jobs" and c[0] != "call"] == [("values", "voynich/checkpoint/f66r_")]
+    assert [c for c in api.calls if c != "checkpoint_jobs" and c[0] != "call"] == [("get", f"voynich/checkpoint/f66r_k2_c23_{i}of625") for i in range(5, 10)]
     assert "6/625" in page and f"manuscript: {sum(range(5, 10))} composing configs" in page
     assert not (data / "cache" / "sito_9of600_ofr_c23_v2.json.gz").exists()
 

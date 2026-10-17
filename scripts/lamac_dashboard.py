@@ -10,7 +10,7 @@ checkpoints only for an active family of a program that carries them (PROGRAMS).
 
 Cost: a checkpoint of an active family is summarised once per (path, mtime, size) into SUMMARY_CACHE (summarize);
 a store copy is downloaded into lamac_view's CHECKPOINT_CACHE only when lamac_view.cache_is_due says so,
-and more than lamac_view.SINGLE_FETCHES due copies of a family come in one request. A run in which no
+one by one (the family's checkpoints with their values in one request were what the API's server choked on). A run in which no
 checkpoint changed parses none and reads the API in about 25 requests.
 
 It always runs once and exits 0, also when the store does not answer: the page then says so.
@@ -552,7 +552,7 @@ def family_checkpoints(view: StoreView, prefix: str, store_jobs: list[str], summ
     zpracovano/) and the store's copies (refreshed when due); of two copies the finished one, else the one with more records.
     """
     in_store = [job for job in store_jobs if job.startswith(prefix)]
-    refresh_store_copies(view, prefix, in_store, summaries)
+    refresh_store_copies(view, in_store, summaries)
     paths = [lamac_view.cache_path(job) for job in in_store]
     for folder in ("checkpoints", "checkpoints/zpracovano"):
         paths += [p for p in sorted((lamac_view.DATA / folder).glob(f"{prefix}*.json")) if ".sync-conflict-" not in p.name]
@@ -569,8 +569,8 @@ def family_checkpoints(view: StoreView, prefix: str, store_jobs: list[str], summ
     return jobs
 
 
-def refresh_store_copies(view: StoreView, prefix: str, jobs: list[str], summaries: Summaries) -> None:
-    """The store copies that lamac_view.cache_is_due calls due, one by one or all of the prefix in one request."""
+def refresh_store_copies(view: StoreView, jobs: list[str], summaries: Summaries) -> None:
+    """The store copies that lamac_view.cache_is_due calls due, one by one."""
     due = []
     for job in jobs:
         path = lamac_view.cache_path(job)
@@ -582,18 +582,14 @@ def refresh_store_copies(view: StoreView, prefix: str, jobs: list[str], summarie
     if not due:
         return
 
-    if len(due) > lamac_view.SINGLE_FETCHES:
-        fresh = {job: blob for job, blob in view.api.kv_values_by_name(f"voynich/checkpoint/{prefix}").items() if isinstance(blob, bytes)}
-        fresh = {prefix + job: blob for job, blob in fresh.items()}
-    else:
-        fresh = {job: blob for job in due if (blob := view.api.kv_get_bytes(f"voynich/checkpoint/{job}")) is not None}
     lamac_view.CHECKPOINT_CACHE.mkdir(parents=True, exist_ok=True)
     for job in due:
-        if job not in fresh:
+        blob = view.api.kv_get_bytes(f"voynich/checkpoint/{job}")
+        if blob is None:
             continue
         path = lamac_view.cache_path(job)
         tmp = path.with_suffix(".tmp")
-        tmp.write_bytes(fresh[job])
+        tmp.write_bytes(blob)
         tmp.replace(path)
 
 

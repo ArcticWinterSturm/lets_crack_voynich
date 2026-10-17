@@ -372,22 +372,6 @@ def test_pull_checkpoint_takes_the_further_remote_copy(tmp_path: Path, monkeypat
     lamac.pull_checkpoint(cp)
 
 
-def test_sync_checkpoints_to_writes_only_what_got_further(tmp_path: Path):
-    class Store(lamac_api.Api):
-        def __init__(self):
-            self.data = {"a": json.dumps({"done": {"x": 1}, "phase": {"move": 1}}).encode(), "b": json.dumps({"records": [1, 2]}).encode(), "c": json.dumps({"finished": True}).encode()}
-
-        def checkpoint_blobs(self):
-            return {job: gzip.compress(data) for job, data in self.data.items()}
-
-    (tmp_path / "a.json").write_text(json.dumps({"done": {"x": 1, "y": 2}, "phase": {"move": 0}}))
-    (tmp_path / "b.json").write_text(json.dumps({"records": [1]}))
-    written = Store().sync_checkpoints_to(tmp_path, skip={"c"})
-    assert written == ["b"]
-    assert len(json.loads((tmp_path / "a.json").read_text())["done"]) == 2
-    assert not (tmp_path / "c.json").exists()
-
-
 def test_runner_adopts_jobs_its_machine_already_runs(data_dir):
     api = FakeApi()
     receipt = api.add("teorie: --open 2 --out 13 --lang ofr")
@@ -1501,15 +1485,19 @@ class Recorded(lamac_api.Api):
         return self.answers[path]
 
 
-def test_kv_values_is_one_request_and_gives_bytes_back():
-    blob = gzip.compress(b'{"finished": true}')
+def test_kv_values_is_one_request_and_gives_bytes_back_but_never_for_checkpoints():
+    blob = gzip.compress(b"bundle")
     answer = {
-        "voynich/checkpoint/a": {"base64": lamac_api.base64.b64encode(blob).decode(), "content_type": "application/gzip"},
-        "voynich/checkpoint/b": {"base64": "AAE=", "content_type": "application/octet-stream"},
+        "voynich/code/a": {"base64": lamac_api.base64.b64encode(blob).decode(), "content_type": "application/gzip"},
+        "voynich/code/b": {"base64": "AAE=", "content_type": "application/octet-stream"},
     }
-    api = Recorded({"/kv/?prefix=voynich%2Fcheckpoint%2F&values=1": json.dumps(answer).encode()})
-    assert api.checkpoint_blobs() == {"a": blob, "b": b"\x00\x01"}
-    assert api.asked == ["GET /kv/?prefix=voynich%2Fcheckpoint%2F&values=1"]
+    api = Recorded({"/kv/?prefix=voynich%2Fcode%2F&values=1": json.dumps(answer).encode()})
+    assert api.kv_values_by_name("voynich/code/") == {"a": blob, "b": b"\x00\x01"}
+    assert api.asked == ["GET /kv/?prefix=voynich%2Fcode%2F&values=1"]
+    for prefix in ("voynich/checkpoint/", "voynich/checkpoint/f66r_"):
+        with pytest.raises(ValueError):
+            api.kv_values(prefix)
+    assert len(api.asked) == 1
 
 
 def test_statuses_machines_inflight_and_heartbeats_read_their_prefix_once():

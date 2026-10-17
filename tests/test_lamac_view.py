@@ -1,6 +1,5 @@
 import gzip
 import json
-import base64
 import pytest
 import lamac_api
 import threading
@@ -215,8 +214,8 @@ class WireApi(lamac_api.Api):
             return self.server
         if path == f"{results}/peek?amount={lamac_api.PEEK_LIMIT}":
             return [{"receipt": r, "topic": "", "content_str": json.dumps(info)} for r, info in self.queue.items()]
-        if path == "/kv/?prefix=voynich%2Fcheckpoint%2F&values=1":
-            return {key: {"base64": base64.b64encode(blob).decode(), "content_type": "application/gzip"} for key, blob in self.kv.items()}
+        if path == "/kv/?prefix=voynich%2Fcheckpoint%2F":
+            return list(self.kv)
         if method == "DELETE" and path.startswith(f"{results}/message/"):
             self.ack(path.rsplit("/", 1)[1])
             return True
@@ -244,7 +243,7 @@ def many_results(n: int, unfinished: set[int]) -> tuple[dict[str, dict], list[tu
 
 
 @pytest.mark.parametrize("version", ["0.6.21", "0.6.22"])
-def test_collecting_500_results_is_a_handful_of_requests_and_acks_only_what_is_on_the_disk(tmp_path, version):
+def test_collecting_500_results_reads_each_checkpoint_alone_and_acks_only_what_is_on_the_disk(tmp_path, version):
     folder = tmp_path / "checkpoints"
     checkpoints, results = many_results(500, unfinished={3, 250})
     api = WireApi(version, folder, checkpoints, results)
@@ -252,13 +251,13 @@ def test_collecting_500_results_is_a_handful_of_requests_and_acks_only_what_is_o
     assert verdicts["sito_3of500_ofr_c23"] == "NOT acked: the store's checkpoint is not finished"
     assert sum(v.endswith(", acked") for v in verdicts.values()) == 498
     assert set(api.queue) == {"r3", "r250"}
-    reads = ["GET /queue/sqs/voynich_lamac_vysledky/peek?amount=5000", "GET /kv/?prefix=voynich%2Fcheckpoint%2F&values=1", "GET /version"]
+    reads = ["GET /queue/sqs/voynich_lamac_vysledky/peek?amount=5000", *(f"GET /kv/voynich/checkpoint/sito_{i}of500_ofr_c23" for i in range(500)), "GET /version"]
     if version == "0.6.22":
         assert api.asked == [*reads, "POST /queue/sqs/voynich_lamac_vysledky/messages/ack"]
     else:
-        assert api.asked[:3] == reads
-        assert len(api.asked) == 3 + 498
-        assert all(a.startswith("DELETE /queue/sqs/voynich_lamac_vysledky/message/") for a in api.asked[3:])
+        assert api.asked[:502] == reads
+        assert len(api.asked) == 502 + 498
+        assert all(a.startswith("DELETE /queue/sqs/voynich_lamac_vysledky/message/") for a in api.asked[502:])
     assert len((tmp_path / "results_log.jsonl").read_text().splitlines()) == 498
 
 
@@ -271,14 +270,14 @@ def test_collecting_a_few_results_reads_their_checkpoints_one_by_one(tmp_path):
     assert api.queue == {}
 
 
-def test_put_aside_of_many_jobs_is_two_requests_and_skips_a_job_with_no_checkpoint(tmp_path, monkeypatch, capsys):
+def test_put_aside_of_many_jobs_reads_each_checkpoint_alone_and_skips_a_job_with_no_checkpoint(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(lamac_view, "DATA", tmp_path)
     (tmp_path / "checkpoints").mkdir()
     checkpoints, _ = many_results(20, unfinished=set())
     api = WireApi("0.6.21", tmp_path / "checkpoints", checkpoints, [])
     names = [*checkpoints, "sito_nowhere"]
     lamac_view.put_aside_jobs(names, api)
-    assert api.asked == ["GET /kv/?prefix=voynich%2Fcheckpoint%2F&values=1", "POST /kv/_batch"]
+    assert api.asked == [*(f"GET /kv/voynich/checkpoint/{name}" for name in names), "POST /kv/_batch"]
     assert api.kv == {}
     assert all((tmp_path / "checkpoints" / "zpracovano" / f"{name}.json").exists() for name in checkpoints)
     assert "sito_nowhere: no checkpoint here or in the store, nothing moved, nothing deleted" in capsys.readouterr().out
@@ -292,7 +291,7 @@ def test_put_aside_with_nothing_anywhere_sends_no_delete(tmp_path, monkeypatch):
     assert api.asked == ["GET /kv/voynich/checkpoint/sito_nowhere"]
 
 
-def test_checkpoints_due_come_one_by_one_and_many_in_one_read(tmp_path, monkeypatch):
+def test_checkpoints_due_come_one_by_one_also_when_many_are_due(tmp_path, monkeypatch):
     import gzip
     import time
 
@@ -309,10 +308,6 @@ def test_checkpoints_due_come_one_by_one_and_many_in_one_read(tmp_path, monkeypa
         def kv_get_bytes(self, key):
             self.asked.append(key)
             return self.blobs.get(key.rsplit("/", 1)[1])
-
-        def checkpoint_blobs(self):
-            self.asked.append("all")
-            return dict(self.blobs)
 
     few = Store([f"hruba_{i}of4_latin" for i in range(2)])
     assert lamac_view.remote_checkpoints(few, set(), {})["hruba_1of4_latin"] == {"records": ["hruba_1of4_latin"]}
@@ -337,6 +332,22 @@ def test_checkpoints_due_come_one_by_one_and_many_in_one_read(tmp_path, monkeypa
 
     many = Store([f"hruba_{i}of8_latin" for i in range(8)])
     states = lamac_view.remote_checkpoints(many, {"hruba_7of8_latin"}, {})
-    assert many.asked == ["all"] and len(states) == 7
+    assert many.asked == [f"voynich/checkpoint/hruba_{i}of8_latin" for i in range(7)] and len(states) == 7
+
+
+def test_checkpoint_states_never_read_the_checkpoint_prefix_with_values(tmp_path, monkeypatch):
+    import gzip
+
+    monkeypatch.setattr(lamac_view, "CHECKPOINT_CACHE", tmp_path / "cache")
+    monkeypatch.setattr(lamac_view, "DATA", tmp_path)
+    jobs = [f"hruba_{i}of8_latin" for i in range(8)]
+    api = WireApi("0.6.22", tmp_path / "checkpoints", {job: {"records": [job]} for job in jobs}, [])
+    monkeypatch.setattr(lamac_view, "store", lambda: lamac_view.StoreView(api=api, counts={}, statuses={}, machines={}, inflight={}, heartbeats={}, waiting=[], in_flight=[]))
+    states = lamac_view.checkpoint_states(set())
+    assert sorted(states) == jobs
+    assert not any("values=1" in a for a in api.asked if "checkpoint" in a)
+    assert sorted(api.asked) == sorted(["GET /kv/?prefix=voynich%2Fcheckpoint%2F", *(f"GET /kv/voynich/checkpoint/{job}" for job in jobs)])
+    with pytest.raises(ValueError):
+        api.kv_values("voynich/checkpoint/")
 
 
