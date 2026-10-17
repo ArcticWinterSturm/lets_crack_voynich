@@ -38,7 +38,7 @@ Merges    kostra's alphabet, pf and rs on both sides, q on the manuscript; j -> 
 
 Queue     `kostra_p3: --job NAME --lang L --ring 2 --cut C --family F --out O --emit E [--reach R] [--read D]
           --group G --form X --after N [--turns T] [--empties E]`; rows: --write-jobs (data/kostra_p3_jobs.txt),
-          the check row first.
+          the check row first. --floor2 kostra_p2e1 reads the floor 2 checkpoint of the e1 rows (kostra_p2e1_...).
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_alphabet.py --check --turns vword --empties no --reach nearest > kostra_alphabet_run.txt
@@ -104,6 +104,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--check", action="store_true")
     p.add_argument("--all", action="store_true")
     p.add_argument("--after", type=int, choices=(1, 2), default=2, help="read what floor 1 or floor 2 left standing")
+    p.add_argument("--floor2", default=p2.FAMILY, help="job prefix of the floor 2 checkpoint read with --after 2 (kostra_p2e1 for the e1 rows of floor 2)")
     p.add_argument("--max-steps", type=int, default=0)
     p.add_argument("--pages", type=int, default=0, help="about this many pages of the form, by stride (0 = all)")
     p.add_argument("--write-jobs", action="store_true")
@@ -124,7 +125,10 @@ def alphabets() -> list[str]:
 
 @lru_cache(maxsize=8)
 def training_stream(lang: str) -> str:
-    return "".join(Language(lang, "medieval")._words())
+    """The training words of the language, without its held-out text (the control's plain text is drawn from that)."""
+    model = Language(lang, "medieval")
+    words = model._words()
+    return "".join(words[: len(words) - len(model.held_out)])
 
 
 @lru_cache(maxsize=256)
@@ -284,11 +288,12 @@ def judged_side(unwinder: kostra.Unwinder, parts: dict[str, list[int]], lang: st
 
 
 def verdict(real: dict, nulls: list[dict]) -> bool:
-    """Stands out: on every part with a value (train, test, each hand's test) below every null by MARGIN."""
+    """Stands out: on every part with a value (train, test, each hand's test) below every null by MARGIN; a null
+    that has no value on a part (too few letters of a hand parsed) is not compared there."""
     for name, value in real.items():
         if name == "reading" or value is None:
             continue
-        if not all(n.get(name) is not None and value < n[name] - MARGIN for n in nulls):
+        if not all(n.get(name) is None or value < n[name] - MARGIN for n in nulls):
             return False
     return True
 
@@ -381,30 +386,34 @@ def control(branch: kostra.Skeleton, lang: str) -> dict:
 
 def letters_right(unwinder: kostra.Unwinder, truth: list, indices: list[int], offset: int, on_places: list[str], bits: dict) -> float:
     """Share of the written letters of the pages that the Viterbi path of the reading reads as their true letter
-    (an unparsed word, or a parse of another length, counts as wrong)."""
-    alphabet = sorted(set(on_places))
+    (an unparsed word, or a parse with another number of written letters, counts as wrong). Silent letters (empty
+    yes) are neither in the count nor in the run: the parse cannot see them."""
+    device = unwinder.device
+    step_in_word = unwinder.sk.step if unwinder.sk.turn == "char" else 0
     right = total = 0
     for page_truth, p in zip(truth, indices):
         for line_truth, line in zip(page_truth, unwinder.aligned_at(offset, [p]).lines):
             run, true = [], []
-            for (_, items), parse in zip(line_truth, line):
-                total += len(items)
-                if parse is None or len(parse) != len(items):
+            for (setting, items), parse in zip(line_truth, line):
+                written = [item for j, item in enumerate(items) if device.tables[(setting + j * step_in_word) % device.n_settings][item] is not None]
+                total += len(written)
+                seen = [cands for cands in parse or () if cands is not None]
+                if parse is None or len(seen) != len(written):
                     if run:
                         right += sum(a == b for a, b in zip(viterbi(run, bits)[1], true))
                     run, true = [], []
                     continue
-                for item, cands in zip(items, parse):
-                    run.append(alphabet if cands is None else sorted({on_places[c % ROW] for c in cands}))
+                for item, cands in zip(written, seen):
+                    run.append(sorted({on_places[c % ROW] for c in cands}))
                     true.append(BASE[item % ROW])
             if run:
                 right += sum(a == b for a, b in zip(viterbi(run, bits)[1], true))
     return right / max(1, total)
 
 
-def floor2_standing(base: kostra.Skeleton) -> dict[str, set[str]]:
-    """branch key -> the cells 'k|pf_rs_seam_q' floor 2 did not rule out."""
-    path = Path("checkpoints") / f"kostra_p2_{base.device_name}_g{base.group}_{base.form}.json"
+def floor2_standing(base: kostra.Skeleton, prefix: str = p2.FAMILY) -> dict[str, set[str]]:
+    """branch key -> the cells 'k|pf_rs_seam_q' floor 2 did not rule out (checkpoint of the job <prefix>_<device>_g<group>_<form>)."""
+    path = Path("checkpoints") / f"{prefix}_{base.device_name}_g{base.group}_{base.form}.json"
     lamac.pull_checkpoint(path)
     if not path.exists():
         lamac.not_yet(f"floor 2 has no checkpoint {path}: queue floor 3 after floor 2")
@@ -420,10 +429,10 @@ def floor2_standing(base: kostra.Skeleton) -> dict[str, set[str]]:
     return out
 
 
-def standing_after(base: kostra.Skeleton, floor: int) -> dict[str, set[str]]:
+def standing_after(base: kostra.Skeleton, floor: int, floor2: str = p2.FAMILY) -> dict[str, set[str]]:
     """What the given floor (1 or 2) left standing, as branch key -> cells 'k|pf_rs_seam_q'."""
     if floor == 2:
-        return floor2_standing(base)
+        return floor2_standing(base, floor2)
     out: dict[str, set[str]] = {}
     for (key, k), names in p2.floor1_standing(base).items():
         out.setdefault(key, set()).update(f"{k}|{name}" for name in names)
@@ -456,7 +465,7 @@ def run(args: argparse.Namespace) -> None:
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     state = p1.load(args, started_at)
     base = kostra.from_args(args)
-    standing = None if args.all or args.check else standing_after(base, args.after)
+    standing = None if args.all or args.check else standing_after(base, args.after, args.floor2)
     print(f"== floor 3, alphabet on the row: device {base.device_name}, group {base.group}, form {base.form}, language {args.lang}; {readings()} readings (alphabet x orientation x page offset), the TOP {TOP} of the prescore by Viterbi, chosen on the even pages", flush=True)
     branches = [replace(base, turn=t, empty=e == "yes") for t in args.turns for e in args.empties if p1.n_steps(replace(base, turn=t, empty=e == "yes"), 0)]
     todo = todo_of(args, base, branches, standing)
