@@ -31,7 +31,8 @@ Merges    kostra's alphabet, pf and rs folds on both sides, q on the manuscript.
 
 Queue     `kostra_p2: --job NAME --ring R --cut C --family F --out O --emit E --group G --form X` (same shards as
           floor 1); rows: --write-jobs (data/kostra_p2_jobs.txt), the check row first (--check: the controls of the
-          shard only).
+          shard only). The e1 branch over the close configurations of floor 1 only: --write-e1-jobs
+          (data/kostra_p2e1_jobs.txt, jobs kostra_p2e1_..., rows --turns vword --empties yes --close-only).
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_unwind.py --check > kostra_unwind_run.txt
@@ -65,12 +66,16 @@ POWER_STEPS = 4
 MANUSCRIPT_PAGES = 40
 DATA = Path(__file__).resolve().parent.parent / "data"
 JOBS = DATA / "kostra_p2_jobs.txt"
+JOBS_E1 = DATA / "kostra_p2e1_jobs.txt"
 
 
 def main() -> None:
     args = parse_args()
     if args.write_jobs:
         write_jobs()
+        return
+    if args.write_e1_jobs:
+        write_e1_jobs()
         return
 
     lamac.install_stop()
@@ -85,9 +90,11 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--empties", nargs="+", default=["no", "yes"], choices=("no", "yes"))
     p.add_argument("--check", action="store_true", help="the controls of the shard only (the Pi check before the pool)")
     p.add_argument("--all", action="store_true", help="every configuration, not only what floor 1 left standing")
+    p.add_argument("--close-only", action="store_true", help="of what floor 1 left standing only the close configurations (not the weak ones)")
     p.add_argument("--max-steps", type=int, default=0)
     p.add_argument("--pages", type=int, default=MANUSCRIPT_PAGES, help="about this many pages of the form, by stride (0 = all)")
     p.add_argument("--write-jobs", action="store_true")
+    p.add_argument("--write-e1-jobs", action="store_true", help=f"rows of the e1 branch over the close configurations into {JOBS_E1.name}, from the local floor 1 checkpoints")
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     return p.parse_args()
@@ -97,7 +104,7 @@ def run(args: argparse.Namespace) -> None:
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     state = p1.load(args, started_at)
     base = kostra.from_args(args)
-    standing = None if args.all or args.check else floor1_standing(base)
+    standing = None if args.all or args.check else floor1_standing(base, args.close_only)
     print(
         f"== floor 2, unwinding: device {base.device_name}, group {base.group}, form {base.form}; configurations from floor 1: {'all' if standing is None else sum(len(v) for v in standing.values())}",
         flush=True,
@@ -176,8 +183,8 @@ def run(args: argparse.Namespace) -> None:
     print_summary(state)
 
 
-def floor1_standing(base: kostra.Skeleton) -> dict[tuple[str, str], set[str]]:
-    """(branch key, step) -> the configurations floor 1 did not rule out (close, or far under a failed control)."""
+def floor1_standing(base: kostra.Skeleton, close_only: bool = False) -> dict[tuple[str, str], set[str]]:
+    """(branch key, step) -> the configurations floor 1 did not rule out (close, or far under a failed control; close only with close_only)."""
     path = Path("checkpoints") / f"kostra_p1_{base.device_name}_g{base.group}_{base.form}.json"
     lamac.pull_checkpoint(path)
     if not path.exists():
@@ -185,6 +192,10 @@ def floor1_standing(base: kostra.Skeleton) -> dict[tuple[str, str], set[str]]:
     data = json.loads(path.read_text())
     if not data.get("finished"):
         raise ValueError(f"floor 1 checkpoint {path} is not finished")
+    return standing_of(data, close_only)
+
+
+def standing_of(data: dict, close_only: bool = False) -> dict[tuple[str, str], set[str]]:
     out: dict[tuple[str, str], set[str]] = {}
     for key, record in data["branches"].items():
         for k, row in record.get("steps", {}).items():
@@ -192,7 +203,7 @@ def floor1_standing(base: kostra.Skeleton) -> dict[tuple[str, str], set[str]]:
                 continue
             for name, v in row.items():
                 seam = name.split("_")[2]
-                if v["close"] or not record["controls"]["seams"][seam]["passed"]:
+                if v["close"] or (not close_only and not record["controls"]["seams"][seam]["passed"]):
                     out.setdefault((key, k), set()).add(name)
     return out
 
@@ -335,6 +346,27 @@ def write_jobs() -> None:
         "# kostra_unwind.py (floor 2): the controls of one shard first, then the shards of floor 1 (each reads what floor 1 left standing; queue after floor 1)\n" + "\n".join([check, *rows]) + "\n"
     )
     print(f"{1 + len(rows)} job rows into {JOBS}")
+
+
+def write_e1_jobs() -> None:
+    """Rows of the vword e1 branch over the close configurations, for the shards whose floor 1 finished with at least one."""
+    rows, configs = [], 0
+    for row in p1.job_lines():
+        if " --reach " not in row:
+            continue
+        job = row.split("--job ")[1].split()[0]
+        path = DATA / "checkpoints" / f"{job}.json"
+        if not path.exists():
+            continue
+        data = json.loads(path.read_text())
+        if not data.get("finished"):
+            continue
+        n = sum(len(v) for (key, _), v in standing_of(data, close_only=True).items() if key == "vword_e1")
+        if n:
+            configs += n
+            rows.append(row.replace(f"{p1.FAMILY}: --job {p1.FAMILY}_", f"{FAMILY}: --job {FAMILY}e1_") + " --turns vword --empties yes --close-only")
+    JOBS_E1.write_text("# kostra_unwind.py (floor 2), branch vword e1 (keys may take items that write nothing): only the configurations floor 1 found close\n" + "\n".join(rows) + "\n")
+    print(f"{len(rows)} job rows, {configs} close configurations, into {JOBS_E1}")
 
 
 if __name__ == "__main__":

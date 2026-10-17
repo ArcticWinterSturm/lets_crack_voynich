@@ -31,3 +31,19 @@ def test_continuity_running_text_stands_above_shuffles():
         letters = [rng.choice("abcd") for _ in range(7)]
         lines.append([word(letters[i], letters[i + 1]) for i in range(6)])
     assert kostra_unwind.continuity(lines, random.Random(5)) > 3
+
+
+def test_close_only_drops_the_weak_configurations():
+    data = {
+        "branches": {
+            "vword_e1": {
+                "controls": {"seams": {"s1": {"passed": False}, "s2": {"passed": True}}},
+                "steps": {
+                    "3": {"pf_rs_s1_strip": {"close": True}, "pf_rs_s1_keep": {"close": False}, "pf_rs_s2_strip": {"close": False}},
+                    "4": {"impossible": "no"},
+                },
+            }
+        }
+    }
+    assert kostra_unwind.standing_of(data) == {("vword_e1", "3"): {"pf_rs_s1_strip", "pf_rs_s1_keep"}}
+    assert kostra_unwind.standing_of(data, close_only=True) == {("vword_e1", "3"): {"pf_rs_s1_strip"}}
