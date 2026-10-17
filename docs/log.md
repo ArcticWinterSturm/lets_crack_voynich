@@ -200,3 +200,10 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - celkem 11 801 088, nemožné 548 928, skládající 0; kontroly 55 916 / 0 minuto / 3 988 bez zasazení; kontrolní úloha 39/39
 - dobové texty (12 jazyků): slovo 1 a 2 skoro všude, slovo 3 třídí (`clef` 12× střední francouzština)
 - → I131 ✔; na řadě substituční tabulka z prstenců 1 a 3 (`kostra_p4s`)
+
+### 17. 10. 16:14 · Rosetta, plný běh Stateful Wheel na f66r (`f66r_rosetta_summary.py`, `f66r_rosetta_summary_run.txt`)
+- kusy: kruh 2 625/625, kruh 4 90/90, nedokončené 0; programy kruh 2 205 926 (jeden kus bez počtu), kruh 4 164 422
+- na cíl (`ykeeschem`, `ykeischem`): rukopis 1 940 870 008 konfigurací slitě, 3 654 885 080 po slovech, skládajících 0
+- celkem slitě / po slovech: rukopis 0 z 3 881 740 016 / 7 309 770 160, zamíchaná kola 0 z 11 645 220 048 / 21 929 310 480, náhodné cíle 0 z 9 704 350 040 / 18 274 425 400
+- kontrola: kusy ji nenesou; zasazená konfigurace nalezena v běhu `plant` (`f66r_stateful_wheel_run.txt`)
+- → I129 Rosetta ne (jedno čtení latinky, jedna cesta, klíč písmeno → položka, řez 2/3)

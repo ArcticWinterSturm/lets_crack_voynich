@@ -1414,11 +1414,11 @@ Otázka: síto, ve kterém se kolo otáčí během psaní (145 pravidel otáčen
 
 Otázka ([studie a](studie/f66r_a_latinsky_napis.md); bezstavový model nápis vylučuje analyticky): kolo se točí během psaní. Prostor: programy kruhu 2 i 4 s cestami do 5 tahů, 370 678 různých tabulek (206 256 + 164 422), × 77 pravidel otáčení slitě / 145 po slovech × 68 startů (1,94·10⁹ / 3,65·10⁹ konfigurací na cíl). Tři testy: Rosetta (latinka `u en mue clef` → `otcheodaiin chty ykeeschem` / `ykeischem`, klíč jako constraint search), Parallel Line (13 párů řádků bloku s rozdílem ≤ 1 slovo z přepisu z papíru jako tatáž posloupnost položek ze dvou startů), Page Key (jeden program a klíč na celou stránku). Nuly: tři zamíchaná kola, pět náhodných cílů, zamíchané páry.
 
-**Výsledek: vzorek nic, plný běh Rosetty běží.** Rosetta: kontrola našla zasazenou konfiguraci (`k2 below whole`, `char+17`, start 5) mezi 89 skládajícími; vzorek každý 2000. program (slitě, kruh 2: 544 544 konfigurací na cíl, kruh 4: 434 588) 0 zásahů na rukopisu, zamíchaných kolech i náhodných cílech; polovina po slovech nedoběhla. Parallel Line: kontrola prošla, vzorek (44 dvojic program × pravidlo) 0 párů na rukopisu, 0 na nule. Page Key: jazykový soudce kontrolou neprošel (zasazený klíč nenajde: 5,95 bitu na písmeno proti 3,06 otevřeného textu, 9 písmen správně ze 120).
+**Výsledek: Rosetta ne.** Plný běh (715 kusů ze 715: kruh 2 625, kruh 4 90; řez 2/3): 0 skládajících konfigurací rukopisu ze 3 881 740 016 zkoušených slitě a 7 309 770 160 po slovech (na každý cíl `ykeeschem` / `ykeischem` 1 940 870 008 / 3 654 885 080), zamíchaná kola 0 z 11 645 220 048 / 21 929 310 480, náhodné cíle 0 z 9 704 350 040 / 18 274 425 400. Rosetta: kontrola našla zasazenou konfiguraci (`k2 below whole`, `char+17`, start 5) mezi 89 skládajícími; vzorek každý 2000. program (slitě, kruh 2: 544 544 konfigurací na cíl, kruh 4: 434 588) 0 zásahů na rukopisu, zamíchaných kolech i náhodných cílech; polovina po slovech nedoběhla. Parallel Line: kontrola prošla, vzorek (44 dvojic program × pravidlo) 0 párů na rukopisu, 0 na nule. Page Key: jazykový soudce kontrolou neprošel (zasazený klíč nenajde: 5,95 bitu na písmeno proti 3,06 otevřeného textu, 9 písmen správně ze 120).
 
-**Meze:** jen vzorky; dvouvětvové programy (~1,4·10¹¹) nevyčísleny; homofonní soudce nedoběhl.
+**Meze:** kontrola je zasazená konfigurace v běhu `plant` (kusy plného běhu kontrolu nenesou); jen čtení `u en mue clef`, jedna cesta po kole, klíč písmeno → jedna položka, jen řez 2/3; Parallel Line jen vzorek; dvouvětvové programy (~1,4·10¹¹) nevyčísleny; homofonní soudce nedoběhl.
 
-**Soubory:** `scripts/f66r_stateful_wheel.py`, `data/f66r_stateful_wheel_run.txt`, `tests/test_f66r_stateful_wheel.py`, `scripts/lamac_f66r.py` (plný běh po střípcích), FAKTA I129.
+**Soubory:** `scripts/f66r_stateful_wheel.py`, `data/f66r_stateful_wheel_run.txt`, `tests/test_f66r_stateful_wheel.py`, `scripts/lamac_f66r.py` (plný běh po střípcích), `scripts/f66r_rosetta_summary.py`, `data/f66r_rosetta_summary_run.txt` (součet plného běhu), FAKTA I129.
 
 ### Nápis latinkou na f66r kostrou kola se stavem (I130)
 
@@ -1426,7 +1426,7 @@ Otázka: složí některá konfigurace kostry kola (`scripts/kostra.py`: 384 za�
 
 **Výsledek: ne.** 0 z 2 950 272 konfigurací nápis nesloží z žádného čtení pro žádný cíl, 0 hledání nedokončených; u 64 524 konfigurací se část čtení nevejde (víc různých písmen než položek, které píšou). Kontrola: zasazený nápis nalezen 14 011×, minut 0×, v 1 004 větvích zasadit nešlo. Patro 0 kostry (tabulka švu, `seam_constraints.py`, 30 výpisů × 4 způsoby nastavení): celé slovo jako jednotka odříznuté ve všech 120 rodinách aspoň v 1 z 5 rozdělení (81 v 5 z 5), kontrola prošla 115 ze 120; písmeno 0 ze 120 při slepé kontrole.
 
-**Meze:** čtení latinky nejisté; homofony, dvě cesty po kole a jiné jednotky mimo test; nápis nemusí být přepis; kombinace pokrytá Rosettou (I129: `uen mue clef`, kruh 2, řez 2/3, bez švu) tu vynechaná, Rosetta zatím 364 ze 715 kusů, 0 zásahů.
+**Meze:** čtení latinky nejisté; homofony, dvě cesty po kole a jiné jednotky mimo test; nápis nemusí být přepis; kombinace pokrytá Rosettou (I129: `uen mue clef`, kruh 2, řez 2/3, bez švu) tu vynechaná, Rosetta 715 ze 715 kusů, 0 zásahů.
 
 **Soubory:** `scripts/kostra_inscription.py`, `scripts/kostra_inscription_report.py`, `data/kostra_inscription_run.txt`, `data/kostra_inscription_report_run.txt`, `scripts/seam_constraints.py`, `data/lamac_seamc_*_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I130.
 

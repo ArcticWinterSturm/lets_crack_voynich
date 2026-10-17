@@ -1,0 +1,37 @@
+Rosetta, Stateful Wheel on f66r (I129): full run, cut 2/3
+ring 2: shards finished 625 of 625, programs 205,926 (shards without the count: 1)
+ring 4: shards finished 90 of 90, programs 164,422 (shards without the count: 0)
+unfinished checkpoints: 0 
+controls carried by shards: 0, passed 0
+  (the control of this code is the planted run in f66r_stateful_wheel_run.txt)
+
+ring target     mode    kind                configs_tried  composing
+   2 ykeeschem  merged  manuscript          1,079,956,416          0
+   2 ykeeschem  merged  shuffled wheels     3,239,869,248          0
+   2 ykeeschem  words   manuscript          2,033,684,160          0
+   2 ykeeschem  words   shuffled wheels     6,101,052,480          0
+   2 ykeischem  merged  manuscript          1,079,956,416          0
+   2 ykeischem  merged  shuffled wheels     3,239,869,248          0
+   2 ykeischem  words   manuscript          2,033,684,160          0
+   2 ykeischem  words   shuffled wheels     6,101,052,480          0
+   2 random     merged  random targets      5,399,782,080          0
+   2 random     words   random targets     10,168,420,800          0
+   4 ykeeschem  merged  manuscript            860,913,592          0
+   4 ykeeschem  merged  shuffled wheels     2,582,740,776          0
+   4 ykeeschem  words   manuscript          1,621,200,920          0
+   4 ykeeschem  words   shuffled wheels     4,863,602,760          0
+   4 ykeischem  merged  manuscript            860,913,592          0
+   4 ykeischem  merged  shuffled wheels     2,582,740,776          0
+   4 ykeischem  words   manuscript          1,621,200,920          0
+   4 ykeischem  words   shuffled wheels     4,863,602,760          0
+   4 random     merged  random targets      4,304,567,960          0
+   4 random     words   random targets      8,106,004,600          0
+
+total merged  manuscript       configs_tried    3,881,740,016 composing      0
+total merged  shuffled wheels  configs_tried   11,645,220,048 composing      0
+total merged  random targets   configs_tried    9,704,350,040 composing      0
+total words   manuscript       configs_tried    7,309,770,160 composing      0
+total words   shuffled wheels  configs_tried   21,929,310,480 composing      0
+total words   random targets   configs_tried   18,274,425,400 composing      0
+
+hits listed: 0
