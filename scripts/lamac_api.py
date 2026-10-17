@@ -64,8 +64,11 @@ Control the control plane is the only way to operate the pool; ssh is for debugg
          slots <n>      at least 1; the runner caps it at the cores (minus one without --all-cores) and says
                         so. Lowered below the running jobs, the surplus is stopped one a round, lowest topic
                         first, without the hour's cooldown; raised, the next round fills.
-       `voynich/nice/<host>` and `voynich/slots/<host>` = {"value", "time"} (no TTL) keep the last `nice` and
-       `slots` across a restart or a deploy; the stored slots override --slots at the runner's start.
+         slots all      the cap becomes every core (as --all-cores) and the slots that many;
+         slots spare    the cap goes back to one core free (as without --all-cores) and the slots that many.
+       `voynich/nice/<host>`, `voynich/slots/<host>` and `voynich/cores/<host>` = {"value", "time"} (no TTL) keep
+       the last `nice`, `slots` and cap ("all" or "spare") across a restart or a deploy; at the runner's start
+       the stored cap overrides --all-cores either way and the stored slots override --slots.
 Code   `lamac_api.py deploy` packs scripts/*.py into a tar.gz with a manifest {"version", "seq", "sha256":
        {file: hash}} (`seq` the deploy's number from the counter `voynich/code/seq`, shown as v<seq>; the
        long version stays the bundle's key), stores them as `voynich/code/<version>` and `voynich/code/<version>/manifest` (TTL 30 days),
@@ -102,7 +105,7 @@ python scripts/lamac_api.py result-done <receipt>
 python scripts/lamac_api.py priority [topics ...] [--slow prefixes ...] [--skip prefixes ...]
 python scripts/lamac_api.py purge hruba_ 're:^sito_\\d+of600_ofr_c23-' [--topic skipped] [--yes]
                                        (deletes waiting jobs by name prefix or regex; without --yes a dry run)
-python scripts/lamac_api.py command t14 restart        (also: pause, resume, drain, stop <job>, deploy <version>, nice <n>, slots <n>)
+python scripts/lamac_api.py command t14 restart        (also: pause, resume, drain, stop <job>, deploy <version>, nice <n>, slots <n|all|spare>)
 python scripts/lamac_api.py command all pause
 python scripts/lamac_api.py commands                   (pending orders and the last answers)
 python scripts/lamac_api.py deploy [--only rpi5,vps]   (the code of this tree to every runner)
@@ -161,6 +164,7 @@ CHECKPOINT_TTL = 30 * 86400
 COMMAND_TTL = 86400
 COMMANDS = ("pause", "resume", "restart", "deploy", "stop", "drain", "nice", "slots")
 ARGUMENT_OF = {"stop": "job", "deploy": "version", "nice": "value", "slots": "value"}
+SLOT_CAPS = ("all", "spare")
 NICE_RANGE = (0, 19)
 MESSAGE_TIMEOUT = 48 * 3600
 SKIPPED_TOPIC = "skipped"
@@ -1091,12 +1095,12 @@ class Api:
         else:
             self.kv_delete(f"voynich/paused/{self.host}")
 
-    def runner_setting(self, name: str) -> int | None:
-        """The last `nice` or `slots` ordered to this machine's runner; kept without a TTL, read at its start."""
+    def runner_setting(self, name: str) -> int | str | None:
+        """The last `nice`, `slots` or `cores` ordered to this machine's runner; kept without a TTL, read at its start."""
         value = self.kv_get(f"voynich/{name}/{self.host}")
         return value.get("value") if isinstance(value, dict) else None
 
-    def set_runner_setting(self, name: str, value: int) -> None:
+    def set_runner_setting(self, name: str, value: int | str) -> None:
         self.kv_put(f"voynich/{name}/{self.host}", {"value": value, "time": time.strftime("%Y-%m-%dT%H:%M:%S")})
 
     def put_log(self, text: str) -> None:
@@ -1238,7 +1242,8 @@ class Api:
         """
         One pending order for the runner of `host`; a newer order replaces an older unanswered one. `stop`
         takes the job name (stored as "job"), `deploy` the version (stored as "version"), `nice` 0..19 and
-        `slots` at least 1 (stored as "value"; the runner caps slots at its cores), the others nothing.
+        `slots` at least 1 or `all`/`spare` (stored as "value"; the runner caps slots at its cores), the others
+        nothing.
         """
         if command not in COMMANDS:
             raise ValueError(f"unknown command {command!r}; one of {', '.join(COMMANDS)}")
@@ -1252,9 +1257,9 @@ class Api:
             if not NICE_RANGE[0] <= order["value"] <= NICE_RANGE[1]:
                 raise ValueError(f"nice {argument}: the niceness is {NICE_RANGE[0]}..{NICE_RANGE[1]}")
         if command == "slots":
-            order["value"] = int(argument)
-            if order["value"] < 1:
-                raise ValueError(f"slots {argument}: at least 1")
+            order["value"] = argument if argument in SLOT_CAPS else int(argument)
+            if order["value"] not in SLOT_CAPS and order["value"] < 1:
+                raise ValueError(f"slots {argument}: at least 1, or {' or '.join(SLOT_CAPS)}")
         self.kv_put(f"voynich/command/{host}", order, ttl=COMMAND_TTL)
         return order
 
@@ -1396,10 +1401,10 @@ def parse_args() -> argparse.Namespace:
     done.add_argument("receipt")
     retry = sub.add_parser("dlq-retry")
     retry.add_argument("receipt")
-    c = sub.add_parser("command", help="an order for one machine's runner (or `all`): pause, resume, restart, deploy <version>, stop <job>, drain, nice <0..19>, slots <n>")
+    c = sub.add_parser("command", help="an order for one machine's runner (or `all`): pause, resume, restart, deploy <version>, stop <job>, drain, nice <0..19>, slots <n|all|spare>")
     c.add_argument("host", help="a machine name, or `all` for every known host (HOSTS plus the store)")
     c.add_argument("order", choices=list(COMMANDS))
-    c.add_argument("argument", nargs="?", default=None, help="the job of `stop`, the version of `deploy`, the number of `nice` and `slots`")
+    c.add_argument("argument", nargs="?", default=None, help="the job of `stop`, the version of `deploy`, the number of `nice` and `slots` (or `all`/`spare` for `slots`)")
     sub.add_parser("commands", help="pending orders and the last answers of the runners")
     d = sub.add_parser("deploy", help="pack scripts/*.py into the store and order every runner to install it and re-execute")
     d.add_argument("--only", default=None, help="comma-separated machine names; default every known host (HOSTS plus the store)")

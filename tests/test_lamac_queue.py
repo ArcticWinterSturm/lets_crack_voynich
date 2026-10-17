@@ -1124,6 +1124,8 @@ def test_send_command_checks_the_argument():
     assert api.send_command("vps", "nice", "19")["value"] == 19
     assert lamac_api.describe_order(api.send_command("vps", "nice", "0")) == "nice 0"
     assert lamac_api.describe_order(api.send_command("vps", "slots", "2")) == "slots 2"
+    assert api.send_command("vps", "slots", "all")["value"] == "all"
+    assert lamac_api.describe_order(api.send_command("vps", "slots", "spare")) == "slots spare"
     for command, argument in (("nice", "20"), ("nice", "-1"), ("slots", "0"), ("slots", "two"), ("nice", None)):
         with pytest.raises(ValueError):
             api.send_command("vps", command, argument)
@@ -1414,6 +1416,36 @@ def test_nice_and_slots_outlive_the_runner(data_dir, monkeypatch):
     assert fresh.slots == 2 and calls == [(0, 12)]
 
 
+def test_slots_all_lifts_the_cap_outlives_the_runner_and_spare_puts_it_back(data_dir, monkeypatch):
+    monkeypatch.setattr(queue.os, "cpu_count", lambda: 4)
+    api = FakeApi()
+    r, _ = runner(api, slots=1)
+    api.send_command("here", "slots", 9)
+    r.obey()
+    assert r.slots == 3 and api.kv["voynich/command_ack/here"]["text"] == "slots 3 (asked 9: one core stays free)"
+    api.send_command("here", "slots", "all")
+    r.obey()
+    assert r.all_cores and r.slots == 4
+    assert api.kv["voynich/command_ack/here"]["text"] == "slots 4, every core (all_cores true)"
+    r.round()
+    assert api.kv["voynich/machine/here"]["all_cores"] is True
+    fresh, _ = runner(api, slots=1)
+    fresh.restore_settings()
+    assert fresh.all_cores and fresh.slots == 4
+    api.send_command("here", "slots", "spare")
+    fresh.obey()
+    assert not fresh.all_cores and fresh.slots == 3
+    assert api.kv["voynich/command_ack/here"]["text"] == "slots 3, one core stays free (all_cores false)"
+    again, _ = runner(api, slots=4)
+    again.all_cores = True
+    api.kv.pop("voynich/slots/here")
+    again.restore_settings()
+    assert not again.all_cores and again.slots == 3
+    api.send_command("here", "slots", "every")
+    again.obey()
+    assert api.kv["voynich/command_ack/here"]["text"] == "slots 'every' refused: at least 1, or all or spare"
+
+
 def test_main_restores_the_stored_settings(data_dir, monkeypatch):
     import argparse
     calls = record_setpriority(monkeypatch)
@@ -1442,8 +1474,8 @@ def test_main_restores_the_stored_settings(data_dir, monkeypatch):
     ("nice", 20, "nice 20 refused: the niceness is 0..19"),
     ("nice", -3, "nice -3 refused: the niceness is 0..19"),
     ("nice", "x", "nice 'x' refused: the niceness is 0..19"),
-    ("slots", 0, "slots 0 refused: at least 1"),
-    ("slots", None, "slots None refused: at least 1"),
+    ("slots", 0, "slots 0 refused: at least 1, or all or spare"),
+    ("slots", None, "slots None refused: at least 1, or all or spare"),
 ])
 def test_out_of_range_orders_are_refused(data_dir, monkeypatch, command, value, answer):
     calls = record_setpriority(monkeypatch)

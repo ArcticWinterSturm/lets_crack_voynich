@@ -56,8 +56,11 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
              slots <n>      the slots at once, capped as --slots is. Below the running jobs, the surplus is
                             stopped one a round, lowest topic first, without the hour's cooldown (as a pause);
                             raised, the next round fills.
-           `voynich/nice/<host>` and `voynich/slots/<host>` keep the last of both across a re-exec; at start
-           the stored slots override --slots and the stored niceness is applied to the adopted jobs.
+             slots all      the cap becomes every core (as --all-cores), the slots that many.
+             slots spare    the cap goes back to one core free (as without --all-cores), the slots that many.
+           `voynich/nice/<host>`, `voynich/slots/<host>` and `voynich/cores/<host>` ("all" or "spare") keep the
+           last of them across a re-exec; at start the stored cap overrides --all-cores either way, the stored
+           slots override --slots and the stored niceness is applied to the adopted jobs.
 Skip       a job whose name starts with a prefix of the priority's `skip` list is parked under the topic
            `skipped`, which no runner asks ("tohle neprocesuj"); `lamac_api.py priority --skip …` moves the
            parked messages that no longer match back.
@@ -119,6 +122,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
 from lamac_api import Api  # noqa: E402
 from lamac_api import TRY_TOPIC  # noqa: E402
+from lamac_api import SLOT_CAPS  # noqa: E402
 from lamac_api import topic_of  # noqa: E402
 from lamac_api import code_files  # noqa: E402
 from lamac_api import git_revision  # noqa: E402
@@ -209,7 +213,7 @@ def main() -> None:
 
 
 def slot_cap(all_cores: bool) -> int:
-    """The most slots this machine may run: every core with --all-cores, else one stays free (RemoteFox 14 Oct)."""
+    """The most slots this machine may run: every core with --all-cores or `slots all`, else one stays free (RemoteFox 14 Oct)."""
     cores = os.cpu_count() or 2
     return cores if all_cores else max(1, cores - 1)
 
@@ -323,10 +327,16 @@ class Runner:
         stop_orphans({r.proc.pid for r in self.running.values()}, "runner start", self.kill or os.kill, self.processes or breaker_processes)
 
     def restore_settings(self) -> None:
-        """The `slots` and `nice` last ordered to this machine, from the store: they outlive a re-exec."""
+        """The cap, `slots` and `nice` last ordered to this machine, from the store: they outlive a re-exec."""
+        cap = self.api.runner_setting("cores")
+        if cap in SLOT_CAPS:
+            self.all_cores = cap == "all"
+            log(f"cap {cap} ({slot_cap(self.all_cores)} slots at most), from the store (order `slots {cap}`), overrides --all-cores")
         slots = self.api.runner_setting("slots")
         if slots is not None:
             log(f"{self.set_slots(slots)}, from the store (order `slots`), overrides --slots")
+        elif cap in SLOT_CAPS:
+            self.set_slots(self.slots)
         nice = self.api.runner_setting("nice")
         if nice is not None:
             log(f"{self.apply_nice(nice)}, from the store (order `nice`)")
@@ -467,10 +477,15 @@ class Runner:
             return None
         if command == "slots":
             value = order.get("value")
-            if not isinstance(value, int) or value < 1:
-                self.api.ack_command(order, f"slots {value!r} refused: at least 1")
+            if value in SLOT_CAPS:
+                self.all_cores = value == "all"
+                self.api.set_runner_setting("cores", value)
+                text = f"{self.set_slots(slot_cap(self.all_cores))}, " + ("every core (all_cores true)" if self.all_cores else "one core stays free (all_cores false)")
+            elif not isinstance(value, int) or value < 1:
+                self.api.ack_command(order, f"slots {value!r} refused: at least 1, or {' or '.join(SLOT_CAPS)}")
                 return None
-            text = self.set_slots(value)
+            else:
+                text = self.set_slots(value)
             self.api.set_runner_setting("slots", self.slots)
             surplus = len(self.running) - self.slots
             text += f"; {surplus} of {len(self.running)} running jobs stop one a round, lowest topic first" if surplus > 0 else ""
