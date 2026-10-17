@@ -390,3 +390,61 @@ def test_charts_stretch_to_the_section_width(honeycomb):
     tags = [re.match(r"<svg [^>]*>", svg).group(0) for svg in (cores, queue, honeycomb)]
     assert all("viewBox=" in tag and not re.search(r"\swidth=", tag) for tag in tags)
     assert "svg.chart { display: block; width: 100%;" in lamac_dashboard.CSS
+
+
+def result(name: str, host: str, when: str) -> str:
+    return json.dumps({"receipt": f"{name}{host}{when}", "name": name, "line": "x", "host": host, "time": when, "status": "", "collected": when}) + "\n"
+
+
+NOON = time.mktime(time.strptime("2026-10-17T12:00:00", "%Y-%m-%dT%H:%M:%S"))
+
+
+def test_done_per_machine_counts_each_job_and_host_once(data):
+    (data / "data" / "results_log.jsonl").write_text(
+        result("a", "vps", "2026-10-17T10:00:00")
+        + result("a", "vps", "2026-10-17T11:00:00")
+        + result("b", "vps", "2026-10-15T10:00:00")
+        + result("a", "t14", "2026-10-16T13:00:00")
+        + result("c", "bherzet", "2026-10-14T10:00:00")
+        + json.dumps({"receipt": "n", "name": "d", "note": "stale result, acked without data"})
+        + "\n"
+    )
+    done = lamac_prehled.done_by_host(NOON)
+    assert done.total == {"vps": 2, "t14": 1, "bherzet": 1} and done.recent == {"vps": 1, "t14": 1} and done.jobs == 3
+
+
+def test_done_reads_only_the_appended_lines_and_a_rewritten_log_again(data):
+    log = data / "data" / "results_log.jsonl"
+    log.write_text(result("a", "vps", "2026-10-17T10:00:00") + result("b", "vps", "2026-10-17T10:00:00"))
+    assert lamac_prehled.done_by_host(NOON).total == {"vps": 2}
+
+    log.write_text(log.read_text().replace('"name": "b"', '"name": "x"'))
+    with log.open("a") as f:
+        f.write(result("c", "t14", "2026-10-17T11:30:00") + '{"receipt": "half')
+    assert lamac_prehled.done_by_host(NOON).total == {"vps": 2, "t14": 1}
+    with log.open("a") as f:
+        f.write('", "name": "d", "host": "t14", "time": "2026-10-17T11:40:00"}\n')
+    done = lamac_prehled.done_by_host(NOON)
+    assert done.total == {"vps": 2, "t14": 2} and done.jobs == 4
+
+    log.write_text(result("z", "rpi5", "2026-10-17T10:00:00"))
+    assert lamac_prehled.done_by_host(NOON).total == {"rpi5": 1}
+
+
+def test_machines_table_shows_done_per_machine_the_ones_out_of_the_pool_and_the_total(data, monkeypatch):
+    when = time.strftime("%Y-%m-%dT%H:%M:%S")
+    (data / "data" / "results_log.jsonl").write_text(
+        result("a", "vps", when) + result("a", "vps", when) + result("b", "vps", "2026-01-01T00:00:00") + result("a", "bherzet", when)
+    )
+    machines = section(render(fake_view(), Summaries(data / "summaries.json"), monkeypatch), "Machines")
+    assert "<th>done 24&nbsp;h</th><th>done in&nbsp;all</th>" in machines
+    assert re.search(r'<td>vps</td>.*?s ago</td><td class="num">1</td><td class="num">2</td></tr>', machines)
+    assert '<tr class="silent"><td>bherzet</td><td colspan="5">not in the pool</td><td class="num">1</td><td class="num">1</td></tr>' in machines
+    assert re.search(r'<td>t14</td><td colspan="5">silent[^<]*</td><td class="num">0</td><td class="num">0</td>', machines)
+    assert "2 distinct jobs done (1 finished on two machines too)" in machines
+    assert re.search(r'<tr class="total">.*<td class="num">2</td><td class="num">3</td></tr>', machines)
+
+
+def test_running_is_one_table_with_a_heading_row_per_machine(page):
+    running = section(page, "Running")
+    assert running.count("<table") == 1 and '<tr class="host"><th colspan="5">vps' in running

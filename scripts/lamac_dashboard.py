@@ -384,17 +384,20 @@ def header_html(view: StoreView | None, running: list[Row], generated: str, noti
 def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
     """
     One table row per machine: its running jobs by the records (the same rows as the honeycomb and the Running
-    list) with a mark where the machine's own beat says otherwise, its slots, memory and beat; the pool's total,
-    and the cores as a honeycomb.
+    list) with a mark where the machine's own beat says otherwise, its slots, memory and beat, the jobs it
+    finished in the last 24 hours and in all (lamac_prehled.done_by_host); a machine out of the pool that has
+    results greyed below; the pool's total, and the cores as a honeycomb.
     """
     now = time.time()
+    done = lamac_prehled.done_by_host(now)
     cells = []
     for host in hosts:
+        finished = done_cells(done, host)
         beat = view.machines.get(host)
         count = view.occupancy.on(host)
         if not beat:
             jobs = f" · {count} running by the records" if count else ""
-            cells.append(f'<tr class="silent"><td>{esc(host)}</td><td colspan="5">silent (no runner, or the machine is down){jobs}</td></tr>')
+            cells.append(f'<tr class="silent"><td>{esc(host)}</td><td colspan="5">silent (no runner, or the machine is down){jobs}</td>{finished}</tr>')
             continue
         paused = beat.get("state") == "paused"
         cores = f" of {beat['cores']} cores" if beat.get("cores") else ""
@@ -403,13 +406,24 @@ def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
             f'<tr><td>{esc(host)}</td><td><span class="state {"paused" if paused else "running"}">{"paused" if paused else "running"}</span></td>'
             f'<td class="num">{count}/{esc(beat["slots"])}{esc(cores)}{reported_mark(beat, count)}</td>'
             f'<td class="num">{beat["available_mb"] / 1024:.1f} GB</td><td class="num">{nice}</td>'
-            f'<td class="num">{max(0, now - beat["time"]):.0f} s ago</td></tr>'
+            f'<td class="num">{max(0, now - beat["time"]):.0f} s ago</td>{finished}</tr>'
         )
+    for host in sorted(set(done.total) - set(hosts)):
+        cells.append(f'<tr class="silent"><td>{esc(host)}</td><td colspan="5">not in the pool</td>{done_cells(done, host)}</tr>')
     busy, slots, alive = lamac_prehled.pool_cores(view.machines, view.occupancy)
-    cells.append(f'<tr class="total"><td>total</td><td></td><td class="num">{busy}/{slots}</td><td colspan="3">{alive} machines beating</td></tr>')
-    head = "<tr><th>machine</th><th>state</th><th>jobs/slots</th><th>free memory</th><th>nice</th><th>beat</th></tr>"
+    runs = sum(done.total.values())
+    jobs = f" · {done.jobs} distinct jobs done ({runs - done.jobs} finished on two machines too)" if runs > done.jobs else ""
+    cells.append(
+        f'<tr class="total"><td>total</td><td></td><td class="num">{busy}/{slots}</td><td colspan="3">{alive} machines beating{jobs}</td>'
+        f'<td class="num">{sum(done.recent.values())}</td><td class="num">{runs}</td></tr>'
+    )
+    head = "<tr><th>machine</th><th>state</th><th>jobs/slots</th><th>free memory</th><th>nice</th><th>beat</th><th>done 24&nbsp;h</th><th>done in&nbsp;all</th></tr>"
     svg = honeycomb_svg(hosts, view.machines, running)
     return f'<section><h2>Machines</h2><div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div>{svg}{honeycomb_legend()}</section>'
+
+
+def done_cells(done: lamac_prehled.DoneCounts, host: str) -> str:
+    return f'<td class="num">{done.recent[host]}</td><td class="num">{done.total[host]}</td>'
 
 
 def reported_mark(beat: dict, count: int) -> str:
@@ -421,11 +435,14 @@ def reported_mark(beat: dict, count: int) -> str:
 
 
 def running_html(running: list[Row]) -> str:
-    """Per machine the jobs it runs: name, phase, bar, time left."""
+    """
+    Per machine the jobs it runs: name, phase, bar, time left; one table with a heading row per machine, so the
+    columns line up across the machines.
+    """
     if not running:
         return '<section><h2>Running</h2><p class="line">nothing runs</p></section>'
 
-    out = ["<section><h2>Running</h2>"]
+    out = ['<section><h2>Running</h2><div class="scroll"><table class="jobs">']
     by_host: dict[str, list[Row]] = {}
     for r in running:
         by_host.setdefault(r.host, []).append(r)
@@ -433,10 +450,9 @@ def running_html(running: list[Row]) -> str:
         rows = by_host[host]
         families = Counter(family_title(family_of_name(r.name)) for r in rows)
         kinds = ", ".join(f"{title} {n}" for title, n in families.most_common())
-        out.append(f'<h3>{esc(host)} <span class="sub">{len(rows)}: {esc(kinds)}</span></h3><div class="scroll"><table class="jobs">')
+        out.append(f'<tr class="host"><th colspan="5">{esc(host)} <span class="sub">{len(rows)}: {esc(kinds)}</span></th></tr>')
         out += [job_row(r) for r in sorted(rows, key=lambda r: r.name)]
-        out.append("</table></div>")
-    out.append("</section>")
+    out.append("</table></div></section>")
     return "\n".join(out)
 
 
@@ -1044,6 +1060,7 @@ p { margin: 3px 0; }
 .differs { color: var(--warn); font-size: 85%; cursor: help; }
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; }
+table.jobs tr.host th { color: var(--ink); font-size: 1em; text-align: left; padding-top: 14px; }
 th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-weight: 600; color: var(--muted); font-size: .85em; }
 td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }

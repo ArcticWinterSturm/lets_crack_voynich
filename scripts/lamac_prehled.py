@@ -42,6 +42,7 @@ import shlex
 import random
 import shutil
 import argparse
+import datetime
 import tempfile
 import functools
 from pathlib import Path
@@ -875,6 +876,76 @@ def pool_cores(machines: dict[str, dict], occupancy: Occupancy) -> tuple[int, in
     """(jobs running by the records, slots of the machines beating, machines beating)."""
     beating = [b for b in machines.values() if b]
     return len(occupancy.jobs), sum(int(b.get("slots") or 0) for b in beating), len(beating)
+
+
+DONE_WINDOW = 24 * 3600
+DONE_CACHE_VERSION = 1
+
+
+@dataclass
+class DoneCounts:
+    """
+    The jobs each machine finished, from data/results_log.jsonl: a (job, host) pair counts once however often it
+    was collected; a job finished on two machines (taken over, or queued twice) counts on both, `jobs` once.
+    """
+
+    total: Counter
+    recent: Counter
+    jobs: int
+
+
+def done_by_host(now: float | None = None) -> DoneCounts:
+    """
+    Every (job, host) of data/results_log.jsonl with its latest finish time (the runner's `time`), recent when
+    within DONE_WINDOW of now. The log only grows: the pairs and the byte offset read so far are kept in
+    CHECKPOINT_CACHE/results_done.json and a run reads only what was appended; a log shorter than the offset or
+    with another first line is read again whole. The records without a host (notes of acks without data) are
+    not results.
+    """
+    now = time.time() if now is None else now
+    log = DATA / "results_log.jsonl"
+    cache = CHECKPOINT_CACHE / "results_done.json"
+    try:
+        kept = json.loads(cache.read_text())
+    except (OSError, ValueError):
+        kept = {}
+    if not isinstance(kept, dict) or kept.get("version") != DONE_CACHE_VERSION:
+        kept = {}
+    offset, head, finished = kept.get("offset", 0), kept.get("head", ""), kept.get("finished", {})
+
+    try:
+        with log.open("rb") as f:
+            first = f.readline(4096).decode(errors="replace")
+            size = f.seek(0, os.SEEK_END)
+            if size < offset or first != head:
+                offset, finished = 0, {}
+            f.seek(offset)
+            tail = f.read()
+    except FileNotFoundError:
+        first, tail, offset, finished = "", b"", 0, {}
+
+    end = tail.rfind(b"\n") + 1
+    for line in tail[:end].splitlines():
+        rec = json.loads(line) if line.strip() else {}
+        if not rec.get("host") or not rec.get("name"):
+            continue
+        key = f"{rec['host']}\t{rec['name']}"
+        moment = datetime.datetime.fromisoformat(rec["time"]).timestamp()
+        finished[key] = max(moment, finished.get(key, 0.0))
+    if end or not kept:
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        tmp = cache.with_suffix(".tmp")
+        tmp.write_text(json.dumps({"version": DONE_CACHE_VERSION, "offset": offset + end, "head": first, "finished": finished}))
+        tmp.replace(cache)
+
+    total, recent, names = Counter(), Counter(), set()
+    for key, moment in finished.items():
+        host, name = key.split("\t", 1)
+        total[host] += 1
+        names.add(name)
+        if now - moment <= DONE_WINDOW:
+            recent[host] += 1
+    return DoneCounts(total, recent, len(names))
 
 
 def reported_differs(beat: dict | None, count: int) -> bool:
