@@ -32,7 +32,8 @@ Merges    kostra's alphabet, pf and rs folds on both sides, q on the manuscript.
 Queue     `kostra_p2: --job NAME --ring R --cut C --family F --out O --emit E --group G --form X` (same shards as
           floor 1); rows: --write-jobs (data/kostra_p2_jobs.txt), the check row first (--check: the controls of the
           shard only). The e1 branch over the close configurations of floor 1 only: --write-e1-jobs
-          (data/kostra_p2e1_jobs.txt, jobs kostra_p2e1_..., rows --turns vword --empties yes --close-only).
+          (data/kostra_p2e1_jobs.txt, rows --turns vword --empties yes --close-only), each shard in parts of at most
+          PART_CONFIGS configurations (--part i/n, jobs kostra_p2e1_<shard>_<i>of<n>; floor 3 joins them with --floor2-parts).
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_unwind.py --check > kostra_unwind_run.txt
@@ -67,6 +68,7 @@ MANUSCRIPT_PAGES = 40
 DATA = Path(__file__).resolve().parent.parent / "data"
 JOBS = DATA / "kostra_p2_jobs.txt"
 JOBS_E1 = DATA / "kostra_p2e1_jobs.txt"
+PART_CONFIGS = 60
 
 
 def main() -> None:
@@ -91,6 +93,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--check", action="store_true", help="the controls of the shard only (the Pi check before the pool)")
     p.add_argument("--all", action="store_true", help="every configuration, not only what floor 1 left standing")
     p.add_argument("--close-only", action="store_true", help="of what floor 1 left standing only the close configurations (not the weak ones)")
+    p.add_argument("--part", default=None, help="i/n: the i-th of n parts of the shard's configurations (ordered by branch and seam, so a part carries few controls)")
     p.add_argument("--max-steps", type=int, default=0)
     p.add_argument("--pages", type=int, default=MANUSCRIPT_PAGES, help="about this many pages of the form, by stride (0 = all)")
     p.add_argument("--write-jobs", action="store_true")
@@ -130,6 +133,8 @@ def run(args: argparse.Namespace) -> None:
                             if standing is None or name in standing.get((key, str(k)), set()):
                                 todo.append((key, sk, name))
 
+    if args.part:
+        todo = part_of(todo, args.part)
     seams = sorted(
         {(sk.turn, sk.empty, sk.seam, sk.seam_mode, sk.seam_prob) for _, sk, _ in todo}
         if not args.check
@@ -206,6 +211,15 @@ def standing_of(data: dict, close_only: bool = False) -> dict[tuple[str, str], s
                 if v["close"] or (not close_only and not record["controls"]["seams"][seam]["passed"]):
                     out.setdefault((key, k), set()).add(name)
     return out
+
+
+def part_of(todo: list, part: str) -> list:
+    """The i-th of n contiguous parts ('i/n', 1-based) of the configurations ordered by branch key and seam."""
+    i, n = (int(x) for x in part.split("/"))
+    if not 1 <= i <= n:
+        raise ValueError(f"--part {part}: i must be 1..n")
+    ordered = sorted(todo, key=lambda t: (t[0], t[1].seam_name))
+    return ordered[(i - 1) * len(ordered) // n : i * len(ordered) // n]
 
 
 def pages_of(sk: kostra.Skeleton, n_pages: int) -> list[kostra.Page]:
@@ -349,8 +363,9 @@ def write_jobs() -> None:
 
 
 def write_e1_jobs() -> None:
-    """Rows of the vword e1 branch over the close configurations, for the shards whose floor 1 finished with at least one."""
-    rows, configs = [], 0
+    """Rows of the vword e1 branch over the close configurations, for the shards whose floor 1 finished with at least
+    one, in parts of at most PART_CONFIGS configurations (jobs kostra_p2e1_<shard>_<i>of<n>)."""
+    rows, configs, shards = [], 0, 0
     for row in p1.job_lines():
         if " --reach " not in row:
             continue
@@ -364,9 +379,13 @@ def write_e1_jobs() -> None:
         n = sum(len(v) for (key, _), v in standing_of(data, close_only=True).items() if key == "vword_e1")
         if n:
             configs += n
-            rows.append(row.replace(f"{p1.FAMILY}: --job {p1.FAMILY}_", f"{FAMILY}: --job {FAMILY}e1_") + " --turns vword --empties yes --close-only")
+            shards += 1
+            parts = math.ceil(n / PART_CONFIGS)
+            shard, rest = job.removeprefix(f"{p1.FAMILY}_"), row.split(job, 1)[1]
+            for i in range(1, parts + 1):
+                rows.append(f"{FAMILY}: --job {FAMILY}e1_{shard}_{i}of{parts}{rest} --turns vword --empties yes --close-only --part {i}/{parts}")
     JOBS_E1.write_text("# kostra_unwind.py (floor 2), branch vword e1 (keys may take items that write nothing): only the configurations floor 1 found close\n" + "\n".join(rows) + "\n")
-    print(f"{len(rows)} job rows, {configs} close configurations, into {JOBS_E1}")
+    print(f"{len(rows)} job rows ({shards} shards), {configs} close configurations, into {JOBS_E1}")
 
 
 if __name__ == "__main__":

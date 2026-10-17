@@ -38,7 +38,8 @@ Merges    kostra's alphabet, pf and rs on both sides, q on the manuscript; j -> 
 
 Queue     `kostra_p3: --job NAME --lang L --ring 2 --cut C --family F --out O --emit E [--reach R] [--read D]
           --group G --form X --after N [--turns T] [--empties E]`; rows: --write-jobs (data/kostra_p3_jobs.txt),
-          the check row first. --floor2 kostra_p2e1 reads the floor 2 checkpoint of the e1 rows (kostra_p2e1_...).
+          the check row first. --floor2 kostra_p2e1 --floor2-parts N reads the floor 2 checkpoints of the e1 rows
+          (kostra_p2e1_<shard>_<i>of<N>, N as in data/kostra_p2e1_jobs.txt), joined.
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_alphabet.py --check --turns vword --empties no --reach nearest > kostra_alphabet_run.txt
@@ -104,6 +105,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--check", action="store_true")
     p.add_argument("--all", action="store_true")
     p.add_argument("--after", type=int, choices=(1, 2), default=2, help="read what floor 1 or floor 2 left standing")
+    p.add_argument("--floor2-parts", type=int, default=0, help="floor 2 ran the shard in this many parts (--part i/n of kostra_unwind): join <prefix>_<shard>_<i>of<n>")
     p.add_argument("--floor2", default=p2.FAMILY, help="job prefix of the floor 2 checkpoint read with --after 2 (kostra_p2e1 for the e1 rows of floor 2)")
     p.add_argument("--max-steps", type=int, default=0)
     p.add_argument("--pages", type=int, default=0, help="about this many pages of the form, by stride (0 = all)")
@@ -411,15 +413,26 @@ def letters_right(unwinder: kostra.Unwinder, truth: list, indices: list[int], of
     return right / max(1, total)
 
 
-def floor2_standing(base: kostra.Skeleton, prefix: str = p2.FAMILY) -> dict[str, set[str]]:
-    """branch key -> the cells 'k|pf_rs_seam_q' floor 2 did not rule out (checkpoint of the job <prefix>_<device>_g<group>_<form>)."""
-    path = Path("checkpoints") / f"{prefix}_{base.device_name}_g{base.group}_{base.form}.json"
-    lamac.pull_checkpoint(path)
-    if not path.exists():
-        lamac.not_yet(f"floor 2 has no checkpoint {path}: queue floor 3 after floor 2")
-    data = json.loads(path.read_text())
-    if not data.get("finished"):
-        raise ValueError(f"floor 2 checkpoint {path} is not finished")
+def floor2_standing(base: kostra.Skeleton, prefix: str = p2.FAMILY, parts: int = 0) -> dict[str, set[str]]:
+    """branch key -> the cells 'k|pf_rs_seam_q' floor 2 did not rule out (checkpoint of the job
+    <prefix>_<device>_g<group>_<form>, or of every part <...>_<i>of<parts> joined)."""
+    shard = f"{prefix}_{base.device_name}_g{base.group}_{base.form}"
+    names = [f"{shard}_{i}of{parts}" for i in range(1, parts + 1)] if parts else [shard]
+    out: dict[str, set[str]] = {}
+    for name in names:
+        path = Path("checkpoints") / f"{name}.json"
+        lamac.pull_checkpoint(path)
+        if not path.exists():
+            lamac.not_yet(f"floor 2 has no checkpoint {path}: queue floor 3 after floor 2")
+        data = json.loads(path.read_text())
+        if not data.get("finished"):
+            raise ValueError(f"floor 2 checkpoint {path} is not finished")
+        for key, cells in standing_cells(data).items():
+            out.setdefault(key, set()).update(cells)
+    return out
+
+
+def standing_cells(data: dict) -> dict[str, set[str]]:
     out: dict[str, set[str]] = {}
     for key, record in data["branches"].items():
         for cell, r in record.get("configs", {}).items():
@@ -429,10 +442,10 @@ def floor2_standing(base: kostra.Skeleton, prefix: str = p2.FAMILY) -> dict[str,
     return out
 
 
-def standing_after(base: kostra.Skeleton, floor: int, floor2: str = p2.FAMILY) -> dict[str, set[str]]:
+def standing_after(base: kostra.Skeleton, floor: int, floor2: str = p2.FAMILY, floor2_parts: int = 0) -> dict[str, set[str]]:
     """What the given floor (1 or 2) left standing, as branch key -> cells 'k|pf_rs_seam_q'."""
     if floor == 2:
-        return floor2_standing(base, floor2)
+        return floor2_standing(base, floor2, floor2_parts)
     out: dict[str, set[str]] = {}
     for (key, k), names in p2.floor1_standing(base).items():
         out.setdefault(key, set()).update(f"{k}|{name}" for name in names)
@@ -465,7 +478,7 @@ def run(args: argparse.Namespace) -> None:
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     state = p1.load(args, started_at)
     base = kostra.from_args(args)
-    standing = None if args.all or args.check else standing_after(base, args.after, args.floor2)
+    standing = None if args.all or args.check else standing_after(base, args.after, args.floor2, args.floor2_parts)
     print(f"== floor 3, alphabet on the row: device {base.device_name}, group {base.group}, form {base.form}, language {args.lang}; {readings()} readings (alphabet x orientation x page offset), the TOP {TOP} of the prescore by Viterbi, chosen on the even pages", flush=True)
     branches = [replace(base, turn=t, empty=e == "yes") for t in args.turns for e in args.empties if p1.n_steps(replace(base, turn=t, empty=e == "yes"), 0)]
     todo = todo_of(args, base, branches, standing)

@@ -47,3 +47,12 @@ def test_close_only_drops_the_weak_configurations():
     }
     assert kostra_unwind.standing_of(data) == {("vword_e1", "3"): {"pf_rs_s1_strip", "pf_rs_s1_keep"}}
     assert kostra_unwind.standing_of(data, close_only=True) == {("vword_e1", "3"): {"pf_rs_s1_strip"}}
+
+
+def test_parts_cover_the_configurations_once_with_seams_together():
+    from types import SimpleNamespace
+
+    todo = [("vword_e1", SimpleNamespace(seam_name=f"s{j % 3}"), f"c{j}") for j in range(10)]
+    parts = [kostra_unwind.part_of(todo, f"{i}/3") for i in (1, 2, 3)]
+    assert sorted(name for part in parts for _, _, name in part) == sorted(name for _, _, name in todo)
+    assert [len({sk.seam_name for _, sk, _ in part}) for part in parts] == [1, 2, 2]
