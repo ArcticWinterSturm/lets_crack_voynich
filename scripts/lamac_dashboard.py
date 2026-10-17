@@ -383,13 +383,15 @@ def header_html(view: StoreView | None, running: list[Row], generated: str, noti
 
 def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
     """
-    One table row per machine: its running jobs by the records (the same rows as the honeycomb and the Running
+    The latest deploy under the heading, then one table row per machine: its code by the name (marked when it
+    is not the latest), its running jobs by the records (the same rows as the honeycomb and the Running
     list) with a mark where the machine's own beat says otherwise, its slots, memory and beat, the jobs it
     finished in the last 24 hours and in all (lamac_prehled.done_by_host); a machine out of the pool that has
     results greyed below; the pool's total, and the cores as a honeycomb.
     """
     now = time.time()
     done = lamac_prehled.done_by_host(now)
+    latest = lamac_prehled.latest_release(view.latest)
     cells = []
     for host in hosts:
         finished = done_cells(done, host)
@@ -403,7 +405,7 @@ def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
         cores = f" of {beat['cores']} cores" if beat.get("cores") else ""
         nice = esc(beat["nice"]) if beat.get("nice") is not None else "–"
         cells.append(
-            f'<tr><td>{esc(host)}</td><td><span class="state {"paused" if paused else "running"}">{"paused" if paused else "running"}</span></td>'
+            f'<tr><td>{esc(host)}{release_mark(beat, latest)}</td><td><span class="state {"paused" if paused else "running"}">{"paused" if paused else "running"}</span></td>'
             f'<td class="num">{count}/{esc(beat["slots"])}{esc(cores)}{reported_mark(beat, count)}</td>'
             f'<td class="num">{beat["available_mb"] / 1024:.1f} GB</td><td class="num">{nice}</td>'
             f'<td class="num">{max(0, now - beat["time"]):.0f} s ago</td>{finished}</tr>'
@@ -419,11 +421,23 @@ def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
     )
     head = "<tr><th>machine</th><th>state</th><th>jobs/slots</th><th>free memory</th><th>nice</th><th>beat</th><th>done 24&nbsp;h</th><th>done in&nbsp;all</th></tr>"
     svg = honeycomb_svg(hosts, view.machines, running)
-    return f'<section><h2>Machines</h2><div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div>{svg}{honeycomb_legend()}</section>'
+    newest = f'<p class="summary">latest <span title="{esc(view.latest["version"])}">{esc(latest)}</span></p>' if latest else ""
+    return f'<section><h2>Machines</h2>{newest}<div class="scroll"><table class="machines">{head}{"".join(cells)}</table></div>{svg}{honeycomb_legend()}</section>'
 
 
 def done_cells(done: lamac_prehled.DoneCounts, host: str) -> str:
     return f'<td class="num">{done.recent[host]}</td><td class="num">{done.total[host]}</td>'
+
+
+def release_mark(beat: dict, latest: str | None) -> str:
+    """` (v37)` by the machine's name, its long version in the tooltip; in the warning colour when it is not the latest."""
+    release = beat.get("release")
+    if not latest and not release and not beat.get("version"):
+        return ""
+    title = beat.get("version") or "the runner does not report its code (older than the version in the beat)"
+    behind = lamac_prehled.behind_latest(beat, latest)
+    title += f"; not the latest {latest}" if behind else ""
+    return f'&nbsp;<span class="release{" behind" if behind else ""}" title="{esc(title)}">({esc(release or "?")})</span>'
 
 
 def reported_mark(beat: dict, count: int) -> str:
@@ -1058,6 +1072,8 @@ p { margin: 3px 0; }
 .notice { background: var(--warn); color: #fff; padding: 6px 10px; border-radius: 6px; font-weight: 600; }
 .warn { color: var(--warn); }
 .differs { color: var(--warn); font-size: 85%; cursor: help; }
+.release { color: var(--muted); cursor: help; white-space: nowrap; }
+.release.behind { color: var(--warn); font-weight: 600; }
 .scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; }
 table.jobs tr.host th { color: var(--ink); font-size: 1em; text-align: left; padding-top: 14px; }

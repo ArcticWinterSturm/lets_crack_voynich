@@ -12,3 +12,4 @@ data/scans/*.pkl
 data/wheel_programs_tables.jsonl
 data/lamac_dashboard.html
 data/lamac_dashboard.html.queue_stamp
+scripts.deployed.json

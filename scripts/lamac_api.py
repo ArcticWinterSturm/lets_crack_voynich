@@ -29,9 +29,12 @@ Store  `voynich/inflight/<job>` = {"receipt", "host", "pid", "started"} while a 
        `voynich/heartbeat/<job>` = time, with a TTL, refreshed by the runner every round;
        `voynich/status/<job>` = {"host", "time", "text"}: the job's status file, TTL a day, so the overview
        reads it without a synced folder or ssh;
-       `voynich/machine/<host>` = {"time", "slots", "running", "available_mb", "all_cores", "state", "nice"},
-       TTL two minutes: which machines are alive right now, whether they are "running" or "paused" and the
-       runner's niceness in effect, so the overview shows an idle machine and misses a dead one;
+       `voynich/machine/<host>` = {"time", "slots", "running", "available_mb", "all_cores", "state", "nice",
+       "version", "release", …}, TTL two minutes: which machines are alive right now, whether they are
+       "running" or "paused", the runner's niceness in effect and the code it runs (`release` "v37" of the
+       bundle it last installed, "v37+dirty" when its tree no longer matches that bundle, `version` the
+       bundle's long version or the tree's git revision), so the overview shows an idle machine, misses a
+       dead one and marks one not on the latest bundle;
        `voynich/log/<host>` = the last 200 lines of that runner's log as text, TTL a day, refreshed at most
        once a minute (`lamac_api.py logs <host>`);
        `voynich/checkpoint/<job>` = the checkpoint gzipped, TTL 30 days, refreshed with every save: a machine
@@ -63,8 +66,9 @@ Control the control plane is the only way to operate the pool; ssh is for debugg
                         first, without the hour's cooldown; raised, the next round fills.
        `voynich/nice/<host>` and `voynich/slots/<host>` = {"value", "time"} (no TTL) keep the last `nice` and
        `slots` across a restart or a deploy; the stored slots override --slots at the runner's start.
-Code   `lamac_api.py deploy` packs scripts/*.py into a tar.gz with a manifest {"version", "sha256": {file:
-       hash}}, stores them as `voynich/code/<version>` and `voynich/code/<version>/manifest` (TTL 30 days),
+Code   `lamac_api.py deploy` packs scripts/*.py into a tar.gz with a manifest {"version", "seq", "sha256":
+       {file: hash}} (`seq` the deploy's number from the counter `voynich/code/seq`, shown as v<seq>; the
+       long version stays the bundle's key), stores them as `voynich/code/<version>` and `voynich/code/<version>/manifest` (TTL 30 days),
        sets `voynich/code/current` and sends `deploy <version>` to every host. The runner downloads both,
        checks every file of the tarball against the manifest, builds `scripts.new` (the current tree without
        its top-level .py files, plus the bundle's), checks it again, swaps it in (`scripts` -> `scripts.old`,
@@ -73,7 +77,9 @@ Code   `lamac_api.py deploy` packs scripts/*.py into a tar.gz with a manifest {"
        `deploy failed: <why>` and leaves the old tree as it was. A tree already equal to the manifest (the
        Pi, where the bundle comes from) is not touched. Running jobs go on as children on the code they
        started with, so a fix of a measurement needs `pause` -> `deploy` -> `resume`. An older version still
-       in the store is a rollback: `command all deploy <version>`.
+       in the store is a rollback: `command all deploy <version>`. Each deploy keeps the last KEEP_BUNDLES
+       bundles by `seq` (plus `current` and any version a live machine beats or a pending order names) and
+       removes the older ones; the TTL is the fallback.
 Metrics compute accounting in rfox_api's metrics (claim METRICS_ALL, `lamac_api_setup.py claims --add
        METRICS_ALL`): every METRIC_EVERY seconds each runner increments `voynich_core_10min` (tag `host`) and
        `voynich_core_10min_total` (no tag) by the jobs it runs at that moment, so one core busy for ten minutes
@@ -160,6 +166,7 @@ MESSAGE_TIMEOUT = 48 * 3600
 SKIPPED_TOPIC = "skipped"
 LATER_TOPIC = "later"
 CODE_TTL = 30 * 86400
+KEEP_BUNDLES = 3
 LOG_TTL = 86400
 DEPLOY_WAIT = 180
 SCRIPTS_DIR = Path(__file__).resolve().parent
@@ -385,18 +392,22 @@ def deploy(api: Api, hosts: list[str]) -> None:
     """
     The code of this tree into the store and the order `deploy <version>` to every host; then up to DEPLOY_WAIT
     seconds for the answers of the hosts that beat, one line per host as it answers. A host that does not
-    beat keeps the order for a day and installs it when its runner comes back.
+    beat keeps the order for a day and installs it when its runner comes back. Bundles older than the last
+    KEEP_BUNDLES go from the store (prune_bundles).
     """
     version = code_version(SCRIPTS_DIR)
-    tarball, manifest = build_bundle(SCRIPTS_DIR, version)
+    seq = api.next_seq()
+    tarball, manifest = build_bundle(SCRIPTS_DIR, version, seq)
     api.put_bundle(version, tarball, manifest)
-    print(f"{version}: {len(manifest['sha256'])} scripts, {len(tarball) // 1024} kB in the store", flush=True)
+    print(f"v{seq} {version}: {len(manifest['sha256'])} scripts, {len(tarball) // 1024} kB in the store", flush=True)
 
     alive = api.machines()
     orders = {host: api.send_command(host, "deploy", version) for host in hosts}
     waiting = {host for host in hosts if host in alive}
     for host in sorted(set(hosts) - waiting):
         print(f"{host:15} not beating: the order waits a day for its runner", flush=True)
+    dropped = prune_bundles(api)
+    print(f"old bundles removed from the store: {', '.join(dropped) or 'none'}", flush=True)
 
     deadline = time.time() + DEPLOY_WAIT
     while waiting and time.time() < deadline:
@@ -411,21 +422,62 @@ def deploy(api: Api, hosts: list[str]) -> None:
         print(f"{host:15} NO ANSWER within {DEPLOY_WAIT} s (the order stays pending, see `commands`)", flush=True)
 
 
+def prune_bundles(api: Api) -> list[str]:
+    """
+    Every bundle but the last KEEP_BUNDLES out of the store, key by key, never `current` nor one a live
+    machine beats or a pending order names. Only keys and manifests are read, no tarball.
+
+    Returns:
+        The versions removed.
+    """
+    prefix = "voynich/code/"
+    versions = {key[len(prefix):].split("/")[0] for key in api.kv_keys(prefix)} - {"current", "seq"}
+    seqs = {}
+    for version in versions:
+        manifest = api.kv_get(f"{prefix}{version}/manifest")
+        seqs[version] = manifest.get("seq") if isinstance(manifest, dict) else None
+    protected = {api.kv_get(f"{prefix}current")}
+    protected |= {beat.get("version") for beat in api.machines().values() if isinstance(beat, dict)}
+    protected |= {order.get("version") for order in api.commands().values() if isinstance(order, dict) and order.get("command") == "deploy"}
+
+    dropped = bundles_to_drop(seqs, protected)
+    for version in dropped:
+        api.kv_delete(f"{prefix}{version}")
+        api.kv_delete(f"{prefix}{version}/manifest")
+    return dropped
+
+
+def bundles_to_drop(seqs: dict[str, int | None], protected: set, keep: int = KEEP_BUNDLES) -> list[str]:
+    """
+    The versions beyond the newest `keep` that nothing protects. Newest by `seq`; a bundle
+    without one is older than every numbered bundle (the counter came later), and among those the UTC time
+    their name starts with orders them.
+    """
+    newest_first = sorted(seqs, key=lambda v: (seqs[v] is not None, seqs[v] or 0, v), reverse=True)
+    return [v for v in newest_first[keep:] if v not in protected]
+
+
 def code_version(scripts: Path) -> str:
     """UTC time plus the git short hash, `+dirty` when scripts/ differs from that commit; the time alone outside git."""
     stamp = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())
+    revision = git_revision(scripts)
+    return f"{stamp}-{revision}" if revision else stamp
+
+
+def git_revision(scripts: Path) -> str | None:
+    """The git short hash of HEAD, `+dirty` when scripts/ differs from that commit; None outside git."""
     try:
         commit = subprocess.run(["git", "-C", str(scripts), "rev-parse", "--short", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
         dirty = subprocess.run(["git", "-C", str(scripts), "status", "--porcelain", "--", "."], capture_output=True, text=True, check=True).stdout.strip()
     except (OSError, subprocess.CalledProcessError):
-        return stamp
-    return f"{stamp}-{commit}" + ("+dirty" if dirty else "")
+        return None
+    return commit + ("+dirty" if dirty else "")
 
 
-def build_bundle(scripts: Path, version: str) -> tuple[bytes, dict]:
+def build_bundle(scripts: Path, version: str, seq: int | None = None) -> tuple[bytes, dict]:
     """
-    A tar.gz of the top-level scripts/*.py (no sync-conflict copies) and its manifest {"version", "sha256":
-    {file: hash}}; every file is read once, so the hash is of the very bytes packed.
+    A tar.gz of the top-level scripts/*.py (no sync-conflict copies) and its manifest {"version", "seq",
+    "sha256": {file: hash}}; every file is read once, so the hash is of the very bytes packed.
     """
     buffer = io.BytesIO()
     hashes = {}
@@ -438,7 +490,7 @@ def build_bundle(scripts: Path, version: str) -> tuple[bytes, dict]:
             info.mtime = int(path.stat().st_mtime)
             info.mode = path.stat().st_mode & 0o777
             tar.addfile(info, io.BytesIO(data))
-    return buffer.getvalue(), {"version": version, "sha256": hashes}
+    return buffer.getvalue(), {"version": version, "seq": seq, "sha256": hashes}
 
 
 def code_files(scripts: Path) -> list[Path]:
@@ -1023,11 +1075,11 @@ class Api:
             released.append(body["line"])
         return released
 
-    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running", nice: int | None = None, metric_at: float | None = None, metric_cores: int | None = None, cores: int | None = None) -> None:
+    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running", nice: int | None = None, metric_at: float | None = None, metric_cores: int | None = None, cores: int | None = None, version: str | None = None, release: str | None = None) -> None:
         """Every runner, every round: the machine is alive, how many jobs it runs, how much memory it has,
-        whether it takes jobs ("running") or idles on an order ("paused"), its niceness, and when it last
-        reported core time and how many cores that was."""
-        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores, "cores": cores}, ttl=MACHINE_TTL)
+        whether it takes jobs ("running") or idles on an order ("paused"), its niceness, when it last
+        reported core time and how many cores that was, and the code it runs (its release "v37" and version)."""
+        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores, "cores": cores, "version": version, "release": release}, ttl=MACHINE_TTL)
 
     def is_paused(self) -> bool:
         """The order `pause` stands for this machine; kept without a TTL so it survives a restart and a deploy."""
@@ -1071,6 +1123,19 @@ class Api:
 
     def fetch_bundle(self, version: str) -> tuple[bytes | None, dict | None]:
         return self.kv_get_bytes(f"voynich/code/{version}"), self.kv_get(f"voynich/code/{version}/manifest")
+
+    def next_seq(self) -> int:
+        """The next deploy's number; read and write are not atomic, which is enough while one hand deploys."""
+        seq = int(self.kv_get("voynich/code/seq") or 0) + 1
+        self.kv_put("voynich/code/seq", seq)
+        return seq
+
+    def current_release(self) -> dict | None:
+        """{"version", "seq"} of the bundle the last `lamac_api.py deploy` stored (`seq` None for a bundle
+        older than the counter); None before the first deploy or once its manifest expired."""
+        version = self.kv_get("voynich/code/current")
+        manifest = self.kv_get(f"voynich/code/{version}/manifest") if version else None
+        return {"version": version, "seq": manifest.get("seq")} if isinstance(manifest, dict) else None
 
     def machines(self) -> dict[str, dict]:
         return self.kv_values_by_name("voynich/machine/")

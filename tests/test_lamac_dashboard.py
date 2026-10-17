@@ -448,3 +448,19 @@ def test_machines_table_shows_done_per_machine_the_ones_out_of_the_pool_and_the_
 def test_running_is_one_table_with_a_heading_row_per_machine(page):
     running = section(page, "Running")
     assert running.count("<table") == 1 and '<tr class="host"><th colspan="5">vps' in running
+
+
+def test_machines_name_their_code_mark_one_off_the_latest_and_say_the_latest(data, monkeypatch):
+    view = fake_view()
+    view.machines["vps"] |= {"version": "20261016T090000Z-0a1b2c3d", "release": "v36"}
+    view.machines["t14"] = {"running": 0, "slots": 3, "available_mb": 4096, "time": time.time(), "version": "20261017T131019Z-19d42905", "release": "v37"}
+    view.latest = {"version": "20261017T131019Z-19d42905", "seq": 37}
+    machines = section(render(view, Summaries(data / "summaries.json"), monkeypatch), "Machines")
+    assert machines.startswith('<h2>Machines</h2><p class="summary">latest <span title="20261017T131019Z-19d42905">v37</span></p>')
+    assert '<td>vps&nbsp;<span class="release behind" title="20261016T090000Z-0a1b2c3d; not the latest v37">(v36)</span></td>' in machines
+    assert '<td>t14&nbsp;<span class="release" title="20261017T131019Z-19d42905">(v37)</span></td>' in machines
+
+
+def test_no_code_marks_without_a_deploy_or_versions(page):
+    machines = section(page, "Machines")
+    assert "latest" not in machines and "release" not in machines

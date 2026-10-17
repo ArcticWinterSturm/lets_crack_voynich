@@ -244,6 +244,7 @@ def store() -> StoreView | None:
             heartbeats=heartbeats,
             waiting=waiting_by_topic(api, counts),
             in_flight=api.inflight_messages() if counts["bezi"] else [],
+            latest=api.current_release(),
         )
     except (OSError, ValueError):
         return None
@@ -837,12 +838,15 @@ HOST_WIDTH = 14
 
 
 def machine_lines() -> list[str]:
-    """One line per machine from the store: alive with its slots and memory, or silent (no runner, or dead)."""
+    """The latest bundle, then one line per machine from the store: alive with its code, slots and memory, or
+    silent (no runner, or dead)."""
     view = store()
     if view is None:
         return []
     hosts = sorted(set(KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []) | set(view.occupancy.by_host), key=host_order)
-    lines = [machine_line(host, view.machines.get(host), time.time(), view.occupancy.on(host)) for host in hosts]
+    latest = latest_release(view.latest)
+    lines = [f"   {'kód':<{HOST_WIDTH}} nejnovější {latest} ({view.latest['version']})"] if latest else []
+    lines += [machine_line(host, view.machines.get(host), time.time(), view.occupancy.on(host), latest) for host in hosts]
     busy, slots, alive = pool_cores(view.machines, view.occupancy)
     return lines + [f"   {'celkem':<{HOST_WIDTH}} počítá {busy} jader z {slots} na {alive} strojích"]
 
@@ -953,10 +957,22 @@ def reported_differs(beat: dict | None, count: int) -> bool:
     return bool(beat) and int(beat.get("running") or 0) != count
 
 
-def machine_line(host: str, beat: dict | None, now: float, count: int | None = None) -> str:
+def latest_release(latest: dict | None) -> str | None:
+    """"v37" of the latest deploy (StoreView.latest), None without one or for a bundle older than the counter."""
+    return f"v{latest['seq']}" if latest and latest.get("seq") else None
+
+
+def behind_latest(beat: dict, latest: str | None) -> bool:
+    """The machine runs other code than the latest deploy: an older release, a dirty tree, or a runner that
+    does not say (older than the release in the beat)."""
+    return latest is not None and beat.get("release") != latest
+
+
+def machine_line(host: str, beat: dict | None, now: float, count: int | None = None, latest: str | None = None) -> str:
     """
-    One machine from its beat record: its running jobs (the records' count when given, the beat's own as a
-    check) and slots and cores (or paused), free memory, age of the beat, niceness.
+    One machine from its beat record: its code (`t14 (v37)`, marked when it is not the latest), its running
+    jobs (the records' count when given, the beat's own as a check) and slots and cores (or paused), free
+    memory, age of the beat, niceness.
     """
     if not beat:
         return f"   {host:<{HOST_WIDTH}} nehlásí se (runner neběží, nebo stroj spadl)" + (f" · podle záznamů běží {count}" if count else "")
@@ -964,7 +980,9 @@ def machine_line(host: str, beat: dict | None, now: float, count: int | None = N
     running = beat["running"] if count is None else count
     check = f" (stroj hlásí {beat['running']})" if count is not None and reported_differs(beat, count) else ""
     load = "pozastaven" if beat.get("state") == "paused" else f"běží {running}/{beat['slots']}{check}" + (f" · jader {beat['cores']}" if beat.get("cores") else "")
-    return f"   {host:<{HOST_WIDTH}} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (f" · nice {beat['nice']}" if beat.get("nice") is not None else "")
+    label = f"{host} ({beat.get('release') or '?'})" if latest or beat.get("release") or beat.get("version") else host
+    behind = f" · ≠ nejnovější {latest}" if behind_latest(beat, latest) else ""
+    return f"   {label:<{HOST_WIDTH}} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (f" · nice {beat['nice']}" if beat.get("nice") is not None else "") + behind
 
 
 def remote_inflight() -> dict[str, dict]:
@@ -1519,6 +1537,7 @@ class StoreView:
     heartbeats: dict[str, float]
     waiting: list[dict]
     in_flight: list[dict]
+    latest: dict | None = None
 
     @functools.cached_property
     def occupancy(self) -> Occupancy:

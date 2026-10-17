@@ -43,7 +43,11 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
              deploy <ver>   installs the bundle <ver> from the store (install_bundle: sha256 of every file
                             against the manifest before, during and after the swap of scripts/), then the
                             restart path. Running jobs go on as children on the code they started with: a fix
-                            of a measurement needs pause -> deploy -> resume.
+                            of a measurement needs pause -> deploy -> resume. The installed manifest is kept
+                            beside the tree (`<scripts>.deployed.json`); at start (a re-exec is one) the
+                            runner reads its release v<seq> and beats it with the machine, `+dirty` when the
+                            tree no longer matches it (the Pi runs from its synced git tree) and then the git
+                            revision as the version; the overview marks a machine not on the latest bundle.
              stop <job>     SIGTERM to one job here; its message returns, not taken here for an hour.
              drain          as `systemctl stop`, the runner ends (maintenance).
              nice <n>       niceness 0..19 for the runner (os.setpriority) and every running job; new jobs
@@ -117,6 +121,7 @@ from lamac_api import Api  # noqa: E402
 from lamac_api import TRY_TOPIC  # noqa: E402
 from lamac_api import topic_of  # noqa: E402
 from lamac_api import code_files  # noqa: E402
+from lamac_api import git_revision  # noqa: E402
 from lamac_api import TRY_PREFIX  # noqa: E402
 from lamac_api import TRY_ANY_HOST  # noqa: E402
 from lamac_api import NICE_RANGE  # noqa: E402
@@ -177,7 +182,8 @@ def main() -> None:
         args.slots = free
     runner = Runner(Api.from_config(), args.slots, args.python, table_topics(), mem_floor_mb=args.mem_floor, all_cores=args.all_cores)
     runner.paused = runner.api.is_paused()
-    log(f"queue {runner.api.url}, machine {runner.api.host}, slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {available_mb()} MB, floor {args.mem_floor} MB" + (", PAUSED (resume with `lamac_api.py command <host> resume`)" if runner.paused else ""))
+    runner.version, runner.release = running_version(CODE_DIR)
+    log(f"queue {runner.api.url}, machine {runner.api.host}, code {runner.release or '?'} ({runner.version}), slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {available_mb()} MB, floor {args.mem_floor} MB" + (", PAUSED (resume with `lamac_api.py command <host> resume`)" if runner.paused else ""))
     draining = []
     signal.signal(signal.SIGUSR1, lambda signum, frame: draining.append(signum))
     signal.signal(signal.SIGTERM, lambda signum, frame: draining.append(signum))
@@ -297,6 +303,8 @@ class Runner:
     metric_failed_at: float = 0.0
     metric_at: float | None = None
     metric_cores: int | None = None
+    version: str | None = None
+    release: str | None = None
 
     def adopt_running(self) -> None:
         """Every job the store says this machine holds: alive, it is watched on; ended meanwhile (a child that
@@ -483,7 +491,7 @@ class Runner:
         for line in self.api.take_due():
             log(f"deferred job due, back into its topic: {line}")
         self.report_cores()
-        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0), self.metric_at, self.metric_cores, cores=os.cpu_count())
+        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0), self.metric_at, self.metric_cores, cores=os.cpu_count(), version=self.version, release=self.release)
         if not self.beating:
             self.heartbeats()
         if time.time() - self.swept_at >= self.reap_every:
@@ -906,6 +914,7 @@ def install_bundle(api: Api, version: str | None, scripts: Path) -> str:
     files = unpack_bundle(tarball)
     check_hashes({name: hashlib.sha256(data).hexdigest() for name, (data, _) in files.items()}, wanted, "the tarball")
     if installed_hashes(scripts) == wanted:
+        record_deployed(scripts, manifest)
         return f"deployed {version}: all {len(wanted)} scripts were already in place"
 
     new = scripts.with_name(scripts.name + ".new")
@@ -935,7 +944,43 @@ def install_bundle(api: Api, version: str | None, scripts: Path) -> str:
         shutil.rmtree(new)
         raise
     shutil.rmtree(old)
+    record_deployed(scripts, manifest)
     return f"deployed {version}: {len(wanted)} scripts verified, tree swapped"
+
+
+def deployed_record(scripts: Path) -> Path:
+    """Beside the tree, not in it: a deploy swaps the tree, and in the Pi's git tree a file in scripts/ would
+    make every `lamac_api.py deploy` version `+dirty`."""
+    return scripts.with_name(scripts.name + ".deployed.json")
+
+
+def record_deployed(scripts: Path, manifest: dict) -> None:
+    path = deployed_record(scripts)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps({key: manifest.get(key) for key in ("version", "seq", "sha256")}))
+    tmp.replace(path)
+
+
+def running_version(scripts: Path) -> tuple[str, str | None]:
+    """
+    The code in `scripts`, read once at the runner's start (a re-exec is a start).
+
+    Returns:
+        (version, release): the last installed bundle's version and "v<seq>" while every file still matches
+        its manifest; otherwise the tree's git revision (or "unknown") and "v<seq>+dirty" (a working copy
+        edited or pulled after its deploy). The release is None without a recorded deploy or for a bundle
+        older than the counter.
+    """
+    try:
+        record = json.loads(deployed_record(scripts).read_text())
+    except (OSError, ValueError):
+        record = None
+    if not isinstance(record, dict) or not record.get("version"):
+        return git_revision(scripts) or "unknown", None
+    seq = f"v{record['seq']}" if record.get("seq") else None
+    if record.get("sha256") == installed_hashes(scripts):
+        return record["version"], seq
+    return git_revision(scripts) or "unknown", seq and f"{seq}+dirty"
 
 
 def unpack_bundle(tarball: bytes) -> dict[str, tuple[bytes, int]]:

@@ -87,8 +87,8 @@ class FakeApi:
     def beat(self, job):
         self.kv[f"voynich/heartbeat/{job}"] = time.time()
 
-    def machine_beat(self, slots, running, available_mb, all_cores, state="running", nice=None, metric_at=None, metric_cores=None, cores=None):
-        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores}
+    def machine_beat(self, slots, running, available_mb, all_cores, state="running", nice=None, metric_at=None, metric_cores=None, cores=None, version=None, release=None):
+        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores, "version": version, "release": release}
 
     def runner_setting(self, name):
         value = self.kv.get(f"voynich/{name}/{self.host}")
@@ -970,7 +970,7 @@ def test_deploy_installs_the_bundle_and_keeps_the_rest_of_the_tree(tmp_path):
     text = queue.install_bundle(api, "v1", scripts)
     assert text == "deployed v1: 2 scripts verified, tree swapped"
     assert tree_snapshot(scripts) == {"INDEX.md": b"doc", "glyphs/hmm.py": b"g", "lamac.py": b"new lamac", "lamac_queue.py": b"new runner"}
-    assert sorted(p.name for p in scripts.parent.iterdir()) == ["scripts"]
+    assert sorted(p.name for p in scripts.parent.iterdir()) == ["scripts", "scripts.deployed.json"]
 
 
 def test_deploy_leaves_a_tree_already_in_place_alone(tmp_path):
@@ -978,6 +978,41 @@ def test_deploy_leaves_a_tree_already_in_place_alone(tmp_path):
     scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "same", "__pycache__/x.pyc": "c"})
     assert queue.install_bundle(api, "v1", scripts) == "deployed v1: all 1 scripts were already in place"
     assert (scripts / "__pycache__" / "x.pyc").exists()
+
+
+def test_the_runner_knows_the_release_it_installed_and_a_tree_edited_after_it(tmp_path, monkeypatch):
+    source = make_tree(tmp_path / "source", {"lamac.py": "new lamac"})
+    tarball, manifest = lamac_api.build_bundle(source, "20261017T131019Z-19d42905", 37)
+    api = FakeApi()
+    api.kv["voynich/code/20261017T131019Z-19d42905"] = tarball
+    api.kv["voynich/code/20261017T131019Z-19d42905/manifest"] = manifest
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "old lamac"})
+    monkeypatch.setattr(queue, "git_revision", lambda path: "5d3e01a+dirty")
+    assert queue.running_version(scripts) == ("5d3e01a+dirty", None)
+    queue.install_bundle(api, "20261017T131019Z-19d42905", scripts)
+    assert queue.running_version(scripts) == ("20261017T131019Z-19d42905", "v37")
+    (scripts / "lamac.py").write_text("edited in the synced tree")
+    assert queue.running_version(scripts) == ("5d3e01a+dirty", "v37+dirty")
+    monkeypatch.setattr(queue, "git_revision", lambda path: None)
+    assert queue.running_version(scripts) == ("unknown", "v37+dirty")
+
+
+def test_a_tree_already_in_place_records_the_release_too(tmp_path):
+    source = make_tree(tmp_path / "source", {"lamac.py": "same"})
+    tarball, manifest = lamac_api.build_bundle(source, "v-long", 4)
+    api = FakeApi(kv={"voynich/code/v-long": tarball, "voynich/code/v-long/manifest": manifest})
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "same"})
+    queue.install_bundle(api, "v-long", scripts)
+    assert queue.running_version(scripts) == ("v-long", "v4")
+
+
+def test_the_machine_beat_carries_the_code_it_runs(data_dir):
+    api = FakeApi()
+    r, procs = runner(api)
+    r.version, r.release = "20261017T131019Z-19d42905", "v37"
+    r.round()
+    beat = api.kv["voynich/machine/here"]
+    assert beat["version"] == "20261017T131019Z-19d42905" and beat["release"] == "v37"
 
 
 def test_a_corrupted_bundle_leaves_the_old_tree_intact(tmp_path):
@@ -1253,9 +1288,11 @@ def test_tagged_sieve_has_its_own_name_and_stays_in_the_sieve_topic():
     assert queue.topic_of_name("sito_599of600_ofr_c23-12_v2_m3", ()) == "sito"
 
 
-def test_a_stale_local_checkpoint_of_a_job_the_store_forgot_is_removed_and_the_job_runs(data_dir):
+def test_a_stale_local_checkpoint_of_a_job_the_store_forgot_is_removed_and_the_job_runs(data_dir, monkeypatch):
     """The job was put aside (forgotten in the store) and queued again under the same name; another machine still
     holds the old finished copy on disk. It must not be acked as done from that copy."""
+    # The first runner's PIDs are fake; a real process with PID 1000 (a fresh boot) made the second runner see the job held here.
+    monkeypatch.setattr(queue.lamac, "pid_alive", lambda pid: False)
     api = FakeApi()
     api.add("jadro: --unit letter --lang ofr")
     stale = data_dir / "checkpoints" / "jadro_letter_ofr.json"

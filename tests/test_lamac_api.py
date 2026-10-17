@@ -117,3 +117,59 @@ def test_a_topic_given_by_hand_takes_any_message_in_it():
     lamac_api.show_purge(api, ["hruba_"], ["test"], delete=True)
 
     assert [line for _, line, _ in api.lines() if line.startswith("hruba")] == [HRUBA]
+
+
+class FakeKv:
+    """The store's keys in memory, for the deploy's counter and its pruning; tarballs are never read."""
+
+    def __init__(self, kv: dict, machines: dict | None = None, commands: dict | None = None):
+        self.kv, self._machines, self._commands = kv, machines or {}, commands or {}
+        self.read, self.deleted = [], []
+
+    def kv_get(self, key):
+        self.read.append(key)
+        return self.kv.get(key)
+
+    def kv_put(self, key, value, ttl=None):
+        self.kv[key] = value
+
+    def kv_keys(self, prefix):
+        return [key for key in self.kv if key.startswith(prefix)]
+
+    def kv_delete(self, key):
+        self.deleted.append(key)
+        self.kv.pop(key, None)
+
+    def machines(self):
+        return self._machines
+
+    def commands(self):
+        return self._commands
+
+
+def test_every_deploy_takes_the_next_number():
+    api = FakeKv({})
+    assert [lamac_api.Api.next_seq(api) for _ in range(3)] == [1, 2, 3]
+    assert api.kv["voynich/code/seq"] == 3
+
+
+def test_bundles_to_drop_keeps_the_newest_by_number_and_the_protected():
+    seqs = {"20261017T100000Z-a": 1, "20261017T110000Z-b": 2, "20261017T120000Z-c": 3, "20261017T130000Z-d": 4, "20261015T000000Z-old": None, "20261016T000000Z-older": None}
+    assert lamac_api.bundles_to_drop(seqs, set()) == ["20261017T100000Z-a", "20261016T000000Z-older", "20261015T000000Z-old"]
+    assert lamac_api.bundles_to_drop(seqs, {"20261017T100000Z-a", "20261015T000000Z-old"}) == ["20261016T000000Z-older"]
+    assert lamac_api.bundles_to_drop({"x": None, "y": None}, set()) == []
+
+
+def test_prune_deletes_old_bundles_key_by_key_and_spares_what_machines_still_name():
+    kv = {"voynich/code/current": "v5", "voynich/code/seq": 5}
+    for n in range(1, 6):
+        kv[f"voynich/code/v{n}"] = b"tarball"
+        kv[f"voynich/code/v{n}/manifest"] = {"version": f"v{n}", "seq": n}
+    api = FakeKv(kv, machines={"t14": {"version": "v1"}}, commands={"vps": {"command": "deploy", "version": "v2"}, "rpi5": {"command": "pause"}})
+    assert lamac_api.prune_bundles(api) == []
+    assert sorted(api.kv) == sorted(kv)
+    api = FakeKv(kv, machines={"t14": {"version": "v1"}})
+    assert lamac_api.prune_bundles(api) == ["v2"]
+    assert api.deleted == ["voynich/code/v2", "voynich/code/v2/manifest"]
+    assert "voynich/code/current" in api.kv and "voynich/code/seq" in api.kv
+    assert not any(key.endswith(("v1", "v2", "v3", "v4", "v5")) for key in api.read)
