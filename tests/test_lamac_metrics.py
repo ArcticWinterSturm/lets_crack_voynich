@@ -28,6 +28,12 @@ class FakeMetricsApi:
     def kv_values(self, prefix):
         return {}
 
+    def checkpoint_jobs(self):
+        return []
+
+    def priority(self):
+        return {"topics": ["cpu"], "pomalu": [], "skip": []}
+
     def matching(self, name, tags):
         return sorted((p for p in self.points.get(name, []) if all((p["tags"] or {}).get(k) == v for k, v in (tags or {}).items())), key=lambda p: p["timestamp"])
 

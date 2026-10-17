@@ -1,10 +1,12 @@
 """
 The breakers' operations page, one static HTML file that reloads itself every 30 s: the machines (slots, memory,
-beat, pause) with their cores as a honeycomb, what runs where, the queue by topic and by family, the in-flight
-messages, the DLQ and the results waiting to be collected, the core time and the queue over 24 hours. Under it one
-compact block per ACTIVE family (a family with jobs waiting or in flight): done / running / waiting, an estimate
-of its end and its numbers so far. Finished families are one line of links to their write-ups (FAMILIES); their
-checkpoints are never read.
+beat, pause) with their cores as a honeycomb, the core time and the queue over 24 hours, what runs where. Then
+the families: a family is a program and its phase and variant taken from the job name (family_of_name:
+`kostra p2`, `kostra p2 e1`, `f66r`), one table row each for those running or waiting, in the order the
+runners get to them (the topics in `voynich/priorita` order, then queue order): what runs on which machine,
+what waits under which topic, done / all, the last done, DLQ, the write-up in docs/rodiny. Done is counted
+from checkpoint names alone (the store's list and data/checkpoints); the numbers so far are read from the
+checkpoints only for an active family of a program that carries them (PROGRAMS). Finished families fold below.
 
 Cost: a checkpoint of an active family is summarised once per (path, mtime, size) into SUMMARY_CACHE (summarize);
 a store copy is downloaded into lamac_prehled's CHECKPOINT_CACHE only when lamac_prehled.cache_is_due says so,
@@ -23,12 +25,15 @@ systemd user timer (voynich-lamac-dashboard.timer) runs it every 30 s.
 
 from __future__ import annotations
 
+import os
+import re
 import gzip
 import html
 import json
 import math
 import time
 import argparse
+import functools
 import datetime
 import itertools
 import lamac_metrics
@@ -36,6 +41,7 @@ import lamac_prehled
 from pathlib import Path
 from lamac_prehled import Row
 from collections import Counter
+from dataclasses import field
 from dataclasses import dataclass
 from lamac_prehled import StoreView
 from collections.abc import Callable
@@ -63,26 +69,53 @@ HEX_CLUSTER_GAP = 22.0
 HEX_LABEL_CHAR = 6.2
 
 
+FAMILY_DOCS = Path(__file__).resolve().parent.parent / "docs" / "rodiny"
+PHASE = re.compile(r"(p\d+[a-z]*?)([a-z]\d+)?")
+VARIANT = re.compile(r"e\d+")
+JOB_OPTION = re.compile(r"--job (\S+)")
+SHARDS = re.compile(r"\d+of(\d+)")
+
+
 @dataclass(frozen=True)
-class Family:
-    """A breaker family: its job names start with `prefix`, its queue lines with `line`; its write-up is docs/rodiny/<writeup>.md."""
+class Program:
+    """What the page knows of a breaker program: its title, its write-up docs/rodiny/<writeup>.md, whether its checkpoints carry numbers worth summarising."""
 
-    prefix: str
-    line: str
     title: str
-    writeup: str
+    writeup: str = ""
+    numbers: bool = False
 
 
-FAMILIES = (
-    Family("f66r_", "f66r_stateful:", "Rosetta: stateful wheel on f66r", "stateful_wheel"),
-    Family("sitostav_", "sito_stateful:", "sieve with state, fingerprints", "sito_stavove"),
-    Family("sito_", "sito:", "sieve of wheel programs", "sito"),
-    Family("solver_", "solver:", "reverse solver", "solver"),
-    Family("hruba_", "hruba:", "brute force over wheel programs", "hruba_sila"),
-    Family("teorie_", "teorie:", "theories of the wheel", "teorie"),
-    Family("jadro_", "jadro:", "word core as a letter or syllable", "jadro"),
-)
-OTHER = Family("", "", "other breakers", "README")
+PROGRAMS = {
+    "kostra": Program("kostra", "kostra"),
+    "f66r": Program("Rosetta (f66r stateful)", "stateful_wheel", numbers=True),
+    "sitostav": Program("sieve with state (fingerprints)", "sito_stavove", numbers=True),
+    "sito": Program("sieve", "sito", numbers=True),
+    "solver": Program("reverse solver", "solver", numbers=True),
+    "hruba": Program("brute force", "hruba_sila", numbers=True),
+    "teorie": Program("theories of the wheel", "teorie", numbers=True),
+    "jadro": Program("word core", "jadro", numbers=True),
+    "try": Program("try (one-off scripts)"),
+}
+LINE_PROGRAMS = {"f66r_stateful": "f66r", "sito_stateful": "sitostav", "seam_constraints": "seamc", "try": "try"}
+
+
+@dataclass
+class FamilyRow:
+    """One family of jobs on the page: what runs where, what waits under which topic, what is done."""
+
+    key: str
+    running: Counter = field(default_factory=Counter)
+    waiting: Counter = field(default_factory=Counter)
+    first: int | None = None
+    beyond: int = 0
+    done: set[str] = field(default_factory=set)
+    names: set[str] = field(default_factory=set)
+    dlq: int = 0
+    last: float | None = None
+
+    @property
+    def active(self) -> bool:
+        return bool(self.running or self.waiting)
 
 
 def main() -> None:
@@ -121,16 +154,15 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "") 
 
     hosts = pool_hosts(view)
     running = running_rows(view)
-    active = active_families(view)
+    store_jobs = view.api.checkpoint_jobs()
+    families, order, notes = family_rows(view, store_jobs)
     body = [
         header_html(view, running, generated, notice),
         machines_html(view, hosts, running),
         core_time_html(view, hosts),
         queue_chart_html(view),
+        families_html(view, families, order, notes, running, store_jobs, summaries),
         running_html(running),
-        queue_html(view),
-        families_html(view, active, running, summaries),
-        finished_families_html(active),
     ]
     return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, body="\n".join(part for part in body if part))
 
@@ -157,30 +189,171 @@ def running_rows(view: StoreView) -> list[Row]:
     return rows
 
 
-def active_families(view: StoreView) -> dict[Family, dict[str, int]]:
-    """{family: {"waiting", "in_flight"}} of every family with a waiting message (peek) or an in-flight record."""
-    active: dict[Family, dict[str, int]] = {}
+@functools.cache
+def family_of_name(name: str) -> str:
+    """
+    The family of a job name: its program (the first `_` token), and when the next token is a phase (`p1`,
+    `p1null`, `p4v`) the phase too, a variant glued to it or standing as a later token of its own (`e1`) after
+    it: `kostra_p2e1_k2…` and `kostra_p2_e1_k2…` are both `kostra p2 e1`, `f66r_k2_c23_3of625` is `f66r`.
+    """
+    tokens = name.split("_")
+    parts, rest = [tokens[0]], tokens[1:]
+    if rest and (phase := PHASE.fullmatch(rest[0])):
+        parts += [p for p in phase.groups() if p]
+        parts += [t for t in rest[1:] if VARIANT.fullmatch(t)]
+    return " ".join(parts)
+
+
+def family_of_line(line: str) -> tuple[str, str | None]:
+    """
+    (family, job name or None) of a queue line, without lamac_queue.job_name (its import and shlex cost 1.5 s
+    for 6200 lines): the name from `--job`, else the family from the line's first token.
+    """
+    if named := JOB_OPTION.search(line):
+        return family_of_name(named.group(1)), named.group(1)
+    first = line.split(maxsplit=1)[0].removesuffix(":") if line.strip() else "?"
+    return family_of_name(LINE_PROGRAMS.get(first, first)), None
+
+
+def program_of(family: str) -> Program | None:
+    return PROGRAMS.get(family.split(" ", 1)[0])
+
+
+def family_title(family: str) -> str:
+    """The program's title with the family's phase and variant: `Rosetta (f66r stateful)`, `kostra p2 e1`."""
+    program, _, rest = family.partition(" ")
+    known = PROGRAMS.get(program)
+    return " ".join(part for part in ((known.title if known else program), rest) if part)
+
+
+def family_writeup(family: str) -> str:
+    """The family's write-up link when its docs/rodiny file exists, else empty."""
+    known = program_of(family)
+    if not known or not known.writeup or not (FAMILY_DOCS / f"{known.writeup}.md").exists():
+        return ""
+    return f'<a href="{WRITEUPS}/{known.writeup}.html">write-up</a>'
+
+
+def run_order(view: StoreView) -> list[str]:
+    """The topics in the order the runners ask them (`voynich/priorita`), any other after them, `skipped` (never asked) last."""
+    from lamac_api import SKIPPED_TOPIC
+
+    asked = [t for t in view.api.priority()["topics"] if t != SKIPPED_TOPIC]
+    present = set(view.counts.get("topics", {})) | {m.get("topic") for m in view.waiting}
+    return asked + sorted(present - set(asked) - {SKIPPED_TOPIC}) + [SKIPPED_TOPIC]
+
+
+def family_rows(view: StoreView, store_jobs: list[str]) -> tuple[dict[str, FamilyRow], list[str], list[str]]:
+    """
+    Every family the queue, the in-flight records, the DLQ or a checkpoint (the store's and data/checkpoints,
+    names only) knows: ({family: row}, the topic order, notes). Waiting messages go in run order, so `first` is
+    how many wait before the family's first one. A topic with more visible messages than the peek returned
+    gives the rest to the family of its last message seen, said in a note. Done = a checkpoint whose job neither
+    waits (by name, when the line names it), nor runs, nor sits in the DLQ.
+    """
+    from lamac_api import SKIPPED_TOPIC
+
+    rows: dict[str, FamilyRow] = {}
+
+    def row(family: str) -> FamilyRow:
+        if family not in rows:
+            rows[family] = FamilyRow(family)
+        return rows[family]
+
+    order = run_order(view)
+    by_topic: dict[str, list[dict]] = {}
     for message in view.waiting:
-        if message.get("topic") == "skipped":
+        by_topic.setdefault(message.get("topic") or "?", []).append(message)
+    position, notes, queued = 0, [], set()
+    for topic in order + sorted(set(by_topic) - set(order)):
+        last = None
+        for message in by_topic.get(topic, []):
+            family, name = family_of_line(message.get("content_str") or "")
+            r = row(family)
+            r.waiting[topic] += 1
+            if name:
+                queued.add(name)
+                r.names.add(name)
+            if topic != SKIPPED_TOPIC and r.first is None:
+                r.first = position
+            position += topic != SKIPPED_TOPIC
+            last = r
+        unseen = view.counts.get("topics", {}).get(topic, {}).get("visible", 0) - len(by_topic.get(topic, []))
+        if unseen > 0:
+            r = last or row("?")
+            r.waiting[topic] += unseen
+            r.beyond += unseen
+            if topic != SKIPPED_TOPIC:
+                r.first = position if r.first is None else r.first
+                position += unseen
+            notes.append(f"{topic}: {unseen} waiting beyond the peek window, counted to {family_title(r.key)} (the last family seen there)")
+
+    for job, info in view.inflight.items():
+        r = row(family_of_name(job))
+        r.running[info.get("host", "?")] += 1
+        r.names.add(job)
+
+    dead = dlq_names(view)
+    for name in dead:
+        r = row(family_of_name(name))
+        r.dlq += 1
+        r.names.add(name)
+
+    local = local_checkpoints()
+    for name in set(store_jobs) | set(local):
+        r = row(family_of_name(name))
+        r.names.add(name)
+        if name not in queued and name not in view.inflight and name not in dead:
+            r.done.add(name)
+    for r in rows.values():
+        r.last = last_done(r, view.statuses, local)
+    return rows, order, notes
+
+
+def dlq_names(view: StoreView) -> list[str]:
+    """The job names of the DLQ's messages (one peek, only when the DLQ is not empty); empty when they do not read."""
+    from lamac_api import DLQ
+    from lamac_api import PEEK_LIMIT
+    from lamac_api import query
+
+    if not view.counts.get("dlq"):
+        return []
+    try:
+        messages = view.api.call("GET", f"/queue/sqs/{DLQ}/peek" + query(amount=PEEK_LIMIT)) or []
+        return [str(json.loads(m.get("content_str") or "{}").get("name") or "?") for m in messages]
+    except (OSError, ValueError):
+        return []
+
+
+def local_checkpoints() -> dict[str, os.DirEntry]:
+    """{job: directory entry} of the checkpoints in data/checkpoints and its zpracovano/, listed without reading them."""
+    found: dict[str, os.DirEntry] = {}
+    for folder in (lamac_prehled.DATA / "checkpoints", lamac_prehled.DATA / "checkpoints" / "zpracovano"):
+        try:
+            entries = list(os.scandir(folder))
+        except FileNotFoundError:
             continue
-        family = family_of_line(message.get("content_str") or "")
-        active.setdefault(family, {"waiting": 0, "in_flight": 0})["waiting"] += 1
-    for job in view.inflight:
-        active.setdefault(family_of_job(job), {"waiting": 0, "in_flight": 0})["in_flight"] += 1
-    return dict(sorted(active.items(), key=lambda item: family_rank(item[0])))
+        for entry in entries:
+            name = entry.name.removesuffix(".gz").removesuffix(".json")
+            if entry.name.endswith((".json", ".json.gz")) and "_" in name and ".sync-conflict-" not in name:
+                found.setdefault(name, entry)
+    return found
 
 
-def family_of_job(name: str) -> Family:
-    return next((f for f in FAMILIES if name.startswith(f.prefix)), OTHER)
+def last_done(r: FamilyRow, statuses: dict[str, dict], local: dict[str, os.DirEntry]) -> float | None:
+    """When the family's last job finished: its newest status (kept a day), else the newest local checkpoint file."""
+    times = [float(statuses[n].get("time") or 0) for n in r.done if n in statuses]
+    if times:
+        return max(times)
+    files = [local[n].stat().st_mtime for n in r.done if n in local]
+    return max(files) if files else None
 
 
-def family_of_line(line: str) -> Family:
-    first = line.split(maxsplit=1)[0] if line.strip() else ""
-    return next((f for f in FAMILIES if first == f.line), OTHER)
-
-
-def family_rank(family: Family) -> int:
-    return FAMILIES.index(family) if family in FAMILIES else len(FAMILIES)
+def planned(r: FamilyRow) -> int:
+    """The family's size: its jobs in every state, or the shard counts its names promise (`…_3of625`) when more."""
+    counted = len(r.done) + sum(r.running.values()) + sum(r.waiting.values()) + r.dlq
+    plans = {SHARDS.sub("*", n): int(m.group(1)) for n in r.names if (m := SHARDS.search(n))}
+    return max(counted, sum(plans.values()))
 
 
 def header_html(view: StoreView | None, running: list[Row], generated: str, notice: str = "") -> str:
@@ -246,7 +419,7 @@ def running_html(running: list[Row]) -> str:
         by_host.setdefault(r.host, []).append(r)
     for host in sorted(by_host, key=lamac_prehled.host_order):
         rows = by_host[host]
-        families = Counter(family_of_job(r.name).title for r in rows)
+        families = Counter(family_title(family_of_name(r.name)) for r in rows)
         kinds = ", ".join(f"{title} {n}" for title, n in families.most_common())
         out.append(f'<h3>{esc(host)} <span class="sub">{len(rows)}: {esc(kinds)}</span></h3><div class="scroll"><table class="jobs">')
         out += [job_row(r) for r in sorted(rows, key=lambda r: r.name)]
@@ -265,54 +438,78 @@ def job_row(r: Row) -> str:
     return f'<tr{css}><td class="job">{esc(r.name)}</td><td>{esc(r.phase_text or "no status yet")}</td>{progress}<td class="times">{esc(left)}</td><td class="times">{esc(state)}</td></tr>'
 
 
-def queue_html(view: StoreView) -> str:
-    """The job queue per topic (waiting, in flight) and the waiting messages by family (peek)."""
-    from lamac_api import PEEK_LIMIT
-
+def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str], notes: list[str], running: list[Row], store_jobs: list[str], summaries: Summaries) -> str:
+    """
+    The queue by topic in run order, then one table row per active family (running or waiting), in the order
+    the runners get to it, with the numbers of its checkpoints so far under it; the finished families folded below.
+    """
     topics = view.counts.get("topics", {})
-    rows = "".join(f'<tr><td>{esc(topic)}</td><td class="num">{t.get("visible", 0)}</td><td class="num">{t.get("in_flight", 0)}</td></tr>' for topic, t in sorted(topics.items(), key=lambda kv: topic_order(kv[0])))
-    table = f'<table class="machines"><tr><th>topic</th><th>waiting</th><th>in flight</th></tr>{rows}</table>' if rows else ""
-    families = Counter(family_of_line(m.get("content_str") or "").title + (" (parked)" if m.get("topic") == "skipped" else "") for m in view.waiting)
-    seen = " (first " + str(PEEK_LIMIT) + " looked at)" if len(view.waiting) < view.counts["ceka"] else ""
-    by_family = ", ".join(f"{title} {n}" for title, n in families.most_common())
-    line = f'<p class="line">waiting by family{seen}: {esc(by_family)}</p>' if by_family else ""
-    return f'<section><h2>Queue</h2><div class="scroll">{table}</div>{line}</section>'
+    by_topic = " · ".join(f"{esc(t)} {topics[t].get('visible', 0)}" + (f" ({topics[t]['in_flight']} in flight)" if topics[t].get("in_flight") else "") for t in order if t in topics)
+    waiting = sum(sum(r.waiting.values()) for r in rows.values())
+    check = "" if waiting == view.counts["ceka"] else f' <span class="warn">(the families add up to {waiting})</span>'
+    out = [f'<section><h2>Families</h2><p class="line">topics in the order the runners ask them: {by_topic or "nothing waits"} · waiting in all {view.counts["ceka"]}{check}</p>']
+    out += [f'<p class="line warn">{esc(note)}</p>' for note in notes]
+
+    active = sorted((r for r in rows.values() if r.active), key=family_rank)
+    if active:
+        head = "<tr><th>family</th><th>running now</th><th>waiting</th><th>next</th><th>done / all</th><th>last done</th><th>DLQ</th><th></th></tr>"
+        body = []
+        for r in active:
+            body.append(family_row(r, [x for x in running if family_of_name(x.name) == r.key]))
+            known = program_of(r.key)
+            if known and known.numbers and (r.running or r.first is not None):
+                numbers = family_numbers(list(family_checkpoints(view, r.key.split(" ", 1)[0] + "_", store_jobs, summaries).values()))
+                body += [f'<tr class="numbers"><td colspan="8">{esc(line)}</td></tr>' for line in numbers]
+        out.append(f'<div class="scroll"><table class="families">{head}{"".join(body)}</table></div>')
+    out.append(finished_families_html([r for r in rows.values() if not r.active]))
+    out.append("</section>")
+    return "\n".join(out)
 
 
-def families_html(view: StoreView, active: dict[Family, dict[str, int]], running: list[Row], summaries: Summaries) -> str:
-    """One block per active family; the store's checkpoint list is read once for all of them."""
-    if not active:
-        return ""
-
-    store_jobs = view.api.checkpoint_jobs()
-    blocks = [family_block(view, family, counts, [r for r in running if family_of_job(r.name) == family], store_jobs, summaries) for family, counts in active.items()]
-    return "<section><h2>Active families</h2>" + "".join(blocks) + "</section>"
+def family_rank(r: FamilyRow) -> tuple:
+    """When the runners get to the family: by its first waiting message; running with nothing waiting after those, parked last."""
+    if r.first is not None:
+        return (0, r.first)
+    return (1 if r.running else 2, r.key)
 
 
-def family_block(view: StoreView, family: Family, counts: dict[str, int], running: list[Row], store_jobs: list[str], summaries: Summaries) -> str:
-    """Progress (done, running, waiting, the end estimated) and the numbers so far of one family."""
-    jobs = family_checkpoints(view, family, store_jobs, summaries) if family is not OTHER else {}
-    done = sum(1 for s in jobs.values() if s["finished"] and s["name"] not in view.inflight)
-    total = done + counts["in_flight"] + counts["waiting"]
-    eta = estimate_end(running, counts["waiting"])
-    end = "end: ?" if eta is None else f"end ~{time.strftime('%H:%M', time.localtime(time.time() + 60 * eta))} (in {duration(eta)})"
-    head = f"{done} done · {counts['in_flight']} in flight · {counts['waiting']} waiting · {end}"
-    lines = [f'<p class="line">{bar_div(100 * done / max(1, total))}<span class="pct">{esc(head)}</span></p>']
-    lines += [f'<p class="line d2">{esc(line)}</p>' for line in family_numbers(list(jobs.values()))]
-    link = f' <a class="sub" href="{WRITEUPS}/{family.writeup}.html">write-up</a>'
-    return f'<div class="family"><h3>{esc(family.title)} <span class="sub">{esc(family.prefix)}*</span>{link}</h3>{"".join(lines)}</div>'
+def family_row(r: FamilyRow, running: list[Row]) -> str:
+    """One active family: hosts, topics, queue place, progress with the end estimated, last done, DLQ, write-up."""
+    from lamac_api import SKIPPED_TOPIC
+
+    hosts = ", ".join(f"{host} {n}" for host, n in sorted(r.running.items(), key=lambda kv: lamac_prehled.host_order(kv[0])))
+    runs = f'{sum(r.running.values())} <span class="sub">{esc(hosts)}</span>' if r.running else "–"
+    topics = " · ".join(f"{n} {topic}" + (" (parked)" if topic == SKIPPED_TOPIC else "") for topic, n in r.waiting.most_common())
+    waits = esc(topics) + (f' <span class="sub">({r.beyond} beyond the window)</span>' if r.beyond else "") if r.waiting else "–"
+    if r.first is not None:
+        nxt = "next" if r.first == 0 else f"after {r.first:,}"
+    else:
+        nxt = "running" if r.running else "parked"
+    total = planned(r)
+    eta = estimate_end(running, sum(n for t, n in r.waiting.items() if t != SKIPPED_TOPIC)) if running else None
+    end = "" if eta is None else f' <span class="sub">end ~{time.strftime("%H:%M", time.localtime(time.time() + 60 * eta))}</span>'
+    progress = f'{bar_div(100 * len(r.done) / max(1, total))}<span class="pct">{len(r.done):,}/{total:,}</span>{end}'
+    dlq = f'<span class="warn">{r.dlq}</span>' if r.dlq else ""
+    return (
+        f'<tr><td class="family">{esc(family_title(r.key))}</td><td class="hosts">{runs}</td><td class="num">{waits}</td><td class="num">{nxt}</td>'
+        f'<td class="progress">{progress}</td><td class="times">{esc(ago(r.last))}</td><td class="num">{dlq}</td><td class="times">{family_writeup(r.key)}</td></tr>'
+    )
 
 
-def family_checkpoints(view: StoreView, family: Family, store_jobs: list[str], summaries: Summaries) -> dict[str, dict]:
+def ago(moment: float | None) -> str:
+    return "–" if moment is None else duration(max(0.0, time.time() - moment) / 60) + " ago"
+
+
+def family_checkpoints(view: StoreView, prefix: str, store_jobs: list[str], summaries: Summaries) -> dict[str, dict]:
     """
-    {job: summary} of every checkpoint of the family, the local files (data/checkpoints and zpracovano/) and the
-    store's copies (refreshed when due); of two copies the finished one, else the one with more records.
+    {job: summary} of every checkpoint whose job starts with `prefix`, the local files (data/checkpoints and
+    zpracovano/) and the store's copies (refreshed when due); of two copies the finished one, else the one with more records.
     """
-    in_store = [job for job in store_jobs if job.startswith(family.prefix)]
-    refresh_store_copies(view, family, in_store, summaries)
+    in_store = [job for job in store_jobs if job.startswith(prefix)]
+    refresh_store_copies(view, prefix, in_store, summaries)
     paths = [lamac_prehled.cache_path(job) for job in in_store]
     for folder in ("checkpoints", "checkpoints/zpracovano"):
-        paths += [p for p in sorted((lamac_prehled.DATA / folder).glob(f"{family.prefix}*.json")) if ".sync-conflict-" not in p.name]
+        paths += [p for p in sorted((lamac_prehled.DATA / folder).glob(f"{prefix}*.json")) if ".sync-conflict-" not in p.name]
 
     jobs: dict[str, dict] = {}
     for path in paths:
@@ -326,8 +523,8 @@ def family_checkpoints(view: StoreView, family: Family, store_jobs: list[str], s
     return jobs
 
 
-def refresh_store_copies(view: StoreView, family: Family, jobs: list[str], summaries: Summaries) -> None:
-    """The family's store copies that lamac_prehled.cache_is_due calls due, one by one or all in one request."""
+def refresh_store_copies(view: StoreView, prefix: str, jobs: list[str], summaries: Summaries) -> None:
+    """The store copies that lamac_prehled.cache_is_due calls due, one by one or all of the prefix in one request."""
     due = []
     for job in jobs:
         path = lamac_prehled.cache_path(job)
@@ -340,9 +537,8 @@ def refresh_store_copies(view: StoreView, family: Family, jobs: list[str], summa
         return
 
     if len(due) > lamac_prehled.SINGLE_FETCHES:
-        prefix = f"voynich/checkpoint/{family.prefix}"
-        fresh = {job: blob for job, blob in view.api.kv_values_by_name(prefix).items() if isinstance(blob, bytes)}
-        fresh = {family.prefix + job: blob for job, blob in fresh.items()}
+        fresh = {job: blob for job, blob in view.api.kv_values_by_name(f"voynich/checkpoint/{prefix}").items() if isinstance(blob, bytes)}
+        fresh = {prefix + job: blob for job, blob in fresh.items()}
     else:
         fresh = {job: blob for job in due if (blob := view.api.kv_get_bytes(f"voynich/checkpoint/{job}")) is not None}
     lamac_prehled.CHECKPOINT_CACHE.mkdir(parents=True, exist_ok=True)
@@ -394,13 +590,14 @@ def family_numbers(summaries: list[dict]) -> list[str]:
     return lines
 
 
-def finished_families_html(active: dict[Family, dict[str, int]]) -> str:
-    """The families with nothing waiting and nothing in flight: one line of links to their write-ups."""
-    finished = [f for f in FAMILIES if f not in active]
-    if not finished:
+def finished_families_html(rows: list[FamilyRow]) -> str:
+    """The families with nothing waiting and nothing running, folded: done, when last, write-up; newest first. Their checkpoints are not read."""
+    if not rows:
         return ""
-    links = " · ".join(f'<a href="{WRITEUPS}/{f.writeup}.html">{esc(f.title)}</a>' for f in finished)
-    return f'<section><p class="line">finished (not read here): {links} · <a href="{WRITEUPS}/README.html">all families</a></p></section>'
+    rows = sorted(rows, key=lambda r: -(r.last or 0))
+    body = "".join(f'<tr><td class="family">{esc(family_title(r.key))}</td><td class="num">{len(r.done):,}</td><td class="times">{esc(ago(r.last))}</td><td class="num">{f"<span class=warn>{r.dlq}</span>" if r.dlq else ""}</td><td class="times">{family_writeup(r.key)}</td></tr>' for r in rows)
+    head = "<tr><th>family</th><th>done</th><th>last done</th><th>DLQ</th><th></th></tr>"
+    return f'<details><summary>finished families ({len(rows)}): nothing waits or runs · <a href="{WRITEUPS}/README.html">all write-ups</a></summary><div class="scroll"><table class="families">{head}{body}</table></div></details>'
 
 
 class Summaries:
@@ -851,7 +1048,12 @@ td.times { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .bar > span { display: block; height: 100%; background: var(--accent); }
 .line { font-variant-numeric: tabular-nums; }
 .line.d2 { margin-left: 1.2em; }
-.family + .family { border-top: 1px solid var(--line); margin-top: 6px; }
+td.family { white-space: nowrap; font-weight: 600; }
+td.hosts { min-width: 14em; }
+td.hosts .sub { font-size: .88em; }
+tr.numbers td { color: var(--muted); font-size: .88em; padding-left: 2em; border-bottom: 0; }
+details { margin-top: 8px; }
+summary { cursor: pointer; color: var(--muted); }
 svg.chart { display: block; width: 100%; height: auto; font-size: 11px; }
 svg.chart .grid { stroke: var(--line); stroke-width: 1; }
 svg.chart .axis { stroke: var(--muted); stroke-width: 1; }

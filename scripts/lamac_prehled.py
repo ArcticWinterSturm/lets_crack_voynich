@@ -212,6 +212,7 @@ CHECKPOINT_CACHE = Path(tempfile.gettempdir()) / "voynich_prehled"
 CACHE_SECONDS = 300
 STATUSLESS_SECONDS = 1800
 SINGLE_FETCHES = 3
+WAITING_WINDOW = 20_000
 
 
 @functools.cache
@@ -223,7 +224,6 @@ def store() -> StoreView | None:
     second; now it is ten at most, plus the checkpoints whose cached copy is due.
     """
     from lamac_api import Api
-    from lamac_api import PEEK_LIMIT
 
     api = Api.from_config_or_none()
     if api is None:
@@ -238,11 +238,20 @@ def store() -> StoreView | None:
             machines=api.machines(),
             inflight=inflight,
             heartbeats=api.heartbeats() if inflight else {},
-            waiting=api.peek(min(counts["ceka"], PEEK_LIMIT)) if counts["ceka"] else [],
+            waiting=waiting_by_topic(api, counts),
             in_flight=api.inflight_messages() if counts["bezi"] else [],
         )
     except (OSError, ValueError):
         return None
+
+
+def waiting_by_topic(api: Api, counts: dict) -> list[dict]:
+    """
+    The waiting messages topic by topic, up to WAITING_WINDOW of each. One peek over the whole queue returns
+    only its first topic: on 17 Oct 2026 5000 of `test` and none of the 323 under `urgent`.
+    """
+    topics = sorted(topic for topic, t in counts.get("topics", {}).items() if t.get("visible"))
+    return [m for topic in topics for m in api.peek(min(counts["topics"][topic]["visible"], WAITING_WINDOW), topic)]
 
 
 def checkpoint_states(skip: set[str], status_times: dict[str, float] | None = None) -> dict[str, dict | None]:

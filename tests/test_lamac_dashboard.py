@@ -23,6 +23,13 @@ class FakeApi:
     def kv_get(self, key):
         return None
 
+    def priority(self):
+        return {"topics": ["urgent", "test", "cpu"], "pomalu": [], "skip": []}
+
+    def call(self, method, path):
+        self.calls.append(("call", path.split("?")[0]))
+        return [{"content_str": json.dumps({"name": "kostra_p2_k2c23copy3wholernearest_g3_A"})}]
+
     def metric_values(self, name, since=None, tags=None, limit=1000):
         return []
 
@@ -112,35 +119,69 @@ def test_header_totals_and_warnings(page):
 
 
 def test_running_jobs_come_from_the_records_in_flight_and_their_statuses(page):
-    running = page[page.index("<h2>Running</h2>") : page.index("<h2>Queue</h2>")]
+    running = page[page.index("<h2>Running</h2>") :]
+    running = running[: running.index("</section>")]
     assert "f66r_k2_c23_1of625" in running and 'style="width:66.0%"' in running and "left 7 min" in running
     assert "sitostav_fp1_fs_0of8_ofr" in running and "5 %" in running and "left 1 h 08 min" in running
 
 
-def test_queue_by_topic_and_family_parked_apart(page):
-    queue = page[page.index("<h2>Queue</h2>") :]
-    queue = queue[: queue.index("</section>")]
-    assert "<td>cpu</td><td class=\"num\">2</td><td class=\"num\">1</td>" in queue
-    assert "Rosetta: stateful wheel on f66r 2" in queue and "sieve of wheel programs (parked) 1" in queue
+def families_section(page: str) -> str:
+    section = page[page.index("<h2>Families</h2>") :]
+    return section[: section.index("</section>")]
 
 
-def test_active_families_only_with_progress_and_numbers(page):
-    families = page[page.index("<h2>Active families</h2>") :]
-    families = families[: families.index("</section>")]
-    assert families.count('<div class="family">') == 2
-    rosetta_block = families[: families.index("sieve with state")]
-    assert "1 done · 1 in flight · 2 waiting · end ~" in rosetta_block
-    assert "manuscript: 0 composing configs in 0 programs over 1 texts · nulls: 2 configs over 2 texts (1 with any)" in rosetta_block
-    assert f'href="{lamac_dashboard.WRITEUPS}/stateful_wheel.html"' in rosetta_block
-    assert "sieve of wheel programs" not in families
+def active_rows(page: str) -> list[str]:
+    table = families_section(page).split("<details>")[0]
+    return re.findall(r'<tr><td class="family">.*?</tr>', table)
 
 
-def test_finished_families_are_one_line_of_write_up_links(page):
-    line = re.search(r'<p class="line">finished \(not read here\): (.*?)</p>', page).group(1)
-    for family in lamac_dashboard.FAMILIES[2:]:
-        assert f'<a href="../site/d/docs/rodiny/{family.writeup}.html">{family.title}</a>' in line
-    assert "stateful_wheel" not in line and "sito_stavove" not in line
-    assert line.endswith('<a href="../site/d/docs/rodiny/README.html">all families</a>')
+def test_family_of_name_takes_program_phase_and_variant():
+    of = lamac_dashboard.family_of_name
+    assert of("kostra_p1_k4c23copy3first2_g2-4_B") == "kostra p1"
+    assert of("kostra_p1null_k2c23copy3wholernearest_g2-4_B") == "kostra p1null"
+    assert of("kostra_p2_k2c23copy3wholernearest_g3_A") == "kostra p2"
+    assert of("kostra_p2e1_k2c23copy3wholernearest_g3_A") == of("kostra_p2_e1_k2c23copy3wholernearest_g3_A") == "kostra p2 e1"
+    assert of("kostra_p3_check_nearest") == "kostra p3" and of("kostra_p4v_k2c23_words") == "kostra p4v" and of("kostra_p4s_check") == "kostra p4s"
+    assert of("f66r_k2_c23_3of625") == of("f66r_k4_c23_0of90") == "f66r"
+    assert of("sito_12of600_ofr_c23-12_v2") == "sito" and of("sitostav_fp1_fs_0of8_ofr") == "sitostav"
+    assert lamac_dashboard.family_title("f66r") == "Rosetta (f66r stateful)"
+    assert lamac_dashboard.family_title("kostra p2 e1") == "kostra p2 e1"
+
+
+def test_family_of_line_without_job_name_parsing():
+    of = lamac_dashboard.family_of_line
+    assert of("kostra_p2: --job kostra_p2_e1_k2c23copy3_g3_A --ring 2") == ("kostra p2 e1", "kostra_p2_e1_k2c23copy3_g3_A")
+    assert of("f66r_stateful: --ring 2 --shard 392 --shards 625") == ("f66r", None)
+    assert of("sito_stateful: --shard 1") == ("sitostav", None) and of("try: abc try_x any") == ("try", None)
+
+
+def test_families_in_run_order_with_topics_hosts_and_progress(page):
+    section = families_section(page)
+    assert "topics in the order the runners ask them: test 0 (1 in flight) · cpu 2 (1 in flight) · skipped 1 · waiting in all 3" in section
+    rows = active_rows(page)
+    assert [re.search(r'family">(.*?)<', r).group(1) for r in rows] == ["Rosetta (f66r stateful)", "sieve with state (fingerprints)", "sieve"]
+    rosetta = rows[0]
+    assert "2 cpu" in rosetta and ">next<" in rosetta and "vps 1" in rosetta and "1/625" in rosetta and "end ~" in rosetta
+    assert f'href="{lamac_dashboard.WRITEUPS}/stateful_wheel.html"' in rosetta
+    assert "1 skipped (parked)" in rows[2] and ">parked<" in rows[2]
+    assert "manuscript: 0 composing configs in 0 programs over 1 texts · nulls: 2 configs over 2 texts (1 with any)" in section
+
+
+def test_a_topic_beyond_the_peek_window_is_counted_and_said(data, monkeypatch):
+    view = fake_view()
+    view.counts["topics"]["cpu"]["visible"] = 7
+    view.counts["ceka"] = 8
+    page = render(view, Summaries(data / "summaries.json"), monkeypatch)
+    section = families_section(page)
+    assert "cpu: 5 waiting beyond the peek window, counted to Rosetta (f66r stateful)" in section
+    assert "7 cpu" in active_rows(page)[0] and "(5 beyond the window)" in active_rows(page)[0]
+    assert "add up to" not in section
+
+
+def test_dlq_and_finished_families_fold_below(page):
+    folded = families_section(page).split("<details>")[1]
+    assert "finished families (1)" in folded and "kostra p2" in folded and '<span class=warn>1</span>' in folded
+    assert folded.count('<td class="family">') == 1
 
 
 def test_a_finished_family_is_never_read(data, monkeypatch):
@@ -173,13 +214,13 @@ def test_store_copies_of_an_active_family_come_in_one_request_and_only_when_due(
     api = FakeApi(blobs)
     summaries = Summaries(data / "summaries.json")
     page = render(fake_view(api), summaries, monkeypatch)
-    assert [c for c in api.calls if c != "checkpoint_jobs"] == [("values", "voynich/checkpoint/f66r_")]
-    assert "6 done" in page and f"manuscript: {sum(range(5, 10))} composing configs" in page
+    assert [c for c in api.calls if c != "checkpoint_jobs" and c[0] != "call"] == [("values", "voynich/checkpoint/f66r_")]
+    assert "6/625" in page and f"manuscript: {sum(range(5, 10))} composing configs" in page
     assert not (data / "cache" / "sito_9of600_ofr_c23_v2.json.gz").exists()
 
     api.calls.clear()
     render(fake_view(api), Summaries(data / "summaries.json"), monkeypatch)
-    assert [c for c in api.calls if c != "checkpoint_jobs"] == []
+    assert [c for c in api.calls if c != "checkpoint_jobs" and c[0] != "call"] == []
 
 
 def test_summary_ranks_by_gain_without_degenerate_failed_or_nan():
