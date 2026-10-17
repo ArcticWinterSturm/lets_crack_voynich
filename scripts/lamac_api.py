@@ -1079,11 +1079,12 @@ class Api:
             released.append(body["line"])
         return released
 
-    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running", nice: int | None = None, metric_at: float | None = None, metric_cores: int | None = None, cores: int | None = None, version: str | None = None, release: str | None = None) -> None:
+    def machine_beat(self, slots: int, running: int, available_mb: int, all_cores: bool, state: str = "running", nice: int | None = None, metric_at: float | None = None, metric_cores: int | None = None, cores: int | None = None, version: str | None = None, release: str | None = None, mem_skipped: int | None = None) -> None:
         """Every runner, every round: the machine is alive, how many jobs it runs, how much memory it has,
         whether it takes jobs ("running") or idles on an order ("paused"), its niceness, when it last
-        reported core time and how many cores that was, and the code it runs (its release "v37" and version)."""
-        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores, "cores": cores, "version": version, "release": release}, ttl=MACHINE_TTL)
+        reported core time and how many cores that was, the code it runs (its release "v37" and version) and
+        how many waiting jobs its last round put back for want of memory."""
+        self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores, "cores": cores, "version": version, "release": release, "mem_skipped": mem_skipped}, ttl=MACHINE_TTL)
 
     def is_paused(self) -> bool:
         """The order `pause` stands for this machine; kept without a TTL so it survives a restart and a deploy."""

@@ -87,8 +87,8 @@ class FakeApi:
     def beat(self, job):
         self.kv[f"voynich/heartbeat/{job}"] = time.time()
 
-    def machine_beat(self, slots, running, available_mb, all_cores, state="running", nice=None, metric_at=None, metric_cores=None, cores=None, version=None, release=None):
-        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores, "version": version, "release": release}
+    def machine_beat(self, slots, running, available_mb, all_cores, state="running", nice=None, metric_at=None, metric_cores=None, cores=None, version=None, release=None, mem_skipped=None):
+        self.kv[f"voynich/machine/{self.host}"] = {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores, "version": version, "release": release, "mem_skipped": mem_skipped}
 
     def runner_setting(self, name):
         value = self.kv.get(f"voynich/{name}/{self.host}")
@@ -214,7 +214,7 @@ def data_dir(tmp_path, monkeypatch):
     return tmp_path
 
 
-def runner(api, slots=2, tables=False, free_mb=None):
+def runner(api, slots=2, tables=False, free_mb=None, rss=None):
     procs = []
 
     def fake_launch(job, python):
@@ -222,7 +222,7 @@ def runner(api, slots=2, tables=False, free_mb=None):
         procs.append((job, proc))
         return proc
 
-    r = Runner(api, slots, "python", tables if isinstance(tables, list) else (["hruba"] if tables else []), launch=fake_launch, free_mb=free_mb or (lambda: 8000), reap_every=0)
+    r = Runner(api, slots, "python", tables if isinstance(tables, list) else (["hruba"] if tables else []), launch=fake_launch, free_mb=free_mb or (lambda: 8000), reap_every=0, rss=rss or (lambda pid: None))
     return r, procs
 
 
@@ -698,11 +698,12 @@ def test_topic_of_name_for_adopted_jobs():
 
 
 def test_memory_floor_also_makes_room_for_a_higher_topic(data_dir):
-    """A free slot the memory floor keeps empty: a waiting sieve shard still displaces the running cpu job."""
+    """A free slot the memory floor keeps empty: a waiting sieve shard still displaces the running cpu job, whose
+    1400 MB make room for it."""
     api = FakeApi()
     api.add("jadro: --unit letter --lang ofr")
     free = [8000]
-    r, procs = runner(api, slots=2, tables=["sito"], free_mb=lambda: free[0])
+    r, procs = runner(api, slots=2, tables=["sito"], free_mb=lambda: free[0], rss=lambda pid: 1400)
     api.prio = {"topics": ["sito", "cpu"], "pomalu": []}
     sent = []
     r.kill = lambda pid, sig: sent.append((pid, sig))
@@ -713,6 +714,117 @@ def test_memory_floor_also_makes_room_for_a_higher_topic(data_dir):
     r.round()
     assert sent == [(1000, queue.signal.SIGTERM)]
     assert r.running["jadro_letter_ofr"].stopping
+
+
+def test_memory_family_stars_the_shard_and_the_piece():
+    assert queue.memory_family("sito_12of600_ofr_c23-12_m3") == "sito_Nof600_ofr_c23-12_m3"
+    assert queue.memory_family("teorie_o2_v13_page_s6_ofr_rukopis-null1_s2") == "teorie_o2_v13_page_s6_ofr_N"
+    assert queue.memory_family("jadro_letter_ofr_kontrola-states") == "jadro_letter_ofr_N"
+    assert queue.memory_family("jadro_letter_ofr") == "jadro_letter_ofr"
+
+
+def test_heavy_job_on_top_waits_and_a_lighter_one_below_is_taken(data_dir):
+    """The cpu job's family peaked at 2000 MB elsewhere (the store); 3000 MB free less the 1200 MB floor leaves
+    1800: it goes back into its topic untouched (no ack, no DLQ, no cooldown) and the sieve shard below runs."""
+    api = FakeApi()
+    api.prio = {"topics": ["cpu", "sito"], "pomalu": []}
+    api.kv["voynich/mem/jadro_letter_ofr"] = {"peak_mb": 2000, "samples": 100}
+    api.add("jadro: --unit letter --lang ofr")
+    api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
+    r, procs = runner(api, slots=2, tables=["sito"], free_mb=lambda: 3000)
+    r.round()
+    assert [j.name for j, _ in procs] == ["sito_0of120_ofr_c23_m3"]
+    assert [(line, t) for _, line, t in api.visible] == [("jadro: --unit letter --lang ofr", "cpu")]
+    assert api.acked == [] and api.dlq == [] and r.failed_at == {}
+    assert r.mem_skipped == 1
+    r.round()
+    assert api.kv["voynich/machine/here"]["mem_skipped"] == 1
+
+
+def test_nothing_fits_nothing_is_taken_and_the_queue_is_left_alone_for_a_while(data_dir):
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.add("jadro: --unit syllable --lang ofr")
+    r, procs = runner(api, slots=2, free_mb=lambda: 1500)
+    takes = []
+    take = api.take_job
+
+    def counted(topic):
+        if topic != lamac_api.LATER_TOPIC:
+            takes.append(topic)
+        return take(topic)
+
+    api.take_job = counted
+    r.round()
+    assert procs == [] and len(api.visible) == 2 and api.in_flight == {}
+    assert r.mem_skipped == 2
+    looked = len(takes)
+    r.round()
+    assert len(takes) == looked and r.mem_skipped == 2
+
+
+def test_running_jobs_peaks_are_measured_and_shared(data_dir, monkeypatch):
+    """The RSS of the running shard is its family's peak, written to the store; a new machine reads it there."""
+    api = FakeApi()
+    api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
+    rss = {1000: 900}
+    r, _ = runner(api, slots=1, tables=["sito"], rss=lambda pid: rss.get(pid))
+    r.round()
+    r.round()
+    assert api.kv["voynich/mem/sito_Nof120_ofr_c23_m3"]["peak_mb"] == 900
+    rss[1000] = 1100
+    r.round()
+    assert api.kv["voynich/mem/sito_Nof120_ofr_c23_m3"]["peak_mb"] == 900
+    monkeypatch.setattr(queue, "MEM_PUSH_EVERY", 0)
+    r.round()
+    assert api.kv["voynich/mem/sito_Nof120_ofr_c23_m3"]["peak_mb"] == 1100
+    other, _ = runner(api, slots=1, tables=["sito"])
+    assert other.need_mb("sito_7of120_ofr_c23_m3") == 1100
+
+
+def test_a_running_job_still_growing_holds_its_room(data_dir):
+    """Just launched, the shard has not grown to its 1500 MB yet: 3500 free less 1200 floor less its 1500 to come
+    leaves 800, not enough for a second 1500 MB shard."""
+    api = FakeApi()
+    api.kv["voynich/mem/sito_Nof120_ofr_c23_m3"] = {"peak_mb": 1500, "samples": 100}
+    api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
+    api.add("sito: --shard 1 --shards 120 --lang ofr --cuts 23")
+    r, procs = runner(api, slots=2, tables=["sito"], free_mb=lambda: 3500)
+    r.round()
+    assert [j.name for j, _ in procs] == ["sito_0of120_ofr_c23_m3"]
+    assert len(api.visible) == 1
+
+
+def test_parked_messages_are_never_taken_for_memory(data_dir):
+    api = FakeApi()
+    api.kv["voynich/mem/jadro_letter_ofr"] = {"peak_mb": 5000, "samples": 100}
+    api.add("jadro: --unit letter --lang ofr")
+    api.visible.append(("p1", "jadro: --unit syllable --lang ofr", lamac_api.SKIPPED_TOPIC))
+    later = json.dumps({"line": "jadro: --unit word --lang ofr", "topic": "cpu", "not_before": time.time() + 3600})
+    api.visible.append(("p2", later, lamac_api.LATER_TOPIC))
+    r, procs = runner(api, slots=2, free_mb=lambda: 3000)
+    r.round()
+    assert procs == []
+    assert sorted(t for _, _, t in api.visible) == ["cpu", lamac_api.SKIPPED_TOPIC]
+    assert list(api.in_flight.values()) == [(later, lamac_api.LATER_TOPIC)]
+
+
+def test_make_room_does_not_stop_a_job_for_one_that_would_not_fit(data_dir):
+    """A cpu job of 3000 MB waits above the running sieve shard (500 MB); 2000 free less the floor plus the
+    shard's 500 is 1300: the shard goes on."""
+    api = FakeApi()
+    api.prio = {"topics": ["cpu", "sito"], "pomalu": []}
+    api.kv["voynich/mem/jadro_letter_ofr"] = {"peak_mb": 3000, "samples": 100}
+    api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
+    r, procs = runner(api, slots=1, tables=["sito"], free_mb=lambda: 2000, rss=lambda pid: 500)
+    sent = []
+    r.kill = lambda pid, sig: sent.append((pid, sig))
+    r.round()
+    api.add("jadro: --unit letter --lang ofr")
+    r.round()
+    r.round()
+    assert sent == [] and not r.running["sito_0of120_ofr_c23_m3"].stopping
+    assert [line for _, line, _ in api.visible] == ["jadro: --unit letter --lang ofr"]
 
 
 def test_job_name_of_a_piece_carries_phase_and_seed():

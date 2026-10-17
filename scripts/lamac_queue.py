@@ -14,7 +14,8 @@ Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint is
            (VOYNICH_PROGRAMS), `hruba_<tag>` only with that round's tables file, `test` (a small end-to-end check, `lamac_api.py add --topic test`,
            taken first when the priority puts it first) everywhere, `pomalu` last; a job of a family the priority calls slow is
            requeued under `pomalu` when taken; and only while MemAvailable stays above --mem-floor
-           (a theory job takes about 1 GB; the VPS died of OOM on 12 Oct); a launched job gets a few seconds to
+           (a theory job takes about 1 GB; the VPS died of OOM on 12 Oct) and only a job whose family's memory
+           fits above it (Memory below); a launched job gets a few seconds to
            settle before the memory is read again. A job this runner stopped itself (make_room, the order
            `stop`) or that died unasked (SIGKILL: the OOM killer) is left to the other machines for an hour
            (FAIL_COOLDOWN), so it does not loop every round; one stopped by SIGTERM from outside (drain, pause)
@@ -61,6 +62,21 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
            `voynich/nice/<host>`, `voynich/slots/<host>` and `voynich/cores/<host>` ("all" or "spare") keep the
            last of them across a re-exec; at start the stored cap overrides --all-cores either way, the stored
            slots override --slots and the stored niceness is applied to the adopted jobs.
+Memory     every round the RSS of every running job (VmRSS of its process and its descendants) is read, and the
+           peak is kept per family (lamac_api.job_family with a piece's phase and seed starred as well, `*` written
+           `N`: `sito_Nof600_ofr_c23_m3`, `teorie_o2_v13_page_s6_ofr_N`). The peak is shared in the store as
+           `voynich/mem/<family>` = {peak_mb, samples, time, host}, written at most once in MEM_PUSH_EVERY per
+           family while it grows and once in MEM_REFRESH_EVERY otherwise, read at most once in MEM_READ_EVERY, so a
+           new machine starts from what the pool learnt. A family without MEM_MIN_SAMPLES samples counts at least
+           MEM_DEFAULT_MB. The room for a job is MemAvailable minus --mem-floor (the floor stays: the VPS's other
+           services take their own peaks) minus what the running jobs may still grow to their family's peak (one
+           just launched has not grown yet). A job that does not fit is held to the end of the round and put back
+           (no cooldown) and the next waiting one is taken, of a lower topic or another family; a second job of a
+           family that did not fit leaves its topic alone for the round, at most MEM_SKIPS_PER_ROUND are held, and
+           a round that found nothing to fit waits MEM_RETRY_SECONDS before it asks again unless the room grew
+           enough for the smallest of them (each look is a take and a put back on the API). make_room stops a lower
+           job only for a waiting one that fits once it is gone. The skips are logged once a round (the same
+           families again only after MEM_LOG_EVERY) and the beat carries their count (`mem_skipped`).
 Skip       a job whose name starts with a prefix of the priority's `skip` list is parked under the topic
            `skipped`, which no runner asks ("tohle neprocesuj"); `lamac_api.py priority --skip …` moves the
            parked messages that no longer match back.
@@ -124,6 +140,7 @@ from lamac_api import Api  # noqa: E402
 from lamac_api import TRY_TOPIC  # noqa: E402
 from lamac_api import SLOT_CAPS  # noqa: E402
 from lamac_api import topic_of  # noqa: E402
+from lamac_api import job_family  # noqa: E402
 from lamac_api import code_files  # noqa: E402
 from lamac_api import git_revision  # noqa: E402
 from lamac_api import TRY_PREFIX  # noqa: E402
@@ -163,6 +180,17 @@ NO_TRY_HOSTS = ("rpi5",)
 TRY_OUTPUT_LIMIT = 40_000
 TRY_KILL_AFTER = 30
 TIMED_OUT = 124
+MEM_PREFIX = "voynich/mem/"
+MEM_DEFAULT_MB = 600
+MEM_MIN_SAMPLES = 30
+MEM_READ_EVERY = 1800
+MEM_PUSH_EVERY = 300
+MEM_REFRESH_EVERY = 3600
+MEM_TTL = 30 * 86400
+MEM_SKIPS_PER_ROUND = 4
+MEM_RETRY_SECONDS = 120
+MEM_LOG_EVERY = 600
+PIECE_TAIL = re.compile(r"_(?:kontrola|rukopis)-[a-z0-9]+(?:_s\d+)?$")
 
 
 def table_topics() -> list[str]:
@@ -254,6 +282,18 @@ class Running:
     stopping: bool = False
 
 
+@dataclass
+class Peak:
+    """The memory of one family as this runner knows it: its own samples merged with the store's."""
+
+    peak_mb: int = 0
+    samples: int = 0
+    new_samples: int = 0
+    grew: bool = False
+    read_at: float = 0.0
+    pushed_at: float = 0.0
+
+
 class Adopted:
     """A job this machine was already running when the runner started (the runner before it launched it): watched
     by pid, so it keeps its heartbeat; its exit code is unknown, so when it ends it counts as finished when its
@@ -311,6 +351,13 @@ class Runner:
     metric_cores: int | None = None
     version: str | None = None
     release: str | None = None
+    rss: object = None
+    peaks: dict[str, Peak] = field(default_factory=dict)
+    rss_now: dict[str, int] = field(default_factory=dict)
+    mem_skipped: int = 0
+    mem_blocked: tuple[float, int] | None = None
+    mem_logged: str = ""
+    mem_logged_at: float = 0.0
 
     def adopt_running(self) -> None:
         """Every job the store says this machine holds: alive, it is watched on; ended meanwhile (a child that
@@ -505,10 +552,11 @@ class Runner:
         round: that reading was half of the API's load.
         """
         self.settle_ended()
+        self.measure_memory()
         for line in self.api.take_due():
             log(f"deferred job due, back into its topic: {line}")
         self.report_cores()
-        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0), self.metric_at, self.metric_cores, cores=os.cpu_count(), version=self.version, release=self.release)
+        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0), self.metric_at, self.metric_cores, cores=os.cpu_count(), version=self.version, release=self.release, mem_skipped=self.mem_skipped)
         if not self.beating:
             self.heartbeats()
         if time.time() - self.swept_at >= self.reap_every:
@@ -549,6 +597,61 @@ class Runner:
             if now - self.metric_failed_at >= METRIC_FAILURE_EVERY:
                 self.metric_failed_at = now
                 log(f"metrics: reporting {cores} cores failed, next report in {METRIC_EVERY} s: {type(error).__name__}: {str(error)[:120]}")
+
+    def measure_memory(self) -> None:
+        """The RSS of every running job now, into its family's peak; the peaks that changed go to the store."""
+        self.rss_now = {}
+        for name, r in self.running.items():
+            mb = (self.rss or tree_rss_mb)(r.proc.pid)
+            if mb is None:
+                continue
+            self.rss_now[name] = mb
+            peak = self.peak(memory_family(name))
+            peak.samples += 1
+            peak.new_samples += 1
+            if mb > peak.peak_mb:
+                peak.peak_mb, peak.grew = mb, True
+        self.push_peaks()
+
+    def peak(self, family: str) -> Peak:
+        """The family's peak, merged with the store's value when that was last read MEM_READ_EVERY ago or never."""
+        peak = self.peaks.setdefault(family, Peak())
+        if time.time() - peak.read_at < MEM_READ_EVERY:
+            return peak
+        peak.read_at = time.time()
+        stored = self.api.kv_get(MEM_PREFIX + family)
+        if isinstance(stored, dict):
+            peak.peak_mb = max(peak.peak_mb, int(stored.get("peak_mb", 0)))
+            peak.samples = max(peak.samples, int(stored.get("samples", 0)))
+        return peak
+
+    def push_peaks(self) -> None:
+        """
+        Only families measured here since the last write: a peak that grew at most once in MEM_PUSH_EVERY, an
+        unchanged one once in MEM_REFRESH_EVERY (it keeps the key alive within its TTL). The value written is the
+        maximum of this runner's samples and the store's as last read.
+        """
+        now = time.time()
+        for family, peak in self.peaks.items():
+            if not peak.new_samples or now - peak.pushed_at < (MEM_PUSH_EVERY if peak.grew else MEM_REFRESH_EVERY):
+                continue
+            self.api.kv_put(MEM_PREFIX + family, {"peak_mb": peak.peak_mb, "samples": peak.samples, "time": time.strftime("%Y-%m-%dT%H:%M:%S"), "host": self.api.host}, MEM_TTL)
+            peak.pushed_at, peak.new_samples, peak.grew = now, 0, False
+
+    def need_mb(self, name: str) -> int:
+        """The memory a job of this name is expected to take at its peak; MEM_DEFAULT_MB at least while its family has few samples."""
+        peak = self.peak(memory_family(name))
+        return peak.peak_mb if peak.samples >= MEM_MIN_SAMPLES else max(peak.peak_mb, MEM_DEFAULT_MB)
+
+    def growth_mb(self, skip: str | None = None) -> int:
+        """What the running jobs (but `skip`) may still grow to their families' peaks, from this round's RSS."""
+        return sum(max(0, self.need_mb(name) - self.rss_now.get(name, 0)) for name in self.running if name != skip)
+
+    def room_mb(self, skip: str | None = None) -> tuple[int, int]:
+        """(room, free): MemAvailable minus the floor and the running jobs' growth; with `skip`, as if that job had stopped."""
+        free = (self.free_mb or available_mb)()
+        room = free - self.mem_floor_mb - self.growth_mb(skip)
+        return (room + self.rss_now.get(skip, 0) if skip else room), free
 
     def send_log(self) -> None:
         """The tail of this runner's log into the store, at most once in LOG_EVERY seconds and only when it changed."""
@@ -722,18 +825,50 @@ class Runner:
         left_alone: set[str] = set()
         slow = tuple(priority.get("pomalu", []))
         skip = tuple(priority.get("skip", []))
-        took_any = False
         cooled: list[str] = []
         active = [name for name, r in self.running.items() if not r.stopping]
         if len(active) + len(held_here) > self.slots:
             self.stop_surplus(topics)
         elif busy >= self.slots:
             self.make_room(topics, skip)
+        too_big: list[str] = []
+        unfit: dict[str, int] = {}
+        try:
+            busy, took_any, waited = self.take_jobs(topics, skip, slow, held_here, busy, cooled, too_big, unfit, left_alone)
+        finally:
+            for receipt in cooled + too_big:
+                self.api.put_back(receipt)
+        if unfit:
+            self.mem_blocked = None if busy >= self.slots else (time.time(), min(unfit.values()))
+            self.note_memory_skips(unfit, len(too_big), self.room_mb()[0])
+        elif not waited:
+            self.mem_blocked, self.mem_skipped = None, 0
+        empty = busy < self.slots and not took_any
+        if empty and not self.idle:
+            log("queue empty, waiting for new jobs")
+        self.idle = empty
+
+    def take_jobs(self, topics: list[str], skip: tuple[str, ...], slow: tuple[str, ...], held_here: list[str], busy: int, cooled: list[str], too_big: list[str], unfit: dict[str, int], left_alone: set[str]) -> tuple[int, bool]:
+        """
+        The free slots filled from the topics in order. Receipts to put back at the end of the round go into
+        `cooled` (cooldown) and `too_big` (no room for the family's memory, family -> MB into `unfit`); the
+        caller puts them back whatever happens here.
+
+        Returns:
+            (busy slots, whether any message was taken, whether it stopped for want of memory).
+        """
+        took_any = False
         while busy < self.slots:
-            available = (self.free_mb or available_mb)()
+            room, available = self.room_mb()
             if available < self.mem_floor_mb:
                 self.note("memory", f"free {available} MB, floor {self.mem_floor_mb} MB: no further job launched, so the machine does not hit OOM")
                 self.make_room(topics, skip)
+                return busy, took_any, True
+            if room <= 0 or (self.mem_blocked and room < self.mem_blocked[1] and time.time() - self.mem_blocked[0] < MEM_RETRY_SECONDS):
+                self.note("memory room", f"free {available} MB, floor {self.mem_floor_mb} MB, the running jobs may still grow by {self.growth_mb()} MB: no room for the waiting jobs now")
+                self.make_room(topics, skip)
+                return busy, took_any, True
+            if len(too_big) >= MEM_SKIPS_PER_ROUND:
                 break
             taken, taken_topic = None, None
             for topic in topics:
@@ -774,6 +909,14 @@ class Runner:
                 cooled.append(receipt)
                 self.note(job.name, "stopped or killed here recently, not taken here for an hour; message put back at the end of the round")
                 continue
+            need = self.need_mb(job.name)
+            if need > room:
+                too_big.append(receipt)
+                family = memory_family(job.name)
+                if family in unfit:
+                    left_alone.add(taken_topic)
+                unfit[family] = need
+                continue
             if job.is_try:
                 try:
                     proc = launch_try(self.api, job, self.python)
@@ -788,14 +931,19 @@ class Runner:
             self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"))
             busy += 1
             self.noted.discard("memory")
+            self.noted.discard("memory room")
             log(f"launched {job.name}, PID {proc.pid}")
             time.sleep(LAUNCH_SETTLE_SECONDS)
-        for receipt in cooled:
-            self.api.put_back(receipt)
-        empty = busy < self.slots and not took_any
-        if empty and not self.idle:
-            log("queue empty, waiting for new jobs")
-        self.idle = empty
+        return busy, took_any, False
+
+    def note_memory_skips(self, unfit: dict[str, int], count: int, room: int) -> None:
+        """One line a round for the jobs put back for memory; the same families again only after MEM_LOG_EVERY."""
+        self.mem_skipped = count
+        families = ", ".join(f"{family} ~{mb} MB" for family, mb in unfit.items())
+        if families == self.mem_logged and time.time() - self.mem_logged_at < MEM_LOG_EVERY:
+            return
+        self.mem_logged, self.mem_logged_at = families, time.time()
+        log(f"memory: {count} waiting jobs put back, room {room} MB above the floor and the running jobs' growth: {families}")
 
     def make_room(self, topics: list[str], skip: tuple[str, ...] = ()) -> None:
         """
@@ -803,7 +951,8 @@ class Runner:
         stopped (SIGTERM: it saves its checkpoint, its message returns, this machine leaves it alone for an hour)
         and the freed slot takes the higher job next round (RemoteFox 15 Oct 2026: "pokud se objeví věci s větší
         prioritou, ty runnery by měly odložit věci s menší prioritou ... mělo by se to dít samo"). The waiting
-        job is only looked at, taken and put straight back, so any machine may end up running it. One job a round.
+        job is only looked at, taken and put straight back, so any machine may end up running it. One job a round;
+        none for a waiting job whose memory would not fit even with the lowest job gone.
         """
         candidates = [(name, r) for name, r in self.running.items() if r.topic in topics and not r.stopping]
         if not candidates:
@@ -822,6 +971,10 @@ class Runner:
                 self.api.put_back(taken[0])
                 continue
             self.api.put_back(taken[0])
+            need, room = self.need_mb(waiting), self.room_mb(name)[0]
+            if need > room:
+                self.note(f"no room for {waiting}", f"needs ~{need} MB, {room} MB even once {name} stopped: {name} goes on")
+                continue
             (self.kill or os.kill)(lowest.proc.pid, signal.SIGTERM)
             lowest.stopping = True
             self.failed_at[name] = time.time()
@@ -901,6 +1054,34 @@ def available_mb() -> int:
         if line.startswith("MemAvailable:"):
             return int(line.split()[1]) // 1024
     raise ValueError("MemAvailable missing in /proc/meminfo")
+
+
+def memory_family(name: str) -> str:
+    """The jobs that take about the same memory: lamac_api.job_family, a piece's phase and seed starred too, `*` as `N` (a store key)."""
+    return PIECE_TAIL.sub("_*", job_family(name)).replace("*", "N")
+
+
+def tree_rss_mb(pid: int) -> int | None:
+    """VmRSS of the process and its descendants in MB (a try runs under `timeout`, a job may fork); None when it is gone."""
+    total_kb, todo, seen = 0, [pid], set()
+    while todo:
+        p = todo.pop()
+        if p in seen:
+            continue
+        seen.add(p)
+        try:
+            status = Path(f"/proc/{p}/status").read_text()
+        except OSError:
+            if p == pid:
+                return None
+            continue
+        total_kb += next((int(line.split()[1]) for line in status.splitlines() if line.startswith("VmRSS:")), 0)
+        for children in Path(f"/proc/{p}/task").glob("*/children"):
+            try:
+                todo.extend(int(c) for c in children.read_text().split())
+            except OSError:
+                continue
+    return total_kb // 1024
 
 
 def log(text: str) -> None:
@@ -1161,7 +1342,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--slots", type=int, default=3)
     p.add_argument("--drain", action="store_true", help="take this machine out of the pool by hand (SIGUSR1, the same drain as systemctl stop): the running runner stops its jobs cleanly (checkpoints saved), puts them back into the queue and ends")
     p.add_argument("--all-cores", action="store_true", help="slots may use every core (staging, shoggden: RemoteFox 14 Oct); default keeps one core free")
-    p.add_argument("--mem-floor", type=int, default=1200, help="MB of MemAvailable that must stay free before another job is launched (a theory job takes about 1 GB)")
+    p.add_argument("--mem-floor", type=int, default=1200, help="MB of MemAvailable that must stay free besides the next job's expected peak and the running jobs' growth (a theory job takes about 1 GB)")
     p.add_argument("--python", default=sys.executable, help="the interpreter to run the breakers with")
     return p.parse_args()
 
