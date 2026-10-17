@@ -193,3 +193,10 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - síto se stavem: zasazená `k2 below whole | char+17` 27/36, nula 27/36, pravidlo 126. ze 145, program 1. ze 117; proti rukopisu 30 kombinací 1–6/36; střípek 15 konfigurací, nejlepší 10/36 při nule 5 (`quarter/word`, `end_rev`); rukopis 35/36 → I128 ⚠ (36 měr otáčení nevidí; kód zatím mimo main)
 - Stateful Wheel: 370 678 programů × 77 / 145 pravidel × 68 startů; Rosetta kontrola našla zasazenou konfiguraci, vzorek každý 2000. program 0 zásahů na rukopisu i nulách; Parallel Line kontrola prošla, vzorek 0 / 0; Page Key soudce zasazený klíč nenajde (5,95 proti 3,06 bitu) → I129 ⚠; plný běh Rosetty běží
 - → stav nutný; bez stavu vyloučeno ve 36 měrách; další soudce = otisky mechanismu (šev, drift po řádku, dvě složky stavu)
+
+### 17. 10. 06:41 · Nápis latinkou na f66r, čtení písmeno po písmenu (`kostra_inscription_variants.py`, `kostra_inscription_report.py --variants`)
+- čtení RemoteFoxe: `[uacdj][ea][nu]`, `m[uv][os]`, `[gca][lI][ea][fp]`; main 1 920 čtení → 41 vzorů; abbr (nula = 1 až 3 neznámá písmena) 2 880 → 123
+- main words / main merged / abbr words / abbr merged: 2 950 272 konfigurací každý, nemožné 125 796 / 148 668 / 125 796 / 148 668, otevřené 0, skládající 0
+- celkem 11 801 088, nemožné 548 928, skládající 0; kontroly 55 916 / 0 minuto / 3 988 bez zasazení; kontrolní úloha 39/39
+- dobové texty (12 jazyků): slovo 1 a 2 skoro všude, slovo 3 třídí (`clef` 12× střední francouzština)
+- → I131 ✔; na řadě substituční tabulka z prstenců 1 a 3 (`kostra_p4s`)

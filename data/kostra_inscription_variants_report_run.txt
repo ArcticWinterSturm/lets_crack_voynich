@@ -1,0 +1,9 @@
+== floor 4 with dictated readings: inscription of f66r through the skeleton of the wheel (kostra_p4v)
+   jobs finished 1537 of 1537 (the control job + devices x set x mode); targets ykeeschem, ykeischem
+   control job: found 39, missed 0, no plant 0
+   set   mode    readings patterns devices   configs impossible  open composing ctl found missed no plant
+   main  words       1920       41     384   2950272     125796     0         0     13955      0     1021
+   main  merged      1920       41     384   2950272     148668     0         0     14001      0      975
+   abbr  words       2880      123     384   2950272     125796     0         0     13959      0     1017
+   abbr  merged      2880      123     384   2950272     148668     0         0     14001      0      975
+   all                                1536  11801088     548928     0         0     55916      0     3988

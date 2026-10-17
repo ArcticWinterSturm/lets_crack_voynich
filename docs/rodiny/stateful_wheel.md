@@ -2,7 +2,7 @@
 
 ## Myšlenka
 
-Kolo se otáčí během psaní: po každém písmenu, slově, čtvrtině nebo podle toho, co se zrovna napsalo. Bezstavové kolo latinský nápis na f66r vylučuje už úvahou ([studie a](../studie/f66r_a_latinsky_napis.md)): když `uen mue clef` šifruje `otcheo daiin chty` písmeno po položce, musí `e` na konci `mue` dát konec `daiin`, a ten by musel stát i v `otcheo` a `chty`; nestojí. Kolo se stavem to dovolí. Stránka f66r je pro to nejlepší zkušební kámen, protože má vedle sebe latinku a písmo knihy.
+Kolo se otáčí během psaní: po každém písmenu, slově, čtvrtině nebo podle toho, co se zrovna napsalo. Bezstavové kolo nápis latinkou na f66r vylučuje už úvahou ([studie a](../studie/f66r_a_latinsky_napis.md)): když `uen mue clef` šifruje `otcheo daiin chty` písmeno po položce, musí `e` na konci `mue` dát konec `daiin`, a ten by musel stát i v `otcheo` a `chty`; nestojí. Kolo se stavem to dovolí. Stránka f66r je pro to nejlepší zkušební kámen, protože má vedle sebe latinku a písmo knihy.
 
 ## Jak
 

@@ -1420,15 +1420,25 @@ Otázka ([studie a](studie/f66r_a_latinsky_napis.md); bezstavový model nápis v
 
 **Soubory:** `scripts/f66r_stateful_wheel.py`, `data/f66r_stateful_wheel_run.txt`, `tests/test_f66r_stateful_wheel.py`, `scripts/lamac_f66r.py` (plný běh po střípcích), FAKTA I129.
 
-### Latinský nápis na f66r kostrou kola se stavem (I130)
+### Nápis latinkou na f66r kostrou kola se stavem (I130)
 
-Otázka: složí některá konfigurace kostry kola (`scripts/kostra.py`: 384 zařízení × otočení po řádku / slově knihy / písmenu × každý krok vstupního kruhu × 13 podob švu × písmeno smí psát nic ano/ne × `p`/`f`, `r`/`s` sloučené ano/ne × každý start) některé z 300 čtení latinky pod šipkou na f66r (slovo 1: 15, slovo 2: 4, slovo 3: 5) do nápisu `otcheodaiin chty ykeeschem` / `ykeischem`, latinské slovo → slovo nápisu, s klíčem písmeno → jiná položka? Nuly (3 zamíchaná kola, 5 náhodných cílů) se počítají jen při zásahu rukopisu.
+Otázka: složí některá konfigurace kostry kola (`scripts/kostra.py`: 384 zařízení × otočení po řádku / slově knihy / písmenu × každý krok vstupního kruhu × 13 podob švu × písmeno smí psát nic ano/ne × `p`/`f`, `r`/`s` sloučené ano/ne × každý start) některé z 300 čtení latinky pod šipkou na f66r (slovo 1: 15, slovo 2: 4, slovo 3: 5) do nápisu `otcheodaiin chty ykeeschem` / `ykeischem`, slovo latinkou → slovo nápisu, s klíčem písmeno → jiná položka? Nuly (3 zamíchaná kola, 5 náhodných cílů) se počítají jen při zásahu rukopisu.
 
 **Výsledek: ne.** 0 z 2 950 272 konfigurací nápis nesloží z žádného čtení pro žádný cíl, 0 hledání nedokončených; u 64 524 konfigurací se část čtení nevejde (víc různých písmen než položek, které píšou). Kontrola: zasazený nápis nalezen 14 011×, minut 0×, v 1 004 větvích zasadit nešlo. Patro 0 kostry (tabulka švu, `seam_constraints.py`, 30 výpisů × 4 způsoby nastavení): celé slovo jako jednotka odříznuté ve všech 120 rodinách aspoň v 1 z 5 rozdělení (81 v 5 z 5), kontrola prošla 115 ze 120; písmeno 0 ze 120 při slepé kontrole.
 
 **Meze:** čtení latinky nejisté; homofony, dvě cesty po kole a jiné jednotky mimo test; nápis nemusí být přepis; kombinace pokrytá Rosettou (I129: `uen mue clef`, kruh 2, řez 2/3, bez švu) tu vynechaná, Rosetta zatím 364 ze 715 kusů, 0 zásahů.
 
 **Soubory:** `scripts/kostra_inscription.py`, `scripts/kostra_inscription_report.py`, `data/kostra_inscription_run.txt`, `data/kostra_inscription_report_run.txt`, `scripts/seam_constraints.py`, `data/lamac_seamc_*_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I130.
+
+### Nápis latinkou na f66r kostrou kola, čtení písmeno po písmenu (I131)
+
+Otázka: jako I130, ale se čteními, která RemoteFox nadiktoval po místech: slovo 1 `[uacdj][ea][nu]`, slovo 2 `m[uv][os]` (přeškrtnutá nula spíš ne), slovo 3 `[gca][lI][ea][fp]`. Sada main 1 920 čtení → 41 vzorů rovnosti (klíč neznámý, rozhoduje jen, kde stojí stejné písmeno); sada abbr: nula jako zkratka za 1 až 3 neznámá písmena (`m[uv]` + Z / ZY / ZYX, neznámé písmeno smí být kterékoli, mimo injektivitu), 2 880 čtení → 123 vzorů. Módy: po slovech (slovo → slovo nápisu) a slitě (celé čtení proti celému cíli). 384 zařízení, vše ostatní jako I130, včetně kombinace, kterou I130 nechávala Rosettě.
+
+**Výsledek: ne.** 0 z 11 801 088 konfigurací (2 sady × 2 módy × 2 950 272) nesloží nápis z žádného vzoru pro žádný cíl, 0 hledání nedokončených; u 548 928 konfigurací se část vzorů nevejde (po slovech 125 796, slitě 148 668 na sadu). Kontrola: zasazený nápis nalezen 55 916×, minut 0×, 3 988 větví bez zasazení; kontrolní úloha 39/39. Slova proti dobovým textům (12 jazyků, jednorázové měření bez scriptu): slovo 1 a 2 existují skoro v každém jazyce, třídí jen slovo 3 (`clef` 12× ve střední francouzštině, „klíč“; ostatní čtení nikde nebo šum).
+
+**Meze:** klíč písmeno → jedna položka; homofony, dvě cesty po kole a jiné jednotky mimo test; nápis nemusí být přepis; substituční tabulka párů z prstenců 1 a 3 (`kostra_p4s`) se počítá.
+
+**Soubory:** `scripts/kostra_inscription_variants.py`, `scripts/kostra_inscription_report.py --variants`, `data/kostra_inscription_variants_run.txt`, `data/kostra_inscription_variants_report_run.txt`, `data/kostra_p4v_jobs.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I131.
 
 ## 13. Generátory a síto faktů
 

@@ -13,25 +13,36 @@ Null      none here: kostra_inscription.py computes the nulls only for configura
 Control   the planted configurations of every job (kostra_inscription.control).
 Merged    nothing beyond kostra_inscription.py (ch -> e e, pf and rs folded per configuration).
 
+With --variants: only floor 4 with the dictated readings (kostra_inscription_variants.py, family kostra_p4v), per
+set (main: 1 920 readings in 41 patterns; abbr: struck zero as 1..3 unknown letters, 2 880 readings in 123 patterns)
+x mode (words, merged): configurations, with impossible patterns, open searches, composing, controls.
+
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_inscription_report.py > kostra_inscription_report_run.txt
+PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_inscription_report.py --variants > kostra_inscription_variants_report_run.txt
 """
 
 from __future__ import annotations
 
 import re
+import sys
 import json
 from pathlib import Path
 from collections import Counter
 
 CHECKPOINTS = Path("checkpoints")
 P4_JOBS = 385
+P4V_JOBS = 1537
+P4V_PATTERNS = {"main": (1920, 41), "abbr": (2880, 123)}
 ROSETTA_JOBS = {2: 625, 4: 90}
 DEVICE = re.compile(r"kostra_p4_k(\d)c(\d\d)(copy|signs)(\d)([a-z_0-9]+?)(?:r(nearest|next))?(o4)?\.json$")
 CONFIG = re.compile(r"_(vword|char|line)(\d+)_seam(none|(?:fwd|rev)(?:ov|pr)\d+)_e(\d)_.*_pf(\w+?)_rs(\w+?)_")
 
 
 def main() -> None:
+    if "--variants" in sys.argv[1:]:
+        p4v()
+        return
     seam_floor()
     print()
     p4()
@@ -94,6 +105,41 @@ def p4() -> None:
     print("== space (configurations per value)")
     for key, counter in space.items():
         print(f"   {key:10} " + ", ".join(f"{v} {n}" for v, n in sorted(counter.items())))
+
+
+def p4v() -> None:
+    files = sorted(CHECKPOINTS.glob("kostra_p4v_*.json"))
+    rows: dict[tuple[str, str], Counter] = {}
+    finished = 0
+    check = Counter()
+    for path in files:
+        state = json.loads(path.read_text())
+        finished += bool(state.get("finished"))
+        m = re.search(r"_(main|abbr)_(words|merged)\.json$", path.name)
+        if not m:
+            for c in state.get("control", []):
+                check["no plant" if c["found"] is None else "found" if c["found"] else "missed"] += 1
+            continue
+        row = rows.setdefault((m[1], m[2]), Counter())
+        row["devices"] += 1
+        for c in state.get("control", []):
+            row["no plant" if c["found"] is None else "found" if c["found"] else "missed"] += 1
+        for record in state["configs"].values():
+            row["configs"] += 1
+            row["impossible"] += "impossible" in record
+            hits = record["manuscript"]
+            row["composing"] += any(v for h in hits for r, v in h.items() if r not in ("open", "impossible"))
+            row["open"] += sum(h.get("open", 0) for h in hits)
+    print("== floor 4 with dictated readings: inscription of f66r through the skeleton of the wheel (kostra_p4v)")
+    print(f"   jobs finished {finished} of {P4V_JOBS} (the control job + devices x set x mode); targets ykeeschem, ykeischem")
+    print(f"   control job: found {check['found']}, missed {check['missed']}, no plant {check['no plant']}")
+    print(f"   {'set':5} {'mode':7} {'readings':>8} {'patterns':>8} {'devices':>7} {'configs':>9} {'impossible':>10} {'open':>5} {'composing':>9} {'ctl found':>9} {'missed':>6} {'no plant':>8}")
+    total = Counter()
+    for (which, mode), row in sorted(rows.items(), key=lambda kv: (kv[0][0] != "main", kv[0][1] != "words")):
+        total.update(row)
+        n, k = P4V_PATTERNS[which]
+        print(f"   {which:5} {mode:7} {n:>8} {k:>8} {row['devices']:>7} {row['configs']:>9} {row['impossible']:>10} {row['open']:>5} {row['composing']:>9} {row['found']:>9} {row['missed']:>6} {row['no plant']:>8}")
+    print(f"   {'all':5} {'':7} {'':>8} {'':>8} {total['devices']:>7} {total['configs']:>9} {total['impossible']:>10} {total['open']:>5} {total['composing']:>9} {total['found']:>9} {total['missed']:>6} {total['no plant']:>8}")
 
 
 def rosetta() -> None:
