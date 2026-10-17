@@ -49,6 +49,12 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
                             runner reads its release v<seq> and beats it with the machine, `+dirty` when the
                             tree no longer matches it (the Pi runs from its synced git tree) and then the git
                             revision as the version; the overview marks a machine not on the latest bundle.
+                            A fresh start (systemd, not a re-exec: REEXEC_ENV marks those, so no loop) also
+                            catches up: when `voynich/code/current` names another version than the record (or
+                            there is none), that bundle is installed the same way and the runner re-executes;
+                            only the last order waits for a machine, and one offline across several deploys
+                            could obey it on code that writes no record (bherzet, 17 Oct 2026). A tree in a git
+                            working copy is left alone; a store that does not answer leaves the old code running.
              stop <job>     SIGTERM to one job here; its message returns, not taken here for an hour.
              drain          as `systemctl stop`, the runner ends (maintenance).
              nice <n>       niceness 0..19 for the runner (os.setpriority) and every running job; new jobs
@@ -175,6 +181,7 @@ LOG_EVERY = 60
 METRIC_FAILURE_EVERY = 3600
 LOG_TAIL: deque[str] = deque(maxlen=LOG_LINES)
 CODE_DIR = Path(__file__).resolve().parent
+REEXEC_ENV = "VOYNICH_RUNNER_REEXEC"
 SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py", "f66r_stateful:": "lamac_f66r.py", "sito_stateful:": "sito_stateful.py", "seam_constraints:": "seam_constraints.py", "kostra_p1:": "kostra_fingerprints.py", "kostra_p2:": "kostra_unwind.py", "kostra_p3:": "kostra_alphabet.py", "kostra_p4:": "kostra_inscription.py", "kostra_p4v:": "kostra_inscription_variants.py", "kostra_p4s:": "kostra_inscription_subst.py", "kostra_p5:": "kostra_anneal.py"}
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 # lamac_sito.MEASURE_MARK, not imported: the sieve pulls in every measure module (test_lamac_sito checks they agree)
@@ -220,6 +227,15 @@ def main() -> None:
         log(f"slots {args.slots} -> {free}: " + ("that many cores" if args.all_cores else "one core stays free (RemoteFox 14 Oct)"))
         args.slots = free
     runner = Runner(Api.from_config(), args.slots, args.python, table_topics(), mem_floor_mb=args.mem_floor, all_cores=args.all_cores)
+    if os.environ.pop(REEXEC_ENV, None) is None:
+        try:
+            text = catch_up_code(runner.api, CODE_DIR)
+        except (urllib.error.URLError, OSError, ValueError, EOFError, tarfile.TarError, zlib.error) as error:
+            log(f"code check at start failed, running the code on disk: {type(error).__name__}: {str(error)[:120]}")
+            text = None
+        if text is not None:
+            log(f"{text} at start")
+            reexec()
     runner.paused = runner.api.is_paused()
     runner.version, runner.release = running_version(CODE_DIR)
     log(f"queue {runner.api.url}, machine {runner.api.host}, code {runner.release or '?'} ({runner.version}), slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {available_mb()} MB, floor {args.mem_floor} MB" + (", PAUSED (resume with `lamac_api.py command <host> resume`)" if runner.paused else ""))
@@ -239,12 +255,40 @@ def main() -> None:
             if order == "exit":
                 return
             if order == "exec":
-                log(f"restarting: {sys.executable} {' '.join(sys.argv)}")
-                os.execv(sys.executable, [sys.executable, *sys.argv])
+                reexec()
             runner.round()
         except (urllib.error.URLError, OSError, ValueError) as error:
             log(f"round failed, retrying shortly: {type(error).__name__}: {str(error)[:120]}")
         time.sleep(POLL_SECONDS)
+
+
+def reexec() -> None:
+    """The runner again with the same arguments and the code on its disk, marked so it skips the start's catch-up."""
+    log(f"restarting: {sys.executable} {' '.join(sys.argv)}")
+    os.environ[REEXEC_ENV] = "1"
+    os.execv(sys.executable, [sys.executable, *sys.argv])
+
+
+def catch_up_code(api: Api, scripts: Path) -> str | None:
+    """
+    The bundle `voynich/code/current` installed into `scripts` (install_bundle) when the deployed record beside
+    it names another version or is missing. Nothing for a tree in a git working copy or before the first deploy.
+
+    Returns:
+        The install's answer when it ran (the caller re-executes), None when nothing was to do.
+    """
+    if (scripts.parent / ".git").exists():
+        return None
+    release = api.current_release()
+    if release is None:
+        return None
+    try:
+        record = json.loads(deployed_record(scripts).read_text())
+    except (OSError, ValueError):
+        record = None
+    if isinstance(record, dict) and record.get("version") == release["version"]:
+        return None
+    return install_bundle(api, release["version"], scripts)
 
 
 def slot_cap(all_cores: bool) -> int:
@@ -704,7 +748,8 @@ class Runner:
         self.log_sent, self.log_sent_at = text, time.time()
 
     def start_heartbeats(self, api: Api) -> None:
-        """A daemon thread with its own connection beats every running job each HEARTBEAT_EVERY seconds."""
+        """A daemon thread with its own connection beats every running job each HEARTBEAT_EVERY seconds; the first
+        beat goes with the in-flight record at launch (Api.mark_inflight), so a job shorter than that is seen too."""
         def loop() -> None:
             while True:
                 time.sleep(HEARTBEAT_EVERY)

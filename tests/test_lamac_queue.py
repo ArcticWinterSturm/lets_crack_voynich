@@ -38,6 +38,8 @@ class FakeApi:
     checkpoints: dict[str, dict] = field(default_factory=dict)
     metric_calls: list[tuple] = field(default_factory=list)
     metric_error: Exception | None = None
+    current_error: Exception | None = None
+    current_asked: int = 0
 
     def increment_metric(self, name, value=1, tags=None):
         if self.metric_error is not None:
@@ -108,6 +110,14 @@ class FakeApi:
 
     def put_log(self, text):
         self.kv[f"voynich/log/{self.host}"] = text
+
+    def current_release(self):
+        self.current_asked += 1
+        if self.current_error is not None:
+            raise self.current_error
+        version = self.kv.get("voynich/code/current")
+        manifest = self.kv.get(f"voynich/code/{version}/manifest") if version else None
+        return {"version": version, "seq": manifest.get("seq")} if isinstance(manifest, dict) else None
 
     def fetch_bundle(self, version):
         return self.kv.get(f"voynich/code/{version}"), self.kv.get(f"voynich/code/{version}/manifest")
@@ -1213,6 +1223,124 @@ def test_deploy_order_answers_and_asks_for_an_exec(data_dir, tmp_path, monkeypat
     assert r.obey() == "exec"
     assert api.kv["voynich/command_ack/here"]["text"].startswith("deployed v1: 1 scripts verified")
     assert (scripts / "lamac.py").read_text() == "new lamac"
+
+
+def test_a_short_job_beats_at_launch_and_its_beat_goes_when_it_ends(data_dir):
+    """A job shorter than HEARTBEAT_EVERY (skeleton shards, ~49 s) is seen by the overview from its launch."""
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.beating = True
+    r.round()
+    assert api.heartbeat("jadro_letter_ofr") is not None and "jadro_letter_ofr" in api.inflight()
+    (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
+    procs[0][1].returncode = 0
+    r.round()
+    assert api.heartbeats() == {} and api.inflight() == {} and api.acked == ["r0"]
+
+
+def test_the_in_flight_record_carries_the_first_heartbeat(monkeypatch):
+    puts = []
+    monkeypatch.setattr(lamac_api.Api, "kv_put", lambda self, key, value, ttl=None: puts.append(key))
+    api = Recorded({})
+    object.__setattr__(api, "host", "here")
+    api.mark_inflight("j", "r", 1, "t")
+    assert puts == ["voynich/inflight/j", "voynich/heartbeat/j"]
+
+
+class Execed(Exception):
+    pass
+
+
+def start_runner(api: FakeApi, scripts: Path, monkeypatch, reexec: bool = False) -> tuple[list, list]:
+    """main() up to its first round, the re-exec recorded (with the mark it sets) instead of done."""
+    import argparse
+    execs, rounds = [], []
+    previous = queue.signal.getsignal(queue.signal.SIGTERM)
+    monkeypatch.setenv(queue.REEXEC_ENV, "1")
+    if not reexec:
+        monkeypatch.delenv(queue.REEXEC_ENV)
+    monkeypatch.setattr(queue, "CODE_DIR", scripts)
+    monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=1, all_cores=True, mem_floor=0, python="python3"))
+    monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
+    monkeypatch.setattr(queue, "table_topics", list)
+    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(queue, "POLL_SECONDS", 0)
+    monkeypatch.setattr(Runner, "adopt_running", lambda self: None)
+    monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
+    monkeypatch.setattr(Runner, "round", lambda self: (rounds.append(True), os.kill(os.getpid(), queue.signal.SIGTERM)))
+    monkeypatch.setattr(Runner, "drain", lambda self: None)
+
+    def fake_execv(path, argv):
+        execs.append(os.environ.get(queue.REEXEC_ENV))
+        raise Execed
+
+    monkeypatch.setattr(queue.os, "execv", fake_execv)
+    try:
+        queue.main()
+    except Execed:
+        pass
+    finally:
+        queue.signal.signal(queue.signal.SIGTERM, previous)
+    return execs, rounds
+
+
+def current_bundle(tmp_path: Path, recorded: str | None) -> tuple[FakeApi, Path]:
+    api = bundle_api(tmp_path, {"lamac.py": "new lamac"}, version="v2")
+    api.kv["voynich/code/current"] = "v2"
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "old lamac"})
+    if recorded is not None:
+        queue.record_deployed(scripts, {"version": recorded, "seq": 1, "sha256": queue.installed_hashes(scripts)})
+    return api, scripts
+
+
+@pytest.mark.parametrize("recorded", ["v1", None])
+def test_a_fresh_start_on_old_code_installs_current_and_re_executes(data_dir, tmp_path, monkeypatch, recorded):
+    """Only the last order waits for a machine: one offline across deploys catches up at its start (bherzet, 17 Oct 2026)."""
+    api, scripts = current_bundle(tmp_path, recorded)
+    execs, rounds = start_runner(api, scripts, monkeypatch)
+    assert execs == ["1"] and rounds == []
+    assert (scripts / "lamac.py").read_text() == "new lamac"
+    assert json.loads(queue.deployed_record(scripts).read_text())["version"] == "v2"
+
+
+def test_a_fresh_start_on_current_code_does_nothing(data_dir, tmp_path, monkeypatch):
+    api, scripts = current_bundle(tmp_path, "v2")
+    execs, rounds = start_runner(api, scripts, monkeypatch)
+    assert execs == [] and rounds == [True] and api.current_asked == 1
+    assert (scripts / "lamac.py").read_text() == "old lamac"
+
+
+def test_a_re_executed_runner_does_not_check_again(data_dir, tmp_path, monkeypatch):
+    api, scripts = current_bundle(tmp_path, "v1")
+    execs, rounds = start_runner(api, scripts, monkeypatch, reexec=True)
+    assert execs == [] and rounds == [True] and api.current_asked == 0
+    assert queue.REEXEC_ENV not in os.environ
+
+
+def test_a_git_working_tree_is_not_swapped_at_start(data_dir, tmp_path, monkeypatch):
+    api, scripts = current_bundle(tmp_path, None)
+    (scripts.parent / ".git").mkdir()
+    execs, rounds = start_runner(api, scripts, monkeypatch)
+    assert execs == [] and rounds == [True] and api.current_asked == 0
+    assert (scripts / "lamac.py").read_text() == "old lamac"
+
+
+def test_a_store_that_does_not_answer_at_start_leaves_the_old_code_running(data_dir, tmp_path, monkeypatch):
+    api, scripts = current_bundle(tmp_path, "v1")
+    api.current_error = urllib.error.URLError("down")
+    execs, rounds = start_runner(api, scripts, monkeypatch)
+    assert execs == [] and rounds == [True]
+    assert (scripts / "lamac.py").read_text() == "old lamac"
+    assert any("code check at start failed, running the code on disk: URLError" in line for line in queue.LOG_TAIL)
+
+
+def test_a_deploy_order_re_executes_with_the_mark(data_dir, tmp_path, monkeypatch):
+    api, scripts = current_bundle(tmp_path, "v2")
+    api.send_command("here", "deploy", "v2")
+    monkeypatch.setattr(queue, "install_bundle", lambda api, version, scripts: f"deployed {version}")
+    execs, rounds = start_runner(api, scripts, monkeypatch)
+    assert execs == ["1"] and rounds == []
 
 
 def test_job_messages_carry_the_48_hour_timeout():
