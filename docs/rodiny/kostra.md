@@ -13,11 +13,11 @@ Patra jdou od nejlevnějšího:
 | patro | co se ptá | stav |
 |---|---|---|
 | 0 | tabulka švu proti celým rodinám, bez klíče | hotovo |
-| 1 | otisky mechanismu (šev, drift po řádku) jako rukopis, bez klíče | počítá se |
-| 2 | rukopis rozvinutý na místa kola, lépe než na zamíchaném kole | počítá se |
-| 3 | latinka na řadě sedmnácti po abecedě, bez hledání klíče | počítá se |
-| 4 | nápis latinkou na f66r | 300 čtení a čtení písmeno po písmenu hotovo; substituční tabulka z prstenců 1 a 3 se počítá |
-| 5 | klíč žíhaný pod detektorem jazyka | počítá se |
+| 1 | otisky mechanismu (šev, drift po řádku) jako rukopis, bez klíče | počítá se: 1 683 ze 3 841 kusů |
+| 2 | rukopis rozvinutý na místa kola, lépe než na zamíchaném kole | počítá se: 324 z 1 041 kusů bez prázdného písmene; varianta s jedním prázdným písmenem se zakládá (patro 1 nechává stát hlavně ji) |
+| 3 | latinka na řadě sedmnácti po abecedě, bez hledání klíče | čeká na patro 2 |
+| 4 | nápis latinkou na f66r | 300 čtení a čtení písmeno po písmenu hotovo; substituční tabulka z prstenců 1 a 3 čeká na řadu |
+| 5 | klíč žíhaný pod detektorem jazyka | nepouštěno: kontrola neprošla (zasazený klíč nenajde), hledání klíče nad položkami kola chybí |
 
 ## Kontrola
 
