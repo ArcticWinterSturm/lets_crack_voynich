@@ -845,7 +845,7 @@ def machine_lines() -> list[str]:
         return []
     hosts = sorted(set(KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []) | set(view.occupancy.by_host), key=host_order)
     latest = latest_release(view.latest)
-    lines = [f"   {'kód':<{HOST_WIDTH}} nejnovější {latest} ({view.latest['version']})"] if latest else []
+    lines = [f"   {'code':<{HOST_WIDTH}} latest {latest} ({view.latest['version']})"] if latest else []
     lines += [machine_line(host, view.machines.get(host), time.time(), view.occupancy.on(host), latest) for host in hosts]
     busy, slots, alive = pool_cores(view.machines, view.occupancy)
     return lines + [f"   {'celkem':<{HOST_WIDTH}} počítá {busy} jader z {slots} na {alive} strojích"]
@@ -968,6 +968,13 @@ def behind_latest(beat: dict, latest: str | None) -> bool:
     return latest is not None and beat.get("release") != latest
 
 
+def code_label(beat: dict) -> str:
+    """The machine's code in short: its release, else the git revision it reports (`9dccdc65+dirty`, a runner
+    without a recorded deploy), else "?"."""
+    version = beat.get("version")
+    return beat.get("release") or (version if version and version != "unknown" else "?")
+
+
 def machine_line(host: str, beat: dict | None, now: float, count: int | None = None, latest: str | None = None) -> str:
     """
     One machine from its beat record: its code (`t14 (v37)`, marked when it is not the latest), its running
@@ -980,8 +987,8 @@ def machine_line(host: str, beat: dict | None, now: float, count: int | None = N
     running = beat["running"] if count is None else count
     check = f" (stroj hlásí {beat['running']})" if count is not None and reported_differs(beat, count) else ""
     load = "pozastaven" if beat.get("state") == "paused" else f"běží {running}/{beat['slots']}{check}" + (f" · jader {beat['cores']}" if beat.get("cores") else "")
-    label = f"{host} ({beat.get('release') or '?'})" if latest or beat.get("release") or beat.get("version") else host
-    behind = f" · ≠ nejnovější {latest}" if behind_latest(beat, latest) else ""
+    label = f"{host} ({code_label(beat)})" if latest or beat.get("release") or beat.get("version") else host
+    behind = f" · ≠ latest {latest}" if behind_latest(beat, latest) else ""
     return f"   {label:<{HOST_WIDTH}} {load} · volná paměť {beat['available_mb'] / 1024:.1f} GB · hlásí se před {max(0, now - beat['time']):.0f} s" + (f" · nice {beat['nice']}" if beat.get("nice") is not None else "") + behind
 
 

@@ -430,14 +430,16 @@ def done_cells(done: lamac_prehled.DoneCounts, host: str) -> str:
 
 
 def release_mark(beat: dict, latest: str | None) -> str:
-    """` (v37)` by the machine's name, its long version in the tooltip; in the warning colour when it is not the latest."""
-    release = beat.get("release")
-    if not latest and not release and not beat.get("version"):
+    """
+    ` (v37)` by the machine's name (its git revision without a release, lamac_prehled.code_label), its long
+    version in the tooltip; in the warning colour when it is not the latest.
+    """
+    if not latest and not beat.get("release") and not beat.get("version"):
         return ""
     title = beat.get("version") or "the runner does not report its code (older than the version in the beat)"
     behind = lamac_prehled.behind_latest(beat, latest)
     title += f"; not the latest {latest}" if behind else ""
-    return f'&nbsp;<span class="release{" behind" if behind else ""}" title="{esc(title)}">({esc(release or "?")})</span>'
+    return f'&nbsp;<span class="release{" behind" if behind else ""}" title="{esc(title)}">({esc(lamac_prehled.code_label(beat))})</span>'
 
 
 def reported_mark(beat: dict, count: int) -> str:

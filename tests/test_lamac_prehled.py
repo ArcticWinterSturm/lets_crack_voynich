@@ -624,9 +624,18 @@ def test_sieve_name_carries_the_list_and_the_mark_of_the_measures():
 def test_machine_line_names_the_code_and_marks_a_machine_off_the_latest():
     beat = {"running": 2, "slots": 4, "available_mb": 2048, "time": 100.0, "version": "20261017T131019Z-19d42905", "release": "v37"}
     assert prehled.machine_line("t14", beat, 130.0, latest="v37") == "   t14 (v37)      běží 2/4 · volná paměť 2.0 GB · hlásí se před 30 s"
-    assert prehled.machine_line("t14", beat | {"release": "v36"}, 130.0, latest="v37").endswith("hlásí se před 30 s · ≠ nejnovější v37")
+    assert prehled.machine_line("t14", beat | {"release": "v36"}, 130.0, latest="v37").endswith("hlásí se před 30 s · ≠ latest v37")
     assert prehled.machine_line("t14", beat | {"release": "v37+dirty"}, 130.0, latest="v37").startswith("   t14 (v37+dirty) běží")
-    assert prehled.machine_line("t14", {k: v for k, v in beat.items() if k not in ("version", "release")}, 130.0, latest="v37").endswith("· ≠ nejnovější v37")
+    assert prehled.machine_line("t14", {k: v for k, v in beat.items() if k not in ("version", "release")}, 130.0, latest="v37").endswith("· ≠ latest v37")
     assert prehled.machine_line("t14", beat, 130.0).startswith("   t14 (v37)      běží")
     assert prehled.latest_release({"version": "20261017T131019Z-19d42905", "seq": 37}) == "v37"
     assert prehled.latest_release({"version": "old", "seq": None}) is None and prehled.latest_release(None) is None
+
+
+def test_machine_line_without_a_release_names_the_git_revision_and_stays_off_the_latest():
+    beat = {"running": 0, "slots": 4, "available_mb": 2048, "time": 100.0, "version": "9dccdc65+dirty", "release": None}
+    line = prehled.machine_line("rpi5", beat, 130.0, latest="v1")
+    assert line.startswith("   rpi5 (9dccdc65+dirty) běží") and line.endswith("· ≠ latest v1")
+    assert prehled.machine_line("t14", beat | {"version": "unknown"}, 130.0, latest="v1").startswith("   t14 (?)        běží")
+    assert prehled.code_label({"version": "9dccdc65"}) == "9dccdc65" and prehled.code_label({}) == "?"
+    assert prehled.code_label({"version": "20261017T131019Z-19d42905", "release": "v37"}) == "v37"

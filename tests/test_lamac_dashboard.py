@@ -464,3 +464,13 @@ def test_machines_name_their_code_mark_one_off_the_latest_and_say_the_latest(dat
 def test_no_code_marks_without_a_deploy_or_versions(page):
     machines = section(page, "Machines")
     assert "latest" not in machines and "release" not in machines
+
+
+def test_a_machine_without_a_release_names_its_git_revision_and_is_marked_off_the_latest(data, monkeypatch):
+    view = fake_view()
+    view.machines["vps"] |= {"version": "9dccdc65+dirty", "release": None}
+    view.machines["t14"] = {"running": 0, "slots": 3, "available_mb": 4096, "time": time.time(), "version": "unknown", "release": None}
+    view.latest = {"version": "20261017T150000Z-9dccdc65", "seq": 1}
+    machines = section(render(view, Summaries(data / "summaries.json"), monkeypatch), "Machines")
+    assert '<td>vps&nbsp;<span class="release behind" title="9dccdc65+dirty; not the latest v1">(9dccdc65+dirty)</span></td>' in machines
+    assert '<td>t14&nbsp;<span class="release behind" title="unknown; not the latest v1">(?)</span></td>' in machines
