@@ -35,7 +35,7 @@ import lamac_sito as sito
 import wheel_programs as wp
 import canon_alphabet as canon
 from pathlib import Path
-from multiprocessing import Pool
+from multiprocessing import get_context
 from language_model import Language
 
 PLANT = "k2 below proj_below"
@@ -127,10 +127,14 @@ def manuscript_half() -> tuple[sito.Reference, int]:
 
 def sieve_all(wheel: wp.Wheel, programs: list[wp.Program], plain: list[str], reference: sito.Reference) -> list[dict]:
     """Every program through lamac_sito.sieve against `reference`, each with its own rng (the index of the program)."""
-    SHARED.update(wheel=wheel, plain=plain, reference=reference)
     jobs = list(enumerate(programs))
-    with Pool(WORKERS) as pool:
+    # forkserver, not fork: a fork of the threaded pytest process inherited a held lock and the worker hung for ever (Pi, Python 3.13).
+    with get_context("forkserver").Pool(WORKERS, initializer=share, initargs=(wheel, plain, reference)) as pool:
         return pool.map(sieve_one, jobs, chunksize=4)
+
+
+def share(wheel: wp.Wheel, plain: list[str], reference: sito.Reference) -> None:
+    SHARED.update(wheel=wheel, plain=plain, reference=reference)
 
 
 def sieve_one(job: tuple[int, wp.Program]) -> dict:

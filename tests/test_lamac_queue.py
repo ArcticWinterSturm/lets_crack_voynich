@@ -633,6 +633,37 @@ def test_checkpoint_push_is_throttled_per_job(monkeypatch):
     assert lamac.push_due("job_a")
 
 
+def test_an_unfinished_checkpoint_never_overwrites_a_finished_one_from_outside_the_lease(monkeypatch):
+    """17 Oct 2026: t14's stale copies of nine shards, finished elsewhere, overwrote them on their stop-save."""
+    monkeypatch.setattr(lamac, "PUSHED_AT", {})
+    api = FakeApi(host="t14")
+    api.put_checkpoint_bytes = lambda job, data: api.checkpoints.__setitem__(job, json.loads(data))
+    monkeypatch.setattr(lamac, "_REMOTE", api)
+    finished = {"records": [1, 2], "finished": True}
+    unfinished = json.dumps({"records": [1], "finished": False}).encode()
+
+    api.checkpoints["f66r_1"] = finished
+    with pytest.raises(SystemExit) as stop:
+        lamac.push_checkpoint_bytes("f66r_1", unfinished, force=True)
+    assert stop.value.code == lamac.TAKEN_ELSEWHERE
+    assert api.checkpoints["f66r_1"] == finished
+
+    api.kv["voynich/inflight/f66r_1"] = {"receipt": "r", "host": "vps", "pid": 5}
+    with pytest.raises(SystemExit):
+        lamac.push_checkpoint_bytes("f66r_1", unfinished, force=True)
+    assert api.checkpoints["f66r_1"] == finished
+
+    api.kv["voynich/inflight/f66r_1"] = {"receipt": "r", "host": "t14", "pid": os.getpid()}
+    lamac.push_checkpoint_bytes("f66r_1", unfinished, force=True)
+    assert api.checkpoints["f66r_1"] == {"records": [1], "finished": False}
+
+    lamac.push_checkpoint_bytes("f66r_2", unfinished, force=True)
+    assert api.checkpoints["f66r_2"] == {"records": [1], "finished": False}
+    api.checkpoints["f66r_3"] = {"records": [1], "finished": False}
+    lamac.push_checkpoint_bytes("f66r_3", json.dumps(finished).encode(), force=True)
+    assert api.checkpoints["f66r_3"] == finished
+
+
 def test_lower_topic_job_yields_to_a_waiting_higher_one(data_dir):
     """All slots busy with a sieve shard; a cpu job arrives (higher in the priority): the shard is stopped, its
     message returns once it has saved, and the cpu job takes the slot."""

@@ -274,7 +274,8 @@ def submit_try(api: Api, script: Path, args: list[str], hosts: str | None, ttl: 
     """The script into the store and its line into the topic `urgent`; prints the job's name and how to wait."""
     sha = api.put_scratch(script.read_bytes(), ttl)
     stem = re.sub(r"[^A-Za-z0-9-]", "-", script.stem)
-    name = f"{TRY_PREFIX}{stem}_{time.strftime('%Y%m%dT%H%M%S', time.gmtime())}"
+    # The suffix keeps tries sent within one second apart: same names collided in the runner and left messages in flight with no record.
+    name = f"{TRY_PREFIX}{stem}_{time.strftime('%Y%m%dT%H%M%S', time.gmtime())}_{os.urandom(3).hex()}"
     line = shlex.join(["try:", sha, name, str(timeout), hosts or TRY_ANY_HOST, *args])
     receipt = api.add_jobs([line], TRY_TOPIC)[0]
     print(f"{name}  queued under `{TRY_TOPIC}` ({receipt}), script {sha[:12]} in the store for {ttl} s")

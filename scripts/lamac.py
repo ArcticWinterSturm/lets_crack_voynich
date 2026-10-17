@@ -88,6 +88,7 @@ PREV = {"y", "n", "r", "l", "o", "d", "s"}
 VOWELS = set("aeiou")
 CHECKPOINT_SECONDS = 300
 LOCK_MINUTES = 15
+TAKEN_ELSEWHERE = 3
 STOPPED = 4
 NOT_YET = 5
 STOP_REQUESTED = False
@@ -705,9 +706,28 @@ def push_checkpoint_bytes(job: str, data: bytes, force: bool = False) -> None:
     if api is None or not push_due(job, force):
         return
     try:
+        if would_undo_finished(api, job, data):
+            print("   the store checkpoint is finished (another machine finished the job), an unfinished state does not overwrite it, exiting", flush=True)
+            sys.exit(TAKEN_ELSEWHERE)
         api.put_checkpoint_bytes(job, data)
     except (OSError, ValueError) as error:
         print(f"   checkpoint do store nejde uložit: {str(error)[:100]}", flush=True)
+
+
+def would_undo_finished(api, job: str, data: bytes) -> bool:
+    """
+    Whether pushing this unfinished checkpoint would overwrite a finished one in the store. The process the
+    in-flight record names (host and PID) holds the lease and writes without looking. Any other process may be an
+    older holder whose job was put back and finished elsewhere while it ran on: yield_to_holder lets it write once
+    the finisher has cleared the record. On 17 Oct 2026 t14 lost its heartbeat at 09:52, nine rosetta shards were
+    finished elsewhere by 10:26 and the pause at 10:28 stopped t14's copies, whose stop-save overwrote all nine.
+    """
+    info = api.inflight_record(job)
+    if info and info.get("host") == api.host and str(info.get("pid")) == str(os.getpid()):
+        return False
+    if json.loads(data).get("finished"):
+        return False
+    return api.checkpoint_finished(job)
 
 
 def pid_alive(pid: str) -> bool:
@@ -736,7 +756,7 @@ def yield_to_holder(checkpoint: Path, started_at: str) -> None:
     if other:
         host, pid, started = other
         print(f"   úlohu drží {host} (PID {pid}, od {started}), končím", flush=True)
-        sys.exit(3)
+        sys.exit(TAKEN_ELSEWHERE)
 
 
 def put_status(name: str, text: str, status_dir: Path, force: bool = False) -> None:
