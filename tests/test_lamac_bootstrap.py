@@ -159,6 +159,24 @@ def test_root_gets_a_system_unit(tmp_path):
     assert bootstrap.unit_path(True) == Path("/etc/systemd/system/voynich-lamac-queue.service")
 
 
+def test_install_code_records_the_release_for_the_runner(tmp_path):
+    import lamac_queue
+
+    (tmp_path / "src").mkdir()
+    (tmp_path / "src" / "lamac_queue.py").write_text("print('runner')\n")
+    tarball, manifest = lamac_api.build_bundle(tmp_path / "src", "v1", seq=7)
+    kv = {"voynich/code/current": json.dumps("v1").encode(), "voynich/code/v1": tarball, "voynich/code/v1/manifest": json.dumps(manifest).encode()}
+
+    class FakeStore:
+        def get(self, key):
+            return kv[key]
+
+    scripts = tmp_path / "voynich" / "scripts"
+    bootstrap.install_code(FakeStore(), scripts)
+    assert json.loads((tmp_path / "voynich" / "scripts.deployed.json").read_text()) == {"version": "v1", "seq": 7, "sha256": manifest["sha256"]}
+    assert lamac_queue.running_version(scripts) == ("v1", "v7")
+
+
 def test_code_bundle_with_a_wrong_sha256_is_refused(tmp_path):
     tarball, manifest = make_code_bundle(tmp_path, {"lamac_queue.py": "x = 1\n"})
     assert set(bootstrap.verified_bundle(tarball, manifest["sha256"])) == {"lamac_queue.py"}

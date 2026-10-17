@@ -135,7 +135,24 @@ def install_code(store: Store, scripts: Path) -> str:
     for name, (data, mode) in files.items():
         (scripts / name).write_bytes(data)
         (scripts / name).chmod(mode)
+    record_deployed(scripts, manifest)
     return f"{version}: {len(files)} scripts verified and installed, {len(stale)} stale removed"
+
+
+def deployed_record(scripts: Path) -> Path:
+    """
+    Beside the tree, not in it: a deploy swaps the tree, and in the Pi's git tree a file in scripts/ would
+    make every `lamac_api.py deploy` version `+dirty`. Lives here (stdlib only, runs before the venv) so the
+    runner's deploy and the bootstrap write the same record; lamac_queue imports it.
+    """
+    return scripts.with_name(scripts.name + ".deployed.json")
+
+
+def record_deployed(scripts: Path, manifest: dict) -> None:
+    path = deployed_record(scripts)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps({key: manifest.get(key) for key in ("version", "seq", "sha256")}))
+    tmp.replace(path)
 
 
 def verified_bundle(tarball: bytes, wanted: dict[str, str]) -> dict[str, tuple[bytes, int]]:

@@ -133,6 +133,8 @@ from lamac_api import METRIC_CORES  # noqa: E402
 from lamac_api import METRIC_EVERY  # noqa: E402
 from lamac_api import SKIPPED_TOPIC  # noqa: E402
 from lamac_api import METRIC_CORES_TOTAL  # noqa: E402
+from lamac_bootstrap import deployed_record  # noqa: E402
+from lamac_bootstrap import record_deployed  # noqa: E402
 
 POLL_SECONDS = 20
 REAP_EVERY = 300
@@ -961,19 +963,6 @@ def install_bundle(api: Api, version: str | None, scripts: Path) -> str:
     shutil.rmtree(old)
     record_deployed(scripts, manifest)
     return f"deployed {version}: {len(wanted)} scripts verified, tree swapped"
-
-
-def deployed_record(scripts: Path) -> Path:
-    """Beside the tree, not in it: a deploy swaps the tree, and in the Pi's git tree a file in scripts/ would
-    make every `lamac_api.py deploy` version `+dirty`."""
-    return scripts.with_name(scripts.name + ".deployed.json")
-
-
-def record_deployed(scripts: Path, manifest: dict) -> None:
-    path = deployed_record(scripts)
-    tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps({key: manifest.get(key) for key in ("version", "seq", "sha256")}))
-    tmp.replace(path)
 
 
 def running_version(scripts: Path) -> tuple[str, str | None]:
