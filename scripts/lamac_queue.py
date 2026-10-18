@@ -4,8 +4,9 @@ up to --slots jobs running (never more than the cores minus one: RemoteFox, 14 O
 jedno jádro volný"), takes the next job from the queue whenever a slot frees, and needs no synced folder for the
 queue itself: RemoteFox adds jobs with `lamac_api.py add`, every machine's runner asks the same queue.
 
-Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint is acked (the message leaves the
-           queue), a traceback (exit code above 0) goes to the dead-letter queue with the tail of its .err and
+Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint in the store is acked (the message
+           leaves the queue; a finished copy only on this disk is pushed into the store first, put back when the
+           push fails), a traceback (exit code above 0) goes to the dead-letter queue with the tail of its .err and
            leaves the main queue, a kill (signal: by hand, OOM) is put back for the next free machine; (2) a heartbeat
            into the store for every running job, and its status file into the store for the overview;
            (3) the reaper: a job marked in flight whose heartbeat is gone (the machine died) is put back by
@@ -780,6 +781,11 @@ class Runner:
                 self.api.ack(r.receipt)
                 self.api.clear_inflight(name)
                 log(f"finished {name}, acked in the queue, the result waits to be written up")
+            elif r.proc.returncode == 0:
+                self.api.put_back(r.receipt)
+                self.api.clear_inflight(name)
+                self.failed_at[name] = time.time()
+                log(f"{name} ended without a finished checkpoint in the store, put back into the queue; not taken here for an hour")
             elif r.proc.returncode == TAKEN_ELSEWHERE:
                 self.api.ack(r.receipt)
                 log(f"{name}: another machine took it, leaving it there")
@@ -887,8 +893,29 @@ class Runner:
             log(f"{name}: no heartbeat (last on {info.get('host', '?')}), " + ("put back into the queue" if returned else "message already settled, record deleted"))
 
     def is_finished(self, name: str) -> bool:
-        """A job that ended here: finished on this disk (its last save) or in the store."""
-        return finished(Path("checkpoints") / f"{name}.json") or self.api.checkpoint_finished(name)
+        """
+        A job that ended here: finished in the store, which collect-results reads. A finished copy on this disk
+        alone is pushed into the store first and counts once the store reads back finished; until 18 Oct 2026
+        the local copy was enough, seam_constraints wrote only the disk and 28 result messages hung in collect.
+        """
+        if self.api.checkpoint_finished(name):
+            return True
+        local = Path("checkpoints") / f"{name}.json"
+        if not local.exists():
+            return False
+        data = local.read_bytes()
+        if not json.loads(data).get("finished"):
+            return False
+        try:
+            self.api.put_checkpoint_bytes(name, data)
+            if self.api.checkpoint_finished(name):
+                log(f"{name}: finished only on this disk, pushed into the store")
+                return True
+            why = "the store does not read back finished"
+        except (OSError, ValueError) as error:
+            why = f"{type(error).__name__}: {str(error)[:100]}"
+        log(f"{name}: finished only on this disk and the push into the store failed ({why}); not acked")
+        return False
 
     def finished_before_start(self, name: str) -> bool:
         """A job just taken from the queue: the store decides. A local copy of a job the store does not know is
@@ -1409,16 +1436,6 @@ def solver_list_tag(programs: str | None) -> str:
     """The recipe list of a solver shard in its name: wheel_programs_list.jsonl (or none) = v1, wheel_programs_list_<x>.jsonl = <x>."""
     stem = Path(programs).name.removesuffix(".jsonl") if programs else "wheel_programs_list"
     return "v1" if stem == "wheel_programs_list" else stem.removeprefix("wheel_programs_list_")
-
-
-def finished(checkpoint: Path) -> bool:
-    """Finished, or put aside after being written up (checkpoints/zpracovano, checkpoints/stare)."""
-    for folder in ("zpracovano", "stare"):
-        if (checkpoint.parent / folder / checkpoint.name).exists():
-            return True
-    if not checkpoint.exists():
-        return False
-    return bool(json.loads(checkpoint.read_text()).get("finished"))
 
 
 def status_text(api: Api, name: str) -> str:

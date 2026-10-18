@@ -181,6 +181,9 @@ class FakeApi:
     def checkpoint_state(self, job):
         return self.checkpoints.get(job)
 
+    def put_checkpoint_bytes(self, job, data):
+        self.checkpoints[job] = json.loads(data)
+
     def post_result(self, name, line, status):
         self.results.append({"name": name, "line": line, "status": status})
         return f"v{len(self.results)}"
@@ -334,16 +337,71 @@ def test_heartbeat_and_machine_record(data_dir):
 
 
 
-def test_finished_reads_the_checkpoint_or_the_put_aside_folders(tmp_path: Path):
-    cp = tmp_path / "checkpoints" / "a.json"
-    cp.parent.mkdir()
-    assert not queue.finished(cp)
-    cp.write_text(json.dumps({"finished": True}))
-    assert queue.finished(cp)
-    aside = tmp_path / "checkpoints" / "zpracovano" / "b.json"
-    aside.parent.mkdir()
-    aside.write_text("{}")
-    assert queue.finished(tmp_path / "checkpoints" / "b.json")
+def finish_locally(data_dir, api, state):
+    """One job launched, its checkpoint written only onto this disk, the child ended with exit code 0."""
+    receipt = api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.round()
+    (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps(state))
+    procs[0][1].returncode = 0
+    return r, receipt
+
+
+def test_a_finished_copy_only_on_this_disk_is_pushed_into_the_store_and_then_acked(data_dir, capsys):
+    """18 Oct 2026: seam_constraints wrote only the disk, the runner acked by it and collect found nothing."""
+    api = FakeApi()
+    r, receipt = finish_locally(data_dir, api, {"finished": True, "families": [1]})
+    r.round()
+    assert api.checkpoints["jadro_letter_ofr"] == {"finished": True, "families": [1]}
+    assert api.acked == [receipt] and api.results[0]["name"] == "jadro_letter_ofr" and api.inflight() == {}
+    assert "finished only on this disk, pushed into the store" in capsys.readouterr().out
+
+
+def test_a_failed_push_of_the_local_copy_is_not_acked_and_the_message_goes_back(data_dir, capsys):
+    api = FakeApi()
+
+    def refused(job, data):
+        raise urllib.error.URLError("api down")
+
+    api.put_checkpoint_bytes = refused
+    r, receipt = finish_locally(data_dir, api, {"finished": True})
+    r.round()
+    assert api.acked == [] and api.results == [] and api.inflight() == {}
+    assert [rc for rc, _, _ in api.visible] == [receipt]
+    out = capsys.readouterr().out
+    assert "push into the store failed (URLError" in out and "not acked" in out
+    assert "ended without a finished checkpoint in the store, put back into the queue" in out
+
+
+def test_a_push_the_store_does_not_read_back_finished_is_not_acked(data_dir, capsys):
+    api = FakeApi()
+    api.put_checkpoint_bytes = lambda job, data: None
+    r, receipt = finish_locally(data_dir, api, {"finished": True})
+    r.round()
+    assert api.acked == [] and [rc for rc, _, _ in api.visible] == [receipt]
+    assert "the store does not read back finished" in capsys.readouterr().out
+
+
+def test_an_unfinished_or_put_aside_local_copy_is_not_pushed_nor_acked(data_dir):
+    api = FakeApi()
+    r, receipt = finish_locally(data_dir, api, {"finished": False})
+    (data_dir / "checkpoints" / "zpracovano").mkdir()
+    (data_dir / "checkpoints" / "zpracovano" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
+    r.round()
+    assert api.checkpoints == {} and api.acked == [] and [rc for rc, _, _ in api.visible] == [receipt]
+
+
+def test_an_adopted_job_finished_only_on_this_disk_whose_push_fails_goes_back(data_dir):
+    api = FakeApi()
+    receipt = api.add("jadro: --unit letter --lang ofr")
+    api.take_job("cpu")
+    api.kv["voynich/inflight/jadro_letter_ofr"] = {"receipt": receipt, "host": "here", "pid": 999999, "started": "x"}
+    api.put_checkpoint_bytes = lambda job, data: (_ for _ in ()).throw(OSError("api down"))
+    (data_dir / "checkpoints" / "jadro_letter_ofr.json").write_text(json.dumps({"finished": True}))
+    r, _ = runner(api, slots=0)
+    r.adopt_running()
+    r.round()
+    assert api.acked == [] and api.results == [] and [rc for rc, _, _ in api.visible] == [receipt]
 
 
 def test_checkpoint_progress_orders_states():
