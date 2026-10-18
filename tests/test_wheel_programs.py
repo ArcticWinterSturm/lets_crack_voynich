@@ -7,6 +7,8 @@ import lamac_queue
 import wheel_programs as wp
 from lamac_hruba import ProgramDevice
 
+pytestmark = pytest.mark.integration
+
 
 @pytest.fixture(scope="module")
 def wheel():
@@ -89,23 +91,3 @@ def test_null_is_the_program_on_a_shuffled_wheel(wheel):
     assert null.program == prog and null.n_items == device.n_items
     assert set(null.pieces) != set(device.pieces)
     assert sorted(t for t, _, _ in null.wheel.rings[3]) == sorted(t for t, _, _ in wheel.rings[3])
-
-
-def test_tables_round_trip_through_the_file(wheel, tmp_path):
-    import os
-    path = tmp_path / "t.jsonl"
-    tables = wp.distinct(wheel, max_path=1, second=False)
-    with path.open("w") as f:
-        for key, prog in tables.items():
-            import json
-            f.write(json.dumps({"program": str(prog), "start": prog.start, "path1": prog.path1, "emit1": prog.emit1, "path2": prog.path2, "emit2": prog.emit2, "table": key}) + "\n")
-    back = list(wp.read_tables(path, 0, 1))
-    assert len(back) == len(tables)
-    assert all(key in tables and str(tables[key]) == str(prog) for prog, key in back)
-    assert len(list(wp.read_tables(path, 1, 3))) == len(range(1, len(tables), 3))
-
-
-def test_queue_names_brute_jobs():
-    assert lamac_queue.job_name(["hruba:", "--shard", "3", "--shards", "14", "--lang", "latin"]) == "hruba_3of14_latin"
-
-

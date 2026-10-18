@@ -42,6 +42,7 @@ def test_a_stale_source_or_a_bad_hash_falls_back_to_python(monkeypatch, tmp_path
     assert lib is None and "does not match" in backend
 
 
+@pytest.mark.integration
 @needs_native
 @pytest.mark.parametrize("variant", build_native.VARIANTS, ids=lambda v: v["label"])
 def test_native_scorer_matches_python(variant):
@@ -53,6 +54,7 @@ def test_native_scorer_matches_python(variant):
         assert abs(native - python) < 1e-9
 
 
+@pytest.mark.integration
 @needs_native
 def test_chain_in_chunks_is_the_chain_in_one_go():
     spec = build_native.make_case(build_native.VARIANTS[1])["spec"]

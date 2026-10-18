@@ -90,7 +90,7 @@ import itertools
 import statistics
 from pathlib import Path
 from collections import Counter
-from multiprocessing import Pool
+from multiprocessing import get_context
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
@@ -312,8 +312,13 @@ def imap(function, items: list, workers: int):
     if workers <= 1:
         yield from map(function, items)
         return
-    with Pool(workers) as pool:
+    # forkserver, not fork: a fork of the threaded pytest process inherited a held lock and the worker hung for ever (Pi, Python 3.13).
+    with get_context("forkserver").Pool(workers, initializer=share, initargs=(SHARED,)) as pool:
         yield from pool.imap(function, items, chunksize=1)
+
+
+def share(state: dict) -> None:
+    SHARED.update(state)
 
 
 def sieve_config(config: tuple[int, str, str, str]) -> dict:

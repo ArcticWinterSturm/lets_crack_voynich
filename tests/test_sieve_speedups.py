@@ -21,6 +21,8 @@ import wheel_programs as wp
 from core_gain import cores
 from language_model import Language
 
+pytestmark = pytest.mark.integration
+
 PROGRAMS = 200
 LIST = Path(os.environ.get("VOYNICH_PROGRAMS", Path.home() / "voynich_tables" / "wheel_programs_list.jsonl")).with_name("wheel_programs_list.jsonl")
 

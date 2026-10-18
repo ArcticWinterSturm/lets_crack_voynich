@@ -2,6 +2,7 @@ import os
 import sys
 import json
 import shlex
+import pytest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,6 +23,7 @@ def test_job_name_of_a_shard():
     assert lamac_view.is_job_name("f66r_k2_c23_7of625")
 
 
+@pytest.mark.integration
 def test_a_small_shard_runs_saves_and_resumes(tmp_path, monkeypatch):
     import lamac_f66r
 

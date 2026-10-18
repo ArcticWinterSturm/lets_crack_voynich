@@ -20,6 +20,7 @@ BRANCHES = [
 ]
 
 
+@pytest.mark.integration
 @pytest.mark.parametrize("sk", BRANCHES, ids=lambda sk: sk.name)
 def test_every_plant_unwinds_at_its_true_settings(sk):
     result = kostra.check(sk, n_pages=2)
@@ -100,6 +101,7 @@ def test_plants_unwind_with_reach_and_read(sk):
     assert kostra.check(sk, n_pages=2)["passed"]
 
 
+@pytest.mark.integration
 def test_page_settings_align_without_a_key_up_to_one_offset():
     from collections import Counter
 

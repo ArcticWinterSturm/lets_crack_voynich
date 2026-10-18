@@ -19,6 +19,14 @@ rng, draws, q)` is the q-quantile of a score over such shuffles. `Language.contr
 symbols of held-out text of the language (the last tenth of its text is never trained on), to push through a
 transform and see that the detector still sees it.
 
+Silent set (RemoteFox, 17 Oct 2026: the scribe left out a few letters of the plain text, say the vowels): `silent`
+names classes of the fold that the plain text never writes, dropped from every word after the fold, both from the
+training text and from the held-out text, so the model, `control()` and `fold_text()` all see the text as the
+scribe wrote it. "none" (default, nothing dropped), "vowels" (the classes a e i o u y; under the medieval fold u
+stands for u v w and y is already i), "top<N>" (the N most frequent classes of the group after the fold, counted
+over all its words, held-out text included, ties broken alphabetically). `silent_tag()` gives the suffix a job and
+its checkpoint carry ("", "_sv", "_st<N>").
+
 Run from data/ to print the calibration for some groups:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/language_model.py latin oldczech mhg italianmed > language_model_run.txt
 """
@@ -45,6 +53,18 @@ FOLDS: dict[str, dict[str, str]] = {
 
 HELD_OUT = 0.1
 UNKNOWN_WORD_BITS = 12.0
+VOWELS = frozenset("aeiouy")
+SILENT = re.compile(r"none|vowels|top([1-9]\d*)")
+
+
+def silent_tag(silent: str) -> str:
+    """The suffix of a job and checkpoint name for a silent set: '' for none, '_sv' for vowels, '_st<N>' for top<N>."""
+    match = SILENT.fullmatch(silent)
+    if not match:
+        raise ValueError(f"silent set {silent!r}: none, vowels or top<N>")
+    if silent == "none":
+        return ""
+    return "_sv" if silent == "vowels" else f"_st{match.group(1)}"
 
 
 def strip_diacritics(text: str) -> str:
@@ -72,13 +92,17 @@ def threshold(score: Callable[[Sequence], float], stream: Sequence[Hashable], rn
 
 
 class Language:
-    def __init__(self, group: str, fold: dict[str, str] | str = "none", min_word: int = 1, max_word: int = 12, held_out_from: str | None = None):
+    def __init__(self, group: str, fold: dict[str, str] | str = "none", min_word: int = 1, max_word: int = 12, held_out_from: str | None = None, silent: str = "none"):
         """`held_out_from` names one file of period/ (its stem): that file is never trained on and its whole text is
-        the held-out text, so a control can be drawn from another genre than the model is trained on."""
+        the held-out text, so a control can be drawn from another genre than the model is trained on. `silent`: the
+        classes the plain text never writes (see the module)."""
         self.group = group
         self.fold = FOLDS[fold] if isinstance(fold, str) else dict(fold)
         self.fold_name = fold if isinstance(fold, str) else "custom"
         self.held_out_from = held_out_from
+        self.silent_name = silent
+        self.silent: frozenset[str] = frozenset()
+        self.silent = self._silent_set(silent, held_out_from)
         words = self._words(exclude=held_out_from)
         if not words:
             raise ValueError(f"no words for group {group!r} in period/")
@@ -105,6 +129,18 @@ class Language:
         self.ioc = ioc(stream)
         self.train_symbols = self.n_uni
 
+    def _silent_set(self, silent: str, exclude: str | None) -> frozenset[str]:
+        tag = silent_tag(silent)
+        if not tag:
+            return frozenset()
+        if silent == "vowels":
+            return VOWELS
+        counts = Counter(c for w in self._words(exclude=exclude) for c in w)
+        if exclude:
+            counts.update(c for w in self._words(only=exclude) for c in w)
+        ranked = sorted(counts, key=lambda c: (-counts[c], c))
+        return frozenset(ranked[: int(tag.removeprefix("_st"))])
+
     def _words(self, exclude: str | None = None, only: str | None = None) -> list[str]:
         words = []
         paths = [Path("period") / f"{only}.txt"] if only else sorted(Path("period").glob(f"{self.group}_*.txt"))
@@ -113,7 +149,7 @@ class Language:
                 continue
             text = strip_diacritics(path.read_text(encoding="utf-8", errors="replace").lower())
             for raw in WORD.findall(text):
-                w = self.fold_word(raw)
+                w = self.written(raw)
                 if w:
                     words.append(w)
         return words
@@ -121,9 +157,13 @@ class Language:
     def fold_word(self, word: str) -> str:
         return "".join(self.fold.get(c, c) for c in word)
 
+    def written(self, word: str) -> str:
+        """The word folded, without the silent classes: what the scribe wrote of it."""
+        return "".join(c for c in self.fold_word(word) if c not in self.silent)
+
     def fold_text(self, text: str) -> list[str]:
-        """A text in the language -> stream of classes, spaces dropped (what a decoder would produce)."""
-        return [s for w in WORD.findall(strip_diacritics(text.lower())) for s in self.fold_word(w)]
+        """A text in the language -> stream of classes, spaces and silent classes dropped (what a decoder would produce)."""
+        return [s for w in WORD.findall(strip_diacritics(text.lower())) for s in self.written(w)]
 
     def prob(self, a, b, c) -> float:
         v = len(self.alphabet) + 1
@@ -178,7 +218,8 @@ class Language:
         return stream[start:start + n]
 
     def __repr__(self) -> str:
-        return f"Language({self.group!r}, fold={self.fold_name!r}, alphabet={len(self.alphabet)}, symbols={self.train_symbols}, lexicon={len(self.lexicon)})"
+        silent = f", silent={self.silent_name!r}" if self.silent else ""
+        return f"Language({self.group!r}, fold={self.fold_name!r}{silent}, alphabet={len(self.alphabet)}, symbols={self.train_symbols}, lexicon={len(self.lexicon)})"
 
 
 def main() -> None:

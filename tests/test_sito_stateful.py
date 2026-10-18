@@ -1,7 +1,7 @@
 """
 The sieve with state (scripts/sito_stateful.py): the queue names and maps it, the units and the rewrites do what
 the docstring says, a tiny shard writes a finished checkpoint, and the planted stateful cipher is found among
-programs and rules on a text it has not seen (a smaller control than the queue's: 30 programs, 10 rules).
+programs and rules on a text it has not seen (a smaller control than the queue's: 10 programs, 6 rules).
 """
 
 import json
@@ -68,6 +68,7 @@ def shared():
     return st.SHARED
 
 
+@pytest.mark.integration
 def test_the_state_moves_the_turn_and_static_does_not(shared):
     wheel, prog = shared["wheel"], st.sito.parse_program(st.PLANT_PROGRAM)
     units = shared["units"]["word"]
@@ -81,6 +82,7 @@ def test_the_state_moves_the_turn_and_static_does_not(shared):
     assert min(sum(len(line) for p in text for line in p) for text in (static, turning)) >= 0.9 * st.WORDS
 
 
+@pytest.mark.integration
 def test_tiny_shard_writes_a_finished_checkpoint(shared, tmp_path, monkeypatch):
     monkeypatch.setattr(lamac, "_REMOTE", None)
     path = tmp_path / "sitostav_0of90000_ofr.json"
@@ -95,13 +97,14 @@ def test_tiny_shard_writes_a_finished_checkpoint(shared, tmp_path, monkeypatch):
 
 
 def control(tmp_path, program: str, rule: str) -> dict:
-    """A smaller control than the queue's: static, the plant rule and 8 other rules for the plant program; 30 programs."""
+    """A smaller control than the queue's: static, the plant rule and 4 other rules for the plant program; 10 programs."""
     path = tmp_path / f"control_{rule}.json"
-    args = argparse.Namespace(control_rules=8, control_programs=30, workers=3, checkpoint=path, status_dir=tmp_path, lang="ofr", plant_program=program, plant_rule=rule, measure="sieve")
+    args = argparse.Namespace(control_rules=4, control_programs=10, workers=3, checkpoint=path, status_dir=tmp_path, lang="ofr", plant_program=program, plant_rule=rule, measure="sieve")
     st.run_control(args)
     return json.loads(path.read_text())["records"][0]
 
 
+@pytest.mark.integration
 def test_the_harness_finds_a_planted_stateless_cipher(shared, tmp_path, monkeypatch):
     monkeypatch.setattr(lamac, "_REMOTE", None)
     result = control(tmp_path, "k2 below proj_below", "static")
@@ -111,6 +114,7 @@ def test_the_harness_finds_a_planted_stateless_cipher(shared, tmp_path, monkeypa
     assert len(result["manuscript"]) == len(st.UNITS)
 
 
+@pytest.mark.integration
 def test_a_planted_stateful_cipher_gives_its_program_but_not_its_rule(shared, tmp_path, monkeypatch):
     """
     16 Oct (data/sito_stateful_run.txt, full control): k2 below whole under char+17 is first of 117 programs

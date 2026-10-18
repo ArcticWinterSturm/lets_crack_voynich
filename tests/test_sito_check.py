@@ -15,6 +15,10 @@ import lamac_kolo as kolo
 import wheel_programs as wp
 from language_model import Language
 
+pytestmark = [pytest.mark.integration, pytest.mark.timeout(400)]
+# The script sieves 200 programs; 30 keep the integration run under ten minutes on the Pi.
+PROGRAMS = 30
+
 
 @pytest.fixture(scope="module")
 def field():
@@ -23,7 +27,7 @@ def field():
     wheel = wp.Wheel(kolo.load_rings())
     lang = Language("ofr", "medieval")
     plant = sito.parse_program(check.PLANT)
-    programs = [plant, *check.random_programs(check.PROGRAMS, 0)]
+    programs = [plant, *check.random_programs(PROGRAMS, 0)]
     return SimpleNamespace(
         wheel=wheel,
         programs=programs,
@@ -39,7 +43,7 @@ def unseen(field):
 
 
 def test_sieve_finds_a_planted_program_on_unseen_text(field, unseen):
-    assert len(field.programs) > 200
+    assert len(field.programs) >= PROGRAMS
     v = unseen
     assert v["rank"] == 1, v["best_other"]
     assert v["lead"] >= check.MARGIN

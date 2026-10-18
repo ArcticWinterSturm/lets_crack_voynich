@@ -22,6 +22,9 @@ Verdict   stands out: p <= 0.05 over all steps without k = 0 and every control p
           undetermined: p <= 0.05 under a failed control, or a device without steps.
 Merges    as kostra_unwind --measure v2 (kostra's alphabet, pf and rs folds on both sides, q on the manuscript).
 
+Shared     floor 3 (kostra_alphabet --floor2 kostra_p2v2 --floor2-parts N) joins a split shard with part_count,
+          expected_parts and join_parts of this module; a part not finished yet raises PartNotFinished there.
+
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_p2v2_join.py --shard k4c23copy3proj_abovernearest_g2-4_B > kostra_p2v2_join_run.txt
 """
@@ -55,10 +58,7 @@ def main() -> None:
     n = len(expected)
     print(f"== join of floor 2 parts, measure v2: {args.prefix}_{args.shard}, {n} parts, {sum(len(v) for v in expected)} configurations expected", flush=True)
 
-    joined = Joined()
-    for i in range(1, n + 1):
-        read_part(args.checkpoints / f"{args.prefix}_{args.shard}_{i}of{n}.json", expected[i - 1], joined)
-    check_no_strays(args.checkpoints, args.prefix, args.shard, n)
+    joined = join_parts(args.checkpoints, args.prefix, args.shard, expected)
     print(f"   completeness: {n} distinct parts 1..{n}, all finished, measure v2, {len(joined.cells)} configurations = the shard's list, none duplicated", flush=True)
 
     print_controls(joined)
@@ -75,16 +75,16 @@ def parse_args() -> argparse.Namespace:
     return p.parse_args()
 
 
+def part_count(jobs: Path, prefix: str, shard: str) -> int:
+    """n of the shard's part rows <prefix>_<shard>_<i>of<n> in the jobs file (checked as queue_row does), 0 when it has none (the shard ran whole)."""
+    if not part_rows(jobs, prefix, shard):
+        return 0
+    return int(queue_row(jobs, prefix, shard).part.split("/")[1])
+
+
 def queue_row(jobs: Path, prefix: str, shard: str) -> argparse.Namespace:
     """The options of the shard's part rows (all parts share them but --job and --part), checked to agree."""
-    pattern = re.compile(rf"--job {re.escape(prefix)}_{re.escape(shard)}_(\d+)of(\d+) ")
-    rows = {}
-    with jobs.open() as f:
-        for line in f:
-            m = pattern.search(line)
-            if m:
-                options = parse_row(line)
-                rows[(int(m.group(1)), int(m.group(2)))] = options
+    rows = part_rows(jobs, prefix, shard)
     if not rows:
         raise ValueError(f"no rows of {prefix}_{shard}_<i>of<n> in {jobs}")
 
@@ -100,6 +100,18 @@ def queue_row(jobs: Path, prefix: str, shard: str) -> argparse.Namespace:
     return next(iter(rows.values()))
 
 
+def part_rows(jobs: Path, prefix: str, shard: str) -> dict[tuple[int, int], argparse.Namespace]:
+    """(i, n) -> the parsed options of every row of the jobs file that runs part i of n of the shard."""
+    pattern = re.compile(rf"--job {re.escape(prefix)}_{re.escape(shard)}_(\d+)of(\d+) ")
+    rows = {}
+    with jobs.open() as f:
+        for line in f:
+            m = pattern.search(line)
+            if m:
+                rows[(int(m.group(1)), int(m.group(2)))] = parse_row(line)
+    return rows
+
+
 def parse_row(line: str) -> argparse.Namespace:
     """A kostra_p2 queue row parsed with the options kostra_unwind takes."""
     family, rest = line.split(":", 1)
@@ -111,6 +123,7 @@ def parse_row(line: str) -> argparse.Namespace:
     p.add_argument("--turns", nargs="+", default=list(kostra.TURNS))
     p.add_argument("--empties", nargs="+", default=["no", "yes"])
     p.add_argument("--close-only", action="store_true")
+    p.add_argument("--p1-only", choices=p2.P1_SELECTIONS, default="all")
     p.add_argument("--part")
     p.add_argument("--measure")
     p.add_argument("--max-steps", type=int, default=0)
@@ -118,6 +131,8 @@ def parse_row(line: str) -> argparse.Namespace:
     options = p.parse_args(shlex.split(rest))
     if options.measure != "v2":
         raise ValueError(f"row {options.job} is measure {options.measure}, not v2")
+    if options.close_only:
+        options.p1_only = "close"
     return options
 
 
@@ -127,7 +142,7 @@ def expected_parts(base: kostra.Skeleton, row: argparse.Namespace, checkpoints: 
     data = json.loads(path.read_text())
     if not data.get("finished"):
         raise ValueError(f"floor 1 checkpoint {path} is not finished")
-    standing = p2.standing_of(data, row.close_only)
+    standing = p2.standing_of(data, row.p1_only)
     del data
 
     todo = []
@@ -154,11 +169,28 @@ def expected_parts(base: kostra.Skeleton, row: argparse.Namespace, checkpoints: 
     return [{(key, f"{sk.step}|{name}") for key, sk, name in p2.part_of(todo, f"{i}/{n}")} for i in range(1, n + 1)]
 
 
+def join_parts(checkpoints: Path, prefix: str, shard: str, expected: list[set[tuple[str, str]]]) -> Joined:
+    """
+    The n = len(expected) part checkpoints <prefix>_<shard>_<i>of<n>.json, read one at a time, each checked against
+    its slice of expected_parts, folded into one Joined.
+
+    Raises:
+        PartNotFinished: A part checkpoint is there but not finished.
+        ValueError: A part is incomplete, duplicated, of another measure, or a stray checkpoint of the shard is there.
+    """
+    n = len(expected)
+    joined = Joined()
+    for i in range(1, n + 1):
+        read_part(checkpoints / f"{prefix}_{shard}_{i}of{n}.json", expected[i - 1], joined)
+    check_no_strays(checkpoints, prefix, shard, n)
+    return joined
+
+
 def read_part(path: Path, expected: set[tuple[str, str]], joined: Joined) -> None:
     """One part checkpoint checked against its slice and folded into joined, then dropped."""
     data = json.loads(path.read_text())
     if not data.get("finished"):
-        raise ValueError(f"{path.name} is not finished")
+        raise PartNotFinished(f"{path.name} is not finished")
     if data.get("measure") != "v2":
         raise ValueError(f"{path.name} holds measure {data.get('measure')}")
 
@@ -174,7 +206,7 @@ def read_part(path: Path, expected: set[tuple[str, str]], joined: Joined) -> Non
             seam = cell.split("|")[1].split("_")[2]
             if seam not in record["controls"]:
                 raise ValueError(f"{path.name}: {key} {cell} without the control of {seam}")
-            joined.cells[(key, cell)] = Cell(r["bits"], r["coverage"], tuple(r["null_bits"]), path.name, f"{key} k {cell.replace('|', ' ')}")
+            joined.cells[(key, cell)] = Cell(r["bits"], r["coverage"], tuple(r["null_bits"]), path.name, f"{key} k {cell.replace('|', ' ')}", r["stands_out"])
             got.add((key, cell))
     if got != expected:
         raise ValueError(f"{path.name}: {len(expected - got)} configurations missing, {len(got - expected)} extra (e.g. {sorted(expected ^ got)[:3]})")
@@ -248,6 +280,10 @@ def max_statistic(cells: list[Cell]) -> MaxStatistic:
     return MaxStatistic(best, len(cells), nulls, below, (1 + below) / (1 + len(nulls)), min(nulls) - best.bits)
 
 
+class PartNotFinished(ValueError):
+    """A part of the shard is still running (or waits): the join cannot be made yet."""
+
+
 @dataclass
 class Cell:
     bits: float
@@ -255,6 +291,7 @@ class Cell:
     null_bits: tuple[float, ...]
     part: str
     name: str
+    stands_out: bool = False
 
 
 @dataclass
@@ -288,6 +325,15 @@ class Joined:
 
     def branches(self) -> list[str]:
         return sorted({key for key, _ in self.cells})
+
+    def standing(self) -> dict[str, set[str]]:
+        """Branch key -> the cells 'k|pf_rs_seam_q' floor 2 did not rule out: the cell stands out, or the control of its seam failed (weak)."""
+        out: dict[str, set[str]] = {}
+        for (key, cell), c in self.cells.items():
+            seam = cell.split("|")[1].split("_")[2]
+            if c.stands_out or not self.controls[(key, seam)]["passed"]:
+                out.setdefault(key, set()).add(cell)
+        return out
 
     def select(self, key: str | None, step_wanted) -> list[Cell]:
         out = []

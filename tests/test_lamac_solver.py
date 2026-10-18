@@ -44,6 +44,7 @@ def programs_file(tmp_path_factory):
     return path
 
 
+@pytest.mark.integration
 @pytest.mark.parametrize("cuts", ["23", "23+34"])
 def test_pool_masks_match_the_ladders_decomposition(programs_file, cuts, monkeypatch):
     os.chdir(ROOT / "data")
@@ -107,6 +108,7 @@ def test_tabulated_wheel_is_wheel_branch():
             assert (tables.raw[got] if got >= 0 else None) == text
 
 
+@pytest.mark.integration
 def test_tiny_run_writes_a_finished_checkpoint_and_the_plant_holds(programs_file, tmp_path):
     checkpoint = tmp_path / "solver_c23_ete_tiny_3a_s0.json"
     env = dict(os.environ, PYTHONPATH=str(ROOT / "scripts"), VOYNICH_OFFLINE="1")
@@ -126,6 +128,7 @@ def test_tiny_run_writes_a_finished_checkpoint_and_the_plant_holds(programs_file
     assert status.splitlines()[1].startswith("solver 3a · c23 ete tiny s0 · 100 %")
 
 
+@pytest.mark.integration
 def test_rewrite_plant_holds_with_the_planted_rows(programs_file, tmp_path):
     checkpoint = tmp_path / "solver_c23-12_ete_tiny_3b_s1.json"
     env = dict(os.environ, PYTHONPATH=str(ROOT / "scripts"), VOYNICH_OFFLINE="1")

@@ -6,6 +6,8 @@ import pytest
 import lamac_view
 import lamac_dashboard
 from lamac_view import Row
+from collections import Counter
+from lamac_dashboard import FamilyRow
 from lamac_dashboard import Summaries
 from lamac_view import StoreView
 
@@ -199,7 +201,7 @@ def test_families_in_run_order_with_topics_hosts_and_progress(page):
     rows = active_rows(page)
     assert [re.search(r'family">(.*?)<', r).group(1) for r in rows] == ["Rosetta (f66r stateful)", "sieve with state (fingerprints)", "sieve"]
     rosetta = rows[0]
-    assert "2 cpu" in rosetta and ">next<" in rosetta and "vps 1" in rosetta and "1/625" in rosetta and "end ~" in rosetta
+    assert "2 cpu" in rosetta and ">next<" in rosetta and "vps 1" in rosetta and "1/625" in rosetta and "end ~" not in rosetta
     assert f'href="{lamac_dashboard.WRITEUPS}/stateful_wheel.html"' in rosetta
     assert "1 skipped (parked)" in rows[2] and ">parked<" in rows[2]
     assert "manuscript: 0 composing configs in 0 programs over 1 texts · nulls: 2 configs over 2 texts (1 with any)" in section
@@ -295,10 +297,25 @@ def test_fingerprint_shards_and_the_control_summarise_by_distance_with_gain_over
     ]
 
 
-def test_end_estimate_adds_the_waiting_rounds():
-    running = [Row("a", left=10.0, elapsed=20.0), Row("b", left=20.0, elapsed=10.0)]
-    assert lamac_dashboard.estimate_end(running, 3) == 15.0 + 2 * 30.0
-    assert lamac_dashboard.estimate_end([Row("a")], 3) is None
+def test_family_rate_is_the_drop_over_the_window(tmp_path):
+    counts = tmp_path / "counts.json"
+    now = 100_000.0
+    stale = now - lamac_dashboard.RATE_WINDOW - 60
+    start = now - 3600
+    counts.write_text(json.dumps({"p2v2": [[stale, 500], [start, 100]], "sito": [[now - 60, 9]]}))
+    rows = {
+        "p2v2": FamilyRow("p2v2", running=Counter(vps=2), waiting=Counter(cpu=58, skipped=7)),
+        "sito": FamilyRow("sito", waiting=Counter(cpu=9)),
+        "done": FamilyRow("done"),
+    }
+    rates = lamac_dashboard.family_rates(counts, rows, now)
+    assert rates == {"p2v2": 40 / 3600}
+    assert json.loads(counts.read_text()) == {"p2v2": [[start, 100], [now, 60]], "sito": [[now - 60, 9], [now, 9]]}
+
+
+def test_end_time_has_the_date_only_off_today():
+    assert re.fullmatch(r"\d\d:\d\d", lamac_dashboard.end_time(time.time()))
+    assert re.fullmatch(r"\d{4}-\d\d-\d\d \d\d:\d\d", lamac_dashboard.end_time(time.time() + 2 * 86400))
 
 
 def test_strings_are_escaped(data, monkeypatch):

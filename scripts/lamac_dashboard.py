@@ -48,6 +48,7 @@ from collections.abc import Callable
 
 DEFAULT_OUT = lamac_view.DATA / "lamac_dashboard.html"
 SUMMARY_CACHE = lamac_view.CHECKPOINT_CACHE / "dashboard_summaries.json"
+RATE_WINDOW = 2 * 3600
 SUMMARY_VERSION = 2
 REFRESH_SECONDS = 30
 STORE_DOWN = "the store does not answer: nothing to show"
@@ -124,7 +125,7 @@ def main() -> None:
     view = lamac_view.store()
     notice = record_queue(view, out.with_name(out.name + ".queue_stamp")) if args.record_queue and view is not None else ""
     summaries = Summaries(SUMMARY_CACHE)
-    page = render_page(view, summaries, notice)
+    page = render_page(view, summaries, notice, out.with_name(out.name + ".family_counts.json"))
     summaries.save()
     write_atomically(out, page)
 
@@ -145,8 +146,8 @@ def record_queue(view: StoreView, stamp: Path) -> str:
     return ""
 
 
-def render_page(view: StoreView | None, summaries: Summaries, notice: str = "") -> str:
-    """The whole page; without the store only the header with the notice."""
+def render_page(view: StoreView | None, summaries: Summaries, notice: str = "", counts: Path | None = None) -> str:
+    """The whole page; without the store only the header with the notice. Family rates come from counts, kept between runs."""
     generated = time.time()
     if view is None:
         body = [header_html(None, [], generated, STORE_DOWN)]
@@ -156,12 +157,13 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "") 
     running = running_rows(view)
     store_jobs = view.api.checkpoint_jobs()
     families, order, notes = family_rows(view, store_jobs)
+    rates = family_rates(counts, families, generated) if counts else {}
     body = [
         header_html(view, running, generated, notice),
         machines_html(view, hosts, running),
         core_time_html(view, hosts),
         queue_chart_html(view),
-        families_html(view, families, order, notes, running, store_jobs, summaries),
+        families_html(view, families, order, notes, rates, store_jobs, summaries),
         running_html(running),
     ]
     return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, age_script=AGE_SCRIPT, body="\n".join(part for part in body if part))
@@ -484,7 +486,7 @@ def job_row(r: Row) -> str:
     return f'<tr><td class="job">{esc(r.name)}</td><td>{esc(r.phase_text or "no status yet")}</td>{progress}<td class="times">{esc(left)}</td><td class="times">{esc(state)}</td></tr>'
 
 
-def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str], notes: list[str], running: list[Row], store_jobs: list[str], summaries: Summaries) -> str:
+def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str], notes: list[str], rates: dict[str, float], store_jobs: list[str], summaries: Summaries) -> str:
     """
     The queue by topic in run order, then one table row per active family (running or waiting), in the order
     the runners get to it, with the numbers of its checkpoints so far under it; the finished families folded below.
@@ -501,7 +503,7 @@ def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str],
         head = "<tr><th>family</th><th>running now</th><th>waiting</th><th>next</th><th>done / all</th><th>last done</th><th>DLQ</th><th></th></tr>"
         body = []
         for r in active:
-            body.append(family_row(r, [x for x in running if family_of_name(x.name) == r.key]))
+            body.append(family_row(r, rates.get(r.key)))
             known = program_of(r.key)
             if known and known.numbers and (r.running or r.first is not None):
                 numbers = family_numbers(list(family_checkpoints(view, r.key.split(" ", 1)[0] + "_", store_jobs, summaries).values()))
@@ -519,7 +521,7 @@ def family_rank(r: FamilyRow) -> tuple:
     return (1 if r.running else 2, r.key)
 
 
-def family_row(r: FamilyRow, running: list[Row]) -> str:
+def family_row(r: FamilyRow, rate: float | None) -> str:
     """One active family: hosts, topics, queue place, progress with the end estimated, last done, DLQ, write-up."""
     from lamac_api import SKIPPED_TOPIC
 
@@ -532,8 +534,7 @@ def family_row(r: FamilyRow, running: list[Row]) -> str:
     else:
         nxt = "running" if r.running else "parked"
     total = planned(r)
-    eta = estimate_end(running, sum(n for t, n in r.waiting.items() if t != SKIPPED_TOPIC)) if running else None
-    end = "" if eta is None else f' <span class="sub">end ~{time.strftime("%H:%M", time.localtime(time.time() + 60 * eta))}</span>'
+    end = f' <span class="sub">end ~{end_time(time.time() + remaining(r) / rate)}</span>' if rate and rate > 0 else ""
     progress = f'{bar_div(100 * len(r.done) / max(1, total))}<span class="pct">{len(r.done):,}/{total:,}</span>{end}'
     dlq = f'<span class="warn">{r.dlq}</span>' if r.dlq else ""
     return (
@@ -593,17 +594,40 @@ def refresh_store_copies(view: StoreView, jobs: list[str], summaries: Summaries)
         tmp.replace(path)
 
 
-def estimate_end(running: list[Row], waiting: int) -> float | None:
+def family_rates(path: Path, rows: dict[str, FamilyRow], now: float) -> dict[str, float]:
     """
-    Minutes to the family's end: the mean time left of its running jobs, plus the waiting jobs in rounds of as
-    many as run now, each round as long as a running job's whole run (elapsed + left). None without numbers.
+    Jobs per second each active family went down by over RATE_WINDOW, from its remaining counts kept in path
+    between runs (older samples dropped); none for a family whose samples span less than half the window.
     """
-    timed = [r for r in running if r.left is not None and r.elapsed is not None]
-    if not timed:
-        return None
-    left = sum(r.left for r in timed) / len(timed)
-    whole = sum(r.left + r.elapsed for r in timed) / len(timed)
-    return left + math.ceil(waiting / len(running)) * whole
+    try:
+        kept = json.loads(path.read_text())
+    except (OSError, ValueError):
+        kept = {}
+
+    rates, history = {}, {}
+    for key, r in rows.items():
+        if not r.active:
+            continue
+        samples = [s for s in kept.get(key, []) if now - s[0] <= RATE_WINDOW]
+        if samples and now - samples[0][0] >= RATE_WINDOW / 2:
+            rates[key] = (samples[0][1] - remaining(r)) / (now - samples[0][0])
+        history[key] = [*samples, [now, remaining(r)]]
+
+    write_atomically(path, json.dumps(history))
+    return rates
+
+
+def remaining(r: FamilyRow) -> int:
+    """Jobs the family still has to run: running plus waiting, parked ones left out."""
+    from lamac_api import SKIPPED_TOPIC
+
+    return sum(r.running.values()) + sum(n for t, n in r.waiting.items() if t != SKIPPED_TOPIC)
+
+
+def end_time(moment: float) -> str:
+    """HH:MM of the moment, with the date in front when it is not today."""
+    when = datetime.datetime.fromtimestamp(moment)
+    return when.strftime("%H:%M" if when.date() == datetime.date.today() else "%Y-%m-%d %H:%M")
 
 
 def family_numbers(summaries: list[dict]) -> list[str]:

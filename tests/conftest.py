@@ -7,7 +7,7 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 os.environ["VOYNICH_OFFLINE"] = "1"
-os.chdir(ROOT / "data")
+INTEGRATION_TIMEOUT = 120
 
 
 def pytest_addoption(parser):
@@ -16,9 +16,15 @@ def pytest_addoption(parser):
 
 def pytest_configure(config):
     config.addinivalue_line("markers", "slow: minutes long; run with --slow")
+    # The xdist controller collects nothing; its cwd is where the workers start and resolve `tests` from.
+    if not getattr(config.option, "numprocesses", None) or os.environ.get("PYTEST_XDIST_WORKER"):
+        os.chdir(ROOT / "data")
 
 
 def pytest_collection_modifyitems(config, items):
+    for item in items:
+        if "integration" in item.keywords and item.get_closest_marker("timeout") is None:
+            item.add_marker(pytest.mark.timeout(INTEGRATION_TIMEOUT))
     if config.getoption("--slow"):
         return
     skip = pytest.mark.skip(reason="slow; run with --slow")

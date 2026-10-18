@@ -1,0 +1,1 @@
+^(kostra_p3_latin_k2c23copy4first2rnearest_g2\-4_B)$

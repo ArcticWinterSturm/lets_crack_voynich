@@ -44,6 +44,10 @@ Queue     `kostra_p2: --job NAME --ring R --cut C --family F --out O --emit E --
           shard only). The e1 branch over the close configurations of floor 1 only: --write-e1-jobs
           (data/kostra_p2e1_jobs.txt, rows --turns vword --empties yes --close-only), each shard in parts of at most
           PART_CONFIGS configurations (--part i/n, jobs kostra_p2e1_<shard>_<i>of<n>; floor 3 joins them with --floor2-parts).
+          Measure v2 over reach next and read over4: --write-nx-jobs (data/kostra_p2v2nx_close_jobs.txt and
+          data/kostra_p2v2nx_weak_jobs.txt, rows --p1-only close|weak, see write_nx_jobs).
+Selection --p1-only close|weak|all (default all, as before): of what floor 1 left standing only the close
+          configurations, only the weak ones (far under a failed control), or both; --close-only = --p1-only close.
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_unwind.py --check > kostra_unwind_run.txt
@@ -56,6 +60,7 @@ import sys
 import json
 import math
 import time
+import shlex
 import random
 import argparse
 import statistics
@@ -80,6 +85,13 @@ JOBS = DATA / "kostra_p2_jobs.txt"
 JOBS_E1 = DATA / "kostra_p2e1_jobs.txt"
 PART_CONFIGS = 60
 MEASURES = ("v1", "v2")
+P1_SELECTIONS = ("all", "close", "weak")
+NX_JOBS = {only: DATA / f"kostra_p2v2nx_{only}_jobs.txt" for only in ("close", "weak")}
+NX_DIR = DATA / "kostra_p2v2nx"
+NX_PART_CONFIGS = 18
+NX_SPLIT_ABOVE = 180
+NX_SECONDS_PER_CONFIG = 150
+PI_SLOWDOWN = 3
 NULL_WHEELS_V2 = 19
 EM_FINAL_ITERS = 60
 
@@ -91,6 +103,9 @@ def main() -> None:
         return
     if args.write_e1_jobs:
         write_e1_jobs()
+        return
+    if args.write_nx_jobs:
+        write_nx_jobs()
         return
 
     lamac.install_stop()
@@ -105,16 +120,23 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--empties", nargs="+", default=["no", "yes"], choices=("no", "yes"))
     p.add_argument("--check", action="store_true", help="the controls of the shard only (the Pi check before the pool)")
     p.add_argument("--all", action="store_true", help="every configuration, not only what floor 1 left standing")
-    p.add_argument("--close-only", action="store_true", help="of what floor 1 left standing only the close configurations (not the weak ones)")
+    p.add_argument("--p1-only", choices=P1_SELECTIONS, default="all", help="of what floor 1 left standing: all, only the close configurations, or only the weak ones (far, under a failed control)")
+    p.add_argument("--close-only", action="store_true", help="the same as --p1-only close (the rows of kostra_p2e1)")
     p.add_argument("--part", default=None, help="i/n: the i-th of n parts of the shard's configurations (ordered by branch and seam, so a part carries few controls)")
     p.add_argument("--measure", choices=MEASURES, default="v1", help="v1: item entropy on the histogram alignment against NULL_WHEELS; v2: see the module")
     p.add_argument("--max-steps", type=int, default=0)
     p.add_argument("--pages", type=int, default=MANUSCRIPT_PAGES, help="about this many pages of the form, by stride (0 = all)")
     p.add_argument("--write-jobs", action="store_true")
     p.add_argument("--write-e1-jobs", action="store_true", help=f"rows of the e1 branch over the close configurations into {JOBS_E1.name}, from the local floor 1 checkpoints")
+    p.add_argument("--write-nx-jobs", action="store_true", help="measure v2 rows of reach next and read over4, close and weak apart, from the local floor 1 checkpoints (see the module)")
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
-    return p.parse_args()
+    args = p.parse_args()
+    if args.close_only:
+        if args.p1_only == "weak":
+            raise ValueError("--close-only with --p1-only weak")
+        args.p1_only = "close"
+    return args
 
 
 def run(args: argparse.Namespace) -> None:
@@ -123,7 +145,7 @@ def run(args: argparse.Namespace) -> None:
     if state.setdefault("measure", args.measure if not state["branches"] else "v1") != args.measure:
         raise ValueError(f"the checkpoint holds measure {state['measure']}, not {args.measure}: another --job or --checkpoint")
     base = kostra.from_args(args)
-    standing = None if args.all or args.check else floor1_standing(base, args.close_only)
+    standing = None if args.all or args.check else floor1_standing(base, args.p1_only)
     print(
         f"== floor 2, unwinding: device {base.device_name}, group {base.group}, form {base.form}; configurations from floor 1: {'all' if standing is None else sum(len(v) for v in standing.values())}",
         flush=True,
@@ -201,8 +223,8 @@ def run(args: argparse.Namespace) -> None:
     p1.save(args, state, True, started_at, force=True)
 
 
-def floor1_standing(base: kostra.Skeleton, close_only: bool = False) -> dict[tuple[str, str], set[str]]:
-    """(branch key, step) -> the configurations floor 1 did not rule out (close, or far under a failed control; close only with close_only)."""
+def floor1_standing(base: kostra.Skeleton, only: str = "all") -> dict[tuple[str, str], set[str]]:
+    """(branch key, step) -> the configurations floor 1 did not rule out (close, or far under a failed control), of them only as standing_of says."""
     path = Path("checkpoints") / f"kostra_p1_{base.device_name}_g{base.group}_{base.form}.json"
     lamac.pull_checkpoint(path)
     if not path.exists():
@@ -210,18 +232,29 @@ def floor1_standing(base: kostra.Skeleton, close_only: bool = False) -> dict[tup
     data = json.loads(path.read_text())
     if not data.get("finished"):
         raise ValueError(f"floor 1 checkpoint {path} is not finished")
-    return standing_of(data, close_only)
+    return standing_of(data, only)
 
 
-def standing_of(data: dict, close_only: bool = False) -> dict[tuple[str, str], set[str]]:
+def standing_of(data: dict, only: str = "all") -> dict[tuple[str, str], set[str]]:
+    """
+    What floor 1 left standing in its checkpoint data, (branch key, step) -> configuration names.
+
+    Args:
+        data: A finished floor 1 checkpoint.
+        only: "all": close, or far under a failed control of the seam; "close": the close ones only (also under a
+            failed control); "weak": far under a failed control only. close and weak split all.
+    """
+    if only not in P1_SELECTIONS:
+        raise ValueError(f"floor 1 selection {only!r}, not one of {P1_SELECTIONS}")
+
     out: dict[tuple[str, str], set[str]] = {}
     for key, record in data["branches"].items():
         for k, row in record.get("steps", {}).items():
             if "impossible" in row:
                 continue
             for name, v in row.items():
-                seam = name.split("_")[2]
-                if v["close"] or (not close_only and not record["controls"]["seams"][seam]["passed"]):
+                weak = not v["close"] and not record["controls"]["seams"][name.split("_")[2]]["passed"]
+                if (only != "weak" and v["close"]) or (only != "close" and weak):
                     out.setdefault((key, k), set()).add(name)
     return out
 
@@ -462,7 +495,7 @@ def write_e1_jobs() -> None:
         data = json.loads(path.read_text())
         if not data.get("finished"):
             continue
-        n = sum(len(v) for (key, _), v in standing_of(data, close_only=True).items() if key == "vword_e1")
+        n = sum(len(v) for (key, _), v in standing_of(data, "close").items() if key == "vword_e1")
         if n:
             configs += n
             shards += 1
@@ -472,6 +505,93 @@ def write_e1_jobs() -> None:
                 rows.append(f"{FAMILY}: --job {FAMILY}e1_{shard}_{i}of{parts}{rest} --turns vword --empties yes --close-only --part {i}/{parts}")
     JOBS_E1.write_text("# kostra_unwind.py (floor 2), branch vword e1 (keys may take items that write nothing): only the configurations floor 1 found close\n" + "\n".join(rows) + "\n")
     print(f"{len(rows)} job rows ({shards} shards), {configs} close configurations, into {JOBS_E1}")
+
+
+def write_nx_jobs() -> None:
+    """
+    Measure v2 rows of reach next and read over4 under reach nearest or next (reach nearest, read angle went first,
+    kostra_p2v2_jobs.txt; under reach at the branch vword e0 leaves nothing standing in floor 1): branch vword e0,
+    devices with state only (more than one step of kostra.steps, as kostra_alphabet.is_stateless; it does not depend on
+    group and form, so it is computed once per device), shards whose floor 1 checkpoint is here and finished (a branch
+    that cannot write the letters left nothing standing in floor 1, so it gets no row). The close
+    configurations of floor 1 into NX_JOBS["close"], the weak ones into NX_JOBS["weak"], jobs
+    kostra_p2v2_<close|weak>_<shard>, a shard of more than NX_SPLIT_ABOVE configurations in parts of about
+    NX_PART_CONFIGS (_<i>of<n>, --part i/n; kostra_p2v2_join.py --prefix kostra_p2v2_<close|weak>), the check row
+    first. Every shard with its configurations and n, or not_yet, into NX_DIR/parts_<time>.txt with the totals.
+    """
+    stamp = time.strftime("%Y%m%dT%H%M")
+    rows: dict[str, list[str]] = {only: [] for only in NX_JOBS}
+    listing, totals, check = [], Counter(), None
+    stateful: dict[str, bool] = {}
+    for row in p1.job_lines():
+        options = p1_row_options(row)
+        if options.reach == "at" or (options.reach, options.read) == ("nearest", "angle"):
+            continue
+        branch = replace(kostra.from_args(options), turn="vword", empty=False)
+        if branch.device_name not in stateful:
+            stateful[branch.device_name] = len(kostra.steps(kostra.Device(branch))) > 1
+        if not stateful[branch.device_name]:
+            continue
+
+        totals["stateful"] += 1
+        shard = options.job.removeprefix(f"{p1.FAMILY}_")
+        data = finished_checkpoint(DATA / "checkpoints" / f"{options.job}.json")
+        if data is None:
+            listing.append(f"{shard} - not_yet - -")
+            continue
+        totals["finished"] += 1
+        rest = row.split(options.job, 1)[1] + " --turns vword --empties no --measure v2"
+        check = check or rest
+        for only, out in rows.items():
+            n = sum(len(v) for (key, _), v in standing_of(data, only).items() if key == "vword_e0")
+            parts = 0 if not n else 1 if n <= NX_SPLIT_ABOVE else math.ceil(n / NX_PART_CONFIGS)
+            job = f"{FAMILY}v2_{only}_{shard}"
+            if parts == 1:
+                out.append(f"{FAMILY}: --job {job}{rest} --p1-only {only}")
+            elif parts > 1:
+                out.extend(f"{FAMILY}: --job {job}_{i}of{parts}{rest} --p1-only {only} --part {i}/{parts}" for i in range(1, parts + 1))
+            totals[f"{only} configs"] += n
+            listing.append(f"{shard} {only} finished {n} {parts}")
+        del data
+    if check is None:
+        raise ValueError("no finished floor 1 checkpoint of a stateful next / over4 shard here")
+
+    lines = [f"stateful shards of reach next / read over4 (vword e0) {totals['stateful']}, floor 1 finished here {totals['finished']}"]
+    scale = totals["stateful"] / totals["finished"] if totals["finished"] else 0.0
+    for only, path in NX_JOBS.items():
+        path.write_text(
+            f"# kostra_unwind.py (floor 2, measure v2), reach next / read over4, devices with state, vword e0, only the {only} configurations of floor 1;"
+            f" the check row first, then the shards whose floor 1 finished (list {NX_DIR.name}/parts_{stamp}.txt)\n"
+            + "\n".join([f"{FAMILY}: --job {FAMILY}v2_{only}_check{check} --check", *rows[only]])
+            + "\n"
+        )
+        configs = totals[f"{only} configs"]
+        hours = configs * NX_SECONDS_PER_CONFIG / 3600
+        lines.append(
+            f"{only}: {1 + len(rows[only])} rows into {path.name}, {configs} configurations, ~{hours:.0f} core-h at {NX_SECONDS_PER_CONFIG} s (Pi ~{hours * PI_SLOWDOWN:.0f});"
+            f" extrapolated to all {totals['stateful']} shards ~{configs * scale:.0f} configurations, ~{hours * scale:.0f} core-h"
+        )
+    NX_DIR.mkdir(exist_ok=True)
+    header = "\n".join(f"# {line}" for line in lines)
+    columns = "# shard  selection  floor1  configurations  parts (0: no row, 1: the whole shard, n: parts _<i>of<n>)"
+    (NX_DIR / f"parts_{stamp}.txt").write_text("\n".join([header, columns, *listing]) + "\n")
+    print("\n".join(lines))
+
+
+def p1_row_options(row: str) -> argparse.Namespace:
+    """The job name and device options of a floor 1 queue row."""
+    p = argparse.ArgumentParser()
+    kostra.add_arguments(p)
+    p.add_argument("--job")
+    return p.parse_args(shlex.split(row.split(":", 1)[1]))
+
+
+def finished_checkpoint(path: Path) -> dict | None:
+    """The checkpoint data when it is here and finished, else None."""
+    if not path.exists():
+        return None
+    data = json.loads(path.read_text())
+    return data if data.get("finished") else None
 
 
 if __name__ == "__main__":

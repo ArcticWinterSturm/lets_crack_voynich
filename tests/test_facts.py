@@ -3,6 +3,8 @@ from facts import FACTS
 from facts import score
 from facts import reference_texts
 
+pytestmark = pytest.mark.integration
+
 TEXTS = reference_texts()
 
 

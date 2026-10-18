@@ -40,6 +40,7 @@ def test_parse_program_is_the_inverse_of_str():
         assert str(sito.parse_program(code)) == code
 
 
+@pytest.mark.integration
 def test_known_program_passes_the_gate_on_five_seeds():
     """The only program known to be right must never fall out as degenerate: its margin over the threshold is
     printed, and the gate must stay open on every seed and key (the side agent's warning of 15 Oct)."""
@@ -182,6 +183,7 @@ class TranscriptionPieces(sito.Pieces):
         return tuple(GLYPHS.findall(piece)) if piece else None
 
 
+@pytest.mark.integration
 def test_one_homophone_is_the_plain_sieve_and_v3_only_converts_it(wheel_and_plain):
     """
     The enciphered text of k2 below proj_below (seed 7, key by use) cut as before v3 still has the hash it had
@@ -214,6 +216,7 @@ def test_homophones_need_a_tag(monkeypatch):
 TRANSCRIPTION_ONLY = {"ch", "t", "f", "ckh", "cth", "cph", "cfh", "ii", "iii", "iiii", "g", "c", "h"}
 
 
+@pytest.mark.integration
 def test_manuscript_and_cipher_are_in_one_alphabet(wheel_and_plain):
     """Before v3 the book was in the alphabet of the transcription (ch, merged sh -> ch) and the cipher in the wheel's (e e, sh, t)."""
     wheel, plain, _ = wheel_and_plain

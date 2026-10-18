@@ -1,0 +1,6 @@
+== floor 3, alphabet on the row: device k2c23copy4wholernearest, group 2-4, form B, language latin without silent set none (control planted without vowels); 14008 readings (alphabet x orientation x page offset), the TOP 20 of the prescore by Viterbi, chosen on the even pages
+   control vword_e0 seamfwdov60      k0 47: bits even/odd/hands 3.05/3.09/3.09 (nulls 3.22/3.23/3.23 | 3.33/3.37/3.37 | 3.00/3.02/3.02), reading ['abcefgilmnopqrstv', 'rev'], letters right 6%: FAILED
+   control vword_e0 seamfwdov80      k0 14: bits even/odd/hands 3.02/3.01/3.01 (nulls 3.25/3.33/3.33 | 3.31/3.34/3.34 | 3.01/3.02/3.02), reading ['abcdefgilmnoqrstv', 'fwd'], letters right 13%: FAILED
+   control vword_e0 seamfwdov100     k0 62: bits even/odd/hands 2.99/3.00/3.00 (nulls 3.22/3.35/3.35 | 3.29/3.36/3.36 | 2.97/3.02/3.02), reading ['abcdefghilnoprstv', 'rev'], letters right 5%: FAILED
+   control vword_e0 seamfwdpr60      k0 60: bits even/odd/hands 3.07/3.09/3.09 (nulls 3.28/3.33/3.33 | 3.37/3.48/3.48 | 3.01/3.07/3.07), reading ['abcdefghilmnoprtv', 'fwd'], letters right 2%: FAILED
+# stopped after 4 of 13 controls (local run cut short on the Pi; the full check is queued as try_p3-silent-try_20261018T145622_936437)

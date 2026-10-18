@@ -2,6 +2,7 @@ import sys
 import json
 import time
 import shlex
+import pytest
 import hashlib
 import tempfile
 from pathlib import Path
@@ -117,6 +118,7 @@ def test_a_try_that_overruns_its_timeout_is_killed_and_reported(data_dir):  # no
     assert leftover_folders("try_slow_1") == []
 
 
+@pytest.mark.integration
 def test_a_paused_try_goes_back_into_the_queue(data_dir, monkeypatch):  # noqa: F811
     monkeypatch.setattr(queue, "DRAIN_SECONDS", 10)
     monkeypatch.setattr(queue, "stop_orphans", lambda *args, **kwargs: [])

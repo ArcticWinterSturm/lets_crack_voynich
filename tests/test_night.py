@@ -1,3 +1,4 @@
+import pytest
 import random
 from gen_e import BEST
 from gen_e import generate
@@ -28,6 +29,7 @@ def test_covered_counts_positions_inside_repeated_runs():
     assert covered(words, 4) == 0
 
 
+@pytest.mark.integration
 def test_solver_recovers_a_simple_substitution_from_a_random_start():
     rng = random.Random(1)
     words = read_text("latin_platearius_practica")
@@ -43,6 +45,7 @@ def test_solver_recovers_a_simple_substitution_from_a_random_start():
     assert recovered >= 0.95
 
 
+@pytest.mark.integration
 def test_recipe_without_content_passes_most_facts():
     text = generate(voynich_paragraphs("B"), random.Random(7), *BEST)
     passed = sum(ok for _, ok in score(text).values())

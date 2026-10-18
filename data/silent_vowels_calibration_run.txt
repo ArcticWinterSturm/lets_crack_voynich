@@ -1,0 +1,14 @@
+== vowels dropped at random from 6000 held-out letters of latin (medieval fold), 100 shuffles per threshold (5 % quantile)
+      p model                              letters   bits threshold  margin  language?
+    0.0 (a) trigram, no silent set            4000   3.20      4.44   +1.24  yes
+    0.0 (b) floor 3 bigrams BASE, no set      3975   3.42      4.41   +0.99  yes
+    0.1 (a) trigram, no silent set            4000   3.32      4.48   +1.16  yes
+    0.1 (b) floor 3 bigrams BASE, no set      3973   3.50      4.45   +0.95  yes
+    0.3 (a) trigram, no silent set            4000   3.65      4.61   +0.96  yes
+    0.3 (b) floor 3 bigrams BASE, no set      3966   3.72      4.57   +0.85  yes
+    0.6 (a) trigram, no silent set            4000   4.26      4.95   +0.69  yes
+    0.6 (b) floor 3 bigrams BASE, no set      3963   4.18      4.89   +0.72  yes
+    1.0 (a) trigram, no silent set            3223   5.80      6.09   +0.29  yes
+    1.0 (b) floor 3 bigrams BASE, no set      3182   5.38      5.97   +0.59  yes
+    1.0 (a) trigram, silent vowels            3223   3.22      3.61   +0.38  yes
+    1.0 (b) floor 3 bigrams BASE, vowels      3182   3.16      3.45   +0.30  yes

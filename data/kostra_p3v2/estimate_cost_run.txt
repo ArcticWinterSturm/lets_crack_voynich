@@ -1,0 +1,12 @@
+nearest after floor 2 v2: shards 370, lower floor finished 358, not yet 12
+   over the finished: configurations standing 0, seam variants (controls) 0
+   per silent set and language: 0.0 core-h on the Pi at 136 s; x 4 languages 0.0 core-h (x86 about 2-3x faster)
+   extrapolated to all 370 shards: 0.0 core-h per silent set
+next / over4 after floor 1, with state: shards 1090, lower floor finished 575, not yet 515
+   over the finished: configurations standing 124991, seam variants (controls) 630
+   per silent set and language: 4721.9 core-h on the Pi at 136 s; x 4 languages 18887.5 core-h (x86 about 2-3x faster)
+   extrapolated to all 1090 shards: 35804.2 core-h per silent set
+   of them close at floor 1 (the rest: far under a failed floor 1 control): shards 1090, lower floor finished 575, not yet 515
+   over the finished: configurations standing 8487, seam variants (controls) 630
+   per silent set and language: 320.6 core-h on the Pi at 136 s; x 4 languages 1282.5 core-h (x86 about 2-3x faster)
+   extrapolated to all 1090 shards: 2431.1 core-h per silent set

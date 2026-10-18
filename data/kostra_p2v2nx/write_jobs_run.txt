@@ -1,0 +1,4 @@
+stateful shards of reach next / read over4 (vword e0) 1010, floor 1 finished here 510
+close: 547 rows into kostra_p2v2nx_close_jobs.txt, 9626 configurations, ~401 core-h at 150 s (Pi ~1203); extrapolated to all 1010 shards ~19063 configurations, ~794 core-h
+weak: 6757 rows into kostra_p2v2nx_weak_jobs.txt, 123112 configurations, ~5130 core-h at 150 s (Pi ~15389); extrapolated to all 1010 shards ~243810 configurations, ~10159 core-h
+rss 110 MB, 76 s
