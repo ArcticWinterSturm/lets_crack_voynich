@@ -668,9 +668,16 @@ def collect_results(api: Api, folder: Path) -> dict[str, str]:
 
 
 def save_try_output(folder: Path, name: str, output: str) -> str:
-    """The output of a try (its result message carries it, there is no checkpoint) into `<folder>/<name>.txt`."""
+    """
+    The output of a try (its result message carries it, there is no checkpoint) into `<folder>/<name>.txt`.
+    A REFUSED status leaves an existing file alone: on 19 Oct 2026 orphans put back after their script's TTL
+    ran out came back refused and overwrote the outputs of their first, successful run.
+    """
     folder.mkdir(parents=True, exist_ok=True)
-    (folder / f"{name}.txt").write_text(output)
+    path = folder / f"{name}.txt"
+    if output.startswith("REFUSED on ") and path.exists():
+        return f"REFUSED, kept the existing {path}"
+    path.write_text(output)
     return f"output saved to {folder / name}.txt"
 
 

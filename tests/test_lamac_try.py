@@ -174,3 +174,27 @@ def test_collect_results_saves_a_try_output_without_a_checkpoint(tmp_path):
     assert (tmp_path / "try" / "try_probe_1.txt").read_text() == "exit code 0 on vps\nhello"
     assert verdicts["try_probe_1"].endswith("acked") and api.queued == [["v1"]]
     assert json.loads((tmp_path / "results_log.jsonl").read_text())["name"] == "try_probe_1"
+
+
+def test_collect_results_keeps_an_existing_try_output_over_a_refusal(tmp_path):
+    refused = "REFUSED on vps: script abc is not in the store (its TTL ran out?)"
+
+    class Results(Uploaded):
+        def results(self):
+            return [
+                ("v1", {"name": "try_probe_1", "line": "try: x", "host": "vps", "time": "t", "status": refused}),
+                ("v2", {"name": "try_probe_2", "line": "try: y", "host": "vps", "time": "t", "status": refused}),
+            ]
+
+        def results_done(self, receipts):
+            self.queued.append(receipts)
+
+    (tmp_path / "try").mkdir()
+    (tmp_path / "try" / "try_probe_1.txt").write_text("exit code 0 on vps\nhello")
+    api = Results()
+    verdicts = lamac_api.collect_results(api, tmp_path / "checkpoints")
+    assert (tmp_path / "try" / "try_probe_1.txt").read_text() == "exit code 0 on vps\nhello"
+    assert verdicts["try_probe_1"].startswith("REFUSED, kept") and verdicts["try_probe_1"].endswith("acked")
+    assert (tmp_path / "try" / "try_probe_2.txt").read_text() == refused
+    assert api.queued == [["v1", "v2"]]
+    assert len((tmp_path / "results_log.jsonl").read_text().splitlines()) == 2
