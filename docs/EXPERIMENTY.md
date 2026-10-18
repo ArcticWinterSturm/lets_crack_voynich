@@ -1440,6 +1440,36 @@ Otázka: jako I130, ale se čteními, která RemoteFox nadiktoval po místech: s
 
 **Soubory:** `scripts/kostra_inscription_variants.py`, `scripts/kostra_inscription_report.py --variants`, `data/kostra_inscription_variants_run.txt`, `data/kostra_inscription_variants_report_run.txt`, `data/kostra_p4v_jobs.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I131.
 
+### Tichá písmena pro patro 3 kostry: latinka bez samohlásek (I132)
+
+Otázka (RemoteFox 17. 10.: písař si nevymyslel víc než pár tichých písmen, třeba samohlásky): pozná patro 3 kostry (`kostra_alphabet`, latinka na řadě sedmnácti po abecedě, bigramový Viterbi) zasazený text, ve kterém písař samohlásky vůbec nepíše? Detektor s tichou sadou (`--silent vowels`, `Language(silent="vowels")`: třídy `a e i o u` středověkého skládání) se učí na stejně upravených dobových textech; kontrola: latinka bez samohlásek zašifrovaná zařízením `k2c23copy4wholernearest`, skupina 2 až 4, podoba B, otočení po slově, bez prázdných písmen. Předpověď (zapsaná před měřením): se sadou projde aspoň 10 ze 13 švů, bez sady ne. Kalibrace: pozná detektor bez sady jako jazyk text, ze kterého samohlásky vypadávají jen občas?
+
+**Výsledek: platí.** S tichou sadou samohlásek kontrola prošla ve 12 ze 13 podob švu (písmen správně 31 až 57 %, bity na lichých stránkách 2,76 až 3,26 proti nejnižší nule 2,90 až 3,43; neprošlo `seamrevov80`, 45 % písmen, odstup od nuly ruky pod 0,05). Bez sady tentýž zasazený text neprošel v žádném ze 4 změřených švů (písmen správně 2 až 13 %). Kalibrace na 4 000 písmenech latiny drženě stranou: oba detektory bez sady drží text jako jazyk i při vypadávání každé samohlásky s pravděpodobností 0,1 / 0,3 / 0,6 (odstup od 5% kvantilu nul trigram +1,16 / +0,96 / +0,69, bigramy patra 3 +0,95 / +0,85 / +0,72 proti +1,24 / +0,99 bez vypadávání) a i bez všech samohlásek (+0,29 / +0,59); se sadou při úplném vypuštění +0,38 / +0,30. Řídké vypadávání tedy sadu nepotřebuje, plné vypuštění rozbije čtení písmen bez sady, ne samotný detektor jazyka.
+
+**Meze:** kontrola na jednom zařízení, jedné skupině a podobě, jen latina a dosah `nearest`; běh bez sady jen 4 ze 13 švů (zkrácený); kalibrace jedna latina, jedno okno a jedno semínko na pravděpodobnost; jiné sady (nejčastější písmena `top<N>`) neměřeny.
+
+**Soubory:** `scripts/language_model.py` (`silent`), `scripts/kostra_alphabet.py` (`--silent`, `--control-silent`), `scripts/silent_vowels_calibration.py`, `data/kostra_alphabet_silent_vowels_run.txt`, `data/kostra_alphabet_silent_none_run.txt`, `data/silent_vowels_calibration_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I132.
+
+### Patro 2 kostry, zařízení spojené z kusů (I133)
+
+Otázka: rozvine se rukopis na místa kola zařízení `k4c23copy3proj_abovernearest` (vstupní kruh 4, řez 2/3, opis z kruhu 3, průmět nad, nejbližší položka), skupina 2 až 4, podoba B, otočení po slově, bez prázdných písmen, lépe než na 19 zamíchaných kolech? Míra v2, max-statistika přes všechny konfigurace zařízení; shard počítaný ve 336 kusech, `kostra_p2v2_join` je spojí a ověří úplnost.
+
+**Výsledek: ne.** 336 kusů, 6 032 konfigurací, 58 kroků, žádná nechybí ani není dvakrát. Bez kroku 0: nejlepší konfigurace rukopisu 4,985 bitu na písmeno, nejlepší nuly 4,904 až 5,021, 11 z 19 nul ≤ rukopis, p 0,60, odstup −0,081; s krokem 0 p 0,55, odstup −0,269. Jednotlivě pod všemi svými nulami 30 z 6 032 konfigurací, náhodou se čeká kolem 302. Kontroly 13 ze 13, nejmenší odstup 1,537 bitu, síla 1,00.
+
+**Meze:** rukopis se rozvine jen z 7 až 9 % slov (krok 0 17 %), bity jsou tedy hlavně pokuta za nerozvinutá slova; jen otočení po slově a bez prázdných písmen; 19 nul, nejmenší možné p 0,05.
+
+**Soubory:** `scripts/kostra_p2v2_join.py`, `scripts/kostra_unwind.py` (`--measure v2`), `data/kostra_p2v2_join_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I133.
+
+### Patro 2 kostry s dosahem nearest nenechá stát nic (I134)
+
+Otázka: kolik konfigurací zařízení se stavem s dosahem „nejbližší položka“ nechá patro 2 (míra v2, otočení po slově, bez prázdných písmen) stát pro patro 3? Spočítáno z checkpointů patra 2 po jednom (celé shardy i spojené kusy) pro každý řádek patra 3.
+
+**Výsledek: platí, zatím pro 358 ze 370 shardů.** Z 358 hotových shardů nestojí žádná konfigurace (0 konfigurací, 0 podob švu ke kontrole), patro 3 s dosahem nearest tedy nemá co číst. Pro srovnání po patře 1 s dosahem „další položka“ nebo čtením přes kruh 4 (jen zařízení se stavem): ze 575 hotových z 1 090 shardů stojí 124 991 konfigurací, z nich 8 487 „blízko“; patro 3 nad nimi by stálo odhadem 35 804 jádro-hodin na sadu tichých písmen (2 431 jen nad „blízko“), proto napřed patro 2 i nad nimi.
+
+**Meze:** 12 shardů patra 2 ještě nedoběhlo; jen otočení po slově, bez prázdných písmen (`e0`); zařízení bez stavu patro 2 neměří, patro 3 je nedostane.
+
+**Soubory:** `data/kostra_p3v2/estimate_cost.py`, `data/kostra_p3v2/estimate_cost_run.txt`, `data/kostra_p3v2/ready_shards.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I134.
+
 ## 13. Generátory a síto faktů
 
 ### Síto faktů

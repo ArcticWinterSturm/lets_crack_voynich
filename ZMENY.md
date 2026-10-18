@@ -6,7 +6,13 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 17. 10. 2026, 01:24. Kostra kola se stavem: patra 1, 2, 3 a 5 se počítají. Ve stavbě: míra z otisků mechanismu (šev, drift po řádku I95/I96, dvě složky stavu I101) jako soudce místo 36 měr, které otáčení nevidí (I128).
+Stav k 18. 10. 2026, 18:52. Kostra kola se stavem: patro 1 a patro 2 nad dosahem „další položka“ a čtením přes kruh 4 („blízko“ z patra 1) se počítají; patro 3 nad patrem 2 zařazené s plnou latinkou i bez samohlásek. Ve stavbě: míra z otisků mechanismu (šev, drift po řádku I95/I96, dvě složky stavu I101) jako soudce místo 36 měr, které otáčení nevidí (I128).
+
+## 18. 10. 2026
+
+- 18:52 · **Patro 2 kostry s dosahem „nejbližší položka“ nenechá stát nic, patro 3 tam nemá co číst (I134).** Z 358 hotových ze 370 shardů (jen zařízení se stavem, otočení po slově, `e0`) stojí 0 konfigurací. Po patře 1 s dosahem „další položka“ a čtením přes kruh 4 stojí 124 991 (8 487 blízko) v 575 z 1 090 shardů; patro 3 nad nimi ~35 800 jádro-hodin na sadu, proto napřed patro 2 nad „blízko“ (547 shardů, 9 626 konfigurací), „daleko“ (123 112) až podle výsledku. Meze: 12 shardů nedoběhlo, bezstavová zařízení patro 2 neměří. → `data/kostra_p3v2/estimate_cost.py`, `data/kostra_p3v2/estimate_cost_run.txt`, `docs/FAKTA.md` I134
+- 18:52 · **Spojené zařízení patra 2 `k4c23copy3proj_abovernearest` (skupina 2 až 4, podoba B): ne (I133).** 336 kusů, 6 032 konfigurací, 58 kroků, nic nechybí; bez kroku 0 rukopis 4,985 bitu, nuly 4,904 až 5,021, p 0,60, odstup −0,081; kontroly 13 ze 13, síla 1,00. Mez: rukopis se rozvine jen ze 7 až 9 % slov. → `scripts/kostra_p2v2_join.py`, `data/kostra_p2v2_join_run.txt`, `docs/FAKTA.md` I133
+- 18:52 · **Tichá písmena: patro 3 přečte latinku bez samohlásek jen s tichou sadou (I132).** Kontrola s `--silent vowels` 12 ze 13 švů (písmen správně 31 až 57 %), bez sady 0 ze 4 (2 až 13 %). Kalibrace: detektor bez sady drží latinu jako jazyk i při řídkém vypadávání samohlásek (odstup +1,16 / +0,96 / +0,69 při 0,1 / 0,3 / 0,6, bez všech +0,29). Meze: jedno zařízení, latina, nearest. → `scripts/kostra_alphabet.py`, `scripts/language_model.py`, `scripts/silent_vowels_calibration.py`, `data/kostra_alphabet_silent_vowels_run.txt`, `data/kostra_alphabet_silent_none_run.txt`, `data/silent_vowels_calibration_run.txt`, `docs/FAKTA.md` I132
 
 ## 17. 10. 2026
 

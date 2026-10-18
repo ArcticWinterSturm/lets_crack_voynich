@@ -73,6 +73,8 @@ HEX_LABEL_CHAR = 6.2
 FAMILY_DOCS = Path(__file__).resolve().parent.parent / "docs" / "rodiny"
 PHASE = re.compile(r"(p\d+[a-z]*?)([a-z]\d+)?")
 VARIANT = re.compile(r"e\d+")
+SETS = {"close", "weak"}
+TAGS = {"sv": "silent vowels"}
 JOB_OPTION = re.compile(r"--job (\S+)")
 SHARDS = re.compile(r"\d+of(\d+)")
 
@@ -197,12 +199,17 @@ def family_of_name(name: str) -> str:
     The family of a job name: its program (the first `_` token), and when the next token is a phase (`p1`,
     `p1null`, `p4v`) the phase too, a variant glued to it or standing as a later token of its own (`e1`) after
     it: `kostra_p2e1_k2…` and `kostra_p2_e1_k2…` are both `kostra p2 e1`, `f66r_k2_c23_3of625` is `f66r`.
+    A floor-1 set right after the phase (`kostra_p2v2_close_…` is `kostra p2 v2 close`) and a silent-letter tag
+    anywhere after it (`kostra_p3v2_ofr_…_sv` is `kostra p3 v2 sv`) make families of their own.
     """
     tokens = name.split("_")
     parts, rest = [tokens[0]], tokens[1:]
     if rest and (phase := PHASE.fullmatch(rest[0])):
         parts += [p for p in phase.groups() if p]
+        if len(rest) > 1 and rest[1] in SETS:
+            parts.append(rest[1])
         parts += [t for t in rest[1:] if VARIANT.fullmatch(t)]
+        parts += [t for t in rest[1:] if t in TAGS]
     return " ".join(parts)
 
 
@@ -222,9 +229,10 @@ def program_of(family: str) -> Program | None:
 
 
 def family_title(family: str) -> str:
-    """The program's title with the family's phase and variant: `Rosetta (f66r stateful)`, `kostra p2 e1`."""
+    """The program's title with the family's phase and variant: `Rosetta (f66r stateful)`, `kostra p2 e1`, `kostra p3 v2 silent vowels`."""
     program, _, rest = family.partition(" ")
     known = PROGRAMS.get(program)
+    rest = " ".join(TAGS.get(t, t) for t in rest.split())
     return " ".join(part for part in ((known.title if known else program), rest) if part)
 
 

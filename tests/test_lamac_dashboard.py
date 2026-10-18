@@ -188,6 +188,21 @@ def test_family_of_name_takes_program_phase_and_variant():
     assert lamac_dashboard.family_title("kostra p2 e1") == "kostra p2 e1"
 
 
+def test_new_kostra_families_stand_apart_with_the_kostra_writeup():
+    of = lamac_dashboard.family_of_name
+    assert of("kostra_p2v2_k2c23copy3wholernearest_g2-4_B") == "kostra p2 v2"
+    assert of("kostra_p2v2_k4c23copy3proj_abovernearest_g2-4_B_17of336") == "kostra p2 v2"
+    assert of("kostra_p3v2_check_nearest") == of("kostra_p3v2_ofr_k2c23copy3wholernearest_g2-4_B") == "kostra p3 v2"
+    assert of("kostra_p3v2_check_nearest_sv") == of("kostra_p3v2_latin_k2c23copy3wholernearest_g2-4_B_sv") == "kostra p3 v2 sv"
+    assert of("kostra_p2v2_close_check") == of("kostra_p2v2_close_k2c23copy3wholernearesto4_g2-4_A_1of32") == "kostra p2 v2 close"
+    assert of("kostra_p2v2_weak_k2c23copy3wholernearesto4_g2-4_B_2of31") == "kostra p2 v2 weak"
+    assert of("kostra_p3_check_nearest") == "kostra p3"
+    assert lamac_dashboard.family_title("kostra p3 v2 sv") == "kostra p3 v2 silent vowels"
+    assert lamac_dashboard.family_title("kostra p2 v2 close") == "kostra p2 v2 close"
+    for family in ("kostra p3 v2", "kostra p3 v2 sv", "kostra p2 v2 close", "kostra p2 v2 weak"):
+        assert "rodiny/kostra.html" in lamac_dashboard.family_writeup(family)
+
+
 def test_family_of_line_without_job_name_parsing():
     of = lamac_dashboard.family_of_line
     assert of("kostra_p2: --job kostra_p2_e1_k2c23copy3_g3_A --ring 2") == ("kostra p2 e1", "kostra_p2_e1_k2c23copy3_g3_A")

@@ -207,3 +207,10 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - celkem slitě / po slovech: rukopis 0 z 3 881 740 016 / 7 309 770 160, zamíchaná kola 0 z 11 645 220 048 / 21 929 310 480, náhodné cíle 0 z 9 704 350 040 / 18 274 425 400
 - kontrola: kusy ji nenesou; zasazená konfigurace nalezena v běhu `plant` (`f66r_stateful_wheel_run.txt`)
 - → I129 Rosetta ne (jedno čtení latinky, jedna cesta, klíč písmeno → položka, řez 2/3)
+
+### 18. 10. 18:52 · Tichá písmena, spojené zařízení patra 2, co patro 2 nechá stát (`kostra_alphabet.py --silent`, `silent_vowels_calibration.py`, `kostra_p2v2_join.py`, `kostra_p3v2/estimate_cost.py`)
+- tichá sada samohlásek: kontrola patra 3 (`k2c23copy4wholernearest` g2-4 B, latina, vword e0) 12 ze 13 švů, písmen správně 31 až 57 %, neprošlo `seamrevov80`; bez sady 0 ze 4, 2 až 13 %
+- kalibrace (latina drženě stranou, 4 000 písmen, 100 zamíchání): odstup trigram +1,24 / +1,16 / +0,96 / +0,69 / +0,29 při p 0 / 0,1 / 0,3 / 0,6 / 1, bigramy +0,99 / +0,95 / +0,85 / +0,72 / +0,59; se sadou při p 1 +0,38 / +0,30
+- spojené zařízení `k4c23copy3proj_abovernearest` g2-4 B: 336 kusů, 6 032 konfigurací; bez kroku 0 p 0,60, odstup −0,081; kontroly 13/13, odstup ≥ 1,537; pokrytí 7 až 9 %
+- patro 2 nearest: 358 ze 370 shardů hotových, stojí 0; next / over4 po patře 1: 124 991 stojí (8 487 blízko) v 575 z 1 090, patro 3 nad nimi ~35 804 jádro-h na sadu
+- → I132 ✔, I133 ✔, I134 ⚠; patro 3 nearest prázdné, napřed patro 2 nad next / over4 („blízko“)
