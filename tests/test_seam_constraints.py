@@ -1,4 +1,5 @@
 import sys
+import json
 import random
 import itertools
 from pathlib import Path
@@ -63,6 +64,26 @@ def random_lines(rng: random.Random, seam: bool) -> list[list[tuple[str, str]]]:
             words.append((start, end))
         lines.append(words)
     return lines
+
+
+def test_the_finished_checkpoint_goes_into_the_store_too(tmp_path, monkeypatch):
+    class Store:
+        host = "here"
+        pushed = {}
+
+        def inflight_record(self, job):
+            return None
+
+        def put_checkpoint_bytes(self, job, data):
+            self.pushed[job] = data
+
+    store = Store()
+    monkeypatch.setattr(sc.lamac, "_REMOTE", store)
+    path = tmp_path / "checkpoints" / "seamc_B_qkeep_rskeep_latin_all.json"
+    record = {"finished": True, "families": {"text latin word": {"careful": ["-y>a"]}}, "controls": {"text latin word": True}}
+    sc.save(path, record)
+    assert json.loads(path.read_text()) == record
+    assert json.loads(store.pushed["seamc_B_qkeep_rskeep_latin_all"]) == record
 
 
 def test_queue_names_the_job_by_form_variant_languages_and_cuts():

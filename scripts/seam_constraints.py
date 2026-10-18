@@ -79,6 +79,7 @@ from scipy.stats import poisson
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
+import lamac  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 from language_model import Language  # noqa: E402
 
@@ -132,9 +133,20 @@ def main() -> None:
             passed.update(controls(odd, even, cells, bounds, rng, args.languages))
     print_summary(summary, args.cuts)
     if args.checkpoint:
-        record = {"finished": True, "form": args.form, "q": args.q, "rs": args.rs, "cuts": args.cuts, "families": found, "controls": passed}
-        args.checkpoint.parent.mkdir(parents=True, exist_ok=True)
-        args.checkpoint.write_text(json.dumps(record, indent=1))
+        save(args.checkpoint, {"finished": True, "form": args.form, "q": args.q, "rs": args.rs, "cuts": args.cuts, "families": found, "controls": passed})
+
+
+def save(path: Path, record: dict) -> None:
+    """
+    The finished verdicts onto the disk and into the store. Until 18 Oct 2026 only onto the disk: the runner
+    acked by the local copy, collect-results found nothing in the store and left 28 result messages unacked.
+    """
+    data = json.dumps(record, indent=1).encode()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_bytes(data)
+    tmp.replace(path)
+    lamac.push_checkpoint_bytes(path.stem, data, force=True)
 
 
 def parse_args() -> argparse.Namespace:
