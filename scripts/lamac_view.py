@@ -236,7 +236,7 @@ def bar(pct: float, width: int = BAR) -> str:
     return "█" * full + "░" * (width - full)
 
 
-KNOWN_MACHINES = ("rpi5", "vps", "rfoxstaging", "shoggden", "t14", "rfoxplayground", "bherzet")
+KNOWN_MACHINES = ("rpi5", "vps", "rfoxstaging", "shoggden", "t14", "rfoxplayground", "bherzet", "jirkavpsfree", "desktop")
 
 
 @functools.cache

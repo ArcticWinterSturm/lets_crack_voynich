@@ -58,7 +58,7 @@ CHART_WIDTH = 1100
 CHART_HEIGHT = 200
 CHART_MARGIN = {"left": 34, "right": 6, "top": 10, "bottom": 22}
 PLOT_AREA = (CHART_MARGIN["left"], CHART_MARGIN["top"], CHART_WIDTH - CHART_MARGIN["left"] - CHART_MARGIN["right"], CHART_HEIGHT - CHART_MARGIN["top"] - CHART_MARGIN["bottom"])
-SERIES_SLOTS = 8
+SERIES_SLOTS = 10
 QUEUE_TOPICS = ("sito", "hruba", "hruba_v2", "pomalu", "cpu", "test", "skipped")
 HEX_ACROSS = 26.0
 HEX_RADIUS = 15.0
@@ -1095,10 +1095,10 @@ PAGE = """<!doctype html>
 CSS = """
 :root { --bg: #f6f5f1; --card: #ffffff; --ink: #24282d; --muted: #7a7f86; --line: #e2e0d9; --accent: #3c6e8f; --hope: #c08a2e; --warn: #a8473a; }
 :root { --hex-start: hsl(120,70%,45%); --hex-end: hsl(55,70%,45%); }
-:root { --s0: #2a78d6; --s1: #eb6834; --s2: #1baf7a; --s3: #eda100; --s4: #e87ba4; --s5: #008300; --s6: #6250d6; --s7: #e34948; }
+:root { --s0: #2a78d6; --s1: #ee8a12; --s2: #1baf7a; --s3: #d4b106; --s4: #6250d6; --s5: #17a9c4; --s6: #8c5a45; --s7: #d42fa6; --s8: #d62728; --s9: #8a8f96; }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #1b1d20; --card: #23262a; --ink: #e3e1dc; --muted: #8d9198; --line: #34383d; --accent: #6fa3c4; --hope: #d9a548; --warn: #d0715f; }
-  :root { --s0: #3987e5; --s1: #d95926; --s2: #199e70; --s3: #c98500; --s4: #d55181; --s5: #008300; --s6: #9085e9; --s7: #e66767; }
+  :root { --s0: #3987e5; --s1: #f0962e; --s2: #23c08a; --s3: #e3c84a; --s4: #9085e9; --s5: #3fc6dc; --s6: #b0806a; --s7: #e85cc0; --s8: #e66767; --s9: #9aa0a8; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif; }
@@ -1159,6 +1159,8 @@ svg.chart .s4 { fill: var(--s4); } .swatch.s4 { background: var(--s4); }
 svg.chart .s5 { fill: var(--s5); } .swatch.s5 { background: var(--s5); }
 svg.chart .s6 { fill: var(--s6); } .swatch.s6 { background: var(--s6); }
 svg.chart .s7 { fill: var(--s7); } .swatch.s7 { background: var(--s7); }
+svg.chart .s8 { fill: var(--s8); } .swatch.s8 { background: var(--s8); }
+svg.chart .s9 { fill: var(--s9); } .swatch.s9 { background: var(--s9); }
 svg.honeycomb { display: block; width: 100%; height: auto; font-size: 11px; margin: 8px 0 4px; }
 svg.honeycomb text { fill: var(--ink); }
 :is(svg.honeycomb, svg.hexkey) use { stroke: var(--card); stroke-width: 1.5; }
