@@ -106,12 +106,12 @@ def page(data, monkeypatch) -> str:
     return render(fake_view(), Summaries(data / "summaries.json"), monkeypatch)
 
 
-def test_page_has_title_refresh_machines_and_only_the_age_script(page):
+def test_page_has_title_machines_and_only_the_page_script(page):
     assert "<title>Breakers: operations</title>" in page
-    assert '<meta http-equiv="refresh" content="30">' in page
+    assert "http-equiv" not in page and page.rstrip().endswith("</html>")
     assert "<td>vps</td>" in page and "2/2 of 4 cores<" in page and "2.0 GB" in page and re.search("1[23] s ago", page)
     assert "silent (no runner, or the machine is down)" in page
-    assert page.count("<script") == 1 and "<script>" + lamac_dashboard.AGE_SCRIPT + "</script>" in page
+    assert page.count("<script") == 1 and "<script>" + lamac_dashboard.PAGE_SCRIPT + "</script>" in page
     assert re.search(r'reloads every 30 s <span class="age" data-generated="\d{10}"></span>', page)
 
 

@@ -153,7 +153,7 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "", 
     generated = time.time()
     if view is None:
         body = [header_html(None, [], generated, STORE_DOWN)]
-        return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, age_script=AGE_SCRIPT, body="\n".join(body))
+        return PAGE.format(css=CSS, page_script=PAGE_SCRIPT, body="\n".join(body))
 
     hosts = pool_hosts(view)
     running = running_rows(view)
@@ -168,7 +168,7 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "", 
         families_html(view, families, order, notes, rates, store_jobs, summaries),
         running_html(running),
     ]
-    return PAGE.format(refresh=REFRESH_SECONDS, css=CSS, age_script=AGE_SCRIPT, body="\n".join(part for part in body if part))
+    return PAGE.format(css=CSS, page_script=PAGE_SCRIPT, body="\n".join(part for part in body if part))
 
 
 def pool_hosts(view: StoreView) -> list[str]:
@@ -370,7 +370,7 @@ def planned(r: FamilyRow) -> int:
 def header_html(view: StoreView | None, running: list[Row], generated: float, notice: str = "") -> str:
     """
     The title, the time, the pool and queue totals in one line, the warnings. Beside the time the page's age
-    counts up in red from `generated` (AGE_SCRIPT): the browser reloads it slower than every 30 s, and the timer
+    counts up in red from `generated` (PAGE_SCRIPT): a failed or unfinished reload keeps the old page, and the timer
     on the Pi may lag too. Without JavaScript the span stays empty.
     """
     stamp = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(generated))
@@ -1066,17 +1066,20 @@ def write_atomically(path: Path, text: str) -> None:
     tmp.replace(path)
 
 
-AGE_SCRIPT = (
-    'const age = document.querySelector(".age");'
-    " const tick = () => { age.textContent = `+${Math.max(0, Math.round(Date.now() / 1000 - age.dataset.generated))} s`; };"
-    " tick(); setInterval(tick, 1000);"
+PAGE_SCRIPT = (
+    "const generated = (doc) => doc.querySelector(\".age\").dataset.generated;"
+    " const tick = () => { document.querySelector(\".age\").textContent = `+${Math.max(0, Math.round(Date.now() / 1000 - generated(document)))} s`; };"
+    " const reload = async () => { try { const response = await fetch(location.href, { cache: \"no-store\" }); const text = await response.text();"
+    " if (response.ok && text.trimEnd().endsWith(\"</html>\")) { const page = new DOMParser().parseFromString(text, \"text/html\");"
+    " if (page.querySelector(\"main .age\") && generated(page) !== generated(document)) { document.querySelector(\"main\").replaceWith(page.querySelector(\"main\")); tick(); } } }"
+    f" catch {{}} finally {{ setTimeout(reload, {REFRESH_SECONDS * 1000}); }} }};"
+    f" tick(); setInterval(tick, 1000); setTimeout(reload, {REFRESH_SECONDS * 1000});"
 )
 PAGE = """<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="{refresh}">
 <title>Breakers: operations</title>
 <style>{css}</style>
 </head>
@@ -1084,7 +1087,7 @@ PAGE = """<!doctype html>
 <main>
 {body}
 </main>
-<script>{age_script}</script>
+<script>{page_script}</script>
 </body>
 </html>
 """
