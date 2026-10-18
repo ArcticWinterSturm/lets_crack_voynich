@@ -50,6 +50,6 @@ Stav slova (třída, část řádku, znak před, místo ve slově, stránka) nen
 - Scripty: `scripts/state_sudoku_fast.py`, `scripts/lamac.py`, `scripts/lamac_slovo.py`.
 - Výpisy: `data/state_sudoku_fast_ee_*_run.txt`, `data/lamac_states*_run.txt`, `data/lamac_position_*_nullclasspart_*_run.txt`, `data/lamac_slovo_*_run.txt`, `data/lamac_page_*_run.txt`.
 - FAKTA: I113, I115, I117 v [tabulkách měření](../FAKTA.md).
-- Zápisy: [sudoku po stavech](../EXPERIMENTY.md#sudoku-po-stavech-volny-klic-glyf-pismeno-pro-kazdy-stav-lavice-ctena-e-e), [klíč po stavech proti nule držící třídu](../EXPERIMENTY.md#lamac-znak-0-az-3-pismena-klic-po-stavech-proti-nule-drzici-tridu-slova), [místo ve slově, stránka, slovo = písmeno](../EXPERIMENTY.md#misto-ve-slove-volny-klic-po-stavech-stranka-a-slovo-pismeno-proti-spravnym-nulam), tabulka na [stránce lamače](../../remotefox/remotefox_bruteforcer.md#co-vyslo-i115).
+- Zápisy: [sudoku po stavech](../EXPERIMENTY.md#sudoku-po-stavech-volny-klic-glyf-pismeno-pro-kazdy-stav-lavice-ctena-e-e), [klíč po stavech proti nule držící třídu](../EXPERIMENTY.md#lamac-znak-0-az-3-pismena-klic-po-stavech-proti-nule-drzici-tridu-slova), [místo ve slově, stránka, slovo = písmeno](../EXPERIMENTY.md#misto-ve-slove-volny-klic-po-stavech-stranka-a-slovo-pismeno-proti-spravnym-nulam), tabulka na [stránce lamače](../archiv/remotefox_bruteforcer_2026-10-18.md#co-vyslo-i115).
 
 Stav: **hotovo** (13. 10.).

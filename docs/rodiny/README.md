@@ -2,14 +2,14 @@
 
 **Rodina** je jedna představa o tom, jak se kolem z f57v (nebo klíčem, který kolo nastavuje) šifruje, a k ní nástroj, který ji zkouší naplno: všechny programy kola, všechna otočení, všechny klíče. **Kontrola** je náš vlastní text zašifrovaný známým klíčem, který nástroj musí najít naslepo; dokud ho nenajde, jeho „rukopis nečte“ nic neznamená a verdikt je jen „slabé“.
 
-Každé číslo se čte jako odstup od **nuly**: tentýž výpočet na kole, jehož položky jsou zpřeházené (nebo na zpřeházeném textu). Pojmy kola (program, řez, položka) vysvětluje [Šifra: co o ní odhadujeme](../../remotefox/remotefox_sifra_zjisteni.md#hruba-sila-pres-kolo-14-az-16-10).
+Každé číslo se čte jako odstup od **nuly**: tentýž výpočet na kole, jehož položky jsou zpřeházené (nebo na zpřeházeném textu). Pojmy kola (program, řez, položka) vysvětluje [Šifra: co o ní odhadujeme](../../remotefox/remotefox_sifra_zjisteni.md#hruba-sila-pres-kolo-14-az-18-10).
 
 <!-- Pořadí tabulky: vždy od nejnovější rodiny po nejstarší, podle data, kdy rodina začala. Nová rodina se přidává jako první řádek; řádky se nepřeřazují podle verdiktu ani tématu. -->
 
 | datum | rodina | otázka jednou větou | verdikt | stránka |
 |---|---|---|---|---|
-| 16. až 17. 10. | Kostra kola se stavem | Poskládá jeden postup z dílů kola, kde se mění jen nastavení, rukopis nebo nápis latinkou na f66r? | **ne** pro slovo jako jednotku a pro nápis na f66r (0 z 2 950 272 a 0 z 11 801 088 konfigurací); patro 2 slabé (max-statistika nic, kontrola v režimu rukopisu chybí); běží | [kostra](kostra.md) |
-| 16. 10. | Stateful Wheel na f66r | Složí kolo, které se otáčí během psaní, z latinky `u en mue clef` nápis nad ní? | **zatím nic**: 606 ze 715 kusů, 0 zásahů; běží | [stateful_wheel](stateful_wheel.md) |
+| 16. až 18. 10. | Kostra kola se stavem | Poskládá jeden postup z dílů kola, kde se mění jen nastavení, rukopis nebo nápis latinkou na f66r? | **ne** pro slovo jako jednotku a pro nápis na f66r (0 z 2 950 272 a 0 z 11 801 088 konfigurací); patro 2 (rozvinutí na místa kola) první zařízení ne; běží | [kostra](kostra.md) |
+| 16. až 17. 10. | Stateful Wheel na f66r | Složí kolo, které se otáčí během psaní, z latinky `u en mue clef` nápis nad ní? | **ne**: 715 ze 715 kusů, 0 z 3 881 740 016 konfigurací slitě a 0 z 7 309 770 160 po slovech | [stateful_wheel](stateful_wheel.md) |
 | 16. 10. | Síto se stavem a otisky | Dostane francouzština kolem, které se otáčí během psaní, tvar a otisky rukopisu? | **slabé**: nic nad nulou, kontrola jen s pevným startem řádku | [sito_stavove](sito_stavove.md) |
 | 16. 10. | Reverzní solver | Dají se slova řádku složit z kousků kola při jednom společném otočení líp než zpřeházená slova? | **ne** | [solver](solver.md) |
 | 16. 10. | Homofonní síto | Pomůže, když písmeno smí mít 2 nebo 3 položky kola a písař je střídá? | **ne** | [homofonni_sito](homofonni_sito.md) |
@@ -22,4 +22,4 @@ Každé číslo se čte jako odstup od **nuly**: tentýž výpočet na kole, jeh
 | 12. 10. | Řada jako abeceda s otáčením | Je řada sedmnácti abeceda po pořádku, kterou kolo před slovem posouvá? | **ne** | [rada_abeceda](rada_abeceda.md) |
 | 12. 10. | Nastav kolo podle znaku a čti | Ukáže kolo nastavené znakem (před řádkem, ve sloupci, na kole) slovo vedle znaku? | **ne** | [nastaveni_znakem](nastaveni_znakem.md) |
 
-Společný výsledek hotových řádků: kolo, kde jedno písmeno = jedna položka (i se 2 až 3 položkami) a kolo se otočí jen se stránkou nebo řádkem, rukopis nevyrobí ani nepřečte; nepřečte ho ani záměna podle stavu slova, ani kolo jako tabulka přepisů. Otevřené zůstává kolo, které se otáčí během psaní (první tři řádky).
+Společný výsledek hotových řádků: kolo, kde jedno písmeno = jedna položka (i se 2 až 3 položkami) a kolo se otočí jen se stránkou nebo řádkem, rukopis nevyrobí ani nepřečte; nepřečte ho ani záměna podle stavu slova, ani kolo jako tabulka přepisů. Kolo, které se otáčí během psaní, nesloží nápis na f66r (Stateful Wheel, kostra); otevřené zůstává, jestli takové kolo napíše rukopis: síto se stavem je slabé a kostra se počítá.

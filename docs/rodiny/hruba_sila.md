@@ -37,6 +37,6 @@ Samostatně nic. Co platí pro rodinu „písmeno = položka, otočení jen na s
 - Scripty: `scripts/wheel_programs.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_rank.py`, žíhání v C `scripts/lamac_native.py`, `scripts/build_native.py`.
 - Výpis: `data/wheel_programs_run.txt`.
 - FAKTA: I120 (stažené) v [tabulkách měření](../FAKTA.md).
-- Zápisy: [hrubá síla přes postupy na kole](../EXPERIMENTY.md#hruba-sila-pres-postupy-na-kole-cte-nektery-postup-rukopis-lip-nez-zadne-kolo), [stránka lamače](../../remotefox/remotefox_bruteforcer.md#hruba-sila-pres-postupy-na-kole-i120), [audit kontrol](../studie/e_audit_testu_lamacu.md), [studie žíhání v C](../studie/d_bytecode_stroj_kola.md).
+- Zápisy: [hrubá síla přes postupy na kole](../EXPERIMENTY.md#hruba-sila-pres-postupy-na-kole-cte-nektery-postup-rukopis-lip-nez-zadne-kolo), [stránka lamače](../archiv/remotefox_bruteforcer_2026-10-18.md#hruba-sila-pres-postupy-na-kole-i120), [audit kontrol](../studie/e_audit_testu_lamacu.md), [studie žíhání v C](../studie/d_bytecode_stroj_kola.md).
 
 Stav: **staženo** (14. a 15. 10.), přepočet se nepouští.
