@@ -1,0 +1,9 @@
+try_lamac-hruba_20261019T211442_28a24c on jirkavpsfree at 2026-10-19T23:15:37:
+exit code 0 on jirkavpsfree
+the language latin enciphered by k2 below proj_below: 248 lines on 6 pages, 2329 words, 19619 glyphs, 3.96 readings per word (sh bench, bench order open); tables 29298 in all, 6 in this shard; language latin; 20000 moves per program, turn per pageline
+   anneal backend: native (x86_64, lib add0977de130)
+   k2 below proj_below                                          cover 100% | single 3.731 | program 3.624 | null 3.585 | gain -0.039 | lexicon 0.11 | 5 s
+   k2 opposite prev whole + facing opposite proj_below          cover 66% | single 3.521 | program 3.533 | null 3.487 | gain -0.046 | lexicon 0.10 | 3 s
+PLANT k2 below proj_below: FOUND, rank 1 of 2 annealed (6 programs); gain -0.039, vs single +0.107, key letters back 0/19
+done
+
