@@ -1,0 +1,57 @@
+import sys
+import random
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import kostra  # noqa: E402
+import kostra_gate as gate  # noqa: E402
+
+SMALL_LAYOUT = [[[6, 7, 5], [8]], [[6, 6]]]
+
+
+def test_piece_counts_lists_every_way_to_split_a_word():
+    pieces = frozenset({("o",), ("k",), ("o", "k"), ("e",)})
+    assert gate.piece_counts(("o", "k", "e"), pieces, 2) == {2, 3}
+    assert gate.piece_counts(("o", "k"), pieces, 2) == {1, 2}
+    assert gate.piece_counts(("a",), pieces, 2) == set()
+
+
+def test_a_plant_is_covered_wholly_and_noise_takes_some_of_it_away():
+    sk = kostra.Skeleton(2, "23", "copy", 3, "whole", "vword", 3, reach="nearest")
+    device = kostra.Device(sk)
+    rng = random.Random(1)
+    text, _, empty = gate.plant(device, sk, SMALL_LAYOUT, rng)
+    assert not empty
+    assert gate.coverage(device, gate.words_of(text), 2, 4) == (1.0, 1.0)
+    noisy = gate.words_of(gate.with_noise(text, 0.5, rng))
+    assert gate.coverage(device, noisy, 2, 4)[0] < 1.0
+
+
+def test_a_device_with_silent_letters_is_covered_from_one_piece_up():
+    sk = kostra.Skeleton(2, "23", "copy", 3, "first1", "vword", 3, reach="nearest")
+    device = kostra.Device(sk)
+    text, _, empty = gate.plant(device, sk, SMALL_LAYOUT, random.Random(1))
+    assert empty
+    assert gate.coverage(device, gate.words_of(text), 1, 4)[0] == 1.0
+    assert gate.coverage(device, gate.words_of(text), 2, 4)[0] < 1.0
+
+
+def test_a_word_outside_the_group_does_not_count():
+    sk = kostra.Skeleton(2, "23", "copy", 3, "whole", "vword", 3, reach="nearest")
+    device = kostra.Device(sk)
+    text, _, _ = gate.plant(device, sk, SMALL_LAYOUT, random.Random(2))
+    words = gate.words_of(text)
+    one_wide, _ = gate.coverage(device, words, 2, 4)
+    one_narrow, _ = gate.coverage(device, words, 4, 4)
+    assert one_wide == 1.0
+    assert one_narrow < one_wide
+
+
+@pytest.mark.integration
+def test_four_whole_items_per_word_cover_almost_none_of_the_manuscript():
+    sk = kostra.Skeleton(2, "23", "copy", 3, "whole", "vword", 1, group="4", form="A", reach="nearest")
+    one, any_setting = gate.coverage(kostra.Device(sk), gate.manuscript_words("A", "strip", "asis", "asis"), 4, 4)
+    assert one < 0.05
+    assert any_setting < 0.2

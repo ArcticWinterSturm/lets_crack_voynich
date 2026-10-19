@@ -1,0 +1,807 @@
+floor 2 (measure v2) coverage per device from 3339 checkpoints, 797 devices
+device                                               pieces configs best cov  median best gap
+k4c23copy4wholernearest_g2-4_A                            1     104    0.479   0.434   +0.000
+k2c23copy4wholernearest_g2-4_A                           32     562    0.477   0.436   +0.121
+k2c34copy4wholernearest_g2-4_A                           79    1410    0.477   0.439   +0.000
+k2c34copy3first1rnearest_g2-4_A                           1     104    0.406   0.351   -0.000
+k4c23copy3first1rnearest_g2-4_A                           1      96    0.406   0.351   +0.000
+k4c23copy4wholernearest_g2-4_B                            1     104    0.392   0.319   +0.000
+k4c34copy4wholernearest_g2-4_B                            1     104    0.392   0.319   +0.000
+k2c23signs2signrnearest_g2-4_A                            1     104    0.352   0.314   +0.000
+k2c34signs2signrnearest_g2-4_A                            1     104    0.352   0.314   +0.000
+k4c23copy4signrnearest_g2-4_A                             1     104    0.352   0.314   +0.000
+k4c23signs4signrnearest_g2-4_A                            1     104    0.352   0.314   +0.000
+k4c34signs4signrnearest_g2-4_A                            1     104    0.352   0.314   +0.000
+k2c34copy3first1rnearest_g2-4_B                           1     104    0.336   0.261   +0.000
+k4c23copy3first1rnearest_g2-4_B                           1     104    0.336   0.261   +0.000
+k4c34copy4wholernearest_g2-4_A                            1      16    0.329   0.298   +0.000
+k2c23copy3wholernearest_g2-4_A                            1     588    0.288   0.262   +0.036
+k2c34copy3wholernearest_g2-4_A                            1      90    0.288   0.240   +0.000
+k4c34copy3wholernearest_g2-4_A                          109    1958    0.286   0.197   +0.036
+k4c23copy4proj_abovernearest_g2-4_A                       1      80    0.275   0.226   +0.248
+k2c23signs2signrnearest_g2-4_B                            1     104    0.247   0.209   +0.000
+k2c34signs2signrnearest_g2-4_B                            1     104    0.247   0.209   +0.000
+k4c23copy4signrnearest_g2-4_B                             1     104    0.247   0.209   +0.000
+k4c23signs4signrnearest_g2-4_B                            1     104    0.247   0.209   +0.000
+k4c34copy4signrnearest_g2-4_B                             1     104    0.247   0.209   +0.000
+k4c34signs4signrnearest_g2-4_B                            1     104    0.247   0.209   +0.000
+k4c34copy4signrnearest_g2-4_A                             1      16    0.232   0.212   +0.000
+k4c23copy3wholernearest_g2-4_A                            1      65    0.222   0.175   +0.057
+k4c23copy3wholernearest_g2-4_B                            1     104    0.209   0.166   +0.008
+k2c34copy3wholernearest_g2_A                              1     104    0.197   0.172   +0.000
+k2c23copy3wholernearest_g2_A                              1     560    0.193   0.181   +0.034
+k4c23copy4wholernearest_g2_A                              1      82    0.183   0.163   +0.000
+k4c34copy4wholernearest_g2_A                              1     104    0.183   0.163   +0.000
+k4c34copy3wholernearest_g2_A                             29     507    0.182   0.159   +0.060
+k2c34copy3wholernearest_g2-4_B                            1      24    0.180   0.135   +0.000
+k4c23copy4wholernearest_g2_B                              1     104    0.180   0.156   +0.000
+k2c23copy4wholernearest_g2_A                              1     527    0.175   0.164   +0.003
+k2c34copy4wholernearest_g2_A                             27     484    0.175   0.164   +0.022
+k4c23copy3proj_abovernearest_g2-4_B                     336    6032    0.173   0.061   -0.004
+k2c34copy3first1rnearest_g3_A                             1     104    0.170   0.152   -0.000
+k2c34copy4wholernearest_g2_B                             61    1088    0.168   0.142   +0.001
+k4c23copy3wholernearest_g2_A                              1      88    0.164   0.135   +0.025
+k4c23copy3first1rnearest_g3_A                             1      28    0.162   0.141   +0.000
+k2c34copy3wholernearest_g2_B                              1      96    0.161   0.130   +0.000
+k4c34signs2signrnearest_g2-4_B                           53     944    0.158   0.140   +0.010
+k2c34copy3half1rnearest_g2-4_B                            1     104    0.158   0.123   +0.000
+k4c23copy3wholernearest_g2_B                              1     104    0.153   0.123   -0.000
+k4c23copy4proj_abovernearest_g2_A                         1     104    0.146   0.121   +0.150
+k4c23copy4proj_abovernearest_g3_B                         1     104    0.145   0.107   +0.014
+k2c34copy3first1rnearest_g2_A                             1     104    0.144   0.129   +0.000
+k4c23copy3first1rnearest_g2_A                             1      88    0.144   0.129   +0.000
+k4c23copy4proj_abovernearest_g2_B                         1     104    0.143   0.109   +0.126
+k2c34copy3first1rnearest_g2_B                             1     104    0.133   0.116   +0.000
+k4c23copy3first1rnearest_g2_B                             1     104    0.133   0.116   +0.000
+k2c23copy4wholernearest_g3_A                             33     594    0.126   0.110   +0.026
+k2c34copy4wholernearest_g3_A                             32     571    0.126   0.110   +0.026
+k4c23copy4wholernearest_g3_A                              1      80    0.126   0.106   +0.000
+k4c23copy4wholernearest_g3_B                              1     104    0.122   0.079   +0.000
+k4c34copy4wholernearest_g3_B                              1      88    0.122   0.078   +0.000
+k2c34copy4wholernearest_g3_B                            242    4353    0.121   0.077   +0.000
+k2c23copy4wholernearest_g3_B                             91    1633    0.121   0.090   +0.000
+k2c34copy3last1rnearest_g2-4_B                            1     104    0.117   0.104   +0.000
+k4c23copy3last1rnearest_g2-4_B                            1      48    0.117   0.096   +0.000
+k2c34copy3half1rnearest_g2_B                              1      80    0.115   0.093   +0.000
+k2c34copy3half1rnearest_g2-4_A                            1      96    0.113   0.100   +0.000
+k4c23copy3proj_abovernearest_g3_A                       102    1824    0.113   0.050   -0.013
+k2c23signs2signrnearest_g2_B                              1     104    0.112   0.095   +0.000
+k2c34signs2signrnearest_g2_B                              1     104    0.112   0.095   +0.000
+k4c23copy4signrnearest_g2_B                               1     104    0.112   0.096   +0.000
+k4c23signs4signrnearest_g2_B                              1     104    0.112   0.096   +0.000
+k4c34copy4signrnearest_g2_B                               1     104    0.112   0.096   +0.000
+k4c34signs4signrnearest_g2_B                              1     104    0.112   0.096   +0.000
+k2c34copy3last1rnearest_g2-4_A                            1      48    0.109   0.091   -0.000
+k4c23copy3last1rnearest_g2-4_A                            1      96    0.109   0.098   +0.000
+k4c34signs2signrnearest_g2_B                             27     472    0.107   0.099   +0.002
+k2c34copy3last1rnearest_g2_B                              1     104    0.105   0.090   +0.000
+k4c23copy3last1rnearest_g2_B                              1     104    0.105   0.090   +0.000
+k4c23copy3half1rnearest_g2-4_B                            1     104    0.104   0.079   +0.074
+k2c34copy3half1rnearest_g2_A                              1      72    0.102   0.090   +0.000
+k4c23copy3proj_abovernearest_g2_B                        25     448    0.102   0.046   +0.010
+k2c34copy4wholernearest_g4_B                              1       2    0.100   0.099   +0.058
+k2c23signs2signrnearest_g2_A                              1     104    0.098   0.081   +0.000
+k2c34signs2signrnearest_g2_A                              1     104    0.098   0.081   +0.000
+k4c23copy4signrnearest_g2_A                               1     104    0.098   0.082   +0.000
+k4c34copy4signrnearest_g2_A                               1     104    0.098   0.082   +0.000
+k4c34signs4signrnearest_g2_A                              1     104    0.098   0.082   +0.000
+k4c23signs2signrnearest_g4_B                            105    1888    0.097   0.070   +0.001
+k2c34copy3first1rnearest_g3_B                             1     104    0.097   0.083   +0.000
+k4c23copy3first1rnearest_g3_B                             1     104    0.097   0.083   +0.000
+k2c23signs2signrnearest_g3_A                              1     104    0.095   0.079   +0.000
+k2c34signs2signrnearest_g3_A                              1     104    0.095   0.079   +0.000
+k4c23signs2signrnearest_g3_A                            210    3776    0.095   0.082   +0.006
+k4c34signs2signrnearest_g4_B                             53     944    0.094   0.082   +0.001
+k4c23copy3half1rnearest_g2_B                              1     104    0.088   0.069   +0.029
+k2c34copy3last1rnearest_g2_A                              1     104    0.087   0.075   +0.000
+k4c23copy3last1rnearest_g2_A                              1     104    0.087   0.075   +0.000
+k4c23copy3proj_abovernearest_g2_A                        52     928    0.084   0.047   +0.005
+k2c23copy3wholernearest_g3_A                            184    3311    0.078   0.056   +0.000
+k4c23copy3half1rnearest_g2-4_A                            1      88    0.078   0.062   +0.042
+k2c34copy3wholernearest_g3_A                              1      66    0.077   0.056   +0.000
+k2c34copy3half1rnearest_g3_B                              1      96    0.076   0.055   +0.000
+k4c34copy3wholernearest_g3_A                             29     521    0.071   0.061   +0.035
+k2c34copy3proj_abovernearest_g2-4_A                       1     104    0.070   0.058   +0.386
+k4c23copy3half1rnearest_g2_A                              1      88    0.069   0.058   +0.057
+k2c34copy3wholernearest_g3_B                              1     104    0.067   0.041   +0.000
+k4c34copy3wholernearest_g3_B                            263    4720    0.067   0.033   +0.003
+k2c23copy3wholernearest_g3_B                              1       2    0.064   0.062   +0.044
+k4c23copy3wholernearest_g3_B                              1     104    0.059   0.032   +0.004
+k4c23copy3proj_belowrnearest_g2-4_A                       1     104    0.052   0.040   +0.436
+k4c23copy3wholernearest_g3_A                              1      67    0.051   0.038   +0.025
+k4c23copy3proj_belowrnearest_g2_A                         1      33    0.048   0.035   +0.157
+k2c23signs2signrnearest_g3_B                              1     104    0.046   0.035   +0.000
+k2c34signs2signrnearest_g3_B                              1     104    0.046   0.035   +0.000
+k4c23copy4signrnearest_g3_B                               1     104    0.046   0.036   +0.000
+k4c23signs4signrnearest_g3_B                              1     104    0.046   0.036   +0.000
+k4c34copy4signrnearest_g3_B                               1     104    0.046   0.036   +0.000
+k4c34signs2signrnearest_g3_B                             79    1416    0.046   0.038   -0.000
+k4c34signs4signrnearest_g3_B                              1     104    0.046   0.036   +0.000
+k4c23copy3proj_belowrnearest_g2-4_B                       1     104    0.045   0.026   +0.341
+k2c34copy3half2rnearest_g2-4_A                            1     104    0.043   0.016   -0.000
+k2c34copy3half2rnearest_g2_A                              1      88    0.040   0.014   +0.000
+k2c34copy3proj_abovernearest_g2-4_B                       1      88    0.039   0.029   +0.306
+k4c23copy3proj_belowrnearest_g2_B                         1     104    0.038   0.019   +0.168
+k2c34copy3proj_abovernearest_g3_A                         1     104    0.036   0.030   +0.048
+k4c23copy3half2rnearest_g2-4_A                            1     104    0.029   0.002   +0.008
+k4c23copy3half2rnearest_g2_A                              1     104    0.029   0.002   +0.010
+k2c34copy3half2rnearest_g2-4_B                            1     104    0.026   0.012   +0.000
+k2c34copy3last1rnearest_g3_A                              1     104    0.025   0.023   -0.000
+k4c23copy3last1rnearest_g3_A                              1      88    0.025   0.023   +0.000
+k2c34copy3first2rnearest_g2-4_B                           1     104    0.024   0.014   +0.000
+k2c34copy3first2rnearest_g2_B                             1     104    0.024   0.014   +0.000
+k2c34copy3half2rnearest_g2_B                              1     104    0.023   0.011   +0.000
+k2c23copy3wholernearest_g4_A                            102    1834    0.023   0.016   +0.000
+k4c23copy3half1rnearest_g3_B                              1      88    0.019   0.010   +0.069
+k2c34copy3half1rnearest_g3_A                              1      88    0.015   0.010   +0.000
+k4c23copy3half2rnearest_g2-4_B                            1     104    0.015   0.002   +0.006
+k4c23copy3half2rnearest_g2_B                              1     104    0.014   0.002   +0.008
+k2c34copy3last1rnearest_g3_B                              1     104    0.014   0.013   -0.000
+k2c34copy3first2rnearest_g2-4_A                           1      96    0.013   0.007   +0.000
+k2c34copy3first2rnearest_g2_A                             1      48    0.013   0.008   +0.000
+k2c34copy3proj_abovernearest_g2_A                         1      40    0.012   0.009   +0.221
+k2c34copy3proj_abovernearest_g2_B                         1     104    0.012   0.005   +0.206
+k2c34copy3proj_abovernearest_g3_B                         1     104    0.012   0.010   +0.033
+k2c23copy3wholernearest_g4_B                            212    3808    0.008   0.005   -0.000
+k4c23copy3proj_belowrnearest_g3_B                         1     104    0.005   0.004   +0.079
+k4c23copy3proj_belowrnearest_g3_A                         1     104    0.004   0.003   +0.121
+k2c34copy3half2rnearest_g3_B                              1     104    0.003   0.001   +0.000
+k2c34copy3half2rnearest_g3_A                              1     104    0.003   0.001   +0.000
+k2c34copy3last2rnearest_g2-4_A                            1     104    0.002   0.001   +0.000
+k2c34copy3last2rnearest_g2_A                              1      88    0.002   0.001   +0.000
+k2c34copy3last2rnearest_g2-4_B                            1     104    0.001   0.001   +0.000
+k2c34copy3last2rnearest_g2_B                              1      96    0.001   0.001   +0.000
+k4c23copy3last2rnearest_g2_B                              1     104    0.001   0.001   +0.000
+k4c23copy3half2rnearest_g3_B                              1     104    0.001   0.000   +0.000
+k2c34copy3first3rnearest_g2-4_B                           1      64    0.001   0.001   +0.000
+k2c34copy3first3rnearest_g2_B                             1     104    0.001   0.001   +0.000
+k2c34copy3first2rnearest_g3_A                             1     104    0.000   0.000   +0.000
+k2c34copy3first2rnearest_g3_B                             1     104    0.000   0.000   +0.000
+k4c23copy3first2rnearest_g3_B                             1      40    0.000   0.000   +0.000
+k4c23copy3half2rnearest_g3_A                              1     104    0.000   0.000   +0.001
+k2c34copy3first3rnearest_g2-4_A                           1      96    0.000   0.000   +0.000
+k2c34copy3first3rnearest_g2_A                             1     104    0.000   0.000   +0.000
+k2c34copy3first3rnearest_g3_A                             1     104    0.000   0.000   +0.000
+k2c34copy3first3rnearest_g3_B                             1      64    0.000   0.000   +0.000
+k2c34copy3last2rnearest_g3_B                              1     104    0.000   0.000   +0.000
+k2c34copy3last3rnearest_g2-4_A                            1     104    0.000   0.000   +0.000
+k2c34copy3last3rnearest_g2-4_B                            1     104    0.000   0.000   +0.000
+k2c34copy3last3rnearest_g2_A                              1      96    0.000   0.000   +0.000
+k2c34copy3last3rnearest_g2_B                              1     104    0.000   0.000   +0.000
+k2c34copy3last3rnearest_g3_A                              1       8    0.000   0.000   +0.000
+k2c34copy3last3rnearest_g3_B                              1      48    0.000   0.000   +0.000
+k4c23copy3last2rnearest_g3_B                              1     104    0.000   0.000   +0.000
+k2c23copy3first1rnearest_g1_A                             1       0                          
+k2c23copy3first1rnearest_g1_B                             1       0                          
+k2c23copy3first1rnearest_g2-4_A                           1       0                          
+k2c23copy3first1rnearest_g2-4_B                           1       0                          
+k2c23copy3first1rnearest_g2_A                             1       0                          
+k2c23copy3first1rnearest_g2_B                             1       0                          
+k2c23copy3first1rnearest_g3_A                             1       0                          
+k2c23copy3first1rnearest_g3_B                             1       0                          
+k2c23copy3first1rnearest_g4_A                             1       0                          
+k2c23copy3first1rnearest_g4_B                             1       0                          
+k2c23copy3first2rnearest_g1_A                             1       0                          
+k2c23copy3first2rnearest_g1_B                             1       0                          
+k2c23copy3first2rnearest_g2-4_A                           1       0                          
+k2c23copy3first2rnearest_g2-4_B                           1       0                          
+k2c23copy3first2rnearest_g2_A                             1       0                          
+k2c23copy3first2rnearest_g2_B                             1       0                          
+k2c23copy3first2rnearest_g3_A                             1       0                          
+k2c23copy3first2rnearest_g3_B                             1       0                          
+k2c23copy3first2rnearest_g4_A                             1       0                          
+k2c23copy3first2rnearest_g4_B                             1       0                          
+k2c23copy3first3rnearest_g1_A                             1       0                          
+k2c23copy3first3rnearest_g1_B                             1       0                          
+k2c23copy3first3rnearest_g2-4_A                           1       0                          
+k2c23copy3first3rnearest_g2-4_B                           1       0                          
+k2c23copy3first3rnearest_g2_A                             1       0                          
+k2c23copy3first3rnearest_g2_B                             1       0                          
+k2c23copy3first3rnearest_g3_A                             1       0                          
+k2c23copy3first3rnearest_g3_B                             1       0                          
+k2c23copy3first3rnearest_g4_A                             1       0                          
+k2c23copy3first3rnearest_g4_B                             1       0                          
+k2c23copy3half1rnearest_g1_A                              1       0                          
+k2c23copy3half1rnearest_g1_B                              1       0                          
+k2c23copy3half1rnearest_g2-4_A                            1       0                          
+k2c23copy3half1rnearest_g2-4_B                            1       0                          
+k2c23copy3half1rnearest_g2_A                              1       0                          
+k2c23copy3half1rnearest_g2_B                              1       0                          
+k2c23copy3half1rnearest_g3_A                              1       0                          
+k2c23copy3half1rnearest_g3_B                              1       0                          
+k2c23copy3half1rnearest_g4_A                              1       0                          
+k2c23copy3half1rnearest_g4_B                              1       0                          
+k2c23copy3half2rnearest_g1_A                              1       0                          
+k2c23copy3half2rnearest_g1_B                              1       0                          
+k2c23copy3half2rnearest_g2-4_A                            1       0                          
+k2c23copy3half2rnearest_g2-4_B                            1       0                          
+k2c23copy3half2rnearest_g2_A                              1       0                          
+k2c23copy3half2rnearest_g2_B                              1       0                          
+k2c23copy3half2rnearest_g3_A                              1       0                          
+k2c23copy3half2rnearest_g3_B                              1       0                          
+k2c23copy3half2rnearest_g4_A                              1       0                          
+k2c23copy3half2rnearest_g4_B                              1       0                          
+k2c23copy3last1rnearest_g1_A                              1       0                          
+k2c23copy3last1rnearest_g1_B                              1       0                          
+k2c23copy3last1rnearest_g2-4_A                            1       0                          
+k2c23copy3last1rnearest_g2-4_B                            1       0                          
+k2c23copy3last1rnearest_g2_A                              1       0                          
+k2c23copy3last1rnearest_g2_B                              1       0                          
+k2c23copy3last1rnearest_g3_A                              1       0                          
+k2c23copy3last1rnearest_g3_B                              1       0                          
+k2c23copy3last1rnearest_g4_A                              1       0                          
+k2c23copy3last1rnearest_g4_B                              1       0                          
+k2c23copy3last2rnearest_g1_A                              1       0                          
+k2c23copy3last2rnearest_g1_B                              1       0                          
+k2c23copy3last2rnearest_g2-4_A                            1       0                          
+k2c23copy3last2rnearest_g2-4_B                            1       0                          
+k2c23copy3last2rnearest_g2_A                              1       0                          
+k2c23copy3last2rnearest_g2_B                              1       0                          
+k2c23copy3last2rnearest_g3_A                              1       0                          
+k2c23copy3last2rnearest_g3_B                              1       0                          
+k2c23copy3last2rnearest_g4_A                              1       0                          
+k2c23copy3last2rnearest_g4_B                              1       0                          
+k2c23copy3last3rnearest_g1_A                              1       0                          
+k2c23copy3last3rnearest_g1_B                              1       0                          
+k2c23copy3last3rnearest_g2-4_A                            1       0                          
+k2c23copy3last3rnearest_g2-4_B                            1       0                          
+k2c23copy3last3rnearest_g2_A                              1       0                          
+k2c23copy3last3rnearest_g2_B                              1       0                          
+k2c23copy3last3rnearest_g3_A                              1       0                          
+k2c23copy3last3rnearest_g3_B                              1       0                          
+k2c23copy3last3rnearest_g4_A                              1       0                          
+k2c23copy3last3rnearest_g4_B                              1       0                          
+k2c23copy3proj_abovernearest_g1_A                         1       0                          
+k2c23copy3proj_abovernearest_g1_B                         1       0                          
+k2c23copy3proj_abovernearest_g2-4_A                       1       0                          
+k2c23copy3proj_abovernearest_g2-4_B                       1       0                          
+k2c23copy3proj_abovernearest_g2_A                         1       0                          
+k2c23copy3proj_abovernearest_g2_B                         1       0                          
+k2c23copy3proj_abovernearest_g3_A                         1       0                          
+k2c23copy3proj_abovernearest_g3_B                         1       0                          
+k2c23copy3proj_abovernearest_g4_A                         1       0                          
+k2c23copy3proj_abovernearest_g4_B                         1       0                          
+k2c23copy3proj_belowrnearest_g1_A                         1       0                          
+k2c23copy3proj_belowrnearest_g1_B                         1       0                          
+k2c23copy3proj_belowrnearest_g2-4_A                       1       0                          
+k2c23copy3proj_belowrnearest_g2-4_B                       1       0                          
+k2c23copy3proj_belowrnearest_g2_A                         1       0                          
+k2c23copy3proj_belowrnearest_g2_B                         1       0                          
+k2c23copy3proj_belowrnearest_g3_A                         1       0                          
+k2c23copy3proj_belowrnearest_g3_B                         1       0                          
+k2c23copy3proj_belowrnearest_g4_A                         1       0                          
+k2c23copy3proj_belowrnearest_g4_B                         1       0                          
+k2c23copy3signrnearest_g1_A                               1       0                          
+k2c23copy3signrnearest_g1_B                               1       0                          
+k2c23copy3signrnearest_g2-4_A                             1       0                          
+k2c23copy3signrnearest_g2-4_B                             1       0                          
+k2c23copy3signrnearest_g2_A                               1       0                          
+k2c23copy3signrnearest_g2_B                               1       0                          
+k2c23copy3signrnearest_g3_A                               1       0                          
+k2c23copy3signrnearest_g3_B                               1       0                          
+k2c23copy3signrnearest_g4_A                               1       0                          
+k2c23copy3signrnearest_g4_B                               1       0                          
+k2c23copy3wholernearest_g1_B                              1       0                          
+k2c23copy3wholernearest_g2-4_B                            1       0                          
+k2c23copy3wholernearest_g2_B                              1       0                          
+k2c23copy4first1rnearest_g1_A                             1       0                          
+k2c23copy4first1rnearest_g1_B                             1       0                          
+k2c23copy4first1rnearest_g2-4_A                           1       0                          
+k2c23copy4first1rnearest_g2-4_B                           1       0                          
+k2c23copy4first1rnearest_g2_A                             1       0                          
+k2c23copy4first1rnearest_g2_B                             1       0                          
+k2c23copy4first1rnearest_g3_A                             1       0                          
+k2c23copy4first1rnearest_g3_B                             1       0                          
+k2c23copy4first1rnearest_g4_A                             1       0                          
+k2c23copy4first1rnearest_g4_B                             1       0                          
+k2c23copy4first2rnearest_g1_A                             1       0                          
+k2c23copy4first2rnearest_g1_B                             1       0                          
+k2c23copy4first2rnearest_g2-4_A                           1       0                          
+k2c23copy4first2rnearest_g2-4_B                           1       0                          
+k2c23copy4first2rnearest_g2_A                             1       0                          
+k2c23copy4first2rnearest_g2_B                             1       0                          
+k2c23copy4first2rnearest_g3_A                             1       0                          
+k2c23copy4first2rnearest_g3_B                             1       0                          
+k2c23copy4first2rnearest_g4_A                             1       0                          
+k2c23copy4first2rnearest_g4_B                             1       0                          
+k2c23copy4first3rnearest_g1_A                             1       0                          
+k2c23copy4first3rnearest_g1_B                             1       0                          
+k2c23copy4first3rnearest_g2-4_A                           1       0                          
+k2c23copy4first3rnearest_g2-4_B                           1       0                          
+k2c23copy4first3rnearest_g2_A                             1       0                          
+k2c23copy4first3rnearest_g2_B                             1       0                          
+k2c23copy4first3rnearest_g3_A                             1       0                          
+k2c23copy4first3rnearest_g3_B                             1       0                          
+k2c23copy4first3rnearest_g4_A                             1       0                          
+k2c23copy4first3rnearest_g4_B                             1       0                          
+k2c23copy4half1rnearest_g1_A                              1       0                          
+k2c23copy4half1rnearest_g1_B                              1       0                          
+k2c23copy4half1rnearest_g2-4_A                            1       0                          
+k2c23copy4half1rnearest_g2-4_B                            1       0                          
+k2c23copy4half1rnearest_g2_A                              1       0                          
+k2c23copy4half1rnearest_g2_B                              1       0                          
+k2c23copy4half1rnearest_g3_A                              1       0                          
+k2c23copy4half1rnearest_g3_B                              1       0                          
+k2c23copy4half1rnearest_g4_A                              1       0                          
+k2c23copy4half1rnearest_g4_B                              1       0                          
+k2c23copy4half2rnearest_g1_A                              1       0                          
+k2c23copy4half2rnearest_g1_B                              1       0                          
+k2c23copy4half2rnearest_g2-4_A                            1       0                          
+k2c23copy4half2rnearest_g2-4_B                            1       0                          
+k2c23copy4half2rnearest_g2_A                              1       0                          
+k2c23copy4half2rnearest_g2_B                              1       0                          
+k2c23copy4half2rnearest_g3_A                              1       0                          
+k2c23copy4half2rnearest_g3_B                              1       0                          
+k2c23copy4half2rnearest_g4_A                              1       0                          
+k2c23copy4half2rnearest_g4_B                              1       0                          
+k2c23copy4last1rnearest_g1_A                              1       0                          
+k2c23copy4last1rnearest_g1_B                              1       0                          
+k2c23copy4last1rnearest_g2-4_A                            1       0                          
+k2c23copy4last1rnearest_g2-4_B                            1       0                          
+k2c23copy4last1rnearest_g2_A                              1       0                          
+k2c23copy4last1rnearest_g2_B                              1       0                          
+k2c23copy4last1rnearest_g3_A                              1       0                          
+k2c23copy4last1rnearest_g3_B                              1       0                          
+k2c23copy4last1rnearest_g4_A                              1       0                          
+k2c23copy4last1rnearest_g4_B                              1       0                          
+k2c23copy4last2rnearest_g1_A                              1       0                          
+k2c23copy4last2rnearest_g1_B                              1       0                          
+k2c23copy4last2rnearest_g2-4_A                            1       0                          
+k2c23copy4last2rnearest_g2-4_B                            1       0                          
+k2c23copy4last2rnearest_g2_A                              1       0                          
+k2c23copy4last2rnearest_g2_B                              1       0                          
+k2c23copy4last2rnearest_g3_A                              1       0                          
+k2c23copy4last2rnearest_g3_B                              1       0                          
+k2c23copy4last2rnearest_g4_A                              1       0                          
+k2c23copy4last2rnearest_g4_B                              1       0                          
+k2c23copy4last3rnearest_g1_A                              1       0                          
+k2c23copy4last3rnearest_g1_B                              1       0                          
+k2c23copy4last3rnearest_g2-4_A                            1       0                          
+k2c23copy4last3rnearest_g2-4_B                            1       0                          
+k2c23copy4last3rnearest_g2_A                              1       0                          
+k2c23copy4last3rnearest_g2_B                              1       0                          
+k2c23copy4last3rnearest_g3_A                              1       0                          
+k2c23copy4last3rnearest_g3_B                              1       0                          
+k2c23copy4last3rnearest_g4_A                              1       0                          
+k2c23copy4last3rnearest_g4_B                              1       0                          
+k2c23copy4proj_abovernearest_g1_A                         1       0                          
+k2c23copy4proj_abovernearest_g1_B                         1       0                          
+k2c23copy4proj_abovernearest_g2-4_A                       1       0                          
+k2c23copy4proj_abovernearest_g2-4_B                       1       0                          
+k2c23copy4proj_abovernearest_g2_A                         1       0                          
+k2c23copy4proj_abovernearest_g2_B                         1       0                          
+k2c23copy4proj_abovernearest_g3_A                         1       0                          
+k2c23copy4proj_abovernearest_g3_B                         1       0                          
+k2c23copy4proj_abovernearest_g4_A                         1       0                          
+k2c23copy4proj_abovernearest_g4_B                         1       0                          
+k2c23copy4proj_belowrnearest_g2-4_A                       1       0                          
+k2c23copy4proj_belowrnearest_g2-4_B                       1       0                          
+k2c23copy4proj_belowrnearest_g2_A                         1       0                          
+k2c23copy4proj_belowrnearest_g2_B                         1       0                          
+k2c23copy4proj_belowrnearest_g3_A                         1       0                          
+k2c23copy4proj_belowrnearest_g3_B                         1       0                          
+k2c23copy4signrnearest_g1_A                               1       0                          
+k2c23copy4signrnearest_g1_B                               1       0                          
+k2c23copy4signrnearest_g2-4_A                             1       0                          
+k2c23copy4signrnearest_g2-4_B                             1       0                          
+k2c23copy4signrnearest_g2_A                               1       0                          
+k2c23copy4signrnearest_g2_B                               1       0                          
+k2c23copy4signrnearest_g3_A                               1       0                          
+k2c23copy4signrnearest_g3_B                               1       0                          
+k2c23copy4signrnearest_g4_A                               1       0                          
+k2c23copy4signrnearest_g4_B                               1       0                          
+k2c23copy4wholernearest_g2-4_B                            1       0                          
+k2c23copy4wholernearest_g2_B                              1       0                          
+k2c23copy4wholernearest_g4_B                              1       0                          
+k2c23signs4signrnearest_g1_A                              1       0                          
+k2c23signs4signrnearest_g1_B                              1       0                          
+k2c23signs4signrnearest_g2-4_A                            1       0                          
+k2c23signs4signrnearest_g2-4_B                            1       0                          
+k2c23signs4signrnearest_g2_A                              1       0                          
+k2c23signs4signrnearest_g2_B                              1       0                          
+k2c23signs4signrnearest_g3_A                              1       0                          
+k2c23signs4signrnearest_g3_B                              1       0                          
+k2c23signs4signrnearest_g4_A                              1       0                          
+k2c23signs4signrnearest_g4_B                              1       0                          
+k2c34copy3proj_belowrnearest_g1_A                         1       0                          
+k2c34copy3proj_belowrnearest_g1_B                         1       0                          
+k2c34copy3proj_belowrnearest_g2-4_A                       1       0                          
+k2c34copy3proj_belowrnearest_g2-4_B                       1       0                          
+k2c34copy3proj_belowrnearest_g2_A                         1       0                          
+k2c34copy3proj_belowrnearest_g2_B                         1       0                          
+k2c34copy3proj_belowrnearest_g3_A                         1       0                          
+k2c34copy3proj_belowrnearest_g3_B                         1       0                          
+k2c34copy3proj_belowrnearest_g4_A                         1       0                          
+k2c34copy3proj_belowrnearest_g4_B                         1       0                          
+k2c34copy3signrnearest_g2-4_A                             1       0                          
+k2c34copy3signrnearest_g2-4_B                             1       0                          
+k2c34copy3signrnearest_g2_A                               1       0                          
+k2c34copy3signrnearest_g2_B                               1       0                          
+k2c34copy3signrnearest_g3_A                               1       0                          
+k2c34copy3signrnearest_g3_B                               1       0                          
+k2c34copy4first1rnearest_g1_A                             1       0                          
+k2c34copy4first1rnearest_g1_B                             1       0                          
+k2c34copy4first1rnearest_g2-4_A                           1       0                          
+k2c34copy4first1rnearest_g2-4_B                           1       0                          
+k2c34copy4first1rnearest_g2_A                             1       0                          
+k2c34copy4first1rnearest_g2_B                             1       0                          
+k2c34copy4first1rnearest_g3_A                             1       0                          
+k2c34copy4first1rnearest_g3_B                             1       0                          
+k2c34copy4first1rnearest_g4_A                             1       0                          
+k2c34copy4first1rnearest_g4_B                             1       0                          
+k2c34copy4first2rnearest_g1_A                             1       0                          
+k2c34copy4first2rnearest_g1_B                             1       0                          
+k2c34copy4first2rnearest_g2-4_A                           1       0                          
+k2c34copy4first2rnearest_g2-4_B                           1       0                          
+k2c34copy4first2rnearest_g2_A                             1       0                          
+k2c34copy4first2rnearest_g2_B                             1       0                          
+k2c34copy4first2rnearest_g3_A                             1       0                          
+k2c34copy4first2rnearest_g3_B                             1       0                          
+k2c34copy4first2rnearest_g4_A                             1       0                          
+k2c34copy4first2rnearest_g4_B                             1       0                          
+k2c34copy4first3rnearest_g1_A                             1       0                          
+k2c34copy4first3rnearest_g1_B                             1       0                          
+k2c34copy4first3rnearest_g2-4_A                           1       0                          
+k2c34copy4first3rnearest_g2-4_B                           1       0                          
+k2c34copy4first3rnearest_g2_A                             1       0                          
+k2c34copy4first3rnearest_g2_B                             1       0                          
+k2c34copy4first3rnearest_g3_A                             1       0                          
+k2c34copy4first3rnearest_g3_B                             1       0                          
+k2c34copy4first3rnearest_g4_A                             1       0                          
+k2c34copy4first3rnearest_g4_B                             1       0                          
+k2c34copy4half1rnearest_g1_A                              1       0                          
+k2c34copy4half1rnearest_g1_B                              1       0                          
+k2c34copy4half1rnearest_g2-4_A                            1       0                          
+k2c34copy4half1rnearest_g2-4_B                            1       0                          
+k2c34copy4half1rnearest_g2_A                              1       0                          
+k2c34copy4half1rnearest_g2_B                              1       0                          
+k2c34copy4half1rnearest_g3_A                              1       0                          
+k2c34copy4half1rnearest_g3_B                              1       0                          
+k2c34copy4half1rnearest_g4_A                              1       0                          
+k2c34copy4half1rnearest_g4_B                              1       0                          
+k2c34copy4half2rnearest_g1_A                              1       0                          
+k2c34copy4half2rnearest_g1_B                              1       0                          
+k2c34copy4half2rnearest_g2-4_A                            1       0                          
+k2c34copy4half2rnearest_g2-4_B                            1       0                          
+k2c34copy4half2rnearest_g2_A                              1       0                          
+k2c34copy4half2rnearest_g2_B                              1       0                          
+k2c34copy4half2rnearest_g3_A                              1       0                          
+k2c34copy4half2rnearest_g3_B                              1       0                          
+k2c34copy4half2rnearest_g4_A                              1       0                          
+k2c34copy4half2rnearest_g4_B                              1       0                          
+k2c34copy4last1rnearest_g1_A                              1       0                          
+k2c34copy4last1rnearest_g1_B                              1       0                          
+k2c34copy4last1rnearest_g2-4_A                            1       0                          
+k2c34copy4last1rnearest_g2-4_B                            1       0                          
+k2c34copy4last1rnearest_g2_A                              1       0                          
+k2c34copy4last1rnearest_g2_B                              1       0                          
+k2c34copy4last1rnearest_g3_A                              1       0                          
+k2c34copy4last1rnearest_g3_B                              1       0                          
+k2c34copy4last1rnearest_g4_A                              1       0                          
+k2c34copy4last1rnearest_g4_B                              1       0                          
+k2c34copy4last2rnearest_g1_A                              1       0                          
+k2c34copy4last2rnearest_g1_B                              1       0                          
+k2c34copy4last2rnearest_g2-4_A                            1       0                          
+k2c34copy4last2rnearest_g2-4_B                            1       0                          
+k2c34copy4last2rnearest_g2_A                              1       0                          
+k2c34copy4last2rnearest_g2_B                              1       0                          
+k2c34copy4last2rnearest_g3_A                              1       0                          
+k2c34copy4last2rnearest_g3_B                              1       0                          
+k2c34copy4last2rnearest_g4_A                              1       0                          
+k2c34copy4last2rnearest_g4_B                              1       0                          
+k2c34copy4last3rnearest_g1_A                              1       0                          
+k2c34copy4last3rnearest_g1_B                              1       0                          
+k2c34copy4last3rnearest_g2-4_A                            1       0                          
+k2c34copy4last3rnearest_g2-4_B                            1       0                          
+k2c34copy4last3rnearest_g2_A                              1       0                          
+k2c34copy4last3rnearest_g2_B                              1       0                          
+k2c34copy4last3rnearest_g3_A                              1       0                          
+k2c34copy4last3rnearest_g3_B                              1       0                          
+k2c34copy4last3rnearest_g4_A                              1       0                          
+k2c34copy4last3rnearest_g4_B                              1       0                          
+k2c34copy4proj_abovernearest_g1_A                         1       0                          
+k2c34copy4proj_abovernearest_g1_B                         1       0                          
+k2c34copy4proj_abovernearest_g2-4_A                       1       0                          
+k2c34copy4proj_abovernearest_g2-4_B                       1       0                          
+k2c34copy4proj_abovernearest_g2_A                         1       0                          
+k2c34copy4proj_abovernearest_g2_B                         1       0                          
+k2c34copy4proj_abovernearest_g3_A                         1       0                          
+k2c34copy4proj_abovernearest_g3_B                         1       0                          
+k2c34copy4proj_abovernearest_g4_A                         1       0                          
+k2c34copy4proj_abovernearest_g4_B                         1       0                          
+k2c34copy4proj_belowrnearest_g2-4_A                       1       0                          
+k2c34copy4proj_belowrnearest_g2-4_B                       1       0                          
+k2c34copy4proj_belowrnearest_g2_A                         1       0                          
+k2c34copy4proj_belowrnearest_g2_B                         1       0                          
+k2c34copy4proj_belowrnearest_g3_A                         1       0                          
+k2c34copy4proj_belowrnearest_g3_B                         1       0                          
+k2c34copy4signrnearest_g1_A                               1       0                          
+k2c34copy4signrnearest_g1_B                               1       0                          
+k2c34copy4signrnearest_g2-4_A                             1       0                          
+k2c34copy4signrnearest_g2-4_B                             1       0                          
+k2c34copy4signrnearest_g2_A                               1       0                          
+k2c34copy4signrnearest_g2_B                               1       0                          
+k2c34copy4signrnearest_g3_A                               1       0                          
+k2c34copy4signrnearest_g3_B                               1       0                          
+k2c34copy4signrnearest_g4_A                               1       0                          
+k2c34copy4signrnearest_g4_B                               1       0                          
+k2c34copy4wholernearest_g1_B                              1       0                          
+k2c34copy4wholernearest_g2-4_B                            1       0                          
+k2c34signs4signrnearest_g1_A                              1       0                          
+k2c34signs4signrnearest_g1_B                              1       0                          
+k2c34signs4signrnearest_g2-4_A                            1       0                          
+k2c34signs4signrnearest_g2-4_B                            1       0                          
+k2c34signs4signrnearest_g2_A                              1       0                          
+k2c34signs4signrnearest_g2_B                              1       0                          
+k2c34signs4signrnearest_g3_A                              1       0                          
+k2c34signs4signrnearest_g3_B                              1       0                          
+k2c34signs4signrnearest_g4_A                              1       0                          
+k2c34signs4signrnearest_g4_B                              1       0                          
+k4c23copy3first2rnearest_g2-4_A                           1       0                          
+k4c23copy3first2rnearest_g2-4_B                           1       0                          
+k4c23copy3first2rnearest_g2_A                             1       0                          
+k4c23copy3first2rnearest_g3_A                             1       0                          
+k4c23copy3first3rnearest_g2-4_A                           1       0                          
+k4c23copy3first3rnearest_g2-4_B                           1       0                          
+k4c23copy3first3rnearest_g2_A                             1       0                          
+k4c23copy3first3rnearest_g2_B                             1       0                          
+k4c23copy3first3rnearest_g3_A                             1       0                          
+k4c23copy3first3rnearest_g3_B                             1       0                          
+k4c23copy3half1rnearest_g3_A                              1       0                          
+k4c23copy3last1rnearest_g3_B                              1       0                          
+k4c23copy3last2rnearest_g2-4_A                            1       0                          
+k4c23copy3last2rnearest_g2-4_B                            1       0                          
+k4c23copy3last2rnearest_g2_A                              1       0                          
+k4c23copy3last2rnearest_g3_A                              1       0                          
+k4c23copy3last3rnearest_g2-4_A                            1       0                          
+k4c23copy3last3rnearest_g2-4_B                            1       0                          
+k4c23copy3last3rnearest_g2_A                              1       0                          
+k4c23copy3last3rnearest_g2_B                              1       0                          
+k4c23copy3last3rnearest_g3_A                              1       0                          
+k4c23copy3last3rnearest_g3_B                              1       0                          
+k4c23copy3proj_abovernearest_g1_A                         1       0                          
+k4c23copy3proj_abovernearest_g2-4_A                       1       0                          
+k4c23copy3proj_abovernearest_g3_B                         1       0                          
+k4c23copy3proj_abovernearest_g4_A                         1       0                          
+k4c23copy3proj_abovernearest_g4_B                         1       0                          
+k4c23copy3signrnearest_g2-4_A                             1       0                          
+k4c23copy3signrnearest_g2-4_B                             1       0                          
+k4c23copy3signrnearest_g2_A                               1       0                          
+k4c23copy3signrnearest_g2_B                               1       0                          
+k4c23copy3signrnearest_g3_A                               1       0                          
+k4c23copy3signrnearest_g3_B                               1       0                          
+k4c23copy4first1rnearest_g2-4_A                           1       0                          
+k4c23copy4first1rnearest_g2-4_B                           1       0                          
+k4c23copy4first1rnearest_g2_A                             1       0                          
+k4c23copy4first1rnearest_g2_B                             1       0                          
+k4c23copy4first1rnearest_g3_B                             1       0                          
+k4c23copy4first2rnearest_g2-4_A                           1       0                          
+k4c23copy4first2rnearest_g2-4_B                           1       0                          
+k4c23copy4first2rnearest_g2_A                             1       0                          
+k4c23copy4first2rnearest_g2_B                             1       0                          
+k4c23copy4first2rnearest_g3_B                             1       0                          
+k4c23copy4first3rnearest_g2-4_A                           1       0                          
+k4c23copy4first3rnearest_g2-4_B                           1       0                          
+k4c23copy4first3rnearest_g2_A                             1       0                          
+k4c23copy4first3rnearest_g2_B                             1       0                          
+k4c23copy4first3rnearest_g3_B                             1       0                          
+k4c23copy4half1rnearest_g2-4_A                            1       0                          
+k4c23copy4half1rnearest_g2-4_B                            1       0                          
+k4c23copy4half1rnearest_g2_A                              1       0                          
+k4c23copy4half1rnearest_g2_B                              1       0                          
+k4c23copy4half1rnearest_g3_B                              1       0                          
+k4c23copy4half2rnearest_g2-4_A                            1       0                          
+k4c23copy4half2rnearest_g2-4_B                            1       0                          
+k4c23copy4half2rnearest_g2_A                              1       0                          
+k4c23copy4half2rnearest_g2_B                              1       0                          
+k4c23copy4half2rnearest_g3_B                              1       0                          
+k4c23copy4last1rnearest_g2-4_A                            1       0                          
+k4c23copy4last1rnearest_g2-4_B                            1       0                          
+k4c23copy4last1rnearest_g2_A                              1       0                          
+k4c23copy4last1rnearest_g2_B                              1       0                          
+k4c23copy4last1rnearest_g3_B                              1       0                          
+k4c23copy4last2rnearest_g2-4_A                            1       0                          
+k4c23copy4last2rnearest_g2-4_B                            1       0                          
+k4c23copy4last2rnearest_g2_A                              1       0                          
+k4c23copy4last2rnearest_g2_B                              1       0                          
+k4c23copy4last2rnearest_g3_B                              1       0                          
+k4c23copy4last3rnearest_g2-4_A                            1       0                          
+k4c23copy4last3rnearest_g2-4_B                            1       0                          
+k4c23copy4last3rnearest_g2_A                              1       0                          
+k4c23copy4last3rnearest_g2_B                              1       0                          
+k4c23copy4last3rnearest_g3_B                              1       0                          
+k4c23copy4proj_belowrnearest_g2-4_A                       1       0                          
+k4c23copy4proj_belowrnearest_g2-4_B                       1       0                          
+k4c23copy4proj_belowrnearest_g2_A                         1       0                          
+k4c23copy4proj_belowrnearest_g2_B                         1       0                          
+k4c23copy4proj_belowrnearest_g3_B                         1       0                          
+k4c23signs2signrnearest_g1_A                              1       0                          
+k4c23signs2signrnearest_g1_B                              1       0                          
+k4c23signs2signrnearest_g2-4_A                            1       0                          
+k4c23signs2signrnearest_g2-4_B                            1       0                          
+k4c23signs2signrnearest_g2_A                              1       0                          
+k4c23signs2signrnearest_g2_B                              1       0                          
+k4c23signs2signrnearest_g3_B                              1       0                          
+k4c23signs2signrnearest_g4_A                              1       0                          
+k4c34copy3first1rnearest_g1_A                             1       0                          
+k4c34copy3first1rnearest_g1_B                             1       0                          
+k4c34copy3first1rnearest_g2-4_A                           1       0                          
+k4c34copy3first1rnearest_g2-4_B                           1       0                          
+k4c34copy3first1rnearest_g2_A                             1       0                          
+k4c34copy3first1rnearest_g2_B                             1       0                          
+k4c34copy3first1rnearest_g3_A                             1       0                          
+k4c34copy3first1rnearest_g3_B                             1       0                          
+k4c34copy3first1rnearest_g4_A                             1       0                          
+k4c34copy3first1rnearest_g4_B                             1       0                          
+k4c34copy3first2rnearest_g1_A                             1       0                          
+k4c34copy3first2rnearest_g1_B                             1       0                          
+k4c34copy3first2rnearest_g2-4_A                           1       0                          
+k4c34copy3first2rnearest_g2-4_B                           1       0                          
+k4c34copy3first2rnearest_g2_A                             1       0                          
+k4c34copy3first2rnearest_g2_B                             1       0                          
+k4c34copy3first2rnearest_g3_A                             1       0                          
+k4c34copy3first2rnearest_g3_B                             1       0                          
+k4c34copy3first2rnearest_g4_A                             1       0                          
+k4c34copy3first2rnearest_g4_B                             1       0                          
+k4c34copy3first3rnearest_g1_A                             1       0                          
+k4c34copy3first3rnearest_g1_B                             1       0                          
+k4c34copy3first3rnearest_g2-4_A                           1       0                          
+k4c34copy3first3rnearest_g2-4_B                           1       0                          
+k4c34copy3first3rnearest_g2_A                             1       0                          
+k4c34copy3first3rnearest_g2_B                             1       0                          
+k4c34copy3first3rnearest_g3_A                             1       0                          
+k4c34copy3first3rnearest_g3_B                             1       0                          
+k4c34copy3first3rnearest_g4_A                             1       0                          
+k4c34copy3first3rnearest_g4_B                             1       0                          
+k4c34copy3half1rnearest_g1_A                              1       0                          
+k4c34copy3half1rnearest_g1_B                              1       0                          
+k4c34copy3half1rnearest_g2-4_A                            1       0                          
+k4c34copy3half1rnearest_g2-4_B                            1       0                          
+k4c34copy3half1rnearest_g2_A                              1       0                          
+k4c34copy3half1rnearest_g2_B                              1       0                          
+k4c34copy3half1rnearest_g3_A                              1       0                          
+k4c34copy3half1rnearest_g3_B                              1       0                          
+k4c34copy3half1rnearest_g4_A                              1       0                          
+k4c34copy3half1rnearest_g4_B                              1       0                          
+k4c34copy3half2rnearest_g1_A                              1       0                          
+k4c34copy3half2rnearest_g1_B                              1       0                          
+k4c34copy3half2rnearest_g2-4_A                            1       0                          
+k4c34copy3half2rnearest_g2-4_B                            1       0                          
+k4c34copy3half2rnearest_g2_A                              1       0                          
+k4c34copy3half2rnearest_g2_B                              1       0                          
+k4c34copy3half2rnearest_g3_A                              1       0                          
+k4c34copy3half2rnearest_g3_B                              1       0                          
+k4c34copy3half2rnearest_g4_A                              1       0                          
+k4c34copy3half2rnearest_g4_B                              1       0                          
+k4c34copy3last1rnearest_g1_A                              1       0                          
+k4c34copy3last1rnearest_g1_B                              1       0                          
+k4c34copy3last1rnearest_g2-4_A                            1       0                          
+k4c34copy3last1rnearest_g2-4_B                            1       0                          
+k4c34copy3last1rnearest_g2_A                              1       0                          
+k4c34copy3last1rnearest_g2_B                              1       0                          
+k4c34copy3last1rnearest_g3_A                              1       0                          
+k4c34copy3last1rnearest_g3_B                              1       0                          
+k4c34copy3last1rnearest_g4_A                              1       0                          
+k4c34copy3last1rnearest_g4_B                              1       0                          
+k4c34copy3last2rnearest_g1_A                              1       0                          
+k4c34copy3last2rnearest_g1_B                              1       0                          
+k4c34copy3last2rnearest_g2-4_A                            1       0                          
+k4c34copy3last2rnearest_g2-4_B                            1       0                          
+k4c34copy3last2rnearest_g2_A                              1       0                          
+k4c34copy3last2rnearest_g2_B                              1       0                          
+k4c34copy3last2rnearest_g3_A                              1       0                          
+k4c34copy3last2rnearest_g3_B                              1       0                          
+k4c34copy3last2rnearest_g4_A                              1       0                          
+k4c34copy3last2rnearest_g4_B                              1       0                          
+k4c34copy3last3rnearest_g1_A                              1       0                          
+k4c34copy3last3rnearest_g1_B                              1       0                          
+k4c34copy3last3rnearest_g2-4_A                            1       0                          
+k4c34copy3last3rnearest_g2-4_B                            1       0                          
+k4c34copy3last3rnearest_g2_A                              1       0                          
+k4c34copy3last3rnearest_g2_B                              1       0                          
+k4c34copy3last3rnearest_g3_A                              1       0                          
+k4c34copy3last3rnearest_g3_B                              1       0                          
+k4c34copy3last3rnearest_g4_A                              1       0                          
+k4c34copy3last3rnearest_g4_B                              1       0                          
+k4c34copy3proj_abovernearest_g1_A                         1       0                          
+k4c34copy3proj_abovernearest_g1_B                         1       0                          
+k4c34copy3proj_abovernearest_g2-4_A                       1       0                          
+k4c34copy3proj_abovernearest_g2-4_B                       1       0                          
+k4c34copy3proj_abovernearest_g2_A                         1       0                          
+k4c34copy3proj_abovernearest_g2_B                         1       0                          
+k4c34copy3proj_abovernearest_g3_A                         1       0                          
+k4c34copy3proj_abovernearest_g3_B                         1       0                          
+k4c34copy3proj_abovernearest_g4_A                         1       0                          
+k4c34copy3proj_abovernearest_g4_B                         1       0                          
+k4c34copy3proj_belowrnearest_g1_A                         1       0                          
+k4c34copy3proj_belowrnearest_g1_B                         1       0                          
+k4c34copy3proj_belowrnearest_g2-4_A                       1       0                          
+k4c34copy3proj_belowrnearest_g2-4_B                       1       0                          
+k4c34copy3proj_belowrnearest_g2_A                         1       0                          
+k4c34copy3proj_belowrnearest_g2_B                         1       0                          
+k4c34copy3proj_belowrnearest_g3_A                         1       0                          
+k4c34copy3proj_belowrnearest_g3_B                         1       0                          
+k4c34copy3proj_belowrnearest_g4_A                         1       0                          
+k4c34copy3proj_belowrnearest_g4_B                         1       0                          
+k4c34copy3signrnearest_g1_A                               1       0                          
+k4c34copy3signrnearest_g1_B                               1       0                          
+k4c34copy3signrnearest_g2-4_A                             1       0                          
+k4c34copy3signrnearest_g2-4_B                             1       0                          
+k4c34copy3signrnearest_g2_A                               1       0                          
+k4c34copy3signrnearest_g2_B                               1       0                          
+k4c34copy3signrnearest_g3_A                               1       0                          
+k4c34copy3signrnearest_g3_B                               1       0                          
+k4c34copy3signrnearest_g4_A                               1       0                          
+k4c34copy3signrnearest_g4_B                               1       0                          
+k4c34copy3wholernearest_g2-4_B                            1       0                          
+k4c34copy3wholernearest_g2_B                              1       0                          
+k4c34copy3wholernearest_g4_B                              1       0                          
+k4c34copy4first1rnearest_g2-4_A                           1       0                          
+k4c34copy4first1rnearest_g2-4_B                           1       0                          
+k4c34copy4first1rnearest_g2_A                             1       0                          
+k4c34copy4first1rnearest_g2_B                             1       0                          
+k4c34copy4first1rnearest_g3_B                             1       0                          
+k4c34copy4first2rnearest_g2-4_A                           1       0                          
+k4c34copy4first2rnearest_g2-4_B                           1       0                          
+k4c34copy4first2rnearest_g2_A                             1       0                          
+k4c34copy4first2rnearest_g2_B                             1       0                          
+k4c34copy4first2rnearest_g3_B                             1       0                          
+k4c34copy4first3rnearest_g2-4_A                           1       0                          
+k4c34copy4first3rnearest_g2-4_B                           1       0                          
+k4c34copy4first3rnearest_g2_A                             1       0                          
+k4c34copy4first3rnearest_g2_B                             1       0                          
+k4c34copy4first3rnearest_g3_B                             1       0                          
+k4c34copy4half1rnearest_g2-4_A                            1       0                          
+k4c34copy4half1rnearest_g2-4_B                            1       0                          
+k4c34copy4half1rnearest_g2_A                              1       0                          
+k4c34copy4half1rnearest_g2_B                              1       0                          
+k4c34copy4half1rnearest_g3_B                              1       0                          
+k4c34copy4half2rnearest_g2-4_A                            1       0                          
+k4c34copy4half2rnearest_g2-4_B                            1       0                          
+k4c34copy4half2rnearest_g2_A                              1       0                          
+k4c34copy4half2rnearest_g2_B                              1       0                          
+k4c34copy4half2rnearest_g3_B                              1       0                          
+k4c34copy4last1rnearest_g2-4_A                            1       0                          
+k4c34copy4last1rnearest_g2-4_B                            1       0                          
+k4c34copy4last1rnearest_g2_A                              1       0                          
+k4c34copy4last1rnearest_g2_B                              1       0                          
+k4c34copy4last1rnearest_g3_B                              1       0                          
+k4c34copy4last2rnearest_g2-4_A                            1       0                          
+k4c34copy4last2rnearest_g2-4_B                            1       0                          
+k4c34copy4last2rnearest_g2_A                              1       0                          
+k4c34copy4last2rnearest_g2_B                              1       0                          
+k4c34copy4last2rnearest_g3_B                              1       0                          
+k4c34copy4last3rnearest_g2-4_A                            1       0                          
+k4c34copy4last3rnearest_g2-4_B                            1       0                          
+k4c34copy4last3rnearest_g2_A                              1       0                          
+k4c34copy4last3rnearest_g2_B                              1       0                          
+k4c34copy4last3rnearest_g3_B                              1       0                          
+k4c34copy4proj_abovernearest_g1_A                         1       0                          
+k4c34copy4proj_abovernearest_g1_B                         1       0                          
+k4c34copy4proj_abovernearest_g2-4_A                       1       0                          
+k4c34copy4proj_abovernearest_g2-4_B                       1       0                          
+k4c34copy4proj_abovernearest_g2_A                         1       0                          
+k4c34copy4proj_abovernearest_g2_B                         1       0                          
+k4c34copy4proj_abovernearest_g3_A                         1       0                          
+k4c34copy4proj_abovernearest_g3_B                         1       0                          
+k4c34copy4proj_abovernearest_g4_A                         1       0                          
+k4c34copy4proj_abovernearest_g4_B                         1       0                          
+k4c34copy4proj_belowrnearest_g2-4_A                       1       0                          
+k4c34copy4proj_belowrnearest_g2-4_B                       1       0                          
+k4c34copy4proj_belowrnearest_g2_A                         1       0                          
+k4c34copy4proj_belowrnearest_g2_B                         1       0                          
+k4c34copy4proj_belowrnearest_g3_B                         1       0                          
+k4c34signs2signrnearest_g1_A                              1       0                          
+k4c34signs2signrnearest_g1_B                              1       0                          
+k4c34signs2signrnearest_g2-4_A                            1       0                          
+k4c34signs2signrnearest_g2_A                              1       0                          
+k4c34signs2signrnearest_g3_A                              1       0                          
+k4c34signs2signrnearest_g4_A                              1       0                          
+
+devices and configurations by the device's best coverage:
+  no measurable branch   devices  626   configurations      0
+  under 0.05             devices   62   configurations  12579
+  0.05 to 0.15           devices   63   configurations  30520
+  0.15 to 0.30           devices   31   configurations  14609
+  0.30 to 0.50           devices   15   configurations   3228
+  0.50 and above         devices    0   configurations      0
