@@ -432,8 +432,8 @@ def control(branch: kostra.Skeleton, lang: str, align: str = "histogram", silent
     device = kostra.Device(branch)
     steps = list(kostra.steps(device))
     k0 = rng.choice(steps[1:]) if len(steps) > 1 else 0
-    plant = replace(branch, step=k0, pf="asis", rs="asis", q="strip")
-    source = kostra.manuscript(branch.form, "strip", "asis", "asis")[:CONTROL_PAGES]
+    plant = replace(branch, step=k0, pf="asis", rs="asis")
+    source = kostra.manuscript(branch.form, branch.q, "asis", "asis")[:CONTROL_PAGES]
     layout = kostra.shape(source)
     words = sum(sum(sum(p) for p in page) for page in layout)
     model = Language(lang, "medieval", silent=silent if plant_silent is None else plant_silent)

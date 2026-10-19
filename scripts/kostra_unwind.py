@@ -92,6 +92,7 @@ NX_PART_CONFIGS = 18
 NX_SPLIT_ABOVE = 180
 NX_SECONDS_PER_CONFIG = 150
 PI_SLOWDOWN = 3
+MIN_COVERAGE = 0.5
 NULL_WHEELS_V2 = 19
 EM_FINAL_ITERS = 60
 
@@ -366,8 +367,8 @@ def control(branch: kostra.Skeleton) -> dict:
     device = kostra.Device(branch)
     steps = list(kostra.steps(device))
     k0 = rng.choice(steps[1:]) if len(steps) > 1 else 0
-    plant = replace(branch, step=k0, pf="asis", rs="asis", q="strip")
-    layout = kostra.shape(kostra.manuscript(branch.form, "strip", "asis", "asis")[:CONTROL_PAGES])
+    plant = replace(branch, step=k0, pf="asis", rs="asis")
+    layout = kostra.shape(kostra.manuscript(branch.form, branch.q, "asis", "asis")[:CONTROL_PAGES])
     words = sum(sum(sum(p) for p in page) for page in layout)
     letters = kostra.plain_letters(kostra.plain_language(), words * kostra.GROUPS[branch.group][1] + 10, rng)
     key = kostra.random_key(device, letters, rng)
@@ -388,20 +389,24 @@ def measure_v2(device: kostra.Device, sk: kostra.Skeleton, pages: list[kostra.Pa
     sets = kostra.letter_sets(unwound.lines)
     p = kostra.item_em(sets, device.n_items, EM_FINAL_ITERS)
     letters = sum(sets.values())
-    lo, hi = kostra.GROUPS[sk.group]
-    missing = (unwound.words - unwound.parsed) * (lo + hi) / 2
-    bits = -kostra.set_loglik(sets, p) + missing * math.log2(device.n_items)
-    return bits / max(1.0, letters + missing), unwound.coverage
+    return -kostra.set_loglik(sets, p) / max(1.0, letters), unwound.coverage
 
 
 def verdict_v2(real: tuple[float, float], nulls: list[tuple[float, float]]) -> dict:
-    """Stands out: fewer bits per letter than every one of the NULL_WHEELS_V2 null wheels (p < 1/20)."""
+    """
+    Stands out: measured (the real wheel parses at least MIN_COVERAGE of the words) and fewer bits per letter than
+    every one of the NULL_WHEELS_V2 null wheels (p < 1/20). Below MIN_COVERAGE the configuration is unmeasured, not
+    ruled out: the bits are over the parsed letters only (an unparsed word costs nothing; until 19 Oct 2026 it
+    paid a fixed penalty, the same on the real and the shuffled wheel, so a device parsing few words measured
+    mostly the penalty).
+    """
     return {
         "bits": round(real[0], 4),
         "coverage": round(real[1], 4),
+        "measured": real[1] >= MIN_COVERAGE,
         "null_bits": [round(b, 4) for b, _ in nulls],
         "null_coverage": [round(c, 4) for _, c in nulls],
-        "stands_out": all(real[0] < b for b, _ in nulls),
+        "stands_out": real[1] >= MIN_COVERAGE and all(real[0] < b for b, _ in nulls),
     }
 
 
@@ -416,8 +421,8 @@ def control_v2(branch: kostra.Skeleton) -> dict:
     device = kostra.Device(branch)
     steps = list(kostra.steps(device))
     k0 = rng.choice(steps[1:]) if len(steps) > 1 else 0
-    plant = replace(branch, step=k0, pf="asis", rs="asis", q="strip")
-    layout = kostra.shape(kostra.manuscript(branch.form, "strip", "asis", "asis")[:CONTROL_PAGES])
+    plant = replace(branch, step=k0, pf="asis", rs="asis")
+    layout = kostra.shape(kostra.manuscript(branch.form, branch.q, "asis", "asis")[:CONTROL_PAGES])
     words = sum(sum(sum(p) for p in page) for page in layout)
     letters = kostra.plain_letters(kostra.plain_language(), words * kostra.GROUPS[branch.group][1] + 10, rng)
     key = kostra.random_key(device, letters, rng)
@@ -445,8 +450,11 @@ def max_statistic(configs: list[dict]) -> tuple[float, list[float], float]:
     configurations (null wheel j is the same shuffled wheel in every configuration): p = (1 + #nulls at or below
     the real best) / (1 + nulls).
     """
-    real = min(r["bits"] for r in configs)
-    nulls = [min(r["null_bits"][j] for r in configs) for j in range(len(configs[0]["null_bits"]))]
+    measured = [r for r in configs if r.get("coverage", 1.0) >= MIN_COVERAGE]
+    if not measured:
+        return math.nan, [], math.nan
+    real = min(r["bits"] for r in measured)
+    nulls = [min(r["null_bits"][j] for r in measured) for j in range(len(measured[0]["null_bits"]))]
     return real, nulls, (1 + sum(b <= real for b in nulls)) / (1 + len(nulls))
 
 
@@ -464,6 +472,10 @@ def print_summary(state: dict) -> None:
         configs = [r for r in record.get("configs", {}).values() if "bits" in r]
         if configs:
             real, nulls, p = max_statistic(configs)
+            if math.isnan(p):
+                record["max_statistic"] = {"unmeasured": len(configs)}
+                print(f"      unmeasured: no configuration parses {MIN_COVERAGE:.0%} of the words", flush=True)
+                continue
             record["max_statistic"] = {"bits": round(real, 4), "null_bits": [round(b, 4) for b in nulls], "p": round(p, 4)}
             print(f"   {key}: best of {len(configs)} configurations {real:.3f} bits/letter, best of each null wheel {min(nulls):.3f}..{max(nulls):.3f}: p {p:.2f}", flush=True)
 

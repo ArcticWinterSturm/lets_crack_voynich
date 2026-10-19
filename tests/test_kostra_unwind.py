@@ -157,6 +157,8 @@ def test_v2_stands_out_only_below_every_null():
     nulls = [(4.0 + j / 100, 0.9) for j in range(19)]
     assert kostra_unwind.verdict_v2((3.9, 1.0), nulls)["stands_out"]
     assert not kostra_unwind.verdict_v2((4.05, 1.0), nulls)["stands_out"]
+    low = kostra_unwind.verdict_v2((3.9, 0.3), nulls)
+    assert not low["measured"] and not low["stands_out"]
 
 
 def test_max_statistic_compares_the_best_of_each_null_wheel():
@@ -164,3 +166,7 @@ def test_max_statistic_compares_the_best_of_each_null_wheel():
     real, nulls, p = kostra_unwind.max_statistic(configs)
     assert (real, nulls) == (3.0, [3.1, 2.9, 3.4])
     assert p == 0.5
+    configs[0]["coverage"] = 0.2
+    assert kostra_unwind.max_statistic(configs)[0] == 3.2
+    configs[1]["coverage"] = 0.1
+    assert math.isnan(kostra_unwind.max_statistic(configs)[2])

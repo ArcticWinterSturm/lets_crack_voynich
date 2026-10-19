@@ -274,6 +274,10 @@ def print_verdict(joined: Joined, base: kostra.Skeleton) -> None:
 
 
 def max_statistic(cells: list[Cell]) -> MaxStatistic:
+    """Over the measured cells only (coverage at least kostra_unwind.MIN_COVERAGE); every cell unmeasured raises."""
+    cells = [c for c in cells if c.coverage >= p2.MIN_COVERAGE]
+    if not cells:
+        raise ValueError(f"no cell parses {p2.MIN_COVERAGE:.0%} of the words: unmeasured")
     best = min(cells, key=lambda c: c.bits)
     nulls = [min(c.null_bits[j] for c in cells) for j in range(len(best.null_bits))]
     below = sum(b <= best.bits for b in nulls)

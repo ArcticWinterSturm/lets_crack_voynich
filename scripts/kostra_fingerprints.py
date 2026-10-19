@@ -212,7 +212,7 @@ def distance(values: dict[str, float], reference: fp.Reference) -> float:
 @lru_cache(maxsize=2)
 def layouts(form: str) -> tuple:
     """The line word counts of the GROUPS page groups of the form (the cipher is written into group 0's)."""
-    pages = kostra.manuscript(form, "strip", "asis", "asis")
+    pages = kostra.manuscript(form, "keep", "asis", "asis")
     return tuple(kostra.shape(pages[rest::GROUPS]) for rest in range(GROUPS))
 
 

@@ -160,8 +160,8 @@ def control(branch: kostra.Skeleton, lang: Language, moves: int) -> dict:
     device = kostra.Device(branch)
     steps = list(kostra.steps(device))
     k0 = rng.choice(steps[1:]) if len(steps) > 1 else 0
-    plant = replace(branch, step=k0, pf="asis", rs="asis", q="strip")
-    layout = kostra.shape(kostra.manuscript(branch.form, "strip", "asis", "asis")[:CONTROL_PAGES])
+    plant = replace(branch, step=k0, pf="asis", rs="asis")
+    layout = kostra.shape(kostra.manuscript(branch.form, branch.q, "asis", "asis")[:CONTROL_PAGES])
     words = sum(sum(sum(p) for p in page) for page in layout)
     letters = kostra.plain_letters(lang, words * kostra.GROUPS[branch.group][1] + 10, rng)
     key = kostra.random_key(device, letters, rng)
