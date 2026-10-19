@@ -1,3 +1,5 @@
+import pytest
+
 import canon_alphabet as canon
 
 
@@ -28,3 +30,17 @@ def test_the_conversion_is_idempotent_and_keeps_the_shape():
     once = canon.text_to_wheel(text)
     assert once == [[[("e", "e", "k", "e", "e", "y"), ("sh", "o", "k")]], [[("a", "i", "n")]]]
     assert canon.text_to_wheel(once) == once
+
+
+def test_sh_reads_as_a_bench_with_its_sign_in_the_order_of_the_bench_gallows():
+    assert canon.to_wheel(("sh", "o"), "ete", sh="r") == ("e", "r", "e", "o")
+    assert canon.to_wheel(("sh", "ckh"), sh="s") == ("s", "e", "e", "k", "e", "e")
+    assert canon.wheel_glyphs("qosheey", "eet", "d") == ("q", "o", "e", "e", "d", "e", "e", "y")
+    assert canon.text_to_wheel([[[("sh", "y")]]], "ete", "s") == [[[("e", "s", "e", "y")]]]
+
+
+def test_sh_none_keeps_the_glyph_and_another_sign_fails_loud():
+    word = ("sh", "o", "cth", "ch")
+    assert canon.to_wheel(word, "ete", sh=None) == canon.to_wheel(word, "ete") == ("sh", "o", "e", "k", "e", "e", "e")
+    with pytest.raises(ValueError):
+        canon.to_wheel(word, sh="k")

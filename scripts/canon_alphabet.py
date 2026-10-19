@@ -12,10 +12,12 @@ What changes, glyph by glyph (a word is a tuple of glyphs as lines.GLYPHS cuts i
     t -> k, f -> p     free variants, merged as the manuscript is read
     i, ii, iii, iiii   -> i       the strokes of the a family are one setting (free variant); the a family itself
                                   stays as the wheel cuts it (a, i, n / a, r / a, l ...)
-    sh                 stays a glyph here: the wheel writes it as a mark. The canon (RemoteFox 19 Oct 2026) reads it
-                                  as a bench with s, r or d written into it, e + X + e in any order, all nine
-                                  readings as alternatives; bench_with gives them, fingerprints.readings uses it
-                                  (to_wheel keeps the glyph, the sieve reads through to_wheel)
+    sh                 the canon (RemoteFox 19 Oct 2026) reads it as a bench with s, r or d written into it, e + X + e
+                                  in any order, all nine readings as alternatives; bench_with gives them,
+                                  fingerprints.readings uses them. to_wheel takes one of them for a whole text:
+                                  sh="s" (or "r", "d") -> the bench with that sign in `order`, as the bench gallows
+                                  (sh="s", "ete" -> e s e); sh=None keeps sh as one glyph, the reading of the runs
+                                  before 19 Oct
     g -> m, bare c, bare h, I -> e, j -> d, b -> i n, u -> a n   readings of the canon (the careful stack of the
                                   manuscript has none of them left; the wheel's own transcription has none)
     @169; and the like  one glyph each (a numbered sign the book never writes), kept whole as one character of
@@ -44,11 +46,15 @@ Word = tuple[str, ...]
 Text = list[list[list[Word]]]
 
 
-def to_wheel(glyphs: Iterable[str], order: str = DEFAULT_ORDER) -> Word:
-    """The glyphs of one word in the alphabet of the wheel (see the module), the bench gallows in `order`."""
+def to_wheel(glyphs: Iterable[str], order: str = DEFAULT_ORDER, sh: str | None = None) -> Word:
+    """The glyphs of one word in the alphabet of the wheel (see the module), the bench gallows in `order`, sh as the bench with `sh` in `order` (None: one glyph)."""
+    if sh is not None and sh not in SH_LETTERS:
+        raise ValueError(f"sh reads as a bench with one of {SH_LETTERS}, not {sh!r}")
     out: list[str] = []
     for glyph in glyphs:
-        if glyph in BENCH_GALLOWS:
+        if glyph == "sh" and sh is not None:
+            out.extend(bench_with(sh, (order,))[0])
+        elif glyph in BENCH_GALLOWS:
             out.extend(BENCH_GALLOWS[glyph] if c == "t" else "e" for c in order)
         elif glyph in SINGLE:
             out.extend(SINGLE[glyph])
@@ -69,11 +75,11 @@ def bench_with(letter: str, orders: Iterable[str] = ORDERS) -> tuple[Word, ...]:
     return tuple(tuple(letter if c == "t" else "e" for c in order) for order in orders)
 
 
-def wheel_glyphs(written: str, order: str = DEFAULT_ORDER) -> Word:
+def wheel_glyphs(written: str, order: str = DEFAULT_ORDER, sh: str | None = None) -> Word:
     """A word as written (EVA, numbered signs as @169;) cut into glyphs and converted."""
-    return to_wheel(GLYPHS.findall(written), order)
+    return to_wheel(GLYPHS.findall(written), order, sh)
 
 
-def text_to_wheel(text: Text, order: str = DEFAULT_ORDER) -> Text:
+def text_to_wheel(text: Text, order: str = DEFAULT_ORDER, sh: str | None = None) -> Text:
     """Paragraphs of lines of words, every word converted, the shape kept."""
-    return [[[to_wheel(w, order) for w in line] for line in paragraph] for paragraph in text]
+    return [[[to_wheel(w, order, sh) for w in line] for line in paragraph] for paragraph in text]

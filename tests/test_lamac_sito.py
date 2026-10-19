@@ -240,3 +240,42 @@ def test_the_mark_of_the_measures_is_on_the_job_and_the_checkpoint(monkeypatch):
         sito.parse_args()
     monkeypatch.setattr(sys, "argv", ["lamac_sito.py", "--checkpoint", f"checkpoints/sito_0of600_ofr_c23_v2{sito.MEASURE_MARK}.json"])
     assert sito.parse_args().bench == "tee"
+
+
+def test_a_reading_of_sh_needs_a_tag_naming_it(monkeypatch):
+    for tag in (None, "shs", "tee", "shr_tee"):
+        monkeypatch.setattr(sys, "argv", ["lamac_sito.py", "--sh", "s"] + (["--tag", tag] if tag else []))
+        with pytest.raises(SystemExit):
+            sito.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_sito.py", "--sh", "s", "--bench", "ete", "--tag", "shs_ete"])
+    assert sito.sh_reading(sito.parse_args()) == "s"
+    monkeypatch.setattr(sys, "argv", ["lamac_sito.py"])
+    assert sito.sh_reading(sito.parse_args()) is None
+    base = ["sito:", "--shard", "0", "--shards", "20", "--lang", "latin", "--cuts", "23", "--sh", "s", "--bench", "ete", "--tag", "shs_ete"]
+    assert queue.job_name(base) == f"sito_0of20_latin_c23_shs_ete{sito.MEASURE_MARK}"
+
+
+def test_the_wheel_side_reads_sh_as_the_manuscript_does(wheel_and_plain):
+    wheel, _, _ = wheel_and_plain
+    prog = sito.parse_program("k2 below proj_below")
+    assert sito.Pieces(wheel, prog, order="ete", sh="r").cut("shol") == ("e", "r", "e", "o", "l")
+    assert sito.Pieces(wheel, prog).cut("shol") == ("sh", "o", "l")
+
+
+@pytest.mark.integration
+def test_the_book_in_a_reading_of_sh_has_no_sh_left():
+    ref = sito.manuscript_reference(3000, "tee", "s")
+    glyphs = {g for paragraph in ref.text for line in paragraph for w in line for g in w}
+    assert "sh" not in glyphs and "sh" in {g for paragraph in sito.manuscript_reference(3000).text for line in paragraph for w in line for g in w}
+
+
+@pytest.mark.integration
+def test_the_plant_is_found_first_with_sh_read_as_a_bench(tmp_path, monkeypatch, capsys):
+    lines = sito.DATA.joinpath("wheel_programs_list_v1_nad_nulou.jsonl").read_text().splitlines()[:5]
+    programs = tmp_path / "five.jsonl"
+    programs.write_text("\n".join(lines) + "\n")
+    monkeypatch.setattr(sys, "argv", ["lamac_sito.py", "--plant", "k2 below proj_below", "--programs", str(programs), "--lang", "latin", "--words", "1500", "--keys", "1", "--sh", "s", "--bench", "tee", "--tag", "shs_tee"])
+    sito.main()
+    out = capsys.readouterr().out
+    assert "sh s" in out
+    assert out.strip().splitlines()[-1].startswith("PLANT k2 below proj_below: FOUND, rank 1 of ")

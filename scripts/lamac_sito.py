@@ -20,8 +20,10 @@ Counts   kinds of endings, beginnings and frames (word_parts) in the enciphered 
          the key uses only as many items as the alphabet has letters.
 Alphabet both sides in the alphabet of the wheel before any count or measure (canon_alphabet.to_wheel, one
          function): ch -> e e, a bench gallows -> gallows e e (--bench tee, the default; ete, eet), t -> k, f -> p,
-         runs of i -> i, sh kept as a glyph; the manuscript is read without the corpus's own merging (which makes
-         sh -> ch) and converted, the cipher and its null are converted as the wheel writes them. Before v3 the
+         runs of i -> i; sh a glyph (--sh glyph, the default, the reading of the runs before 19 Oct) or the bench
+         with s, r or d in the order of --bench (--sh s|r|d: sh -> s e e with tee); the manuscript is read
+         without the corpus's own merging (which makes sh -> ch) and converted, the cipher and its null are
+         converted as the wheel writes them, both sides in the same reading. Before v3 the
          manuscript was in the alphabet of the transcription and the cipher in the wheel's, so a book word with
          ch never met a cipher word with e e (records v2 and older).
 Measures metrics.measured on the stack "careful", converted, against ranges made again in the alphabet of the
@@ -65,6 +67,10 @@ Homophones `--homophones H --choose cycle|prev|pos --tag h2cycle` (RemoteFox, 16
          smallest cipher with state. The null and the plant go through the same slots and the same choice;
          records carry "homophones" and "choose". A homophone run needs --tag, so its job and checkpoint
          (sito_..._<tag>) never meet the plain run of the same programs. --homophones 1 is today's sieve.
+Readings `--sh s --bench ete --tag shs_ete`: one reading of sh for the whole book and the cipher (the sieve is a
+         forward measure, it does not pick a reading per word). A reading of sh needs a --tag that names it
+         (sh<sign> and the bench order as parts of the tag, e.g. shs_ete), so every reading has its own job and
+         checkpoint (sito_..._shs_ete_m3) and never meets a run with sh as a glyph; records carry "sh".
 
 Run from data/:
 PYTHONPATH=../scripts python ../scripts/lamac_sito.py --calibrate
@@ -115,9 +121,9 @@ def main() -> None:
     args = parse_args()
     rng = random.Random(args.seed)
     wheel = wp.Wheel(kolo.load_rings())
-    ref = manuscript_reference(args.words, args.bench)
+    ref = manuscript_reference(args.words, args.bench, sh_reading(args))
     book, bounds, known = ref.counts, ref.bounds, ref.known
-    print(f"manuscript in the alphabet of the wheel (bench gallows {args.bench}, {book['words']} words): endings {book['endings']}, beginnings {book['beginnings']}, frames {book['frames']}; measures ranged {len(bounds)}", flush=True)
+    print(f"manuscript in the alphabet of the wheel (bench gallows {args.bench}, sh {args.sh}, {book['words']} words): endings {book['endings']}, beginnings {book['beginnings']}, frames {book['frames']}; measures ranged {len(bounds)}", flush=True)
     if args.calibrate:
         calibrate(ref, args, rng)
         return
@@ -159,6 +165,7 @@ def main() -> None:
         line["homophones"] = args.homophones
         line["choose"] = args.choose if args.homophones > 1 else None
         line["bench"] = args.bench
+        line["sh"] = args.sh
         line["seconds"] = round(time.time() - t, 1)
         records.append(line)
         run_done += 1
@@ -192,8 +199,9 @@ def planted_reference(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, lang: Lang
     pieces) and its words serve as the reference, and the sieve over any programs must put `prog` on top."""
     rng = random.Random(args.seed + 1000)
     plain = plain_words(lang, args.words, rng)
-    key = keys_for(wheel, prog, plain, 0, rng, args.homophones)[0]
-    text = encipher(wheel, prog, cuts, plain, key, rng, args.choose)
+    pieces = reading_pieces(wheel, prog, args)
+    key = keys_for(wheel, prog, plain, 0, rng, args.homophones, pieces)[0]
+    text = encipher(wheel, prog, cuts, plain, key, rng, args.choose, pieces)
     known = frozenset(w for paragraph in text for line in paragraph for w in line)
     thirds = [[p for i, p in enumerate(text) if i % 3 == k] for k in range(3)]
     values = [measure(third, known) for third in thirds]
@@ -306,7 +314,7 @@ def read_programs(path: Path, shard: int, shards: int) -> list[wp.Program]:
 def sieve(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], book: dict, bounds: dict, known, args, rng: random.Random) -> dict:
     """The program on the real wheel: the counts for every key, the best key's measures when the counts allow."""
     best = None
-    pieces = Pieces(wheel, prog)
+    pieces = reading_pieces(wheel, prog, args)
     for key in keys_for(wheel, prog, plain, args.keys, rng, args.homophones, pieces):
         text = encipher(wheel, prog, cuts, plain, key, rng, args.choose, pieces)
         counts = count_kinds(text)
@@ -327,7 +335,8 @@ def sieve(wheel: wp.Wheel, prog: wp.Program, cuts: tuple, plain: list[str], book
     line["inside"] = len(metrics.inside(values, bounds))
     line["measures"] = len(bounds)
     line["known_share"] = round(float(values.get("words found in B", 0.0)), 4)
-    shuffled = encipher(shuffled_wheel(wheel, rng), prog, cuts, plain, key, rng, args.choose)
+    null_wheel = shuffled_wheel(wheel, rng)
+    shuffled = encipher(null_wheel, prog, cuts, plain, key, rng, args.choose, reading_pieces(null_wheel, prog, args))
     null_counts = count_kinds(shuffled)
     null_line = {"cover": null_counts["words"] / max(1, len(plain)), "endings_ratio": null_counts["endings"] / max(1, book["endings"]), "frames_ratio": null_counts["frames"] / max(1, book["frames"])}
     line["null_cover"], line["null_endings_ratio"], line["null_frames_ratio"] = round(null_line["cover"], 3), round(null_line["endings_ratio"], 3), round(null_line["frames_ratio"], 3)
@@ -409,13 +418,14 @@ class Pieces:
     What one program writes on one wheel, cut into glyphs in the alphabet of the wheel (canon_alphabet; the
     manuscript side goes through the same conversion), memoised per (start item, turn): Wheel.run is a pure
     function of the three, and one text asks for the same few hundred pairs some 12 000 times. `convert=False`
-    keeps the glyphs of the transcription (reverzni_solver matches pieces in that alphabet).
+    keeps the glyphs of the transcription (reverzni_solver matches pieces in that alphabet); `order` and `sh` are
+    the reading (canon_alphabet.to_wheel), the same as the manuscript's.
     """
 
-    def __init__(self, wheel: wp.Wheel, prog: wp.Program, convert: bool = True):
+    def __init__(self, wheel: wp.Wheel, prog: wp.Program, convert: bool = True, order: str = canon.DEFAULT_ORDER, sh: str | None = None):
         self.wheel = wheel
         self.prog = prog
-        self.cut = canon.wheel_glyphs if convert else lambda piece: tuple(canon.GLYPHS.findall(piece))
+        self.cut = functools.partial(canon.wheel_glyphs, order=order, sh=sh) if convert else lambda piece: tuple(canon.GLYPHS.findall(piece))
         self.memo: dict[tuple, tuple[str, ...] | None] = {}
 
     def glyphs(self, item: int, turn) -> tuple[str, ...] | None:
@@ -518,15 +528,25 @@ class Reference:
     text: metrics.Text
 
 
+def sh_reading(args) -> str | None:
+    """The sign written into the bench of sh, None for sh as a glyph."""
+    return None if args.sh == "glyph" else args.sh
+
+
+def reading_pieces(wheel: wp.Wheel, prog: wp.Program, args) -> Pieces:
+    """The pieces of `prog` on `wheel` in the reading of the run (--bench, --sh), the manuscript's."""
+    return Pieces(wheel, prog, order=args.bench, sh=sh_reading(args))
+
+
 @functools.cache
-def manuscript_reference(n_words: int, bench: str = canon.DEFAULT_ORDER) -> Reference:
+def manuscript_reference(n_words: int, bench: str = canon.DEFAULT_ORDER, sh: str | None = None) -> Reference:
     """
     Language B, stack careful, read without the corpus's merging of free variants and converted by
-    canon_alphabet.to_wheel (bench gallows in the order `bench`), as the cipher is: the counts of kinds on the
+    canon_alphabet.to_wheel (bench gallows in the order `bench`, sh as a glyph or the bench with `sh`), as the cipher is: the counts of kinds on the
     first n words, the ranges made again in this alphabet from B, B1 and B2 as metrics.tables makes the stored
     ones, and the words of B in this alphabet.
     """
-    texts = {piece: canon.text_to_wheel(metrics.sample_text(STACK, piece, merged=False), bench) for piece in RANGE_PIECES}
+    texts = {piece: canon.text_to_wheel(metrics.sample_text(STACK, piece, merged=False), bench, sh) for piece in RANGE_PIECES}
     return reference_of(texts["B"], [texts[piece] for piece in RANGE_PIECES], n_words)
 
 
@@ -639,11 +659,14 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--homophones", type=int, choices=(1, 2, 3), default=1, help="items of the start ring per letter, taken from the ring's repeated texts (1 = one item per letter, today's sieve)")
     p.add_argument("--choose", choices=CHOOSE, default="cycle", help="which item of its slot a letter takes: cycle (round robin), prev (by the previous plaintext letter), pos (first / middle / last in the word)")
     p.add_argument("--bench", choices=canon.ORDERS, default=canon.DEFAULT_ORDER, help="the order of a bench gallows in the alphabet of the wheel: tee = gallows e e (ckh -> k e e)")
+    p.add_argument("--sh", choices=("glyph", *canon.SH_LETTERS), default="glyph", help="sh as one glyph (the runs before 19 Oct) or as the bench with s, r or d in the order of --bench; needs a --tag naming it (shs_tee)")
     p.add_argument("--checkpoint", type=Path, default=None, help=f"its name must end in {MEASURE_MARK} (the version of the measures), so records of another version never share a job")
     p.add_argument("--status-dir", type=Path, default=Path("lamac_status"))
     args = p.parse_args()
     if args.homophones > 1 and not args.tag:
         p.error("--homophones needs a --tag (e.g. h2cycle), so the job and checkpoint differ from the plain run of the same programs")
+    if args.sh != "glyph" and not (args.tag and {f"sh{args.sh}", args.bench} <= set(args.tag.split("_"))):
+        p.error(f"--sh {args.sh} needs a --tag with sh{args.sh} and {args.bench} (e.g. sh{args.sh}_{args.bench}), so the job and checkpoint of this reading differ from every other")
     if args.checkpoint and not args.checkpoint.stem.endswith(MEASURE_MARK):
         p.error(f"the checkpoint {args.checkpoint.name} lacks the mark of the measures {MEASURE_MARK} (records v{RECORD_VERSION}: both texts in the alphabet of the wheel)")
     return args
