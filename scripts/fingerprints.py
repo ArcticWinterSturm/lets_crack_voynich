@@ -50,6 +50,7 @@ from __future__ import annotations
 import sys
 import math
 import random
+import itertools
 import statistics
 from pathlib import Path
 from collections import Counter
@@ -81,8 +82,90 @@ NAMES = (
     "colour by paragraph: e",
 )
 
+SH_READINGS = ("glyph", "bench")
+BENCH_ORDERS = ("fixed", "open")
+MOST_READINGS = 81
+
 Word = tuple[str, ...]
 Text = list[list[list[Word]]]
+
+
+class Reading(tuple):
+    """
+    A word with more than one reading in the alphabet: the tuple is the canonical (first) reading, which every
+    consumer that knows nothing of alternatives sees; `alts` holds all of them, the canonical first. Equality
+    and hash go by all the readings, so a sh word read s e e and the written word s e e stay two words in a
+    Counter or a set.
+    """
+
+    alts: tuple[Word, ...]
+
+    def __new__(cls, alts: tuple[Word, ...]) -> Reading:
+        self = super().__new__(cls, alts[0])
+        self.alts = tuple(alts)
+        return self
+
+    def __getnewargs__(self) -> tuple:
+        return (self.alts,)
+
+    def __eq__(self, other: object) -> bool:
+        return isinstance(other, Reading) and self.alts == other.alts
+
+    def __ne__(self, other: object) -> bool:
+        return not self == other
+
+    def __hash__(self) -> int:
+        return hash(("reading", self.alts))
+
+
+def alternatives(word: Word) -> tuple[Word, ...]:
+    """Every reading of a word: its alts when it is a Reading, else the word itself."""
+    return getattr(word, "alts", (word,))
+
+
+def as_word(alts: tuple[Word, ...]) -> Word:
+    """One reading as a plain tuple, more as a Reading; the alternatives deduplicated, their order kept."""
+    alts = tuple(dict.fromkeys(alts))
+    return tuple(alts[0]) if len(alts) == 1 else Reading(alts)
+
+
+def glyph_readings(glyph: str, sh: str = "bench", bench_order: str = "open") -> tuple[Word, ...]:
+    """
+    The readings of one glyph in the alphabet of the fingerprints. A bench with a glyph X written into it is
+    e + X + e (canon_alphabet.bench_with): the bench gallows with X its own letter (cth -> t), sh with X one of
+    s, r, d (sh "bench"; "glyph" keeps sh one glyph, as before 19 Oct 2026). bench_order "open": the orders
+    tee, ete, eet are alternatives; "fixed": canon_alphabet.DEFAULT_ORDER only (the reading before 19 Oct 2026).
+    """
+    if sh not in SH_READINGS or bench_order not in BENCH_ORDERS:
+        raise ValueError(f"unknown reading: sh {sh}, bench order {bench_order}")
+    orders = canon.ORDERS if bench_order == "open" else (canon.DEFAULT_ORDER,)
+    if glyph in canon.BENCH_GALLOWS:
+        return canon.bench_with(glyph[1], orders)
+    if glyph == "sh" and sh == "bench":
+        return tuple(r for letter in canon.SH_LETTERS for r in canon.bench_with(letter, orders))
+    return (to_alphabet((glyph,)),)
+
+
+def readings(glyphs: Word, sh: str = "bench", bench_order: str = "open") -> tuple[Word, ...]:
+    """
+    Every reading of a word (glyphs as lines.GLYPHS cuts it), the canonical first (the first reading of every
+    glyph). A word with several benches has the product of their readings; it is cut at MOST_READINGS in the
+    order of the product (the later readings of the first bench go before the readings of the later ones), which
+    touches only words with two sh and a bench gallows or with three sh (two sh: 81 readings, kept whole).
+    """
+    per_glyph = [glyph_readings(g, sh, bench_order) for g in glyphs]
+    product = itertools.islice(itertools.product(*per_glyph), MOST_READINGS)
+    return tuple(dict.fromkeys(tuple(g for part in combo for g in part) for combo in product))
+
+
+def read_word(glyphs: Word, sh: str = "bench", bench_order: str = "open") -> Word:
+    """A word in the alphabet with its alternatives (a Reading when there are several)."""
+    return as_word(readings(glyphs, sh, bench_order))
+
+
+def piece_readings(piece: str, sh: str = "bench", bench_order: str = "open") -> tuple[Word, ...]:
+    """Every reading of a piece the wheel writes (EVA as on the wheel), the canonical first."""
+    return readings(tuple(canon.GLYPHS.findall(piece)), sh, bench_order)
 
 
 def to_alphabet(glyphs: Word) -> Word:

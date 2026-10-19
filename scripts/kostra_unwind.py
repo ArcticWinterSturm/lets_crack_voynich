@@ -270,7 +270,7 @@ def part_of(todo: list, part: str) -> list:
 
 def pages_of(sk: kostra.Skeleton, n_pages: int) -> list[kostra.Page]:
     """About n_pages pages of the form taken by stride (every section of it), all pages when n_pages is 0."""
-    pages = kostra.manuscript(sk.form, sk.q, sk.pf, sk.rs)
+    pages = kostra.manuscript(sk.form, sk.q, sk.pf, sk.rs, sk.sh, sk.bench_order)
     return pages[:: max(1, len(pages) // n_pages)] if n_pages else pages
 
 

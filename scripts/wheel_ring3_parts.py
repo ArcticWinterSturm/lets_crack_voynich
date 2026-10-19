@@ -41,9 +41,13 @@ Seam      pairs of neighbouring words in a line, (ending of the first, start of 
           excess = MI share minus token share; its z against null 1. The one number: that z.
 Merges    the free variants merged on both sides (wheel_part_gate.VARIANTS, corpus layer merged), canon of the
           alphabet from the level canon on; the a family one unit; q stays a start.
+Reading   --sh, --bench-order as wheel_part_gate (default sh bench, order open: sh is a bench with s, r or d,
+          not merged into ch, and every bench eXe / eeX / Xee as alternatives; TODO.md, RemoteFox 11, 16 and
+          19 Oct 2026). I138 (until 19 Oct 2026) read sh merged into ch and one order: --sh ch --bench-order fixed.
 
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/wheel_ring3_parts.py > wheel_ring3_parts_run.txt
+PYTHONPATH=../scripts uv run --project .. python ../scripts/wheel_ring3_parts.py --sh ch --bench-order fixed > wheel_ring3_parts_old_reading_run.txt
 """
 
 from __future__ import annotations
@@ -51,6 +55,8 @@ from __future__ import annotations
 import sys
 import math
 import random
+import argparse
+import itertools
 import statistics
 from pathlib import Path
 from collections import Counter
@@ -59,7 +65,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
 import metrics  # noqa: E402
 import word_parts  # noqa: E402
+import fingerprints as fp  # noqa: E402
 import wheel_part_gate as gate  # noqa: E402
+from variants import FREE_VARIANTS  # noqa: E402
 
 RING = 3
 OTHERS = (1, 2, 4)
@@ -86,8 +94,16 @@ Word = tuple[str, ...]
 Parts = tuple[Word, Word, Word]
 Line = list[Parts]
 
+READING = gate.OLD_READING
+
 
 def main() -> None:
+    global READING
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--sh", choices=gate.SH_READINGS, default="bench")
+    p.add_argument("--bench-order", choices=fp.BENCH_ORDERS, default="open")
+    args = p.parse_args()
+    READING = (args.sh, args.bench_order)
     rings = gate.wheel_texts()
     texts = rings[RING]
     nulls1 = [gate.shuffled_rings({RING: texts}, random.Random(f"n1:{k}"))[RING] for k in range(NULLS)]
@@ -95,7 +111,7 @@ def main() -> None:
     inv = {lv: ring_inventory(texts, lv) for lv in LEVELS}
     inv1 = {lv: [ring_inventory(t, lv) for t in nulls1] for lv in LEVELS}
     inv2 = {lv: [ring_inventory(t, lv) for t in nulls2] for lv in LEVELS}
-    print(f"ring {RING}: {len(texts)} items; nulls {NULLS} + {NULLS}; I90 marks at items {sorted(MARKS)}")
+    print(f"ring {RING}: {len(texts)} items; nulls {NULLS} + {NULLS}; I90 marks at items {sorted(MARKS)}; reading: sh {READING[0]}, bench order {READING[1]}")
     print("  items: " + "  ".join(f"{i}:{t}{'*' if i in MARKS else ''}" for i, t in enumerate(texts)))
 
     texts_of = {name: form_lines(MAIN, *fh) for name, fh in FORMS.items()}
@@ -118,7 +134,7 @@ def main() -> None:
         for half, chosen in (("all", None), ("even", frozenset(pages[0::2])), ("odd", frozenset(pages[1::2]))):
             words = counted(form_lines(stack, language, hands, chosen))
             for lv in LEVELS:
-                here = gate.leveled(words, lv)
+                here = gate.leveled(words, lv, READING)
                 cover = gate.word_coverage(here, inv[lv])
                 c1 = [gate.word_coverage(here, i) for i in inv1[lv]]
                 c2 = [gate.word_coverage(here, i) for i in inv2[lv]]
@@ -134,7 +150,7 @@ def main() -> None:
         n2 = [length_matched(own, [t for r in rings if r != ring for t in rings[r]], random.Random(f"r{ring}n2:{k}")) for k in range(NULLS)]
         for name, words in words_of.items():
             for lv in LEVELS:
-                here = gate.leveled(words, lv)
+                here = gate.leveled(words, lv, READING)
                 cover = gate.word_coverage(here, ring_inventory(own, lv))
                 c1 = [gate.word_coverage(here, ring_inventory(t, lv)) for t in n1]
                 c2 = [gate.word_coverage(here, ring_inventory(t, lv)) for t in n2]
@@ -157,8 +173,11 @@ def form_pages(language: str, hands: str) -> list[str]:
 
 
 def form_lines(stack: str, language: str, hands: str, pages: frozenset[str] | None = None) -> list[Line]:
-    """The lines of the form under the stack, every word as (start, core, ending) in merged glyphs."""
-    return [[word_parts.split(w) for w in line] for paragraph in corpus.paragraphs(STACKS[stack], language=language, hands=hands, pages=pages) for line in paragraph]
+    """The lines of the form under the stack, every word as (start, core, ending) in merged glyphs (sh into ch only under sh ch)."""
+    if READING[0] == "ch":
+        return [[word_parts.split(w) for w in line] for paragraph in corpus.paragraphs(STACKS[stack], language=language, hands=hands, pages=pages) for line in paragraph]
+    layers = STACKS[stack][:-1]
+    return [[word_parts.split(tuple(FREE_VARIANTS.get(g, g) for g in w)) for w in line] for paragraph in corpus.paragraphs(layers, language=language, hands=hands, pages=pages) for line in paragraph]
 
 
 def counted(lines: list[Line]) -> Counter[Parts]:
@@ -166,32 +185,43 @@ def counted(lines: list[Line]) -> Counter[Parts]:
 
 
 def ring_inventory(texts: list[str], level: str, without: frozenset[int] = frozenset()) -> frozenset[Word]:
-    """Item texts of one ring at the level, for pair also two neighbours joined; items in `without` left out."""
-    items = [gate.at_level(gate.item_glyphs(t), level) for t in texts]
-    found = {g for i, g in enumerate(items) if i not in without}
+    """Item texts of one ring at the level (every reading), for pair also two neighbours joined; items in `without` left out."""
+    items = item_readings(texts, level)
+    found = {r for i, alts in enumerate(items) if i not in without for r in alts}
     if level == "pair":
         for i, here in enumerate(items):
             j = (i + 1) % len(items)
             if i not in without and j not in without:
-                found.add(here + items[j])
-                found.add(items[j] + here)
+                for a, b in itertools.product(here, items[j]):
+                    found.add(a + b)
+                    found.add(b + a)
     return frozenset(found)
 
 
+def item_readings(texts: list[str], level: str) -> list[tuple[Word, ...]]:
+    return [fp.alternatives(gate.at_level(gate.item_glyphs(t, READING), level, READING)) for t in texts]
+
+
 def writers(texts: list[str], level: str) -> dict[Word, list[str]]:
-    """Which items (index:text) or neighbouring pairs (i+j:text text) of the ring write each part."""
-    items = [gate.at_level(gate.item_glyphs(t), level) for t in texts]
+    """Which items (index:text) or neighbouring pairs (i+j:text text) of the ring write each part (every reading)."""
+    items = item_readings(texts, level)
     out: dict[Word, list[str]] = {}
-    for i, g in enumerate(items):
-        out.setdefault(g, []).append(f"{i}:{texts[i]}")
+    for i, alts in enumerate(items):
+        for g in alts:
+            out.setdefault(g, []).append(f"{i}:{texts[i]}")
     if level == "pair":
-        for i, g in enumerate(items):
+        for i in range(len(items)):
             j = (i + 1) % len(items)
             for a, b in ((i, j), (j, i)):
-                joined = items[a] + items[b]
-                if joined not in out:
-                    out.setdefault(joined, []).append(f"{a}+{b}:{texts[a]} {texts[b]}")
+                for x, y in itertools.product(items[a], items[b]):
+                    if x + y not in out:
+                        out.setdefault(x + y, []).append(f"{a}+{b}:{texts[a]} {texts[b]}")
     return out
+
+
+def writers_of(part: Word, who: dict[Word, list[str]]) -> list[str]:
+    """The writers of some reading of the part."""
+    return list(dict.fromkeys(w for r in fp.alternatives(part) for w in who.get(r, [])))
 
 
 def length_matched(texts: list[str], pool: list[str], rng: random.Random) -> list[str]:
@@ -230,7 +260,7 @@ def lost(words: Counter[Parts], inv: frozenset[Word]) -> Counter[Word]:
     """Tokens lost when one part is taken out of the inventory, for every part (words already leveled)."""
     out: Counter[Word] = Counter()
     for p, n in words.items():
-        if all(not part or part in inv for part in p):
+        if all(not part or gate.held(part, inv) for part in p):
             for part in {part for part in p if part}:
                 out[part] += n
     return out
@@ -239,12 +269,9 @@ def lost(words: Counter[Parts], inv: frozenset[Word]) -> Counter[Word]:
 def decomposition(words_of: dict[str, Counter[Parts]], texts: list[str], level: str, inv: frozenset[Word], inv1: list[frozenset[Word]], inv2: list[frozenset[Word]]) -> None:
     who = writers(texts, level)
     contrib: dict[str, Counter[Word]] = {}
-    held1: Counter[Word] = Counter()
-    for ni in inv1:
-        held1.update(ni)
     bins: dict[str, list[Counter[Word]]] = {}
     for name, words in words_of.items():
-        here = gate.leveled(words, level)
+        here = gate.leveled(words, level, READING)
         total = sum(here.values())
         cover = gate.word_coverage(here, inv)
         c1 = [gate.word_coverage(here, i) for i in inv1]
@@ -261,16 +288,19 @@ def decomposition(words_of: dict[str, Counter[Parts]], texts: list[str], level: 
                 if p[b]:
                     bins[name][b][p[b]] += n
         excess = cover - statistics.fmean(c1)
-        print(f"  form {name}: cover {cover:.3f}, null 1 {stats(c1)} z {z(cover, c1):.1f}, null 2 {stats(c2)} z {z(cover, c2):.1f}; excess {excess:+.3f}, sum of part contributions {sum(contrib[name].values()):+.3f}")
+        print(
+            f"  form {name}: cover {cover:.3f}, null 1 {stats(c1)} z {z(cover, c1):.1f}, null 2 {stats(c2)} z {z(cover, c2):.1f}; excess {excess:+.3f}, sum of part contributions {sum(contrib[name].values()):+.3f}"
+        )
 
     names = list(words_of)
     print(f"  parts by contribution to the excess over null 1 (share of tokens), |contribution| >= {SHOWN} in a form; P1 = share of null-1 rings holding the part")
     print(f"  {'part':9s} {'bins: tokens ' + ' / '.join(names):34s} {'P1':>5s} " + " ".join(f"{'contr ' + n:>9s}" for n in names) + "  written by items of ring 3")
     order = sorted(set().union(*contrib.values()), key=lambda p: -max(abs(contrib[n][p]) for n in names))
     shown = [p for p in order if max(abs(contrib[n][p]) for n in names) >= SHOWN][:TOP_PARTS]
+    held1 = {p: sum(gate.held(p, ni) for ni in inv1) for p in shown}
     for p in shown:
         where = ", ".join(f"{bn[0]} " + "/".join(str(bins[n][b][p]) for n in names) for b, bn in enumerate(gate.BINS) if any(bins[n][b][p] for n in names))
-        print(f"  {''.join(p):9s} {where:34s} {held1[p] / len(inv1):5.2f} " + " ".join(f"{contrib[n][p]:+9.3f}" for n in names) + "  " + (", ".join(who.get(p, [])) or "-, not on ring 3"))
+        print(f"  {''.join(p):9s} {where:34s} {held1[p] / len(inv1):5.2f} " + " ".join(f"{contrib[n][p]:+9.3f}" for n in names) + "  " + (", ".join(writers_of(p, who)) or "-, not on ring 3"))
     for n in names:
         positive = sorted((v for v in contrib[n].values() if v > 0), reverse=True)
         whole = sum(positive)
@@ -289,7 +319,7 @@ def decomposition(words_of: dict[str, Counter[Parts]], texts: list[str], level: 
         cells, drop = [], 0.0
         knocked = ring_inventory(texts, level, frozenset({i}))
         for n in names:
-            here = gate.leveled(words_of[n], level)
+            here = gate.leveled(words_of[n], level, READING)
             base = gate.word_coverage(here, inv)
             cover = gate.word_coverage(here, knocked)
             c1 = [gate.word_coverage(here, ni) for ni in inv1]
@@ -303,7 +333,7 @@ def decomposition(words_of: dict[str, Counter[Parts]], texts: list[str], level: 
 def seam(name: str, lines: list[Line], inv: frozenset[Word], inv1: list[frozenset[Word]]) -> None:
     cells: Counter[tuple[Word, Word]] = Counter()
     for line in lines:
-        leveled = [tuple(gate.at_level(part, "canon") for part in p) for p in line]
+        leveled = [tuple(gate.at_level(part, "canon", READING) for part in p) for p in line]
         for a, b in zip(leveled, leveled[1:]):
             cells[(a[2], b[0])] += 1
     total = sum(cells.values())
@@ -315,23 +345,25 @@ def seam(name: str, lines: list[Line], inv: frozenset[Word], inv1: list[frozense
     mi = sum(pmi.values())
 
     def shares(held: frozenset[Word]) -> tuple[float, float]:
-        covered = [c for c in cells if all(not part or part in held for part in c)]
+        covered = [c for c in cells if all(not part or gate.held(part, held) for part in c)]
         return sum(pmi[c] for c in covered) / mi, sum(cells[c] for c in covered) / total
 
     mi_share, tok_share = shares(inv)
     null = [shares(ni) for ni in inv1]
     excess = [m - t for m, t in null]
     print(f"  form {name}: {total} pairs, MI(ending; next start) {mi:.3f} bits; ring 3 covers cells with {tok_share:.3f} of the pairs and {mi_share:.3f} of the MI")
-    print(f"    null 1: pairs {stats([t for _, t in null])}, MI {stats([m for m, _ in null])}; seam excess (MI share - pair share) {mi_share - tok_share:+.3f}, null {stats(excess)}, z {z(mi_share - tok_share, excess):.1f}")
+    print(
+        f"    null 1: pairs {stats([t for _, t in null])}, MI {stats([m for m, _ in null])}; seam excess (MI share - pair share) {mi_share - tok_share:+.3f}, null {stats(excess)}, z {z(mi_share - tok_share, excess):.1f}"
+    )
     held1: Counter[tuple[Word, Word]] = Counter()
     for ni in inv1:
         for c in cells:
-            if all(not part or part in ni for part in c):
+            if all(not part or gate.held(part, ni) for part in c):
                 held1[c] += 1
     print(f"    {'ending':>7s} -> {'start':5s} {'pairs':>6s} {'lift':>5s} {'MI bit':>7s} {'ring3':>5s} {'P1':>5s}")
     for c in sorted(cells, key=lambda c: -abs(pmi[c]))[:TOP_CELLS]:
         lift = cells[c] * total / (ends[c[0]] * starts[c[1]])
-        cover = "yes" if all(not part or part in inv for part in c) else "no"
+        cover = "yes" if all(not part or gate.held(part, inv) for part in c) else "no"
         print(f"    {''.join(c[0]) or '-':>7s} -> {''.join(c[1]) or '-':5s} {cells[c]:6d} {lift:5.2f} {pmi[c]:+7.4f} {cover:>5s} {held1[c] / len(inv1):5.2f}")
 
 

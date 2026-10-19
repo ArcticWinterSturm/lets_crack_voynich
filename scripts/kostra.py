@@ -45,6 +45,16 @@ Parameters (every one a field of Skeleton, so a field of a queue line, never a c
           names p or f apart, the fingerprints count both as tall), so job generators send asis and merge
   q       the wheel writes no q: strip (a word-initial q of the manuscript taken off) or keep
   form    B (hands 2 and 3) or A (hand 1), each against its own reference
+  sh, bench_order  the reading of the benches (TODO.md, RemoteFox 11, 16 and 19 Oct 2026): a bench with a glyph X
+          written into it is e + X + e, bare ch is e e. sh bench: sh is such a bench with X one of s, r, d; sh
+          glyph: sh one glyph (the reading before 19 Oct 2026). bench_order open: the orders eXe, eeX, Xee are
+          alternatives (for cth, ckh, cph, cfh and sh alike); fixed: Xee only (canon_alphabet.DEFAULT_ORDER, as
+          before). The default is bench + open; glyph + fixed repeats the older runs (their names carry no suffix).
+          The alternatives are solved in the parser: a word of the manuscript and a piece of the wheel carry every
+          reading (fingerprints.readings, capped at fingerprints.MOST_READINGS per word, which only cuts words
+          with three benches of which two sh), and a word parses when one of its readings splits into pieces
+          (variants). Measures that need one text (shapes, fingerprints) see the canonical reading (X at the
+          front, sh as s e e), the same on the manuscript and on the device's cipher (Device.tables)
 Geometry  wheel_programs.Wheel (f57v_prstence.tsv). A setting is the index j of a glyph place of the input ring
           (ring 2: 68 places, ring 4: 59); the turning rings stand turned by the angle from place 0 to place j.
           The input item sits at its own middle angle; the output item is the item of the output ring at that
@@ -110,6 +120,7 @@ ALIGNS = ("histogram", "coverage")
 EM_ITERS = 30
 EM_PRIOR = 0.01
 PLAIN_LANG = "ofr"
+OLD_READING = ("glyph", "fixed")
 
 Word = tuple[str, ...]
 Line = list[Word]
@@ -135,6 +146,8 @@ class Skeleton:
     form: str = "B"
     reach: str = "at"
     read: str = "angle"
+    sh: str = "bench"
+    bench_order: str = "open"
 
     def __post_init__(self) -> None:
         if self.ring not in RINGS or self.cut not in CUTS or self.out not in FAMILIES.get(self.family, ()):
@@ -146,6 +159,8 @@ class Skeleton:
         if self.group not in GROUPS or self.pf not in PF or self.rs not in RS or self.q not in ("strip", "keep") or self.form not in FORMS:
             raise ValueError(f"unknown value in {self}")
         if self.reach not in REACHES or self.read not in READS:
+            raise ValueError(f"unknown value in {self}")
+        if self.sh not in fp.SH_READINGS or self.bench_order not in fp.BENCH_ORDERS:
             raise ValueError(f"unknown value in {self}")
 
     @property
@@ -160,7 +175,12 @@ class Skeleton:
 
     @property
     def name(self) -> str:
-        return f"{self.device_name}_{self.turn}{self.step}_{self.seam_name}_e{int(self.empty)}_g{self.group}_pf{self.pf}_rs{self.rs}_q{self.q}_{self.form}"
+        return f"{self.device_name}_{self.turn}{self.step}_{self.seam_name}_e{int(self.empty)}_g{self.group}_pf{self.pf}_rs{self.rs}_q{self.q}_{self.form}{self.reading_name}"
+
+    @property
+    def reading_name(self) -> str:
+        """Empty for the reading before 19 Oct 2026 (sh glyph, fixed order), so that old names keep their meaning."""
+        return "" if (self.sh, self.bench_order) == OLD_READING else f"_sh{self.sh}_{self.bench_order}"
 
     def args(self) -> list[str]:
         """The skeleton as arguments of a queue line (add_arguments / from_args read them back)."""
@@ -197,6 +217,10 @@ class Skeleton:
             self.reach,
             "--read",
             self.read,
+            "--sh",
+            self.sh,
+            "--bench-order",
+            self.bench_order,
         ]
         return out + (["--empty"] if self.empty else [])
 
@@ -220,6 +244,8 @@ def add_arguments(p: argparse.ArgumentParser) -> None:
     p.add_argument("--form", choices=tuple(FORMS), default="B")
     p.add_argument("--reach", choices=REACHES, default="at")
     p.add_argument("--read", choices=READS, default="angle")
+    p.add_argument("--sh", choices=fp.SH_READINGS, default="bench", help="sh as a bench with s, r or d (default) or as one glyph (before 19 Oct 2026)")
+    p.add_argument("--bench-order", choices=fp.BENCH_ORDERS, default="open", help="eXe, eeX, Xee as alternatives (default) or Xee only (before 19 Oct 2026)")
 
 
 def from_args(args: argparse.Namespace, step: int = 0) -> Skeleton:
@@ -242,6 +268,8 @@ def from_args(args: argparse.Namespace, step: int = 0) -> Skeleton:
         args.form,
         args.reach,
         args.read,
+        args.sh,
+        args.bench_order,
     )
 
 
@@ -283,7 +311,10 @@ def wheel() -> wp.Wheel:
 
 
 class Device:
-    """The pieces a device writes: for every setting and every item of the input ring, a word or None."""
+    """
+    The pieces a device writes: for every setting and every item of the input ring, a word or None (tables: the
+    canonical reading, what encipher writes) and every reading of it (readings: what the parser matches).
+    """
 
     def __init__(self, sk: Skeleton, base: wp.Wheel | None = None):
         self.sk = sk
@@ -293,12 +324,13 @@ class Device:
         self.n_settings = len(self.places)
         self.n_items = len(self.wheel.rings[sk.ring])
         self.turning = CUTS[sk.cut]
-        self.tables = [self.table(s) for s in range(self.n_settings)]
-        self.stateful = any(t != self.tables[0] for t in self.tables)
+        self.readings = [self.table(s) for s in range(self.n_settings)]
+        self.tables = [[r[0] if r else None for r in t] for t in self.readings]
+        self.stateful = any(t != self.readings[0] for t in self.readings)
         self.always = [i for i in range(self.n_items) if all(t[i] is not None for t in self.tables)]
         self.writing = [i for i in range(self.n_items) if any(t[i] is not None for t in self.tables)]
-        self.longest = max((len(p) for t in self.tables for p in t if p), default=1)
-        self.by_piece = [index_pieces(t) for t in self.tables]
+        self.longest = max((len(p) for t in self.readings for r in t if r for p in r), default=1)
+        self.by_piece = [index_readings(t) for t in self.readings]
         self.silent = [tuple(i for i, p in enumerate(t) if p is None) for t in self.tables]
 
     def rotation(self, ring: int, setting: int) -> float:
@@ -306,10 +338,11 @@ class Device:
             return 0.0
         return (self.places[setting] - self.places[0]) % 360
 
-    def table(self, setting: int) -> list[Word | None]:
+    def table(self, setting: int) -> list[tuple[Word, ...] | None]:
         return [self.piece(item, setting) for item in range(len(self.wheel.rings[self.sk.ring]))]
 
-    def piece(self, item: int, setting: int) -> Word | None:
+    def piece(self, item: int, setting: int) -> tuple[Word, ...] | None:
+        """Every reading of the piece the item writes at the setting, the canonical first; None: it writes nothing."""
         sk, w = self.sk, self.wheel
         angle = (w.mid[sk.ring][item] + self.rotation(sk.ring, setting)) % 360
         if sk.read == "over4" and sk.ring == 2 and sk.out == 3:
@@ -321,7 +354,9 @@ class Device:
         if j is None:
             return None
         text = emitted(w, sk.out, j, sk.emit, lambda r: self.rotation(r, setting))
-        return folded(fp.piece_glyphs(text), self.fold) if text else None
+        if not text:
+            return None
+        return tuple(dict.fromkeys(folded(r, self.fold) for r in fp.piece_readings(text, sk.sh, sk.bench_order)))
 
     def locate(self, ring: int, angle: float) -> int | None:
         """The item of the ring at the angle (in the ring's own frame); in a gap as reach says: nothing, the nearest
@@ -374,13 +409,18 @@ def projection(w: wp.Wheel, ring: int, j: int, target: int, rotation) -> str | N
 
 def index_pieces(table: list[Word | None]) -> dict:
     """Piece -> items, and the same with the first or the last glyph left open: (piece, None, 0) / (piece, None, -1)."""
+    return index_readings([None if piece is None else (piece,) for piece in table])
+
+
+def index_readings(table: list[tuple[Word, ...] | None]) -> dict:
+    """index_pieces over every reading of every item's piece (an item stands once under a key)."""
     out: dict = {}
-    for item, piece in enumerate(table):
-        if piece is None:
-            continue
-        out.setdefault(piece, []).append(item)
-        out.setdefault(("first", piece[1:]), []).append(item)
-        out.setdefault(("last", piece[:-1]), []).append(item)
+    for item, pieces in enumerate(table):
+        for piece in pieces or ():
+            for key in (piece, ("first", piece[1:]), ("last", piece[:-1])):
+                found = out.setdefault(key, [])
+                if not found or found[-1] != item:
+                    found.append(item)
     return {k: tuple(v) for k, v in out.items()}
 
 
@@ -466,13 +506,16 @@ class Page:
         return [line for paragraph in self.paragraphs for line in paragraph]
 
 
-@lru_cache(maxsize=4)
-def raw_pages(form: str) -> tuple[Page, ...]:
-    """The pages of a form, paragraphs of lines of words in the alphabet of the fingerprints, nothing folded."""
+@lru_cache(maxsize=8)
+def raw_pages(form: str, sh: str = "bench", bench_order: str = "open") -> tuple[Page, ...]:
+    """
+    The pages of a form, paragraphs of lines of words in the alphabet of the fingerprints, nothing folded; a word
+    with several readings (sh, bench_order: see the module) is a fingerprints.Reading.
+    """
     layers = metrics.LAYERS[STACK]
     pages: dict[str, Page] = {}
     for paragraph in corpus.paragraph_tokens(language=form, hands=FORMS[form]):
-        lines = [[fp.to_alphabet(w) for token in line for w in corpus.words_of(token, layers)] for line in paragraph]
+        lines = [[fp.read_word(w, sh, bench_order) for token in line for w in corpus.words_of(token, layers)] for line in paragraph]
         lines = [line for line in lines if line]
         if not lines:
             continue
@@ -481,11 +524,11 @@ def raw_pages(form: str) -> tuple[Page, ...]:
     return tuple(pages.values())
 
 
-def manuscript(form: str, q: str, pf: str, rs: str) -> list[Page]:
-    """The pages of the form with q and the folds applied."""
+def manuscript(form: str, q: str, pf: str, rs: str, sh: str = "bench", bench_order: str = "open") -> list[Page]:
+    """The pages of the form with q and the folds applied, read as sh and bench_order say (see the module)."""
     fold = fold_of(pf, rs)
     out = []
-    for page in raw_pages(form):
+    for page in raw_pages(form, sh, bench_order):
         paragraphs = []
         for paragraph in page.paragraphs:
             lines = [[w for w in (manuscript_word(word, q, fold) for word in line) if w] for line in paragraph]
@@ -498,9 +541,10 @@ def manuscript(form: str, q: str, pf: str, rs: str) -> list[Page]:
 
 
 def manuscript_word(word: Word, q: str, fold: dict[str, str]) -> Word:
-    if q == "strip" and word[:1] == ("q",):
-        word = word[1:]
-    return folded(word, fold)
+    """q and the fold on every reading of the word; empty when nothing is left."""
+    alts = [a[1:] if q == "strip" and a[:1] == ("q",) else a for a in fp.alternatives(word)]
+    alts = [folded(a, fold) for a in alts if a]
+    return fp.as_word(tuple(alts)) if alts else ()
 
 
 def shape(pages: list[Page]) -> list[list[list[int]]]:
@@ -599,15 +643,31 @@ class Variant:
 
 
 def variants(line: Line, k: int, sk: Skeleton, tables: SeamTables) -> tuple[Variant, ...]:
-    """The words the device may have written at place k of a line, the seam undone (empty: the word cannot be)."""
-    word = line[k]
-    if sk.seam == "fwd" and k > 0 and (start := tables.fwd.get(line[k - 1][-1])) is not None:
+    """
+    The words the device may have written at place k of a line, the seam undone (empty: the word cannot be): every
+    reading of the word (fingerprints.alternatives) under every last glyph of a reading of the word before and
+    every first glyph of a reading of the word after. The neighbours' readings are not tied to the reading their
+    own parse takes (an upper bound; it matters only for a seam rule at a bench on a word's edge).
+    """
+    before = {a[-1] for a in fp.alternatives(line[k - 1])} if k > 0 else {None}
+    after = {a[0] for a in fp.alternatives(line[k + 1])} if k + 1 < len(line) else {None}
+    out: dict[Variant, None] = {}
+    for word in fp.alternatives(line[k]):
+        for last in before:
+            for first in after:
+                out.update(dict.fromkeys(unseamed(tuple(word), last, first, sk, tables)))
+    return tuple(out)
+
+
+def unseamed(word: Word, last: str | None, first: str | None, sk: Skeleton, tables: SeamTables) -> tuple[Variant, ...]:
+    """The variants of one reading of a word between the last glyph of the word before and the first of the word after (None: no word)."""
+    if sk.seam == "fwd" and last is not None and (start := tables.fwd.get(last)) is not None:
         if word[0] != start:
             return (Variant(word),) if sk.seam_prob < 1 else ()
         if sk.seam_mode == "overwrite":
             return (Variant(word, open_first=True),)
         return (Variant(word[1:]), Variant(word)) if sk.seam_prob < 1 else (Variant(word[1:]),)
-    if sk.seam == "rev" and k + 1 < len(line) and (mark := tables.rev.get(line[k + 1][0])) is not None:
+    if sk.seam == "rev" and first is not None and (mark := tables.rev.get(first)) is not None:
         if word[-1] != mark:
             return (Variant(word),) if sk.seam_prob < 1 else ()
         if sk.seam_mode == "overwrite":
