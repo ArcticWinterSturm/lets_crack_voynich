@@ -17,7 +17,7 @@ Každý program kola (písmeno na kruhu 1 až 4, nejvýš dva kroky po kole, opi
 Latina zašifrovaná zasazeným programem `k3 prev whole + next next proj_above` (každé písmeno klíče vlastní kus ve všech 17 polohách, polohy se liší) a přečtená týmž převodem jako rukopis. Zasazený program síta (`k2 below proj_below`) zpátky přečíst nejde (v poloze píše 11 až 18 z 19 písmen na 9 až 13 kusech), proto kontrola bere jiný.
 
 - **Stupeň 1:** zasazený program **první ze 34** žíhaných programů střípku (747 programů), skóre 0,534 proti 0,064 u druhého. Klíč nevrací: 2 z 19 písmen (při 1 000 000 tazích 3 z 19). Stupeň 1 tedy program pozná, klíč ne. Kontrola jde v každém z 9 jazyků s během.
-- **Stupeň 2:** skóre bity na kus dnes hodnotí na zasazené šifře špatný klíč líp než pravý (nalezený 3,091 bitu, pravý 3,185), takže žíhání pravý klíč najít nemůže. Opravuje se skóre, aby pravý klíč byl optimem; podezření je volnost klíče (znak smí dát dvě písmena, znaky se smějí zahazovat).
+- **Stupeň 2:** na zasazené šifře pravý klíč má 3,182 bitu na kus a je lokální optimum, žíhání ale skončí níž (3,091 při 1 000 000 tazích), protože start dává písmenům víc položek, než dovoluje strop, a kusy, které žádná položka nepíše, jsou volná záměna navíc; se stropem drženým přes značky položek a s takovými kusy zahozenými vrátí hladový výstup ze startu žíhání 19 z 19 písmen, všech 6 posunů stránek a otevřený text. Tahle oprava se přenáší do žíhání, aby pravý klíč byl jeho optimem.
 
 ## Co vyšlo
 
@@ -29,14 +29,14 @@ Zatím nic.
 
 ## Meze
 
-- Stupeň 1 klíč nevrací, jen řadí; stupeň 2 nemá skóre, pod kterým je pravý klíč optimem.
+- Stupeň 1 klíč nevrací, jen řadí; žíhání stupně 2 dnes pravý klíč přeskočí (oprava se dělá).
 - Otočení jen na stránku a řádek; programy prvního seznamu (111 859), ne druhého (631 256); jedna nula na program.
 
 ## Soubory a kódy
 
 - Scripty: `scripts/lamac_hruba.py`, `scripts/lamac_hruba_rank.py`, převod `scripts/canon_alphabet.py` (`unit_readings`) a `scripts/fingerprints.py` (`readings`, abeceda `units`), `scripts/wheel_programs.py`, žíhání v C `scripts/lamac_native.py`.
-- Výpisy kontroly: `data/lamac_hruba_plant_canon_m2e4_try_run.txt`, `data/lamac_hruba_plant_canon_m1e6_try_run.txt`, `data/lamac_hruba_plant_strong_try_run.txt`; zasazený program síta `data/lamac_hruba_plant_m2e4_try_run.txt`, `data/lamac_hruba_plant_m1e6_try_run.txt`.
+- Výpisy kontroly: `data/hruba_plant_truth_run.txt` (`scripts/hruba_plant_truth.py`, proč žíhání bije pravý klíč), `data/lamac_hruba_plant_canon_m2e4_try_run.txt`, `data/lamac_hruba_plant_canon_m1e6_try_run.txt`, `data/lamac_hruba_plant_strong_try_run.txt`; zasazený program síta `data/lamac_hruba_plant_m2e4_try_run.txt`, `data/lamac_hruba_plant_m1e6_try_run.txt`.
 - FAKTA: I120 (stažené) v [tabulkách měření](../FAKTA.md).
 - Zápisy: [starý běh](../EXPERIMENTY.md#hruba-sila-pres-postupy-na-kole-cte-nektery-postup-rukopis-lip-nez-zadne-kolo), [audit kontrol](../studie/e_audit_testu_lamacu.md), [studie žíhání v C](../studie/d_bytecode_stroj_kola.md).
 
-Stav: **stupeň 1 běží** (20. 10.); stupeň 2 se připravuje (oprava skóre).
+Stav: **stupeň 1 běží** (20. 10.); stupeň 2 se připravuje (oprava žíhání: strop přes značky položek, kusy mimo položky zahodit).
