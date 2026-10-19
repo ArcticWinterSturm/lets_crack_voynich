@@ -21,6 +21,7 @@ class FakeApi:
     def __init__(self, blobs: dict[str, bytes] | None = None):
         self.blobs = blobs or {}
         self.calls = []
+        self.order_reads = 0
 
     def kv_get(self, key):
         return None
@@ -41,6 +42,15 @@ class FakeApi:
     def checkpoint_jobs(self):
         self.calls.append("checkpoint_jobs")
         return list(self.blobs)
+
+    def kv_values(self, prefix):
+        self.order_reads += 1
+        assert prefix == "voynich/command"
+        return {
+            "voynich/command/t14": {"command": "nice", "value": 15, "time": "2026-10-15T21:10:00"},
+            "voynich/command_ack/vps": {"command": "pause", "time": "2026-10-15T21:03:41", "text": "ok"},
+            "voynich/command_ack/t14": {"command": "deploy", "version": "20261015T185258Z-380215da", "time": "2026-10-15T20:53:00", "text": "ok"},
+        }
 
     def kv_get_bytes(self, key):
         self.calls.append(("get", key))
@@ -507,3 +517,69 @@ def test_a_machine_without_a_release_names_its_git_revision_and_is_marked_off_th
     machines = section(render(view, Summaries(data / "summaries.json"), monkeypatch), "Machines")
     assert '<td>vps&nbsp;<span class="release behind" title="9dccdc65+dirty; not the latest v1">(9dccdc65+dirty)</span></td>' in machines
     assert '<td>t14&nbsp;<span class="release behind" title="unknown; not the latest v1">(?)</span></td>' in machines
+
+
+def flow_of(page: str) -> str:
+    return re.search(r'<svg class="flow".*?</svg>(?=</div></section>)', page, re.DOTALL).group(0)
+
+
+def test_flow_sits_inside_main_between_the_header_and_the_machines(page):
+    main = page[page.index("<main>") : page.index("</main>")]
+    assert main.index("</header>") < main.index("<h2>How it flows</h2>") < main.index("<h2>Machines</h2>")
+
+
+def test_flow_has_one_box_per_machine_in_table_order(page):
+    svg = flow_of(page)
+    boxes = re.findall(r'<g class="machine (\w+)"[^>]*><title>([^<]*)</title>', svg)
+    assert [title.split(":")[0] for _, title in boxes] == ["vps", "t14"]
+    assert [state for state, _ in boxes] == ["running", "silent"]
+    vps = svg[svg.index('<g class="machine running"') :]
+    vps = vps[: vps.index("</g></g>")]
+    assert ">running 2/2</text>" in vps and len(re.findall(r'<use href="#fl-hx"', vps)) == 4 and vps.count('fill="hsl(') == 2
+    assert "2/2 slots of 4 cores · 2.0 GB free" in vps
+
+
+def test_flow_prints_the_header_totals_and_the_orders(page):
+    svg = flow_of(page)
+    for text in ("waiting 3", "cpu 2 · skipped 1", "in flight 2 · to collect 5", "crashed (DLQ) 1", "1 order pending", "last pause", "→ vps 21:03"):
+        assert f">{text}</text>" in svg
+    assert re.search(r">refreshed \d\d:\d\d:\d\d</text>", svg) and "Machines: 2 of 2 slots busy on 1 machines" in svg
+
+
+def test_flow_reads_the_orders_in_one_request(data, monkeypatch):
+    api = FakeApi()
+    render(fake_view(api), Summaries(data / "summaries.json"), monkeypatch)
+    assert api.order_reads == 1
+
+
+def test_flow_long_order_argument_is_cut():
+    lines = lamac_dashboard.last_order_lines(({}, {"vps": {"command": "deploy", "version": "20261015T185258Z-380215da", "time": "2026-10-15T20:53:00"}}))
+    assert lines == ["last deploy 20261015T185258…", "→ vps 20:53"]
+    assert lamac_dashboard.last_order_lines(None) == ["add · deploy · pause", "nice · slots · drain"]
+
+
+def test_flow_icons_are_embedded_once_and_nothing_points_out(page):
+    svg = flow_of(page)
+    symbols = re.findall(r'<symbol id="([^"]+)"', svg)
+    assert len(symbols) == len(set(symbols)) == len(lamac_dashboard.FLOW_ICONS)
+    assert svg.count("data:image/svg+xml;base64,") == len(lamac_dashboard.FLOW_ICONS)
+    hrefs = re.findall(r'href="([^"]*)"', svg)
+    assert hrefs and all(h.startswith(("#", "data:image/svg+xml;base64,")) for h in hrefs)
+    ids = re.findall(r' id="([^"]+)"', page)
+    assert len(ids) == len(set(ids))
+
+
+def test_flow_last_round_sums_the_runners_points():
+    ticks = [(1000.0, 7.0), (1003.0, 6.0), (1600.0, 3.0), (1605.0, 14.0), (1620.0, 8.0)]
+    assert lamac_dashboard.last_round(ticks) == (1620.0, 25.0)
+
+
+def test_flow_wraps_many_machines_and_shrinks_a_wide_honeycomb(data, monkeypatch):
+    view = fake_view()
+    hosts = [f"m{i}" for i in range(18)]
+    view.machines = {host: {"running": 0, "slots": 144, "cores": 144, "available_mb": 1024, "time": time.time()} for host in hosts}
+    svg, _ = lamac_dashboard.flow_machines(view, hosts, [])
+    offsets = re.findall(r'transform="translate\(([\d.]+),(\d+)\)"><title>', svg)
+    assert len({y for _, y in offsets}) == 2 and max(float(x) for x, _ in offsets) < lamac_dashboard.FLOW_WIDTH - 100
+    scales = [float(s) for s in re.findall(r"scale\(([\d.]+)\)", svg)]
+    assert scales and all(s < 1 for s in scales)

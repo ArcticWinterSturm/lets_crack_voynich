@@ -1,5 +1,7 @@
 """
-The breakers' operations page, one static HTML file that reloads itself every 30 s (one script only counts its age): the machines (slots, memory,
+The breakers' operations page, one static HTML file that reloads itself every 30 s (one script only counts its age): on top the
+live architecture picture (the controller, rfox_api's queue, kv and metrics, the machines with a honeycomb per core, the control
+plane's last order, read in one request), the machines (slots, memory,
 beat, pause) with their cores as a honeycomb, the core time and the queue over 24 hours, what runs where. Then
 the families: a family is a program and its phase and variant taken from the job name (family_of_name:
 `kostra p2`, `kostra p2 e1`, `f66r`), one table row each for those running or waiting, in the order the
@@ -32,7 +34,9 @@ import html
 import json
 import math
 import time
+import base64
 import argparse
+import textwrap
 import functools
 import datetime
 import itertools
@@ -68,6 +72,17 @@ HEX_SATURATION_LIGHTNESS = "70%,45%"
 HEX_LABEL_HEIGHT = 16.0
 HEX_CLUSTER_GAP = 22.0
 HEX_LABEL_CHAR = 6.2
+ICONS = Path(__file__).resolve().parent.parent / "images" / "lamac" / "icons"
+FLOW_ICONS = ("server", "laptop", "cloud", "queue", "database", "chart", "terminal", "robot", "browser", "box", "folder", "notepad")
+FLOW_WIDTH = 1100
+FLOW_ICON = 40
+FLOW_LINE = 14
+FLOW_WRAP = 34
+FLOW_MACHINES_TOP = 470
+FLOW_PER_ROW = 9
+FLOW_HEX_ACROSS = 12.0
+FLOW_HEX_RADIUS = 7.0
+FLOW_ORDER_ARGUMENT = 16
 
 
 FAMILY_DOCS = Path(__file__).resolve().parent.parent / "docs" / "rodiny"
@@ -158,10 +173,12 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "", 
     hosts = pool_hosts(view)
     running = running_rows(view)
     store_jobs = view.api.checkpoint_jobs()
-    families, order, notes = family_rows(view, store_jobs)
+    local = local_checkpoints()
+    families, order, notes = family_rows(view, store_jobs, local)
     rates = family_rates(counts, families, generated) if counts else {}
     body = [
         header_html(view, running, generated, notice),
+        flow_html(view, hosts, running, order, local, generated),
         machines_html(view, hosts, running),
         core_time_html(view, hosts),
         queue_chart_html(view),
@@ -253,7 +270,7 @@ def run_order(view: StoreView) -> list[str]:
     return asked + sorted(present - set(asked) - {SKIPPED_TOPIC}) + [SKIPPED_TOPIC]
 
 
-def family_rows(view: StoreView, store_jobs: list[str]) -> tuple[dict[str, FamilyRow], list[str], list[str]]:
+def family_rows(view: StoreView, store_jobs: list[str], local: dict[str, os.DirEntry] | None = None) -> tuple[dict[str, FamilyRow], list[str], list[str]]:
     """
     Every family the queue, the in-flight records, the DLQ or a checkpoint (the store's and data/checkpoints,
     names only) knows: ({family: row}, the topic order, notes). Waiting messages go in run order, so `first` is
@@ -310,7 +327,7 @@ def family_rows(view: StoreView, store_jobs: list[str]) -> tuple[dict[str, Famil
         r.dlq += 1
         r.names.add(name)
 
-    local = local_checkpoints()
+    local = local_checkpoints() if local is None else local
     for name in set(store_jobs) | set(local):
         r = row(family_of_name(name))
         r.names.add(name)
@@ -394,6 +411,189 @@ def header_html(view: StoreView | None, running: list[Row], generated: float, no
         out.append(f'<p class="warn">records without heartbeat: {len(quiet)} (not counted as running): {esc(", ".join(quiet[:8]))}' + (f" and {len(quiet) - 8} more" if len(quiet) > 8 else "") + "</p>")
     out.append("</header>")
     return "\n".join(out)
+
+
+def flow_html(view: StoreView, hosts: list[str], running: list[Row], order: list[str], local: dict[str, os.DirEntry], generated: float) -> str:
+    """The breakers' architecture (images/lamac/architektura.svg) drawn live from what the page has already read, plus the orders."""
+    svg = flow_svg(view, hosts, running, order, local, time.strftime("%H:%M:%S", time.localtime(generated)), read_orders(view))
+    hint = "How the jobs flow: the controller feeds the queue in rfox_api, the machines below take jobs and send results back, the controller collects and writes them up. The numbers are the page's own; hover for more."
+    return f'<section><h2>How it flows</h2><p class="hint">{hint}</p><div class="scroll">{svg}</div></section>'
+
+
+def read_orders(view: StoreView) -> tuple[dict, dict] | None:
+    """(pending orders, last answers) per machine, both under `voynich/command` in one request; None when it fails."""
+    try:
+        values = view.api.kv_values("voynich/command")
+    except (OSError, ValueError):
+        return None
+
+    pending = {key.removeprefix("voynich/command/"): v for key, v in values.items() if key.startswith("voynich/command/") and isinstance(v, dict)}
+    answered = {key.removeprefix("voynich/command_ack/"): v for key, v in values.items() if key.startswith("voynich/command_ack/") and isinstance(v, dict)}
+    return pending, answered
+
+
+def flow_svg(view: StoreView, hosts: list[str], running: list[Row], order: list[str], local: dict[str, os.DirEntry], clock: str, orders: tuple[dict, dict] | None) -> str:
+    """
+    A fixed layout in a FLOW_WIDTH-wide viewBox: the controller on top with the page beside it, rfox_api's three
+    stores under it with the storage on the right, the machines in rows of at most FLOW_PER_ROW at the bottom.
+    Every number is one the page prints elsewhere or one already read: the header's totals, the machines table.
+    """
+    counts = view.counts
+    busy, slots, alive = lamac_view.pool_cores(view.machines, view.occupancy)
+    paused = sum(1 for beat in view.machines.values() if beat and beat.get("state") == "paused")
+    topics = view.counts.get("topics", {})
+    by_topic = " · ".join(f"{t} {topics[t].get('visible', 0):,}" for t in order if topics.get(t, {}).get("visible"))
+    put_aside = sum(1 for entry in local.values() if os.path.basename(os.path.dirname(entry.path)) == "zpracovano")
+    pool = lamac_view.pool_core_time()
+    machines, machines_height = flow_machines(view, hosts, running)
+    height = FLOW_MACHINES_TOP + machines_height
+
+    queue_lines = ["queue voynich_lamac", f"waiting {counts['ceka']:,}", *textwrap.wrap(by_topic, FLOW_WRAP, max_lines=2, placeholder=" …")]
+    queue_lines += [f"in flight {counts['bezi']} · to collect {counts['vysledky']}", f"crashed (DLQ) {counts['dlq']}"]
+    kv_lines = ["kv", f"{len(hosts)} machines · {paused} paused"]
+    kv_lines += ["orders" if orders is None else f"{len(orders[0])} order{'' if len(orders[0]) == 1 else 's'} pending", "code bundle · checkpoints"]
+    metric_lines = ["metrics", f"busy now {busy}/{slots} slots"]
+    if pool is not None and pool.ticks:
+        moment, cores = last_round(pool.ticks)
+        metric_lines.append(f"10 min to {time.strftime('%H:%M', time.localtime(moment))}: mean {cores:.1f} cores")
+    metric_lines.append("core time · queue over time")
+
+    nodes = [
+        flow_group(10, 8, 660, 172, "controller (rpi5)"),
+        flow_group(860, 8, 230, 172, "vps", end=True),
+        flow_group(60, 232, 800, 186, "rfox_api", end=True),
+        '<use href="#fl-cloud" x="70" y="238" width="30" height="30"/>',
+        flow_group(10, FLOW_MACHINES_TOP, FLOW_WIDTH - 20, machines_height - 4, f"Machines: {busy} of {slots} slots busy on {alive} machines"),
+        flow_node(80, 34, "notepad", ["write-ups", "docs, pages"], "Claude checks a result's output and writes it up in the project's documents and pages."),
+        flow_node(250, 34, "folder", ["data/checkpoints/", f"{len(local) - put_aside:,} collected", f"{put_aside:,} put aside"], "Finished jobs collected from the result queue (collect-results); put aside (zpracovano/) once written up."),
+        flow_node(430, 34, "terminal", ["control plane", "lamac_api.py", *last_order_lines(orders)], "lamac_api.py: add (jobs into the queue) · deploy · pause · nice · slots · drain (orders to the machines through kv)"),
+        flow_node(590, 34, "robot", ["Claude", "hourly check"], "Once an hour Claude goes through the queue, the results and the crashes and feeds more jobs."),
+        flow_node(975, 34, "browser", ["this page", "lamac_dashboard.py", f"refreshed {clock}"], "This page: a timer regenerates it every 30 s from rfox_api."),
+        flow_node(1040, 300, "box", ["storage", "bootstrap ·", "data bundle"], "storage: the bootstrap of a new machine and the data bundle (corpora) a runner downloads when it joins."),
+        flow_node(230, 250, "queue", queue_lines, f"Queue voynich_lamac: waiting {counts['ceka']:,}" + (f" ({by_topic})" if by_topic else "") + f"; in flight {counts['bezi']}; results to collect {counts['vysledky']}; DLQ {counts['dlq']}"),
+        flow_node(470, 250, "database", kv_lines, "kv: the code bundle, the machines, pauses, orders and their answers, checkpoints of unfinished jobs, heartbeats."),
+        flow_node(700, 250, "chart", metric_lines, "metrics: the core time the runners report, and the queue over time this page records."),
+    ]
+    edges = [
+        flow_edge([(566, 54), (456, 54)], ["controls"], (511, 47)),
+        flow_edge([(226, 54), (104, 54)], ["checks, writes up"], (165, 47)),
+        flow_edge([(420, 134), (420, 200), (250, 200), (250, 246)], ["add"], (335, 195)),
+        flow_edge([(440, 134), (440, 200), (470, 200), (470, 246)], ["orders"], (476, 222), anchor="start"),
+        flow_edge([(210, 246), (210, 122)], ["collect-results", f"to collect {counts['vysledky']}"], (204, 190), back=True, anchor="end"),
+        flow_edge([(975, 122), (975, 270), (724, 270)], ["reads the API every 30 s,", "writes the queue over time"], (967, 196), both=True, anchor="end"),
+        flow_edge([(1040, 388), (1040, FLOW_MACHINES_TOP - 2)], ["a machine joins"], (1034, 446), anchor="end"),
+        flow_edge([(230, 424), (230, FLOW_MACHINES_TOP - 2)], ["job / done · crash", f"in flight {counts['bezi']}"], (236, 440), both=True, anchor="start"),
+        flow_edge([(470, 424), (470, FLOW_MACHINES_TOP - 2)], ["order · code /", "checkpoint · beat"], (476, 440), both=True, anchor="start"),
+        flow_edge([(700, FLOW_MACHINES_TOP - 2), (700, 424)], ["core time"], (706, 448), back=True, anchor="start"),
+    ]
+    return (
+        f'<svg class="flow" viewBox="0 0 {FLOW_WIDTH} {height:.0f}" role="img" aria-label="how jobs flow between the controller, rfox_api and the machines">'
+        f"{flow_defs()}{''.join(nodes)}{''.join(edges)}{machines}</svg>"
+    )
+
+
+def last_round(ticks: list[tuple[float, float]]) -> tuple[float, float]:
+    """
+    The pool's busy cores over its last 10 minutes: every runner adds its own point to the pool series, so one round
+    is the points within half a period of the newest one, and their sum is the round's mean busy cores.
+    """
+    newest = ticks[-1][0]
+    return newest, sum(cores for moment, cores in ticks if moment > newest - lamac_metrics.METRIC_EVERY / 2)
+
+
+def last_order_lines(orders: tuple[dict, dict] | None) -> list[str]:
+    """The newest answered order (`last pause` / `→ vps 21:03`), else the commands the control plane knows."""
+    answered = orders[1] if orders else {}
+    if not answered:
+        return ["add · deploy · pause", "nice · slots · drain"]
+
+    host, order = max(answered.items(), key=lambda item: str(item[1].get("time", "")))
+    argument = str(next((order[key] for key in ("value", "version", "job") if order.get(key) is not None), ""))
+    argument = argument if len(argument) <= FLOW_ORDER_ARGUMENT else argument[: FLOW_ORDER_ARGUMENT - 1] + "…"
+    return [f"last {order.get('command', '?')} {argument}".rstrip(), f"→ {host} {str(order.get('time', ''))[11:16]}".rstrip()]
+
+
+def flow_machines(view: StoreView, hosts: list[str], running: list[Row]) -> tuple[str, float]:
+    """The machines in the table's order, in rows of at most FLOW_PER_ROW boxes of equal size. Returns (svg, the group's height)."""
+    per_row = math.ceil(len(hosts) / max(1, math.ceil(len(hosts) / FLOW_PER_ROW)))
+    width = (FLOW_WIDTH - 40) / max(1, per_row)
+    boxes = [flow_machine(view, host, running_on(running, host), width - 8) for host in hosts]
+    box_height = max((h for _, h, _ in boxes), default=0.0)
+    out = []
+    for i, (host, (body, _, state)) in enumerate(zip(hosts, boxes, strict=True)):
+        row, column = divmod(i, per_row)
+        out.append(
+            f'<g class="machine {state}" transform="translate({20 + column * width:.1f},{FLOW_MACHINES_TOP + 26 + row * (box_height + 8):.0f})"><title>{esc(machine_title(view, host))}</title>'
+            f'<rect class="box" width="{width - 8:.1f}" height="{box_height:.0f}" rx="6"/>{body}</g>'
+        )
+    rows = math.ceil(len(hosts) / max(1, per_row))
+    return "".join(out), 26 + rows * (box_height + 8) + 6
+
+
+def flow_machine(view: StoreView, host: str, jobs: list[Row], width: float) -> tuple[str, float, str]:
+    """A machine's icon, name, `running r/s` and its cores as small hexagons, shrunk to the box when too wide. Returns (svg, height, state class)."""
+    beat = view.machines.get(host)
+    if not beat:
+        state, line = "silent", "silent"
+    else:
+        state = "paused" if beat.get("state") == "paused" else "running"
+        line = f"{state} {len(jobs)}/{int(beat.get('slots') or 0)}"
+
+    hexes, hex_width, hex_height = place_hexagons(core_cells(host, beat, jobs), "#fl-hx", FLOW_HEX_ACROSS, FLOW_HEX_RADIUS, 0)
+    scale = min(1.0, (width - 8) / hex_width) if hex_width else 1.0
+    icon = "laptop" if host == "t14" else "server"
+    body = (
+        f'<use href="#fl-{icon}" x="{width / 2 - 16:.1f}" y="6" width="32" height="32"/>'
+        f'<text class="name" x="{width / 2:.1f}" y="51">{esc(host)}</text><text class="info" x="{width / 2:.1f}" y="64">{esc(line)}</text>'
+        f'<g class="cells" transform="translate({(width - hex_width * scale) / 2:.1f},72) scale({scale:.3g})">{hexes}</g>'
+    )
+    return body, 72 + hex_height * scale + 8, state
+
+
+def machine_title(view: StoreView, host: str) -> str:
+    beat = view.machines.get(host)
+    count = view.occupancy.on(host)
+    if not beat:
+        return f"{host}: silent (no runner, or the machine is down)" + (f" · {count} running by the records" if count else "")
+    cores = f" of {beat['cores']} cores" if beat.get("cores") else ""
+    memory = f" · {beat['available_mb'] / 1024:.1f} GB free" if beat.get("available_mb") is not None else ""
+    age = f" · beat {max(0, time.time() - beat['time']):.0f} s ago" if beat.get("time") else ""
+    return f"{host}: {beat.get('state') or 'running'} · {count}/{int(beat.get('slots') or 0)} slots{cores}{memory}{age} · code {lamac_view.code_label(beat)}"
+
+
+def flow_group(x: float, y: float, width: float, height: float, label: str, end: bool = False) -> str:
+    label_x = x + width - 10 if end else x + 10
+    return f'<rect class="area" x="{x:g}" y="{y:g}" width="{width:g}" height="{height:g}" rx="10"/><text class="area {"end" if end else "start"}" x="{label_x:g}" y="{y + 18:g}">{esc(label)}</text>'
+
+
+def flow_node(x: float, y: float, icon: str, lines: list[str], tooltip: str) -> str:
+    """An icon centred on x with its top at y, the lines under it (the first one bold), the tooltip over all of it."""
+    texts = "".join(f'<text class="{"name" if i == 0 else "info"}" x="{x:g}" y="{y + FLOW_ICON + 12 + FLOW_LINE * i:g}">{esc(line)}</text>' for i, line in enumerate(lines))
+    return f'<g class="node"><title>{esc(tooltip)}</title><use href="#fl-{icon}" x="{x - FLOW_ICON / 2:g}" y="{y:g}" width="{FLOW_ICON}" height="{FLOW_ICON}"/>{texts}</g>'
+
+
+def flow_edge(points: list[tuple[float, float]], label: list[str], at: tuple[float, float], back: bool = False, both: bool = False, anchor: str = "middle") -> str:
+    """A polyline arrow from the first point to the last (both ends with `both`), dashed in the hope colour when it carries results back; its label lines from `at` down."""
+    arrow = "url(#fl-back)" if back else "url(#fl-arrow)"
+    d = "M" + "L".join(f"{x:g} {y:g}" for x, y in points)
+    start = f' marker-start="{arrow}"' if both else ""
+    texts = "".join(f'<text class="edge {anchor}" x="{at[0]:g}" y="{at[1] + 13 * i:g}">{esc(line)}</text>' for i, line in enumerate(label))
+    return f'<path class="edge{" back" if back else ""}" d="{d}" marker-end="{arrow}"{start}/>{texts}'
+
+
+def flow_defs() -> str:
+    """Each icon once as a <symbol> (the file as a data: image), the small hexagon and the two arrowheads."""
+    symbols = "".join(
+        f'<symbol id="fl-{name}" viewBox="0 0 1 1"><image width="1" height="1" href="data:image/svg+xml;base64,{data}"/></symbol>' for name, data in icon_data().items()
+    )
+    marker = '<marker id="fl-{id}" class="{id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z"/></marker>'
+    return f'<defs>{symbols}<path id="fl-hx" d="{hexagon_path(FLOW_HEX_ACROSS, FLOW_HEX_RADIUS)}"/>{marker.format(id="arrow")}{marker.format(id="back")}</defs>'
+
+
+@functools.cache
+def icon_data() -> dict[str, str]:
+    """The icons of images/lamac/icons/ as base64, read once per run."""
+    return {name: base64.b64encode((ICONS / f"{name}.svg").read_bytes()).decode("ascii") for name in FLOW_ICONS}
 
 
 def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
@@ -1172,6 +1372,28 @@ svg.hexkey { vertical-align: -2px; margin-right: 5px; overflow: visible; }
 .gradient { display: inline-flex; justify-content: space-between; width: 110px; height: 16px; padding: 0 4px; box-sizing: border-box; align-items: center; font-size: 11px; font-weight: 600; border-radius: 2px; margin-right: 5px; vertical-align: middle; background: linear-gradient(to right, var(--hex-start), var(--hex-end)); }
 .gradient > span { color: #fff; text-shadow: 0 0 2px #000, 0 0 2px #000; }
 .key { margin-right: 14px; white-space: nowrap; }
+.hint { color: var(--muted); font-size: .9em; margin: 0 0 6px; }
+svg.flow { display: block; width: 100%; min-width: 820px; height: auto; font-size: 11px; }
+svg.flow text { fill: var(--ink); text-anchor: middle; }
+svg.flow text.name { font-weight: 600; font-size: 12px; }
+svg.flow text.area { font-weight: 600; font-size: 13px; }
+svg.flow text.edge { fill: var(--muted); font-style: italic; }
+svg.flow text.start { text-anchor: start; }
+svg.flow text.end { text-anchor: end; }
+svg.flow rect.area { fill: var(--bg); stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 3; }
+svg.flow path.edge { fill: none; stroke: var(--muted); stroke-width: 1.5; }
+svg.flow path.edge.back { stroke: var(--hope); stroke-dasharray: 5 3; }
+svg.flow marker.arrow path { fill: var(--muted); }
+svg.flow marker.back path { fill: var(--hope); }
+svg.flow .machine rect.box { fill: var(--card); stroke: var(--line); stroke-width: 1; }
+svg.flow .machine.paused rect.box { stroke: var(--hope); stroke-dasharray: 4 3; }
+svg.flow .machine.silent { opacity: .55; }
+svg.flow .machine.silent rect.box { stroke: var(--muted); stroke-dasharray: 1 3; }
+svg.flow .cells use { stroke: var(--card); stroke-width: 1; }
+svg.flow .cells use.idle { fill: var(--muted); fill-opacity: .3; }
+svg.flow .cells use.paused { stroke: var(--hope); stroke-dasharray: 2 1.5; }
+svg.flow .cells use.silent { fill: none; stroke: var(--muted); stroke-dasharray: 1 2; }
+svg.flow .cells use.unused { fill: var(--muted); fill-opacity: .6; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
 .swatch.line { height: 2px; border-radius: 0; background: var(--ink); vertical-align: 3px; }
 @media (max-width: 700px) {
