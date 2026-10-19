@@ -1,0 +1,103 @@
+$ PYTHONPATH=../scripts python ../scripts/hruba_plant_truth.py --lang latin
+cut: 2311/2355 words cut into exactly the planted pieces; pieces planted 14422, cut 14563
+   planted vopvt daiine oy eeetyld yvt v teeorr lr v oy
+   cut     vopvt daiine oye e e t y l d yvt v teeorr lr v oy
+   planted ovt daiinr vorvx
+   cut     ovt daiinrv or v x
+   planted daiino ly
+   cut     daiinol  y
+   planted eeetyv aroskmp lkeeolold oe daiino kedaro okeeodtr daiino lkeeolold ly daiino yr
+   cut     eeetyv aroskmp lkeeolold oe daiino kedaro okeeodtr daiinol k e e ol ol d ly daiino yr
+   planted otalld arosy eeetyv
+   cut     otalld arosye e e t y  v
+   planted seeesol teeorv teeorv ykm arosoldr teeorv ykm vtr seeesol lfvt vtr or
+   cut     seeesol teeorvt e e or  v ykm arosoldr teeorv ykm vtr seeesol lfvt vtr or
+   planted eeetyv aroskmp lkeeolold daiinkm vye votr daiino lkeeolold ly vye seeesxk
+   cut     eeetyv aroskmp lkeeolold daiinkm vye votr daiinol k e e ol ol d ly vye seeesxk
+   planted teeoro yeo arostr teeoro lol daiinvx yeo
+   cut     teeoro yeo arostr teeorol ol daiinvx yeo
+truth: 3.195 bits per piece over 14563 pieces = letters 3.121 (14325 letters, 3.173 per letter) + drops 0.064 (238 dropped, 3.92 bits each) + cells 0.010
+   decoded equals the plain letters: False (14325 vs 14422); signs dropped in the true key: ['aiin', 'al', 'aros\ue0abye', 'd', 'daiinld', 'daiinol', 'daiinrv', 'dalol', 'dv', 'e', 'f', 'k', 'l', 'lkeeolye', 'm', 'ol', 'or', 'otr', 'oye', 'r']
+   the plain text alone: 3.168 bits per letter (lang.bits)
+empty key: 4.023
+descent, the signs outside the key (loose glyphs, pieces of no item) only:
+   step 0: score 3.1950, 359 improving of 665 moves; best: k: ∅ -> i -36.2 bits; k: ∅ -> e -32.5 bits; daiinol: ∅ -> i -32.2 bits; daiinol: ∅ -> e -29.9 bits; ol: ∅ -> e -29.2 bits; d: ∅ -> e -28.5 bits
+   step 1: score 3.1925, 318 improving of 630 moves; best: v: ∅ -> e -18.7 bits; e: ∅ -> s -16.9 bits; ol: ∅ -> s -16.8 bits; t: ∅ -> t -16.8 bits; daiinrv: ∅ -> e -14.1 bits; or: ∅ -> e -13.3 bits
+   step 2: score 3.1912, 278 improving of 595 moves; best: e: ∅ -> s -22.8 bits; t: ∅ -> t -17.5 bits; ol: ∅ -> s -16.8 bits; t: ∅ -> c -13.6 bits; : ∅ -> m -13.1 bits; lkeeolye: ∅ -> t -12.2 bits
+   step 17: score 3.1820, 0 improving of 70 moves; best: 
+truth with the best strings for the signs outside the key: 3.1820
+descent, every sign, cap 1:
+   step 0: score 3.1820, 0 improving of 171 moves; best: 
+cap 1: local optimum 3.1820 = truth +0.0000; key letters still true 19/19
+   changed: 
+   decoded: insignoleonisesistitetcetcumhocnonfueritfactamodis illicitissuperiusdesstariptiscrederentalbertuseiusquesequacestalemimaginemhabereuim
+descent, every sign, cap 2:
+   step 0: score 3.1820, 0 improving of 277 moves; best: 
+cap 2: local optimum 3.1820 = truth +0.0000; key letters still true 19/19
+   changed: 
+   decoded: insignoleonisesistitetcetcumhocnonfueritfactamodis illicitissuperiusdesstariptiscrederentalbertuseiusquesequacestalemimaginemhabereuim
+   plain:   in signo leonis esistit etc et cum hoc non fuerit facta modis illicitis superius descriptis crederent albertus eiusque sequaces talem imaginem habere uim
+
+$ ... --lang latin --cap 2 --climb 100   (the anneal's rules)
+climb from the frequency key, cap 2: start 5.2611
+   sweep: 3.7121 (115 changes, 6 s)
+   sweep: 3.4494 (39 changes, 16 s)
+   sweep: 3.3364 (6 changes, 26 s)
+   sweep: 3.3364 (0 changes, 35 s)
+climb end: 3.3364 = truth +0.1543; page offsets right 6/6; key letters right 12/19; item signs in use 19 (truth 19)
+   offsets found - true per page: [0, 0, 0, 0, 0, 0]
+   dropped signs 13 of 54, occurrences dropped 570; letters on two signs: ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u']
+   letters 13993 (3.286 bits each)
+   decoded: insinileinisesistitetsetsumisninfueritfastamiris illisitissuceriusreminurictissrererentalertuseiusquesequasestalemimainemaereuim
+   item signs by use (true -> found): i00x1668:i->i i01x1592:e->e i04x1296:a->a i07x1238:u->u i08x1199:t->t i09x1123:s->s i10x957:n->n i13x867:o->i i15x846:r->r i17x795:m->m i18x623:c->s i19x454:l->l i21x437:d->r i22x380:p->c i24x221:q->q i26x176:b->∅ i25x175:g->∅ i27x160:f->f i29x118:h->∅
+   signs per found letter: ∅13 i4 s3 p2 h2 u2 q2 d2 g2 l2 e2 a2 t2 n2 r2 m2 c2 f2 b2 o2
+
+$ ... --lang latin --cap 2 --valid-cap --climb 100
+climb from the frequency key, cap 2: start 5.2511
+   sweep: 3.2644 (896 changes, 12 s)
+   sweep: 3.1645 (157 changes, 21 s)
+   sweep: 3.1322 (78 changes, 30 s)
+   sweep: 3.1244 (27 changes, 39 s)
+   sweep: 3.1186 (13 changes, 49 s)
+   sweep: 3.1178 (7 changes, 58 s)
+   sweep: 3.1178 (0 changes, 68 s)
+climb end: 3.1178 = truth -0.0642; page offsets right 0/6; key letters right 9/19; item signs in use 1 (truth 19)
+   offsets found - true per page: [7, 6, 8, 7, 6, 5]
+   dropped signs 0 of 324, occurrences dropped 0; letters on two signs: ['e', 'i', 'r', 's', 't', 'u']
+   letters 14563 (3.117 bits each)
+   decoded: teetietesteteseteetesessesseetseteesseteetsetetete essesesetteseteetseteetraetessetstesetessissetseteeetreetereisetsisesesitesestiseteees
+   item signs by use (true -> found): i01x24:e->i
+   signs per found letter: e111 s98 t69 i31 u7 r6 q1 a1
+
+$ ... --lang latin --cap 2 --valid-cap-all --climb 100
+climb from the frequency key, cap 2: start 4.3752
+   sweep: 3.6607 (20 changes, 6 s)
+   sweep: 3.5384 (6 changes, 15 s)
+   sweep: 3.4778 (2 changes, 23 s)
+   sweep: 3.4778 (0 changes, 33 s)
+climb end: 3.4778 = truth +0.2957; page offsets right 6/6; key letters right 12/19; item signs in use 19 (truth 19)
+   offsets found - true per page: [0, 0, 0, 0, 0, 0]
+   dropped signs 39 of 54, occurrences dropped 1725; letters on two signs: ['c', 'e', 'r']
+   letters 12838 (3.314 bits each)
+   decoded: insinoreonisesistitetcetcumocnonueritactamois irricitissueriuseritiscreerentarbertuseiusueseuacestaremimainemabereuim
+   item signs by use (true -> found): i00x1668:i->i i01x1592:e->e i04x1296:a->a i07x1238:u->u i08x1199:t->t i09x1123:s->s i10x957:n->n i13x867:o->o i15x846:r->r i17x795:m->m i18x623:c->c i19x454:l->r i21x437:d->∅ i22x380:p->∅ i24x221:q->∅ i26x176:b->b i25x175:g->∅ i27x160:f->∅ i29x118:h->∅
+   signs per found letter: ∅39 e2 r2 c2 i1 a1 u1 t1 s1 n1 o1 m1 b1
+
+$ ... --lang latin --cap 2 --valid-cap --drop-foreign --climb 100
+climb from the frequency key, cap 2: start 4.0884
+   sweep: 3.2907 (19 changes, 7 s)
+   sweep: 3.2793 (1 changes, 19 s)
+   sweep: 3.2793 (0 changes, 32 s)
+climb end: 3.2793 = truth +0.0003; page offsets right 6/6; key letters right 19/19; item signs in use 19 (truth 19)
+   offsets found - true per page: [0, 0, 0, 0, 0, 0]
+   dropped signs 35 of 54, occurrences dropped 238; letters on two signs: []
+   letters 14325 (3.173 bits each)
+   decoded: insignoleonisesistitetcetcumhocnonfueritfactamodis illicitissuperiusderiptiscrederentalbertuseiusquesequacestalemimaginemhabereuim
+   item signs by use (true -> found): i00x1668:i->i i01x1592:e->e i04x1296:a->a i07x1238:u->u i08x1199:t->t i09x1123:s->s i10x957:n->n i13x867:o->o i15x846:r->r i17x795:m->m i18x623:c->c i19x454:l->l i21x437:d->d i22x380:p->p i24x221:q->q i26x176:b->b i25x175:g->g i27x160:f->f i29x118:h->h
+   signs per found letter: ∅35 i1 e1 a1 u1 t1 s1 n1 o1 r1 m1 c1 l1 d1 p1 q1 g1 b1 f1 h1
+
+$ ... --lang latin --descent-caps 99 --steps 25   (no cap; cut by the 170 s limit after these steps)
+descent, every sign, cap 99:
+   step 0: score 3.1820, 161 improving of 1161 moves; best: i25: g -> t -159.7 bits; i27: f -> s -81.3 bits; i27: f -> t -79.0 bits; i25: g -> s -58.0 bits; i29: h -> c -36.6 bits; i29: h -> t -25.2 bits
+   step 1: score 3.1711, 159 improving of 1160 moves; best: i27: f -> t -94.7 bits; i27: f -> s -90.8 bits; i29: h -> c -36.6 bits; i29: h -> t -25.2 bits; d: a -> e -20.2 bits; i27: f -> c -13.9 bits
+   step 2: score 3.1646, 170 improving of 1158 moves; best: i29: h -> c -36.6 bits; i29: h -> t -25.2 bits; d: a -> e -20.2 bits; d: a -> i -12.8 bits; aiin: ∅ -> i -12.7 bits; f: ∅ -> i -12.7 bits
