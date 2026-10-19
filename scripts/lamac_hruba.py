@@ -40,6 +40,31 @@ Plant        `--plant "k3 prev whole + next next proj_above"`: the control. The 
 Turns        (s2) not annealed: per page the offset under which the program writes most of the page's pieces,
              a line's turn the offset plus its order on the page (coverage_turns; the null finds its own). The key
              alone is annealed on the pieces read as item signs (anneal_at_coverage_turns).
+             --turns indicator --step K (RemoteFox, 20 Oct 2026; Alberti-like, a scribe without compute): the scribe
+             makes up a letter, writes it at the start of the line and sets the beak between the rings to it; then
+             every chunk of the plain text gives one word of the manuscript, and after every chunk the wheel turns by
+             the fixed K. The simplest reading: the indicator is the first unit of the line (canonical reading),
+             taken out of the text (it ciphers no letter; --indicator word takes the whole first word, its first
+             unit the indicator); its place is its place on the row of ring 2 (row_places: o l d r v x k m f/p . t r
+             @170 @171 y e @172, places 0 to 16, r on 3 and 11 counted at 3, the item @169;v no sign); the beak is a
+             mark of the inner part (rings 3 and 4) that the scribe sets under that place, so the turn at the cut
+             2/3 (wheel_programs: a turn is clicks of a row place) is OFFSET + DIRECTION * place, then + K per word:
+             the j-th word of the line (0 after the indicator) at OFFSET + DIRECTION * place + K * j, mod 17. Where
+             the beak stands at turn 0 (OFFSET) is not known: one offset for the whole text, where the program writes
+             most of the pieces (as coverage_turns; the null finds its own). --direction -1 the other sense of the
+             row. A line whose indicator is no row sign (s, q, a bench...) has no turn: its words are left out.
+             --turns prevword --step K (RemoteFox, 20 Oct 2026: "šifra šev nesmazala, protože ho vytváří"): the
+             first word of a line as with the indicator, every next word at OFFSET + DIRECTION * the place of the
+             last unit of the word before it (canonical reading) + K; when that unit is no row sign the wheel stays
+             (the turn of the word before). The tag carries the rule: ind_k<K> or prevword_k<K> (km1 for -1), rev
+             for --direction -1, indword for --indicator word (shbench_open_s2_cap1_ind_k2). --min-turn-cover skips a
+             program writing fewer of the pieces at the rule's turns (the best offset) before any anneal (a cheap
+             prefilter; the seam table I90 itself is no filter, the program's seam depends on the key).
+             The plant of a rule (planted_lines_by_rule) enciphers so: a random offset for the text, per line a
+             random row letter as the indicator glued to the first word (its own word with --indicator word), a
+             plain word one chunk; --plant-errors R the scribe's slips, R per chunk split evenly: a wrong letter in
+             the chunk, a chunk left out (the wheel turned all the same), the wheel slipped one click (kept for the
+             rest of the line with the indicator, one word with prevword).
 Cells        (s2) a letter is a sign, not an item (lamac_hruba.item_cells): on ring 2 the four copies of a row place
              are one cell (f and p of place 9 one place), on rings 1, 3 and 4 the one-sign items of a sign one cell,
              a word item its own; --cells item keeps a cell per item (tag segment cellitem). The plant enciphers so:
@@ -69,6 +94,7 @@ Run from data/:
 PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 0 --shards 6000 --lang latin --tag shbench_open_s2_cap2 --checkpoint checkpoints/hruba_0of6000_latin_shbench_open_s2_cap2.json > lamac_hruba_0of6000_latin_shbench_open_s2_run.txt
 PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --plant "k3 prev whole + next next proj_above" --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 1 --shards 6000 --lang latin --tag shbench_open_s2_cap2
 PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --sh glyph --shard 0 --shards 480 --lang ofr --tag shglyph_s2_cap2 --checkpoint checkpoints/hruba_0of480_ofr_shglyph_s2_cap2.json   (the reading before 20 Oct)
+PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --turns indicator --step 2 --plant "k3 prev whole + next next proj_above" --plant-errors 0.04 --shard 1 --shards 75 --lang latin --cap 1 --tag shbench_open_s2_cap1_ind_k2
 """
 
 from __future__ import annotations
@@ -93,8 +119,10 @@ import canon_alphabet as canon  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
 
-OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem"}
+OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "rev", "indword"}
+RULE_SEGMENT = {"indicator": "ind", "prevword": "prevword"}
 ROW_SAME_PLACE = {"p": "f"}
+INDICATOR_LETTERS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "t", "y", "e")
 
 
 def main() -> None:
@@ -108,17 +136,27 @@ def main() -> None:
     mine, n_tables = shard_programs(args)
     lang = Language(args.lang, "medieval")
     drop_cost = lamac.unigram_entropy(lang)
+    rule = turn_rule_of(args)
     planted_key: dict[str, tuple[int, ...]] = {}
     if args.plant:
         planted = sito.parse_program(args.plant)
-        lines, planted_key = planted_lines(wheel, planted, pages, lines, lang, random.Random(1011), args.cells)
+        if rule:
+            lines, planted_key, _ = planted_lines_by_rule(wheel, planted, lines, lang, random.Random(1011), args.cells, rule, args.plant_errors)
+        else:
+            lines, planted_key = planted_lines(wheel, planted, pages, lines, lang, random.Random(1011), args.cells)
         mine = [(planted, None)] + [(prog, key) for prog, key in mine if str(prog) != args.plant]
     text = [[word_readings(w, reading) for w in words] for words in lines]
+    rel: list[list[int | None]] | None = None
+    if rule:
+        text, indicators = split_indicators(text, rule)
+        rel = relative_turns(text, indicators, rule, row_places(wheel.rings))
     n_words = sum(len(row) for row in text)
     n_glyphs = sum(len(w[0]) for row in text for w in row)
     n_readings = sum(len(w) for row in text for w in row)
     source = f"the language {args.lang} enciphered by {args.plant}" if args.plant else f"hand {args.hand}"
-    print(f"{source}: {len(text)} lines on {len(set(pages))} pages, {n_words} words, {n_glyphs} glyphs, {n_readings / max(1, n_words):.2f} readings per word (sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}); tables {n_tables} in all, {len(mine)} in this shard; language {args.lang}; {args.moves} moves per program, turn per {args.state}")
+    turned = f"turn per {args.state}" if not rule else f"{describe_rule(rule)}, {sum(t is not None for row in rel for t in row) / max(1, n_words):.0%} of the words with a turn"
+    errors = f", scribe's errors {args.plant_errors:.0%} of the chunks" if args.plant and args.plant_errors else ""
+    print(f"{source}{errors}: {len(text)} lines on {len(set(pages))} pages, {n_words} words, {n_glyphs} glyphs, {n_readings / max(1, n_words):.2f} readings per word (sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}); tables {n_tables} in all, {len(mine)} in this shard; language {args.lang}; {args.moves} moves per program, {turned}")
     sys.stdout.flush()
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
@@ -150,6 +188,13 @@ def main() -> None:
             record(args, records, line, started_at)
             continue
         cut = [[ps for _, ps in row] for row in items]
+        if rel is not None:
+            offset, turn_cover = best_offset(device, cut, rel)
+            line.update({"offset": offset, "turn_cover": round(turn_cover, 3)})
+            if turn_cover < args.min_turn_cover:
+                line["skipped"] = "turn cover"
+                record(args, records, line, started_at)
+                continue
         job_args = argparse.Namespace(**vars(args))
         job_args.checkpoint = None
         job_args.status_dir = None
@@ -159,14 +204,20 @@ def main() -> None:
         started = time.time()
         single = [[(0, ps) for ps in row] for row in cut]
         b1 = job.anneal("p:single", single, 1, set(), job.floor)[0]
-        bw, turns, key_found, sc = anneal_at_coverage_turns(job, "p:states", device, cut, pages, args.state)
-        null = anneal_at_coverage_turns(job, "p:null0", device.shuffled(random.Random(1000)), cut, pages, args.state)[0]
+        if rel is None:
+            bw, turns, key_found, sc = anneal_at_coverage_turns(job, "p:states", device, cut, pages, args.state)
+            null = anneal_at_coverage_turns(job, "p:null0", device.shuffled(random.Random(1000)), cut, pages, args.state)[0]
+        else:
+            bw, _, word_turns, key_found, sc = anneal_at_rule_turns(job, "p:states", device, cut, rel)
+            null = anneal_at_rule_turns(job, "p:null0", device.shuffled(random.Random(1000)), cut, rel)[0]
+            turns = [row[0] for row in word_turns if row and row[0] is not None]
         pieces, share = lang.segment(sc.stream(), min_len=5)
         line.update({"single": round(b1, 3), "program_bits": round(bw, 3), "null": round(null, 3), "gain": round(null - bw, 3), "vs_single": round(b1 - bw, 3), "lexicon": round(share, 3), "seconds": round(time.time() - started), "turns": Counter(turns).most_common(3)})
         if name == args.plant:
             line["letters_right"], line["letters_of"] = letters_back(device, planted_key, key_found)
         record(args, records, line, started_at)
-        print(f"   {name:<60} cover {cover:.0%} | single {b1:.3f} | program {bw:.3f} | null {null:.3f} | gain {null - bw:+.3f} | lexicon {share:.2f} | {time.time() - started:.0f} s")
+        at_rule = "" if rel is None else f" | offset {line['offset']}, turn cover {line['turn_cover']:.0%}"
+        print(f"   {name:<60} cover {cover:.0%}{at_rule} | single {b1:.3f} | program {bw:.3f} | null {null:.3f} | gain {null - bw:+.3f} | lexicon {share:.2f} | {time.time() - started:.0f} s")
         sys.stdout.flush()
     if args.plant:
         print(plant_verdict(records, args.plant), flush=True)
@@ -214,6 +265,105 @@ def coverage_turns(device: ProgramDevice, cut: list[list[list[str]]], pages: lis
         for k, li in enumerate(group):
             turns[li] = turn_of(best, k)
     return turns
+
+
+def turn_rule_of(args: argparse.Namespace) -> TurnRule | None:
+    """The rule of the turns of a run (--turns indicator, prevword), None for the coverage turns per page."""
+    if args.turns == "coverage":
+        return None
+    return TurnRule(args.turns, args.word_step, args.direction, args.indicator)
+
+
+def describe_rule(rule: TurnRule) -> str:
+    what = "the indicator + step" if rule.mode == "indicator" else "the indicator, then the last unit of the word before +"
+    return f"turn by {what} {rule.step}, direction {rule.direction:+d}, indicator a {rule.indicator}"
+
+
+def split_indicators(text: list[list[tuple[tuple[str, ...], ...]]], rule: TurnRule) -> tuple[list[list[tuple[tuple[str, ...], ...]]], list[str | None]]:
+    """
+    The indicator of every line taken out of the text: the first unit of its first word in the canonical reading;
+    with the indicator a glyph the word keeps the readings that start with that unit, without it (none left: the
+    word goes), with the indicator a word the whole first word goes. Returns the text and the indicators (None for
+    an empty line).
+    """
+    out, indicators = [], []
+    for row in text:
+        if not row or not row[0] or not row[0][0]:
+            out.append(row)
+            indicators.append(None)
+            continue
+
+        unit = row[0][0][0]
+        indicators.append(unit)
+        rest = tuple(r[1:] for r in row[0] if r and r[0] == unit and len(r) > 1) if rule.indicator == "glyph" else ()
+        out.append(([rest] if rest else []) + list(row[1:]))
+    return out, indicators
+
+
+def relative_turns(text: list[list[tuple[tuple[str, ...], ...]]], indicators: list[str | None], rule: TurnRule, places: dict[str, int]) -> list[list[int | None]]:
+    """
+    The turn of every word of the text minus the unknown offset (see Turns in the module): None for a word
+    without one (an indicator off the row, and with prevword no row sign before it on the line either).
+    """
+    out = []
+    for row, indicator in zip(text, indicators):
+        place = places.get(indicator) if indicator is not None else None
+        here = None if place is None else rule.direction * place
+        turns: list[int | None] = []
+        for j, word in enumerate(row):
+            if rule.mode == "indicator":
+                turns.append(None if here is None else here + rule.step * j)
+                continue
+
+            if j > 0:
+                last = places.get(row[j - 1][0][-1]) if row[j - 1] and row[j - 1][0] else None
+                if last is not None:
+                    here = rule.direction * last + rule.step
+            turns.append(here)
+        out.append(turns)
+    return out
+
+
+def row_places(rings: dict[int, list[tuple[str, float, float]]]) -> dict[str, int]:
+    """
+    The place on the row of ring 2 (its first 17 items) of every sign in the units alphabet: a sign on two places
+    (r) at the first, p at the place of f, an item of two units (@169;v) no sign.
+    """
+    places: dict[str, int] = {}
+    for place, (text, _, _) in enumerate(rings[2][: kolo.ROW_PLACES]):
+        units = word_readings(text, Reading())[0]
+        if len(units) == 1:
+            places.setdefault(units[0], place)
+    places.setdefault("p", places["f"])
+    return places
+
+
+def best_offset(device: ProgramDevice, cut: list[list[list[str]]], rel: list[list[int | None]]) -> tuple[int, float]:
+    """
+    The offset under which the program writes most of the pieces of the words with a turn (a tie to the smaller;
+    0 when the turn does not matter), and the share of those pieces it writes there.
+    """
+    pairs = Counter((t, p) for row, trow in zip(cut, rel) for ps, t in zip(row, trow) if t is not None for p in ps)
+    total = sum(pairs.values())
+
+    def written(offset: int) -> int:
+        return sum(n for (t, p), n in pairs.items() if p in device.by_turn[(offset + t) % kolo.TURNS])
+
+    best = max(range(kolo.TURNS), key=lambda offset: (written(offset), -offset)) if device.turn_matters else 0
+    return best, written(best) / max(1, total)
+
+
+def anneal_at_rule_turns(job: kolo.WheelJob, name: str, device: ProgramDevice, cut: list[list[list[str]]], rel: list[list[int | None]]) -> tuple[float, int, list[list[int | None]], dict, kolo.WheelScorer]:
+    """
+    The key annealed with the turn of every word fixed by the rule at the best offset (best_offset), as
+    anneal_at_coverage_turns; a word without a turn is left out. Returns the bits, the offset, the turn of
+    every word, the key and the scorer.
+    """
+    offset, _ = best_offset(device, cut, rel)
+    turns = [[None if t is None else (offset + t) % kolo.TURNS for t in trow] for trow in rel]
+    items = [[(0, [device.written(p, t) for p in ps]) for ps, t in zip(row, trow) if t is not None] for row, trow in zip(cut, turns)]
+    bits, _, key, sc = job.anneal_wheel(name, [row for row in items if row], 1, {0: 0}, FixedTurns(device), job.floor)
+    return bits, offset, turns, key, sc
 
 
 def reading_of(args: argparse.Namespace) -> Reading | None:
@@ -279,6 +429,77 @@ def enciphered(wheel: wp.Wheel, prog: wp.Program, items: tuple[int, ...], turn: 
         return wheel.run(prog, items[0], turn) or ""
     writing = [i for i in items if wheel.run(prog, i, turn)]
     return wheel.run(prog, rng.choice(writing), turn) if writing else ""
+
+
+def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[str]], lang: Language, rng: random.Random, cells: str, rule: TurnRule, errors: float = 0.0) -> tuple[list[list[str]], dict[str, tuple[int, ...]], list[list[str]]]:
+    """
+    The control text of a rule of turns (see Turns in the module), as the scribe writes it: one offset of the beak
+    for the text; per line a random row letter (INDICATOR_LETTERS) as the indicator, glued to the line's first
+    word (its own word with the indicator a word); a plain word of the language one chunk, its letters
+    enciphered as planted_lines does at the chunk's turn into one word. The turn: offset + direction * the
+    indicator's place, then + step after every chunk written (indicator), or offset + direction * the place of
+    the last unit of the word just written + step, the wheel left where it is when that unit is no row sign
+    (prevword). A chunk that writes nothing is no word and turns nothing. `errors` per chunk, split evenly: a
+    wrong letter in the chunk, the chunk left out (the wheel turned as if written), the wheel slipped a click
+    (for the rest of the line with the indicator, for that word with prevword). Returns the lines, the key and
+    the plain chunks per line (a chunk left out in brackets).
+    """
+    n_chunks = sum(max(1, len(line) - (rule.indicator == "word")) for line in lines)
+    plain = sito.plain_words(lang, n_chunks, rng)
+    key = sito.keys_for(wheel, prog, plain, 0, rng)[0] if cells == "item" else cell_key(wheel, prog, plain)
+    letters_of_key = sorted(key)
+    places = row_places(wheel.rings)
+    offset = rng.randrange(kolo.TURNS)
+    out, plain_out, at = [], [], 0
+    for line in lines:
+        n = max(1, len(line) - (rule.indicator == "word"))
+        chunks = plain[at : at + n]
+        at += n
+        indicator = rng.choice(INDICATOR_LETTERS)
+        here = rule.direction * places[indicator]
+        slip = 0
+        words: list[str] = []
+        said: list[str] = []
+        for chunk in chunks:
+            letters = [c for c in chunk if c in key]
+            if not letters:
+                continue
+
+            draw = rng.random()
+            if draw < errors / 3:
+                said.append(f"[{''.join(letters)}]")
+                here += rule.step if rule.mode == "indicator" else 0
+                continue
+
+            meant = "".join(letters)
+            if draw < 2 * errors / 3:
+                pos = rng.randrange(len(letters))
+                letters[pos] = rng.choice([x for x in letters_of_key if x != letters[pos]])
+            elif draw < errors:
+                slip += rng.choice((-1, 1))
+            turn = (offset + here + slip) % kolo.TURNS
+            word = "".join(enciphered(wheel, prog, key[x], turn, rng) for x in letters)
+            if rule.mode == "prevword":
+                slip = 0
+            if not word:
+                continue
+
+            words.append(word)
+            said.append(meant)
+            if rule.mode == "indicator":
+                here += rule.step
+                continue
+
+            last = places.get(word_readings(word, Reading())[0][-1])
+            if last is not None:
+                here = rule.direction * last + rule.step
+        if rule.indicator == "word" or not words:
+            words.insert(0, indicator)
+        else:
+            words[0] = indicator + words[0]
+        out.append(words)
+        plain_out.append(said)
+    return out, key, plain_out
 
 
 def item_cells(wheel: wp.Wheel | None, prog: wp.Program | None, cells: str) -> list[str]:
@@ -399,10 +620,11 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--foreign", choices=("drop", "keep"), default="drop", help="a piece no item writes at the line's turn: drop (no cell, the price of a drop; score s2) or keep (a cell of its own, the free substitution before 20 Oct; tag segment keepforeign)")
     p.add_argument("--cells", choices=("sign", "item"), default="sign", help="the key cell of a start item: its sign (the four copies of a row place one cell, one-sign items of a ring by their sign, a word item its own; score s2) or the item itself (before 20 Oct; tag segment cellitem)")
     p.add_argument("--plant", default=None, metavar="PROGRAM", help="the control: the text is the language enciphered by this program (e.g. 'k2 below proj_below'); it must come out on top")
+    add_turn_arguments(p)
     args = p.parse_args()
     if args.sh == "glyph" and (args.bench_order != "open" or args.merge_pf):
         p.error("--bench-order and --merge-pf belong to the canon reading; --sh glyph reads the text as written")
-    error = tag_error(args)
+    error = turn_error(args) or tag_error(args)
     if error:
         p.error(error)
     args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation, args.null, args.freq_cost = "hruba", "sign", 1, 0.5, 0.4, "random", 0.0
@@ -410,24 +632,51 @@ def parse_args() -> argparse.Namespace:
     return args
 
 
+def add_turn_arguments(p: argparse.ArgumentParser) -> None:
+    """The rule of the turns (see Turns in the module), shared with lamac_hruba_read."""
+    p.add_argument("--turns", choices=("coverage", "indicator", "prevword"), default="coverage", help="coverage: per page where the program writes most (s2); indicator: the line's first unit sets the turn, + --step per word; prevword: the last unit of the word before sets it (+ --step)")
+    p.add_argument("--step", dest="word_step", type=int, default=0, help="clicks the wheel turns after every word (indicator), or added to the place of the last unit before (prevword)")
+    p.add_argument("--direction", type=int, choices=(1, -1), default=1, help="the sense in which the row's places count as turns")
+    p.add_argument("--indicator", choices=("glyph", "word"), default="glyph", help="the line's indicator: its first unit (glyph) or its whole first word, its first unit the place (word)")
+    p.add_argument("--min-turn-cover", type=float, default=0.0, help="skip a program writing fewer of the pieces at the rule's turns (best offset) before any anneal")
+    p.add_argument("--plant-errors", type=float, default=0.0, help="the plant of a rule with the scribe's errors: this share of the chunks a wrong letter, left out, or a slipped click")
+
+
+def turn_error(args: argparse.Namespace) -> str | None:
+    """Why the options of the turns do not fit together, or None."""
+    if args.turns == "coverage" and (args.word_step or args.direction != 1 or args.indicator != "glyph" or args.min_turn_cover):
+        return "--step, --direction, --indicator and --min-turn-cover belong to --turns indicator or prevword"
+    if args.turns != "coverage" and args.sh == "glyph":
+        return "--turns indicator and prevword read the units alphabet, not --sh glyph"
+    if args.plant_errors and (not args.plant or args.turns == "coverage"):
+        return "--plant-errors belongs to the plant of --turns indicator or prevword"
+    return None
+
+
 def tag_error(args: argparse.Namespace) -> str | None:
     """
     Why the --tag does not name the run, or None: it must carry every segment of required_tag_parts, the optional
-    ones only when asked, and no other cap, so every reading, score and cap has its own job and checkpoint.
+    ones only when asked, no other cap and no other step, so every reading, score, cap and rule of turns has its
+    own job and checkpoint.
     """
     parts = required_tag_parts(args)
     segments = set(args.tag.split("_")) if args.tag else set()
     caps = {x for x in segments if re.fullmatch(r"cap\d+", x)}
-    if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"}:
+    steps = {x for x in segments if re.fullmatch(r"km?\d+", x)}
+    if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"} and steps == parts & steps:
         return None
-    options = f"--sh {args.sh}{'' if args.sh == 'glyph' else f' --bench-order {args.bench_order}'}{' --merge-pf' if args.merge_pf else ''} --foreign {args.foreign} --cells {args.cells} --cap {args.cap}"
-    return f"{options} needs a --tag with exactly these parts: {', '.join(sorted(parts))} (e.g. shbench_open_s2_cap2, shbench_open_s2_cap1, shglyph_s2_cap2), so every reading, score and cap has its own job and checkpoint"
+    options = f"--sh {args.sh}{'' if args.sh == 'glyph' else f' --bench-order {args.bench_order}'}{' --merge-pf' if args.merge_pf else ''} --foreign {args.foreign} --cells {args.cells} --cap {args.cap} --turns {args.turns}"
+    return f"{options} needs a --tag with exactly these parts: {', '.join(sorted(parts))} (e.g. shbench_open_s2_cap2, shbench_open_s2_cap1, shglyph_s2_cap2, shbench_open_s2_cap1_ind_k2, shbench_open_s2_cap1_prevword_km1), so every reading, score, cap and rule of turns has its own job and checkpoint"
 
 
 def required_tag_parts(args: argparse.Namespace) -> set[str]:
-    """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score s2, the cap (cap1, cap2), mergepf, keepforeign and cellitem when asked."""
+    """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score s2, the cap (cap1, cap2), mergepf, keepforeign and cellitem when asked, and a rule of turns (ind or prevword, k<step>, rev, indword)."""
     parts = {f"sh{args.sh}", "s2", f"cap{args.cap}"} | (set() if args.sh == "glyph" else {args.bench_order})
-    return parts | ({"mergepf"} if args.merge_pf else set()) | ({"keepforeign"} if args.foreign == "keep" else set()) | ({"cellitem"} if args.cells == "item" else set())
+    parts |= ({"mergepf"} if args.merge_pf else set()) | ({"keepforeign"} if args.foreign == "keep" else set()) | ({"cellitem"} if args.cells == "item" else set())
+    if getattr(args, "turns", "coverage") == "coverage":
+        return parts
+    step = f"k{args.word_step}" if args.word_step >= 0 else f"km{-args.word_step}"
+    return parts | {RULE_SEGMENT[args.turns], step} | ({"rev"} if args.direction == -1 else set()) | ({"indword"} if args.indicator == "word" else set())
 
 
 def record(args: argparse.Namespace, records: list[dict], line: dict, started_at: str) -> None:
@@ -556,6 +805,16 @@ class Reading:
 
     order: str = "open"
     merge_pf: bool = False
+
+
+@dataclass(frozen=True)
+class TurnRule:
+    """The rule of the turns of a word (see Turns in the module): indicator or prevword, the step, the sense of the row, the indicator a glyph or a word."""
+
+    mode: str
+    step: int = 0
+    direction: int = 1
+    indicator: str = "glyph"
 
 
 if __name__ == "__main__":

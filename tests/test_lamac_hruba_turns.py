@@ -1,0 +1,117 @@
+import sys
+import random
+from types import SimpleNamespace
+
+import pytest
+
+import lamac_api
+import lamac_kolo as kolo
+import lamac_sito as sito
+import lamac_queue as queue
+import lamac_hruba as hruba
+import wheel_programs as wp
+
+CANON = hruba.Reading()
+PLANT = "k3 prev whole + next next proj_above"
+PLAIN = SimpleNamespace(held_out="gallia est omnis divisa in partes tres quarum unam incolunt belgae aliam aquitani tertiam qui ipsorum lingua celtae nostra galli appellantur".split() * 30)
+
+
+@pytest.fixture(scope="module")
+def wheel():
+    return wp.Wheel(kolo.load_rings())
+
+
+def test_the_row_of_ring_two_gives_a_sign_its_place(wheel):
+    places = hruba.row_places(wheel.rings)
+    assert places["o"] == 0 and places["d"] == 2 and places["r"] == 3 and places["t"] == 10 and places["y"] == 14 and places["e"] == 15
+    assert places["f"] == places["p"] == 8
+    assert "s" not in places and "q" not in places and "v" in places
+    assert all(x in places for x in hruba.INDICATOR_LETTERS)
+
+
+def test_the_indicator_leaves_the_text_as_a_glyph_or_as_a_word():
+    text = [[hruba.word_readings(w, CANON) for w in ("ydaiin", "okey")], [hruba.word_readings(w, CANON) for w in ("o", "dar")]]
+    glyph, indicators = hruba.split_indicators(text, hruba.TurnRule("indicator"))
+    assert indicators == ["y", "o"]
+    assert glyph[0][0] == (("d", "aiin"),) and len(glyph[0]) == 2
+    assert len(glyph[1]) == 1
+    word, _ = hruba.split_indicators(text, hruba.TurnRule("indicator", indicator="word"))
+    assert [len(row) for row in word] == [1, 1]
+
+
+def test_the_turn_of_a_word_follows_the_indicator_or_the_word_before(wheel):
+    places = hruba.row_places(wheel.rings)
+    text = [[(("d", "aiin"),), (("o", "l"),), (("aiin",),), (("o", "k", "y"),)]]
+    rel = hruba.relative_turns(text, ["y"], hruba.TurnRule("indicator", 2), places)
+    assert rel == [[14, 16, 18, 20]]
+    assert hruba.relative_turns(text, ["y"], hruba.TurnRule("indicator", -1, -1), places) == [[-14, -15, -16, -17]]
+    assert hruba.relative_turns(text, ["s"], hruba.TurnRule("indicator", 2), places) == [[None] * 4]
+    prev = hruba.relative_turns(text, ["y"], hruba.TurnRule("prevword", 1), places)
+    assert prev == [[14, 14, 2, 2]]
+    assert hruba.relative_turns(text, ["s"], hruba.TurnRule("prevword", 0), places) == [[None, None, 1, 1]]
+
+
+@pytest.mark.parametrize("mode", ["indicator", "prevword"])
+def test_the_plant_of_a_rule_is_written_at_the_turns_the_rule_reads_back(wheel, mode):
+    prog = sito.parse_program(PLANT)
+    device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), CANON)
+    places = hruba.row_places(wheel.rings)
+    covers = {}
+    for errors in (0.0, 0.05):
+        lines, key, said = hruba.planted_lines_by_rule(wheel, prog, [["w"] * 8] * 30, PLAIN, random.Random(3), "sign", hruba.TurnRule(mode, 2), errors)
+        assert key and len(lines) == len(said) == 30
+        text = [[hruba.word_readings(w, CANON) for w in row] for row in lines]
+        text, indicators = hruba.split_indicators(text, hruba.TurnRule(mode, 2))
+        assert all(i in hruba.INDICATOR_LETTERS for i in indicators)
+        cut = [[device.cut(w) for w in row] for row in text]
+        for step in (2, 1):
+            covers[errors, step] = hruba.best_offset(device, cut, hruba.relative_turns(text, indicators, hruba.TurnRule(mode, step), places))[1]
+        if errors:
+            assert any(w.startswith("[") for row in said for w in row)
+    assert covers[0.0, 2] > 0.9 and covers[0.05, 2] > 0.8
+    assert covers[0.0, 2] > covers[0.0, 1] + 0.05
+
+
+def test_a_rule_of_turns_needs_its_own_tag(monkeypatch):
+    base = ["lamac_hruba.py", "--cap", "1"]
+    for argv in (
+        ["--turns", "indicator", "--step", "2", "--tag", "shbench_open_s2_cap1"],
+        ["--turns", "indicator", "--step", "2", "--tag", "shbench_open_s2_cap1_ind_k3"],
+        ["--turns", "indicator", "--step", "2", "--tag", "shbench_open_s2_cap1_ind_k2_k3"],
+        ["--turns", "prevword", "--step", "2", "--tag", "shbench_open_s2_cap1_ind_k2"],
+        ["--step", "2", "--tag", "shbench_open_s2_cap1"],
+        ["--tag", "shbench_open_s2_cap1_k2"],
+        ["--turns", "indicator", "--direction", "-1", "--tag", "shbench_open_s2_cap1_ind_k0"],
+        ["--turns", "indicator", "--sh", "glyph", "--tag", "shglyph_s2_cap1_ind_k0"],
+        ["--plant-errors", "0.04", "--plant", PLANT, "--tag", "shbench_open_s2_cap1"],
+    ):
+        monkeypatch.setattr(sys, "argv", [*base, *argv])
+        with pytest.raises(SystemExit):
+            hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", [*base, "--turns", "indicator", "--step", "2", "--tag", "shbench_open_s2_cap1_ind_k2"])
+    args = hruba.parse_args()
+    assert hruba.turn_rule_of(args) == hruba.TurnRule("indicator", 2) and args.step == 0
+    monkeypatch.setattr(sys, "argv", [*base, "--turns", "prevword", "--step", "-1", "--direction", "-1", "--tag", "shbench_open_s2_cap1_prevword_km1_rev"])
+    assert hruba.turn_rule_of(hruba.parse_args()) == hruba.TurnRule("prevword", -1, -1)
+    monkeypatch.setattr(sys, "argv", [*base, "--tag", "shbench_open_s2_cap1"])
+    assert hruba.turn_rule_of(hruba.parse_args()) is None
+
+
+def test_a_rule_of_turns_stays_in_the_topic_hruba_with_a_job_of_its_own():
+    line = "hruba: --shard 0 --shards 20 --lang latin --cap 1 --turns indicator --step 2 --tag shbench_open_s2_cap1_ind_k2"
+    assert lamac_api.topic_of(line) == "hruba"
+    name = queue.job_name(line.split())
+    assert name == "hruba_0of20_latin_shbench_open_s2_cap1_ind_k2"
+    assert queue.topic_of_name(name, ()) == "hruba"
+    assert queue.job_name(line.replace("ind_k2", "prevword_k0").split()) != name
+
+
+def test_the_second_stage_reads_with_the_rule_of_turns(monkeypatch):
+    import lamac_hruba_read as read
+
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba_read.py", "--plant", PLANT, "--cap", "1", "--turns", "prevword", "--plant-errors", "0.04", "--tag", "shbench_open_s2_cap1"])
+    with pytest.raises(SystemExit):
+        read.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba_read.py", "--plant", PLANT, "--cap", "1", "--turns", "prevword", "--plant-errors", "0.04", "--tag", "shbench_open_s2_cap1_prevword_k0"])
+    args = read.parse_args()
+    assert hruba.turn_rule_of(args) == hruba.TurnRule("prevword") and args.plant_errors == 0.04
