@@ -228,3 +228,11 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - nejlepší tvar 20/36 (`k4c34copy3last2` B sloučeno, nuly 11 a 12, pokrytí 0,135); tvar ≥ 18 8 běhů, pokrytí ≤ 0,174; nad oběma nulami 478 z 1 256 se zasazením
 - `any` nad prahem u 6 běhů pokrytím OUT (`proj_below` řez 3/4, tvar 7 až 11)
 - → I135 ✔; kostra uzavřená, patra 1 až 3 nemají co měřit, I133 a I134 neměřitelné (pokrytí ≤ 0,479)
+
+### 19. 10. 15:18 · Slotový stroj s obsahem (`wheel_assembly.py`, `wheel_assembly_summary.py`, `wheel_assembly_run.txt`, `wheel_assembly_summary_run.txt`; Claude)
+- stroj: 13 (kolo 1) a 16 (kolo 2) parametrů; sady z tréninkové půlky B (sudé stránky), rozsahy `even`/`q0`/`q2`, strop liché stránky 34/36; 24 měr řídí, 12 odložených
+- rukopis, 24 seedů × 600 tahů: kolo 1 všech měr 10 až 16 (medián 14), kolo 2 12 až 20 (medián 15,5), nejlepší 16/24 + 4/12, pokrytí 0,952
+- nula (zamíchané glyfy ve slovech), 8 seedů × 400: 12 až 17 (medián 13,5) a 10 až 17 (medián 14)
+- kontrola zasazeným strojem, 8 seedů × 400: prošla 4 z 8 a 5 z 8 (≥ 30/36), medián 28,5 a 32, parametrů shodných medián 8/13 a 10/16
+- blokátory kola 2 (z 24 seedů): čtyři nejčastější jádra 24, předpona × koncovka 24, návrat ob jedno 22, poslední znak jako prediktor 20, shluky 20, mimo vzorec 20, hlava slovníku 19, hapaxy 17
+- → I136 ✔ ne; rodina `docs/rodiny/stroj_slotovy.md`

@@ -1,0 +1,126 @@
+# round 1 (13 parameters)
+
+wheel assembly summary: 40 finished runs of 40 files
+
+== reference manuscript: 24 seeds, 600 moves, ceiling 34/36
+seed   OPT   VAL   all  cover  program
+  15 11/24  5/12 16/36  0.800  group=3 cores=10 ending_from=counter prefix_from=book seam_prob=0.8 line_start=0.0 rotate=2 rotate_line=1 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.0
+   1 11/24  4/12 15/36  0.800  group=2 cores=10 ending_from=counter prefix_from=book seam_prob=1.0 line_start=0.25 rotate=1 rotate_line=0 page_shift=1 homophone=0 silent=0.2 ending_pos=0 burst=0.0
+   3 11/24  4/12 15/36  0.800  group=3 cores=10 ending_from=seam prefix_from=book seam_prob=1.0 line_start=0.25 rotate=0 rotate_line=0 page_shift=0 homophone=0 silent=0.2 ending_pos=0 burst=0.1
+   6 10/24  5/12 15/36  0.800  group=2 cores=10 ending_from=seam prefix_from=book seam_prob=0.6 line_start=0.25 rotate=2 rotate_line=1 page_shift=1 homophone=0 silent=0.2 ending_pos=0 burst=0.05
+   8 11/24  4/12 15/36  0.800  group=1 cores=10 ending_from=seam prefix_from=book seam_prob=1.0 line_start=0.25 rotate=3 rotate_line=1 page_shift=1 homophone=1 silent=0.2 ending_pos=0 burst=0.05
+   9 11/24  4/12 15/36  0.800  group=1 cores=10 ending_from=counter prefix_from=book seam_prob=1.0 line_start=0.0 rotate=0 rotate_line=1 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.0
+  10 11/24  4/12 15/36  0.800  group=2 cores=10 ending_from=letter prefix_from=book seam_prob=1.0 line_start=0.25 rotate=2 rotate_line=1 page_shift=0 homophone=0 silent=0.2 ending_pos=0 burst=0.0
+  12 11/24  4/12 15/36  0.800  group=3 cores=10 ending_from=counter prefix_from=book seam_prob=0.6 line_start=0.25 rotate=0 rotate_line=1 page_shift=1 homophone=1 silent=0.2 ending_pos=0 burst=0.0
+  20 11/24  4/12 15/36  0.800  group=1 cores=10 ending_from=letter prefix_from=book seam_prob=0.6 line_start=0.0 rotate=1 rotate_line=1 page_shift=1 homophone=0 silent=0.2 ending_pos=0 burst=0.0
+  21 12/24  3/12 15/36  0.800  group=2 cores=10 ending_from=letter prefix_from=book seam_prob=1.0 line_start=0.25 rotate=2 rotate_line=0 page_shift=0 homophone=0 silent=0.2 ending_pos=0 burst=0.1
+  23 11/24  4/12 15/36  0.789  group=2 cores=100 ending_from=page prefix_from=seam seam_prob=0.6 line_start=0.0 rotate=0 rotate_line=1 page_shift=0 homophone=0 silent=0.2 ending_pos=1 burst=0.05
+  22 10/24  4/12 14/36  0.878  group=2 cores=25 ending_from=letter prefix_from=book seam_prob=1.0 line_start=0.5 rotate=0 rotate_line=0 page_shift=0 homophone=1 silent=0.2 ending_pos=1 burst=0.0
+   2 11/24  3/12 14/36  0.800  group=3 cores=10 ending_from=letter prefix_from=book seam_prob=0.6 line_start=0.25 rotate=1 rotate_line=1 page_shift=0 homophone=0 silent=0.2 ending_pos=0 burst=0.05
+  14 10/24  4/12 14/36  0.800  group=2 cores=10 ending_from=seam prefix_from=book seam_prob=0.6 line_start=0.0 rotate=0 rotate_line=0 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.05
+  17 10/24  4/12 14/36  0.800  group=1 cores=10 ending_from=counter prefix_from=book seam_prob=1.0 line_start=0.0 rotate=3 rotate_line=0 page_shift=1 homophone=0 silent=0.2 ending_pos=0 burst=0.0
+  19 10/24  4/12 14/36  0.800  group=2 cores=10 ending_from=seam prefix_from=book seam_prob=0.8 line_start=0.5 rotate=3 rotate_line=0 page_shift=0 homophone=0 silent=0.2 ending_pos=0 burst=0.05
+  24 11/24  3/12 14/36  0.800  group=3 cores=10 ending_from=letter prefix_from=book seam_prob=0.6 line_start=0.25 rotate=0 rotate_line=1 page_shift=1 homophone=1 silent=0.2 ending_pos=0 burst=0.0
+  18  8/24  5/12 13/36  0.955  group=3 cores=100 ending_from=page prefix_from=book seam_prob=0.8 line_start=0.25 rotate=1 rotate_line=0 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.1
+   5  9/24  3/12 12/36  0.955  group=2 cores=100 ending_from=page prefix_from=book seam_prob=0.6 line_start=0.25 rotate=3 rotate_line=1 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.1
+   4  9/24  3/12 12/36  0.878  group=2 cores=25 ending_from=letter prefix_from=book seam_prob=1.0 line_start=0.5 rotate=2 rotate_line=0 page_shift=1 homophone=1 silent=0.1 ending_pos=1 burst=0.0
+  13  9/24  3/12 12/36  0.808  group=2 cores=100 ending_from=page prefix_from=seam seam_prob=0.8 line_start=0.25 rotate=0 rotate_line=1 page_shift=0 homophone=1 silent=0.1 ending_pos=1 burst=0.1
+   7 10/24  2/12 12/36  0.800  group=2 cores=10 ending_from=letter prefix_from=letter seam_prob=0.6 line_start=0.0 rotate=2 rotate_line=0 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.0
+  11  9/24  1/12 10/36  0.954  group=2 cores=100 ending_from=page prefix_from=book seam_prob=0.6 line_start=0.0 rotate=2 rotate_line=1 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.05
+  16  9/24  1/12 10/36  0.928  group=2 cores=50 ending_from=letter prefix_from=book seam_prob=0.8 line_start=0.5 rotate=1 rotate_line=1 page_shift=1 homophone=1 silent=0.1 ending_pos=1 burst=0.0
+all measures inside: 10 to 16, median 14.0; OPT 8 to 12, median 10.5; VAL 1 to 5, median 4.0; coverage 0.789 to 0.955, median 0.800
+parameter values among the best 8 programs: group {'3': 3, '2': 3}; cores {'10': 8}; ending_from {'counter': 4, 'seam': 3}; prefix_from {'book': 8}; seam_prob {'1.0': 5, '0.6': 2}; line_start {'0.25': 6, '0.0': 2}; rotate {'2': 3, '0': 3}; rotate_line {'1': 6, '0': 2}; page_shift {'0': 4, '1': 4}; homophone {'1': 4, '0': 4}; silent {'0.2': 8}; ending_pos {'0': 8}; burst {'0.0': 5, '0.05': 2}
+measures outside most often (runs): k-stems: qok after -y (below) 24; k-stems: ok after -n (below) 24; ending climate (mbit) (below) 24; four commonest cores (below) 24; sheet -> back piece (bits) (below) 24; hapax share (below) 23; frequent words in bursts (below) 23; of them once (below) 23; front ~ back piece (bits) (below) 23; ch-stems with a prefix (above) 22; ABA vs last-glyph chain (below) 21; different words in 9000 (below) 21
+
+== reference plant: 8 seeds, 400 moves, ceiling 33/36
+seed   OPT   VAL   all  cover  program
+   3 24/24 11/12 35/36  1.000  group=3 cores=25 ending_from=seam prefix_from=none seam_prob=0.8 line_start=0.5 rotate=1 rotate_line=0 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.05
+   5 23/24 10/12 33/36  1.000  group=1 cores=50 ending_from=seam prefix_from=line seam_prob=0.6 line_start=0.25 rotate=2 rotate_line=0 page_shift=1 homophone=0 silent=0.1 ending_pos=1 burst=0.0
+   7 23/24  9/12 32/36  1.000  group=3 cores=100 ending_from=page prefix_from=line seam_prob=1.0 line_start=0.5 rotate=0 rotate_line=1 page_shift=0 homophone=0 silent=0.1 ending_pos=0 burst=0.0
+   2 21/24 10/12 31/36  1.000  group=3 cores=10 ending_from=counter prefix_from=letter seam_prob=0.6 line_start=0.5 rotate=3 rotate_line=1 page_shift=0 homophone=0 silent=0.2 ending_pos=0 burst=0.05
+   8 18/24  8/12 26/36  0.939  group=2 cores=50 ending_from=page prefix_from=seam seam_prob=0.8 line_start=0.5 rotate=0 rotate_line=0 page_shift=0 homophone=1 silent=0.1 ending_pos=0 burst=0.0
+   6 19/24  6/12 25/36  1.000  group=1 cores=10 ending_from=seam prefix_from=letter seam_prob=0.8 line_start=0.0 rotate=3 rotate_line=1 page_shift=1 homophone=1 silent=0.1 ending_pos=1 burst=0.05
+   4 17/24  7/12 24/36  1.000  group=2 cores=100 ending_from=counter prefix_from=line seam_prob=1.0 line_start=0.25 rotate=2 rotate_line=1 page_shift=0 homophone=0 silent=0.2 ending_pos=1 burst=0.0
+   1 14/24  5/12 19/36  1.000  group=1 cores=10 ending_from=page prefix_from=letter seam_prob=0.6 line_start=0.5 rotate=0 rotate_line=0 page_shift=0 homophone=1 silent=0.2 ending_pos=1 burst=0.1
+all measures inside: 19 to 35, median 28.5; OPT 14 to 24, median 20.0; VAL 5 to 11, median 8.5; coverage 0.939 to 1.000, median 1.000
+control passed: 4 of 8; parameters equal to the plant's: 3 to 9, median 8.0 of 13
+parameter values among the best 3 programs: group {'3': 2, '1': 1}; cores {'25': 1, '50': 1}; ending_from {'seam': 2, 'page': 1}; prefix_from {'line': 2, 'none': 1}; seam_prob {'0.8': 1, '0.6': 1}; line_start {'0.5': 2, '0.25': 1}; rotate {'1': 1, '2': 1}; rotate_line {'0': 2, '1': 1}; page_shift {'0': 2, '1': 1}; homophone {'0': 2, '1': 1}; silent {'0.1': 2, '0.2': 1}; ending_pos {'0': 2, '1': 1}; burst {'0.0': 2, '0.05': 1}
+measures outside most often (runs): word length spread (above) 3; word length spread (all words) (above) 3; word-bigram gain (bits) (above) 3; word boundary coupling (below) 2; coupling inside line (mbit) (below) 2; top-10 word coverage (below) 2; word-bigram gain (bits) (below) 2; ending -> next core (bits) (below) 2; four commonest cores (above) 2; front ~ back piece (bits) (below) 2; once: line start / inside (below) 2; repeated bigrams vs shuffled (above) 2
+
+== reference shuffled: 8 seeds, 400 moves, ceiling 32/36
+seed   OPT   VAL   all  cover  program
+   7 13/24  4/12 17/36  0.313  group=2 cores=100 ending_from=counter prefix_from=letter seam_prob=0.8 line_start=0.25 rotate=1 rotate_line=0 page_shift=1 homophone=0 silent=0.2 ending_pos=0 burst=0.0
+   2 11/24  4/12 15/36  0.239  group=2 cores=10 ending_from=letter prefix_from=seam seam_prob=0.6 line_start=0.25 rotate=0 rotate_line=0 page_shift=1 homophone=0 silent=0.1 ending_pos=0 burst=0.05
+   3 10/24  4/12 14/36  0.307  group=2 cores=100 ending_from=letter prefix_from=letter seam_prob=0.6 line_start=0.25 rotate=3 rotate_line=0 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.0
+   1 10/24  4/12 14/36  0.267  group=2 cores=100 ending_from=counter prefix_from=none seam_prob=1.0 line_start=0.25 rotate=2 rotate_line=0 page_shift=1 homophone=0 silent=0.2 ending_pos=1 burst=0.05
+   6 10/24  3/12 13/36  0.245  group=2 cores=25 ending_from=counter prefix_from=line seam_prob=0.8 line_start=0.5 rotate=1 rotate_line=0 page_shift=1 homophone=1 silent=0.2 ending_pos=1 burst=0.1
+   5 11/24  2/12 13/36  0.242  group=3 cores=10 ending_from=letter prefix_from=seam seam_prob=0.6 line_start=0.25 rotate=0 rotate_line=1 page_shift=1 homophone=0 silent=0.1 ending_pos=0 burst=0.0
+   4 11/24  1/12 12/36  0.246  group=3 cores=10 ending_from=letter prefix_from=seam seam_prob=0.6 line_start=0.25 rotate=0 rotate_line=0 page_shift=1 homophone=1 silent=0.2 ending_pos=1 burst=0.0
+   8 10/24  2/12 12/36  0.210  group=2 cores=10 ending_from=letter prefix_from=line seam_prob=0.6 line_start=0.25 rotate=2 rotate_line=1 page_shift=0 homophone=0 silent=0.0 ending_pos=1 burst=0.1
+all measures inside: 12 to 17, median 13.5; OPT 10 to 13, median 10.5; VAL 1 to 4, median 3.5; coverage 0.210 to 0.313, median 0.245
+parameter values among the best 3 programs: group {'2': 3}; cores {'100': 2, '10': 1}; ending_from {'letter': 2, 'counter': 1}; prefix_from {'letter': 2, 'seam': 1}; seam_prob {'0.6': 2, '0.8': 1}; line_start {'0.25': 3}; rotate {'1': 1, '0': 1}; rotate_line {'0': 3}; page_shift {'1': 2, '0': 1}; homophone {'0': 2, '1': 1}; silent {'0.2': 2, '0.1': 1}; ending_pos {'0': 3}; burst {'0.0': 2, '0.05': 1}
+measures outside most often (runs): bits per glyph (below) 8; positional rigidity (above) 8; four commonest cores (above) 8; outside the pattern (below) 8; sheet -> back piece (bits) (below) 8; hapax share (below) 7; word boundary coupling (above) 7; Zipf top-20 length ratio (above) 7; word entropy (bits) (below) 7; different words in 9000 (below) 7; of them once (below) 7; words written once (below) 7
+
+
+# round 2 (16 parameters: + unit word, jitter, joint)
+
+wheel assembly summary: 40 finished runs of 40 files
+
+== reference manuscript: 24 seeds, 600 moves, ceiling 34/36
+seed   OPT   VAL   all  cover  program
+ 103 16/24  4/12 20/36  0.952  group=3 cores=100 ending_from=letter prefix_from=seam seam_prob=0.8 line_start=0.5 rotate=1 rotate_line=0 page_shift=1 homophone=0 silent=0.1 ending_pos=0 burst=0.0 unit=word jitter=0.1 joint=1
+ 118 13/24  6/12 19/36  0.927  group=3 cores=50 ending_from=seam prefix_from=line seam_prob=1.0 line_start=0.25 rotate=0 rotate_line=0 page_shift=0 homophone=1 silent=0.1 ending_pos=0 burst=0.0 unit=letters jitter=0.1 joint=1
+ 122 13/24  5/12 18/36  0.926  group=1 cores=100 ending_from=seam prefix_from=none seam_prob=1.0 line_start=0.0 rotate=0 rotate_line=1 page_shift=0 homophone=0 silent=0.2 ending_pos=0 burst=0.05 unit=letters jitter=0.2 joint=1
+ 111 12/24  6/12 18/36  0.800  group=2 cores=10 ending_from=seam prefix_from=letter seam_prob=1.0 line_start=0.25 rotate=2 rotate_line=1 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.0 unit=word jitter=0.1 joint=1
+ 124 11/24  6/12 17/36  0.878  group=2 cores=25 ending_from=seam prefix_from=letter seam_prob=0.8 line_start=0.25 rotate=3 rotate_line=0 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.0 unit=word jitter=0.2 joint=1
+ 105 13/24  4/12 17/36  0.800  group=3 cores=10 ending_from=counter prefix_from=none seam_prob=0.8 line_start=0.25 rotate=1 rotate_line=0 page_shift=0 homophone=1 silent=0.2 ending_pos=1 burst=0.05 unit=letters jitter=0.2 joint=1
+ 107 11/24  5/12 16/36  0.952  group=2 cores=100 ending_from=seam prefix_from=none seam_prob=1.0 line_start=0.5 rotate=0 rotate_line=0 page_shift=0 homophone=0 silent=0.0 ending_pos=0 burst=0.0 unit=letters jitter=0.2 joint=1
+ 113 12/24  4/12 16/36  0.952  group=1 cores=100 ending_from=letter prefix_from=seam seam_prob=0.8 line_start=0.5 rotate=2 rotate_line=1 page_shift=0 homophone=1 silent=0.1 ending_pos=0 burst=0.0 unit=word jitter=0.1 joint=1
+ 123 10/24  6/12 16/36  0.952  group=3 cores=100 ending_from=seam prefix_from=line seam_prob=0.8 line_start=0.25 rotate=0 rotate_line=0 page_shift=0 homophone=1 silent=0.0 ending_pos=0 burst=0.05 unit=letters jitter=0.1 joint=1
+ 120 12/24  4/12 16/36  0.900  group=2 cores=50 ending_from=page prefix_from=line seam_prob=0.8 line_start=0.0 rotate=3 rotate_line=1 page_shift=0 homophone=1 silent=0.2 ending_pos=1 burst=0.05 unit=letters jitter=0.1 joint=1
+ 108 13/24  3/12 16/36  0.800  group=3 cores=10 ending_from=counter prefix_from=line seam_prob=0.8 line_start=0.5 rotate=3 rotate_line=1 page_shift=1 homophone=1 silent=0.2 ending_pos=1 burst=0.05 unit=letters jitter=0.0 joint=1
+ 121 12/24  4/12 16/36  0.800  group=3 cores=10 ending_from=letter prefix_from=line seam_prob=0.8 line_start=0.5 rotate=2 rotate_line=1 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.05 unit=letters jitter=0.1 joint=1
+ 112 12/24  3/12 15/36  0.955  group=3 cores=100 ending_from=letter prefix_from=letter seam_prob=0.8 line_start=0.5 rotate=0 rotate_line=0 page_shift=1 homophone=1 silent=0.2 ending_pos=0 burst=0.0 unit=word jitter=0.1 joint=1
+ 101 12/24  3/12 15/36  0.952  group=2 cores=100 ending_from=letter prefix_from=seam seam_prob=0.8 line_start=0.5 rotate=1 rotate_line=0 page_shift=1 homophone=1 silent=0.2 ending_pos=0 burst=0.05 unit=word jitter=0.2 joint=1
+ 115 11/24  4/12 15/36  0.952  group=1 cores=100 ending_from=seam prefix_from=none seam_prob=0.8 line_start=0.25 rotate=0 rotate_line=1 page_shift=1 homophone=1 silent=0.2 ending_pos=0 burst=0.0 unit=word jitter=0.0 joint=1
+ 114 11/24  4/12 15/36  0.928  group=2 cores=50 ending_from=page prefix_from=letter seam_prob=0.8 line_start=0.25 rotate=0 rotate_line=0 page_shift=0 homophone=0 silent=0.2 ending_pos=1 burst=0.0 unit=word jitter=0.0 joint=1
+ 106 11/24  4/12 15/36  0.900  group=3 cores=50 ending_from=counter prefix_from=line seam_prob=1.0 line_start=0.0 rotate=0 rotate_line=0 page_shift=0 homophone=0 silent=0.1 ending_pos=1 burst=0.0 unit=letters jitter=0.1 joint=1
+ 104 12/24  3/12 15/36  0.800  group=2 cores=10 ending_from=letter prefix_from=line seam_prob=1.0 line_start=0.5 rotate=2 rotate_line=0 page_shift=0 homophone=0 silent=0.2 ending_pos=1 burst=0.05 unit=letters jitter=0.0 joint=1
+ 109 11/24  3/12 14/36  0.955  group=3 cores=100 ending_from=letter prefix_from=book seam_prob=1.0 line_start=0.5 rotate=1 rotate_line=0 page_shift=0 homophone=1 silent=0.1 ending_pos=0 burst=0.1 unit=word jitter=0.2 joint=1
+ 116 11/24  3/12 14/36  0.955  group=3 cores=100 ending_from=letter prefix_from=book seam_prob=1.0 line_start=0.25 rotate=0 rotate_line=1 page_shift=1 homophone=0 silent=0.1 ending_pos=0 burst=0.0 unit=word jitter=0.1 joint=0
+ 117 10/24  3/12 13/36  0.952  group=2 cores=100 ending_from=letter prefix_from=seam seam_prob=0.8 line_start=0.25 rotate=3 rotate_line=0 page_shift=1 homophone=0 silent=0.2 ending_pos=0 burst=0.1 unit=word jitter=0.1 joint=1
+ 119 10/24  3/12 13/36  0.878  group=3 cores=25 ending_from=page prefix_from=letter seam_prob=0.6 line_start=0.0 rotate=1 rotate_line=1 page_shift=0 homophone=1 silent=0.1 ending_pos=1 burst=0.05 unit=word jitter=0.2 joint=1
+ 110 11/24  2/12 13/36  0.877  group=3 cores=25 ending_from=letter prefix_from=line seam_prob=1.0 line_start=0.5 rotate=0 rotate_line=0 page_shift=0 homophone=0 silent=0.2 ending_pos=0 burst=0.0 unit=letters jitter=0.0 joint=1
+ 102 11/24  1/12 12/36  0.955  group=3 cores=100 ending_from=letter prefix_from=book seam_prob=0.8 line_start=0.25 rotate=2 rotate_line=0 page_shift=1 homophone=1 silent=0.2 ending_pos=0 burst=0.05 unit=word jitter=0.2 joint=1
+all measures inside: 12 to 20, median 15.5; OPT 10 to 16, median 11.5; VAL 1 to 6, median 4.0; coverage 0.800 to 0.955, median 0.927
+parameter values among the best 8 programs: group {'3': 3, '2': 3}; cores {'100': 4, '10': 2}; ending_from {'seam': 5, 'letter': 2}; prefix_from {'none': 3, 'seam': 2}; seam_prob {'0.8': 4, '1.0': 4}; line_start {'0.25': 4, '0.5': 3}; rotate {'0': 3, '1': 2}; rotate_line {'0': 5, '1': 3}; page_shift {'0': 7, '1': 1}; homophone {'1': 5, '0': 3}; silent {'0.2': 4, '0.1': 3}; ending_pos {'0': 7, '1': 1}; burst {'0.0': 6, '0.05': 2}; unit {'word': 4, 'letters': 4}; jitter {'0.1': 4, '0.2': 4}; joint {'1': 8}
+measures outside most often (runs): four commonest cores (below) 24; front ~ back piece (bits) (below) 24; ABA vs last-glyph chain (below) 22; last glyph / word as predictor (above) 20; frequent words in bursts (below) 20; outside the pattern (above) 20; top-10 word coverage (below) 19; hapax share (below) 17; of them once (below) 17; ending climate (mbit) (below) 16; sheet -> back piece (bits) (below) 16; ending -> next core (bits) (below) 15
+
+== reference plant: 8 seeds, 400 moves, ceiling 33/36
+seed   OPT   VAL   all  cover  program
+ 103 23/24 11/12 34/36  0.978  group=2 cores=100 ending_from=counter prefix_from=seam seam_prob=0.6 line_start=0.0 rotate=3 rotate_line=0 page_shift=1 homophone=1 silent=0.2 ending_pos=0 burst=0.05 unit=word jitter=0.0 joint=0
+ 104 23/24 11/12 34/36  0.967  group=2 cores=25 ending_from=counter prefix_from=none seam_prob=0.8 line_start=0.0 rotate=1 rotate_line=0 page_shift=0 homophone=0 silent=0.0 ending_pos=0 burst=0.0 unit=word jitter=0.1 joint=0
+ 107 22/24 11/12 33/36  1.000  group=1 cores=100 ending_from=page prefix_from=letter seam_prob=0.8 line_start=0.25 rotate=3 rotate_line=1 page_shift=1 homophone=0 silent=0.2 ending_pos=1 burst=0.1 unit=letters jitter=0.2 joint=0
+ 102 20/24 12/12 32/36  0.964  group=3 cores=100 ending_from=seam prefix_from=none seam_prob=1.0 line_start=0.25 rotate=2 rotate_line=1 page_shift=0 homophone=1 silent=0.2 ending_pos=1 burst=0.05 unit=letters jitter=0.0 joint=1
+ 106 23/24  9/12 32/36  0.959  group=2 cores=100 ending_from=letter prefix_from=line seam_prob=0.8 line_start=0.25 rotate=2 rotate_line=1 page_shift=0 homophone=0 silent=0.1 ending_pos=1 burst=0.05 unit=word jitter=0.2 joint=1
+ 101 14/24  8/12 22/36  1.000  group=3 cores=50 ending_from=page prefix_from=line seam_prob=0.6 line_start=0.5 rotate=1 rotate_line=1 page_shift=0 homophone=1 silent=0.0 ending_pos=1 burst=0.1 unit=letters jitter=0.0 joint=1
+ 105 14/24  3/12 17/36  0.958  group=1 cores=100 ending_from=seam prefix_from=none seam_prob=1.0 line_start=0.25 rotate=1 rotate_line=1 page_shift=0 homophone=1 silent=0.1 ending_pos=0 burst=0.0 unit=word jitter=0.1 joint=1
+ 108 12/24  2/12 14/36  1.000  group=2 cores=10 ending_from=seam prefix_from=letter seam_prob=1.0 line_start=0.0 rotate=1 rotate_line=1 page_shift=1 homophone=0 silent=0.0 ending_pos=0 burst=0.0 unit=word jitter=0.0 joint=0
+all measures inside: 14 to 34, median 32.0; OPT 12 to 23, median 21.0; VAL 2 to 12, median 10.0; coverage 0.958 to 1.000, median 0.972
+control passed: 5 of 8; parameters equal to the plant's: 6 to 14, median 10.0 of 16
+parameter values among the best 3 programs: group {'2': 2, '1': 1}; cores {'100': 2, '25': 1}; ending_from {'counter': 2, 'page': 1}; prefix_from {'seam': 1, 'none': 1}; seam_prob {'0.8': 2, '0.6': 1}; line_start {'0.0': 2, '0.25': 1}; rotate {'3': 2, '1': 1}; rotate_line {'0': 2, '1': 1}; page_shift {'1': 2, '0': 1}; homophone {'0': 2, '1': 1}; silent {'0.2': 2, '0.0': 1}; ending_pos {'0': 2, '1': 1}; burst {'0.05': 1, '0.0': 1}; unit {'word': 2, 'letters': 1}; jitter {'0.0': 1, '0.1': 1}; joint {'0': 3}
+measures outside most often (runs): ending agreement (neighbours) (above) 3; four commonest cores (below) 3; outside the pattern (above) 3; word boundary coupling (below) 2; coupling inside line (mbit) (below) 2; Zipf top-20 length ratio (below) 2; k-stems: qok after -y (below) 2; repeated bigrams vs shuffled (above) 2; word-bigram gain (bits) (below) 2; ending -> next core (bits) (above) 2; seam (bits) (below) 2; once: line start / inside (below) 2
+
+== reference shuffled: 8 seeds, 400 moves, ceiling 34/36
+seed   OPT   VAL   all  cover  program
+ 106 11/24  6/12 17/36  0.261  group=1 cores=25 ending_from=letter prefix_from=letter seam_prob=1.0 line_start=0.0 rotate=0 rotate_line=0 page_shift=1 homophone=1 silent=0.2 ending_pos=1 burst=0.1 unit=word jitter=0.0 joint=0
+ 108 12/24  4/12 16/36  0.260  group=2 cores=25 ending_from=letter prefix_from=letter seam_prob=0.8 line_start=0.0 rotate=0 rotate_line=1 page_shift=0 homophone=0 silent=0.2 ending_pos=1 burst=0.1 unit=word jitter=0.1 joint=0
+ 102 12/24  3/12 15/36  0.294  group=2 cores=100 ending_from=counter prefix_from=letter seam_prob=0.6 line_start=0.0 rotate=1 rotate_line=0 page_shift=1 homophone=1 silent=0.1 ending_pos=0 burst=0.0 unit=letters jitter=0.2 joint=1
+ 101 12/24  3/12 15/36  0.173  group=3 cores=10 ending_from=counter prefix_from=line seam_prob=0.6 line_start=0.0 rotate=2 rotate_line=0 page_shift=0 homophone=1 silent=0.0 ending_pos=1 burst=0.1 unit=letters jitter=0.0 joint=0
+ 104 11/24  2/12 13/36  0.241  group=2 cores=10 ending_from=letter prefix_from=seam seam_prob=0.6 line_start=0.25 rotate=2 rotate_line=1 page_shift=1 homophone=1 silent=0.1 ending_pos=0 burst=0.05 unit=letters jitter=0.0 joint=0
+ 103 10/24  2/12 12/36  0.258  group=3 cores=25 ending_from=letter prefix_from=letter seam_prob=0.8 line_start=0.0 rotate=2 rotate_line=0 page_shift=0 homophone=1 silent=0.2 ending_pos=0 burst=0.05 unit=letters jitter=0.0 joint=1
+ 105  9/24  2/12 11/36  0.312  group=2 cores=100 ending_from=page prefix_from=letter seam_prob=0.6 line_start=0.5 rotate=3 rotate_line=0 page_shift=0 homophone=1 silent=0.0 ending_pos=0 burst=0.05 unit=word jitter=0.1 joint=1
+ 107  9/24  1/12 10/36  0.210  group=1 cores=10 ending_from=counter prefix_from=seam seam_prob=0.6 line_start=0.0 rotate=0 rotate_line=0 page_shift=1 homophone=0 silent=0.2 ending_pos=0 burst=0.05 unit=letters jitter=0.1 joint=0
+all measures inside: 10 to 17, median 14.0; OPT 9 to 12, median 11.0; VAL 1 to 6, median 2.5; coverage 0.173 to 0.312, median 0.259
+parameter values among the best 3 programs: group {'2': 2, '1': 1}; cores {'25': 2, '100': 1}; ending_from {'letter': 2, 'counter': 1}; prefix_from {'letter': 3}; seam_prob {'1.0': 1, '0.8': 1}; line_start {'0.0': 3}; rotate {'0': 2, '1': 1}; rotate_line {'0': 2, '1': 1}; page_shift {'1': 2, '0': 1}; homophone {'1': 2, '0': 1}; silent {'0.2': 2, '0.1': 1}; ending_pos {'1': 2, '0': 1}; burst {'0.1': 2, '0.0': 1}; unit {'word': 2, 'letters': 1}; jitter {'0.0': 1, '0.1': 1}; joint {'0': 2, '1': 1}
+measures outside most often (runs): bits per glyph (below) 8; positional rigidity (above) 8; hapax share (below) 7; Zipf top-20 length ratio (above) 7; different words in 9000 (below) 7; of them once (below) 7; words written once (below) 7; outside the pattern (below) 7; type/token (9000 words) (below) 6; word entropy (bits) (below) 6; ending climate (mbit) (below) 6; four commonest cores (above) 6

@@ -1484,6 +1484,17 @@ Otázka: napíše zařízení kostry vůbec slova rukopisu, a když ano, má jeh
 
 ## 13. Generátory a síto faktů
 
+
+### Slotový stroj s obsahem nedosáhne tvaru rukopisu (I136)
+
+Otázka: napíše nějaký malý stroj, který nese otevřený text (stará francouzština), text tvaru rukopisu, když slovo skládá jako předpona + jádro + koncovka ze sad, písmena volí jádro (se skupinou i koncovku nebo předponu) a šev, místo v řádku a stránka nastavují zbytek? Žíhání nad 16 parametry proti 36 měrám s rozsahy z tréninkové půlky knihy (24 měr řídí, 12 odložených), strop = liché stránky 34/36; kolo 1 se 13 parametry, kolo 2 navíc jednotka slovo, kolísání `e`/`i`, sdružené `qo`/`o` před `k`-jádrem po `-y`/`-n` ([rodina](rodiny/stroj_slotovy.md)).
+
+**Výsledek: ne.** Proti rukopisu kolo 1 10 až 16 měr z 36 (medián 14, 24 seedů po 600 tazích), kolo 2 12 až 20 (medián 15,5); nejlepší 20/36 = 16/24 řídících + 4/12 odložených, pokrytí slov 0,952 (jednotka slovo, 100 jader, šev kola 0,8, koncovka podle písmene, sdružené `qo`/`o`, kolísání 0,1, nastavení po stránce). Proti rozsahům z knihy se zamíchanými glyfy uvnitř slov (nula) 12 až 17 a 10 až 17 (medián 13,5 a 14). Kontrola zasazeným strojem: 4 z 8 a 5 z 8 seedů dojde na ≥ 30/36 (až 35), medián všech měr 28,5 a 32. Blokuje ve všech 24 seedech kola 2: čtyři nejčastější jádra pod 0,65 a vazba předpona × koncovka pod 0,62 bitu (24/24), návrat ob jedno 0 proti 1,8 až 2,2 (22), poslední znak předpovídá slovo nad 1,24 (20), shluky častých slov 1,0 proti 1,55 až 1,89 (20), „mimo vzorec“ nad 0,10 (20), deset nejčastějších slov pod 29 % (19), hapaxy pod 57 % (17); v kole 1 navíc `qok` po `-y` a `ok` po `-n` (24/24), klima koncovek a obliba archu (24/24), předpona před `ch`-jádrem (22). Obsah z jazyka dává buď málo opakování, nebo moc pořadí slov (0,13 bitu proti ≤ 0,034); rukopis má strmou hlavu slovníku se shluky a žádné pořadí naráz, a sloty uvnitř slova nejsou nezávislé.
+
+**Meze:** sady jader, koncovek a předpon z tréninkové půlky knihy, z kola jen šev prstenců 1 a 3; jeden jazyk; 600 tahů na seed; 36 měr, odložených 12 dosáhlo nejvýš 6; kontrola prošla jen v části seedů (žíhání uvízne).
+
+**Soubory:** `scripts/wheel_assembly.py`, `scripts/wheel_assembly_summary.py`, `tests/test_wheel_assembly.py`, `data/wheel_assembly_run.txt`, `data/wheel_assembly_summary_run.txt`, [rodina](rodiny/stroj_slotovy.md), FAKTA I136.
+
 ### Síto faktů
 **Výsledek:** **platí.** Obě půlky Voynichu B projdou 21 z 21 faktů, prostá italština 2.
 

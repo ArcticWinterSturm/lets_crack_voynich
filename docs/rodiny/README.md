@@ -8,6 +8,7 @@ Každé číslo se čte jako odstup od **nuly**: tentýž výpočet na kole, jeh
 
 | datum | rodina | otázka jednou větou | verdikt | stránka |
 |---|---|---|---|---|
+| 19. 10. | Slotový stroj s obsahem (kolo-assembly dopředu) | Napíše nějaký malý stroj, který nese starou francouzštinu (slovo = předpona + jádro + koncovka ze sad, šev, místo v řádku, stránka), text tvaru rukopisu? | **ne**: nejvýš 20 z 36 měr (medián 15,5 ve 24 seedech), proti textu se zamíchanými glyfy 14, strop rukopisu 34; kontrola zasazeným strojem 5 z 8; blokuje strmá hlava slovníku se shluky a vazba sloty uvnitř slova | [stroj_slotovy](stroj_slotovy.md) |
 | 16. až 19. 10. | Kostra kola se stavem | Poskládá jeden postup z dílů kola, kde se mění jen nastavení, rukopis nebo nápis latinkou na f66r? | **ne**: dopředná brána 0 z 384 zařízení (I135; nenapíše slova knihy, nebo šifra nemá tvar knihy), patra 1 až 3 nemají co měřit; slovo jako jednotka a nápis na f66r ne (0 z 2 950 272 a 0 z 11 801 088 konfigurací); zbývá jen patro 4 (nápis f66r se substituční tabulkou) | [kostra](kostra.md) |
 | 16. až 17. 10. | Stateful Wheel na f66r | Složí kolo, které se otáčí během psaní, z latinky `u en mue clef` nápis nad ní? | **ne**: 715 ze 715 kusů, 0 z 3 881 740 016 konfigurací slitě a 0 z 7 309 770 160 po slovech | [stateful_wheel](stateful_wheel.md) |
 | 16. 10. | Síto se stavem a otisky | Dostane francouzština kolem, které se otáčí během psaní, tvar a otisky rukopisu? | **slabé**: nic nad nulou, kontrola jen s pevným startem řádku | [sito_stavove](sito_stavove.md) |
