@@ -25,7 +25,7 @@ def test_a_mutation_changes_exactly_one_parameter_inside_its_domain():
         assert getattr(after, changed[0]) in wa.DOMAINS[changed[0]]
 
 
-@pytest.mark.parametrize("program", [wa.Program(), wa.Program(group=3, prefix_from="letter", ending_from="counter", homophone=1, silent=0.2, burst=0.1), wa.Program(group=1, prefix_from="line", ending_from="page", cores=10)])
+@pytest.mark.parametrize("program", [wa.Program(), wa.Program(group=3, prefix_from="letter", ending_from="counter", homophone=1, silent=0.2, burst=0.1), wa.Program(group=1, prefix_from="line", ending_from="page", cores=10), wa.Program(steer="walk", choices=1, step=1, home=0.4, page_shift=1, unit="word"), wa.Program(steer="walk", choices=4, step=0, home=0.0, cores=100)])
 def test_the_machine_writes_only_what_its_tables_hold(tables, program):
     text = wa.encipher(program, tables, random.Random(1))
     words = Counter(w for paragraph in text for line in paragraph for w in line)
@@ -46,3 +46,16 @@ def test_shuffled_glyphs_keep_the_lengths():
     out = wa.glyphs_shuffled(text, random.Random(5))
     assert [len(w) for w in out[0][0]] == [4, 4]
     assert sorted(out[0][0][0]) == sorted(("q", "o", "k", "y"))
+
+
+def test_a_walk_with_one_choice_carries_no_content(tables):
+    """choices=1 leaves the plain unit nothing to choose; choices=4 lets it use all four moves."""
+    rng = random.Random(7)
+    units = wa.plain_words(300, rng)
+    key = wa.key_by_rank(units, 50, len(tables.endings), len(tables.prefixes))
+    one = wa.Program(steer="walk", choices=1, unit="word")
+    four = wa.Program(steer="walk", choices=4, unit="word")
+    assert {wa.choice_of(u, key, one) for u in units} == {0}
+    assert {wa.choice_of(u, key, four) for u in units} == {0, 1, 2, 3}
+    assert wa.bits_per_word(one) == 0.0
+    assert wa.bits_per_word(four) == 2.0

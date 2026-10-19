@@ -9,7 +9,7 @@ locality (bursts, paragraph colour, sheet) and the k-stems after -y / -n (data/k
 pick the core (and with a bigger group the ending or the prefix) through a key; the seam, the place in the line
 and the page set what the letters do not.
 
-Machine  Program (13 parameters, every one a hypothesis readable in words):
+Machine  Program (20 parameters, every one a hypothesis readable in words):
          group        plain letters per written word: 1, 2, 3
          cores        size of the core table: the CORES commonest cores of the training half (word_parts.split)
          ending_from  letter (the 2nd letter of the group), counter (place in the line), seam (the last glyph of
@@ -35,6 +35,17 @@ Machine  Program (13 parameters, every one a hypothesis readable in words):
                       more or less (0, 0.1, 0.2): the long tail of rare variants
          joint        the prefix is chosen together with the core after the seam: a `k` core after a word in -y
                       takes qo (60 %), after -n takes o (80 %), as the k-stems of the book do (I95); 0 or 1
+         steer        key (above: the plain unit picks the core through the key) or walk (the machine walks the
+                      core table and the plain unit only CHOOSES among the next `choices` cores: the content is a
+                      thin stream of log2(choices) bits per word, the vocabulary, its head and its bursts come from
+                      the walk; a reply to I136, where content by letter or by word gave either too little
+                      repetition or too much word order)
+         choices      1, 2, 3, 4 cores the plain unit chooses among in a walk (1 = no content at all, the null end
+                      of the scale)
+         step         the walk moves 0 or 1 core on by itself before the choice is added
+         home         share of words where the walk returns to the page's home core (0, 0.2, 0.4); the home is a
+                      rank drawn geometrically per page (HOME_SHAPE), so the common cores stay common in the whole
+                      book while every page keeps its own favourites (locality)
 Tables   from the TRAINING half of language B (even pages, careful stack, free variants merged, as the metrics
          read it): the commonest cores, the 16 endings of word_parts and the empty ending, the 7 prefixes; the
          seam table of rings 1 and 3 of the wheel (kostra.seam_tables). Keys are by use: the commonest plain
@@ -108,7 +119,12 @@ DOMAINS = {
     "unit": ("letters", "word"),
     "jitter": (0.0, 0.1, 0.2),
     "joint": (0, 1),
+    "steer": ("key", "walk"),
+    "choices": (1, 2, 3, 4),
+    "step": (0, 1),
+    "home": (0.0, 0.2, 0.4),
 }
+HOME_SHAPE = 0.3
 
 Word = tuple[str, ...]
 Text = list[list[list[Word]]]
@@ -132,6 +148,10 @@ class Program:
     unit: str = "letters"
     jitter: float = 0.0
     joint: int = 0
+    steer: str = "key"
+    choices: int = 2
+    step: int = 1
+    home: float = 0.2
 
     def __str__(self) -> str:
         return " ".join(f"{f.name}={getattr(self, f.name)}" for f in fields(self))
@@ -234,6 +254,7 @@ def report(best: Program, tables: Tables, ref: Reference, plant: Program | None)
     r = judge(text, best, tables, ref)
     print(f"best: {best}")
     print(f"best: OPT {r['opt']}/{len(ref.opt)}, VAL {r['val']}/{len(ref.val)}, all {r['all']}/{len(ref.bounds)} (ceiling {ref.ceiling}), coverage {r['coverage']:.3f}")
+    print(f"best: content {bits_per_word(best):.2f} bits per written word")
     if plant is not None:
         same = [f.name for f in fields(Program) if getattr(best, f.name) == getattr(plant, f.name)]
         print(f"control: {'PASSED' if r['all'] >= PLANT_PASS else 'FAILED'} ({r['all']} of {len(ref.bounds)}, needs {PLANT_PASS}); parameters equal to the plant's: {len(same)} of {len(DOMAINS)} ({' '.join(same)})")
@@ -300,11 +321,14 @@ def encipher(program: Program, tables: Tables, rng: random.Random) -> Text:
     out: Text = []
     for page_index, paragraph in enumerate(layout):
         page_setting = rng.randrange(len(cores)) if program.page_shift else 0
+        page_home = home_of(len(cores), rng) if program.page_shift else 0
         setting = page_setting
+        position = page_home
         lines_out = []
         for line_index, size in enumerate(paragraph):
             if program.rotate_line:
                 setting = (page_setting + line_index) % len(cores)
+                position = page_home
             line: list[Word] = []
             previous_letter = ""
             for place in range(size):
@@ -316,7 +340,13 @@ def encipher(program: Program, tables: Tables, rng: random.Random) -> Text:
                     line.append(line[-1])
                     continue
 
-                word = written_word(group, previous_letter, line, place, size, line_index, setting, page_setting, cores, key, program, tables, rng)
+                walked = None
+                if program.steer == "walk":
+                    if rng.random() < program.home:
+                        position = page_home
+                    position = (position + program.step + choice_of(group, key, program)) % len(cores)
+                    walked = position
+                word = written_word(group, previous_letter, line, place, size, line_index, setting, page_setting, cores, key, program, tables, rng, walked)
                 previous_letter = group[-1]
                 setting = (setting + program.rotate) % len(cores)
                 if word:
@@ -330,15 +360,29 @@ def encipher(program: Program, tables: Tables, rng: random.Random) -> Text:
     return out
 
 
-def written_word(group: str, previous_letter: str, line: list[Word], place: int, size: int, line_index: int, setting: int, page_setting: int, cores: list[Word], key: dict, program: Program, tables: Tables, rng: random.Random) -> Word:
-    """One written word: the core from the first letter, the ending and the prefix from a letter or from the state."""
+def home_of(n_cores: int, rng: random.Random) -> int:
+    """A page's home core: a rank drawn geometrically, so most pages live near the head of the table."""
+    rank = 0
+    while rng.random() >= HOME_SHAPE and rank < n_cores - 1:
+        rank += 1
+    return rank
+
+
+def choice_of(group: str, key: dict, program: Program) -> int:
+    """The plain unit's choice among the next cores of a walk: its key index modulo the number of choices."""
+    first = group if program.unit == "word" else group[0]
+    return key[first][0] % program.choices
+
+
+def written_word(group: str, previous_letter: str, line: list[Word], place: int, size: int, line_index: int, setting: int, page_setting: int, cores: list[Word], key: dict, program: Program, tables: Tables, rng: random.Random, walked: int | None = None) -> Word:
+    """One written word: the core from the first letter (or from the walk), the ending and the prefix from a letter or from the state."""
     core: Word = ()
     first = group if program.unit == "word" else group[0]
     second = group if program.unit == "word" else (group[1] if len(group) >= 2 else "")
     last = group if program.unit == "word" else group[-1]
     if rng.random() >= program.silent:
         index = key[first][1] if program.homophone and previous_letter and ord(previous_letter[-1]) % 2 else key[first][0]
-        core = cores[(index + setting) % len(cores)]
+        core = cores[walked] if walked is not None else cores[(index + setting) % len(cores)]
 
     quarter = (place * LINE_QUARTERS) // max(1, size)
     endings = tables.endings
@@ -372,6 +416,15 @@ def written_word(group: str, previous_letter: str, line: list[Word], place: int,
     if program.jitter and word and rng.random() < program.jitter:
         word = jittered(word, rng)
     return word
+
+
+def bits_per_word(program: Program) -> float:
+    """How much plain information one written word carries: log2 of the choices in a walk, else the letters' share of the key."""
+    if program.steer == "walk":
+        return math.log2(program.choices)
+    if program.unit == "word":
+        return math.log2(program.cores)
+    return program.group * math.log2(program.cores) * (1 - program.silent)
 
 
 def jittered(word: Word, rng: random.Random) -> Word:
