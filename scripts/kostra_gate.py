@@ -110,11 +110,15 @@ def skeletons_of(args: argparse.Namespace) -> list[kostra.Skeleton]:
 def judge(sk: kostra.Skeleton, rng: random.Random) -> dict:
     """Coverage of the manuscript, the noisy plant's coverage as the threshold, the shape of the plant; the verdict."""
     device = kostra.Device(sk)
+    lo, hi = kostra.GROUPS[sk.group]
+    if not holds_the_alphabet(device):
+        one, any_setting = coverage(device, manuscript_words(sk.form, sk.q, sk.pf, sk.rs), 1, hi)
+        return {"one": one, "any": any_setting, "noisy": None, "threshold": None, "empty": True, "shape": [], "measures": 0, "verdict": "OUT", "items": len(device.writing)}
+
     ref = reference(sk.form, sk.q, sk.pf, sk.rs)
     layout = kostra.shape(kostra.manuscript(sk.form, sk.q, sk.pf, sk.rs)[:PAGES])
     text, key, empty = plant(device, sk, layout, rng)
 
-    lo, hi = kostra.GROUPS[sk.group]
     if empty:
         lo = 1
     one, any_setting = coverage(device, manuscript_words(sk.form, sk.q, sk.pf, sk.rs), lo, hi)
@@ -125,8 +129,7 @@ def judge(sk: kostra.Skeleton, rng: random.Random) -> dict:
     shape: list[tuple[int, int, list[int]]] = []
     for k in rng.sample(steps, min(STEPS, len(steps))):
         stepped, _, _ = plant(device, replace(sk, step=k, empty=empty), layout, rng, key)
-        nulls = [shape_inside(plant(kostra.shuffled_device(sk, seed), replace(sk, step=k), layout, rng)[0], ref) for seed in range(1, NULLS + 1)]
-        shape.append((shape_inside(stepped, ref), k, nulls))
+        shape.append((shape_inside(stepped, ref), k, null_shapes(sk, k, layout, rng, ref)))
     shape.sort(reverse=True)
 
     verdict = "IN" if one >= threshold else "OUT"
@@ -134,14 +137,33 @@ def judge(sk: kostra.Skeleton, rng: random.Random) -> dict:
 
 
 def line_of(sk: kostra.Skeleton, r: dict) -> str:
+    head = f"{sk.device_name} g{sk.group} {sk.form} pf {sk.pf} rs {sk.rs} q {sk.q}: coverage one {r['one']:.3f} any {r['any']:.3f}"
+    if r["threshold"] is None:
+        return f"{head} | no plant: {r['items']} items write, {len(kostra.plain_alphabet())} letters | OUT: cannot hold the alphabet"
+
     best, k, nulls = r["shape"][0]
     steps = " ".join(f"k{k}:{inside}" for inside, k, _ in r["shape"])
     reason = f"cannot write {100 * (1 - r['one']):.1f} % of the words" if r["verdict"] == "OUT" else "goes to the floors"
     return (
-        f"{sk.device_name} g{sk.group} {sk.form} pf {sk.pf} rs {sk.rs} q {sk.q}: coverage one {r['one']:.3f} any {r['any']:.3f}"
-        f" | noisy plant {r['noisy']:.3f} threshold {r['threshold']:.3f} | shape {best}/{r['measures']} ({steps}; null {' '.join(map(str, nulls))}; e{int(r['empty'])})"
-        f" | {r['verdict']}: {reason}"
+        f"{head} | noisy plant {r['noisy']:.3f} threshold {r['threshold']:.3f}"
+        f" | shape {best}/{r['measures']} ({steps}; null {' '.join(map(str, nulls))}; e{int(r['empty'])}) | {r['verdict']}: {reason}"
     )
+
+
+def null_shapes(sk: kostra.Skeleton, k: int, layout: list, rng: random.Random, ref: Reference) -> list[int]:
+    """The shape count of the plain text enciphered on NULLS shuffled wheels at step k; a shuffled wheel that cannot hold the alphabet is skipped."""
+    out = []
+    for seed in range(1, NULLS + 1):
+        null_device = kostra.shuffled_device(sk, seed)
+        if not holds_the_alphabet(null_device):
+            continue
+        out.append(shape_inside(plant(null_device, replace(sk, step=k), layout, rng)[0], ref))
+    return out
+
+
+def holds_the_alphabet(device: kostra.Device) -> bool:
+    """Whether the device has an item for every plain letter, silent letters allowed (else no key, no plant)."""
+    return len(device.writing) >= len(kostra.plain_alphabet())
 
 
 @lru_cache(maxsize=8)

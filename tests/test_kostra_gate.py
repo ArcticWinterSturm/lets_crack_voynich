@@ -49,6 +49,11 @@ def test_a_word_outside_the_group_does_not_count():
     assert one_narrow < one_wide
 
 
+def test_a_device_that_writes_nothing_cannot_hold_the_alphabet():
+    assert not gate.holds_the_alphabet(kostra.Device(kostra.Skeleton(2, "23", "copy", 4, "proj_below", "vword", 1)))
+    assert gate.holds_the_alphabet(kostra.Device(kostra.Skeleton(2, "23", "copy", 3, "whole", "vword", 1, reach="nearest")))
+
+
 @pytest.mark.integration
 def test_four_whole_items_per_word_cover_almost_none_of_the_manuscript():
     sk = kostra.Skeleton(2, "23", "copy", 3, "whole", "vword", 1, group="4", form="A", reach="nearest")
