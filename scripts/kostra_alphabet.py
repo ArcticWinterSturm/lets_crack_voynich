@@ -655,7 +655,7 @@ def write_jobs(silent: str = "none") -> None:
         for lang in LANGS:
             line = row.replace(f"{p1.FAMILY}: --job {p1.FAMILY}_{shard}", f"{FAMILY}: --job {JOBS_FAMILY}_{lang}_{shard}{tag}").replace(" --ring", f" --lang {lang} --ring", 1)
             nearest.append(line + floor2 + " --turns vword --empties no" + option)
-    check = f"{FAMILY}: --job {JOBS_FAMILY}_check_nearest{tag} --lang latin --ring 2 --cut 23 --family copy --out 4 --emit whole --reach nearest --group 2-4 --form B --turns vword --empties no --check{option}"
+    check = f"{FAMILY}: --job {JOBS_FAMILY}_check_nearest{kostra.READING_TAG}{tag} --lang latin --ring 2 --cut 23 --family copy --out 4 --emit whole --reach nearest --group 2-4 --form B --turns vword --empties no --check{option}"
     path = jobs_file(silent)
     set_text = "" if not tag else f", silent set {silent}"
     path.write_text(
