@@ -3,12 +3,12 @@ The breakers' operations page, one static HTML file that reloads itself every 30
 live architecture picture (the controller, rfox_api's queue, kv and metrics, the machines with a honeycomb per core, the control
 plane's last order, read in one request), the machines (slots, memory,
 beat, pause) with their cores as a honeycomb, the core time and the queue over 24 hours, what runs where. Then
-the families: a family is a program and its phase and variant taken from the job name (family_of_name:
-`kostra p2`, `kostra p2 e1`, `f66r`), one table row each for those running or waiting, in the order the
+the families: a family is what docs/rodiny/rodiny.toml says (the first pattern that matches the job name,
+family_of_name: `kostra_p2v2_s8`, `hruba_cap1`, `f66r`; a name no pattern matches shows on top as an unregistered family), one table row each for those running or waiting, in the order the
 runners get to them (the topics in `voynich/priorita` order, then queue order): what runs on which machine,
 what waits under which topic, done / all, the last done, DLQ, the write-up in docs/rodiny. Done is counted
 from checkpoint names alone (the store's list and data/checkpoints); the numbers so far are read from the
-checkpoints only for an active family of a program that carries them (PROGRAMS). Finished families fold below.
+checkpoints only for an active family the registry marks with `numbers`. Finished families fold below.
 
 Cost: a checkpoint of an active family is summarised once per (path, mtime, size) into SUMMARY_CACHE (summarize);
 a store copy is downloaded into lamac_view's CHECKPOINT_CACHE only when lamac_view.cache_is_due says so,
@@ -35,6 +35,7 @@ import json
 import math
 import time
 import base64
+import tomllib
 import argparse
 import textwrap
 import functools
@@ -86,35 +87,29 @@ FLOW_ORDER_ARGUMENT = 16
 
 
 FAMILY_DOCS = Path(__file__).resolve().parent.parent / "docs" / "rodiny"
-PHASE = re.compile(r"(p\d+[a-z]*?)([a-z]\d+)?")
-VARIANT = re.compile(r"e\d+")
-SETS = {"close", "weak"}
-TAGS = {"sv": "silent vowels"}
 JOB_OPTION = re.compile(r"--job (\S+)")
 SHARDS = re.compile(r"\d+of(\d+)")
 
 
+HRUBA_OPTION = re.compile(r"--([a-z-]+) (?!--)(\S+)")
+HRUBA_PLANT = re.compile(r"--plant\b")
+UNREGISTERED = "unregistered: "
+FAMILY_FIELDS = {"id", "pattern", "title", "writeup", "status", "note", "numbers"}
+FAMILY_STATUSES = ("reads", "control", "old")
+REGISTRY = FAMILY_DOCS / "rodiny.toml"
+
+
 @dataclass(frozen=True)
-class Program:
-    """What the page knows of a breaker program: its title, its write-up docs/rodiny/<writeup>.md, whether its checkpoints carry numbers worth summarising."""
+class Family:
+    """One family of the registry docs/rodiny/rodiny.toml: which job names it takes, its title, its write-up docs/rodiny/<writeup>.md, what it is (reads, control, old), whether its checkpoints carry numbers worth summarising."""
 
+    id: str
+    pattern: re.Pattern
     title: str
+    status: str
     writeup: str = ""
+    note: str = ""
     numbers: bool = False
-
-
-PROGRAMS = {
-    "kostra": Program("kostra", "kostra"),
-    "f66r": Program("Rosetta (f66r stateful)", "stateful_wheel", numbers=True),
-    "sitostav": Program("sieve with state (fingerprints)", "sito_stavove", numbers=True),
-    "sito": Program("sieve", "sito", numbers=True),
-    "solver": Program("reverse solver", "solver", numbers=True),
-    "hruba": Program("brute force", "hruba_sila", numbers=True),
-    "teorie": Program("theories of the wheel", "teorie", numbers=True),
-    "jadro": Program("word core", "jadro", numbers=True),
-    "try": Program("try (one-off scripts)"),
-}
-LINE_PROGRAMS = {"f66r_stateful": "f66r", "sito_stateful": "sitostav", "seam_constraints": "seamc", "try": "try"}
 
 
 @dataclass
@@ -178,6 +173,7 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "", 
     rates = family_rates(counts, families, generated) if counts else {}
     body = [
         header_html(view, running, generated, notice),
+        unregistered_html(families),
         flow_html(view, hosts, running, order, local, generated),
         machines_html(view, hosts, running),
         core_time_html(view, hosts),
@@ -211,54 +207,98 @@ def running_rows(view: StoreView) -> list[Row]:
 
 
 @functools.cache
+def load_registry(path: Path = REGISTRY) -> dict[str, Family]:
+    """
+    The registry of families, {id: Family} in the file's order (that order is the priority of the patterns).
+
+    Raises:
+        KeyError: A family lacks id, pattern, title or status.
+        ValueError: An unknown field, a repeated id or an unknown status.
+    """
+    registry: dict[str, Family] = {}
+    for entry in tomllib.loads(path.read_text(encoding="utf-8"))["family"]:
+        if unknown := set(entry) - FAMILY_FIELDS:
+            raise ValueError(f"{path}: family {entry.get('id')} has unknown fields {sorted(unknown)}")
+        family = Family(entry["id"], re.compile(entry["pattern"]), entry["title"], entry["status"], entry.get("writeup", ""), entry.get("note", ""), entry.get("numbers", False))
+        if family.id in registry:
+            raise ValueError(f"{path}: family {family.id} is listed twice")
+        if family.status not in FAMILY_STATUSES:
+            raise ValueError(f"{path}: family {family.id} has status {family.status!r}, expected one of {FAMILY_STATUSES}")
+        registry[family.id] = family
+    return registry
+
+
+@functools.cache
 def family_of_name(name: str) -> str:
     """
-    The family of a job name: its program (the first `_` token), and when the next token is a phase (`p1`,
-    `p1null`, `p4v`) the phase too, a variant glued to it or standing as a later token of its own (`e1`) after
-    it: `kostra_p2e1_k2…` and `kostra_p2_e1_k2…` are both `kostra p2 e1`, `f66r_k2_c23_3of625` is `f66r`.
-    A floor-1 set right after the phase (`kostra_p2v2_close_…` is `kostra p2 v2 close`) and a silent-letter tag
-    anywhere after it (`kostra_p3v2_ofr_…_sv` is `kostra p3 v2 sv`) make families of their own.
+    The id of the first family of the registry whose pattern matches the job name; no match gives
+    `unregistered: <prefix>`, which the page shows on top (the prefix: the program token and a phase token after it).
     """
+    for family in load_registry().values():
+        if family.pattern.match(name):
+            return family.id
+    return UNREGISTERED + unregistered_prefix(name)
+
+
+def unregistered_prefix(name: str) -> str:
+    """The program token of a job name and, when the next one is a short word with a number (`p9`, `o2`), that one too; not a shard (`3of20`)."""
     tokens = name.split("_")
-    parts, rest = [tokens[0]], tokens[1:]
-    if rest and (phase := PHASE.fullmatch(rest[0])):
-        parts += [p for p in phase.groups() if p]
-        if len(rest) > 1 and rest[1] in SETS:
-            parts.append(rest[1])
-        parts += [t for t in rest[1:] if VARIANT.fullmatch(t)]
-        parts += [t for t in rest[1:] if t in TAGS]
-    return " ".join(parts)
+    if len(tokens) > 1 and re.fullmatch(r"[a-z]+\d*", tokens[1]):
+        return "_".join(tokens[:2])
+    return tokens[0]
 
 
 def family_of_line(line: str) -> tuple[str, str | None]:
     """
     (family, job name or None) of a queue line, without lamac_queue.job_name (its import and shlex cost 1.5 s
-    for 6200 lines): the name from `--job`, else the family from the line's first token.
+    for 6200 lines): the name from `--job`, for a brute-force line the name its options make (as job_name does),
+    else the family from the line's first token.
     """
     if named := JOB_OPTION.search(line):
         return family_of_name(named.group(1)), named.group(1)
     first = line.split(maxsplit=1)[0].removesuffix(":") if line.strip() else "?"
-    return family_of_name(LINE_PROGRAMS.get(first, first)), None
+    if first == "hruba":
+        name = hruba_job_name(line)
+        return family_of_name(name), name
+    return family_of_name(first), None
 
 
-def program_of(family: str) -> Program | None:
-    return PROGRAMS.get(family.split(" ", 1)[0])
+def hruba_job_name(line: str) -> str:
+    """The job name of a `hruba:` line, as lamac_queue.job_name makes it: hruba_[plant_]<shard>of<shards>_<lang>[_<tag>]."""
+    values = dict(HRUBA_OPTION.findall(line))
+    tag = f"_{values['tag']}" if values.get("tag") else ""
+    plant = "plant_" if HRUBA_PLANT.search(line) else ""
+    return f"hruba_{plant}{values.get('shard', '0')}of{values.get('shards', '1')}_{values.get('lang', 'ofr')}{tag}"
+
+
+def registered(family: str) -> Family | None:
+    return load_registry().get(family)
 
 
 def family_title(family: str) -> str:
-    """The program's title with the family's phase and variant: `Rosetta (f66r stateful)`, `kostra p2 e1`, `kostra p3 v2 silent vowels`."""
-    program, _, rest = family.partition(" ")
-    known = PROGRAMS.get(program)
-    rest = " ".join(TAGS.get(t, t) for t in rest.split())
-    return " ".join(part for part in ((known.title if known else program), rest) if part)
+    """The registry's title of the family id; for a name no pattern matches `unregistered family: <prefix>`."""
+    if family.startswith(UNREGISTERED):
+        return "unregistered family: " + family.removeprefix(UNREGISTERED)
+    known = registered(family)
+    return known.title if known else family
 
 
 def family_writeup(family: str) -> str:
-    """The family's write-up link when its docs/rodiny file exists, else empty."""
-    known = program_of(family)
-    if not known or not known.writeup or not (FAMILY_DOCS / f"{known.writeup}.md").exists():
+    """The family's write-up link when the registry names a page, else empty."""
+    known = registered(family)
+    if not known or not known.writeup:
         return ""
     return f'<a href="{WRITEUPS}/{known.writeup}.html">write-up</a>'
+
+
+def unregistered_html(rows: dict[str, FamilyRow]) -> str:
+    """A warning line per unregistered family: its prefix and how many jobs wait, run, sit in the DLQ or are done; empty when the registry knows every name."""
+    lines = []
+    for key in sorted(k for k in rows if k.startswith(UNREGISTERED)):
+        r = rows[key]
+        jobs = sum(r.waiting.values()) + sum(r.running.values()) + r.dlq + len(r.done)
+        lines.append(f'<p class="line warn">{esc(family_title(key))}: {jobs:,} jobs (add a pattern to docs/rodiny/rodiny.toml)</p>')
+    return f"<section>{''.join(lines)}</section>" if lines else ""
 
 
 def run_order(view: StoreView) -> list[str]:
@@ -712,9 +752,9 @@ def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str],
         body = []
         for r in active:
             body.append(family_row(r, rates.get(r.key)))
-            known = program_of(r.key)
+            known = registered(r.key)
             if known and known.numbers and (r.running or r.first is not None):
-                numbers = family_numbers(list(family_checkpoints(view, r.key.split(" ", 1)[0] + "_", store_jobs, summaries).values()))
+                numbers = family_numbers(list(family_checkpoints(view, r.key, store_jobs, summaries).values()))
                 body += [f'<tr class="numbers"><td colspan="8">{esc(line)}</td></tr>' for line in numbers]
         out.append(f'<div class="scroll"><table class="families">{head}{"".join(body)}</table></div>')
     out.append(finished_families_html([r for r in rows.values() if not r.active]))
@@ -755,16 +795,18 @@ def ago(moment: float | None) -> str:
     return "–" if moment is None else duration(max(0.0, time.time() - moment) / 60) + " ago"
 
 
-def family_checkpoints(view: StoreView, prefix: str, store_jobs: list[str], summaries: Summaries) -> dict[str, dict]:
+def family_checkpoints(view: StoreView, family: str, store_jobs: list[str], summaries: Summaries) -> dict[str, dict]:
     """
-    {job: summary} of every checkpoint whose job starts with `prefix`, the local files (data/checkpoints and
-    zpracovano/) and the store's copies (refreshed when due); of two copies the finished one, else the one with more records.
+    {job: summary} of every checkpoint of the family (the jobs of its program that family_of_name puts in it), the
+    local files (data/checkpoints and zpracovano/) and the store's copies (refreshed when due); of two copies the
+    finished one, else the one with more records.
     """
-    in_store = [job for job in store_jobs if job.startswith(prefix)]
+    prefix = family.split("_", 1)[0] + "_"
+    in_store = [job for job in store_jobs if job.startswith(prefix) and family_of_name(job) == family]
     refresh_store_copies(view, in_store, summaries)
     paths = [lamac_view.cache_path(job) for job in in_store]
     for folder in ("checkpoints", "checkpoints/zpracovano"):
-        paths += [p for p in sorted((lamac_view.DATA / folder).glob(f"{prefix}*.json")) if ".sync-conflict-" not in p.name]
+        paths += [p for p in sorted((lamac_view.DATA / folder).glob(f"{prefix}*.json")) if ".sync-conflict-" not in p.name and family_of_name(p.name.removesuffix(".json")) == family]
 
     jobs: dict[str, dict] = {}
     for path in paths:

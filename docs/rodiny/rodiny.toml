@@ -1,0 +1,333 @@
+# Rejstřík rodin úloh poolu: jediná pravda o tom, co je rodina. Čte ho scripts/lamac_dashboard.py
+# (family_of_name, family_title), testy ho hlídají (tests/test_lamac_dashboard.py).
+#
+# Jedna tabulka [[family]] na rodinu, pořadí v souboru je priorita: bere se PRVNÍ shoda, takže
+# konkrétnější vzor patří nad obecnější. Pole:
+#   id       krátký unikátní klíč; začíná jménem programu (první token jména úlohy), podle něj se
+#            hledají checkpointy rodiny
+#   pattern  regex na jméno úlohy, hledá se od začátku jména (re.match)
+#   title    anglicky, srozumitelně, jde na dashboard
+#   writeup  stránka v docs/rodiny/ bez .md (prázdné = rodina nemá stránku)
+#   status   reads = luští, control = kontrola, old = staré / uzavřené, nehodnotí se
+#   note     volitelné, pro člověka
+#   numbers  true = dashboard čte z checkpointů aktivní rodiny souhrnná čísla
+# Jméno, které nesedí na žádný vzor, dashboard ukáže nahoře jako "unregistered family".
+
+# --- hrubá síla (lamac_hruba.py): tag = čtení + skóre s2 + cap, nepovinně pravidlo otáčení ---
+
+[[family]]
+id = "hruba_plant"
+pattern = '^hruba_plant_\d+of\d+_.*_s2(_|$)'
+title = "brute force controls"
+writeup = "hruba_sila"
+status = "control"
+note = "A planted program must come out first (FOUND, rank 1)."
+numbers = true
+
+[[family]]
+id = "hruba_ind"
+pattern = '^hruba_\d+of\d+_.*_s2_.*_ind(word)?(_|$)'
+title = "brute force, turns set by an indicator"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag segment ind or indword; ready ahead of the first queued jobs."
+numbers = true
+
+[[family]]
+id = "hruba_prevword"
+pattern = '^hruba_\d+of\d+_.*_s2_.*_prevword(_|$)'
+title = "brute force, turn from the previous word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag segment prevword; ready ahead of the first queued jobs."
+numbers = true
+
+[[family]]
+id = "hruba_glyph"
+pattern = '^hruba_\d+of\d+_.*_shglyph(_|$)'
+title = "brute force, text as written"
+writeup = "hruba_sila"
+status = "old"
+note = "The reading before 20 Oct (sh as one glyph)."
+numbers = true
+
+[[family]]
+id = "hruba_cap1"
+pattern = '^hruba_\d+of\d+_.*_s2_cap1(_|$)'
+title = "brute force, no homophones"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag shbench_open_s2_cap1: one letter per key cell."
+numbers = true
+
+[[family]]
+id = "hruba_cap2"
+pattern = '^hruba_\d+of\d+_.*_s2(?:$|_cap2(?:_|$))'
+title = "brute force, homophones"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag shbench_open_s2_cap2; a tag with s2 and no cap ran as cap 2."
+numbers = true
+
+[[family]]
+id = "hruba_old"
+pattern = '^hruba(_|$)'
+title = "brute force, old score"
+writeup = "hruba_sila"
+status = "old"
+note = "No s2 in the tag: the score that ranks a wrong key above the planted one."
+numbers = true
+
+# --- kostra (kostra*.py): patra p1 až p5; tag čtení _s8 = abeceda jednotek na malé mřížce, _sb = stará mřížka ---
+
+[[family]]
+id = "kostra_p1_check"
+pattern = '^kostra_p1_check(_|$)'
+title = "kostra p1 check"
+writeup = "kostra"
+status = "control"
+
+[[family]]
+id = "kostra_p1_s8"
+pattern = '^kostra_p1_.*_s8(_|$)'
+title = "kostra p1 small grid"
+writeup = "kostra"
+status = "old"
+note = "Floor 1 is not used as a sieve (cuts only ~12 % of the wrong steps)."
+
+[[family]]
+id = "kostra_p1"
+pattern = '^kostra_p1_'
+title = "kostra p1"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p1null_s8"
+pattern = '^kostra_p1null_.*_s8(_|$)'
+title = "kostra p1 null small grid"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p1null"
+pattern = '^kostra_p1null_'
+title = "kostra p1 null"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p2e1"
+pattern = '^kostra_p2_?e1(_|$)'
+title = "kostra p2 e1"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p2v2_close"
+pattern = '^kostra_p2v2_close(_|$)'
+title = "kostra p2 v2 close"
+writeup = "kostra"
+status = "old"
+note = "Floor-1 set, with its check."
+
+[[family]]
+id = "kostra_p2v2_weak"
+pattern = '^kostra_p2v2_weak(_|$)'
+title = "kostra p2 v2 weak"
+writeup = "kostra"
+status = "old"
+note = "Floor-1 set, with its check."
+
+[[family]]
+id = "kostra_p2v2_check"
+pattern = '^kostra_p2v2_check(_|$)'
+title = "kostra p2 v2 check"
+writeup = "kostra"
+status = "control"
+
+[[family]]
+id = "kostra_p2v2_s8"
+pattern = '^kostra_p2v2_.*_s8(_\d+of\d+)?$'
+title = "kostra p2 v2 small grid"
+writeup = "kostra"
+status = "reads"
+note = "Reading tag s8: the units alphabet on the small grid; the _NofM suffix is the half of a shard."
+
+[[family]]
+id = "kostra_p2v2_sb"
+pattern = '^kostra_p2v2_.*_sb$'
+title = "kostra p2 v2 all configurations (old)"
+writeup = "kostra"
+status = "old"
+note = "Reading tag sb: the old grid over every configuration."
+
+[[family]]
+id = "kostra_p2v2"
+pattern = '^kostra_p2v2_'
+title = "kostra p2 v2 (before the reading tags)"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p2_check"
+pattern = '^kostra_p2_check(_|$)'
+title = "kostra p2 check"
+writeup = "kostra"
+status = "control"
+
+[[family]]
+id = "kostra_p2_s8"
+pattern = '^kostra_p2_.*_s8(_|$)'
+title = "kostra p2 small grid"
+writeup = "kostra"
+status = "old"
+note = "Version 1 of floor 2, replaced by p2 v2."
+
+[[family]]
+id = "kostra_p2"
+pattern = '^kostra_p2_'
+title = "kostra p2"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p3v2_sv"
+pattern = '^kostra_p3v2_.*_sv$'
+title = "kostra p3 v2 silent vowels"
+writeup = "kostra"
+status = "old"
+note = "With its check."
+
+[[family]]
+id = "kostra_p3v2_check"
+pattern = '^kostra_p3v2_check(_|$)'
+title = "kostra p3 v2 check"
+writeup = "kostra"
+status = "control"
+
+[[family]]
+id = "kostra_p3v2_s8"
+pattern = '^kostra_p3v2_.*_s8$'
+title = "kostra p3 v2 small grid"
+writeup = "kostra"
+status = "reads"
+note = "Floor 3 reads the checkpoints of floor 2 of the same shard."
+
+[[family]]
+id = "kostra_p3v2_sb"
+pattern = '^kostra_p3v2_.*_sb$'
+title = "kostra p3 v2 all configurations (old)"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p3v2"
+pattern = '^kostra_p3v2_'
+title = "kostra p3 v2 (before the reading tags)"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p3"
+pattern = '^kostra_p3_'
+title = "kostra p3"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p4v"
+pattern = '^kostra_p4v_'
+title = "kostra p4v"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p4s"
+pattern = '^kostra_p4s_'
+title = "kostra p4s"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p4"
+pattern = '^kostra_p4_'
+title = "kostra p4"
+writeup = "kostra"
+status = "old"
+
+[[family]]
+id = "kostra_p5"
+pattern = '^kostra_p5_'
+title = "kostra p5"
+writeup = "kostra"
+status = "old"
+note = "Annealed key; not queued before the score fix."
+
+# --- ostatní programy ---
+
+[[family]]
+id = "f66r"
+pattern = '^f66r(_stateful)?(_|$)'
+title = "Rosetta (f66r stateful)"
+writeup = "stateful_wheel"
+status = "old"
+numbers = true
+
+[[family]]
+id = "sitostav"
+pattern = '^(sitostav|sito_stateful)(_|$)'
+title = "sieve with state (fingerprints)"
+writeup = "sito_stavove"
+status = "old"
+numbers = true
+
+[[family]]
+id = "sito"
+pattern = '^sito(?!_stateful)(_|$)'
+title = "sieve"
+writeup = "sito"
+status = "old"
+numbers = true
+
+[[family]]
+id = "solver"
+pattern = '^solver(_|$)'
+title = "reverse solver"
+writeup = "solver"
+status = "old"
+numbers = true
+
+[[family]]
+id = "teorie"
+pattern = '^teorie(_|$)'
+title = "theories of the wheel"
+writeup = "teorie"
+status = "old"
+numbers = true
+
+[[family]]
+id = "jadro"
+pattern = '^jadro(_|$)'
+title = "word core"
+writeup = "jadro"
+status = "old"
+numbers = true
+
+[[family]]
+id = "seamc"
+pattern = '^(seamc|seam_constraints)(_|$)'
+title = "seam constraints"
+status = "old"
+
+[[family]]
+id = "kolo"
+pattern = '^(kolo|prstenec\d*|states\d+|table|position|slovo|jednotky|page)(_|$)'
+title = "older wheel tests (kolo, rings, tables, positions)"
+status = "old"
+
+[[family]]
+id = "try"
+pattern = '^try(_|$)'
+title = "try (one-off scripts)"
+status = "control"

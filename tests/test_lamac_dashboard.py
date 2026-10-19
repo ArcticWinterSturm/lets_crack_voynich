@@ -2,8 +2,11 @@ import re
 import gzip
 import json
 import time
+import shlex
 import pytest
+import tomllib
 import lamac_view
+import lamac_queue
 import lamac_dashboard
 from lamac_view import Row
 from collections import Counter
@@ -185,39 +188,157 @@ def active_rows(page: str) -> list[str]:
     return re.findall(r'<tr><td class="family">.*?</tr>', table)
 
 
-def test_family_of_name_takes_program_phase_and_variant():
-    of = lamac_dashboard.family_of_name
-    assert of("kostra_p1_k4c23copy3first2_g2-4_B") == "kostra p1"
-    assert of("kostra_p1null_k2c23copy3wholernearest_g2-4_B") == "kostra p1null"
-    assert of("kostra_p2_k2c23copy3wholernearest_g3_A") == "kostra p2"
-    assert of("kostra_p2e1_k2c23copy3wholernearest_g3_A") == of("kostra_p2_e1_k2c23copy3wholernearest_g3_A") == "kostra p2 e1"
-    assert of("kostra_p3_check_nearest") == "kostra p3" and of("kostra_p4v_k2c23_words") == "kostra p4v" and of("kostra_p4s_check") == "kostra p4s"
-    assert of("f66r_k2_c23_3of625") == of("f66r_k4_c23_0of90") == "f66r"
-    assert of("sito_12of600_ofr_c23-12_v2") == "sito" and of("sitostav_fp1_fs_0of8_ofr") == "sitostav"
-    assert lamac_dashboard.family_title("f66r") == "Rosetta (f66r stateful)"
-    assert lamac_dashboard.family_title("kostra p2 e1") == "kostra p2 e1"
+FAMILY_SAMPLES = {
+    "hruba_plant": ["hruba_plant_1of75_latin_shbench_open_s2_cap1", "hruba_plant_1of75_latin_shbench_open_s2_cap2", "hruba_plant_1of75_latin_shbench_open_s2_cap1_ind_k2"],
+    "hruba_ind": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_k2", "hruba_3of20_latin_shbench_open_s2_cap1_indword_k2"],
+    "hruba_prevword": ["hruba_3of20_latin_shbench_open_s2_cap1_prevword_km1"],
+    "hruba_glyph": ["hruba_3of480_ofr_shglyph_s2_cap2"],
+    "hruba_cap1": ["hruba_0of20_latin_shbench_open_s2_cap1", "hruba_11of20_oldczech_shbench_open_s2_cap1"],
+    "hruba_cap2": ["hruba_0of20_latin_shbench_open_s2_cap2", "hruba_0of20_latin_shbench_open_s2"],
+    "hruba_old": ["hruba_3of20_me_shbench_open", "hruba_0of12_ofr", "hruba_plant_1of75_latin_shbench_open"],
+    "kostra_p1_check": ["kostra_p1_check", "kostra_p1_check_s8"],
+    "kostra_p1_s8": ["kostra_p1_k4c34copy3first2_g2-4_B_s8"],
+    "kostra_p1": ["kostra_p1_k4c23copy3first2_g2-4_B"],
+    "kostra_p1null_s8": ["kostra_p1null_k2c34copy3first2rnexto4_g1_A_s8"],
+    "kostra_p1null": ["kostra_p1null_k2c23copy3wholernearest_g2-4_B"],
+    "kostra_p2e1": ["kostra_p2e1_k2c23copy3wholernearest_g3_A", "kostra_p2_e1_k2c23copy3wholernearest_g3_A"],
+    "kostra_p2v2_close": ["kostra_p2v2_close_check", "kostra_p2v2_close_k2c23copy3wholernearesto4_g2-4_A_1of32"],
+    "kostra_p2v2_weak": ["kostra_p2v2_weak_check", "kostra_p2v2_weak_k2c23copy3wholernearesto4_g2-4_B_2of31"],
+    "kostra_p2v2_check": ["kostra_p2v2_check", "kostra_p2v2_check_s8", "kostra_p2v2_check_sb"],
+    "kostra_p2v2_s8": ["kostra_p2v2_k2c23copy3wholernearest_gword_B_s8_1of2", "kostra_p2v2_k4c34copy3proj_abovernearest_g2-4_B_s8"],
+    "kostra_p2v2_sb": ["kostra_p2v2_k2c34copy3first2rnearest_gword_B_sb"],
+    "kostra_p2v2": ["kostra_p2v2_k2c23copy3wholernearest_g2-4_B", "kostra_p2v2_k4c23copy3proj_abovernearest_g2-4_B_17of336"],
+    "kostra_p2_check": ["kostra_p2_check"],
+    "kostra_p2_s8": ["kostra_p2_k2c34copy3proj_belowrnexto4_g1_A_s8"],
+    "kostra_p2": ["kostra_p2_k2c23copy3wholernearest_g3_A"],
+    "kostra_p3v2_sv": ["kostra_p3v2_check_nearest_sv", "kostra_p3v2_latin_k2c23copy3wholernearest_g2-4_B_sv"],
+    "kostra_p3v2_check": ["kostra_p3v2_check_nearest", "kostra_p3v2_check_nearest_s8"],
+    "kostra_p3v2_s8": ["kostra_p3v2_frm_k2c34signs4signrnearest_g1_A_s8"],
+    "kostra_p3v2_sb": ["kostra_p3v2_frm_k2c34signs4signrnearest_g1_A_sb"],
+    "kostra_p3v2": ["kostra_p3v2_ofr_k2c23copy3wholernearest_g2-4_B"],
+    "kostra_p3": ["kostra_p3_check_nearest", "kostra_p3_frm_k2c34copy3proj_belowrnext_g1_A"],
+    "kostra_p4v": ["kostra_p4v_check", "kostra_p4v_k2c34copy3proj_belowrnexto4_abbr_merged"],
+    "kostra_p4s": ["kostra_p4s_check", "kostra_p4s_k4c34copy3proj_above_words"],
+    "kostra_p4": ["kostra_p4_check", "kostra_p4_k2c34signs4signrnearest"],
+    "kostra_p5": ["kostra_p5_check", "kostra_p5_frm_k2c34copy3proj_belowrnexto4_g1_A"],
+    "f66r": ["f66r_k2_c23_3of625", "f66r_k4_c23_0of90", "f66r"],
+    "sitostav": ["sitostav_fp1_fs_0of8_ofr", "sitostav_fp1_fs_control_ofr", "sito_stateful"],
+    "sito": ["sito_12of600_ofr_c23-12_v2", "sito_plant_0of300_latin_c23_m3"],
+    "solver": ["solver_c23-34_ete_v1_3a_s6"],
+    "teorie": ["teorie_o2_v13_pageline_s6_ofr_rukopis-null2_s2"],
+    "jadro": ["jadro_letter_latin"],
+    "seamc": ["seamc_A_qstrip_rskeep_oldczech_all", "seam_constraints"],
+    "kolo": ["kolo_shift_step1_line_ofr", "prstenec13_pageline_ofr", "states64_me", "table_r3", "position_latin_nullclasspart_rukopis", "slovo_ofr", "jednotky_ofr", "page_frm"],
+    "try": ["try_kostra-gate_20261019T115921_ec60c8", "try"],
+}
+SHADOWED_ON_PURPOSE = {
+    "hruba_cap1",
+    "hruba_cap2",
+    "hruba_old",
+    "kostra_p1",
+    "kostra_p1null",
+    "kostra_p2",
+    "kostra_p2v2",
+    "kostra_p3v2",
+    "kostra_p1_s8",
+    "kostra_p2_s8",
+    "kostra_p2v2_s8",
+    "kostra_p2v2_sb",
+    "kostra_p3v2_s8",
+    "kostra_p3v2_sb",
+    "kostra_p3v2_check",
+}
 
 
-def test_new_kostra_families_stand_apart_with_the_kostra_writeup():
+def sample_names() -> list[tuple[str, str]]:
+    return [(name, family) for family, names in FAMILY_SAMPLES.items() for name in names]
+
+
+@pytest.mark.parametrize("name,family", sample_names())
+def test_family_of_name_takes_the_first_pattern_of_the_registry(name, family):
+    assert lamac_dashboard.family_of_name(name) == family
+
+
+def test_every_family_of_the_registry_has_samples_and_the_samples_know_no_other():
+    assert set(FAMILY_SAMPLES) == set(lamac_dashboard.load_registry())
+
+
+def test_patterns_overlap_only_where_a_general_family_stands_behind_a_specific_one():
+    registry = lamac_dashboard.load_registry()
+    for name, family in sample_names():
+        matching = [f.id for f in registry.values() if f.pattern.match(name)]
+        assert matching[0] == family
+        assert set(matching[1:]) <= SHADOWED_ON_PURPOSE, (name, matching)
+
+
+def test_registry_ids_are_unique_the_fields_known_and_every_writeup_exists():
+    entries = tomllib.loads(lamac_dashboard.REGISTRY.read_text(encoding="utf-8"))["family"]
+    assert len({e["id"] for e in entries}) == len(entries) == len(lamac_dashboard.load_registry())
+    for family in lamac_dashboard.load_registry().values():
+        assert family.status in ("reads", "control", "old")
+        assert not family.writeup or (lamac_dashboard.FAMILY_DOCS / f"{family.writeup}.md").exists(), family.id
+        assert family.title
+
+
+def test_registry_with_an_unknown_field_a_repeated_id_or_a_bad_status_fails_loud(tmp_path):
+    head = 'id = "a"\npattern = "^a"\ntitle = "a"\nstatus = "old"\n'
+    for text, error in ((head + 'colour = "red"\n', "unknown fields"), (f"[[family]]\n{head}\n[[family]]\n{head}", "listed twice"), (head.replace("old", "maybe"), "status")):
+        path = tmp_path / "rodiny.toml"
+        path.write_text(text if text.startswith("[[") else "[[family]]\n" + text)
+        with pytest.raises(ValueError, match=error):
+            lamac_dashboard.load_registry.__wrapped__(path)
+
+
+def test_titles_say_the_family_in_english():
+    title = lamac_dashboard.family_title
     of = lamac_dashboard.family_of_name
-    assert of("kostra_p2v2_k2c23copy3wholernearest_g2-4_B") == "kostra p2 v2"
-    assert of("kostra_p2v2_k4c23copy3proj_abovernearest_g2-4_B_17of336") == "kostra p2 v2"
-    assert of("kostra_p3v2_check_nearest") == of("kostra_p3v2_ofr_k2c23copy3wholernearest_g2-4_B") == "kostra p3 v2"
-    assert of("kostra_p3v2_check_nearest_sv") == of("kostra_p3v2_latin_k2c23copy3wholernearest_g2-4_B_sv") == "kostra p3 v2 sv"
-    assert of("kostra_p2v2_close_check") == of("kostra_p2v2_close_k2c23copy3wholernearesto4_g2-4_A_1of32") == "kostra p2 v2 close"
-    assert of("kostra_p2v2_weak_k2c23copy3wholernearesto4_g2-4_B_2of31") == "kostra p2 v2 weak"
-    assert of("kostra_p3_check_nearest") == "kostra p3"
-    assert lamac_dashboard.family_title("kostra p3 v2 sv") == "kostra p3 v2 silent vowels"
-    assert lamac_dashboard.family_title("kostra p2 v2 close") == "kostra p2 v2 close"
-    for family in ("kostra p3 v2", "kostra p3 v2 sv", "kostra p2 v2 close", "kostra p2 v2 weak"):
-        assert "rodiny/kostra.html" in lamac_dashboard.family_writeup(family)
+    assert title(of("hruba_0of20_latin_shbench_open_s2_cap1")) == "brute force, no homophones"
+    assert title(of("hruba_0of20_latin_shbench_open_s2_cap2")) == "brute force, homophones"
+    assert title(of("hruba_plant_1of75_latin_shbench_open_s2_cap1")) == "brute force controls"
+    assert title(of("hruba_3of20_me_shbench_open")) == "brute force, old score"
+    assert title(of("kostra_p2v2_k2c23copy3wholernearest_gword_B_s8_1of2")) == "kostra p2 v2 small grid"
+    assert title(of("kostra_p2v2_check_s8")) == "kostra p2 v2 check"
+    assert title(of("kostra_p2v2_k2c23copy3wholernearest_gword_B_sb")) == "kostra p2 v2 all configurations (old)"
+    assert title("f66r") == "Rosetta (f66r stateful)"
+
+
+def test_a_name_no_pattern_matches_is_an_unregistered_family_with_its_prefix():
+    of = lamac_dashboard.family_of_name
+    assert of("kostra_p9_k2c23copy3_g3_A") == "unregistered: kostra_p9"
+    assert of("hruba2_3of20_latin") == "unregistered: hruba2"
+    assert of("newprog_3of20_x") == "unregistered: newprog"
+    assert lamac_dashboard.family_title("unregistered: kostra_p9") == "unregistered family: kostra_p9"
+
+
+def test_the_page_warns_on_top_of_every_unregistered_family_with_its_job_count():
+    rows = {"unregistered: kostra_p9": FamilyRow("unregistered: kostra_p9", waiting=Counter(cpu=3), done={"a", "b"}, dlq=1), "hruba_cap1": FamilyRow("hruba_cap1")}
+    warning = lamac_dashboard.unregistered_html(rows)
+    assert "unregistered family: kostra_p9: 6 jobs" in warning and "hruba" not in warning
+    assert lamac_dashboard.unregistered_html({"hruba_cap1": FamilyRow("hruba_cap1")}) == ""
+
+
+def test_writeup_links_follow_the_registry():
+    assert "rodiny/hruba_sila.html" in lamac_dashboard.family_writeup("hruba_cap1")
+    assert "rodiny/kostra.html" in lamac_dashboard.family_writeup("kostra_p2v2_s8")
+    assert lamac_dashboard.family_writeup("try") == "" and lamac_dashboard.family_writeup("unregistered: x") == ""
 
 
 def test_family_of_line_without_job_name_parsing():
     of = lamac_dashboard.family_of_line
-    assert of("kostra_p2: --job kostra_p2_e1_k2c23copy3_g3_A --ring 2") == ("kostra p2 e1", "kostra_p2_e1_k2c23copy3_g3_A")
+    assert of("kostra_p2: --job kostra_p2_e1_k2c23copy3_g3_A --ring 2") == ("kostra_p2e1", "kostra_p2_e1_k2c23copy3_g3_A")
     assert of("f66r_stateful: --ring 2 --shard 392 --shards 625") == ("f66r", None)
     assert of("sito_stateful: --shard 1") == ("sitostav", None) and of("try: abc try_x any") == ("try", None)
+    assert of("seam_constraints: --form B") == ("seamc", None)
+
+
+def test_a_brute_force_line_gets_the_name_job_name_makes_of_its_options():
+    plant = 'hruba: --plant "k3 prev whole + next next proj_above" --shard 1 --shards 75 --programs wheel_programs_list.jsonl --lang latin --sh bench --bench-order open --moves 20000 --tag shbench_open_s2_cap1'
+    shard = "hruba: --shard 0 --shards 20 --programs wheel_programs_list.jsonl --lang oldczech --sh bench --bench-order open --moves 20000 --tag shbench_open_s2_cap2"
+    old = "hruba: --programs wheel_programs_list.jsonl --shard 3 --shards 20 --lang me --check --tag shbench_open"
+    for line in (plant, shard, old):
+        assert lamac_dashboard.hruba_job_name(line) == lamac_queue.job_name(shlex.split(line))
+    assert lamac_dashboard.family_of_line(plant) == ("hruba_plant", "hruba_plant_1of75_latin_shbench_open_s2_cap1")
+    assert lamac_dashboard.family_of_line(shard)[0] == "hruba_cap2" and lamac_dashboard.family_of_line(old)[0] == "hruba_old"
 
 
 def test_families_in_run_order_with_topics_hosts_and_progress(page):
