@@ -245,3 +245,14 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - prstenec 3: A 0,277 proti 0,151 (z 2,2), dvojicí 0,345 proti 0,164 (z 2,8); B z 1,6 až 1,7; ostatní prstence na nule
 - kontrola: zasazený stroj 1,000 (jedna položka i dvojice), s 5 % šumu 0,910 / 0,894 / 0,857
 - → I137 ✔ ne; položka jako text části neprojde, jen jako výběr
+
+### 19. 10. 21:21 · Co nese stopa prstence 3 (`wheel_ring3_parts.py`, `wheel_ring3_parts_run.txt`; Claude)
+- opatrný přepis, kanon: A 0,277, nula 1 0,161 ± 0,062 (z 1,9), nula 2 0,090 ± 0,042 (z 4,5); B 0,264, z 1,4 / 2,5; dvojicí A z 2,5 / 5,9, B 1,4 / 2,7
+- příspěvky A / B: `ain` (položka 27 `aiin`) +0,062 / +0,059, `y` (14) +0,044 / +0,020, `l` (7) +0,023 / +0,064, `o` (4, 8) +0,028 / +0,042, `d` (5) +0,040 / +0,011, `s` (13), `ch` (22 `sh`), `k` (16) +0,009 až +0,020; dvojicí `ol` (8 + 7) +0,065 / +0,015; 90 % v 6 až 8 částech
+- vyřazení položky: `aiin` z 0,1 / −0,1, `l` B −0,2, `d` A 0,2; dlouhá slova ≤ 0,002
+- pět podob × půlky: nula 1 A z 1,8 až 2,6, B 1,2 až 1,4, ruka 2 1,4 až 1,5, ruka 3 1,2 až 1,3; nula 2 A 4,5 až 7,2, B 2,5 až 4,2; půlky se liší ≤ 0,1
+- ostatní prstence proti nule 2: 1 z 0,7 až 1,7, 4 z 1,2 až 2,2; syrově prstenec 4 0,290 / 0,348 nad prstencem 3
+- kontrola (zasazené nejčastější části): nad nulou 1 A z 2,2 až 2,9, B 4,0 až 6,5; nad nulou 2 5,7 až 11,8
+- šev: A 0,263 informace při 0,477 dvojic, z −1,3; B 0,549 při 0,411, z 0,6; `edy`/`eedy`/`ey` → `qo` nepokryté
+- předpověď: položky a půlky sedí, „padne pod nulou 2“ ne
+- → I138 ⚠ zčásti; skutečné, ale jen nejčastější krátké části, se švem ne
