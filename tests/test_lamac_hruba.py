@@ -11,7 +11,7 @@ import lamac_queue as queue
 import lamac_hruba as hruba
 import wheel_programs as wp
 
-CANON = ("bench", "open")
+CANON = hruba.Reading()
 
 
 def test_the_canon_reads_every_bench_as_alternatives_and_keeps_t_k_p_f_apart():
@@ -22,8 +22,30 @@ def test_the_canon_reads_every_bench_as_alternatives_and_keeps_t_k_p_f_apart():
     assert hruba.word_readings("ckhy", CANON)[0] == ("k", "e", "e", "y")
     assert hruba.word_readings("cfhy", CANON)[0] == ("f", "e", "e", "y")
     assert hruba.word_readings("tokpf", CANON) == (("t", "o", "k", "p", "f"),)
-    assert hruba.word_readings("cthy", ("bench", "fixed")) == (("t", "e", "e", "y"),)
+    assert hruba.word_readings("cthy", hruba.Reading("fixed")) == (("t", "e", "e", "y"),)
     assert hruba.word_readings("shol", None) == (("sh", "o", "l"),)
+
+
+def test_the_a_family_is_one_unit_kept_as_written():
+    assert hruba.word_readings("daiin", CANON) == (("d", "aiin"),)
+    assert hruba.word_readings("qokain", CANON) == (("q", "o", "k", "ain"),)
+    assert hruba.word_readings("oiiry", CANON) == (("o", "i", "r", "y"),)
+    assert hruba.word_readings("arals", CANON) == (("ar", "al", "s"),)
+    assert hruba.word_readings("dain", None) == (("d", "a", "i", "n"),)
+
+
+def test_a_bare_c_is_e_or_the_begun_bench_of_the_gallows_after_it():
+    assert hruba.word_readings("ctol", CANON) == (("e", "t", "o", "l"), ("t", "e", "e", "o", "l"), ("e", "t", "e", "o", "l"), ("e", "e", "t", "o", "l"))
+    assert hruba.word_readings("col", CANON) == (("e", "o", "l"),)
+    assert hruba.word_readings("cko", hruba.Reading("fixed"))[1] == ("k", "e", "e", "o")
+
+
+def test_p_and_f_merge_only_on_request():
+    assert hruba.word_readings("fo", CANON) == (("f", "o"),)
+    merged = hruba.Reading(merge_pf=True)
+    assert hruba.word_readings("fo", merged) == (("p", "o"),)
+    assert hruba.word_readings("cfh", merged)[0] == ("p", "e", "e")
+    assert hruba.word_readings("to", merged) == (("t", "o"),)
 
 
 def test_a_word_is_cut_in_the_reading_the_pieces_compose():
@@ -48,8 +70,14 @@ def test_the_canon_needs_a_tag_naming_it(monkeypatch):
         monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", *argv])
         with pytest.raises(SystemExit):
             hruba.parse_args()
+    for argv in (["--merge-pf", "--tag", "shbench_open"], ["--tag", "shbench_open_mergepf"], ["--sh", "glyph", "--merge-pf"]):
+        monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", *argv])
+        with pytest.raises(SystemExit):
+            hruba.parse_args()
     monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--tag", "shbench_open"])
     assert hruba.reading_of(hruba.parse_args()) == CANON
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--merge-pf", "--tag", "shbench_open_mergepf"])
+    assert hruba.reading_of(hruba.parse_args()) == hruba.Reading(merge_pf=True)
     monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--sh", "glyph"])
     assert hruba.reading_of(hruba.parse_args()) is None
 
@@ -88,5 +116,9 @@ def test_the_planted_text_read_as_the_manuscript_is_covered_by_its_own_program()
     lines, key = hruba.planted_lines(wheel, prog, pages, [["w"] * 8] * 12, lang, random.Random(3))
     assert len(lines) == 12 and key
     device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), CANON)
-    cut = [p for line in lines for w in line for p in device.cut(hruba.word_readings(w, CANON))]
-    assert sum(p in device.item_of for p in cut) / len(cut) > 0.95
+    words = [hruba.word_readings(w, CANON) for line in lines for w in line]
+    cut = [device.cut(w) for w in words]
+    assert sum(p in device.item_of for c in cut for p in c) / sum(len(c) for c in cut) > 0.85
+    # the wheel writes a and r (l, m, n) as two pieces, the canon reads ar as one unit: only such words lose cover
+    for alts, pieces in zip(words, cut):
+        assert all(p in device.item_of for p in pieces) or any(hruba.A_FAMILY.fullmatch(g) for g in alts[0])

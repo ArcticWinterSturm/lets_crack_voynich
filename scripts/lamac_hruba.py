@@ -10,18 +10,25 @@ Per program  the pieces of the table (all turns); the text (6 pages, hands 2 and
              pieces are pieces of the table.
 Reading      the canon (remotefox/remotefox_abeceda.md; --sh bench --bench-order open, the default): the manuscript
              (ZL3b-n.txt as label_pages reads it, never the corpus's merging of sh -> ch) and every piece of the
-             table are read in the alphabet of the wheel with every reading of a word as an alternative
-             (fingerprints.readings, as kostra.py): ch -> e e; a glyph written into a bench is e + X + e in any of
-             the orders Xee, eXe, eeX (ckh -> k e e / e k e / e e k, cth -> t, cph -> p, cfh -> f the same); sh is
-             the bench with s, r or d (nine readings); bare t, k, p, f stay apart (the wheel writes k and t as
-             two signs); g -> m, bare c, h -> e, runs of i -> i ... A word of the text is cut in the reading the
-             program's pieces compose (any reading of any piece): the reading with the fewest glyphs no piece
-             covers, then the fewest pieces, then the canonical one; per program, not per turn. --bench-order
-             fixed keeps Xee only. A canon reading needs a --tag naming it (shbench_open), so its job and
-             checkpoint (hruba_<k>of<n>_<lang>_shbench_open) never meet the older runs. --sh glyph reproduces the
-             runs before 20 Oct: the text and the pieces as written, cut by lines.GLYPHS, sh, ch and the bench
-             gallows one glyph each. Records carry sh and bench_order.
-Plant        `--plant "k2 below proj_below"`: the control. The sample keeps its shape (its pages, the number of words
+             table are cut into units (UNIT, as wheel_part_gate: the a family ain, aiin, air, ar, al, am ... one
+             unit kept as written) and read with every reading of a word as an alternative (word_readings): ch ->
+             e e; a glyph written into a bench is e + X + e in any of the orders Xee, eXe, eeX (ckh -> k e e / e k
+             e / e e k, cth -> t, cph -> p, cfh -> f the same); sh is the bench with s, r or d (nine readings); a
+             bare c is e, and before a bare gallows also the begun bench with it (c t -> e t, or t e e / e t e /
+             e e t; I111); t, k, p, f stay apart, k and t always, p and f unless --merge-pf (f -> p, also in the
+             benches); g -> m, bare h -> e, j -> d, b -> i n, u -> an, a run of i outside the a family -> i, a
+             numbered sign one character. A word of the text is cut in the reading the program's pieces compose
+             (any reading of any piece): the reading with the fewest glyphs no piece covers, then the fewest
+             pieces, then the canonical one; per program, not per turn. --bench-order fixed keeps Xee only. A canon
+             reading needs a --tag naming it (shbench_open, with mergepf for --merge-pf), so its job and checkpoint
+             (hruba_<k>of<n>_<lang>_shbench_open) never meet the older runs. --sh glyph reproduces the runs before
+             20 Oct: the text and the pieces as written, cut by lines.GLYPHS (sh, ch, the bench gallows one glyph
+             each, the a family cut into a, i..., n). Records carry sh, bench_order and merge_pf.
+Plant        `--plant "k3 prev whole + next next proj_above"`: the control. The planted program must be a cipher one
+             can read back: every letter of the key a piece of its own at every turn, and the turn mattering (that
+             one: 19 of 19 letters on 19 pieces at all 17 turns, the 17 turns all differ). The sieve's plant
+             k2 below proj_below is no such cipher (per turn 11 to 18 of 19 letters write, on 9 to 13 pieces) and
+             no anneal reads it back (20 Oct: 0 of 19 letters at 2e4 moves, 4 of 19 at 1e6). The sample keeps its shape (its pages, the number of words
              of every line) but its words are the language enciphered by that program: a letter -> its item of the
              start ring (the key by use, as the sieve's) -> the piece the program writes from it at the line's
              turn, the turn a random offset per page plus the line's order on the page. The pieces of a word are
@@ -44,29 +51,39 @@ Source     the list of programs (--programs, else VOYNICH_PROGRAMS, else wheel_p
 
 Run from data/:
 PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 0 --shards 6000 --lang latin --tag shbench_open --checkpoint checkpoints/hruba_0of6000_latin_shbench_open.json > lamac_hruba_0of6000_latin_shbench_open_run.txt
-PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --plant "k2 below proj_below" --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 1 --shards 6000 --lang latin --tag shbench_open
+PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --plant "k3 prev whole + next next proj_above" --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 1 --shards 6000 --lang latin --tag shbench_open
 PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --sh glyph --shard 0 --shards 480 --lang ofr --checkpoint checkpoints/hruba_0of480_ofr.json   (the reading before 20 Oct)
 """
 
 from __future__ import annotations
 
+import re
 import sys
 import json
 import time
 import random
 import argparse
+import itertools
 from pathlib import Path
 from collections import Counter
+from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
-import fingerprints as fp  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import lamac_sito as sito  # noqa: E402
 import wheel_programs as wp  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
+
+UNIT = re.compile(r"@\d+;|ai*[nr]|a[lm]|c[ktpf]h|ch|sh|i+|.")
+A_FAMILY = re.compile(r"ai*[nr]|a[lm]")
+NUMBERED = re.compile(r"@(\d+);")
+GALLOWS = ("t", "k", "p", "f")
+SH_LETTERS = ("s", "r", "d")
+SINGLE = {"ch": ("e", "e"), "c": ("e",), "g": ("m",), "h": ("e",), "I": ("e",), "j": ("d",), "b": ("i", "n"), "u": ("an",)}
+MOST_READINGS = 81
 
 
 def main() -> None:
@@ -90,7 +107,7 @@ def main() -> None:
     n_glyphs = sum(len(w[0]) for row in text for w in row)
     n_readings = sum(len(w) for row in text for w in row)
     source = f"the language {args.lang} enciphered by {args.plant}" if args.plant else f"hand {args.hand}"
-    print(f"{source}: {len(text)} lines on {len(set(pages))} pages, {n_words} words, {n_glyphs} glyphs, {n_readings / max(1, n_words):.2f} readings per word (sh {args.sh}, bench order {args.bench_order}); tables {n_tables} in all, {len(mine)} in this shard; language {args.lang}; {args.moves} moves per program, turn per {args.state}")
+    print(f"{source}: {len(text)} lines on {len(set(pages))} pages, {n_words} words, {n_glyphs} glyphs, {n_readings / max(1, n_words):.2f} readings per word (sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}); tables {n_tables} in all, {len(mine)} in this shard; language {args.lang}; {args.moves} moves per program, turn per {args.state}")
     sys.stdout.flush()
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
@@ -116,7 +133,7 @@ def main() -> None:
         n_pieces = sum(len(ps) for row in items for _, ps in row)
         covered = sum(1 for row in items for _, ps in row for p in ps if p in device.item_of)
         cover = covered / max(1, n_pieces)
-        line = {"program": name, "start": prog.start, "turn_matters": device.turn_matters, "pieces": len(device.pieces), "cover": round(cover, 3), "sh": args.sh, "bench_order": args.bench_order}
+        line = {"program": name, "start": prog.start, "turn_matters": device.turn_matters, "pieces": len(device.pieces), "cover": round(cover, 3), "sh": args.sh, "bench_order": args.bench_order, "merge_pf": args.merge_pf}
         if cover < args.min_cover:
             line["skipped"] = "málo kusů"
             record(args, records, line, started_at)
@@ -152,16 +169,48 @@ def main() -> None:
     print("done")
 
 
-def reading_of(args: argparse.Namespace) -> tuple[str, str] | None:
-    """The reading of the run as (sh, bench order) for fingerprints.readings; None for the text as written (--sh glyph)."""
-    return None if args.sh == "glyph" else (args.sh, args.bench_order)
+def reading_of(args: argparse.Namespace) -> Reading | None:
+    """The canon reading of the run; None for the text as written (--sh glyph)."""
+    return None if args.sh == "glyph" else Reading(args.bench_order, args.merge_pf)
 
 
-def word_readings(written: str, reading: tuple[str, str] | None) -> tuple[tuple[str, ...], ...]:
-    """Every reading of a word or a piece of the table as written (EVA), the canonical first; as written: just its glyphs."""
+def word_readings(written: str, reading: Reading | None) -> tuple[tuple[str, ...], ...]:
+    """
+    Every reading of a word or a piece of the table as written (EVA), the canonical first (see Reading in the
+    module); a word with several benches has the product of their readings, cut at MOST_READINGS (as
+    fingerprints.readings). As written (None): its glyphs as lines.GLYPHS cuts them.
+    """
     if reading is None:
         return (tuple(GLYPHS.findall(written)),)
-    return fp.readings(tuple(canon.GLYPHS.findall(written)), *reading)
+
+    units = UNIT.findall(written)
+    per_unit = []
+    i = 0
+    while i < len(units):
+        if units[i] == "c" and i + 1 < len(units) and units[i + 1] in GALLOWS:
+            x = reading.letter(units[i + 1])
+            per_unit.append((("e", x), *reading.bench(x)))
+            i += 2
+            continue
+        per_unit.append(unit_readings(units[i], reading))
+        i += 1
+    product = itertools.islice(itertools.product(*per_unit), MOST_READINGS)
+    return tuple(dict.fromkeys(tuple(g for part in combo for g in part) for combo in product))
+
+
+def unit_readings(unit: str, reading: Reading) -> tuple[tuple[str, ...], ...]:
+    """The readings of one unit (a bare c before a gallows is word_readings' business)."""
+    if numbered := NUMBERED.fullmatch(unit):
+        return ((chr(canon.PRIVATE_USE + int(numbered.group(1))),),)
+    if unit in canon.BENCH_GALLOWS:
+        return reading.bench(reading.letter(unit[1]))
+    if unit == "sh":
+        return tuple(r for letter in SH_LETTERS for r in reading.bench(letter))
+    if A_FAMILY.fullmatch(unit):
+        return ((unit,),)
+    if unit.startswith("i") and unit.strip("i") == "":
+        return (("i",),)
+    return (SINGLE.get(unit, (reading.letter(unit),)),)
 
 
 def planted_lines(wheel: wp.Wheel, prog: wp.Program, pages: list[str], lines: list[list[str]], lang: Language, rng: random.Random) -> tuple[list[list[str]], dict[str, tuple[int, ...]]]:
@@ -274,14 +323,16 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--draws", type=int, default=1)
     p.add_argument("--control-draws", type=int, default=1)
     p.add_argument("--part", default="rukopis")
-    p.add_argument("--sh", choices=fp.SH_READINGS, default="bench", help="bench: the canon, sh a bench with s, r or d and every reading of a word an alternative (needs a --tag naming it, shbench_open); glyph: the text as written (the runs before 20 Oct)")
-    p.add_argument("--bench-order", choices=fp.BENCH_ORDERS, default="open", help="open: Xee, eXe, eeX alternatives for every bench with a glyph in it; fixed: Xee only")
+    p.add_argument("--sh", choices=("bench", "glyph"), default="bench", help="bench: the canon, sh a bench with s, r or d and every reading of a word an alternative (needs a --tag naming it, shbench_open); glyph: the text as written (the runs before 20 Oct)")
+    p.add_argument("--bench-order", choices=("open", "fixed"), default="open", help="open: Xee, eXe, eeX alternatives for every bench with a glyph in it; fixed: Xee only")
+    p.add_argument("--merge-pf", action="store_true", help="read f as p (RemoteFox: disputable, ring 2 alternates them); k and t are never merged")
     p.add_argument("--plant", default=None, metavar="PROGRAM", help="the control: the text is the language enciphered by this program (e.g. 'k2 below proj_below'); it must come out on top")
     args = p.parse_args()
-    if args.sh == "glyph" and args.bench_order != "open":
-        p.error("--bench-order orders the benches of the canon reading; --sh glyph reads the text as written")
-    if args.sh != "glyph" and not (args.tag and {f"sh{args.sh}", args.bench_order} <= set(args.tag.split("_"))):
-        p.error(f"--sh {args.sh} --bench-order {args.bench_order} needs a --tag with sh{args.sh} and {args.bench_order} (e.g. sh{args.sh}_{args.bench_order}), so the job and checkpoint of this reading differ from the runs with the text as written")
+    if args.sh == "glyph" and (args.bench_order != "open" or args.merge_pf):
+        p.error("--bench-order and --merge-pf belong to the canon reading; --sh glyph reads the text as written")
+    parts = {f"sh{args.sh}", args.bench_order} | ({"mergepf"} if args.merge_pf else set())
+    if args.sh != "glyph" and not (args.tag and parts <= set(args.tag.split("_")) and (args.merge_pf or "mergepf" not in args.tag.split("_"))):
+        p.error(f"--sh {args.sh} --bench-order {args.bench_order}{' --merge-pf' if args.merge_pf else ''} needs a --tag with exactly these parts: {'_'.join(sorted(parts, reverse=True))} (e.g. shbench_open, shbench_open_mergepf), so every reading has its own job and checkpoint")
     args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation, args.null, args.freq_cost = "hruba", "sign", 1, 0.5, 0.4, "random", 0.0
     args.mode, args.step, args.row12, args.click = "shift", 0, "r", "row"
     return args
@@ -315,7 +366,7 @@ def line_states(state: str, pages: list[str], n_lines: int, turn_matters: bool) 
 class ProgramDevice:
     """A program's table as a device for kolo.WheelJob: piece -> start item at the turn -> symbol."""
 
-    def __init__(self, wheel: wp.Wheel, program: wp.Program, table: tuple, reading: tuple[str, str] | None = None):
+    def __init__(self, wheel: wp.Wheel, program: wp.Program, table: tuple, reading: Reading | None = None):
         self.wheel, self.program, self.table, self.reading = wheel, program, table, reading
         self.n_items = len(table[0])
         self.label_of: dict[tuple[str, ...], str] = {}
@@ -392,3 +443,18 @@ class ProgramDevice:
 
 if __name__ == "__main__":
     main()
+
+
+@dataclass(frozen=True)
+class Reading:
+    """The canon reading of a run: the orders of a bench with a glyph in it, f read as p or not."""
+
+    order: str = "open"
+    merge_pf: bool = False
+
+    def letter(self, glyph: str) -> str:
+        return "p" if glyph == "f" and self.merge_pf else glyph
+
+    def bench(self, letter: str) -> tuple[tuple[str, ...], ...]:
+        """A bench with `letter` written into it: e + letter + e in the orders, Xee first."""
+        return canon.bench_with(letter, canon.ORDERS if self.order == "open" else (canon.DEFAULT_ORDER,))
