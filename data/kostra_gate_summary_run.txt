@@ -1,0 +1,26 @@
+kostra gate summary: 32 parts, 1536 device runs
+IN 0, OUT 1536 (of them 280 without a plant: the device cannot hold the alphabet)
+
+coverage one, all runs: <0.05 560 <0.15 426 <0.30 226 <0.50 256 <0.70 8 <0.90 34 >=0.90 26
+coverage any, all runs: <0.05 560 <0.15 424 <0.30 223 <0.50 261 <0.70 8 <0.90 19 >=0.90 41
+
+IN (0), by coverage one:
+device                                   g    form pf    rs       one    any    thr  shape   nulls e
+
+IN by what is copied: {}
+IN by device (distinct): 0 of 384
+
+best shape of all runs (the manuscript against its own thirds is the ceiling), top 12:
+  20/36 null 11 12 k4c34copy3last2 B pf merge coverage 0.135 OUT
+  19/36 null 13 12 k2c23copy3last2 A pf merge coverage 0.070 OUT
+  18/36 null 13 9  k4c34copy3last1rnearest A pf asis coverage 0.174 OUT
+  18/36 null 12 13 k4c34copy3last2 A pf asis coverage 0.068 OUT
+  18/36 null 15 15 k4c34copy3last2rnearest A pf merge coverage 0.070 OUT
+  18/36 null 10 12 k2c23copy3last2 B pf asis coverage 0.134 OUT
+  18/36 null 11 7  k2c23copy3last2 A pf asis coverage 0.068 OUT
+  18/36 null 11 7  k2c23copy3half1o4 A pf asis coverage 0.071 OUT
+  17/36 null 10 11 k4c34copy3first3 B pf asis coverage 0.017 OUT
+  17/36 null 17 12 k2c23copy3first1rnext A pf asis coverage 0.427 OUT
+  17/36 null 9 5   k2c23copy3first2o4 B pf merge coverage 0.047 OUT
+  17/36 null 9 8   k4c34copy3last1rnearest A pf merge coverage 0.177 OUT
+shape above both nulls: 478 of 1256 runs with a plant; shape at or above half the measures: 8
