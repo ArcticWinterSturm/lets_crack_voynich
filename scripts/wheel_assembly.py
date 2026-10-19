@@ -39,7 +39,7 @@ Tables   from the TRAINING half of language B (even pages, careful stack, free v
          read it): the commonest cores, the 16 endings of word_parts and the empty ending, the 7 prefixes; the
          seam table of rings 1 and 3 of the wheel (kostra.seam_tables). Keys are by use: the commonest plain
          letter takes the commonest core (and so on), the setting turns the index.
-Plain    Old French, held-out words (kostra.plain_letters), WORDS written words laid into the paragraphs and
+Plain    Old French by default (`--language` takes any group of data/period), held-out words (kostra.plain_letters), WORDS written words laid into the paragraphs and
          lines of language B (metrics.in_lines_of_b); a paragraph stands for a page.
 Score    metrics.measured on the written text (its tables are already in the merged reading) against the ranges of the training half (even, q0, q2:
          metrics.HELD_OUT), book words = the training half's words. The measures are split: OPT (two of every
@@ -85,6 +85,7 @@ TRAIN = ("even", "q0", "q2")
 TEST = "odd"
 WORDS = 3000
 MOVES = 600
+LANGUAGE = kostra.PLAIN_LANG
 COVER_WEIGHT = 12.0
 PLANT_PASS = 30
 START_TEMPERATURE = 2.0
@@ -147,11 +148,13 @@ class Reference:
 
 
 def main() -> None:
+    global LANGUAGE
     args = parse_args()
+    LANGUAGE = args.language
     rng = random.Random(args.seed)
     tables = Tables.learn()
     ref, plant = reference_of(args.reference, tables, rng)
-    print(f"wheel assembly: reference {args.reference}, seed {args.seed}, moves {args.moves}, words {WORDS}; measures OPT {len(ref.opt)} + VAL {len(ref.val)}; ceiling (the reference's own test text: {TEST} pages for manuscript) {ref.ceiling}/{len(ref.bounds)}")
+    print(f"wheel assembly: reference {args.reference}, seed {args.seed}, moves {args.moves}, words {WORDS}, language {LANGUAGE}; measures OPT {len(ref.opt)} + VAL {len(ref.val)}; ceiling (the reference's own test text: {TEST} pages for manuscript) {ref.ceiling}/{len(ref.bounds)}")
     if plant is not None:
         print(f"plant: {plant}")
 
@@ -168,6 +171,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--reference", choices=("manuscript", "plant", "shuffled"), default="manuscript")
     p.add_argument("--moves", type=int, default=MOVES)
     p.add_argument("--seed", type=int, default=1)
+    p.add_argument("--language", default=kostra.PLAIN_LANG, help="group of data/period the plain text comes from")
     return p.parse_args()
 
 
@@ -281,14 +285,14 @@ class Tables:
 
 
 def encipher(program: Program, tables: Tables, rng: random.Random) -> Text:
-    """WORDS written words of plain Old French under the program, in the paragraphs and lines of language B."""
+    """WORDS written words of the plain language under the program, in the paragraphs and lines of language B."""
     cores = tables.cores_of(program)
     if program.unit == "word":
         units = plain_words(WORDS + 10, rng)
         letters = "".join(units)
         key = key_by_rank(units, len(cores), len(tables.endings), len(tables.prefixes))
     else:
-        letters = kostra.plain_letters(kostra.plain_language(), WORDS * program.group + 10, rng)
+        letters = kostra.plain_letters(kostra.plain_language(LANGUAGE), WORDS * program.group + 10, rng)
         units = [letters[k : k + program.group] for k in range(0, len(letters) - program.group + 1, program.group)]
         key = key_by_use(letters, len(cores), program, rng)
     layout = metrics.shape_of_b()
@@ -385,7 +389,7 @@ def jittered(word: Word, rng: random.Random) -> Word:
 
 def plain_words(n: int, rng: random.Random) -> list[str]:
     """n running plain words of the held-out text from a random place."""
-    words = list(kostra.plain_language().held_out)
+    words = list(kostra.plain_language(LANGUAGE).held_out)
     start = rng.randrange(max(1, len(words) - n))
     return words[start : start + n]
 
