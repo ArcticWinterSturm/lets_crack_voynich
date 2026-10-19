@@ -241,9 +241,9 @@ def tall_after(lines: list[list[Word]]) -> float:
     after_yn, after_l = [0, 0], [0, 0]
     for line in lines:
         for a, b in zip(line, line[1:]):
-            if a[-1] in ("y", "n"):
+            if a[-1] == "y" or a[-1].endswith("n"):
                 cell = after_yn
-            elif a[-1] == "l":
+            elif a[-1].endswith("l"):
                 cell = after_l
             else:
                 continue
@@ -268,7 +268,7 @@ def across_line_end(text: Text, rng: random.Random) -> float:
 
 def klass(word: Word) -> str:
     has_e = "e" in word or "sh" in word
-    has_a = "a" in word
+    has_a = any(g.startswith("a") for g in word)
     return "EA" if has_e and has_a else "E" if has_e else "A" if has_a else "N"
 
 

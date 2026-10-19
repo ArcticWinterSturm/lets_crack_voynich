@@ -122,6 +122,7 @@ EM_ITERS = 30
 EM_PRIOR = 0.01
 PLAIN_LANG = "ofr"
 OLD_READING = ("glyph", "fixed")
+ALPHABET = "units"  # the canon of 20 Oct 2026: the a family one unit, a bare c a begun bench, t and k apart (fingerprints.readings)
 
 Word = tuple[str, ...]
 Line = list[Word]
@@ -357,7 +358,7 @@ class Device:
         text = emitted(w, sk.out, j, sk.emit, lambda r: self.rotation(r, setting))
         if not text:
             return None
-        return tuple(dict.fromkeys(folded(r, self.fold) for r in fp.piece_readings(text, sk.sh, sk.bench_order)))
+        return tuple(dict.fromkeys(folded(r, self.fold) for r in fp.piece_readings(text, sk.sh, sk.bench_order, ALPHABET)))
 
     def locate(self, ring: int, angle: float) -> int | None:
         """The item of the ring at the angle (in the ring's own frame); in a gap as reach says: nothing, the nearest
@@ -442,8 +443,8 @@ def seam_tables(pf: str = "asis", rs: str = "asis") -> SeamTables:
     for ring, written in (("1", marks.RING1), ("3", marks.RING3)):
         for example in marks.groups(ring, written):
             last = example.marks[-1]
-            mark = fp.piece_glyphs(f"@{last};" if last.isdigit() else last)[-1]
-            after = fp.piece_glyphs(example.after)
+            mark = fp.piece_readings(f"@{last};" if last.isdigit() else last, alphabet=ALPHABET)[0][-1]
+            after = fp.piece_readings(example.after, alphabet=ALPHABET)[0]
             start = parts(after)[0]
             if start == "-":
                 continue
@@ -516,7 +517,7 @@ def raw_pages(form: str, sh: str = "bench", bench_order: str = "open") -> tuple[
     layers = metrics.LAYERS[STACK]
     pages: dict[str, Page] = {}
     for paragraph in corpus.paragraph_tokens(language=form, hands=FORMS[form]):
-        lines = [[fp.read_word(w, sh, bench_order) for token in line for w in corpus.words_of(token, layers)] for line in paragraph]
+        lines = [[fp.read_word(w, sh, bench_order, ALPHABET) for token in line for w in corpus.words_of(token, layers)] for line in paragraph]
         lines = [line for line in lines if line]
         if not lines:
             continue
