@@ -1452,6 +1452,8 @@ Otázka (RemoteFox 17. 10.: písař si nevymyslel víc než pár tichých písme
 
 ### Patro 2 kostry, zařízení spojené z kusů (I133)
 
+**Staženo 19. 10. 2026** ([FAKTA N20](FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
+
 Otázka: rozvine se rukopis na místa kola zařízení `k4c23copy3proj_abovernearest` (vstupní kruh 4, řez 2/3, opis z kruhu 3, průmět nad, nejbližší položka), skupina 2 až 4, podoba B, otočení po slově, bez prázdných písmen, lépe než na 19 zamíchaných kolech? Míra v2, max-statistika přes všechny konfigurace zařízení; shard počítaný ve 336 kusech, `kostra_p2v2_join` je spojí a ověří úplnost.
 
 **Výsledek: neměřitelné.** Míra v2 dává nerozsekanému slovu pevnou pokutu a zařízení rozseká nejvýš 0,173 slov rukopisu (medián konfigurací 0,061), takže bity jsou z většiny konstanta stejná na pravém i zamíchaném kole a p i odstup měří šum; kontroly mají pokrytí 1,000 jen proto, že zasazený text šifruje samo zařízení (`data/kostra_p2v2_coverage_run.txt`). Čísla: 336 kusů, 6 032 konfigurací, 58 kroků, žádná nechybí ani není dvakrát. Bez kroku 0: nejlepší konfigurace rukopisu 4,985 bitu na písmeno, nejlepší nuly 4,904 až 5,021, 11 z 19 nul ≤ rukopis, p 0,60, odstup −0,081; s krokem 0 p 0,55, odstup −0,269. Jednotlivě pod všemi svými nulami 30 z 6 032 konfigurací, náhodou se čeká kolem 302. Kontroly 13 ze 13, nejmenší odstup 1,537 bitu, síla 1,00.
@@ -1466,6 +1468,8 @@ Otázka: rozvine se rukopis na místa kola zařízení `k4c23copy3proj_abovernea
 
 ### Patro 2 kostry s dosahem nearest nenechá stát nic (I134)
 
+**Staženo 19. 10. 2026** ([FAKTA N21](FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
+
 Otázka: kolik konfigurací zařízení se stavem s dosahem „nejbližší položka“ nechá patro 2 (míra v2, otočení po slově, bez prázdných písmen) stát pro patro 3? Spočítáno z checkpointů patra 2 po jednom (celé shardy i spojené kusy) pro každý řádek patra 3.
 
 **Výsledek: neměřitelné.** Z 358 hotových ze 370 shardů nestojí žádná konfigurace (0 konfigurací, 0 podob švu ke kontrole), ale to neznamená, že patro 3 s dosahem nearest nemá co číst: ze 797 zařízení patra 2 nemá 626 žádnou měřitelnou větev, 62 má nejlepší pokrytí pod 0,05, 63 v 0,05 až 0,15, 31 v 0,15 až 0,30, 15 v 0,30 až 0,50 a žádné 0,50 a víc (`data/kostra_p2v2_coverage_run.txt`), takže míra v2 tu měří hlavně pevnou pokutu za nerozsekaná slova. Patro 3 mírou v2 je zastavené do dopředné brány (`scripts/kostra_gate.py`), ta nepustí žádné zařízení, viz [I135](#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135). Pro srovnání po patře 1 s dosahem „další položka“ nebo čtením přes kruh 4 (jen zařízení se stavem): ze 575 hotových z 1 090 shardů stojí 124 991 konfigurací, z nich 8 487 „blízko“; patro 3 nad nimi by stálo odhadem 35 804 jádro-hodin na sadu tichých písmen (2 431 jen nad „blízko“), proto napřed patro 2 i nad nimi.
@@ -1475,6 +1479,8 @@ Otázka: kolik konfigurací zařízení se stavem s dosahem „nejbližší polo
 **Soubory:** `data/kostra_p3v2/estimate_cost.py`, `data/kostra_p2v2_coverage_run.txt`, `data/kostra_p3v2/estimate_cost_run.txt`, `data/kostra_p3v2/ready_shards.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I134.
 
 ### Dopředná brána kostry nepustí žádné zařízení (I135)
+
+**Staženo 19. 10. 2026** ([FAKTA N22](FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
 
 Otázka: napíše zařízení kostry vůbec slova rukopisu, a když ano, má jeho šifra tvar knihy? 384 zařízení × podoba A a B × sloučení `p`/`f`, `r`/`s` ano/ne = 1 536 běhů; otočení po slově, bez švu, skupina 2 až 4 písmen na slovo, `q` sejmuté. Pokrytí = podíl slov rukopisu, která se rozsekají na kusy jednoho nastavení (`one`) nebo libovolných (`any`); práh = pokrytí vlastní zasazené šifry s 5 % zašuměných glyfů minus 0,10. Tvar = stará francouzština zašifrovaná zařízením (40 stran formy, 3 kroky) v 36 měrách proti rozsahům z třetin rukopisu; nula = zamíchané kolo, 2×. Projde (IN), když je pokrytí nad prahem a tvar aspoň 18/36 a nad oběma nulami; jen to jde do pater 1 až 3.
 
@@ -1491,6 +1497,8 @@ Otázka: napíše zařízení kostry vůbec slova rukopisu, a když ano, má jeh
 
 ### Slotový stroj s obsahem nedosáhne tvaru rukopisu (I136)
 
+**Staženo 19. 10. 2026** ([FAKTA N23](FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim); RemoteFox ukončil větev bran a testů tvaru): test četl rukopis jedním čtením na knihu a skládal slovo z pevných sad; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
+
 Otázka: napíše nějaký malý stroj, který nese otevřený text (stará francouzština), text tvaru rukopisu, když slovo skládá jako předpona + jádro + koncovka ze sad, písmena volí jádro (se skupinou i koncovku nebo předponu) a šev, místo v řádku a stránka nastavují zbytek? Žíhání nad 16 parametry proti 36 měrám s rozsahy z tréninkové půlky knihy (24 měr řídí, 12 odložených), strop = liché stránky 34/36; kolo 1 se 13 parametry, kolo 2 navíc jednotka slovo, kolísání `e`/`i`, sdružené `qo`/`o` před `k`-jádrem po `-y`/`-n` ([rodina](rodiny/stroj_slotovy.md)).
 
 **Výsledek: ne.** Proti rukopisu kolo 1 10 až 16 měr z 36 (medián 14, 24 seedů po 600 tazích), kolo 2 12 až 20 (medián 15,5); nejlepší 20/36 = 16/24 řídících + 4/12 odložených, pokrytí slov 0,952 (jednotka slovo, 100 jader, šev kola 0,8, koncovka podle písmene, sdružené `qo`/`o`, kolísání 0,1, nastavení po stránce). Proti rozsahům z knihy se zamíchanými glyfy uvnitř slov (nula) 12 až 17 a 10 až 17 (medián 13,5 a 14). Kontrola zasazeným strojem: 4 z 8 a 5 z 8 seedů dojde na ≥ 30/36 (až 35), medián všech měr 28,5 a 32. Blokuje ve všech 24 seedech kola 2: čtyři nejčastější jádra pod 0,65 a vazba předpona × koncovka pod 0,62 bitu (24/24), návrat ob jedno 0 proti 1,8 až 2,2 (22), poslední znak předpovídá slovo nad 1,24 (20), shluky častých slov 1,0 proti 1,55 až 1,89 (20), „mimo vzorec“ nad 0,10 (20), deset nejčastějších slov pod 29 % (19), hapaxy pod 57 % (17); v kole 1 navíc `qok` po `-y` a `ok` po `-n` (24/24), klima koncovek a obliba archu (24/24), předpona před `ch`-jádrem (22). Obsah z jazyka dává buď málo opakování, nebo moc pořadí slov (0,13 bitu proti ≤ 0,034); rukopis má strmou hlavu slovníku se shluky a žádné pořadí naráz, a sloty uvnitř slova nejsou nezávislé.
@@ -1500,6 +1508,8 @@ Otázka: napíše nějaký malý stroj, který nese otevřený text (stará fran
 **Soubory:** `scripts/wheel_assembly.py`, `scripts/wheel_assembly_summary.py`, `tests/test_wheel_assembly.py`, `data/wheel_assembly_run.txt`, `data/wheel_assembly_summary_run.txt`, [rodina](rodiny/stroj_slotovy.md), FAKTA I136.
 
 ### Části slov z položek kola: kolo nenapíše víc než zamíchané kolo (I137)
+
+**Staženo 19. 10. 2026** ([FAKTA N24](FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
 
 Otázka (brána nové jednotky „část slova ↔ položka kola“ místo „písmeno ↔ položka“, bez lámání): dá se inventář začátků, jader a koncovek rukopisu (`word_parts.split`, opatrný přepis se sloučenými volnými tvary, podoby A a B zvlášť) poskládat z textů položek kola? Tři úrovně: přesně (volné tvary sloučené na obou stranách), po kanonu abecedy (`canon_alphabet.to_wheel`), kanon nebo dvě sousední položky téhož prstence. Pokrytí slova = podíl tokenů, jejichž každá neprázdná část je v inventáři (horní mez, kolik knihy taková jednotka napíše). Nula: glyfy každého prstence slité, zamíchané a rozdané zpět do položek se zachováním délek (rodina `a` jako jeden znak), 100 losů. Kontrola: rukopis přešifrovaný strojem s touto jednotkou (typ části → položka kola).
 
@@ -1512,6 +1522,8 @@ Otázka (brána nové jednotky „část slova ↔ položka kola“ místo „p�
 **Soubory:** `scripts/wheel_part_gate.py`, `tests/test_wheel_part_gate.py`, `tests/test_bench_reading.py`, `data/wheel_part_gate_run.txt` (kanon), `data/wheel_part_gate_old_reading_run.txt` (staré čtení), FAKTA I137.
 
 ### Co nese stopa prstence 3 v bráně částí slov (I138)
+
+**Staženo 19. 10. 2026** ([FAKTA N25](FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
 
 Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky dělají přebytek prstence 3 nad nulou a kterými položkami; drží v obou půlkách stránek (střídavě), ve všech pěti podobách korpusu, pod druhou nulou; jsou to části švu? Příspěvek části = tokeny ztracené jejím vyjmutím z inventáře minus totéž průměrně v nule; vyřazení jedné položky. Nula 1 jako I137 (200 losů), nula 2 = položky prstence 3 nahrazené položkami prstenců 1, 2, 4 stejné délky (200 losů). Kontrola: prstenec 3 s jednoznakovými položkami nahrazenými nejčastějšími částmi B. Předpověď v docstringu: osm jednoznakových položek, padne pod nulou 2, drží v půlkách, se švem nesouvisí.
 

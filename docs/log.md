@@ -265,3 +265,8 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - I137 kanon: A 0,303 / 0,305 / 0,387, nula 0,345 / 0,355 / 0,490; B 0,353 / 0,358 / 0,399, nula 0,396 / 0,405 / 0,468; holé `ch` kolo nekryje; kontrola 1,000, s 5 % šumu 0,828 až 0,902 (staré čtení 0,857 až 0,910)
 - I138 kanon: `sh` 22 dává `see` +0,009 / +0,002 a `eed` +0,000 / +0,003 místo `ch`; nula 1 A z 1,4 až 2,0, B 1,2 až 1,4; nula 2 A 3,9 až 5,8, B 2,4 až 3,9; kontrola A z 2,2 až 3,0, B 4,5 až 6,0; šev beze změny
 - → verdikty drží: pokrytí kostry dělá tvar kostry, ne kolo (I133 ⚠, I135 ⚠ pro tyto tvary), části slov z položek ne nad nulou (I137 ✔), stopa prstence 3 zčásti a o něco slabší (I138 ⚠)
+
+### 19. 10. 23:14 · Stažení I133 až I138 (dokumenty, nic se neměřilo; RemoteFox ukončil větev bran a testů tvaru)
+- FAKTA: řádky I133 až I138 z oddílu I do N (N20 až N25); EXPERIMENTY: poznámka o stažení nad každým zápisem, těla a kotvy beze změny
+- důvod: testy chtěly část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četly rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže jejich „ne“ je vlastnost testu, ne kola; I136 jen čtení na knihu a pevné sady
+- → kostra: ne zůstává jen pro slovo jako jednotku a nápis na f66r (patra 0 a 4), patra 1 až 3 bez verdiktu; slotový stroj a části slov z položek kola bez verdiktu

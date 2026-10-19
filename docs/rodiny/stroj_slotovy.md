@@ -2,7 +2,7 @@
 
 ## Myšlenka
 
-Obrátit pořadí: místo luštit rukopis zařízením z kola napřed najít *jakýkoli* malý stroj, který nese otevřený text a píše text tvaru rukopisu, a teprve ten přiřadit dílům kola. Každá rodina z kola dosud končí na 10 až 20 z 36 měr a mine vždy totéž: stavbu slova (pozice znaků, „mimo vzorec“), šev, lokalitu (shluky, barva odstavce, obliba archu) a `k`-kmeny po `-y`/`-n` ([brána kostry, I135](../EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135)). Stroj je proto slotový: slovo = předpona + jádro + koncovka ze sad, písmena otevřeného textu volí jádro (a se skupinou i koncovku nebo předponu), šev, místo v řádku a stránka nastavují zbytek. Návrh „kolo-assembly“ je RemoteFoxův (16. 10.), tohle je jeho dopředná půlka.
+Obrátit pořadí: místo luštit rukopis zařízením z kola napřed najít *jakýkoli* malý stroj, který nese otevřený text a píše text tvaru rukopisu, a teprve ten přiřadit dílům kola. Každá rodina z kola dosud končí na 10 až 20 z 36 měr a mine vždy totéž: stavbu slova (pozice znaků, „mimo vzorec“), šev, lokalitu (shluky, barva odstavce, obliba archu) a `k`-kmeny po `-y`/`-n` ([brána kostry, I135](../EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135), staženo). Stroj je proto slotový: slovo = předpona + jádro + koncovka ze sad, písmena otevřeného textu volí jádro (a se skupinou i koncovku nebo předponu), šev, místo v řádku a stránka nastavují zbytek. Návrh „kolo-assembly“ je RemoteFoxův (16. 10.), tohle je jeho dopředná půlka.
 
 ## Jak
 
@@ -30,9 +30,9 @@ Hledání tedy stroj své třídy najde, když tam je; 400 tahů někdy nestač�
 | rukopis (strop 34) | 10 až 16, medián 14 | **12 až 20, medián 15,5** | 0,80 až 0,96 |
 | zamíchané glyfy (nula) | 12 až 17, medián 13,5 | 10 až 17, medián 14 | 0,17 až 0,31 |
 
-- **Verdikt: ne.** Slotový stroj s obsahem dojde proti rukopisu nejvýš na 20/36 (seed 103: jednotka slovo, 100 jader, předpona ze švu kola 0,8, koncovka podle písmene, sdružené `qo`/`o`, kolísání 0,1, nastavení po stránce), medián 15,5; proti textu bez stavby slova 14. Rukopis leží na úrovni nuly, strop je 34. Odložené míry: nejvýš 6 z 12.
+- **Verdikt: staženo** (19. 10., [FAKTA N23](../FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim)): test četl rukopis jedním čtením na knihu a skládal slovo z pevných sad; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla jako data: slotový stroj s obsahem dojde proti rukopisu nejvýš na 20/36 (seed 103: jednotka slovo, 100 jader, předpona ze švu kola 0,8, koncovka podle písmene, sdružené `qo`/`o`, kolísání 0,1, nastavení po stránce), medián 15,5; proti textu bez stavby slova 14. Rukopis leží na úrovni nuly, strop je 34. Odložené míry: nejvýš 6 z 12.
 - **Co blokuje ve všech 24 seedech kola 2:** čtyři nejčastější jádra pod 0,65 (24/24), vazba předpona × koncovka 0,3 bitu proti 0,62 až 0,77 (24/24), návrat ob jedno 0 proti 1,8 až 2,2 (22), poslední znak předpovídá slovo moc (20), shluky častých slov 1,0 proti 1,55 až 1,89 (20), „mimo vzorec“ nad 0,10 (20), deset nejčastějších slov kryje míň než 29 % (19), hapaxy pod 57 % (17). V kole 1 navíc `qok` po `-y` a `ok` po `-n` (24/24, sdružená volba to spravila), klima koncovek a obliba archu (24/24), předpona před `ch`-jádrem, kterou kniha nepíše (22).
-- **Co z toho plyne pro stroj:** obsah z jazyka dává stroji buď málo opakování (hapaxy 29 %, shluky 1,0, návrat ob jedno 0) nebo moc pořadí slov (0,13 bitu proti ≤ 0,034); rukopis má obojí naráz: strmou hlavu slovníku s lokálními shluky a žádné pořadí. Uvnitř slova nejsou sloty nezávislé: předpona jde s typem jádra (`k`-jádra berou `qo`/`o`, `ch`-jádra nic) a s koncovkou. To jsou vlastnosti, které musí mít každý další návrh, než se pustí na pool.
+- **Co z toho plyne pro stroj:** obsah z jazyka dává stroji buď málo opakování (hapaxy 29 %, shluky 1,0, návrat ob jedno 0) nebo moc pořadí slov (0,13 bitu proti ≤ 0,034); rukopis má obojí naráz: strmou hlavu slovníku s lokálními shluky a žádné pořadí. Uvnitř slova nejsou sloty nezávislé: předpona jde s typem jádra (`k`-jádra berou `qo`/`o`, `ch`-jádra nic) a s koncovkou.
 
 ## Meze
 
@@ -47,4 +47,4 @@ Hledání tedy stroj své třídy najde, když tam je; 400 tahů někdy nestač�
 - Výpisy: `data/wheel_assembly_run.txt` (obě kola, běh po běhu s tabulkou měr nejlepšího programu), `data/wheel_assembly_summary_run.txt`.
 - FAKTA: I136. Zápis: [EXPERIMENTY](../EXPERIMENTY.md#slotovy-stroj-s-obsahem-nedosahne-tvaru-rukopisu-i136).
 
-Stav: **ne** (19. 10. 2026, dvě kola).
+Stav: **staženo** (19. 10. 2026, [FAKTA N23](../FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim)): test četl rukopis jedním čtením na knihu a skládal slovo z pevných sad; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola.
