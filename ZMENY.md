@@ -8,6 +8,10 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 Stav k 18. 10. 2026, 18:52. Kostra kola se stavem: patro 1 a patro 2 nad dosahem „další položka“ a čtením přes kruh 4 („blízko“ z patra 1) se počítají; patro 3 nad patrem 2 zařazené s plnou latinkou i bez samohlásek. Ve stavbě: míra z otisků mechanismu (šev, drift po řádku I95/I96, dvě složky stavu I101) jako soudce místo 36 měr, které otáčení nevidí (I128).
 
+## 19. 10. 2026
+
+- 08:19 · **Patro 2 kostry mírou v2, průběžně: 21 spojených dělených shardů, všech 21 ne.** 2 095 kusů, 37 552 konfigurací; kontroly 110 ze 110, síla 1,00; bez kroku 0 p 0,35 až 1,00, odstup −0,016 až −0,273, nejblíž nule `k2c23copy3wholernearest` skupina 3 podoba A (p 0,45, −0,016). Žádný nevystupuje. Patro ještě běží (~3 000 z ~4 000 kusů, konec odhadem 20. 10.), verdikt až potom. → `scripts/kostra_p2v2_join.py`, `data/kostra_p2v2_join_*_run.txt`, [zápis](docs/EXPERIMENTY.md#patro-2-kostry-zarizeni-spojene-z-kusu-i133)
+
 ## 18. 10. 2026
 
 - 18:52 · **Patro 2 kostry s dosahem „nejbližší položka“ nenechá stát nic, patro 3 tam nemá co číst (I134).** Z 358 hotových ze 370 shardů (jen zařízení se stavem, otočení po slově, `e0`) stojí 0 konfigurací. Po patře 1 s dosahem „další položka“ a čtením přes kruh 4 stojí 124 991 (8 487 blízko) v 575 z 1 090 shardů; patro 3 nad nimi ~35 800 jádro-hodin na sadu, proto napřed patro 2 nad „blízko“ (547 shardů, 9 626 konfigurací), „daleko“ (123 112) až podle výsledku. Meze: 12 shardů nedoběhlo, bezstavová zařízení patro 2 neměří. → `data/kostra_p3v2/estimate_cost.py`, `data/kostra_p3v2/estimate_cost_run.txt`, `docs/FAKTA.md` I134

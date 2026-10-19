@@ -1456,9 +1456,11 @@ Otázka: rozvine se rukopis na místa kola zařízení `k4c23copy3proj_abovernea
 
 **Výsledek: ne.** 336 kusů, 6 032 konfigurací, 58 kroků, žádná nechybí ani není dvakrát. Bez kroku 0: nejlepší konfigurace rukopisu 4,985 bitu na písmeno, nejlepší nuly 4,904 až 5,021, 11 z 19 nul ≤ rukopis, p 0,60, odstup −0,081; s krokem 0 p 0,55, odstup −0,269. Jednotlivě pod všemi svými nulami 30 z 6 032 konfigurací, náhodou se čeká kolem 302. Kontroly 13 ze 13, nejmenší odstup 1,537 bitu, síla 1,00.
 
+**Průběžný stav (19. 10.):** spojeno 21 dělených shardů (včetně tohoto), 2 095 kusů, 37 552 konfigurací, každý úplný; všech 21 ne. Kontroly 110 ze 110, síla 1,00; bez kroku 0 p 0,35 až 1,00, odstup −0,016 až −0,273. Nejblíž nule `k2c23copy3wholernearest` skupina 3 podoba A (p 0,45, odstup −0,016), nejnižší p `k4c23copy3proj_abovernearest` skupina 3 podoba A (p 0,35, odstup −0,070; jednotlivě pod všemi nulami 175 z 1 824 konfigurací, náhodou ~91, buňky korelované; u ostatních 0 až 30). Žádný nevystupuje. Patro 2 mírou v2 ještě běží (~3 000 z ~4 000 kusů, konec odhadem 20. 10.); verdikt celého patra až po doběhnutí.
+
 **Meze:** rukopis se rozvine jen z 7 až 9 % slov (krok 0 17 %), bity jsou tedy hlavně pokuta za nerozvinutá slova; jen otočení po slově a bez prázdných písmen; 19 nul, nejmenší možné p 0,05.
 
-**Soubory:** `scripts/kostra_p2v2_join.py`, `scripts/kostra_unwind.py` (`--measure v2`), `data/kostra_p2v2_join_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I133.
+**Soubory:** `scripts/kostra_p2v2_join.py`, `scripts/kostra_unwind.py` (`--measure v2`), `data/kostra_p2v2_join_run.txt`, `data/kostra_p2v2_join_*_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I133.
 
 ### Patro 2 kostry s dosahem nearest nenechá stát nic (I134)
 

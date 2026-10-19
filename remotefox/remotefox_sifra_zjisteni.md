@@ -1,6 +1,6 @@
 # Šifra: co o ní odhadujeme
 
-Pracovní obraz šifry pro RemoteFox, stav k 18. 10. 2026. Ne seznam pokusů (ten je v [zápisech pokusů](remotefox_analyza_kola_pokusy.md) a v `docs/FAKTA.md`), ale co z nich plyne pro stroj: co víme, co odhadujeme, co padlo, kde to stojí. Kódy jako I95 jsou řádky v `docs/FAKTA.md`, kde je každé číslo i se skriptem.
+Pracovní obraz šifry pro RemoteFox, stav k 19. 10. 2026. Ne seznam pokusů (ten je v [zápisech pokusů](remotefox_analyza_kola_pokusy.md) a v `docs/FAKTA.md`), ale co z nich plyne pro stroj: co víme, co odhadujeme, co padlo, kde to stojí. Kódy jako I95 jsou řádky v `docs/FAKTA.md`, kde je každé číslo i se skriptem.
 
 ## Slovníček, aby byla čísla čitelná
 
@@ -106,7 +106,9 @@ Poznámka k samotným slovům: v dobových textech (12 jazyků) existuje první 
 
 **Kontrola.** Zasazený text vyjde pod všemi 19 nulami ve všech 32 změřených větvích čtyř zařízení. I když se ze zasazeného textu nechá rozsekat jen tolik slov jako z rukopisu (20 až 37 %), projde 11 z 12 větví; neprošlo jen otáčení po písmenu u průmětu z kruhu 4. Zařízení, které se otočením nemění, tím měřit nejde (zamíchané kolo je jen přejmenované pravé), takže se vynechává.
 
-**Výsledek zatím.** První zařízení spojené ze všech 336 kusů (průmět nad položkou z kruhu 4, řez 2/3, 2 až 4 písmena na slovo, ruce 2 a 3): 6 032 konfigurací, kontroly 13 ze 13; rukopis: 11 z 19 zamíchaných kol dá stejně dobrý nebo lepší výsledek, **vyloučeno**. Zbytek patra se počítá, patro 3 (latinka na řadě sedmnácti po abecedě) čeká na něj.
+**Výsledek zatím.** První zařízení spojené ze všech 336 kusů (průmět nad položkou z kruhu 4, řez 2/3, 2 až 4 písmena na slovo, ruce 2 a 3): 6 032 konfigurací, kontroly 13 ze 13; rukopis: 11 z 19 zamíchaných kol dá stejně dobrý nebo lepší výsledek, **vyloučeno** (I133). K 19. 10. je takto spojených 21 zařízení (37 552 konfigurací), všechna vyloučená: kontroly 110 ze 110, p 0,35 až 1,00, rukopis nikde nevystoupí. S dosahem „nejbližší položka“ (písař vezme nejbližší položku, když pod místem nic není) nenechá patro 2 stát žádnou konfiguraci (358 ze 370 skupin hotových, I134), patro 3 tam nemá co číst. Zbytek patra 2 doběhne odhadem 20. 10.; pak patro 3 (latinka na řadě sedmnácti po abecedě) nad tím, co zůstane, a patro 2 i nad dosahem „další položka“ a čtením přes kruh 4.
+
+**Tichá písmena** (I132). Když písař samohlásky vůbec nepíše, patro 3 latinku pozná, jen když ví, že chybí: s tichou sadou samohlásek kontrola prošla ve 12 ze 13 podob švu, bez ní v 0 ze 4. Když samohlásky vypadávají jen občas (každá s pravděpodobností 0,1 až 0,6), detektor jazyka text drží jako jazyk i bez sady. Patro 3 proto poběží dvakrát: s plnou latinkou a bez samohlásek.
 
 ## Co padlo (nevracet se)
 
@@ -122,6 +124,6 @@ Poznámka k samotným slovům: v dobových textech (12 jazyků) existuje první 
 
 Stroj: po stránkách nastavení (barva stránky); uvnitř řádku pomalý stav držící dvě až čtyři slova; hrubá třída jdoucí dopředu; jemné počítadlo; šev. Slovo: rám (začátek, koncovka) + jádro (vysoký znak a běh `e`); rám je z větší části klíč. Obsah: nejspíš v jádru jako celku nebo v tom, co řádek nastavuje; ne písmeno za slovo, ne jádro za písmeno.
 
-Z hrubé síly plyne, jak obsah na kole nesen není: písmeno → jedna položka s otočením jen na stránku a řádek (teorie v deseti jazycích, I123), ani s homofony a nejmenším stavem (I124), ani s programem nebo tabulkou programů rozsekávající slova (I125, I126). Kostra kola se stavem nesloží nápis latinkou na f66r z žádného čtení, které latinka dovoluje: 300 čtení (I130) ani 1 920 čtení písmeno po písmenu, s nulou jako zkratkou 2 880 (I131); kolo otáčené po písmenu nebo slově ho nesloží z `u en mue clef` (I129). Síto pravý program pozná i na textu, který nezná (I127), takže jeho „ne“ platí pro rodinu písmeno = položka; kolo otáčené během psaní síto 36 statistikami nerozliší (I128).
+Z hrubé síly plyne, jak obsah na kole nesen není: písmeno → jedna položka s otočením jen na stránku a řádek (teorie v deseti jazycích, I123), ani s homofony a nejmenším stavem (I124), ani s programem nebo tabulkou programů rozsekávající slova (I125, I126). Kostra kola se stavem nesloží nápis latinkou na f66r z žádného čtení, které latinka dovoluje: 300 čtení (I130) ani 1 920 čtení písmeno po písmenu, s nulou jako zkratkou 2 880 (I131); kolo otáčené po písmenu nebo slově ho nesloží z `u en mue clef` (I129). Síto pravý program pozná i na textu, který nezná (I127), takže jeho „ne“ platí pro rodinu písmeno = položka; kolo otáčené během psaní síto 36 statistikami nerozliší (I128). Rukopis rozvinutý na místa kola se nesoustředí na jednu záměnu u žádného z 21 dosud spojených zařízení (I133) a s dosahem „nejbližší položka“ nenechá stát nic (I134).
 
-Nejbližší krok: dojedou první dvě patra kostry (otisky, rozvinutí na místa kola), pak třetí s latinkou na řadě, i bez samohlásek; nápis se substituční tabulkou; nastavení kola na každý řádek podle pravidla.
+Nejbližší krok: dojedou první dvě patra kostry (otisky, rozvinutí na místa kola; patro 2 odhadem 20. 10.), pak třetí s latinkou na řadě, i bez samohlásek; nápis se substituční tabulkou; nastavení kola na každý řádek podle pravidla.

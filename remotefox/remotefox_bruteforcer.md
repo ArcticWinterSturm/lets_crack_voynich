@@ -1,6 +1,6 @@
 # Lamač: co měří a co vyšlo
 
-Stav k 18. 10. 2026, 16:30. Lamač je sada programů, které zkoušejí, jak by se kolem z f57v dalo šifrovat. Každé číslo se čte jen jako odstup od **nuly** (stejný kód na kole se zamíchanými texty nebo na zamíchaném textu) a platí jen tam, kde prošla **kontrola** (náš vlastní text zašifrovaný známým klíčem, který lamač musí najít naslepo). Pojmy jsou ve slovníčku na stránce [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md), jednotlivé rodiny pokusů na stránce [Rodiny pokusů s kolem](../docs/rodiny/README.md). Starší znění téhle stránky je v archivu ([k 15. 10. 16:40](../docs/archiv/remotefox_bruteforcer_2026-10-18.md), [před ním](../docs/archiv/remotefox_bruteforcer_2026-10-15.md)).
+Stav k 19. 10. 2026, 08:20. Lamač je sada programů, které zkoušejí, jak by se kolem z f57v dalo šifrovat. Každé číslo se čte jen jako odstup od **nuly** (stejný kód na kole se zamíchanými texty nebo na zamíchaném textu) a platí jen tam, kde prošla **kontrola** (náš vlastní text zašifrovaný známým klíčem, který lamač musí najít naslepo). Pojmy jsou ve slovníčku na stránce [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md), jednotlivé rodiny pokusů na stránce [Rodiny pokusů s kolem](../docs/rodiny/README.md). Starší znění téhle stránky je v archivu ([k 15. 10. 16:40](../docs/archiv/remotefox_bruteforcer_2026-10-18.md), [před ním](../docs/archiv/remotefox_bruteforcer_2026-10-15.md)).
 
 ## Kde jsme
 
@@ -19,7 +19,7 @@ Stav k 18. 10. 2026, 16:30. Lamač je sada programů, které zkoušejí, jak by 
 - **Rozbal a prosívej** ([kostra kola](../docs/rodiny/kostra.md)). Jeden postup pro celou knihu, mění se jen nastavení kola; každá volba (kruh, řez, co se opisuje, kdy se kolo otočí, šev) je parametr. Patra jdou od nejlevnějšího, každé dostane jen to, co předchozí nechalo stát. Vylučuje zatím: celé slovo otevřeného textu jako jedno slovo knihy (šev to nepustí) a nápis na f66r s klíčem písmeno → položka.
   - Patro 0, tabulka švu bez klíče: slovo jako jednotka **ne** ([I130](../docs/EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-se-stavem-i130)); písmeno bez verdiktu.
   - Patro 1, otisky mechanismu (šev, drift po řádku) prosívají konfigurace: **běží**, bez verdiktu.
-  - Patro 2, jestli se rukopis rozvine na místa kola jako jedna záměna: s dosahem „nejbližší položka“ **nenechá stát nic** (358 ze 370 shardů, [I134](../docs/EXPERIMENTY.md#patro-2-kostry-s-dosahem-nearest-nenecha-stat-nic-i134)); spojené zařízení `k4c23copy3proj_abovernearest` **ne** ([I133](../docs/EXPERIMENTY.md#patro-2-kostry-zarizeni-spojene-z-kusu-i133)); nad dosahem „další položka“ a čtením přes kruh 4 **běží**.
+  - Patro 2, jestli se rukopis rozvine na místa kola jako jedna záměna: s dosahem „nejbližší položka“ **nenechá stát nic** (358 ze 370 shardů, [I134](../docs/EXPERIMENTY.md#patro-2-kostry-s-dosahem-nearest-nenecha-stat-nic-i134)); zařízení spojená z kusů **ne**, zatím 21 z 21 (p 0,35 až 1,00, [I133](../docs/EXPERIMENTY.md#patro-2-kostry-zarizeni-spojene-z-kusu-i133)); zbytek patra **běží**, nad dosahem „další položka“ a čtením přes kruh 4 **zařazené**.
   - Patro 3, latinka na řadě sedmnácti po abecedě: **zařazené** nad patrem 2, s plnou latinkou i bez samohlásek; s tichou sadou samohlásek kontrola **platí** (12 ze 13, bez sady 0 ze 4; [I132](../docs/EXPERIMENTY.md#ticha-pismena-pro-patro-3-kostry-latinka-bez-samohlasek-i132)).
   - Patro 4, nápis na f66r: **ne** (I130, I131); záměna podle párů z prstenců 1 a 3 čeká.
 - **Co zbývá.**
@@ -31,8 +31,8 @@ Stav k 18. 10. 2026, 16:30. Lamač je sada programů, které zkoušejí, jak by 
 
 Z `TODO.md`, blok lamače. Každá položka: co se zkusí, ke které větvi stromu patří, stav.
 
-- **Dopočítat patra 1 a 2 kostry** (rozbal a prosívej): otisky a rozvinutí na místa kola přes všechna zařízení se stavem. Patro 2 s dosahem nearest hotové z 358 ze 370 shardů (nestojí nic); patro 1 **běží**.
-- **Patro 2 nad dosahem „další položka“ a čtením přes kruh 4** (rozbal a prosívej): po patře 1 tam stojí 124 991 konfigurací, patro 3 nad nimi by stálo kolem 35 800 jádro-hodin na sadu, patro 2 je levnější síto. Napřed konfigurace „blízko“ z patra 1 (9 626 v 547 shardech, kolem 800 jádro-hodin na všech shardech): **běží**; „daleko“ (123 112 konfigurací, kolem 10 000 jádro-hodin): **čeká** na výsledek „blízko“.
+- **Dopočítat patra 1 a 2 kostry** (rozbal a prosívej): otisky a rozvinutí na místa kola přes všechna zařízení se stavem. Patro 2 s dosahem nearest hotové z 358 ze 370 shardů (nestojí nic), ~3 000 z ~4 000 kusů, 21 spojených zařízení ne, konec odhadem 20. 10.; patro 1 **běží** (2 739 z 3 382).
+- **Patro 2 nad dosahem „další položka“ a čtením přes kruh 4** (rozbal a prosívej): po patře 1 tam stojí 124 991 konfigurací, patro 3 nad nimi by stálo kolem 35 800 jádro-hodin na sadu, patro 2 je levnější síto. Napřed konfigurace „blízko“ z patra 1 (9 626 v 547 shardech, kolem 800 jádro-hodin na všech shardech): **zařazené** za patro 2; „daleko“ (123 112 konfigurací, kolem 10 000 jádro-hodin): **čeká** na výsledek „blízko“.
 - **Patro 3 kostry: latinka na řadě sedmnácti po abecedě** (rozbal a prosívej): čte se jen to, co nechá stát patro 2 v2, dvakrát: plná latinka a latinka bez samohlásek (tichá sada). Dosah nearest nemá co číst. **Zařazené.**
 - **Pevná tichá písmena** (rozbal a prosívej, nápis): kontrola na patře 3 **platí** (I132); zbývá nápis (`uen mue clef` → `n m clf`) a jiné sady než samohlásky. **Navrženo.**
 - **Nápis na f66r se záměnou podle párů z prstenců 1 a 3** (dekóduj): za kolem smí být znak zaměněn za svůj pár; nula = stejně velká tabulka náhodných párů; napřed zkušební běh na cenu. **Čeká** (kontrola prošla).
@@ -156,22 +156,22 @@ jednotka práce:    jeden řádek argumentů skriptu (střípek programů, kus k
 - Jednotka práce: kus programů kruhu 2 nebo 4 (715 kusů), uvnitř oba cíle, slitě i po slovech.
 - Verdikt: součet přes kusy (`f66r_rosetta_summary.py`). Stav: **ne**, 0 z 3 881 740 016 slitě a 0 z 7 309 770 160 po slovech.
 
-**Kostra kola se stavem (I130, I131; patra 1 až 3 bez kódu).** `kostra.py` a patra.
+**Kostra kola se stavem (I130 až I134; patro 1 bez kódu).** `kostra.py` a patra.
 - Otázka: poskládá jeden postup z dílů kola, kde se mění jen nastavení, rukopis nebo nápis na f66r?
 - Směr: rozbal a prosívej (patra 1 až 3), přesná shoda (patro 4).
 - Detektor: patro 0 tabulka švu (`seam_constraints`), 1 otisky, 2 míra v2, 3 bigramový Viterbi, 4 přesná shoda, 5 žíhaný klíč pod `Language.bits` (`kostra_anneal`).
 - Nula: `kostra.shuffled_device` (zamíchané kolo; 2, 19 nebo 3 podle patra), u patra 3 i náhodná pořadí abecedy, u patra 4 náhodné cíle.
 - Kontrola: každá větev (kdy se točí × prázdné písmeno × šev) zašifruje text známou konfigurací a patro ji musí poznat; kontrolní úloha jde první.
 - Jednotka práce: shard = zařízení × skupina × podoba (patra 1 až 3) nebo zařízení (patro 4); velký shard se dělí na kusy (`--part i/n`) a `kostra_p2v2_join` je zpátky spojí, ověří, že žádná konfigurace nechybí ani není dvakrát, a spočítá max-statistiku.
-- Verdikt per zařízení: vystoupí, když p ≤ 0,05 bez kroku 0 a všechny kontroly prošly; vyloučeno, když p > 0,05, kontroly prošly a nejmenší síla je aspoň 0,5; jinak slabé. Stav: patro 0 a 4 **ne**; patro 2 s dosahem nearest nenechá stát nic; patra 1 a 2 (nad dosahem next a čtením přes kruh 4) **běží**; patro 3 **zařazené**.
+- Verdikt per zařízení: vystoupí, když p ≤ 0,05 bez kroku 0 a všechny kontroly prošly; vyloučeno, když p > 0,05, kontroly prošly a nejmenší síla je aspoň 0,5; jinak slabé. Stav: patro 0 a 4 **ne**; patro 2 s dosahem nearest nenechá stát nic, 21 spojených zařízení ne; patra 1 a 2 **běží**, patro 2 nad dosahem next a čtením přes kruh 4 a patro 3 **zařazené**.
 
 **Hrubá síla po programech.** `lamac_hruba.py`: každý program kola jako zařízení pro `WheelJob`, krátké žíhání. **Staženo**, nepřepočítáno: běhy jely před opravou kvóty a hledání; hrubá síla nemá vlastní kontrolu.
 
 ## Kostra: stav jednotlivých pater
 
-- **Patro 1** (otisky): 2 601 hotových úloh z 3 841, bez verdiktu, souhrn až po doběhnutí.
-- **Patro 2** (míra v2, otočení po slově, bez prázdných písmen): 2 008 hotových úloh; s dosahem nearest 358 ze 370 shardů hotových a nestojí v nich žádná konfigurace (I134). Kontrola prošla i v režimu rukopisu, kdy se zasazený text rozvine jen v tom podílu jako rukopis (20 až 37 %): 11 z 12 větví, neprošlo otáčení po písmenu u průmětu z kruhu 4 ([souhrn](../data/kostra_p2v2/summary.md)). První zařízení spojené z kusů, `k4c23copy3proj_abovernearest`, skupina 2 až 4, podoba B: 336 kusů, 6 032 konfigurací, nic nechybí; kontroly 13 ze 13, nejmenší síla 1,00, nejmenší odstup 1,537 bitu; rukopis bez kroku 0 p 0,60, odstup −0,081 → **vyloučeno** (`scripts/kostra_p2v2_join.py`, `data/kostra_p2v2_join_run.txt`). Zbytek doběhne kolem 19. 10.
-- **Patro 2 nad dosahem next a čtením přes kruh 4**: „blízko“ z patra 1 (547 shardů, 9 626 konfigurací) zařazené, „daleko“ (6 757 kusů, 123 112 konfigurací) čeká.
+- **Patro 1** (otisky): 2 739 hotových úloh z 3 382 (zařízení se stavem), bez verdiktu, souhrn až po doběhnutí.
+- **Patro 2** (míra v2, otočení po slově, bez prázdných písmen): 3 012 hotových úloh; s dosahem nearest 358 ze 370 shardů hotových a nestojí v nich žádná konfigurace (I134). Kontrola prošla i v režimu rukopisu, kdy se zasazený text rozvine jen v tom podílu jako rukopis (20 až 37 %): 11 z 12 větví, neprošlo otáčení po písmenu u průmětu z kruhu 4 ([souhrn](../data/kostra_p2v2/summary.md)). První zařízení spojené z kusů, `k4c23copy3proj_abovernearest`, skupina 2 až 4, podoba B: 336 kusů, 6 032 konfigurací, nic nechybí; kontroly 13 ze 13, nejmenší síla 1,00, nejmenší odstup 1,537 bitu; rukopis bez kroku 0 p 0,60, odstup −0,081 → **vyloučeno** (`scripts/kostra_p2v2_join.py`, `data/kostra_p2v2_join_run.txt`). Spojeno zatím 21 dělených zařízení (2 095 kusů, 37 552 konfigurací), všechna vyloučená: kontroly 110 ze 110, síla 1,00, p 0,35 až 1,00, odstup −0,016 až −0,273 (`data/kostra_p2v2_join_*_run.txt`). Zbytek doběhne odhadem 20. 10.
+- **Patro 2 nad dosahem next a čtením přes kruh 4**: „blízko“ z patra 1 (547 shardů, 9 626 konfigurací) zařazené za patro 2, „daleko“ (6 757 kusů, 123 112 konfigurací) čeká.
 - **Patro 3**: zařazené nad patrem 2 v2, plná latinka i bez samohlásek (1 kontrola + 370 shardů × 4 jazyky na sadu); kontrola bez samohlásek s tichou sadou 12 ze 13 (I132).
 - **Patro 4**: 300 čtení a čtení písmeno po písmenu **ne** (0 z 2 950 272 a 0 z 11 801 088 konfigurací); záměna podle 12 párů z prstenců 1 a 3: kontrola 39×, 0 minuto, rukopis čeká.
 
