@@ -1,0 +1,41 @@
+try_lamac-hruba_20261019T213721_f9ff2d at 2026-10-19T23:47:29:
+exit code 0
+the language latin enciphered by k3 prev whole + next next proj_above: 248 lines on 6 pages, 2355 words, 72941 glyphs, 11.40 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 747 in this shard; language latin; 20000 moves per program, turn per pageline
+   anneal backend: native (x86_64, lib add0977de130)
+   k3 prev whole + next next proj_above                         cover 99% | single 3.810 | program 3.276 | null 3.858 | gain +0.583 | lexicon 0.09 | 1 s
+   k2 below opposite whole                                      cover 50% | single 3.452 | program 3.692 | null 3.701 | gain +0.009 | lexicon 0.08 | 6 s
+   k2 quarter proj_above                                        cover 71% | single 3.409 | program 3.395 | null 3.407 | gain +0.012 | lexicon 0.16 | 5 s
+   k3 facing twin whole                                         cover 56% | single 3.442 | program 3.408 | null 3.416 | gain +0.008 | lexicon 0.17 | 9 s
+   k3 quarter prev sign                                         cover 44% | single 3.405 | program 3.399 | null 3.381 | gain -0.018 | lexicon 0.09 | 11 s
+   k1 below facing proj_below + below prev whole                cover 49% | single 3.404 | program 3.472 | null 3.435 | gain -0.038 | lexicon 0.08 | 4 s
+   k1 below next proj_below + prev prev proj_below              cover 46% | single 3.363 | program 3.387 | null 3.356 | gain -0.032 | lexicon 0.11 | 4 s
+   k1 below opposite whole + facing below proj_below            cover 43% | single 3.356 | program 3.332 | null 3.331 | gain -0.002 | lexicon 0.09 | 5 s
+   k1 facing below proj_below + next quarter proj_below         cover 44% | single 3.451 | program 3.364 | null 3.367 | gain +0.003 | lexicon 0.14 | 4 s
+   k2 below next proj_above + facing opposite proj_below        cover 45% | single 3.372 | program 3.436 | null 3.337 | gain -0.098 | lexicon 0.11 | 4 s
+   k2 below prev sign + next quarter whole                      cover 41% | single 3.449 | program 3.325 | null 3.379 | gain +0.054 | lexicon 0.14 | 5 s
+   k2 facing below whole + prev quarter whole                   cover 46% | single 3.516 | program 3.438 | null 3.439 | gain +0.001 | lexicon 0.09 | 3 s
+   k2 facing next proj_below + next quarter proj_above          cover 43% | single 3.341 | program 3.382 | null 3.313 | gain -0.069 | lexicon 0.11 | 4 s
+   k2 facing opposite proj_below + next opposite whole          cover 69% | single 3.519 | program 3.448 | null 3.430 | gain -0.019 | lexicon 0.12 | 4 s
+   k2 facing proj_below + quarter twin whole                    cover 68% | single 3.412 | program 3.428 | null 3.466 | gain +0.038 | lexicon 0.12 | 4 s
+   k2 facing quarter proj_below + facing prev whole             cover 71% | single 3.435 | program 3.491 | null 3.463 | gain -0.027 | lexicon 0.10 | 4 s
+   k2 next opposite whole + next twin proj_above                cover 50% | single 3.340 | program 3.320 | null 3.404 | gain +0.085 | lexicon 0.12 | 5 s
+   k2 next proj_above + facing opposite proj_below              cover 43% | single 3.383 | program 3.411 | null 3.392 | gain -0.019 | lexicon 0.11 | 5 s
+   k2 opposite below whole + quarter facing whole               cover 41% | single 3.474 | program 3.462 | null 3.441 | gain -0.020 | lexicon 0.11 | 4 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 56% | single 3.346 | program 3.402 | null 3.399 | gain -0.003 | lexicon 0.11 | 4 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 70% | single 3.469 | program 3.430 | null 3.493 | gain +0.063 | lexicon 0.10 | 4 s
+   k2 opposite prev proj_above + prev prev proj_below           cover 41% | single 3.434 | program 3.327 | null 3.390 | gain +0.064 | lexicon 0.11 | 5 s
+   k2 opposite proj_above + facing opposite proj_below          cover 47% | single 3.358 | program 3.391 | null 3.403 | gain +0.012 | lexicon 0.11 | 5 s
+   k2 opposite twin whole + quarter next proj_below             cover 58% | single 3.346 | program 3.399 | null 3.363 | gain -0.035 | lexicon 0.12 | 4 s
+   k2 prev facing proj_below + twin twin proj_below             cover 42% | single 3.326 | program 3.279 | null 3.277 | gain -0.002 | lexicon 0.14 | 5 s
+   k2 prev proj_above + next opposite proj_below                cover 49% | single 3.352 | program 3.411 | null 3.393 | gain -0.018 | lexicon 0.09 | 4 s
+   k2 quarter facing proj_below + prev twin whole               cover 67% | single 3.441 | program 3.459 | null 3.429 | gain -0.031 | lexicon 0.09 | 4 s
+   k2 quarter next whole + next facing proj_below               cover 68% | single 3.423 | program 3.538 | null 3.440 | gain -0.098 | lexicon 0.09 | 4 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 48% | single 3.390 | program 3.346 | null 3.422 | gain +0.077 | lexicon 0.12 | 4 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 63% | single 3.465 | program 3.387 | null 3.383 | gain -0.004 | lexicon 0.11 | 4 s
+   k2 quarter quarter proj_below + next twin whole              cover 67% | single 3.406 | program 3.404 | null 3.421 | gain +0.017 | lexicon 0.13 | 4 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 61% | single 3.372 | program 3.462 | null 3.407 | gain -0.055 | lexicon 0.08 | 4 s
+   k2 · proj_below + above below whole                          cover 45% | single 3.438 | program 3.358 | null 3.355 | gain -0.003 | lexicon 0.10 | 5 s
+   k4 above prev proj_above + next quarter whole                cover 40% | single 3.313 | program 3.359 | null 3.390 | gain +0.031 | lexicon 0.10 | 5 s
+PLANT k3 prev whole + next next proj_above: FOUND, rank 1 of 34 annealed (747 programs); gain +0.583, vs single +0.534, key letters back 2/19
+done
+
