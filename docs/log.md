@@ -220,3 +220,11 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - 24 spojených zařízení (2 465 kusů, 44 192 konfigurací): pokrytí 0,008 až 0,477 (2 / 14 / 6 / 2 v pásmech výše); kontroly 123 ze 123, všechny s pokrytím 1,000
 - míra dává nerozsekanému slovu pevnou pokutu, p a odstup tedy měří šum; kontrola to nevidí, zasazený text šifruje samo zařízení
 - → I133 ⚠, I134 ⚠ neměřitelné, N19; patro 2 a 3 mírou v2 zastavené do dopředné brány (`kostra_gate.py`)
+
+### 19. 10. 14:56 · Dopředná brána kostry (`kostra_gate.py`, `kostra_gate_summary.py`, `kostra_gate_run.txt`, `kostra_gate_summary_run.txt`)
+- 1 536 běhů = 384 zařízení × podoba A, B × sloučení `p`/`f`, `r`/`s` ano/ne; otočení po slově, bez švu, skupina 2 až 4, `q` sejmuté; 32 částí, strop rukopisu 36/36 v každé
+- IN 0, OUT 1 536: bez zasazení 280 (nemá dost píšících položek pro 20 písmen); pokrytí pod prahem 1 202 (nenapíše 16,2 až 100,0 % slov); tvar pod polovinou 54 (pokrytí 0,760 až 0,969, tvar 4 až 9/36, nuly 2 až 10), všech 54 `proj_above`/`proj_below` řez 3/4, z nich 26 s pokrytím ≥ 0,90
+- pokrytí `one`, všechny běhy: < 0,05 560, < 0,15 426, < 0,30 226, < 0,50 256, < 0,70 8, < 0,90 34, ≥ 0,90 26
+- nejlepší tvar 20/36 (`k4c34copy3last2` B sloučeno, nuly 11 a 12, pokrytí 0,135); tvar ≥ 18 8 běhů, pokrytí ≤ 0,174; nad oběma nulami 478 z 1 256 se zasazením
+- `any` nad prahem u 6 běhů pokrytím OUT (`proj_below` řez 3/4, tvar 7 až 11)
+- → I135 ✔; kostra uzavřená, patra 1 až 3 nemají co měřit, I133 a I134 neměřitelné (pokrytí ≤ 0,479)
