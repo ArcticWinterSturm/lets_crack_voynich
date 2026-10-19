@@ -942,10 +942,11 @@ class Job:
         else:
             keys = [starting_key(all_signs, sc.letters, rng, self.args.cap) for _ in range(n_states)]
             if start_keys:
-                for key, warm in zip(keys, start_keys):
+                for k, (key, warm) in enumerate(zip(keys, start_keys)):
                     for x in key:
                         if x in warm:
                             key[x] = warm[x]
+                    keys[k] = within_cap(key, set(warm), self.args.cap)
             start, best_bits, best_keys = 0, math.inf, None
             sc.set_keys(keys)
             start_bits = sc.score()
@@ -1084,21 +1085,42 @@ class Job:
 
 
 def starting_key(signs: list[str], letters: list[str], rng: random.Random, cap: int = 2) -> dict:
-    """A random key that keeps the constraints of a state: one letter per sign, every letter at most `cap` times."""
-    pool = letters * max(cap, -(-len(signs) // len(letters)))
+    """
+    A random key that keeps the cap over all its cells: one letter per sign, every letter at most `cap` times; past
+    cap x letters signs the rest empty (20 Oct 2026: the pool used to repeat the letters as often as the signs
+    needed, so the anneal started with a letter on four or more signs and kept them, swaps never undoing it).
+    """
+    pool = letters * cap
     rng.shuffle(pool)
+    pool += [""] * max(0, len(signs) - len(pool))
     return dict(zip(signs, pool))
+
+
+def within_cap(key: dict, kept: set, cap: int) -> dict:
+    """The key with the cap restored: the cells of `kept` stay, any other cell whose letter is over the cap goes empty."""
+    count = Counter(v for x, v in key.items() if x in kept and len(v) == 1)
+    out = {}
+    for x, v in key.items():
+        if x not in kept and len(v) == 1:
+            if count[v] >= cap:
+                v = ""
+            count[v] += 1
+        out[x] = v
+    return out
 
 
 def allowed(new: str, sign: str, key: dict, signs: set, cap: int = 2) -> bool:
     """
-    The constraints of one state: distinct strings, a letter whole for at most `cap` signs, at most a quarter dropped.
-    `signs` are the signs that occur in the text being scored (`occurring`), never key entries without an occurrence:
-    those would raise the quarter above what the text has and let the annealer drop every sign it reads.
+    The constraints of one key: distinct strings, a letter whole for at most `cap` cells, at most a quarter dropped.
+    The cap counts every cell of the key, occurring or not, so a cell that comes back with a turn cannot break it
+    (20 Oct 2026: counted over the occurring signs, the brute force's plant ended with s on nine item signs and
+    beat its own key). The quarter counts `signs`, the signs that occur in the text being scored (`occurring`),
+    never key entries without an occurrence: those would raise the quarter above what the text has and let the
+    annealer drop every sign it reads.
     """
     if not new:
         return sum(1 for y in signs if not key[y] and y != sign) + 1 <= max(1, len(signs) // 4)
-    same = sum(1 for y in signs if y != sign and key[y] == new)
+    same = sum(1 for y, v in key.items() if y != sign and v == new)
     return same == 0 if len(new) > 1 else same < cap
 
 

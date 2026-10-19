@@ -54,7 +54,7 @@ def main() -> None:
     reading = hruba.Reading("open", False)
 
     written, true_pieces, plain_lines, turns, key = planted(wheel, prog, pages, lines, lang, random.Random(1011))
-    device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), reading)
+    device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), reading, "keep")
     text = [[hruba.word_readings(w, reading) for w in words] for words in written]
     cut = [[device.cut(w) for w in words] for words in text]
     report_cut(device, cut, true_pieces)

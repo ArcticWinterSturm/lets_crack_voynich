@@ -370,7 +370,7 @@ class WheelJob(lamac.Job):
             sc.set_turns(done["turns"], done.get("step", 0))
             sc.set_key(done["key"])
             return done["bits"], done["turns"], done["key"], sc
-        all_out = sorted(set(wheel.signs) | set(sc.signs))
+        all_out = sorted(key_symbols(sc, wheel, classes, self.args.step))
         big = {z for z in all_out if lamac.is_big(z)}
         fixed_step = self.args.step
         if running and running["name"] == name:
@@ -396,7 +396,7 @@ class WheelJob(lamac.Job):
             key = lamac.starting_key(all_out, sc.letters, rng, self.args.cap)
             start, best_bits, best = 0, math.inf, None
             sc.set_turns(turns, step)
-            key = frequency_key(key, sc.by_out, sc.letters)
+            key = frequency_key(key, sc.by_out, sc.letters, self.args.cap)
             sc.set_key(key)
             start_bits = sc.score()
         cur = sc.score()
@@ -530,6 +530,8 @@ class WheelJob(lamac.Job):
                         cur = sc.score()
                 else:
                     occurring = lamac.occurring(sc.by_out)
+                    if not occurring:
+                        continue
                     z = rng.choice(sorted(occurring))
                     if rng.random() < SWAP_SHARE:
                         changes = swapped(key, z, rng.choice(sorted(occurring)), big)
@@ -622,14 +624,32 @@ class WheelJob(lamac.Job):
         return bw, m - bw, turns
 
 
-def frequency_key(key: dict, by_out: dict, letters: list[str]) -> dict:
+def frequency_key(key: dict, by_out: dict, letters: list[str], cap: int = 2) -> dict:
     """
     The starting key with the output signs that occur given letters by rank: the commonest sign the commonest
-    letter of the language, the next the next; past the last letter the letters go round again. Entries without an
-    occurrence keep their strings.
+    letter of the language, the next the next; past the last letter the letters go round again, `cap` times in
+    all, and the signs past that are empty, as are the cells without an occurrence: the cap holds over every cell
+    of the key (lamac.allowed), a turn that brings a sign back brings a drop, and a cell nobody reads holds no
+    letter an occurring one could want. 20 Oct 2026: the letters went round without end and the cells without an
+    occurrence kept the starting key's, so the anneal began far over the cap.
     """
-    ranked = sorted(lamac.occurring(by_out), key=lambda z: (-len(by_out[z]), z))
-    return key | {z: letters[i % len(letters)] for i, z in enumerate(ranked)}
+    occurring = lamac.occurring(by_out)
+    ranked = sorted(occurring, key=lambda z: (-len(by_out[z]), z))
+    pool = letters * cap
+    return {z: "" for z in key} | {z: pool[i] if i < len(pool) else "" for i, z in enumerate(ranked)}
+
+
+def key_symbols(sc: WheelScorer, wheel, classes: dict[int, int], step: int) -> set[str]:
+    """
+    The cells the key needs: the wheel's signs and every symbol the device writes for a sign of the text at some
+    turn (a sign passing through writes itself). A sign the device writes nothing for, the brute force's piece no
+    item writes, has no cell: its position is a drop.
+    """
+    out = set(wheel.signs)
+    for x, q, k in {(x, classes.get(s, 0), k) for x, s, k in zip(sc.signs, sc.states, sc.k)}:
+        for t in range(TURNS):
+            out.update(wheel.map(x, q, t, k, max(step, 0))[0])
+    return out
 
 
 def swapped(key: dict, z: str, other: str, big: set) -> dict | None:

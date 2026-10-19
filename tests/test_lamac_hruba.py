@@ -66,34 +66,68 @@ def test_the_wheel_piece_sh_is_read_as_a_bench_too():
     assert device.item_of == {"seeo": 0, "l": 1}
 
 
-def test_the_canon_needs_a_tag_naming_it(monkeypatch):
-    for argv in ([], ["--tag", "v2"], ["--tag", "shbench"], ["--bench-order", "fixed", "--tag", "shbench_open"], ["--sh", "glyph", "--bench-order", "fixed"]):
+def test_every_run_needs_a_tag_naming_its_reading_and_the_score_s2(monkeypatch):
+    for argv in (
+        [],
+        ["--tag", "v2"],
+        ["--tag", "shbench_open"],
+        ["--tag", "shbench_s2"],
+        ["--bench-order", "fixed", "--tag", "shbench_open_s2"],
+        ["--sh", "glyph", "--bench-order", "fixed", "--tag", "shglyph_s2"],
+        ["--sh", "glyph"],
+        ["--merge-pf", "--tag", "shbench_open_s2"],
+        ["--tag", "shbench_open_mergepf_s2"],
+        ["--foreign", "keep", "--tag", "shbench_open_s2"],
+        ["--tag", "shbench_open_keepforeign_s2"],
+    ):
         monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", *argv])
         with pytest.raises(SystemExit):
             hruba.parse_args()
-    for argv in (["--merge-pf", "--tag", "shbench_open"], ["--tag", "shbench_open_mergepf"], ["--sh", "glyph", "--merge-pf"]):
-        monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", *argv])
-        with pytest.raises(SystemExit):
-            hruba.parse_args()
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--tag", "shbench_open"])
-    assert hruba.reading_of(hruba.parse_args()) == CANON
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--merge-pf", "--tag", "shbench_open_mergepf"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--tag", "shbench_open_s2"])
+    args = hruba.parse_args()
+    assert hruba.reading_of(args) == CANON and args.foreign == "drop"
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--merge-pf", "--tag", "shbench_open_mergepf_s2"])
     assert hruba.reading_of(hruba.parse_args()) == hruba.Reading(merge_pf=True)
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--sh", "glyph"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--sh", "glyph", "--tag", "shglyph_s2"])
     assert hruba.reading_of(hruba.parse_args()) is None
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--foreign", "keep", "--tag", "shbench_open_keepforeign_s2"])
+    assert hruba.parse_args().foreign == "keep"
+
+
+def test_a_piece_no_item_writes_at_the_turn_writes_nothing_unless_kept():
+    table = (("ol", "dy"),) + (("dy", None),) * (kolo.TURNS - 1)
+    device = hruba.ProgramDevice(None, None, table, CANON)
+    assert device.map("ol", 0, 0) == (["i00"], 3)
+    assert device.map("ol", 0, 1) == ([], 0)
+    assert device.map("dy", 0, 1) == (["i00"], 3)
+    kept = hruba.ProgramDevice(None, None, table, CANON, "keep")
+    assert kept.map("ol", 0, 1) == (["ol"], 0)
+
+
+def test_the_turn_of_a_page_is_where_the_program_writes_most_of_it():
+    table = tuple((("ol", "dy") if t == 5 else ("dy", "ol") if t == 6 else ("ar", "or")) for t in range(kolo.TURNS))
+    device = hruba.ProgramDevice(None, None, table, CANON)
+    cut = [[["ol", "dy"], ["ol"]], [["dy", "ol"]], [["ol"]]]
+    assert hruba.coverage_turns(device, cut, ["f1", "f1", "f2"], "pageline") == [5, 6, 5]
+    assert hruba.coverage_turns(device, cut, ["f1", "f1", "f2"], "page") == [5, 5, 5]
+    assert device.written("ol", 5) == "i00" and device.written("ol", 0) == "ol"
+    fixed = hruba.FixedTurns(device)
+    assert fixed.map("i01", 0, 3) == (["i01"], 3) and fixed.map("ol", 0, 3) == ([], 0)
+    assert hruba.FixedTurns(hruba.ProgramDevice(None, None, table, CANON, "keep")).map("ol", 0, 3) == (["ol"], 0)
 
 
 def test_a_reading_tag_stays_in_the_topic_hruba_and_the_plant_has_its_own_job():
-    line = "hruba: --shard 0 --shards 6000 --lang latin --tag shbench_open"
+    line = "hruba: --shard 0 --shards 6000 --lang latin --tag shbench_open_s2"
     assert lamac_api.topic_of(line) == "hruba"
+    assert lamac_api.topic_of("hruba: --shard 0 --shards 480 --lang ofr --sh glyph --tag shglyph_s2") == "hruba"
     assert lamac_api.topic_of("hruba: --shard 2 --shards 14 --lang ofr --tag v2") == "hruba_v2"
-    assert lamac_api.topic_of("hruba: --shard 2 --shards 14 --lang ofr --tag v2_shbench_open") == "hruba_v2"
-    assert queue.job_name(line.split()) == "hruba_0of6000_latin_shbench_open"
+    assert lamac_api.topic_of("hruba: --shard 2 --shards 14 --lang ofr --tag v2_shbench_open_s2") == "hruba_v2"
+    assert queue.job_name(line.split()) == "hruba_0of6000_latin_shbench_open_s2"
     plant = queue.job_name([*line.split(), "--plant", "k2 below proj_below"])
-    assert plant == "hruba_plant_0of6000_latin_shbench_open"
-    for name in (plant, "hruba_0of6000_latin_shbench_open"):
+    assert plant == "hruba_plant_0of6000_latin_shbench_open_s2"
+    for name in (plant, "hruba_0of6000_latin_shbench_open_s2", "hruba_0of480_ofr_shglyph_s2"):
         assert queue.topic_of_name(name, ()) == "hruba"
-    assert queue.topic_of_name("hruba_2of14_ofr_v2_shbench_open", ()) == "hruba_v2"
+    assert queue.topic_of_name("hruba_2of14_ofr_v2_shbench_open_s2", ()) == "hruba_v2"
 
 
 def test_the_plant_verdict_ranks_by_the_smaller_gain():

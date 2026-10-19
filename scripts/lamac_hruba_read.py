@@ -1,0 +1,175 @@
+"""
+The second stage of the brute force (lamac_hruba.py ranks the programs of wheel_programs with a short anneal): ONE
+program read in full, the key, the turns and the language model, and the pages it gives printed as text to read.
+
+Question   what does the manuscript say when this program of the wheel and a key read it, and does the program read
+           it better than the same program on a wheel whose rings are shuffled?
+Reading    as lamac_hruba (the canon, alphabet of units; fingerprints.piece_readings): the manuscript and every piece
+           of the program's table read with every reading of a word an alternative, k and t apart, p and f apart
+           unless --merge-pf, the a family one unit, sh a bench with s, r or d, a bench with a tall glyph in all three
+           orders, a bare c e or a begun bench; --sh glyph is the reading before 20 Oct. A word is cut in the reading
+           the program's pieces compose.
+Turns      as lamac_hruba s2: per page the offset under which the program writes most of the page's pieces, a
+           line's turn the offset plus its order on the page; the key alone is annealed (the null finds its own).
+Score      kolo.WheelJob as lamac_hruba with the score s2: a piece no item writes at the line's turn writes nothing
+           (the price of a drop; --foreign keep for the old free cell), the cap of a letter held over every cell of
+           the key, swaps of two letters, the quarter of drops over the occurring signs. --moves annealing moves,
+           --restarts chains (the best kept). Single = one key on the pieces without the wheel; null = the same
+           program on the wheel with the texts of every ring shuffled; gain = null - program.
+Control    --plant PROGRAM: the text is the language enciphered by that program (lamac_hruba.planted_lines: the
+           sample's pages and line lengths, the key by use, the turn the page's offset plus the line's order) and
+           read back by it; the key letters given back are counted (lamac_hruba.letters_back) and the plain text is
+           printed under the reading. Without --program the plant is the program read.
+Output     the numbers, the key (item of the start ring -> letter), then every page with its offset and its first
+           --lines lines: the line in the wheel's alphabet (pieces joined by '.', words by spaces), under it the
+           text read ('->'), under that the planted text ('=') for a control.
+
+Run from data/:
+PYTHONPATH=../scripts python ../scripts/lamac_hruba_read.py --plant "k3 prev whole + next next proj_above" --lang latin > lamac_hruba_read_plant_latin_run.txt
+PYTHONPATH=../scripts python ../scripts/lamac_hruba_read.py --program "k3 prev whole + next next proj_above" --lang latin
+"""
+
+from __future__ import annotations
+
+import sys
+import time
+import random
+import argparse
+from pathlib import Path
+from collections import Counter
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lamac  # noqa: E402
+import lamac_kolo as kolo  # noqa: E402
+import lamac_sito as sito  # noqa: E402
+import lamac_hruba as hruba  # noqa: E402
+import canon_alphabet as canon  # noqa: E402
+import wheel_programs as wp  # noqa: E402
+from language_model import Language  # noqa: E402
+
+
+def main() -> None:
+    args = parse_args()
+    started = time.time()
+    reading = hruba.reading_of(args)
+    tagged = lamac.page_lines(args.hand, args.sample, random.Random(11))
+    pages = [words[0][1:] for words in tagged]
+    written = [words[1:] for words in tagged]
+    wheel = wp.Wheel(kolo.load_rings())
+    prog = sito.parse_program(args.program)
+    lang = Language(args.lang, "medieval")
+    drop_cost = lamac.unigram_entropy(lang)
+
+    planted_key: dict[str, tuple[int, ...]] = {}
+    plain_lines: list[list[str]] = []
+    if args.plant:
+        written, planted_key = hruba.planted_lines(wheel, sito.parse_program(args.plant), pages, written, lang, random.Random(1011))
+        plain_lines = planted_plain(lang, tagged, planted_key)
+    device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), reading, args.foreign)
+    text = [[hruba.word_readings(w, reading) for w in words] for words in written]
+    cut = [[device.cut(w) for w in words] for words in text]
+    n_pieces = sum(len(ps) for row in cut for ps in row)
+    covered = sum(1 for row in cut for ps in row for p in ps if p in device.item_of)
+    source = f"the language {args.lang} enciphered by {args.plant}" if args.plant else f"hand {args.hand}"
+    print(f"{source}: {len(written)} lines on {len(set(pages))} pages, {sum(len(r) for r in written)} words, {n_pieces} pieces, {covered / max(1, n_pieces):.0%} of them pieces of the program")
+    print(f"program {args.program}: {len(device.pieces)} pieces, turn {'matters' if device.turn_matters else 'does not matter'}; reading sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}, foreign pieces {args.foreign}; language {args.lang}; {args.moves} moves x {args.restarts} chains", flush=True)
+
+    job = wheel_job(args, lang, drop_cost, device)
+    b1 = job.anneal("read:single", [[(0, ps) for ps in row] for row in cut], 1, set(), job.floor)[0]
+    chains = [hruba.anneal_at_coverage_turns(job, f"read:states{k}", device, cut, pages, "pageline") for k in range(args.restarts)]
+    bits, turns, key, sc = min(chains, key=lambda chain: chain[0])
+    null = hruba.anneal_at_coverage_turns(job, "read:null0", device.shuffled(random.Random(1000)), cut, pages, "pageline")[0]
+    _, share = lang.segment(sc.stream(), min_len=5)
+
+    print(f"\nsingle {b1:.3f} | program {bits:.3f} (chains {' '.join(f'{c[0]:.3f}' for c in chains)}) | null {null:.3f} | gain over the shuffled wheel {null - bits:+.3f} | vs single {b1 - bits:+.3f} | lexicon {share:.2f}")
+    if args.plant:
+        right, of = hruba.letters_back(device, planted_key, key)
+        print(f"PLANT {args.plant}: key letters back {right}/{of}")
+    print_key(device, key, lamac.occurring(sc.by_out))
+    print_pages(pages, cut, sc, turns, plain_lines, args.lines)
+    print(f"\n{time.time() - started:.0f} s for the program")
+
+
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--program", default=None, help="the program to read, as wheel_programs prints it (e.g. 'k3 prev whole + next next proj_above'); the plant when omitted")
+    p.add_argument("--plant", default=None, metavar="PROGRAM", help="the control: the text is the language enciphered by this program")
+    p.add_argument("--lang", default="latin")
+    p.add_argument("--hand", default="23")
+    p.add_argument("--sample", type=int, default=6, help="pages")
+    p.add_argument("--moves", type=int, default=1000000)
+    p.add_argument("--restarts", type=int, default=2, help="annealing chains of the program, the best kept")
+    p.add_argument("--lines", type=int, default=10, help="lines printed of every page")
+    p.add_argument("--cap", type=int, default=2)
+    p.add_argument("--sh", choices=("bench", "glyph"), default="bench")
+    p.add_argument("--bench-order", choices=("open", "fixed"), default="open")
+    p.add_argument("--merge-pf", action="store_true")
+    p.add_argument("--foreign", choices=("drop", "keep"), default="drop", help="a piece no item writes at the line's turn: drop (no cell, the price of a drop) or keep (the free cell before 20 Oct)")
+    args = p.parse_args()
+    args.program = args.program or args.plant
+    if not args.program:
+        p.error("--program or --plant")
+    if args.sh == "glyph" and (args.bench_order != "open" or args.merge_pf):
+        p.error("--bench-order and --merge-pf belong to the canon reading")
+    return args
+
+
+def wheel_job(args: argparse.Namespace, lang: Language, drop_cost: float, device: hruba.ProgramDevice) -> kolo.WheelJob:
+    """kolo.WheelJob with the settings of lamac_hruba (swaps, the drop quarter of the occurring signs, the cap), no checkpoint."""
+    job_args = argparse.Namespace(**vars(args))
+    job_args.checkpoint, job_args.status_dir, job_args.state, job_args.part, job_args.draws, job_args.control_draws = None, None, "pageline", "rukopis", 1, 1
+    job_args.variant, job_args.bench, job_args.tie_cost, job_args.control_deviation, job_args.null, job_args.freq_cost = "hruba", "sign", 0.5, 0.4, "random", 0.0
+    job_args.mode, job_args.step, job_args.row12, job_args.click = "shift", 0, "r", "row"
+    job = kolo.WheelJob(job_args, lang, drop_cost, device, {0: 0})
+    job.name = f"hruba_read_{args.lang}"
+    job.state = {"done": {}, "phase": None}
+    return job
+
+
+def planted_plain(lang: Language, tagged: list[list[str]], key: dict[str, tuple[int, ...]]) -> list[list[str]]:
+    """The plain words of the plant per line, the draw lamac_hruba.planted_lines makes first, letters without an item left out."""
+    lengths = [len(words) - 1 for words in tagged]
+    plain = sito.plain_words(lang, sum(lengths), random.Random(1011))
+    out, at = [], 0
+    for n in lengths:
+        words = ["".join(c for c in w if c in key) for w in plain[at : at + n]]
+        out.append([w for w in words if w])
+        at += n
+    return out
+
+
+def print_key(device: hruba.ProgramDevice, key: dict, occurring: set[str]) -> None:
+    """The letter of every item of the start ring that writes a piece of the text, by letter."""
+    ring = device.wheel.rings[device.program.start]
+    used = sorted((z for z in device.signs if z in occurring), key=lambda z: (key[z], z))
+    print(f"key ({len(used)} of {len(device.signs)} items of ring {device.program.start} write a piece of the text; item -> letter): " + "  ".join(f"{shown(ring[int(z[1:])][0])}->{key[z] or '_'}" for z in used))
+
+
+def print_pages(pages: list[str], cut: list[list[list[str]]], sc: kolo.WheelScorer, turns: list[int], plain_lines: list[list[str]], n_lines: int) -> None:
+    """Every page's first lines (`turns` per line): the manuscript in the wheel's alphabet, the text read under it, the plant's plain text under that."""
+    at = 0
+    on_page: Counter[str] = Counter()
+    for li, (page, row) in enumerate(zip(pages, cut)):
+        n = sum(len(ps) for ps in row)
+        if on_page[page] == 0:
+            print(f"\n== page {page}, offset {turns[li]} (the turn of its first line, where the program writes most of the page)")
+        on_page[page] += 1
+        if on_page[page] <= n_lines:
+            words, k = [], at
+            for ps in row:
+                words.append("".join(sc.out[k : k + len(ps)]) or "_")
+                k += len(ps)
+            print("   " + " ".join(".".join(shown(p) for p in ps) for ps in row))
+            print("   -> " + " ".join(words))
+            if plain_lines:
+                print("   =  " + " ".join(plain_lines[li]))
+        at += n
+
+
+def shown(piece: str) -> str:
+    """A piece in the wheel's alphabet as text: a numbered sign back as @N;."""
+    return "".join(f"@{ord(c) - canon.PRIVATE_USE};" if ord(c) >= canon.PRIVATE_USE else c for c in piece)
+
+
+if __name__ == "__main__":
+    main()

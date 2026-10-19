@@ -1338,7 +1338,7 @@ def topic_of_name(name: str, slow: tuple[str, ...]) -> str:
         return TRY_TOPIC
     if name.startswith("hruba_"):
         parts = name.removeprefix("hruba_").removeprefix("plant_").split("_")
-        return f"hruba_{parts[2]}" if len(parts) >= 3 and parts[2] != "shbench" else "hruba"
+        return f"hruba_{parts[2]}" if len(parts) >= 3 and parts[2] not in ("shbench", "shglyph") else "hruba"
     return "pomalu" if slow and name.startswith(slow) else "cpu"
 
 

@@ -189,4 +189,4 @@ def test_swap_exchanges_two_entries_and_keeps_cap_and_quarter():
 def test_frequency_key_gives_the_commonest_sign_the_commonest_letter():
     by_out = {"x": {0, 1, 2}, "y": {3}, "z": {4, 5}, "w": set()}
     key = kolo.frequency_key({"x": "a", "y": "b", "z": "c", "w": "d"}, by_out, ["e", "s"])
-    assert key == {"x": "e", "z": "s", "y": "e", "w": "d"}
+    assert key == {"x": "e", "z": "s", "y": "e", "w": ""}
