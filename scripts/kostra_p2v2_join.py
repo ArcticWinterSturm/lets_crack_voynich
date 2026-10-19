@@ -128,6 +128,12 @@ def parse_row(line: str) -> argparse.Namespace:
     p.add_argument("--measure")
     p.add_argument("--max-steps", type=int, default=0)
     p.add_argument("--pages", type=int, default=p2.MANUSCRIPT_PAGES)
+    p.add_argument("--all", action="store_true")
+    p.add_argument("--steps", type=int, nargs="+", default=None)
+    p.add_argument("--seams", nargs="+", default=None)
+    p.add_argument("--folds", choices=("asis", "sent"), default="sent")
+    p.add_argument("--qs", nargs="+", default=["keep"])
+    p.add_argument("--nulls", type=int, default=p2.NULL_WHEELS_V2)
     options = p.parse_args(shlex.split(rest))
     if options.measure != "v2":
         raise ValueError(f"row {options.job} is measure {options.measure}, not v2")
