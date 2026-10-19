@@ -1,0 +1,433 @@
+"""
+A forward slot machine with content (RemoteFox's "kolo-assembly", 16 Oct 2026; built 19 Oct after the gate of the
+skeleton): before inverting anything, find out whether ANY small machine that carries a plain text can write a
+text of the manuscript's shape, and which of its parts are needed for which measure. Every wheel family so far
+(sieve, stateful sieve, skeleton) tops out at 10 to 20 of the 36 measures; the measures they miss are the slot
+grammar of the word (positional rigidity, "outside the pattern"), the seam (0.01 bit against 0.2 to 0.4),
+locality (bursts, paragraph colour, sheet) and the k-stems after -y / -n (data/kostra_gate_run.txt, the audit of
+19 Oct). So the machine here is a SLOT machine: a word is prefix + core + ending from tables; the plain letters
+pick the core (and with a bigger group the ending or the prefix) through a key; the seam, the place in the line
+and the page set what the letters do not.
+
+Machine  Program (13 parameters, every one a hypothesis readable in words):
+         group        plain letters per written word: 1, 2, 3
+         cores        size of the core table: the CORES commonest cores of the training half (word_parts.split)
+         ending_from  letter (the 2nd letter of the group), counter (place in the line), seam (the last glyph of
+                      the word before), page (the page's setting)
+         prefix_from  seam (kostra.seam_tables fwd: last glyph before -> start, with seam_prob), book (the seam
+                      LEARNED from the training half: last glyph before -> a prefix drawn by its share there;
+                      not from the wheel, which has no q and cannot write qo after -y), letter (the 3rd or last
+                      letter), line (only the first word of a line, see line_start), none
+         seam_prob    1.0, 0.8, 0.6 (the manuscript keeps its seam in 58 to 98 % of the pairs)
+         line_start   share of first words of a line that get an extra y / d / s in front (the book: 24 %)
+         rotate       clicks the core table turns after every word: 0 (no state), 1, 2, 3
+         rotate_line  the table starts again at every line (1) or runs on (0)
+         page_shift   every page (paragraph) has its own setting added to the tables (1) or not (0)
+         homophone    a letter owns two cores and alternates them by the letter before (1) or not (0)
+         silent       share of plain letters that write nothing: 0, 0.1, 0.2
+         ending_pos   the ending table shifted by the quarter of the line the word stands in (drift) or not
+         burst        a word repeats the word before with this probability (0, 0.05, 0.1; the scribe's echo)
+Tables   from the TRAINING half of language B (even pages, careful stack, free variants merged, as the metrics
+         read it): the commonest cores, the 16 endings of word_parts and the empty ending, the 7 prefixes; the
+         seam table of rings 1 and 3 of the wheel (kostra.seam_tables). Keys are by use: the commonest plain
+         letter takes the commonest core (and so on), the setting turns the index.
+Plain    Old French, held-out words (kostra.plain_letters), WORDS written words laid into the paragraphs and
+         lines of language B (metrics.in_lines_of_b); a paragraph stands for a page.
+Score    metrics.measured on the written text (its tables are already in the merged reading) against the ranges of the training half (even, q0, q2:
+         metrics.HELD_OUT), book words = the training half's words. The measures are split: OPT (two of every
+         three) drive the search, VAL (every third) are only reported, so that a machine tuned on OPT shows on
+         VAL whether it learned the shape or the scoreboard. The ceiling: the odd pages against the same ranges.
+Coverage share of the odd pages' words (tokens) whose prefix, core and ending the machine can write at all.
+Search   simulated annealing over the parameters (one changed per move), MOVES moves, the score of a program is
+         deterministic (fixed plain window and rng per program), objective = inside OPT + COVER_WEIGHT x coverage.
+Null     --reference shuffled: the same search against ranges made from the training half with the glyphs of
+         every word shuffled (the word grammar destroyed, the vocabulary and lengths kept): how many measures a
+         13-parameter machine satisfies for a target that has no word grammar.
+Control  --reference plant: a random plant program writes three plain windows, the ranges come from them, the
+         search starts elsewhere and must come back to >= PLANT_PASS of the measures (printed with the plant's
+         and the best program's parameters side by side).
+
+Run from data/:
+PYTHONPATH=../scripts uv run --project .. python ../scripts/wheel_assembly.py --moves 600 --seed 1 > wheel_assembly_run.txt
+PYTHONPATH=../scripts uv run --project .. python ../scripts/wheel_assembly.py --reference plant --moves 300 --seed 1
+PYTHONPATH=../scripts uv run --project .. python ../scripts/wheel_assembly.py --reference shuffled --moves 300 --seed 1
+"""
+
+from __future__ import annotations
+
+import sys
+import math
+import random
+import argparse
+import statistics
+from pathlib import Path
+from functools import lru_cache
+from collections import Counter
+from dataclasses import fields
+from dataclasses import replace
+from dataclasses import dataclass
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kostra  # noqa: E402
+import metrics  # noqa: E402
+import word_parts  # noqa: E402
+
+STACK = "careful"
+TRAIN = ("even", "q0", "q2")
+TEST = "odd"
+WORDS = 3000
+MOVES = 600
+COVER_WEIGHT = 12.0
+PLANT_PASS = 30
+START_TEMPERATURE = 2.0
+EXTRA = (("y",), ("d",), ("s",))
+LINE_QUARTERS = 4
+DOMAINS = {
+    "group": (1, 2, 3),
+    "cores": (10, 25, 50, 100),
+    "ending_from": ("letter", "counter", "seam", "page"),
+    "prefix_from": ("seam", "book", "letter", "line", "none"),
+    "seam_prob": (1.0, 0.8, 0.6),
+    "line_start": (0.0, 0.25, 0.5),
+    "rotate": (0, 1, 2, 3),
+    "rotate_line": (0, 1),
+    "page_shift": (0, 1),
+    "homophone": (0, 1),
+    "silent": (0.0, 0.1, 0.2),
+    "ending_pos": (0, 1),
+    "burst": (0.0, 0.05, 0.1),
+}
+
+Word = tuple[str, ...]
+Text = list[list[list[Word]]]
+
+
+@dataclass(frozen=True)
+class Program:
+    group: int = 2
+    cores: int = 50
+    ending_from: str = "letter"
+    prefix_from: str = "seam"
+    seam_prob: float = 0.8
+    line_start: float = 0.25
+    rotate: int = 1
+    rotate_line: int = 1
+    page_shift: int = 1
+    homophone: int = 0
+    silent: float = 0.0
+    ending_pos: int = 0
+    burst: float = 0.0
+
+    def __str__(self) -> str:
+        return " ".join(f"{f.name}={getattr(self, f.name)}" for f in fields(self))
+
+
+@dataclass(frozen=True)
+class Reference:
+    bounds: dict[str, tuple[float, float]]
+    known: frozenset
+    opt: tuple[str, ...]
+    val: tuple[str, ...]
+    ceiling: int
+    target_words: Counter
+
+
+def main() -> None:
+    args = parse_args()
+    rng = random.Random(args.seed)
+    tables = Tables.learn()
+    ref, plant = reference_of(args.reference, tables, rng)
+    print(f"wheel assembly: reference {args.reference}, seed {args.seed}, moves {args.moves}, words {WORDS}; measures OPT {len(ref.opt)} + VAL {len(ref.val)}; ceiling (the reference's own test text: {TEST} pages for manuscript) {ref.ceiling}/{len(ref.bounds)}")
+    if plant is not None:
+        print(f"plant: {plant}")
+
+    best, trace = anneal(tables, ref, args.moves, rng)
+    print()
+    for line in trace:
+        print(line)
+    print()
+    report(best, tables, ref, plant)
+
+
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--reference", choices=("manuscript", "plant", "shuffled"), default="manuscript")
+    p.add_argument("--moves", type=int, default=MOVES)
+    p.add_argument("--seed", type=int, default=1)
+    return p.parse_args()
+
+
+def anneal(tables: Tables, ref: Reference, moves: int, rng: random.Random) -> tuple[Program, list[str]]:
+    current = random_program(rng)
+    current_score, current_result = score(current, tables, ref)
+    best, best_score, best_result = current, current_score, current_result
+    trace = [f"move 0: {shown(current_result)} | {current}"]
+    for move in range(1, moves + 1):
+        temperature = START_TEMPERATURE * (1 - move / moves) + 0.05
+        candidate = mutated(current, rng)
+        candidate_score, candidate_result = score(candidate, tables, ref)
+        if candidate_score >= current_score or rng.random() < math.exp((candidate_score - current_score) / temperature):
+            current, current_score, current_result = candidate, candidate_score, candidate_result
+        if candidate_score > best_score:
+            best, best_score, best_result = candidate, candidate_score, candidate_result
+            trace.append(f"move {move}: {shown(best_result)} | {best}")
+    return best, trace
+
+
+def random_program(rng: random.Random) -> Program:
+    return Program(**{name: rng.choice(domain) for name, domain in DOMAINS.items()})
+
+
+def mutated(program: Program, rng: random.Random) -> Program:
+    name = rng.choice(list(DOMAINS))
+    others = [v for v in DOMAINS[name] if v != getattr(program, name)]
+    return replace(program, **{name: rng.choice(others)})
+
+
+def score(program: Program, tables: Tables, ref: Reference) -> tuple[float, dict]:
+    """The objective of a program: measures of OPT inside + COVER_WEIGHT x coverage; deterministic per program."""
+    text = encipher(program, tables, random.Random(str(program)))
+    result = judge(text, program, tables, ref)
+    return result["opt"] + COVER_WEIGHT * result["coverage"], result
+
+
+def judge(text: Text, program: Program, tables: Tables, ref: Reference) -> dict:
+    try:
+        values = metrics.measured(text, ref.known)
+    except (statistics.StatisticsError, ZeroDivisionError, ValueError):
+        values = None
+    inside = set(metrics.inside(values, ref.bounds)) if values else set()
+    return {
+        "opt": sum(1 for name in ref.opt if name in inside),
+        "val": sum(1 for name in ref.val if name in inside),
+        "all": len(inside),
+        "coverage": coverage(program, tables, ref.target_words),
+        "values": values,
+        "inside": inside,
+    }
+
+
+def shown(r: dict) -> str:
+    return f"OPT {r['opt']} VAL {r['val']} all {r['all']} coverage {r['coverage']:.3f}"
+
+
+def report(best: Program, tables: Tables, ref: Reference, plant: Program | None) -> None:
+    text = encipher(best, tables, random.Random(str(best)))
+    r = judge(text, best, tables, ref)
+    print(f"best: {best}")
+    print(f"best: OPT {r['opt']}/{len(ref.opt)}, VAL {r['val']}/{len(ref.val)}, all {r['all']}/{len(ref.bounds)} (ceiling {ref.ceiling}), coverage {r['coverage']:.3f}")
+    if plant is not None:
+        same = [f.name for f in fields(Program) if getattr(best, f.name) == getattr(plant, f.name)]
+        print(f"control: {'PASSED' if r['all'] >= PLANT_PASS else 'FAILED'} ({r['all']} of {len(ref.bounds)}, needs {PLANT_PASS}); parameters equal to the plant's: {len(same)} of {len(DOMAINS)} ({' '.join(same)})")
+    print()
+    print("measures of the best program (* = held out of the search):")
+    for name, (lo, hi) in ref.bounds.items():
+        value = r["values"][name] if r["values"] else math.nan
+        mark = "in " if name in r["inside"] else "OUT"
+        where = "" if name in r["inside"] else ("below" if value < lo else "above")
+        print(f"  {mark} {'*' if name in ref.val else ' '} {name:36} {value:9.3f}   range {lo:9.3f} .. {hi:9.3f} {where}")
+    print()
+    print("sample of the written text (first two lines):")
+    for line in [line for paragraph in text for line in paragraph][:2]:
+        print("  " + " ".join("".join(w) for w in line))
+
+
+class Tables:
+    """The tables of the machine: cores by frequency, endings, prefixes, the seam of the wheel, extra letters."""
+
+    def __init__(self, cores: list[Word], endings: list[Word], prefixes: list[Word], seam: dict[str, str], book_seam: dict[str, list[tuple[Word, float]]]):
+        self.all_cores = cores
+        self.endings = endings
+        self.prefixes = prefixes
+        self.seam = seam
+        self.book_seam = book_seam
+
+    @classmethod
+    def learn(cls) -> Tables:
+        lines = [line for paragraph in metrics.sample_text(STACK, TRAIN[0]) for line in paragraph]
+        words = [w for line in lines for w in line]
+        after: dict[str, Counter] = {}
+        for line in lines:
+            for a, b in zip(line, line[1:]):
+                after.setdefault(a[-1], Counter())[word_parts.split(b)[0]] += 1
+        book_seam = {glyph: [(prefix, n / sum(counts.values())) for prefix, n in counts.most_common()] for glyph, counts in after.items()}
+        cores: Counter = Counter()
+        endings: Counter = Counter()
+        prefixes: Counter = Counter()
+        for word in words:
+            prefix, core, ending = word_parts.split(word)
+            cores[core] += 1
+            endings[ending] += 1
+            prefixes[prefix] += 1
+        seam = {mark: start for mark, start in kostra.seam_tables().fwd.items()}
+        return cls([c for c, _ in cores.most_common(max(DOMAINS["cores"]))], [e for e, _ in endings.most_common()], [p for p, _ in prefixes.most_common()], seam, book_seam)
+
+    def cores_of(self, program: Program) -> list[Word]:
+        return self.all_cores[: program.cores]
+
+
+def encipher(program: Program, tables: Tables, rng: random.Random) -> Text:
+    """WORDS written words of plain Old French under the program, in the paragraphs and lines of language B."""
+    letters = kostra.plain_letters(kostra.plain_language(), WORDS * program.group + 10, rng)
+    cores = tables.cores_of(program)
+    key = key_by_use(letters, len(cores), program, rng)
+    layout = metrics.shape_of_b()
+    at = 0
+    out: Text = []
+    for page_index, paragraph in enumerate(layout):
+        page_setting = rng.randrange(len(cores)) if program.page_shift else 0
+        setting = page_setting
+        lines_out = []
+        for line_index, size in enumerate(paragraph):
+            if program.rotate_line:
+                setting = (page_setting + line_index) % len(cores)
+            line: list[Word] = []
+            previous_letter = ""
+            for place in range(size):
+                if at + program.group > len(letters):
+                    break
+                group = letters[at : at + program.group]
+                at += program.group
+                if line and rng.random() < program.burst:
+                    line.append(line[-1])
+                    continue
+
+                word = written_word(group, previous_letter, line, place, size, line_index, setting, page_setting, cores, key, program, tables, rng)
+                previous_letter = group[-1]
+                setting = (setting + program.rotate) % len(cores)
+                if word:
+                    line.append(word)
+            if line:
+                lines_out.append(line)
+        if lines_out:
+            out.append(lines_out)
+        if at + program.group > len(letters):
+            break
+    return out
+
+
+def written_word(group: str, previous_letter: str, line: list[Word], place: int, size: int, line_index: int, setting: int, page_setting: int, cores: list[Word], key: dict, program: Program, tables: Tables, rng: random.Random) -> Word:
+    """One written word: the core from the first letter, the ending and the prefix from a letter or from the state."""
+    core: Word = ()
+    first = group[0]
+    if rng.random() >= program.silent:
+        index = key[first][1] if program.homophone and previous_letter and ord(previous_letter) % 2 else key[first][0]
+        core = cores[(index + setting) % len(cores)]
+
+    quarter = (place * LINE_QUARTERS) // max(1, size)
+    endings = tables.endings
+    if program.ending_from == "letter" and len(group) >= 2:
+        base = key[group[1]][0]
+    elif program.ending_from == "seam" and line:
+        base = ord(line[-1][-1][0])
+    elif program.ending_from == "page":
+        base = page_setting
+    else:
+        base = place
+    ending = endings[(base + program.ending_pos * quarter) % len(endings)]
+
+    prefix: Word = ()
+    if program.prefix_from == "seam" and line:
+        start = tables.seam.get(line[-1][-1])
+        if start is not None and rng.random() < program.seam_prob:
+            prefix = (start,)
+    elif program.prefix_from == "book" and line:
+        prefix = drawn(tables.book_seam.get(line[-1][-1], []), rng)
+    elif program.prefix_from == "letter":
+        prefix = tables.prefixes[key[group[-1]][0] % len(tables.prefixes)]
+    if place == 0 and program.line_start and rng.random() < program.line_start:
+        prefix = rng.choice(EXTRA) + prefix
+    return prefix + core + ending
+
+
+def drawn(choices: list[tuple[Word, float]], rng: random.Random) -> Word:
+    """A prefix drawn by its share after that last glyph; the empty prefix where nothing follows."""
+    point = rng.random()
+    for prefix, share in choices:
+        point -= share
+        if point <= 0:
+            return prefix
+    return ()
+
+
+def key_by_use(letters: str, n_cores: int, program: Program, rng: random.Random) -> dict[str, tuple[int, int]]:
+    """The commonest letter takes index 0 (the commonest core) and so on; a second index for homophones."""
+    ranks = [letter for letter, _ in Counter(letters).most_common()]
+    second = list(range(n_cores))
+    rng.shuffle(second)
+    return {letter: (i % n_cores, second[i % n_cores]) for i, letter in enumerate(ranks)}
+
+
+def coverage(program: Program, tables: Tables, target: Counter) -> float:
+    """Share of the target's word tokens whose prefix, core and ending the machine can write."""
+    cores = set(tables.cores_of(program))
+    prefixes = {()}
+    if program.prefix_from == "seam":
+        prefixes |= {(s,) for s in tables.seam.values()}
+    elif program.prefix_from in ("letter", "book"):
+        prefixes |= set(tables.prefixes)
+    if program.line_start:
+        prefixes |= {e + p for e in EXTRA for p in list(prefixes)}
+    endings = set(tables.endings)
+    total = sum(target.values())
+    covered = sum(n for word, n in target.items() if writable(word, prefixes, cores, endings))
+    return covered / total if total else 0.0
+
+
+def writable(word: Word, prefixes: set, cores: set, endings: set) -> bool:
+    """Whether some split prefix + core + ending of the word lies in the tables (not only word_parts' canonical cut)."""
+    for prefix in prefixes:
+        if word[: len(prefix)] != prefix:
+            continue
+        rest = word[len(prefix) :]
+        for ending in endings:
+            if ending and rest[-len(ending) :] != ending:
+                continue
+            if rest[: len(rest) - len(ending)] in cores:
+                return True
+    return False
+
+
+def reference_of(kind: str, tables: Tables, rng: random.Random) -> tuple[Reference, Program | None]:
+    if kind == "manuscript":
+        texts = [metrics.sample_text(STACK, piece) for piece in TRAIN]
+        return reference_from(texts, metrics.sample_text(STACK, TEST)), None
+    if kind == "shuffled":
+        texts = [glyphs_shuffled(metrics.sample_text(STACK, piece), rng) for piece in TRAIN]
+        return reference_from(texts, glyphs_shuffled(metrics.sample_text(STACK, TEST), rng)), None
+
+    plant = random_program(rng)
+    texts = [encipher(plant, tables, random.Random(f"plant window {k}")) for k in range(3)]
+    return reference_from(texts, encipher(plant, tables, random.Random("plant test window"))), plant
+
+
+def reference_from(texts: list[Text], test: Text) -> Reference:
+    known = frozenset(w for paragraph in texts[0] for line in paragraph for w in line)
+    values = [metrics.measured(t, known) for t in texts]
+    bounds = {name: metrics.range_of([v[name] for v in values]) for name in values[0] if metrics.ranged(STACK, name)}
+    names = list(bounds)
+    opt = tuple(name for i, name in enumerate(names) if i % 3 != 2)
+    val = tuple(name for i, name in enumerate(names) if i % 3 == 2)
+    ceiling = len(metrics.inside(metrics.measured(test, known), bounds))
+    target = Counter(w for paragraph in test for line in paragraph for w in line)
+    return Reference(bounds, known, opt, val, ceiling, target)
+
+
+def glyphs_shuffled(text: Text, rng: random.Random) -> Text:
+    """Every word's glyphs in a random order: the vocabulary's lengths kept, the word grammar gone."""
+    out = []
+    for paragraph in text:
+        lines = []
+        for line in paragraph:
+            words = []
+            for w in line:
+                glyphs = list(w)
+                rng.shuffle(glyphs)
+                words.append(tuple(glyphs))
+            lines.append(words)
+        out.append(lines)
+    return out
+
+
+if __name__ == "__main__":
+    main()
