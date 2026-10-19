@@ -27,6 +27,14 @@ Machine  Program (13 parameters, every one a hypothesis readable in words):
          silent       share of plain letters that write nothing: 0, 0.1, 0.2
          ending_pos   the ending table shifted by the quarter of the line the word stands in (drift) or not
          burst        a word repeats the word before with this probability (0, 0.05, 0.1; the scribe's echo)
+         unit         letters (a group of plain letters per written word, as above) or word (one plain WORD per
+                      written word: its rank by frequency in the plain window picks core, ending and prefix in
+                      turn, so the written vocabulary inherits the plain language's Zipf head, its bursts and its
+                      returns; the key is the rank order)
+         jitter       share of written words where the scribe's hand varies a run: one `e` more or less, one `i`
+                      more or less (0, 0.1, 0.2): the long tail of rare variants
+         joint        the prefix is chosen together with the core after the seam: a `k` core after a word in -y
+                      takes qo (60 %), after -n takes o (80 %), as the k-stems of the book do (I95); 0 or 1
 Tables   from the TRAINING half of language B (even pages, careful stack, free variants merged, as the metrics
          read it): the commonest cores, the 16 endings of word_parts and the empty ending, the 7 prefixes; the
          seam table of rings 1 and 3 of the wheel (kostra.seam_tables). Keys are by use: the commonest plain
@@ -96,6 +104,9 @@ DOMAINS = {
     "silent": (0.0, 0.1, 0.2),
     "ending_pos": (0, 1),
     "burst": (0.0, 0.05, 0.1),
+    "unit": ("letters", "word"),
+    "jitter": (0.0, 0.1, 0.2),
+    "joint": (0, 1),
 }
 
 Word = tuple[str, ...]
@@ -117,6 +128,9 @@ class Program:
     silent: float = 0.0
     ending_pos: int = 0
     burst: float = 0.0
+    unit: str = "letters"
+    jitter: float = 0.0
+    joint: int = 0
 
     def __str__(self) -> str:
         return " ".join(f"{f.name}={getattr(self, f.name)}" for f in fields(self))
@@ -268,9 +282,15 @@ class Tables:
 
 def encipher(program: Program, tables: Tables, rng: random.Random) -> Text:
     """WORDS written words of plain Old French under the program, in the paragraphs and lines of language B."""
-    letters = kostra.plain_letters(kostra.plain_language(), WORDS * program.group + 10, rng)
     cores = tables.cores_of(program)
-    key = key_by_use(letters, len(cores), program, rng)
+    if program.unit == "word":
+        units = plain_words(WORDS + 10, rng)
+        letters = "".join(units)
+        key = key_by_rank(units, len(cores), len(tables.endings), len(tables.prefixes))
+    else:
+        letters = kostra.plain_letters(kostra.plain_language(), WORDS * program.group + 10, rng)
+        units = [letters[k : k + program.group] for k in range(0, len(letters) - program.group + 1, program.group)]
+        key = key_by_use(letters, len(cores), program, rng)
     layout = metrics.shape_of_b()
     at = 0
     out: Text = []
@@ -284,10 +304,10 @@ def encipher(program: Program, tables: Tables, rng: random.Random) -> Text:
             line: list[Word] = []
             previous_letter = ""
             for place in range(size):
-                if at + program.group > len(letters):
+                if at >= len(units):
                     break
-                group = letters[at : at + program.group]
-                at += program.group
+                group = units[at]
+                at += 1
                 if line and rng.random() < program.burst:
                     line.append(line[-1])
                     continue
@@ -301,7 +321,7 @@ def encipher(program: Program, tables: Tables, rng: random.Random) -> Text:
                 lines_out.append(line)
         if lines_out:
             out.append(lines_out)
-        if at + program.group > len(letters):
+        if at >= len(units):
             break
     return out
 
@@ -309,15 +329,17 @@ def encipher(program: Program, tables: Tables, rng: random.Random) -> Text:
 def written_word(group: str, previous_letter: str, line: list[Word], place: int, size: int, line_index: int, setting: int, page_setting: int, cores: list[Word], key: dict, program: Program, tables: Tables, rng: random.Random) -> Word:
     """One written word: the core from the first letter, the ending and the prefix from a letter or from the state."""
     core: Word = ()
-    first = group[0]
+    first = group if program.unit == "word" else group[0]
+    second = group if program.unit == "word" else (group[1] if len(group) >= 2 else "")
+    last = group if program.unit == "word" else group[-1]
     if rng.random() >= program.silent:
-        index = key[first][1] if program.homophone and previous_letter and ord(previous_letter) % 2 else key[first][0]
+        index = key[first][1] if program.homophone and previous_letter and ord(previous_letter[-1]) % 2 else key[first][0]
         core = cores[(index + setting) % len(cores)]
 
     quarter = (place * LINE_QUARTERS) // max(1, size)
     endings = tables.endings
-    if program.ending_from == "letter" and len(group) >= 2:
-        base = key[group[1]][0]
+    if program.ending_from == "letter" and second:
+        base = key[second][2] if program.unit == "word" else key[second][0]
     elif program.ending_from == "seam" and line:
         base = ord(line[-1][-1][0])
     elif program.ending_from == "page":
@@ -334,10 +356,51 @@ def written_word(group: str, previous_letter: str, line: list[Word], place: int,
     elif program.prefix_from == "book" and line:
         prefix = drawn(tables.book_seam.get(line[-1][-1], []), rng)
     elif program.prefix_from == "letter":
-        prefix = tables.prefixes[key[group[-1]][0] % len(tables.prefixes)]
+        prefix = tables.prefixes[key[last][3 if program.unit == "word" else 0] % len(tables.prefixes)]
+    if program.joint and line and core[:1] == ("k",):
+        if line[-1][-1] == "y" and rng.random() < 0.6:
+            prefix = ("q", "o")
+        elif line[-1][-1] == "n" and rng.random() < 0.8:
+            prefix = ("o",)
     if place == 0 and program.line_start and rng.random() < program.line_start:
         prefix = rng.choice(EXTRA) + prefix
-    return prefix + core + ending
+    word = prefix + core + ending
+    if program.jitter and word and rng.random() < program.jitter:
+        word = jittered(word, rng)
+    return word
+
+
+def jittered(word: Word, rng: random.Random) -> Word:
+    """The scribe's hand: one `e` or one `i` more or less, where the word has one; else the word as it is."""
+    for glyph in ("e", "i"):
+        places = [k for k, g in enumerate(word) if g == glyph]
+        if not places:
+            continue
+        k = rng.choice(places)
+        if rng.random() < 0.5 and len(word) > 1:
+            return word[:k] + word[k + 1 :]
+        return word[:k] + (glyph,) + word[k:]
+    return word
+
+
+def plain_words(n: int, rng: random.Random) -> list[str]:
+    """n running plain words of the held-out text from a random place."""
+    words = list(kostra.plain_language().held_out)
+    start = rng.randrange(max(1, len(words) - n))
+    return words[start : start + n]
+
+
+def key_by_rank(units: list[str], n_cores: int, n_endings: int, n_prefixes: int) -> dict[str, tuple[int, int, int, int]]:
+    """A plain word's rank by frequency spelled out as core, ending and prefix indices (mixed radix), the second
+    index a homophone twin; the commonest word takes the commonest core with the commonest ending."""
+    ranks = [w for w, _ in Counter(units).most_common()]
+    out = {}
+    for rank, word in enumerate(ranks):
+        core_i = rank % n_cores
+        ending_i = (rank // n_cores) % n_endings
+        prefix_i = (rank // (n_cores * n_endings)) % n_prefixes
+        out[word] = (core_i, (core_i * 7 + 3) % n_cores, ending_i, prefix_i)
+    return out
 
 
 def drawn(choices: list[tuple[Word, float]], rng: random.Random) -> Word:
@@ -366,6 +429,8 @@ def coverage(program: Program, tables: Tables, target: Counter) -> float:
         prefixes |= {(s,) for s in tables.seam.values()}
     elif program.prefix_from in ("letter", "book"):
         prefixes |= set(tables.prefixes)
+    if program.joint:
+        prefixes |= {("q", "o"), ("o",)}
     if program.line_start:
         prefixes |= {e + p for e in EXTRA for p in list(prefixes)}
     endings = set(tables.endings)

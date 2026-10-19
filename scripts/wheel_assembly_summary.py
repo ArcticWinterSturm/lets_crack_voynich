@@ -23,7 +23,7 @@ HEAD = re.compile(r"^wheel assembly: reference (?P<reference>\w+), seed (?P<seed
 BEST_PROGRAM = re.compile(r"^best: (?P<params>(?:\w+=\S+\s*)+)$")
 BEST_SCORE = re.compile(r"^best: OPT (?P<opt>\d+)/(?P<opt_of>\d+), VAL (?P<val>\d+)/(?P<val_of>\d+), all (?P<all>\d+)/(?P<of>\d+) \(ceiling (?P<ceiling>\d+)\), coverage (?P<coverage>[\d.]+)")
 CONTROL = re.compile(r"^control: (?P<verdict>PASSED|FAILED) \((?P<all>\d+) of (?P<of>\d+), needs (?P<needs>\d+)\); parameters equal to the plant's: (?P<same>\d+) of (?P<params>\d+)")
-MEASURE = re.compile(r"^\s+(?P<mark>in |OUT) (?P<held>[* ]) (?P<name>.+?)\s{2,}(?P<value>-?[\d.]+|nan)\s+range\s+(?P<lo>-?[\d.]+) \.\. (?P<hi>-?[\d.]+)\s*(?P<where>below|above)?$")
+MEASURE = re.compile(r"^\s+(?P<mark>in |OUT) (?P<held>[* ]) (?P<name>.+?)\s{2,}(?P<value>-?[\d.]+|nan)\s+range\s+(?P<lo>-?[\d.]+) \.\.\s+(?P<hi>-?[\d.]+)\s*(?P<where>below|above)?$")
 
 
 def main() -> None:
