@@ -12,7 +12,7 @@ Síto jde dopředu: nic neluští, jen každým programem zašifruje francouzšt
 - Nejdřív levná brána: kolik druhů koncovek a rámů slov text má proti rukopisu. Víc než dvakrát = ven, skoro žádné (jeden znak dokola) = zdegenerovaný program, ven.
 - Co projde, dostane **36 měr** rukopisu (délky slov, opakování, šev, informace na znak a další) a podíl slov, která v knize opravdu stojí. Rukopis sám padne do vlastních rozpětí ve všech 36.
 - **Nula**: tentýž program na kole se zamíchanými texty prstenců, přes tutéž bránu. Verdikt programu je odstup od jeho nuly, nikdy holý počet.
-- Tři seznamy: **v1** (111 859 programů, tři řezy), **v2** (631 256 programů s opisy 1 až 3 znaků a slepením, řez 2/3), **m3** = tytéž míry spočítané v abecedě kola: `ch` se čte jako `e e`, `cth`/`ckh` jako vysoký znak a `e e`, rukopis i šifra projdou týmž převodem. Bez toho míra slov knihy nespárovala `ee` šifry s `ch` rukopisu.
+- Tři seznamy: **v1** (111 859 programů, tři řezy), **v2** (631 256 programů s opisy 1 až 3 znaků a slepením, řez 2/3), **m3** = tytéž míry spočítané v abecedě kola: EVA `ch` se čte jako `e e`, `cth`/`ckh` jako vysoký znak a `e e`, `t` a `f` jako `k` a `p`, `sh` jedním čtením na celou knihu; rukopis i šifra projdou týmž převodem. Bez toho míra slov knihy nespárovala `ee` šifry s `ch` rukopisu.
 - Varianta s homofony (písmeno smí mít 2 nebo 3 položky startovního kruhu) má vlastní stránku: [homofonní síto](homofonni_sito.md).
 
 ## Kontrola
@@ -38,7 +38,8 @@ Kolo, které se během psaní neotáčí, z jazyka text rukopisu nevyrobí, ani 
 
 ## Meze
 
-- Jen stará francouzština; síto pro další jazyky se nepočítalo.
+- Převod rukopisu je starší než kanon: `t` sloučené s `k`, `f` s `p` (kolo má `k` i `t` jako různé značky), lavice s `s`, `r` nebo `d` (EVA `sh`) jedním čtením na celou knihu, ne po slovech; verdikt platí pro tohle čtení.
+- Jen stará francouzština; běh pro 9 dalších jazyků je zastavený.
 - v2 jen řez 2/3; v1 a v2 v mírách před abecedou kola, m3 zatím jen v kontrole I127.
 - Asi u čtvrtiny programů neprojde branou jejich vlastní nula; ty jsou bez verdiktu (v1 27 013 / 25 093 / 25 014, v2 160 263).
 
@@ -49,4 +50,4 @@ Kolo, které se během psaní neotáčí, z jazyka text rukopisu nevyrobí, ani 
 - FAKTA: I122, I127 v [tabulkách měření](../FAKTA.md).
 - Zápisy: [síto programů](../EXPERIMENTY.md#sito-programu-kola-sifruj-a-zmer-i122-bezi), [kontrola na neviděném textu](../EXPERIMENTY.md#kontrola-sita-na-nevidenem-textu-a-proti-rukopisu-i127), [audit kontrol](../studie/e_audit_testu_lamacu.md).
 
-Stav: **hotovo** (15. a 16. 10.; v2 jen řez 2/3).
+Stav: **hotovo** pro starou francouzštinu (15. a 16. 10.; v2 jen řez 2/3); **zastaveno** (19. 10.): síto čte převodem před kanonem, luští se [hrubou silou](hruba_sila.md).

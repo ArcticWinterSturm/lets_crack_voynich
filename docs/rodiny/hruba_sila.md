@@ -2,41 +2,41 @@
 
 ## Myšlenka
 
-Každý program kola (písmeno na kruhu 1 až 4, nejvýš dva kroky po kole, opis kusu položky, případně dvě cesty sloučené) je celý šifrovací stroj. Když se pro každý z nich zkusí najít klíč a otočení, pod kterým se rukopis čte jako jazyk, ten pravý by měl vyčnívat.
+Každý program kola (písmeno na kruhu 1 až 4, nejvýš dva kroky po kole, opis kusu položky, případně dvě cesty sloučené) je celý šifrovací stroj. Pro každý se hledá klíč a otočení, pod kterými se rukopis čte jako jazyk; pravý program by měl vyčnívat a jeho klíč přečíst stránky. Rodina luští, neměří tvar.
 
 ## Jak
 
-- 384 564 programů dává 111 859 různých tabulek.
-- Pro každý program lamač žíhá klíč položka → písmeno a otočení kola na stránku (6 stránek, 20 000 tahů) a měří bity na kus podle trigramů jazyka.
-- **Nula**: tentýž program na kole se zpřeházeným textem položek. Verdikt = zisk nad nulou a nad čtením bez kola.
-- Prožíháno 3 909 programů: všech 1 031 jednoduchých cest a dvojice, které pokryjí aspoň 40 % textu.
+- **Čtení rukopisu podle kanonu** ([abeceda](../../remotefox/remotefox_abeceda.md)), převodem ze sdílené knihovny (`canon_alphabet.unit_readings`, abeceda jednotek): slovo se skládá z kroků kola; `ee` jsou dvě `e`; znak vepsaný do lavice je `e` + znak + `e` ve všech třech pořadích (`tee`, `ete`, `eet`); lavice s `s`, `r` nebo `d` má devět čtení; rodina `a` (`aiin`, `ain`, `ar`, `al`, `am`, `air`) je jedna jednotka; holé `c` je `e`, před holým vysokým znakem i načatá lavice s ním (I111); `k` a `t` zvlášť vždy, `p` a `f` zvlášť, sloučené jen parametrem (`--merge-pf`). Všechna čtení slova jsou alternativy: slovo bere to, které kusy programu složí (nejméně nepokrytých znaků, pak nejméně kusů). Kusy, které program píše, jdou týmž převodem.
+- 384 564 programů dává 111 859 různých tabulek; program, jehož kusy kryjí méně než 40 % textu, se nežíhá.
+- **Stupeň 1, seřadit:** každý program krátké žíhání (20 000 tahů) klíče položka → písmeno a otočení kola na stránku a řádek, bity na kus podle trigramů jazyka. Všech 111 859 programů v 9 jazycích (latina, stará čeština, střední horní němčina, středověká italština, střední francouzština, raná nová horní němčina, okcitánština, kastilština, střední angličtina), 20 střípků na jazyk. Pořadí podle menšího ze dvou zisků: nad nulou a nad čtením bez kola (jeden pevný klíč).
+- **Stupeň 2, luštit:** vítězové stupně 1 dostanou plné žíhání a výstup jsou přečtené stránky.
+- **Nula**: tentýž program na kole, kde jsou texty každého prstence zamíchané mezi jeho oblouky.
 
 ## Kontrola
 
-**Chyběla.** Lamač kola tehdy nenacházel ani zasazený klíč: kvóta zahazování znaků se počítala ze všech položek klíče a hledání neumělo prohodit dvě písmena, takže žíhání končilo na 3,7 až 4,3 bitu, kde zasazený klíč má 3,13. Po opravě vrací lamač 13 až 17 ze 17 písmen, ale hrubá síla po programech vlastní kontrolu nedostala ([audit](../studie/e_audit_testu_lamacu.md)).
+Latina zašifrovaná zasazeným programem `k3 prev whole + next next proj_above` (každé písmeno klíče vlastní kus ve všech 17 polohách, polohy se liší) a přečtená týmž převodem jako rukopis. Zasazený program síta (`k2 below proj_below`) zpátky přečíst nejde (v poloze píše 11 až 18 z 19 písmen na 9 až 13 kusech), proto kontrola bere jiný.
+
+- **Stupeň 1:** zasazený program **první ze 34** žíhaných programů střípku (747 programů), skóre 0,534 proti 0,064 u druhého. Klíč nevrací: 2 z 19 písmen (při 1 000 000 tazích 3 z 19). Stupeň 1 tedy program pozná, klíč ne. Kontrola jde v každém z 9 jazyků s během.
+- **Stupeň 2:** skóre bity na kus dnes hodnotí na zasazené šifře špatný klíč líp než pravý (nalezený 3,091 bitu, pravý 3,185), takže žíhání pravý klíč najít nemůže. Opravuje se skóre, aby pravý klíč byl optimem; podezření je volnost klíče (znak smí dát dvě písmena, znaky se smějí zahazovat).
 
 ## Co vyšlo
 
-Před opravou: ani jeden z 3 909 programů nečetl líp než čtení bez kola, nad nulou medián −0,02. Tato čísla jela přes chybu hledání a jsou **stažená**; nic neříkají.
-
-Žíhání lamačů kola je teď přepsané do C: jeden program 194 s → 2 s, součty shodné s Pythonem. Přepočet se nepouštěl: programy, nad kterými by běžel, jsou bez stavu, a pro tuhle rodinu už [kontrola síta](sito.md) ukázala, že francouzštinu do tvaru rukopisu nedostane.
-
-Verdikt: **staženo**, nepřepočítáno.
+Zatím nic: stupeň 1 běží, výsledek bude pořadí programů pro stupeň 2. Starý běh nad 3 909 programy (14. a 15. 10., přepis čtený glyf po glyfu, bez kontroly) je stažený (I120).
 
 ## Co z toho plyne pro stroj
 
-Samostatně nic. Co platí pro rodinu „písmeno = položka, otočení jen na stránku a řádek“, říká síto (ne) a stroj podle teorie (ne). Hrubá síla má smysl až nad programy se stavem, a to až s kontrolou.
+Zatím nic.
 
 ## Meze
 
-- Bez kontroly; 6 stránek, krátké žíhání, jedna nula na program, jen tři jazyky.
-- Dvojice programů s krytím pod 40 % textu (114 873) neprožíhané.
+- Stupeň 1 klíč nevrací, jen řadí; stupeň 2 nemá skóre, pod kterým je pravý klíč optimem.
+- Otočení jen na stránku a řádek; programy prvního seznamu (111 859), ne druhého (631 256); jedna nula na program.
 
 ## Soubory a kódy
 
-- Scripty: `scripts/wheel_programs.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_rank.py`, žíhání v C `scripts/lamac_native.py`, `scripts/build_native.py`.
-- Výpis: `data/wheel_programs_run.txt`.
+- Scripty: `scripts/lamac_hruba.py`, `scripts/lamac_hruba_rank.py`, převod `scripts/canon_alphabet.py` (`unit_readings`) a `scripts/fingerprints.py` (`readings`, abeceda `units`), `scripts/wheel_programs.py`, žíhání v C `scripts/lamac_native.py`.
+- Výpisy kontroly: `data/lamac_hruba_plant_canon_m2e4_try_run.txt`, `data/lamac_hruba_plant_canon_m1e6_try_run.txt`, `data/lamac_hruba_plant_strong_try_run.txt`; zasazený program síta `data/lamac_hruba_plant_m2e4_try_run.txt`, `data/lamac_hruba_plant_m1e6_try_run.txt`.
 - FAKTA: I120 (stažené) v [tabulkách měření](../FAKTA.md).
-- Zápisy: [hrubá síla přes postupy na kole](../EXPERIMENTY.md#hruba-sila-pres-postupy-na-kole-cte-nektery-postup-rukopis-lip-nez-zadne-kolo), [stránka lamače](../archiv/remotefox_bruteforcer_2026-10-18.md#hruba-sila-pres-postupy-na-kole-i120), [audit kontrol](../studie/e_audit_testu_lamacu.md), [studie žíhání v C](../studie/d_bytecode_stroj_kola.md).
+- Zápisy: [starý běh](../EXPERIMENTY.md#hruba-sila-pres-postupy-na-kole-cte-nektery-postup-rukopis-lip-nez-zadne-kolo), [audit kontrol](../studie/e_audit_testu_lamacu.md), [studie žíhání v C](../studie/d_bytecode_stroj_kola.md).
 
-Stav: **staženo** (14. a 15. 10.), přepočet se nepouští.
+Stav: **stupeň 1 běží** (20. 10.); stupeň 2 se připravuje (oprava skóre).

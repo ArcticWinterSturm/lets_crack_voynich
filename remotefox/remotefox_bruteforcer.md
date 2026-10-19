@@ -1,50 +1,47 @@
 # Lamač: co měří a co vyšlo
 
-Stav k 19. 10. 2026, 08:20. Lamač je sada programů, které zkoušejí, jak by se kolem z f57v dalo šifrovat. Každé číslo se čte jen jako odstup od **nuly** (stejný kód na kole se zamíchanými texty nebo na zamíchaném textu) a platí jen tam, kde prošla **kontrola** (náš vlastní text zašifrovaný známým klíčem, který lamač musí najít naslepo). Pojmy jsou ve slovníčku na stránce [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md), jednotlivé rodiny pokusů na stránce [Rodiny pokusů s kolem](../docs/rodiny/README.md). Starší znění téhle stránky je v archivu ([k 15. 10. 16:40](../docs/archiv/remotefox_bruteforcer_2026-10-18.md), [před ním](../docs/archiv/remotefox_bruteforcer_2026-10-15.md)).
+Stav k 20. 10. 2026, 00:05. Lamač je sada programů, které zkoušejí, jak by se kolem z f57v dalo šifrovat. Každé číslo se čte jen jako odstup od **nuly** (stejný kód na kole se zamíchanými texty nebo na zamíchaném textu) a platí jen tam, kde prošla **kontrola** (náš vlastní text zašifrovaný známým klíčem, který lamač musí najít naslepo). Pojmy jsou ve slovníčku na stránce [Šifra: co o ní odhadujeme](remotefox_sifra_zjisteni.md), jednotlivé rodiny pokusů na stránce [Rodiny pokusů s kolem](../docs/rodiny/README.md). Starší znění téhle stránky je v archivu ([k 15. 10. 16:40](../docs/archiv/remotefox_bruteforcer_2026-10-18.md), [před ním](../docs/archiv/remotefox_bruteforcer_2026-10-15.md)).
 
 ## Kde jsme
 
-- **Předpoklad.** Kolo z f57v je šifrovací pomůcka, text nese obsah. Šifra smazala, jak slova na sebe navazují; zůstal šev (konec slova → začátek dalšího) a stavba slova (začátek, jádro, koncovka). Úkol je napasovat je na kolo.
-- **Šifruj a porovnej.** Vezmu francouzštinu, zašifruju ji postupem na kole a dívám se, jestli z ní vyjde něco, co vypadá jako rukopis. Vylučuje: kolo, kde písmeno je jedna položka a kolo se otočí jen se stránkou nebo řádkem, z francouzštiny text tvaru rukopisu neudělá.
-  - Síto přes všechny postupy na kole: **ne** ([I122](../docs/EXPERIMENTY.md#sito-programu-kola-sifruj-a-zmer-i122-bezi)).
-  - Totéž, když písmeno smí mít dvě nebo tři položky: **ne** ([I124](../docs/EXPERIMENTY.md#homofonni-sito-i124)).
-  - Kontrola síta na textu, který nezná: **platí**, správný postup pozná, a i tak se francouzština do rukopisu nepřiblíží ([I127](../docs/EXPERIMENTY.md#kontrola-sita-na-nevidenem-textu-a-proti-rukopisu-i127)).
-  - Kolo, které se otáčí během psaní: **slabé**, měřítko síta otáčení nevidí ([I128](../docs/EXPERIMENTY.md#sito-se-stavem-i128)).
-- **Dekóduj.** Vezmu rukopis a hledám klíč a otočení, pod kterými se čte jako jazyk, nebo nápis na f66r, ke kterému známe latinku. Vylučuje: písmeno = položka s otočením na stránku nebo řádek nečte rukopis v deseti jazycích; jádro slova není písmeno ani slabika; nápis na f66r nevznikne z latinky pod ním ani kolem, které se točí během psaní.
+- **Předpoklad.** Kolo z f57v je šifrovací pomůcka, text nese obsah. Šifra smazala, jak slova na sebe navazují; zůstal šev (konec slova → začátek dalšího) a stavba slova (začátek, jádro, koncovka). Úkol je napasovat je na kolo a rukopis přečíst.
+- **Čtení rukopisu.** Od 20. 10. čtou lamače rukopis v abecedě jednotek ze sdílené knihovny (`canon_alphabet.unit_readings`), podle [kanonu abecedy](remotefox_abeceda.md): slovo se skládá z kroků kola; `ee` jsou dvě `e`; znak v lavici je `e` + znak + `e` ve všech třech pořadích; lavice s `s`, `r` nebo `d` má devět čtení; rodina `a` je jedna jednotka; holé `c` je `e`, nebo načatá lavice; `k`/`t` a `p`/`f` zvlášť (`p`/`f` sloučené jen parametrem). Všechna čtení slova jsou alternativy, slovo bere to, které kolo složí.
+- **Dekóduj hrubou silou** ([hrubá síla](../docs/rodiny/hruba_sila.md)). Každý program kola je celý stroj; hledá se klíč a otočení, pod kterými se rukopis čte jako jazyk. Dva stupně:
+  - Stupeň 1, krátké žíhání seřadí všech 111 859 programů v 9 jazycích: **běží**. Kontrola: zasazený program první ze 34 žíhaných, skóre 0,534 proti 0,064; klíč ale nevrací (2 z 19 písmen), stupeň 1 jen řadí.
+  - Stupeň 2, plné luštění vítězů s výstupem přečtených stránek: **připravuje se**. Skóre (bity na kus) dnes hodnotí na zasazené šifře špatný klíč líp než pravý (3,091 proti 3,185 bitu); opravuje se, aby pravý klíč byl optimem.
+- **Rozbal a prosívej** ([kostra kola](../docs/rodiny/kostra.md)). Jeden postup pro celou knihu, mění se jen nastavení kola; každá volba (kruh, řez, co se opisuje, kdy se kolo otočí, šev) je parametr. Řetěz dešifrování: patra 1 a 2 jen zúží prostor, patro 3 čte latinku z řady sedmnácti. Kostra čte v abecedě jednotek, `q` nemaže, sloučení `p`/`f` a `r`/`s` je jen parametr; míra patra 2 nedává nerozsekanému slovu pokutu a konfigurace, která rozseká méně než polovinu slov, je neměřená.
+  - Patra 1 až 3: kontroly v abecedě jednotek **platí** (I139: patro 1 13 ze 13 švů, patro 2 13 ze 13, patro 3 10 ze 13), běhy jdou za hrubou silou.
+  - Patro 0, tabulka švu bez klíče: slovo jako jednotka **ne** ([I130](../docs/EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-se-stavem-i130)); písmeno bez verdiktu.
+  - Patro 3 s tichou sadou samohlásek: kontrola **platí** (12 ze 13, bez sady 0 ze 4; [I132](../docs/EXPERIMENTY.md#ticha-pismena-pro-patro-3-kostry-latinka-bez-samohlasek-i132)).
+  - Patro 4, nápis na f66r: **ne** ([I130](../docs/EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-se-stavem-i130), [I131](../docs/EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-cteni-pismeno-po-pismenu-i131)); záměna podle párů z prstenců 1 a 3 čeká.
+- **Co už padlo.** Kolo, kde písmeno je jedna položka a kolo se otočí jen se stránkou nebo řádkem:
   - Stroj podle stránky teorie v deseti jazycích: **ne** (jeden běh nerozhodnuto, dva slabé; [I123](../docs/EXPERIMENTY.md#stroj-podle-teorie-s-proslou-kontrolou-i123)).
+  - Síto přes všechny programy kola: **ne** ([I122](../docs/EXPERIMENTY.md#sito-programu-kola-sifruj-a-zmer-i122-bezi)), i když písmeno smí mít dvě nebo tři položky ([I124](../docs/EXPERIMENTY.md#homofonni-sito-i124)); kontrola na neviděném textu **platí** ([I127](../docs/EXPERIMENTY.md#kontrola-sita-na-nevidenem-textu-a-proti-rukopisu-i127)). Síto četlo rukopis převodem před kanonem (`t` sloučené s `k`, lavice s `s`/`r`/`d` jedním čtením na knihu) a je zastavené.
+  - Kolo, které se otáčí během psaní, 36 statistikami síta: **slabé** ([I128](../docs/EXPERIMENTY.md#sito-se-stavem-i128)).
   - Jádro slova jako písmeno nebo slabika: **ne** ([I121](../docs/EXPERIMENTY.md#jadro-slova-jako-pismeno-nebo-slabika-i121)).
   - Rozsekat slova na kusy kola, otočení společné na řádku: **ne** ([I125](../docs/EXPERIMENTY.md#reverzni-solver-slova-rozsekana-na-polozky-kola-otoceni-sdilene-na-radku-i125-brana)), ani s tabulkou deseti postupů na slovo: **ne** ([I126](../docs/EXPERIMENTY.md#reverzni-solver-zebrik-volnosti-i126)).
   - Nápis na f66r z latinky `u en mue clef`, kolo se otáčí během psaní: **ne** ([I129](../docs/EXPERIMENTY.md#stateful-wheel-na-f66r-i129)).
-  - Nápis na f66r kostrou kola z 300 čtení latinky: **ne** ([I130](../docs/EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-se-stavem-i130)); ze čtení písmeno po písmenu: **ne** ([I131](../docs/EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-cteni-pismeno-po-pismenu-i131)).
-- **Rozbal a prosívej** ([kostra kola](../docs/rodiny/kostra.md)). Jeden postup pro celou knihu, mění se jen nastavení kola; každá volba (kruh, řez, co se opisuje, kdy se kolo otočí, šev) je parametr. Patra jdou od nejlevnějšího, každé dostane jen to, co předchozí nechalo stát. Vylučuje zatím: celé slovo otevřeného textu jako jedno slovo knihy (šev to nepustí) a nápis na f66r s klíčem písmeno → položka.
-  - Patro 0, tabulka švu bez klíče: slovo jako jednotka **ne** ([I130](../docs/EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-se-stavem-i130)); písmeno bez verdiktu.
-  - Patro 1, otisky mechanismu (šev, drift po řádku) prosívají konfigurace: bez verdiktu (brána [I135](../docs/EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135) staženo).
-  - Patro 2, jestli se rukopis rozvine na místa kola jako jedna záměna: s dosahem „nejbližší položka“ i u 24 zařízení spojených z kusů a zbytek patra přes bránu: **staženo** ([I133](../docs/EXPERIMENTY.md#patro-2-kostry-zarizeni-spojene-z-kusu-i133), [I134](../docs/EXPERIMENTY.md#patro-2-kostry-s-dosahem-nearest-nenecha-stat-nic-i134), [I135](../docs/EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135)).
-  - Patro 3, latinka na řadě sedmnácti po abecedě: bez verdiktu (brána [I135](../docs/EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135) staženo); s tichou sadou samohlásek kontrola **platí** (12 ze 13, bez sady 0 ze 4; [I132](../docs/EXPERIMENTY.md#ticha-pismena-pro-patro-3-kostry-latinka-bez-samohlasek-i132)).
-  - Patro 4, nápis na f66r: **ne** (I130, I131); záměna podle párů z prstenců 1 a 3 čeká.
+  - Brány a testy tvaru (I133 až I138): **staženo** (FAKTA N20 až N25), nepouštějí se.
 - **Co zbývá.**
   - Nastavení kola na každý řádek podle pravidla (první slovo, poslední znak předchozího řádku, značka f66r) a pak krok.
-  - Patro 2 nad dosahem „další položka“ a čtením přes kruh 4: bez verdiktu (brána [I135](../docs/EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135) staženo).
   - Zkratky písařů: neměřená hypotéza.
 
 ## Co je v plánu
 
-Z `TODO.md`, blok lamače. Každá položka: co se zkusí, ke které větvi stromu patří, stav.
+Z `TODO.md`, blok lamače. Každá položka: co se zkusí, ke které větvi patří, stav.
 
-- **Dopočítat patra 1 a 2 kostry** (rozbal a prosívej): otisky a rozvinutí na místa kola přes všechna zařízení se stavem. Patro 2 s dosahem nearest 358 ze 370 shardů, 24 spojených zařízení, brána: **staženo** (I133, I134, [I135](../docs/EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135)).
-- **Patro 2 nad dosahem „další položka“ a čtením přes kruh 4** (rozbal a prosívej): po patře 1 tam stojí 124 991 konfigurací, patro 3 nad nimi by stálo kolem 35 800 jádro-hodin na sadu, patro 2 je levnější síto. Konfigurace „blízko“ z patra 1 (9 626 v 547 shardech, kolem 800 jádro-hodin na všech shardech) i „daleko“ (123 112 konfigurací, kolem 10 000 jádro-hodin): bez verdiktu (brána [I135](../docs/EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135) staženo).
-- **Patro 3 kostry: latinka na řadě sedmnácti po abecedě** (rozbal a prosívej): čte se jen to, co nechá stát patro 2 v2, dvakrát: plná latinka a latinka bez samohlásek (tichá sada); bez verdiktu (brána [I135](../docs/EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135) staženo).
+- **Hrubá síla, stupeň 1** (dekóduj): krátké žíhání seřadí všech 111 859 programů v 9 jazycích, kontrola v každém jazyce. **Běží.**
+- **Hrubá síla, stupeň 2** (dekóduj): skóre opravit tak, aby pravý klíč byl na zasazené šifře optimem, pak plné luštění vítězů stupně 1 s výstupem přečtených stránek. **Připravuje se.**
+- **Kostra, patra 1 až 3 v abecedě jednotek** (rozbal a prosívej): kontroly prošly (I139), běhy patra 1 → 2 → 3 za hrubou silou; patro 3 dvakrát, s plnou latinkou a bez samohlásek (tichá sada). **Čeká** na hrubou sílu.
 - **Pevná tichá písmena** (rozbal a prosívej, nápis): kontrola na patře 3 **platí** (I132); zbývá nápis (`uen mue clef` → `n m clf`) a jiné sady než samohlásky. **Navrženo.**
 - **Nápis na f66r se záměnou podle párů z prstenců 1 a 3** (dekóduj): za kolem smí být znak zaměněn za svůj pár; nula = stejně velká tabulka náhodných párů; napřed zkušební běh na cenu. **Čeká** (kontrola prošla).
 - **Rosetta na dalších řezech** 2/3 + 1/2 a 2/3 + 3/4 (dekóduj): řez 2/3 dal 0 zásahů, druhý řez × 68 nastavení. **Navrženo**, napřed cena jednoho kusu.
 - **f66r sama, otočení zvlášť na každý řádek** (dekóduj; nápad RemoteFoxe): stejná pravidla pro všech 32 řádků, jiná počáteční poloha kola na řádek; první seznam na řezu 2/3 nic, zbývá druhý seznam a dva řezy. **Navrženo.**
 - **Nastavení kola na řádek podle pravidla** (dekóduj): otočení řádku jako funkce prvního slova, posledního znaku předchozího řádku nebo značky f66r, pak krok. **Čeká**: souhlas RemoteFoxe je, kód není.
-- **Otisky mechanismu jako soudce síta se stavem** (šifruj a porovnej): kontrola prošla jen s pevným startem řádku, se startem podle odstavce ne; běh nad vzorkem chybí. **Navrženo.**
 - **Jazykový soudce pro celou stránku f66r** (dekóduj): dnešní zasazený klíč nenajde (5,95 bitu proti 3,06 otevřeného textu); potřebuje soudce s prošlou kontrolou. **Navrženo.**
-- **Zbylé čtyři testy z auditu lamačů** (všechny větve: vrátí se zasazený signál, drží nula, výstup není prázdný); druhý test je hotový jako I127. **Navrženo.**
-- **Kolo jako malý program** (šifruj a porovnej): sada asi 15 instrukcí, program nejvýš 10 řádků jako hypotéza, hledání s kontrolou a cenou za délku, jen s dopřednou mírou. **Čeká na rozhodnutí** (návrh RemoteFox přijal, kód ne).
-- **Hrubá síla jen nad programy se stavem a s vlastní kontrolou** (dekóduj): starý běh je stažený a nepřepočítaný. **Navrženo.**
-- **Síto i pro další jazyky** (šifruj a porovnej): dnes jen stará francouzština. **Navrženo.**
+- **Otisky mechanismu jako soudce síta se stavem** (šifruj a porovnej): kontrola prošla jen s pevným startem řádku, se startem podle odstavce ne. **Navrženo.**
+- **Zbylé čtyři testy z auditu lamačů** (vrátí se zasazený signál, drží nula, výstup není prázdný); druhý test je hotový jako I127. **Navrženo.**
+- **Kolo jako malý program** (šifruj a porovnej): sada asi 15 instrukcí, program nejvýš 10 řádků jako hypotéza, hledání s kontrolou a cenou za délku. **Čeká na rozhodnutí** (návrh RemoteFox přijal, kód ne).
 
 ## Jak to funguje v kódu
 
@@ -52,7 +49,7 @@ Z `TODO.md`, blok lamače. Každá položka: co se zkusí, ke které větvi stro
 
 ```
 data/ZL3b-n.txt ─ corpus ─┬─ word_parts (začátek, jádro, koncovka)
-                          ├─ canon_alphabet.to_wheel (abeceda kola: ch → e e, cth → t e e, t → k, f → p)
+                          ├─ canon_alphabet.unit_readings (abeceda jednotek: všechna čtení slova jako alternativy)
                           └─ metrics.measured (38 měr) · fingerprints.measure (otisky)
 
 f57v_prstence.tsv ─ lamac_kolo.load_rings ─ wheel_programs.Wheel ─┬─ Program → Wheel.run(prog, položka, otočení) → kus textu
@@ -61,10 +58,11 @@ f57v_prstence.tsv ─ lamac_kolo.load_rings ─ wheel_programs.Wheel ─┬─ P
 data/period/*.txt ─ language_model.Language (trigramy, lexikon, held-out)
 
 šifruj dopředu:    francouzština ─ lamac_sito.encipher ─ text ─ brána druhů ─ 36 měr ─ proti rozsahům B a proti nule (zamíchané kolo)
-dekóduj pozpátku:  rukopis ─ lamac.Job / lamac_kolo.WheelJob (žíhání klíče a otočení) ─ Language.bits ─ proti nule
+dekóduj pozpátku:  rukopis ─ lamac_hruba (stupeň 1: každý program krátce žíhaný, pořadí) ─ stupeň 2 (vítězové, plné luštění, přečtené stránky)
+                   rukopis ─ lamac.Job / lamac_kolo.WheelJob (žíhání klíče a otočení) ─ Language.bits ─ proti nule
                    nápis f66r ─ f66r_stateful_wheel / kostra_inscription (hledání klíče s omezeními) ─ počet skládajících konfigurací ─ proti nulám
                    rukopis ─ reverzni_solver / lamac_solver (slovo → otočení, která ho napíšou) ─ řádky se čtením ─ proti nulám
-rozbal a prosívej: kostra_fingerprints (patro 1) ─ kostra_unwind (patro 2) ─ kostra_alphabet (patro 3)
+rozbal a prosívej: kostra_fingerprints (patro 1) ─ kostra_unwind (patro 2) ─ kostra_alphabet (patro 3), vše v abecedě jednotek
                    každé patro čte checkpoint patra pod sebou a měří jen konfigurace, které nechalo stát
 
 jednotka práce:    jeden řádek argumentů skriptu (střípek programů, kus konfigurací, fáze × seed)
@@ -77,7 +75,7 @@ jednotka práce:    jeden řádek argumentů skriptu (střípek programů, kus k
 |---|---|---|
 | `corpus` | `data/ZL3b-n.txt` → slova jako tuple glyfů; `lines(layers, kind, hands, language)` řádky odstavců, vrstvy `careful`, `merged` a další | `metrics`, `fingerprints`, `kostra`, `reverzni_solver`, `f66r_stateful_wheel`, `seam_constraints` |
 | `word_parts` | slovo → (začátek, jádro, koncovka) podle pevných seznamů `PREFIXES` (`qo o q d y s`) a `ENDINGS` (`edy dy y aiin ol ar …`, nejdelší napřed) | `lamac_sito` (druhy koncovek a rámů), `lamac_jadro`, `reverzni_solver`, `kostra` |
-| `canon_alphabet` | glyfy přepisu → abeceda kola (`to_wheel`): `ch` → `e e`, `cth` → `t e e` (pořadí `tee`, volitelně `ete`, `eet`), `t` → `k`, `f` → `p`, běh `i` → `i`, `sh` zůstává | `lamac_sito`, `sito_check`, `sito_stateful`, `fingerprints`, `seam_constraints` |
+| `canon_alphabet` | slovo přepisu → abeceda jednotek (`unit_readings`): `UNIT` řeže slovo na jednotky (rodina `a` `ain`, `aiin`, `air`, `ar`, `al`, `am` jedna jednotka); `ch` → `e e`; `ckh`/`cth`/`cph`/`cfh` → lavice s `k`/`t`/`p`/`f` ve všech pořadích (`tee`, `ete`, `eet`); `sh` → lavice s `s`, `r` nebo `d` (devět čtení); holé `c` → `e`, před holým vysokým znakem i načatá lavice s ním; `k`, `t`, `p`, `f` zvlášť, `f` → `p` jen s `merge_pf`; `g` → `m`, holé `h` → `e`, `j` → `d`, `b` → `i n`, `u` → `an`. Starší `to_wheel` (`t` → `k`, `f` → `p`, jedno čtení) zůstává jen pro síto | `fingerprints`, `lamac_hruba`, `kostra`; `to_wheel`: `lamac_sito`, `sito_check`, `sito_stateful`, `seam_constraints` |
 | `lamac_kolo` (`kolo`) | `f57v_prstence.tsv` → `load_rings()`: čtyři prstence, každá položka s obloukem; `CLICK` = 360/68 stupně, `TURNS` = 17 poloh řady; `WheelJob` | `wheel_programs`, všechny lamače kola |
 | `wheel_programs` | `Program(start k1–k4, cesta 1 ≤ 2 tahy, výpis 1, cesta 2?, výpis 2?, spoj cat/or)`; `Wheel.run(prog, položka, otočení)` → kus textu nebo `None`; tahy `below above opposite quarter facing next prev twin`, výpisy `whole half1 half2 sign first2/3 last2/3 proj_above proj_below`; `distinct()` sloučí programy se stejnou tabulkou (111 859 v prvním seznamu, 631 256 ve druhém) | `lamac_sito`, `lamac_hruba`, `reverzni_solver`, `lamac_solver`, `f66r_stateful_wheel`, `kostra` |
 | `lamac.Job` | fáze (kontrola / rukopis × bez kola / se stavy / nuly) × seed; `anneal` žíhá klíč znak → 0 až 3 písmena pod `Scorer`; checkpoint po fázi, `verdict` slovem | `lamac_jadro`, `lamac_slovo`, `lamac_jednotky`, `lamac_slozeny`, `kostra_anneal` |
@@ -87,7 +85,7 @@ jednotka práce:    jeden řádek argumentů skriptu (střípek programů, kus k
 | `f66r_stateful_wheel` | programy kruhu 2 a 4 s cestami do 5 tahů × pravidla otáčení (`rules_for`) × start → konfigurace, pod kterými latinka dá přesně nápis (hledání klíče s omezeními, klíč se nevyčísluje) | `lamac_f66r` (kusy), `sito_stateful` (pravidla otáčení), `kostra_inscription` (cíle) |
 | `reverzni_solver` / `lamac_solver` | slovo rukopisu → masky otočení, při kterých ho postup napíše z kusů; řádek → průnik přes jeho slova; žebřík volnosti; `lamac_solver` = jeden střípek stupně 3a/3b se svými nulami a kontrolou | samostatné |
 | `metrics` | text (odstavce → řádky → slova) → `measured(text, known)` 38 měr; `ranged` říká, které mají rozsah | `lamac_sito`, `sito_check`, `sito_stateful`, `fingerprints`, `kostra` |
-| `fingerprints` | text → `measure` deset otisků; `distance` proti referenci | `kostra_fingerprints`, `sito_stateful`, `kostra`, `kostra_inscription` |
+| `fingerprints` | text → `measure` deset otisků; `distance` proti referenci; `readings`, `read_word`, `piece_readings` dají čtení slova nebo kusu, s `alphabet="units"` přes `canon_alphabet.unit_readings` | `kostra_fingerprints`, `sito_stateful`, `kostra`, `kostra_inscription`, `lamac_hruba` |
 
 ### Detektory jazyka a míry
 
@@ -109,7 +107,7 @@ jednotka práce:    jeden řádek argumentů skriptu (střípek programů, kus k
 
 **Patro 2 kostry, míra v1 (`kostra_unwind`, výchozí).** Stránky rozvinuté bez klíče, nastavení stránek zarovnané podle histogramů položek. Koncentrace = entropie (bity) sloučených položek: jedna záměna jazyka pod správnou konfigurací dá ostré rozdělení, špatná směs. Vystoupí = entropie pod každou ze 2 nul (zamíchané kolo) o aspoň 0,05 bitu. Kontinuita (jen vypisovaná): vzájemná informace položky posledního písmene slova a prvního písmene dalšího, jako z proti 20 zamícháním slov uvnitř řádku. Míra v1 je u části zařízení slepá: zarovnání ztratí pravá nastavení a rovné dělení písmene mezi 2,3 až 2,9 kandidátních položek dotlačí každé kolo ke stropu log₂(položek).
 
-**Patro 2 kostry, míra v2 (`kostra_unwind --measure v2`).** Každá stránka na nastavení, které rozvine nejvíc jejích slov, shody rozhodne tvrdý EM (`kostra.align_by_coverage`). `kostra.item_em` najde rozdělení položek, pod kterým jsou písmena nejvěrohodnější (každé písmeno je jedna ze svých kandidátních položek; 30 iterací, k položce přičteno 0,01). Bity na písmeno = −log₂ věrohodnosti kandidátních množin pod tím rozdělením; nerozvinuté slovo platí průměrný počet písmen skupiny × log₂(položek). Nul je 19. Pro celé zařízení **max-statistika** (`kostra_unwind.max_statistic`, `kostra_p2v2_join`): nejlepší konfigurace pravého kola proti nejlepší konfiguraci každé nuly přes tytéž konfigurace; p = (1 + počet nul ≤ rukopis) / 20, nejmenší možné 0,05; odstup = nejnižší nula − rukopis. Bez kroku 0 (ten kolo neotočí) se počítá zvlášť. Zařízení bez stavu (`kostra.steps` = jen krok 0) v2 neměří: jejich nuly jsou jen přeznačené pravé kolo.
+**Patro 2 kostry, míra v2 (`kostra_unwind --measure v2`).** Každá stránka na nastavení, které rozvine nejvíc jejích slov, shody rozhodne tvrdý EM (`kostra.align_by_coverage`). `kostra.item_em` najde rozdělení položek, pod kterým jsou písmena nejvěrohodnější (každé písmeno je jedna ze svých kandidátních položek; 30 iterací, k položce přičteno 0,01). Bity na písmeno = −log₂ věrohodnosti kandidátních množin pod tím rozdělením, jen přes rozvinutá písmena; nerozvinuté slovo nestojí nic. Konfigurace, která rozvine méně než polovinu slov (`MIN_COVERAGE` 0,5), je neměřená, ne vyloučená, a do max-statistiky nejde. Nul je 19. Pro celé zařízení **max-statistika** (`kostra_unwind.max_statistic`, `kostra_p2v2_join`): nejlepší konfigurace pravého kola proti nejlepší konfiguraci každé nuly přes tytéž konfigurace; p = (1 + počet nul ≤ rukopis) / 20, nejmenší možné 0,05; odstup = nejnižší nula − rukopis. Bez kroku 0 (ten kolo neotočí) se počítá zvlášť. Zařízení bez stavu (`kostra.steps` = jen krok 0) v2 neměří: jejich nuly jsou jen přeznačené pravé kolo.
 
 **Tichá sada (`Language(silent=…)`).** `silent="none" | "vowels" | "top<N>"`: písmena, která písař před kolem vůbec nepíše; `vowels` = třídy `a e i o u` středověkého skládání, `top<N>` = N nejčastějších tříd jazyka. Tichá písmena vypadnou z trénovacího textu, z textu drženého stranou i ze zasazené kontroly (`fold_word`, `stream`), takže model i kontrola vidí, co písař napsal. `silent_tag()` dá příponu jména úlohy a checkpointu (`_sv`, `_st<N>`). Kalibrace (`silent_vowels_calibration.py`): samohlásky vypadávají z latiny drženě stranou s pravděpodobností 0 až 1, detektor bez sady a bigramy patra 3 proti 5% kvantilu nul; text zůstává jazykem i bez všech samohlásek, odstup klesá z +1,24 na +0,29 (I132).
 
@@ -125,7 +123,7 @@ jednotka práce:    jeden řádek argumentů skriptu (střípek programů, kus k
 - Otázka: vypadá francouzština zašifrovaná některým programem kola jako rukopis?
 - Směr: šifruj dopředu. Detektor: 36 měr a slova knihy, napřed brána druhů. Nula: týž program na zamíchaném kole. Kontrola: `--plant` (rukopis nahrazen textem, který zašifrujeme sami) a `sito_check` (zasazený program na textu, ze kterého reference není; první z 201, 29 ze 36 proti nule 21).
 - Jednotka práce: střípek programů (každý k-tý program seznamu) × řez × jazyk; homofonní varianta `--homophones 2|3 --choose cycle|prev|pos`.
-- Verdikt: z každého programu jeden záznam (různé programy, ne záznamy), zisk nad nulou, nejlepší program. Stav: **ne** pro rodinu písmeno = položka; v1 tři řezy celé, v2 jen řez 2/3.
+- Verdikt: z každého programu jeden záznam (různé programy, ne záznamy), zisk nad nulou, nejlepší program. Stav: **ne** pro rodinu písmeno = položka; v1 tři řezy celé, v2 jen řez 2/3; čte převodem `to_wheel` (před kanonem), zastaveno 19. 10.
 
 **Síto se stavem a otisky (I128).** `sito_stateful.py`, `fingerprints.py`.
 - Otázka: dostane francouzština kolem, které se otáčí během psaní, tvar rukopisu?
@@ -163,17 +161,20 @@ jednotka práce:    jeden řádek argumentů skriptu (střípek programů, kus k
 - Nula: `kostra.shuffled_device` (zamíchané kolo; 2, 19 nebo 3 podle patra), u patra 3 i náhodná pořadí abecedy, u patra 4 náhodné cíle.
 - Kontrola: každá větev (kdy se točí × prázdné písmeno × šev) zašifruje text známou konfigurací a patro ji musí poznat; kontrolní úloha jde první.
 - Jednotka práce: shard = zařízení × skupina × podoba (patra 1 až 3) nebo zařízení (patro 4); velký shard se dělí na kusy (`--part i/n`) a `kostra_p2v2_join` je zpátky spojí, ověří, že žádná konfigurace nechybí ani není dvakrát, a spočítá max-statistiku.
-- Verdikt per zařízení: vystoupí, když p ≤ 0,05 bez kroku 0 a všechny kontroly prošly; vyloučeno, když p > 0,05, kontroly prošly a nejmenší síla je aspoň 0,5; jinak slabé. Stav: patro 0 a 4 **ne**; patro 2 a dopředná brána **staženo** (I133, I134, [I135](../docs/EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135)): testy chtěly část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četly rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže jejich „ne“ je vlastnost testu, ne kola; patra 1 až 3 bez verdiktu.
+- Verdikt per zařízení: vystoupí, když p ≤ 0,05 bez kroku 0 a všechny kontroly prošly; vyloučeno, když p > 0,05, kontroly prošly a nejmenší síla je aspoň 0,5; jinak slabé. Čte v abecedě jednotek (`kostra.ALPHABET`), úlohy nesou příponu `_sb`. Stav: patro 0 a 4 **ne**; patra 1 až 3 bez verdiktu, kontroly v abecedě jednotek prošly (I139), běhy za hrubou silou; patro 2 a dopředná brána ve starém čtení **staženo** (FAKTA N20 až N22).
 
-**Hrubá síla po programech.** `lamac_hruba.py`: každý program kola jako zařízení pro `WheelJob`, krátké žíhání. **Staženo**, nepřepočítáno: běhy jely před opravou kvóty a hledání; hrubá síla nemá vlastní kontrolu.
+**Hrubá síla po programech.** `lamac_hruba.py`, pořadí `lamac_hruba_rank.py`.
+- Otázka: přečte některý program kola s nalezeným klíčem rukopis jako jazyk líp než nula a čtení bez kola?
+- Směr: dekóduj. Čtení: rukopis (`ZL3b-n.txt`, nikdy sloučený korpus) i kusy tabulky přes `fingerprints.readings` v abecedě jednotek (`--sh bench --bench-order open`, jméno úlohy `_shbench_open`); slovo se rozseká ve čtení, které kusy programu složí (nejméně nepokrytých znaků, pak nejméně kusů). Detektor: bity na kus (`lamac_kolo.WheelJob`). Nula: týž program na kole se zamíchanými texty prstenců. Kontrola: `--plant "k3 prev whole + next next proj_above"` zašifruje jazyk známým programem, přečte ho jako rukopis a vypíše pořadí zasazeného programu a kolik písmen klíče se vrátilo.
+- Jednotka práce: střípek programů (každý k-tý ze 111 859) × jazyk; program pod 40 % krytí textu se nežíhá.
+- Pořadí: menší ze zisků nad nulou a nad čtením bez kola (`ranking_score`). Stav: stupeň 1 (20 000 tahů) **běží**, kontrola první ze 34, klíč nevrací (2 z 19); stupeň 2 čeká na skóre, pod kterým je pravý klíč optimem (dnes nalezený 3,091 bitu proti pravému 3,185).
 
 ## Kostra: stav jednotlivých pater
 
-- **Dopředná brána** (`kostra_gate.py`): **staženo** ([I135](../docs/EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135); jako data 0 z 384 zařízení, 1 536 běhů ve starém čtení lavic): testy chtěly část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četly rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže jejich „ne“ je vlastnost testu, ne kola. Čtení lavic je od 19. 10. parametr kostry (`--sh bench --bench-order open`, výchozí).
-- **Patro 1** (otisky): 2 739 hotových úloh z 3 382 (zařízení se stavem), bez verdiktu, souhrn až po doběhnutí.
-- **Patro 2** (míra v2, otočení po slově, bez prázdných písmen): 3 012 hotových úloh; s dosahem nearest 358 ze 370 shardů hotových a nestojí v nich žádná konfigurace (I134). Kontrola prošla i v režimu rukopisu, kdy se zasazený text rozvine jen v tom podílu jako rukopis (20 až 37 %): 11 z 12 větví, neprošlo otáčení po písmenu u průmětu z kruhu 4 ([souhrn](../data/kostra_p2v2/summary.md)). První zařízení spojené z kusů, `k4c23copy3proj_abovernearest`, skupina 2 až 4, podoba B: 336 kusů, 6 032 konfigurací, nic nechybí; kontroly 13 ze 13, nejmenší síla 1,00, nejmenší odstup 1,537 bitu; rukopis bez kroku 0 p 0,60, odstup −0,081 → pokrytí ≤ 0,173 (`scripts/kostra_p2v2_join.py`, `data/kostra_p2v2_join_run.txt`). Spojeno 24 dělených zařízení (2 465 kusů, 44 192 konfigurací), pokrytí ≤ 0,477: kontroly 123 ze 123 s pokrytím 1,000 (`data/kostra_p2v2_join_*_run.txt`, `data/kostra_p2v2_coverage_run.txt`). Patro 2 (I133, I134) i brána (I135) **staženo**.
-- **Patro 2 nad dosahem next a čtením přes kruh 4**: „blízko“ z patra 1 (547 shardů, 9 626 konfigurací) zařazené za patro 2, „daleko“ (6 757 kusů, 123 112 konfigurací) čeká.
-- **Patro 3**: zařazené nad patrem 2 v2, plná latinka i bez samohlásek (1 kontrola + 370 shardů × 4 jazyky na sadu); kontrola bez samohlásek s tichou sadou 12 ze 13 (I132).
+- **Patra 1 až 3** v abecedě jednotek (úlohy `_sb`): kontroly prošly (I139), běhy patra 1 → 2 → 3 jdou za hrubou silou; patro 2 čte, co nechalo stát patro 1 téhož shardu, patro 3, co nechalo patro 2.
+- **Patro 2**: míra v2 bez pokuty za nerozsekané slovo, pod pokrytím 0,5 neměřeno. Ve starém čtení a se starou mírou (pokuta) **staženo** (I133, I134; FAKTA N20, N21).
+- **Dopředná brána** (`kostra_gate.py`): **staženo** (I135; FAKTA N22), nepouští se.
+- **Patro 3**: plná latinka i bez samohlásek; kontrola bez samohlásek s tichou sadou 12 ze 13 (I132).
 - **Patro 4**: 300 čtení a čtení písmeno po písmenu **ne** (0 z 2 950 272 a 0 z 11 801 088 konfigurací); záměna podle 12 párů z prstenců 1 a 3: kontrola 39×, 0 minuto, rukopis čeká.
 
 ## Stroj podle teorie: první verdikty s prošlou kontrolou
