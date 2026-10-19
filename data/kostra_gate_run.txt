@@ -1,7 +1,6 @@
-# kostra_gate.py --all, 19 Oct 2026, 32 parts (--part i/32) run on the pool; the parts in order, each with its own header and summary line.
+# kostra_gate.py --all in 32 parts (--part i/32), 19 Oct 2026; every part with its own header and summary line.
 
-try_kostra-gate_20261019T122858_e6942c on jirkavpsfree at 2026-10-19T14:46:18:
-exit code 0 on jirkavpsfree
+## part 1/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3whole g2-4 B pf asis rs asis q strip: coverage one 0.324 any 0.324 | noisy plant 0.658 threshold 0.558 | shape 9/36 (k67:9 k21:9 k33:7; null 8 7; e1) | OUT: cannot write 67.6 % of the words
@@ -55,8 +54,7 @@ manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k2c34copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.942, k2c34copy4proj_abovernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.942, k2c34copy4proj_above_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.938, k4c23copy4whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.380, k4c23copy4wholernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.380, k4c23copy4wholernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.380, k2c23copy3whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.324, k2c23signs2sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.235, k2c23signs2signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.235, k2c23signs2signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.235
 
-try_kostra-gate_20261019T122900_dae14f on rfoxstaging at 2026-10-19T14:44:28:
-exit code 0 on rfoxstaging
+## part 2/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3whole g2-4 B pf merge rs merge q strip: coverage one 0.368 any 0.368 | noisy plant 0.670 threshold 0.570 | shape 10/36 (k16:10 k47:9 k44:9; null 7 5; e1) | OUT: cannot write 63.2 % of the words
@@ -110,8 +108,7 @@ manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k2c34copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.969, k2c34copy4proj_abovernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.969, k2c34copy4proj_above_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.964, k4c23copy4whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.386, k4c23copy4wholernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.386, k4c23copy4wholernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.386, k2c23copy3whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.368, k2c23signs2sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.242, k2c23signs2signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.242, k2c23signs2signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.242
 
-try_kostra-gate_20261019T122901_4bb83c on rfoxplayground at 2026-10-19T14:38:07:
-exit code 0 on rfoxplayground
+## part 3/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3whole g2-4 A pf asis rs asis q strip: coverage one 0.345 any 0.345 | noisy plant 0.641 threshold 0.541 | shape 8/36 (k60:8 k31:8 k28:8; null 9 7; e1) | OUT: cannot write 65.5 % of the words
@@ -165,8 +162,7 @@ manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k2c34copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.938, k2c34copy4proj_abovernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.938, k2c34copy4proj_above_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.935, k4c23copy4whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.468, k4c23copy4wholernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.468, k4c23copy4wholernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.468, k2c23copy3whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.345, k2c23signs2sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.331, k2c23signs2signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.331, k2c23signs2signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.331
 
-try_kostra-gate_20261019T122903_407d96 on rfoxstaging at 2026-10-19T14:36:02:
-exit code 0 on rfoxstaging
+## part 4/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3whole g2-4 A pf merge rs merge q strip: coverage one 0.395 any 0.395 | noisy plant 0.660 threshold 0.560 | shape 11/36 (k50:11 k45:10 k18:9; null 9 9; e1) | OUT: cannot write 60.5 % of the words
@@ -220,8 +216,7 @@ manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k2c34copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.964, k2c34copy4proj_abovernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.964, k2c34copy4proj_above_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.960, k4c23copy4whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.476, k4c23copy4wholernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.476, k4c23copy4wholernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.476, k2c23copy3whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.395, k2c23signs2sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349, k2c23signs2signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349, k2c23signs2signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349
 
-try_kostra-gate_20261019T122904_2d5c37 on shoggden at 2026-10-19T14:46:04:
-exit code 0 on shoggden
+## part 5/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first1 g2-4 B pf asis rs asis q strip: coverage one 0.367 any 0.367 | noisy plant 0.967 threshold 0.867 | shape 11/36 (k66:11 k37:11 k60:10; null 9 11; e1) | OUT: cannot write 63.3 % of the words
@@ -275,8 +270,7 @@ manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k4c34copy3proj_belowrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.874, k4c34copy3proj_belowrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.857, k4c34copy3proj_below_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.848, k2c23copy3first1_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.367, k2c23copy3first1rnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.367, k2c23copy3first1rnearesto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.367, k2c23copy3first1rnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.367, k2c23copy3first1rnexto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.367, k2c23copy3first1o4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.335, k2c23signs4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.323
 
-try_kostra-gate_20261019T122906_bc8041 on shoggden at 2026-10-19T14:46:32:
-exit code 0 on shoggden
+## part 6/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first1 g2-4 B pf merge rs merge q strip: coverage one 0.367 any 0.367 | noisy plant 0.974 threshold 0.874 | shape 11/36 (k64:11 k28:9 k9:9; null 9 7; e1) | OUT: cannot write 63.3 % of the words
@@ -330,8 +324,7 @@ manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k4c34copy3proj_belowrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.886, k4c34copy3proj_belowrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.870, k4c34copy3proj_below_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.861, k2c23copy3first1_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.367, k2c23copy3first1rnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.367, k2c23copy3first1rnearesto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.367, k2c23copy3first1rnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.367, k2c23copy3first1rnexto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.367, k2c23copy3first1o4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.335, k2c23signs4sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326
 
-try_kostra-gate_20261019T122907_57d9a1 on jirkavpsfree at 2026-10-19T14:34:41:
-exit code 0 on jirkavpsfree
+## part 7/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first1 g2-4 A pf asis rs asis q strip: coverage one 0.427 any 0.427 | noisy plant 0.970 threshold 0.870 | shape 15/36 (k39:15 k32:11 k6:11; null 9 9; e1) | OUT: cannot write 57.3 % of the words
@@ -385,8 +378,7 @@ manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k4c34copy3proj_belowrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.873, k4c34copy3proj_belowrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.830, k4c34copy3proj_below_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.821, k2c23copy3first1_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.427, k2c23copy3first1rnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.427, k2c23copy3first1rnearesto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.427, k2c23copy3first1rnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.427, k2c23copy3first1rnexto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.427, k2c23signs4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411, k2c23signs4signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411
 
-try_kostra-gate_20261019T122909_7b6c14 on rfoxplayground at 2026-10-19T14:36:38:
-exit code 0 on rfoxplayground
+## part 8/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first1 g2-4 A pf merge rs merge q strip: coverage one 0.427 any 0.427 | noisy plant 0.965 threshold 0.865 | shape 15/36 (k31:15 k28:13 k12:11; null 12 10; e1) | OUT: cannot write 57.3 % of the words
@@ -440,8 +432,7 @@ manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k4c34copy3proj_belowrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.889, k4c34copy3proj_belowrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.848, k4c34copy3proj_below_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.838, k2c23copy3first1_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.427, k2c23copy3first1rnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.427, k2c23copy3first1rnearesto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.427, k2c23copy3first1rnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.427, k2c23copy3first1rnexto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.427, k2c23signs4sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.417, k2c23signs4signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.417
 
-try_kostra-gate_20261019T122910_0a3500 on rfoxstaging at 2026-10-19T14:43:03:
-exit code 0 on rfoxstaging
+## part 9/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first2 g2-4 B pf asis rs asis q strip: coverage one 0.047 any 0.047 | noisy plant 0.835 threshold 0.735 | shape 13/36 (k60:13 k59:11 k18:10; null 11 12; e1) | OUT: cannot write 95.3 % of the words
@@ -495,8 +486,7 @@ manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k4c34copy4whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.380, k4c34copy4wholernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.380, k4c34copy4wholernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.380, k2c23copy3proj_above_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.318, k2c23copy3proj_abovernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.318, k2c23copy3proj_abovernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.318, k2c23copy3proj_abovernearesto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.312, k2c23copy3proj_abovernexto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.307, k4c23copy4proj_above_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.266, k4c23copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.266
 
-try_kostra-gate_20261019T122912_4a1202 on rfoxstaging at 2026-10-19T14:43:03:
-exit code 0 on rfoxstaging
+## part 10/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first2 g2-4 B pf merge rs merge q strip: coverage one 0.049 any 0.049 | noisy plant 0.838 threshold 0.738 | shape 13/36 (k22:13 k39:11 k23:10; null 12 12; e1) | OUT: cannot write 95.1 % of the words
@@ -550,8 +540,7 @@ manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k4c34copy4whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.386, k4c34copy4wholernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.386, k4c34copy4wholernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.386, k2c23copy3proj_above_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.332, k2c23copy3proj_abovernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.332, k2c23copy3proj_abovernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.332, k2c23copy3proj_abovernearesto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.327, k2c23copy3proj_abovernexto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.322, k4c23copy4proj_above_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.281, k4c23copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.281
 
-try_kostra-gate_20261019T122913_fe77de on jirkavpsfree at 2026-10-19T14:35:49:
-exit code 0 on jirkavpsfree
+## part 11/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first2 g2-4 A pf asis rs asis q strip: coverage one 0.019 any 0.019 | noisy plant 0.849 threshold 0.749 | shape 11/36 (k41:11 k37:10 k32:10; null 11 9; e1) | OUT: cannot write 98.1 % of the words
@@ -605,8 +594,7 @@ manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k4c34copy4whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.468, k4c34copy4wholernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.468, k4c34copy4wholernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.468, k2c23copy3proj_above_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.407, k2c23copy3proj_abovernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.407, k2c23copy3proj_abovernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.407, k2c23copy3proj_abovernearesto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.405, k2c23copy3proj_abovernexto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.393, k2c34signs2sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.331, k2c34signs2signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.331
 
-try_kostra-gate_20261019T122915_ea8676 on rfoxplayground at 2026-10-19T14:38:35:
-exit code 0 on rfoxplayground
+## part 12/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first2 g2-4 A pf merge rs merge q strip: coverage one 0.020 any 0.020 | noisy plant 0.835 threshold 0.735 | shape 14/36 (k22:14 k5:14 k14:10; null 15 13; e1) | OUT: cannot write 98.0 % of the words
@@ -660,8 +648,7 @@ manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k4c34copy4whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.476, k4c34copy4wholernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.476, k4c34copy4wholernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.476, k2c23copy3proj_above_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.446, k2c23copy3proj_abovernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.446, k2c23copy3proj_abovernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.446, k2c23copy3proj_abovernearesto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.445, k2c23copy3proj_abovernexto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.434, k2c34signs2sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349, k2c34signs2signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349
 
-try_kostra-gate_20261019T122916_d919f0 on rfoxstaging at 2026-10-19T14:43:03:
-exit code 0 on rfoxstaging
+## part 13/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first3 g2-4 B pf asis rs asis q strip: coverage one 0.017 any 0.017 | noisy plant 0.780 threshold 0.680 | shape 16/36 (k42:16 k5:15 k23:13; null 11 10; e1) | OUT: cannot write 98.3 % of the words
@@ -715,8 +702,7 @@ manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k2c34signs4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.323, k2c34signs4signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.323, k2c34signs4signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.323, k2c34copy3first1_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.303, k2c34copy3first1rnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.303, k2c34copy3first1rnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.303, k4c34copy4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.239, k4c34copy4signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.239, k4c34copy4signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.239, k2c34copy3signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.189
 
-try_kostra-gate_20261019T122918_0ea138 on jirkavpsfree at 2026-10-19T14:44:54:
-exit code 0 on jirkavpsfree
+## part 14/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first3 g2-4 B pf merge rs merge q strip: coverage one 0.017 any 0.017 | noisy plant 0.782 threshold 0.682 | shape 11/36 (k50:11 k43:11 k23:11; null 8 7; e1) | OUT: cannot write 98.3 % of the words
@@ -770,8 +756,7 @@ manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k2c34signs4sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k2c34signs4signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k2c34signs4signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k2c34copy3first1_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.303, k2c34copy3first1rnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.303, k2c34copy3first1rnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.303, k4c34copy4sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.242, k4c34copy4signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.242, k4c34copy4signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.242, k2c34copy3signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.231
 
-try_kostra-gate_20261019T122919_4abe07 on rfoxplayground at 2026-10-19T14:38:55:
-exit code 0 on rfoxplayground
+## part 15/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first3 g2-4 A pf asis rs asis q strip: coverage one 0.014 any 0.014 | noisy plant 0.772 threshold 0.672 | shape 12/36 (k19:12 k3:12 k45:11; null 7 10; e1) | OUT: cannot write 98.6 % of the words
@@ -825,8 +810,7 @@ manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k2c34signs4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411, k2c34signs4signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411, k2c34signs4signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411, k2c34copy3first1_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.387, k2c34copy3first1rnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.387, k2c34copy3first1rnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.387, k4c34copy4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.343, k4c34copy4signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.343, k4c34copy4signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.343, k2c34copy3signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.217
 
-try_kostra-gate_20261019T122921_4d896a on jirkavpsfree at 2026-10-19T14:36:37:
-exit code 0 on jirkavpsfree
+## part 16/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3first3 g2-4 A pf merge rs merge q strip: coverage one 0.014 any 0.014 | noisy plant 0.780 threshold 0.680 | shape 13/36 (k39:13 k11:11 k61:10; null 10 8; e1) | OUT: cannot write 98.6 % of the words
@@ -880,8 +864,7 @@ manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k2c34signs4sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.417, k2c34signs4signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.417, k2c34signs4signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.417, k2c34copy3first1_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.387, k2c34copy3first1rnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.387, k2c34copy3first1rnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.387, k4c34copy4sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349, k4c34copy4signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349, k4c34copy4signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349, k2c34copy3signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.266
 
-try_kostra-gate_20261019T122922_e9e9db on vps at 2026-10-19T14:42:34:
-exit code 0 on vps
+## part 17/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last1 g2-4 B pf asis rs asis q strip: coverage one 0.199 any 0.199 | noisy plant 1.000 threshold 0.900 | shape 14/36 (k5:14 k54:10 k56:9; null 11 9; e1) | OUT: cannot write 80.1 % of the words
@@ -935,8 +918,7 @@ manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k4c34copy4proj_above_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.942, k4c34copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.942, k4c34copy4proj_abovernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.942, k2c23copy4whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.531, k2c23copy4wholernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.380, k2c23copy4wholernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.380, k2c34copy3wholeo4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.319, k4c23signs2sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.312, k4c23signs2signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.235, k4c23signs2signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.235
 
-try_kostra-gate_20261019T122924_217fdd on rfoxstaging at 2026-10-19T14:46:04:
-exit code 0 on rfoxstaging
+## part 18/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last1 g2-4 B pf merge rs merge q strip: coverage one 0.201 any 0.201 | noisy plant 1.000 threshold 0.900 | shape 10/36 (k52:10 k55:8 k4:8; null 10 6; e1) | OUT: cannot write 79.9 % of the words
@@ -990,8 +972,7 @@ manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k4c34copy4proj_above_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.968, k4c34copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.968, k4c34copy4proj_abovernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.968, k2c23copy4whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.537, k2c23copy4wholernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.386, k2c23copy4wholernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.386, k2c34copy3wholeo4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.362, k4c23signs2sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k4c23signs2signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.242, k4c23signs2signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.242
 
-try_kostra-gate_20261019T122925_ecb52a on vps at 2026-10-19T14:35:58:
-exit code 0 on vps
+## part 19/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last1 g2-4 A pf asis rs asis q strip: coverage one 0.174 any 0.174 | noisy plant 1.000 threshold 0.900 | shape 14/36 (k3:14 k46:8 k31:8; null 9 8; e1) | OUT: cannot write 82.6 % of the words
@@ -1045,8 +1026,7 @@ manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k4c34copy4proj_above_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.938, k4c34copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.938, k4c34copy4proj_abovernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.938, k2c23copy4whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.566, k2c23copy4wholernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.468, k2c23copy4wholernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.468, k4c23signs2sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.378, k2c34copy3wholeo4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.336, k4c23signs2signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.331, k4c23signs2signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.331
 
-try_kostra-gate_20261019T122927_6d16ad on rfoxplayground at 2026-10-19T14:40:43:
-exit code 0 on rfoxplayground
+## part 20/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last1 g2-4 A pf merge rs merge q strip: coverage one 0.177 any 0.177 | noisy plant 1.000 threshold 0.900 | shape 10/36 (k59:10 k25:10 k4:8; null 10 10; e1) | OUT: cannot write 82.3 % of the words
@@ -1100,8 +1080,7 @@ manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k4c34copy4proj_above_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.964, k4c34copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.964, k4c34copy4proj_abovernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.964, k2c23copy4whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.574, k2c23copy4wholernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.476, k2c23copy4wholernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.476, k4c23signs2sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.417, k2c34copy3wholeo4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.379, k4c23signs2signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349, k4c23signs2signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349
 
-try_kostra-gate_20261019T122928_cd63de on jirkavpsfree at 2026-10-19T14:45:30:
-exit code 0 on jirkavpsfree
+## part 21/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last2 g2-4 B pf asis rs asis q strip: coverage one 0.134 any 0.134 | noisy plant 0.856 threshold 0.756 | shape 18/36 (k52:18 k35:15 k8:15; null 10 12; e1) | OUT: cannot write 86.6 % of the words
@@ -1155,8 +1134,7 @@ manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k2c34copy3proj_belowrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.840, k2c34copy3proj_belowrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.839, k2c34copy3proj_below_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.821, k2c34copy3first1o4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.367, k2c23copy4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.323, k2c23copy4signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.323, k2c23copy4signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.323, k4c23copy3first1rnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.303, k2c34copy3first1rnearesto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.303, k4c23copy3first1rnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.303
 
-try_kostra-gate_20261019T122929_257aa2 on vps at 2026-10-19T14:40:46:
-exit code 0 on vps
+## part 22/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last2 g2-4 B pf merge rs merge q strip: coverage one 0.135 any 0.135 | noisy plant 0.859 threshold 0.759 | shape 16/36 (k16:16 k4:15 k38:14; null 13 9; e1) | OUT: cannot write 86.5 % of the words
@@ -1210,8 +1188,7 @@ manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k2c34copy3proj_belowrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.858, k2c34copy3proj_belowrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.858, k2c34copy3proj_below_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.837, k2c34copy3first1o4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.367, k2c23copy4sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k2c23copy4signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k2c23copy4signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k4c23copy3first1rnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.303, k2c34copy3first1rnearesto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.303, k4c23copy3first1rnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.303
 
-try_kostra-gate_20261019T122931_559840 on rfoxstaging at 2026-10-19T14:37:11:
-exit code 0 on rfoxstaging
+## part 23/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last2 g2-4 A pf asis rs asis q strip: coverage one 0.068 any 0.068 | noisy plant 0.858 threshold 0.758 | shape 18/36 (k49:18 k37:17 k19:16; null 11 7; e1) | OUT: cannot write 93.2 % of the words
@@ -1265,8 +1242,7 @@ manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k2c34copy3proj_belowrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.854, k2c34copy3proj_belowrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.853, k2c34copy3proj_below_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.838, k2c34copy3first1o4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.427, k2c23copy4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411, k2c23copy4signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411, k2c23copy4signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411, k4c23copy3first1rnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.387, k2c34copy3first1rnearesto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.387, k4c23copy3first1rnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.387
 
-try_kostra-gate_20261019T122932_bd2852 on rfoxplayground at 2026-10-19T14:40:03:
-exit code 0 on rfoxplayground
+## part 24/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last2 g2-4 A pf merge rs merge q strip: coverage one 0.070 any 0.070 | noisy plant 0.852 threshold 0.752 | shape 19/36 (k44:19 k26:18 k52:16; null 13 12; e1) | OUT: cannot write 93.0 % of the words
@@ -1320,8 +1296,7 @@ manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k2c34copy3proj_belowrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.875, k2c34copy3proj_belowrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.875, k2c34copy3proj_below_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.857, k2c34copy3first1o4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.427, k2c23copy4sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.417, k2c23copy4signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.417, k2c23copy4signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.417, k4c23copy3first1rnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.387, k2c34copy3first1rnearesto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.387, k4c23copy3first1rnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.387
 
-try_kostra-gate_20261019T122934_7e0c33 on vps at 2026-10-19T14:44:42:
-exit code 0 on vps
+## part 25/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last3 g2-4 B pf asis rs asis q strip: coverage one 0.075 any 0.075 | noisy plant 0.786 threshold 0.686 | shape 14/36 (k6:14 k5:13 k3:13; null 12 11; e1) | OUT: cannot write 92.5 % of the words
@@ -1375,8 +1350,7 @@ manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k2c34copy4whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.531, k2c34copy4wholernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.380, k2c34copy4wholernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.380, k2c23copy4proj_above_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.336, k2c23copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.336, k2c23copy4proj_abovernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.336, k4c34signs2sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.312, k4c34copy3whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.309, k4c23copy3proj_abovernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.239, k4c34signs2signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.235
 
-try_kostra-gate_20261019T122935_b194e4 on rfoxstaging at 2026-10-19T14:49:00:
-exit code 0 on rfoxstaging
+## part 26/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last3 g2-4 B pf merge rs merge q strip: coverage one 0.077 any 0.077 | noisy plant 0.785 threshold 0.685 | shape 16/36 (k46:16 k31:14 k6:12; null 11 12; e1) | OUT: cannot write 92.3 % of the words
@@ -1430,8 +1404,7 @@ manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k2c34copy4whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.537, k2c34copy4wholernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.386, k2c34copy4wholernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.386, k2c23copy4proj_above_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.359, k2c23copy4proj_abovernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.359, k2c23copy4proj_abovernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.359, k4c34copy3whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.353, k4c34signs2sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k4c23copy3proj_abovernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.245, k4c34signs2signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.242
 
-try_kostra-gate_20261019T122937_1e63d0 on rfoxplayground at 2026-10-19T14:42:47:
-exit code 0 on rfoxplayground
+## part 27/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last3 g2-4 A pf asis rs asis q strip: coverage one 0.077 any 0.077 | noisy plant 0.778 threshold 0.678 | shape 15/36 (k67:15 k32:14 k63:12; null 10 9; e1) | OUT: cannot write 92.3 % of the words
@@ -1485,8 +1458,7 @@ manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k2c34copy4whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.566, k2c34copy4wholernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.468, k2c34copy4wholernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.468, k4c34signs2sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.378, k4c23copy3proj_abovernearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.364, k4c23copy3proj_abovernext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.339, k4c34signs2signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.331, k4c34signs2signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.331, k4c34copy3whole_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.326, k2c23copy4proj_above_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.268
 
-try_kostra-gate_20261019T122938_11f3d3 on rfoxstaging at 2026-10-19T14:39:15:
-exit code 0 on rfoxstaging
+## part 28/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3last3 g2-4 A pf merge rs merge q strip: coverage one 0.082 any 0.082 | noisy plant 0.791 threshold 0.691 | shape 14/36 (k42:14 k3:11 k2:11; null 9 13; e1) | OUT: cannot write 91.8 % of the words
@@ -1540,8 +1512,7 @@ manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k2c34copy4whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.574, k2c34copy4wholernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.476, k2c34copy4wholernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.476, k4c34signs2sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.417, k4c23copy3proj_abovernearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.382, k4c34copy3whole_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.375, k4c23copy3proj_abovernext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.356, k4c34signs2signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349, k4c34signs2signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.349, k2c23copy4proj_above_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_A 0.311
 
-try_kostra-gate_20261019T122940_8d9d3e on vps at 2026-10-19T14:42:06:
-exit code 0 on vps
+## part 29/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3half1 g2-4 B pf asis rs asis q strip: coverage one 0.176 any 0.176 | noisy plant 0.835 threshold 0.735 | shape 9/36 (k15:9 k28:8 k52:6; null 14 15; e1) | OUT: cannot write 82.4 % of the words
@@ -1595,8 +1566,7 @@ manuscript B (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k2c34copy3proj_belowrnearesto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.884, k2c34copy3proj_belowo4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.805, k2c34copy3proj_belowrnexto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.773, k4c34copy3first1_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.367, k4c34copy3first1rnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.367, k4c34copy3first1rnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.367, k2c34copy4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.323, k2c34copy4signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.323, k2c34copy4signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.323, k4c34signs4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_B 0.239
 
-try_kostra-gate_20261019T122941_ce0780 on rfoxplayground at 2026-10-19T14:49:52:
-exit code 0 on rfoxplayground
+## part 30/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3half1 g2-4 B pf merge rs merge q strip: coverage one 0.183 any 0.183 | noisy plant 0.829 threshold 0.729 | shape 9/36 (k38:9 k63:8 k8:7; null 12 15; e1) | OUT: cannot write 81.7 % of the words
@@ -1650,8 +1620,7 @@ manuscript B (q strip, pf merge, rs merge) against the range of its thirds: 36/3
 
 IN 0 of 48; best coverage one: k2c34copy3proj_belowrnearesto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.898, k2c34copy3proj_belowo4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.816, k2c34copy3proj_belowrnexto4_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.787, k4c34copy3first1_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.367, k4c34copy3first1rnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.367, k4c34copy3first1rnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.367, k2c34copy4sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k2c34copy4signrnearest_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k2c34copy4signrnext_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.326, k4c34signs4sign_vword1_seamnone_e0_g2-4_pfmerge_rsmerge_qstrip_B 0.242
 
-try_kostra-gate_20261019T122943_44a747 on jirkavpsfree at 2026-10-19T14:38:45:
-exit code 0 on jirkavpsfree
+## part 31/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3half1 g2-4 A pf asis rs asis q strip: coverage one 0.127 any 0.127 | noisy plant 0.830 threshold 0.730 | shape 12/36 (k29:12 k8:11 k34:9; null 11 9; e1) | OUT: cannot write 87.3 % of the words
@@ -1705,8 +1674,7 @@ manuscript A (q strip, pf asis, rs asis) against the range of its thirds: 36/36 
 
 IN 0 of 48; best coverage one: k2c34copy3proj_belowrnearesto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.902, k2c34copy3proj_belowo4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.785, k2c34copy3proj_belowrnexto4_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.760, k4c34copy3first1_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.427, k4c34copy3first1rnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.427, k4c34copy3first1rnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.427, k2c34copy4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411, k2c34copy4signrnearest_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411, k2c34copy4signrnext_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.411, k4c34signs4sign_vword1_seamnone_e0_g2-4_pfasis_rsasis_qstrip_A 0.343
 
-try_kostra-gate_20261019T122944_a1da4b on rfoxstaging at 2026-10-19T14:38:47:
-exit code 0 on rfoxstaging
+## part 32/32
 kostra gate: 48 device runs; pages 40, steps 3, nulls 2, noise 0.05, margin 0.1
 manuscript A (q strip, pf merge, rs merge) against the range of its thirds: 36/36 measures inside
    1. k2c23copy3half1 g2-4 A pf merge rs merge q strip: coverage one 0.130 any 0.130 | noisy plant 0.839 threshold 0.739 | shape 12/36 (k1:12 k24:9 k50:5; null 12 10; e1) | OUT: cannot write 87.0 % of the words

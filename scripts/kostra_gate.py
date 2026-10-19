@@ -32,7 +32,7 @@ Verdict   per device, both conditions (verdict_of): coverage `one` at or above t
 Merges    kostra's alphabet (fingerprints.to_alphabet: ch -> e e), pf and rs folds on both sides, q on the
           manuscript as kostra.manuscript; the reference texts go through the same fold and q.
 
-Run from data/ (one device, or every device variant x form x fold, in parts for the pool):
+Run from data/ (one device, or every device variant x form x fold, in parts):
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_gate.py --ring 2 --cut 23 --family copy --out 3 --emit whole --reach nearest --group 4 --form A
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_gate.py --all --part 1/48 > kostra_gate_1of48_run.txt
 """

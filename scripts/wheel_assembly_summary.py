@@ -1,12 +1,12 @@
 """
-The outputs of wheel_assembly.py runs (one file per seed, as `lamac_api.py try` returns them into try/) joined into
+The outputs of wheel_assembly.py runs (one file per seed) joined into
 one summary per reference (manuscript, plant, shuffled): the best program of every seed with its measures inside
 (OPT / VAL / all), coverage and the control's verdict; the spread over the seeds; which parameter values the best
 programs share; and which measures stay outside most often (what structure the machine still lacks). No
 measurement of its own: a reading of the runs.
 
 Run from data/:
-PYTHONPATH=../scripts uv run --project .. python ../scripts/wheel_assembly_summary.py try/try_wheel-assembly_20261019T124*.txt > wheel_assembly_summary_run.txt
+PYTHONPATH=../scripts uv run --project .. python ../scripts/wheel_assembly_summary.py wheel_assembly_seed_*.txt > wheel_assembly_summary_run.txt
 """
 
 from __future__ import annotations

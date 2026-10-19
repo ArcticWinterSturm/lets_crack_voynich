@@ -1,11 +1,10 @@
 """
-The parts of a kostra_gate.py run (the outputs of `--all --part i/n`, one file each, as `lamac_api.py try` returns
-them into try/) joined into one summary: how many device runs are IN and OUT, the coverage bands, the IN devices
+The parts of a kostra_gate.py run (the outputs of `--all --part i/n`, one file per part) joined into one summary: how many device runs are IN and OUT, the coverage bands, the IN devices
 with their coverage, threshold and shape, which copied piece the IN devices share, and the best shape counts of
 the whole run against the manuscript's ceiling. No measurement of its own: a reading of the parts.
 
 Run from data/:
-PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_gate_summary.py try/try_kostra-gate_20261019T1159*.txt > kostra_gate_summary_run.txt
+PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_gate_summary.py kostra_gate_part_*.txt > kostra_gate_summary_run.txt
 """
 
 from __future__ import annotations
@@ -64,7 +63,7 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("parts", nargs="+", type=Path, help="the part outputs (try/try_kostra-gate_*.txt)")
+    p.add_argument("parts", nargs="+", type=Path, help="the part outputs, one file per part")
     p.add_argument("--top", type=int, default=12)
     return p.parse_args()
 
