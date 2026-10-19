@@ -20,8 +20,8 @@ Reading      the canon (remotefox/remotefox_abeceda.md; --sh bench --bench-order
              numbered sign one character. A word of the text is cut in the reading the program's pieces compose
              (any reading of any piece): the reading with the fewest glyphs no piece covers, then the fewest
              pieces, then the canonical one; per program, not per turn. --bench-order fixed keeps Xee only. A canon
-             reading needs a --tag naming it (shbench_open_s2, with mergepf for --merge-pf), so its job and checkpoint
-             (hruba_<k>of<n>_<lang>_shbench_open_s2) never meet the older runs. --sh glyph (tag shglyph_s2) reads
+             reading needs a --tag naming it (shbench_open_s2_cap2, with mergepf for --merge-pf), so its job and checkpoint
+             (hruba_<k>of<n>_<lang>_shbench_open_s2_cap2) never meet the older runs. --sh glyph (tag shglyph_s2_cap2) reads
              as the runs before 20 Oct did: the text and the pieces as written, cut by lines.GLYPHS (sh, ch, the
              bench gallows one glyph each, the a family cut into a, i..., n). Records carry sh, bench_order,
              merge_pf and foreign.
@@ -50,7 +50,8 @@ Score        (s2, 20 Oct 2026) a piece no item writes at the line's turn writes 
              letter holds over every cell of the key (lamac.allowed, kolo.frequency_key). Before s2 the plant's
              anneal beat its own key (3.091 bits against 3.182, 3 of 19 letters; hruba_plant_truth.py). Every run
              needs a --tag with the segment s2 (and keepforeign with --foreign keep), so its jobs and checkpoints
-             never meet the runs of the old score.
+             never meet the runs of the old score; and the segment of its cap (cap1 without homophones, cap2), so
+             the ranking without homophones and with them never meet either.
              Bits per piece (kolo.WheelJob), --moves annealing moves, against ONE null: the same program on the
              wheel with the texts of every ring shuffled among its arcs (the null of the theory breaker; a mere
              relabeling of items the key absorbs, a relabeling per turn is freer than the program). The null's
@@ -65,13 +66,14 @@ Source     the list of programs (--programs, else VOYNICH_PROGRAMS, else wheel_p
              over all 111 859 lines), so a shard's programs are the same from either.
 
 Run from data/:
-PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 0 --shards 6000 --lang latin --tag shbench_open_s2 --checkpoint checkpoints/hruba_0of6000_latin_shbench_open_s2.json > lamac_hruba_0of6000_latin_shbench_open_s2_run.txt
-PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --plant "k3 prev whole + next next proj_above" --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 1 --shards 6000 --lang latin --tag shbench_open_s2
-PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --sh glyph --shard 0 --shards 480 --lang ofr --tag shglyph_s2 --checkpoint checkpoints/hruba_0of480_ofr_shglyph_s2.json   (the reading before 20 Oct)
+PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 0 --shards 6000 --lang latin --tag shbench_open_s2_cap2 --checkpoint checkpoints/hruba_0of6000_latin_shbench_open_s2_cap2.json > lamac_hruba_0of6000_latin_shbench_open_s2_run.txt
+PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --plant "k3 prev whole + next next proj_above" --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 1 --shards 6000 --lang latin --tag shbench_open_s2_cap2
+PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --sh glyph --shard 0 --shards 480 --lang ofr --tag shglyph_s2_cap2 --checkpoint checkpoints/hruba_0of480_ofr_shglyph_s2_cap2.json   (the reading before 20 Oct)
 """
 
 from __future__ import annotations
 
+import re
 import sys
 import json
 import time
@@ -400,18 +402,31 @@ def parse_args() -> argparse.Namespace:
     args = p.parse_args()
     if args.sh == "glyph" and (args.bench_order != "open" or args.merge_pf):
         p.error("--bench-order and --merge-pf belong to the canon reading; --sh glyph reads the text as written")
-    parts = required_tag_parts(args)
-    segments = set(args.tag.split("_")) if args.tag else set()
-    if not (parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS):
-        p.error(f"--sh {args.sh}{'' if args.sh == 'glyph' else f' --bench-order {args.bench_order}'}{' --merge-pf' if args.merge_pf else ''} --foreign {args.foreign} needs a --tag with exactly these parts: {', '.join(sorted(parts))} (e.g. shbench_open_s2, shbench_open_mergepf_s2, shglyph_s2), so every reading and score has its own job and checkpoint")
+    error = tag_error(args)
+    if error:
+        p.error(error)
     args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation, args.null, args.freq_cost = "hruba", "sign", 1, 0.5, 0.4, "random", 0.0
     args.mode, args.step, args.row12, args.click = "shift", 0, "r", "row"
     return args
 
 
+def tag_error(args: argparse.Namespace) -> str | None:
+    """
+    Why the --tag does not name the run, or None: it must carry every segment of required_tag_parts, the optional
+    ones only when asked, and no other cap, so every reading, score and cap has its own job and checkpoint.
+    """
+    parts = required_tag_parts(args)
+    segments = set(args.tag.split("_")) if args.tag else set()
+    caps = {x for x in segments if re.fullmatch(r"cap\d+", x)}
+    if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"}:
+        return None
+    options = f"--sh {args.sh}{'' if args.sh == 'glyph' else f' --bench-order {args.bench_order}'}{' --merge-pf' if args.merge_pf else ''} --foreign {args.foreign} --cells {args.cells} --cap {args.cap}"
+    return f"{options} needs a --tag with exactly these parts: {', '.join(sorted(parts))} (e.g. shbench_open_s2_cap2, shbench_open_s2_cap1, shglyph_s2_cap2), so every reading, score and cap has its own job and checkpoint"
+
+
 def required_tag_parts(args: argparse.Namespace) -> set[str]:
-    """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score s2, mergepf, keepforeign and cellitem when asked."""
-    parts = {f"sh{args.sh}", "s2"} | (set() if args.sh == "glyph" else {args.bench_order})
+    """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score s2, the cap (cap1, cap2), mergepf, keepforeign and cellitem when asked."""
+    parts = {f"sh{args.sh}", "s2", f"cap{args.cap}"} | (set() if args.sh == "glyph" else {args.bench_order})
     return parts | ({"mergepf"} if args.merge_pf else set()) | ({"keepforeign"} if args.foreign == "keep" else set()) | ({"cellitem"} if args.cells == "item" else set())
 
 

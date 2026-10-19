@@ -22,13 +22,15 @@ Control    --plant PROGRAM: the text is the language enciphered by that program 
            sample's pages and line lengths, the key by use, the turn the page's offset plus the line's order) and
            read back by it; the key letters given back are counted (lamac_hruba.letters_back) and the plain text is
            printed under the reading. Without --program the plant is the program read.
+Tag        --tag as lamac_hruba (lamac_hruba.tag_error): the reading, s2 and the cap (shbench_open_s2_cap1,
+           shbench_open_s2_cap2), printed in the head so the runs without homophones and with them never mix.
 Output     the numbers, the key (item of the start ring -> letter), then every page with its offset and its first
            --lines lines: the line in the wheel's alphabet (pieces joined by '.', words by spaces), under it the
            text read ('->'), under that the planted text ('=') for a control.
 
 Run from data/:
-PYTHONPATH=../scripts python ../scripts/lamac_hruba_read.py --plant "k3 prev whole + next next proj_above" --lang latin > lamac_hruba_read_plant_latin_run.txt
-PYTHONPATH=../scripts python ../scripts/lamac_hruba_read.py --program "k3 prev whole + next next proj_above" --lang latin
+PYTHONPATH=../scripts python ../scripts/lamac_hruba_read.py --plant "k3 prev whole + next next proj_above" --lang latin --tag shbench_open_s2_cap2 > lamac_hruba_read_plant_latin_s2_cap2_run.txt
+PYTHONPATH=../scripts python ../scripts/lamac_hruba_read.py --program "k3 prev whole + next next proj_above" --lang latin --cap 1 --tag shbench_open_s2_cap1
 """
 
 from __future__ import annotations
@@ -74,7 +76,7 @@ def main() -> None:
     covered = sum(1 for row in cut for ps in row for p in ps if p in device.item_of)
     source = f"the language {args.lang} enciphered by {args.plant}" if args.plant else f"hand {args.hand}"
     print(f"{source}: {len(written)} lines on {len(set(pages))} pages, {sum(len(r) for r in written)} words, {n_pieces} pieces, {covered / max(1, n_pieces):.0%} of them pieces of the program")
-    print(f"program {args.program}: {len(device.pieces)} pieces, turn {'matters' if device.turn_matters else 'does not matter'}; reading sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}, foreign pieces {args.foreign}, key cells per {args.cells}; language {args.lang}; {args.moves} moves x {args.restarts} chains", flush=True)
+    print(f"run {args.tag}; program {args.program}: {len(device.pieces)} pieces, turn {'matters' if device.turn_matters else 'does not matter'}; reading sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}, foreign pieces {args.foreign}, key cells per {args.cells}; language {args.lang}; {args.moves} moves x {args.restarts} chains", flush=True)
 
     job = wheel_job(args, lang, drop_cost, device)
     b1 = job.anneal("read:single", [[(0, ps) for ps in row] for row in cut], 1, set(), job.floor)[0]
@@ -96,6 +98,7 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--program", default=None, help="the program to read, as wheel_programs prints it (e.g. 'k3 prev whole + next next proj_above'); the plant when omitted")
     p.add_argument("--plant", default=None, metavar="PROGRAM", help="the control: the text is the language enciphered by this program")
+    p.add_argument("--tag", default=None, help="the run's name as lamac_hruba requires it: reading, s2 and cap, e.g. shbench_open_s2_cap2")
     p.add_argument("--lang", default="latin")
     p.add_argument("--hand", default="23")
     p.add_argument("--sample", type=int, default=6, help="pages")
@@ -114,6 +117,9 @@ def parse_args() -> argparse.Namespace:
         p.error("--program or --plant")
     if args.sh == "glyph" and (args.bench_order != "open" or args.merge_pf):
         p.error("--bench-order and --merge-pf belong to the canon reading")
+    error = hruba.tag_error(args)
+    if error:
+        p.error(error)
     return args
 
 

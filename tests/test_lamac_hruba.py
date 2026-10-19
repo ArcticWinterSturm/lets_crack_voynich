@@ -72,31 +72,37 @@ def test_every_run_needs_a_tag_naming_its_reading_and_the_score_s2(monkeypatch):
         ["--tag", "v2"],
         ["--tag", "shbench_open"],
         ["--tag", "shbench_s2"],
-        ["--bench-order", "fixed", "--tag", "shbench_open_s2"],
-        ["--sh", "glyph", "--bench-order", "fixed", "--tag", "shglyph_s2"],
+        ["--bench-order", "fixed", "--tag", "shbench_open_s2_cap2"],
+        ["--sh", "glyph", "--bench-order", "fixed", "--tag", "shglyph_s2_cap2"],
         ["--sh", "glyph"],
-        ["--merge-pf", "--tag", "shbench_open_s2"],
-        ["--tag", "shbench_open_mergepf_s2"],
-        ["--foreign", "keep", "--tag", "shbench_open_s2"],
-        ["--tag", "shbench_open_keepforeign_s2"],
+        ["--merge-pf", "--tag", "shbench_open_s2_cap2"],
+        ["--tag", "shbench_open_mergepf_s2_cap2"],
+        ["--foreign", "keep", "--tag", "shbench_open_s2_cap2"],
+        ["--tag", "shbench_open_keepforeign_s2_cap2"],
     ):
         monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", *argv])
         with pytest.raises(SystemExit):
             hruba.parse_args()
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--tag", "shbench_open_s2"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--tag", "shbench_open_s2_cap2"])
     args = hruba.parse_args()
     assert hruba.reading_of(args) == CANON and args.foreign == "drop"
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--merge-pf", "--tag", "shbench_open_mergepf_s2"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--merge-pf", "--tag", "shbench_open_mergepf_s2_cap2"])
     assert hruba.reading_of(hruba.parse_args()) == hruba.Reading(merge_pf=True)
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--sh", "glyph", "--tag", "shglyph_s2"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--sh", "glyph", "--tag", "shglyph_s2_cap2"])
     assert hruba.reading_of(hruba.parse_args()) is None
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--foreign", "keep", "--tag", "shbench_open_keepforeign_s2"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--foreign", "keep", "--tag", "shbench_open_keepforeign_s2_cap2"])
     assert hruba.parse_args().foreign == "keep"
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cells", "item", "--tag", "shbench_open_s2"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cells", "item", "--tag", "shbench_open_s2_cap2"])
     with pytest.raises(SystemExit):
         hruba.parse_args()
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cells", "item", "--tag", "shbench_open_cellitem_s2"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cells", "item", "--tag", "shbench_open_cellitem_s2_cap2"])
     assert hruba.parse_args().cells == "item"
+    for argv in (["--tag", "shbench_open_s2"], ["--cap", "1", "--tag", "shbench_open_s2_cap2"], ["--tag", "shbench_open_s2_cap1_cap2"]):
+        monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", *argv])
+        with pytest.raises(SystemExit):
+            hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--tag", "shbench_open_s2_cap1"])
+    assert hruba.parse_args().cap == 1
 
 
 def test_a_piece_no_item_writes_at_the_turn_writes_nothing_unless_kept():
@@ -154,17 +160,33 @@ def test_the_row_writes_f_and_p_of_place_nine_as_one_sign():
 
 
 def test_a_reading_tag_stays_in_the_topic_hruba_and_the_plant_has_its_own_job():
-    line = "hruba: --shard 0 --shards 6000 --lang latin --tag shbench_open_s2"
+    line = "hruba: --shard 0 --shards 6000 --lang latin --tag shbench_open_s2_cap2"
     assert lamac_api.topic_of(line) == "hruba"
-    assert lamac_api.topic_of("hruba: --shard 0 --shards 480 --lang ofr --sh glyph --tag shglyph_s2") == "hruba"
+    assert lamac_api.topic_of("hruba: --shard 0 --shards 480 --lang ofr --sh glyph --tag shglyph_s2_cap2") == "hruba"
     assert lamac_api.topic_of("hruba: --shard 2 --shards 14 --lang ofr --tag v2") == "hruba_v2"
-    assert lamac_api.topic_of("hruba: --shard 2 --shards 14 --lang ofr --tag v2_shbench_open_s2") == "hruba_v2"
-    assert queue.job_name(line.split()) == "hruba_0of6000_latin_shbench_open_s2"
+    assert lamac_api.topic_of("hruba: --shard 2 --shards 14 --lang ofr --tag v2_shbench_open_s2_cap2") == "hruba_v2"
+    assert queue.job_name(line.split()) == "hruba_0of6000_latin_shbench_open_s2_cap2"
     plant = queue.job_name([*line.split(), "--plant", "k2 below proj_below"])
-    assert plant == "hruba_plant_0of6000_latin_shbench_open_s2"
-    for name in (plant, "hruba_0of6000_latin_shbench_open_s2", "hruba_0of480_ofr_shglyph_s2"):
+    assert plant == "hruba_plant_0of6000_latin_shbench_open_s2_cap2"
+    for name in (plant, "hruba_0of6000_latin_shbench_open_s2_cap2", "hruba_0of480_ofr_shglyph_s2_cap2"):
         assert queue.topic_of_name(name, ()) == "hruba"
-    assert queue.topic_of_name("hruba_2of14_ofr_v2_shbench_open_s2", ()) == "hruba_v2"
+    assert queue.topic_of_name("hruba_2of14_ofr_v2_shbench_open_s2_cap2", ()) == "hruba_v2"
+    homophones = "hruba: --shard 0 --shards 6000 --lang latin --cap 1 --tag shbench_open_s2_cap1"
+    assert lamac_api.topic_of(homophones) == "hruba"
+    assert queue.job_name(homophones.split()) == "hruba_0of6000_latin_shbench_open_s2_cap1" != queue.job_name(line.split())
+    assert queue.topic_of_name("hruba_0of6000_latin_shbench_open_s2_cap1", ()) == "hruba"
+
+
+def test_the_second_stage_needs_the_same_tag(monkeypatch):
+    import lamac_hruba_read as read
+
+    plant = "k3 prev whole + next next proj_above"
+    for argv in (["--plant", plant], ["--plant", plant, "--cap", "1", "--tag", "shbench_open_s2_cap2"]):
+        monkeypatch.setattr(sys, "argv", ["lamac_hruba_read.py", *argv])
+        with pytest.raises(SystemExit):
+            read.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba_read.py", "--plant", plant, "--cap", "1", "--tag", "shbench_open_s2_cap1"])
+    assert read.parse_args().program == plant
 
 
 def test_the_plant_verdict_ranks_by_the_smaller_gain():
