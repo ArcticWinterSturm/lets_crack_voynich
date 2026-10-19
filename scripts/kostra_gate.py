@@ -17,8 +17,8 @@ Shape     does what the device writes look like the manuscript? Plain Old French
           pages, seam none, turn vword at STEPS random steps), measured by the measures of metrics.measured in
           the alphabet of the skeleton against ranges made again in that alphabet from the form's thirds
           (metrics.RANGED, as lamac_sito.manuscript_reference does for the sieve's alphabet); the count inside,
-          the best step kept. Null: the same text on the shuffled wheel (kostra.shuffled_device, same key), NULLS
-          seeds. The manuscript itself against its own thirds prints as the ceiling. Shape ranks, it rules
+          the best step kept. Null: the same plain text enciphered on the shuffled wheel (kostra.shuffled_device)
+          with its own random key (the real wheel's key need not write at every setting there), NULLS seeds. The manuscript itself against its own thirds prints as the ceiling. Shape ranks, it rules
           nothing out by itself (I127: the sieve's ranges are of the same kind, held-out odd pages of B reach
           nearly all of them, a planted wheel cipher 5 of 36).
 Verdict   per device: OUT when coverage `one` is under the threshold (with the share of the manuscript the device
@@ -125,7 +125,7 @@ def judge(sk: kostra.Skeleton, rng: random.Random) -> dict:
     shape: list[tuple[int, int, list[int]]] = []
     for k in rng.sample(steps, min(STEPS, len(steps))):
         stepped, _, _ = plant(device, replace(sk, step=k, empty=empty), layout, rng, key)
-        nulls = [shape_inside(plant(kostra.shuffled_device(replace(sk, empty=empty), seed), replace(sk, step=k, empty=empty), layout, rng, key)[0], ref) for seed in range(1, NULLS + 1)]
+        nulls = [shape_inside(plant(kostra.shuffled_device(sk, seed), replace(sk, step=k), layout, rng)[0], ref) for seed in range(1, NULLS + 1)]
         shape.append((shape_inside(stepped, ref), k, nulls))
     shape.sort(reverse=True)
 
