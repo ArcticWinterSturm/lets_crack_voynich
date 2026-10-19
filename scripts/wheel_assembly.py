@@ -46,8 +46,12 @@ Machine  Program (20 parameters, every one a hypothesis readable in words):
          home         share of words where the walk returns to the page's home core (0, 0.2, 0.4); the home is a
                       rank drawn geometrically per page (HOME_SHAPE), so the common cores stay common in the whole
                       book while every page keeps its own favourites (locality)
-Tables   from the TRAINING half of language B (even pages, careful stack, free variants merged, as the metrics
-         read it): the commonest cores, the 16 endings of word_parts and the empty ending, the 7 prefixes; the
+Reading  --reading merged (free variants merged, sh = ch, benches whole glyphs: what metrics reads) or canon
+         (ch = e e, a bench gallows = e + gallows + e, sh = e + sign + e with --sh-sign s|r|d, --bench-order
+         tee|ete|eet where the gallows or the sign stands): RemoteFox, 19 Oct: every sign written into a bench is
+         e + sign + e and the order is open, so the reading is a parameter of the run; the book, the tables, the
+         ranges, the ceiling and the null all go through the same reading.
+Tables   from the TRAINING half of language B (even pages, careful stack, in the chosen reading): the commonest cores, the 16 endings of word_parts and the empty ending, the 7 prefixes; the
          seam table of rings 1 and 3 of the wheel (kostra.seam_tables). Keys are by use: the commonest plain
          letter takes the commonest core (and so on), the setting turns the index.
 Plain    Old French by default (`--language` takes any group of data/period), held-out words (kostra.plain_letters), WORDS written words laid into the paragraphs and
@@ -89,6 +93,7 @@ from dataclasses import dataclass
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kostra  # noqa: E402
 import metrics  # noqa: E402
+import canon_alphabet as canon  # noqa: E402
 import word_parts  # noqa: E402
 
 STACK = "careful"
@@ -97,6 +102,10 @@ TEST = "odd"
 WORDS = 3000
 MOVES = 600
 LANGUAGE = kostra.PLAIN_LANG
+READING = "merged"
+SH_SIGN = "s"
+BENCH_ORDER = canon.DEFAULT_ORDER
+SH_SIGNS = ("s", "r", "d")
 COVER_WEIGHT = 12.0
 PLANT_PASS = 30
 START_TEMPERATURE = 2.0
@@ -168,13 +177,13 @@ class Reference:
 
 
 def main() -> None:
-    global LANGUAGE
+    global LANGUAGE, READING, SH_SIGN, BENCH_ORDER
     args = parse_args()
-    LANGUAGE = args.language
+    LANGUAGE, READING, SH_SIGN, BENCH_ORDER = args.language, args.reading, args.sh_sign, args.bench_order
     rng = random.Random(args.seed)
     tables = Tables.learn()
     ref, plant = reference_of(args.reference, tables, rng)
-    print(f"wheel assembly: reference {args.reference}, seed {args.seed}, moves {args.moves}, words {WORDS}, language {LANGUAGE}; measures OPT {len(ref.opt)} + VAL {len(ref.val)}; ceiling (the reference's own test text: {TEST} pages for manuscript) {ref.ceiling}/{len(ref.bounds)}")
+    print(f"wheel assembly: reference {args.reference}, seed {args.seed}, moves {args.moves}, words {WORDS}, language {LANGUAGE}, reading {reading_name()}; measures OPT {len(ref.opt)} + VAL {len(ref.val)}; ceiling (the reference's own test text: {TEST} pages for manuscript) {ref.ceiling}/{len(ref.bounds)}")
     if plant is not None:
         print(f"plant: {plant}")
 
@@ -192,6 +201,9 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--moves", type=int, default=MOVES)
     p.add_argument("--seed", type=int, default=1)
     p.add_argument("--language", default=kostra.PLAIN_LANG, help="group of data/period the plain text comes from")
+    p.add_argument("--reading", choices=("merged", "canon"), default="merged", help="merged: free variants merged, sh = ch, benches whole glyphs; canon: ch = e e, a bench gallows = e + gallows + e, sh = e + sign + e")
+    p.add_argument("--sh-sign", choices=SH_SIGNS, default="s", help="the sign written into the sh bench under the canon reading")
+    p.add_argument("--bench-order", choices=canon.ORDERS, default=canon.DEFAULT_ORDER, help="where the gallows or the sign stands among the two e of its bench (tee = first)")
     return p.parse_args()
 
 
@@ -283,7 +295,7 @@ class Tables:
 
     @classmethod
     def learn(cls) -> Tables:
-        lines = [line for paragraph in metrics.sample_text(STACK, TRAIN[0]) for line in paragraph]
+        lines = [line for paragraph in book_text(TRAIN[0]) for line in paragraph]
         words = [w for line in lines for w in line]
         after: dict[str, Counter] = {}
         for line in lines:
@@ -512,15 +524,43 @@ def writable(word: Word, prefixes: set, cores: set, endings: set) -> bool:
 
 def reference_of(kind: str, tables: Tables, rng: random.Random) -> tuple[Reference, Program | None]:
     if kind == "manuscript":
-        texts = [metrics.sample_text(STACK, piece) for piece in TRAIN]
-        return reference_from(texts, metrics.sample_text(STACK, TEST)), None
+        texts = [book_text(piece) for piece in TRAIN]
+        return reference_from(texts, book_text(TEST)), None
     if kind == "shuffled":
-        texts = [glyphs_shuffled(metrics.sample_text(STACK, piece), rng) for piece in TRAIN]
-        return reference_from(texts, glyphs_shuffled(metrics.sample_text(STACK, TEST), rng)), None
+        texts = [glyphs_shuffled(book_text(piece), rng) for piece in TRAIN]
+        return reference_from(texts, glyphs_shuffled(book_text(TEST), rng)), None
 
     plant = random_program(rng)
     texts = [encipher(plant, tables, random.Random(f"plant window {k}")) for k in range(3)]
     return reference_from(texts, encipher(plant, tables, random.Random("plant test window"))), plant
+
+
+def book_text(piece: str) -> Text:
+    """The book's sample in the chosen reading: merged as metrics reads it, or the canon alphabet (see read_word)."""
+    if READING == "merged":
+        return metrics.sample_text(STACK, piece)
+    return [[[read_word(w) for w in line] for line in paragraph] for paragraph in metrics.sample_text(STACK, piece, merged=False)]
+
+
+def read_word(word: Word, sign: str | None = None, order: str | None = None) -> Word:
+    """
+    A word of the unmerged careful stack in the canon alphabet: ch = e e, a bench gallows = the gallows and two e in
+    `order` (t marks the gallows), sh = the written-in sign and two e in the same order; t -> k, f -> p, i runs
+    one i (canon_alphabet.to_wheel for everything but sh).
+    """
+    sign = SH_SIGN if sign is None else sign
+    order = BENCH_ORDER if order is None else order
+    out: list[str] = []
+    for glyph in word:
+        if glyph == "sh":
+            out.extend(sign if c == "t" else "e" for c in order)
+        else:
+            out.extend(canon.to_wheel((glyph,), order))
+    return tuple(out)
+
+
+def reading_name() -> str:
+    return "merged" if READING == "merged" else f"canon sh={SH_SIGN} order={BENCH_ORDER}"
 
 
 def reference_from(texts: list[Text], test: Text) -> Reference:

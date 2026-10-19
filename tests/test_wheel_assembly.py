@@ -59,3 +59,10 @@ def test_a_walk_with_one_choice_carries_no_content(tables):
     assert {wa.choice_of(u, key, four) for u in units} == {0, 1, 2, 3}
     assert wa.bits_per_word(one) == 0.0
     assert wa.bits_per_word(four) == 2.0
+
+
+def test_the_canon_reading_spells_benches_and_sh_as_e_sign_e():
+    assert wa.read_word(("sh", "o", "l"), "r", "ete") == ("e", "r", "e", "o", "l")
+    assert wa.read_word(("sh", "o", "l"), "d", "tee") == ("d", "e", "e", "o", "l")
+    assert wa.read_word(("ch", "cth", "y"), "s", "eet") == ("e", "e", "e", "e", "k", "y")
+    assert wa.read_word(("q", "o", "t", "ii", "n"), "s", "tee") == ("q", "o", "k", "i", "n")
