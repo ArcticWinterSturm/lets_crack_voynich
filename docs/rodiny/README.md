@@ -8,7 +8,7 @@ Každé číslo se čte jako odstup od **nuly**: tentýž výpočet na kole, jeh
 
 | datum | rodina | otázka jednou větou | verdikt | stránka |
 |---|---|---|---|---|
-| 16. až 19. 10. | Kostra kola se stavem | Poskládá jeden postup z dílů kola, kde se mění jen nastavení, rukopis nebo nápis latinkou na f66r? | **ne** pro slovo jako jednotku a pro nápis na f66r (0 z 2 950 272 a 0 z 11 801 088 konfigurací); patro 2 (rozvinutí na místa kola) s dosahem nearest nenechá stát nic (358 ze 370 shardů), 21 spojených zařízení ne; latinka bez samohlásek se čte s tichou sadou (kontrola 12 ze 13); běží | [kostra](kostra.md) |
+| 16. až 19. 10. | Kostra kola se stavem | Poskládá jeden postup z dílů kola, kde se mění jen nastavení, rukopis nebo nápis latinkou na f66r? | **ne** pro slovo jako jednotku a pro nápis na f66r (0 z 2 950 272 a 0 z 11 801 088 konfigurací); patro 2 (rozvinutí na místa kola) neměřitelné (pokrytí ≤ 0,479, 24 spojených zařízení ≤ 0,477), zastaveno do dopředné brány; latinka bez samohlásek se čte s tichou sadou (kontrola 12 ze 13); běží | [kostra](kostra.md) |
 | 16. až 17. 10. | Stateful Wheel na f66r | Složí kolo, které se otáčí během psaní, z latinky `u en mue clef` nápis nad ní? | **ne**: 715 ze 715 kusů, 0 z 3 881 740 016 konfigurací slitě a 0 z 7 309 770 160 po slovech | [stateful_wheel](stateful_wheel.md) |
 | 16. 10. | Síto se stavem a otisky | Dostane francouzština kolem, které se otáčí během psaní, tvar a otisky rukopisu? | **slabé**: nic nad nulou, kontrola jen s pevným startem řádku | [sito_stavove](sito_stavove.md) |
 | 16. 10. | Reverzní solver | Dají se slova řádku složit z kousků kola při jednom společném otočení líp než zpřeházená slova? | **ne** | [solver](solver.md) |

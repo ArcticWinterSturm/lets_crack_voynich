@@ -10,6 +10,7 @@ Stav k 18. 10. 2026, 18:52. Kostra kola se stavem: patro 1 a patro 2 nad dosahem
 
 ## 19. 10. 2026
 
+- 13:51 · **Patro 2 kostry mírou v2 je neměřitelné, verdikt „ne“ u I133 a I134 stažen.** Míra dává nerozsekanému slovu pevnou pokutu a zařízení rozsekají málo slov rukopisu: ze 797 zařízení 626 bez měřitelné větve, 62 pod 0,05, 63 v 0,05 až 0,15, 31 v 0,15 až 0,30, 15 v 0,30 až 0,50, žádné výš; 24 spojených zařízení 0,008 až 0,477. Kontroly mají pokrytí 1,000, protože zasazený text šifruje samo zařízení, takže síla 1,00 o rukopisu nic neříká. Patro 2 a patro 3 mírou v2 zastavené do dopředné brány (`scripts/kostra_gate.py`), ta běží. → `scripts/kostra_p2v2_coverage.py`, `data/kostra_p2v2_coverage_run.txt`, `docs/FAKTA.md` I133, I134, N19
 - 08:19 · **Patro 2 kostry mírou v2, průběžně: 21 spojených dělených shardů, všech 21 ne.** 2 095 kusů, 37 552 konfigurací; kontroly 110 ze 110, síla 1,00; bez kroku 0 p 0,35 až 1,00, odstup −0,016 až −0,273, nejblíž nule `k2c23copy3wholernearest` skupina 3 podoba A (p 0,45, −0,016). Žádný nevystupuje. Patro ještě běží (~3 000 z ~4 000 kusů, konec odhadem 20. 10.), verdikt až potom. → `scripts/kostra_p2v2_join.py`, `data/kostra_p2v2_join_*_run.txt`, [zápis](docs/EXPERIMENTY.md#patro-2-kostry-zarizeni-spojene-z-kusu-i133)
 
 ## 18. 10. 2026

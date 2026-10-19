@@ -214,3 +214,9 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - spojené zařízení `k4c23copy3proj_abovernearest` g2-4 B: 336 kusů, 6 032 konfigurací; bez kroku 0 p 0,60, odstup −0,081; kontroly 13/13, odstup ≥ 1,537; pokrytí 7 až 9 %
 - patro 2 nearest: 358 ze 370 shardů hotových, stojí 0; next / over4 po patře 1: 124 991 stojí (8 487 blízko) v 575 z 1 090, patro 3 nad nimi ~35 804 jádro-h na sadu
 - → I132 ✔, I133 ✔, I134 ⚠; patro 3 nearest prázdné, napřed patro 2 nad next / over4 („blízko“)
+
+### 19. 10. 13:51 · Pokrytí rukopisu v patře 2 kostry, míra v2 (`kostra_p2v2_coverage.py`, `kostra_p2v2_coverage_run.txt`)
+- 797 zařízení: bez měřitelné větve 626, nejlepší pokrytí pod 0,05 62, 0,05 až 0,15 63, 0,15 až 0,30 31, 0,30 až 0,50 15, 0,50 a víc 0; nejvýš 0,479
+- 24 spojených zařízení (2 465 kusů, 44 192 konfigurací): pokrytí 0,008 až 0,477 (2 / 14 / 6 / 2 v pásmech výše); kontroly 123 ze 123, všechny s pokrytím 1,000
+- míra dává nerozsekanému slovu pevnou pokutu, p a odstup tedy měří šum; kontrola to nevidí, zasazený text šifruje samo zařízení
+- → I133 ⚠, I134 ⚠ neměřitelné, N19; patro 2 a 3 mírou v2 zastavené do dopředné brány (`kostra_gate.py`)
