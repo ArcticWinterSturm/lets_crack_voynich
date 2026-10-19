@@ -1337,8 +1337,8 @@ def topic_of_name(name: str, slow: tuple[str, ...]) -> str:
     if name.startswith(TRY_PREFIX):
         return TRY_TOPIC
     if name.startswith("hruba_"):
-        parts = name.split("_")[1:]
-        return f"hruba_{parts[2]}" if len(parts) >= 3 else "hruba"
+        parts = name.removeprefix("hruba_").removeprefix("plant_").split("_")
+        return f"hruba_{parts[2]}" if len(parts) >= 3 and parts[2] != "shbench" else "hruba"
     return "pomalu" if slow and name.startswith(slow) else "cpu"
 
 
@@ -1412,7 +1412,7 @@ def job_name(job: list[str]) -> str:
         cuts = job[job.index("--cuts") + 1 : next((i for i in range(job.index("--cuts") + 1, len(job)) if job[i].startswith("--")), len(job))] if "--cuts" in job else ["all"]
         return f"seamc_{values.get('--form', 'B')}_q{values.get('--q', 'strip')}_rs{values.get('--rs', 'keep')}_{'-'.join(langs)}_{'-'.join(cuts)}"
     if job and job[0] == "hruba:":
-        return f"hruba_{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
+        return f"hruba_{'plant_' if '--plant' in values else ''}{values.get('--shard', '0')}of{values.get('--shards', '1')}_{values.get('--lang', 'ofr')}" + (f"_{values['--tag']}" if values.get("--tag") else "")
     if job and job[0] == "jadro:":
         return f"jadro_{values.get('--unit', 'letter')}_{values.get('--lang', 'latin')}" + part_suffix(values)
     if job and job[0] == "jednotky:":

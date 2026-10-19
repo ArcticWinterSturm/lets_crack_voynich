@@ -1334,7 +1334,8 @@ def checkpoint_progress(state: dict) -> tuple[int, int]:
 
 def topic_of(line: str) -> str:
     """`cpu` for everything but brute-force shards; those need a source file: `hruba` the programs list
-    (VOYNICH_PROGRAMS), `hruba_<tag>` the file of a tagged round (VOYNICH_TABLES_<TAG>, e.g. v2)."""
+    (VOYNICH_PROGRAMS), `hruba_<tag>` the file of a tagged round (VOYNICH_TABLES_<TAG>, e.g. v2), the round being
+    the first part of the tag; a tag that starts with the reading (shbench_open) is no round of tables."""
     if line.startswith("sito:"):
         return "sito"
     if line.startswith("try:"):
@@ -1342,7 +1343,8 @@ def topic_of(line: str) -> str:
     if not line.startswith("hruba:"):
         return "cpu"
     words = line.split()
-    return f"hruba_{words[words.index('--tag') + 1]}" if "--tag" in words else "hruba"
+    round_ = words[words.index("--tag") + 1].split("_")[0] if "--tag" in words else ""
+    return "hruba" if round_ in ("", "shbench") else f"hruba_{round_}"
 
 
 def parse_args() -> argparse.Namespace:

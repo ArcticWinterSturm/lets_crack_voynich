@@ -8,6 +8,27 @@ Per program  the pieces of the table (all turns); the text (6 pages, hands 2 and
              one key item -> 0 or 1 letter; the turn per page (offset), per line (offset + line order), or
              nothing when the program never crosses the seam. Skipped when fewer than --min-cover of the text's
              pieces are pieces of the table.
+Reading      the canon (remotefox/remotefox_abeceda.md; --sh bench --bench-order open, the default): the manuscript
+             (ZL3b-n.txt as label_pages reads it, never the corpus's merging of sh -> ch) and every piece of the
+             table are read in the alphabet of the wheel with every reading of a word as an alternative
+             (fingerprints.readings, as kostra.py): ch -> e e; a glyph written into a bench is e + X + e in any of
+             the orders Xee, eXe, eeX (ckh -> k e e / e k e / e e k, cth -> t, cph -> p, cfh -> f the same); sh is
+             the bench with s, r or d (nine readings); bare t, k, p, f stay apart (the wheel writes k and t as
+             two signs); g -> m, bare c, h -> e, runs of i -> i ... A word of the text is cut in the reading the
+             program's pieces compose (any reading of any piece): the reading with the fewest glyphs no piece
+             covers, then the fewest pieces, then the canonical one; per program, not per turn. --bench-order
+             fixed keeps Xee only. A canon reading needs a --tag naming it (shbench_open), so its job and
+             checkpoint (hruba_<k>of<n>_<lang>_shbench_open) never meet the older runs. --sh glyph reproduces the
+             runs before 20 Oct: the text and the pieces as written, cut by lines.GLYPHS, sh, ch and the bench
+             gallows one glyph each. Records carry sh and bench_order.
+Plant        `--plant "k2 below proj_below"`: the control. The sample keeps its shape (its pages, the number of words
+             of every line) but its words are the language enciphered by that program: a letter -> its item of the
+             start ring (the key by use, as the sieve's) -> the piece the program writes from it at the line's
+             turn, the turn a random offset per page plus the line's order on the page. The pieces of a word are
+             written one after another as the wheel writes them (EVA) and the word is then read as a word of the
+             manuscript is, every reading an alternative. The program joins the shard first; the last line says
+             FOUND / close / MISSED with its rank among the annealed programs by min(gain, vs_single), as
+             lamac_hruba_rank ranks them, and how many letters of the planted key the anneal gave back.
 Score        bits per piece (kolo.WheelJob), --moves annealing moves, against ONE null: the same program on the
              wheel with the texts of every ring shuffled among its arcs (the null of the theory breaker; a mere
              relabeling of items the key absorbs, a relabeling per turn is freer than the program). The null's
@@ -22,7 +43,9 @@ Source     the list of programs (--programs, else VOYNICH_PROGRAMS, else wheel_p
              over all 111 859 lines), so a shard's programs are the same from either.
 
 Run from data/:
-PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --shard 0 --shards 480 --lang ofr --checkpoint checkpoints/hruba_0of480_ofr.json > lamac_hruba_0of480_ofr_run.txt
+PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 0 --shards 6000 --lang latin --tag shbench_open --checkpoint checkpoints/hruba_0of6000_latin_shbench_open.json > lamac_hruba_0of6000_latin_shbench_open_run.txt
+PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --plant "k2 below proj_below" --programs wheel_programs_list_v1_nad_nulou.jsonl --shard 1 --shards 6000 --lang latin --tag shbench_open
+PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --sh glyph --shard 0 --shards 480 --lang ofr --checkpoint checkpoints/hruba_0of480_ofr.json   (the reading before 20 Oct)
 """
 
 from __future__ import annotations
@@ -37,9 +60,11 @@ from collections import Counter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
+import fingerprints as fp  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import lamac_sito as sito  # noqa: E402
 import wheel_programs as wp  # noqa: E402
+import canon_alphabet as canon  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
 
@@ -47,6 +72,7 @@ from language_model import Language  # noqa: E402
 def main() -> None:
     args = parse_args()
     rng = random.Random(11)
+    reading = reading_of(args)
     tagged = lamac.page_lines(args.hand, args.sample, rng)
     pages = [words[0][1:] for words in tagged]
     lines = [words[1:] for words in tagged]
@@ -54,9 +80,17 @@ def main() -> None:
     mine, n_tables = shard_programs(args)
     lang = Language(args.lang, "medieval")
     drop_cost = lamac.unigram_entropy(lang)
-    glyph_lines = [[tuple(GLYPHS.findall(w)) for w in words] for words in lines]
-    n_glyphs = sum(len(w) for row in glyph_lines for w in row)
-    print(f"ruka {args.hand}: {len(lines)} řádků na {len(set(pages))} stránkách, {n_glyphs} glyfů; tabulek celkem {n_tables}, v tomhle střípku {len(mine)}; jazyk {args.lang}; {args.moves} tahů na program, otočení {args.state}")
+    planted_key: dict[str, tuple[int, ...]] = {}
+    if args.plant:
+        planted = sito.parse_program(args.plant)
+        lines, planted_key = planted_lines(wheel, planted, pages, lines, lang, random.Random(1011))
+        mine = [(planted, None)] + [(prog, key) for prog, key in mine if str(prog) != args.plant]
+    text = [[word_readings(w, reading) for w in words] for words in lines]
+    n_words = sum(len(row) for row in text)
+    n_glyphs = sum(len(w[0]) for row in text for w in row)
+    n_readings = sum(len(w) for row in text for w in row)
+    source = f"the language {args.lang} enciphered by {args.plant}" if args.plant else f"hand {args.hand}"
+    print(f"{source}: {len(text)} lines on {len(set(pages))} pages, {n_words} words, {n_glyphs} glyphs, {n_readings / max(1, n_words):.2f} readings per word (sh {args.sh}, bench order {args.bench_order}); tables {n_tables} in all, {len(mine)} in this shard; language {args.lang}; {args.moves} moves per program, turn per {args.state}")
     sys.stdout.flush()
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
@@ -69,7 +103,7 @@ def main() -> None:
     run_started, run_done = time.time(), 0
     for k, (prog, key) in enumerate(mine):
         if lamac.stop_requested():
-            print("   zastaveno na požádání mezi programy, checkpoint uložen", flush=True)
+            print("   stopped on request between programs, checkpoint saved", flush=True)
             sys.exit(lamac.STOPPED)
         name = str(prog)
         if name in done:
@@ -77,17 +111,17 @@ def main() -> None:
         if args.checkpoint:
             write_status(args, k, len(mine), name, run_started, run_done, records)
         run_done += 1
-        device = ProgramDevice(wheel, prog, key if key is not None else table_key(wheel, prog))
-        items = [[(li, device.cut(w)) for w in words] for li, words in enumerate(lines)]
+        device = ProgramDevice(wheel, prog, key if key is not None else table_key(wheel, prog), reading)
+        items = [[(li, device.cut(w)) for w in words] for li, words in enumerate(text)]
         n_pieces = sum(len(ps) for row in items for _, ps in row)
         covered = sum(1 for row in items for _, ps in row for p in ps if p in device.item_of)
         cover = covered / max(1, n_pieces)
-        line = {"program": name, "start": prog.start, "turn_matters": device.turn_matters, "pieces": len(device.pieces), "cover": round(cover, 3)}
+        line = {"program": name, "start": prog.start, "turn_matters": device.turn_matters, "pieces": len(device.pieces), "cover": round(cover, 3), "sh": args.sh, "bench_order": args.bench_order}
         if cover < args.min_cover:
             line["skipped"] = "málo kusů"
             record(args, records, line, started_at)
             continue
-        state_of_line = line_states(args.state, pages, len(lines), device.turn_matters)
+        state_of_line = line_states(args.state, pages, len(text), device.turn_matters)
         n_states = max(state_of_line) + 1
         items = [[(state_of_line[li], ps) for _, ps in row] for li, row in enumerate(items)]
         job_args = argparse.Namespace(**vars(args))
@@ -95,7 +129,7 @@ def main() -> None:
         job_args.status_dir = None
         job = kolo.WheelJob(job_args, lang, drop_cost, device, {s: 0 for s in range(n_states)})
         job.pages = kolo.page_groups(pages) if args.state == "pageline" and device.turn_matters else None
-        job.name = f"hruba_{args.shard}of{args.shards}_{args.lang}" + (f"_{args.tag}" if args.tag else "")
+        job.name = f"hruba_{'plant_' if args.plant else ''}{args.shard}of{args.shards}_{args.lang}" + (f"_{args.tag}" if args.tag else "")
         job.state = {"done": {}, "phase": None}
         started = time.time()
         single = [[(0, ps) for _, ps in row] for row in items]
@@ -104,14 +138,85 @@ def main() -> None:
         null = job.anneal_wheel("p:null0", items, n_states, {s: 0 for s in range(n_states)}, device.shuffled(random.Random(1000)), job.floor)[0]
         pieces, share = lang.segment(sc.stream(), min_len=5)
         line.update({"single": round(b1, 3), "program_bits": round(bw, 3), "null": round(null, 3), "gain": round(null - bw, 3), "vs_single": round(b1 - bw, 3), "lexicon": round(share, 3), "seconds": round(time.time() - started), "turns": Counter(turns).most_common(3)})
+        if name == args.plant:
+            line["letters_right"], line["letters_of"] = letters_back(device, planted_key, key_found)
         record(args, records, line, started_at)
-        print(f"   {name:<60} krytí {cover:.0%} | bez {b1:.3f} | program {bw:.3f} | nula {null:.3f} | zisk {null - bw:+.3f} | slovník {share:.2f} | {time.time() - started:.0f} s")
+        print(f"   {name:<60} cover {cover:.0%} | single {b1:.3f} | program {bw:.3f} | null {null:.3f} | gain {null - bw:+.3f} | lexicon {share:.2f} | {time.time() - started:.0f} s")
         sys.stdout.flush()
+    if args.plant:
+        print(plant_verdict(records, args.plant), flush=True)
     if args.checkpoint:
         args.checkpoint.write_text(json.dumps({"records": records, "finished": True, "done": {}}, ensure_ascii=False))
         lamac.push_checkpoint(args.checkpoint)
         write_status(args, len(mine), len(mine), "hotovo", run_started, run_done, records, final=True)
-    print("hotovo")
+    print("done")
+
+
+def reading_of(args: argparse.Namespace) -> tuple[str, str] | None:
+    """The reading of the run as (sh, bench order) for fingerprints.readings; None for the text as written (--sh glyph)."""
+    return None if args.sh == "glyph" else (args.sh, args.bench_order)
+
+
+def word_readings(written: str, reading: tuple[str, str] | None) -> tuple[tuple[str, ...], ...]:
+    """Every reading of a word or a piece of the table as written (EVA), the canonical first; as written: just its glyphs."""
+    if reading is None:
+        return (tuple(GLYPHS.findall(written)),)
+    return fp.readings(tuple(canon.GLYPHS.findall(written)), *reading)
+
+
+def planted_lines(wheel: wp.Wheel, prog: wp.Program, pages: list[str], lines: list[list[str]], lang: Language, rng: random.Random) -> tuple[list[list[str]], dict[str, tuple[int, ...]]]:
+    """
+    The control text as written (see Plant in the module): the sample's lines, as many words each, filled with
+    the language enciphered by `prog` with the sieve's key by use, the turn of a line its page's random offset
+    plus its order on the page. Letters without an item are dropped, so are words that come out empty; a line is
+    kept even then, so the order of the lines on a page stays the turn. Returns the lines and the key.
+    """
+    plain = sito.plain_words(lang, sum(len(line) for line in lines), rng)
+    key = sito.keys_for(wheel, prog, plain, 0, rng)[0]
+    offsets: dict[str, int] = {}
+    on_page: Counter[str] = Counter()
+    out, at = [], 0
+    for page, line in zip(pages, lines):
+        turn = (offsets.setdefault(page, rng.randrange(kolo.TURNS)) + on_page[page]) % kolo.TURNS
+        on_page[page] += 1
+        words = ["".join(wheel.run(prog, key[letter][0], turn) or "" for letter in word if letter in key) for word in plain[at : at + len(line)]]
+        at += len(line)
+        out.append([w for w in words if w])
+    return out, key
+
+
+def letters_back(device: ProgramDevice, key: dict[str, tuple[int, ...]], found: dict[str, str]) -> tuple[int, int]:
+    """
+    Letters of the planted key the anneal gave back: a letter's item is read as the device reads its piece (the
+    first item writing that piece at the turn, most often over the turns), right when the found key maps that
+    item's sign to the letter. Returns (right, letters that write a piece).
+    """
+    right = n = 0
+    for letter, (item, *_) in key.items():
+        seen = Counter(device.by_turn[t].get(device.label(row[item])) for t, row in enumerate(device.table) if row[item])
+        if not seen:
+            continue
+        n += 1
+        right += found.get(device.signs[seen.most_common(1)[0][0]]) == letter
+    return right, n
+
+
+def ranking_score(r: dict) -> float:
+    """The smaller of the two gains, the score lamac_hruba_rank ranks the programs by."""
+    return min(r["gain"], r["vs_single"])
+
+
+def plant_verdict(records: list[dict], plant: str) -> str:
+    """Where the planted program ended among the annealed ones, by ranking_score."""
+    mine = next((r for r in records if r["program"] == plant), None)
+    if mine is None:
+        return f"PLANT {plant}: not annealed"
+    if "skipped" in mine:
+        return f"PLANT {plant}: FAILED, skipped at cover {mine['cover']:.0%}"
+    annealed = sorted((r for r in records if "skipped" not in r), key=ranking_score, reverse=True)
+    rank = 1 + annealed.index(mine)
+    word = "FOUND" if rank == 1 else ("close" if rank <= 3 else "MISSED")
+    return f"PLANT {plant}: {word}, rank {rank} of {len(annealed)} annealed ({len(records)} programs); gain {mine['gain']:+.3f}, vs single {mine['vs_single']:+.3f}, key letters back {mine.get('letters_right')}/{mine.get('letters_of')}"
 
 
 def shard_programs(args: argparse.Namespace) -> tuple[list[tuple[wp.Program, tuple | None]], int]:
@@ -169,7 +274,14 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--draws", type=int, default=1)
     p.add_argument("--control-draws", type=int, default=1)
     p.add_argument("--part", default="rukopis")
+    p.add_argument("--sh", choices=fp.SH_READINGS, default="bench", help="bench: the canon, sh a bench with s, r or d and every reading of a word an alternative (needs a --tag naming it, shbench_open); glyph: the text as written (the runs before 20 Oct)")
+    p.add_argument("--bench-order", choices=fp.BENCH_ORDERS, default="open", help="open: Xee, eXe, eeX alternatives for every bench with a glyph in it; fixed: Xee only")
+    p.add_argument("--plant", default=None, metavar="PROGRAM", help="the control: the text is the language enciphered by this program (e.g. 'k2 below proj_below'); it must come out on top")
     args = p.parse_args()
+    if args.sh == "glyph" and args.bench_order != "open":
+        p.error("--bench-order orders the benches of the canon reading; --sh glyph reads the text as written")
+    if args.sh != "glyph" and not (args.tag and {f"sh{args.sh}", args.bench_order} <= set(args.tag.split("_"))):
+        p.error(f"--sh {args.sh} --bench-order {args.bench_order} needs a --tag with sh{args.sh} and {args.bench_order} (e.g. sh{args.sh}_{args.bench_order}), so the job and checkpoint of this reading differ from the runs with the text as written")
     args.variant, args.bench, args.restarts, args.tie_cost, args.control_deviation, args.null, args.freq_cost = "hruba", "sign", 1, 0.5, 0.4, "random", 0.0
     args.mode, args.step, args.row12, args.click = "shift", 0, "r", "row"
     return args
@@ -203,20 +315,21 @@ def line_states(state: str, pages: list[str], n_lines: int, turn_matters: bool) 
 class ProgramDevice:
     """A program's table as a device for kolo.WheelJob: piece -> start item at the turn -> symbol."""
 
-    def __init__(self, wheel: wp.Wheel, program: wp.Program, table: tuple):
-        self.wheel, self.program, self.table = wheel, program, table
+    def __init__(self, wheel: wp.Wheel, program: wp.Program, table: tuple, reading: tuple[str, str] | None = None):
+        self.wheel, self.program, self.table, self.reading = wheel, program, table, reading
         self.n_items = len(table[0])
+        self.label_of: dict[tuple[str, ...], str] = {}
         self.by_turn: list[dict[str, int]] = []
         for row in table:
             d: dict[str, int] = {}
             for i, piece in enumerate(row):
-                if piece and piece not in d:
-                    d[piece] = i
+                if piece:
+                    d.setdefault(self.label(piece), i)
             self.by_turn.append(d)
         self.turn_matters = any(self.by_turn[t] != self.by_turn[0] for t in range(1, kolo.TURNS))
         self.item_of = {p: i for d in self.by_turn for p, i in d.items()}
-        self.pieces = sorted(self.item_of, key=lambda p: -len(GLYPHS.findall(p)))
-        self.piece_glyphs = [tuple(GLYPHS.findall(p)) for p in self.pieces]
+        self.pieces = list(self.item_of)
+        self.lengths = sorted({len(r) for r in self.label_of}, reverse=True)
         self.signs = [f"i{i:02d}" for i in range(self.n_items)]
         self.cache: dict = {}
 
@@ -231,21 +344,42 @@ class ProgramDevice:
             rng.shuffle(texts)
             rings[r] = [(t, s, e) for t, (_, s, e) in zip(texts, items)]
         wheel = wp.Wheel(rings)
-        return ProgramDevice(wheel, self.program, table_key(wheel, self.program))
+        return ProgramDevice(wheel, self.program, table_key(wheel, self.program), self.reading)
 
-    def cut(self, word: str) -> list[str]:
-        glyphs = GLYPHS.findall(word)
-        out, i = [], 0
-        while i < len(glyphs):
-            for piece, pg in zip(self.pieces, self.piece_glyphs):
-                if tuple(glyphs[i:i + len(pg)]) == pg:
-                    out.append(piece)
-                    i += len(pg)
-                    break
-            else:
-                out.append(glyphs[i])
-                i += 1
-        return out
+    def label(self, piece: str) -> str:
+        """
+        A piece of the table as the device knows it: its canonical reading joined (every glyph of the alphabet is
+        one character; as written the label is the piece itself); every reading of it is registered to the label,
+        a reading two pieces share going to the first.
+        """
+        readings = word_readings(piece, self.reading)
+        label = "".join(readings[0])
+        for r in readings:
+            self.label_of.setdefault(r, label)
+        return label
+
+    def cut(self, readings: tuple[tuple[str, ...], ...]) -> list[str]:
+        """
+        A word cut into the pieces greedily, the longest piece first, a glyph no piece starts with left alone; of
+        the word's readings the one with the fewest such glyphs, then the fewest pieces, the canonical on a tie.
+        """
+        best: tuple[tuple[int, int], list[str]] | None = None
+        for glyphs in readings:
+            out, loose, i = [], 0, 0
+            while i < len(glyphs):
+                for n in self.lengths:
+                    label = self.label_of.get(glyphs[i : i + n]) if i + n <= len(glyphs) else None
+                    if label is not None:
+                        out.append(label)
+                        i += n
+                        break
+                else:
+                    out.append(glyphs[i])
+                    loose += 1
+                    i += 1
+            if best is None or (loose, len(out)) < best[0]:
+                best = ((loose, len(out)), out)
+        return best[1] if best else []
 
     def map(self, piece: str, quarter: int, turn: int, k: int = 0, step: int = 0) -> tuple[list[str], int]:
         key = (piece, turn)
