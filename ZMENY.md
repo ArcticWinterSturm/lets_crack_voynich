@@ -8,6 +8,10 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 Stav k 19. 10. 2026, 23:14. Síto je zastavené (četlo `sh` jedním čtením na knihu a slučovalo `t` s `k` a `f` s `p`); do poolu jde jen hrubá síla, která skládá slova z kroků kola v abecedě kola, čtení lavic bere po slovech a `k`/`t`, `p`/`f` drží zvlášť.
 
+## 20. 10. 2026
+
+- 00:04 · **Kostra v abecedě jednotek: kontroly tří pater prošly, řádky jdou za hrubou sílu (I139).** Čtení znaků podle kanonu, `q` se nechává, slovo otevřeného textu jako skupina navíc, patro 2 bez pokuty za nerozsekané slovo (pokrytí pod 0,5 = neměřeno). Patro 1 13 ze 13 větví, patro 2 13 ze 13 (síla 100 %), patro 3 10 ze 13 (44 až 57 % písmen zasazeného textu správně; staré čtení 7 až 8 ze 13). Patro 1 se vynechává (odřízne jen osminu špatných kroků); do fronty jde patro 2 nad všemi konfiguracemi (3 072 úloh) a za ním patro 3 (1 776). → `scripts/kostra_unwind.py`, `data/kostra_checks_units_run.txt`, FAKTA I139
+
 ## 19. 10. 2026
 
 - 23:14 · **Staženy I133 až I138 (patro 2 kostry, dopředná brána, slotový stroj, části slov z položek kola, stopa prstence 3): RemoteFox ukončil větev bran a testů tvaru.** Testy chtěly část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četly rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže jejich „ne“ je vlastnost testu, ne kola (I136 jen čtení na knihu a pevné sady). Zápisy pokusů zůstávají jako data. → `docs/FAKTA.md` N20 až N25, [rodiny](docs/rodiny/README.md)

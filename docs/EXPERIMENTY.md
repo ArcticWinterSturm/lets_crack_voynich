@@ -1450,6 +1450,16 @@ Otázka (RemoteFox 17. 10.: písař si nevymyslel víc než pár tichých písme
 
 **Soubory:** `scripts/language_model.py` (`silent`), `scripts/kostra_alphabet.py` (`--silent`, `--control-silent`), `scripts/silent_vowels_calibration.py`, `data/kostra_alphabet_silent_vowels_run.txt`, `data/kostra_alphabet_silent_none_run.txt`, `data/silent_vowels_calibration_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I132.
 
+### Kontroly pater kostry v abecedě jednotek (I139)
+
+Otázka: najdou patra kostry zasazenou šifru i po přechodu na čtení znaků podle kanonu (`sh` = `e` + `s`/`r`/`d` + `e`, znak v lavici `e` + X + `e` v otevřeném pořadí, rodina `a` jeden znak, holé `c` načatá lavice, `t`/`k` a `p`/`f` zvlášť; `q` se nechává), se slovem otevřeného textu jako skupinou navíc a s mírou patra 2 bez pokuty za nerozsekané slovo (bity jen nad rozsekanými písmeny, pokrytí pod 0,5 = neměřeno)? Kontrola = text zašifrovaný známou konfigurací, patro ho musí poznat; zařízení `k2c23copy4whole`, skupina 2 až 4, podoba B, 13 podob švu.
+
+**Výsledek: platí.** Patro 1 (otisky) prošlo ve všech 13 větvích pro otočení po slově i po písmenu (síla 11 až 12 %, stejná jako ve starém čtení). Patro 2 (rozvinutí na místa kola, míra v2 bez pokuty) prošlo ve 13 ze 13: zasazený text 3,23 až 3,93 bitu na písmeno proti nulám 4,02 až 4,54, síla 100 % (jedna větev 75 %). Patro 3 (latinka na řadě, Viterbi) prošlo v 10 ze 13: zasazený text čte 44 až 57 % písmen správně a bity leží pod všemi nulami; neprošly tři větve (7 %, 33 %, a 44 % nad jednou nulou). Ve starém čtení prošlo patro 3 v 7 až 8 ze 13 (I132). Patro 1 odřízne jen 11 až 12 % špatných kroků (to je ta síla), takže se jako síto vynechává; do fronty jdou za hrubou sílu patro 2 nad všemi konfiguracemi (`--all`, 3 072 úloh, přípona `_sb`) a za ním patro 3 (1 776 úloh, bez tří větví švu, jejichž kontrola neprošla).
+
+**Meze:** jedno zařízení v kontrole; pokrytí zasazeného textu je 1,0, o pokrytí rukopisu to neříká nic; síla patra 1 je malá jako dřív. Patro 2 jen zužuje, čte až patro 3.
+
+**Soubory:** `scripts/kostra.py`, `scripts/kostra_fingerprints.py`, `scripts/kostra_unwind.py`, `scripts/kostra_alphabet.py`, `scripts/fingerprints.py`, `tests/test_fingerprints_units.py`, `tests/test_kostra_unwind.py`, `data/kostra_checks_units_run.txt`, `data/kostra_p1_jobs.txt`, `data/kostra_p2v2_jobs.txt`, `data/kostra_p3v2_jobs.txt`, FAKTA I139.
+
 ### Patro 2 kostry, zařízení spojené z kusů (I133)
 
 **Staženo 19. 10. 2026** ([FAKTA N20](FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.

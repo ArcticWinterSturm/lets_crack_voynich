@@ -270,3 +270,10 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - FAKTA: řádky I133 až I138 z oddílu I do N (N20 až N25); EXPERIMENTY: poznámka o stažení nad každým zápisem, těla a kotvy beze změny
 - důvod: testy chtěly část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četly rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže jejich „ne“ je vlastnost testu, ne kola; I136 jen čtení na knihu a pevné sady
 - → kostra: ne zůstává jen pro slovo jako jednotku a nápis na f66r (patra 0 a 4), patra 1 až 3 bez verdiktu; slotový stroj a části slov z položek kola bez verdiktu
+
+### 20. 10. 00:04 · Kontroly pater kostry v abecedě jednotek (kostra_fingerprints, kostra_unwind, kostra_alphabet --check; Fable)
+
+- patro 1: 13 ze 13 větví × vword/char e1 passed, síla 11 až 12 %
+- patro 2 v2 bez pokuty: 13 ze 13 passed, zasazený 3,23 až 3,93 bitu, nuly 4,02 až 4,54, síla 100 % (seamrevov80 75 %)
+- patro 3: 10 ze 13 passed, písmen správně 44 až 57 %; neprošly seamfwdpr100 (7 %), seamrevov100 (33 %), seamnone (44 %, ne pod nulami)
+- → I139 platí; patro 1 se jako síto vynechává (síla 11 až 12 %), p2v2 `--all` a p3v2 s příponou `_sb` do fronty za hrubou sílu
