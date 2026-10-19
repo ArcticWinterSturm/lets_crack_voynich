@@ -78,7 +78,8 @@ Memory     every round the RSS of every running job (VmRSS of its process and it
            shards have no NofM. Every job counts in its program's key too (`voynich/mem/program/kostra_p2`, from the
            line's `<program>:`). A family is trusted after MEM_MIN_SAMPLES samples or MEM_MIN_JOBS measured jobs
            that ended well (short shards never reach the samples); one not trusted counts its program's peak when
-           that is trusted, else at least MEM_DEFAULT_MB. The room for a job is MemAvailable minus --mem-floor (the floor stays: the VPS's other
+           that is trusted, else at least MEM_DEFAULT_MB; a family with an entry in MEM_UNTRUSTED_FAMILY_MB (by
+           name prefix) counts that instead of its program's peak. The room for a job is MemAvailable minus --mem-floor (the floor stays: the VPS's other
            services take their own peaks) minus what the running jobs may still grow to their family's peak (one
            just launched has not grown yet). A job that does not fit is held to the end of the round and put back
            (no cooldown) and its topic is left alone for the round, so the next look goes to a lower topic (one heavy
@@ -193,6 +194,10 @@ TRY_KILL_AFTER = 30
 TIMED_OUT = 124
 MEM_PREFIX = "voynich/mem/"
 MEM_DEFAULT_MB = 600
+# A sieve family not yet trusted: 1.3x the sieve's peak of 19 Oct 2026 (323 MB, sito_Nof15_latin_c23_m3, 544 samples).
+# Each language x reading is its own family, so most pieces start untrusted, and program/sito holds 1026 MB of some
+# older sieve; counted for every untrusted piece, new and running, it kept about 4 GB machines at a third.
+MEM_UNTRUSTED_FAMILY_MB = {"sito_": 420}
 MEM_MIN_SAMPLES = 30
 MEM_MIN_JOBS = 3
 MEM_PROGRAM_PREFIX = "program/"
@@ -717,12 +722,16 @@ class Runner:
 
     def need_mb(self, name: str, args: list[str] = ()) -> int:
         """
-        The memory a job is expected to take at its peak: its family's once that is trusted, else its program's
-        (from the line's `<program>:`) once that is, else MEM_DEFAULT_MB at least.
+        The memory a job is expected to take at its peak: its family's once that is trusted, else its
+        MEM_UNTRUSTED_FAMILY_MB entry, else its program's (from the line's `<program>:`) once that is trusted, else
+        MEM_DEFAULT_MB; never below what the family has shown so far.
         """
         peak = self.peak(memory_family(name))
         if trusted(peak):
             return peak.peak_mb
+        expected = next((mb for prefix, mb in MEM_UNTRUSTED_FAMILY_MB.items() if name.startswith(prefix)), None)
+        if expected is not None:
+            return max(peak.peak_mb, expected)
         program = program_family(args)
         if program and trusted(self.peak(program)):
             return max(peak.peak_mb, self.peak(program).peak_mb)

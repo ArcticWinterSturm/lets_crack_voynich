@@ -892,6 +892,25 @@ def test_a_running_job_still_growing_holds_its_room(data_dir):
     assert len(api.visible) == 1
 
 
+def test_unseen_sieve_families_count_the_sieve_estimate_not_the_programs_peak(data_dir, monkeypatch):
+    """
+    Every language x reading is its own sieve family, so a new piece is untrusted; program/sito holds 1026 MB of an
+    older sieve. 3200 free less the 1200 floor takes four pieces at 420 MB each (it took one at 1026 MB), and a
+    trusted family still counts its own peak.
+    """
+    monkeypatch.setattr(queue, "LAUNCH_SETTLE_SECONDS", 0)
+    api = FakeApi()
+    api.kv["voynich/mem/program/sito"] = {"peak_mb": 1026, "samples": 811, "jobs": 20}
+    api.kv["voynich/mem/sito_Nof15_ofr_c23_m3"] = {"peak_mb": 900, "samples": 100}
+    for lang in ("latin", "mhg", "frm", "me", "occitan"):
+        api.add(f"sito: --shard 1 --shards 15 --lang {lang} --cuts 23 --sh s --bench tee --tag shs_tee")
+    r, procs = runner(api, slots=8, tables=["sito"], free_mb=lambda: 3200)
+    assert r.need_mb("sito_1of15_latin_c23_shs_tee_m3", ["sito:"]) == queue.MEM_UNTRUSTED_FAMILY_MB["sito_"]
+    assert r.need_mb("sito_1of15_ofr_c23_m3", ["sito:"]) == 900
+    r.round()
+    assert len(procs) == 4 and len(api.visible) == 1
+
+
 def test_parked_messages_are_never_taken_for_memory(data_dir):
     api = FakeApi()
     api.kv["voynich/mem/jadro_letter_ofr"] = {"peak_mb": 5000, "samples": 100}
