@@ -6,7 +6,7 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 19. 10. 2026, 15:18. Kostra kola se stavem je uzavřená (I135), slotový stroj s obsahem dopředu nedosáhl tvaru rukopisu (I136); běží jen patro 4 kostry (nápis na f66r se substituční tabulkou). Další směr se rozhoduje: co musí mít stroj, aby měl naráz strmou hlavu slovníku se shluky a žádné pořadí slov.
+Stav k 19. 10. 2026, 19:10. Kostra kola se stavem je uzavřená (I135), slotový stroj s obsahem dopředu nedosáhl tvaru rukopisu (I136); patro 4 kostry (nápis na f66r se substituční tabulkou) dojíždí. Běží dvě doplnění slotového stroje: týž stroj s otevřeným textem v dalších 9 jazycích (`wheel_assembly.py --language`, 8 seedů na jazyk; mez „jeden jazyk“ z I136) a stroj s chůzí po tabulce jader, kde otevřený text jen volí mezi 1 až 4 dalšími jádry (`steer=walk`, obsah 0 až 2 bity na slovo; 24 + 16 seedů, 8 kontrol, 8 nul). Otázka: kolik bitů na slovo text unese, aniž ztratí tvar.
 
 ## 19. 10. 2026
 
