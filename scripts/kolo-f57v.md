@@ -1,6 +1,6 @@
 # Scripty: Kolo f57v
 
-65 scriptů (čtení kola, prstence, značky, natočení); 38× měření, 26× obrázek, 1× knihovna. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+68 scriptů (čtení kola, prstence, značky, natočení); 41× měření, 26× obrázek, 1× knihovna. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
 | script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
@@ -69,5 +69,6 @@
 | `scripts/wheel_text_on_pages_figure.py` | obrázek | Kde text prstenců 1 a 3 kola stojí znovu na stránkách knihy: pás prstence 3 s řádkem f66r.50 a šev kola s řádky na f86v6. | sken f57v, data/line_boxes, f57v_prstence.tsv | images/teorie/f66r_radek50_po_prstenci3.jpg, images/teorie/sev_kola_na_f86v6.jpg | - |  |
 | `scripts/wheel_two_rings_hooks.py` | měření | Zúžený test dvou prstenců (wheel_two_rings.py) znovu se třemi háčky prstence 4 čtenými r místo s; nic jiného se nemění. | wheel_two_rings, f57v_prstence.tsv | data/wheel_two_rings_hooks_run.txt | I80 |  |
 | `scripts/wheel_two_rings.py` | měření | Je šev dvojice prstenců kola otočených proti sobě? Poslední glyf předchozího slova se hledá na jednom prstenci, první glyf slova stojí na druhém po otočení o phi. | f57v_prstence.tsv, přepis | data/wheel_two_rings_run.txt | I80 | 1 |
-| `scripts/wheel_part_gate.py` | měření | Brána jednotky část slova ↔ položka kola: podíl typů a tokenů začátků, jader a koncovek rukopisu (A, B) rovných textu položky (přesně, po kanonu, dvě sousední položky) po prstencích, pokrytí slov proti nule (glyfy prstence zamíchané se zachováním délek) a zasazenému stroji. | word_parts, corpus, canon_alphabet, lamac_kolo | data/wheel_part_gate_run.txt | I137 |  |
+| `scripts/wheel_part_gate.py` | měření | Brána jednotky část slova ↔ položka kola: podíl typů a tokenů začátků, jader a koncovek rukopisu (A, B) rovných textu položky (přesně, po kanonu, dvě sousední položky) po prstencích, pokrytí slov proti nule (glyfy prstence zamíchané se zachováním délek) a zasazenému stroji; čtení lavic `--sh bench|ch|glyph`, `--bench-order open|fixed` (výchozí kanon). | word_parts, corpus, canon_alphabet, lamac_kolo | data/wheel_part_gate_run.txt | I137 |  |
+| `scripts/kostra_canon_sh.py` | měření | Kostra čtená podle kanonu (`sh` = `e`+`s`/`r`/`d`+`e`, lavice v otevřeném pořadí) proti starému čtení: pokrytí deseti nejlepších zařízení patra 2 na pravém a zamíchaném kole, rozpad po délce slova, slova se `sh`, vzorek 20 běhů dopředné brány. | kostra, kostra_gate | data/kostra_canon_sh_run.txt | I133, I135 |  |
 | `scripts/wheel_ring3_parts.py` | měření | Co nese stopa prstence 3 v bráně částí slov: příspěvek každé části a vyřazení každé položky, dvě nuly (zamíchané glyfy, položky ostatních prstenců stejné délky), pět podob × půlky stránek, kontrola zasazením, podíl informace švu. | wheel_part_gate, word_parts, corpus | data/wheel_ring3_parts_run.txt | I138 |  |

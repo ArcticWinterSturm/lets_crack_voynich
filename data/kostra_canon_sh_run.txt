@@ -1,0 +1,66 @@
+kostra read as the canon: old = sh glyph, order fixed; new = sh bench (s, r, d), order open; turn vword step 1, seam none, e0, q strip, no folds; nulls 5
+
+== 1. coverage of the manuscript, real wheel against the shuffled wheel (null: mean, min..max of the seeds)
+   device                                    old             null old    new             null new  new - null
+   k4c23copy4wholernearest_g2-4_A          0.468 0.468 (0.468..0.468)  0.501 0.501 (0.501..0.501)  +0.000
+   k2c23copy4wholernearest_g2-4_A          0.468 0.468 (0.468..0.468)  0.501 0.501 (0.501..0.501)  +0.000
+   k2c34copy4wholernearest_g2-4_A          0.468 0.468 (0.468..0.468)  0.501 0.501 (0.501..0.501)  +0.000
+   k2c34copy3first1rnearest_g2-4_A         0.387 0.387 (0.387..0.387)  0.396 0.396 (0.396..0.396)  +0.000
+   k4c23copy3first1rnearest_g2-4_A         0.387 0.315 (0.225..0.387)  0.396 0.331 (0.231..0.396)  +0.065
+   k4c23copy4wholernearest_g2-4_B          0.380 0.380 (0.380..0.380)  0.393 0.393 (0.393..0.393)  +0.000
+   k4c34copy4wholernearest_g2-4_B          0.380 0.380 (0.380..0.380)  0.393 0.393 (0.393..0.393)  +0.000
+   k2c23signs2signrnearest_g2-4_A          0.331 0.331 (0.331..0.331)  0.362 0.362 (0.362..0.362)  +0.000
+   k2c34signs2signrnearest_g2-4_A          0.331 0.331 (0.331..0.331)  0.362 0.362 (0.362..0.362)  +0.000
+   k4c23copy4signrnearest_g2-4_A           0.343 0.343 (0.343..0.343)  0.374 0.374 (0.374..0.374)  +0.000
+
+== 2. k2c34copy4wholernearest_g2-4_A: coverage by word length (glyphs in the old reading; 7 = 7 and more), real and null mean
+   length  words    old  null old    new  null new
+        1    808  0.000     0.000  0.012     0.012
+        2   1593  0.651     0.651  0.868     0.868
+        3   2161  0.545     0.545  0.549     0.549
+        4   3463  0.825     0.825  0.831     0.831
+        5   2096  0.146     0.146  0.148     0.148
+        6    974  0.064     0.064  0.065     0.065
+        7    535  0.004     0.004  0.006     0.006
+
+== 3. k2c34copy4wholernearest_g2-4_A: the 1252 words with sh (0.108 of the words)
+   parsed: old 0 (0.000; null 0.000), new 389 (0.311; null 0.311)
+   words without sh: old 0.524, new 0.524
+   commonest sh words (old reading spelled): tokens, parsed old -> new
+     sho          230      0 ->   230
+     shol         141      0 ->     0
+     shy           94      0 ->    94
+     shor          86      0 ->     0
+     shey          69      0 ->     0
+     sheey         42      0 ->     0
+     sheol         40      0 ->     0
+     sheo          31      0 ->     0
+     shody         30      0 ->     0
+     sheor         26      0 ->     0
+     shain         19      0 ->    19
+     sheody        17      0 ->     0
+
+== 4. the forward gate (kostra_gate.judge) on 20 device runs, group 2-4, old -> new reading
+   device run                               one old one new thr old thr new shape old shape new  verdict old -> new
+   k4c34copy3last2 B asis                     0.134   0.136   0.751   0.751 16/36 n10 17/36 n11  OUT (cannot write 86.6 % of the words) -> OUT (cannot write 86.4 % of the words)
+   k4c34copy3last2 A asis                     0.068   0.076   0.750   0.750 18/36 n13 17/36 n13  OUT (cannot write 93.2 % of the words) -> OUT (cannot write 92.4 % of the words)
+   k4c34copy3last2 B merge                    0.135   0.137   0.753   0.753 20/36 n12 22/36 n11  OUT (cannot write 86.5 % of the words) -> OUT (cannot write 86.3 % of the words)
+   k2c34copy4proj_above B asis                0.938   0.942   0.739   0.733   5/36 n7   6/36 n7  OUT (shape 5/36 under half the measures) -> OUT (shape 6/36 under half the measures)
+   k2c34copy4proj_above A asis                0.935   0.937   0.750   0.749   7/36 n5   7/36 n7  OUT (shape 7/36 under half the measures) -> OUT (shape 7/36 under half the measures)
+   k2c34copy4proj_below B asis                0.000   0.000       -       -         -         -  OUT (cannot hold the alphabet) -> OUT (cannot hold the alphabet)
+   k2c34copy4proj_below A asis                0.000   0.000       -       -         -         -  OUT (cannot hold the alphabet) -> OUT (cannot hold the alphabet)
+   k4c34copy4proj_above B asis                0.942   0.944   0.833   0.827   5/36 n6   8/36 n7  OUT (shape 5/36 under half the measures) -> OUT (shape 8/36 under half the measures)
+   k4c34copy4proj_below B asis                0.000   0.000       -       -         -         -  OUT (cannot hold the alphabet) -> OUT (cannot hold the alphabet)
+   k2c34copy3proj_below B asis                0.821   0.831   0.716   0.712   6/36 n6   6/36 n5  OUT (shape 6/36 under half the measures) -> OUT (shape 6/36 under half the measures)
+   k4c34copy3proj_above B asis                0.106   0.111   0.750   0.750   7/36 n6   7/36 n6  OUT (cannot write 89.4 % of the words) -> OUT (cannot write 88.9 % of the words)
+   k2c34copy4wholernearest A asis             0.468   0.501   0.686   0.675   8/36 n6   6/36 n6  OUT (cannot write 53.2 % of the words) -> OUT (cannot write 49.9 % of the words)
+   k2c34copy4wholernearest B asis             0.380   0.393   0.679   0.677   7/36 n6   6/36 n7  OUT (cannot write 62.0 % of the words) -> OUT (cannot write 60.7 % of the words)
+   k4c23copy4wholernearest A asis             0.468   0.501   0.722   0.722   9/36 n7   9/36 n8  OUT (cannot write 53.2 % of the words) -> OUT (cannot write 49.9 % of the words)
+   k4c23copy4wholernearest B asis             0.380   0.393   0.777   0.777  7/36 n10   7/36 n7  OUT (cannot write 62.0 % of the words) -> OUT (cannot write 60.7 % of the words)
+   k2c23copy4wholernearest A asis             0.468   0.501   0.687   0.675   9/36 n7   7/36 n6  OUT (cannot write 53.2 % of the words) -> OUT (cannot write 49.9 % of the words)
+   k2c34copy3first1rnearest A asis            0.387   0.396   0.874   0.874  11/36 n9 10/36 n12  OUT (cannot write 61.3 % of the words) -> OUT (cannot write 60.4 % of the words)
+   k2c23signs2signrnearest A asis             0.331   0.362   0.867   0.867   6/36 n7   5/36 n7  OUT (cannot write 66.9 % of the words) -> OUT (cannot write 63.8 % of the words)
+   k4c34copy3wholernearest A asis             0.245   0.255   0.523   0.519   6/36 n9   7/36 n8  OUT (cannot write 75.5 % of the words) -> OUT (cannot write 74.5 % of the words)
+   k4c23copy3proj_abovernearest B asis        0.239   0.249   0.723   0.723   5/36 n5   5/36 n4  OUT (cannot write 76.1 % of the words) -> OUT (cannot write 75.1 % of the words)
+
+(run in stages from the cache of every finished task, 19 Oct 2026, Pi with 3 processes: coverage 784 s, gate 466 s)

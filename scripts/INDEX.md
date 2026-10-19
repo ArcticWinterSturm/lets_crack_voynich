@@ -8,7 +8,7 @@ Scripty se pouští z `data/`: `cd data && PYTHONPATH=../scripts uv run --projec
 
 | téma | scriptů | co tam je |
 |---|---|---|
-| [Kolo f57v](scripts/kolo-f57v.md) | 65 | čtení kola, prstence, značky, natočení |
+| [Kolo f57v](scripts/kolo-f57v.md) | 68 | čtení kola, prstence, značky, natočení |
 | [List f66r a sloupce značek](scripts/list-f66r.md) | 46 | f66r, f49v, f76r a spojení s kolem |
 | [Šev a stav](scripts/sev-a-stav.md) | 42 | šev mezi slovy, stav, klíč po slovech |
 | [Řádek a stránka](scripts/radek-a-stranka.md) | 39 | řádek, odstavec, stránka, arch, písaři |

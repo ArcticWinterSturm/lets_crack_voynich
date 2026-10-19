@@ -256,3 +256,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - šev: A 0,263 informace při 0,477 dvojic, z −1,3; B 0,549 při 0,411, z 0,6; `edy`/`eedy`/`ey` → `qo` nepokryté
 - předpověď: položky a půlky sedí, „padne pod nulou 2“ ne
 - → I138 ⚠ zčásti; skutečné, ale jen nejčastější krátké části, se švem ne
+
+### 19. 10. 22:58 · Přepočet I133, I135, I137, I138 ve čtení lavic (kostra_canon_sh, wheel_part_gate, wheel_ring3_parts)
+- čtení: staré `sh` jako glyf (kostra) nebo sloučené do `ch` (části slov), lavice jedním pořadím; nové `sh` = `e` + `s`/`r`/`d` + `e`, pořadí lavice otevřené (`--sh bench --bench-order open`, kód 7ca300ab)
+- I133, 10 nejlepších zařízení: 0,331 až 0,468 → 0,362 až 0,501; zamíchané kolo (5 nul) u 9 z 10 přesně totéž, výjimka `k4c23copy3first1rnearest` A +0,065
+- I133, `k2c34copy4wholernearest` A: slova se `sh` (1 252, 0,108 slov) rozsekaná 0 → 389 (0,311; nula 0,311); slova délky 2 0,651 → 0,868, na nule totéž
+- I135, vzorek 20 běhů (skupina 2 až 4): IN 0 z 20 ve starém i novém čtení, pokrytí +0 až +0,033 (nejvýš 0,501 při prahu 0,675)
+- I137 kanon: A 0,303 / 0,305 / 0,387, nula 0,345 / 0,355 / 0,490; B 0,353 / 0,358 / 0,399, nula 0,396 / 0,405 / 0,468; holé `ch` kolo nekryje; kontrola 1,000, s 5 % šumu 0,828 až 0,902 (staré čtení 0,857 až 0,910)
+- I138 kanon: `sh` 22 dává `see` +0,009 / +0,002 a `eed` +0,000 / +0,003 místo `ch`; nula 1 A z 1,4 až 2,0, B 1,2 až 1,4; nula 2 A 3,9 až 5,8, B 2,4 až 3,9; kontrola A z 2,2 až 3,0, B 4,5 až 6,0; šev beze změny
+- → verdikty drží: pokrytí kostry dělá tvar kostry, ne kolo (I133 ⚠, I135 ⚠ pro tyto tvary), části slov z položek ne nad nulou (I137 ✔), stopa prstence 3 zčásti a o něco slabší (I138 ⚠)
