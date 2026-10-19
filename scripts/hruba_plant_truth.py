@@ -54,7 +54,7 @@ def main() -> None:
     reading = hruba.Reading("open", False)
 
     written, true_pieces, plain_lines, turns, key = planted(wheel, prog, pages, lines, lang, random.Random(1011))
-    device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), reading, "keep")
+    device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), reading, "keep", "item")
     text = [[hruba.word_readings(w, reading) for w in words] for words in written]
     cut = [[device.cut(w) for w in words] for words in text]
     report_cut(device, cut, true_pieces)
@@ -62,7 +62,7 @@ def main() -> None:
     items = [[(li, ps) for ps in row] for li, row in enumerate(cut)]
     sc = kolo.WheelScorer(items, lang, drop_cost, device, {s: 0 for s in range(len(items))})
     sc.set_turns(turns, 0)
-    true_key = {device.signs[item]: letter for letter, (item, *_) in key.items()}
+    true_key = {device.sign_of[item]: letter for letter, (item, *_) in key.items()}
     occurring = lamac.occurring(sc.by_out)
     full_key = {z: true_key.get(z, "" if z in occurring else "e") for z in sorted(set(device.signs) | set(sc.signs))}
     sc.set_key(full_key)

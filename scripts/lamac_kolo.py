@@ -60,6 +60,7 @@ QUARTER_OF_CLASS = {"E": 0, "EA": 1, "A": 2, "N": 3}
 ROW_PLACES = 17
 SWAP_SHARE = 1 / 3
 LINE_STEPS: list[int] | None = None
+ROW_SAME_PLACE = {"p": "f"}
 NATIVE_CHUNK = 2000
 
 
@@ -245,7 +246,7 @@ class Wheel:
         if self.mode == "facing":
             p = ROW_PLACES - 1 - p
         out = self.quarters[quarter][(p + turn + k * step) % ROW_PLACES]
-        self.cache[key] = ([out], 2)
+        self.cache[key] = ([ROW_SAME_PLACE.get(out, out)], 2)
         return self.cache[key]
 
     def inverse(self, out: str, quarter: int, turn: int, k: int, step: int) -> str | None:

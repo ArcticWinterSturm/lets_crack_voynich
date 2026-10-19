@@ -40,6 +40,10 @@ Plant        `--plant "k3 prev whole + next next proj_above"`: the control. The 
 Turns        (s2) not annealed: per page the offset under which the program writes most of the page's pieces,
              a line's turn the offset plus its order on the page (coverage_turns; the null finds its own). The key
              alone is annealed on the pieces read as item signs (anneal_at_coverage_turns).
+Cells        (s2) a letter is a sign, not an item (lamac_hruba.item_cells): on ring 2 the four copies of a row place
+             are one cell (f and p of place 9 one place), on rings 1, 3 and 4 the one-sign items of a sign one cell,
+             a word item its own; --cells item keeps a cell per item (tag segment cellitem). The plant enciphers so:
+             a letter is a cell, an occurrence starts from one of its items writing at the turn.
 Score        (s2, 20 Oct 2026) a piece no item writes at the line's turn writes nothing: no cell of the key, the
              price of a drop (--foreign keep gives it a cell of its own as before, for reproduction; with it the
              anneal ran the plant to wrong turns where 324 such pieces were a free substitution); the cap of a
@@ -83,10 +87,12 @@ import fingerprints as fp  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import lamac_sito as sito  # noqa: E402
 import wheel_programs as wp  # noqa: E402
+import canon_alphabet as canon  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
 
-OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign"}
+OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem"}
+ROW_SAME_PLACE = {"p": "f"}
 
 
 def main() -> None:
@@ -103,7 +109,7 @@ def main() -> None:
     planted_key: dict[str, tuple[int, ...]] = {}
     if args.plant:
         planted = sito.parse_program(args.plant)
-        lines, planted_key = planted_lines(wheel, planted, pages, lines, lang, random.Random(1011))
+        lines, planted_key = planted_lines(wheel, planted, pages, lines, lang, random.Random(1011), args.cells)
         mine = [(planted, None)] + [(prog, key) for prog, key in mine if str(prog) != args.plant]
     text = [[word_readings(w, reading) for w in words] for words in lines]
     n_words = sum(len(row) for row in text)
@@ -131,12 +137,12 @@ def main() -> None:
         if args.checkpoint:
             write_status(args, k, len(mine), name, run_started, run_done, records)
         run_done += 1
-        device = ProgramDevice(wheel, prog, key if key is not None else table_key(wheel, prog), reading, args.foreign)
+        device = ProgramDevice(wheel, prog, key if key is not None else table_key(wheel, prog), reading, args.foreign, args.cells)
         items = [[(li, device.cut(w)) for w in words] for li, words in enumerate(text)]
         n_pieces = sum(len(ps) for row in items for _, ps in row)
         covered = sum(1 for row in items for _, ps in row for p in ps if p in device.item_of)
         cover = covered / max(1, n_pieces)
-        line = {"program": name, "start": prog.start, "turn_matters": device.turn_matters, "pieces": len(device.pieces), "cover": round(cover, 3), "sh": args.sh, "bench_order": args.bench_order, "merge_pf": args.merge_pf, "foreign": args.foreign}
+        line = {"program": name, "start": prog.start, "turn_matters": device.turn_matters, "pieces": len(device.pieces), "cover": round(cover, 3), "sh": args.sh, "bench_order": args.bench_order, "merge_pf": args.merge_pf, "foreign": args.foreign, "cells": args.cells}
         if cover < args.min_cover:
             line["skipped"] = "málo kusů"
             record(args, records, line, started_at)
@@ -223,40 +229,92 @@ def word_readings(written: str, reading: Reading | None) -> tuple[tuple[str, ...
     return fp.piece_readings(written, "bench", reading.order, "units", reading.merge_pf)
 
 
-def planted_lines(wheel: wp.Wheel, prog: wp.Program, pages: list[str], lines: list[list[str]], lang: Language, rng: random.Random) -> tuple[list[list[str]], dict[str, tuple[int, ...]]]:
+def planted_lines(wheel: wp.Wheel, prog: wp.Program, pages: list[str], lines: list[list[str]], lang: Language, rng: random.Random, cells: str = "sign") -> tuple[list[list[str]], dict[str, tuple[int, ...]]]:
     """
     The control text as written (see Plant in the module): the sample's lines, as many words each, filled with
-    the language enciphered by `prog` with the sieve's key by use, the turn of a line its page's random offset
-    plus its order on the page. Letters without an item are dropped, so are words that come out empty; a line is
-    kept even then, so the order of the lines on a page stays the turn. Returns the lines and the key.
+    the language enciphered by `prog`, the turn of a line its page's random offset plus its order on the page.
+    The key by use (cell_key): a letter is a cell of the start ring, a sign (cells sign) or an item (cells item,
+    the sieve's key); every occurrence of the letter starts from one of the cell's items that writes at the turn,
+    drawn when there are several. Letters without a cell are dropped, so are words that come out empty; a line is
+    kept even then, so the order of the lines on a page stays the turn. Returns the lines and the key (letter ->
+    the items of its cell).
     """
     plain = sito.plain_words(lang, sum(len(line) for line in lines), rng)
-    key = sito.keys_for(wheel, prog, plain, 0, rng)[0]
+    key = sito.keys_for(wheel, prog, plain, 0, rng)[0] if cells == "item" else cell_key(wheel, prog, plain)
     offsets: dict[str, int] = {}
     on_page: Counter[str] = Counter()
     out, at = [], 0
     for page, line in zip(pages, lines):
         turn = (offsets.setdefault(page, rng.randrange(kolo.TURNS)) + on_page[page]) % kolo.TURNS
         on_page[page] += 1
-        words = ["".join(wheel.run(prog, key[letter][0], turn) or "" for letter in word if letter in key) for word in plain[at : at + len(line)]]
+        words = ["".join(enciphered(wheel, prog, key[letter], turn, rng) for letter in word if letter in key) for word in plain[at : at + len(line)]]
         at += len(line)
         out.append([w for w in words if w])
     return out, key
 
 
+def cell_key(wheel: wp.Wheel, prog: wp.Program, plain: list[str]) -> dict[str, tuple[int, ...]]:
+    """
+    The plant's key by use with a cell per sign: the commonest letters of the text on the cells whose items write
+    most often over the turns (ties by the first item); a letter gets all the items of its cell that ever write.
+    """
+    cells = item_cells(wheel, prog, "sign")
+    items_of: dict[str, list[int]] = {}
+    use: Counter[str] = Counter()
+    for i, cell in enumerate(cells):
+        writes = sum(1 for t in range(kolo.TURNS) if wheel.run(prog, i, t))
+        if writes:
+            items_of.setdefault(cell, []).append(i)
+            use[cell] += writes
+    ranked = sorted(items_of, key=lambda c: (-use[c], items_of[c][0]))
+    letters = [c for c, _ in Counter(c for w in plain for c in w).most_common()]
+    return {letter: tuple(items_of[cell]) for letter, cell in zip(letters, ranked)}
+
+
+def enciphered(wheel: wp.Wheel, prog: wp.Program, items: tuple[int, ...], turn: int, rng: random.Random) -> str:
+    """The piece of one letter: from its only item, or from one of its cell's items that write at the turn, drawn."""
+    if len(items) == 1:
+        return wheel.run(prog, items[0], turn) or ""
+    writing = [i for i in items if wheel.run(prog, i, turn)]
+    return wheel.run(prog, rng.choice(writing), turn) if writing else ""
+
+
+def item_cells(wheel: wp.Wheel | None, prog: wp.Program | None, cells: str) -> list[str]:
+    """
+    The key cell of every item of the program's start ring. cells item: every item its own (iNN, before 20 Oct).
+    cells sign (RemoteFox, 20 Oct 2026: "jedno písmeno má 4 položky na kruhu 2"; a sign stands on the wheel five
+    times and more): on ring 2 the row's place, its four copies one cell, f and p of place 9 one place, so the
+    sign r of places 4 and 12 one cell too (z:<sign>); on rings 1, 3 and 4 an item that is one sign of the units
+    alphabet is the cell of that sign (z:o for both o of ring 3), an item that is a word its own cell (iNN).
+    """
+    if cells == "item" or wheel is None:
+        n = len(wheel.rings[prog.start]) if wheel is not None else 0
+        return [f"i{i:02d}" for i in range(n)]
+
+    out = []
+    for i, (text, _, _) in enumerate(wheel.rings[prog.start]):
+        if prog.start == 2:
+            out.append("z:" + ROW_SAME_PLACE.get(text, text))
+        elif len(canon.UNIT.findall(text)) == 1:
+            out.append("z:" + text)
+        else:
+            out.append(f"i{i:02d}")
+    return out
+
+
 def letters_back(device: ProgramDevice, key: dict[str, tuple[int, ...]], found: dict[str, str]) -> tuple[int, int]:
     """
-    Letters of the planted key the anneal gave back: a letter's item is read as the device reads its piece (the
-    first item writing that piece at the turn, most often over the turns), right when the found key maps that
-    item's sign to the letter. Returns (right, letters that write a piece).
+    Letters of the planted key the anneal gave back: a letter's items are read as the device reads their pieces
+    (the first item writing that piece at the turn, most often over the turns), right when the found key maps
+    that item's cell to the letter. Returns (right, letters that write a piece).
     """
     right = n = 0
-    for letter, (item, *_) in key.items():
-        seen = Counter(device.by_turn[t].get(device.label(row[item])) for t, row in enumerate(device.table) if row[item])
+    for letter, items in key.items():
+        seen = Counter(device.by_turn[t].get(device.label(row[i])) for i in items for t, row in enumerate(device.table) if row[i])
         if not seen:
             continue
         n += 1
-        right += found.get(device.signs[seen.most_common(1)[0][0]]) == letter
+        right += found.get(device.sign_of[seen.most_common(1)[0][0]]) == letter
     return right, n
 
 
@@ -337,6 +395,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--bench-order", choices=("open", "fixed"), default="open", help="open: Xee, eXe, eeX alternatives for every bench with a glyph in it; fixed: Xee only")
     p.add_argument("--merge-pf", action="store_true", help="read f as p (RemoteFox: disputable, ring 2 alternates them); k and t are never merged")
     p.add_argument("--foreign", choices=("drop", "keep"), default="drop", help="a piece no item writes at the line's turn: drop (no cell, the price of a drop; score s2) or keep (a cell of its own, the free substitution before 20 Oct; tag segment keepforeign)")
+    p.add_argument("--cells", choices=("sign", "item"), default="sign", help="the key cell of a start item: its sign (the four copies of a row place one cell, one-sign items of a ring by their sign, a word item its own; score s2) or the item itself (before 20 Oct; tag segment cellitem)")
     p.add_argument("--plant", default=None, metavar="PROGRAM", help="the control: the text is the language enciphered by this program (e.g. 'k2 below proj_below'); it must come out on top")
     args = p.parse_args()
     if args.sh == "glyph" and (args.bench_order != "open" or args.merge_pf):
@@ -351,9 +410,9 @@ def parse_args() -> argparse.Namespace:
 
 
 def required_tag_parts(args: argparse.Namespace) -> set[str]:
-    """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score s2, mergepf and keepforeign when asked."""
+    """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score s2, mergepf, keepforeign and cellitem when asked."""
     parts = {f"sh{args.sh}", "s2"} | (set() if args.sh == "glyph" else {args.bench_order})
-    return parts | ({"mergepf"} if args.merge_pf else set()) | ({"keepforeign"} if args.foreign == "keep" else set())
+    return parts | ({"mergepf"} if args.merge_pf else set()) | ({"keepforeign"} if args.foreign == "keep" else set()) | ({"cellitem"} if args.cells == "item" else set())
 
 
 def record(args: argparse.Namespace, records: list[dict], line: dict, started_at: str) -> None:
@@ -373,10 +432,10 @@ def record(args: argparse.Namespace, records: list[dict], line: dict, started_at
 
 
 class ProgramDevice:
-    """A program's table as a device for kolo.WheelJob: piece -> start item at the turn -> symbol."""
+    """A program's table as a device for kolo.WheelJob: piece -> start item at the turn -> its key cell (item_cells)."""
 
-    def __init__(self, wheel: wp.Wheel, program: wp.Program, table: tuple, reading: Reading | None = None, foreign: str = "drop"):
-        self.wheel, self.program, self.table, self.reading, self.foreign = wheel, program, table, reading, foreign
+    def __init__(self, wheel: wp.Wheel, program: wp.Program, table: tuple, reading: Reading | None = None, foreign: str = "drop", cells: str = "sign"):
+        self.wheel, self.program, self.table, self.reading, self.foreign, self.cells = wheel, program, table, reading, foreign, cells
         self.n_items = len(table[0])
         self.label_of: dict[tuple[str, ...], str] = {}
         self.by_turn: list[dict[str, int]] = []
@@ -390,7 +449,8 @@ class ProgramDevice:
         self.item_of = {p: i for d in self.by_turn for p, i in d.items()}
         self.pieces = list(self.item_of)
         self.lengths = sorted({len(r) for r in self.label_of}, reverse=True)
-        self.signs = [f"i{i:02d}" for i in range(self.n_items)]
+        self.sign_of = item_cells(wheel, program, cells) if wheel is not None else [f"i{i:02d}" for i in range(self.n_items)]
+        self.signs = sorted(set(self.sign_of))
         self.cache: dict = {}
 
     def shuffled(self, rng: random.Random) -> ProgramDevice:
@@ -404,7 +464,7 @@ class ProgramDevice:
             rng.shuffle(texts)
             rings[r] = [(t, s, e) for t, (_, s, e) in zip(texts, items)]
         wheel = wp.Wheel(rings)
-        return ProgramDevice(wheel, self.program, table_key(wheel, self.program), self.reading, self.foreign)
+        return ProgramDevice(wheel, self.program, table_key(wheel, self.program), self.reading, self.foreign, self.cells)
 
     def label(self, piece: str) -> str:
         """
@@ -444,7 +504,7 @@ class ProgramDevice:
     def written(self, piece: str, turn: int) -> str:
         """The item sign writing the piece at the turn, or the piece itself when no item writes it then."""
         i = self.by_turn[turn % kolo.TURNS].get(piece)
-        return piece if i is None else self.signs[i]
+        return piece if i is None else self.sign_of[i]
 
     def map(self, piece: str, quarter: int, turn: int, k: int = 0, step: int = 0) -> tuple[list[str], int]:
         """The item sign writing the piece at the turn; for a piece no item writes then nothing (a drop), or the piece itself with foreign keep."""
@@ -453,7 +513,7 @@ class ProgramDevice:
             return self.cache[key]
         i = self.by_turn[turn % kolo.TURNS].get(piece)
         if i is not None:
-            self.cache[key] = ([self.signs[i]], 3)
+            self.cache[key] = ([self.sign_of[i]], 3)
         else:
             self.cache[key] = ([piece] if self.foreign == "keep" else [], 0)
         return self.cache[key]

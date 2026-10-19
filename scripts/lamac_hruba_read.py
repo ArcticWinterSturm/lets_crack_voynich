@@ -11,6 +11,8 @@ Reading    as lamac_hruba (the canon, alphabet of units; fingerprints.piece_read
            the program's pieces compose.
 Turns      as lamac_hruba s2: per page the offset under which the program writes most of the page's pieces, a
            line's turn the offset plus its order on the page; the key alone is annealed (the null finds its own).
+Cells      as lamac_hruba s2: a letter is a sign (the four copies of a row place one cell, one-sign items of a
+           ring by their sign, a word item its own); --cells item for a cell per item.
 Score      kolo.WheelJob as lamac_hruba with the score s2: a piece no item writes at the line's turn writes nothing
            (the price of a drop; --foreign keep for the old free cell), the cap of a letter held over every cell of
            the key, swaps of two letters, the quarter of drops over the occurring signs. --moves annealing moves,
@@ -63,16 +65,16 @@ def main() -> None:
     planted_key: dict[str, tuple[int, ...]] = {}
     plain_lines: list[list[str]] = []
     if args.plant:
-        written, planted_key = hruba.planted_lines(wheel, sito.parse_program(args.plant), pages, written, lang, random.Random(1011))
+        written, planted_key = hruba.planted_lines(wheel, sito.parse_program(args.plant), pages, written, lang, random.Random(1011), args.cells)
         plain_lines = planted_plain(lang, tagged, planted_key)
-    device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), reading, args.foreign)
+    device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), reading, args.foreign, args.cells)
     text = [[hruba.word_readings(w, reading) for w in words] for words in written]
     cut = [[device.cut(w) for w in words] for words in text]
     n_pieces = sum(len(ps) for row in cut for ps in row)
     covered = sum(1 for row in cut for ps in row for p in ps if p in device.item_of)
     source = f"the language {args.lang} enciphered by {args.plant}" if args.plant else f"hand {args.hand}"
     print(f"{source}: {len(written)} lines on {len(set(pages))} pages, {sum(len(r) for r in written)} words, {n_pieces} pieces, {covered / max(1, n_pieces):.0%} of them pieces of the program")
-    print(f"program {args.program}: {len(device.pieces)} pieces, turn {'matters' if device.turn_matters else 'does not matter'}; reading sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}, foreign pieces {args.foreign}; language {args.lang}; {args.moves} moves x {args.restarts} chains", flush=True)
+    print(f"program {args.program}: {len(device.pieces)} pieces, turn {'matters' if device.turn_matters else 'does not matter'}; reading sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}, foreign pieces {args.foreign}, key cells per {args.cells}; language {args.lang}; {args.moves} moves x {args.restarts} chains", flush=True)
 
     job = wheel_job(args, lang, drop_cost, device)
     b1 = job.anneal("read:single", [[(0, ps) for ps in row] for row in cut], 1, set(), job.floor)[0]
@@ -104,6 +106,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--sh", choices=("bench", "glyph"), default="bench")
     p.add_argument("--bench-order", choices=("open", "fixed"), default="open")
     p.add_argument("--merge-pf", action="store_true")
+    p.add_argument("--cells", choices=("sign", "item"), default="sign", help="the key cell of a start item: its sign (lamac_hruba.item_cells) or the item (before 20 Oct)")
     p.add_argument("--foreign", choices=("drop", "keep"), default="drop", help="a piece no item writes at the line's turn: drop (no cell, the price of a drop) or keep (the free cell before 20 Oct)")
     args = p.parse_args()
     args.program = args.program or args.plant
@@ -139,10 +142,11 @@ def planted_plain(lang: Language, tagged: list[list[str]], key: dict[str, tuple[
 
 
 def print_key(device: hruba.ProgramDevice, key: dict, occurring: set[str]) -> None:
-    """The letter of every item of the start ring that writes a piece of the text, by letter."""
+    """The letter of every key cell of the start ring that writes a piece of the text (a sign z:<sign>, a word item by its text), by letter."""
     ring = device.wheel.rings[device.program.start]
     used = sorted((z for z in device.signs if z in occurring), key=lambda z: (key[z], z))
-    print(f"key ({len(used)} of {len(device.signs)} items of ring {device.program.start} write a piece of the text; item -> letter): " + "  ".join(f"{shown(ring[int(z[1:])][0])}->{key[z] or '_'}" for z in used))
+    text = {z: shown(z[2:] if z.startswith("z:") else ring[int(z[1:])][0]) for z in used}
+    print(f"key ({len(used)} of {len(device.signs)} cells of ring {device.program.start} write a piece of the text; cell -> letter): " + "  ".join(f"{text[z]}->{key[z] or '_'}" for z in used))
 
 
 def print_pages(pages: list[str], cut: list[list[list[str]]], sc: kolo.WheelScorer, turns: list[int], plain_lines: list[list[str]], n_lines: int) -> None:

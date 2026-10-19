@@ -92,6 +92,11 @@ def test_every_run_needs_a_tag_naming_its_reading_and_the_score_s2(monkeypatch):
     assert hruba.reading_of(hruba.parse_args()) is None
     monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--foreign", "keep", "--tag", "shbench_open_keepforeign_s2"])
     assert hruba.parse_args().foreign == "keep"
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cells", "item", "--tag", "shbench_open_s2"])
+    with pytest.raises(SystemExit):
+        hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cells", "item", "--tag", "shbench_open_cellitem_s2"])
+    assert hruba.parse_args().cells == "item"
 
 
 def test_a_piece_no_item_writes_at_the_turn_writes_nothing_unless_kept():
@@ -114,6 +119,38 @@ def test_the_turn_of_a_page_is_where_the_program_writes_most_of_it():
     fixed = hruba.FixedTurns(device)
     assert fixed.map("i01", 0, 3) == (["i01"], 3) and fixed.map("ol", 0, 3) == ([], 0)
     assert hruba.FixedTurns(hruba.ProgramDevice(None, None, table, CANON, "keep")).map("ol", 0, 3) == (["ol"], 0)
+
+
+def test_a_key_cell_is_a_sign_the_copies_of_a_row_place_and_one_sign_items_share_it():
+    wheel = wp.Wheel(kolo.load_rings())
+    row = hruba.item_cells(wheel, sito.parse_program("k2 prev whole + next next proj_above"), "sign")
+    assert len(row) == 68 and len(set(row)) == 16
+    assert all(row[i] == row[i % 17] for i in range(68))
+    assert row[8] == row[42] == "z:f" and row[3] == row[11] == "z:r"
+    ring3 = hruba.item_cells(wheel, sito.parse_program("k3 prev whole + next next proj_above"), "sign")
+    texts = [t for t, _, _ in wheel.rings[3]]
+    o = [i for i, t in enumerate(texts) if t == "o"]
+    daiin = [i for i, t in enumerate(texts) if t == "daiin"]
+    assert len(o) == 2 and ring3[o[0]] == ring3[o[1]] == "z:o"
+    assert len(daiin) == 2 and ring3[daiin[0]] != ring3[daiin[1]]
+    assert hruba.item_cells(wheel, sito.parse_program("k2 prev whole + next next proj_above"), "item")[42] == "i42"
+
+
+def test_the_plant_gives_a_letter_a_cell_and_starts_from_any_of_its_items():
+    wheel = wp.Wheel(kolo.load_rings())
+    prog = sito.parse_program("k2 prev whole + next next proj_above")
+    key = hruba.cell_key(wheel, prog, ["eeaaiost", "eat"])
+    cells = hruba.item_cells(wheel, prog, "sign")
+    assert len({cells[items[0]] for items in key.values()}) == len(key)
+    assert all(len({cells[i] for i in items}) == 1 and len(items) >= 4 for items in key.values())
+    pieces = {hruba.enciphered(wheel, prog, key["e"], 0, random.Random(k)) for k in range(40)}
+    assert len(pieces) > 1
+
+
+def test_the_row_writes_f_and_p_of_place_nine_as_one_sign():
+    wheel = kolo.Wheel(kolo.load_rings(), "shift")
+    assert wheel.quarters[2][8] == "p"
+    assert wheel.map("m", 2, 1)[0] == ["f"] and wheel.map("m", 0, 1)[0] == ["f"]
 
 
 def test_a_reading_tag_stays_in_the_topic_hruba_and_the_plant_has_its_own_job():
