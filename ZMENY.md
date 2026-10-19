@@ -6,7 +6,7 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 18. 10. 2026, 18:52. Kostra kola se stavem: patro 1 a patro 2 nad dosahem „další položka“ a čtením přes kruh 4 („blízko“ z patra 1) se počítají; patro 3 nad patrem 2 zařazené s plnou latinkou i bez samohlásek. Ve stavbě: míra z otisků mechanismu (šev, drift po řádku I95/I96, dvě složky stavu I101) jako soudce místo 36 měr, které otáčení nevidí (I128).
+Stav k 19. 10. 2026, 14:20. Kostra kola se stavem: patro 2 mírou v2 je neměřitelné (I133, I134; zařízení rozsekají nejvýš 48 % slov rukopisu), patro 2 i patro 3 zastavené. Běží dopředná brána `scripts/kostra_gate.py`: kolik slov rukopisu zařízení vůbec napíše a jak se jeho výstup tváří ve 36 měrách; dál se rozvíjí jen to, co projde. Patro 1 dobíhá, verdikt až po bráně.
 
 ## 19. 10. 2026
 
