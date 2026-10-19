@@ -6,7 +6,7 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 19. 10. 2026, 23:14. Síto běží přes 9 jazyků; do poolu jde hrubá síla, která skládá slova z kroků kola v abecedě kola.
+Stav k 19. 10. 2026, 23:14. Síto je zastavené (četlo `sh` jedním čtením na knihu a slučovalo `t` s `k` a `f` s `p`); do poolu jde jen hrubá síla, která skládá slova z kroků kola v abecedě kola, čtení lavic bere po slovech a `k`/`t`, `p`/`f` drží zvlášť.
 
 ## 19. 10. 2026
 
