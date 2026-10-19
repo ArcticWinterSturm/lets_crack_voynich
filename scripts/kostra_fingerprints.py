@@ -29,7 +29,7 @@ Control   per branch (turn x empty x seam, pf and rs asis): the plant = the bran
           of KEYS new random keys with new page settings), must all lie within the plant's threshold, or the
           branch and seam rule nothing out. Power (printed): the share of 8 other steps and k = 0 beyond it.
 Merges    kostra's alphabet (fingerprints.to_alphabet: ch -> e e, t and f kept), pf and rs folds on both sides,
-          q stripped on the manuscript unless keep.
+          q kept on the manuscript unless --q strip (stripping it was never RemoteFox's reading).
 
 Queue     `kostra_p1: --job NAME --ring R --cut C --family F --out O --emit E --group G --form X` (lamac_queue.SCRIPTS):
           one device, group and form; turns, empty, steps, folds, seams and q inside; checkpoint after every
@@ -427,7 +427,7 @@ def job_lines(new_only: bool = False) -> list[str]:
         for form in ("B", "A"):
             for variant in kostra.device_variants():
                 if not new_only or variant[5:] != ("at", "angle"):
-                    rows.append(device_row(FAMILY, variant, f"--group {group} --form {form}", f"_g{group}_{form}"))
+                    rows.append(device_row(FAMILY, variant, f"--group {group} --form {form}", f"_g{group}_{form}{kostra.READING_TAG}"))
     return rows
 
 
@@ -451,7 +451,7 @@ def null_rows() -> list[str]:
 
 def write_jobs() -> None:
     rows = job_lines()
-    check = f"{FAMILY}: --job {FAMILY}_check --ring 2 --cut 23 --family copy --out 4 --emit whole --group 2-4 --form B --check"
+    check = f"{FAMILY}: --job {FAMILY}_check{kostra.READING_TAG} --ring 2 --cut 23 --family copy --out 4 --emit whole --group 2-4 --form B --check"
     JOBS.write_text("# kostra_fingerprints.py (floor 1): the controls of one shard first, then device x reach x read x group x form (turns, empty, steps, folds, seams, q inside)\n" + "\n".join([check, *rows]) + "\n")
     print(f"{1 + len(rows)} job rows into {JOBS}")
     new = job_lines(new_only=True)

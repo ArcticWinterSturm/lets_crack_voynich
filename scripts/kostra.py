@@ -143,7 +143,7 @@ class Skeleton:
     group: str = "2-4"
     pf: str = "asis"
     rs: str = "asis"
-    q: str = "strip"
+    q: str = "keep"
     form: str = "B"
     reach: str = "at"
     read: str = "angle"
@@ -241,7 +241,7 @@ def add_arguments(p: argparse.ArgumentParser) -> None:
     p.add_argument("--group", choices=tuple(GROUPS), default="2-4", help="plain letters per written word: a range, or word = the plain words themselves (1 to WORD_LETTERS letters)")
     p.add_argument("--pf", choices=tuple(PF), default="asis")
     p.add_argument("--rs", choices=tuple(RS), default="asis")
-    p.add_argument("--q", choices=("strip", "keep"), default="strip")
+    p.add_argument("--q", choices=("strip", "keep"), default="keep", help="q at the start of a word: keep (default; stripping it was never RemoteFox's reading) or strip")
     p.add_argument("--form", choices=tuple(FORMS), default="B")
     p.add_argument("--reach", choices=REACHES, default="at")
     p.add_argument("--read", choices=READS, default="angle")
@@ -1051,7 +1051,8 @@ def branches(steps_in: bool = False):
                             yield Skeleton(ring, cut, family, out, emit, turn, 1, seam, mode, prob, empty, group, pf, rs, q, form)
 
 
-GROUPS_ORDER = ("2-4", "2", "3", "4", "1")
+GROUPS_ORDER = ("word", "2-4", "2", "3", "4", "1")
+READING_TAG = "_sb"  # job rows of the bench reading of 19 Oct 2026 (sh = e + s/r/d + e, open order): new names, so the queue never adopts a checkpoint of the old reading
 
 
 def seam_variants() -> list[tuple[str, str, float]]:

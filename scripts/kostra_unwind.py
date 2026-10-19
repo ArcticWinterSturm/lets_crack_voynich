@@ -19,7 +19,7 @@ Nulls     the same configuration on NULL_WHEELS shuffled wheels (lamac_sito.shuf
 Verdict   stands out = item entropy below every null's by ENTROPY_MARGIN (under reach at, the first version's
           coverage and continuity failed the control: null wheels parse 91-100 % of a plant). A configuration that does
           not stand out is ruled out only where the control of its branch passed; else "weak".
-Control   per branch (turn x empty x seam; pf, rs asis, q strip): a plain text enciphered by the branch at a random
+Control   per branch (turn x empty x seam; pf, rs asis, q keep): a plain text enciphered by the branch at a random
           k0 into the layout of the first CONTROL_PAGES pages of the form, unwound by the same procedure (page
           settings searched) on the true wheel and on the null wheels: the plant must stand out (sound). Power
           (printed): the share of POWER_STEPS other steps under which the plant does not stand out.
@@ -474,7 +474,7 @@ def write_status(args: argparse.Namespace, total: int, done: int, run_started: f
 
 def write_jobs() -> None:
     rows = [row.replace(p1.FAMILY, FAMILY) for row in p1.job_lines() if " --reach " in row]
-    check = f"{FAMILY}: --job {FAMILY}_check --ring 2 --cut 23 --family copy --out 4 --emit whole --reach nearest --group 2-4 --form B --check"
+    check = f"{FAMILY}: --job {FAMILY}_check{kostra.READING_TAG} --ring 2 --cut 23 --family copy --out 4 --emit whole --reach nearest --group 2-4 --form B --check"
     JOBS.write_text(
         "# kostra_unwind.py (floor 2): the controls of one shard first, then the shards of floor 1 (each reads what floor 1 left standing; queue after floor 1)\n" + "\n".join([check, *rows]) + "\n"
     )
