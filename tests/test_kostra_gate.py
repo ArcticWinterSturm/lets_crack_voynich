@@ -67,3 +67,23 @@ def test_four_whole_items_per_word_cover_almost_none_of_the_manuscript():
     one, any_setting = gate.coverage(kostra.Device(sk), gate.manuscript_words("A", "strip", "asis", "asis"), 4, 4)
     assert one < 0.05
     assert any_setting < 0.2
+
+
+def test_group_word_writes_one_plain_word_per_written_word_and_covers_itself():
+    sk = kostra.Skeleton(2, "23", "copy", 3, "whole", "vword", 3, reach="nearest", group="word")
+    device = kostra.Device(sk)
+    rng = random.Random(4)
+    text, key, empty = gate.plant(device, sk, SMALL_LAYOUT, rng)
+    assert not empty
+    assert " " not in key
+    lengths = [len(w) for paragraph in text for line in paragraph for w in line]
+    assert min(lengths) >= 1 and max(lengths) <= kostra.WORD_LETTERS * device.longest
+    assert gate.coverage(device, gate.words_of(text), 1, kostra.WORD_LETTERS) == (1.0, 1.0)
+
+
+def test_plain_text_keeps_whole_words_with_spaces():
+    text = kostra.plain_text(kostra.plain_language(), 50, random.Random(1))
+    words = text.split()
+    assert len(words) >= 8
+    assert all(1 <= len(w) <= kostra.WORD_LETTERS for w in words)
+    assert len(text.replace(" ", "")) >= 50

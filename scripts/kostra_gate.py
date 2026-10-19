@@ -39,6 +39,12 @@ Reading   the benches as kostra's sh and bench_order (default sh bench, order op
           read sh as one glyph and the bench gallows in one order (--sh glyph --bench-order fixed repeats it).
           This reading fix (assigned by RemoteFox) is the only change; the logic of the gate is not touched.
 
+Group    --group: plain letters per written word. 2-4 (the grid of I135: with pieces of one glyph a word of five
+         or more glyphs is unwritable by arithmetic, and one-letter words are forbidden, so coverage <= 0.48 said
+         nothing about the wheel), 1-8, or word: the plain words themselves (1 to kostra.WORD_LETTERS letters,
+         kostra.plain_text), the natural hypothesis that a word of the book is a word of the plain text;
+         piece_counts counts up to MOST_PIECES = WORD_LETTERS pieces. (RemoteFox, 19 Oct 2026 evening.)
+
 Run from data/ (one device, or every device variant x form x fold, in parts):
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_gate.py --ring 2 --cut 23 --family copy --out 3 --emit whole --reach nearest --group 4 --form A
 PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_gate.py --all --part 1/48 > kostra_gate_1of48_run.txt
@@ -67,7 +73,7 @@ STEPS = 3
 NULLS = 2
 NOISE = 0.05
 MARGIN = 0.10
-MOST_PIECES = 5
+MOST_PIECES = kostra.WORD_LETTERS
 FOLDS = (("asis", "asis"), ("merge", "merge"))
 FORMS = ("B", "A")
 
@@ -258,14 +264,18 @@ def plant(device: kostra.Device, sk: kostra.Skeleton, layout: list, rng: random.
     """
     words = sum(sum(sum(paragraph) for paragraph in page) for page in layout)
     lo, hi = kostra.GROUPS[sk.group]
-    letters = kostra.plain_letters(kostra.plain_language(), words * hi + 10, rng)
+    if sk.group == "word":
+        letters = kostra.plain_text(kostra.plain_language(), words * 6 + 10, rng)
+    else:
+        letters = kostra.plain_letters(kostra.plain_language(), words * hi + 10, rng)
+    alphabet = letters.replace(" ", "")
     empty = sk.empty
     if key is None:
         try:
-            key = kostra.random_key(device, letters, rng)
+            key = kostra.random_key(device, alphabet, rng)
         except ValueError:
             empty = True
-            key = kostra.random_key(kostra.Device(replace(sk, empty=True), device.wheel), letters, rng)
+            key = kostra.random_key(kostra.Device(replace(sk, empty=True), device.wheel), alphabet, rng)
     settings = [rng.randrange(device.n_settings) for _ in layout]
     pages, _ = kostra.encipher(device, replace(sk, seam="none", empty=empty), key, letters, layout, settings, rng)
     return [paragraph for page in pages for paragraph in page.paragraphs], key, empty

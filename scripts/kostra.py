@@ -109,7 +109,8 @@ REACHES = ("at", "nearest", "next")
 READS = ("angle", "over4")
 SEAM_MODES = ("overwrite", "prepend")
 SEAM_PROBS = (1.0, 0.8, 0.6)
-GROUPS = {"2-4": (2, 4), "2": (2, 2), "3": (3, 3), "4": (4, 4), "1": (1, 1)}
+WORD_LETTERS = 12
+GROUPS = {"2-4": (2, 4), "2": (2, 2), "3": (3, 3), "4": (4, 4), "1": (1, 1), "1-8": (1, 8), "word": (1, WORD_LETTERS)}
 PF = {"asis": {}, "f": {"p": "f"}, "p": {"f": "p"}, "merge": {"f": "p"}}
 RS = {"asis": {}, "r": {"s": "r"}, "s": {"r": "s"}, "merge": {"s": "r"}}
 SENT_PF = ("asis", "merge")
@@ -237,7 +238,7 @@ def add_arguments(p: argparse.ArgumentParser) -> None:
     p.add_argument("--seam-mode", choices=SEAM_MODES, default="overwrite")
     p.add_argument("--seam-prob", type=float, default=1.0)
     p.add_argument("--empty", action="store_true")
-    p.add_argument("--group", choices=tuple(GROUPS), default="2-4")
+    p.add_argument("--group", choices=tuple(GROUPS), default="2-4", help="plain letters per written word: a range, or word = the plain words themselves (1 to WORD_LETTERS letters)")
     p.add_argument("--pf", choices=tuple(PF), default="asis")
     p.add_argument("--rs", choices=tuple(RS), default="asis")
     p.add_argument("--q", choices=("strip", "keep"), default="strip")
@@ -562,6 +563,34 @@ def plain_letters(lang: Language, n_letters: int, rng: random.Random) -> str:
     return stream[start : start + n_letters]
 
 
+def plain_text(lang: Language, n_letters: int, rng: random.Random) -> str:
+    """Running plain text with its spaces (whole words, at most WORD_LETTERS letters each), about n_letters letters, from a random place."""
+    words = [w[:WORD_LETTERS] for w in lang.held_out]
+    start = rng.randrange(max(1, len(words)))
+    out, total = [], 0
+    for w in words[start:] + words[:start]:
+        out.append(w)
+        total += len(w)
+        if total >= n_letters:
+            break
+    return " ".join(out)
+
+
+def chunks_of(letters: str, sk: Skeleton, rng: random.Random):
+    """The plain letters of one written word after another: the plain words (group word, letters with spaces) or lo..hi letters at random."""
+    if sk.group == "word":
+        yield from (w for w in letters.split() if w)
+        return
+    lo, hi = GROUPS[sk.group]
+    at = 0
+    while True:
+        g = rng.randint(lo, hi)
+        if at + g > len(letters):
+            return
+        yield letters[at : at + g]
+        at += g
+
+
 def random_key(device: Device, letters: str, rng: random.Random) -> dict[str, int]:
     """Letter -> item, injective, over the items that write at every setting (empty no) or at some setting."""
     alphabet = sorted(set(letters))
@@ -586,9 +615,8 @@ def encipher(
     its first letter, the items of its letters) for the controls.
     """
     n = device.n_settings
-    lo, hi = GROUPS[sk.group]
     tables = seam_tables(sk.pf, sk.rs)
-    at = 0
+    chunks = chunks_of(letters, sk, rng)
     pages, truth = [], []
     for p, paragraphs in enumerate(layout):
         page_out, page_truth, line_index = [], [], 0
@@ -598,11 +626,9 @@ def encipher(
                 setting = line_start(sk, page_settings[p], line_index, n)
                 words, info = [], []
                 for _ in range(size):
-                    g = rng.randint(lo, hi)
-                    if at + g > len(letters):
+                    chunk = next(chunks, None)
+                    if chunk is None:
                         break
-                    chunk = letters[at : at + g]
-                    at += g
                     first, glyphs, items = setting, [], []
                     for letter in chunk:
                         item = key.get(letter)
