@@ -18,13 +18,17 @@ Shape     does what the device writes look like the manuscript? Plain Old French
           the alphabet of the skeleton against ranges made again in that alphabet from the form's thirds
           (metrics.RANGED, as lamac_sito.manuscript_reference does for the sieve's alphabet); the count inside,
           the best step kept. Null: the same plain text enciphered on the shuffled wheel (kostra.shuffled_device)
-          with its own random key (the real wheel's key need not write at every setting there), NULLS seeds. The manuscript itself against its own thirds prints as the ceiling. Shape ranks, it rules
-          nothing out by itself (I127: the sieve's ranges are of the same kind, held-out odd pages of B reach
-          nearly all of them, a planted wheel cipher 5 of 36).
-Verdict   per device: OUT when coverage `one` is under the threshold (with the share of the manuscript the device
-          cannot write), else IN with the shape count beside it. Only devices IN go to floors 1 to 3. A device
-          without items that write at every setting is planted with silent letters (empty yes, printed e1), and
-          a word may then hold fewer pieces than letters: the group's lower bound is 1 for it.
+          with its own random key (the real wheel's key need not write at every setting there), NULLS seeds. The
+          manuscript itself against its own thirds prints as the ceiling (I127: the sieve's ranges are of the
+          same kind, held-out odd pages of B reach nearly all of them, a planted wheel cipher 5 of 36).
+Verdict   per device, both conditions (verdict_of): coverage `one` at or above the threshold (else OUT with the
+          share of the manuscript the device cannot write), AND the best shape at least half the measures and
+          above every null's (else OUT: the device writes the words but its cipher does not look like the book;
+          19 Oct 2026: the devices with coverage 0.8 to 0.97 all had shape 4 to 9 of 36 at the nulls' level,
+          because a projected piece is a short arbitrary fragment that writes anything). Only devices IN go to
+          floors 1 to 3. A device without items that write at every setting is planted with silent letters
+          (empty yes, printed e1), and a word may then hold fewer pieces than letters: the group's lower bound
+          is 1 for it. A device that cannot hold the alphabet at all is OUT without a plant.
 Merges    kostra's alphabet (fingerprints.to_alphabet: ch -> e e), pf and rs folds on both sides, q on the
           manuscript as kostra.manuscript; the reference texts go through the same fold and q.
 
@@ -113,7 +117,7 @@ def judge(sk: kostra.Skeleton, rng: random.Random) -> dict:
     lo, hi = kostra.GROUPS[sk.group]
     if not holds_the_alphabet(device):
         one, any_setting = coverage(device, manuscript_words(sk.form, sk.q, sk.pf, sk.rs), 1, hi)
-        return {"one": one, "any": any_setting, "noisy": None, "threshold": None, "empty": True, "shape": [], "measures": 0, "verdict": "OUT", "items": len(device.writing)}
+        return {"one": one, "any": any_setting, "noisy": None, "threshold": None, "empty": True, "shape": [], "measures": 0, "verdict": "OUT", "reason": "cannot hold the alphabet", "items": len(device.writing)}
 
     ref = reference(sk.form, sk.q, sk.pf, sk.rs)
     layout = kostra.shape(kostra.manuscript(sk.form, sk.q, sk.pf, sk.rs)[:PAGES])
@@ -132,8 +136,25 @@ def judge(sk: kostra.Skeleton, rng: random.Random) -> dict:
         shape.append((shape_inside(stepped, ref), k, null_shapes(sk, k, layout, rng, ref)))
     shape.sort(reverse=True)
 
-    verdict = "IN" if one >= threshold else "OUT"
-    return {"one": one, "any": any_setting, "noisy": noisy, "threshold": threshold, "empty": empty, "shape": shape, "measures": len(ref.bounds), "verdict": verdict}
+    best, _, nulls = shape[0]
+    verdict, reason = verdict_of(one, threshold, best, nulls, len(ref.bounds))
+    return {"one": one, "any": any_setting, "noisy": noisy, "threshold": threshold, "empty": empty, "shape": shape, "measures": len(ref.bounds), "verdict": verdict, "reason": reason}
+
+
+def verdict_of(one: float, threshold: float, shape: int, nulls: list[int], measures: int) -> tuple[str, str]:
+    """
+    IN only when the device can write the manuscript AND its cipher looks like it.
+
+    Returns:
+        (verdict, reason): OUT names the first condition that failed.
+    """
+    if one < threshold:
+        return "OUT", f"cannot write {100 * (1 - one):.1f} % of the words"
+    if shape * 2 < measures:
+        return "OUT", f"shape {shape}/{measures} under half the measures"
+    if nulls and shape <= max(nulls):
+        return "OUT", f"shape {shape}/{measures} not above the shuffled wheel ({max(nulls)})"
+    return "IN", "goes to the floors"
 
 
 def line_of(sk: kostra.Skeleton, r: dict) -> str:
@@ -143,10 +164,9 @@ def line_of(sk: kostra.Skeleton, r: dict) -> str:
 
     best, k, nulls = r["shape"][0]
     steps = " ".join(f"k{k}:{inside}" for inside, k, _ in r["shape"])
-    reason = f"cannot write {100 * (1 - r['one']):.1f} % of the words" if r["verdict"] == "OUT" else "goes to the floors"
     return (
         f"{head} | noisy plant {r['noisy']:.3f} threshold {r['threshold']:.3f}"
-        f" | shape {best}/{r['measures']} ({steps}; null {' '.join(map(str, nulls))}; e{int(r['empty'])}) | {r['verdict']}: {reason}"
+        f" | shape {best}/{r['measures']} ({steps}; null {' '.join(map(str, nulls))}; e{int(r['empty'])}) | {r['verdict']}: {r['reason']}"
     )
 
 

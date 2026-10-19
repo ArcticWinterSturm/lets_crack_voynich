@@ -49,6 +49,13 @@ def test_a_word_outside_the_group_does_not_count():
     assert one_narrow < one_wide
 
 
+def test_the_verdict_needs_coverage_and_shape():
+    assert gate.verdict_of(0.95, 0.8, 24, [9, 11], 36) == ("IN", "goes to the floors")
+    assert gate.verdict_of(0.30, 0.8, 24, [9, 11], 36)[0] == "OUT"
+    assert gate.verdict_of(0.95, 0.8, 7, [5, 7], 36) == ("OUT", "shape 7/36 under half the measures")
+    assert gate.verdict_of(0.95, 0.8, 20, [20, 11], 36) == ("OUT", "shape 20/36 not above the shuffled wheel (20)")
+
+
 def test_a_device_that_writes_nothing_cannot_hold_the_alphabet():
     assert not gate.holds_the_alphabet(kostra.Device(kostra.Skeleton(2, "23", "copy", 4, "proj_below", "vword", 1)))
     assert gate.holds_the_alphabet(kostra.Device(kostra.Skeleton(2, "23", "copy", 3, "whole", "vword", 1, reach="nearest")))
