@@ -19,9 +19,10 @@ from pathlib import Path
 from collections import Counter
 from collections import defaultdict
 
-HEAD = re.compile(r"^wheel assembly: reference (?P<reference>\w+), seed (?P<seed>\d+), moves (?P<moves>\d+).*ceiling .*?(?P<ceiling>\d+)/(?P<of>\d+)")
+HEAD = re.compile(r"^wheel assembly: reference (?P<reference>\w+), seed (?P<seed>\d+), moves (?P<moves>\d+), words \d+(?:, language (?P<language>\w+))?(?:, reading (?P<reading>[^;]+))?;.*ceiling .*?(?P<ceiling>\d+)/(?P<of>\d+)")
 BEST_PROGRAM = re.compile(r"^best: (?P<params>(?:\w+=\S+\s*)+)$")
 BEST_SCORE = re.compile(r"^best: OPT (?P<opt>\d+)/(?P<opt_of>\d+), VAL (?P<val>\d+)/(?P<val_of>\d+), all (?P<all>\d+)/(?P<of>\d+) \(ceiling (?P<ceiling>\d+)\), coverage (?P<coverage>[\d.]+)")
+BITS = re.compile(r"^best: content (?P<bits>[\d.]+) bits per written word")
 CONTROL = re.compile(r"^control: (?P<verdict>PASSED|FAILED) \((?P<all>\d+) of (?P<of>\d+), needs (?P<needs>\d+)\); parameters equal to the plant's: (?P<same>\d+) of (?P<params>\d+)")
 MEASURE = re.compile(r"^\s+(?P<mark>in |OUT) (?P<held>[* ]) (?P<name>.+?)\s{2,}(?P<value>-?[\d.]+|nan)\s+range\s+(?P<lo>-?[\d.]+) \.\.\s+(?P<hi>-?[\d.]+)\s*(?P<where>below|above)?$")
 
@@ -30,15 +31,14 @@ def main() -> None:
     args = parse_args()
     runs = [r for r in (read_run(path) for path in sorted(args.runs)) if r]
     print(f"wheel assembly summary: {len(runs)} finished runs of {len(args.runs)} files")
-    for reference in ("manuscript", "plant", "shuffled"):
-        rows = [r for r in runs if r["reference"] == reference]
-        if not rows:
-            continue
+    groups = sorted({(r["reference"], r["language"], r["reading"]) for r in runs}, key=lambda g: (("manuscript", "plant", "shuffled").index(g[0]), g[1], g[2]))
+    for reference, language, reading in groups:
+        rows = [r for r in runs if (r["reference"], r["language"], r["reading"]) == (reference, language, reading)]
         print()
-        print(f"== reference {reference}: {len(rows)} seeds, {rows[0]['moves']} moves, ceiling {rows[0]['ceiling']}/{rows[0]['of']}")
-        print(f"{'seed':>4} {'OPT':>5} {'VAL':>5} {'all':>5} {'cover':>6}  {'program'}")
+        print(f"== reference {reference}, language {language}, reading {reading}: {len(rows)} seeds, {rows[0]['moves']} moves, ceiling {rows[0]['ceiling']}/{rows[0]['of']}")
+        print(f"{'seed':>4} {'OPT':>5} {'VAL':>5} {'all':>5} {'cover':>6} {'bits':>5}  {'program'}")
         for r in sorted(rows, key=lambda r: (-r["all"], -r["coverage"])):
-            print(f"{r['seed']:>4} {r['opt']:>2}/{r['opt_of']:<2} {r['val']:>2}/{r['val_of']:<2} {r['all']:>2}/{r['of']:<2} {r['coverage']:6.3f}  {r['params']}")
+            print(f"{r['seed']:>4} {r['opt']:>2}/{r['opt_of']:<2} {r['val']:>2}/{r['val_of']:<2} {r['all']:>2}/{r['of']:<2} {r['coverage']:6.3f} {r['bits']:5.2f}  {r['params']}")
         print(f"all measures inside: {spread([r['all'] for r in rows])}; OPT {spread([r['opt'] for r in rows])}; VAL {spread([r['val'] for r in rows])}; coverage {spread([r['coverage'] for r in rows], '.3f')}")
         if reference == "plant":
             print(f"control passed: {sum(1 for r in rows if r['control'] == 'PASSED')} of {len(rows)}; parameters equal to the plant's: {spread([r['same'] for r in rows])} of {rows[0]['params_n']}")
@@ -75,6 +75,7 @@ def read_run(path: Path) -> dict | None:
     program_line = [BEST_PROGRAM.match(line) for line in text.splitlines() if BEST_PROGRAM.match(line)][-1]
     program = dict(pair.split("=") for pair in program_line["params"].split())
     control = next((CONTROL.match(line) for line in text.splitlines() if CONTROL.match(line)), None)
+    bits = next((BITS.match(line) for line in text.splitlines() if BITS.match(line)), None)
     measures = {}
     for line in text.splitlines():
         m = MEASURE.match(line)
@@ -82,6 +83,8 @@ def read_run(path: Path) -> dict | None:
             measures[m["name"].strip()] = (m["mark"].strip(), m["where"] or "")
     return {
         "reference": head["reference"],
+        "language": head["language"] or "ofr",
+        "reading": (head["reading"] or "merged").strip(),
         "seed": int(head["seed"]),
         "moves": int(head["moves"]),
         "ceiling": int(score["ceiling"]),
@@ -95,6 +98,7 @@ def read_run(path: Path) -> dict | None:
         "params": program_line["params"].strip(),
         "program": program,
         "control": control["verdict"] if control else "",
+        "bits": float(bits["bits"]) if bits else float("nan"),
         "same": int(control["same"]) if control else 0,
         "params_n": int(control["params"]) if control else 0,
         "measures": measures,

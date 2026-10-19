@@ -17,7 +17,7 @@ from collections import Counter
 from collections import defaultdict
 
 LINE = re.compile(
-    r"^\s*\d+\. (?P<device>\S+) g(?P<group>\S+) (?P<form>[AB]) pf (?P<pf>\S+) rs (?P<rs>\S+) q \S+: coverage one (?P<one>[\d.]+) any (?P<any>[\d.]+) \| (?P<rest>.*)\| (?P<verdict>IN|OUT): (?P<reason>.*)$"
+    r"^\s*\d+\. (?P<device>\S+) g(?P<group>\S+) (?P<form>[AB]) pf (?P<pf>\S+) rs (?P<rs>\S+) q \S+(?: sh \S+ \S+)?: coverage one (?P<one>[\d.]+) any (?P<any>[\d.]+) \| (?P<rest>.*)\| (?P<verdict>IN|OUT): (?P<reason>.*)$"
 )
 SHAPE = re.compile(r"shape (?P<shape>\d+)/(?P<of>\d+) \(.*?; null (?P<nulls>[\d ]*); e(?P<empty>[01])\)")
 THRESHOLD = re.compile(r"threshold (?P<threshold>[\d.]+)")
