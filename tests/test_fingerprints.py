@@ -7,9 +7,12 @@ fingerprint jobs with their version so that they never mix with the sieve's.
 import math
 import shlex
 
+import pytest
+
 import fingerprints as fp
 import lamac_queue as queue
 import sito_stateful as st
+from lines import GLYPHS
 
 
 def test_alphabet_keeps_t_and_the_letter_of_a_bench_gallows():
@@ -54,3 +57,17 @@ def test_fingerprint_jobs_carry_their_version():
     assert queue.job_name(shlex.split("sito_stateful: --measure fingerprints --lang ofr --shard 3 --shards 300")) == f"sitostav_{st.FP_VERSION}_3of300_ofr"
     assert queue.job_name(shlex.split("sito_stateful: --shard 3 --shards 600 --lang ofr")) == "sitostav_3of600_ofr"
     assert queue.job_name(shlex.split("sito_stateful: --measure fingerprints --fixed-start --lang ofr --shard 3 --shards 300")) == f"sitostav_{st.FP_VERSION}_fs_3of300_ofr"
+
+
+def test_the_units_alphabet_is_a_named_reading_and_the_glyphs_one_stays_the_default():
+    daiin = tuple(GLYPHS.findall("daiin"))
+    assert fp.readings(daiin) == (("d", "a", "i", "n"),)
+    assert fp.readings(daiin, alphabet="units") == (("d", "aiin"),)
+    assert fp.readings(tuple(GLYPHS.findall("ctor")), alphabet="units")[:2] == (("e", "t", "o", "r"), ("t", "e", "e", "o", "r"))
+    assert fp.readings(tuple(GLYPHS.findall("ctor"))) == (("e", "t", "o", "r"),)
+    assert fp.piece_readings("fo", alphabet="units", merge_pf=True) == (("p", "o"),)
+    assert len(fp.piece_readings("shor", alphabet="units")) == 9
+    with pytest.raises(ValueError):
+        fp.readings(daiin, merge_pf=True)
+    with pytest.raises(ValueError):
+        fp.readings(daiin, alphabet="eva")

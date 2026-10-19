@@ -84,6 +84,7 @@ NAMES = (
 
 SH_READINGS = ("glyph", "bench")
 BENCH_ORDERS = ("fixed", "open")
+ALPHABETS = ("glyphs", "units")
 MOST_READINGS = 81
 
 Word = tuple[str, ...]
@@ -146,26 +147,37 @@ def glyph_readings(glyph: str, sh: str = "bench", bench_order: str = "open") -> 
     return (to_alphabet((glyph,)),)
 
 
-def readings(glyphs: Word, sh: str = "bench", bench_order: str = "open") -> tuple[Word, ...]:
+def readings(glyphs: Word, sh: str = "bench", bench_order: str = "open", alphabet: str = "glyphs", merge_pf: bool = False) -> tuple[Word, ...]:
     """
     Every reading of a word (glyphs as lines.GLYPHS cuts it), the canonical first (the first reading of every
     glyph). A word with several benches has the product of their readings; it is cut at MOST_READINGS in the
     order of the product (the later readings of the first bench go before the readings of the later ones), which
     touches only words with two sh and a bench gallows or with three sh (two sh: 81 readings, kept whole).
+    alphabet "glyphs" (the default, the reading of 19 Oct 2026): glyph by glyph as glyph_readings, the a family
+    cut into a, i, n, a bare c e. alphabet "units" (20 Oct 2026): canon_alphabet.unit_readings, the a family one
+    unit, a bare c before a gallows also a begun bench, f read as p only with merge_pf.
     """
-    per_glyph = [glyph_readings(g, sh, bench_order) for g in glyphs]
+    if alphabet not in ALPHABETS or (merge_pf and alphabet != "units"):
+        raise ValueError(f"unknown reading: alphabet {alphabet}, merge_pf {merge_pf}")
+    if alphabet == "units":
+        if sh not in SH_READINGS or bench_order not in BENCH_ORDERS:
+            raise ValueError(f"unknown reading: sh {sh}, bench order {bench_order}")
+        orders = canon.ORDERS if bench_order == "open" else (canon.DEFAULT_ORDER,)
+        per_glyph = canon.unit_readings("".join(glyphs), orders, sh == "bench", merge_pf)
+    else:
+        per_glyph = [glyph_readings(g, sh, bench_order) for g in glyphs]
     product = itertools.islice(itertools.product(*per_glyph), MOST_READINGS)
     return tuple(dict.fromkeys(tuple(g for part in combo for g in part) for combo in product))
 
 
-def read_word(glyphs: Word, sh: str = "bench", bench_order: str = "open") -> Word:
+def read_word(glyphs: Word, sh: str = "bench", bench_order: str = "open", alphabet: str = "glyphs", merge_pf: bool = False) -> Word:
     """A word in the alphabet with its alternatives (a Reading when there are several)."""
-    return as_word(readings(glyphs, sh, bench_order))
+    return as_word(readings(glyphs, sh, bench_order, alphabet, merge_pf))
 
 
-def piece_readings(piece: str, sh: str = "bench", bench_order: str = "open") -> tuple[Word, ...]:
+def piece_readings(piece: str, sh: str = "bench", bench_order: str = "open", alphabet: str = "glyphs", merge_pf: bool = False) -> tuple[Word, ...]:
     """Every reading of a piece the wheel writes (EVA as on the wheel), the canonical first."""
-    return readings(tuple(canon.GLYPHS.findall(piece)), sh, bench_order)
+    return readings(tuple(canon.GLYPHS.findall(piece)), sh, bench_order, alphabet, merge_pf)
 
 
 def to_alphabet(glyphs: Word) -> Word:

@@ -10,6 +10,7 @@ import lamac_sito as sito
 import lamac_queue as queue
 import lamac_hruba as hruba
 import wheel_programs as wp
+import canon_alphabet as canon
 
 CANON = hruba.Reading()
 
@@ -121,4 +122,4 @@ def test_the_planted_text_read_as_the_manuscript_is_covered_by_its_own_program()
     assert sum(p in device.item_of for c in cut for p in c) / sum(len(c) for c in cut) > 0.85
     # the wheel writes a and r (l, m, n) as two pieces, the canon reads ar as one unit: only such words lose cover
     for alts, pieces in zip(words, cut):
-        assert all(p in device.item_of for p in pieces) or any(hruba.A_FAMILY.fullmatch(g) for g in alts[0])
+        assert all(p in device.item_of for p in pieces) or any(canon.A_FAMILY.fullmatch(g) for g in alts[0])

@@ -10,8 +10,8 @@ Per program  the pieces of the table (all turns); the text (6 pages, hands 2 and
              pieces are pieces of the table.
 Reading      the canon (remotefox/remotefox_abeceda.md; --sh bench --bench-order open, the default): the manuscript
              (ZL3b-n.txt as label_pages reads it, never the corpus's merging of sh -> ch) and every piece of the
-             table are cut into units (UNIT, as wheel_part_gate: the a family ain, aiin, air, ar, al, am ... one
-             unit kept as written) and read with every reading of a word as an alternative (word_readings): ch ->
+             table are cut into units (canon_alphabet.UNIT, as wheel_part_gate: the a family ain, aiin, air, ar, al, am ... one
+             unit kept as written) and read with every reading of a word as an alternative (fingerprints.readings, alphabet units): ch ->
              e e; a glyph written into a bench is e + X + e in any of the orders Xee, eXe, eeX (ckh -> k e e / e k
              e / e e k, cth -> t, cph -> p, cfh -> f the same); sh is the bench with s, r or d (nine readings); a
              bare c is e, and before a bare gallows also the begun bench with it (c t -> e t, or t e e / e t e /
@@ -57,33 +57,23 @@ PYTHONPATH=../scripts python ../scripts/lamac_hruba.py --sh glyph --shard 0 --sh
 
 from __future__ import annotations
 
-import re
 import sys
 import json
 import time
 import random
 import argparse
-import itertools
 from pathlib import Path
 from collections import Counter
 from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
+import fingerprints as fp  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import lamac_sito as sito  # noqa: E402
 import wheel_programs as wp  # noqa: E402
-import canon_alphabet as canon  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
-
-UNIT = re.compile(r"@\d+;|ai*[nr]|a[lm]|c[ktpf]h|ch|sh|i+|.")
-A_FAMILY = re.compile(r"ai*[nr]|a[lm]")
-NUMBERED = re.compile(r"@(\d+);")
-GALLOWS = ("t", "k", "p", "f")
-SH_LETTERS = ("s", "r", "d")
-SINGLE = {"ch": ("e", "e"), "c": ("e",), "g": ("m",), "h": ("e",), "I": ("e",), "j": ("d",), "b": ("i", "n"), "u": ("an",)}
-MOST_READINGS = 81
 
 
 def main() -> None:
@@ -176,41 +166,12 @@ def reading_of(args: argparse.Namespace) -> Reading | None:
 
 def word_readings(written: str, reading: Reading | None) -> tuple[tuple[str, ...], ...]:
     """
-    Every reading of a word or a piece of the table as written (EVA), the canonical first (see Reading in the
-    module); a word with several benches has the product of their readings, cut at MOST_READINGS (as
-    fingerprints.readings). As written (None): its glyphs as lines.GLYPHS cuts them.
+    Every reading of a word or a piece of the table as written (EVA), the canonical first: the units alphabet of
+    fingerprints.readings (see Reading in the module); as written (None): its glyphs as lines.GLYPHS cuts them.
     """
     if reading is None:
         return (tuple(GLYPHS.findall(written)),)
-
-    units = UNIT.findall(written)
-    per_unit = []
-    i = 0
-    while i < len(units):
-        if units[i] == "c" and i + 1 < len(units) and units[i + 1] in GALLOWS:
-            x = reading.letter(units[i + 1])
-            per_unit.append((("e", x), *reading.bench(x)))
-            i += 2
-            continue
-        per_unit.append(unit_readings(units[i], reading))
-        i += 1
-    product = itertools.islice(itertools.product(*per_unit), MOST_READINGS)
-    return tuple(dict.fromkeys(tuple(g for part in combo for g in part) for combo in product))
-
-
-def unit_readings(unit: str, reading: Reading) -> tuple[tuple[str, ...], ...]:
-    """The readings of one unit (a bare c before a gallows is word_readings' business)."""
-    if numbered := NUMBERED.fullmatch(unit):
-        return ((chr(canon.PRIVATE_USE + int(numbered.group(1))),),)
-    if unit in canon.BENCH_GALLOWS:
-        return reading.bench(reading.letter(unit[1]))
-    if unit == "sh":
-        return tuple(r for letter in SH_LETTERS for r in reading.bench(letter))
-    if A_FAMILY.fullmatch(unit):
-        return ((unit,),)
-    if unit.startswith("i") and unit.strip("i") == "":
-        return (("i",),)
-    return (SINGLE.get(unit, (reading.letter(unit),)),)
+    return fp.piece_readings(written, "bench", reading.order, "units", reading.merge_pf)
 
 
 def planted_lines(wheel: wp.Wheel, prog: wp.Program, pages: list[str], lines: list[list[str]], lang: Language, rng: random.Random) -> tuple[list[list[str]], dict[str, tuple[int, ...]]]:
@@ -441,20 +402,14 @@ class ProgramDevice:
         return self.cache[key]
 
 
-if __name__ == "__main__":
-    main()
-
 
 @dataclass(frozen=True)
 class Reading:
-    """The canon reading of a run: the orders of a bench with a glyph in it, f read as p or not."""
+    """The canon reading of a run (fingerprints.readings, alphabet units): the orders of a bench with a glyph in it, f read as p or not."""
 
     order: str = "open"
     merge_pf: bool = False
 
-    def letter(self, glyph: str) -> str:
-        return "p" if glyph == "f" and self.merge_pf else glyph
 
-    def bench(self, letter: str) -> tuple[tuple[str, ...], ...]:
-        """A bench with `letter` written into it: e + letter + e in the orders, Xee first."""
-        return canon.bench_with(letter, canon.ORDERS if self.order == "open" else (canon.DEFAULT_ORDER,))
+if __name__ == "__main__":
+    main()

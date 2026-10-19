@@ -24,6 +24,18 @@ What changes, glyph by glyph (a word is a tuple of glyphs as lines.GLYPHS cuts i
                                   the private use area so that a measure that joins a word into a string and cuts
                                   it again still sees one glyph
 
+The units alphabet (unit_readings; RemoteFox 20 Oct 2026, the brute force first, the skeleton after it), every
+reading an alternative per word, as fingerprints.readings(alphabet="units") hands them to a parser:
+
+    a word is cut into units (UNIT, as wheel_part_gate): the a family (ain, aiin, air, ar, al, am ...) is one
+                       unit kept as written; any other run of i -> i
+    ch -> e e; ckh cth cph cfh -> the bench with k, t, p, f in every order of `orders`; sh -> the bench with
+                       s, r or d (or one glyph when not sh_bench)
+    bare c             e, and before a bare gallows also the begun bench with it: c t -> e t | t e e | e t e | e e t
+                       (I111: a bare c is a bench begun, its profile nearest cth)
+    t k p f            apart, k and t always; f -> p only with merge_pf (RemoteFox: disputable, ring 2 alternates them)
+    g -> m, bare h, I -> e, j -> d, b -> i n, u -> an, a numbered sign one character as in to_wheel
+
 Any other glyph passes through unchanged: a sign the wheel has and the book has not (v, x, q ...) is never an
 error.
 """
@@ -34,12 +46,16 @@ import re
 from collections.abc import Iterable
 
 GLYPHS = re.compile(r"@\d+;|c[ktpf]h|ch|sh|i+|.")
+UNIT = re.compile(r"@\d+;|ai*[nr]|a[lm]|c[ktpf]h|ch|sh|i+|.")
+A_FAMILY = re.compile(r"ai*[nr]|a[lm]")
 NUMBERED = re.compile(r"@(\d+);")
 ORDERS = ("tee", "ete", "eet")
 SH_LETTERS = ("s", "r", "d")
 DEFAULT_ORDER = "tee"
 PRIVATE_USE = 0xE000
 BENCH_GALLOWS = {"ckh": "k", "cth": "k", "cph": "p", "cfh": "p"}
+GALLOWS = ("t", "k", "p", "f")
+UNIT_SINGLE = {"ch": ("e", "e"), "c": ("e",), "g": ("m",), "h": ("e",), "I": ("e",), "j": ("d",), "b": ("i", "n"), "u": ("an",)}
 SINGLE = {"ch": ("e", "e"), "t": ("k",), "f": ("p",), "g": ("m",), "c": ("e",), "h": ("e",), "I": ("e",), "j": ("d",), "b": ("i", "n"), "u": ("a", "n")}
 
 Word = tuple[str, ...]
@@ -83,3 +99,36 @@ def wheel_glyphs(written: str, order: str = DEFAULT_ORDER, sh: str | None = None
 def text_to_wheel(text: Text, order: str = DEFAULT_ORDER, sh: str | None = None) -> Text:
     """Paragraphs of lines of words, every word converted, the shape kept."""
     return [[[to_wheel(w, order, sh) for w in line] for line in paragraph] for paragraph in text]
+
+
+def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = True, merge_pf: bool = False) -> list[tuple[Word, ...]]:
+    """
+    A word as written (EVA) in the units alphabet (see the module): for every unit in order, or a bare c with the
+    gallows after it, its readings, the canonical first (the bench with the letter in front).
+    """
+    orders = tuple(orders)
+    letter = (lambda g: "p" if g == "f" else g) if merge_pf else (lambda g: g)
+    units = UNIT.findall(written)
+    out: list[tuple[Word, ...]] = []
+    i = 0
+    while i < len(units):
+        unit = units[i]
+        if unit == "c" and i + 1 < len(units) and units[i + 1] in GALLOWS:
+            x = letter(units[i + 1])
+            out.append((("e", x), *bench_with(x, orders)))
+            i += 2
+            continue
+        if numbered := NUMBERED.fullmatch(unit):
+            out.append(((chr(PRIVATE_USE + int(numbered.group(1))),),))
+        elif unit in BENCH_GALLOWS:
+            out.append(bench_with(letter(unit[1]), orders))
+        elif unit == "sh":
+            out.append(tuple(r for x in SH_LETTERS for r in bench_with(x, orders)) if sh_bench else (("sh",),))
+        elif A_FAMILY.fullmatch(unit):
+            out.append(((unit,),))
+        elif unit.startswith("i") and unit.strip("i") == "":
+            out.append((("i",),))
+        else:
+            out.append((UNIT_SINGLE.get(unit, (letter(unit),)),))
+        i += 1
+    return out
