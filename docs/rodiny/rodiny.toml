@@ -78,6 +78,14 @@ status = "old"
 note = "No s2 in the tag: the score that ranks a wrong key above the planted one."
 numbers = true
 
+[[family]]
+id = "resplit_hruba"
+pattern = '^resplit_hruba_'
+title = "brute force, coarse shards put aside after the re-split"
+writeup = "hruba_sila"
+status = "old"
+note = "lamac_hruba_resplit.py archives the coarse checkpoints as resplit_<name> in data/checkpoints/zpracovano after cutting a language into finer shards."
+
 # --- kostra (kostra*.py): patra p1 až p5; tag čtení _s8 = abeceda jednotek na malé mřížce, _sb = stará mřížka ---
 
 [[family]]
@@ -264,6 +272,22 @@ writeup = "kostra"
 status = "old"
 note = "Annealed key; not queued before the score fix."
 
+[[family]]
+id = "p2_repro"
+pattern = '^p2_repro$'
+title = "kostra p2 reproduction run (one-off)"
+writeup = "kostra"
+status = "old"
+note = "Exists only as a checkpoint in the store; no script, doc or commit names it. Title guessed from the name."
+
+[[family]]
+id = "p3cov"
+pattern = '^p3cov_(nearest|next)$'
+title = "kostra p3 coverage, reach nearest and next (one-off)"
+writeup = "kostra"
+status = "old"
+note = "Two checkpoints (p3cov_nearest, p3cov_next) that exist only in the store; no script, doc or commit names them. Title guessed from the names."
+
 # --- ostatní programy ---
 
 [[family]]
@@ -297,6 +321,14 @@ title = "reverse solver"
 writeup = "solver"
 status = "old"
 numbers = true
+
+[[family]]
+id = "old_teorie"
+pattern = '^old_teorie_'
+title = "theories of the wheel, old runs"
+writeup = "teorie"
+status = "old"
+note = "Checkpoints of the first teorie version (14 Oct), renamed with an old_ prefix and put aside in data/checkpoints/zpracovano; no script writes that name."
 
 [[family]]
 id = "teorie"
