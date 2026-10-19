@@ -94,6 +94,9 @@ NX_SECONDS_PER_CONFIG = 150
 PI_SLOWDOWN = 3
 MIN_COVERAGE = 0.5
 NULL_WHEELS_V2 = 19
+NULLS_V2 = NULL_WHEELS_V2  # set from --nulls in main
+STEPS_SMALL = (0, 1, 2, 3, 4, 17, 34, 51)
+SEAMS_PLAIN = ("seamnone", "seamfwdov100", "seamrevov100", "seamfwdpr100", "seamrevpr100")
 EM_FINAL_ITERS = 60
 
 
@@ -126,6 +129,11 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--part", default=None, help="i/n: the i-th of n parts of the shard's configurations (ordered by branch and seam, so a part carries few controls)")
     p.add_argument("--measure", choices=MEASURES, default="v1", help="v1: item entropy on the histogram alignment against NULL_WHEELS; v2: see the module")
     p.add_argument("--max-steps", type=int, default=0)
+    p.add_argument("--steps", type=int, nargs="+", default=None, help=f"only these steps of the device (e.g. {' '.join(map(str, STEPS_SMALL))}: little turning and the quarters); default every step")
+    p.add_argument("--seams", nargs="+", default=None, help=f"only these seam variants by seam_name (e.g. {' '.join(SEAMS_PLAIN)}); default all 13")
+    p.add_argument("--folds", choices=("asis", "sent"), default="sent", help="asis: pf and rs as is only; sent: every fold of kostra.SENT_PF x SENT_RS (default)")
+    p.add_argument("--qs", nargs="+", choices=("strip", "keep"), default=["keep"], help="q readings in the grid; default keep only (stripping q was never RemoteFox's reading)")
+    p.add_argument("--nulls", type=int, default=NULL_WHEELS_V2, help=f"shuffled wheels per configuration for measure v2 (default {NULL_WHEELS_V2}; 5 for a sieve, p >= 1/6)")
     p.add_argument("--pages", type=int, default=MANUSCRIPT_PAGES, help="about this many pages of the form, by stride (0 = all)")
     p.add_argument("--write-jobs", action="store_true")
     p.add_argument("--write-e1-jobs", action="store_true", help=f"rows of the e1 branch over the close configurations into {JOBS_E1.name}, from the local floor 1 checkpoints")
@@ -141,6 +149,8 @@ def parse_args() -> argparse.Namespace:
 
 
 def run(args: argparse.Namespace) -> None:
+    global NULLS_V2
+    NULLS_V2 = args.nulls
     started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
     state = p1.load(args, started_at)
     if state.setdefault("measure", args.measure if not state["branches"] else "v1") != args.measure:
@@ -162,15 +172,19 @@ def run(args: argparse.Namespace) -> None:
         steps = list(kostra.steps(kostra.Device(branch)))
         if args.max_steps:
             steps = steps[: args.max_steps]
+        if args.steps is not None:
+            steps = [k for k in steps if k in args.steps]
+        folds = [("asis", "asis")] if args.folds == "asis" else [(pf, rs) for pf in kostra.SENT_PF for rs in kostra.SENT_RS]
         for k in steps:
-            for pf in kostra.SENT_PF:
-                for rs in kostra.SENT_RS:
-                    for seam, mode, prob in kostra.seam_variants():
-                        for q in ("strip", "keep"):
-                            sk = replace(branch, step=k, pf=pf, rs=rs, seam=seam, seam_mode=mode, seam_prob=prob, q=q)
-                            name = f"{pf}_{rs}_{sk.seam_name}_{q}"
-                            if standing is None or name in standing.get((key, str(k)), set()):
-                                todo.append((key, sk, name))
+            for pf, rs in folds:
+                for seam, mode, prob in kostra.seam_variants():
+                    for q in args.qs:
+                        sk = replace(branch, step=k, pf=pf, rs=rs, seam=seam, seam_mode=mode, seam_prob=prob, q=q)
+                        if args.seams is not None and sk.seam_name not in args.seams:
+                            continue
+                        name = f"{pf}_{rs}_{sk.seam_name}_{q}"
+                        if standing is None or name in standing.get((key, str(k)), set()):
+                            todo.append((key, sk, name))
 
     if args.part:
         todo = part_of(todo, args.part)
@@ -412,7 +426,7 @@ def verdict_v2(real: tuple[float, float], nulls: list[tuple[float, float]]) -> d
 
 def judge_v2(sk: kostra.Skeleton, pages: list[kostra.Page]) -> dict:
     real = measure_v2(kostra.Device(sk), sk, pages)
-    return verdict_v2(real, [measure_v2(kostra.shuffled_device(sk, seed), sk, pages) for seed in range(1, NULL_WHEELS_V2 + 1)])
+    return verdict_v2(real, [measure_v2(kostra.shuffled_device(sk, seed), sk, pages) for seed in range(1, NULLS_V2 + 1)])
 
 
 def control_v2(branch: kostra.Skeleton) -> dict:
@@ -428,7 +442,7 @@ def control_v2(branch: kostra.Skeleton) -> dict:
     key = kostra.random_key(device, letters, rng)
     settings = [rng.randrange(device.n_settings) for _ in layout]
     pages, _ = kostra.encipher(device, plant, key, letters, layout, settings, rng)
-    nulls = [measure_v2(kostra.shuffled_device(plant, seed), plant, pages) for seed in range(1, NULL_WHEELS_V2 + 1)]
+    nulls = [measure_v2(kostra.shuffled_device(plant, seed), plant, pages) for seed in range(1, NULLS_V2 + 1)]
     out = verdict_v2(measure_v2(device, plant, pages), nulls)
     others = [k for k in steps if k != k0]
     rng.shuffle(others)

@@ -1053,7 +1053,7 @@ def branches(steps_in: bool = False):
 
 
 GROUPS_ORDER = ("word", "2-4", "2", "3", "4", "1")
-READING_TAG = "_sb"  # job rows of the bench reading of 19 Oct 2026 (sh = e + s/r/d + e, open order): new names, so the queue never adopts a checkpoint of the old reading
+READING_TAG = "_s8"  # job rows of the bench reading of 19 Oct 2026 (sh = e + s/r/d + e, open order): new names, so the queue never adopts a checkpoint of the old reading
 
 
 def seam_variants() -> list[tuple[str, str, float]]:
