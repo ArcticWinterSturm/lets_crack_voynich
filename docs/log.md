@@ -236,3 +236,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - kontrola zasazeným strojem, 8 seedů × 400: prošla 4 z 8 a 5 z 8 (≥ 30/36), medián 28,5 a 32, parametrů shodných medián 8/13 a 10/16
 - blokátory kola 2 (z 24 seedů): čtyři nejčastější jádra 24, předpona × koncovka 24, návrat ob jedno 22, poslední znak jako prediktor 20, shluky 20, mimo vzorec 20, hlava slovníku 19, hapaxy 17
 - → I136 ✔ ne; rodina `docs/rodiny/stroj_slotovy.md`
+
+### 19. 10. 21:10 · Části slov z položek kola (`wheel_part_gate.py`, `wheel_part_gate_run.txt`; Claude)
+- rukopis A 11 630 tokenů, B 25 884; tři části neprázdné 0,218 / 0,281; jader 628 / 840 typů, začátků 6, koncovek 15
+- pokrytí slov celým kolem, přesně / kanon / dvojice: A 0,334 / 0,336 / 0,485, nula 0,359 / 0,365 / 0,523; B 0,363 / 0,363 / 0,433, nula 0,402 / 0,406 / 0,477 (100 losů, z −0,5 až −1,0)
+- přihrádky (kolo, kanon): začátky typ/tok 0,667 / 0,812 A, 0,673 B; jádra 0,032 / 0,431 A, 0,026 / 0,601 B (nula tok 0,448 / 0,615); koncovky 0,333 / 0,512 A, 0,527 B; dvojicí koncovky 0,600 / 0,880 A, 0,689 B
+- chybějící jádra: `kee` 1 206 A / 951 B, `eeo`, `eee`, `pee`, `ke`, `eekee`, `ai`
+- prstenec 3: A 0,277 proti 0,151 (z 2,2), dvojicí 0,345 proti 0,164 (z 2,8); B z 1,6 až 1,7; ostatní prstence na nule
+- kontrola: zasazený stroj 1,000 (jedna položka i dvojice), s 5 % šumu 0,910 / 0,894 / 0,857
+- → I137 ✔ ne; položka jako text části neprojde, jen jako výběr

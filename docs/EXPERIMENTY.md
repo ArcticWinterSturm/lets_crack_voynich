@@ -1495,6 +1495,16 @@ Otázka: napíše nějaký malý stroj, který nese otevřený text (stará fran
 
 **Soubory:** `scripts/wheel_assembly.py`, `scripts/wheel_assembly_summary.py`, `tests/test_wheel_assembly.py`, `data/wheel_assembly_run.txt`, `data/wheel_assembly_summary_run.txt`, [rodina](rodiny/stroj_slotovy.md), FAKTA I136.
 
+### Části slov z položek kola: kolo nenapíše víc než zamíchané kolo (I137)
+
+Otázka (brána nové jednotky „část slova ↔ položka kola“ místo „písmeno ↔ položka“, bez lámání): dá se inventář začátků, jader a koncovek rukopisu (`word_parts.split`, opatrný přepis se sloučenými volnými tvary, podoby A a B zvlášť) poskládat z textů položek kola? Tři úrovně: přesně (volné tvary sloučené na obou stranách), po kanonu abecedy (`canon_alphabet.to_wheel`), kanon nebo dvě sousední položky téhož prstence. Pokrytí slova = podíl tokenů, jejichž každá neprázdná část je v inventáři (horní mez, kolik knihy taková jednotka napíše). Nula: glyfy každého prstence slité, zamíchané a rozdané zpět do položek se zachováním délek (rodina `a` jako jeden znak), 100 losů. Kontrola: rukopis přešifrovaný strojem s touto jednotkou (typ části → položka kola).
+
+**Výsledek: ne.** Celé kolo pokryje slov A 0,334 / 0,336 / 0,485 (přesně / kanon / dvojice) při nule 0,359 / 0,365 / 0,523 (±0,05 až 0,08), B 0,363 / 0,363 / 0,433 při nule 0,402 / 0,406 / 0,477, tedy pod nulou; kontrola 1,000, s 5 % zašuměných glyfů 0,857 až 0,910. Po přihrádkách (kolo, kanon): začátky 4 ze 6 typů (chybí `q`, `qo`), tokenů 0,812 A / 0,673 B; jádra typů 0,032 / 0,026, tokenů 0,431 / 0,601 jen díky jednoznakovým `k`, `ch`=`sh` (nula 0,448 / 0,615); koncovky typů 0,333, tokenů 0,512 / 0,527 (dvojicí 0,880 / 0,689); kolo nenese `kee` (`ckh`, `kch`; 1 206 A, 951 B), `eeo`, `eee`, `pee`, `ke`, `eekee`, koncovky `edy`, `eey`, `ey`. Jediný prstenec nad nulou je 3 (A 0,277 proti 0,151, z 2,2; dvojicí 0,345, z 2,8; B z 1,6), slabé.
+
+**Meze:** rozklad je pevný `word_parts` (šest začátků, patnáct koncovek); jen texty položek, ne poloha ani výpisy programů (`half`, `first2`…); dvojice jen sousedé v prstenci; všechny tři části musí sedět, jinak se slovo nepočítá; tři části neprázdné má jen 0,218 A / 0,281 B tokenů.
+
+**Soubory:** `scripts/wheel_part_gate.py`, `tests/test_wheel_part_gate.py`, `data/wheel_part_gate_run.txt`, FAKTA I137.
+
 ### Síto faktů
 **Výsledek:** **platí.** Obě půlky Voynichu B projdou 21 z 21 faktů, prostá italština 2.
 
