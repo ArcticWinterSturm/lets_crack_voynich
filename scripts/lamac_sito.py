@@ -572,9 +572,9 @@ def first_words(text: metrics.Text, n_words: int) -> metrics.Text:
 
 
 def plain_words(lang: Language, n_words: int, rng: random.Random) -> list[str]:
-    words = list(lang.held_out)
+    words = lang.held_out
     if len(words) <= n_words:
-        return words
+        return list(words)
     start = rng.randrange(len(words) - n_words)
     return words[start : start + n_words]
 

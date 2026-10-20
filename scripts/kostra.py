@@ -556,8 +556,7 @@ def shape(pages: list[Page]) -> list[list[list[int]]]:
 
 def plain_letters(lang: Language, n_letters: int, rng: random.Random) -> str:
     """Running plain text of the language's held-out words, spaces dropped, from a random place."""
-    words = list(lang.held_out)
-    stream = "".join(words)
+    stream = "".join(lang.held_out)
     if len(stream) <= n_letters:
         return stream
     start = rng.randrange(len(stream) - n_letters)
@@ -566,10 +565,11 @@ def plain_letters(lang: Language, n_letters: int, rng: random.Random) -> str:
 
 def plain_text(lang: Language, n_letters: int, rng: random.Random) -> str:
     """Running plain text with its spaces (whole words, at most WORD_LETTERS letters each), about n_letters letters, from a random place."""
-    words = [w[:WORD_LETTERS] for w in lang.held_out]
+    words = lang.held_out
     start = rng.randrange(max(1, len(words)))
     out, total = [], 0
-    for w in words[start:] + words[:start]:
+    for i in range(len(words)):
+        w = words[(start + i) % len(words)][:WORD_LETTERS]
         out.append(w)
         total += len(w)
         if total >= n_letters:
