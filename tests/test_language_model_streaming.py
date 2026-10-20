@@ -1,5 +1,6 @@
 import math
 import pytest
+import random
 from pathlib import Path
 from language_model import ioc
 from collections import Counter
@@ -28,6 +29,7 @@ class OldLanguage(Language):
         self.silent_name = silent
         self.silent = frozenset()
         self.silent = self._silent_set(silent, held_out_from)
+        self._control_bits = {}
         words = self._words(exclude=held_out_from)
         if not words:
             raise ValueError(f"no words for group {group!r} in period/")
@@ -123,6 +125,23 @@ def test_streaming_loader_cuts_inside_a_line(corpus: Path) -> None:
     assert cut not in line_ends
     assert len(lang.held_out) == line_ends[-1] - cut
     assert lang.n_uni == sum(len(w) for w in lang._words()[:cut])
+
+
+@pytest.mark.parametrize("kwargs", [{}, {"fold": "medieval"}, {"fold": "medieval", "silent": "vowels"}, {"fold": "medieval", "silent": "top2"}])
+def test_training_text_is_the_models_training_words(corpus: Path, kwargs: dict) -> None:
+    model = OldLanguage("grp", **kwargs)
+    words = model._words()
+
+    assert Language.training_text("grp", **kwargs) == "".join(words[: len(words) - len(model.held_out)])
+
+
+def test_control_bits_are_the_bits_of_the_control_kept_per_arguments(corpus: Path) -> None:
+    lang = Language("grp", "medieval")
+    bits = lang.bits(lang.control(7, random.Random(3)))
+
+    assert lang.control_bits(7, 3) == bits
+    assert lang._control_bits == {(7, 3): bits}
+    assert lang.control(10**6, random.Random(3)) == [s for w in lang.held_out for s in w]
 
 
 def test_streaming_loader_fails_on_an_empty_held_out_file(corpus: Path) -> None:

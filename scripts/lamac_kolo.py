@@ -359,7 +359,7 @@ class WheelJob(lamac.Job):
         self.classes = classes
         super().__init__(args, lang, drop_cost)
         self.pages: list[list[int]] | None = None
-        self.floor = lang.bits(lang.control(20000, random.Random(1)))
+        self.floor = lang.control_bits(20000, 1)
         self.name = f"kolo_{args.mode}_step{'x' if args.step < 0 else args.step}" + ("" if args.row12 == "r" else f"_row12{args.row12}") + ("" if args.state == "states64" else f"_{args.state}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
 
     def anneal_wheel(self, name: str, items: list, n_states: int, classes: dict[int, int], wheel: Wheel, floor: float) -> tuple[float, list[int], dict, WheelScorer]:

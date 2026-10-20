@@ -37,6 +37,7 @@ import math
 import random
 import re
 import sys
+import itertools
 import unicodedata
 from collections import Counter
 from pathlib import Path
@@ -99,6 +100,43 @@ class Language:
         """`held_out_from` names one file of period/ (its stem): that file is never trained on and its whole text is
         the held-out text, so a control can be drawn from another genre than the model is trained on. `silent`: the
         classes the plain text never writes (see the module)."""
+        self._set_reading(group, fold, held_out_from, silent)
+        self._control_bits: dict[tuple[int, int], float] = {}
+        n_words = sum(len(words) for words in self._written_words_by_line(exclude=held_out_from))
+        if not n_words:
+            raise ValueError(f"no words for group {group!r} in period/")
+        if held_out_from:
+            cut = n_words
+            self.held_out = [sys.intern(w) for w in self._words(only=held_out_from)]
+            if not self.held_out:
+                raise ValueError(f"no words in period/{held_out_from}.txt")
+        else:
+            cut = int(n_words * (1 - HELD_OUT))
+            self.held_out = []
+        self._count_training_text(cut, min_word, max_word)
+
+    @classmethod
+    def training_text(cls, group: str, fold: dict[str, str] | str = "none", silent: str = "none") -> str:
+        """
+        The training words of the group joined into one string, as a model of the same group, fold and silent set
+        trains on them (everything before its held-out tail), read line by line without counting anything.
+        """
+        reader = cls.__new__(cls)
+        reader._set_reading(group, fold, None, silent)
+        n_words = sum(len(words) for words in reader._written_words_by_line())
+        if not n_words:
+            raise ValueError(f"no words for group {group!r} in period/")
+        cut = int(n_words * (1 - HELD_OUT))
+        lines, seen = [], 0
+        for words in reader._written_words_by_line():
+            if seen >= cut:
+                break
+            lines.append("".join(words[: cut - seen]))
+            seen += len(words)
+        return "".join(lines)
+
+    def _set_reading(self, group: str, fold: dict[str, str] | str, held_out_from: str | None, silent: str) -> None:
+        """How the text of the group is read: its files, the fold and the silent classes."""
         self.group = group
         self.fold = FOLDS[fold] if isinstance(fold, str) else dict(fold)
         self.fold_name = fold if isinstance(fold, str) else "custom"
@@ -106,18 +144,6 @@ class Language:
         self.silent_name = silent
         self.silent: frozenset[str] = frozenset()
         self.silent = self._silent_set(silent, held_out_from)
-        n_words = sum(len(words) for words in self._written_words_by_line(exclude=held_out_from))
-        if not n_words:
-            raise ValueError(f"no words for group {group!r} in period/")
-        if held_out_from:
-            cut = n_words
-            self.held_out = self._words(only=held_out_from)
-            if not self.held_out:
-                raise ValueError(f"no words in period/{held_out_from}.txt")
-        else:
-            cut = int(n_words * (1 - HELD_OUT))
-            self.held_out = []
-        self._count_training_text(cut, min_word, max_word)
 
     def _count_training_text(self, cut: int, min_word: int, max_word: int) -> None:
         """
@@ -134,7 +160,7 @@ class Language:
         for words in self._written_words_by_line(exclude=self.held_out_from):
             train = words[: max(0, cut - seen)]
             if len(train) < len(words):
-                self.held_out.extend(words[len(train):])
+                self.held_out.extend(map(sys.intern, words[len(train):]))
             seen += len(words)
             if not train:
                 continue
@@ -253,11 +279,19 @@ class Language:
 
     def control(self, n: int, rng: random.Random) -> list[str]:
         """n symbols of held-out text of the language, as a stream without spaces."""
-        stream = [s for w in self.held_out for s in w]
-        if len(stream) <= n:
-            return stream
-        start = rng.randrange(len(stream) - n)
-        return stream[start:start + n]
+        total = sum(map(len, self.held_out))
+        symbols = (s for w in self.held_out for s in w)
+        if total <= n:
+            return list(symbols)
+        start = rng.randrange(total - n)
+        return list(itertools.islice(symbols, start, start + n))
+
+    def control_bits(self, n: int, seed: int) -> float:
+        """`bits(control(n, Random(seed)))`, kept per arguments: a job asks for the same floor for every program."""
+        key = (n, seed)
+        if key not in self._control_bits:
+            self._control_bits[key] = self.bits(self.control(n, random.Random(seed)))
+        return self._control_bits[key]
 
     def __repr__(self) -> str:
         silent = f", silent={self.silent_name!r}" if self.silent else ""

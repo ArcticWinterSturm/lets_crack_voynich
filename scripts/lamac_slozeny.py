@@ -256,7 +256,7 @@ class ComposedJob(lamac.Job):
         self.device = device
         self.classes = classes
         super().__init__(args, lang, drop_cost)
-        self.floor = lang.bits(lang.control(20000, random.Random(1)))
+        self.floor = lang.control_bits(20000, 1)
         rings = "x" if args.rings is None else "".join(str(r) for r in args.rings)
         self.name = f"slozeny_{rings}" + ("" if args.row12 == "r" else f"_row12{args.row12}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
 

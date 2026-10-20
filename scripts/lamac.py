@@ -785,7 +785,7 @@ class Job:
         self.lang = lang
         self.drop_cost = drop_cost
         self.drop_weight = None
-        self.floor = lang.bits(lang.control(20000, random.Random(1)))
+        self.floor = lang.control_bits(20000, 1)
         self.path = args.checkpoint
         if getattr(args, "phase", None):
             args.part = args.phase.split(":")[0]

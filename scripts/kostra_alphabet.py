@@ -121,6 +121,8 @@ NULL_WHEELS = 2
 MARGIN = 0.05
 RIGHT = 0.30
 HAND_LETTERS = 300
+# np.bincount copies its input to int64: counting the stream by chunks keeps that copy small
+BIGRAM_CHUNK = 1 << 20
 CONTROL_PAGES = 20
 TOP = 20
 N_OFFSETS = 68
@@ -192,9 +194,7 @@ def alphabets() -> list[str]:
 @lru_cache(maxsize=8)
 def training_stream(lang: str, silent: str = "none") -> str:
     """The training words of the language without its silent set, and without its held-out text (the control's plain text is drawn from that)."""
-    model = Language(lang, "medieval", silent=silent)
-    words = model._words()
-    return "".join(words[: len(words) - len(model.held_out)])
+    return Language.training_text(lang, "medieval", silent)
 
 
 @lru_cache(maxsize=256)
@@ -206,9 +206,15 @@ def bigram_arrays(lang: str, alphabet: str, silent: str = "none") -> tuple[np.nd
     for c in set(stream):
         target = c if c in alphabet else MERGES.get(c)
         table[ord(c)] = chr(alphabet.index(target)) if target and target in alphabet else None
-    codes = np.frombuffer(stream.translate(table).encode("latin-1"), dtype=np.uint8).astype(np.int64)
-    starts = np.bincount(codes, minlength=n).astype(float)
-    pairs = np.bincount(codes[:-1] * n + codes[1:], minlength=n * n).reshape(n, n).astype(float)
+    codes = np.frombuffer(stream.translate(table).encode("latin-1"), dtype=np.uint8)
+    starts = np.zeros(n, dtype=np.int64)
+    pairs = np.zeros(n * n, dtype=np.int64)
+    for at in range(0, len(codes), BIGRAM_CHUNK):
+        piece = codes[at:at + BIGRAM_CHUNK + 1]
+        starts += np.bincount(piece[:BIGRAM_CHUNK], minlength=n)
+        pairs += np.bincount(piece[:-1].astype(np.uint16) * n + piece[1:], minlength=n * n)
+    starts = starts.astype(float)
+    pairs = pairs.reshape(n, n).astype(float)
     start = -np.log2((starts + 0.5) / (starts.sum() + 0.5 * n))
     pair = -np.log2((pairs + 0.5) / (pairs.sum(axis=1, keepdims=True) + 0.5 * n))
     return start, pair
