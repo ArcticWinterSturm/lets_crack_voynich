@@ -50,7 +50,14 @@ Plant        `--plant "k3 prev whole + next next proj_above"`: the control. The 
              from a generator of their own, so the plain text, the key, the turns and the errors stay those of
              F = 0 (with prevword the turn follows the last unit as written, so after a foreign last unit the
              turns and the draws go their own way), and F = 0 is the plant as before bit by bit. The tag carries
-             F (for40 for 0.4).
+             F (for40 for 0.4). That replaces letters: at F 0.7 the plain text keeps 30 % of them and no language
+             model reads it (20 Oct: the plant's letters cost 3.93 bits a piece, the price of a drop 3.92).
+             --plant-foreign-mode insert (tag ins70 for 0.7): the scribe's nulls between the enciphered letters,
+             the plain text whole. After every letter's piece a geometric number of chunks, the next one with
+             probability F (F / (1 - F) chunks a letter on average, so F of the output's pieces are foreign; F
+             under 1); a chunk as above (as many units as the piece just written, at its turn, the same source and
+             redraw). With prevword the turn of the next word follows the last unit as written, which is a null
+             in about F of the words; the scribe turns by the null, the reader too.
 Turns        (s2) not annealed: per page the offset under which the program writes most of the page's pieces,
              a line's turn the offset plus its order on the page (coverage_turns; the null finds its own). The key
              alone is annealed on the pieces read as item signs (anneal_at_coverage_turns).
@@ -134,7 +141,8 @@ from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
 
 OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "rev", "indword"}
-FOREIGN_SEGMENT = re.compile(r"for\d+")
+FOREIGN_SEGMENT = re.compile(r"(?:for|ins)\d+")
+FOREIGN_MODE_SEGMENT = {"replace": "for", "insert": "ins"}
 FOREIGN_TRIES = 200
 RULE_SEGMENT = {"indicator": "ind", "prevword": "prevword"}
 ROW_SAME_PLACE = {"p": "f"}
@@ -156,10 +164,11 @@ def main() -> None:
     planted_key: dict[str, tuple[int, ...]] = {}
     if args.plant:
         planted = sito.parse_program(args.plant)
+        nulls = foreign_pieces_of(args, wheel, planted, lines)
         if rule:
-            lines, planted_key, _ = planted_lines_by_rule(wheel, planted, lines, lang, random.Random(1011), args.cells, rule, args.plant_errors, args.plant_foreign)
+            lines, planted_key, _ = planted_lines_by_rule(wheel, planted, lines, lang, random.Random(1011), args.cells, rule, args.plant_errors, nulls)
         else:
-            lines, planted_key = planted_lines(wheel, planted, pages, lines, lang, random.Random(1011), args.cells, args.plant_foreign)
+            lines, planted_key = planted_lines(wheel, planted, pages, lines, lang, random.Random(1011), args.cells, nulls)
         mine = [(planted, None)] + [(prog, key) for prog, key in mine if str(prog) != args.plant]
     text = [[word_readings(w, reading) for w in words] for words in lines]
     rel: list[list[int | None]] | None = None
@@ -172,7 +181,7 @@ def main() -> None:
     source = f"the language {args.lang} enciphered by {args.plant}" if args.plant else f"hand {args.hand}"
     turned = f"turn per {args.state}" if not rule else f"{describe_rule(rule)}, {sum(t is not None for row in rel for t in row) / max(1, n_words):.0%} of the words with a turn"
     errors = f", scribe's errors {args.plant_errors:.0%} of the chunks" if args.plant and args.plant_errors else ""
-    errors += f", {args.plant_foreign:.0%} of the pieces foreign (manuscript chunks the program does not write at the turn)" if args.plant_foreign else ""
+    errors += f", {args.plant_foreign:.0%} of the pieces foreign ({args.plant_foreign_mode}: manuscript chunks the program does not write at the turn)" if args.plant_foreign else ""
     print(f"{source}{errors}: {len(text)} lines on {len(set(pages))} pages, {n_words} words, {n_glyphs} glyphs, {n_readings / max(1, n_words):.2f} readings per word (sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}); tables {n_tables} in all, {len(mine)} in this shard; language {args.lang}; {args.moves} moves per program, {turned}")
     sys.stdout.flush()
     if args.checkpoint:
@@ -398,20 +407,19 @@ def word_readings(written: str, reading: Reading | None) -> tuple[tuple[str, ...
     return fp.piece_readings(written, "bench", reading.order, "units", reading.merge_pf)
 
 
-def planted_lines(wheel: wp.Wheel, prog: wp.Program, pages: list[str], lines: list[list[str]], lang: Language, rng: random.Random, cells: str = "sign", foreign: float = 0.0) -> tuple[list[list[str]], dict[str, tuple[int, ...]]]:
+def planted_lines(wheel: wp.Wheel, prog: wp.Program, pages: list[str], lines: list[list[str]], lang: Language, rng: random.Random, cells: str = "sign", nulls: ForeignPieces | None = None) -> tuple[list[list[str]], dict[str, tuple[int, ...]]]:
     """
     The control text as written (see Plant in the module): the sample's lines, as many words each, filled with
     the language enciphered by `prog`, the turn of a line its page's random offset plus its order on the page.
     The key by use (cell_key): a letter is a cell of the start ring, a sign (cells sign) or an item (cells item,
     the sieve's key); every occurrence of the letter starts from one of the cell's items that writes at the turn,
     drawn when there are several. Letters without a cell are dropped, so are words that come out empty; a line is
-    kept even then, so the order of the lines on a page stays the turn. `foreign` the share of the pieces put
-    aside for manuscript chunks the program does not write at the turn (ForeignPieces). Returns the lines and the
-    key (letter -> the items of its cell).
+    kept even then, so the order of the lines on a page stays the turn. `nulls` put manuscript chunks the program
+    does not write at the turn instead of pieces or between them (ForeignPieces). Returns the lines and the key
+    (letter -> the items of its cell).
     """
     plain = sito.plain_words(lang, sum(len(line) for line in lines), rng)
     key = sito.keys_for(wheel, prog, plain, 0, rng)[0] if cells == "item" else cell_key(wheel, prog, plain)
-    nulls = ForeignPieces(wheel, prog, lines, foreign) if foreign else None
     offsets: dict[str, int] = {}
     on_page: Counter[str] = Counter()
     out, at = [], 0
@@ -443,9 +451,9 @@ def cell_key(wheel: wp.Wheel, prog: wp.Program, plain: list[str]) -> dict[str, t
 
 
 def written_piece(wheel: wp.Wheel, prog: wp.Program, items: tuple[int, ...], turn: int, rng: random.Random, nulls: ForeignPieces | None) -> str:
-    """The piece of one letter as the scribe writes it: enciphered, then put aside for a foreign chunk by `nulls`."""
+    """The piece of one letter as the scribe writes it: enciphered, then put aside for foreign chunks or followed by them (`nulls`)."""
     piece = enciphered(wheel, prog, items, turn, rng)
-    return nulls.instead_of(piece, turn) if nulls and piece else piece
+    return nulls.write(piece, turn) if nulls and piece else piece
 
 
 def enciphered(wheel: wp.Wheel, prog: wp.Program, items: tuple[int, ...], turn: int, rng: random.Random) -> str:
@@ -456,7 +464,7 @@ def enciphered(wheel: wp.Wheel, prog: wp.Program, items: tuple[int, ...], turn: 
     return wheel.run(prog, rng.choice(writing), turn) if writing else ""
 
 
-def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[str]], lang: Language, rng: random.Random, cells: str, rule: TurnRule, errors: float = 0.0, foreign: float = 0.0) -> tuple[list[list[str]], dict[str, tuple[int, ...]], list[list[str]]]:
+def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[str]], lang: Language, rng: random.Random, cells: str, rule: TurnRule, errors: float = 0.0, nulls: ForeignPieces | None = None) -> tuple[list[list[str]], dict[str, tuple[int, ...]], list[list[str]]]:
     """
     The control text of a rule of turns (see Turns in the module), as the scribe writes it: one offset of the beak
     for the text; per line a random row letter (INDICATOR_LETTERS) as the indicator, glued to the line's first
@@ -466,8 +474,8 @@ def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[st
     the last unit of the word just written + step, the wheel left where it is when that unit is no row sign
     (prevword). A chunk that writes nothing is no word and turns nothing. `errors` per chunk, split evenly: a
     wrong letter in the chunk, the chunk left out (the wheel turned as if written), the wheel slipped a click
-    (for the rest of the line with the indicator, for that word with prevword). `foreign` the share of the
-    pieces put aside for manuscript chunks the program does not write at the turn (ForeignPieces); prevword then
+    (for the rest of the line with the indicator, for that word with prevword). `nulls` put manuscript chunks
+    the program does not write at the turn instead of pieces or between them (ForeignPieces); prevword then
     follows the last unit as written, foreign or not. Returns the lines, the key and the plain chunks per line (a
     chunk left out in brackets).
     """
@@ -476,7 +484,6 @@ def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[st
     key = sito.keys_for(wheel, prog, plain, 0, rng)[0] if cells == "item" else cell_key(wheel, prog, plain)
     letters_of_key = sorted(key)
     places = row_places(wheel.rings)
-    nulls = ForeignPieces(wheel, prog, lines, foreign) if foreign else None
     offset = rng.randrange(kolo.TURNS)
     out, plain_out, at = [], [], 0
     for line in lines:
@@ -528,6 +535,11 @@ def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[st
         out.append(words)
         plain_out.append(said)
     return out, key, plain_out
+
+
+def foreign_pieces_of(args: argparse.Namespace, wheel: wp.Wheel, prog: wp.Program, lines: list[list[str]]) -> ForeignPieces | None:
+    """The plant's foreign pieces of the run (--plant-foreign, --plant-foreign-mode) drawn from the manuscript `lines`, or None."""
+    return ForeignPieces(wheel, prog, lines, args.plant_foreign, args.plant_foreign_mode) if args.plant_foreign else None
 
 
 def item_cells(wheel: wp.Wheel | None, prog: wp.Program | None, cells: str) -> list[str]:
@@ -669,6 +681,7 @@ def add_turn_arguments(p: argparse.ArgumentParser) -> None:
     p.add_argument("--min-turn-cover", type=float, default=0.0, help="skip a program writing fewer of the pieces at the rule's turns (best offset) before any anneal")
     p.add_argument("--plant-errors", type=float, default=0.0, help="the plant of a rule with the scribe's errors: this share of the chunks a wrong letter, left out, or a slipped click")
     p.add_argument("--plant-foreign", type=float, default=0.0, help="the plant written by the program only in part: this share of its pieces a chunk of the manuscript the program does not write at the turn, carrying no letter (tag segment for<F*100>)")
+    p.add_argument("--plant-foreign-mode", choices=("replace", "insert"), default="replace", help="replace: a foreign chunk instead of a letter's piece (tag for<F*100>); insert: foreign chunks between the letters' pieces, F of the output, the plain text whole (tag ins<F*100>)")
 
 
 def turn_error(args: argparse.Namespace) -> str | None:
@@ -683,6 +696,8 @@ def turn_error(args: argparse.Namespace) -> str | None:
         return "--plant-foreign belongs to --plant"
     if not 0 <= args.plant_foreign <= 1 or abs(args.plant_foreign * 100 - round(args.plant_foreign * 100)) > 1e-9:
         return "--plant-foreign is a share from 0 to 1 in hundredths"
+    if args.plant_foreign_mode == "insert" and not 0 < args.plant_foreign < 1:
+        return "--plant-foreign-mode insert needs --plant-foreign above 0 and under 1"
     return None
 
 
@@ -700,7 +715,7 @@ def tag_error(args: argparse.Namespace) -> str | None:
     if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"} and steps == parts & steps and foreign == parts & foreign:
         return None
     options = f"--sh {args.sh}{'' if args.sh == 'glyph' else f' --bench-order {args.bench_order}'}{' --merge-pf' if args.merge_pf else ''} --foreign {args.foreign} --cells {args.cells} --cap {args.cap} --turns {args.turns}"
-    options += f" --plant-foreign {args.plant_foreign}" if getattr(args, "plant_foreign", 0) else ""
+    options += f" --plant-foreign {args.plant_foreign} --plant-foreign-mode {args.plant_foreign_mode}" if getattr(args, "plant_foreign", 0) else ""
     return f"{options} needs a --tag with exactly these parts: {', '.join(sorted(parts))} (e.g. shbench_open_s2_cap2, shbench_open_s2_cap1, shglyph_s2_cap2, shbench_open_s2_cap1_ind_k2, shbench_open_s2_cap1_prevword_km1), so every reading, score, cap and rule of turns has its own job and checkpoint"
 
 
@@ -708,7 +723,7 @@ def required_tag_parts(args: argparse.Namespace) -> set[str]:
     """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score s2, the cap (cap1, cap2), mergepf, keepforeign and cellitem when asked, the plant's foreign share (for40), and a rule of turns (ind or prevword, k<step>, rev, indword)."""
     parts = {f"sh{args.sh}", "s2", f"cap{args.cap}"} | (set() if args.sh == "glyph" else {args.bench_order})
     if getattr(args, "plant_foreign", 0):
-        parts.add(f"for{round(args.plant_foreign * 100)}")
+        parts.add(f"{FOREIGN_MODE_SEGMENT[args.plant_foreign_mode]}{round(args.plant_foreign * 100)}")
     parts |= ({"mergepf"} if args.merge_pf else set()) | ({"keepforeign"} if args.foreign == "keep" else set()) | ({"cellitem"} if args.cells == "item" else set())
     if getattr(args, "turns", "coverage") == "coverage":
         return parts
@@ -823,22 +838,32 @@ class ProgramDevice:
 
 class ForeignPieces:
     """
-    The plant's pieces the program does not write (see Plant in the module): a share of them put aside, each for a
-    run of as many units out of a random word of the sample's manuscript lines that the program does not write at
-    the piece's turn, a unit shorter while no such run turns up. Its own generator, so the plant's draws stay those without it.
+    The plant's pieces the program does not write (see Plant in the module): a run of as many units as a letter's
+    piece out of a random word of the sample's manuscript lines that the program does not write at the piece's turn,
+    a unit shorter while no such run turns up; with mode replace a share of the pieces put aside for one, with
+    insert a geometric number after every piece (the next with probability `share`). Its own generator, so the
+    plant's draws stay those without it.
     """
 
-    def __init__(self, wheel: wp.Wheel, prog: wp.Program, lines: list[list[str]], share: float, seed: int = 1013):
+    def __init__(self, wheel: wp.Wheel, prog: wp.Program, lines: list[list[str]], share: float, mode: str = "replace", seed: int = 1013):
         self.share = share
+        self.mode = mode
         self.rng = random.Random(seed)
         self.device = ProgramDevice(wheel, prog, table_key(wheel, prog), Reading())
         self.words = [units for line in lines for w in line if (units := canon.UNIT.findall(w))]
 
-    def instead_of(self, piece: str, turn: int) -> str:
-        """The piece, or with the share a manuscript chunk of as many units (a unit fewer while no such run will do) that no piece written at the turn is in."""
-        if self.rng.random() >= self.share:
-            return piece
+    def write(self, piece: str, turn: int) -> str:
+        """A letter's piece as written: replace puts it aside with the share for a chunk, insert follows it with chunks while a draw falls under the share."""
+        if self.mode == "replace":
+            return piece if self.rng.random() >= self.share else self.chunk(piece, turn)
 
+        out = piece
+        while self.rng.random() < self.share:
+            out += self.chunk(piece, turn)
+        return out
+
+    def chunk(self, piece: str, turn: int) -> str:
+        """A manuscript chunk of as many units as the piece (a unit fewer while no such run will do) that no piece written at the turn is in."""
         written = self.device.by_turn[turn % kolo.TURNS]
         for n in range(len(canon.UNIT.findall(piece)), 0, -1):
             long_enough = [w for w in self.words if len(w) >= n]
