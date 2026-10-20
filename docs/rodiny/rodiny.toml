@@ -18,6 +18,86 @@
 # --- hrubá síla (lamac_hruba.py): tag = čtení + skóre s2 + cap, nepovinně pravidlo otáčení ---
 
 [[family]]
+id = "hruba_s3_plant"
+pattern = '^hruba_plant_\d+of\d+_.*_s3_'
+title = "hruba s3 · controls"
+description = "brute force s3 controls, the plant in the manuscript's shape"
+writeup = "hruba_sila"
+status = "control"
+note = "Score s3 ranked by gain_diff (nsh), 18 pages (s18), the plant in the manuscript's shape (msh): it must come out first (FOUND, rank 1)."
+numbers = true
+
+[[family]]
+id = "hruba_s3_prevword_k0"
+pattern = '^hruba_\d+of\d+_.*_s3_cap1_prevword_k0_nsh_s18$'
+title = "hruba s3 · prev word · step 0"
+description = "brute force s3, last unit of the previous word sets the turn, step 0"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevword_k0_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_prevword_k0_rev"
+pattern = '^hruba_\d+of\d+_.*_s3_cap1_prevword_k0_rev_nsh_s18$'
+title = "hruba s3 · prev word · step 0 · rev"
+description = "brute force s3, last unit of the previous word sets the turn, step 0, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevword_k0_rev_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_prevword_k1"
+pattern = '^hruba_\d+of\d+_.*_s3_cap1_prevword_k1_nsh_s18$'
+title = "hruba s3 · prev word · step +1"
+description = "brute force s3, last unit of the previous word sets the turn, step +1"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevword_k1_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_prevword_k1_rev"
+pattern = '^hruba_\d+of\d+_.*_s3_cap1_prevword_k1_rev_nsh_s18$'
+title = "hruba s3 · prev word · step +1 · rev"
+description = "brute force s3, last unit of the previous word sets the turn, step +1, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevword_k1_rev_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_prevword_km1"
+pattern = '^hruba_\d+of\d+_.*_s3_cap1_prevword_km1_nsh_s18$'
+title = "hruba s3 · prev word · step −1"
+description = "brute force s3, last unit of the previous word sets the turn, step −1"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevword_km1_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_prevword_km1_rev"
+pattern = '^hruba_\d+of\d+_.*_s3_cap1_prevword_km1_rev_nsh_s18$'
+title = "hruba s3 · prev word · step −1 · rev"
+description = "brute force s3, last unit of the previous word sets the turn, step −1, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevword_km1_rev_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3"
+pattern = '^hruba_\d+of\d+_.*_s3_'
+title = "hruba s3 · other"
+description = "brute force s3, rules and settings the rows above do not name"
+writeup = "hruba_sila"
+status = "reads"
+note = "Score s3 (gain per written piece over the regrouped null)."
+numbers = true
+
+[[family]]
 id = "hruba_plant_ind"
 pattern = '^hruba_plant_\d+of\d+_.*_s2_.*_ind(word)?(_|$)'
 title = "hruba · controls · indicator"
