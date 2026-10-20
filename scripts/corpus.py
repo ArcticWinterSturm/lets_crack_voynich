@@ -715,7 +715,7 @@ def vocabulary(words: list[Word]) -> str:
 def tokens() -> tuple[Token, ...]:
     lines = TABLE.read_text().splitlines()
     kinds = [f.type for f in fields(Token)]
-    return tuple(Token(*(int(value) if kind == "int" else value for kind, value in zip(kinds, line.split("\t")))) for line in lines[1:])
+    return tuple(Token(*(int(value) if kind == "int" else sys.intern(value) for kind, value in zip(kinds, line.split("\t")))) for line in lines[1:])
 
 
 def words_of(token: Token, layers: tuple[str, ...]) -> list[Word]:
@@ -796,7 +796,7 @@ def paragraph_tokens(language: str | None = None, hands: str | None = None, page
     return out
 
 
-@dataclass
+@dataclass(slots=True)
 class Token:
     page: str
     locus: str
