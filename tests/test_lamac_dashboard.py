@@ -390,6 +390,19 @@ def test_families_in_run_order_with_topics_hosts_and_progress(page):
     assert "manuscript: 0 composing configs in 0 programs over 1 texts · nulls: 2 configs over 2 texts (1 with any)" in section
 
 
+def test_families_sort_running_first_then_next_in_queue_order_then_the_rest():
+    rows = [
+        FamilyRow("finished", done={"a"}),
+        FamilyRow("waits_later", waiting=Counter(cpu=2), first=7),
+        FamilyRow("parked", waiting=Counter(skipped=1)),
+        FamilyRow("waits_sooner", waiting=Counter(cpu=1), first=3),
+        FamilyRow("runs_and_waits", running=Counter(vps=1), waiting=Counter(cpu=1), first=12),
+        FamilyRow("runs", running=Counter(vps=1)),
+    ]
+    ranked = [r.key for r in sorted(rows, key=lamac_dashboard.family_rank)]
+    assert ranked == ["runs_and_waits", "runs", "waits_sooner", "waits_later", "finished", "parked"]
+
+
 def test_a_topic_beyond_the_peek_window_is_counted_and_said(data, monkeypatch):
     view = fake_view()
     view.counts["topics"]["cpu"]["visible"] = 7

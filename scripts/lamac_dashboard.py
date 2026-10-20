@@ -736,8 +736,8 @@ def job_row(r: Row) -> str:
 
 def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str], notes: list[str], rates: dict[str, float], store_jobs: list[str], summaries: Summaries) -> str:
     """
-    The queue by topic in run order, then one table row per active family (running or waiting), in the order
-    the runners get to it, with the numbers of its checkpoints so far under it; the finished families folded below.
+    The queue by topic in run order, then one table row per active family (running or waiting): the running ones first,
+    then the ones next in the queue in the order the runners get to them, with the numbers of its checkpoints so far under it; the finished families folded below.
     """
     topics = view.counts.get("topics", {})
     by_topic = " · ".join(f"{esc(t)} {topics[t].get('visible', 0)}" + (f" ({topics[t]['in_flight']} in flight)" if topics[t].get("in_flight") else "") for t in order if t in topics)
@@ -763,10 +763,16 @@ def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str],
 
 
 def family_rank(r: FamilyRow) -> tuple:
-    """When the runners get to the family: by its first waiting message; running with nothing waiting after those, parked last."""
+    """
+    Running families first (those with something waiting too by their queue place), then the ones next in the queue
+    by the place of their first waiting message (`first`: topics in `voynich/priorita` order, then queue order),
+    then the rest (parked, finished) by key.
+    """
+    if r.running:
+        return (0, r.first if r.first is not None else math.inf, r.key)
     if r.first is not None:
-        return (0, r.first)
-    return (1 if r.running else 2, r.key)
+        return (1, r.first, r.key)
+    return (2, 0, r.key)
 
 
 def family_row(r: FamilyRow, rate: float | None) -> str:
