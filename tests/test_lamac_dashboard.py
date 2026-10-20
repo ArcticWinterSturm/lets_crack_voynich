@@ -184,8 +184,8 @@ def families_section(page: str) -> str:
 
 
 def active_rows(page: str) -> list[str]:
-    table = families_section(page).split("<details>")[0]
-    return re.findall(r'<tr><td class="family">.*?</tr>', table)
+    table = families_section(page).split("<details")[0]
+    return re.findall(r'<tr><td class="times">(?:(?!</tr>).)*?<td class="family">.*?</tr>', table)
 
 
 FAMILY_SAMPLES = {
@@ -384,6 +384,9 @@ def test_families_in_run_order_with_topics_hosts_and_progress(page):
     rows = active_rows(page)
     assert [re.search(r'family">(.*?)<', r).group(1) for r in rows] == ["sieve with state (fingerprints)", "Rosetta (f66r stateful)", "sieve"]
     rosetta = rows[1]
+    assert "<tr><th></th><th>family</th><th>done / all</th><th>next</th><th>waiting</th><th>running now</th><th>last done</th><th>DLQ</th></tr>" in section
+    assert re.findall(r'<td class="(\w+)"', rosetta) == ["times", "family", "progress", "num", "num", "hosts", "times", "num"]
+    assert '<tr class="numbers"><td colspan="8">' in section
     assert "2 cpu" in rosetta and ">next<" in rosetta and "vps 1" in rosetta and "1/625" in rosetta and "end ~" not in rosetta
     assert f'href="{lamac_dashboard.WRITEUPS}/stateful_wheel.html"' in rosetta
     assert "1 skipped (parked)" in rows[2] and ">parked<" in rows[2]
@@ -409,7 +412,7 @@ def test_a_running_family_without_waiting_shows_above_one_that_is_next():
         "try": FamilyRow("try", running=Counter(rfoxstaging=1, rfoxplayground=1)),
     }
     ranked = sorted(rows.values(), key=lamac_dashboard.family_rank)
-    labels = [re.findall(r'<td class="num">(.*?)</td>', lamac_dashboard.family_row(r, None))[1] for r in ranked]
+    labels = [re.findall(r'<td class="num">(.*?)</td>', lamac_dashboard.family_row(r, None))[0] for r in ranked]
     assert [r.key for r in ranked] == ["try", "hruba_prevword"] and labels == ["running", "next"]
 
 
@@ -424,8 +427,15 @@ def test_a_topic_beyond_the_peek_window_is_counted_and_said(data, monkeypatch):
     assert "add up to" not in section
 
 
+def test_finished_families_stay_open_or_folded_across_reloads(page):
+    assert '<details id="finished-families">' in families_section(page)
+    script = lamac_dashboard.PAGE_SCRIPT
+    assert "if (old) d.open = old.open" in script and "localStorage.setItem(`open:${e.target.id}`" in script and "localStorage.getItem(`open:${d.id}`)" in script
+    assert script.count("try {") == 3 and script.count("catch {}") == 3
+
+
 def test_dlq_and_finished_families_fold_below(page):
-    folded = families_section(page).split("<details>")[1]
+    folded = families_section(page).split("<details")[1]
     assert "finished families (1)" in folded and "kostra p2" in folded and '<span class=warn>1</span>' in folded
     assert folded.count('<td class="family">') == 1
 

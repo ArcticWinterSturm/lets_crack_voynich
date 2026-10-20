@@ -1,5 +1,5 @@
 """
-The breakers' operations page, one static HTML file that reloads itself every 30 s (one script only counts its age): on top the
+The breakers' operations page, one static HTML file that reloads itself every 30 s (one script counts its age, swaps the new page in and keeps the finished families open or folded as left, localStorage across loads): on top the
 live architecture picture (the controller, rfox_api's queue, kv and metrics, the machines with a honeycomb per core, the control
 plane's last order, read in one request), the machines (slots, memory,
 beat, pause) with their cores as a honeycomb, the core time and the queue over 24 hours, what runs where. Then
@@ -748,7 +748,7 @@ def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str],
 
     active = sorted((r for r in rows.values() if r.active), key=family_rank)
     if active:
-        head = "<tr><th>family</th><th>running now</th><th>waiting</th><th>next</th><th>done / all</th><th>last done</th><th>DLQ</th><th></th></tr>"
+        head = "<tr><th></th><th>family</th><th>done / all</th><th>next</th><th>waiting</th><th>running now</th><th>last done</th><th>DLQ</th></tr>"
         body = []
         for r in active:
             body.append(family_row(r, rates.get(r.key)))
@@ -776,7 +776,7 @@ def family_rank(r: FamilyRow) -> tuple:
 
 
 def family_row(r: FamilyRow, rate: float | None) -> str:
-    """One active family: hosts, topics, queue place, progress with the end estimated, last done, DLQ, write-up."""
+    """One active family: write-up, title, progress with the end estimated, queue place, topics, hosts, last done, DLQ."""
     from lamac_api import SKIPPED_TOPIC
 
     hosts = ", ".join(f"{host} {n}" for host, n in sorted(r.running.items(), key=lambda kv: lamac_view.host_order(kv[0])))
@@ -792,8 +792,8 @@ def family_row(r: FamilyRow, rate: float | None) -> str:
     progress = f'{bar_div(100 * len(r.done) / max(1, total))}<span class="pct">{len(r.done):,}/{total:,}</span>{end}'
     dlq = f'<span class="warn">{r.dlq}</span>' if r.dlq else ""
     return (
-        f'<tr><td class="family">{esc(family_title(r.key))}</td><td class="hosts">{runs}</td><td class="num">{waits}</td><td class="num">{nxt}</td>'
-        f'<td class="progress">{progress}</td><td class="times">{esc(ago(r.last))}</td><td class="num">{dlq}</td><td class="times">{family_writeup(r.key)}</td></tr>'
+        f'<tr><td class="times">{family_writeup(r.key)}</td><td class="family">{esc(family_title(r.key))}</td><td class="progress">{progress}</td><td class="num">{nxt}</td>'
+        f'<td class="num">{waits}</td><td class="hosts">{runs}</td><td class="times">{esc(ago(r.last))}</td><td class="num">{dlq}</td></tr>'
     )
 
 
@@ -926,7 +926,7 @@ def finished_families_html(rows: list[FamilyRow]) -> str:
     rows = sorted(rows, key=lambda r: -(r.last or 0))
     body = "".join(f'<tr><td class="family">{esc(family_title(r.key))}</td><td class="num">{len(r.done):,}</td><td class="times">{esc(ago(r.last))}</td><td class="num">{f"<span class=warn>{r.dlq}</span>" if r.dlq else ""}</td><td class="times">{family_writeup(r.key)}</td></tr>' for r in rows)
     head = "<tr><th>family</th><th>done</th><th>last done</th><th>DLQ</th><th></th></tr>"
-    return f'<details><summary>finished families ({len(rows)}): nothing waits or runs · <a href="{WRITEUPS}/README.html">all write-ups</a></summary><div class="scroll"><table class="families">{head}{body}</table></div></details>'
+    return f'<details id="finished-families"><summary>finished families ({len(rows)}): nothing waits or runs · <a href="{WRITEUPS}/README.html">all write-ups</a></summary><div class="scroll"><table class="families">{head}{body}</table></div></details>'
 
 
 class Summaries:
@@ -1336,8 +1336,12 @@ PAGE_SCRIPT = (
     " const tick = () => { document.querySelector(\".age\").textContent = `+${Math.max(0, Math.round(Date.now() / 1000 - generated(document)))} s`; };"
     " const reload = async () => { try { const response = await fetch(location.href, { cache: \"no-store\" }); const text = await response.text();"
     " if (response.ok && text.trimEnd().endsWith(\"</html>\")) { const page = new DOMParser().parseFromString(text, \"text/html\");"
-    " if (page.querySelector(\"main .age\") && generated(page) !== generated(document)) { document.querySelector(\"main\").replaceWith(page.querySelector(\"main\")); tick(); } } }"
+    " if (page.querySelector(\"main .age\") && generated(page) !== generated(document)) { const fresh = page.querySelector(\"main\");"
+    " fresh.querySelectorAll(\"details[id]\").forEach((d) => { const old = document.getElementById(d.id); if (old) d.open = old.open; });"
+    " document.querySelector(\"main\").replaceWith(fresh); tick(); } } }"
     f" catch {{}} finally {{ setTimeout(reload, {REFRESH_SECONDS * 1000}); }} }};"
+    " document.addEventListener(\"toggle\", (e) => { if (e.target.id) try { localStorage.setItem(`open:${e.target.id}`, e.target.open ? \"1\" : \"0\"); } catch {} }, true);"
+    " document.querySelectorAll(\"details[id]\").forEach((d) => { try { const open = localStorage.getItem(`open:${d.id}`); if (open !== null) d.open = open === \"1\"; } catch {} });"
     f" tick(); setInterval(tick, 1000); setTimeout(reload, {REFRESH_SECONDS * 1000});"
 )
 PAGE = """<!doctype html>
@@ -1401,7 +1405,7 @@ td.times { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .bar > span { display: block; height: 100%; background: var(--accent); }
 .line { font-variant-numeric: tabular-nums; }
 .line.d2 { margin-left: 1.2em; }
-td.family { white-space: nowrap; font-weight: 600; }
+td.family { white-space: normal; overflow-wrap: anywhere; min-width: 12em; max-width: 24em; font-weight: 600; }
 td.hosts { min-width: 14em; }
 td.hosts .sub { font-size: .88em; }
 tr.numbers td { color: var(--muted); font-size: .88em; padding-left: 2em; border-bottom: 0; }
