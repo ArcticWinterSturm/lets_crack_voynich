@@ -40,7 +40,7 @@ import sys
 import unicodedata
 from collections import Counter
 from pathlib import Path
-from typing import Callable, Hashable, Sequence
+from typing import Callable, Hashable, Iterator, Sequence
 
 WORD = re.compile(r"[^\W\d_]+")
 
@@ -72,11 +72,14 @@ def strip_diacritics(text: str) -> str:
 
 
 def ioc(stream: Sequence[Hashable]) -> float:
-    n = len(stream)
+    return ioc_of_counts(Counter(stream), len(stream))
+
+
+def ioc_of_counts(counts: Counter, n: int) -> float:
+    """Index of coincidence of a stream of n symbols given its symbol counts."""
     if n < 2:
         return 0.0
-    c = Counter(stream)
-    return sum(k * (k - 1) for k in c.values()) / (n * (n - 1))
+    return sum(k * (k - 1) for k in counts.values()) / (n * (n - 1))
 
 
 def shuffled(stream: Sequence[Hashable], rng: random.Random) -> list:
@@ -103,30 +106,61 @@ class Language:
         self.silent_name = silent
         self.silent: frozenset[str] = frozenset()
         self.silent = self._silent_set(silent, held_out_from)
-        words = self._words(exclude=held_out_from)
-        if not words:
+        n_words = sum(len(words) for words in self._written_words_by_line(exclude=held_out_from))
+        if not n_words:
             raise ValueError(f"no words for group {group!r} in period/")
         if held_out_from:
-            train, self.held_out = words, self._words(only=held_out_from)
+            cut = n_words
+            self.held_out = self._words(only=held_out_from)
             if not self.held_out:
                 raise ValueError(f"no words in period/{held_out_from}.txt")
         else:
-            cut = int(len(words) * (1 - HELD_OUT))
-            train, self.held_out = words[:cut], words[cut:]
-        self.lexicon: Counter = Counter(w for w in train if min_word <= len(w) <= max_word)
-        self.lexicon = Counter({w: c for w, c in self.lexicon.items() if c >= 2})
+            cut = int(n_words * (1 - HELD_OUT))
+            self.held_out = []
+        self._count_training_text(cut, min_word, max_word)
+
+    def _count_training_text(self, cut: int, min_word: int, max_word: int) -> None:
+        """
+        Count the first `cut` words of the group as the training text, line by line; the words after `cut` go to
+        `held_out`. The counts are those of all training words joined into one stream: bigrams and trigrams run
+        across words and files, so the last two symbols carry over from one line to the next.
+        """
+        lexicon: Counter = Counter()
+        self.uni = Counter()
+        self.bi = Counter()
+        self.tri = Counter()
+        tail = ""
+        seen = 0
+        for words in self._written_words_by_line(exclude=self.held_out_from):
+            train = words[: max(0, cut - seen)]
+            if len(train) < len(words):
+                self.held_out.extend(words[len(train):])
+            seen += len(words)
+            if not train:
+                continue
+
+            lexicon.update(w for w in train if min_word <= len(w) <= max_word)
+            chunk = "".join(train)
+            pairs = tail[-1:] + chunk
+            triples = tail + chunk
+            self.uni.update(chunk)
+            self.bi.update(zip(pairs, pairs[1:]))
+            self.tri.update(zip(triples, triples[1:], triples[2:]))
+            tail = triples[-2:]
+
+        self.lexicon = Counter({w: c for w, c in lexicon.items() if c >= 2})
         self._lex_total = sum(self.lexicon.values())
         self._lex_bits = {w: -math.log2(c / self._lex_total) for w, c in self.lexicon.items()}
         self._max_word = max((len(w) for w in self.lexicon), default=1)
-        stream = [s for w in train for s in w]
-        self.alphabet = sorted(set(stream))
-        self.uni = Counter(stream)
-        self.bi = Counter(zip(stream, stream[1:]))
-        self.tri = Counter(zip(stream, stream[1:], stream[2:]))
-        self.n_uni = len(stream)
-        self._bi_ctx = Counter(stream[:-1])
-        self._tri_ctx = Counter(zip(stream, stream[1:]))
-        self.ioc = ioc(stream)
+        self.alphabet = sorted(self.uni)
+        self.n_uni = sum(self.uni.values())
+        self._bi_ctx = Counter(self.uni)
+        if tail:
+            self._bi_ctx[tail[-1]] -= 1
+            if not self._bi_ctx[tail[-1]]:
+                del self._bi_ctx[tail[-1]]
+        self._tri_ctx = Counter(self.bi)
+        self.ioc = ioc_of_counts(self.uni, self.n_uni)
         self.train_symbols = self.n_uni
 
     def _silent_set(self, silent: str, exclude: str | None) -> frozenset[str]:
@@ -135,24 +169,32 @@ class Language:
             return frozenset()
         if silent == "vowels":
             return VOWELS
-        counts = Counter(c for w in self._words(exclude=exclude) for c in w)
+        counts: Counter = Counter()
+        for words in self._written_words_by_line(exclude=exclude):
+            counts.update("".join(words))
         if exclude:
-            counts.update(c for w in self._words(only=exclude) for c in w)
+            for words in self._written_words_by_line(only=exclude):
+                counts.update("".join(words))
         ranked = sorted(counts, key=lambda c: (-counts[c], c))
         return frozenset(ranked[: int(tag.removeprefix("_st"))])
 
     def _words(self, exclude: str | None = None, only: str | None = None) -> list[str]:
-        words = []
+        return [w for words in self._written_words_by_line(exclude, only) for w in words]
+
+    def _written_words_by_line(self, exclude: str | None = None, only: str | None = None) -> Iterator[list[str]]:
+        """
+        The written words of the group (or of the one file `only`), one list per line of text, files in name order.
+        A word never spans a line, so this is the tokenization of the whole text, without holding it in memory.
+        """
         paths = [Path("period") / f"{only}.txt"] if only else sorted(Path("period").glob(f"{self.group}_*.txt"))
         for path in paths:
             if exclude and path.stem == exclude:
                 continue
-            text = strip_diacritics(path.read_text(encoding="utf-8", errors="replace").lower())
-            for raw in WORD.findall(text):
-                w = self.written(raw)
-                if w:
-                    words.append(w)
-        return words
+            with path.open(encoding="utf-8", errors="replace") as lines:
+                for line in lines:
+                    words = [w for w in map(self.written, WORD.findall(strip_diacritics(line.lower()))) if w]
+                    if words:
+                        yield words
 
     def fold_word(self, word: str) -> str:
         return "".join(self.fold.get(c, c) for c in word)
