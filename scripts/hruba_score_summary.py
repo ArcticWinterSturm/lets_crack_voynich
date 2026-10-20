@@ -5,8 +5,8 @@ outputs data/hruba_s2_controls_run.txt, data/hruba_s3_controls_run.txt and data/
 Question  does the score find a plant that the program writes only in part (foreign pieces), and how large is the
           manuscript's statistic against the null text under s3?
 Measure   per control section: the planted program's rank among the annealed programs by
-          lamac_hruba.ranking_score (s2: min(gain, vs single); s3: gain per written piece; nsh: that gain less the
-          same program's gain on the shuffled text), recomputed from the rows, so runs cut by the time limit get a
+          lamac_hruba.ranking_score (s2: min(gain, vs single); s3: gain per written piece; nsh: the smaller of that gain and that gain
+          less the same program's gain on the shuffled text), recomputed from the rows, so runs cut by the time limit get a
           rank too. Per manuscript section: the distribution of the ranking statistic over its annealed programs.
 Null      s3: the regrouped null of each program; nsh: the same program on the text with its words shuffled
           across the lines; "s3 null" section: the s6 sample's words shuffled across its pages.
@@ -81,7 +81,7 @@ def parse_row(line: str) -> dict | None:
 
 def ranking_score(row: dict) -> float:
     if "diff" in row:
-        return row["diff"]
+        return min(row["gain"], row["diff"])
     return row["gain"] if row["score"] == "s3" else min(row["gain"], row["vs_single"])
 
 

@@ -924,6 +924,14 @@ def family_numbers(summaries: list[dict]) -> tuple[str, list[str]]:
         top = sorted(best.items(), key=lambda kv: (-kv[1][0], -kv[1][1]))[:TOP]
         lines.append("best (vs no wheel): " + " · ".join(f"{label} {vs_single:+g} (null {gain:+g})" for label, (vs_single, gain) in top))
         headlines.append((0, f"best {top[0][1][0]:+g}"))
+    by_s3: dict[str, float] = {}
+    for s in summaries:
+        for rank, label in s.get("top_s3", []):
+            by_s3[label] = max(rank, by_s3.get(label, -math.inf))
+    if by_s3:
+        top = sorted(by_s3.items(), key=lambda kv: -kv[1])[:TOP]
+        lines.append("best (s3, min(gain, diff)): " + " · ".join(f"{label} ({rank:+g})" for label, rank in top))
+        headlines.append((0, f"best s3 {top[0][1]:+g}"))
     by_gain: dict[str, float] = {}
     for s in summaries:
         for gain, label in s.get("top_by_gain", []):
@@ -1024,7 +1032,10 @@ def summarize(state: dict) -> dict:
         summary["book"] = [sum(r["configs"] for r in book), sum(r.get("programs", 0) for r in book), len(book)]
         summary["nulls"] = [sum(r["configs"] for r in nulls), sum(1 for r in nulls if r["configs"]), len(nulls)]
     ranked = [r for r in records if is_number(r.get("gain")) and r.get("out") != "degenerate" and not r.get("null_failed")]
-    wheel = [r for r in ranked if is_number(r.get("vs_single")) and r.get("turn_matters") is not False]
+    s3 = [r for r in ranked if r.get("score") == "s3"]
+    if s3:
+        summary["top_s3"] = [[s3_rank(r), record_label(r)] for r in sorted(s3, key=lambda r: -s3_rank(r))[:TOP]]
+    wheel = [r for r in ranked if is_number(r.get("vs_single")) and r.get("turn_matters") is not False and r.get("score") != "s3"]
     if wheel:
         summary["top"] = [[r["vs_single"], r["gain"], record_label(r)] for r in sorted(wheel, key=lambda r: (-r["vs_single"], -r["gain"]))[:TOP]]
     by_gain = [r for r in ranked if "vs_single" not in r]
@@ -1038,6 +1049,11 @@ def summarize(state: dict) -> dict:
     if controls:
         summary["controls"] = controls
     return summary
+
+
+def s3_rank(record: dict) -> float:
+    """The rank of a brute force s3 record, as lamac_hruba.ranking_score: its gain, with the shuffled text the smaller of the gain and the gain less the shuffled text's."""
+    return min(record["gain"], record["gain_diff"]) if is_number(record.get("gain_diff")) else record["gain"]
 
 
 def record_label(record: dict) -> str:

@@ -184,3 +184,40 @@ def test_the_plant_on_its_shuffled_text_loses_its_gain(wheel, lang):
     f = hruba.score_program(job, device, cut, MS_PAGES, "pageline", None, "s3")[0]
     g = hruba.shuffled_fields(job, device, (hruba.shuffled_words(text, random.Random(1009)), None), MS_PAGES, "pageline", f["gain"])
     assert g["gain_diff"] > 0.2 and g["gain_shuffled"] < f["gain"] - 0.2
+
+
+def test_the_s3_rank_is_the_smaller_of_the_gain_and_the_diff():
+    rival = {"score": "s3", "gain": 0.064, "gain_shuffled": -0.238, "gain_diff": 0.302, "vs_single": 0.0}
+    plant = {"score": "s3", "gain": 0.203, "gain_shuffled": -0.066, "gain_diff": 0.269, "vs_single": 0.0}
+    assert hruba.ranking_score(rival) == 0.064 and hruba.ranking_score(plant) == 0.203
+    assert hruba.ranking_score({"score": "s3", "gain": 0.3, "gain_diff": 0.1}) == 0.1
+
+
+def test_a_cover_band_needs_its_own_tag(monkeypatch):
+    base = ["lamac_hruba.py", "--cap", "1", "--score", "s3"]
+    for argv in (
+        ["--min-cover", "0.2", "--max-cover", "0.4", "--tag", "shbench_open_s3_cap1"],
+        ["--min-cover", "0.2", "--max-cover", "0.4", "--tag", "shbench_open_s3_cap1_cov10to40"],
+        ["--min-cover", "0.4", "--max-cover", "0.2", "--tag", "shbench_open_s3_cap1_cov40to20"],
+        ["--tag", "shbench_open_s3_cap1_cov20to40"],
+    ):
+        monkeypatch.setattr(sys, "argv", [*base, *argv])
+        with pytest.raises(SystemExit):
+            hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", [*base, "--min-cover", "0.2", "--max-cover", "0.4", "--tag", "shbench_open_s3_cap1_cov20to40"])
+    args = hruba.parse_args()
+    assert args.max_cover == 0.4 and args.min_cover == 0.2
+
+
+def test_the_dashboard_ranks_s3_records_by_their_rank_apart_from_vs_single():
+    import lamac_dashboard
+
+    records = [
+        {"program": "plant", "score": "s3", "gain": 0.203, "gain_diff": 0.269, "vs_single": 0.09},
+        {"program": "rival", "score": "s3", "gain": 0.064, "gain_diff": 0.302, "vs_single": 0.5},
+        {"program": "old", "gain": 0.1, "vs_single": 0.2},
+    ]
+    summary = lamac_dashboard.summarize({"records": records, "finished": True})
+    assert summary["top_s3"][0] == [0.203, "plant"] and [label for _, _, label in summary["top"]] == ["old"]
+    headline, lines = lamac_dashboard.family_numbers([summary])
+    assert any(line.startswith("best (s3, min(gain, diff)): plant (+0.203)") for line in lines)

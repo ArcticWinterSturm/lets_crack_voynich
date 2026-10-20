@@ -135,7 +135,11 @@ Score        (s2, 20 Oct 2026) a piece no item writes at the line's turn writes 
              and +0.077, 49 programs on the shuffled text up to +0.12, sd 0.11): --null-text shuffled (tag nsh)
              scores every program again on the run's text with its words shuffled across the lines (the pages,
              the line lengths and the indicators kept, the order of the words and their turns gone) and ranks by
-             gain_diff = gain - gain on the shuffled text; five anneals a program instead of three.
+             gain_diff = gain - gain on the shuffled text; five anneals a program instead of three. The ranking
+             (rank in the record) is min(gain, gain_diff) = gain - max(0, gain on the shuffled text): a program
+             reading the shuffled text worse than its null took a diff of +0.3 on the plant's text without
+             reading it (21 Oct, prevword controls), it gains nothing by that. --max-cover X with --min-cover Y
+             anneals only programs of cover Y to X (tag segment covYtoX), the complement of a run at the floor X.
 
 Source     the list of programs (--programs, else VOYNICH_PROGRAMS, else wheel_programs_list.jsonl in data/; 19 MB,
              on every machine), the shard's programs by the same modulo split as the tables file, each program's
@@ -255,6 +259,10 @@ def main() -> None:
             line["skipped"] = "málo kusů"
             record(args, records, line, started_at)
             continue
+        if args.max_cover is not None and cover >= args.max_cover:
+            line["skipped"] = "cover above"
+            record(args, records, line, started_at)
+            continue
         cut = [[ps for _, ps in row] for row in items]
         if rel is not None:
             offset, turn_cover = best_offset(device, cut, rel)
@@ -290,7 +298,7 @@ def main() -> None:
         if args.score == "s3":
             against = f"written {line['written']} | letters {line['letters']:.3f}, regrouped {line['letters_null']:.3f} | gain {line['gain']:+.3f}"
             if null_text is not None:
-                against += f" | shuffled: written {line['written_shuffled']}, gain {line['gain_shuffled']:+.3f} | diff {line['gain_diff']:+.3f}"
+                against += f" | shuffled: written {line['written_shuffled']}, gain {line['gain_shuffled']:+.3f} | diff {line['gain_diff']:+.3f} | rank {line['rank']:+.3f}"
         else:
             against = f"null {line['null']:.3f} | gain {line['gain']:+.3f}"
         print(f"   {name:<60} cover {cover:.0%}{at_rule} | single {line['single']:.3f} | program {line['program_bits']:.3f} | {against} | lexicon {share:.2f} | {time.time() - started:.0f} s")
@@ -316,7 +324,7 @@ def shuffled_fields(job: kolo.WheelJob, device: ProgramDevice, null_text: tuple[
     else:
         bits = anneal_at_rule_turns(job, "n:states", device, cut, rel)[0]
     f = s3_fields(job, device, cut, fixed_word_turns(device, cut, pages, state, rel), bits, "n")
-    return {"written_shuffled": f["written"], "gain_shuffled": f["gain"], "gain_diff": round(gain - f["gain"], 3)}
+    return {"written_shuffled": f["written"], "gain_shuffled": f["gain"], "gain_diff": round(gain - f["gain"], 3), "rank": round(min(gain, gain - f["gain"]), 3)}
 
 
 def shuffled_words(text: list[list], rng: random.Random) -> list[list]:
@@ -877,9 +885,9 @@ def letters_back(device: ProgramDevice, key: dict[str, tuple[int, ...]], found: 
 
 
 def ranking_score(r: dict) -> float:
-    """The score lamac_hruba_rank ranks the programs by: s2 the smaller of the two gains, s3 its gain per written piece, less its gain on the shuffled text when scored there."""
+    """The score lamac_hruba_rank ranks the programs by: s2 the smaller of the two gains, s3 its gain per written piece, with the shuffled text the smaller of that gain and the gain less the shuffled text's (a program reading the shuffled text worse than its null gains nothing by it)."""
     if "gain_diff" in r:
-        return r["gain_diff"]
+        return min(r["gain"], r["gain_diff"])
     return r["gain"] if r.get("score") == "s3" else min(r["gain"], r["vs_single"])
 
 
@@ -942,6 +950,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--shards", type=int, default=1)
     p.add_argument("--state", choices=("page", "pageline"), default="pageline")
     p.add_argument("--min-cover", type=float, default=0.4)
+    p.add_argument("--max-cover", type=float, default=None, help="anneal only programs with --min-cover <= cover < this (a complement of a run at the default floor; tag segment cov<min>to<max>, e.g. cov20to40)")
     p.add_argument("--programs", default=None, help="jsonl of programs; when missing here, VOYNICH_PROGRAMS or wheel_programs_list.jsonl in data/")
     p.add_argument("--tables", default=None, help="a prebuilt tables file to read instead of the list of programs (the second round: wheel_programs_tables_v2.jsonl)")
     p.add_argument("--tag", default=None, help="suffix of the job name, so a second round over other tables does not collide with the first (v2)")
@@ -1008,6 +1017,8 @@ def turn_error(args: argparse.Namespace) -> str | None:
         return "--plant-foreign-mode insert needs --plant-foreign above 0 and under 1"
     if getattr(args, "score", "s2") == "s2" and getattr(args, "min_written", None) is not None:
         return "--min-written belongs to --score s3"
+    if getattr(args, "max_cover", None) is not None and not getattr(args, "min_cover", 0) < args.max_cover <= 1:
+        return "--max-cover is above --min-cover and at most 1"
     if getattr(args, "score", "s2") == "s2" and getattr(args, "null_text", "none") != "none":
         return "--null-text belongs to --score s3"
     return None
@@ -1025,7 +1036,8 @@ def tag_error(args: argparse.Namespace) -> str | None:
     scores = segments & set(SCORES)
     steps = {x for x in segments if re.fullmatch(r"km?\d+", x)}
     foreign = {x for x in segments if FOREIGN_SEGMENT.fullmatch(x)}
-    if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"} and steps == parts & steps and foreign == parts & foreign and scores == parts & scores:
+    covers = {x for x in segments if re.fullmatch(r"cov\d+to\d+", x)}
+    if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"} and steps == parts & steps and foreign == parts & foreign and scores == parts & scores and covers == {x for x in parts if x.startswith("cov")}:
         return None
     options = f"--sh {args.sh}{'' if args.sh == 'glyph' else f' --bench-order {args.bench_order}'}{' --merge-pf' if args.merge_pf else ''} --foreign {args.foreign} --cells {args.cells} --cap {args.cap} --turns {args.turns} --score {getattr(args, 'score', 's2')}"
     options += f" --plant-foreign {args.plant_foreign} --plant-foreign-mode {args.plant_foreign_mode}" if getattr(args, "plant_foreign", 0) else ""
@@ -1039,6 +1051,8 @@ def required_tag_parts(args: argparse.Namespace) -> set[str]:
         parts.add(f"{FOREIGN_MODE_SEGMENT[args.plant_foreign_mode]}{round(args.plant_foreign * 100)}")
     if getattr(args, "plant_shape", "word") == "manuscript":
         parts.add("msh")
+    if getattr(args, "max_cover", None) is not None:
+        parts.add(f"cov{round(args.min_cover * 100)}to{round(args.max_cover * 100)}")
     if getattr(args, "null_text", "none") == "shuffled":
         parts.add("nsh")
     parts |= ({"mergepf"} if args.merge_pf else set()) | ({"keepforeign"} if args.foreign == "keep" else set()) | ({"cellitem"} if args.cells == "item" else set())
