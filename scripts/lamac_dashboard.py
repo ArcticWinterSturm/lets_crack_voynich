@@ -54,7 +54,7 @@ from collections.abc import Callable
 DEFAULT_OUT = lamac_view.DATA / "lamac_dashboard.html"
 SUMMARY_CACHE = lamac_view.CHECKPOINT_CACHE / "dashboard_summaries.json"
 RATE_WINDOW = 2 * 3600
-SUMMARY_VERSION = 2
+SUMMARY_VERSION = 3
 REFRESH_SECONDS = 30
 STORE_DOWN = "the store does not answer: nothing to show"
 WRITEUPS = "../site/d/docs/rodiny"
@@ -764,14 +764,14 @@ def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str],
 
 def family_rank(r: FamilyRow) -> tuple:
     """
-    Running families first (those with something waiting too by their queue place), then the ones next in the queue
-    by the place of their first waiting message (`first`: topics in `voynich/priorita` order, then queue order),
+    By the label family_row shows: `running` (running, nothing waiting) first, then `next` and `after N` by the place
+    of the first waiting message (`first`: topics in `voynich/priorita` order, then queue order), running or not,
     then the rest (parked, finished) by key.
     """
-    if r.running:
-        return (0, r.first if r.first is not None else math.inf, r.key)
     if r.first is not None:
         return (1, r.first, r.key)
+    if r.running:
+        return (0, 0, r.key)
     return (2, 0, r.key)
 
 
@@ -887,19 +887,26 @@ def end_time(moment: float) -> str:
 
 
 def family_numbers(summaries: list[dict]) -> list[str]:
-    """What the family found so far, a line or two: composing configurations against the nulls, and the best by gain."""
+    """What the family found so far, a line or two: composing configurations against the nulls, the best by vs single (turn matters) or by gain over the null."""
     lines = []
     texts = [s for s in summaries if "book" in s]
     if texts:
         configs, programs, book_texts = (sum(s["book"][i] for s in texts) for i in range(3))
         null_configs, null_hits, null_texts = (sum(s["nulls"][i] for s in texts) for i in range(3))
         lines.append(f"manuscript: {configs:,} composing configs in {programs:,} programs over {book_texts:,} texts · nulls: {null_configs:,} configs over {null_texts:,} texts ({null_hits:,} with any)")
-    best: dict[str, float] = {}
+    best: dict[str, tuple[float, float]] = {}
     for s in summaries:
-        for gain, label in s.get("top", []):
-            best[label] = max(gain, best.get(label, -math.inf))
+        for vs_single, gain, label in s.get("top", []):
+            best[label] = max((vs_single, gain), best.get(label, (-math.inf, -math.inf)))
     if best:
-        top = sorted(best.items(), key=lambda kv: -kv[1])[:TOP]
+        top = sorted(best.items(), key=lambda kv: (-kv[1][0], -kv[1][1]))[:TOP]
+        lines.append("best by gain over reading without the wheel (turn matters): " + " · ".join(f"{label} {vs_single:+g} (null {gain:+g})" for label, (vs_single, gain) in top))
+    by_gain: dict[str, float] = {}
+    for s in summaries:
+        for gain, label in s.get("top_by_gain", []):
+            by_gain[label] = max(gain, by_gain.get(label, -math.inf))
+    if by_gain:
+        top = sorted(by_gain.items(), key=lambda kv: -kv[1])[:TOP]
         lines.append("best by gain over the null: " + " · ".join(f"{label} ({gain:+g})" for label, gain in top))
     for rule, rank, of, lead in (c for s in summaries for c in s.get("controls", [])):
         lines.append(f"control: planted {rule} ranks {rank} of {of}" + ("" if lead is None else f", lead {lead:+.2f} over the closest other rule"))
@@ -975,8 +982,10 @@ def summarize(state: dict) -> dict:
     """
     What the page needs of one checkpoint: finished, the number of records, and, when the records carry them,
     the composing configurations of the manuscript texts against the null texts (f66r: [configs, programs or
-    texts with any, texts]) and the TOP records by gain over their null (a degenerate one or one whose null
-    failed is left out).
+    texts with any, texts]) and the TOP records: those carrying vs_single (brute force: gain over reading without
+    the wheel) by it, a program whose turn does not matter left out (fixed tables read as a cipher whatever the
+    turn, 20 Oct 2026 `k4 opposite proj_above` topped the gain over the null and read as mush), each with its gain
+    over the null; the others by gain over their null. A degenerate record or one whose null failed is left out.
     """
     records = [r for r in state.get("records") or [] if isinstance(r, dict)]
     summary: dict = {"finished": bool(state.get("finished")), "records": len(records)}
@@ -987,8 +996,12 @@ def summarize(state: dict) -> dict:
         summary["book"] = [sum(r["configs"] for r in book), sum(r.get("programs", 0) for r in book), len(book)]
         summary["nulls"] = [sum(r["configs"] for r in nulls), sum(1 for r in nulls if r["configs"]), len(nulls)]
     ranked = [r for r in records if is_number(r.get("gain")) and r.get("out") != "degenerate" and not r.get("null_failed")]
-    if ranked:
-        summary["top"] = [[r["gain"], str(r.get("config") or r.get("program") or "?")] for r in sorted(ranked, key=lambda r: -r["gain"])[:TOP]]
+    wheel = [r for r in ranked if is_number(r.get("vs_single")) and r.get("turn_matters") is not False]
+    if wheel:
+        summary["top"] = [[r["vs_single"], r["gain"], record_label(r)] for r in sorted(wheel, key=lambda r: (-r["vs_single"], -r["gain"]))[:TOP]]
+    by_gain = [r for r in ranked if "vs_single" not in r]
+    if by_gain:
+        summary["top_by_gain"] = [[r["gain"], record_label(r)] for r in sorted(by_gain, key=lambda r: -r["gain"])[:TOP]]
     scored = [(v, r, rewrite) for r in records for rewrite, v in (r.get("variants") or {}).items() if isinstance(v, dict) and is_number(v.get("distance"))]
     if scored:
         over = sorted((v["distance"], v["gain"], str(r.get("config", "?")) + ("" if rewrite == "none" else f" / {rewrite}")) for v, r, rewrite in scored if is_number(v.get("gain")) and v["gain"] > 0)
@@ -997,6 +1010,10 @@ def summarize(state: dict) -> dict:
     if controls:
         summary["controls"] = controls
     return summary
+
+
+def record_label(record: dict) -> str:
+    return str(record.get("config") or record.get("program") or "?")
 
 
 def control_line(rule: str, result: dict) -> list:

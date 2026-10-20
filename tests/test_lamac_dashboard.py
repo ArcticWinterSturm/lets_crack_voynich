@@ -382,15 +382,15 @@ def test_families_in_run_order_with_topics_hosts_and_progress(page):
     section = families_section(page)
     assert "topics in the order the runners ask them: test 0 (1 in flight) · cpu 2 (1 in flight) · skipped 1 · waiting in all 3" in section
     rows = active_rows(page)
-    assert [re.search(r'family">(.*?)<', r).group(1) for r in rows] == ["Rosetta (f66r stateful)", "sieve with state (fingerprints)", "sieve"]
-    rosetta = rows[0]
+    assert [re.search(r'family">(.*?)<', r).group(1) for r in rows] == ["sieve with state (fingerprints)", "Rosetta (f66r stateful)", "sieve"]
+    rosetta = rows[1]
     assert "2 cpu" in rosetta and ">next<" in rosetta and "vps 1" in rosetta and "1/625" in rosetta and "end ~" not in rosetta
     assert f'href="{lamac_dashboard.WRITEUPS}/stateful_wheel.html"' in rosetta
     assert "1 skipped (parked)" in rows[2] and ">parked<" in rows[2]
     assert "manuscript: 0 composing configs in 0 programs over 1 texts · nulls: 2 configs over 2 texts (1 with any)" in section
 
 
-def test_families_sort_running_first_then_next_in_queue_order_then_the_rest():
+def test_families_sort_by_label_running_then_next_then_after_n_then_the_rest():
     rows = [
         FamilyRow("finished", done={"a"}),
         FamilyRow("waits_later", waiting=Counter(cpu=2), first=7),
@@ -400,7 +400,17 @@ def test_families_sort_running_first_then_next_in_queue_order_then_the_rest():
         FamilyRow("runs", running=Counter(vps=1)),
     ]
     ranked = [r.key for r in sorted(rows, key=lamac_dashboard.family_rank)]
-    assert ranked == ["runs_and_waits", "runs", "waits_sooner", "waits_later", "finished", "parked"]
+    assert ranked == ["runs", "waits_sooner", "waits_later", "runs_and_waits", "finished", "parked"]
+
+
+def test_a_running_family_without_waiting_shows_above_one_that_is_next():
+    rows = {
+        "hruba_prevword": FamilyRow("hruba_prevword", running=Counter(rfoxstaging=13), waiting=Counter(hruba=76), first=0),
+        "try": FamilyRow("try", running=Counter(rfoxstaging=1, rfoxplayground=1)),
+    }
+    ranked = sorted(rows.values(), key=lamac_dashboard.family_rank)
+    labels = [re.findall(r'<td class="num">(.*?)</td>', lamac_dashboard.family_row(r, None))[1] for r in ranked]
+    assert [r.key for r in ranked] == ["try", "hruba_prevword"] and labels == ["running", "next"]
 
 
 def test_a_topic_beyond_the_peek_window_is_counted_and_said(data, monkeypatch):
@@ -410,7 +420,7 @@ def test_a_topic_beyond_the_peek_window_is_counted_and_said(data, monkeypatch):
     page = render(view, Summaries(data / "summaries.json"), monkeypatch)
     section = families_section(page)
     assert "cpu: 5 waiting beyond the peek window, counted to Rosetta (f66r stateful)" in section
-    assert "7 cpu" in active_rows(page)[0] and "(5 beyond the window)" in active_rows(page)[0]
+    assert "7 cpu" in active_rows(page)[1] and "(5 beyond the window)" in active_rows(page)[1]
     assert "add up to" not in section
 
 
@@ -459,6 +469,23 @@ def test_store_copies_of_an_active_family_come_one_by_one_and_only_when_due(data
     assert [c for c in api.calls if c != "checkpoint_jobs" and c[0] != "call"] == []
 
 
+def test_summary_ranks_brute_force_by_vs_single_without_fixed_tables():
+    state = {
+        "finished": True,
+        "records": [
+            {"program": "k4 opposite proj_above", "turn_matters": False, "gain": 0.576, "vs_single": 0.30},
+            {"program": "k2 opposite prev proj_above + prev prev proj_below", "turn_matters": True, "gain": 0.094, "vs_single": 0.191},
+            {"program": "k3 prev whole", "turn_matters": True, "gain": 0.20, "vs_single": 0.05},
+            {"program": "k1 below", "turn_matters": True, "cover": 0.1, "skipped": "málo kusů"},
+        ],
+    }
+    summary = lamac_dashboard.summarize(state)
+    assert summary["top"] == [[0.191, 0.094, "k2 opposite prev proj_above + prev prev proj_below"], [0.05, 0.2, "k3 prev whole"]] and "top_by_gain" not in summary
+    assert lamac_dashboard.family_numbers([summary]) == [
+        "best by gain over reading without the wheel (turn matters): k2 opposite prev proj_above + prev prev proj_below +0.191 (null +0.094) · k3 prev whole +0.05 (null +0.2)"
+    ]
+
+
 def test_summary_ranks_by_gain_without_degenerate_failed_or_nan():
     state = {
         "finished": False,
@@ -471,7 +498,7 @@ def test_summary_ranks_by_gain_without_degenerate_failed_or_nan():
         ],
     }
     summary = lamac_dashboard.summarize(state)
-    assert summary == {"finished": False, "records": 5, "top": [[5, "e"], [3.5, "a | static | word"]]}
+    assert summary == {"finished": False, "records": 5, "top_by_gain": [[5, "e"], [3.5, "a | static | word"]]}
     assert lamac_dashboard.family_numbers([summary]) == ["best by gain over the null: e (+5) · a | static | word (+3.5)"]
 
 
