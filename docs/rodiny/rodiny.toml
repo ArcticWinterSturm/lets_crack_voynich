@@ -6,7 +6,9 @@
 #   id       krátký unikátní klíč; začíná jménem programu (první token jména úlohy), podle něj se
 #            hledají checkpointy rodiny
 #   pattern  regex na jméno úlohy, hledá se od začátku jména (re.match)
-#   title    anglicky, srozumitelně, jde na dashboard
+#   title    anglicky, krátce (do 40 znaků, test to hlídá), jde na dashboard; styl
+#            program · varianta · krok · směr, třeba "hruba · prev word · step −1 · rev"
+#   description  volitelné, anglicky, dlouhý název (co rodina je); dashboard ho ukáže jako tooltip nad titulkem
 #   writeup  stránka v docs/rodiny/ bez .md (prázdné = rodina nemá stránku)
 #   status   reads = luští, control = kontrola, old = staré / uzavřené, nehodnotí se
 #   note     volitelné, pro člověka
@@ -18,7 +20,8 @@
 [[family]]
 id = "hruba_plant_ind"
 pattern = '^hruba_plant_\d+of\d+_.*_s2_.*_ind(word)?(_|$)'
-title = "brute force controls, indicator turns"
+title = "hruba · controls · indicator"
+description = "brute force controls, indicator turns"
 writeup = "hruba_sila"
 status = "control"
 note = "A planted program with 4 % scribe slips must come out first (FOUND, rank 1); one control per language and step."
@@ -27,7 +30,8 @@ numbers = true
 [[family]]
 id = "hruba_plant_prevword"
 pattern = '^hruba_plant_\d+of\d+_.*_s2_.*_prevword(_|$)'
-title = "brute force controls, turn from the previous word"
+title = "hruba · controls · prev word"
+description = "brute force controls, turn from the previous word"
 writeup = "hruba_sila"
 status = "control"
 note = "A planted program with 4 % scribe slips must come out first (FOUND, rank 1); one control per language and step."
@@ -36,7 +40,8 @@ numbers = true
 [[family]]
 id = "hruba_plant"
 pattern = '^hruba_plant_\d+of\d+_.*_s2(_|$)'
-title = "brute force controls"
+title = "hruba · controls"
+description = "brute force controls, cap 1 and cap 2 without a turn rule"
 writeup = "hruba_sila"
 status = "control"
 note = "A planted program must come out first (FOUND, rank 1); the controls of cap 1 and cap 2 without a turn rule."
@@ -45,7 +50,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_km2"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_km2$'
-title = "brute force, indicator sets the turn, -2 clicks per word"
+title = "hruba · indicator · step −2"
+description = "brute force, indicator sets the turn, -2 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_km2; cap 1, the manuscript read in the units alphabet."
@@ -54,7 +60,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_km2_rev"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_km2_rev$'
-title = "brute force, indicator sets the turn, -2 clicks per word, row counted backwards"
+title = "hruba · indicator · step −2 · rev"
+description = "brute force, indicator sets the turn, -2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_km2_rev; cap 1, the manuscript read in the units alphabet."
@@ -63,7 +70,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_km1"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_km1$'
-title = "brute force, indicator sets the turn, -1 click per word"
+title = "hruba · indicator · step −1"
+description = "brute force, indicator sets the turn, -1 click per word"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_km1; cap 1, the manuscript read in the units alphabet."
@@ -72,7 +80,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_km1_rev"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_km1_rev$'
-title = "brute force, indicator sets the turn, -1 click per word, row counted backwards"
+title = "hruba · indicator · step −1 · rev"
+description = "brute force, indicator sets the turn, -1 click per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_km1_rev; cap 1, the manuscript read in the units alphabet."
@@ -81,7 +90,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_k0"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k0$'
-title = "brute force, indicator sets the turn, 0 clicks per word"
+title = "hruba · indicator · step 0"
+description = "brute force, indicator sets the turn, 0 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_k0; cap 1, the manuscript read in the units alphabet."
@@ -90,7 +100,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_k0_rev"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k0_rev$'
-title = "brute force, indicator sets the turn, 0 clicks per word, row counted backwards"
+title = "hruba · indicator · step 0 · rev"
+description = "brute force, indicator sets the turn, 0 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_k0_rev; cap 1, the manuscript read in the units alphabet."
@@ -99,7 +110,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_k1"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k1$'
-title = "brute force, indicator sets the turn, +1 click per word"
+title = "hruba · indicator · step +1"
+description = "brute force, indicator sets the turn, +1 click per word"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_k1; cap 1, the manuscript read in the units alphabet."
@@ -108,7 +120,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_k1_rev"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k1_rev$'
-title = "brute force, indicator sets the turn, +1 click per word, row counted backwards"
+title = "hruba · indicator · step +1 · rev"
+description = "brute force, indicator sets the turn, +1 click per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_k1_rev; cap 1, the manuscript read in the units alphabet."
@@ -117,7 +130,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_k2"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k2$'
-title = "brute force, indicator sets the turn, +2 clicks per word"
+title = "hruba · indicator · step +2"
+description = "brute force, indicator sets the turn, +2 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_k2; cap 1, the manuscript read in the units alphabet."
@@ -126,7 +140,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_k2_rev"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k2_rev$'
-title = "brute force, indicator sets the turn, +2 clicks per word, row counted backwards"
+title = "hruba · indicator · step +2 · rev"
+description = "brute force, indicator sets the turn, +2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_k2_rev; cap 1, the manuscript read in the units alphabet."
@@ -135,7 +150,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_k3"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k3$'
-title = "brute force, indicator sets the turn, +3 clicks per word"
+title = "hruba · indicator · step +3"
+description = "brute force, indicator sets the turn, +3 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_k3; cap 1, the manuscript read in the units alphabet."
@@ -144,7 +160,8 @@ numbers = true
 [[family]]
 id = "hruba_ind_k3_rev"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k3_rev$'
-title = "brute force, indicator sets the turn, +3 clicks per word, row counted backwards"
+title = "hruba · indicator · step +3 · rev"
+description = "brute force, indicator sets the turn, +3 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag ind_k3_rev; cap 1, the manuscript read in the units alphabet."
@@ -153,7 +170,8 @@ numbers = true
 [[family]]
 id = "hruba_ind"
 pattern = '^hruba_\d+of\d+_.*_s2_.*_ind(word)?(_|$)'
-title = "brute force, indicator sets the turn (other steps)"
+title = "hruba · indicator · other steps"
+description = "brute force, indicator sets the turn (other steps)"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag segment ind or indword with a step or a variant the rows above do not name."
@@ -162,7 +180,8 @@ numbers = true
 [[family]]
 id = "hruba_prevword_km1"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_km1$'
-title = "brute force, last unit of the previous word sets the turn, step -1"
+title = "hruba · prev word · step −1"
+description = "brute force, last unit of the previous word sets the turn, step -1"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag prevword_km1; cap 1, the manuscript read in the units alphabet."
@@ -171,7 +190,8 @@ numbers = true
 [[family]]
 id = "hruba_prevword_km1_rev"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_km1_rev$'
-title = "brute force, last unit of the previous word sets the turn, step -1, row counted backwards"
+title = "hruba · prev word · step −1 · rev"
+description = "brute force, last unit of the previous word sets the turn, step -1, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag prevword_km1_rev; cap 1, the manuscript read in the units alphabet."
@@ -180,7 +200,8 @@ numbers = true
 [[family]]
 id = "hruba_prevword_k0"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_k0$'
-title = "brute force, last unit of the previous word sets the turn, step 0"
+title = "hruba · prev word · step 0"
+description = "brute force, last unit of the previous word sets the turn, step 0"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag prevword_k0; cap 1, the manuscript read in the units alphabet."
@@ -189,7 +210,8 @@ numbers = true
 [[family]]
 id = "hruba_prevword_k0_rev"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_k0_rev$'
-title = "brute force, last unit of the previous word sets the turn, step 0, row counted backwards"
+title = "hruba · prev word · step 0 · rev"
+description = "brute force, last unit of the previous word sets the turn, step 0, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag prevword_k0_rev; cap 1, the manuscript read in the units alphabet."
@@ -198,7 +220,8 @@ numbers = true
 [[family]]
 id = "hruba_prevword_k1"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_k1$'
-title = "brute force, last unit of the previous word sets the turn, step +1"
+title = "hruba · prev word · step +1"
+description = "brute force, last unit of the previous word sets the turn, step +1"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag prevword_k1; cap 1, the manuscript read in the units alphabet."
@@ -207,7 +230,8 @@ numbers = true
 [[family]]
 id = "hruba_prevword_k1_rev"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_k1_rev$'
-title = "brute force, last unit of the previous word sets the turn, step +1, row counted backwards"
+title = "hruba · prev word · step +1 · rev"
+description = "brute force, last unit of the previous word sets the turn, step +1, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag prevword_k1_rev; cap 1, the manuscript read in the units alphabet."
@@ -216,7 +240,8 @@ numbers = true
 [[family]]
 id = "hruba_prevword"
 pattern = '^hruba_\d+of\d+_.*_s2_.*_prevword(_|$)'
-title = "brute force, last unit of the previous word sets the turn (other steps)"
+title = "hruba · prev word · other steps"
+description = "brute force, last unit of the previous word sets the turn (other steps)"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag segment prevword with a step the rows above do not name."
@@ -225,7 +250,8 @@ numbers = true
 [[family]]
 id = "hruba_glyph"
 pattern = '^hruba_\d+of\d+_.*_shglyph(_|$)'
-title = "brute force, text as written"
+title = "hruba · as written"
+description = "brute force, text as written"
 writeup = "hruba_sila"
 status = "old"
 note = "The reading before 20 Oct (sh as one glyph)."
@@ -234,7 +260,8 @@ numbers = true
 [[family]]
 id = "hruba_cap1"
 pattern = '^hruba_\d+of\d+_.*_s2_cap1(_|$)'
-title = "brute force, no homophones"
+title = "hruba · cap1"
+description = "brute force, no homophones"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag shbench_open_s2_cap1: one letter per key cell."
@@ -243,7 +270,8 @@ numbers = true
 [[family]]
 id = "hruba_cap2"
 pattern = '^hruba_\d+of\d+_.*_s2(?:$|_cap2(?:_|$))'
-title = "brute force, homophones"
+title = "hruba · cap2"
+description = "brute force, homophones"
 writeup = "hruba_sila"
 status = "reads"
 note = "Tag shbench_open_s2_cap2; a tag with s2 and no cap ran as cap 2."
@@ -252,7 +280,8 @@ numbers = true
 [[family]]
 id = "hruba_old"
 pattern = '^hruba(_|$)'
-title = "brute force, old score"
+title = "hruba · old score"
+description = "brute force, old score"
 writeup = "hruba_sila"
 status = "old"
 note = "No s2 in the tag: the score that ranks a wrong key above the planted one."
@@ -261,7 +290,8 @@ numbers = true
 [[family]]
 id = "resplit_hruba"
 pattern = '^resplit_hruba_'
-title = "brute force, coarse shards put aside after the re-split"
+title = "hruba · coarse shards (resplit)"
+description = "brute force, coarse shards put aside after the re-split"
 writeup = "hruba_sila"
 status = "old"
 note = "lamac_hruba_resplit.py archives the coarse checkpoints as resplit_<name> in data/checkpoints/zpracovano after cutting a language into finer shards."
@@ -271,14 +301,14 @@ note = "lamac_hruba_resplit.py archives the coarse checkpoints as resplit_<name>
 [[family]]
 id = "kostra_p1_check"
 pattern = '^kostra_p1_check(_|$)'
-title = "kostra p1 check"
+title = "kostra p1 · check"
 writeup = "kostra"
 status = "control"
 
 [[family]]
 id = "kostra_p1_s8"
 pattern = '^kostra_p1_.*_s8(_|$)'
-title = "kostra p1 small grid"
+title = "kostra p1 · small grid"
 writeup = "kostra"
 status = "old"
 note = "Floor 1 is not used as a sieve (cuts only ~12 % of the wrong steps)."
@@ -293,7 +323,7 @@ status = "old"
 [[family]]
 id = "kostra_p1null_s8"
 pattern = '^kostra_p1null_.*_s8(_|$)'
-title = "kostra p1 null small grid"
+title = "kostra p1 null · small grid"
 writeup = "kostra"
 status = "old"
 
@@ -307,14 +337,14 @@ status = "old"
 [[family]]
 id = "kostra_p2e1"
 pattern = '^kostra_p2_?e1(_|$)'
-title = "kostra p2 e1"
+title = "kostra p2e1"
 writeup = "kostra"
 status = "old"
 
 [[family]]
 id = "kostra_p2v2_close"
 pattern = '^kostra_p2v2_close(_|$)'
-title = "kostra p2 v2 close"
+title = "kostra p2v2 · close"
 writeup = "kostra"
 status = "old"
 note = "Floor-1 set, with its check."
@@ -322,7 +352,7 @@ note = "Floor-1 set, with its check."
 [[family]]
 id = "kostra_p2v2_weak"
 pattern = '^kostra_p2v2_weak(_|$)'
-title = "kostra p2 v2 weak"
+title = "kostra p2v2 · weak"
 writeup = "kostra"
 status = "old"
 note = "Floor-1 set, with its check."
@@ -330,7 +360,7 @@ note = "Floor-1 set, with its check."
 [[family]]
 id = "kostra_p2v2_check"
 pattern = '^kostra_p2v2_check(_|$)'
-title = "kostra p2 v2 check"
+title = "kostra p2v2 · check"
 writeup = "kostra"
 status = "control"
 note = "Passes for group 2 to 4 only (13 of 13); on group word the check reads nothing."
@@ -338,7 +368,8 @@ note = "Passes for group 2 to 4 only (13 of 13); on group word the check reads n
 [[family]]
 id = "kostra_p2v2_s8_word"
 pattern = '^kostra_p2v2_.*_gword_._s8(_\d+of\d+)?$'
-title = "kostra p2 v2 small grid, group word (weak, rules nothing out)"
+title = "kostra p2v2 · small grid · word"
+description = "kostra p2 v2 small grid, group word (weak, rules nothing out)"
 writeup = "kostra"
 status = "old"
 note = "The group's inner check reads nothing on a planted text, so a finished part is weak; the waiting parts were removed."
@@ -346,7 +377,8 @@ note = "The group's inner check reads nothing on a planted text, so a finished p
 [[family]]
 id = "kostra_p2v2_s8_g24"
 pattern = '^kostra_p2v2_.*_g2-4_._s8(_\d+of\d+)?$'
-title = "kostra p2 v2 small grid, group 2 to 4"
+title = "kostra p2v2 · small grid · 2-4"
+description = "kostra p2 v2 small grid, group 2 to 4"
 writeup = "kostra"
 status = "reads"
 note = "Its inner check passes (13 of 13)."
@@ -354,7 +386,8 @@ note = "Its inner check passes (13 of 13)."
 [[family]]
 id = "kostra_p2v2_s8"
 pattern = '^kostra_p2v2_.*_s8(_\d+of\d+)?$'
-title = "kostra p2 v2 small grid, other groups"
+title = "kostra p2v2 · small grid · other"
+description = "kostra p2 v2 small grid, other groups"
 writeup = "kostra"
 status = "reads"
 note = "Reading tag s8: the units alphabet on the small grid; the _NofM suffix is the half of a shard. Groups 1 to 4 of the second wave, not queued yet."
@@ -362,7 +395,8 @@ note = "Reading tag s8: the units alphabet on the small grid; the _NofM suffix i
 [[family]]
 id = "kostra_p2v2_sb"
 pattern = '^kostra_p2v2_.*_sb$'
-title = "kostra p2 v2 all configurations (old)"
+title = "kostra p2v2 · all configs (old)"
+description = "kostra p2 v2 all configurations (old)"
 writeup = "kostra"
 status = "old"
 note = "Reading tag sb: the old grid over every configuration."
@@ -370,21 +404,22 @@ note = "Reading tag sb: the old grid over every configuration."
 [[family]]
 id = "kostra_p2v2"
 pattern = '^kostra_p2v2_'
-title = "kostra p2 v2 (before the reading tags)"
+title = "kostra p2v2 · before tags"
+description = "kostra p2 v2 (before the reading tags)"
 writeup = "kostra"
 status = "old"
 
 [[family]]
 id = "kostra_p2_check"
 pattern = '^kostra_p2_check(_|$)'
-title = "kostra p2 check"
+title = "kostra p2 · check"
 writeup = "kostra"
 status = "control"
 
 [[family]]
 id = "kostra_p2_s8"
 pattern = '^kostra_p2_.*_s8(_|$)'
-title = "kostra p2 small grid"
+title = "kostra p2 · small grid"
 writeup = "kostra"
 status = "old"
 note = "Version 1 of floor 2, replaced by p2 v2."
@@ -399,7 +434,7 @@ status = "old"
 [[family]]
 id = "kostra_p3v2_sv"
 pattern = '^kostra_p3v2_.*_sv$'
-title = "kostra p3 v2 silent vowels"
+title = "kostra p3v2 · silent vowels"
 writeup = "kostra"
 status = "old"
 note = "With its check."
@@ -407,14 +442,15 @@ note = "With its check."
 [[family]]
 id = "kostra_p3v2_check"
 pattern = '^kostra_p3v2_check(_|$)'
-title = "kostra p3 v2 check"
+title = "kostra p3v2 · check"
 writeup = "kostra"
 status = "control"
 
 [[family]]
 id = "kostra_p3v2_s8_word"
 pattern = '^kostra_p3v2_.*_gword_._s8$'
-title = "kostra p3 v2 small grid, group word (not run)"
+title = "kostra p3v2 · small grid · word"
+description = "kostra p3 v2 small grid, group word (not run)"
 writeup = "kostra"
 status = "old"
 note = "Floor 3 reads the checkpoints of floor 2 of the same shard; floor 2 of the group word rules nothing out, so these parts wait."
@@ -422,7 +458,8 @@ note = "Floor 3 reads the checkpoints of floor 2 of the same shard; floor 2 of t
 [[family]]
 id = "kostra_p3v2_s8_g24"
 pattern = '^kostra_p3v2_.*_g2-4_._s8$'
-title = "kostra p3 v2 small grid, group 2 to 4"
+title = "kostra p3v2 · small grid · 2-4"
+description = "kostra p3 v2 small grid, group 2 to 4"
 writeup = "kostra"
 status = "reads"
 note = "Floor 3 reads the checkpoints of floor 2 of the same shard."
@@ -430,7 +467,8 @@ note = "Floor 3 reads the checkpoints of floor 2 of the same shard."
 [[family]]
 id = "kostra_p3v2_s8"
 pattern = '^kostra_p3v2_.*_s8$'
-title = "kostra p3 v2 small grid, other groups"
+title = "kostra p3v2 · small grid · other"
+description = "kostra p3 v2 small grid, other groups"
 writeup = "kostra"
 status = "reads"
 note = "Floor 3 reads the checkpoints of floor 2 of the same shard; groups 1 to 4 of the second wave."
@@ -438,14 +476,16 @@ note = "Floor 3 reads the checkpoints of floor 2 of the same shard; groups 1 to 
 [[family]]
 id = "kostra_p3v2_sb"
 pattern = '^kostra_p3v2_.*_sb$'
-title = "kostra p3 v2 all configurations (old)"
+title = "kostra p3v2 · all configs (old)"
+description = "kostra p3 v2 all configurations (old)"
 writeup = "kostra"
 status = "old"
 
 [[family]]
 id = "kostra_p3v2"
 pattern = '^kostra_p3v2_'
-title = "kostra p3 v2 (before the reading tags)"
+title = "kostra p3v2 · before tags"
+description = "kostra p3 v2 (before the reading tags)"
 writeup = "kostra"
 status = "old"
 
@@ -488,7 +528,8 @@ note = "Annealed key; not queued before the score fix."
 [[family]]
 id = "p2_repro"
 pattern = '^p2_repro$'
-title = "kostra p2 reproduction run (one-off)"
+title = "kostra p2 · repro (one-off)"
+description = "kostra p2 reproduction run (one-off)"
 writeup = "kostra"
 status = "old"
 note = "Exists only as a checkpoint in the store; no script, doc or commit names it. Title guessed from the name."
@@ -496,7 +537,8 @@ note = "Exists only as a checkpoint in the store; no script, doc or commit names
 [[family]]
 id = "p3cov"
 pattern = '^p3cov_(nearest|next)$'
-title = "kostra p3 coverage, reach nearest and next (one-off)"
+title = "kostra p3 · coverage (one-off)"
+description = "kostra p3 coverage, reach nearest and next (one-off)"
 writeup = "kostra"
 status = "old"
 note = "Two checkpoints (p3cov_nearest, p3cov_next) that exist only in the store; no script, doc or commit names them. Title guessed from the names."
@@ -568,7 +610,8 @@ status = "old"
 [[family]]
 id = "kolo"
 pattern = '^(kolo|prstenec\d*|states\d+|table|position|slovo|jednotky|page)(_|$)'
-title = "older wheel tests (kolo, rings, tables, positions)"
+title = "kolo · older wheel tests"
+description = "older wheel tests (kolo, rings, tables, positions)"
 status = "old"
 
 [[family]]

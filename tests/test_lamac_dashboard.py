@@ -184,8 +184,8 @@ def families_section(page: str) -> str:
 
 
 def active_rows(page: str) -> list[str]:
-    table = families_section(page).split("<details")[0]
-    return re.findall(r'<tr(?: class="numbered")?><td class="times">(?:(?!</tr>).)*?<td class="family">.*?</tr>', table)
+    table = families_section(page).split('<details id="finished-families">')[0]
+    return re.findall(r'<tr(?: class="numbered")?><td class="times">(?:(?!</tr>).)*?<td class="family"[^>]*>.*?</tr>', table)
 
 
 FAMILY_SAMPLES = {
@@ -311,6 +311,17 @@ def test_registry_ids_are_unique_the_fields_known_and_every_writeup_exists():
         assert family.title
 
 
+def test_every_title_is_short_enough_for_one_line_on_the_families_tab():
+    long = {f.id: f.title for f in lamac_dashboard.load_registry().values() if len(f.title) > 40}
+    assert not long
+
+
+def test_registry_takes_a_description(tmp_path):
+    path = tmp_path / "rodiny.toml"
+    path.write_text('[[family]]\nid = "a"\npattern = "^a"\ntitle = "a"\ndescription = "the long a"\nstatus = "old"\n')
+    assert lamac_dashboard.load_registry.__wrapped__(path)["a"].description == "the long a"
+
+
 def test_registry_with_an_unknown_field_a_repeated_id_or_a_bad_status_fails_loud(tmp_path):
     head = 'id = "a"\npattern = "^a"\ntitle = "a"\nstatus = "old"\n'
     for text, error in ((head + 'colour = "red"\n', "unknown fields"), (f"[[family]]\n{head}\n[[family]]\n{head}", "listed twice"), (head.replace("old", "maybe"), "status")):
@@ -323,20 +334,31 @@ def test_registry_with_an_unknown_field_a_repeated_id_or_a_bad_status_fails_loud
 def test_titles_say_the_family_in_english():
     title = lamac_dashboard.family_title
     of = lamac_dashboard.family_of_name
-    assert title(of("hruba_0of20_latin_shbench_open_s2_cap1")) == "brute force, no homophones"
-    assert title(of("hruba_0of20_latin_shbench_open_s2_cap2")) == "brute force, homophones"
-    assert title(of("hruba_plant_1of75_latin_shbench_open_s2_cap1")) == "brute force controls"
-    assert title(of("hruba_plant_1of75_latin_shbench_open_s2_cap1_ind_k2")) == "brute force controls, indicator turns"
-    assert title(of("hruba_3of20_latin_shbench_open_s2_cap1_ind_k2")) == "brute force, indicator sets the turn, +2 clicks per word"
-    assert title(of("hruba_3of20_latin_shbench_open_s2_cap1_ind_km1_rev")) == "brute force, indicator sets the turn, -1 click per word, row counted backwards"
-    assert title(of("hruba_3of20_latin_shbench_open_s2_cap1_prevword_k0")) == "brute force, last unit of the previous word sets the turn, step 0"
-    assert title(of("hruba_3of20_me_shbench_open")) == "brute force, old score"
-    assert title(of("kostra_p2v2_k2c23copy3wholernearest_gword_B_s8_1of2")) == "kostra p2 v2 small grid, group word (weak, rules nothing out)"
-    assert title(of("kostra_p2v2_k2c23copy3wholernearest_g2-4_B_s8_1of2")) == "kostra p2 v2 small grid, group 2 to 4"
-    assert title(of("kostra_p3v2_latin_k2c23copy3wholernearest_gword_B_s8")) == "kostra p3 v2 small grid, group word (not run)"
-    assert title(of("kostra_p2v2_check_s8")) == "kostra p2 v2 check"
-    assert title(of("kostra_p2v2_k2c23copy3wholernearest_gword_B_sb")) == "kostra p2 v2 all configurations (old)"
+    assert title(of("hruba_0of20_latin_shbench_open_s2_cap1")) == "hruba · cap1"
+    assert title(of("hruba_0of20_latin_shbench_open_s2_cap2")) == "hruba · cap2"
+    assert title(of("hruba_plant_1of75_latin_shbench_open_s2_cap1")) == "hruba · controls"
+    assert title(of("hruba_plant_1of75_latin_shbench_open_s2_cap1_ind_k2")) == "hruba · controls · indicator"
+    assert title(of("hruba_plant_1of75_latin_shbench_open_s2_cap1_prevword_k0")) == "hruba · controls · prev word"
+    assert title(of("hruba_3of20_latin_shbench_open_s2_cap1_ind_k2")) == "hruba · indicator · step +2"
+    assert title(of("hruba_3of20_latin_shbench_open_s2_cap1_ind_km1_rev")) == "hruba · indicator · step −1 · rev"
+    assert title(of("hruba_3of20_latin_shbench_open_s2_cap1_prevword_k0")) == "hruba · prev word · step 0"
+    assert title(of("hruba_3of20_latin_shbench_open_s2_cap1_prevword_km1_rev")) == "hruba · prev word · step −1 · rev"
+    assert title(of("hruba_3of20_me_shbench_open")) == "hruba · old score"
+    assert title(of("kostra_p2v2_k2c23copy3wholernearest_gword_B_s8_1of2")) == "kostra p2v2 · small grid · word"
+    assert title(of("kostra_p2v2_k2c23copy3wholernearest_g2-4_B_s8_1of2")) == "kostra p2v2 · small grid · 2-4"
+    assert title(of("kostra_p3v2_latin_k2c23copy3wholernearest_gword_B_s8")) == "kostra p3v2 · small grid · word"
+    assert title(of("kostra_p2v2_check_s8")) == "kostra p2v2 · check"
+    assert title(of("kostra_p2v2_k2c23copy3wholernearest_gword_B_sb")) == "kostra p2v2 · all configs (old)"
     assert title("f66r") == "Rosetta (f66r stateful)"
+
+
+def test_the_description_is_the_hover_title_of_the_family_on_both_tables():
+    tooltip = '<td class="family" title="brute force, last unit of the previous word sets the turn, step -1, row counted backwards">hruba · prev word · step −1 · rev</td>'
+    active = FamilyRow("hruba_prevword_km1_rev", waiting=Counter(hruba=3), first=0)
+    finished = FamilyRow("hruba_prevword_km1_rev", done={"a"})
+    assert tooltip in lamac_dashboard.family_row(active, None, False)
+    assert tooltip in lamac_dashboard.finished_families_html([finished])
+    assert '<td class="family">kostra p2</td>' in lamac_dashboard.finished_families_html([FamilyRow("kostra_p2", done={"a"})])
 
 
 def test_a_name_no_pattern_matches_is_an_unregistered_family_with_its_prefix():
@@ -389,7 +411,10 @@ def test_families_in_run_order_with_topics_hosts_and_progress(page):
     assert "2 cpu" in rosetta and ">next<" in rosetta and "vps 1" in rosetta and "1/625" in rosetta and "end ~" not in rosetta
     assert f'href="{lamac_dashboard.WRITEUPS}/stateful_wheel.html"' in rosetta
     assert "1 skipped (parked)" in rows[2] and ">parked<" in rows[2]
-    numbers = '<tr class="numbers"><td colspan="8"><div>manuscript: 0 composing configs in 0 programs over 1 texts · nulls: 2 configs over 2 texts (1 with any)</div></td></tr>'
+    numbers = (
+        '<tr class="numbers"><td colspan="8"><details id="numbers-f66r"><summary>manuscript 0 configs</summary>'
+        "<div>manuscript: 0 composing configs in 0 programs over 1 texts · nulls: 2 configs over 2 texts (1 with any)</div></details></td></tr>"
+    )
     assert rosetta.startswith('<tr class="numbered">') and rosetta + numbers in section and section.count('<tr class="numbers">') == 1
     assert rows[0].startswith("<tr>") and rows[2].startswith("<tr>")
 
@@ -399,6 +424,16 @@ def test_numbers_row_reads_as_one_block_with_its_family():
     assert "tr.numbered td { border-bottom: 0; }" in css and "tr.numbered td, tr.numbers td { background: var(--bg); }" in css
     numbers_rule = re.search(r"^tr\.numbers td \{([^}]*)\}", css, re.MULTILINE).group(1)
     assert "border-bottom" not in numbers_rule and "padding: 0 8px 6px 2em" in numbers_rule and "font-size: .88em" in numbers_rule and "color: var(--muted)" in numbers_rule
+    assert "tr.numbers details { margin-top: 0; }" in css and 'tr.numbers summary::after { content: " ▸"; }' in css and 'tr.numbers details[open] > summary::after { content: " ▾"; }' in css
+
+
+def test_numbers_fold_per_family_and_keep_their_state_by_id_across_reloads(page):
+    folds = re.findall(r'<details id="([^"]+)">', families_section(page))
+    assert folds == ["numbers-f66r", "finished-families"]
+    assert "<details id=\"numbers-f66r\" open" not in page
+    script = lamac_dashboard.PAGE_SCRIPT
+    assert 'fresh.querySelectorAll(\"details[id]\").forEach((d) => { const old = document.getElementById(d.id); if (old) d.open = old.open; });' in script
+    assert 'document.querySelectorAll(\"details[id]\").forEach((d) => { try { const open = localStorage.getItem(`open:${d.id}`)' in script
 
 
 def test_families_sort_by_label_running_then_next_then_after_n_then_the_rest():
@@ -443,7 +478,7 @@ def test_finished_families_stay_open_or_folded_across_reloads(page):
 
 
 def test_dlq_and_finished_families_fold_below(page):
-    folded = families_section(page).split("<details")[1]
+    folded = families_section(page).split('<details id="finished-families">')[1]
     assert "finished families (1)" in folded and "kostra p2" in folded and '<span class=warn>1</span>' in folded
     assert folded.count('<td class="family">') == 1
 
@@ -499,9 +534,10 @@ def test_summary_ranks_brute_force_by_vs_single_without_fixed_tables():
     }
     summary = lamac_dashboard.summarize(state)
     assert summary["top"] == [[0.191, 0.094, "k2 opposite prev proj_above + prev prev proj_below"], [0.05, 0.2, "k3 prev whole"]] and "top_by_gain" not in summary
-    assert lamac_dashboard.family_numbers([summary]) == [
-        "best (vs no wheel): k2 opposite prev proj_above + prev prev proj_below +0.191 (null +0.094) · k3 prev whole +0.05 (null +0.2)"
-    ]
+    assert lamac_dashboard.family_numbers([summary]) == (
+        "best +0.191",
+        ["best (vs no wheel): k2 opposite prev proj_above + prev prev proj_below +0.191 (null +0.094) · k3 prev whole +0.05 (null +0.2)"],
+    )
 
 
 def test_summary_ranks_by_gain_without_degenerate_failed_or_nan():
@@ -517,7 +553,7 @@ def test_summary_ranks_by_gain_without_degenerate_failed_or_nan():
     }
     summary = lamac_dashboard.summarize(state)
     assert summary == {"finished": False, "records": 5, "top_by_gain": [[5, "e"], [3.5, "a | static | word"]]}
-    assert lamac_dashboard.family_numbers([summary]) == ["best (vs null): e (+5) · a | static | word (+3.5)"]
+    assert lamac_dashboard.family_numbers([summary]) == ("best vs null +5", ["best (vs null): e (+5) · a | static | word (+3.5)"])
 
 
 def test_fingerprint_shards_and_the_control_summarise_by_distance_with_gain_over_null():
@@ -531,7 +567,8 @@ def test_fingerprint_shards_and_the_control_summarise_by_distance_with_gain_over
         ],
     }
     control = {"finished": True, "records": [{"word+2": {"rank": 1, "of": 43, "records": {"word+2": {"distance": 0.4}, "static": {"distance": 0.9}, "char+1": {"distance": 0.7}}}}]}
-    lines = lamac_dashboard.family_numbers([lamac_dashboard.summarize(shard), lamac_dashboard.summarize(control)])
+    headline, lines = lamac_dashboard.family_numbers([lamac_dashboard.summarize(shard), lamac_dashboard.summarize(control)])
+    assert headline == "controls: worst rank 1"
     assert lines == [
         "control: planted word+2 ranks 1 of 43, lead +0.30 over the closest other rule",
         "fingerprints: 2 of 3 configs closer than their null; closest: k1 below half1 | word+1 | word d 1.10 (+0.20) · k2 next whole | word+2 | word d 1.50 (+0.50)",

@@ -1,5 +1,5 @@
 """
-The breakers' operations page, one static HTML file that reloads itself every 30 s (one script counts its age, swaps the new page in and keeps the finished families open or folded as left, localStorage across loads): on top the
+The breakers' operations page, one static HTML file that reloads itself every 30 s (one script counts its age, swaps the new page in and keeps every fold with an id, the finished families and each family's numbers, open or folded as left, localStorage across loads): on top the
 live architecture picture (the controller, rfox_api's queue, kv and metrics, the machines with a honeycomb per core, the control
 plane's last order, read in one request), the machines (slots, memory,
 beat, pause) with their cores as a honeycomb, the core time and the queue over 24 hours, what runs where. Then
@@ -8,7 +8,7 @@ family_of_name: `kostra_p2v2_s8`, `hruba_cap1`, `f66r`; a name no pattern matche
 runners get to them (the topics in `voynich/priorita` order, then queue order): what runs on which machine,
 what waits under which topic, done / all, the last done, DLQ, the write-up in docs/rodiny. Done is counted
 from checkpoint names alone (the store's list and data/checkpoints); the numbers so far are read from the
-checkpoints only for an active family the registry marks with `numbers`. Finished families fold below.
+checkpoints only for an active family the registry marks with `numbers`, folded to the best one. Finished families fold below.
 
 Cost: a checkpoint of an active family is summarised once per (path, mtime, size) into SUMMARY_CACHE (summarize);
 a store copy is downloaded into lamac_view's CHECKPOINT_CACHE only when lamac_view.cache_is_due says so,
@@ -94,14 +94,14 @@ SHARDS = re.compile(r"\d+of(\d+)")
 HRUBA_OPTION = re.compile(r"--([a-z-]+) (?!--)(\S+)")
 HRUBA_PLANT = re.compile(r"--plant\b")
 UNREGISTERED = "unregistered: "
-FAMILY_FIELDS = {"id", "pattern", "title", "writeup", "status", "note", "numbers"}
+FAMILY_FIELDS = {"id", "pattern", "title", "description", "writeup", "status", "note", "numbers"}
 FAMILY_STATUSES = ("reads", "control", "old")
 REGISTRY = FAMILY_DOCS / "rodiny.toml"
 
 
 @dataclass(frozen=True)
 class Family:
-    """One family of the registry docs/rodiny/rodiny.toml: which job names it takes, its title, its write-up docs/rodiny/<writeup>.md, what it is (reads, control, old), whether its checkpoints carry numbers worth summarising."""
+    """One family of the registry docs/rodiny/rodiny.toml: which job names it takes, its short title and the long description shown on hover, its write-up docs/rodiny/<writeup>.md, what it is (reads, control, old), whether its checkpoints carry numbers worth summarising."""
 
     id: str
     pattern: re.Pattern
@@ -110,6 +110,7 @@ class Family:
     writeup: str = ""
     note: str = ""
     numbers: bool = False
+    description: str = ""
 
 
 @dataclass
@@ -219,7 +220,7 @@ def load_registry(path: Path = REGISTRY) -> dict[str, Family]:
     for entry in tomllib.loads(path.read_text(encoding="utf-8"))["family"]:
         if unknown := set(entry) - FAMILY_FIELDS:
             raise ValueError(f"{path}: family {entry.get('id')} has unknown fields {sorted(unknown)}")
-        family = Family(entry["id"], re.compile(entry["pattern"]), entry["title"], entry["status"], entry.get("writeup", ""), entry.get("note", ""), entry.get("numbers", False))
+        family = Family(entry["id"], re.compile(entry["pattern"]), entry["title"], entry["status"], entry.get("writeup", ""), entry.get("note", ""), entry.get("numbers", False), entry.get("description", ""))
         if family.id in registry:
             raise ValueError(f"{path}: family {family.id} is listed twice")
         if family.status not in FAMILY_STATUSES:
@@ -281,6 +282,13 @@ def family_title(family: str) -> str:
         return "unregistered family: " + family.removeprefix(UNREGISTERED)
     known = registered(family)
     return known.title if known else family
+
+
+def family_cell(family: str) -> str:
+    """The family's title cell, with the registry's description as its hover title when there is one."""
+    known = registered(family)
+    tooltip = f' title="{esc(known.description)}"' if known and known.description else ""
+    return f'<td class="family"{tooltip}>{esc(family_title(family))}</td>'
 
 
 def family_writeup(family: str) -> str:
@@ -738,7 +746,8 @@ def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str],
     """
     The queue by topic in run order, then one table row per active family (running or waiting): the running ones first,
     then the ones next in the queue in the order the runners get to them, with the numbers of its checkpoints so far in one row
-    under it (no line between the two, one background, the line under the numbers); the finished families folded below.
+    under it (no line between the two, one background, the line under the numbers), folded to its best number by default;
+    the finished families folded below.
     """
     topics = view.counts.get("topics", {})
     by_topic = " · ".join(f"{esc(t)} {topics[t].get('visible', 0)}" + (f" ({topics[t]['in_flight']} in flight)" if topics[t].get("in_flight") else "") for t in order if t in topics)
@@ -753,13 +762,13 @@ def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str],
         body = []
         for r in active:
             known = registered(r.key)
-            numbers = []
+            headline, numbers = "", []
             if known and known.numbers and (r.running or r.first is not None):
-                numbers = family_numbers(list(family_checkpoints(view, r.key, store_jobs, summaries).values()))
+                headline, numbers = family_numbers(list(family_checkpoints(view, r.key, store_jobs, summaries).values()))
             body.append(family_row(r, rates.get(r.key), bool(numbers)))
             if numbers:
                 lines = "".join(f"<div>{esc(line)}</div>" for line in numbers)
-                body.append(f'<tr class="numbers"><td colspan="8">{lines}</td></tr>')
+                body.append(f'<tr class="numbers"><td colspan="8"><details id="numbers-{esc(r.key)}"><summary>{esc(headline)}</summary>{lines}</details></td></tr>')
         out.append(f'<div class="scroll"><table class="families">{head}{"".join(body)}</table></div>')
     out.append(finished_families_html([r for r in rows.values() if not r.active]))
     out.append("</section>")
@@ -797,7 +806,7 @@ def family_row(r: FamilyRow, rate: float | None, numbered: bool) -> str:
     dlq = f'<span class="warn">{r.dlq}</span>' if r.dlq else ""
     opening = '<tr class="numbered">' if numbered else "<tr>"
     return (
-        f'{opening}<td class="times">{family_writeup(r.key)}</td><td class="family">{esc(family_title(r.key))}</td><td class="progress">{progress}</td><td class="num">{nxt}</td>'
+        f'{opening}<td class="times">{family_writeup(r.key)}</td>{family_cell(r.key)}<td class="progress">{progress}</td><td class="num">{nxt}</td>'
         f'<td class="num">{waits}</td><td class="hosts">{runs}</td><td class="times">{esc(ago(r.last))}</td><td class="num">{dlq}</td></tr>'
     )
 
@@ -891,14 +900,22 @@ def end_time(moment: float) -> str:
     return when.strftime("%H:%M" if when.date() == datetime.date.today() else "%Y-%m-%d %H:%M")
 
 
-def family_numbers(summaries: list[dict]) -> list[str]:
-    """What the family found so far, a line or two: composing configurations against the nulls, the best by vs single (turn matters) or by gain over the null."""
-    lines = []
+def family_numbers(summaries: list[dict]) -> tuple[str, list[str]]:
+    """
+    What the family found so far, a line or two: composing configurations against the nulls, the best by vs single
+    (turn matters) or by gain over the null, the controls, the fingerprints.
+
+    Returns:
+        (headline, lines): the headline is the best number for the folded row, the first of best vs single, best
+        gain over the null, the worst control rank, the fingerprints closer than their null, the composing configs.
+    """
+    lines, headlines = [], []
     texts = [s for s in summaries if "book" in s]
     if texts:
         configs, programs, book_texts = (sum(s["book"][i] for s in texts) for i in range(3))
         null_configs, null_hits, null_texts = (sum(s["nulls"][i] for s in texts) for i in range(3))
         lines.append(f"manuscript: {configs:,} composing configs in {programs:,} programs over {book_texts:,} texts · nulls: {null_configs:,} configs over {null_texts:,} texts ({null_hits:,} with any)")
+        headlines.append((4, f"manuscript {configs:,} configs"))
     best: dict[str, tuple[float, float]] = {}
     for s in summaries:
         for vs_single, gain, label in s.get("top", []):
@@ -906,6 +923,7 @@ def family_numbers(summaries: list[dict]) -> list[str]:
     if best:
         top = sorted(best.items(), key=lambda kv: (-kv[1][0], -kv[1][1]))[:TOP]
         lines.append("best (vs no wheel): " + " · ".join(f"{label} {vs_single:+g} (null {gain:+g})" for label, (vs_single, gain) in top))
+        headlines.append((0, f"best {top[0][1][0]:+g}"))
     by_gain: dict[str, float] = {}
     for s in summaries:
         for gain, label in s.get("top_by_gain", []):
@@ -913,15 +931,20 @@ def family_numbers(summaries: list[dict]) -> list[str]:
     if by_gain:
         top = sorted(by_gain.items(), key=lambda kv: -kv[1])[:TOP]
         lines.append("best (vs null): " + " · ".join(f"{label} ({gain:+g})" for label, gain in top))
-    for rule, rank, of, lead in (c for s in summaries for c in s.get("controls", [])):
+        headlines.append((1, f"best vs null {top[0][1]:+g}"))
+    controls = [c for s in summaries for c in s.get("controls", [])]
+    for rule, rank, of, lead in controls:
         lines.append(f"control: planted {rule} ranks {rank} of {of}" + ("" if lead is None else f", lead {lead:+.2f} over the closest other rule"))
+    if controls:
+        headlines.append((2, f"controls: worst rank {max(c[1] for c in controls)}"))
     printed = [s["fingerprints"] for s in summaries if "fingerprints" in s]
     if printed:
         scored, over = sum(p[0] for p in printed), sum(p[1] for p in printed)
         closest = sorted(tuple(c) for p in printed for c in p[2])[:TOP]
         tail = "; closest: " + " · ".join(f"{label} d {distance:.2f} ({gain:+.2f})" for distance, gain, label in closest) if closest else ""
         lines.append(f"fingerprints: {over:,} of {scored:,} configs closer than their null{tail}")
-    return lines
+        headlines.append((3, f"fingerprints {over:,} of {scored:,}"))
+    return min(headlines, default=(0, ""))[1], lines
 
 
 def finished_families_html(rows: list[FamilyRow]) -> str:
@@ -929,7 +952,7 @@ def finished_families_html(rows: list[FamilyRow]) -> str:
     if not rows:
         return ""
     rows = sorted(rows, key=lambda r: -(r.last or 0))
-    body = "".join(f'<tr><td class="family">{esc(family_title(r.key))}</td><td class="num">{len(r.done):,}</td><td class="times">{esc(ago(r.last))}</td><td class="num">{f"<span class=warn>{r.dlq}</span>" if r.dlq else ""}</td><td class="times">{family_writeup(r.key)}</td></tr>' for r in rows)
+    body = "".join(f'<tr>{family_cell(r.key)}<td class="num">{len(r.done):,}</td><td class="times">{esc(ago(r.last))}</td><td class="num">{f"<span class=warn>{r.dlq}</span>" if r.dlq else ""}</td><td class="times">{family_writeup(r.key)}</td></tr>' for r in rows)
     head = "<tr><th>family</th><th>done</th><th>last done</th><th>DLQ</th><th></th></tr>"
     return f'<details id="finished-families"><summary>finished families ({len(rows)}): nothing waits or runs · <a href="{WRITEUPS}/README.html">all write-ups</a></summary><div class="scroll"><table class="families">{head}{body}</table></div></details>'
 
@@ -1417,6 +1440,11 @@ tr.numbered td { border-bottom: 0; }
 tr.numbered td, tr.numbers td { background: var(--bg); }
 tr.numbers td { color: var(--muted); font-size: .88em; font-variant-numeric: tabular-nums; padding: 0 8px 6px 2em; white-space: normal; overflow-wrap: anywhere; }
 details { margin-top: 8px; }
+tr.numbers details { margin-top: 0; }
+tr.numbers summary { list-style: none; }
+tr.numbers summary::-webkit-details-marker { display: none; }
+tr.numbers summary::after { content: " ▸"; }
+tr.numbers details[open] > summary::after { content: " ▾"; }
 summary { cursor: pointer; color: var(--muted); }
 svg.chart { display: block; width: 100%; height: auto; font-size: 11px; }
 svg.chart .grid { stroke: var(--line); stroke-width: 1; }
