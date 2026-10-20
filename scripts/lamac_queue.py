@@ -7,7 +7,8 @@ queue itself: RemoteFox adds jobs with `lamac_api.py add`, every machine's runne
 Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint in the store is acked (the message
            leaves the queue; a finished copy only on this disk is pushed into the store first, put back when the
            push fails), a traceback (exit code above 0) goes to the dead-letter queue with the tail of its .err and
-           leaves the main queue, a kill (signal: by hand, OOM) is put back for the next free machine; (2) a heartbeat
+           leaves the main queue, a kill (signal: by hand, OOM) is put back for the next free machine (a job SIGKILLed
+           KILL_LIMIT times goes to the dead-letter queue); (2) a heartbeat
            into the store for every running job, and its status file into the store for the overview;
            (3) the reaper: a job marked in flight whose heartbeat is gone (the machine died) is put back by
            whoever notices; (4) free slots are filled from the queue in the order of topics the store's `voynich/priorita` gives
@@ -75,13 +76,16 @@ Memory     every round the RSS of every running job (VmRSS of its process and it
            `voynich/mem/<family>` = {peak_mb, samples, jobs, time, host}, written at most once in MEM_PUSH_EVERY per
            family while it grows and once in MEM_REFRESH_EVERY otherwise, read at most once in MEM_READ_EVERY, so a
            new machine starts from what the pool learnt. A skeleton job's family is its floor (`kostra_p2v2`), its
-           shards have no NofM. Every job counts in its program's key too (`voynich/mem/program/kostra_p2`, from the
-           line's `<program>:`). A family is trusted after MEM_MIN_SAMPLES samples or MEM_MIN_JOBS measured jobs
-           that ended well (short shards never reach the samples); one not trusted counts its program's peak when
-           that is trusted, else at least MEM_DEFAULT_MB; a family with an entry in MEM_UNTRUSTED_FAMILY_MB (by
-           name prefix) counts that instead of its program's peak. The room for a job is MemAvailable minus --mem-floor (the floor stays: the VPS's other
-           services take their own peaks) minus what the running jobs may still grow to their family's peak (one
-           just launched has not grown yet). A job that does not fit is held to the end of the round and put back
+           shards have no NofM. A family is trusted after MEM_MIN_SAMPLES samples or MEM_MIN_JOBS measured jobs
+           that ended well (short shards never reach the samples); one not trusted counts its entry in
+           MEM_UNTRUSTED_FAMILY_MB (by name prefix), else MEM_DEFAULT_MB, never less than it has shown so far, and
+           never another family's peak (20 Oct 2026: the brute force's memory follows its language's corpus, 155 MB
+           latin to 1150 MB castilian, and the one peak of the program made every unseen family count castilian's).
+           The room for a job is MemAvailable minus --mem-floor, a small reserve for the system; what the running
+           jobs may still grow is not reserved (RemoteFox 20 Oct 2026: "když to chcípne, tak to chcípne, ne že tam
+           rezervuješ 708 MB pro úlohy, co tu paměť nikdy nežerou"). Every job runs with oom_score_adj 1000, so the
+           OOM killer takes a job, never the runner or the API beside it; a job SIGKILLed unasked is put back and
+           goes to the DLQ at its KILL_LIMIT-th kill (`voynich/killed/<job>`). A job that does not fit is held to the end of the round and put back
            (no cooldown) and its topic is left alone for the round, so the next look goes to a lower topic (one heavy
            family on top must not use up the round's MEM_SKIPS_PER_ROUND looks on its own pieces), and
            a round that found nothing to fit waits MEM_RETRY_SECONDS before it asks again unless the room grew
@@ -177,6 +181,8 @@ NOT_YET = 5
 DEFER_SECONDS = 900
 DEFER_LIMIT = 48
 DEFER_TTL = 3 * 86400
+KILL_LIMIT = 3
+KILL_TTL = 3 * 86400
 DRAIN_SECONDS = 120
 LOG_LINES = 200
 LOG_EVERY = 60
@@ -194,13 +200,12 @@ TRY_KILL_AFTER = 30
 TIMED_OUT = 124
 MEM_PREFIX = "voynich/mem/"
 MEM_DEFAULT_MB = 600
-# A sieve family not yet trusted: 1.3x the sieve's peak of 19 Oct 2026 (323 MB, sito_Nof15_latin_c23_m3, 544 samples).
-# Each language x reading is its own family, so most pieces start untrusted, and program/sito holds 1026 MB of some
-# older sieve; counted for every untrusted piece, new and running, it kept about 4 GB machines at a third.
+MEM_FLOOR_MB = 300
+# A sieve family not yet trusted: 1.3x the sieve's peak of 19 Oct 2026 (323 MB, sito_Nof15_latin_c23_m3, 544 samples);
+# each language x reading is its own family, so most pieces start untrusted.
 MEM_UNTRUSTED_FAMILY_MB = {"sito_": 420}
 MEM_MIN_SAMPLES = 30
 MEM_MIN_JOBS = 3
-MEM_PROGRAM_PREFIX = "program/"
 MEM_READ_EVERY = 1800
 MEM_PUSH_EVERY = 300
 MEM_REFRESH_EVERY = 3600
@@ -388,7 +393,7 @@ class Runner:
     python: str
     tables: list[str]
     launch: object = None
-    mem_floor_mb: int = 1200
+    mem_floor_mb: int = MEM_FLOOR_MB
     free_mb: object = None
     all_cores: bool = False
     kill: object = None
@@ -666,32 +671,25 @@ class Runner:
                 continue
             self.rss_now[name] = mb
             r.peak_mb, r.samples = max(r.peak_mb, mb), r.samples + 1
-            for family in self.families(name, r.job.args):
-                peak = self.peak(family)
-                peak.samples += 1
-                peak.new_samples += 1
-                if mb > peak.peak_mb:
-                    peak.peak_mb, peak.grew = mb, True
+            peak = self.peak(memory_family(name))
+            peak.samples += 1
+            peak.new_samples += 1
+            if mb > peak.peak_mb:
+                peak.peak_mb, peak.grew = mb, True
         self.push_peaks()
-
-    def families(self, name: str, args: list[str]) -> list[str]:
-        """The store keys a job's memory counts in: its family and, when its line is known, its program's."""
-        program = program_family(args)
-        return [memory_family(name)] + ([program] if program else [])
 
     def count_finished(self, name: str, r: Running) -> None:
         """
-        A job that ended well and was measured at least once is one more job behind its families' peaks: a family
+        A job that ended well and was measured at least once is one more job behind its family's peak: a family
         of short jobs (a p2v2 shard ends within a minute) is trusted after MEM_MIN_JOBS of them, not only after
         MEM_MIN_SAMPLES samples it would never reach.
         """
         if not r.samples:
             return
-        for family in self.families(name, r.job.args):
-            peak = self.peak(family)
-            peak.jobs += 1
-            peak.new_samples += 1
-            peak.urgent = peak.urgent or peak.jobs <= MEM_MIN_JOBS
+        peak = self.peak(memory_family(name))
+        peak.jobs += 1
+        peak.new_samples += 1
+        peak.urgent = peak.urgent or peak.jobs <= MEM_MIN_JOBS
 
     def peak(self, family: str) -> Peak:
         """The family's peak, merged with the store's value when that was last read MEM_READ_EVERY ago or never."""
@@ -720,32 +718,21 @@ class Runner:
             self.api.kv_put(MEM_PREFIX + family, {"peak_mb": peak.peak_mb, "samples": peak.samples, "jobs": peak.jobs, "time": time.strftime("%Y-%m-%dT%H:%M:%S"), "host": self.api.host}, MEM_TTL)
             peak.pushed_at, peak.new_samples, peak.grew, peak.urgent = now, 0, False, False
 
-    def need_mb(self, name: str, args: list[str] = ()) -> int:
+    def need_mb(self, name: str) -> int:
         """
         The memory a job is expected to take at its peak: its family's once that is trusted, else its
-        MEM_UNTRUSTED_FAMILY_MB entry, else its program's (from the line's `<program>:`) once that is trusted, else
-        MEM_DEFAULT_MB; never below what the family has shown so far.
+        MEM_UNTRUSTED_FAMILY_MB entry or MEM_DEFAULT_MB, never below what the family has shown so far.
         """
         peak = self.peak(memory_family(name))
         if trusted(peak):
             return peak.peak_mb
-        expected = next((mb for prefix, mb in MEM_UNTRUSTED_FAMILY_MB.items() if name.startswith(prefix)), None)
-        if expected is not None:
-            return max(peak.peak_mb, expected)
-        program = program_family(args)
-        if program and trusted(self.peak(program)):
-            return max(peak.peak_mb, self.peak(program).peak_mb)
-        return max(peak.peak_mb, MEM_DEFAULT_MB)
-
-    def growth_mb(self, skip: str | None = None) -> int:
-        """What the running jobs (but `skip`) may still grow to their families' peaks, from this round's RSS."""
-        return sum(max(0, self.need_mb(name, r.job.args) - self.rss_now.get(name, 0)) for name, r in self.running.items() if name != skip)
+        expected = next((mb for prefix, mb in MEM_UNTRUSTED_FAMILY_MB.items() if name.startswith(prefix)), MEM_DEFAULT_MB)
+        return max(peak.peak_mb, expected)
 
     def room_mb(self, skip: str | None = None) -> tuple[int, int]:
-        """(room, free): MemAvailable minus the floor and the running jobs' growth; with `skip`, as if that job had stopped."""
+        """(room, free): MemAvailable minus the floor; with `skip`, as if that job had stopped."""
         free = (self.free_mb or available_mb)()
-        room = free - self.mem_floor_mb - self.growth_mb(skip)
-        return (room + self.rss_now.get(skip, 0) if skip else room), free
+        return free - self.mem_floor_mb + self.rss_now.get(skip, 0), free
 
     def send_log(self) -> None:
         """The tail of this runner's log into the store, at most once in LOG_EVERY seconds and only when it changed."""
@@ -814,6 +801,8 @@ class Runner:
                 self.api.put_back(r.receipt)
                 self.api.clear_inflight(name)
                 log(f"{name} no longer runs here (adopted, no exit code), put back into the queue")
+            elif r.proc.returncode == -signal.SIGKILL:
+                self.settle_killed(name, r)
             else:
                 self.api.put_back(r.receipt)
                 self.api.clear_inflight(name)
@@ -821,6 +810,28 @@ class Runner:
                 if not asked:
                     self.failed_at[name] = time.time()
                 log(f"{name} killed (signal {-r.proc.returncode}), put back into the queue" + ("" if asked else "; not taken here for an hour"))
+
+    def settle_killed(self, name: str, r: Running) -> None:
+        """
+        A job SIGKILLed unasked (the OOM killer: its oom_score_adj puts it first) goes back into the queue and is
+        left to the other machines for an hour; at its KILL_LIMIT-th kill (`voynich/killed/<job>`, any machine) it
+        goes to the DLQ instead of looping through the pool.
+        """
+        key = f"voynich/killed/{name}"
+        count = (self.api.kv_get(key) or {}).get("count", 0) + 1
+        if count >= KILL_LIMIT:
+            receipt = self.api.dead_letter(name, shlex.join(r.job.args), -signal.SIGKILL, f"SIGKILL {count} times (the OOM killer?), the last on {self.api.host}")
+            self.api.ack(r.receipt)
+            self.api.clear_inflight(name)
+            self.api.kv_delete(key)
+            log(f"{name} killed (SIGKILL) {count} times, stored in the DLQ as {receipt}")
+            return
+
+        self.api.kv_put(key, {"count": count, "time": time.strftime("%Y-%m-%dT%H:%M:%S")}, KILL_TTL)
+        self.api.put_back(r.receipt)
+        self.api.clear_inflight(name)
+        self.failed_at[name] = time.time()
+        log(f"{name} killed (SIGKILL, {count} of {KILL_LIMIT}), put back into the queue; not taken here for an hour")
 
     def defer(self, name: str, r: Running) -> None:
         """A job whose lower floor is missing: back into the queue after DEFER_SECONDS, into the DLQ after DEFER_LIMIT deferrals."""
@@ -988,7 +999,7 @@ class Runner:
                 self.make_room(topics, skip)
                 return busy, took_any, True
             if room <= 0 or (self.mem_blocked and room < self.mem_blocked[1] and time.time() - self.mem_blocked[0] < MEM_RETRY_SECONDS):
-                self.note("memory room", f"free {available} MB, floor {self.mem_floor_mb} MB, the running jobs may still grow by {self.growth_mb()} MB: no room for the waiting jobs now")
+                self.note("memory room", f"free {available} MB, floor {self.mem_floor_mb} MB: no room for the waiting jobs now")
                 self.make_room(topics, skip)
                 return busy, took_any, True
             if len(too_big) >= MEM_SKIPS_PER_ROUND:
@@ -1032,7 +1043,7 @@ class Runner:
                 cooled.append(receipt)
                 self.note(job.name, "stopped or killed here recently, not taken here for an hour; message put back at the end of the round")
                 continue
-            need = self.need_mb(job.name, job.args)
+            need = self.need_mb(job.name)
             if need > room:
                 too_big.append(receipt)
                 left_alone.add(taken_topic)
@@ -1064,7 +1075,7 @@ class Runner:
         if families == self.mem_logged and time.time() - self.mem_logged_at < MEM_LOG_EVERY:
             return
         self.mem_logged, self.mem_logged_at = families, time.time()
-        log(f"memory: {count} waiting jobs put back, room {room} MB above the floor and the running jobs' growth: {families}")
+        log(f"memory: {count} waiting jobs put back, room {room} MB above the floor: {families}")
 
     def make_room(self, topics: list[str], skip: tuple[str, ...] = ()) -> None:
         """
@@ -1092,7 +1103,7 @@ class Runner:
                 self.api.put_back(taken[0])
                 continue
             self.api.put_back(taken[0])
-            need, room = self.need_mb(waiting, waiting_job.args), self.room_mb(name)[0]
+            need, room = self.need_mb(waiting), self.room_mb(name)[0]
             if need > room:
                 self.note(f"no room for {waiting}", f"needs ~{need} MB, {room} MB even once {name} stopped: {name} goes on")
                 continue
@@ -1146,7 +1157,7 @@ def launch_try(api: Api, job: Job, python: str) -> subprocess.Popen:
     path.write_bytes(script)
     env = dict(os.environ, PYTHONPATH=str(CODE_DIR))
     with open(folder / "output.txt", "w") as output:
-        return subprocess.Popen(["timeout", f"--kill-after={TRY_KILL_AFTER}", str(timeout), python, str(path), *job.args[5:]], stdout=output, stderr=subprocess.STDOUT, env=env)
+        return subprocess.Popen(["timeout", f"--kill-after={TRY_KILL_AFTER}", str(timeout), python, str(path), *job.args[5:]], stdout=output, stderr=subprocess.STDOUT, env=env, preexec_fn=prefer_for_oom_kill)
 
 
 def try_folder(name: str) -> Path | None:
@@ -1186,13 +1197,6 @@ def memory_family(name: str) -> str:
     if name.startswith("kostra_"):
         return "_".join(name.split("_")[:2])
     return PIECE_TAIL.sub("_*", job_family(name)).replace("*", "N")
-
-
-def program_family(args: list[str]) -> str | None:
-    """The store key of the program a job line runs (`kostra_p2: ...` -> `program/kostra_p2`, a bare line lamac.py's); None for an adopted job, whose line is unknown."""
-    if not args:
-        return None
-    return MEM_PROGRAM_PREFIX + (args[0][:-1] if args[0].endswith(":") else "lamac")
 
 
 def trusted(peak: Peak) -> bool:
@@ -1462,7 +1466,17 @@ def launch(job: Job, python: str) -> subprocess.Popen:
     env = dict(os.environ, PYTHONPATH="../scripts")
     script = "../scripts/" + SCRIPTS.get(job.args[0], "lamac.py")
     args = job.args[1:] if job.args[0] in SCRIPTS else job.args
-    return subprocess.Popen([python, script, *args, "--checkpoint", f"checkpoints/{job.name}.json"], stdout=out, stderr=err, env=env)
+    return subprocess.Popen([python, script, *args, "--checkpoint", f"checkpoints/{job.name}.json"], stdout=out, stderr=err, env=env, preexec_fn=prefer_for_oom_kill)
+
+
+def prefer_for_oom_kill() -> None:
+    """
+    In the job's child before its exec: oom_score_adj 1000, so the OOM killer takes a job before the runner or the
+    API beside it. Raising one's own score needs no privilege; only os calls, the child of a threaded parent.
+    """
+    fd = os.open("/proc/self/oom_score_adj", os.O_WRONLY)
+    os.write(fd, b"1000")
+    os.close(fd)
 
 
 def parse_args() -> argparse.Namespace:
@@ -1470,7 +1484,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--slots", type=int, default=3)
     p.add_argument("--drain", action="store_true", help="take this machine out of the pool by hand (SIGUSR1, the same drain as systemctl stop): the running runner stops its jobs cleanly (checkpoints saved), puts them back into the queue and ends")
     p.add_argument("--all-cores", action="store_true", help="slots may use every core (staging, shoggden: RemoteFox 14 Oct); default keeps one core free")
-    p.add_argument("--mem-floor", type=int, default=1200, help="MB of MemAvailable that must stay free besides the next job's expected peak and the running jobs' growth (a theory job takes about 1 GB)")
+    p.add_argument("--mem-floor", type=int, default=MEM_FLOOR_MB, help="MB of MemAvailable kept for the system besides the next job's expected peak")
     p.add_argument("--python", default=sys.executable, help="the interpreter to run the breakers with")
     return p.parse_args()
 

@@ -1,7 +1,9 @@
 import os
+import sys
 import gzip
 import json
 import time
+import subprocess
 import urllib.error
 from pathlib import Path
 from dataclasses import field
@@ -235,7 +237,7 @@ def runner(api, slots=2, tables=False, free_mb=None, rss=None):
         procs.append((job, proc))
         return proc
 
-    r = Runner(api, slots, "python", tables if isinstance(tables, list) else (["hruba"] if tables else []), launch=fake_launch, free_mb=free_mb or (lambda: 8000), reap_every=0, rss=rss or (lambda pid: None))
+    r = Runner(api, slots, "python", tables if isinstance(tables, list) else (["hruba"] if tables else []), launch=fake_launch, mem_floor_mb=1200, free_mb=free_mb or (lambda: 8000), reap_every=0, rss=rss or (lambda pid: None))
     return r, procs
 
 
@@ -779,9 +781,6 @@ def test_skeleton_shards_share_their_floors_family():
     assert queue.memory_family("kostra_p2v2_k2c23copy3first1rnearest_g2-4_A") == "kostra_p2v2"
     assert queue.memory_family("kostra_p2v2_d_g7_B") == "kostra_p2v2"
     assert queue.memory_family("kostra_p1_d_g2_f") == "kostra_p1"
-    assert queue.program_family(["kostra_p2:", "--job", "kostra_p2v2_d_g7_B"]) == "program/kostra_p2"
-    assert queue.program_family(["--variant", "states64"]) == "program/lamac"
-    assert queue.program_family([]) is None
 
 
 def test_a_heavy_family_on_top_does_not_starve_a_lighter_one_below(data_dir):
@@ -801,8 +800,11 @@ def test_a_heavy_family_on_top_does_not_starve_a_lighter_one_below(data_dir):
 
 
 def test_short_jobs_write_their_peak_when_they_end(data_dir):
-    """Three p2v2 shards measured once each (300 MB) and finished: the family and its program are trusted at 300
-    MB though far from MEM_MIN_SAMPLES; a new machine expects 300 MB of an unseen p2v2 shard and of any p2 one."""
+    """
+    Three p2v2 shards measured once each (300 MB) and finished: the family is trusted at 300 MB though far from
+    MEM_MIN_SAMPLES; a new machine expects 300 MB of an unseen p2v2 shard, and of another floor's shard the
+    default, not the p2v2 peak (no program key: 20 Oct 2026).
+    """
     api = FakeApi()
     for i in range(3):
         api.add(f"kostra_p2: --job kostra_p2v2_d_g{i}_A")
@@ -813,11 +815,10 @@ def test_short_jobs_write_their_peak_when_they_end(data_dir):
         proc.returncode = 0
     r.round()
     assert api.kv["voynich/mem/kostra_p2v2"]["peak_mb"] == 300 and api.kv["voynich/mem/kostra_p2v2"]["jobs"] == 3
-    assert api.kv["voynich/mem/program/kostra_p2"]["jobs"] == 3
+    assert not any(key.startswith("voynich/mem/program/") for key in api.kv)
     other, _ = runner(api, slots=1)
-    assert other.need_mb("kostra_p2v2_x_g9_B", ["kostra_p2:", "--job", "kostra_p2v2_x_g9_B"]) == 300
-    assert other.need_mb("kostra_p2v3_x_g9_B", ["kostra_p2:", "--job", "kostra_p2v3_x_g9_B"]) == 300
-    assert other.need_mb("kostra_p3_x_g9_B", ["kostra_p3:", "--job", "kostra_p3_x_g9_B"]) == queue.MEM_DEFAULT_MB
+    assert other.need_mb("kostra_p2v2_x_g9_B") == 300
+    assert other.need_mb("kostra_p2v3_x_g9_B") == queue.MEM_DEFAULT_MB
 
 
 def test_heavy_job_on_top_waits_and_a_lighter_one_below_is_taken(data_dir):
@@ -879,36 +880,99 @@ def test_running_jobs_peaks_are_measured_and_shared(data_dir, monkeypatch):
     assert other.need_mb("sito_7of120_ofr_c23_m3") == 1100
 
 
-def test_a_running_job_still_growing_holds_its_room(data_dir):
-    """Just launched, the shard has not grown to its 1500 MB yet: 3500 free less 1200 floor less its 1500 to come
-    leaves 800, not enough for a second 1500 MB shard."""
+def test_what_a_running_job_may_still_grow_is_not_reserved(data_dir):
+    """
+    Just launched, the shard has not grown to its 1500 MB yet: 3500 free less the 1200 floor is room for a second
+    1500 MB shard (RemoteFox 20 Oct 2026: "když to chcípne, tak to chcípne").
+    """
     api = FakeApi()
     api.kv["voynich/mem/sito_Nof120_ofr_c23_m3"] = {"peak_mb": 1500, "samples": 100}
     api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
     api.add("sito: --shard 1 --shards 120 --lang ofr --cuts 23")
     r, procs = runner(api, slots=2, tables=["sito"], free_mb=lambda: 3500)
     r.round()
-    assert [j.name for j, _ in procs] == ["sito_0of120_ofr_c23_m3"]
-    assert len(api.visible) == 1
+    assert [j.name for j, _ in procs] == ["sito_0of120_ofr_c23_m3", "sito_1of120_ofr_c23_m3"]
+    assert api.visible == []
 
 
-def test_unseen_sieve_families_count_the_sieve_estimate_not_the_programs_peak(data_dir, monkeypatch):
+def test_an_untrusted_family_counts_its_own_estimate_never_the_programs_peak():
     """
-    Every language x reading is its own sieve family, so a new piece is untrusted; program/sito holds 1026 MB of an
-    older sieve. 3200 free less the 1200 floor takes four pieces at 420 MB each (it took one at 1026 MB), and a
-    trusted family still counts its own peak.
+    20 Oct 2026: program/hruba held castilian's 1122 MB (its corpus is 37 MB, latin's 4.4 MB) and every unseen brute
+    force family counted it. Now an untrusted family counts its MEM_UNTRUSTED_FAMILY_MB entry or MEM_DEFAULT_MB,
+    or more when it has shown more; a trusted one its own peak.
     """
-    monkeypatch.setattr(queue, "LAUNCH_SETTLE_SECONDS", 0)
     api = FakeApi()
+    api.kv["voynich/mem/program/hruba"] = {"peak_mb": 1122, "samples": 19219, "jobs": 635}
     api.kv["voynich/mem/program/sito"] = {"peak_mb": 1026, "samples": 811, "jobs": 20}
+    api.kv["voynich/mem/hruba_Nof20_latin_shbench_open_s2_cap1_prevword_k0"] = {"peak_mb": 155, "samples": 313, "jobs": 8}
+    api.kv["voynich/mem/hruba_Nof20_latin_shbench_open_s2_cap1_prevword_k1"] = {"peak_mb": 150, "samples": 5, "jobs": 0}
+    api.kv["voynich/mem/hruba_Nof20_castilian_shbench_open_s2_cap1_prevword_k0"] = {"peak_mb": 910, "samples": 26, "jobs": 0}
     api.kv["voynich/mem/sito_Nof15_ofr_c23_m3"] = {"peak_mb": 900, "samples": 100}
-    for lang in ("latin", "mhg", "frm", "me", "occitan"):
-        api.add(f"sito: --shard 1 --shards 15 --lang {lang} --cuts 23 --sh s --bench tee --tag shs_tee")
-    r, procs = runner(api, slots=8, tables=["sito"], free_mb=lambda: 3200)
-    assert r.need_mb("sito_1of15_latin_c23_shs_tee_m3", ["sito:"]) == queue.MEM_UNTRUSTED_FAMILY_MB["sito_"]
-    assert r.need_mb("sito_1of15_ofr_c23_m3", ["sito:"]) == 900
+    r, _ = runner(api)
+    assert r.need_mb("hruba_3of20_latin_shbench_open_s2_cap1_prevword_k0") == 155
+    assert r.need_mb("hruba_3of20_latin_shbench_open_s2_cap1_prevword_k1") == queue.MEM_DEFAULT_MB
+    assert r.need_mb("hruba_3of20_castilian_shbench_open_s2_cap1_prevword_k0") == 910
+    assert r.need_mb("hruba_3of20_mhg_shbench_open_s2_cap1_prevword_k2") == queue.MEM_DEFAULT_MB
+    assert r.need_mb("sito_1of15_latin_c23_shs_tee_m3") == queue.MEM_UNTRUSTED_FAMILY_MB["sito_"]
+    assert r.need_mb("sito_1of15_ofr_c23_m3") == 900
+
+
+def test_the_vps_takes_castilian_beside_a_skeleton_shard(data_dir):
+    """
+    The vps of 20 Oct 2026 12:14: 1625 MB free, a p2v2 shard (440 MB family) just launched. The floor of 800 and
+    708 MB kept for the shard's growth left no room for a castilian piece of 1122 MB; with the default floor and
+    no growth kept it runs.
+    """
+    api = FakeApi()
+    api.prio = {"topics": ["hruba", "cpu"], "pomalu": []}
+    api.kv["voynich/mem/kostra_p2v2"] = {"peak_mb": 440, "samples": 114347, "jobs": 859}
+    api.kv["voynich/mem/hruba_Nof20_castilian_shbench_open_s2_cap1_prevword_k0"] = {"peak_mb": 1122, "samples": 300, "jobs": 3}
+    api.add("kostra_p2: --job kostra_p2v2_k2c23copy3half1rnext_g2-4_B_s8_1of2")
+    r, procs = runner(api, slots=2, tables=True, free_mb=lambda: 1625, rss=lambda pid: 20)
+    r.mem_floor_mb = queue.MEM_FLOOR_MB
     r.round()
-    assert len(procs) == 4 and len(api.visible) == 1
+    api.add("hruba: --shard 15 --shards 20 --lang castilian --tag shbench_open_s2_cap1_prevword_k0")
+    r.round()
+    assert [j.name for j, _ in procs] == ["kostra_p2v2_k2c23copy3half1rnext_g2-4_B_s8_1of2", "hruba_15of20_castilian_shbench_open_s2_cap1_prevword_k0"]
+
+
+def test_the_default_floor_is_a_small_reserve_for_the_system(monkeypatch):
+    monkeypatch.setattr(queue.sys, "argv", ["lamac_queue.py"])
+    assert queue.parse_args().mem_floor == queue.MEM_FLOOR_MB == 300
+    assert queue.Runner(FakeApi(), 1, "python", []).mem_floor_mb == 300
+
+
+def test_a_job_killed_again_and_again_ends_in_the_dlq(data_dir):
+    """
+    SIGKILL unasked (the OOM killer): back into the queue and an hour elsewhere, counted in the store across
+    machines; at the KILL_LIMIT-th kill the DLQ takes it instead of the pool.
+    """
+    api = FakeApi()
+    receipt = api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=1)
+    for kill in range(1, queue.KILL_LIMIT):
+        r.failed_at.clear()
+        r.round()
+        procs[-1][1].returncode = -queue.signal.SIGKILL
+        r.round()
+        assert api.kv["voynich/killed/jadro_letter_ofr"]["count"] == kill
+        assert "jadro_letter_ofr" in r.failed_at and api.dlq == [] and len(api.visible) == 1
+    r.failed_at.clear()
+    r.round()
+    procs[-1][1].returncode = -queue.signal.SIGKILL
+    r.round()
+    assert len(procs) == queue.KILL_LIMIT
+    assert [d["name"] for d in api.dlq] == ["jadro_letter_ofr"] and receipt in api.acked
+    assert api.visible == [] and api.inflight() == {} and "voynich/killed/jadro_letter_ofr" not in api.kv
+
+
+def test_jobs_are_first_in_line_for_the_oom_killer(data_dir, monkeypatch):
+    child = subprocess.run([sys.executable, "-c", "print(open('/proc/self/oom_score_adj').read())"], preexec_fn=queue.prefer_for_oom_kill, capture_output=True, text=True, check=True)
+    assert child.stdout.strip() == "1000"
+    seen = []
+    monkeypatch.setattr(queue.subprocess, "Popen", lambda *args, **kwargs: seen.append(kwargs))
+    queue.launch(queue.Job(["jadro:", "--unit", "letter", "--lang", "ofr"]), "python")
+    assert seen[0]["preexec_fn"] is queue.prefer_for_oom_kill
 
 
 def test_parked_messages_are_never_taken_for_memory(data_dir):
