@@ -1,5 +1,7 @@
 import sys
+import json
 import random
+import hashlib
 from types import SimpleNamespace
 
 import pytest
@@ -115,3 +117,92 @@ def test_the_second_stage_reads_with_the_rule_of_turns(monkeypatch):
     monkeypatch.setattr(sys, "argv", ["lamac_hruba_read.py", "--plant", PLANT, "--cap", "1", "--turns", "prevword", "--plant-errors", "0.04", "--tag", "shbench_open_s2_cap1_prevword_k0"])
     args = read.parse_args()
     assert hruba.turn_rule_of(args) == hruba.TurnRule("prevword") and args.plant_errors == 0.04
+
+
+MANUSCRIPT = "qokeedy daiin chol shey okaiin qokain cthey dar okedy sholdy ykeey chedy otaiin lchedy qokal".split()
+MS_LINES = [[MANUSCRIPT[(i * 8 + j) % len(MANUSCRIPT)] for j in range(8)] for i in range(30)]
+MS_PAGES = [f"f{i // 6}" for i in range(30)]
+PLANT_A = "k2 opposite prev proj_above + prev prev proj_below"
+DIGESTS_BEFORE_FOREIGN = {
+    (PLANT_A, "coverage"): "278a4596d60042af",
+    (PLANT_A, "indicator"): "3fcba5e06b40904c",
+    (PLANT_A, "prevword"): "03118f5046e898db",
+    (PLANT, "coverage"): "28d3d8325ebae337",
+    (PLANT, "indicator"): "649e63d0dc76d2da",
+    (PLANT, "prevword"): "3b77d17510decdb0",
+}
+
+
+def planted(wheel, prog_s: str, mode: str, foreign: float, errors: float = 0.04):
+    prog = sito.parse_program(prog_s)
+    if mode == "coverage":
+        return hruba.planted_lines(wheel, prog, MS_PAGES, MS_LINES, PLAIN, random.Random(3), "sign", foreign)
+    return hruba.planted_lines_by_rule(wheel, prog, MS_LINES, PLAIN, random.Random(3), "sign", hruba.TurnRule(mode, 2), errors, foreign)
+
+
+@pytest.mark.parametrize("key", list(DIGESTS_BEFORE_FOREIGN))
+def test_the_plant_without_foreign_pieces_is_the_plant_before_them_bit_by_bit(wheel, key):
+    out = planted(wheel, *key, 0.0)
+    assert hashlib.sha256(json.dumps(out, sort_keys=True).encode()).hexdigest()[:16] == DIGESTS_BEFORE_FOREIGN[key]
+
+
+@pytest.mark.parametrize("mode", ["coverage", "indicator", "prevword"])
+def test_foreign_pieces_lower_the_cover_and_keep_the_key_and_the_plain_text(wheel, mode):
+    prog = sito.parse_program(PLANT_A)
+    device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), CANON)
+    places = hruba.row_places(wheel.rings)
+    covers = {}
+    for foreign in (0.0, 0.5):
+        out = planted(wheel, PLANT_A, mode, foreign)
+        assert out[1] == planted(wheel, PLANT_A, mode, 0.0)[1]
+        if mode == "indicator":
+            assert out[2] == planted(wheel, PLANT_A, mode, 0.0)[2]
+        text = [[hruba.word_readings(w, CANON) for w in row] for row in out[0]]
+        if mode == "coverage":
+            cut = [[device.cut(w) for w in row] for row in text]
+            pieces = [p for row in cut for ps in row for p in ps]
+            covers[foreign] = sum(p in device.item_of for p in pieces) / len(pieces)
+            continue
+        rule = hruba.TurnRule(mode, 2)
+        text, indicators = hruba.split_indicators(text, rule)
+        cut = [[device.cut(w) for w in row] for row in text]
+        covers[foreign] = hruba.best_offset(device, cut, hruba.relative_turns(text, indicators, rule, places))[1]
+    assert covers[0.5] < covers[0.0] - 0.15
+
+
+def test_a_foreign_chunk_is_manuscript_the_program_does_not_write_at_the_turn(wheel):
+    prog = sito.parse_program(PLANT_A)
+    nulls = hruba.ForeignPieces(wheel, prog, MS_LINES, 1.0)
+    for turn in range(kolo.TURNS):
+        chunk = nulls.instead_of("ol", turn)
+        assert any(chunk in w for w in MANUSCRIPT)
+        assert not any(p in nulls.device.by_turn[turn] for p in nulls.device.cut(hruba.word_readings(chunk, CANON)))
+    assert hruba.ForeignPieces(wheel, prog, MS_LINES, 0.0).instead_of("ol", 3) == "ol"
+
+
+def test_the_foreign_share_needs_the_plant_and_its_own_tag_in_the_topic_hruba(monkeypatch):
+    import lamac_hruba_read as read
+
+    base = ["lamac_hruba.py", "--cap", "1", "--plant", PLANT_A, "--turns", "prevword", "--plant-errors", "0.04"]
+    for argv in (
+        ["--plant-foreign", "0.4", "--tag", "shbench_open_s2_cap1_prevword_k0"],
+        ["--plant-foreign", "0.4", "--tag", "shbench_open_s2_cap1_prevword_k0_for50"],
+        ["--tag", "shbench_open_s2_cap1_prevword_k0_for40"],
+        ["--plant-foreign", "1.5", "--tag", "shbench_open_s2_cap1_prevword_k0_for150"],
+    ):
+        monkeypatch.setattr(sys, "argv", [*base, *argv])
+        with pytest.raises(SystemExit):
+            hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--plant-foreign", "0.4", "--tag", "shbench_open_s2_cap1_for40"])
+    with pytest.raises(SystemExit):
+        hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", [*base, "--plant-foreign", "0.4", "--tag", "shbench_open_s2_cap1_prevword_k0_for40"])
+    assert hruba.parse_args().plant_foreign == 0.4
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba_read.py", "--plant", PLANT_A, "--cap", "1", "--plant-foreign", "0.5", "--tag", "shbench_open_s2_cap1_for50"])
+    assert read.parse_args().plant_foreign == 0.5
+
+    line = f"hruba: --shard 1 --shards 75 --lang latin --cap 1 --plant-foreign 0.4 --tag shbench_open_s2_cap1_ind_k0_for40 --plant {PLANT_A}"
+    assert lamac_api.topic_of(line) == "hruba"
+    name = queue.job_name(line.split())
+    assert name.endswith("_for40") and name.startswith("hruba_plant_1of75_latin_")
+    assert queue.topic_of_name(name, ()) == "hruba"

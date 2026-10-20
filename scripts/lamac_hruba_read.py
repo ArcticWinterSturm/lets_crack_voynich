@@ -16,6 +16,8 @@ Turns      as lamac_hruba s2: per page the offset under which the program writes
            (+ K per word, or the last unit of the word before + K), one offset for the text; the tag carries the
            rule (shbench_open_s2_cap1_ind_k2). The plant then enciphers by the rule (--plant-errors R: the
            scribe's slips) and its plain chunks are printed under the reading, a chunk left out in brackets.
+           --plant-foreign F as lamac_hruba (see Plant there): a share F of the plant's pieces a manuscript chunk
+           the program does not write at that turn, carrying no letter; the tag carries it (for40).
 Cells      as lamac_hruba s2: a letter is a sign (the four copies of a row place one cell, one-sign items of a
            ring by their sign, a word item its own); --cells item for a cell per item.
 Score      kolo.WheelJob as lamac_hruba with the score s2: a piece no item writes at the line's turn writes nothing
@@ -74,9 +76,9 @@ def main() -> None:
     planted_key: dict[str, tuple[int, ...]] = {}
     plain_lines: list[list[str]] = []
     if args.plant and rule:
-        written, planted_key, plain_lines = hruba.planted_lines_by_rule(wheel, sito.parse_program(args.plant), written, lang, random.Random(1011), args.cells, rule, args.plant_errors)
+        written, planted_key, plain_lines = hruba.planted_lines_by_rule(wheel, sito.parse_program(args.plant), written, lang, random.Random(1011), args.cells, rule, args.plant_errors, args.plant_foreign)
     elif args.plant:
-        written, planted_key = hruba.planted_lines(wheel, sito.parse_program(args.plant), pages, written, lang, random.Random(1011), args.cells)
+        written, planted_key = hruba.planted_lines(wheel, sito.parse_program(args.plant), pages, written, lang, random.Random(1011), args.cells, args.plant_foreign)
         plain_lines = planted_plain(lang, tagged, planted_key)
     device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), reading, args.foreign, args.cells)
     text = [[hruba.word_readings(w, reading) for w in words] for words in written]
@@ -92,6 +94,7 @@ def main() -> None:
     print(f"{source}: {len(written)} lines on {len(set(pages))} pages, {sum(len(r) for r in written)} words, {n_pieces} pieces, {covered / max(1, n_pieces):.0%} of them pieces of the program")
     turned = "turns per page by coverage" if not rule else hruba.describe_rule(rule)
     errors = f"; scribe's errors {args.plant_errors:.0%} of the chunks" if args.plant_errors else ""
+    errors += f"; {args.plant_foreign:.0%} of the plant's pieces foreign" if args.plant_foreign else ""
     print(f"run {args.tag}; {turned}{errors}; program {args.program}: {len(device.pieces)} pieces, turn {'matters' if device.turn_matters else 'does not matter'}; reading sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}, foreign pieces {args.foreign}, key cells per {args.cells}; language {args.lang}; {args.moves} moves x {args.restarts} chains", flush=True)
 
     job = wheel_job(args, lang, drop_cost, device)
