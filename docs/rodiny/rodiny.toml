@@ -88,6 +88,16 @@ note = "Tag prevword_km1_rev_nsh_s18; score s3 ranked by the gain over the same 
 numbers = true
 
 [[family]]
+id = "hruba_s3_page"
+pattern = '^hruba_\d+of\d+_.*_s3_cap1_nsh_s18$'
+title = "hruba s3 · page"
+description = "brute force s3, turn per page (the program's best offset) plus the line's order"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag shbench_open_s3_cap1_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
+numbers = true
+
+[[family]]
 id = "hruba_s3"
 pattern = '^hruba_\d+of\d+_.*_s3_'
 title = "hruba s3 · other"
