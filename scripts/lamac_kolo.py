@@ -362,9 +362,10 @@ class WheelJob(lamac.Job):
         self.floor = lang.control_bits(20000, 1)
         self.name = f"kolo_{args.mode}_step{'x' if args.step < 0 else args.step}" + ("" if args.row12 == "r" else f"_row12{args.row12}") + ("" if args.state == "states64" else f"_{args.state}") + f"_{args.lang}" + ("" if args.part == "all" else f"_{args.part}")
 
-    def anneal_wheel(self, name: str, items: list, n_states: int, classes: dict[int, int], wheel: Wheel, floor: float) -> tuple[float, list[int], dict, WheelScorer]:
+    def anneal_wheel(self, name: str, items: list, n_states: int, classes: dict[int, int], wheel: Wheel, floor: float, seed_name: str | None = None) -> tuple[float, list[int], dict, WheelScorer]:
+        """`seed_name` draws the generator of another phase's name (the s3 null of lamac_hruba anneals with its program's draws)."""
         sc = WheelScorer(items, self.lang, self.drop_cost, wheel, classes, self.args.freq_cost)
-        rng = random.Random(lamac.chain_seed(self.args, name))
+        rng = random.Random(lamac.chain_seed(self.args, seed_name or name))
         running = self.state.get("phase")
         if name in self.state["done"]:
             done = self.state["done"][name]

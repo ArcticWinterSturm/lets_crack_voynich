@@ -18,14 +18,16 @@ Turns      as lamac_hruba s2: per page the offset under which the program writes
            scribe's slips) and its plain chunks are printed under the reading, a chunk left out in brackets.
            --plant-foreign F as lamac_hruba (see Plant there): a share F of the plant's pieces a manuscript chunk
            the program does not write at that turn, carrying no letter; the tag carries it (for40);
-           --plant-foreign-mode insert the chunks between the letters' pieces instead (ins70).
+           --plant-foreign-mode insert the chunks between the letters' pieces instead (ins70); --plant-shape
+           manuscript the plant in the manuscript's shape (msh), its plain letters printed per word.
 Cells      as lamac_hruba s2: a letter is a sign (the four copies of a row place one cell, one-sign items of a
            ring by their sign, a word item its own); --cells item for a cell per item.
 Score      kolo.WheelJob as lamac_hruba with the score s2: a piece no item writes at the line's turn writes nothing
            (the price of a drop; --foreign keep for the old free cell), the cap of a letter held over every cell of
            the key, swaps of two letters, the quarter of drops over the occurring signs. --moves annealing moves,
            --restarts chains (the best kept). Single = one key on the pieces without the wheel; null = the same
-           program on the wheel with the texts of every ring shuffled; gain = null - program.
+           program on the wheel with the texts of every ring shuffled; gain = null - program. --score s3 (tag
+           s3) adds lamac_hruba's s3: the same written pieces regrouped, gain per written piece.
 Control    --plant PROGRAM: the text is the language enciphered by that program (lamac_hruba.planted_lines: the
            sample's pages and line lengths, the key by use, the turn the page's offset plus the line's order) and
            read back by it; the key letters given back are counted (lamac_hruba.letters_back) and the plain text is
@@ -77,7 +79,9 @@ def main() -> None:
     planted_key: dict[str, tuple[int, ...]] = {}
     plain_lines: list[list[str]] = []
     nulls = hruba.foreign_pieces_of(args, wheel, sito.parse_program(args.plant), written) if args.plant else None
-    if args.plant and rule:
+    if args.plant and args.plant_shape == "manuscript":
+        written, planted_key, plain_lines = hruba.planted_lines_manuscript(wheel, sito.parse_program(args.plant), pages, written, lang, random.Random(1011), args.cells, rule, args.plant_errors, nulls)
+    elif args.plant and rule:
         written, planted_key, plain_lines = hruba.planted_lines_by_rule(wheel, sito.parse_program(args.plant), written, lang, random.Random(1011), args.cells, rule, args.plant_errors, nulls)
     elif args.plant:
         written, planted_key = hruba.planted_lines(wheel, sito.parse_program(args.plant), pages, written, lang, random.Random(1011), args.cells, nulls)
@@ -113,8 +117,13 @@ def main() -> None:
         bits, _, turns, key, sc = min(chains, key=lambda chain: chain[0])
         null = hruba.anneal_at_rule_turns(job, "read:null0", device.shuffled(random.Random(1000)), cut, rel)[0]
     _, share = lang.segment(sc.stream(), min_len=5)
+    s3 = ""
+    if args.score == "s3":
+        word_turns = hruba.fixed_word_turns(device, cut, pages, "pageline", rel)
+        f = hruba.s3_fields(job, device, cut, word_turns, bits)
+        s3 = f"\ns3: written {f['written']} ({f['turn_written']:.0%}) | letters {f['letters']:.3f} per written piece, regrouped {f['letters_null']:.3f} | gain {f['gain']:+.3f}"
 
-    print(f"\nsingle {b1:.3f} | program {bits:.3f} (chains {' '.join(f'{c[0]:.3f}' for c in chains)}) | null {null:.3f} | gain over the shuffled wheel {null - bits:+.3f} | vs single {b1 - bits:+.3f} | lexicon {share:.2f}")
+    print(f"\nsingle {b1:.3f} | program {bits:.3f} (chains {' '.join(f'{c[0]:.3f}' for c in chains)}) | null {null:.3f} | gain over the shuffled wheel {null - bits:+.3f} | vs single {b1 - bits:+.3f} | lexicon {share:.2f}{s3}")
     if args.plant:
         right, of = hruba.letters_back(device, planted_key, key)
         print(f"PLANT {args.plant}: key letters back {right}/{of}")
@@ -141,6 +150,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--cells", choices=("sign", "item"), default="sign", help="the key cell of a start item: its sign (lamac_hruba.item_cells) or the item (before 20 Oct)")
     p.add_argument("--foreign", choices=("drop", "keep"), default="drop", help="a piece no item writes at the line's turn: drop (no cell, the price of a drop) or keep (the free cell before 20 Oct)")
     hruba.add_turn_arguments(p)
+    hruba.add_score_arguments(p)
     args = p.parse_args()
     args.program = args.program or args.plant
     if not args.program:

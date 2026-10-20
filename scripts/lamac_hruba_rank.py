@@ -49,17 +49,17 @@ def main() -> None:
     print(f"\nprogramů prožíháno {len(records):,} · vynecháno pro malé krytí {skipped:,}".replace(",", " "))
     print(f"LEPŠÍ NEŽ BEZ KOLA: {len(better)} z {len(records)}      nad nulou (ale pod čtením bez kola): {above_null - len(better)}")
     if records:
-        gains = sorted(min(r["gain"], r["vs_single"]) for r in records)
+        gains = sorted(score_of(r) for r in records)
         print(f"menší ze zisků:  {histogram(gains)}   medián {gains[len(gains) // 2]:+.2f} · 90. percentil {gains[int(len(gains) * 0.9)]:+.2f} · nejlepší {gains[-1]:+.2f}")
     print(f"\nverdikt: {overall_verdict(records, better)}")
 
     if records:
-        records.sort(key=lambda r: -min(r["gain"], r["vs_single"]))
+        records.sort(key=lambda r: -score_of(r))
         print(f"\nnejlepších {min(args.top, len(records))} (řazeno podle menšího ze dvou zisků; hledaný program čte líp než bez kola i než nula)")
         print("   ●●●● velmi dobrý · ●●●○ dobrý · ●●○○ nevíme · ●○○○ meh · ○○○○ špatný")
         for r in records[: args.top]:
             print(f"   {balls(LEVELS[verdict(r)])}  {program_words(r['program'])}   [{r['program']}]")
-            print(f"         {LANGUAGE_NAMES.get(r['lang'], r['lang'])}: kolo umí napsat {r['cover']:.0%} kusů textu · s kolem {r['program_bits']:.2f} bitu, bez kola {r['single']:.2f}, zpřeházené kolo {r['null']:.2f} · ve slovech jazyka {r['lexicon']:.0%} textu")
+            print(f"         {LANGUAGE_NAMES.get(r['lang'], r['lang'])}: kolo umí napsat {r['cover']:.0%} kusů textu · s kolem {r['program_bits']:.2f} bitu, bez kola {r['single']:.2f}, {'přeskupené kusy' if r.get('score') == 's3' else 'zpřeházené kolo'} {r.get('null', r.get('regrouped', float('nan'))):.2f} · ve slovech jazyka {r['lexicon']:.0%} textu")
 
 
 def read_shards(lang: str | None) -> list[dict]:
@@ -150,6 +150,11 @@ def annealed(shard: dict) -> int:
     return sum(1 for r in shard["records"] if "skipped" not in r)
 
 
+def score_of(r: dict) -> float:
+    """The score a program is ranked by, as lamac_hruba.ranking_score: s2 the smaller of the two gains, s3 its gain per written piece."""
+    return r["gain"] if r.get("score") == "s3" else min(r["gain"], r["vs_single"])
+
+
 def histogram(gains: list[float]) -> str:
     counts = [sum(1 for g in gains if low <= g < high) for low, high in BINS]
     top = max(counts) or 1
@@ -160,7 +165,7 @@ def histogram(gains: list[float]) -> str:
 def overall_verdict(records: list[dict], better: list[dict]) -> str:
     if not records:
         return "zatím nic prožíháno"
-    if any(min(r["gain"], r["vs_single"]) >= 0.3 for r in better):
+    if any(score_of(r) >= 0.3 for r in better):
         return "JE CO ČÍST: aspoň jeden program čte líp než bez kola i než nula o 0,3 bitu, číst jeho klíč a řádky ve výpisu"
     if better:
         return f"slabé: {len(better)} programů čte o fous líp než bez kola, zisk pod 0,3 bitu, nejspíš šum"
@@ -169,7 +174,7 @@ def overall_verdict(records: list[dict], better: list[dict]) -> str:
 
 def verdict(r: dict) -> str:
     """One word by the smaller of the two gains (the control of the wheel breaker had +0.5 and +0.7)."""
-    g = min(r["gain"], r["vs_single"])
+    g = score_of(r)
     if g >= 0.3:
         return "velmi dobrý"
     if g >= 0.15:

@@ -58,6 +58,13 @@ Plant        `--plant "k3 prev whole + next next proj_above"`: the control. The 
              under 1); a chunk as above (as many units as the piece just written, at its turn, the same source and
              redraw). With prevword the turn of the next word follows the last unit as written, which is a null
              in about F of the words; the scribe turns by the null, the reader too.
+             --plant-shape manuscript (tag segment msh; 21 Oct 2026): the plant above puts a plain word into a
+             manuscript word, a letter a piece, 18.7 glyphs and 16.6 readings a word against the manuscript's
+             4.5 and 2.1, so every control carried some four times what a word of the manuscript can. In the
+             manuscript's shape every word of the sample keeps its length in pieces as the plant's program cuts
+             it, and its slots take the next letters of one plain text running across the words; an insert null
+             takes a slot of its own (share F, as many units as the manuscript's piece there), a replace null
+             puts a letter's piece aside as above (planted_lines_manuscript).
 Turns        (s2) not annealed: per page the offset under which the program writes most of the page's pieces,
              a line's turn the offset plus its order on the page (coverage_turns; the null finds its own). The key
              alone is annealed on the pieces read as item signs (anneal_at_coverage_turns).
@@ -104,6 +111,25 @@ Score        (s2, 20 Oct 2026) a piece no item writes at the line's turn writes 
              pieces differ from the program's, so the null cuts the text its own way. Gain = null - program. Written as one line per program to the run
              file; lamac_hruba_rank.py sorts the shards. The winners then get the full run with the control
              through lamac_teorie-like settings.
+             --score s3 (21 Oct 2026; tag segment s3 instead of s2): s2 rewards cover, not reading. A piece written
+             at its turn costs its letters, and a free key reads any consistent reading of a structured text at
+             ~3.65 bits a written piece against a drop at 3.92, so a program writing 84 % of the pieces at every
+             turn (k2 quarter proj_above) took ~0.2 bit a piece for nothing, and a cipher writing 18 % of them
+             could not beat it even with its own key (break-even near a third). s3 asks whether the program's
+             TABLE reads the pieces it writes: the null is the same written pieces at the same turns read by a
+             consistent random grouping into the same cells (regrouped_cells: a piece one cell at every turn,
+             every cell as many written places as under the program), annealed with the program's draws. The
+             written and the dropped pieces are the same in both, so the drops cancel and the cover with them:
+             gain = (regrouped - program) bits per written piece (the drops at the unigram entropy taken out of
+             both). A table that groups the pieces no better than chance for the language gets ~0 whatever its
+             cover (21 Oct, the insert plant text at F 0.7: k2 quarter proj_above +0.017 at 84 % written, the
+             plant +0.21 at 18 %). Not chosen: the turn-blind reading (the cell a piece stands for most often):
+             the plant's pieces name their item at 82 % of the places without the turn, so it read the plant
+             nearly as well (+0.04); the written places shuffled: that strips the text's own order too and gave
+             the table +0.14. A program writing fewer than --min-written pieces (1000) at its turns is skipped
+             before any anneal ("few written"), so a handful of pieces cannot win by overfitting. The shuffled
+             wheel is not annealed under s3 (no null in the record); vs single stays in the record, the ranking is
+             the s3 gain alone.
 
 Source     the list of programs (--programs, else VOYNICH_PROGRAMS, else wheel_programs_list.jsonl in data/; 19 MB,
              on every machine), the shard's programs by the same modulo split as the tables file, each program's
@@ -140,11 +166,13 @@ import canon_alphabet as canon  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
 
-OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "rev", "indword"}
+OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "rev", "indword", "msh"}
 FOREIGN_SEGMENT = re.compile(r"(?:for|ins)\d+")
 FOREIGN_MODE_SEGMENT = {"replace": "for", "insert": "ins"}
 FOREIGN_TRIES = 200
+S3_MIN_WRITTEN = 1000
 RULE_SEGMENT = {"indicator": "ind", "prevword": "prevword"}
+SCORES = ("s2", "s3")
 ROW_SAME_PLACE = {"p": "f"}
 INDICATOR_LETTERS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "t", "y", "e")
 
@@ -165,7 +193,9 @@ def main() -> None:
     if args.plant:
         planted = sito.parse_program(args.plant)
         nulls = foreign_pieces_of(args, wheel, planted, lines)
-        if rule:
+        if args.plant_shape == "manuscript":
+            lines, planted_key, _ = planted_lines_manuscript(wheel, planted, pages, lines, lang, random.Random(1011), args.cells, rule, args.plant_errors, nulls)
+        elif rule:
             lines, planted_key, _ = planted_lines_by_rule(wheel, planted, lines, lang, random.Random(1011), args.cells, rule, args.plant_errors, nulls)
         else:
             lines, planted_key = planted_lines(wheel, planted, pages, lines, lang, random.Random(1011), args.cells, nulls)
@@ -182,6 +212,7 @@ def main() -> None:
     turned = f"turn per {args.state}" if not rule else f"{describe_rule(rule)}, {sum(t is not None for row in rel for t in row) / max(1, n_words):.0%} of the words with a turn"
     errors = f", scribe's errors {args.plant_errors:.0%} of the chunks" if args.plant and args.plant_errors else ""
     errors += f", {args.plant_foreign:.0%} of the pieces foreign ({args.plant_foreign_mode}: manuscript chunks the program does not write at the turn)" if args.plant_foreign else ""
+    errors += ", in the manuscript's shape (its words' lengths in pieces, one plain text across them)" if args.plant and args.plant_shape == "manuscript" else ""
     print(f"{source}{errors}: {len(text)} lines on {len(set(pages))} pages, {n_words} words, {n_glyphs} glyphs, {n_readings / max(1, n_words):.2f} readings per word (sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}); tables {n_tables} in all, {len(mine)} in this shard; language {args.lang}; {args.moves} moves per program, {turned}")
     sys.stdout.flush()
     if args.checkpoint:
@@ -221,6 +252,13 @@ def main() -> None:
                 line["skipped"] = "turn cover"
                 record(args, records, line, started_at)
                 continue
+        if args.score == "s3":
+            written = written_pieces(device, cut, fixed_word_turns(device, cut, pages, args.state, rel))
+            line["written"] = written
+            if written < args.min_written:
+                line["skipped"] = "few written"
+                record(args, records, line, started_at)
+                continue
         job_args = argparse.Namespace(**vars(args))
         job_args.checkpoint = None
         job_args.status_dir = None
@@ -228,22 +266,19 @@ def main() -> None:
         job.name = f"hruba_{'plant_' if args.plant else ''}{args.shard}of{args.shards}_{args.lang}" + (f"_{args.tag}" if args.tag else "")
         job.state = {"done": {}, "phase": None}
         started = time.time()
-        single = [[(0, ps) for ps in row] for row in cut]
-        b1 = job.anneal("p:single", single, 1, set(), job.floor)[0]
-        if rel is None:
-            bw, turns, key_found, sc = anneal_at_coverage_turns(job, "p:states", device, cut, pages, args.state)
-            null = anneal_at_coverage_turns(job, "p:null0", device.shuffled(random.Random(1000)), cut, pages, args.state)[0]
-        else:
-            bw, _, word_turns, key_found, sc = anneal_at_rule_turns(job, "p:states", device, cut, rel)
-            null = anneal_at_rule_turns(job, "p:null0", device.shuffled(random.Random(1000)), cut, rel)[0]
-            turns = [row[0] for row in word_turns if row and row[0] is not None]
+        scored, key_found, sc = score_program(job, device, cut, pages, args.state, rel, args.score)
         pieces, share = lang.segment(sc.stream(), min_len=5)
-        line.update({"single": round(b1, 3), "program_bits": round(bw, 3), "null": round(null, 3), "gain": round(null - bw, 3), "vs_single": round(b1 - bw, 3), "lexicon": round(share, 3), "seconds": round(time.time() - started), "turns": Counter(turns).most_common(3)})
+        turns = scored.pop("turns")
+        line.update(scored | {"lexicon": round(share, 3), "seconds": round(time.time() - started), "turns": turns})
         if name == args.plant:
             line["letters_right"], line["letters_of"] = letters_back(device, planted_key, key_found)
         record(args, records, line, started_at)
         at_rule = "" if rel is None else f" | offset {line['offset']}, turn cover {line['turn_cover']:.0%}"
-        print(f"   {name:<60} cover {cover:.0%}{at_rule} | single {b1:.3f} | program {bw:.3f} | null {null:.3f} | gain {null - bw:+.3f} | lexicon {share:.2f} | {time.time() - started:.0f} s")
+        if args.score == "s3":
+            against = f"written {line['written']} | letters {line['letters']:.3f}, regrouped {line['letters_null']:.3f} | gain {line['gain']:+.3f}"
+        else:
+            against = f"null {line['null']:.3f} | gain {line['gain']:+.3f}"
+        print(f"   {name:<60} cover {cover:.0%}{at_rule} | single {line['single']:.3f} | program {line['program_bits']:.3f} | {against} | lexicon {share:.2f} | {time.time() - started:.0f} s")
         sys.stdout.flush()
     if args.plant:
         print(plant_verdict(records, args.plant), flush=True)
@@ -252,6 +287,108 @@ def main() -> None:
         lamac.push_checkpoint(args.checkpoint)
         write_status(args, len(mine), len(mine), "hotovo", run_started, run_done, records, final=True)
     print("done")
+
+
+def score_program(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list[str]]], pages: list[str], state: str, rel: list[list[int | None]] | None, score: str) -> tuple[dict, dict, kolo.WheelScorer]:
+    """
+    One program scored (see Score in the module): the single reading, the program at the turns of its rule, and
+    the null of the score (s2 the shuffled wheel, s3 the regrouped reading of the same written pieces). Returns
+    the fields of its record, the key found and the program's scorer.
+    """
+    single = [[(0, ps) for ps in row] for row in cut]
+    b1 = job.anneal("p:single", single, 1, set(), job.floor)[0]
+    if rel is None:
+        bw, turns, key_found, sc = anneal_at_coverage_turns(job, "p:states", device, cut, pages, state)
+    else:
+        bw, _, word_turns, key_found, sc = anneal_at_rule_turns(job, "p:states", device, cut, rel)
+        turns = [row[0] for row in word_turns if row and row[0] is not None]
+    fields = {"single": round(b1, 3), "program_bits": round(bw, 3)}
+    if score == "s3":
+        fields |= s3_fields(job, device, cut, fixed_word_turns(device, cut, pages, state, rel), bw)
+    else:
+        if rel is None:
+            null = anneal_at_coverage_turns(job, "p:null0", device.shuffled(random.Random(1000)), cut, pages, state)[0]
+        else:
+            null = anneal_at_rule_turns(job, "p:null0", device.shuffled(random.Random(1000)), cut, rel)[0]
+        fields |= {"null": round(null, 3), "gain": round(null - bw, 3)}
+    fields |= {"vs_single": round(b1 - bw, 3), "turns": Counter(turns).most_common(3)}
+    return fields, key_found, sc
+
+
+def s3_fields(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], program_bits: float) -> dict:
+    """
+    The score s3 of a program annealed at `word_turns` to `program_bits` (see Score in the module): the regrouped
+    reading of the same written pieces annealed with the program's draws, and the gain per written piece. The
+    written and the dropped pieces are the same in both, so the drops cancel: gain = (null - program) bits over
+    the written pieces.
+    """
+    regrouped = regrouped_cells(device, cut, word_turns, random.Random(1000))
+    items = items_at_turns(device, cut, word_turns, regrouped)
+    bits, _, _, sc = job.anneal_wheel("p:regrouped", items, 1, {0: 0}, FixedTurns(device), job.floor, seed_name="p:states")
+    written = written_pieces(device, cut, word_turns)
+    n, drops = sc.n, sc.n - written
+    letters = (program_bits * n - drops * job.drop_cost) / max(1, written)
+    letters_null = (bits * n - drops * job.drop_cost) / max(1, written)
+    return {"score": "s3", "written": written, "turn_written": round(written / max(1, n), 3), "regrouped": round(bits, 3), "letters": round(letters, 3), "letters_null": round(letters_null, 3), "gain": round(letters_null - letters, 3)}
+
+
+def fixed_word_turns(device: ProgramDevice, cut: list[list[list[str]]], pages: list[str], state: str, rel: list[list[int | None]] | None) -> list[list[int | None]]:
+    """The turn of every word as the program is annealed at it: the line's coverage turn, or the rule's at the best offset (None: no turn)."""
+    if rel is None:
+        return [[t] * len(row) for t, row in zip(coverage_turns(device, cut, pages, state), cut)]
+    offset, _ = best_offset(device, cut, rel)
+    return [[None if t is None else (offset + t) % kolo.TURNS for t in trow] for trow in rel]
+
+
+def written_pieces(device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]]) -> int:
+    """The pieces of the words with a turn that an item writes at that turn."""
+    return sum(1 for row, trow in zip(cut, word_turns) for ps, t in zip(row, trow) if t is not None for p in ps if p in device.by_turn[t % kolo.TURNS])
+
+
+def regrouped_cells(device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], rng: random.Random) -> dict[str, str]:
+    """
+    The null reading of s3: every piece the program writes at its turn given one cell at every turn alike, drawn
+    so that every cell stands for as many written places of the text as under the program: the pieces in a
+    shuffled order, each to the cell furthest under its count (a tie to the smaller cell). A consistent reading
+    of the same written pieces that knows nothing of the program's table: what a free key reads out of the
+    text's own structure alone.
+    """
+    types: Counter[str] = Counter()
+    target: Counter[str] = Counter()
+    for row, trow in zip(cut, word_turns):
+        for ps, t in zip(row, trow):
+            for p in ps if t is not None else ():
+                i = device.by_turn[t % kolo.TURNS].get(p)
+                if i is not None:
+                    types[p] += 1
+                    target[device.sign_of[i]] += 1
+    pieces = sorted(types)
+    rng.shuffle(pieces)
+    filled: Counter[str] = Counter()
+    out = {}
+    for p in pieces:
+        z = min(target, key=lambda z: (filled[z] - target[z], z))
+        out[p] = z
+        filled[z] += types[p]
+    return out
+
+
+def items_at_turns(device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], regrouped: dict[str, str] | None = None) -> list[list[tuple[int, list[str]]]]:
+    """
+    The text as FixedTurns reads it: a piece written at its word's turn as the cell writing it (its cell in
+    `regrouped`), any other piece as itself (a drop); words without a turn left out, so are empty lines.
+    """
+    rows = []
+    for row, trow in zip(cut, word_turns):
+        items = []
+        for ps, t in zip(row, trow):
+            if t is None:
+                continue
+            cells = [device.written(p, t) for p in ps]
+            items.append((0, cells if regrouped is None else [regrouped[p] if c != p else p for p, c in zip(ps, cells)]))
+        if items:
+            rows.append(items)
+    return rows
 
 
 def anneal_at_coverage_turns(job: kolo.WheelJob, name: str, device: ProgramDevice, cut: list[list[list[str]]], pages: list[str], state: str) -> tuple[float, list[int], dict, kolo.WheelScorer]:
@@ -537,6 +674,111 @@ def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[st
     return out, key, plain_out
 
 
+def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str], lines: list[list[str]], lang: Language, rng: random.Random, cells: str, rule: TurnRule | None, errors: float = 0.0, nulls: ForeignPieces | None = None) -> tuple[list[list[str]], dict[str, tuple[int, ...]], list[list[str]]]:
+    """
+    The control text in the manuscript's shape (--plant-shape manuscript; 21 Oct 2026: a plain word a word put
+    18.7 glyphs into a word, the manuscript has 4.5): every word of the sample keeps its length in pieces as the
+    plant's program cuts it in the canon reading, and its slots take the next letters of ONE plain text running
+    across the words, a letter a slot. With insert nulls a slot is a manuscript chunk instead (share F, as many
+    units as the manuscript's piece in that slot); with replace a letter's piece is put aside for one with F, as
+    in planted_lines. Turns: without a rule a page's random offset plus the line's order (planted_lines); with
+    one as planted_lines_by_rule, the indicator glued to the first word, whose slots are those of the word
+    without its first unit (with the indicator a word that word has none), the scribe's errors per word, the
+    turn of prevword after the last unit as written. Returns the lines, the key and the plain letters per word
+    (a word left out in brackets).
+    """
+    device = ProgramDevice(wheel, prog, table_key(wheel, prog), Reading())
+    shape = [[slot_units(device, w, rule if k == 0 else None) for k, w in enumerate(line)] for line in lines]
+    plain = sito.plain_words(lang, max(1, sum(len(w) for line in shape for w in line)), rng)
+    key = sito.keys_for(wheel, prog, plain, 0, rng)[0] if cells == "item" else cell_key(wheel, prog, plain)
+    stream = [c for w in plain for c in w if c in key]
+    letters_of_key = sorted(key)
+    places = row_places(wheel.rings)
+    offset = rng.randrange(kolo.TURNS) if rule else 0
+    offsets: dict[str, int] = {}
+    on_page: Counter[str] = Counter()
+    out, plain_out, at = [], [], 0
+    for page, line in zip(pages, shape):
+        if rule:
+            indicator = rng.choice(INDICATOR_LETTERS)
+            here = rule.direction * places[indicator]
+        else:
+            here = offsets.setdefault(page, rng.randrange(kolo.TURNS)) + on_page[page]
+            on_page[page] += 1
+        slip = 0
+        words: list[str] = []
+        said: list[str] = []
+        for units in line:
+            slots: list[tuple[str, int | str]] = []
+            for n in units:
+                if nulls and nulls.mode == "insert" and nulls.rng.random() < nulls.share:
+                    slots.append(("null", n))
+                elif at < len(stream):
+                    slots.append(("letter", stream[at]))
+                    at += 1
+            meant = "".join(str(x) for kind, x in slots if kind == "letter")
+            draw = rng.random() if rule else 1.0
+            if draw < errors / 3:
+                said.append(f"[{meant}]")
+                here += rule.step if rule.mode == "indicator" else 0
+                continue
+
+            if draw < 2 * errors / 3 and meant:
+                pos = rng.choice([k for k, (kind, _) in enumerate(slots) if kind == "letter"])
+                slots[pos] = ("letter", rng.choice([x for x in letters_of_key if x != slots[pos][1]]))
+            elif draw < errors:
+                slip += rng.choice((-1, 1))
+            turn = (offset + here + slip) % kolo.TURNS
+            parts = []
+            for kind, x in slots:
+                if kind == "null":
+                    parts.append(nulls.chunk_units(int(x), turn))
+                    continue
+                piece = enciphered(wheel, prog, key[str(x)], turn, rng)
+                parts.append(nulls.write(piece, turn) if nulls and nulls.mode == "replace" and piece else piece)
+            word = "".join(parts)
+            if rule and rule.mode == "prevword":
+                slip = 0
+            if not word:
+                continue
+
+            words.append(word)
+            said.append(meant)
+            if not rule:
+                continue
+            if rule.mode == "indicator":
+                here += rule.step
+                continue
+            last = places.get(word_readings(word, Reading())[0][-1])
+            if last is not None:
+                here = rule.direction * last + rule.step
+        if rule and (rule.indicator == "word" or not words):
+            words.insert(0, indicator)
+        elif rule:
+            words[0] = indicator + words[0]
+        out.append(words)
+        plain_out.append(said)
+    return out, key, plain_out
+
+
+def slot_units(device: ProgramDevice, written: str, first_of_rule: TurnRule | None) -> list[int]:
+    """
+    The slots of a manuscript word in the plant's shape: the units of every piece the device cuts it into (a
+    loose glyph one). The first word of a line under a rule loses its indicator: the first unit (glyph), or the
+    whole word (word).
+    """
+    readings = word_readings(written, Reading())
+    if first_of_rule is not None:
+        if first_of_rule.indicator == "word":
+            return []
+        unit = readings[0][0] if readings and readings[0] else None
+        readings = tuple(r[1:] for r in readings if r and r[0] == unit and len(r) > 1)
+        if not readings:
+            return []
+    units = {label: len(r) for r, label in device.label_of.items()}
+    return [units.get(piece, 1) for piece in device.cut(readings)]
+
+
 def foreign_pieces_of(args: argparse.Namespace, wheel: wp.Wheel, prog: wp.Program, lines: list[list[str]]) -> ForeignPieces | None:
     """The plant's foreign pieces of the run (--plant-foreign, --plant-foreign-mode) drawn from the manuscript `lines`, or None."""
     return ForeignPieces(wheel, prog, lines, args.plant_foreign, args.plant_foreign_mode) if args.plant_foreign else None
@@ -582,8 +824,8 @@ def letters_back(device: ProgramDevice, key: dict[str, tuple[int, ...]], found: 
 
 
 def ranking_score(r: dict) -> float:
-    """The smaller of the two gains, the score lamac_hruba_rank ranks the programs by."""
-    return min(r["gain"], r["vs_single"])
+    """The score lamac_hruba_rank ranks the programs by: s2 the smaller of the two gains, s3 its gain per written piece."""
+    return r["gain"] if r.get("score") == "s3" else min(r["gain"], r["vs_single"])
 
 
 def plant_verdict(records: list[dict], plant: str) -> str:
@@ -629,7 +871,7 @@ def write_status(args: argparse.Namespace, k: int, n: int, program: str, run_sta
     left = f"{(n - k) / speed / 60:.0f} min" if run_done else "?"
     head = f"{args.checkpoint.stem} @{lamac.machine_name()}  hruba {min(k + 1, n)}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
     annealed = [r for r in records if "skipped" not in r]
-    best = max(annealed, key=lambda r: min(r["gain"], r["vs_single"]), default=None)
+    best = max(annealed, key=ranking_score, default=None)
     summary = f"hotových fází: programů {len(records)}, prožíháno {len(annealed)}, vynecháno pro malé krytí {len(records) - len(annealed)}"
     verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk proti nule {best['gain']:+.2f}, proti čtení bez kola {best['vs_single']:+.2f}" if best else "co to znamená: zatím nic k posouzení"
     lamac.put_status(args.checkpoint.stem, f"{head}\n{summary}\n{verdict}\n", args.status_dir, force=final)
@@ -661,6 +903,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--cells", choices=("sign", "item"), default="sign", help="the key cell of a start item: its sign (the four copies of a row place one cell, one-sign items of a ring by their sign, a word item its own; score s2) or the item itself (before 20 Oct; tag segment cellitem)")
     p.add_argument("--plant", default=None, metavar="PROGRAM", help="the control: the text is the language enciphered by this program (e.g. 'k2 below proj_below'); it must come out on top")
     add_turn_arguments(p)
+    add_score_arguments(p)
     args = p.parse_args()
     if args.sh == "glyph" and (args.bench_order != "open" or args.merge_pf):
         p.error("--bench-order and --merge-pf belong to the canon reading; --sh glyph reads the text as written")
@@ -681,7 +924,14 @@ def add_turn_arguments(p: argparse.ArgumentParser) -> None:
     p.add_argument("--min-turn-cover", type=float, default=0.0, help="skip a program writing fewer of the pieces at the rule's turns (best offset) before any anneal")
     p.add_argument("--plant-errors", type=float, default=0.0, help="the plant of a rule with the scribe's errors: this share of the chunks a wrong letter, left out, or a slipped click")
     p.add_argument("--plant-foreign", type=float, default=0.0, help="the plant written by the program only in part: this share of its pieces a chunk of the manuscript the program does not write at the turn, carrying no letter (tag segment for<F*100>)")
+    p.add_argument("--plant-shape", choices=("word", "manuscript"), default="word", help="word: a plain word a manuscript word, a letter a piece (before 21 Oct); manuscript: every word of the sample keeps its length in pieces, filled from one plain text across the words (tag segment msh)")
     p.add_argument("--plant-foreign-mode", choices=("replace", "insert"), default="replace", help="replace: a foreign chunk instead of a letter's piece (tag for<F*100>); insert: foreign chunks between the letters' pieces, F of the output, the plain text whole (tag ins<F*100>)")
+
+
+def add_score_arguments(p: argparse.ArgumentParser) -> None:
+    """The score of the run (see Score in the module), shared with lamac_hruba_read."""
+    p.add_argument("--score", choices=SCORES, default="s2", help="s2: bits per piece against the shuffled wheel (a drop at the unigram entropy); s3: the gain per written piece over a random consistent grouping of the same written pieces into the same cells (tag segment s3)")
+    p.add_argument("--min-written", type=int, default=None, help="s3: skip a program writing fewer pieces at its turns before any anneal (default 1000)")
 
 
 def turn_error(args: argparse.Namespace) -> str | None:
@@ -694,10 +944,16 @@ def turn_error(args: argparse.Namespace) -> str | None:
         return "--plant-errors belongs to the plant of --turns indicator or prevword"
     if args.plant_foreign and not args.plant:
         return "--plant-foreign belongs to --plant"
+    if getattr(args, "plant_shape", "word") == "manuscript" and not args.plant:
+        return "--plant-shape manuscript belongs to --plant"
     if not 0 <= args.plant_foreign <= 1 or abs(args.plant_foreign * 100 - round(args.plant_foreign * 100)) > 1e-9:
         return "--plant-foreign is a share from 0 to 1 in hundredths"
     if args.plant_foreign_mode == "insert" and not 0 < args.plant_foreign < 1:
         return "--plant-foreign-mode insert needs --plant-foreign above 0 and under 1"
+    if getattr(args, "score", "s2") == "s2" and getattr(args, "min_written", None) is not None:
+        return "--min-written belongs to --score s3"
+    if getattr(args, "score", "s2") == "s3":
+        args.min_written = S3_MIN_WRITTEN if args.min_written is None else args.min_written
     return None
 
 
@@ -710,20 +966,23 @@ def tag_error(args: argparse.Namespace) -> str | None:
     parts = required_tag_parts(args)
     segments = set(args.tag.split("_")) if args.tag else set()
     caps = {x for x in segments if re.fullmatch(r"cap\d+", x)}
+    scores = segments & set(SCORES)
     steps = {x for x in segments if re.fullmatch(r"km?\d+", x)}
     foreign = {x for x in segments if FOREIGN_SEGMENT.fullmatch(x)}
-    if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"} and steps == parts & steps and foreign == parts & foreign:
+    if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"} and steps == parts & steps and foreign == parts & foreign and scores == parts & scores:
         return None
-    options = f"--sh {args.sh}{'' if args.sh == 'glyph' else f' --bench-order {args.bench_order}'}{' --merge-pf' if args.merge_pf else ''} --foreign {args.foreign} --cells {args.cells} --cap {args.cap} --turns {args.turns}"
+    options = f"--sh {args.sh}{'' if args.sh == 'glyph' else f' --bench-order {args.bench_order}'}{' --merge-pf' if args.merge_pf else ''} --foreign {args.foreign} --cells {args.cells} --cap {args.cap} --turns {args.turns} --score {getattr(args, 'score', 's2')}"
     options += f" --plant-foreign {args.plant_foreign} --plant-foreign-mode {args.plant_foreign_mode}" if getattr(args, "plant_foreign", 0) else ""
     return f"{options} needs a --tag with exactly these parts: {', '.join(sorted(parts))} (e.g. shbench_open_s2_cap2, shbench_open_s2_cap1, shglyph_s2_cap2, shbench_open_s2_cap1_ind_k2, shbench_open_s2_cap1_prevword_km1), so every reading, score, cap and rule of turns has its own job and checkpoint"
 
 
 def required_tag_parts(args: argparse.Namespace) -> set[str]:
-    """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score s2, the cap (cap1, cap2), mergepf, keepforeign and cellitem when asked, the plant's foreign share (for40), and a rule of turns (ind or prevword, k<step>, rev, indword)."""
-    parts = {f"sh{args.sh}", "s2", f"cap{args.cap}"} | (set() if args.sh == "glyph" else {args.bench_order})
+    """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score (s2, s3), the cap (cap1, cap2), mergepf, keepforeign and cellitem when asked, the plant's foreign share (for40), msh for the plant in the manuscript's shape, and a rule of turns (ind or prevword, k<step>, rev, indword)."""
+    parts = {f"sh{args.sh}", getattr(args, "score", "s2"), f"cap{args.cap}"} | (set() if args.sh == "glyph" else {args.bench_order})
     if getattr(args, "plant_foreign", 0):
         parts.add(f"{FOREIGN_MODE_SEGMENT[args.plant_foreign_mode]}{round(args.plant_foreign * 100)}")
+    if getattr(args, "plant_shape", "word") == "manuscript":
+        parts.add("msh")
     parts |= ({"mergepf"} if args.merge_pf else set()) | ({"keepforeign"} if args.foreign == "keep" else set()) | ({"cellitem"} if args.cells == "item" else set())
     if getattr(args, "turns", "coverage") == "coverage":
         return parts
@@ -864,8 +1123,12 @@ class ForeignPieces:
 
     def chunk(self, piece: str, turn: int) -> str:
         """A manuscript chunk of as many units as the piece (a unit fewer while no such run will do) that no piece written at the turn is in."""
+        return self.chunk_units(len(canon.UNIT.findall(piece)), turn)
+
+    def chunk_units(self, units: int, turn: int) -> str:
+        """A manuscript chunk of `units` units (a unit fewer while no such run will do) that no piece written at the turn is in."""
         written = self.device.by_turn[turn % kolo.TURNS]
-        for n in range(len(canon.UNIT.findall(piece)), 0, -1):
+        for n in range(units, 0, -1):
             long_enough = [w for w in self.words if len(w) >= n]
             for _ in range(FOREIGN_TRIES if long_enough else 0):
                 word = self.rng.choice(long_enough)
