@@ -1755,7 +1755,7 @@ Všechna už v projektu stála; nové je číst je jako stopy po tom, jak se s p
 
 #### Co z toho skládáme: slévání a stav
 
-Výklad, ne měření. Pomůcka je slabá: krátký stav, málo poloh, arch otáčí drobnostmi. Takhle slabý stroj by ale měl pořadí řeči pouštět, a rukopis ho nepouští. Nejjednodušší východisko je věta RemoteFox o popiscích: šifra vrací pro různá slova stejný výsledek. Když pomůcka sype velkou část vstupů do několika políček, vysvětlí jedna chyba tři věci: časté tvary, slabou vazbu sousedů a stejný popisek u různých věcí. Cena: takový text nejde jednoznačně přečíst zpět ani tomu, kdo pomůcku má; čte se s kontextem nebo s kresbou. Výhrada z měření: samotné slévání pořadí neschová. U zkratek hesel, které slévají taky, zůstalo v jádrech 0,047 bitu proti nejvýš 0,003 v rukopisu. Muselo by to být slévání a stav dohromady. To se dá postavit a změřit: [stroj se sléváním a stavem](#co-by-teorii-kola-rozhodlo), bod 10.
+Výklad, ne měření. Pomůcka je slabá: krátký stav, málo poloh, arch otáčí drobnostmi. Takhle slabý stroj by ale měl pořadí řeči pouštět, a rukopis ho nepouští. Nejjednodušší východisko je věta RemoteFox o popiscích: šifra vrací pro různá slova stejný výsledek. Když pomůcka sype velkou část vstupů do několika políček, vysvětlí jedna chyba tři věci: časté tvary, slabou vazbu sousedů a stejný popisek u různých věcí. Cena: takový text nejde jednoznačně přečíst zpět ani tomu, kdo pomůcku má; čte se s kontextem nebo s kresbou. Výhrada z měření: samotné slévání pořadí neschová. U zkratek hesel, které slévají taky, zůstalo v jádrech 0,047 bitu proti nejvýš 0,003 v rukopisu. Muselo by to být slévání a stav dohromady. Stroj se sléváním a stavem by se dal postavit; měřit ho statistikami tvaru textu se od 19. 10. 2026 nedělá.
 
 ### Šifra není neefektivní
 
@@ -1791,31 +1791,7 @@ Než se stroj se sléváním a stavem postaví, co jiného vysvětlí totéž: p
 | **zdroj bez pořadí řeči** (výčet, hesla) ve zkratce | zkratka slévá | pořadí ve zdroji není | zkratka dvou hesel vyjde stejně | skutečné seznamy pořadí mají (F11); zkratka píše slova, která v rukopisu nejsou | slabě vyloučeno |
 | **popisky jsou čísla, text položky** | | | číslo se může opakovat | výše; neměřeno přímo | malá priorita |
 
-Od postupu bez obsahu se slévání se stavem liší v jediné měřitelné věci: **uvnitř jednoho stavu má pořadí zbýt.** To jsou body 2 a 3 v „Co by rozhodlo“, počítané uvnitř archu. Druhá věc, která by je odlišila, je stavba slévání: jestli jsou rozdělení začátků slova po různých koncích předchozího slova **totéž rozdělení pootočené o pár míst** (bod 11). Losování z obliby žádný důvod k pootočení nemá, kolo ano.
-
-### Co by teorii kola rozhodlo
-
-Každý test musí umět dvě věci: dívat se na to, co následuje při daném nastavení pomůcky (ne na četnosti), a neprůměrovat přes nastavení stránky, tedy měřit uvnitř archu nebo stránky a sčítat. Ke každému patří zasazená kontrola, která ukáže, jestli na to text jednoho archu vůbec stačí.
-
-1. **Nastavení stránky nebo archu:** znamená totéž slovo na různých arších totéž? Vazba sousedních slov nad šev spočítaná uvnitř archů a sečtená, proti téže vazbě přes celou ruku. Kontrola: tabulka jiná na každý arch.
-2. **Poslední znak předchozího slova jako nastavení, uvnitř archu:** zkouška z I36 znovu, ale po arších.
-3. **Znak na začátku řádku jako nastavení:** mění první znak řádku, co znamenají slova za ním? Stejná zkouška se stavem „první znak řádku“.
-4. **Kolo, které se pootočí po každém slově:** totéž se stavem „místo slova v řádku“.
-5. **Záměna kusů:** je začátek slova plně daný koncem předchozího slova a zbytkem slova? Pak je začátek jen ozdoba podle stavu a jednotku nese zbytek. Po upřesnění RemoteFox (nahrazené kusy nebo přidané koncovky) totéž pro koncovku: je plně daná stavem a zbytkem slova? *Začátek změřen 7. 10. v noci ([zápis](remotefox_analyza_kola_pokusy.md#je-zacatek-slova-plne-dany-koncem-predchoziho-slova-a-zbytkem-slova), I55): plně daný není; u rukou 2 a 3 rozhoduje konec předchozího slova zčásti, u ruky 1 slaběji. Koncovka ([zápis](remotefox_analyza_kola_pokusy.md#je-koncovka-slova-dana-zbytkem-slova-a-stavem), I56): ze slova bez koncovky jde uhodnout třetina, konec předchozího slova nepřidá nic.*
-6. Teprve když 1 až 5 něco nechají: lamač s oběma koly naráz (jedna tabulka, posun podle archu a podle posledního znaku předchozího slova).
-7. **Zdvojení začátku:** chybí začátek slova právě tam, kde by opakoval znak před sebou? Uvnitř řádku je to poslední znak předchozího slova, na začátku řádku znak navíc. Počet zdvojení proti nule, která drží šev (prostá nezávislost konce a začátku nestačí), a se zasazenou kontrolou: pravidlo „vynech začátek, když by zdvojil“ zasazené do textu, který ho nemá. K tomu přeměřit vyhýbání prvního znaku řádku znaku nad ním (E20) na normalizovaném korpusu.
-8. **Popisky jako výstup se stavem:** je první znak popisku klíčem ke zbytku slova? Jsou si zbytky popisků pod stejným prvním znakem na téže stránce podobnější než pod různým, a dá táž věc nakreslená dvakrát (páry rostlin) pod stejným prvním znakem stejný zbytek? Test odtrháváním znaků (I34) tohle nevidí. Síla bude malá: popisků je 1 037 a dvojic „táž věc dvakrát“ určených lidmi pět.
-
-9. **Rozvrh po řádcích:** jestli je sloupec na f49v rozvrh nastavení, měl by se cyklus projevit i tam, kde zapsaný není. Zkouška z bodu 3 se stavem „kolikátý řádek od začátku odstavce nebo stránky, modulo 6“, s jinými délkami cyklu jako kontrolou. Na f49v samé to rozhodnout nejde (26 řádků, a cyklus tam přerušují vložky); k ní patří čtení na skenu, jestli se psalo přes kresbu. *Změřeno 7. 10. v noci ([zápis](remotefox_analyza_kola_pokusy.md#je-v-textu-rozvrh-nastaveni-po-radcich), I51): u rukou 2 a 3 není jako cyklus, který sám mění celou tabulku; u ruky 1 slabá stopa cyklu tří, kterou došetření nepotvrdilo ani nevyvrátilo.*
-
-10. **Stroj se sléváním a stavem:** postavit pomůcku podle oddílu „Proč víc kol nestačí“ (jednotka slabika nebo slovo, málo poloh, víc vstupů na jedno políčko, stav z posledního znaku slova, návrat do klidu na začátku řádku, arch otáčí o jedno až dvě místa) a změřit ji jednou cestou jako ostatní stroje. Otázky: kolik slévání je potřeba, aby vazba sousedů spadla na úroveň rukopisu; zůstanou přitom četnosti tvarů nerovné; a kolik vstupu jde potom přečíst zpět.
-11. **Je šev pootočení kola?** *Změřeno 6. 10. večer: čistý posun jednoho rozdělení to není ([zápis](remotefox_analyza_kola_pokusy.md#je-sev-pootoceni-kola-jedno-rozdeleni-zacatku-posunute-po-kruhu), I43).* Rozdělení začátků slova po každém konci předchozího slova: jsou to posuny jednoho rozdělení po kruhu, nebo nezávislé obliby? Hledá se pořadí začátků na kruhu a posun pro každý konec; nula jsou táž rozdělení s řádky zamíchanými, kontrola je zasazené kolo.
-
-*Body 1 až 4 změřeny 6. 10. večer ([zápis](remotefox_analyza_kola_pokusy.md#meni-stav-to-co-nasleduje-po-slove-vrstvy-teorie-jednotlive-a-uvnitr-archu), I42): vrstvy jednotlivě u rukou 2 a 3 nejsou, obě kola naráz test nerozhodne.*
-
-*K bodu 2 změřeno 7. 10. v noci ([zápis](remotefox_analyza_kola_pokusy.md#je-kolo-stranky-nejake-jednoduche-deleni-stranek), I50): s kolem stránky jako jednoduchým dělením stránek do dvou až devíti skupin (méně buněk, víc síly) u rukou 2 a 3 žádné dělení nevyčnívá nad náhodná. Hledat dělení bez hádání se nepovedlo ([zápis](remotefox_analyza_kola_pokusy.md#da-se-deleni-archu-najit-hledanim-bez-hadani), I52): zkouška na půlce textu nepotvrdí ani pravé dělení zasazeného kola.*
-
-Všech jedenáct bodů přes šest podob textu a po rukou, tedy i přes [bucket korpus](docs/pozorovani/bucket_korpus.md#bucket-korpus-zadani-a-co-vyslo); rozhoduje normalizovaný korpus (odstavec „Na čem měřit“ výš).
+Od postupu bez obsahu se slévání se stavem liší v jediné měřitelné věci: **uvnitř jednoho stavu má pořadí zbýt.** To je test se stavem „poslední znak předchozího slova“ a se stavem „první znak řádku“, počítaný uvnitř archu. Druhá věc, která by je odlišila, je stavba slévání: jestli jsou rozdělení začátků slova po různých koncích předchozího slova **totéž rozdělení pootočené o pár míst** (bod 11). Losování z obliby žádný důvod k pootočení nemá, kolo ano.
 
 ### Co by teorie kola v rukopisu vysvětlila
 
@@ -1876,7 +1852,7 @@ Co z toho plyne pro teorii, kdyby sloupec opravdu byl zapsané nastavení řádk
 
 1. **Nastavení se tu nevymýšlí, jde po pevném cyklu šesti poloh, použitém třikrát.** To je „reusované“ nastavení, ne „znak, co si vymyslíš“. Podmínku „jiné než o řádek výš“ cyklus plní sám.
 2. **Je zapsané v zásobě kola, ne v zásobě začátků slov.** Znak na začátku řádku jinde (`y`, `d`, `s`) a značka sloupce by pak byly buď dva zápisy téže věci, nebo dvě různé části stavu: sloupec rozvrh po řádcích (kolo stránky, nebo kolo, které se pootáčí po každém slově), znak u slova začátek nastavení vnitřního kola. Číslice 1 až 5 u druhého až šestého znaku čtou sloupec jako výchozí polohu a pět kroků.
-3. **Jinde ten cyklus zapsaný není.** `o r y e` se svisle nevrací ani jednou (E19) a první znaky řádků po žádném kruhu nejdou (E21). Buď je f49v jediná stránka, kde si písař rozvrh napsal, nebo je to věc jen té stránky. Rozhodnout to může jen test, který vidí význam (bod 9 v „Co by rozhodlo“), a sken: jestli se na f49v psalo přes kresbu řádek po řádku.
+3. **Jinde ten cyklus zapsaný není.** `o r y e` se svisle nevrací ani jednou (E19) a první znaky řádků po žádném kruhu nejdou (E21). Buď je f49v jediná stránka, kde si písař rozvrh napsal, nebo je to věc jen té stránky. Rozhodnout to může jen test, který vidí význam (stav „kolikátý řádek od začátku odstavce, modulo 6“; změřeno jako I51, u rukou 2 a 3 cyklus není), a sken: jestli se na f49v psalo přes kresbu řádek po řádku.
 
 ### Hypotézy z prohlídky skenu
 
@@ -1887,7 +1863,7 @@ Co z toho plyne pro teorii, kdyby sloupec opravdu byl zapsané nastavení řádk
 List čtený jako popis principu (index o sedmnácti polohách, čtyři tabulky, nula, hranice), kterým se otáčí.
 
 1. **Stavů je málo:** nejvýš 17 poloh × 4 čtvrtiny. Otočení o čtvrt kruhu index nezmění, změní jen tabulku. *Ověření:* žádné přímé; je to rámec pro další čtyři.
-2. **Otočení je posun.** Tabulka pro jinou polohu je táž řada o pár míst dál. Rozdělení toho, co následuje po různých stavech, pak mají být jedno rozdělení posunuté po kruhu. *Ověření:* bod 11 v [Co by rozhodlo](#co-by-teorii-kola-rozhodlo), a kolo k němu dává pořadí stavů `o l d r v x k m p … t r … y e`: místo hledání libovolného kruhu stačí zkusit tenhle.
+2. **Otočení je posun.** Tabulka pro jinou polohu je táž řada o pár míst dál. Rozdělení toho, co následuje po různých stavech, pak mají být jedno rozdělení posunuté po kruhu. *Ověření:* je šev pootočení kola (změřeno 6. 10., I43: čistý posun jednoho rozdělení to není), a kolo k němu dává pořadí stavů `o l d r v x k m p … t r … y e`: místo hledání libovolného kruhu stačí zkusit tenhle.
 3. **Posun rozhází četnosti, takže viditelný stav neotáčí jádrem.** Po každém stavu by byl nejčastější jiný tvar; v rukopisu jsou jádra po každém konci slova skoro stejně častá (D19). Otáčet se může jen tím, co dělá začátek slova, tam vazba je. *Ověření:* totéž číslo jako D19 spočítané pro začátek, jádro a koncovku zvlášť proti každému kandidátu na stav (konec předchozího slova, první znak řádku, arch).
 4. **Čtvrtina je kandidát na kolo stránky.** Čtyři tabulky, dvě půlky. Stránky by pak měly padat do čtyř druhů a uvnitř druhu by pořadí slov mělo zbýt. *Ověření:* bod 1 tamtéž, s konkrétním číslem čtyři; a rychlý počet předem, kolik ví arch o jádru slova.
 5. **Políčko je někdy znak, někdy slovo.** V prvním prstenci se střídají dva tři jednotlivé znaky a slovo. To by byl znak navíc před slovem. *Ověření:* první zkouška nerozhodla: poslední značka a první znak slova za ní k sobě patří, ale stejně dobře jako dva sousední znaky jednoho slova ([zápis](remotefox_analyza_kola_pokusy.md#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri), I38).
@@ -1949,23 +1925,6 @@ Otázka RemoteFox: „Tohle mi nedává spát: co to znamená?“ Odpověď: jis
 - **Tři čtení.** (a) Heslo a pod ním slova: dvojice je nadpis výseče a rejstřík je sdílený mezi prstenci. (b) Nastavení zapsané uvnitř textu: kruh nemá začátek řádku, takže to, co se jinde píše jako znak před prvním slovem řádku, stojí tady mezi slovy, a dva znaky jsou dvě části stavu. (c) Znak odlomený od slova za sebou. Čtení (c) položky nepodporují (I31). Pro (a) mluví dvojice na stejném paprsku ve dvou prstencích; pro (b) to, že skupina končí stejným znakem jako slovo před ní u 3 z 11 skupin prstence (`defo` `f o`, `yty` `s y`, `okal` `d o l`; s f66r 7 z 29, I31), a slova na `s`.
 - **Co by rozhodlo:** na listu samém je to dvacet položek a víc z nich nevytáhneme. Čtení (b) má důsledek mimo list: v kruhových textech jiných stránek by jednotlivé znaky mezi slovy měly stát taky a slovo za nimi by se mělo chovat jako první slovo řádku. Podíl jednotlivých znaků je ale na f57v výjimečný (32 % kusů proti mediánu 3 % jinde, I24), takže je na to málo materiálu.
 - **Co k tomu přibylo měřením:** poslední značka skupiny a první znak slova za ní k sobě patří ([zápis](remotefox_analyza_kola_pokusy.md#posledni-znacka-a-prvni-znak-slova-za-ni-k-sobe-patri), I38). Mezi čtením (b) a (c) to ale nerozhoduje: stejně dobře to vychází, když se značka vezme jako první znak téhož slova ([osmá recenze](docs/pozorovani/recenze_2026-10-06_e.md)). První značka dvojice tu roli nehraje a co dělá, nevíme.
-
-### Co už je změřeno a proč to teorii jako celek netestuje
-
-Dvě slabiny se opakují: test měří četnosti a tvary (kolo, které mění jen význam, nevidí), nebo měří jednu vrstvu a průměruje přes všechny stránky (když kolo stránky mění tabulku po stránkách, signál se v průměru rozplyne).
-
-| co se měřilo | co vyšlo | proč to nestačí |
-|---|---|---|
-| stroj „řádek tabulky určuje poslední znak napsaného slova“, dvě kola ([první](EXPERIMENTY.md#padaji-pravidelnosti-rukopisu-samy-z-sifry-ktera-se-srovnava-podle-posledniho-znaku), [druhé](EXPERIMENTY.md#da-stroj-se-samosrovnanim-zacatek-radku-oblibu-archu-a-slova-psana-jednou-jako-vedlejsi-ucinek-druhe-kolo)) | šev padá sám, ale jen když stav mění začátek slova; pořadí řeči v textu stroje zůstává (1,19 bitu proti 0,005) | stroje měly malou tabulku bez volby mezi tvary a bez kola stránky; s velkou tabulkou pořadí mizí (I36) |
-| [znak řádku × stránka jako klíč](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky) (A24) | řádky pod stejným znakem si nejsou podobnější | měří četnosti; klíč, který mění význam a četnosti nechá, nevidí (stojí v mezích zápisu) |
-| [periody kol](docs/pozorovani/periody_kol.md) po slově, řádku, archu | žádná perioda 2 až 40 | měří, jestli se vrací stejný tvar; kolo, které tvary nechá a mění význam, nevidí |
-| [tabulka otáčená posledním znakem předchozího slova](remotefox_analyza_kola_pokusy.md#otaci-tabulku-posledni-znak-predchoziho-slova-stav-ze-svu) (I36) | u rukou 2 a 3 není, u ruky 1 nejde změřit | vidí význam, ale průměruje přes všechny stránky ruky; vylučuje jen kolo nastavované posledním znakem slova bez kola stránky |
-| [lamač nad slovy bez začátku](EXPERIMENTY.md#najde-lamac-v-rukopisu-tabulku-pismeno-na-slovo) (F29) a nad celými slovy (F27) | nic u žádné ruky | hledá jednu tabulku na ruku; tabulku měněnou po stránkách nenajde. Zatím jen text, jak je psán |
-| [kolo se skrytou polohou](EXPERIMENTY.md#je-trida-slova-krok-na-kole-jehoz-poloha-na-strance-neni) (F22) | nad jedním rysem slova není | kolo pootáčené po každém slově nad celými slovy nevidí |
-| obliba archu jako přejmenování koncovek (H17) | je to obliba, ne přejmenování | kolo stránky, které by přehazovalo koncovky, padá; kolo stránky, které mění celá slova, ne |
-| [střed f57v jako přehazování slov v řádku](remotefox_analyza_kola_pokusy.md#je-stred-kola-navod-k-preskladani-slov): trasy přes mřížku (F26), prohození po dvou, po čtyřech a pozpátku (F30), volné přeházení (F25) | trasy a pevná prohození padly, volné přeházení je otevřené | měří pořadí slov; RemoteFox transpozicí myslí úpravu kusů slova (krok 2), a tu žádný z těch tří testů nezkouší |
-
-**Stav.** Jednotlivé vrstvy ve své nejjednodušší podobě padly nebo nevyšly. Teorie jako celek, kde význam slova závisí na kole stránky a na kole nastavovaném posledním znakem slova zároveň, změřená není. Nejtěžší místo pro ni je známé: zápis se stavem, který schová pořadí, většinou srovná četnosti naplocho, a rukopis má četnosti velmi nerovné (oddíl [Zápis se stavem](HYPOTEZY.md#zapis-se-stavem) v Hypotézách).
 
 ### Otevřené otázky o kole a sloupcích
 

@@ -185,12 +185,10 @@ Dlouhé nadpisy jsou v odkazech zkrácené.
 | [Šifra není neefektivní](remotefox_analyza_kola.md#sifra-neni-neefektivni) | 87 % popisků jedno slovo (I1) | hypotéza |
 | [Co je v hypotéze ještě otevřené](remotefox_analyza_kola.md#co-je-v-hypoteze-jeste-otevrene) | šest děr | otevřené |
 | [Jiná vysvětlení týchž věcí](remotefox_analyza_kola.md#jina-vysvetleni-tychz-veci) | alternativy | otevřené |
-| [Co by teorii kola rozhodlo](remotefox_analyza_kola.md#co-by-teorii-kola-rozhodlo) | 11 testů (viz níž) | otevřené |
 | [Co by teorie kola vysvětlila](remotefox_analyza_kola.md#co-by-teorie-kola-v-rukopisu-vysvetlila) | pět částí | hypotéza |
 | [Znak na začátku slova a zdvojení](remotefox_analyza_kola.md#znak-na-zacatku-slova-a-zdvojeni) | zdvojení začátku platí pro `o`, `s` (I47) | změřeno |
 | [Sloupec `p o r y e ɔ` na f49v](remotefox_analyza_kola.md#sloupec-p-o-r-y-e-na-f49v-je-to-zapsane-nastaveni) | zapsané nastavení po cyklu šesti? | hypotéza |
 | [Hypotézy z prohlídky skenu](remotefox_analyza_kola.md#hypotezy-z-prohlidky-skenu) | 5 hypotéz Claude | hypotéza |
-| [Co už je změřeno a proč to teorii netestuje](remotefox_analyza_kola.md#co-uz-je-zmereno-a-proc-to-teorii-jako-celek-netestuje) | vrstvy padly, celek neměřen | změřeno |
 | [Otevřené otázky o kole a sloupcích](remotefox_analyza_kola.md#otevrene-otazky-o-kole-a-sloupcich) | 12 otázek | otevřené |
 | [Co je změřeno](remotefox_analyza_kola.md#co-je-zmereno) | úvod: skoro vše „ne“ nebo „slabé“ | změřeno |
 | [Listy, značky a text vedle nich](remotefox_analyza_kola.md#listy-znacky-a-text-vedle-nich) | E17 až E22, I23 až I25, I31 až I73 | změřeno |
