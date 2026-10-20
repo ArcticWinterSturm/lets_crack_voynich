@@ -185,7 +185,7 @@ def families_section(page: str) -> str:
 
 def active_rows(page: str) -> list[str]:
     table = families_section(page).split("<details")[0]
-    return re.findall(r'<tr><td class="times">(?:(?!</tr>).)*?<td class="family">.*?</tr>', table)
+    return re.findall(r'<tr(?: class="numbered")?><td class="times">(?:(?!</tr>).)*?<td class="family">.*?</tr>', table)
 
 
 FAMILY_SAMPLES = {
@@ -386,11 +386,19 @@ def test_families_in_run_order_with_topics_hosts_and_progress(page):
     rosetta = rows[1]
     assert "<tr><th></th><th>family</th><th>done / all</th><th>next</th><th>waiting</th><th>running now</th><th>last done</th><th>DLQ</th></tr>" in section
     assert re.findall(r'<td class="(\w+)"', rosetta) == ["times", "family", "progress", "num", "num", "hosts", "times", "num"]
-    assert '<tr class="numbers"><td colspan="8">' in section
     assert "2 cpu" in rosetta and ">next<" in rosetta and "vps 1" in rosetta and "1/625" in rosetta and "end ~" not in rosetta
     assert f'href="{lamac_dashboard.WRITEUPS}/stateful_wheel.html"' in rosetta
     assert "1 skipped (parked)" in rows[2] and ">parked<" in rows[2]
-    assert "manuscript: 0 composing configs in 0 programs over 1 texts · nulls: 2 configs over 2 texts (1 with any)" in section
+    numbers = '<tr class="numbers"><td colspan="8"><div>manuscript: 0 composing configs in 0 programs over 1 texts · nulls: 2 configs over 2 texts (1 with any)</div></td></tr>'
+    assert rosetta.startswith('<tr class="numbered">') and rosetta + numbers in section and section.count('<tr class="numbers">') == 1
+    assert rows[0].startswith("<tr>") and rows[2].startswith("<tr>")
+
+
+def test_numbers_row_reads_as_one_block_with_its_family():
+    css = lamac_dashboard.CSS
+    assert "tr.numbered td { border-bottom: 0; }" in css and "tr.numbered td, tr.numbers td { background: var(--bg); }" in css
+    numbers_rule = re.search(r"^tr\.numbers td \{([^}]*)\}", css, re.MULTILINE).group(1)
+    assert "border-bottom" not in numbers_rule and "padding: 0 8px 6px 2em" in numbers_rule and "font-size: .88em" in numbers_rule and "color: var(--muted)" in numbers_rule
 
 
 def test_families_sort_by_label_running_then_next_then_after_n_then_the_rest():
@@ -412,7 +420,7 @@ def test_a_running_family_without_waiting_shows_above_one_that_is_next():
         "try": FamilyRow("try", running=Counter(rfoxstaging=1, rfoxplayground=1)),
     }
     ranked = sorted(rows.values(), key=lamac_dashboard.family_rank)
-    labels = [re.findall(r'<td class="num">(.*?)</td>', lamac_dashboard.family_row(r, None))[0] for r in ranked]
+    labels = [re.findall(r'<td class="num">(.*?)</td>', lamac_dashboard.family_row(r, None, False))[0] for r in ranked]
     assert [r.key for r in ranked] == ["try", "hruba_prevword"] and labels == ["running", "next"]
 
 
@@ -492,7 +500,7 @@ def test_summary_ranks_brute_force_by_vs_single_without_fixed_tables():
     summary = lamac_dashboard.summarize(state)
     assert summary["top"] == [[0.191, 0.094, "k2 opposite prev proj_above + prev prev proj_below"], [0.05, 0.2, "k3 prev whole"]] and "top_by_gain" not in summary
     assert lamac_dashboard.family_numbers([summary]) == [
-        "best by gain over reading without the wheel (turn matters): k2 opposite prev proj_above + prev prev proj_below +0.191 (null +0.094) · k3 prev whole +0.05 (null +0.2)"
+        "best (vs no wheel): k2 opposite prev proj_above + prev prev proj_below +0.191 (null +0.094) · k3 prev whole +0.05 (null +0.2)"
     ]
 
 
@@ -509,7 +517,7 @@ def test_summary_ranks_by_gain_without_degenerate_failed_or_nan():
     }
     summary = lamac_dashboard.summarize(state)
     assert summary == {"finished": False, "records": 5, "top_by_gain": [[5, "e"], [3.5, "a | static | word"]]}
-    assert lamac_dashboard.family_numbers([summary]) == ["best by gain over the null: e (+5) · a | static | word (+3.5)"]
+    assert lamac_dashboard.family_numbers([summary]) == ["best (vs null): e (+5) · a | static | word (+3.5)"]
 
 
 def test_fingerprint_shards_and_the_control_summarise_by_distance_with_gain_over_null():

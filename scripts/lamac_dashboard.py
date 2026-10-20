@@ -737,7 +737,8 @@ def job_row(r: Row) -> str:
 def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str], notes: list[str], rates: dict[str, float], store_jobs: list[str], summaries: Summaries) -> str:
     """
     The queue by topic in run order, then one table row per active family (running or waiting): the running ones first,
-    then the ones next in the queue in the order the runners get to them, with the numbers of its checkpoints so far under it; the finished families folded below.
+    then the ones next in the queue in the order the runners get to them, with the numbers of its checkpoints so far in one row
+    under it (no line between the two, one background, the line under the numbers); the finished families folded below.
     """
     topics = view.counts.get("topics", {})
     by_topic = " · ".join(f"{esc(t)} {topics[t].get('visible', 0)}" + (f" ({topics[t]['in_flight']} in flight)" if topics[t].get("in_flight") else "") for t in order if t in topics)
@@ -751,11 +752,14 @@ def families_html(view: StoreView, rows: dict[str, FamilyRow], order: list[str],
         head = "<tr><th></th><th>family</th><th>done / all</th><th>next</th><th>waiting</th><th>running now</th><th>last done</th><th>DLQ</th></tr>"
         body = []
         for r in active:
-            body.append(family_row(r, rates.get(r.key)))
             known = registered(r.key)
+            numbers = []
             if known and known.numbers and (r.running or r.first is not None):
                 numbers = family_numbers(list(family_checkpoints(view, r.key, store_jobs, summaries).values()))
-                body += [f'<tr class="numbers"><td colspan="8">{esc(line)}</td></tr>' for line in numbers]
+            body.append(family_row(r, rates.get(r.key), bool(numbers)))
+            if numbers:
+                lines = "".join(f"<div>{esc(line)}</div>" for line in numbers)
+                body.append(f'<tr class="numbers"><td colspan="8">{lines}</td></tr>')
         out.append(f'<div class="scroll"><table class="families">{head}{"".join(body)}</table></div>')
     out.append(finished_families_html([r for r in rows.values() if not r.active]))
     out.append("</section>")
@@ -775,8 +779,8 @@ def family_rank(r: FamilyRow) -> tuple:
     return (2, 0, r.key)
 
 
-def family_row(r: FamilyRow, rate: float | None) -> str:
-    """One active family: write-up, title, progress with the end estimated, queue place, topics, hosts, last done, DLQ."""
+def family_row(r: FamilyRow, rate: float | None, numbered: bool) -> str:
+    """One active family: write-up, title, progress with the end estimated, queue place, topics, hosts, last done, DLQ; `numbered` when its numbers follow in the next row."""
     from lamac_api import SKIPPED_TOPIC
 
     hosts = ", ".join(f"{host} {n}" for host, n in sorted(r.running.items(), key=lambda kv: lamac_view.host_order(kv[0])))
@@ -791,8 +795,9 @@ def family_row(r: FamilyRow, rate: float | None) -> str:
     end = f' <span class="sub">end ~{end_time(time.time() + remaining(r) / rate)}</span>' if rate and rate > 0 else ""
     progress = f'{bar_div(100 * len(r.done) / max(1, total))}<span class="pct">{len(r.done):,}/{total:,}</span>{end}'
     dlq = f'<span class="warn">{r.dlq}</span>' if r.dlq else ""
+    opening = '<tr class="numbered">' if numbered else "<tr>"
     return (
-        f'<tr><td class="times">{family_writeup(r.key)}</td><td class="family">{esc(family_title(r.key))}</td><td class="progress">{progress}</td><td class="num">{nxt}</td>'
+        f'{opening}<td class="times">{family_writeup(r.key)}</td><td class="family">{esc(family_title(r.key))}</td><td class="progress">{progress}</td><td class="num">{nxt}</td>'
         f'<td class="num">{waits}</td><td class="hosts">{runs}</td><td class="times">{esc(ago(r.last))}</td><td class="num">{dlq}</td></tr>'
     )
 
@@ -900,14 +905,14 @@ def family_numbers(summaries: list[dict]) -> list[str]:
             best[label] = max((vs_single, gain), best.get(label, (-math.inf, -math.inf)))
     if best:
         top = sorted(best.items(), key=lambda kv: (-kv[1][0], -kv[1][1]))[:TOP]
-        lines.append("best by gain over reading without the wheel (turn matters): " + " · ".join(f"{label} {vs_single:+g} (null {gain:+g})" for label, (vs_single, gain) in top))
+        lines.append("best (vs no wheel): " + " · ".join(f"{label} {vs_single:+g} (null {gain:+g})" for label, (vs_single, gain) in top))
     by_gain: dict[str, float] = {}
     for s in summaries:
         for gain, label in s.get("top_by_gain", []):
             by_gain[label] = max(gain, by_gain.get(label, -math.inf))
     if by_gain:
         top = sorted(by_gain.items(), key=lambda kv: -kv[1])[:TOP]
-        lines.append("best by gain over the null: " + " · ".join(f"{label} ({gain:+g})" for label, gain in top))
+        lines.append("best (vs null): " + " · ".join(f"{label} ({gain:+g})" for label, gain in top))
     for rule, rank, of, lead in (c for s in summaries for c in s.get("controls", [])):
         lines.append(f"control: planted {rule} ranks {rank} of {of}" + ("" if lead is None else f", lead {lead:+.2f} over the closest other rule"))
     printed = [s["fingerprints"] for s in summaries if "fingerprints" in s]
@@ -1408,7 +1413,9 @@ td.times { white-space: nowrap; font-variant-numeric: tabular-nums; }
 td.family { white-space: normal; overflow-wrap: anywhere; min-width: 12em; max-width: 24em; font-weight: 600; }
 td.hosts { min-width: 14em; }
 td.hosts .sub { font-size: .88em; }
-tr.numbers td { color: var(--muted); font-size: .88em; padding-left: 2em; border-bottom: 0; }
+tr.numbered td { border-bottom: 0; }
+tr.numbered td, tr.numbers td { background: var(--bg); }
+tr.numbers td { color: var(--muted); font-size: .88em; font-variant-numeric: tabular-nums; padding: 0 8px 6px 2em; white-space: normal; overflow-wrap: anywhere; }
 details { margin-top: 8px; }
 summary { cursor: pointer; color: var(--muted); }
 svg.chart { display: block; width: 100%; height: auto; font-size: 11px; }
