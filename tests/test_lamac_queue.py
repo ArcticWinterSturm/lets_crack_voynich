@@ -757,7 +757,7 @@ def test_memory_floor_also_makes_room_for_a_higher_topic(data_dir):
     api = FakeApi()
     api.add("jadro: --unit letter --lang ofr")
     free = [8000]
-    r, procs = runner(api, slots=2, tables=["sito"], free_mb=lambda: free[0], rss=lambda pid: 1400)
+    r, procs = runner(api, slots=2, tables=["sito"], free_mb=lambda: free[0], rss=lambda pid: (1400, 1400))
     api.prio = {"topics": ["sito", "cpu"], "pomalu": []}
     sent = []
     r.kill = lambda pid, sig: sent.append((pid, sig))
@@ -808,7 +808,7 @@ def test_short_jobs_write_their_peak_when_they_end(data_dir):
     api = FakeApi()
     for i in range(3):
         api.add(f"kostra_p2: --job kostra_p2v2_d_g{i}_A")
-    r, procs = runner(api, slots=3, rss=lambda pid: 300)
+    r, procs = runner(api, slots=3, rss=lambda pid: (300, 300))
     r.round()
     r.round()
     for _, proc in procs:
@@ -865,12 +865,12 @@ def test_running_jobs_peaks_are_measured_and_shared(data_dir, monkeypatch):
     """The RSS of the running shard is its family's peak, written to the store; a new machine reads it there."""
     api = FakeApi()
     api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
-    rss = {1000: 900}
+    rss = {1000: (900, 900)}
     r, _ = runner(api, slots=1, tables=["sito"], rss=lambda pid: rss.get(pid))
     r.round()
     r.round()
     assert api.kv["voynich/mem/sito_Nof120_ofr_c23_m3"]["peak_mb"] == 900
-    rss[1000] = 1100
+    rss[1000] = (1100, 1100)
     r.round()
     assert api.kv["voynich/mem/sito_Nof120_ofr_c23_m3"]["peak_mb"] == 900
     monkeypatch.setattr(queue, "MEM_PUSH_EVERY", 0)
@@ -878,6 +878,24 @@ def test_running_jobs_peaks_are_measured_and_shared(data_dir, monkeypatch):
     assert api.kv["voynich/mem/sito_Nof120_ofr_c23_m3"]["peak_mb"] == 1100
     other, _ = runner(api, slots=1, tables=["sito"])
     assert other.need_mb("sito_7of120_ofr_c23_m3") == 1100
+
+
+def test_the_family_peak_is_the_high_water_mark_not_the_rss_of_the_round(data_dir):
+    """A short peak while loading falls between two rounds: VmHWM keeps it, VmRSS is what stopping the job frees."""
+    api = FakeApi()
+    api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
+    r, _ = runner(api, slots=1, tables=["sito"], rss=lambda pid: (450, 1146))
+    r.round()
+    r.round()
+    assert api.kv["voynich/mem/sito_Nof120_ofr_c23_m3"]["peak_mb"] == 1146
+    assert r.rss_now == {"sito_0of120_ofr_c23_m3": 450}
+    assert r.running["sito_0of120_ofr_c23_m3"].peak_mb == 1146
+
+
+def test_tree_memory_reads_rss_and_high_water_mark_from_proc():
+    rss, hwm = queue.tree_memory_mb(os.getpid())
+    assert 0 < rss <= hwm
+    assert queue.tree_memory_mb(2**22 + 1) is None
 
 
 def test_what_a_running_job_may_still_grow_is_not_reserved(data_dir):
@@ -928,7 +946,7 @@ def test_the_vps_takes_castilian_beside_a_skeleton_shard(data_dir):
     api.kv["voynich/mem/kostra_p2v2"] = {"peak_mb": 440, "samples": 114347, "jobs": 859}
     api.kv["voynich/mem/hruba_Nof20_castilian_shbench_open_s2_cap1_prevword_k0"] = {"peak_mb": 1122, "samples": 300, "jobs": 3}
     api.add("kostra_p2: --job kostra_p2v2_k2c23copy3half1rnext_g2-4_B_s8_1of2")
-    r, procs = runner(api, slots=2, tables=True, free_mb=lambda: 1625, rss=lambda pid: 20)
+    r, procs = runner(api, slots=2, tables=True, free_mb=lambda: 1625, rss=lambda pid: (20, 20))
     r.mem_floor_mb = queue.MEM_FLOOR_MB
     r.round()
     api.add("hruba: --shard 15 --shards 20 --lang castilian --tag shbench_open_s2_cap1_prevword_k0")
@@ -996,7 +1014,7 @@ def test_make_room_does_not_stop_a_job_for_one_that_would_not_fit(data_dir):
     api.prio = {"topics": ["cpu", "sito"], "pomalu": []}
     api.kv["voynich/mem/jadro_letter_ofr"] = {"peak_mb": 3000, "samples": 100}
     api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
-    r, procs = runner(api, slots=1, tables=["sito"], free_mb=lambda: 2000, rss=lambda pid: 500)
+    r, procs = runner(api, slots=1, tables=["sito"], free_mb=lambda: 2000, rss=lambda pid: (500, 500))
     sent = []
     r.kill = lambda pid, sig: sent.append((pid, sig))
     r.round()

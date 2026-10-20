@@ -70,8 +70,10 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
            `voynich/nice/<host>`, `voynich/slots/<host>` and `voynich/cores/<host>` ("all" or "spare") keep the
            last of them across a re-exec; at start the stored cap overrides --all-cores either way, the stored
            slots override --slots and the stored niceness is applied to the adopted jobs.
-Memory     every round the RSS of every running job (VmRSS of its process and its descendants) is read, and the
-           peak is kept per family (lamac_api.job_family with a piece's phase and seed starred as well, `*` written
+Memory     every round the memory of every running job is read from /proc/<pid>/status of its process and its
+           descendants: VmHWM (the process's own high-water mark, so a short peak while loading between two rounds
+           is not missed) into the peak kept per family, VmRSS as what stopping the job would free now. The peak is
+           kept per family (lamac_api.job_family with a piece's phase and seed starred as well, `*` written
            `N`: `sito_Nof600_ofr_c23_m3`, `teorie_o2_v13_page_s6_ofr_N`). The peak is shared in the store as
            `voynich/mem/<family>` = {peak_mb, samples, jobs, time, host}, written at most once in MEM_PUSH_EVERY per
            family while it grows and once in MEM_REFRESH_EVERY otherwise, read at most once in MEM_READ_EVERY, so a
@@ -663,13 +665,13 @@ class Runner:
                 log(f"metrics: reporting {cores} cores failed, next report in {METRIC_EVERY} s: {type(error).__name__}: {str(error)[:120]}")
 
     def measure_memory(self) -> None:
-        """The RSS of every running job now, into its family's peak; the peaks that changed go to the store."""
+        """The memory of every running job: its high-water mark into its family's peak, the changed peaks to the store."""
         self.rss_now = {}
         for name, r in self.running.items():
-            mb = (self.rss or tree_rss_mb)(r.proc.pid)
-            if mb is None:
+            memory = (self.rss or tree_memory_mb)(r.proc.pid)
+            if memory is None:
                 continue
-            self.rss_now[name] = mb
+            self.rss_now[name], mb = memory
             r.peak_mb, r.samples = max(r.peak_mb, mb), r.samples + 1
             peak = self.peak(memory_family(name))
             peak.samples += 1
@@ -1203,9 +1205,12 @@ def trusted(peak: Peak) -> bool:
     return peak.samples >= MEM_MIN_SAMPLES or peak.jobs >= MEM_MIN_JOBS
 
 
-def tree_rss_mb(pid: int) -> int | None:
-    """VmRSS of the process and its descendants in MB (a try runs under `timeout`, a job may fork); None when it is gone."""
-    total_kb, todo, seen = 0, [pid], set()
+def tree_memory_mb(pid: int) -> tuple[int, int] | None:
+    """
+    (VmRSS, VmHWM) of the process and its descendants in MB (a try runs under `timeout`, a job may fork): what the
+    tree holds now and the sum of each process's high-water mark. None when the process is gone.
+    """
+    rss_kb, hwm_kb, todo, seen = 0, 0, [pid], set()
     while todo:
         p = todo.pop()
         if p in seen:
@@ -1217,13 +1222,15 @@ def tree_rss_mb(pid: int) -> int | None:
             if p == pid:
                 return None
             continue
-        total_kb += next((int(line.split()[1]) for line in status.splitlines() if line.startswith("VmRSS:")), 0)
+        fields = dict(line.split(":", 1) for line in status.splitlines() if line.startswith(("VmRSS:", "VmHWM:")))
+        rss_kb += int(fields.get("VmRSS", "0 kB").split()[0])
+        hwm_kb += int(fields.get("VmHWM", "0 kB").split()[0])
         for children in Path(f"/proc/{p}/task").glob("*/children"):
             try:
                 todo.extend(int(c) for c in children.read_text().split())
             except OSError:
                 continue
-    return total_kb // 1024
+    return rss_kb // 1024, hwm_kb // 1024
 
 
 def log(text: str) -> None:
