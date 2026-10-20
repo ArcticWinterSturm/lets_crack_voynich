@@ -111,7 +111,7 @@ Score        (s2, 20 Oct 2026) a piece no item writes at the line's turn writes 
              pieces differ from the program's, so the null cuts the text its own way. Gain = null - program. Written as one line per program to the run
              file; lamac_hruba_rank.py sorts the shards. The winners then get the full run with the control
              through lamac_teorie-like settings.
-             --score s3 (21 Oct 2026; tag segment s3 instead of s2): s2 rewards cover, not reading. A piece written
+             --score s3 (21 Oct 2026; tag segment s3b instead of s2; s3 named the runs whose null broke the cells' counts, see regrouped_cells): s2 rewards cover, not reading. A piece written
              at its turn costs its letters, and a free key reads any consistent reading of a structured text at
              ~3.65 bits a written piece against a drop at 3.92, so a program writing 84 % of the pieces at every
              turn (k2 quarter proj_above) took ~0.2 bit a piece for nothing, and a cipher writing 18 % of them
@@ -184,6 +184,8 @@ S3_MIN_WRITTEN = 300
 S3_MIN_SHARE = 0.05
 RULE_SEGMENT = {"indicator": "ind", "prevword": "prevword"}
 SCORES = ("s2", "s3")
+SCORE_SEGMENT = {"s2": "s2", "s3": "s3b"}
+SCORE_SEGMENTS = {"s2", "s3", "s3b"}
 ROW_SAME_PLACE = {"p": "f"}
 INDICATOR_LETTERS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "t", "y", "e")
 
@@ -409,8 +411,12 @@ def written_pieces(device: ProgramDevice, cut: list[list[list[str]]], word_turns
 def regrouped_cells(device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], rng: random.Random) -> dict[str, str]:
     """
     The null reading of s3: every piece the program writes at its turn given one cell at every turn alike, drawn
-    so that every cell stands for as many written places of the text as under the program: the pieces in a
-    shuffled order, each to the cell furthest under its count (a tie to the smaller cell). A consistent reading
+    so that every cell stands for as many written places of the text as under the program: the commoner pieces
+    first (a shuffled order among equal counts), each to a random cell it still fits in, or, fitting none, to
+    the cell furthest under its count (a tie to the smaller cell). 21 Oct 2026: in a shuffled order, each to the
+    cell furthest under, the rare pieces used up the large cells and the common ones overfilled them: the top
+    prevword outlier had all 2225 written places in 3 cells instead of 16, its null read 3.90 bits against
+    3.45 to 3.53 for a draw that kept the counts, and its gain of +0.30 came from that. A consistent reading
     of the same written pieces that knows nothing of the program's table: what a free key reads out of the
     text's own structure alone.
     """
@@ -425,10 +431,13 @@ def regrouped_cells(device: ProgramDevice, cut: list[list[list[str]]], word_turn
                     target[device.sign_of[i]] += 1
     pieces = sorted(types)
     rng.shuffle(pieces)
+    pieces.sort(key=lambda p: -types[p])
+    cells = sorted(target)
     filled: Counter[str] = Counter()
     out = {}
     for p in pieces:
-        z = min(target, key=lambda z: (filled[z] - target[z], z))
+        room = [z for z in cells if target[z] - filled[z] >= types[p]]
+        z = rng.choice(room) if room else min(cells, key=lambda z: (filled[z] - target[z], z))
         out[p] = z
         filled[z] += types[p]
     return out
@@ -994,7 +1003,7 @@ def add_turn_arguments(p: argparse.ArgumentParser) -> None:
 
 def add_score_arguments(p: argparse.ArgumentParser) -> None:
     """The score of the run (see Score in the module), shared with lamac_hruba_read."""
-    p.add_argument("--score", choices=SCORES, default="s2", help="s2: bits per piece against the shuffled wheel (a drop at the unigram entropy); s3: the gain per written piece over a random consistent grouping of the same written pieces into the same cells (tag segment s3)")
+    p.add_argument("--score", choices=SCORES, default="s2", help="s2: bits per piece against the shuffled wheel (a drop at the unigram entropy); s3: the gain per written piece over a random consistent grouping of the same written pieces into the same cells (tag segment s3b)")
     p.add_argument("--min-written", type=int, default=None, help="s3: skip a program writing fewer pieces at its turns before any anneal (default max(300, 5 %% of its pieces))")
     p.add_argument("--null-text", choices=("none", "shuffled"), default="none", help="s3: also score every program on the text with its words shuffled across the lines, rank by the difference of the gains (tag segment nsh)")
 
@@ -1033,7 +1042,7 @@ def tag_error(args: argparse.Namespace) -> str | None:
     parts = required_tag_parts(args)
     segments = set(args.tag.split("_")) if args.tag else set()
     caps = {x for x in segments if re.fullmatch(r"cap\d+", x)}
-    scores = segments & set(SCORES)
+    scores = segments & SCORE_SEGMENTS
     steps = {x for x in segments if re.fullmatch(r"km?\d+", x)}
     foreign = {x for x in segments if FOREIGN_SEGMENT.fullmatch(x)}
     covers = {x for x in segments if re.fullmatch(r"cov\d+to\d+", x)}
@@ -1045,8 +1054,8 @@ def tag_error(args: argparse.Namespace) -> str | None:
 
 
 def required_tag_parts(args: argparse.Namespace) -> set[str]:
-    """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score (s2, s3), the cap (cap1, cap2), mergepf, keepforeign and cellitem when asked, the plant's foreign share (for40), msh for the plant in the manuscript's shape, and a rule of turns (ind or prevword, k<step>, rev, indword)."""
-    parts = {f"sh{args.sh}", getattr(args, "score", "s2"), f"cap{args.cap}"} | (set() if args.sh == "glyph" else {args.bench_order})
+    """The segments the tag must carry: the reading (shbench + the bench order, or shglyph), the score (s2; s3b for s3, the segment s3 named the runs before the regrouped null kept the cells' counts), the cap (cap1, cap2), mergepf, keepforeign and cellitem when asked, the plant's foreign share (for40), msh for the plant in the manuscript's shape, and a rule of turns (ind or prevword, k<step>, rev, indword)."""
+    parts = {f"sh{args.sh}", SCORE_SEGMENT[getattr(args, "score", "s2")], f"cap{args.cap}"} | (set() if args.sh == "glyph" else {args.bench_order})
     if getattr(args, "plant_foreign", 0):
         parts.add(f"{FOREIGN_MODE_SEGMENT[args.plant_foreign_mode]}{round(args.plant_foreign * 100)}")
     if getattr(args, "plant_shape", "word") == "manuscript":

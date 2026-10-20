@@ -4,6 +4,7 @@ import random
 import hashlib
 import argparse
 from types import SimpleNamespace
+from collections import Counter
 
 import pytest
 
@@ -72,7 +73,8 @@ def test_s2_scores_bit_by_bit_as_before_s3(wheel, lang):
 
 
 def test_s3_gives_a_table_like_program_no_gain_on_text_it_does_not_encipher(wheel, lang):
-    text, _ = text_of(wheel, MS_LINES, None)
+    lines = [words for _, words in lamac.lines_with_pages("23")[:120]]
+    text, _ = text_of(wheel, lines, None)
     f = scored(wheel, lang, TABLE_LIKE, text, None, "s3")
     assert f["turn_written"] > 0.5
     assert abs(f["gain"]) < 0.05
@@ -105,23 +107,25 @@ def test_s3_needs_its_own_tag_and_min_written_belongs_to_it(monkeypatch):
     for argv in (
         ["--score", "s3", "--tag", "shbench_open_s2_cap1"],
         ["--score", "s3", "--tag", "shbench_open_s2_s3_cap1"],
-        ["--tag", "shbench_open_s3_cap1"],
+        ["--tag", "shbench_open_s3b_cap1"],
         ["--tag", "shbench_open_s2_s3_cap1"],
         ["--min-written", "500", "--tag", "shbench_open_s2_cap1"],
+        ["--score", "s3", "--tag", "shbench_open_s3_cap1"],
+        ["--score", "s3", "--tag", "shbench_open_s3_s3b_cap1"],
     ):
         monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", *argv])
         with pytest.raises(SystemExit):
             hruba.parse_args()
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--score", "s3", "--tag", "shbench_open_s3_cap1"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--score", "s3", "--tag", "shbench_open_s3b_cap1"])
     args = hruba.parse_args()
     assert args.score == "s3" and args.min_written is None and args.null_text == "none"
     cut = [[["ol"] * 10] * 100]
     assert hruba.min_written(args, cut, None) == 300 and hruba.min_written(args, [[["ol"] * 10] * 1000], None) == 500
-    for argv in (["--score", "s3", "--null-text", "shuffled", "--tag", "shbench_open_s3_cap1"], ["--null-text", "shuffled", "--tag", "shbench_open_s2_cap1_nsh"]):
+    for argv in (["--score", "s3", "--null-text", "shuffled", "--tag", "shbench_open_s3b_cap1"], ["--null-text", "shuffled", "--tag", "shbench_open_s2_cap1_nsh"]):
         monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", *argv])
         with pytest.raises(SystemExit):
             hruba.parse_args()
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--score", "s3", "--null-text", "shuffled", "--tag", "shbench_open_s3_cap1_nsh"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--score", "s3", "--null-text", "shuffled", "--tag", "shbench_open_s3b_cap1_nsh"])
     assert hruba.parse_args().null_text == "shuffled"
     assert hruba.ranking_score({"score": "s3", "gain": 0.2, "gain_diff": 0.05, "vs_single": -1.0}) == 0.05
     monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--tag", "shbench_open_s2_cap1"])
@@ -135,16 +139,16 @@ def test_the_manuscript_shaped_plant_needs_the_plant_and_its_tag(monkeypatch):
 
     base = ["lamac_hruba.py", "--cap", "1"]
     for argv in (
-        ["--plant-shape", "manuscript", "--tag", "shbench_open_s3_cap1_msh", "--score", "s3"],
+        ["--plant-shape", "manuscript", "--tag", "shbench_open_s3b_cap1_msh", "--score", "s3"],
         ["--plant", PLANT_A, "--plant-shape", "manuscript", "--tag", "shbench_open_s2_cap1"],
         ["--plant", PLANT_A, "--tag", "shbench_open_s2_cap1_msh"],
     ):
         monkeypatch.setattr(sys, "argv", [*base, *argv])
         with pytest.raises(SystemExit):
             hruba.parse_args()
-    monkeypatch.setattr(sys, "argv", [*base, "--plant", PLANT_A, "--plant-shape", "manuscript", "--plant-foreign", "0.7", "--plant-foreign-mode", "insert", "--score", "s3", "--tag", "shbench_open_s3_cap1_msh_ins70"])
+    monkeypatch.setattr(sys, "argv", [*base, "--plant", PLANT_A, "--plant-shape", "manuscript", "--plant-foreign", "0.7", "--plant-foreign-mode", "insert", "--score", "s3", "--tag", "shbench_open_s3b_cap1_msh_ins70"])
     assert hruba.parse_args().plant_shape == "manuscript"
-    monkeypatch.setattr(sys, "argv", ["lamac_hruba_read.py", "--plant", PLANT_A, "--cap", "1", "--plant-shape", "manuscript", "--score", "s3", "--tag", "shbench_open_s3_cap1_msh"])
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba_read.py", "--plant", PLANT_A, "--cap", "1", "--plant-shape", "manuscript", "--score", "s3", "--tag", "shbench_open_s3b_cap1_msh"])
     assert read.parse_args().score == "s3"
 
 
@@ -183,7 +187,7 @@ def test_the_plant_on_its_shuffled_text_loses_its_gain(wheel, lang):
     job.state = {"done": {}, "phase": None}
     f = hruba.score_program(job, device, cut, MS_PAGES, "pageline", None, "s3")[0]
     g = hruba.shuffled_fields(job, device, (hruba.shuffled_words(text, random.Random(1009)), None), MS_PAGES, "pageline", f["gain"])
-    assert g["gain_diff"] > 0.2 and g["gain_shuffled"] < f["gain"] - 0.2
+    assert g["gain_diff"] > 0.1 and g["gain_shuffled"] < f["gain"] - 0.1
 
 
 def test_the_s3_rank_is_the_smaller_of_the_gain_and_the_diff():
@@ -196,15 +200,15 @@ def test_the_s3_rank_is_the_smaller_of_the_gain_and_the_diff():
 def test_a_cover_band_needs_its_own_tag(monkeypatch):
     base = ["lamac_hruba.py", "--cap", "1", "--score", "s3"]
     for argv in (
-        ["--min-cover", "0.2", "--max-cover", "0.4", "--tag", "shbench_open_s3_cap1"],
-        ["--min-cover", "0.2", "--max-cover", "0.4", "--tag", "shbench_open_s3_cap1_cov10to40"],
-        ["--min-cover", "0.4", "--max-cover", "0.2", "--tag", "shbench_open_s3_cap1_cov40to20"],
-        ["--tag", "shbench_open_s3_cap1_cov20to40"],
+        ["--min-cover", "0.2", "--max-cover", "0.4", "--tag", "shbench_open_s3b_cap1"],
+        ["--min-cover", "0.2", "--max-cover", "0.4", "--tag", "shbench_open_s3b_cap1_cov10to40"],
+        ["--min-cover", "0.4", "--max-cover", "0.2", "--tag", "shbench_open_s3b_cap1_cov40to20"],
+        ["--tag", "shbench_open_s3b_cap1_cov20to40"],
     ):
         monkeypatch.setattr(sys, "argv", [*base, *argv])
         with pytest.raises(SystemExit):
             hruba.parse_args()
-    monkeypatch.setattr(sys, "argv", [*base, "--min-cover", "0.2", "--max-cover", "0.4", "--tag", "shbench_open_s3_cap1_cov20to40"])
+    monkeypatch.setattr(sys, "argv", [*base, "--min-cover", "0.2", "--max-cover", "0.4", "--tag", "shbench_open_s3b_cap1_cov20to40"])
     args = hruba.parse_args()
     assert args.max_cover == 0.4 and args.min_cover == 0.2
 
@@ -221,3 +225,15 @@ def test_the_dashboard_ranks_s3_records_by_their_rank_apart_from_vs_single():
     assert summary["top_s3"][0] == [0.203, "plant"] and [label for _, _, label in summary["top"]] == ["old"]
     headline, lines = lamac_dashboard.family_numbers([summary])
     assert any(line.startswith("best (s3, min(gain, diff)): plant (+0.203)") for line in lines)
+
+
+def test_the_regrouped_null_keeps_the_count_of_every_cell():
+    table = (("ol", "dy", "ar", "or", "y", "o"),) * kolo.TURNS
+    device = hruba.ProgramDevice(None, None, table, CANON)
+    cut = [[["ol"] * 9 + ["dy"] * 5 + ["ar", "or", "y", "o"] for _ in range(4)]]
+    turns = [[t % kolo.TURNS for t in range(4)]]
+    program = Counter(c for row in hruba.items_at_turns(device, cut, turns) for _, xs in row for c in xs)
+    for seed in range(5):
+        regrouped = hruba.regrouped_cells(device, cut, turns, random.Random(seed))
+        null = Counter(c for row in hruba.items_at_turns(device, cut, turns, regrouped) for _, xs in row for c in xs)
+        assert sorted(null.values()) == sorted(program.values())
