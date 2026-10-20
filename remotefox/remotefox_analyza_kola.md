@@ -8,6 +8,11 @@ Všechno, co o kole na listu f57v víme z vlastního čtení: co na něm stojí 
 >
 > **Moje pointa: tohle je EXTRÉMNĚ podezřelé a vsadím se, že je to doslova algoritmus, kterým je to šifrované.**
 
+> ++ **Co z RemoteFoxových intuicí obstálo (21. 10. 2026).** Intuice tu často předběhla měření, a kde ji měření mohlo vyvrátit, zatím nevyvrátilo:
+>
+> - **Písmo v řádku jde tak, jak je kolo rozložené** (rámeček níž; FAKTA I95, I96): slova s `e` stojí u začátku řádku, slova s rodinou `a` u konce, `k` před `t`, u všech tří rukou. Nula, která slova v řádku přehází, to nedá nikdy.
+> - **Klíč z posledního písmene předchozího slova** potvrzený není, ale teprve teď se dá poctivě zkoušet. Hrubá síla ho do 20. 10. najít nemohla, ani kdyby platil: skóre bralo jako výhru program, který napíše skoro všechno, a šifru, která kolem napíše jen část kusů, tím trestalo. Zasazený text navíc měl slova čtyřikrát delší než rukopis (FAKTA I140). S opraveným skóre kontrola 21. 10. najde zasazenou šifru tohoto typu ve tvaru rukopisu, i když kolem napíše jen pětinu kusů a zbytek je výplň: je první ze 45 programů a vrátí 12 ze 16 písmen klíče. Přepočet rukopisu běží.
+
 > ++ **Písmo jde s místem slova v řádku, a jde tak, jak je kolo rozložené (12. 10. 2026).** Kde v řádku slovo stojí, není náhoda. Slova s `e` a bez rodiny `a` stojí u začátku řádku, slova s rodinou `a` a bez `e` u konce (33 % na druhém slově, 52 % na předposledním), a uvnitř obou skupin je u začátku řádku `k` a u konce `t` (27 → 38 %, u všech tří rukou stejně). Nula, která slova v řádku přehází, to nedá nikdy; nula, která je nechá na místě, to dá vždycky. Je to místo v řádku, ne vliv slov před: na každém novém řádku to začne znovu ([čtvrtina po řádku](remotefox_analyza_kola_pokusy.md#jde-ctvrtina-kola-po-radku-dopredu), [`k` proti `t` po řádku](remotefox_analyza_kola_pokusy.md#jde-s-mistem-v-radku-i-pocet-e-a-smycka-vysokeho-znaku); FAKTA I95, I96).
 >
 > Na kole leží totéž: slova s `e` za čarou začátku, slova s `a` před ní, a v řadě i na prstenci 3 stojí `k` před `t`. Písař tedy jde při psaní řádku po pomůcce slovo za slovem od jejího začátku a s novým řádkem ji vrátí na začátek. Takovou pravidelnost z hlavy neudrží nikdo, drží ji otáčení kola. Tohle je důkaz, že se šifruje kolem: ne že by slova k sobě seděla, ale že se text po řádku chová tak, jak je kolo nakreslené.
