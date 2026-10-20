@@ -1,0 +1,20 @@
+family kostra_p2v2_s8_g24, pattern ^kostra_p2v2_.*_g2-4_._s8(_\d+of\d+)?$
+checkpoints 512, finished 512, devices 256, devices with configurations 89
+branches 512, impossible 334
+controls 476, passed 220
+configurations of the manuscript 1530
+max coverage (manuscript, without control rows) 0.4665: kostra_p2v2_k2c34copy3proj_belowrnearest_g2-4_B_s8_1of2 vword_e0 0|asis_asis_seamnone_keep
+
+verdicts (label of kostra_unwind.print_summary) by measured = coverage >= 0.5:
+  stands out measured     0   unmeasured     0
+  ruled out  measured     0   unmeasured  1206
+  weak       measured     0   unmeasured   324
+
+configurations by coverage:
+  under 0.05        368
+  0.05 to 0.15      656
+  0.15 to 0.30      462
+  0.30 to 0.50       44
+  0.50 and above      0
+
+standing out: 0

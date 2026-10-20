@@ -1,0 +1,58 @@
+Brute force score s2: diagnostics of 20 Oct 2026 (ad-hoc scripts outside scripts/, outputs kept here). Program A = k2 opposite prev proj_above + prev prev proj_below (the plant), rival = k2 quarter proj_above.
+
+=== bits of the s2 score on the insert F0.7 plant (coverage and prevword): drop cost D, written at turn, forced drops, letters per written piece; program vs its null
+drop cost D = 3.919 bits
+coverage k2 opposite prev proj_above + prev prev proj_below   program pieces 66874 | written at turn 0.185 | forced drops 3.194 | letters 0.704 (3.804 per written piece) | total 3.898
+coverage k2 opposite prev proj_above + prev prev proj_below   null    pieces 66874 | written at turn 0.027 | forced drops 3.812 | letters 0.109 (3.976 per written piece) | total 3.921
+coverage k2 quarter proj_above                                program pieces 99093 | written at turn 0.837 | forced drops 0.641 | letters 3.074 (3.675 per written piece) | total 3.715
+coverage k2 quarter proj_above                                null    pieces 99093 | written at turn 0.462 | forced drops 2.110 | letters 1.687 (3.654 per written piece) | total 3.797
+prevword k2 opposite prev proj_above + prev prev proj_below   program pieces 65374 | written at turn 0.191 | forced drops 3.169 | letters 0.727 (3.797 per written piece) | total 3.896
+prevword k2 opposite prev proj_above + prev prev proj_below   null    pieces 65374 | written at turn 0.031 | forced drops 3.798 | letters 0.119 (3.841 per written piece) | total 3.917
+prevword k2 quarter proj_above                                program pieces 97371 | written at turn 0.838 | forced drops 0.637 | letters 3.072 (3.668 per written piece) | total 3.709
+prevword k2 quarter proj_above                                null    pieces 97371 | written at turn 0.465 | forced drops 2.096 | letters 1.701 (3.656 per written piece) | total 3.797
+
+=== plant shape against the manuscript sample: glyphs, readings and pieces per word, share written at the turn
+manuscript sample                  words  2355 | glyphs/word  4.61 | readings/word  2.09 | pieces/word 2.42 | written at turn 0.112
+manuscript sample (prevword)       words  2348 | glyphs/word  4.52 | readings/word  2.06 | pieces/word 2.37 | written at turn 0.181
+plant word F0 coverage             words  2355 | glyphs/word 18.68 | readings/word 16.63 | pieces/word 6.01 | written at turn 0.895
+plant msh F0.0 coverage            words  2354 | glyphs/word  7.64 | readings/word  5.54 | pieces/word 2.44 | written at turn 0.928
+   e.g. lstokeydeeoshkl ytaroookeydeeokad oschaleol kadokeydeeoytarsash ddedshkl koshklav soy okendsche = ins igno le onis es ist i te
+plant msh F0.7 coverage            words  2355 | glyphs/word  5.91 | readings/word  2.98 | pieces/word 2.86 | written at turn 0.226
+plant msh F0.0 prevword            words  2324 | glyphs/word  7.36 | readings/word  4.76 | pieces/word 2.38 | written at turn 0.927
+
+=== cover and turn_cover of the plant by foreign share F (replace, and insert F0.7)
+coverage  F=0.0 | pieces 14159 | cover 0.971 | turn_cover 0.895
+coverage  F=0.4 | pieces 18022 | cover 0.789 | turn_cover 0.393
+coverage  F=0.5 | pieces 18913 | cover 0.762 | turn_cover 0.307
+coverage  F=0.6 | pieces 19666 | cover 0.738 | turn_cover 0.244
+indicator F=0.0 | pieces 14034 | cover 0.967 | turn_cover 0.814
+indicator F=0.4 | pieces 17699 | cover 0.793 | turn_cover 0.367
+indicator F=0.5 | pieces 18446 | cover 0.761 | turn_cover 0.296
+indicator F=0.6 | pieces 19293 | cover 0.738 | turn_cover 0.238
+prevword  F=0.0 | pieces 14034 | cover 0.973 | turn_cover 0.883
+prevword  F=0.4 | pieces 17695 | cover 0.790 | turn_cover 0.385
+prevword  F=0.5 | pieces 18558 | cover 0.763 | turn_cover 0.310
+prevword  F=0.8 | pieces 20713 | cover 0.702 | turn_cover 0.131
+coverage  F=0.7 | pieces 20302 | cover 0.719 | turn_cover 0.180
+coverage  F=0.8 | pieces 20749 | cover 0.708 | turn_cover 0.153
+indicator F=0.7 | pieces 19814 | cover 0.721 | turn_cover 0.177
+indicator F=0.8 | pieces 20358 | cover 0.711 | turn_cover 0.149
+prevword  F=0.7 | pieces 19954 | cover 0.723 | turn_cover 0.186
+coverage  insert F=0.70 | pieces 66874 | cover 0.730 | turn_cover 0.185
+prevword  insert F=0.70 | pieces 65374 | cover 0.730 | turn_cover 0.191
+
+=== sparse signal: anneal of the insert F0.7 plant program vs the table-like rival, true key, 20k/200k moves, candidate nulls
+k2 opposite prev proj_above + prev prev proj_below: pieces 66874, written 12379 (0.185), written piece types 457, blind cell agrees on 0.815 of written
+   true key: 3.924 bits/piece, letters 3.942 per written piece
+   annealed 20000: 3.898 bits/piece, letters 3.803 per written piece, key letters back 10/16
+   annealed 200000: 3.898 bits/piece, letters 3.803 per written piece, key letters back 10/16
+   null turn-blind (20k): letters 3.839
+   null regroup (20k): letters 4.009
+   null shuffle positions (20k): letters 4.002
+k2 quarter proj_above: pieces 99093, written 82899 (0.837), written piece types 36, blind cell agrees on 1.000 of written
+   annealed 20000: 3.715 bits/piece, letters 3.675 per written piece
+   annealed 200000: 3.715 bits/piece, letters 3.675 per written piece
+   null turn-blind (20k): letters 3.675
+   null regroup (20k): letters 3.692
+   null shuffle positions (20k): letters 3.813
+

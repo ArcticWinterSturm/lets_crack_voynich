@@ -1,0 +1,104 @@
+s2 families on the manuscript, reading threshold vs single >= +0.40
+family                 shards unfin annealed  fixed >=thr  best vs best min
+cap1                      180     0    31176   3915     0   +0.125   +0.042
+cap1_ind_k0               180     0    31500   3897     0   +0.160   +0.085
+cap1_ind_k0_rev           180     0    31500   3897     0   +0.155   +0.155
+cap1_ind_k1               180     0    31500   3897     0   +0.138   +0.038
+cap1_ind_k1_rev           180     0    31500   3897     0   +0.143   +0.038
+cap1_ind_k2               180     0    31500   3897     0   +0.138   +0.040
+cap1_ind_k2_rev           180     0    31500   3897     0   +0.144   +0.040
+cap1_ind_k3               180     0    31500   3897     0   +0.141   +0.036
+cap1_ind_k3_rev           180     0    31500   3897     0   +0.139   +0.038
+cap1_ind_km1              180     0    31500   3897     0   +0.142   +0.039
+cap1_ind_km1_rev          180     0    31500   3897     0   +0.140   +0.035
+cap1_ind_km2              180     0    31500   3897     0   +0.138   +0.040
+cap1_ind_km2_rev          180     0    31500   3897     0   +0.148   +0.044
+cap1_prevword_k0          180     0    31500   3897     0   +0.191   +0.109
+cap1_prevword_k0_rev      180     0    31500   3897     0   +0.200   +0.111
+cap1_prevword_k1          180     0    31500   3897     0   +0.190   +0.105
+cap1_prevword_k1_rev      180     0    31500   3897     0   +0.196   +0.107
+cap1_prevword_km1         180     0    31500   3897     0   +0.186   +0.111
+cap1_prevword_km1_rev     180     0    31500   3897     0   +0.191   +0.106
+cap2                      180     0    31176   3915     0   +0.111   +0.037
+
+top 3 by vs single per family (vs single, gain, language, shard, cover, turn_cover, program)
+== cap1
+   +0.125 +0.007 mhg        s12 cover 0.61 turn_cover None | k2 quarter next proj_below + prev prev proj_above
+   +0.122 +0.008 latin      s14 cover 0.60 turn_cover None | k2 opposite opposite proj_below + next next proj_above
+   +0.122 +0.002 mhg        s12 cover 0.58 turn_cover None | k2 facing next proj_below + prev prev proj_above
+== cap1_ind_k0
+   +0.160 +0.084 frm        s16 cover 0.78 turn_cover 0.426 | k3 twin opposite proj_below
+   +0.137 +0.031 latin      s16 cover 0.59 turn_cover 0.123 | k2 next facing proj_below + prev quarter proj_above
+   +0.136 +0.020 latin      s15 cover 0.59 turn_cover 0.124 | k2 next opposite proj_below + prev quarter proj_above
+== cap1_ind_k0_rev
+   +0.155 +0.158 frm        s10 cover 0.59 turn_cover 0.181 | k2 prev whole + quarter quarter proj_below
+   +0.138 +0.030 latin      s16 cover 0.59 turn_cover 0.125 | k2 next facing proj_below + prev quarter proj_above
+   +0.135 +0.019 latin      s11 cover 0.61 turn_cover 0.118 | k2 next quarter proj_below + prev prev proj_above
+== cap1_ind_k1
+   +0.138 +0.017 latin      s15 cover 0.59 turn_cover 0.099 | k2 next opposite proj_below + prev quarter proj_above
+   +0.137 +0.011 latin      s11 cover 0.61 turn_cover 0.094 | k2 next quarter proj_below + prev prev proj_above
+   +0.135 +0.022 latin      s16 cover 0.58 turn_cover 0.084 | k2 facing proj_below + prev proj_above
+== cap1_ind_k1_rev
+   +0.143 +0.015 latin      s11 cover 0.61 turn_cover 0.098 | k2 next quarter proj_below + prev prev proj_above
+   +0.137 +0.008 latin      s14 cover 0.61 turn_cover 0.083 | k2 opposite opposite proj_below + next next proj_above
+   +0.136 +0.010 latin      s13 cover 0.62 turn_cover 0.093 | k2 facing proj_below + prev prev proj_above
+== cap1_ind_k2
+   +0.138 +0.010 latin      s15 cover 0.59 turn_cover 0.108 | k2 next opposite proj_below + prev quarter proj_above
+   +0.136 +0.019 latin      s16 cover 0.59 turn_cover 0.102 | k2 next facing proj_below + prev quarter proj_above
+   +0.136 +0.010 mhg        s11 cover 0.59 turn_cover 0.086 | k2 prev proj_below + next next proj_above
+== cap1_ind_k2_rev
+   +0.144 +0.019 latin      s15 cover 0.59 turn_cover 0.102 | k2 next opposite proj_below + prev quarter proj_above
+   +0.140 +0.020 mhg        s15 cover 0.59 turn_cover 0.102 | k2 next opposite proj_below + prev quarter proj_above
+   +0.139 +0.015 mhg        s18 cover 0.59 turn_cover 0.089 | k2 facing proj_below + prev quarter proj_above
+== cap1_ind_k3
+   +0.141 +0.008 mhg        s13 cover 0.62 turn_cover 0.093 | k2 facing proj_below + prev prev proj_above
+   +0.137 +0.008 latin      s12 cover 0.58 turn_cover 0.084 | k2 next proj_below + opposite prev proj_above
+   +0.137 +0.005 latin      s11 cover 0.61 turn_cover 0.099 | k2 next quarter proj_below + prev prev proj_above
+== cap1_ind_k3_rev
+   +0.139 +0.005 mhg        s13 cover 0.62 turn_cover 0.094 | k2 facing proj_below + prev prev proj_above
+   +0.138 +0.009 latin      s13 cover 0.62 turn_cover 0.094 | k2 facing proj_below + prev prev proj_above
+   +0.136 +0.010 latin      s14 cover 0.61 turn_cover 0.083 | k2 opposite opposite proj_below + next next proj_above
+== cap1_ind_km1
+   +0.142 +0.026 mhg        s15 cover 0.59 turn_cover 0.104 | k2 next opposite proj_below + prev quarter proj_above
+   +0.142 +0.020 latin      s15 cover 0.59 turn_cover 0.104 | k2 next opposite proj_below + prev quarter proj_above
+   +0.140 +0.019 latin      s11 cover 0.61 turn_cover 0.093 | k2 next quarter proj_below + prev prev proj_above
+== cap1_ind_km1_rev
+   +0.140 +0.020 latin      s11 cover 0.61 turn_cover 0.092 | k2 next quarter proj_below + prev prev proj_above
+   +0.138 +0.015 latin      s15 cover 0.59 turn_cover 0.108 | k2 next opposite proj_below + prev quarter proj_above
+   +0.137 +0.016 mhg        s5  cover 0.60 turn_cover 0.084 | k2 facing prev proj_below + prev quarter proj_above
+== cap1_ind_km2
+   +0.138 +0.008 latin      s13 cover 0.62 turn_cover 0.081 | k2 opposite next proj_below + opposite prev proj_above
+   +0.136 +0.013 latin      s15 cover 0.59 turn_cover 0.108 | k2 next opposite proj_below + prev quarter proj_above
+   +0.136 +0.011 mhg        s18 cover 0.59 turn_cover 0.09 | k2 facing proj_below + prev quarter proj_above
+== cap1_ind_km2_rev
+   +0.148 +0.021 mhg        s13 cover 0.62 turn_cover 0.09 | k2 facing proj_below + prev prev proj_above
+   +0.142 +0.015 latin      s11 cover 0.61 turn_cover 0.096 | k2 next quarter proj_below + prev prev proj_above
+   +0.138 +0.011 latin      s13 cover 0.62 turn_cover 0.09 | k2 facing proj_below + prev prev proj_above
+== cap1_prevword_k0
+   +0.191 +0.094 mhg        s1  cover 0.64 turn_cover 0.19 | k2 opposite prev proj_above + prev prev proj_below
+   +0.184 +0.080 mhg        s18 cover 0.62 turn_cover 0.167 | k2 · proj_above + opposite prev proj_below
+   +0.183 +0.079 mhg        s17 cover 0.61 turn_cover 0.193 | k2 opposite next proj_above + facing quarter proj_below
+== cap1_prevword_k0_rev
+   +0.200 +0.103 mhg        s1  cover 0.64 turn_cover 0.189 | k2 opposite prev proj_above + prev prev proj_below
+   +0.190 +0.085 latin      s1  cover 0.64 turn_cover 0.189 | k2 opposite prev proj_above + prev prev proj_below
+   +0.183 +0.081 mhg        s17 cover 0.61 turn_cover 0.193 | k2 opposite next proj_above + facing quarter proj_below
+== cap1_prevword_k1
+   +0.190 +0.092 mhg        s1  cover 0.64 turn_cover 0.189 | k2 opposite prev proj_above + prev prev proj_below
+   +0.185 +0.082 latin      s1  cover 0.64 turn_cover 0.189 | k2 opposite prev proj_above + prev prev proj_below
+   +0.183 +0.065 latin      s4  cover 0.69 turn_cover 0.236 | k2 quarter quarter proj_below + facing facing whole
+== cap1_prevword_k1_rev
+   +0.196 +0.096 mhg        s1  cover 0.64 turn_cover 0.182 | k2 opposite prev proj_above + prev prev proj_below
+   +0.187 +0.082 latin      s1  cover 0.64 turn_cover 0.182 | k2 opposite prev proj_above + prev prev proj_below
+   +0.183 +0.084 mhg        s17 cover 0.61 turn_cover 0.191 | k2 opposite next proj_above + facing quarter proj_below
+== cap1_prevword_km1
+   +0.186 +0.090 mhg        s1  cover 0.64 turn_cover 0.184 | k2 opposite prev proj_above + prev prev proj_below
+   +0.182 +0.079 latin      s1  cover 0.64 turn_cover 0.184 | k2 opposite prev proj_above + prev prev proj_below
+   +0.178 +0.056 latin      s4  cover 0.69 turn_cover 0.243 | k2 quarter quarter proj_below + facing facing whole
+== cap1_prevword_km1_rev
+   +0.191 +0.093 mhg        s1  cover 0.64 turn_cover 0.18 | k2 opposite prev proj_above + prev prev proj_below
+   +0.185 +0.081 latin      s1  cover 0.64 turn_cover 0.18 | k2 opposite prev proj_above + prev prev proj_below
+   +0.183 +0.066 latin      s17 cover 0.60 turn_cover 0.169 | k2 next proj_above + prev opposite proj_below
+== cap2
+   +0.111 +0.008 mhg        s1  cover 0.59 turn_cover None | k2 opposite proj_below + facing opposite proj_below
+   +0.109 +0.017 latin      s3  cover 0.51 turn_cover None | k2 quarter proj_below + opposite prev proj_above
+   +0.099 +0.016 mhg        s10 cover 0.58 turn_cover None | k2 opposite next proj_below + prev opposite proj_above

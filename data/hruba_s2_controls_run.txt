@@ -1,0 +1,945 @@
+Brute force score s2: controls with foreign pieces (plant written by the program only in part), 20 Oct 2026. Sections: tag (try id). Old plant shape: one Latin word per manuscript word, unless the tag says msh (the manuscript's shape).
+
+=== s2 replace F0.7 coverage (1cc727)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, 70% of the pieces foreign (manuscript chunks the program does not write at the turn): 248 lines on 6 pages, 2355 words, 44816 glyphs, 11.94 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn per pageline
+   k2 opposite prev proj_above + prev prev proj_below           cover 72% | single 4.015 | program 3.921 | null 3.918 | gain -0.004 | lexicon 0.04 | 3 s
+   k1 next next half1                                           cover 46% | single 3.781 | program 3.882 | null 3.883 | gain +0.001 | lexicon 0.05 | 7 s
+   k2 below opposite whole                                      cover 40% | single 3.695 | program 4.003 | null 3.984 | gain -0.019 | lexicon 0.04 | 9 s
+   k2 quarter proj_above                                        cover 84% | single 3.789 | program 3.716 | null 3.796 | gain +0.080 | lexicon 0.08 | 9 s
+   k3 above quarter proj_below                                  cover 91% | single 3.790 | program 3.993 | null 3.978 | gain -0.015 | lexicon 0.04 | 5 s
+   k3 facing twin whole                                         cover 48% | single 3.673 | program 3.732 | null 3.764 | gain +0.032 | lexicon 0.08 | 13 s
+   k3 quarter prev sign                                         cover 41% | single 3.683 | program 3.770 | null 3.730 | gain -0.040 | lexicon 0.09 | 17 s
+   k4 above proj_below                                          cover 45% | single 3.718 | program 3.878 | null 3.687 | gain -0.191 | lexicon 0.15 | 16 s
+   k1 below facing proj_below + below prev whole                cover 56% | single 3.909 | program 3.929 | null 3.925 | gain -0.004 | lexicon 0.08 | 3 s
+   k1 below next proj_below + prev prev proj_below              cover 43% | single 3.876 | program 3.921 | null 3.925 | gain +0.004 | lexicon 0.21 | 4 s
+   k1 below opposite proj_below + prev quarter proj_below       cover 51% | single 3.873 | program 3.921 | null 3.925 | gain +0.004 | lexicon 0.15 | 5 s
+   k1 below proj_below + below facing proj_above                cover 53% | single 3.937 | program 3.930 | null 3.923 | gain -0.007 | lexicon 0.10 | 2 s
+   k1 facing below proj_below + next quarter proj_below         cover 43% | single 3.874 | program 3.921 | null 3.923 | gain +0.002 | lexicon 0.14 | 4 s
+   k2 above below proj_below + next next whole                  cover 47% | single 3.920 | program 3.918 | null 3.919 | gain +0.002 | lexicon 0.10 | 4 s
+   k2 above below proj_below + quarter prev proj_below          cover 44% | single 3.902 | program 3.922 | null 3.923 | gain +0.000 | lexicon 0.06 | 3 s
+   k2 above below whole + facing next proj_below                cover 42% | single 3.864 | program 3.916 | null 3.920 | gain +0.003 | lexicon 0.11 | 4 s
+   k2 below above proj_below + next opposite proj_above         cover 40% | single 3.936 | program 3.919 | null 3.919 | gain -0.000 | lexicon 0.05 | 3 s
+   k2 below above proj_below + quarter prev whole               cover 61% | single 3.895 | program 3.923 | null 3.923 | gain -0.000 | lexicon 0.06 | 3 s
+   k2 below next proj_above + facing opposite proj_below        cover 47% | single 3.885 | program 3.923 | null 3.918 | gain -0.005 | lexicon 0.04 | 3 s
+   k2 below next proj_above + prev prev proj_below              cover 49% | single 3.895 | program 3.920 | null 3.918 | gain -0.002 | lexicon 0.12 | 3 s
+   k2 below prev proj_above + quarter opposite proj_above       cover 43% | single 3.935 | program 3.921 | null 3.919 | gain -0.002 | lexicon 0.05 | 4 s
+   k2 facing facing proj_below + twin prev sign                 cover 45% | single 3.936 | program 3.911 | null 3.914 | gain +0.003 | lexicon 0.06 | 6 s
+   k2 facing next proj_below + next quarter proj_above          cover 65% | single 3.970 | program 3.920 | null 3.916 | gain -0.004 | lexicon 0.06 | 2 s
+   k2 facing opposite proj_below + next opposite whole          cover 71% | single 3.928 | program 3.928 | null 3.930 | gain +0.001 | lexicon 0.04 | 3 s
+   k2 facing prev whole + next next proj_below                  cover 66% | single 3.961 | program 3.914 | null 3.920 | gain +0.005 | lexicon 0.06 | 3 s
+   k2 facing proj_below + below opposite proj_above             cover 43% | single 3.839 | program 3.920 | null 3.920 | gain +0.000 | lexicon 0.10 | 4 s
+   k2 facing proj_below + quarter twin whole                    cover 71% | single 3.919 | program 3.925 | null 3.925 | gain +0.000 | lexicon 0.03 | 3 s
+   k2 facing quarter proj_below + facing prev whole             cover 74% | single 3.925 | program 3.932 | null 3.923 | gain -0.010 | lexicon 0.04 | 3 s
+   k2 next opposite proj_below + next twin whole                cover 70% | single 3.944 | program 3.903 | null 3.923 | gain +0.020 | lexicon 0.07 | 3 s
+   k2 next opposite whole + next twin proj_above                cover 50% | single 3.866 | program 3.917 | null 3.922 | gain +0.004 | lexicon 0.25 | 10 s
+   k2 next proj_above + facing opposite proj_below              cover 71% | single 3.999 | program 3.923 | null 3.919 | gain -0.003 | lexicon 0.04 | 3 s
+   k2 next proj_below + facing above proj_below                 cover 53% | single 3.889 | program 3.915 | null 3.922 | gain +0.007 | lexicon 0.12 | 3 s
+   k2 opposite facing proj_below + facing opposite whole        cover 69% | single 3.893 | program 3.921 | null 3.923 | gain +0.002 | lexicon 0.07 | 3 s
+   k2 opposite next proj_below + facing next proj_above         cover 65% | single 3.978 | program 3.920 | null 3.921 | gain +0.001 | lexicon 0.05 | 3 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 71% | single 3.967 | program 3.928 | null 3.924 | gain -0.004 | lexicon 0.06 | 2 s
+   k2 opposite opposite proj_below + facing facing whole        cover 72% | single 3.925 | program 3.908 | null 3.912 | gain +0.004 | lexicon 0.04 | 4 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 72% | single 3.935 | program 3.924 | null 3.927 | gain +0.004 | lexicon 0.05 | 3 s
+   k2 opposite proj_above + facing opposite proj_below          cover 64% | single 3.984 | program 3.923 | null 3.915 | gain -0.007 | lexicon 0.03 | 2 s
+   k2 opposite proj_below + quarter whole                       cover 72% | single 3.933 | program 3.919 | null 3.924 | gain +0.005 | lexicon 0.04 | 3 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 72% | single 3.917 | program 3.921 | null 3.931 | gain +0.010 | lexicon 0.05 | 3 s
+   k2 opposite twin proj_above + facing quarter proj_above      cover 43% | single 3.874 | program 3.912 | null 3.922 | gain +0.009 | lexicon 0.05 | 7 s
+   k2 opposite twin whole + facing facing proj_below            cover 64% | single 3.931 | program 3.920 | null 3.919 | gain -0.001 | lexicon 0.09 | 3 s
+   k2 opposite twin whole + quarter next proj_below             cover 64% | single 3.942 | program 3.917 | null 3.911 | gain -0.006 | lexicon 0.05 | 3 s
+   k2 prev facing proj_below + twin twin proj_below             cover 69% | single 3.922 | program 3.928 | null 3.926 | gain -0.002 | lexicon 0.03 | 3 s
+   k2 prev proj_above + next opposite proj_below                cover 71% | single 4.007 | program 3.924 | null 3.919 | gain -0.005 | lexicon 0.06 | 3 s
+   k2 prev proj_below + above prev sign                         cover 40% | single 3.873 | program 3.922 | null 3.919 | gain -0.003 | lexicon 0.04 | 4 s
+   k2 prev proj_below + quarter facing proj_above               cover 55% | single 3.976 | program 3.926 | null 3.916 | gain -0.010 | lexicon 0.06 | 3 s
+   k2 quarter facing proj_below + prev twin whole               cover 71% | single 3.918 | program 3.897 | null 3.928 | gain +0.031 | lexicon 0.10 | 3 s
+   k2 quarter next whole + next facing proj_below               cover 63% | single 3.904 | program 3.916 | null 3.921 | gain +0.005 | lexicon 0.08 | 4 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 60% | single 3.966 | program 3.930 | null 3.919 | gain -0.011 | lexicon 0.03 | 3 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 65% | single 3.951 | program 3.932 | null 3.921 | gain -0.011 | lexicon 0.02 | 3 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 57% | single 3.936 | program 3.923 | null 3.922 | gain -0.001 | lexicon 0.04 | 3 s
+   k2 quarter prev proj_below + twin above whole                cover 40% | single 3.851 | program 3.915 | null 3.922 | gain +0.006 | lexicon 0.30 | 19 s
+   k2 quarter proj_below + next twin proj_above                 cover 41% | single 3.907 | program 3.915 | null 3.920 | gain +0.006 | lexicon 0.11 | 5 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 55% | single 3.914 | program 3.935 | null 3.923 | gain -0.012 | lexicon 0.05 | 3 s
+   k2 quarter quarter proj_below + next twin whole              cover 71% | single 3.935 | program 3.900 | null 3.923 | gain +0.023 | lexicon 0.07 | 3 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 58% | single 3.951 | program 3.925 | null 3.919 | gain -0.006 | lexicon 0.03 | 3 s
+   k2 quarter twin proj_above + facing quarter proj_above       cover 41% | single 3.760 | program 3.914 | null 3.922 | gain +0.008 | lexicon 0.12 | 25 s
+   k2 quarter whole + quarter prev proj_below                   cover 64% | single 3.946 | program 3.920 | null 3.921 | gain +0.001 | lexicon 0.05 | 3 s
+   k2 · proj_below + opposite prev proj_below                   cover 60% | single 3.895 | program 3.951 | null 3.917 | gain -0.034 | lexicon 0.02 | 3 s
+   k2 · whole + next facing proj_below                          cover 67% | single 3.925 | program 3.892 | null 3.910 | gain +0.017 | lexicon 0.12 | 4 s
+   k4 above next proj_above + prev quarter whole                cover 46% | single 3.839 | program 3.920 | null 3.920 | gain +0.000 | lexicon 0.05 | 7 s
+PLANT k2 opposite prev proj_above + prev prev proj_below: MISSED, rank 20 of 62 annealed (1492 programs); gain -0.004, vs single +0.093, key letters back 0/16
+done
+
+=== s2 replace F0.7 + errors indicator (cut by the time limit, no verdict) (35b50b)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, scribe's errors 4% of the chunks, 70% of the pieces foreign (manuscript chunks the program does not write at the turn): 248 lines on 6 pages, 2326 words, 44011 glyphs, 12.65 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn by the indicator + step 0, direction +1, indicator a glyph, 100% of the words with a turn
+   k2 opposite prev proj_above + prev prev proj_below           cover 72% | offset 8, turn cover 18% | single 4.013 | program 3.925 | null 3.917 | gain -0.008 | lexicon 0.05 | 3 s
+   k1 next next half1                                           cover 46% | offset 0, turn cover 46% | single 3.789 | program 3.874 | null 3.879 | gain +0.005 | lexicon 0.04 | 9 s
+   k2 below opposite whole                                      cover 41% | offset 4, turn cover 38% | single 3.692 | program 3.974 | null 3.949 | gain -0.024 | lexicon 0.03 | 10 s
+   k2 quarter proj_above                                        cover 84% | offset 0, turn cover 84% | single 3.815 | program 3.719 | null 3.798 | gain +0.079 | lexicon 0.08 | 9 s
+   k3 above quarter proj_below                                  cover 91% | offset 11, turn cover 36% | single 3.847 | program 3.966 | null 3.966 | gain +0.000 | lexicon 0.06 | 4 s
+   k3 facing twin whole                                         cover 48% | offset 0, turn cover 48% | single 3.734 | program 3.738 | null 3.767 | gain +0.029 | lexicon 0.09 | 13 s
+   k3 quarter prev sign                                         cover 42% | offset 0, turn cover 42% | single 3.725 | program 3.770 | null 3.735 | gain -0.035 | lexicon 0.08 | 16 s
+   k4 above proj_below                                          cover 46% | offset 0, turn cover 46% | single 3.695 | program 3.874 | null 3.690 | gain -0.184 | lexicon 0.13 | 15 s
+   k1 below facing proj_below + below prev whole                cover 56% | offset 6, turn cover 10% | single 3.931 | program 3.926 | null 3.921 | gain -0.005 | lexicon 0.13 | 2 s
+   k1 below next proj_below + prev prev proj_below              cover 42% | offset 6, turn cover 5% | single 3.875 | program 3.919 | null 3.925 | gain +0.006 | lexicon 0.10 | 4 s
+   k1 below opposite proj_below + prev quarter proj_below       cover 51% | offset 5, turn cover 7% | single 3.876 | program 3.922 | null 3.926 | gain +0.004 | lexicon 0.19 | 6 s
+   k1 below proj_below + below facing proj_above                cover 52% | offset 1, turn cover 7% | single 3.916 | program 3.926 | null 3.921 | gain -0.005 | lexicon 0.09 | 2 s
+   k1 facing below proj_below + next quarter proj_below         cover 43% | offset 1, turn cover 8% | single 3.851 | program 3.920 | null 3.925 | gain +0.005 | lexicon 0.05 | 4 s
+   k1 · whole + facing below proj_below                         cover 41% | offset 9, turn cover 4% | single 3.936 | program 3.919 | null 3.924 | gain +0.004 | lexicon 0.14 | 4 s
+   k2 above below proj_below + next next whole                  cover 47% | offset 7, turn cover 6% | single 3.915 | program 3.912 | null 3.919 | gain +0.007 | lexicon 0.13 | 4 s
+   k2 above below proj_below + quarter prev proj_below          cover 45% | offset 2, turn cover 6% | single 3.910 | program 3.917 | null 3.921 | gain +0.004 | lexicon 0.09 | 3 s
+   k2 above below whole + facing next proj_below                cover 42% | offset 12, turn cover 5% | single 3.844 | program 3.916 | null 3.920 | gain +0.004 | lexicon 0.14 | 5 s
+   k2 below above proj_below + next opposite proj_above         cover 41% | offset 7, turn cover 5% | single 3.867 | program 3.918 | null 3.919 | gain +0.001 | lexicon 0.04 | 4 s
+   k2 below above proj_below + quarter prev whole               cover 61% | offset 8, turn cover 11% | single 3.886 | program 3.915 | null 3.920 | gain +0.005 | lexicon 0.06 | 3 s
+   k2 below next proj_above + facing opposite proj_below        cover 47% | offset 9, turn cover 5% | single 3.902 | program 3.922 | null 3.920 | gain -0.002 | lexicon 0.11 | 3 s
+   k2 below next proj_above + prev prev proj_below              cover 49% | offset 8, turn cover 6% | single 3.879 | program 3.921 | null 3.919 | gain -0.002 | lexicon 0.08 | 4 s
+   k2 below prev proj_above + quarter opposite proj_above       cover 42% | offset 9, turn cover 6% | single 3.850 | program 3.918 | null 3.920 | gain +0.002 | lexicon 0.08 | 4 s
+   k2 facing facing proj_below + twin prev sign                 cover 45% | offset 5, turn cover 8% | single 3.937 | program 3.910 | null 3.917 | gain +0.006 | lexicon 0.09 | 5 s
+   k2 facing next proj_below + next quarter proj_above          cover 65% | offset 6, turn cover 9% | single 3.987 | program 3.917 | null 3.916 | gain -0.001 | lexicon 0.08 | 2 s
+   k2 facing opposite proj_below + next opposite whole          cover 71% | offset 2, turn cover 16% | single 3.960 | program 3.927 | null 3.923 | gain -0.005 | lexicon 0.05 | 3 s
+   k2 facing prev whole + next next proj_below                  cover 66% | offset 1, turn cover 13% | single 3.936 | program 3.912 | null 3.919 | gain +0.006 | lexicon 0.04 | 3 s
+   k2 facing proj_below + below opposite proj_above             cover 43% | offset 1, turn cover 4% | single 3.882 | program 3.920 | null 3.920 | gain +0.001 | lexicon 0.15 | 3 s
+   k2 facing proj_below + quarter twin whole                    cover 71% | offset 3, turn cover 14% | single 3.938 | program 3.920 | null 3.922 | gain +0.002 | lexicon 0.04 | 3 s
+   k2 facing quarter proj_below + facing prev whole             cover 73% | offset 13, turn cover 14% | single 3.938 | program 3.928 | null 3.920 | gain -0.009 | lexicon 0.04 | 3 s
+   k2 next opposite proj_below + next twin whole                cover 70% | offset 16, turn cover 14% | single 3.927 | program 3.904 | null 3.917 | gain +0.013 | lexicon 0.06 | 3 s
+   k2 next opposite whole + next twin proj_above                cover 50% | offset 14, turn cover 6% | single 3.799 | program 3.919 | null 3.921 | gain +0.002 | lexicon 0.26 | 13 s
+   k2 next proj_above + facing opposite proj_below              cover 71% | offset 8, turn cover 10% | single 3.997 | program 3.917 | null 3.920 | gain +0.003 | lexicon 0.05 | 2 s
+   k2 next proj_below + facing above proj_below                 cover 53% | offset 12, turn cover 7% | single 3.899 | program 3.913 | null 3.923 | gain +0.009 | lexicon 0.17 | 3 s
+   k2 opposite facing proj_below + facing opposite whole        cover 69% | offset 1, turn cover 13% | single 3.927 | program 3.921 | null 3.923 | gain +0.002 | lexicon 0.02 | 3 s
+   k2 opposite next proj_below + facing next proj_above         cover 65% | offset 2, turn cover 10% | single 3.978 | program 3.924 | null 3.915 | gain -0.010 | lexicon 0.05 | 2 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 71% | offset 3, turn cover 9% | single 3.971 | program 3.930 | null 3.923 | gain -0.007 | lexicon 0.04 | 2 s
+   k2 opposite opposite proj_below + facing facing whole        cover 72% | offset 15, turn cover 15% | single 3.939 | program 3.901 | null 3.904 | gain +0.003 | lexicon 0.07 | 3 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 71% | offset 3, turn cover 13% | single 3.941 | program 3.921 | null 3.924 | gain +0.003 | lexicon 0.06 | 3 s
+   k2 opposite proj_above + facing opposite proj_below          cover 64% | offset 7, turn cover 9% | single 3.965 | program 3.921 | null 3.916 | gain -0.006 | lexicon 0.08 | 2 s
+   k2 opposite proj_below + quarter whole                       cover 72% | offset 16, turn cover 14% | single 3.934 | program 3.919 | null 3.918 | gain -0.001 | lexicon 0.04 | 3 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 72% | offset 13, turn cover 15% | single 3.925 | program 3.914 | null 3.925 | gain +0.010 | lexicon 0.07 | 3 s
+   k2 opposite twin proj_above + facing quarter proj_above      cover 42% | offset 14, turn cover 7% | single 3.873 | program 3.912 | null 3.922 | gain +0.010 | lexicon 0.09 | 7 s
+   k2 opposite twin whole + facing facing proj_below            cover 64% | offset 14, turn cover 10% | single 3.924 | program 3.918 | null 3.918 | gain +0.000 | lexicon 0.08 | 3 s
+   k2 opposite twin whole + quarter next proj_below             cover 64% | offset 2, turn cover 11% | single 3.932 | program 3.911 | null 3.915 | gain +0.004 | lexicon 0.07 | 3 s
+   k2 prev facing proj_below + twin twin proj_below             cover 68% | offset 3, turn cover 10% | single 3.945 | program 3.926 | null 3.926 | gain +0.000 | lexicon 0.02 | 3 s
+   k2 prev proj_above + next opposite proj_below                cover 70% | offset 11, turn cover 10% | single 3.986 | program 3.926 | null 3.917 | gain -0.009 | lexicon 0.07 | 3 s
+   k2 prev proj_below + above prev sign                         cover 40% | offset 2, turn cover 6% | single 3.901 | program 3.919 | null 3.918 | gain -0.001 | lexicon 0.04 | 5 s
+   k2 prev proj_below + quarter facing proj_above               cover 55% | offset 2, turn cover 8% | single 3.989 | program 3.920 | null 3.916 | gain -0.004 | lexicon 0.02 | 3 s
+   k2 quarter facing proj_below + prev twin whole               cover 71% | offset 3, turn cover 14% | single 3.937 | program 3.900 | null 3.928 | gain +0.029 | lexicon 0.05 | 4 s
+   k2 quarter next whole + next facing proj_below               cover 63% | offset 5, turn cover 12% | single 3.920 | program 3.913 | null 3.915 | gain +0.002 | lexicon 0.07 | 3 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 59% | offset 1, turn cover 9% | single 3.957 | program 3.927 | null 3.919 | gain -0.008 | lexicon 0.05 | 3 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 64% | offset 5, turn cover 11% | single 3.947 | program 3.933 | null 3.920 | gain -0.013 | lexicon 0.07 | 3 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 57% | offset 5, turn cover 11% | single 3.940 | program 3.921 | null 3.921 | gain -0.001 | lexicon 0.05 | 3 s
+   k2 quarter prev proj_below + twin above whole                cover 40% | offset 14, turn cover 5% | single 3.839 | program 3.913 | null 3.922 | gain +0.009 | lexicon 0.39 | 30 s
+   k2 quarter proj_below + next twin proj_above                 cover 41% | offset 14, turn cover 6% | single 3.867 | program 3.910 | null 3.920 | gain +0.010 | lexicon 0.24 | 5 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 55% | offset 9, turn cover 10% | single 3.915 | program 3.933 | null 3.920 | gain -0.013 | lexicon 0.05 | 3 s
+   k2 quarter quarter proj_below + next twin whole              cover 71% | offset 13, turn cover 15% | single 3.929 | program 3.898 | null 3.916 | gain +0.017 | lexicon 0.07 | 3 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 58% | offset 5, turn cover 8% | single 3.934 | program 3.917 | null 3.918 | gain +0.001 | lexicon 0.06 | 3 s
+   k2 quarter twin proj_above + facing quarter proj_above       cover 41% | offset 14, turn cover 5% | single 3.861 | program 3.915 | null 3.922 | gain +0.007 | lexicon 0.08 | 35 s
+   k2 quarter whole + quarter prev proj_below                   cover 63% | offset 12, turn cover 9% | single 3.936 | program 3.919 | null 3.918 | gain -0.001 | lexicon 0.08 | 2 s
+   k2 · proj_below + opposite prev proj_below                   cover 60% | offset 1, turn cover 12% | single 3.924 | program 3.933 | null 3.919 | gain -0.014 | lexicon 0.04 | 2 s
+   k2 · whole + next facing proj_below                          cover 67% | offset 3, turn cover 12% | single 3.942 | program 3.893 | null 3.903 | gain +0.010 | lexicon 0.11 | 3 s
+   k4 above next proj_above + prev quarter whole                cover 45% | offset 3, turn cover 4% | single 3.887 | program 3.919 | null 3.919 | gain -0.001 | lexicon 0.13 | 5 s
+   stopped on request between programs, checkpoint saved
+
+=== s2 replace F0.7 + errors prevword (38d7d1)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, scribe's errors 4% of the chunks, 70% of the pieces foreign (manuscript chunks the program does not write at the turn): 248 lines on 6 pages, 2331 words, 43999 glyphs, 11.99 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph, 100% of the words with a turn
+   k2 opposite prev proj_above + prev prev proj_below           cover 72% | offset 8, turn cover 19% | single 3.999 | program 3.926 | null 3.914 | gain -0.011 | lexicon 0.03 | 2 s
+   k1 next next half1                                           cover 45% | offset 0, turn cover 45% | single 3.835 | program 3.876 | null 3.887 | gain +0.011 | lexicon 0.08 | 7 s
+   k2 below opposite whole                                      cover 40% | offset 8, turn cover 38% | single 3.731 | program 3.931 | null 3.910 | gain -0.021 | lexicon 0.03 | 9 s
+   k2 quarter proj_above                                        cover 84% | offset 0, turn cover 84% | single 3.803 | program 3.704 | null 3.792 | gain +0.089 | lexicon 0.08 | 8 s
+   k3 above quarter proj_below                                  cover 91% | offset 1, turn cover 37% | single 3.815 | program 3.955 | null 3.938 | gain -0.017 | lexicon 0.03 | 5 s
+   k3 facing twin whole                                         cover 48% | offset 0, turn cover 48% | single 3.721 | program 3.747 | null 3.770 | gain +0.023 | lexicon 0.08 | 13 s
+   k3 quarter prev sign                                         cover 41% | offset 0, turn cover 41% | single 3.737 | program 3.771 | null 3.745 | gain -0.026 | lexicon 0.08 | 15 s
+   k4 above proj_below                                          cover 46% | offset 0, turn cover 46% | single 3.712 | program 3.874 | null 3.700 | gain -0.174 | lexicon 0.15 | 15 s
+   k1 below facing proj_below + below prev whole                cover 56% | offset 16, turn cover 11% | single 3.877 | program 3.925 | null 3.911 | gain -0.014 | lexicon 0.04 | 3 s
+   k1 below next proj_below + prev prev proj_below              cover 43% | offset 7, turn cover 5% | single 3.898 | program 3.913 | null 3.926 | gain +0.012 | lexicon 0.09 | 6 s
+   k1 below opposite proj_below + prev quarter proj_below       cover 51% | offset 14, turn cover 7% | single 3.887 | program 3.915 | null 3.921 | gain +0.006 | lexicon 0.16 | 5 s
+   k1 below proj_below + below facing proj_above                cover 53% | offset 1, turn cover 8% | single 3.955 | program 3.915 | null 3.918 | gain +0.002 | lexicon 0.11 | 2 s
+   k1 facing below proj_below + next quarter proj_below         cover 43% | offset 5, turn cover 8% | single 3.834 | program 3.913 | null 3.923 | gain +0.011 | lexicon 0.24 | 4 s
+   k2 above below proj_below + next next whole                  cover 47% | offset 3, turn cover 6% | single 3.904 | program 3.908 | null 3.914 | gain +0.006 | lexicon 0.07 | 3 s
+   k2 above below proj_below + quarter prev proj_below          cover 45% | offset 2, turn cover 7% | single 3.914 | program 3.907 | null 3.918 | gain +0.011 | lexicon 0.10 | 3 s
+   k2 above below whole + facing next proj_below                cover 43% | offset 12, turn cover 6% | single 3.859 | program 3.909 | null 3.912 | gain +0.003 | lexicon 0.08 | 4 s
+   k2 below above proj_below + next opposite proj_above         cover 40% | offset 7, turn cover 6% | single 3.941 | program 3.914 | null 3.917 | gain +0.002 | lexicon 0.06 | 2 s
+   k2 below above proj_below + quarter prev whole               cover 62% | offset 12, turn cover 12% | single 3.925 | program 3.912 | null 3.919 | gain +0.008 | lexicon 0.08 | 3 s
+   k2 below next proj_above + facing opposite proj_below        cover 47% | offset 13, turn cover 5% | single 3.882 | program 3.915 | null 3.917 | gain +0.002 | lexicon 0.12 | 3 s
+   k2 below next proj_above + prev prev proj_below              cover 50% | offset 11, turn cover 7% | single 3.864 | program 3.906 | null 3.917 | gain +0.011 | lexicon 0.14 | 3 s
+   k2 below prev proj_above + quarter opposite proj_above       cover 42% | offset 0, turn cover 6% | single 3.890 | program 3.911 | null 3.918 | gain +0.007 | lexicon 0.07 | 4 s
+   k2 facing facing proj_below + twin prev sign                 cover 45% | offset 9, turn cover 8% | single 3.877 | program 3.906 | null 3.911 | gain +0.005 | lexicon 0.05 | 5 s
+   k2 facing next proj_below + next quarter proj_above          cover 65% | offset 8, turn cover 10% | single 3.970 | program 3.911 | null 3.912 | gain +0.000 | lexicon 0.06 | 2 s
+   k2 facing opposite proj_below + next opposite whole          cover 72% | offset 2, turn cover 16% | single 3.932 | program 3.924 | null 3.910 | gain -0.014 | lexicon 0.04 | 3 s
+   k2 facing prev whole + next next proj_below                  cover 66% | offset 3, turn cover 14% | single 3.936 | program 3.905 | null 3.914 | gain +0.009 | lexicon 0.08 | 3 s
+   k2 facing proj_below + below opposite proj_above             cover 42% | offset 3, turn cover 4% | single 3.875 | program 3.913 | null 3.917 | gain +0.004 | lexicon 0.09 | 3 s
+   k2 facing proj_below + quarter twin whole                    cover 71% | offset 2, turn cover 15% | single 3.919 | program 3.918 | null 3.911 | gain -0.007 | lexicon 0.03 | 3 s
+   k2 facing quarter proj_below + facing prev whole             cover 74% | offset 13, turn cover 15% | single 3.923 | program 3.918 | null 3.910 | gain -0.008 | lexicon 0.04 | 3 s
+   k2 next opposite proj_below + next twin whole                cover 70% | offset 3, turn cover 15% | single 3.925 | program 3.894 | null 3.920 | gain +0.025 | lexicon 0.08 | 3 s
+   k2 next opposite whole + next twin proj_above                cover 51% | offset 14, turn cover 8% | single 3.800 | program 3.915 | null 3.921 | gain +0.006 | lexicon 0.31 | 17 s
+   k2 next proj_above + facing opposite proj_below              cover 72% | offset 6, turn cover 11% | single 3.984 | program 3.917 | null 3.916 | gain -0.001 | lexicon 0.07 | 2 s
+   k2 next proj_below + facing above proj_below                 cover 53% | offset 12, turn cover 7% | single 3.904 | program 3.902 | null 3.912 | gain +0.010 | lexicon 0.10 | 3 s
+   k2 opposite facing proj_below + facing opposite whole        cover 70% | offset 7, turn cover 13% | single 3.926 | program 3.917 | null 3.915 | gain -0.002 | lexicon 0.04 | 3 s
+   k2 opposite next proj_below + facing next proj_above         cover 66% | offset 9, turn cover 10% | single 3.974 | program 3.911 | null 3.914 | gain +0.003 | lexicon 0.03 | 3 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 71% | offset 6, turn cover 10% | single 3.974 | program 3.920 | null 3.918 | gain -0.002 | lexicon 0.07 | 3 s
+   k2 opposite opposite proj_below + facing facing whole        cover 72% | offset 3, turn cover 16% | single 3.903 | program 3.889 | null 3.896 | gain +0.007 | lexicon 0.09 | 3 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 71% | offset 0, turn cover 14% | single 3.919 | program 3.920 | null 3.914 | gain -0.005 | lexicon 0.05 | 3 s
+   k2 opposite proj_above + facing opposite proj_below          cover 64% | offset 7, turn cover 9% | single 3.987 | program 3.917 | null 3.913 | gain -0.004 | lexicon 0.09 | 3 s
+   k2 opposite proj_below + quarter whole                       cover 72% | offset 1, turn cover 15% | single 3.943 | program 3.914 | null 3.911 | gain -0.002 | lexicon 0.05 | 3 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 72% | offset 13, turn cover 17% | single 3.937 | program 3.906 | null 3.916 | gain +0.010 | lexicon 0.06 | 3 s
+   k2 opposite twin proj_above + facing quarter proj_above      cover 43% | offset 14, turn cover 9% | single 3.859 | program 3.904 | null 3.922 | gain +0.018 | lexicon 0.10 | 12 s
+   k2 opposite twin whole + facing facing proj_below            cover 64% | offset 3, turn cover 11% | single 3.935 | program 3.915 | null 3.907 | gain -0.009 | lexicon 0.07 | 3 s
+   k2 opposite twin whole + quarter next proj_below             cover 64% | offset 12, turn cover 10% | single 3.923 | program 3.903 | null 3.901 | gain -0.002 | lexicon 0.05 | 3 s
+   k2 prev facing proj_below + twin twin proj_below             cover 68% | offset 3, turn cover 12% | single 3.970 | program 3.918 | null 3.920 | gain +0.001 | lexicon 0.02 | 3 s
+   k2 prev proj_above + next opposite proj_below                cover 71% | offset 5, turn cover 11% | single 3.999 | program 3.912 | null 3.916 | gain +0.004 | lexicon 0.05 | 2 s
+   k2 prev proj_below + quarter facing proj_above               cover 55% | offset 9, turn cover 9% | single 3.983 | program 3.921 | null 3.912 | gain -0.009 | lexicon 0.06 | 3 s
+   k2 quarter facing proj_below + prev twin whole               cover 71% | offset 7, turn cover 15% | single 3.922 | program 3.888 | null 3.910 | gain +0.022 | lexicon 0.08 | 3 s
+   k2 quarter next whole + next facing proj_below               cover 63% | offset 1, turn cover 12% | single 3.946 | program 3.911 | null 3.914 | gain +0.003 | lexicon 0.07 | 3 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 59% | offset 7, turn cover 9% | single 3.962 | program 3.923 | null 3.915 | gain -0.008 | lexicon 0.05 | 2 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 65% | offset 6, turn cover 12% | single 3.930 | program 3.920 | null 3.916 | gain -0.005 | lexicon 0.05 | 3 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 58% | offset 4, turn cover 11% | single 3.935 | program 3.909 | null 3.913 | gain +0.004 | lexicon 0.06 | 3 s
+   k2 quarter proj_below + next twin proj_above                 cover 41% | offset 14, turn cover 6% | single 3.909 | program 3.905 | null 3.918 | gain +0.013 | lexicon 0.25 | 5 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 55% | offset 9, turn cover 11% | single 3.929 | program 3.926 | null 3.918 | gain -0.008 | lexicon 0.03 | 2 s
+   k2 quarter quarter proj_below + next twin whole              cover 71% | offset 12, turn cover 16% | single 3.930 | program 3.897 | null 3.909 | gain +0.012 | lexicon 0.04 | 3 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 58% | offset 12, turn cover 9% | single 3.931 | program 3.914 | null 3.912 | gain -0.002 | lexicon 0.07 | 2 s
+   k2 quarter twin proj_above + facing quarter proj_above       cover 41% | offset 13, turn cover 7% | single 3.838 | program 3.907 | null 3.922 | gain +0.014 | lexicon 0.10 | 42 s
+   k2 quarter whole + quarter prev proj_below                   cover 63% | offset 12, turn cover 9% | single 3.956 | program 3.912 | null 3.914 | gain +0.002 | lexicon 0.04 | 3 s
+   k2 · proj_below + opposite prev proj_below                   cover 61% | offset 6, turn cover 13% | single 3.945 | program 3.930 | null 3.916 | gain -0.014 | lexicon 0.03 | 3 s
+   k2 · whole + next facing proj_below                          cover 67% | offset 3, turn cover 13% | single 3.944 | program 3.880 | null 3.894 | gain +0.014 | lexicon 0.11 | 3 s
+   k4 above next proj_above + prev quarter whole                cover 46% | offset 3, turn cover 4% | single 3.829 | program 3.918 | null 3.915 | gain -0.002 | lexicon 0.16 | 4 s
+PLANT k2 opposite prev proj_above + prev prev proj_below: MISSED, rank 38 of 60 annealed (1492 programs); gain -0.011, vs single +0.073, key letters back 3/16
+done
+
+=== s2 replace F0.7 second stage read (1e6 moves) (e81421)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below: 248 lines on 6 pages, 2355 words, 20302 pieces, 72% of them pieces of the program
+run shbench_open_s2_cap1_for70; turns per page by coverage; 70% of the plant's pieces foreign; program k2 opposite prev proj_above + prev prev proj_below: 457 pieces, turn matters; reading sh bench, bench order open, p and f apart, foreign pieces drop, key cells per sign; language latin; 1000000 moves x 2 chains
+
+single 3.952 | program 3.921 (chains 3.921 3.921) | null 3.918 | gain over the shuffled wheel -0.003 | vs single +0.031 | lexicon 0.05
+PLANT k2 opposite prev proj_above + prev prev proj_below: key letters back 6/16
+key (16 of 16 cells of ring 2 write a piece of the text; cell -> letter): @170;->_  @171;->_  e->_  l->_  y->a  v->c  d->d  t->e  r->i  @169;v->m  x->n  @172;->o  k->r  f->s  m->t  o->u
+
+== page f108v, turn of its first word 8
+   lst.okeydeeo t.eeo.ke.do.ol.ke.eeo.dy.qo.k t.ee.ke.seer.ry.t.seer.seey.od.y.sasee ke.ey.e.dyo.t.seekl.t.oee.et.esee.aly qo.ke.esee.ok.ar o.p.eey.ok seeda.ke.eeo.ke e.do.v okeeo.leee.rr.qo.p.ee.eo.dy ol.t.eey.kad.okes.esee.al qo.k.aiin.seeda.olo.qo.k.ar ke.eey.ee.ey.aly.lst.sasee
+   -> i u s s _ _ _ _ a un t is
+   =  in signo leonis esistit etc et cum oc non uerit acta modis
+   ote.dy.ke.ey.al.am.esee.seedn.p.ee.eo.l.lso.sk.al.ee alo.dyte.ke.seey.t.ain.ev.qeee.e.dy eey.qo.ke.son.dy.t.aiin.t.eo.ve.t.alsee.seee.dar.x.y ke.ek.yee.eo.ke.dsk.seee.ee.ey.ok.okea ee.eo.ee.d.p.al.ee.eel.dy.ke.et.e.d eey.dy.kok.seeo.n.ok.ain.ey.alke qo.ke.dyo.t.do.i.eo.eey.ee.ey.oto qo.ke.ee.kal.ke.all yted.all.ke.ee.feeeeee.f.aiir.alke.l.p dar.oto.esee.ee qo.ke.ee.ar.aiin
+   -> _ i _ et n e r m imie _ _
+   =  illicitis superius descriptis crederent alertus eiusque sequaces talem imaginem aere uim
+   otd.y.e.dy.ke dyd.dseeo.t.dye.ol seee.vf.ee.ee.seey.olod.t.seee.or.leee.ot.aiin oe.qo.lo.ss esee.eo.dyai.kal.seee.od.dseee.se.yo.ee.dar.seey.t.ee.ek.ain.e.dy.alar yd p.ee.qo.ddsee.oss.ee.alk.ot.y.vf.pav esee.seee.do.ke.y.x.p.ee.alok.ar.ddsee.oss.ee.ar.t.ai.ke.d.qo.t.ok.yee.ek.al lee.sos.dy.kal.dye.eo e.f.aiin.ada
+   -> _ d ut u d _ ecum ec i t
+   =  mori renum curatiuam uel praeseruatiuam a caelorum constellatione dicta et
+   okeyy.qo.p.ee.k.aiin.vy.ok.ar.ok.ok.eo.t.ek.ee e.dy ke.old.yted.ot.ain.qo.ko.leo.k.ar seey.dyd.ke.yl.osee.esee.y qo.ke.dal.o.qo.k.qo.kd.y t.seey.ok.aiin.ke.eey ee.esee.osee.ytsee sy.d.vy.vi.t.aiin.kad.ee.seedo.t.am.aly.t.seeo.lee.old.yd.sd.a
+   -> ua _ _ i _ _ i un
+   =  nequaquam a spiritu maligno neque eam esse superstitiosam
+   dyo.x.seee.dy arov.p.olsee.e.daiin alro.ot.aiin.seedl.t.e.d eo.seel.dye.dys.esee.esee.seeda.dao.kok.al olsee.d.p.o.aly.ole.seey vd.leee.dye.e.dy.qo.kok.aiin leee.yo.x.seedr.sk.al.qo.okee.eo.r ok.aly.t.esee.ke.e.aiin ey.alro.qo.kt.seey.okeyety.ek.y t.oy.k.arov.ok.lk.ey.t.esee.aiin.seee.d seee.dy.qo.k.qo.ke.seey
+   -> _ i eu n _ _ i _ e i _
+   =  aut in eius aricatione esse pactum suauditum cum demone tutumque esse
+   olo.k.aiin.okee.kal.paal.ok.aiin.yi.aroro t.esee.eo.ote.ytar.or.oo.k.aiin.ok.oo.lo ee.esee.seey.t.ain.ee.ke.e ke.eo.daiin.ee.d.vd.ok qo.ok.ar.eey.esee.se yi.k.y ke.ee.d.ain.yto.e.dyo.ke.ey.p.seel.i.n.sol.okeyk me.rke.qo.kv.dd.a.ke.seeo ddtee.sol.dy yi.eeo.k
+   -> mri _ _ u _ r ia can e r
+   =  uiusmodi imaginem acere atque aerre de cristiano loquor ene de
+   ee.daiin.seey.k@172;.seey seeo.t.ee.seea.i.esee.dyo al.aiin.o.mo.ke.e.qo.k.air.yk.ar.aroda.aloke.dake.ote.alal ok.aiin.ok.ain.qo.ds eeo.yk.al t.ee.e.la.osf.qo.ke.ee.k ke.dsy.e.do.lo.r ok.ain.e.dye.dy.t.t.al seedr.k.ain.t.air.lk.oda yk.aiin.aloke.okee.yr.lee.re.ok ol.qo.oy.dyd.yo.a.k.ain.rl
+   -> d _ iiee r _ ci im _ ut ed a
+   =  lege nostra sentiente quod si talis imago acta uerit tempore preato
+   ee.seey.dss seee.dss.arol.seee.yt.ya.a.qo.lo.ke.dyo.ke.dye.dys.seeda.e.f.aiin qo.kaa.ot esee.yee.e.dar e.d ee.kay.yok.oi.oe.soa.ee.d.qo.t.aiin.ee.eo.dy qo.ok.eo.dl.k sada.ot.kf.seee.oo.ke.esee.ddal.ke.se qo.k.p.ee.dal.okee.yd.see ls@172;.oi.ols.okeyi
+   -> m mi _ _ _ nisti _ si d ista
+   =  cum umigationius etc et a cristiano ono sciatur quod isto
+   okee.ytsee.yd.yee.ey qo.k.ar.arota.p.ee.e p.ee.ek.oo.seeo.l o.paiin.saed seedke.k.am.esee.od.ss.aly.st.ain.ok.pai yt ol.yt qo.kad.y.sok.pai e.d.ain.qo.ko.paiin seedd.qo.ke.eeo.dy.ke.e.dasee.ee.et.ee.eo.lk ee.eo.t.am.eo.dy ol.kt.e.daiin.olsee
+   -> _ i _ _ utum _ _ m _ ri r t
+   =  modo sit acta est ugiendum a ea nam est credendum quod sit
+   r.mo.ke.qo.ke.e.alke.e.dyte.d qo.p.eet.e.dyo.kd.ee.eeo.ok.am.eo.t.eo.kal.ko.o.f od.yok.eeo dar.ee.eey.okeeo.seeo.k qo.t.ee.et.or.t.alr.aiin.okeyr.pasee.ee.eo.ke.ysee.ke.aroot.aiin.yk e.aiin.p.esee.aiin.rd oto.t.o ee.d.am.leee.d oa.ok.yy.do.ao.e.dal.yok.ee.ey.vk o.p.seey.lo.d.ain.e.dy ee.ey.dal.ke.ek.aee.sok.ee.eeo.ot.aiin.e.dy
+   -> _ aa _ nt ama r _ _ u _ t
+   =  partim astrologica et partim nicromantica quod si in circuitu tali imaginis
+
+== page f106r, turn of its first word 14
+   ds.ok.reee.daiin.seee.e.dal.y t.ee qe.k.ar t.ee.eo.kal.d.am.kal.eey.ok.okeeee si.ee.alal.esos.ee.ek.eey.ok.qte.od.air.okes.e.dy.rl.dake.seey eo.lo.s.aiin.olo.ee.d.am.dyte.e.de.sos leee.e.do.lo.t.seeo.k.aiin.l.yf.ee.eey.ee qo.ke.sos.esee.p.esee.sy.eo.rl.seeo t.seeo.t.seey.okeyk.al.ex.qo.k.ain.ol.k.ain.leee.seey.okeeo.lee.rl.eeo eo.ral.okeeee.ote.eo.ke.yk.ole.oo.k.air t.arol.dal.okee.l.al.qo.t.esee.ee.dal.okee.kal
+   -> rn _ _ _ esuta t _ ia ia i _
+   =  dolore a eo causato preseruatione acturas nunquid astadion esperimentator secundum agregatorem
+   ee.ee.p.ee.dsy.e.ddd.vo.ey.ls@172;.ee.e dss.seee.dar.ain.esee.seee.dyeee.dyd.air.yee.e.d seee.e.dsee.ko ote.e.dal.okeyn.qo.l.t.kay.o.f.a ot.ko.slke.seee.dal.ke.e.d.kay.okeyd.ss eo.ddvo.qo.kal.eet.ar.o.p.esee.oo.rf.ole lee.ar.oker oker.k.aiin.yk.aiin.ytee.o esee.olo.t.dasee.sk.oo.ke.aiin.e.dy.qo.t.ain.f.air seey.t.aiin.k.aiin.eeo.d le.ytsee.oee.eey.ol.kd.ss s.alfee.eey.esos.esos.oo.le.y.alot.qo.t.ee.d.air.e.dy
+   -> ei m r on n e t t _ _ cu ssce
+   =  precepit medicinam es cinere cancrorum gentiana et ture construi sole leonem possidente
+   p.oo.ke.e.dy k.ain.eo.r.k.air.qo.ole.e eo.lo.seed.yr.dl ot.aiin.p.esee.ar.yt d.air.o.p.ee.eo.qo.t.olsee eo.leee.alsee.od.qo.ke.ey.k.so.alar.an.ee.esee.ar.dasee.or.eo.l
+   -> r _ _ _ t tt
+   =  dum decem octo luna post coniunctionem
+   esee.p.seeo.l.alk.aa.e.dal.ar vok.dsv.e.da.ee.kaa.yol.ke.e.d.qo.ke.esee.yo.e.a.k.air.p.o.alo.ytee.ar.aiin okeysee.okeyr.lk.okeeo.yke.sad ok.ain.or seeo.e.dyo.t.e.dy e.aloke.yr.dadar.ee.e.ar.soy.see.alsee.olo.t.e.dsee.ek.al ote.ok.alk.aee.se.yee.okee t.seeo.ytee.ee.alos.ee.seey.yti.eeo ko.qof.esoa.ok.ar.eeo.yt.aiin.p.seee.yti.aroo oee.eeo.t.air
+   -> _ enr ats _ _ i t ei sii _
+   =  eorum pertransiuisset noctes ut ait consiliator magnus dierentia clssuiiii si
+   qo.l.aiin.qo.t.e.lsa.ee.ee.paey ee.e.aiin.ot.alsee.do.dsl.dald.soe.l.t.alsee.oked.seedo.od.y lsa.paey.qo.k.ro.ey l.lee.ke.ey.ee.ee.seel.sa.p.seee.dy t.seey.oa.ote.seey.ot.aiin.osy.ok.aiin.oked.t.seee.yee.t yf.air.okeyr eey.eo.le.seed.qo.p.seedo.ote.dy al.ee.ee.ee.d.p.ee.aros.dad.y esee.eea.et.oe.yta.ek.od.ek qo.ke.eo.seer.seey ddin.ke
+   -> im eeietu imd _ ct _ u i iaa _ e
+   =  etiam inueniretur imago leonis naturaliter in aliquo lapide precioso acta et
+   eeo.dyeee.t.al ol.qo.t.ok.yar qo.t.qo.p.seeo.t.esee.yee.ola.esee.aiin.osee.o.aiin.ee.eo.ke.x.ke.okeyt.datal.ro e.d.ain.lv.qo.lee.me.eey.e.ddar ee.seey.qo.k.qo.qo.kad.dsda.dar dys.qo.eo.dyo.t.t.ok.ain.dar sd.vi.okeyt.de osee.oo.t.dsee.seey.qo.ko ddda.e.d.qo.k.ar okeeo.ee.ey.sy.ee.e.alo.ee okee.yke
+   -> _ ti tuiia _ ne _ ouar usm e n _
+   =  in tali constellatione causata crederet alertus quod siquis eam deeret et
+   de.e sv.dye.saal.lee.ml.ee.e.ald.an.ey.qo.ko.r.t.ee d.ain.eo.daot.eeo.k.ar ek.o.p.okee.d.p.ee.dal.f.eeo.sok.ke.ain.o.p.dseeo.ok.e.qo.ok seee.ai.ok.alfee.pao esee.e.dd.am.ey.qd.dsd qo.ok.dy.k.ar.ke.ee.d.qo.t.esee.eo.qo.e.dy
+   -> _ s _ e em rum _
+   =  a passionius renum preseruaretur talem eectum reducendum
+   eey.ok.al.e.dy.alr alsee.ee.dar ee.ee.ee.ey.eel.all.d.feeeeeo.ok.alo.eeo.l.t.ee.dsd.dsee.ey ol.y kd.ok.eo.l.aiiin.alr.ke.ol.ka.i.eeo.eeo.aiin.ote seedl.seed.y.ey.yn.ro.mo.leee.ole.eey ok.ole.ee.d kal.yy.oi.n.seeo.e.f.yo.t.eeo eey.oi.n.ok.arofeee.k.ain.ar.o ke.ey.y.e.dy t.ee.ee.al.qeee.seee.do.t.esee.yda.a
+   -> e _ iee _ e _ _ i i _ ni
+   =  esse in qualitatem a caelestius corporius in dicto lapide sic igurato
+   sar.dyeee.k.aiin.t.esee.sed.aloke.ee.et.ee.e.paot aly.ee.ee.s.paot eo.dy.t.@172;.seedt.ee.ey.e.d olo.ry.ke.ey ol.yar.ok.eo.kok.ar.ss.ee.eo.k ok.ain.dal.ee.eo.t.aiin okee.e.alk.seey.ols.eo.seey.ka.i.leo
+   -> m m _ _ _ _ md
+   =  causatam nam sicut in iaccinto est impressa
+   dyof ol.ke.dy.qo.kk.esee.esee.ain i.n.od.osee.e dy.ke.ek.eo.ld.ysee.ol.ke oto.t.eey.okeyl.o.p.ee.alke.esee.sd.n.eeo.t.yke.et.esee.e.dy.rao.qd.alot lk.olsee.e.dye.oee.ald.aiin.qo.kal.ot.t.ey alot.ok ote.e.air.od.yk.yy.t.et.yo.mr.ek.yok.eeo.s.alo.f.ee seee.o.qo.ee.qo.ko.do.oo.lk.ain.od.oto.paiin
+   -> _ aa _ i eaaoue _ et c um
+   =  a caelo uis sanandi conseruandique sanitatem et espellendi egritudinem
+
+== page f79v, turn of its first word 15
+   alot.sad.al.p.ee.ee.ee.d ok.et.o lee.t.eo.seeo.seee.dye.eo.lk.aly.e.d.t.ar.t.eey.ok.aiin.dss.qo.e.dy dye.dyd.dsee.eo.alot.l.t.re.seet.air.soa.dyd.ss seee.od.dyar.eeo.oee.lk.yd.sy dss.ok.air.yi.ok.rl.dyar.qo.ai.mo.l.t.seee.od.arol.ok.ld.y ote.t.y.qo.kay.osee.eeo.l.t.ee.e
+   -> e _ m rei ud mri on
+   =  esse et signiicauimus oedientiam nature meditationius quartum
+   sae.o.p.eeo.lk.ey.e.d.ain.ld.yr esee.ee.eo.ke.ar eo.vo.eet.ee.ey.sok ee.qo.ke.ote.ek.aee yk.qo.k.qo.ke.e.d.feeey.eey.ke.eey.ot.am le.seee.esee.ee.qo.daiin.ddl.ey.al.qo.t.eo.k ee.ke.or.ot.yke.eeo.d.t.ar.ao.l.aiin.vo.ot.y
+   -> s _ u _ i e u
+   =  signum est quia puer genitus requenter similatur
+   dsv.qo.k qk.p.ee.ey.ee osee.ke.seee.seeka.a.qk.ok.eo.l.t.dsee ok.eo.ko.d yti.alar.ok.ain.oto.t.yy.eeo.le.yee.e.dyeee.t.ee ke.lo.kal.ote.eo.ml.sn.olo.k.ain.ot dar.alsee.do.t.ek.seeke
+   -> e u ua a im a _
+   =  ei quem uiderunt aut imaginati eicaciter uerunt
+   kk.ok.aiin.dal.seedo.lk.ain.ee.eo.lk.ee.e qo.kal.ysee.y.qo.ol.k.am.ee.e ke.ote.eeo.ke.yo kk.oto.ot.ke.e.ddal.t.al.qo.k.aiin seee.oe.yd.d.i.n.ke.e.dl.oy.t.ee.eo.t.od.y esee.y.paey.eeo.sro.ok.ain.leee.dyy.i.n.o@172;.ole.ee.k dsda.t.ee.ek.ey.ee.eo.alar.seer.eey.ytee.ol oked.alsee.ld.esee.eo.dyd.ain.alar
+   -> u _ _ _ _ mt mae tee
+   =  coeuntes super quo cecidit ueemens imaginatio mulieris tempore
+   seedo.seeo.kok.ey.eeo.oi.n.aley.od.t.esee.e.dyo.t.qo.k.qo.k.ar.eet.ee ey.okex eeo.vi.yo.eeo.seey.dar.aloke.yee.oo.t.aiin.ya p.ee.ey.p.or.alsee.do.osee.datal.ee.eeo yn.dal.od.ysee.yy.ar ok.ar.dys.ot.aroot.esee.ey.ot dye.e.alk.ar od.esod
+   -> e t us u _ _ _ s
+   =  conceptionis ut auicenna secunda primi capitulo de is
+   ee.eeo.seey.dseeo o.p.se.lee.f.eey.qo.qo.seey.seee.dy.qo.sy.esee olo.t.ee ok.alo.lo.t.s.aiin sak.ain.ytda.ok.aly.i.n.ot.k.aiin ot.aiin.qd.ey.ee.e qo.ke.dyd.an.t.eey dseeo.esox.seeo.at esox.t.ain seeo.ke.ke.eeo.lk.kd.y.e
+   -> e n _ _ ie u _ est s _
+   =  quae proueniunt es motu animali quod non esset si materia
+   seed.ss.osee.al.sf.eeo.sf.ee.ee.eo.daa.ke.yy.ke.ee ke.eo.dseee.ok.daa.t.seey.t.ee.eo.seed okeyo.ee.seey.okee.d e.dy.lo.eo.i.dd@172;.oked.y qo.e.do.k.ain.alr.alal.an.qo.dar.ee.ee seeo.lo.ke.dyar.o.feeed.y seef.ee.ee.eo.qo.t.aiin.qo.ke.seey.ee.am.eo.re.yk.ss.esee.ot
+   -> ai a _ e et _ ris
+   =  generationis emrionis non esset receptiua talis similitudinis
+   aley.ee.et.ee lso.ar.o.p.am.seee.k.ar.lk.t.aiin.ok.t.ain.seee.aroo.dan.leee.dy.aley ke.ee.p.ee.eey.esoy.k.yee.seey.alda ey.t.e.sk.aiin.daai.oll.ee.d.paot e.d.t.ald.ar.sar.daai.ok.o.alk seee.yeo.do.t.eey seed.ar.lk.lso.ee.e ysee.seel.ke.e.ld.yok.eey.esee
+   -> e iiae se tm m _ i _
+   =  es imaginatione causate quintum signum est quia omine
+   qd.feeex.dl.qo.t.od.aiin.yt.am.lk.e yk.tyo.yt.eo.ote.e okeyd.qo.t.eo.le.kal.a.seel.al seee.e.dke.esee.ee.ee eo.e.dyy.@172;.yee.ko.re.seeo.sr.qo.ko.t.eo.ke.yd.lk.lk.y or.alke
+   -> uir ci ai a iddi e
+   =  uidente alium ositare acta imaginatione de
+   lo.dye.p.eel.t.eo.soee.sak ee.k.ar.ok.ain.k.aiin.esee.k.aros.da.i.e.do.l.l.lx.osee.e.dal.lee.osee.alk arol.ee.ey.ee.e seee.ek.y.sak.lee.se.leee.or.ol.aiin.ytd.ry.lk.esee.seed.y esee.d.ain.eey.seedi.ok.saed.seeda.ek pada.ok.eo.l.t.esee.t.esee.yar.al ov.soee.seekee
+   -> is rtt a sia u m uis
+   =  umosis superluitatius qua ositatione educuntur mouetur uis
+
+== page f114v, turn of its first word 4
+   kae.dsd.s.ain.ok.ek.d.ral.k.qo.t.ar.ain.ok.dyy.alda yy.t.al t.esee.yted.lk.esee.qo.lda.dy.f.a.soee ar.aiin e.do.e.dyo.t.et.e.l.p.ee.eey.esee.oker.o oto.k.ar.ve.ysee.okes.ee.qo.k.arofeee.eeo.seed p.ee.e.feeee.y oked.seee.okety.ok.o osee.seeo.lo.seed.ysee.o.p.eel.kl.dao.ry.oll.ee.eo.ke.yo.alo eey.daiin.eeo.kal.alke.d.p.eey.ok.aiin
+   -> nem i ici _ i oi _ nt e _
+   =  reducendam in qualitatem a corporius superiorius in certa constellatione inductam
+   eey.e.do.ke leee.seee.oo.ok.ain.kal.yok.e.aa ee.d.msee.ee.ey.kak.eey.qo.on dyo.kok.seey.r.t.ee.dar.ole.eo.seee.ey.p.o.paot alda.e.d.kak.yee.okee.ytal.dar.daai.e.dy.reol paiin.alda ote.eey.leo.t.eo.ke.e t.ee.dar.seee.k.yee.e.feeed.ole.eo.lo.ke.ee.et.ol ole.d.p.eey.eo.ok.ain.seekd.e.dy.t.ar ok.eo.ld.an.reee.o t.eey.ee.esee.t.ee.e.leee.aley
+   -> _ t cnus m en e _ i s _ e
+   =  cui diceret alertus conidentiam egrotantis de tali qualitate caelesti non nocere
+   eo.ee.d.p.seee.dy lsd.ar.aiin.seee.ee.ke.seed.y.sn.e.d.ain ar.esee qo.dyof.qo.ke.e.lsd.ol.r.ko.lk.eo.o.p alke.e.d seee.o.alar.ok.oee p.seedd.dseee.do.i.n.seer.aroey.ole.alot.ol ytal.sro.dar.sar.ote.ee.ee.ar.k.yd.yl.ke.ee.ey qo.p.ee.eey.k.y t.ol.alke.seed.y kok.ee.daiin.dan.qo.k.ar.e.dke.e.sro.sar.p.ee.e.ld oa.ke.e.qo.k
+   -> i in a ii e t ite i _ e _ s
+   =  imo iuuare ad sanitatem et orte celeriter inducendam sed quod conidentia sit
+   oll.d.ain.ok.eo.d.ain.eet.e.dyo.ke.y eey.o.am.ok.eo.k.aiin.yl dsty.o.al s.ain.ole.seey.ek.ee.seedi.ee.ey.@172;.ee.seey.ytd.okeye.f.a p.alsee.e oto.l.lx.okeeee.e.ar.e.dy.t.oo.k.am.ald.e.d.k ote.o.aiin.do.ee.seey.esee.ar.p.or.alr.n.dyy.dy daai.t.esee.ysee.e.dy ald.eo.dye.d t.e.rn.ee.eo.ro.ke.ok.osee.seee.dyo.ke.eo.lee.do.qo.seee.y
+   -> ti _ e aia _ e r _ e ritiru
+   =  totalis causa et principalior ad sanitatem inducendam non est admittendum
+   yt.aiin.alke.ee.e sx.da@172;.olo.esee.ke.e.ds.a.see aleol.ok.ain.olsee.d o.p.t.esee.ee.eo.esee.yeo.aiin.l.p.okee.yt.am ot.ain.yee.seea
+   -> m at e _ _
+   =  imo potius est tenendum quod
+   or.ok.dyo.e.p.yar.oda.i.ao.p.esee.ee.ko or.yok.eey dye.ey.dy.ke.esee.eo.l ote.esee.sy.esee.va.all ke.al.sar.okeyd.oi.n.y.alo.ok.aiin.ot.alos.yok.ar.okee.seey.esee.e seeo.lee.seee.yee.seed.am.t.e.daiin alke.p.esee.aiin seeke.dsos.da@172;.e.dy.qo.seek.t.esee.t.am.e.d otd.k.aiin.rda p.ee.eo.o
+   -> t _ _ um _ _ e _ oa _
+   =  qualitas in certa orium constellatio ecausata est principium quo et
+   vok.ao.ytk.ok.qo.ytee.esee.soe.see.alo.p.ee.aiin.le.soa e.lee.d seekl.leee.or.qo.ke.dy.leee.kad.yeo.lee lsi.k.aiin.yl.qo.ke.ok.feeee.yd.ke.qo.kok.al qo.kal.s.qo.kok.seee.e.dl.si.ote.eel.ee.qo e.dy.l qo.dada.e.dl.si.yt.eo.ro.ke.y.x.e.dys.osy.de.d qo.k.ysee.ey.okee.leee ke.ot.al.esee.yk.aiin.osee.eo.ddsee.p.esee.aiin.qo.tyt.kok.ey.seee.e e.dye.e.dy.t.a.p.e.d.t.aiin
+   -> im _ s ir _ _ a at ea _
+   =  principalius ad sanitatem inducendam relatione ad conidentiam aita conidentiam autem
+   t.ee.ar.ml.ke.od.y.vy.yk.qo.k.ain.ee.eet.aiin.seekee.aiin.paro eeo.qo.qeee.ald.y.ss.ddr t.ee.kal ke.o.ske.tyi.qo.k.aiin.dsda od.yr.seee.ee.et.aiin.ss.okes.aee seee.oee.seeke.leee.am.ytsee dye.seey.qo.qo.ke qeee.yk.ml.ytsee.eev.yy.t.ok.aiin.okee.d.t.seey.dsda sor.okee.e.dl.yy.t.alal.osee.yy.t.lk.ee.eey
+   -> cum une _ cm n i _ ucim i
+   =  aliquantulum iuuare ad talem corporis umani onam ualitudinem inducendam
+   eo.rs.esee.okeyety.feeein.dse.qo.t.ar osee.ee.d.ain.at ot.alro.okeeo.ok.ok.qof.aleo seee.seee.or.p.or.dada.seeo.ddor.pad seeo.eo.dy.aleo.qo.qo.k seed@172;.en.leee.d.ain.ddor.eey.daiin.ar.o.p.am.sdk.ey.ok.rf.pad qo.ee.d qo.t.qo.k.ain.do.ole.eo.ld.ol.vr.seey.esee.seee.ok.or.k.yor ytee.ytal.ok.ot.t.esee.sed.yor.ok.ok.ar yo.eeo.y.p.seee.d.p.esee.leee.ok.ain.dyd.alar.eey.okeyety.dyd.aiin.esee od.aiin.seeke.seee.dy.alro
+   -> rim it eum aem m aem i su _ i se
+   =  minime est negandum quamorem primam consequentiam et consequenter secundam interimendam esse
+   sof.dsee.seey.e.dyo.k.ain.esee.ok.y.e.dd.ada.old qo.kok.ey.ee.ee.d t.ol.ko.lo.t.ee.e.feeeda.dake.sol.ke.eey.paal ole.seedt.ee.qo.ke.esee.sd.y.sol.okes.ote.seeo.y o.aiin.okes.ee.eo.eeo.t.seey.t.eo.ke.e qo.k.rs eo.dada.qo.k.aiin.ee.eo
+   -> it _ iam tn t r _
+   =  iudicarent anc opinionem tenentes attende ad unum
+
+== page f58v, turn of its first word 1
+   ke.d.qo.tyt.olo.kal.soe e.dye.seey.kk.ol.ko.t.esee.dy.leee.al.si.od.ar.qo ole.soe.okee.dye.dy daa.paey.t.ee.ee.ey.t.esee ee.ek.a.ey.t.ao.ee.ke.seed.yy.i.n.dseee.dyd.aa k.ar.ee.dal.f e.d.k.y.alsee.ke.eeo.ee.e.al eo.de.e ee.ey.qo.t.ot.all.seee
+   -> i o i am atr _ e _ _
+   =  umani licitumque esse omini cristiano eam deerre et niil
+   oo.ql.yn.qo.k.aiin.eeo.ok.aiin.leee.aroseee.ol.qo.t.aiin.ee.eo.qo.p.ee.eo.reee.yo.o ee.daiin.qo.t.y eeo.ytin.osee.ok.e sos.seeo.qo.k.air.esee.e seey.sa@172;.esod.eey or.y.ey.lk.ee.ey.eo.e.f.e.dyeee.p.old.e.d ot.ytee.k.aiin.ote.oee.eey.t.e sa@172;.qo.t.lk.ain.seeda.eel.seeke.okeyt.oee.e.dsda.oo d.ain.eey.ko.air.pafee.ddda.okee.t.eey.okeyt.kad.k.ain.ey aley.ot dyd.ar.okee.eo o.paiin.qo.o.p.seed.yok.ee.e ya.ytal.y.p.ee.eo.r.am.e.dyeee.ar.aiin
+   -> suit _ iu _ ss _ _ suaes mean e _ _ _
+   =  superstitionis in eius actura esse crediderit uideat solutiones argumentorum et alia quius alerti
+   okey.qo.ko.re.ke.yok.eeo.kd.alk.seed.yd.seeo.alr ke.ey.t.dao.y.alfee.ok.at.feeeda.esee.ar.ee.eeo.y al.sk.aiin.d.ain.eeo.r.t.ar ry.ote.ey.alfee.eeo.e.dal.f.esee.okee.y ko.ole.ek.eo.t.ol.ke.yee.o.aiin ole.yk.ke.e.dyte.e.qo.t.ee.e qo.k.sy.t.ee.dal.r p.ee.eo.t.a.qd.ytda.e.al.esee.ok.ain.ok.saal
+   -> m eti _ re t t _ uis
+   =  opinionem disertionis causa deendere posset tomae enim aquinatis
+   ee.e.qo.okee.ysee.k.yee.od.ain.ok.ain.arofeee.ok.aiin ve.okeeee.sol.qo.esee.e.dy re.alr.dys.sd.ain.oked.y qo.seeo.ke.e.dd.y.ey.qo.ke.e yda.t.alsee.reol.aiin.ote.e.dy t.seet.ysee.e.dyte.ey ote.esee.o.feeeeeo.ss.son.e.dyd.aiin.alr.alda od.oo.t.ek.alo.ee.ar.lo.ke.s.ain.yk.aiin qo.arofeee.arofeee.ee.d.qo.ke.ey.lk.e.dal.paey.oe.p.e.dy alr.ald.y.qo.kd.d.@172; ke.seey.eey.t.eey.t.e.qo.k.ain.yt.aiin.ee.d le.seee.dal
+   -> i i re _ _ _ iiiem ue iicm e _ n
+   =  sententia paucis deendi potest alerti autem opinionem sustentatu diicilimam esse censemus est
+   esee.e.dyy.r.t.eo.l.alda okee.seee.yo.t.lso.ytee.ee.eey.ytsee.ek.d leee.dan.paot.ee.ey oked.yda.ai.ok.eo.s.alda.o.p.esee.e.dy.feeed.ee i.dal.otd.aiin.ey ee.ey.ee.ey.t.ee.ka.p.olsee.esee.od.ot.saar oi.n.ko.sol.l.seee.p.eey.rs.seet.seer.ee.e.msee.dy.k.aiin.old.sx.t.al.s eeo.ro.ke sy.on.t.esee.yok.aloke.ey.msee.lf.seey.kao.k.am.ee.et.ee dyeee.esee.lee.osee.d.t.dyeee.ee.ee.et.leee.seekd
+   -> e i am ei _ dtus c _ sc s
+   =  quippe aquinatis tome sententia quod imaginius artiicialiter et astrologice aricatis
+   ey.t.esee.eo.dar.al.ee.e.ald.dd ee.eo.ro.ke.eo.e.dye.ey t.alsee.ain.qo.ke.se.kl.esoe.t.alo y@172;.r.aiin.eeo.rao.qd.dyof ey.lsd.ey yk.ar.ek.eet.ar.okee.dsee.aiin.lk.y r.am.osee.v.t.ain.ol.qo.l.qo.t.al.am sro.oe.y seey.qo.eeo.rke.ey.e.dys.aiin.dy.p.eeo.ke.seeo.alo.ok.e sr e.dyd.yo.f.ke.ee.qo.p.okeysee.do.o.qo.e lsd.qo.t.ee.ke.ey.qd.ote.esee.d.n
+   -> ai ii s ou i _ _ _ t _ _ iua
+   =  minime potest inesse aliqua uis mororum curatiua aut preseruatiua a caelorum inlusu
+   seedi.lx.e.do.k.ain.ar.ysee.eo.eet.ain daiin.leo.le.d ee.eo.p.ee.e.lk.yk.seee.osee.ey.okeyo.dar.n.seee.seee.or dsty.seekee.osee ald.dsty.seee.do.lee.rda.sak ol oll.t.osee.olo.eeo.ko.dy ro.rl.kl.x.kt.t.e.dyo.l.lk.ee.seed.al.ee.ee e.dys.do.l.air.ee.et.yl.seey.qo.y.p.seee e.d.am.seee.ol
+   -> r _ ta est eers _ ttn d ru _
+   =  causata imo reducendus est eectus a talius imaginius causatus in
+   p.air.am.sx.esee.daiin.ko.eey.qo.yt.am lk.aiin.yd.k.air.feeety.ee.ee.eeo.rf.or.dar.seeo.t oti.dyy.t.e sk.seeda.olo.ke.ke.et.eey qs.leee.dy.ke.sasee.eey.dal.ke.leee.dy ald.yo.paiin.dyte.ok.ot.al.e.dyv.osee.eo ote.dded aron.lk.esee.seey.ke.e.qo.ke.esee.ole.ddsee.eo.ke.n ok.kad.rr.eeo.ke.aleol.kad seeo.feeee.re.ote.ar.y seekl.qs.e.ddd.esee.eo.k.seee.o.f.esee.esee.eet.ee.al.e.do.rr.sasee.ee.e.p.ee.esee
+   -> i i o t us rc e i naen _ suas
+   =  spiritum malignum qui acture uiusmodi imaginum se inmiscet propter quod superstitiosum
+   ar.eey.eson.eey.seee.e ek.ke.e.qo.ke.e.qo.ke.do.t.alke.dseee.d.k.aiin.k.am va.yted.qeee.ee.ee.eo.ke.qo.oi.n sos.e.do.t.ain.feeeeee.okeyd.ot.aiin.ke.dy dyo.alke.seee.e.l.p.ee.e lk.am.ey.ok.aiin.s.al.qo.t lty.ok.ar.ok.ain.seekee.ey eo.ro.kal.sy
+   -> s re ui iri e _ _ _
+   =  esse proitetur uiusmodi imagines aerre atque acere non
+   ok.alok.ok.ain.pav ot.ain.eet.qo.t.ee.ey.ke.ote.d qo.kal.ole.oee.yy.de.od k.aiin.qo.esee.e.dyo.t.seet.seedo.k esee.dl.ke.ey eeo.l.qo.sy.ek.esee old.yol.seo.lo.dd.ya.i.qo.t.e.leee.alo st.kao.esee.y.st.e.aiin.ok.am.qo al.ee.e.ai.mo.t.am.yke.oss.lsi.qo.kv.feeed.lsi.aly.eey.qo.p ot.ar.e.d.qo
+   -> m na t _ a o m n icii _
+   =  enim credit iguram leonis in auro aricatam propter similitudinem cum
+
+== page f86v3, turn of its first word 0
+   ote.esee.sad vk.ales.pasee.dyd.s.aiin.ok.alr.ar.aiin.yo.ey.ot.ain seey.sai okeeo.e.dsee.yy.t.i.dyd.eet.dd.yd ddna.ok.qo e.dal.o.alr.dal.e.sd.a.m.ales yk.all.k
+   -> s uemr _ t e e _
+   =  eis quemadmodum in tiriaca est uidere et
+   yo.okeyo.p.eel.sak.e.dar.okeyo ral.seedo.okeyo.see.al eey.okee.y ote.dyte.eet.ote.yin.eeo.qo.r seedo.eey.eo.r.k.ar.ey.ee.ke.y.qo.ok.al esee.ee.am.kal.d.p.ee.eo.seedo.k.y lsa.ke.e.dar.ok.ote.ee.ee.qo.t.ey.soe.daa.ok.e esee.dald.da.eo.lo.ey.i.n.or.okeeee.o
+   -> aa oua _ n u u iia r
+   =  posito quod in tiriaca uiusmodi uirtus intensior inducatur
+   ee.ee.ee.dar ok.dl.ql.oo.ee.k.ytal.se.aly.t.i.n qo.kal.lv.t.e.lk.een.e.dd.y.sd.air.feeel.qo.k esee.yy.ar.qo.k.aiin.oee.e.ddda.p.eet.eeo.l.alk.sol feeel.ai.or ar.or.e.dye.en.qo.k.ar.qk k.am.p.ee.ey.esee.seeda.ee.e leee.dys.k.ar.ain.tya.seey.sa@172;.eel.ee.ey.ok.eo.dy
+   -> _ usm noi e i _ u cs
+   =  si uiusmodi materialia misceantur in certa orium caelestium
+   oy.t.seey.at.da.sak.ain.okes.daot.dseeo ee.ee.ee.ey.ry.t.e.de.so.x eeo.aiin.ok.qo.daiin.rs.t.eo.le.f.ar.am.eeo.f.t.e.sa okee.dan.dal esox.seed.yk.aiin k.air.dsd.seek.ve.eo.lo.ke.ytee.qo.sy.seee.ot.k.y eel.al.qo.ko.le ke.dseeo e.dald.sd.dye.dyo.sd.ain.qo.ke.ot.ke.e
+   -> ste r ac a s m c e _
+   =  situatione cordis conortatiua non sic imaginandum est de imaginius
+   esee.ek.ee.paey t.ee.eo.k.p.air.am.yted.ar.esee.ote.dyo.k.am.ey e.dyte.e.qo.e.dyo.dy.qo.t.ee.ee.eo.d.aiiin.e.do.ke.dye.eo.d yda.kal.oee.esee.dl.sf.or.dd@172; ss.qo.kt.am yy.ss ok.air.ee.eeo.ke.dar.or.ke.lk.seek.ysee.da.e.dy
+   -> im i _ ire _ i c
+   =  nam imagines astrologice aricate non in quocumque
+   aa.dsx.eo.ar.ok.ysee.yo.et.ey ral.eey.seedt seeo.ke.ey rad.dyd.yee.esee.d.t.eo.do.leee.rad.o.p.alda yk.kak.dyeee ro.r seee.ote.do.ke.eo.sar.oy.t.eey.eet.ee.ee.eo.lk.esee.ote yt@172;.ddal.kak.esee.y
+   -> te _ _ ooe n _ _ ien
+   =  tempore nec in quacumque ora a astrologicis ieri
+   ve.sn.alke.ke.e.feeex.seee.od.aiin.dy.f.eeo.lk.qo.ke osee.dye.daiin.lsd ols.od.aiin.aly.ld.ee seee.dal.ote.de.e.alal.yd.y seekl.qo.sro.ee.d ol.ke.esee.e.alot.esee.aiir.dan.t.ee.ey.p.ee.e yted.y.sn
+   -> nei i _ _ s aea n
+   =  precipiuntur ipsi etiam eectus sunt operantis per
+   k.ain.eeo.k.aiin.t.seey.okee esee.yo.dy daai.ok.sa okee.seer.sak.e.d.kal.lk.pada t.seeo.alin.seee.ote.eo.sasee.da.pada ke.r.ain.ddar.oked.y dyy.e.d t.ar.k.aiin.seekee.yee.esee okeyoda.t.seey.okeyoda seekee.ee.eo.ose.dyte.dal.oll.t.ar.eeo lx.eo.e.dys.or.ar.al.e.d ol.t.esee.ee.ke.e dyy
+   -> n _ _ snm em ie _ s _ stn _ i _
+   =  artem et non ipsorum caelorum ideo ad ipsas non sequitur aliqua uis a
+   ee.esee.yk.a.seee.eo.l.ysee.ar.leee.seedn.seekl ov.ee.e.alda.tyl.okee.qo.ke.eo.aron.ee.eo.t.am ov.sk.reee.e.dyd.av.eo oti.qs.da@172;.ee.e seekl.esee ke.oken.aly.osee.seey.esee.ote.od.aiin.ote aleol.qo.t.y yee.ote.eeo.lo.okee.ey.oi.kok.eey qo.k.seedn.da@172;.okee seekl.qo.ke.dded.a.k.ain.qo.t.ey.ee.eo.sasee seedo.kal.qo.k
+   -> us eci t oua s tc e _ ua ses _
+   =  corporius caelestius causata quod si ptolomeus et ceteri quos superius pro
+   ve.t.eo.t.oll.ddk ee.ee.eo.ke.dyd.al.qo.k.ain.rda.ar.ain.t.ek.a.eo.dal.l ot.ain.ey.k.ar.osee.yf.ee.ee.eeo.ko.ml.k.y o.p.eel.oee.ey.ao.ddk.ok e.dar.eey.oto.ee.eeo.k.aiin.eel.dsk ke.eo.t.alsee.dyd.ee.p.ey.lk.ek.ee.eeo.k.aiin.ke.se t.yy.ole.eeo.ok.al.e.d.ain.eo.lee.d.air qo.kt.eeo.eet.d ytd.al.esee.seeo.dyo.k.ar.ot.ar.dye.esee.e.ao.lk.ar.kae lk.ar.okeyx.ok.ar feeee.t.ee.ee.e.msee.e.dal.l ot.aiin.ve.seey.eeo.dyo.p.esee.ytsee.da@172;.od.or
+   -> te aa _ nte ne _ _ _ tn a a u
+   =  parte pilosoporum addusimus aliter sentire uideantur dicendum est consequenter eos suarum opinionum
+
+150 s for the program
+
+=== s2 replace F0.4 coverage (2798f5)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, 40% of the pieces foreign (manuscript chunks the program does not write at the turn): 248 lines on 6 pages, 2355 words, 44438 glyphs, 13.98 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn per pageline
+   k2 opposite prev proj_above + prev prev proj_below           cover 79% | single 4.032 | program 3.867 | null 3.920 | gain +0.052 | lexicon 0.07 | 4 s
+   k1 next next half1                                           cover 51% | single 3.801 | program 3.880 | null 3.898 | gain +0.018 | lexicon 0.06 | 10 s
+   k1 twin prev sign                                            cover 40% | single 3.722 | program 3.764 | null 3.756 | gain -0.007 | lexicon 0.09 | 25 s
+   k2 below opposite whole                                      cover 41% | single 3.705 | program 4.021 | null 3.992 | gain -0.029 | lexicon 0.03 | 12 s
+   k2 opposite above sign                                       cover 41% | single 3.744 | program 3.784 | null 3.723 | gain -0.061 | lexicon 0.09 | 27 s
+   k2 quarter proj_above                                        cover 85% | single 3.860 | program 3.781 | null 3.813 | gain +0.031 | lexicon 0.06 | 11 s
+   k3 above quarter proj_below                                  cover 94% | single 3.866 | program 4.030 | null 3.998 | gain -0.032 | lexicon 0.02 | 6 s
+   k3 facing twin whole                                         cover 51% | single 3.736 | program 3.736 | null 3.766 | gain +0.030 | lexicon 0.09 | 17 s
+   k3 quarter prev sign                                         cover 46% | single 3.749 | program 3.761 | null 3.734 | gain -0.027 | lexicon 0.08 | 21 s
+   k4 above proj_below                                          cover 45% | single 3.705 | program 3.821 | null 3.719 | gain -0.103 | lexicon 0.16 | 19 s
+   k1 below facing proj_below + below prev whole                cover 50% | single 3.943 | program 3.929 | null 3.924 | gain -0.005 | lexicon 0.10 | 3 s
+   k1 below next proj_below + prev prev proj_below              cover 40% | single 3.846 | program 3.920 | null 3.925 | gain +0.004 | lexicon 0.17 | 4 s
+   k1 below opposite proj_below + prev quarter proj_below       cover 46% | single 3.879 | program 3.922 | null 3.926 | gain +0.004 | lexicon 0.21 | 7 s
+   k1 below proj_below + below facing proj_above                cover 54% | single 3.940 | program 3.928 | null 3.923 | gain -0.005 | lexicon 0.08 | 3 s
+   k1 · whole + facing below proj_below                         cover 43% | single 3.921 | program 3.917 | null 3.924 | gain +0.007 | lexicon 0.17 | 4 s
+   k2 above below proj_below + next next whole                  cover 47% | single 3.897 | program 3.916 | null 3.920 | gain +0.004 | lexicon 0.12 | 4 s
+   k2 above below proj_below + quarter prev proj_below          cover 46% | single 3.908 | program 3.924 | null 3.920 | gain -0.004 | lexicon 0.05 | 3 s
+   k2 above below whole + facing next proj_below                cover 40% | single 3.897 | program 3.917 | null 3.920 | gain +0.003 | lexicon 0.16 | 5 s
+   k2 below above proj_below + next opposite proj_above         cover 43% | single 3.956 | program 3.920 | null 3.919 | gain -0.001 | lexicon 0.06 | 3 s
+   k2 below above proj_below + quarter prev whole               cover 56% | single 3.902 | program 3.919 | null 3.923 | gain +0.004 | lexicon 0.06 | 4 s
+   k2 below next proj_above + facing opposite proj_below        cover 46% | single 3.885 | program 3.920 | null 3.919 | gain -0.001 | lexicon 0.10 | 4 s
+   k2 below next proj_above + prev prev proj_below              cover 48% | single 3.900 | program 3.924 | null 3.919 | gain -0.005 | lexicon 0.03 | 3 s
+   k2 below prev proj_above + quarter opposite proj_above       cover 41% | single 3.846 | program 3.924 | null 3.919 | gain -0.005 | lexicon 0.06 | 4 s
+   k2 facing facing proj_below + twin prev sign                 cover 51% | single 3.923 | program 3.912 | null 3.912 | gain +0.000 | lexicon 0.04 | 6 s
+   k2 facing next proj_below + next quarter proj_above          cover 68% | single 3.999 | program 3.921 | null 3.917 | gain -0.004 | lexicon 0.04 | 3 s
+   k2 facing opposite proj_below + next opposite whole          cover 69% | single 3.935 | program 3.929 | null 3.929 | gain +0.001 | lexicon 0.04 | 4 s
+   k2 facing prev whole + next next proj_below                  cover 64% | single 3.953 | program 3.919 | null 3.925 | gain +0.006 | lexicon 0.05 | 4 s
+   k2 facing proj_below + below opposite proj_above             cover 42% | single 3.898 | program 3.921 | null 3.918 | gain -0.002 | lexicon 0.13 | 4 s
+   k2 facing proj_below + quarter twin whole                    cover 70% | single 3.942 | program 3.930 | null 3.927 | gain -0.003 | lexicon 0.04 | 4 s
+   k2 facing quarter proj_below + facing prev whole             cover 71% | single 3.942 | program 3.931 | null 3.920 | gain -0.011 | lexicon 0.03 | 4 s
+   k2 next opposite proj_below + next twin whole                cover 68% | single 3.942 | program 3.904 | null 3.923 | gain +0.019 | lexicon 0.06 | 4 s
+   k2 next opposite whole + next twin proj_above                cover 43% | single 3.876 | program 3.918 | null 3.921 | gain +0.003 | lexicon 0.21 | 9 s
+   k2 next proj_above + facing opposite proj_below              cover 74% | single 3.993 | program 3.922 | null 3.921 | gain -0.000 | lexicon 0.06 | 3 s
+   k2 next proj_below + facing above proj_below                 cover 50% | single 3.904 | program 3.916 | null 3.922 | gain +0.005 | lexicon 0.12 | 3 s
+   k2 opposite facing proj_below + facing opposite whole        cover 67% | single 3.932 | program 3.926 | null 3.924 | gain -0.001 | lexicon 0.04 | 4 s
+   k2 opposite next proj_below + facing next proj_above         cover 67% | single 3.976 | program 3.921 | null 3.922 | gain +0.001 | lexicon 0.05 | 3 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 72% | single 3.952 | program 3.930 | null 3.927 | gain -0.003 | lexicon 0.04 | 3 s
+   k2 opposite opposite proj_below + facing facing whole        cover 69% | single 3.935 | program 3.913 | null 3.914 | gain +0.001 | lexicon 0.03 | 4 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 69% | single 3.946 | program 3.920 | null 3.929 | gain +0.009 | lexicon 0.06 | 4 s
+   k2 opposite proj_above + facing opposite proj_below          cover 66% | single 3.982 | program 3.926 | null 3.918 | gain -0.007 | lexicon 0.05 | 3 s
+   k2 opposite proj_below + quarter whole                       cover 70% | single 3.935 | program 3.916 | null 3.924 | gain +0.008 | lexicon 0.05 | 4 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 69% | single 3.951 | program 3.922 | null 3.935 | gain +0.013 | lexicon 0.05 | 4 s
+   k2 opposite twin whole + facing facing proj_below            cover 62% | single 3.917 | program 3.918 | null 3.923 | gain +0.005 | lexicon 0.08 | 4 s
+   k2 opposite twin whole + quarter next proj_below             cover 62% | single 3.925 | program 3.921 | null 3.914 | gain -0.007 | lexicon 0.05 | 4 s
+   k2 prev facing proj_below + twin twin proj_below             cover 70% | single 3.959 | program 3.929 | null 3.926 | gain -0.003 | lexicon 0.04 | 3 s
+   k2 prev proj_above + next opposite proj_below                cover 73% | single 4.012 | program 3.938 | null 3.920 | gain -0.018 | lexicon 0.03 | 3 s
+   k2 prev proj_below + above prev sign                         cover 41% | single 3.914 | program 3.919 | null 3.919 | gain -0.000 | lexicon 0.05 | 4 s
+   k2 prev proj_below + quarter facing proj_above               cover 56% | single 3.993 | program 3.930 | null 3.919 | gain -0.011 | lexicon 0.05 | 3 s
+   k2 quarter facing proj_below + prev twin whole               cover 69% | single 3.940 | program 3.903 | null 3.927 | gain +0.024 | lexicon 0.06 | 4 s
+   k2 quarter next whole + next facing proj_below               cover 61% | single 3.949 | program 3.918 | null 3.929 | gain +0.010 | lexicon 0.06 | 4 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 63% | single 3.970 | program 3.927 | null 3.919 | gain -0.007 | lexicon 0.04 | 3 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 65% | single 3.943 | program 3.936 | null 3.924 | gain -0.012 | lexicon 0.05 | 3 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 57% | single 3.944 | program 3.925 | null 3.922 | gain -0.003 | lexicon 0.06 | 4 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 55% | single 3.932 | program 3.936 | null 3.924 | gain -0.012 | lexicon 0.03 | 3 s
+   k2 quarter quarter proj_below + next twin whole              cover 69% | single 3.929 | program 3.907 | null 3.919 | gain +0.011 | lexicon 0.04 | 4 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 58% | single 3.903 | program 3.920 | null 3.921 | gain +0.001 | lexicon 0.05 | 4 s
+   k2 quarter whole + quarter prev proj_below                   cover 62% | single 3.957 | program 3.919 | null 3.921 | gain +0.002 | lexicon 0.08 | 3 s
+   k2 · proj_below + opposite prev proj_below                   cover 59% | single 3.922 | program 3.944 | null 3.918 | gain -0.026 | lexicon 0.03 | 4 s
+   k2 · whole + next facing proj_below                          cover 66% | single 3.947 | program 3.894 | null 3.905 | gain +0.011 | lexicon 0.08 | 4 s
+   k4 above next proj_above + prev quarter whole                cover 42% | single 3.857 | program 3.920 | null 3.920 | gain +0.000 | lexicon 0.09 | 5 s
+PLANT k2 opposite prev proj_above + prev prev proj_below: FOUND, rank 1 of 60 annealed (1492 programs); gain +0.052, vs single +0.164, key letters back 10/16
+done
+
+=== s2 replace F0.4 + errors prevword (82aac1)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, scribe's errors 4% of the chunks, 40% of the pieces foreign (manuscript chunks the program does not write at the turn): 248 lines on 6 pages, 2317 words, 43406 glyphs, 13.86 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph, 100% of the words with a turn
+   k2 opposite prev proj_above + prev prev proj_below           cover 79% | offset 8, turn cover 38% | single 4.018 | program 3.873 | null 3.914 | gain +0.041 | lexicon 0.08 | 3 s
+   k1 next next half1                                           cover 50% | offset 0, turn cover 50% | single 3.797 | program 3.889 | null 3.902 | gain +0.013 | lexicon 0.06 | 7 s
+   k1 twin prev sign                                            cover 41% | offset 0, turn cover 41% | single 3.714 | program 3.763 | null 3.755 | gain -0.008 | lexicon 0.09 | 21 s
+   k2 below opposite whole                                      cover 42% | offset 4, turn cover 40% | single 3.747 | program 3.950 | null 3.925 | gain -0.024 | lexicon 0.05 | 9 s
+   k2 opposite above sign                                       cover 41% | offset 0, turn cover 41% | single 3.765 | program 3.776 | null 3.720 | gain -0.056 | lexicon 0.09 | 23 s
+   k2 quarter proj_above                                        cover 85% | offset 0, turn cover 85% | single 3.843 | program 3.777 | null 3.806 | gain +0.029 | lexicon 0.08 | 9 s
+   k3 above quarter proj_below                                  cover 93% | offset 1, turn cover 39% | single 3.853 | program 3.967 | null 3.965 | gain -0.003 | lexicon 0.04 | 6 s
+   k3 facing twin whole                                         cover 52% | offset 0, turn cover 52% | single 3.741 | program 3.729 | null 3.760 | gain +0.031 | lexicon 0.09 | 17 s
+   k3 quarter prev sign                                         cover 46% | offset 0, turn cover 46% | single 3.753 | program 3.754 | null 3.728 | gain -0.026 | lexicon 0.08 | 18 s
+   k4 above proj_below                                          cover 45% | offset 0, turn cover 45% | single 3.734 | program 3.824 | null 3.717 | gain -0.106 | lexicon 0.14 | 17 s
+   k1 below facing proj_below + below prev whole                cover 51% | offset 13, turn cover 9% | single 3.868 | program 3.918 | null 3.918 | gain -0.000 | lexicon 0.08 | 3 s
+   k1 below opposite proj_below + prev quarter proj_below       cover 47% | offset 9, turn cover 6% | single 3.866 | program 3.912 | null 3.922 | gain +0.010 | lexicon 0.13 | 5 s
+   k1 below proj_below + below facing proj_above                cover 53% | offset 1, turn cover 8% | single 3.931 | program 3.921 | null 3.922 | gain +0.001 | lexicon 0.05 | 2 s
+   k1 · whole + facing below proj_below                         cover 43% | offset 8, turn cover 4% | single 3.934 | program 3.918 | null 3.922 | gain +0.004 | lexicon 0.15 | 3 s
+   k2 above below proj_below + next next whole                  cover 48% | offset 3, turn cover 6% | single 3.906 | program 3.911 | null 3.913 | gain +0.003 | lexicon 0.07 | 3 s
+   k2 above below proj_below + quarter prev proj_below          cover 45% | offset 2, turn cover 7% | single 3.900 | program 3.912 | null 3.917 | gain +0.005 | lexicon 0.08 | 3 s
+   k2 above below whole + facing next proj_below                cover 41% | offset 12, turn cover 6% | single 3.881 | program 3.911 | null 3.914 | gain +0.003 | lexicon 0.13 | 3 s
+   k2 below above proj_below + next opposite proj_above         cover 43% | offset 6, turn cover 6% | single 3.957 | program 3.915 | null 3.916 | gain +0.001 | lexicon 0.06 | 2 s
+   k2 below above proj_below + quarter prev whole               cover 57% | offset 12, turn cover 11% | single 3.916 | program 3.916 | null 3.919 | gain +0.003 | lexicon 0.05 | 3 s
+   k2 below next proj_above + facing opposite proj_below        cover 47% | offset 11, turn cover 5% | single 3.919 | program 3.915 | null 3.917 | gain +0.002 | lexicon 0.07 | 2 s
+   k2 below next proj_above + prev prev proj_below              cover 49% | offset 8, turn cover 6% | single 3.866 | program 3.918 | null 3.917 | gain -0.001 | lexicon 0.03 | 4 s
+   k2 facing facing proj_below + twin prev sign                 cover 51% | offset 9, turn cover 10% | single 3.885 | program 3.903 | null 3.908 | gain +0.006 | lexicon 0.06 | 5 s
+   k2 facing next proj_below + next quarter proj_above          cover 67% | offset 10, turn cover 10% | single 3.999 | program 3.913 | null 3.909 | gain -0.005 | lexicon 0.07 | 3 s
+   k2 facing opposite proj_below + next opposite whole          cover 70% | offset 3, turn cover 15% | single 3.922 | program 3.924 | null 3.914 | gain -0.010 | lexicon 0.05 | 3 s
+   k2 facing prev whole + next next proj_below                  cover 64% | offset 3, turn cover 13% | single 3.937 | program 3.908 | null 3.920 | gain +0.012 | lexicon 0.05 | 3 s
+   k2 facing proj_below + below opposite proj_above             cover 42% | offset 1, turn cover 4% | single 3.885 | program 3.915 | null 3.917 | gain +0.002 | lexicon 0.04 | 3 s
+   k2 facing proj_below + quarter twin whole                    cover 71% | offset 2, turn cover 15% | single 3.936 | program 3.918 | null 3.913 | gain -0.005 | lexicon 0.03 | 3 s
+   k2 facing quarter proj_below + facing prev whole             cover 71% | offset 5, turn cover 13% | single 3.944 | program 3.920 | null 3.914 | gain -0.006 | lexicon 0.06 | 3 s
+   k2 next opposite proj_below + next twin whole                cover 69% | offset 3, turn cover 15% | single 3.932 | program 3.895 | null 3.913 | gain +0.018 | lexicon 0.06 | 3 s
+   k2 next opposite whole + next twin proj_above                cover 45% | offset 14, turn cover 6% | single 3.825 | program 3.915 | null 3.920 | gain +0.005 | lexicon 0.29 | 9 s
+   k2 next proj_above + facing opposite proj_below              cover 74% | offset 8, turn cover 11% | single 4.000 | program 3.908 | null 3.914 | gain +0.006 | lexicon 0.08 | 2 s
+   k2 next proj_below + facing above proj_below                 cover 50% | offset 12, turn cover 7% | single 3.905 | program 3.901 | null 3.913 | gain +0.012 | lexicon 0.08 | 3 s
+   k2 opposite facing proj_below + facing opposite whole        cover 68% | offset 3, turn cover 12% | single 3.898 | program 3.924 | null 3.913 | gain -0.011 | lexicon 0.04 | 4 s
+   k2 opposite next proj_below + facing next proj_above         cover 66% | offset 5, turn cover 10% | single 3.987 | program 3.912 | null 3.914 | gain +0.002 | lexicon 0.05 | 2 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 72% | offset 6, turn cover 10% | single 3.962 | program 3.920 | null 3.920 | gain -0.001 | lexicon 0.03 | 2 s
+   k2 opposite opposite proj_below + facing facing whole        cover 70% | offset 3, turn cover 15% | single 3.962 | program 3.897 | null 3.901 | gain +0.004 | lexicon 0.07 | 4 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 70% | offset 0, turn cover 14% | single 3.931 | program 3.916 | null 3.920 | gain +0.004 | lexicon 0.05 | 4 s
+   k2 opposite proj_above + facing opposite proj_below          cover 66% | offset 4, turn cover 9% | single 3.994 | program 3.918 | null 3.914 | gain -0.005 | lexicon 0.00 | 2 s
+   k2 opposite proj_below + quarter whole                       cover 71% | offset 3, turn cover 14% | single 3.950 | program 3.913 | null 3.918 | gain +0.005 | lexicon 0.06 | 3 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 70% | offset 13, turn cover 15% | single 3.929 | program 3.909 | null 3.915 | gain +0.006 | lexicon 0.08 | 3 s
+   k2 opposite twin whole + facing facing proj_below            cover 63% | offset 0, turn cover 11% | single 3.941 | program 3.916 | null 3.913 | gain -0.003 | lexicon 0.07 | 3 s
+   k2 opposite twin whole + quarter next proj_below             cover 63% | offset 9, turn cover 11% | single 3.943 | program 3.911 | null 3.906 | gain -0.005 | lexicon 0.04 | 3 s
+   k2 prev facing proj_below + twin twin proj_below             cover 71% | offset 3, turn cover 11% | single 3.960 | program 3.922 | null 3.923 | gain +0.001 | lexicon 0.04 | 4 s
+   k2 prev proj_above + next opposite proj_below                cover 73% | offset 11, turn cover 15% | single 4.006 | program 3.930 | null 3.915 | gain -0.016 | lexicon 0.04 | 3 s
+   k2 prev proj_below + above prev sign                         cover 40% | offset 15, turn cover 6% | single 3.877 | program 3.909 | null 3.915 | gain +0.005 | lexicon 0.06 | 5 s
+   k2 prev proj_below + quarter facing proj_above               cover 55% | offset 9, turn cover 8% | single 3.994 | program 3.929 | null 3.914 | gain -0.015 | lexicon 0.04 | 3 s
+   k2 quarter facing proj_below + prev twin whole               cover 70% | offset 3, turn cover 15% | single 3.943 | program 3.892 | null 3.915 | gain +0.022 | lexicon 0.06 | 3 s
+   k2 quarter next whole + next facing proj_below               cover 62% | offset 2, turn cover 12% | single 3.923 | program 3.913 | null 3.910 | gain -0.003 | lexicon 0.03 | 3 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 63% | offset 1, turn cover 10% | single 3.963 | program 3.922 | null 3.914 | gain -0.008 | lexicon 0.05 | 3 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 65% | offset 6, turn cover 12% | single 3.946 | program 3.927 | null 3.918 | gain -0.009 | lexicon 0.03 | 3 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 59% | offset 13, turn cover 11% | single 3.937 | program 3.916 | null 3.913 | gain -0.002 | lexicon 0.03 | 3 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 54% | offset 9, turn cover 10% | single 3.932 | program 3.923 | null 3.919 | gain -0.003 | lexicon 0.04 | 3 s
+   k2 quarter quarter proj_below + next twin whole              cover 70% | offset 12, turn cover 15% | single 3.938 | program 3.897 | null 3.909 | gain +0.012 | lexicon 0.06 | 3 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 58% | offset 12, turn cover 9% | single 3.909 | program 3.914 | null 3.913 | gain -0.001 | lexicon 0.09 | 3 s
+   k2 quarter whole + quarter prev proj_below                   cover 62% | offset 12, turn cover 10% | single 3.936 | program 3.909 | null 3.915 | gain +0.006 | lexicon 0.06 | 3 s
+   k2 · proj_below + opposite prev proj_below                   cover 60% | offset 5, turn cover 13% | single 3.916 | program 3.939 | null 3.916 | gain -0.024 | lexicon 0.04 | 3 s
+   k2 · whole + next facing proj_below                          cover 66% | offset 3, turn cover 13% | single 3.939 | program 3.884 | null 3.898 | gain +0.014 | lexicon 0.08 | 3 s
+   k4 above next proj_above + prev quarter whole                cover 43% | offset 3, turn cover 4% | single 3.841 | program 3.918 | null 3.916 | gain -0.002 | lexicon 0.07 | 3 s
+PLANT k2 opposite prev proj_above + prev prev proj_below: FOUND, rank 1 of 58 annealed (1492 programs); gain +0.041, vs single +0.145, key letters back 10/16
+done
+
+=== s2 replace F0.5 coverage (3fb45c)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, 50% of the pieces foreign (manuscript chunks the program does not write at the turn): 248 lines on 6 pages, 2355 words, 44576 glyphs, 13.32 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn per pageline
+   k2 opposite prev proj_above + prev prev proj_below           cover 76% | single 4.024 | program 3.902 | null 3.919 | gain +0.017 | lexicon 0.05 | 3 s
+   k1 next next half1                                           cover 49% | single 3.807 | program 3.878 | null 3.891 | gain +0.013 | lexicon 0.07 | 7 s
+   k2 below opposite whole                                      cover 41% | single 3.729 | program 4.008 | null 3.992 | gain -0.015 | lexicon 0.05 | 9 s
+   k2 quarter proj_above                                        cover 84% | single 3.833 | program 3.764 | null 3.808 | gain +0.043 | lexicon 0.06 | 9 s
+   k3 above quarter proj_below                                  cover 92% | single 3.860 | program 4.021 | null 3.985 | gain -0.036 | lexicon 0.02 | 5 s
+   k3 facing twin whole                                         cover 50% | single 3.762 | program 3.737 | null 3.768 | gain +0.031 | lexicon 0.08 | 13 s
+   k3 quarter prev sign                                         cover 44% | single 3.727 | program 3.766 | null 3.735 | gain -0.031 | lexicon 0.09 | 16 s
+   k4 above proj_below                                          cover 45% | single 3.715 | program 3.852 | null 3.706 | gain -0.146 | lexicon 0.14 | 14 s
+   k1 below facing proj_below + below prev whole                cover 53% | single 3.870 | program 3.932 | null 3.927 | gain -0.005 | lexicon 0.07 | 3 s
+   k1 below next proj_below + prev prev proj_below              cover 41% | single 3.885 | program 3.920 | null 3.925 | gain +0.004 | lexicon 0.16 | 4 s
+   k1 below opposite proj_below + prev quarter proj_below       cover 48% | single 3.861 | program 3.920 | null 3.925 | gain +0.004 | lexicon 0.22 | 5 s
+   k1 below proj_below + below facing proj_above                cover 53% | single 3.934 | program 3.929 | null 3.924 | gain -0.005 | lexicon 0.03 | 2 s
+   k1 facing below proj_below + next quarter proj_below         cover 40% | single 3.868 | program 3.922 | null 3.923 | gain +0.001 | lexicon 0.17 | 4 s
+   k1 · whole + facing below proj_below                         cover 42% | single 3.911 | program 3.919 | null 3.923 | gain +0.004 | lexicon 0.14 | 4 s
+   k2 above below proj_below + next next whole                  cover 47% | single 3.899 | program 3.916 | null 3.920 | gain +0.004 | lexicon 0.13 | 4 s
+   k2 above below proj_below + quarter prev proj_below          cover 45% | single 3.906 | program 3.926 | null 3.920 | gain -0.005 | lexicon 0.05 | 3 s
+   k2 above below whole + facing next proj_below                cover 40% | single 3.865 | program 3.917 | null 3.920 | gain +0.003 | lexicon 0.13 | 4 s
+   k2 below above proj_below + next opposite proj_above         cover 42% | single 3.924 | program 3.923 | null 3.920 | gain -0.003 | lexicon 0.02 | 3 s
+   k2 below above proj_below + quarter prev whole               cover 58% | single 3.888 | program 3.922 | null 3.922 | gain +0.000 | lexicon 0.06 | 3 s
+   k2 below next proj_above + facing opposite proj_below        cover 46% | single 3.867 | program 3.922 | null 3.919 | gain -0.003 | lexicon 0.09 | 3 s
+   k2 below next proj_above + prev prev proj_below              cover 48% | single 3.881 | program 3.921 | null 3.919 | gain -0.002 | lexicon 0.02 | 3 s
+   k2 below prev proj_above + quarter opposite proj_above       cover 41% | single 3.843 | program 3.920 | null 3.919 | gain -0.001 | lexicon 0.05 | 3 s
+   k2 facing facing proj_below + twin prev sign                 cover 49% | single 3.919 | program 3.910 | null 3.914 | gain +0.004 | lexicon 0.04 | 5 s
+   k2 facing next proj_below + next quarter proj_above          cover 66% | single 3.998 | program 3.921 | null 3.916 | gain -0.005 | lexicon 0.07 | 2 s
+   k2 facing opposite proj_below + next opposite whole          cover 70% | single 3.959 | program 3.931 | null 3.924 | gain -0.007 | lexicon 0.03 | 3 s
+   k2 facing prev whole + next next proj_below                  cover 64% | single 3.936 | program 3.921 | null 3.924 | gain +0.003 | lexicon 0.05 | 3 s
+   k2 facing proj_below + below opposite proj_above             cover 42% | single 3.877 | program 3.919 | null 3.919 | gain -0.000 | lexicon 0.16 | 3 s
+   k2 facing proj_below + quarter twin whole                    cover 71% | single 3.935 | program 3.929 | null 3.930 | gain +0.002 | lexicon 0.03 | 3 s
+   k2 facing quarter proj_below + facing prev whole             cover 72% | single 3.938 | program 3.932 | null 3.921 | gain -0.011 | lexicon 0.03 | 3 s
+   k2 next opposite proj_below + next twin whole                cover 69% | single 3.927 | program 3.905 | null 3.924 | gain +0.019 | lexicon 0.04 | 3 s
+   k2 next opposite whole + next twin proj_above                cover 45% | single 3.817 | program 3.920 | null 3.922 | gain +0.002 | lexicon 0.19 | 8 s
+   k2 next proj_above + facing opposite proj_below              cover 72% | single 3.991 | program 3.922 | null 3.920 | gain -0.002 | lexicon 0.03 | 2 s
+   k2 next proj_below + facing above proj_below                 cover 51% | single 3.896 | program 3.918 | null 3.921 | gain +0.004 | lexicon 0.14 | 3 s
+   k2 opposite facing proj_below + facing opposite whole        cover 68% | single 3.925 | program 3.924 | null 3.924 | gain +0.000 | lexicon 0.04 | 3 s
+   k2 opposite next proj_below + facing next proj_above         cover 66% | single 3.978 | program 3.923 | null 3.919 | gain -0.004 | lexicon 0.03 | 3 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 71% | single 3.972 | program 3.929 | null 3.925 | gain -0.004 | lexicon 0.06 | 2 s
+   k2 opposite opposite proj_below + facing facing whole        cover 71% | single 3.955 | program 3.906 | null 3.910 | gain +0.004 | lexicon 0.05 | 3 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 70% | single 3.929 | program 3.922 | null 3.927 | gain +0.006 | lexicon 0.08 | 3 s
+   k2 opposite proj_above + facing opposite proj_below          cover 65% | single 3.983 | program 3.923 | null 3.917 | gain -0.006 | lexicon 0.05 | 2 s
+   k2 opposite proj_below + quarter whole                       cover 71% | single 3.943 | program 3.918 | null 3.924 | gain +0.006 | lexicon 0.06 | 3 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 70% | single 3.933 | program 3.925 | null 3.930 | gain +0.005 | lexicon 0.03 | 3 s
+   k2 opposite twin whole + facing facing proj_below            cover 63% | single 3.933 | program 3.922 | null 3.921 | gain -0.001 | lexicon 0.08 | 3 s
+   k2 opposite twin whole + quarter next proj_below             cover 63% | single 3.914 | program 3.915 | null 3.917 | gain +0.002 | lexicon 0.06 | 3 s
+   k2 prev facing proj_below + twin twin proj_below             cover 69% | single 3.931 | program 3.931 | null 3.926 | gain -0.004 | lexicon 0.04 | 2 s
+   k2 prev proj_above + next opposite proj_below                cover 72% | single 4.008 | program 3.932 | null 3.919 | gain -0.012 | lexicon 0.02 | 2 s
+   k2 prev proj_below + above prev sign                         cover 41% | single 3.864 | program 3.920 | null 3.918 | gain -0.002 | lexicon 0.04 | 4 s
+   k2 prev proj_below + quarter facing proj_above               cover 55% | single 3.985 | program 3.932 | null 3.917 | gain -0.014 | lexicon 0.03 | 2 s
+   k2 quarter facing proj_below + prev twin whole               cover 70% | single 3.943 | program 3.904 | null 3.928 | gain +0.024 | lexicon 0.06 | 3 s
+   k2 quarter next whole + next facing proj_below               cover 62% | single 3.928 | program 3.916 | null 3.925 | gain +0.009 | lexicon 0.08 | 3 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 62% | single 3.955 | program 3.929 | null 3.919 | gain -0.009 | lexicon 0.04 | 2 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 64% | single 3.928 | program 3.933 | null 3.920 | gain -0.013 | lexicon 0.03 | 3 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 57% | single 3.939 | program 3.926 | null 3.922 | gain -0.003 | lexicon 0.04 | 3 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 54% | single 3.920 | program 3.934 | null 3.922 | gain -0.012 | lexicon 0.05 | 2 s
+   k2 quarter quarter proj_below + next twin whole              cover 70% | single 3.933 | program 3.906 | null 3.921 | gain +0.014 | lexicon 0.05 | 3 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 58% | single 3.913 | program 3.922 | null 3.920 | gain -0.002 | lexicon 0.04 | 3 s
+   k2 quarter whole + quarter prev proj_below                   cover 62% | single 3.946 | program 3.921 | null 3.921 | gain -0.000 | lexicon 0.06 | 2 s
+   k2 · proj_below + opposite prev proj_below                   cover 59% | single 3.930 | program 3.943 | null 3.919 | gain -0.023 | lexicon 0.05 | 3 s
+   k2 · whole + next facing proj_below                          cover 66% | single 3.946 | program 3.897 | null 3.907 | gain +0.011 | lexicon 0.10 | 3 s
+   k4 above next proj_above + prev quarter whole                cover 43% | single 3.861 | program 3.919 | null 3.921 | gain +0.002 | lexicon 0.15 | 4 s
+PLANT k2 opposite prev proj_above + prev prev proj_below: MISSED, rank 5 of 59 annealed (1492 programs); gain +0.017, vs single +0.122, key letters back 8/16
+done
+
+=== s2 replace F0.5 + errors prevword (d17363)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, scribe's errors 4% of the chunks, 50% of the pieces foreign (manuscript chunks the program does not write at the turn): 248 lines on 6 pages, 2329 words, 43675 glyphs, 12.54 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph, 100% of the words with a turn
+   k2 opposite prev proj_above + prev prev proj_below           cover 76% | offset 8, turn cover 31% | single 4.015 | program 3.900 | null 3.914 | gain +0.015 | lexicon 0.05 | 3 s
+   k1 next next half1                                           cover 48% | offset 0, turn cover 48% | single 3.858 | program 3.886 | null 3.887 | gain +0.002 | lexicon 0.05 | 6 s
+   k2 below opposite whole                                      cover 41% | offset 4, turn cover 39% | single 3.752 | program 3.946 | null 3.927 | gain -0.019 | lexicon 0.05 | 8 s
+   k2 quarter proj_above                                        cover 85% | offset 0, turn cover 85% | single 3.858 | program 3.748 | null 3.805 | gain +0.057 | lexicon 0.07 | 8 s
+   k3 above quarter proj_below                                  cover 93% | offset 1, turn cover 39% | single 3.847 | program 3.973 | null 3.958 | gain -0.015 | lexicon 0.04 | 4 s
+   k3 facing twin whole                                         cover 50% | offset 0, turn cover 50% | single 3.719 | program 3.745 | null 3.767 | gain +0.022 | lexicon 0.09 | 11 s
+   k3 quarter prev sign                                         cover 44% | offset 0, turn cover 44% | single 3.726 | program 3.768 | null 3.742 | gain -0.025 | lexicon 0.08 | 14 s
+   k4 above proj_below                                          cover 46% | offset 0, turn cover 46% | single 3.685 | program 3.850 | null 3.709 | gain -0.141 | lexicon 0.13 | 14 s
+   k1 below facing proj_below + below prev whole                cover 52% | offset 9, turn cover 9% | single 3.844 | program 3.921 | null 3.914 | gain -0.007 | lexicon 0.07 | 3 s
+   k1 below next proj_below + prev prev proj_below              cover 41% | offset 11, turn cover 5% | single 3.886 | program 3.915 | null 3.926 | gain +0.011 | lexicon 0.05 | 6 s
+   k1 below opposite proj_below + prev quarter proj_below       cover 48% | offset 9, turn cover 6% | single 3.901 | program 3.913 | null 3.923 | gain +0.009 | lexicon 0.12 | 5 s
+   k1 below proj_below + below facing proj_above                cover 53% | offset 14, turn cover 7% | single 3.959 | program 3.922 | null 3.921 | gain -0.001 | lexicon 0.08 | 2 s
+   k1 facing below proj_below + next quarter proj_below         cover 40% | offset 1, turn cover 6% | single 3.851 | program 3.909 | null 3.923 | gain +0.013 | lexicon 0.17 | 5 s
+   k1 · whole + facing below proj_below                         cover 41% | offset 8, turn cover 4% | single 3.926 | program 3.916 | null 3.922 | gain +0.006 | lexicon 0.09 | 4 s
+   k2 above below proj_below + next next whole                  cover 47% | offset 3, turn cover 6% | single 3.909 | program 3.911 | null 3.913 | gain +0.002 | lexicon 0.09 | 3 s
+   k2 above below proj_below + quarter prev proj_below          cover 45% | offset 2, turn cover 7% | single 3.908 | program 3.913 | null 3.918 | gain +0.005 | lexicon 0.09 | 3 s
+   k2 above below whole + facing next proj_below                cover 42% | offset 12, turn cover 6% | single 3.840 | program 3.908 | null 3.915 | gain +0.007 | lexicon 0.12 | 4 s
+   k2 below above proj_below + next opposite proj_above         cover 42% | offset 7, turn cover 6% | single 3.946 | program 3.917 | null 3.917 | gain -0.001 | lexicon 0.05 | 3 s
+   k2 below above proj_below + quarter prev whole               cover 59% | offset 8, turn cover 11% | single 3.915 | program 3.914 | null 3.919 | gain +0.005 | lexicon 0.08 | 3 s
+   k2 below next proj_above + facing opposite proj_below        cover 47% | offset 11, turn cover 5% | single 3.857 | program 3.915 | null 3.917 | gain +0.001 | lexicon 0.06 | 3 s
+   k2 below next proj_above + prev prev proj_below              cover 49% | offset 12, turn cover 6% | single 3.910 | program 3.913 | null 3.917 | gain +0.004 | lexicon 0.11 | 3 s
+   k2 below prev proj_above + quarter opposite proj_above       cover 41% | offset 3, turn cover 6% | single 3.871 | program 3.915 | null 3.919 | gain +0.003 | lexicon 0.09 | 4 s
+   k2 facing facing proj_below + twin prev sign                 cover 49% | offset 5, turn cover 9% | single 3.899 | program 3.906 | null 3.909 | gain +0.003 | lexicon 0.06 | 5 s
+   k2 facing next proj_below + next quarter proj_above          cover 67% | offset 8, turn cover 10% | single 3.966 | program 3.913 | null 3.909 | gain -0.004 | lexicon 0.06 | 3 s
+   k2 facing opposite proj_below + next opposite whole          cover 71% | offset 3, turn cover 16% | single 3.948 | program 3.924 | null 3.909 | gain -0.015 | lexicon 0.03 | 3 s
+   k2 facing prev whole + next next proj_below                  cover 65% | offset 3, turn cover 13% | single 3.944 | program 3.905 | null 3.923 | gain +0.018 | lexicon 0.06 | 2 s
+   k2 facing proj_below + below opposite proj_above             cover 42% | offset 1, turn cover 4% | single 3.895 | program 3.913 | null 3.918 | gain +0.006 | lexicon 0.08 | 3 s
+   k2 facing proj_below + quarter twin whole                    cover 71% | offset 2, turn cover 15% | single 3.921 | program 3.918 | null 3.915 | gain -0.002 | lexicon 0.03 | 3 s
+   k2 facing quarter proj_below + facing prev whole             cover 72% | offset 13, turn cover 14% | single 3.928 | program 3.917 | null 3.915 | gain -0.002 | lexicon 0.05 | 3 s
+   k2 next opposite proj_below + next twin whole                cover 70% | offset 3, turn cover 14% | single 3.947 | program 3.899 | null 3.914 | gain +0.015 | lexicon 0.06 | 3 s
+   k2 next opposite whole + next twin proj_above                cover 46% | offset 14, turn cover 7% | single 3.797 | program 3.914 | null 3.921 | gain +0.007 | lexicon 0.31 | 14 s
+   k2 next proj_above + facing opposite proj_below              cover 74% | offset 8, turn cover 12% | single 3.993 | program 3.910 | null 3.915 | gain +0.005 | lexicon 0.04 | 2 s
+   k2 next proj_below + facing above proj_below                 cover 51% | offset 12, turn cover 7% | single 3.909 | program 3.903 | null 3.913 | gain +0.009 | lexicon 0.12 | 3 s
+   k2 opposite facing proj_below + facing opposite whole        cover 68% | offset 7, turn cover 12% | single 3.944 | program 3.911 | null 3.907 | gain -0.004 | lexicon 0.04 | 3 s
+   k2 opposite next proj_below + facing next proj_above         cover 66% | offset 8, turn cover 10% | single 3.994 | program 3.916 | null 3.914 | gain -0.001 | lexicon 0.06 | 3 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 72% | offset 6, turn cover 10% | single 3.954 | program 3.918 | null 3.915 | gain -0.002 | lexicon 0.07 | 2 s
+   k2 opposite opposite proj_below + facing facing whole        cover 71% | offset 3, turn cover 16% | single 3.944 | program 3.893 | null 3.901 | gain +0.008 | lexicon 0.06 | 3 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 70% | offset 0, turn cover 13% | single 3.941 | program 3.917 | null 3.915 | gain -0.003 | lexicon 0.03 | 2 s
+   k2 opposite proj_above + facing opposite proj_below          cover 65% | offset 4, turn cover 10% | single 3.990 | program 3.917 | null 3.915 | gain -0.001 | lexicon 0.05 | 2 s
+   k2 opposite proj_below + quarter whole                       cover 72% | offset 1, turn cover 14% | single 3.950 | program 3.909 | null 3.918 | gain +0.009 | lexicon 0.05 | 3 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 70% | offset 13, turn cover 15% | single 3.924 | program 3.903 | null 3.912 | gain +0.009 | lexicon 0.08 | 4 s
+   k2 opposite twin proj_above + facing quarter proj_above      cover 41% | offset 14, turn cover 8% | single 3.834 | program 3.904 | null 3.922 | gain +0.018 | lexicon 0.12 | 9 s
+   k2 opposite twin whole + facing facing proj_below            cover 64% | offset 3, turn cover 11% | single 3.933 | program 3.918 | null 3.913 | gain -0.005 | lexicon 0.04 | 3 s
+   k2 opposite twin whole + quarter next proj_below             cover 63% | offset 9, turn cover 11% | single 3.923 | program 3.909 | null 3.905 | gain -0.004 | lexicon 0.06 | 3 s
+   k2 prev facing proj_below + twin twin proj_below             cover 71% | offset 3, turn cover 12% | single 3.960 | program 3.922 | null 3.922 | gain +0.001 | lexicon 0.05 | 2 s
+   k2 prev proj_above + next opposite proj_below                cover 72% | offset 11, turn cover 14% | single 4.007 | program 3.926 | null 3.912 | gain -0.014 | lexicon 0.07 | 2 s
+   k2 prev proj_below + above prev sign                         cover 40% | offset 15, turn cover 6% | single 3.906 | program 3.912 | null 3.915 | gain +0.003 | lexicon 0.09 | 3 s
+   k2 prev proj_below + quarter facing proj_above               cover 56% | offset 9, turn cover 8% | single 3.995 | program 3.922 | null 3.913 | gain -0.009 | lexicon 0.04 | 2 s
+   k2 quarter facing proj_below + prev twin whole               cover 71% | offset 3, turn cover 15% | single 3.953 | program 3.895 | null 3.922 | gain +0.027 | lexicon 0.05 | 3 s
+   k2 quarter next whole + next facing proj_below               cover 62% | offset 2, turn cover 12% | single 3.933 | program 3.909 | null 3.910 | gain +0.001 | lexicon 0.07 | 3 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 62% | offset 1, turn cover 9% | single 3.965 | program 3.921 | null 3.916 | gain -0.005 | lexicon 0.06 | 3 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 65% | offset 7, turn cover 12% | single 3.939 | program 3.923 | null 3.915 | gain -0.007 | lexicon 0.04 | 3 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 58% | offset 4, turn cover 11% | single 3.933 | program 3.913 | null 3.911 | gain -0.002 | lexicon 0.05 | 3 s
+   k2 quarter proj_below + next twin proj_above                 cover 40% | offset 14, turn cover 6% | single 3.886 | program 3.903 | null 3.917 | gain +0.014 | lexicon 0.23 | 4 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 54% | offset 9, turn cover 10% | single 3.926 | program 3.927 | null 3.919 | gain -0.008 | lexicon 0.04 | 2 s
+   k2 quarter quarter proj_below + next twin whole              cover 71% | offset 12, turn cover 15% | single 3.943 | program 3.898 | null 3.912 | gain +0.015 | lexicon 0.06 | 3 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 58% | offset 12, turn cover 9% | single 3.934 | program 3.914 | null 3.914 | gain +0.000 | lexicon 0.07 | 3 s
+   k2 quarter whole + quarter prev proj_below                   cover 63% | offset 12, turn cover 10% | single 3.958 | program 3.913 | null 3.916 | gain +0.003 | lexicon 0.06 | 2 s
+   k2 · proj_below + opposite prev proj_below                   cover 60% | offset 5, turn cover 13% | single 3.933 | program 3.936 | null 3.917 | gain -0.019 | lexicon 0.04 | 4 s
+   k2 · whole + next facing proj_below                          cover 67% | offset 3, turn cover 13% | single 3.946 | program 3.882 | null 3.892 | gain +0.010 | lexicon 0.11 | 3 s
+   k4 above next proj_above + prev quarter whole                cover 44% | offset 3, turn cover 4% | single 3.869 | program 3.918 | null 3.916 | gain -0.002 | lexicon 0.14 | 4 s
+PLANT k2 opposite prev proj_above + prev prev proj_below: MISSED, rank 4 of 61 annealed (1492 programs); gain +0.015, vs single +0.115, key letters back 8/16
+done
+
+=== s2 insert F0.7 coverage (cut at 7200 s) (373b88)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, 70% of the pieces foreign (insert: manuscript chunks the program does not write at the turn): 248 lines on 6 pages, 2355 words, 149064 glyphs, 40.55 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn per pageline
+   k2 opposite prev proj_above + prev prev proj_below           cover 73% | single 3.949 | program 3.898 | null 3.921 | gain +0.023 | lexicon 0.07 | 8 s
+   k1 next next half1                                           cover 46% | single 3.769 | program 3.875 | null 3.877 | gain +0.001 | lexicon 0.05 | 22 s
+   k2 quarter proj_above                                        cover 84% | single 3.795 | program 3.715 | null 3.797 | gain +0.082 | lexicon 0.08 | 31 s
+   k3 above quarter proj_below                                  cover 91% | single 3.834 | program 3.995 | null 3.983 | gain -0.012 | lexicon 0.03 | 17 s
+   k3 facing twin whole                                         cover 47% | single 3.716 | program 3.738 | null 3.768 | gain +0.031 | lexicon 0.08 | 41 s
+   k3 quarter prev sign                                         cover 41% | single 3.676 | program 3.770 | null 3.735 | gain -0.035 | lexicon 0.09 | 51 s
+   k4 above proj_below                                          cover 46% | single 3.697 | program 3.874 | null 3.689 | gain -0.184 | lexicon 0.13 | 48 s
+   k1 below facing proj_below + below prev whole                cover 55% | single 3.904 | program 3.931 | null 3.923 | gain -0.009 | lexicon 0.03 | 10 s
+   k1 below next proj_below + prev prev proj_below              cover 43% | single 3.851 | program 3.919 | null 3.921 | gain +0.002 | lexicon 0.13 | 14 s
+   k1 below opposite proj_below + prev quarter proj_below       cover 51% | single 3.846 | program 3.920 | null 3.922 | gain +0.002 | lexicon 0.18 | 18 s
+   k1 below proj_below + below facing proj_above                cover 55% | single 3.900 | program 3.925 | null 3.921 | gain -0.004 | lexicon 0.04 | 7 s
+   k1 facing below proj_below + next quarter proj_below         cover 44% | single 3.848 | program 3.920 | null 3.921 | gain +0.000 | lexicon 0.18 | 12 s
+   k2 above below proj_below + next next whole                  cover 48% | single 3.889 | program 3.917 | null 3.921 | gain +0.004 | lexicon 0.11 | 10 s
+   k2 above below proj_below + quarter prev proj_below          cover 44% | single 3.901 | program 3.925 | null 3.921 | gain -0.004 | lexicon 0.07 | 9 s
+   k2 above below whole + facing next proj_below                cover 42% | single 3.888 | program 3.918 | null 3.920 | gain +0.003 | lexicon 0.11 | 12 s
+   k2 below above proj_below + next opposite proj_above         cover 41% | single 3.913 | program 3.923 | null 3.920 | gain -0.003 | lexicon 0.04 | 10 s
+   k2 below above proj_below + quarter prev whole               cover 61% | single 3.907 | program 3.922 | null 3.925 | gain +0.003 | lexicon 0.07 | 9 s
+   k2 below next proj_above + facing opposite proj_below        cover 47% | single 3.833 | program 3.923 | null 3.920 | gain -0.003 | lexicon 0.11 | 9 s
+   k2 below next proj_above + prev prev proj_below              cover 50% | single 3.888 | program 3.923 | null 3.920 | gain -0.003 | lexicon 0.15 | 9 s
+   k2 below prev proj_above + quarter opposite proj_above       cover 43% | single 3.884 | program 3.922 | null 3.920 | gain -0.002 | lexicon 0.08 | 10 s
+   k2 facing facing proj_below + twin prev sign                 cover 46% | single 3.844 | program 3.912 | null 3.916 | gain +0.005 | lexicon 0.06 | 15 s
+   k2 facing next proj_below + next quarter proj_above          cover 67% | single 3.942 | program 3.920 | null 3.917 | gain -0.003 | lexicon 0.07 | 7 s
+   k2 facing opposite proj_below + next opposite whole          cover 73% | single 3.913 | program 3.934 | null 3.926 | gain -0.008 | lexicon 0.03 | 9 s
+   k2 facing prev whole + next next proj_below                  cover 67% | single 3.931 | program 3.919 | null 3.924 | gain +0.006 | lexicon 0.04 | 8 s
+   k2 facing proj_below + below opposite proj_above             cover 43% | single 3.862 | program 3.920 | null 3.920 | gain -0.000 | lexicon 0.17 | 10 s
+   k2 facing proj_below + quarter twin whole                    cover 72% | single 3.916 | program 3.932 | null 3.932 | gain -0.000 | lexicon 0.03 | 9 s
+   k2 facing quarter proj_below + facing prev whole             cover 74% | single 3.894 | program 3.934 | null 3.921 | gain -0.013 | lexicon 0.05 | 9 s
+   k2 next opposite proj_below + next twin whole                cover 71% | single 3.915 | program 3.906 | null 3.924 | gain +0.018 | lexicon 0.07 | 9 s
+   k2 next opposite whole + next twin proj_above                cover 50% | single 3.838 | program 3.920 | null 3.920 | gain +0.000 | lexicon 0.22 | 30 s
+   k2 next proj_above + facing opposite proj_below              cover 73% | single 3.942 | program 3.926 | null 3.921 | gain -0.005 | lexicon 0.04 | 7 s
+   k2 next proj_below + facing above proj_below                 cover 54% | single 3.903 | program 3.917 | null 3.924 | gain +0.007 | lexicon 0.16 | 9 s
+   k2 opposite facing proj_below + facing opposite whole        cover 70% | single 3.924 | program 3.928 | null 3.927 | gain -0.001 | lexicon 0.05 | 9 s
+   k2 opposite next proj_below + facing next proj_above         cover 66% | single 3.939 | program 3.926 | null 3.923 | gain -0.003 | lexicon 0.05 | 7 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 72% | single 3.931 | program 3.932 | null 3.926 | gain -0.006 | lexicon 0.04 | 7 s
+   k2 opposite opposite proj_below + facing facing whole        cover 73% | single 3.908 | program 3.909 | null 3.913 | gain +0.004 | lexicon 0.06 | 11 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 71% | single 3.904 | program 3.926 | null 3.932 | gain +0.006 | lexicon 0.05 | 9 s
+   k2 opposite prev proj_below + prev twin proj_below           cover 40% | single 3.820 | program 3.909 | null 3.920 | gain +0.011 | lexicon 0.22 | 26 s
+   k2 opposite proj_above + facing opposite proj_below          cover 66% | single 3.935 | program 3.924 | null 3.919 | gain -0.006 | lexicon 0.06 | 8 s
+   k2 opposite proj_below + quarter whole                       cover 72% | single 3.901 | program 3.921 | null 3.925 | gain +0.004 | lexicon 0.05 | 9 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 72% | single 3.909 | program 3.925 | null 3.932 | gain +0.006 | lexicon 0.05 | 11 s
+   k2 opposite twin proj_above + facing quarter proj_above      cover 44% | single 3.822 | program 3.912 | null 3.920 | gain +0.009 | lexicon 0.11 | 21 s
+   k2 opposite twin whole + facing facing proj_below            cover 65% | single 3.899 | program 3.922 | null 3.921 | gain -0.001 | lexicon 0.06 | 8 s
+   k2 opposite twin whole + quarter next proj_below             cover 65% | single 3.925 | program 3.917 | null 3.915 | gain -0.002 | lexicon 0.06 | 8 s
+   k2 prev facing proj_below + twin twin proj_below             cover 70% | single 3.903 | program 3.930 | null 3.928 | gain -0.002 | lexicon 0.04 | 7 s
+   k2 prev proj_above + next opposite proj_below                cover 72% | single 3.948 | program 3.927 | null 3.920 | gain -0.007 | lexicon 0.04 | 7 s
+   k2 prev proj_below + above prev sign                         cover 40% | single 3.889 | program 3.923 | null 3.920 | gain -0.004 | lexicon 0.05 | 11 s
+   k2 prev proj_below + quarter facing proj_above               cover 57% | single 3.931 | program 3.928 | null 3.918 | gain -0.010 | lexicon 0.06 | 7 s
+   stopped on request between programs, checkpoint saved
+
+=== s2 insert F0.7 + errors prevword (cut at 7200 s) (d4892e)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, scribe's errors 4% of the chunks, 70% of the pieces foreign (insert: manuscript chunks the program does not write at the turn): 248 lines on 6 pages, 2331 words, 145808 glyphs, 42.74 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph, 100% of the words with a turn
+   k2 opposite prev proj_above + prev prev proj_below           cover 73% | offset 8, turn cover 19% | single 3.947 | program 3.896 | null 3.917 | gain +0.021 | lexicon 0.08 | 7 s
+   k1 next next half1                                           cover 45% | offset 0, turn cover 45% | single 3.789 | program 3.877 | null 3.884 | gain +0.006 | lexicon 0.05 | 20 s
+   k2 quarter proj_above                                        cover 84% | offset 0, turn cover 84% | single 3.759 | program 3.709 | null 3.797 | gain +0.088 | lexicon 0.07 | 25 s
+   k3 above quarter proj_below                                  cover 91% | offset 1, turn cover 37% | single 3.847 | program 3.943 | null 3.949 | gain +0.006 | lexicon 0.05 | 14 s
+   k3 facing twin whole                                         cover 48% | offset 0, turn cover 48% | single 3.679 | program 3.748 | null 3.770 | gain +0.022 | lexicon 0.07 | 37 s
+   k3 quarter prev sign                                         cover 41% | offset 0, turn cover 41% | single 3.702 | program 3.776 | null 3.745 | gain -0.031 | lexicon 0.08 | 53 s
+   k4 above proj_below                                          cover 46% | offset 0, turn cover 46% | single 3.700 | program 3.875 | null 3.701 | gain -0.174 | lexicon 0.14 | 46 s
+   k1 below facing proj_below + below prev whole                cover 56% | offset 16, turn cover 11% | single 3.886 | program 3.924 | null 3.913 | gain -0.010 | lexicon 0.04 | 9 s
+   k1 below next proj_below + prev prev proj_below              cover 43% | offset 7, turn cover 6% | single 3.892 | program 3.915 | null 3.921 | gain +0.006 | lexicon 0.10 | 15 s
+   k1 below opposite proj_below + prev quarter proj_below       cover 51% | offset 14, turn cover 7% | single 3.798 | program 3.913 | null 3.922 | gain +0.008 | lexicon 0.18 | 19 s
+   k1 below proj_below + below facing proj_above                cover 54% | offset 1, turn cover 8% | single 3.890 | program 3.918 | null 3.916 | gain -0.002 | lexicon 0.09 | 7 s
+   k1 facing below proj_below + next quarter proj_below         cover 44% | offset 1, turn cover 8% | single 3.848 | program 3.912 | null 3.920 | gain +0.008 | lexicon 0.19 | 15 s
+   k1 · whole + facing below proj_below                         cover 40% | offset 5, turn cover 3% | single 3.909 | program 3.915 | null 3.918 | gain +0.003 | lexicon 0.13 | 9 s
+   k2 above below proj_below + next next whole                  cover 49% | offset 7, turn cover 7% | single 3.898 | program 3.910 | null 3.916 | gain +0.005 | lexicon 0.15 | 11 s
+   k2 above below proj_below + quarter prev proj_below          cover 44% | offset 2, turn cover 7% | single 3.887 | program 3.911 | null 3.920 | gain +0.009 | lexicon 0.10 | 9 s
+   k2 above below whole + facing next proj_below                cover 43% | offset 12, turn cover 6% | single 3.882 | program 3.909 | null 3.915 | gain +0.006 | lexicon 0.22 | 12 s
+   k2 below above proj_below + next opposite proj_above         cover 41% | offset 7, turn cover 6% | single 3.923 | program 3.917 | null 3.919 | gain +0.002 | lexicon 0.06 | 11 s
+   k2 below above proj_below + quarter prev whole               cover 62% | offset 12, turn cover 12% | single 3.879 | program 3.914 | null 3.919 | gain +0.005 | lexicon 0.07 | 9 s
+   k2 below next proj_above + facing opposite proj_below        cover 48% | offset 13, turn cover 5% | single 3.891 | program 3.921 | null 3.919 | gain -0.001 | lexicon 0.12 | 8 s
+   k2 below next proj_above + prev prev proj_below              cover 51% | offset 11, turn cover 7% | single 3.911 | program 3.908 | null 3.918 | gain +0.009 | lexicon 0.15 | 7 s
+   k2 below prev proj_above + quarter opposite proj_above       cover 43% | offset 3, turn cover 6% | single 3.850 | program 3.919 | null 3.917 | gain -0.001 | lexicon 0.20 | 12 s
+   k2 facing facing proj_below + twin prev sign                 cover 46% | offset 9, turn cover 8% | single 3.918 | program 3.908 | null 3.912 | gain +0.004 | lexicon 0.06 | 17 s
+   k2 facing next proj_below + next quarter proj_above          cover 67% | offset 8, turn cover 10% | single 3.941 | program 3.915 | null 3.913 | gain -0.002 | lexicon 0.06 | 9 s
+   k2 facing opposite proj_below + next opposite whole          cover 73% | offset 2, turn cover 16% | single 3.909 | program 3.926 | null 3.915 | gain -0.012 | lexicon 0.03 | 10 s
+   k2 facing prev whole + next next proj_below                  cover 67% | offset 3, turn cover 13% | single 3.893 | program 3.909 | null 3.913 | gain +0.004 | lexicon 0.07 | 8 s
+   k2 facing proj_below + below opposite proj_above             cover 43% | offset 1, turn cover 4% | single 3.886 | program 3.916 | null 3.918 | gain +0.002 | lexicon 0.06 | 10 s
+   k2 facing proj_below + quarter twin whole                    cover 72% | offset 2, turn cover 15% | single 3.907 | program 3.925 | null 3.913 | gain -0.012 | lexicon 0.04 | 8 s
+   k2 facing quarter proj_below + facing prev whole             cover 75% | offset 13, turn cover 15% | single 3.906 | program 3.922 | null 3.911 | gain -0.010 | lexicon 0.04 | 9 s
+   k2 next opposite proj_below + next twin whole                cover 72% | offset 3, turn cover 15% | single 3.910 | program 3.898 | null 3.914 | gain +0.016 | lexicon 0.06 | 13 s
+   k2 next opposite whole + next twin proj_above                cover 51% | offset 14, turn cover 8% | single 3.869 | program 3.915 | null 3.920 | gain +0.005 | lexicon 0.36 | 49 s
+   k2 next proj_above + facing opposite proj_below              cover 73% | offset 8, turn cover 12% | single 3.944 | program 3.915 | null 3.917 | gain +0.002 | lexicon 0.04 | 7 s
+   k2 next proj_below + facing above proj_below                 cover 54% | offset 12, turn cover 8% | single 3.884 | program 3.908 | null 3.912 | gain +0.004 | lexicon 0.16 | 9 s
+   k2 opposite facing proj_below + facing opposite whole        cover 71% | offset 7, turn cover 13% | single 3.927 | program 3.919 | null 3.915 | gain -0.004 | lexicon 0.03 | 9 s
+   k2 opposite next proj_below + facing next proj_above         cover 67% | offset 8, turn cover 10% | single 3.939 | program 3.918 | null 3.914 | gain -0.004 | lexicon 0.05 | 8 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 73% | offset 6, turn cover 10% | single 3.922 | program 3.923 | null 3.921 | gain -0.002 | lexicon 0.04 | 7 s
+   k2 opposite opposite proj_below + facing facing whole        cover 74% | offset 3, turn cover 16% | single 3.909 | program 3.894 | null 3.900 | gain +0.006 | lexicon 0.07 | 11 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 71% | offset 3, turn cover 14% | single 3.924 | program 3.916 | null 3.918 | gain +0.002 | lexicon 0.04 | 9 s
+   k2 opposite prev proj_below + prev twin proj_below           cover 40% | offset 14, turn cover 6% | single 3.797 | program 3.905 | null 3.914 | gain +0.009 | lexicon 0.24 | 31 s
+   k2 opposite proj_above + facing opposite proj_below          cover 66% | offset 7, turn cover 10% | single 3.915 | program 3.923 | null 3.915 | gain -0.008 | lexicon 0.06 | 9 s
+   k2 opposite proj_below + quarter whole                       cover 73% | offset 1, turn cover 15% | single 3.921 | program 3.916 | null 3.918 | gain +0.003 | lexicon 0.04 | 8 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 73% | offset 13, turn cover 17% | single 3.886 | program 3.911 | null 3.915 | gain +0.004 | lexicon 0.06 | 10 s
+   k2 opposite twin proj_above + facing quarter proj_above      cover 45% | offset 14, turn cover 10% | single 3.872 | program 3.909 | null 3.920 | gain +0.011 | lexicon 0.08 | 28 s
+   k2 opposite twin whole + facing facing proj_below            cover 65% | offset 3, turn cover 11% | single 3.906 | program 3.920 | null 3.915 | gain -0.005 | lexicon 0.06 | 8 s
+   k2 opposite twin whole + quarter next proj_below             cover 65% | offset 12, turn cover 11% | single 3.906 | program 3.909 | null 3.906 | gain -0.004 | lexicon 0.04 | 9 s
+   k2 prev facing proj_below + twin twin proj_below             cover 70% | offset 3, turn cover 12% | single 3.931 | program 3.928 | null 3.924 | gain -0.004 | lexicon 0.04 | 8 s
+   k2 prev proj_above + next opposite proj_below                cover 72% | offset 11, turn cover 11% | single 3.942 | program 3.925 | null 3.917 | gain -0.008 | lexicon 0.05 | 7 s
+   k2 prev proj_below + above prev sign                         cover 41% | offset 15, turn cover 6% | single 3.852 | program 3.915 | null 3.916 | gain +0.001 | lexicon 0.07 | 14 s
+   k2 prev proj_below + quarter facing proj_above               cover 57% | offset 9, turn cover 9% | single 3.941 | program 3.925 | null 3.913 | gain -0.012 | lexicon 0.04 | 8 s
+   k2 quarter facing proj_below + prev twin whole               cover 73% | offset 2, turn cover 15% | single 3.918 | program 3.896 | null 3.916 | gain +0.020 | lexicon 0.09 | 10 s
+   k2 quarter next whole + next facing proj_below               cover 64% | offset 9, turn cover 12% | single 3.914 | program 3.905 | null 3.911 | gain +0.006 | lexicon 0.07 | 9 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 61% | offset 1, turn cover 10% | single 3.924 | program 3.924 | null 3.917 | gain -0.007 | lexicon 0.05 | 8 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 65% | offset 7, turn cover 12% | single 3.918 | program 3.928 | null 3.918 | gain -0.009 | lexicon 0.05 | 7 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 57% | offset 4, turn cover 11% | single 3.918 | program 3.916 | null 3.918 | gain +0.002 | lexicon 0.06 | 8 s
+   k2 quarter prev proj_below + twin above whole                cover 41% | offset 14, turn cover 6% | single 3.824 | program 3.908 | null 3.920 | gain +0.013 | lexicon 0.35 | 238 s
+   k2 quarter proj_below + next twin proj_above                 cover 42% | offset 14, turn cover 7% | single 3.875 | program 3.905 | null 3.918 | gain +0.013 | lexicon 0.23 | 15 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 55% | offset 12, turn cover 12% | single 3.913 | program 3.933 | null 3.919 | gain -0.014 | lexicon 0.03 | 8 s
+   k2 quarter quarter proj_below + next twin whole              cover 73% | offset 12, turn cover 16% | single 3.912 | program 3.900 | null 3.911 | gain +0.010 | lexicon 0.07 | 12 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 59% | offset 12, turn cover 9% | single 3.912 | program 3.920 | null 3.916 | gain -0.004 | lexicon 0.06 | 9 s
+   k2 quarter twin proj_above + facing quarter proj_above       cover 42% | offset 13, turn cover 7% | single 3.853 | program 3.913 | null 3.920 | gain +0.007 | lexicon 0.09 | 501 s
+   k2 quarter whole + quarter prev proj_below                   cover 65% | offset 12, turn cover 10% | single 3.915 | program 3.915 | null 3.919 | gain +0.004 | lexicon 0.06 | 7 s
+   k2 · proj_below + opposite prev proj_below                   cover 61% | offset 5, turn cover 13% | single 3.925 | program 3.940 | null 3.915 | gain -0.025 | lexicon 0.03 | 9 s
+   k2 · whole + next facing proj_below                          cover 68% | offset 3, turn cover 13% | single 3.919 | program 3.883 | null 3.903 | gain +0.019 | lexicon 0.12 | 10 s
+   stopped on request between programs, checkpoint saved
+
+=== s2 msh F0 coverage (e06056)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, in the manuscript's shape (its words' lengths in pieces, one plain text across them): 248 lines on 6 pages, 2354 words, 17979 glyphs, 5.54 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn per pageline
+   k2 opposite prev proj_above + prev prev proj_below           cover 98% | single 4.256 | program 3.335 | null 3.919 | gain +0.584 | lexicon 0.49 | 2 s
+   k1 next next half1                                           cover 56% | single 3.804 | program 3.866 | null 3.857 | gain -0.009 | lexicon 0.08 | 4 s
+   k1 twin prev sign                                            cover 43% | single 3.745 | program 3.773 | null 3.717 | gain -0.056 | lexicon 0.08 | 11 s
+   k2 below opposite whole                                      cover 42% | single 3.746 | program 4.020 | null 3.991 | gain -0.029 | lexicon 0.04 | 5 s
+   k2 opposite above sign                                       cover 46% | single 3.853 | program 3.774 | null 3.715 | gain -0.060 | lexicon 0.09 | 12 s
+   k2 quarter proj_above                                        cover 88% | single 3.923 | program 3.855 | null 3.813 | gain -0.042 | lexicon 0.05 | 5 s
+   k3 above quarter proj_below                                  cover 97% | single 3.857 | program 4.010 | null 4.013 | gain +0.003 | lexicon 0.05 | 3 s
+   k3 facing twin whole                                         cover 55% | single 3.833 | program 3.749 | null 3.760 | gain +0.011 | lexicon 0.09 | 8 s
+   k3 quarter prev sign                                         cover 50% | single 3.840 | program 3.755 | null 3.751 | gain -0.004 | lexicon 0.09 | 10 s
+   k4 above proj_below                                          cover 45% | single 3.697 | program 3.750 | null 3.741 | gain -0.009 | lexicon 0.16 | 8 s
+   k1 below facing proj_below + below prev whole                cover 42% | single 3.968 | program 3.930 | null 3.931 | gain +0.000 | lexicon 0.07 | 2 s
+   k1 below proj_below + below facing proj_above                cover 50% | single 4.011 | program 3.928 | null 3.928 | gain -0.000 | lexicon 0.11 | 1 s
+   k1 · whole + facing below proj_below                         cover 46% | single 3.967 | program 3.926 | null 3.930 | gain +0.004 | lexicon 0.13 | 2 s
+   k2 above below proj_below + next next whole                  cover 44% | single 3.952 | program 3.915 | null 3.919 | gain +0.004 | lexicon 0.14 | 2 s
+   k2 above below proj_below + quarter prev proj_below          cover 45% | single 3.919 | program 3.920 | null 3.918 | gain -0.002 | lexicon 0.07 | 2 s
+   k2 below above proj_below + next opposite proj_above         cover 42% | single 3.968 | program 3.918 | null 3.916 | gain -0.001 | lexicon 0.09 | 2 s
+   k2 below above proj_below + quarter prev whole               cover 48% | single 3.934 | program 3.918 | null 3.921 | gain +0.003 | lexicon 0.06 | 2 s
+   k2 below next proj_above + facing opposite proj_below        cover 44% | single 3.887 | program 3.921 | null 3.919 | gain -0.002 | lexicon 0.10 | 2 s
+   k2 below next proj_above + prev prev proj_below              cover 45% | single 3.947 | program 3.925 | null 3.919 | gain -0.006 | lexicon 0.00 | 2 s
+   k2 facing facing proj_below + twin prev sign                 cover 54% | single 3.961 | program 3.910 | null 3.909 | gain -0.001 | lexicon 0.09 | 3 s
+   k2 facing next proj_below + next quarter proj_above          cover 67% | single 4.079 | program 3.916 | null 3.913 | gain -0.003 | lexicon 0.08 | 2 s
+   k2 facing opposite proj_below + next opposite whole          cover 61% | single 3.980 | program 3.928 | null 3.928 | gain +0.000 | lexicon 0.05 | 2 s
+   k2 facing prev whole + next next proj_below                  cover 60% | single 3.981 | program 3.921 | null 3.926 | gain +0.004 | lexicon 0.05 | 2 s
+   k2 facing proj_below + quarter twin whole                    cover 65% | single 3.959 | program 3.915 | null 3.920 | gain +0.006 | lexicon 0.09 | 2 s
+   k2 facing quarter proj_below + facing prev whole             cover 63% | single 4.001 | program 3.922 | null 3.922 | gain -0.000 | lexicon 0.05 | 2 s
+   k2 next opposite proj_below + next twin whole                cover 62% | single 3.997 | program 3.903 | null 3.919 | gain +0.016 | lexicon 0.09 | 2 s
+   k2 next proj_above + facing opposite proj_below              cover 76% | single 4.104 | program 3.915 | null 3.919 | gain +0.004 | lexicon 0.06 | 1 s
+   k2 next proj_below + facing above proj_below                 cover 44% | single 3.899 | program 3.913 | null 3.920 | gain +0.007 | lexicon 0.14 | 2 s
+   k2 opposite facing proj_below + facing opposite whole        cover 60% | single 3.970 | program 3.925 | null 3.924 | gain -0.001 | lexicon 0.02 | 2 s
+   k2 opposite next proj_below + facing next proj_above         cover 63% | single 4.075 | program 3.916 | null 3.920 | gain +0.005 | lexicon 0.02 | 2 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 70% | single 4.036 | program 3.927 | null 3.927 | gain +0.000 | lexicon 0.02 | 1 s
+   k2 opposite opposite proj_below + facing facing whole        cover 62% | single 3.963 | program 3.910 | null 3.909 | gain -0.001 | lexicon 0.05 | 2 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 62% | single 3.998 | program 3.916 | null 3.923 | gain +0.007 | lexicon 0.05 | 2 s
+   k2 opposite proj_above + facing opposite proj_below          cover 66% | single 4.077 | program 3.921 | null 3.916 | gain -0.005 | lexicon 0.04 | 1 s
+   k2 opposite proj_below + quarter whole                       cover 64% | single 3.975 | program 3.917 | null 3.921 | gain +0.003 | lexicon 0.04 | 2 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 61% | single 3.991 | program 3.921 | null 3.924 | gain +0.004 | lexicon 0.05 | 2 s
+   k2 opposite twin whole + facing facing proj_below            cover 60% | single 3.937 | program 3.924 | null 3.921 | gain -0.004 | lexicon 0.07 | 2 s
+   k2 opposite twin whole + quarter next proj_below             cover 58% | single 3.948 | program 3.918 | null 3.919 | gain +0.002 | lexicon 0.07 | 2 s
+   k2 prev facing proj_below + twin twin proj_below             cover 70% | single 3.987 | program 3.926 | null 3.925 | gain -0.001 | lexicon 0.06 | 2 s
+   k2 prev proj_above + next opposite proj_below                cover 73% | single 4.124 | program 3.929 | null 3.918 | gain -0.010 | lexicon 0.04 | 2 s
+   k2 prev proj_below + quarter facing proj_above               cover 49% | single 4.071 | program 3.926 | null 3.916 | gain -0.010 | lexicon 0.02 | 2 s
+   k2 quarter facing proj_below + prev twin whole               cover 62% | single 3.981 | program 3.902 | null 3.926 | gain +0.024 | lexicon 0.07 | 2 s
+   k2 quarter next whole + next facing proj_below               cover 57% | single 3.980 | program 3.913 | null 3.927 | gain +0.014 | lexicon 0.06 | 2 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 67% | single 4.060 | program 3.923 | null 3.921 | gain -0.002 | lexicon 0.03 | 2 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 64% | single 3.987 | program 3.941 | null 3.924 | gain -0.016 | lexicon 0.03 | 2 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 53% | single 3.968 | program 3.927 | null 3.920 | gain -0.007 | lexicon 0.04 | 2 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 51% | single 3.995 | program 3.926 | null 3.922 | gain -0.003 | lexicon 0.02 | 2 s
+   k2 quarter quarter proj_below + next twin whole              cover 62% | single 3.984 | program 3.907 | null 3.921 | gain +0.014 | lexicon 0.08 | 2 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 56% | single 3.945 | program 3.921 | null 3.920 | gain -0.001 | lexicon 0.04 | 2 s
+   k2 quarter whole + quarter prev proj_below                   cover 57% | single 3.988 | program 3.922 | null 3.917 | gain -0.005 | lexicon 0.05 | 2 s
+   k2 · proj_below + opposite prev proj_below                   cover 57% | single 3.999 | program 3.943 | null 3.919 | gain -0.025 | lexicon 0.03 | 2 s
+   k2 · whole + next facing proj_below                          cover 63% | single 4.011 | program 3.893 | null 3.902 | gain +0.009 | lexicon 0.08 | 2 s
+PLANT k2 opposite prev proj_above + prev prev proj_below: FOUND, rank 1 of 52 annealed (1492 programs); gain +0.584, vs single +0.921, key letters back 16/16
+done
+
+=== s2 msh F0 + errors prevword (cb330c)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, scribe's errors 4% of the chunks, in the manuscript's shape (its words' lengths in pieces, one plain text across them): 248 lines on 6 pages, 2324 words, 17100 glyphs, 4.76 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph, 100% of the words with a turn
+   k2 opposite prev proj_above + prev prev proj_below           cover 98% | offset 8, turn cover 93% | single 4.217 | program 3.334 | null 3.915 | gain +0.581 | lexicon 0.45 | 1 s
+   k1 next next half1                                           cover 55% | offset 0, turn cover 55% | single 3.833 | program 3.841 | null 3.854 | gain +0.013 | lexicon 0.07 | 3 s
+   k1 twin prev sign                                            cover 45% | offset 0, turn cover 45% | single 3.740 | program 3.770 | null 3.720 | gain -0.050 | lexicon 0.10 | 8 s
+   k2 below opposite whole                                      cover 43% | offset 0, turn cover 41% | single 3.728 | program 3.944 | null 3.929 | gain -0.014 | lexicon 0.04 | 4 s
+   k2 opposite above sign                                       cover 47% | offset 0, turn cover 47% | single 3.846 | program 3.763 | null 3.721 | gain -0.043 | lexicon 0.05 | 9 s
+   k2 quarter proj_above                                        cover 87% | offset 0, turn cover 87% | single 3.898 | program 3.828 | null 3.814 | gain -0.015 | lexicon 0.07 | 4 s
+   k3 above quarter proj_below                                  cover 97% | offset 0, turn cover 43% | single 3.803 | program 3.953 | null 3.960 | gain +0.007 | lexicon 0.05 | 2 s
+   k3 facing twin whole                                         cover 57% | offset 0, turn cover 57% | single 3.813 | program 3.747 | null 3.764 | gain +0.017 | lexicon 0.09 | 6 s
+   k3 quarter prev sign                                         cover 50% | offset 0, turn cover 50% | single 3.824 | program 3.752 | null 3.745 | gain -0.008 | lexicon 0.09 | 7 s
+   k4 above proj_below                                          cover 45% | offset 0, turn cover 45% | single 3.688 | program 3.748 | null 3.751 | gain +0.003 | lexicon 0.15 | 7 s
+   k1 below facing proj_below + below prev whole                cover 42% | offset 8, turn cover 7% | single 3.901 | program 3.923 | null 3.920 | gain -0.003 | lexicon 0.07 | 1 s
+   k1 below proj_below + below facing proj_above                cover 48% | offset 7, turn cover 7% | single 4.020 | program 3.921 | null 3.929 | gain +0.009 | lexicon 0.09 | 1 s
+   k1 · whole + facing below proj_below                         cover 46% | offset 8, turn cover 5% | single 3.956 | program 3.918 | null 3.932 | gain +0.013 | lexicon 0.06 | 1 s
+   k2 above below proj_below + next next whole                  cover 45% | offset 15, turn cover 6% | single 3.880 | program 3.909 | null 3.913 | gain +0.004 | lexicon 0.06 | 1 s
+   k2 above below proj_below + quarter prev proj_below          cover 44% | offset 9, turn cover 7% | single 3.906 | program 3.913 | null 3.918 | gain +0.006 | lexicon 0.07 | 1 s
+   k2 below above proj_below + next opposite proj_above         cover 41% | offset 6, turn cover 6% | single 3.992 | program 3.912 | null 3.915 | gain +0.003 | lexicon 0.04 | 1 s
+   k2 below above proj_below + quarter prev whole               cover 48% | offset 12, turn cover 10% | single 3.897 | program 3.915 | null 3.910 | gain -0.005 | lexicon 0.07 | 1 s
+   k2 below next proj_above + facing opposite proj_below        cover 44% | offset 11, turn cover 6% | single 3.880 | program 3.908 | null 3.915 | gain +0.007 | lexicon 0.07 | 1 s
+   k2 below next proj_above + prev prev proj_below              cover 46% | offset 8, turn cover 6% | single 3.888 | program 3.918 | null 3.916 | gain -0.001 | lexicon 0.02 | 1 s
+   k2 facing facing proj_below + twin prev sign                 cover 53% | offset 5, turn cover 11% | single 3.957 | program 3.899 | null 3.913 | gain +0.014 | lexicon 0.07 | 2 s
+   k2 facing next proj_below + next quarter proj_above          cover 65% | offset 10, turn cover 10% | single 4.061 | program 3.911 | null 3.909 | gain -0.002 | lexicon 0.02 | 1 s
+   k2 facing opposite proj_below + next opposite whole          cover 63% | offset 5, turn cover 14% | single 3.962 | program 3.908 | null 3.901 | gain -0.008 | lexicon 0.03 | 1 s
+   k2 facing prev whole + next next proj_below                  cover 58% | offset 4, turn cover 12% | single 3.978 | program 3.917 | null 3.916 | gain -0.001 | lexicon 0.04 | 1 s
+   k2 facing proj_below + quarter twin whole                    cover 66% | offset 2, turn cover 14% | single 3.997 | program 3.903 | null 3.910 | gain +0.008 | lexicon 0.05 | 1 s
+   k2 facing quarter proj_below + facing prev whole             cover 64% | offset 5, turn cover 12% | single 3.990 | program 3.911 | null 3.906 | gain -0.005 | lexicon 0.04 | 1 s
+   k2 next opposite proj_below + next twin whole                cover 63% | offset 13, turn cover 14% | single 3.996 | program 3.893 | null 3.905 | gain +0.012 | lexicon 0.09 | 1 s
+   k2 next proj_above + facing opposite proj_below              cover 77% | offset 8, turn cover 12% | single 4.076 | program 3.896 | null 3.911 | gain +0.015 | lexicon 0.12 | 1 s
+   k2 next proj_below + facing above proj_below                 cover 43% | offset 12, turn cover 6% | single 3.948 | program 3.900 | null 3.913 | gain +0.013 | lexicon 0.11 | 2 s
+   k2 opposite facing proj_below + facing opposite whole        cover 61% | offset 3, turn cover 11% | single 3.959 | program 3.918 | null 3.906 | gain -0.012 | lexicon 0.05 | 1 s
+   k2 opposite next proj_below + facing next proj_above         cover 62% | offset 5, turn cover 10% | single 4.078 | program 3.907 | null 3.906 | gain -0.001 | lexicon 0.03 | 1 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 69% | offset 6, turn cover 10% | single 4.006 | program 3.915 | null 3.913 | gain -0.002 | lexicon 0.06 | 1 s
+   k2 opposite opposite proj_below + facing facing whole        cover 63% | offset 2, turn cover 14% | single 3.951 | program 3.888 | null 3.903 | gain +0.015 | lexicon 0.06 | 2 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 62% | offset 13, turn cover 13% | single 3.989 | program 3.903 | null 3.915 | gain +0.012 | lexicon 0.06 | 1 s
+   k2 opposite proj_above + facing opposite proj_below          cover 63% | offset 4, turn cover 10% | single 4.076 | program 3.914 | null 3.913 | gain -0.001 | lexicon 0.06 | 1 s
+   k2 opposite proj_below + quarter whole                       cover 65% | offset 3, turn cover 13% | single 3.969 | program 3.900 | null 3.910 | gain +0.010 | lexicon 0.03 | 1 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 62% | offset 14, turn cover 12% | single 3.976 | program 3.910 | null 3.915 | gain +0.005 | lexicon 0.05 | 1 s
+   k2 opposite twin whole + facing facing proj_below            cover 60% | offset 3, turn cover 11% | single 3.958 | program 3.918 | null 3.909 | gain -0.009 | lexicon 0.05 | 1 s
+   k2 opposite twin whole + quarter next proj_below             cover 58% | offset 9, turn cover 12% | single 3.983 | program 3.902 | null 3.907 | gain +0.005 | lexicon 0.04 | 1 s
+   k2 prev facing proj_below + twin twin proj_below             cover 70% | offset 1, turn cover 10% | single 4.005 | program 3.911 | null 3.917 | gain +0.006 | lexicon 0.08 | 1 s
+   k2 prev proj_above + next opposite proj_below                cover 73% | offset 11, turn cover 22% | single 4.118 | program 3.919 | null 3.909 | gain -0.011 | lexicon 0.06 | 1 s
+   k2 prev proj_below + quarter facing proj_above               cover 49% | offset 5, turn cover 8% | single 4.070 | program 3.916 | null 3.915 | gain -0.001 | lexicon 0.09 | 1 s
+   k2 quarter facing proj_below + prev twin whole               cover 63% | offset 3, turn cover 13% | single 3.985 | program 3.898 | null 3.915 | gain +0.017 | lexicon 0.10 | 1 s
+   k2 quarter next whole + next facing proj_below               cover 57% | offset 2, turn cover 12% | single 3.983 | program 3.907 | null 3.911 | gain +0.003 | lexicon 0.04 | 1 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 66% | offset 3, turn cover 10% | single 4.049 | program 3.915 | null 3.914 | gain -0.001 | lexicon 0.06 | 1 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 62% | offset 7, turn cover 13% | single 4.000 | program 3.919 | null 3.916 | gain -0.003 | lexicon 0.06 | 1 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 55% | offset 7, turn cover 11% | single 3.974 | program 3.916 | null 3.907 | gain -0.009 | lexicon 0.04 | 1 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 49% | offset 9, turn cover 9% | single 3.987 | program 3.920 | null 3.914 | gain -0.006 | lexicon 0.06 | 1 s
+   k2 quarter quarter proj_below + next twin whole              cover 63% | offset 4, turn cover 14% | single 3.970 | program 3.892 | null 3.903 | gain +0.012 | lexicon 0.07 | 1 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 55% | offset 3, turn cover 11% | single 3.946 | program 3.911 | null 3.907 | gain -0.004 | lexicon 0.07 | 1 s
+   k2 quarter whole + quarter prev proj_below                   cover 57% | offset 8, turn cover 11% | single 3.951 | program 3.911 | null 3.911 | gain +0.000 | lexicon 0.02 | 1 s
+   k2 · proj_below + opposite prev proj_below                   cover 57% | offset 6, turn cover 13% | single 3.939 | program 3.919 | null 3.909 | gain -0.010 | lexicon 0.04 | 1 s
+   k2 · whole + next facing proj_below                          cover 63% | offset 3, turn cover 14% | single 3.984 | program 3.884 | null 3.895 | gain +0.012 | lexicon 0.06 | 1 s
+PLANT k2 opposite prev proj_above + prev prev proj_below: FOUND, rank 1 of 52 annealed (1492 programs); gain +0.581, vs single +0.882, key letters back 15/16
+done
+
+=== s2 msh insert F0.7 coverage (473e74)
+the language latin enciphered by k2 opposite prev proj_above + prev prev proj_below, 70% of the pieces foreign (insert: manuscript chunks the program does not write at the turn), in the manuscript's shape (its words' lengths in pieces, one plain text across them): 248 lines on 6 pages, 2355 words, 13914 glyphs, 2.98 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1492 in this shard; language latin; 20000 moves per program, turn per pageline
+   k2 opposite prev proj_above + prev prev proj_below           cover 65% | single 4.189 | program 3.850 | null 3.912 | gain +0.062 | lexicon 0.18 | 1 s
+   k1 next next half1                                           cover 46% | single 3.799 | program 3.881 | null 3.898 | gain +0.017 | lexicon 0.06 | 2 s
+   k2 quarter proj_above                                        cover 82% | single 3.843 | program 3.743 | null 3.809 | gain +0.066 | lexicon 0.07 | 3 s
+   k3 above quarter proj_below                                  cover 90% | single 3.860 | program 3.996 | null 3.973 | gain -0.023 | lexicon 0.03 | 2 s
+   k3 facing twin whole                                         cover 48% | single 3.761 | program 3.754 | null 3.778 | gain +0.024 | lexicon 0.08 | 4 s
+   k3 quarter prev sign                                         cover 42% | single 3.786 | program 3.775 | null 3.749 | gain -0.026 | lexicon 0.08 | 6 s
+   k4 above proj_below                                          cover 43% | single 3.766 | program 3.858 | null 3.726 | gain -0.132 | lexicon 0.14 | 5 s
+   k1 below facing proj_below + below prev whole                cover 47% | single 3.942 | program 3.930 | null 3.930 | gain -0.000 | lexicon 0.05 | 1 s
+   k1 below opposite proj_below + prev quarter proj_below       cover 42% | single 3.888 | program 3.926 | null 3.936 | gain +0.009 | lexicon 0.06 | 2 s
+   k1 below proj_below + below facing proj_above                cover 44% | single 3.978 | program 3.929 | null 3.931 | gain +0.002 | lexicon 0.04 | 1 s
+   k2 above below proj_below + next next whole                  cover 41% | single 3.930 | program 3.912 | null 3.916 | gain +0.004 | lexicon 0.09 | 1 s
+   k2 below above proj_below + quarter prev whole               cover 52% | single 3.931 | program 3.918 | null 3.921 | gain +0.003 | lexicon 0.03 | 1 s
+   k2 below next proj_above + facing opposite proj_below        cover 40% | single 3.899 | program 3.916 | null 3.919 | gain +0.002 | lexicon 0.04 | 1 s
+   k2 below next proj_above + prev prev proj_below              cover 42% | single 3.958 | program 3.918 | null 3.917 | gain -0.002 | lexicon 0.06 | 1 s
+   k2 facing facing proj_below + twin prev sign                 cover 41% | single 3.927 | program 3.914 | null 3.915 | gain +0.001 | lexicon 0.04 | 3 s
+   k2 facing next proj_below + next quarter proj_above          cover 57% | single 4.084 | program 3.913 | null 3.913 | gain +0.000 | lexicon 0.05 | 1 s
+   k2 facing opposite proj_below + next opposite whole          cover 61% | single 3.989 | program 3.921 | null 3.923 | gain +0.002 | lexicon 0.03 | 2 s
+   k2 facing prev whole + next next proj_below                  cover 57% | single 3.990 | program 3.909 | null 3.920 | gain +0.012 | lexicon 0.09 | 1 s
+   k2 facing proj_below + quarter twin whole                    cover 62% | single 3.994 | program 3.917 | null 3.920 | gain +0.003 | lexicon 0.07 | 2 s
+   k2 facing quarter proj_below + facing prev whole             cover 63% | single 4.011 | program 3.919 | null 3.920 | gain +0.001 | lexicon 0.02 | 2 s
+   k2 next opposite proj_below + next twin whole                cover 61% | single 4.010 | program 3.905 | null 3.917 | gain +0.012 | lexicon 0.03 | 2 s
+   k2 next opposite whole + next twin proj_above                cover 41% | single 3.819 | program 3.922 | null 3.926 | gain +0.003 | lexicon 0.29 | 3 s
+   k2 next proj_above + facing opposite proj_below              cover 63% | single 4.124 | program 3.916 | null 3.914 | gain -0.002 | lexicon 0.03 | 1 s
+   k2 next proj_below + facing above proj_below                 cover 44% | single 3.975 | program 3.909 | null 3.919 | gain +0.010 | lexicon 0.13 | 1 s
+   k2 opposite facing proj_below + facing opposite whole        cover 59% | single 3.993 | program 3.925 | null 3.915 | gain -0.010 | lexicon 0.08 | 1 s
+   k2 opposite next proj_below + facing next proj_above         cover 58% | single 4.053 | program 3.917 | null 3.916 | gain -0.001 | lexicon 0.05 | 1 s
+   k2 opposite next proj_below + quarter facing proj_below      cover 64% | single 4.032 | program 3.920 | null 3.917 | gain -0.003 | lexicon 0.01 | 1 s
+   k2 opposite opposite proj_below + facing facing whole        cover 62% | single 3.978 | program 3.903 | null 3.907 | gain +0.005 | lexicon 0.03 | 1 s
+   k2 opposite opposite proj_below + prev quarter whole         cover 62% | single 3.985 | program 3.915 | null 3.917 | gain +0.002 | lexicon 0.02 | 1 s
+   k2 opposite proj_above + facing opposite proj_below          cover 55% | single 4.099 | program 3.919 | null 3.917 | gain -0.002 | lexicon 0.06 | 1 s
+   k2 opposite proj_below + quarter whole                       cover 63% | single 4.001 | program 3.918 | null 3.919 | gain +0.001 | lexicon 0.05 | 1 s
+   k2 opposite quarter proj_below + quarter prev whole          cover 62% | single 4.014 | program 3.916 | null 3.921 | gain +0.006 | lexicon 0.08 | 1 s
+   k2 opposite twin whole + facing facing proj_below            cover 56% | single 3.990 | program 3.918 | null 3.916 | gain -0.003 | lexicon 0.05 | 1 s
+   k2 opposite twin whole + quarter next proj_below             cover 56% | single 4.018 | program 3.913 | null 3.908 | gain -0.004 | lexicon 0.07 | 1 s
+   k2 prev facing proj_below + twin twin proj_below             cover 60% | single 4.029 | program 3.924 | null 3.919 | gain -0.005 | lexicon 0.03 | 1 s
+   k2 prev proj_above + next opposite proj_below                cover 62% | single 4.141 | program 3.922 | null 3.916 | gain -0.007 | lexicon 0.02 | 1 s
+   k2 prev proj_below + quarter facing proj_above               cover 47% | single 4.074 | program 3.923 | null 3.915 | gain -0.008 | lexicon 0.05 | 1 s
+   k2 quarter facing proj_below + prev twin whole               cover 62% | single 4.001 | program 3.902 | null 3.928 | gain +0.025 | lexicon 0.06 | 1 s
+   k2 quarter next whole + next facing proj_below               cover 55% | single 3.997 | program 3.910 | null 3.917 | gain +0.008 | lexicon 0.06 | 1 s
+   k2 quarter opposite proj_above + prev opposite proj_below    cover 52% | single 4.039 | program 3.923 | null 3.917 | gain -0.006 | lexicon 0.02 | 1 s
+   k2 quarter opposite proj_below + facing facing proj_below    cover 57% | single 3.991 | program 3.923 | null 3.920 | gain -0.003 | lexicon 0.05 | 1 s
+   k2 quarter opposite proj_below + quarter quarter whole       cover 48% | single 3.983 | program 3.916 | null 3.918 | gain +0.001 | lexicon 0.06 | 1 s
+   k2 quarter proj_below + quarter opposite proj_below          cover 48% | single 3.989 | program 3.925 | null 3.917 | gain -0.008 | lexicon 0.03 | 1 s
+   k2 quarter quarter proj_below + next twin whole              cover 61% | single 3.979 | program 3.902 | null 3.918 | gain +0.016 | lexicon 0.09 | 1 s
+   k2 quarter quarter whole + quarter facing proj_below         cover 51% | single 3.969 | program 3.915 | null 3.914 | gain -0.001 | lexicon 0.08 | 1 s
+   k2 quarter whole + quarter prev proj_below                   cover 55% | single 4.027 | program 3.917 | null 3.916 | gain -0.001 | lexicon 0.07 | 1 s
+   k2 · proj_below + opposite prev proj_below                   cover 54% | single 3.995 | program 3.931 | null 3.917 | gain -0.014 | lexicon 0.05 | 1 s
+   k2 · whole + next facing proj_below                          cover 58% | single 4.022 | program 3.889 | null 3.898 | gain +0.009 | lexicon 0.15 | 1 s
+PLANT k2 opposite prev proj_above + prev prev proj_below: close, rank 2 of 48 annealed (1492 programs); gain +0.062, vs single +0.339, key letters back 13/16
+done
+

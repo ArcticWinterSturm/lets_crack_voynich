@@ -59,6 +59,7 @@ Vyškrtnuto proti textu, jak je psán; po rozdělení slitých slov drží, kde 
 ## Co zůstává ve hře
 
 - **Postup bez čitelného obsahu** ⊘ a **zápis se stavem** ○: viz níže.
+- **Kolo otočené jednou na stránku, indikátorem + krokem nebo posledním znakem slova před** ○ (I140, I141): hrubá síla se skórem s2 nic nepřečetla, ale s2 částečnou šifru nevidí, takže nevyvráceno; skóre s3 kontrolu prošlo, přepočet rukopisu běží.
 - **[RemoteFoxova teorie kola](remotefox_teorie.md)** ○: jako celek neměřeno; vrstvy zvlášť nevyšly (I36, F27, F29, A24), nikdo neměřil význam uvnitř archu.
 - **Přeházení slov v řádku, střed kola jako návod k přeskládání** ○ (F25, F28): u ruky 3 se pořadí od přeházeného neliší víc, než test rozliší.
 - **Písmeno nebo malá jednotka na slovo, zbytek volí písař** ○ (F24, F25, F27, F28): sedí na oblibu archu; proti kapacita a to, že části slova pořadí nenesou. Zbývá tabulka s víc než polovinou nul, měněná po arších.

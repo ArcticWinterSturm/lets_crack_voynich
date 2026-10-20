@@ -133,8 +133,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_km2$'
 title = "hruba · indicator · step −2"
 description = "brute force, indicator sets the turn, -2 clicks per word"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_km2; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_km2; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -143,8 +143,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_km2_rev$'
 title = "hruba · indicator · step −2 · rev"
 description = "brute force, indicator sets the turn, -2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_km2_rev; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_km2_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -153,8 +153,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_km1$'
 title = "hruba · indicator · step −1"
 description = "brute force, indicator sets the turn, -1 click per word"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_km1; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_km1; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -163,8 +163,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_km1_rev$'
 title = "hruba · indicator · step −1 · rev"
 description = "brute force, indicator sets the turn, -1 click per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_km1_rev; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_km1_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -173,8 +173,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k0$'
 title = "hruba · indicator · step 0"
 description = "brute force, indicator sets the turn, 0 clicks per word"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_k0; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_k0; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -183,8 +183,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k0_rev$'
 title = "hruba · indicator · step 0 · rev"
 description = "brute force, indicator sets the turn, 0 clicks per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_k0_rev; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_k0_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -193,8 +193,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k1$'
 title = "hruba · indicator · step +1"
 description = "brute force, indicator sets the turn, +1 click per word"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_k1; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_k1; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -203,8 +203,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k1_rev$'
 title = "hruba · indicator · step +1 · rev"
 description = "brute force, indicator sets the turn, +1 click per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_k1_rev; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_k1_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -213,8 +213,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k2$'
 title = "hruba · indicator · step +2"
 description = "brute force, indicator sets the turn, +2 clicks per word"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_k2; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_k2; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -223,8 +223,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k2_rev$'
 title = "hruba · indicator · step +2 · rev"
 description = "brute force, indicator sets the turn, +2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_k2_rev; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_k2_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -233,8 +233,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k3$'
 title = "hruba · indicator · step +3"
 description = "brute force, indicator sets the turn, +3 clicks per word"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_k3; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_k3; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -243,8 +243,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_ind_k3_rev$'
 title = "hruba · indicator · step +3 · rev"
 description = "brute force, indicator sets the turn, +3 clicks per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag ind_k3_rev; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag ind_k3_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -253,8 +253,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_.*_ind(word)?(_|$)'
 title = "hruba · indicator · other steps"
 description = "brute force, indicator sets the turn (other steps)"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag segment ind or indword with a step or a variant the rows above do not name."
+status = "old"
+note = "Tag segment ind or indword with a step or a variant the rows above do not name. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -263,8 +263,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_km1$'
 title = "hruba · prev word · step −1"
 description = "brute force, last unit of the previous word sets the turn, step -1"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag prevword_km1; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag prevword_km1; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -273,8 +273,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_km1_rev$'
 title = "hruba · prev word · step −1 · rev"
 description = "brute force, last unit of the previous word sets the turn, step -1, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag prevword_km1_rev; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag prevword_km1_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -283,8 +283,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_k0$'
 title = "hruba · prev word · step 0"
 description = "brute force, last unit of the previous word sets the turn, step 0"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag prevword_k0; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag prevword_k0; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -293,8 +293,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_k0_rev$'
 title = "hruba · prev word · step 0 · rev"
 description = "brute force, last unit of the previous word sets the turn, step 0, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag prevword_k0_rev; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag prevword_k0_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -303,8 +303,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_k1$'
 title = "hruba · prev word · step +1"
 description = "brute force, last unit of the previous word sets the turn, step +1"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag prevword_k1; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag prevword_k1; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -313,8 +313,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1_prevword_k1_rev$'
 title = "hruba · prev word · step +1 · rev"
 description = "brute force, last unit of the previous word sets the turn, step +1, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag prevword_k1_rev; cap 1, the manuscript read in the units alphabet."
+status = "old"
+note = "Tag prevword_k1_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -323,8 +323,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_.*_prevword(_|$)'
 title = "hruba · prev word · other steps"
 description = "brute force, last unit of the previous word sets the turn (other steps)"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag segment prevword with a step the rows above do not name."
+status = "old"
+note = "Tag segment prevword with a step the rows above do not name. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -343,8 +343,8 @@ pattern = '^hruba_\d+of\d+_.*_s2_cap1(_|$)'
 title = "hruba · cap1"
 description = "brute force, no homophones"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag shbench_open_s2_cap1: one letter per key cell."
+status = "old"
+note = "Tag shbench_open_s2_cap1: one letter per key cell. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -353,8 +353,8 @@ pattern = '^hruba_\d+of\d+_.*_s2(?:$|_cap2(?:_|$))'
 title = "hruba · cap2"
 description = "brute force, homophones"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag shbench_open_s2_cap2; a tag with s2 and no cap ran as cap 2."
+status = "old"
+note = "Tag shbench_open_s2_cap2; a tag with s2 and no cap ran as cap 2. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
 [[family]]
@@ -415,6 +415,24 @@ writeup = "kostra"
 status = "old"
 
 [[family]]
+id = "kostra_p2v3_check"
+pattern = '^kostra_p2v3_check(_|$)'
+title = "kostra p2v3 · check"
+description = "kostra p2 measure v3 controls: the plant in the manuscript's shape with nulls"
+writeup = "kostra"
+status = "control"
+note = "Measure v3: d = bits per cut letter minus the same on the words shuffled across the lines, against null wheels; no coverage gate. Plant nulls nul<F*100>."
+
+[[family]]
+id = "kostra_p2v3_s8_g24"
+pattern = '^kostra_p2v3_.*_g2-4_._s8(_nul\d+)?(_\d+of\d+)?$'
+title = "kostra p2v3 · small grid · 2-4"
+description = "kostra p2 measure v3 small grid, group 2 to 4, forms B and A"
+writeup = "kostra"
+status = "reads"
+note = "Measure v3 (no 0.5 coverage gate), small grid s8, devices no key fits left out; _NofM: a part of a device by seam."
+
+[[family]]
 id = "kostra_p2e1"
 pattern = '^kostra_p2_?e1(_|$)'
 title = "kostra p2e1"
@@ -460,8 +478,8 @@ pattern = '^kostra_p2v2_.*_g2-4_._s8(_\d+of\d+)?$'
 title = "kostra p2v2 · small grid · 2-4"
 description = "kostra p2 v2 small grid, group 2 to 4"
 writeup = "kostra"
-status = "reads"
-note = "Its inner check passes (13 of 13)."
+status = "old"
+note = "Its inner check passes (13 of 13). Closed 20 Oct 2026: 512 of 512 parts, best manuscript coverage 0.4665 < 0.5, so no configuration was measured (FAKTA I142)."
 
 [[family]]
 id = "kostra_p2v2_s8"

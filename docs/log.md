@@ -287,5 +287,18 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - data indikátoru (`line_initial_units.py`): první jednotka řádku stojí v řadě prstence 2 u 71 až 73 % řádků; zbytek řádku na ní závisí asi 0,003 bitu
 - otočení z posledního znaku předchozího slova: 1 080 úloh a 54 kontrol čeká na běh
 - kostra `_s8`: skupina `word` 298 hotových dílů, vnitřní kontrola na zasazeném textu bity 0 a pokrytí 0 (pravé kolo, nuly i špatné kroky) → díly slabé, nic nevylučují, 203 čekajících nepuštěno; skupina 2 až 4 kontrola 13 ze 13, běží
-- → tvar stroje: pevná tabulka s otočením jednou na stránku rukopis nečte a indikátor s pevným krokem zatím také; o kole to verdikt není (kroky 3 a −2 až −1, obě strany řady a předchozí slovo ještě nedoběhly)
+- → (oprava 20. 10. večer: slabé, skóre s2 částečnou šifru nevidí, I140) tvar stroje: pevná tabulka s otočením jednou na stránku rukopis nečte a indikátor s pevným krokem zatím také; o kole to verdikt není (kroky 3 a −2 až −1, obě strany řady a předchozí slovo ještě nedoběhly)
+
+### 20. 10. 23:14 · Skóre s2 a s3 hrubé síly, kostra g2-4 (lamac_hruba, hruba_score_summary, hruba_s2_family_best, kostra_p2v2_s8_g24_summary)
+
+- s2, program A, replace: F 0,4 rank 1 z 60 (10/16), F 0,5 5 z 59 a 4 z 61, F 0,7 20 z 62, 38 z 60, indikátor useknutý (z řádků 32 z 63); druhý stupeň F 0,7 6/16
+- s2 insert F 0,7 (starý tvar, useknuté 7 200 s): z řádků 2 z 47 a 2 z 62; msh insert F 0,7: s2 2 z 48 (+0,062), s3 1 z 16 (+0,297)
+- bity (insert F 0,7): D 3,919; A píše v otočení 0,185, 3,898 (nula 3,921); `k2 quarter proj_above` 0,837, 3,715 (nula 3,797); bod zlomu (D − 3,715) / (D − 3,289) ≈ 0,32
+- řídké žíhání: pravý klíč 3,924 bitu na kus, žíhaný 3,898, 10/16 při 20 000 i 200 000 tazích
+- tvar plantu: 18,68 glyfu na slovo (starý) proti 4,61 rukopis, msh 7,64 (F 0) a 5,91 (F 0,7)
+- rodiny s2 na rukopisu, 20 × 180 střípků: vs single stránka +0,125 / +0,111, indikátor +0,138 až +0,160, prevword +0,186 až +0,200; na +0,40 nic
+- s3 kontroly: msh F 0 1 z 35 (+0,679, 16/16); nsh s6 F 0,8 2 z 42 (+0,153), F 0,85 1 z 42 (+0,170); s18 F 0,8 1 z 44 (+0,232, 12/16), F 0,85 1 z 43 (+0,262, 10/16)
+- s3 rukopis: s6 7 programů (filtry), max +0,101; nula s6 49 programů −0,038 ± 0,108, max +0,123; s18 nsh 47 programů diff medián +0,006, p90 +0,064, max +0,108
+- kostra s8 g2-4: 512 z 512, 256 zařízení, 334 z 512 větví bez položek, 1 530 konfigurací, pokrytí max 0,4665, měřeno 0, vystupuje 0; kontroly švů 220 ze 476; „stands out“ ve výpisech se jménem `g2-4` patří starým rodinám (p2 v1, p2v2 bez `_s8`)
+- → I140 platí (s2 slepé, rodiny s2 slabé), I141 platí pro kontrolu (rukopis bez verdiktu), I142 nerozhodnuto (nic měřitelného)
 

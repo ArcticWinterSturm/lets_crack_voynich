@@ -114,6 +114,7 @@ Kralyk, 3. 10. (`docs/hypotezy_agenti/kralyk.md`):
 
 ## Kde testy nevidí
 
+- **Program kola, který píše jen část kusů** (hrubá síla, skóre s2, I140): zahozený kus stojí skoro tolik co pokrytý, takže pravý program s méně než ~0,32 kusů v otočení prohraje s tabulkou; program kontroly píše na rukopisu v otočení 0,11 až 0,18 kusů. Rodiny otočení jsou proto netestované, ne vyvrácené; měří se znovu skórem s3 (I141).
 - **Inverzi pravidla:** nahrazená strana v textu není; potvrdit může jen díra v knize, stejná dvojice na dvou místech kola a předpověď z kola na list.
 - **Natočení vnitřního kola řídící méně než desetinu až pětinu slov** (I80); stav závislý na slovech už napsaných (pokus 24); volbu mezi místy téhož znaku (`l` pětkrát ve čtvrtém prstenci); kolo nebo klíč řídící čtvrtinu slov a míň.
 - **Ruku 1** (nejmíň textu, slabý šev; I59). **Znaky k řádkům f66r pod řádkem 66** (devět znaků vedle osmi řádků 73 až 80): nálezy o znaku na okraji na tom visí.

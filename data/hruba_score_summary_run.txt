@@ -1,0 +1,32 @@
+controls: the plant's rank by the ranking score, recomputed from the rows
+section                                                                     rank    gain vs single    diff written  plant line
+s2 replace F0.7 coverage (1cc727)                                          20/62  -0.004    +0.094                  MISSED, rank 20 of 62 annealed (1492 programs); gain -0.004, vs single +0.093, key letters back 0/16
+s2 replace F0.7 + errors indicator (cut by the time limit, no verdict) (35b50b)     32/63  -0.008    +0.088                  (no plant line: run cut)
+s2 replace F0.7 + errors prevword (38d7d1)                                 38/60  -0.011    +0.073                  MISSED, rank 38 of 60 annealed (1492 programs); gain -0.011, vs single +0.073, key letters back 3/16
+s2 replace F0.7 second stage read (1e6 moves) (e81421)                         -  plant not annealed (0 rows)
+s2 replace F0.4 coverage (2798f5)                                           1/60  +0.052    +0.165                  FOUND, rank 1 of 60 annealed (1492 programs); gain +0.052, vs single +0.164, key letters back 10/16
+s2 replace F0.4 + errors prevword (82aac1)                                  1/58  +0.041    +0.145                  FOUND, rank 1 of 58 annealed (1492 programs); gain +0.041, vs single +0.145, key letters back 10/16
+s2 replace F0.5 coverage (3fb45c)                                           5/59  +0.017    +0.122                  MISSED, rank 5 of 59 annealed (1492 programs); gain +0.017, vs single +0.122, key letters back 8/16
+s2 replace F0.5 + errors prevword (d17363)                                  4/61  +0.015    +0.115                  MISSED, rank 4 of 61 annealed (1492 programs); gain +0.015, vs single +0.115, key letters back 8/16
+s2 insert F0.7 coverage (cut at 7200 s) (373b88)                            2/47  +0.023    +0.051                  (no plant line: run cut)
+s2 insert F0.7 + errors prevword (cut at 7200 s) (d4892e)                   2/62  +0.021    +0.051                  (no plant line: run cut)
+s2 msh F0 coverage (e06056)                                                 1/52  +0.584    +0.921                  FOUND, rank 1 of 52 annealed (1492 programs); gain +0.584, vs single +0.921, key letters back 16/16
+s2 msh F0 + errors prevword (cb330c)                                        1/52  +0.581    +0.883                  FOUND, rank 1 of 52 annealed (1492 programs); gain +0.581, vs single +0.882, key letters back 15/16
+s2 msh insert F0.7 coverage (473e74)                                        2/48  +0.062    +0.339                  close, rank 2 of 48 annealed (1492 programs); gain +0.062, vs single +0.339, key letters back 13/16
+s3 msh F0 coverage (efd67c)                                                 1/35  +0.679    +0.921            5325  FOUND, rank 1 of 35 annealed (1492 programs); gain +0.679, vs single +0.921, key letters back 16/16
+s3 msh F0 + errors prevword (3c68b1)                                        1/34  +0.657    +0.883            5126  FOUND, rank 1 of 34 annealed (1492 programs); gain +0.657, vs single +0.882, key letters back 15/16
+s3 msh insert F0.7 coverage (e18cf8)                                        1/16  +0.297    +0.339            1520  FOUND, rank 1 of 16 annealed (1492 programs); gain +0.297, vs single +0.339, key letters back 13/16
+s3 word F0 coverage (519f80)                                                1/54  +0.663    +0.698           12672  FOUND, rank 1 of 54 annealed (1492 programs); gain +0.663, vs single +0.698, key letters back 16/16
+s3 word insert F0.4 coverage (81f879)                                       1/60  +0.381    +0.195           11744  FOUND, rank 1 of 60 annealed (1492 programs); gain +0.381, vs single +0.195, key letters back 14/16
+s3 nsh msh insert F0.8 coverage s6 (51756a)                                 2/42  +0.133    +0.263  +0.153    1031  close, rank 2 of 42 annealed (1492 programs); gain +0.133, vs single +0.263, key letters back 8/16
+s3 nsh msh insert F0.85 coverage s6 (49beb5)                                1/42  +0.145    +0.260  +0.170     870  FOUND, rank 1 of 42 annealed (1492 programs); gain +0.145, vs single +0.260, key letters back 7/16
+s3 nsh msh insert F0.8 coverage s18 (676eca)                                1/44  +0.223    +0.115  +0.232    3426  FOUND, rank 1 of 44 annealed (1492 programs); gain +0.223, vs single +0.115, key letters back 12/16
+s3 nsh msh insert F0.85 coverage s18 (59c10c)                               1/43  +0.191    +0.101  +0.262    2833  FOUND, rank 1 of 43 annealed (1492 programs); gain +0.191, vs single +0.100, key letters back 10/16
+
+manuscript and null: the ranking statistic over the annealed programs
+s3 manuscript s6 (d54e20): 7 programs, gain per written piece
+   mean -0.113, sd 0.269, median -0.019, p90 +0.087, max +0.101 (k4 above proj_below, written 4508)
+s3 null: the s6 sample's words shuffled across its pages (a41a2b): 49 programs, gain per written piece
+   mean -0.038, sd 0.108, median -0.029, p90 +0.052, max +0.123 (k4 above proj_below, written 4508)
+s3 nsh manuscript s18 (4ade48): 47 programs, diff (gain less the shuffled text's gain)
+   mean +0.002, sd 0.051, median +0.006, p90 +0.064, max +0.108 (k2 next proj_below + facing above proj_below, written 1331)

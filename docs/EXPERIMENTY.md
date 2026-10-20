@@ -1460,6 +1460,50 @@ Otázka: najdou patra kostry zasazenou šifru i po přechodu na čtení znaků p
 
 **Soubory:** `scripts/kostra.py`, `scripts/kostra_fingerprints.py`, `scripts/kostra_unwind.py`, `scripts/kostra_alphabet.py`, `scripts/fingerprints.py`, `tests/test_fingerprints_units.py`, `tests/test_kostra_unwind.py`, `data/kostra_checks_units_run.txt`, `data/kostra_p1_jobs.txt`, `data/kostra_p2v2_jobs.txt`, `data/kostra_p3v2_jobs.txt`, FAKTA I139.
 
+### Skóre s2 hrubé síly nevidí částečnou šifru (I140)
+
+Otázka: najde stupeň 1 hrubé síly se skórem s2 (bity na kus včetně ceny zahozeného kusu, pořadí podle menšího ze zisků nad nulou a nad čtením bez kola) zasazený program, který v otočení píše jen část kusů rukopisu, jak to dělají vítězové na rukopisu? Kontrola = latina zašifrovaná programem `k2 opposite prev proj_above + prev prev proj_below` (dál A), 6 stránek ruky 23, střípek 1 492 programů, 20 000 tahů; podíl F kusů jsou cizí kusy rukopisu, které program v otočení nenapíše: buď nahradí písmeno (replace), nebo se vloží mezi písmena a text zůstane celý (insert).
+
+**Výsledek: platí, s2 je na částečnou šifru slepé.** Replace F 0,4: A rank 1 z 60 (vs single +0,164, 10/16 písmen klíče); F 0,5: rank 5 z 59 a 4 z 61 (prevword); F 0,7: rank 20 z 62 (otočení na stránku), 38 z 60 (prevword), indikátor useknutý limitem (z řádků 32 z 63), druhý stupeň vrátí 6/16 písmen a nic nečte. Insert F 0,7 (useknuto po 7 200 s): z řádků rank 2 z 47 a 2 z 62; v podobě rukopisu s2 rank 2 z 48 (zisk +0,062, vs single +0,339), s3 rank 1 z 16 (zisk +0,297). Proč: zahozený kus stojí D = 3,919 bitu; A píše v otočení 0,185 kusů a má 3,898 bitu na kus (nula 3,921), tabulkový `k2 quarter proj_above` píše 0,837 kusů a má 3,715 (nula 3,797), protože krátký pokrytý kus s volným klíčem stojí jen o ~0,2 bitu míň než D. Pravý program, který píše méně než (D − 3,715) / (D − 3,289) ≈ 0,32 kusů v otočení, tedy nevyhraje ani s pravým klíčem (3,289 = písmena na napsaný kus s pravým klíčem); A na rukopisu píše v otočení 0,112 (stránka) a 0,181 (prevword) kusů. Žíhání řídký signál nedohledá: pravý klíč 3,924 bitu na kus, žíhaný 3,898 (lepší skóre než pravda), 10/16 písmen, 20 000 i 200 000 tahů stejně. Plant měl navíc špatný tvar: jedno latinské slovo na slovo rukopisu dává 18,68 glyfu na slovo proti 4,61 v rukopisu (4,52 u prevword); v podobě rukopisu (délky slov v kusech, jeden latinský proud přes hranice slov) 7,64 při F 0 a 5,91 při F 0,7.
+
+**Důsledek:** všechny rodiny s2 na rukopisu jsou **slabé** a nic nevylučují: otočení jednou na stránku `cap1` a `cap2`, indikátor + krok `k0` až `k3`, `km1`, `km2` a jejich `rev`, otočení z posledního znaku předchozího slova `k0`, `k1`, `km1` a jejich `rev` (20 rodin, každá 180 střípků hotových; nejlepší vs single: stránka +0,125 (`cap1`) a +0,111 (`cap2`), indikátor +0,138 až +0,160, prevword +0,186 až +0,200; žádný program na prahu čtení +0,40). Zápisy, které z nich vyvozovaly „nic nepřečetlo“, jsou opravené ([hrubá síla](rodiny/hruba_sila.md)).
+
+**Meze:** jeden zasazený program, latina, 6 stránek, jeden střípek; F = podíl cizích kusů je model písaře, ne měření; dva běhy insert useknuté (pořadí spočítané z řádků, které stihly).
+
+**Soubory:** `scripts/lamac_hruba.py`, `scripts/hruba_score_summary.py`, `scripts/hruba_s2_family_best.py`, `data/hruba_s2_controls_run.txt`, `data/hruba_s2_diag_run.txt` (rozbor bitů, tvar plantu, pokrytí podle F, řídké žíhání; skripty diagnostiky nejsou v repu), `data/hruba_score_summary_run.txt`, `data/hruba_s2_family_best_run.txt`, [rodina hrubá síla](rodiny/hruba_sila.md), FAKTA I140.
+
+### Skóre s3 proti zamíchanému textu najde částečnou šifru (I141)
+
+Otázka: najde skóre s3 zasazenou částečnou šifru v podobě rukopisu a jak vypadá rukopis proti nule? **s3** = zisk na napsaný kus: písmena na kus, který program v otočení napíše, proti nule s týmiž kusy přeskupenými (pokrytí se vyruší, zahozený kus se nepočítá); **nsh** = zisk s3 minus zisk téhož programu na textu se slovy zamíchanými přes řádky (diff); **msh** = plant v podobě rukopisu (délky slov v kusech z rukopisu, jeden latinský proud přes hranice slov); s6 / s18 = vzorek 6 / 18 stránek ruky 23. Kód: commity 0a6d2236 (s3, msh), 830ba1ab (nsh, relativní min-written), 1ad52391 (rodiny s3).
+
+| kontrola (latina, program A) | s2 | s3 |
+|---|---|---|
+| msh F 0, otočení na stránku | rank 1 z 52, zisk +0,584, 16/16 | rank 1 z 35, +0,679, 16/16 |
+| msh F 0 + 4 % chyb, prevword | rank 1 z 52, +0,581, 15/16 | rank 1 z 34, +0,657, 15/16 |
+| msh insert F 0,7 | rank 2 z 48, +0,062, 13/16 | rank 1 z 16, +0,297 (1 520 zapsaných kusů), 13/16 |
+| s3 nsh, msh insert F 0,8, s6 | | rank 2 z 42, diff +0,153 (1 031 kusů), 8/16 |
+| s3 nsh, msh insert F 0,85, s6 | | rank 1 z 42, diff +0,170 (870), 7/16 |
+| s3 nsh, msh insert F 0,8, s18 | | rank 1 z 44, diff +0,232 (3 426), 12/16 |
+| s3 nsh, msh insert F 0,85, s18 | | rank 1 z 43, diff +0,262 (2 833), 10/16 |
+
+Rukopis: s6 (střípek 1/75): pokrytí < 0,4 vyřadí 1 440 z 1 492 programů, z 52 zbylých zapíše aspoň 1 000 kusů 7, nejlepší zisk +0,101; program A by na rukopisu zapsal jen 638 kusů. Nula (slova s6 zamíchaná přes stránky, min-written 300): 49 programů, zisk průměr −0,038, sd 0,108, max +0,123, tedy rukopis ≈ nula. s18 nsh: 47 programů, diff průměr +0,002, sd 0,051, medián +0,006, p90 +0,064, max +0,108; zasazená šifra při F 0,8 a 0,85 dává +0,232 a +0,262.
+
+**Výsledek: platí pro kontrolu** (s3 nsh na 18 stránkách najde částečnou šifru tvaru rukopisu na prvním místě, s2 ne); **rukopis bez verdiktu**: přepočet rodin prevword s3 nsh s18 běží. Pravidlo kandidáta: odlehlá hodnota proti rozložení diff celé rodiny (skoro všechno v ní je bez signálu), ne pevný práh; +0,18 samo nestačí, protože rodina má desítky tisíc zažíhaných programů a maximum náhody vyjde výš (vícenásobné srovnání). Kandidát platí, až když se zopakuje na druhé půlce rukopisu (střídavé stránky).
+
+**Meze:** jeden zasazený program, latina; na 6 stránkách je plant při F 0,8 jen druhý, proto 18 stránek; klíč se vrací jen zčásti (7 až 12 z 16 písmen při F 0,8 a 0,85); nula nsh drží slova, ne šev mezi nimi.
+
+**Soubory:** `scripts/lamac_hruba.py` (`--score s3`, `--null-text shuffled`, `--plant-shape manuscript`), `scripts/hruba_score_summary.py`, `data/hruba_s3_controls_run.txt`, `data/hruba_s3_manuscript_run.txt`, `data/hruba_score_summary_run.txt`, `data/hruba_s3_prevword_jobs.txt`, [rodina hrubá síla](rodiny/hruba_sila.md), FAKTA I141.
+
+### Patro 2 kostry na malé mřížce, skupina 2 až 4 (I142)
+
+Otázka: rozvine se rukopis na místa kola některým zařízením kostry (skupina 2 až 4 písmen na slovo, podoba B, otočení po slově, malá mřížka `_s8`: 5 podob švu, kroky 0 až 4, 17, 34, 51, 5 nul) lépe než na zamíchaných kolech? Míra v2: konfigurace je měřená, když rozseká aspoň 0,5 slov rukopisu, a vystupuje, když je měřená a má méně bitů na písmeno než každá nula. Součet z checkpointů rodiny `kostra_p2v2_s8_g24` po jednom.
+
+**Výsledek: nerozhodnuto, nic měřitelného.** 512 z 512 dílů hotových (256 zařízení), 334 z 512 větví nemá dost píšících položek, 1 530 konfigurací rukopisu; nejvyšší pokrytí 0,4665 (`k2c34copy3proj_belowrnearest`, bez švu, krok 0), žádná konfigurace nedosáhla 0,5, takže měřená není žádná a „vystupuje“ 0. Souhrnné řádky dílů je přesto značí „ruled out“ (1 206, kontrola švu prošla) nebo „weak“ (324, kontrola neprošla), protože souhrn pokrytí nebere v úvahu; obě skupiny jsou neměřené. Kontroly švů v dílech: 220 ze 476 prošlo. Počty „stands out“ ve výpisech se jménem `g2-4` patří jiným rodinám (stará patra `lamac_kostra_p2_*` s mírou v1, stará mřížka p2v2 bez tagu `_s8`, spojená zařízení `kostra_p2v2_join_*`), ne téhle.
+
+**Meze:** mřížka o skupině 2 až 4 nerozhodne: zařízení rozsekají nejvýš 0,4665 slov rukopisu; jen podoba B, otočení po slově, 5 nul (p nejméně 1/6); patro 3 nad tím nemá co číst.
+
+**Soubory:** `scripts/kostra_unwind.py` (`verdict_v2`, `print_summary`), `scripts/kostra_p2v2_s8_g24_summary.py`, `data/kostra_p2v2_s8_g24_summary_run.txt`, `data/kostra_p2v2_jobs.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I142.
+
 ### Patro 2 kostry, zařízení spojené z kusů (I133)
 
 **Staženo 19. 10. 2026** ([FAKTA N20](FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim); RemoteFox ukončil větev bran a testů tvaru): test chtěl část slova jako jednu položku kola, sousední dvojici nebo pevné skupiny kusů, nebo četl rukopis jedním čtením na knihu; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola. Čísla níž zůstávají jako data, ne verdikt.
