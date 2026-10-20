@@ -277,3 +277,15 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - patro 2 v2 bez pokuty: 13 ze 13 passed, zasazený 3,23 až 3,93 bitu, nuly 4,02 až 4,54, síla 100 % (seamrevov80 75 %)
 - patro 3: 10 ze 13 passed, písmen správně 44 až 57 %; neprošly seamfwdpr100 (7 %), seamrevov100 (33 %), seamnone (44 %, ne pod nulami)
 - → I139 platí; patro 1 se jako síto vynechává (síla 11 až 12 %), p2v2 `--all` a p3v2 s příponou `_sb` do fronty za hrubou sílu
+
+### 20. 10. 08:28 · Noční výsledky hrubé síly a kostry `_s8` (lamac_hruba, lamac_hruba_read, kostra_unwind; denní update stránek)
+
+- kontroly se zasazeným programem `k3 prev whole + next next proj_above`, 9 jazyků: stupeň 1 rank 1 zhruba z 50; stupeň 2 `cap1` 16 až 19 z 19 písmen, `cap2` 5 až 16 z 19 (homofony ztratí g, f, h)
+- otočení jednou na stránku, `cap1` i `cap2`, 9 jazyků: po vyřazení 4 996 programů bez závislosti na otočení nejlepší zisk nad čtením bez kola +0,125 (`cap2` +0,111), čelo `k2 proj_below + proj_above` (tvar kusů); zasazený program +0,59 až +0,96
+- kandidát `k4 opposite proj_above` (střední francouzština, +0,14): druhý stupeň „iii iii iii s“; program má 20 kusů a na otočení nezáleží, je to pevná tabulka; výběr pro stupeň 2 odteď bez takových programů a podle zisku nad čtením bez kola
+- indikátor + krok po kusu: kontroly se 4 % písařských chyb 102 ze 102 rank 1 z 46 až 55, zisk nad čtením bez kola +0,51 až +0,85 (jiné programy nejvýš +0,06), 15 až 19 z 19 písmen; rukopis kroky 0 až 2 hotové po 180 úlohách, krok 3 má 103 ze 180, nejlepší +0,160 (17 kusů, podezřelé), jinak +0,12 až +0,14, pod prahem 0,40
+- data indikátoru (`line_initial_units.py`): první jednotka řádku stojí v řadě prstence 2 u 71 až 73 % řádků; zbytek řádku na ní závisí asi 0,003 bitu
+- otočení z posledního znaku předchozího slova: 1 080 úloh a 54 kontrol čeká na běh
+- kostra `_s8`: skupina `word` 298 hotových dílů, vnitřní kontrola na zasazeném textu bity 0 a pokrytí 0 (pravé kolo, nuly i špatné kroky) → díly slabé, nic nevylučují, 203 čekajících nepuštěno; skupina 2 až 4 kontrola 13 ze 13, běží
+- → tvar stroje: pevná tabulka s otočením jednou na stránku rukopis nečte a indikátor s pevným krokem zatím také; o kole to verdikt není (kroky 3 a −2 až −1, obě strany řady a předchozí slovo ještě nedoběhly)
+

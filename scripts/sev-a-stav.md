@@ -1,6 +1,6 @@
 # Scripty: Šev a stav
 
-42 scriptů (šev mezi slovy, stav, klíč po slovech); 40× měření, 2× obrázek. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+43 scriptů (šev mezi slovy, stav, klíč po slovech); 41× měření, 2× obrázek. Stav k 20. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
 | script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
@@ -46,3 +46,4 @@
 | `scripts/tie_by_distance.py` | měření | Mění se pořadí slov v řádku oproti pořadí řeči? Měří vazbu častých typů slov podle vzdálenosti uvnitř řádku bez švu proti nulám a kontrolám (jazyk, tabulková šifra, prohození ve dvojicích). | přepis, period/*.txt, table_cipher_bench | data/tie_by_distance_run.txt | F25, F26 | 3 |
 | `scripts/type_neighbours.py` | měření | Mají časté typy slov vlastní sousedy nad švem, a nese je slovo, nebo jeho tvar? Měří vazbu typu na slovo vpravo v řádku proti nulám zachovávajícím šev. | přepis, word_parts, table_cipher_bench | data/type_neighbours_run.txt | F23 | 4 |
 | `scripts/word_joints.py` | měření | Je skutečná mezera před jádrem dalšího slova? Vzájemná informace částí slova (předpona, jádro, přípona) uvnitř slova a přes mezeru, jazyky A a B, jak psáno a opatrně rozříznuto. | přepis, word_parts, unglued | data/word_joints_run.txt | D19 |  |
+| `scripts/line_initial_units.py` | měření | První jednotka řádku v abecedě jednotek jako indikátor otočení (20. 10.): jak často stojí v řadě prstence 2, jak se liší od první jednotky slova uvnitř řádku a závisí na ní zbytek řádku; totéž pro poslední jednotku slova (pravidlo předchozího slova); nula přeházené začátky uvnitř stránky. | corpus, canon_alphabet | data/line_initial_units_run.txt | – |  |

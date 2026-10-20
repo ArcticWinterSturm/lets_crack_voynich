@@ -189,9 +189,29 @@ def active_rows(page: str) -> list[str]:
 
 
 FAMILY_SAMPLES = {
-    "hruba_plant": ["hruba_plant_1of75_latin_shbench_open_s2_cap1", "hruba_plant_1of75_latin_shbench_open_s2_cap2", "hruba_plant_1of75_latin_shbench_open_s2_cap1_ind_k2"],
-    "hruba_ind": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_k2", "hruba_3of20_latin_shbench_open_s2_cap1_indword_k2"],
-    "hruba_prevword": ["hruba_3of20_latin_shbench_open_s2_cap1_prevword_km1"],
+    "hruba_plant_ind": ["hruba_plant_1of75_latin_shbench_open_s2_cap1_ind_k2", "hruba_plant_1of75_latin_shbench_open_s2_cap1_ind_km1_rev"],
+    "hruba_plant_prevword": ["hruba_plant_1of75_latin_shbench_open_s2_cap1_prevword_k0"],
+    "hruba_plant": ["hruba_plant_1of75_latin_shbench_open_s2_cap1", "hruba_plant_1of75_latin_shbench_open_s2_cap2", "hruba_plant_1of75_latin_shbench_open_s2"],
+    "hruba_ind_km2": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_km2"],
+    "hruba_ind_km2_rev": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_km2_rev"],
+    "hruba_ind_km1": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_km1"],
+    "hruba_ind_km1_rev": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_km1_rev"],
+    "hruba_ind_k0": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_k0"],
+    "hruba_ind_k0_rev": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_k0_rev"],
+    "hruba_ind_k1": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_k1"],
+    "hruba_ind_k1_rev": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_k1_rev"],
+    "hruba_ind_k2": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_k2"],
+    "hruba_ind_k2_rev": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_k2_rev"],
+    "hruba_ind_k3": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_k3"],
+    "hruba_ind_k3_rev": ["hruba_3of20_latin_shbench_open_s2_cap1_ind_k3_rev"],
+    "hruba_ind": ["hruba_3of20_latin_shbench_open_s2_cap1_indword_k2", "hruba_3of20_latin_shbench_open_s2_cap1_ind_k5"],
+    "hruba_prevword_km1": ["hruba_3of20_latin_shbench_open_s2_cap1_prevword_km1"],
+    "hruba_prevword_km1_rev": ["hruba_3of20_latin_shbench_open_s2_cap1_prevword_km1_rev"],
+    "hruba_prevword_k0": ["hruba_3of20_latin_shbench_open_s2_cap1_prevword_k0"],
+    "hruba_prevword_k0_rev": ["hruba_3of20_latin_shbench_open_s2_cap1_prevword_k0_rev"],
+    "hruba_prevword_k1": ["hruba_3of20_latin_shbench_open_s2_cap1_prevword_k1"],
+    "hruba_prevword_k1_rev": ["hruba_3of20_latin_shbench_open_s2_cap1_prevword_k1_rev"],
+    "hruba_prevword": ["hruba_3of20_latin_shbench_open_s2_cap1_prevword_k5"],
     "hruba_glyph": ["hruba_3of480_ofr_shglyph_s2_cap2"],
     "hruba_cap1": ["hruba_0of20_latin_shbench_open_s2_cap1", "hruba_11of20_oldczech_shbench_open_s2_cap1"],
     "hruba_cap2": ["hruba_0of20_latin_shbench_open_s2_cap2", "hruba_0of20_latin_shbench_open_s2"],
@@ -206,7 +226,9 @@ FAMILY_SAMPLES = {
     "kostra_p2v2_close": ["kostra_p2v2_close_check", "kostra_p2v2_close_k2c23copy3wholernearesto4_g2-4_A_1of32"],
     "kostra_p2v2_weak": ["kostra_p2v2_weak_check", "kostra_p2v2_weak_k2c23copy3wholernearesto4_g2-4_B_2of31"],
     "kostra_p2v2_check": ["kostra_p2v2_check", "kostra_p2v2_check_s8", "kostra_p2v2_check_sb"],
-    "kostra_p2v2_s8": ["kostra_p2v2_k2c23copy3wholernearest_gword_B_s8_1of2", "kostra_p2v2_k4c34copy3proj_abovernearest_g2-4_B_s8"],
+    "kostra_p2v2_s8_word": ["kostra_p2v2_k2c23copy3wholernearest_gword_B_s8_1of2", "kostra_p2v2_k2c23copy4wholernext_gword_B_s8_2of2"],
+    "kostra_p2v2_s8_g24": ["kostra_p2v2_k4c34copy3proj_abovernearest_g2-4_B_s8", "kostra_p2v2_k2c23copy3wholernearest_g2-4_B_s8_2of2"],
+    "kostra_p2v2_s8": ["kostra_p2v2_k2c23copy3wholernearest_g3_A_s8_1of2", "kostra_p2v2_k4c34copy3proj_abovernearest_g1_B_s8"],
     "kostra_p2v2_sb": ["kostra_p2v2_k2c34copy3first2rnearest_gword_B_sb"],
     "kostra_p2v2": ["kostra_p2v2_k2c23copy3wholernearest_g2-4_B", "kostra_p2v2_k4c23copy3proj_abovernearest_g2-4_B_17of336"],
     "kostra_p2_check": ["kostra_p2_check"],
@@ -214,6 +236,8 @@ FAMILY_SAMPLES = {
     "kostra_p2": ["kostra_p2_k2c23copy3wholernearest_g3_A"],
     "kostra_p3v2_sv": ["kostra_p3v2_check_nearest_sv", "kostra_p3v2_latin_k2c23copy3wholernearest_g2-4_B_sv"],
     "kostra_p3v2_check": ["kostra_p3v2_check_nearest", "kostra_p3v2_check_nearest_s8"],
+    "kostra_p3v2_s8_word": ["kostra_p3v2_latin_k2c23copy3wholernearest_gword_B_s8"],
+    "kostra_p3v2_s8_g24": ["kostra_p3v2_latin_k2c23copy3wholernearest_g2-4_A_s8"],
     "kostra_p3v2_s8": ["kostra_p3v2_frm_k2c34signs4signrnearest_g1_A_s8"],
     "kostra_p3v2_sb": ["kostra_p3v2_frm_k2c34signs4signrnearest_g1_A_sb"],
     "kostra_p3v2": ["kostra_p3v2_ofr_k2c23copy3wholernearest_g2-4_B"],
@@ -236,6 +260,9 @@ FAMILY_SAMPLES = {
     "try": ["try_kostra-gate_20261019T115921_ec60c8", "try"],
 }
 SHADOWED_ON_PURPOSE = {
+    "hruba_plant",
+    "hruba_ind",
+    "hruba_prevword",
     "hruba_cap1",
     "hruba_cap2",
     "hruba_old",
@@ -299,8 +326,14 @@ def test_titles_say_the_family_in_english():
     assert title(of("hruba_0of20_latin_shbench_open_s2_cap1")) == "brute force, no homophones"
     assert title(of("hruba_0of20_latin_shbench_open_s2_cap2")) == "brute force, homophones"
     assert title(of("hruba_plant_1of75_latin_shbench_open_s2_cap1")) == "brute force controls"
+    assert title(of("hruba_plant_1of75_latin_shbench_open_s2_cap1_ind_k2")) == "brute force controls, indicator turns"
+    assert title(of("hruba_3of20_latin_shbench_open_s2_cap1_ind_k2")) == "brute force, indicator sets the turn, +2 clicks per word"
+    assert title(of("hruba_3of20_latin_shbench_open_s2_cap1_ind_km1_rev")) == "brute force, indicator sets the turn, -1 click per word, row counted backwards"
+    assert title(of("hruba_3of20_latin_shbench_open_s2_cap1_prevword_k0")) == "brute force, last unit of the previous word sets the turn, step 0"
     assert title(of("hruba_3of20_me_shbench_open")) == "brute force, old score"
-    assert title(of("kostra_p2v2_k2c23copy3wholernearest_gword_B_s8_1of2")) == "kostra p2 v2 small grid"
+    assert title(of("kostra_p2v2_k2c23copy3wholernearest_gword_B_s8_1of2")) == "kostra p2 v2 small grid, group word (weak, rules nothing out)"
+    assert title(of("kostra_p2v2_k2c23copy3wholernearest_g2-4_B_s8_1of2")) == "kostra p2 v2 small grid, group 2 to 4"
+    assert title(of("kostra_p3v2_latin_k2c23copy3wholernearest_gword_B_s8")) == "kostra p3 v2 small grid, group word (not run)"
     assert title(of("kostra_p2v2_check_s8")) == "kostra p2 v2 check"
     assert title(of("kostra_p2v2_k2c23copy3wholernearest_gword_B_sb")) == "kostra p2 v2 all configurations (old)"
     assert title("f66r") == "Rosetta (f66r stateful)"
@@ -323,7 +356,7 @@ def test_the_page_warns_on_top_of_every_unregistered_family_with_its_job_count()
 
 def test_writeup_links_follow_the_registry():
     assert "rodiny/hruba_sila.html" in lamac_dashboard.family_writeup("hruba_cap1")
-    assert "rodiny/kostra.html" in lamac_dashboard.family_writeup("kostra_p2v2_s8")
+    assert "rodiny/kostra.html" in lamac_dashboard.family_writeup("kostra_p2v2_s8_word")
     assert lamac_dashboard.family_writeup("try") == "" and lamac_dashboard.family_writeup("unregistered: x") == ""
 
 

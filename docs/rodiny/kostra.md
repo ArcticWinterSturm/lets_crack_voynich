@@ -8,22 +8,26 @@ Jeden postup (program kola + klíč) pro celou knihu; mění se jen nastavení o
 
 Prostor: vstupní kruh 2 (řada sedmnácti) nebo 4; řez 2/3 nebo 3/4; opis z kruhu 3 nebo 4 (celá položka, první nebo poslední 1 až 3 znaky, půlka, značka, kus sousedního prstence) nebo jen značky z kruhu 2 nebo 4; co písař vezme, když pod místem nic není (nic, nejbližší, další položku); čtení přes řez (pod úhlem, nebo kruh 3 nad položkou kruhu 4); otočení po řádku, po slově knihy nebo po písmenu, o každý krok vstupního kruhu; 13 podob švu (žádný, dopředu nebo dozadu, přepsat nebo předsadit, vždy / 80 % / 60 %); písmeno smí nebo nesmí psát nic (prázdné písmeno); kolik písmen otevřeného textu jde na slovo knihy (napřed celé slovo, pak 2 až 4); sloučení `p`/`f` a `r`/`s` jen jako parametr, výchozí zvlášť; `q` na začátku slova zůstává. Celkem 384 zařízení.
 
+**Malá mřížka `_s8`** (tag čtení v jménu úlohy; starší `_sb` je stará mřížka přes všechny konfigurace): `q` se nechává, sloučení `p`/`f` a `r`/`s` jen jako výchozí „zvlášť“, 5 podob švu (žádný, dopředu a dozadu s přepsáním, dopředu a dozadu s předsazením, vždy), kroky 0 až 4 a čtvrtiny (17, 34, 51), 5 nul (p nejméně 1/6). Zařízení se dělí na dva díly (`_1of2`, `_2of2`, kolem 35 minut každý). První vlna: skupiny `word` (slovo otevřeného textu jako skupina) a 2 až 4, podoba B, 512 zařízení × 2 díly; druhá vlna: podoba A a skupiny 2, 3, 4, 1. Vnitřní kontrola skupiny (zasazený text zašifrovaný týmž zařízením) rozhoduje, zda se její díly hodnotí.
+
 Čtení: rukopis i kusy, které zařízení píše, jdou v abecedě jednotek ze sdílené knihovny (`canon_alphabet.unit_readings`, jako [hrubá síla](hruba_sila.md)): `ee` jsou dvě `e`, znak v lavici `e` + znak + `e` ve všech třech pořadích, lavice s `s`, `r` nebo `d` devět čtení, rodina `a` jedna jednotka, holé `c` `e` nebo načatá lavice, `k`/`t` a `p`/`f` zvlášť; všechna čtení slova jsou alternativy.
 
-Patra jdou od nejlevnějšího, každé čte, co patro pod ním nechalo stát, a má vlastní kontrolu, zasazený text zašifrovaný týmž zařízením. Za hrubou silou poběží patro 2 nad všemi konfiguracemi a za ním patro 3; patro 1 se vynechává:
+Patra jdou od nejlevnějšího, každé čte, co patro pod ním nechalo stát, a má vlastní kontrolu, zasazený text zašifrovaný týmž zařízením. Za hrubou silou běží patro 2 na malé mřížce `_s8` a za ním poběží patro 3; patro 1 se vynechává:
 
 | patro | co se ptá | kontrola | stav |
 |---|---|---|---|
 | 0 | tabulka švu proti celým rodinám, bez klíče | slovo 115 ze 120 rodin, písmeno slepá | hotovo |
 | 1 | otisky mechanismu (šev, drift po řádku) jako rukopis, bez klíče | v abecedě jednotek prošla (13 ze 13 švů, I139), rozlišovací síla malá | vynechává se (odřízne jen osminu špatných kroků) |
-| 2 | rukopis rozvinutý na místa kola lépe než na zamíchaném kole | míra v2 bez pokuty za nerozsekané slovo: v abecedě jednotek prošla (13 ze 13, síla 100 %, I139) | za hrubou silou; pod pokrytím 0,5 neměřeno |
-| 3 | latinka na řadě sedmnácti po abecedě, bez hledání klíče | v abecedě jednotek prošla v 10 ze 13 (I139; staré čtení 7 a 8 ze 13), latinka bez samohlásek s tichou sadou 12 ze 13 | za hrubou silou |
+| 2 | rukopis rozvinutý na místa kola lépe než na zamíchaném kole | míra v2 bez pokuty za nerozsekané slovo: v abecedě jednotek prošla (13 ze 13, síla 100 %, I139); vnitřní kontrola skupiny `word` na zasazeném textu nic nepřečte, skupiny 2 až 4 prošla | běží pro skupinu 2 až 4; skupina `word` nic nevylučuje; pod pokrytím 0,5 neměřeno |
+| 3 | latinka na řadě sedmnácti po abecedě, bez hledání klíče | v abecedě jednotek prošla v 10 ze 13 (I139; staré čtení 7 a 8 ze 13), latinka bez samohlásek s tichou sadou 12 ze 13 | čte díly patra 2 téhož shardu; díly skupiny `word` se nepouštějí |
 | 4 | nápis latinkou na f66r | prošla | 300 čtení a čtení písmeno po písmenu hotovo (ne); substituční tabulka čeká |
 | 5 | klíč žíhaný pod detektorem jazyka | neprošla (0 a 6 ze 13 větví) | nepouštěno |
 
 ## Kontrola
 
 V abecedě jednotek (I139, jedno zařízení `k2c23copy4whole`, skupina 2 až 4, podoba B): patro 1 prošlo ve 13 ze 13 švů, patro 2 bez pokuty ve 13 ze 13 (3,23 až 3,93 bitu proti nulám 4,02 až 4,54, síla 100 %), patro 3 v 10 ze 13 (45 až 57 % písmen zasazeného textu správně). Čísla pater 1 až 3 níž jsou ze čtení před abecedou jednotek.
+
+- **Patro 2 na malé mřížce `_s8`:** skupina 2 až 4 má prošlou vnitřní kontrolu (13 ze 13, `kostra_p2v2_check_s8`) a běží; skupina `word` má vnitřní kontrolu, která na zasazeném textu nepřečte nic (bity 0, pokrytí 0 u pravého kola i nul a špatných kroků), takže její hotové díly (298) jsou „slabé“ a nic nevylučují a čekající díly se nepouštějí.
 
 - **Patro 0**: s jednotkou slovo prošla ve 115 ze 120 rodin; s jednotkou písmeno je slepá (119 ze 120 neprošlo).
 - **Patro 1** (zařízení opis celé položky z kruhu 4, s prázdným písmenem): prošla ve všech 39 větvích otočení a švu, ale správný krok kola odliší jen od jednoho z devíti jiných (síla 11 %, v jedné větvi 22 %).
@@ -40,8 +44,9 @@ V abecedě jednotek (I139, jedno zařízení `k2c23copy4whole`, skupina 2 až 4,
 - **Patro 0, tabulka švu: celé slovo otevřeného textu jako jednotka na slovo knihy je odříznuté.** 30 výpisů (podoba A a B, 10 jazyků), 4 způsoby, jak se nastavení mění (text, stránka, řádek, místo na řádku): všech 120 rodin odříznuto aspoň v jednom z pěti rozdělení korpusu, 81 ve všech pěti. Písmeno nebo skupina 2 až 3 písmen na slovo: odříznuté 0 ze 120, ale kontrola je slepá, tedy bez verdiktu.
 - **Patro 2 a dopředná brána ve starém čtení: staženo** ([FAKTA N20 až N22](../FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim)): míra platila nerozsekanému slovu pevnou pokutu a zařízení rozsekala nejvýš 0,48 slov rukopisu, stejně na pravém i zamíchaném kole; testy navíc četly rukopis jedním čtením na knihu. Brána se nepouští.
 - **Patro 4, nápis na f66r: 0 z 2 950 272 konfigurací** nesloží nápis z žádného ze 300 čtení latinky, pro `ykeeschem` ani `ykeischem`; žádné hledání nezůstalo nedokončené. Čtení písmeno po písmenu (RemoteFox: `[uacdj][ea][nu] m[uv][os] [gca][lI][ea][fp]`, 1 920 čtení v 41 vzorech rovnosti; nula jako zkratka za 1 až 3 neznámá písmena, 2 880 čtení v 123 vzorech), po slovech i slitě, na všech 384 zařízeních: **0 z 11 801 088 konfigurací**, 0 nedokončených. Rozepsané na [stránce šifry](../../remotefox/remotefox_sifra_zjisteni.md#napis-latinkou-na-f66r-se-stavovym-kolem-16-az-18-10).
+- **Patro 2, první vlna `_s8`:** žádný hotový díl zatím není vyloučení ani nález; díly skupiny `word` jsou slabé (viz Kontrola), skupina 2 až 4 běží.
 
-Verdikt: **ne** pro slovo jako jednotku (patro 0) a pro nápis latinkou na f66r s klíčem písmeno → jedna položka (patro 4); zbývá patro 4 se substituční tabulkou. Patra 1 až 3 bez verdiktu: kontroly v abecedě jednotek prošly (I139); patro 1 se vynechává, patro 2 nad všemi konfiguracemi a patro 3 jdou za hrubou silou. Patro 5 bez prošlé kontroly.
+Verdikt: **ne** pro slovo jako jednotku (patro 0) a pro nápis latinkou na f66r s klíčem písmeno → jedna položka (patro 4); zbývá patro 4 se substituční tabulkou. Patra 1 až 3 bez verdiktu: kontroly v abecedě jednotek prošly (I139); patro 1 se vynechává, patro 2 běží na malé mřížce pro skupinu 2 až 4 (skupina `word` nic nevylučuje) a patro 3 jde za ním. Patro 5 bez prošlé kontroly.
 
 ## Co z toho plyne pro stroj
 
@@ -53,6 +58,7 @@ Slovo knihy nenese celé slovo otevřeného textu (šev to nepustí). Latinka po
 - Patro 1: rozlišovací síla kontroly 11 až 22 %.
 - Patro 2: konfigurace, která rozseká méně než polovinu slov rukopisu, je neměřená, ne vyloučená; zařízení bez stavu patro 2 neměří; 19 nul, nejmenší možné p 0,05.
 - Patro 3 a 5: kontrola prošla jen zčásti nebo vůbec; zařízení s prázdným písmenem je pro ně slepé. Kontrola tichých písmen jen na jednom zařízení a v latině, jiné tiché sady než samohlásky neměřeny.
+- Skupina `word` patra 2: proč vnitřní kontrola na zasazeném textu nic nepřečte, se teprve zjišťuje (tvar zasazeného textu proti rozvinutí podle pokrytí); do té doby její díly nic nevylučují.
 - Patro 4: klíč písmeno → jedna položka; homofony, dvě cesty po kole a jiné jednotky nejsou v testu; nápis může být něco jiného než přepis.
 
 ## Soubory a kódy
@@ -62,4 +68,4 @@ Slovo knihy nenese celé slovo otevřeného textu (šev to nepustí). Latinka po
 - FAKTA: I130 až I132 v [tabulkách měření](../FAKTA.md), I133 až I135 stažené ([N20 až N22](../FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim)).
 - Zápisy: [nápis, 300 čtení](../EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-se-stavem-i130), [nápis, čtení písmeno po písmenu](../EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-cteni-pismeno-po-pismenu-i131), [tichá písmena](../EXPERIMENTY.md#ticha-pismena-pro-patro-3-kostry-latinka-bez-samohlasek-i132), [spojené zařízení](../EXPERIMENTY.md#patro-2-kostry-zarizeni-spojene-z-kusu-i133), [patro 2 nearest](../EXPERIMENTY.md#patro-2-kostry-s-dosahem-nearest-nenecha-stat-nic-i134), [dopředná brána](../EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135).
 
-Stav: **ne** pro slovo jako jednotku a nápis na f66r (16. až 18. 10.); patra 1 až 3 v abecedě jednotek: kontroly prošly (I139), patro 1 se vynechává, patra 2 a 3 za hrubou silou (20. 10.); zbývá substituční tabulka patra 4.
+Stav: **ne** pro slovo jako jednotku a nápis na f66r (16. až 18. 10.); patra 1 až 3 v abecedě jednotek: kontroly prošly (I139), patro 1 se vynechává, patro 2 na malé mřížce běží pro skupinu 2 až 4 (skupina `word` nic nevylučuje), patro 3 jde za ním (20. 10.); zbývá substituční tabulka patra 4.

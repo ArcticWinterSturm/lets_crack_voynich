@@ -1,6 +1,6 @@
 # Scripty: Slovo
 
-50 scriptů (stavba slova, koncovky, glyfy, varianty, mezery); 42× měření, 5× obrázek, 3× nástroj. Stav k 13. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+52 scriptů (stavba slova, koncovky, glyfy, varianty, mezery); 44× měření, 5× obrázek, 3× nástroj. Stav k 20. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
 | script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
@@ -54,3 +54,5 @@
 | `scripts/variants.py` | měření | Zkouška mince u volných variant (k/t, ch/sh) a spolu s ní entropie dalšího glyfu a shoda sudých a lichých stran; funkce merge sloučí volné varianty. | ZL3b-n.txt, markov_match, q_marker | stdout | A2 | 23 |
 | `scripts/word_bits.py` | měření | Kolik bitů nese jedna jednotka textu po tvarech a kolik malého jádra dělá řez? Entropie předpony, jádra a přípony podle word_parts na všech podobách korpusu včetně slepených kbelíků. | corpus.py, word_parts | data/word_bits_run.txt | A49 |  |
 | `scripts/words_once.py` | měření | Co jsou slova psaná jednou? Rozebírá slova psaná jednou ve volném korpusu a kolik jich zbude strojům po odečtení všeho vysvětlitelného. | corpus/tokens.tsv, period/*.txt | data/words_once_run.txt, words_once.tsv | A36, A37, A38 | 2 |
+| `scripts/frame_core_counts.py` | měření | Tři levné počty z teorie 13. 10. (okraje slova nesou polohu, jádro zprávu) na řádcích rukou 2 a 3: nezávislost rámu (začátek × koncovka) a jádra, opakování rámu na vzdálenost 4 slov v řádku a závislost rámu na pořadí řádku na stránce; nula 20 zamíchání. | přepis, word_parts | data/frame_core_counts_run.txt | I118 |  |
+| `scripts/information_budget.py` | měření | Informační rozpočet slova (14. 10.): kolik bitů nese slovo rukou 2 a 3, kde ve slově sedí, kolik z nich dává kontext (poslední glyf předchozího slova, místo v řádku) a co zbývá na obsah; vedle tytéž bity pro písmeno, slabiku a slovo jazyků. | přepis, word_parts, period/ | data/information_budget_run.txt | I119 |  |
