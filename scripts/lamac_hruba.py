@@ -126,10 +126,16 @@ Score        (s2, 20 Oct 2026) a piece no item writes at the line's turn writes 
              plant +0.21 at 18 %). Not chosen: the turn-blind reading (the cell a piece stands for most often):
              the plant's pieces name their item at 82 % of the places without the turn, so it read the plant
              nearly as well (+0.04); the written places shuffled: that strips the text's own order too and gave
-             the table +0.14. A program writing fewer than --min-written pieces (1000) at its turns is skipped
-             before any anneal ("few written"), so a handful of pieces cannot win by overfitting. The shuffled
+             the table +0.14. A program writing fewer pieces at its turns than max(300, 5 % of its pieces), or
+             --min-written, is skipped before any anneal ("few written"), so a handful of pieces cannot win by
+             overfitting (a true program writes 600 to 1000 of the 5600 to 10900 pieces of 6 pages). The shuffled
              wheel is not annealed under s3 (no null in the record); vs single stays in the record, the ranking is
-             the s3 gain alone.
+             the s3 gain alone. The gain carries what a program's grouping makes of the manuscript's own structure
+             (21 Oct, the manuscript against its words shuffled across the sample: k2 quarter proj_above +0.078
+             and +0.077, 49 programs on the shuffled text up to +0.12, sd 0.11): --null-text shuffled (tag nsh)
+             scores every program again on the run's text with its words shuffled across the lines (the pages,
+             the line lengths and the indicators kept, the order of the words and their turns gone) and ranks by
+             gain_diff = gain - gain on the shuffled text; five anneals a program instead of three.
 
 Source     the list of programs (--programs, else VOYNICH_PROGRAMS, else wheel_programs_list.jsonl in data/; 19 MB,
              on every machine), the shard's programs by the same modulo split as the tables file, each program's
@@ -166,11 +172,12 @@ import canon_alphabet as canon  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
 
-OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "rev", "indword", "msh"}
+OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "rev", "indword", "msh", "nsh"}
 FOREIGN_SEGMENT = re.compile(r"(?:for|ins)\d+")
 FOREIGN_MODE_SEGMENT = {"replace": "for", "insert": "ins"}
 FOREIGN_TRIES = 200
-S3_MIN_WRITTEN = 1000
+S3_MIN_WRITTEN = 300
+S3_MIN_SHARE = 0.05
 RULE_SEGMENT = {"indicator": "ind", "prevword": "prevword"}
 SCORES = ("s2", "s3")
 ROW_SAME_PLACE = {"p": "f"}
@@ -205,6 +212,10 @@ def main() -> None:
     if rule:
         text, indicators = split_indicators(text, rule)
         rel = relative_turns(text, indicators, rule, row_places(wheel.rings))
+    null_text: tuple[list, list[list[int | None]] | None] | None = None
+    if args.null_text == "shuffled":
+        shuffled = shuffled_words(text, random.Random(1009))
+        null_text = (shuffled, relative_turns(shuffled, indicators, rule, row_places(wheel.rings)) if rule else None)
     n_words = sum(len(row) for row in text)
     n_glyphs = sum(len(w[0]) for row in text for w in row)
     n_readings = sum(len(w) for row in text for w in row)
@@ -255,7 +266,7 @@ def main() -> None:
         if args.score == "s3":
             written = written_pieces(device, cut, fixed_word_turns(device, cut, pages, args.state, rel))
             line["written"] = written
-            if written < args.min_written:
+            if written < min_written(args, cut, rel):
                 line["skipped"] = "few written"
                 record(args, records, line, started_at)
                 continue
@@ -269,6 +280,8 @@ def main() -> None:
         scored, key_found, sc = score_program(job, device, cut, pages, args.state, rel, args.score)
         pieces, share = lang.segment(sc.stream(), min_len=5)
         turns = scored.pop("turns")
+        if null_text is not None:
+            scored |= shuffled_fields(job, device, null_text, pages, args.state, scored["gain"])
         line.update(scored | {"lexicon": round(share, 3), "seconds": round(time.time() - started), "turns": turns})
         if name == args.plant:
             line["letters_right"], line["letters_of"] = letters_back(device, planted_key, key_found)
@@ -276,6 +289,8 @@ def main() -> None:
         at_rule = "" if rel is None else f" | offset {line['offset']}, turn cover {line['turn_cover']:.0%}"
         if args.score == "s3":
             against = f"written {line['written']} | letters {line['letters']:.3f}, regrouped {line['letters_null']:.3f} | gain {line['gain']:+.3f}"
+            if null_text is not None:
+                against += f" | shuffled: written {line['written_shuffled']}, gain {line['gain_shuffled']:+.3f} | diff {line['gain_diff']:+.3f}"
         else:
             against = f"null {line['null']:.3f} | gain {line['gain']:+.3f}"
         print(f"   {name:<60} cover {cover:.0%}{at_rule} | single {line['single']:.3f} | program {line['program_bits']:.3f} | {against} | lexicon {share:.2f} | {time.time() - started:.0f} s")
@@ -287,6 +302,44 @@ def main() -> None:
         lamac.push_checkpoint(args.checkpoint)
         write_status(args, len(mine), len(mine), "hotovo", run_started, run_done, records, final=True)
     print("done")
+
+
+def shuffled_fields(job: kolo.WheelJob, device: ProgramDevice, null_text: tuple[list, list[list[int | None]] | None], pages: list[str], state: str, gain: float) -> dict:
+    """
+    The s3 of the same program on the run's text with its words shuffled (--null-text shuffled): annealed at that
+    text's own turns of the rule, regrouped as on the text; diff = the text's gain - the shuffled text's gain.
+    """
+    text, rel = null_text
+    cut = [[device.cut(w) for w in words] for words in text]
+    if rel is None:
+        bits = anneal_at_coverage_turns(job, "n:states", device, cut, pages, state)[0]
+    else:
+        bits = anneal_at_rule_turns(job, "n:states", device, cut, rel)[0]
+    f = s3_fields(job, device, cut, fixed_word_turns(device, cut, pages, state, rel), bits, "n")
+    return {"written_shuffled": f["written"], "gain_shuffled": f["gain"], "gain_diff": round(gain - f["gain"], 3)}
+
+
+def shuffled_words(text: list[list], rng: random.Random) -> list[list]:
+    """The words of the text shuffled across all its lines, every line as many words as before (the pages and the indicators stay)."""
+    words = [w for row in text for w in row]
+    rng.shuffle(words)
+    out, at = [], 0
+    for row in text:
+        out.append(words[at : at + len(row)])
+        at += len(row)
+    return out
+
+
+def min_written(args: argparse.Namespace, cut: list[list[list[str]]], rel: list[list[int | None]] | None) -> int:
+    """
+    The fewest written pieces s3 anneals: --min-written when given, else max(300, 5 % of the program's pieces with
+    a turn) (21 Oct 2026: the sample of 6 pages has 5600 to 10900 pieces a program, a true program writes 600 to
+    1000 of them; a fixed 1000 dropped the plant's own program on the manuscript, 638).
+    """
+    if args.min_written is not None:
+        return args.min_written
+    n = sum(len(ps) for k, row in enumerate(cut) for j, ps in enumerate(row) if rel is None or rel[k][j] is not None)
+    return max(S3_MIN_WRITTEN, round(S3_MIN_SHARE * n))
 
 
 def score_program(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list[str]]], pages: list[str], state: str, rel: list[list[int | None]] | None, score: str) -> tuple[dict, dict, kolo.WheelScorer]:
@@ -315,7 +368,7 @@ def score_program(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list
     return fields, key_found, sc
 
 
-def s3_fields(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], program_bits: float) -> dict:
+def s3_fields(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], program_bits: float, phase: str = "p") -> dict:
     """
     The score s3 of a program annealed at `word_turns` to `program_bits` (see Score in the module): the regrouped
     reading of the same written pieces annealed with the program's draws, and the gain per written piece. The
@@ -324,7 +377,7 @@ def s3_fields(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list[str
     """
     regrouped = regrouped_cells(device, cut, word_turns, random.Random(1000))
     items = items_at_turns(device, cut, word_turns, regrouped)
-    bits, _, _, sc = job.anneal_wheel("p:regrouped", items, 1, {0: 0}, FixedTurns(device), job.floor, seed_name="p:states")
+    bits, _, _, sc = job.anneal_wheel(f"{phase}:regrouped", items, 1, {0: 0}, FixedTurns(device), job.floor, seed_name=f"{phase}:states")
     written = written_pieces(device, cut, word_turns)
     n, drops = sc.n, sc.n - written
     letters = (program_bits * n - drops * job.drop_cost) / max(1, written)
@@ -824,7 +877,9 @@ def letters_back(device: ProgramDevice, key: dict[str, tuple[int, ...]], found: 
 
 
 def ranking_score(r: dict) -> float:
-    """The score lamac_hruba_rank ranks the programs by: s2 the smaller of the two gains, s3 its gain per written piece."""
+    """The score lamac_hruba_rank ranks the programs by: s2 the smaller of the two gains, s3 its gain per written piece, less its gain on the shuffled text when scored there."""
+    if "gain_diff" in r:
+        return r["gain_diff"]
     return r["gain"] if r.get("score") == "s3" else min(r["gain"], r["vs_single"])
 
 
@@ -931,7 +986,8 @@ def add_turn_arguments(p: argparse.ArgumentParser) -> None:
 def add_score_arguments(p: argparse.ArgumentParser) -> None:
     """The score of the run (see Score in the module), shared with lamac_hruba_read."""
     p.add_argument("--score", choices=SCORES, default="s2", help="s2: bits per piece against the shuffled wheel (a drop at the unigram entropy); s3: the gain per written piece over a random consistent grouping of the same written pieces into the same cells (tag segment s3)")
-    p.add_argument("--min-written", type=int, default=None, help="s3: skip a program writing fewer pieces at its turns before any anneal (default 1000)")
+    p.add_argument("--min-written", type=int, default=None, help="s3: skip a program writing fewer pieces at its turns before any anneal (default max(300, 5 %% of its pieces))")
+    p.add_argument("--null-text", choices=("none", "shuffled"), default="none", help="s3: also score every program on the text with its words shuffled across the lines, rank by the difference of the gains (tag segment nsh)")
 
 
 def turn_error(args: argparse.Namespace) -> str | None:
@@ -952,8 +1008,8 @@ def turn_error(args: argparse.Namespace) -> str | None:
         return "--plant-foreign-mode insert needs --plant-foreign above 0 and under 1"
     if getattr(args, "score", "s2") == "s2" and getattr(args, "min_written", None) is not None:
         return "--min-written belongs to --score s3"
-    if getattr(args, "score", "s2") == "s3":
-        args.min_written = S3_MIN_WRITTEN if args.min_written is None else args.min_written
+    if getattr(args, "score", "s2") == "s2" and getattr(args, "null_text", "none") != "none":
+        return "--null-text belongs to --score s3"
     return None
 
 
@@ -983,6 +1039,8 @@ def required_tag_parts(args: argparse.Namespace) -> set[str]:
         parts.add(f"{FOREIGN_MODE_SEGMENT[args.plant_foreign_mode]}{round(args.plant_foreign * 100)}")
     if getattr(args, "plant_shape", "word") == "manuscript":
         parts.add("msh")
+    if getattr(args, "null_text", "none") == "shuffled":
+        parts.add("nsh")
     parts |= ({"mergepf"} if args.merge_pf else set()) | ({"keepforeign"} if args.foreign == "keep" else set()) | ({"cellitem"} if args.cells == "item" else set())
     if getattr(args, "turns", "coverage") == "coverage":
         return parts

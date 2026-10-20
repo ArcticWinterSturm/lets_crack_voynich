@@ -114,7 +114,16 @@ def test_s3_needs_its_own_tag_and_min_written_belongs_to_it(monkeypatch):
             hruba.parse_args()
     monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--score", "s3", "--tag", "shbench_open_s3_cap1"])
     args = hruba.parse_args()
-    assert args.score == "s3" and args.min_written == hruba.S3_MIN_WRITTEN
+    assert args.score == "s3" and args.min_written is None and args.null_text == "none"
+    cut = [[["ol"] * 10] * 100]
+    assert hruba.min_written(args, cut, None) == 300 and hruba.min_written(args, [[["ol"] * 10] * 1000], None) == 500
+    for argv in (["--score", "s3", "--null-text", "shuffled", "--tag", "shbench_open_s3_cap1"], ["--null-text", "shuffled", "--tag", "shbench_open_s2_cap1_nsh"]):
+        monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", *argv])
+        with pytest.raises(SystemExit):
+            hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--score", "s3", "--null-text", "shuffled", "--tag", "shbench_open_s3_cap1_nsh"])
+    assert hruba.parse_args().null_text == "shuffled"
+    assert hruba.ranking_score({"score": "s3", "gain": 0.2, "gain_diff": 0.05, "vs_single": -1.0}) == 0.05
     monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--tag", "shbench_open_s2_cap1"])
     assert hruba.parse_args().score == "s2"
     assert hruba.ranking_score({"score": "s3", "gain": 0.2, "vs_single": -1.0}) == 0.2
@@ -155,3 +164,23 @@ def test_the_manuscript_shaped_plant_keeps_the_words_lengths_in_pieces_and_one_p
     nulls = hruba.ForeignPieces(wheel, prog, MS_LINES, 0.7, "insert")
     inserted, _, said_in = hruba.planted_lines_manuscript(wheel, prog, MS_PAGES, MS_LINES, PLAIN, random.Random(3), "sign", rule, 0.0, nulls)
     assert sum(len(w) for row in said_in for w in row) < 0.5 * sum(len(w) for row in said for w in row)
+
+
+def test_the_shuffled_text_keeps_every_word_and_every_line_length():
+    text = [[("a",), ("b",)], [], [("c",), ("d",), ("e",)]]
+    out = hruba.shuffled_words(text, random.Random(1))
+    assert [len(r) for r in out] == [2, 0, 3] and sorted(w for r in out for w in r) == sorted(w for r in text for w in r)
+
+
+def test_the_plant_on_its_shuffled_text_loses_its_gain(wheel, lang):
+    lines, _ = hruba.planted_lines(wheel, sito.parse_program(PLANT_A), MS_PAGES, MS_LINES, PLAIN, random.Random(3), "sign")
+    text, _ = text_of(wheel, lines, None)
+    prog = sito.parse_program(PLANT_A)
+    device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), CANON)
+    cut = [[device.cut(w) for w in ws] for ws in text]
+    args = argparse.Namespace(moves=3000, cap=1, freq_cost=0.0, step=0, click="row", mode="shift", row12="r", state="pageline", lang="latin", part="rukopis", checkpoint=None, status_dir=None, draws=1, control_draws=1, variant="hruba", bench="sign", restarts=1, tie_cost=0.5, control_deviation=0.4, null="random")
+    job = kolo.WheelJob(args, lang, lamac.unigram_entropy(lang), device, {0: 0})
+    job.state = {"done": {}, "phase": None}
+    f = hruba.score_program(job, device, cut, MS_PAGES, "pageline", None, "s3")[0]
+    g = hruba.shuffled_fields(job, device, (hruba.shuffled_words(text, random.Random(1009)), None), MS_PAGES, "pageline", f["gain"])
+    assert g["gain_diff"] > 0.2 and g["gain_shuffled"] < f["gain"] - 0.2

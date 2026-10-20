@@ -152,6 +152,8 @@ def annealed(shard: dict) -> int:
 
 def score_of(r: dict) -> float:
     """The score a program is ranked by, as lamac_hruba.ranking_score: s2 the smaller of the two gains, s3 its gain per written piece."""
+    if "gain_diff" in r:
+        return r["gain_diff"]
     return r["gain"] if r.get("score") == "s3" else min(r["gain"], r["vs_single"])
 
 
