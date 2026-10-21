@@ -1,5 +1,6 @@
 import re
 import sys
+import zlib
 import time
 import pytest
 import datetime
@@ -265,10 +266,11 @@ def test_queue_section_from_recorded_snapshots(monkeypatch, tmp_path):
     now = time.time()
     lamac_metrics.record_queue(api, {**COUNTS, "topics": {**COUNTS["topics"], "skipped": {"visible": 3}}}, tmp_path / "s", now - 120)
     html = lamac_dashboard.queue_chart_html(view_with(api))
-    assert html.startswith("<section><h2>Queue over time</h2><h3>")
+    assert html.startswith('<section><h2>Queue over time</h2><p class="switch"')
     assert html.count('<g class="topic') == 3 and 'class="inflight"' in html
     assert ">sito<" in html and ">hruba<" in html and ">skipped<" in html and "in flight</span>" in html
-    assert api.calls[-1] == ("values", QUEUE, lamac_metrics.queue_bucket_starts(now)[0], None)
+    start = lamac_metrics.queue_bucket_starts(now)[0]
+    assert api.calls[-2:] == [("values", QUEUE, start, None), ("values", FAMILY, start, None)]
 
 
 def test_queue_section_says_nothing_yet_and_vanishes_when_the_api_fails(monkeypatch):
@@ -298,9 +300,9 @@ def test_generator_records_by_default_and_not_with_no_record_queue(monkeypatch, 
     assert not any(c[0] == "POST" for c in api.calls) and not (tmp_path / "dash.html.queue_stamp").exists()
 
     page = run_generator(monkeypatch, tmp_path, api)
-    assert [c for c in api.calls if c[0] == "POST"] == [("POST", f"/metrics/{QUEUE}/set_values")]
-    assert (tmp_path / "dash.html.queue_stamp").exists()
-    assert page.count('<g class="topic') == 2
+    assert [c for c in api.calls if c[0] == "POST"] == [("POST", f"/metrics/{QUEUE}/set_values"), ("POST", f"/metrics/{FAMILY}/set_values")]
+    assert (tmp_path / "dash.html.queue_stamp").exists() and (tmp_path / "dash.html.queue_family_stamp").exists()
+    assert page.count('<g class="topic') == 2 and page.count('<g class="family') == 1
 
 
 def test_failed_write_is_a_notice_and_the_page_still_renders(monkeypatch, tmp_path):
@@ -312,5 +314,119 @@ def test_failed_write_is_a_notice_and_the_page_still_renders(monkeypatch, tmp_pa
             raise OSError("connection refused")
 
     page = run_generator(monkeypatch, tmp_path, DownApi({}))
-    assert '<p class="notice">queue over time not recorded: connection refused</p>' in page
+    assert '<p class="notice">queue over time not recorded: connection refused · queue by family not recorded: connection refused</p>' in page
     assert "<h2>Queue over time</h2>" not in page and "<h2>Machines</h2>" in page
+
+
+FAMILY = lamac_metrics.METRIC_QUEUE_FAMILY
+BUCKET = lamac_metrics.QUEUE_BUCKET
+
+
+def test_family_snapshot_is_one_set_values_request_with_the_families_left_and_their_total(tmp_path):
+    api = FakeMetricsApi({})
+    stamp = tmp_path / "dash.html.queue_family_stamp"
+    assert lamac_metrics.record_queue_families(api, {"solverkolo": 120, "hruba_s3c_plant": 0, "verdict": 3}, stamp, 10 * BUCKET + 5)
+    assert api.calls == [("POST", f"/metrics/{FAMILY}/set_values")]
+    assert api.points[FAMILY] == [
+        {"timestamp": 10 * BUCKET + 5, "value": 120, "tags": {"family": "solverkolo"}},
+        {"timestamp": 10 * BUCKET + 5, "value": 3, "tags": {"family": "verdict"}},
+        {"timestamp": 10 * BUCKET + 5, "value": 123, "tags": {"family": lamac_metrics.FAMILY_TOTAL}},
+    ]
+
+
+def test_family_snapshot_once_per_bucket_and_an_empty_one_still_marks_it(tmp_path):
+    api = FakeMetricsApi({})
+    stamp = tmp_path / "stamp"
+    assert lamac_metrics.record_queue_families(api, {"verdict": 3}, stamp, 10 * BUCKET + 5)
+    assert not lamac_metrics.record_queue_families(api, {"verdict": 3}, stamp, 11 * BUCKET - 1)
+    assert lamac_metrics.record_queue_families(api, {}, stamp, 11 * BUCKET)
+    assert len(api.calls) == 2 and api.points[FAMILY][-1] == {"timestamp": 11 * BUCKET, "value": 0, "tags": {"family": lamac_metrics.FAMILY_TOTAL}}
+
+
+def test_failed_family_snapshot_leaves_the_stamp(tmp_path):
+    class DownApi(FakeMetricsApi):
+        def call(self, method, path, body=None):
+            raise OSError("down")
+
+    stamp = tmp_path / "stamp"
+    with pytest.raises(OSError):
+        lamac_metrics.record_queue_families(DownApi({}), {"verdict": 3}, stamp, 1000.0)
+    assert not stamp.exists()
+
+
+def test_family_buckets_average_a_missing_family_is_zero_the_total_only_marks_the_bucket():
+    starts = [0.0, 600.0, 1200.0]
+    pts = [
+        *lamac_metrics.family_points({"solverkolo": 100, "verdict": 3}, 10),
+        *lamac_metrics.family_points({"solverkolo": 80}, 70),
+        *lamac_metrics.family_points({}, 1300),
+    ]
+    left, recorded = lamac_metrics.family_buckets(pts, starts)
+    assert left == {"solverkolo": [90.0, 0.0, 0.0], "verdict": [1.5, 0.0, 0.0]}
+    assert recorded == [True, False, True]
+
+
+def family_api(families: dict[str, int], times: list[float]) -> FakeMetricsApi:
+    api = FakeMetricsApi({})
+    for moment in times:
+        api.points.setdefault(FAMILY, []).extend(lamac_metrics.family_points(families, moment))
+    return api
+
+
+def twelve_families() -> dict[str, int]:
+    names = [f.id for f in lamac_dashboard.load_registry().values()][:12]
+    return {name: 100 * (i + 1) for i, name in enumerate(names)}
+
+
+def test_family_chart_shows_the_nine_largest_by_their_titles_and_the_rest_as_other():
+    families = twelve_families()
+    now = time.time()
+    html = lamac_dashboard.queue_chart_html(view_with(family_api(families, [now - 60])))
+    view = html.split('data-view="family">')[1]
+    groups = re.findall(r'<g class="family s(\d)" data-family="([^"]+)">', view)
+    largest = sorted(families, key=lambda f: -families[f])[:9]
+    assert [name for _, name in groups] == [*largest, "other"]
+    slots = [int(slot) for slot, _ in groups]
+    assert slots[-1] == 9 and len(set(slots[:-1])) == 9 and max(slots[:-1]) <= 8
+    for name in largest:
+        assert f"{lamac_dashboard.family_title(name)}</span>" in view
+    assert "other (3 families)</span>" in view
+    assert "recorded by family since" in view
+
+
+def test_family_colours_follow_the_name_not_the_rank():
+    alone = lamac_dashboard.family_slots(["solverkolo"])
+    assert alone == {"solverkolo": zlib.crc32(b"solverkolo") % 9}
+    names = list(twelve_families())[:9]
+    assert lamac_dashboard.family_slots(names) == lamac_dashboard.family_slots(list(reversed(names)))
+    with pytest.raises(ValueError):
+        lamac_dashboard.family_slots(list(twelve_families()))
+
+
+def test_family_chart_says_so_while_nothing_is_recorded_and_when_the_read_fails():
+    html = lamac_dashboard.queue_chart_html(view_with(FakeMetricsApi({})))
+    assert "nothing recorded yet" in html and "nothing recorded by family yet" in html
+
+    class FamilyDown(FakeMetricsApi):
+        def metric_values(self, name, since=None, tags=None, limit=1000):
+            if name == FAMILY:
+                raise OSError("down")
+            return super().metric_values(name, since, tags, limit)
+
+    assert "by family: the metrics did not answer (down)" in lamac_dashboard.queue_chart_html(view_with(FamilyDown({})))
+
+
+def test_queue_section_has_the_switch_both_views_and_shows_by_topic_without_a_choice():
+    html = lamac_dashboard.queue_chart_html(view_with(FakeMetricsApi({})))
+    assert '<button type="button" data-queue-view="topic">by topic</button><button type="button" data-queue-view="family">by family</button>' in html
+    assert html.count('<div class="queue-view" data-view="topic">') == 1 and html.count('<div class="queue-view" data-view="family">') == 1
+    assert '.queue-view[data-view="family"], :root[data-queue="family"] .queue-view[data-view="topic"] { display: none; }' in lamac_dashboard.CSS
+    script = lamac_dashboard.PAGE_SCRIPT
+    assert 'let queueView = "topic"; try { if (localStorage.getItem("queue-view") === "family") queueView = "family"; } catch {}' in script
+    assert 'try { localStorage.setItem("queue-view", b.dataset.queueView); } catch {}' in script
+    assert "replaceWith(fresh); showQueue(document.documentElement.dataset.queue);" in script
+
+
+def test_axis_labels_from_ten_thousand_on_are_short_enough_for_the_margin():
+    _, grid = lamac_dashboard.y_axis(43_000, "jobs")
+    assert re.findall(r'text-anchor="end">([^<]+)<', grid) == ["0", "10k", "20k", "30k", "40k", "50k", "jobs"]

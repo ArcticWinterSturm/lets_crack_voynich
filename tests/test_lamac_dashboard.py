@@ -522,7 +522,7 @@ def test_finished_families_stay_open_or_folded_across_reloads(page):
     assert '<details id="finished-families">' in families_section(page)
     script = lamac_dashboard.PAGE_SCRIPT
     assert "if (old) d.open = old.open" in script and "localStorage.setItem(`open:${e.target.id}`" in script and "localStorage.getItem(`open:${d.id}`)" in script
-    assert script.count("try {") == 3 and script.count("catch {}") == 3
+    assert script.count("try {") == 5 and script.count("catch {}") == 5
 
 
 def test_dlq_and_finished_families_fold_below(page):

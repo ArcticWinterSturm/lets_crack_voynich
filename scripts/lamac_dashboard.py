@@ -2,7 +2,7 @@
 The breakers' operations page, one static HTML file that reloads itself every 30 s (one script counts its age, swaps the new page in and keeps every fold with an id, the finished families and each family's numbers, open or folded as left, localStorage across loads): on top the
 live architecture picture (the controller, rfox_api's queue, kv and metrics, the machines with a honeycomb per core, the control
 plane's last order, read in one request), the machines (slots, memory,
-beat, pause) with their cores as a honeycomb, the core time and the queue over 24 hours, what runs where. Then
+beat, pause) with their cores as a honeycomb, the core time and the queue over 24 hours (by topic or by family), what runs where. Then
 the families: a family is what docs/rodiny/rodiny.toml says (the first pattern that matches the job name,
 family_of_name: `kostra_p2v2_s8`, `hruba_cap1`, `f66r`; a name no pattern matches shows on top as an unregistered family), one table row each for those running or waiting, in the order the
 runners get to them (the topics in `voynich/priorita` order, then queue order): what runs on which machine,
@@ -21,7 +21,10 @@ Run from data/:
     ~/voynich_venv/bin/python3 ../scripts/lamac_dashboard.py [--out lamac_dashboard.html] [--no-record-queue]
 
 Each run also records the queue for the chart "Queue over time" (lamac_metrics.record_queue: one snapshot a
-minute at most, the time of the last one in `<out>.queue_stamp`); --no-record-queue only reads. On the Pi a
+minute at most, the time of the last one in `<out>.queue_stamp`) and the jobs left per family for its second chart
+(lamac_metrics.record_queue_families: one snapshot per 10 minutes at most, `<out>.queue_family_stamp`); a switch
+over the chart picks one of the two, kept in localStorage; --no-record-queue only reads. Only one machine may run
+it: two would write the snapshots twice. On the Pi a
 systemd user timer (voynich-lamac-dashboard.timer) runs it every 30 s.
 """
 
@@ -40,6 +43,7 @@ import argparse
 import textwrap
 import functools
 import datetime
+import zlib
 import itertools
 import lamac_metrics
 import lamac_view
@@ -65,6 +69,9 @@ CHART_MARGIN = {"left": 34, "right": 6, "top": 10, "bottom": 22}
 PLOT_AREA = (CHART_MARGIN["left"], CHART_MARGIN["top"], CHART_WIDTH - CHART_MARGIN["left"] - CHART_MARGIN["right"], CHART_HEIGHT - CHART_MARGIN["top"] - CHART_MARGIN["bottom"])
 SERIES_SLOTS = 10
 QUEUE_TOPICS = ("sito", "hruba", "hruba_v2", "pomalu", "cpu", "test", "skipped")
+QUEUE_VIEWS = (("topic", "by topic"), ("family", "by family"))
+FAMILY_SHOWN = SERIES_SLOTS - 1
+OTHER = "other"
 HEX_ACROSS = 26.0
 HEX_RADIUS = 15.0
 HEX_HUE_START = 120
@@ -136,9 +143,10 @@ def main() -> None:
     args = parse_args()
     out = Path(args.out)
     view = lamac_view.store()
-    notice = record_queue(view, out.with_name(out.name + ".queue_stamp")) if args.record_queue and view is not None else ""
+    record = args.record_queue and view is not None
+    notice = record_queue(view, out.with_name(out.name + ".queue_stamp")) if record else ""
     summaries = Summaries(SUMMARY_CACHE)
-    page = render_page(view, summaries, notice, out.with_name(out.name + ".family_counts.json"))
+    page = render_page(view, summaries, notice, out.with_name(out.name + ".family_counts.json"), out.with_name(out.name + ".queue_family_stamp") if record else None)
     summaries.save()
     write_atomically(out, page)
 
@@ -159,8 +167,20 @@ def record_queue(view: StoreView, stamp: Path) -> str:
     return ""
 
 
-def render_page(view: StoreView | None, summaries: Summaries, notice: str = "", counts: Path | None = None) -> str:
-    """The whole page; without the store only the header with the notice. Family rates come from counts, kept between runs."""
+def record_queue_families(view: StoreView, rows: dict[str, FamilyRow], stamp: Path) -> str:
+    """The jobs left per active family written to the metrics; the page's notice when that failed, else empty."""
+    try:
+        lamac_metrics.record_queue_families(view.api, {key: remaining(r) for key, r in rows.items() if r.active}, stamp, time.time())
+    except (OSError, ValueError) as e:
+        return f"queue by family not recorded: {e}"
+    return ""
+
+
+def render_page(view: StoreView | None, summaries: Summaries, notice: str = "", counts: Path | None = None, family_stamp: Path | None = None) -> str:
+    """
+    The whole page; without the store only the header with the notice. Family rates come from counts, kept between
+    runs; with family_stamp the jobs left per family are also written to the metrics (record_queue_families).
+    """
     generated = time.time()
     if view is None:
         body = [header_html(None, [], generated, STORE_DOWN)]
@@ -172,6 +192,8 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "", 
     local = local_checkpoints()
     families, order, notes = family_rows(view, store_jobs, local)
     rates = family_rates(counts, families, generated) if counts else {}
+    if family_stamp is not None:
+        notice = " · ".join(n for n in (notice, record_queue_families(view, families, family_stamp)) if n)
     body = [
         header_html(view, running, generated, notice),
         unregistered_html(families),
@@ -1150,22 +1172,84 @@ def cores_chart_svg(series: dict[str, list[float]], hours: list[float], colours:
 
 
 def queue_chart_html(view: StoreView) -> str:
-    """The queue in the last 24 hours (lamac_metrics.read_queue, one request): waiting per topic, the in-flight line."""
+    """
+    The queue in the last 24 hours, two charts behind a switch (PAGE_SCRIPT shows one, keeps the choice in
+    localStorage, by topic without one): waiting per topic with the in-flight line (lamac_metrics.read_queue), jobs
+    left per family (family_chart_html). One request each; the section vanishes when the topics do not read.
+    """
     starts = lamac_metrics.queue_bucket_starts(time.time())
     try:
         points = lamac_metrics.read_queue(view.api, starts[0])
     except (OSError, ValueError):
         return ""
-    if not points:
-        return '<section><h2>Queue over time</h2><p class="line">nothing recorded yet</p></section>'
 
-    waiting, in_flight = lamac_metrics.queue_buckets(points, starts)
-    order = sorted(waiting, key=topic_order)
-    colours = {topic: min(topic_order(topic), SERIES_SLOTS - 1) for topic in order}
-    chart = queue_chart_svg({topic: waiting[topic] for topic in order}, in_flight, starts, colours)
-    keys = [f'<span class="key"><span class="swatch s{colours[topic]}"></span>{esc(topic)}</span>' for topic in order]
-    keys.append('<span class="key"><span class="swatch line"></span>in flight</span>')
-    return f'<section><h2>Queue over time</h2><h3>last 24 hours <span class="sub">mean waiting jobs per 10 minutes by topic, the line = in flight</span></h3><div class="scroll">{chart}</div><p class="legend">{"".join(keys)}</p></section>'
+    if points:
+        waiting, in_flight = lamac_metrics.queue_buckets(points, starts)
+        order = sorted(waiting, key=topic_order)
+        colours = {topic: min(topic_order(topic), SERIES_SLOTS - 1) for topic in order}
+        chart = queue_chart_svg({topic: waiting[topic] for topic in order}, in_flight, starts, colours)
+        keys = [f'<span class="key"><span class="swatch s{colours[topic]}"></span>{esc(topic)}</span>' for topic in order]
+        keys.append('<span class="key"><span class="swatch line"></span>in flight</span>')
+        by_topic = f'<h3>last 24 hours <span class="sub">mean waiting jobs per 10 minutes by topic, the line = in flight</span></h3><div class="scroll">{chart}</div><p class="legend">{"".join(keys)}</p>'
+    else:
+        by_topic = '<p class="line">nothing recorded yet</p>'
+
+    switch = "".join(f'<button type="button" data-queue-view="{view_id}">{label}</button>' for view_id, label in QUEUE_VIEWS)
+    return (
+        f'<section><h2>Queue over time</h2><p class="switch" role="group" aria-label="queue chart">{switch}</p>'
+        f'<div class="queue-view" data-view="topic">{by_topic}</div><div class="queue-view" data-view="family">{family_chart_html(view, starts)}</div></section>'
+    )
+
+
+def family_chart_html(view: StoreView, starts: list[float]) -> str:
+    """
+    The jobs left per family (lamac_metrics.read_queue_families) as stacked bars per 10 minutes, the FAMILY_SHOWN
+    largest over the window by their titles, the rest as one layer `other`; a sentence while the history is shorter
+    than the window or empty (it begins with the deploy that started recording it).
+    """
+    try:
+        points = lamac_metrics.read_queue_families(view.api, starts[0])
+    except (OSError, ValueError) as e:
+        return f'<p class="line warn">by family: the metrics did not answer ({esc(e)})</p>'
+    left, recorded = lamac_metrics.family_buckets(points, starts)
+    if not any(recorded):
+        return '<p class="line">nothing recorded by family yet: the history begins with the deploy of this chart, one snapshot per 10 minutes</p>'
+
+    ranked = sorted(left, key=lambda family: (-sum(left[family]), family))
+    shown, rest = ranked[:FAMILY_SHOWN], ranked[FAMILY_SHOWN:]
+    series = {family: left[family] for family in shown}
+    colours = family_slots(shown)
+    titles = {family: family_title(family) for family in shown}
+    if rest:
+        series[OTHER] = [sum(left[family][i] for family in rest) for i in range(len(starts))]
+        colours[OTHER] = SERIES_SLOTS - 1
+        titles[OTHER] = f"other ({len(rest)} families)"
+
+    notes = []
+    if len(points) >= lamac_metrics.FAMILY_LIMIT:
+        notes.append(f'<p class="line warn">the read hit its limit of {lamac_metrics.FAMILY_LIMIT:,} points: the newest snapshots are missing</p>')
+    first = recorded.index(True)
+    if first > 0:
+        notes.append(f'<p class="line">recorded by family since {datetime.datetime.fromtimestamp(starts[first]):%H:%M}, earlier not</p>')
+    chart = family_chart_svg(series, recorded, starts, colours, titles)
+    keys = "".join(f'<span class="key"><span class="swatch s{colours[family]}"></span>{esc(titles[family])}</span>' for family in series)
+    return f'<h3>last 24 hours <span class="sub">jobs left per family (running + waiting, parked not counted), one snapshot per 10 minutes</span></h3>{"".join(notes)}<div class="scroll">{chart}</div><p class="legend">{keys}</p>'
+
+
+def family_slots(families: list[str]) -> dict[str, int]:
+    """
+    Each family's colour from its name (crc32), so it keeps it between runs and as others come and go; two shown
+    together never share one: in name order a taken slot passes to the next free one. The last slot stays for `other`.
+    """
+    if len(families) > FAMILY_SHOWN:
+        raise ValueError(f"{len(families)} families for {FAMILY_SHOWN} colours")
+    slots: dict[str, int] = {}
+    for family in sorted(families):
+        slot = zlib.crc32(family.encode()) % FAMILY_SHOWN
+        while slot in slots.values():
+            slot = (slot + 1) % FAMILY_SHOWN
+        slots[family] = slot
+    return slots
 
 
 def topic_order(topic: str) -> int:
@@ -1179,19 +1263,9 @@ def queue_chart_svg(waiting: dict[str, list[float]], in_flight: list[float | Non
     stacks = [sum(values[i] for values in waiting.values()) for i in range(len(starts))]
     y, grid = y_axis(max([*stacks, *(v for v in in_flight if v is not None)], default=0.0), "jobs")
     slot = plot_w / len(starts)
-    bar = max(1.0, slot - 1)
 
     out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" role="img" aria-label="waiting jobs per 10 minutes over the last 24 hours">', grid]
-    base = [0.0] * len(starts)
-    for topic, values in waiting.items():
-        rects = []
-        for i, value in enumerate(values):
-            if value <= 0:
-                continue
-            x = left + i * slot + (slot - bar) / 2
-            rects.append(f"M{x:.1f} {y(base[i] + value):.1f}h{bar:.1f}V{y(base[i]):.1f}h{-bar:.1f}Z")
-            base[i] += value
-        out.append(f'<g class="topic s{colours[topic]}" data-topic="{esc(topic)}"><path d="{"".join(rects)}"/></g>')
+    out += stacked_bars(waiting, y, slot, "topic", colours)
 
     line, pen = [], "M"
     for i, value in enumerate(in_flight):
@@ -1202,18 +1276,67 @@ def queue_chart_svg(waiting: dict[str, list[float]], in_flight: list[float | Non
         pen = "L"
     out.append(f'<path class="inflight" d="{"".join(line)}"/>')
 
+    titles = []
+    for i, start in enumerate(starts):
+        moment = datetime.datetime.fromtimestamp(start)
+        if in_flight[i] is None:
+            titles.append(f"{moment:%H:%M}: nothing recorded")
+            continue
+        parts = " · ".join(f"{topic} {values[i]:.0f}" for topic, values in waiting.items() if values[i] > 0)
+        titles.append(f"{moment:%H:%M}: waiting {stacks[i]:.0f}" + (f" ({parts})" if parts else "") + f" · in flight {in_flight[i]:.0f}")
+    out += bucket_ticks_and_titles(starts, slot, titles)
+    return "".join(out)
+
+
+def family_chart_svg(series: dict[str, list[float]], recorded: list[bool], starts: list[float], colours: dict[str, int], titles: dict[str, str]) -> str:
+    """Stacked bars of the jobs left per family, a hover title per bucket with the families by their titles."""
+    stacks = [sum(values[i] for values in series.values()) for i in range(len(starts))]
+    y, grid = y_axis(max(stacks, default=0.0), "jobs")
+    slot = PLOT_AREA[2] / len(starts)
+
+    out = [f'<svg class="chart" viewBox="0 0 {CHART_WIDTH} {CHART_HEIGHT}" role="img" aria-label="jobs left per family per 10 minutes over the last 24 hours">', grid]
+    out += stacked_bars(series, y, slot, "family", colours)
+    hover = []
+    for i, start in enumerate(starts):
+        moment = datetime.datetime.fromtimestamp(start)
+        if not recorded[i]:
+            hover.append(f"{moment:%H:%M}: nothing recorded")
+            continue
+        parts = " · ".join(f"{titles[family]} {values[i]:,.0f}" for family, values in series.items() if values[i] > 0)
+        hover.append(f"{moment:%H:%M}: left {stacks[i]:,.0f}" + (f" ({parts})" if parts else ""))
+    out += bucket_ticks_and_titles(starts, slot, hover)
+    return "".join(out)
+
+
+def stacked_bars(series: dict[str, list[float]], y: Callable[[float], float], slot: float, kind: str, colours: dict[str, int]) -> list[str]:
+    """One <g> per series (class and data attribute `kind`) of its bars, each over the series before it."""
+    left = PLOT_AREA[0]
+    bar = max(1.0, slot - 1)
+    base = [0.0] * len(next(iter(series.values()), []))
+    out = []
+    for name, values in series.items():
+        rects = []
+        for i, value in enumerate(values):
+            if value <= 0:
+                continue
+            x = left + i * slot + (slot - bar) / 2
+            rects.append(f"M{x:.1f} {y(base[i] + value):.1f}h{bar:.1f}V{y(base[i]):.1f}h{-bar:.1f}Z")
+            base[i] += value
+        out.append(f'<g class="{kind} s{colours[name]}" data-{kind}="{esc(name)}"><path d="{"".join(rects)}"/></g>')
+    return out
+
+
+def bucket_ticks_and_titles(starts: list[float], slot: float, titles: list[str]) -> list[str]:
+    """The hour labels every 3 hours, a hover area per bucket with its title, the axis; closes the <svg>."""
+    left, top, plot_w, plot_h = PLOT_AREA
+    out = []
     for i, start in enumerate(starts):
         moment = datetime.datetime.fromtimestamp(start)
         if moment.minute == 0 and moment.hour % 3 == 0:
             out.append(f'<text class="tick" x="{left + i * slot + slot / 2:.1f}" y="{CHART_HEIGHT - 6}" text-anchor="middle">{moment:%H}</text>')
-        if in_flight[i] is None:
-            title = f"{moment:%H:%M}: nothing recorded"
-        else:
-            parts = " · ".join(f"{topic} {values[i]:.0f}" for topic, values in waiting.items() if values[i] > 0)
-            title = f"{moment:%H:%M}: waiting {stacks[i]:.0f}" + (f" ({parts})" if parts else "") + f" · in flight {in_flight[i]:.0f}"
-        out.append(f'<rect class="hit" x="{left + i * slot:.1f}" y="{top}" width="{slot:.1f}" height="{plot_h}"><title>{esc(title)}</title></rect>')
+        out.append(f'<rect class="hit" x="{left + i * slot:.1f}" y="{top}" width="{slot:.1f}" height="{plot_h}"><title>{esc(titles[i])}</title></rect>')
     out.append(f'<line class="axis" x1="{left}" x2="{left + plot_w}" y1="{top + plot_h}" y2="{top + plot_h}"/></svg>')
-    return "".join(out)
+    return out
 
 
 def y_axis(peak: float, unit: str) -> tuple[Callable[[float], float], str]:
@@ -1228,7 +1351,8 @@ def y_axis(peak: float, unit: str) -> tuple[Callable[[float], float], str]:
     for k in range(int(round(y_max / step)) + 1):
         value = k * step
         out.append(f'<line class="grid" x1="{left}" x2="{left + plot_w}" y1="{y(value):.1f}" y2="{y(value):.1f}"/>')
-        out.append(f'<text class="tick" x="{left - 5}" y="{y(value) + 4:.1f}" text-anchor="end">{value:.{0 if step >= 1 else 1}f}</text>')
+        label = f"{value / 1000:g}k" if step >= 1000 and value else f"{value:.{0 if step >= 1 else 1}f}"
+        out.append(f'<text class="tick" x="{left - 5}" y="{y(value) + 4:.1f}" text-anchor="end">{label}</text>')
     out.append(f'<text class="tick" x="{left - 5}" y="{top - 1}" text-anchor="end">{unit}</text>')
     return y, "".join(out)
 
@@ -1382,10 +1506,16 @@ PAGE_SCRIPT = (
     " if (response.ok && text.trimEnd().endsWith(\"</html>\")) { const page = new DOMParser().parseFromString(text, \"text/html\");"
     " if (page.querySelector(\"main .age\") && generated(page) !== generated(document)) { const fresh = page.querySelector(\"main\");"
     " fresh.querySelectorAll(\"details[id]\").forEach((d) => { const old = document.getElementById(d.id); if (old) d.open = old.open; });"
-    " document.querySelector(\"main\").replaceWith(fresh); tick(); } } }"
+    " document.querySelector(\"main\").replaceWith(fresh); showQueue(document.documentElement.dataset.queue); tick(); } } }"
     f" catch {{}} finally {{ setTimeout(reload, {REFRESH_SECONDS * 1000}); }} }};"
     " document.addEventListener(\"toggle\", (e) => { if (e.target.id) try { localStorage.setItem(`open:${e.target.id}`, e.target.open ? \"1\" : \"0\"); } catch {} }, true);"
     " document.querySelectorAll(\"details[id]\").forEach((d) => { try { const open = localStorage.getItem(`open:${d.id}`); if (open !== null) d.open = open === \"1\"; } catch {} });"
+    " const showQueue = (view) => { document.documentElement.dataset.queue = view;"
+    " document.querySelectorAll(\"button[data-queue-view]\").forEach((b) => b.setAttribute(\"aria-pressed\", String(b.dataset.queueView === view))); };"
+    " let queueView = \"topic\"; try { if (localStorage.getItem(\"queue-view\") === \"family\") queueView = \"family\"; } catch {}"
+    " showQueue(queueView);"
+    " document.addEventListener(\"click\", (e) => { const b = e.target.closest(\"button[data-queue-view]\"); if (!b) return;"
+    " showQueue(b.dataset.queueView); try { localStorage.setItem(\"queue-view\", b.dataset.queueView); } catch {} });"
     f" tick(); setInterval(tick, 1000); setTimeout(reload, {REFRESH_SECONDS * 1000});"
 )
 PAGE = """<!doctype html>
@@ -1516,6 +1646,13 @@ svg.flow .cells use.silent { fill: none; stroke: var(--muted); stroke-dasharray:
 svg.flow .cells use.unused { fill: var(--muted); fill-opacity: .6; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
 .swatch.line { height: 2px; border-radius: 0; background: var(--ink); vertical-align: 3px; }
+.switch { margin: 0 0 4px; }
+.switch button { font: inherit; font-size: .85em; color: var(--muted); background: var(--bg); border: 1px solid var(--line); padding: 2px 10px; cursor: pointer; }
+.switch button:first-child { border-radius: 4px 0 0 4px; }
+.switch button:last-child { border-radius: 0 4px 4px 0; border-left: 0; }
+.switch button[aria-pressed="true"] { color: var(--card); background: var(--accent); border-color: var(--accent); }
+.queue-view[data-view="family"], :root[data-queue="family"] .queue-view[data-view="topic"] { display: none; }
+:root[data-queue="family"] .queue-view[data-view="family"] { display: block; }
 @media (max-width: 700px) {
   main { padding: 8px; }
   table.jobs tr { display: block; border-bottom: 1px solid var(--line); padding: 6px 0; }

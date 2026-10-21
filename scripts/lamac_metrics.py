@@ -13,6 +13,12 @@ The queue in time: the page generator (lamac_dashboard.py) writes `voynich_queue
 seconds, one set_values request with a point per topic (tag `topic`, the waiting messages), `in_flight` (the
 messages runners hold) and `results` (the results not yet collected), all with one timestamp (a snapshot). A topic
 without messages is absent from the queue's stats and so from its snapshot: there it counts as 0.
+
+The queue by family: the page generator also writes `voynich_queue_family`, one set_values request per
+QUEUE_BUCKET at most (the first run in a bucket), a point per family with jobs left (tag `family`: running plus
+waiting, parked ones left out) and FAMILY_TOTAL (their sum, so an empty snapshot still marks its bucket). A family
+without jobs left is absent: there it counts as 0. One snapshot per bucket, not per minute: 20-odd families a minute
+would make the chart's read of 24 hours some 30 000 points.
 """
 
 from __future__ import annotations
@@ -36,6 +42,9 @@ QUEUE_BUCKET = 600
 QUEUE_LIMIT = 20_000
 IN_FLIGHT = "in_flight"
 RESULTS = "results"
+METRIC_QUEUE_FAMILY = "voynich_queue_family"
+FAMILY_LIMIT = 20_000
+FAMILY_TOTAL = "_total"
 
 
 def midnight(now: float | None = None) -> float:
@@ -173,6 +182,40 @@ def read_queue(api: object, start: float) -> list[dict]:
     return api.metric_values(METRIC_QUEUE, since=start, limit=QUEUE_LIMIT)
 
 
+def record_queue_families(api: object, left: dict[str, int], stamp: Path, now: float) -> bool:
+    """
+    One snapshot of the jobs left per family as one set_values request, unless the last one (its time in
+    `stamp`) fell in the same QUEUE_BUCKET as `now`.
+
+    Args:
+        left: Family -> its jobs left (lamac_dashboard.remaining); families with none are left out of the snapshot.
+
+    Returns:
+        Whether a snapshot was written. A failing request raises (OSError, HTTPError) and leaves `stamp` as it was.
+    """
+    try:
+        last = float(stamp.read_text())
+    except FileNotFoundError:
+        last = None
+    if last is not None and last // QUEUE_BUCKET == now // QUEUE_BUCKET:
+        return False
+
+    api.call("POST", f"/metrics/{METRIC_QUEUE_FAMILY}/set_values", family_points(left, now))
+    stamp.write_text(f"{now}\n")
+    return True
+
+
+def family_points(left: dict[str, int], now: float) -> list[dict]:
+    """The snapshot's points: one per family with jobs left, then FAMILY_TOTAL."""
+    kept = [(family, n) for family, n in left.items() if n > 0]
+    return [{"timestamp": now, "value": n, "tags": {"family": family}} for family, n in [*kept, (FAMILY_TOTAL, sum(n for _, n in kept))]]
+
+
+def read_queue_families(api: object, start: float) -> list[dict]:
+    """Every point of the queue by family from `start` on, oldest first, at most FAMILY_LIMIT: one request."""
+    return api.metric_values(METRIC_QUEUE_FAMILY, since=start, limit=FAMILY_LIMIT)
+
+
 def queue_buckets(points: list[dict], starts: list[float]) -> tuple[dict[str, list[float]], list[float | None]]:
     """
     Mean waiting messages per topic and mean in-flight messages in each QUEUE_BUCKET-long bucket, over the
@@ -182,9 +225,33 @@ def queue_buckets(points: list[dict], starts: list[float]) -> tuple[dict[str, li
         (topic -> mean waiting per bucket, in the order the topics first appear; in flight per bucket, None
         where no snapshot fell).
     """
+    names, per_bucket = bucketed(points, starts, "topic")
+    waiting = {topic: bucket_means(per_bucket, topic) for topic in names if topic not in (IN_FLIGHT, RESULTS)}
+    in_flight = [sum(s.get(IN_FLIGHT, 0) for s in b) / len(b) if b else None for b in per_bucket]
+    return waiting, in_flight
+
+
+def family_buckets(points: list[dict], starts: list[float]) -> tuple[dict[str, list[float]], list[bool]]:
+    """
+    Mean jobs left per family in each QUEUE_BUCKET-long bucket, over the snapshots that fall in it (a family
+    missing in a snapshot counts 0 there).
+
+    Returns:
+        (family -> mean jobs left per bucket, in the order the families first appear; per bucket whether a
+        snapshot fell in it).
+    """
+    names, per_bucket = bucketed(points, starts, "family")
+    return {family: bucket_means(per_bucket, family) for family in names if family != FAMILY_TOTAL}, [bool(b) for b in per_bucket]
+
+
+def bucketed(points: list[dict], starts: list[float], tag: str) -> tuple[list[str], list[list[dict]]]:
+    """
+    The tag's values in the order they first appear, and per QUEUE_BUCKET-long bucket from starts[0] its snapshots
+    ({tag value: value} of the points sharing a timestamp).
+    """
     snapshots = defaultdict(dict)
     for point in points:
-        snapshots[point["timestamp"]][(point.get("tags") or {}).get("topic")] = point["value"]
+        snapshots[point["timestamp"]][(point.get("tags") or {}).get(tag)] = point["value"]
 
     per_bucket = [[] for _ in starts]
     for timestamp, snapshot in sorted(snapshots.items()):
@@ -192,10 +259,12 @@ def queue_buckets(points: list[dict], starts: list[float]) -> tuple[dict[str, li
         if 0 <= index < len(starts):
             per_bucket[index].append(snapshot)
 
-    topics = [t for t in dict.fromkeys(t for s in snapshots.values() for t in s) if t not in (IN_FLIGHT, RESULTS, None)]
-    waiting = {topic: [sum(s.get(topic, 0) for s in b) / len(b) if b else 0.0 for b in per_bucket] for topic in topics}
-    in_flight = [sum(s.get(IN_FLIGHT, 0) for s in b) / len(b) if b else None for b in per_bucket]
-    return waiting, in_flight
+    names = [name for name in dict.fromkeys(name for s in snapshots.values() for name in s) if name is not None]
+    return names, per_bucket
+
+
+def bucket_means(per_bucket: list[list[dict]], name: str) -> list[float]:
+    return [sum(s.get(name, 0) for s in b) / len(b) if b else 0.0 for b in per_bucket]
 
 
 def queue_bucket_starts(now: float) -> list[float]:
