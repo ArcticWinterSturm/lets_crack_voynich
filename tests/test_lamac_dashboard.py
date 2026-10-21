@@ -265,7 +265,7 @@ FAMILY_SAMPLES = {
     "kostra_p2v2_weak": ["kostra_p2v2_weak_check", "kostra_p2v2_weak_k2c23copy3wholernearesto4_g2-4_B_2of31"],
     "kostra_p2v2_check": ["kostra_p2v2_check", "kostra_p2v2_check_s8", "kostra_p2v2_check_sb"],
     "kostra_p2v4_check": ["kostra_p2v4_check_s8"],
-    "kostra_p2v4_s8_g24": ["kostra_p2v4_k2c23copy4wholernearest_g2-4_B_s8_3of5", "kostra_p2v4_k2c23signs4signrnearest_g2-4_A_s8"],
+    "kostra_p2v4_s8_g24": ["kostra_p2v4_k2c23copy4wholernearest_g2-4_B_s8_3of15", "kostra_p2v4_k2c23signs4signrnearest_g2-4_A_s8"],
     "kostra_p2v3_check": ["kostra_p2v3_check_s8", "kostra_p2v3_check_s8_nul25"],
     "kostra_p2v3_s8_g24": ["kostra_p2v3_k2c23copy4wholernearest_g2-4_B_s8_nul25_3of4", "kostra_p2v3_k2c23signs4signrnearest_g2-4_A_s8_nul25", "kostra_p2v3_k4c34copy3proj_abovernearest_g2-4_B_s8"],
     "kostra_p2v2_s8_word": ["kostra_p2v2_k2c23copy3wholernearest_gword_B_s8_1of2", "kostra_p2v2_k2c23copy4wholernext_gword_B_s8_2of2"],

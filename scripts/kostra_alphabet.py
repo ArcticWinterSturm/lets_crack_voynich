@@ -113,6 +113,8 @@ from language_model import silent_tag  # noqa: E402
 FAMILY = "kostra_p3"
 JOBS_FAMILY = "kostra_p3v2"
 FLOOR2_V2 = "kostra_p2v2"
+FLOOR2_V4 = "kostra_p2v4"
+JOBS_V4_FAMILY = "kostra_p3v4"
 BASE = "abcdefgilmnoprstv"
 RARE = "hkqxyz"
 MERGES = {"k": "c", "q": "c", "z": "s", "u": "v", "w": "v", "j": "i", "y": "i"}
@@ -128,12 +130,16 @@ TOP = 20
 N_OFFSETS = 68
 LANGS = ("latin", "ofr", "italianmed", "frm")
 DATA = Path(__file__).resolve().parent.parent / "data"
+V4_JOBS = DATA / "kostra_p3v4_jobs.txt"
 
 
 def main() -> None:
     args = parse_args()
     if args.write_jobs:
         write_jobs(args.silent)
+        return
+    if args.write_v4_jobs:
+        write_v4_jobs()
         return
 
     lamac.install_stop()
@@ -156,6 +162,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--max-steps", type=int, default=0)
     p.add_argument("--pages", type=int, default=0, help="about this many pages of the form, by stride (0 = all)")
     p.add_argument("--write-jobs", action="store_true", help="the queue rows into data/kostra_p3<tag>_jobs.txt, for the --silent set")
+    p.add_argument("--write-v4-jobs", action="store_true", help=f"the rows after floor 2 measure v4 (kostra_sieve) into {V4_JOBS.name}")
     p.add_argument("--silent", type=silent_option, default="none", help="the letters the plain text never writes: none, vowels or top<N> (see the module)")
     p.add_argument("--control-silent", type=silent_option, default=None, help="with --check: plant the control's text without this set, judge it with --silent (default: the same set)")
     p.add_argument("--checkpoint", type=Path, default=None)
@@ -210,7 +217,7 @@ def bigram_arrays(lang: str, alphabet: str, silent: str = "none") -> tuple[np.nd
     starts = np.zeros(n, dtype=np.int64)
     pairs = np.zeros(n * n, dtype=np.int64)
     for at in range(0, len(codes), BIGRAM_CHUNK):
-        piece = codes[at:at + BIGRAM_CHUNK + 1]
+        piece = codes[at : at + BIGRAM_CHUNK + 1]
         starts += np.bincount(piece[:BIGRAM_CHUNK], minlength=n)
         pairs += np.bincount(piece[:-1].astype(np.uint16) * n + piece[1:], minlength=n * n)
     starts = starts.astype(float)
@@ -495,6 +502,8 @@ def floor2_standing(base: kostra.Skeleton, prefix: str = p2.FAMILY, parts: int =
     checkpoint is missing or unfinished.
     """
     shard = f"{base.device_name}_g{base.group}_{base.form}"
+    if prefix == FLOOR2_V4:
+        return floor2_v4_standing(f"{shard}{kostra.READING_TAG}", parts)
     if parts:
         return floor2_parts_standing(base, prefix, shard, parts, turns or ["vword"], empties or ["no"])
 
@@ -519,6 +528,26 @@ def floor2_parts_standing(base: kostra.Skeleton, prefix: str, shard: str, parts:
     except p2v2.PartNotFinished as e:
         lamac.not_yet(f"floor 2 shard {prefix}_{shard} in {parts} parts: {e}")
     return joined.standing()
+
+
+def floor2_v4_standing(shard: str, parts: int) -> dict[str, set[str]]:
+    """
+    What floor 2 measure v4 (kostra_sieve) left standing in the shard: checkpoints/kostra_p2v4_<shard>.json, or its
+    parts <...>_<i>of<parts>, joined by kostra_sieve.standing_cells (a part holds raw measures of a seam and a block
+    of wheels; the verdict needs them all). NOT_YET while one is missing or unfinished.
+    """
+    import kostra_sieve
+
+    names = [f"{FLOOR2_V4}_{shard}"] if not parts else [f"{FLOOR2_V4}_{shard}_{i}of{parts}" for i in range(1, parts + 1)]
+    datas = []
+    for name in names:
+        path = Path("checkpoints") / f"{name}.json"
+        pulled_or_not_yet(path, "floor 2")
+        data = json.loads(path.read_text())
+        if not data.get("finished"):
+            lamac.not_yet(f"floor 2 checkpoint {path} is not finished yet")
+        datas.append(data)
+    return kostra_sieve.standing_cells(datas)
 
 
 def pulled_or_not_yet(path: Path, floor: str) -> None:
@@ -672,6 +701,38 @@ def write_jobs(silent: str = "none") -> None:
     print(
         f"{1 + len(nearest)} job rows into {path} (check 1, nearest {len(nearest)}); left out without state: nearest {stateless['nearest']}, next / over4 {stateless['next / over4']}; next / over4 with state not written: {rest}"
     )
+
+
+def write_v4_jobs() -> None:
+    """
+    The rows of family kostra_p3v4 into V4_JOBS: the check row, then every ring-2 shard of floor 2 measure v4
+    (kostra_sieve's job file: devices with state, in parts) in every language, reading what
+    that shard left standing (--after 2 --floor2 kostra_p2v4 --floor2-parts N), the pages aligned by
+    kostra.align_pages (--align description). Queue after the p2v4 rows: a missing floor 2 checkpoint exits NOT_YET.
+    """
+    import kostra_sieve
+
+    shards: dict[str, tuple[str, int]] = {}
+    for path in (kostra_sieve.JOBS,):
+        for row in path.read_text().splitlines():
+            if row.startswith("#") or " --check " in row or " --ring 2 " not in row:
+                continue
+            job = row.split(" --job ")[1].split()[0]
+            parts = int(job.rsplit("of", 1)[1]) if job[-1].isdigit() and "of" in job.rsplit("_", 1)[1] else 0
+            shard = job.removeprefix(f"{FLOOR2_V4}_").rsplit("_", 1)[0] if parts else job.removeprefix(f"{FLOOR2_V4}_")
+            device = row.split(job, 1)[1].split(" --steps")[0].split(" --part")[0]
+            shards[shard] = (device, parts)
+    rows = []
+    for shard, (device, parts) in shards.items():
+        floor2 = f" --after 2 --floor2 {FLOOR2_V4}" + (f" --floor2-parts {parts}" if parts else "")
+        rows.extend(f"{FAMILY}: --job {JOBS_V4_FAMILY}_{lang}_{shard} --lang {lang}{device}{floor2} --turns vword --empties no --align description" for lang in LANGS)
+    check = f"{FAMILY}: --job {JOBS_V4_FAMILY}_check_nearest{kostra.READING_TAG} --lang latin --ring 2 --cut 23 --family copy --out 4 --emit whole --reach nearest --group 2-4 --form B --turns vword --empties no --check --align description"
+    V4_JOBS.write_text(
+        "# kostra_alphabet.py (floor 3) after floor 2 measure v4 (kostra_sieve.py): the controls of one shard, then every ring-2 shard of p2v4 x language, pages by kostra.align_pages\n"
+        + "\n".join([check, *rows])
+        + "\n"
+    )
+    print(f"{1 + len(rows)} job rows into {V4_JOBS} (check 1, {len(shards)} shards x {len(LANGS)} languages)")
 
 
 def row_branch(row: str) -> kostra.Skeleton:

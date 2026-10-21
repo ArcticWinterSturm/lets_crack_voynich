@@ -1,0 +1,161 @@
+# kostra_sieve.py (floor 2, measure v4): the check of the fixed measure, written before the runs (21 Oct 2026 18:54)
+# measure: bits per word of the same text on the true wheel against 19 null wheels; pages aligned by align_pages
+# (best common setting first, a page leaves it only for a gain in bits); stands out = below every null wheel AND
+# the best step of its device and seam (smallest margin = bits - median null).
+#
+# predictions (before computing)
+# plants, device k2c23copy4wholernearest, form B, group 2-4, 5 seams, plant nulls 0.25, scribe's errors 0.05 each
+#   (wrong piece, word left out, slipped turn), grid steps 0 1 2 3 4 17 34 51:
+#   P1 plant at k0 > 0: the true step stands out (below all 19 nulls and the best step) in 5/5 seams, margin <= -0.3
+#      bits/word; power (wrong steps not standing out) 7/7 wherever P1 holds.
+#   P2 some wrong steps are below the null wheels (the first word of every line is right at any step), with
+#      margins smaller in size than the true step's.
+#   P3 plant at k 0 (no state): k 0 below the nulls and the best step in >= 4/5 seams (per-page settings make the
+#      true wheel consistent across pages; a null wheel is not).
+#   P4 the k0 > 0 plant with its words shuffled across all pages: nothing stands out in >= 4/5 seams.
+# manuscript, device k4c23signs2signrnearest, form B, k 0 (the v3 outlier, d -0.39):
+#   M1 the true wheel does not stand out at seamnone (p > 0.05); the v3 artifact does not come back.
+#   M2 held-out halves (choose on A, try on B): B at A's v4 settings <= B at A's common setting + 0.02 bits/word
+#      on every wheel; B at A's v3 settings (align_by_coverage) worse than at A's common.
+# cost: one part (one seam, 8 steps, 20 wheels, 40 pages, its control) under 60 min on the pool.
+
+== results (try outputs data/kostra_p2v4_try/*.txt; column: margin = bits/word - median of 19 null wheels)
+== audit plants, floor 2 measure v4: device k2c23copy4wholernearest, vword e0, group 2-4, form B, steps [0, 1, 2, 3, 4, 17, 34, 51], 19 null wheels
+   seamfwdov100   plant k0>0      k0 51: bits/word 13.449 (common 13.661, 18 pages own; null wheels 13.704..13.807) p 0.05, margin -0.289, step rank 1, coverage 0.487 (nulls 0.49..0.49) passed; power 100% (wrong steps margin, < below every null wheel: 0:-0.067< 1:-0.194< 2:-0.228< 3:-0.241< 4:-0.255< 17:-0.163< 34:-0.060<; 7 below)
+        drawn: nulls 2188, slipped turn 136, word left out 132, wrong piece 366; coverage at the true settings 0.4846
+   seamfwdov100   plant k 0       k0 0: bits/word 13.018 (common 13.624, 20 pages own; null wheels 13.322..13.472) p 0.05, margin -0.363, step rank 1, coverage 0.491 (nulls 0.49..0.50) passed; power 100% (wrong steps margin, < below every null wheel: 1:-0.277< 2:-0.273< 3:-0.244< 4:-0.240< 17:-0.154< 34:-0.079< 51:-0.149<; 7 below)
+        drawn: nulls 2193, slipped turn 155, word left out 141, wrong piece 326; coverage at the true settings 0.4915
+   seamfwdov100   plant shuffled  k0 51 (words shuffled): bits/word 15.729 (common 15.736, 4 pages own; null wheels 15.768..15.843) p 0.05, margin -0.085, step rank 5, coverage 0.293 (nulls 0.29..0.29) FAILED; power 86% (wrong steps margin, < below every null wheel: 0:-0.015< 1:-0.103< 2:-0.123< 3:-0.124< 4:-0.138< 17:-0.074< 34:-0.029<; 7 below)
+        drawn: nulls 2188, slipped turn 136, word left out 132, wrong piece 366; coverage at the true settings None
+== audit plants, floor 2 measure v4: device k2c23copy4wholernearest, vword e0, group 2-4, form B, steps [0, 1, 2, 3, 4, 17, 34, 51], 19 null wheels
+   seamfwdpr100   plant k0>0      k0 3: bits/word 13.700 (common 14.165, 20 pages own; null wheels 14.317..14.465) p 0.05, margin -0.709, step rank 1, coverage 0.493 (nulls 0.49..0.50) passed; power 100% (wrong steps margin, < below every null wheel: 0:-0.023< 1:-0.202< 2:-0.338< 4:-0.348< 17:-0.130< 34:-0.037< 51:-0.130<; 7 below)
+        drawn: nulls 2140, slipped turn 144, word left out 141, wrong piece 307; coverage at the true settings 0.4934
+   seamfwdpr100   plant k 0       k0 0: bits/word 13.708 (common 14.339, 20 pages own; null wheels 14.067..14.158) p 0.05, margin -0.399, step rank 1, coverage 0.493 (nulls 0.49..0.49) passed; power 100% (wrong steps margin, < below every null wheel: 1:-0.237< 2:-0.186< 3:-0.197< 4:-0.213< 17:-0.269< 34:-0.206< 51:-0.286<; 7 below)
+        drawn: nulls 2167, slipped turn 133, word left out 133, wrong piece 300; coverage at the true settings 0.4923
+   seamfwdpr100   plant shuffled  k0 3 (words shuffled): bits/word 16.184 (common 16.190, 2 pages own; null wheels 16.266..16.369) p 0.05, margin -0.131, step rank 2, coverage 0.283 (nulls 0.28..0.28) FAILED; power 86% (wrong steps margin, < below every null wheel: 0:+0.000 1:-0.104< 2:-0.126< 4:-0.137< 17:-0.072< 34:-0.022< 51:-0.074<; 6 below)
+        drawn: nulls 2140, slipped turn 144, word left out 141, wrong piece 307; coverage at the true settings None
+== audit plants, floor 2 measure v4: device k2c23copy4wholernearest, vword e0, group 2-4, form B, steps [0, 1, 2, 3, 4, 17, 34, 51], 19 null wheels
+   seamnone       plant k0>0      k0 51: bits/word 13.857 (common 14.206, 19 pages own; null wheels 14.280..14.383) p 0.05, margin -0.461, step rank 1, coverage 0.496 (nulls 0.49..0.50) passed; power 100% (wrong steps margin, < below every null wheel: 0:-0.138< 1:-0.219< 2:-0.286< 3:-0.281< 4:-0.284< 17:-0.269< 34:-0.156<; 7 below)
+        drawn: nulls 2172, slipped turn 149, word left out 135, wrong piece 326; coverage at the true settings 0.4962
+   seamnone       plant k 0       k0 0: bits/word 13.756 (common 14.296, 19 pages own; null wheels 14.027..14.143) p 0.05, margin -0.337, step rank 1, coverage 0.490 (nulls 0.49..0.49) passed; power 100% (wrong steps margin, < below every null wheel: 1:-0.332< 2:-0.301< 3:-0.253< 4:-0.246< 17:-0.294< 34:-0.294< 51:-0.285<; 7 below)
+        drawn: nulls 2138, slipped turn 120, word left out 144, wrong piece 321; coverage at the true settings 0.4905
+   seamnone       plant shuffled  k0 51 (words shuffled): bits/word 14.212 (common 14.212, 0 pages own; null wheels 14.301..14.416) p 0.05, margin -0.141, step rank 6, coverage 0.496 (nulls 0.49..0.50) FAILED; power 86% (wrong steps margin, < below every null wheel: 0:+0.000 1:-0.226< 2:-0.269< 3:-0.270< 4:-0.283< 17:-0.147< 34:-0.055<; 6 below)
+        drawn: nulls 2172, slipped turn 149, word left out 135, wrong piece 326; coverage at the true settings None
+== audit plants, floor 2 measure v4: device k2c23copy4wholernearest, vword e0, group 2-4, form B, steps [0, 1, 2, 3, 4, 17, 34, 51], 19 null wheels
+   seamrevov100   plant k0>0      k0 3: bits/word 13.871 (common 14.075, 18 pages own; null wheels 14.215..14.340) p 0.05, margin -0.432, step rank 1, coverage 0.512 (nulls 0.51..0.51) passed; power 100% (wrong steps margin, < below every null wheel: 0:-0.027< 1:-0.219< 2:-0.285< 4:-0.329< 17:-0.132< 34:-0.045< 51:-0.141<; 7 below)
+        drawn: nulls 2110, slipped turn 136, word left out 147, wrong piece 349; coverage at the true settings 0.5074
+   seamrevov100   plant k 0       k0 0: bits/word 13.392 (common 13.897, 15 pages own; null wheels 13.657..13.771) p 0.05, margin -0.330, step rank 1, coverage 0.532 (nulls 0.53..0.53) passed; power 100% (wrong steps margin, < below every null wheel: 1:-0.206< 2:-0.269< 3:-0.273< 4:-0.309< 17:-0.251< 34:-0.203< 51:-0.251<; 7 below)
+        drawn: nulls 2043, slipped turn 142, word left out 150, wrong piece 332; coverage at the true settings 0.5239
+   seamrevov100   plant shuffled  k0 3 (words shuffled): bits/word 14.981 (common 14.990, 2 pages own; null wheels 15.083..15.205) p 0.05, margin -0.182, step rank 2, coverage 0.419 (nulls 0.42..0.42) FAILED; power 86% (wrong steps margin, < below every null wheel: 0:-0.010< 1:-0.138< 2:-0.178< 4:-0.197< 17:-0.099< 34:-0.032< 51:-0.109<; 7 below)
+        drawn: nulls 2110, slipped turn 136, word left out 147, wrong piece 349; coverage at the true settings None
+== audit plants, floor 2 measure v4: device k2c23copy4wholernearest, vword e0, group 2-4, form B, steps [0, 1, 2, 3, 4, 17, 34, 51], 19 null wheels
+   seamrevpr100   plant k0>0      k0 3: bits/word 14.032 (common 14.306, 19 pages own; null wheels 14.450..14.618) p 0.05, margin -0.524, step rank 1, coverage 0.499 (nulls 0.49..0.50) passed; power 100% (wrong steps margin, < below every null wheel: 0:-0.018< 1:-0.213< 2:-0.321< 4:-0.373< 17:-0.176< 34:-0.043< 51:-0.146<; 7 below)
+        drawn: nulls 2148, slipped turn 153, word left out 133, wrong piece 310; coverage at the true settings 0.4954
+   seamrevpr100   plant k 0       k0 0: bits/word 13.925 (common 14.394, 19 pages own; null wheels 14.173..14.307) p 0.05, margin -0.344, step rank 1, coverage 0.481 (nulls 0.48..0.48) passed; power 100% (wrong steps margin, < below every null wheel: 1:-0.229< 2:-0.245< 3:-0.247< 4:-0.261< 17:-0.157< 34:-0.182< 51:-0.163<; 7 below)
+        drawn: nulls 2173, slipped turn 124, word left out 124, wrong piece 360; coverage at the true settings 0.4799
+   seamrevpr100   plant shuffled  k0 3 (words shuffled): bits/word 15.087 (common 15.087, 0 pages own; null wheels 15.218..15.369) p 0.05, margin -0.209, step rank 2, coverage 0.414 (nulls 0.41..0.41) FAILED; power 86% (wrong steps margin, < below every null wheel: 0:-0.004< 1:-0.180< 2:-0.207< 4:-0.244< 17:-0.129< 34:-0.032< 51:-0.126<; 7 below)
+        drawn: nulls 2148, slipped turn 153, word left out 133, wrong piece 310; coverage at the true settings None
+   seamnone       wheel  0 bits/word 13.810 (common 13.810, 0 pages own, coverage 0.210); held-out B: at A's v4 settings 13.814, at A's common 13.814, at A's v3 settings 13.832 (2 settings)
+   seamnone       wheel  2 bits/word 13.810 (common 13.810, 0 pages own, coverage 0.210); held-out B: at A's v4 settings 13.814, at A's common 13.814, at A's v3 settings 14.057 (3 settings)
+   seamnone       k 0 true wheel: bits/word 13.810 (common 13.810, 0 pages own; null wheels 13.810..13.810) p 1.00, margin +0.000, step rank 1, coverage 0.210 (nulls 0.21..0.21): does not stand out
+
+== manuscript, k 0, the other seams (true wheel vs 19 nulls; held-out B at A's v4 / common / v3 on wheel 0)
+   seamfwdov100   wheel  0 bits/word 14.411 (common 14.411, 0 pages own, coverage 0.112); held-out B: at A's v4 settings 14.471, at A's common 14.471, at A's v3 settings 14.493 (3 settings)
+   seamfwdov100   k 0 true wheel: bits/word 14.411 (common 14.411, 0 pages own; null wheels 14.411..14.411) p 1.00, margin +0.000, step rank 1, coverage 0.112 (nulls 0.11..0.11): does not stand out
+   seamfwdpr100   wheel  0 bits/word 14.559 (common 14.559, 0 pages own, coverage 0.107); held-out B: at A's v4 settings 14.561, at A's common 14.561, at A's v3 settings 14.577 (4 settings)
+   seamfwdpr100   k 0 true wheel: bits/word 14.559 (common 14.559, 0 pages own; null wheels 14.559..14.559) p 1.00, margin +0.000, step rank 1, coverage 0.107 (nulls 0.11..0.11): does not stand out
+   seamrevov100   wheel  0 bits/word 13.955 (common 13.955, 0 pages own, coverage 0.186); held-out B: at A's v4 settings 14.053, at A's common 14.053, at A's v3 settings 14.069 (2 settings)
+   seamrevov100   k 0 true wheel: bits/word 13.955 (common 13.955, 0 pages own; null wheels 13.955..13.955) p 1.00, margin +0.000, step rank 1, coverage 0.186 (nulls 0.19..0.19): does not stand out
+   seamrevpr100   wheel  0 bits/word 14.003 (common 14.003, 0 pages own, coverage 0.183); held-out B: at A's v4 settings 14.119, at A's common 14.119, at A's v3 settings 14.135 (2 settings)
+   seamrevpr100   k 0 true wheel: bits/word 14.003 (common 14.003, 0 pages own; null wheels 14.003..14.003) p 0.70, margin +0.000, step rank 1, coverage 0.183 (nulls 0.18..0.18): does not stand out
+
+== floor 3 alignment (kostra_alphabet, align histogram) - kostra_sieve --audit floor3, 5 null wheels
+   columns: B bits/word at A's histogram / A's common / A's v4 settings; settings used by histogram on A; plant pages at the true setting up to one offset: histogram, v4
+   seamnone       k  1 wheel  0  B 16.189 / 15.947 / 15.948  (4 settings)  plant 0.40 0.40
+   seamnone       k  1 wheel  1  B 16.216 / 15.877 / 15.877  (4 settings)  plant nan nan
+   seamnone       k  1 wheel  2  B 16.262 / 15.928 / 15.928  (4 settings)  plant nan nan
+   seamnone       k  1 wheel  3  B 15.911 / 15.762 / 15.765  (3 settings)  plant nan nan
+   seamnone       k  1 wheel  4  B 15.986 / 15.875 / 15.875  (4 settings)  plant nan nan
+   seamnone       k  1 wheel  5  B 16.080 / 15.939 / 15.947  (4 settings)  plant nan nan
+   seamnone       k  3 wheel  0  B 16.166 / 16.072 / 16.075  (5 settings)  plant 1.00 1.00
+   seamnone       k  3 wheel  1  B 16.241 / 16.183 / 16.185  (5 settings)  plant nan nan
+   seamnone       k  3 wheel  2  B 16.356 / 16.216 / 16.218  (6 settings)  plant nan nan
+   seamnone       k  3 wheel  3  B 16.212 / 16.090 / 16.089  (6 settings)  plant nan nan
+   seamnone       k  3 wheel  4  B 16.216 / 16.118 / 16.125  (5 settings)  plant nan nan
+   seamnone       k  3 wheel  5  B 16.233 / 16.143 / 16.147  (5 settings)  plant nan nan
+   seamnone       k 17 wheel  0  B 16.182 / 16.113 / 16.117  (4 settings)  plant 0.70 0.55
+   seamnone       k 17 wheel  1  B 16.041 / 15.990 / 15.995  (4 settings)  plant nan nan
+   seamnone       k 17 wheel  2  B 16.119 / 16.091 / 16.095  (4 settings)  plant nan nan
+   seamnone       k 17 wheel  3  B 15.974 / 15.911 / 15.914  (4 settings)  plant nan nan
+   seamnone       k 17 wheel  4  B 16.239 / 16.113 / 16.117  (4 settings)  plant nan nan
+   seamnone       k 17 wheel  5  B 15.897 / 15.884 / 15.884  (4 settings)  plant nan nan
+   seamnone       k 51 wheel  0  B 16.171 / 16.101 / 16.107  (4 settings)  plant 0.65 0.70
+   seamnone       k 51 wheel  1  B 16.037 / 15.996 / 16.003  (4 settings)  plant nan nan
+   seamnone       k 51 wheel  2  B 16.106 / 16.082 / 16.089  (4 settings)  plant nan nan
+   seamnone       k 51 wheel  3  B 15.988 / 15.916 / 15.917  (4 settings)  plant nan nan
+   seamnone       k 51 wheel  4  B 16.232 / 16.129 / 16.136  (4 settings)  plant nan nan
+   seamnone       k 51 wheel  5  B 15.895 / 15.882 / 15.889  (4 settings)  plant nan nan
+   columns: B bits/word at A's histogram / A's common / A's v4 settings; settings used by histogram on A; plant pages at the true setting up to one offset: histogram, v4
+   seamrevov100   k  3 wheel  0  B 16.503 / 16.427 / 16.428  (6 settings)  plant 0.70 1.00
+   seamrevov100   k  3 wheel  1  B 16.598 / 16.522 / 16.523  (5 settings)  plant nan nan
+   seamrevov100   k  3 wheel  2  B 16.661 / 16.546 / 16.546  (6 settings)  plant nan nan
+   seamrevov100   k  3 wheel  3  B 16.537 / 16.444 / 16.447  (6 settings)  plant nan nan
+   seamrevov100   k  3 wheel  4  B 16.552 / 16.465 / 16.470  (4 settings)  plant nan nan
+   seamrevov100   k  3 wheel  5  B 16.559 / 16.481 / 16.482  (5 settings)  plant nan nan
+   seamrevov100   k 17 wheel  0  B 16.515 / 16.456 / 16.463  (4 settings)  plant 0.50 0.65
+   seamrevov100   k 17 wheel  1  B 16.396 / 16.355 / 16.364  (4 settings)  plant nan nan
+   seamrevov100   k 17 wheel  2  B 16.456 / 16.434 / 16.438  (4 settings)  plant nan nan
+   seamrevov100   k 17 wheel  3  B 16.348 / 16.287 / 16.294  (4 settings)  plant nan nan
+   seamrevov100   k 17 wheel  4  B 16.557 / 16.457 / 16.463  (4 settings)  plant nan nan
+   seamrevov100   k 17 wheel  5  B 16.281 / 16.264 / 16.267  (4 settings)  plant nan nan
+   k2c23signs4signrnearest: impossible (0 items for 20 letters), not measured
+
+== cost (try): part = one seam x all 20 wheels (old cut): copy seamnone 51 min on a fast machine; signs > 60 min on a Pi (timed out at 61 %). New cut (15 parts: a seam x a block of 6-7 wheels): signs 7of15 on the slowest Pi 23 min
+   control seamnone             k0 51: bits/word 13.857 (common 14.206, 19 pages own; null wheels 14.280..14.383) p 0.05, margin -0.461, step rank 1, coverage 0.496 (nulls 0.49..0.50) passed; power 10
+   k  0 asis_asis_seamnone_keep        bits/word 15.459 (common 15.459, 0 pages own; null wheels 15.457..15.459) p 1.00, margin +0.000, step rank 2, coverage 0.300 (nulls 0.30..0.30): ruled out
+   k  1 asis_asis_seamnone_keep        bits/word 16.206 (common 16.208, 10 pages own; null wheels 15.916..16.341) p 0.55, margin +0.013, step rank 3, coverage 0.292 (nulls 0.30..0.30): ruled out
+   k  2 asis_asis_seamnone_keep        bits/word 16.318 (common 16.320, 7 pages own; null wheels 16.060..16.448) p 0.40, margin -0.009, step rank 1, coverage 0.292 (nulls 0.29..0.30): ruled out
+   k  3 asis_asis_seamnone_keep        bits/word 16.379 (common 16.384, 24 pages own; null wheels 16.052..16.445) p 0.70, margin +0.056, step rank 4, coverage 0.294 (nulls 0.30..0.30): ruled out
+   k  4 asis_asis_seamnone_keep        bits/word 16.441 (common 16.453, 24 pages own; null wheels 16.006..16.421) p 1.00, margin +0.113, step rank 5, coverage 0.297 (nulls 0.29..0.30): ruled out
+   k 17 asis_asis_seamnone_keep        bits/word 16.070 (common 16.077, 20 pages own; null wheels 15.657..16.087) p 0.90, margin +0.143, step rank 6, coverage 0.300 (nulls 0.28..0.30): ruled out
+   k 34 asis_asis_seamnone_keep        bits/word 15.772 (common 15.776, 14 pages own; null wheels 15.468..15.773) p 0.95, margin +0.161, step rank 8, coverage 0.300 (nulls 0.30..0.30): ruled out
+   k 51 asis_asis_seamnone_keep        bits/word 16.071 (common 16.079, 18 pages own; null wheels 15.658..16.082) p 0.90, margin +0.148, step rank 7, coverage 0.300 (nulls 0.28..0.30): ruled out
+== summary
+   seamnone       control passed (power 100%); below the null wheels 0/8, stands out 0; best 15.459 bits/word, best of each null wheel 15.457..15.459: p 1.00
+
+== noise floor: the manuscript's words shuffled across all pages (--text shuffled), k2c23copy4wholernearest B, 19 null wheels
+   seamfwdov100   control passed (power 100%); below the null wheels 0/8, stands out 0; best 16.742 bits/word, best of each null wheel 16.740..16.742: p 1.00
+   seamfwdpr100   control passed (power 100%); below the null wheels 0/8, stands out 0; best 16.924 bits/word, best of each null wheel 16.924..16.924: p 1.00
+   seamnone       control passed (power 100%); below the null wheels 0/8, stands out 0; best 15.459 bits/word, best of each null wheel 15.457..15.459: p 1.00
+   seamrevov100   control passed (power 100%); below the null wheels 0/8, stands out 0; best 15.945 bits/word, best of each null wheel 15.943..15.945: p 1.00
+   noise_tsh_seamrevpr100: timed out (3600 s)
+
+== floor 3 control (kostra_alphabet --check, latin, k2c23copy4wholernearest B, 13 seams): --align description vs histogram
+== floor 3, alphabet on the row: device k2c23copy4wholernearest, group 2-4, form B, language latin; 14008 readings (alphabet x orientation x page offset), the TOP 20 of t
+   control vword_e0 seamfwdov60      k0 63: bits even/odd/hands 2.87/2.86/2.86  reading ['abcdefhilmnoprstv', 'fwd'], letters right 48%: passed
+   control vword_e0 seamfwdov80      k0 12: bits even/odd/hands 2.91/2.90/2.90  reading ['abcdefhilmnoprstv', 'fwd'], letters right 50%: passed
+   control vword_e0 seamfwdov100     k0 42: bits even/odd/hands 2.87/2.87/2.87  reading ['abcdefgilmnoqrstv', 'fwd'], letters right 49%: passed
+   control vword_e0 seamfwdpr60      k0 15: bits even/odd/hands 2.91/2.92/2.92  reading ['abcdefhilmnoprstv', 'fwd'], letters right 52%: passed
+   control vword_e0 seamfwdpr80      k0 21: bits even/odd/hands 2.97/2.99/2.99  reading ['abcdefhilmnoprstv', 'fwd'], letters right 57%: passed
+   control vword_e0 seamfwdpr100     k0 32: bits even/odd/hands 2.95/2.98/2.98  reading ['abcdefgilmnoprtvx', 'fwd'], letters right 48%: passed
+   control vword_e0 seamnone         k0 67: bits even/odd/hands 3.13/3.00/3.00  reading ['abcdeghilmnoprstv', 'fwd'], letters right 35%: FAILED
+   control vword_e0 seamrevov60      k0 46: bits even/odd/hands 3.05/2.99/2.99  reading ['abcdeghilmnoprstv', 'fwd'], letters right 40%: FAILED
+   control vword_e0 seamrevov80      k0 65: bits even/odd/hands 3.02/3.09/3.09  reading ['abcdefghilmnoprtv', 'fwd'], letters right 32%: FAILED
+   control vword_e0 seamrevov100     k0 39: bits even/odd/hands 2.91/2.91/2.91  reading ['abcdefhilmnoprstv', 'fwd'], letters right 52%: passed
+   control vword_e0 seamrevpr60      k0 18: bits even/odd/hands 2.93/2.94/2.94  reading ['abcdeghilmnoprstv', 'fwd'], letters right 54%: passed
+   control vword_e0 seamrevpr80      k0 45: bits even/odd/hands 2.96/2.94/2.94  reading ['abcdefhilmnoprstv', 'fwd'], letters right 53%: passed
+   control vword_e0 seamrevpr100     k0 57: bits even/odd/hands 2.96/2.94/2.94  reading ['abcdefgilmnoprstv', 'fwd'], letters right 52%: passed
+== floor 3, alphabet on the row: device k2c23copy4wholernearest, group 2-4, form B, language latin; 14008 readings (alphabet x orientation x page offset), the TOP 20 of t
+   control vword_e0 seamfwdov60      k0 63: bits even/odd/hands 2.87/2.86/2.86  reading ['abcdefhilmnoprstv', 'fwd'], letters right 48%: passed
+   control vword_e0 seamfwdov80      k0 12: bits even/odd/hands 2.91/2.90/2.90  reading ['abcdefhilmnoprstv', 'fwd'], letters right 50%: passed
+   control vword_e0 seamfwdov100     k0 42: bits even/odd/hands 2.87/2.89/2.89  reading ['abcdefgilmnoqrstv', 'fwd'], letters right 46%: passed
+   control vword_e0 seamfwdpr60      k0 15: bits even/odd/hands 2.92/2.95/2.95  reading ['abcdefhilmnoprstv', 'fwd'], letters right 49%: passed
+   control vword_e0 seamfwdpr80      k0 21: bits even/odd/hands 2.97/2.99/2.99  reading ['abcdefhilmnoprstv', 'fwd'], letters right 57%: passed
+   control vword_e0 seamfwdpr100     k0 32: bits even/odd/hands 3.08/3.09/3.09  reading ['bcdefgilmnopqrstv', 'fwd'], letters right 7%: FAILED
+   control vword_e0 seamnone         k0 67: bits even/odd/hands 3.05/3.02/3.02  reading ['abcdefhilmnoprstv', 'fwd'], letters right 44%: FAILED
+   control vword_e0 seamrevov60      k0 46: bits even/odd/hands 2.94/2.91/2.91  reading ['abcdefhilmnoprstv', 'fwd'], letters right 50%: passed
+   control vword_e0 seamrevov80      k0 65: bits even/odd/hands 2.92/2.93/2.93  reading ['abcdefhilmnoprstv', 'fwd'], letters right 54%: passed
+   control vword_e0 seamrevov100     k0 39: bits even/odd/hands 2.98/3.02/3.02  reading ['abcdeghilmnoprstv', 'fwd'], letters right 33%: FAILED
+   control vword_e0 seamrevpr60      k0 18: bits even/odd/hands 2.96/2.99/2.99  reading ['abcdeghilmnoprstv', 'fwd'], letters right 45%: passed
+   control vword_e0 seamrevpr80      k0 45: bits even/odd/hands 2.99/2.94/2.94  reading ['abcdefhilmnoprstv', 'fwd'], letters right 53%: passed
+   control vword_e0 seamrevpr100     k0 57: bits even/odd/hands 2.97/2.94/2.94  reading ['abcdefgilmnoprstv', 'fwd'], letters right 52%: passed

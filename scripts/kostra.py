@@ -117,7 +117,11 @@ SENT_PF = ("asis", "merge")
 SENT_RS = ("asis", "merge")
 STACK = "careful"
 ALIGN_ROUNDS = 4
-ALIGNS = ("histogram", "coverage")
+ALIGNS = ("histogram", "coverage", "description")
+DESCRIPTION_ROUNDS = 8
+COMMON_RANK_ITERS = 10
+COMMON_REFIT = 3
+QUICK_ITERS = 3
 EM_ITERS = 30
 EM_PRIOR = 0.01
 PLAIN_LANG = "ofr"
@@ -827,12 +831,17 @@ class Unwinder:
         pooled histogram of the other pages (rounds of it, from setting 0), as a Vigenere text is aligned. The
         settings come out right up to one offset common to all pages, which only renames the items. With align
         "coverage" the settings are chosen by align_by_coverage instead (the histogram alignment loses the true
-        settings of a plant: the even split of the candidates flattens the histograms).
+        settings of a plant: the even split of the candidates flattens the histograms), with "description" by
+        align_pages (never longer than one common setting; floor 2 measure v4, floor 3 after it).
         """
         n = self.device.n_settings
         per_setting = [[self.unwind([page], [s]) for s in range(n)] for page in pages]
         if self.align == "coverage":
             self.aligned = (align_by_coverage(per_setting, self.device.n_items, rounds), per_setting)
+            return self.aligned_at(0)
+        if self.align == "description":
+            self.alignment = align_pages(per_setting, self.device.n_items, uncut_word_bits(self.sk.group, self.device.n_items))
+            self.aligned = (self.alignment.settings, per_setting)
             return self.aligned_at(0)
         histograms = [[item_histogram(u.lines) for u in row] for row in per_setting]
         chosen = [0] * len(pages)
@@ -971,6 +980,78 @@ def align_by_coverage(per_setting: list[list[Unwound]], n_items: int, rounds: in
             break
         chosen = new
     return chosen
+
+
+def uncut_word_bits(group: str, n_items: int) -> float:
+    """What an uncut word costs: the group's mean letters at log2(items) each (a letter of which nothing is known)."""
+    lo, hi = GROUPS[group]
+    return (lo + hi) / 2 * math.log2(n_items)
+
+
+def align_pages(per_setting: list[list[Unwound]], n_items: int, uncut_bits: float, rounds: int = DESCRIPTION_ROUNDS) -> Alignment:
+    """
+    The page settings with the shortest description of the text (kostra_sieve.py, Alignment: why): the best common
+    setting, then rounds of every page at its own best setting under the current item distribution, a round kept
+    only when the whole description got shorter. Never longer than the best common setting.
+
+    Args:
+        per_setting: Every page unwound at every setting (per_setting[page][setting]).
+        n_items: Items of the device's input ring.
+        uncut_bits: What one uncut word costs.
+        rounds: At most this many rounds after the common setting.
+    """
+    n = len(per_setting[0])
+    own_bits = math.log2(n)
+    sets = [[letter_sets(u.lines) for u in row] for row in per_setting]
+    uncut = [[(u.words - u.parsed) * uncut_bits for u in row] for row in per_setting]
+
+    def page_bits(q: int, s: int, p: dict[int, float]) -> float:
+        return uncut[q][s] - set_loglik(sets[q][s], p)
+
+    def fit(chosen: list[int], common: int, iters: int, start: dict | None = None) -> tuple[dict[int, float], float]:
+        pool: Counter = Counter()
+        for q, s in enumerate(chosen):
+            pool.update(sets[q][s])
+        p = item_em(pool, n_items, iters, start)
+        return p, sum(page_bits(q, s, p) for q, s in enumerate(chosen)) + own_bits * sum(s != common for s in chosen)
+
+    pages = len(per_setting)
+    ranked = sorted(range(n), key=lambda s: fit([s] * pages, s, COMMON_RANK_ITERS)[1])
+    fits = {s: fit([s] * pages, s, EM_ITERS) for s in ranked[:COMMON_REFIT]}
+    common = min(fits, key=lambda s: fits[s][1])
+    p, total = fits[common]
+    common_total = total
+    chosen = [common] * pages
+    for _ in range(rounds):
+        proposal, p_quick = list(chosen), p
+        pool: Counter = Counter()
+        for q, s in enumerate(proposal):
+            pool.update(sets[q][s])
+        for q in range(pages):
+            best = min(range(n), key=lambda s: page_bits(q, s, p_quick) + (own_bits if s != common else 0.0))
+            if best != proposal[q]:
+                pool.subtract(sets[q][proposal[q]])
+                pool.update(sets[q][best])
+                proposal[q] = best
+                p_quick = item_em(pool, n_items, QUICK_ITERS, p_quick)
+        if proposal == chosen:
+            break
+        p_new, total_new = fit(proposal, common, EM_ITERS, p_quick)
+        if total_new >= total:
+            break
+        chosen, p, total = proposal, p_new, total_new
+    return Alignment(chosen, common, total, common_total, sum(s != common for s in chosen))
+
+
+@dataclass
+class Alignment:
+    """The page settings align_pages chose, the common setting it started from, the description of both in bits, pages on their own setting."""
+
+    settings: list[int]
+    common: int
+    bits: float
+    common_bits: float
+    own: int
 
 
 def likelihood(histogram: Counter, pool: Counter, total: float) -> float:
