@@ -25,6 +25,7 @@ TABLE_LIKE = "k2 quarter proj_above"
 RIVALS = (TABLE_LIKE, "k3 facing twin whole", "k2 next opposite proj_below + next twin whole")
 PLAIN = SimpleNamespace(held_out="gallia est omnis divisa in partes tres quarum unam incolunt belgae aliam aquitani tertiam qui ipsorum lingua celtae nostra galli appellantur".split() * 30)
 S2_DIGEST = "5fd076dd8b9f9631"
+S3B_DIGEST = "aa8ca7d336049134"
 
 
 @pytest.fixture(scope="module")
@@ -70,6 +71,49 @@ def test_s2_scores_bit_by_bit_as_before_s3(wheel, lang):
             f = scored(wheel, lang, name, text, rel, "s2")
             out[f"{mode} {name}"] = {k: f[k] for k in ("single", "program_bits", "null", "gain", "vs_single")}
     assert hashlib.sha256(json.dumps(out, sort_keys=True).encode()).hexdigest()[:16] == S2_DIGEST
+
+
+def s3b_fingerprint(wheel, lang) -> dict:
+    """The s3b fields (and its shuffled text) of the plant and a table-like rival under both kinds of turns: the digest s3c must leave alone."""
+    out = {}
+    for mode in ("coverage", "prevword"):
+        rule = None if mode == "coverage" else hruba.TurnRule("prevword", 0)
+        prog = sito.parse_program(PLANT_A)
+        if rule:
+            lines, _, _ = hruba.planted_lines_by_rule(wheel, prog, MS_LINES, PLAIN, random.Random(3), "sign", rule, 0.04)
+        else:
+            lines, _ = hruba.planted_lines(wheel, prog, MS_PAGES, MS_LINES, PLAIN, random.Random(3), "sign")
+        text = [[hruba.word_readings(w, CANON) for w in ws] for ws in lines]
+        rel = None
+        if rule:
+            text, indicators = hruba.split_indicators(text, rule)
+            rel = hruba.relative_turns(text, indicators, rule, hruba.row_places(wheel.rings))
+        shuffled = hruba.shuffled_words(text, random.Random(1009))
+        null_text = (shuffled, hruba.relative_turns(shuffled, indicators, rule, hruba.row_places(wheel.rings)) if rule else None)
+        for name in (PLANT_A, TABLE_LIKE):
+            p = sito.parse_program(name)
+            device = hruba.ProgramDevice(wheel, p, hruba.table_key(wheel, p), CANON)
+            cut = [[device.cut(w) for w in ws] for ws in text]
+            job = job_of(lang, device)
+            f = hruba.score_program(job, device, cut, MS_PAGES, "pageline", rel, "s3")[0]
+            f |= hruba.shuffled_fields(job, device, null_text, MS_PAGES, "pageline", f["gain"])
+            out[f"{mode} {name}"] = {k: v for k, v in f.items() if k != "turns"}
+    return out
+
+
+def job_of(lang, device, moves=3000, null_draws=None):
+    args = argparse.Namespace(moves=moves, cap=1, freq_cost=0.0, step=0, click="row", mode="shift", row12="r", state="pageline", lang="latin", part="rukopis", checkpoint=None, status_dir=None, draws=1, control_draws=1, variant="hruba", bench="sign", restarts=1, tie_cost=0.5, control_deviation=0.4, null="random")
+    if null_draws is not None:
+        args.null_draws = null_draws
+    job = kolo.WheelJob(args, lang, lamac.unigram_entropy(lang), device, {0: 0})
+    job.state = {"done": {}, "phase": None}
+    return job
+
+
+@pytest.mark.skipif(lamac_native.LIB is None, reason="the digest is of the native annealer")
+def test_s3b_scores_bit_by_bit_as_before_s3c(wheel, lang):
+    out = s3b_fingerprint(wheel, lang)
+    assert hashlib.sha256(json.dumps(out, sort_keys=True).encode()).hexdigest()[:16] == S3B_DIGEST
 
 
 def test_s3_gives_a_table_like_program_no_gain_on_text_it_does_not_encipher(wheel, lang):
@@ -237,3 +281,62 @@ def test_the_regrouped_null_keeps_the_count_of_every_cell():
         regrouped = hruba.regrouped_cells(device, cut, turns, random.Random(seed))
         null = Counter(c for row in hruba.items_at_turns(device, cut, turns, regrouped) for _, xs in row for c in xs)
         assert sorted(null.values()) == sorted(program.values())
+
+
+def test_the_exact_null_keeps_every_cells_count_when_one_piece_dominates():
+    table = tuple(tuple(("e", "ol", "dy", "ar", "or", "y")[(i + t) % 6] for i in range(6)) for t in range(kolo.TURNS))
+    device = hruba.ProgramDevice(None, None, table, CANON)
+    cut = [[["e"] * 40 + ["ol"] * 3 + ["dy", "ar", "or", "y", "qo"]] for _ in range(kolo.TURNS)]
+    turns = [[t] for t in range(kolo.TURNS)]
+    program = Counter(c for row in hruba.items_at_turns(device, cut, turns) for _, xs in row for c in xs)
+    nulls, overlap = hruba.exact_regroupings(device, cut, turns, 4)
+    fragments = hruba.program_fragments(device, cut, turns)
+    assert sum(fragments.values()) == hruba.written_pieces(device, cut, turns) and len(nulls) == 4 and overlap < 0.5
+    for cells in nulls:
+        assert set(cells) == set(fragments)
+        null = Counter(c for row in hruba.items_at_turns(device, cut, turns, fragment_cells=cells) for _, xs in row for c in xs)
+        assert null == program
+    assert any(cells != {f: f[1] for f in fragments} for cells in nulls)
+
+
+def test_a_table_is_unmeasurable_by_s3c_and_the_plant_is_first(wheel, lang):
+    lines, _ = hruba.planted_lines(wheel, sito.parse_program(PLANT_A), MS_PAGES, MS_LINES, PLAIN, random.Random(3), "sign")
+    text, _ = text_of(wheel, lines, None)
+    out = {}
+    for name in (PLANT_A, *RIVALS):
+        prog = sito.parse_program(name)
+        device = hruba.ProgramDevice(wheel, prog, hruba.table_key(wheel, prog), CANON)
+        cut = [[device.cut(w) for w in ws] for ws in text]
+        turns = hruba.fixed_word_turns(device, cut, MS_PAGES, "pageline", None)
+        if hruba.s3c_unmeasurable(device, [(cut, turns)], 3) is not None:
+            out[name] = None
+            continue
+        out[name] = hruba.score_program(job_of(lang, device, null_draws=3), device, cut, MS_PAGES, "pageline", None, "s3c")[0]
+    assert out[TABLE_LIKE] is None and out[PLANT_A] is not None
+    plant = out[PLANT_A]
+    assert plant["s3_null"] == "exact" and plant["null_draws"] == 3 and plant["gain_sd"] >= 0 and plant["null_overlap"] <= hruba.S3C_MAX_OVERLAP
+    assert plant["gain"] > 0.3 and all(f is None or f["gain"] < plant["gain"] for name, f in out.items() if name != PLANT_A)
+    assert hruba.ranking_score(plant) == plant["gain"]
+
+
+def test_s3c_needs_its_own_tag_and_null_draws_belong_to_it(monkeypatch):
+    base = ["lamac_hruba.py", "--cap", "1"]
+    for argv in (
+        ["--score", "s3c", "--tag", "shbench_open_s3b_cap1"],
+        ["--score", "s3c", "--tag", "shbench_open_s3c_s3b_cap1"],
+        ["--score", "s3", "--tag", "shbench_open_s3c_cap1"],
+        ["--score", "s3", "--null-draws", "5", "--tag", "shbench_open_s3b_cap1"],
+        ["--score", "s3c", "--null-draws", "1", "--tag", "shbench_open_s3c_cap1_nd1"],
+        ["--score", "s3c", "--null-draws", "8", "--tag", "shbench_open_s3c_cap1"],
+        ["--score", "s3c", "--tag", "shbench_open_s3c_cap1_nd5"],
+    ):
+        monkeypatch.setattr(sys, "argv", [*base, *argv])
+        with pytest.raises(SystemExit):
+            hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", [*base, "--score", "s3c", "--null-text", "shuffled", "--tag", "shbench_open_s3c_cap1_nsh"])
+    args = hruba.parse_args()
+    assert args.null_draws == hruba.S3C_DRAWS and hruba.null_draws(args) == hruba.S3C_DRAWS
+    monkeypatch.setattr(sys, "argv", [*base, "--score", "s3c", "--null-draws", "8", "--tag", "shbench_open_s3c_cap1_nd8"])
+    assert hruba.parse_args().null_draws == 8
+    monkeypatch.setattr(sys, "argv", [*base, "--score", "s3", "--tag", "shbench_open_s3b_cap1"])
+    assert hruba.parse_args().null_draws is None

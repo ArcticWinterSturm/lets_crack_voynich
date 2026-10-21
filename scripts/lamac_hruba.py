@@ -140,6 +140,18 @@ Score        (s2, 20 Oct 2026) a piece no item writes at the line's turn writes 
              reading the shuffled text worse than its null took a diff of +0.3 on the plant's text without
              reading it (21 Oct, prevword controls), it gains nothing by that. --max-cover X with --min-cover Y
              anneals only programs of cover Y to X (tag segment covYtoX), the complement of a run at the floor X.
+             --score s3c (21 Oct 2026; tag segment s3c) mends the two faults of the s3b null. One draw was noise
+             (sd 0.07 to 0.09 over draws even at 16 cells; 21 of 23 prevword candidates above +0.15 fell under it
+             against the mean of 20), so the gain is the mean over --null-draws K exact regroupings (default 5,
+             gain_sd in the record). And the null did not keep the cells' counts when one piece dominates (frm
+             sh70 `e` 7313 of 14275 places: 6 to 10 cells filled of 13), so the s3c null deals out the
+             program's fragments, never more or fewer places to a cell than the program puts there
+             (exact_regroupings, why there). Where the fragments are few and large no such dealing gets away
+             from the program's own grouping, and no null can test it: a program whose null_overlap (0 chance,
+             1 the program) is above S3C_MAX_OVERLAP on the text or the shuffled one is skipped before any
+             anneal as "unmeasurable", with no score (a table, turn_matters False, always: its fragments are its
+             pieces). Records keep score s3 (the ranking as s3) with s3_null exact, null_draws, null_overlap,
+             gain_sd. Cost: 2 + K anneals a program, 3 + 2K with nsh (s3b 3 and 5).
 
 Source     the list of programs (--programs, else VOYNICH_PROGRAMS, else wheel_programs_list.jsonl in data/; 19 MB,
              on every machine), the shard's programs by the same modulo split as the tables file, each program's
@@ -162,6 +174,7 @@ import json
 import time
 import random
 import argparse
+import statistics
 from pathlib import Path
 from collections import Counter
 from dataclasses import dataclass
@@ -183,9 +196,13 @@ FOREIGN_TRIES = 200
 S3_MIN_WRITTEN = 300
 S3_MIN_SHARE = 0.05
 RULE_SEGMENT = {"indicator": "ind", "prevword": "prevword"}
-SCORES = ("s2", "s3")
-SCORE_SEGMENT = {"s2": "s2", "s3": "s3b"}
-SCORE_SEGMENTS = {"s2", "s3", "s3b"}
+SCORES = ("s2", "s3", "s3c")
+S3_SCORES = {"s3", "s3c"}
+SCORE_SEGMENT = {"s2": "s2", "s3": "s3b", "s3c": "s3c"}
+SCORE_SEGMENTS = {"s2", "s3", "s3b", "s3c"}
+S3C_DRAWS = 5
+S3C_SWAPS = 1000
+S3C_MAX_OVERLAP = 0.25
 ROW_SAME_PLACE = {"p": "f"}
 INDICATOR_LETTERS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "t", "y", "e")
 
@@ -273,13 +290,25 @@ def main() -> None:
                 line["skipped"] = "turn cover"
                 record(args, records, line, started_at)
                 continue
-        if args.score == "s3":
-            written = written_pieces(device, cut, fixed_word_turns(device, cut, pages, args.state, rel))
+        if args.score in S3_SCORES:
+            word_turns = fixed_word_turns(device, cut, pages, args.state, rel)
+            written = written_pieces(device, cut, word_turns)
             line["written"] = written
             if written < min_written(args, cut, rel):
                 line["skipped"] = "few written"
                 record(args, records, line, started_at)
                 continue
+            if args.score == "s3c":
+                texts = [(cut, word_turns)]
+                if null_text is not None:
+                    shuffled_cut = [[device.cut(w) for w in words] for words in null_text[0]]
+                    texts.append((shuffled_cut, fixed_word_turns(device, shuffled_cut, pages, args.state, null_text[1])))
+                overlap = s3c_unmeasurable(device, texts, args.null_draws)
+                if overlap is not None:
+                    line |= {"skipped": "unmeasurable", "null_overlap": round(overlap, 3)}
+                    record(args, records, line, started_at)
+                    print(f"   {name:<60} cover {cover:.0%} | written {written} | UNMEASURABLE: the exact null cannot leave the program's grouping (overlap {overlap:.2f} > {S3C_MAX_OVERLAP}), no score", flush=True)
+                    continue
         job_args = argparse.Namespace(**vars(args))
         job_args.checkpoint = None
         job_args.status_dir = None
@@ -291,16 +320,18 @@ def main() -> None:
         pieces, share = lang.segment(sc.stream(), min_len=5)
         turns = scored.pop("turns")
         if null_text is not None:
-            scored |= shuffled_fields(job, device, null_text, pages, args.state, scored["gain"])
+            scored |= shuffled_fields(job, device, null_text, pages, args.state, scored["gain"], args.score)
         line.update(scored | {"lexicon": round(share, 3), "seconds": round(time.time() - started), "turns": turns})
         if name == args.plant:
             line["letters_right"], line["letters_of"] = letters_back(device, planted_key, key_found)
         record(args, records, line, started_at)
         at_rule = "" if rel is None else f" | offset {line['offset']}, turn cover {line['turn_cover']:.0%}"
-        if args.score == "s3":
-            against = f"written {line['written']} | letters {line['letters']:.3f}, regrouped {line['letters_null']:.3f} | gain {line['gain']:+.3f}"
+        if args.score in S3_SCORES:
+            sd = f" sd {line['gain_sd']:.3f} over {line['null_draws']} draws, overlap {line['null_overlap']:.2f}" if args.score == "s3c" else ""
+            against = f"written {line['written']} | letters {line['letters']:.3f}, regrouped {line['letters_null']:.3f} | gain {line['gain']:+.3f}{sd}"
             if null_text is not None:
-                against += f" | shuffled: written {line['written_shuffled']}, gain {line['gain_shuffled']:+.3f} | diff {line['gain_diff']:+.3f} | rank {line['rank']:+.3f}"
+                sd = f" sd {line['gain_shuffled_sd']:.3f}" if args.score == "s3c" else ""
+                against += f" | shuffled: written {line['written_shuffled']}, gain {line['gain_shuffled']:+.3f}{sd} | diff {line['gain_diff']:+.3f} | rank {line['rank']:+.3f}"
         else:
             against = f"null {line['null']:.3f} | gain {line['gain']:+.3f}"
         print(f"   {name:<60} cover {cover:.0%}{at_rule} | single {line['single']:.3f} | program {line['program_bits']:.3f} | {against} | lexicon {share:.2f} | {time.time() - started:.0f} s")
@@ -314,10 +345,10 @@ def main() -> None:
     print("done")
 
 
-def shuffled_fields(job: kolo.WheelJob, device: ProgramDevice, null_text: tuple[list, list[list[int | None]] | None], pages: list[str], state: str, gain: float) -> dict:
+def shuffled_fields(job: kolo.WheelJob, device: ProgramDevice, null_text: tuple[list, list[list[int | None]] | None], pages: list[str], state: str, gain: float, score: str = "s3") -> dict:
     """
-    The s3 of the same program on the run's text with its words shuffled (--null-text shuffled): annealed at that
-    text's own turns of the rule, regrouped as on the text; diff = the text's gain - the shuffled text's gain.
+    The s3 (or s3c) of the same program on the run's text with its words shuffled (--null-text shuffled): annealed
+    at that text's own turns of the rule, regrouped as on the text; diff = the text's gain - the shuffled text's gain.
     """
     text, rel = null_text
     cut = [[device.cut(w) for w in words] for words in text]
@@ -325,8 +356,13 @@ def shuffled_fields(job: kolo.WheelJob, device: ProgramDevice, null_text: tuple[
         bits = anneal_at_coverage_turns(job, "n:states", device, cut, pages, state)[0]
     else:
         bits = anneal_at_rule_turns(job, "n:states", device, cut, rel)[0]
-    f = s3_fields(job, device, cut, fixed_word_turns(device, cut, pages, state, rel), bits, "n")
-    return {"written_shuffled": f["written"], "gain_shuffled": f["gain"], "gain_diff": round(gain - f["gain"], 3), "rank": round(min(gain, gain - f["gain"]), 3)}
+    word_turns = fixed_word_turns(device, cut, pages, state, rel)
+    if score == "s3c":
+        f = s3c_fields(job, device, cut, word_turns, bits, null_draws(job.args), "n")
+        extra = {"gain_shuffled_sd": f["gain_sd"], "null_overlap_shuffled": f["null_overlap"]}
+    else:
+        f, extra = s3_fields(job, device, cut, word_turns, bits, "n"), {}
+    return {"written_shuffled": f["written"], "gain_shuffled": f["gain"], "gain_diff": round(gain - f["gain"], 3), "rank": round(min(gain, gain - f["gain"]), 3)} | extra
 
 
 def shuffled_words(text: list[list], rng: random.Random) -> list[list]:
@@ -368,6 +404,8 @@ def score_program(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list
     fields = {"single": round(b1, 3), "program_bits": round(bw, 3)}
     if score == "s3":
         fields |= s3_fields(job, device, cut, fixed_word_turns(device, cut, pages, state, rel), bw)
+    elif score == "s3c":
+        fields |= s3c_fields(job, device, cut, fixed_word_turns(device, cut, pages, state, rel), bw, null_draws(job.args))
     else:
         if rel is None:
             null = anneal_at_coverage_turns(job, "p:null0", device.shuffled(random.Random(1000)), cut, pages, state)[0]
@@ -393,6 +431,123 @@ def s3_fields(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list[str
     letters = (program_bits * n - drops * job.drop_cost) / max(1, written)
     letters_null = (bits * n - drops * job.drop_cost) / max(1, written)
     return {"score": "s3", "written": written, "turn_written": round(written / max(1, n), 3), "regrouped": round(bits, 3), "letters": round(letters, 3), "letters_null": round(letters_null, 3), "gain": round(letters_null - letters, 3)}
+
+
+def s3c_fields(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], program_bits: float, draws: int, phase: str = "p") -> dict:
+    """
+    The score s3c of a program annealed at `word_turns` to `program_bits` (see Score in the module): as s3, but
+    against the mean of `draws` exact regroupings (exact_regroupings), each annealed with the program's draws;
+    the gain is the mean over the draws, gain_sd their spread. A program whose null cannot leave its own
+    grouping (null_overlap above S3C_MAX_OVERLAP) is not scored here: see s3c_unmeasurable.
+    """
+    nulls, overlap = exact_regroupings(device, cut, word_turns, draws)
+    written = written_pieces(device, cut, word_turns)
+    bits = []
+    for k, cells in enumerate(nulls):
+        items = items_at_turns(device, cut, word_turns, fragment_cells=cells)
+        b, _, _, sc = job.anneal_wheel(f"{phase}:exact{k}", items, 1, {0: 0}, FixedTurns(device), job.floor, seed_name=f"{phase}:states")
+        bits.append(b)
+    n, drops = sc.n, sc.n - written
+    letters = (program_bits * n - drops * job.drop_cost) / max(1, written)
+    gains = [(b * n - drops * job.drop_cost) / max(1, written) - letters for b in bits]
+    return {"score": "s3", "s3_null": "exact", "null_draws": draws, "null_overlap": round(overlap, 3), "written": written, "turn_written": round(written / max(1, n), 3), "regrouped": round(statistics.mean(bits), 3), "letters": round(letters, 3), "letters_null": round(letters + statistics.mean(gains), 3), "gain": round(statistics.mean(gains), 3), "gain_sd": round(statistics.stdev(gains), 3) if len(gains) > 1 else 0.0}
+
+
+def program_fragments(device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]]) -> Counter[tuple[str, str]]:
+    """The program's fragments: (piece, cell) -> the written places of the piece the program reads as that cell (at the turns where an item of that cell writes it)."""
+    frag: Counter[tuple[str, str]] = Counter()
+    for row, trow in zip(cut, word_turns):
+        for ps, t in zip(row, trow):
+            for p in ps if t is not None else ():
+                i = device.by_turn[t % kolo.TURNS].get(p)
+                if i is not None:
+                    frag[(p, device.sign_of[i])] += 1
+    return frag
+
+
+def exact_regroupings(device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], draws: int) -> tuple[list[dict[tuple[str, str], str]], float]:
+    """
+    The null of s3c (21 Oct 2026): `draws` regroupings of the program's fragments (program_fragments) into its
+    cells, every cell exactly as many written places as under the program, and the mean overlap with the
+    program's own grouping (null_overlap). Why fragments and not pieces: s3b dealt whole pieces, the commonest
+    first, and when one piece dominates (frm prevword k0 sh70, `e` 7313 of 14275 places, 15 pieces on 13
+    cells) no dealing of whole pieces fills the cells as the program does (its null filled 6 to 10 of 13,
+    3.5 % of the places elsewhere) and the gain (+0.31) was the null's mismatch. Dealing whole pieces and
+    splitting the ones that fit nowhere by their turns hit no exact count in 50 tries on sh70 and sh92 (the
+    small cells, 1 to 6 places, need units that small). A fragment is what the program does to a piece: the
+    places of it that it reads alike. The null keeps them and deals out only which fragments share a cell,
+    so it asks whether the program's choice of which pieces to read together beats chance, and keeps the
+    program's split of a piece by its turns (a cipher's own split counts for the null too: conservative).
+    Draw k (random.Random(1000 + k)) starts from the program's grouping, exact by definition, and makes
+    S3C_SWAPS swaps: two random cells trade a subset of their fragments for a subset of the other's with the
+    same number of places (a random sum both reach, the subsets by subset_with_sum). Where few such trades
+    exist (a few large fragments) the null stays near the program and cannot test it; null_overlap says how
+    near: (the share of places in their program cell - the chance of that, sum of (cell / written)^2) /
+    (1 - chance), 0 a grouping independent of the program, 1 the program itself (a table, turn_matters
+    False, is its pieces, one fragment each: 1).
+    """
+    frag = program_fragments(device, cut, word_turns)
+    memo = (tuple(sorted(frag.items())), draws)
+    if memo in device.exact_cache:
+        return device.exact_cache[memo]
+    written = sum(frag.values())
+    target: Counter[str] = Counter()
+    for (_, z), n in frag.items():
+        target[z] += n
+    chance = sum((n / written) ** 2 for n in target.values()) if written else 1.0
+    cells = sorted(target)
+    out, overlaps = [], []
+    for k in range(draws):
+        rng = random.Random(1000 + k)
+        members = {z: sorted(f for f in frag if f[1] == z) for z in cells}
+        for _ in range(S3C_SWAPS if len(cells) > 1 else 0):
+            a, b = rng.sample(cells, 2)
+            ra, rb = reachable_sums(members[a], frag, rng), reachable_sums(members[b], frag, rng)
+            common = (ra[-1] & rb[-1]) >> 1
+            if not common:
+                continue
+            s = 1 + rng.choice([i for i, bit in enumerate(bin(common)[:1:-1]) if bit == "1"])
+            give, take = subset_with_sum(ra, frag, s, rng), subset_with_sum(rb, frag, s, rng)
+            members[a] = sorted((set(members[a]) - set(give)) | set(take))
+            members[b] = sorted((set(members[b]) - set(take)) | set(give))
+        where = {f: z for z, fs in members.items() for f in fs}
+        own = sum(n for f, n in frag.items() if where[f] == f[1]) / max(1, written)
+        overlaps.append((own - chance) / (1 - chance) if chance < 1 else 1.0)
+        out.append(where)
+    device.exact_cache[memo] = (out, statistics.mean(overlaps) if overlaps else 1.0)
+    return device.exact_cache[memo]
+
+
+def reachable_sums(fragments: list[tuple[str, str]], frag: Counter[tuple[str, str]], rng: random.Random) -> list:
+    """The fragments in a random order and, after each of them, the sums of places a subset of the ones so far reaches, as bits of an int ([order, reach after none, after the first, ...])."""
+    order = list(fragments)
+    rng.shuffle(order)
+    reach = [order, 1]
+    for f in order:
+        reach.append(reach[-1] | (reach[-1] << frag[f]))
+    return reach
+
+
+def subset_with_sum(reach: list, frag: Counter[tuple[str, str]], s: int, rng: random.Random) -> list[tuple[str, str]]:
+    """A subset of the fragments of `reach` (reachable_sums) with `s` places: from the last fragment back, taken when the rest cannot reach the sum without it, else at random when the rest can reach it with it too."""
+    order, prefix = reach[0], reach[1:]
+    out = []
+    for i in range(len(order), 0, -1):
+        n = frag[order[i - 1]]
+        without = (prefix[i - 1] >> s) & 1
+        with_it = s >= n and (prefix[i - 1] >> (s - n)) & 1
+        if with_it and (not without or rng.random() < 0.5):
+            out.append(order[i - 1])
+            s -= n
+    if s:
+        raise AssertionError("subset_with_sum: the sum is not reachable")
+    return out
+
+
+def s3c_unmeasurable(device: ProgramDevice, texts: list[tuple[list[list[list[str]]], list[list[int | None]]]], draws: int) -> float | None:
+    """The largest null_overlap over the texts (the run's, and the shuffled one with nsh) when it is above S3C_MAX_OVERLAP: the program cannot be measured by s3c; None when it can."""
+    worst = max(exact_regroupings(device, cut, word_turns, draws)[1] for cut, word_turns in texts)
+    return worst if worst > S3C_MAX_OVERLAP else None
 
 
 def fixed_word_turns(device: ProgramDevice, cut: list[list[list[str]]], pages: list[str], state: str, rel: list[list[int | None]] | None) -> list[list[int | None]]:
@@ -443,11 +598,19 @@ def regrouped_cells(device: ProgramDevice, cut: list[list[list[str]]], word_turn
     return out
 
 
-def items_at_turns(device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], regrouped: dict[str, str] | None = None) -> list[list[tuple[int, list[str]]]]:
+def items_at_turns(device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], regrouped: dict[str, str] | None = None, fragment_cells: dict[tuple[str, str], str] | None = None) -> list[list[tuple[int, list[str]]]]:
     """
     The text as FixedTurns reads it: a piece written at its word's turn as the cell writing it (its cell in
-    `regrouped`), any other piece as itself (a drop); words without a turn left out, so are empty lines.
+    `regrouped`, or its fragment's cell in `fragment_cells`, s3c), any other piece as itself (a drop); words
+    without a turn left out, so are empty lines.
     """
+    if fragment_cells is not None:
+        rows = []
+        for row, trow in zip(cut, word_turns):
+            items = [(0, [fragment_cells[(p, c)] if c != p else p for p, c in ((p, device.written(p, t)) for p in ps)]) for ps, t in zip(row, trow) if t is not None]
+            if items:
+                rows.append(items)
+        return rows
     rows = []
     for row, trow in zip(cut, word_turns):
         items = []
@@ -905,8 +1068,10 @@ def plant_verdict(records: list[dict], plant: str) -> str:
     mine = next((r for r in records if r["program"] == plant), None)
     if mine is None:
         return f"PLANT {plant}: not annealed"
+    if mine.get("skipped") == "unmeasurable":
+        return f"PLANT {plant}: FAILED, unmeasurable (null overlap {mine['null_overlap']:.2f})"
     if "skipped" in mine:
-        return f"PLANT {plant}: FAILED, skipped at cover {mine['cover']:.0%}"
+        return f"PLANT {plant}: FAILED, skipped ({mine['skipped']}) at cover {mine['cover']:.0%}"
     annealed = sorted((r for r in records if "skipped" not in r), key=ranking_score, reverse=True)
     rank = 1 + annealed.index(mine)
     word = "FOUND" if rank == 1 else ("close" if rank <= 3 else "MISSED")
@@ -978,6 +1143,8 @@ def parse_args() -> argparse.Namespace:
     add_turn_arguments(p)
     add_score_arguments(p)
     args = p.parse_args()
+    if args.score == "s3c" and args.null_draws is None:
+        args.null_draws = S3C_DRAWS
     if args.sh == "glyph" and (args.bench_order != "open" or args.merge_pf):
         p.error("--bench-order and --merge-pf belong to the canon reading; --sh glyph reads the text as written")
     error = turn_error(args) or tag_error(args)
@@ -1003,7 +1170,8 @@ def add_turn_arguments(p: argparse.ArgumentParser) -> None:
 
 def add_score_arguments(p: argparse.ArgumentParser) -> None:
     """The score of the run (see Score in the module), shared with lamac_hruba_read."""
-    p.add_argument("--score", choices=SCORES, default="s2", help="s2: bits per piece against the shuffled wheel (a drop at the unigram entropy); s3: the gain per written piece over a random consistent grouping of the same written pieces into the same cells (tag segment s3b)")
+    p.add_argument("--score", choices=SCORES, default="s2", help="s2: bits per piece against the shuffled wheel (a drop at the unigram entropy); s3: the gain per written piece over a random consistent grouping of the same written pieces into the same cells (tag segment s3b); s3c: the same against the mean of --null-draws exact regroupings of the program's fragments, a program whose null cannot leave its grouping unmeasurable (tag segment s3c)")
+    p.add_argument("--null-draws", type=int, default=None, help=f"s3c: draws of the exact null, the gain their mean (default {S3C_DRAWS}; another number needs the tag segment nd<K>)")
     p.add_argument("--min-written", type=int, default=None, help="s3: skip a program writing fewer pieces at its turns before any anneal (default max(300, 5 %% of its pieces))")
     p.add_argument("--null-text", choices=("none", "shuffled"), default="none", help="s3: also score every program on the text with its words shuffled across the lines, rank by the difference of the gains (tag segment nsh)")
 
@@ -1030,7 +1198,14 @@ def turn_error(args: argparse.Namespace) -> str | None:
         return "--max-cover is above --min-cover and at most 1"
     if getattr(args, "score", "s2") == "s2" and getattr(args, "null_text", "none") != "none":
         return "--null-text belongs to --score s3"
+    if getattr(args, "null_draws", None) is not None and (getattr(args, "score", "s2") != "s3c" or args.null_draws < 2):
+        return "--null-draws belongs to --score s3c and is at least 2 (the gain's sd)"
     return None
+
+
+def null_draws(args: argparse.Namespace) -> int:
+    """The draws of the s3c null: --null-draws, else S3C_DRAWS."""
+    return getattr(args, "null_draws", None) or S3C_DRAWS
 
 
 def tag_error(args: argparse.Namespace) -> str | None:
@@ -1046,7 +1221,8 @@ def tag_error(args: argparse.Namespace) -> str | None:
     steps = {x for x in segments if re.fullmatch(r"km?\d+", x)}
     foreign = {x for x in segments if FOREIGN_SEGMENT.fullmatch(x)}
     covers = {x for x in segments if re.fullmatch(r"cov\d+to\d+", x)}
-    if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"} and steps == parts & steps and foreign == parts & foreign and scores == parts & scores and covers == {x for x in parts if x.startswith("cov")}:
+    draws = {x for x in segments if re.fullmatch(r"nd\d+", x)}
+    if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"} and steps == parts & steps and foreign == parts & foreign and scores == parts & scores and covers == {x for x in parts if x.startswith("cov")} and draws == {x for x in parts if re.fullmatch(r"nd\d+", x)}:
         return None
     options = f"--sh {args.sh}{'' if args.sh == 'glyph' else f' --bench-order {args.bench_order}'}{' --merge-pf' if args.merge_pf else ''} --foreign {args.foreign} --cells {args.cells} --cap {args.cap} --turns {args.turns} --score {getattr(args, 'score', 's2')}"
     options += f" --plant-foreign {args.plant_foreign} --plant-foreign-mode {args.plant_foreign_mode}" if getattr(args, "plant_foreign", 0) else ""
@@ -1064,6 +1240,8 @@ def required_tag_parts(args: argparse.Namespace) -> set[str]:
         parts.add(f"cov{round(args.min_cover * 100)}to{round(args.max_cover * 100)}")
     if getattr(args, "null_text", "none") == "shuffled":
         parts.add("nsh")
+    if getattr(args, "score", "s2") == "s3c" and null_draws(args) != S3C_DRAWS:
+        parts.add(f"nd{null_draws(args)}")
     parts |= ({"mergepf"} if args.merge_pf else set()) | ({"keepforeign"} if args.foreign == "keep" else set()) | ({"cellitem"} if args.cells == "item" else set())
     if getattr(args, "turns", "coverage") == "coverage":
         return parts
@@ -1108,6 +1286,7 @@ class ProgramDevice:
         self.sign_of = item_cells(wheel, program, cells) if wheel is not None else [f"i{i:02d}" for i in range(self.n_items)]
         self.signs = sorted(set(self.sign_of))
         self.cache: dict = {}
+        self.exact_cache: dict = {}
 
     def shuffled(self, rng: random.Random) -> ProgramDevice:
         """The null: the same program run on the wheel with the texts of every ring shuffled among that ring's arcs

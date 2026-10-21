@@ -1,0 +1,122 @@
+Brute force score s3c (exact null over the program's fragments, mean of 5 draws, unmeasurable when the null overlaps the program above 0.25): checks, 21 Oct 2026. Sample 18, cap1, nsh. Raw outputs data/try/try_*_<id>.txt.
+
+=== controls: latin, shard 1/75, msh; page | prevword k0 + 4% errors | indicator k0 + 4% errors; plant A and k3; F0 and insert F0.8 (k3 ins80 with --min-cover 0.2). Order: page A F0, A ins80, k3 F0, k3 ins80, prevword same four, indicator same four. Per try: annealed (measured), unmeasurable, pool seconds of the measured programs, top 3 by rank (gain, sd, overlap), tm = turn_matters
+PLANT k2 opposite prev proj_above + prev prev proj_below: FOUND, rank 1 of 41 annealed (1492 programs); gain +0.654, vs single +0.682, key letters back 16/16
+PLANT k2 opposite prev proj_above + prev prev proj_below: FOUND, rank 1 of 37 annealed (1492 programs); gain +0.235, vs single +0.115, key letters back 12/16
+PLANT k3 prev whole + next next proj_above: FOUND, rank 1 of 38 annealed (1493 programs); gain +0.820, vs single +0.754, key letters back 19/19
+PLANT k3 prev whole + next next proj_above: FOUND, rank 1 of 43 annealed (1493 programs); gain +0.575, vs single +0.115, key letters back 18/19
+PLANT k2 opposite prev proj_above + prev prev proj_below: FOUND, rank 1 of 42 annealed (1492 programs); gain +0.669, vs single +0.673, key letters back 16/16
+PLANT k2 opposite prev proj_above + prev prev proj_below: FOUND, rank 1 of 31 annealed (1492 programs); gain +0.237, vs single +0.096, key letters back 12/16
+PLANT k3 prev whole + next next proj_above: FOUND, rank 1 of 37 annealed (1493 programs); gain +0.725, vs single +0.703, key letters back 19/19
+PLANT k3 prev whole + next next proj_above: FOUND, rank 1 of 42 annealed (1493 programs); gain +0.529, vs single +0.084, key letters back 17/19
+PLANT k2 opposite prev proj_above + prev prev proj_below: FOUND, rank 1 of 41 annealed (1492 programs); gain +0.643, vs single +0.623, key letters back 16/16
+PLANT k2 opposite prev proj_above + prev prev proj_below: FOUND, rank 1 of 34 annealed (1492 programs); gain +0.232, vs single +0.107, key letters back 11/16
+PLANT k3 prev whole + next next proj_above: FOUND, rank 1 of 36 annealed (1493 programs); gain +0.784, vs single +0.667, key letters back 19/19
+PLANT k3 prev whole + next next proj_above: FOUND, rank 1 of 42 annealed (1493 programs); gain +0.454, vs single +0.028, key letters back 16/19
+314cf4: annealed 41, unmeasurable 9, seconds 1158 (28/program), tables measured 0 best None
+   +0.590 k2 opposite prev proj_above + prev prev proj_below (gain, sd, overlap ('+0.654', '0.006', '0.01')) tm True
+   +0.040 k2 quarter quarter proj_below + next twin whole (gain, sd, overlap ('+0.044', '0.022', '0.01')) tm True
+   +0.040 k2 above below proj_below + next next whole (gain, sd, overlap ('+0.040', '0.021', '0.03')) tm True
+c63593: annealed 37, unmeasurable 7, seconds 804 (22/program), tables measured 0 best None
+   +0.208 k2 opposite prev proj_above + prev prev proj_below (gain, sd, overlap ('+0.235', '0.011', '-0.00')) tm True
+   +0.032 k2 opposite next proj_below + quarter facing proj_below (gain, sd, overlap ('+0.032', '0.020', '0.03')) tm True
+   +0.025 k2 quarter opposite proj_above + prev opposite proj_below (gain, sd, overlap ('+0.025', '0.015', '0.12')) tm True
+b5cd89: annealed 38, unmeasurable 9, seconds 2217 (58/program), tables measured 0 best None
+   +0.447 k3 prev whole + next next proj_above (gain, sd, overlap ('+0.820', '0.009', '0.02')) tm True
+   +0.070 k2 next opposite whole + next twin proj_above (gain, sd, overlap ('+0.070', '0.079', '0.04')) tm True
+   +0.036 k2 quarter facing proj_below + prev twin whole (gain, sd, overlap ('+0.036', '0.007', '0.07')) tm True
+3e8ec4: annealed 43, unmeasurable 17, seconds 1144 (27/program), tables measured 0 best None
+   +0.528 k3 prev whole + next next proj_above (gain, sd, overlap ('+0.575', '0.016', '-0.00')) tm True
+   +0.057 k1 below proj_below + below facing proj_above (gain, sd, overlap ('+0.063', '0.031', '0.17')) tm True
+   +0.026 k2 opposite twin whole + facing facing proj_below (gain, sd, overlap ('+0.026', '0.024', '0.02')) tm True
+f37b44: annealed 42, unmeasurable 10, seconds 1142 (27/program), tables measured 0 best None
+   +0.588 k2 opposite prev proj_above + prev prev proj_below (gain, sd, overlap ('+0.669', '0.003', '0.01')) tm True
+   +0.045 k2 opposite opposite proj_below + prev quarter whole (gain, sd, overlap ('+0.046', '0.013', '0.01')) tm True
+   +0.043 k2 below next proj_above + facing opposite proj_below (gain, sd, overlap ('+0.043', '0.009', '0.05')) tm True
+85a503: annealed 31, unmeasurable 14, seconds 544 (18/program), tables measured 0 best None
+   +0.237 k2 opposite prev proj_above + prev prev proj_below (gain, sd, overlap ('+0.237', '0.009', '0.00')) tm True
+   +0.032 k2 facing prev whole + next next proj_below (gain, sd, overlap ('+0.032', '0.011', '0.09')) tm True
+   +0.022 k2 quarter opposite proj_below + facing facing proj_below (gain, sd, overlap ('+0.022', '0.017', '0.01')) tm True
+dbba18: annealed 37, unmeasurable 10, seconds 1888 (51/program), tables measured 0 best None
+   +0.433 k3 prev whole + next next proj_above (gain, sd, overlap ('+0.725', '0.010', '0.01')) tm True
+   +0.060 k2 quarter quarter proj_below + next twin whole (gain, sd, overlap ('+0.060', '0.013', '0.02')) tm True
+   +0.044 k2 below opposite whole (gain, sd, overlap ('+0.044', '0.014', '-0.01')) tm True
+2819e5: annealed 42, unmeasurable 28, seconds 982 (23/program), tables measured 0 best None
+   +0.452 k3 prev whole + next next proj_above (gain, sd, overlap ('+0.529', '0.013', '0.00')) tm True
+   +0.034 k2 below prev sign + next quarter whole (gain, sd, overlap ('+0.040', '0.012', '0.10')) tm True
+   +0.033 k2 opposite next proj_below + facing next proj_above (gain, sd, overlap ('+0.049', '0.021', '0.02')) tm True
+5a2af1: annealed 41, unmeasurable 10, seconds 924 (23/program), tables measured 0 best None
+   +0.584 k2 opposite prev proj_above + prev prev proj_below (gain, sd, overlap ('+0.643', '0.010', '0.01')) tm True
+   +0.038 k2 above below proj_below + quarter prev proj_below (gain, sd, overlap ('+0.038', '0.032', '0.01')) tm True
+   +0.034 k2 quarter opposite proj_below + facing facing proj_below (gain, sd, overlap ('+0.034', '0.020', '-0.00')) tm True
+ff9f87: annealed 34, unmeasurable 11, seconds 536 (16/program), tables measured 0 best None
+   +0.217 k2 opposite prev proj_above + prev prev proj_below (gain, sd, overlap ('+0.232', '0.008', '0.01')) tm True
+   +0.050 k2 · proj_below + opposite prev proj_below (gain, sd, overlap ('+0.057', '0.021', '0.03')) tm True
+   +0.049 k2 opposite twin whole + quarter next proj_below (gain, sd, overlap ('+0.049', '0.011', '0.06')) tm True
+5982af: annealed 36, unmeasurable 12, seconds 2463 (68/program), tables measured 0 best None
+   +0.458 k3 prev whole + next next proj_above (gain, sd, overlap ('+0.784', '0.012', '0.01')) tm True
+   +0.064 k2 opposite proj_above + facing opposite proj_below (gain, sd, overlap ('+0.064', '0.025', '-0.02')) tm True
+   +0.045 k2 opposite quarter proj_below + quarter prev whole (gain, sd, overlap ('+0.045', '0.032', '0.07')) tm True
+6ddfcb: annealed 42, unmeasurable 19, seconds 992 (24/program), tables measured 0 best None
+   +0.420 k3 prev whole + next next proj_above (gain, sd, overlap ('+0.454', '0.011', '0.02')) tm True
+   +0.042 k2 quarter opposite proj_below + facing facing proj_below (gain, sd, overlap ('+0.042', '0.010', '0.01')) tm True
+   +0.033 k2 opposite facing proj_below + facing opposite whole (gain, sd, overlap ('+0.033', '0.013', '0.03')) tm True
+
+=== the 23 s3b prevword k0 candidates (s3b_rank_0527, s3b_rank_0627), hruba_s3c_rescore.py, moves 20000, overlap text / shuffled text
+== frm: 800 lines on 18 pages, shbench_open_s3c_cap1_prevword_k0_nsh_s18, 5 draws, overlap at most 0.25
+   k2 opposite quarter whole + next next proj_below           tm True  cover 0.553 written   2187 | overlap 0.70 / 0.52 | UNMEASURABLE
+   k2 prev whole + facing next proj_below                     tm True  cover 0.582 written   3137 | overlap 0.20 / 0.19 | gain -0.008 sd 0.012 | shuffled -0.013 sd 0.011 | diff +0.005 | rank -0.008 | 18 s
+   k2 · whole + next facing proj_below                        tm True  cover 0.582 written   2794 | overlap -0.26 / 0.78 | UNMEASURABLE
+   k4 prev above proj_above                                   tm True  cover 0.838 written  14275 | overlap 0.96 / 0.93 | UNMEASURABLE
+   k2 below above whole + opposite opposite proj_below        tm True  cover 0.530 written   1811 | overlap 0.87 / 0.88 | UNMEASURABLE
+   k2 below above proj_below + next quarter proj_above        tm True  cover 0.459 written   2156 | overlap 0.82 / 0.83 | UNMEASURABLE
+   k2 quarter next whole + next next proj_below               tm True  cover 0.575 written   3247 | overlap 0.41 / 0.46 | UNMEASURABLE
+   k2 opposite next whole + next next proj_below              tm True  cover 0.545 written   3687 | overlap 0.81 / 0.79 | UNMEASURABLE
+   k2 prev whole + next opposite proj_below                   tm True  cover 0.578 written   3481 | overlap 0.12 / 0.17 | gain +0.003 sd 0.014 | shuffled +0.006 sd 0.006 | diff -0.003 | rank -0.003 | 18 s
+== frm: 800 lines on 18 pages, shbench_open_s3c_cap1_prevword_k0_nsh_s18, 5 draws, overlap at most 0.25
+   k2 facing facing whole + next next proj_below              tm True  cover 0.527 written   2398 | overlap 0.77 / 0.76 | UNMEASURABLE
+   k2 · proj_above + prev prev proj_below                     tm True  cover 0.530 written   2154 | overlap 0.72 / 0.66 | UNMEASURABLE
+   k2 above below proj_below + prev facing proj_above         tm True  cover 0.537 written   2158 | overlap 0.79 / 0.89 | UNMEASURABLE
+   k4 next above proj_above                                   tm True  cover 0.838 written  14275 | overlap 0.96 / 0.91 | UNMEASURABLE
+   k2 below prev proj_above + prev opposite proj_below        tm True  cover 0.474 written   2122 | overlap 0.92 / 0.95 | UNMEASURABLE
+   k2 opposite prev proj_below + facing above proj_below      tm True  cover 0.430 written   2116 | overlap 0.89 / 0.26 | UNMEASURABLE
+   k2 facing facing whole + prev quarter proj_below           tm True  cover 0.573 written   2229 | overlap 0.72 / 0.52 | UNMEASURABLE
+   k2 below next proj_above                                   tm True  cover 0.838 written  20046 | overlap 0.96 / 0.85 | UNMEASURABLE
+   k3 prev opposite proj_above                                tm True  cover 0.838 written  16228 | overlap 0.82 / 0.76 | UNMEASURABLE
+== castilian: 800 lines on 18 pages, shbench_open_s3c_cap1_prevword_k0_nsh_s18, 5 draws, overlap at most 0.25
+   k2 next next proj_above + prev opposite proj_below         tm True  cover 0.506 written   2218 | overlap 0.51 / 0.66 | UNMEASURABLE
+== latin: 800 lines on 18 pages, shbench_open_s3c_cap1_prevword_k0_nsh_s18, 5 draws, overlap at most 0.25
+   k2 twin proj_below + facing facing proj_below              tm True  cover 0.401 written   2633 | overlap 0.63 / 0.96 | UNMEASURABLE
+   k2 quarter opposite proj_below + next next proj_above      tm True  cover 0.561 written   2238 | overlap 0.35 / 0.60 | UNMEASURABLE
+== mhg: 800 lines on 18 pages, shbench_open_s3c_cap1_prevword_k0_nsh_s18, 5 draws, overlap at most 0.25
+   k2 quarter twin proj_above + facing facing whole           tm True  cover 0.457 written   3516 | overlap 0.92 / 0.95 | UNMEASURABLE
+   k2 twin proj_below + facing facing proj_below              tm True  cover 0.401 written   2633 | overlap 0.63 / 0.96 | UNMEASURABLE
+
+=== whole manuscript shards under s3c (random programs): prevword k0 frm 70/100, prevword k0 latin 24/100, page latin 1/100, indicator k0 latin 1/100, indicator k3 latin 1/100
+6f21ac hand 23: 800 lines on 18 pages, 7821 words, 34289 glyphs, 2.20 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1118 in this shard; language frm; 20000 moves per program, turn by the i
+   measured 0, unmeasurable 47 (of them turn_matters 43); rank median +nan MAD nan max +nan >=0.15: 0; gain sd median nan max nan; seconds 0 (0/program)
+ca8c37 hand 23: 800 lines on 18 pages, 7821 words, 34289 glyphs, 2.20 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1119 in this shard; language latin; 20000 moves per program, turn by the
+   measured 1, unmeasurable 40 (of them turn_matters 37); rank median -0.011 MAD 0.000 max -0.011 >=0.15: 0; gain sd median 0.011 max 0.011; seconds 23 (23/program)
+      -0.011 k2 prev quarter proj_below tm True
+7e3927 hand 23: 800 lines on 18 pages, 7851 words, 35089 glyphs, 2.23 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1119 in this shard; language latin; 20000 moves per program, turn per pa
+   measured 27, unmeasurable 11 (of them turn_matters 5); rank median -0.005 MAD 0.013 max +0.085 >=0.15: 0; gain sd median 0.019 max 0.053; seconds 364 (13/program)
+      +0.085 k2 prev whole + prev proj_below tm True
+      +0.035 k2 facing quarter proj_above + facing prev proj_below tm True
+      +0.022 k2 opposite prev proj_above + prev prev proj_below tm True
+c8dd3f hand 23: 800 lines on 18 pages, 7821 words, 34289 glyphs, 2.20 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1119 in this shard; language latin; 20000 moves per program, turn by the
+   measured 17, unmeasurable 22 (of them turn_matters 16); rank median -0.007 MAD 0.023 max +0.033 >=0.15: 0; gain sd median 0.021 max 0.050; seconds 161 (9/program)
+      +0.033 k2 prev proj_above + next opposite proj_below tm True
+      +0.027 k2 opposite prev proj_above + prev prev proj_below tm True
+      +0.022 k2 next proj_above + quarter facing proj_below tm True
+7e055f hand 23: 800 lines on 18 pages, 7821 words, 34289 glyphs, 2.20 readings per word (sh bench, bench order open, p and f apart); tables 111859 in all, 1119 in this shard; language latin; 20000 moves per program, turn by the
+   measured 27, unmeasurable 10 (of them turn_matters 4); rank median -0.012 MAD 0.022 max +0.062 >=0.15: 0; gain sd median 0.019 max 0.042; seconds 258 (10/program)
+      +0.062 k2 prev proj_below + quarter facing proj_above tm True
+      +0.033 k2 facing proj_above + quarter prev proj_below tm True
+      +0.022 k2 facing quarter proj_above + facing prev proj_below tm True
+6f21ac overlaps of the unmeasurable: n 47 min 0.39 median 0.75 max 1.00
+ca8c37 overlaps of the unmeasurable: n 40 min 0.40 median 0.82 max 1.00
+7e3927 overlaps of the unmeasurable: n 11 min 0.29 median 1.00 max 1.00
+c8dd3f overlaps of the unmeasurable: n 22 min 0.29 median 0.64 max 1.00
+7e055f overlaps of the unmeasurable: n 10 min 0.26 median 1.00 max 1.00
+
+=== s3b on the same shards (local checkpoints): page latin 1/100 38 annealed 273 s (7.2/program); prevword k0 latin 24/100 41 annealed 312 s (7.6); prevword k0 frm 70/100 47 annealed 565 s (12.0)

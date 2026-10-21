@@ -122,6 +122,11 @@ def main() -> None:
         word_turns = hruba.fixed_word_turns(device, cut, pages, "pageline", rel)
         f = hruba.s3_fields(job, device, cut, word_turns, bits)
         s3 = f"\ns3: written {f['written']} ({f['turn_written']:.0%}) | letters {f['letters']:.3f} per written piece, regrouped {f['letters_null']:.3f} | gain {f['gain']:+.3f}"
+    elif args.score == "s3c":
+        word_turns = hruba.fixed_word_turns(device, cut, pages, "pageline", rel)
+        f = hruba.s3c_fields(job, device, cut, word_turns, bits, hruba.null_draws(args))
+        verdict = f" UNMEASURABLE (overlap above {hruba.S3C_MAX_OVERLAP})" if f["null_overlap"] > hruba.S3C_MAX_OVERLAP else ""
+        s3 = f"\ns3c: written {f['written']} ({f['turn_written']:.0%}) | letters {f['letters']:.3f} per written piece, exact null {f['letters_null']:.3f} over {f['null_draws']} draws | gain {f['gain']:+.3f} sd {f['gain_sd']:.3f} | null overlap {f['null_overlap']:.2f}{verdict}"
 
     print(f"\nsingle {b1:.3f} | program {bits:.3f} (chains {' '.join(f'{c[0]:.3f}' for c in chains)}) | null {null:.3f} | gain over the shuffled wheel {null - bits:+.3f} | vs single {b1 - bits:+.3f} | lexicon {share:.2f}{s3}")
     if args.plant:

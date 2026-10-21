@@ -18,6 +18,156 @@
 # --- hrubá síla (lamac_hruba.py): tag = čtení + skóre s2 + cap, nepovinně pravidlo otáčení ---
 
 [[family]]
+id = "hruba_s3c_plant"
+pattern = '^hruba_plant_\d+of\d+_.*_s3c_'
+title = "hruba s3c · controls"
+description = "brute force s3c controls, the plant in the manuscript's shape"
+writeup = "hruba_sila"
+status = "control"
+note = "Score s3c ranked by gain_diff (nsh), 18 pages (s18), the plant in the manuscript's shape (msh): it must come out first (FOUND, rank 1)."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_k0"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k0_nsh_s18$'
+title = "hruba s3c · indicator · step 0"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, 0 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k0_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_k0_rev"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k0_rev_nsh_s18$'
+title = "hruba s3c · indicator · step 0 · rev"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, 0 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k0_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_k1"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k1_nsh_s18$'
+title = "hruba s3c · indicator · step +1"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +1 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k1_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_k1_rev"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k1_rev_nsh_s18$'
+title = "hruba s3c · indicator · step +1 · rev"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +1 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k1_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_km1"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km1_nsh_s18$'
+title = "hruba s3c · indicator · step −1"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −1 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_km1_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_km1_rev"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km1_rev_nsh_s18$'
+title = "hruba s3c · indicator · step −1 · rev"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −1 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_km1_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_k2"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k2_nsh_s18$'
+title = "hruba s3c · indicator · step +2"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +2 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k2_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_k2_rev"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k2_rev_nsh_s18$'
+title = "hruba s3c · indicator · step +2 · rev"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +2 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k2_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_km2"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km2_nsh_s18$'
+title = "hruba s3c · indicator · step −2"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −2 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_km2_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_km2_rev"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km2_rev_nsh_s18$'
+title = "hruba s3c · indicator · step −2 · rev"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −2 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_km2_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_k3"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k3_nsh_s18$'
+title = "hruba s3c · indicator · step +3"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +3 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k3_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_ind_k3_rev"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k3_rev_nsh_s18$'
+title = "hruba s3c · indicator · step +3 · rev"
+description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +3 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k3_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_page_cov20to40"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_nsh_s18_cov20to40$'
+title = "hruba s3c · page · cover 0.2 to 0.4"
+description = "brute force s3c (exact null, mean of 5 draws), turn per page, only the programs of cover 0.2 to 0.4 (the complement of the run at the floor 0.4)"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag shbench_open_s3c_cap1_nsh_s18_cov20to40; --min-cover 0.2 --max-cover 0.4, 500 shards, score s3c ranked by min(gain, diff), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3c"
+pattern = '^hruba_\d+of\d+_.*_s3c_'
+title = "hruba s3c · other"
+description = "brute force s3c (exact null, mean of 5 draws), rules and settings the rows above do not name"
+writeup = "hruba_sila"
+status = "reads"
+note = "Score s3c (gain per written piece over the regrouped null)."
+numbers = true
+
+[[family]]
 id = "hruba_s3_plant"
 pattern = '^hruba_plant_\d+of\d+_.*_s3b_'
 title = "hruba s3 · controls"
