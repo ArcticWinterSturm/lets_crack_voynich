@@ -1,6 +1,6 @@
 # Scripty: Lamače
 
-100 scriptů (hledání klíče nebo otevřeného textu); 48× lamač, 16× měření, 15× nástroj, 8× knihovna, 10× výpis, 3× obrázek. Stav k 20. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
+102 scriptů (hledání klíče nebo otevřeného textu); 48× lamač, 17× měření, 15× nástroj, 8× knihovna, 11× výpis, 3× obrázek. Stav k 21. 10. 2026. Zpět na [přehled](scripts/INDEX.md).
 
 | script | druh | co dělá | čte | píše | FAKTA | importuje ho |
 |---|---|---|---|---|---|---|
@@ -19,6 +19,8 @@
 | `scripts/homophone_solver.py` | lamač | Řeší písmo, v němž má písmeno víc znaků: klíč je libovolná funkce znak-písmeno hledaná žíháním proti trigramovému modelu kandidátního jazyka; kalibruje na dobových textech s variantami znaků. | period/*.txt, substitution_solver | stdout | - | 2 |
 | `scripts/hruba_plant_truth.py` | měření | Proč žíhání hrubé síly porazí pravý klíč na vlastní kontrole: zasazený program sestavený přesně jako v `lamac_hruba`, kusy zasazeného textu proti kusům, které zařízení z čteného slova vyřeže, a hladový výstup (bez žíhání) se stropem přes značky položek a bez kusů mimo položky. | lamac_hruba, language_model | data/hruba_plant_truth_run.txt | I120 |  |
 | `scripts/hruba_s2_family_best.py` | výpis | Nejlepší programy každé rodiny s2 hrubé síly na rukopisu (vs single, min ze zisků, kolik na prahu +0,40) z checkpointů po jednom; programy bez závislosti na otočení vyřazené. | checkpoints/hruba_*of20_*_s2_*.json | hruba_s2_family_best_run.txt | I140 |  |
+| `scripts/hruba_s3b_family_check.py` | výpis | Rodina s3b hrubé síly na rukopisu z checkpointů po jednom: pořadí zasazeného programu v kontrolách a rozložení rank = min(zisk, diff) po jazycích (medián, MAD, p99, max, kolik na +0,15), zvlášť bez programů, kterým na otočení nezáleží; 25 nejvyšších se z. | checkpoints/hruba_*_s3b_cap1*_nsh_s18*.json | hruba_s3b_page_check_run.txt | I143 |  |
+| `scripts/hruba_cap2_plant_try.py` | měření | Kontrola cap: plant s homofony (nejčastější písmena mají dvě buňky klíče) hledaný během `lamac_hruba` s `--cap 1` i `--cap 2`. | jako `lamac_hruba.py` | hruba_s3b_cap2_plant_run.txt | I143 |  |
 | `scripts/hruba_score_summary.py` | výpis | Pořadí zasazeného programu v kontrolách skóre s2 a s3 (i u useknutých běhů, z řádků) a rozložení zisku / diff na rukopisu a nule. | hruba_s2_controls_run.txt, hruba_s3_controls_run.txt, hruba_s3_manuscript_run.txt | hruba_score_summary_run.txt | I140, I141 |  |
 | `scripts/kostra.py` | knihovna | Kostra kola se stavem (16. 10.): `Skeleton` (kruh, řez, rodina, výpis, dosah, čtení, kdy se točí, krok, šev, prázdné písmeno, skupina, podoba) → `Device`; `encipher` (otevřený text do rozvržení stránek rukopisu), `Unwinder` (slovo na kandidátní položky písmen), nula `shuffled_device`; čte v abecedě jednotek (`kostra.ALPHABET`). | corpus, canon_alphabet, wheel_programs, fingerprints | – | I130 až I132, I139 | 11 |
 | `scripts/kostra_alphabet.py` | lamač | Patro 3 kostry: latinka stojí na řadě sedmnácti po abecedě a nehledá se klíč; bigramový Viterbi přes rozvinuté řádky, 14 008 čtení × nastavení, nuly zamíchaná kola a náhodná pořadí abecedy; `--silent` pro tichou sadu písmen. | kostra, language_model, checkpointy patra 2 | data/kostra_alphabet_run*.txt | I132 | 3 |

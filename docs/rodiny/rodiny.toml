@@ -98,6 +98,136 @@ note = "Tag shbench_open_s3b_cap1_nsh_s18; score s3 ranked by the gain over the 
 numbers = true
 
 [[family]]
+id = "hruba_s3_ind_k0"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_k0_nsh_s18$'
+title = "hruba s3 · indicator · step 0"
+description = "brute force s3, the line's first unit sets the turn, 0 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k0_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_k0_rev"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_k0_rev_nsh_s18$'
+title = "hruba s3 · indicator · step 0 · rev"
+description = "brute force s3, the line's first unit sets the turn, 0 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k0_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_k1"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_k1_nsh_s18$'
+title = "hruba s3 · indicator · step +1"
+description = "brute force s3, the line's first unit sets the turn, +1 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k1_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_k1_rev"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_k1_rev_nsh_s18$'
+title = "hruba s3 · indicator · step +1 · rev"
+description = "brute force s3, the line's first unit sets the turn, +1 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k1_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_km1"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_km1_nsh_s18$'
+title = "hruba s3 · indicator · step −1"
+description = "brute force s3, the line's first unit sets the turn, −1 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_km1_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_km1_rev"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_km1_rev_nsh_s18$'
+title = "hruba s3 · indicator · step −1 · rev"
+description = "brute force s3, the line's first unit sets the turn, −1 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_km1_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_k2"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_k2_nsh_s18$'
+title = "hruba s3 · indicator · step +2"
+description = "brute force s3, the line's first unit sets the turn, +2 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k2_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_k2_rev"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_k2_rev_nsh_s18$'
+title = "hruba s3 · indicator · step +2 · rev"
+description = "brute force s3, the line's first unit sets the turn, +2 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k2_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_km2"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_km2_nsh_s18$'
+title = "hruba s3 · indicator · step −2"
+description = "brute force s3, the line's first unit sets the turn, −2 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_km2_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_km2_rev"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_km2_rev_nsh_s18$'
+title = "hruba s3 · indicator · step −2 · rev"
+description = "brute force s3, the line's first unit sets the turn, −2 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_km2_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_k3"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_k3_nsh_s18$'
+title = "hruba s3 · indicator · step +3"
+description = "brute force s3, the line's first unit sets the turn, +3 clicks per word"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k3_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_ind_k3_rev"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_ind_k3_rev_nsh_s18$'
+title = "hruba s3 · indicator · step +3 · rev"
+description = "brute force s3, the line's first unit sets the turn, +3 clicks per word, row counted backwards"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag ind_k3_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+numbers = true
+
+[[family]]
+id = "hruba_s3_page_cov20to40"
+pattern = '^hruba_\d+of\d+_.*_s3b_cap1_nsh_s18_cov20to40$'
+title = "hruba s3 · page · cover 0.2 to 0.4"
+description = "brute force s3, turn per page, only the programs of cover 0.2 to 0.4 (the complement of the run at the floor 0.4)"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag shbench_open_s3b_cap1_nsh_s18_cov20to40; --min-cover 0.2 --max-cover 0.4, 500 shards, score s3 ranked by min(gain, diff), 18 pages, cap 1."
+numbers = true
+
+[[family]]
 id = "hruba_s3"
 pattern = '^hruba_\d+of\d+_.*_s3b_'
 title = "hruba s3 · other"
@@ -737,3 +867,30 @@ id = "try"
 pattern = '^try(_|$)'
 title = "try (one-off scripts)"
 status = "control"
+
+[[family]]
+id = "solverkolo"
+pattern = '^solverkolo_'
+title = "solver kolo · soft wheel HMM"
+description = "soft constraint solver over the wheel: a hidden position on ring 2 under every word, step k a word, the frames bound to the wheel (scripts/solver_kolo.py)"
+writeup = ""
+status = "reads"
+note = "Real wheel against 19 shuffled wheels and the nulls holding the seam and the place in the line; the plant checked first (data/solver_kolo_check_run.txt)."
+
+[[family]]
+id = "ramstav_check"
+pattern = '^ramstav_check_'
+title = "ramstav · controls"
+description = "frame = state, core = content: the real lines and frames, the cores a fixed key of the language, F 0.3 / 0.5 filler, and the manuscript's cores shuffled (scripts/lamac_ramstav.py --check)"
+writeup = ""
+status = "control"
+note = "Each part must PASS (plant: gain > max(0.05, 3 x null spread) and 12 of 16 letters; shuffled: gain within the spread) before the language's manuscript job is read."
+
+[[family]]
+id = "ramstav"
+pattern = '^ramstav_(cap1|cap2|unit|frame)_'
+title = "ramstav · frame state, core content"
+description = "the cores of the words (a high sign with its runs of e) read by one key, the front frame the state; gain over the cores shuffled within hand x front frame x place in the line (scripts/lamac_ramstav.py)"
+writeup = ""
+status = "reads"
+note = "Verdict = gain over the null by the same code and draws; read the key and the decoded lines in data/lamac_ramstav_<variant>_<lang>_run.txt."

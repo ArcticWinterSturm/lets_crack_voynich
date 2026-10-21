@@ -1472,27 +1472,26 @@ Otázka: najde stupeň 1 hrubé síly se skórem s2 (bity na kus včetně ceny z
 
 **Soubory:** `scripts/lamac_hruba.py`, `scripts/hruba_score_summary.py`, `scripts/hruba_s2_family_best.py`, `data/hruba_s2_controls_run.txt`, `data/hruba_s2_diag_run.txt` (rozbor bitů, tvar plantu, pokrytí podle F, řídké žíhání; skripty diagnostiky nejsou v repu), `data/hruba_score_summary_run.txt`, `data/hruba_s2_family_best_run.txt`, [rodina hrubá síla](rodiny/hruba_sila.md), FAKTA I140.
 
-### Skóre s3 proti zamíchanému textu najde částečnou šifru (I141)
+### Skóre s3b proti zamíchanému textu najde částečnou šifru (I141)
 
-Otázka: najde skóre s3 zasazenou částečnou šifru v podobě rukopisu a jak vypadá rukopis proti nule? **s3** = zisk na napsaný kus: písmena na kus, který program v otočení napíše, proti nule s týmiž kusy přeskupenými (pokrytí se vyruší, zahozený kus se nepočítá); **nsh** = zisk s3 minus zisk téhož programu na textu se slovy zamíchanými přes řádky (diff); **msh** = plant v podobě rukopisu (délky slov v kusech z rukopisu, jeden latinský proud přes hranice slov); s6 / s18 = vzorek 6 / 18 stránek ruky 23. Kód: commity 0a6d2236 (s3, msh), 830ba1ab (nsh, relativní min-written), 1ad52391 (rodiny s3).
+Otázka: najde skóre s3b zasazenou částečnou šifru v podobě rukopisu? **s3b** = zisk na napsaný kus: písmena na kus, který program v otočení napíše, proti nule s týmiž kusy přeskupenými do buněk se stejným obsazením (od nejčastějšího typu kusu, každý do náhodné buňky, kam se vejde); zahozené kusy jsou v obou stejné, takže se pokrytí vyruší. **nsh** = týž program na textu se slovy zamíchanými přes řádky; řadí se podle rank = min(zisk, zisk − zisk na zamíchaném textu). **msh** = plant v podobě rukopisu (délky slov v kusech z rukopisu, jeden latinský proud přes hranice slov), insert F = podíl cizích kusů vložených mezi písmena. 18 stránek ruky 23, latina, `cap1`, střípek 1/75. Program A = `k2 opposite prev proj_above + prev prev proj_below`, k3 = `k3 prev whole + next next proj_above`. Kód: commity 0a6d2236, 830ba1ab, e2f5a6be, 88fa76e5.
 
-| kontrola (latina, program A) | s2 | s3 |
-|---|---|---|
-| msh F 0, otočení na stránku | rank 1 z 52, zisk +0,584, 16/16 | rank 1 z 35, +0,679, 16/16 |
-| msh F 0 + 4 % chyb, prevword | rank 1 z 52, +0,581, 15/16 | rank 1 z 34, +0,657, 15/16 |
-| msh insert F 0,7 | rank 2 z 48, +0,062, 13/16 | rank 1 z 16, +0,297 (1 520 zapsaných kusů), 13/16 |
-| s3 nsh, msh insert F 0,8, s6 | | rank 2 z 42, diff +0,153 (1 031 kusů), 8/16 |
-| s3 nsh, msh insert F 0,85, s6 | | rank 1 z 42, diff +0,170 (870), 7/16 |
-| s3 nsh, msh insert F 0,8, s18 | | rank 1 z 44, diff +0,232 (3 426), 12/16 |
-| s3 nsh, msh insert F 0,85, s18 | | rank 1 z 43, diff +0,262 (2 833), 10/16 |
+| kontrola | zapsané kusy | plant | nejlepší jiný program | písmena |
+|---|---|---|---|---|
+| otočení na stránku, F 0, A | 17 334 | rank 1 z 50, +0,587 | +0,053 | 16/16 |
+| otočení na stránku, insert F 0,8, A | 3 426 | rank 1 z 44, +0,236 | +0,038 | 12/16 |
+| prevword k0, insert F 0,8 + 4 % chyb, A | 3 343 | rank 1 z 45, +0,234 | +0,045 | 12/16 |
+| prevword k0, insert F 0,8 + 4 % chyb, k3, `--min-cover 0.2` | 5 104 | rank 1 z 70, +0,478 | +0,090 | 17/19 |
+| indikátor k0, insert F 0,8 + 4 % chyb, A | 3 243 | rank 1 z 45, +0,211 | +0,054 | 11/16 |
+| indikátor k0, insert F 0,8 + 4 % chyb, k3, `--min-cover 0.2` | 4 619 | rank 1 z 61, +0,447 | +0,063 | 16/19 |
 
-Rukopis: s6 (střípek 1/75): pokrytí < 0,4 vyřadí 1 440 z 1 492 programů, z 52 zbylých zapíše aspoň 1 000 kusů 7, nejlepší zisk +0,101; program A by na rukopisu zapsal jen 638 kusů. Nula (slova s6 zamíchaná přes stránky, min-written 300): 49 programů, zisk průměr −0,038, sd 0,108, max +0,123, tedy rukopis ≈ nula. s18 nsh: 47 programů, diff průměr +0,002, sd 0,051, medián +0,006, p90 +0,064, max +0,108; zasazená šifra při F 0,8 a 0,85 dává +0,232 a +0,262.
+Medián ostatních programů −0,003 až −0,009. π-nula (místa kola permutovaná v řadě, 20 losů) na nejvyšším outlieru rukopisu ze s3 (`k2 prev proj_above + next opposite proj_below`, prevword k0, 2 225 kusů): pravé kolo −0,017, permutace −0,041 až +0,034, medián +0,002.
 
-**Výsledek: platí pro kontrolu** (s3 nsh na 18 stránkách najde částečnou šifru tvaru rukopisu na prvním místě, s2 ne); **rukopis bez verdiktu**: přepočet rodin prevword s3 nsh s18 běží. Pravidlo kandidáta: odlehlá hodnota proti rozložení diff celé rodiny (skoro všechno v ní je bez signálu), ne pevný práh; +0,18 samo nestačí, protože rodina má desítky tisíc zažíhaných programů a maximum náhody vyjde výš (vícenásobné srovnání). Kandidát platí, až když se zopakuje na druhé půlce rukopisu (střídavé stránky).
+**Výsledek: platí pro kontrolu** (s3b najde částečnou šifru tvaru rukopisu na prvním místě, o +0,16 až +0,53 nad každým jiným programem; s2 ne, I140); **rukopis bez verdiktu**, otočení na stránku viz I143, prevword běží. Práh pro druhý stupeň: rank ≥ +0,15 při 18 stránkách (jiné programy ≤ +0,09, řídký plant ≥ +0,23); kandidát nad ním pak π-nula, čtení (`cap1` i `cap2`) a opakování na druhé půlce rukopisu.
 
-**Meze:** jeden zasazený program, latina; na 6 stránkách je plant při F 0,8 jen druhý, proto 18 stránek; klíč se vrací jen zčásti (7 až 12 z 16 písmen při F 0,8 a 0,85); nula nsh drží slova, ne šev mezi nimi.
+**Meze:** dva zasazené programy, latina, jeden střípek; klíč se při F 0,8 vrací jen zčásti (12 ze 16); program A by na rukopisu zapsal jen 638 kusů (6 stránek), proto 18 stránek; nsh šev mezi slovy ničí, šev kontroluje až π-nula; nula je slepá k otočení (typ kusu jde do jedné buňky při všech otočeních); programy jiných startovních prstenců kontrolu nemají; hlavní běh žíhá jen programy s pokrytím ≥ 0,4.
 
-**Soubory:** `scripts/lamac_hruba.py` (`--score s3`, `--null-text shuffled`, `--plant-shape manuscript`), `scripts/hruba_score_summary.py`, `data/hruba_s3_controls_run.txt`, `data/hruba_s3_manuscript_run.txt`, `data/hruba_score_summary_run.txt`, `data/hruba_s3_prevword_jobs.txt`, [rodina hrubá síla](rodiny/hruba_sila.md), FAKTA I141.
+**Soubory:** `scripts/lamac_hruba.py` (`--score s3`, `--null-text shuffled`, `--plant-shape manuscript`, `--max-cover`), `scripts/hruba_score_summary.py`, `data/hruba_s3b_controls_run.txt`, [rodina hrubá síla](rodiny/hruba_sila.md), FAKTA I141, N26.
 
 ### Patro 2 kostry na malé mřížce, skupina 2 až 4 (I142)
 
@@ -1503,6 +1502,25 @@ Otázka: rozvine se rukopis na místa kola některým zařízením kostry (skupi
 **Meze:** mřížka o skupině 2 až 4 nerozhodne: zařízení rozsekají nejvýš 0,4665 slov rukopisu; jen podoba B, otočení po slově, 5 nul (p nejméně 1/6); patro 3 nad tím nemá co číst.
 
 **Soubory:** `scripts/kostra_unwind.py` (`verdict_v2`, `print_summary`), `scripts/kostra_p2v2_s8_g24_summary.py`, `data/kostra_p2v2_s8_g24_summary_run.txt`, `data/kostra_p2v2_jobs.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I142.
+
+### Kolo otočené jednou na stránku rukopis nepřečte, skóre s3b (I143)
+
+Otázka: přečte některý program kola, otočený jednou na stránku (nejlepší posun stránky plus pořadí řádku), rukopis nad prahem druhého stupně? Skóre s3b, řazení rank = min(zisk, diff), 18 stránek ruky 23, `cap1`, 9 jazyků po 100 střípcích (899 z 900 dojelo), programy s pokrytím ≥ 0,4. Programy, kterým na otočení nezáleží (`turn_matters` false, pevná tabulka), o otočení nic neříkají, proto se řadí bez nich; uvedeno obojí.
+
+| | programů | medián | MAD | p99 | max | na +0,15 |
+|---|---|---|---|---|---|---|
+| všechny | 30 953 | −0,013 | 0,020 | +0,055 | +0,175 | 2 |
+| bez tabulek | 27 016 | −0,017 | 0,023 | +0,055 | +0,145 | 0 |
+
+Ty dva nad +0,15 jsou tabulky: kastilština `k4 facing prev proj_above` (+0,175) a střední angličtina `k2 opposite proj_above` (+0,172). Nejvyšší program s otočením: střední francouzština `k3 above opposite proj_below + above facing whole` +0,145 (1 364 kusů, lexikon 0,01). Jazyky bez tabulek: max +0,079 až +0,145, p99 +0,045 až +0,064. Kontroly: F 0 9 z 9 rank 1 (+0,270 až +0,468), insert F 0,8 rank 1 z 44 (+0,236).
+
+Homofony: plant A s cap2 klíčem (`e i u a` po dvou buňkách, 12 písmen na 16 buňkách), insert F 0,8, latina, 18 stránek. Hledání `cap1` rank 1 z 43 (+0,145, nejlepší jiný +0,021), `cap2` rank 1 z 43 (+0,121, jiný +0,036). Řazení jen `cap1` tedy homofonní šifru najde aspoň tak dobře jako `cap2`; plant je ale těsně pod prahem +0,15.
+
+**Výsledek: ne** pro otočení jednou na stránku bez homofonů a s pokrytím ≥ 0,4 (kontroly prošly, nic na prahu); pro homofonní šifru jen **slabé** (její plant při F 0,8 dává +0,145 < +0,15).
+
+**Meze:** programy s pokrytím pod 0,4 nežíhané (doplněk 0,2 až 0,4 je připravený); kontrola insert jen latina a program A; jeden plant s homofony; stupeň 1 klíč nevrací (písmena plantu s homofony 0 a 1 z 12).
+
+**Soubory:** `scripts/hruba_s3b_family_check.py`, `scripts/hruba_cap2_plant_try.py`, `data/hruba_s3b_page_check_run.txt`, `data/hruba_s3b_cap2_plant_run.txt`, [rodina hrubá síla](rodiny/hruba_sila.md), FAKTA I143.
 
 ### Patro 2 kostry, zařízení spojené z kusů (I133)
 

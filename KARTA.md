@@ -78,6 +78,6 @@ Stažené závěry, ke kterým se nevrací: `docs/FAKTA.md`, oddíl N.
 ## Otevřené
 
 - Kudy do slova vstupuje otevřený text.
-- Rodiny otočení kola (jednou na stránku, indikátor + krok, z posledního znaku předchozího slova) nejsou vyvrácené, jen netestované správným skóre: hrubá síla se skórem s2 částečnou šifru nevidí (I140), s3 ji najde a přepočet běží (I141).
+- Rodiny otočení kola (jednou na stránku, indikátor + krok, z posledního znaku předchozího slova) nejsou vyvrácené, jen netestované správným skóre: hrubá síla se skórem s2 částečnou šifru nevidí (I140), s3b ji najde (I141); otočení jednou na stránku s3b nic nepřečetlo (I143), prevword a indikátor se přepočítávají.
 - Co nastavuje stránku.
 - Sudoku po stavech: volná záměna glyf → písmeno zvlášť pro každý stav ([`TODO.md`](TODO.md)).

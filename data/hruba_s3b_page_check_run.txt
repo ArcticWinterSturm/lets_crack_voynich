@@ -1,0 +1,58 @@
+family page; unfinished checkpoints skipped 0
+controls: plant shape, language | plant's place of annealed | its rank | best other program | key letters back | written pieces
+  msh        castilian   1/46 | +0.468 | best other +0.054 | 19/21 | 28691
+  msh        enhg        1/49 | +0.299 | best other +0.053 | 14/22 | 28757
+  msh        frm         1/48 | +0.464 | best other +0.087 | 19/20 | 28781
+  msh        italianmed  1/47 | +0.427 | best other +0.061 | 19/19 | 28696
+  msh        latin       1/47 | +0.405 | best other +0.038 | 19/19 | 28699
+  msh        me          1/47 | +0.429 | best other +0.075 | 18/21 | 28598
+  msh        mhg         1/50 | +0.400 | best other +0.057 | 18/22 | 28691
+  msh        occitan     1/44 | +0.346 | best other +0.092 | 15/19 | 28750
+  msh        oldczech    1/47 | +0.270 | best other +0.056 | 16/19 | 28688
+  msh_ins80  latin       1/44 | +0.236 | best other +0.038 | 12/16 | 3426
+  castilian (100 shards)     n   3443  median -0.0160  MAD 0.0230  p90 +0.021  p99 +0.056  max +0.175  at +0.15: 1  exactly 0: 323
+    turn matters only        n   3005  median -0.0210  MAD 0.0270  p90 +0.022  p99 +0.056  max +0.137  at +0.15: 0  exactly 0: 34
+  enhg (100 shards)          n   3443  median -0.0110  MAD 0.0180  p90 +0.018  p99 +0.045  max +0.080  at +0.15: 0  exactly 0: 328
+    turn matters only        n   3005  median -0.0150  MAD 0.0210  p90 +0.020  p99 +0.045  max +0.080  at +0.15: 0  exactly 0: 38
+  frm (100 shards)           n   3443  median -0.0180  MAD 0.0240  p90 +0.020  p99 +0.062  max +0.145  at +0.15: 0  exactly 0: 338
+    turn matters only        n   3005  median -0.0240  MAD 0.0280  p90 +0.023  p99 +0.063  max +0.145  at +0.15: 0  exactly 0: 36
+  italianmed (100 shards)    n   3443  median -0.0150  MAD 0.0190  p90 +0.017  p99 +0.047  max +0.079  at +0.15: 0  exactly 0: 316
+    turn matters only        n   3005  median -0.0190  MAD 0.0220  p90 +0.018  p99 +0.048  max +0.079  at +0.15: 0  exactly 0: 33
+  latin (100 shards)         n   3443  median -0.0110  MAD 0.0200  p90 +0.025  p99 +0.063  max +0.109  at +0.15: 0  exactly 0: 316
+    turn matters only        n   3005  median -0.0150  MAD 0.0230  p90 +0.026  p99 +0.064  max +0.109  at +0.15: 0  exactly 0: 31
+  me (99 shards)             n   3409  median -0.0140  MAD 0.0200  p90 +0.019  p99 +0.052  max +0.172  at +0.15: 1  exactly 0: 318
+    turn matters only        n   2976  median -0.0180  MAD 0.0220  p90 +0.020  p99 +0.049  max +0.090  at +0.15: 0  exactly 0: 29
+  mhg (100 shards)           n   3443  median -0.0100  MAD 0.0210  p90 +0.025  p99 +0.062  max +0.118  at +0.15: 0  exactly 0: 332
+    turn matters only        n   3005  median -0.0140  MAD 0.0250  p90 +0.027  p99 +0.064  max +0.118  at +0.15: 0  exactly 0: 40
+  occitan (100 shards)       n   3443  median -0.0120  MAD 0.0190  p90 +0.019  p99 +0.051  max +0.106  at +0.15: 0  exactly 0: 337
+    turn matters only        n   3005  median -0.0160  MAD 0.0220  p90 +0.021  p99 +0.051  max +0.106  at +0.15: 0  exactly 0: 39
+  oldczech (100 shards)      n   3443  median -0.0100  MAD 0.0190  p90 +0.019  p99 +0.047  max +0.092  at +0.15: 0  exactly 0: 344
+    turn matters only        n   3005  median -0.0150  MAD 0.0220  p90 +0.020  p99 +0.047  max +0.092  at +0.15: 0  exactly 0: 48
+  all                        n  30953  median -0.0130  MAD 0.0200  p90 +0.021  p99 +0.055  max +0.175  at +0.15: 2  exactly 0: 2952
+  all, turn matters only     n  27016  median -0.0170  MAD 0.0230  p90 +0.022  p99 +0.055  max +0.145  at +0.15: 0  exactly 0: 328
+top 25 by rank ([table] = turn_matters false): rank language shard program | cover written gain diff letters null lexicon | z over all
+  +0.175 castilian    54 [table] k4 facing prev proj_above                                  | 0.70  21764 +0.175 +0.248 3.394 3.568 0.424 | z 6.3
+  +0.172 me           95 [table] k2 opposite proj_above                                     | 0.79  18731 +0.172 +0.174 3.48 3.653 0.118 | z 6.2
+  +0.145 frm          31 k3 above opposite proj_below + above facing whole                  | 0.59   1364 +0.151 +0.145 3.668 3.819 0.014 | z 5.3
+  +0.137 castilian    22 k3 above prev proj_below + above twin whole                        | 0.50   1293 +0.137 +0.196 3.736 3.873 0.118 | z 5.1
+  +0.131 me           62 [table] k2 next opposite proj_above                                | 0.79  18731 +0.162 +0.131 3.498 3.66 0.116 | z 4.9
+  +0.121 castilian    30 k1 opposite twin proj_above                                        | 0.82   7296 +0.121 +0.180 3.419 3.54 0.27 | z 4.5
+  +0.118 mhg          87 k2 quarter opposite whole + next opposite proj_below               | 0.58   2137 +0.118 +0.134 3.781 3.899 0.126 | z 4.4
+  +0.116 frm          33 k1 below facing proj_below + next below whole                      | 0.40   1272 +0.127 +0.116 3.235 3.362 0.185 | z 4.4
+  +0.114 frm          30 k1 opposite twin proj_above                                        | 0.82   7296 +0.114 +0.208 3.242 3.356 0.214 | z 4.3
+  +0.114 castilian    33 k1 below facing proj_below + next below whole                      | 0.40   1272 +0.146 +0.114 3.432 3.578 0.296 | z 4.3
+  +0.112 mhg          64 k2 quarter next proj_above + next facing proj_below                | 0.50   1223 +0.112 +0.113 3.751 3.863 0.101 | z 4.2
+  +0.110 mhg          26 k2 quarter proj_below + opposite quarter proj_above                | 0.61   1609 +0.110 +0.128 3.78 3.891 0.083 | z 4.1
+  +0.109 latin        94 k1 below quarter proj_below + below twin whole                     | 0.45   1299 +0.110 +0.109 3.883 3.993 0.103 | z 4.1
+  +0.108 frm          75 k2 prev whole + below facing proj_above                            | 0.56   1206 +0.153 +0.108 3.305 3.459 0.181 | z 4.1
+  +0.107 latin        52 k2 opposite quarter whole + prev prev proj_below                   | 0.46   1540 +0.107 +0.111 3.82 3.926 0.149 | z 4.0
+  +0.106 occitan      34 k3 above opposite proj_below + above next whole                    | 0.57   1079 +0.106 +0.191 3.851 3.958 0.08 | z 4.0
+  +0.106 frm          39 k2 below above whole + opposite opposite proj_below                | 0.53   1129 +0.106 +0.110 3.551 3.658 0.079 | z 4.0
+  +0.103 mhg          51 k2 facing opposite whole + next next proj_below                    | 0.51   1631 +0.103 +0.109 3.784 3.887 0.138 | z 3.9
+  +0.103 castilian    75 k2 prev whole + below facing proj_above                            | 0.56   1206 +0.133 +0.103 3.481 3.614 0.349 | z 3.9
+  +0.100 me           79 [table] k3 facing next whole                                       | 0.51  15230 +0.100 +0.117 3.402 3.502 0.164 | z 3.8
+  +0.098 latin        99 k2 opposite facing whole + next next proj_below                    | 0.43   1860 +0.098 +0.101 3.769 3.868 0.18 | z 3.7
+  +0.098 latin        49 k2 quarter prev proj_below + prev above proj_below                 | 0.47   1436 +0.098 +0.111 3.797 3.894 0.191 | z 3.7
+  +0.098 latin        33 k2 twin whole + opposite quarter proj_below                        | 0.56   1924 +0.098 +0.102 3.657 3.755 0.161 | z 3.7
+  +0.097 frm          82 k2 opposite twin whole + facing opposite proj_below                | 0.54   1921 +0.097 +0.108 3.412 3.509 0.135 | z 3.7
+  +0.097 frm          50 k2 below above proj_below + prev prev proj_below                   | 0.49   1526 +0.097 +0.112 3.822 3.919 0.046 | z 3.7

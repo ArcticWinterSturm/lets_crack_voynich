@@ -1,6 +1,6 @@
 # Scripty: co který dělá
 
-Stav k 20. 10. 2026. 470 scriptů ve `scripts/` (bez podsložek `glyphs/`, `plants/`, `wheels_decryption/` a `dev/`, 56 souborů), jeden řádek na script, roztříděné podle tématu. Popisy psali agenti z docstringu a začátku scriptu; nikdo je proti kódu řádek po řádku nekontroloval. Sloupec „importuje ho“ je počet jiných scriptů, které modul importují (spočítáno strojově).
+Stav k 21. 10. 2026. 472 scriptů ve `scripts/` (bez podsložek `glyphs/`, `plants/`, `wheels_decryption/` a `dev/`, 56 souborů), jeden řádek na script, roztříděné podle tématu. Popisy psali agenti z docstringu a začátku scriptu; nikdo je proti kódu řádek po řádku nekontroloval. Sloupec „importuje ho“ je počet jiných scriptů, které modul importují (spočítáno strojově).
 
 Scripty se pouští z `data/`: `cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/<script>.py > <script>_run.txt`.
 
@@ -14,7 +14,7 @@ Scripty se pouští z `data/`: `cd data && PYTHONPATH=../scripts uv run --projec
 | [Řádek a stránka](scripts/radek-a-stranka.md) | 39 | řádek, odstavec, stránka, arch, písaři |
 | [Slovo](scripts/slovo.md) | 52 | stavba slova, koncovky, glyfy, varianty, mezery |
 | [Jazyky](scripts/jazyky.md) | 27 | srovnání s jazyky a srovnávacími texty |
-| [Lamače](scripts/lamace.md) | 100 | hledání klíče nebo otevřeného textu, hrubá síla, kostra, síto |
+| [Lamače](scripts/lamace.md) | 102 | hledání klíče nebo otevřeného textu, hrubá síla, kostra, síto |
 | [Stroje](scripts/stroje.md) | 50 | generátory a šifry, které mají text vyrobit |
 | [Popisky](scripts/popisky.md) | 14 | popisky, zodiak, rostliny, číslice |
 | [Knihovna](scripts/knihovna.md) | 15 | sdílené moduly |

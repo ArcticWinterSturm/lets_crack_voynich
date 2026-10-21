@@ -302,3 +302,19 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - kostra s8 g2-4: 512 z 512, 256 zařízení, 334 z 512 větví bez položek, 1 530 konfigurací, pokrytí max 0,4665, měřeno 0, vystupuje 0; kontroly švů 220 ze 476; „stands out“ ve výpisech se jménem `g2-4` patří starým rodinám (p2 v1, p2v2 bez `_s8`)
 - → I140 platí (s2 slepé, rodiny s2 slabé), I141 platí pro kontrolu (rukopis bez verdiktu), I142 nerozhodnuto (nic měřitelného)
 
+### 21. 10. 01:53 · Skóre s3b: kontroly hrubé síly po opravě nuly (`lamac_hruba.py --score s3`, `data/hruba_s3b_controls_run.txt`; agent s3b)
+
+- nula s3: buňky plněné od největšího deficitu → obsazení nedrženo; nejvyšší outlier prevword k0 `k2 prev proj_above + next opposite proj_below`: 2 225 kusů ve 3 buňkách místo 16, nula 3,90, zisk +0,30
+- s3b (88fa76e5): od největšího typu kusu, každý do náhodné buňky, kam se vejde; tentýž outlier zisk −0,017, π-nula 20 losů −0,041 až +0,034 (medián +0,002)
+- kontroly s18, latina, cap1, střípek 1/75, rank = min(zisk, diff): page F 0 A 17 334 kusů, 1 z 50, +0,587, 16/16; page insert F 0,8 A 3 426, 1 z 44, +0,236, 12/16; prevword insert F 0,8 + 4 % chyb A 3 343, 1 z 45, +0,234, 12/16; totéž k3 `--min-cover 0.2` 5 104, 1 z 70, +0,478, 17/19
+- jiné programy: nejlepší +0,053 / +0,038 / +0,045 / +0,090, medián −0,005 / −0,005 / −0,008 / −0,009
+- → I141 platí pro kontrolu ve znění s3b; práh pro druhý stupeň rank ≥ +0,15; znění s3 do N26
+
+### 21. 10. 03:50 · Otočení jednou na stránku s3b, kontrola indikátoru a homofonů (`hruba_s3b_family_check.py`, `hruba_cap2_plant_try.py`; agent s3b)
+
+- page s3b: 9 jazyků × 100 střípků, 899 dojelo (střední angličtina 99); kontroly msh F 0 9 z 9 rank 1 (+0,270 až +0,468, jiný ≤ +0,092), insert F 0,8 latina 1 z 44 (+0,236)
+- rukopis, rank = min(zisk, diff): všechny 30 953, medián −0,013, MAD 0,020, p99 +0,055, max +0,175, na +0,15 dva; bez tabulek 27 016, medián −0,017, MAD 0,023, p99 +0,055, max +0,145, na +0,15 nic
+- tabulky nad +0,15: kastilština `k4 facing prev proj_above` +0,175, střední angličtina `k2 opposite proj_above` +0,172; nejvyšší s otočením střední francouzština `k3 above opposite proj_below + above facing whole` +0,145 (1 364 kusů)
+- indikátor k0, insert F 0,8 + 4 % chyb, latina: A 1 z 45 (+0,211, 11/16, jiný +0,054); k3 `--min-cover 0.2` 1 z 61 (+0,447, 16/19, jiný +0,063)
+- plant A s homofony (e i u a po dvou buňkách), insert F 0,8, otočení na stránku: hledání cap1 1 z 43 (+0,145, jiný +0,021), cap2 1 z 43 (+0,121, jiný +0,036)
+- → I143: otočení jednou na stránku ne (bez homofonů, pokrytí ≥ 0,4), pro homofony slabé; I141 platí i pro indikátor
