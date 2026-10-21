@@ -1,0 +1,55 @@
+== page settings, floor 2 measure v3 at k 0: device k4c23signs2signrnearest, vword, seamnone, group 2-4, form B, q keep, pf rs asis, 40 pages; null wheels seeds 1..5
+prediction (a) freedom: 1 the true wheel's tables more diverse than the nulls' (more distinct, larger distance, more ties); 2 its transfer near 0, not above the nulls'
+prediction (b) pages: 2 the true wheel's transfer on the manuscript > 0 and above every null's and above its own on the shuffled text; agree above chance; 3 neighbours above shuffled order
+split: alternately by words inside every line (A = 1st, 3rd ... word; B = 2nd, 4th ...)
+
+== per device (1 diversity, 3 neighbours on the manuscript, 2 held-out halves; bits per cut letter)
+   wheel   1 tables 59 distinct of 59, distance 0.946, pieces per setting 15.7 (13..17); settings tied per page 30.7
+   wheel   3 neighbouring pages at the same setting 0.644 (shuffled order 0.556, p 0.040); settings 1x52 42x19 44x3
+   wheel   2 manuscript B@A 2.686  own 2.931  perm 2.684  common 1.580  transfer -0.001
+   wheel   2 manuscript A@B 2.916  own 2.697  perm 2.901  common 1.496  transfer -0.015
+   wheel   2 manuscript agree 0.257 (chance 0.232)
+   wheel   2 shuffled   B@A 2.735  own 2.705  perm 2.723  common 1.584  transfer -0.013
+   wheel   2 shuffled   A@B 2.693  own 2.727  perm 2.694  common 1.503  transfer +0.001
+   wheel   2 shuffled   agree 0.635 (chance 0.589)
+   null1   1 tables 59 distinct of 59, distance 0.931, pieces per setting 15.7 (13..17); settings tied per page 36.5
+   null1   3 neighbouring pages at the same setting 0.712 (shuffled order 0.729, p 0.726); settings 1x62 5x12
+   null1   2 manuscript B@A 2.730  own 2.730  perm 2.747  common 1.981  transfer +0.017
+   null1   2 manuscript A@B 2.727  own 2.742  perm 2.724  common 1.950  transfer -0.003
+   null1   2 manuscript agree 0.865 (chance 0.827)
+   null1   2 shuffled   B@A 2.758  own 2.757  perm 2.741  common 1.958  transfer -0.017
+   null1   2 shuffled   A@B 2.746  own 2.761  perm 2.735  common 1.972  transfer -0.011
+   null1   2 shuffled   agree 0.838 (chance 0.829)
+   null2   1 tables 58 distinct of 59, distance 0.932, pieces per setting 15.7 (14..17); settings tied per page 35.3
+   null2   3 neighbouring pages at the same setting 1.000 (shuffled order 1.000, p 1.000); settings 17x74
+   null2   2 manuscript B@A 3.053  own 3.003  perm 3.012  common 1.867  transfer -0.042
+   null2   2 manuscript A@B 3.010  own 3.067  perm 2.926  common 1.884  transfer -0.084
+   null2   2 manuscript agree 0.676 (chance 0.572)
+   null2   2 shuffled   B@A 3.045  own 2.686  perm 3.018  common 1.890  transfer -0.027
+   null2   2 shuffled   A@B 2.675  own 3.058  perm 2.675  common 1.865  transfer +0.000
+   null2   2 shuffled   agree 0.324 (chance 0.324)
+   null3   1 tables 59 distinct of 59, distance 0.924, pieces per setting 15.7 (14..17); settings tied per page 36.4
+   null3   3 neighbouring pages at the same setting 1.000 (shuffled order 1.000, p 1.000); settings 0x74
+   null3   2 manuscript B@A 2.674  own 2.674  perm 2.674  common 1.964  transfer +0.000
+   null3   2 manuscript A@B 2.685  own 2.685  perm 2.685  common 1.927  transfer +0.000
+   null3   2 manuscript agree 1.000 (chance 1.000)
+   null3   2 shuffled   B@A 2.686  own 2.686  perm 2.686  common 1.933  transfer +0.000
+   null3   2 shuffled   A@B 2.675  own 2.675  perm 2.675  common 1.957  transfer +0.000
+   null3   2 shuffled   agree 1.000 (chance 1.000)
+   null4   1 tables 59 distinct of 59, distance 0.930, pieces per setting 16.2 (15..17); settings tied per page 41.8
+   null4   3 neighbouring pages at the same setting 0.521 (shuffled order 0.371, p 0.005); settings 1x37 2x21 3x16
+   null4   2 manuscript B@A 2.671  own 2.837  perm 2.674  common 1.981  transfer +0.003
+   null4   2 manuscript A@B 2.838  own 2.673  perm 2.849  common 1.950  transfer +0.011
+   null4   2 manuscript agree 0.081 (chance 0.134)
+   null4   2 shuffled   B@A 2.686  own 2.685  perm 2.686  common 1.958  transfer +0.000
+   null4   2 shuffled   A@B 2.676  own 2.675  perm 2.677  common 1.972  transfer +0.001
+   null4   2 shuffled   agree 0.946 (chance 0.947)
+   null5   1 tables 58 distinct of 59, distance 0.927, pieces per setting 16.1 (14..17); settings tied per page 36.0
+   null5   3 neighbouring pages at the same setting 1.000 (shuffled order 1.000, p 1.000); settings 0x74
+   null5   2 manuscript B@A 2.674  own 2.674  perm 2.674  common 1.869  transfer +0.000
+   null5   2 manuscript A@B 2.685  own 2.685  perm 2.685  common 1.838  transfer +0.000
+   null5   2 manuscript agree 1.000 (chance 1.000)
+   null5   2 shuffled   B@A 2.686  own 2.686  perm 2.686  common 1.849  transfer +0.000
+   null5   2 shuffled   A@B 2.675  own 2.675  perm 2.675  common 1.857  transfer +0.000
+   null5   2 shuffled   agree 1.000 (chance 1.000)
+
