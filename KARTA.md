@@ -28,7 +28,7 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 
 ## Abeceda (kanon: `remotefox/remotefox_abeceda.md`)
 
-- Lavice `ch` = `ee` spojené čárkou; `sh` = `ee` s háčkem, jeden znak (I107).
+- Lavice `ch` = `ee` spojené čárkou; `sh` = lavice se vepsaným `s`, `r` nebo `d` (`see`, `ese`, `ees`, totéž s `r` a `d`), devět čtení jako alternativy po výskytu, nikdy samostatný glyf (I107; kanon 19. 10.).
 - `cth`, `ckh`, `cph`, `cfh` = vysoký znak, který si nese `e`; pořadí uvnitř (`ete`, `eet`, `tee`) otevřené (I106).
 - Rodina `a`: `aiin`, `ain`, `ar`, `al`, `am`, `air`, `aiir` je jeden znak; drží 96 % všech `a` (P52).
 - Znaky nejsou: `g` (= `m`), holé `h` (= `e`), `b` (= `-in`), `u` (= `-an`), `j` (= `d`, někdy `l`), `I` (= `e`). Holé `c` je načatá lavice (I111). `z` nerozhodnuto.
