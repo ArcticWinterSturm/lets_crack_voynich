@@ -21,6 +21,8 @@ def test_job_name_families():
     assert queue.job_name(["teorie:", "--open", "2", "--out", "13", "--state", "pageline", "--lang", "ofr", "--sample", "6"]) == "teorie_o2_v13_pageline_s6_ofr"
     assert queue.job_name(["hruba:", "--shard", "3", "--shards", "8", "--lang", "italianmed"]) == "hruba_3of8_italianmed"
     assert queue.job_name(["jadro:", "--unit", "syllable", "--lang", "ofr"]) == "jadro_syllable_ofr"
+    assert queue.job_name(["verdict:", "--test", "read", "--program", "k3 prev whole + next next proj_above", "--job", "verdict_A_page_latin_00", "--lang", "latin"]) == "verdict_A_page_latin_00"
+    assert queue.SCRIPTS["verdict:"] == "lamac_verdict.py"
     assert queue.job_name(["--variant", "states64", "--lang", "latin", "--part", "kontrola"]) == "states64_latin_kontrola"
 
 

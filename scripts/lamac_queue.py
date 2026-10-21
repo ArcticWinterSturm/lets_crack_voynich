@@ -192,7 +192,7 @@ METRIC_FAILURE_EVERY = 3600
 LOG_TAIL: deque[str] = deque(maxlen=LOG_LINES)
 CODE_DIR = Path(__file__).resolve().parent
 REEXEC_ENV = "VOYNICH_RUNNER_REEXEC"
-SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "ramstav:": "lamac_ramstav.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py", "f66r_stateful:": "lamac_f66r.py", "sito_stateful:": "sito_stateful.py", "seam_constraints:": "seam_constraints.py", "kostra_p1:": "kostra_fingerprints.py", "kostra_p2:": "kostra_unwind.py", "kostra_p3:": "kostra_alphabet.py", "kostra_p4:": "kostra_inscription.py", "kostra_p4v:": "kostra_inscription_variants.py", "kostra_p4s:": "kostra_inscription_subst.py", "kostra_p5:": "kostra_anneal.py", "solverkolo:": "solver_kolo.py"}
+SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "ramstav:": "lamac_ramstav.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py", "f66r_stateful:": "lamac_f66r.py", "sito_stateful:": "sito_stateful.py", "seam_constraints:": "seam_constraints.py", "kostra_p1:": "kostra_fingerprints.py", "kostra_p2:": "kostra_unwind.py", "kostra_p3:": "kostra_alphabet.py", "kostra_p4:": "kostra_inscription.py", "kostra_p4v:": "kostra_inscription_variants.py", "kostra_p4s:": "kostra_inscription_subst.py", "kostra_p5:": "kostra_anneal.py", "solverkolo:": "solver_kolo.py", "verdict:": "lamac_verdict.py"}
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 # lamac_sito.MEASURE_MARK, not imported: the sieve pulls in every measure module (test_lamac_sito checks they agree)
 SIEVE_MEASURE_MARK = "_m3"
@@ -1418,7 +1418,7 @@ def job_name(job: list[str]) -> str:
         return "sitostav_" + version + ("control" if "--control" in job else f"{values.get('--shard', '0')}of{values.get('--shards', '600')}") + f"_{values.get('--lang', 'ofr')}"
     if job and (job[0].startswith("kostra_p") or job[0] == "ramstav:"):
         return values["--job"]
-    if job and job[0] == "solverkolo:":
+    if job and job[0] in ("solverkolo:", "verdict:"):
         return values["--job"]
     if job and job[0] == "seam_constraints:":
         langs = job[job.index("--languages") + 1 : next((i for i in range(job.index("--languages") + 1, len(job)) if job[i].startswith("--")), len(job))] if "--languages" in job else ["all"]

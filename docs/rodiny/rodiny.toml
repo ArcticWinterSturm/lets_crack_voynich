@@ -1044,3 +1044,21 @@ description = "the cores of the words (a high sign with its runs of e) read by o
 writeup = ""
 status = "reads"
 note = "Verdict = gain over the null by the same code and draws; read the key and the decoded lines in data/lamac_ramstav_<variant>_<lang>_run.txt."
+
+[[family]]
+id = "verdict_check"
+pattern = '^verdict_[AB]_.+_plant'
+title = "verdict · controls"
+description = "the plants (msh ins80) of the verdict without the s3b null: A read over the shuffled words, B the true row places over 20 permutations (scripts/lamac_verdict.py)"
+writeup = ""
+status = "control"
+note = "A: the plant's lexicon gain over its shuffled words must clear the family x language threshold; B: the plant must beat all 20 permutations (scripts/hruba_family_verdict.py report)."
+
+[[family]]
+id = "verdict"
+pattern = '^verdict_[AB]_'
+title = "verdict · s3b families without null"
+description = "the top programs of the finished s3b families: A second-stage reading, lexicon on the text against its words shuffled across lines; B prevword bits at the true row places against 20 permutations (scripts/lamac_verdict.py)"
+writeup = ""
+status = "reads"
+note = "Read with scripts/hruba_family_verdict.py report > data/hruba_family_verdict_run.txt once the controls pass."
