@@ -24,137 +24,137 @@ title = "hruba s3c · controls"
 description = "brute force s3c controls, the plant in the manuscript's shape"
 writeup = "hruba_sila"
 status = "control"
-note = "Score s3c ranked by gain_diff (nsh), 18 pages (s18), the plant in the manuscript's shape (msh): it must come out first (FOUND, rank 1)."
+note = "Score s3c ranked by gain (no shuffled-words null since 21 Oct 2026), 18 pages (s18), the plant in the manuscript's shape (msh): it must come out first (FOUND, rank 1)."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_k0"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k0_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k0_s18$'
 title = "hruba s3c · indicator · step 0"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, 0 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_k0_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_k0_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_k0_rev"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k0_rev_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k0_rev_s18$'
 title = "hruba s3c · indicator · step 0 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, 0 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_k0_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_k0_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_k1"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k1_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k1_s18$'
 title = "hruba s3c · indicator · step +1"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +1 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_k1_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_k1_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_k1_rev"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k1_rev_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k1_rev_s18$'
 title = "hruba s3c · indicator · step +1 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +1 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_k1_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_k1_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_km1"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km1_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km1_s18$'
 title = "hruba s3c · indicator · step −1"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −1 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_km1_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_km1_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_km1_rev"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km1_rev_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km1_rev_s18$'
 title = "hruba s3c · indicator · step −1 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −1 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_km1_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_km1_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_k2"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k2_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k2_s18$'
 title = "hruba s3c · indicator · step +2"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +2 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_k2_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_k2_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_k2_rev"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k2_rev_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k2_rev_s18$'
 title = "hruba s3c · indicator · step +2 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_k2_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_k2_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_km2"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km2_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km2_s18$'
 title = "hruba s3c · indicator · step −2"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −2 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_km2_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_km2_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_km2_rev"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km2_rev_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km2_rev_s18$'
 title = "hruba s3c · indicator · step −2 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_km2_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_km2_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_k3"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k3_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k3_s18$'
 title = "hruba s3c · indicator · step +3"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +3 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_k3_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_k3_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_ind_k3_rev"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k3_rev_nsh_s18$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k3_rev_s18$'
 title = "hruba s3c · indicator · step +3 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +3 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag ind_k3_rev_nsh_s18; score s3c ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
+note = "Tag ind_k3_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
 id = "hruba_s3c_page_cov20to40"
-pattern = '^hruba_\d+of\d+_.*_s3c_cap1_nsh_s18_cov20to40$'
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_s18_cov20to40$'
 title = "hruba s3c · page · cover 0.2 to 0.4"
 description = "brute force s3c (exact null, mean of 5 draws), turn per page, only the programs of cover 0.2 to 0.4 (the complement of the run at the floor 0.4)"
 writeup = "hruba_sila"
 status = "reads"
-note = "Tag shbench_open_s3c_cap1_nsh_s18_cov20to40; --min-cover 0.2 --max-cover 0.4, 500 shards, score s3c ranked by min(gain, diff), 18 pages, cap 1."
+note = "Tag shbench_open_s3c_cap1_s18_cov20to40; --min-cover 0.2 --max-cover 0.4, 500 shards, score s3c ranked by gain (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -715,6 +715,24 @@ writeup = "kostra"
 status = "old"
 
 [[family]]
+id = "kostra_p2v4_check"
+pattern = '^kostra_p2v4_check(_|$)'
+title = "kostra p2v4 · check"
+description = "kostra p2 measure v4 controls: the plant in the manuscript's shape with nulls and scribe's errors, at k0 > 0 and at k 0"
+writeup = "kostra"
+status = "control"
+note = "Measure v4 (kostra_sieve.py): bits per word on the true wheel against 19 null wheels on the same text, pages aligned from the best common setting. Plant nulls 0.25, scribe's errors 0.05 each."
+
+[[family]]
+id = "kostra_p2v4_s8_g24"
+pattern = '^kostra_p2v4_.*_g2-4_._s8(_\d+of\d+)?$'
+title = "kostra p2v4 · sieve · 2-4"
+description = "kostra p2 measure v4 sieve, small grid, group 2 to 4, forms B and A"
+writeup = "kostra"
+status = "reads"
+note = "Measure v4, small grid s8; picks the configurations floor 3 reads. _NofM: a part of a device by seam; devices without state whole."
+
+[[family]]
 id = "kostra_p2v3_check"
 pattern = '^kostra_p2v3_check(_|$)'
 title = "kostra p2v3 · check"
@@ -836,6 +854,23 @@ title = "kostra p3v2 · silent vowels"
 writeup = "kostra"
 status = "old"
 note = "With its check."
+
+[[family]]
+id = "kostra_p3v4_check"
+pattern = '^kostra_p3v4_check(_|$)'
+title = "kostra p3v4 · check"
+description = "kostra p3 controls after floor 2 measure v4, pages by align_pages"
+writeup = "kostra"
+status = "control"
+
+[[family]]
+id = "kostra_p3v4_s8_g24"
+pattern = '^kostra_p3v4_[a-z]+_.*_g2-4_._s8$'
+title = "kostra p3v4 · after p2v4 · 2-4"
+description = "kostra p3 alphabet on the row over what floor 2 measure v4 left standing, group 2 to 4, forms B and A"
+writeup = "kostra"
+status = "reads"
+note = "Reads kostra_p2v4 checkpoints of the same shard (parts joined); --align description (kostra.align_pages)."
 
 [[family]]
 id = "kostra_p3v2_check"
