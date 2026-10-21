@@ -1,0 +1,470 @@
+s3b families ranked by gain alone against the old rank min(gain, gain - gain_shuffled) (scripts/hruba_family_verdict_gain.py rerank)
+Prediction (before the run): (written before the run) rerank: every plant rank 1 by gain too (plant gain 0.24 to 0.8 against rivals at most ~0.07); 10 to 15 of the top 20 by gain new in every cell, as the s3b null's one draw (sd 0.07 to 0.088) is as wide as the spread of the top gains; the new ones carry a gain_shuffled of about half their gain or more (gain the shuffling of the words does not take away). verdict: the new programs mostly noise: page A at most one READABLE per family x language, as in the morning; prevword B PASS about as often as the morning's manuscript programs (22 of 180, 12 %) with min gains of 0.0005 to 0.015, far below the plants' 0.004 to 0.07.
+
+== Plants (hruba_s3 plant checkpoints): family language planted | rank by gain, by old rank (of programs with a gain) | plant gain, gain_shuffled | best rival by gain, by old rank
+  page             castilian   k3      | 1 1 of 46 | +0.884 +0.416 | +0.054 +0.054
+  page             enhg        k3      | 1 1 of 49 | +0.637 +0.338 | +0.059 +0.053
+  page             frm         k3      | 1 1 of 48 | +0.804 +0.340 | +0.102 +0.087
+  page             italianmed  k3      | 1 1 of 47 | +0.760 +0.333 | +0.061 +0.061
+  page             latin       A ins80 | 1 1 of 44 | +0.236 -0.005 | +0.060 +0.038
+  page             latin       k3      | 1 1 of 47 | +0.794 +0.389 | +0.040 +0.038
+  page             me          k3      | 1 1 of 47 | +0.771 +0.342 | +0.075 +0.075
+  page             mhg         k3      | 1 1 of 50 | +0.806 +0.406 | +0.075 +0.057
+  page             occitan     k3      | 1 1 of 44 | +0.613 +0.267 | +0.092 +0.092
+  page             oldczech    k3      | 1 1 of 47 | +0.567 +0.297 | +0.150 +0.056
+  prevword_k0      castilian   k3      | 1 1 of 48 | +0.778 +0.394 | +0.069 +0.069
+  prevword_k0      enhg        k3      | 1 1 of 50 | +0.726 +0.420 | +0.058 +0.054
+  prevword_k0      frm         k3      | 1 1 of 48 | +0.786 +0.326 | +0.088 +0.088
+  prevword_k0      italianmed  k3      | 1 1 of 48 | +0.799 +0.289 | +0.052 +0.052
+  prevword_k0      latin       k3      | 1 1 of 47 | +0.767 +0.328 | +0.065 +0.060
+  prevword_k0      me          k3      | 1 1 of 49 | +0.735 +0.302 | +0.069 +0.069
+  prevword_k0      mhg         k3      | 1 1 of 50 | +0.734 +0.420 | +0.047 +0.047
+  prevword_k0      occitan     k3      | 1 1 of 47 | +0.584 +0.156 | +0.090 +0.066
+  prevword_k0      oldczech    k3      | 1 1 of 47 | +0.489 +0.157 | +0.053 +0.053
+  prevword_k0_rev  castilian   k3      | 1 1 of 47 | +0.765 +0.395 | +0.091 +0.086
+  prevword_k0_rev  enhg        k3      | 1 1 of 48 | +0.739 +0.318 | +0.055 +0.047
+  prevword_k0_rev  frm         k3      | 1 1 of 49 | +0.788 +0.287 | +0.094 +0.094
+  prevword_k0_rev  italianmed  k3      | 1 1 of 48 | +0.770 +0.317 | +0.052 +0.049
+  prevword_k0_rev  latin       k3      | 1 1 of 48 | +0.782 +0.304 | +0.061 +0.052
+  prevword_k0_rev  me          k3      | 1 1 of 47 | +0.750 +0.358 | +0.114 +0.105
+  prevword_k0_rev  mhg         k3      | 1 1 of 48 | +0.749 +0.386 | +0.081 +0.076
+  prevword_k0_rev  occitan     k3      | 1 1 of 43 | +0.627 +0.165 | +0.047 +0.028
+  prevword_k0_rev  oldczech    k3      | 1 1 of 47 | +0.546 +0.261 | +0.070 +0.056
+  prevword_k1      castilian   k3      | 1 1 of 48 | +0.776 +0.381 | +0.075 +0.066
+  prevword_k1      enhg        k3      | 1 1 of 49 | +0.738 +0.307 | +0.059 +0.046
+  prevword_k1      frm         k3      | 1 1 of 49 | +0.776 +0.365 | +0.073 +0.065
+  prevword_k1      italianmed  k3      | 1 1 of 49 | +0.785 +0.273 | +0.047 +0.046
+  prevword_k1      latin       k3      | 1 1 of 47 | +0.799 +0.341 | +0.053 +0.042
+  prevword_k1      me          k3      | 1 1 of 47 | +0.748 +0.337 | +0.047 +0.032
+  prevword_k1      mhg         k3      | 1 1 of 48 | +0.768 +0.375 | +0.063 +0.063
+  prevword_k1      occitan     k3      | 1 1 of 46 | +0.620 +0.163 | +0.088 +0.073
+  prevword_k1      oldczech    k3      | 1 1 of 48 | +0.561 +0.298 | +0.088 +0.077
+  prevword_k1_rev  castilian   k3      | 1 1 of 47 | +0.798 +0.356 | +0.100 +0.076
+  prevword_k1_rev  enhg        k3      | 1 1 of 48 | +0.635 +0.353 | +0.061 +0.047
+  prevword_k1_rev  frm         k3      | 1 1 of 47 | +0.801 +0.363 | +0.068 +0.068
+  prevword_k1_rev  italianmed  k3      | 1 1 of 46 | +0.803 +0.285 | +0.067 +0.067
+  prevword_k1_rev  latin       k3      | 1 1 of 47 | +0.777 +0.266 | +0.057 +0.045
+  prevword_k1_rev  me          k3      | 1 1 of 46 | +0.760 +0.306 | +0.098 +0.098
+  prevword_k1_rev  mhg         k3      | 1 1 of 48 | +0.767 +0.329 | +0.100 +0.070
+  prevword_k1_rev  occitan     k3      | 1 1 of 43 | +0.613 +0.238 | +0.043 +0.040
+  prevword_k1_rev  oldczech    k3      | 1 1 of 47 | +0.551 +0.141 | +0.067 +0.063
+  prevword_km1     castilian   k3      | 1 1 of 49 | +0.788 +0.390 | +0.055 +0.055
+  prevword_km1     enhg        k3      | 1 1 of 49 | +0.626 +0.336 | +0.114 +0.110
+  prevword_km1     frm         k3      | 1 1 of 49 | +0.769 +0.290 | +0.066 +0.058
+  prevword_km1     italianmed  k3      | 1 1 of 46 | +0.794 +0.313 | +0.069 +0.069
+  prevword_km1     latin       k3      | 1 1 of 47 | +0.772 +0.295 | +0.083 +0.062
+  prevword_km1     me          k3      | 1 1 of 49 | +0.742 +0.295 | +0.056 +0.056
+  prevword_km1     mhg         k3      | 1 1 of 50 | +0.726 +0.380 | +0.092 +0.090
+  prevword_km1     occitan     k3      | 1 1 of 44 | +0.637 +0.260 | +0.088 +0.067
+  prevword_km1     oldczech    k3      | 1 1 of 48 | +0.507 +0.259 | +0.090 +0.062
+  prevword_km1_rev castilian   k3      | 1 1 of 46 | +0.792 +0.393 | +0.074 +0.066
+  prevword_km1_rev enhg        k3      | 1 1 of 47 | +0.628 +0.336 | +0.053 +0.045
+  prevword_km1_rev frm         k3      | 1 1 of 49 | +0.764 +0.312 | +0.079 +0.079
+  prevword_km1_rev italianmed  k3      | 1 1 of 47 | +0.784 +0.328 | +0.036 +0.029
+  prevword_km1_rev latin       k3      | 1 1 of 47 | +0.723 +0.335 | +0.112 +0.096
+  prevword_km1_rev me          k3      | 1 1 of 47 | +0.741 +0.335 | +0.069 +0.061
+  prevword_km1_rev mhg         k3      | 1 1 of 48 | +0.765 +0.353 | +0.072 +0.056
+  prevword_km1_rev occitan     k3      | 1 1 of 44 | +0.595 +0.167 | +0.090 +0.090
+  prevword_km1_rev oldczech    k3      | 1 1 of 46 | +0.544 +0.208 | +0.070 +0.049
+  rank 1 by gain: 64 of 64; by old rank: 64 of 64
+
+== Top 20 by gain against top 20 by old rank: family language | shards finished (unfinished) | programs | new | gain at 1 and 20 | new: gain (pos by gain), old rank score (pos by old rank), gain_shuffled, written, program
+  page             castilian   | 100 (0) | 3005 | 11 | +0.180 +0.076
+      +0.180 (# 1) +0.019 (# 352) +0.161 1161 | k2 next facing proj_above + twin above whole
+      +0.104 (# 6) +0.045 (#  82) +0.059 1524 | k2 · proj_below + above quarter proj_below
+      +0.099 (#10) -0.037 (#1943) +0.136 1226 | k2 facing proj_above + prev twin proj_above
+      +0.094 (#12) +0.029 (# 198) +0.065 1077 | k2 opposite next proj_below + prev above proj_below
+      +0.092 (#13) +0.043 (#  94) +0.049 1712 | k2 facing twin proj_below + prev opposite proj_below
+      +0.087 (#15) +0.015 (# 438) +0.072 1730 | k2 quarter twin whole + prev opposite proj_below
+      +0.084 (#16) +0.021 (# 318) +0.063 1784 | k2 facing proj_below + facing quarter proj_above
+      +0.081 (#17) +0.024 (# 255) +0.057 1744 | k2 quarter whole + prev opposite proj_below
+      +0.081 (#17) +0.007 (# 629) +0.074 1515 | k2 above opposite proj_below + twin twin proj_below
+      +0.076 (#19) +0.047 (#  73) +0.029 1770 | k2 · proj_below + quarter proj_above
+      +0.076 (#19) +0.059 (#  22) +0.017 2616 | k2 quarter next proj_below + prev twin whole
+  page             enhg        | 100 (0) | 3005 | 10 | +0.127 +0.058
+      +0.127 (# 1) +0.017 (# 341) +0.110 1206 | k2 prev whole + below facing proj_above
+      +0.073 (# 4) +0.044 (#  34) +0.029 1564 | k2 quarter above proj_below + next next proj_below
+      +0.069 (# 7) +0.039 (#  59) +0.030 1517 | k2 · proj_below + next opposite proj_above
+      +0.067 (# 8) +0.047 (#  25) +0.020 2855 | k2 quarter facing proj_below + facing twin whole
+      +0.062 (#11) +0.038 (#  62) +0.024 1972 | k2 opposite twin proj_below + prev facing proj_below
+      +0.062 (#11) +0.029 (# 143) +0.033 2424 | k2 facing proj_below + facing opposite whole
+      +0.061 (#13) +0.040 (#  47) +0.021 2480 | k2 opposite next proj_below + facing quarter whole
+      +0.060 (#15) +0.038 (#  62) +0.022 4217 | k3 twin below proj_below
+      +0.060 (#15) +0.034 (#  88) +0.026 1644 | k2 facing prev proj_below + prev quarter proj_above
+      +0.058 (#20) +0.027 (# 175) +0.031 1289 | k2 opposite quarter proj_above + opposite quarter proj_below
+  page             frm         | 100 (0) | 3005 | 10 | +0.212 +0.088
+      +0.212 (# 1) +0.010 (# 512) +0.202 1161 | k2 next facing proj_above + twin above whole
+      +0.162 (# 2) +0.063 (#  26) +0.099 1159 | k2 facing prev proj_above + twin above whole
+      +0.162 (# 2) +0.063 (#  26) +0.099 1159 | k2 facing prev proj_above + twin above sign
+      +0.119 (# 7) +0.049 (#  67) +0.070 1179 | k3 above opposite proj_below + above quarter proj_below
+      +0.108 (#11) -0.044 (#2005) +0.152 1226 | k2 facing proj_above + prev twin proj_above
+      +0.095 (#16) +0.030 (# 205) +0.065 1889 | k2 below above proj_below + facing next proj_above
+      +0.092 (#17) +0.034 (# 167) +0.058 1077 | k2 opposite next proj_below + prev above proj_below
+      +0.090 (#18) +0.031 (# 196) +0.059 1699 | k2 quarter opposite whole + facing quarter proj_below
+      +0.089 (#19) -0.022 (#1434) +0.111 1515 | k2 above opposite proj_below + twin twin proj_below
+      +0.088 (#20) +0.032 (# 188) +0.056 1938 | k2 opposite next whole + prev quarter proj_below
+  page             italianmed  | 100 (0) | 3005 |  9 | +0.088 +0.058
+      +0.088 (# 1) -0.024 (#1695) +0.112 1161 | k2 next facing proj_above + twin above whole
+      +0.071 (# 5) +0.031 (# 115) +0.040 1526 | k2 below above proj_below + prev prev proj_below
+      +0.065 (#10) +0.022 (# 229) +0.043 1265 | k2 quarter prev proj_above + twin twin proj_below
+      +0.065 (#10) +0.030 (# 125) +0.035 1636 | k2 opposite prev whole + facing facing proj_below
+      +0.064 (#12) +0.050 (#  23) +0.014 1517 | k2 quarter whole + twin twin proj_below
+      +0.064 (#12) +0.022 (# 229) +0.042 1206 | k2 prev whole + below facing proj_above
+      +0.062 (#16) +0.047 (#  33) +0.015 1601 | k2 quarter opposite proj_below + facing facing proj_below
+      +0.060 (#17) +0.000 (# 810) +0.060 1391 | k2 facing whole + twin twin proj_below
+      +0.058 (#18) +0.011 (# 456) +0.047 3063 | k2 · proj_below + facing next whole
+  page             latin       | 100 (0) | 3005 | 10 | +0.150 +0.098
+      +0.135 (# 2) +0.031 (# 226) +0.104 1844 | k2 prev whole + prev prev proj_below
+      +0.132 (# 3) +0.066 (#  27) +0.066 1998 | k2 next whole + facing prev proj_below
+      +0.131 (# 4) +0.056 (#  46) +0.075 2010 | k2 opposite opposite whole + facing quarter proj_below
+      +0.130 (# 5) +0.022 (# 372) +0.108 1844 | k2 · whole + prev proj_below
+      +0.114 (# 8) +0.064 (#  31) +0.050 1495 | k2 opposite opposite whole + opposite quarter proj_below
+      +0.112 (#10) +0.030 (# 246) +0.082 1881 | k2 · whole + facing quarter proj_below
+      +0.109 (#13) +0.069 (#  24) +0.040 1926 | k2 · whole + opposite quarter proj_below
+      +0.107 (#14) -0.010 (#1299) +0.117 1907 | k2 twin whole + facing quarter proj_below
+      +0.103 (#16) +0.054 (#  55) +0.049 1891 | k2 opposite opposite whole + prev facing proj_below
+      +0.100 (#17) +0.066 (#  27) +0.034 1187 | k2 · proj_below + above facing proj_below
+  page             me          | 100 (0) | 3005 | 13 | +0.112 +0.068
+      +0.112 (# 1) -0.014 (#1336) +0.126 1161 | k2 next facing proj_above + twin above whole
+      +0.094 (# 2) +0.038 (#  75) +0.056 1091 | k2 opposite facing proj_below + prev above proj_below
+      +0.093 (# 3) -0.003 (# 923) +0.096 7976 | k3 twin quarter proj_below
+      +0.086 (# 5) +0.038 (#  75) +0.048 1365 | k2 facing twin whole + twin twin proj_below
+      +0.085 (# 6) +0.011 (# 481) +0.074 1159 | k2 facing prev proj_above + twin above whole
+      +0.085 (# 6) +0.011 (# 481) +0.074 1159 | k2 facing prev proj_above + twin above sign
+      +0.073 (#11) +0.022 (# 261) +0.051 1480 | k2 quarter next proj_below + next opposite proj_above
+      +0.070 (#13) +0.026 (# 183) +0.044 1233 | k2 quarter facing proj_above + twin twin proj_below
+      +0.070 (#13) -0.011 (#1218) +0.081 1391 | k2 facing whole + twin twin proj_below
+      +0.070 (#13) -0.015 (#1373) +0.085 1226 | k2 facing proj_above + prev twin proj_above
+      +0.070 (#13) -0.011 (#1218) +0.081 1558 | k1 quarter below whole + next below proj_below
+      +0.068 (#19) +0.042 (#  54) +0.026 1205 | k2 quarter next proj_above + facing prev proj_below
+      +0.068 (#19) +0.029 (# 151) +0.039 1938 | k2 opposite next whole + prev quarter proj_below
+  page             mhg         | 100 (0) | 3005 | 11 | +0.130 +0.091
+      +0.120 (# 2) +0.064 (#  30) +0.056 1367 | k2 below above proj_below + quarter next proj_above
+      +0.118 (# 3) +0.046 (# 103) +0.072 1324 | k1 opposite below proj_below + next quarter proj_below
+      +0.116 (# 6) +0.065 (#  28) +0.051 1599 | k2 twin whole + opposite next proj_below
+      +0.112 (# 8) +0.060 (#  37) +0.052 1176 | k2 above next proj_below + quarter next proj_below
+      +0.109 (#11) +0.002 (# 934) +0.107 2075 | k2 facing opposite whole + next facing proj_below
+      +0.102 (#13) +0.059 (#  44) +0.043 2010 | k2 opposite opposite whole + facing quarter proj_below
+      +0.101 (#14) -0.003 (#1103) +0.104 2378 | k2 opposite facing whole + prev prev proj_below
+      +0.098 (#15) +0.049 (#  87) +0.049 2180 | k2 opposite facing whole + next facing proj_below
+      +0.092 (#18) +0.038 (# 163) +0.054 1860 | k2 opposite facing whole + next next proj_below
+      +0.092 (#18) -0.057 (#2529) +0.149 1617 | k2 next whole + next quarter proj_below
+      +0.091 (#20) +0.028 (# 282) +0.063 2047 | k2 opposite opposite whole + facing next proj_below
+  page             occitan     | 100 (0) | 3005 |  8 | +0.106 +0.063
+      +0.101 (# 2) +0.051 (#  30) +0.050 1206 | k2 prev whole + below facing proj_above
+      +0.094 (# 3) -0.001 (# 921) +0.095 2038 | k2 facing twin proj_below + next quarter proj_below
+      +0.091 (# 5) +0.036 (#  99) +0.055 1241 | k1 below opposite whole + below prev proj_below
+      +0.074 (# 7) +0.046 (#  48) +0.028 1174 | k2 facing proj_above + quarter next proj_below
+      +0.073 (# 8) +0.016 (# 403) +0.057 1577 | k2 above prev proj_below + facing facing proj_below
+      +0.071 (#11) -0.037 (#2138) +0.108 6090 | k4 quarter above proj_above
+      +0.065 (#17) +0.036 (#  99) +0.029 1657 | k2 quarter whole + quarter facing proj_below
+      +0.063 (#19) +0.050 (#  32) +0.013 1207 | k2 facing facing proj_below + prev above proj_below
+  page             oldczech    | 100 (0) | 3005 | 11 | +0.102 +0.063
+      +0.102 (# 1) +0.026 (# 187) +0.076 2150 | k2 prev whole + opposite quarter proj_below
+      +0.099 (# 2) +0.038 (#  73) +0.061 1150 | k4 prev sign + above prev proj_above
+      +0.084 (# 5) +0.023 (# 232) +0.061 1151 | k4 prev whole + above prev proj_above
+      +0.079 (# 6) +0.013 (# 471) +0.066 1240 | k2 opposite whole + above below proj_below
+      +0.073 (# 9) +0.029 (# 153) +0.044 1617 | k2 prev whole + prev quarter proj_below
+      +0.068 (#12) +0.043 (#  40) +0.025 2087 | k2 quarter facing whole + prev prev proj_below
+      +0.068 (#12) -0.033 (#2059) +0.101 1135 | k2 facing prev proj_below + prev above proj_below
+      +0.068 (#12) +0.037 (#  83) +0.031 2299 | k2 facing facing proj_below + next next whole
+      +0.065 (#16) -0.079 (#2654) +0.144 1523 | k2 next whole + opposite prev proj_below
+      +0.063 (#19) +0.032 (# 117) +0.031 1674 | k2 quarter prev whole + prev opposite proj_below
+      +0.063 (#19) +0.025 (# 196) +0.038 1972 | k2 opposite twin proj_below + prev facing proj_below
+  prevword_k0      castilian   | 100 (0) | 3480 |  5 | +0.247 +0.114
+      +0.241 (# 2) -0.038 (#2794) +0.279 14275 | k4 above proj_above
+      +0.199 (# 4) -0.014 (#2014) +0.213 15177 | k3 quarter opposite proj_above
+      +0.167 (# 9) +0.042 (#  89) +0.125 14275 | k4 facing above proj_above
+      +0.143 (#10) +0.012 (# 447) +0.131 14275 | k4 prev above proj_above
+      +0.138 (#12) -0.073 (#3180) +0.211 13898 | k3 below above proj_above
+  prevword_k0      enhg        | 100 (0) | 3480 |  7 | +0.088 +0.045
+      +0.084 (# 3) -0.003 (#1352) +0.087 14275 | k4 above proj_above
+      +0.082 (# 4) +0.006 (# 566) +0.076 3996 | k2 · proj_below + prev facing whole
+      +0.071 (# 6) -0.018 (#2488) +0.089 4025 | k2 opposite opposite proj_below + prev facing whole
+      +0.052 (#11) +0.025 (#  66) +0.027 2087 | k3 above proj_below + quarter facing proj_above
+      +0.050 (#12) +0.026 (#  61) +0.024 3922 | k2 next opposite proj_below + prev prev whole
+      +0.047 (#13) -0.001 (#1146) +0.048 10770 | k3 above below proj_below
+      +0.045 (#18) +0.024 (#  77) +0.021 2668 | k2 quarter next whole + facing opposite proj_below
+  prevword_k0      frm         | 100 (0) | 3480 |  3 | +0.369 +0.155
+      +0.298 (# 4) +0.015 (# 352) +0.283 14275 | k4 above proj_above
+      +0.211 (#11) +0.008 (# 585) +0.203 15177 | k3 quarter opposite proj_above
+      +0.155 (#20) -0.049 (#2931) +0.204 13898 | k3 below above proj_above
+  prevword_k0      italianmed  | 100 (0) | 3480 |  8 | +0.085 +0.050
+      +0.063 (# 4) +0.017 (# 209) +0.046 3424 | k2 prev whole + opposite quarter proj_below
+      +0.063 (# 4) +0.022 (# 121) +0.041 3457 | k2 next whole + facing facing proj_below
+      +0.057 (#12) +0.034 (#  34) +0.023 3403 | k2 prev whole + quarter opposite proj_below
+      +0.054 (#13) +0.038 (#  27) +0.016 3454 | k2 prev whole + prev prev proj_below
+      +0.054 (#13) -0.003 (#1399) +0.057 3978 | k2 facing opposite proj_below + next next whole
+      +0.053 (#15) +0.022 (# 121) +0.031 2794 | k2 · whole + next facing proj_below
+      +0.052 (#17) +0.024 (# 101) +0.028 2682 | k2 quarter next proj_below + facing prev proj_below
+      +0.051 (#18) +0.040 (#  23) +0.011 3454 | k2 · whole + prev proj_below
+  prevword_k0      latin       | 100 (0) | 3480 |  6 | +0.204 +0.089
+      +0.156 (# 3) +0.023 (# 229) +0.133 2004 | k2 next twin whole + prev opposite proj_below
+      +0.130 (# 6) +0.039 (#  76) +0.091 1743 | k1 below opposite proj_below + below quarter proj_below
+      +0.118 (#11) -0.029 (#2859) +0.147 2075 | k2 next whole + prev opposite proj_below
+      +0.112 (#12) +0.068 (#  21) +0.044 3532 | k2 next whole + facing next proj_below
+      +0.101 (#15) +0.023 (# 229) +0.078 3171 | k2 above prev proj_below + opposite quarter proj_below
+      +0.094 (#16) +0.046 (#  57) +0.048 3457 | k2 next whole + facing facing proj_below
+  prevword_k0      me          | 100 (0) | 3480 |  8 | +0.137 +0.064
+      +0.135 (# 2) +0.024 (# 115) +0.111 14275 | k4 above proj_above
+      +0.105 (# 5) +0.036 (#  51) +0.069 13898 | k3 below above proj_above
+      +0.075 (#11) +0.038 (#  45) +0.037 1745 | k2 opposite quarter whole + opposite quarter proj_below
+      +0.072 (#14) +0.006 (# 542) +0.066 14275 | k4 prev above proj_above
+      +0.072 (#14) +0.006 (# 542) +0.066 14275 | k4 facing above proj_above
+      +0.065 (#18) +0.034 (#  66) +0.031 2087 | k3 above proj_below + quarter facing proj_above
+      +0.065 (#18) -0.110 (#3364) +0.175 9563 | k2 next facing proj_below
+      +0.064 (#20) -0.037 (#2961) +0.101 15177 | k3 quarter opposite proj_above
+  prevword_k0      mhg         | 100 (0) | 3480 |  7 | +0.241 +0.118
+      +0.241 (# 1) +0.078 (#  28) +0.163 2004 | k2 next twin whole + prev opposite proj_below
+      +0.146 (# 8) -0.033 (#2949) +0.179 2075 | k2 next whole + prev opposite proj_below
+      +0.139 (#10) -0.033 (#2949) +0.172 1879 | k1 below facing proj_below + below next proj_above
+      +0.137 (#11) -0.006 (#1787) +0.143 9563 | k2 next facing proj_below
+      +0.136 (#12) +0.067 (#  37) +0.069 3457 | k2 next whole + facing facing proj_below
+      +0.126 (#14) -0.008 (#1943) +0.134 4025 | k2 opposite opposite proj_below + prev facing whole
+      +0.119 (#19) +0.083 (#  23) +0.036 2273 | k2 quarter prev proj_above + facing facing proj_below
+  prevword_k0      occitan     | 100 (0) | 3480 |  9 | +0.118 +0.059
+      +0.118 (# 1) -0.028 (#2837) +0.146 2075 | k2 next whole + prev opposite proj_below
+      +0.108 (# 3) +0.031 (#  71) +0.077 3457 | k2 next whole + facing facing proj_below
+      +0.071 (#12) -0.097 (#3378) +0.168 2004 | k2 next twin whole + prev opposite proj_below
+      +0.069 (#13) -0.006 (#1713) +0.075 1743 | k1 below opposite proj_below + below quarter proj_below
+      +0.067 (#14) +0.019 (# 195) +0.048 2273 | k2 quarter prev proj_above + facing facing proj_below
+      +0.066 (#15) +0.046 (#  24) +0.020 3403 | k2 prev whole + quarter opposite proj_below
+      +0.065 (#16) +0.034 (#  54) +0.031 2087 | k3 above proj_below + quarter facing proj_above
+      +0.063 (#17) +0.019 (# 195) +0.044 3424 | k2 prev whole + opposite quarter proj_below
+      +0.059 (#18) +0.018 (# 207) +0.041 3996 | k2 · proj_below + prev facing whole
+  prevword_k0      oldczech    | 100 (0) | 3480 |  3 | +0.132 +0.076
+      +0.109 (# 8) +0.006 (# 697) +0.103 2004 | k2 next twin whole + prev opposite proj_below
+      +0.097 (# 9) +0.024 (# 171) +0.073 1864 | k2 twin proj_below + prev quarter proj_below
+      +0.078 (#16) -0.011 (#2150) +0.089 2075 | k2 next whole + prev opposite proj_below
+  prevword_k0_rev  castilian   | 100 (0) | 3480 |  6 | +0.292 +0.115
+      +0.212 (# 3) +0.036 (# 106) +0.176 14184 | k3 below above proj_above
+      +0.145 (# 6) +0.033 (# 123) +0.112 14775 | k4 facing above proj_above
+      +0.142 (# 7) +0.046 (#  59) +0.096 14775 | k4 prev above proj_above
+      +0.131 (#11) +0.074 (#  32) +0.057 3993 | k2 quarter quarter proj_below + facing facing whole
+      +0.117 (#17) +0.013 (# 453) +0.104 16402 | k3 opposite proj_above
+      +0.117 (#17) +0.016 (# 370) +0.101 16402 | k3 next opposite proj_above
+  prevword_k0_rev  enhg        | 100 (0) | 3480 |  4 | +0.075 +0.047
+      +0.059 (#10) +0.005 (# 575) +0.054 7584 | k4 twin next proj_below
+      +0.056 (#11) +0.018 (# 146) +0.038 8370 | k1 quarter twin proj_below
+      +0.053 (#13) -0.009 (#1894) +0.062 10861 | k3 above below proj_below
+      +0.048 (#16) +0.016 (# 184) +0.032 2387 | k2 opposite next whole + facing prev proj_below
+  prevword_k0_rev  frm         | 100 (0) | 3480 |  7 | +0.354 +0.141
+      +0.336 (# 2) -0.018 (#2092) +0.354 3023 | k3 above opposite proj_below + above facing whole
+      +0.300 (# 4) -0.057 (#2980) +0.357 3267 | k2 prev whole + next quarter proj_below
+      +0.226 (#10) +0.043 (#  82) +0.183 14184 | k3 below above proj_above
+      +0.193 (#13) +0.022 (# 227) +0.171 3097 | k2 opposite quarter whole + facing prev proj_below
+      +0.176 (#15) +0.077 (#  39) +0.099 2284 | k2 opposite next whole + opposite next proj_below
+      +0.153 (#18) +0.041 (#  95) +0.112 14775 | k4 facing above proj_above
+      +0.141 (#20) +0.039 (# 104) +0.102 14775 | k4 prev above proj_above
+  prevword_k0_rev  italianmed  | 100 (0) | 3480 |  6 | +0.078 +0.053
+      +0.067 (# 5) +0.028 (#  75) +0.039 3409 | k2 · whole + prev proj_below
+      +0.067 (# 5) +0.023 (# 123) +0.044 3409 | k2 prev whole + prev prev proj_below
+      +0.062 (#12) +0.031 (#  54) +0.031 2483 | k2 next whole + facing quarter proj_below
+      +0.055 (#14) +0.014 (# 281) +0.041 2931 | k2 prev whole + next facing proj_below
+      +0.053 (#18) +0.034 (#  44) +0.019 2051 | k2 opposite twin proj_below + next next proj_below
+      +0.053 (#18) +0.024 (# 113) +0.029 1986 | k2 opposite quarter proj_below + facing opposite proj_below
+  prevword_k0_rev  latin       | 100 (0) | 3480 | 12 | +0.192 +0.076
+      +0.192 (# 1) +0.003 (# 938) +0.189 3687 | k3 below opposite whole + opposite next proj_above
+      +0.192 (# 1) +0.003 (# 938) +0.189 3687 | k3 below opposite sign + opposite next proj_above
+      +0.156 (# 3) +0.041 (#  74) +0.115 3822 | k2 above prev proj_below + opposite quarter proj_below
+      +0.130 (# 4) +0.010 (# 554) +0.120 3237 | k2 above prev proj_below + quarter opposite proj_below
+      +0.114 (# 6) +0.051 (#  35) +0.063 2164 | k2 prev proj_below + facing below proj_above
+      +0.102 (# 9) +0.052 (#  34) +0.050 3371 | k2 next whole + facing next proj_below
+      +0.099 (#10) +0.044 (#  54) +0.055 2483 | k2 next whole + facing quarter proj_below
+      +0.098 (#12) +0.054 (#  26) +0.044 3409 | k2 · whole + prev proj_below
+      +0.097 (#13) +0.051 (#  35) +0.046 3993 | k2 quarter quarter proj_below + facing facing whole
+      +0.094 (#14) +0.050 (#  38) +0.044 3409 | k2 prev whole + prev prev proj_below
+      +0.091 (#16) +0.027 (# 166) +0.064 2437 | k2 quarter facing proj_below + quarter next proj_below
+      +0.077 (#18) +0.027 (# 166) +0.050 2000 | k2 above below proj_below + facing prev proj_below
+  prevword_k0_rev  me          | 100 (0) | 3480 |  3 | +0.163 +0.070
+      +0.108 (# 6) +0.010 (# 387) +0.098 14184 | k3 below above proj_above
+      +0.072 (#18) -0.012 (#2081) +0.084 16402 | k3 facing opposite proj_above
+      +0.070 (#20) -0.007 (#1730) +0.077 10861 | k3 above below proj_below
+  prevword_k0_rev  mhg         | 100 (0) | 3480 | 12 | +0.241 +0.089
+      +0.152 (# 2) +0.040 (# 107) +0.112 3822 | k2 above prev proj_below + opposite quarter proj_below
+      +0.150 (# 3) +0.049 (#  66) +0.101 2931 | k2 prev whole + next facing proj_below
+      +0.130 (# 7) +0.053 (#  52) +0.077 3409 | k2 · whole + prev proj_below
+      +0.130 (# 7) +0.058 (#  36) +0.072 3409 | k2 prev whole + prev prev proj_below
+      +0.101 (#10) +0.038 (# 125) +0.063 2981 | k2 twin whole + facing prev proj_below
+      +0.099 (#11) +0.068 (#  19) +0.031 2381 | k2 below prev proj_above + facing next proj_below
+      +0.097 (#14) -0.023 (#2602) +0.120 2765 | k2 quarter next proj_below + facing prev proj_below
+      +0.097 (#14) +0.061 (#  28) +0.036 1793 | k2 opposite whole + facing next proj_below
+      +0.093 (#16) +0.054 (#  49) +0.039 1667 | k3 above opposite proj_below + above quarter whole
+      +0.091 (#17) +0.055 (#  47) +0.036 2452 | k2 next facing whole + prev opposite proj_below
+      +0.091 (#17) -0.013 (#2164) +0.104 2000 | k2 above below proj_below + facing prev proj_below
+      +0.090 (#19) +0.016 (# 431) +0.074 2882 | k2 quarter proj_below + facing facing proj_below
+  prevword_k0_rev  occitan     | 100 (0) | 3480 |  6 | +0.136 +0.061
+      +0.136 (# 1) +0.036 (#  46) +0.100 2931 | k2 prev whole + next facing proj_below
+      +0.111 (# 3) +0.046 (#  25) +0.065 3409 | k2 prev whole + prev prev proj_below
+      +0.100 (# 6) +0.032 (#  64) +0.068 3409 | k2 · whole + prev proj_below
+      +0.066 (#15) +0.030 (#  77) +0.036 2923 | k2 next facing proj_below + twin twin proj_below
+      +0.062 (#19) -0.010 (#1946) +0.072 10861 | k3 above below proj_below
+      +0.061 (#20) +0.036 (#  46) +0.025 3472 | k2 prev whole + opposite quarter proj_below
+  prevword_k0_rev  oldczech    | 100 (0) | 3480 |  5 | +0.139 +0.076
+      +0.108 (# 7) +0.057 (#  24) +0.051 3371 | k2 next whole + facing next proj_below
+      +0.091 (#12) +0.006 (# 638) +0.085 2971 | k2 opposite facing proj_below + quarter facing proj_below
+      +0.090 (#13) +0.055 (#  25) +0.035 2931 | k2 prev whole + next facing proj_below
+      +0.080 (#17) +0.022 (# 181) +0.058 2851 | k2 quarter next proj_below + prev facing whole
+      +0.079 (#18) +0.023 (# 163) +0.056 1889 | k2 quarter proj_above + prev prev proj_below
+  prevword_k1      castilian   | 100 (0) | 3480 |  8 | +0.409 +0.115
+      +0.252 (# 3) +0.013 (# 487) +0.239 13245 | k3 below above proj_above
+      +0.209 (# 7) -0.023 (#2441) +0.232 14554 | k3 quarter opposite proj_above
+      +0.180 (#11) -0.014 (#2041) +0.194 11766 | k1 quarter twin proj_above
+      +0.164 (#13) +0.014 (# 462) +0.150 13981 | k4 facing above proj_above
+      +0.154 (#15) -0.040 (#2850) +0.194 18894 | k2 below facing proj_above
+      +0.152 (#16) +0.005 (# 782) +0.147 15914 | k3 opposite proj_above
+      +0.123 (#18) +0.067 (#  38) +0.056 3919 | k2 quarter quarter proj_below + facing facing whole
+      +0.117 (#19) -0.009 (#1808) +0.126 23599 | k2 below above whole
+  prevword_k1      enhg        | 100 (0) | 3480 |  5 | +0.129 +0.047
+      +0.097 (# 2) +0.021 (# 136) +0.076 4020 | k2 opposite opposite proj_below + prev facing whole
+      +0.055 (# 9) +0.037 (#  30) +0.018 2211 | k2 quarter opposite proj_below + quarter quarter proj_above
+      +0.051 (#12) +0.039 (#  25) +0.012 2488 | k3 below next sign + above quarter whole
+      +0.049 (#16) +0.026 (#  75) +0.023 1396 | k2 opposite proj_below + facing below proj_above
+      +0.048 (#17) -0.007 (#1752) +0.055 10796 | k3 above below proj_below
+  prevword_k1      frm         | 100 (0) | 3480 |  5 | +0.384 +0.182
+      +0.251 (# 8) +0.009 (# 583) +0.242 13245 | k3 below above proj_above
+      +0.224 (#14) -0.013 (#1937) +0.237 18894 | k2 below facing proj_above
+      +0.203 (#16) +0.139 (#  23) +0.064 1987 | k2 facing proj_above + prev proj_below
+      +0.182 (#19) +0.139 (#  23) +0.043 15914 | k3 prev opposite proj_above
+      +0.182 (#19) +0.011 (# 508) +0.171 15914 | k3 opposite proj_above
+  prevword_k1      italianmed  | 100 (0) | 3480 |  8 | +0.091 +0.055
+      +0.079 (# 3) +0.041 (#  28) +0.038 3376 | k2 prev whole + prev prev proj_below
+      +0.062 (#12) +0.044 (#  23) +0.018 2247 | k2 quarter prev proj_above + facing facing proj_below
+      +0.061 (#13) +0.001 (# 941) +0.060 3566 | k2 opposite twin proj_below + prev opposite proj_below
+      +0.061 (#13) +0.039 (#  32) +0.022 2525 | k2 facing facing proj_below + next next proj_above
+      +0.058 (#16) +0.039 (#  32) +0.019 1656 | k2 quarter facing whole + quarter facing proj_below
+      +0.057 (#17) +0.035 (#  45) +0.022 2647 | k2 quarter next whole + facing opposite proj_below
+      +0.057 (#17) +0.024 (# 126) +0.033 3452 | k2 prev whole + quarter opposite proj_below
+      +0.056 (#19) +0.031 (#  63) +0.025 2188 | k2 next proj_below + prev quarter proj_above
+  prevword_k1      latin       | 100 (0) | 3480 |  5 | +0.191 +0.083
+      +0.183 (# 2) +0.040 (#  76) +0.143 1984 | k2 next twin whole + prev opposite proj_below
+      +0.132 (# 7) +0.042 (#  69) +0.090 3309 | k3 below opposite sign + opposite next proj_above
+      +0.117 (# 9) +0.027 (# 170) +0.090 3310 | k3 below opposite whole + opposite next proj_above
+      +0.100 (#14) +0.014 (# 426) +0.086 3235 | k2 above prev proj_below + opposite quarter proj_below
+      +0.083 (#20) +0.039 (#  79) +0.044 3919 | k2 quarter quarter proj_below + facing facing whole
+  prevword_k1      me          | 100 (0) | 3480 |  7 | +0.165 +0.064
+      +0.165 (# 1) +0.031 (#  70) +0.134 7461 | k1 twin below proj_above
+      +0.136 (# 4) +0.031 (#  70) +0.105 11242 | k1 twin opposite proj_above
+      +0.117 (# 5) +0.003 (# 774) +0.114 14554 | k3 quarter opposite proj_above
+      +0.109 (# 6) -0.010 (#1948) +0.119 11766 | k1 quarter twin proj_above
+      +0.105 (# 7) +0.002 (# 850) +0.103 13245 | k3 below above proj_above
+      +0.066 (#16) +0.052 (#  20) +0.014 1617 | k2 quarter quarter proj_above + facing facing proj_below
+      +0.066 (#16) +0.037 (#  51) +0.029 3556 | k2 prev proj_below + opposite facing whole
+  prevword_k1      mhg         | 100 (0) | 3480 |  7 | +0.232 +0.109
+      +0.232 (# 1) +0.066 (#  35) +0.166 1984 | k2 next twin whole + prev opposite proj_below
+      +0.206 (# 2) +0.061 (#  49) +0.145 2652 | k2 twin proj_below + opposite opposite proj_below
+      +0.177 (# 6) -0.055 (#3218) +0.232 1965 | k1 below next proj_below + next below proj_below
+      +0.147 (# 9) +0.035 (# 153) +0.112 1988 | k1 below facing proj_below + below next proj_above
+      +0.131 (#13) +0.029 (# 217) +0.102 2779 | k2 prev whole + next facing proj_below
+      +0.112 (#18) -0.022 (#2625) +0.134 4020 | k2 opposite opposite proj_below + prev facing whole
+      +0.109 (#19) +0.072 (#  28) +0.037 2244 | k2 opposite facing proj_below + quarter quarter proj_above
+  prevword_k1      occitan     | 100 (0) | 3480 |  6 | +0.155 +0.070
+      +0.120 (# 3) -0.064 (#3275) +0.184 1984 | k2 next twin whole + prev opposite proj_below
+      +0.093 (#11) +0.008 (# 561) +0.085 2779 | k2 prev whole + next facing proj_below
+      +0.086 (#14) +0.050 (#  27) +0.036 2247 | k2 quarter prev proj_above + facing facing proj_below
+      +0.075 (#15) +0.053 (#  23) +0.022 2897 | k2 next twin whole + prev facing proj_below
+      +0.075 (#15) +0.035 (#  75) +0.040 2992 | k2 next next whole + prev opposite proj_below
+      +0.072 (#17) +0.043 (#  41) +0.029 1847 | k2 opposite quarter whole + quarter facing proj_below
+  prevword_k1      oldczech    | 100 (0) | 3480 | 14 | +0.148 +0.076
+      +0.148 (# 1) +0.028 (# 132) +0.120 1984 | k2 next twin whole + prev opposite proj_below
+      +0.121 (# 3) +0.058 (#  21) +0.063 3376 | k2 prev whole + prev prev proj_below
+      +0.120 (# 4) +0.057 (#  23) +0.063 3376 | k2 · whole + prev proj_below
+      +0.104 (# 6) +0.022 (# 199) +0.082 2779 | k2 prev whole + next facing proj_below
+      +0.098 (# 7) -0.002 (#1384) +0.100 1878 | k2 opposite whole + opposite facing proj_below
+      +0.092 (#10) +0.021 (# 211) +0.071 3015 | k2 next quarter proj_below + prev facing whole
+      +0.091 (#11) +0.056 (#  26) +0.035 3385 | k2 facing prev proj_below + next twin whole
+      +0.090 (#12) -0.041 (#3109) +0.131 2652 | k2 twin proj_below + opposite opposite proj_below
+      +0.087 (#13) +0.053 (#  30) +0.034 7018 | k4 above above proj_above
+      +0.083 (#14) +0.042 (#  53) +0.041 3508 | k2 opposite prev whole + facing prev proj_below
+      +0.082 (#16) +0.015 (# 332) +0.067 3041 | k2 quarter next proj_below + prev facing whole
+      +0.081 (#17) +0.025 (# 164) +0.056 2071 | k2 opposite twin whole + quarter quarter proj_below
+      +0.080 (#18) +0.050 (#  37) +0.030 2611 | k2 · whole + facing quarter proj_below
+      +0.076 (#20) +0.057 (#  23) +0.019 1847 | k2 opposite quarter whole + quarter facing proj_below
+  prevword_k1_rev  latin       | 58 (0) | 1966 |  6 | +0.166 +0.057
+      +0.166 (# 1) +0.005 (# 467) +0.161 3720 | k2 above prev proj_below + opposite quarter proj_below
+      +0.082 (# 9) +0.035 (#  51) +0.047 1789 | k2 prev proj_below + opposite facing proj_above
+      +0.072 (#11) +0.028 (#  75) +0.044 3698 | k2 opposite next proj_below + prev prev whole
+      +0.071 (#12) +0.043 (#  25) +0.028 4244 | k2 facing prev proj_below + next next whole
+      +0.063 (#15) +0.044 (#  24) +0.019 2850 | k2 next whole + opposite quarter proj_below
+      +0.060 (#18) +0.046 (#  23) +0.014 2346 | k2 opposite prev proj_below + prev facing proj_below
+  prevword_km1     castilian   | 100 (0) | 3480 |  7 | +0.291 +0.121
+      +0.215 (# 2) +0.018 (# 341) +0.197 13350 | k3 below above proj_above
+      +0.190 (# 3) -0.017 (#2133) +0.207 14932 | k3 quarter opposite proj_above
+      +0.146 (# 8) +0.029 (# 171) +0.117 13974 | k4 facing above proj_above
+      +0.145 (# 9) -0.020 (#2268) +0.165 13974 | k4 prev above proj_above
+      +0.129 (#14) +0.094 (#  25) +0.035 2080 | k2 opposite next whole + prev facing proj_below
+      +0.125 (#16) -0.020 (#2268) +0.145 19716 | k2 below facing proj_above
+      +0.121 (#18) +0.093 (#  26) +0.028 18030 | k3 opposite facing proj_above
+  prevword_km1     enhg        | 100 (0) | 3480 |  4 | +0.081 +0.045
+      +0.056 (# 8) +0.037 (#  33) +0.019 2366 | k2 quarter next proj_below + prev opposite proj_below
+      +0.054 (#10) +0.032 (#  50) +0.022 2671 | k2 quarter next proj_below + facing prev proj_below
+      +0.047 (#17) +0.040 (#  23) +0.007 1889 | k2 opposite proj_below + below opposite proj_above
+      +0.046 (#18) -0.010 (#1993) +0.056 10856 | k3 above below proj_below
+  prevword_km1     frm         | 100 (0) | 3480 |  7 | +0.429 +0.138
+      +0.211 (# 7) +0.027 (# 199) +0.184 13350 | k3 below above proj_above
+      +0.203 (# 8) -0.019 (#2166) +0.222 19716 | k2 below facing proj_above
+      +0.201 (# 9) +0.018 (# 326) +0.183 23772 | k2 below above whole
+      +0.193 (#12) +0.011 (# 508) +0.182 14932 | k3 quarter opposite proj_above
+      +0.155 (#16) +0.118 (#  21) +0.037 15698 | k3 opposite proj_above
+      +0.143 (#18) +0.039 (# 118) +0.104 13974 | k4 facing above proj_above
+      +0.138 (#20) -0.031 (#2550) +0.169 13974 | k4 prev above proj_above
+  prevword_km1     italianmed  | 100 (0) | 3480 |  8 | +0.093 +0.051
+      +0.074 (# 7) +0.028 (#  87) +0.046 3425 | k2 prev whole + quarter opposite proj_below
+      +0.071 (# 8) +0.006 (# 644) +0.065 3152 | k2 prev whole + facing next proj_below
+      +0.058 (#11) +0.016 (# 284) +0.042 3653 | k2 opposite opposite proj_below + next facing whole
+      +0.058 (#11) +0.040 (#  24) +0.018 2200 | k2 next proj_below + prev quarter proj_above
+      +0.056 (#15) +0.030 (#  70) +0.026 3415 | k2 quarter prev proj_below + next next whole
+      +0.055 (#16) +0.027 (#  94) +0.028 3347 | k2 prev whole + prev prev proj_below
+      +0.054 (#17) +0.016 (# 284) +0.038 3347 | k2 · whole + prev proj_below
+      +0.053 (#18) +0.029 (#  74) +0.024 2812 | k2 quarter proj_below + facing facing proj_below
+  prevword_km1     latin       | 100 (0) | 3480 |  9 | +0.187 +0.081
+      +0.187 (# 1) +0.031 (# 144) +0.156 1932 | k2 next twin whole + prev opposite proj_below
+      +0.115 (# 5) +0.043 (#  56) +0.072 3256 | k3 below opposite sign + opposite next proj_above
+      +0.094 (#10) +0.056 (#  24) +0.038 2812 | k2 quarter proj_below + facing facing proj_below
+      +0.092 (#11) +0.020 (# 295) +0.072 3257 | k3 below opposite whole + opposite next proj_above
+      +0.090 (#12) +0.040 (#  72) +0.050 5218 | k2 next proj_below + quarter prev whole
+      +0.087 (#13) +0.042 (#  64) +0.045 2903 | k2 facing facing proj_below + facing twin whole
+      +0.083 (#18) +0.057 (#  22) +0.026 3347 | k2 prev whole + prev prev proj_below
+      +0.083 (#18) +0.038 (#  86) +0.045 2922 | k2 opposite opposite whole + facing next proj_below
+      +0.081 (#20) +0.056 (#  24) +0.025 2876 | k2 quarter opposite proj_below + prev facing whole
+  prevword_km1     me          | 100 (0) | 3480 |  5 | +0.114 +0.060
+      +0.091 (# 6) +0.019 (# 210) +0.072 14932 | k3 quarter opposite proj_above
+      +0.075 (#12) -0.008 (#1773) +0.083 13350 | k3 below above proj_above
+      +0.075 (#12) +0.021 (# 176) +0.054 2672 | k2 quarter next proj_below + twin twin proj_below
+      +0.068 (#15) +0.046 (#  27) +0.022 15483 | k2 quarter below proj_above
+      +0.063 (#17) -0.007 (#1696) +0.070 10856 | k3 above below proj_below
+  prevword_km1     mhg         | 100 (0) | 3480 |  9 | +0.228 +0.095
+      +0.228 (# 1) +0.030 (# 204) +0.198 1932 | k2 next twin whole + prev opposite proj_below
+      +0.156 (# 5) -0.063 (#3251) +0.219 2062 | k1 below next proj_below + next below proj_below
+      +0.121 (# 7) +0.067 (#  26) +0.054 3347 | k2 · whole + prev proj_below
+      +0.114 (#10) +0.071 (#  21) +0.043 3347 | k2 prev whole + prev prev proj_below
+      +0.108 (#12) +0.039 (# 113) +0.069 2812 | k2 quarter proj_below + facing facing proj_below
+      +0.105 (#13) -0.024 (#2659) +0.129 2690 | k2 twin proj_below + opposite opposite proj_below
+      +0.104 (#14) +0.070 (#  23) +0.034 2777 | k2 next whole + facing prev proj_below
+      +0.103 (#15) -0.079 (#3318) +0.182 9591 | k2 next facing proj_below
+      +0.101 (#18) +0.035 (# 141) +0.066 3152 | k2 prev whole + facing next proj_below
+  prevword_km1     occitan     | 100 (0) | 3480 |  5 | +0.132 +0.067
+      +0.132 (# 1) +0.055 (#  21) +0.077 2800 | k2 prev whole + next facing proj_below
+      +0.114 (# 2) -0.071 (#3290) +0.185 1932 | k2 next twin whole + prev opposite proj_below
+      +0.102 (# 6) +0.035 (#  65) +0.067 3347 | k2 · whole + prev proj_below
+      +0.100 (# 8) +0.021 (# 211) +0.079 3152 | k2 prev whole + facing next proj_below
+      +0.076 (#13) +0.044 (#  42) +0.032 2812 | k2 quarter proj_below + facing facing proj_below
+  prevword_km1     oldczech    | 100 (0) | 3480 |  8 | +0.160 +0.068
+      +0.160 (# 1) +0.045 (#  37) +0.115 1932 | k2 next twin whole + prev opposite proj_below
+      +0.109 (# 4) +0.017 (# 300) +0.092 1726 | k2 facing next proj_below + next quarter proj_above
+      +0.101 (# 6) +0.047 (#  29) +0.054 3347 | k2 prev whole + prev prev proj_below
+      +0.083 (#11) +0.052 (#  23) +0.031 2709 | k2 opposite next proj_above + prev opposite proj_below
+      +0.080 (#12) -0.027 (#2823) +0.107 2690 | k2 twin proj_below + opposite opposite proj_below
+      +0.075 (#14) +0.045 (#  37) +0.030 3385 | k2 opposite whole + next facing proj_below
+      +0.072 (#17) +0.043 (#  42) +0.029 2777 | k2 next whole + facing prev proj_below
+      +0.070 (#18) +0.036 (#  75) +0.034 8162 | k4 above above proj_below
+
+== New programs in the top 20 by gain, per family (languages in order ['castilian', 'enhg', 'frm', 'italianmed', 'latin', 'me', 'mhg', 'occitan', 'oldczech'])
+  page             new  93 of 180 | per language [11, 10, 10, 9, 10, 13, 11, 8, 11] | finished shards [100, 100, 100, 100, 100, 100, 100, 100, 100]
+  prevword_k0      new  56 of 180 | per language [5, 7, 3, 8, 6, 8, 7, 9, 3] | finished shards [100, 100, 100, 100, 100, 100, 100, 100, 100]
+  prevword_k0_rev  new  61 of 180 | per language [6, 4, 7, 6, 12, 3, 12, 6, 5] | finished shards [100, 100, 100, 100, 100, 100, 100, 100, 100]
+  prevword_k1      new  65 of 180 | per language [8, 5, 5, 8, 5, 7, 7, 6, 14] | finished shards [100, 100, 100, 100, 100, 100, 100, 100, 100]
+  prevword_k1_rev  new   6 of 20 | per language [6] | finished shards [58]
+  prevword_km1     new  62 of 180 | per language [7, 4, 7, 8, 9, 5, 9, 5, 8] | finished shards [100, 100, 100, 100, 100, 100, 100, 100, 100]
+
+new programs written to hruba_s3b_gain_new.json

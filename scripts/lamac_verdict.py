@@ -45,6 +45,7 @@ import random
 import argparse
 import contextlib
 from pathlib import Path
+from dataclasses import field
 from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -59,6 +60,7 @@ from language_model import Language  # noqa: E402
 PERM_SEED = 100
 NSH_SEED = 1009
 SAMPLE_PRINT_LINES = 40
+STATUS_DIR = Path("lamac_status")
 
 
 def main() -> None:
@@ -71,22 +73,30 @@ def main() -> None:
         lamac.yield_to_holder(own.checkpoint, started_at)
     lamac.install_stop()
     print(f"{run.source}: {len(run.text)} lines on {len(set(run.pages))} pages; test {own.test}; {hruba_args.tag}; {hruba_args.moves} moves", flush=True)
+    progress = Progress(own.checkpoint.stem if own.checkpoint else None, f"verdict-{own.test}", len(own.program))
+    progress.total = sum(1 for name in own.program if name not in done) * anneals_per_program(own)
     for k, name in enumerate(own.program):
         if name in done:
             continue
         if lamac.stop_requested():
             print("   stopped on request between programs, checkpoint saved", flush=True)
             sys.exit(lamac.STOPPED)
-        if own.checkpoint:
-            lamac.put_status(own.checkpoint.stem, f"{own.checkpoint.stem} @{lamac.machine_name()}  verdict {own.test} {k + 1}/{len(own.program)} {name}  {time.strftime('%H:%M:%S')}\n", Path("lamac_status"))
+        progress.step, progress.what = k + 1, name
+        progress.put(force=True)
         started = time.time()
-        line = read_program(own, run, name) if own.test == "read" else permute_program(own, run, name)
+        line = read_program(own, run, name, progress) if own.test == "read" else permute_program(own, run, name, progress)
         line["seconds"] = round(time.time() - started)
         records.append(line)
         save(own.checkpoint, records, finished=False)
         print(describe(line), flush=True)
     save(own.checkpoint, records, finished=True)
+    progress.finish()
     print("done")
+
+
+def anneals_per_program(own: argparse.Namespace) -> int:
+    """The work of one program counted in anneals: read anneals the text and the shuffled text in every chain, perm the true places and every permutation."""
+    return 2 * own.chains if own.test == "read" else 1 + own.perms
 
 
 def parse_args() -> tuple[argparse.Namespace, argparse.Namespace]:
@@ -143,14 +153,14 @@ def load_records(checkpoint: Path | None) -> list[dict]:
     return json.loads(checkpoint.read_text()).get("records", [])
 
 
-def read_program(own: argparse.Namespace, run: Run, name: str) -> dict:
+def read_program(own: argparse.Namespace, run: Run, name: str, progress: Progress) -> dict:
     """Test A for one program: the second-stage reading of the text and of its shuffled words, the measures of both outputs."""
     device = program_device(run, name)
     line = {"program": name, "test": "read", "turn_matters": device.turn_matters}
     for label, text in (("text", run.text), ("shuffled", run.shuffled)):
         rel = None if run.rule is None else hruba.relative_turns(text, run.indicators, run.rule, hruba.row_places(run.wheel.rings))
         cut = [[device.cut(w) for w in words] for words in text]
-        bits, turns, key, sc = best_chain(own.chains, run, device, cut, rel, label)
+        bits, turns, key, sc = best_chain(own.chains, run, device, cut, rel, label, progress)
         stream = sc.stream()
         _, lexicon = run.lang.segment(stream, min_len=5)
         written = hruba.written_pieces(device, cut, turns)
@@ -163,7 +173,7 @@ def read_program(own: argparse.Namespace, run: Run, name: str) -> dict:
     return line
 
 
-def best_chain(chains: int, run: Run, device: hruba.ProgramDevice, cut: list[list[list[str]]], rel: list[list[int | None]] | None, label: str) -> tuple[float, list[list[int | None]], dict, kolo.WheelScorer]:
+def best_chain(chains: int, run: Run, device: hruba.ProgramDevice, cut: list[list[list[str]]], rel: list[list[int | None]] | None, label: str, progress: Progress) -> tuple[float, list[list[int | None]], dict, kolo.WheelScorer]:
     """The best of the chains, as lamac_hruba_read anneals them; the turn of every word with it."""
     found = []
     for k in range(chains):
@@ -171,9 +181,11 @@ def best_chain(chains: int, run: Run, device: hruba.ProgramDevice, cut: list[lis
         if rel is None:
             bits, line_turns, key, sc = hruba.anneal_at_coverage_turns(job, f"read:{label}{k}", device, cut, run.pages, run.args.state)
             found.append((bits, [[t] * len(row) for t, row in zip(line_turns, cut)], key, sc))
+            progress.advance()
             continue
         bits, _, turns, key, sc = hruba.anneal_at_rule_turns(job, f"read:{label}{k}", device, cut, rel)
         found.append((bits, turns, key, sc))
+        progress.advance()
     return min(found, key=lambda chain: chain[0])
 
 
@@ -186,17 +198,19 @@ def printed_reading(device: hruba.ProgramDevice, run: Run, cut: list[list[list[s
     return "\n".join(out.getvalue().strip("\n").splitlines()[:SAMPLE_PRINT_LINES])
 
 
-def permute_program(own: argparse.Namespace, run: Run, name: str) -> dict:
+def permute_program(own: argparse.Namespace, run: Run, name: str, progress: Progress) -> dict:
     """Test B for one program: the anneal at the true places of the row and at every permutation of them."""
     device = program_device(run, name)
     cut = [[device.cut(w) for w in words] for words in run.text]
     places = hruba.row_places(run.wheel.rings)
     true = at_places(run, device, cut, places)
+    progress.advance()
     permuted = []
     for k in range(own.perms):
         order = list(range(kolo.ROW_PLACES))
         random.Random(PERM_SEED + k).shuffle(order)
         permuted.append(at_places(run, device, cut, {unit: order[place] for unit, place in places.items()}))
+        progress.advance()
     gains = sorted(round(p["bits"] - true["bits"], 4) for p in permuted)
     return {"program": name, "test": "perm", "turn_matters": device.turn_matters, "true": true, "permuted": permuted, "gains": gains, "min_gain": gains[0], "above": sum(g > 0 for g in gains), "perms": len(gains)}
 
@@ -243,6 +257,44 @@ def describe(line: dict) -> str:
         return f"   {line['program']:<60} cover {t['cover']:.2f} | text: lexicon {t['lexicon']:.3f} bits/letter {t['bits_per_letter']:.3f} bits {t['bits']:.3f} written {t['written']} | shuffled: lexicon {s['lexicon']:.3f} bits/letter {s['bits_per_letter']:.3f} bits {s['bits']:.3f} written {s['written']} | lexicon diff {line['lexicon_diff']:+.3f} | {line['seconds']} s"
     t = line["true"]
     return f"   {line['program']:<60} true: bits {t['bits']:.4f} turn cover {t['turn_cover']:.3f} letters {t['letters']:.3f} | permuted: gain min {line['min_gain']:+.4f} median {line['gains'][len(line['gains']) // 2]:+.4f} max {line['gains'][-1]:+.4f} | true better than {line['above']}/{line['perms']} | {line['seconds']} s"
+
+
+@dataclass
+class Progress:
+    """
+    The job's status head in the form lamac_view.PROGRESS reads, the work counted in anneals (solver_kolo.Progress's
+    shape); lamac.put_status lets one through every STATUS_EVERY seconds, the start of a program and the end forced.
+    No name (no checkpoint) = no status.
+    """
+
+    name: str | None
+    stage: str
+    steps: int
+    step: int = 0
+    what: str = ""
+    total: int = 0
+    done: int = 0
+    started: float = field(default_factory=time.time)
+
+    def advance(self) -> None:
+        self.done += 1
+        self.put()
+
+    def finish(self) -> None:
+        self.done = self.total
+        self.step, self.what = self.steps, "done"
+        self.put(force=True)
+
+    def put(self, force: bool = False) -> None:
+        if self.name is None:
+            return
+
+        elapsed = time.time() - self.started
+        speed = self.done / max(elapsed, 1e-9)
+        left = f"{(self.total - self.done) / speed / 60:.0f} min" if self.done else "?"
+        pct = 100 * self.done / self.total if self.total else 100.0
+        head = f"{self.name} @{lamac.machine_name()}  {self.stage} {self.step}/{self.steps} {self.what}  {pct:.0f}%  {speed:,.3f} conf/s  left {left}  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+        lamac.put_status(self.name, head + "\n", STATUS_DIR, force=force)
 
 
 @dataclass

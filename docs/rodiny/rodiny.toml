@@ -1081,6 +1081,24 @@ status = "reads"
 note = "Verdict = gain over the null by the same code and draws; read the key and the decoded lines in data/lamac_ramstav_<variant>_<lang>_run.txt."
 
 [[family]]
+id = "verdictg_check"
+pattern = '^verdictg_[AB]_.+_plant'
+title = "verdict by gain · controls"
+description = "the plants (msh ins80) of the verdict on the s3b programs new in the top 20 by gain, for the families the morning verdict did not read: B the true row places over 20 permutations (scripts/lamac_verdict.py)"
+writeup = ""
+status = "control"
+note = "The plant must beat all 20 permutations (scripts/hruba_family_verdict_gain.py report); page, prevword_k0 and prevword_k1 use the morning's verdict_* plants."
+
+[[family]]
+id = "verdictg"
+pattern = '^verdictg_[AB]_'
+title = "verdict by gain · new s3b programs"
+description = "the s3b programs that enter the top 20 by gain alone and not by min(gain, gain - gain_shuffled): page A reading over the shuffled words, prevword B bits at the true row places over 20 permutations (scripts/lamac_verdict.py)"
+writeup = ""
+status = "reads"
+note = "Read with scripts/hruba_family_verdict_gain.py report > data/hruba_family_verdict_gain_run.txt once the controls pass."
+
+[[family]]
 id = "verdict_check"
 pattern = '^verdict_[AB]_.+_plant'
 title = "verdict · controls"

@@ -122,7 +122,7 @@ def plants_of(family: str) -> list[tuple[str, str]]:
     return [("A", PLANT_A)] if family == "page" else [("A", PLANT_A), ("k3", PLANT_K3)]
 
 
-def job_line(test: str, letter: str, family: str, lang: str, part: str, programs: list[str], plant: str | None) -> str:
+def job_line(test: str, letter: str, family: str, lang: str, part: str, programs: list[str], plant: str | None, prefix: str = "verdict") -> str:
     """One verdict job: the family's lamac_hruba arguments (and the plant's, msh ins80) after the test's own."""
     tag = "shbench_open_s3b_cap1" + ("" if family == "page" else f"_{family}") + "_nsh_s18"
     rule = family_rule(family)
@@ -133,7 +133,7 @@ def job_line(test: str, letter: str, family: str, lang: str, part: str, programs
         plant_args = f' --plant "{plant}" --plant-shape manuscript --plant-foreign 0.8 --plant-foreign-mode insert{errors}'
         tag += "_msh_ins80"
     names = " ".join(f'--program "{name}"' for name in programs)
-    return f"verdict: --test {test} {names} --job verdict_{letter}_{family}_{lang}_{part} --lang {lang} --moves {moves} {COMMON}{rule}{plant_args} --tag {tag}"
+    return f"verdict: --test {test} {names} --job {prefix}_{letter}_{family}_{lang}_{part} --lang {lang} --moves {moves} {COMMON}{rule}{plant_args} --tag {tag}"
 
 
 def family_rule(family: str) -> str:

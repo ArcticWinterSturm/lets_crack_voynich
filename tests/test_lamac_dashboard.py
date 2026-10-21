@@ -305,6 +305,8 @@ FAMILY_SAMPLES = {
     "solverkolo": ["solverkolo_B_standing_h2_0of6"],
     "ramstav_check": ["ramstav_check_cap1_latin_plant30"],
     "ramstav": ["ramstav_cap1_latin", "ramstav_frame_oldczech"],
+    "verdictg_check": ["verdictg_B_prevword_km1_latin_plantA", "verdictg_B_prevword_k0_rev_frm_plantk3"],
+    "verdictg": ["verdictg_A_page_latin_03", "verdictg_B_prevword_k1_mhg_p0"],
     "verdict_check": ["verdict_A_page_latin_plantA", "verdict_B_prevword_k0_rev_oldczech_plantk3"],
     "verdict": ["verdict_A_prevword_k1_latin_07", "verdict_B_prevword_km1_mhg_p1"],
 }
@@ -330,6 +332,7 @@ SHADOWED_ON_PURPOSE = {
     "kostra_p3v2_sb",
     "kostra_p3v2_check",
     "verdict",
+    "verdictg",
 }
 
 

@@ -1,0 +1,500 @@
+{
+ "top": 20,
+ "finished": {
+  "page castilian": 100,
+  "prevword_k0 castilian": 100,
+  "prevword_k0_rev castilian": 100,
+  "prevword_k1 castilian": 100,
+  "prevword_km1 castilian": 100,
+  "page enhg": 100,
+  "prevword_k0 enhg": 100,
+  "prevword_k0_rev enhg": 100,
+  "prevword_k1 enhg": 100,
+  "prevword_km1 enhg": 100,
+  "page frm": 100,
+  "prevword_k0 frm": 100,
+  "prevword_k0_rev frm": 100,
+  "prevword_k1 frm": 100,
+  "prevword_km1 frm": 100,
+  "page italianmed": 100,
+  "prevword_k0 italianmed": 100,
+  "prevword_k0_rev italianmed": 100,
+  "prevword_k1 italianmed": 100,
+  "prevword_km1 italianmed": 100,
+  "page latin": 100,
+  "prevword_k0 latin": 100,
+  "prevword_k0_rev latin": 100,
+  "prevword_k1 latin": 100,
+  "prevword_k1_rev latin": 58,
+  "prevword_km1 latin": 100,
+  "page me": 100,
+  "prevword_k0 me": 100,
+  "prevword_k0_rev me": 100,
+  "prevword_k1 me": 100,
+  "prevword_km1 me": 100,
+  "page mhg": 100,
+  "prevword_k0 mhg": 100,
+  "prevword_k0_rev mhg": 100,
+  "prevword_k1 mhg": 100,
+  "prevword_km1 mhg": 100,
+  "page occitan": 100,
+  "prevword_k0 occitan": 100,
+  "prevword_k0_rev occitan": 100,
+  "prevword_k1 occitan": 100,
+  "prevword_km1 occitan": 100,
+  "page oldczech": 100,
+  "prevword_k0 oldczech": 100,
+  "prevword_k0_rev oldczech": 100,
+  "prevword_k1 oldczech": 100,
+  "prevword_km1 oldczech": 100
+ },
+ "new": {
+  "page": {
+   "castilian": [
+    "k2 next facing proj_above + twin above whole",
+    "k2 \u00b7 proj_below + above quarter proj_below",
+    "k2 facing proj_above + prev twin proj_above",
+    "k2 opposite next proj_below + prev above proj_below",
+    "k2 facing twin proj_below + prev opposite proj_below",
+    "k2 quarter twin whole + prev opposite proj_below",
+    "k2 facing proj_below + facing quarter proj_above",
+    "k2 quarter whole + prev opposite proj_below",
+    "k2 above opposite proj_below + twin twin proj_below",
+    "k2 \u00b7 proj_below + quarter proj_above",
+    "k2 quarter next proj_below + prev twin whole"
+   ],
+   "enhg": [
+    "k2 prev whole + below facing proj_above",
+    "k2 quarter above proj_below + next next proj_below",
+    "k2 \u00b7 proj_below + next opposite proj_above",
+    "k2 quarter facing proj_below + facing twin whole",
+    "k2 opposite twin proj_below + prev facing proj_below",
+    "k2 facing proj_below + facing opposite whole",
+    "k2 opposite next proj_below + facing quarter whole",
+    "k3 twin below proj_below",
+    "k2 facing prev proj_below + prev quarter proj_above",
+    "k2 opposite quarter proj_above + opposite quarter proj_below"
+   ],
+   "frm": [
+    "k2 next facing proj_above + twin above whole",
+    "k2 facing prev proj_above + twin above whole",
+    "k2 facing prev proj_above + twin above sign",
+    "k3 above opposite proj_below + above quarter proj_below",
+    "k2 facing proj_above + prev twin proj_above",
+    "k2 below above proj_below + facing next proj_above",
+    "k2 opposite next proj_below + prev above proj_below",
+    "k2 quarter opposite whole + facing quarter proj_below",
+    "k2 above opposite proj_below + twin twin proj_below",
+    "k2 opposite next whole + prev quarter proj_below"
+   ],
+   "italianmed": [
+    "k2 next facing proj_above + twin above whole",
+    "k2 below above proj_below + prev prev proj_below",
+    "k2 quarter prev proj_above + twin twin proj_below",
+    "k2 opposite prev whole + facing facing proj_below",
+    "k2 quarter whole + twin twin proj_below",
+    "k2 prev whole + below facing proj_above",
+    "k2 quarter opposite proj_below + facing facing proj_below",
+    "k2 facing whole + twin twin proj_below",
+    "k2 \u00b7 proj_below + facing next whole"
+   ],
+   "latin": [
+    "k2 prev whole + prev prev proj_below",
+    "k2 next whole + facing prev proj_below",
+    "k2 opposite opposite whole + facing quarter proj_below",
+    "k2 \u00b7 whole + prev proj_below",
+    "k2 opposite opposite whole + opposite quarter proj_below",
+    "k2 \u00b7 whole + facing quarter proj_below",
+    "k2 \u00b7 whole + opposite quarter proj_below",
+    "k2 twin whole + facing quarter proj_below",
+    "k2 opposite opposite whole + prev facing proj_below",
+    "k2 \u00b7 proj_below + above facing proj_below"
+   ],
+   "me": [
+    "k2 next facing proj_above + twin above whole",
+    "k2 opposite facing proj_below + prev above proj_below",
+    "k3 twin quarter proj_below",
+    "k2 facing twin whole + twin twin proj_below",
+    "k2 facing prev proj_above + twin above whole",
+    "k2 facing prev proj_above + twin above sign",
+    "k2 quarter next proj_below + next opposite proj_above",
+    "k2 quarter facing proj_above + twin twin proj_below",
+    "k2 facing whole + twin twin proj_below",
+    "k2 facing proj_above + prev twin proj_above",
+    "k1 quarter below whole + next below proj_below",
+    "k2 quarter next proj_above + facing prev proj_below",
+    "k2 opposite next whole + prev quarter proj_below"
+   ],
+   "mhg": [
+    "k2 below above proj_below + quarter next proj_above",
+    "k1 opposite below proj_below + next quarter proj_below",
+    "k2 twin whole + opposite next proj_below",
+    "k2 above next proj_below + quarter next proj_below",
+    "k2 facing opposite whole + next facing proj_below",
+    "k2 opposite opposite whole + facing quarter proj_below",
+    "k2 opposite facing whole + prev prev proj_below",
+    "k2 opposite facing whole + next facing proj_below",
+    "k2 opposite facing whole + next next proj_below",
+    "k2 next whole + next quarter proj_below",
+    "k2 opposite opposite whole + facing next proj_below"
+   ],
+   "occitan": [
+    "k2 prev whole + below facing proj_above",
+    "k2 facing twin proj_below + next quarter proj_below",
+    "k1 below opposite whole + below prev proj_below",
+    "k2 facing proj_above + quarter next proj_below",
+    "k2 above prev proj_below + facing facing proj_below",
+    "k4 quarter above proj_above",
+    "k2 quarter whole + quarter facing proj_below",
+    "k2 facing facing proj_below + prev above proj_below"
+   ],
+   "oldczech": [
+    "k2 prev whole + opposite quarter proj_below",
+    "k4 prev sign + above prev proj_above",
+    "k4 prev whole + above prev proj_above",
+    "k2 opposite whole + above below proj_below",
+    "k2 prev whole + prev quarter proj_below",
+    "k2 quarter facing whole + prev prev proj_below",
+    "k2 facing prev proj_below + prev above proj_below",
+    "k2 facing facing proj_below + next next whole",
+    "k2 next whole + opposite prev proj_below",
+    "k2 quarter prev whole + prev opposite proj_below",
+    "k2 opposite twin proj_below + prev facing proj_below"
+   ]
+  },
+  "prevword_k0": {
+   "castilian": [
+    "k4 above proj_above",
+    "k3 quarter opposite proj_above",
+    "k4 facing above proj_above",
+    "k4 prev above proj_above",
+    "k3 below above proj_above"
+   ],
+   "enhg": [
+    "k4 above proj_above",
+    "k2 \u00b7 proj_below + prev facing whole",
+    "k2 opposite opposite proj_below + prev facing whole",
+    "k3 above proj_below + quarter facing proj_above",
+    "k2 next opposite proj_below + prev prev whole",
+    "k3 above below proj_below",
+    "k2 quarter next whole + facing opposite proj_below"
+   ],
+   "frm": [
+    "k4 above proj_above",
+    "k3 quarter opposite proj_above",
+    "k3 below above proj_above"
+   ],
+   "italianmed": [
+    "k2 prev whole + opposite quarter proj_below",
+    "k2 next whole + facing facing proj_below",
+    "k2 prev whole + quarter opposite proj_below",
+    "k2 prev whole + prev prev proj_below",
+    "k2 facing opposite proj_below + next next whole",
+    "k2 \u00b7 whole + next facing proj_below",
+    "k2 quarter next proj_below + facing prev proj_below",
+    "k2 \u00b7 whole + prev proj_below"
+   ],
+   "latin": [
+    "k2 next twin whole + prev opposite proj_below",
+    "k1 below opposite proj_below + below quarter proj_below",
+    "k2 next whole + prev opposite proj_below",
+    "k2 next whole + facing next proj_below",
+    "k2 above prev proj_below + opposite quarter proj_below",
+    "k2 next whole + facing facing proj_below"
+   ],
+   "me": [
+    "k4 above proj_above",
+    "k3 below above proj_above",
+    "k2 opposite quarter whole + opposite quarter proj_below",
+    "k4 prev above proj_above",
+    "k4 facing above proj_above",
+    "k3 above proj_below + quarter facing proj_above",
+    "k2 next facing proj_below",
+    "k3 quarter opposite proj_above"
+   ],
+   "mhg": [
+    "k2 next twin whole + prev opposite proj_below",
+    "k2 next whole + prev opposite proj_below",
+    "k1 below facing proj_below + below next proj_above",
+    "k2 next facing proj_below",
+    "k2 next whole + facing facing proj_below",
+    "k2 opposite opposite proj_below + prev facing whole",
+    "k2 quarter prev proj_above + facing facing proj_below"
+   ],
+   "occitan": [
+    "k2 next whole + prev opposite proj_below",
+    "k2 next whole + facing facing proj_below",
+    "k2 next twin whole + prev opposite proj_below",
+    "k1 below opposite proj_below + below quarter proj_below",
+    "k2 quarter prev proj_above + facing facing proj_below",
+    "k2 prev whole + quarter opposite proj_below",
+    "k3 above proj_below + quarter facing proj_above",
+    "k2 prev whole + opposite quarter proj_below",
+    "k2 \u00b7 proj_below + prev facing whole"
+   ],
+   "oldczech": [
+    "k2 next twin whole + prev opposite proj_below",
+    "k2 twin proj_below + prev quarter proj_below",
+    "k2 next whole + prev opposite proj_below"
+   ]
+  },
+  "prevword_k0_rev": {
+   "castilian": [
+    "k3 below above proj_above",
+    "k4 facing above proj_above",
+    "k4 prev above proj_above",
+    "k2 quarter quarter proj_below + facing facing whole",
+    "k3 opposite proj_above",
+    "k3 next opposite proj_above"
+   ],
+   "enhg": [
+    "k4 twin next proj_below",
+    "k1 quarter twin proj_below",
+    "k3 above below proj_below",
+    "k2 opposite next whole + facing prev proj_below"
+   ],
+   "frm": [
+    "k3 above opposite proj_below + above facing whole",
+    "k2 prev whole + next quarter proj_below",
+    "k3 below above proj_above",
+    "k2 opposite quarter whole + facing prev proj_below",
+    "k2 opposite next whole + opposite next proj_below",
+    "k4 facing above proj_above",
+    "k4 prev above proj_above"
+   ],
+   "italianmed": [
+    "k2 \u00b7 whole + prev proj_below",
+    "k2 prev whole + prev prev proj_below",
+    "k2 next whole + facing quarter proj_below",
+    "k2 prev whole + next facing proj_below",
+    "k2 opposite twin proj_below + next next proj_below",
+    "k2 opposite quarter proj_below + facing opposite proj_below"
+   ],
+   "latin": [
+    "k3 below opposite whole + opposite next proj_above",
+    "k3 below opposite sign + opposite next proj_above",
+    "k2 above prev proj_below + opposite quarter proj_below",
+    "k2 above prev proj_below + quarter opposite proj_below",
+    "k2 prev proj_below + facing below proj_above",
+    "k2 next whole + facing next proj_below",
+    "k2 next whole + facing quarter proj_below",
+    "k2 \u00b7 whole + prev proj_below",
+    "k2 quarter quarter proj_below + facing facing whole",
+    "k2 prev whole + prev prev proj_below",
+    "k2 quarter facing proj_below + quarter next proj_below",
+    "k2 above below proj_below + facing prev proj_below"
+   ],
+   "me": [
+    "k3 below above proj_above",
+    "k3 facing opposite proj_above",
+    "k3 above below proj_below"
+   ],
+   "mhg": [
+    "k2 above prev proj_below + opposite quarter proj_below",
+    "k2 prev whole + next facing proj_below",
+    "k2 \u00b7 whole + prev proj_below",
+    "k2 prev whole + prev prev proj_below",
+    "k2 twin whole + facing prev proj_below",
+    "k2 below prev proj_above + facing next proj_below",
+    "k2 quarter next proj_below + facing prev proj_below",
+    "k2 opposite whole + facing next proj_below",
+    "k3 above opposite proj_below + above quarter whole",
+    "k2 next facing whole + prev opposite proj_below",
+    "k2 above below proj_below + facing prev proj_below",
+    "k2 quarter proj_below + facing facing proj_below"
+   ],
+   "occitan": [
+    "k2 prev whole + next facing proj_below",
+    "k2 prev whole + prev prev proj_below",
+    "k2 \u00b7 whole + prev proj_below",
+    "k2 next facing proj_below + twin twin proj_below",
+    "k3 above below proj_below",
+    "k2 prev whole + opposite quarter proj_below"
+   ],
+   "oldczech": [
+    "k2 next whole + facing next proj_below",
+    "k2 opposite facing proj_below + quarter facing proj_below",
+    "k2 prev whole + next facing proj_below",
+    "k2 quarter next proj_below + prev facing whole",
+    "k2 quarter proj_above + prev prev proj_below"
+   ]
+  },
+  "prevword_k1": {
+   "castilian": [
+    "k3 below above proj_above",
+    "k3 quarter opposite proj_above",
+    "k1 quarter twin proj_above",
+    "k4 facing above proj_above",
+    "k2 below facing proj_above",
+    "k3 opposite proj_above",
+    "k2 quarter quarter proj_below + facing facing whole",
+    "k2 below above whole"
+   ],
+   "enhg": [
+    "k2 opposite opposite proj_below + prev facing whole",
+    "k2 quarter opposite proj_below + quarter quarter proj_above",
+    "k3 below next sign + above quarter whole",
+    "k2 opposite proj_below + facing below proj_above",
+    "k3 above below proj_below"
+   ],
+   "frm": [
+    "k3 below above proj_above",
+    "k2 below facing proj_above",
+    "k2 facing proj_above + prev proj_below",
+    "k3 prev opposite proj_above",
+    "k3 opposite proj_above"
+   ],
+   "italianmed": [
+    "k2 prev whole + prev prev proj_below",
+    "k2 quarter prev proj_above + facing facing proj_below",
+    "k2 opposite twin proj_below + prev opposite proj_below",
+    "k2 facing facing proj_below + next next proj_above",
+    "k2 quarter facing whole + quarter facing proj_below",
+    "k2 quarter next whole + facing opposite proj_below",
+    "k2 prev whole + quarter opposite proj_below",
+    "k2 next proj_below + prev quarter proj_above"
+   ],
+   "latin": [
+    "k2 next twin whole + prev opposite proj_below",
+    "k3 below opposite sign + opposite next proj_above",
+    "k3 below opposite whole + opposite next proj_above",
+    "k2 above prev proj_below + opposite quarter proj_below",
+    "k2 quarter quarter proj_below + facing facing whole"
+   ],
+   "me": [
+    "k1 twin below proj_above",
+    "k1 twin opposite proj_above",
+    "k3 quarter opposite proj_above",
+    "k1 quarter twin proj_above",
+    "k3 below above proj_above",
+    "k2 quarter quarter proj_above + facing facing proj_below",
+    "k2 prev proj_below + opposite facing whole"
+   ],
+   "mhg": [
+    "k2 next twin whole + prev opposite proj_below",
+    "k2 twin proj_below + opposite opposite proj_below",
+    "k1 below next proj_below + next below proj_below",
+    "k1 below facing proj_below + below next proj_above",
+    "k2 prev whole + next facing proj_below",
+    "k2 opposite opposite proj_below + prev facing whole",
+    "k2 opposite facing proj_below + quarter quarter proj_above"
+   ],
+   "occitan": [
+    "k2 next twin whole + prev opposite proj_below",
+    "k2 prev whole + next facing proj_below",
+    "k2 quarter prev proj_above + facing facing proj_below",
+    "k2 next twin whole + prev facing proj_below",
+    "k2 next next whole + prev opposite proj_below",
+    "k2 opposite quarter whole + quarter facing proj_below"
+   ],
+   "oldczech": [
+    "k2 next twin whole + prev opposite proj_below",
+    "k2 prev whole + prev prev proj_below",
+    "k2 \u00b7 whole + prev proj_below",
+    "k2 prev whole + next facing proj_below",
+    "k2 opposite whole + opposite facing proj_below",
+    "k2 next quarter proj_below + prev facing whole",
+    "k2 facing prev proj_below + next twin whole",
+    "k2 twin proj_below + opposite opposite proj_below",
+    "k4 above above proj_above",
+    "k2 opposite prev whole + facing prev proj_below",
+    "k2 quarter next proj_below + prev facing whole",
+    "k2 opposite twin whole + quarter quarter proj_below",
+    "k2 \u00b7 whole + facing quarter proj_below",
+    "k2 opposite quarter whole + quarter facing proj_below"
+   ]
+  },
+  "prevword_k1_rev": {
+   "latin": [
+    "k2 above prev proj_below + opposite quarter proj_below",
+    "k2 prev proj_below + opposite facing proj_above",
+    "k2 opposite next proj_below + prev prev whole",
+    "k2 facing prev proj_below + next next whole",
+    "k2 next whole + opposite quarter proj_below",
+    "k2 opposite prev proj_below + prev facing proj_below"
+   ]
+  },
+  "prevword_km1": {
+   "castilian": [
+    "k3 below above proj_above",
+    "k3 quarter opposite proj_above",
+    "k4 facing above proj_above",
+    "k4 prev above proj_above",
+    "k2 opposite next whole + prev facing proj_below",
+    "k2 below facing proj_above",
+    "k3 opposite facing proj_above"
+   ],
+   "enhg": [
+    "k2 quarter next proj_below + prev opposite proj_below",
+    "k2 quarter next proj_below + facing prev proj_below",
+    "k2 opposite proj_below + below opposite proj_above",
+    "k3 above below proj_below"
+   ],
+   "frm": [
+    "k3 below above proj_above",
+    "k2 below facing proj_above",
+    "k2 below above whole",
+    "k3 quarter opposite proj_above",
+    "k3 opposite proj_above",
+    "k4 facing above proj_above",
+    "k4 prev above proj_above"
+   ],
+   "italianmed": [
+    "k2 prev whole + quarter opposite proj_below",
+    "k2 prev whole + facing next proj_below",
+    "k2 opposite opposite proj_below + next facing whole",
+    "k2 next proj_below + prev quarter proj_above",
+    "k2 quarter prev proj_below + next next whole",
+    "k2 prev whole + prev prev proj_below",
+    "k2 \u00b7 whole + prev proj_below",
+    "k2 quarter proj_below + facing facing proj_below"
+   ],
+   "latin": [
+    "k2 next twin whole + prev opposite proj_below",
+    "k3 below opposite sign + opposite next proj_above",
+    "k2 quarter proj_below + facing facing proj_below",
+    "k3 below opposite whole + opposite next proj_above",
+    "k2 next proj_below + quarter prev whole",
+    "k2 facing facing proj_below + facing twin whole",
+    "k2 prev whole + prev prev proj_below",
+    "k2 opposite opposite whole + facing next proj_below",
+    "k2 quarter opposite proj_below + prev facing whole"
+   ],
+   "me": [
+    "k3 quarter opposite proj_above",
+    "k3 below above proj_above",
+    "k2 quarter next proj_below + twin twin proj_below",
+    "k2 quarter below proj_above",
+    "k3 above below proj_below"
+   ],
+   "mhg": [
+    "k2 next twin whole + prev opposite proj_below",
+    "k1 below next proj_below + next below proj_below",
+    "k2 \u00b7 whole + prev proj_below",
+    "k2 prev whole + prev prev proj_below",
+    "k2 quarter proj_below + facing facing proj_below",
+    "k2 twin proj_below + opposite opposite proj_below",
+    "k2 next whole + facing prev proj_below",
+    "k2 next facing proj_below",
+    "k2 prev whole + facing next proj_below"
+   ],
+   "occitan": [
+    "k2 prev whole + next facing proj_below",
+    "k2 next twin whole + prev opposite proj_below",
+    "k2 \u00b7 whole + prev proj_below",
+    "k2 prev whole + facing next proj_below",
+    "k2 quarter proj_below + facing facing proj_below"
+   ],
+   "oldczech": [
+    "k2 next twin whole + prev opposite proj_below",
+    "k2 facing next proj_below + next quarter proj_above",
+    "k2 prev whole + prev prev proj_below",
+    "k2 opposite next proj_above + prev opposite proj_below",
+    "k2 twin proj_below + opposite opposite proj_below",
+    "k2 opposite whole + next facing proj_below",
+    "k2 next whole + facing prev proj_below",
+    "k4 above above proj_below"
+   ]
+  }
+ }
+}
