@@ -210,6 +210,26 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 **Výsledek:** **ne. Začátek patří ke svému slovu.** Začátek ~ vlastní jádro 0,571 (B), začátek ~ koncovka předchozího slova 0,116 (B), tedy třikrát až patnáctkrát slabší; koncovka říká o jádru dalšího slova stejně nebo víc než o jeho začátku.
 **Soubory:** `scripts/word_joints.py`, `data/word_joints_run.txt`, FAKTA D19
 
+### Tabulka švu v abecedě kola (I145)
+
+Otázka: drží tabulka švu (I90, D18, počítaná v EVA se sloučeným `t`/`k` a `sh`/`ch`), když se rukopis čte v abecedě kola? Řádek = poslední jednotka slova, sloupec = první jednotka, začátek a koncovka dalšího slova v řádku; čtení po výskytu přes `canon_alphabet.unit_readings` (rodina `a` jedna jednotka, `ee`, lavice `e`+X+`e` ve třech pořadích, lavice s `s`/`r`/`d`, `k` ≠ `t`, `p` ≠ `f`), slovo váží 1 a jeho čtení se o váhu dělí; nula = slova přeházená v řádku; všech šest podob, ruce zvlášť; bez háčku `r`/`s` a s ním.
+
+**Výsledek: platí.** Poslední rozdělení, ruce 1 až 3: první jednotka nese 0,212 bitu, nula 0,021, nad nulou 0,190. Nejsilnější `-s`>`aiin` 7,53× (z 16,2), dál `-air`>`al` 5,88×, `-ar`>`am` 5,28×, `-e`>`k` 4,87×, `-o`>`r` 3,66×, `-o`>`l` 2,95×. Ruce 2 a 3: z 15 nejsilnějších švů v EVA drží 13 (pryč `-d`>`a`, `-y`>`r`), sloučené buňky se rozpadnou a zostří (`-s`>`a` 4,72 → `-s`>`aiin` 9,57, `-r`>`a` 3,28 → `-r`>`aiin` 5,84, `-e`>`k` 4,48 → 5,32, `-l`>`k` 2,61 → 4,07); v ruce 1 nově `-o`>`l` 6,54× a `-o`>`r` 4,42×. Skupiny značek prstenců 1 a 3 (I90) sedí 12 ze 14 (ruka 1 12 ze 13), s háčkem 13 z 15 (ruka 1 10 z 12).
+
+**Meze:** popis textu, ne zasazená kontrola (proti náhodě jen z vůči přeházení v řádku). Háček `r`/`s` srovná řádky `-r` a `-s` (`-s`>`aiin` 7,53 → 4,99, `-r`>`aiin` 4,16 → 4,99), rozdíl mezi nimi tedy stojí na přepisu. Kolo i prstence v našem čtení.
+
+**Soubory:** `scripts/seam_table_canon.py`, `data/seam_table_canon_run.txt`, `images/teorie/sev_jako_tabulka_kanon.png`, `images/teorie/sev_jako_tabulka_kanon_rs.png`, FAKTA I145.
+
+### Krok +1 po řadě sedmnácti mezi začátky sousedních slov (I146)
+
+Otázka (RemoteFox a Claude 21. 10., z prstence 3: `okeeod` → `lkeeol` → `dkedar` → `rkedam`, přední rámy `o l d r` = místa 1 až 4 řady): stojí první jednotka slova na řadě sedmnácti o k míst za první jednotkou slova před ním v řádku častěji, než dají šev, místo v řádku a stránka? Přímo: podíl kroku d mezi sousedy na řadě proti nulám (a) přeházení v kusu řádku, (b) drží šev, (c) drží místo v řádku a stránku; nález jen nad (b) i (c), z ≥ 3. Skrytá poloha na řadě s krokem k (EM) proti volnému modelu. Kontrola: zasazený krok +1 s písařskými chybami v řádcích rukopisu. Abeceda kola, všech šest podob, ruce zvlášť, s háčkem `r`/`s` i bez.
+
+**Výsledek: ne.** Kontrola najde zasazený krok přímo od 2 % slov (z nad (b) 1,8 až 7,3, ruka 1 nejvýš 3,4; od 5 % 6,6 až 13,6), skrytou polohou od 5 % (z +37,3). Rukopis nemá d = 1 nad (b) i (c) v žádné ruce ani podobě, s háčkem ani bez (např. ruka 3, standing: 5,4 %, z 3,8 / 3,3 / 1,5 nad (a) / (b) / (c)). Začátek řádku: od znaku navíc k první jednotce d = 1 v ruce 3 24 % proti 19 % (z +5,1), v ruce 2 14 % proti 10 %, nese ho hlavně znak navíc `y` před lavicí. Skrytá poloha bere ve všech rukou a podobách k = 13 (standing ruka 2: +0,0158 bitu na slovo, z 14,7 / 17,9 nad (b) / (c)), **nerozhodnuto**.
+
+**Meze:** nuly (b) a (c) míchají slova mezi řádky stránky, takže u skryté polohy trhají i podobnost slov v řádku a nad nimi získá každé k; k = 13 potřebuje nulu, která drží šev i řádek. `r` jen na místě 4, `q` jako první jednotka.
+
+**Soubory:** `scripts/seam_row_step.py`, `data/seam_row_step_run.txt`, `data/seam_row_step_hmm_hook.txt`, FAKTA I146.
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?
@@ -1521,6 +1541,16 @@ Homofony: plant A s cap2 klíčem (`e i u a` po dvou buňkách, 12 písmen na 16
 **Meze:** programy s pokrytím pod 0,4 nežíhané (doplněk 0,2 až 0,4 je připravený); kontrola insert jen latina a program A; jeden plant s homofony; stupeň 1 klíč nevrací (písmena plantu s homofony 0 a 1 z 12).
 
 **Soubory:** `scripts/hruba_s3b_family_check.py`, `scripts/hruba_cap2_plant_try.py`, `data/hruba_s3b_page_check_run.txt`, `data/hruba_s3b_cap2_plant_run.txt`, [rodina hrubá síla](rodiny/hruba_sila.md), FAKTA I143.
+
+### Patro 2 kostry, míra v3, zařízení k2c23copy4wholernearest (I144)
+
+Otázka: rozvine se rukopis zařízením `k2c23copy4wholernearest` (skupina 2 až 4, podoba B, malá mřížka `_s8`, 40 konfigurací) líp, než totéž zařízení rozvine text se slovy zamíchanými přes řádky, a líp než 5 zamíchaných kol? Míra v3: d = bity na rozsekané písmeno textu minus totéž na zamíchaném textu; měřeno při rozsekání aspoň 1 294 slov; vystupuje, když je měřeno a d je pod d každého nulového kola. Dno = týž běh na zamíchaném textu (`--text shuffled`), kontrola s nulami v zasazeném textu F 0 a F 0,25 (`--plant-nulls`).
+
+**Výsledek: ne** pro toto zařízení a mřížku. Nejlepší d rukopisu −0,080 (krok 3, šev dozadu), nejlepší z každého nulového kola −0,100 až −0,078, p 0,83. Dno: d −0,014 až +0,068, medián +0,005. Rukopis leží pod dnem (pod −0,014 ve 21 ze 40 konfigurací), ale stejně hluboko jdou nulová kola na rukopisu (31 ze 40 minim): posun pod dno nese pořadí slov rukopisu přes švy, ne přiřazení položek kola. Kontroly F 0 a F 0,25 prošly v 5 z 5 švů, síla 100 %.
+
+**Meze:** 5 nulových kol (p nejméně 1/6); jedno zařízení; malá mřížka (kroky 0 až 4, 17, 34, 51, švy 100 %); zbylé díly rodiny běží. Pokrytí tohoto zařízení na nastavení nezávisí, měří se jen přiřazení položek. „Stands out“ u kroku 0 se švem je shoda s nulovými koly na 3 místa (šum plovoucí čárky), ne nález. Zasazený text má delší slova než rukopis (5,8 proti 3,55 znaku), kontrola je o něco snazší.
+
+**Soubory:** `scripts/kostra_unwind.py` (`--measure v3`), `data/kostra_p2v3_k2c23copy4wholernearest_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I144.
 
 ### Patro 2 kostry, zařízení spojené z kusů (I133)
 

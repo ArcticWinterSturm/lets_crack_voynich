@@ -318,3 +318,20 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - indikátor k0, insert F 0,8 + 4 % chyb, latina: A 1 z 45 (+0,211, 11/16, jiný +0,054); k3 `--min-cover 0.2` 1 z 61 (+0,447, 16/19, jiný +0,063)
 - plant A s homofony (e i u a po dvou buňkách), insert F 0,8, otočení na stránku: hledání cap1 1 z 43 (+0,145, jiný +0,021), cap2 1 z 43 (+0,121, jiný +0,036)
 - → I143: otočení jednou na stránku ne (bez homofonů, pokrytí ≥ 0,4), pro homofony slabé; I141 platí i pro indikátor
+
+### 21. 10. 04:50 · Kostra v3, tabulka švu v abecedě kola, krok po řadě (`kostra_unwind.py --measure v3`, `seam_table_canon.py`, `seam_row_step.py`)
+
+- kostra p2 v3, `k2c23copy4wholernearest` g2-4 B `_s8`, 40 konfigurací, 5 nulových kol: rukopis nejlepší d −0,080 (k 3, šev dozadu), nulová kola −0,100 až −0,078, p 0,83; skutečné minus nejlepší nulové (k > 0) medián +0,013, pod nulou 4 z 35
+- dno (zamíchaný text): d −0,014 až +0,068, medián +0,005, p 0,83; pod −0,014 rukopis 21 ze 40, minima nulových kol 31 ze 40; mediány k > 0 šev dozadu −0,058 proti +0,005, dopředu s přepsáním −0,037 proti +0,026
+- kontroly F 0 a F 0,25: 5 z 5 švů, síla 100 %; k 0 se švem „stands out“ s d shodným s nulami na 3 místa (šum)
+- → I144 ne; posun pod dno nese pořadí slov přes švy, ne kolo
+- tabulka švu, bucket, ruce 1 až 3, 28 393 dvojic: začátek 0,093 (nula 0,008), první jednotka 0,212 (0,021), koncovka 0,062 (0,034) bitu; ruka 1 první 0,143 (0,034), ruka 2 0,281 (0,042), ruka 3 0,292 (0,035)
+- nejsilnější buňky: `-s`>`aiin` 7,53 (z 16,2, 72), `-air`>`al` 5,88, `-ar`>`am` 5,28, `-e`>`k` 4,87 (z 10,2), `-r`>`aiin` 4,16 (z 13,5), `-o`>`r` 3,66 (z 12,2), `-o`>`l` 2,95 (z 11,9)
+- staré EVA top 15 (ruce 2 a 3): drží 13, pryč `-d`>`a`, `-y`>`r`; ruka 1 nově `-o`>`l` 6,54, `-o`>`r` 4,42
+- I90: 12 ze 14 (ruka 1 12 ze 13); háček `r`/`s` 13 z 15 (ruka 1 10 z 12), `-s`>`aiin` 7,53 → 4,99, `-r`>`aiin` 4,16 → 4,99, první jednotka nad nulou 0,188
+- → I145 platí; rozdíl řádků `-r`/`-s` stojí na přepisu
+- krok po řadě, kontrola přímo: F 0,02 z(b) 1,8 až 7,3 (ruka 1 1,8 až 3,4), F 0,05 6,6 až 13,6; skrytá poloha F 0,05 ruka 2 nejlepší k 1, z +37,3 nad (b)
+- rukopis přímo: d = 1 nad (b) i (c) nikde; ruka 3 standing 5,4 %, z 3,8 / 3,3 / 1,5 (s háčkem 4,2 / 3,8 / 1,8); nad (b) i (c) stojí jen d 5, 6, 8, 9, 12, 14 v podobách careful, loose, standing, bucket
+- začátek řádku standing: ruka 3 d = 1 24 % (19 %, z +5,1), ruka 2 14 % (10 %, z +4,1), ruka 1 25 % (23 %, z +2,3); nese hlavně znak navíc `y` před lavicí
+- skrytá poloha: nejlepší k 13 ve všech rukou a podobách (standing ruka 2 +0,0158, z 14,7 / 17,9; ruka 3 +0,0159, z 7,3 / 15,3; ruka 1 +0,0120, z 9,3 / 22,0); nad (a) mají zisk všechna k kromě 0
+- → I146 ne pro krok +1; k = 13 nerozhodnuto (nuly (b), (c) trhají řádek)
