@@ -1,0 +1,85 @@
+A soft constraint solver over the wheel of f57v (RemoteFox, 21 Oct 2026: describe what is in the text as constraints,
+run it over the wheel and let the setting fall out). Every constraint has a weight, a slip of the scribe only costs
+likelihood: the scribe is a person without compute, few steps a sign, small turns, errors of copying, and the solver
+never expects 100 %.
+Prediction (written before any number, 21 Oct 2026):
+  control: at F = 0.5 stage 1 puts the planted k first, stage 2 the planted turn (within a click) and the start of the
+    first word within a click of the planted one; the real wheel's best gain is above all 19 shuffled wheels and above
+    every draw of nulls (b) and (c) of the plant. At F = 0.3 the same for k and the wheels, the turn may miss.
+  manuscript: if lines walk the wheel as stated, the real wheel stands above the 19 shuffled ones and above (b) and (c)
+
+Hand 2, form standing, one plant per F (seed 2110), the slips of a scribe: step k-1 or k+1 0.05 each, a word left out 0.03, a wrong unit 0.04, start the same for 0.85 of the lines.
+Words actually rewritten: unit word 0.247 at F 0.3, 0.405 at F 0.5; unit frame 0.216 and 0.357.
+
+== Part 1: two stages without the sieve (stage 2 refits the top 3 k of stage 1; superseded)
+    in hands 2 and 3 on most forms; if the seam alone carries the order, it stands above (a) but not above (b).
+
+unit frame, variant B, plant front, F = 0.3: planted k 1, turn 23, first word at 21; 26 texts
+  plant        11849 words  free 3.1204 bits  stage 1 gain +0.0209 at k 34 (first word at 53)  stage 2 gain +0.0303 at k 53 turn 51 (first word at 65), page turn +0.0261  [1019.0 s]
+      e first, start - end                 text -0.0215   model -0.0023
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +14.8240   model +18.4200
+      extra sign -> first unit (bits)      text +0.4011   model +0.1549
+      a family last, end - start           text +0.0187   model n/a
+      seam last -> next first (bits)       text +0.1438   model n/a
+  found k 53 (NO), turn 51, first word at 65: NO
+  stage1    plant +0.0209; wheel 0/19 below (max +0.0352), seam 3/3 below (max +0.0121), place 2/3 below (max +0.0217); not found
+  stage2    plant +0.0303; wheel 4/19 below (max +0.0420), seam 3/3 below (max +0.0133), place 1/3 below (max +0.0325); not found
+  pageturn  plant +0.0261; wheel 1/19 below (max +0.0403), seam 3/3 below (max +0.0131), place 1/3 below (max +0.0280); not found
+
+unit frame, variant B, plant front, F = 0.5: no plant row yet (23 texts)
+
+unit frame, variant Bs, plant frames, F = 0.5: planted k 1, turn 23, first word at 21; 26 texts
+  plant        11849 words  free 5.6746 bits  stage 1 gain +0.1079 at k 0 (first word at 25)  stage 2 gain +0.2923 at k 1 turn 23 (first word at 22), page turn +0.2728  [1227.7 s]
+      e first, start - end                 text -0.0338   model -0.0099
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +17.3106   model +22.6473
+      extra sign -> first unit (bits)      text +0.3997   model +0.1532
+      a family last, end - start           text -0.0060   model +0.0010
+      seam last -> next first (bits)       text +0.0888   model +0.0424
+  found k 1 (yes), turn 23, first word at 22: within a click
+  stage1    plant +0.1079; wheel 7/19 below (max +0.1340), seam 3/3 below (max +0.0957), place 3/3 below (max +0.1064); not found
+  stage2    plant +0.2923; wheel 19/19 below (max +0.1585), seam 3/3 below (max +0.1551), place 3/3 below (max +0.1221); FOUND
+  pageturn  plant +0.2728; wheel 19/19 below (max +0.1568), seam 3/3 below (max +0.1379), place 3/3 below (max +0.1199); FOUND
+
+unit word, variant B, plant front, F = 0.5: planted k 1, turn 23, first word at 21; 25 texts
+  plant        11849 words  free 3.7096 bits  stage 1 gain +0.0450 at k 1 (first word at 4)  stage 2 gain +0.2410 at k 1 turn 23 (first word at 21), page turn +0.2193  [883.5 s]
+      e first, start - end                 text +0.0064   model +0.0076
+      t of k|t first, end - start          text +0.0516   model +0.1221
+      o l d r neighbours per 1000          text +12.4331   model +14.5754
+      extra sign -> first unit (bits)      text +0.4638   model +0.2036
+      a family last, end - start           text +0.0565   model n/a
+      seam last -> next first (bits)       text +0.1361   model n/a
+  found k 1 (yes), turn 23, first word at 21: within a click
+  stage1    plant +0.0450; wheel 14/19 below (max +0.0564), seam 3/3 below (max +0.0113), place 2/2 below (max +0.0326); not found
+  stage2    plant +0.2410; wheel 19/19 below (max +0.0813), seam 3/3 below (max +0.0147), place 2/2 below (max +0.0487); FOUND
+  pageturn  plant +0.2193; wheel 19/19 below (max +0.0725), seam 3/3 below (max +0.0134), place 2/2 below (max +0.0429); FOUND
+
+== Part 2: with the sieve over every k x turn between the stages (the procedure of the queue jobs)
+    in hands 2 and 3 on most forms; if the seam alone carries the order, it stands above (a) but not above (b).
+
+unit frame, variant B, plant front, F = 0.3: planted k 1, turn 23, first word at 21; 1 texts
+  plant        11849 words  free 3.1204 bits  stage 1 gain +0.0209 at k 34 (first word at 53)  stage 2 gain +0.0303 at k 53 turn 51 (first word at 65), page turn +0.0261  [1375.0 s]
+      e first, start - end                 text -0.0215   model -0.0023
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +14.8240   model +18.4200
+      extra sign -> first unit (bits)      text +0.4011   model +0.1549
+      a family last, end - start           text +0.0187   model n/a
+      seam last -> next first (bits)       text +0.1438   model n/a
+  found k 53 (NO), turn 51, first word at 65: NO
+  stage1    plant +0.0209; ; not found
+  stage2    plant +0.0303; ; not found
+  pageturn  plant +0.0261; ; not found
+
+unit frame, variant B, plant front, F = 0.5: planted k 1, turn 23, first word at 21; 26 texts
+  plant        11849 words  free 3.2063 bits  stage 1 gain +0.0560 at k 30 (first word at 33)  stage 2 gain +0.1993 at k 1 turn 40 (first word at 38), page turn +0.1920  [1040.5 s]
+      e first, start - end                 text -0.0326   model -0.0076
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +15.3979   model +21.5953
+      extra sign -> first unit (bits)      text +0.3593   model +0.1420
+      a family last, end - start           text +0.0187   model n/a
+      seam last -> next first (bits)       text +0.1109   model n/a
+  found k 1 (yes), turn 40, first word at 38: the planted setting a quarter on (the row cannot tell, only ring 1 and place 9 can)
+  stage1    plant +0.0560; wheel 4/19 below (max +0.0901), seam 3/3 below (max +0.0113), place 3/3 below (max +0.0548); not found
+  stage2    plant +0.1993; wheel 19/19 below (max +0.1092), seam 3/3 below (max +0.0139), place 3/3 below (max +0.1011); FOUND
+  pageturn  plant +0.1920; wheel 19/19 below (max +0.1030), seam 3/3 below (max +0.0125), place 3/3 below (max +0.0906); FOUND
