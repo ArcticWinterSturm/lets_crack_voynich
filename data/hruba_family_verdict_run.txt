@@ -1,0 +1,227 @@
+Verdict without the s3b null (scripts/hruba_family_verdict.py; jobs scripts/lamac_verdict.py). Unfinished checkpoints skipped: 0.
+A: d = lexicon(text) - lexicon(words shuffled across lines), second stage 1e6 moves x 2 chains; READABLE when d > threshold = max(0.05, median + 3 x 1.4826 MAD of the family x language's programs); the plant (msh ins80) must clear it.
+B: gain_k = bits per piece at permuted row places k - at the true places (20 permutations, key annealed anew, 20000 moves); PASS when all 20 > 0.
+
+== A (read): family language | programs | lexicon text median, shuffled median | d median MAD, max | threshold | READABLE | plants d (pass) | bits/letter text - shuffled median
+  page               castilian   | 20 | 0.106 0.120 | -0.000 0.035 +0.129 | 0.156 | 0 | A +0.046 (lex 0.14/0.10) FAIL | +0.010
+  page               enhg        | 20 | 0.121 0.126 | +0.001 0.010 +0.032 | 0.050 | 0 | A +0.098 (lex 0.18/0.08) pass | -0.022
+  page               frm         | 20 | 0.083 0.080 | +0.001 0.024 +0.128 | 0.108 | 1 | A +0.060 (lex 0.10/0.04) FAIL | -0.016
+      READABLE k2 prev whole + below facing proj_above: d +0.128, lexicon 0.181 against 0.054, bits/letter 2.951 against 3.237, written 1206
+  page               italianmed  | 20 | 0.043 0.039 | +0.008 0.019 +0.058 | 0.092 | 0 | A +0.073 (lex 0.09/0.02) FAIL | -0.020
+  page               latin       | 20 | 0.132 0.124 | +0.003 0.020 +0.070 | 0.091 | 0 | A +0.024 (lex 0.10/0.07) FAIL | +0.031
+  page               me          | 20 | 0.131 0.116 | +0.005 0.030 +0.098 | 0.137 | 0 | A +0.082 (lex 0.17/0.09) FAIL | +0.019
+  page               mhg         | 20 | 0.101 0.092 | +0.012 0.008 +0.057 | 0.050 | 2 | A +0.052 (lex 0.10/0.05) pass | +0.039
+      READABLE k2 · proj_below + above facing proj_below: d +0.052, lexicon 0.101 against 0.048, bits/letter 3.664 against 3.703, written 1187
+      READABLE k1 below opposite whole + below prev proj_below: d +0.057, lexicon 0.184 against 0.128, bits/letter 3.652 against 3.609, written 1241
+  page               occitan     | 20 | 0.091 0.086 | +0.007 0.015 +0.061 | 0.074 | 0 | A +0.031 (lex 0.09/0.06) FAIL | -0.003
+  page               oldczech    | 20 | 0.110 0.101 | +0.005 0.021 +0.074 | 0.100 | 0 | A +0.007 (lex 0.10/0.09) FAIL | +0.027
+  prevword_k0        castilian   | 20 | 0.142 0.116 | +0.001 0.019 +0.165 | 0.084 | 4 | A +0.054 (lex 0.11/0.06) FAIL, k3 +0.225 (lex 0.31/0.08) pass | -0.078
+      READABLE k2 next next proj_above + prev opposite proj_below: d +0.124, lexicon 0.204 against 0.080, bits/letter 3.108 against 3.560, written 2218
+      READABLE k2 below next proj_above: d +0.165, lexicon 0.234 against 0.069, bits/letter 3.023 against 3.506, written 20046
+      READABLE k2 next proj_above + prev proj_below: d +0.135, lexicon 0.202 against 0.067, bits/letter 3.044 against 3.442, written 2154
+      READABLE k2 opposite facing proj_below + prev prev proj_below: d +0.114, lexicon 0.234 against 0.120, bits/letter 3.413 against 3.578, written 2203
+  prevword_k0        enhg        | 20 | 0.136 0.123 | +0.016 0.033 +0.094 | 0.161 | 0 | A +0.080 (lex 0.16/0.08) FAIL, k3 +0.277 (lex 0.30/0.02) pass | -0.016
+  prevword_k0        frm         | 20 | 0.074 0.067 | +0.002 0.011 +0.096 | 0.053 | 3 | A +0.072 (lex 0.09/0.02) pass, k3 +0.197 (lex 0.21/0.02) pass | -0.050
+      READABLE k2 opposite quarter whole + next next proj_below: d +0.055, lexicon 0.077 against 0.022, bits/letter 2.552 against 2.360, written 2187
+      READABLE k2 · proj_above + prev prev proj_below: d +0.058, lexicon 0.079 against 0.022, bits/letter 2.848 against 3.347, written 2154
+      READABLE k2 opposite facing proj_above + facing quarter proj_below: d +0.096, lexicon 0.111 against 0.015, bits/letter 2.771 against 3.313, written 2220
+  prevword_k0        italianmed  | 20 | 0.015 0.014 | +0.004 0.006 +0.029 | 0.050 | 0 | A +0.049 (lex 0.07/0.02) FAIL, k3 +0.228 (lex 0.26/0.03) pass | -0.034
+  prevword_k0        latin       | 20 | 0.125 0.112 | -0.003 0.018 +0.078 | 0.076 | 1 | A +0.070 (lex 0.12/0.05) FAIL, k3 +0.288 (lex 0.32/0.03) pass | +0.010
+      READABLE k2 below prev proj_above + facing next proj_below: d +0.078, lexicon 0.143 against 0.065, bits/letter 3.618 against 3.730, written 2511
+  prevword_k0        me          | 20 | 0.126 0.137 | +0.001 0.027 +0.068 | 0.123 | 0 | A +0.071 (lex 0.15/0.08) FAIL, k3 +0.167 (lex 0.25/0.08) pass | -0.039
+  prevword_k0        mhg         | 20 | 0.126 0.117 | +0.009 0.021 +0.190 | 0.104 | 1 | A +0.031 (lex 0.10/0.07) FAIL, k3 +0.247 (lex 0.29/0.04) pass | +0.011
+      READABLE k2 next whole + facing prev proj_below: d +0.190, lexicon 0.315 against 0.124, bits/letter 3.543 against 3.607, written 2838
+  prevword_k0        occitan     | 20 | 0.110 0.109 | +0.000 0.018 +0.058 | 0.081 | 0 | A +0.022 (lex 0.08/0.06) FAIL, k3 +0.090 (lex 0.15/0.06) pass | -0.019
+  prevword_k0        oldczech    | 20 | 0.155 0.151 | +0.003 0.019 +0.065 | 0.087 | 0 | A +0.032 (lex 0.12/0.08) FAIL, k3 +0.054 (lex 0.15/0.10) FAIL | -0.040
+  prevword_k1        castilian   | 20 | 0.118 0.109 | -0.011 0.028 +0.084 | 0.115 | 0 | A +0.061 (lex 0.13/0.06) FAIL, k3 +0.218 (lex 0.34/0.12) pass | -0.029
+  prevword_k1        enhg        | 20 | 0.129 0.139 | +0.002 0.028 +0.046 | 0.124 | 0 | A +0.042 (lex 0.12/0.08) FAIL, k3 +0.220 (lex 0.28/0.06) pass | -0.003
+  prevword_k1        frm         | 20 | 0.071 0.060 | +0.004 0.016 +0.073 | 0.074 | 0 | A +0.054 (lex 0.08/0.02) FAIL, k3 +0.209 (lex 0.26/0.05) pass | -0.110
+  prevword_k1        italianmed  | 20 | 0.010 0.010 | +0.001 0.005 +0.008 | 0.050 | 0 | A +0.011 (lex 0.04/0.03) FAIL, k3 +0.259 (lex 0.28/0.02) pass | -0.024
+  prevword_k1        latin       | 20 | 0.105 0.101 | +0.006 0.016 +0.073 | 0.077 | 0 | A +0.040 (lex 0.08/0.04) FAIL, k3 +0.280 (lex 0.31/0.03) pass | +0.016
+  prevword_k1        me          | 20 | 0.140 0.134 | +0.003 0.030 +0.090 | 0.135 | 0 | A +0.039 (lex 0.12/0.08) FAIL, k3 +0.174 (lex 0.23/0.06) pass | -0.049
+  prevword_k1        mhg         | 20 | 0.127 0.118 | +0.001 0.016 +0.058 | 0.071 | 0 | A +0.024 (lex 0.08/0.06) FAIL, k3 +0.228 (lex 0.31/0.08) pass | +0.017
+  prevword_k1        occitan     | 20 | 0.126 0.117 | +0.012 0.014 +0.064 | 0.076 | 0 | A +0.024 (lex 0.09/0.06) FAIL, k3 +0.082 (lex 0.15/0.07) pass | -0.027
+  prevword_k1        oldczech    | 20 | 0.157 0.144 | +0.007 0.020 +0.098 | 0.096 | 1 | A +0.033 (lex 0.12/0.09) FAIL, k3 +0.001 (lex 0.16/0.16) FAIL | -0.019
+      READABLE k2 prev proj_below + facing next proj_above: d +0.098, lexicon 0.197 against 0.099, bits/letter 3.441 against 3.493, written 1865
+
+== B (perm): family language | programs | PASS | true better than k of 20, per program | plants: min gain, better than (PASS)
+  prevword_k0        castilian   | 10 | 1 | 13 7 19 10 20 14 0 19 11 10 | A +0.0352 20/20 PASS, k3 +0.0598 20/20 PASS
+      PASS k3 prev opposite proj_above: min gain +0.0024, true bits 3.6117, turn cover 0.517, letters 3.373
+  prevword_k0        enhg        | 10 | 0 | 13 17 6 18 1 18 12 3 12 15 | A +0.0165 20/20 PASS, k3 +0.0588 20/20 PASS
+  prevword_k0        frm         | 10 | 0 | 0 0 13 2 3 9 0 19 8 10 | A +0.0247 20/20 PASS, k3 +0.0613 20/20 PASS
+  prevword_k0        italianmed  | 10 | 1 | 10 16 8 8 12 20 17 12 12 7 | A +0.0291 20/20 PASS, k3 +0.0614 20/20 PASS
+      PASS k2 opposite facing proj_below + facing twin whole: min gain +0.0005, true bits 3.8603, turn cover 0.157, letters 3.631
+  prevword_k0        latin       | 10 | 1 | 9 13 20 16 16 19 19 16 2 16 | A +0.0228 20/20 PASS, k3 +0.0649 20/20 PASS
+      PASS k2 · proj_below + facing twin whole: min gain +0.0016, true bits 3.8790, turn cover 0.177, letters 3.690
+  prevword_k0        me          | 10 | 1 | 12 20 1 13 1 12 11 0 15 17 | A +0.0257 20/20 PASS, k3 +0.0543 20/20 PASS
+      PASS k2 below next proj_above: min gain +0.0042, true bits 3.6855, turn cover 0.639, letters 3.504
+  prevword_k0        mhg         | 10 | 2 | 8 19 7 19 20 6 11 12 11 20 | A +0.0111 20/20 PASS, k3 +0.0672 20/20 PASS
+      PASS k2 next whole + opposite quarter proj_below: min gain +0.0009, true bits 3.8356, turn cover 0.170, letters 3.706
+      PASS k2 next twin whole + prev quarter proj_below: min gain +0.0009, true bits 3.8327, turn cover 0.117, letters 3.610
+  prevword_k0        occitan     | 10 | 2 | 15 7 12 11 20 14 18 17 20 6 | A +0.0136 20/20 PASS, k3 +0.0418 20/20 PASS
+      PASS k2 · proj_below + facing twin whole: min gain +0.0036, true bits 3.8381, turn cover 0.177, letters 3.593
+      PASS k2 opposite facing proj_below + facing twin whole: min gain +0.0016, true bits 3.8390, turn cover 0.157, letters 3.562
+  prevword_k0        oldczech    | 10 | 1 | 9 18 9 9 19 15 14 18 20 6 | A +0.0036 20/20 PASS, k3 +0.0250 20/20 PASS
+      PASS k2 facing next proj_below + next quarter proj_above: min gain +0.0015, true bits 3.7759, turn cover 0.103, letters 3.375
+  prevword_k1        castilian   | 10 | 1 | 14 12 13 13 20 18 5 2 13 12 | A +0.0303 20/20 PASS, k3 +0.0612 20/20 PASS
+      PASS k2 next proj_below + next opposite proj_above: min gain +0.0014, true bits 3.7919, turn cover 0.131, letters 3.292
+  prevword_k1        enhg        | 10 | 0 | 4 16 11 13 14 9 14 16 19 0 | A +0.0219 20/20 PASS, k3 +0.0630 20/20 PASS
+  prevword_k1        frm         | 10 | 0 | 5 16 2 19 17 10 14 19 5 4 | A +0.0262 20/20 PASS, k3 +0.0714 20/20 PASS
+  prevword_k1        italianmed  | 10 | 1 | 15 6 4 17 20 15 0 6 17 13 | A +0.0271 20/20 PASS, k3 +0.0602 20/20 PASS
+      PASS k3 above below whole: min gain +0.0137, true bits 3.6923, turn cover 0.459, letters 3.444
+  prevword_k1        latin       | 10 | 1 | 15 20 18 3 2 5 8 9 6 18 | A +0.0119 20/20 PASS, k3 +0.0608 20/20 PASS
+      PASS k2 · proj_below + below above proj_below: min gain +0.0028, true bits 3.8786, turn cover 0.122, letters 3.585
+  prevword_k1        me          | 10 | 0 | 13 7 11 17 19 16 15 3 0 19 | A +0.0234 20/20 PASS, k3 +0.0559 20/20 PASS
+  prevword_k1        mhg         | 10 | 1 | 3 14 3 8 7 20 8 15 9 6 | A +0.0094 20/20 PASS, k3 +0.0710 20/20 PASS
+      PASS k2 next whole + opposite quarter proj_below: min gain +0.0020, true bits 3.8348, turn cover 0.168, letters 3.699
+  prevword_k1        occitan     | 10 | 1 | 8 19 16 9 5 4 20 7 10 18 | A +0.0147 20/20 PASS, k3 +0.0391 20/20 PASS
+      PASS k2 · proj_below + below above proj_below: min gain +0.0009, true bits 3.8374, turn cover 0.122, letters 3.455
+  prevword_k1        oldczech    | 10 | 2 | 18 10 18 16 12 15 20 20 16 12 | A +0.0051 20/20 PASS, k3 +0.0253 20/20 PASS
+      PASS k2 quarter twin whole + facing quarter proj_below: min gain +0.0031, true bits 3.7624, turn cover 0.146, letters 3.413
+      PASS k2 quarter whole + facing quarter proj_below: min gain +0.0033, true bits 3.7588, turn cover 0.145, letters 3.385
+
+== Readings of the top 3 programs of A per family by d (key, then per page the line in the wheel's alphabet and '->' what the key reads)
+
+-- page castilian k2 opposite facing whole + quarter facing proj_below: d +0.129, lexicon 0.232 / shuffled 0.102
+key (13 of 16 cells of ring 2 write a piece of the text; cell -> letter): @171;->_  o->_  r->_  e->a  f->d  x->e  m->f  l->i  @170;->l  y->n  @169;v->o  v->s  @172;->u
+
+== page f108v, turn of its first word 9
+   pee.ed.al q.o.ksee.ar ot.ed.y q.o.ksee.y lk.y lt.al aiin ot.eo fee.ee.y ot.ed.ar am ol
+   -> _ _ _ _ _ _ _ _ _ _ _ i
+   d.aiin ree.al q.o.ke.d.y q.oee.ee.y o.k.ain ot.ee.y eee.ke.ey lk.ee.d.y q.o.ksee.ar ar.aiin o.k.am
+   -> _ _ _ _ _ _ _ _ _ _ _
+   s.esee.ed.al ol lk.ed.y lk.ee.d.y esee.al.ke.d.y lk.ee.d.y q.o.ke.esee.y ot.ed.ain ot.ee.y lo.l
+   -> _ _ _ _ _ _ _ _ _ _
+
+== page f113r, turn of its first word 15
+   y.pee.ee.d.y fsee.y eee.tar q.o.pee.ed.aiin ot.ee.y ot.y lk.ee.y ee.od.ain al.ar esee.y
+   -> _ _ o _ i i _ _ _ _
+   d.ar o.ksee.y ot.ee.od.y q.o.ke.d.y ot.eeee.ey o.ke.or.l al ke.eo.s esee al ar eee.ke.ey yk.ol.air.ol
+
+-- page frm k2 prev whole + below facing proj_above: d +0.128, lexicon 0.181 / shuffled 0.054
+key (9 of 16 cells of ring 2 write a piece of the text; cell -> letter): @170;->_  l->_  v->e  @172;->i  e->l  @169;v->n  d->o  r->s  m->u
+
+== page f108v, turn of its first word 8
+   pe.ee.d.al q.ok.ee.d.ar ot.ed.y q.ok.ee.dy lk.y l.t.al aiin ot.eo f.ee.ee.y ot.ed.ar am ol
+   -> _ _ _ _ _ _ _ i _ _ _ _
+   d.aiin s.ee.al q.ok.ed.y q.o.ee.ee.y ok.ain ot.ee.y ee.e.ke.ey lk.ee.dy q.ok.ee.d.ar ar.aiin ok.am
+   -> _ _ _ _ _ _ _ s _ _ _
+   s.re.ee.ed.al ol lk.ed.y lk.ee.dy ee.ed.al.ke.dy lk.ee.dy q.ok.ee.ee.dy ot.ed.ain ot.ee.y lol
+   -> i _ i _ i _ _ i _ _
+
+== page f113r, turn of its first word 16
+   y.pe.ee.ed.y f.ee.dy ee.et.ar q.o.pe.ee.d.aiin ot.ee.y ot.y lk.ee.y ee.od.ain al.ar ee.ed.y
+   -> ii i i i i _ i i _ ii
+   d.ar ok.ee.dy ot.ee.od.y q.ok.ed.y ot.ee.ee.ey ok.eo.r.l al ke.eo.s ee.ed al ar ee.ke.ee.y yk.ol.air.ol
+
+-- page me k1 below facing proj_below + next below whole: d +0.098, lexicon 0.213 / shuffled 0.115
+key (9 of 44 cells of ring 1 write a piece of the text; cell -> letter): daram->_  okal->_  okees->c  d->e  otey->i  o->l  soefchees->n  dal->s  okal->u
+
+== page f108v, turn of its first word 11
+   p.ee.ed.al q.ok.ee.dar ot.ed.y q.ok.ee.d.y lk.y lt.al aiin ot.e.o f.ee.ee.y ot.ed.ar am o.l
+   -> _ _ _ _ _ _ _ _ _ _ _ _
+   d.aiin se.e.al q.ok.ed.y q.o.ee.ee.y ok.ain ot.ee.y ee.ek.ee.y lk.ee.d.y q.ok.ee.dar ar.aiin ok.am
+   -> _ i _ _ _ _ _ _ _ _ _
+   s.se.ee.ed.al o.l lk.ed.y lk.ee.d.y ee.ed.al.k.ed.y lk.ee.d.y q.ok.ee.ee.d.y ot.ed.ain ot.ee.y l.o.l
+   -> i _ _ _ _ _ _ _ _ _
+
+== page f113r, turn of its first word 9
+   yp.ee.ee.d.y f.ee.d.y ee.e.t.ar q.op.ee.ed.aiin ot.ee.y ot.y lk.ee.y ee.od.ain al.ar ee.ed.y
+   -> ii i i i i _ i i _ i
+   dar ok.ee.d.y ot.ee.od.y q.ok.ed.y ot.ee.ee.e.y ok.eor.l al k.ee.o.s ee.ed al ar ee.ek.ee.y y.k.o.l.air.o.l
+
+-- prevword_k0 mhg k2 next whole + facing prev proj_below: d +0.190, lexicon 0.315 / shuffled 0.124
+key (11 of 16 cells of ring 2 write a piece of the text; cell -> letter): m->_  x->_  v->a  o->d  @172;->e  @169;v->g  t->i  y->n  l->r  @171;->s  d->u
+
+== page f108v, turn of its first word 13
+   [p] esee.al q.ok.ee.d.ar ot.ed.y q.ok.ee.dy lk.y lt.al aiin ot.eo feee.ey ot.ed.ar am ol
+   -> _ n _ en _ _ _ _ _ _ _ _
+   [d] aiin ee.ral q.ok.ed.y q.oee.ee.y ok.ain ot.ee.y eee.ek.ey lk.ee.dy q.ok.ee.d.ar ar.aiin ok.am
+   -> _ _ n n e n n n en _ e
+   [s] esee.ed.al ol lk.ed.y lk.ee.dy esee.al.ke.dy lk.ee.dy q.ok.eee.ed.y ot.ed.ain ot.ee.y lo.l
+   -> ? ? _ n _ n e _ n _
+
+== page f113r, turn of its first word 2
+   [y] pee.ee.dy fe.ed.y eee.tar q.o.pee.ed.aiin ot.ee.y ot.y lk.ee.y ee.od.ain al.ar esee.y
+   -> n _ _ _ n _ n n _ _
+   [d] ar ok.ee.dy ot.ee.od.y q.ok.ed.y ot.eee.ee.y ok.eo.rl al kee.o.s esee al ar ee.kee.ey yk.ol.air.ol
+
+-- prevword_k0 castilian k2 below next proj_above: d +0.165, lexicon 0.234 / shuffled 0.069
+key (16 of 16 cells of ring 2 write a piece of the text; cell -> letter): @169;v->_  @170;->_  @172;->_  l->_  o->a  f->d  v->e  t->f  y->i  @171;->l  m->n  e->o  k->p  x->r  r->s  d->u
+
+== page f108v, turn of its first word 0
+   [p] e.e.e.d.al q.o.k.e.e.d.ar o.t.e.d.y q.o.k.e.e.d.y l.k.y l.t.al aiin o.t.e.o f.e.e.e.e.y o.t.e.d.ar am ol
+   -> o o o iii _ _ _ iii lllls ii _ _
+   [d] aiin r.e.e.al q.o.k.e.d.y q.o.e.e.e.e.y o.k.ain o.t.e.e.y e.e.e.k.e.e.y l.k.e.e.d.y q.o.k.e.e.d.ar ar.aiin o.k.am
+   -> _ all ilas iiiii i iii iiiii ii iii _ i
+   [s] r.e.e.e.e.d.al ol l.k.e.d.y l.k.e.e.d.y e.e.e.d.al.k.e.d.y l.k.e.e.d.y q.o.k.e.e.e.e.d.y o.t.e.d.ain o.t.e.e.y l.ol
+   -> ? ? s ii iiii ii iiiii ii iii _
+
+== page f113r, turn of its first word 6
+   [y] p.e.e.e.e.d.y f.e.e.d.y e.e.e.t.ar q.o.p.e.e.e.d.aiin o.t.e.e.y o.t.y l.k.e.e.y e.e.o.d.ain al.ar e.e.e.d.y
+   -> iiii ii iii iiii iii i ii iii _ iii
+   [d] ar o.k.e.e.d.y o.t.e.e.o.d.y q.o.k.e.d.y o.t.e.e.e.e.e.y o.k.e.o.r.l al k.e.e.o.s e.e.e.d al ar e.e.k.e.e.e.y y.k.ol.air.ol
+
+-- prevword_k0 castilian k2 next proj_above + prev proj_below: d +0.135, lexicon 0.202 / shuffled 0.067
+key (16 of 16 cells of ring 2 write a piece of the text; cell -> letter): @172;->_  d->_  e->_  r->_  @169;v->a  v->c  y->d  x->e  @171;->f  o->i  f->m  m->n  t->o  k->r  l->s  @170;->u
+
+== page f108v, turn of its first word 16
+   [p] eee.dal qo.ksee.ar ote.d.y qo.ksee.y l.ky lt.al aiin ote.o feeeey ote.dar am ol
+   -> _ _ u i _ _ _ _ _ _ _ _
+   [d] aiin see.al qo.ke.d.y qo.eeee.y ok.ain ote.e.y eeee.ke.y l.ksee.y qo.ksee.ar ar.aiin ok.am
+   -> _ _ _ i _ _ _ _ i _ _
+   [s] seee.ed.al ol l.ke.d.y l.ksee.y eee.dal.ke.d.y l.ksee.y qo.ke.eee.d.y ote.d.ain ote.e.y lo.l
+   -> ? ? _ _ _ _ i _ _ o
+
+== page f113r, turn of its first word 5
+   [y] p.eeee.d.y f.eed.y eee.t.ar qo.p.eee.d.aiin ote.e.y oty l.ke.e.y ee.od.ain alar eee.d.y
+   -> _ _ _ i _ _ _ _ _ _
+   [d] ar okee.d.y ote.eo.d.y qo.ke.d.y ote.eeee.y okeo.rl al ke.eo.s eee.d al ar ee.ke.eey yk.ol.air.ol
+
+-- prevword_k1 oldczech k2 prev proj_below + facing next proj_above: d +0.098, lexicon 0.197 / shuffled 0.099
+key (14 of 16 cells of ring 2 write a piece of the text; cell -> letter): e->_  k->_  m->_  @169;v->a  @171;->c  t->d  l->e  o->i  y->l  @170;->m  d->n  @172;->s  r->t  f->u
+
+== page f108v, turn of its first word 16
+   [p] eeed.al q.oke.e.dar o.t.edy q.oke.edy lk.y l.t.al aiin oteo fee.eey o.t.e.dar am ol
+   -> _ _ _ i _ _ _ _ _ _ _ _
+   [d] aiin es.eal q.oke.dy q.oee.eey ok.ain o.t.eey eee.ek.ey lk.ee.dy q.oke.e.dar ar.aiin ok.am
+   -> _ _ _ _ s _ _ _ i _ s
+   [s] eeseed.al ol lk.edy lk.ee.dy eeed.al.kedy lk.ee.dy q.oke.eeed.y o.t.e.d.ain o.t.eey lol
+   -> ? ? _ _ _ _ i _ _ _
+
+== page f113r, turn of its first word 5
+   [y] p.eesee.y fee.dy eee.t.ar q.o.p.eeed.aiin o.t.eey oty lk.eey eeod.ain al.ar eeed.y
+   -> _ _ _ _ _ _ _ _ _ _
+   [d] ar oke.edy o.t.eeod.y q.oke.dy o.t.eee.eey oke.or.l al keeo.s eeed al ar eek.eeey yk.ol.air.ol
+
+-- prevword_k1 me k2 quarter facing proj_below + prev quarter whole: d +0.090, lexicon 0.188 / shuffled 0.098
+key (15 of 16 cells of ring 2 write a piece of the text; cell -> letter): d->_  e->_  r->_  v->a  y->e  t->f  l->h  @170;->i  x->l  @169;v->n  @171;->o  o->r  f->s  @172;->t  m->u
+
+== page f108v, turn of its first word 3
+   [p] eee.d.al q.ok.eed.ar ot.ed.y q.ok.seey lk.y lt.al aiin ot.eo fe.eee.y ot.ed.ar am ol
+   -> _ ul a s s _ _ i t ii _ _
+   [d] aiin eer.al q.ok.ed.y q.oe.eee.y ok.ain ot.eey eeek.eey lk.seey q.ok.eed.ar ar.aiin ok.am
+   -> _ _ _ _ s ie e s sai i s
+   [s] ee.seed.al ol lk.ed.y lk.seey eee.dalk.ed.y lk.seey q.ok.eee.ed.y ot.ed.ain ot.eey lo.l
+   -> ? ? _ s _ s s i ie _
+
+== page f113r, turn of its first word 9
+   [y] p.eee.ed.y fe.ed.y eee.t.ar q.op.eee.d.aiin ot.eey ot.y lk.eey eeo.d.ain al.ar eee.dy
+   -> _ _ i _ ie i se _ i _
+   [d] ar ok.seey ot.eeo.dy q.ok.ed.y ot.eee.eey ok.eor.l al k.eeo.s eee.d al ar eeek.eey yk.ol.air.ol
+
+-- prevword_k1 castilian k2 below above proj_below + next quarter proj_above: d +0.084, lexicon 0.125 / shuffled 0.041
+key (15 of 16 cells of ring 2 write a piece of the text; cell -> letter): d->_  f->_  r->_  t->a  m->c  k->d  o->e  x->f  @172;->i  @171;->l  y->m  v->o  @169;v->r  @170;->s  l->u
+
+== page f108v, turn of its first word 2
+   [p] eee.dal q.ok.e.e.d.ar o.te.dy q.ok.seey l.ky l.tal aiin o.te.o f.eeee.y o.te.d.ar am o.l
+   -> _ _ _ i _ _ _ _ _ _ _ _
+   [d] aiin dee.al q.ok.edy q.oe.eeey ok.ain o.te.ey eee.kee.y l.ksee.y q.ok.e.e.d.ar ar.aiin ok.am
+   -> _ _ _ _ i _ _ _ i _ i
+   [s] eeseed.al o.l l.kedy l.ksee.y eee.dal.kedy l.ksee.y q.ok.eeee.dy o.te.d.ain o.te.ey lo.l
+   -> ? ? _ _ _ _ i _ _ f
+
+== page f113r, turn of its first word 8
+   [y] p.eeee.dy f.seey eee.t.ar q.o.p.eee.d.aiin o.te.ey oty l.kee.y eeo.d.ain al.ar eee.dy
+   -> _ _ _ _ _ _ _ _ _ _
+   [d] ar ok.seey o.te.eody q.ok.edy o.te.eeee.y ok.eo.rl al kee.os eee.d al ar e.ek.eeey yk.o.l.air.o.l
