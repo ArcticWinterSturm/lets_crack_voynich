@@ -294,7 +294,7 @@ Začátek třetího prstence hned za čárou (od `(sh)es` po `t(ch)or`) a vrch p
 |---|---|---|---|---|---|---|
 | `okeeod` | 3. prstenec, krok 3 | `o` | `k ee` | `od` | `o d` | jen tady; `okeod` 3krát, `oteeod` 2krát |
 | `lkeeol` | 3. prstenec, krok 5 | `l` | `k ee` | `ol` | `l o` | 2krát (f107r.35, f111r.8) |
-| `dkedar` | 3. prstenec, krok 6 | `d` | `k e` | `dar` | žádná, stojí hned za `lkeeol` | jen tady; na skenu spíš `tedar` |
+| `dkedar` | 3. prstenec, krok 6 | `d` | `k e` | `dar` | žádná, stojí hned za `lkeeol` | jen tady |
 | `rkedam` | 1. prstenec, krok 8, nad `dkedar` | `r` | `k e` | `dam` | `f o` | jen tady |
 
 - **Rám vpředu jde po řadě:** `o`, `l`, `d`, `r` jsou první čtyři místa řady sedmnácti, v jejím pořadí, a začátek druhé kopie řady leží právě mezi těmi slovy ([pokus 27, hypotéza 5](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit)).
@@ -326,7 +326,6 @@ Vrch prvního prstence je zrcadlo kolem `o d`: zvenku dovnitř `soeos` a `sos` (
 - `aros`, `defo`, `ofol`, `okey`, `sos` jsou krátká slova bez vysokého znaku; `aros`, `defo` a `ofol` kniha nepíše a rám v nich nevidím.
 - `(ch)edaiin` a `deeodal` mají uprostřed `d`, ne vysoký znak; `(ch)ety` má vysoký znak až za lavicí a `e`, ne před nimi.
 - Rámy prvního a třetího prstence jsou různé (`s…s` proti `o…od`), a proč, nevím.
-- `dkedar` se na skenu čte spíš `tedar` (tři agenti pokusu 27); s `t` je jádro `t e`, rám stejný.
 - Viděno po prohlédnutí, na 16 a 10 položkách; proti náhodě nic z toho změřené není. Že po `o d` stojí v obou prstencích slovo, které kniha nemá, je spočítané ([kde na kole stojí to, co kniha nepíše](#substitucni-pravidla-jako-inverze-co-bylo-nahrazeno-v-textu-neni)), ale je to slabé (3,5 % po opravě na počet pohledů).
 
 #### Co by rozhodlo, a jde to spočítat levně
