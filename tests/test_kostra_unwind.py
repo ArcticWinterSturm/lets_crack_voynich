@@ -221,6 +221,15 @@ def test_v3_runs_only_under_its_own_job_names(monkeypatch):
             parsed(monkeypatch, bad)
 
 
+def test_write_modes_skip_the_v3_job_name_rules(monkeypatch):
+    for mode in ("--write-v3-jobs 5 --plant-nulls 0.25", "--write-v3-jobs 5", "--write-jobs", "--write-nx-jobs", "--write-e1-jobs"):
+        monkeypatch.setattr(sys, "argv", ["kostra_unwind.py", *mode.split()])
+        kostra_unwind.parse_args()
+    monkeypatch.setattr(sys, "argv", ["kostra_unwind.py", "--write-v3-jobs", "5", "--plant-nulls", "1"])
+    with pytest.raises(ValueError):
+        kostra_unwind.parse_args()
+
+
 def test_shuffled_pages_keep_the_shape_and_the_words():
     kostra = kostra_unwind.kostra
     pages = kostra.manuscript("B", "keep", "asis", "asis")[:3]
@@ -289,7 +298,7 @@ def test_v3_jobs_take_new_names_registered_and_parts_by_seam(monkeypatch, tmp_pa
     assert not any("first1" in n for n in names)
     stateful = [n for n in names if n.startswith("kostra_p2v3_k2c23copy4wholernearest_g2-4_B_")]
     assert stateful == [f"kostra_p2v3_k2c23copy4wholernearest_g2-4_B_s8_nul25_{i}of4" for i in range(1, 5)]
-    assert "kostra_p2v3_k2c23signs4signrnearest_g2-4_A_s8_nul25" in names
+    assert not any("signs4sign" in n for n in names)
     assert all("--measure v3" in r and "--part" in r for r in rows if r.split()[2].endswith("of4"))
     for row in rows[1:]:
         args = kostra_unwind.p1_row_options(row.split(" --turns")[0])

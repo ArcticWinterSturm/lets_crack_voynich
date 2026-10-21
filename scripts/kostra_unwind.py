@@ -178,25 +178,29 @@ def parse_args() -> argparse.Namespace:
         if args.p1_only == "weak":
             raise ValueError("--close-only with --p1-only weak")
         args.p1_only = "close"
-    error = v3_error(args)
+    writing = args.write_jobs or args.write_e1_jobs or args.write_nx_jobs or args.write_v3_jobs is not None
+    error = v3_error(args, writing)
     if error:
         raise ValueError(error)
     return args
 
 
-def v3_error(args: argparse.Namespace) -> str | None:
+def v3_error(args: argparse.Namespace, writing: bool = False) -> str | None:
     """
     Why the options do not name a v3 run, or None: measure v3 only under a job kostra_p2v3_..., such a job only with
     measure v3, the plant's null share and a shuffled text only with v3 and each with its own job name segment
-    (nul<F*100>, tsh), so no run adopts another's checkpoint.
+    (nul<F*100>, tsh), so no run adopts another's checkpoint. A `writing` call (--write-*-jobs) runs nothing and
+    names its jobs itself: only the share is checked.
     """
+    if not 0 <= args.plant_nulls < 1 or abs(args.plant_nulls * 100 - round(args.plant_nulls * 100)) > 1e-9:
+        return "--plant-nulls is a share from 0 to under 1 in hundredths"
+    if writing:
+        return None
     v3 = args.measure == "v3"
     if v3 != args.job.startswith(V3_PREFIX):
         return f"--measure {args.measure} with --job {args.job}: measure v3 runs only and always under a job named {V3_PREFIX}..."
     if not v3 and (args.plant_nulls or args.text != "manuscript"):
         return "--plant-nulls and --text belong to --measure v3"
-    if not 0 <= args.plant_nulls < 1 or abs(args.plant_nulls * 100 - round(args.plant_nulls * 100)) > 1e-9:
-        return "--plant-nulls is a share from 0 to under 1 in hundredths"
     segments = set(args.job.split("_"))
     nul = {x for x in segments if x.startswith("nul") and x[3:].isdigit()}
     if v3 and nul != ({f"nul{round(args.plant_nulls * 100)}"} if args.plant_nulls else set()):
@@ -916,7 +920,8 @@ def write_v3_jobs(parts: int, share: float) -> None:
     Measure v3 rows of the s8 small grid (q keep, folds as is, SEAMS_PLAIN, STEPS_SMALL, 5 null wheels, vword e0),
     group 2-4, forms B then A, every device of reach nearest and next (kostra.device_variants), the check row
     first: jobs kostra_p2v3_<device>_g2-4_<form>_s8_nul<F>_<i>of<n>, a stateful device in `parts` parts (by seam,
-    so a part carries few controls), a stateless one (step 0 only) whole, a device no key fits (vword e0) left out.
+    so a part carries few controls). Left out: a stateless device (step 0 only, no seam: d is 0 by construction;
+    RemoteFox 21 Oct 2026) and a device no key fits (vword e0).
     """
     if parts < 1:
         raise ValueError("--write-v3-jobs needs at least 1 part")
@@ -935,20 +940,19 @@ def write_v3_jobs(parts: int, share: float) -> None:
                 kinds[variant] = "impossible" if p1.impossible_why(device) else "stateful" if device.stateful else "stateless"
             kind = kinds[variant]
             counts[kind] += 1
-            if kind == "impossible":
+            if kind != "stateful":
                 continue
             row = p1.device_row(FAMILY, variant, f"--group 2-4 --form {form}", f"_g2-4_{form}{kostra.READING_TAG}{nul}").replace(f"--job {FAMILY}_", f"--job {V3_PREFIX}", 1)
-            n = parts if kind == "stateful" else 1
             job = row.split("--job ")[1].split()[0]
-            if n == 1:
+            if parts == 1:
                 rows.append(f"{row} {grid}")
             else:
-                rows.extend(f"{row.replace(job, f'{job}_{i}of{n}', 1)} {grid} --part {i}/{n}" for i in range(1, n + 1))
+                rows.extend(f"{row.replace(job, f'{job}_{i}of{parts}', 1)} {grid} --part {i}/{parts}" for i in range(1, parts + 1))
     V3_JOBS.write_text(
         f"# kostra_unwind.py (floor 2), measure v3 (d = bits per cut letter - the same on the words shuffled across the lines; no coverage gate), small grid _s8, group 2-4, forms B then A,"
-        f" control plant nulls {share:g}; stateful devices in {parts} parts, stateless whole, impossible (vword e0) left out; the check row first\n" + "\n".join([check, *rows]) + "\n"
+        f" control plant nulls {share:g}; stateful devices in {parts} parts, stateless (d 0 by construction) and impossible (vword e0) left out; the check row first\n" + "\n".join([check, *rows]) + "\n"
     )
-    print(f"{1 + len(rows)} job rows into {V3_JOBS} (check 1); device x form: stateful {counts['stateful']}, stateless {counts['stateless']}, impossible {counts['impossible']} (left out)")
+    print(f"{1 + len(rows)} job rows into {V3_JOBS} (check 1); device x form: stateful {counts['stateful']}; left out: stateless {counts['stateless']}, impossible {counts['impossible']}")
 
 
 def p1_row_options(row: str) -> argparse.Namespace:
