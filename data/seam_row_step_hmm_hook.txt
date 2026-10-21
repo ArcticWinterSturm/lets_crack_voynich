@@ -1,0 +1,138 @@
+row of ring 2, places 1 to 17: o l d r v x k m f/p 169 t r? 170 171 y e 172
+reading: canon_alphabet.unit_readings, first-unit readings weighted 1/n, q kept, p/f apart, r at 4, r/s hook on
+nulls: 200 draws each (direct), 10 (hidden position); plant F (0.02, 0.05, 0.15, 0.3), slip 0.1 to 0 and to +2 each, omit 0.03; finding: z >= 3.0 over (b) and (c)
+
+Prediction (written before the manuscript is measured, 21 Oct 2026):
+  control, direct: the planted +1 stands out at d = 1 over null (b) with z >= 4 at F = 0.3 in hands 2 and 3 on every
+    form, with z between 2 and 4 at F = 0.15 (the edge); over (a) and (c) about as much.
+  control, hidden position: at F = 0.3 the best k is 1 and its gain is above every draw of null (b); at F = 0.15
+    k = 1 is the best k at least in one of hands 2 and 3.
+  manuscript: if the step +1 holds as stated, d = 1 stands above (b) and (c) with z >= 3 in hands 2 and 3 on the
+    last cut and the hidden position puts k = 1 first above its nulls; if the seam alone carries the order of the
+    first units, d may stand above (a) but not above (b).
+Addendum (written after a smoke run that put F = 0.15 at z 21 over (b) and showed hand 2 of the last cut of the
+manuscript): F = 0.02 and 0.05 added to find the edge; prediction: z(b) of d = 1 about 3 at F = 0.02, about 7 at
+F = 0.05 (the response looked linear in F).
+
+== Hidden position (r/s hook on): gain of the model with step k over the free model, bits per word; eps = share of words off the step
+   control first (plant, form standing), then the manuscript; z against the nulls  drawn with the same code
+
+-- standing, hand 2: 11849 words, 1393 pieces; best k 13
+     k     gain   eps
+     0  +0.0050  0.47
+     1  +0.0077  0.52
+     2  +0.0048  0.58
+     3  +0.0035  0.58
+     4  +0.0039  0.56
+     5  +0.0066  0.54
+     6  +0.0015  0.57
+     7  +0.0062  0.56
+     8  +0.0060  0.56
+     9  +0.0053  0.57
+    10  +0.0040  0.56
+    11  +0.0014  0.58
+    12  +0.0038  0.56
+    13  +0.0177  0.50
+    14  +0.0031  0.58
+    15  +0.0023  0.58
+    16  +0.0049  0.56
+
+-- standing, hand 3: 13236 words, 1209 pieces; best k 13
+     k     gain   eps
+     0  +0.0042  0.49
+     1  +0.0149  0.49
+     2  +0.0099  0.56
+     3  +0.0064  0.55
+     4  +0.0095  0.54
+     5  +0.0143  0.54
+     6  +0.0037  0.56
+     7  +0.0142  0.52
+     8  +0.0122  0.52
+     9  +0.0110  0.54
+    10  +0.0106  0.54
+    11  +0.0031  0.57
+    12  +0.0092  0.54
+    13  +0.0189  0.50
+    14  +0.0078  0.56
+    15  +0.0067  0.56
+    16  +0.0106  0.53
+
+-- standing, hand 1: 11497 words, 1985 pieces; best k 13
+     k     gain   eps
+     0  -0.0001  0.52
+     1  +0.0059  0.53
+     2  +0.0028  0.58
+     3  +0.0013  0.58
+     4  +0.0042  0.54
+     5  +0.0048  0.57
+     6  +0.0013  0.56
+     7  +0.0071  0.54
+     8  +0.0034  0.57
+     9  +0.0063  0.55
+    10  +0.0047  0.55
+    11  +0.0025  0.57
+    12  +0.0042  0.56
+    13  +0.0118  0.51
+    14  +0.0026  0.57
+    15  +0.0047  0.54
+    16  +0.0030  0.57
+
+-- clean, hand 2: 10711 words, 1393 pieces; best k 13
+     k     gain   eps
+     0  +0.0059  0.48
+     1  +0.0076  0.53
+     2  +0.0062  0.57
+     3  +0.0041  0.58
+     4  +0.0044  0.56
+     5  +0.0064  0.54
+     6  +0.0027  0.56
+     7  +0.0078  0.55
+     8  +0.0056  0.56
+     9  +0.0065  0.56
+    10  +0.0047  0.56
+    11  +0.0016  0.59
+    12  +0.0029  0.56
+    13  +0.0196  0.49
+    14  +0.0030  0.58
+    15  +0.0028  0.58
+    16  +0.0063  0.55
+
+-- clean, hand 3: 11591 words, 1209 pieces; best k 13
+     k     gain   eps
+     0  +0.0072  0.49
+     1  +0.0159  0.50
+     2  +0.0159  0.53
+     3  +0.0093  0.55
+     4  +0.0123  0.53
+     5  +0.0125  0.51
+     6  +0.0057  0.56
+     7  +0.0184  0.51
+     8  +0.0158  0.51
+     9  +0.0135  0.52
+    10  +0.0140  0.52
+    11  +0.0043  0.57
+    12  +0.0114  0.53
+    13  +0.0240  0.48
+    14  +0.0088  0.56
+    15  +0.0100  0.55
+    16  +0.0138  0.51
+
+-- clean, hand 1: 10246 words, 1985 pieces; best k 13
+     k     gain   eps
+     0  +0.0027  0.51
+     1  +0.0076  0.52
+     2  +0.0034  0.58
+     3  +0.0019  0.58
+     4  +0.0062  0.53
+     5  +0.0065  0.56
+     6  +0.0028  0.56
+     7  +0.0099  0.53
+     8  +0.0042  0.56
+     9  +0.0069  0.55
+    10  +0.0063  0.55
+    11  +0.0036  0.56
+    12  +0.0059  0.55
+    13  +0.0143  0.50
+    14  +0.0023  0.57
+    15  +0.0061  0.54
+    16  +0.0039  0.57
