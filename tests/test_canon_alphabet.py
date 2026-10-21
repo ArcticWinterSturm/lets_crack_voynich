@@ -57,3 +57,9 @@ def test_the_units_alphabet_keeps_the_a_family_whole_and_reads_a_bare_c_as_a_beg
     assert canon.unit_readings("shu", ("tee",)) == [(("s", "e", "e"), ("r", "e", "e"), ("d", "e", "e")), (("an",),)]
     assert canon.unit_readings("sh", sh_bench=False) == [(("sh",),)]
     assert canon.unit_readings("@170;k") == [((chr(canon.PRIVATE_USE + 170),),), (("k",),)]
+
+
+def test_rs_hook_reads_a_bare_r_or_s_as_either_and_leaves_the_a_family_alone():
+    assert canon.unit_readings("sor", rs_hook=True) == [(("s",), ("r",)), (("o",),), (("r",), ("s",))]
+    assert canon.unit_readings("dair", rs_hook=True) == [(("d",),), (("air",),)]
+    assert canon.unit_readings("sor") == [(("s",),), (("o",),), (("r",),)]

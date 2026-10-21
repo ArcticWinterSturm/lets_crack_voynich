@@ -101,10 +101,14 @@ def text_to_wheel(text: Text, order: str = DEFAULT_ORDER, sh: str | None = None)
     return [[[to_wheel(w, order, sh) for w in line] for line in paragraph] for paragraph in text]
 
 
-def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = True, merge_pf: bool = False) -> list[tuple[Word, ...]]:
+def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = True, merge_pf: bool = False, rs_hook: bool = False) -> list[tuple[Word, ...]]:
     """
     A word as written (EVA) in the units alphabet (see the module): for every unit in order, or a bare c with the
     gallows after it, its readings, the canonical first (the bench with the letter in front).
+
+    rs_hook: a bare r or s is read as either, the written one first (RemoteFox 21 Oct 2026: the transcription mixes
+    up r and s often; on f66r 9 of the 14 words his reading from paper differs in are this hook, and the wheel's
+    hooks are one shape to blind readers, I79). The a family (ar, air ...) keeps its r: as is not one of its signs.
     """
     orders = tuple(orders)
     letter = (lambda g: "p" if g == "f" else g) if merge_pf else (lambda g: g)
@@ -128,6 +132,8 @@ def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool =
             out.append(((unit,),))
         elif unit.startswith("i") and unit.strip("i") == "":
             out.append((("i",),))
+        elif rs_hook and unit in ("r", "s"):
+            out.append(((unit,), ("s" if unit == "r" else "r",)))
         else:
             out.append((UNIT_SINGLE.get(unit, (letter(unit),)),))
         i += 1
