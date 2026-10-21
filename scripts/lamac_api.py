@@ -99,6 +99,7 @@ python scripts/lamac_api.py in-flight [--put-back]   (the queue's messages in fl
 python scripts/lamac_api.py peek [--topic hruba]     (the waiting messages by family, without taking them)
 python scripts/lamac_api.py dlq            (what died on a traceback)
 python scripts/lamac_api.py dlq-retry <receipt>
+python scripts/lamac_api.py dlq-drop <receipt>
 python scripts/lamac_api.py results          (finished jobs waiting to be collected and written up)
 python scripts/lamac_api.py collect-results  (run from data/: their checkpoints into checkpoints/, then acked)
 python scripts/lamac_api.py result-done <receipt>
@@ -227,6 +228,8 @@ def main() -> None:
             print(f"\n{receipt}  {info.get('name', '?')} @{info.get('host', '?')} {info.get('time', '?')}  code {info.get('code', '?')}\n   {info.get('line', '')}\n   " + "\n   ".join(info.get("traceback", "").strip().splitlines()[-6:]))
     elif args.command == "dlq-retry":
         print(api.retry_dead_letter(args.receipt))
+    elif args.command == "dlq-drop":
+        print(api.drop_dead_letter(args.receipt))
     elif args.command == "results":
         done = api.results()
         print(f"{len(done)} finished jobs to write up" + ("" if done else ", nothing new"))
@@ -968,6 +971,18 @@ class Api:
         self.call("DELETE", f"/queue/sqs/{DLQ}/message/{receipt}")
         return f"{target['name']} back in the queue ({new})"
 
+    def drop_dead_letter(self, receipt: str) -> str:
+        """A DLQ message deleted without retrying (a job made obsolete by a newer one); the others go back."""
+        taken = self._read_all(DLQ, keep=False)
+        target = next((info for r, info in taken if r == receipt), None)
+        for r, _ in taken:
+            if r != receipt:
+                self.put_back_dlq(r)
+        if target is None:
+            raise ValueError(f"receipt {receipt} is not in the DLQ")
+        self.call("DELETE", f"/queue/sqs/{DLQ}/message/{receipt}")
+        return f"{target['name']} dropped from the DLQ; its line, to add it again: {target['line']}"
+
     def kv_get(self, key: str) -> object:
         try:
             return self.call("GET", f"/kv/{key}")
@@ -1374,6 +1389,8 @@ def parse_args() -> argparse.Namespace:
     done.add_argument("receipt")
     retry = sub.add_parser("dlq-retry")
     retry.add_argument("receipt")
+    drop = sub.add_parser("dlq-drop", help="delete a DLQ message without retrying, e.g. a job a newer one replaced")
+    drop.add_argument("receipt")
     c = sub.add_parser("command", help="an order for one machine's runner (or `all`): pause, resume, restart, deploy <version>, stop <job>, drain, nice <0..19>, slots <n|all|spare>")
     c.add_argument("host", help="a machine name, or `all` for every known host (HOSTS plus the store)")
     c.add_argument("order", choices=list(COMMANDS))
