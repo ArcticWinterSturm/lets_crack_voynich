@@ -1,0 +1,15 @@
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant cap1; language castilian (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== manuscript
+   prediction: the hypothesis holds -> gain over the null at least 3 x the spread of the null draws and above +0.05, the decoded stream with more words of the language than the null's; else the gain stays within the spread
+   anneal backend: native (x86_64, lib add0977de130)
+   castilian  23 core symbols + · (cover 92%) | text 3.990 | null 3.972 (3.971 3.972 3.969 3.975; spread 0.007; cores moved 63% to 63%) | gain -0.019 | lexicon 0.07, nulls 0.08 to 0.08 | cassio assil assas assus assas sssis assas assar sases isaar cassa estas assas sseso feses osara ois
+   key: ∅->s k->e eee->_ kee->_ t->_ seee->i ee->_ ke->_ tee->o te->_ see->r keee->d eeee->u seeee->t peee->l p->c teee->n pee->p eeeek->m eeekee->b eeeet->g eeek->f seekee->h kseee->q
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> assallsaa
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> asas
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> sanssstsss
+
+done in 401 s

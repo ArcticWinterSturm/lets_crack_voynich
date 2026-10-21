@@ -1,0 +1,325 @@
+lamac_ramstav.py --check, latin, 400000 moves, 4 null draws (21 Oct 2026)
+
+######## cap1, plant30 and plant50 (local run; killed by the 600 s limit during the third part, the line 'plant50: PASSED' was still in the buffer: gain +0.085 > max(0.05, 3 x 0.014), 13 >= 12)
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant cap1; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== check: the real lines, their frames, the cores replaced by a fixed key of latin (cap 1), 4% wrong cores, 2% letters skipped
+   prediction: F 0.3 and F 0.5 gain clearly above 0 (> +0.05 and > 3 x the null spread), at least 12 of the 16 commonest letters back; shuffled: gain within the null spread
+
+-- plant30: a share 0.3 of the words with a core filler
+   anneal backend: native (aarch64, lib 2f1a9c435ba3)
+   latin      23 core symbols + · (cover 98%) | text 3.862 | null 4.081 (4.081 4.082 4.081 4.082; spread 0.002; cores moved 68% to 69%) | gain +0.220 | lexicon 0.15 | cunis propter doctori credi utrum sedem considerat detur parua nituit sanat nantur ameni mater stant
+   letters back: 14 of the 16 commonest
+   key: ∅->_ ee->e t->t eeekee->i p->a eee->n see->u seee->r k->_ pee->s eeeek->o seeee->m ke->_ kee->_ teee->c tee->d keee->p te->_ peee->q eeee->l eeeet->h seekee->f keeee->g eeek->b
+      |see|y odaiir|∅| qoy|∅| o|t|od eey|eee|y y|eeeek|dy ain|∅| eeo|teee|o |seek|dy
+      -> utnoc
+      d|eeee|y ad|see|ody y|ke|y |te|dy y|seeee|dy dy|∅| |ee|dy ls|∅|
+      -> lume
+      oaiin|∅| |ee|y |te|dy oloy|∅| y|t|dy ol|eeee|dy dal|∅| y|∅| |te|y s|∅| aiin|∅| s|∅|
+      -> etl
+   plant30: PASSED
+
+-- plant50: a share 0.5 of the words with a core filler
+   latin      23 core symbols + · (cover 96%) | text 4.011 | null 4.095 (4.094 4.088 4.097 4.102; spread 0.014; cores moved 68% to 69%) | gain +0.085 | lexicon 0.07 | atqui parti credi carus comperit tecto spera seque ciatum torum partium partes recipit sicut certa c
+   letters back: 13 of the 16 commonest
+   key: ∅->_ k->_ t->t eee->_ ee->e seee->r eeekee->i p->a see->u kee->_ ke->_ pee->s tee->d seeee->m eeeek->o teee->c te->n keee->p peee->q eeee->l eek->g eeeet->b eeek->f keeee->h
+      |see|y odaiir|∅| qoy|∅| o|t|od eey|ekeee|y y|t|dy ain|∅| eeo|peee|o |tee|dy
+      -> uttqd
+      d|eee|y ad|kee|ody y|t|y |k|dy y|te|dy dy|∅| |eee|dy ls|∅|
+      -> tn
+      oaiin|∅| |p|y |ke|dy oloy|∅| y|ke|dy ol|kee|dy dal|∅| y|∅| |teee|y s|∅| aiin|∅| s|∅|
+      -> ac
+
+######## cap1, shuffled (pool)
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant cap1; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== check: the real lines, their frames, the cores replaced by a fixed key of latin (cap 1), 4% wrong cores, 2% letters skipped
+   prediction: F 0.3 and F 0.5 gain clearly above 0 (> +0.05 and > 3 x the null spread), at least 12 of the 16 commonest letters back; shuffled: gain within the null spread
+
+-- shuffled: the manuscript's cores shuffled once as the null shuffles them
+   anneal backend: native (aarch64, lib 2f1a9c435ba3)
+   latin      23 core symbols + · (cover 92%) | text 3.970 | null 3.973 (3.978 3.966 3.971 3.978; spread 0.013; cores moved 63% to 64%) | gain +0.003 | lexicon 0.05 | pisis estas sssis setis pesis sssii sssis sssis sitis stude istis esesis suaue sssis setis sacri ses
+   key: ∅->s k->i eee->u kee->_ t->_ seee->t ee->_ ke->_ tee->_ te->_ see->a keee->n eeee->c seeee->p peee->o p->m teee->r pee->l eeeek->d eeekee->b eeeet->q eeek->g seekee->f kseee->h
+      |teee|y odaiir|∅| qoy|∅| o|k|od eey|peee|y y|keee|dy ain|∅| eeo|etee|o |seeekee|dy
+      -> rssionsee
+      d|eee|y ad|ee|ody y|kee|y |seeet|dy y|tee|dy dy|∅| |ee|dy ls|∅|
+      -> uess
+      oaiin|∅| |seee|y |eee|dy oloy|∅| y|k|dy ol|seee|dy dal|∅| y|∅| |t|y s|∅| aiin|∅| s|∅|
+      -> stusitsssss
+   shuffled: PASSED
+
+check shuffled PASSED
+
+######## cap2, all parts (pool, cold start, no frequency price)
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant cap2; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== check: the real lines, their frames, the cores replaced by a fixed key of latin (cap 1), 4% wrong cores, 2% letters skipped
+   prediction: F 0.3 and F 0.5 gain clearly above 0 (> +0.05 and > 3 x the null spread), at least 12 of the 16 commonest letters back; shuffled: gain within the null spread
+
+-- plant30: a share 0.3 of the words with a core filler
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      48 core symbols + · (cover 99%) | text 3.651 | null 3.717 (3.712 3.723 3.718 3.717; spread 0.011; cores moved 68% to 69%) | gain +0.066 | lexicon 0.09 | sssiu sesus estis uisit sssis esitus susit tesit sssis uiuit sssis iussu iuste sitis tisis esset sss
+   letters back: 1 of the 16 commonest
+   key: ∅->s ee->i t->s eeekee->i p->e eee->u see->e seee->t k->_ pee->_ eeeek->_ seeee->t ke->_ kee->_ teee->u tee->_ keee->_ te->_ peee->_ eeee->_ eeeet->a seekee->a keeee->c eeek->_ eek->m fee->o e->n feee->c eeetee->d seeekee->n f->p seeek->m tsee->l psee->r tseee->p eeet->o kseee->r seetee->l peeee->d pseee->g
+      |see|y odaiir|∅| qoy|∅| o|t|od eey|eee|y y|eeeek|dy ain|∅| eeo|teee|o |seek|dy
+      -> esssusub
+      d|eeee|y ad|see|ody y|ke|y |te|dy y|seeee|dy dy|∅| |ee|dy ls|∅|
+      -> etsis
+      oaiin|∅| |ee|y |te|dy oloy|∅| y|t|dy ol|eeee|dy dal|∅| y|∅| |te|y s|∅| aiin|∅| s|∅|
+      -> sisssssss
+   plant30: FAILED
+
+-- plant50: a share 0.5 of the words with a core filler
+   latin      48 core symbols + · (cover 98%) | text 3.724 | null 3.732 (3.728 3.735 3.730 3.735; spread 0.007; cores moved 68% to 69%) | gain +0.008 | lexicon 0.09 | tusse setis sssis susit iesus sssui sucus tisis essetis sssuii esses senis sssiu sssis esiit sssis s
+   letters back: 4 of the 16 commonest
+   key: ∅->s k->s t->t eee->i ee->e seee->_ eeekee->i p->e see->u kee->_ ke->_ pee->_ tee->t seeee->_ eeeek->u teee->_ te->_ keee->_ peee->_ eeee->_ eek->_ eeeet->n eeek->a keeee->o f->a seekee->c kseee->c eeetee->n fee->p feee->l e->o seeek->p tseee->r seeekee->m seetee->r eeet->l tsee->m seeok->d ksee->f peeee->d
+      |see|y odaiir|∅| qoy|∅| o|t|od eey|ekeee|y y|t|dy ain|∅| eeo|peee|o |tee|dy
+      -> ussttst
+      d|eee|y ad|kee|ody y|t|y |k|dy y|te|dy dy|∅| |eee|dy ls|∅|
+      -> itssis
+      oaiin|∅| |p|y |ke|dy oloy|∅| y|ke|dy ol|kee|dy dal|∅| y|∅| |teee|y s|∅| aiin|∅| s|∅|
+      -> sessssss
+   plant50: FAILED
+
+-- shuffled: the manuscript's cores shuffled once as the null shuffles them
+   latin      48 core symbols + · (cover 96%) | text 3.734 | null 3.740 (3.740 3.723 3.752 3.746; spread 0.029; cores moved 63% to 64%) | gain +0.007 | lexicon 0.09 | missis sssiu euiscus esiet siiii sesus iesus esesis ssuii sssui uisui sitis sistens iussu sitit sssi
+   key: ∅->s k->i eee->i kee->s t->u seee->e ee->e ke->t tee->t te->_ see->_ keee->_ eeee->_ seeee->_ peee->_ p->_ teee->_ pee->_ eeeek->_ eeekee->_ eeeet->_ eeek->n seekee->a kseee->d eek->n f->r keeee->a seeek->c feee->l tseee->m fee->m seeekee->l eeetee->c e->o tsee->p ksee->d peeee->r eeet->o seetee->f pseee->p
+      |teee|y odaiir|∅| qoy|∅| o|k|od eey|peee|y y|keee|dy ain|∅| eeo|etee|o |seeekee|dy
+      -> ssisul
+      d|eee|y ad|ee|ody y|kee|y |seeet|dy y|tee|dy dy|∅| |ee|dy ls|∅|
+      -> iesutses
+      oaiin|∅| |seee|y |eee|dy oloy|∅| y|k|dy ol|seee|dy dal|∅| y|∅| |t|y s|∅| aiin|∅| s|∅|
+      -> seisiessusss
+   shuffled: PASSED
+
+check FAILED: the manuscript numbers of this variant are not to be trusted
+
+######## unit, all parts (pool, cold start, no frequency price)
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant unit; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== check: the real lines, their frames, the cores replaced by a fixed key of latin (cap 1), 4% wrong cores, 2% letters skipped
+   prediction: F 0.3 and F 0.5 gain clearly above 0 (> +0.05 and > 3 x the null spread), at least 12 of the 16 commonest letters back; shuffled: gain within the null spread
+
+-- plant30: a share 0.3 of the words with a core filler
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      120 core symbols + · (cover 100%) | text 3.647 | null 3.702 (3.699 3.704 3.697 3.707; spread 0.010; cores moved 68% to 69%) | gain +0.055 | lexicon 0.11 | sesus sesus esset sssis sssui uiues uestes susit esses sssis situs sssis setis uiuet sssii esset sss
+   letters back: 3 of the 16 commonest
+   key: ∅->s ee->e t->u eeekee->i p->i eee->s see->u seee->t k->_ pee->t eeeek->e seeee->_ ke->_ kee->_ teee->_ tee->_ keee->_ te->_ peee->_ eeee->_ eeeet->_ seekee->_ keeee->m eeek->_ eek->_ fee->_ e->_ feee->_ eeetee->_ seeekee->_ f->_ seeek->_ tsee->_ psee->_ tseee->_ eeet->_ kseee->_ seetee->_ peeee->_ pseee->_
+      |see|y odaiir|∅| qoy|∅| o|t|od eey|eee|y y|eeeek|dy ain|∅| eeo|teee|o |seek|dy
+      -> ussuses
+      d|eeee|y ad|see|ody y|ke|y |te|dy y|seeee|dy dy|∅| |ee|dy ls|∅|
+      -> uses
+      oaiin|∅| |ee|y |te|dy oloy|∅| y|t|dy ol|eeee|dy dal|∅| y|∅| |te|y s|∅| aiin|∅| s|∅|
+      -> sesusssss
+   plant30: FAILED
+
+-- plant50: a share 0.5 of the words with a core filler
+   latin      120 core symbols + · (cover 99%) | text 3.693 | null 3.714 (3.714 3.714 3.712 3.717; spread 0.005; cores moved 68% to 69%) | gain +0.022 | lexicon 0.09 | esses sesus iesus setis sssis sssis essetis ipsis gessit esiit sssui esses sssis sssis esses sssis s
+   letters back: 1 of the 16 commonest
+   key: ∅->s k->i t->s eee->i ee->e seee->_ eeekee->u p->e see->_ kee->_ ke->t pee->_ tee->_ seeee->t eeeek->u teee->_ te->_ keee->_ peee->_ eeee->_ eek->_ eeeet->_ eeek->_ keeee->_ f->a seekee->_ kseee->_ eeetee->_ fee->_ feee->_ e->_ seeek->_ tseee->_ seeekee->_ seetee->_ eeet->_ tsee->_ seeok->_ ksee->c peeee->_
+      |see|y odaiir|∅| qoy|∅| o|t|od eey|ekeee|y y|t|dy ain|∅| eeo|peee|o |tee|dy
+      -> sssss
+      d|eee|y ad|kee|ody y|t|y |k|dy y|te|dy dy|∅| |eee|dy ls|∅|
+      -> isisis
+      oaiin|∅| |p|y |ke|dy oloy|∅| y|ke|dy ol|kee|dy dal|∅| y|∅| |teee|y s|∅| aiin|∅| s|∅|
+      -> setstsssss
+   plant50: FAILED
+
+-- shuffled: the manuscript's cores shuffled once as the null shuffles them
+   latin      120 core symbols + · (cover 98%) | text 3.701 | null 3.686 (3.691 3.686 3.687 3.681; spread 0.011; cores moved 63% to 64%) | gain -0.015 | lexicon 0.10 | sssis istis sesus sssii sssis sssis sssiu sssis sssis sssis ossis sssis sssii sssuii sssis sssiu sss
+   key: ∅->s k->s eee->i kee->i t->e seee->u ee->e ke->_ tee->_ te->_ see->u keee->_ eeee->_ seeee->_ peee->_ p->_ teee->_ pee->_ eeeek->_ eeekee->_ eeeet->_ eeek->_ seekee->_ kseee->_ eek->_ f->_ keeee->_ seeek->_ feee->_ tseee->_ fee->_ seeekee->_ eeetee->_ e->_ tsee->_ ksee->_ peeee->_ eeet->_ seetee->_ pseee->_
+      |teee|y odaiir|∅| qoy|∅| o|k|od eey|peee|y y|keee|dy ain|∅| eeo|etee|o |seeekee|dy
+      -> ssssn
+      d|eee|y ad|ee|ody y|kee|y |seeet|dy y|tee|dy dy|∅| |ee|dy ls|∅|
+      -> ieises
+      oaiin|∅| |seee|y |eee|dy oloy|∅| y|k|dy ol|seee|dy dal|∅| y|∅| |t|y s|∅| aiin|∅| s|∅|
+      -> suissussesss
+   shuffled: PASSED
+
+check FAILED: the manuscript numbers of this variant are not to be trusted
+
+######## frame, plant30 (pool, cold start)
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant frame; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== check: the real lines, their frames, the cores replaced by a fixed key of latin (cap 1), 4% wrong cores, 2% letters skipped
+   prediction: F 0.3 and F 0.5 gain clearly above 0 (> +0.05 and > 3 x the null spread), at least 12 of the 16 commonest letters back; shuffled: gain within the null spread
+
+-- plant30: a share 0.3 of the words with a core filler
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 core symbols + · (cover 98%), 8 frame classes | text 3.930 | null 3.998 (3.990 4.001 3.999 4.000; spread 0.011; cores moved 68% to 69%) | gain +0.068 | lexicon 0.07 | iiiia ciiii sirie omnia diuine iiiia iiiia inuiti estra liiii siiii lites esiit iiiia citai masti ci
+   letters back: 9 of the 16 commonest
+   key class (·): ∅->i ee->e t->t eeekee->_ p->a eee->_ see->u seee->s k->_ pee->_ eeeek->o seeee->m ke->l kee->_ teee->c tee->d keee->n te->p peee->g eeee->r eeeet->h seekee->b keeee->f eeek->q
+   key class '': ∅->_ ee->e t->t eeekee->i p->a eee->n see->u seee->s k->_ pee->_ eeeek->o seeee->m ke->_ kee->_ teee->c tee->r keee->_ te->d peee->l eeee->p eeeet->g seekee->b keeee->f eeek->h
+   key class 'qo': ∅->b ee->e t->t eeekee->i p->a eee->n see->u seee->_ k->_ pee->s eeeek->o seeee->m ke->_ kee->_ teee->c tee->r keee->_ te->d peee->l eeee->p eeeet->h seekee->q keeee->f eeek->g
+   key class 'o': ∅->_ ee->_ t->t eeekee->i p->a eee->n see->u seee->r k->_ pee->s eeeek->e seeee->m ke->l kee->_ teee->c tee->d keee->_ te->_ peee->q eeee->p eeeet->b seekee->g keeee->h eeek->f
+   key class 'l': ∅->_ ee->e t->t eeekee->i p->a eee->s see->u seee->r k->_ pee->_ eeeek->o seeee->m ke->l kee->_ teee->c tee->d keee->_ te->n peee->q eeee->p eeeet->h seekee->f keeee->g eeek->b
+   key class 'y': ∅->_ ee->e t->t eeekee->_ p->i eee->_ see->u seee->s k->_ pee->_ eeeek->o seeee->m ke->n kee->_ teee->c tee->g keee->f te->d peee->q eeee->p eeeet->h seekee->b keeee->a eeek->r
+   key class 'ol': ∅->s ee->e t->t eeekee->i p->_ eee->n see->u seee->r k->_ pee->_ eeeek->a seeee->m ke->_ kee->l teee->c tee->d keee->_ te->_ peee->p eeee->f eeeet->g seekee->b keeee->h eeek->q
+   key class 'd': ∅->_ ee->u t->m eeekee->i p->e eee->s see->_ seee->a k->r pee->_ eeeek->o seeee->_ ke->d kee->t teee->c tee->_ keee->b te->f peee->q eeee->h eeeet->l seekee->p keeee->n eeek->g
+      |see|y odaiir|∅| qoy|∅| o|t|od eey|eee|y y|eeeek|dy ain|∅| eeo|teee|o |seek|dy
+      -> uiitoic
+      d|eeee|y ad|see|ody y|ke|y |te|dy y|seeee|dy dy|∅| |ee|dy ls|∅|
+      -> hundmiei
+      oaiin|∅| |ee|y |te|dy oloy|∅| y|t|dy ol|eeee|dy dal|∅| y|∅| |te|y s|∅| aiin|∅| s|∅|
+      -> ieditfidiii
+   plant30: FAILED
+
+check plant30 FAILED: the manuscript numbers of this variant are not to be trusted
+
+######## frame, plant50 (pool, cold start)
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant frame; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== check: the real lines, their frames, the cores replaced by a fixed key of latin (cap 1), 4% wrong cores, 2% letters skipped
+   prediction: F 0.3 and F 0.5 gain clearly above 0 (> +0.05 and > 3 x the null spread), at least 12 of the 16 commonest letters back; shuffled: gain within the null spread
+
+-- plant50: a share 0.5 of the words with a core filler
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 core symbols + · (cover 96%), 8 frame classes | text 3.987 | null 4.009 (4.007 4.008 4.008 4.011; spread 0.004; cores moved 68% to 69%) | gain +0.021 | lexicon 0.05 | niuis suiiii siiii ciiii liiii iiiia liiii siiii estra siiii minii ciiii citri sesti uidit urina sss
+   letters back: 5 of the 16 commonest
+   key class (·): ∅->i k->_ t->t eee->_ ee->u seee->s eeekee->e p->a see->_ kee->_ ke->_ pee->n tee->r seeee->m eeeek->o teee->d te->l keee->c peee->b eeee->p eek->q eeeet->g eeek->h keeee->f
+   key class '': ∅->_ k->_ t->t eee->s ee->u seee->_ eeekee->i p->a see->e kee->_ ke->n pee->_ tee->_ seeee->m eeeek->o teee->r te->d keee->c peee->p eeee->l eek->b eeeet->h eeek->f keeee->g
+   key class 'qo': ∅->g k->_ t->t eee->s ee->e seee->_ eeekee->i p->a see->_ kee->u ke->_ pee->n tee->r seeee->_ eeeek->o teee->m te->d keee->c peee->p eeee->l eek->f eeeet->q eeek->b keeee->h
+   key class 'o': ∅->b k->s t->t eee->_ ee->e seee->_ eeekee->u p->_ see->i kee->_ ke->_ pee->m tee->d seeee->n eeeek->a teee->r te->c keee->o peee->p eeee->l eek->h eeeet->g eeek->q keeee->f
+   key class 'l': ∅->u k->_ t->s eee->_ ee->e seee->t eeekee->_ p->a see->i kee->_ ke->_ pee->n tee->c seeee->r eeeek->p teee->m te->d keee->l peee->o eeee->g eek->q eeeet->b eeek->h keeee->f
+   key class 'y': ∅->s k->a t->t eee->n ee->_ seee->_ eeekee->u p->e see->i kee->c ke->_ pee->_ tee->_ seeee->l eeeek->b teee->m te->r keee->o peee->p eeee->g eek->q eeeet->f eeek->h keeee->d
+   key class 'ol': ∅->s k->_ t->t eee->_ ee->e seee->_ eeekee->a p->_ see->i kee->u ke->r pee->l tee->c seeee->m eeeek->o teee->d te->b keee->_ peee->g eeee->p eek->q eeeet->f eeek->h keeee->n
+   key class 'd': ∅->n k->t t->_ eee->_ ee->s seee->e eeekee->_ p->d see->i kee->a ke->l pee->_ tee->c seeee->m eeeek->_ teee->o te->_ keee->b peee->p eeee->g eek->q eeeet->f eeek->h keeee->u
+      |see|y odaiir|∅| qoy|∅| o|t|od eey|ekeee|y y|t|dy ain|∅| eeo|peee|o |tee|dy
+      -> eiittib
+      d|eee|y ad|kee|ody y|t|y |k|dy y|te|dy dy|∅| |eee|dy ls|∅|
+      -> trisi
+      oaiin|∅| |p|y |ke|dy oloy|∅| y|ke|dy ol|kee|dy dal|∅| y|∅| |teee|y s|∅| aiin|∅| s|∅|
+      -> ianiuisriii
+   plant50: FAILED
+
+check plant50 FAILED: the manuscript numbers of this variant are not to be trusted
+
+######## frame, shuffled (pool, cold start)
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant frame; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== check: the real lines, their frames, the cores replaced by a fixed key of latin (cap 1), 4% wrong cores, 2% letters skipped
+   prediction: F 0.3 and F 0.5 gain clearly above 0 (> +0.05 and > 3 x the null spread), at least 12 of the 16 commonest letters back; shuffled: gain within the null spread
+
+-- shuffled: the manuscript's cores shuffled once as the null shuffles them
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 core symbols + · (cover 92%), 8 frame classes | text 3.880 | null 3.884 (3.887 3.876 3.887 3.885; spread 0.012; cores moved 63% to 64%) | gain +0.004 | lexicon 0.07 | ssiii siiii sssiii uiuus iiiia nimii siiii ssiiii ueris ssuii huius siiii sssuii siiii ipsis sluiii 
+   key class (·): ∅->i k->s eee->_ kee->u t->_ seee->_ ee->_ ke->_ tee->_ te->n see->p keee->m eeee->e seeee->a peee->c p->l teee->o pee->r eeeek->h eeekee->d eeeet->g eeek->b seekee->q kseee->f
+   key class '': ∅->_ k->_ eee->i kee->_ t->_ seee->u ee->_ ke->l tee->a te->b see->e keee->f eeee->t seeee->_ peee->m p->n teee->d pee->p eeeek->_ eeekee->o eeeet->r eeek->c seekee->g kseee->h
+   key class 'qo': ∅->p k->s eee->d kee->u t->t seee->q ee->_ ke->_ tee->_ te->_ see->m keee->_ eeee->g seeee->h peee->l p->n teee->a pee->r eeeek->o eeekee->e eeeet->i eeek->c seekee->b kseee->f
+   key class 'o': ∅->n k->_ eee->o kee->_ t->_ seee->f ee->d ke->e tee->u te->_ see->b keee->_ eeee->q seeee->g peee->_ p->r teee->a pee->m eeeek->c eeekee->s eeeet->l eeek->h seekee->i kseee->p
+   key class 'l': ∅->t k->e eee->s kee->u t->_ seee->_ ee->_ ke->_ tee->_ te->r see->c keee->i eeee->a seeee->_ peee->l p->h teee->g pee->d eeeek->f eeekee->b eeeet->o eeek->m seekee->q kseee->p
+   key class 'y': ∅->t k->u eee->_ kee->_ t->_ seee->_ ee->q ke->r tee->_ te->n see->g keee->e eeee->a seeee->o peee->i p->p teee->m pee->l eeeek->f eeekee->b eeeet->d eeek->s seekee->c kseee->h
+   key class 'ol': ∅->s k->n eee->_ kee->_ t->_ seee->_ ee->t ke->e tee->m te->l see->c keee->_ eeee->a seeee->o peee->r p->p teee->g pee->q eeeek->f eeekee->u eeeet->b eeek->h seekee->i kseee->d
+   key class 'd': ∅->c k->m eee->_ kee->r t->b seee->_ ee->u ke->g tee->_ te->_ see->_ keee->i eeee->e seeee->d peee->o p->s teee->_ pee->t eeeek->f eeekee->q eeeet->a eeek->h seekee->n kseee->p
+      |teee|y odaiir|∅| qoy|∅| o|k|od eey|peee|y y|keee|dy ain|∅| eeo|etee|o |seeekee|dy
+      -> diiceits
+      d|eee|y ad|ee|ody y|kee|y |seeet|dy y|tee|dy dy|∅| |ee|dy ls|∅|
+      -> sii
+      oaiin|∅| |seee|y |eee|dy oloy|∅| y|k|dy ol|seee|dy dal|∅| y|∅| |t|y s|∅| aiin|∅| s|∅|
+      -> iuiiuitiii
+   shuffled: PASSED
+
+check shuffled PASSED
+
+######## the planted key scored by the breaker's own scorer (plant30, no annealing)
+cap1 freq 0.0 planted key 4.223 dropped symbols 6 of 25
+cap1 freq 0.3 planted key 4.254 dropped symbols 6 of 25
+cap2 freq 0.0 planted key 4.228 dropped symbols 31 of 50
+cap2 freq 0.3 planted key 4.259 dropped symbols 31 of 50
+-> the anneal finds 3.862 (cap1, 14 of 16 letters right) and 3.651 (cap2, 1 of 16): the score rewards frequent letters on the filler's cores;
+   cap1 holds the letters by its cap, cap2 and unit do not. Warm start from cap1 + frequency price 0.3 (cap2 plant30, 20000 moves, 1 draw): gain +0.127, 2 of 16.
+   cap2 and unit: check FAILED for the score, not the search; not queued.
+
+######## frame, plant30 (pool, warm-started from cap1)
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant frame; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== check: the real lines, their frames, the cores replaced by a fixed key of latin (cap 1), 4% wrong cores, 2% letters skipped
+   prediction: F 0.3 and F 0.5 gain clearly above 0 (> +0.05 and > 3 x the null spread), at least 12 of the 16 commonest letters back; shuffled: gain within the null spread
+
+-- plant30: a share 0.3 of the words with a core filler
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 core symbols + · (cover 98%), 8 frame classes | text 3.855 | null 4.016 (4.018 4.016 4.016 4.014; spread 0.004; cores moved 68% to 69%) | gain +0.161 | lexicon 0.14, nulls 0.05 to 0.06 | propter credi utrum considerat detur retia parua nituit sanat nantur ameni mater tanti nature tione 
+   letters back: 14 of the 16 commonest
+   key class (·): ∅->_ ee->e t->t eeekee->i p->a eee->_ see->u seee->r k->_ pee->s eeeek->o seeee->m ke->n kee->_ teee->c tee->_ keee->p te->d peee->q eeee->l eeeet->h seekee->b keeee->f eeek->g
+   key class '': ∅->_ ee->e t->t eeekee->i p->a eee->n see->u seee->r k->_ pee->s eeeek->o seeee->m ke->_ kee->_ teee->c tee->d keee->p te->_ peee->q eeee->_ eeeet->l seekee->b keeee->f eeek->g
+   key class 'qo': ∅->d ee->e t->t eeekee->i p->a eee->n see->u seee->r k->_ pee->s eeeek->o seeee->m ke->_ kee->_ teee->c tee->_ keee->p te->_ peee->q eeee->l eeeet->g seekee->h keeee->b eeek->f
+   key class 'o': ∅->_ ee->e t->t eeekee->i p->a eee->n see->u seee->r k->_ pee->s eeeek->o seeee->m ke->_ kee->_ teee->c tee->d keee->p te->_ peee->q eeee->l eeeet->h seekee->b keeee->f eeek->g
+   key class 'l': ∅->_ ee->e t->t eeekee->i p->a eee->_ see->u seee->r k->_ pee->s eeeek->o seeee->m ke->n kee->_ teee->c tee->d keee->p te->_ peee->q eeee->l eeeet->h seekee->b keeee->f eeek->g
+   key class 'y': ∅->_ ee->e t->t eeekee->i p->a eee->n see->u seee->r k->_ pee->_ eeeek->o seeee->m ke->s kee->_ teee->c tee->d keee->p te->_ peee->q eeee->l eeeet->h seekee->f keeee->g eeek->b
+   key class 'ol': ∅->_ ee->e t->t eeekee->i p->a eee->n see->u seee->r k->_ pee->s eeeek->o seeee->m ke->_ kee->_ teee->c tee->d keee->p te->_ peee->q eeee->l eeeet->h seekee->b keeee->g eeek->f
+   key class 'd': ∅->_ ee->a t->m eeekee->i p->e eee->_ see->u seee->r k->_ pee->s eeeek->o seeee->t ke->_ kee->_ teee->c tee->d keee->p te->l peee->q eeee->n eeeet->h seekee->f keeee->g eeek->b
+      |see|y odaiir|∅| qoy|∅| o|t|od eey|eee|y y|eeeek|dy ain|∅| eeo|teee|o |seek|dy
+      -> utoc
+      d|eeee|y ad|see|ody y|ke|y |te|dy y|seeee|dy dy|∅| |ee|dy ls|∅|
+      -> nusme
+      oaiin|∅| |ee|y |te|dy oloy|∅| y|t|dy ol|eeee|dy dal|∅| y|∅| |te|y s|∅| aiin|∅| s|∅|
+      -> etl
+   plant30: PASSED
+
+check plant30 PASSED
+
+done in 2362 s
+
+######## frame, plant50 (pool, warm-started from cap1)
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant frame; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== check: the real lines, their frames, the cores replaced by a fixed key of latin (cap 1), 4% wrong cores, 2% letters skipped
+   prediction: F 0.3 and F 0.5 gain clearly above 0 (> +0.05 and > 3 x the null spread), at least 12 of the 16 commonest letters back; shuffled: gain within the null spread
+
+-- plant50: a share 0.5 of the words with a core filler
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 core symbols + · (cover 96%), 8 frame classes | text 3.986 | null 4.032 (4.032 4.030 4.030 4.034; spread 0.004; cores moved 68% to 69%) | gain +0.046 | lexicon 0.06, nulls 0.05 to 0.05 | diuide ssiii iiiia edita cautus liiii iiiia siiii equus siiii siiii siiii inito suiii iecit iiiior c
+   letters back: 3 of the 16 commonest
+   key class (·): ∅->i k->_ t->s eee->n ee->a seee->_ eeekee->e p->u see->_ kee->t ke->o pee->c tee->d seeee->p eeeek->_ teee->_ te->m keee->r peee->b eeee->l eek->q eeeet->h eeek->f keeee->g
+   key class '': ∅->_ k->_ t->u eee->s ee->i seee->_ eeekee->a p->e see->_ kee->t ke->_ pee->n tee->_ seeee->m eeeek->o teee->c te->l keee->d peee->r eeee->p eek->f eeeet->b eeek->q keeee->g
+   key class 'qo': ∅->g k->_ t->s eee->_ ee->u seee->_ eeekee->i p->e see->a kee->_ ke->_ pee->n tee->t seeee->m eeeek->o teee->c te->d keee->r peee->p eeee->l eek->h eeeet->f eeek->b keeee->q
+   key class 'o': ∅->d k->_ t->s eee->u ee->i seee->_ eeekee->_ p->_ see->e kee->t ke->_ pee->c tee->m seeee->n eeeek->a teee->r te->l keee->p peee->o eeee->b eek->f eeeet->q eeek->h keeee->g
+   key class 'l': ∅->i k->s t->t eee->_ ee->e seee->_ eeekee->a p->u see->_ kee->_ ke->c pee->_ tee->n seeee->r eeeek->d teee->m te->p keee->l peee->o eeee->q eek->f eeeet->b eeek->h keeee->g
+   key class 'y': ∅->u k->i t->n eee->s ee->t seee->_ eeekee->_ p->e see->_ kee->r ke->_ pee->_ tee->d seeee->c eeeek->o teee->a te->l keee->_ peee->p eeee->b eek->g eeeet->q eeek->f keeee->h
+   key class 'ol': ∅->s k->_ t->_ eee->t ee->e seee->i eeekee->a p->_ see->_ kee->u ke->n pee->m tee->r seeee->d eeeek->o teee->l te->c keee->_ peee->p eeee->g eek->f eeeet->b eeek->q keeee->h
+   key class 'd': ∅->_ k->t t->_ eee->_ ee->_ seee->n eeekee->s p->l see->_ kee->a ke->m pee->u tee->e seeee->_ eeeek->i teee->o te->r keee->c peee->b eeee->p eek->g eeeet->q eeek->f keeee->h
+      |see|y odaiir|∅| qoy|∅| o|t|od eey|ekeee|y y|t|dy ain|∅| eeo|peee|o |tee|dy
+      -> iisnib
+      d|eee|y ad|kee|ody y|t|y |k|dy y|te|dy dy|∅| |eee|dy ls|∅|
+      -> tnlisi
+      oaiin|∅| |p|y |ke|dy oloy|∅| y|ke|dy ol|kee|dy dal|∅| y|∅| |teee|y s|∅| aiin|∅| s|∅|
+      -> ieiuiuciii
+   plant50: FAILED
+
+check plant50 FAILED: the manuscript numbers of this variant are not to be trusted
+
+done in 3140 s
+
+######## frame, shuffled (pool, warm-started from cap1)
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant frame; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== check: the real lines, their frames, the cores replaced by a fixed key of latin (cap 1), 4% wrong cores, 2% letters skipped
+   prediction: F 0.3 and F 0.5 gain clearly above 0 (> +0.05 and > 3 x the null spread), at least 12 of the 16 commonest letters back; shuffled: gain within the null spread
+
+-- shuffled: the manuscript's cores shuffled once as the null shuffles them
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 core symbols + · (cover 92%), 8 frame classes | text 3.818 | null 3.837 (3.816 3.835 3.828 3.869; spread 0.054; cores moved 63% to 64%) | gain +0.019 | lexicon 0.08, nulls 0.06 to 0.08 | posuit suiii ciues sluii cosis testus finis ensis sssiii iesus iussu ssiii sssis ssuii tisis sssis s
+   key class (·): ∅->s k->i eee->e kee->_ t->_ seee->_ ee->_ ke->t tee->_ te->d see->_ keee->a eeee->n seeee->m peee->p p->o teee->r pee->c eeeek->g eeekee->b eeeet->l eeek->f seekee->h kseee->q
+   key class '': ∅->s k->_ eee->u kee->_ t->_ seee->e ee->_ ke->o tee->c te->l see->_ keee->g eeee->_ seeee->t peee->p p->a teee->r pee->f eeeek->n eeekee->m eeeet->d eeek->b seekee->h kseee->q
+   key class 'qo': ∅->r k->i eee->m kee->s t->e seee->p ee->_ ke->_ tee->_ te->u see->c keee->t eeee->l seeee->h peee->n p->a teee->_ pee->_ eeeek->d eeekee->b eeeet->q eeek->f seekee->g kseee->o
+   key class 'o': ∅->_ k->s eee->c kee->e t->i seee->p ee->o ke->_ tee->_ te->u see->r keee->_ eeee->l seeee->h peee->_ p->a teee->_ pee->n eeeek->d eeekee->b eeeet->q eeek->f seekee->g kseee->m
+   key class 'l': ∅->i k->s eee->e kee->t t->_ seee->u ee->_ ke->_ tee->m te->o see->_ keee->n eeee->_ seeee->a peee->p p->l teee->h pee->r eeeek->g eeekee->d eeeet->q eeek->f seekee->b kseee->c
+   key class 'y': ∅->e k->i eee->s kee->u t->t seee->_ ee->p ke->_ tee->_ te->_ see->l keee->o eeee->_ seeee->n peee->m p->c teee->a pee->r eeeek->d eeekee->h eeeet->q eeek->f seekee->g kseee->b
+   key class 'ol': ∅->i k->e eee->t kee->s t->_ seee->_ ee->_ ke->_ tee->r te->a see->c keee->_ eeee->n seeee->_ peee->l p->m teee->o pee->h eeeek->q eeekee->b eeeet->p eeek->f seekee->g kseee->d
+   key class 'd': ∅->i k->c eee->t kee->a t->p seee->_ ee->_ ke->_ tee->_ te->_ see->s keee->n eeee->e seeee->u peee->h p->m teee->r pee->l eeeek->d eeekee->b eeeet->q eeek->f seekee->g kseee->o
+      |teee|y odaiir|∅| qoy|∅| o|k|od eey|peee|y y|keee|dy ain|∅| eeo|etee|o |seeekee|dy
+      -> rsssposui
+      d|eee|y ad|ee|ody y|kee|y |seeet|dy y|tee|dy dy|∅| |ee|dy ls|∅|
+      -> tuiss
+      oaiin|∅| |seee|y |eee|dy oloy|∅| y|k|dy ol|seee|dy dal|∅| y|∅| |t|y s|∅| aiin|∅| s|∅|
+      -> seusisesss
+   shuffled: PASSED
+
+check shuffled PASSED
+
+done in 2158 s
+
+######## verdict
+cap1: PASSED (plant30 +0.220, 14/16; plant50 +0.085, spread 0.014, 13/16; shuffled +0.003, spread 0.013)
+cap2, unit: FAILED (the score: the planted key 4.22 bits a core, the collapsed key 3.65)
+frame: FAILED (warm-started: plant30 +0.161, 14/16; plant50 +0.046, 3/16; shuffled +0.019, spread 0.054; 36 to 52 min a part)

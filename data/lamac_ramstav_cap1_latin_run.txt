@@ -1,0 +1,13 @@
+hand 23: 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant cap1; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves
+
+== manuscript
+   prediction: the hypothesis holds -> gain over the null at least 3 x the spread of the null draws and above +0.05, the decoded stream with more words of the language than the null's; else the gain stays within the spread
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 core symbols + · (cover 92%) | text 3.979 | null 3.974 (3.974 3.970 3.973 3.978; spread 0.008; cores moved 63% to 63%) | gain -0.006 | lexicon 0.06 | sssis esses sssui sssis sssii sssiu sssii ssiiii siiii sssiii sssii uiues iussa estis ueste sssii ss
+   key: ∅->s k->i eee->u kee->_ t->_ seee->t ee->_ ke->_ tee->_ te->_ see->c keee->m eeee->a seeee->p peee->r p->n teee->o pee->d eeeek->l eeekee->b eeeet->g eeek->q seekee->f kseee->h
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> esserrsee
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> ueuses
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> seosusspsss
