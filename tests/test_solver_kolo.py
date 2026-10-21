@@ -113,5 +113,29 @@ def test_the_seam_null_keeps_the_last_units_and_the_seam_table():
     assert sorted((p.page, j, w.first) for p in placed for j, w in enumerate(p.words)) == sorted((p.page, j, w.first) for p in pieces for j, w in enumerate(p.words))
 
 
+def test_the_status_runs_to_a_forced_hundred_percent(monkeypatch):
+    import lamac
+    import lamac_view
+
+    seen = []
+    monkeypatch.setattr(lamac, "put_status", lambda name, text, status_dir, force=False: seen.append((name, text, force)))
+    pieces = walk(3, 4, 0.6, np.random.default_rng(3))
+    wheel = sk.load_wheel()
+    for stage in ("1", "2"):
+        seen.clear()
+        progress = sk.Progress("solverkolo_x", stage)
+        if stage == "1":
+            warm = sk.stage_one(pieces, "B", wheel, ks=[1, 3], iterations=2, progress=progress)["warm"]
+        else:
+            sk.stage_two(pieces, "B", wheel, sk.ranked_warm([warm], 0), [0], iterations=2, progress=progress)
+        assert math.isclose(progress.done, progress.total)
+        progress.finish()
+        heads = [lamac_view.PROGRESS.search(text) for _, text, _ in seen]
+        assert all(heads) and {name for name, _, _ in seen} == {"solverkolo_x"}
+        percents = [int(m.group(5)) for m in heads]
+        assert percents == sorted(percents) and percents[0] < 100
+        assert heads[-1].group(1) == f"stage{stage}" and heads[-1].group(4) == "done" and percents[-1] == 100 and seen[-1][2]
+
+
 def test_expand_names():
     assert sk.expand(["manuscript", "wheel0-2", "seam3"]) == ["manuscript", "wheel0", "wheel1", "wheel2", "seam3"]

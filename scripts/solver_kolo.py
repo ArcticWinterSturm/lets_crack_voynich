@@ -130,6 +130,11 @@ VARIANTS = {
     "Bo": dict(emission="wheel", heads=("F", "L", "S"), back="own", inner=True),
 }
 CHECKPOINTS = Path("checkpoints")
+STATUS_DIR = Path("lamac_status")
+# The work of the status in EM passes of one walking config; rpi5 21 Oct 2026, written h2: a walking config 0.34 s
+# a pass, a free one 0.1 s, one k of the sieve (forward over 68 turns) 8.6 s.
+FREE_PASS = 0.3
+SIEVE_PASS = 25.0
 
 PREDICTION = """\
 Prediction (written before any number, 21 Oct 2026):
@@ -618,7 +623,7 @@ def forward_loglik(enc: Encoded, spec: Spec, P: Params, E: dict[str, np.ndarray]
     return total
 
 
-def screen(enc: Encoded, variant: str, wheel: Wheel, params1: Params, ks: list[int], merge_pf: bool = False) -> tuple[np.ndarray, np.ndarray]:
+def screen(enc: Encoded, variant: str, wheel: Wheel, params1: Params, ks: list[int], merge_pf: bool = False, progress: Progress | None = None) -> tuple[np.ndarray, np.ndarray]:
     """
     The sieve between the stages: for every k of stage 1 and every turn r, the likelihood of the stage 1 fit of k
     with the inner rings added at turn r with the fixed weight SCREEN_INNER each (taken from the other channels and the
@@ -648,6 +653,8 @@ def screen(enc: Encoded, variant: str, wheel: Wheel, params1: Params, ks: list[i
         E = emissions(base, spec)
         ll = forward_loglik(enc, spec, base, E)
         best[i], turn[i] = ll.max(), int(rows[np.argmax(ll)])
+        if progress is not None:
+            progress.advance(SIEVE_PASS, i + 1, len(ks), f"sieve over every turn, k {k}")
     return best, turn
 
 
@@ -709,11 +716,12 @@ def m_step(P: Params, spec: Spec, stats: dict, E: dict[str, np.ndarray]) -> None
         P.m[h][:] = nm / np.maximum(nm.sum(2, keepdims=True), 1e-300)
 
 
-def fit(enc: Encoded, spec: Spec, configs: list[Config], wheel: Wheel | None, rng: np.random.Generator, merge_pf: bool = False, warm: tuple[Params, list[int]] | None = None) -> tuple[np.ndarray, np.ndarray, Params]:
+def fit(enc: Encoded, spec: Spec, configs: list[Config], wheel: Wheel | None, rng: np.random.Generator, merge_pf: bool = False, warm: tuple[Params, list[int]] | None = None, progress: Progress | None = None) -> tuple[np.ndarray, np.ndarray, Params]:
     """
     EM for every config: (bits per word per config, log likelihood per config and piece, fitted params). warm =
     (params of an earlier fit, for every config the index there to start from): the walk (steps, jump, pi, pi0) and
-    the background of every head the configs share are taken over, the rest starts afresh.
+    the background of every head the configs share are taken over, the rest starts afresh. progress counts the
+    passes of fit_work: every pass, a chunk that converges early its skipped passes at once.
     """
     params = initial(enc, spec, configs, wheel, rng, merge_pf)
     if warm is not None:
@@ -726,23 +734,42 @@ def fit(enc: Encoded, spec: Spec, configs: list[Config], wheel: Wheel | None, rn
     N = len(enc.lengths)
     final = np.zeros(len(configs))
     pieces = np.zeros((len(configs), N))
-    for part in chunks(enc, spec, params.free):
+    parts = chunks(enc, spec, params.free)
+    passes = spec.iterations + 1
+    for c, part in enumerate(parts):
         P = params.take(part)
+        work = pass_work(P.free)
         previous = None
-        for _ in range(spec.iterations):
+        for i in range(spec.iterations):
             E = emissions(P, spec)
             stats = forward_backward(enc, spec, P, E)
             ll = stats["loglik"].sum(1)
             m_step(P, spec, stats, E)
             if previous is not None and np.all(np.abs(ll - previous) / enc.words / math.log(2) < TOLERANCE):
+                if progress is not None:
+                    progress.advance(work * (spec.iterations - i), c + 1, len(parts), f"EM converged at pass {i + 1}/{passes}")
                 break
             previous = ll
+            if progress is not None:
+                progress.advance(work, c + 1, len(parts), f"EM pass {i + 1}/{passes}")
         E = emissions(P, spec)
         stats = forward_backward(enc, spec, P, E)
         final[part] = stats["loglik"].sum(1)
         pieces[part] = stats["loglik"]
         put_back(params, P, part)
+        if progress is not None:
+            progress.advance(work, c + 1, len(parts), f"EM pass {passes}/{passes}")
     return -final / enc.words / math.log(2), pieces, params
+
+
+def fit_work(enc: Encoded, spec: Spec, configs: list[Config]) -> float:
+    """The passes fit makes at most (every chunk its iterations and the final E-step), in walking configs."""
+    free = np.array([cf.k is None for cf in configs])
+    return sum(pass_work(free[part]) * (spec.iterations + 1) for part in chunks(enc, spec, free))
+
+
+def pass_work(free: np.ndarray) -> float:
+    return float(np.where(free, FREE_PASS, 1.0).sum())
 
 
 def put_back(params: Params, P: Params, part: slice) -> None:
@@ -763,7 +790,7 @@ def spec_of(variant: str, states: int, stage: int) -> Spec:
     return Spec(states, "wheel", v["heads"], channels)
 
 
-def stage_one(pieces: list[Piece], variant: str, wheel: Wheel | None, states: int = POSITIONS, top: int = TOP, ks: list[int] | None = None, seed: int = SEED, merge_pf: bool = False, iterations: int = ITERATIONS) -> dict:
+def stage_one(pieces: list[Piece], variant: str, wheel: Wheel | None, states: int = POSITIONS, top: int = TOP, ks: list[int] | None = None, seed: int = SEED, merge_pf: bool = False, iterations: int = ITERATIONS, progress: Progress | None = None) -> dict:
     """Stage 1 over every k: the gains, the best k, the start, the fit, and what stage 2 starts from (warm)."""
     v = VARIANTS[variant]
     spec = spec_of(variant, states, 1)
@@ -771,11 +798,14 @@ def stage_one(pieces: list[Piece], variant: str, wheel: Wheel | None, states: in
     enc = encode(pieces, spec.heads, v["back"])
     ks = list(range(states)) if ks is None else ks
     configs = [Config(None)] + [Config(k) for k in ks]
-    bits, _, params = fit(enc, spec, configs, wheel, np.random.default_rng(seed), merge_pf)
+    sieving = VARIANTS[variant]["inner"] and states == POSITIONS and wheel is not None
+    if progress is not None:
+        progress.expect(fit_work(enc, spec, configs) + (SIEVE_PASS * len(ks) if sieving else 0.0))
+    bits, _, params = fit(enc, spec, configs, wheel, np.random.default_rng(seed), merge_pf, progress=progress)
     gains = bits[0] - bits[1:]
     best = int(np.argmax(gains))
-    if VARIANTS[variant]["inner"] and states == POSITIONS and wheel is not None:
-        sieve, sieve_turn = screen(enc, variant, wheel, params, ks, merge_pf)
+    if sieving:
+        sieve, sieve_turn = screen(enc, variant, wheel, params, ks, merge_pf, progress)
         chosen = [ks[i] for i in np.argsort(-sieve)[:top]]
     else:
         sieve, sieve_turn = None, None
@@ -802,7 +832,7 @@ def warm_params(warm: dict) -> Params:
     return P
 
 
-def stage_two(pieces: list[Piece], variant: str, wheel: Wheel, warm: dict, ranks: list[int], seed: int = SEED, merge_pf: bool = False, iterations: int = ITERATIONS) -> dict:
+def stage_two(pieces: list[Piece], variant: str, wheel: Wheel, warm: dict, ranks: list[int], seed: int = SEED, merge_pf: bool = False, iterations: int = ITERATIONS, progress: Progress | None = None) -> dict:
     """
     Stage 2 for the k of stage 1 at the given ranks: every turn r with ring3 and ring4 added, each r against its
     own free model; the best (k, turn), its start, the turn gains and the page turn, and the fit.
@@ -814,7 +844,9 @@ def stage_two(pieces: list[Piece], variant: str, wheel: Wheel, warm: dict, ranks
     chosen = [warm["ks"][i] for i in ranks]
     configs = [Config(None, r) for r in range(POSITIONS)] + [Config(k, r) for k in chosen for r in range(POSITIONS)]
     source = [0] * POSITIONS + [1 + i for i in ranks for _ in range(POSITIONS)]
-    bits, piece_ll, params = fit(enc, spec, configs, wheel, np.random.default_rng(seed), merge_pf, warm=(warm_params(warm), source))
+    if progress is not None:
+        progress.expect(fit_work(enc, spec, configs))
+    bits, piece_ll, params = fit(enc, spec, configs, wheel, np.random.default_rng(seed), merge_pf, warm=(warm_params(warm), source), progress=progress)
     free = bits[:POSITIONS]
     table = np.array([[free[r] - bits[POSITIONS + i * POSITIONS + r] for r in range(POSITIONS)] for i in range(len(chosen))])
     i, r = np.unravel_index(np.argmax(table), table.shape)
@@ -1170,11 +1202,12 @@ def run_piece(args: argparse.Namespace, pieces: list[Piece], wheel: Wheel) -> No
     """
     (name,) = expand(args.texts)
     started = time.time()
+    progress = Progress(args.checkpoint.stem, args.stage) if args.checkpoint else None
     text, w = text_of(name, pieces, wheel, args.seed)
     record = {"finished": True, "mode": "run", "stage": args.stage, "rank": args.rank, "part": args.part, "form": args.form, "hands": args.hands, "variant": args.variant, "states": args.states, "unit": args.unit, "text": name}
     if args.stage == "1":
         ks = part_ks(args.part, args.states)
-        result = stage_one(text, args.variant, w, args.states, args.top, ks, args.seed, args.merge_pf, args.iterations)
+        result = stage_one(text, args.variant, w, args.states, args.top, ks, args.seed, args.merge_pf, args.iterations, progress)
         record["warm"] = result["warm"]
     else:
         import lamac
@@ -1186,7 +1219,7 @@ def run_piece(args: argparse.Namespace, pieces: list[Piece], wheel: Wheel) -> No
             if not first.exists():
                 lamac.not_yet(f"stage 1 has no checkpoint {first}: queue stage 2 after stage 1")
             warms.append(json.loads(first.read_text())["warm"])
-        result = stage_two(text, args.variant, w, ranked_warm(warms, args.rank), [0], args.seed, args.merge_pf, args.iterations)
+        result = stage_two(text, args.variant, w, ranked_warm(warms, args.rank), [0], args.seed, args.merge_pf, args.iterations, progress)
     row = summary_row(name, result)
     row["seconds"] = round(time.time() - started, 1)
     last = args.stage == "2" or not VARIANTS[args.variant]["inner"]
@@ -1200,6 +1233,8 @@ def run_piece(args: argparse.Namespace, pieces: list[Piece], wheel: Wheel) -> No
         print(f"  {name:<11} stage 2 rank {args.rank}: gain {row['stage2']:+.4f} at k {row['best_k2']} turn {row['best_turn']} (first word at {row['start2']}), page turn {row['pageturn']:+.4f}  [{row['seconds']} s]", flush=True)
     if args.checkpoint:
         save(args.checkpoint, record)
+    if progress is not None:
+        progress.finish()
 
 
 def save(path: Path, record: dict) -> None:
@@ -1212,6 +1247,43 @@ def save(path: Path, record: dict) -> None:
     import lamac
 
     lamac.push_checkpoint_bytes(path.stem, data, force=True)
+
+
+@dataclass
+class Progress:
+    """
+    The status of a queue job, its head in the form lamac_view.PROGRESS reads: the work of the stage is counted
+    before it runs (expect: EM passes in walking configs, the sieve's k), so the percent runs on as it is done.
+    lamac.put_status lets one through every STATUS_EVERY seconds; finish is forced.
+    """
+
+    name: str
+    stage: str
+    total: float = 0.0
+    done: float = 0.0
+    started: float = field(default_factory=time.time)
+
+    def expect(self, work: float) -> None:
+        self.total += work
+
+    def advance(self, work: float, step: int, steps: int, what: str) -> None:
+        self.done += work
+        self.put(step, steps, what)
+
+    def finish(self) -> None:
+        self.done = self.total
+        self.put(1, 1, "done", force=True)
+
+    def put(self, step: int, steps: int, what: str, force: bool = False) -> None:
+        import lamac
+
+        now = time.time()
+        elapsed = now - self.started
+        speed = self.done / max(elapsed, 1e-9)
+        left = f"{(self.total - self.done) / speed / 60:.0f} min" if self.done else "?"
+        pct = 100 * self.done / self.total if self.total else 100.0
+        head = f"{self.name} @{lamac.machine_name()}  stage{self.stage} {step}/{steps} {what}  {pct:.0f}%  {speed:,.2f} conf/s  left {left}  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+        lamac.put_status(self.name, head + "\n", STATUS_DIR, force=force)
 
 
 def family_verdict(rows: list[dict], key: str, required: tuple[str, ...] = ("wheel", "seam", "place")) -> dict | None:
