@@ -1,0 +1,130 @@
+Verdict of the programs new in the top 20 by gain (scripts/hruba_family_verdict_gain.py; jobs verdictg_*, scripts/lamac_verdict.py). Unfinished checkpoints skipped: 0.
+Prediction (before the run): (written before the run) rerank: every plant rank 1 by gain too (plant gain 0.24 to 0.8 against rivals at most ~0.07); 10 to 15 of the top 20 by gain new in every cell, as the s3b null's one draw (sd 0.07 to 0.088) is as wide as the spread of the top gains; the new ones carry a gain_shuffled of about half their gain or more (gain the shuffling of the words does not take away). verdict: the new programs mostly noise: page A at most one READABLE per family x language, as in the morning; prevword B PASS about as often as the morning's manuscript programs (22 of 180, 12 %) with min gains of 0.0005 to 0.015, far below the plants' 0.004 to 0.07.
+
+== A (read, page): language | new, morning programs | d of the new: median, max | threshold (new and morning together) | READABLE new | plant d (pass)
+  page castilian   | 11 20 | -0.011 +0.110 | 0.134 | 0 | A +0.046 (lex 0.14/0.10) FAIL
+  page enhg        | 10 20 | +0.021 +0.051 | 0.076 | 0 | A +0.098 (lex 0.18/0.08) pass
+  page frm         | 10 20 | -0.007 +0.043 | 0.102 | 0 | A +0.060 (lex 0.10/0.04) FAIL
+  page italianmed  |  9 20 | +0.000 +0.006 | 0.067 | 0 | A +0.073 (lex 0.09/0.02) pass
+  page latin       | 10 20 | +0.009 +0.048 | 0.089 | 0 | A +0.024 (lex 0.10/0.07) FAIL
+  page me          | 13 20 | +0.024 +0.060 | 0.147 | 0 | A +0.082 (lex 0.17/0.09) FAIL
+  page mhg         | 11 20 | +0.003 +0.058 | 0.068 | 0 | A +0.052 (lex 0.10/0.05) FAIL
+  page occitan     |  8 20 | +0.012 +0.088 | 0.091 | 0 | A +0.031 (lex 0.09/0.06) FAIL
+  page oldczech    | 11 20 | +0.006 +0.025 | 0.091 | 0 | A +0.007 (lex 0.10/0.09) FAIL
+  READABLE new: 0 of 93
+
+== Readings of the top 3 programs of A per family by d (key, then per page the line in the wheel's alphabet and '->' what the key reads)
+
+-- page (new) castilian k2 opposite next proj_below + prev above proj_below: d +0.110, lexicon 0.289 / shuffled 0.178
+key (9 of 16 cells of ring 2 write a piece of the text; cell -> letter): e->_  m->_  l->a  @170;->e  @169;v->f  r->i  f->o  @172;->s  d->u
+
+== page f108v, turn of its first word 15
+   p.e.eed.al q.ok.eed.ar ot.ed.y q.ok.eed.y lk.y lt.al aiin ot.e.o f.e.eeey ot.ed.ar am o.l
+   -> _ _ _ _ _ _ _ _ _ _ _ _
+   d.aiin eed.al q.ok.ed.y q.oe.eeey ok.ain ot.eey e.eek.eey lk.eed.y q.ok.eed.ar ar.aiin ok.am
+   -> _ _ i _ _ _ _ _ _ _ _
+   seer.eed.al o.l lk.ed.y lk.eed.y e.eed.al.k.ed.y lk.eed.y q.ok.e.e.eed.y ot.ed.ain ot.eey lol
+   -> ei _ _ i i i i _ _ _
+
+== page f113r, turn of its first word 10
+   yp.e.e.eed.y f.eed.y e.eet.ar q.op.e.eed.aiin ot.eey ot.y lk.eey eeo.d.ain al.ar e.eed.y
+   -> _ _ _ _ _ _ _ _ _ _
+   d.ar ok.eed.y ot.eeo.dy q.ok.ed.y ot.e.e.eeey ok.e.or.l al k.eeo.s e.eed al ar eek.eeey yk.o.l.air.o.l
+
+-- page (new) castilian k2 facing twin proj_below + prev opposite proj_below: d +0.093, lexicon 0.271 / shuffled 0.178
+key (7 of 16 cells of ring 2 write a piece of the text; cell -> letter): @171;->_  l->a  o->e  v->i  @172;->o  r->s  d->u
+
+== page f108v, turn of its first word 0
+   p.eee.d.al q.oke.ed.ar ot.ed.y q.oke.ed.y l.k.y l.t.al aiin ot.eo f.eee.ey ot.ed.ar am ol
+   -> _ _ _ _ _ _ _ _ _ _ _ _
+   d.aiin ree.al q.oked.y q.oeee.ey ok.ain ot.ee.y eee.ek.ey l.k.ee.d.y q.oke.ed.ar ar.aiin ok.am
+   -> _ _ _ i _ _ i _ _ _ _
+   s.s.eee.ed.al ol l.k.ed.y l.k.ee.d.y eee.d.al.k.ed.y l.k.ee.d.y q.oke.eee.d.y ot.ed.ain ot.ee.y l.ol
+   -> _ _ _ i _ i _ _ i _
+
+== page f113r, turn of its first word 16
+   y.p.eee.ed.y f.ee.d.y eee.t.ar q.o.p.eee.d.aiin ot.ee.y ot.y l.k.ee.y ee.od.ain al.ar eee.d.y
+   -> e s _ _ s _ s s _ _
+   d.ar oke.ed.y ot.ee.od.y q.oked.y ot.eee.ee.y oke.or.l al k.ee.os eee.d al ar eee.ek.ey y.k.ol.air.ol
+
+-- page (new) occitan k2 prev whole + below facing proj_above: d +0.088, lexicon 0.232 / shuffled 0.143
+key (9 of 16 cells of ring 2 write a piece of the text; cell -> letter): @170;->_  r->_  d->a  v->e  @172;->i  e->o  l->s  @169;v->t  m->u
+
+== page f108v, turn of its first word 8
+   pe.ee.d.al q.ok.ee.d.ar ot.ed.y q.ok.ee.dy lk.y l.t.al aiin ot.eo f.ee.ee.y ot.ed.ar am ol
+   -> _ _ _ _ _ _ _ i _ _ _ _
+   d.aiin s.ee.al q.ok.ed.y q.o.ee.ee.y ok.ain ot.ee.y ee.e.ke.ey lk.ee.dy q.ok.ee.d.ar ar.aiin ok.am
+   -> _ _ _ _ _ _ _ _ _ _ _
+   s.re.ee.ed.al ol lk.ed.y lk.ee.dy ee.ed.al.ke.dy lk.ee.dy q.ok.ee.ee.dy ot.ed.ain ot.ee.y lol
+   -> i _ i _ i _ _ i _ _
+
+== page f113r, turn of its first word 16
+   y.pe.ee.ed.y f.ee.dy ee.et.ar q.o.pe.ee.d.aiin ot.ee.y ot.y lk.ee.y ee.od.ain al.ar ee.ed.y
+   -> ii i i i i _ i i _ ii
+   d.ar ok.ee.dy ot.ee.od.y q.ok.ed.y ot.ee.ee.ey ok.eo.r.l al ke.eo.s ee.ed al ar ee.ke.ee.y yk.ol.air.ol
+
+== B (perm, prevword): family language | new programs | PASS | true better than k of 20, per program | plants: min gain, better than (PASS)
+  prevword_k0        castilian   |  5 | 1 | 14 20 11 10 18 | A +0.0352 20/20 PASS, k3 +0.0598 20/20 PASS
+      PASS k3 quarter opposite proj_above: min gain +0.0072, true bits 3.5816, turn cover 0.484, letters 3.277
+  prevword_k0        enhg        |  7 | 1 | 14 14 20 12 0 1 7 | A +0.0165 20/20 PASS, k3 +0.0588 20/20 PASS
+      PASS k2 opposite opposite proj_below + prev facing whole: min gain +0.0003, true bits 3.8228, turn cover 0.227, letters 3.508
+  prevword_k0        frm         |  3 | 1 | 14 20 18 | A +0.0247 20/20 PASS, k3 +0.0613 20/20 PASS
+      PASS k3 quarter opposite proj_above: min gain +0.0065, true bits 3.4866, turn cover 0.484, letters 3.101
+  prevword_k0        italianmed  |  8 | 0 | 15 10 13 9 2 10 8 9 | A +0.0291 20/20 PASS, k3 +0.0614 20/20 PASS
+  prevword_k0        latin       |  6 | 2 | 20 18 20 14 3 8 | A +0.0228 20/20 PASS, k3 +0.0649 20/20 PASS
+      PASS k2 next twin whole + prev opposite proj_below: min gain +0.0002, true bits 3.8791, turn cover 0.106, letters 3.540
+      PASS k2 next whole + prev opposite proj_below: min gain +0.0003, true bits 3.8785, turn cover 0.110, letters 3.548
+  prevword_k0        me          |  8 | 1 | 14 18 7 10 13 13 10 20 | A +0.0257 20/20 PASS, k3 +0.0543 20/20 PASS
+      PASS k3 quarter opposite proj_above: min gain +0.0009, true bits 3.7578, turn cover 0.484, letters 3.493
+  prevword_k0        mhg         |  7 | 0 | 19 19 13 10 5 11 13 | A +0.0111 20/20 PASS, k3 +0.0672 20/20 PASS
+  prevword_k0        occitan     |  9 | 1 | 20 9 19 16 13 16 13 17 13 | A +0.0136 20/20 PASS, k3 +0.0418 20/20 PASS
+      PASS k2 next whole + prev opposite proj_below: min gain +0.0001, true bits 3.8385, turn cover 0.110, letters 3.418
+  prevword_k0        oldczech    |  3 | 0 | 12 18 11 | A +0.0036 20/20 PASS, k3 +0.0250 20/20 PASS
+  prevword_k0_rev    castilian   |  6 | 1 | 17 16 12 14 19 20 | A +0.0298 20/20 PASS, k3 +0.0720 20/20 PASS
+      PASS k3 next opposite proj_above: min gain +0.0039, true bits 3.6101, turn cover 0.523, letters 3.375
+  prevword_k0_rev    enhg        |  4 | 0 | 17 11 17 12 | A +0.0215 20/20 PASS, k3 +0.0541 20/20 PASS
+  prevword_k0_rev    frm         |  7 | 1 | 20 0 17 2 5 14 12 | A +0.0279 20/20 PASS, k3 +0.0727 20/20 PASS
+      PASS k3 above opposite proj_below + above facing whole: min gain +0.0009, true bits 3.7139, turn cover 0.156, letters 2.989
+  prevword_k0_rev    italianmed  |  6 | 0 | 17 16 15 0 19 9 | A +0.0269 20/20 PASS, k3 +0.0636 20/20 PASS
+  prevword_k0_rev    latin       | 12 | 4 | 20 20 18 13 19 11 20 15 17 15 14 20 | A +0.0292 20/20 PASS, k3 +0.0558 20/20 PASS
+      PASS k3 below opposite whole + opposite next proj_above: min gain +0.0167, true bits 3.8808, turn cover 0.164, letters 3.685
+      PASS k3 below opposite sign + opposite next proj_above: min gain +0.0169, true bits 3.8808, turn cover 0.164, letters 3.685
+      PASS k2 next whole + facing quarter proj_below: min gain +0.0014, true bits 3.8646, turn cover 0.136, letters 3.515
+      PASS k2 above below proj_below + facing prev proj_below: min gain +0.0010, true bits 3.8792, turn cover 0.108, letters 3.546
+  prevword_k0_rev    me          |  3 | 0 | 16 15 16 | A +0.0207 20/20 PASS, k3 +0.0524 20/20 PASS
+  prevword_k0_rev    mhg         | 12 | 2 | 18 12 11 14 20 14 13 13 20 2 18 16 | A +0.0066 20/20 PASS, k3 +0.0696 20/20 PASS
+      PASS k2 twin whole + facing prev proj_below: min gain +0.0023, true bits 3.8000, turn cover 0.163, letters 3.481
+      PASS k3 above opposite proj_below + above quarter whole: min gain +0.0018, true bits 3.8524, turn cover 0.083, letters 3.744
+  prevword_k0_rev    occitan     |  6 | 0 | 1 17 18 19 16 17 | A +0.0159 20/20 PASS, k3 +0.0403 20/20 PASS
+  prevword_k0_rev    oldczech    |  5 | 1 | 7 20 7 15 19 | A -0.0091 19/20 FAIL, k3 +0.0180 20/20 PASS
+      PASS k2 opposite facing proj_below + quarter facing proj_below: min gain +0.0008, true bits 3.7467, turn cover 0.160, letters 3.350
+  prevword_k1        castilian   |  8 | 1 | 10 18 19 8 15 14 9 20 | A +0.0303 20/20 PASS, k3 +0.0612 20/20 PASS
+      PASS k2 below above whole: min gain +0.0249, true bits 3.5232, turn cover 0.728, letters 3.395
+  prevword_k1        enhg        |  5 | 1 | 19 14 16 20 11 | A +0.0219 20/20 PASS, k3 +0.0630 20/20 PASS
+      PASS k2 opposite proj_below + facing below proj_above: min gain +0.0007, true bits 3.8818, turn cover 0.066, letters 3.413
+  prevword_k1        frm         |  5 | 0 | 7 14 0 0 15 | A +0.0262 20/20 PASS, k3 +0.0714 20/20 PASS
+  prevword_k1        italianmed  |  8 | 0 | 8 14 17 3 9 7 18 12 | A +0.0271 20/20 PASS, k3 +0.0602 20/20 PASS
+  prevword_k1        latin       |  5 | 1 | 20 11 11 4 12 | A +0.0119 20/20 PASS, k3 +0.0608 20/20 PASS
+      PASS k2 next twin whole + prev opposite proj_below: min gain +0.0044, true bits 3.8772, turn cover 0.105, letters 3.518
+  prevword_k1        me          |  7 | 1 | 12 5 19 19 6 20 19 | A +0.0234 20/20 PASS, k3 +0.0559 20/20 PASS
+      PASS k2 quarter quarter proj_above + facing facing proj_below: min gain +0.0027, true bits 3.9781, turn cover 0.092, letters 3.704
+  prevword_k1        mhg         |  7 | 1 | 20 7 6 15 10 10 18 | A +0.0094 20/20 PASS, k3 +0.0710 20/20 PASS
+      PASS k2 next twin whole + prev opposite proj_below: min gain +0.0028, true bits 3.8308, turn cover 0.105, letters 3.564
+  prevword_k1        occitan     |  6 | 1 | 20 11 13 0 5 15 | A +0.0147 20/20 PASS, k3 +0.0391 20/20 PASS
+      PASS k2 next twin whole + prev opposite proj_below: min gain +0.0032, true bits 3.8377, turn cover 0.105, letters 3.387
+  prevword_k1        oldczech    | 14 | 1 | 12 8 9 12 17 18 20 12 17 12 17 13 13 9 | A +0.0051 20/20 PASS, k3 +0.0253 20/20 PASS
+      PASS k2 facing prev proj_below + next twin whole: min gain +0.0030, true bits 3.7416, turn cover 0.196, letters 3.411
+  prevword_km1       castilian   |  7 | 0 | 6 17 10 9 11 12 19 | A +0.0228 20/20 PASS, k3 +0.0670 20/20 PASS
+  prevword_km1       enhg        |  4 | 0 | 19 11 6 10 | A +0.0222 20/20 PASS, k3 +0.0563 20/20 PASS
+  prevword_km1       frm         |  7 | 1 | 6 13 20 18 12 10 5 | A +0.0307 20/20 PASS, k3 +0.0709 20/20 PASS
+      PASS k2 below above whole: min gain +0.0164, true bits 3.4101, turn cover 0.734, letters 3.251
+  prevword_km1       italianmed  |  8 | 0 | 18 12 10 15 5 3 6 17 | A +0.0286 20/20 PASS, k3 +0.0656 20/20 PASS
+  prevword_km1       latin       |  9 | 1 | 19 5 14 6 13 15 2 13 20 | A +0.0153 20/20 PASS, k3 +0.0700 20/20 PASS
+      PASS k2 quarter opposite proj_below + prev facing whole: min gain +0.0006, true bits 3.8626, turn cover 0.173, letters 3.592
+  prevword_km1       me          |  5 | 0 | 16 4 15 8 10 | A +0.0196 20/20 PASS, k3 +0.0547 20/20 PASS
+  prevword_km1       mhg         |  9 | 0 | 19 4 3 3 15 10 17 12 5 | A +0.0158 20/20 PASS, k3 +0.0710 20/20 PASS
+  prevword_km1       occitan     |  5 | 1 | 14 20 4 10 6 | A +0.0086 20/20 PASS, k3 +0.0318 20/20 PASS
+      PASS k2 next twin whole + prev opposite proj_below: min gain +0.0008, true bits 3.8397, turn cover 0.102, letters 3.393
+  prevword_km1       oldczech    |  8 | 1 | 7 20 9 9 17 15 12 14 | A -0.0006 19/20 FAIL, k3 +0.0233 20/20 PASS
+      PASS k2 facing next proj_below + next quarter proj_above: min gain +0.0028, true bits 3.7730, turn cover 0.103, letters 3.345
+  PASS new: 27 of 244 (morning, manuscript top 10 by the old rank: 22 of 180)
