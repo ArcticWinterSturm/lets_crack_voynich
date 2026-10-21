@@ -1,0 +1,32 @@
+# Candidate s3b (round 04:42, s3b_rank_0442.txt): hruba_24of100_latin_shbench_open_s3b_cap1_prevword_k0_nsh_s18, 'k2 twin proj_below + facing facing proj_below'
+# Step 1 of 4: cell occupancy vs draws of the null regrouped_cells, every draw annealed under its own phase name with the program's draws (script ~/.claude/jobs/s3b_cand_24/cells_check.py, run from data/ with PYTHONPATH=../scripts, 2026-10-21 04:52)
+k2 twin proj_below + facing facing proj_below: offset 13, turn cover 0.128, written 2633, piece types written 20, cells used 3 of 16 signs
+program cells (written places, piece types: top pieces):
+   z:@172;  1459 (55.4%)  types   8  ee:788, ed:555, eee:73, er:17, eo:16, ek:5, et:4, ea:1
+      z:v  1165 (44.2%)  types  10  ol:556, oke:532, or:40, oe:10, os:7, oo:6, ot:5, oi:5, osee:3, od:1
+      z:l     9 ( 0.3%)  types   2  rsee:8, ro:1
+piece types by count: ee:788, ol:556, ed:555, oke:532, eee:73, or:40, er:17, eo:16, oe:10, rsee:8, os:7, oo:6, ek:5, ot:5, oi:5, et:4, osee:3, ea:1, ro:1, od:1
+   anneal backend: native (aarch64, lib 2f1a9c435ba3)
+program bits 3.863 | s3 as the job (seed 1000): letters 3.477 regrouped 3.681 gain +0.204 | 8 s
+   draw seed 1000: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ol or; z:v: ed oke eee; z:l: ek osee ea | regrouped 3.681 gain +0.204
+   draw seed 1001: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ol eee; z:v: ed oke or; z:l: os ea ro | regrouped 3.666 gain +0.189
+   draw seed 1002: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ol or; z:v: ed oke eee; z:l: oo ro od | regrouped 3.684 gain +0.207
+   draw seed 1003: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ol eee; z:v: ed oke er; z:l: rsee ro | regrouped 3.683 gain +0.206
+   draw seed 1004: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ol or; z:v: ed oke eee; z:l: os od ea | regrouped 3.686 gain +0.209
+   draw seed 1005: cells filled 3, misplaced 155 (5.9%), largest cell 1320 vs program 1459 | z:@172;: ol ed eee; z:v: ee oke; z:l: rsee ro | regrouped 3.563 gain +0.086
+   draw seed 1006: cells filled 3, misplaced 155 (5.9%), largest cell 1320 vs program 1459 | z:@172;: ol ed eee; z:v: ee oke; z:l: rsee ro | regrouped 3.563 gain +0.086
+   draw seed 1007: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ol or; z:v: ed oke eee; z:l: os ea ro | regrouped 3.680 gain +0.203
+   draw seed 1008: cells filled 3, misplaced 155 (5.9%), largest cell 1320 vs program 1459 | z:@172;: ol ed eee; z:v: ee oke; z:l: rsee ro | regrouped 3.563 gain +0.086
+   draw seed 1009: cells filled 3, misplaced 1 (0.0%), largest cell 1460 vs program 1459 | z:@172;: ee ol eee; z:v: ed oke er; z:l: os ea | regrouped 3.679 gain +0.202
+   draw seed 1010: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ol eee; z:v: ed oke er; z:l: rsee od | regrouped 3.683 gain +0.206
+   draw seed 1011: cells filled 3, misplaced 155 (5.9%), largest cell 1320 vs program 1459 | z:@172;: ol ed eee; z:v: ee oke; z:l: oo ro ea | regrouped 3.566 gain +0.089
+   draw seed 1012: cells filled 3, misplaced 155 (5.9%), largest cell 1320 vs program 1459 | z:@172;: ol ed eee; z:v: ee oke; z:l: os ro | regrouped 3.563 gain +0.086
+   draw seed 1013: cells filled 3, misplaced 155 (5.9%), largest cell 1320 vs program 1459 | z:@172;: ol ed eee; z:v: ee oke; z:l: rsee ro | regrouped 3.563 gain +0.086
+   draw seed 1014: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ol or; z:v: ed oke eee; z:l: os ro ea | regrouped 3.686 gain +0.209
+   draw seed 1015: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ol eee; z:v: ed oke or; z:l: rsee ea | regrouped 3.663 gain +0.186
+   draw seed 1016: cells filled 3, misplaced 155 (5.9%), largest cell 1320 vs program 1459 | z:@172;: ol ed eee; z:v: ee oke; z:l: rsee | regrouped 3.562 gain +0.085
+   draw seed 1017: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ed or; z:v: ol oke eee; z:l: rsee ro | regrouped 3.476 gain -0.001
+   draw seed 1018: cells filled 3, misplaced 0 (0.0%), largest cell 1459 vs program 1459 | z:@172;: ee ed or; z:v: ol oke eee; z:l: rsee ea | regrouped 3.474 gain -0.003
+   draw seed 1019: cells filled 3, misplaced 155 (5.9%), largest cell 1320 vs program 1459 | z:@172;: ol ed eee; z:v: ee oke; z:l: os ea | regrouped 3.564 gain +0.087
+SUMMARY cells program 3, null filled 3..3, misplaced share median 0.0% max 5.9%
+SUMMARY null over 20 draws: regrouped mean 3.612 sd 0.071; gain median +0.186 min -0.003 max +0.209; job's draw (seed 1000) +0.204
