@@ -1,6 +1,6 @@
 # Voynichův rukopis: kde to stojí
 
-Stav k 13. 10. 2026. Vstupní stránka: co platí, jedním řádkem na fakt, s kódem řádku v `docs/FAKTA.md`. Plné znění starší karty: `docs/archiv/KARTA_2026-10-13.md`.
+Stav k 13. 10. 2026, Vyloučeno a Otevřené k 21. 10. Vstupní stránka: co platí, jedním řádkem na fakt, s kódem řádku v `docs/FAKTA.md`. Plné znění starší karty: `docs/archiv/KARTA_2026-10-13.md`.
 
 ## Axiomy
 
@@ -63,21 +63,35 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 ## Vyloučeno
 
 - Záměna znak ↔ písmeno: lamač rozlomí 463 srovnávacích textů, rukopis ne.
-- Text knihy jako jazyk přepsaný znak za písmeno: sloupec f66r (I92), střed kola (I97), prstence (I98), 126 kruhů, paprsků a popisků (I102).
-- Písmeno na slovo z tabulky v pořadí řeči do 45 % nulových slov (F25, F27, F29, F30, I36).
-- Přeskládání písmen a pevné trasy slov přes mřížku (F26).
-- Klíč posouvaný nebo přepínaný po slovech, řádcích, stránkách, arších nad koncovkami a jádry (A23, A24, H17).
-- Řada sedmnácti jako abeceda s otáčením: 7040 kombinací (I109, I93). Nastavit kolo podle znaku a přečíst položku: 825 způsobů (I100).
-- Kolo bez stavu (písmeno = položka, otočení jen na stránku a řádek) z francouzštiny text tvaru rukopisu nevyrobí: síto 743 tisíc programů ne, zasazená šifra proti rukopisu 5/36, nejlepší z 200 programů 8/36 (I122, I124, I127). Stav je nutný; síto se stavem zatím nemá míru, která otáčení vidí (I128).
-- Znaky před řádky na f49v, f76r, f66r neříkají nic o řádku (I99, I104). Čtvrtina kola jako stav tažený slovy před: je to místo v řádku (I95).
+- Kolo otočené jednou na stránku (bez homofonů, programy s pokrytím ≥ 0,4) rukopis nepřečte: s3b, 9 jazyků, 27 016 programů, max +0,145 pod prahem +0,15 (I143).
+- Patro 2 kostry, zařízení `k2c23copy4wholernearest` (skupina 2 až 4, podoba B, malá mřížka): rukopis se na kolo nerozvine líp než na zamíchaných kolech, p 0,83 (I144).
+- Krok +1 po řadě sedmnácti mezi začátky sousedních slov: v žádné ruce ani podobě (I146).
+- Jádro jako jedno písmeno pevným klíčem, rám jako stav (`cap1`, nula drží rámy, šev a místo v řádku): v 9 jazycích zisk −0,019 až +0,011 v rozpětí nul, kontrola prošla ([rám je stav](docs/rodiny/ram_stav.md); FAKTA řádek zatím není, výpisy `data/lamac_ramstav_*_run.txt`, `data/ramstav_check_0627.txt`).
+- Písmeno na slovo z tabulky v pořadí řeči do 45 % nulových slov (F25, F27, F29, F30, I36); přeskládání písmen a pevné trasy slov přes mřížku (F26). Měří návaznost slov, kterou šifra smazala.
 - Řídká zpráva ve volných tvarech (B9), slabika jako slovo (C10, C11), gramatika jazyka (P46), číslice, popisky jako názvy.
 - Ze 74 strojů nevyrobí rukopis celý žádný ([`mechanismus.md`](docs/hypotezy_agenti/mechanismus.md)).
+
+## Slabé, přepočítává se
+
+Stojí na skóre s2, vadné nule s3 nebo čtení rukopisu před kanonem; řádky a ceny přepočtu v [auditu](data/remeasure_audit_2026-10-21.md).
+
+- Text knihy jako jazyk přepsaný znak za písmeno: sloupec f66r (I92), střed kola (I97), prstence (I98), 126 kruhů, paprsků a popisků (I102); čtení nad EVA.
+- Klíč posouvaný nebo přepínaný po slovech, řádcích, stránkách, arších nad koncovkami a jádry (A23, A24, H17); čtení nad EVA, rozhodne otočení na stránku.
+- Řada sedmnácti jako abeceda s otáčením, 7 040 kombinací (I109, I93); nastavit kolo podle znaku a přečíst položku, 825 způsobů (I100).
+- Kolo bez stavu z francouzštiny text tvaru rukopisu nevyrobí (síto, I122, I124, I127): čtení `canon_alphabet.to_wheel` (`t`→`k`, lavice se znakem jedním čtením na knihu); zastaveno, týž směr luští hrubá síla (I143).
+- Stroj podle teorie v deseti jazycích (I123), jádro jako písmeno nebo slabika (I121), reverzní solver (I125, I126), klíč podle stavu (I113, I115, I117), kolo jako tabulka pravidel (I116, I114).
+- Indikátor + krok a otočení z předchozího slova se skórem s2 (I140); s3 (N26).
+- Nápis latinkou na f66r kostrou kola: 0 z 2 950 272 a 0 z 11 801 088 konfigurací (I130, I131), cíl s řezanou rodinou `a`.
+- Znaky před řádky na f49v, f76r, f66r neříkají nic o řádku (I99, I104); čtvrtina kola jako stav tažený slovy před je místo v řádku (I95).
 
 Stažené závěry, ke kterým se nevrací: `docs/FAKTA.md`, oddíl N.
 
 ## Otevřené
 
 - Kudy do slova vstupuje otevřený text.
-- Rodiny otočení kola (jednou na stránku, indikátor + krok, z posledního znaku předchozího slova) nejsou vyvrácené, jen netestované správným skóre: hrubá síla se skórem s2 částečnou šifru nevidí (I140), s3b ji najde (I141); otočení jednou na stránku s3b nic nepřečetlo (I143), prevword a indikátor se přepočítávají.
+- Otočení z posledního znaku předchozího slova (s3b): běží; 30 kandidátů přepočítaných přes 20 losů nuly, žádný nedrží; čtyři nad prahem stojí na druhé vadě nuly s3b (obsazení buněk při převládajícím kusu), rozhodne skóre s3c ([hrubá síla](docs/rodiny/hruba_sila.md)).
+- Indikátor řádku + krok (s3b, kontrola prošla, I141) a otočení na stránku s pokrytím 0,2 až 0,4: čekají za předchozím slovem.
+- Krok po řadě k = 13 skrytou polohou: nuly švu a místa v řádku ho neoddělí (I146).
+- Tabulka švu v abecedě kola (I145): silné švy drží a zostří se, skupiny značek I90 12 ze 14; rozdíl mezi `-r` a `-s` stojí na přepisu. Napasovat ji na kolo.
+- Měkký solver nad kolem: skrytá poloha na kole po slovech, rámy vázané na kolo (`scripts/solver_kolo.py`, ve vývoji).
 - Co nastavuje stránku.
-- Sudoku po stavech: volná záměna glyf → písmeno zvlášť pro každý stav ([`TODO.md`](TODO.md)).

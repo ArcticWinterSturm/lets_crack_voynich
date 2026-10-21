@@ -25,7 +25,7 @@ Rukopis vychází jen −0,02 až +0,04 bitu nad zpřeházeným kolem; zasazená
 - **Nerozhodnuto**: střední francouzština s otočením na stránku (+0,06 při rozpětí nul 0,03, 12 seedů): nad nulami, ale pod 0,10, které dává zasazený klíč.
 - **Slabé**: střední angličtina v obou variantách (kontrola neprošla).
 
-Verdikt: **ne**.
+Verdikt: **slabé, přepočítává se**: rukopis čten přes `lamac.lines_of` a `lines.GLYPHS` nad EVA (`ee` a lavice jako glyfy, rodina `a` řezaná; [audit](../../data/remeasure_audit_2026-10-21.md) ř. 14).
 
 ## Co z toho plyne pro stroj
 

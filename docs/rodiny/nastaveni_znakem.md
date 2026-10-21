@@ -26,7 +26,7 @@ Páry vyrobené jednou teorií (náhodný znak řady A, slovo = položka, kterou
 - Listy a kolo: nejlepší teorie z +3,2 až +3,8 (trefy 3 z 19, 1 z 5, 4 z 25, 4 z 15), při 825 teoriích tedy náhoda.
 - Kniha (písmeno navíc, šev): až z +12, ale proti kolu s přeházenými položkami jen +1,3 až +3,0. Trefy dělá tabulka písmene navíc (E14), ne kolo.
 
-Verdikt: **ne**.
+Verdikt: **slabé, přepočítává se**: slova přes `extra_letter.read` a `lines.GLYPHS` nad EVA ([audit](../../data/remeasure_audit_2026-10-21.md) ř. 18).
 
 ## Co z toho plyne pro stroj
 

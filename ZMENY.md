@@ -6,7 +6,12 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 19. 10. 2026, 23:14. Síto je zastavené (četlo `sh` jedním čtením na knihu a slučovalo `t` s `k` a `f` s `p`); do poolu jde jen hrubá síla, která skládá slova z kroků kola v abecedě kola, čtení lavic bere po slovech a `k`/`t`, `p`/`f` drží zvlášť.
+Stav k 21. 10. 2026, 08:29.
+
+- Hrubá síla s3b, otočení z posledního znaku předchozího slova: běží. Kandidáti s rank ≥ +0,15 se ověřují přes 20 losů nuly (`scripts/hruba_s3b_cells_check.py`); z 30 nedrží žádný. Za ním indikátor + krok a doplněk pokrytí 0,2 až 0,4 pro otočení na stránku, pak zbylé díly kostry mírou v3.
+- Skóre s3c (průměr přes losy nuly, nula drží obsazení buněk vždy) se připravuje (`scripts/lamac_hruba.py`).
+- Měkký solver nad kolem (`scripts/solver_kolo.py`): ve vývoji.
+- Přepočty závěrů na skóre s2, vadné nule s3 a čtení před kanonem: seznam s prioritami `data/remeasure_audit_2026-10-21.md`.
 
 ## 21. 10. 2026
 

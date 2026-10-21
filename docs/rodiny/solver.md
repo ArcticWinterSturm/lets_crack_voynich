@@ -21,7 +21,7 @@ Francouzština zašifrovaná programem s pevným otočením řádku. Zasazený t
 - **Jeden program na celý text** (I125, 25 programů): jeden program vysvětlí nejvýš 78,1 % slov a jediné nevysvětlené slovo zabije řádek. S čtením zůstane nejvýš 1,7 % řádků rukopisu, u nul 0 až 4,1 %; medián 0 všude. Mezi „řídký program zabije rukopis“ a „hustý program neořeže nic“ není pásmo, kde by vazba měřila.
 - **Žebřík, tabulka deseti programů** (I126, 144 běhů: tři řezy × tři pořadí uvnitř `cXh` × dva seznamy programů × osm seedů): na řezu 2/3 se seznamem v1 má čtení 90,9 až 94,6 % řádků rukopisu a 88,8 až 94,3 % řádků zpřeházených slov. Seznam v2 vysvětlí 100 % řádků u každého textu, i u zamíchaného kola. Oddělený je 1 běh ze 144, a to zaseknuté hledání na nule.
 
-Verdikt: **ne**.
+Verdikt: **slabé, přepočítává se**: rukopis přes `corpus` `merged` (`t`→`k`, lavice se `s`/`r`/`d` → `ee`), jedno nevysvětlené slovo zabije řádek ([audit](../../data/remeasure_audit_2026-10-21.md) ř. 15). Nahrazuje ho solver nad kolem (`scripts/solver_kolo.py`, ve vývoji).
 
 ## Co z toho plyne pro stroj
 

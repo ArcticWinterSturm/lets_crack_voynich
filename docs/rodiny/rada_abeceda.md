@@ -23,7 +23,7 @@ Stará francouzština (273 slov) zašifrovaná jednou hypotézou pole (latinka 2
 
 Na f66r je nejlepší 3,80 bitu (+6,4 sd nad mediánem pole 5,41): kolo stojí, čte se jen koncovka, italská abeceda od místa 18 pozpátku. Všech 15 nejlepších hypotéz je bez otáčení a z koncovek; výstup je salát (`dert sese dsee sese`), tedy přejmenování koncovek `y` / `dy`. Ruka 1: 3,76 bitu. Jazyk by měl 3,0 až 3,3 bitu.
 
-Verdikt: **ne**.
+Verdikt: **slabé, přepočítává se**: čtení `lines.GLYPHS` nad EVA ([audit](../../data/remeasure_audit_2026-10-21.md) ř. 17).
 
 ## Co z toho plyne pro stroj
 

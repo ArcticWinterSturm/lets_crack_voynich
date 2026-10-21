@@ -20,7 +20,7 @@ Zasazený text, který by pravidla znal, ani jedna varianta nemá; jedinou oporo
 - **Páry značek: ne.** Nejlepší `d` → `o` 0,50 (20. z 200 náhodných párů), `s` → `y` 0,55 (12.), `m` → `l` 0,61 (6., jen 105 slov); při 24 testech jsou dva pod 5 % čekané. Ostatní páry 0,01 až 0,28, uprostřed nuly (průměr 0,19, medián 0,10). Okna ±6 políček nepřidávají (−0,41 až +0,23, bez řádu).
 - **Tabulka po úhlu: ne.** Směr slovo → značky −0,05 až +0,04 bitu proti zpřeházené tabulce, směr běh značek → položka −0,07 až +0,09; obojí v rozpětí zpřeházených tabulek. Zasaženo 3 až 10 % slov (A), 150 až 330 běhů (B).
 
-Verdikt: **ne**.
+Verdikt: **slabé, přepočítává se**: lamač před opravou 15. 10., bez zasazené kontroly, čtení nad EVA ([audit](../../data/remeasure_audit_2026-10-21.md) ř. 16, 36).
 
 ## Co z toho plyne pro stroj
 
