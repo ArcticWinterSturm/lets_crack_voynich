@@ -1,0 +1,32 @@
+== identity check, floor 2 measure v3 at k 0: device k4c23signs2signrnearest, vword, group 2-4, form B, q keep, pf rs asis, 40 pages
+prediction (hypothesis: at k 0 the device is nearly the identity and d is the manuscript's own seam): identity d about -0.3 to -0.4, wheel in-page d near the wheel d
+prediction (from the code): under seamnone in-page, common and identity give d = 0 exactly; a d at seamnone can come only from the free setting per page
+
+== the device's table
+   ring 4 items 35 (28 of one sign), settings 59
+   one-sign items writing their own sign: 0..4 of 28 per setting (setting 0: 4)
+   distinct pieces written by the 35 items: 13..17 per setting
+   setting 0, item>piece: o>@172; v>o l>l r>r m>v aiin>k d>@169;v @170;>t e>r f>@170; s>@171; y>y l>e k>o x>d l>r r>x @171;>m ar>@169;v o>r r>@170; y>@171; t>y l>e s>o d>d y>v dar>k teodar>t otodal>e sheky>v oteeody>@169;v x>r s>@171; l>@171;
+
+== d per seam
+   seamnone       wheel     d -0.392 (bits +2.778 - shuffled +3.171), cut 5449 / 5449 of 25884; 3 distinct page settings of 74
+   seamnone       in-page   d +0.000 (in-page shuffled bits +2.778, cut 5449)
+   seamnone       common    d +0.000 at setting 5 (cut 5449); over the 59 settings +0.000..+0.000
+   seamnone       identity  d +0.000 (bits +3.654 - shuffled +3.654), cut 11655 / 11655; on a shuffled copy d +0.000 (cut 11655)
+   seamfwdov100   wheel     d -0.171 (bits +2.514 - shuffled +2.685), cut 2915 / 2683 of 25884; 4 distinct page settings of 74
+   seamfwdov100   in-page   d -0.061 (in-page shuffled bits +2.575, cut 2617)
+   seamfwdov100   common    d -0.068 at setting 5 (cut 2915); over the 59 settings -0.100..-0.005
+   seamfwdov100   identity  d -0.049 (bits +3.397 - shuffled +3.446), cut 5882 / 5680; on a shuffled copy d +0.017 (cut 5662)
+   seamrevov100   wheel     d -0.342 (bits +2.729 - shuffled +3.072), cut 4815 / 4467 of 25884; 3 distinct page settings of 74
+   seamrevov100   in-page   d +0.011 (in-page shuffled bits +2.718, cut 4438)
+   seamrevov100   common    d -0.019 at setting 5 (cut 4815); over the 59 settings -0.027..+0.020
+   seamrevov100   identity  d -0.048 (bits +3.584 - shuffled +3.631), cut 9439 / 9456; on a shuffled copy d +0.006 (cut 9452)
+   seamfwdpr100   wheel     d +0.008 (bits +2.687 - shuffled +2.679), cut 2783 / 2718 of 25884; 3 distinct page settings of 74
+   seamfwdpr100   in-page   d +0.045 (in-page shuffled bits +2.642, cut 2683)
+   seamfwdpr100   common    d +0.002 at setting 5 (cut 2783); over the 59 settings -0.077..+0.076
+   seamfwdpr100   identity  d +0.007 (bits +3.582 - shuffled +3.575), cut 5376 / 5378; on a shuffled copy d +0.005 (cut 5406)
+   seamrevpr100   wheel     d -0.326 (bits +2.779 - shuffled +3.106), cut 4741 / 4383 of 25884; 3 distinct page settings of 74
+   seamrevpr100   in-page   d +0.022 (in-page shuffled bits +2.757, cut 4336)
+   seamrevpr100   common    d -0.021 at setting 5 (cut 4741); over the 59 settings -0.028..+0.020
+   seamrevpr100   identity  d -0.048 (bits +3.606 - shuffled +3.653), cut 9377 / 9378; on a shuffled copy d +0.007 (cut 9366)
+

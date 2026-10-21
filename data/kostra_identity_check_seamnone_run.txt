@@ -1,0 +1,17 @@
+== identity check, floor 2 measure v3 at k 0: device k4c23signs2signrnearest, vword, group 2-4, form B, q keep, pf rs asis, 40 pages
+prediction (hypothesis: at k 0 the device is nearly the identity and d is the manuscript's own seam): identity d about -0.3 to -0.4, wheel in-page d near the wheel d
+prediction (from the code): under seamnone in-page, common and identity give d = 0 exactly; a d at seamnone can come only from the free setting per page
+
+== the device's table
+   ring 4 items 35 (28 of one sign), settings 59
+   one-sign items writing their own sign: 0..4 of 28 per setting (setting 0: 4)
+   distinct pieces written by the 35 items: 13..17 per setting
+   setting 0, item>piece: o>@172; v>o l>l r>r m>v aiin>k d>@169;v @170;>t e>r f>@170; s>@171; y>y l>e k>o x>d l>r r>x @171;>m ar>@169;v o>r r>@170; y>@171; t>y l>e s>o d>d y>v dar>k teodar>t otodal>e sheky>v oteeody>@169;v x>r s>@171; l>@171;
+
+== d per seam
+   seamnone       wheel     d -0.392 (bits +2.778 - shuffled +3.171), cut 5449 / 5449 of 25884; 3 distinct page settings of 74
+   seamnone       in-page   d +0.000 (in-page shuffled bits +2.778, cut 5449)
+   seamnone       common    d +0.000 at setting 5 (cut 5449); over the 59 settings +0.000..+0.000
+   seamnone       alignment text bits at one common setting +1.542..+2.681; pages at settings: text 1x52 42x19 44x3, shuffled 1x55 5x13 0x6
+   seamnone       copies    wheel d on 4 shuffled copies: -0.038 -0.018 -0.002 -0.011
+   seamnone       identity  d +0.000 (bits +3.654 - shuffled +3.654), cut 11655 / 11655; on a shuffled copy d +0.000 (cut 11655)
