@@ -1,0 +1,43 @@
+k1 below opposite whole + below prev proj_below: offset 2, turn cover 0.109, written 2086, piece types written 34, cells used 16 of 44 signs
+program cells (written places, piece types: top pieces):
+      z:o  1076 (51.6%)  types   7  ok:1026, od:33, ol:8, oee:5, ki:2, os:1, ko:1
+      i38   705 (33.8%)  types   3  ee:673, esee:17, eo:15
+      i25   129 ( 6.2%)  types   6  eeee:116, ey:7, es:2, eeol:2, ear:1, ef:1
+      i05    81 ( 3.9%)  types   2  ky:80, kee:1
+      i18    30 ( 1.4%)  types   3  ke:14, kee:12, ka:4
+      i26    27 ( 1.3%)  types   4  ok:13, od:12, oa:1, oi:1
+      i40    10 ( 0.5%)  types   2  de:8, do:2
+      i08    10 ( 0.5%)  types   2  to:8, tey:2
+      i34     4 ( 0.2%)  types   2  teeo:3, ty:1
+      z:d     3 ( 0.1%)  types   1  po:3
+      i39     3 ( 0.1%)  types   2  ot:2, osee:1
+      i28     3 ( 0.1%)  types   1  ry:3
+      z:l     2 ( 0.1%)  types   2  rs:1, ry:1
+      i21     1 ( 0.0%)  types   1  ry:1
+      i32     1 ( 0.0%)  types   1  fy:1
+      i33     1 ( 0.0%)  types   1  teeo:1
+piece types by count: ok:1039, ee:673, eeee:116, ky:80, od:45, esee:17, eo:15, ke:14, kee:13, de:8, ol:8, to:8, ey:7, ry:5, oee:5, teeo:4, ka:4, po:3, es:2, ki:2, eeol:2, tey:2, ot:2, do:2, os:1
+   anneal backend: native (aarch64, lib 2f1a9c435ba3)
+program bits 3.760 | s3 as the job (seed 1000): letters 3.041 regrouped 3.279 gain +0.238 | 2 s
+   draw seed 1000: cells filled 16, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee kee to; z:o: ok od; i05: ky ef; i18: eo ke; i25: eeee ry oee; i40: ey; z:d: ki rs; i26: esee teeo os; i34: ka; i21: ear; i08: de eeol; i39: do oa; z:l: ot; i32: ko; i33: ty; i28: po | regrouped 3.279 gain +0.238
+   draw seed 1001: cells filled 14, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee eo oee; z:o: ok od; i05: ky oa; i18: ke to ry; i25: eeee kee; i40: ey do fy; z:d: ; i26: esee ol ot; i34: eeol oi ef; i21: ear; i08: de tey; i39: os; z:l: es; i32: osee; i33: ; i28: po | regrouped 3.071 gain +0.030
+   draw seed 1002: cells filled 16, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee esee ke; z:o: ok od; i05: ky fy; i18: eo kee tey; i25: eeee de oee; i40: to; z:d: do oa; i26: ey ry ka; i34: os; i21: rs; i08: ol ki; i39: es ef; z:l: ko; i32: oi; i33: osee; i28: ear ty | regrouped 3.285 gain +0.244
+   draw seed 1003: cells filled 16, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee eo ke; z:o: ok od; i05: ky oa; i18: esee kee; i25: eeee ol oee; i40: to ki; z:d: po; i26: de ry ka; i34: teeo; i21: ef; i08: ey rs; i39: ot fy; z:l: es; i32: osee; i33: ear; i28: tey oi | regrouped 3.030 gain -0.011
+   draw seed 1004: cells filled 15, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee ke ol; z:o: ok od; i05: ky rs; i18: esee tey eeol; i25: eeee kee; i40: ey po; z:d: ot oa; i26: eo to teeo; i34: ka; i21: ko; i08: de ef; i39: es os; z:l: ear; i32: ; i33: fy; i28: ty | regrouped 3.077 gain +0.036
+   draw seed 1005: cells filled 16, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee eo ke; z:o: ok od; i05: ky ear; i18: ol ey teeo; i25: eeee kee; i40: to es; z:d: eeol; i26: esee de ki; i34: ka; i21: ty; i08: ry oee; i39: ot os; z:l: tey; i32: osee; i33: ef; i28: do oa | regrouped 3.281 gain +0.240
+   draw seed 1006: cells filled 14, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee eo ke; z:o: ok od; i05: ky ty; i18: kee ry ka; i25: eeee de oee; i40: to es; z:d: ef; i26: esee ol ki; i34: teeo; i21: ; i08: ey fy ko; i39: ; z:l: eeol; i32: osee; i33: oi; i28: tey oa | regrouped 3.069 gain +0.028
+   draw seed 1007: cells filled 15, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee ke kee; z:o: ok od; i05: ky ef; i18: esee teeo tey; i25: eeee ol ry; i40: ey es oi; z:d: rs; i26: eo to ka; i34: fy ear; i21: ty; i08: de do; i39: po; z:l: eeol; i32: oa; i33: ; i28: ot ko | regrouped 3.282 gain +0.241
+   draw seed 1008: cells filled 16, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee eo ke; z:o: ok od; i05: ky os; i18: esee de oee; i25: eeee kee; i40: ry ka ef; z:d: eeol oi; i26: ol to ey; i34: teeo; i21: oa; i08: tey; i39: do fy; z:l: ki; i32: ear; i33: rs; i28: po | regrouped 3.279 gain +0.238
+   draw seed 1009: cells filled 16, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee ke ol; z:o: ok od; i05: ky os; i18: esee ki tey; i25: eeee kee; i40: ry oee; z:d: oi fy; i26: eo to ka; i34: teeo; i21: ty; i08: ey po; i39: ot ear; z:l: do; i32: ef; i33: osee; i28: eeol oa | regrouped 3.284 gain +0.243
+   draw seed 1010: cells filled 15, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee esee ke; z:o: ok od; i05: ky ko; i18: eo ol ey; i25: eeee oee ka; i40: to es; z:d: ty; i26: kee ry po; i34: tey oa; i21: os; i08: de rs; i39: do oi; z:l: ki; i32: ear; i33: ; i28: ot ef | regrouped 3.285 gain +0.244
+   draw seed 1011: cells filled 15, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee eo ke; z:o: ok od; i05: ky osee; i18: esee kee; i25: eeee oee teeo; i40: de; z:d: ; i26: to ol ry; i34: do ear oi; i21: fy; i08: ey eeol; i39: ty ko; z:l: ot; i32: ef; i33: rs; i28: po | regrouped 3.280 gain +0.239
+   draw seed 1012: cells filled 16, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee esee ey; z:o: ok od; i05: ky ef; i18: eo ke oa; i25: eeee ol oee; i40: ki tey rs; z:d: eeol; i26: kee de teeo; i34: ka; i21: fy; i08: to os; i39: es; z:l: ot; i32: ty; i33: osee; i28: oi | regrouped 3.298 gain +0.257
+   draw seed 1013: cells filled 15, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee eo to; z:o: ok od; i05: ky oi; i18: ke kee ki; i25: eeee teeo ef; i40: ey es os; z:d: eeol ty; i26: esee ol do; i34: ka; i21: fy; i08: ry oee; i39: po; z:l: tey; i32: ; i33: osee; i28: ot ko | regrouped 3.075 gain +0.034
+   draw seed 1014: cells filled 16, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee eo ry; z:o: ok od; i05: ky os; i18: ke kee ki; i25: eeee de oee; i40: to es; z:d: tey osee; i26: esee ol ot; i34: ka; i21: ty; i08: ey po; i39: do fy; z:l: eeol; i32: oa; i33: ear; i28: ef rs | regrouped 3.022 gain -0.019
+   draw seed 1015: cells filled 16, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee esee ke; z:o: ok od; i05: ky fy; i18: to ey ry; i25: eeee kee; i40: ol ko; z:d: po; i26: eo ki es; i34: teeo; i21: ty; i08: de eeol; i39: do ear; z:l: oa ef; i32: oi; i33: os; i28: ot | regrouped 3.283 gain +0.242
+   draw seed 1016: cells filled 15, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee ke ey; z:o: ok od; i05: ky ear; i18: esee ol ki; i25: eeee kee; i40: de eeol; z:d: ot; i26: eo to teeo; i34: ka; i21: ef; i08: oee do oi; i39: tey os; z:l: es; i32: osee; i33: ; i28: po | regrouped 3.077 gain +0.036
+   draw seed 1017: cells filled 15, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee eo ke; z:o: ok od; i05: ky ear; i18: esee to ry; i25: eeee kee; i40: ey do oi; z:d: tey; i26: ol oee ka; i34: ki osee; i21: oa; i08: de; i39: po; z:l: ko fy; i32: ; i33: ef; i28: ot os | regrouped 3.278 gain +0.237
+   draw seed 1018: cells filled 15, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee kee ry; z:o: ok od; i05: ky os; i18: eo ke osee; i25: eeee to oee; i40: ey fy; z:d: ki; i26: esee ol es; i34: teeo; i21: rs; i08: de do; i39: tey oi; z:l: oa; i32: ear; i33: ; i28: ty | regrouped 3.282 gain +0.241
+   draw seed 1019: cells filled 14, misplaced 8 (0.4%), largest cell 1084 vs program 1076 | i38: ee ke kee; z:o: ok od; i05: ky; i18: eo ol oee; i25: eeee ey eeol; i40: to do; z:d: po; i26: esee ry ki; i34: ka; i21: ; i08: de oi; i39: os; z:l: tey; i32: ; i33: osee; i28: es ear | regrouped 3.284 gain +0.243
+SUMMARY cells program 16, null filled 14..16, misplaced share median 0.4% max 0.4%
+SUMMARY null over 20 draws: regrouped mean 3.205 sd 0.107; gain median +0.239 min -0.019 max +0.257; job's draw (seed 1000) +0.238
