@@ -1,0 +1,38 @@
+k2 next twin whole + prev facing proj_below: offset 6, turn cover 0.158, written 2897, piece types written 58, cells used 11 of 16 signs
+program cells (written places, piece types: top pieces):
+      z:y  1566 (54.1%)  types  10  ee:1179, eey:298, eo:37, ey:26, esee:14, ed:6, el:2, es:2, eal:1, eke:1
+   z:@172;  1186 (40.9%)  types  10  ok:1026, or:119, od:25, oee:6, osee:4, ot:2, oe:1, of:1, oi:1, os:1
+      z:x    30 ( 1.0%)  types   7  ky:17, kar:4, kl:3, keeo:2, ksee:2, keee:1, kseee:1
+      z:o    30 ( 1.0%)  types   7  le:8, lo:8, lee:7, ll:3, ls:2, la:1, ly:1
+      z:d    25 ( 0.9%)  types   5  ree:19, re:2, ro:2, rl:1, rd:1
+      z:t    20 ( 0.7%)  types   3  reeo:17, ror:2, re:1
+   z:@169;v    18 ( 0.6%)  types   5  ty:13, to:2, ta:1, te:1, tai:1
+   z:@171;    11 ( 0.4%)  types   4  yd:5, yo:3, yk:2, ysee:1
+      z:l     6 ( 0.2%)  types   4  do:2, de:2, dee:1, dy:1
+      z:m     3 ( 0.1%)  types   2  fo:2, fy:1
+      z:k     2 ( 0.1%)  types   2  mo:1, my:1
+piece types by count: ee:1179, ok:1026, eey:298, or:119, eo:37, ey:26, od:25, ree:19, reeo:17, ky:17, esee:14, ty:13, le:8, lo:8, lee:7, ed:6, oee:6, yd:5, kar:4, osee:4, ll:3, kl:3, re:3, yo:3, ls:2
+   anneal backend: native (aarch64, lib 2f1a9c435ba3)
+program bits 3.758 | s3 as the job (seed 1000): letters 3.177 regrouped 3.364 gain +0.187 | 3 s
+   draw seed 1000: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ee lee; z:y: ok eey or; z:x: ey ksee keeo; z:o: od kar os; z:t: ree kseee; z:d: reeo yd yo; z:@169;v: le lo de; z:@171;: oee osee of; z:m: re; z:l: kl ll; z:k: ro | regrouped 3.364 gain +0.187
+   draw seed 1001: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ee ed mo; z:y: ok eey or; z:x: od re to; z:o: ree lo kl; z:t: ty yd ls; z:d: esee le ll; z:@169;v: ky oe; z:@171;: lee osee; z:m: yo; z:l: kar de; z:k: fo | regrouped 3.171 gain -0.006
+   draw seed 1002: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ee lee; z:y: ok eey or; z:x: ey kar; z:o: od yd; z:t: reeo yo; z:d: ree oee; z:@169;v: ky tai; z:@171;: le es eal; z:m: kl; z:l: ed; z:k: ot | regrouped 3.172 gain -0.005
+   draw seed 1003: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ok or esee; z:y: ee eey eo; z:x: ree lee es; z:o: ey osee; z:t: lo yo el; z:d: reeo ed yk; z:@169;v: ky ta; z:@171;: kar ot keeo; z:m: kl; z:l: do ls oi; z:k: fo | regrouped 3.176 gain -0.001
+   draw seed 1004: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ok or eo; z:y: ee eey ey; z:x: ty lo yd; z:o: od keeo yk; z:t: reeo ll; z:d: ree osee to; z:@169;v: le es de; z:@171;: lee re ta; z:m: yo; z:l: ed; z:k: fo | regrouped 3.166 gain -0.011
+   draw seed 1005: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ee ed ta; z:y: ok eey or; z:x: ey osee; z:o: ree lee kar; z:t: ky re; z:d: od; z:@169;v: reeo eke; z:@171;: le ot eal; z:m: kl; z:l: yd te; z:k: fo | regrouped 3.170 gain -0.007
+   draw seed 1006: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ee lee; z:y: ok eey or; z:x: esee ty ll; z:o: ree lo ror; z:t: le oee kl; z:d: od; z:@169;v: reeo my; z:@171;: ed yd; z:m: yo; z:l: kar ro; z:k: keeo | regrouped 3.169 gain -0.008
+   draw seed 1007: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ok or reeo; z:y: ee eey eo; z:x: osee re keeo; z:o: lo lee ror; z:t: ky yo; z:d: ree yd ysee; z:@169;v: esee yk de; z:@171;: le kl; z:m: ll; z:l: ed; z:k: el | regrouped 3.175 gain -0.002
+   draw seed 1008: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ee keeo ror; z:y: ok eey or; z:x: ree kar kl; z:o: ey ro ksee; z:t: ky es dee; z:d: od; z:@169;v: ed yd osee; z:@171;: lee re fy; z:m: ll; z:l: to fo ls; z:k: ot | regrouped 3.170 gain -0.007
+   draw seed 1009: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ee oee la; z:y: ok eey or; z:x: od osee dy; z:o: ey re dee; z:t: ree rl; z:d: reeo lee of; z:@169;v: ky os; z:@171;: le yo; z:m: ll; z:l: kar ror; z:k: ls | regrouped 3.157 gain -0.020
+   draw seed 1010: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ok or eo; z:y: ee eey od; z:x: ey ll ly; z:o: lo osee ror; z:t: le yd yo; z:d: ree ksee es; z:@169;v: ty kar eke; z:@171;: lee re dy; z:m: fo my; z:l: oee; z:k: do | regrouped 3.316 gain +0.139
+   draw seed 1011: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ok or esee; z:y: ee eey eo; z:x: reeo lo kar; z:o: ey ot el; z:t: ree ysee; z:d: od; z:@169;v: ky my; z:@171;: osee yo ll; z:m: re; z:l: ed; z:k: ksee | regrouped 3.170 gain -0.007
+   draw seed 1012: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ok or eo; z:y: ee eey ree; z:x: ey osee; z:o: reeo ty; z:t: esee yd ysee; z:d: od; z:@169;v: ky ta; z:@171;: le ro tai; z:m: re; z:l: oee; z:k: es | regrouped 3.175 gain -0.002
+   draw seed 1013: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ok or lee; z:y: ee eey eo; z:x: ey kl te; z:o: reeo ty; z:t: ree eke; z:d: lo le oee; z:@169;v: esee kar; z:@171;: yd el keeo; z:m: ll; z:l: ed; z:k: ot | regrouped 3.316 gain +0.139
+   draw seed 1014: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ok or eo; z:y: ee eey od; z:x: ty keeo ksee; z:o: ey ll dy; z:t: lee oee yd; z:d: ky ed ot; z:@169;v: reeo rl; z:@171;: le kl; z:m: ls rd; z:l: re ror eal; z:k: fo | regrouped 3.180 gain +0.003
+   draw seed 1015: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ee yo el; z:y: ok eey or; z:x: ey kl ly; z:o: ky lo kar; z:t: ree eal; z:d: od; z:@169;v: ty re keeo; z:@171;: ed ll es; z:m: ro rl; z:l: osee ls; z:k: ot | regrouped 3.172 gain -0.005
+   draw seed 1016: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ee lee; z:y: ok eey or; z:x: ree ll re; z:o: ey kl fy; z:t: reeo ls ysee; z:d: od; z:@169;v: le osee to; z:@171;: lo yo; z:m: te kseee eke; z:l: oee; z:k: keeo | regrouped 3.167 gain -0.010
+   draw seed 1017: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ok or ey; z:y: ee eey eo; z:x: ky le osee; z:o: ree re ot; z:t: reeo el fy; z:d: od; z:@169;v: oee yd ro; z:@171;: lo kl; z:m: ll; z:l: kar es; z:k: yk | regrouped 3.175 gain -0.002
+   draw seed 1018: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ee osee el; z:y: ok eey or; z:x: esee ty keeo; z:o: ey do ksee; z:t: ky ror mo; z:d: od; z:@169;v: le lee kl; z:@171;: lo re; z:m: ll; z:l: ls ro de; z:k: to | regrouped 3.175 gain -0.002
+   draw seed 1019: cells filled 11, misplaced 0 (0.0%), largest cell 1566 vs program 1566 | z:@172;: ok or eo; z:y: ee eey ey; z:x: esee re ot; z:o: od yd; z:t: ree keee; z:d: ty lo ror; z:@169;v: ky ysee; z:@171;: le yo; z:m: de eal; z:l: oee; z:k: ksee | regrouped 3.173 gain -0.004
+SUMMARY cells program 11, null filled 11..11, misplaced share median 0.0% max 0.0%
+SUMMARY null over 20 draws: regrouped mean 3.195 sd 0.058; gain median -0.004 min -0.020 max +0.187; job's draw (seed 1000) +0.187
