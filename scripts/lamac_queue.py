@@ -55,7 +55,9 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
                             catches up: when `voynich/code/current` names another version than the record (or
                             there is none), that bundle is installed the same way and the runner re-executes;
                             only the last order waits for a machine, and one offline across several deploys
-                            could obey it on code that writes no record (bherzet, 17 Oct 2026). A tree in a git
+                            could obey it on code that writes no record (bherzet, 17 Oct 2026). A runner that
+                            lives on (a suspended notebook, a pause) checks the same once in CODE_CHECK_EVERY and in
+                            the first round after a longer gap, before it reads its order (check_code). A tree in a git
                             working copy is left alone; a store that does not answer leaves the old code running.
              stop <job>     SIGTERM to one job here; its message returns, not taken here for an hour.
              drain          as `systemctl stop`, the runner ends (maintenance).
@@ -189,10 +191,11 @@ DRAIN_SECONDS = 120
 LOG_LINES = 200
 LOG_EVERY = 60
 METRIC_FAILURE_EVERY = 3600
+CODE_CHECK_EVERY = 3600
 LOG_TAIL: deque[str] = deque(maxlen=LOG_LINES)
 CODE_DIR = Path(__file__).resolve().parent
 REEXEC_ENV = "VOYNICH_RUNNER_REEXEC"
-SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "ramstav:": "lamac_ramstav.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py", "f66r_stateful:": "lamac_f66r.py", "sito_stateful:": "sito_stateful.py", "seam_constraints:": "seam_constraints.py", "kostra_p1:": "kostra_fingerprints.py", "kostra_p2:": "kostra_unwind.py", "kostra_p3:": "kostra_alphabet.py", "kostra_p4:": "kostra_inscription.py", "kostra_p4v:": "kostra_inscription_variants.py", "kostra_p4s:": "kostra_inscription_subst.py", "kostra_p5:": "kostra_anneal.py", "solverkolo:": "solver_kolo.py", "verdict:": "lamac_verdict.py"}
+SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "ramstav:": "lamac_ramstav.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py", "f66r_stateful:": "lamac_f66r.py", "sito_stateful:": "sito_stateful.py", "seam_constraints:": "seam_constraints.py", "kostra_p1:": "kostra_fingerprints.py", "kostra_p2:": "kostra_unwind.py", "kostra_p2v4:": "kostra_sieve.py", "kostra_p3:": "kostra_alphabet.py", "kostra_p4:": "kostra_inscription.py", "kostra_p4v:": "kostra_inscription_variants.py", "kostra_p4s:": "kostra_inscription_subst.py", "kostra_p5:": "kostra_anneal.py", "solverkolo:": "solver_kolo.py", "verdict:": "lamac_verdict.py"}
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 # lamac_sito.MEASURE_MARK, not imported: the sieve pulls in every measure module (test_lamac_sito checks they agree)
 SIEVE_MEASURE_MARK = "_m3"
@@ -264,7 +267,7 @@ def main() -> None:
             runner.drain()
             return
         try:
-            order = runner.obey()
+            order = runner.check_code() or runner.obey()
             if order == "exit":
                 return
             if order == "exec":
@@ -424,6 +427,7 @@ class Runner:
     mem_blocked: tuple[float, int] | None = None
     mem_logged: str = ""
     mem_logged_at: float = 0.0
+    code_checked_at: float = field(default_factory=lambda: time.time())  # looked up per call, so a test's clock reaches it
 
     def adopt_running(self) -> None:
         """Every job the store says this machine holds: alive, it is watched on; ended meanwhile (a child that
@@ -609,6 +613,32 @@ class Runner:
             return None
         self.api.ack_command(order, f"unknown command {command!r}")
         return None
+
+    def check_code(self) -> str | None:
+        """
+        The start's catch-up (catch_up_code) again once in CODE_CHECK_EVERY, paused too. The clock is the wall's,
+        so the first round after a suspend longer than that checks at once, before the order is read: a notebook
+        that slept through a deploy whose order a later one (`drain`) replaced installs the bundle first and then
+        obeys on the new code. A store that does not answer leaves the old code running, said once until it does.
+
+        Returns:
+            "exec" after an install (the caller re-executes as for `deploy`), None otherwise.
+        """
+        now = time.time()
+        if now - self.code_checked_at < CODE_CHECK_EVERY:
+            return None
+        self.code_checked_at = now
+        try:
+            text = catch_up_code(self.api, CODE_DIR)
+        except (urllib.error.URLError, OSError, ValueError, EOFError, tarfile.TarError, zlib.error) as error:
+            self.note("code check", f"failed, running the code on disk, next try in {CODE_CHECK_EVERY} s: {type(error).__name__}: {str(error)[:120]}")
+            return None
+
+        self.noted.discard("code check")
+        if text is None:
+            return None
+        log(f"{text} by the hourly check; re-executing the runner, {len(self.running)} jobs go on with the code they started with")
+        return "exec"
 
     def round(self) -> None:
         """

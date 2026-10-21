@@ -1488,6 +1488,60 @@ def test_a_deploy_order_re_executes_with_the_mark(data_dir, tmp_path, monkeypatc
     assert execs == ["1"] and rounds == []
 
 
+def checking_runner(tmp_path: Path, monkeypatch, recorded: str) -> tuple[Runner, FakeApi, Path, list[float]]:
+    """A runner built at time 1000 on a tree recorded as `recorded`, the store's current bundle v2, the clock in the list."""
+    clock = [1000.0]
+    monkeypatch.setattr(queue.time, "time", lambda: clock[0])
+    api, scripts = current_bundle(tmp_path, recorded)
+    monkeypatch.setattr(queue, "CODE_DIR", scripts)
+    r, _ = runner(api)
+    return r, api, scripts, clock
+
+
+def test_a_living_runner_checks_the_code_at_most_once_an_hour(data_dir, tmp_path, monkeypatch):
+    r, api, scripts, clock = checking_runner(tmp_path, monkeypatch, "v2")
+    clock[0] += queue.CODE_CHECK_EVERY - 1
+    assert r.check_code() is None and api.current_asked == 0
+    clock[0] += 1
+    assert r.check_code() is None and api.current_asked == 1
+    clock[0] += queue.CODE_CHECK_EVERY - 1
+    assert r.check_code() is None and api.current_asked == 1
+    assert (scripts / "lamac.py").read_text() == "old lamac"
+
+
+def test_the_first_round_after_a_long_suspend_installs_the_new_code(data_dir, tmp_path, monkeypatch):
+    r, api, scripts, clock = checking_runner(tmp_path, monkeypatch, "v1")
+    clock[0] += 5 * queue.CODE_CHECK_EVERY
+    assert r.check_code() == "exec" and api.current_asked == 1
+    assert (scripts / "lamac.py").read_text() == "new lamac"
+    assert json.loads(queue.deployed_record(scripts).read_text())["version"] == "v2"
+    assert r.check_code() is None and api.current_asked == 1
+
+
+def test_a_store_that_does_not_answer_the_hourly_check_is_said_once(data_dir, tmp_path, monkeypatch):
+    r, api, scripts, clock = checking_runner(tmp_path, monkeypatch, "v1")
+    api.current_error = urllib.error.URLError("down")
+    queue.LOG_TAIL.clear()
+    for _ in range(2):
+        clock[0] += queue.CODE_CHECK_EVERY
+        assert r.check_code() is None
+    assert api.current_asked == 2 and (scripts / "lamac.py").read_text() == "old lamac"
+    assert sum("code check: failed, running the code on disk" in line for line in queue.LOG_TAIL) == 1
+
+
+@pytest.mark.parametrize("paused", [False, True])
+def test_a_runner_that_slept_through_a_deploy_installs_it_before_the_later_drain(data_dir, tmp_path, monkeypatch, paused):
+    """The drain that replaced the deploy's order waits for the re-executed runner, a pause stays in the store."""
+    api, scripts = current_bundle(tmp_path, "v1")
+    api.send_command("here", "drain")
+    api.set_paused(paused)
+    monkeypatch.setattr(queue, "CODE_CHECK_EVERY", 0)
+    execs, rounds = start_runner(api, scripts, monkeypatch, reexec=True)
+    assert execs == ["1"] and rounds == []
+    assert (scripts / "lamac.py").read_text() == "new lamac"
+    assert api.command()["command"] == "drain" and api.is_paused() == paused
+
+
 def test_job_messages_carry_the_48_hour_timeout():
     sent = []
 
