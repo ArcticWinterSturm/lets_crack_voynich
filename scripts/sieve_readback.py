@@ -72,6 +72,8 @@ from multiprocessing import Pool
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sieve_grammar as sg  # noqa: E402
 
+HERE = sg.HERE
+
 Word = tuple[str, ...]
 
 LOOKS = (1, 2, None)
@@ -345,7 +347,7 @@ def pilot_job(job: tuple[str, sg.Machine, int]) -> dict:
 
 def pilot(workers: int, extra: int) -> None:
     seam = seam_pilot_machines()
-    survivors = {line.rsplit(" | ", 1)[0] for line in Path("sieve_seam_survivors.txt").read_text().splitlines() if line.strip()}
+    survivors = {line.rsplit(" | ", 1)[0] for line in (HERE / "sieve_seam_survivors.txt").read_text().splitlines() if line.strip()}
     names = {str(m) for m, _ in seam}
     matched = survivors & names
     rng = random.Random(SEED)
@@ -428,7 +430,7 @@ def pilot_marker(workers: int) -> None:
     seeds = [rng.randrange(2**31) for _ in seam]
     tg = sg.load_targets()["targets"]
     alive = [(m, seed) for (m, _), seed in zip(seam, seeds) if not sg.floor1(sg.Device(sg.wheel(), m.program).static(), tg["M19"]["hi"], tg["M22"]["hi"])]
-    passed13 = [line.rsplit(" | ", 1)[0] for line in Path("sieve_marker_survivors.txt").read_text().splitlines() if line.strip()]
+    passed13 = [line.rsplit(" | ", 1)[0] for line in (HERE / "sieve_marker_survivors.txt").read_text().splitlines() if line.strip()]
     combos = [("none", "state")] + [c for c in sg.MARKER_COMBOS if c[1] == "pseudorandom"]
     jobs = [("extra", dataclasses.replace(m, marker=mk, marker_mode=mode), seed) for m, seed in alive for mk, mode in combos]
     print(f"READBACK WITH THE MARKER AXIS (L = {LOOK}, TAU = {TAU}, {KEYS} keys, {PAGES} pages, homophones any/one): the {len(alive)} floor-1")

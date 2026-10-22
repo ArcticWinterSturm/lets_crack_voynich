@@ -58,7 +58,7 @@ import sieve_grammar as sg  # noqa: E402
 import sieve_targets as st  # noqa: E402
 import sieve_axes as sx  # noqa: E402
 
-CHECK_JSON = Path("sieve_pool_check.json")
+CHECK_JSON = sg.HERE / "sieve_pool_check.json"
 SURVIVORS = Path("sieve_pool_survivors.txt")
 STATUS_DIR = Path("lamac_status")
 SCRIBES_PER_CORE = 4

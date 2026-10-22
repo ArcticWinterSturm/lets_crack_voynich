@@ -130,7 +130,8 @@ import wheel_programs as wp  # noqa: E402
 import sieve_targets as st  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 
-TARGETS = Path(__file__).resolve().parent / "sieve_targets.json"
+HERE = Path(__file__).resolve().parent
+TARGETS = HERE / "sieve_targets.json"
 PERIOD = Path("period")
 LANGUAGES = ("latin", "castilian", "enhg", "frm", "italianmed", "me", "mhg", "occitan", "oldczech")
 LANGUAGE_CHARS = 400_000
@@ -767,7 +768,7 @@ def check(workers: int) -> None:
     print(f"  floor 2 dropped: {', '.join(c for c in floor2 if not keep.get(c))}")
     print(f"  floor 3 (info, one draw) that would hold: {', '.join(c for c in floor3 if keep.get(c))}")
     print(f"  floor 1: {'all plants pass' if f1_ok else 'some plant fails (see above)'}")
-    Path("sieve_check.json").write_text(json.dumps({"floor2_kept": kept2, "floor1_ok": f1_ok, "keep": keep}, indent=1))
+    (HERE / "sieve_check.json").write_text(json.dumps({"floor2_kept": kept2, "floor1_ok": f1_ok, "keep": keep}, indent=1))
 
 
 def fmt(stat: dict) -> str:
@@ -780,7 +781,7 @@ _KEPT: list[str] | None = None
 def kept_conditions() -> list[str]:
     global _KEPT
     if _KEPT is None:
-        _KEPT = json.loads(Path("sieve_check.json").read_text())["floor2_kept"]
+        _KEPT = json.loads((HERE / "sieve_check.json").read_text())["floor2_kept"]
     return _KEPT
 
 
@@ -916,7 +917,7 @@ def pilot(workers: int, l3: int) -> None:
         print(f"    C {c}: {statistics.fmean(r.get('passed', False) for r in grid_results if r['unit'] == c):.0%}")
     estimate(by_length, any_pass, one_pass, sizes)
     survivors = [r["machine"] + f" | F {r['f_pass']:.2f} {r['group']}" for r in passed]
-    Path("sieve_pilot_survivors.txt").write_text("\n".join(survivors) + "\n")
+    (HERE / "sieve_pilot_survivors.txt").write_text("\n".join(survivors) + "\n")
     print(f"\n  survivors listed in sieve_pilot_survivors.txt ({len(survivors)})")
 
 
@@ -1060,7 +1061,7 @@ def check3(workers: int, axes: bool = False) -> None:
     print(f"\n  floor 3 kept: {', '.join(keep3)}")
     print(f"  floor 3 dropped: {', '.join(c for c in FLOOR3 if c not in keep3)}")
     if MARKER_AXES:
-        old_codes = json.loads(Path("sieve_check3_axes.json").read_text())
+        old_codes = json.loads((HERE / "sieve_check3_axes.json").read_text())
         old_kept = old_codes["floor2_kept"] + old_codes["floor3_kept"]
         joint_old = [p_pass(i, old_kept) for i in range(len(ms))]
         print(f"\n  joint with the kept set of the last pilots (sieve_check3_axes.json, {len(old_kept)} conditions): min {min(joint_old):.0%}, plants under {KEEP:.0%}: {sum(j < KEEP for j in joint_old)} of {len(ms)}")
@@ -1074,9 +1075,9 @@ def check3(workers: int, axes: bool = False) -> None:
         print(f"  POST HOC (after seeing the plants above): without the constant-marker plants (a state marker of a word under a")
         print(f"  driver that holds the turn over the line or page, none / page / line: the same sign before or after every word,")
         print(f"  a fixed prefix, no setting) joint min {min(rest):.0%} over {len(rest)} plants, under {KEEP:.0%}: {sum(j < KEEP for j in rest)}")
-        Path("sieve_check3_marker.json").write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint), "joint_min_old_kept": min(joint_old)}, indent=1))
+        (HERE / "sieve_check3_marker.json").write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint), "joint_min_old_kept": min(joint_old)}, indent=1))
         return
-    Path("sieve_check3_seam.json" if SEAM_AXES else "sieve_check3_axes.json" if axes else "sieve_check3.json").write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint)}, indent=1))
+    (HERE / ("sieve_check3_seam.json" if SEAM_AXES else "sieve_check3_axes.json" if axes else "sieve_check3.json")).write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint)}, indent=1))
 
 
 def parse_machine(line: str) -> Machine:
@@ -1095,7 +1096,7 @@ def pilot3_job(job: tuple) -> dict:
     rng = random.Random(seed)
     device = Device(wheel(), machine.program)
     tg = load_targets()["targets"]
-    codes = json.loads(Path("sieve_check3.json").read_text())
+    codes = json.loads((HERE / "sieve_check3.json").read_text())
     kept = [c for c in codes["floor2_kept"] + codes["floor3_kept"] if c not in without]
     langs = list(LANGUAGES)
     rng.shuffle(langs)
@@ -1120,9 +1121,9 @@ def pilot3(workers: int, n: int, without: tuple[str, ...] = ()) -> None:
     rng = random.Random(SEED)
     tg = load_targets()
     conditions = tg["conditions"]
-    codes = json.loads(Path("sieve_check3.json").read_text())
+    codes = json.loads((HERE / "sieve_check3.json").read_text())
     codes = {k: [c for c in v if c not in without] if isinstance(v, list) else v for k, v in codes.items()}
-    lines = [l for l in Path("sieve_pilot_survivors.txt").read_text().splitlines() if l.strip()]
+    lines = [l for l in (HERE / "sieve_pilot_survivors.txt").read_text().splitlines() if l.strip()]
     sample = rng.sample(lines, min(n, len(lines)))
     jobs = [(parse_machine(l), float(l.split(" | ")[3].split()[1]), rng.randrange(2**31), without) for l in sample]
     if without:
@@ -1175,7 +1176,7 @@ def axis_pilot_job(job: tuple) -> dict:
     rng = random.Random(seed)
     device = Device(wheel(), machine.program)
     tg = load_targets()["targets"]
-    codes = json.loads(Path("sieve_check3_axes.json").read_text())
+    codes = json.loads((HERE / "sieve_check3_axes.json").read_text())
     kept = codes["floor2_kept"] + codes["floor3_kept"]
     out = {"machine": str(machine), "length": machine.program.length, "driver": machine.driver, "unit": machine.unit, "null": machine.null, "q": machine.q, "nullstate": machine.nullstate, "passed": False, "reached": [], "texts": 0}
     stat = device.static()
@@ -1211,7 +1212,7 @@ def axis_pilot(workers: int, n: int, seam: bool = False) -> None:
     rng = random.Random(SEED + (2 if seam else 1))
     tg = load_targets()
     conditions, targets = tg["conditions"], tg["targets"]
-    codes = json.loads(Path("sieve_check3_axes.json").read_text())
+    codes = json.loads((HERE / "sieve_check3_axes.json").read_text())
     kept = codes["floor2_kept"] + codes["floor3_kept"]
     l2, l3 = list(programs(2)), list(programs(3))
     jobs = []
@@ -1290,7 +1291,7 @@ def axis_pilot(workers: int, n: int, seam: bool = False) -> None:
         for bound, share in (("low", p), ("high", min(1.0, combos * p))):
             left = total * share
             print(f"    {label} {total:.3g} x {share:.3f} ({bound}) = {left:.3g} machines; at 392 core-s {left * 392 / 86400 / 60:.3g} days of a 60-slot pool")
-    Path("sieve_seam_survivors.txt" if seam else "sieve_axes_survivors.txt").write_text("\n".join(f"{r['machine']} | {r['at']}" for r in passed) + "\n")
+    (HERE / "sieve_seam_survivors.txt" if seam else Path("sieve_axes_survivors.txt")).write_text("\n".join(f"{r['machine']} | {r['at']}" for r in passed) + "\n")
     print(f"\n  survivors listed in {'sieve_seam_survivors.txt' if seam else 'sieve_axes_survivors.txt'} ({len(passed)})")
 
 
@@ -1359,8 +1360,8 @@ def marker_pilot_merge(paths: list[str]) -> None:
 
 
 def report_marker_pilot(results: list[dict], n_base: int, seconds: float, workers: int) -> None:
-    survivors_none = {line.rsplit(" | ", 1)[0] for line in Path("sieve_seam_survivors.txt").read_text().splitlines() if line.strip()}
-    codes = json.loads(Path("sieve_check3_axes.json").read_text())
+    survivors_none = {line.rsplit(" | ", 1)[0] for line in (HERE / "sieve_seam_survivors.txt").read_text().splitlines() if line.strip()}
+    codes = json.loads((HERE / "sieve_check3_axes.json").read_text())
     print(f"PILOT OF THE MARKER AXIS: the {n_base} machines of pilotseam x {len(MARKER_COMBOS)} marker combinations, constant markers left out = {len(results)} machines;")
     print(f"  floors 2+3 jointly as pilotseam ({', '.join(codes['floor2_kept'] + codes['floor3_kept'])}), {len(LANGUAGES)} languages x F {AXIS_F}.")
     print(f"  Without a marker (pilotseam, sieve_seam_survivors.txt): {len(survivors_none)} of {n_base} pass.")
@@ -1382,7 +1383,7 @@ def report_marker_pilot(results: list[dict], n_base: int, seconds: float, worker
         print(f"    {combo[0]:10} {combo[1]:12} {len(passed):3} of {len(rs)} = {len(passed) / len(rs):5.1%}   {kept:3} of {len(survivors_none)}   {new:3}   " + ", ".join(f"{c} {n}" for c, n in fails.most_common(4)))
     any_combo = {r["base"] for r in results if r["passed"]}
     print(f"\n  machines passing with SOME marker combination: {len(any_combo)} of {n_base} ({len(any_combo - survivors_none)} not passing without a marker)")
-    Path("sieve_marker_survivors.txt").write_text("\n".join(f"{r['machine']} | {r['at']}" for r in results if r["passed"]) + "\n")
+    (HERE / "sieve_marker_survivors.txt").write_text("\n".join(f"{r['machine']} | {r['at']}" for r in results if r["passed"]) + "\n")
     print(f"  survivors listed in sieve_marker_survivors.txt ({sum(r['passed'] for r in results)})")
 
 

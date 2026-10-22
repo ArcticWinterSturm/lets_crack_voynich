@@ -58,3 +58,15 @@ def test_targets_travel_with_the_scripts(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     assert sieve_grammar.TARGETS.parent.name == "scripts" and sieve_grammar.TARGETS == sieve_targets.OUT
     assert set(sieve_grammar.load_targets()["targets"]) >= {"M1", "M4", "M27x"}
+
+
+def test_no_sieve_script_reads_a_stage_file_relative_to_the_working_directory():
+    import re
+    import sieve_grammar
+    from pathlib import Path
+
+    for name in ("sieve_grammar.py", "sieve_readback.py", "sieve_axes.py", "sieve_pool.py"):
+        text = (sieve_grammar.HERE / name).read_text()
+        assert not re.search(r'Path\("sieve_[^"]*"\)\.read_text', text), name
+    for name in ("sieve_check.json", "sieve_check3.json", "sieve_check3_axes.json", "sieve_pilot_survivors.txt", "sieve_seam_survivors.txt"):
+        assert (sieve_grammar.HERE / name).exists(), name
