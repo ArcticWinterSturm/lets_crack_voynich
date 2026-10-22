@@ -13,6 +13,9 @@
 #   status   reads = luští, control = kontrola, old = staré / uzavřené, nehodnotí se
 #   note     volitelné, pro člověka
 #   numbers  true = dashboard čte z checkpointů aktivní rodiny souhrnná čísla
+#   remotefox  volitelné, česky: co k mechanismu rodiny řekl RemoteFox (s datem)
+#   agent    volitelné, česky: co doplnil agent, vynutil kód nebo předepsalo zadání (s commitem nebo datem);
+#            co je tady, je osa hledání, ne pevná volba, a verdikt rodiny platí jen pro ni
 # Jméno, které nesedí na žádný vzor, dashboard ukáže nahoře jako "unregistered family".
 
 # --- hrubá síla (lamac_hruba.py): tag = čtení + skóre s2 + cap, nepovinně pravidlo otáčení ---
@@ -34,6 +37,8 @@ title = "hruba s3c · prevring · row+ring4_sign"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, ring 4's one-unit items for the rest (aiin, ar, s); every place an alternative), both senses of the row"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
+agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
 note = "Tag prevring_k0[_rev]_inrowring4sign_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
@@ -44,6 +49,8 @@ title = "hruba s3c · prevring · row+ring4_any"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, every unit of ring 4's items for the rest; every place an alternative), both senses of the row"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
+agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
 note = "Tag prevring_k0[_rev]_inrowring4any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
@@ -54,6 +61,8 @@ title = "hruba s3c · prevring · row+ring3_any"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, every unit of ring 3's items for the rest; every place an alternative), both senses of the row"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
+agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
 note = "Tag prevring_k0[_rev]_inrowring3any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
@@ -64,6 +73,8 @@ title = "hruba s3c · prevring · row+ring1_any"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, every unit of ring 1's items for the rest; every place an alternative), both senses of the row"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
+agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
 note = "Tag prevring_k0[_rev]_inrowring1any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
@@ -74,6 +85,8 @@ title = "hruba s3c · prevring · ring4_sign"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (ring 4's one-unit items for every unit; every place an alternative), both senses of the row"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
+agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
 note = "Tag prevring_k0[_rev]_inring4sign_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
@@ -84,6 +97,8 @@ title = "hruba s3c · prevring · row_hook3+11"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (the row, a bare s on the places of r (3 and 11; the hook r/s); every place an alternative), both senses of the row"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
+agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
 note = "Tag prevring_k0[_rev]_inrowhook311_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
@@ -94,6 +109,8 @@ title = "hruba s3c · indicator · step 0"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, 0 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k0_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -104,6 +121,8 @@ title = "hruba s3c · indicator · step 0 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, 0 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k0_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -114,6 +133,8 @@ title = "hruba s3c · indicator · step +1"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +1 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k1_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -124,6 +145,8 @@ title = "hruba s3c · indicator · step +1 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +1 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k1_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -134,6 +157,8 @@ title = "hruba s3c · indicator · step −1"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −1 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km1_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -144,6 +169,8 @@ title = "hruba s3c · indicator · step −1 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −1 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km1_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -154,6 +181,8 @@ title = "hruba s3c · indicator · step +2"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +2 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k2_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -164,6 +193,8 @@ title = "hruba s3c · indicator · step +2 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k2_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -174,6 +205,8 @@ title = "hruba s3c · indicator · step −2"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −2 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km2_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -184,6 +217,8 @@ title = "hruba s3c · indicator · step −2 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km2_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -194,6 +229,8 @@ title = "hruba s3c · indicator · step +3"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +3 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k3_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -204,6 +241,8 @@ title = "hruba s3c · indicator · step +3 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +3 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k3_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
@@ -244,6 +283,8 @@ title = "hruba s3 · prev word · step 0"
 description = "brute force s3, last unit of the previous word sets the turn, step 0"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_k0_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
 numbers = true
 
@@ -254,6 +295,8 @@ title = "hruba s3 · prev word · step 0 · rev"
 description = "brute force s3, last unit of the previous word sets the turn, step 0, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_k0_rev_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
 numbers = true
 
@@ -264,6 +307,8 @@ title = "hruba s3 · prev word · step +1"
 description = "brute force s3, last unit of the previous word sets the turn, step +1"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_k1_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
 numbers = true
 
@@ -274,6 +319,8 @@ title = "hruba s3 · prev word · step +1 · rev"
 description = "brute force s3, last unit of the previous word sets the turn, step +1, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_k1_rev_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
 numbers = true
 
@@ -284,6 +331,8 @@ title = "hruba s3 · prev word · step −1"
 description = "brute force s3, last unit of the previous word sets the turn, step −1"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_km1_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
 numbers = true
 
@@ -294,6 +343,8 @@ title = "hruba s3 · prev word · step −1 · rev"
 description = "brute force s3, last unit of the previous word sets the turn, step −1, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_km1_rev_nsh_s18; score s3 ranked by the gain over the same program on the shuffled words, 18 pages, cap 1."
 numbers = true
 
@@ -314,6 +365,8 @@ title = "hruba s3 · indicator · step 0"
 description = "brute force s3, the line's first unit sets the turn, 0 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k0_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -324,6 +377,8 @@ title = "hruba s3 · indicator · step 0 · rev"
 description = "brute force s3, the line's first unit sets the turn, 0 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k0_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -334,6 +389,8 @@ title = "hruba s3 · indicator · step +1"
 description = "brute force s3, the line's first unit sets the turn, +1 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k1_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -344,6 +401,8 @@ title = "hruba s3 · indicator · step +1 · rev"
 description = "brute force s3, the line's first unit sets the turn, +1 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k1_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -354,6 +413,8 @@ title = "hruba s3 · indicator · step −1"
 description = "brute force s3, the line's first unit sets the turn, −1 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km1_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -364,6 +425,8 @@ title = "hruba s3 · indicator · step −1 · rev"
 description = "brute force s3, the line's first unit sets the turn, −1 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km1_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -374,6 +437,8 @@ title = "hruba s3 · indicator · step +2"
 description = "brute force s3, the line's first unit sets the turn, +2 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k2_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -384,6 +449,8 @@ title = "hruba s3 · indicator · step +2 · rev"
 description = "brute force s3, the line's first unit sets the turn, +2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k2_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -394,6 +461,8 @@ title = "hruba s3 · indicator · step −2"
 description = "brute force s3, the line's first unit sets the turn, −2 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km2_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -404,6 +473,8 @@ title = "hruba s3 · indicator · step −2 · rev"
 description = "brute force s3, the line's first unit sets the turn, −2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km2_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -414,6 +485,8 @@ title = "hruba s3 · indicator · step +3"
 description = "brute force s3, the line's first unit sets the turn, +3 clicks per word"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k3_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -424,6 +497,8 @@ title = "hruba s3 · indicator · step +3 · rev"
 description = "brute force s3, the line's first unit sets the turn, +3 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "reads"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k3_rev_nsh_s18; score s3 ranked by min(gain, gain over the same program on the shuffled words), 18 pages, cap 1."
 numbers = true
 
@@ -494,6 +569,8 @@ title = "hruba · indicator · step −2"
 description = "brute force, indicator sets the turn, -2 clicks per word"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km2; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -504,6 +581,8 @@ title = "hruba · indicator · step −2 · rev"
 description = "brute force, indicator sets the turn, -2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km2_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -514,6 +593,8 @@ title = "hruba · indicator · step −1"
 description = "brute force, indicator sets the turn, -1 click per word"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km1; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -524,6 +605,8 @@ title = "hruba · indicator · step −1 · rev"
 description = "brute force, indicator sets the turn, -1 click per word, row counted backwards"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_km1_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -534,6 +617,8 @@ title = "hruba · indicator · step 0"
 description = "brute force, indicator sets the turn, 0 clicks per word"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k0; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -544,6 +629,8 @@ title = "hruba · indicator · step 0 · rev"
 description = "brute force, indicator sets the turn, 0 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k0_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -554,6 +641,8 @@ title = "hruba · indicator · step +1"
 description = "brute force, indicator sets the turn, +1 click per word"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k1; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -564,6 +653,8 @@ title = "hruba · indicator · step +1 · rev"
 description = "brute force, indicator sets the turn, +1 click per word, row counted backwards"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k1_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -574,6 +665,8 @@ title = "hruba · indicator · step +2"
 description = "brute force, indicator sets the turn, +2 clicks per word"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k2; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -584,6 +677,8 @@ title = "hruba · indicator · step +2 · rev"
 description = "brute force, indicator sets the turn, +2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k2_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -594,6 +689,8 @@ title = "hruba · indicator · step +3"
 description = "brute force, indicator sets the turn, +3 clicks per word"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k3; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -604,6 +701,8 @@ title = "hruba · indicator · step +3 · rev"
 description = "brute force, indicator sets the turn, +3 clicks per word, row counted backwards"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag ind_k3_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -614,6 +713,8 @@ title = "hruba · indicator · other steps"
 description = "brute force, indicator sets the turn (other steps)"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
+agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
 note = "Tag segment ind or indword with a step or a variant the rows above do not name. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -624,6 +725,8 @@ title = "hruba · prev word · step −1"
 description = "brute force, last unit of the previous word sets the turn, step -1"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_km1; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -634,6 +737,8 @@ title = "hruba · prev word · step −1 · rev"
 description = "brute force, last unit of the previous word sets the turn, step -1, row counted backwards"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_km1_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -644,6 +749,8 @@ title = "hruba · prev word · step 0"
 description = "brute force, last unit of the previous word sets the turn, step 0"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_k0; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -654,6 +761,8 @@ title = "hruba · prev word · step 0 · rev"
 description = "brute force, last unit of the previous word sets the turn, step 0, row counted backwards"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_k0_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -664,6 +773,8 @@ title = "hruba · prev word · step +1"
 description = "brute force, last unit of the previous word sets the turn, step +1"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_k1; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -674,6 +785,8 @@ title = "hruba · prev word · step +1 · rev"
 description = "brute force, last unit of the previous word sets the turn, step +1, row counted backwards"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag prevword_k1_rev; cap 1, the manuscript read in the units alphabet. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -684,6 +797,8 @@ title = "hruba · prev word · other steps"
 description = "brute force, last unit of the previous word sets the turn (other steps)"
 writeup = "hruba_sila"
 status = "old"
+remotefox = "Šev dělá šifra (20. 10.): stav slova dává konec slova před ním."
+agent = "Poslední jednotka hledaná jen na řadě sedmnácti, jednotka mimo řadu (s, rodina a, lavice) kolem nepohne, pevný krok k: agent 20. 10. 01:21 (21084aff) jako kopie Albertiho indikátoru, wheel_programs umí otočení jen jako místo řady. RemoteFox 22. 10.: „já ho rozhodně neřekl“; s i rodina a na kole jsou."
 note = "Tag segment prevword with a step the rows above do not name. Closed 20 Oct 2026: score s2 does not see a cipher the program writes only in part, so the result is weak and rules nothing out (FAKTA I140)."
 numbers = true
 
@@ -1129,6 +1244,8 @@ title = "solver kolo · soft wheel HMM"
 description = "soft constraint solver over the wheel: a hidden position on ring 2 under every word, step k a word, the frames bound to the wheel (scripts/solver_kolo.py)"
 writeup = ""
 status = "reads"
+remotefox = "Popsat, co je v textu, jako omezení, pustit to nad kolem a nechat vypadnout konfiguraci (21. 10.); constraint má zúžit hrubou sílu z let na dny, pohyb se má najít, ne předepsat (22. 10.)."
+agent = "Skrytá poloha = 68 míst řady, pohyb krok k po slově s resetem na řádku předepsalo zadání agentovi (21. 10.), ne RemoteFox; emise vázané na řadu a prstence 1, 3, 4. Naučený pohyb dělá rodina solvermotion."
 note = "Real wheel against 19 shuffled wheels and the nulls holding the seam and the place in the line; the plant checked first (data/solver_kolo_check_run.txt)."
 
 [[family]]

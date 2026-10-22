@@ -385,6 +385,13 @@ def test_registry_takes_a_description(tmp_path):
     assert lamac_dashboard.load_registry.__wrapped__(path)["a"].description == "the long a"
 
 
+def test_registry_keeps_what_remotefox_said_apart_from_what_an_agent_added(tmp_path):
+    path = tmp_path / "rodiny.toml"
+    path.write_text('[[family]]\nid = "a"\npattern = "^a"\ntitle = "a"\nstatus = "old"\nremotefox = "the seam"\nagent = "row only"\n')
+    family = lamac_dashboard.load_registry.__wrapped__(path)["a"]
+    assert (family.remotefox, family.agent) == ("the seam", "row only")
+
+
 def test_registry_with_an_unknown_field_a_repeated_id_or_a_bad_status_fails_loud(tmp_path):
     head = 'id = "a"\npattern = "^a"\ntitle = "a"\nstatus = "old"\n'
     for text, error in ((head + 'colour = "red"\n', "unknown fields"), (f"[[family]]\n{head}\n[[family]]\n{head}", "listed twice"), (head.replace("old", "maybe"), "status")):

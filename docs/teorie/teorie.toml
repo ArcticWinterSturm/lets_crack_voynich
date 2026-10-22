@@ -1,0 +1,519 @@
+# Rejstřík teorií o šifře, kole a čtení rukopisu: řádek = jedna teorie. Popis polí v README.md vedle.
+# Naplněno 22. 10. 2026 z triáže TODO (TODO.md a docs/archiv/TODO_2026-10-13.md) a z FAKTA I143 až I154.
+# Pořadí: nahoře co je otevřené a rovnou čte nebo zúží prostor hrubé síly, pak zkoušené, pak parametry čtení.
+
+# --- otevřené: nezkoušeno, zkoušeno blbě, běží ---
+
+[[teorie]]
+id = "indikator_krok"
+text = "První jednotka řádku nastaví kolo (místo v řadě prstence 2), po každém slově se kolo posune o pevné k."
+kdo = "oba"
+stav = "zkouseno_blbe"
+verdikt = "skóre s2 slabé (nejlépe +0,16), rukopis s3b nikdy neběžel; kontrola s3b prošla"
+fakta = "I140, I141"
+osa = "A, D, L"
+poznamka = "RemoteFox 6. 10.: řada se nastaví podle prvního písmene řádku; pevné k po slově, vstup jen v řadě a přeskočení řádku bez indikátoru doplnil kód (21084aff). s3c indikátor (~10 800 úloh) čeká na řadě. Rovnou čte."
+
+[[teorie]]
+id = "otoceni_po_pismenu"
+text = "Kolo se posune po každém napsaném písmenu, ne po slově."
+kdo = "RemoteFox"
+stav = "bezi"
+verdikt = "v hrubé síle nikdy; síto se stavem (I128) kontrolou neprošlo; Rosetta (I129) jen nápis f66r"
+fakta = "I128, I129"
+osa = "D"
+poznamka = "Solver s naučeným pohybem (M3 = pohyb mezi jednotkami) běží 22. 10. Celá rodina programů hrubé síly."
+
+[[teorie]]
+id = "pohyb_se_uci"
+text = "Pohyb kola mezi slovy a znaky se z textu naučí (tabulka posunů), místo aby ho někdo předepsal."
+kdo = "RemoteFox"
+stav = "bezi"
+verdikt = ""
+fakta = ""
+osa = "D, E"
+poznamka = "RemoteFox 22. 10.: „chci něco co najde jak to má vypadat a ten constraint měl snížit bruteforce space z let na dny“. scripts/solver_kolo_motion.py: M1 jedna tabulka, M2 podle poslední jednotky slova před, M3 mezi jednotkami."
+
+[[teorie]]
+id = "napis_f66r_substituce"
+text = "Nápis latinkou na f66r (`u en mue clef`) složí kolo, když se na výstupu smí znak nahradit partnerem z párů značek prstenců 1 a 3."
+kdo = "oba"
+stav = "bezi"
+verdikt = "ve čtení před kanonem 0 z 5 879 328 konfigurací, slabé"
+fakta = "I150"
+osa = "F, I"
+poznamka = "Latinské čtení nápisu a prstence 1 a 3 jako přepisovací pravidla jsou jeho hypotézy; přesný CSP a tabulku 12 dvojic doplnil kód. Přepočet v kanonu s tolerancí jedné písařské chyby (kostra_p4c) běží. Rosetta = rovnou klíč."
+
+[[teorie]]
+id = "ridka_sifra"
+text = "Pravý program píše jen 20 až 40 % kusů (pokrytí pod 0,4), zbytek jsou cizí kusy."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "J"
+poznamka = "Slepá skvrna přesně v profilu rukopisu (turn_cover 0,14 až 0,19). s3c stránka cov20to40 (~4 500 úloh) čeká na řadě; prevword komplement (~4 dny) nezadán."
+
+[[teorie]]
+id = "homofony"
+text = "Písmeno má víc položek kola a písař je střídá (`cap2`)."
+kdo = "oba"
+stav = "zkouseno_blbe"
+verdikt = "řadí se jen cap1 podle čísel s2; homofonní plant s3b +0,145, těsně pod prahem"
+fakta = "I143"
+osa = "H"
+poznamka = "Buňka klíče je znak, homofony jsou v kole zabudované (RemoteFox 20. 10., skill voynich, kanon bod 5); dvě položky na písmeno doplnil kód. Bez nich může hrubá síla pravý program minout."
+
+[[teorie]]
+id = "first1_last1"
+text = "Písař vezme z položky jen první nebo poslední znak (programy `first1`, `last1`)."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "B, F"
+poznamka = "V kostře běžela zařízení copy3first1/last1 pod mírou v2 (staženo N19 až N22). Levné, člověkem dělatelné kroky."
+
+[[teorie]]
+id = "stroj_podle_teorie"
+text = "Latinka na řadě sedmnácti → položka prstence 4 → prstenec 3 nebo 1, kolo otočené na stránku nebo řádek."
+kdo = "RemoteFox"
+stav = "zkouseno_blbe"
+verdikt = "kontrola prošla, ale čtení lines.GLYPHS nad EVA"
+fakta = "I123"
+osa = "A, B, D"
+poznamka = "HYPOTEZY: neměřeno; jestli jsou programy o2_v13 v seznamu hrubé síly, není doloženo."
+
+[[teorie]]
+id = "klic_podle_stavu"
+text = "Každý stav (třída slova, část řádku, znak před, místo ve slově, stránka) má vlastní záměnu."
+kdo = "agent"
+stav = "zkouseno_blbe"
+verdikt = "lavice čtené jako znaky, bez prohození dvou písmen"
+fakta = "I36, I113, I115, I117"
+osa = "H, G"
+poznamka = "Čte rovnou; část pokrývá prevword."
+
+[[teorie]]
+id = "pary_znacek_prepis"
+text = "Páry značek a úhly kola jsou přepisovací pravidla (`o d` = `o` → `d`; položka ↔ řada nad ní)."
+kdo = "RemoteFox"
+stav = "zkouseno_blbe"
+verdikt = "lamač před opravou 15. 10., bez kontroly, čtení nad EVA"
+fakta = "I114, I116"
+osa = "F"
+poznamka = "Prstence 1 a 3 jako rewrite rules = jeho hypotéza v analýze kola. Malé (250 řádků × 150 000 tahů)."
+
+[[teorie]]
+id = "inverze_substituci"
+text = "Co pravidlo kola nahradilo, v textu není; páry, nikdy jeden znak."
+kdo = "RemoteFox"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "F, H"
+poznamka = "RemoteFox 11. 10. Díra v knize určí stranu páru = zúží klíč."
+
+[[teorie]]
+id = "rada_abeceda_zobacek"
+text = "Řada je abeceda s otáčením; zobáček `v` prstence 4 jako nastavení; čtení od 4. prstence."
+kdo = "oba"
+stav = "zkouseno_blbe"
+verdikt = "čtení nad EVA"
+fakta = "I93, I109"
+osa = "A, L"
+poznamka = "Čtení od 4. prstence a zobáček jako poloha: RemoteFox 11. 10. 7 040 hypotéz, levné."
+
+[[teorie]]
+id = "nastav_znakem"
+text = "Kolo se nastaví podle znaku (před řádkem, ve sloupci f49v nebo f66r) a čte se slovo vedle."
+kdo = "agent"
+stav = "zkouseno_blbe"
+verdikt = "čtení nad EVA"
+fakta = "I100"
+osa = "D, E"
+poznamka = "825 teorií, levné."
+
+[[teorie]]
+id = "jadro_slabika"
+text = "Jádro slova je slabika nebo dvě písmena, rám je stav (`cap2`, `unit`, `frame`)."
+kdo = "agent"
+stav = "zkouseno_blbe"
+verdikt = "kontrola neprošla: skóre preferuje klíč zhroucený na častá písmena"
+fakta = ""
+osa = "C, G"
+poznamka = "Varianta cap1 (jádro = jedno písmeno) je zkoušená zvlášť (I149)."
+
+[[teorie]]
+id = "pocet_e_krok"
+text = "Pohyb kola dává text: počet `e` ve slově je krok nebo poloha."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "D"
+poznamka = "Pokus 28 zkoušel jen jednu abecedu, kontrola vyšla na 5 %. Dává konkrétní pravidlo otáčení do hrubé síly."
+
+[[teorie]]
+id = "kostra_druha_vlna"
+text = "Kostra kola se stavem na celé mřížce: podoba A, skupiny 1 až 4, kroky 5 až 16, švy 0,8 a 0,6, sloučení p/f a r/s, 19 nul; patro 5 se žíhaným klíčem."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I144"
+osa = "B, D, E, F"
+poznamka = "Zapsáno 20. 10. na jeho pokyn. p2v3 doběhl „nic“, ale s vadou zarovnání → slabé; p2v4 a p3v4 čekají za indikátorem s3c. Patro 3 čte latinku."
+
+[[teorie]]
+id = "kostra_word"
+text = "Kostra kola, skupina `word` (jednotka otevřeného textu = slovo)."
+kdo = "agent"
+stav = "zkouseno_blbe"
+verdikt = "kontrola nepřečte nic (bity 0, pokrytí 0); 298 dílů nic nevylučuje"
+fakta = ""
+osa = "C"
+poznamka = "Příčina neznámá."
+
+[[teorie]]
+id = "rosetta_dva_rezy"
+text = "Rosetta f66r na řezech 23+12 a 23+34; otočení po řádcích f66r."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I129"
+osa = "E"
+poznamka = "Řez 2/3 jistý, druhý 1/2 nebo 3/4 (RemoteFox 14. 10., papírový model); I129 a studie c jen řez 2/3. Rosetta = rovnou klíč."
+
+[[teorie]]
+id = "napis_bez_samohlasek"
+text = "Nápis f66r bez samohlásek (`n m clf`) a tiché sady písmen."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I132"
+osa = "K"
+poznamka = "I132 jen sada samohlásek, plant 5,8 proti 3,55 znaku na slovo."
+
+[[teorie]]
+id = "krok_rada_k13"
+text = "Mezi slovy se kolo posune o 13 míst po řadě (skrytá poloha ho bere ve všech rukou)."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I146"
+osa = "D"
+poznamka = "Pod nulou, která drží šev i řádek, neměřeno. Solver B vrací nejlepší k 34 i u zamíchaných kol (vlastnost řady 4 × 17)."
+
+[[teorie]]
+id = "polohy_vnitrniho_kola"
+text = "Vnitřní kolo má pár pevných poloh (64°, 107,8°, 157°; `daiin otey` pod `daiir otey`)."
+kdo = "agent"
+stav = "zkouseno_blbe"
+verdikt = "počty v EVA bez kontroly; žádná poloha nevyskočí"
+fakta = ""
+osa = "E, L"
+poznamka = "Pokus 15, hypotéza 12. Pár pevných startů místo 68."
+
+[[teorie]]
+id = "ustaleny_zacatek"
+text = "Ustálený začátek `daiin otey ofchey` (kolo, f66r.50, f86v5.7) je známé nastavení kola (crib)."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "L"
+poznamka = "Kotva startu."
+
+[[teorie]]
+id = "sev_pootoceni_prstencu"
+text = "Šev je pootočení prstenců: místo poslední jednotky na prstenci určí první jednotku dalšího slova; u ruky 1 krok o dvě po prstenci 4."
+kdo = "agent"
+stav = "zkouseno_blbe"
+verdikt = "v abecedě kola nic (p proti přeházeným kolům 0,13 až 0,99), ale bez zasazené kontroly"
+fakta = "I75, I80, I81, I154"
+osa = "A, D"
+poznamka = "I75/I81 původně v EVA; I154 je přepočet v kanonu."
+
+[[teorie]]
+id = "kolo_jako_schema"
+text = "f57v dává jen stavbu (17 poloh, 4 čtvrtiny); obsah prstenců je ukázka, skutečný obsah se učí z textu."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "B"
+poznamka = "Mění celý prostor (kolo by se učilo, ne bralo)."
+
+[[teorie]]
+id = "ctvrtina_prepinac_kt"
+text = "Prostředek čtvrtiny je přepínač `k`/`t` a `p`/`f`."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I96"
+osa = "I"
+poznamka = "I96 ukazuje jen, že `t` přibývá ke konci řádku."
+
+[[teorie]]
+id = "znacka_jako_stav"
+text = "Jednotka je dvojice (značka, bucket); značka nese stav."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "G"
+poznamka = ""
+
+[[teorie]]
+id = "odkud_q"
+text = "Odkud bere písař `q` na začátku slova a dalších 21 pravidel textu, která na kole nejsou."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I152"
+osa = "F, J"
+poznamka = "Mez programů. Síto strojů (I152): gramatika nedosáhne podílu `q` na začátku slova."
+
+[[teorie]]
+id = "v_hvezdicka"
+text = "`v` na kole je hvězdička, vsuvka nebo oddělovač (`v r` = cokoliv na `-r`)."
+kdo = "RemoteFox"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "I"
+poznamka = "RemoteFox 9. 10. Jen čtení kola."
+
+[[teorie]]
+id = "slevani_stepeni"
+text = "Znak se slévá nebo štěpí na 0 až 3 písmena."
+kdo = "agent"
+stav = "zkouseno_blbe"
+verdikt = "čtení před kanonem"
+fakta = "I115"
+osa = "C"
+poznamka = "Jako volnost luštiče."
+
+[[teorie]]
+id = "page_key"
+text = "Každá stránka má vlastní klíč (jazykový soudce)."
+kdo = "agent"
+stav = "zkouseno_blbe"
+verdikt = "kontrola neprošla (5,95 bitu proti 3,06)"
+fakta = ""
+osa = "E, H"
+poznamka = ""
+
+[[teorie]]
+id = "konec_radku_am"
+text = "Na konci řádku se znak zaměňuje (`-am`)."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "A30"
+osa = "J"
+poznamka = "Z počtů nejde."
+
+[[teorie]]
+id = "popisky_klic_slova"
+text = "Popisky mají klíč měnící celé slovo; názvy a zodiak hrubou silou volnějším zápisem."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I29"
+osa = "C, H"
+poznamka = "Jen jako crib; v abecedě kola to nikdo nezkoušel."
+
+[[teorie]]
+id = "pismeno_na_slovo"
+text = "Písmeno na slovo: symbol ze tří rysů, výběr podle slova před; tabulka po arších, nuly nad 50 %."
+kdo = "agent"
+stav = "zkouseno_blbe"
+verdikt = "v EVA"
+fakta = "F24, F27"
+osa = "C"
+poznamka = "Audit ho řadí mimo axiom."
+
+[[teorie]]
+id = "mimo_kolo_ostatni"
+text = "Mřížka mimo test periody, řídká šifra s přeskokem podle slova (kralyk), hesla ve zkratce."
+kdo = "agent"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = ""
+poznamka = "Mimo kolo; hesla ✖ slabě, v EVA. Návrhy kolegy kralyka v docs/hypotezy_agenti/."
+
+[[teorie]]
+id = "sito_stroju"
+text = "Síto nutných podmínek nad gramatikou strojů (vstup, pohyb, úprava, výstup, otočení) zúží prostor hrubé síly."
+kdo = "oba"
+stav = "bezi"
+verdikt = "patra 1 a 2 propustí 21,6 %; patro 3 vyřadí 150 ze 150 (`q` na začátku slova, hapaxy)"
+fakta = "I152"
+osa = "A, B, D, F, J"
+poznamka = "Cíl síta je jeho (22. 10.); gramatika a podmínky M1 až M27 jsou agentovy (katalog podmínek). Zjištění o mechanismu, ne o programech; model písaře pro patro 3 se dělá."
+
+[[teorie]]
+id = "prevring"
+text = "Kolo se otočí podle poslední jednotky předchozího slova vyhledané na prstenci 1, 3, 4 (nebo s háčkem `r`/`s`), každé místo jako alternativa."
+kdo = "oba"
+stav = "zkouseno_blbe"
+verdikt = "kontrola 3 ze 4 plantů rank 1; skóre s3c na rukopisu změří jen 4 z 1 119 programů, nerozhodnuto"
+fakta = "I153"
+osa = "A, D"
+poznamka = "RemoteFox 22. 10.: vstup na prstenci 4, kde je `s`, výstup přes řadu. Zaparkováno, dokud skóre neumí změřit; otáčení podle napsaného znaku řeší solver pohybu."
+
+# --- zkoušené: verdikt na prošlé kontrole a čtení podle kanonu ---
+
+[[teorie]]
+id = "otoceni_na_stranku"
+text = "Kolo se otočí jednou na stránku."
+kdo = "RemoteFox"
+stav = "zkouseno"
+verdikt = "ne (s3b, cap1, pokrytí ≥ 0,4); verdikt bez nuly s3b nic nečte"
+fakta = "I143, I148"
+osa = "D"
+poznamka = "RemoteFox 6. 10.: „po stránkách nebo něčem takovém“. Homofony a pokrytí 0,2 až 0,4 neprohledané (řádky homofony, ridka_sifra)."
+
+[[teorie]]
+id = "prevword"
+text = "Kolo se otočí podle posledního znaku předchozího slova (šev dělá šifra)."
+kdo = "oba"
+stav = "zkouseno"
+verdikt = "nic nečte (s3b; čtení proti zamíchaným slovům a π-nula míst řady)"
+fakta = "I148"
+osa = "A, D"
+poznamka = "Šev dělá šifra: RemoteFox 20. 10. Hledání posledního znaku jen na řadě sedmnácti (s a rodina a kolem nepohnou) doplnil agent 20. 10. 01:21 (21084aff) jako kopii Albertiho indikátoru; RemoteFox: „já ho rozhodně neřekl“. Verdikt platí jen pro vstup na řadě; jiné vstupy = prevring."
+
+[[teorie]]
+id = "krok_k_po_slove"
+text = "Pod každým slovem stojí poloha na kole posouvaná o pevné k po slově, s resetem na řádku; rámy slov ukazují, co tam na kole stojí."
+kdo = "agent"
+stav = "zkouseno"
+verdikt = "ne; stopa v ruce 2 (náskok 0,003 až 0,010 bitu na slovo) se s hlavou ze švu nezopakovala"
+fakta = "I147"
+osa = "D, G"
+poznamka = "Constraint solver je jeho nápad (21. 10.), krok k po slově předepsalo zadání, ne RemoteFox; kontrola projde při F 0,5, při F 0,3 ne."
+
+[[teorie]]
+id = "ram_stav_cap1"
+text = "Rám slova je stav kola, jádro je jedno písmeno otevřeného textu pevným klíčem (`cap1`)."
+kdo = "oba"
+stav = "zkouseno"
+verdikt = "ne v 9 jazycích"
+fakta = "I149"
+osa = "G, H"
+poznamka = "Rámy kolem jednoho jádra (`o…od`, `l…ol`) jsou hypotéza z analýzy kola; rodinu navrhl agent, RemoteFox schválil („pusť ten svůj nápad“)."
+
+[[teorie]]
+id = "krok_plus1_rada"
+text = "Přední jednotky sousedních slov stojí o krok +1 po řadě."
+kdo = "agent"
+stav = "zkouseno"
+verdikt = "ne"
+fakta = "I146"
+osa = "D"
+poznamka = "Skrytá poloha k = 13 nerozhodnuto (řádek krok_rada_k13)."
+
+[[teorie]]
+id = "sev_tabulka_prechodu"
+text = "Tabulka švu je tabulka přechodů kola; skupiny značek prstenců 1 a 3 jsou políčka švu."
+kdo = "RemoteFox"
+stav = "zkouseno"
+verdikt = "platí, 12 ze 14 skupin; v abecedě kola 13 z 15 silných švů zůstalo"
+fakta = "I90, I145"
+osa = "A"
+poznamka = "RemoteFox 20. 10.: šev šifra nesmazala, protože ho vytváří."
+
+[[teorie]]
+id = "sev_filtr_programu"
+text = "Šev jako tvrdá podmínka na programy kola bez klíče vyřadí programy, které ho nenapíšou."
+kdo = "agent"
+stav = "zkouseno"
+verdikt = "nezúží nic; šev nese klíč, ne tabulka programu"
+fakta = "I151"
+osa = "A"
+poznamka = "Prototyp, ne zasazená kontrola v plné síle; 38 % dvojic švu končí jednotkou mimo řadu sedmnácti."
+
+[[teorie]]
+id = "kostra_p2v3_zarizeni"
+text = "Kostra, patro 2, zařízení `k2c23copy4wholernearest`, skupiny 2 až 4."
+kdo = "agent"
+stav = "zkouseno"
+verdikt = "ne (p 0,83)"
+fakta = "I144"
+osa = "B, D"
+poznamka = "Jedno zařízení, malá mřížka; zbytek p2v3 slabý (vada zarovnání), nahrazuje p2v4."
+
+[[teorie]]
+id = "stateful_wheel_f66r"
+text = "Kolo, které se otáčí během psaní (77 pravidel po písmenu, 145 po slově), složí z latinky nápis nad ní na f66r."
+kdo = "oba"
+stav = "zkouseno"
+verdikt = "ne: 0 zásahů, řez 2/3, klíč písmeno → položka"
+fakta = "I129"
+osa = "D, E"
+poznamka = "Podmíněno tím, že `u en mue clef` je otevřený text nápisu."
+
+[[teorie]]
+id = "hole_c_lavice"
+text = "Holé `c` přepisu není `e`, je to načatá lavice kolem vysokého znaku."
+kdo = "agent"
+stav = "zkouseno"
+verdikt = "platí (profil nejblíž lavici s `t`)"
+fakta = "I111"
+osa = "I"
+poznamka = "Pro kolo (místo 16) sedí `e`, pro text ne."
+
+[[teorie]]
+id = "k_neni_t"
+text = "`k` a `t` jsou dvě písmena (volba jde po řádku), ne volný tvar."
+kdo = "RemoteFox"
+stav = "zkouseno"
+verdikt = "platí"
+fakta = "I96, I106"
+osa = "I"
+poznamka = "RemoteFox 19. 10.: „nevím jestli ckh a cth jsou to samý“; kolo má `k` na místě 7 a `t` na místě 11."
+
+# --- parametry čtení (každý zmenší volnost luštiče) ---
+
+[[teorie]]
+id = "cteni_lavice_srd"
+text = "Lavice se `s`/`r`/`d` se čte jedním z 2 až 5 čtení (`see`, `dee`, `ese`, `ede`, `ere`), ne všemi devíti."
+kdo = "RemoteFox"
+stav = "zkouseno_blbe"
+verdikt = "měřeno zčásti; zúžení na 2 až 5 čtení nikdo nezkusil"
+fakta = "I106, I107"
+osa = "I"
+poznamka = "RemoteFox 20. 10.: `eye` skoro jistě ne, nejlíp `see`/`dee`."
+
+[[teorie]]
+id = "ain_aiin"
+text = "`ain` a `aiin` jsou dva znaky, ne zvyk písaře; patří do rodiny `a` i běh `e` s koncem `s`, `g`, `b`?"
+kdo = "RemoteFox"
+stav = "zkouseno_blbe"
+verdikt = "B4 ze sloučeného čtení, P29 proti"
+fakta = "B4, P29"
+osa = "I"
+poznamka = "RemoteFox 11. 10.: otevřené, jestli čtyři různé znaky, nebo jeden psaný čtyřmi způsoby."
+
+[[teorie]]
+id = "pf_slouceni"
+text = "`p` a `f` jsou jedno písmeno (střídají se na místě 9 řady)."
+kdo = "RemoteFox"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "I"
+poznamka = "RemoteFox: „možná diskutabilní u p/f, kde se střídá v prstenci dva“. V kódu parametr --merge-pf, jako parametr luštění nezkoušeno."
+
+[[teorie]]
+id = "patka_r_s"
+text = "Patka za `o` (`r` proti `s`) nese informaci."
+kdo = "RemoteFox"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "I"
+poznamka = "Přepis ZL `r` a `s` plete (RemoteFox 21. 10., skill voynich, kanon bod 6)."

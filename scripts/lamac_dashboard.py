@@ -101,14 +101,14 @@ SHARDS = re.compile(r"\d+of(\d+)")
 HRUBA_OPTION = re.compile(r"--([a-z-]+) (?!--)(\S+)")
 HRUBA_PLANT = re.compile(r"--plant\b")
 UNREGISTERED = "unregistered: "
-FAMILY_FIELDS = {"id", "pattern", "title", "description", "writeup", "status", "note", "numbers"}
+FAMILY_FIELDS = {"id", "pattern", "title", "description", "writeup", "status", "note", "numbers", "remotefox", "agent"}
 FAMILY_STATUSES = ("reads", "control", "old")
 REGISTRY = FAMILY_DOCS / "rodiny.toml"
 
 
 @dataclass(frozen=True)
 class Family:
-    """One family of the registry docs/rodiny/rodiny.toml: which job names it takes, its short title and the long description shown on hover, its write-up docs/rodiny/<writeup>.md, what it is (reads, control, old), whether its checkpoints carry numbers worth summarising."""
+    """One family of the registry docs/rodiny/rodiny.toml: which job names it takes, its short title and the long description shown on hover, its write-up docs/rodiny/<writeup>.md, what it is (reads, control, old), whether its checkpoints carry numbers worth summarising, and its assumptions: what RemoteFox said (remotefox) apart from what an agent added or the code forced (agent)."""
 
     id: str
     pattern: re.Pattern
@@ -118,6 +118,8 @@ class Family:
     note: str = ""
     numbers: bool = False
     description: str = ""
+    remotefox: str = ""
+    agent: str = ""
 
 
 @dataclass
@@ -242,7 +244,7 @@ def load_registry(path: Path = REGISTRY) -> dict[str, Family]:
     for entry in tomllib.loads(path.read_text(encoding="utf-8"))["family"]:
         if unknown := set(entry) - FAMILY_FIELDS:
             raise ValueError(f"{path}: family {entry.get('id')} has unknown fields {sorted(unknown)}")
-        family = Family(entry["id"], re.compile(entry["pattern"]), entry["title"], entry["status"], entry.get("writeup", ""), entry.get("note", ""), entry.get("numbers", False), entry.get("description", ""))
+        family = Family(entry["id"], re.compile(entry["pattern"]), entry["title"], entry["status"], entry.get("writeup", ""), entry.get("note", ""), entry.get("numbers", False), entry.get("description", ""), entry.get("remotefox", ""), entry.get("agent", ""))
         if family.id in registry:
             raise ValueError(f"{path}: family {family.id} is listed twice")
         if family.status not in FAMILY_STATUSES:

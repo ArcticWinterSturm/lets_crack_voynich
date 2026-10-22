@@ -1,6 +1,6 @@
 # Co dál
 
-Otevřené úkoly v hustém tvaru; plné znění (varianty, návody, zdůvodnění) je v [archivu](docs/archiv/TODO_2026-10-13.md). „T n“ = n-tá odrážka oddílu [Teď](docs/archiv/TODO_2026-10-13.md#ted) v archivu, „N n“ = číslovaný bod za ní; oddíly 1 až 9 mají v archivu stejné nadpisy (např. [4](docs/archiv/TODO_2026-10-13.md#4-zachytne-body-zvenku)). Úklid 17. 10. (hotové body, dlouhá těla): [archiv](docs/archiv/TODO_2026-10-17.md). Hotové pokusy `EXPERIMENTY.md`, změny `ZMENY.md`, hypotézy `HYPOTEZY.md`.
+Otevřené úkoly v hustém tvaru; plné znění (varianty, návody, zdůvodnění) je v [archivu](docs/archiv/TODO_2026-10-13.md). „T n“ = n-tá odrážka oddílu [Teď](docs/archiv/TODO_2026-10-13.md#ted) v archivu, „N n“ = číslovaný bod za ní; oddíly 1 až 9 mají v archivu stejné nadpisy (např. [4](docs/archiv/TODO_2026-10-13.md#4-zachytne-body-zvenku)). Úklid 17. 10. (hotové body, dlouhá těla): [archiv](docs/archiv/TODO_2026-10-17.md). Hotové pokusy `EXPERIMENTY.md`, změny `ZMENY.md`, hypotézy `HYPOTEZY.md`. Teorie o šifře a kole s tím, kdo je řekl, jestli se zkoušely pořádně a s jakým verdiktem: [rejstřík teorií](docs/teorie/README.md) (data v [`teorie.toml`](docs/teorie/teorie.toml)).
 
 ## Kde to stojí
 
