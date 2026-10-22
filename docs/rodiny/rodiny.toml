@@ -1117,6 +1117,15 @@ status = "control"
 note = "A: the plant's lexicon gain over its shuffled words must clear the family x language threshold; B: the plant must beat all 20 permutations (scripts/hruba_family_verdict.py report)."
 
 [[family]]
+id = "solvermotion"
+pattern = '^solvermotion_'
+title = "solver kolo · learned motion"
+description = "the wheel HMM of solver_kolo with the motion between words learned, not prescribed: M1 one shift table, M2 a shift table per last unit of the word before; M3 the motion between units (scripts/solver_kolo_motion.py)"
+writeup = ""
+status = "reads"
+note = "Output is the table of motion; the real wheel against 19 shuffled wheels (M2: the seam null keeps the pair table by construction); the plant checked first (data/solver_kolo_motion_check_run.txt)."
+
+[[family]]
 id = "verdict"
 pattern = '^verdict_[AB]_'
 title = "verdict · s3b families without null"

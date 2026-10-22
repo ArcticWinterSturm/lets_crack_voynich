@@ -304,6 +304,7 @@ FAMILY_SAMPLES = {
     "kolo": ["kolo_shift_step1_line_ofr", "prstenec13_pageline_ofr", "states64_me", "table_r3", "position_latin_nullclasspart_rukopis", "slovo_ofr", "jednotky_ofr", "page_frm"],
     "try": ["try_kostra-gate_20261019T115921_ec60c8", "try"],
     "solverkolo": ["solverkolo_B_standing_h2_0of6"],
+    "solvermotion": ["solvermotion_M2_clean_h2_0", "solvermotion_M3_written_h3_2"],
     "ramstav_check": ["ramstav_check_cap1_latin_plant30"],
     "ramstav": ["ramstav_cap1_latin", "ramstav_frame_oldczech"],
     "verdictg_check": ["verdictg_B_prevword_km1_latin_plantA", "verdictg_B_prevword_k0_rev_frm_plantk3"],
