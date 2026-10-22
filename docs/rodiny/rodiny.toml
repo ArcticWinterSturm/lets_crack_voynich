@@ -1310,3 +1310,14 @@ description = "the top programs of the finished s3b families: A second-stage rea
 writeup = ""
 status = "reads"
 note = "Read with scripts/hruba_family_verdict.py report > data/hruba_family_verdict_run.txt once the controls pass."
+
+[[family]]
+id = "sieve_pool"
+pattern = '^sieve_pool_'
+title = "sieve of machines · every axis, per hand"
+description = "machines of the grammar (program x rule x cell rule x quarter automaton) through floor 1, the readback and floors 2+3 per hand 1, 2, 3, with scribe settings drawn per core (scripts/sieve_pool.py, scripts/sieve_axes.py)"
+writeup = ""
+status = "reads"
+note = "Output is which axis values survive per hand (sieve_pool.py summary); a lower bound, 4 of 672 scribe settings a core. Runs only after the planted-machine check passed (data/sieve_pool_check_run.txt)."
+remotefox = "Nevybírat jednu hypotézu, otestovat všechny jako rodinu v poolu (22. 10.); buňka klíče je znak s víc položkami (20. 10.); střed má čtvrtiny, postavy ukazují a dívají se, nápisy spojují čtvrtiny (12. 10.); chyby jen lokální, kniha se musí dát přečíst (22. 10.); každá ruka mohla mít jiné nastavení i algoritmus (22. 10.)."
+agent = "Následník v grafu čtvrtin = buňka písmene mod počet následníků, start ve čtvrtině 1 (od 309°), zobáček = v prstence 4, výstup arc jako mód výstupu, chyby 4 % napůl špatný kus a chyba opisu, 4 nastavení písaře na jádro (dolní mez), práh čtení zpět TAU 0,10 při výhledu 2 jednotky (agent 22. 10.)."

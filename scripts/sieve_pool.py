@@ -1,0 +1,596 @@
+"""
+The sieve of machines with every axis as a pool family (RemoteFox, 22 Oct 2026: "build something that tests all of
+them, as several families if need be, put it into the pool and learn something"; every scribe may have used his own
+setting and algorithm, so the conditions are judged PER HAND). The machine, readback and targets are sieve_axes.py.
+
+Question  which values of which axes can the mechanism have, per hand: which cores (program x rule x cell x quarter
+          automaton) survive floor 1, the readback and floors 2+3 for hand 1, 2, 3, and with which scribe.
+Floors    in order, the cheapest and most cutting first: floor 1 (static on the program with the core's output
+          control, sieve_grammar.floor1 against the widest hand band), readback (sieve_axes.judge_readback: some of
+          3 keys reads back with amb2 <= 0.10), floors 2+3 per hand (sieve_axes.floors23: SCRIBES_PER_CORE scribe
+          settings drawn from the 672 of sieve_axes.SCRIBES by the core's seed, the same ones for every hand; a hand
+          passes when some setting gives, in some language at some F of (0.14, 0.23, 0.32, 0.41, 0.5), ONE text with every kept
+          condition inside the hand's band). A core that fails a floor is not tried further. Hands 4 and 5 have no
+          targets (544 and 874 words): undecidable, never cut; a hand whose floors 2+3 cut under POWER of the
+          readback survivors is reported as undecidable too.
+Kept      the conditions of floors 2+3 the check kept (data/sieve_pool_check.json); run refuses without a passed check.
+Space     a preset of SPACES: program lengths x rules (driver x k; l3k5 only k 0, 1, 3, 6, 10, the places of o l r k t
+          on the row, row_shift_geometry.py) x cell/automaton (sieve_axes.automata: 4 without an
+          automaton, 4 graphs x 3 triggers x 3 controls x 3 cell rules with one). The cores are visited in an affine
+          permutation of their index, so the first shards are a uniform sample and the summary is valid at any point.
+Check     (check) planted machines over every value of every new axis (cell, graph, trigger, control, in and out ring,
+          out mode arc, every driver, every marker setting, null, state, q, unit C), each a readable machine: floor 1
+          against its own M19/M22; readback in >= 95 % of SEEDS seeds; floors 2+3 against the plant's OWN text (its hand's
+          shape, its scribe, F drawn in [0.14, 0.5], a language drawn) +- tol: per condition P(pass) over DRAWS draws
+          (a fresh key in the plant's own language and 2 drawn ones x 5 F; the pool scans all 9, so this is stricter); a condition stays when every plant passes >= 95 %, then
+          while some plant's joint P(pass) is under 95 % the condition whose removal raises the lowest joint most is
+          dropped (sieve_grammar.check3). Negative control: a garbled machine (every cell a random o/l/d string) must
+          fail the readback. Errors only local (sieve_axes).
+Summary   (summary) the records of the shards (checkpoints or RESULT lines): the share each floor cuts; per hand the
+          survival share by every axis value (what the mechanism must have, by hand), the scribe values of the
+          passing settings, the cores that survive for several hands; survivors to sieve_pool_survivors.txt.
+
+What RemoteFox said vs what the agent added: sieve_axes.py docstring; here the agent chose SCRIBES_PER_CORE (a
+lower bound on survival: a core with an untried passing scribe is counted as cut), POWER, the order of floors.
+
+Run from data/ (the check and the pilot in the pool by try, parts <= 1 h; the summaries locally):
+~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --timeout 3600 ../scripts/sieve_pool.py check --plants 0:5   (check-jobs lists the parts)
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py check-summary try/<part 1>.txt ... > sieve_pool_check_run.txt
+~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --timeout 3600 ../scripts/sieve_pool.py run --space l2 --shard 0 --shards 20000 --kept M3y,M4,...
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py jobs --space l2 --cores-per-job 100 > sieve_pool_jobs.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py summary [files] > sieve_pool_summary_run.txt
+"""
+
+from __future__ import annotations
+
+import sys
+import json
+import math
+import time
+import random
+import argparse
+import statistics
+from pathlib import Path
+from collections import Counter, defaultdict
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sieve_grammar as sg  # noqa: E402
+import sieve_targets as st  # noqa: E402
+import sieve_axes as sx  # noqa: E402
+
+CHECK_JSON = Path("sieve_pool_check.json")
+SURVIVORS = Path("sieve_pool_survivors.txt")
+STATUS_DIR = Path("lamac_status")
+SCRIBES_PER_CORE = 4
+POWER = 0.05
+SEEDS = 20
+DRAWS = 20
+CHECK_LANGUAGES = 3
+KEEP = 0.95
+SEED = 23
+PERM_A = 2_654_435_761
+CORE_SECONDS = 12.0
+
+SPACES = {
+    "full": {"lengths": (2, 3, 4), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS},
+    "l23": {"lengths": (2, 3), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS},
+    "l2": {"lengths": (2,), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS},
+    "l3": {"lengths": (3,), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS},
+    "l3k5": {"lengths": (3,), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS, "steps": (0, 1, 3, 6, 10)},
+}
+
+
+class Space:
+    """The cores of a preset, by index; visited in an affine permutation (a uniform sample shard by shard)."""
+
+    def __init__(self, name: str) -> None:
+        spec = SPACES[name]
+        self.name = name
+        self.lengths = spec["lengths"]
+        self.rules = [r for r in sx.rules() if r[0] in spec["drivers"] and r[1] in spec.get("steps", range(sg.STEPS))]
+        self.autos = [a for a in sx.automata() if a[1] in spec["graphs"]]
+        self.programs = sum(sx.program_count(n) for n in self.lengths)
+        self.size = self.programs * len(self.rules) * len(self.autos)
+        self.a = PERM_A
+        while math.gcd(self.a, self.size) != 1:
+            self.a += 2
+
+    def core(self, position: int) -> tuple[int, sx.Core]:
+        index = (self.a * position + 7) % self.size
+        rest, auto = divmod(index, len(self.autos))
+        prog, rule = divmod(rest, len(self.rules))
+        program = sx.program_at(prog, self.lengths)
+        return index, sx.Core(program, *self.rules[rule], *self.autos[auto])
+
+    def shard(self, shard: int, shards: int) -> range:
+        return range(shard * self.size // shards, (shard + 1) * self.size // shards)
+
+
+_DEVICES: dict[sg.Program, sx.Device] = {}
+_FLOOR1: dict[tuple, list[str]] = {}
+
+
+def device_of(program: sg.Program) -> sx.Device:
+    if program not in _DEVICES:
+        if len(_DEVICES) > 64:
+            _DEVICES.clear()
+        _DEVICES[program] = sx.Device(sg.wheel(), program)
+    return _DEVICES[program]
+
+
+def kept_conditions() -> list[str]:
+    data = json.loads(CHECK_JSON.read_text())
+    if not data.get("passed"):
+        raise SystemExit(f"{CHECK_JSON}: the check did not pass, nothing runs")
+    return data["kept"]
+
+
+def scribes_for(seed: int, n: int = SCRIBES_PER_CORE) -> list[sx.Scribe]:
+    return random.Random(seed).sample(sx.SCRIBES, n)
+
+
+def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_PER_CORE) -> dict:
+    """Floor 1, readback, floors 2+3 per hand; the compact record of a core."""
+    t0 = time.time()
+    seed = SEED * 1_000_003 + index
+    out: dict = {"i": index, "core": str(core)}
+    device = device_of(core.program)
+    moves_output = core.graph != "none" and core.control in ("output", "both")
+    key = (core.program, core.cell, moves_output)
+    if key not in _FLOOR1:
+        _FLOOR1[key] = sx.floor1(sx.static(device, core))
+    out["f1"] = _FLOOR1[key]
+    if out["f1"]:
+        out["sec"] = round(time.time() - t0, 2)
+        return out
+    rb = sx.judge_readback(device, core, seed)
+    out["rb"] = round(rb["amb2"], 3)
+    out["lost"] = round(rb["lost"], 3)
+    out["rb_sec"] = round(time.time() - t0, 2)
+    if not rb["passed"]:
+        out["sec"] = out["rb_sec"]
+        return out
+    rng = random.Random(seed)
+    hands = {}
+    for hand in sx.HANDS:
+        fails: set[str] | None = None
+        rec = {"p": False, "t": 0}
+        for scribe in scribes_for(seed, scribes):
+            r = sx.floors23(device, core, scribe, hand, kept, rng)
+            rec["t"] += r["texts"]
+            if r["passed"]:
+                rec.update(p=True, s=str(scribe), at=r["at"])
+                break
+            fails = set(r["fails"]) if fails is None else fails & set(r["fails"])
+        if not rec["p"]:
+            rec["fails"] = sorted(fails or ())
+        hands[hand] = rec
+    out["hands"] = hands
+    out["sec"] = round(time.time() - t0, 2)
+    return out
+
+
+class Progress:
+    """The status head in the form lamac_view.PROGRESS reads (as solver_kolo.Progress)."""
+
+    def __init__(self, name: str, total: int, done: int) -> None:
+        self.name, self.total, self.done, self.start_done = name, total, done, done
+        self.started = time.time()
+
+    def put(self, what: str, force: bool = False) -> None:
+        import lamac
+
+        elapsed = time.time() - self.started
+        speed = (self.done - self.start_done) / max(elapsed, 1e-9)
+        left = f"{(self.total - self.done) / speed / 60:.0f} min" if speed > 0 else "?"
+        pct = 100 * self.done / self.total if self.total else 100.0
+        head = f"{self.name} @{lamac.machine_name()}  sieve {self.done}/{self.total} {what}  {pct:.0f}%  {speed:,.3f} conf/s  left {left}  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+        lamac.put_status(self.name, head + "\n", STATUS_DIR, force=force)
+
+
+def save(path: Path, state: dict, force: bool) -> None:
+    import lamac
+
+    data = json.dumps(state).encode()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_bytes(data)
+    tmp.replace(path)
+    lamac.push_checkpoint_bytes(path.stem, data, force=force)
+
+
+def run(args: argparse.Namespace) -> None:
+    import lamac
+
+    kept = args.kept.split(",") if args.kept else kept_conditions()
+    space = Space(args.space)
+    positions = space.shard(args.shard, args.shards)
+    if args.limit:
+        positions = positions[: args.limit]
+    name = status_name(args) or f"sieve_pool_{args.space}_{args.shard}of{args.shards}"
+    state = {"space": args.space, "shard": args.shard, "shards": args.shards, "kept": kept, "records": [], "finished": False}
+    if args.checkpoint:
+        lamac.pull_checkpoint(args.checkpoint)
+        if args.checkpoint.exists():
+            state = json.loads(args.checkpoint.read_text())
+    lamac.install_stop()
+    print(__doc__.split("\n\n")[0].strip())
+    print(f"space {space.name}: {space.size:,} cores; shard {args.shard}/{args.shards}: {len(positions)} cores, {len(state['records'])} done; kept {', '.join(kept)}", flush=True)
+    progress = Progress(name, len(positions), len(state["records"]))
+    for position in positions[len(state["records"]) :]:
+        if lamac.stop_requested():
+            if args.checkpoint:
+                save(args.checkpoint, state, force=True)
+            progress.put("stopped", force=True)
+            sys.exit(lamac.STOPPED)
+        index, core = space.core(position)
+        rec = evaluate(index, core, kept)
+        state["records"].append(rec)
+        print("RESULT " + json.dumps(rec), flush=True)
+        progress.done += 1
+        progress.put("cores")
+        if args.checkpoint:
+            save(args.checkpoint, state, force=False)
+    state["finished"] = True
+    if args.checkpoint:
+        save(args.checkpoint, state, force=True)
+    progress.put("done", force=True)
+    report(state["records"])
+
+
+def cost(records: list[dict]) -> None:
+    secs = [r["sec"] for r in records]
+    mean = statistics.fmean(secs)
+    print(f"\n  COST: {mean:.2f} core-s a core on average (median {statistics.median(secs):.2f}, max {max(secs):.0f});")
+    f1 = [r["sec"] for r in records if r["f1"]]
+    rb = [r["rb_sec"] for r in records if "rb_sec" in r]
+    f23 = [r["sec"] - r["rb_sec"] for r in records if "hands" in r]
+    print(f"    floor 1 {statistics.fmean(f1) if f1 else 0:.2f} s, readback {statistics.fmean(rb) if rb else 0:.2f} s, floors 2+3 of a readback survivor {statistics.fmean(f23) if f23 else 0:.1f} s")
+    for name in SPACES:
+        space = Space(name)
+        core_s = space.size * mean
+        print(f"    space {name:5}: {space.size:>15,} cores x {mean:.2f} s = {core_s / 3600:,.0f} core-h = {core_s / 86400 / 60:,.1f} days of a 60-slot pool")
+    per_job = max(1, int(1200 / mean))
+    print(f"  a job of {per_job} cores ~ 20 min")
+
+
+def report(records: list[dict]) -> None:
+    n = len(records)
+    if not n:
+        print("  no records")
+        return
+    f1 = [r for r in records if not r["f1"]]
+    rb = [r for r in f1 if "hands" in r]
+    print(f"\n  floor 1 cuts {n - len(f1)} of {n} = {(n - len(f1)) / n:.1%}; reasons " + ", ".join(f"{k} {v}" for k, v in Counter(x for r in records for x in r["f1"]).most_common()))
+    print(f"  readback cuts {len(f1) - len(rb)} of {len(f1)} = {(len(f1) - len(rb)) / max(1, len(f1)):.1%}")
+    for hand in sx.HANDS:
+        ok = [r for r in rb if r["hands"][hand]["p"]]
+        cut = 1 - len(ok) / max(1, len(rb))
+        power = "" if cut >= POWER or not rb else "  UNDECIDABLE (no power)"
+        fails = Counter(c for r in rb if not r["hands"][hand]["p"] for c in r["hands"][hand].get("fails", ()))
+        print(f"  hand {hand}: floors 2+3 cut {len(rb) - len(ok)} of {len(rb)} = {cut:.1%}; survive {len(ok)} of {n} = {len(ok) / n:.2%}{power}; failing in every text: " + ", ".join(f"{c} {k}" for c, k in fails.most_common(8)))
+    print(f"  hands {', '.join(sx.UNDECIDABLE_HANDS)}: undecidable (no targets), never cut")
+
+
+def summary(args: argparse.Namespace) -> None:
+    records = list(load_records(args.files))
+    print("SUMMARY of the sieve pool: survivors per hand and axis value (share of all cores of the value that survive")
+    print("every floor for the hand; n = cores with the value). A lower bound: SCRIBES_PER_CORE scribe settings a core.")
+    report(records)
+    if not records:
+        return
+    cost(records)
+    axes = defaultdict(lambda: defaultdict(lambda: Counter()))
+    for r in records:
+        core = sx.parse_core(r["core"])
+        values = sx.axis_values(core)
+        for hand in sx.HANDS:
+            alive = "hands" in r and r["hands"][hand]["p"]
+            for axis, v in values.items():
+                axes[axis][v][hand] += alive
+                axes[axis][v]["n"] += hand == sx.HANDS[0]
+    print("\n  SURVIVAL BY AXIS VALUE (hand 1 / hand 2 / hand 3, % of the value's cores; - = none survives)")
+    for axis in ("length", "in_ring", "in", "out_ring", "out_mode", "driver", "cell", "graph", "trigger", "control"):
+        print(f"   {axis}:")
+        for v, c in sorted(axes[axis].items()):
+            print(f"     {v:14} n {c['n']:6}  " + " / ".join(f"{100 * c[h] / c['n']:5.2f}" if c[h] else "    -" for h in sx.HANDS))
+    print("\n  SCRIBE VALUES of the passing settings, per hand (counts):")
+    for hand in sx.HANDS:
+        sc = defaultdict(Counter)
+        for r in records:
+            if "hands" in r and r["hands"][hand]["p"]:
+                s = r["hands"][hand]["s"].split()
+                vals = {"unit": s[0], "null": s[2], "nullstate": s[4], "q": s[6], "marker": " ".join(s[8:])}
+                for k, v in vals.items():
+                    sc[k][v] += 1
+        print(f"   hand {hand}: " + "; ".join(f"{k} " + ", ".join(f"{v} {c}" for v, c in cs.most_common()) for k, cs in sc.items()))
+    combos = Counter(tuple(h for h in sx.HANDS if r["hands"][h]["p"]) for r in records if "hands" in r)
+    print("\n  CORES BY THE SET OF HANDS THEY SURVIVE FOR: " + ", ".join(f"{'+'.join(k) or 'none'} {v}" for k, v in sorted(combos.items(), key=lambda x: (-len(x[0]), x[0]))))
+    alive = [r for r in records if "hands" in r and any(r["hands"][h]["p"] for h in sx.HANDS)]
+    SURVIVORS.write_text("\n".join(f"{r['core']} | hands {'+'.join(h for h in sx.HANDS if r['hands'][h]['p'])}" for r in alive) + "\n")
+    print(f"\n  survivors (any hand) listed in {SURVIVORS}: {len(alive)}")
+
+
+def load_records(files: list[str]):
+    seen = set()
+    paths = [Path(f) for f in files] if files else sorted(Path("checkpoints").glob("sieve_pool_*.json")) + sorted(Path(".").glob("lamac_sieve_pool_*_run.txt"))
+    for path in paths:
+        if path.suffix == ".json":
+            recs = json.loads(path.read_text()).get("records", [])
+        else:
+            recs = (json.loads(line[7:]) for line in path.read_text().splitlines() if line.startswith("RESULT "))
+        for r in recs:
+            if r["i"] not in seen:
+                seen.add(r["i"])
+                yield r
+
+
+def job_lines(space_name: str, shards: int) -> list[str]:
+    return [f"sieve_pool: run --space {space_name} --shard {i} --shards {shards} --job sieve_pool_{space_name}_{i}of{shards}" for i in range(shards)]
+
+
+def plants() -> list[tuple[sx.Core, sx.Scribe, str]]:
+    """Readable planted machines over every value of every new axis; the scribe axes cycled over them."""
+    P = sg.Program
+    cores = [
+        (sx.Core(P((1, "sign"), (), (1, "spoke")), "none", 0, "any"), "ring 1 writes its own sign, no turn"),
+        (sx.Core(P((2, "sign"), (), (2, "spoke")), "page", 0, "beak"), "the row, beak, page"),
+        (sx.Core(P((2, "item"), (), (2, "spoke")), "line", 1, "quarter"), "the row from quarter 1"),
+        (sx.Core(P((3, "sign"), (), (3, "spoke")), "word", 3, "one", "inscriptions", "char", "input"), "ring 3, inscriptions after a letter on the input"),
+        (sx.Core(P((2, "item"), (), (2, "spoke")), "letter", 2, "one", "inscriptions", "word", "output"), "the row, inscriptions after a word on the output"),
+        (sx.Core(P((2, "item"), (), (2, "arc")), "prevword", 1, "one", "inscriptions", "line", "both"), "the row's arc, inscriptions after a line on both"),
+        (sx.Core(P((1, "sign"), (), (1, "arc")), "indicator", 2, "any", "hands", "char", "input"), "ring 1 arc, hands after a letter"),
+        (sx.Core(P((2, "sign"), (), (2, "arc")), "word", 1, "beak", "hands", "word", "output"), "the row's arc, hands after a word on the output"),
+        (sx.Core(P((2, "sign"), (), (2, "arc")), "line", 2, "one", "hands", "line", "both"), "the row's arc, hands after a line on both"),
+        (sx.Core(P((2, "item"), ("cut>aiin",), (2, "spoke")), "letter", 2, "one", "views", "word", "output"), "the row cut at aiin, views after a word"),
+        (sx.Core(P((3, "sign"), (), (3, "arc")), "page", 0, "any", "views", "char", "input"), "ring 3 arc, views after a letter"),
+        (sx.Core(P((2, "unit"), (), (2, "spoke")), "word", 5, "one", "views", "line", "both"), "the row by unit, views after a line"),
+        (sx.Core(P((1, "item"), (), (1, "spoke")), "prevword", 0, "beak", "free", "char", "input"), "ring 1 item, free after a letter"),
+        (sx.Core(P((2, "sign"), (), (2, "spoke")), "indicator", 1, "one", "free", "word", "output"), "the row, free after a word on the output"),
+        (sx.Core(P((2, "item"), (), (2, "arc")), "line", 4, "beak", "free", "line", "both"), "the row's arc, free after a line on both"),
+        (sx.Core(P((2, "sign"), (), (2, "spoke")), "word", 2, "any", "inscriptions", "char", "both"), "the row, inscriptions after a letter on both"),
+        (sx.Core(P((1, "sign"), (), (1, "spoke")), "letter", 1, "quarter"), "ring 1, quarter 1"),
+        (sx.Core(P((3, "item"), (), (4, "above")), "page", 0, "beak"), "ring 3 in, the stretch of ring 3 over ring 4 out"),
+        (sx.Core(P((3, "sign"), (), (2, "below")), "line", 3, "one"), "ring 3 in, the stretch of ring 3 under the row out"),
+        (sx.Core(P((1, "sign"), (), (2, "arc")), "word", 1, "one"), "ring 1 in, the row's arc out"),
+        (sx.Core(P((1, "item"), (), (1, "arc")), "prevword", 2, "beak"), "ring 1 item, its arc"),
+        (sx.Core(P((4, "sign"), (), (4, "spoke")), "letter", 2, "one", "inscriptions", "word", "input"), "ring 4, inscriptions after a word on the input"),
+        (sx.Core(P((4, "sign"), (), (4, "arc")), "line", 2, "one", "hands", "line", "input"), "ring 4 arc, hands after a line on the input"),
+    ]
+    out = []
+    for i, (core, name) in enumerate(cores):
+        marker, mode = sx.MARKER_SETTINGS[i % len(sx.MARKER_SETTINGS)]
+        scribe = sx.Scribe(sx.UNITS_OF_C[i % 4], sx.NULLS[i % 3], sx.NULLSTATES[(i // 3) % 2], sx.QS[(i // 2) % len(sx.QS)], marker, mode)
+        out.append((core, scribe, name))
+    return out
+
+
+class Garbled(sx.Device):
+    """Every cell writes a fixed random string of 1 or 2 units over o, l, d: must not read back."""
+
+    def compute(self, pos, turn, quarter=None):
+        cell = next(i for i, ps in enumerate(self.cells) if pos in ps)
+        r = random.Random(cell * 1000 + turn)
+        return tuple(r.choice("old") for _ in range(r.choice((1, 2))))
+
+
+def candidates() -> list[str]:
+    """Every condition of floors 2 and 3 in sieve_targets.json: the check decides which stay."""
+    return [c for c, v in sg.load_targets()["conditions"].items() if v["floor"] in (2, 3)]
+
+
+def centre_of(i: int) -> tuple[str, float]:
+    """The language and F of plant i's own 'manuscript' (F anywhere in the range, not on the grid)."""
+    rng = random.Random(SEED * 7919 + i)
+    return rng.choice(sg.LANGUAGES), rng.uniform(*sg.F_RANGE)
+
+
+def draw_languages(i: int, d: int) -> list[str]:
+    """The languages of draw d: the plant's own and CHECK_LANGUAGES - 1 others (fewer than the pool's 9: stricter)."""
+    own = centre_of(i)[0]
+    others = random.Random(SEED * 31 + i * 1009 + d).sample([g for g in sg.LANGUAGES if g != own], CHECK_LANGUAGES - 1)
+    return [own] + others
+
+
+def check_text(i: int, d: int, l: int, fi: int) -> dict[str, float]:
+    """Plant i, draw d (0 = its own 'manuscript'), language l of the draw, F index fi: the values of every candidate."""
+    core, scribe, _ = plants()[i]
+    device = device_of(core.program)
+    if d == 0:
+        rng = random.Random(SEED * 7919 + i)
+        group, f = centre_of(i)
+    else:
+        rng = random.Random(SEED * 1_000_003 + i * 10007 + d * 101 + l)
+        group, f = draw_languages(i, d)[l], sx.AXIS_F[fi]
+    pages, _ = sx.generate(device, core, scribe, group, f, rng, sx.HANDS[i % 3])
+    return st.measures(pages, rng, set(candidates()))
+
+
+def status_name(args: argparse.Namespace) -> str | None:
+    """--job in the pool, else the checkpoint's name; a try runs the script as <try name>.py, so its stem is the job."""
+    if args.job:
+        return args.job
+    if args.checkpoint:
+        return args.checkpoint.stem
+    stem = Path(sys.argv[0]).stem
+    return stem if stem.startswith("try_") else None
+
+
+def check_part(args: argparse.Namespace) -> None:
+    """
+    The plants a:b (--plants), one process: per plant one RESULT line with floor 1, the SEEDS readback judgements and,
+    for every text of the draws, a bit mask of the candidates inside the plant's own value +- tol (compact: a try's
+    output is cut at ~40 kB). check-summary joins the parts.
+    """
+    tg = sg.load_targets()
+    conditions, targets = tg["conditions"], tg["targets"]
+    ps = plants()
+    a, b = (int(x) for x in args.plants.split(":"))
+    b = min(b, len(ps))
+    codes = candidates()
+    name = status_name(args)
+    print(f"CHECK PART plants {a}:{b} of {len(ps)}; candidates {' '.join(codes)}", flush=True)
+    per_plant = SEEDS + 1 + DRAWS * CHECK_LANGUAGES * len(sx.AXIS_F)
+    progress = Progress(name, (b - a) * per_plant, 0) if name else None
+    if a == 0:
+        garbled_core = sx.Core(sg.Program((2, "sign"), (), (2, "spoke")), "line", 1, "one")
+        g = sx.judge_readback(Garbled(sg.wheel(), garbled_core.program), garbled_core, 1)
+        print("RESULT " + json.dumps({"kind": "garbled", "amb2": round(g["amb2"], 3), "passed": g["passed"]}), flush=True)
+    for i in range(a, b):
+        core, scribe, label = ps[i]
+        device = device_of(core.program)
+        rb = []
+        for s_ in range(SEEDS):
+            r = sx.judge_readback(device, core, 1000 * i + s_)
+            rb.append([round(r["amb2"], 3), r["passed"], round(r["lost"], 3)])
+            if progress:
+                progress.done += 1
+                progress.put(f"plant {i} readback")
+        centre = check_text(i, 0, 0, 0)
+        f1 = sg.floor1(sx.static(device, core), centre["M19"], centre["M22"])
+        nan = [c for c in codes if centre[c] != centre[c]]
+        bands = {c: sg.band_around(centre, targets, conditions, c) for c in codes if c not in nan}
+        masks = []
+        for d in range(1, DRAWS + 1):
+            for l in range(CHECK_LANGUAGES):
+                for fi in range(len(sx.AXIS_F)):
+                    v = check_text(i, d, l, fi)
+                    bits = sum(1 << k for k, c in enumerate(codes) if c in nan or sg.inside(v[c], *bands[c]))
+                    masks.append(format(bits, "x"))
+                    if progress:
+                        progress.done += 1
+                        progress.put(f"plant {i} texts")
+        print(f"  plant {i}: {core} || {scribe} ({label})", flush=True)
+        print("RESULT " + json.dumps({"kind": "plant", "i": i, "core": str(core), "f1": f1, "rb": rb, "nan": nan, "codes": codes, "masks": masks}), flush=True)
+    if progress:
+        progress.put("done", force=True)
+
+
+def check_summary(args: argparse.Namespace) -> None:
+    conditions = sg.load_targets()["conditions"]
+    ps = plants()
+    recs: dict[int, dict] = {}
+    garbled = None
+    for path in args.files:
+        for line in Path(path).read_text().splitlines():
+            if not line.startswith("RESULT "):
+                continue
+            r = json.loads(line[7:])
+            if r["kind"] == "garbled":
+                garbled = r
+            elif r["core"] == str(ps[r["i"]][0]):
+                recs[r["i"]] = r
+    missing = [i for i in range(len(ps)) if i not in recs]
+    codes = candidates()
+    print("CHECK of the sieve pool: planted machines over every value of every new axis must pass every floor >= 95 %.")
+    print(f"  {len(ps)} plants; plant i in the shape of hand {', '.join(sx.HANDS)}[i % 3]; scribe axes cycled; errors only local ({sx.ERRORS:.0%}:")
+    print("  a wrong piece or a copy error inside a piece, never a slipped state). Parts run in the pool (check --plants a:b).")
+    print(f"  floor 1 against the plant's own M19/M22; readback over {SEEDS} seeds (3 keys each); floors 2+3 against the")
+    print(f"  plant's own text +- tol over {DRAWS} draws x {CHECK_LANGUAGES} languages (its own + {CHECK_LANGUAGES - 1} drawn) x F {sx.AXIS_F}; candidates {', '.join(codes)}.")
+    print(PREDICTION)
+    for i, (core, scribe, name) in enumerate(ps):
+        print(f"  plant {i:2} hand {sx.HANDS[i % 3]}: {core} || {scribe}   ({name})")
+    if missing or garbled is None:
+        print(f"  INCOMPLETE: plants missing {missing}, garbled {'missing' if garbled is None else 'present'}")
+        return
+    texts = DRAWS * CHECK_LANGUAGES * len(sx.AXIS_F)
+    per_draw = CHECK_LANGUAGES * len(sx.AXIS_F)
+
+    def p_pass(i: int, cs: list[str]) -> float:
+        need = sum(1 << codes.index(c) for c in cs)
+        m = [int(x, 16) for x in recs[i]["masks"]]
+        return statistics.fmean(any(m[d * per_draw + k] & need == need for k in range(per_draw)) for d in range(texts // per_draw))
+
+    print("\n  FLOOR 1 and READBACK per plant:")
+    f1_ok = rb_ok = True
+    rb_rates = []
+    for i, (_, _, name) in enumerate(ps):
+        r = recs[i]
+        rate = statistics.fmean(x[1] for x in r["rb"])
+        rb_rates.append(rate)
+        f1_ok &= not r["f1"]
+        rb_ok &= rate >= KEEP
+        print(f"   plant {i:2}: floor 1 {'pass' if not r['f1'] else 'FAIL ' + ','.join(r['f1'])}; readback {rate:.0%} (amb2 median {statistics.median(x[0] for x in r['rb']):.3f}, lost {statistics.median(x[2] for x in r['rb']):.3f})  {name}")
+    print(f"   garbled machine (must fail): amb2 {garbled['amb2']:.3f} -> {'FAILS, OK' if not garbled['passed'] else 'PASSES, CHECK BROKEN'}")
+    print("\n  FLOORS 2+3, P(pass) per condition and plant (some language x F of a draw inside the plant's own value +- tol; . = not computable on the plant's own text):")
+    print("  cond  " + " ".join(f"{i:>4}" for i in range(len(ps))) + "   min  verdict")
+    keep = []
+    for c in codes:
+        rates = [float("nan") if c in recs[i]["nan"] else p_pass(i, [c]) for i in range(len(ps))]
+        finite = [r for r in rates if r == r]
+        low = min(finite) if finite else float("nan")
+        if finite and low >= KEEP:
+            keep.append(c)
+        print(f"  {c:5} " + " ".join("   ." if r != r else f"{100 * r:4.0f}" for r in rates) + f"  {low:4.0%}  {'KEEP' if low >= KEEP else 'DROP'}  [floor {conditions[c]['floor']}]")
+    joint = [p_pass(i, keep) for i in range(len(ps))]
+    print(f"\n  joint of the {len(keep)} kept in one text: " + " ".join(f"{100 * j:.0f}" for j in joint) + f"; min {min(joint):.0%}")
+    while min(joint) < KEEP and keep:
+        low_plants = [i for i in range(len(ps)) if joint[i] < KEEP]
+
+        def misses(c: str) -> int:
+            bit = 1 << codes.index(c)
+            return sum(not int(x, 16) & bit for i in low_plants for x in recs[i]["masks"])
+
+        def gain(c: str) -> tuple[float, float, int]:
+            after = [p_pass(i, [k for k in keep if k != c]) for i in range(len(ps))]
+            return min(after), statistics.fmean(after), misses(c)
+
+        worst = max(keep, key=gain)
+        keep.remove(worst)
+        joint = [p_pass(i, keep) for i in range(len(ps))]
+        print(f"  joint under {KEEP:.0%}: dropped {worst}; joint min now {min(joint):.0%}")
+    overall = [rb_rates[i] * joint[i] for i in range(len(ps))]
+    print("\n  ALL FLOORS per plant (readback x floors 2+3): " + " ".join(f"{100 * o:.0f}" for o in overall) + f"; min {min(overall):.0%}")
+    passed = f1_ok and rb_ok and not garbled["passed"] and min(joint) >= KEEP and bool(keep)
+    print(f"  kept: {', '.join(keep)}")
+    print(f"  dropped: {', '.join(c for c in codes if c not in keep)}")
+    print(f"  CHECK {'PASSED' if passed else 'FAILED'} (floor 1 {f1_ok}, readback >= {KEEP:.0%} for all {rb_ok}, garbled fails {not garbled['passed']}, floors 2+3 joint min {min(joint):.0%})")
+    CHECK_JSON.write_text(json.dumps({"kept": keep, "passed": passed, "joint_min": min(joint), "readback_ok": rb_ok, "floor1_ok": f1_ok}, indent=1))
+
+
+PREDICTION = """PREDICTION (written before the numbers of this run, after a first local run on the old q axis and plants: there
+  the output automaton on rings 3/4 and three cross-ring plants near amb2 0.10 failed the readback, and the joint of
+  floors 2+3 fell to 0-15 % for some plants with F on a grid of 3): floor 1 and the readback pass every plant (the
+  output automaton now on the row, cross-ring plants with amb2 near 0); the garbled machine fails; with F on a grid
+  of 5 the joint rises, still 1-4 conditions dropped (M21, M27t, M22/M22cv, maybe M20q with the new q values); M1 stays."""
+
+
+def check_jobs(per: int) -> list[str]:
+    n = len(plants())
+    return [f"sieve_pool.py check --plants {a}:{min(n, a + per)}" for a in range(0, n, per)]
+
+
+def main() -> None:
+    p = argparse.ArgumentParser()
+    p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary"))
+    p.add_argument("--plants", default="0:999")
+    p.add_argument("--kept", default=None, help="run: comma-separated kept conditions instead of sieve_pool_check.json (a try on a machine without it)")
+    p.add_argument("--space", default="l2", choices=tuple(SPACES))
+    p.add_argument("--shard", type=int, default=0)
+    p.add_argument("--shards", type=int, default=1)
+    p.add_argument("--limit", type=int, default=0)
+    p.add_argument("--cores-per-job", type=int, default=0)
+    p.add_argument("--job", default=None)
+    p.add_argument("--checkpoint", type=Path, default=None)
+    p.add_argument("files", nargs="*")
+    a = p.parse_args()
+    if a.what == "check":
+        check_part(a)
+    elif a.what == "check-summary":
+        check_summary(a)
+    elif a.what == "check-jobs":
+        for line in check_jobs(5):
+            print(line)
+    elif a.what == "jobs":
+        space = Space(a.space)
+        per = a.cores_per_job or max(1, int(1200 / CORE_SECONDS))
+        for line in job_lines(a.space, math.ceil(space.size / per)):
+            print(line)
+    elif a.what == "run":
+        run(a)
+    else:
+        summary(a)
+
+
+if __name__ == "__main__":
+    main()

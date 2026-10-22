@@ -317,6 +317,7 @@ FAMILY_SAMPLES = {
     "verdictg": ["verdictg_A_page_latin_03", "verdictg_B_prevword_k1_mhg_p0"],
     "verdict_check": ["verdict_A_page_latin_plantA", "verdict_B_prevword_k0_rev_oldczech_plantk3"],
     "verdict": ["verdict_A_prevword_k1_latin_07", "verdict_B_prevword_km1_mhg_p1"],
+    "sieve_pool": ["sieve_pool_l2_0of1000", "sieve_pool_l23_17of90000"],
 }
 SHADOWED_ON_PURPOSE = {
     "hruba_s3",

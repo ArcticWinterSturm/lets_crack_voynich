@@ -1,0 +1,775 @@
+"""
+The sieve of machines with every axis of 22 Oct 2026 (RemoteFox, 22 Oct: "we are not to pick one hypothesis; we are
+to build something that tests all of them, as several families if need be, put it into the pool and learn
+something"; and: every scribe (hand) may have used another setting and another algorithm). The machine, its text,
+its readback and its targets per hand; the pool family is sieve_pool.py.
+
+Machine   the grammar of sieve_grammar.py (VSTUP . 0-2 of POHYB/UPRAVA . VYSTUP, a rule of turning: driver x k) and,
+          as axes, never fixed:
+          cell      which item of a cell (a cell is a SIGN, skill rule 5) the scribe writes from: any (at random, as
+                    sieve_grammar.generate), one (the first in the ring's order that writes at the turn), beak (the
+                    item nearest to the beak, the v of ring 4 at 307 degrees, which turns with the inner wheel),
+                    quarter (the item in quarter 1, the row's first repetition from 309 degrees; only without a
+                    quarter automaton: with one, the automaton's quarter is control input, see below).
+          output    VYSTUP ring 1-4 x (spoke, above, below as sieve_grammar; arc: the stretch of the output ring
+                    exactly over the arc of the item the letter sits on after the moves, not a whole item: the
+                    exact angle under the letter). The input ring is any of 1-4 already (VSTUP).
+          quarters  a quarter automaton: none, or a graph over the four quarters of the row (quarter 1 at the top,
+                    clockwise, as on the wheel): inscriptions (the eight inscriptions of the centre: every quarter
+                    to every other, remotefox_analyza_kola.md "Prechodovy graf stredu"), hands (1->2,4 2->4 3->4
+                    4->3), views (1->2->3->4->3), free (any quarter, staying too). Trigger: after a letter, after a
+                    word, after a line. The next quarter, where the graph gives a choice, is the successor number
+                    (cell of the letter that triggers) mod out-degree: the reader knows that letter. The automaton
+                    starts in quarter 1 at every line (trigger letter, word) or page (trigger line). What it
+                    controls: input (the cell's item in the current quarter, else the cell rule above), output (the
+                    output angle moved to the same place of the row in the current quarter), both.
+          scribe    unit C of plain text; nulls (inside, word, seamword) and the state over them (update, skip); q
+                    (none: q only from qokar on the wheel or nulls; prefix_o_seam: q before an o-word after a word on -y;
+                    prefix_o_next: q before o followed by k, t, p or f; y_to_qo: y- read as qo- in half the words;
+                    q_origin.py, 22 Oct: a q before half the o-words at random is refused by the manuscript); the
+                    seam is counted on the words with q (q is a unit of the word); the setting marker (none, line_first, word_first, word_last x state,
+                    pseudorandom: the semantics of sieve_grammar.Setting by the marker agent, 22 Oct, taken over as
+                    an interface, the code is this module's own); F (scanned). Errors ONLY LOCAL (skill voynich,
+                    Pisar): per letter ERRORS, half a wrong piece (the piece of another cell at the same turn and
+                    quarter), half a copy error inside the piece (one unit replaced by a unit of the wheel); the
+                    wheel's state, the letter count and the automaton follow the true letter: never a slipped turn
+                    or a left-out step.
+Core      program x rule x cell x quarters: what the reader must know. The scribe's axes are tried per core.
+Readback  as sieve_readback.py: the reader knows the setting (and the automaton's quarter of every letter), the
+          codebook at (turn, quarter) is what the scribe writes there (cell any: every item; else the one item the
+          rule picks); amb2 = share of letters with more than one candidate surviving a look ahead of 2 units;
+          pass when some of KEYS keys (a language each) has amb2 <= TAU. Markers are cut off by place (the reader
+          reads them as the setting). The look ahead past the true cut uses the true contexts (turn, quarter) of
+          the following letters: generous to the machine.
+Targets   per hand 1, 2, 3 (sieve_targets.json, plain): band = [min over the six stacks - tol, max + tol] of that
+          hand; the text in the shape of the hand's even pages (bucket stack). Hands 4 and 5 (544 and 874 words of
+          paragraphs) have no targets: undecidable, never cut.
+
+What RemoteFox said vs what the agent added (axes, not fixed choices): RemoteFox said the cell is a sign with
+several items, the centre has quarters and figures that point and look (hands, views), the inscriptions join the
+quarters, errors are local, every hand may have its own setting and algorithm. The agent chose: the successor by
+the letter's cell mod out-degree, the start in quarter 1, quarter 1 = the repetition from 309 degrees, the beak =
+the v of ring 4, arc as an output mode, the letter driver counts written letters only, error rate 4 % split evenly.
+"""
+
+from __future__ import annotations
+
+import sys
+import json
+import random
+import itertools
+import dataclasses
+from pathlib import Path
+from collections import Counter
+from dataclasses import dataclass
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import corpus  # noqa: E402
+import metrics  # noqa: E402
+import lamac_kolo as kolo  # noqa: E402
+import sieve_grammar as sg  # noqa: E402
+import sieve_targets as st  # noqa: E402
+
+Word = tuple[str, ...]
+Pos = tuple[int, int]
+
+CELLS = ("any", "one", "beak", "quarter")
+CELLS_WITH_AUTOMATON = ("any", "one", "beak")
+GRAPHS = {
+    "none": None,
+    "inscriptions": {0: (1, 2, 3), 1: (0, 2, 3), 2: (0, 1, 3), 3: (0, 1, 2)},
+    "hands": {0: (1, 3), 1: (3,), 2: (3,), 3: (2,)},
+    "views": {0: (1,), 1: (2,), 2: (3,), 3: (2,)},
+    "free": {q: (0, 1, 2, 3) for q in range(4)},
+}
+TRIGGERS = ("char", "word", "line")
+CONTROLS = ("input", "output", "both")
+OUT_MODES = ("spoke", "above", "below", "arc")
+MARKERS = ("none", "line_first", "word_first", "word_last")
+MARKER_MODES = ("state", "pseudorandom")
+MARKER_SETTINGS = (("none", "state"),) + tuple(itertools.product(MARKERS[1:], MARKER_MODES))
+NULLS = ("inside", "word", "seamword")
+NULLSTATES = ("update", "skip")
+QS = ("none", "prefix_o_seam", "prefix_o_next", "y_to_qo")
+Q_NEXT = ("k", "t", "p", "f")
+UNITS_OF_C = sg.UNITS_OF_C
+HANDS = ("1", "2", "3")
+UNDECIDABLE_HANDS = ("4", "5")
+BEAK = (4, "v")
+ROW = 17
+ERRORS = 0.04
+AXIS_F = (0.14, 0.23, 0.32, 0.41, 0.5)
+LOOK = 2
+TAU = 0.10
+KEYS = 3
+READ_PAGES = 20
+TARGETS = Path("sieve_targets.json")
+
+
+@dataclass(frozen=True)
+class Core:
+    """What the reader must know: program, rule, the cell rule and the quarter automaton."""
+
+    program: sg.Program
+    driver: str
+    step: int
+    cell: str = "any"
+    graph: str = "none"
+    trigger: str = "word"
+    control: str = "input"
+
+    def __str__(self) -> str:
+        quarters = "quarters none" if self.graph == "none" else f"quarters {self.graph} {self.trigger} {self.control}"
+        return f"{self.program} | {self.driver} k{self.step} | cell {self.cell} | {quarters}"
+
+
+@dataclass(frozen=True)
+class Scribe:
+    """The scribe's axes, tried per core."""
+
+    unit: str = "group"
+    null: str = "inside"
+    nullstate: str = "update"
+    q: str = "none"
+    marker: str = "none"
+    marker_mode: str = "state"
+
+    def __str__(self) -> str:
+        return f"{self.unit} null {self.null} state {self.nullstate} q {self.q} marker {self.marker} {self.marker_mode}"
+
+
+SCRIBES = tuple(Scribe(u, n, s, q, m, mm) for u in UNITS_OF_C for n in NULLS for s in NULLSTATES for q in QS for m, mm in MARKER_SETTINGS)
+
+
+def cores_of_program(program: sg.Program):
+    """Every rule x cell x automaton for a program, in a fixed order."""
+    for rule in rules():
+        for extra in automata():
+            yield Core(program, *rule, *extra)
+
+
+def rules() -> list[tuple[str, int]]:
+    return [(d, k) for d in sg.DRIVERS for k in ((0,) if d in ("none", "page") else range(sg.STEPS))]
+
+
+def automata() -> list[tuple[str, str, str, str]]:
+    out = [(c, "none", "word", "input") for c in CELLS]
+    out += [(c, g, t, ctl) for g in GRAPHS if g != "none" for t in TRIGGERS for ctl in CONTROLS for c in CELLS_WITH_AUTOMATON]
+    return out
+
+
+def programs(length: int):
+    for vin in itertools.product(sg.RINGS, sg.GRAINS):
+        for vout in itertools.product(sg.RINGS, OUT_MODES):
+            for mids in itertools.product(sg.MIDS, repeat=length - 2):
+                yield sg.Program(vin, mids, vout)
+
+
+def program_count(length: int) -> int:
+    return len(sg.RINGS) * len(sg.GRAINS) * len(sg.RINGS) * len(OUT_MODES) * len(sg.MIDS) ** (length - 2)
+
+
+def program_at(index: int, lengths: tuple[int, ...]) -> sg.Program:
+    """The program number `index` over the lengths in order, without listing them."""
+    for length in lengths:
+        n = program_count(length)
+        if index < n:
+            mids_n = len(sg.MIDS) ** (length - 2)
+            head, rest = divmod(index, mids_n)
+            vin_i, vout_i = divmod(head, len(sg.RINGS) * len(OUT_MODES))
+            vin = (sg.RINGS[vin_i // len(sg.GRAINS)], sg.GRAINS[vin_i % len(sg.GRAINS)])
+            vout = (sg.RINGS[vout_i // len(OUT_MODES)], OUT_MODES[vout_i % len(OUT_MODES)])
+            mids = []
+            for _ in range(length - 2):
+                rest, j = divmod(rest, len(sg.MIDS))
+                mids.append(sg.MIDS[j])
+            return sg.Program(vin, tuple(reversed(mids)), vout)
+        index -= n
+    raise IndexError(index)
+
+
+def parse_core(text: str) -> Core:
+    parts = [x.strip() for x in text.split(" | ")]
+    tokens = parts[0].split()
+    vin = (int(tokens[0][2]), tokens[0][3:])
+    vout = (int(tokens[-1][3]), tokens[-1][4:])
+    mids = tuple(t for t in tokens[1:-1] if t != ".")
+    driver, step = parts[1].split()
+    cell = parts[2].split()[1]
+    q = parts[3].split()[1:]
+    if q[0] == "none":
+        return Core(sg.Program(vin, mids, vout), driver, int(step[1:]), cell)
+    return Core(sg.Program(vin, mids, vout), driver, int(step[1:]), cell, q[0], q[1], q[2])
+
+
+class Device(sg.Device):
+    """sieve_grammar.Device with the arc output, the quarter of a position and the output moved into a quarter."""
+
+    def __init__(self, wheel, program: sg.Program) -> None:
+        super().__init__(wheel, program)
+        self.beak = next(wheel.mid[BEAK[0]][i] for i, (t, _, _) in enumerate(wheel.rings[BEAK[0]]) if t == BEAK[1])
+        self.quarters: dict[tuple[Pos, int], int] = {}
+        self.place_cache: dict[float, int] = {}
+        self.cache: dict = {}
+
+    def outer_angle(self, pos: Pos, turn: int) -> float:
+        a = self.wheel.mid[pos[0]][pos[1]]
+        return (a + turn * kolo.CLICK) % 360 if pos[0] >= 3 else a
+
+    def row_place(self, angle: float) -> int:
+        key = round(angle, 3)
+        if key not in self.place_cache:
+            self.place_cache[key] = self.wheel.nearest(2, angle)
+        return self.place_cache[key]
+
+    def quarter_of(self, pos: Pos, turn: int) -> int:
+        key = (pos, turn)
+        if key not in self.quarters:
+            self.quarters[key] = self.row_place(self.outer_angle(pos, turn)) // ROW
+        return self.quarters[key]
+
+    def beak_distance(self, pos: Pos, turn: int) -> float:
+        d = (self.outer_angle(pos, turn) - (self.beak + turn * kolo.CLICK)) % 360
+        return min(d, 360 - d)
+
+    def piece(self, pos: Pos, turn: int, quarter: int | None = None) -> Word | None:
+        key = (pos[0], pos[1], turn, quarter)
+        if key not in self.cache:
+            self.cache[key] = self.compute(pos, turn, quarter)
+        return self.cache[key]
+
+    def compute(self, pos: Pos, turn: int, quarter: int | None = None) -> Word | None:
+        w = self.wheel
+        p: Pos | None = pos
+        for m in self.program.mids:
+            if m in sg.wp.MOVES:
+                p = w.move(p, m, turn)
+                if p is None:
+                    return None
+        ring, mode = self.program.vout
+        r, i = p
+        shift = 0.0
+        if quarter is not None:
+            outer = (w.mid[r][i] + (turn * kolo.CLICK if r >= 3 else 0.0)) % 360
+            place = self.row_place(outer)
+            target = place % ROW + ROW * quarter
+            shift = (w.mid[2][target] - w.mid[2][place]) % 360
+        frame = 0.0
+        if r <= 2 < ring:
+            frame = -turn * kolo.CLICK
+        elif ring <= 2 < r:
+            frame = turn * kolo.CLICK
+        if mode == "arc":
+            _, s, e = w.rings[r][i]
+            s, e = (s + frame + shift) % 360, (e + frame + shift) % 360
+            text = arc_text(w, ring, s, e)
+            out = (ring, w.nearest(ring, (s + ((e - s) % 360) / 2) % 360))
+        else:
+            if ring == r and not shift:
+                out = (r, i)
+            else:
+                out = (ring, w.nearest(ring, (w.mid[r][i] + frame + shift) % 360))
+            text = w.emit(out, sg.EMIT_OF[mode], turn)
+        if not text:
+            return None
+        units = sg.units_of(text)
+        for m in self.program.mids:
+            if m not in sg.wp.MOVES:
+                units = sg.edit(units, m, w, out, turn)
+                if not units:
+                    return None
+        return units
+
+    def ordered(self, cell: int, turn: int, quarter: int, core: Core, rng: random.Random | None) -> list[Pos]:
+        """The cell's positions in the order the scribe tries them (cell rule, automaton on the input)."""
+        ps = list(self.cells[cell])
+        if core.cell == "any":
+            if rng is not None:
+                rng.shuffle(ps)
+        elif core.cell == "beak":
+            ps.sort(key=lambda p: self.beak_distance(p, turn))
+        elif core.cell == "quarter":
+            ps.sort(key=lambda p: self.quarter_of(p, turn) != 0)
+        if core.graph != "none" and core.control in ("input", "both"):
+            ps.sort(key=lambda p: self.quarter_of(p, turn) != quarter)
+        return ps
+
+    def write(self, cell: int, turn: int, quarter: int, core: Core, rng: random.Random | None) -> Word | None:
+        out_q = quarter if core.graph != "none" and core.control in ("output", "both") else None
+        for p in self.ordered(cell, turn, quarter, core, rng):
+            piece = self.piece(p, turn, out_q)
+            if piece:
+                return piece
+        return None
+
+    def options(self, cell: int, turn: int, quarter: int, core: Core) -> set[Word]:
+        """Every piece the scribe may write for the cell here: the reader's codebook entry."""
+        out_q = quarter if core.graph != "none" and core.control in ("output", "both") else None
+        ps = self.ordered(cell, turn, quarter, core, None)
+        if core.cell != "any":
+            piece = next((x for x in (self.piece(p, turn, out_q) for p in ps) if x), None)
+            return {piece} if piece else set()
+        if core.graph != "none" and core.control in ("input", "both"):
+            inside = [p for p in ps if self.quarter_of(p, turn) == quarter]
+            got = {x for x in (self.piece(p, turn, out_q) for p in inside) if x}
+            if got:
+                return got
+        return {x for x in (self.piece(p, turn, out_q) for p in ps) if x}
+
+
+def arc_text(wheel, ring: int, s: float, e: float) -> str | None:
+    out = []
+    for j, (_, s2, e2) in enumerate(wheel.rings[ring]):
+        gl = wheel.glyphs[ring][j]
+        span = (e2 - s2) % 360
+        for k, glyph in enumerate(gl):
+            a = (s2 + span * (k + 0.5) / len(gl)) % 360
+            if (a - s) % 360 <= (e - s) % 360:
+                out.append((a, glyph))
+    return "".join(g for _, g in sorted(out, key=lambda x: (x[0] - s) % 360)) or None
+
+
+class Automaton:
+    """The quarter the scribe is in; moves by the graph on its trigger, the successor by the letter's cell."""
+
+    def __init__(self, core: Core) -> None:
+        self.graph = GRAPHS[core.graph]
+        self.trigger = core.trigger
+        self.quarter = 0
+
+    def fire(self, cell: int, event: str) -> None:
+        if self.graph is not None and event == self.trigger:
+            succ = self.graph[self.quarter]
+            self.quarter = succ[cell % len(succ)]
+
+    def reset(self, event: str) -> None:
+        """Start of a line or page: back to quarter 1 (line for trigger letter/word, page for trigger line)."""
+        if (event == "line" and self.trigger in ("char", "word")) or (event == "page" and self.trigger == "line"):
+            self.quarter = 0
+
+
+class Setting:
+    """
+    The wheel's turn through one line, by the rule and the setting marker (the semantics of the marker agent's
+    sieve_grammar.Setting, 22 Oct 2026): a pseudorandom marker is a row sign the scribe picks and sets the wheel to
+    its row place for the marker's scope (line_first the line, word_first the word, word_last the next word); a
+    state marker copies the row sign at the current turn. The letter driver counts written letters.
+    """
+
+    def __init__(self, device: Device, core: Core, scribe: Scribe, rng: random.Random, page_turn: int, line_no: int) -> None:
+        self.device, self.core, self.scribe, self.rng, self.page_turn = device, core, scribe, rng, page_turn
+        self.pseudo = scribe.marker_mode == "pseudorandom"
+        k = core.step
+        self.line_turn = rng.randrange(sg.STEPS) if core.driver in ("word", "letter", "prevword") else (page_turn + k * line_no) % sg.STEPS
+        self.indicator = None
+        if core.driver == "indicator":
+            self.indicator = rng.choice(sg.ROW_SIGNS)
+            self.line_turn = sg.row_place(self.indicator)
+        self.line_marker = None
+        if scribe.marker == "line_first" and self.pseudo:
+            self.line_marker = rng.choice(sg.ROW_SIGNS)
+            self.line_turn = sg.row_place(self.line_marker)
+        self.turn = self.line_turn
+        self.letter_base, self.letter_no = self.line_turn, 0
+        self.forced: int | None = None
+        self.prev_last: str | None = None
+        self.word_no = -1
+
+    def start_word(self) -> list[str]:
+        c, s, k = self.core, self.scribe, self.core.step
+        self.word_no += 1
+        sign = None
+        if self.forced is not None:
+            self.reset(self.forced)
+            self.forced = None
+        elif s.marker == "word_first" and self.pseudo:
+            sign = self.rng.choice(sg.ROW_SIGNS)
+            self.reset(sg.row_place(sign))
+        elif c.driver == "none":
+            self.turn = self.line_turn if self.line_marker else 0
+        elif c.driver == "page":
+            self.turn = self.line_turn if self.line_marker else self.page_turn
+        elif c.driver in ("word", "indicator"):
+            self.turn = (self.line_turn + k * self.word_no) % sg.STEPS
+        elif c.driver == "prevword" and self.prev_last is not None:
+            place = self.device.places.get(self.prev_last)
+            if place is not None:
+                self.turn = (place + k) % sg.STEPS
+        front: list[str] = []
+        if self.indicator is not None and self.word_no == 0:
+            front.append(self.indicator)
+        if s.marker == "line_first" and self.word_no == 0:
+            front += [self.line_marker] if self.pseudo else row_sign(self.current())
+        if s.marker == "word_first":
+            front += [sign] if self.pseudo else row_sign(self.current())
+        return front
+
+    def reset(self, turn: int) -> None:
+        self.turn = self.letter_base = turn
+        self.letter_no = 0
+
+    def current(self) -> int:
+        if self.core.driver == "letter":
+            return (self.letter_base + self.core.step * self.letter_no) % sg.STEPS
+        return self.turn
+
+    def advance(self) -> None:
+        self.letter_no += 1
+
+    def end_word(self, last_unit: str) -> list[str]:
+        self.prev_last = last_unit
+        if self.scribe.marker != "word_last":
+            return []
+        if not self.pseudo:
+            return row_sign(self.current())
+        sign = self.rng.choice(sg.ROW_SIGNS)
+        self.forced = sg.row_place(sign)
+        return [sign]
+
+
+def row_sign(place: int) -> list[str]:
+    return list(sg.units_of(sg.wheel().rings[2][place % sg.STEPS][0]))
+
+
+_UNIT_POOL: tuple[str, ...] | None = None
+
+
+def unit_pool() -> tuple[str, ...]:
+    """Every unit the wheel writes: what a copy error can put in a piece."""
+    global _UNIT_POOL
+    if _UNIT_POOL is None:
+        w = sg.wheel()
+        _UNIT_POOL = tuple(sorted({u for r in w.rings for t, _, _ in w.rings[r] for u in sg.units_of(t)}))
+    return _UNIT_POOL
+
+
+@dataclass
+class Written:
+    """A word as the reader gets it: units (markers cut off), the true cut and the context of every letter."""
+
+    units: Word
+    cut: list[tuple[int, int]]
+    ctx: list[tuple[int, int]]
+
+
+_SHAPES: dict[str, list[list[int]]] = {}
+
+
+def shape(hand: str) -> list[list[int]]:
+    """Words per line of the hand's even pages (bucket stack)."""
+    if hand not in _SHAPES:
+        pages = st.manuscript(metrics.STACKS["bucket"], hand, False)[0::2]
+        _SHAPES[hand] = [[len(line) for line in page] for page in pages]
+    return _SHAPES[hand]
+
+
+def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Random, pages_shape: list[list[int]], f: float, errors: float, clean: bool):
+    """
+    The machine's text: yields (page, line, word) records. clean=True is the reader's view: no nulls, no q, no
+    errors, markers cut off (they still set the wheel). Returns via StopIteration nothing; the share of lost
+    letters is in the last record ('lost').
+    """
+    key = sg.key_of(device, group, rng)
+    letters = list(key)
+    source = sg.foreign_source()
+    seams = sg.seam_source() if scribe.null == "seamword" and not clean else None
+    chunks = sg.plain_chunks(group, scribe.unit, rng)
+    pool = unit_pool()
+    auto = Automaton(core)
+    lost = done = 0
+    for page_shape in pages_shape:
+        page_turn = rng.randrange(sg.STEPS)
+        auto.reset("page")
+        for line_no, n_words in enumerate(page_shape):
+            setting = Setting(device, core, scribe, rng, page_turn, line_no)
+            before_last = None
+            auto.reset("line")
+            words = 0
+            last_cell = 0
+            while words < n_words:
+                marks_front = setting.start_word()
+                units: list[str] = []
+                cut: list[tuple[int, int]] = []
+                ctx: list[tuple[int, int]] = []
+                front: list[str] = []
+                back: list[str] = []
+                null_words = 0
+                true_last = None
+                for _ in range(8):
+                    for c in next(chunks):
+                        done += 1
+                        cell = key.get(c)
+                        turn, quarter = setting.current(), auto.quarter
+                        piece = device.write(cell, turn, quarter, core, rng) if cell is not None else None
+                        if not piece:
+                            lost += 1
+                            continue
+                        setting.advance()
+                        true_last = piece[-1]
+                        written = piece
+                        if not clean:
+                            roll = rng.random()
+                            if roll < errors / 2:
+                                other = rng.choice(letters)
+                                written = device.write(key[other], turn, quarter, core, rng) or piece
+                            elif roll < errors:
+                                j = rng.randrange(len(piece))
+                                written = piece[:j] + (rng.choice(pool),) + piece[j + 1 :]
+                        units.extend(written)
+                        cut.append((cell, len(written)))
+                        ctx.append((turn, quarter))
+                        auto.fire(cell, "char")
+                        last_cell = cell
+                        if clean:
+                            continue
+                        while rng.random() < f:
+                            src = rng.choice(source)
+                            n = min(len(piece), len(src))
+                            if scribe.null == "inside":
+                                s = rng.randrange(len(src) - n + 1)
+                                units.extend(src[s : s + n])
+                            else:
+                                null_words += 1
+                    if units:
+                        break
+                if not units:
+                    if clean:
+                        setting.end_word(setting.prev_last or "o")
+                        words += 1
+                        continue
+                    units = list(rng.choice(source))
+                    true_last = units[-1]
+                auto.fire(last_cell, "word")
+                if not clean:
+                    if scribe.q == "prefix_o_seam" and units[0] == "o" and before_last == "y":
+                        units.insert(0, "q")
+                    elif scribe.q == "prefix_o_next" and units[0] == "o" and len(units) > 1 and units[1] in Q_NEXT:
+                        units.insert(0, "q")
+                    elif scribe.q == "y_to_qo" and units[0] == "y" and rng.random() < 0.5:
+                        units[0:1] = ["q", "o"]
+                marks_back = setting.end_word(true_last)
+                words += 1
+                if clean:
+                    yield ("word", Written(tuple(units), cut, ctx))
+                else:
+                    yield ("word", st.coarse(tuple(marks_front + front + units + back + marks_back)))
+                    before_last = (back + marks_back or units)[-1]
+                for _ in range(null_words):
+                    if words < n_words:
+                        if seams is not None:
+                            null = rng.choice(seams.get(st.coarse(tuple(units))[-1]) or source)
+                        else:
+                            null = rng.choice(source)
+                        words += 1
+                        yield ("word", st.coarse(null))
+                        before_last = null[-1]
+                        if scribe.nullstate == "update":
+                            setting.prev_last = null[-1]
+            auto.fire(last_cell, "line")
+            yield ("line", None)
+        yield ("page", None)
+    yield ("lost", lost / done if done else 0.0)
+
+
+def generate(device: Device, core: Core, scribe: Scribe, group: str, f: float, rng: random.Random, hand: str, errors: float = ERRORS) -> tuple[list, float]:
+    """One text of the machine with the scribe, in the shape of the hand: pages of lines of coarse words."""
+    pages: list = []
+    page: list = []
+    line: list = []
+    lost = 0.0
+    for kind, value in walk(device, core, scribe, group, rng, shape(hand), f, errors, clean=False):
+        if kind == "word":
+            line.append(value)
+        elif kind == "line":
+            page.append(line)
+            line = []
+        elif kind == "page":
+            pages.append(page)
+            page = []
+        else:
+            lost = value
+    return pages, lost
+
+
+class Reader:
+    """The codebook of a device for the cells of a key at (turn, quarter), indexed by the first unit."""
+
+    def __init__(self, device: Device, core: Core, cells: set[int]) -> None:
+        self.device, self.core, self.cells = device, core, sorted(cells)
+        self.books: dict[tuple[int, int], dict[str, list[tuple[Word, frozenset[int]]]]] = {}
+
+    def book(self, ctx: tuple[int, int]) -> dict[str, list[tuple[Word, frozenset[int]]]]:
+        if ctx not in self.books:
+            pieces: dict[Word, set[int]] = {}
+            for c in self.cells:
+                for p in self.device.options(c, ctx[0], ctx[1], self.core):
+                    pieces.setdefault(tuple(p), set()).add(c)
+            first: dict[str, list[tuple[Word, frozenset[int]]]] = {}
+            for p, cs in pieces.items():
+                first.setdefault(p[0], []).append((p, frozenset(cs)))
+            self.books[ctx] = first
+        return self.books[ctx]
+
+    def ambiguous(self, w: Written) -> int:
+        """Letters of the word with more than one candidate surviving the look ahead LOOK on the true cut."""
+        u, n_units = w.units, len(w.units)
+        memo: dict[tuple[int, int, int], bool] = {}
+
+        def ctx(n: int) -> tuple[int, int]:
+            return w.ctx[min(n, len(w.ctx) - 1)]
+
+        def ok(i: int, n: int, target: int) -> bool:
+            if i >= target:
+                return True
+            key = (i, n, target)
+            if key not in memo:
+                found = False
+                for p, _ in self.book(ctx(n)).get(u[i], ()):
+                    e = i + len(p)
+                    if e > target:
+                        if target < n_units and p[: target - i] == u[i:target]:
+                            found = True
+                            break
+                        continue
+                    if p == u[i:e] and ok(e, n + 1, target):
+                        found = True
+                        break
+                memo[key] = found
+            return memo[key]
+
+        amb = 0
+        i = 0
+        for n, (_, length) in enumerate(w.cut):
+            alive = set()
+            for p, cells in self.book(ctx(n)).get(u[i], ()):
+                e = i + len(p)
+                if e <= n_units and p == u[i:e] and ok(e, n + 1, min(n_units, e + LOOK)):
+                    alive.update((c, e) for c in cells)
+                    if len(alive) > 1:
+                        break
+            amb += len(alive) > 1
+            i += length
+        return amb
+
+
+def readback(device: Device, core: Core, group: str, seed: int, pages: int = READ_PAGES) -> dict:
+    rng = random.Random(seed)
+    words: list[Written] = []
+    lost = 0.0
+    for kind, value in walk(device, core, Scribe(), group, rng, shape("2")[:pages], 0.0, 0.0, clean=True):
+        if kind == "word":
+            words.append(value)
+        elif kind == "lost":
+            lost = value
+    reader = Reader(device, core, {c for w in words for c, _ in w.cut})
+    letters = sum(len(w.cut) for w in words)
+    amb = sum(reader.ambiguous(w) for w in words)
+    return {"amb2": amb / max(1, letters), "lost": lost, "letters": letters}
+
+
+def judge_readback(device: Device, core: Core, seed: int, keys: int = KEYS, pages: int = READ_PAGES) -> dict:
+    """KEYS texts, a language and key each; pass when some text has amb2 <= TAU (the true machine has one key)."""
+    rng = random.Random(seed)
+    best = None
+    for group in rng.sample(sg.LANGUAGES, keys):
+        r = readback(device, core, group, rng.randrange(2**31), pages)
+        if best is None or r["amb2"] < best["amb2"]:
+            best = r
+        if best["amb2"] <= TAU:
+            break
+    return {**best, "passed": best["amb2"] <= TAU}
+
+
+_BANDS: dict | None = None
+
+
+def bands() -> dict[str, dict[str, tuple[float | None, float | None]]]:
+    """Per hand and condition the band of the manuscript: [min over stacks - tol, max + tol] by direction."""
+    global _BANDS
+    if _BANDS is None:
+        data = json.loads(TARGETS.read_text())
+        conditions, plain = data["conditions"], data["variants"]["plain"]
+        _BANDS = {}
+        for hand in HANDS:
+            _BANDS[hand] = {}
+            for code, t in plain["targets"].items():
+                vals = [plain["values"][stack][hand]["all"][code] for stack in plain["values"]]
+                vals = [v for v in vals if v == v]
+                d = conditions[code]["direction"]
+                lo = min(vals) - t["tol"] if vals and d in ("range", "min") else None
+                hi = max(vals) + t["tol"] if vals and d in ("range", "max") else None
+                _BANDS[hand][code] = (lo, hi)
+    return _BANDS
+
+
+def floors23(device: Device, core: Core, scribe: Scribe, hand: str, kept: list[str], rng: random.Random, langs: tuple[str, ...] = sg.LANGUAGES, fs: tuple[float, ...] = AXIS_F) -> dict:
+    """Some language (fresh key) at some F gives ONE text with every kept condition inside the hand's band."""
+    band = bands()[hand]
+    order = list(langs)
+    rng.shuffle(order)
+    fails_every: set[str] | None = None
+    texts = 0
+    for group in order:
+        key_seed = rng.randrange(2**31)
+        for f in fs:
+            pages, _ = generate(device, core, scribe, group, f, random.Random(key_seed), hand)
+            values = st.measures(pages, rng, set(kept))
+            texts += 1
+            fails = {c for c in kept if not sg.inside(values[c], *band[c])}
+            fails_every = fails if fails_every is None else fails_every & fails
+            if not fails:
+                return {"passed": True, "texts": texts, "at": f"{group} F {f}"}
+    return {"passed": False, "texts": texts, "fails": sorted(fails_every or ())}
+
+
+def static(device: Device, core: Core) -> dict[str, float]:
+    """Floor 1 on the program with the core's output control: over all cells x turns x (quarters if it moves the output)."""
+    quarters = range(4) if core.graph != "none" and core.control in ("output", "both") else (0,)
+    written = total = two = 0
+    lengths = []
+    for c in range(len(device.cells)):
+        for t in range(sg.STEPS):
+            for q in quarters:
+                total += 1
+                piece = device.write(c, t, q, core, None)
+                if piece is None:
+                    continue
+                written += 1
+                cw = st.coarse(piece)
+                lengths.append(len(cw))
+                two += sum(s in st.GALLOWS_SYMBOLS for s in cw) >= 2
+    distinct = len({device.write(c, 0, 0, core, None) for c in range(len(device.cells))} - {None})
+    return {"writable": written / total if total else 0.0, "distinct": distinct, "two_gallows": two / written if written else 0.0, "length": sum(lengths) / len(lengths) if lengths else 0.0}
+
+
+def floor1(stat: dict[str, float]) -> list[str]:
+    """sieve_grammar.floor1 against the widest band of the three hands (a property of the program, not of a hand)."""
+    m19 = max(bands()[h]["M19"][1] for h in HANDS)
+    m22 = max(bands()[h]["M22"][1] for h in HANDS)
+    return sg.floor1(stat, m19, m22)
+
+
+def axis_values(core: Core) -> dict[str, str]:
+    p = core.program
+    return {
+        "length": str(p.length), "in": f"{p.vin[0]}{p.vin[1]}", "in_ring": str(p.vin[0]), "out": f"{p.vout[0]}{p.vout[1]}", "out_ring": str(p.vout[0]),
+        "out_mode": p.vout[1], "middle": " ".join(p.mids) or ".", "driver": core.driver, "rule": f"{core.driver} k{core.step}", "cell": core.cell,
+        "graph": core.graph, "trigger": core.trigger if core.graph != "none" else "-", "control": core.control if core.graph != "none" else "-",
+    }
+
+
+def scribe_values(s: Scribe) -> dict[str, str]:
+    return {"unit": s.unit, "null": s.null, "nullstate": s.nullstate, "q": s.q, "marker": f"{s.marker} {s.marker_mode}" if s.marker != "none" else "none"}
+
+
+def hand_word_counts() -> Counter:
+    c: Counter = Counter()
+    for p in corpus.paragraph_tokens():
+        for line in p:
+            for t in line:
+                c[t.hand] += 1
+    return c
+
+
+def replace(core: Core, **kw) -> Core:
+    return dataclasses.replace(core, **kw)
