@@ -85,3 +85,21 @@ def test_no_sieve_script_reads_data_by_file_location_or_working_directory():
         assert not uses, (path.name, uses)
         assert not re.search(r'Path\("[^"]*"\)\.read_text', text), path.name
         assert "HERE /" not in text, path.name
+
+
+def test_marker_pilot_output_fits_a_try_and_round_trips():
+    import dataclasses
+    import pytest
+    import sieve_grammar as sg
+
+    base = sg.marker_pilot_machines()
+    jobs = [(dataclasses.replace(m, marker=mk, marker_mode=mode), seed) for m, seed in base for mk, mode in sg.MARKER_COMBOS]
+    jobs = [j for j in jobs if not sg.constant_marker(j[0])]
+    worst = "M1 M2 M3y M4 M6 M7 M9e M9a M11 M13 M14 M14b M15 M20e M27h M27x"
+    results = [{"machine": str(m), "base": str(dataclasses.replace(m, marker="none", marker_mode="state")), "marker": m.marker, "marker_mode": m.marker_mode, "floor1": [], "passed": False, "at": "italianmed F 0.5", "fails": worst.split(), "texts": 27} for m, _ in jobs[0::4]]
+    line = sg.compact_marker_results(results, base)
+    assert len(line) < sg.MARKER_LINE_LIMIT
+    back = sg.expand_marker_results(line, base)
+    assert [(r["machine"], r["fails"], r["texts"]) for r in back] == [(r["machine"], r["fails"], r["texts"]) for r in results]
+    with pytest.raises(ValueError):
+        sg.compact_marker_results(results * 3, base)

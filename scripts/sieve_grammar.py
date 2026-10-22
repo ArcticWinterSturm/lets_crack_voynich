@@ -1321,8 +1321,9 @@ def marker_pilot(workers: int, part: tuple[int, int] = (0, 1)) -> None:
     The 200 machines of pilotseam, each with every marker combination (paired: the same machine, seed and floor
     1); floors 2+3 jointly by axis_pilot_job. Without a marker the machines are the pilotseam run itself
     (sieve_seam_survivors.txt, rebuilt texts identical: Setting draws the rng in the old order). With part k/n
-    only every n-th job from k (a piece for the pool); the results per machine go to stdout as one JSON line
-    (MARKER_RESULTS ...), pilotmarkermerge puts the pieces together.
+    only every n-th job from k (a piece for the pool); the results go to stdout as one compact JSON line
+    (MARKER_RESULTS, compact_marker_results: a machine as its index in marker_pilot_machines and MARKER_COMBOS, under
+    MARKER_LINE_LIMIT, since a try's output is cut at 40 kB), pilotmarkermerge puts the pieces together.
     """
     base = marker_pilot_machines()
     jobs = [(dataclasses.replace(m, marker=mk, marker_mode=mode), seed) for m, seed in base for mk, mode in MARKER_COMBOS]
@@ -1337,8 +1338,7 @@ def marker_pilot(workers: int, part: tuple[int, int] = (0, 1)) -> None:
             results.append(r)
             put_progress(name, i + 1, len(jobs), t0)
     put_progress(name, len(jobs), len(jobs), t0, force=True)
-    keys = ("machine", "base", "marker", "marker_mode", "floor1", "passed", "at", "fails", "texts")
-    print("MARKER_RESULTS " + json.dumps([{k: r.get(k) for k in keys} for r in results]))
+    print("MARKER_RESULTS " + compact_marker_results(results, base))
     if part[1] == 1:
         report_marker_pilot(results, len(base), time.time() - t0, workers)
 
@@ -1353,12 +1353,37 @@ def put_progress(name: str, done: int, total: int, t0: float, force: bool = Fals
     lamac.put_status(name, head + "\n", Path("lamac_status"), force=force)
 
 
+MARKER_LINE_LIMIT = 30_000
+
+
+def compact_marker_results(results: list[dict], base: list[tuple[Machine, int]]) -> str:
+    """
+    [base index, combo index, floor 1 failed, passed, at, fails joined by spaces, texts] per machine; ValueError
+    (fail-loud) when the line would not fit MARKER_LINE_LIMIT.
+    """
+    index = {str(m): i for i, (m, _) in enumerate(base)}
+    rows = [[index[r["base"]], MARKER_COMBOS.index((r["marker"], r["marker_mode"])), int(bool(r["floor1"])), int(r["passed"]), r.get("at") or "", " ".join(r.get("fails") or ()), r["texts"]] for r in results]
+    line = json.dumps(rows, separators=(",", ":"))
+    if len(line) > MARKER_LINE_LIMIT:
+        raise ValueError(f"MARKER_RESULTS of {len(line)} characters would be cut in a try's output (limit {MARKER_LINE_LIMIT}): more parts")
+    return line
+
+
+def expand_marker_results(line: str, base: list[tuple[Machine, int]]) -> list[dict]:
+    out = []
+    for bi, ci, f1, passed, at, fails, texts in json.loads(line):
+        machine = base[bi][0]
+        mk, mode = MARKER_COMBOS[ci]
+        out.append({"machine": str(dataclasses.replace(machine, marker=mk, marker_mode=mode)), "base": str(machine), "marker": mk, "marker_mode": mode, "floor1": bool(f1), "passed": bool(passed), "at": at or None, "fails": fails.split(), "texts": texts})
+    return out
+
+
 def marker_pilot_merge(paths: list[str]) -> None:
     """The pieces of pilotmarker (try outputs with a MARKER_RESULTS line) put together and reported."""
     results = []
     for path in paths:
         line = next(l for l in Path(path).read_text().splitlines() if l.startswith("MARKER_RESULTS "))
-        results.extend(json.loads(line[len("MARKER_RESULTS ") :]))
+        results.extend(expand_marker_results(line[len("MARKER_RESULTS ") :], marker_pilot_machines()))
     report_marker_pilot(results, SEAM_PILOT, float("nan"), 0)
 
 
