@@ -1,0 +1,228 @@
+
+Where does the scribe get q at the start of a word? On the wheel q stands only in the item qokar (ring 1); in the
+manuscript q stands first in its word (q o ... in nearly all), and the sieve of machines needs a mechanism that
+writes it (sieve_grammar.py, scribe axis q: none / prefix_o / y_to_qo; theory odkud_q). Five hypotheses side by
+side, none chosen (RemoteFox 22 Oct 2026: test them all):
+
+  a  separable prefix of the scribe: q + a word that exists without q, q chosen freely
+  b  setting marker (RemoteFox 22 Oct 2026: the first sign of a word can be the setting of the wheel, written down):
+     q carries information about what follows (in the word, in the next word) and none about what came before
+  c  from the item qokar: what follows q looks like o k ar more often than after a plain o
+  d  rewrite rule o -> q o at the start of a word under conditions: place in the line, page, hand
+  e  seam through q: does q depend on the end of the word before (q changes the seam) or is it transparent to it
+
+Scope     (RemoteFox 22 Oct 2026: not the whole text, the long pages) f66r, f49v, f58r, f85r1, f85r2, each alone and
+          the five together; the running text (loci P and the circle text C of f85r2), labels left out. One page is
+          one hand here (f66r 5, f49v 1, f58r 3, f85r1 and f85r2 2), so hand is page in the pooled scope.
+Reading   ZL through canon_alphabet.unit_readings (the canon): a word is its units, each unit kept as a CLASS of its
+          readings and named by the first (ch -> ee, a bench with k -> kee standing for kee/eke/eek, sh -> see
+          standing for its nine readings, the a family one unit: ar, aiin ...). Identity of words and of units is the
+          identity of these classes, so the alternatives do not change any count here. RemoteFox's own readings of
+          the five pages (remotefox/cteni/) are templates not filled yet. r and s: the seam context is also counted
+          with r and s as one class (rs_hook).
+Population the words whose core starts with o (core = the word without a leading q): every q o ... word and every
+          o ... word. The q flag on them is the choice the hypotheses explain. q words whose core does not start with
+          o are counted and shown, not tested.
+Measures  on the population, mutual information of the q flag with
+            prev_end   the last unit of the word before in the line (^ at the line start)          -> d, e
+            place      first word / second / last / inside of the line                            -> d
+            page       the page (pooled scope only; = hand)                                       -> d
+            next_unit  the unit after o in the core ($ when the core is o alone)                  -> b, c
+            next_word  the first unit of the next word in the line ($ at the line end)            -> b
+            core       the core itself (q bound to a word type rather than chosen per token)      -> against a
+          okar = mean longest common prefix of the core with o k ar, q words minus plain o words      -> c
+          a_drop = share of q o X tokens whose o X exists as a word of the scope, against the same share for
+            u o X tokens with any first unit u other than q (does u o X without u exist), two-proportion z;
+            descriptive only: in the first run it could not tell the free plant from the lexical one (the rest of
+            ANY first unit exists about as often, o words being most of the vocabulary)
+          a_y = share of q o X whose y X exists, against plain o X whose y X exists (scribe axis y_to_qo: y read
+            as q o); descriptive, no plant, confounded with next_unit (which X go with q)
+Null      for the MI and okar: the q flag permuted inside each page (keeps page and hand; for page itself over the
+          scope), PERMS permutations, p one-sided; significant at p <= ALPHA. For a_drop and a_y: z >= Z.
+Check     planted texts of the size of each scope: the scope's text with every leading q removed, then q put back
+          on the population by one hypothesis at the scope's own rate of q (odds ODDS for the favoured words), then
+          the scribe's local errors (ERRORS of the words: one unit replaced or dropped, or q added or dropped).
+            free     a: q on any population word with one probability
+            lexical  q bound to word types (every token of the chosen o types gets q; the null of a)
+            marker   b: favoured when the unit after o is one of the commonest units other than k (about 1/3)
+            qokar    c: favoured when the core starts o k
+            rule     d: favoured on the first two words of a line, and on f66r and f85r1 in the pooled scope
+            seam     e: favoured after a word ending in y
+          A hypothesis is distinguishable in a scope when its signature fires on its own plant in >= POWER of SEEDS
+          texts and on every other plant (qokar excepted for b) in <= FALSE of them; else "indistinguishable". Signatures:
+            a = no context MI (prev_end, place, page, next_unit, next_word) and no core MI: q chosen freely per
+                token (an absence signature: it fires on the free plant, any dependence kills it);  b = next_unit or next_word;
+            c = okar;  d = place or page;  e = prev_end.  c is a special case of b (its plant fires b as well).
+Merged    nothing beyond the canon; words with an unreadable glyph stay in the line (they hold the seam and the place).
+
+
+PREDICTION (written before the numbers):
+  real: q depends on the end of the word before (y before q o, the known -y | q o seam) -> e fires on the pooled
+  pages and on the larger ones; the unit after o differs (q o k more than o k) -> b and c fire on the pooled
+  pages; the rests of q words often stand alone (o k ee d y) -> a_drop high, but a fails as a signature
+  because a context fires; place weak. Check: each plant fires its own signature on the pooled scope; on a
+  single page (11 to 44 q words) most are indistinguishable, f49v (11 q words) all.
+  (second run: the first showed a_drop cannot tell the free plant from the lexical one, a is now the absence
+  signature; the prediction for a stays: silent wherever any context fires.)
+
+=== f66r: 32 lines, 294 words; q first in 44 words, q inside a word 0; population (core o...) 82, q rate 0.54
+  prev_end      0.2532 bits             p <0.003  *
+  prev_end_rs   0.2532 bits             p <0.003  *
+  place         0.0829 bits             p 0.042
+  next_unit     0.1957 bits             p 0.005  *
+  next_word     0.2096 bits             p 0.157
+  core          0.6818 bits             p 0.100
+  okar          0.2572 units of o k ar  p 0.027
+  a_drop       q o X 0.39 (n 44)   u o X, u != q 0.22 (n 32)   z +1.6
+  a_y          q o X 0.09 (n 44)   plain o X 0.00 (n 38)   z +1.9
+  q words whose rest stands alone: q.o.k.y (o.k.y), q.o.k.e.o.d.y (o.k.e.o.d.y), q.o.k.al (o.k.al), q.o.k.e.e.s (o.k.e.e.s), q.o.t.e.y (o.t.e.y), q.o.k.ar (o.k.ar), q.o.k.e.e.y (o.k.e.e.y), q.o.k.e.d.y (o.k.e.d.y)
+  q words whose rest does not:     q.o.k.e.e.o.d.y, q.o.k.al.d.y, q.o.k.e.e.d.ar, q.o.k.e.e.d.y, q.o.k.see.d, q.o.t.e.d.y, q.o.t.e.d.al, q.o.k.see.y
+  unit after o, q o ...: {'k': 30, 't': 10, 'p': 2, '$': 1, 'tee': 1}   o ...: {'k': 16, 't': 10, 'l': 9, 'p': 1, 'd': 1, 'f': 1}
+  end of the word before, q o ...: {'y': 30, 'l': 5, '^': 4, 'd': 2, 'ar': 1, 'aiin': 1}   o ...: {'y': 12, 'ar': 6, 'l': 4, 'aiin': 3, 'al': 3, 's': 3}
+  q / population by place: first 4/5   second 5/10   inside 34/58   last 1/9
+  check (30 planted texts per plant, rate 0.54, odds 3, errors 3%): share of texts each signature fires
+    plant        a      b      c      d      e  
+    free        0.97   0.00   0.00   0.00   0.00
+    lexical     0.00   0.27   0.10   0.03   0.00
+    marker      0.03   0.97   0.00   0.03   0.07
+    qokar       0.00   1.00   1.00   0.00   0.00
+    rule        0.10   0.03   0.00   0.87   0.00
+    seam        0.13   0.07   0.00   0.23   0.83
+  manuscript: a silent   b indistinguishable   c silent   d indistinguishable   e FIRES
+
+=== f49v: 26 lines, 143 words; q first in 11 words, q inside a word 0; population (core o...) 21, q rate 0.52
+  prev_end      0.2721 bits             p 0.229
+  prev_end_rs   0.2721 bits             p 0.229
+  place         0.1769 bits             p 0.297
+  next_unit     0.4016 bits             p 0.017
+  next_word     0.2113 bits             p 0.643
+  core          0.9984 bits             p 0.219
+  okar          0.3455 units of o k ar  p 0.145
+  a_drop       q o X 0.00 (n 11)   u o X, u != q 0.00 (n 48)   z +0.0
+  a_y          q o X 0.00 (n 11)   plain o X 0.00 (n 10)   z +0.0
+  q words whose rest stands alone: -
+  q words whose rest does not:     q.o.k.ee.y, q.o.k.ee.o.d, q.o.t.ee.ar, q.o.t.ee.y, q.o.t.e.e.e.s, q.o.k.see.o, q.o.k.e.o.l, q.o.t.ee.o
+  unit after o, q o ...: {'k': 6, 't': 5}   o ...: {'aiin': 3, 'k': 2, 'ee': 2, 't': 2, 'p': 1}
+  end of the word before, q o ...: {'^': 8, 'aiin': 2, 'y': 1}   o ...: {'^': 5, 'y': 2, 'l': 2, 'o': 1}
+  q / population by place: first 8/13   second 1/2   inside 0/3   last 2/3
+  check (30 planted texts per plant, rate 0.52, odds 3, errors 3%): share of texts each signature fires
+    plant        a      b      c      d      e  
+    free        1.00   0.00   0.00   0.00   0.00
+    lexical     0.93   0.07   0.00   0.03   0.00
+    marker      0.63   0.37   0.00   0.00   0.00
+    qokar       0.53   0.47   0.53   0.00   0.00
+    rule        0.63   0.17   0.03   0.27   0.20
+    seam        0.93   0.00   0.00   0.00   0.07
+  manuscript: a indistinguishable   b indistinguishable   c silent   d indistinguishable   e indistinguishable
+
+=== f58r: 41 lines, 378 words; q first in 28 words, q inside a word 1; population (core o...) 113, q rate 0.25
+  prev_end      0.1245 bits             p 0.080
+  prev_end_rs   0.1136 bits             p 0.075
+  place         0.0097 bits             p 0.698
+  next_unit     0.2809 bits             p <0.003  *
+  next_word     0.1262 bits             p 0.456
+  core          0.6331 bits             p 0.207
+  okar          0.4546 units of o k ar  p <0.003  *
+  a_drop       q o X 0.36 (n 28)   u o X, u != q 0.43 (n 54)   z -0.6
+  a_y          q o X 0.18 (n 28)   plain o X 0.19 (n 85)   z -0.1
+  q words whose rest stands alone: q.o.k.al.y (o.k.al.y), q.o.k.aiin (o.k.aiin), q.o.r (o.r), q.o.ar (o.ar), q.o.t.e.y (o.t.e.y), q.o.k.al (o.k.al), q.o.k.ar (o.k.ar)
+  q words whose rest does not:     q.o.k.y, q.o.k.al.d.y, q.o.pee.o.d.y, q.o.k.al.am, q.o.et.aiin, q.o.p.a.i.m, q.o.t.y.see.e.y, q.o.t.o.l.y
+  unit after o, q o ...: {'k': 17, 't': 4, 'r': 1, 'ar': 1, 'pee': 1, 'et': 1}   o ...: {'t': 32, 'l': 17, 'k': 15, 'p': 5, 'r': 4, 'd': 4}
+  end of the word before, q o ...: {'y': 13, 'al': 5, 'l': 3, '^': 2, 'am': 2, 'aiin': 1}   o ...: {'y': 29, 'al': 11, 'ar': 10, 'aiin': 10, 'r': 6, '^': 5}
+  q / population by place: first 2/7   second 4/13   inside 20/78   last 2/15
+  check (30 planted texts per plant, rate 0.25, odds 3, errors 3%): share of texts each signature fires
+    plant        a      b      c      d      e  
+    free        0.97   0.00   0.00   0.03   0.00
+    lexical     0.00   0.10   0.00   0.00   0.00
+    marker      0.73   0.27   0.00   0.00   0.00
+    qokar       0.70   0.23   0.70   0.00   0.07
+    rule        0.33   0.00   0.00   0.53   0.13
+    seam        0.57   0.00   0.00   0.00   0.40
+  manuscript: a indistinguishable   b indistinguishable   c FIRES   d silent   e indistinguishable
+
+=== f85r1: 35 lines, 347 words; q first in 44 words, q inside a word 0; population (core o...) 142, q rate 0.30
+  q words whose core does not start with o (not tested): q.e.k.e.d.y
+  prev_end      0.1475 bits             p 0.010  *
+  prev_end_rs   0.1475 bits             p 0.007  *
+  place         0.0731 bits             p 0.007  *
+  next_unit     0.2418 bits             p <0.003  *
+  next_word     0.1004 bits             p 0.177
+  core          0.5706 bits             p 0.027
+  okar          0.2894 units of o k ar  p 0.007  *
+  a_drop       q o X 0.47 (n 43)   u o X, u != q 0.48 (n 25)   z -0.1
+  a_y          q o X 0.12 (n 43)   plain o X 0.09 (n 99)   z +0.5
+  q words whose rest stands alone: q.o.k.ee.d.y (o.k.ee.d.y), q.o.k.e.d.y (o.k.e.d.y), q.o.k.ar (o.k.ar), q.o.t.ee.d.y (o.t.ee.d.y), q.o.t.e.d.y (o.t.e.d.y), q.o.t.ee.e.d.y (o.t.ee.e.d.y), q.o.t.al (o.t.al), q.o.t.aiin (o.t.aiin)
+  q words whose rest does not:     q.o.d.aiin, q.o.p.ar, q.o.tee.d.y, q.o.k.e.ee.y, q.o.k.e.e.d.y, q.o.k.e.e.y, q.o.d.al, q.o.k.e.see.y
+  unit after o, q o ...: {'k': 19, 't': 10, 'p': 5, 'd': 3, 'tee': 2, 'f': 2}   o ...: {'t': 33, 'l': 21, 'k': 19, 'r': 13, 'p': 5, 'd': 4}
+  end of the word before, q o ...: {'y': 35, 'ar': 2, 'aiin': 1, 'd': 1, 'l': 1, 'air': 1}   o ...: {'y': 45, 'aiin': 16, 'ar': 15, 'r': 5, 'al': 5, '^': 4}
+  q / population by place: first 1/5   second 3/12   inside 39/108   last 0/17
+  check (30 planted texts per plant, rate 0.30, odds 3, errors 3%): share of texts each signature fires
+    plant        a      b      c      d      e  
+    free        0.93   0.03   0.00   0.00   0.03
+    lexical     0.00   0.27   0.10   0.03   0.07
+    marker      0.50   0.50   0.00   0.00   0.00
+    qokar       0.27   0.70   1.00   0.00   0.03
+    rule        0.10   0.03   0.03   0.83   0.20
+    seam        0.60   0.00   0.00   0.03   0.37
+  manuscript: a indistinguishable   b indistinguishable   c FIRES   d FIRES   e indistinguishable
+
+=== f85r2: 24 lines, 156 words; q first in 22 words, q inside a word 1; population (core o...) 83, q rate 0.27
+  prev_end      0.1451 bits             p 0.160
+  prev_end_rs   0.1451 bits             p 0.120
+  place         0.0194 bits             p 0.601
+  next_unit     0.2948 bits             p <0.003  *
+  next_word     0.1671 bits             p 0.257
+  core          0.7288 bits             p 0.005  *
+  okar          0.3308 units of o k ar  p <0.003  *
+  a_drop       q o X 0.18 (n 22)   u o X, u != q 0.27 (n 15)   z -0.6
+  a_y          q o X 0.05 (n 22)   plain o X 0.05 (n 61)   z -0.1
+  q words whose rest stands alone: q.o.t.aiin (o.t.aiin), q.o.t.ee.d.y (o.t.ee.d.y), q.o.d.ar (o.d.ar), q.o.d.ain (o.d.ain)
+  q words whose rest does not:     q.o.d.aiin, q.o.k.al, q.o.p.ee.a.s, q.o.t.e.d.aiin, q.o.t.o.r, q.o.k.e.d.y, q.o.tee.e.y, q.o.t.e.d.ar
+  unit after o, q o ...: {'t': 7, 'k': 7, 'd': 4, 'p': 1, 'tee': 1, 'e': 1}   o ...: {'t': 20, 'l': 15, 'r': 10, 'd': 4, 'p': 4, 'k': 2}
+  end of the word before, q o ...: {'y': 12, 'aiin': 3, '^': 3, 'ar': 3, 'd': 1}   o ...: {'y': 15, 'aiin': 13, '^': 11, 'ar': 7, 's': 5, 'l': 3}
+  q / population by place: first 3/14   second 5/12   inside 12/52   last 2/5
+  check (30 planted texts per plant, rate 0.27, odds 3, errors 3%): share of texts each signature fires
+    plant        a      b      c      d      e  
+    free        0.90   0.03   0.03   0.03   0.00
+    lexical     0.00   0.43   0.00   0.03   0.00
+    marker      0.83   0.13   0.00   0.00   0.00
+    qokar       0.77   0.17   0.43   0.07   0.00
+    rule        0.40   0.00   0.00   0.60   0.03
+    seam        0.73   0.00   0.00   0.00   0.23
+  manuscript: a indistinguishable   b indistinguishable   c indistinguishable   d silent   e indistinguishable
+
+=== all five: 158 lines, 1318 words; q first in 149 words, q inside a word 2; population (core o...) 441, q rate 0.34
+  q words whose core does not start with o (not tested): q.e.k.e.d.y
+  prev_end      0.1113 bits             p <0.003  *
+  prev_end_rs   0.1088 bits             p <0.003  *
+  place         0.0180 bits             p 0.007  *
+  page          0.0389 bits             p <0.003  *
+  next_unit     0.2135 bits             p <0.003  *
+  next_word     0.0771 bits             p 0.010  *
+  core          0.5549 bits             p <0.003  *
+  okar          0.3730 units of o k ar  p <0.003  *
+  a_drop       q o X 0.55 (n 148)   u o X, u != q 0.63 (n 174)   z -1.5
+  a_y          q o X 0.31 (n 148)   plain o X 0.17 (n 293)   z +3.4
+  q words whose rest stands alone: q.o.k.y (o.k.y), q.o.k.al (o.k.al), q.o.k.ar (o.k.ar), q.o.k.e.o.d.y (o.k.e.o.d.y), q.o.k.e.d.y (o.k.e.d.y), q.o.k.al.y (o.k.al.y), q.o.k.ee.d.y (o.k.ee.d.y), q.o.d.aiin (o.d.aiin)
+  q words whose rest does not:     q.o.k.al.d.y, q.o.k.o.r, q.o.k.e.e.d.y, q.o.k.e.e.o.d.y, q.o.p.ar, q.o.k.see.e.y, q.o.k.ee.o.d, q.o.t.ee.ar
+  unit after o, q o ...: {'k': 79, 't': 36, 'p': 9, 'd': 7, 'tee': 4, 'pee': 2}   o ...: {'t': 97, 'l': 62, 'k': 54, 'r': 27, 'p': 16, 'd': 13}
+  end of the word before, q o ...: {'y': 91, '^': 18, 'l': 9, 'aiin': 8, 'ar': 6, 'al': 5}   o ...: {'y': 103, 'aiin': 42, 'ar': 38, '^': 26, 'al': 19, 'l': 17}
+  q / population by place: first 18/44   second 18/49   inside 105/299   last 7/49
+  check (30 planted texts per plant, rate 0.34, odds 3, errors 3%): share of texts each signature fires
+    plant        a      b      c      d      e  
+    free        0.97   0.03   0.00   0.00   0.00
+    lexical     0.00   0.93   0.10   0.03   0.00
+    marker      0.00   1.00   0.00   0.00   0.00
+    qokar       0.00   1.00   1.00   0.23   0.03
+    rule        0.03   0.00   0.00   0.97   0.13
+    seam        0.00   0.03   0.00   0.27   1.00
+  manuscript: a silent   b indistinguishable   c FIRES   d indistinguishable   e FIRES
+
+SUMMARY (signature on the manuscript; indistinguishable = its own plant not found or another plant fires it)
+  scope       a                   b                   c                   d                   e                 
+  f66r        silent              indistinguishable   silent              indistinguishable   FIRES             
+  f49v        indistinguishable   indistinguishable   silent              indistinguishable   indistinguishable 
+  f58r        indistinguishable   indistinguishable   FIRES               silent              indistinguishable 
+  f85r1       indistinguishable   indistinguishable   FIRES               FIRES               indistinguishable 
+  f85r2       indistinguishable   indistinguishable   indistinguishable   silent              indistinguishable 
+  all five    silent              indistinguishable   FIRES               indistinguishable   FIRES             
