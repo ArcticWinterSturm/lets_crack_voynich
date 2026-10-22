@@ -760,9 +760,7 @@ def main() -> None:
     print(f"form {args.form}, hands {args.hands}, variant {args.variant}, states {args.states}, unit {args.unit}, {len(pieces)} pieces" + (f", plant {json.dumps({k: v for k, v in planted.items() if k != 'table'})}" if planted else ""), flush=True)
     if planted and "table" in planted:
         print("  planted table (last unit -> shift, place): " + ", ".join(f"{u} {d} ({d % sk.PLACES})" for u, d in planted["table"].items()))
-    name = args.job or (args.checkpoint.stem if args.checkpoint else None)
-    if name is None and planted:
-        name = f"try_solvermotion_{args.variant}_{args.mechanism}_f{int(args.f * 100)}_{args.form}_h{args.hands}"
+    name = status_name(args, sys.argv[0])
     progress = sk.Progress(name, args.variant) if name else None
     if progress is not None:
         progress.expect(work_of(args))
@@ -771,6 +769,19 @@ def main() -> None:
         sk.save(args.checkpoint, {"finished": True, "mode": "motion", "form": args.form, "hands": args.hands, "variant": args.variant, "states": args.states, "unit": args.unit, "rows": rows})
     if progress is not None:
         progress.finish()
+
+
+def status_name(args: argparse.Namespace, argv0: str) -> str | None:
+    """
+    The job the status belongs to: --job in the pool, else the checkpoint's name; a try runs its script as
+    <try name>.py (lamac_queue.launch_try), so there the script's own name is the job.
+    """
+    if args.job:
+        return args.job
+    if args.checkpoint:
+        return args.checkpoint.stem
+    stem = Path(argv0).stem
+    return stem if stem.startswith("try_") else None
 
 
 def verdict(rows: list[dict], required: tuple[str, ...]) -> dict | None:

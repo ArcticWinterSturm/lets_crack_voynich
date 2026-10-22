@@ -96,3 +96,31 @@ def test_the_glyph_chains_are_the_sum_over_every_reading_and_path():
     assert math.isclose(math.log(total), stats["loglik"], rel_tol=1e-9)
     assert math.isclose(stats["xi"].sum() + stats["jumps"].sum(), 4.0)
     assert math.isclose(stats["GT"].sum(), 5.0)
+
+
+def test_the_status_runs_to_a_forced_hundred_percent_under_the_try_name(monkeypatch):
+    import argparse
+    import lamac
+    import lamac_view
+
+    seen = []
+    monkeypatch.setattr(lamac, "put_status", lambda name, text, status_dir, force=False: seen.append((name, text, force)))
+    blank = argparse.Namespace(job=None, checkpoint=None)
+    assert sm.status_name(blank, "/tmp/try_solver-kolo-motion_20261022T135741_11ccff.abc/try_solver-kolo-motion_20261022T135741_11ccff.py") == "try_solver-kolo-motion_20261022T135741_11ccff"
+    assert sm.status_name(argparse.Namespace(job="solvermotion_M1_clean_h2_0", checkpoint=None), "x.py") == "solvermotion_M1_clean_h2_0"
+    assert sm.status_name(blank, "../scripts/solver_kolo_motion.py") is None
+    rng = np.random.default_rng(4)
+    wheel = sk.load_wheel()
+    pieces = [sk.Piece("p", [sk.Word(((wheel.row[(20 + j) % 68] or "o",),), (("y",),), "oy") for j in range(6)], None) for _ in range(30)]
+    args = argparse.Namespace(variant="M1", texts=["plant", "wheel0"], iterations=8)
+    progress = sk.Progress("try_x", "M1")
+    progress.expect(sm.work_of(args))
+    for i, name in enumerate(args.texts):
+        text, w = sk.text_of(name, pieces, wheel, 1)
+        sm.fit_motion(text, "M1", w, sk.POSITIONS, 1, iterations=8, progress=progress, step=(i + 1, 2))
+    assert math.isclose(progress.done, progress.total, rel_tol=1e-6)
+    progress.finish()
+    heads = [lamac_view.PROGRESS.search(text) for _, text, _ in seen]
+    assert all(heads) and {name for name, _, _ in seen} == {"try_x"}
+    percents = [int(m.group(5)) for m in heads]
+    assert percents == sorted(percents) and percents[-1] == 100 and seen[-1][2] and heads[-1].group(1) == "stageM1"
