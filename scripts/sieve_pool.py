@@ -162,10 +162,10 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
         fails: set[str] | None = None
         rec = {"p": False, "t": 0}
         for scribe in scribes_for(seed, scribes):
-            r = sx.floors23(device, core, scribe, hand, kept, rng)
+            r = floors23_m1(device, core, scribe, hand, kept, rng)
             rec["t"] += r["texts"]
             if r["passed"]:
-                rec.update(p=True, s=str(scribe), at=r["at"])
+                rec.update(p=True, s=str(scribe), at=r["at"], m1=r["m1"])
                 break
             fails = set(r["fails"]) if fails is None else fails & set(r["fails"])
         if not rec["p"]:
@@ -174,6 +174,39 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
     out["hands"] = hands
     out["sec"] = round(time.time() - t0, 2)
     return out
+
+
+def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, kept: list[str], rng: random.Random) -> dict:
+    """
+    sieve_axes.floors23, and whether the seam M1 is inside the hand's band in SOME text of the scan (M1 on its own,
+    not jointly: the check kept it at 95 % alone and dropped it from the joint set over one plant). Once the kept
+    conditions pass, the scan goes on for M1 alone until found.
+    """
+    band = sx.bands()[hand]
+    want = set(kept) | {"M1"}
+    order = list(sg.LANGUAGES)
+    rng.shuffle(order)
+    fails_every: set[str] | None = None
+    texts = 0
+    passed_at = None
+    m1 = False
+    for group in order:
+        key_seed = rng.randrange(2**31)
+        for f in sx.AXIS_F:
+            pages, _ = sx.generate(device, core, scribe, group, f, random.Random(key_seed), hand)
+            values = st.measures(pages, rng, want if passed_at is None else {"M1"})
+            texts += 1
+            m1 = m1 or sg.inside(values["M1"], *band["M1"])
+            if passed_at is None:
+                fails = {c for c in kept if not sg.inside(values[c], *band[c])}
+                fails_every = fails if fails_every is None else fails_every & fails
+                if not fails:
+                    passed_at = f"{group} F {f}"
+            if passed_at is not None and m1:
+                return {"passed": True, "texts": texts, "at": passed_at, "m1": True}
+    if passed_at is not None:
+        return {"passed": True, "texts": texts, "at": passed_at, "m1": False}
+    return {"passed": False, "texts": texts, "fails": sorted(fails_every or ())}
 
 
 class Progress:
@@ -244,26 +277,45 @@ def run(args: argparse.Namespace) -> None:
     report(state["records"])
 
 
-VARIANTS = (("without readback", False), ("with readback", True))
+VARIANTS = (("13 conditions", "plain"), ("+ readback as a cut", "readback"), ("+ M1 on its own", "m1"))
 
 
-def alive(r: dict, hand: str, with_readback: bool) -> bool:
-    return "hands" in r and r["hands"][hand]["p"] and (not with_readback or r.get("rbp", False))
+def alive(r: dict, hand: str, variant) -> bool:
+    """variant: plain / readback (also the readback mark) / m1 (also M1 inside in some text; None when not recorded)."""
+    if variant is True:
+        variant = "readback"
+    elif variant is False:
+        variant = "plain"
+    ok = "hands" in r and r["hands"][hand]["p"]
+    if variant == "readback":
+        return ok and r.get("rbp", False)
+    if variant == "m1":
+        return ok and r["hands"][hand].get("m1", False)
+    return ok
 
 
 def cost(records: list[dict]) -> None:
-    """Core-seconds a core for both variants, from the same records (a readback cut skips floors 2+3)."""
+    """
+    Core-seconds a core and the cores left for each variant, from the same records: a readback cut skips floors 2+3;
+    M1 on its own is scanned for in the run (records without it, from before, cannot say: counted apart).
+    """
     f23 = [r["sec"] - r["rb_sec"] for r in records if "hands" in r]
     rb = [r["rb_sec"] for r in records if "rb_sec" in r]
+    with_m1 = [r for r in records if "hands" not in r or any("m1" in r["hands"][h] or not r["hands"][h]["p"] for h in sx.HANDS)]
     print(f"\n  COST from {len(records)} cores: floor 1 + readback {statistics.fmean(rb) if rb else 0:.2f} s a floor-1 survivor, floors 2+3 {statistics.fmean(f23) if f23 else 0:.1f} s a core that reaches them")
-    for label, with_rb in VARIANTS:
-        secs = [r["rb_sec"] if with_rb and "rb_sec" in r and not r.get("rbp", False) else r["sec"] for r in records]
+    for label, variant in VARIANTS:
+        rows = with_m1 if variant == "m1" else records
+        secs = [r["rb_sec"] if variant == "readback" and "rb_sec" in r and not r.get("rbp", False) else r["sec"] for r in rows]
+        if not secs:
+            print(f"   {label}: no records that hold it")
+            continue
         mean = statistics.fmean(secs)
-        print(f"   {label}: {mean:.2f} core-s a core on average (median {statistics.median(secs):.2f}, max {max(secs):.0f}); a job of {max(1, int(1200 / mean))} cores ~ 20 min")
+        left = statistics.fmean(any(alive(r, h, variant) for h in sx.HANDS) for r in rows)
+        print(f"   {label} (n {len(rows)}): {mean:.2f} core-s a core (median {statistics.median(secs):.2f}, max {max(secs):.0f}); a job of {max(1, int(1200 / mean))} cores ~ 20 min; left for some hand {left:.2%}")
         for name in SPACES:
             space = Space(name)
             core_s = space.size * mean
-            print(f"     space {name:5}: {space.size:>15,} cores x {mean:.2f} s = {core_s / 3600:,.0f} core-h = {core_s / 86400 / 60:,.1f} days of a 60-slot pool")
+            print(f"     space {name:5}: {space.size:>15,} cores x {mean:.2f} s = {core_s / 3600:,.0f} core-h = {core_s / 86400 / 60:,.1f} days of a 60-slot pool; {space.size * left:,.0f} cores left")
 
 
 def report(records: list[dict]) -> None:
@@ -281,8 +333,8 @@ def report(records: list[dict]) -> None:
         cut = 1 - len(ok) / max(1, len(reached))
         power = "" if cut >= POWER or not reached else "  UNDECIDABLE (no power)"
         fails = Counter(c for r in reached if not r["hands"][hand]["p"] for c in r["hands"][hand].get("fails", ()))
-        both = sum(alive(r, hand, True) for r in records)
-        print(f"  hand {hand}: floors 2+3 cut {len(reached) - len(ok)} of {len(reached)} = {cut:.1%}{power}; survive without readback {len(ok)} of {n} = {len(ok) / n:.2%}, with readback {both} = {both / n:.2%}; failing in every text: " + ", ".join(f"{c} {k}" for c, k in fails.most_common(8)))
+        alive_n = {v: sum(alive(r, hand, v) for r in records) for _, v in VARIANTS}
+        print(f"  hand {hand}: floors 2+3 cut {len(reached) - len(ok)} of {len(reached)} = {cut:.1%}{power}; survive of {n}: " + ", ".join(f"{label} {alive_n[v]} = {alive_n[v] / n:.2%}" for label, v in VARIANTS) + "; failing in every text: " + ", ".join(f"{c} {k}" for c, k in fails.most_common(8)))
     print(f"  hands {', '.join(sx.UNDECIDABLE_HANDS)}: undecidable (no targets), never cut")
 
 
@@ -302,12 +354,12 @@ def summary(args: argparse.Namespace) -> None:
             for hand in sx.HANDS:
                 for _, with_rb in VARIANTS:
                     axes[axis][v][hand, with_rb] += alive(r, hand, with_rb)
-    print("\n  SURVIVAL BY AXIS VALUE, % of the value's cores, hand 1 / 2 / 3, WITHOUT readback || WITH readback (- = none)")
+    print("\n  SURVIVAL BY AXIS VALUE, % of the value's cores, hand 1 / 2 / 3, " + " || ".join(label for label, _ in VARIANTS) + " (- = none)")
     for axis in ("length", "in_ring", "in", "out_ring", "out_mode", "driver", "cell", "graph", "trigger", "control"):
         print(f"   {axis}:")
         for v, c in sorted(axes[axis].items()):
             cols = [" / ".join(f"{100 * c[h, w] / c['n']:5.2f}" if c[h, w] else "    -" for h in sx.HANDS) for _, w in VARIANTS]
-            print(f"     {v:14} n {c['n']:6}  {cols[0]}  ||  {cols[1]}")
+            print(f"     {v:14} n {c['n']:6}  " + "  ||  ".join(cols))
     print("\n  SCRIBE VALUES of the passing settings, per hand (counts):")
     for hand in sx.HANDS:
         sc = defaultdict(Counter)
