@@ -344,3 +344,22 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - B nejlepší k 34 ve všech blocích kromě standing ruka 1 (k 17) a bucket ruka 1 stupeň 1 (k 0); zamíchaná kola s úplným stupněm 1 v dílčích výpisech: k 34 v 5 z 11, k 0, 17, 51 v dalších 5 (násobek 17 = totéž místo řady)
 - Bs: no finding 18 z 18 (stupeň 1, 2 i otočení na stránku); nejlepší k 0 v 17 z 18; ruka 2 stupeň 2 pravé kolo nad 10 / 7 / 11 / 12 / 10 / 9 z 19 zamíchaných (8. až 13. místo), stupeň 1 nad 15 až 18; zisky stupně 2 +0,0305 až +0,0807 při volném modelu 5,06 až 5,83; otočení ruky 2: 0, 60, 60, 60, 60, 26
 - → I147 ne pro krok k po slově (kontrola jen F 0,5); stopa ruky 2 v B nejspíš náhoda (6 podob = čtení téhož rukopisu, náskok 0,003 až 0,010, Bs ji nezopakuje)
+
+### 22. 10. 17:00 · Dorovnání zápisů 21. a 22. 10.: verdikt s3b, rám = stav, Rosetta p4s, šev jako filtr, síto, prevring, I75/I81 (Claude)
+
+- verdikt s3b ráno (`data/hruba_family_verdict_run.txt`): čtení A 13 z 540 nad prahem (27 buněk × top 20), čtou běhy jednotlivých písmen; plant A projde práh jen v menšině buněk; π-nula planty 36 z 36, rukopis 22 ze 180, zisky 0,0005 až 0,014
+- verdikt s3b podle zisku (`data/hruba_family_verdict_gain_run.txt`): nových v top 20 čtení A 0 z 93, π-nula 27 z 244
+- → I148 ne (A pro řídkou šifru slabé)
+- rám = stav `cap1` (`data/lamac_ramstav_check_run.txt`, `data/lamac_ramstav_cap1_*_run.txt`, `data/ramstav_check_0627.txt`): kontrola plant30 8 z 8, plant50 5 z 8, zamíchaný 0; rukopis zisk −0,019 až +0,011, rozpětí nul 0,003 až 0,011
+- → I149 ne; `cap2`, `unit`, `frame` kontrolou neprošly
+- Rosetta f66r `kostra_p4s` (staré čtení): 768 z 769 dílů, 5 879 328 konfigurací, rukopis 0, nulové tabulky 11 785, kontroly 27 961 / 0 minuto; znaky cíle umí 105 z 384 zařízení (kanon 87)
+- → I150 slabé; přepočet `kostra_p4c` běží
+- šev jako filtr (`data/navrh_sev_jako_podminka_2026-10-22.md`, prototyp): nosič medián 8,4 z 25, závislost na otočení = `turn_matters` 100 % / 99,7 %, směs G 0,3 1 z 6, G 0,6 5 z 6, G 1,0 6 z 6; 38 % dvojic švu končí mimo řadu
+- → I151 ne jako filtr
+- síto patra 1+2 (`data/sieve_pilot_run.txt`): patro 1 343 z 1 576, patro 2 893 z 1 233, přežije 340 (21,6 %), prevword 47 %
+- síto patro 3 (`data/sieve_check3_run.txt`, `data/sieve_pilot3_run.txt`, `data/sieve_pilot3_noM20_run.txt`): kontrola zasazených ≥ 95 %, vyřazeny M3a, M19, M22, M22cv; 150 ze 150 ven, M20q ve všech; bez M20 60 z 60, M27x 65 % (jediný důvod 30), M27t 32 %
+- → I152: gramatika nedosáhne `q` na začátku slova ani podílu hapaxů; model písaře
+- prevring (zkoušky lamače, latina): planty 3 ze 4 rank 1 (+0,243, +0,112, +0,340), čtvrtý přeskočen pokrytím 28 %; rukopis změřeno 4 z 1 119 (+0,002 až +0,040)
+- → I153 nerozhodnuto, zaparkováno
+- I75/I81 v kanonu (`data/seam_ring_place_run.txt`): test B průměrné p 0,20 až 0,89, test A 0,13 až 0,99
+- → I154 ne (bez zasazené kontroly)

@@ -240,6 +240,62 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Soubory:** `scripts/solver_kolo.py`, `data/solver_kolo_check_run.txt`, `data/solverkolo_B_summary_run.txt`, `data/solverkolo_Bs_summary_run.txt`, FAKTA I147.
 
+### Verdikt s3b pro page a prevword: nic nečte (I148)
+
+**Výsledek: ne.** Čtení proti zamíchaným slovům (A): z top 20 podle ranku v 27 buňkách rodina × jazyk 13 z 540 nad prahem a čtou běhy jednotlivých písmen; z programů nových v top 20 podle zisku 0 z 93. π-nula míst (B, 20 permutací): planty 36 z 36, rukopis 22 ze 180 a 27 z 244 (11 až 12 %, jak dá výběr programů na pravém kole), zisky 0,0005 až 0,014 proti 0,004 až 0,07 u plantů.
+
+**Meze:** realistický plant A práh čtení A ve většině buněk nepřejde, takže A je pro řídkou šifru slabé; jen top 20 na buňku; nula s3b z jednoho losu (I141 a dál s3c).
+
+**Soubory:** `scripts/hruba_family_verdict_gain.py`, `scripts/lamac_verdict.py`, `data/hruba_family_verdict_run.txt`, `data/hruba_family_verdict_gain_run.txt`, FAKTA I148.
+
+### Rám je stav, jádro je obsah, cap1 (I149)
+
+**Výsledek: ne.** Kontrola najde zasazený klíč při 30 % výplně v 8 z 8 jazyků, při 50 % v 5 z 8, zamíchaný text nic. Rukopis: zisk −0,019 až +0,011 při rozpětí nul 0,003 až 0,011, všech 9 jazyků v rozpětí nul.
+
+**Meze:** jen varianta `cap1`; `cap2`, `unit` a `frame` kontrolou neprošly (skóre preferuje klíč zhroucený na častá písmena). Jedna ruka (2+3).
+
+**Soubory:** `scripts/lamac_ramstav.py`, `data/lamac_ramstav_check_run.txt`, `data/lamac_ramstav_cap1_*_run.txt`, `data/ramstav_check_0627.txt`, [rodina](rodiny/ram_stav.md), FAKTA I149.
+
+### Rosetta f66r se substituční tabulkou, staré čtení (I150)
+
+**Výsledek: slabé.** Kostra kola s volitelnou záměnou znaků podle 12 dvojic značek prstenců 1 a 3: 768 z 769 dílů, 5 879 328 konfigurací, rukopis složí nápis v 0, nulové tabulky v 11 785; kontroly 27 961 nalezeno, 0 minuto. Všechny znaky cíle umí napsat jen 105 z 384 zařízení (v kanonu 87), u zbytku je 0 daná abecedou kusů, ne klíčem.
+
+**Meze:** čtení před kanonem (rodina `a` řezaná, `sh` jeden glyf); přesný CSP bez jediné chyby písaře; kontrola sází krátké cíle bez chyb. Přepočet v kanonu s tolerancí jedné chyby: `kostra_p4c`.
+
+**Soubory:** `scripts/kostra_inscription_subst.py`, `scripts/kostra_inscription_canon_check.py`, `data/kostra_p4s_canon_check_run.txt`, FAKTA I150.
+
+### Šev jako filtr programů bez klíče (I151)
+
+**Výsledek: ne jako filtr.** U programu se stavem šev nese klíč, ne tabulka programu. Nosič (co smí po poslední jednotce následovat) je skoro celý inventář (medián 8,4 z 25 sloupců), závislost na otočení se kryje s `turn_matters` (100 % a 99,7 %), směs s jedním klíčem vidí zasazený program při G 0,3 jen v 1 z 6. Navíc: 38 % dvojic švu končí jednotkou mimo řadu sedmnácti a nese tři ze šesti nejsilnějších buněk I145 (`-s`>`aiin`, `-air`>`al`, `-ar`>`am`), pravidlo prevword je otočením vyrobit nemůže.
+
+**Meze:** prototyp: ruce 2+3, podoba bucket, bez háčku `r`/`s`, 6 programů, 5 až 10 nul.
+
+**Soubory:** `data/navrh_sev_jako_podminka_2026-10-22.md`, FAKTA I151.
+
+### Síto strojů, patra 1 až 3 (I152)
+
+**Výsledek: gramatika strojů nedosáhne podílu `q` na začátku slova ani podílu hapaxů rukopisu.** Patro 1 vyřadí 21,8 %, patro 2 72,4 % zbytku (hlavně šev M1), přežije 340 z 1 576 (21,6 %). Patro 3 nad 150 přeživšími vyřadí 150 ze 150: M20q (podíl `q` na začátku slova) padá ve všech; bez M20 60 z 60, M27x (podíl hapaxů) padá v 65 % a je jediný důvod u 30. Zjištění je o mechanismu: písař musí psát `q-` jen na začátek slova a slovník uzavřenější, než gramatika dá.
+
+**Meze:** pilot nad jednou gramatikou, programy délky 2 a 3; kontrola: zasazené stroje projdou podmínky patra 3 v ≥ 95 % (M3a, M19, M22, M22cv vyřazeny).
+
+**Soubory:** `scripts/sieve_targets.py`, `scripts/sieve_grammar.py`, `data/sieve_check_run.txt`, `data/sieve_pilot_run.txt`, `data/sieve_check3_run.txt`, `data/sieve_pilot3_run.txt`, `data/sieve_pilot3_noM20_run.txt`, FAKTA I152.
+
+### Pravidlo prevring v hrubé síle (I153)
+
+**Výsledek: nerozhodnuto.** Kontrola (latina, insert F 0,8 + 4 % chyb): 3 ze 4 plantů rank 1 (+0,243, +0,112, +0,340), čtvrtý přeskočen filtrem pokrytí (28 %). Na rukopisu (latina, jeden díl) skóre s3c změří 4 z 1 119 programů (zisk +0,002 až +0,040), ostatní jsou neměřitelné (překryv nuly > 0,25) nebo pod pokrytím.
+
+**Meze:** jeden díl, jeden jazyk; dokud skóre rukopis neměří, celý běh nic neřekne. Zaparkováno.
+
+**Soubory:** `scripts/lamac_hruba.py`, `data/hruba_s3c_prevring_jobs.txt`, FAKTA I153.
+
+### I75 a I81 v abecedě kola: místo poslední jednotky na prstenci (I154)
+
+**Výsledek: ne.** Test B (pravidlo s klíčem: jedno rozdělení první jednotky na místo) přes 21 vstupů a ruce 23 / 1 / 123: průměrné p proti přeházeným kolům 0,20 až 0,89. Test A (I81, první jednotka položky o krok dál): p proti přeházeným prstencům 0,13 až 0,99.
+
+**Meze:** bez zasazené kontroly (kontrola pravidla je v hrubé síle, I153); jen strana bez klíče.
+
+**Soubory:** `scripts/seam_ring_place.py`, `data/seam_ring_place_run.txt`, FAKTA I154.
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?
