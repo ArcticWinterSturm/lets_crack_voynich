@@ -103,7 +103,7 @@ LOOK = 2
 TAU = 0.10
 KEYS = 3
 READ_PAGES = 20
-TARGETS = Path("sieve_targets.json")
+TARGETS = sg.TARGETS
 
 
 @dataclass(frozen=True)

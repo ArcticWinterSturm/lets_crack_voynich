@@ -49,3 +49,12 @@ def test_job_line_runs_the_script_under_its_name():
     line = sieve_pool.job_lines("l2", 1000)[17].split()
     assert lamac_queue.SCRIPTS[line[0]] == "sieve_pool.py"
     assert lamac_queue.job_name(line) == "sieve_pool_l2_17of1000"
+
+
+def test_targets_travel_with_the_scripts(tmp_path, monkeypatch):
+    import sieve_grammar
+    import sieve_targets
+
+    monkeypatch.chdir(tmp_path)
+    assert sieve_grammar.TARGETS.parent.name == "scripts" and sieve_grammar.TARGETS == sieve_targets.OUT
+    assert set(sieve_grammar.load_targets()["targets"]) >= {"M1", "M4", "M27x"}

@@ -36,7 +36,7 @@ Control   none here: these are descriptions of the manuscript; the check of each
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py > sieve_targets_run.txt
-(writes sieve_targets.json)
+(writes scripts/sieve_targets.json: beside the scripts, so a pool job finds it wherever it runs)
 """
 
 from __future__ import annotations
@@ -55,7 +55,7 @@ import corpus  # noqa: E402
 import metrics  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 
-OUT = Path("sieve_targets.json")
+OUT = Path(__file__).resolve().parent / "sieve_targets.json"
 HANDS = ("1", "2", "3", "23", "123")
 BAND_HANDS = ("1", "2", "3")
 SPREAD_HANDS = ("1", "2", "3", "23")

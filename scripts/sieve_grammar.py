@@ -130,7 +130,7 @@ import wheel_programs as wp  # noqa: E402
 import sieve_targets as st  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 
-TARGETS = Path("sieve_targets.json")
+TARGETS = Path(__file__).resolve().parent / "sieve_targets.json"
 PERIOD = Path("period")
 LANGUAGES = ("latin", "castilian", "enhg", "frm", "italianmed", "me", "mhg", "occitan", "oldczech")
 LANGUAGE_CHARS = 400_000
