@@ -230,6 +230,16 @@ Otázka (RemoteFox a Claude 21. 10., z prstence 3: `okeeod` → `lkeeol` → `dk
 
 **Soubory:** `scripts/seam_row_step.py`, `data/seam_row_step_run.txt`, `data/seam_row_step_hmm_hook.txt`, FAKTA I146.
 
+### Měkký solver nad kolem: krok k po slově (I147)
+
+Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nechat konfiguraci vypadnout): stojí pod každým slovem řádku poloha na prstenci 2, která se posouvá o k míst za slovo, na řádku začíná znovu a rámy slov ukazují, co na kole v té poloze stojí? HMM po kusech řádku, 68 stavů, skluzy písaře (k ± 1, vynechané slovo, skok) a emise vázané na kolo (řada, prstenec 1, ve stupni 2 prstence 3 a 4 po otočení r); hlavy F (první jednotka předního rámu), S (znak navíc), ve variantě Bs navíc L (poslední jednotka zadního rámu, šev jako otisk kola). Míra = zisk v bitech na slovo proti volnému modelu, nejlepší přes k (stupeň 1) a k × otočení (stupeň 2). Nález = pravé kolo nad všemi 19 zamíchanými koly a rukopis nad všemi losy nul šev a místo v řádku; čtení v abecedě kola po výskytu, šest podob, ruce 1 až 3.
+
+**Výsledek: ne pro krok k po slově; stopa v ruce 2 nejspíš náhoda.** Kontrola: zasazený krok (rám, F 0,5, přepsáno 0,357 slov) najde stupeň 2 (k 1, otočení o čtvrtinu vedle, kolo 19/19 nad zamíchanými), při F 0,3 (0,216 slov) ne. Varianta B: ruka 2 nález v 6 z 6 podob ve stupni 1 i 2 (pravé kolo nad 19 zamíchanými i nad nulami), zisk 0,028 až 0,048 bitu ze 2,81 až 2,88, náskok nad nejlepším zamíchaným kolem jen 0,003 až 0,010; ruce 1 a 3 bez nálezu (12 z 12; otočení na stránku přejde o 0,0001 a 0,0002 v loose ruce 3 a written ruce 1). Nejlepší k 34 (jednou 17, jednou 0) a k násobek 17 vychází i zamíchaným kolům (10 z 11 úplných v dílčích výpisech), takže je to vlastnost řady sedmnácti, ne kola. Varianta Bs (+ L): no finding v 18 z 18, pravé kolo v ruce 2 na 8. až 13. místě z 20 (stupeň 2), zisky 0,031 až 0,081, ale stejné u zamíchaných kol; otočení ruky 2 z B (57 až 58 ve 4 podobách) se v Bs nezopakovalo (0, 26, 60).
+
+**Meze:** pevný model pohybu (krok k po slově, reset na řádku); kontrolou prošlo jen F 0,5, pro řídkou šifru (F 0,3) je výsledek slabé. Šest podob je čtení téhož rukopisu, ne nezávislé opakování, a ruce jsou tři, takže 6 z 6 v jedné ruce je jeden nález s malým náskokem. Kolo i prstence v našem čtení.
+
+**Soubory:** `scripts/solver_kolo.py`, `data/solver_kolo_check_run.txt`, `data/solverkolo_B_summary_run.txt`, `data/solverkolo_Bs_summary_run.txt`, FAKTA I147.
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?

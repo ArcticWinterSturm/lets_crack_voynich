@@ -10,8 +10,11 @@ Stav k 21. 10. 2026, 08:29.
 
 - Hrubá síla s3b, otočení z posledního znaku předchozího slova: běží. Kandidáti s rank ≥ +0,15 se ověřují přes 20 losů nuly (`scripts/hruba_s3b_cells_check.py`); z 30 nedrží žádný. Za ním indikátor + krok a doplněk pokrytí 0,2 až 0,4 pro otočení na stránku, pak zbylé díly kostry mírou v3.
 - Skóre s3c (průměr přes losy nuly, nula drží obsazení buněk vždy) se připravuje (`scripts/lamac_hruba.py`).
-- Měkký solver nad kolem (`scripts/solver_kolo.py`): ve vývoji.
 - Přepočty závěrů na skóre s2, vadné nule s3 a čtení před kanonem: seznam s prioritami `data/remeasure_audit_2026-10-21.md`.
+
+## 22. 10. 2026
+
+- 16:34 · **Měkký solver nad kolem: krok k po slově rukopis nemá, stopa v ruce 2 nejspíš náhoda (I147).** Kontrola najde zasazený krok při F 0,5, při F 0,3 ne. Varianta B: ruka 2 nález v 6 z 6 podob (pravé kolo nad 19 zamíchanými i nad nulami šev a místo), ale náskok jen 0,003 až 0,010 bitu/slovo při zisku 0,028 až 0,048 ze 2,81 až 2,88; ruce 1 a 3 nic; nejlepší k 34 je násobek 17 i u zamíchaných kol (vlastnost řady). Varianta Bs (+ hlava L): no finding 18 z 18, pravé kolo v ruce 2 na 8. až 13. místě z 20. Meze: pevný model pohybu, 6 podob není nezávislých. → `scripts/solver_kolo.py`, `data/solverkolo_B_summary_run.txt`, `data/solverkolo_Bs_summary_run.txt`, `docs/FAKTA.md` I147
 
 ## 21. 10. 2026
 

@@ -1,0 +1,227 @@
+A soft constraint solver over the wheel of f57v (RemoteFox, 21 Oct 2026: describe what is in the text as constraints,
+run it over the wheel and let the setting fall out). Every constraint has a weight, a slip of the scribe only costs
+likelihood: the scribe is a person without compute, few steps a sign, small turns, errors of copying, and the solver
+never expects 100 %.
+Prediction (written before any number, 21 Oct 2026):
+  control: at F = 0.5 stage 1 puts the planted k first, stage 2 the planted turn (within a click) and the start of the
+    first word within a click of the planted one; the real wheel's best gain is above all 19 shuffled wheels and above
+    every draw of nulls (b) and (c) of the plant. At F = 0.3 the same for k and the wheels, the turn may miss.
+  manuscript: if lines walk the wheel as stated, the real wheel stands above the 19 shuffled ones and above (b) and (c)
+    in hands 2 and 3 on most forms; if the seam alone carries the order, it stands above (a) but not above (b).
+variant B, unit frame
+
+bucket, hands 1: 42 texts whole
+  manuscript   10330 words  free 2.5797 bits  stage 1 gain +0.0122 at k 0 (first word at 26)  stage 2 gain +0.0146 at k 34 turn 18 (first word at 26), page turn +0.0132  [3174.3 s]
+      e first, start - end                 text +0.0015   model +0.0010
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +3.2355   model +4.5776
+      extra sign -> first unit (bits)      text +0.2995   model +0.1135
+      a family last, end - start           text +0.0370   model n/a
+      seam last -> next first (bits)       text +0.0936   model n/a
+  stage1    manuscript +0.0122; wheel 13/19 below (max +0.0142), seam 9/9 below (max +0.0111), place 9/9 below (max +0.0116), line 4/4 below (max +0.0066); no finding
+  stage2    manuscript +0.0146; wheel 16/19 below (max +0.0171), seam 9/9 below (max +0.0120), place 9/9 below (max +0.0134), line 4/4 below (max +0.0091); no finding
+  pageturn  manuscript +0.0132; wheel 11/19 below (max +0.0157), seam 9/9 below (max +0.0116), place 9/9 below (max +0.0119), line 4/4 below (max +0.0075); no finding
+
+bucket, hands 2: 42 texts whole
+  manuscript   10633 words  free 2.8497 bits  stage 1 gain +0.0262 at k 34 (first word at 26)  stage 2 gain +0.0307 at k 34 turn 58 (first word at 26), page turn +0.0297  [1286.1 s]
+      e first, start - end                 text +0.0012   model +0.0008
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +11.9048   model +13.9827
+      extra sign -> first unit (bits)      text +0.4240   model +0.1539
+      a family last, end - start           text +0.0147   model n/a
+      seam last -> next first (bits)       text +0.2234   model n/a
+  stage1    manuscript +0.0262; wheel 19/19 below (max +0.0212), seam 9/9 below (max +0.0198), place 9/9 below (max +0.0189), line 4/4 below (max +0.0099); FINDING
+  stage2    manuscript +0.0307; wheel 19/19 below (max +0.0250), seam 9/9 below (max +0.0242), place 9/9 below (max +0.0221), line 4/4 below (max +0.0139); FINDING
+  pageturn  manuscript +0.0297; wheel 19/19 below (max +0.0228), seam 9/9 below (max +0.0238), place 9/9 below (max +0.0209), line 4/4 below (max +0.0119); FINDING
+
+bucket, hands 3: 42 texts whole
+  manuscript   11856 words  free 2.9705 bits  stage 1 gain +0.0298 at k 34 (first word at 26)  stage 2 gain +0.0372 at k 34 turn 38 (first word at 26), page turn +0.0347  [1343.3 s]
+      e first, start - end                 text +0.0017   model -0.0021
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +19.1603   model +17.0752
+      extra sign -> first unit (bits)      text +0.3444   model +0.1912
+      a family last, end - start           text +0.0684   model n/a
+      seam last -> next first (bits)       text +0.2252   model n/a
+  stage1    manuscript +0.0298; wheel 8/19 below (max +0.0344), seam 9/9 below (max +0.0255), place 9/9 below (max +0.0269), line 4/4 below (max +0.0037); no finding
+  stage2    manuscript +0.0372; wheel 15/19 below (max +0.0395), seam 9/9 below (max +0.0295), place 9/9 below (max +0.0300), line 4/4 below (max +0.0063); no finding
+  pageturn  manuscript +0.0347; wheel 17/19 below (max +0.0364), seam 9/9 below (max +0.0275), place 9/9 below (max +0.0295), line 4/4 below (max +0.0056); no finding
+
+careful, hands 1: 42 texts whole
+  manuscript   11630 words  free 2.7055 bits  stage 1 gain +0.0106 at k 34 (first word at 26)  stage 2 gain +0.0140 at k 34 turn 40 (first word at 26), page turn +0.0130  [3367.6 s]
+      e first, start - end                 text +0.0086   model +0.0018
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +4.6656   model +4.9767
+      extra sign -> first unit (bits)      text +0.2926   model +0.1477
+      a family last, end - start           text +0.0350   model n/a
+      seam last -> next first (bits)       text +0.1185   model n/a
+  stage1    manuscript +0.0106; wheel 9/19 below (max +0.0138), seam 8/9 below (max +0.0108), place 3/9 below (max +0.0123), line 4/4 below (max +0.0062); no finding
+  stage2    manuscript +0.0140; wheel 8/19 below (max +0.0171), seam 9/9 below (max +0.0124), place 6/9 below (max +0.0151), line 4/4 below (max +0.0085); no finding
+  pageturn  manuscript +0.0130; wheel 10/19 below (max +0.0146), seam 9/9 below (max +0.0118), place 8/9 below (max +0.0131), line 4/4 below (max +0.0070); no finding
+
+careful, hands 2: 42 texts whole
+  manuscript   12693 words  free 2.8849 bits  stage 1 gain +0.0302 at k 34 (first word at 26)  stage 2 gain +0.0337 at k 34 turn 57 (first word at 26), page turn +0.0312  [1921.5 s]
+      e first, start - end                 text +0.0020   model +0.0009
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +8.8496   model +13.0619
+      extra sign -> first unit (bits)      text +0.4240   model +0.1555
+      a family last, end - start           text +0.0197   model n/a
+      seam last -> next first (bits)       text +0.2697   model n/a
+  stage1    manuscript +0.0302; wheel 19/19 below (max +0.0219), seam 9/9 below (max +0.0185), place 9/9 below (max +0.0182), line 4/4 below (max +0.0050); FINDING
+  stage2    manuscript +0.0337; wheel 19/19 below (max +0.0242), seam 9/9 below (max +0.0220), place 9/9 below (max +0.0204), line 4/4 below (max +0.0080); FINDING
+  pageturn  manuscript +0.0312; wheel 19/19 below (max +0.0224), seam 9/9 below (max +0.0203), place 9/9 below (max +0.0205), line 4/4 below (max +0.0068); FINDING
+
+careful, hands 3: 42 texts whole
+  manuscript   14160 words  free 3.0485 bits  stage 1 gain +0.0387 at k 34 (first word at 26)  stage 2 gain +0.0413 at k 34 turn 15 (first word at 26), page turn +0.0402  [2287.5 s]
+      e first, start - end                 text +0.0008   model +0.0010
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +16.8327   model +13.9758
+      extra sign -> first unit (bits)      text +0.3444   model +0.1872
+      a family last, end - start           text +0.0793   model n/a
+      seam last -> next first (bits)       text +0.2651   model n/a
+  stage1    manuscript +0.0387; wheel 18/19 below (max +0.0413), seam 9/9 below (max +0.0226), place 9/9 below (max +0.0219), line 4/4 below (max +0.0012); no finding
+  stage2    manuscript +0.0413; wheel 18/19 below (max +0.0425), seam 9/9 below (max +0.0268), place 9/9 below (max +0.0256), line 4/4 below (max +0.0037); no finding
+  pageturn  manuscript +0.0402; wheel 18/19 below (max +0.0403), seam 9/9 below (max +0.0256), place 9/9 below (max +0.0246), line 4/4 below (max +0.0027); no finding
+
+clean, hands 1: 42 texts whole
+  manuscript   10246 words  free 2.6492 bits  stage 1 gain +0.0133 at k 34 (first word at 26)  stage 2 gain +0.0164 at k 34 turn 12 (first word at 26), page turn +0.0150  [2730.3 s]
+      e first, start - end                 text -0.0004   model -0.0010
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +4.3578   model +4.7936
+      extra sign -> first unit (bits)      text +0.2995   model +0.1248
+      a family last, end - start           text +0.0449   model n/a
+      seam last -> next first (bits)       text +0.0936   model n/a
+  stage1    manuscript +0.0133; wheel 15/19 below (max +0.0148), seam 9/9 below (max +0.0120), place 9/9 below (max +0.0125), line 4/4 below (max +0.0075); no finding
+  stage2    manuscript +0.0164; wheel 15/19 below (max +0.0185), seam 9/9 below (max +0.0143), place 9/9 below (max +0.0149), line 4/4 below (max +0.0100); no finding
+  pageturn  manuscript +0.0150; wheel 17/19 below (max +0.0162), seam 9/9 below (max +0.0128), place 9/9 below (max +0.0137), line 4/4 below (max +0.0091); no finding
+
+clean, hands 2: 42 texts whole
+  manuscript   10711 words  free 2.8761 bits  stage 1 gain +0.0275 at k 34 (first word at 26)  stage 2 gain +0.0299 at k 34 turn 58 (first word at 26), page turn +0.0300  [1515.6 s]
+      e first, start - end                 text +0.0004   model -0.0007
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +11.6978   model +13.0715
+      extra sign -> first unit (bits)      text +0.4240   model +0.1579
+      a family last, end - start           text +0.0228   model n/a
+      seam last -> next first (bits)       text +0.2203   model n/a
+  stage1    manuscript +0.0275; wheel 19/19 below (max +0.0211), seam 9/9 below (max +0.0173), place 9/9 below (max +0.0203), line 4/4 below (max +0.0078); FINDING
+  stage2    manuscript +0.0299; wheel 19/19 below (max +0.0243), seam 9/9 below (max +0.0212), place 9/9 below (max +0.0226), line 4/4 below (max +0.0114); FINDING
+  pageturn  manuscript +0.0300; wheel 19/19 below (max +0.0227), seam 9/9 below (max +0.0206), place 9/9 below (max +0.0217), line 4/4 below (max +0.0107); FINDING
+
+clean, hands 3: 42 texts whole
+  manuscript   11591 words  free 2.9863 bits  stage 1 gain +0.0332 at k 34 (first word at 26)  stage 2 gain +0.0400 at k 34 turn 2 (first word at 65), page turn +0.0381  [1613.6999999999998 s]
+      e first, start - end                 text -0.0030   model -0.0048
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +20.9016   model +19.2256
+      extra sign -> first unit (bits)      text +0.3485   model +0.1746
+      a family last, end - start           text +0.0731   model n/a
+      seam last -> next first (bits)       text +0.2123   model n/a
+  stage1    manuscript +0.0332; wheel 14/19 below (max +0.0358), seam 9/9 below (max +0.0269), place 9/9 below (max +0.0289), line 4/4 below (max +0.0049); no finding
+  stage2    manuscript +0.0400; wheel 16/19 below (max +0.0422), seam 9/9 below (max +0.0315), place 9/9 below (max +0.0326), line 4/4 below (max +0.0076); no finding
+  pageturn  manuscript +0.0381; wheel 17/19 below (max +0.0388), seam 9/9 below (max +0.0299), place 9/9 below (max +0.0315), line 4/4 below (max +0.0066); no finding
+
+loose, hands 1: 42 texts whole
+  manuscript   12153 words  free 2.5711 bits  stage 1 gain +0.0054 at k 34 (first word at 26)  stage 2 gain +0.0085 at k 34 turn 33 (first word at 26), page turn +0.0076  [3643.0 s]
+      e first, start - end                 text -0.0020   model +0.0006
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +4.1306   model +5.7632
+      extra sign -> first unit (bits)      text +0.2869   model +0.1292
+      a family last, end - start           text +0.0415   model n/a
+      seam last -> next first (bits)       text +0.1238   model n/a
+  stage1    manuscript +0.0054; wheel 7/19 below (max +0.0092), seam 7/9 below (max +0.0059), place 3/9 below (max +0.0069), line 4/4 below (max +0.0020); no finding
+  stage2    manuscript +0.0085; wheel 6/19 below (max +0.0140), seam 9/9 below (max +0.0083), place 9/9 below (max +0.0084), line 4/4 below (max +0.0040); no finding
+  pageturn  manuscript +0.0076; wheel 7/19 below (max +0.0097), seam 9/9 below (max +0.0071), place 9/9 below (max +0.0074), line 4/4 below (max +0.0031); no finding
+
+loose, hands 2: 42 texts whole
+  manuscript   13126 words  free 2.8122 bits  stage 1 gain +0.0245 at k 34 (first word at 26)  stage 2 gain +0.0280 at k 34 turn 58 (first word at 26), page turn +0.0260  [1793.0 s]
+      e first, start - end                 text +0.0000   model +0.0002
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +8.2673   model +11.9833
+      extra sign -> first unit (bits)      text +0.4240   model +0.1442
+      a family last, end - start           text +0.0250   model n/a
+      seam last -> next first (bits)       text +0.2484   model n/a
+  stage1    manuscript +0.0245; wheel 19/19 below (max +0.0213), seam 9/9 below (max +0.0152), place 9/9 below (max +0.0156), line 4/4 below (max +0.0057); FINDING
+  stage2    manuscript +0.0280; wheel 19/19 below (max +0.0221), seam 9/9 below (max +0.0191), place 9/9 below (max +0.0168), line 4/4 below (max +0.0092); FINDING
+  pageturn  manuscript +0.0260; wheel 19/19 below (max +0.0212), seam 9/9 below (max +0.0167), place 9/9 below (max +0.0171), line 4/4 below (max +0.0071); FINDING
+
+loose, hands 3: 42 texts whole
+  manuscript   14774 words  free 2.9402 bits  stage 1 gain +0.0375 at k 34 (first word at 26)  stage 2 gain +0.0410 at k 34 turn 63 (first word at 26), page turn +0.0400  [2156.7 s]
+      e first, start - end                 text -0.0013   model -0.0004
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +16.7342   model +16.5278
+      extra sign -> first unit (bits)      text +0.3408   model +0.1653
+      a family last, end - start           text +0.0988   model n/a
+      seam last -> next first (bits)       text +0.2390   model n/a
+  stage1    manuscript +0.0375; wheel 18/19 below (max +0.0419), seam 9/9 below (max +0.0213), place 9/9 below (max +0.0205), line 4/4 below (max +0.0023); no finding
+  stage2    manuscript +0.0410; wheel 18/19 below (max +0.0426), seam 9/9 below (max +0.0249), place 9/9 below (max +0.0234), line 4/4 below (max +0.0047); no finding
+  pageturn  manuscript +0.0400; wheel 19/19 below (max +0.0399), seam 9/9 below (max +0.0236), place 9/9 below (max +0.0224), line 4/4 below (max +0.0036); FINDING
+
+standing, hands 1: 42 texts whole
+  manuscript   11497 words  free 2.6202 bits  stage 1 gain +0.0119 at k 17 (first word at 26)  stage 2 gain +0.0144 at k 17 turn 14 (first word at 26), page turn +0.0124  [3147.2 s]
+      e first, start - end                 text +0.0045   model -0.0011
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +4.3103   model +4.5837
+      extra sign -> first unit (bits)      text +0.2995   model +0.1309
+      a family last, end - start           text +0.0390   model n/a
+      seam last -> next first (bits)       text +0.0889   model n/a
+  stage1    manuscript +0.0119; wheel 18/19 below (max +0.0130), seam 9/9 below (max +0.0084), place 9/9 below (max +0.0116), line 4/4 below (max +0.0057); no finding
+  stage2    manuscript +0.0144; wheel 17/19 below (max +0.0158), seam 9/9 below (max +0.0086), place 9/9 below (max +0.0128), line 4/4 below (max +0.0083); no finding
+  pageturn  manuscript +0.0124; wheel 17/19 below (max +0.0126), seam 9/9 below (max +0.0079), place 9/9 below (max +0.0115), line 4/4 below (max +0.0070); no finding
+
+standing, hands 2: 42 texts whole
+  manuscript   11849 words  free 2.8553 bits  stage 1 gain +0.0265 at k 34 (first word at 26)  stage 2 gain +0.0288 at k 34 turn 33 (first word at 10), page turn +0.0284  [1751.4 s]
+      e first, start - end                 text +0.0020   model +0.0017
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +11.9549   model +14.2693
+      extra sign -> first unit (bits)      text +0.4240   model +0.1520
+      a family last, end - start           text +0.0187   model n/a
+      seam last -> next first (bits)       text +0.2207   model n/a
+  stage1    manuscript +0.0265; wheel 19/19 below (max +0.0194), seam 9/9 below (max +0.0188), place 9/9 below (max +0.0203), line 4/4 below (max +0.0069); FINDING
+  stage2    manuscript +0.0288; wheel 19/19 below (max +0.0243), seam 9/9 below (max +0.0218), place 9/9 below (max +0.0223), line 4/4 below (max +0.0111); FINDING
+  pageturn  manuscript +0.0284; wheel 19/19 below (max +0.0220), seam 9/9 below (max +0.0209), place 9/9 below (max +0.0219), line 4/4 below (max +0.0086); FINDING
+
+standing, hands 3: 42 texts whole
+  manuscript   13236 words  free 2.9702 bits  stage 1 gain +0.0268 at k 34 (first word at 26)  stage 2 gain +0.0319 at k 34 turn 38 (first word at 26), page turn +0.0306  [1391.8999999999999 s]
+      e first, start - end                 text +0.0008   model +0.0003
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +19.1236   model +17.0117
+      extra sign -> first unit (bits)      text +0.3444   model +0.1855
+      a family last, end - start           text +0.0633   model n/a
+      seam last -> next first (bits)       text +0.2123   model n/a
+  stage1    manuscript +0.0268; wheel 14/19 below (max +0.0293), seam 9/9 below (max +0.0221), place 9/9 below (max +0.0231), line 4/4 below (max +0.0026); no finding
+  stage2    manuscript +0.0319; wheel 13/19 below (max +0.0340), seam 9/9 below (max +0.0265), place 9/9 below (max +0.0272), line 4/4 below (max +0.0053); no finding
+  pageturn  manuscript +0.0306; wheel 17/19 below (max +0.0321), seam 9/9 below (max +0.0252), place 9/9 below (max +0.0255), line 4/4 below (max +0.0044); no finding
+
+written, hands 1: 42 texts whole
+  manuscript   10481 words  free 2.6022 bits  stage 1 gain +0.0218 at k 34 (first word at 26)  stage 2 gain +0.0252 at k 34 turn 12 (first word at 26), page turn +0.0235  [3240.1 s]
+      e first, start - end                 text -0.0036   model -0.0018
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +4.4795   model +5.0218
+      extra sign -> first unit (bits)      text +0.0000   model +0.0000
+      a family last, end - start           text +0.0343   model n/a
+      seam last -> next first (bits)       text +0.0962   model n/a
+  stage1    manuscript +0.0218; wheel 18/19 below (max +0.0219), seam 9/9 below (max +0.0203), place 9/9 below (max +0.0197), line 4/4 below (max +0.0093); no finding
+  stage2    manuscript +0.0252; wheel 18/19 below (max +0.0256), seam 9/9 below (max +0.0229), place 9/9 below (max +0.0234), line 4/4 below (max +0.0108); no finding
+  pageturn  manuscript +0.0235; wheel 19/19 below (max +0.0233), seam 9/9 below (max +0.0211), place 9/9 below (max +0.0207), line 4/4 below (max +0.0095); FINDING
+
+written, hands 2: 42 texts whole
+  manuscript   10806 words  free 2.8390 bits  stage 1 gain +0.0439 at k 34 (first word at 26)  stage 2 gain +0.0475 at k 34 turn 42 (first word at 26), page turn +0.0473  [1667.8 s]
+      e first, start - end                 text -0.0004   model -0.0010
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +10.8384   model +13.5373
+      extra sign -> first unit (bits)      text +0.0000   model +0.0000
+      a family last, end - start           text +0.0085   model n/a
+      seam last -> next first (bits)       text +0.2248   model n/a
+  stage1    manuscript +0.0439; wheel 19/19 below (max +0.0394), seam 9/9 below (max +0.0351), place 9/9 below (max +0.0391), line 4/4 below (max +0.0091); FINDING
+  stage2    manuscript +0.0475; wheel 19/19 below (max +0.0441), seam 9/9 below (max +0.0394), place 9/9 below (max +0.0422), line 4/4 below (max +0.0131); FINDING
+  pageturn  manuscript +0.0473; wheel 19/19 below (max +0.0410), seam 9/9 below (max +0.0375), place 9/9 below (max +0.0411), line 4/4 below (max +0.0116); FINDING
+
+written, hands 3: 42 texts whole
+  manuscript   11703 words  free 2.9486 bits  stage 1 gain +0.0511 at k 34 (first word at 26)  stage 2 gain +0.0565 at k 34 turn 38 (first word at 26), page turn +0.0565  [1570.6 s]
+      e first, start - end                 text -0.0064   model -0.0023
+      t of k|t first, end - start          text n/a   model n/a
+      o l d r neighbours per 1000          text +20.3926   model +17.0383
+      extra sign -> first unit (bits)      text +0.0000   model +0.0000
+      a family last, end - start           text +0.0491   model n/a
+      seam last -> next first (bits)       text +0.2175   model n/a
+  stage1    manuscript +0.0511; wheel 4/19 below (max +0.0564), seam 9/9 below (max +0.0465), place 8/9 below (max +0.0511), line 4/4 below (max +0.0029); no finding
+  stage2    manuscript +0.0565; wheel 3/19 below (max +0.0654), seam 9/9 below (max +0.0540), place 9/9 below (max +0.0561), line 4/4 below (max +0.0071); no finding
+  pageturn  manuscript +0.0565; wheel 12/19 below (max +0.0596), seam 9/9 below (max +0.0501), place 9/9 below (max +0.0541), line 4/4 below (max +0.0053); no finding

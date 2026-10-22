@@ -335,3 +335,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - začátek řádku standing: ruka 3 d = 1 24 % (19 %, z +5,1), ruka 2 14 % (10 %, z +4,1), ruka 1 25 % (23 %, z +2,3); nese hlavně znak navíc `y` před lavicí
 - skrytá poloha: nejlepší k 13 ve všech rukou a podobách (standing ruka 2 +0,0158, z 14,7 / 17,9; ruka 3 +0,0159, z 7,3 / 15,3; ruka 1 +0,0120, z 9,3 / 22,0); nad (a) mají zisk všechna k kromě 0
 - → I146 ne pro krok +1; k = 13 nerozhodnuto (nuly (b), (c) trhají řádek)
+
+### 22. 10. 16:34 · Měkký solver nad kolem, varianty B a Bs (`solver_kolo.py`, `data/solverkolo_B_summary_run.txt`, `data/solverkolo_Bs_summary_run.txt`)
+
+- kontrola (ruka 2, standing, písařské skluzy): rám B F 0,5 (přepsáno 0,357 slov) stupeň 2 k 1, otočení o čtvrtinu vedle, kolo 19/19, nuly 3/3 → found; Bs rámy F 0,5 k 1, otočení 23 přesně, 19/19; F 0,3 (0,216 slov) k 53, kolo 4/19 → not found; stupeň 1 sám zasazený krok nenajde ani při F 0,5
+- B ruka 2, bucket / careful / clean / loose / standing / written: stupeň 1 +0,0262 / +0,0302 / +0,0275 / +0,0245 / +0,0265 / +0,0439, nejlepší zamíchané kolo +0,0212 / +0,0219 / +0,0211 / +0,0213 / +0,0194 / +0,0394; stupeň 2 +0,0307 / +0,0337 / +0,0299 / +0,0280 / +0,0288 / +0,0475 proti +0,0250 / +0,0242 / +0,0243 / +0,0221 / +0,0243 / +0,0441; volný model 2,81 až 2,88 bitu; vše FINDING
+- B otočení ruky 2 ve stupni 2: 58, 57, 58, 58, 33, 42; ruce 1 a 3 ve stupni 1 a 2 bez nálezu 12 z 12, otočení na stránku přejde jen loose ruka 3 (+0,0400 proti +0,0399) a written ruka 1 (+0,0235 proti +0,0233)
+- B nejlepší k 34 ve všech blocích kromě standing ruka 1 (k 17) a bucket ruka 1 stupeň 1 (k 0); zamíchaná kola s úplným stupněm 1 v dílčích výpisech: k 34 v 5 z 11, k 0, 17, 51 v dalších 5 (násobek 17 = totéž místo řady)
+- Bs: no finding 18 z 18 (stupeň 1, 2 i otočení na stránku); nejlepší k 0 v 17 z 18; ruka 2 stupeň 2 pravé kolo nad 10 / 7 / 11 / 12 / 10 / 9 z 19 zamíchaných (8. až 13. místo), stupeň 1 nad 15 až 18; zisky stupně 2 +0,0305 až +0,0807 při volném modelu 5,06 až 5,83; otočení ruky 2: 0, 60, 60, 60, 60, 26
+- → I147 ne pro krok k po slově (kontrola jen F 0,5); stopa ruky 2 v B nejspíš náhoda (6 podob = čtení téhož rukopisu, náskok 0,003 až 0,010, Bs ji nezopakuje)
