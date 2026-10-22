@@ -142,3 +142,15 @@ def test_abbreviation_plants_give_the_unknowns_an_item(monkeypatch):
     found = [ki.control(base, turn, variant) for turn in kostra.TURNS for variant in kostra.seam_variants()[:3]]
     assert any("Z" in c.get("reading", "") for c in found), found
     assert all(c["found"] or c["why"] for c in found), found
+
+
+def test_a_device_that_writes_nothing_is_impossible_not_a_crash(installed):
+    installed("words")
+    base = kostra.Skeleton(2, "23", "copy", 4, "proj_below")
+    sk = kostra.Skeleton(2, "23", "copy", 4, "proj_below", "vword", 0, empty=True)
+    device = kostra.Device(sk)
+    assert not device.writing
+    record = p4s.measure(sk, device, p4s.mark_pairs(), 1)
+    assert record["null_tables"] == [0, 0, 0] and all(h.get("impossible") for h in record["manuscript"])
+    control = p4s.control(base, "vword", kostra.seam_variants()[0], p4s.mark_pairs(), 1, 1)
+    assert control["found"] is None and "impossible" in control["why"]

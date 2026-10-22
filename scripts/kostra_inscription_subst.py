@@ -170,9 +170,12 @@ def substituted(device: kostra.Device, partners: dict[str, frozenset[str]]) -> k
     return out
 
 
-def alphabet_of(device: kostra.Device, targets: list) -> list[str]:
+def alphabet_of(device: kostra.Device, targets: list, partners: dict[str, frozenset[str]]) -> list[str]:
+    """The units a null table relabels among: the device's pieces, the targets and the true table's own units (so a
+    device that writes few units, or nothing, still leaves room for the whole graph)."""
     found = {u for t in device.readings for r in t if r for p in r for u in p}
     found |= {u for target in targets for w in target for a in fp.alternatives(w) for u in a}
+    found |= set(partners)
     return sorted(found)
 
 
@@ -448,6 +451,8 @@ def run(args: argparse.Namespace, every: int, limit: int, pairs, errors: int, pa
     if limit:
         configs = configs[:limit]
     print(f"   configurations {len(configs)} (part {part}/{parts})", flush=True)
+    if configs and not any(device.writing for _, device in configs):
+        print(f"   {base.device_name} writes nothing at any setting (emit {base.emit} of ring {base.out}): every configuration is impossible", flush=True)
     run_started, done_here = time.time(), 0
     for sk, device in configs:
         if sk.name in state["configs"]:
@@ -475,7 +480,7 @@ def measure(sk: kostra.Skeleton, device: kostra.Device, pairs, errors: int) -> d
     targets = [ki.target_words(t, fold) for t in ki.TARGETS.values()]
     partners = partners_of(pairs, fold)
     manuscript = count_hits(substituted(device, partners), sk, targets, errors)
-    alphabet = alphabet_of(device, targets)
+    alphabet = alphabet_of(device, targets, partners)
     nulls, nulls_open = [], []
     for seed in range(1, NULL_TABLES + 1):
         rng = random.Random(p1.hash_seed(f"{device.sk.device_name}/{sk.pf}/{sk.rs}/{seed}"))

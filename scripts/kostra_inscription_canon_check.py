@@ -94,7 +94,7 @@ def plant_task(task: tuple) -> list[dict]:
             row |= {"units": sum(map(len, target)), "error": plant["error"]}
             for errors in (0, 1):
                 row[f"found{errors}"] = ks.composes(true_device, sk, plant["start"], plant["reading"], options, {}, errors)
-            alphabet = ks.alphabet_of(device, [target])
+            alphabet = ks.alphabet_of(device, [target], partners)
             for errors in (0, 1):
                 t0 = time.time()
                 true = ks.count_hits(true_device, sk, [target], errors)
