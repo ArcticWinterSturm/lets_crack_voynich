@@ -1,0 +1,821 @@
+== part 1: what composes
+   prediction (written before the numbers): the hits are all-distinct patterns whose letters each take a
+   stretch of ring 3 text that the sliding window of ring 4's arc happens to cut; the Latin is any of the
+   hundreds of readings of the pattern (no single phrase), and the key is free (items chosen per letter,
+   several letters silent or long), so no reading is singled out
+
+-- k2c34copy4proj_abovernext vword: 176 composing configurations in the checkpoints
+   patterns: {'abc/def/ghij': 176, 'abc/dae/fghi': 88, 'aba/cde/fghi': 66}
+   steps: {36: 44, 38: 44, 40: 44, 4: 22, 1: 22}; empty: {True: 176}
+   composing with 0 errors of the scribe: 0 of 176
+   k2c34copy4proj_abovernext_vword36_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 3  pattern abc/dae/fghi (32 Latin readings, e.g. uen muo glaf; uen muo glap; uen muo gIaf; uen muo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 42:p           setting  3 writes o t e e          own piece (its piece o t e e)
+      word 1 letter b item 12:@170;       setting  3 writes e o d            own piece (its piece e o d)
+      word 1 letter * item -              setting  3 writes (nothing)        ERROR slipped turn by 36 
+      word 1 letter c item 57:k           setting 39 writes aiin             own piece (its piece aiin)
+      word 2 letter d item 3:r            setting  7 writes e e              own piece (its piece e e)
+      word 2 letter a item 42:p           setting  7 writes t                own piece (its piece t)
+      word 2 letter e item 7:m            setting  7 writes y                own piece (its piece s)
+      word 3 letter f item 8:f            setting 43 writes y k              own piece (its piece s o)
+      word 3 letter g item 6:k            setting 43 writes e e s            own piece (its piece s e e)
+      word 3 letter h item 5:x            setting 43 writes e e e            own piece (its piece e e e)
+      word 3 letter i item 13:@171;       setting 43 writes m                own piece (its piece l)
+      key for 'uen muo glaf': u->42:p, e->12:@170;, n->57:k, m->3:r, o->7:m, g->8:f, l->6:k, a->5:x, f->13:@171;
+   k2c34copy4proj_abovernext_vword38_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 36  pattern abc/dae/fghi (32 Latin readings, e.g. uen muo glaf; uen muo glap; uen muo gIaf; uen muo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 2:d            setting 36 writes o t e            own piece (its piece o t e)
+      word 1 letter * item -              setting 36 writes (nothing)        ERROR slipped turn by 67 
+      word 1 letter b item 39:x           setting 35 writes e e o d          own piece (its piece e e o d)
+      word 1 letter c item 0:o            setting 35 writes aiin             own piece (its piece aiin)
+      word 2 letter d item 33:@172;       setting  5 writes e e              own piece (its piece e e)
+      word 2 letter a item 2:d            setting  5 writes (nothing)        silent item (its piece none)
+      word 2 letter e item 34:o           setting  5 writes t y              own piece (its piece t y)
+      word 3 letter f item 8:f            setting 43 writes y k              own piece (its piece s o)
+      word 3 letter g item 6:k            setting 43 writes e e s            own piece (its piece s e e)
+      word 3 letter h item 5:x            setting 43 writes e e e            own piece (its piece e e e)
+      word 3 letter i item 13:@171;       setting 43 writes m                own piece (its piece l)
+      key for 'uen muo glaf': u->2:d, e->39:x, n->0:o, m->33:@172;, o->34:o, g->8:f, l->6:k, a->5:x, f->13:@171;
+   k2c34copy4proj_abovernext_vword40_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 3  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 41:m           setting  3 writes o t e e          own piece (its piece o t e e)
+      word 1 letter b item 12:@170;       setting  3 writes e o d            own piece (its piece e o d)
+      word 1 letter * item -              setting  3 writes (nothing)        ERROR slipped turn by 28 
+      word 1 letter c item 57:k           setting 31 writes aiin             own piece (its piece aiin)
+      word 2 letter d item 2:d            setting  3 writes e                own piece (its piece e)
+      word 2 letter e item 33:@172;       setting  3 writes e t y            own piece (its piece e t y)
+      word 2 letter f item 16:@172;       setting  3 writes (nothing)        silent item (its piece none)
+      word 3 letter g item 8:f            setting 43 writes y k              own piece (its piece s o)
+      word 3 letter h item 6:k            setting 43 writes e e s            own piece (its piece s e e)
+      word 3 letter i item 5:x            setting 43 writes e e e            own piece (its piece e e e)
+      word 3 letter j item 13:@171;       setting 43 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->41:m, e->12:@170;, n->57:k, m->2:d, v->33:@172;, o->16:@172;, g->8:f, l->6:k, a->5:x, f->13:@171;
+
+-- k2c34copy4proj_abovernearest vword: 176 composing configurations in the checkpoints
+   patterns: {'abc/def/ghij': 176, 'abc/dae/fghi': 44}
+   steps: {36: 44, 38: 44, 40: 44, 4: 22, 1: 22}; empty: {True: 176}
+   composing with 0 errors of the scribe: 0 of 176
+   k2c34copy4proj_abovernearest_vword36_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 3  pattern abc/dae/fghi (32 Latin readings, e.g. uen muo glaf; uen muo glap; uen muo gIaf; uen muo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 43:@169;v      setting  3 writes o t e e          own piece (its piece o t e e)
+      word 1 letter b item 12:@170;       setting  3 writes e o d            own piece (its piece e o d)
+      word 1 letter * item -              setting  3 writes (nothing)        ERROR slipped turn by 36 
+      word 1 letter c item 58:m           setting 39 writes aiin             own piece (its piece aiin)
+      word 2 letter d item 4:v            setting  7 writes e e              own piece (its piece e e)
+      word 2 letter a item 43:@169;v      setting  7 writes t                own piece (its piece t)
+      word 2 letter e item 21:v           setting  7 writes y                own piece (its piece y)
+      word 3 letter f item 8:f            setting 43 writes y k              own piece (its piece s o)
+      word 3 letter g item 7:m            setting 43 writes e e s            own piece (its piece s e e)
+      word 3 letter h item 5:x            setting 43 writes e e e            own piece (its piece e e e)
+      word 3 letter i item 13:@171;       setting 43 writes m                own piece (its piece l)
+      key for 'uen muo glaf': u->43:@169;v, e->12:@170;, n->58:m, m->4:v, o->21:v, g->8:f, l->7:m, a->5:x, f->13:@171;
+   k2c34copy4proj_abovernearest_vword38_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 36  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 2:d            setting 36 writes o t e            own piece (its piece o t e)
+      word 1 letter * item -              setting 36 writes (nothing)        ERROR slipped turn by 67 
+      word 1 letter b item 39:x           setting 35 writes e e o d          own piece (its piece e e o d)
+      word 1 letter c item 0:o            setting 35 writes aiin             own piece (its piece aiin)
+      word 2 letter d item 33:@172;       setting  5 writes e e              own piece (its piece e e)
+      word 2 letter e item 34:o           setting  5 writes t y              own piece (its piece t y)
+      word 2 letter f item 3:r            setting  5 writes (nothing)        silent item (its piece none)
+      word 3 letter g item 8:f            setting 43 writes y k              own piece (its piece s o)
+      word 3 letter h item 7:m            setting 43 writes e e s            own piece (its piece s e e)
+      word 3 letter i item 5:x            setting 43 writes e e e            own piece (its piece e e e)
+      word 3 letter j item 13:@171;       setting 43 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->2:d, e->39:x, n->0:o, m->33:@172;, v->34:o, o->3:r, g->8:f, l->7:m, a->5:x, f->13:@171;
+   k2c34copy4proj_abovernearest_vword40_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 3  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 43:@169;v      setting  3 writes o t e e          own piece (its piece o t e e)
+      word 1 letter b item 12:@170;       setting  3 writes e o d            own piece (its piece e o d)
+      word 1 letter * item -              setting  3 writes (nothing)        ERROR slipped turn by 28 
+      word 1 letter c item 58:m           setting 31 writes aiin             own piece (its piece aiin)
+      word 2 letter d item 3:r            setting  3 writes e                own piece (its piece e)
+      word 2 letter e item 34:o           setting  3 writes e t y            own piece (its piece e t y)
+      word 2 letter f item 17:o           setting  3 writes (nothing)        silent item (its piece none)
+      word 3 letter g item 8:f            setting 43 writes y k              own piece (its piece s o)
+      word 3 letter h item 7:m            setting 43 writes e e s            own piece (its piece s e e)
+      word 3 letter i item 5:x            setting 43 writes e e e            own piece (its piece e e e)
+      word 3 letter j item 13:@171;       setting 43 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->43:@169;v, e->12:@170;, n->58:m, m->3:r, v->34:o, o->17:o, g->8:f, l->7:m, a->5:x, f->13:@171;
+
+-- k4c34copy4proj_above vword: 132 composing configurations in the checkpoints
+   patterns: {'abc/def/ghij': 132, 'abc/def/ghgi': 88}
+   steps: {40: 44, 43: 44, 26: 22, 34: 22}; empty: {True: 132}
+   composing with 0 errors of the scribe: 0 of 132
+   k4c34copy4proj_above_vword40_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 32  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 18:ar          setting 32 writes o t e            own piece (its piece o t e)
+      word 1 letter b item 4:m            setting 32 writes e e o            own piece (its piece s e e)
+      word 1 letter c item 17:@171;       setting 32 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 1:v            setting 13 writes e e              own piece (its piece e e)
+      word 2 letter e item 13:k           setting 13 writes t y              own piece (its piece t y)
+      word 2 letter f item 2:l            setting 13 writes (nothing)        silent item (its piece none)
+      word 3 letter g item 11:y           setting 53 writes y                own piece (its piece s)
+      word 3 letter h item 27:dar         setting 53 writes k e e            own piece (its piece k e e)
+      word 3 letter * item -              setting 53 writes (nothing)        ERROR slipped turn by 40 
+      word 3 letter i item 20:r           setting 34 writes s e e e          own piece (its piece s e e e)
+      word 3 letter j item 26:y           setting 34 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->18:ar, e->4:m, n->17:@171;, m->1:v, v->13:k, o->2:l, g->11:y, l->27:dar, a->20:r, f->26:y
+   k4c34copy4proj_above_vword43_seamfwdov60_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 32  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 18:ar          setting 32 writes o t e            own piece (its piece o t e)
+      word 1 letter b item 4:m            setting 32 writes e e o            own piece (its piece s e e)
+      word 1 letter c item 17:@171;       setting 32 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 9:f            setting 16 writes e e              own piece (its piece e e)
+      word 2 letter e item 10:s           setting 16 writes t                own piece (its piece t)
+      word 2 letter f item 2:l            setting 16 writes y                own piece (its piece y)
+      word 3 letter g item 19:o           setting  0 writes y                own piece (its piece y)
+      word 3 letter h item 12:l           setting  0 writes k e e            own piece (its piece k e e)
+      word 3 letter * item -              setting  0 writes (nothing)        ERROR slipped turn by 43 
+      word 3 letter i item 16:r           setting 43 writes s e e e          own piece (its piece s e e e)
+      word 3 letter j item 20:r           setting 43 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->18:ar, e->4:m, n->17:@171;, m->9:f, v->10:s, o->2:l, g->19:o, l->12:l, a->16:r, f->20:r
+   k4c34copy4proj_above_vword43_seamnone_e1_g2-4_pfasis_rsmerge_qkeep_B_shbench_open  start 32  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e r e e e m
+      word 1 letter a item 18:ar          setting 32 writes o t e            own piece (its piece o t e)
+      word 1 letter b item 4:m            setting 32 writes e e o            own piece (its piece r e e)
+      word 1 letter c item 17:@171;       setting 32 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 9:f            setting 16 writes e e              own piece (its piece e e)
+      word 2 letter e item 10:s           setting 16 writes t                own piece (its piece t)
+      word 2 letter f item 2:l            setting 16 writes y                own piece (its piece y)
+      word 3 letter g item 34:l           setting  0 writes y k              own piece (its piece r o)
+      word 3 letter * item -              setting  0 writes (nothing)        ERROR slipped turn by 58 
+      word 3 letter h item 7:@170;        setting 58 writes e e r e          own piece (its piece r e e e)
+      word 3 letter i item 25:d           setting 58 writes e e              own piece (its piece e e)
+      word 3 letter j item 12:l           setting 58 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->18:ar, e->4:m, n->17:@171;, m->9:f, v->10:s, o->2:l, g->34:l, l->7:@170;, a->25:d, f->12:l
+
+-- k4c34copy4proj_abovernearest vword: 132 composing configurations in the checkpoints
+   patterns: {'abc/def/ghij': 132, 'abc/def/ghgi': 88}
+   steps: {40: 44, 43: 44, 26: 22, 34: 22}; empty: {True: 132}
+   composing with 0 errors of the scribe: 0 of 132
+   k4c34copy4proj_abovernearest_vword40_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 32  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 18:ar          setting 32 writes o t e            own piece (its piece o t e)
+      word 1 letter b item 4:m            setting 32 writes e e o            own piece (its piece s e e)
+      word 1 letter c item 17:@171;       setting 32 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 1:v            setting 13 writes e e              own piece (its piece e e)
+      word 2 letter e item 13:k           setting 13 writes t y              own piece (its piece t y)
+      word 2 letter f item 2:l            setting 13 writes (nothing)        silent item (its piece none)
+      word 3 letter g item 11:y           setting 53 writes y                own piece (its piece s)
+      word 3 letter h item 27:dar         setting 53 writes k e e            own piece (its piece k e e)
+      word 3 letter * item -              setting 53 writes (nothing)        ERROR slipped turn by 40 
+      word 3 letter i item 20:r           setting 34 writes s e e e          own piece (its piece s e e e)
+      word 3 letter j item 26:y           setting 34 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->18:ar, e->4:m, n->17:@171;, m->1:v, v->13:k, o->2:l, g->11:y, l->27:dar, a->20:r, f->26:y
+   k4c34copy4proj_abovernearest_vword43_seamfwdov60_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 32  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 18:ar          setting 32 writes o t e            own piece (its piece o t e)
+      word 1 letter b item 4:m            setting 32 writes e e o            own piece (its piece s e e)
+      word 1 letter c item 17:@171;       setting 32 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 9:f            setting 16 writes e e              own piece (its piece e e)
+      word 2 letter e item 10:s           setting 16 writes t                own piece (its piece t)
+      word 2 letter f item 2:l            setting 16 writes y                own piece (its piece y)
+      word 3 letter g item 19:o           setting  0 writes y                own piece (its piece y)
+      word 3 letter h item 12:l           setting  0 writes k e e            own piece (its piece k e e)
+      word 3 letter * item -              setting  0 writes (nothing)        ERROR slipped turn by 43 
+      word 3 letter i item 16:r           setting 43 writes s e e e          own piece (its piece s e e e)
+      word 3 letter j item 20:r           setting 43 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->18:ar, e->4:m, n->17:@171;, m->9:f, v->10:s, o->2:l, g->19:o, l->12:l, a->16:r, f->20:r
+   k4c34copy4proj_abovernearest_vword43_seamnone_e1_g2-4_pfasis_rsmerge_qkeep_B_shbench_open  start 32  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e r e e e m
+      word 1 letter a item 18:ar          setting 32 writes o t e            own piece (its piece o t e)
+      word 1 letter b item 4:m            setting 32 writes e e o            own piece (its piece r e e)
+      word 1 letter c item 17:@171;       setting 32 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 9:f            setting 16 writes e e              own piece (its piece e e)
+      word 2 letter e item 10:s           setting 16 writes t                own piece (its piece t)
+      word 2 letter f item 2:l            setting 16 writes y                own piece (its piece y)
+      word 3 letter g item 34:l           setting  0 writes y k              own piece (its piece r o)
+      word 3 letter * item -              setting  0 writes (nothing)        ERROR slipped turn by 58 
+      word 3 letter h item 7:@170;        setting 58 writes e e r e          own piece (its piece r e e e)
+      word 3 letter i item 25:d           setting 58 writes e e              own piece (its piece e e)
+      word 3 letter j item 12:l           setting 58 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->18:ar, e->4:m, n->17:@171;, m->9:f, v->10:s, o->2:l, g->34:l, l->7:@170;, a->25:d, f->12:l
+
+-- k4c34copy4proj_abovernext vword: 132 composing configurations in the checkpoints
+   patterns: {'abc/def/ghij': 132, 'abc/def/ghgi': 88}
+   steps: {40: 44, 43: 44, 26: 22, 34: 22}; empty: {True: 132}
+   composing with 0 errors of the scribe: 0 of 132
+   k4c34copy4proj_abovernext_vword40_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 32  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 18:ar          setting 32 writes o t e            own piece (its piece o t e)
+      word 1 letter b item 4:m            setting 32 writes e e o            own piece (its piece s e e)
+      word 1 letter c item 17:@171;       setting 32 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 1:v            setting 13 writes e e              own piece (its piece e e)
+      word 2 letter e item 13:k           setting 13 writes t y              own piece (its piece t y)
+      word 2 letter f item 2:l            setting 13 writes (nothing)        silent item (its piece none)
+      word 3 letter g item 11:y           setting 53 writes y                own piece (its piece s)
+      word 3 letter h item 27:dar         setting 53 writes k e e            own piece (its piece k e e)
+      word 3 letter * item -              setting 53 writes (nothing)        ERROR slipped turn by 40 
+      word 3 letter i item 20:r           setting 34 writes s e e e          own piece (its piece s e e e)
+      word 3 letter j item 26:y           setting 34 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->18:ar, e->4:m, n->17:@171;, m->1:v, v->13:k, o->2:l, g->11:y, l->27:dar, a->20:r, f->26:y
+   k4c34copy4proj_abovernext_vword43_seamfwdov60_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 32  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 18:ar          setting 32 writes o t e            own piece (its piece o t e)
+      word 1 letter b item 4:m            setting 32 writes e e o            own piece (its piece s e e)
+      word 1 letter c item 17:@171;       setting 32 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 9:f            setting 16 writes e e              own piece (its piece e e)
+      word 2 letter e item 10:s           setting 16 writes t                own piece (its piece t)
+      word 2 letter f item 2:l            setting 16 writes y                own piece (its piece y)
+      word 3 letter g item 19:o           setting  0 writes y                own piece (its piece y)
+      word 3 letter h item 12:l           setting  0 writes k e e            own piece (its piece k e e)
+      word 3 letter * item -              setting  0 writes (nothing)        ERROR slipped turn by 43 
+      word 3 letter i item 16:r           setting 43 writes s e e e          own piece (its piece s e e e)
+      word 3 letter j item 20:r           setting 43 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->18:ar, e->4:m, n->17:@171;, m->9:f, v->10:s, o->2:l, g->19:o, l->12:l, a->16:r, f->20:r
+   k4c34copy4proj_abovernext_vword43_seamnone_e1_g2-4_pfasis_rsmerge_qkeep_B_shbench_open  start 32  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e r e e e m
+      word 1 letter a item 18:ar          setting 32 writes o t e            own piece (its piece o t e)
+      word 1 letter b item 4:m            setting 32 writes e e o            own piece (its piece r e e)
+      word 1 letter c item 17:@171;       setting 32 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 9:f            setting 16 writes e e              own piece (its piece e e)
+      word 2 letter e item 10:s           setting 16 writes t                own piece (its piece t)
+      word 2 letter f item 2:l            setting 16 writes y                own piece (its piece y)
+      word 3 letter g item 34:l           setting  0 writes y k              own piece (its piece r o)
+      word 3 letter * item -              setting  0 writes (nothing)        ERROR slipped turn by 58 
+      word 3 letter h item 7:@170;        setting 58 writes e e r e          own piece (its piece r e e e)
+      word 3 letter i item 25:d           setting 58 writes e e              own piece (its piece e e)
+      word 3 letter j item 12:l           setting 58 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->18:ar, e->4:m, n->17:@171;, m->9:f, v->10:s, o->2:l, g->34:l, l->7:@170;, a->25:d, f->12:l
+
+-- k2c34copy4proj_above char: 110 composing configurations in the checkpoints
+   patterns: {'abc/def/ghij': 110}
+   steps: {6: 44, 24: 44, 53: 22}; empty: {True: 110}
+   composing with 0 errors of the scribe: 0 of 110
+   k2c34copy4proj_above_char6_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 3  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 43:@169;v      setting  3 writes o t e e          own piece (its piece o t e e)
+      word 1 letter b item 19:d           setting  9 writes e o              own piece (its piece e d)
+      word 1 letter * item -              setting 15 writes (nothing)        ERROR slipped turn by 67 
+      word 1 letter c item 57:k           setting 14 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 29:@170;       setting 20 writes e                own piece (its piece e)
+      word 2 letter e item 34:o           setting 26 writes e t              own piece (its piece e t)
+      word 2 letter f item 26:@169;v      setting 32 writes y                own piece (its piece s)
+      word 3 letter g item 3:r            setting 38 writes y k              own piece (its piece y o)
+      word 3 letter h item 47:@171;       setting 44 writes e e s            own piece (its piece s e e)
+      word 3 letter i item 5:x            setting 50 writes e e e            own piece (its piece e e e)
+      word 3 letter j item 54:r           setting 56 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->43:@169;v, e->19:d, n->57:k, m->29:@170;, v->34:o, o->26:@169;v, g->3:r, l->47:@171;, a->5:x, f->54:r
+   k2c34copy4proj_above_char24_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 36  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 2:d            setting 36 writes o t e            own piece (its piece o t e)
+      word 1 letter b item 16:@172;       setting 60 writes e e o            own piece (its piece e e o)
+      word 1 letter c item 0:o            setting 16 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 33:@172;       setting 40 writes e e              own piece (its piece e e)
+      word 2 letter e item 34:o           setting 64 writes t y              own piece (its piece t y)
+      word 2 letter f item 1:l            setting 20 writes (nothing)        silent item (its piece none)
+      word 3 letter g item 3:r            setting 44 writes y                own piece (its piece y)
+      word 3 letter h item 15:e           setting  0 writes k e e            own piece (its piece k e e)
+      word 3 letter * item -              setting 24 writes (nothing)        ERROR slipped turn by 24 
+      word 3 letter i item 7:m            setting 48 writes s e e e          own piece (its piece s e e e)
+      word 3 letter j item 13:@171;       setting  4 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->2:d, e->16:@172;, n->0:o, m->33:@172;, v->34:o, o->1:l, g->3:r, l->15:e, a->7:m, f->13:@171;
+   k2c34copy4proj_above_char6_seamnone_e1_g2-4_pfasis_rsmerge_qkeep_B_shbench_open  start 3  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e r e e e m
+      word 1 letter a item 43:@169;v      setting  3 writes o t e e          own piece (its piece o t e e)
+      word 1 letter b item 19:d           setting  9 writes e o              own piece (its piece e d)
+      word 1 letter * item -              setting 15 writes (nothing)        ERROR slipped turn by 67 
+      word 1 letter c item 57:k           setting 14 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 29:@170;       setting 20 writes e                own piece (its piece e)
+      word 2 letter e item 34:o           setting 26 writes e t              own piece (its piece e t)
+      word 2 letter f item 26:@169;v      setting 32 writes y                own piece (its piece r)
+      word 3 letter g item 3:r            setting 38 writes y k              own piece (its piece y o)
+      word 3 letter h item 47:@171;       setting 44 writes e e r            own piece (its piece r e e)
+      word 3 letter i item 5:x            setting 50 writes e e e            own piece (its piece e e e)
+      word 3 letter j item 54:r           setting 56 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->43:@169;v, e->19:d, n->57:k, m->29:@170;, v->34:o, o->26:@169;v, g->3:r, l->47:@171;, a->5:x, f->54:r
+
+-- k2c34copy4proj_above vword: 66 composing configurations in the checkpoints
+   patterns: {'abc/def/ghij': 66, 'abc/dae/fghi': 44}
+   steps: {38: 44, 4: 22}; empty: {True: 66}
+   composing with 0 errors of the scribe: 0 of 66
+   k2c34copy4proj_above_vword38_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 36  pattern abc/dae/fghi (32 Latin readings, e.g. uen muo glaf; uen muo glap; uen muo gIaf; uen muo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 2:d            setting 36 writes o t e            own piece (its piece o t e)
+      word 1 letter * item -              setting 36 writes (nothing)        ERROR slipped turn by 67 
+      word 1 letter b item 39:x           setting 35 writes e e o d          own piece (its piece e e o d)
+      word 1 letter c item 0:o            setting 35 writes aiin             own piece (its piece aiin)
+      word 2 letter d item 33:@172;       setting  5 writes e e              own piece (its piece e e)
+      word 2 letter a item 2:d            setting  5 writes (nothing)        silent item (its piece none)
+      word 2 letter e item 35:l           setting  5 writes t y              own piece (its piece t y)
+      word 3 letter f item 8:f            setting 43 writes y k              own piece (its piece s o)
+      word 3 letter g item 7:m            setting 43 writes e e s            own piece (its piece s e e)
+      word 3 letter h item 5:x            setting 43 writes e e e            own piece (its piece e e e)
+      word 3 letter i item 13:@171;       setting 43 writes m                own piece (its piece l)
+      key for 'uen muo glaf': u->2:d, e->39:x, n->0:o, m->33:@172;, o->35:l, g->8:f, l->7:m, a->5:x, f->13:@171;
+   k2c34copy4proj_above_vword4_seamnone_e1_g2-4_pfasis_rsmerge_qkeep_B_shbench_open  start 36  pattern abc/def/ghij (272 Latin readings, e.g. uen mvo glaf; uen mvo glap; uen mvo gIaf; uen mvo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e r e e e m
+      word 1 letter a item 2:d            setting 36 writes o t e            own piece (its piece o t e)
+      word 1 letter * item -              setting 36 writes (nothing)        ERROR slipped turn by 67 
+      word 1 letter b item 39:x           setting 35 writes e e o d          own piece (its piece e e o d)
+      word 1 letter c item 0:o            setting 35 writes aiin             own piece (its piece aiin)
+      word 2 letter d item 8:f            setting 39 writes e                own piece (its piece e)
+      word 2 letter e item 34:o           setting 39 writes e t              own piece (its piece e t)
+      word 2 letter f item 51:o           setting 39 writes y                own piece (its piece r)
+      word 3 letter g item 9:@169;v       setting 43 writes y k              own piece (its piece r o)
+      word 3 letter h item 7:m            setting 43 writes e e r            own piece (its piece r e e)
+      word 3 letter i item 5:x            setting 43 writes e e e            own piece (its piece e e e)
+      word 3 letter j item 13:@171;       setting 43 writes m                own piece (its piece l)
+      key for 'uen mvo glaf': u->2:d, e->39:x, n->0:o, m->8:f, v->34:o, o->51:o, g->9:@169;v, l->7:m, a->5:x, f->13:@171;
+   k2c34copy4proj_above_vword38_seamnone_e1_g2-4_pfasis_rsmerge_qkeep_B_shbench_open  start 36  pattern abc/dae/fghi (32 Latin readings, e.g. uen muo glaf; uen muo glap; uen muo gIaf; uen muo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e r e e e m
+      word 1 letter a item 2:d            setting 36 writes o t e            own piece (its piece o t e)
+      word 1 letter * item -              setting 36 writes (nothing)        ERROR slipped turn by 67 
+      word 1 letter b item 39:x           setting 35 writes e e o d          own piece (its piece e e o d)
+      word 1 letter c item 0:o            setting 35 writes aiin             own piece (its piece aiin)
+      word 2 letter d item 33:@172;       setting  5 writes e e              own piece (its piece e e)
+      word 2 letter a item 2:d            setting  5 writes (nothing)        silent item (its piece none)
+      word 2 letter e item 35:l           setting  5 writes t y              own piece (its piece t y)
+      word 3 letter f item 8:f            setting 43 writes y k              own piece (its piece r o)
+      word 3 letter g item 7:m            setting 43 writes e e r            own piece (its piece r e e)
+      word 3 letter h item 5:x            setting 43 writes e e e            own piece (its piece e e e)
+      word 3 letter i item 13:@171;       setting 43 writes m                own piece (its piece l)
+      key for 'uen muo glaf': u->2:d, e->39:x, n->0:o, m->33:@172;, o->35:l, g->8:f, l->7:m, a->5:x, f->13:@171;
+
+-- k4c34copy4proj_above char: 66 composing configurations in the checkpoints
+   patterns: {'abc/dae/fghi': 66, 'abc/def/ghij': 44}
+   steps: {8: 44, 53: 22}; empty: {True: 66}
+   composing with 0 errors of the scribe: 0 of 66
+   k4c34copy4proj_above_char8_seamnone_e1_g2-4_pfasis_rsasis_qkeep_B_shbench_open  start 39  pattern abc/dae/fghi (32 Latin readings, e.g. uen muo glaf; uen muo glap; uen muo gIaf; uen muo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e s e e e m
+      word 1 letter a item 14:x           setting 39 writes o t              own piece (its piece o t)
+      word 1 letter b item 27:dar         setting 47 writes e e e o          own piece (its piece e e e d)
+      word 1 letter c item 5:aiin         setting 55 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 8:e            setting  4 writes e e              own piece (its piece e e)
+      word 2 letter a item 14:x           setting 12 writes t y              own piece (its piece t y)
+      word 2 letter e item 2:l            setting 20 writes (nothing)        silent item (its piece none)
+      word 3 letter f item 22:t           setting 28 writes y k              own piece (its piece y o)
+      word 3 letter g item 19:o           setting 36 writes e e s e          own piece (its piece s e e e)
+      word 3 letter * item -              setting 44 writes (nothing)        ERROR slipped turn by 8 
+      word 3 letter h item 25:d           setting 52 writes e e              own piece (its piece e e)
+      word 3 letter i item 9:f            setting  1 writes m                own piece (its piece l)
+      key for 'uen muo glaf': u->14:x, e->27:dar, n->5:aiin, m->8:e, o->2:l, g->22:t, l->19:o, a->25:d, f->9:f
+   k4c34copy4proj_above_char53_seamnone_e1_g2-4_pfasis_rsmerge_qkeep_B_shbench_open  start 25  pattern abc/dae/fghi (32 Latin readings, e.g. uen muo glaf; uen muo glap; uen muo gIaf; uen muo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e r e e e m
+      word 1 letter a item 24:s           setting 25 writes o t              own piece (its piece o t)
+      word 1 letter b item 6:d            setting 19 writes e e e            own piece (its piece e e e)
+      word 1 letter c item 29:otodal      setting 13 writes o d aiin         own piece (its piece v d aiin)
+      word 2 letter d item 21:y           setting  7 writes e e              own piece (its piece e e)
+      word 2 letter * item -              setting  1 writes (nothing)        ERROR slipped turn by 6 
+      word 2 letter a item 24:s           setting  7 writes t                own piece (its piece t)
+      word 2 letter e item 15:l           setting  1 writes y                own piece (its piece y)
+      word 3 letter f item 3:r            setting 54 writes y k              own piece (its piece r o)
+      word 3 letter g item 13:k           setting 48 writes e e r e          own piece (its piece r e e e)
+      word 3 letter h item 19:o           setting 42 writes e e              own piece (its piece e e)
+      word 3 letter i item 33:s           setting 36 writes m                own piece (its piece l)
+      key for 'uen muo glaf': u->24:s, e->6:d, n->29:otodal, m->21:y, o->15:l, g->3:r, l->13:k, a->19:o, f->33:s
+   k4c34copy4proj_above_char8_seamfwdov60_e1_g2-4_pfasis_rsmerge_qkeep_B_shbench_open  start 39  pattern abc/dae/fghi (32 Latin readings, e.g. uen muo glaf; uen muo glap; uen muo gIaf; uen muo gIap)
+      target  o t e e e o d aiin | e e t y | y k e e r e e e m
+      word 1 letter a item 14:x           setting 39 writes o t              own piece (its piece o t)
+      word 1 letter b item 27:dar         setting 47 writes e e e o          own piece (its piece e e e d)
+      word 1 letter c item 5:aiin         setting 55 writes d aiin           own piece (its piece d aiin)
+      word 2 letter d item 8:e            setting  4 writes e e              own piece (its piece e e)
+      word 2 letter a item 14:x           setting 12 writes t y              own piece (its piece t y)
+      word 2 letter e item 2:l            setting 20 writes (nothing)        silent item (its piece none)
+      word 3 letter f item 22:t           setting 28 writes y k              own piece (its piece y o)
+      word 3 letter g item 19:o           setting 36 writes e e r e          own piece (its piece r e e e)
+      word 3 letter * item -              setting 44 writes (nothing)        ERROR slipped turn by 8 
+      word 3 letter h item 25:d           setting 52 writes e e              own piece (its piece e e)
+      word 3 letter i item 9:f            setting  1 writes m                own piece (its piece l)
+      key for 'uen muo glaf': u->14:x, e->27:dar, n->5:aiin, m->8:e, o->2:l, g->22:t, l->19:o, a->25:d, f->9:f
+
+== part 2: how free is a device
+   prediction: copy4proj_above under cut 34 is a sliding window over the text of ring 3 (ring 4 turns, ring 3
+   stands), so every setting cuts ring 3 anew: an order of magnitude more distinct pieces than the other
+   emits, a high share of the target's stretches writable at every setting, and the null tables compose
+   there most; not an empty ring like copy4proj_below (1ecbfd52), but a writer of nearly any stretch
+
+   48 stretches of 1-4 units inside the words of the target (ykeeschem)
+   device | distinct pieces | writing items per setting (of all) | mean piece length | stretches per setting: plain / with table | words split 3/3/4 per setting | run: configurations, manuscript composing, null composing (3 tables)
+   k2c23copy3first1                      10  41.9/68   1.20  0.188  0.250  0.333      7072      0       0
+   k2c34copy3first1                      10  39.0/68   1.23  0.188  0.250  0.333       208      0       0
+   k2c23copy3first1rnearest              10  49.5/68   1.19  0.188  0.250  0.333      3536      0       0
+   k2c34copy3first1rnearest              10  49.0/68   1.18  0.188  0.250  0.333       104      0       0
+   k2c23copy3first1rnext                 10  55.1/68   1.19  0.188  0.250  0.333      3536      0       0
+   k2c34copy3first1rnext                 10  55.0/68   1.18  0.188  0.250  0.333       104      0       0
+   k4c23copy3first1rnearest               9  23.0/35   1.22  0.188  0.250  0.333       104      0       0
+   k2c23copy3first1rnearesto4             9  45.9/68   1.19  0.188  0.250  0.333      3536      0       0
+   k4c23copy3first1rnext                  9  28.0/35   1.25  0.188  0.250  0.333       104      0       0
+   k4c23copy3first1                       8  20.0/35   1.15  0.125  0.167  0.333       208      0       0
+   k2c23copy3first1rnexto4                9  54.9/68   1.21  0.187  0.249  0.328      3536      0       0
+   k2c23copy3first1o4                     8  29.2/68   1.07  0.120  0.157  0.255      7072      0       0
+   k4c34copy3first1rnext                 10  28.7/35   1.19  0.173  0.233  0.243      3068      0       0
+   k2c34copy3first1rnexto4               10  55.2/68   1.18  0.170  0.229  0.240      7072      0       0
+   k2c34copy3first1rnearesto4            10  49.1/68   1.18  0.168  0.229  0.230      7072      0       0
+   k4c34copy3first1rnearest              10  25.5/35   1.19  0.171  0.231  0.215      3068      0       0
+   k4c34copy3first1                      10  21.7/35   1.20  0.162  0.218  0.181      6136      0       0
+   k2c34copy3first1o4                    10  27.2/68   1.18  0.148  0.199  0.157      3536      0       0
+   k4c34copy4proj_above                 317  30.0/35   2.12  0.202  0.268  0.130     12272    198     902  <== candidate
+   k4c34copy4proj_abovernearest         317  30.0/35   2.12  0.202  0.268  0.130      6136    132      11  <== candidate
+   k4c34copy4proj_abovernext            317  30.0/35   2.12  0.202  0.268  0.130      6136    132     682  <== candidate
+   k2c34copy4proj_abovernearest         340  60.9/68   2.73  0.203  0.270  0.127      7072    176    2607  <== candidate
+   k2c34copy4proj_abovernext            340  61.3/68   2.81  0.200  0.268  0.127      7072    176    3696  <== candidate
+   k2c34copy4proj_above                 340  41.8/68   3.10  0.170  0.244  0.093      7072    176     341  <== candidate
+   k4c34copy3proj_belowrnext            115  32.3/35   1.66  0.105  0.157  0.006      6136      0       0
+   k4c34copy3proj_belowrnearest         108  29.8/35   1.65  0.114  0.166  0.006      6136      0       0
+   k4c34copy3proj_below                 101  24.8/35   1.73  0.101  0.156  0.006      6136      0      22
+   k2c34copy3proj_belowrnearest         125  58.4/68   1.69  0.150  0.201  0.005      7072      0    1342
+   k2c34copy3proj_belowrnext            125  61.3/68   1.79  0.147  0.199  0.005      7072      0       0
+   k2c34copy3proj_belowrnexto4          116  64.1/68   1.83  0.110  0.160  0.005      7072      0      22
+   k2c34copy3proj_belowrnearesto4       115  59.8/68   1.81  0.119  0.170  0.005      7072      0      22
+   k2c34copy3proj_belowo4               104  32.0/68   2.02  0.094  0.148  0.005      3536      0      99
+   k2c34copy3proj_below                 125  42.3/68   1.83  0.136  0.190  0.000     14144      0     132
+   k2c23copy3proj_above                  74  48.5/68   2.32  0.070  0.140  0.000      7072      0       0
+   k2c23copy3proj_abovernearest          74  61.3/68   2.11  0.070  0.140  0.000      7072      0       0
+   k2c23copy3proj_abovernearesto4        74  59.8/68   2.11  0.058  0.125  0.000      3536      0       0
+   k2c23copy3proj_abovernext             74  64.3/68   2.22  0.070  0.140  0.000      7072      0       0
+   k2c23copy3proj_abovernexto4           74  63.4/68   2.26  0.048  0.113  0.000      3536      0       0
+   k2c23copy3proj_aboveo4                73  32.4/68   2.36  0.027  0.074  0.000      3536      0       0
+   k4c23copy3proj_above                  72  21.9/35   2.29  0.028  0.081  0.000     12272      0       0
+   k4c23copy3proj_abovernearest          72  30.7/35   2.04  0.061  0.127  0.000      6136      0       0
+   k4c23copy3proj_abovernext             72  32.5/35   2.23  0.049  0.113  0.000      6136      0       0
+   k2c23copy3whole                       29  48.6/68   3.76  0.151  0.233  0.000      7072      0       0
+   k4c34copy3whole                       29  24.9/35   3.72  0.085  0.156  0.000      6136      0       0
+   k2c34copy3wholeo4                     29  32.3/68   3.65  0.086  0.151  0.000      3536      0       0
+   k2c23copy3wholernearest               29  68.0/68   3.20  0.207  0.270  0.000      7072      0       0
+   k2c34copy3wholernearest               29  68.0/68   3.18  0.208  0.271  0.000       104      0       0
+   k4c34copy3wholernearest               29  35.0/35   3.20  0.167  0.236  0.000      6136      0       0
+   k2c34copy3wholernearesto4             29  68.0/68   3.17  0.171  0.239  0.000      7072      0       0
+   k2c23copy3wholernext                  29  68.0/68   3.50  0.204  0.269  0.000      7072      0       0
+   k2c34copy3wholernext                  29  68.0/68   3.47  0.208  0.271  0.000       104      0       0
+   k4c34copy3wholernext                  29  35.0/35   3.52  0.140  0.218  0.000      6136      0       0
+   k2c34copy3wholernexto4                29  68.0/68   3.46  0.147  0.223  0.000      7072      0       0
+   k2c34copy3whole                       26  46.0/68   3.85  0.167  0.250  0.000       208      0       0
+   k4c23copy3wholernearest               26  35.0/35   3.14  0.146  0.167  0.000       104      0       0
+   k2c23copy3wholernearesto4             26  68.0/68   3.13  0.146  0.166  0.000      7072      0       0
+   k2c23copy4proj_above                  25  41.0/68   2.89  0.129  0.210  0.000      7072      0       0
+   k4c23copy4proj_above                  25  29.0/35   2.07  0.146  0.229  0.000       208      0       0
+   k2c23copy4proj_abovernearest          25  57.9/68   2.57  0.145  0.228  0.000      3536      0       0
+   k4c23copy4proj_abovernearest          25  29.0/35   2.07  0.146  0.229  0.000       104      0       0
+   k2c23copy4proj_abovernext             25  58.2/68   2.65  0.145  0.229  0.000      3536      0       0
+   k4c23copy4proj_abovernext             25  29.0/35   2.07  0.146  0.229  0.000       104      0       0
+   k4c23copy3wholernext                  24  35.0/35   3.71  0.125  0.167  0.000       104      0       0
+   k2c23copy3wholernexto4                24  68.0/68   3.59  0.125  0.165  0.000      7072      0       0
+   k2c23copy4whole                       22  44.8/68   2.63  0.176  0.185  0.000      7072      0       0
+   k2c34copy4whole                       22  44.8/68   2.63  0.176  0.185  0.000      7072      0       0
+   k4c23copy4whole                       22  35.0/35   1.57  0.188  0.188  0.000       208      0       0
+   k4c34copy4whole                       22  35.0/35   1.57  0.188  0.188  0.000       208      0       0
+   k2c23copy4wholernearest               22  68.0/68   2.27  0.187  0.187  0.000      7072      0       0
+   k2c34copy4wholernearest               22  68.0/68   2.27  0.187  0.187  0.000      7072      0       0
+   k4c23copy4wholernearest               22  35.0/35   1.57  0.188  0.188  0.000       104      0       0
+   k4c34copy4wholernearest               22  35.0/35   1.57  0.188  0.188  0.000       104      0       0
+   k2c23copy4wholernext                  22  68.0/68   2.32  0.187  0.187  0.000      7072      0       0
+   k2c34copy4wholernext                  22  68.0/68   2.32  0.187  0.187  0.000      7072      0       0
+   k4c23copy4wholernext                  22  35.0/35   1.57  0.188  0.188  0.000       104      0       0
+   k4c34copy4wholernext                  22  35.0/35   1.57  0.188  0.188  0.000       104      0       0
+   k2c23copy3proj_below                  21  44.2/68   1.87  0.160  0.285  0.000      7072      0       0
+   k2c23copy3proj_belowrnearest          21  55.3/68   1.76  0.167  0.292  0.000      3536      0       0
+   k2c23copy3proj_belowrnext             21  59.5/68   1.82  0.166  0.291  0.000      3536      0       0
+   k2c34copy3proj_above                  20  46.0/68   2.09  0.062  0.125  0.000       208      0       0
+   k4c34copy3proj_above                  20  24.0/35   2.00  0.031  0.076  0.000      6136      0       0
+   k2c34copy3proj_aboveo4                20  30.9/68   2.01  0.030  0.069  0.000      3536      0       0
+   k2c34copy3proj_abovernearest          20  62.0/68   1.84  0.062  0.125  0.000       104      0       0
+   k4c34copy3proj_abovernearest          20  31.9/35   1.85  0.054  0.110  0.000      3068      0       0
+   k2c34copy3proj_abovernearesto4        20  61.4/68   1.86  0.054  0.111  0.000      7072      0       0
+   k2c34copy3proj_abovernext             20  65.0/68   1.97  0.062  0.125  0.000       104      0       0
+   k4c34copy3proj_abovernext             20  33.1/35   1.95  0.050  0.101  0.000      3068      0       0
+   k2c34copy3proj_abovernexto4           20  63.4/68   1.96  0.048  0.099  0.000      7072      0       0
+   k4c23copy3whole                       19  23.0/35   3.83  0.062  0.104  0.000       208      0       0
+   k2c23copy3wholeo4                     19  33.8/68   3.72  0.041  0.081  0.000      7072      0       0
+   k4c23copy3proj_belowrnearest          18  27.0/35   1.67  0.062  0.167  0.000       104      0       0
+   k2c23copy3proj_belowrnearesto4        18  54.7/68   1.91  0.062  0.167  0.000      3536      0       0
+   k4c23copy3proj_belowrnext             18  32.0/35   1.66  0.062  0.167  0.000       104      0       0
+   k2c23copy3proj_belowrnexto4           18  62.6/68   1.89  0.062  0.167  0.000      3536      0       0
+   k2c23copy3half1                       17  41.9/68   2.37  0.188  0.271  0.000      7072      0       0
+   k2c34copy3half1                       17  39.0/68   2.41  0.188  0.271  0.000       208      0       0
+   k4c23copy3proj_below                  17  23.0/35   1.78  0.062  0.167  0.000       208      0       0
+   k4c34copy3half1                       17  21.7/35   2.34  0.150  0.222  0.000      6136      0       0
+   k2c23copy3proj_belowo4                17  33.8/68   2.20  0.062  0.163  0.000      7072      0       0
+   k2c34copy3half1o4                     17  27.2/68   2.32  0.135  0.198  0.000      3536      0       0
+   k2c23copy3half1rnearest               17  49.5/68   2.27  0.188  0.271  0.000      3536      0       0
+   k2c34copy3half1rnearest               17  49.0/68   2.20  0.188  0.271  0.000       104      0       0
+   k4c34copy3half1rnearest               17  25.5/35   2.26  0.163  0.240  0.000      3068      0       0
+   k2c34copy3half1rnearesto4             17  49.1/68   2.22  0.162  0.239  0.000      7072      0       0
+   k2c23copy3half1rnext                  17  55.1/68   2.33  0.188  0.271  0.000      3536      0       0
+   k2c34copy3half1rnext                  17  55.0/68   2.29  0.188  0.271  0.000       104      0       0
+   k4c34copy3half1rnext                  17  28.7/35   2.32  0.165  0.243  0.000      3068      0       0
+   k2c34copy3half1rnexto4                17  55.2/68   2.28  0.162  0.241  0.000      7072      0       0
+   k2c23copy3half2                       16  41.9/68   2.07  0.104  0.165  0.000      7072      0       0
+   k2c34copy3half2                       16  39.0/68   2.18  0.104  0.167  0.000       208      0       0
+   k4c34copy3half2                       16  21.7/35   2.08  0.080  0.132  0.000      6136      0       0
+   k2c34copy3half2o4                     16  27.2/68   2.08  0.068  0.117  0.000      3536      0       0
+   k2c23copy3half2rnearest               16  49.5/68   2.02  0.104  0.167  0.000      3536      0       0
+   k2c34copy3half2rnearest               16  49.0/68   2.00  0.104  0.167  0.000       104      0       0
+   k4c34copy3half2rnearest               16  25.5/35   2.03  0.088  0.148  0.000      3068      0       0
+   k2c34copy3half2rnearesto4             16  49.1/68   2.00  0.089  0.150  0.000      7072      0       0
+   k2c23copy3half2rnext                  16  55.1/68   2.06  0.104  0.167  0.000      3536      0       0
+   k2c34copy3half2rnext                  16  55.0/68   2.05  0.104  0.167  0.000       104      0       0
+   k4c34copy3half2rnext                  16  28.7/35   2.07  0.090  0.146  0.000      3068      0       0
+   k2c34copy3half2rnexto4                16  55.2/68   2.04  0.090  0.148  0.000      7072      0       0
+   k2c23copy4sign                        15  24.1/68   1.00  0.155  0.164  0.000      7072      0       0
+   k2c34copy4sign                        15  24.1/68   1.00  0.155  0.164  0.000      7072      0       0
+   k4c23copy4sign                        15  28.0/35   1.00  0.167  0.167  0.000       208      0       0
+   k4c34copy4sign                        15  28.0/35   1.00  0.167  0.167  0.000       208      0       0
+   k2c23copy4signrnearest                15  43.4/68   1.00  0.166  0.166  0.000      3536      0       0
+   k2c34copy4signrnearest                15  43.4/68   1.00  0.166  0.166  0.000      3536      0       0
+   k4c23copy3half1rnearest               15  23.0/35   2.48  0.167  0.229  0.000       104      0       0
+   k4c23copy3half2rnearest               15  23.0/35   2.13  0.083  0.125  0.000       104      0       0
+   k4c23copy4signrnearest                15  28.0/35   1.00  0.167  0.167  0.000       104      0       0
+   k4c34copy4signrnearest                15  28.0/35   1.00  0.167  0.167  0.000       104      0       0
+   k2c23copy3half1rnearesto4             15  45.9/68   2.39  0.167  0.229  0.000         0      0       0
+   k2c23copy3half2rnearesto4             15  45.9/68   2.14  0.083  0.125  0.000      3536      0       0
+   k2c23copy4signrnext                   15  42.3/68   1.00  0.166  0.166  0.000      3536      0       0
+   k2c34copy4signrnext                   15  42.3/68   1.00  0.166  0.166  0.000      3536      0       0
+   k4c23copy3half1rnext                  15  28.0/35   2.57  0.167  0.229  0.000       104      0       0
+   k4c23copy3half2rnext                  15  28.0/35   2.11  0.083  0.125  0.000       104      0       0
+   k4c23copy4signrnext                   15  28.0/35   1.00  0.167  0.167  0.000       104      0       0
+   k4c34copy4signrnext                   15  28.0/35   1.00  0.167  0.167  0.000       104      0       0
+   k2c23copy3half1rnexto4                15  54.9/68   2.43  0.166  0.229  0.000      3536      0       0
+   k2c23copy3half2rnexto4                15  54.9/68   2.12  0.083  0.124  0.000      3536      0       0
+   k2c23copy3first3                      14  34.4/68   3.20  0.021  0.042  0.000      7072      0       0
+   k2c34copy3first3                      14  33.0/68   3.24  0.021  0.042  0.000       208      0       0
+   k4c23copy3first3                      14  18.0/35   3.11  0.021  0.042  0.000       208      0       0
+   k4c23copy3half1                       14  20.0/35   2.45  0.104  0.146  0.000       208      0       0
+   k4c23copy3half2                       14  20.0/35   2.10  0.062  0.125  0.000       208      0       0
+   k4c34copy3first3                      14  17.7/35   3.17  0.017  0.035  0.000      6136      0       0
+   k2c23copy3first3o4                    14  24.6/68   3.18  0.017  0.035  0.000      7072      0       0
+   k2c23copy3half1o4                     14  29.2/68   2.28  0.095  0.129  0.000      3536      0       0
+   k2c23copy3half2o4                     14  29.2/68   2.19  0.055  0.105  0.000      3536      0       0
+   k2c34copy3first3o4                    14  22.2/68   3.17  0.015  0.031  0.000      3536      0       0
+   k2c23copy3first3rnearest              14  38.2/68   3.17  0.021  0.042  0.000      3536      0       0
+   k2c34copy3first3rnearest              14  36.0/68   3.22  0.021  0.042  0.000       104      0       0
+   k4c23copy3first3rnearest              14  20.0/35   3.10  0.021  0.042  0.000       104      0       0
+   k4c34copy3first3rnearest              14  19.7/35   3.15  0.019  0.037  0.000      3068      0       0
+   k2c23copy3first3rnearesto4            14  37.9/68   3.17  0.021  0.041  0.000      3536      0       0
+   k2c34copy3first3rnearesto4            14  37.1/68   3.17  0.018  0.037  0.000      7072      0       0
+   k2c23copy3first3rnext                 14  44.9/68   3.18  0.021  0.042  0.000      3536      0       0
+   k2c34copy3first3rnext                 14  44.0/68   3.18  0.021  0.042  0.000       104      0       0
+   k4c23copy3first3rnext                 14  25.0/35   3.16  0.021  0.042  0.000       104      0       0
+   k4c34copy3first3rnext                 14  23.3/35   3.16  0.018  0.037  0.000      3068      0       0
+   k2c23copy3first3rnexto4               14  46.1/68   3.19  0.021  0.042  0.000      3536      0       0
+   k2c34copy3first3rnexto4               14  43.7/68   3.17  0.017  0.038  0.000      7072      0       0
+   k2c23copy3first2                      13  39.1/68   2.23  0.146  0.146  0.000      7072      0       0
+   k2c34copy3first2                      13  37.0/68   2.27  0.146  0.146  0.000       208      0       0
+   k4c34copy3first2                      13  20.2/35   2.23  0.123  0.123  0.000      6136      0       0
+   k2c34copy3first2o4                    13  25.4/68   2.20  0.110  0.110  0.000      3536      0       0
+   k2c23copy3first2rnearest              13  44.6/68   2.22  0.146  0.146  0.000      3536      0       0
+   k2c34copy3first2rnearest              13  43.0/68   2.23  0.146  0.146  0.000       104      0       0
+   k4c23copy3first2rnearest              13  22.0/35   2.23  0.146  0.146  0.000       104      0       0
+   k4c34copy3first2rnearest              13  23.2/35   2.22  0.131  0.131  0.000      3068      0       0
+   k2c23copy3first2rnearesto4            13  44.3/68   2.26  0.146  0.146  0.000      3536      0       0
+   k2c34copy3first2rnearesto4            13  44.1/68   2.21  0.128  0.128  0.000      7072      0       0
+   k2c23copy3first2rnext                 13  51.0/68   2.22  0.146  0.146  0.000      3536      0       0
+   k2c34copy3first2rnext                 13  51.0/68   2.22  0.146  0.146  0.000       104      0       0
+   k4c23copy3first2rnext                 13  27.0/35   2.26  0.146  0.146  0.000       104      0       0
+   k4c34copy3first2rnext                 13  26.7/35   2.21  0.133  0.133  0.000      3068      0       0
+   k2c23copy3first2rnexto4               13  53.3/68   2.26  0.146  0.146  0.000      3536      0       0
+   k2c34copy3first2rnexto4               13  50.9/68   2.21  0.130  0.130  0.000      7072      0       0
+   k2c23copy3last3                       12  34.4/68   2.40  0.062  0.062  0.000      7072      0       0
+   k2c34copy3last3                       12  33.0/68   2.52  0.062  0.062  0.000       208      0       0
+   k4c23copy3first2                      12  19.0/35   2.16  0.083  0.083  0.000       208      0       0
+   k4c23copy3last3                       12  18.0/35   2.39  0.062  0.062  0.000       208      0       0
+   k4c34copy3last3                       12  17.7/35   2.41  0.054  0.055  0.000      6136      0       0
+   k2c23copy3first2o4                    12  28.4/68   2.15  0.082  0.082  0.000      3536      0       0
+   k2c23copy3last3o4                     12  24.6/68   2.70  0.055  0.055  0.000      7072      0       0
+   k2c34copy3last3o4                     12  22.2/68   2.43  0.049  0.054  0.000      7072      0       0
+   k2c23copy3last3rnearest               12  38.2/68   2.36  0.062  0.062  0.000      3536      0       0
+   k2c34copy3last3rnearest               12  36.0/68   2.50  0.062  0.062  0.000       104      0       0
+   k4c23copy3last3rnearest               12  20.0/35   2.35  0.062  0.062  0.000       104      0       0
+   k4c34copy3last3rnearest               12  19.7/35   2.38  0.055  0.056  0.000      3068      0       0
+   k2c23copy3last3rnearesto4             12  37.9/68   2.48  0.062  0.062  0.000      3536      0       0
+   k2c34copy3last3rnearesto4             12  37.1/68   2.41  0.055  0.057  0.000      7072      0       0
+   k2c23copy3last3rnext                  12  44.9/68   2.33  0.062  0.062  0.000      3536      0       0
+   k2c34copy3last3rnext                  12  44.0/68   2.41  0.062  0.062  0.000       104      0       0
+   k4c23copy3last3rnext                  12  25.0/35   2.32  0.062  0.062  0.000       104      0       0
+   k4c34copy3last3rnext                  12  23.3/35   2.33  0.056  0.057  0.000      3068      0       0
+   k2c23copy3last3rnexto4                12  46.1/68   2.43  0.062  0.062  0.000      3536      0       0
+   k2c34copy3last3rnexto4                12  43.7/68   2.35  0.057  0.059  0.000      7072      0       0
+   k2c23copy3last2                       11  39.1/68   1.70  0.062  0.062  0.000      7072      0       0
+   k2c34copy3last2                       11  37.0/68   1.73  0.062  0.062  0.000       208      0       0
+   k4c34copy3last2                       11  20.2/35   1.71  0.049  0.055  0.000      6136      0       0
+   k2c34copy3last2o4                     11  25.4/68   1.67  0.043  0.054  0.000      3536      0       0
+   k2c23copy3last2rnearest               11  44.6/68   1.72  0.062  0.062  0.000      3536      0       0
+   k2c34copy3last2rnearest               11  43.0/68   1.67  0.062  0.062  0.000       104      0       0
+   k4c23copy3last2rnearest               11  22.0/35   1.77  0.062  0.062  0.000       104      0       0
+   k4c34copy3last2rnearest               11  23.2/35   1.72  0.052  0.056  0.000      3068      0       0
+   k2c23copy3last2rnearesto4             11  44.3/68   1.72  0.062  0.062  0.000      3536      0       0
+   k2c34copy3last2rnearesto4             11  44.1/68   1.67  0.052  0.057  0.000      7072      0       0
+   k2c23copy3last2rnext                  11  51.0/68   1.72  0.062  0.062  0.000      3536      0       0
+   k2c34copy3last2rnext                  11  51.0/68   1.69  0.062  0.062  0.000       104      0       0
+   k4c23copy3last2rnext                  11  27.0/35   1.74  0.062  0.062  0.000       104      0       0
+   k4c34copy3last2rnext                  11  26.7/35   1.71  0.054  0.057  0.000      3068      0       0
+   k2c23copy3last2rnexto4                11  53.3/68   1.71  0.062  0.062  0.000      3536      0       0
+   k2c34copy3last2rnexto4                11  50.9/68   1.68  0.054  0.059  0.000      7072      0       0
+   k2c23copy3sign                        10   6.7/68   1.25  0.109  0.171  0.000      7072      0       0
+   k4c23copy3last2                       10  19.0/35   1.74  0.042  0.062  0.000       208      0       0
+   k4c34copy3sign                        10   3.3/35   1.18  0.049  0.106  0.000      6136      0       0
+   k2c23copy3last2o4                     10  28.4/68   1.69  0.037  0.058  0.000      7072      0       0
+   k2c34copy3signo4                      10   5.1/68   1.22  0.054  0.109  0.000      3536      0       0
+   k2c23copy3signrnearest                10  18.5/68   1.23  0.166  0.207  0.000      3536      0       0
+   k2c34copy3signrnearest                10  19.0/68   1.21  0.167  0.208  0.000       104      0       0
+   k4c34copy3signrnearest                10   9.5/35   1.22  0.128  0.179  0.000      3068      0       0
+   k2c34copy3signrnearesto4              10  18.9/68   1.22  0.133  0.183  0.000      3536      0       0
+   k2c23copy3signrnext                   10  12.9/68   1.21  0.162  0.206  0.000      3536      0       0
+   k2c34copy3signrnext                   10  13.0/68   1.15  0.167  0.208  0.000       104      0       0
+   k4c34copy3signrnext                   10   6.3/35   1.22  0.101  0.163  0.000      3068      0       0
+   k2c34copy3signrnexto4                 10  12.8/68   1.23  0.108  0.168  0.000      3536      0       0
+   k4c23copy3signrnearest                 9  12.0/35   1.00  0.104  0.125  0.000       104      0       0
+   k2c23copy3signrnearesto4               9  22.1/68   1.00  0.104  0.125  0.000      3536      0       0
+   k2c23copy3last1                        8  41.9/68   1.00  0.083  0.125  0.000      7072      0       0
+   k2c34copy3last1                        8  39.0/68   1.00  0.083  0.125  0.000       208      0       0
+   k4c23copy3last1                        8  20.0/35   1.00  0.083  0.125  0.000       208      0       0
+   k4c34copy3last1                        8  21.7/35   1.00  0.078  0.124  0.000      6136      0       0
+   k2c23copy3last1o4                      8  29.2/68   1.00  0.083  0.125  0.000      7072      0       0
+   k2c34copy3last1o4                      8  27.2/68   1.00  0.070  0.121  0.000      7072      0       0
+   k2c23copy3last1rnearest                8  49.5/68   1.00  0.083  0.125  0.000      3536      0       0
+   k2c34copy3last1rnearest                8  49.0/68   1.00  0.083  0.125  0.000       104      0       0
+   k4c23copy3last1rnearest                8  23.0/35   1.00  0.083  0.125  0.000       104      0       0
+   k4c34copy3last1rnearest                8  25.5/35   1.00  0.081  0.125  0.000      3068      0       0
+   k2c23copy3last1rnearesto4              8  45.9/68   1.00  0.083  0.125  0.000      3536      0       0
+   k2c34copy3last1rnearesto4              8  49.1/68   1.00  0.080  0.125  0.000      7072      0       0
+   k2c23copy3last1rnext                   8  55.1/68   1.00  0.083  0.125  0.000      3536      0       0
+   k2c34copy3last1rnext                   8  55.0/68   1.00  0.083  0.125  0.000       104      0       0
+   k4c23copy3last1rnext                   8  28.0/35   1.00  0.083  0.125  0.000       104      0       0
+   k4c34copy3last1rnext                   8  28.7/35   1.00  0.082  0.125  0.000      3068      0       0
+   k2c23copy3last1rnexto4                 8  54.9/68   1.00  0.083  0.125  0.000      3536      0       0
+   k2c34copy3last1rnexto4                 8  55.2/68   1.00  0.081  0.125  0.000      7072      0       0
+   k2c23copy4half2                        7  20.6/68   2.21  0.000  0.000  0.000      7072      0       0
+   k2c34copy3sign                         7   7.0/68   1.29  0.125  0.188  0.000       208      0       0
+   k2c34copy4half2                        7  20.6/68   2.21  0.000  0.000  0.000      7072      0       0
+   k4c23copy4half2                        7   7.0/35   2.00  0.000  0.000  0.000       208      0       0
+   k4c34copy4half2                        7   7.0/35   2.00  0.000  0.000  0.000       208      0       0
+   k2c23copy4half2rnearest                7  24.6/68   2.14  0.000  0.000  0.000      3536      0       0
+   k2c34copy4half2rnearest                7  24.6/68   2.14  0.000  0.000  0.000      3536      0       0
+   k4c23copy4half2rnearest                7   7.0/35   2.00  0.000  0.000  0.000       104      0       0
+   k4c34copy4half2rnearest                7   7.0/35   2.00  0.000  0.000  0.000       104      0       0
+   k2c23copy4half2rnext                   7  25.7/68   2.18  0.000  0.000  0.000      3536      0       0
+   k2c34copy4half2rnext                   7  25.7/68   2.18  0.000  0.000  0.000      3536      0       0
+   k4c23copy3signrnext                    7   7.0/35   1.00  0.083  0.125  0.000       104      0       0
+   k4c23copy4half2rnext                   7   7.0/35   2.00  0.000  0.000  0.000       104      0       0
+   k4c34copy4half2rnext                   7   7.0/35   2.00  0.000  0.000  0.000       104      0       0
+   k2c23copy3signrnexto4                  7  13.1/68   1.00  0.083  0.124  0.000      3536      0       0
+   k2c23copy4half1                        6  20.6/68   2.60  0.104  0.125  0.000      7072      0       0
+   k2c34copy4half1                        6  20.6/68   2.60  0.104  0.125  0.000      7072      0       0
+   k4c23copy4half1                        6   7.0/35   2.29  0.104  0.125  0.000       208      0       0
+   k4c34copy4half1                        6   7.0/35   2.29  0.104  0.125  0.000       208      0       0
+   k2c23copy4half1rnearest                6  24.6/68   2.61  0.104  0.125  0.000      3536      0       0
+   k2c34copy4half1rnearest                6  24.6/68   2.61  0.104  0.125  0.000      3536      0       0
+   k4c23copy4half1rnearest                6   7.0/35   2.29  0.104  0.125  0.000       104      0       0
+   k4c34copy4half1rnearest                6   7.0/35   2.29  0.104  0.125  0.000       104      0       0
+   k2c23copy4half1rnext                   6  25.7/68   2.56  0.104  0.125  0.000      3536      0       0
+   k2c34copy4half1rnext                   6  25.7/68   2.56  0.104  0.125  0.000      3536      0       0
+   k4c23copy4half1rnext                   6   7.0/35   2.29  0.104  0.125  0.000       104      0       0
+   k4c34copy4half1rnext                   6   7.0/35   2.29  0.104  0.125  0.000       104      0       0
+   k2c23copy4first1                       5  20.6/68   1.28  0.125  0.167  0.000      7072      0       0
+   k2c23copy4first2                       5  19.3/68   2.30  0.104  0.104  0.000      7072      0       0
+   k2c23copy4last2                        5  19.3/68   1.46  0.000  0.000  0.000      7072      0       0
+   k2c34copy4first1                       5  20.6/68   1.28  0.125  0.167  0.000      7072      0       0
+   k2c34copy4first2                       5  19.3/68   2.30  0.104  0.104  0.000      7072      0       0
+   k2c34copy4last2                        5  19.3/68   1.46  0.000  0.000  0.000      7072      0       0
+   k4c23copy4first1                       5   7.0/35   1.29  0.125  0.167  0.000       208      0       0
+   k4c23copy4first2                       5   6.0/35   2.33  0.104  0.104  0.000       208      0       0
+   k4c23copy4last2                        5   6.0/35   1.50  0.000  0.000  0.000       208      0       0
+   k4c34copy4first1                       5   7.0/35   1.29  0.125  0.167  0.000       208      0       0
+   k4c34copy4first2                       5   6.0/35   2.33  0.104  0.104  0.000       208      0       0
+   k4c34copy4last2                        5   6.0/35   1.50  0.000  0.000  0.000       208      0       0
+   k2c23copy4first1rnearest               5  24.6/68   1.34  0.125  0.167  0.000      3536      0       0
+   k2c23copy4first2rnearest               5  22.8/68   2.37  0.104  0.104  0.000      3536      0       0
+   k2c23copy4last2rnearest                5  22.8/68   1.46  0.000  0.000  0.000      3536      0       0
+   k2c34copy4first1rnearest               5  24.6/68   1.34  0.125  0.167  0.000      3536      0       0
+   k2c34copy4first2rnearest               5  22.8/68   2.37  0.104  0.104  0.000      3536      0       0
+   k2c34copy4last2rnearest                5  22.8/68   1.46  0.000  0.000  0.000      3536      0       0
+   k4c23copy4first1rnearest               5   7.0/35   1.29  0.125  0.167  0.000       104      0       0
+   k4c23copy4first2rnearest               5   6.0/35   2.33  0.104  0.104  0.000       104      0       0
+   k4c23copy4last2rnearest                5   6.0/35   1.50  0.000  0.000  0.000       104      0       0
+   k4c34copy4first1rnearest               5   7.0/35   1.29  0.125  0.167  0.000       104      0       0
+   k4c34copy4first2rnearest               5   6.0/35   2.33  0.104  0.104  0.000       104      0       0
+   k4c34copy4last2rnearest                5   6.0/35   1.50  0.000  0.000  0.000       104      0       0
+   k2c23copy4first1rnext                  5  25.7/68   1.29  0.125  0.167  0.000      3536      0       0
+   k2c23copy4first2rnext                  5  24.2/68   2.31  0.104  0.104  0.000      3536      0       0
+   k2c23copy4last2rnext                   5  24.2/68   1.46  0.000  0.000  0.000      3536      0       0
+   k2c34copy4first1rnext                  5  25.7/68   1.29  0.125  0.167  0.000      3536      0       0
+   k2c34copy4first2rnext                  5  24.2/68   2.31  0.104  0.104  0.000      3536      0       0
+   k2c34copy4last2rnext                   5  24.2/68   1.46  0.000  0.000  0.000      3536      0       0
+   k4c23copy4first1rnext                  5   7.0/35   1.29  0.125  0.167  0.000       104      0       0
+   k4c23copy4first2rnext                  5   6.0/35   2.33  0.104  0.104  0.000       104      0       0
+   k4c23copy4last2rnext                   5   6.0/35   1.50  0.000  0.000  0.000       104      0       0
+   k4c34copy4first1rnext                  5   7.0/35   1.29  0.125  0.167  0.000       104      0       0
+   k4c34copy4first2rnext                  5   6.0/35   2.33  0.104  0.104  0.000       104      0       0
+   k4c34copy4last2rnext                   5   6.0/35   1.50  0.000  0.000  0.000       104      0       0
+   k2c23copy4first3                       4  15.0/68   3.39  0.021  0.021  0.000      7072      0       0
+   k2c23copy4last1                        4  20.6/68   1.00  0.021  0.104  0.000      7072      0       0
+   k2c23copy4last3                        4  15.0/68   2.45  0.000  0.000  0.000      7072      0       0
+   k2c34copy4first3                       4  15.0/68   3.39  0.021  0.021  0.000      7072      0       0
+   k2c34copy4last1                        4  20.6/68   1.00  0.021  0.104  0.000      7072      0       0
+   k2c34copy4last3                        4  15.0/68   2.45  0.000  0.000  0.000      7072      0       0
+   k4c23copy4first3                       4   4.0/35   3.50  0.021  0.021  0.000       208      0       0
+   k4c23copy4last1                        4   7.0/35   1.00  0.021  0.104  0.000       208      0       0
+   k4c23copy4last3                        4   4.0/35   2.50  0.000  0.000  0.000       208      0       0
+   k4c34copy4first3                       4   4.0/35   3.50  0.021  0.021  0.000       208      0       0
+   k4c34copy4last1                        4   7.0/35   1.00  0.021  0.104  0.000       208      0       0
+   k4c34copy4last3                        4   4.0/35   2.50  0.000  0.000  0.000       208      0       0
+   k2c23copy4first3rnearest               4  17.7/68   3.47  0.021  0.021  0.000      3536      0       0
+   k2c23copy4last1rnearest                4  24.6/68   1.00  0.021  0.104  0.000      3536      0       0
+   k2c23copy4last3rnearest                4  17.7/68   2.47  0.000  0.000  0.000      3536      0       0
+   k2c34copy4first3rnearest               4  17.7/68   3.47  0.021  0.021  0.000      3536      0       0
+   k2c34copy4last1rnearest                4  24.6/68   1.00  0.021  0.104  0.000      3536      0       0
+   k2c34copy4last3rnearest                4  17.7/68   2.47  0.000  0.000  0.000      3536      0       0
+   k4c23copy4first3rnearest               4   4.0/35   3.50  0.021  0.021  0.000       104      0       0
+   k4c23copy4last1rnearest                4   7.0/35   1.00  0.021  0.104  0.000       104      0       0
+   k4c23copy4last3rnearest                4   4.0/35   2.50  0.000  0.000  0.000       104      0       0
+   k4c34copy4first3rnearest               4   4.0/35   3.50  0.021  0.021  0.000       104      0       0
+   k4c34copy4last1rnearest                4   7.0/35   1.00  0.021  0.104  0.000       104      0       0
+   k4c34copy4last3rnearest                4   4.0/35   2.50  0.000  0.000  0.000       104      0       0
+   k2c23copy4first3rnext                  4  18.2/68   3.41  0.021  0.021  0.000      3536      0       0
+   k2c23copy4last1rnext                   4  25.7/68   1.00  0.021  0.104  0.000      3536      0       0
+   k2c23copy4last3rnext                   4  18.2/68   2.46  0.000  0.000  0.000      3536      0       0
+   k2c34copy4first3rnext                  4  18.2/68   3.41  0.021  0.021  0.000      3536      0       0
+   k2c34copy4last1rnext                   4  25.7/68   1.00  0.021  0.104  0.000      3536      0       0
+   k2c34copy4last3rnext                   4  18.2/68   2.46  0.000  0.000  0.000      3536      0       0
+   k4c23copy4first3rnext                  4   4.0/35   3.50  0.021  0.021  0.000       104      0       0
+   k4c23copy4last1rnext                   4   7.0/35   1.00  0.021  0.104  0.000       104      0       0
+   k4c23copy4last3rnext                   4   4.0/35   2.50  0.000  0.000  0.000       104      0       0
+   k4c34copy4first3rnext                  4   4.0/35   3.50  0.021  0.021  0.000       104      0       0
+   k4c34copy4last1rnext                   4   7.0/35   1.00  0.021  0.104  0.000       104      0       0
+   k4c34copy4last3rnext                   4   4.0/35   2.50  0.000  0.000  0.000       104      0       0
+   k4c23copy3sign                         3   3.0/35   1.00  0.021  0.062  0.000       208      0       0
+   k2c23copy3signo4                       3   4.6/68   1.00  0.017  0.057  0.000      7072      0       0
+   k2c23copy4proj_below                   0   0.0/68   0.00  0.000  0.000  0.000        52      0       0
+   k2c34copy4proj_below                   0   0.0/68   0.00  0.000  0.000  0.000        52      0       0
+   k4c23copy4proj_below                   0   0.0/35   0.00  0.000  0.000  0.000        52      0       0
+   k4c34copy4proj_below                   0   0.0/35   0.00  0.000  0.000  0.000        52      0       0
+   k2c23copy4proj_belowrnearest           0   0.0/68   0.00  0.000  0.000  0.000         0      0       0
+   k2c34copy4proj_belowrnearest           0   0.0/68   0.00  0.000  0.000  0.000        52      0       0
+   k4c23copy4proj_belowrnearest           0   0.0/35   0.00  0.000  0.000  0.000        52      0       0
+   k4c34copy4proj_belowrnearest           0   0.0/35   0.00  0.000  0.000  0.000        52      0       0
+   k2c23copy4proj_belowrnext              0   0.0/68   0.00  0.000  0.000  0.000        52      0       0
+   k2c34copy4proj_belowrnext              0   0.0/68   0.00  0.000  0.000  0.000        52      0       0
+   k4c23copy4proj_belowrnext              0   0.0/35   0.00  0.000  0.000  0.000        52      0       0
+   k4c34copy4proj_belowrnext              0   0.0/35   0.00  0.000  0.000  0.000        52      0       0
+
+   Spearman over the 358 devices the run measured, against null composing per configuration: words split 0.51, distinct pieces 0.31, stretches with table 0.22
+== part 3: 30 fresh null tables on the slice (seam none, empty, pf and rs as is, every step)
+   prediction: on most of the 8 combinations a sizeable share of the null tables composes at least as often
+   as the manuscript's (the run's 3 tables were too few to see the spread), per-combination p in 0.05-0.5,
+   and nothing survives the correction for picking 8 out of every combination the run measured
+
+   0 (combination, table) results already in kostra_p4c_candidates_nulls.jsonl, 186 to compute
+
+   combination | configurations | manuscript composing (steps) | nulls: mean, max, #>=manuscript | p | Bonferroni x492
+   k2c34copy4proj_abovernext          vword   68    3 [36, 38, 40]    11.3   68    9  p 0.323  1.000
+      null distribution (composing configurations per table): {0: 17, 1: 3, 2: 1, 4: 1, 10: 1, 27: 1, 29: 1, 37: 1, 38: 1, 57: 1, 64: 1, 68: 1}
+   k2c34copy4proj_abovernearest       vword   68    3 [36, 38, 40]    12.4   68   14  p 0.484  1.000
+      null distribution (composing configurations per table): {0: 16, 5: 1, 7: 1, 10: 3, 19: 1, 21: 2, 26: 1, 33: 1, 42: 1, 50: 2, 68: 1}
+   k4c34copy4proj_above               vword   59    2 [40, 43]     5.3   57    7  p 0.258  1.000
+      null distribution (composing configurations per table): {0: 23, 4: 1, 10: 1, 12: 2, 18: 1, 46: 1, 57: 1}
+   k2c34copy4proj_above               char    68    2 [6, 24]    12.9   68   17  p 0.581  1.000
+      null distribution (composing configurations per table): {0: 10, 1: 3, 2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 9: 1, 10: 1, 15: 1, 17: 1, 22: 1, 24: 1, 38: 1, 39: 1, 52: 1, 68: 2}
+   k2c34copy4proj_above               vword   68    1 [38]    11.1   68   14  p 0.484  1.000
+      null distribution (composing configurations per table): {0: 16, 2: 1, 3: 2, 4: 1, 8: 1, 10: 1, 13: 1, 16: 1, 20: 1, 22: 1, 36: 1, 60: 1, 68: 2}
+   k4c34copy4proj_above               char    59    1 [8]     9.7   55   17  p 0.581  1.000
+      null distribution (composing configurations per table): {0: 13, 1: 3, 2: 1, 3: 1, 4: 1, 7: 1, 8: 1, 11: 2, 13: 1, 21: 1, 25: 1, 41: 1, 44: 2, 55: 1}
+
+   sum over the combinations: manuscript 12, nulls mean 62.7, max 168, #>=manuscript 23: p 0.774
+   the 8 were picked as the best of 492 device x turn combinations the run measured (words); the sum's p is
+   conditional on that pick and needs the same pick on every null (not affordable); Bonferroni on the best
+   single combination: min p x 492; the smallest p 30 tables can give is 0.0323, x 492 = 1.000
+== part 4: the shape of the inscription; 20 manuscript inscriptions of the same unit lengths, 20 shuffles of the
+   inscription's own units, and planted inscriptions of a known configuration, all with the manuscript's table;
+   the drawn words in their canonical reading only (f66r's target has no bench, so no alternatives either)
+   prediction: the manuscript-drawn and shuffled inscriptions compose about as often as f66r's (the median
+   within a factor of 2), i.e. the hits are a property of device + pattern; a planted inscription composes at
+   its own step but also at many other steps, so a true program would not stand out by count
+
+   target o t e e e o d aiin | e e t y | y k e e s e e e m; e.g. drawn y k s e e e o l | s e e o | e e o k e e e e y; shuffled e e e t d o aiin o | e t e y | e y e e s e e k m
+-- k2c34copy4proj_abovernext vword: 68 configurations, 97 s
+   f66r (ykeeschem): 3 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 19, 24, 45, 68]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 4, 5, 12]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 3 of 20
+   planted 0: step 46 start 25 pattern abc/def/ghij target al y o | l o v t e e r d al  | d d d e e k l al l y: composes at its own step True, at 10 steps in all
+   planted 1: step 38 start 4 pattern abc/def/ghij target v e e o e l r v e e d a | s o ar o s al | o  x e e o: composes at its own step True, at 3 steps in all
+   planted 2: step 9 start 8 pattern abc/def/ghij target d aiin aiin o ar | e e v o | o a i l r i v v: composes at its own step True, at 38 steps in all
+-- k2c34copy4proj_abovernearest vword: 68 configurations, 106 s
+   f66r (ykeeschem): 3 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 22, 45, 68]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 4, 5, 12]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 3 of 20
+   planted 0: step 55 start 57 pattern abc/def/ghij target f x d e s e e e n k | o e o d n | y e o l l o e: composes at its own step True, at 31 steps in all
+   planted 1: step 32 start 32 pattern abc/def/ghij target k y o ar l e y | y s o e e o d al | m v d i n: composes at its own step True, at 7 steps in all
+   planted 2: step 37 start 34 pattern abc/def/ghij target s e e d a i y | e d l d o d | l e d aiin o : composes at its own step True, at 33 steps in all
+-- k4c34copy4proj_above vword: 59 configurations, 78 s
+   f66r (ykeeschem): 2 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 14, 57, 57]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 6, 14]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 3 of 20
+   planted 0: step 16 start 1 pattern abc/def/ghij target t e e o a s e e o r | s v o d l a | o k e e e t y o a: composes at its own step True, at 36 steps in all
+   planted 1: step 49 start 5 pattern abc/def/ghij target e s e d a | a r s e e y x l e e v | n al o k e: composes at its own step True, at 28 steps in all
+   planted 2: step 47 start 9 pattern abc/def/ghij target v l k f o | l f i | v y s o a s e e e l aiin: composes at its own step True, at 40 steps in all
+-- k2c34copy4proj_above char: 68 configurations, 95 s
+   f66r (ykeeschem): 2 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 30, 35, 67]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 4, 7]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 3 of 20
+   planted 0: step 3 start 42 pattern abc/def/ghij target  l ar s | k s x o e | t e e o r v e e: composes at its own step True, at 58 steps in all
+   planted 1: step 13 start 39 pattern abc/def/ghij target t a i n | o f e e e y s e e e e f o d o e d a | l o s: composes at its own step True, at 9 steps in all
+   planted 2: step 16 start 15 pattern abc/def/ghij target r k e e e | e l ar d aiin r d aiin f | t e f k v: composes at its own step True, at 1 steps in all
+-- k2c34copy4proj_above vword: 68 configurations, 100 s
+   f66r (ykeeschem): 1 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 15, 35, 68]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 3]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 4 of 20
+   planted 0: step 67 start 43 pattern abc/def/ghij target d k e d ar y o | i n k e e | o e e o r e y s e e: composes at its own step True, at 41 steps in all
+   planted 1: step 8 start 55 pattern abc/def/ghij target d k k | v o t e e o r o al  | r d al  aiin r o e o d: composes at its own step True, at 5 steps in all
+   planted 2: step 39 start 49 pattern abc/def/ghij target e f s e e y e e | o t e f o y e e k | k e e e t y l: composes at its own step True, at 24 steps in all
+-- k4c34copy4proj_above char: 59 configurations, 85 s
+   f66r (ykeeschem): 1 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 26, 33, 50, 54]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 4, 10, 17]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 5 of 20
+   planted 0: step 58 start 38 pattern abc/def/ghij target d o | e t s x d v s s e e t | d e l r r: composes at its own step True, at 9 steps in all
+   planted 1: step 0 start 26 pattern abc/def/ghij target e e al v ar d y s | s v | r o o e e o d d e s k: composes at its own step True, at 1 steps in all
+   planted 2: step 1 start 5 pattern abc/def/ghij target l v e e i n aiin o | e d v m o l | d o e e: composes at its own step True, at 39 steps in all

@@ -1,0 +1,44 @@
+== part 3: 30 fresh null tables on the slice (seam none, empty, pf and rs as is, every step)
+   prediction: on most of the 8 combinations a sizeable share of the null tables composes at least as often
+   as the manuscript's (the run's 3 tables were too few to see the spread), per-combination p in 0.05-0.5,
+   and nothing survives the correction for picking 8 out of every combination the run measured
+
+   0 (combination, table) results already in kostra_p4c_candidates_nulls.jsonl, 186 to compute
+   ... 10/186 tasks, 33 s wall, 0.02 core-h, about 10 min left
+   ... 20/186 tasks, 61 s wall, 0.03 core-h, about 8 min left
+   ... 30/186 tasks, 86 s wall, 0.05 core-h, about 7 min left
+   ... 40/186 tasks, 119 s wall, 0.06 core-h, about 7 min left
+   ... 50/186 tasks, 146 s wall, 0.08 core-h, about 7 min left
+   ... 60/186 tasks, 171 s wall, 0.09 core-h, about 6 min left
+   ... 70/186 tasks, 197 s wall, 0.11 core-h, about 5 min left
+   ... 80/186 tasks, 222 s wall, 0.12 core-h, about 5 min left
+   ... 90/186 tasks, 244 s wall, 0.13 core-h, about 4 min left
+   ... 100/186 tasks, 271 s wall, 0.15 core-h, about 4 min left
+   ... 110/186 tasks, 294 s wall, 0.16 core-h, about 3 min left
+   ... 120/186 tasks, 319 s wall, 0.18 core-h, about 3 min left
+   ... 130/186 tasks, 346 s wall, 0.19 core-h, about 2 min left
+   ... 140/186 tasks, 372 s wall, 0.20 core-h, about 2 min left
+   ... 150/186 tasks, 401 s wall, 0.22 core-h, about 2 min left
+   ... 160/186 tasks, 433 s wall, 0.24 core-h, about 1 min left
+   ... 170/186 tasks, 465 s wall, 0.26 core-h, about 1 min left
+   ... 180/186 tasks, 498 s wall, 0.27 core-h, about 0 min left
+   ... 186/186 tasks, 512 s wall, 0.28 core-h, about 0 min left
+
+   combination | configurations | manuscript composing (steps) | nulls: mean, max, #>=manuscript | p | Bonferroni x492
+   k2c34copy4proj_abovernext          vword   68    3 [36, 38, 40]    11.3   68    9  p 0.323  1.000
+      null distribution (composing configurations per table): {0: 17, 1: 3, 2: 1, 4: 1, 10: 1, 27: 1, 29: 1, 37: 1, 38: 1, 57: 1, 64: 1, 68: 1}
+   k2c34copy4proj_abovernearest       vword   68    3 [36, 38, 40]    12.4   68   14  p 0.484  1.000
+      null distribution (composing configurations per table): {0: 16, 5: 1, 7: 1, 10: 3, 19: 1, 21: 2, 26: 1, 33: 1, 42: 1, 50: 2, 68: 1}
+   k4c34copy4proj_above               vword   59    2 [40, 43]     5.3   57    7  p 0.258  1.000
+      null distribution (composing configurations per table): {0: 23, 4: 1, 10: 1, 12: 2, 18: 1, 46: 1, 57: 1}
+   k2c34copy4proj_above               char    68    2 [6, 24]    12.9   68   17  p 0.581  1.000
+      null distribution (composing configurations per table): {0: 10, 1: 3, 2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 9: 1, 10: 1, 15: 1, 17: 1, 22: 1, 24: 1, 38: 1, 39: 1, 52: 1, 68: 2}
+   k2c34copy4proj_above               vword   68    1 [38]    11.1   68   14  p 0.484  1.000
+      null distribution (composing configurations per table): {0: 16, 2: 1, 3: 2, 4: 1, 8: 1, 10: 1, 13: 1, 16: 1, 20: 1, 22: 1, 36: 1, 60: 1, 68: 2}
+   k4c34copy4proj_above               char    59    1 [8]     9.7   55   17  p 0.581  1.000
+      null distribution (composing configurations per table): {0: 13, 1: 3, 2: 1, 3: 1, 4: 1, 7: 1, 8: 1, 11: 2, 13: 1, 21: 1, 25: 1, 41: 1, 44: 2, 55: 1}
+
+   sum over the combinations: manuscript 12, nulls mean 62.7, max 168, #>=manuscript 23: p 0.774
+   the 8 were picked as the best of 492 device x turn combinations the run measured (words); the sum's p is
+   conditional on that pick and needs the same pick on every null (not affordable); Bonferroni on the best
+   single combination: min p x 492; the smallest p 30 tables can give is 0.0323, x 492 = 1.000

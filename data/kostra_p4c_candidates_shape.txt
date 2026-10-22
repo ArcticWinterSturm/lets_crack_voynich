@@ -1,0 +1,44 @@
+== part 4: the shape of the inscription; 20 manuscript inscriptions of the same unit lengths, 20 shuffles of the
+   inscription's own units, and planted inscriptions of a known configuration, all with the manuscript's table;
+   the drawn words in their canonical reading only (f66r's target has no bench, so no alternatives either)
+   prediction: the manuscript-drawn and shuffled inscriptions compose about as often as f66r's (the median
+   within a factor of 2), i.e. the hits are a property of device + pattern; a planted inscription composes at
+   its own step but also at many other steps, so a true program would not stand out by count
+
+   target o t e e e o d aiin | e e t y | y k e e s e e e m; e.g. drawn y k s e e e o l | s e e o | e e o k e e e e y; shuffled e e e t d o aiin o | e t e y | e y e e s e e k m
+-- k2c34copy4proj_abovernext vword: 68 configurations, 97 s
+   f66r (ykeeschem): 3 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 19, 24, 45, 68]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 4, 5, 12]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 3 of 20
+   planted 0: step 46 start 25 pattern abc/def/ghij target al y o | l o v t e e r d al  | d d d e e k l al l y: composes at its own step True, at 10 steps in all
+   planted 1: step 38 start 4 pattern abc/def/ghij target v e e o e l r v e e d a | s o ar o s al | o  x e e o: composes at its own step True, at 3 steps in all
+   planted 2: step 9 start 8 pattern abc/def/ghij target d aiin aiin o ar | e e v o | o a i l r i v v: composes at its own step True, at 38 steps in all
+-- k2c34copy4proj_abovernearest vword: 68 configurations, 106 s
+   f66r (ykeeschem): 3 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20, 22, 45, 68]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 4, 5, 12]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 3 of 20
+   planted 0: step 55 start 57 pattern abc/def/ghij target f x d e s e e e n k | o e o d n | y e o l l o e: composes at its own step True, at 31 steps in all
+   planted 1: step 32 start 32 pattern abc/def/ghij target k y o ar l e y | y s o e e o d al | m v d i n: composes at its own step True, at 7 steps in all
+   planted 2: step 37 start 34 pattern abc/def/ghij target s e e d a i y | e d l d o d | l e d aiin o : composes at its own step True, at 33 steps in all
+-- k4c34copy4proj_above vword: 59 configurations, 78 s
+   f66r (ykeeschem): 2 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 14, 57, 57]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 6, 14]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 3 of 20
+   planted 0: step 16 start 1 pattern abc/def/ghij target t e e o a s e e o r | s v o d l a | o k e e e t y o a: composes at its own step True, at 36 steps in all
+   planted 1: step 49 start 5 pattern abc/def/ghij target e s e d a | a r s e e y x l e e v | n al o k e: composes at its own step True, at 28 steps in all
+   planted 2: step 47 start 9 pattern abc/def/ghij target v l k f o | l f i | v y s o a s e e e l aiin: composes at its own step True, at 40 steps in all
+-- k2c34copy4proj_above char: 68 configurations, 95 s
+   f66r (ykeeschem): 2 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15, 30, 35, 67]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3, 4, 7]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 3 of 20
+   planted 0: step 3 start 42 pattern abc/def/ghij target  l ar s | k s x o e | t e e o r v e e: composes at its own step True, at 58 steps in all
+   planted 1: step 13 start 39 pattern abc/def/ghij target t a i n | o f e e e y s e e e e f o d o e d a | l o s: composes at its own step True, at 9 steps in all
+   planted 2: step 16 start 15 pattern abc/def/ghij target r k e e e | e l ar d aiin r d aiin f | t e f k v: composes at its own step True, at 1 steps in all
+-- k2c34copy4proj_above vword: 68 configurations, 100 s
+   f66r (ykeeschem): 1 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 15, 35, 68]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 3]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 4 of 20
+   planted 0: step 67 start 43 pattern abc/def/ghij target d k e d ar y o | i n k e e | o e e o r e y s e e: composes at its own step True, at 41 steps in all
+   planted 1: step 8 start 55 pattern abc/def/ghij target d k k | v o t e e o r o al  | r d al  aiin r o e o d: composes at its own step True, at 5 steps in all
+   planted 2: step 39 start 49 pattern abc/def/ghij target e f s e e y e e | o t e f o y e e k | k e e e t y l: composes at its own step True, at 24 steps in all
+-- k4c34copy4proj_above char: 59 configurations, 85 s
+   f66r (ykeeschem): 1 composing; drawn: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 26, 33, 50, 54]; shuffled: median 0.0, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 4, 10, 17]
+   f66r's rank among drawn: 4 of 20 compose at least as often; among shuffled: 5 of 20
+   planted 0: step 58 start 38 pattern abc/def/ghij target d o | e t s x d v s s e e t | d e l r r: composes at its own step True, at 9 steps in all
+   planted 1: step 0 start 26 pattern abc/def/ghij target e e al v ar d y s | s v | r o o e e o d d e s k: composes at its own step True, at 1 steps in all
+   planted 2: step 1 start 5 pattern abc/def/ghij target l v e e i n aiin o | e d v m o l | d o e e: composes at its own step True, at 39 steps in all
