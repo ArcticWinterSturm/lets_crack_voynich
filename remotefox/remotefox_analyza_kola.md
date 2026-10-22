@@ -151,6 +151,16 @@ Druhý a čtvrtý prstenec (počítáno zvenku) jsou z jednotlivých znaků, ne 
 
 > ?? **RemoteFox, hypotéza:** Je znak `v` vizuální zobáček, který ukazuje na slovo nad sebou? Možná když se s kruhy rotuje? K tomu: na začátku prstenců stojí `v` na konci třetího a na začátku prvního ([spoj prstenců 1 a 3](#spoj-prstencu-1-a-3)).
 
+> ?? **RemoteFox, otázka: je to záměr?** Nevím, ale je to pozoruhodné. Od `o` stojí v řadě `l`, `r`, `k`, `t` o 1, 3, 6 a 10 míst dál, rozestupy mezi nimi rostou o jedničku (trojúhelníková čísla):
+>
+> | znak | `o` | `l` | `r` | `k` | `t` |
+> |---|---|---|---|---|---|
+> | místo v řadě | 1 | 2 | 4 | 7 | 11 |
+> | od `o` | 0 | 1 | 3 | 6 | 10 |
+> | rozestup | | 1 | 2 | 3 | 4 |
+>
+> Jsou to právě čtyři nejčastější znaky, které v textu stojí za `o` (`ol`, `or`, `ok`, `ot`). Všimli jsme si toho zpětně: solver pohybu kola mezi znaky se na rukopisu naučil posuny 1, 3, 6, 10 a ukázalo se, že je nese jen poloha těchto čtyř znaků od `o`. Rostoucí krok v rámci slova (poloha znaku od začátku slova 1, 3, 6, 10) text nemá, ačkoli stejný test zasazený rostoucí krok najde; dvojice znaků na pravé řadě nevyčnívají nad zamíchanými řadami. Je to tedy vlastnost kola, ne textu, a pravděpodobnost takové náhody se zpětně spočítat nedá. → `scripts/row_shift_geometry.py`, `data/row_shift_geometry_run.txt`
+
 **Čtyři opakování se liší na jediném místě:** na devátém je v první a druhé čtvrtině `f`, ve třetí a čtvrté `p`.
 
 ![Devátý znak řady sedmnácti na f57v ve čtyřech čtvrtinách](images/teorie/f57v_devaty_znak.jpg)
