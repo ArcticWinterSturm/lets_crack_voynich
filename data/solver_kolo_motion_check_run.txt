@@ -1,0 +1,461 @@
+The motion of the wheel between words, learned, not prescribed (RemoteFox 21-22 Oct 2026: describe what is in the
+text as constraints and let the setting fall out; the seam is the imprint of the mechanism). solver_kolo.py variant B
+fixed the motion to "k places a word" and found k 34 (= the same place on the row of seventeen) on the real and on the
+shuffled wheels alike; here the motion is the unknown and the output is the table of it.
+Prediction (written before any number, 22 Oct 2026):
+  control: M1 puts the top place shift on the planted one (step 1, stand 0) at F 0.5 and F 0.3; for the table plant M1
+    shows a mixture and M2 puts the top place shift of most of the frequent last units (y l aiin ar al r ain) on the
+    planted shift at F 0.5, fewer at F 0.3. The real wheel beats all 19 shuffled wheels for step and table; for stand
+    it cannot (the same place stays the same place on a shuffled wheel), there the gain stands but the wheels tie.
+  manuscript: B saw standing (k 34) on every wheel; M1 will put most of its walking mass on place shift 0 on the real
+    and the shuffled wheels alike. A mechanism by the last unit shows as M2 rows that disagree with the pooled row
+    and a real wheel above the shuffled ones; if M2 only spreads the pooled table, the last unit does not steer it.
+
+M1 states 68, clean h2, plant stand F 0.3; 26 texts
+  plant        10711 words  free 3.0652  gain +0.0495  pooled top place shift 0 (0.85)  [78.9 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.02   0.67   0:0.67  11:0.03   6:0.03   7:0.02   3:0.02   9:0.02   0.94 0.02 0.02 0.02
+    <word>       9318  0.15   0.85   0:0.85   9:0.02   1:0.01  16:0.01   6:0.01   8:0.01   0.98 0.01 0.01 0.01
+    <word>     top  0 (0.85)  planted  0  yes
+    read 1/1 rows, 100% of the moves
+  gain +0.0495; wheel 17/19 below (max +0.0505), seam 3/3 below (max +0.0086), place 3/3 below (max +0.0116); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M1 states 68, clean h2, plant stand F 0.5; 26 texts
+  plant        10711 words  free 2.9393  gain +0.1324  pooled top place shift 0 (0.93)  [79.2 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.01   0.78   0:0.78   6:0.02  11:0.02   7:0.02   1:0.02   9:0.02   0.94 0.02 0.02 0.02
+    <word>       9318  0.10   0.93   0:0.93  16:0.01   1:0.01   6:0.01   9:0.01  10:0.01   0.98 0.01 0.01 0.01
+    <word>     top  0 (0.93)  planted  0  yes
+    read 1/1 rows, 100% of the moves
+  gain +0.1324; wheel 12/19 below (max +0.1358), seam 3/3 below (max +0.0111), place 3/3 below (max +0.0093); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M1 states 68, clean h2, plant step F 0.3; 26 texts
+  plant        10711 words  free 3.0949  gain +0.1055  pooled top place shift 1 (0.83)  [31.2 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.00   0.02   1:0.79   2:0.03  12:0.03   0:0.02   3:0.01   8:0.01   0.94 0.02 0.02 0.02
+    <word>       9318  0.06   0.04   1:0.83   2:0.04   0:0.04  12:0.01   8:0.01   5:0.01   0.97 0.01 0.01 0.01
+    <word>     top  1 (0.83)  planted  1  yes
+    read 1/1 rows, 100% of the moves
+  gain +0.1055; wheel 19/19 below (max +0.1002), seam 3/3 below (max +0.0686), place 3/3 below (max +0.0874); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 2 2 2 2 4 4 4 5 5 7 9 9 9 11 11 14 14 15 15
+
+M1 states 68, clean h2, plant step F 0.5; 26 texts
+  plant        10711 words  free 3.1636  gain +0.2220  pooled top place shift 1 (0.87)  [33.4 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.00   0.01   1:0.85   2:0.03  12:0.02   8:0.01   9:0.01   0:0.01   0.94 0.02 0.02 0.02
+    <word>       9318  0.01   0.05   1:0.87   2:0.05   0:0.05   3:0.00  10:0.00  16:0.00   0.97 0.01 0.01 0.01
+    <word>     top  1 (0.87)  planted  1  yes
+    read 1/1 rows, 100% of the moves
+  gain +0.2220; wheel 19/19 below (max +0.1905), seam 3/3 below (max +0.1188), place 3/3 below (max +0.1869); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 2 2 2 4 4 4 5 5 5 7 9 9 9 11 11 14 14 15 15
+
+M1 states 68, clean h2, plant table F 0.3; 26 texts
+  plant        10711 words  free 3.1442  gain +0.0695  pooled top place shift 15 (0.50)  [30.8 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.00   0.01  15:0.74   9:0.04  14:0.03  12:0.02   7:0.02  11:0.02   0.95 0.02 0.02 0.02
+    <word>       9318  0.19   0.02  15:0.50   6:0.05  11:0.04   3:0.04  10:0.04   2:0.04   0.97 0.01 0.01 0.01
+    <word>     top 15 (0.50)  planted: mixed
+  gain +0.0695; wheel 19/19 below (max +0.0689), seam 3/3 below (max +0.0625), place 3/3 below (max +0.0649); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 1 1 2 2 3 5 5 7 10 10 11 12 14 14 14 15 15 15
+
+M1 states 68, clean h2, plant table F 0.5; 26 texts
+  plant        10711 words  free 3.2404  gain +0.1365  pooled top place shift 10 (0.53)  [23.8 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.00   0.01  10:0.77   4:0.03   9:0.02   2:0.02   7:0.02   3:0.02   0.94 0.02 0.02 0.02
+    <word>       9318  0.13   0.02  10:0.53   9:0.10   2:0.09  11:0.07   6:0.03   8:0.03   0.97 0.01 0.01 0.01
+    <word>     top 10 (0.53)  planted: mixed
+  gain +0.1365; wheel 19/19 below (max +0.1196), seam 3/3 below (max +0.1066), place 3/3 below (max +0.1126); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 2 3 4 4 5 7 8 9 9 10 10 11 12 13 13 15 15 16
+
+M2 states 68, clean h2, plant stand F 0.3; 26 texts
+  plant        10711 words  free 3.0652  gain +0.0562  pooled top place shift 0 (0.91)  [22.9 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.02   0.67   0:0.67  11:0.03   6:0.03   3:0.02   7:0.02  13:0.02   0.94 0.02 0.02 0.02
+    y            4571  0.19   0.94   0:0.94  16:0.01   1:0.01  15:0.01   9:0.00   8:0.00   0.99 0.00 0.01 0.00
+    l             905  0.14   0.90   0:0.90   9:0.01   1:0.01  16:0.01   7:0.01   8:0.01   0.98 0.00 0.01 0.01
+    aiin          817  0.10   0.89   0:0.89  11:0.02   9:0.01   1:0.01  12:0.01  14:0.01   0.99 0.01 0.00 0.00
+    ar            772  0.13   0.85   0:0.85   9:0.03  14:0.01   6:0.01  11:0.01   3:0.01   0.98 0.01 0.01 0.00
+    ain           536  0.19   0.90   0:0.90   9:0.03   1:0.01   3:0.01  16:0.01   8:0.01   0.98 0.01 0.01 0.01
+    al            508  0.14   0.92   0:0.92   9:0.01   1:0.01  16:0.01  11:0.01   2:0.01   0.98 0.01 0.01 0.00
+    r             456  0.10   0.89   0:0.89   5:0.01  12:0.01  14:0.01   3:0.01  11:0.01   0.98 0.01 0.01 0.00
+    s             217  0.13   0.80   0:0.80   1:0.07   6:0.02   9:0.01   3:0.01   2:0.01   0.97 0.02 0.01 0.01
+    d             117  0.14   0.88   0:0.88   6:0.02   9:0.02  11:0.01   3:0.01   1:0.01   0.99 0.00 0.01 0.00
+    o             105  0.21   0.92   0:0.92   9:0.01   1:0.01  16:0.01   6:0.01   8:0.01   0.99 0.00 0.01 0.00
+    air            87  0.16   0.89   0:0.89   1:0.01   9:0.01   6:0.01  16:0.01  11:0.01   0.99 0.01 0.01 0.00
+    <other>       227  0.12   0.87   0:0.87   1:0.03   9:0.02   6:0.01  12:0.01  16:0.01   0.98 0.01 0.01 0.00
+    y          top  0 (0.94)  planted  0  yes
+    l          top  0 (0.90)  planted  0  yes
+    aiin       top  0 (0.89)  planted  0  yes
+    ar         top  0 (0.85)  planted  0  yes
+    ain        top  0 (0.90)  planted  0  yes
+    al         top  0 (0.92)  planted  0  yes
+    r          top  0 (0.89)  planted  0  yes
+    s          top  0 (0.80)  planted  0  yes
+    d          top  0 (0.88)  planted  0  yes
+    o          top  0 (0.92)  planted  0  yes
+    air        top  0 (0.89)  planted  0  yes
+    <other>    top  0 (0.87)  planted  0  yes
+    read 12/12 rows, 100% of the moves
+  gain +0.0562; wheel 19/19 below (max +0.0558), seam 3/3 below (max +0.0097), place 3/3 below (max +0.0138); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, clean h2, plant stand F 0.5; 26 texts
+  plant        10711 words  free 2.9393  gain +0.1410  pooled top place shift 0 (0.95)  [31.3 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.01   0.79   0:0.79   6:0.02  11:0.02   7:0.02  10:0.02   1:0.02   0.94 0.02 0.02 0.02
+    y            4571  0.16   0.97   0:0.97  16:0.02   6:0.00   1:0.00  10:0.00   9:0.00   0.99 0.00 0.01 0.00
+    l             905  0.07   0.97   0:0.97  16:0.01  10:0.00   1:0.00   6:0.00   9:0.00   0.99 0.00 0.00 0.00
+    aiin          817  0.07   0.91   0:0.91   1:0.03  11:0.02  14:0.01  13:0.01  16:0.01   0.99 0.00 0.00 0.00
+    ar            772  0.07   0.93   0:0.93   3:0.02   6:0.01   1:0.01   2:0.01  16:0.01   0.99 0.00 0.00 0.00
+    ain           536  0.08   0.97   0:0.97  14:0.01  16:0.01   1:0.00   3:0.00  10:0.00   0.98 0.01 0.01 0.00
+    al            508  0.13   0.95   0:0.95  16:0.02  15:0.00   1:0.00   3:0.00   7:0.00   0.99 0.00 0.00 0.00
+    r             456  0.05   0.94   0:0.94   1:0.01   3:0.01   6:0.01  14:0.01   2:0.00   0.99 0.00 0.00 0.00
+    s             217  0.07   0.91   0:0.91   3:0.05   1:0.01   7:0.00  16:0.00   6:0.00   0.99 0.01 0.00 0.00
+    d             117  0.12   0.91   0:0.91   3:0.04  11:0.02  16:0.01   1:0.01   6:0.00   0.99 0.00 0.01 0.00
+    o             105  0.10   0.96   0:0.96  16:0.01   1:0.00   3:0.00  15:0.00   6:0.00   0.99 0.00 0.00 0.00
+    air            87  0.08   0.93   0:0.93  12:0.02  10:0.01   1:0.01   3:0.01   6:0.01   0.99 0.01 0.00 0.00
+    <other>       227  0.10   0.95   0:0.95   1:0.02  16:0.01   6:0.00   3:0.00   9:0.00   0.98 0.01 0.01 0.00
+    y          top  0 (0.97)  planted  0  yes
+    l          top  0 (0.97)  planted  0  yes
+    aiin       top  0 (0.91)  planted  0  yes
+    ar         top  0 (0.93)  planted  0  yes
+    ain        top  0 (0.97)  planted  0  yes
+    al         top  0 (0.95)  planted  0  yes
+    r          top  0 (0.94)  planted  0  yes
+    s          top  0 (0.91)  planted  0  yes
+    d          top  0 (0.91)  planted  0  yes
+    o          top  0 (0.96)  planted  0  yes
+    air        top  0 (0.93)  planted  0  yes
+    <other>    top  0 (0.95)  planted  0  yes
+    read 12/12 rows, 100% of the moves
+  gain +0.1410; wheel 17/19 below (max +0.1414), seam 3/3 below (max +0.0129), place 3/3 below (max +0.0113); not above (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, clean h2, plant step F 0.3; 26 texts
+  plant        10711 words  free 3.0949  gain +0.1109  pooled top place shift 1 (0.87)  [76.9 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.00   0.02   1:0.79   2:0.03  12:0.03   0:0.02   3:0.01   8:0.01   0.94 0.02 0.02 0.02
+    y            4571  0.06   0.04   1:0.87   0:0.04   2:0.04  12:0.01   3:0.01   9:0.01   0.98 0.01 0.01 0.01
+    l             905  0.04   0.02   1:0.90   2:0.06   0:0.02  12:0.01  16:0.01   5:0.00   0.98 0.01 0.01 0.01
+    aiin          817  0.07   0.04   1:0.86   2:0.04   0:0.04   7:0.01   8:0.01   9:0.01   0.98 0.01 0.01 0.01
+    ar            772  0.07   0.03   1:0.89   2:0.04   0:0.03   3:0.01   5:0.00   6:0.00   0.98 0.01 0.01 0.01
+    ain           536  0.06   0.05   1:0.87   0:0.05   2:0.02   8:0.02  12:0.01   7:0.01   0.98 0.01 0.01 0.01
+    al            508  0.06   0.03   1:0.85   2:0.03   0:0.03  12:0.02  13:0.01   5:0.01   0.98 0.01 0.01 0.01
+    r             456  0.09   0.04   1:0.85   2:0.07   0:0.04   3:0.01   9:0.01   8:0.00   0.98 0.01 0.01 0.01
+    s             217  0.08   0.02   1:0.89   2:0.04   0:0.02   3:0.02   5:0.01  12:0.00   0.98 0.01 0.01 0.01
+    d             117  0.07   0.03   1:0.86   2:0.03   0:0.03  16:0.02  12:0.01   5:0.01   0.98 0.01 0.01 0.01
+    o             105  0.06   0.05   1:0.78   2:0.05   0:0.05  11:0.03  15:0.02   8:0.01   0.98 0.01 0.01 0.01
+    air            87  0.06   0.02   1:0.88   2:0.04   0:0.02   7:0.01   3:0.01   8:0.01   0.98 0.01 0.01 0.01
+    <other>       227  0.06   0.04   1:0.85   2:0.06   0:0.04  11:0.02   7:0.01   8:0.00   0.98 0.01 0.01 0.01
+    y          top  1 (0.87)  planted  1  yes
+    l          top  1 (0.90)  planted  1  yes
+    aiin       top  1 (0.86)  planted  1  yes
+    ar         top  1 (0.89)  planted  1  yes
+    ain        top  1 (0.87)  planted  1  yes
+    al         top  1 (0.85)  planted  1  yes
+    r          top  1 (0.85)  planted  1  yes
+    s          top  1 (0.89)  planted  1  yes
+    d          top  1 (0.86)  planted  1  yes
+    o          top  1 (0.78)  planted  1  yes
+    air        top  1 (0.88)  planted  1  yes
+    <other>    top  1 (0.85)  planted  1  yes
+    read 12/12 rows, 100% of the moves
+  gain +0.1109; wheel 19/19 below (max +0.1045), seam 3/3 below (max +0.0753), place 3/3 below (max +0.0928); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 2 2 2 2 4 4 4 5 5 7 9 9 9 11 11 14 14 15 15
+
+M2 states 68, clean h2, plant step F 0.5; 26 texts
+  plant        10711 words  free 3.1636  gain +0.2268  pooled top place shift 1 (0.89)  [27.6 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.00   0.01   1:0.85   2:0.03  12:0.02   9:0.01   8:0.01   0:0.01   0.94 0.02 0.02 0.02
+    y            4571  0.02   0.05   1:0.89   2:0.05   0:0.05  10:0.00  11:0.00  16:0.00   0.98 0.01 0.01 0.01
+    l             905  0.01   0.04   1:0.91   0:0.04   2:0.04   3:0.00   8:0.00  11:0.00   0.98 0.01 0.01 0.01
+    aiin          817  0.01   0.04   1:0.90   2:0.06   0:0.04   8:0.00  10:0.00   9:0.00   0.98 0.01 0.01 0.01
+    ar            772  0.01   0.02   1:0.91   2:0.06   0:0.02   3:0.01   8:0.00  16:0.00   0.98 0.01 0.01 0.01
+    ain           536  0.01   0.07   1:0.87   0:0.07   2:0.04   8:0.01   7:0.01  10:0.00   0.98 0.01 0.01 0.01
+    al            508  0.02   0.07   1:0.84   0:0.07   2:0.07   3:0.00   6:0.00  15:0.00   0.98 0.01 0.01 0.01
+    r             456  0.01   0.02   1:0.90   2:0.05   3:0.03   0:0.02   9:0.00  16:0.00   0.98 0.01 0.01 0.01
+    s             217  0.01   0.04   1:0.91   0:0.04   2:0.04   3:0.00   5:0.00  10:0.00   0.98 0.01 0.01 0.01
+    d             117  0.01   0.05   1:0.88   0:0.05   2:0.05  16:0.01   3:0.00   8:0.00   0.98 0.01 0.01 0.01
+    o             105  0.02   0.03   1:0.90   2:0.06   0:0.03  14:0.00   3:0.00  15:0.00   0.98 0.01 0.01 0.01
+    air            87  0.01   0.07   1:0.86   0:0.07   2:0.06   3:0.00   8:0.00  10:0.00   0.98 0.01 0.01 0.01
+    <other>       227  0.01   0.04   1:0.88   2:0.07   0:0.04  15:0.00  10:0.00   3:0.00   0.98 0.01 0.01 0.01
+    y          top  1 (0.89)  planted  1  yes
+    l          top  1 (0.91)  planted  1  yes
+    aiin       top  1 (0.90)  planted  1  yes
+    ar         top  1 (0.91)  planted  1  yes
+    ain        top  1 (0.87)  planted  1  yes
+    al         top  1 (0.84)  planted  1  yes
+    r          top  1 (0.90)  planted  1  yes
+    s          top  1 (0.91)  planted  1  yes
+    d          top  1 (0.88)  planted  1  yes
+    o          top  1 (0.90)  planted  1  yes
+    air        top  1 (0.86)  planted  1  yes
+    <other>    top  1 (0.88)  planted  1  yes
+    read 12/12 rows, 100% of the moves
+  gain +0.2268; wheel 19/19 below (max +0.1950), seam 3/3 below (max +0.1315), place 3/3 below (max +0.1925); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 2 2 2 4 4 4 5 5 5 7 9 9 9 11 11 14 14 15 15
+
+M2 states 68, clean h2, plant table F 0.3; 26 texts
+  plant        10711 words  free 3.1442  gain +0.1136  pooled top place shift 15 (0.59)  [28.5 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.00   0.01  15:0.78   9:0.04  14:0.03  12:0.01   7:0.01   5:0.01   0.95 0.02 0.02 0.02
+    y            4571  0.05   0.00  15:0.80  14:0.03  16:0.02  13:0.02  10:0.02   5:0.02   0.98 0.01 0.01 0.01
+    l             905  0.26   0.01  10:0.35  15:0.32   3:0.04  11:0.03   7:0.03   6:0.03   0.24 0.25 0.21 0.29
+    aiin          817  0.26   0.01   6:0.58  15:0.19   7:0.03   3:0.02  11:0.02  10:0.02   0.24 0.26 0.23 0.27
+    ar            772  0.37   0.01  11:0.43  15:0.27   6:0.05  10:0.04   3:0.03   5:0.03   0.27 0.24 0.23 0.26
+    ain           536  0.41   0.01  15:0.38   9:0.13  10:0.08   6:0.06   3:0.05  11:0.04   0.98 0.01 0.01 0.01
+    al            508  0.18   0.01  15:0.42   3:0.21   6:0.04  12:0.04  11:0.04  10:0.04   0.98 0.01 0.01 0.01
+    r             456  0.33   0.00  12:0.46  15:0.26   6:0.04  11:0.04  10:0.04   3:0.03   0.22 0.26 0.26 0.26
+    s             217  0.40   0.01  15:0.42   8:0.11   6:0.08   3:0.06  10:0.05   9:0.04   0.98 0.01 0.01 0.01
+    d             117  0.19   0.01  15:0.47   2:0.19   6:0.05  10:0.04  11:0.04  12:0.04   0.98 0.01 0.01 0.01
+    o             105  0.14   0.01  15:0.56   6:0.06  11:0.05  10:0.05  12:0.03   3:0.03   0.98 0.01 0.01 0.01
+    air            87  0.25   0.01  15:0.50  11:0.09   6:0.07  10:0.07  12:0.04   3:0.04   0.98 0.01 0.01 0.01
+    <other>       227  0.22   0.09  15:0.42   0:0.09   6:0.08  16:0.07  11:0.06  10:0.05   0.98 0.01 0.01 0.01
+    y          top 15 (0.80)  planted 15  yes
+    l          top 10 (0.35)  planted 10  yes
+    aiin       top  6 (0.58)  planted  6  yes
+    ar         top 11 (0.43)  planted 11  yes
+    ain        top 15 (0.38)  planted  9  NO
+    al         top 15 (0.42)  planted  3  NO
+    r          top 12 (0.46)  planted 12  yes
+    s          top 15 (0.42)  planted  8  NO
+    d          top 15 (0.47)  planted  2  NO
+    o          top 15 (0.56)  planted  8  NO
+    air        top 15 (0.50)  planted 10  NO
+    <other>    top 15 (0.42)  planted: mixed
+    read 5/11 rows, 83% of the moves
+  gain +0.1136; wheel 19/19 below (max +0.0933), seam 3/3 below (max +0.0686), place 3/3 below (max +0.0659); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 1 1 1 2 2 3 5 5 7 9 10 10 11 12 14 14 14 15 15
+
+M2 states 68, clean h2, plant table F 0.5; 26 texts
+  plant        10711 words  free 3.2404  gain +0.2750  pooled top place shift 10 (0.51)  [33.3 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.00   0.01  10:0.81   4:0.02   9:0.02  11:0.02  12:0.02   0:0.01   0.94 0.02 0.02 0.02
+    y            4571  0.02   0.00  10:0.87   9:0.05  11:0.04   2:0.02   3:0.01   8:0.01   0.98 0.01 0.01 0.01
+    l             905  0.02   0.00   9:0.70  10:0.16   8:0.06   2:0.04  11:0.01   6:0.01   0.23 0.22 0.26 0.29
+    aiin          817  0.08   0.01   2:0.78  10:0.09   9:0.02  11:0.02   3:0.02   4:0.01   0.24 0.22 0.22 0.32
+    ar            772  0.04   0.00  11:0.71  10:0.13  12:0.06   9:0.03   6:0.02   2:0.02   0.26 0.26 0.24 0.24
+    ain           536  0.06   0.01   6:0.72  10:0.10   5:0.05   9:0.03   2:0.03  11:0.02   0.23 0.23 0.34 0.20
+    al            508  0.03   0.00   9:0.66  10:0.19   2:0.07  11:0.02   8:0.02   6:0.01   0.28 0.23 0.23 0.26
+    r             456  0.03   0.01   2:0.72  10:0.12   4:0.03   9:0.03   3:0.03  11:0.02   0.22 0.27 0.28 0.22
+    s             217  0.04   0.00   8:0.48  10:0.23   9:0.12   2:0.05   6:0.03  11:0.03   0.23 0.24 0.21 0.32
+    d             117  0.03   0.00   5:0.47  10:0.25   9:0.08   2:0.07  11:0.04   6:0.03   0.22 0.25 0.26 0.27
+    o             105  0.02   0.00  10:0.57   9:0.14   2:0.09  11:0.09   6:0.03   5:0.02   0.98 0.01 0.01 0.01
+    air            87  0.03   0.00   4:0.39  10:0.30   2:0.08   9:0.08  11:0.06   6:0.03   0.15 0.15 0.47 0.23
+    <other>       227  0.06   0.01   8:0.25  10:0.23   9:0.12   5:0.08   6:0.07   2:0.05   0.20 0.24 0.20 0.36
+    y          top 10 (0.87)  planted 10  yes
+    l          top  9 (0.70)  planted  9  yes
+    aiin       top  2 (0.78)  planted  2  yes
+    ar         top 11 (0.71)  planted 11  yes
+    ain        top  6 (0.72)  planted  6  yes
+    al         top  9 (0.66)  planted  9  yes
+    r          top  2 (0.72)  planted  2  yes
+    s          top  8 (0.48)  planted  8  yes
+    d          top  5 (0.47)  planted  5  yes
+    o          top 10 (0.57)  planted 10  yes
+    air        top  4 (0.39)  planted  4  yes
+    <other>    top  8 (0.25)  planted: mixed
+    read 11/11 rows, 100% of the moves
+  gain +0.2750; wheel 19/19 below (max +0.1569), seam 3/3 below (max +0.1093), place 3/3 below (max +0.1144); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 1 2 4 5 7 7 8 9 9 10 10 11 12 13 13 15 15 16 16
+
+M3a states 17, clean h2, plant ustep F 0.3; 26 texts
+  plant        10711 words  free 15.4366  gain +1.3843  pooled top place shift 1 (0.80)  [144.9 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     36777  0.24   0.03   1:0.89   2:0.04   0:0.03   3:0.03  10:0.01   6:0.00
+    <word>       9318  0.56   0.04   2:0.25   1:0.20   4:0.10  12:0.06   7:0.06   6:0.05
+    <glyph>    top  1 (0.89)  planted  1  yes
+    <word>     top  2 (0.25)  planted  1  NO
+    read 1/2 rows, 80% of the moves
+  gain +1.3843; wheel 19/19 below (max +0.9809), seam 3/3 below (max +1.3630), place 3/3 below (max +1.3484); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 1 2 6 6 6 6 6 7 8 8 9 9 11 11 13 13 16 16
+
+M3a states 17, clean h2, plant ustep F 0.5; 26 texts
+  plant        10711 words  free 15.8551  gain +2.1789  pooled top place shift 1 (0.81)  [589.8 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     36777  0.14   0.05   1:0.89   2:0.06   0:0.05   3:0.00  10:0.00  11:0.00
+    <word>       9318  0.34   0.05   1:0.45   2:0.12   0:0.05   7:0.04   4:0.04   5:0.04
+    <glyph>    top  1 (0.89)  planted  1  yes
+    <word>     top  1 (0.45)  planted  1  yes
+    read 2/2 rows, 100% of the moves
+  gain +2.1789; wheel 19/19 below (max +0.9619), seam 3/3 below (max +1.9748), place 3/3 below (max +1.9704); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 1 2 4 5 6 6 6 7 8 9 9 10 11 11 11 15 16 16
+
+M3b states 17, clean h2, plant ustep F 0.5; 26 texts
+  plant        10711 words  free 15.8551  gain +2.8946  pooled top place shift 1 (0.57)  [145.9 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    e           11405  0.01   0.21   1:0.76   0:0.21   2:0.02  13:0.00  10:0.00  14:0.00
+    o            5008  0.02   0.01   1:0.39   6:0.31  10:0.13   3:0.06  14:0.02  13:0.02
+    y            1334  0.01   0.03   1:0.63   2:0.09   9:0.09  16:0.08  13:0.06   0:0.03
+    d            3775  0.00   0.02   1:0.91   2:0.06   0:0.02  12:0.01   6:0.00   5:0.00
+    k            3731  0.02   0.06   1:0.37   6:0.35   5:0.08   0:0.06   7:0.05   8:0.04
+    l            1770  0.09   0.03   1:0.55   5:0.15  10:0.11   2:0.05  13:0.04   0:0.03
+    t            2154  0.07   0.06   1:0.33   2:0.32   3:0.10   4:0.07   0:0.06  13:0.05
+    r            1666  0.02   0.06   1:0.54  14:0.13   2:0.11   0:0.06  10:0.05  11:0.04
+    m            1169  0.01   0.05   1:0.83   2:0.10   0:0.05   6:0.01   5:0.00   7:0.00
+    q            1474  0.80   0.01   1:0.48   6:0.42   3:0.04   2:0.02  13:0.01   0:0.01
+    p             798  0.08   0.06   1:0.63   2:0.10   3:0.09   0:0.06   6:0.06  15:0.02
+    f             625  0.10   0.07   1:0.64   6:0.11   2:0.09   0:0.07  10:0.03   3:0.02
+    d|r|s         743  0.42   0.25   0:0.25   9:0.24  16:0.17  13:0.10   1:0.09  10:0.05
+    ar            126  0.16   0.08   1:0.58   2:0.14   0:0.08   6:0.05  13:0.04   5:0.02
+    aiin           31  0.05   0.07   1:0.51   2:0.13   6:0.09   0:0.07  13:0.06  14:0.02
+    al            190  0.20   0.05   1:0.70   2:0.12   0:0.05   6:0.03  14:0.03  10:0.02
+    s             347  0.05   0.12   1:0.74   0:0.12   6:0.03   2:0.03  14:0.02  10:0.02
+    ain            39  0.05   0.07   1:0.41   2:0.10   5:0.09   0:0.07   6:0.07  13:0.07
+    am             37  0.05   0.07   1:0.47  13:0.16   6:0.10   2:0.07   0:0.07  10:0.03
+    i             106  0.03   0.13   1:0.47   0:0.13   9:0.09   5:0.05   2:0.05   6:0.05
+    air            33  0.07   0.11   1:0.56   0:0.11   9:0.08   2:0.07   6:0.06  10:0.02
+    a              87  0.04   0.13   1:0.60   0:0.13  14:0.05   9:0.05  10:0.04   6:0.04
+    n              31  0.05   0.09   1:0.54   0:0.09   2:0.08   6:0.07  13:0.06  12:0.05
+    aiiin          31  0.04   0.12   1:0.49   0:0.12   6:0.09   2:0.08  13:0.03  10:0.03
+    <other>        67  0.03   0.08   1:0.52  13:0.10   2:0.08   0:0.08   6:0.07  10:0.04
+    <word>       9318  0.35   0.06   1:0.31   2:0.10   4:0.06   0:0.06   9:0.05   7:0.05
+    e          top  1 (0.76)  planted  1  yes
+    o          top  1 (0.39)  planted  1  yes
+    y          top  1 (0.63)  planted  1  yes
+    d          top  1 (0.91)  planted  1  yes
+    k          top  1 (0.37)  planted  1  yes
+    l          top  1 (0.55)  planted  1  yes
+    t          top  1 (0.33)  planted  1  yes
+    r          top  1 (0.54)  planted  1  yes
+    m          top  1 (0.83)  planted  1  yes
+    q          top  1 (0.48)  planted  1  yes
+    p          top  1 (0.63)  planted  1  yes
+    f          top  1 (0.64)  planted  1  yes
+    d|r|s      top  0 (0.25)  planted  1  NO
+    ar         top  1 (0.58)  planted  1  yes
+    aiin       top  1 (0.51)  planted  1  yes
+    al         top  1 (0.70)  planted  1  yes
+    s          top  1 (0.74)  planted  1  yes
+    ain        top  1 (0.41)  planted  1  yes
+    am         top  1 (0.47)  planted  1  yes
+    i          top  1 (0.47)  planted  1  yes
+    air        top  1 (0.56)  planted  1  yes
+    a          top  1 (0.60)  planted  1  yes
+    n          top  1 (0.54)  planted  1  yes
+    aiiin      top  1 (0.49)  planted  1  yes
+    <other>    top  1 (0.52)  planted  1  yes
+    <word>     top  1 (0.31)  planted  1  yes
+    read 25/26 rows, 98% of the moves
+  gain +2.8946; wheel 19/19 below (max +2.8147), seam 3/3 below (max +2.8285), place 3/3 below (max +2.8300); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 1 2 4 5 5 6 7 8 8 9 9 9 11 11 13 13
+
+M3b states 17, clean h2, plant utable F 0.3; 26 texts
+  plant        10711 words  free 15.2298  gain +2.4261  pooled top place shift 12 (0.22)  [515.7 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    e           13429  0.87   0.02   8:0.21  15:0.13   9:0.12  12:0.11  16:0.11   4:0.07
+    o            5382  0.02   0.00   6:0.37   1:0.28   3:0.12  10:0.12   8:0.07   2:0.02
+    y             999  0.25   0.11   9:0.25  13:0.18   0:0.11   8:0.08   6:0.07  12:0.06
+    d            4098  0.01   0.01  12:0.65   3:0.14   8:0.13   1:0.01   7:0.01   9:0.01
+    k            3042  0.02   0.00   9:0.37  16:0.27   3:0.08   8:0.08   6:0.06  12:0.06
+    t            2221  0.09   0.02   5:0.33   2:0.22  12:0.14   4:0.11   7:0.04   6:0.03
+    l            1526  0.27   0.01   9:0.35   5:0.26  14:0.08  16:0.07   7:0.05   3:0.04
+    q            1750  0.02   0.00   8:0.94   5:0.02  12:0.02   6:0.01   1:0.00  14:0.00
+    r            1041  0.04   0.01  12:0.64  11:0.06   9:0.05   2:0.05   8:0.04   7:0.03
+    d|r|s        1064  0.04   0.00  13:0.98  12:0.01   8:0.00   9:0.00   6:0.00   3:0.00
+    ar            122  0.24   0.06   9:0.29  12:0.14   8:0.12   1:0.08   0:0.06   6:0.05
+    aiin           21  0.37   0.01   8:0.18   9:0.14  12:0.14   6:0.08   3:0.07   1:0.06
+    al            241  0.42   0.00  12:0.25   9:0.24   1:0.17   8:0.06   5:0.06  10:0.05
+    m             391  0.26   0.01   7:0.24   9:0.21  12:0.12   8:0.09  15:0.08  11:0.08
+    p             473  0.15   0.00   7:0.68   9:0.06   6:0.05  14:0.04  12:0.03   8:0.03
+    s             327  0.11   0.07   7:0.21  13:0.19   8:0.10   4:0.10   1:0.09   0:0.07
+    ain            23  0.25   0.01  12:0.19   9:0.19   8:0.10  13:0.08   6:0.07   3:0.07
+    f             325  0.12   0.01   9:0.36   5:0.16   1:0.14   8:0.07   7:0.04   3:0.04
+    am             19  0.26   0.01  12:0.23   8:0.12   9:0.09   1:0.09   6:0.08   5:0.08
+    air            30  0.24   0.01   8:0.17  12:0.16  11:0.12   9:0.10   1:0.09   6:0.06
+    i              96  0.12   0.24   0:0.24  12:0.14  13:0.10   2:0.09   6:0.08   8:0.08
+    a              79  0.15   0.32   0:0.32   1:0.13  12:0.10   8:0.08   6:0.06   7:0.05
+    aiiin          21  0.29   0.01  12:0.21   8:0.13   6:0.10   9:0.07   1:0.07   3:0.07
+    n              17  0.33   0.01  12:0.22   8:0.14   6:0.10   3:0.07   1:0.07   9:0.07
+    <other>        40  0.33   0.01   1:0.16  12:0.15   6:0.10   8:0.09   2:0.09   9:0.07
+    <word>       9318  0.17   0.03  12:0.35   3:0.10   4:0.09   6:0.05   9:0.05   5:0.04
+    e          top  8 (0.21)  planted 15  unreadable (not a sign of the row, or the shift lands on a blank place)
+    o          top  6 (0.37)  planted  4  unreadable (not a sign of the row, or the shift lands on a blank place)
+    y          top  9 (0.25)  planted  7  unreadable (not a sign of the row, or the shift lands on a blank place)
+    d          top 12 (0.65)  planted  8  NO
+    k          top  9 (0.37)  planted 12  NO
+    t          top  5 (0.33)  planted  6  unreadable (not a sign of the row, or the shift lands on a blank place)
+    l          top  9 (0.35)  planted  9  yes
+    q          top  8 (0.94)  planted 10  unreadable (not a sign of the row, or the shift lands on a blank place)
+    r          top 12 (0.64)  planted 12  yes
+    d|r|s      top 13 (0.98)  planted: mixed
+    ar         top  9 (0.29)  planted 12  unreadable (not a sign of the row, or the shift lands on a blank place)
+    aiin       top  8 (0.18)  planted 13  unreadable (not a sign of the row, or the shift lands on a blank place)
+    al         top 12 (0.25)  planted 16  unreadable (not a sign of the row, or the shift lands on a blank place)
+    m          top  7 (0.24)  planted  6  unreadable (not a sign of the row, or the shift lands on a blank place)
+    p          top  7 (0.68)  planted  7  yes
+    s          top  7 (0.21)  planted  7  unreadable (not a sign of the row, or the shift lands on a blank place)
+    ain        top 12 (0.19)  planted 15  unreadable (not a sign of the row, or the shift lands on a blank place)
+    f          top  9 (0.36)  planted  9  yes
+    am         top 12 (0.23)  planted 12  unreadable (not a sign of the row, or the shift lands on a blank place)
+    air        top  8 (0.17)  planted  7  unreadable (not a sign of the row, or the shift lands on a blank place)
+    i          top  0 (0.24)  planted  8  unreadable (not a sign of the row, or the shift lands on a blank place)
+    a          top  0 (0.32)  planted 14  unreadable (not a sign of the row, or the shift lands on a blank place)
+    aiiin      top 12 (0.21)  planted  9  unreadable (not a sign of the row, or the shift lands on a blank place)
+    n          top 12 (0.22)  planted  9  unreadable (not a sign of the row, or the shift lands on a blank place)
+    <other>    top  1 (0.16)  planted: mixed
+    <word>     top 12 (0.35)  planted: mixed
+    read 4/6 rows, 32% of the moves
+  gain +2.4261; wheel 6/19 below (max +2.6621), seam 2/3 below (max +2.4282), place 3/3 below (max +2.3479); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 2 3 3 3 4 4 6 6 7 9 11 12 13 13 13 16
+
+M3b states 17, clean h2, plant utable F 0.5; 26 texts
+  plant        10711 words  free 15.3720  gain +2.5187  pooled top place shift 4 (0.21)  [160.7 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    e           11104  0.02   0.19   4:0.44   0:0.19   6:0.14   2:0.14   8:0.03  16:0.02
+    o            5381  0.01   0.00   1:0.25   2:0.24   6:0.23  10:0.10   3:0.08   7:0.02
+    d            4990  0.05   0.00   4:0.42  12:0.34   3:0.05  10:0.04  15:0.03   2:0.03
+    k            4293  0.17   0.02   3:0.31   6:0.17   9:0.15   5:0.13   4:0.05   7:0.04
+    y             942  0.03   0.02   2:0.37  16:0.29  12:0.14   1:0.05   4:0.04  14:0.03
+    l            1971  0.07   0.01   6:0.52   5:0.14   8:0.10   1:0.05  16:0.04   7:0.03
+    m            1365  0.01   0.00  12:0.81  13:0.05  11:0.05   7:0.03   6:0.01   4:0.01
+    r            1253  0.02   0.02   9:0.31  13:0.21  14:0.20  15:0.07   3:0.05  10:0.03
+    t            1596  0.08   0.01  12:0.36   5:0.18  16:0.12   7:0.07  13:0.06  15:0.04
+    q            1411  0.00   0.00   6:0.91   3:0.02  16:0.01   7:0.01   4:0.01  10:0.01
+    d|r|s         750  0.01   0.00  13:0.94   4:0.01  12:0.01   2:0.01   6:0.01   3:0.00
+    ar            125  0.08   0.08   6:0.23   5:0.18   3:0.12   4:0.09   0:0.08   2:0.05
+    aiin           39  0.05   0.07   4:0.18   6:0.15   2:0.09   3:0.08   1:0.07   0:0.07
+    al            187  0.22   0.04   6:0.16   3:0.15  12:0.13   4:0.10  10:0.08   2:0.08
+    s             302  0.08   0.27   0:0.27  14:0.15   6:0.12  16:0.10   1:0.06   2:0.06
+    p             387  0.11   0.03  12:0.42   3:0.19   1:0.09  15:0.04   4:0.04   0:0.03
+    ain            33  0.05   0.04   6:0.20   4:0.13  12:0.11   1:0.07   2:0.07   8:0.07
+    f             282  0.09   0.04   1:0.21   2:0.10   4:0.08   3:0.08   6:0.07   9:0.07
+    am             29  0.05   0.05   4:0.18   6:0.16  12:0.11   2:0.07   3:0.06   5:0.06
+    air            48  0.06   0.06   6:0.21   4:0.15  12:0.11   2:0.10   0:0.06   9:0.05
+    a              85  0.06   0.21   0:0.21   4:0.11  10:0.10   6:0.09  12:0.09   2:0.06
+    i              85  0.06   0.18   0:0.18   6:0.12   4:0.11  13:0.10   2:0.08  12:0.08
+    n              30  0.04   0.06   4:0.20   6:0.18   2:0.11  12:0.08   3:0.07  13:0.07
+    aiiin          31  0.03   0.06   3:0.15   4:0.14   6:0.10   9:0.09   1:0.09  12:0.08
+    <other>        58  0.04   0.05  12:0.15   6:0.14   4:0.13   2:0.08   3:0.07   1:0.06
+    <word>       9318  0.85   0.01   4:0.38   6:0.18  11:0.08  13:0.06   2:0.05   9:0.04
+    e          top  4 (0.44)  planted  2  NO
+    o          top  1 (0.25)  planted  2  NO
+    d          top  4 (0.42)  planted  4  yes
+    k          top  3 (0.31)  planted  5  unreadable (not a sign of the row, or the shift lands on a blank place)
+    y          top  2 (0.37)  planted  1  NO
+    l          top  6 (0.52)  planted  6  yes
+    m          top 12 (0.81)  planted 12  yes
+    r          top  9 (0.31)  planted 13  unreadable (not a sign of the row, or the shift lands on a blank place)
+    t          top 12 (0.36)  planted 12  unreadable (not a sign of the row, or the shift lands on a blank place)
+    q          top  6 (0.91)  planted  5  unreadable (not a sign of the row, or the shift lands on a blank place)
+    d|r|s      top 13 (0.94)  planted: mixed
+    ar         top  6 (0.23)  planted  5  unreadable (not a sign of the row, or the shift lands on a blank place)
+    aiin       top  4 (0.18)  planted 15  unreadable (not a sign of the row, or the shift lands on a blank place)
+    al         top  6 (0.16)  planted 12  unreadable (not a sign of the row, or the shift lands on a blank place)
+    s          top  0 (0.27)  planted 14  unreadable (not a sign of the row, or the shift lands on a blank place)
+    p          top 12 (0.42)  planted 12  yes
+    ain        top  6 (0.20)  planted  6  unreadable (not a sign of the row, or the shift lands on a blank place)
+    f          top  1 (0.21)  planted  1  unreadable (not a sign of the row, or the shift lands on a blank place)
+    am         top  4 (0.18)  planted  4  unreadable (not a sign of the row, or the shift lands on a blank place)
+    air        top  6 (0.21)  planted  0  unreadable (not a sign of the row, or the shift lands on a blank place)
+    a          top  0 (0.21)  planted 14  unreadable (not a sign of the row, or the shift lands on a blank place)
+    i          top  0 (0.18)  planted 10  unreadable (not a sign of the row, or the shift lands on a blank place)
+    n          top  4 (0.20)  planted 10  unreadable (not a sign of the row, or the shift lands on a blank place)
+    aiiin      top  3 (0.15)  planted  3  unreadable (not a sign of the row, or the shift lands on a blank place)
+    <other>    top 12 (0.15)  planted: mixed
+    <word>     top  4 (0.38)  planted: mixed
+    read 4/7 rows, 33% of the moves
+  gain +2.5187; wheel 18/19 below (max +2.5239), seam 3/3 below (max +2.5051), place 3/3 below (max +2.4967); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 3 6 6 6 6 6 7 7 8 8 9 11 12 13 15 15
