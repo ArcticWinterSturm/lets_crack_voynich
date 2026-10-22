@@ -1,0 +1,24 @@
+WITHOUT M20q, M20y, M20e (diagnostic: what the other conditions cut)
+Pilot of floor 3 over 60 of the 340 machines that passed floors 1+2 (sieve_pilot_survivors.txt).
+A machine passes when ONE text (one of 9 languages with a fresh key, one F of (0.14, 0.23, 0.32, 0.41, 0.5)) has every kept
+condition inside the manuscript's band: floor 2 M1, M2, M4, M6, M7, M9e, M9a, M13, M15; floor 3 M3y, M11, M14, M14b, M27h, M27x, M27t.
+PREDICTION (written before the numbers): floor 3 cuts 40-70 % of the survivors, mostly by M22/M19/M20 (pieces too
+  long and gallows-heavy for the manuscript's words) and M27x (too many hapaxes).
+  ... 25/60 in 316 s
+  ... 50/60 in 503 s
+
+  60 machines, 2700 texts in 564 s on 2 workers (18.8 core-s a machine)
+
+  FLOOR 3: cuts 60 of 60 = 100.0%; passes 0.0%
+    M27x: fails in every text in 39 (65.0%), the only reason in 30   [share of word types seen once]
+    M27t: fails in every text in 19 (31.7%), the only reason in 12   [share of the 10 commonest words in the tokens]
+    M27h: fails in every text in 5 (8.3%), the only reason in 0   [word entropy (bits, plug-in)]
+    M14b: fails in every text in 2 (3.3%), the only reason in 1   [the same word one apart (ABA) / shuffled]
+    M11: fails in every text in 1 (1.7%), the only reason in 0   [top 20 words clump in blocks of 200: mean variance / mean of counts]
+    M1: fails in every text in 1 (1.7%), the only reason in 0   [seam bits: last symbol -> first symbol of the next word in the line, above words dealt in the line]
+    no single condition fails in every text, yet no text passes all at once: 7
+   by rule: indicator 0% (n 7), letter 0% (n 6), line 0% (n 7), none 0% (n 12), page 0% (n 4), prevword 0% (n 18), word 0% (n 6)
+   by unit C: group 0% (n 20), letter 0% (n 22), syllable 0% (n 13), word 0% (n 5)
+   by length: 2 0% (n 27), 3 0% (n 33)
+  ESTIMATE (this grammar): 8.37e+06 after floors 1+2 x 0.00 = 0; at 392 core-s a machine 0 core-days = 0 days of a 60-slot pool
+  ESTIMATE (catalog): 2.22e+07 after floors 1+2 x 0.00 = 0; at 392 core-s a machine 0 core-days = 0 days of a 60-slot pool

@@ -50,6 +50,13 @@ Check     (before the pilot) planted machines from the grammar, RemoteFox's exam
           passes it in >= 95 % of the draws under the axis reading, else it is dropped (printed why); the literal
           reading is printed beside it. Then the conditions kept, jointly at one F. Floor 1 against the planted
           machine's own M19 and M22.
+Floor 3   (check3, pilot3) the conditions that hang on the key or the language (M3, M11, M14, M19, M20, M22,
+          M27): K = 9 draws, every language once with a fresh key; a machine passes when SOME draw at SOME F of the
+          grid has every kept condition of floors 2 and 3 inside the band in ONE text (a necessary condition: the
+          true machine has one key, one language, one F). The check estimates P(pass) of each planted machine by
+          resampling one of REPS key draws per language; a condition stays when every plant passes >= 95 %, then
+          while the joint P(pass) of some plant is under 95 % the condition whose removal raises the lowest joint
+          P(pass) most is dropped. The texts' values are cached in sieve_check3_values.json (not in git).
 Pilot     random machines (all of length 2 and a sample of length 3, a random rule, C and language each), floor 1,
           then floor 2 with the conditions that stayed, F scanned over F_GRID until one passes; the share each
           floor cuts, the conditions that cut most, the survivors by axis; a sub-sample of machines over every unit
@@ -58,6 +65,9 @@ Pilot     random machines (all of length 2 and a sample of length 3, a random ru
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py check > sieve_check_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilot > sieve_pilot_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py check3 > sieve_check3_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilot3 > sieve_pilot3_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilot3 --n 60 --without M20q M20y M20e > sieve_pilot3_noM20_run.txt
 """
 
 from __future__ import annotations
@@ -769,9 +779,174 @@ def estimate(by_length: dict[int, float], any_pass: float, one_pass: float, size
         print(f"    brute force at 392 core-s a machine ({label}): {core_s / 86400:.3g} core-days, {core_s / 86400 / 60:.3g} days of a 60-slot pool")
 
 
+FLOOR3 = ("M3a", "M3y", "M11", "M14", "M14b", "M19", "M20q", "M20y", "M20e", "M22", "M22cv", "M27h", "M27x", "M27t")
+REPS = 4
+RESAMPLES = 200
+PILOT3 = 150
+CHECK3_CACHE = Path("sieve_check3_values.json")
+
+
+def check3_job(args: tuple[int, int, int, int | None]) -> dict:
+    """Plant `index`, language number `lang` (None-draw = the plant's own 'manuscript'), key draw `rep`, F of the grid."""
+    index, lang, rep, fi = args
+    machine = plants()[index]
+    device = Device(wheel(), machine.program)
+    rng = random.Random(SEED * 100000 + index * 1000 + lang * 10 + rep)
+    pages, _ = generate(device, machine, LANGUAGES[lang], F_GRID[fi], rng)
+    return {"index": index, "lang": lang, "rep": rep, "fi": fi, "values": st.measures(pages, rng)}
+
+
+def check3(workers: int) -> None:
+    tg = load_targets()
+    conditions, targets = tg["conditions"], tg["targets"]
+    kept2 = kept_conditions()
+    ms = plants()
+    print("Check of floor 3: a machine passes when SOME of K = 9 draws (every language once, a fresh key) at SOME F of")
+    print(f"the grid {F_GRID} has the condition inside the band (the planted machine's own value +- tol). Per plant {len(LANGUAGES)} languages x")
+    print(f"{REPS} key draws x {len(F_GRID)} F; P(pass) by {RESAMPLES} resamples of one key draw per language. A condition stays when every plant")
+    print(f"passes >= {KEEP:.0%}. Then jointly: all kept floor-2 and floor-3 conditions in ONE text.")
+    print("PREDICTION (written before the numbers): with the plant's own language among the 9 most conditions hold;")
+    print("  M19 and M27t (key-heavy) and M21-like counts are the shakiest; most of M3, M11, M14, M22, M27h/x stay.")
+    t0 = time.time()
+    jobs = [(i, l, r, fi) for i in range(len(ms)) for l in range(len(LANGUAGES)) for r in range(REPS) for fi in range(len(F_GRID))]
+    if CHECK3_CACHE.exists():
+        cached = json.loads(CHECK3_CACHE.read_text())
+        results, centres = cached["results"], {int(k): v for k, v in cached["centres"].items()}
+        print(f"  {len(results) + len(ms)} texts read from {CHECK3_CACHE}")
+    else:
+        with Pool(workers) as pool:
+            results = pool.map(check3_job, jobs, chunksize=8)
+            centres = {r["index"]: r["values"] for r in pool.map(plant_job, [(i, 0, None) for i in range(len(ms))])}
+        CHECK3_CACHE.write_text(json.dumps({"results": results, "centres": centres}))
+        print(f"  {len(results) + len(ms)} texts in {time.time() - t0:.0f} s (values cached in {CHECK3_CACHE})")
+    by = {(r["index"], r["lang"], r["rep"], r["fi"]): r["values"] for r in results}
+    rng = random.Random(SEED)
+    picks = [[rng.randrange(REPS) for _ in LANGUAGES] for _ in range(RESAMPLES)]
+
+    def p_pass(i: int, codes: list[str]) -> float:
+        centre = centres[i]
+        bands = {c: band_around(centre, targets, conditions, c) for c in codes if centre[c] == centre[c]}
+        ok = {(l, r, fi): all(inside(by[i, l, r, fi][c], *bands[c]) for c in bands) for l in range(len(LANGUAGES)) for r in range(REPS) for fi in range(len(F_GRID))}
+        return statistics.fmean(any(ok[l, pick[l], fi] for l in range(len(LANGUAGES)) for fi in range(len(F_GRID))) for pick in picks)
+
+    def per_text(i: int, code: str) -> float:
+        lo, hi = band_around(centres[i], targets, conditions, code)
+        return statistics.fmean(inside(v[code], lo, hi) for (j, *_), v in by.items() if j == i)
+
+    keep3 = []
+    print("\n  P(pass) per condition and plant (any of 9 draws x any F); [share of single texts inside]:")
+    print("  cond  " + " ".join(f"{i:>4}" for i in range(len(ms))) + "   min  single-text min  verdict")
+    for code in FLOOR3:
+        rates = [p_pass(i, [code]) for i in range(len(ms))]
+        single = [per_text(i, code) for i in range(len(ms))]
+        low = min(rates)
+        verdict = "KEEP" if low >= KEEP else f"DROP (plant {rates.index(low)} {low:.0%})"
+        if low >= KEEP:
+            keep3.append(code)
+        print(f"  {code:5} " + " ".join(f"{100 * r:4.0f}" for r in rates) + f"  {low:4.0%}  {min(single):6.0%}  {verdict}")
+    joint = [p_pass(i, kept2 + keep3) for i in range(len(ms))]
+    print(f"\n  joint, floor 2 ({len(kept2)}) + floor 3 kept ({len(keep3)}) in one text: per plant " + " ".join(f"{100 * j:.0f}" for j in joint) + f"; min {min(joint):.0%}")
+    while min(joint) < KEEP and keep3:
+        worst = max(keep3, key=lambda c: min(p_pass(i, kept2 + [k for k in keep3 if k != c]) for i in range(len(ms))))
+        keep3.remove(worst)
+        joint = [p_pass(i, kept2 + keep3) for i in range(len(ms))]
+        print(f"  joint under {KEEP:.0%}: dropped {worst}; joint now min {min(joint):.0%}")
+    print(f"\n  floor 3 kept: {', '.join(keep3)}")
+    print(f"  floor 3 dropped: {', '.join(c for c in FLOOR3 if c not in keep3)}")
+    Path("sieve_check3.json").write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint)}, indent=1))
+
+
+def parse_machine(line: str) -> Machine:
+    prog, rule, unit = [x.strip() for x in line.split(" | ")[:3]]
+    tokens = prog.split()
+    vin = (int(tokens[0][2]), tokens[0][3:])
+    vout = (int(tokens[-1][3]), tokens[-1][4:])
+    mids = tuple(t for t in tokens[1:-1] if t != ".")
+    driver, step = rule.split()
+    return Machine(Program(vin, mids, vout), driver, int(step[1:]), unit)
+
+
+def pilot3_job(job: tuple) -> dict:
+    """Every language once with a fresh key, F scanned (first the F floor 2 passed at) until one text passes floors 2+3."""
+    machine, f_first, seed, without = job
+    rng = random.Random(seed)
+    device = Device(wheel(), machine.program)
+    tg = load_targets()["targets"]
+    codes = json.loads(Path("sieve_check3.json").read_text())
+    kept = [c for c in codes["floor2_kept"] + codes["floor3_kept"] if c not in without]
+    langs = list(LANGUAGES)
+    rng.shuffle(langs)
+    fs = [f_first] + [f for f in F_GRID if f != f_first]
+    fails_every: set[str] | None = None
+    texts = 0
+    t0 = time.time()
+    for group in langs:
+        key_seed = rng.randrange(2**31)
+        for f in fs:
+            pages, _ = generate(device, machine, group, f, random.Random(key_seed))
+            values = st.measures(pages, rng, set(kept))
+            texts += 1
+            fails = {c for c in kept if not inside(values[c], tg[c]["lo"], tg[c]["hi"])}
+            fails_every = fails if fails_every is None else fails_every & fails
+            if not fails:
+                return {"machine": str(machine), "passed": True, "texts": texts, "fails": [], "seconds": time.time() - t0, "group": group, "f": f, "driver": machine.driver, "unit": machine.unit, "length": machine.program.length}
+    return {"machine": str(machine), "passed": False, "texts": texts, "fails": sorted(fails_every or ()), "seconds": time.time() - t0, "driver": machine.driver, "unit": machine.unit, "length": machine.program.length}
+
+
+def pilot3(workers: int, n: int, without: tuple[str, ...] = ()) -> None:
+    rng = random.Random(SEED)
+    tg = load_targets()
+    conditions = tg["conditions"]
+    codes = json.loads(Path("sieve_check3.json").read_text())
+    codes = {k: [c for c in v if c not in without] if isinstance(v, list) else v for k, v in codes.items()}
+    lines = [l for l in Path("sieve_pilot_survivors.txt").read_text().splitlines() if l.strip()]
+    sample = rng.sample(lines, min(n, len(lines)))
+    jobs = [(parse_machine(l), float(l.split(" | ")[3].split()[1]), rng.randrange(2**31), without) for l in sample]
+    if without:
+        print(f"WITHOUT {', '.join(without)} (diagnostic: what the other conditions cut)")
+    print(f"Pilot of floor 3 over {len(jobs)} of the {len(lines)} machines that passed floors 1+2 (sieve_pilot_survivors.txt).")
+    print(f"A machine passes when ONE text (one of {len(LANGUAGES)} languages with a fresh key, one F of {F_GRID}) has every kept")
+    print(f"condition inside the manuscript's band: floor 2 {', '.join(codes['floor2_kept'])}; floor 3 {', '.join(codes['floor3_kept'])}.")
+    print("PREDICTION (written before the numbers): floor 3 cuts 40-70 % of the survivors, mostly by M22/M19/M20 (pieces too")
+    print("  long and gallows-heavy for the manuscript's words) and M27x (too many hapaxes).")
+    t0 = time.time()
+    results = []
+    with Pool(workers) as pool:
+        for i, r in enumerate(pool.imap_unordered(pilot3_job, jobs, chunksize=2)):
+            results.append(r)
+            if (i + 1) % 25 == 0:
+                print(f"  ... {i + 1}/{len(jobs)} in {time.time() - t0:.0f} s", flush=True)
+    seconds = time.time() - t0
+    texts = sum(r["texts"] for r in results)
+    passed = [r for r in results if r["passed"]]
+    print(f"\n  {len(results)} machines, {texts} texts in {seconds:.0f} s on {workers} workers ({seconds * workers / len(results):.1f} core-s a machine)")
+    print(f"\n  FLOOR 3: cuts {len(results) - len(passed)} of {len(results)} = {(len(results) - len(passed)) / len(results):.1%}; passes {len(passed) / len(results):.1%}")
+    fails = Counter(c for r in results if not r["passed"] for c in r["fails"])
+    only = Counter(r["fails"][0] for r in results if not r["passed"] and len(r["fails"]) == 1)
+    for code, c in fails.most_common():
+        print(f"    {code}: fails in every text in {c} ({c / len(results):.1%}), the only reason in {only[code]}   [{conditions[code]['name']}]")
+    nothing = sum(1 for r in results if not r["passed"] and not r["fails"])
+    print(f"    no single condition fails in every text, yet no text passes all at once: {nothing}")
+    for name, key in (("rule", lambda r: r["driver"]), ("unit C", lambda r: r["unit"]), ("length", lambda r: r["length"])):
+        groups: dict = {}
+        for r in results:
+            groups.setdefault(key(r), []).append(r["passed"])
+        print(f"   by {name}: " + ", ".join(f"{k} {statistics.fmean(v):.0%} (n {len(v)})" for k, v in sorted(groups.items())))
+    rate3 = len(passed) / len(results)
+    for label, left12 in (("this grammar", 8.37e6), ("catalog", 2.22e7)):
+        left = left12 * rate3
+        print(f"  ESTIMATE ({label}): {left12:.3g} after floors 1+2 x {rate3:.2f} = {left:.3g}; at 392 core-s a machine {left * 392 / 86400:.3g} core-days = {left * 392 / 86400 / 60:.3g} days of a 60-slot pool")
+    if without:
+        return
+    Path("sieve_pilot3_survivors.txt").write_text("\n".join(f"{r['machine']} | F {r['f']:.2f} {r['group']}" for r in passed) + "\n")
+    print(f"\n  survivors listed in sieve_pilot3_survivors.txt ({len(passed)})")
+
+
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("what", choices=("check", "pilot", "static"))
+    p.add_argument("what", choices=("check", "pilot", "check3", "pilot3", "static"))
+    p.add_argument("--n", type=int, default=PILOT3)
+    p.add_argument("--without", nargs="*", default=[], help="pilot3: leave these conditions out (a diagnostic)")
     p.add_argument("--workers", type=int, default=2)
     p.add_argument("--l3", type=int, default=PILOT_L3)
     a = p.parse_args()
@@ -779,6 +954,10 @@ def main() -> None:
         check(a.workers)
     elif a.what == "pilot":
         pilot(a.workers, a.l3)
+    elif a.what == "check3":
+        check3(a.workers)
+    elif a.what == "pilot3":
+        pilot3(a.workers, a.n, tuple(a.without))
     else:
         wh = wheel()
         for m in plants():

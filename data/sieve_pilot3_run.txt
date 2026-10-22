@@ -1,0 +1,33 @@
+Pilot of floor 3 over 150 of the 340 machines that passed floors 1+2 (sieve_pilot_survivors.txt).
+A machine passes when ONE text (one of 9 languages with a fresh key, one F of (0.14, 0.23, 0.32, 0.41, 0.5)) has every kept
+condition inside the manuscript's band: floor 2 M1, M2, M4, M6, M7, M9e, M9a, M13, M15; floor 3 M3y, M11, M14, M14b, M20q, M20y, M20e, M27h, M27x, M27t.
+PREDICTION (written before the numbers): floor 3 cuts 40-70 % of the survivors, mostly by M22/M19/M20 (pieces too
+  long and gallows-heavy for the manuscript's words) and M27x (too many hapaxes).
+  ... 25/150 in 226 s
+  ... 50/150 in 417 s
+  ... 75/150 in 617 s
+  ... 100/150 in 836 s
+  ... 125/150 in 1087 s
+  ... 150/150 in 1316 s
+
+  150 machines, 6750 texts in 1316 s on 2 workers (17.6 core-s a machine)
+
+  FLOOR 3: cuts 150 of 150 = 100.0%; passes 0.0%
+    M20q: fails in every text in 150 (100.0%), the only reason in 5   [share of q that stands first in its word]
+    M20y: fails in every text in 97 (64.7%), the only reason in 0   [share of y that stands last in its word]
+    M27x: fails in every text in 85 (56.7%), the only reason in 0   [share of word types seen once]
+    M27t: fails in every text in 41 (27.3%), the only reason in 0   [share of the 10 commonest words in the tokens]
+    M20e: fails in every text in 31 (20.7%), the only reason in 0   [share of e that stands inside its word (neither first nor last)]
+    M27h: fails in every text in 17 (11.3%), the only reason in 0   [word entropy (bits, plug-in)]
+    M1: fails in every text in 2 (1.3%), the only reason in 0   [seam bits: last symbol -> first symbol of the next word in the line, above words dealt in the line]
+    M14b: fails in every text in 2 (1.3%), the only reason in 0   [the same word one apart (ABA) / shuffled]
+    M3y: fails in every text in 1 (0.7%), the only reason in 0   [next word has a gallows after -y: share / share in dealt lines]
+    M11: fails in every text in 1 (0.7%), the only reason in 0   [top 20 words clump in blocks of 200: mean variance / mean of counts]
+    no single condition fails in every text, yet no text passes all at once: 0
+   by rule: indicator 0% (n 11), letter 0% (n 22), line 0% (n 8), none 0% (n 28), page 0% (n 13), prevword 0% (n 44), word 0% (n 24)
+   by unit C: group 0% (n 53), letter 0% (n 53), syllable 0% (n 29), word 0% (n 15)
+   by length: 2 0% (n 64), 3 0% (n 86)
+  ESTIMATE (this grammar): 8.37e+06 after floors 1+2 x 0.00 = 0; at 392 core-s a machine 0 core-days = 0 days of a 60-slot pool
+  ESTIMATE (catalog): 2.22e+07 after floors 1+2 x 0.00 = 0; at 392 core-s a machine 0 core-days = 0 days of a 60-slot pool
+
+  survivors listed in sieve_pilot3_survivors.txt (0)
