@@ -219,3 +219,43 @@ other 1 61  K 0.61 FP 0.02 T 0.38
 other 2 58  K 0.50 FP 0.07 T 0.43
 other 3 258  K 0.57 FP 0.05 T 0.38
 other last 54  K 0.56 FP 0.06 T 0.39
+
+Ranks of the learned matrix (pool, --part ranks, one try per group; data/try/try_quarter-automaton_20261022T21172*.txt):
+Ranks of the learned matrix, group five: real wheel against 19 shuffled (hands: rank from the top; into 1: rank from the bottom; ties count against):
+  unit turn  8: hands mass 0.639 rank  3/20 (shuffled 0.392..0.545..0.655)   into 1 0.089 rank  1/20 (shuffled 0.137..0.204..0.391)   pi(1) 0.12 rank 19/20 (shuffled median 0.20)   pi 0.12 0.22 0.23 0.43
+  word turn 48: hands mass 0.693 rank 10/20 (shuffled 0.268..0.686..0.819)   into 1 0.021 rank  1/20 (shuffled 0.041..0.104..0.650)   pi(1) 0.02 rank 18/20 (shuffled median 0.08)   pi 0.02 0.70 0.09 0.19
+  line turn  8: hands mass 0.890 rank  1/20 (shuffled 0.128..0.563..0.866)   into 1 0.024 rank  3/20 (shuffled 0.020..0.161..0.622)   pi(1) 0.37 rank  5/20 (shuffled median 0.10)   pi 0.37 0.04 0.53 0.06
+Ranks of the learned matrix, group f58r: real wheel against 19 shuffled (hands: rank from the top; into 1: rank from the bottom; ties count against):
+  unit turn 48: hands mass 0.620 rank  4/20 (shuffled 0.365..0.548..0.712)   into 1 0.103 rank  1/20 (shuffled 0.118..0.211..0.405)   pi(1) 0.08 rank 17/20 (shuffled median 0.17)   pi 0.08 0.69 0.14 0.09
+  word turn  8: hands mass 0.749 rank  6/20 (shuffled 0.206..0.615..0.795)   into 1 0.043 rank  1/20 (shuffled 0.057..0.144..0.639)   pi(1) 0.03 rank 17/20 (shuffled median 0.05)   pi 0.03 0.26 0.11 0.61
+  line turn  8: hands mass 0.760 rank  2/20 (shuffled 0.228..0.577..0.768)   into 1 0.062 rank  3/20 (shuffled 0.047..0.148..0.595)   pi(1) 0.61 rank  5/20 (shuffled median 0.10)   pi 0.61 0.24 0.07 0.07
+Ranks of the learned matrix, group f85r1: real wheel against 19 shuffled (hands: rank from the top; into 1: rank from the bottom; ties count against):
+  unit turn 28: hands mass 0.516 rank  4/20 (shuffled 0.393..0.490..0.537)   into 1 0.197 rank  1/20 (shuffled 0.201..0.267..0.390)   pi(1) 0.25 rank 13/20 (shuffled median 0.30)   pi 0.25 0.27 0.29 0.20
+  word turn 48: hands mass 0.631 rank  3/20 (shuffled 0.274..0.560..0.714)   into 1 0.059 rank  1/20 (shuffled 0.082..0.169..0.583)   pi(1) 0.04 rank 18/20 (shuffled median 0.20)   pi 0.04 0.75 0.10 0.10
+  line turn  8: hands mass 0.738 rank  1/20 (shuffled 0.293..0.553..0.602)   into 1 0.075 rank  1/20 (shuffled 0.117..0.174..0.535)   pi(1) 0.20 rank 14/20 (shuffled median 0.23)   pi 0.20 0.49 0.16 0.15
+Ranks of the learned matrix, group f66r: real wheel against 19 shuffled (hands: rank from the top; into 1: rank from the bottom; ties count against):
+  unit turn 64: hands mass 0.521 rank  5/20 (shuffled 0.337..0.489..0.655)   into 1 0.150 rank  2/20 (shuffled 0.142..0.272..0.497)   pi(1) 0.16 rank 19/20 (shuffled median 0.26)   pi 0.16 0.23 0.31 0.30
+  word turn 64: hands mass 0.476 rank 12/20 (shuffled 0.216..0.583..0.777)   into 1 0.070 rank  1/20 (shuffled 0.083..0.177..0.669)   pi(1) 0.11 rank 15/20 (shuffled median 0.16)   pi 0.11 0.22 0.37 0.30
+  line turn 48: hands mass 0.615 rank  8/20 (shuffled 0.243..0.533..0.711)   into 1 0.077 rank  1/20 (shuffled 0.120..0.175..0.561)   pi(1) 0.10 rank 18/20 (shuffled median 0.15)   pi 0.10 0.12 0.62 0.16
+Ranks of the learned matrix, group f49v: real wheel against 19 shuffled (hands: rank from the top; into 1: rank from the bottom; ties count against):
+  unit turn  8: hands mass 0.589 rank  2/20 (shuffled 0.414..0.491..0.606)   into 1 0.129 rank  1/20 (shuffled 0.172..0.235..0.328)   pi(1) 0.32 rank  8/20 (shuffled median 0.26)   pi 0.32 0.26 0.13 0.29
+  word turn 64: hands mass 0.490 rank 11/20 (shuffled 0.382..0.501..0.714)   into 1 0.112 rank  1/20 (shuffled 0.126..0.207..0.406)   pi(1) 0.32 rank  7/20 (shuffled median 0.23)   pi 0.32 0.21 0.19 0.28
+  line turn  8: hands mass 0.663 rank  1/20 (shuffled 0.423..0.511..0.644)   into 1 0.125 rank  1/20 (shuffled 0.142..0.190..0.351)   pi(1) 0.15 rank 18/20 (shuffled median 0.21)   pi 0.15 0.18 0.43 0.24
+Ranks of the learned matrix, group f85r2: real wheel against 19 shuffled (hands: rank from the top; into 1: rank from the bottom; ties count against):
+  unit turn 48: hands mass 0.582 rank  2/20 (shuffled 0.402..0.487..0.590)   into 1 0.155 rank  1/20 (shuffled 0.166..0.259..0.378)   pi(1) 0.18 rank 18/20 (shuffled median 0.21)   pi 0.18 0.19 0.37 0.26
+  word turn  8: hands mass 0.632 rank  2/20 (shuffled 0.340..0.450..0.645)   into 1 0.115 rank  1/20 (shuffled 0.148..0.234..0.474)   pi(1) 0.08 rank 20/20 (shuffled median 0.18)   pi 0.08 0.14 0.30 0.48
+  line turn  8: hands mass 0.728 rank  1/20 (shuffled 0.344..0.419..0.659)   into 1 0.096 rank  1/20 (shuffled 0.135..0.219..0.484)   pi(1) 0.16 rank 20/20 (shuffled median 0.21)   pi 0.16 0.14 0.54 0.16
+
+Ad hoc probe after the ranks (five pages, unit axis sequence): excess bits per glyph of the text under 0.2 W_q + 0.8 B
+over B alone, per quarter, and the top glyphs of W_q:
+real turn 8 excess bits/glyph per quarter [0.0393, 0.0248, 0.0207, 0.0119]
+  q 1 e:0.20 o:0.18 s:0.13 d:0.07 y:0.06 f:0.06 v:0.04 l:0.04
+  q 2 e:0.16 d:0.15 o:0.11 y:0.10 l:0.09 k:0.07 s:0.06 ar:0.05
+  q 3 e:0.19 d:0.13 y:0.12 o:0.10 k:0.06 r:0.05 t:0.05 s:0.04
+  q 4 e:0.21 o:0.14 d:0.13 k:0.10 t:0.06 al:0.06 r:0.05 y:0.05
+real turn 48 excess bits/glyph per quarter [0.0342, 0.0185, 0.0281, 0.0156]
+  q 1 e:0.20 s:0.13 o:0.13 d:0.08 y:0.08 k:0.06 f:0.06 ar:0.04
+  q 2 e:0.21 d:0.18 o:0.12 y:0.09 t:0.07 r:0.05 k:0.05 ar:0.05
+  q 3 o:0.15 e:0.13 d:0.12 y:0.09 t:0.07 aiin:0.05 k:0.05 r:0.05
+  q 4 e:0.23 o:0.15 k:0.11 d:0.10 l:0.07 s:0.06 y:0.05 r:0.04
+shuffled wheels (turn 8): index of the worst-fitting quarter (0=q1) [1, 3, 3, 1, 1, 2, 2, 2, 2, 1, 3, 1, 1, 3, 3, 1, 1, 0, 3]

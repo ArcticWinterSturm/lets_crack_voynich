@@ -616,8 +616,8 @@ def readings_tensor(ab: Alphabet) -> tuple[np.ndarray, np.ndarray]:
     return R, valid
 
 
-def fit_hmm(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.ndarray, iterations: int = ITERATIONS) -> tuple[float, np.ndarray, float]:
-    """Baum-Welch with emissions lam W_q + (1 - lam) B, the best reading per unit and state; returns (loglik nats, A, lam)."""
+def fit_hmm(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.ndarray, iterations: int = ITERATIONS) -> tuple[float, np.ndarray, float, np.ndarray]:
+    """Baum-Welch with emissions lam W_q + (1 - lam) B, the best reading per unit and state; returns (loglik nats, A, lam, pi)."""
     K = W.shape[0]
     G = W.shape[1]
     B = B[:G]
@@ -680,10 +680,10 @@ def fit_hmm(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.nda
             ll = new_ll
             break
         ll = new_ll
-    return ll, A, lam
+    return ll, A, lam, pi
 
 
-def fit_one(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.ndarray) -> tuple[float, np.ndarray, float]:
+def fit_one(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.ndarray) -> tuple[float, np.ndarray, float, np.ndarray]:
     """The 1-state reference: only lam, fitted to convergence (no transitions to walk)."""
     counts = np.bincount(seq.unit_ids, minlength=R.shape[0])
     lam, ll = 0.2, -np.inf
@@ -699,7 +699,7 @@ def fit_one(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.nda
         if abs(new_lam - lam) < 1e-7:
             break
         lam = new_lam
-    return ll, np.ones((1, 1)), lam
+    return ll, np.ones((1, 1)), lam, np.ones(1)
 
 
 def text_B(seq: Seq, ab: Alphabet, R: np.ndarray, valid: np.ndarray) -> np.ndarray:
@@ -711,7 +711,7 @@ def text_B(seq: Seq, ab: Alphabet, R: np.ndarray, valid: np.ndarray) -> np.ndarr
 
 
 def hmm_wheel(lines: list[Line], wheel: sk.Wheel, axes: tuple[str, ...] = ("unit", "word", "line")) -> dict:
-    """For each axis: best gain (bits per unit) over TURNS, its turn and the learned matrix."""
+    """For each axis: best gain (bits per unit) over TURNS, its turn, the learned matrix and start distribution."""
     out = {}
     for axis in axes:
         ab = Alphabet()
@@ -721,17 +721,17 @@ def hmm_wheel(lines: list[Line], wheel: sk.Wheel, axes: tuple[str, ...] = ("unit
         B = text_B(seq, ab, R, valid)
         G = len(ab.glyphs)
         W_all = None
-        best = (-np.inf, None, None)
+        best = (-np.inf, None, None, None)
         for t, W in Ws.items():
             W = np.pad(W, ((0, 0), (0, G - W.shape[1])))
             if W_all is None:
                 pooled = W.sum(0, keepdims=True)
                 W_all = pooled / pooled.sum()
-                ll1, _, _ = fit_hmm(seq, W_all, B, R, valid)
-            ll4, A, lam = fit_hmm(seq, W, B, R, valid)
+                ll1, *_ = fit_hmm(seq, W_all, B, R, valid)
+            ll4, A, lam, pi = fit_hmm(seq, W, B, R, valid)
             gain = (ll4 - ll1) / math.log(2) / seq.units
             if gain > best[0]:
-                best = (gain, t, A)
+                best = (gain, t, A, pi)
         out[axis] = best
     return out
 
@@ -785,7 +785,7 @@ def test2_job(label: str, lines: list[Line], seed: int, progress: sk.Progress | 
         progress.advance(1, WHEELS, WHEELS, label)
     out = {"label": label}
     for axis in real:
-        g, t, A = real[axis]
+        g, t, A, _ = real[axis]
         others = [s[axis][0] for s in shuffled]
         out[axis] = {"gain": g, "turn": t, "rank": 1 + sum(o >= g for o in others), "median": float(np.median(others)), "mass": graph_mass(A), "A": A, "null_mass": {k: float(np.median([graph_mass(s[axis][2])[k] for s in shuffled])) for k in GRAPHS}}
     return out
@@ -836,6 +836,44 @@ def verdict(found: bool, power: float) -> str:
     if found:
         return "FOUND"
     return "not found" if power >= POWER else "indistinguishable"
+
+
+def into_one(A: np.ndarray) -> float:
+    """Share of the off-diagonal mass of A that goes into quarter 1 (hands: none; inscriptions: three ways)."""
+    off = A.sum() - np.trace(A)
+    return float(A[1:, 0].sum() / off)
+
+
+def part_ranks(group: str) -> None:
+    """
+    The learned matrix of the real wheel against WHEELS shuffled wheels (manuscript only): the mass on the graph of
+    the hands, and the mass going into quarter 1. Rank 1 = the real wheel highest of 20 (hands) / lowest (into 1).
+    """
+    texts = groups(load("clean"))
+    lines = texts[group]
+    wheel = sk.load_wheel()
+    rng = np.random.default_rng(SEED + 100 + PAGES_AND_FIVE.index(group))
+    progress = sk.Progress(name=f"try_quarter_automaton_ranks_{group}", stage="r")
+    progress.expect(WHEELS + 1)
+    real = hmm_wheel(lines, wheel)
+    progress.advance(1, 0, WHEELS, "real wheel")
+    shuffled = []
+    for k in range(WHEELS):
+        shuffled.append(hmm_wheel(lines, wheel.shuffled(rng)))
+        progress.advance(1, k + 1, WHEELS, "shuffled wheels")
+    progress.finish()
+    print(f"Ranks of the learned matrix, group {group}: real wheel against {WHEELS} shuffled (hands: rank from the top; into 1: rank from the bottom; ties count against):")
+    for axis in ("unit", "word", "line"):
+        _, t, A, pi = real[axis]
+        hands = graph_mass(A)["hands"]
+        one = into_one(A)
+        oh = [graph_mass(s[axis][2])["hands"] for s in shuffled]
+        oo = [into_one(s[axis][2]) for s in shuffled]
+        pis = [float(s[axis][3][0]) for s in shuffled]
+        r_h = 1 + sum(o >= hands for o in oh)
+        r_o = 1 + sum(o <= one for o in oo)
+        r_pi = 1 + sum(p >= pi[0] for p in pis)
+        print(f"  {axis:4} turn {t:2}: hands mass {hands:.3f} rank {r_h:2}/20 (shuffled {min(oh):.3f}..{np.median(oh):.3f}..{max(oh):.3f})   into 1 {one:.3f} rank {r_o:2}/20 (shuffled {min(oo):.3f}..{np.median(oo):.3f}..{max(oo):.3f})   pi(1) {pi[0]:.2f} rank {r_pi:2}/20 (shuffled median {np.median(pis):.2f})   pi " + " ".join(f"{x:.2f}" for x in pi))
 
 
 def header(texts: dict[str, list[Line]]) -> None:
@@ -933,11 +971,13 @@ PAGES_AND_FIVE = PAGES + ("five",)
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="The centre of the wheel as an automaton over the quarters.")
-    parser.add_argument("--part", choices=("local", "hmm"), default="local")
+    parser.add_argument("--part", choices=("local", "hmm", "ranks"), default="local")
     parser.add_argument("--group", choices=PAGES_AND_FIVE, default="five")
     args = parser.parse_args()
     if args.part == "hmm":
         part_hmm(args.group)
+    elif args.part == "ranks":
+        part_ranks(args.group)
     else:
         part_local()
 
