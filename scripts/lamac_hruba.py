@@ -84,7 +84,21 @@ Turns        (s2) not annealed: per page the offset under which the program writ
              --turns prevword --step K (RemoteFox, 20 Oct 2026: "šifra šev nesmazala, protože ho vytváří"): the
              first word of a line as with the indicator, every next word at OFFSET + DIRECTION * the place of the
              last unit of the word before it (canonical reading) + K; when that unit is no row sign the wheel stays
-             (the turn of the word before). The tag carries the rule: ind_k<K> or prevword_k<K> (km1 for -1), rev
+             (the turn of the word before). Under a rule a table whose pieces do not depend on the turn
+             (turn_matters False) is skipped before anything else ("turn does not matter"): no rule of turns can
+             tell it from the run without turns (22 Oct 2026: under s3b such tables were 10 % of the annealed
+             programs of prevword k0 and 24 % of its time, and the verdicts left them out; s3c had already set
+             them aside as unmeasurable, after cutting the text and five draws of its null, ~0.2 s a table).
+             --turns prevring --in-ring X (RemoteFox 22 Oct 2026: s and the a family stand on the wheel; that
+             prevword cannot turn after them is our model, input and output on the row, not the wheel): as
+             prevword, the last unit of the word before looked up on the input ring X (input_places: the row
+             with s on the hook r, ring 1, 3 or 4 alone or behind the row, its one-unit items or every unit of
+             its items, the a family as one sign); a unit on several places gives every place as an
+             alternative and the reader takes, per word, the one under which the program writes most of the
+             word's pieces (word_turns_at; the scribe of the plant takes any of them at random); a unit not on
+             X leaves the wheel where it was. The output ring is the program's start ring (k1 to k4), so the
+             list of programs spans it. Tag segment prevring + in<X without + and _> (inrowring4sign). The
+             tag carries the rule: ind_k<K> or prevword_k<K> (km1 for -1), rev
              for --direction -1, indword for --indicator word (shbench_open_s2_cap1_ind_k2). --min-turn-cover skips a
              program writing fewer of the pieces at the rule's turns (the best offset) before any anneal (a cheap
              prefilter; the seam table I90 itself is no filter, the program's seam depends on the key).
@@ -174,6 +188,7 @@ import json
 import time
 import random
 import argparse
+import dataclasses
 import statistics
 from pathlib import Path
 from collections import Counter
@@ -189,13 +204,15 @@ import canon_alphabet as canon  # noqa: E402
 from lines import GLYPHS  # noqa: E402
 from language_model import Language  # noqa: E402
 
-OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "rev", "indword", "msh", "nsh"}
+OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "prevring", "rev", "indword", "msh", "nsh"}
 FOREIGN_SEGMENT = re.compile(r"(?:for|ins)\d+")
 FOREIGN_MODE_SEGMENT = {"replace": "for", "insert": "ins"}
 FOREIGN_TRIES = 200
 S3_MIN_WRITTEN = 300
 S3_MIN_SHARE = 0.05
-RULE_SEGMENT = {"indicator": "ind", "prevword": "prevword"}
+RULE_SEGMENT = {"indicator": "ind", "prevword": "prevword", "prevring": "prevring"}
+IN_RINGS = (1, 3, 4)
+IN_RING_NAMES = ("row_hook3", "row_hook11", "row_hook3+11") + tuple(f"{base}ring{r}_{units}" for r in IN_RINGS for base in ("", "row+") for units in ("sign", "any")) + tuple(f"row+afam{r}" for r in IN_RINGS)
 SCORES = ("s2", "s3", "s3c")
 S3_SCORES = {"s3", "s3c"}
 SCORE_SEGMENT = {"s2": "s2", "s3": "s3b", "s3c": "s3c"}
@@ -223,10 +240,11 @@ def main() -> None:
     if args.plant:
         planted = sito.parse_program(args.plant)
         nulls = foreign_pieces_of(args, wheel, planted, lines)
+        plant_rule = dataclasses.replace(rule, in_ring=args.plant_in_ring) if args.plant_in_ring else rule
         if args.plant_shape == "manuscript":
-            lines, planted_key, _ = planted_lines_manuscript(wheel, planted, pages, lines, lang, random.Random(1011), args.cells, rule, args.plant_errors, nulls)
+            lines, planted_key, _ = planted_lines_manuscript(wheel, planted, pages, lines, lang, random.Random(1011), args.cells, plant_rule, args.plant_errors, nulls)
         elif rule:
-            lines, planted_key, _ = planted_lines_by_rule(wheel, planted, lines, lang, random.Random(1011), args.cells, rule, args.plant_errors, nulls)
+            lines, planted_key, _ = planted_lines_by_rule(wheel, planted, lines, lang, random.Random(1011), args.cells, plant_rule, args.plant_errors, nulls)
         else:
             lines, planted_key = planted_lines(wheel, planted, pages, lines, lang, random.Random(1011), args.cells, nulls)
         mine = [(planted, None)] + [(prog, key) for prog, key in mine if str(prog) != args.plant]
@@ -234,16 +252,16 @@ def main() -> None:
     rel: list[list[int | None]] | None = None
     if rule:
         text, indicators = split_indicators(text, rule)
-        rel = relative_turns(text, indicators, rule, row_places(wheel.rings))
+        rel = relative_turns(text, indicators, rule, row_places(wheel.rings), rule_places(wheel.rings, rule))
     null_text: tuple[list, list[list[int | None]] | None] | None = None
     if args.null_text == "shuffled":
         shuffled = shuffled_words(text, random.Random(1009))
-        null_text = (shuffled, relative_turns(shuffled, indicators, rule, row_places(wheel.rings)) if rule else None)
+        null_text = (shuffled, relative_turns(shuffled, indicators, rule, row_places(wheel.rings), rule_places(wheel.rings, rule)) if rule else None)
     n_words = sum(len(row) for row in text)
     n_glyphs = sum(len(w[0]) for row in text for w in row)
     n_readings = sum(len(w) for row in text for w in row)
     source = f"the language {args.lang} enciphered by {args.plant}" if args.plant else f"hand {args.hand}"
-    turned = f"turn per {args.state}" if not rule else f"{describe_rule(rule)}, {sum(t is not None for row in rel for t in row) / max(1, n_words):.0%} of the words with a turn"
+    turned = f"turn per {args.state}" if not rule else f"{describe_rule(rule)}, {sum(t for row in turned_words(rel) for t in row) / max(1, n_words):.0%} of the words with a turn"
     errors = f", scribe's errors {args.plant_errors:.0%} of the chunks" if args.plant and args.plant_errors else ""
     errors += f", {args.plant_foreign:.0%} of the pieces foreign ({args.plant_foreign_mode}: manuscript chunks the program does not write at the turn)" if args.plant_foreign else ""
     errors += ", in the manuscript's shape (its words' lengths in pieces, one plain text across them)" if args.plant and args.plant_shape == "manuscript" else ""
@@ -265,7 +283,7 @@ def main() -> None:
         name = str(prog)
         if name in done:
             continue
-        if args.checkpoint:
+        if status_name(args):
             write_status(args, k, len(mine), name, run_started, run_done, records)
         run_done += 1
         device = ProgramDevice(wheel, prog, key if key is not None else table_key(wheel, prog), reading, args.foreign, args.cells)
@@ -280,6 +298,10 @@ def main() -> None:
             continue
         if args.max_cover is not None and cover >= args.max_cover:
             line["skipped"] = "cover above"
+            record(args, records, line, started_at)
+            continue
+        if rel is not None and not device.turn_matters:
+            line["skipped"] = "turn does not matter"
             record(args, records, line, started_at)
             continue
         cut = [[ps for _, ps in row] for row in items]
@@ -341,6 +363,7 @@ def main() -> None:
     if args.checkpoint:
         args.checkpoint.write_text(json.dumps({"records": records, "finished": True, "done": {}}, ensure_ascii=False))
         lamac.push_checkpoint(args.checkpoint)
+    if status_name(args):
         write_status(args, len(mine), len(mine), "hotovo", run_started, run_done, records, final=True)
     print("done")
 
@@ -384,7 +407,8 @@ def min_written(args: argparse.Namespace, cut: list[list[list[str]]], rel: list[
     """
     if args.min_written is not None:
         return args.min_written
-    n = sum(len(ps) for k, row in enumerate(cut) for j, ps in enumerate(row) if rel is None or rel[k][j] is not None)
+    turned = None if rel is None else turned_words(rel)
+    n = sum(len(ps) for k, row in enumerate(cut) for j, ps in enumerate(row) if turned is None or turned[k][j])
     return max(S3_MIN_WRITTEN, round(S3_MIN_SHARE * n))
 
 
@@ -555,7 +579,7 @@ def fixed_word_turns(device: ProgramDevice, cut: list[list[list[str]]], pages: l
     if rel is None:
         return [[t] * len(row) for t, row in zip(coverage_turns(device, cut, pages, state), cut)]
     offset, _ = best_offset(device, cut, rel)
-    return [[None if t is None else (offset + t) % kolo.TURNS for t in trow] for trow in rel]
+    return word_turns_at(device, cut, rel, offset)
 
 
 def written_pieces(device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]]) -> int:
@@ -667,11 +691,11 @@ def turn_rule_of(args: argparse.Namespace) -> TurnRule | None:
     """The rule of the turns of a run (--turns indicator, prevword), None for the coverage turns per page."""
     if args.turns == "coverage":
         return None
-    return TurnRule(args.turns, args.word_step, args.direction, args.indicator)
+    return TurnRule(args.turns, args.word_step, args.direction, args.indicator, getattr(args, "in_ring", None) or "row")
 
 
 def describe_rule(rule: TurnRule) -> str:
-    what = "the indicator + step" if rule.mode == "indicator" else "the indicator, then the last unit of the word before +"
+    what = {"indicator": "the indicator + step", "prevword": "the indicator, then the last unit of the word before +", "prevring": f"the indicator, then the last unit of the word before found on {rule.in_ring} +"}[rule.mode]
     return f"turn by {what} {rule.step}, direction {rule.direction:+d}, indicator a {rule.indicator}"
 
 
@@ -696,11 +720,17 @@ def split_indicators(text: list[list[tuple[tuple[str, ...], ...]]], rule: TurnRu
     return out, indicators
 
 
-def relative_turns(text: list[list[tuple[tuple[str, ...], ...]]], indicators: list[str | None], rule: TurnRule, places: dict[str, int]) -> list[list[int | None]]:
+def relative_turns(text: list[list[tuple[tuple[str, ...], ...]]], indicators: list[str | None], rule: TurnRule, places: dict[str, int], in_places: dict[str, tuple[int, ...]] | None = None) -> list[list]:
     """
     The turn of every word of the text minus the unknown offset (see Turns in the module): None for a word
     without one (an indicator off the row, and with prevword no row sign before it on the line either).
+    prevring (`in_places`, input_places): a word after a last unit found on the input ring gets the tuple of its
+    candidate turns (direction * click + step, one per place of the unit), a word after a unit not found there
+    STAY (the wheel stays where the word before was turned; word_turns_at resolves both); the first word of a
+    line the indicator's turn as an int.
     """
+    if rule.mode == "prevring":
+        return prevring_turns(text, indicators, rule, places, in_places or {})
     out = []
     for row, indicator in zip(text, indicators):
         place = places.get(indicator) if indicator is not None else None
@@ -718,6 +748,113 @@ def relative_turns(text: list[list[tuple[tuple[str, ...], ...]]], indicators: li
             turns.append(here)
         out.append(turns)
     return out
+
+
+def prevring_turns(text: list[list[tuple[tuple[str, ...], ...]]], indicators: list[str | None], rule: TurnRule, places: dict[str, int], in_places: dict[str, tuple[int, ...]]) -> list[list]:
+    """relative_turns of prevring: per line the indicator's turn (an int or None), then per word a tuple of candidates or STAY."""
+    out = []
+    for row, indicator in zip(text, indicators):
+        place = places.get(indicator) if indicator is not None else None
+        turns: list = []
+        for j, word in enumerate(row):
+            if j == 0:
+                turns.append(None if place is None else rule.direction * place)
+                continue
+            clicks = in_places.get(row[j - 1][0][-1]) if row[j - 1] and row[j - 1][0] else None
+            turns.append(STAY if clicks is None else tuple(rule.direction * c + rule.step for c in clicks))
+        out.append(turns)
+    return out
+
+
+STAY = ()
+
+
+def word_turns_at(device: ProgramDevice, cut: list[list[list[str]]], rel: list[list], offset: int) -> list[list[int | None]]:
+    """
+    The turn of every word at the beak's offset: offset + the word's relative turn; with alternatives (prevring) the
+    candidate under which the program writes most of the word's pieces (a tie to the first), and STAY the turn the
+    word before was resolved to (None while the line has none). The reader chooses per word as the canon's
+    alternatives per occurrence: the turn the program composes.
+    """
+    out = []
+    for row, trow in zip(cut, rel):
+        resolved: list[int | None] = []
+        for ps, t in zip(row, trow):
+            if t is None or isinstance(t, int):
+                resolved.append(None if t is None else (offset + t) % kolo.TURNS)
+            elif t == STAY:
+                resolved.append(resolved[-1] if resolved else None)
+            else:
+                turns = [(offset + c) % kolo.TURNS for c in t]
+                resolved.append(max(turns, key=lambda turn: (sum(p in device.by_turn[turn] for p in ps), -turns.index(turn))))
+        out.append(resolved)
+    return out
+
+
+def turned_words(rel: list[list]) -> list[list[bool]]:
+    """Whether every word of `rel` has a turn: a STAY as the word before it (none at the start of a line without one)."""
+    out = []
+    for trow in rel:
+        row: list[bool] = []
+        for t in trow:
+            row.append((row[-1] if row else False) if isinstance(t, tuple) and t == STAY else t is not None)
+        out.append(row)
+    return out
+
+
+def has_alternatives(rel: list[list]) -> bool:
+    return any(isinstance(t, tuple) for trow in rel for t in trow)
+
+
+def rule_places(rings: dict[int, list[tuple[str, float, float]]], rule: TurnRule | None) -> dict[str, tuple[int, ...]] | None:
+    """The input places of a prevring rule (input_places), None for the other rules."""
+    return input_places(rings, rule.in_ring) if rule is not None and rule.mode == "prevring" else None
+
+
+def input_places(rings: dict[int, list[tuple[str, float, float]]], name: str, order: list[int] | None = None) -> dict[str, tuple[int, ...]]:
+    """
+    Where the last unit of a word is looked up under prevring (RemoteFox 22 Oct 2026: s and the a family stand on
+    the wheel; the input ring need not be the row), unit -> its clicks of the row (every place an alternative):
+    row_hookN the row with a bare s on place 3 (the first r), 11 (the second, read r?) or both (the hook r/s);
+    ringR_sign the items of ring R of one unit; ringR_any every unit of every item of ring R (unit j of n at the
+    j-th n-th of the item's arc); row+ringR_* the row for its signs, ring R for the rest; row+afamR the row, and
+    every unit of the a family at every place of any a-family unit of ring R (the family as one sign). A place on
+    ring 1, 3 or 4 is a click of the row: the ring 2 item nearest by centre angle as drawn, its index mod 17.
+    `order` deals the items of ring R anew among its slots (the null of seam_ring_place.py).
+    """
+    row = {u: (c,) for u, c in row_places(rings).items()}
+    hooks = {"row_hook3": (3,), "row_hook11": (11,), "row_hook3+11": (3, 11)}
+    if name in hooks:
+        return row | {"s": hooks[name]}
+    match = re.fullmatch(r"(row\+)?(?:ring([134])_(sign|any)|afam([134]))", name)
+    if not match:
+        raise ValueError(f"input ring {name!r}: one of {', '.join(IN_RING_NAMES)}")
+    ring = int(match.group(2) or match.group(4))
+    if match.group(4):
+        found = ring_unit_places(rings, ring, True, order)
+        family = tuple(sorted({c for u, cs in found.items() if canon.A_FAMILY.fullmatch(u) for c in cs}))
+        return row | {u: family for u in A_FAMILY_UNITS}
+    found = ring_unit_places(rings, ring, match.group(3) == "any", order)
+    return row | {u: c for u, c in found.items() if u not in row} if match.group(1) else found
+
+
+A_FAMILY_UNITS = ("aiin", "ain", "air", "aiir", "ar", "al", "am", "aim", "aiiin", "an")
+
+
+def ring_unit_places(rings: dict[int, list[tuple[str, float, float]]], ring: int, any_unit: bool, order: list[int] | None = None) -> dict[str, tuple[int, ...]]:
+    """Unit -> its clicks on a ring (items of one unit, or every unit of every item); `order` puts item order[k] on slot k."""
+    centres = [(a + ((b - a) % 360) / 2) % 360 for _, a, b in rings[2]]
+    units = [word_readings(text, Reading())[0] for text, _, _ in rings[ring]]
+    out: dict[str, set[int]] = {}
+    for k, (_, a, b) in enumerate(rings[ring]):
+        item = units[order[k] if order is not None else k]
+        if not any_unit and len(item) != 1:
+            continue
+        span = (b - a) % 360
+        for j, u in enumerate(item):
+            angle = a + (j + 0.5) * span / len(item)
+            out.setdefault(u, set()).add(min(range(len(centres)), key=lambda i: min(abs(angle - centres[i]) % 360, 360 - abs(angle - centres[i]) % 360)) % kolo.ROW_PLACES)
+    return {u: tuple(sorted(c)) for u, c in out.items()}
 
 
 def row_places(rings: dict[int, list[tuple[str, float, float]]]) -> dict[str, int]:
@@ -739,6 +876,13 @@ def best_offset(device: ProgramDevice, cut: list[list[list[str]]], rel: list[lis
     The offset under which the program writes most of the pieces of the words with a turn (a tie to the smaller;
     0 when the turn does not matter), and the share of those pieces it writes there.
     """
+    if has_alternatives(rel):
+        total = sum(len(ps) for row, trow in zip(cut, word_turns_at(device, cut, rel, 0)) for ps, t in zip(row, trow) if t is not None)
+        if not device.turn_matters:
+            return 0, written_pieces(device, cut, word_turns_at(device, cut, rel, 0)) / max(1, total)
+        counts = [written_pieces(device, cut, word_turns_at(device, cut, rel, offset)) for offset in range(kolo.TURNS)]
+        best = max(range(kolo.TURNS), key=lambda offset: (counts[offset], -offset))
+        return best, counts[best] / max(1, total)
     pairs = Counter((t, p) for row, trow in zip(cut, rel) for ps, t in zip(row, trow) if t is not None for p in ps)
     total = sum(pairs.values())
 
@@ -756,7 +900,7 @@ def anneal_at_rule_turns(job: kolo.WheelJob, name: str, device: ProgramDevice, c
     every word, the key and the scorer.
     """
     offset, _ = best_offset(device, cut, rel)
-    turns = [[None if t is None else (offset + t) % kolo.TURNS for t in trow] for trow in rel]
+    turns = word_turns_at(device, cut, rel, offset)
     items = [[(0, [device.written(p, t) for p in ps]) for ps, t in zip(row, trow) if t is not None] for row, trow in zip(cut, turns)]
     bits, _, key, sc = job.anneal_wheel(name, [row for row in items if row], 1, {0: 0}, FixedTurns(device), job.floor)
     return bits, offset, turns, key, sc
@@ -854,6 +998,7 @@ def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[st
     key = sito.keys_for(wheel, prog, plain, 0, rng)[0] if cells == "item" else cell_key(wheel, prog, plain)
     letters_of_key = sorted(key)
     places = row_places(wheel.rings)
+    in_places = rule_places(wheel.rings, rule)
     offset = rng.randrange(kolo.TURNS)
     out, plain_out, at = [], [], 0
     for line in lines:
@@ -884,7 +1029,7 @@ def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[st
                 slip += rng.choice((-1, 1))
             turn = (offset + here + slip) % kolo.TURNS
             word = "".join(written_piece(wheel, prog, key[x], turn, rng, nulls) for x in letters)
-            if rule.mode == "prevword":
+            if rule.mode in ("prevword", "prevring"):
                 slip = 0
             if not word:
                 continue
@@ -895,9 +1040,15 @@ def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[st
                 here += rule.step
                 continue
 
-            last = places.get(word_readings(word, Reading())[0][-1])
-            if last is not None:
-                here = rule.direction * last + rule.step
+            last = word_readings(word, Reading())[0][-1]
+            if rule.mode == "prevring":
+                clicks = in_places.get(last)
+                if clicks is not None:
+                    here = rule.direction * rng.choice(clicks) + rule.step
+                continue
+            place = places.get(last)
+            if place is not None:
+                here = rule.direction * place + rule.step
         if rule.indicator == "word" or not words:
             words.insert(0, indicator)
         else:
@@ -927,6 +1078,7 @@ def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str]
     stream = [c for w in plain for c in w if c in key]
     letters_of_key = sorted(key)
     places = row_places(wheel.rings)
+    in_places = rule_places(wheel.rings, rule)
     offset = rng.randrange(kolo.TURNS) if rule else 0
     offsets: dict[str, int] = {}
     on_page: Counter[str] = Counter()
@@ -970,7 +1122,7 @@ def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str]
                 piece = enciphered(wheel, prog, key[str(x)], turn, rng)
                 parts.append(nulls.write(piece, turn) if nulls and nulls.mode == "replace" and piece else piece)
             word = "".join(parts)
-            if rule and rule.mode == "prevword":
+            if rule and rule.mode in ("prevword", "prevring"):
                 slip = 0
             if not word:
                 continue
@@ -982,9 +1134,15 @@ def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str]
             if rule.mode == "indicator":
                 here += rule.step
                 continue
-            last = places.get(word_readings(word, Reading())[0][-1])
-            if last is not None:
-                here = rule.direction * last + rule.step
+            last = word_readings(word, Reading())[0][-1]
+            if rule.mode == "prevring":
+                clicks = in_places.get(last)
+                if clicks is not None:
+                    here = rule.direction * rng.choice(clicks) + rule.step
+                continue
+            place = places.get(last)
+            if place is not None:
+                here = rule.direction * place + rule.step
         if rule and (rule.indicator == "word" or not words):
             words.insert(0, indicator)
         elif rule:
@@ -1106,12 +1264,20 @@ def write_status(args: argparse.Namespace, k: int, n: int, program: str, run_sta
     now = time.time()
     speed = run_done / max(1e-9, now - run_started)
     left = f"{(n - k) / speed / 60:.0f} min" if run_done else "?"
-    head = f"{args.checkpoint.stem} @{lamac.machine_name()}  hruba {min(k + 1, n)}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+    head = f"{status_name(args)} @{lamac.machine_name()}  hruba {min(k + 1, n)}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
     annealed = [r for r in records if "skipped" not in r]
     best = max(annealed, key=ranking_score, default=None)
     summary = f"hotových fází: programů {len(records)}, prožíháno {len(annealed)}, vynecháno pro malé krytí {len(records) - len(annealed)}"
     verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk proti nule {best['gain']:+.2f}, proti čtení bez kola {best['vs_single']:+.2f}" if best else "co to znamená: zatím nic k posouzení"
-    lamac.put_status(args.checkpoint.stem, f"{head}\n{summary}\n{verdict}\n", args.status_dir, force=final)
+    lamac.put_status(status_name(args), f"{head}\n{summary}\n{verdict}\n", args.status_dir, force=final)
+
+
+def status_name(args: argparse.Namespace) -> str | None:
+    """The name the shard reports its progress under: its checkpoint's, or a try's own (the runner runs a try as try_<name>.py), else none."""
+    if args.checkpoint:
+        return args.checkpoint.stem
+    stem = Path(sys.argv[0]).stem
+    return stem if stem.startswith("try_") else None
 
 
 def parse_args() -> argparse.Namespace:
@@ -1157,7 +1323,9 @@ def parse_args() -> argparse.Namespace:
 
 def add_turn_arguments(p: argparse.ArgumentParser) -> None:
     """The rule of the turns (see Turns in the module), shared with lamac_hruba_read."""
-    p.add_argument("--turns", choices=("coverage", "indicator", "prevword"), default="coverage", help="coverage: per page where the program writes most (s2); indicator: the line's first unit sets the turn, + --step per word; prevword: the last unit of the word before sets it (+ --step)")
+    p.add_argument("--turns", choices=("coverage", "indicator", "prevword", "prevring"), default="coverage", help="coverage: per page where the program writes most (s2); indicator: the line's first unit sets the turn, + --step per word; prevword: the last unit of the word before sets it (+ --step); prevring: the same with the last unit looked up on --in-ring")
+    p.add_argument("--in-ring", choices=IN_RING_NAMES, default=None, help="prevring: where the last unit of the word before is found (input_places; tag segment in<name without + and _>, e.g. inrowring4sign)")
+    p.add_argument("--plant-in-ring", choices=IN_RING_NAMES, default=None, help="prevring control: the plant written with this input ring and read with --in-ring (does the run tell the planted input from another?); a try only, no --checkpoint")
     p.add_argument("--step", dest="word_step", type=int, default=0, help="clicks the wheel turns after every word (indicator), or added to the place of the last unit before (prevword)")
     p.add_argument("--direction", type=int, choices=(1, -1), default=1, help="the sense in which the row's places count as turns")
     p.add_argument("--indicator", choices=("glyph", "word"), default="glyph", help="the line's indicator: its first unit (glyph) or its whole first word, its first unit the place (word)")
@@ -1178,6 +1346,10 @@ def add_score_arguments(p: argparse.ArgumentParser) -> None:
 
 def turn_error(args: argparse.Namespace) -> str | None:
     """Why the options of the turns do not fit together, or None."""
+    if (args.turns == "prevring") != (getattr(args, "in_ring", None) is not None):
+        return "--in-ring belongs to --turns prevring, which needs it"
+    if getattr(args, "plant_in_ring", None) and (args.turns != "prevring" or not args.plant or getattr(args, "checkpoint", None)):
+        return "--plant-in-ring belongs to the plant of --turns prevring in a try (no --checkpoint)"
     if args.turns == "coverage" and (args.word_step or args.direction != 1 or args.indicator != "glyph" or args.min_turn_cover):
         return "--step, --direction, --indicator and --min-turn-cover belong to --turns indicator or prevword"
     if args.turns != "coverage" and args.sh == "glyph":
@@ -1222,6 +1394,9 @@ def tag_error(args: argparse.Namespace) -> str | None:
     foreign = {x for x in segments if FOREIGN_SEGMENT.fullmatch(x)}
     covers = {x for x in segments if re.fullmatch(r"cov\d+to\d+", x)}
     draws = {x for x in segments if re.fullmatch(r"nd\d+", x)}
+    rings = {x for x in segments if re.fullmatch(r"in(?:row|ring)\w*", x)}
+    if rings != {x for x in parts if re.fullmatch(r"in(?:row|ring)\w*", x)}:
+        return f"the tag's input ring {sorted(rings)} is not the run's {sorted(x for x in parts if x.startswith('inr'))}"
     if parts <= segments and segments & OPTIONAL_TAG_PARTS == parts & OPTIONAL_TAG_PARTS and caps == {f"cap{args.cap}"} and steps == parts & steps and foreign == parts & foreign and scores == parts & scores and covers == {x for x in parts if x.startswith("cov")} and draws == {x for x in parts if re.fullmatch(r"nd\d+", x)}:
         return None
     options = f"--sh {args.sh}{'' if args.sh == 'glyph' else f' --bench-order {args.bench_order}'}{' --merge-pf' if args.merge_pf else ''} --foreign {args.foreign} --cells {args.cells} --cap {args.cap} --turns {args.turns} --score {getattr(args, 'score', 's2')}"
@@ -1246,7 +1421,13 @@ def required_tag_parts(args: argparse.Namespace) -> set[str]:
     if getattr(args, "turns", "coverage") == "coverage":
         return parts
     step = f"k{args.word_step}" if args.word_step >= 0 else f"km{-args.word_step}"
-    return parts | {RULE_SEGMENT[args.turns], step} | ({"rev"} if args.direction == -1 else set()) | ({"indword"} if args.indicator == "word" else set())
+    ring = {in_ring_segment(args.in_ring)} if args.turns == "prevring" else set()
+    return parts | ring | {RULE_SEGMENT[args.turns], step} | ({"rev"} if args.direction == -1 else set()) | ({"indword"} if args.indicator == "word" else set())
+
+
+def in_ring_segment(name: str) -> str:
+    """The tag segment of an input ring: in + the name without + and _ (row+ring4_sign -> inrowring4sign)."""
+    return "in" + name.replace("+", "").replace("_", "")
 
 
 def record(args: argparse.Namespace, records: list[dict], line: dict, started_at: str) -> None:
@@ -1424,12 +1605,13 @@ class Reading:
 
 @dataclass(frozen=True)
 class TurnRule:
-    """The rule of the turns of a word (see Turns in the module): indicator or prevword, the step, the sense of the row, the indicator a glyph or a word."""
+    """The rule of the turns of a word (see Turns in the module): indicator, prevword or prevring, the step, the sense of the row, the indicator a glyph or a word, the input ring of prevring (input_places)."""
 
     mode: str
     step: int = 0
     direction: int = 1
     indicator: str = "glyph"
+    in_ring: str = "row"
 
 
 if __name__ == "__main__":

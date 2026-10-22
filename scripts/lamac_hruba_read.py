@@ -92,7 +92,7 @@ def main() -> None:
     rel = None
     if rule:
         text, indicators = hruba.split_indicators(text, rule)
-        rel = hruba.relative_turns(text, indicators, rule, hruba.row_places(wheel.rings))
+        rel = hruba.relative_turns(text, indicators, rule, hruba.row_places(wheel.rings), hruba.rule_places(wheel.rings, rule))
     cut = [[device.cut(w) for w in words] for words in text]
     n_pieces = sum(len(ps) for row in cut for ps in row)
     covered = sum(1 for row in cut for ps in row for p in ps if p in device.item_of)
@@ -112,7 +112,7 @@ def main() -> None:
         null = hruba.anneal_at_coverage_turns(job, "read:null0", device.shuffled(random.Random(1000)), cut, pages, "pageline")[0]
     else:
         offset, turn_cover = hruba.best_offset(device, cut, rel)
-        print(f"offset of the beak {offset}: the program writes {turn_cover:.0%} of the pieces at the rule's turns; {sum(t is not None for row in rel for t in row) / max(1, sum(len(r) for r in rel)):.0%} of the words have a turn")
+        print(f"offset of the beak {offset}: the program writes {turn_cover:.0%} of the pieces at the rule's turns; {sum(t for row in hruba.turned_words(rel) for t in row) / max(1, sum(len(r) for r in rel)):.0%} of the words have a turn")
         chains = [hruba.anneal_at_rule_turns(job, f"read:states{k}", device, cut, rel) for k in range(args.restarts)]
         bits, _, turns, key, sc = min(chains, key=lambda chain: chain[0])
         null = hruba.anneal_at_rule_turns(job, "read:null0", device.shuffled(random.Random(1000)), cut, rel)[0]
