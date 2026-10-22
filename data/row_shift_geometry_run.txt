@@ -1,0 +1,393 @@
+Prediction (written before any number, 22 Oct 2026):
+  plant_grow: (B1) puts T_k = 1, 3, 6, 10 first at k = 1..4 with z > 5 over the shuffled rows; (A) shows the
+    increments 1, 2, 3, 4 on top, the set {1,3,6,10} not above the shuffled rows beyond 1 and 3.
+  plant_pairs: (A) puts the D values of the table on top, z > 5; (B) only at k = 1 (= A), weak or nothing at k >= 2.
+  manuscript: if (A) the shares of 1, 3, 6, 10 come from frequent pairs, mostly o -> l, r, k, t (places 0 -> 1, 3,
+    6, 10: o stands at place 0, l, r, k, t at 1, 3, 6, 10), and the set beats the shuffled rows; if (B) T_k at k.
+
+real row places: o0 l1 d2 r3 k6 m7 f8 p8 t10 y14 e15
+shifts are place(next) - place(this) mod 17; 'real/median' = share on the real row / median of 19 shuffled rows
+
+== control (hands 1-3, clean, half the words planted, 4 % wrong sign, 2 % omitted) ==
+
+plant_grow 
+  (A) 63716 on-row pairs, 46470 of 110186 with an off-row glyph (42%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.196/0.196 z+0.0 r19   1:0.124/0.042 z+2.5 r0   2:0.114/0.037 z+1.8 r0   4:0.095/0.040 z+1.1 r3   3:0.068/0.051 z+0.4 r7  12:0.066/0.059 z+0.4 r6
+      set {1,3,6,10}    real 0.274  shuffled median 0.190 max 0.371  z +0.9  shuffled >= real 3/19
+      set {16,14,11,7}  real 0.087  shuffled median 0.186 max 0.311  z -1.8  shuffled >= real 19/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.28  or 0.15  ok 0.24  ot 0.12  od 0.13  oe 0.03  oy 0.01   o-pairs 19% of all
+      shift  1 carried by ol 42%, ye 12%, ld 12%, dr 11%
+      shift  3 carried by or 42%, el 15%, rk 15%, yo 15%
+      shift  6 carried by ok 81%, yr 5%, fy 5%, df 5%
+      shift 10 carried by ot 84%, ep 6%, ef 4%, mo 2%
+  (B1) k=1 n    16167  T_k= 1: real 0.373 median 0.036 z +5.9 (0/19 >=)   top 1:0.373 z+5.9  0:0.220 z+0.0  6:0.064 z+0.0
+  (B1) k=2 n    12504  T_k= 3: real 0.281 median 0.029 z +7.0 (0/19 >=)   top 3:0.281 z+7.0  0:0.202 z+0.0  15:0.104 z+2.1
+  (B1) k=3 n    10744  T_k= 6: real 0.252 median 0.043 z +5.8 (0/19 >=)   top 6:0.252 z+5.8  0:0.131 z+0.0  15:0.106 z+1.4
+  (B1) k=4 n     8318  T_k=10: real 0.293 median 0.041 z +5.4 (0/19 >=)   top 10:0.293 z+5.4  0:0.108 z+0.0  16:0.094 z+1.0
+  (B2) k=1 n    26465  T_k= 1: real 0.236 median 0.045 z +5.4 (0/19 >=)   top 1:0.236 z+5.4  0:0.155 z+0.0  3:0.125 z+1.3
+  (B2) k=2 n    18445  T_k= 3: real 0.125 median 0.033 z +2.6 (1/19 >=)   top 15:0.165 z+3.8  0:0.158 z+0.0  3:0.125 z+2.6
+  (B2) k=3 n    13121  T_k= 6: real 0.096 median 0.042 z +1.0 (3/19 >=)   top 15:0.194 z+3.4  0:0.106 z+0.0  6:0.096 z+1.0
+  (B2) k=4 n     8297  T_k=10: real 0.121 median 0.040 z +1.4 (2/19 >=)   top 10:0.121 z+1.4  0:0.119 z+0.0  14:0.118 z+1.7
+  (L1) k=1 n     2136  T_k= 1: real 0.436 median 0.038 z +5.9 (0/19 >=)   top 1:0.436 z+5.9  0:0.168 z+0.0  9:0.058 z+0.0
+  (L1) k=2 n     2000  T_k= 3: real 0.260 median 0.038 z +5.4 (0/19 >=)   top 3:0.260 z+5.4  0:0.136 z+0.0  15:0.115 z+2.0
+  (L1) k=3 n     2080  T_k= 6: real 0.198 median 0.042 z +4.9 (0/19 >=)   top 6:0.198 z+4.9  15:0.142 z+2.2  1:0.095 z+0.8
+  (L1) k=4 n     2084  T_k=10: real 0.188 median 0.047 z +4.1 (0/19 >=)   top 10:0.188 z+4.1  0:0.117 z+0.0  15:0.109 z+1.8
+  (L2) k=1 n     3970  T_k= 1: real 0.057 median 0.065 z -0.2 (10/19 >=)   top 0:0.147 z+0.0  15:0.085 z+1.4  2:0.068 z+0.6
+  (L2) k=2 n     3758  T_k= 3: real 0.058 median 0.049 z +0.4 (8/19 >=)   top 0:0.145 z+0.0  15:0.090 z+1.7  2:0.071 z+0.8
+  (L2) k=3 n     3427  T_k= 6: real 0.040 median 0.049 z -0.6 (13/19 >=)   top 0:0.144 z+0.0  2:0.080 z+1.2  15:0.080 z+1.3
+  (L2) k=4 n     3016  T_k=10: real 0.056 median 0.046 z +0.3 (7/19 >=)   top 0:0.150 z+0.0  15:0.086 z+1.6  2:0.077 z+1.3
+
+plant_pairs D o2 l2 d13 r9 k13 m4 f12 p5 t9 y9 e9 #9
+  (A) 66701 on-row pairs, 43545 of 110246 with an off-row glyph (39%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.187/0.187 z+0.0 r19   9:0.166/0.043 z+2.9 r0  13:0.130/0.064 z+2.3 r1   2:0.095/0.076 z+0.9 r3  12:0.087/0.044 z+1.2 r2   4:0.053/0.058 z-0.1 r10
+      set {1,3,6,10}    real 0.132  shuffled median 0.210 max 0.351  z -1.0  shuffled >= real 16/19
+      set {16,14,11,7}  real 0.078  shuffled median 0.178 max 0.332  z -1.4  shuffled >= real 17/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 8
+      after o (share of on-row pairs o -> x): ol 0.23  or 0.11  ok 0.25  ot 0.14  od 0.18  oe 0.04  oy 0.01   o-pairs 16% of all
+      shift  1 carried by ol 86%, ld 6%, ye 3%, dr 2%
+      shift  3 carried by or 90%, el 3%, rk 3%, yo 2%
+      shift  6 carried by ok 93%, yr 2%, py 2%, lm 1%
+      shift 10 carried by ot 84%, ep 7%, ef 3%, tr 2%
+  (B1) k=1 n    18126  T_k= 1: real 0.051 median 0.039 z +0.1 (9/19 >=)   top 0:0.199 z+0.0  9:0.184 z+4.3  13:0.127 z+2.4
+  (B1) k=2 n    13025  T_k= 3: real 0.009 median 0.022 z -1.0 (16/19 >=)   top 5:0.192 z+2.6  0:0.191 z+0.0  15:0.152 z+1.8
+  (B1) k=3 n    10700  T_k= 6: real 0.007 median 0.043 z -1.1 (18/19 >=)   top 1:0.150 z+1.5  0:0.134 z+0.0  15:0.102 z+0.8
+  (B1) k=4 n     6645  T_k=10: real 0.074 median 0.041 z +0.3 (3/19 >=)   top 0:0.138 z+0.0  16:0.119 z+1.5  1:0.099 z+0.6
+  (B2) k=1 n    26031  T_k= 1: real 0.042 median 0.036 z -0.1 (9/19 >=)   top 9:0.196 z+4.0  0:0.158 z+0.0  13:0.116 z+1.8
+  (B2) k=2 n    17477  T_k= 3: real 0.015 median 0.026 z -0.9 (14/19 >=)   top 5:0.246 z+2.5  15:0.187 z+2.1  0:0.167 z+0.0
+  (B2) k=3 n    13274  T_k= 6: real 0.008 median 0.038 z -0.8 (17/19 >=)   top 1:0.208 z+2.0  15:0.155 z+1.5  0:0.108 z+0.0
+  (B2) k=4 n     8572  T_k=10: real 0.124 median 0.035 z +1.4 (2/19 >=)   top 14:0.144 z+1.9  10:0.124 z+1.4  0:0.118 z+0.0
+  (L1) k=1 n     2382  T_k= 1: real 0.073 median 0.037 z +0.4 (6/19 >=)   top 9:0.211 z+4.8  0:0.150 z+0.0  13:0.134 z+2.3
+  (L1) k=2 n     2051  T_k= 3: real 0.014 median 0.035 z -1.0 (15/19 >=)   top 15:0.168 z+2.3  5:0.154 z+1.8  0:0.126 z+0.0
+  (L1) k=3 n     2113  T_k= 6: real 0.021 median 0.035 z -0.8 (17/19 >=)   top 1:0.181 z+2.2  15:0.133 z+1.2  5:0.089 z+0.4
+  (L1) k=4 n     1872  T_k=10: real 0.063 median 0.052 z +0.2 (5/19 >=)   top 0:0.120 z+0.0  15:0.116 z+1.8  1:0.093 z+0.8
+  (L2) k=1 n     3892  T_k= 1: real 0.068 median 0.059 z +0.3 (6/19 >=)   top 0:0.132 z+0.0  15:0.089 z+1.7  3:0.072 z+1.7
+  (L2) k=2 n     3667  T_k= 3: real 0.064 median 0.049 z +1.1 (2/19 >=)   top 0:0.140 z+0.0  15:0.086 z+1.8  3:0.064 z+1.1
+  (L2) k=3 n     3365  T_k= 6: real 0.048 median 0.055 z -0.5 (14/19 >=)   top 0:0.142 z+0.0  3:0.075 z+1.8  2:0.071 z+1.0
+  (L2) k=4 n     2950  T_k=10: real 0.048 median 0.049 z -0.1 (10/19 >=)   top 0:0.146 z+0.0  3:0.081 z+2.0  15:0.076 z+1.4
+
+== manuscript ==
+
+clean h1
+  (A) 28016 on-row pairs, 5661 of 33677 with an off-row glyph (17%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.262/0.262 z+0.0 r19   2:0.154/0.043 z+2.1 r1   1:0.076/0.035 z+0.6 r5  16:0.067/0.031 z+0.2 r5   9:0.060/0.027 z+0.4 r3  12:0.055/0.044 z+0.1 r8
+      set {1,3,6,10}    real 0.201  shuffled median 0.174 max 0.391  z +0.0  shuffled >= real 7/19
+      set {16,14,11,7}  real 0.121  shuffled median 0.154 max 0.303  z -0.7  shuffled >= real 13/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.29  or 0.19  ok 0.17  ot 0.12  od 0.13  oe 0.05  oy 0.01   o-pairs 24% of all
+      shift  1 carried by ol 91%, ld 6%, ye 2%, dr 0%
+      shift  3 carried by or 98%, yo 1%, el 1%, rk 0%
+      shift  6 carried by ok 96%, py 3%, fy 1%, dp 0%
+      shift 10 carried by ot 86%, ep 10%, ef 3%, tr 1%
+  (B1) k=1 n     6939  T_k= 1: real 0.043 median 0.037 z +0.4 (7/19 >=)   top 0:0.397 z+0.0  9:0.077 z+1.8  6:0.076 z+0.9
+  (B1) k=2 n     6014  T_k= 3: real 0.017 median 0.028 z -0.5 (14/19 >=)   top 0:0.247 z+0.0  2:0.197 z+2.9  15:0.113 z+2.3
+  (B1) k=3 n     5221  T_k= 6: real 0.007 median 0.047 z -1.0 (18/19 >=)   top 2:0.165 z+2.6  0:0.148 z+0.0  15:0.115 z+1.7
+  (B1) k=4 n     3379  T_k=10: real 0.015 median 0.041 z -1.0 (15/19 >=)   top 0:0.202 z+0.0  3:0.112 z+1.7  16:0.106 z+1.8
+  (B2) k=1 n     8357  T_k= 1: real 0.040 median 0.034 z +0.2 (7/19 >=)   top 0:0.365 z+0.0  6:0.118 z+1.4  10:0.086 z+1.5
+  (B2) k=2 n     7174  T_k= 3: real 0.015 median 0.025 z -0.5 (13/19 >=)   top 0:0.234 z+0.0  2:0.192 z+3.0  15:0.167 z+3.0
+  (B2) k=3 n     6010  T_k= 6: real 0.009 median 0.046 z -0.9 (18/19 >=)   top 15:0.170 z+2.5  0:0.139 z+0.0  2:0.136 z+2.4
+  (B2) k=4 n     3865  T_k=10: real 0.014 median 0.037 z -0.9 (15/19 >=)   top 0:0.215 z+0.0  14:0.100 z+2.4  16:0.099 z+1.4
+  (L1) k=1 n     1184  T_k= 1: real 0.073 median 0.041 z +0.8 (4/19 >=)   top 0:0.311 z+0.0  6:0.093 z+0.9  13:0.088 z+1.7
+  (L1) k=2 n     1190  T_k= 3: real 0.025 median 0.030 z -0.3 (11/19 >=)   top 15:0.208 z+3.2  2:0.208 z+2.3  0:0.139 z+0.0
+  (L1) k=3 n     1214  T_k= 6: real 0.016 median 0.032 z -0.6 (16/19 >=)   top 15:0.222 z+2.9  1:0.112 z+0.5  13:0.103 z+0.6
+  (L1) k=4 n     1145  T_k=10: real 0.018 median 0.026 z -0.6 (13/19 >=)   top 0:0.252 z+0.0  15:0.176 z+3.2  13:0.099 z+0.8
+  (L2) k=1 n     1691  T_k= 1: real 0.035 median 0.041 z -0.4 (10/19 >=)   top 0:0.252 z+0.0  15:0.201 z+3.7  2:0.103 z+2.2
+  (L2) k=2 n     1488  T_k= 3: real 0.030 median 0.047 z -0.4 (12/19 >=)   top 0:0.260 z+0.0  15:0.168 z+3.5  2:0.120 z+2.7
+  (L2) k=3 n     1260  T_k= 6: real 0.037 median 0.029 z -0.0 (6/19 >=)   top 0:0.253 z+0.0  15:0.150 z+3.0  2:0.140 z+3.1
+  (L2) k=4 n      978  T_k=10: real 0.033 median 0.019 z -0.2 (8/19 >=)   top 0:0.217 z+0.0  15:0.169 z+3.1  2:0.151 z+3.7
+
+clean h2
+  (A) 29653 on-row pairs, 7124 of 36777 with an off-row glyph (19%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.264/0.264 z+0.0 r19  12:0.127/0.036 z+1.6 r2   4:0.115/0.024 z+1.2 r4   6:0.068/0.025 z+0.3 r6   9:0.065/0.030 z+0.2 r5   1:0.064/0.029 z+0.7 r4
+      set {1,3,6,10}    real 0.185  shuffled median 0.176 max 0.391  z +0.1  shuffled >= real 8/19
+      set {16,14,11,7}  real 0.094  shuffled median 0.146 max 0.326  z -0.9  shuffled >= real 15/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.30  or 0.10  ok 0.34  ot 0.15  od 0.05  oe 0.02  oy 0.00   o-pairs 20% of all
+      shift  1 carried by ol 93%, ld 6%, ye 2%, dr 0%
+      shift  3 carried by or 96%, el 3%, rk 1%, yo 1%
+      shift  6 carried by ok 99%, py 1%, yr 0%, fy 0%
+      shift 10 carried by ot 91%, ep 5%, ef 3%, tr 0%
+  (B1) k=1 n     6408  T_k= 1: real 0.145 median 0.025 z +1.8 (2/19 >=)   top 0:0.296 z+0.0  1:0.145 z+1.8  6:0.093 z+0.6
+  (B1) k=2 n     5001  T_k= 3: real 0.008 median 0.027 z -1.2 (17/19 >=)   top 0:0.337 z+0.0  15:0.152 z+3.1  14:0.076 z+0.6
+  (B1) k=3 n     4559  T_k= 6: real 0.006 median 0.030 z -0.8 (17/19 >=)   top 0:0.228 z+0.0  15:0.143 z+2.1  4:0.109 z+1.7
+  (B1) k=4 n     3679  T_k=10: real 0.006 median 0.041 z -0.9 (17/19 >=)   top 16:0.177 z+2.9  0:0.148 z+0.0  15:0.101 z+0.7
+  (B2) k=1 n     9022  T_k= 1: real 0.131 median 0.024 z +1.7 (2/19 >=)   top 0:0.246 z+0.0  6:0.214 z+1.7  1:0.131 z+1.7
+  (B2) k=2 n     6704  T_k= 3: real 0.007 median 0.022 z -1.1 (16/19 >=)   top 0:0.297 z+0.0  15:0.255 z+3.8  14:0.083 z+0.4
+  (B2) k=3 n     5816  T_k= 6: real 0.004 median 0.028 z -0.6 (17/19 >=)   top 15:0.220 z+2.7  0:0.163 z+0.0  2:0.122 z+3.3
+  (B2) k=4 n     4642  T_k=10: real 0.005 median 0.031 z -0.8 (17/19 >=)   top 16:0.165 z+1.8  14:0.160 z+2.4  2:0.127 z+1.1
+  (L1) k=1 n      689  T_k= 1: real 0.194 median 0.033 z +1.9 (2/19 >=)   top 0:0.232 z+0.0  1:0.194 z+1.9  9:0.119 z+1.1
+  (L1) k=2 n      663  T_k= 3: real 0.009 median 0.026 z -0.9 (15/19 >=)   top 0:0.241 z+0.0  15:0.186 z+2.9  1:0.149 z+1.5
+  (L1) k=3 n      757  T_k= 6: real 0.016 median 0.032 z -0.5 (18/19 >=)   top 15:0.231 z+2.7  1:0.140 z+0.8  13:0.112 z+0.3
+  (L1) k=4 n      737  T_k=10: real 0.011 median 0.037 z -0.8 (17/19 >=)   top 15:0.206 z+2.1  13:0.125 z+0.7  16:0.103 z+0.6
+  (L2) k=1 n     1183  T_k= 1: real 0.065 median 0.038 z -0.0 (6/19 >=)   top 0:0.256 z+0.0  15:0.186 z+3.8  2:0.139 z+2.9
+  (L2) k=2 n     1153  T_k= 3: real 0.049 median 0.016 z +0.3 (4/19 >=)   top 0:0.293 z+0.0  15:0.190 z+4.5  2:0.147 z+3.0
+  (L2) k=3 n     1085  T_k= 6: real 0.016 median 0.027 z -0.6 (14/19 >=)   top 0:0.328 z+0.0  15:0.167 z+4.1  2:0.145 z+3.4
+  (L2) k=4 n      987  T_k=10: real 0.014 median 0.025 z -0.6 (14/19 >=)   top 0:0.312 z+0.0  15:0.168 z+4.3  2:0.147 z+3.5
+
+clean h3
+  (A) 31751 on-row pairs, 8315 of 40066 with an off-row glyph (21%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.297/0.297 z+0.0 r19   4:0.090/0.020 z+1.0 r4  12:0.089/0.050 z+1.0 r4   9:0.071/0.026 z+0.6 r5   2:0.070/0.034 z+0.3 r6   6:0.070/0.021 z+0.4 r5
+      set {1,3,6,10}    real 0.173  shuffled median 0.166 max 0.380  z -0.1  shuffled >= real 9/19
+      set {16,14,11,7}  real 0.098  shuffled median 0.141 max 0.315  z -0.7  shuffled >= real 15/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.18  or 0.08  ok 0.34  ot 0.21  od 0.10  oe 0.03  oy 0.00   o-pairs 20% of all
+      shift  1 carried by ol 93%, ld 4%, ye 3%, dr 0%
+      shift  3 carried by or 92%, el 5%, rk 2%, yo 1%
+      shift  6 carried by ok 98%, py 1%, fy 0%, yr 0%
+      shift 10 carried by ot 94%, ep 4%, ef 1%, tr 0%
+  (B1) k=1 n     7135  T_k= 1: real 0.072 median 0.021 z +0.5 (6/19 >=)   top 0:0.331 z+0.0  10:0.124 z+2.2  6:0.121 z+1.4
+  (B1) k=2 n     5601  T_k= 3: real 0.009 median 0.024 z -0.9 (15/19 >=)   top 0:0.311 z+0.0  15:0.198 z+3.5  14:0.087 z+0.6
+  (B1) k=3 n     5118  T_k= 6: real 0.004 median 0.025 z -0.7 (18/19 >=)   top 0:0.185 z+0.0  15:0.185 z+2.6  2:0.113 z+3.0
+  (B1) k=4 n     3987  T_k=10: real 0.008 median 0.046 z -1.1 (17/19 >=)   top 0:0.135 z+0.0  16:0.133 z+1.8  14:0.120 z+2.1
+  (B2) k=1 n     9523  T_k= 1: real 0.061 median 0.023 z +0.4 (6/19 >=)   top 0:0.276 z+0.0  6:0.213 z+1.9  10:0.135 z+2.4
+  (B2) k=2 n     7261  T_k= 3: real 0.008 median 0.020 z -0.9 (14/19 >=)   top 15:0.295 z+3.8  0:0.271 z+0.0  14:0.085 z+0.3
+  (B2) k=3 n     6309  T_k= 6: real 0.004 median 0.021 z -0.5 (17/19 >=)   top 15:0.274 z+3.2  0:0.148 z+0.0  2:0.115 z+3.6
+  (B2) k=4 n     4894  T_k=10: real 0.007 median 0.039 z -0.9 (17/19 >=)   top 14:0.165 z+2.4  15:0.136 z+1.5  2:0.133 z+1.5
+  (L1) k=1 n      656  T_k= 1: real 0.184 median 0.044 z +2.4 (2/19 >=)   top 0:0.280 z+0.0  1:0.184 z+2.4  9:0.120 z+1.5
+  (L1) k=2 n      658  T_k= 3: real 0.008 median 0.017 z -0.8 (14/19 >=)   top 0:0.240 z+0.0  15:0.176 z+2.3  1:0.166 z+1.6
+  (L1) k=3 n      757  T_k= 6: real 0.013 median 0.025 z -0.5 (16/19 >=)   top 15:0.218 z+2.6  1:0.140 z+0.9  13:0.135 z+0.8
+  (L1) k=4 n      737  T_k=10: real 0.020 median 0.037 z -0.6 (16/19 >=)   top 15:0.202 z+2.7  13:0.137 z+0.9  1:0.088 z+0.2
+  (L2) k=1 n     1013  T_k= 1: real 0.086 median 0.036 z +0.4 (6/19 >=)   top 0:0.217 z+0.0  15:0.157 z+3.6  2:0.143 z+2.3
+  (L2) k=2 n     1019  T_k= 3: real 0.076 median 0.024 z +0.8 (3/19 >=)   top 0:0.256 z+0.0  15:0.161 z+4.2  2:0.138 z+2.7
+  (L2) k=3 n     1001  T_k= 6: real 0.016 median 0.023 z -0.6 (14/19 >=)   top 0:0.264 z+0.0  15:0.153 z+3.8  2:0.152 z+2.8
+  (L2) k=4 n      974  T_k=10: real 0.015 median 0.037 z -0.8 (15/19 >=)   top 0:0.234 z+0.0  2:0.163 z+2.9  15:0.153 z+4.0
+
+careful h1
+  (A) 27083 on-row pairs, 5210 of 32293 with an off-row glyph (16%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.270/0.270 z+0.0 r19   2:0.155/0.039 z+2.1 r1   1:0.073/0.033 z+0.5 r6  16:0.066/0.029 z+0.2 r5   9:0.060/0.023 z+0.4 r4  12:0.055/0.040 z+0.1 r8
+      set {1,3,6,10}    real 0.199  shuffled median 0.169 max 0.393  z +0.0  shuffled >= real 7/19
+      set {16,14,11,7}  real 0.116  shuffled median 0.149 max 0.299  z -0.7  shuffled >= real 12/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.30  or 0.19  ok 0.18  ot 0.12  od 0.12  oe 0.04  oy 0.01   o-pairs 24% of all
+      shift  1 carried by ol 98%, ye 1%, ld 1%, dr 0%
+      shift  3 carried by or 99%, el 1%, yo 0%, rk 0%
+      shift  6 carried by ok 96%, py 3%, fy 1%, dp 0%
+      shift 10 carried by ot 86%, ep 10%, ef 3%, tr 1%
+  (B1) k=1 n     7559  T_k= 1: real 0.047 median 0.036 z +0.6 (5/19 >=)   top 0:0.396 z+0.0  9:0.076 z+1.6  6:0.071 z+0.8
+  (B1) k=2 n     6198  T_k= 3: real 0.016 median 0.025 z -0.5 (14/19 >=)   top 0:0.246 z+0.0  2:0.194 z+2.8  15:0.101 z+1.8
+  (B1) k=3 n     5160  T_k= 6: real 0.008 median 0.044 z -1.0 (18/19 >=)   top 2:0.167 z+2.6  0:0.147 z+0.0  15:0.107 z+1.4
+  (B1) k=4 n     2899  T_k=10: real 0.016 median 0.036 z -0.9 (15/19 >=)   top 0:0.187 z+0.0  3:0.126 z+1.7  16:0.124 z+2.3
+  (B2) k=1 n     8925  T_k= 1: real 0.043 median 0.033 z +0.3 (6/19 >=)   top 0:0.368 z+0.0  6:0.111 z+1.3  10:0.081 z+1.4
+  (B2) k=2 n     7320  T_k= 3: real 0.014 median 0.021 z -0.5 (14/19 >=)   top 0:0.234 z+0.0  2:0.190 z+2.9  15:0.157 z+2.7
+  (B2) k=3 n     5864  T_k= 6: real 0.009 median 0.042 z -0.9 (18/19 >=)   top 15:0.162 z+2.2  2:0.139 z+2.4  0:0.139 z+0.0
+  (B2) k=4 n     3334  T_k=10: real 0.014 median 0.035 z -0.9 (15/19 >=)   top 0:0.201 z+0.0  16:0.114 z+1.7  3:0.110 z+1.6
+
+careful h2
+  (A) 28354 on-row pairs, 6441 of 34795 with an off-row glyph (19%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.275/0.275 z+0.0 r19  12:0.130/0.026 z+1.6 r2   4:0.120/0.020 z+1.2 r4   6:0.070/0.026 z+0.3 r6   9:0.066/0.021 z+0.2 r6   1:0.063/0.030 z+0.8 r4
+      set {1,3,6,10}    real 0.188  shuffled median 0.182 max 0.392  z +0.1  shuffled >= real 8/19
+      set {16,14,11,7}  real 0.078  shuffled median 0.145 max 0.334  z -1.0  shuffled >= real 16/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.31  or 0.10  ok 0.34  ot 0.15  od 0.05  oe 0.02  oy 0.00   o-pairs 20% of all
+      shift  1 carried by ol 98%, ye 1%, ld 1%, dr 0%
+      shift  3 carried by or 96%, el 3%, rk 1%
+      shift  6 carried by ok 99%, py 1%, fy 0%, yr 0%
+      shift 10 carried by ot 91%, ep 5%, ef 3%, tr 0%
+  (B1) k=1 n     7145  T_k= 1: real 0.142 median 0.022 z +1.8 (3/19 >=)   top 0:0.325 z+0.0  1:0.142 z+1.8  6:0.084 z+0.5
+  (B1) k=2 n     4905  T_k= 3: real 0.006 median 0.024 z -1.1 (14/19 >=)   top 0:0.392 z+0.0  15:0.126 z+2.7  4:0.064 z+0.9
+  (B1) k=3 n     4446  T_k= 6: real 0.004 median 0.021 z -0.8 (17/19 >=)   top 0:0.254 z+0.0  4:0.152 z+2.7  15:0.091 z+0.9
+  (B1) k=4 n     3339  T_k=10: real 0.006 median 0.025 z -0.8 (16/19 >=)   top 16:0.243 z+3.9  0:0.156 z+0.0  4:0.127 z+2.4
+  (B2) k=1 n     9665  T_k= 1: real 0.129 median 0.017 z +1.7 (3/19 >=)   top 0:0.276 z+0.0  6:0.201 z+1.6  1:0.129 z+1.7
+  (B2) k=2 n     6468  T_k= 3: real 0.006 median 0.020 z -1.1 (15/19 >=)   top 0:0.346 z+0.0  15:0.235 z+3.6  14:0.055 z+0.1
+  (B2) k=3 n     5598  T_k= 6: real 0.004 median 0.025 z -0.7 (18/19 >=)   top 0:0.181 z+0.0  15:0.169 z+1.9  4:0.148 z+2.6
+  (B2) k=4 n     4208  T_k=10: real 0.004 median 0.022 z -0.8 (16/19 >=)   top 16:0.222 z+2.7  14:0.155 z+2.7  2:0.122 z+0.8
+
+careful h3
+  (A) 30399 on-row pairs, 7098 of 37497 with an off-row glyph (19%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.308/0.308 z+0.0 r19   4:0.093/0.016 z+1.0 r4  12:0.092/0.052 z+1.0 r3   9:0.072/0.021 z+0.6 r5   6:0.071/0.021 z+0.4 r5   2:0.070/0.035 z+0.4 r7
+      set {1,3,6,10}    real 0.176  shuffled median 0.159 max 0.377  z -0.0  shuffled >= real 9/19
+      set {16,14,11,7}  real 0.087  shuffled median 0.136 max 0.322  z -0.8  shuffled >= real 15/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.19  or 0.08  ok 0.34  ot 0.21  od 0.09  oe 0.03  oy 0.00   o-pairs 21% of all
+      shift  1 carried by ol 96%, ye 3%, ld 1%, dr 0%
+      shift  3 carried by or 93%, el 5%, rk 1%, yo 0%
+      shift  6 carried by ok 98%, py 1%, fy 0%, dp 0%
+      shift 10 carried by ot 94%, ep 4%, ef 1%, tr 0%
+  (B1) k=1 n     7635  T_k= 1: real 0.076 median 0.019 z +0.9 (5/19 >=)   top 0:0.357 z+0.0  10:0.117 z+1.7  6:0.114 z+1.3
+  (B1) k=2 n     5627  T_k= 3: real 0.007 median 0.025 z -0.8 (14/19 >=)   top 0:0.345 z+0.0  15:0.184 z+3.4  9:0.079 z+0.7
+  (B1) k=3 n     5042  T_k= 6: real 0.004 median 0.023 z -0.7 (18/19 >=)   top 0:0.199 z+0.0  15:0.156 z+2.1  4:0.116 z+1.9
+  (B1) k=4 n     3558  T_k=10: real 0.009 median 0.025 z -0.9 (16/19 >=)   top 16:0.175 z+2.8  0:0.138 z+0.0  14:0.103 z+1.8
+  (B2) k=1 n     9876  T_k= 1: real 0.063 median 0.021 z +0.6 (5/19 >=)   top 0:0.303 z+0.0  6:0.206 z+1.9  10:0.131 z+2.0
+  (B2) k=2 n     7170  T_k= 3: real 0.007 median 0.019 z -0.8 (13/19 >=)   top 0:0.299 z+0.0  15:0.286 z+3.8  2:0.065 z+1.3
+  (B2) k=3 n     6189  T_k= 6: real 0.004 median 0.020 z -0.6 (17/19 >=)   top 15:0.249 z+2.9  0:0.159 z+0.0  2:0.116 z+3.0
+  (B2) k=4 n     4423  T_k=10: real 0.008 median 0.021 z -0.7 (16/19 >=)   top 14:0.158 z+2.2  16:0.153 z+1.6  2:0.136 z+1.2
+
+loose h1
+  (A) 26531 on-row pairs, 5239 of 31770 with an off-row glyph (16%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.275/0.275 z+0.0 r19   2:0.137/0.035 z+1.8 r2   1:0.076/0.034 z+0.7 r6  16:0.067/0.030 z+0.2 r5   9:0.062/0.025 z+0.5 r3  12:0.055/0.037 z+0.1 r8
+      set {1,3,6,10}    real 0.206  shuffled median 0.167 max 0.384  z +0.1  shuffled >= real 7/19
+      set {16,14,11,7}  real 0.117  shuffled median 0.148 max 0.301  z -0.7  shuffled >= real 12/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.30  or 0.19  ok 0.18  ot 0.13  od 0.09  oe 0.05  oy 0.01   o-pairs 24% of all
+      shift  1 carried by ol 97%, ye 2%, ld 1%, dr 0%
+      shift  3 carried by or 98%, el 1%, yo 0%, rk 0%
+      shift  6 carried by ok 97%, py 2%, fy 1%, dp 0%
+      shift 10 carried by ot 87%, ep 9%, ef 3%, tr 1%
+  (B1) k=1 n     7855  T_k= 1: real 0.044 median 0.039 z +0.3 (6/19 >=)   top 0:0.371 z+0.0  6:0.091 z+1.1  9:0.076 z+1.5
+  (B1) k=2 n     6233  T_k= 3: real 0.018 median 0.023 z -0.5 (13/19 >=)   top 0:0.252 z+0.0  2:0.144 z+2.2  15:0.139 z+2.6
+  (B1) k=3 n     4896  T_k= 6: real 0.011 median 0.028 z -0.9 (18/19 >=)   top 2:0.158 z+2.4  0:0.151 z+0.0  15:0.142 z+1.9
+  (B1) k=4 n     2833  T_k=10: real 0.014 median 0.034 z -0.9 (15/19 >=)   top 0:0.173 z+0.0  3:0.133 z+2.2  14:0.109 z+2.9
+  (B2) k=1 n     9190  T_k= 1: real 0.041 median 0.034 z +0.1 (7/19 >=)   top 0:0.349 z+0.0  6:0.127 z+1.5  10:0.094 z+1.7
+  (B2) k=2 n     7278  T_k= 3: real 0.016 median 0.020 z -0.5 (12/19 >=)   top 0:0.241 z+0.0  15:0.190 z+3.1  2:0.146 z+2.4
+  (B2) k=3 n     5595  T_k= 6: real 0.012 median 0.028 z -0.8 (16/19 >=)   top 15:0.193 z+2.6  0:0.142 z+0.0  2:0.133 z+2.3
+  (B2) k=4 n     3244  T_k=10: real 0.013 median 0.033 z -0.9 (15/19 >=)   top 0:0.188 z+0.0  14:0.151 z+3.3  3:0.116 z+2.1
+
+loose h2
+  (A) 27790 on-row pairs, 6572 of 34362 with an off-row glyph (19%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.277/0.277 z+0.0 r19  12:0.130/0.024 z+1.6 r1   4:0.117/0.020 z+1.2 r4   6:0.072/0.027 z+0.3 r6   9:0.068/0.022 z+0.3 r6   1:0.065/0.022 z+0.8 r4
+      set {1,3,6,10}    real 0.192  shuffled median 0.175 max 0.390  z +0.2  shuffled >= real 8/19
+      set {16,14,11,7}  real 0.079  shuffled median 0.146 max 0.335  z -1.0  shuffled >= real 16/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.31  or 0.10  ok 0.35  ot 0.15  od 0.04  oe 0.02  oy 0.00   o-pairs 21% of all
+      shift  1 carried by ol 98%, ye 2%, ld 1%, dr 0%
+      shift  3 carried by or 96%, el 3%, rk 1%
+      shift  6 carried by ok 99%, py 1%, yr 0%, fy 0%
+      shift 10 carried by ot 94%, ep 4%, ef 2%, tr 0%
+  (B1) k=1 n     7457  T_k= 1: real 0.134 median 0.023 z +1.7 (3/19 >=)   top 0:0.316 z+0.0  1:0.134 z+1.7  6:0.086 z+0.6
+  (B1) k=2 n     5052  T_k= 3: real 0.007 median 0.025 z -1.1 (14/19 >=)   top 0:0.388 z+0.0  15:0.127 z+2.7  9:0.061 z+0.5
+  (B1) k=3 n     4360  T_k= 6: real 0.005 median 0.018 z -0.8 (17/19 >=)   top 0:0.253 z+0.0  4:0.143 z+2.5  16:0.101 z+1.7
+  (B1) k=4 n     3125  T_k=10: real 0.003 median 0.028 z -0.9 (17/19 >=)   top 16:0.245 z+3.9  0:0.147 z+0.0  4:0.126 z+2.2
+  (B2) k=1 n     9945  T_k= 1: real 0.124 median 0.020 z +1.7 (3/19 >=)   top 0:0.270 z+0.0  6:0.199 z+1.6  1:0.124 z+1.7
+  (B2) k=2 n     6556  T_k= 3: real 0.006 median 0.021 z -1.0 (14/19 >=)   top 0:0.345 z+0.0  15:0.236 z+3.6  14:0.056 z+0.1
+  (B2) k=3 n     5428  T_k= 6: real 0.005 median 0.026 z -0.7 (17/19 >=)   top 0:0.180 z+0.0  15:0.171 z+1.9  4:0.140 z+2.5
+  (B2) k=4 n     3957  T_k=10: real 0.003 median 0.022 z -0.8 (17/19 >=)   top 16:0.222 z+2.6  14:0.170 z+2.9  2:0.129 z+0.8
+
+loose h3
+  (A) 29576 on-row pairs, 7307 of 36883 with an off-row glyph (20%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.314/0.314 z+0.0 r19  12:0.093/0.049 z+1.1 r3   4:0.086/0.015 z+0.9 r4   9:0.075/0.018 z+0.7 r4   6:0.074/0.022 z+0.5 r5  16:0.063/0.021 z+0.5 r5
+      set {1,3,6,10}    real 0.183  shuffled median 0.148 max 0.369  z +0.1  shuffled >= real 9/19
+      set {16,14,11,7}  real 0.089  shuffled median 0.139 max 0.327  z -0.8  shuffled >= real 15/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.19  or 0.08  ok 0.35  ot 0.22  od 0.07  oe 0.03  oy 0.00   o-pairs 21% of all
+      shift  1 carried by ol 96%, ye 3%, ld 1%, dr 0%
+      shift  3 carried by or 93%, el 5%, rk 1%, yo 1%
+      shift  6 carried by ok 98%, py 1%, fy 0%, yr 0%
+      shift 10 carried by ot 96%, ep 3%, ef 1%, tr 0%
+  (B1) k=1 n     8061  T_k= 1: real 0.069 median 0.022 z +0.8 (5/19 >=)   top 0:0.348 z+0.0  6:0.124 z+1.5  10:0.117 z+1.7
+  (B1) k=2 n     5742  T_k= 3: real 0.008 median 0.024 z -0.9 (14/19 >=)   top 0:0.343 z+0.0  15:0.199 z+3.4  9:0.078 z+0.7
+  (B1) k=3 n     4734  T_k= 6: real 0.005 median 0.022 z -0.7 (19/19 >=)   top 0:0.208 z+0.0  15:0.172 z+2.2  2:0.106 z+2.1
+  (B1) k=4 n     3364  T_k=10: real 0.006 median 0.029 z -0.9 (16/19 >=)   top 16:0.178 z+2.6  14:0.126 z+2.2  0:0.123 z+0.0
+  (B2) k=1 n    10255  T_k= 1: real 0.059 median 0.022 z +0.5 (5/19 >=)   top 0:0.299 z+0.0  6:0.212 z+1.9  10:0.132 z+2.0
+  (B2) k=2 n     7214  T_k= 3: real 0.007 median 0.021 z -0.8 (13/19 >=)   top 0:0.301 z+0.0  15:0.298 z+3.8  9:0.063 z+0.3
+  (B2) k=3 n     5797  T_k= 6: real 0.005 median 0.021 z -0.5 (18/19 >=)   top 15:0.265 z+2.9  0:0.164 z+0.0  2:0.112 z+2.8
+  (B2) k=4 n     4197  T_k=10: real 0.005 median 0.023 z -0.8 (16/19 >=)   top 14:0.180 z+2.5  16:0.155 z+1.5  2:0.143 z+1.1
+
+standing h1
+  (A) 27045 on-row pairs, 5381 of 32426 with an off-row glyph (17%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.270/0.270 z+0.0 r19   2:0.151/0.038 z+2.0 r1   1:0.076/0.034 z+0.6 r6  16:0.067/0.028 z+0.2 r5   9:0.059/0.024 z+0.4 r3  12:0.055/0.038 z+0.1 r8
+      set {1,3,6,10}    real 0.203  shuffled median 0.172 max 0.393  z +0.1  shuffled >= real 7/19
+      set {16,14,11,7}  real 0.117  shuffled median 0.149 max 0.301  z -0.7  shuffled >= real 12/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.30  or 0.19  ok 0.18  ot 0.13  od 0.11  oe 0.04  oy 0.01   o-pairs 24% of all
+      shift  1 carried by ol 95%, ld 3%, ye 1%, dr 0%
+      shift  3 carried by or 99%, el 1%, yo 0%, rk 0%
+      shift  6 carried by ok 96%, py 3%, fy 1%, dp 0%
+      shift 10 carried by ot 86%, ep 10%, ef 3%, tr 1%
+  (B1) k=1 n     7472  T_k= 1: real 0.043 median 0.036 z +0.5 (8/19 >=)   top 0:0.398 z+0.0  6:0.080 z+1.0  9:0.074 z+1.6
+  (B1) k=2 n     6176  T_k= 3: real 0.015 median 0.027 z -0.5 (14/19 >=)   top 0:0.252 z+0.0  2:0.191 z+2.9  15:0.110 z+2.1
+  (B1) k=3 n     5119  T_k= 6: real 0.008 median 0.043 z -1.0 (18/19 >=)   top 2:0.168 z+2.7  0:0.152 z+0.0  15:0.115 z+1.6
+  (B1) k=4 n     3031  T_k=10: real 0.015 median 0.038 z -0.9 (15/19 >=)   top 0:0.193 z+0.0  3:0.121 z+1.7  16:0.120 z+2.2
+  (B2) k=1 n     8822  T_k= 1: real 0.040 median 0.033 z +0.2 (8/19 >=)   top 0:0.370 z+0.0  6:0.119 z+1.4  10:0.085 z+1.5
+  (B2) k=2 n     7267  T_k= 3: real 0.014 median 0.024 z -0.5 (14/19 >=)   top 0:0.238 z+0.0  2:0.188 z+3.0  15:0.164 z+2.9
+  (B2) k=3 n     5839  T_k= 6: real 0.009 median 0.042 z -0.9 (17/19 >=)   top 15:0.168 z+2.4  0:0.144 z+0.0  2:0.139 z+2.5
+  (B2) k=4 n     3453  T_k=10: real 0.014 median 0.034 z -0.9 (15/19 >=)   top 0:0.206 z+0.0  14:0.111 z+2.7  16:0.110 z+1.7
+
+standing h2
+  (A) 28896 on-row pairs, 6743 of 35639 with an off-row glyph (19%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.269/0.269 z+0.0 r19  12:0.128/0.032 z+1.6 r2   4:0.116/0.022 z+1.2 r4   6:0.069/0.025 z+0.3 r6   9:0.065/0.026 z+0.2 r6   1:0.064/0.028 z+0.7 r4
+      set {1,3,6,10}    real 0.186  shuffled median 0.179 max 0.393  z +0.1  shuffled >= real 8/19
+      set {16,14,11,7}  real 0.089  shuffled median 0.142 max 0.329  z -0.9  shuffled >= real 15/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.31  or 0.10  ok 0.34  ot 0.15  od 0.05  oe 0.02  oy 0.00   o-pairs 20% of all
+      shift  1 carried by ol 96%, ld 3%, ye 1%, dr 0%
+      shift  3 carried by or 96%, el 3%, rk 1%
+      shift  6 carried by ok 99%, py 1%, fy 0%, yr 0%
+      shift 10 carried by ot 92%, ep 5%, ef 3%, tr 0%
+  (B1) k=1 n     6917  T_k= 1: real 0.140 median 0.027 z +1.7 (3/19 >=)   top 0:0.306 z+0.0  1:0.140 z+1.7  6:0.088 z+0.6
+  (B1) k=2 n     5134  T_k= 3: real 0.007 median 0.027 z -1.2 (17/19 >=)   top 0:0.350 z+0.0  15:0.142 z+3.0  14:0.070 z+0.6
+  (B1) k=3 n     4508  T_k= 6: real 0.004 median 0.029 z -0.8 (17/19 >=)   top 0:0.239 z+0.0  15:0.133 z+1.9  4:0.121 z+2.0
+  (B1) k=4 n     3498  T_k=10: real 0.005 median 0.039 z -1.0 (17/19 >=)   top 16:0.195 z+3.3  0:0.147 z+0.0  4:0.109 z+1.9
+  (B2) k=1 n     9418  T_k= 1: real 0.128 median 0.024 z +1.7 (3/19 >=)   top 0:0.258 z+0.0  6:0.207 z+1.7  1:0.128 z+1.7
+  (B2) k=2 n     6689  T_k= 3: real 0.006 median 0.022 z -1.2 (17/19 >=)   top 0:0.311 z+0.0  15:0.248 z+3.7  14:0.079 z+0.4
+  (B2) k=3 n     5654  T_k= 6: real 0.003 median 0.030 z -0.7 (17/19 >=)   top 15:0.206 z+2.5  0:0.173 z+0.0  2:0.123 z+3.2
+  (B2) k=4 n     4378  T_k=10: real 0.003 median 0.027 z -0.9 (17/19 >=)   top 16:0.181 z+2.1  14:0.163 z+2.5  2:0.127 z+1.0
+
+standing h3
+  (A) 30768 on-row pairs, 7653 of 38421 with an off-row glyph (20%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.304/0.304 z+0.0 r19   4:0.090/0.017 z+1.0 r4  12:0.090/0.051 z+1.0 r4   6:0.071/0.020 z+0.4 r5   9:0.071/0.022 z+0.6 r5   2:0.068/0.034 z+0.3 r7
+      set {1,3,6,10}    real 0.176  shuffled median 0.159 max 0.380  z -0.0  shuffled >= real 9/19
+      set {16,14,11,7}  real 0.093  shuffled median 0.139 max 0.318  z -0.7  shuffled >= real 15/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.19  or 0.08  ok 0.34  ot 0.21  od 0.09  oe 0.03  oy 0.00   o-pairs 20% of all
+      shift  1 carried by ol 96%, ld 2%, ye 2%, dr 0%
+      shift  3 carried by or 94%, el 5%, rk 1%, yo 0%
+      shift  6 carried by ok 98%, py 1%, fy 0%, dp 0%
+      shift 10 carried by ot 95%, ep 4%, ef 1%, tr 0%
+  (B1) k=1 n     7691  T_k= 1: real 0.072 median 0.020 z +0.7 (6/19 >=)   top 0:0.344 z+0.0  10:0.119 z+2.0  6:0.119 z+1.4
+  (B1) k=2 n     5730  T_k= 3: real 0.008 median 0.025 z -0.9 (17/19 >=)   top 0:0.328 z+0.0  15:0.193 z+3.4  14:0.069 z+0.4
+  (B1) k=3 n     4990  T_k= 6: real 0.003 median 0.023 z -0.7 (19/19 >=)   top 0:0.195 z+0.0  15:0.178 z+2.5  2:0.117 z+3.0
+  (B1) k=4 n     3673  T_k=10: real 0.007 median 0.045 z -1.1 (17/19 >=)   top 16:0.144 z+2.1  0:0.128 z+0.0  14:0.126 z+2.4
+  (B2) k=1 n     9928  T_k= 1: real 0.060 median 0.022 z +0.4 (5/19 >=)   top 0:0.292 z+0.0  6:0.210 z+1.9  10:0.133 z+2.2
+  (B2) k=2 n     7262  T_k= 3: real 0.007 median 0.021 z -0.9 (16/19 >=)   top 15:0.291 z+3.8  0:0.286 z+0.0  14:0.071 z+0.2
+  (B2) k=3 n     6135  T_k= 6: real 0.004 median 0.022 z -0.6 (17/19 >=)   top 15:0.267 z+3.1  0:0.156 z+0.0  2:0.119 z+3.5
+  (B2) k=4 n     4531  T_k=10: real 0.006 median 0.038 z -0.9 (17/19 >=)   top 14:0.173 z+2.5  2:0.135 z+1.3  16:0.128 z+1.1
+
+bucket h1
+  (A) 27756 on-row pairs, 5836 of 33592 with an off-row glyph (17%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.264/0.264 z+0.0 r19   2:0.150/0.040 z+2.1 r1   1:0.077/0.035 z+0.7 r5  16:0.068/0.031 z+0.2 r5   9:0.059/0.026 z+0.4 r3  12:0.055/0.041 z+0.1 r8
+      set {1,3,6,10}    real 0.203  shuffled median 0.175 max 0.388  z +0.1  shuffled >= real 7/19
+      set {16,14,11,7}  real 0.121  shuffled median 0.151 max 0.301  z -0.7  shuffled >= real 13/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.29  or 0.19  ok 0.18  ot 0.12  od 0.12  oe 0.05  oy 0.01   o-pairs 24% of all
+      shift  1 carried by ol 92%, ld 5%, ye 3%, dr 0%
+      shift  3 carried by or 98%, yo 1%, el 1%, rk 0%
+      shift  6 carried by ok 96%, py 3%, fy 1%, dp 0%
+      shift 10 carried by ot 86%, ep 10%, ef 3%, tr 1%
+  (B1) k=1 n     7230  T_k= 1: real 0.044 median 0.038 z +0.4 (7/19 >=)   top 0:0.375 z+0.0  6:0.082 z+1.0  9:0.075 z+1.6
+  (B1) k=2 n     6178  T_k= 3: real 0.017 median 0.029 z -0.5 (14/19 >=)   top 0:0.241 z+0.0  2:0.181 z+2.8  15:0.127 z+2.4
+  (B1) k=3 n     5167  T_k= 6: real 0.009 median 0.044 z -0.9 (18/19 >=)   top 2:0.155 z+2.5  0:0.147 z+0.0  15:0.135 z+2.0
+  (B1) k=4 n     3165  T_k=10: real 0.015 median 0.040 z -1.0 (16/19 >=)   top 0:0.194 z+0.0  3:0.119 z+2.0  16:0.111 z+1.9
+  (B2) k=1 n     8738  T_k= 1: real 0.040 median 0.037 z +0.1 (8/19 >=)   top 0:0.349 z+0.0  6:0.119 z+1.4  10:0.086 z+1.5
+  (B2) k=2 n     7414  T_k= 3: real 0.016 median 0.025 z -0.5 (14/19 >=)   top 0:0.228 z+0.0  15:0.180 z+3.1  2:0.179 z+2.9
+  (B2) k=3 n     5994  T_k= 6: real 0.012 median 0.042 z -0.8 (18/19 >=)   top 15:0.189 z+2.7  0:0.140 z+0.0  2:0.129 z+2.3
+  (B2) k=4 n     3662  T_k=10: real 0.013 median 0.038 z -0.9 (16/19 >=)   top 0:0.208 z+0.0  14:0.112 z+2.3  3:0.105 z+1.9
+
+bucket h2
+  (A) 29708 on-row pairs, 7147 of 36855 with an off-row glyph (19%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.263/0.263 z+0.0 r19  12:0.126/0.035 z+1.6 r1   4:0.113/0.024 z+1.1 r4   6:0.068/0.025 z+0.3 r6   1:0.065/0.029 z+0.8 r3   9:0.064/0.030 z+0.2 r6
+      set {1,3,6,10}    real 0.186  shuffled median 0.176 max 0.390  z +0.1  shuffled >= real 8/19
+      set {16,14,11,7}  real 0.099  shuffled median 0.149 max 0.324  z -0.8  shuffled >= real 14/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.30  or 0.10  ok 0.34  ot 0.15  od 0.05  oe 0.02  oy 0.00   o-pairs 20% of all
+      shift  1 carried by ol 92%, ld 6%, ye 2%, dr 0%
+      shift  3 carried by or 93%, yo 3%, el 3%, rk 1%
+      shift  6 carried by ok 98%, py 1%, yr 1%, fy 0%
+      shift 10 carried by ot 92%, ep 5%, ef 3%, tr 0%
+  (B1) k=1 n     6496  T_k= 1: real 0.138 median 0.027 z +1.8 (2/19 >=)   top 0:0.287 z+0.0  1:0.138 z+1.8  6:0.091 z+0.6
+  (B1) k=2 n     5198  T_k= 3: real 0.011 median 0.025 z -1.0 (16/19 >=)   top 0:0.321 z+0.0  15:0.163 z+3.2  14:0.076 z+0.5
+  (B1) k=3 n     4615  T_k= 6: real 0.010 median 0.030 z -0.7 (17/19 >=)   top 0:0.212 z+0.0  15:0.167 z+2.3  4:0.104 z+1.6
+  (B1) k=4 n     3606  T_k=10: real 0.005 median 0.036 z -0.8 (17/19 >=)   top 16:0.167 z+2.3  15:0.141 z+1.2  0:0.137 z+0.0
+  (B2) k=1 n     9093  T_k= 1: real 0.127 median 0.026 z +1.7 (2/19 >=)   top 0:0.241 z+0.0  6:0.211 z+1.7  1:0.127 z+1.7
+  (B2) k=2 n     6892  T_k= 3: real 0.009 median 0.022 z -1.0 (16/19 >=)   top 0:0.289 z+0.0  15:0.262 z+3.8  14:0.083 z+0.4
+  (B2) k=3 n     5854  T_k= 6: real 0.010 median 0.034 z -0.5 (16/19 >=)   top 15:0.237 z+2.8  0:0.151 z+0.0  2:0.118 z+3.0
+  (B2) k=4 n     4555  T_k=10: real 0.004 median 0.028 z -0.8 (17/19 >=)   top 14:0.165 z+2.1  16:0.157 z+1.5  15:0.146 z+1.3
+
+bucket h3
+  (A) 31577 on-row pairs, 8224 of 39801 with an off-row glyph (21%)
+      top shifts real/median shuffled, z, shuffled >= real (of 19; shift 0 is the same on every row):  0:0.298/0.298 z+0.0 r19  12:0.089/0.050 z+1.0 r4   4:0.088/0.019 z+1.0 r4   6:0.070/0.021 z+0.4 r5   9:0.070/0.026 z+0.6 r5   2:0.068/0.034 z+0.3 r7
+      set {1,3,6,10}    real 0.176  shuffled median 0.164 max 0.379  z -0.0  shuffled >= real 9/19
+      set {16,14,11,7}  real 0.100  shuffled median 0.143 max 0.314  z -0.7  shuffled >= real 14/19
+      top shift of the shuffled rows: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      after o (share of on-row pairs o -> x): ol 0.19  or 0.08  ok 0.34  ot 0.21  od 0.09  oe 0.03  oy 0.00   o-pairs 20% of all
+      shift  1 carried by ol 90%, ye 5%, ld 4%, dr 0%
+      shift  3 carried by or 91%, el 5%, yo 3%, rk 1%
+      shift  6 carried by ok 98%, py 1%, yr 1%, fy 0%
+      shift 10 carried by ot 95%, ep 4%, ef 1%, tr 0%
+  (B1) k=1 n     7407  T_k= 1: real 0.076 median 0.021 z +0.6 (5/19 >=)   top 0:0.321 z+0.0  6:0.120 z+1.4  10:0.120 z+2.2
+  (B1) k=2 n     5752  T_k= 3: real 0.011 median 0.025 z -0.9 (14/19 >=)   top 0:0.300 z+0.0  15:0.205 z+3.4  14:0.089 z+0.6
+  (B1) k=3 n     5053  T_k= 6: real 0.007 median 0.024 z -0.6 (16/19 >=)   top 15:0.202 z+2.7  0:0.178 z+0.0  2:0.108 z+2.7
+  (B1) k=4 n     3797  T_k=10: real 0.007 median 0.047 z -1.1 (17/19 >=)   top 15:0.135 z+1.4  16:0.134 z+1.6  14:0.132 z+2.1
+  (B2) k=1 n     9842  T_k= 1: real 0.065 median 0.022 z +0.5 (5/19 >=)   top 0:0.273 z+0.0  6:0.209 z+1.9  10:0.132 z+2.3
+  (B2) k=2 n     7451  T_k= 3: real 0.009 median 0.020 z -0.9 (14/19 >=)   top 15:0.296 z+3.8  0:0.262 z+0.0  14:0.088 z+0.4
+  (B2) k=3 n     6279  T_k= 6: real 0.008 median 0.022 z -0.5 (16/19 >=)   top 15:0.286 z+3.2  0:0.142 z+0.0  2:0.110 z+3.2
+  (B2) k=4 n     4715  T_k=10: real 0.006 median 0.034 z -0.9 (17/19 >=)   top 14:0.176 z+2.3  15:0.153 z+1.7  2:0.129 z+1.3
