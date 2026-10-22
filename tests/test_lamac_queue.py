@@ -2101,3 +2101,27 @@ def test_a_deferred_message_not_yet_due_stays_out_of_sight():
     api.defer("jadro: --unit letter --lang ofr", "cpu", 900)
     api.expire(lamac_api.LATER_TOPIC)
     assert api.take_due() == [] and api.visible == []
+
+
+def test_bundle_carries_json_data_and_the_deploy_installs_and_verifies_it(tmp_path):
+    api = bundle_api(tmp_path, {"lamac.py": "new lamac", "sieve_targets.json": '{"a": 1}', "notes.md": "n"})
+    manifest = api.kv["voynich/code/v1/manifest"]
+    assert sorted(manifest["sha256"]) == ["lamac.py", "sieve_targets.json"]
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "old lamac", "stale.json": "{}", "INDEX.md": "doc"})
+    assert queue.install_bundle(api, "v1", scripts) == "deployed v1: 2 scripts verified, tree swapped"
+    assert tree_snapshot(scripts) == {"INDEX.md": b"doc", "lamac.py": b"new lamac", "sieve_targets.json": b'{"a": 1}'}
+    (scripts / "sieve_targets.json").write_text('{"a": 2}')
+    assert queue.running_version(scripts)[1] is None or queue.running_version(scripts)[1].endswith("+dirty")
+
+
+def test_unpack_refuses_a_file_neither_py_nor_json(tmp_path):
+    import io
+    import tarfile
+
+    buffer = io.BytesIO()
+    with tarfile.open(fileobj=buffer, mode="w:gz") as tar:
+        info = tarfile.TarInfo("notes.md")
+        info.size = 1
+        tar.addfile(info, io.BytesIO(b"n"))
+    with pytest.raises(ValueError, match="notes.md"):
+        queue.unpack_bundle(buffer.getvalue())

@@ -291,3 +291,22 @@ def test_add_claims_patches_only_the_tokens_missing_a_claim():
     again = lamac_api_setup.add_claims(["METRICS_ALL"], ["rpi5", "vps"], "adm", transport)
     assert again == ["voynich-rpi5: already KV_ALL METRICS_ALL QS_ALL", "voynich-vps: already KV_ALL METRICS_ALL QS_ALL"]
     assert [method for method, *_ in sent] == ["GET"]
+
+
+def test_install_code_takes_json_data_and_removes_stale_json(tmp_path):
+    (tmp_path / "src").mkdir()
+    (tmp_path / "src" / "lamac_queue.py").write_text("print('runner')\n")
+    (tmp_path / "src" / "sieve_targets.json").write_text('{"a": 1}')
+    tarball, manifest = lamac_api.build_bundle(tmp_path / "src", "v1", seq=8)
+    assert set(bootstrap.verified_bundle(tarball, manifest["sha256"])) == {"lamac_queue.py", "sieve_targets.json"}
+    kv = {"voynich/code/current": json.dumps("v1").encode(), "voynich/code/v1": tarball, "voynich/code/v1/manifest": json.dumps(manifest).encode()}
+
+    class FakeStore:
+        def get(self, key):
+            return kv[key]
+
+    scripts = tmp_path / "voynich" / "scripts"
+    scripts.mkdir(parents=True)
+    (scripts / "stale.json").write_text("{}")
+    bootstrap.install_code(FakeStore(), scripts)
+    assert sorted(p.name for p in scripts.iterdir()) == ["lamac_queue.py", "sieve_targets.json"]

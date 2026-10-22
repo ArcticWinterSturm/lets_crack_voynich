@@ -56,6 +56,7 @@ UNIT = "voynich-lamac-queue"
 PYTHONS = ("3.14", "3.13")
 HOST_NAME = re.compile(r"[a-z0-9][a-z0-9-]*")
 DATA_MARKER = ".data_bundle_sha256"
+BUNDLE_SUFFIXES = (".py", ".json")
 TOP_LEVEL_DATA = ("pyproject.toml", "uv.lock")
 REQUEST_TIMEOUT = 120
 CHUNK = 1 << 20
@@ -129,7 +130,7 @@ def install_code(store: Store, scripts: Path) -> str:
     files = verified_bundle(tarball, manifest["sha256"])
 
     scripts.mkdir(parents=True, exist_ok=True)
-    stale = [path for path in scripts.glob("*.py") if path.name not in files]
+    stale = [path for path in scripts.iterdir() if path.is_file() and path.suffix in BUNDLE_SUFFIXES and path.name not in files]
     for path in stale:
         path.unlink()
     for name, (data, mode) in files.items():
@@ -158,16 +159,16 @@ def record_deployed(scripts: Path, manifest: dict) -> None:
 def verified_bundle(tarball: bytes, wanted: dict[str, str]) -> dict[str, tuple[bytes, int]]:
     """
     {file: (bytes, mode)} of a code bundle whose files match the manifest's sha256 exactly (same names, same
-    hashes); anything but flat .py files is refused.
+    hashes); anything but flat .py and .json files is refused.
 
     Raises:
-        ValueError: On a nested or non-.py member, or any difference from the manifest.
+        ValueError: On a nested member or one neither .py nor .json, or any difference from the manifest.
     """
     files = {}
     with tarfile.open(fileobj=io.BytesIO(tarball), mode="r:gz") as tar:
         for member in tar.getmembers():
-            if not member.isfile() or "/" in member.name or not member.name.endswith(".py"):
-                raise ValueError(f"the code bundle holds {member.name!r}, not a flat .py file")
+            if not member.isfile() or "/" in member.name or not member.name.endswith(BUNDLE_SUFFIXES):
+                raise ValueError(f"the code bundle holds {member.name!r}, not a flat .py or .json file")
             files[member.name] = (tar.extractfile(member).read(), member.mode)
 
     got = {name: hashlib.sha256(data).hexdigest() for name, (data, _) in files.items()}

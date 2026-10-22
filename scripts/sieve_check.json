@@ -1,0 +1,42 @@
+{
+ "floor2_kept": [
+  "M1",
+  "M2",
+  "M4",
+  "M6",
+  "M7",
+  "M9e",
+  "M9a",
+  "M13",
+  "M15"
+ ],
+ "floor1_ok": true,
+ "keep": {
+  "M1": true,
+  "M2": true,
+  "M4": true,
+  "M6": true,
+  "M7": true,
+  "M9e": true,
+  "M9a": true,
+  "M13": true,
+  "M15": true,
+  "M19": false,
+  "M20q": false,
+  "M20y": false,
+  "M20e": false,
+  "M22": false,
+  "M22cv": false,
+  "M3a": false,
+  "M3y": true,
+  "M8": true,
+  "M11": true,
+  "M14": true,
+  "M14b": true,
+  "M16": false,
+  "M21": false,
+  "M27h": true,
+  "M27x": true,
+  "M27t": false
+ }
+}

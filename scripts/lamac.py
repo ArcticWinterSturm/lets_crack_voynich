@@ -759,6 +759,20 @@ def yield_to_holder(checkpoint: Path, started_at: str) -> None:
         sys.exit(TAKEN_ELSEWHERE)
 
 
+def bundle_file(name: str) -> Path:
+    """
+    A data file of the code bundle (scripts/*.json, lamac_api.code_files) beside the deployed scripts. Found by this
+    module's place, never by the main script's: a try runs its script from a folder in /tmp, a pool job from data/.
+
+    Raises:
+        FileNotFoundError: When the file is not there (not in the bundle, or not deployed yet).
+    """
+    path = Path(__file__).resolve().parent / name
+    if not path.is_file():
+        raise FileNotFoundError(f"{name} is not beside the deployed scripts in {path.parent}: is it a scripts/*.json of the code bundle, and deployed?")
+    return path
+
+
 def put_status(name: str, text: str, status_dir: Path, force: bool = False) -> None:
     """The status of a job: into the store; into data/lamac_status/<job>.txt only without the store. At most
     once in STATUS_EVERY seconds per job unless forced (the final status)."""

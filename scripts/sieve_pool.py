@@ -14,7 +14,7 @@ Floors    in order, the cheapest first: floor 1 (static on the program with the 
           inside the hand's band). A core that fails floor 1 is not tried further. The summary and the cost count
           survivors twice: without the readback and with it. Hands 4 and 5 have no targets (544 and 874 words):
           undecidable, never cut; a hand whose floors 2+3 cut under POWER is reported as undecidable too.
-Kept      the conditions of floors 2+3 the check kept (scripts/sieve_pool_check.json, or --kept); run refuses without a passed check.
+Kept      the conditions of floors 2+3 the check kept (scripts/sieve_pool_check.json via sieve_data, or --kept); run refuses without a passed check.
 Space     a preset of SPACES: program lengths x rules (driver x k; l3k5 only k 0, 1, 3, 6, 10, the places of o l r k t
           on the row, row_shift_geometry.py) x cell/automaton (sieve_axes.automata: 4 without an
           automaton, 4 graphs x 3 triggers x 3 controls x 3 cell rules with one). The cores are visited in an affine
@@ -58,8 +58,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sieve_grammar as sg  # noqa: E402
 import sieve_targets as st  # noqa: E402
 import sieve_axes as sx  # noqa: E402
+import sieve_data  # noqa: E402
 
-CHECK_JSON = sg.HERE / "sieve_pool_check.json"
 SURVIVORS = Path("sieve_pool_survivors.txt")
 STATUS_DIR = Path("lamac_status")
 SCRIBES_PER_CORE = 4
@@ -120,9 +120,9 @@ def device_of(program: sg.Program) -> sx.Device:
 
 
 def kept_conditions() -> list[str]:
-    data = json.loads(CHECK_JSON.read_text())
+    data = sieve_data.load("sieve_pool_check")
     if not data.get("passed"):
-        raise SystemExit(f"{CHECK_JSON}: the check did not pass, nothing runs")
+        raise SystemExit("scripts/sieve_pool_check.json: the check did not pass, nothing runs")
     return data["kept"]
 
 
@@ -560,7 +560,7 @@ def check_summary(args: argparse.Namespace) -> None:
     print(f"  kept: {', '.join(keep)}")
     print(f"  dropped: {', '.join(c for c in codes if c not in keep)}")
     print(f"  CHECK {'PASSED' if passed else 'FAILED'} (floor 1 {f1_ok}, readback >= {KEEP:.0%} for all {rb_ok}, garbled fails {not garbled['passed']}, floors 2+3 joint min {min(joint):.0%})")
-    CHECK_JSON.write_text(json.dumps({"kept": keep, "passed": passed, "joint_min": min(joint), "readback_ok": rb_ok, "floor1_ok": f1_ok}, indent=1))
+    sieve_data.put("sieve_pool_check", {"kept": keep, "passed": passed, "joint_min": min(joint), "readback_ok": rb_ok, "floor1_ok": f1_ok})
 
 
 PREDICTION = """PREDICTION (written before the numbers of this run, after a first local run on the old q axis and plants: there

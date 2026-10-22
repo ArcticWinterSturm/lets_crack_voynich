@@ -483,7 +483,7 @@ def git_revision(scripts: Path) -> str | None:
 
 def build_bundle(scripts: Path, version: str, seq: int | None = None) -> tuple[bytes, dict]:
     """
-    A tar.gz of the top-level scripts/*.py (no sync-conflict copies) and its manifest {"version", "seq",
+    A tar.gz of the top-level scripts/*.py and scripts/*.json (no sync-conflict copies) and its manifest {"version", "seq",
     "sha256": {file: hash}}; every file is read once, so the hash is of the very bytes packed.
     """
     buffer = io.BytesIO()
@@ -500,9 +500,15 @@ def build_bundle(scripts: Path, version: str, seq: int | None = None) -> tuple[b
     return buffer.getvalue(), {"version": version, "seq": seq, "sha256": hashes}
 
 
+BUNDLE_SUFFIXES = (".py", ".json")
+
+
 def code_files(scripts: Path) -> list[Path]:
-    """The files a bundle carries: the top-level .py files, without Syncthing's conflict copies."""
-    return sorted(p for p in scripts.glob("*.py") if ".sync-conflict-" not in p.name)
+    """
+    The files a bundle carries: the top-level .py files and the .json data a job reads beside them (found through
+    lamac.bundle_file), without Syncthing's conflict copies.
+    """
+    return sorted(p for p in scripts.iterdir() if p.is_file() and p.suffix in BUNDLE_SUFFIXES and ".sync-conflict-" not in p.name)
 
 
 def release_skipped(api: Api, skip: list[str]) -> tuple[int, int]:

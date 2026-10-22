@@ -160,7 +160,7 @@ from lamac_api import TRY_TOPIC  # noqa: E402
 from lamac_api import SLOT_CAPS  # noqa: E402
 from lamac_api import topic_of  # noqa: E402
 from lamac_api import job_family  # noqa: E402
-from lamac_api import code_files  # noqa: E402
+from lamac_api import code_files, BUNDLE_SUFFIXES  # noqa: E402
 from lamac_api import git_revision  # noqa: E402
 from lamac_api import TRY_PREFIX  # noqa: E402
 from lamac_api import TRY_ANY_HOST  # noqa: E402
@@ -1273,7 +1273,7 @@ def install_bundle(api: Api, version: str | None, scripts: Path) -> str:
     """
     The code bundle `version` from the store installed as `scripts`. Its files are checked against the
     manifest's sha256 three times: in the tarball, in `<scripts>.new` (the current tree without its top-level
-    .py files, plus the bundle's), and once swapped in (`scripts` -> `<scripts>.old`, `<scripts>.new` ->
+    .py and .json files, plus the bundle's), and once swapped in (`scripts` -> `<scripts>.old`, `<scripts>.new` ->
     `scripts`); a mismatch after the swap swaps the old tree back. A tree already equal to the manifest is
     left alone (the machine the bundle comes from, a synced copy of it). Any failure raises and leaves the
     old tree in place.
@@ -1300,7 +1300,7 @@ def install_bundle(api: Api, version: str | None, scripts: Path) -> str:
         if leftover.exists():
             shutil.rmtree(leftover)
     shutil.copytree(scripts, new, ignore=shutil.ignore_patterns("__pycache__", ".ruff_cache", "*.sync-conflict-*"))
-    for path in new.glob("*.py"):
+    for path in code_files(new):
         path.unlink()
     for name, (data, mode) in files.items():
         (new / name).write_bytes(data)
@@ -1348,12 +1348,12 @@ def running_version(scripts: Path) -> tuple[str, str | None]:
 
 
 def unpack_bundle(tarball: bytes) -> dict[str, tuple[bytes, int]]:
-    """{file: (bytes, mode)} of a bundle; anything but flat .py files is refused, nothing touches the disk."""
+    """{file: (bytes, mode)} of a bundle; anything but flat .py and .json files is refused, nothing touches the disk."""
     files = {}
     with tarfile.open(fileobj=io.BytesIO(tarball), mode="r:gz") as tar:
         for member in tar.getmembers():
-            if not member.isfile() or "/" in member.name or not member.name.endswith(".py"):
-                raise ValueError(f"the tarball holds {member.name!r}, not a flat .py file")
+            if not member.isfile() or "/" in member.name or not member.name.endswith(BUNDLE_SUFFIXES):
+                raise ValueError(f"the tarball holds {member.name!r}, not a flat .py or .json file")
             files[member.name] = (tar.extractfile(member).read(), member.mode & 0o777 or 0o644)
     return files
 

@@ -36,7 +36,7 @@ Control   none here: these are descriptions of the manuscript; the check of each
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py > sieve_targets_run.txt
-(writes scripts/sieve_targets.json: beside the scripts, so a pool job finds it wherever it runs)
+(writes scripts/sieve_targets.json, shipped in the code bundle: sieve_data.py)
 """
 
 from __future__ import annotations
@@ -55,7 +55,6 @@ import corpus  # noqa: E402
 import metrics  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 
-OUT = Path(__file__).resolve().parent / "sieve_targets.json"
 HANDS = ("1", "2", "3", "23", "123")
 BAND_HANDS = ("1", "2", "3")
 SPREAD_HANDS = ("1", "2", "3", "23")
@@ -153,8 +152,10 @@ def main() -> None:
         "M18": "expensive (catalog)", "M23": "needs the glyph stream, not coarse words", "M24": "depends on the key",
         "M25": "expensive (catalog)", "M26": "reading of k/t and the scribe",
     }
-    OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False))
-    print(f"\nwritten {OUT}")
+    import sieve_data
+
+    sieve_data.put("sieve_targets", out)
+    print("\nwritten scripts/sieve_targets.json")
 
 
 def coarse(units: Word, hook: bool = False, merge_pf: bool = False) -> Word:

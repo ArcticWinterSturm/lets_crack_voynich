@@ -1,4 +1,5 @@
 import lamac_queue
+from pathlib import Path
 import sieve_axes as sx
 import sieve_pool
 
@@ -51,22 +52,36 @@ def test_job_line_runs_the_script_under_its_name():
     assert lamac_queue.job_name(line) == "sieve_pool_l2_17of1000"
 
 
-def test_targets_travel_with_the_scripts(tmp_path, monkeypatch):
+def test_sieve_data_comes_from_the_bundle_wherever_the_job_runs(tmp_path, monkeypatch):
+    import sieve_data
     import sieve_grammar
-    import sieve_targets
 
     monkeypatch.chdir(tmp_path)
-    assert sieve_grammar.TARGETS.parent.name == "scripts" and sieve_grammar.TARGETS == sieve_targets.OUT
     assert set(sieve_grammar.load_targets()["targets"]) >= {"M1", "M4", "M27x"}
+    assert sieve_grammar.kept_conditions()
+    assert sieve_data.load("sieve_seam_survivors")
 
 
-def test_no_sieve_script_reads_a_stage_file_relative_to_the_working_directory():
+def test_bundle_file_from_a_try_folder(tmp_path):
+    import os
+    import subprocess
+    import sys
+
+    scripts = Path(__file__).resolve().parent.parent / "scripts"
+    main = tmp_path / "try_x.py"
+    main.write_text("import lamac\nprint(lamac.bundle_file('sieve_targets.json'))\ntry:\n    lamac.bundle_file('missing.json')\nexcept FileNotFoundError:\n    print('missing loud')\n")
+    out = subprocess.run([sys.executable, str(main)], cwd=tmp_path, env={**os.environ, "PYTHONPATH": str(scripts)}, capture_output=True, text=True, timeout=60)
+    assert out.returncode == 0, out.stderr
+    assert out.stdout.splitlines() == [str(scripts / "sieve_targets.json"), "missing loud"]
+
+
+def test_no_sieve_script_reads_data_by_file_location_or_working_directory():
     import re
-    import sieve_grammar
-    from pathlib import Path
 
-    for name in ("sieve_grammar.py", "sieve_readback.py", "sieve_axes.py", "sieve_pool.py"):
-        text = (sieve_grammar.HERE / name).read_text()
-        assert not re.search(r'Path\("sieve_[^"]*"\)\.read_text', text), name
-    for name in ("sieve_check.json", "sieve_check3.json", "sieve_check3_axes.json", "sieve_pilot_survivors.txt", "sieve_seam_survivors.txt"):
-        assert (sieve_grammar.HERE / name).exists(), name
+    scripts = Path(__file__).resolve().parent.parent / "scripts"
+    for path in sorted(scripts.glob("sieve_*.py")):
+        text = path.read_text()
+        uses = [line for line in text.splitlines() if "Path(__file__)" in line and "sys.path.insert" not in line]
+        assert not uses, (path.name, uses)
+        assert not re.search(r'Path\("[^"]*"\)\.read_text', text), path.name
+        assert "HERE /" not in text, path.name

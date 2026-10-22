@@ -69,6 +69,7 @@ import metrics  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import sieve_grammar as sg  # noqa: E402
 import sieve_targets as st  # noqa: E402
+import sieve_data  # noqa: E402
 
 Word = tuple[str, ...]
 Pos = tuple[int, int]
@@ -103,7 +104,6 @@ LOOK = 2
 TAU = 0.10
 KEYS = 3
 READ_PAGES = 20
-TARGETS = sg.TARGETS
 
 
 @dataclass(frozen=True)
@@ -687,7 +687,7 @@ def bands() -> dict[str, dict[str, tuple[float | None, float | None]]]:
     """Per hand and condition the band of the manuscript: [min over stacks - tol, max + tol] by direction."""
     global _BANDS
     if _BANDS is None:
-        data = json.loads(TARGETS.read_text())
+        data = sieve_data.load("sieve_targets")
         conditions, plain = data["conditions"], data["variants"]["plain"]
         _BANDS = {}
         for hand in HANDS:
