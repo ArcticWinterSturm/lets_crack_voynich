@@ -28,6 +28,66 @@ note = "Score s3c ranked by gain (no shuffled-words null since 21 Oct 2026), 18 
 numbers = true
 
 [[family]]
+id = "hruba_s3c_prevring_inrowring4sign"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inrowring4sign_s18$'
+title = "hruba s3c · prevring · row+ring4_sign"
+description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, ring 4's one-unit items for the rest (aiin, ar, s); every place an alternative), both senses of the row"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevring_k0[_rev]_inrowring4sign_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_prevring_inrowring4any"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inrowring4any_s18$'
+title = "hruba s3c · prevring · row+ring4_any"
+description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, every unit of ring 4's items for the rest; every place an alternative), both senses of the row"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevring_k0[_rev]_inrowring4any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_prevring_inrowring3any"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inrowring3any_s18$'
+title = "hruba s3c · prevring · row+ring3_any"
+description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, every unit of ring 3's items for the rest; every place an alternative), both senses of the row"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevring_k0[_rev]_inrowring3any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_prevring_inrowring1any"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inrowring1any_s18$'
+title = "hruba s3c · prevring · row+ring1_any"
+description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, every unit of ring 1's items for the rest; every place an alternative), both senses of the row"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevring_k0[_rev]_inrowring1any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_prevring_inring4sign"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inring4sign_s18$'
+title = "hruba s3c · prevring · ring4_sign"
+description = "brute force s3c, the last unit of the word before looked up on the input ring (ring 4's one-unit items for every unit; every place an alternative), both senses of the row"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevring_k0[_rev]_inring4sign_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+numbers = true
+
+[[family]]
+id = "hruba_s3c_prevring_inrowhook311"
+pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inrowhook311_s18$'
+title = "hruba s3c · prevring · row_hook3+11"
+description = "brute force s3c, the last unit of the word before looked up on the input ring (the row, a bare s on the places of r (3 and 11; the hook r/s); every place an alternative), both senses of the row"
+writeup = "hruba_sila"
+status = "reads"
+note = "Tag prevring_k0[_rev]_inrowhook311_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+numbers = true
+
+[[family]]
 id = "hruba_s3c_ind_k0"
 pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k0_s18$'
 title = "hruba s3c · indicator · step 0"

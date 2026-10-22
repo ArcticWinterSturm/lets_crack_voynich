@@ -36,7 +36,7 @@ if TYPE_CHECKING:
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-PROGRESS = re.compile(r"@\S+  (\S+) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,.]+) (?:tahů|conf)/s  (?:zbývá|left) (\?|\d+)(?: min)?  (?:běží|running) (\d+) min  (\d\d:\d\d):\d\d")
+PROGRESS = re.compile(r"@\S+  (\S+) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,.]+) (?:tahů|conf|programs)/s  (?:zbývá|left) (\?|\d+)(?: min)?  (?:běží|running) (\d+) min  (\d\d:\d\d):\d\d")
 GAUGE = re.compile(r"dno ([\d.]+) ├.*?┤ ([\d.]+) náhodný klíč\s+teď ([\d.]+)\s+nejlepší ([\d.]+)")
 GOAL = re.compile(r"cíl ≤ ([\d.]+)")
 BAR = 28
@@ -458,7 +458,7 @@ def read_progress(row: Row, status_text: str) -> None:
     goal = GOAL.search(status_text)
     if goal:
         row.goal = float(goal.group(1))
-    meaning = re.search(r"co to znamená: (.+)", status_text)
+    meaning = re.search(r"(?:co to znamená|meaning): (.+)", status_text)
     if meaning:
         row.sieve_meaning = meaning.group(1).strip()
 

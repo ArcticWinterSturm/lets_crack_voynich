@@ -364,7 +364,7 @@ def main() -> None:
         args.checkpoint.write_text(json.dumps({"records": records, "finished": True, "done": {}}, ensure_ascii=False))
         lamac.push_checkpoint(args.checkpoint)
     if status_name(args):
-        write_status(args, len(mine), len(mine), "hotovo", run_started, run_done, records, final=True)
+        write_status(args, len(mine), len(mine), "done", run_started, run_done, records, final=True)
     print("done")
 
 
@@ -1264,11 +1264,11 @@ def write_status(args: argparse.Namespace, k: int, n: int, program: str, run_sta
     now = time.time()
     speed = run_done / max(1e-9, now - run_started)
     left = f"{(n - k) / speed / 60:.0f} min" if run_done else "?"
-    head = f"{status_name(args)} @{lamac.machine_name()}  hruba {min(k + 1, n)}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+    head = f"{status_name(args)} @{lamac.machine_name()}  hruba {min(k + 1, n)}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} programs/s  left {left}  running {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
     annealed = [r for r in records if "skipped" not in r]
     best = max(annealed, key=ranking_score, default=None)
-    summary = f"hotových fází: programů {len(records)}, prožíháno {len(annealed)}, vynecháno pro malé krytí {len(records) - len(annealed)}"
-    verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk proti nule {best['gain']:+.2f}, proti čtení bez kola {best['vs_single']:+.2f}" if best else "co to znamená: zatím nic k posouzení"
+    summary = f"programs done {len(records)}, annealed {len(annealed)}, skipped (cover, written, table, unmeasurable) {len(records) - len(annealed)}"
+    verdict = f"meaning: best so far {best['program']}: gain over the null {best['gain']:+.2f}, against the reading without the wheel {best['vs_single']:+.2f}" if best else "meaning: nothing to judge yet"
     lamac.put_status(status_name(args), f"{head}\n{summary}\n{verdict}\n", args.status_dir, force=final)
 
 

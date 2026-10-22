@@ -30,6 +30,13 @@ def test_read_progress_unknown_time_left():
     assert row.left is None and row.phase_k == 1
 
 
+def test_read_progress_takes_the_english_status_of_the_brute_force():
+    row = Row("try_lamac-hruba_x")
+    lamac_view.read_progress(row, "try_lamac-hruba_x @vps  hruba 12/1119 k2 · whole  1%  0.05 programs/s  left 362 min  running 4 min  15:02:11\nprograms done 11, annealed 2, skipped (cover, written, table, unmeasurable) 9\nmeaning: nothing to judge yet\n")
+    assert (row.phase_k, row.phase_n, row.pct, row.speed, row.left, row.elapsed) == (12, 1119, 1.0, 0.05, 362.0, 4.0)
+    assert row.sieve_meaning == "nothing to judge yet"
+
+
 def test_bar():
     assert lamac_view.bar(0, 4) == "░░░░"
     assert lamac_view.bar(50, 4) == "██░░"
