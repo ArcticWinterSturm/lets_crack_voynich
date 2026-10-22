@@ -1,0 +1,20 @@
+{
+ "floor2_kept": [
+  "M1",
+  "M2",
+  "M4",
+  "M6",
+  "M7",
+  "M9e",
+  "M9a",
+  "M13",
+  "M15"
+ ],
+ "floor3_kept": [
+  "M22cv",
+  "M27h",
+  "M27x"
+ ],
+ "joint_min": 1.0,
+ "joint_min_old_kept": 0.0
+}

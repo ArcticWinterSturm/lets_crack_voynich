@@ -32,7 +32,10 @@ Text      as sieve_grammar.generate but without the scribe: F = 0 (no nulls), no
           even pages, first PAGES pages. The scribe's axes (null, q, state) do not touch this condition; nulls are
           a separate question (the reader must also skip them), not measured here. The letter driver counts only
           the letters the machine writes (the reader cannot count a letter he does not see); the sieve's generator
-          counts all, a difference only for machines that lose letters.
+          counts all, a difference only for machines that lose letters. A setting marker (sieve_grammar, Marker;
+          the turns by sieve_grammar.Setting) is read as the setting: the reader cuts it off by its place (first
+          unit of the line or word, last of the word) and, for a pseudorandom marker, sets the wheel by it; it is
+          never part of the cut into pieces. A state marker leaves the reading as without it.
 Check     (check) planted machines: a machine that writes the sign of the row itself (in2sign . out2spoke, every cell
           one unit, a prefix code) must read back with amb2 = 0 and pass; an artificially ambiguous machine (every
           cell writes, at every turn, a fixed random string of 1 or 2 units over o, l, d: twelve strings for ~17
@@ -50,6 +53,7 @@ line_start_state.py), homophones from every position of a cell.
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_readback.py check > sieve_readback_check_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_readback.py pilot > sieve_readback_pilot_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_readback.py pilotmarker > sieve_readback_marker_run.txt
 """
 
 from __future__ import annotations
@@ -96,37 +100,22 @@ def write(device: sg.Device, machine: sg.Machine, group: str, rng: random.Random
     counts = Counter("".join(sg.language_words(group)[:20000]))
     shared = sum(n for c, n in counts.items() if sharing[key.get(c)] > 1) / max(1, sum(counts.values()))
     chunks = sg.plain_chunks(group, machine.unit, rng)
-    k = machine.step
+    step = machine.step if machine.driver == "letter" else 0
     words: list[Written] = []
     lost = done = 0
     for page_shape in sg.shape()[:pages]:
         page_turn = rng.randrange(sg.STEPS)
         for line_no, n_words in enumerate(page_shape):
-            line_turn = rng.randrange(sg.STEPS) if machine.driver in ("word", "letter", "prevword") else (page_turn + k * line_no) % sg.STEPS
-            if machine.driver == "indicator":
-                line_turn = sg.row_place(rng.choice(sg.ROW_SIGNS))
-            turn = line_turn
-            prev_last = None
-            letters = 0
-            for word_no in range(n_words):
-                if machine.driver == "none":
-                    turn = 0
-                elif machine.driver == "page":
-                    turn = page_turn
-                elif machine.driver in ("word", "indicator"):
-                    turn = (line_turn + k * word_no) % sg.STEPS
-                elif machine.driver == "prevword" and prev_last is not None:
-                    place = device.places.get(prev_last)
-                    if place is not None:
-                        turn = (place + k) % sg.STEPS
-                base = (line_turn + k * letters) % sg.STEPS if machine.driver == "letter" else turn
-                step = k if machine.driver == "letter" else 0
+            setting = sg.Setting(device, machine, rng, page_turn, line_no)
+            for _ in range(n_words):
+                setting.start_word()
+                base = setting.current()
                 units: list[str] = []
                 cut: list[tuple[int, int]] = []
                 for _ in range(8):
                     for c in next(chunks):
                         done += 1
-                        t = (base + step * len(cut)) % sg.STEPS
+                        t = setting.current()
                         cell = key.get(c)
                         piece = None
                         if cell is not None:
@@ -140,12 +129,12 @@ def write(device: sg.Device, machine: sg.Machine, group: str, rng: random.Random
                             continue
                         units.extend(piece)
                         cut.append((cell, len(piece)))
+                        setting.advance()
                     if units:
                         break
                 if not units:
                     continue
-                letters += len(cut)
-                prev_last = units[-1]
+                setting.end_word(units[-1])
                 words.append(Written(tuple(units), base, step, cut))
     return words, lost / max(1, done), shared
 
@@ -428,6 +417,57 @@ def pilot(workers: int, extra: int) -> None:
     Path("sieve_readback_survivors.txt").write_text("\n".join(r["machine"] for r in surv if r["passed"]) + "\n")
 
 
+def pilot_marker(workers: int) -> None:
+    """
+    The readback of the 200 machines of pilotseam (floor-1 survivors) without a marker and with each pseudorandom
+    marker (the reader takes the turn from the marker; a state marker reads as no marker), the same seed per machine
+    as pilot; and the machines that passed floors 1-3 with a marker (sieve_marker_survivors.txt).
+    """
+    seam = seam_pilot_machines()
+    rng = random.Random(SEED)
+    seeds = [rng.randrange(2**31) for _ in seam]
+    tg = sg.load_targets()["targets"]
+    alive = [(m, seed) for (m, _), seed in zip(seam, seeds) if not sg.floor1(sg.Device(sg.wheel(), m.program).static(), tg["M19"]["hi"], tg["M22"]["hi"])]
+    passed13 = [line.rsplit(" | ", 1)[0] for line in Path("sieve_marker_survivors.txt").read_text().splitlines() if line.strip()]
+    combos = [("none", "state")] + [c for c in sg.MARKER_COMBOS if c[1] == "pseudorandom"]
+    jobs = [("extra", dataclasses.replace(m, marker=mk, marker_mode=mode), seed) for m, seed in alive for mk, mode in combos]
+    print(f"READBACK WITH THE MARKER AXIS (L = {LOOK}, TAU = {TAU}, {KEYS} keys, {PAGES} pages, homophones any/one): the {len(alive)} floor-1")
+    print(f"  survivors of pilotseam's {len(seam)} machines, without a marker and with every pseudorandom marker; a state marker reads as")
+    print(f"  none (cut off by its place). Then the {len(passed13)} machine x marker combinations that passed floors 1-3 (sieve_marker_survivors.txt).")
+    print("PREDICTION (written before the numbers): a pseudorandom marker resets the turn but not the codebook, so the cut")
+    print("  rate stays within +-5 points of none (~86 %); of the marker survivors of floors 1-3 about 1 in 10 reads back.")
+    t0 = time.time()
+    with Pool(workers) as pool:
+        results = pool.map(pilot_job, jobs, chunksize=2)
+    by_combo: dict = {}
+    for (_, m, _), r in zip(jobs, results):
+        r["base"] = str(dataclasses.replace(m, marker="none", marker_mode="state"))
+        by_combo.setdefault((m.marker, m.marker_mode), []).append(r)
+    print(f"\n  {len(results)} readbacks in {time.time() - t0:.0f} s on {workers} workers")
+    for combo, rs in by_combo.items():
+        cut = sum(not r["passed"] for r in rs)
+        print(f"    {combo[0]:10} {combo[1] if combo[0] != 'none' else '':12} cuts {cut} of {len(rs)} = {cut / len(rs):.1%}; amb2 median {statistics.median(min(r[h]['amb2'] for h in HOMOPHONES) for r in rs):.3f}")
+    none_pass = {r["machine"] for r in by_combo[("none", "state")] if r["passed"]}
+    for combo, rs in by_combo.items():
+        if combo[0] != "none":
+            same = sum(r["passed"] == (r["base"] in none_pass) for r in rs)
+            print(f"    {combo[0]:10} paired with none: the same verdict in {same} of {len(rs)}")
+    names = set(passed13)
+    final = []
+    for (m, _), seed in zip(seam, seeds):
+        for mk, mode in sg.MARKER_COMBOS:
+            mm = dataclasses.replace(m, marker=mk, marker_mode=mode)
+            if str(mm) in names:
+                final.append((mm, pilot_job(("seam", mm, seed))))
+    print(f"  found by name: {len(final)} of {len(names)}")
+    print(f"\n  survivors of floors 1-3 with a marker, read back:")
+    for m, r in final:
+        print(f"    {'pass' if r['passed'] else 'FAIL'}  {str(m):110} " + "  ".join(f"{h} amb2 {r[h]['amb2']:.3f}" for h in HOMOPHONES))
+    n_pass = sum(r["passed"] for _, r in final)
+    print(f"  pass floors 1-3 AND readback: {n_pass} of {len(final)} combinations; distinct machines {len({str(dataclasses.replace(m, marker='none', marker_mode='state')) for m, r in final if r['passed']})}")
+    print(f"  (without a marker: {sum(1 for l in Path('sieve_readback_survivors.txt').read_text().splitlines() if l.strip())} of {len(seam)} machines pass floors 1-3 and readback, sieve_readback_pilot_run.txt)")
+
+
 def quantiles(xs: list[float]) -> list[float]:
     xs = sorted(xs)
     return [xs[min(len(xs) - 1, int(q * len(xs)))] for q in (0.1, 0.25, 0.5, 0.75, 0.9)]
@@ -435,12 +475,14 @@ def quantiles(xs: list[float]) -> list[float]:
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("what", choices=("check", "pilot"))
+    p.add_argument("what", choices=("check", "pilot", "pilotmarker"))
     p.add_argument("--workers", type=int, default=2)
     p.add_argument("--extra", type=int, default=PILOT_EXTRA)
     a = p.parse_args()
     if a.what == "check":
         check()
+    elif a.what == "pilotmarker":
+        pilot_marker(a.workers)
     else:
         pilot(a.workers, a.extra)
 

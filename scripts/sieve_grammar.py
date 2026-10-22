@@ -69,6 +69,22 @@ Scribe    (check3axes, pilotaxes; 22 Oct 2026, after floor 3 cut 100 %: q stood 
           the manuscript's seam table as the source) and nullstate (update: the state of the wheel follows the null
           as any word; skip: a null does not move it, the seam counted over nulls); the first question is the
           joint reachability of M1 and M27x in one text.
+Marker    (check3marker, pilotmarker; RemoteFox 22 Oct 2026: "I don't say it is so, but it can be and we must count
+          with it") a unit the wheel never writes: the scribe writes a SETTING MARKER as the first unit of a line
+          (line_first), of every word (word_first) or as the last unit of every word (word_last); state = he copies
+          the row sign at the current turn (the row item of ring 2 at that place, odd signs of places 9, 12, 13, 16
+          included), pseudorandom = he picks a row sign (ROW_SIGNS) and sets the wheel to its row place for the
+          marker's scope (the line, then the driver moves on; the word; the next word of the line). Class Setting.
+          The conditions: floor 1 is static on the pieces of the wheel, the marker is not a piece: unchanged. Floors
+          2 and 3 (M1 ... M27) are counted on the WRITTEN text, marker included, none skipped and none counted apart:
+          every target is the manuscript as written, and if the manuscript has markers they are in it at exactly
+          these places; leaving them out on the machine's side would need the manuscript cut the same way, and would
+          throw away the places where a marker leaves its trace (the seam M1/M2 at word_first and word_last, the
+          line's first symbol M6, the line crossing M4, the places of q, y, e M20, word length M22). The marker's own
+          statistics against its context are a separate measurement on the manuscript (marker_position.py). The
+          readback (sieve_readback.py) reads the marker as the setting: cut off by its place, never read as a letter.
+          check3marker: the plants of the seam axes, each twice with one marker combination; pilotmarker: the 200
+          machines of pilotseam x every combination, paired with the pilotseam run without a marker.
 Pilot     random machines (all of length 2 and a sample of length 3, a random rule, C and language each), floor 1,
           then floor 2 with the conditions that stayed, F scanned over F_GRID until one passes; the share each
           floor cuts, the conditions that cut most, the survivors by axis; a sub-sample of machines over every unit
@@ -84,6 +100,8 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py che
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilotaxes > sieve_pilot_axes_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilotseam > sieve_pilot_seam_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py check3seam > sieve_check3_seam_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py check3marker > sieve_check3_marker_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilotmarker > sieve_pilot_marker_run.txt
 """
 
 from __future__ import annotations
@@ -130,6 +148,9 @@ NULLS = ("inside", "edge", "word")
 SEAM_NULLS = ("inside", "word", "seamword")
 NULLSTATES = ("update", "skip")
 QS = ("none", "prefix_o", "y_to_qo")
+MARKERS = ("none", "line_first", "word_first", "word_last")
+MARKER_MODES = ("state", "pseudorandom")
+MARKER_COMBOS = tuple((m, mode) for m in MARKERS[1:] for mode in MARKER_MODES)
 F_RANGE = (0.14, 0.5)
 ERRORS = 0.04
 ROW_SIGNS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "t", "y", "e")
@@ -171,9 +192,11 @@ class Machine:
     null: str = "inside"
     q: str = "none"
     nullstate: str = "update"
+    marker: str = "none"
+    marker_mode: str = "state"
 
     def __str__(self) -> str:
-        return f"{self.program} | {self.driver} k{self.step} | {self.unit}" + ("" if (self.null, self.q) == ("inside", "none") else f" | null {self.null} q {self.q}") + ("" if self.nullstate == "update" else f" state {self.nullstate}")
+        return f"{self.program} | {self.driver} k{self.step} | {self.unit}" + ("" if (self.null, self.q) == ("inside", "none") else f" | null {self.null} q {self.q}") + ("" if self.nullstate == "update" else f" state {self.nullstate}") + ("" if self.marker == "none" else f" marker {self.marker} {self.marker_mode}")
 
 
 def programs(length: int):
@@ -412,33 +435,14 @@ def generate(device: Device, machine: Machine, group: str, f: float, rng: random
     chunks = plain_chunks(group, machine.unit, rng)
     lost = done = 0
     pages = []
-    k = machine.step
     for page_shape in shape():
         page_turn = rng.randrange(STEPS)
         page = []
         for line_no, n_words in enumerate(page_shape):
-            line_turn = rng.randrange(STEPS) if machine.driver in ("word", "letter", "prevword") else (page_turn + k * line_no) % STEPS
-            indicator = None
-            if machine.driver == "indicator":
-                indicator = rng.choice(ROW_SIGNS)
-                line_turn = row_place(indicator)
+            setting = Setting(device, machine, rng, page_turn, line_no)
             line = []
-            letter_no = 0
-            prev_last = None
-            turn = line_turn
-            word_no = -1
             while len(line) < n_words:
-                word_no += 1
-                if machine.driver == "none":
-                    turn = 0
-                elif machine.driver == "page":
-                    turn = page_turn
-                elif machine.driver in ("word", "indicator"):
-                    turn = (line_turn + k * word_no) % STEPS
-                elif machine.driver == "prevword" and prev_last is not None:
-                    place = device.places.get(prev_last)
-                    if place is not None:
-                        turn = (place + k) % STEPS
+                marks_front = setting.start_word()
                 units: list[str] = []
                 front: list[str] = []
                 back: list[str] = []
@@ -448,9 +452,8 @@ def generate(device: Device, machine: Machine, group: str, f: float, rng: random
                     chunk = next(chunks)
                     for c in chunk:
                         done += 1
-                        if machine.driver == "letter":
-                            turn = (line_turn + k * letter_no) % STEPS
-                        letter_no += 1
+                        turn = setting.current()
+                        setting.advance()
                         roll = rng.random()
                         if roll < errors / 3:
                             continue
@@ -492,10 +495,8 @@ def generate(device: Device, machine: Machine, group: str, f: float, rng: random
                     units.insert(0, "q")
                 elif machine.q == "y_to_qo" and units[0] == "y" and rng.random() < 0.5:
                     units[0:1] = ["q", "o"]
-                if indicator is not None and word_no == 0:
-                    units.insert(0, indicator)
-                word = st.coarse(tuple(units))
-                prev_last = units[-1]
+                marks_back = setting.end_word(units[-1])
+                word = st.coarse(tuple(marks_front + units + marks_back))
                 line.append(word)
                 for _ in range(null_words):
                     if len(line) < n_words:
@@ -505,7 +506,7 @@ def generate(device: Device, machine: Machine, group: str, f: float, rng: random
                             null = rng.choice(source)
                         line.append(st.coarse(null))
                         if machine.nullstate == "update":
-                            prev_last = null[-1]
+                            setting.prev_last = null[-1]
             page.append(line)
         pages.append(page)
     return pages, lost / done if done else 0.0
@@ -513,6 +514,95 @@ def generate(device: Device, machine: Machine, group: str, f: float, rng: random
 
 def row_place(sign: str) -> int:
     return ROW_SIGNS.index(sign) if sign not in ("t", "y", "e") else {"t": 10, "y": 14, "e": 15}[sign]
+
+
+def row_sign(place: int) -> list[str]:
+    """The units of the row item at `place` (ring 2, items 0-16): what a scribe copies as the setting."""
+    return list(units_of(wheel().rings[2][place % STEPS][0]))
+
+
+class Setting:
+    """
+    The wheel's turn as the scribe keeps it through one line, by the machine's rule (driver) and the marker axis.
+    A pseudorandom marker is a row sign the scribe picks; the wheel is set to its row place for the marker's scope
+    (line_first: the line, then the driver moves on from there; word_first: the word; word_last: the next word of
+    the line). A state marker copies the row sign at the current turn (word_last: the turn after the word, the next
+    letter's turn under the letter driver) and changes nothing. The rng is drawn in the old order when the marker
+    is none, so old seeds give the old texts.
+    """
+
+    def __init__(self, device: Device, machine: Machine, rng: random.Random, page_turn: int, line_no: int) -> None:
+        self.device, self.machine, self.rng, self.page_turn = device, machine, rng, page_turn
+        self.pseudo = machine.marker_mode == "pseudorandom"
+        k = machine.step
+        self.line_turn = rng.randrange(STEPS) if machine.driver in ("word", "letter", "prevword") else (page_turn + k * line_no) % STEPS
+        self.indicator = None
+        if machine.driver == "indicator":
+            self.indicator = rng.choice(ROW_SIGNS)
+            self.line_turn = row_place(self.indicator)
+        self.line_marker = None
+        if machine.marker == "line_first" and self.pseudo:
+            self.line_marker = rng.choice(ROW_SIGNS)
+            self.line_turn = row_place(self.line_marker)
+        self.turn = self.line_turn
+        self.letter_base, self.letter_no = self.line_turn, 0
+        self.forced: int | None = None
+        self.prev_last: str | None = None
+        self.word_no = -1
+
+    def start_word(self) -> list[str]:
+        """Set the turn for the next word; the units glued in front of it (indicator, marker)."""
+        m, k = self.machine, self.machine.step
+        self.word_no += 1
+        sign = None
+        if self.forced is not None:
+            self.reset(self.forced)
+            self.forced = None
+        elif m.marker == "word_first" and self.pseudo:
+            sign = self.rng.choice(ROW_SIGNS)
+            self.reset(row_place(sign))
+        elif m.driver == "none":
+            self.turn = self.line_turn if self.line_marker else 0
+        elif m.driver == "page":
+            self.turn = self.line_turn if self.line_marker else self.page_turn
+        elif m.driver in ("word", "indicator"):
+            self.turn = (self.line_turn + k * self.word_no) % STEPS
+        elif m.driver == "prevword" and self.prev_last is not None:
+            place = self.device.places.get(self.prev_last)
+            if place is not None:
+                self.turn = (place + k) % STEPS
+        front: list[str] = []
+        if self.indicator is not None and self.word_no == 0:
+            front.append(self.indicator)
+        if m.marker == "line_first" and self.word_no == 0:
+            front += [self.line_marker] if self.pseudo else row_sign(self.current())
+        if m.marker == "word_first":
+            front += [sign] if self.pseudo else row_sign(self.current())
+        return front
+
+    def reset(self, turn: int) -> None:
+        self.turn = self.letter_base = turn
+        self.letter_no = 0
+
+    def current(self) -> int:
+        """The turn of the next letter."""
+        if self.machine.driver == "letter":
+            return (self.letter_base + self.machine.step * self.letter_no) % STEPS
+        return self.turn
+
+    def advance(self) -> None:
+        self.letter_no += 1
+
+    def end_word(self, last_unit: str) -> list[str]:
+        """The machine wrote `last_unit` last; the units glued behind the word (marker)."""
+        self.prev_last = last_unit
+        if self.machine.marker != "word_last":
+            return []
+        if not self.pseudo:
+            return row_sign(self.current())
+        sign = self.rng.choice(ROW_SIGNS)
+        self.forced = row_place(sign)
+        return [sign]
 
 
 def load_targets() -> dict:
@@ -870,13 +960,19 @@ def check3_job(args: tuple[int, int, int, int | None]) -> dict:
 
 
 SEAM_AXES = False
+MARKER_AXES = False
 
 
 def axis_plants() -> list[Machine]:
     """
     The planted machines with the scribe's axes: plant i gets null NULLS[i % 3] and q QS[(i // 3) % 3]; with
-    SEAM_AXES null SEAM_NULLS[i % 3], nullstate NULLSTATES[(i // 3) % 2], q QS[(i // 6) % 3].
+    SEAM_AXES null SEAM_NULLS[i % 3], nullstate NULLSTATES[(i // 3) % 2], q QS[(i // 6) % 3]; with MARKER_AXES the
+    seam axes and, twice over, the marker combination MARKER_COMBOS[(i + shift) % 6] for shift 0 and 3.
     """
+    if MARKER_AXES:
+        base = [dataclasses.replace(m, null=SEAM_NULLS[i % 3], nullstate=NULLSTATES[(i // 3) % 2], q=QS[(i // 6) % 3]) for i, m in enumerate(plants())]
+        combos = [MARKER_COMBOS[(i + shift) % len(MARKER_COMBOS)] for shift in (0, 3) for i in range(len(base))]
+        return [dataclasses.replace(base[j % len(base)], marker=mk, marker_mode=mode) for j, (mk, mode) in enumerate(combos)]
     if SEAM_AXES:
         return [dataclasses.replace(m, null=SEAM_NULLS[i % 3], nullstate=NULLSTATES[(i // 3) % 2], q=QS[(i // 6) % 3]) for i, m in enumerate(plants())]
     return [dataclasses.replace(m, null=NULLS[i % 3], q=QS[(i // 3) % 3]) for i, m in enumerate(plants())]
@@ -898,11 +994,19 @@ def check3(workers: int, axes: bool = False) -> None:
     kept2 = kept_conditions()
     ms = axis_plants() if axes else plants()
     reps = AXIS_REPS if axes else REPS
-    cache = Path("sieve_check3_seam_values.json") if SEAM_AXES else CHECK3_AXES_CACHE if axes else CHECK3_CACHE
+    cache = Path("sieve_check3_marker_values.json") if MARKER_AXES else Path("sieve_check3_seam_values.json") if SEAM_AXES else CHECK3_AXES_CACHE if axes else CHECK3_CACHE
+    if MARKER_AXES:
+        print("WITH THE MARKER AXIS: every plant of the seam axes twice, each time with one marker combination (marker x mode);")
+        print("  a marker is not written by the wheel: state = the row sign at the current turn, pseudorandom = a row sign the")
+        print("  scribe picks and sets the wheel by. Every condition is measured on the written text, marker included, as the")
+        print("  manuscript's targets are (sieve_grammar docstring, Marker).")
+        print("PREDICTION (written before the numbers): the marker is part of the plant's own centre, so most conditions hold as")
+        print("  before (>= 95 %); the seam M1/M2 of word_first and word_last pseudorandom plants is the shakiest (a free sign at")
+        print("  the seam makes M1 small and M2 a ratio of small numbers).")
     if axes:
         print("WITH THE SCRIBE'S AXES: null inside / edge / word, q none / prefix_o / y_to_qo, one combination a plant:")
         for i, m in enumerate(ms):
-            print(f"  plant {i:2}: null {m.null}, state {m.nullstate}, q {m.q}  ({m.name})")
+            print(f"  plant {i:2}: null {m.null}, state {m.nullstate}, q {m.q}" + ("" if m.marker == "none" else f", marker {m.marker} {m.marker_mode}") + f"  ({m.name})")
     print("Check of floor 3: a machine passes when SOME of K = 9 draws (every language once, a fresh key) at SOME F of")
     print(f"the grid {F_GRID} has the condition inside the band (the planted machine's own value +- tol). Per plant {len(LANGUAGES)} languages x")
     print(f"{reps} key draws x {len(F_GRID)} F; P(pass) by {RESAMPLES} resamples of one key draw per language. A condition stays when every plant")
@@ -955,6 +1059,23 @@ def check3(workers: int, axes: bool = False) -> None:
         print(f"  joint under {KEEP:.0%}: dropped {worst}; joint now min {min(joint):.0%}")
     print(f"\n  floor 3 kept: {', '.join(keep3)}")
     print(f"  floor 3 dropped: {', '.join(c for c in FLOOR3 if c not in keep3)}")
+    if MARKER_AXES:
+        old_codes = json.loads(Path("sieve_check3_axes.json").read_text())
+        old_kept = old_codes["floor2_kept"] + old_codes["floor3_kept"]
+        joint_old = [p_pass(i, old_kept) for i in range(len(ms))]
+        print(f"\n  joint with the kept set of the last pilots (sieve_check3_axes.json, {len(old_kept)} conditions): min {min(joint_old):.0%}, plants under {KEEP:.0%}: {sum(j < KEEP for j in joint_old)} of {len(ms)}")
+        for combo in MARKER_COMBOS:
+            js = [j for j, m in zip(joint_old, ms) if (m.marker, m.marker_mode) == combo]
+            print(f"    {combo[0]:10} {combo[1]:12} plants {len(js):2}  joint min {min(js):4.0%}  mean {statistics.fmean(js):4.0%}")
+        for i, (j, m) in enumerate(zip(joint_old, ms)):
+            if j < KEEP:
+                print(f"    plant {i:2} under {KEEP:.0%}: {j:4.0%}  {m}{'  [constant marker]' if constant_marker(m) else ''}")
+        rest = [j for j, m in zip(joint_old, ms) if not constant_marker(m)]
+        print(f"  POST HOC (after seeing the plants above): without the constant-marker plants (a state marker of a word under a")
+        print(f"  driver that holds the turn over the line or page, none / page / line: the same sign before or after every word,")
+        print(f"  a fixed prefix, no setting) joint min {min(rest):.0%} over {len(rest)} plants, under {KEEP:.0%}: {sum(j < KEEP for j in rest)}")
+        Path("sieve_check3_marker.json").write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint), "joint_min_old_kept": min(joint_old)}, indent=1))
+        return
     Path("sieve_check3_seam.json" if SEAM_AXES else "sieve_check3_axes.json" if axes else "sieve_check3.json").write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint)}, indent=1))
 
 
@@ -1173,9 +1294,111 @@ def axis_pilot(workers: int, n: int, seam: bool = False) -> None:
     print(f"\n  survivors listed in {'sieve_seam_survivors.txt' if seam else 'sieve_axes_survivors.txt'} ({len(passed)})")
 
 
+def constant_marker(machine: Machine) -> bool:
+    """A state marker of a word under a driver that holds the turn over a line or page: the same sign at every word."""
+    return machine.marker in ("word_first", "word_last") and machine.marker_mode == "state" and machine.driver in ("none", "page", "line")
+
+
+def marker_pilot_machines() -> list[tuple[Machine, int]]:
+    """The 200 machines of pilotseam, rebuilt from its seed in its order (as sieve_readback.seam_pilot_machines)."""
+    rng = random.Random(SEED + 2)
+    l2, l3 = list(programs(2)), list(programs(3))
+    out = []
+    for _ in range(SEAM_PILOT):
+        p = rng.choice(l2) if rng.random() < 0.4 else rng.choice(l3)
+        m = random_machine(p, rng)
+        m = dataclasses.replace(m, null=rng.choice(SEAM_NULLS), q=rng.choice(QS), nullstate=rng.choice(NULLSTATES))
+        out.append((m, rng.randrange(2**31)))
+    return out
+
+
+def marker_pilot(workers: int, part: tuple[int, int] = (0, 1)) -> None:
+    """
+    The 200 machines of pilotseam, each with every marker combination (paired: the same machine, seed and floor
+    1); floors 2+3 jointly by axis_pilot_job. Without a marker the machines are the pilotseam run itself
+    (sieve_seam_survivors.txt, rebuilt texts identical: Setting draws the rng in the old order). With part k/n
+    only every n-th job from k (a piece for the pool); the results per machine go to stdout as one JSON line
+    (MARKER_RESULTS ...), pilotmarkermerge puts the pieces together.
+    """
+    base = marker_pilot_machines()
+    jobs = [(dataclasses.replace(m, marker=mk, marker_mode=mode), seed) for m, seed in base for mk, mode in MARKER_COMBOS]
+    skipped = [j for j in jobs if constant_marker(j[0])]
+    jobs = [j for j in jobs if not constant_marker(j[0])][part[0] :: part[1]]
+    print(f"  left out: {len(skipped)} constant-marker combinations (state word markers under none / page / line; check3marker); part {part[0]}/{part[1]}: {len(jobs)} jobs")
+    t0 = time.time()
+    results = []
+    name = f"pilotmarker_p{part[0]}of{part[1]}"
+    with Pool(workers) as pool:
+        for i, r in enumerate(pool.imap_unordered(marker_pilot_job, jobs, chunksize=2)):
+            results.append(r)
+            put_progress(name, i + 1, len(jobs), t0)
+    put_progress(name, len(jobs), len(jobs), t0, force=True)
+    keys = ("machine", "base", "marker", "marker_mode", "floor1", "passed", "at", "fails", "texts")
+    print("MARKER_RESULTS " + json.dumps([{k: r.get(k) for k in keys} for r in results]))
+    if part[1] == 1:
+        report_marker_pilot(results, len(base), time.time() - t0, workers)
+
+
+def put_progress(name: str, done: int, total: int, t0: float, force: bool = False) -> None:
+    """The job's status in the form lamac_view.PROGRESS reads."""
+    import lamac
+
+    elapsed = time.time() - t0
+    left = f"{(total - done) * elapsed / done / 60:.0f} min" if done else "?"
+    head = f"{name} @{lamac.machine_name()}  machines {done}/{total} marker pilot  {100 * done / max(1, total):.0f}%  left {left}  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+    lamac.put_status(name, head + "\n", Path("lamac_status"), force=force)
+
+
+def marker_pilot_merge(paths: list[str]) -> None:
+    """The pieces of pilotmarker (try outputs with a MARKER_RESULTS line) put together and reported."""
+    results = []
+    for path in paths:
+        line = next(l for l in Path(path).read_text().splitlines() if l.startswith("MARKER_RESULTS "))
+        results.extend(json.loads(line[len("MARKER_RESULTS ") :]))
+    report_marker_pilot(results, SEAM_PILOT, float("nan"), 0)
+
+
+def report_marker_pilot(results: list[dict], n_base: int, seconds: float, workers: int) -> None:
+    survivors_none = {line.rsplit(" | ", 1)[0] for line in Path("sieve_seam_survivors.txt").read_text().splitlines() if line.strip()}
+    codes = json.loads(Path("sieve_check3_axes.json").read_text())
+    print(f"PILOT OF THE MARKER AXIS: the {n_base} machines of pilotseam x {len(MARKER_COMBOS)} marker combinations, constant markers left out = {len(results)} machines;")
+    print(f"  floors 2+3 jointly as pilotseam ({', '.join(codes['floor2_kept'] + codes['floor3_kept'])}), {len(LANGUAGES)} languages x F {AXIS_F}.")
+    print(f"  Without a marker (pilotseam, sieve_seam_survivors.txt): {len(survivors_none)} of {n_base} pass.")
+    print("PREDICTION (written before the numbers): state markers change little (a row sign more per line or word, +-3 points);")
+    print("  word_first and word_last pseudorandom break the seam M1 (a free sign at the seam) and pass fewer, line_first")
+    print("  pseudorandom about as many as none; no combination passes more than twice the none rate.")
+    print(f"\n  {len(results)} machines, {sum(r['texts'] for r in results)} texts in {seconds:.0f} s on {workers} workers")
+    rest = [r for r in results if not r["floor1"]]
+    print(f"  floor 1 (static, the marker does not touch it) cuts {len(results) - len(rest)} of {len(results)}")
+    print("\n  combination            pass floors 1-3   of none-survivors   new (none cut them)   commonest fails")
+    for combo in MARKER_COMBOS:
+        rs = [r for r in results if (r["marker"], r["marker_mode"]) == combo]
+        if not rs:
+            continue
+        passed = [r for r in rs if r["passed"]]
+        kept = sum(r["base"] in survivors_none for r in passed)
+        new = len(passed) - kept
+        fails = Counter(c for r in rs if not r["floor1"] and not r["passed"] for c in r["fails"])
+        print(f"    {combo[0]:10} {combo[1]:12} {len(passed):3} of {len(rs)} = {len(passed) / len(rs):5.1%}   {kept:3} of {len(survivors_none)}   {new:3}   " + ", ".join(f"{c} {n}" for c, n in fails.most_common(4)))
+    any_combo = {r["base"] for r in results if r["passed"]}
+    print(f"\n  machines passing with SOME marker combination: {len(any_combo)} of {n_base} ({len(any_combo - survivors_none)} not passing without a marker)")
+    Path("sieve_marker_survivors.txt").write_text("\n".join(f"{r['machine']} | {r['at']}" for r in results if r["passed"]) + "\n")
+    print(f"  survivors listed in sieve_marker_survivors.txt ({sum(r['passed'] for r in results)})")
+
+
+def marker_pilot_job(job: tuple) -> dict:
+    machine, seed = job
+    out = axis_pilot_job(job)
+    out["marker"], out["marker_mode"] = machine.marker, machine.marker_mode
+    out["base"] = str(dataclasses.replace(machine, marker="none", marker_mode="state"))
+    return out
+
+
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("what", choices=("check", "pilot", "check3", "pilot3", "check3axes", "pilotaxes", "pilotseam", "check3seam", "static"))
+    p.add_argument("what", choices=("check", "pilot", "check3", "pilot3", "check3axes", "pilotaxes", "pilotseam", "check3seam", "check3marker", "pilotmarker", "pilotmarkermerge", "static"))
+    p.add_argument("--part", default="0/1", help="pilotmarker: piece k/n of the jobs (every n-th from k)")
+    p.add_argument("paths", nargs="*", help="pilotmarkermerge: try outputs of the pieces")
     p.add_argument("--n", type=int, default=PILOT3)
     p.add_argument("--without", nargs="*", default=[], help="pilot3: leave these conditions out (a diagnostic)")
     p.add_argument("--workers", type=int, default=2)
@@ -1193,6 +1416,15 @@ def main() -> None:
         global SEAM_AXES
         SEAM_AXES = True
         check3(a.workers, axes=True)
+    elif a.what == "check3marker":
+        global MARKER_AXES
+        MARKER_AXES = True
+        check3(a.workers, axes=True)
+    elif a.what == "pilotmarker":
+        k, n = (int(x) for x in a.part.split("/"))
+        marker_pilot(a.workers, (k, n))
+    elif a.what == "pilotmarkermerge":
+        marker_pilot_merge(a.paths)
     elif a.what == "pilotseam":
         axis_pilot(a.workers, a.n if a.n != PILOT3 else SEAM_PILOT, seam=True)
     elif a.what == "pilotaxes":
