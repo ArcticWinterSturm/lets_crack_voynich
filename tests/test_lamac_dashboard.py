@@ -288,6 +288,7 @@ FAMILY_SAMPLES = {
     "kostra_p3": ["kostra_p3_check_nearest", "kostra_p3_frm_k2c34copy3proj_belowrnext_g1_A"],
     "kostra_p4v": ["kostra_p4v_check", "kostra_p4v_k2c34copy3proj_belowrnexto4_abbr_merged"],
     "kostra_p4s": ["kostra_p4s_check", "kostra_p4s_k4c34copy3proj_above_words"],
+    "kostra_p4c": ["kostra_p4c_check", "kostra_p4c_k4c34copy3proj_below_merged_char_p2of3", "kostra_p4c_k2c23copy3first1_words_vword"],
     "kostra_p4": ["kostra_p4_check", "kostra_p4_k2c34signs4signrnearest"],
     "kostra_p5": ["kostra_p5_check", "kostra_p5_frm_k2c34copy3proj_belowrnexto4_g1_A"],
     "p2_repro": ["p2_repro"],

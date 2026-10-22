@@ -1,0 +1,52 @@
+== kostra_p4c check: the inscription of f66r in the units of the canon, at most 1 error of the scribe
+   targets: o t e e e o d aiin e e t y y k e e s e e e m | o t e e e o d aiin e e t y y k e i s e e e m (21 units)
+
+-- prediction (written before the numbers)
+   plants clean: found with errors 0 and 1 in every plant (errors 1 only widens the search)
+   plants with 1 error: found with errors 1 in every plant (unless a search runs out of nodes), with errors 0 in under 20 %
+   planted configuration: the true table composes more than every null table in >= 80 % of the plants at errors 1
+   manuscript sample: no configuration composes with the true table at errors 0 (as kostra_p4s); null tables compose
+   in under 1 % of the configurations at errors 0 and under 5 % at errors 1; errors 1 costs 1.5-3 x the time of errors 0
+
+-- devices: 39 of 384 hold every unit of the target (with the table's partners); sample: k4c34copy3proj_below, k2c34copy3half2rnearest, k2c23copy4proj_above, k2c34copy3half2rnext, k2c34copy3half2o4, k4c34copy3half2, k2c23copy3proj_abovernexto4, k4c23copy4first3rnearest
+
+-- plants: 384 asked, 336 made, 48 without a plant of the inscription's length
+   planted with 0 error(s): 168
+     found with errors 0: 168/168 (100 %), open 0/168 (0 %)
+     found with errors 1: 168/168 (100 %), open 0/168 (0 %)
+     planted configuration, errors 0: true table above every null table 158/168 (94 %), some null table composes 28/168 (17 %); composing (pattern x start) true median 272, null max median 0
+     planted configuration, errors 1: true table above every null table 158/168 (94 %), some null table composes 29/168 (17 %); composing (pattern x start) true median 1428, null max median 0
+   planted with 1 error(s): 168
+     found with errors 0: 120/168 (71 %), open 0/168 (0 %)
+     found with errors 1: 168/168 (100 %), open 0/168 (0 %)
+     planted configuration, errors 0: true table above every null table 153/168 (91 %), some null table composes 14/168 (8 %); composing (pattern x start) true median 272, null max median 0
+     planted configuration, errors 1: true table above every null table 163/168 (97 %), some null table composes 16/168 (10 %); composing (pattern x start) true median 1428, null max median 0
+     error wrong: 73, found with errors 1 73/73 (100 %), with errors 0 55/73 (75 %), stands out at errors 1 70/73 (96 %)
+     error left_out: 42, found with errors 1 42/42 (100 %), with errors 0 34/42 (81 %), stands out at errors 1 42/42 (100 %)
+     error slip: 53, found with errors 1 53/53 (100 %), with errors 0 31/53 (58 %), stands out at errors 1 51/53 (96 %)
+   no plant: k4c23copy4first3rnearest merged: impossible: 4 writing items
+   no plant: k4c23copy4first3rnearest words: impossible: 4 writing items
+
+-- manuscript sample: 256 configurations (every 400-th of the sample devices, words and merged)
+   errors 0: true table composes 0/256 (0 %), a null table composes 0/256 (0 %), true above every null 0/256 (0 %), open searches 0, seconds per configuration mean 0.16, max 0.5
+   errors 1: true table composes 0/256 (0 %), a null table composes 0/256 (0 %), true above every null 0/256 (0 %), open searches 0, seconds per configuration mean 0.38, max 1.8
+
+-- cost at errors 1: 5,900,544 configurations in the job file (device x turn x mode), mean 0.38 s each = 627 core-h
+   longest job (one device x one turn x one mode): 7,072 configurations; at the sample mean 0.8 h, at the slowest sample device's mean (1.04 s) 2.0 h
+   k2c23copy3proj_abovernexto4 merged: 26 configurations, mean 0.54 s
+   k2c23copy3proj_abovernexto4 words: 26 configurations, mean 0.23 s
+   k2c23copy4proj_above merged: 26 configurations, mean 0.57 s
+   k2c23copy4proj_above words: 26 configurations, mean 0.23 s
+   k2c34copy3half2o4 merged: 27 configurations, mean 0.42 s
+   k2c34copy3half2o4 words: 27 configurations, mean 0.19 s
+   k2c34copy3half2rnearest merged: 1 configurations, mean 0.26 s
+   k2c34copy3half2rnearest words: 1 configurations, mean 0.31 s
+   k2c34copy3half2rnext merged: 1 configurations, mean 0.19 s
+   k2c34copy3half2rnext words: 1 configurations, mean 0.19 s
+   k4c23copy4first3rnearest words: 1 configurations, mean 0.00 s
+   k4c34copy3half2 merged: 24 configurations, mean 0.33 s
+   k4c34copy3half2 words: 23 configurations, mean 0.14 s
+   k4c34copy3proj_below merged: 23 configurations, mean 1.04 s
+   k4c34copy3proj_below words: 23 configurations, mean 0.21 s
+
+   check ran 28.4 min on 2 processes

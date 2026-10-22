@@ -14,6 +14,7 @@ Mode      words: Latin word i -> group i of the target, as kostra_inscription.py
 Everything else (targets ykeeschem / ykeischem, configurations, controls, nulls on composing configurations: 3
 shuffled wheels, 5 random targets) is kostra_inscription.py's; nothing of the Stateful Wheel is left out here.
 
+Superseded  main refuses to run (kostra_inscription.SUPERSEDED); install() and the patterns serve kostra_p4c.
 Queue     `kostra_p4v: --job NAME --set main|abbr --mode words|merged --ring R ...` (one device per job);
           rows: --write-jobs (data/kostra_p4v_jobs.txt), main first, abbr last.
 
@@ -25,7 +26,6 @@ PYTHONPATH=../scripts uv run --project .. python ../scripts/kostra_inscription_v
 from __future__ import annotations
 
 import sys
-import argparse
 import itertools
 from pathlib import Path
 
@@ -133,25 +133,7 @@ def write_jobs() -> None:
 
 
 def main() -> None:
-    p = argparse.ArgumentParser(add_help=False)
-    p.add_argument("--set", dest="which", choices=tuple(W2), default="main")
-    p.add_argument("--mode", choices=("words", "merged"), default="words")
-    p.add_argument("--write-jobs", action="store_true")
-    mine, rest = p.parse_known_args()
-    if mine.write_jobs:
-        write_jobs()
-        return
-    sys.argv = [sys.argv[0], *rest]
-    table = install(mine.which, mine.mode)
-    print(f"== floor 4 with dictated readings: set {mine.which}, mode {mine.mode}: {sum(map(len, table.values()))} readings in {len(table)} patterns", flush=True)
-    for k, rs in table.items():
-        print(f"   pattern {' '.join(k)}: {len(rs)} readings, e.g. {', '.join(rs[:3])}", flush=True)
-    args = ki.parse_args()
-    if args.job == "kostra_p4_local":
-        args.job = f"{FAMILY}_local"
-    ki.lamac.install_stop()
-    ki.run(args)
-
+    raise ValueError(ki.SUPERSEDED)
 
 if __name__ == "__main__":
     try:

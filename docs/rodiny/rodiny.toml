@@ -951,6 +951,15 @@ writeup = "kostra"
 status = "old"
 
 [[family]]
+id = "kostra_p4c"
+pattern = '^kostra_p4c_'
+title = "kostra p4c · Rosetta f66r in the canon"
+description = "the inscription of f66r (otcheodaiin | chty | ykeeschem / ykeischem) from the dictated Latin readings through every configuration of the skeleton, in the units of the canon, with the substitution table of rings 1 and 3 and at most 1 error of the scribe (wrong piece, left-out piece, slipped turn) (scripts/kostra_inscription_subst.py)"
+writeup = "kostra"
+status = "reads"
+note = "Replaces kostra_p4s (glyph alphabet, no errors; p4 / p4v / p4s refused by the scripts). A finding is a configuration the manuscript's table composes more often than every relabelled table; the check first (data/kostra_p4s_canon_check_run.txt)."
+
+[[family]]
 id = "kostra_p5"
 pattern = '^kostra_p5_'
 title = "kostra p5"

@@ -10,7 +10,10 @@ Readings  the table of remotefox_analyza_kola.md (Nápis latinkou u kresby dvou 
           (5): 300 readings.
 Targets   both readings of the last word, as the Stateful Wheel (f66r_stateful_wheel.TARGETS) groups them:
           `otcheodaiin | chty | ykeeschem` and `... | ykeischem`; Latin word i -> group i; every group is one
-          Voynich word for the schedule (turn vword). Alphabet of kostra (ch -> e e, t f kept), pf and rs folded.
+          Voynich word for the schedule (turn vword). Alphabet of kostra (kostra.ALPHABET: the units of the canon,
+          ch -> e e, the a family one unit, t and k apart, every reading of a bench an alternative), pf and rs folded.
+Superseded  main refuses to run (SUPERSEDED): the rows of kostra_p4 / kostra_p4v were run on the glyph alphabet
+          and their names hold those checkpoints; kostra_inscription_subst.py (kostra_p4c) is the canonical run.
 Configuration  device x turn x step x start setting x seam variant x empty x pf x rs (kostra.Skeleton; group and
           form do not apply: the unit is the Latin word, the inscription stands on f66r).
 Search    key-free first: every group must split into exactly as many pieces as its Latin word has letters at the
@@ -71,14 +74,15 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 JOBS = DATA / "kostra_p4_jobs.txt"
 
 
-def main() -> None:
-    args = parse_args()
-    if args.write_jobs:
-        write_jobs()
-        return
+SUPERSEDED = (
+    "kostra_p4 and kostra_p4v ran on the glyph alphabet (the a family cut, sh one glyph) and their job names hold those "
+    "checkpoints, so the queue would adopt them: the inscription runs in the units of the canon as kostra_p4c "
+    "(kostra_inscription_subst.py); the functions here stay in use by it"
+)
 
-    lamac.install_stop()
-    run(args)
+
+def main() -> None:
+    raise ValueError(SUPERSEDED)
 
 
 def parse_args() -> argparse.Namespace:
@@ -100,12 +104,13 @@ def readings() -> list[tuple[str, str, str]]:
 
 
 def target_words(words: tuple[str, ...], fold: dict[str, str]) -> list[kostra.Word]:
-    return [kostra.folded(fp.piece_glyphs(w), fold) for w in words]
+    """The target words in kostra's alphabet (the units of the canon, every reading as an alternative), folded."""
+    return [fp.as_word(tuple(kostra.folded(r, fold) for r in fp.piece_readings(w, alphabet=kostra.ALPHABET))) for w in words]
 
 
 def null_targets(fold: dict[str, str], rng: random.Random) -> list[list[kostra.Word]]:
-    """NULL_TARGETS targets of manuscript words with the glyph lengths of the inscription's five words, grouped 2 + 1 + 2."""
-    lengths = [len(fp.piece_glyphs(w)) for w in NULL_WORDS]
+    """NULL_TARGETS targets of manuscript words with the unit lengths of the inscription's five words, grouped 2 + 1 + 2."""
+    lengths = [len(fp.piece_readings(w, alphabet=kostra.ALPHABET)[0]) for w in NULL_WORDS]
     by_length: dict[int, list[kostra.Word]] = {}
     for page in kostra.manuscript("B", "keep", "asis", "asis") + kostra.manuscript("A", "keep", "asis", "asis"):
         for line in page.lines:
