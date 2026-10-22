@@ -1,0 +1,789 @@
+"""
+The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings
+as conditions at once, machines from a grammar of human operations, the ones that cannot meet them out, the brute
+force only over the rest, "from years to days"). A sieve of NECESSARY conditions, not a proof.
+
+Grammar   a program is VSTUP . [0 to 2 of POHYB or UPRAVA] . VYSTUP, and a rule of turning on top (OTOCENI):
+            VSTUP   (input ring 1 to 4) x (grain: "item" an item is a cell, "sign" one-sign items only, "unit" a unit
+                    inside an item, aiin in daiin) = 12. A cell is a SIGN, not an item (skill rule 5): the items of
+                    the same text are one cell, a letter's occurrence starts from any of them; on ring 2 f and p of
+                    place 9 are one cell.
+            POHYB   the moves of wheel_programs (below above opposite quarter facing next prev twin) = 8, applied to
+                    the position before the output.
+            VYSTUP  (output ring 1 to 4) x (on the spoke: the item of that ring at the same angle, nearest; above /
+                    below: the stretch of the neighbouring ring over that item's arc, wheel_programs proj_*) = 12;
+                    crossing the cut 2/3 applies the turn (wheel_programs).
+            UPRAVA  applied to the written piece (canonical units): half1 half2 first1-3 last1-3 sign (None when the
+                    item is too short, as wheel_programs), cut<X (the units before X) and cut>X (X and after) for 15
+                    units X (an item without X is written whole: the scribe cuts where he can), rewrite of the
+                    first or last unit by the first unit of the item below or above the output item (RemoteFox's
+                    sher -> aiin) = 43. (The catalog counts 66; the 30 cuts and 4 rewrites here, 7b's 26 rewrites by
+                    the pair table of rings 1/3 are not built.)
+            OTOCENI (driver) x (k 0..16): none, page (a random turn a page), line (page turn + k * line), word (line
+                    turn + k * word), letter (line turn + k * letter), prevword (the place of the last unit of the
+                    word before on the input ring, + k; the first word of a line a random turn), indicator (a random
+                    row sign glued in front of the line, its row place + k * word). The beak alignments of 7b are
+                    not built.
+          Length 2: 144 programs, 3: 144 * 51 = 7 344, 4: 144 * 51^2 = 374 544 (ordered).
+Machine   program + rule + the unit of plain text (axis C: letter, group of 1-3 letters, syllable, word) + the
+          scribe: a share F of foreign pieces (an axis, F in [0.14, 0.5]: after every letter's piece the next is a
+          null with probability F; a null is a run of as many units as the piece just written out of a random word
+          of the manuscript (hands 2+3), as lamac_hruba's --plant-foreign-mode insert), 4 % errors per letter split
+          evenly into a wrong letter, a letter left out, the wheel slipped one click for the rest of the word.
+          The key: letters of the plain text (data/period, medieval fold, diacritics off) to cells at random,
+          injective while there are cells, then the rarest letters share cells.
+Text      the shape of hand 2's even pages (bucket stack: pages, words per line, ~5.3 k words); the words in the
+          wheel's units, then coarse() of sieve_targets: the same function the targets went through.
+Floor 1   static on the program (no key, no text), over all cells x 17 turns: F1w writable share >= 0.5 (a cell
+          writes at a turn when any of its items does); F1n at least 4 distinct pieces at turn 0; F1g share of
+          pieces with two gallows <= 5 * M19 + 0.05; F1l mean piece length (coarse) <= M22 + 1.5 (a word holds at
+          least one piece; M19 and M22 the manuscript's band ends, or the planted machine's own value in the check).
+Floor 2   the conditions of floor 2 in sieve_targets.json on ONE generated text: inside the band (lo, hi by the
+          direction). Floor-3 conditions (key, language) are computed on the same text and printed as
+          information only (one draw cannot cut by them). A value that cannot be computed (M2 without a seam,
+          M4 with under 50 line pairs) cuts nothing.
+Check     (before the pilot) planted machines from the grammar, RemoteFox's examples among them: one text of the
+          machine is the "manuscript" (its own key, language, F), its values the centre, tol of sieve_targets.json
+          around it; then DRAWS draws of a new key and language, each written at every F of F_GRID. Two readings of
+          F: literal (one F of the grid per draw, F drawn) and axis (the draw passes when the text at ANY F passes:
+          F is an axis the sieve scans, not a nuisance). A condition stays in floor 2 when every planted machine
+          passes it in >= 95 % of the draws under the axis reading, else it is dropped (printed why); the literal
+          reading is printed beside it. Then the conditions kept, jointly at one F. Floor 1 against the planted
+          machine's own M19 and M22.
+Pilot     random machines (all of length 2 and a sample of length 3, a random rule, C and language each), floor 1,
+          then floor 2 with the conditions that stayed, F scanned over F_GRID until one passes; the share each
+          floor cuts, the conditions that cut most, the survivors by axis; a sub-sample of machines over every unit
+          C (does a program + rule pass for ANY C?), and the arithmetic of what is left of the whole grammar.
+
+Run from data/:
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py check > sieve_check_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilot > sieve_pilot_run.txt
+"""
+
+from __future__ import annotations
+
+import re
+import sys
+import json
+import math
+import time
+import random
+import argparse
+import itertools
+import statistics
+import unicodedata
+from pathlib import Path
+from collections import Counter
+from dataclasses import dataclass
+from multiprocessing import Pool
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import corpus  # noqa: E402
+import metrics  # noqa: E402
+import lamac_kolo as kolo  # noqa: E402
+import wheel_programs as wp  # noqa: E402
+import sieve_targets as st  # noqa: E402
+import canon_alphabet as canon  # noqa: E402
+
+TARGETS = Path("sieve_targets.json")
+PERIOD = Path("period")
+LANGUAGES = ("latin", "castilian", "enhg", "frm", "italianmed", "me", "mhg", "occitan", "oldczech")
+LANGUAGE_CHARS = 400_000
+RINGS = (1, 2, 3, 4)
+GRAINS = ("item", "sign", "unit")
+OUT_MODES = ("spoke", "above", "below")
+EMIT_OF = {"spoke": "whole", "above": "proj_above", "below": "proj_below"}
+SPLIT_UNITS = ("o", "d", "e", "y", "k", "s", "r", "l", "t", "v", "x", "m", "aiin", "ar", "al")
+EDITS = ("half1", "half2", "first1", "first2", "first3", "last1", "last2", "last3", "sign") + tuple(f"cut<{x}" for x in SPLIT_UNITS) + tuple(f"cut>{x}" for x in SPLIT_UNITS) + ("rw_first_below", "rw_last_below", "rw_first_above", "rw_last_above")
+MIDS = wp.MOVES + EDITS
+DRIVERS = ("none", "page", "line", "word", "letter", "prevword", "indicator")
+STEPS = 17
+UNITS_OF_C = ("letter", "group", "syllable", "word")
+F_RANGE = (0.14, 0.5)
+ERRORS = 0.04
+ROW_SIGNS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "t", "y", "e")
+FOLD = {"v": "u", "w": "u", "j": "i", "y": "i", "k": "c", "z": "s", "x": "s"}
+SYLLABLE = re.compile(r"[^aeiou]*[aeiou]+(?:[^aeiou]+$)?")
+DRAWS = 20
+F_GRID = (0.14, 0.23, 0.32, 0.41, 0.5)
+KEEP = 0.95
+SEED = 7
+PILOT_L3 = 1000
+PILOT_RULES_L2 = 4
+GRID_MACHINES = 40
+CHUNK = 25
+
+Word = tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class Program:
+    vin: tuple[int, str]
+    mids: tuple[str, ...]
+    vout: tuple[int, str]
+
+    def __str__(self) -> str:
+        return f"in{self.vin[0]}{self.vin[1]} {' '.join(self.mids) or '.'} out{self.vout[0]}{self.vout[1]}"
+
+    @property
+    def length(self) -> int:
+        return 2 + len(self.mids)
+
+
+@dataclass(frozen=True)
+class Machine:
+    program: Program
+    driver: str
+    step: int
+    unit: str
+    name: str = ""
+
+    def __str__(self) -> str:
+        return f"{self.program} | {self.driver} k{self.step} | {self.unit}"
+
+
+def programs(length: int):
+    for vin in itertools.product(RINGS, GRAINS):
+        for vout in itertools.product(RINGS, OUT_MODES):
+            for mids in itertools.product(MIDS, repeat=length - 2):
+                yield Program(vin, mids, vout)
+
+
+def grammar_size() -> dict[int, int]:
+    base = len(RINGS) * len(GRAINS) * len(RINGS) * len(OUT_MODES)
+    return {n: base * len(MIDS) ** (n - 2) for n in (2, 3, 4)}
+
+
+class Device:
+    """A program on the wheel: its cells, the piece a position writes at a turn (cached), the places for prevword."""
+
+    def __init__(self, wheel: wp.Wheel, program: Program) -> None:
+        self.wheel, self.program = wheel, program
+        ring, grain = program.vin
+        cells: dict[str, list[tuple[int, int]]] = {}
+        for i, (text, _, _) in enumerate(wheel.rings[ring]):
+            units = units_of(text)
+            if grain == "item":
+                keys = [text]
+            elif grain == "sign":
+                keys = [text] if len(units) == 1 else []
+            else:
+                keys = list(dict.fromkeys(units))
+            for key in keys:
+                if ring == 2 and key in ("f", "p"):
+                    key = "f|p"
+                cells.setdefault(key, []).append((ring, i))
+        self.cells = list(cells.values())
+        self.cache: dict[tuple[int, int, int], Word | None] = {}
+        self.places: dict[str, int] = {}
+        for i, (text, _, _) in enumerate(wheel.rings[ring]):
+            for u in units_of(text):
+                self.places.setdefault(u, round(wheel.mid[ring][i] / kolo.CLICK) % STEPS)
+
+    def piece(self, pos: tuple[int, int], turn: int) -> Word | None:
+        key = (pos[0], pos[1], turn)
+        if key not in self.cache:
+            self.cache[key] = self.compute(pos, turn)
+        return self.cache[key]
+
+    def compute(self, pos: tuple[int, int], turn: int) -> Word | None:
+        w = self.wheel
+        p: tuple[int, int] | None = pos
+        for m in self.program.mids:
+            if m in wp.MOVES:
+                p = w.move(p, m, turn)
+                if p is None:
+                    return None
+        ring, mode = self.program.vout
+        r, i = p
+        if ring == r:
+            out = (r, i)
+        else:
+            a = w.mid[r][i]
+            if r <= 2 < ring:
+                a -= turn * kolo.CLICK
+            elif ring <= 2 < r:
+                a += turn * kolo.CLICK
+            out = (ring, w.nearest(ring, a % 360))
+        text = w.emit(out, EMIT_OF[mode], turn)
+        if not text:
+            return None
+        units = units_of(text)
+        for m in self.program.mids:
+            if m not in wp.MOVES:
+                units = edit(units, m, w, out, turn)
+                if not units:
+                    return None
+        return units
+
+    def writes(self, cell: int, turn: int) -> Word | None:
+        for pos in self.cells[cell]:
+            piece = self.piece(pos, turn)
+            if piece:
+                return piece
+        return None
+
+    def static(self) -> dict[str, float]:
+        written = total = two = 0
+        lengths = []
+        for c in range(len(self.cells)):
+            for t in range(STEPS):
+                total += 1
+                piece = self.writes(c, t)
+                if piece is None:
+                    continue
+                written += 1
+                cw = st.coarse(piece)
+                lengths.append(len(cw))
+                two += sum(s in st.GALLOWS_SYMBOLS for s in cw) >= 2
+        distinct = len({self.writes(c, 0) for c in range(len(self.cells))} - {None})
+        return {"writable": written / total if total else 0.0, "distinct": distinct, "two_gallows": two / written if written else 0.0, "length": statistics.fmean(lengths) if lengths else 0.0, "cells": len(self.cells)}
+
+
+_UNITS: dict[str, Word] = {}
+
+
+def units_of(text: str) -> Word:
+    if text not in _UNITS:
+        _UNITS[text] = st.canonical_units(text)
+    return _UNITS[text]
+
+
+def edit(units: Word, name: str, wheel: wp.Wheel, out: tuple[int, int], turn: int) -> Word | None:
+    n = len(units)
+    if name == "half1":
+        return units[: max(1, n // 2)] if n >= 2 else None
+    if name == "half2":
+        return units[max(1, n // 2) :] if n >= 2 else None
+    if name == "sign":
+        return units if n == 1 else None
+    if name[:-1] in ("first", "last"):
+        k = int(name[-1])
+        if n <= k:
+            return None
+        return units[:k] if name.startswith("first") else units[-k:]
+    if name.startswith("cut"):
+        x = name[4:]
+        if x not in units:
+            return units
+        i = units.index(x)
+        return units[:i] if name[3] == "<" else units[i:]
+    if name.startswith("rw_"):
+        _, which, where = name.split("_")
+        other = wheel.move(out, where, turn)
+        if other is None:
+            return units
+        new = units_of(wheel.rings[other[0]][other[1]][0])
+        if not new:
+            return units
+        return (new[0],) + units[1:] if which == "first" else units[:-1] + (new[0],)
+    raise ValueError(name)
+
+
+def fold_letters(text: str) -> list[str]:
+    text = unicodedata.normalize("NFKD", text.lower())
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    words = re.findall(r"[a-z]+", text)
+    return ["".join(FOLD.get(c, c) for c in w) for w in words]
+
+
+_LANG: dict[str, list[str]] = {}
+
+
+def language_words(group: str) -> list[str]:
+    if group not in _LANG:
+        chars = 0
+        words: list[str] = []
+        for path in sorted(PERIOD.glob(f"{group}_*.txt")):
+            text = path.read_text(errors="ignore")[: LANGUAGE_CHARS - chars]
+            words.extend(fold_letters(text))
+            chars += len(text)
+            if chars >= LANGUAGE_CHARS:
+                break
+        _LANG[group] = [w for w in words if w]
+    return _LANG[group]
+
+
+_SHAPE: list[list[int]] | None = None
+_FOREIGN: list[Word] | None = None
+
+
+def shape() -> list[list[int]]:
+    """Words per line of hand 2's even pages (bucket stack)."""
+    global _SHAPE
+    if _SHAPE is None:
+        pages = st.manuscript(metrics.STACKS["bucket"], "2", False)[0::2]
+        _SHAPE = [[len(line) for line in page] for page in pages]
+    return _SHAPE
+
+
+def foreign_source() -> list[Word]:
+    global _FOREIGN
+    if _FOREIGN is None:
+        _FOREIGN = [st.canonical_units("".join(w)) for p in corpus.paragraphs(metrics.STACKS["bucket"], hands="23") for line in p for w in line]
+        _FOREIGN = [w for w in _FOREIGN if w]
+    return _FOREIGN
+
+
+def plain_chunks(group: str, unit: str, rng: random.Random):
+    words = language_words(group)
+    i = rng.randrange(len(words))
+    while True:
+        w = words[i % len(words)]
+        i += 1
+        if unit == "word":
+            yield w
+        elif unit == "syllable":
+            yield from SYLLABLE.findall(w) or [w]
+        elif unit == "letter":
+            yield from w
+        else:
+            j = 0
+            while j < len(w):
+                g = rng.choices((1, 2, 3), (0.4, 0.4, 0.2))[0]
+                yield w[j : j + g]
+                j += g
+
+
+def key_of(device: Device, group: str, rng: random.Random) -> dict[str, int]:
+    counts = Counter("".join(language_words(group)[:20000]))
+    letters = [c for c, _ in counts.most_common()]
+    cells = list(range(len(device.cells)))
+    rng.shuffle(cells)
+    return {c: cells[i] if i < len(cells) else rng.choice(cells) for i, c in enumerate(letters)}
+
+
+def generate(device: Device, machine: Machine, group: str, f: float, rng: random.Random, errors: float = ERRORS) -> tuple[list[list[list[Word]]], float]:
+    """One text of the machine in the shape of shape(): pages of lines of coarse words; and the share of letters lost."""
+    key = key_of(device, group, rng)
+    letters = list(key)
+    source = foreign_source()
+    chunks = plain_chunks(group, machine.unit, rng)
+    lost = done = 0
+    pages = []
+    k = machine.step
+    for page_shape in shape():
+        page_turn = rng.randrange(STEPS)
+        page = []
+        for line_no, n_words in enumerate(page_shape):
+            line_turn = rng.randrange(STEPS) if machine.driver in ("word", "letter", "prevword") else (page_turn + k * line_no) % STEPS
+            indicator = None
+            if machine.driver == "indicator":
+                indicator = rng.choice(ROW_SIGNS)
+                line_turn = row_place(indicator)
+            line = []
+            letter_no = 0
+            prev_last = None
+            turn = line_turn
+            for word_no in range(n_words):
+                if machine.driver == "none":
+                    turn = 0
+                elif machine.driver == "page":
+                    turn = page_turn
+                elif machine.driver in ("word", "indicator"):
+                    turn = (line_turn + k * word_no) % STEPS
+                elif machine.driver == "prevword" and prev_last is not None:
+                    place = device.places.get(prev_last)
+                    if place is not None:
+                        turn = (place + k) % STEPS
+                units: list[str] = []
+                slip = 0
+                for _ in range(8):
+                    chunk = next(chunks)
+                    for c in chunk:
+                        done += 1
+                        if machine.driver == "letter":
+                            turn = (line_turn + k * letter_no) % STEPS
+                        letter_no += 1
+                        roll = rng.random()
+                        if roll < errors / 3:
+                            continue
+                        if roll < 2 * errors / 3:
+                            c = rng.choice(letters)
+                        elif roll < errors:
+                            slip += 1
+                        cell = key.get(c)
+                        piece = None
+                        if cell is not None:
+                            positions = device.cells[cell]
+                            for pos in rng.sample(positions, len(positions)):
+                                piece = device.piece(pos, (turn + slip) % STEPS)
+                                if piece:
+                                    break
+                        if not piece:
+                            lost += 1
+                            continue
+                        units.extend(piece)
+                        while rng.random() < f:
+                            src = rng.choice(source)
+                            n = min(len(piece), len(src))
+                            s = rng.randrange(len(src) - n + 1)
+                            units.extend(src[s : s + n])
+                    if units:
+                        break
+                if not units:
+                    units = list(rng.choice(source))
+                if indicator is not None and word_no == 0:
+                    units.insert(0, indicator)
+                word = st.coarse(tuple(units))
+                prev_last = units[-1]
+                line.append(word)
+            page.append(line)
+        pages.append(page)
+    return pages, lost / done if done else 0.0
+
+
+def row_place(sign: str) -> int:
+    return ROW_SIGNS.index(sign) if sign not in ("t", "y", "e") else {"t": 10, "y": 14, "e": 15}[sign]
+
+
+def load_targets() -> dict:
+    data = json.loads(TARGETS.read_text())
+    return {"conditions": data["conditions"], "targets": data["variants"]["plain"]["targets"]}
+
+
+def floor1(stat: dict[str, float], m19: float, m22: float) -> list[str]:
+    fails = []
+    if stat["writable"] < 0.5:
+        fails.append("F1w")
+    if stat["distinct"] < 4:
+        fails.append("F1n")
+    if stat["two_gallows"] > 5 * m19 + 0.05:
+        fails.append("F1g")
+    if stat["length"] > m22 + 1.5:
+        fails.append("F1l")
+    return fails
+
+
+def inside(value: float, lo: float | None, hi: float | None) -> bool:
+    if value != value:
+        return True
+    return (lo is None or value >= lo) and (hi is None or value <= hi)
+
+
+def band_around(centre: dict[str, float], targets: dict, conditions: dict, code: str) -> tuple[float | None, float | None]:
+    t, d = targets[code], conditions[code]["direction"]
+    tol = t["tol"]
+    v = centre[code]
+    return (v - tol if d in ("range", "min") else None, v + tol if d in ("range", "max") else None)
+
+
+_WHEEL: wp.Wheel | None = None
+
+
+def wheel() -> wp.Wheel:
+    global _WHEEL
+    if _WHEEL is None:
+        _WHEEL = wp.Wheel(kolo.load_rings())
+    return _WHEEL
+
+
+def plants() -> list[Machine]:
+    """Planted machines from the grammar; the first four are RemoteFox's examples (22 Oct 2026)."""
+    P = Program
+    return [
+        Machine(P((2, "sign"), (), (4, "spoke")), "word", 1, "group", "aiin from ring 4 (row sign in, ring 4 on the spoke)"),
+        Machine(P((2, "sign"), ("cut>aiin",), (3, "spoke")), "prevword", 0, "group", "d.aiin cut: ring 3 on the spoke, from aiin on"),
+        Machine(P((4, "sign"), (), (2, "spoke")), "line", 1, "group", "in on ring 4, out from the row"),
+        Machine(P((1, "item"), ("rw_last_below",), (1, "spoke")), "page", 0, "group", "rewrite of the last unit by the item below"),
+        Machine(P((2, "sign"), ("rw_first_above",), (3, "spoke")), "indicator", 2, "group", "rewrite of the first unit by the item above"),
+        Machine(P((2, "item"), ("cut<aiin",), (3, "spoke")), "letter", 3, "group", "d of daiin (cut before aiin)"),
+        Machine(P((2, "sign"), (), (1, "spoke")), "letter", 1, "letter", "row in, ring 1 out"),
+        Machine(P((2, "sign"), ("opposite",), (3, "spoke")), "word", 3, "group", "opposite, ring 3"),
+        Machine(P((3, "item"), ("half1",), (3, "spoke")), "none", 0, "syllable", "ring 3 half, no turn"),
+        Machine(P((2, "sign"), ("quarter",), (4, "above")), "page", 0, "group", "quarter, stretch above ring 4"),
+        Machine(P((1, "sign"), ("next", "last2"), (1, "spoke")), "prevword", 1, "group", "ring 1 next, last two"),
+        Machine(P((4, "unit"), ("prev",), (3, "spoke")), "line", 2, "letter", "ring 4 unit, prev, ring 3"),
+        Machine(P((2, "sign"), ("first2",), (1, "spoke")), "word", 1, "syllable", "row in, ring 1 first two"),
+        Machine(P((3, "unit"), ("below",), (4, "spoke")), "prevword", 2, "group", "ring 3 unit, below, ring 4"),
+        Machine(P((4, "sign"), ("opposite", "half2"), (3, "spoke")), "page", 0, "group", "ring 4 opposite, ring 3 half"),
+        Machine(P((2, "sign"), ("twin",), (4, "spoke")), "indicator", 1, "letter", "row twin on ring 4"),
+        Machine(P((1, "item"), ("facing",), (2, "spoke")), "none", 0, "group", "ring 1 facing, row out"),
+        Machine(P((2, "sign"), ("last1",), (1, "spoke")), "line", 1, "syllable", "ring 1 last unit"),
+        Machine(P((3, "sign"), (), (2, "above")), "word", 2, "group", "ring 3 sign, stretch of ring 1 over the row item"),
+        Machine(P((2, "sign"), ("rw_last_below", "first3"), (1, "spoke")), "prevword", 0, "group", "ring 1 first three, last rewritten"),
+        Machine(P((4, "sign"), ("quarter",), (1, "below")), "letter", 5, "group", "ring 4 quarter, stretch below ring 1"),
+        Machine(P((2, "unit"), ("cut>d",), (1, "spoke")), "word", 4, "word", "ring 1 from d on, a plain word a word"),
+        Machine(P((2, "sign"), (), (3, "below")), "page", 0, "letter", "row in, ring 4 stretch under ring 3"),
+    ]
+
+
+def plant_job(args: tuple[int, int, int | None]) -> dict:
+    """
+    The planted machine `index`: draw 0 is its 'manuscript' (F uniform in F_RANGE), draws 1.. the sieve's texts, one
+    per F of F_GRID with the same key and language (the generator seeded by the draw alone).
+    """
+    index, draw, fi = args
+    machine = plants()[index]
+    device = Device(wheel(), machine.program)
+    rng = random.Random(SEED * 1000 + index * 100 + draw)
+    group = rng.choice(LANGUAGES)
+    f = rng.uniform(*F_RANGE) if fi is None else F_GRID[fi]
+    pages, lost = generate(device, machine, group, f, rng)
+    return {"index": index, "draw": draw, "fi": fi, "group": group, "f": f, "lost": lost, "values": st.measures(pages, rng), "words": sum(len(l) for p in pages for l in p)}
+
+
+def check(workers: int) -> None:
+    conditions_targets = load_targets()
+    conditions, targets = conditions_targets["conditions"], conditions_targets["targets"]
+    ms = plants()
+    print("Check of the sieve: planted machines from the grammar; draw 0 = the machine's own 'manuscript', draws 1..")
+    print(f"{DRAWS} = new key and language ({len(LANGUAGES)}), each at every F of {F_GRID}; a condition stays when every machine passes >= {KEEP:.0%}.")
+    print("Two readings of F: literal = one F of the grid per draw (F drawn, the brief's wording); axis = the draw passes when")
+    print("the text at ANY F of the grid passes (F is an axis the sieve scans, as it would scan any other axis). Floor 2 by axis.")
+    print("PREDICTION (written before the numbers): floor 1 passes all plants; of floor 2 the seam M1 and the word")
+    print("  length M22 drop (they move with F and language more than the halves of the manuscript), M2 (a ratio of")
+    print("  small numbers) drops; M4, M6, M13, M15, M19 stay; M9 stays (one-sided, low bar).")
+    wh = wheel()
+    for i, m in enumerate(ms):
+        print(f"  plant {i:2} {m.name}: {m}  static {fmt(Device(wh, m.program).static())}")
+    t0 = time.time()
+    jobs = [(i, 0, None) for i in range(len(ms))] + [(i, d, fi) for i in range(len(ms)) for d in range(1, DRAWS + 1) for fi in range(len(F_GRID))]
+    with Pool(workers) as pool:
+        results = pool.map(plant_job, jobs, chunksize=4)
+    print(f"  {len(results)} texts in {time.time() - t0:.0f} s")
+    by = {(r["index"], r["draw"], r["fi"]): r for r in results}
+    for i in range(len(ms)):
+        by[i, 0] = by[i, 0, None]
+    floor2 = [c for c, v in conditions.items() if v["floor"] == 2]
+    floor3 = [c for c, v in conditions.items() if v["floor"] == 3]
+    keep = {}
+    print("\n  pass rate per condition and plant (draws 1..N inside the plant's own value +- tol):")
+    print("  cond  sem " + " ".join(f"{i:>4}" for i in range(len(ms))) + "   min  verdict")
+    literal = {}
+    for code in floor2 + floor3:
+        rows = {}
+        for mode in ("literal", "axis"):
+            rates = []
+            for i in range(len(ms)):
+                centre = by[i, 0]["values"]
+                lo, hi = band_around(centre, targets, conditions, code)
+                if centre[code] != centre[code]:
+                    rates.append(float("nan"))
+                    continue
+                if mode == "literal":
+                    hits = [inside(by[i, d, d % len(F_GRID)]["values"][code], lo, hi) for d in range(1, DRAWS + 1)]
+                else:
+                    hits = [any(inside(by[i, d, fi]["values"][code], lo, hi) for fi in range(len(F_GRID))) for d in range(1, DRAWS + 1)]
+                rates.append(statistics.fmean(hits))
+            rows[mode] = rates
+        for mode, rates in rows.items():
+            finite_rates = [r for r in rates if r == r]
+            low = min(finite_rates) if finite_rates else float("nan")
+            verdict = "KEEP" if low >= KEEP else f"DROP (plant {rates.index(low)} {low:.0%})"
+            (keep if mode == "axis" else literal)[code] = low >= KEEP
+            print(f"  {code:5} {mode[:3]} " + " ".join("   ." if r != r else f"{100 * r:4.0f}" for r in rates) + f"  {low:4.0%}  {verdict}  [floor {conditions[code]['floor']}]")
+    print(f"\n  literal (F drawn): kept {', '.join(c for c in floor2 if literal.get(c))}")
+    joint = []
+    kept_axis = [c for c in floor2 if keep.get(c)]
+    for i in range(len(ms)):
+        centre = by[i, 0]["values"]
+        hits = []
+        for d in range(1, DRAWS + 1):
+            hits.append(any(all(inside(by[i, d, fi]["values"][c], *band_around(centre, targets, conditions, c)) for c in kept_axis if centre[c] == centre[c]) for fi in range(len(F_GRID))))
+        joint.append(statistics.fmean(hits))
+    print(f"  joint (all kept floor-2 conditions at ONE F of the grid): per plant " + " ".join(f"{100 * j:.0f}" for j in joint) + f"; min {min(joint):.0%}")
+    print("\n  floor 1 against the plant's own M19 and M22 (draw 0):")
+    f1_ok = True
+    for i, m in enumerate(ms):
+        stat = Device(wh, m.program).static()
+        fails = floor1(stat, by[i, 0]["values"]["M19"], by[i, 0]["values"]["M22"])
+        f1_ok &= not fails
+        print(f"   plant {i:2}: {'pass' if not fails else 'FAIL ' + ','.join(fails)}  lost letters {by[i, 0]['lost']:.2f}  M22 {by[i, 0]['values']['M22']:.2f}  M19 {by[i, 0]['values']['M19']:.3f}")
+    print("\n  values of draw 0 (the plant's 'manuscript') against the manuscript's band, floor 2:")
+    for i in range(len(ms)):
+        out = [c for c in floor2 if not inside(by[i, 0]["values"][c], targets[c]["lo"], targets[c]["hi"])]
+        print(f"   plant {i:2}: outside the manuscript's band: {', '.join(out) or '-'}")
+    kept2 = [c for c in floor2 if keep.get(c)]
+    print(f"\n  floor 2 kept: {', '.join(kept2)}")
+    print(f"  floor 2 dropped: {', '.join(c for c in floor2 if not keep.get(c))}")
+    print(f"  floor 3 (info, one draw) that would hold: {', '.join(c for c in floor3 if keep.get(c))}")
+    print(f"  floor 1: {'all plants pass' if f1_ok else 'some plant fails (see above)'}")
+    Path("sieve_check.json").write_text(json.dumps({"floor2_kept": kept2, "floor1_ok": f1_ok, "keep": keep}, indent=1))
+
+
+def fmt(stat: dict) -> str:
+    return f"writable {stat['writable']:.2f}, distinct {stat['distinct']}, two gallows {stat['two_gallows']:.2f}, length {stat['length']:.2f}, cells {stat['cells']}"
+
+
+_KEPT: list[str] | None = None
+
+
+def kept_conditions() -> list[str]:
+    global _KEPT
+    if _KEPT is None:
+        _KEPT = json.loads(Path("sieve_check.json").read_text())["floor2_kept"]
+    return _KEPT
+
+
+def pilot_job(job: tuple) -> dict:
+    """Floor 1, then floor 2 at the F of F_GRID in a random order until one passes (the axis reading)."""
+    machine, seed, group = job
+    rng = random.Random(seed)
+    device = Device(wheel(), machine.program)
+    stat = device.static()
+    out = {"machine": str(machine), "program": str(machine.program), "rule": f"{machine.driver} k{machine.step}", "length": machine.program.length, "vin": machine.program.vin, "vout": machine.program.vout, "driver": machine.driver, "unit": machine.unit, "group": group, "static": stat, "name": machine.name}
+    tg = load_targets()["targets"]
+    out["floor1"] = floor1(stat, tg["M19"]["hi"], tg["M22"]["hi"])
+    if out["floor1"]:
+        return out
+    t0 = time.time()
+    order = list(F_GRID)
+    rng.shuffle(order)
+    fails_every: set[str] | None = None
+    out["texts"] = 0
+    out["passed"] = False
+    for f in order:
+        pages, lost = generate(device, machine, group, f, rng)
+        values = st.measures(pages, rng, None if "values" not in out else set(kept_conditions()))
+        out["texts"] += 1
+        if "values" not in out:
+            out["values"], out["f"], out["lost"] = values, f, lost
+        fails = {c for c in kept_conditions() if not inside(values[c], tg[c]["lo"], tg[c]["hi"])}
+        fails_every = fails if fails_every is None else fails_every & fails
+        if not fails:
+            out["passed"], out["f_pass"] = True, f
+            break
+    out["fails"] = sorted(fails_every or ())
+    out["seconds"] = time.time() - t0
+    return out
+
+
+def random_machine(program: Program, rng: random.Random, unit: str | None = None) -> Machine:
+    driver = rng.choice(DRIVERS)
+    step = 0 if driver in ("none", "page") else rng.randrange(STEPS)
+    return Machine(program, driver, step, unit or rng.choice(UNITS_OF_C))
+
+
+def pilot(workers: int, l3: int) -> None:
+    rng = random.Random(SEED)
+    tg = load_targets()
+    conditions, targets = tg["conditions"], tg["targets"]
+    kept = kept_conditions()
+    floor3 = [c for c, v in conditions.items() if v["floor"] == 3]
+    sizes = grammar_size()
+    l2 = list(programs(2))
+    l3_all = list(programs(3))
+    jobs = []
+    for p in l2:
+        for _ in range(PILOT_RULES_L2):
+            jobs.append((random_machine(p, rng), rng.randrange(2**31), rng.choice(LANGUAGES)))
+    for p in rng.sample(l3_all, l3):
+        jobs.append((random_machine(p, rng), rng.randrange(2**31), rng.choice(LANGUAGES)))
+    grid_programs = rng.sample(l2, GRID_MACHINES // 3) + rng.sample(l3_all, GRID_MACHINES - GRID_MACHINES // 3)
+    grid = []
+    for p in grid_programs:
+        m = random_machine(p, rng)
+        for c in UNITS_OF_C:
+            grid.append((Machine(p, m.driver, m.step, c, "grid"), rng.randrange(2**31), rng.choice(LANGUAGES)))
+    print(f"Pilot of the sieve, floors 1 and 2. Grammar: length 2 {sizes[2]}, 3 {sizes[3]}, 4 {sizes[4]} programs;")
+    print(f"rules {len(DRIVERS)} drivers x {STEPS} steps. Sample: all {len(l2)} programs of length 2 x {PILOT_RULES_L2} random machines, {l3} of length 3 x 1;")
+    print(f"each machine a random rule, unit C and language of {len(LANGUAGES)}; F is scanned over {F_GRID} until one passes (axis reading).")
+    print(f"Floor 2 conditions (kept by the check, sieve_check.json): {', '.join(kept)}. Grid: {GRID_MACHINES} machines x all {len(UNITS_OF_C)} units C.")
+    print("PREDICTION (written before the numbers): floor 1 cuts 20-40 % (unwritable programs, stretches over empty arcs,")
+    print("  long pieces); the floor-2 conditions left by the check are wide and cut under 20 % of the rest; 50-70 % survive.")
+    t0 = time.time()
+    results = []
+    with Pool(workers) as pool:
+        for i, r in enumerate(pool.imap_unordered(pilot_job, jobs + grid, chunksize=CHUNK)):
+            results.append(r)
+            if (i + 1) % 500 == 0:
+                print(f"  ... {i + 1}/{len(jobs) + len(grid)} in {time.time() - t0:.0f} s", flush=True)
+    seconds = time.time() - t0
+    main_results = [r for r in results if r["name"] != "grid"]
+    grid_results = [r for r in results if r["name"] == "grid"]
+    generated = [r for r in results if "values" in r]
+    texts = sum(r.get("texts", 0) for r in results)
+    print(f"\n  {len(results)} machines, {texts} texts in {seconds:.0f} s on {workers} workers: {seconds * workers / len(results):.2f} core-s a machine, {seconds * workers / max(1, texts):.2f} core-s a text")
+
+    n = len(main_results)
+    f1 = [r for r in main_results if r["floor1"]]
+    print(f"\n  FLOOR 1 (static): cuts {len(f1)} of {n} = {len(f1) / n:.1%}")
+    reasons = Counter(x for r in f1 for x in r["floor1"])
+    only = Counter(r["floor1"][0] for r in f1 if len(r["floor1"]) == 1)
+    for code, c in reasons.most_common():
+        print(f"    {code}: fails {c} ({c / n:.1%} of all), the only reason in {only[code]}")
+    rest = [r for r in main_results if not r["floor1"]]
+    passed = [r for r in rest if r["passed"]]
+    print(f"\n  FLOOR 2 (one text an F, {len(kept)} conditions, any F of the grid): cuts {len(rest) - len(passed)} of {len(rest)} = {(len(rest) - len(passed)) / max(1, len(rest)):.1%}")
+    fails = Counter(c for r in rest if not r["passed"] for c in r["fails"])
+    only2 = Counter(r["fails"][0] for r in rest if not r["passed"] and len(r["fails"]) == 1)
+    for code, c in fails.most_common():
+        print(f"    {code}: fails at every F in {c} ({c / max(1, len(rest)):.1%} of floor-1 survivors), the only reason in {only2[code]}   [{conditions[code]['name']}]")
+    for code in kept:
+        if code not in fails:
+            print(f"    {code}: cuts nothing   [{conditions[code]['name']}]")
+    print("\n  floor-3 and dropped conditions on the first text (information only, the manuscript's band; not a cut):")
+    for code in [c for c in conditions if c not in kept]:
+        vals = [r["values"][code] for r in rest]
+        out = sum(not inside(v, targets[code]["lo"], targets[code]["hi"]) for v in vals)
+        print(f"    {code:5} [floor {conditions[code]['floor']}]: outside in {out} of {len(rest)} ({out / max(1, len(rest)):.1%})")
+    print(f"\n  SURVIVE floors 1+2: {len(passed)} of {n} = {len(passed) / n:.1%}")
+    for name, key in (("length", lambda r: r["length"]), ("input", lambda r: f"in{r['vin'][0]}{r['vin'][1]}"), ("output", lambda r: f"out{r['vout'][0]}{r['vout'][1]}"), ("rule", lambda r: r["driver"]), ("unit C", lambda r: r["unit"])):
+        groups: dict = {}
+        for r in main_results:
+            groups.setdefault(key(r), []).append(r.get("passed", False))
+        print(f"   by {name}: " + ", ".join(f"{k} {statistics.fmean(v):.0%} (n {len(v)})" for k, v in sorted(groups.items())))
+    mids: dict = {}
+    for r in main_results:
+        if r["length"] == 3:
+            mid = r["program"].split()[1]
+            kind = "move" if mid in wp.MOVES else mid.split("<")[0].split(">")[0] if mid.startswith("cut") else "rw" if mid.startswith("rw_") else mid
+            mids.setdefault(kind, []).append(r.get("passed", False))
+    print("   by the middle primitive (length 3): " + ", ".join(f"{k} {statistics.fmean(v):.0%} (n {len(v)})" for k, v in sorted(mids.items())))
+    by_length = {L: statistics.fmean(r.get("passed", False) for r in main_results if r["length"] == L) for L in (2, 3)}
+    print("\n  values of the kept floor-2 conditions over floor-1 survivors, first text (median, p10, p90) against the band:")
+    for code in kept:
+        vs = sorted(r["values"][code] for r in rest if r["values"][code] == r["values"][code])
+        if vs:
+            print(f"    {code:5} median {vs[len(vs) // 2]:.3f}  p10 {vs[len(vs) // 10]:.3f}  p90 {vs[9 * len(vs) // 10]:.3f}   band [{targets[code]['lo']}, {targets[code]['hi']}]")
+    print("\n  grid: does a program + rule pass for ANY unit C (F scanned in each)?")
+    per_machine: dict = {}
+    for r in grid_results:
+        per_machine.setdefault((r["program"], r["rule"]), []).append(r.get("passed", False))
+    any_pass = statistics.fmean(any(v) for v in per_machine.values())
+    one_pass = statistics.fmean(statistics.fmean(v) for v in per_machine.values())
+    print(f"    {len(per_machine)} machines x {len(UNITS_OF_C)} units C: one C passes {one_pass:.1%}, any C passes {any_pass:.1%}")
+    for c in UNITS_OF_C:
+        print(f"    C {c}: {statistics.fmean(r.get('passed', False) for r in grid_results if r['unit'] == c):.0%}")
+    estimate(by_length, any_pass, one_pass, sizes)
+    survivors = [r["machine"] + f" | F {r['f_pass']:.2f} {r['group']}" for r in passed]
+    Path("sieve_pilot_survivors.txt").write_text("\n".join(survivors) + "\n")
+    print(f"\n  survivors listed in sieve_pilot_survivors.txt ({len(survivors)})")
+
+
+def estimate(by_length: dict[int, float], any_pass: float, one_pass: float, sizes: dict[int, int]) -> None:
+    rules = 1 + 1 + (len(DRIVERS) - 2) * STEPS
+    catalog = 8.8e7
+    s4 = by_length[3] * (by_length[3] / by_length[2]) if by_length[2] else by_length[3]
+    scale = any_pass / one_pass if one_pass else 1.0
+    surv = {2: by_length[2], 3: by_length[3], 4: s4}
+    ours = sum(sizes[L] * rules for L in (2, 3, 4))
+    left = sum(sizes[L] * rules * min(1.0, surv[L] * scale) for L in (2, 3, 4))
+    print("\n  ESTIMATE (arithmetic over the pilot, not a measurement):")
+    print(f"    survival by length: 2 {surv[2]:.1%}, 3 {surv[3]:.1%}, 4 {surv[4]:.1%} (4 extrapolated: 3 x (3 / 2)); any unit C scale x{scale:.2f}")
+    print(f"    this grammar: {ours:.3g} machines (programs x {rules} rules) -> {left:.3g} after floors 1+2")
+    print(f"    the catalog's 8.8e7 at the same survival: {catalog * left / ours:.3g}")
+    for label, n in (("this grammar", left), ("catalog", catalog * left / ours)):
+        core_s = n * 392
+        print(f"    brute force at 392 core-s a machine ({label}): {core_s / 86400:.3g} core-days, {core_s / 86400 / 60:.3g} days of a 60-slot pool")
+
+
+def main() -> None:
+    p = argparse.ArgumentParser()
+    p.add_argument("what", choices=("check", "pilot", "static"))
+    p.add_argument("--workers", type=int, default=2)
+    p.add_argument("--l3", type=int, default=PILOT_L3)
+    a = p.parse_args()
+    if a.what == "check":
+        check(a.workers)
+    elif a.what == "pilot":
+        pilot(a.workers, a.l3)
+    else:
+        wh = wheel()
+        for m in plants():
+            print(m, fmt(Device(wh, m.program).static()))
+
+
+if __name__ == "__main__":
+    main()

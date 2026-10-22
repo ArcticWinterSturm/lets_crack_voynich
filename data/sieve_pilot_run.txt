@@ -1,0 +1,80 @@
+Pilot of the sieve, floors 1 and 2. Grammar: length 2 144, 3 7344, 4 374544 programs;
+rules 7 drivers x 17 steps. Sample: all 144 programs of length 2 x 4 random machines, 1000 of length 3 x 1;
+each machine a random rule, unit C and language of 9; F is scanned over (0.14, 0.23, 0.32, 0.41, 0.5) until one passes (axis reading).
+Floor 2 conditions (kept by the check, sieve_check.json): M1, M2, M4, M6, M7, M9e, M9a, M13, M15. Grid: 40 machines x all 4 units C.
+PREDICTION (written before the numbers): floor 1 cuts 20-40 % (unwritable programs, stretches over empty arcs,
+  long pieces); the floor-2 conditions left by the check are wide and cut under 20 % of the rest; 50-70 % survive.
+  ... 500/1736 in 429 s
+  ... 1000/1736 in 901 s
+  ... 1500/1736 in 1338 s
+
+  1736 machines, 5671 texts in 1473 s on 2 workers: 1.70 core-s a machine, 0.52 core-s a text
+
+  FLOOR 1 (static): cuts 343 of 1576 = 21.8%
+    F1w: fails 338 (21.4% of all), the only reason in 23
+    F1n: fails 320 (20.3% of all), the only reason in 5
+
+  FLOOR 2 (one text an F, 9 conditions, any F of the grid): cuts 893 of 1233 = 72.4%
+    M1: fails at every F in 872 (70.7% of floor-1 survivors), the only reason in 790   [seam bits: last symbol -> first symbol of the next word in the line, above words dealt in the line]
+    M15: fails at every F in 77 (6.2% of floor-1 survivors), the only reason in 0   [first symbols at distance d (2..10) agree / shuffled, the largest]
+    M2: fails at every F in 9 (0.7% of floor-1 survivors), the only reason in 4   [shallow seam: seam bits to the SECOND symbol of the next word / seam bits to the first]
+    M7: fails at every F in 1 (0.1% of floor-1 survivors), the only reason in 0   [words with an a-family unit: share at the penultimate place - share at the first place]
+    M4: cuts nothing   [seam over the line end: bits last of line -> first of next line, above pairs dealt]
+    M6: cuts nothing   [first symbol of a line equal to the one above it / expected with lines dealt in the page]
+    M9e: cuts nothing   [page colour: R2 of pages for e per word over lines, above lines dealt across pages]
+    M9a: cuts nothing   [page colour: R2 of pages for the share of a-family words, above null]
+    M13: cuts nothing   [word bigram gain (bits) above words shuffled over the text]
+
+  floor-3 and dropped conditions on the first text (information only, the manuscript's band; not a cut):
+    M3a   [floor 3]: outside in 31 of 1233 (2.5%)
+    M3y   [floor 3]: outside in 514 of 1233 (41.7%)
+    M8    [floor 3]: outside in 0 of 1233 (0.0%)
+    M11   [floor 3]: outside in 784 of 1233 (63.6%)
+    M14   [floor 3]: outside in 161 of 1233 (13.1%)
+    M14b  [floor 3]: outside in 722 of 1233 (58.6%)
+    M16   [floor 3]: outside in 32 of 1233 (2.6%)
+    M19   [floor 2]: outside in 1112 of 1233 (90.2%)
+    M20q  [floor 2]: outside in 1233 of 1233 (100.0%)
+    M20y  [floor 2]: outside in 1184 of 1233 (96.0%)
+    M20e  [floor 2]: outside in 533 of 1233 (43.2%)
+    M21   [floor 3]: outside in 970 of 1233 (78.7%)
+    M22   [floor 2]: outside in 966 of 1233 (78.3%)
+    M22cv [floor 2]: outside in 1137 of 1233 (92.2%)
+    M27h  [floor 3]: outside in 678 of 1233 (55.0%)
+    M27x  [floor 3]: outside in 1154 of 1233 (93.6%)
+    M27t  [floor 3]: outside in 721 of 1233 (58.5%)
+
+  SURVIVE floors 1+2: 340 of 1576 = 21.6%
+   by length: 2 26% (n 576), 3 19% (n 1000)
+   by input: in1item 35% (n 136), in1sign 22% (n 127), in1unit 10% (n 128), in2item 16% (n 129), in2sign 11% (n 153), in2unit 12% (n 117), in3item 37% (n 113), in3sign 35% (n 133), in3unit 14% (n 140), in4item 31% (n 144), in4sign 20% (n 127), in4unit 16% (n 129)
+   by output: out1above 0% (n 122), out1below 24% (n 124), out1spoke 21% (n 136), out2above 20% (n 148), out2below 21% (n 135), out2spoke 34% (n 128), out3above 25% (n 126), out3below 26% (n 133), out3spoke 34% (n 138), out4above 20% (n 127), out4below 0% (n 121), out4spoke 31% (n 138)
+   by rule: indicator 16% (n 208), letter 22% (n 220), line 9% (n 235), none 23% (n 251), page 12% (n 234), prevword 47% (n 206), word 23% (n 222)
+   by unit C: group 26% (n 388), letter 30% (n 393), syllable 19% (n 403), word 12% (n 392)
+   by the middle primitive (length 3): cut 24% (n 586), first1 25% (n 16), first2 5% (n 22), first3 0% (n 20), half1 4% (n 25), half2 0% (n 18), last1 0% (n 15), last2 0% (n 18), last3 0% (n 16), move 14% (n 155), rw 26% (n 93), sign 0% (n 16)
+
+  values of the kept floor-2 conditions over floor-1 survivors, first text (median, p10, p90) against the band:
+    M1    median 0.014  p10 -0.002  p90 0.121   band [0.056101127835822356, 0.46110950026074426]
+    M2    median 0.608  p10 0.018  p90 1.388   band [None, 1.0221809893591387]
+    M4    median 0.013  p10 -0.024  p90 0.071   band [None, 0.2096135454229545]
+    M6    median 1.010  p10 0.866  p90 1.164   band [None, 1.3544243662075888]
+    M7    median 0.000  p10 -0.033  p90 0.033   band [-0.05985518691558678, 0.18489377245544136]
+    M9e   median 0.001  p10 -0.013  p90 0.029   band [-0.08061442221072972, None]
+    M9a   median 0.001  p10 -0.013  p90 0.025   band [-0.020635626555893183, None]
+    M13   median 0.006  p10 -0.004  p90 0.113   band [None, 0.44767865047029964]
+    M15   median 1.070  p10 1.032  p90 1.340   band [None, 1.407252520750961]
+
+  grid: does a program + rule pass for ANY unit C (F scanned in each)?
+    40 machines x 4 units C: one C passes 17.5%, any C passes 30.0%
+    C letter: 22%
+    C group: 25%
+    C syllable: 18%
+    C word: 5%
+
+  ESTIMATE (arithmetic over the pilot, not a measurement):
+    survival by length: 2 25.5%, 3 19.3%, 4 14.6% (4 extrapolated: 3 x (3 / 2)); any unit C scale x1.71
+    this grammar: 3.32e+07 machines (programs x 87 rules) -> 8.37e+06 after floors 1+2
+    the catalog's 8.8e7 at the same survival: 2.22e+07
+    brute force at 392 core-s a machine (this grammar): 3.8e+04 core-days, 633 days of a 60-slot pool
+    brute force at 392 core-s a machine (catalog): 1.01e+05 core-days, 1.68e+03 days of a 60-slot pool
+
+  survivors listed in sieve_pilot_survivors.txt (340)
