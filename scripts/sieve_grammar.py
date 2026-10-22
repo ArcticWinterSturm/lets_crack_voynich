@@ -57,6 +57,14 @@ Floor 3   (check3, pilot3) the conditions that hang on the key or the language (
           resampling one of REPS key draws per language; a condition stays when every plant passes >= 95 %, then
           while the joint P(pass) of some plant is under 95 % the condition whose removal raises the lowest joint
           P(pass) most is dropped. The texts' values are cached in sieve_check3_values.json (not in git).
+Scribe    (check3axes, pilotaxes; 22 Oct 2026, after floor 3 cut 100 %: q stood first in 98 % of its words in the
+          manuscript and in no machine's text) two more axes of the machine, not fixed choices: where a null goes
+          (inside: a run of units of a manuscript word inside the cipher word, as before; edge: a run from the start
+          of a manuscript word in front of the cipher word or from its end behind it; word: a whole manuscript word
+          of its own in the line), and q (none: only from qokar on the wheel or nulls; prefix_o: q before half the
+          words starting with o; y_to_qo: y- read as qo- in half of them). Reachability: the share of machines with
+          SOME text inside the manuscript's band, per condition and axis; a condition no machine reaches is a hole
+          in the grammar (what the mechanism must have), not a cut.
 Pilot     random machines (all of length 2 and a sample of length 3, a random rule, C and language each), floor 1,
           then floor 2 with the conditions that stayed, F scanned over F_GRID until one passes; the share each
           floor cuts, the conditions that cut most, the survivors by axis; a sub-sample of machines over every unit
@@ -68,6 +76,8 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pil
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py check3 > sieve_check3_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilot3 > sieve_pilot3_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilot3 --n 60 --without M20q M20y M20e > sieve_pilot3_noM20_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py check3axes > sieve_check3_axes_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilotaxes > sieve_pilot_axes_run.txt
 """
 
 from __future__ import annotations
@@ -79,6 +89,7 @@ import math
 import time
 import random
 import argparse
+import dataclasses
 import itertools
 import statistics
 import unicodedata
@@ -109,6 +120,8 @@ MIDS = wp.MOVES + EDITS
 DRIVERS = ("none", "page", "line", "word", "letter", "prevword", "indicator")
 STEPS = 17
 UNITS_OF_C = ("letter", "group", "syllable", "word")
+NULLS = ("inside", "edge", "word")
+QS = ("none", "prefix_o", "y_to_qo")
 F_RANGE = (0.14, 0.5)
 ERRORS = 0.04
 ROW_SIGNS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "t", "y", "e")
@@ -147,9 +160,11 @@ class Machine:
     step: int
     unit: str
     name: str = ""
+    null: str = "inside"
+    q: str = "none"
 
     def __str__(self) -> str:
-        return f"{self.program} | {self.driver} k{self.step} | {self.unit}"
+        return f"{self.program} | {self.driver} k{self.step} | {self.unit}" + ("" if (self.null, self.q) == ("inside", "none") else f" | null {self.null} q {self.q}")
 
 
 def programs(length: int):
@@ -385,7 +400,9 @@ def generate(device: Device, machine: Machine, group: str, f: float, rng: random
             letter_no = 0
             prev_last = None
             turn = line_turn
-            for word_no in range(n_words):
+            word_no = -1
+            while len(line) < n_words:
+                word_no += 1
                 if machine.driver == "none":
                     turn = 0
                 elif machine.driver == "page":
@@ -397,6 +414,9 @@ def generate(device: Device, machine: Machine, group: str, f: float, rng: random
                     if place is not None:
                         turn = (place + k) % STEPS
                 units: list[str] = []
+                front: list[str] = []
+                back: list[str] = []
+                null_words = 0
                 slip = 0
                 for _ in range(8):
                     chunk = next(chunks)
@@ -427,17 +447,35 @@ def generate(device: Device, machine: Machine, group: str, f: float, rng: random
                         while rng.random() < f:
                             src = rng.choice(source)
                             n = min(len(piece), len(src))
-                            s = rng.randrange(len(src) - n + 1)
-                            units.extend(src[s : s + n])
+                            if machine.null == "inside":
+                                s = rng.randrange(len(src) - n + 1)
+                                units.extend(src[s : s + n])
+                            elif machine.null == "edge":
+                                if rng.random() < 0.5:
+                                    front[:0] = src[:n]
+                                else:
+                                    back.extend(src[-n:])
+                            else:
+                                null_words += 1
                     if units:
                         break
                 if not units:
                     units = list(rng.choice(source))
+                units = front + units + back
+                if machine.q == "prefix_o" and units[0] == "o" and rng.random() < 0.5:
+                    units.insert(0, "q")
+                elif machine.q == "y_to_qo" and units[0] == "y" and rng.random() < 0.5:
+                    units[0:1] = ["q", "o"]
                 if indicator is not None and word_no == 0:
                     units.insert(0, indicator)
                 word = st.coarse(tuple(units))
                 prev_last = units[-1]
                 line.append(word)
+                for _ in range(null_words):
+                    if len(line) < n_words:
+                        null = rng.choice(source)
+                        line.append(st.coarse(null))
+                        prev_last = null[-1]
             page.append(line)
         pages.append(page)
     return pages, lost / done if done else 0.0
@@ -784,49 +822,74 @@ REPS = 4
 RESAMPLES = 200
 PILOT3 = 150
 CHECK3_CACHE = Path("sieve_check3_values.json")
+CHECK3_AXES_CACHE = Path("sieve_check3_axes_values.json")
+AXIS_REPS = 2
+AXIS_PILOT = 300
+AXIS_F = (0.14, 0.32, 0.5)
 
 
 def check3_job(args: tuple[int, int, int, int | None]) -> dict:
     """Plant `index`, language number `lang` (None-draw = the plant's own 'manuscript'), key draw `rep`, F of the grid."""
-    index, lang, rep, fi = args
-    machine = plants()[index]
+    index, lang, rep, fi, axes = args
+    machine = (axis_plants() if axes else plants())[index]
     device = Device(wheel(), machine.program)
     rng = random.Random(SEED * 100000 + index * 1000 + lang * 10 + rep)
     pages, _ = generate(device, machine, LANGUAGES[lang], F_GRID[fi], rng)
     return {"index": index, "lang": lang, "rep": rep, "fi": fi, "values": st.measures(pages, rng)}
 
 
-def check3(workers: int) -> None:
+def axis_plants() -> list[Machine]:
+    """The planted machines with the scribe's axes: plant i gets null NULLS[i % 3] and q QS[(i // 3) % 3]."""
+    return [dataclasses.replace(m, null=NULLS[i % 3], q=QS[(i // 3) % 3]) for i, m in enumerate(plants())]
+
+
+def axis_plant_job(args: tuple[int, int, int | None]) -> dict:
+    index, draw, fi = args
+    machine = axis_plants()[index]
+    device = Device(wheel(), machine.program)
+    rng = random.Random(SEED * 1000 + index * 100 + draw)
+    group = rng.choice(LANGUAGES)
+    pages, _ = generate(device, machine, group, rng.uniform(*F_RANGE), rng)
+    return {"index": index, "values": st.measures(pages, rng)}
+
+
+def check3(workers: int, axes: bool = False) -> None:
     tg = load_targets()
     conditions, targets = tg["conditions"], tg["targets"]
     kept2 = kept_conditions()
-    ms = plants()
+    ms = axis_plants() if axes else plants()
+    reps = AXIS_REPS if axes else REPS
+    cache = CHECK3_AXES_CACHE if axes else CHECK3_CACHE
+    if axes:
+        print("WITH THE SCRIBE'S AXES: null inside / edge / word, q none / prefix_o / y_to_qo, one combination a plant:")
+        for i, m in enumerate(ms):
+            print(f"  plant {i:2}: null {m.null}, q {m.q}  ({m.name})")
     print("Check of floor 3: a machine passes when SOME of K = 9 draws (every language once, a fresh key) at SOME F of")
     print(f"the grid {F_GRID} has the condition inside the band (the planted machine's own value +- tol). Per plant {len(LANGUAGES)} languages x")
-    print(f"{REPS} key draws x {len(F_GRID)} F; P(pass) by {RESAMPLES} resamples of one key draw per language. A condition stays when every plant")
+    print(f"{reps} key draws x {len(F_GRID)} F; P(pass) by {RESAMPLES} resamples of one key draw per language. A condition stays when every plant")
     print(f"passes >= {KEEP:.0%}. Then jointly: all kept floor-2 and floor-3 conditions in ONE text.")
     print("PREDICTION (written before the numbers): with the plant's own language among the 9 most conditions hold;")
     print("  M19 and M27t (key-heavy) and M21-like counts are the shakiest; most of M3, M11, M14, M22, M27h/x stay.")
     t0 = time.time()
-    jobs = [(i, l, r, fi) for i in range(len(ms)) for l in range(len(LANGUAGES)) for r in range(REPS) for fi in range(len(F_GRID))]
-    if CHECK3_CACHE.exists():
-        cached = json.loads(CHECK3_CACHE.read_text())
+    jobs = [(i, l, r, fi, axes) for i in range(len(ms)) for l in range(len(LANGUAGES)) for r in range(reps) for fi in range(len(F_GRID))]
+    if cache.exists():
+        cached = json.loads(cache.read_text())
         results, centres = cached["results"], {int(k): v for k, v in cached["centres"].items()}
-        print(f"  {len(results) + len(ms)} texts read from {CHECK3_CACHE}")
+        print(f"  {len(results) + len(ms)} texts read from {cache}")
     else:
         with Pool(workers) as pool:
             results = pool.map(check3_job, jobs, chunksize=8)
-            centres = {r["index"]: r["values"] for r in pool.map(plant_job, [(i, 0, None) for i in range(len(ms))])}
-        CHECK3_CACHE.write_text(json.dumps({"results": results, "centres": centres}))
-        print(f"  {len(results) + len(ms)} texts in {time.time() - t0:.0f} s (values cached in {CHECK3_CACHE})")
+            centres = {r["index"]: r["values"] for r in pool.map(axis_plant_job if axes else plant_job, [(i, 0, None) for i in range(len(ms))])}
+        cache.write_text(json.dumps({"results": results, "centres": centres}))
+        print(f"  {len(results) + len(ms)} texts in {time.time() - t0:.0f} s (values cached in {cache}, delete after use)")
     by = {(r["index"], r["lang"], r["rep"], r["fi"]): r["values"] for r in results}
     rng = random.Random(SEED)
-    picks = [[rng.randrange(REPS) for _ in LANGUAGES] for _ in range(RESAMPLES)]
+    picks = [[rng.randrange(reps) for _ in LANGUAGES] for _ in range(RESAMPLES)]
 
     def p_pass(i: int, codes: list[str]) -> float:
         centre = centres[i]
         bands = {c: band_around(centre, targets, conditions, c) for c in codes if centre[c] == centre[c]}
-        ok = {(l, r, fi): all(inside(by[i, l, r, fi][c], *bands[c]) for c in bands) for l in range(len(LANGUAGES)) for r in range(REPS) for fi in range(len(F_GRID))}
+        ok = {(l, r, fi): all(inside(by[i, l, r, fi][c], *bands[c]) for c in bands) for l in range(len(LANGUAGES)) for r in range(reps) for fi in range(len(F_GRID))}
         return statistics.fmean(any(ok[l, pick[l], fi] for l in range(len(LANGUAGES)) for fi in range(len(F_GRID))) for pick in picks)
 
     def per_text(i: int, code: str) -> float:
@@ -853,7 +916,7 @@ def check3(workers: int) -> None:
         print(f"  joint under {KEEP:.0%}: dropped {worst}; joint now min {min(joint):.0%}")
     print(f"\n  floor 3 kept: {', '.join(keep3)}")
     print(f"  floor 3 dropped: {', '.join(c for c in FLOOR3 if c not in keep3)}")
-    Path("sieve_check3.json").write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint)}, indent=1))
+    Path("sieve_check3_axes.json" if axes else "sieve_check3.json").write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint)}, indent=1))
 
 
 def parse_machine(line: str) -> Machine:
@@ -942,9 +1005,117 @@ def pilot3(workers: int, n: int, without: tuple[str, ...] = ()) -> None:
     print(f"\n  survivors listed in sieve_pilot3_survivors.txt ({len(passed)})")
 
 
+def axis_pilot_job(job: tuple) -> dict:
+    """
+    Floor 1, then every language once with a fresh key at every F of AXIS_F, all kept conditions of floors 2 and 3
+    jointly; a machine passes at the first text inside every band. Every text also notes which conditions (kept
+    or not) fall inside the manuscript's band: reachability.
+    """
+    machine, seed = job
+    rng = random.Random(seed)
+    device = Device(wheel(), machine.program)
+    tg = load_targets()["targets"]
+    codes = json.loads(Path("sieve_check3_axes.json").read_text())
+    kept = codes["floor2_kept"] + codes["floor3_kept"]
+    out = {"machine": str(machine), "length": machine.program.length, "driver": machine.driver, "unit": machine.unit, "null": machine.null, "q": machine.q, "passed": False, "reached": [], "texts": 0}
+    stat = device.static()
+    out["floor1"] = floor1(stat, tg["M19"]["hi"], tg["M22"]["hi"])
+    if out["floor1"]:
+        return out
+    reached: set[str] = set()
+    langs = list(LANGUAGES)
+    rng.shuffle(langs)
+    fails_every: set[str] | None = None
+    for group in langs:
+        key_seed = rng.randrange(2**31)
+        for f in AXIS_F:
+            pages, _ = generate(device, machine, group, f, random.Random(key_seed))
+            values = st.measures(pages, rng, set(tg))
+            out["texts"] += 1
+            inside_now = {c for c in tg if inside(values[c], tg[c]["lo"], tg[c]["hi"])}
+            reached |= inside_now
+            fails = set(kept) - inside_now
+            fails_every = fails if fails_every is None else fails_every & fails
+            if not fails:
+                out["passed"], out["at"] = True, f"{group} F {f}"
+                out["reached"] = sorted(reached | set(kept))
+                return out
+    out["reached"] = sorted(reached)
+    out["fails"] = sorted(fails_every or ())
+    return out
+
+
+def axis_pilot(workers: int, n: int) -> None:
+    rng = random.Random(SEED + 1)
+    tg = load_targets()
+    conditions, targets = tg["conditions"], tg["targets"]
+    codes = json.loads(Path("sieve_check3_axes.json").read_text())
+    kept = codes["floor2_kept"] + codes["floor3_kept"]
+    l2, l3 = list(programs(2)), list(programs(3))
+    jobs = []
+    for _ in range(n):
+        p = rng.choice(l2) if rng.random() < 0.4 else rng.choice(l3)
+        m = random_machine(p, rng)
+        jobs.append((dataclasses.replace(m, null=rng.choice(NULLS), q=rng.choice(QS)), rng.randrange(2**31)))
+    print(f"Pilot with the scribe's axes: {n} random machines (40 % length 2, 60 % length 3), a random rule, unit C, null placement")
+    print(f"{NULLS} and q {QS}; floor 1, then {len(LANGUAGES)} languages x F {AXIS_F} until ONE text has every kept condition inside the")
+    print(f"manuscript's band (floors 2+3 jointly, sieve_check3_axes.json): {', '.join(kept)}.")
+    print("Reachability: per condition, the share of machines with SOME text inside the manuscript's band; 0 = a hole in the grammar.")
+    print("PREDICTION (written before the numbers): null 'word' makes M20q and M27x reachable; the seam M1 stays the main cut;")
+    print("  5-20 % of the machines pass all floors; prevword and null 'word' pass most.")
+    t0 = time.time()
+    results = []
+    with Pool(workers) as pool:
+        for i, r in enumerate(pool.imap_unordered(axis_pilot_job, jobs, chunksize=2)):
+            results.append(r)
+            if (i + 1) % 50 == 0:
+                print(f"  ... {i + 1}/{len(jobs)} in {time.time() - t0:.0f} s", flush=True)
+    seconds = time.time() - t0
+    texts = sum(r["texts"] for r in results)
+    print(f"\n  {len(results)} machines, {texts} texts in {seconds:.0f} s on {workers} workers")
+    f1 = [r for r in results if r["floor1"]]
+    rest = [r for r in results if not r["floor1"]]
+    passed = [r for r in rest if r["passed"]]
+    print(f"\n  floor 1 cuts {len(f1)} of {len(results)} = {len(f1) / len(results):.1%}")
+    print(f"  floors 2+3 jointly cut {len(rest) - len(passed)} of {len(rest)} = {(len(rest) - len(passed)) / max(1, len(rest)):.1%}; PASS {len(passed)} of {len(results)} = {len(passed) / len(results):.1%}")
+    fails = Counter(c for r in rest if not r["passed"] for c in r["fails"])
+    only = Counter(r["fails"][0] for r in rest if not r["passed"] and len(r["fails"]) == 1)
+    print("  conditions failing in every text of a machine (floor-1 survivors):")
+    for code, c in fails.most_common():
+        print(f"    {code:5}: {c} ({c / max(1, len(rest)):.1%}), the only reason in {only[code]}   [{conditions[code]['name']}]")
+    print("\n  REACHABILITY (share of floor-1 survivors with some text inside the manuscript's band), all and by scribe axis:")
+    groups = {"all": rest, **{f"null {v}": [r for r in rest if r["null"] == v] for v in NULLS}, **{f"q {v}": [r for r in rest if r["q"] == v] for v in QS}}
+    print("    cond   " + " ".join(f"{g:>14}" for g in groups) + "   kept")
+    holes = []
+    for code in targets:
+        row = [statistics.fmean(code in r["reached"] for r in g) if g else float("nan") for g in groups.values()]
+        if row[0] == 0:
+            holes.append(code)
+        print(f"    {code:6} " + " ".join(f"{100 * x:13.0f}%" for x in row) + f"   {'yes' if code in kept else 'no'}")
+    print(f"  conditions NO machine reaches (holes in the grammar): {', '.join(holes) or 'none'}")
+    for name, key in (("null", lambda r: r["null"]), ("q", lambda r: r["q"]), ("rule", lambda r: r["driver"]), ("unit C", lambda r: r["unit"]), ("length", lambda r: r["length"])):
+        g: dict = {}
+        for r in results:
+            g.setdefault(key(r), []).append(r["passed"])
+        print(f"   pass by {name}: " + ", ".join(f"{k} {statistics.fmean(v):.0%} (n {len(v)})" for k, v in sorted(g.items())))
+    p = len(passed) / len(results)
+    sizes = grammar_size()
+    rules = 2 + (len(DRIVERS) - 2) * STEPS
+    progs = sum(sizes.values())
+    combos = len(UNITS_OF_C) * len(NULLS) * len(QS)
+    print("\n  ESTIMATE (arithmetic, not a measurement): a machine for the brute force = program x rule; it is left when SOME")
+    print(f"  of its {combos} scribe settings (C x null x q) passes. Lower bound: the pass rate p of one setting; upper bound min(1, {combos} p).")
+    for label, total in (("this grammar", progs * rules), ("catalog", 8.8e7)):
+        for bound, share in (("low", p), ("high", min(1.0, combos * p))):
+            left = total * share
+            print(f"    {label} {total:.3g} x {share:.3f} ({bound}) = {left:.3g} machines; at 392 core-s {left * 392 / 86400 / 60:.3g} days of a 60-slot pool")
+    Path("sieve_axes_survivors.txt").write_text("\n".join(f"{r['machine']} | {r['at']}" for r in passed) + "\n")
+    print(f"\n  survivors listed in sieve_axes_survivors.txt ({len(passed)})")
+
+
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("what", choices=("check", "pilot", "check3", "pilot3", "static"))
+    p.add_argument("what", choices=("check", "pilot", "check3", "pilot3", "check3axes", "pilotaxes", "static"))
     p.add_argument("--n", type=int, default=PILOT3)
     p.add_argument("--without", nargs="*", default=[], help="pilot3: leave these conditions out (a diagnostic)")
     p.add_argument("--workers", type=int, default=2)
@@ -956,6 +1127,10 @@ def main() -> None:
         pilot(a.workers, a.l3)
     elif a.what == "check3":
         check3(a.workers)
+    elif a.what == "check3axes":
+        check3(a.workers, axes=True)
+    elif a.what == "pilotaxes":
+        axis_pilot(a.workers, a.n if a.n != PILOT3 else AXIS_PILOT)
     elif a.what == "pilot3":
         pilot3(a.workers, a.n, tuple(a.without))
     else:

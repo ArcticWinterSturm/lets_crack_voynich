@@ -1,0 +1,71 @@
+Pilot with the scribe's axes: 300 random machines (40 % length 2, 60 % length 3), a random rule, unit C, null placement
+('inside', 'edge', 'word') and q ('none', 'prefix_o', 'y_to_qo'); floor 1, then 9 languages x F (0.14, 0.32, 0.5) until ONE text has every kept condition inside the
+manuscript's band (floors 2+3 jointly, sieve_check3_axes.json): M1, M2, M4, M6, M7, M9e, M9a, M13, M15, M3y, M11, M14, M14b, M20e, M27h, M27x.
+Reachability: per condition, the share of machines with SOME text inside the manuscript's band; 0 = a hole in the grammar.
+PREDICTION (written before the numbers): null 'word' makes M20q and M27x reachable; the seam M1 stays the main cut;
+  5-20 % of the machines pass all floors; prevword and null 'word' pass most.
+  ... 50/300 in 224 s
+  ... 100/300 in 439 s
+  ... 150/300 in 610 s
+  ... 200/300 in 852 s
+  ... 250/300 in 1161 s
+  ... 300/300 in 1424 s
+
+  300 machines, 6237 texts in 1424 s on 2 workers
+
+  floor 1 cuts 69 of 300 = 23.0%
+  floors 2+3 jointly cut 231 of 231 = 100.0%; PASS 0 of 300 = 0.0%
+  conditions failing in every text of a machine (floor-1 survivors):
+    M1   : 141 (61.0%), the only reason in 51   [seam bits: last symbol -> first symbol of the next word in the line, above words dealt in the line]
+    M27x : 116 (50.2%), the only reason in 28   [share of word types seen once]
+    M27h : 35 (15.2%), the only reason in 0   [word entropy (bits, plug-in)]
+    M20e : 22 (9.5%), the only reason in 7   [share of e that stands inside its word (neither first nor last)]
+    M11  : 12 (5.2%), the only reason in 2   [top 20 words clump in blocks of 200: mean variance / mean of counts]
+    M14b : 8 (3.5%), the only reason in 4   [the same word one apart (ABA) / shuffled]
+    M7   : 6 (2.6%), the only reason in 0   [words with an a-family unit: share at the penultimate place - share at the first place]
+    M2   : 1 (0.4%), the only reason in 0   [shallow seam: seam bits to the SECOND symbol of the next word / seam bits to the first]
+    M15  : 1 (0.4%), the only reason in 0   [first symbols at distance d (2..10) agree / shuffled, the largest]
+
+  REACHABILITY (share of floor-1 survivors with some text inside the manuscript's band), all and by scribe axis:
+    cond              all    null inside      null edge      null word         q none     q prefix_o      q y_to_qo   kept
+    M1                39%            44%            48%            27%            35%            35%            46%   yes
+    M2               100%            99%           100%           100%           100%           100%            99%   yes
+    M3a              100%           100%           100%           100%           100%           100%           100%   no
+    M3y              100%           100%           100%           100%           100%           100%           100%   yes
+    M4               100%           100%           100%           100%           100%           100%           100%   yes
+    M6               100%           100%           100%           100%           100%           100%           100%   yes
+    M7                97%           100%           100%            93%            97%            99%            96%   yes
+    M8               100%           100%           100%           100%           100%           100%           100%   no
+    M9e              100%           100%           100%           100%           100%           100%           100%   yes
+    M9a              100%           100%           100%           100%           100%           100%           100%   yes
+    M11               95%            97%            93%            94%            90%            99%            96%   yes
+    M13              100%           100%           100%           100%           100%           100%           100%   yes
+    M14              100%           100%           100%           100%           100%           100%           100%   yes
+    M14b              97%            99%            94%            96%            97%            99%            94%   yes
+    M15              100%            99%           100%           100%           100%            99%           100%   yes
+    M16              100%           100%           100%           100%           100%           100%           100%   no
+    M19               43%            28%            37%            61%            33%            47%            49%   no
+    M20q              58%             8%            59%           100%            46%            71%            57%   no
+    M20y              50%            16%            37%            92%            47%            54%            50%   no
+    M20e              90%            85%            86%            99%            91%            93%            88%   yes
+    M21               67%            57%            69%            74%            68%            68%            65%   no
+    M22               61%            57%            54%            71%            59%            58%            65%   no
+    M22cv             64%            65%            51%            74%            68%            61%            62%   no
+    M27h              85%            77%            75%           100%            87%            81%            86%   yes
+    M27x              50%            20%            32%            91%            49%            50%            50%   yes
+    M27t              81%            76%            80%            85%            81%            75%            85%   no
+  conditions NO machine reaches (holes in the grammar): none
+   pass by null: edge 0% (n 95), inside 0% (n 96), word 0% (n 109)
+   pass by q: none 0% (n 104), prefix_o 0% (n 95), y_to_qo 0% (n 101)
+   pass by rule: indicator 0% (n 43), letter 0% (n 47), line 0% (n 45), none 0% (n 45), page 0% (n 40), prevword 0% (n 40), word 0% (n 40)
+   pass by unit C: group 0% (n 73), letter 0% (n 76), syllable 0% (n 74), word 0% (n 77)
+   pass by length: 2 0% (n 126), 3 0% (n 174)
+
+  ESTIMATE (arithmetic, not a measurement): a machine for the brute force = program x rule; it is left when SOME
+  of its 36 scribe settings (C x null x q) passes. Lower bound: the pass rate p of one setting; upper bound min(1, 36 p).
+    this grammar 3.32e+07 x 0.000 (low) = 0 machines; at 392 core-s 0 days of a 60-slot pool
+    this grammar 3.32e+07 x 0.000 (high) = 0 machines; at 392 core-s 0 days of a 60-slot pool
+    catalog 8.8e+07 x 0.000 (low) = 0 machines; at 392 core-s 0 days of a 60-slot pool
+    catalog 8.8e+07 x 0.000 (high) = 0 machines; at 392 core-s 0 days of a 60-slot pool
+
+  survivors listed in sieve_axes_survivors.txt (0)
