@@ -5,15 +5,16 @@ setting and algorithm, so the conditions are judged PER HAND). The machine, read
 
 Question  which values of which axes can the mechanism have, per hand: which cores (program x rule x cell x quarter
           automaton) survive floor 1, the readback and floors 2+3 for hand 1, 2, 3, and with which scribe.
-Floors    in order, the cheapest and most cutting first: floor 1 (static on the program with the core's output
-          control, sieve_grammar.floor1 against the widest hand band), readback (sieve_axes.judge_readback: some of
-          3 keys reads back with amb2 <= 0.10), floors 2+3 per hand (sieve_axes.floors23: SCRIBES_PER_CORE scribe
-          settings drawn from the 672 of sieve_axes.SCRIBES by the core's seed, the same ones for every hand; a hand
-          passes when some setting gives, in some language at some F of (0.14, 0.23, 0.32, 0.41, 0.5), ONE text with every kept
-          condition inside the hand's band). A core that fails a floor is not tried further. Hands 4 and 5 have no
-          targets (544 and 874 words): undecidable, never cut; a hand whose floors 2+3 cut under POWER of the
-          readback survivors is reported as undecidable too.
-Kept      the conditions of floors 2+3 the check kept (data/sieve_pool_check.json); run refuses without a passed check.
+Floors    in order, the cheapest first: floor 1 (static on the program with the core's output control,
+          sieve_grammar.floor1 against the widest hand band), readback (sieve_axes.judge_readback: some of 3 keys
+          reads back with amb2 <= 0.10) as a MARK, not a cut, until it is verified (FAKTA I158; --readback-cut makes
+          it a cut), floors 2+3 per hand (sieve_axes.floors23: SCRIBES_PER_CORE scribe settings drawn from the 672
+          of sieve_axes.SCRIBES by the core's seed, the same ones for every hand; a hand passes when some setting
+          gives, in some language at some F of (0.14, 0.23, 0.32, 0.41, 0.5), ONE text with every kept condition
+          inside the hand's band). A core that fails floor 1 is not tried further. The summary and the cost count
+          survivors twice: without the readback and with it. Hands 4 and 5 have no targets (544 and 874 words):
+          undecidable, never cut; a hand whose floors 2+3 cut under POWER is reported as undecidable too.
+Kept      the conditions of floors 2+3 the check kept (scripts/sieve_pool_check.json, or --kept); run refuses without a passed check.
 Space     a preset of SPACES: program lengths x rules (driver x k; l3k5 only k 0, 1, 3, 6, 10, the places of o l r k t
           on the row, row_shift_geometry.py) x cell/automaton (sieve_axes.automata: 4 without an
           automaton, 4 graphs x 3 triggers x 3 controls x 3 cell rules with one). The cores are visited in an affine
@@ -129,8 +130,12 @@ def scribes_for(seed: int, n: int = SCRIBES_PER_CORE) -> list[sx.Scribe]:
     return random.Random(seed).sample(sx.SCRIBES, n)
 
 
-def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_PER_CORE) -> dict:
-    """Floor 1, readback, floors 2+3 per hand; the compact record of a core."""
+def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_PER_CORE, readback_cut: bool = False) -> dict:
+    """
+    Floor 1, readback, floors 2+3 per hand; the compact record of a core. The readback is a MARK (rb, rbp) unless
+    readback_cut: it is not verified yet (FAKTA I158), so floors 2+3 run for every floor-1 survivor and the summary
+    counts survivors with and without it.
+    """
     t0 = time.time()
     seed = SEED * 1_000_003 + index
     out: dict = {"i": index, "core": str(core)}
@@ -146,8 +151,9 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
     rb = sx.judge_readback(device, core, seed)
     out["rb"] = round(rb["amb2"], 3)
     out["lost"] = round(rb["lost"], 3)
+    out["rbp"] = rb["passed"]
     out["rb_sec"] = round(time.time() - t0, 2)
-    if not rb["passed"]:
+    if readback_cut and not rb["passed"]:
         out["sec"] = out["rb_sec"]
         return out
     rng = random.Random(seed)
@@ -224,7 +230,7 @@ def run(args: argparse.Namespace) -> None:
             progress.put("stopped", force=True)
             sys.exit(lamac.STOPPED)
         index, core = space.core(position)
-        rec = evaluate(index, core, kept)
+        rec = evaluate(index, core, kept, readback_cut=args.readback_cut)
         state["records"].append(rec)
         print("RESULT " + json.dumps(rec), flush=True)
         progress.done += 1
@@ -238,20 +244,26 @@ def run(args: argparse.Namespace) -> None:
     report(state["records"])
 
 
+VARIANTS = (("without readback", False), ("with readback", True))
+
+
+def alive(r: dict, hand: str, with_readback: bool) -> bool:
+    return "hands" in r and r["hands"][hand]["p"] and (not with_readback or r.get("rbp", False))
+
+
 def cost(records: list[dict]) -> None:
-    secs = [r["sec"] for r in records]
-    mean = statistics.fmean(secs)
-    print(f"\n  COST: {mean:.2f} core-s a core on average (median {statistics.median(secs):.2f}, max {max(secs):.0f});")
-    f1 = [r["sec"] for r in records if r["f1"]]
-    rb = [r["rb_sec"] for r in records if "rb_sec" in r]
+    """Core-seconds a core for both variants, from the same records (a readback cut skips floors 2+3)."""
     f23 = [r["sec"] - r["rb_sec"] for r in records if "hands" in r]
-    print(f"    floor 1 {statistics.fmean(f1) if f1 else 0:.2f} s, readback {statistics.fmean(rb) if rb else 0:.2f} s, floors 2+3 of a readback survivor {statistics.fmean(f23) if f23 else 0:.1f} s")
-    for name in SPACES:
-        space = Space(name)
-        core_s = space.size * mean
-        print(f"    space {name:5}: {space.size:>15,} cores x {mean:.2f} s = {core_s / 3600:,.0f} core-h = {core_s / 86400 / 60:,.1f} days of a 60-slot pool")
-    per_job = max(1, int(1200 / mean))
-    print(f"  a job of {per_job} cores ~ 20 min")
+    rb = [r["rb_sec"] for r in records if "rb_sec" in r]
+    print(f"\n  COST from {len(records)} cores: floor 1 + readback {statistics.fmean(rb) if rb else 0:.2f} s a floor-1 survivor, floors 2+3 {statistics.fmean(f23) if f23 else 0:.1f} s a core that reaches them")
+    for label, with_rb in VARIANTS:
+        secs = [r["rb_sec"] if with_rb and "rb_sec" in r and not r.get("rbp", False) else r["sec"] for r in records]
+        mean = statistics.fmean(secs)
+        print(f"   {label}: {mean:.2f} core-s a core on average (median {statistics.median(secs):.2f}, max {max(secs):.0f}); a job of {max(1, int(1200 / mean))} cores ~ 20 min")
+        for name in SPACES:
+            space = Space(name)
+            core_s = space.size * mean
+            print(f"     space {name:5}: {space.size:>15,} cores x {mean:.2f} s = {core_s / 3600:,.0f} core-h = {core_s / 86400 / 60:,.1f} days of a 60-slot pool")
 
 
 def report(records: list[dict]) -> None:
@@ -260,15 +272,17 @@ def report(records: list[dict]) -> None:
         print("  no records")
         return
     f1 = [r for r in records if not r["f1"]]
-    rb = [r for r in f1 if "hands" in r]
+    reached = [r for r in f1 if "hands" in r]
+    rbp = [r for r in f1 if r.get("rbp")]
     print(f"\n  floor 1 cuts {n - len(f1)} of {n} = {(n - len(f1)) / n:.1%}; reasons " + ", ".join(f"{k} {v}" for k, v in Counter(x for r in records for x in r["f1"]).most_common()))
-    print(f"  readback cuts {len(f1) - len(rb)} of {len(f1)} = {(len(f1) - len(rb)) / max(1, len(f1)):.1%}")
+    print(f"  readback (a mark, not verified, FAKTA I158) would cut {len(f1) - len(rbp)} of {len(f1)} floor-1 survivors = {(len(f1) - len(rbp)) / max(1, len(f1)):.1%}")
     for hand in sx.HANDS:
-        ok = [r for r in rb if r["hands"][hand]["p"]]
-        cut = 1 - len(ok) / max(1, len(rb))
-        power = "" if cut >= POWER or not rb else "  UNDECIDABLE (no power)"
-        fails = Counter(c for r in rb if not r["hands"][hand]["p"] for c in r["hands"][hand].get("fails", ()))
-        print(f"  hand {hand}: floors 2+3 cut {len(rb) - len(ok)} of {len(rb)} = {cut:.1%}; survive {len(ok)} of {n} = {len(ok) / n:.2%}{power}; failing in every text: " + ", ".join(f"{c} {k}" for c, k in fails.most_common(8)))
+        ok = [r for r in reached if r["hands"][hand]["p"]]
+        cut = 1 - len(ok) / max(1, len(reached))
+        power = "" if cut >= POWER or not reached else "  UNDECIDABLE (no power)"
+        fails = Counter(c for r in reached if not r["hands"][hand]["p"] for c in r["hands"][hand].get("fails", ()))
+        both = sum(alive(r, hand, True) for r in records)
+        print(f"  hand {hand}: floors 2+3 cut {len(reached) - len(ok)} of {len(reached)} = {cut:.1%}{power}; survive without readback {len(ok)} of {n} = {len(ok) / n:.2%}, with readback {both} = {both / n:.2%}; failing in every text: " + ", ".join(f"{c} {k}" for c, k in fails.most_common(8)))
     print(f"  hands {', '.join(sx.UNDECIDABLE_HANDS)}: undecidable (no targets), never cut")
 
 
@@ -282,33 +296,34 @@ def summary(args: argparse.Namespace) -> None:
     cost(records)
     axes = defaultdict(lambda: defaultdict(lambda: Counter()))
     for r in records:
-        core = sx.parse_core(r["core"])
-        values = sx.axis_values(core)
-        for hand in sx.HANDS:
-            alive = "hands" in r and r["hands"][hand]["p"]
-            for axis, v in values.items():
-                axes[axis][v][hand] += alive
-                axes[axis][v]["n"] += hand == sx.HANDS[0]
-    print("\n  SURVIVAL BY AXIS VALUE (hand 1 / hand 2 / hand 3, % of the value's cores; - = none survives)")
+        values = sx.axis_values(sx.parse_core(r["core"]))
+        for axis, v in values.items():
+            axes[axis][v]["n"] += 1
+            for hand in sx.HANDS:
+                for _, with_rb in VARIANTS:
+                    axes[axis][v][hand, with_rb] += alive(r, hand, with_rb)
+    print("\n  SURVIVAL BY AXIS VALUE, % of the value's cores, hand 1 / 2 / 3, WITHOUT readback || WITH readback (- = none)")
     for axis in ("length", "in_ring", "in", "out_ring", "out_mode", "driver", "cell", "graph", "trigger", "control"):
         print(f"   {axis}:")
         for v, c in sorted(axes[axis].items()):
-            print(f"     {v:14} n {c['n']:6}  " + " / ".join(f"{100 * c[h] / c['n']:5.2f}" if c[h] else "    -" for h in sx.HANDS))
+            cols = [" / ".join(f"{100 * c[h, w] / c['n']:5.2f}" if c[h, w] else "    -" for h in sx.HANDS) for _, w in VARIANTS]
+            print(f"     {v:14} n {c['n']:6}  {cols[0]}  ||  {cols[1]}")
     print("\n  SCRIBE VALUES of the passing settings, per hand (counts):")
     for hand in sx.HANDS:
         sc = defaultdict(Counter)
         for r in records:
-            if "hands" in r and r["hands"][hand]["p"]:
+            if alive(r, hand, False):
                 s = r["hands"][hand]["s"].split()
                 vals = {"unit": s[0], "null": s[2], "nullstate": s[4], "q": s[6], "marker": " ".join(s[8:])}
                 for k, v in vals.items():
                     sc[k][v] += 1
         print(f"   hand {hand}: " + "; ".join(f"{k} " + ", ".join(f"{v} {c}" for v, c in cs.most_common()) for k, cs in sc.items()))
-    combos = Counter(tuple(h for h in sx.HANDS if r["hands"][h]["p"]) for r in records if "hands" in r)
-    print("\n  CORES BY THE SET OF HANDS THEY SURVIVE FOR: " + ", ".join(f"{'+'.join(k) or 'none'} {v}" for k, v in sorted(combos.items(), key=lambda x: (-len(x[0]), x[0]))))
-    alive = [r for r in records if "hands" in r and any(r["hands"][h]["p"] for h in sx.HANDS)]
-    SURVIVORS.write_text("\n".join(f"{r['core']} | hands {'+'.join(h for h in sx.HANDS if r['hands'][h]['p'])}" for r in alive) + "\n")
-    print(f"\n  survivors (any hand) listed in {SURVIVORS}: {len(alive)}")
+    for label, w in VARIANTS:
+        combos = Counter(tuple(h for h in sx.HANDS if alive(r, h, w)) for r in records)
+        print(f"\n  CORES BY THE SET OF HANDS THEY SURVIVE FOR, {label}: " + ", ".join(f"{'+'.join(k) or 'none'} {v}" for k, v in sorted(combos.items(), key=lambda x: (-len(x[0]), x[0]))))
+    kept_rows = [r for r in records if any(alive(r, h, False) for h in sx.HANDS)]
+    SURVIVORS.write_text("\n".join(f"{r['core']} | hands {'+'.join(h for h in sx.HANDS if alive(r, h, False))} | readback amb2 {r.get('rb')} {'pass' if r.get('rbp') else 'FAIL'}" for r in kept_rows) + "\n")
+    print(f"\n  survivors without readback (any hand) listed in {SURVIVORS} with the readback mark: {len(kept_rows)}")
 
 
 def load_records(files: list[str]):
@@ -564,6 +579,7 @@ def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary"))
     p.add_argument("--plants", default="0:999")
+    p.add_argument("--readback-cut", action="store_true", help="run: the readback cuts (default: a mark only, floors 2+3 for every floor-1 survivor)")
     p.add_argument("--kept", default=None, help="run: comma-separated kept conditions instead of sieve_pool_check.json (a try on a machine without it)")
     p.add_argument("--space", default="l2", choices=tuple(SPACES))
     p.add_argument("--shard", type=int, default=0)
