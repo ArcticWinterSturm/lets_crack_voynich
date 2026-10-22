@@ -1080,7 +1080,7 @@ def test_hruba_status_is_the_shards_progress_not_the_programs(tmp_path, monkeypa
     assert row.phase_text == "hruba 7001/27964 · k1 above half1"
     assert row.pct == 25.0
     assert 20000 < row.left < 22000
-    assert "nejlepší zatím k1 below sign" in text
+    assert "best so far k1 below sign" in text and row.sieve_meaning.startswith("best so far k1 below sign")
 
 
 def test_only_an_unasked_death_or_the_runners_own_stop_cools_a_job_down(data_dir):
