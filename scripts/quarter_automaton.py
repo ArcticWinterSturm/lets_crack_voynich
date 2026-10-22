@@ -616,8 +616,8 @@ def readings_tensor(ab: Alphabet) -> tuple[np.ndarray, np.ndarray]:
     return R, valid
 
 
-def fit_hmm(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.ndarray, iterations: int = ITERATIONS) -> tuple[float, np.ndarray, float, np.ndarray]:
-    """Baum-Welch with emissions lam W_q + (1 - lam) B, the best reading per unit and state; returns (loglik nats, A, lam, pi)."""
+def fit_hmm(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.ndarray, iterations: int = ITERATIONS) -> tuple[float, np.ndarray, float, np.ndarray, np.ndarray]:
+    """Baum-Welch with emissions lam W_q + (1 - lam) B, the best reading per unit and state; returns (loglik nats, A, lam, pi, occupancy)."""
     K = W.shape[0]
     G = W.shape[1]
     B = B[:G]
@@ -680,10 +680,11 @@ def fit_hmm(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.nda
             ll = new_ll
             break
         ll = new_ll
-    return ll, A, lam, pi
+    occ = gamma[M].sum(0)
+    return ll, A, lam, pi, occ / occ.sum()
 
 
-def fit_one(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.ndarray) -> tuple[float, np.ndarray, float, np.ndarray]:
+def fit_one(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.ndarray) -> tuple[float, np.ndarray, float, np.ndarray, np.ndarray]:
     """The 1-state reference: only lam, fitted to convergence (no transitions to walk)."""
     counts = np.bincount(seq.unit_ids, minlength=R.shape[0])
     lam, ll = 0.2, -np.inf
@@ -699,7 +700,7 @@ def fit_one(seq: Seq, W: np.ndarray, B: np.ndarray, R: np.ndarray, valid: np.nda
         if abs(new_lam - lam) < 1e-7:
             break
         lam = new_lam
-    return ll, np.ones((1, 1)), lam, np.ones(1)
+    return ll, np.ones((1, 1)), lam, np.ones(1), np.ones(1)
 
 
 def text_B(seq: Seq, ab: Alphabet, R: np.ndarray, valid: np.ndarray) -> np.ndarray:
@@ -721,17 +722,17 @@ def hmm_wheel(lines: list[Line], wheel: sk.Wheel, axes: tuple[str, ...] = ("unit
         B = text_B(seq, ab, R, valid)
         G = len(ab.glyphs)
         W_all = None
-        best = (-np.inf, None, None, None)
+        best = (-np.inf, None, None, None, None, None)
         for t, W in Ws.items():
             W = np.pad(W, ((0, 0), (0, G - W.shape[1])))
             if W_all is None:
                 pooled = W.sum(0, keepdims=True)
                 W_all = pooled / pooled.sum()
                 ll1, *_ = fit_hmm(seq, W_all, B, R, valid)
-            ll4, A, lam, pi = fit_hmm(seq, W, B, R, valid)
+            ll4, A, lam, pi, occ = fit_hmm(seq, W, B, R, valid)
             gain = (ll4 - ll1) / math.log(2) / seq.units
             if gain > best[0]:
-                best = (gain, t, A, pi)
+                best = (gain, t, A, pi, occ, worst_quarter(W, B))
         out[axis] = best
     return out
 
@@ -785,7 +786,7 @@ def test2_job(label: str, lines: list[Line], seed: int, progress: sk.Progress | 
         progress.advance(1, WHEELS, WHEELS, label)
     out = {"label": label}
     for axis in real:
-        g, t, A, _ = real[axis]
+        g, t, A, *_ = real[axis]
         others = [s[axis][0] for s in shuffled]
         out[axis] = {"gain": g, "turn": t, "rank": 1 + sum(o >= g for o in others), "median": float(np.median(others)), "mass": graph_mass(A), "A": A, "null_mass": {k: float(np.median([graph_mass(s[axis][2])[k] for s in shuffled])) for k in GRAPHS}}
     return out
@@ -864,7 +865,7 @@ def part_ranks(group: str) -> None:
     progress.finish()
     print(f"Ranks of the learned matrix, group {group}: real wheel against {WHEELS} shuffled (hands: rank from the top; into 1: rank from the bottom; ties count against):")
     for axis in ("unit", "word", "line"):
-        _, t, A, pi = real[axis]
+        _, t, A, pi, *_ = real[axis]
         hands = graph_mass(A)["hands"]
         one = into_one(A)
         oh = [graph_mass(s[axis][2])["hands"] for s in shuffled]
@@ -874,6 +875,107 @@ def part_ranks(group: str) -> None:
         r_o = 1 + sum(o <= one for o in oo)
         r_pi = 1 + sum(p >= pi[0] for p in pis)
         print(f"  {axis:4} turn {t:2}: hands mass {hands:.3f} rank {r_h:2}/20 (shuffled {min(oh):.3f}..{np.median(oh):.3f}..{max(oh):.3f})   into 1 {one:.3f} rank {r_o:2}/20 (shuffled {min(oo):.3f}..{np.median(oo):.3f}..{max(oo):.3f})   pi(1) {pi[0]:.2f} rank {r_pi:2}/20 (shuffled median {np.median(pis):.2f})   pi " + " ".join(f"{x:.2f}" for x in pi))
+
+
+def worst_quarter(W: np.ndarray, B: np.ndarray) -> int:
+    """The quarter whose glyphs fit the text worst: most excess bits per glyph of B under 0.2 W_q + 0.8 B over B alone."""
+    return int(np.argmax([-(B * np.log2(0.2 * W[q] + 0.8 * B)).sum() for q in range(W.shape[0])]))
+
+
+def norm_into(A: np.ndarray, occ: np.ndarray, q: int) -> float:
+    """Share of the off-diagonal flow occ_i A_ij that goes into quarter q, divided by the occupancy of q."""
+    F = occ[:, None] * A
+    off = F.sum() - np.trace(F)
+    return float((F[:, q].sum() - F[q, q]) / off / max(occ[q], 1e-9))
+
+
+def raw_into(A: np.ndarray, q: int) -> float:
+    off = A.sum() - np.trace(A)
+    return float((A[:, q].sum() - A[q, q]) / off)
+
+
+HANDS_NEXT = {0: (1, 3), 1: (3,), 2: (3, 1), 3: (2,)}
+STAY = 0.5
+START_ONE = 0.85
+
+
+def plant_automaton(lines: list[Line], wheel: sk.Wheel, rng: random.Random, with_one: bool) -> list[Line]:
+    """
+    Inflow control: a line starts in quarter 1 (START_ONE), a word stays (STAY) or moves; without 1 along the hands
+    (1 -> 2, 4; 2 -> 4; 3 -> 4, 2; 4 -> 3: nothing returns to 1), with 1 to any other quarter. A share F2 of the
+    units is written from the quarter of the state (real wheel, PLANT_TURN), SCRIBE random units, r <-> s at RS_SWAP.
+    """
+    ab = Alphabet()
+    W = wheel_W(wheel, PLANT_TURN, ab)
+    glyphs = sorted(ab.glyphs, key=ab.glyphs.get)
+    out = []
+    for ln in lines:
+        s = 0 if rng.random() < START_ONE else rng.randrange(4)
+        words = []
+        for w in ln.words:
+            new = []
+            for u in w:
+                if rng.random() < F2:
+                    u = ((rng.choices(glyphs, weights=W[s])[0],),)
+                if rng.random() < SCRIBE:
+                    u = ((rng.choice(glyphs),),)
+                if u[0] in (("r",), ("s",)) and rng.random() < RS_SWAP:
+                    u = (("s",),) if u[0] == ("r",) else (("r",),)
+                new.append(u)
+            words.append(tuple(new))
+            if rng.random() >= STAY:
+                s = rng.choice(HANDS_NEXT[s] if not with_one else [x for x in range(4) if x != s])
+        out.append(dataclasses.replace(ln, words=words))
+    return out
+
+
+def inflow_job(label: str, lines: list[Line], seed: int, progress: sk.Progress) -> dict:
+    """Per axis: (a) normalised inflow into 1 of the real wheel, rank from the bottom of 20; (b) raw inflow into 1 against the shuffled wheels' inflow into their worst quarter."""
+    wheel = sk.load_wheel()
+    rng = np.random.default_rng(seed)
+    real = hmm_wheel(lines, wheel)
+    progress.advance(1, 0, WHEELS, f"{label} real")
+    shuffled = []
+    for k in range(WHEELS):
+        shuffled.append(hmm_wheel(lines, wheel.shuffled(rng)))
+        progress.advance(1, k + 1, WHEELS, f"{label} shuffled")
+    out = {}
+    for axis in ("unit", "word", "line"):
+        _, t, A, pi, occ, worst = real[axis]
+        a = norm_into(A, occ, 0)
+        b = raw_into(A, 0)
+        sa = [norm_into(x[axis][2], x[axis][4], 0) for x in shuffled]
+        sb = [raw_into(x[axis][2], x[axis][5]) for x in shuffled]
+        sbn = [norm_into(x[axis][2], x[axis][4], x[axis][5]) for x in shuffled]
+        out[axis] = {"turn": t, "occ": occ, "worst": worst, "a": a, "rank_a": 1 + sum(v <= a for v in sa), "sa": sa, "b": b, "rank_b": 1 + sum(v <= b for v in sb), "sb": sb, "rank_bn": 1 + sum(v <= a for v in sbn), "sbn": sbn}
+    return out
+
+
+def part_inflow(group: str) -> None:
+    """Inflow into quarter 1 freed of the quarter's content: controls (plants without and with returns to 1), then the manuscript."""
+    rng = random.Random(SEED + 200 + PAGES_AND_FIVE.index(group))
+    lines = groups(load("clean"))[group]
+    wheel = sk.load_wheel()
+    jobs = []
+    for rep in range(REPS_HMM):
+        jobs.append((f"plant without 1, {rep}", plant_automaton(lines, wheel, rng, False)))
+        jobs.append((f"plant with 1, {rep}", plant_automaton(lines, wheel, rng, True)))
+    jobs.append(("manuscript", lines))
+    progress = sk.Progress(name=f"try_quarter_automaton_inflow_{group}", stage="i")
+    progress.expect(len(jobs) * (WHEELS + 1))
+    print(f"Inflow into quarter 1, group {group}: real wheel against {WHEELS} shuffled; rank from the bottom of 20 (1 = least inflow).")
+    print("  (a) inflow share of the flow occ_i A_ij into 1 divided by the occupancy of 1, shuffled wheels the same into their quarter 1;")
+    print("  (b) raw inflow share into 1 (rows of A) against the shuffled wheels' raw inflow into their worst-fitting quarter; (b') the same normalised as (a).")
+    print("Prediction: the plant without returns to 1 ranks 1-3 in (a) and (b) at the word axis on f58r, f85r1, f66r and the five together;")
+    print("  the plant with returns to 1 ranks in the middle; on f49v and f85r2 (104-138 words) the two may not separate.")
+    for k, (label, text) in enumerate(jobs):
+        r = inflow_job(label, text, SEED + 300 + k, progress)
+        for axis in ("unit", "word", "line"):
+            x = r[axis]
+            print(f"  {label:18} {axis:4} turn {x['turn']:2} occ " + " ".join(f"{v:.2f}" for v in x["occ"]) + f" worst q{x['worst'] + 1}"
+                  f"  (a) {x['a']:.3f} rank {x['rank_a']:2}/20 (shuffled median {np.median(x['sa']):.3f})"
+                  f"  (b) {x['b']:.3f} rank {x['rank_b']:2}/20 (median {np.median(x['sb']):.3f})  (b') rank {x['rank_bn']:2}/20 (median {np.median(x['sbn']):.3f})", flush=True)
+    progress.finish()
 
 
 def header(texts: dict[str, list[Line]]) -> None:
@@ -971,13 +1073,15 @@ PAGES_AND_FIVE = PAGES + ("five",)
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="The centre of the wheel as an automaton over the quarters.")
-    parser.add_argument("--part", choices=("local", "hmm", "ranks"), default="local")
+    parser.add_argument("--part", choices=("local", "hmm", "ranks", "inflow"), default="local")
     parser.add_argument("--group", choices=PAGES_AND_FIVE, default="five")
     args = parser.parse_args()
     if args.part == "hmm":
         part_hmm(args.group)
     elif args.part == "ranks":
         part_ranks(args.group)
+    elif args.part == "inflow":
+        part_inflow(args.group)
     else:
         part_local()
 

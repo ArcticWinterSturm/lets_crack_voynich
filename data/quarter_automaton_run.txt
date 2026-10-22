@@ -259,3 +259,161 @@ real turn 48 excess bits/glyph per quarter [0.0342, 0.0185, 0.0281, 0.0156]
   q 3 o:0.15 e:0.13 d:0.12 y:0.09 t:0.07 aiin:0.05 k:0.05 r:0.05
   q 4 e:0.23 o:0.15 k:0.11 d:0.10 l:0.07 s:0.06 y:0.05 r:0.04
 shuffled wheels (turn 8): index of the worst-fitting quarter (0=q1) [1, 3, 3, 1, 1, 2, 2, 2, 2, 1, 3, 1, 1, 3, 3, 1, 1, 0, 3]
+
+Inflow into quarter 1 (pool, --part inflow, one try per group; data/try/try_quarter-automaton_20261022T21350*.txt):
+Inflow into quarter 1, group five: real wheel against 19 shuffled; rank from the bottom of 20 (1 = least inflow).
+  (a) inflow share of the flow occ_i A_ij into 1 divided by the occupancy of 1, shuffled wheels the same into their quarter 1;
+  (b) raw inflow share into 1 (rows of A) against the shuffled wheels' raw inflow into their worst-fitting quarter; (b') the same normalised as (a).
+Prediction: the plant without returns to 1 ranks 1-3 in (a) and (b) at the word axis on f58r, f85r1, f66r and the five together;
+  the plant with returns to 1 ranks in the middle; on f49v and f85r2 (104-138 words) the two may not separate.
+  plant without 1, 0 unit turn  8 occ 0.13 0.23 0.30 0.35 worst q1  (a) 1.155 rank 15/20 (shuffled median 1.055)  (b) 0.117 rank  1/20 (median 0.196)  (b') rank 12/20 (median 1.147)
+  plant without 1, 0 word turn  8 occ 0.14 0.16 0.30 0.40 worst q1  (a) 0.152 rank  1/20 (shuffled median 1.163)  (b) 0.018 rank  1/20 (median 0.116)  (b') rank  1/20 (median 1.104)
+  plant without 1, 0 line turn 48 occ 0.01 0.51 0.29 0.19 worst q1  (a) 7.828 rank 20/20 (shuffled median 1.707)  (b) 0.022 rank  1/20 (median 0.180)  (b') rank 19/20 (median 1.679)
+  plant with 1, 0    unit turn  8 occ 0.14 0.25 0.29 0.32 worst q1  (a) 1.232 rank 17/20 (shuffled median 1.030)  (b) 0.138 rank  1/20 (median 0.221)  (b') rank 15/20 (median 1.057)
+  plant with 1, 0    word turn  4 occ 0.18 0.17 0.40 0.25 worst q1  (a) 0.305 rank  1/20 (shuffled median 1.001)  (b) 0.048 rank  2/20 (median 0.177)  (b') rank  1/20 (median 1.349)
+  plant with 1, 0    line turn 48 occ 0.03 0.45 0.22 0.29 worst q3  (a) 0.831 rank  5/20 (shuffled median 1.454)  (b) 0.015 rank  1/20 (median 0.205)  (b') rank  4/20 (median 1.789)
+  plant without 1, 1 unit turn  8 occ 0.13 0.22 0.31 0.34 worst q1  (a) 1.137 rank 16/20 (shuffled median 1.022)  (b) 0.119 rank  1/20 (median 0.189)  (b') rank  7/20 (median 1.224)
+  plant without 1, 1 word turn  4 occ 0.18 0.11 0.42 0.29 worst q1  (a) 0.109 rank  1/20 (shuffled median 0.955)  (b) 0.021 rank  1/20 (median 0.077)  (b') rank  1/20 (median 1.331)
+  plant without 1, 1 line turn 56 occ 0.10 0.33 0.40 0.17 worst q1  (a) 1.369 rank 10/20 (shuffled median 1.570)  (b) 0.177 rank 13/20 (median 0.100)  (b') rank  1/20 (median 4.196)
+  plant with 1, 1    unit turn 56 occ 0.13 0.31 0.30 0.25 worst q1  (a) 1.384 rank 20/20 (shuffled median 1.071)  (b) 0.152 rank  1/20 (median 0.253)  (b') rank 20/20 (median 1.034)
+  plant with 1, 1    word turn 56 occ 0.07 0.36 0.35 0.22 worst q1  (a) 1.542 rank 19/20 (shuffled median 1.158)  (b) 0.063 rank  1/20 (median 0.260)  (b') rank 17/20 (median 1.179)
+  plant with 1, 1    line turn 12 occ 0.07 0.35 0.09 0.49 worst q1  (a) 2.960 rank 16/20 (shuffled median 1.317)  (b) 0.084 rank  6/20 (median 0.143)  (b') rank 12/20 (median 2.321)
+  plant without 1, 2 unit turn  8 occ 0.14 0.22 0.29 0.35 worst q1  (a) 1.046 rank  5/20 (shuffled median 1.161)  (b) 0.120 rank  1/20 (median 0.217)  (b') rank  9/20 (median 1.125)
+  plant without 1, 2 word turn  8 occ 0.16 0.15 0.28 0.42 worst q1  (a) 0.131 rank  1/20 (shuffled median 0.940)  (b) 0.017 rank  1/20 (median 0.147)  (b') rank  1/20 (median 1.315)
+  plant without 1, 2 line turn 60 occ 0.03 0.25 0.61 0.12 worst q1  (a) 1.661 rank  8/20 (shuffled median 3.055)  (b) 0.030 rank  3/20 (median 0.076)  (b') rank  8/20 (median 3.546)
+  plant with 1, 2    unit turn  8 occ 0.15 0.25 0.29 0.32 worst q1  (a) 1.177 rank 19/20 (shuffled median 1.049)  (b) 0.145 rank  1/20 (median 0.238)  (b') rank 15/20 (median 1.054)
+  plant with 1, 2    word turn  4 occ 0.16 0.17 0.36 0.30 worst q1  (a) 0.385 rank  1/20 (shuffled median 0.889)  (b) 0.053 rank  1/20 (median 0.205)  (b') rank  1/20 (median 1.247)
+  plant with 1, 2    line turn 48 occ 0.05 0.45 0.29 0.21 worst q1  (a) 3.404 rank 18/20 (shuffled median 1.264)  (b) 0.064 rank  3/20 (median 0.159)  (b') rank 18/20 (median 1.431)
+  manuscript         unit turn  8 occ 0.07 0.24 0.27 0.43 worst q1  (a) 1.969 rank 20/20 (shuffled median 1.223)  (b) 0.089 rank  1/20 (median 0.152)  (b') rank 20/20 (median 1.471)
+  manuscript         word turn 48 occ 0.01 0.70 0.12 0.16 worst q1  (a) 4.232 rank 16/20 (shuffled median 2.386)  (b) 0.021 rank  1/20 (median 0.071)  (b') rank 13/20 (median 3.293)
+  manuscript         line turn  8 occ 0.01 0.12 0.03 0.83 worst q1  (a) 3.149 rank  7/20 (shuffled median 12.244)  (b) 0.024 rank  1/20 (median 0.114)  (b') rank  4/20 (median 23.669)
+Inflow into quarter 1, group f58r: real wheel against 19 shuffled; rank from the bottom of 20 (1 = least inflow).
+  (a) inflow share of the flow occ_i A_ij into 1 divided by the occupancy of 1, shuffled wheels the same into their quarter 1;
+  (b) raw inflow share into 1 (rows of A) against the shuffled wheels' raw inflow into their worst-fitting quarter; (b') the same normalised as (a).
+Prediction: the plant without returns to 1 ranks 1-3 in (a) and (b) at the word axis on f58r, f85r1, f66r and the five together;
+  the plant with returns to 1 ranks in the middle; on f49v and f85r2 (104-138 words) the two may not separate.
+  plant without 1, 0 unit turn  8 occ 0.10 0.26 0.27 0.37 worst q1  (a) 1.531 rank 20/20 (shuffled median 1.069)  (b) 0.119 rank  1/20 (median 0.172)  (b') rank 19/20 (median 1.241)
+  plant without 1, 0 word turn 64 occ 0.14 0.14 0.61 0.11 worst q1  (a) 0.473 rank  1/20 (shuffled median 1.135)  (b) 0.059 rank  1/20 (median 0.151)  (b') rank  2/20 (median 1.592)
+  plant without 1, 0 line turn 64 occ 0.10 0.19 0.51 0.21 worst q1  (a) 1.830 rank  9/20 (shuffled median 1.887)  (b) 0.122 rank  7/20 (median 0.157)  (b') rank  7/20 (median 2.554)
+  plant with 1, 0    unit turn  4 occ 0.18 0.20 0.31 0.30 worst q1  (a) 0.991 rank 11/20 (shuffled median 0.989)  (b) 0.161 rank  2/20 (median 0.214)  (b') rank  8/20 (median 1.119)
+  plant with 1, 0    word turn  0 occ 0.17 0.11 0.51 0.21 worst q2  (a) 0.409 rank  1/20 (shuffled median 1.193)  (b) 0.062 rank  2/20 (median 0.126)  (b') rank  2/20 (median 0.980)
+  plant with 1, 0    line turn 40 occ 0.03 0.42 0.16 0.39 worst q4  (a) 5.106 rank 20/20 (shuffled median 0.845)  (b) 0.102 rank  3/20 (median 0.220)  (b') rank 20/20 (median 1.286)
+  plant without 1, 1 unit turn  8 occ 0.14 0.23 0.27 0.36 worst q1  (a) 1.166 rank 16/20 (shuffled median 1.014)  (b) 0.138 rank  3/20 (median 0.176)  (b') rank  7/20 (median 1.222)
+  plant without 1, 1 word turn  8 occ 0.14 0.14 0.25 0.47 worst q1  (a) 0.268 rank  1/20 (shuffled median 1.128)  (b) 0.034 rank  1/20 (median 0.106)  (b') rank  1/20 (median 1.177)
+  plant without 1, 1 line turn  8 occ 0.11 0.24 0.17 0.48 worst q1  (a) 1.314 rank 13/20 (shuffled median 1.125)  (b) 0.123 rank  8/20 (median 0.176)  (b') rank  8/20 (median 1.685)
+  plant with 1, 1    unit turn 48 occ 0.15 0.34 0.27 0.24 worst q1  (a) 1.216 rank 19/20 (shuffled median 1.034)  (b) 0.154 rank  1/20 (median 0.244)  (b') rank 18/20 (median 0.995)
+  plant with 1, 1    word turn  4 occ 0.17 0.14 0.39 0.31 worst q1  (a) 0.550 rank  3/20 (shuffled median 1.104)  (b) 0.081 rank  1/20 (median 0.164)  (b') rank  1/20 (median 0.925)
+  plant with 1, 1    line turn 48 occ 0.02 0.44 0.25 0.29 worst q1  (a) 2.212 rank 19/20 (shuffled median 1.251)  (b) 0.033 rank  1/20 (median 0.268)  (b') rank 19/20 (median 1.304)
+  plant without 1, 2 unit turn 60 occ 0.15 0.26 0.36 0.23 worst q1  (a) 1.318 rank 19/20 (shuffled median 1.115)  (b) 0.163 rank  4/20 (median 0.205)  (b') rank 19/20 (median 1.151)
+  plant without 1, 2 word turn  4 occ 0.15 0.14 0.47 0.25 worst q1  (a) 0.552 rank  1/20 (shuffled median 0.996)  (b) 0.079 rank  1/20 (median 0.156)  (b') rank  1/20 (median 1.311)
+  plant without 1, 2 line turn 64 occ 0.05 0.18 0.43 0.34 worst q1  (a) 1.931 rank 15/20 (shuffled median 1.451)  (b) 0.061 rank  2/20 (median 0.260)  (b') rank 14/20 (median 1.451)
+  plant with 1, 2    unit turn 48 occ 0.14 0.34 0.27 0.25 worst q3  (a) 1.428 rank 20/20 (shuffled median 1.049)  (b) 0.160 rank  1/20 (median 0.248)  (b') rank 20/20 (median 1.049)
+  plant with 1, 2    word turn  0 occ 0.16 0.12 0.41 0.31 worst q2  (a) 0.579 rank  1/20 (shuffled median 1.231)  (b) 0.083 rank  2/20 (median 0.191)  (b') rank  1/20 (median 1.198)
+  plant with 1, 2    line turn  0 occ 0.12 0.08 0.38 0.42 worst q2  (a) 1.987 rank 18/20 (shuffled median 1.094)  (b) 0.147 rank 12/20 (median 0.126)  (b') rank 15/20 (median 1.445)
+  manuscript         unit turn 48 occ 0.08 0.44 0.23 0.26 worst q1  (a) 1.947 rank 20/20 (shuffled median 1.359)  (b) 0.103 rank  2/20 (median 0.154)  (b') rank 18/20 (median 1.540)
+  manuscript         word turn  8 occ 0.02 0.13 0.15 0.70 worst q1  (a) 4.313 rank 16/20 (shuffled median 3.231)  (b) 0.043 rank  1/20 (median 0.091)  (b') rank 13/20 (median 3.395)
+  manuscript         line turn  8 occ 0.02 0.03 0.06 0.88 worst q1  (a) 2.993 rank  6/20 (shuffled median 7.058)  (b) 0.062 rank  2/20 (median 0.124)  (b') rank  3/20 (median 11.241)
+Inflow into quarter 1, group f85r1: real wheel against 19 shuffled; rank from the bottom of 20 (1 = least inflow).
+  (a) inflow share of the flow occ_i A_ij into 1 divided by the occupancy of 1, shuffled wheels the same into their quarter 1;
+  (b) raw inflow share into 1 (rows of A) against the shuffled wheels' raw inflow into their worst-fitting quarter; (b') the same normalised as (a).
+Prediction: the plant without returns to 1 ranks 1-3 in (a) and (b) at the word axis on f58r, f85r1, f66r and the five together;
+  the plant with returns to 1 ranks in the middle; on f49v and f85r2 (104-138 words) the two may not separate.
+  plant without 1, 0 unit turn 56 occ 0.14 0.35 0.30 0.21 worst q1  (a) 1.430 rank 19/20 (shuffled median 1.007)  (b) 0.163 rank  2/20 (median 0.203)  (b') rank 19/20 (median 1.169)
+  plant without 1, 0 word turn 56 occ 0.07 0.44 0.36 0.13 worst q1  (a) 2.134 rank 18/20 (shuffled median 1.141)  (b) 0.100 rank  2/20 (median 0.134)  (b') rank 17/20 (median 1.189)
+  plant without 1, 0 line turn 48 occ 0.05 0.56 0.35 0.05 worst q3  (a) 0.766 rank  7/20 (shuffled median 1.657)  (b) 0.052 rank  2/20 (median 0.124)  (b') rank  3/20 (median 2.482)
+  plant with 1, 0    unit turn  4 occ 0.19 0.22 0.33 0.26 worst q1  (a) 0.994 rank  8/20 (shuffled median 1.055)  (b) 0.178 rank  6/20 (median 0.206)  (b') rank  5/20 (median 1.128)
+  plant with 1, 0    word turn  4 occ 0.18 0.17 0.42 0.24 worst q1  (a) 0.704 rank  1/20 (shuffled median 1.289)  (b) 0.110 rank  4/20 (median 0.239)  (b') rank  2/20 (median 1.172)
+  plant with 1, 0    line turn 48 occ 0.05 0.29 0.27 0.39 worst q1  (a) 1.766 rank 15/20 (shuffled median 1.099)  (b) 0.056 rank  3/20 (median 0.237)  (b') rank 14/20 (median 1.012)
+  plant without 1, 1 unit turn  8 occ 0.13 0.23 0.29 0.35 worst q1  (a) 1.032 rank 10/20 (shuffled median 1.032)  (b) 0.111 rank  1/20 (median 0.186)  (b') rank  4/20 (median 1.149)
+  plant without 1, 1 word turn  8 occ 0.13 0.19 0.20 0.48 worst q1  (a) 0.367 rank  1/20 (shuffled median 0.917)  (b) 0.036 rank  1/20 (median 0.086)  (b') rank  1/20 (median 0.981)
+  plant without 1, 1 line turn 60 occ 0.03 0.32 0.56 0.09 worst q1  (a) 3.775 rank 18/20 (shuffled median 0.920)  (b) 0.082 rank  5/20 (median 0.164)  (b') rank 15/20 (median 2.672)
+  plant with 1, 1    unit turn 56 occ 0.14 0.32 0.29 0.25 worst q1  (a) 1.408 rank 20/20 (shuffled median 1.068)  (b) 0.162 rank  2/20 (median 0.228)  (b') rank 19/20 (median 1.067)
+  plant with 1, 1    word turn  4 occ 0.18 0.18 0.39 0.26 worst q1  (a) 0.579 rank  2/20 (shuffled median 1.247)  (b) 0.089 rank  1/20 (median 0.230)  (b') rank  3/20 (median 1.096)
+  plant with 1, 1    line turn  4 occ 0.13 0.12 0.51 0.24 worst q1  (a) 1.255 rank 14/20 (shuffled median 1.078)  (b) 0.139 rank  6/20 (median 0.317)  (b') rank 12/20 (median 1.199)
+  plant without 1, 2 unit turn  8 occ 0.13 0.28 0.27 0.32 worst q1  (a) 1.269 rank 16/20 (shuffled median 1.173)  (b) 0.133 rank  1/20 (median 0.203)  (b') rank 14/20 (median 1.181)
+  plant without 1, 2 word turn 20 occ 0.05 0.29 0.30 0.36 worst q1  (a) 2.394 rank 20/20 (shuffled median 1.254)  (b) 0.076 rank  2/20 (median 0.122)  (b') rank 20/20 (median 1.593)
+  plant without 1, 2 line turn 48 occ 0.03 0.53 0.17 0.28 worst q3  (a) 3.018 rank 14/20 (shuffled median 1.726)  (b) 0.052 rank  2/20 (median 0.174)  (b') rank 14/20 (median 1.827)
+  plant with 1, 2    unit turn  8 occ 0.14 0.25 0.29 0.32 worst q1  (a) 1.291 rank 18/20 (shuffled median 1.101)  (b) 0.146 rank  1/20 (median 0.224)  (b') rank 16/20 (median 1.145)
+  plant with 1, 2    word turn  4 occ 0.18 0.23 0.31 0.29 worst q1  (a) 0.302 rank  1/20 (shuffled median 1.292)  (b) 0.046 rank  1/20 (median 0.139)  (b') rank  1/20 (median 1.015)
+  plant with 1, 2    line turn 64 occ 0.14 0.16 0.52 0.18 worst q1  (a) 2.750 rank 20/20 (shuffled median 1.345)  (b) 0.384 rank 17/20 (median 0.209)  (b') rank 20/20 (median 1.499)
+  manuscript         unit turn 28 occ 0.18 0.28 0.31 0.23 worst q1  (a) 1.185 rank 15/20 (shuffled median 1.044)  (b) 0.197 rank 10/20 (median 0.219)  (b') rank 11/20 (median 1.156)
+  manuscript         word turn 48 occ 0.03 0.62 0.18 0.17 worst q1  (a) 2.986 rank 17/20 (shuffled median 1.458)  (b) 0.059 rank  1/20 (median 0.132)  (b') rank 15/20 (median 1.933)
+  manuscript         line turn  8 occ 0.02 0.08 0.05 0.85 worst q1  (a) 5.333 rank 13/20 (shuffled median 4.495)  (b) 0.075 rank  1/20 (median 0.152)  (b') rank 11/20 (median 4.789)
+Inflow into quarter 1, group f66r: real wheel against 19 shuffled; rank from the bottom of 20 (1 = least inflow).
+  (a) inflow share of the flow occ_i A_ij into 1 divided by the occupancy of 1, shuffled wheels the same into their quarter 1;
+  (b) raw inflow share into 1 (rows of A) against the shuffled wheels' raw inflow into their worst-fitting quarter; (b') the same normalised as (a).
+Prediction: the plant without returns to 1 ranks 1-3 in (a) and (b) at the word axis on f58r, f85r1, f66r and the five together;
+  the plant with returns to 1 ranks in the middle; on f49v and f85r2 (104-138 words) the two may not separate.
+  plant without 1, 0 unit turn 48 occ 0.14 0.33 0.27 0.26 worst q3  (a) 1.297 rank 18/20 (shuffled median 1.039)  (b) 0.151 rank  2/20 (median 0.227)  (b') rank 15/20 (median 1.129)
+  plant without 1, 0 word turn  4 occ 0.19 0.15 0.34 0.33 worst q1  (a) 0.378 rank  1/20 (shuffled median 1.067)  (b) 0.066 rank  1/20 (median 0.190)  (b') rank  1/20 (median 1.303)
+  plant without 1, 0 line turn  8 occ 0.03 0.40 0.21 0.36 worst q1  (a) 2.292 rank 13/20 (shuffled median 1.644)  (b) 0.047 rank  1/20 (median 0.222)  (b') rank 10/20 (median 2.297)
+  plant with 1, 0    unit turn 48 occ 0.13 0.33 0.27 0.27 worst q3  (a) 1.422 rank 18/20 (shuffled median 1.028)  (b) 0.156 rank  4/20 (median 0.194)  (b') rank 17/20 (median 1.237)
+  plant with 1, 0    word turn  8 occ 0.11 0.28 0.37 0.25 worst q1  (a) 0.903 rank  6/20 (shuffled median 1.165)  (b) 0.070 rank  1/20 (median 0.144)  (b') rank  3/20 (median 1.592)
+  plant with 1, 0    line turn 12 occ 0.02 0.52 0.06 0.41 worst q4  (a) 7.280 rank 19/20 (shuffled median 1.177)  (b) 0.070 rank  2/20 (median 0.210)  (b') rank 19/20 (median 1.679)
+  plant without 1, 1 unit turn 48 occ 0.10 0.41 0.25 0.24 worst q1  (a) 1.645 rank 20/20 (shuffled median 0.986)  (b) 0.117 rank  2/20 (median 0.161)  (b') rank 19/20 (median 1.340)
+  plant without 1, 1 word turn 12 occ 0.12 0.27 0.08 0.53 worst q3  (a) 0.546 rank  1/20 (shuffled median 1.394)  (b) 0.056 rank  3/20 (median 0.081)  (b') rank  1/20 (median 1.740)
+  plant without 1, 1 line turn 56 occ 0.01 0.64 0.16 0.18 worst q1  (a) 5.275 rank 15/20 (shuffled median 2.806)  (b) 0.035 rank  1/20 (median 0.130)  (b') rank 14/20 (median 3.089)
+  plant with 1, 1    unit turn  8 occ 0.15 0.27 0.29 0.29 worst q1  (a) 1.222 rank 18/20 (shuffled median 1.025)  (b) 0.154 rank  1/20 (median 0.213)  (b') rank 17/20 (median 1.081)
+  plant with 1, 1    word turn 12 occ 0.11 0.31 0.24 0.34 worst q1  (a) 0.809 rank  4/20 (shuffled median 1.002)  (b) 0.066 rank  1/20 (median 0.164)  (b') rank  5/20 (median 1.366)
+  plant with 1, 1    line turn 56 occ 0.07 0.52 0.11 0.30 worst q1  (a) 1.701 rank 13/20 (shuffled median 1.492)  (b) 0.063 rank  3/20 (median 0.174)  (b') rank 11/20 (median 1.586)
+  plant without 1, 2 unit turn  8 occ 0.11 0.22 0.29 0.37 worst q1  (a) 1.259 rank 14/20 (shuffled median 1.200)  (b) 0.112 rank  1/20 (median 0.198)  (b') rank 15/20 (median 1.161)
+  plant without 1, 2 word turn  8 occ 0.13 0.15 0.19 0.54 worst q1  (a) 0.277 rank  1/20 (shuffled median 1.249)  (b) 0.029 rank  1/20 (median 0.119)  (b') rank  1/20 (median 1.412)
+  plant without 1, 2 line turn 60 occ 0.08 0.25 0.46 0.20 worst q1  (a) 1.145 rank  7/20 (shuffled median 1.852)  (b) 0.085 rank  6/20 (median 0.158)  (b') rank  3/20 (median 1.703)
+  plant with 1, 2    unit turn 48 occ 0.13 0.37 0.24 0.26 worst q3  (a) 1.335 rank 19/20 (shuffled median 1.064)  (b) 0.144 rank  2/20 (median 0.229)  (b') rank 17/20 (median 1.077)
+  plant with 1, 2    word turn 12 occ 0.13 0.18 0.13 0.55 worst q1  (a) 0.455 rank  1/20 (shuffled median 0.970)  (b) 0.051 rank  1/20 (median 0.132)  (b') rank  1/20 (median 1.155)
+  plant with 1, 2    line turn 44 occ 0.05 0.59 0.03 0.33 worst q3  (a) 4.716 rank 20/20 (shuffled median 1.137)  (b) 0.125 rank  9/20 (median 0.149)  (b') rank 20/20 (median 1.506)
+  manuscript         unit turn 64 occ 0.13 0.22 0.40 0.25 worst q1  (a) 1.478 rank 19/20 (shuffled median 1.034)  (b) 0.150 rank  3/20 (median 0.198)  (b') rank 17/20 (median 1.186)
+  manuscript         word turn 64 occ 0.05 0.11 0.69 0.16 worst q1  (a) 2.498 rank 14/20 (shuffled median 1.468)  (b) 0.070 rank  2/20 (median 0.106)  (b') rank 10/20 (median 2.566)
+  manuscript         line turn 48 occ 0.01 0.89 0.05 0.05 worst q1  (a) 11.239 rank 16/20 (shuffled median 4.066)  (b) 0.077 rank  1/20 (median 0.153)  (b') rank 15/20 (median 5.489)
+Inflow into quarter 1, group f49v: real wheel against 19 shuffled; rank from the bottom of 20 (1 = least inflow).
+  (a) inflow share of the flow occ_i A_ij into 1 divided by the occupancy of 1, shuffled wheels the same into their quarter 1;
+  (b) raw inflow share into 1 (rows of A) against the shuffled wheels' raw inflow into their worst-fitting quarter; (b') the same normalised as (a).
+Prediction: the plant without returns to 1 ranks 1-3 in (a) and (b) at the word axis on f58r, f85r1, f66r and the five together;
+  the plant with returns to 1 ranks in the middle; on f49v and f85r2 (104-138 words) the two may not separate.
+  plant without 1, 0 unit turn  8 occ 0.21 0.22 0.25 0.32 worst q1  (a) 0.689 rank  1/20 (shuffled median 0.990)  (b) 0.137 rank  1/20 (median 0.203)  (b') rank  1/20 (median 1.031)
+  plant without 1, 0 word turn  8 occ 0.23 0.12 0.20 0.45 worst q1  (a) 0.251 rank  1/20 (shuffled median 1.065)  (b) 0.062 rank  1/20 (median 0.139)  (b') rank  1/20 (median 1.086)
+  plant without 1, 0 line turn 44 occ 0.10 0.56 0.13 0.21 worst q3  (a) 1.765 rank 17/20 (shuffled median 1.318)  (b) 0.145 rank  8/20 (median 0.159)  (b') rank 15/20 (median 1.294)
+  plant with 1, 0    unit turn  4 occ 0.25 0.26 0.28 0.21 worst q4  (a) 0.855 rank  3/20 (shuffled median 0.968)  (b) 0.216 rank  8/20 (median 0.232)  (b') rank  1/20 (median 1.129)
+  plant with 1, 0    word turn  4 occ 0.27 0.19 0.37 0.17 worst q4  (a) 0.464 rank  2/20 (shuffled median 0.985)  (b) 0.137 rank  2/20 (median 0.205)  (b') rank  1/20 (median 1.438)
+  plant with 1, 0    line turn  4 occ 0.26 0.29 0.22 0.23 worst q4  (a) 1.060 rank 12/20 (shuffled median 0.971)  (b) 0.272 rank 17/20 (median 0.197)  (b') rank  5/20 (median 1.238)
+  plant without 1, 1 unit turn 64 occ 0.21 0.22 0.34 0.22 worst q2  (a) 0.897 rank  3/20 (shuffled median 0.984)  (b) 0.182 rank  5/20 (median 0.197)  (b') rank  2/20 (median 1.034)
+  plant without 1, 1 word turn 64 occ 0.22 0.14 0.47 0.17 worst q2  (a) 0.412 rank  1/20 (shuffled median 1.037)  (b) 0.091 rank  3/20 (median 0.132)  (b') rank  1/20 (median 1.050)
+  plant without 1, 1 line turn 48 occ 0.09 0.39 0.12 0.40 worst q3  (a) 2.294 rank 19/20 (shuffled median 1.004)  (b) 0.125 rank  2/20 (median 0.200)  (b') rank 17/20 (median 1.313)
+  plant with 1, 1    unit turn 32 occ 0.23 0.28 0.27 0.22 worst q2  (a) 0.930 rank  4/20 (shuffled median 0.970)  (b) 0.205 rank  1/20 (median 0.279)  (b') rank  9/20 (median 0.954)
+  plant with 1, 1    word turn  8 occ 0.15 0.39 0.17 0.30 worst q2  (a) 1.052 rank  9/20 (shuffled median 1.072)  (b) 0.126 rank  1/20 (median 0.373)  (b') rank  3/20 (median 1.156)
+  plant with 1, 1    line turn 56 occ 0.28 0.28 0.25 0.20 worst q3  (a) 0.961 rank 11/20 (shuffled median 0.922)  (b) 0.283 rank 15/20 (median 0.215)  (b') rank  4/20 (median 1.314)
+  plant without 1, 2 unit turn 56 occ 0.20 0.31 0.26 0.24 worst q3  (a) 1.021 rank 12/20 (shuffled median 1.015)  (b) 0.184 rank  4/20 (median 0.240)  (b') rank 12/20 (median 0.983)
+  plant without 1, 2 word turn 56 occ 0.22 0.27 0.34 0.18 worst q3  (a) 0.556 rank  2/20 (shuffled median 1.004)  (b) 0.114 rank  4/20 (median 0.183)  (b') rank  3/20 (median 1.074)
+  plant without 1, 2 line turn 44 occ 0.13 0.57 0.08 0.22 worst q3  (a) 1.965 rank 16/20 (shuffled median 1.118)  (b) 0.326 rank 18/20 (median 0.190)  (b') rank 19/20 (median 1.188)
+  plant with 1, 2    unit turn 48 occ 0.16 0.30 0.25 0.29 worst q3  (a) 1.133 rank 11/20 (shuffled median 1.052)  (b) 0.157 rank  1/20 (median 0.212)  (b') rank 10/20 (median 1.142)
+  plant with 1, 2    word turn 12 occ 0.25 0.36 0.12 0.27 worst q3  (a) 0.311 rank  1/20 (shuffled median 0.961)  (b) 0.082 rank  1/20 (median 0.153)  (b') rank  1/20 (median 1.140)
+  plant with 1, 2    line turn  4 occ 0.31 0.14 0.21 0.33 worst q2  (a) 0.902 rank  9/20 (shuffled median 1.040)  (b) 0.235 rank 14/20 (median 0.170)  (b') rank  5/20 (median 1.608)
+  manuscript         unit turn  8 occ 0.12 0.22 0.29 0.37 worst q1  (a) 1.371 rank 20/20 (shuffled median 1.029)  (b) 0.129 rank  1/20 (median 0.195)  (b') rank 19/20 (median 1.174)
+  manuscript         word turn 64 occ 0.14 0.17 0.44 0.25 worst q2  (a) 1.012 rank 10/20 (shuffled median 1.025)  (b) 0.112 rank  2/20 (median 0.192)  (b') rank  6/20 (median 1.239)
+  manuscript         line turn  8 occ 0.05 0.09 0.10 0.77 worst q1  (a) 3.591 rank 19/20 (shuffled median 1.211)  (b) 0.125 rank  2/20 (median 0.199)  (b') rank 18/20 (median 1.304)
+Inflow into quarter 1, group f85r2: real wheel against 19 shuffled; rank from the bottom of 20 (1 = least inflow).
+  (a) inflow share of the flow occ_i A_ij into 1 divided by the occupancy of 1, shuffled wheels the same into their quarter 1;
+  (b) raw inflow share into 1 (rows of A) against the shuffled wheels' raw inflow into their worst-fitting quarter; (b') the same normalised as (a).
+Prediction: the plant without returns to 1 ranks 1-3 in (a) and (b) at the word axis on f58r, f85r1, f66r and the five together;
+  the plant with returns to 1 ranks in the middle; on f49v and f85r2 (104-138 words) the two may not separate.
+  plant without 1, 0 unit turn  8 occ 0.19 0.23 0.25 0.34 worst q2  (a) 0.945 rank  5/20 (shuffled median 1.067)  (b) 0.162 rank  1/20 (median 0.229)  (b') rank  4/20 (median 1.113)
+  plant without 1, 0 word turn  8 occ 0.21 0.17 0.20 0.42 worst q2  (a) 0.510 rank  1/20 (shuffled median 1.187)  (b) 0.102 rank  2/20 (median 0.186)  (b') rank  2/20 (median 1.037)
+  plant without 1, 0 line turn  8 occ 0.15 0.26 0.12 0.47 worst q2  (a) 1.697 rank 18/20 (shuffled median 1.027)  (b) 0.201 rank 15/20 (median 0.170)  (b') rank 19/20 (median 1.150)
+  plant with 1, 0    unit turn 48 occ 0.15 0.30 0.28 0.27 worst q1  (a) 1.187 rank 17/20 (shuffled median 1.037)  (b) 0.156 rank  7/20 (median 0.192)  (b') rank 14/20 (median 1.136)
+  plant with 1, 0    word turn 48 occ 0.15 0.28 0.30 0.26 worst q1  (a) 0.833 rank  5/20 (shuffled median 1.054)  (b) 0.098 rank  3/20 (median 0.144)  (b') rank  4/20 (median 1.269)
+  plant with 1, 0    line turn 48 occ 0.06 0.26 0.28 0.40 worst q1  (a) 2.329 rank 19/20 (shuffled median 1.247)  (b) 0.092 rank  2/20 (median 0.155)  (b') rank 19/20 (median 1.530)
+  plant without 1, 1 unit turn 48 occ 0.18 0.38 0.21 0.23 worst q3  (a) 1.297 rank 19/20 (shuffled median 1.014)  (b) 0.203 rank  5/20 (median 0.212)  (b') rank 18/20 (median 1.167)
+  plant without 1, 1 word turn  8 occ 0.13 0.38 0.20 0.29 worst q1  (a) 1.112 rank  9/20 (shuffled median 1.233)  (b) 0.117 rank  1/20 (median 0.209)  (b') rank  2/20 (median 1.482)
+  plant without 1, 1 line turn 12 occ 0.14 0.42 0.12 0.32 worst q1  (a) 1.071 rank  8/20 (shuffled median 1.407)  (b) 0.120 rank  7/20 (median 0.138)  (b') rank  5/20 (median 1.634)
+  plant with 1, 1    unit turn 56 occ 0.21 0.23 0.25 0.31 worst q2  (a) 1.068 rank 12/20 (shuffled median 1.059)  (b) 0.212 rank  7/20 (median 0.234)  (b') rank  8/20 (median 1.094)
+  plant with 1, 1    word turn 48 occ 0.13 0.23 0.22 0.42 worst q2  (a) 1.672 rank 20/20 (shuffled median 1.117)  (b) 0.178 rank 11/20 (median 0.173)  (b') rank 20/20 (median 1.080)
+  plant with 1, 1    line turn 48 occ 0.07 0.39 0.20 0.34 worst q2  (a) 2.437 rank 17/20 (shuffled median 1.457)  (b) 0.115 rank  4/20 (median 0.159)  (b') rank 17/20 (median 1.560)
+  plant without 1, 2 unit turn 48 occ 0.18 0.32 0.22 0.28 worst q3  (a) 1.029 rank 12/20 (shuffled median 1.016)  (b) 0.162 rank  3/20 (median 0.205)  (b') rank  5/20 (median 1.174)
+  plant without 1, 2 word turn 48 occ 0.18 0.33 0.20 0.28 worst q3  (a) 0.622 rank  4/20 (shuffled median 1.055)  (b) 0.098 rank  4/20 (median 0.132)  (b') rank  3/20 (median 1.205)
+  plant without 1, 2 line turn  8 occ 0.25 0.10 0.32 0.34 worst q2  (a) 1.368 rank 16/20 (shuffled median 1.215)  (b) 0.325 rank 18/20 (median 0.162)  (b') rank  9/20 (median 1.622)
+  plant with 1, 2    unit turn  0 occ 0.23 0.30 0.27 0.20 worst q4  (a) 0.801 rank  1/20 (shuffled median 0.994)  (b) 0.179 rank  2/20 (median 0.218)  (b') rank  1/20 (median 1.068)
+  plant with 1, 2    word turn  8 occ 0.24 0.28 0.20 0.28 worst q4  (a) 0.374 rank  1/20 (shuffled median 0.880)  (b) 0.088 rank  2/20 (median 0.194)  (b') rank  1/20 (median 1.148)
+  plant with 1, 2    line turn 48 occ 0.12 0.61 0.13 0.13 worst q3  (a) 0.790 rank  4/20 (shuffled median 1.173)  (b) 0.085 rank  2/20 (median 0.194)  (b') rank  5/20 (median 1.222)
+  manuscript         unit turn 48 occ 0.13 0.36 0.24 0.26 worst q1  (a) 1.436 rank 20/20 (shuffled median 1.075)  (b) 0.155 rank  4/20 (median 0.193)  (b') rank 18/20 (median 1.209)
+  manuscript         word turn  8 occ 0.08 0.23 0.24 0.46 worst q1  (a) 2.014 rank 18/20 (shuffled median 1.298)  (b) 0.115 rank  2/20 (median 0.172)  (b') rank 16/20 (median 1.505)
+  manuscript         line turn  8 occ 0.06 0.17 0.13 0.65 worst q1  (a) 2.258 rank 11/20 (shuffled median 2.176)  (b) 0.096 rank  1/20 (median 0.166)  (b') rank 11/20 (median 2.226)

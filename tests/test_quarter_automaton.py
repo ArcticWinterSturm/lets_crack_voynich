@@ -35,7 +35,7 @@ def test_hmm_finds_a_sticky_two_state_chain():
     seq = qa.Seq(ids, np.arange(len(ids)), np.repeat(np.arange(200), 20), np.tile(np.arange(20), 200), 200, 20, len(ids))
     R, valid = qa.readings_tensor(ab)
     B = np.array([0.5, 0.5])
-    ll4, A, lam, pi = qa.fit_hmm(seq, W, B, R, valid, iterations=60)
+    ll4, A, lam, pi, occ = qa.fit_hmm(seq, W, B, R, valid, iterations=60)
     ll1, *_ = qa.fit_hmm(seq, W.mean(0, keepdims=True), B, R, valid)
     assert ll4 > ll1
     assert A[0, 0] > 0.8 and A[1, 1] > 0.8
@@ -44,3 +44,9 @@ def test_hmm_finds_a_sticky_two_state_chain():
 def test_into_one_counts_only_the_column_of_quarter_one():
     A = np.full((4, 4), 0.25)
     assert abs(qa.into_one(A) - 3 / 12) < 1e-9
+
+
+def test_norm_into_is_one_for_a_uniform_chain():
+    A = np.full((4, 4), 0.25)
+    occ = np.full(4, 0.25)
+    assert abs(qa.norm_into(A, occ, 0) - 1.0) < 1e-9
