@@ -1,0 +1,39 @@
+CHECK of the readback condition (amb2 > TAU = 0.10 in every one of 3 keys -> fails; homophones ('any', 'one'):
+  any = the scribe writes a cell from any of its items, as sieve_grammar.generate; one = always from the first item
+  of the cell, in the ring's order, that writes at the turn; a machine passes when it passes in either mode)
+PREDICTION (written before the numbers): the prefix machine reads back with amb2 = 0 and passes; the garbled
+  machine fails with amb2 > 0.3. (The plants of sieve_grammar below were looked at while the reader was built:
+  most collide, no prediction for them.)
+  must pass OK   the row writes its own sign  (2.5 s)
+      any amb1 0.000  amb2 0.000  bits2 0.00  ambinf 0.000  words 0.000  lost 0.000  sharing 0.344  cells 15  passed True
+      one amb1 0.000  amb2 0.000  bits2 0.00  ambinf 0.000  words 0.000  lost 0.000  sharing 0.344  cells 15  passed True
+  must fail OK   garbled: a random o/l/d string a cell  (1.7 s)
+      any amb1 0.950  amb2 0.950  bits2 1.72  ambinf 0.950  words 0.968  lost 0.000  sharing 0.344  cells 15  passed False
+      one amb1 0.948  amb2 0.948  bits2 1.71  ambinf 0.947  words 0.967  lost 0.000  sharing 0.344  cells 15  passed False
+  CHECK PASSED
+
+  sieve_grammar.plants() (information; the planted machines of the sieve's own check, RemoteFox's examples first):
+    FAIL  in2sign . out4spoke | word k1 | group                      any amb2 0.926 bits2 1.98  one amb2 0.630 bits2 0.84  sharing 0.34  aiin from ring 4 (row sign in, ring 4 on the spoke)
+    FAIL  in2sign cut>aiin out3spoke | prevword k0 | group           any amb2 0.926 bits2 1.73  one amb2 0.683 bits2 0.90  sharing 0.34  d.aiin cut: ring 3 on the spoke, from aiin on
+    FAIL  in4sign . out2spoke | line k1 | group                      any amb2 0.643 bits2 0.84  one amb2 0.370 bits2 0.41  sharing 0.09  in on ring 4, out from the row
+    pass  in1item rw_last_below out1spoke | page k0 | group          any amb2 0.000 bits2 0.00  one amb2 0.000 bits2 0.00  sharing 0.00  rewrite of the last unit by the item below
+    FAIL  in2sign rw_first_above out3spoke | indicator k2 | group    any amb2 0.918 bits2 1.40  one amb2 0.755 bits2 0.93  sharing 0.34  rewrite of the first unit by the item above
+    FAIL  in2item cut<aiin out3spoke | letter k3 | group             any amb2 0.958 bits2 1.74  one amb2 0.798 bits2 1.09  sharing 0.15  d of daiin (cut before aiin)
+    FAIL  in2sign . out1spoke | letter k1 | letter                   any amb2 0.669 bits2 0.87  one amb2 0.489 bits2 0.49  sharing 0.15  row in, ring 1 out
+    FAIL  in2sign opposite out3spoke | word k3 | group               any amb2 0.926 bits2 1.54  one amb2 0.830 bits2 0.99  sharing 0.15  opposite, ring 3
+    FAIL  in3item half1 out3spoke | none k0 | syllable               any amb2 0.116 bits2 0.12  one amb2 0.116 bits2 0.12  sharing 0.00  ring 3 half, no turn
+    FAIL  in2sign quarter out4above | page k0 | group                any amb2 0.888 bits2 1.59  one amb2 0.684 bits2 0.93  sharing 0.34  quarter, stretch above ring 4
+    FAIL  in1sign next last2 out1spoke | prevword k1 | group         any amb2 0.145 bits2 0.14  one amb2 0.144 bits2 0.14  sharing 0.48  ring 1 next, last two
+    FAIL  in4unit prev out3spoke | line k2 | letter                  any amb2 0.530 bits2 0.97  one amb2 0.306 bits2 0.31  sharing 0.04  ring 4 unit, prev, ring 3
+    FAIL  in2sign first2 out1spoke | word k1 | syllable              any amb2 0.956 bits2 1.68  one amb2 0.767 bits2 1.24  sharing 0.32  row in, ring 1 first two
+    FAIL  in3unit below out4spoke | prevword k2 | group              any amb2 0.803 bits2 1.76  one amb2 0.455 bits2 0.87  sharing 0.15  ring 3 unit, below, ring 4
+    FAIL  in4sign opposite half2 out3spoke | page k0 | group         any amb2 0.762 bits2 1.08  one amb2 0.830 bits2 1.02  sharing 0.09  ring 4 opposite, ring 3 half
+    FAIL  in2sign twin out4spoke | indicator k1 | letter             any amb2 0.501 bits2 0.61  one amb2 0.502 bits2 0.62  sharing 0.34  row twin on ring 4
+    FAIL  in1item facing out2spoke | none k0 | group                 any amb2 0.601 bits2 1.09  one amb2 0.557 bits2 1.07  sharing 0.00  ring 1 facing, row out
+    FAIL  in2sign last1 out1spoke | line k1 | syllable               any amb2 0.928 bits2 2.34  one amb2 0.753 bits2 1.65  sharing 0.15  ring 1 last unit
+    FAIL  in3sign . out2above | word k2 | group                      any amb2 0.293 bits2 0.34  one amb2 0.266 bits2 0.31  sharing 0.67  ring 3 sign, stretch of ring 1 over the row item
+    FAIL  in2sign rw_last_below first3 out1spoke | prevword k0 | group any amb2 0.974 bits2 1.27  one amb2 0.654 bits2 0.75  sharing 0.32  ring 1 first three, last rewritten
+    FAIL  in4sign quarter out1below | letter k5 | group              any amb2 0.638 bits2 0.91  one amb2 0.424 bits2 0.45  sharing 0.03  ring 4 quarter, stretch below ring 1
+    FAIL  in2unit cut>d out1spoke | word k4 | word                   any amb2 0.748 bits2 1.09  one amb2 0.417 bits2 0.42  sharing 0.13  ring 1 from d on, a plain word a word
+    FAIL  in2sign . out3below | page k0 | letter                     any amb2 0.953 bits2 1.65  one amb2 0.683 bits2 0.82  sharing 0.15  row in, ring 4 stretch under ring 3
+  plants passing: 1 of 23

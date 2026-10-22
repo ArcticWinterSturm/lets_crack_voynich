@@ -1,0 +1,2 @@
+in2item cut>aiin out2spoke | letter k2 | word | null seamword q none
+in4item . out4spoke | indicator k5 | syllable | null seamword q prefix_o

@@ -1,0 +1,72 @@
+PILOT of the readback condition (L = 2, TAU = 0.1, 3 keys, the first 40 pages of the shape,
+  homophones ('any', 'one'): a machine passes when it passes in either mode).
+  the 200 machines of pilotseam rebuilt from its seed; its survivors of floors 1-3 found by name: 15 of 15
+  plus 300 random machines (floor 1 first; only floor-1 survivors are read back)
+PREDICTION (written before the numbers, after seeing the plants of the check collide): mode any cuts 70-95 % of
+  floor-1 survivors (several cells write the same piece: the output ring has fewer items than the input cells
+  have places, and rings repeat their signs); mode one cuts 40-80 %; both together 40-80 %; the survivors of
+  floors 1-3 at about the same rate; the machines that pass are mostly spoke outputs of ring 1 (51 items).
+  ... 100/500 in 126 s
+  ... 200/500 in 248 s
+  ... 300/500 in 334 s
+  ... 400/500 in 427 s
+  ... 500/500 in 524 s
+
+  500 machines, 426 read back, 524 s on 2 workers (2.4 core-s a machine, both modes)
+
+  floor-1 survivors, all: either mode cuts 344 of 381 = 90.3%; mode any cuts 352 of 381 = 92.4%; mode one cuts 344 of 381 = 90.3%
+
+  floor-1 survivors of pilotseam: either mode cuts 133 of 155 = 85.8%; mode any cuts 137 of 155 = 88.4%; mode one cuts 133 of 155 = 85.8%
+
+  pilotseam machines cut by floors 2+3: either mode cuts 120 of 140 = 85.7%; mode any cuts 124 of 140 = 88.6%; mode one cuts 120 of 140 = 85.7%
+
+  SURVIVORS of floors 1-3 (pilotseam): either mode cuts 13 of 15 = 86.7%; mode any cuts 13 of 15 = 86.7%; mode one cuts 13 of 15 = 86.7%
+
+    pass  in2item cut>aiin out2spoke | letter k2 | word | null seamword q none        any amb2 0.000 bits2 0.00  one amb2 0.000 bits2 0.00  lost 0.000
+    pass  in4item . out4spoke | indicator k5 | syllable | null seamword q prefix_o    any amb2 0.082 bits2 0.08  one amb2 0.082 bits2 0.08  lost 0.000
+    FAIL  in4item rw_first_below out4above | letter k11 | syllable | null seamword q y_to_qo state skip any amb2 0.177 bits2 0.23  one amb2 0.221 bits2 0.28  lost 0.077
+    FAIL  in3sign . out2above | letter k0 | group | null seamword q none state skip   any amb2 0.295 bits2 0.35  one amb2 0.252 bits2 0.29  lost 0.109
+    FAIL  in1sign . out4above | line k8 | group | null seamword q y_to_qo             any amb2 0.512 bits2 0.55  one amb2 0.341 bits2 0.34  lost 0.093
+    FAIL  in3sign cut<x out3above | prevword k8 | group | null word q none state skip any amb2 0.357 bits2 0.36  one amb2 0.343 bits2 0.35  lost 0.524
+    FAIL  in4unit prev out3spoke | letter k11 | group | null seamword q prefix_o      any amb2 0.651 bits2 1.15  one amb2 0.349 bits2 0.35  lost 0.000
+    FAIL  in1sign . out4above | indicator k0 | group | null seamword q prefix_o state skip any amb2 0.546 bits2 0.61  one amb2 0.383 bits2 0.38  lost 0.104
+    FAIL  in4unit cut>y out2below | none k0 | syllable | null seamword q y_to_qo      any amb2 0.871 bits2 1.73  one amb2 0.514 bits2 0.62  lost 0.000
+    FAIL  in4item rw_last_above out2spoke | none k0 | syllable | null seamword q none any amb2 0.614 bits2 1.39  one amb2 0.568 bits2 1.40  lost 0.000
+    FAIL  in2unit rw_last_below out2spoke | page k0 | letter | null seamword q y_to_qo any amb2 0.848 bits2 1.87  one amb2 0.600 bits2 1.27  lost 0.000
+    FAIL  in2unit below out2above | word k13 | group | null seamword q none           any amb2 0.879 bits2 1.57  one amb2 0.694 bits2 0.88  lost 0.025
+    FAIL  in2item . out4spoke | prevword k3 | syllable | null seamword q prefix_o state skip any amb2 0.929 bits2 1.99  one amb2 0.699 bits2 0.93  lost 0.000
+    FAIL  in2unit . out3below | none k0 | syllable | null seamword q prefix_o state skip any amb2 0.978 bits2 1.73  one amb2 0.755 bits2 1.01  lost 0.073
+    FAIL  in2unit cut<al out3spoke | prevword k11 | letter | null seamword q prefix_o any amb2 0.963 bits2 1.73  one amb2 0.794 bits2 0.96  lost 0.000
+
+  mode any: amb2 (best key) of floor-1 survivors, quantiles 10/25/50/75/90 %: 0.178 0.370 0.667 0.880 0.960
+    bits2 quantiles: 0.18 0.45 0.92 1.58 1.99
+    TAU 0.02: cuts 94.8% of floor-1 survivors, 14 of 15 survivors of floors 1-3
+    TAU 0.05: cuts 93.4% of floor-1 survivors, 14 of 15 survivors of floors 1-3
+    TAU 0.10: cuts 92.4% of floor-1 survivors, 13 of 15 survivors of floors 1-3
+    TAU 0.20: cuts 88.2% of floor-1 survivors, 12 of 15 survivors of floors 1-3
+    TAU 0.30: cuts 80.1% of floor-1 survivors, 11 of 15 survivors of floors 1-3
+    amb1 > TAU: 93.4%; ambinf > TAU: 92.4%; words with >1 full reading, median 0.831
+    lost letters (best key), median 0.010; > 0.10 in 26.0% (information, not cut)
+
+  mode one: amb2 (best key) of floor-1 survivors, quantiles 10/25/50/75/90 %: 0.109 0.291 0.425 0.566 0.712
+    bits2 quantiles: 0.11 0.34 0.50 0.77 0.96
+    TAU 0.02: cuts 94.5% of floor-1 survivors, 14 of 15 survivors of floors 1-3
+    TAU 0.05: cuts 93.2% of floor-1 survivors, 14 of 15 survivors of floors 1-3
+    TAU 0.10: cuts 90.3% of floor-1 survivors, 13 of 15 survivors of floors 1-3
+    TAU 0.20: cuts 85.6% of floor-1 survivors, 13 of 15 survivors of floors 1-3
+    TAU 0.30: cuts 73.8% of floor-1 survivors, 11 of 15 survivors of floors 1-3
+    amb1 > TAU: 91.3%; ambinf > TAU: 89.8%; words with >1 full reading, median 0.600
+    lost letters (best key), median 0.010; > 0.10 in 24.9% (information, not cut)
+
+  cut (either mode) among floor-1 survivors, by axis:
+   by rule: indicator 86% (n 56), letter 93% (n 59), line 91% (n 58), none 86% (n 57), page 94% (n 47), prevword 94% (n 54), word 88% (n 50)
+   by unit C: group 95% (n 93), letter 89% (n 95), syllable 88% (n 91), word 89% (n 102)
+   by length: 2 88% (n 165), 3 92% (n 216)
+   by input: 1item 92% (n 25), 1sign 82% (n 39), 1unit 100% (n 30), 2item 88% (n 26), 2sign 90% (n 31), 2unit 100% (n 38), 3item 79% (n 29), 3sign 81% (n 37), 3unit 100% (n 35), 4item 85% (n 26), 4sign 100% (n 26), 4unit 87% (n 39)
+   by output: 1below 98% (n 44), 1spoke 71% (n 38), 2above 100% (n 43), 2below 91% (n 33), 2spoke 84% (n 37), 3above 100% (n 38), 3below 88% (n 40), 3spoke 95% (n 39), 4above 95% (n 39), 4spoke 77% (n 30)
+   by middle: cut 90% (n 146), first 100% (n 5), half 100% (n 3), last 100% (n 1), move 94% (n 33), none 88% (n 165), rw_first_above 100% (n 3), rw_first_below 100% (n 3), rw_last_above 80% (n 5), rw_last_below 100% (n 9), sign 88% (n 8)
+
+  ESTIMATE (arithmetic on the last pilot: this grammar 3.32e7 machines x 0.075 = 2.49e6 left, 188 days of a 60-slot pool
+  at 392 core-s a machine; the readback itself costs the core-s above, only for survivors of floors 1-3):
+    cut among survivors of floors 1-3 86.7%: 3.32e+05 machines, 25.1 days
+    cut among floor-1 survivors (if independent of floors 2+3) 90.3%: 2.42e+05 machines, 18.3 days
