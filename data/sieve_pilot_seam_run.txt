@@ -1,0 +1,105 @@
+NULLS THAT CARRY THE SEAM: null ('inside', 'word', 'seamword') (seamword: a manuscript word that followed a word with the same last
+symbol), the wheel's state after a null ('update', 'skip') (skip: the null does not move the state). First question: is there a
+machine with M1 (seam) AND M27x (hapaxes) inside the manuscript's band in ONE text?
+Pilot with the scribe's axes: 200 random machines (40 % length 2, 60 % length 3), a random rule, unit C, null placement
+('inside', 'edge', 'word') and q ('none', 'prefix_o', 'y_to_qo'); floor 1, then 9 languages x F (0.14, 0.32, 0.5) until ONE text has every kept condition inside the
+manuscript's band (floors 2+3 jointly, sieve_check3_axes.json): M1, M2, M4, M6, M7, M9e, M9a, M13, M15, M3y, M11, M14, M14b, M20e, M27h, M27x.
+Reachability: per condition, the share of machines with SOME text inside the manuscript's band; 0 = a hole in the grammar.
+PREDICTION (written before the numbers): null 'word' makes M20q and M27x reachable; the seam M1 stays the main cut;
+  5-20 % of the machines pass all floors; prevword and null 'word' pass most.
+  ... 50/200 in 284 s
+  ... 100/200 in 514 s
+  ... 150/200 in 771 s
+  ... 200/200 in 1029 s
+
+  200 machines, 3933 texts in 1030 s on 2 workers
+
+  floor 1 cuts 45 of 200 = 22.5%
+  floors 2+3 jointly cut 140 of 155 = 90.3%; PASS 15 of 200 = 7.5%
+  conditions failing in every text of a machine (floor-1 survivors):
+    M1   : 61 (39.4%), the only reason in 16   [seam bits: last symbol -> first symbol of the next word in the line, above words dealt in the line]
+    M27x : 56 (36.1%), the only reason in 15   [share of word types seen once]
+    M20e : 18 (11.6%), the only reason in 3   [share of e that stands inside its word (neither first nor last)]
+    M27h : 14 (9.0%), the only reason in 1   [word entropy (bits, plug-in)]
+    M11  : 8 (5.2%), the only reason in 3   [top 20 words clump in blocks of 200: mean variance / mean of counts]
+    M7   : 7 (4.5%), the only reason in 1   [words with an a-family unit: share at the penultimate place - share at the first place]
+    M14b : 5 (3.2%), the only reason in 5   [the same word one apart (ABA) / shuffled]
+    M15  : 3 (1.9%), the only reason in 0   [first symbols at distance d (2..10) agree / shuffled, the largest]
+    M3y  : 2 (1.3%), the only reason in 2   [next word has a gallows after -y: share / share in dealt lines]
+
+  REACHABILITY (share of floor-1 survivors with some text inside the manuscript's band), all and by scribe axis:
+
+  JOINT M1 x M27x (some text with both inside the band), floor-1 survivors:
+    all               46.5%  (n 155)
+    null inside       13.1%  (n 61)
+    null word         41.5%  (n 41)
+    null seamword     88.7%  (n 53)
+    q none            50.0%  (n 48)
+    q prefix_o        40.0%  (n 55)
+    q y_to_qo         50.0%  (n 52)
+    state update      49.4%  (n 85)
+    state skip        42.9%  (n 70)
+      null inside    rule none        7.7%  (n 13)
+      null inside    rule page       25.0%  (n 8)
+      null inside    rule line        7.1%  (n 14)
+      null inside    rule word       11.1%  (n 9)
+      null inside    rule letter     18.2%  (n 11)
+      null inside    rule prevword    0.0%  (n 1)
+      null inside    rule indicator  20.0%  (n 5)
+      null word      rule none       40.0%  (n 5)
+      null word      rule page       25.0%  (n 4)
+      null word      rule line       20.0%  (n 5)
+      null word      rule word       33.3%  (n 3)
+      null word      rule letter     50.0%  (n 2)
+      null word      rule prevword   90.0%  (n 10)
+      null word      rule indicator  16.7%  (n 12)
+      null seamword  rule none       91.7%  (n 12)
+      null seamword  rule page       90.0%  (n 10)
+      null seamword  rule line       83.3%  (n 6)
+      null seamword  rule word      100.0%  (n 6)
+      null seamword  rule letter     80.0%  (n 10)
+      null seamword  rule prevword   80.0%  (n 5)
+      null seamword  rule indicator 100.0%  (n 4)
+    cond              all    null inside      null word  null seamword         q none     q prefix_o      q y_to_qo   state update     state skip   kept
+    M1                61%            39%            41%           100%            71%            55%            58%            58%            64%   yes
+    M2               100%           100%           100%           100%           100%           100%           100%           100%           100%   yes
+    M3a              100%           100%           100%           100%           100%           100%           100%           100%           100%   no
+    M3y               99%           100%            95%           100%            98%           100%            98%            98%           100%   yes
+    M4               100%           100%           100%           100%           100%           100%           100%           100%           100%   yes
+    M6               100%           100%           100%           100%           100%           100%           100%           100%           100%   yes
+    M7                95%           100%            95%            91%            96%            98%            92%            99%            91%   yes
+    M8               100%           100%           100%           100%           100%           100%           100%           100%           100%   no
+    M9e              100%           100%           100%           100%           100%           100%           100%           100%           100%   yes
+    M9a              100%           100%           100%           100%           100%           100%           100%           100%           100%   yes
+    M11               95%            97%            90%            96%            94%            96%            94%            95%            94%   yes
+    M13              100%           100%           100%           100%           100%           100%           100%           100%           100%   yes
+    M14              100%           100%           100%           100%           100%           100%           100%           100%           100%   yes
+    M14b              97%           100%            93%            96%            94%           100%            96%            96%            97%   yes
+    M15               98%            95%           100%           100%            98%            98%            98%            99%            97%   yes
+    M16              100%           100%           100%           100%           100%           100%           100%           100%           100%   no
+    M19               48%            36%            61%            51%            50%            47%            46%            58%            36%   no
+    M20q              68%            20%           100%           100%            60%            75%            69%            72%            64%   no
+    M20y              63%            23%            90%            87%            60%            60%            67%            69%            54%   no
+    M20e              88%            75%            98%            96%            90%            85%            90%            87%            90%   yes
+    M21               67%            61%            68%            74%            58%            71%            71%            72%            61%   no
+    M22               59%            56%            68%            55%            65%            60%            52%            61%            56%   no
+    M22cv             58%            56%            63%            57%            60%            53%            62%            61%            54%   no
+    M27h              91%            82%            95%            98%            90%            87%            96%            93%            89%   yes
+    M27x              64%            26%            88%            89%            62%            60%            69%            73%            53%   yes
+    M27t              74%            72%            78%            74%            77%            71%            75%            73%            76%   no
+  conditions NO machine reaches (holes in the grammar): none
+   pass by null: inside 0% (n 76), seamword 22% (n 63), word 2% (n 61)
+   pass by q: none 8% (n 64), prefix_o 9% (n 69), y_to_qo 6% (n 67)
+   pass by state: skip 6% (n 97), update 9% (n 103)
+   pass by rule: indicator 7% (n 28), letter 15% (n 27), line 3% (n 31), none 8% (n 36), page 3% (n 29), prevword 12% (n 26), word 4% (n 23)
+   pass by unit C: group 15% (n 39), letter 3% (n 62), syllable 14% (n 43), word 2% (n 56)
+   pass by length: 2 7% (n 85), 3 8% (n 115)
+
+  ESTIMATE (arithmetic, not a measurement): a machine for the brute force = program x rule; it is left when SOME
+  of its 72 scribe settings (C x null x q) passes. Lower bound: the pass rate p of one setting; upper bound min(1, 72 p).
+    this grammar 3.32e+07 x 0.075 (low) = 2.49e+06 machines; at 392 core-s 188 days of a 60-slot pool
+    this grammar 3.32e+07 x 1.000 (high) = 3.32e+07 machines; at 392 core-s 2.51e+03 days of a 60-slot pool
+    catalog 8.8e+07 x 0.075 (low) = 6.6e+06 machines; at 392 core-s 499 days of a 60-slot pool
+    catalog 8.8e+07 x 1.000 (high) = 8.8e+07 machines; at 392 core-s 6.65e+03 days of a 60-slot pool
+
+  survivors listed in sieve_seam_survivors.txt (15)

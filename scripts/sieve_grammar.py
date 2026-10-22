@@ -64,7 +64,11 @@ Scribe    (check3axes, pilotaxes; 22 Oct 2026, after floor 3 cut 100 %: q stood 
           of its own in the line), and q (none: only from qokar on the wheel or nulls; prefix_o: q before half the
           words starting with o; y_to_qo: y- read as qo- in half of them). Reachability: the share of machines with
           SOME text inside the manuscript's band, per condition and axis; a condition no machine reaches is a hole
-          in the grammar (what the mechanism must have), not a cut.
+          in the grammar (what the mechanism must have), not a cut. (pilotseam) nulls that carry the seam: seamword
+          (a whole manuscript word that followed, in a line of hands 2+3, a word with the same last coarse symbol:
+          the manuscript's seam table as the source) and nullstate (update: the state of the wheel follows the null
+          as any word; skip: a null does not move it, the seam counted over nulls); the first question is the
+          joint reachability of M1 and M27x in one text.
 Pilot     random machines (all of length 2 and a sample of length 3, a random rule, C and language each), floor 1,
           then floor 2 with the conditions that stayed, F scanned over F_GRID until one passes; the share each
           floor cuts, the conditions that cut most, the survivors by axis; a sub-sample of machines over every unit
@@ -78,6 +82,8 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pil
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilot3 --n 60 --without M20q M20y M20e > sieve_pilot3_noM20_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py check3axes > sieve_check3_axes_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilotaxes > sieve_pilot_axes_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py pilotseam > sieve_pilot_seam_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_grammar.py check3seam > sieve_check3_seam_run.txt
 """
 
 from __future__ import annotations
@@ -121,6 +127,8 @@ DRIVERS = ("none", "page", "line", "word", "letter", "prevword", "indicator")
 STEPS = 17
 UNITS_OF_C = ("letter", "group", "syllable", "word")
 NULLS = ("inside", "edge", "word")
+SEAM_NULLS = ("inside", "word", "seamword")
+NULLSTATES = ("update", "skip")
 QS = ("none", "prefix_o", "y_to_qo")
 F_RANGE = (0.14, 0.5)
 ERRORS = 0.04
@@ -162,9 +170,10 @@ class Machine:
     name: str = ""
     null: str = "inside"
     q: str = "none"
+    nullstate: str = "update"
 
     def __str__(self) -> str:
-        return f"{self.program} | {self.driver} k{self.step} | {self.unit}" + ("" if (self.null, self.q) == ("inside", "none") else f" | null {self.null} q {self.q}")
+        return f"{self.program} | {self.driver} k{self.step} | {self.unit}" + ("" if (self.null, self.q) == ("inside", "none") else f" | null {self.null} q {self.q}") + ("" if self.nullstate == "update" else f" state {self.nullstate}")
 
 
 def programs(length: int):
@@ -350,6 +359,23 @@ def foreign_source() -> list[Word]:
     return _FOREIGN
 
 
+_SEAM: dict[str, list[Word]] | None = None
+
+
+def seam_source() -> dict[str, list[Word]]:
+    """For the last coarse symbol of a word, the words that follow such a word in a line of the manuscript (hands 2+3)."""
+    global _SEAM
+    if _SEAM is None:
+        _SEAM = {}
+        for p in corpus.paragraphs(metrics.STACKS["bucket"], hands="23"):
+            for line in p:
+                units = [st.canonical_units("".join(w)) for w in line]
+                units = [u for u in units if u]
+                for a, b in zip(units, units[1:]):
+                    _SEAM.setdefault(st.coarse(a)[-1], []).append(b)
+    return _SEAM
+
+
 def plain_chunks(group: str, unit: str, rng: random.Random):
     words = language_words(group)
     i = rng.randrange(len(words))
@@ -473,9 +499,13 @@ def generate(device: Device, machine: Machine, group: str, f: float, rng: random
                 line.append(word)
                 for _ in range(null_words):
                     if len(line) < n_words:
-                        null = rng.choice(source)
+                        if machine.null == "seamword":
+                            null = rng.choice(seam_source().get(line[-1][-1]) or source)
+                        else:
+                            null = rng.choice(source)
                         line.append(st.coarse(null))
-                        prev_last = null[-1]
+                        if machine.nullstate == "update":
+                            prev_last = null[-1]
             page.append(line)
         pages.append(page)
     return pages, lost / done if done else 0.0
@@ -825,6 +855,7 @@ CHECK3_CACHE = Path("sieve_check3_values.json")
 CHECK3_AXES_CACHE = Path("sieve_check3_axes_values.json")
 AXIS_REPS = 2
 AXIS_PILOT = 300
+SEAM_PILOT = 200
 AXIS_F = (0.14, 0.32, 0.5)
 
 
@@ -838,8 +869,16 @@ def check3_job(args: tuple[int, int, int, int | None]) -> dict:
     return {"index": index, "lang": lang, "rep": rep, "fi": fi, "values": st.measures(pages, rng)}
 
 
+SEAM_AXES = False
+
+
 def axis_plants() -> list[Machine]:
-    """The planted machines with the scribe's axes: plant i gets null NULLS[i % 3] and q QS[(i // 3) % 3]."""
+    """
+    The planted machines with the scribe's axes: plant i gets null NULLS[i % 3] and q QS[(i // 3) % 3]; with
+    SEAM_AXES null SEAM_NULLS[i % 3], nullstate NULLSTATES[(i // 3) % 2], q QS[(i // 6) % 3].
+    """
+    if SEAM_AXES:
+        return [dataclasses.replace(m, null=SEAM_NULLS[i % 3], nullstate=NULLSTATES[(i // 3) % 2], q=QS[(i // 6) % 3]) for i, m in enumerate(plants())]
     return [dataclasses.replace(m, null=NULLS[i % 3], q=QS[(i // 3) % 3]) for i, m in enumerate(plants())]
 
 
@@ -859,11 +898,11 @@ def check3(workers: int, axes: bool = False) -> None:
     kept2 = kept_conditions()
     ms = axis_plants() if axes else plants()
     reps = AXIS_REPS if axes else REPS
-    cache = CHECK3_AXES_CACHE if axes else CHECK3_CACHE
+    cache = Path("sieve_check3_seam_values.json") if SEAM_AXES else CHECK3_AXES_CACHE if axes else CHECK3_CACHE
     if axes:
         print("WITH THE SCRIBE'S AXES: null inside / edge / word, q none / prefix_o / y_to_qo, one combination a plant:")
         for i, m in enumerate(ms):
-            print(f"  plant {i:2}: null {m.null}, q {m.q}  ({m.name})")
+            print(f"  plant {i:2}: null {m.null}, state {m.nullstate}, q {m.q}  ({m.name})")
     print("Check of floor 3: a machine passes when SOME of K = 9 draws (every language once, a fresh key) at SOME F of")
     print(f"the grid {F_GRID} has the condition inside the band (the planted machine's own value +- tol). Per plant {len(LANGUAGES)} languages x")
     print(f"{reps} key draws x {len(F_GRID)} F; P(pass) by {RESAMPLES} resamples of one key draw per language. A condition stays when every plant")
@@ -916,7 +955,7 @@ def check3(workers: int, axes: bool = False) -> None:
         print(f"  joint under {KEEP:.0%}: dropped {worst}; joint now min {min(joint):.0%}")
     print(f"\n  floor 3 kept: {', '.join(keep3)}")
     print(f"  floor 3 dropped: {', '.join(c for c in FLOOR3 if c not in keep3)}")
-    Path("sieve_check3_axes.json" if axes else "sieve_check3.json").write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint)}, indent=1))
+    Path("sieve_check3_seam.json" if SEAM_AXES else "sieve_check3_axes.json" if axes else "sieve_check3.json").write_text(json.dumps({"floor2_kept": kept2, "floor3_kept": keep3, "joint_min": min(joint)}, indent=1))
 
 
 def parse_machine(line: str) -> Machine:
@@ -1017,7 +1056,7 @@ def axis_pilot_job(job: tuple) -> dict:
     tg = load_targets()["targets"]
     codes = json.loads(Path("sieve_check3_axes.json").read_text())
     kept = codes["floor2_kept"] + codes["floor3_kept"]
-    out = {"machine": str(machine), "length": machine.program.length, "driver": machine.driver, "unit": machine.unit, "null": machine.null, "q": machine.q, "passed": False, "reached": [], "texts": 0}
+    out = {"machine": str(machine), "length": machine.program.length, "driver": machine.driver, "unit": machine.unit, "null": machine.null, "q": machine.q, "nullstate": machine.nullstate, "passed": False, "reached": [], "texts": 0}
     stat = device.static()
     out["floor1"] = floor1(stat, tg["M19"]["hi"], tg["M22"]["hi"])
     if out["floor1"]:
@@ -1034,6 +1073,8 @@ def axis_pilot_job(job: tuple) -> dict:
             out["texts"] += 1
             inside_now = {c for c in tg if inside(values[c], tg[c]["lo"], tg[c]["hi"])}
             reached |= inside_now
+            if {"M1", "M27x"} <= inside_now:
+                out["joint_m1_m27x"] = True
             fails = set(kept) - inside_now
             fails_every = fails if fails_every is None else fails_every & fails
             if not fails:
@@ -1045,8 +1086,8 @@ def axis_pilot_job(job: tuple) -> dict:
     return out
 
 
-def axis_pilot(workers: int, n: int) -> None:
-    rng = random.Random(SEED + 1)
+def axis_pilot(workers: int, n: int, seam: bool = False) -> None:
+    rng = random.Random(SEED + (2 if seam else 1))
     tg = load_targets()
     conditions, targets = tg["conditions"], tg["targets"]
     codes = json.loads(Path("sieve_check3_axes.json").read_text())
@@ -1056,7 +1097,14 @@ def axis_pilot(workers: int, n: int) -> None:
     for _ in range(n):
         p = rng.choice(l2) if rng.random() < 0.4 else rng.choice(l3)
         m = random_machine(p, rng)
-        jobs.append((dataclasses.replace(m, null=rng.choice(NULLS), q=rng.choice(QS)), rng.randrange(2**31)))
+        if seam:
+            jobs.append((dataclasses.replace(m, null=rng.choice(SEAM_NULLS), q=rng.choice(QS), nullstate=rng.choice(NULLSTATES)), rng.randrange(2**31)))
+        else:
+            jobs.append((dataclasses.replace(m, null=rng.choice(NULLS), q=rng.choice(QS)), rng.randrange(2**31)))
+    if seam:
+        print(f"NULLS THAT CARRY THE SEAM: null {SEAM_NULLS} (seamword: a manuscript word that followed a word with the same last")
+        print(f"symbol), the wheel's state after a null {NULLSTATES} (skip: the null does not move the state). First question: is there a")
+        print("machine with M1 (seam) AND M27x (hapaxes) inside the manuscript's band in ONE text?")
     print(f"Pilot with the scribe's axes: {n} random machines (40 % length 2, 60 % length 3), a random rule, unit C, null placement")
     print(f"{NULLS} and q {QS}; floor 1, then {len(LANGUAGES)} languages x F {AXIS_F} until ONE text has every kept condition inside the")
     print(f"manuscript's band (floors 2+3 jointly, sieve_check3_axes.json): {', '.join(kept)}.")
@@ -1084,7 +1132,19 @@ def axis_pilot(workers: int, n: int) -> None:
     for code, c in fails.most_common():
         print(f"    {code:5}: {c} ({c / max(1, len(rest)):.1%}), the only reason in {only[code]}   [{conditions[code]['name']}]")
     print("\n  REACHABILITY (share of floor-1 survivors with some text inside the manuscript's band), all and by scribe axis:")
-    groups = {"all": rest, **{f"null {v}": [r for r in rest if r["null"] == v] for v in NULLS}, **{f"q {v}": [r for r in rest if r["q"] == v] for v in QS}}
+    nulls = SEAM_NULLS if seam else NULLS
+    groups = {"all": rest, **{f"null {v}": [r for r in rest if r["null"] == v] for v in nulls}, **{f"q {v}": [r for r in rest if r["q"] == v] for v in QS}}
+    if seam:
+        groups.update({f"state {v}": [r for r in rest if r["nullstate"] == v] for v in NULLSTATES})
+    print("\n  JOINT M1 x M27x (some text with both inside the band), floor-1 survivors:")
+    for g, rs in groups.items():
+        if rs:
+            print(f"    {g:16} {statistics.fmean(r.get('joint_m1_m27x', False) for r in rs):6.1%}  (n {len(rs)})")
+    for v in nulls:
+        for d in DRIVERS:
+            rs = [r for r in rest if r["null"] == v and r["driver"] == d]
+            if rs:
+                print(f"      null {v:9} rule {d:9} {statistics.fmean(r.get('joint_m1_m27x', False) for r in rs):6.1%}  (n {len(rs)})")
     print("    cond   " + " ".join(f"{g:>14}" for g in groups) + "   kept")
     holes = []
     for code in targets:
@@ -1093,7 +1153,7 @@ def axis_pilot(workers: int, n: int) -> None:
             holes.append(code)
         print(f"    {code:6} " + " ".join(f"{100 * x:13.0f}%" for x in row) + f"   {'yes' if code in kept else 'no'}")
     print(f"  conditions NO machine reaches (holes in the grammar): {', '.join(holes) or 'none'}")
-    for name, key in (("null", lambda r: r["null"]), ("q", lambda r: r["q"]), ("rule", lambda r: r["driver"]), ("unit C", lambda r: r["unit"]), ("length", lambda r: r["length"])):
+    for name, key in (("null", lambda r: r["null"]), ("q", lambda r: r["q"]), ("state", lambda r: r["nullstate"]), ("rule", lambda r: r["driver"]), ("unit C", lambda r: r["unit"]), ("length", lambda r: r["length"])):
         g: dict = {}
         for r in results:
             g.setdefault(key(r), []).append(r["passed"])
@@ -1102,20 +1162,20 @@ def axis_pilot(workers: int, n: int) -> None:
     sizes = grammar_size()
     rules = 2 + (len(DRIVERS) - 2) * STEPS
     progs = sum(sizes.values())
-    combos = len(UNITS_OF_C) * len(NULLS) * len(QS)
+    combos = len(UNITS_OF_C) * len(nulls) * len(QS) * (len(NULLSTATES) if seam else 1)
     print("\n  ESTIMATE (arithmetic, not a measurement): a machine for the brute force = program x rule; it is left when SOME")
     print(f"  of its {combos} scribe settings (C x null x q) passes. Lower bound: the pass rate p of one setting; upper bound min(1, {combos} p).")
     for label, total in (("this grammar", progs * rules), ("catalog", 8.8e7)):
         for bound, share in (("low", p), ("high", min(1.0, combos * p))):
             left = total * share
             print(f"    {label} {total:.3g} x {share:.3f} ({bound}) = {left:.3g} machines; at 392 core-s {left * 392 / 86400 / 60:.3g} days of a 60-slot pool")
-    Path("sieve_axes_survivors.txt").write_text("\n".join(f"{r['machine']} | {r['at']}" for r in passed) + "\n")
-    print(f"\n  survivors listed in sieve_axes_survivors.txt ({len(passed)})")
+    Path("sieve_seam_survivors.txt" if seam else "sieve_axes_survivors.txt").write_text("\n".join(f"{r['machine']} | {r['at']}" for r in passed) + "\n")
+    print(f"\n  survivors listed in {'sieve_seam_survivors.txt' if seam else 'sieve_axes_survivors.txt'} ({len(passed)})")
 
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("what", choices=("check", "pilot", "check3", "pilot3", "check3axes", "pilotaxes", "static"))
+    p.add_argument("what", choices=("check", "pilot", "check3", "pilot3", "check3axes", "pilotaxes", "pilotseam", "check3seam", "static"))
     p.add_argument("--n", type=int, default=PILOT3)
     p.add_argument("--without", nargs="*", default=[], help="pilot3: leave these conditions out (a diagnostic)")
     p.add_argument("--workers", type=int, default=2)
@@ -1129,6 +1189,12 @@ def main() -> None:
         check3(a.workers)
     elif a.what == "check3axes":
         check3(a.workers, axes=True)
+    elif a.what == "check3seam":
+        global SEAM_AXES
+        SEAM_AXES = True
+        check3(a.workers, axes=True)
+    elif a.what == "pilotseam":
+        axis_pilot(a.workers, a.n if a.n != PILOT3 else SEAM_PILOT, seam=True)
     elif a.what == "pilotaxes":
         axis_pilot(a.workers, a.n if a.n != PILOT3 else AXIS_PILOT)
     elif a.what == "pilot3":
