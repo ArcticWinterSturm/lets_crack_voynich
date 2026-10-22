@@ -296,6 +296,62 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Soubory:** `scripts/seam_ring_place.py`, `data/seam_ring_place_run.txt`, FAKTA I154.
 
+### Rosetta f66r v kanonu s jednou chybou písaře, průběžně (I155)
+
+**Výsledek: pro zařízení `copy4proj_above` na řezu 34 ne, celek běží.** Hotovo 2 082 ze 4 005 dílů (782 sloučených), 3 774 773 konfigurací. Nápis složí 2 778, všechny na `k2c34copy4proj_above*` (176 + 484 + 484) a `k4c34copy4proj_above*` (718 + 718 + 198); s nulou chyb písaře žádná a s jednou lokální chybou (špatný nebo vynechaný kus) taky žádná. Každý zásah tedy potřebuje uklouznuté otočení, rozhozený stav, který písař udělat nesmí (chyby jen lokální). Zařízení je posuvné okno přes prstenec 3: 317 až 340 různých kusů proti ~10 u ostatních; 30 čerstvých nulových tabulek skládá stejně nebo víc s p 0,26 až 0,58 na kombinaci, součet p 0,77.
+
+**Meze:** průběžně; ostatní zařízení s nulou zásahů jsou až po doběhnutí. Přepočet bez uklouznutí (`kostra_inscription_subst.slips` prázdné) jsem dělala nad checkpointy mimo skript; stejná funkce s uklouznutím na vzorku 40 zásahů složí 31 (zbytek nejspíš vyčerpané hledání). Tolerance jedné chyby pouští i uklouznutí stavu, takže zásah je vlastnost tolerance, ne klíče.
+
+**Soubory:** `scripts/kostra_inscription_subst.py`, `scripts/kostra_p4c_candidates.py`, `data/kostra_p4c_jobs.txt`, `data/kostra_p4c_candidates_run.txt`, `data/kostra_p4c_candidates_nulls.txt`, FAKTA I155.
+
+### Solver s naučeným pohybem kola (I156)
+
+**Výsledek: slabé.** Pohyb mezi slovy jednou tabulkou posunů (M1) nad zamíchanými koly i nulami švu a místa ve 3 z 18 (ruka 1 0 ze 6, ruka 2 1, ruka 3 2; zisk 0,037 až 0,040 bitu na slovo, nejbližší nula o 0,0002 až 0,0024 níž). Tabulka podle poslední jednotky předchozího slova (M2) má všechny řádky stejné jako sloučená tabulka (ruka 2 written: každý řádek nahoře posun 7, sloučená 7 při 0,70), takže konec předchozího slova pohyb neřídí; nad zamíchanými koly ruka 2 v 5 ze 6, ale nad nulou švu jen v 1, ruka 3 ve 4 ze 6 nad všemi nulami. Krok po znaku (M3a): ruka 3 nad nulami ve 3 ze 6 podob s mezerou 0,007 až 0,020 bitu při zisku ~0,8, ruce 1 a 2 nic; nahoře posun 6 (0,42 až 0,46 v ruce 3), to je dvojice `o`→`k` (I157).
+
+**Meze:** kontrola: M1 a M2 najdou zasazený krok i tabulku při F 0,3 a 0,5 (M2 tabulku při F 0,3 v 5 z 11 řádků), M3a krok po znaku při F 0,3; M3b (tabulka po znaku) kontrolou neprošel (32 % pohybů) a na rukopisu neběžel. Pevný model emise, 6 podob není nezávislých.
+
+**Soubory:** `scripts/solver_kolo_motion.py`, `data/solver_kolo_motion_check_run.txt`, `data/solver_kolo_motion_run.txt`, FAKTA I156.
+
+### Geometrie řady: `o l r k t` na místech 0, 1, 3, 6, 10 (I157)
+
+**Výsledek: vlastnost kola, ne textu.** Posuny 1, 3, 6, 10, které se solver M3a naučil, nesou dvojice `ol` (90 až 98 %), `or` (91 až 99 %), `ok` (96 až 99 %), `ot` (86 až 96 %): `o` stojí v řadě na místě 0, `l`, `r`, `k`, `t` na 1, 3, 6, 10 (trojúhelníková čísla). Sada posunů {1, 3, 6, 10} na pravé řadě nevyčnívá nad 19 zamíchanými řadami (0,173 až 0,206 proti mediánu 0,148 až 0,182, z −0,1 až +0,2) a rostoucí krok od začátku slova text nemá (z −1,2 až +1,8). Otázka, zda je to záměr: [analýza kola, řada sedmnácti](../remotefox/remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti).
+
+**Meze:** kontrola najde zasazený rostoucí krok (z +5,4 až +7,0); pravděpodobnost takové polohy čtyř znaků na kole se zpětně spočítat nedá.
+
+**Soubory:** `scripts/row_shift_geometry.py`, `data/row_shift_geometry_run.txt`, FAKTA I157.
+
+### Čtení zpět jako podmínka síta (I158)
+
+**Výsledek: řeže silně.** Čtenář s kolem, klíčem a nastavením rozseká text na kusy; stroj, jehož text nejde jednoznačně přečíst zpět (víc čtení na 2 jednotky dopředu nad 0,10 ve všech 3 klíčích), padá. Ze 15 přeživších pater 1 až 3 vyřízne 13, z přeživších patra 1 344 z 381 (90,3 %). Aritmetika z pilotu: zbytek gramatiky 2,42e5 až 3,32e5 strojů, ~18 až 25 dní výpočtu místo 188.
+
+**Meze:** kontrola jen dva krajní stroje (vlastní znak řady projde, náhodný řetězec padne); ze 23 zasazených strojů kontroly síta, včetně příkladů RemoteFoxe, projde 1, takže podmínka může řezat i správné stroje s homofony; odhad dní je aritmetika, ne měření.
+
+**Soubory:** `scripts/sieve_readback.py`, `data/sieve_readback_check_run.txt`, `data/sieve_readback_pilot_run.txt`, FAKTA I158.
+
+### Stav ze začátku řádku (I159)
+
+**Výsledek: slabé.** První znak řádku nese informaci o zbytku řádku nad nulou švu, stránky i obou zároveň v rukou 1 a 2 (všechny jednotky slov 3 a dál, nad nulou švu: ruka 1 +0,0045 až +0,0057 bitu, z 3,3 až 4,4; ruka 2 +0,0069 až +0,0081, z 5,3 až 7,5), v ruce 3 ne (+0,0005 až +0,0017, z 0,4 až 1,5). Síla je zhruba pětina až třetina zasazeného indikátoru (+0,0247).
+
+**Meze:** kontrola prošla (indikátor nalezen, zamíchaný a stroj bez nastavení ne); indikátor sázený při F 0,3 je jedna síla, ne rozsah; znak navíc (I99) nese hlavně druhé slovo.
+
+**Soubory:** `scripts/line_start_state.py`, `data/line_start_state_run.txt`, FAKTA I159.
+
+### Odkud `q` na začátku slova (I160)
+
+**Výsledek: `q` není volná předpona.** Na pěti stránkách (f66r, f49v, f58r, f85r1, f85r2; 441 slov na `o`) `q` závisí na konci předchozího slova (0,111 bitu, p < 0,003; po `-y` 61 % slov `q o` proti 35 % slov `o`) a na jednotce za `o` (0,214 bitu; `q o k` 79, `q o t` 36, `q o p` 9 proti `o t` 97, `o l` 62, `o k` 54, `o r` 27; `q o l` a `q o r` skoro nikdy). Šev tedy jde přes `q`. Značka nastavení, pravidlo a vazba na slovo se na této velikosti rozlišit nedají.
+
+**Meze:** jen 5 stránek; kontrola: každý plant najde svůj podpis na spojených stránkách, ale `q` vázané na slovo vypadá jako značka (0,93) a šev spouští pravidlo (0,27); na jedné stránce je většina hypotéz nerozlišitelná.
+
+**Soubory:** `scripts/q_origin.py`, `data/q_origin_run.txt`, FAKTA I160.
+
+### Popisky a šifra se stavem (I161)
+
+**Výsledek: popisky stav nepotřebují.** Rukopis je nejblíž stroji bez stavu (vzdálenost 6,1 proti 12,3 stav po oddílu, 19,8 po stránce, 34,5 volba po výskytu; 433 dobových textů, kontrola 72 až 95 % správně). Stejné slovo u různých druhů věcí stav nedokazuje: stroj bez stavu ho dá víc (72,8 ± 12,9 slov proti 53). Stav po stránce a volba po výskytu vyvráceny (stejná slova na různých stránkách u stejného druhu 0,441 proti 0,336 a 0,335). Stav nulovaný na začátku řádku popisky vyvrátit nemohou: popisek stojí sám na řádku, takže takový stroj je pro popisky bez stavu.
+
+**Meze:** totožnost nakreslené věci dává přepis jen u znamení zodiaku (beran a býk na dvou stránkách); druh věci z typu místa.
+
+**Soubory:** `scripts/label_state.py`, `data/label_state_run.txt`, FAKTA I161.
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?

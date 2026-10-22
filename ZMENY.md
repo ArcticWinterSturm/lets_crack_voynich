@@ -6,15 +6,23 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 22. 10. 2026, 17:00.
+Stav k 22. 10. 2026, 22:20.
 
-- Rosetta f66r v abecedě kola s tolerancí jedné chyby písaře (`kostra_p4c`, přepočet I150): běží.
-- Solver nad kolem s naučeným pohybem (M1 jedna tabulka posunů, M2 tabulka podle poslední jednotky slova před, M3 pohyb mezi glyfy; po I147): běží (`scripts/solver_kolo_motion.py`).
-- Síto strojů: model písaře pro patro 3 (`q-` na začátku slova, uzavřenější slovník), po I152.
+- Rosetta f66r v abecedě kola s tolerancí jedné chyby písaře (`kostra_p4c`, přepočet I150): běží (2 082 ze 4 005 dílů, I155).
+- Síto strojů se všemi osami včetně čtení zpět (I158) nad celou gramatikou.
+- Automat čtvrtin (`scripts/quarter_automaton.py`).
+- Značka nastavení: poloha značky ve slově a na řádku (`scripts/marker_position.py`).
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
 
 ## 22. 10. 2026
 
+- 22:20 · **Rosetta f66r v kanonu s jednou chybou, průběžně: s nulou chyb nápis nesložen nikde, všech 2 778 zásahů s jednou chybou stojí na uklouznutém otočení zařízení `copy4proj_above` na řezu 34 (I155).** 2 082 ze 4 005 dílů; s lokální chybou místo uklouznutí 0; zařízení je posuvné okno přes prstenec 3 (317 až 340 kusů), 30 nulových tabulek p 0,26 až 0,58. Uklouznutý stav písař udělat nesmí (chyby jen lokální), takže pro to zařízení ne; celek běží. → `scripts/kostra_p4c_candidates.py`, `data/kostra_p4c_candidates_run.txt`, `docs/FAKTA.md` I155
+- 22:20 · **Solver s naučeným pohybem: slabé; konec předchozího slova pohyb neřídí (I156).** M1 nad koly, švem i místem 3 z 18 (ruka 1 nic, náskok 0,0002 až 0,0024 bitu); M2 řádky = sloučená tabulka; krok po znaku (M3a) ruka 3 ve 3 ze 6 podob, mezera 0,007 až 0,020, nahoře posun 6 = `o`→`k`; tabulka po znaku (M3b) kontrolou neprošla. → `scripts/solver_kolo_motion.py`, `data/solver_kolo_motion_run.txt`, `docs/FAKTA.md` I156
+- 22:08 · **Popisky šifru se stavem nepotřebují (I161).** Rukopis nejblíž stroji bez stavu (6,1 proti 12,3 až 34,5, 433 textů, kontrola 72 až 95 %); stejné slovo u různých věcí dá stroj bez stavu víc (72,8 proti 53); stav po stránce a volba po výskytu vyvráceny, stav nulovaný na začátku řádku popisky vyvrátit nemohou. → `scripts/label_state.py`, `data/label_state_run.txt`, `docs/FAKTA.md` I161
+- 21:50 · **`q` na začátku slova není volná předpona (I160).** Na f66r, f49v, f58r, f85r1, f85r2 závisí na konci předchozího slova (po `-y` 61 % slov `q o` proti 35 % `o`, p < 0,003) a na jednotce za `o` (`q o k`/`t`/`p` ano, `q o l`/`r` skoro nikdy); šev jde přes `q`. Značka, pravidlo a vazba na slovo nerozlišitelné. → `scripts/q_origin.py`, `data/q_origin_run.txt`, `docs/FAKTA.md` I160
+- 19:46 · **`o l r k t` stojí v řadě na místech 0, 1, 3, 6, 10 (trojúhelníková čísla); posuny solveru 1, 3, 6, 10 jsou jen dvojice `ol`, `or`, `ok`, `ot` (I157).** Nad zamíchanými řadami nevyčnívají, rostoucí krok v textu není (kontrola z +5,4 až +7,0); vlastnost kola. Otázka „záměr?“ na [analýze kola](remotefox/remotefox_analyza_kola.md#druhy-prstenec-rada-sedmnacti). → `scripts/row_shift_geometry.py`, `data/row_shift_geometry_run.txt`, `docs/FAKTA.md` I157
+- 19:02 · **Čtení zpět jako podmínka síta řeže 13 z 15 přeživších pater 1 až 3, 90,3 % přeživších patra 1 (I158).** Odhad zbytku ~18 až 25 dní místo 188 je aritmetika z pilotu; ze 23 plantů síta projde 1. → `scripts/sieve_readback.py`, `data/sieve_readback_pilot_run.txt`, `docs/FAKTA.md` I158
+- 19:02 · **Stav ze začátku řádku: v rukou 1 a 2 slabě, v ruce 3 ne (I159).** Nad nulou švu ruka 1 +0,0045 až +0,0057 bitu, ruka 2 +0,0069 až +0,0081, ruka 3 +0,0005 až +0,0017; pětina až třetina zasazeného indikátoru. → `scripts/line_start_state.py`, `data/line_start_state_run.txt`, `docs/FAKTA.md` I159
 - 16:53 · **Síto strojů, patro 3: gramatika nedosáhne podílu `q` na začátku slova ani podílu hapaxů rukopisu, vyřadí 150 ze 150 (I152).** Kontrola: zasazené stroje projdou podmínky patra 3 v ≥ 95 %. M20q padá ve všech 150; bez M20 60 z 60, M27x (hapaxy) jediný důvod u 30. Patra 1+2 propustí 340 z 1 576 (21,6 %). Zjištění o mechanismu, ne o programech. → `scripts/sieve_grammar.py`, `data/sieve_check3_run.txt`, `data/sieve_pilot3_run.txt`, `data/sieve_pilot3_noM20_run.txt`, `docs/FAKTA.md` I152
 - 16:34 · **Měkký solver nad kolem: krok k po slově rukopis nemá, stopa v ruce 2 nejspíš náhoda (I147).** Kontrola najde zasazený krok při F 0,5, při F 0,3 ne. Varianta B: ruka 2 nález v 6 z 6 podob (pravé kolo nad 19 zamíchanými i nad nulami šev a místo), ale náskok jen 0,003 až 0,010 bitu/slovo při zisku 0,028 až 0,048 ze 2,81 až 2,88; ruce 1 a 3 nic; nejlepší k 34 je násobek 17 i u zamíchaných kol (vlastnost řady). Varianta Bs (+ hlava L): no finding 18 z 18, pravé kolo v ruce 2 na 8. až 13. místě z 20. Meze: pevný model pohybu, 6 podob není nezávislých. → `scripts/solver_kolo.py`, `data/solverkolo_B_summary_run.txt`, `data/solverkolo_Bs_summary_run.txt`, `docs/FAKTA.md` I147
 - 16:30 · **Pravidlo prevring (poslední jednotka na prstenci 1, 3, 4 nebo s háčkem `r`/`s`): kontrola 3 ze 4 plantů rank 1, na rukopisu skóre s3c změří jen 4 z 1 119 programů; zaparkováno (I153).** Čtvrtý plant přeskočen filtrem pokrytí (28 %). → `scripts/lamac_hruba.py`, `data/hruba_s3c_prevring_jobs.txt`, `docs/FAKTA.md` I153

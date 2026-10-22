@@ -1,0 +1,690 @@
+The motion of the wheel between words, learned, not prescribed (RemoteFox 21-22 Oct 2026: describe what is in the
+text as constraints and let the setting fall out; the seam is the imprint of the mechanism). solver_kolo.py variant B
+fixed the motion to "k places a word" and found k 34 (= the same place on the row of seventeen) on the real and on the
+shuffled wheels alike; here the motion is the unknown and the output is the table of it.
+Prediction (written before any number, 22 Oct 2026):
+  control: M1 puts the top place shift on the planted one (step 1, stand 0) at F 0.5 and F 0.3; for the table plant M1
+    shows a mixture and M2 puts the top place shift of most of the frequent last units (y l aiin ar al r ain) on the
+    planted shift at F 0.5, fewer at F 0.3. The real wheel beats all 19 shuffled wheels for step and table; for stand
+    it cannot (the same place stays the same place on a shuffled wheel), there the gain stands but the wheels tie.
+  manuscript: B saw standing (k 34) on every wheel; M1 will put most of its walking mass on place shift 0 on the real
+    and the shuffled wheels alike. A mechanism by the last unit shows as M2 rows that disagree with the pooled row
+    and a real wheel above the shuffled ones; if M2 only spreads the pooled table, the last unit does not steer it.
+
+M1 states 68, bucket h1; 42 texts
+  manuscript   10330 words  free 2.5797  gain +0.0072  pooled top place shift 0 (0.70)  [53.3 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1985  0.07   0.62   0:0.62  16:0.03   6:0.03   5:0.03   1:0.03  12:0.03   0.96 0.01 0.01 0.01
+    <word>       8345  0.19   0.70   0:0.70   6:0.02  16:0.02   5:0.02   4:0.02   2:0.02   0.97 0.01 0.01 0.01
+  gain +0.0072; wheel 16/19 below (max +0.0075), seam 9/9 below (max +0.0055), place 9/9 below (max +0.0050), line 4/4 below (max +0.0014); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M1 states 68, bucket h2; 42 texts
+  manuscript   10633 words  free 2.8497  gain +0.0146  pooled top place shift 0 (0.73)  [33.0 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.04   0.59   0:0.59  13:0.03   5:0.03   4:0.03   9:0.03   1:0.03   0.95 0.02 0.02 0.02
+    <word>       9240  0.21   0.73   0:0.73   9:0.02   1:0.02   7:0.02   2:0.02  16:0.02   0.97 0.01 0.01 0.01
+  gain +0.0146; wheel 18/19 below (max +0.0147), seam 9/9 below (max +0.0137), place 9/9 below (max +0.0099), line 4/4 below (max +0.0035); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M1 states 68, bucket h3; 42 texts
+  manuscript   11856 words  free 2.9705  gain +0.0369  pooled top place shift 0 (0.69)  [17.7 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.00   0.73   0:0.73   7:0.02  12:0.02   2:0.02  13:0.02  14:0.02   0.97 0.01 0.01 0.01
+    <word>      10647  0.36   0.69   0:0.69   9:0.03   7:0.02  12:0.02   2:0.02  14:0.02   0.97 0.01 0.01 0.01
+  gain +0.0369; wheel 19/19 below (max +0.0345), seam 9/9 below (max +0.0284), place 9/9 below (max +0.0284), line 4/4 below (max -0.0004); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 8 12 12
+
+M1 states 68, careful h1; 42 texts
+  manuscript   11630 words  free 2.7055  gain +0.0054  pooled top place shift 0 (0.70)  [68.0 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1985  0.07   0.62   0:0.62  12:0.03   5:0.03   6:0.03  16:0.03  13:0.03   0.96 0.01 0.01 0.01
+    <word>       9645  0.18   0.70   0:0.70   6:0.02   5:0.02   4:0.02  13:0.02   2:0.02   0.98 0.01 0.01 0.01
+  gain +0.0054; wheel 13/19 below (max +0.0064), seam 9/9 below (max +0.0054), place 2/9 below (max +0.0070), line 4/4 below (max +0.0017); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M1 states 68, careful h2; 42 texts
+  manuscript   12693 words  free 2.8849  gain +0.0161  pooled top place shift 9 (0.65)  [35.8 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.03   0.02   9:0.66   1:0.03  13:0.03   0:0.02  14:0.02  11:0.02   0.98 0.01 0.01 0.01
+    <word>      11300  0.21   0.03   9:0.65   8:0.04   0:0.03  16:0.02   6:0.02  15:0.02   0.98 0.01 0.01 0.01
+  gain +0.0161; wheel 17/19 below (max +0.0164), seam 9/9 below (max +0.0140), place 9/9 below (max +0.0085), line 4/4 below (max +0.0004); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 11
+
+M1 states 68, careful h3; 42 texts
+  manuscript   14160 words  free 3.0485  gain +0.0244  pooled top place shift 12 (0.67)  [38.3 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.00   0.02  12:0.80   7:0.02  14:0.02   0:0.02   2:0.01   9:0.01   0.98 0.01 0.01 0.01
+    <word>      12951  0.25   0.02  12:0.67   5:0.03   7:0.03  10:0.02   2:0.02   0:0.02   0.97 0.01 0.01 0.01
+  gain +0.0244; wheel 14/19 below (max +0.0305), seam 9/9 below (max +0.0238), place 9/9 below (max +0.0242), line 4/4 below (max -0.0011); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 1 1 2 2 4 5 6 7 8 9 9 9 9 12 12 15 16
+
+M1 states 68, clean h1; 42 texts
+  manuscript   10246 words  free 2.6492  gain +0.0059  pooled top place shift 0 (0.70)  [58.1 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1985  0.08   0.61   0:0.61  16:0.03  13:0.03   6:0.03   1:0.03  12:0.03   0.95 0.02 0.02 0.02
+    <word>       8261  0.18   0.70   0:0.70   6:0.02   4:0.02   5:0.02  16:0.02   2:0.02   0.97 0.01 0.01 0.01
+  gain +0.0059; wheel 14/19 below (max +0.0074), seam 9/9 below (max +0.0042), place 9/9 below (max +0.0057), line 4/4 below (max +0.0013); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M1 states 68, clean h2; 42 texts
+  manuscript   10711 words  free 2.8761  gain +0.0114  pooled top place shift 0 (0.73)  [26.3 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.04   0.58   0:0.58  13:0.03   5:0.03   4:0.03   1:0.03   9:0.03   0.95 0.02 0.02 0.02
+    <word>       9318  0.21   0.73   0:0.73   9:0.02   1:0.02   2:0.02   7:0.02  16:0.02   0.97 0.01 0.01 0.01
+  gain +0.0114; wheel 18/19 below (max +0.0117), seam 7/9 below (max +0.0132), place 8/9 below (max +0.0120), line 4/4 below (max +0.0014); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M1 states 68, clean h3; 42 texts
+  manuscript   11591 words  free 2.9863  gain +0.0376  pooled top place shift 0 (0.68)  [26.1 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.00   0.75   0:0.75   7:0.02  12:0.02   2:0.02  14:0.02  13:0.02   0.97 0.01 0.01 0.01
+    <word>      10382  0.35   0.68   0:0.68   9:0.03  12:0.03   7:0.02   2:0.02  14:0.02   0.97 0.01 0.01 0.01
+  gain +0.0376; wheel 19/19 below (max +0.0364), seam 9/9 below (max +0.0313), place 9/9 below (max +0.0321), line 4/4 below (max -0.0003); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 1 5 7 8 9 12 15 16
+
+M1 states 68, loose h1; 42 texts
+  manuscript   12153 words  free 2.5711  gain +0.0017  pooled top place shift 0 (0.68)  [207.9 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1985  0.09   0.57   0:0.57  12:0.03   5:0.03  13:0.03   9:0.03   4:0.03   0.95 0.02 0.02 0.02
+    <word>      10168  0.18   0.68   0:0.68   6:0.02   7:0.02   9:0.02   3:0.02   5:0.02   0.97 0.01 0.01 0.01
+  gain +0.0017; wheel 12/19 below (max +0.0072), seam 0/9 below (max +0.0034), place 1/9 below (max +0.0030), line 4/4 below (max +0.0006); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11
+
+M1 states 68, loose h2; 42 texts
+  manuscript   13126 words  free 2.8122  gain +0.0138  pooled top place shift 9 (0.64)  [41.8 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.03   0.03   9:0.62   1:0.03  13:0.03   0:0.03   8:0.02  16:0.02   0.97 0.01 0.01 0.01
+    <word>      11733  0.21   0.03   9:0.64   8:0.03  16:0.03   0:0.03  15:0.02   7:0.02   0.97 0.01 0.01 0.01
+  gain +0.0138; wheel 17/19 below (max +0.0151), seam 9/9 below (max +0.0123), place 9/9 below (max +0.0083), line 4/4 below (max +0.0007); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 10 11
+
+M1 states 68, loose h3; 42 texts
+  manuscript   14774 words  free 2.9402  gain +0.0177  pooled top place shift 12 (0.67)  [30.6 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.00   0.02  12:0.74   0:0.02   7:0.02   2:0.02  10:0.02   5:0.02   0.98 0.01 0.01 0.01
+    <word>      13565  0.25   0.02  12:0.67   5:0.03  10:0.02   0:0.02   7:0.02  15:0.02   0.97 0.01 0.01 0.01
+  gain +0.0177; wheel 7/19 below (max +0.0270), seam 2/9 below (max +0.0212), place 3/9 below (max +0.0203), line 4/4 below (max +0.0001); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 2 2 3 3 8 8 8 9 10 11 12 12 16 16
+
+M1 states 68, standing h1; 42 texts
+  manuscript   11497 words  free 2.6202  gain +0.0044  pooled top place shift 0 (0.70)  [32.2 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1985  0.08   0.61   0:0.61  16:0.03   1:0.03   6:0.03  12:0.03  13:0.03   0.95 0.02 0.02 0.02
+    <word>       9512  0.18   0.70   0:0.70   6:0.02   5:0.02   4:0.02  12:0.02  13:0.02   0.97 0.01 0.01 0.01
+  gain +0.0044; wheel 15/19 below (max +0.0049), seam 9/9 below (max +0.0037), place 7/9 below (max +0.0064), line 4/4 below (max +0.0012); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M1 states 68, standing h2; 42 texts
+  manuscript   11849 words  free 2.8553  gain +0.0104  pooled top place shift 0 (0.74)  [41.4 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.04   0.59   0:0.59   5:0.03  13:0.03   4:0.03   1:0.03   9:0.03   0.95 0.02 0.02 0.02
+    <word>      10456  0.20   0.74   0:0.74   9:0.02   1:0.02   7:0.02   2:0.02   8:0.02   0.97 0.01 0.01 0.01
+  gain +0.0104; wheel 17/19 below (max +0.0107), seam 4/9 below (max +0.0131), place 9/9 below (max +0.0097), line 4/4 below (max +0.0013); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M1 states 68, standing h3; 42 texts
+  manuscript   13236 words  free 2.9702  gain +0.0246  pooled top place shift 7 (0.65)  [33.1 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.00   0.01   7:0.78   2:0.02  14:0.02   9:0.02   3:0.02   4:0.01   0.97 0.01 0.01 0.01
+    <word>      12027  0.25   0.03   7:0.65   0:0.03  10:0.03  12:0.03   3:0.03   2:0.02   0.98 0.01 0.01 0.01
+  gain +0.0246; wheel 17/19 below (max +0.0263), seam 9/9 below (max +0.0235), place 9/9 below (max +0.0239), line 4/4 below (max -0.0008); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 1 1 2 2 3 7 8 9 9 10 12 15 16 16
+
+M1 states 68, written h1; 42 texts
+  manuscript   10481 words  free 2.6022  gain +0.0105  pooled top place shift 0 (0.71)  [49.0 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1998  0.06   0.71   0:0.71   5:0.02   2:0.02  16:0.02   1:0.02  12:0.02   0.96 0.01 0.01 0.01
+    <word>       8483  0.21   0.71   0:0.71   6:0.02  16:0.02   4:0.02   7:0.02   2:0.02   0.98 0.01 0.01 0.01
+  gain +0.0105; wheel 13/19 below (max +0.0149), seam 9/9 below (max +0.0096), place 9/9 below (max +0.0080), line 4/4 below (max +0.0013); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M1 states 68, written h2; 42 texts
+  manuscript   10806 words  free 2.8390  gain +0.0403  pooled top place shift 7 (0.61)  [60.7 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1395  0.01   0.02   7:0.76   0:0.02   6:0.02  14:0.02   9:0.02  16:0.02   0.99 0.00 0.00 0.01
+    <word>       9411  0.21   0.04   7:0.61   0:0.04  10:0.03   3:0.03   2:0.03  12:0.02   0.97 0.01 0.01 0.01
+  gain +0.0403; wheel 19/19 below (max +0.0401), seam 9/9 below (max +0.0388), place 9/9 below (max +0.0398), line 4/4 below (max +0.0023); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 1 1 2 2 3 8 11 12 15 15
+
+M1 states 68, written h3; 42 texts
+  manuscript   11703 words  free 2.9486  gain +0.0642  pooled top place shift 7 (0.65)  [28.0 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.00   0.01   7:0.86   2:0.02   9:0.01  14:0.01   4:0.01  15:0.01   0.98 0.01 0.01 0.00
+    <word>      10494  0.31   0.04   7:0.65  10:0.04   0:0.04  12:0.02   2:0.02   3:0.02   0.97 0.01 0.01 0.01
+  gain +0.0642; wheel 18/19 below (max +0.0688), seam 9/9 below (max +0.0609), place 9/9 below (max +0.0618), line 4/4 below (max -0.0007); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 0 0 1 1 1 2 2 2 3 3 7 9 9 11 12 15 15 16 16
+
+M2 states 68, bucket h1; 42 texts
+  manuscript   10330 words  free 2.5797  gain +0.0155  pooled top place shift 0 (0.80)  [36.4 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1985  0.08   0.66   0:0.66  16:0.03  12:0.02  13:0.02   1:0.02   5:0.02   0.96 0.01 0.01 0.01
+    y            2521  0.24   0.83   0:0.83   5:0.02  12:0.01   6:0.01   4:0.01  16:0.01   0.99 0.00 0.00 0.00
+    l            1438  0.32   0.85   0:0.85   6:0.01  13:0.01   2:0.01  16:0.01   7:0.01   0.99 0.00 0.00 0.00
+    r            1103  0.20   0.87   0:0.87   6:0.01  13:0.01   4:0.01   5:0.01   2:0.01   0.99 0.00 0.00 0.00
+    aiin          903  0.24   0.86   0:0.86   6:0.01  16:0.01   4:0.01   5:0.01   3:0.01   0.99 0.00 0.00 0.00
+    o             610  0.09   0.40   0:0.40   6:0.08  16:0.06   7:0.06   9:0.06   4:0.05   0.97 0.01 0.01 0.01
+    ar            354  0.19   0.78   0:0.78  16:0.03   6:0.02   7:0.02  13:0.02   4:0.01   0.98 0.01 0.01 0.01
+    s             240  0.18   0.83   0:0.83   6:0.01  16:0.01  12:0.01   4:0.01   9:0.01   0.99 0.00 0.00 0.00
+    al            209  0.23   0.79   0:0.79   6:0.02   7:0.02  16:0.02   4:0.01  14:0.01   0.98 0.01 0.01 0.00
+    ain           148  0.23   0.80   0:0.80   5:0.02   6:0.02   7:0.01   2:0.01  16:0.01   0.99 0.00 0.00 0.00
+    n             124  0.25   0.78   0:0.78   6:0.02  16:0.02   5:0.02   9:0.02   7:0.01   0.99 0.00 0.00 0.00
+    d              85  0.23   0.80   0:0.80   6:0.02  16:0.02   4:0.01   7:0.01   5:0.01   0.99 0.01 0.00 0.00
+    e              81  0.23   0.81   0:0.81   6:0.02  16:0.02   4:0.01   7:0.01   5:0.01   0.99 0.00 0.00 0.00
+    k              81  0.22   0.81   0:0.81   6:0.02  16:0.01   7:0.01   4:0.01  12:0.01   0.99 0.00 0.00 0.00
+    t              77  0.24   0.80   0:0.80   6:0.02  16:0.02   7:0.01   4:0.01   5:0.01   0.99 0.00 0.00 0.00
+    ee             73  0.23   0.78   0:0.78   4:0.02   7:0.02   6:0.02  14:0.02  16:0.02   0.99 0.01 0.00 0.01
+    air            65  0.23   0.80   0:0.80   6:0.02  16:0.02   7:0.01   4:0.01   5:0.01   0.99 0.00 0.00 0.00
+    <other>       233  0.23   0.77   0:0.77   6:0.02  16:0.02   7:0.02   4:0.02   5:0.01   0.98 0.01 0.01 0.01
+  gain +0.0155; wheel 11/19 below (max +0.0173), seam 9/9 below (max +0.0127), place 9/9 below (max +0.0073), line 4/4 below (max +0.0042); not above (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, bucket h2; 42 texts
+  manuscript   10633 words  free 2.8497  gain +0.0177  pooled top place shift 0 (0.83)  [85.4 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.04   0.60   0:0.60   5:0.03  13:0.03   4:0.03   9:0.03   1:0.03   0.95 0.02 0.02 0.02
+    y            4559  0.24   0.82   0:0.82   9:0.02  16:0.02   2:0.02   7:0.02   8:0.01   0.98 0.01 0.01 0.01
+    ar            820  0.24   0.86   0:0.86   9:0.02   8:0.01   5:0.01  13:0.01   7:0.01   0.98 0.00 0.01 0.01
+    aiin          806  0.18   0.89   0:0.89   1:0.01   9:0.01  13:0.01   5:0.01   7:0.01   0.99 0.00 0.01 0.00
+    l             683  0.23   0.84   0:0.84   7:0.02   9:0.02   2:0.02   1:0.01  16:0.01   0.98 0.00 0.01 0.01
+    al            534  0.18   0.81   0:0.81   7:0.02   2:0.02   9:0.02   8:0.01  16:0.01   0.98 0.01 0.01 0.01
+    ain           525  0.30   0.83   0:0.83   9:0.02   1:0.01  16:0.01   7:0.01   8:0.01   0.97 0.01 0.01 0.01
+    r             453  0.21   0.87   0:0.87   1:0.02   9:0.02  12:0.01   8:0.01   7:0.01   0.98 0.01 0.01 0.01
+    s             161  0.28   0.79   0:0.79   1:0.03   9:0.02  16:0.02   8:0.02   7:0.02   0.98 0.01 0.01 0.01
+    d             129  0.24   0.84   0:0.84   9:0.02  14:0.01   1:0.01   2:0.01   8:0.01   0.98 0.00 0.01 0.00
+    e             115  0.20   0.81   0:0.81   9:0.02   2:0.02   7:0.02  16:0.02   8:0.01   0.98 0.01 0.01 0.01
+    air            98  0.23   0.84   0:0.84   9:0.01   7:0.01   2:0.01  16:0.01   8:0.01   0.98 0.01 0.01 0.01
+    o              77  0.22   0.79   0:0.79   9:0.02   2:0.02  16:0.02   7:0.02   1:0.02   0.98 0.01 0.01 0.01
+    <other>       280  0.21   0.79   0:0.79  12:0.02   9:0.02   1:0.02  16:0.02   5:0.01   0.98 0.01 0.01 0.01
+  gain +0.0177; wheel 19/19 below (max +0.0173), seam 8/9 below (max +0.0199), place 9/9 below (max +0.0121), line 4/4 below (max +0.0057); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, bucket h3; 42 texts
+  manuscript   11856 words  free 2.9705  gain +0.0494  pooled top place shift 0 (0.75)  [30.8 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.00   0.72   0:0.72   7:0.02  12:0.02   2:0.02  13:0.02  14:0.02   0.97 0.01 0.01 0.01
+    y            4177  0.46   0.86   0:0.86   9:0.02   7:0.02   2:0.01  12:0.01  14:0.01   0.99 0.00 0.01 0.00
+    aiin         1280  0.30   0.60   0:0.60  13:0.04   9:0.04  11:0.03  12:0.03  14:0.03   0.98 0.01 0.01 0.01
+    ar           1045  0.36   0.77   0:0.77  16:0.04   8:0.02   9:0.02   4:0.02   5:0.01   0.98 0.01 0.01 0.01
+    ain           692  0.45   0.76   0:0.76   9:0.02   7:0.02   1:0.02   4:0.02  11:0.02   0.98 0.00 0.01 0.01
+    al            679  0.26   0.71   0:0.71   9:0.02  15:0.02   4:0.02   2:0.02   7:0.02   0.98 0.01 0.01 0.01
+    l             658  0.38   0.85   0:0.85   9:0.02   2:0.01   7:0.01   1:0.01  12:0.01   0.99 0.00 0.01 0.00
+    r             450  0.33   0.71   0:0.71   9:0.04   4:0.02  14:0.02   7:0.02  12:0.02   0.98 0.01 0.01 0.01
+    o             380  0.41   0.50   0:0.50   9:0.12   4:0.04   7:0.04   2:0.04  10:0.04   0.95 0.02 0.02 0.01
+    air           252  0.40   0.70   0:0.70   9:0.03  12:0.02   4:0.02   7:0.02  15:0.02   0.98 0.01 0.01 0.01
+    s             215  0.43   0.72   0:0.72   9:0.03  12:0.02   3:0.02  13:0.02   7:0.02   0.98 0.01 0.01 0.01
+    d             195  0.40   0.75   0:0.75   9:0.03   5:0.02   4:0.02   1:0.02  12:0.02   0.98 0.01 0.01 0.00
+    e             156  0.25   0.55   0:0.55   7:0.04  15:0.04  11:0.03   2:0.03   9:0.03   0.96 0.01 0.01 0.02
+    k              85  0.32   0.80   0:0.80   9:0.02   7:0.02  14:0.02  12:0.01   2:0.01   0.99 0.00 0.01 0.00
+    am             65  0.34   0.73   0:0.73   9:0.03   7:0.02   2:0.02  12:0.02   4:0.02   0.98 0.01 0.01 0.01
+    <other>       318  0.29   0.59   0:0.59  13:0.06   8:0.05  15:0.04   9:0.03  12:0.03   0.97 0.01 0.01 0.01
+  gain +0.0494; wheel 19/19 below (max +0.0457), seam 9/9 below (max +0.0398), place 9/9 below (max +0.0322), line 4/4 below (max +0.0011); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 8
+
+M2 states 68, careful h1; 42 texts
+  manuscript   11630 words  free 2.7055  gain +0.0124  pooled top place shift 0 (0.78)  [67.9 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1985  0.08   0.66   0:0.66  12:0.02  13:0.02  16:0.02   1:0.02   5:0.02   0.96 0.01 0.01 0.01
+    y            2679  0.23   0.85   0:0.85   5:0.01   6:0.01  12:0.01   1:0.01  16:0.01   0.99 0.00 0.00 0.00
+    l            1831  0.32   0.83   0:0.83   6:0.01   2:0.01  13:0.01   3:0.01   5:0.01   0.99 0.00 0.00 0.00
+    r            1230  0.25   0.83   0:0.83   6:0.01  13:0.01  12:0.01   5:0.01   4:0.01   0.99 0.01 0.00 0.00
+    aiin          931  0.21   0.86   0:0.86   4:0.01   5:0.01   6:0.01   3:0.01   2:0.01   0.99 0.00 0.00 0.00
+    o             850  0.08   0.40   0:0.40   6:0.06   5:0.06   4:0.06   3:0.05  16:0.04   0.97 0.01 0.01 0.01
+    s             413  0.21   0.76   0:0.76   4:0.02  13:0.02   5:0.02  11:0.02  12:0.02   0.98 0.01 0.01 0.01
+    ar            361  0.18   0.78   0:0.78  16:0.02   6:0.02  13:0.02   7:0.02   5:0.01   0.98 0.01 0.01 0.01
+    d             270  0.21   0.76   0:0.76   4:0.02   6:0.02   2:0.02  14:0.02   9:0.02   0.98 0.01 0.01 0.01
+    al            264  0.22   0.80   0:0.80   6:0.02   4:0.01   5:0.01   3:0.01   7:0.01   0.98 0.01 0.00 0.00
+    ain           157  0.21   0.78   0:0.78   5:0.02   6:0.02   3:0.02   4:0.02  12:0.01   0.99 0.01 0.00 0.00
+    n             124  0.23   0.78   0:0.78   5:0.02   6:0.02   3:0.02  16:0.02   1:0.02   0.99 0.00 0.00 0.00
+    k              86  0.22   0.81   0:0.81   6:0.02   5:0.02   4:0.01  12:0.01   1:0.01   0.99 0.01 0.00 0.00
+    t              77  0.23   0.78   0:0.78   6:0.02   5:0.02   4:0.02  12:0.01   1:0.01   0.99 0.01 0.00 0.00
+    air            70  0.22   0.79   0:0.79   6:0.02   5:0.02   4:0.02   3:0.01  16:0.01   0.99 0.01 0.00 0.00
+    m              63  0.22   0.78   0:0.78   4:0.02   5:0.02   6:0.02   3:0.01   1:0.01   0.99 0.01 0.00 0.00
+    am             62  0.23   0.77   0:0.77   6:0.02   5:0.02   4:0.02   3:0.02  16:0.01   0.98 0.01 0.00 0.00
+    <other>       177  0.22   0.77   0:0.77   6:0.02   5:0.02   4:0.02  16:0.02  12:0.01   0.98 0.01 0.00 0.00
+  gain +0.0124; wheel 7/19 below (max +0.0157), seam 9/9 below (max +0.0100), place 9/9 below (max +0.0091), line 4/4 below (max +0.0038); not above (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, careful h2; 42 texts
+  manuscript   12693 words  free 2.8849  gain +0.0239  pooled top place shift 9 (0.73)  [36.2 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.03   0.02   9:0.66   1:0.03  13:0.03   0:0.02  11:0.02  16:0.02   0.97 0.01 0.01 0.01
+    y            4660  0.18   0.02   9:0.77   8:0.04   0:0.02  16:0.02   6:0.02   7:0.02   0.98 0.01 0.00 0.01
+    l            1988  0.32   0.02   9:0.80   8:0.03   0:0.02  16:0.01   1:0.01  15:0.01   0.99 0.00 0.00 0.01
+    ar            848  0.23   0.03   9:0.66   8:0.03  13:0.03   0:0.03  15:0.02  14:0.02   0.98 0.01 0.00 0.01
+    aiin          819  0.27   0.04   9:0.63   8:0.04   0:0.04   5:0.03  13:0.03  14:0.02   0.98 0.01 0.00 0.01
+    al            657  0.27   0.03   9:0.66   8:0.04  16:0.04   0:0.03   6:0.03   7:0.03   0.98 0.01 0.00 0.01
+    r             654  0.26   0.02   9:0.65   8:0.05   2:0.04   5:0.04   6:0.02  13:0.02   0.98 0.01 0.00 0.01
+    ain           541  0.34   0.03   9:0.70   8:0.04   0:0.03   1:0.02   6:0.02   3:0.02   0.99 0.00 0.00 0.01
+    d             302  0.19   0.02   9:0.76   8:0.02  13:0.02   0:0.02  14:0.02   5:0.02   0.99 0.00 0.00 0.01
+    s             249  0.23   0.03   9:0.57   1:0.07  12:0.04   3:0.04   4:0.03   0:0.03   0.98 0.01 0.01 0.01
+    o             162  0.21   0.02   9:0.72   8:0.04   0:0.02  16:0.02  15:0.02   7:0.02   0.98 0.01 0.00 0.01
+    air            97  0.25   0.03   9:0.70   8:0.04   0:0.03  15:0.02  16:0.02  14:0.02   0.98 0.01 0.00 0.01
+    <other>       323  0.26   0.05   9:0.68   0:0.05  13:0.03   8:0.03  15:0.02  16:0.02   0.98 0.01 0.00 0.01
+  gain +0.0239; wheel 19/19 below (max +0.0221), seam 8/9 below (max +0.0346), place 9/9 below (max +0.0100), line 4/4 below (max +0.0019); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 11
+
+M2 states 68, careful h3; 42 texts
+  manuscript   14160 words  free 3.0485  gain +0.0386  pooled top place shift 12 (0.75)  [40.3 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.00   0.02  12:0.79   7:0.02  14:0.02   2:0.02   0:0.02   9:0.02   0.98 0.01 0.01 0.01
+    y            4281  0.19   0.02  12:0.80   5:0.03   7:0.02   0:0.02   2:0.02  14:0.02   0.98 0.00 0.01 0.01
+    l            1852  0.29   0.01  12:0.81   5:0.03   7:0.02  10:0.02   2:0.02   0:0.01   0.98 0.01 0.01 0.01
+    aiin         1303  0.38   0.02  12:0.70  10:0.03   5:0.03  15:0.02   0:0.02   8:0.02   0.98 0.01 0.01 0.01
+    ar           1086  0.52   0.03  12:0.65   5:0.04   0:0.03   7:0.03   8:0.03   3:0.03   0.98 0.01 0.01 0.01
+    al            971  0.18   0.02  12:0.72  10:0.03   0:0.02   5:0.02   7:0.02   1:0.02   0.98 0.01 0.01 0.01
+    ain           701  0.46   0.02  12:0.76   5:0.03   0:0.02   7:0.02   2:0.02  10:0.02   0.98 0.01 0.01 0.01
+    r             687  0.47   0.01  12:0.62   5:0.08  10:0.04   2:0.04   3:0.04   7:0.03   0.98 0.01 0.01 0.01
+    o             543  0.09   0.01  12:0.63   5:0.06  14:0.04   7:0.03   2:0.03  15:0.03   0.97 0.01 0.01 0.01
+    d             538  0.45   0.02  12:0.74   5:0.03  10:0.03   0:0.02   7:0.02   2:0.02   0.98 0.01 0.01 0.01
+    s             279  0.37   0.02  12:0.76   5:0.03   7:0.02   0:0.02  10:0.02   4:0.02   0.94 0.04 0.01 0.01
+    air           252  0.34   0.02  12:0.75   5:0.03   7:0.02   0:0.02  10:0.02   2:0.02   0.98 0.01 0.01 0.01
+    k              83  0.34   0.02  12:0.75   5:0.03   7:0.02   2:0.02   0:0.02  10:0.02   0.98 0.01 0.01 0.01
+    am             69  0.27   0.02  12:0.73   5:0.03   7:0.02  10:0.02   2:0.02   1:0.02   0.98 0.01 0.01 0.01
+    <other>       306  0.33   0.02  12:0.70   8:0.04  15:0.04  13:0.03   5:0.03  10:0.02   0.97 0.01 0.02 0.01
+  gain +0.0386; wheel 19/19 below (max +0.0384), seam 9/9 below (max +0.0359), place 9/9 below (max +0.0263), line 4/4 below (max -0.0001); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 1 1 1 2 5 6 7 9 9 9 9 12 12 15 16 16
+
+M2 states 68, clean h1; 42 texts
+  manuscript   10246 words  free 2.6492  gain +0.0164  pooled top place shift 0 (0.81)  [33.5 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1985  0.10   0.67   0:0.67  13:0.03  16:0.02   2:0.02   1:0.02  12:0.02   0.96 0.01 0.01 0.01
+    y            2538  0.25   0.86   0:0.86   5:0.01  12:0.01   6:0.01   4:0.01   2:0.01   0.99 0.00 0.00 0.00
+    l            1476  0.32   0.86   0:0.86   2:0.01   6:0.01   5:0.01   4:0.01  13:0.01   0.99 0.00 0.00 0.00
+    r            1092  0.26   0.85   0:0.85  12:0.01   6:0.01  13:0.01   4:0.01   1:0.01   0.99 0.00 0.00 0.00
+    aiin          923  0.22   0.88   0:0.88   4:0.01   6:0.01  16:0.01   5:0.01   3:0.01   0.99 0.00 0.00 0.00
+    o             556  0.07   0.37   0:0.37   6:0.08  16:0.08   9:0.06   4:0.06   5:0.05   0.98 0.01 0.01 0.01
+    s             377  0.19   0.79   0:0.79   4:0.02  11:0.02  13:0.02   7:0.02   1:0.02   0.98 0.01 0.01 0.00
+    ar            327  0.20   0.78   0:0.78  16:0.03   6:0.02   7:0.02  12:0.02  13:0.02   0.98 0.01 0.01 0.01
+    al            200  0.23   0.81   0:0.81   6:0.02   4:0.01   9:0.01  12:0.01  16:0.01   0.99 0.01 0.00 0.00
+    ain           154  0.23   0.79   0:0.79   5:0.02   6:0.02   4:0.02  16:0.01  12:0.01   0.99 0.01 0.00 0.00
+    n             124  0.26   0.80   0:0.80  16:0.02   6:0.02   5:0.02   9:0.01   1:0.01   0.99 0.00 0.00 0.00
+    d             108  0.22   0.81   0:0.81   6:0.02   4:0.02  16:0.01   5:0.01   7:0.01   0.99 0.01 0.00 0.00
+    air            62  0.23   0.80   0:0.80   6:0.02  16:0.02   4:0.02   5:0.01  12:0.01   0.99 0.01 0.00 0.00
+    am             61  0.24   0.80   0:0.80   6:0.02  16:0.02   4:0.02   5:0.01   7:0.01   0.99 0.01 0.00 0.00
+    m              60  0.24   0.81   0:0.81   6:0.02   4:0.02  16:0.02   5:0.01  12:0.01   0.99 0.01 0.00 0.00
+    <other>       203  0.22   0.80   0:0.80   6:0.02  16:0.02   4:0.02   5:0.01   7:0.01   0.99 0.01 0.00 0.00
+  gain +0.0164; wheel 8/19 below (max +0.0205), seam 9/9 below (max +0.0102), place 9/9 below (max +0.0076), line 4/4 below (max +0.0044); not above (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, clean h2; 42 texts
+  manuscript   10711 words  free 2.8761  gain +0.0149  pooled top place shift 0 (0.83)  [16.5 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.04   0.59   0:0.59   5:0.03  13:0.03   4:0.03   9:0.03   1:0.03   0.94 0.02 0.02 0.02
+    y            4571  0.23   0.83   0:0.83   2:0.02   1:0.02   9:0.01   7:0.01  16:0.01   0.98 0.00 0.01 0.00
+    l             905  0.24   0.81   0:0.81   9:0.02   2:0.02  16:0.02   7:0.01  12:0.01   0.98 0.01 0.01 0.01
+    aiin          817  0.15   0.89   0:0.89   1:0.01   9:0.01   8:0.01   5:0.01  13:0.01   0.99 0.00 0.01 0.00
+    ar            772  0.21   0.83   0:0.83   9:0.03  16:0.01   8:0.01   5:0.01   2:0.01   0.98 0.01 0.01 0.01
+    ain           536  0.26   0.83   0:0.83   9:0.02   1:0.01  12:0.01   7:0.01   2:0.01   0.98 0.01 0.01 0.01
+    al            508  0.17   0.81   0:0.81   7:0.02   2:0.02   9:0.02   8:0.01   1:0.01   0.98 0.01 0.01 0.01
+    r             456  0.27   0.79   0:0.79   9:0.03  12:0.02   1:0.02   5:0.02   8:0.01   0.98 0.01 0.01 0.01
+    s             217  0.28   0.75   0:0.75   1:0.03   9:0.02  12:0.02   2:0.02   7:0.02   0.96 0.02 0.01 0.01
+    d             117  0.24   0.84   0:0.84   9:0.02   1:0.01   2:0.01   8:0.01   7:0.01   0.98 0.00 0.01 0.00
+    o             105  0.25   0.82   0:0.82   9:0.02   2:0.02   7:0.01  16:0.01   1:0.01   0.98 0.01 0.01 0.01
+    air            87  0.21   0.84   0:0.84   9:0.01   1:0.01   2:0.01   7:0.01  16:0.01   0.98 0.01 0.01 0.01
+    <other>       227  0.19   0.80   0:0.80   1:0.02   9:0.02   6:0.01  16:0.01  12:0.01   0.98 0.01 0.01 0.01
+  gain +0.0149; wheel 19/19 below (max +0.0143), seam 7/9 below (max +0.0200), place 9/9 below (max +0.0127), line 4/4 below (max +0.0040); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, clean h3; 42 texts
+  manuscript   11591 words  free 2.9863  gain +0.0466  pooled top place shift 0 (0.76)  [16.3 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.00   0.74   0:0.74   7:0.02   2:0.02  12:0.02  14:0.02  13:0.02   0.97 0.01 0.01 0.01
+    y            4196  0.40   0.86   0:0.86   7:0.02   9:0.01  12:0.01   2:0.01  14:0.01   0.99 0.00 0.01 0.00
+    aiin         1291  0.26   0.61   0:0.61  13:0.04   9:0.03  12:0.03   3:0.03  14:0.03   0.97 0.01 0.01 0.01
+    ar            940  0.31   0.75   0:0.75  16:0.05   8:0.02  12:0.02   3:0.01   9:0.01   0.98 0.01 0.01 0.00
+    l             804  0.38   0.80   0:0.80   9:0.03   2:0.02   7:0.02   1:0.02  12:0.02   0.98 0.01 0.01 0.01
+    al            716  0.25   0.72   0:0.72   2:0.02   7:0.02   9:0.02  15:0.02  12:0.02   0.97 0.01 0.01 0.01
+    ain           696  0.43   0.75   0:0.75   7:0.02   1:0.02   9:0.02  11:0.02  12:0.02   0.98 0.01 0.01 0.01
+    r             445  0.35   0.63   0:0.63   9:0.05   4:0.04  12:0.03   2:0.03  14:0.02   0.98 0.01 0.01 0.01
+    o             338  0.56   0.68   0:0.68   9:0.04   4:0.04   2:0.03   7:0.03  14:0.03   0.97 0.01 0.01 0.01
+    s             246  0.46   0.69   0:0.69  12:0.03   9:0.02   7:0.02   4:0.02   3:0.02   0.98 0.01 0.01 0.01
+    air           222  0.35   0.67   0:0.67   9:0.03   4:0.03  12:0.03  15:0.03   2:0.02   0.97 0.01 0.01 0.01
+    d             161  0.36   0.78   0:0.78   9:0.02   4:0.02  14:0.02  12:0.02   7:0.02   0.98 0.01 0.01 0.00
+    am             61  0.33   0.75   0:0.75   9:0.02  12:0.02   7:0.02   2:0.02  14:0.02   0.98 0.01 0.01 0.01
+    <other>       266  0.36   0.66   0:0.66  13:0.03   8:0.03  15:0.03  12:0.03   9:0.02   0.97 0.01 0.01 0.01
+  gain +0.0466; wheel 19/19 below (max +0.0441), seam 9/9 below (max +0.0390), place 9/9 below (max +0.0350), line 4/4 below (max +0.0016); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 5 8 15 16
+
+M2 states 68, loose h1; 42 texts
+  manuscript   12153 words  free 2.5711  gain +0.0053  pooled top place shift 0 (0.77)  [71.8 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1985  0.10   0.61   0:0.61  12:0.03   5:0.03  13:0.03   9:0.03   4:0.03   0.95 0.02 0.01 0.02
+    y            2605  0.21   0.82   0:0.82   6:0.01  16:0.01  12:0.01  13:0.01   7:0.01   0.99 0.00 0.00 0.00
+    l            1840  0.25   0.81   0:0.81   5:0.02   3:0.01   2:0.01  14:0.01   7:0.01   0.99 0.00 0.00 0.00
+    r            1229  0.26   0.82   0:0.82   6:0.01   3:0.01   9:0.01   7:0.01  13:0.01   0.99 0.01 0.00 0.00
+    aiin          929  0.22   0.83   0:0.83   6:0.01   9:0.01   7:0.01  16:0.01   8:0.01   0.99 0.00 0.00 0.00
+    o             871  0.10   0.44   0:0.44   6:0.07  16:0.06   9:0.06   7:0.05   8:0.04   0.97 0.01 0.01 0.01
+    s             399  0.23   0.76   0:0.76   4:0.02   9:0.02   7:0.02  13:0.02  12:0.02   0.98 0.01 0.01 0.01
+    ar            362  0.20   0.76   0:0.76  16:0.02   6:0.02  13:0.02  12:0.02   8:0.02   0.98 0.01 0.01 0.01
+    ee            344  0.23   0.77   0:0.77   7:0.02   4:0.02  12:0.02   3:0.02   8:0.02   0.98 0.01 0.01 0.01
+    al            260  0.20   0.76   0:0.76   6:0.02  16:0.02   9:0.02   7:0.02   8:0.02   0.98 0.01 0.01 0.00
+    e             236  0.22   0.80   0:0.80   6:0.02  16:0.02   7:0.01   9:0.01   8:0.01   0.99 0.01 0.00 0.00
+    d             228  0.19   0.75   0:0.75  14:0.02  13:0.02   9:0.02   6:0.02  12:0.02   0.98 0.01 0.01 0.01
+    ain           156  0.21   0.76   0:0.76   6:0.02   7:0.02  16:0.02  12:0.02   9:0.02   0.98 0.01 0.01 0.00
+    n             124  0.22   0.78   0:0.78   6:0.02  16:0.02   9:0.02   7:0.02   8:0.02   0.98 0.01 0.01 0.01
+    dee/ede/eed/eer/ees/ere/ese/ree/see    101  0.22   0.78   0:0.78  16:0.02   6:0.02   7:0.02   9:0.02  12:0.01   0.98 0.01 0.00 0.00
+    air            73  0.21   0.77   0:0.77   6:0.02  16:0.02   9:0.02   7:0.02  12:0.02   0.98 0.01 0.01 0.01
+    m              65  0.22   0.77   0:0.77   6:0.02  16:0.02   9:0.02   7:0.02   8:0.02   0.98 0.01 0.01 0.00
+    am             63  0.21   0.75   0:0.75   6:0.02  16:0.02   9:0.02   7:0.02   8:0.02   0.98 0.01 0.01 0.01
+    t              62  0.20   0.79   0:0.79   6:0.02  16:0.02   9:0.02   7:0.02  12:0.01   0.99 0.01 0.00 0.00
+    <other>       221  0.22   0.75   0:0.75   7:0.02  16:0.02   6:0.02  12:0.02   9:0.02   0.98 0.01 0.01 0.01
+  gain +0.0053; wheel 7/19 below (max +0.0072), seam 4/9 below (max +0.0060), place 9/9 below (max +0.0042), line 4/4 below (max +0.0016); not above (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, loose h2; 42 texts
+  manuscript   13126 words  free 2.8122  gain +0.0098  pooled top place shift 0 (0.85)  [20.7 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.04   0.62   0:0.62   9:0.03  13:0.03  12:0.03   4:0.03   5:0.03   0.96 0.01 0.01 0.02
+    y            4601  0.15   0.83   0:0.83   9:0.02   8:0.02   7:0.01  12:0.01  16:0.01   0.98 0.01 0.01 0.00
+    l            1987  0.28   0.84   0:0.84   9:0.02  12:0.01   8:0.01   2:0.01  16:0.01   0.98 0.01 0.01 0.01
+    ar            848  0.25   0.88   0:0.88   9:0.01   8:0.01   3:0.01   7:0.01  13:0.01   0.99 0.00 0.01 0.00
+    aiin          819  0.20   0.92   0:0.92   8:0.01   9:0.01  12:0.01   5:0.01  14:0.01   0.99 0.00 0.00 0.00
+    al            656  0.18   0.85   0:0.85   8:0.01   9:0.01  16:0.01   7:0.01  12:0.01   0.98 0.01 0.01 0.01
+    r             633  0.31   0.86   0:0.86   9:0.01   8:0.01   5:0.01  13:0.01   3:0.01   0.98 0.00 0.01 0.00
+    ain           541  0.30   0.85   0:0.85   9:0.01   8:0.01  12:0.01   7:0.01  16:0.01   0.98 0.01 0.01 0.01
+    e             521  0.18   0.87   0:0.87   8:0.01   9:0.01   7:0.01   2:0.01  16:0.01   0.99 0.00 0.01 0.00
+    s             232  0.29   0.81   0:0.81   1:0.03   9:0.02  12:0.02   8:0.01   7:0.01   0.97 0.01 0.01 0.01
+    d             217  0.23   0.82   0:0.82  14:0.05   9:0.02  12:0.01   8:0.01   7:0.01   0.98 0.00 0.01 0.00
+    o             200  0.19   0.79   0:0.79   9:0.02   8:0.02   7:0.02  12:0.02   2:0.02   0.98 0.01 0.01 0.01
+    air            96  0.22   0.86   0:0.86   9:0.01   8:0.01  12:0.01   7:0.01  14:0.01   0.98 0.00 0.01 0.00
+    ee             89  0.20   0.82   0:0.82   8:0.02   9:0.01   7:0.01  12:0.01  16:0.01   0.98 0.01 0.01 0.01
+    <other>       293  0.26   0.82   0:0.82   8:0.01  12:0.01   9:0.01   7:0.01  16:0.01   0.98 0.01 0.01 0.01
+  gain +0.0098; wheel 15/19 below (max +0.0230), seam 5/9 below (max +0.0362), place 9/9 below (max +0.0095), line 4/4 below (max +0.0022); not above (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 11
+
+M2 states 68, loose h3; 42 texts
+  manuscript   14774 words  free 2.9402  gain +0.0346  pooled top place shift 12 (0.76)  [42.5 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.01   0.02  12:0.74   0:0.02   7:0.02   2:0.02  14:0.02  10:0.02   0.98 0.01 0.01 0.01
+    y            4231  0.20   0.02  12:0.82   5:0.02   7:0.02   0:0.02  14:0.02   2:0.01   0.98 0.00 0.01 0.01
+    l            1871  0.31   0.02  12:0.81   5:0.03   7:0.02   2:0.02  14:0.02   0:0.02   0.98 0.01 0.01 0.01
+    aiin         1303  0.42   0.02  12:0.71   5:0.03  10:0.03  15:0.03   0:0.02   3:0.02   0.98 0.01 0.01 0.01
+    ar           1064  0.58   0.04  12:0.66   0:0.04  16:0.03   5:0.03   7:0.03   8:0.03   0.98 0.01 0.01 0.01
+    al            969  0.23   0.02  12:0.73   5:0.03   0:0.02  10:0.02  15:0.02   7:0.02   0.97 0.01 0.01 0.01
+    ain           700  0.49   0.02  12:0.76   5:0.03   0:0.02   7:0.02  10:0.02  15:0.02   0.98 0.01 0.01 0.01
+    r             662  0.49   0.01  12:0.67   5:0.08  10:0.03   6:0.02   3:0.02   7:0.02   0.98 0.01 0.01 0.01
+    e             619  0.16   0.02  12:0.66  15:0.04   3:0.04  10:0.04   5:0.03   8:0.02   0.98 0.00 0.01 0.01
+    o             560  0.08   0.01  12:0.71   2:0.03   7:0.03   5:0.03  14:0.02   3:0.02   0.98 0.01 0.01 0.01
+    d             380  0.50   0.02  12:0.77   5:0.03   0:0.02  10:0.02   7:0.02  15:0.02   0.98 0.01 0.01 0.01
+    s             269  0.41   0.02  12:0.75   5:0.03   7:0.02   0:0.02  10:0.02   3:0.02   0.98 0.01 0.01 0.01
+    air           256  0.38   0.02  12:0.77   5:0.02   0:0.02   7:0.02  10:0.02  15:0.02   0.98 0.01 0.01 0.01
+    ee            215  0.19   0.02  12:0.67   5:0.03   8:0.03  15:0.03   3:0.03  10:0.03   0.98 0.01 0.01 0.01
+    am             70  0.30   0.02  12:0.75   5:0.03  10:0.02  15:0.02   7:0.02   0:0.02   0.98 0.01 0.01 0.01
+    dee/ede/eed/eer/ees/ere/ese/ree/see     63  0.26   0.02  12:0.72   5:0.03  15:0.03  10:0.02   3:0.02   7:0.02   0.98 0.01 0.01 0.01
+    <other>       333  0.36   0.02  12:0.70  13:0.04  15:0.03   5:0.03   0:0.02   3:0.02   0.95 0.01 0.03 0.01
+  gain +0.0346; wheel 14/19 below (max +0.0466), seam 9/9 below (max +0.0304), place 9/9 below (max +0.0218), line 4/4 below (max +0.0011); not above (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 1 2 3 8 8 9 10 12 12 16 16
+
+M2 states 68, standing h1; 42 texts
+  manuscript   11497 words  free 2.6202  gain +0.0106  pooled top place shift 0 (0.78)  [66.1 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1985  0.08   0.65   0:0.65  16:0.03   1:0.03  13:0.03  12:0.03   6:0.02   0.96 0.01 0.01 0.02
+    y            2701  0.23   0.84   0:0.84   5:0.01  12:0.01   6:0.01  13:0.01   2:0.01   0.99 0.00 0.00 0.00
+    l            1728  0.29   0.83   0:0.83   6:0.01  13:0.01   4:0.01   2:0.01  16:0.01   0.99 0.00 0.00 0.00
+    r            1198  0.23   0.83   0:0.83   6:0.02  13:0.01  12:0.01   3:0.01   5:0.01   0.99 0.01 0.00 0.00
+    aiin          931  0.21   0.85   0:0.85   6:0.01   4:0.01  16:0.01   5:0.01  13:0.01   0.99 0.00 0.00 0.00
+    o             837  0.09   0.42   0:0.42   6:0.07  16:0.05   4:0.05   9:0.05   7:0.05   0.97 0.01 0.01 0.01
+    s             421  0.21   0.76   0:0.76   4:0.02  13:0.02  11:0.02   1:0.02  12:0.02   0.98 0.01 0.01 0.01
+    ar            361  0.17   0.80   0:0.80  16:0.02   6:0.02   7:0.01  13:0.01   1:0.01   0.98 0.01 0.01 0.01
+    al            265  0.23   0.77   0:0.77   6:0.02   4:0.02   7:0.02  12:0.02  14:0.02   0.98 0.01 0.01 0.01
+    ain           158  0.21   0.77   0:0.77   6:0.02   5:0.02  12:0.02  16:0.02   3:0.02   0.98 0.01 0.01 0.00
+    d             155  0.21   0.78   0:0.78   6:0.02   4:0.02   1:0.02  16:0.02   5:0.01   0.98 0.01 0.01 0.01
+    n             124  0.23   0.79   0:0.79   6:0.02  16:0.02   5:0.01   1:0.01  12:0.01   0.99 0.00 0.00 0.00
+    e              81  0.22   0.79   0:0.79   6:0.02   4:0.02  16:0.02  12:0.01   7:0.01   0.99 0.01 0.00 0.00
+    k              81  0.21   0.80   0:0.80   6:0.02  12:0.02   4:0.02  16:0.01   7:0.01   0.99 0.01 0.00 0.00
+    t              80  0.22   0.79   0:0.79   6:0.02   4:0.02  12:0.01  16:0.01   7:0.01   0.99 0.01 0.00 0.00
+    ee             73  0.22   0.77   0:0.77   6:0.02   4:0.02   7:0.02  12:0.02  16:0.02   0.98 0.01 0.01 0.01
+    air            70  0.21   0.78   0:0.78   6:0.02  16:0.02  12:0.02   4:0.02   7:0.01   0.98 0.01 0.00 0.00
+    m              63  0.22   0.79   0:0.79   6:0.02   4:0.02  16:0.02  12:0.02   9:0.01   0.98 0.01 0.00 0.00
+    am             62  0.22   0.77   0:0.77   6:0.02  16:0.02   4:0.02  12:0.02   7:0.02   0.98 0.01 0.01 0.00
+    <other>       123  0.21   0.75   0:0.75   6:0.02  16:0.02   7:0.02   4:0.02  12:0.02   0.98 0.01 0.01 0.00
+  gain +0.0106; wheel 9/19 below (max +0.0130), seam 9/9 below (max +0.0076), place 9/9 below (max +0.0079), line 4/4 below (max +0.0034); not above (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, standing h2; 42 texts
+  manuscript   11849 words  free 2.8553  gain +0.0134  pooled top place shift 0 (0.83)  [38.3 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1393  0.04   0.60   0:0.60   5:0.03  13:0.03   4:0.03   1:0.03   9:0.03   0.95 0.02 0.02 0.02
+    y            4684  0.19   0.83   0:0.83   9:0.02   7:0.01   2:0.01  16:0.01   8:0.01   0.98 0.00 0.01 0.00
+    l            1299  0.25   0.84   0:0.84   9:0.02   7:0.01   2:0.01  16:0.01   1:0.01   0.98 0.00 0.01 0.01
+    ar            845  0.24   0.87   0:0.87   9:0.01   8:0.01  13:0.01   5:0.01   7:0.01   0.98 0.00 0.01 0.01
+    aiin          821  0.17   0.90   0:0.90   1:0.01   9:0.01   5:0.01  13:0.01   7:0.01   0.99 0.00 0.01 0.00
+    al            657  0.17   0.80   0:0.80   7:0.02   2:0.02   9:0.02   8:0.02  16:0.01   0.98 0.01 0.01 0.01
+    ain           541  0.29   0.85   0:0.85   9:0.01   1:0.01   7:0.01  12:0.01   8:0.01   0.98 0.01 0.01 0.01
+    r             541  0.30   0.83   0:0.83   9:0.02   1:0.02   2:0.01   8:0.01   5:0.01   0.98 0.01 0.01 0.01
+    s             239  0.32   0.76   0:0.76   1:0.04   9:0.02   7:0.02  12:0.02   2:0.02   0.97 0.02 0.01 0.01
+    o             171  0.21   0.79   0:0.79   9:0.02   7:0.02   2:0.02   1:0.01  16:0.01   0.98 0.01 0.01 0.01
+    d             157  0.22   0.83   0:0.83   9:0.02   1:0.01  14:0.01   5:0.01   7:0.01   0.98 0.00 0.01 0.00
+    e             115  0.19   0.82   0:0.82   9:0.02   7:0.01   2:0.01  16:0.01   8:0.01   0.98 0.01 0.01 0.01
+    air           100  0.21   0.85   0:0.85   9:0.01   7:0.01   2:0.01   1:0.01   8:0.01   0.98 0.00 0.01 0.00
+    <other>       286  0.20   0.80   0:0.80   1:0.02   9:0.02  12:0.02  16:0.01   7:0.01   0.98 0.01 0.01 0.01
+  gain +0.0134; wheel 19/19 below (max +0.0130), seam 6/9 below (max +0.0192), place 9/9 below (max +0.0106), line 4/4 below (max +0.0034); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, standing h3; 42 texts
+  manuscript   13236 words  free 2.9702  gain +0.0416  pooled top place shift 7 (0.75)  [40.8 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.01   0.01   7:0.78   2:0.02  14:0.02   9:0.02   4:0.02   3:0.01   0.97 0.01 0.01 0.01
+    y            4304  0.17   0.02   7:0.82   0:0.02   2:0.02  12:0.02  10:0.01   5:0.01   0.99 0.00 0.00 0.00
+    aiin         1304  0.47   0.02   7:0.63  13:0.04  12:0.04  10:0.03   3:0.03   0:0.02   0.98 0.01 0.01 0.01
+    l            1246  0.34   0.02   7:0.77   0:0.02   3:0.02  10:0.02  12:0.02   5:0.02   0.99 0.00 0.00 0.01
+    ar           1062  0.55   0.04   7:0.72   0:0.04   8:0.02   3:0.02  10:0.02  16:0.02   0.98 0.00 0.01 0.01
+    al            965  0.22   0.03   7:0.71   0:0.03   5:0.02  10:0.02  13:0.02   3:0.02   0.98 0.01 0.01 0.01
+    ain           705  0.50   0.05   7:0.73   0:0.05  10:0.02  12:0.02   3:0.02  13:0.02   0.99 0.00 0.00 0.00
+    r             546  0.46   0.02   7:0.70   2:0.04  10:0.03   3:0.03   0:0.02   5:0.02   0.98 0.00 0.01 0.01
+    o             515  0.10   0.02   7:0.64  12:0.03  10:0.03   2:0.03   9:0.03   6:0.03   0.97 0.01 0.02 0.01
+    s             275  0.43   0.03   7:0.72   0:0.03  12:0.03  10:0.02   3:0.02   2:0.02   0.98 0.01 0.01 0.01
+    air           256  0.41   0.03   7:0.71   3:0.03   0:0.03  10:0.02  12:0.02  11:0.02   0.98 0.00 0.01 0.00
+    d             218  0.33   0.03   7:0.73  10:0.03   0:0.03   3:0.02   5:0.02  12:0.02   0.98 0.00 0.01 0.00
+    e             156  0.23   0.03   7:0.68  13:0.03   3:0.03  10:0.03   0:0.03   2:0.02   0.98 0.00 0.01 0.01
+    k              85  0.33   0.03   7:0.76   0:0.03  10:0.02  12:0.02   2:0.02   3:0.02   0.99 0.00 0.01 0.00
+    am             68  0.29   0.03   7:0.73   0:0.03  10:0.02   3:0.02  12:0.02   2:0.02   0.98 0.00 0.01 0.00
+    <other>       322  0.33   0.03   7:0.65  15:0.06  13:0.03  12:0.03   0:0.03   3:0.02   0.98 0.01 0.01 0.01
+  gain +0.0416; wheel 19/19 below (max +0.0337), seam 9/9 below (max +0.0320), place 9/9 below (max +0.0266), line 4/4 below (max +0.0004); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 1 1 2 2 3 7 8 9 10 12 15 16 16
+
+M2 states 68, written h1; 42 texts
+  manuscript   10481 words  free 2.6022  gain +0.0248  pooled top place shift 0 (0.81)  [57.8 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1998  0.07   0.74   0:0.74   2:0.02   5:0.02   7:0.02  12:0.02  16:0.02   0.96 0.01 0.01 0.01
+    y            2632  0.28   0.87   0:0.87  12:0.01   5:0.01   2:0.01   6:0.01  14:0.01   0.99 0.00 0.00 0.00
+    l            1494  0.37   0.86   0:0.86   6:0.01   2:0.01  16:0.01   5:0.01   7:0.01   0.99 0.00 0.00 0.00
+    r            1105  0.34   0.85   0:0.85  12:0.02  13:0.01   6:0.01   1:0.01  16:0.01   0.99 0.00 0.00 0.00
+    aiin          939  0.23   0.89   0:0.89   6:0.01  16:0.01   4:0.01   7:0.01  12:0.01   0.99 0.00 0.00 0.00
+    o             571  0.08   0.32   0:0.32   6:0.18   4:0.10  16:0.07   9:0.06   7:0.05   0.98 0.00 0.01 0.01
+    s             388  0.23   0.79   0:0.79   4:0.03  11:0.02  13:0.02   6:0.02  14:0.02   0.99 0.00 0.01 0.00
+    ar            333  0.26   0.81   0:0.81  16:0.02   6:0.02   4:0.01   7:0.01  12:0.01   0.98 0.01 0.00 0.01
+    al            207  0.24   0.82   0:0.82   6:0.02   4:0.02   9:0.01  16:0.01  14:0.01   0.99 0.00 0.00 0.00
+    ain           159  0.26   0.76   0:0.76   6:0.03   5:0.03  12:0.02  16:0.02   7:0.02   0.99 0.00 0.00 0.00
+    n             128  0.31   0.81   0:0.81   6:0.02  16:0.02   4:0.02   7:0.01   1:0.01   0.99 0.00 0.00 0.00
+    d             112  0.25   0.83   0:0.83   6:0.02   4:0.02  16:0.01   7:0.01  14:0.01   0.99 0.00 0.00 0.00
+    m              72  0.27   0.81   0:0.81   6:0.02   4:0.02  16:0.02   9:0.01   7:0.01   0.99 0.00 0.00 0.00
+    air            62  0.27   0.81   0:0.81   6:0.03  16:0.02   4:0.02  12:0.01   7:0.01   0.99 0.00 0.00 0.00
+    am             61  0.28   0.80   0:0.80   6:0.03   4:0.02  16:0.02   7:0.01  12:0.01   0.99 0.00 0.00 0.00
+    <other>       220  0.25   0.80   0:0.80   6:0.03  16:0.02   7:0.02   4:0.02  12:0.01   0.99 0.00 0.00 0.00
+  gain +0.0248; wheel 11/19 below (max +0.0287), seam 9/9 below (max +0.0192), place 9/9 below (max +0.0102), line 4/4 below (max +0.0051); not above (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+
+M2 states 68, written h2; 42 texts
+  manuscript   10806 words  free 2.8390  gain +0.0717  pooled top place shift 7 (0.70)  [38.2 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1395  0.01   0.02   7:0.74   0:0.02   9:0.02  16:0.02   6:0.02  14:0.02   0.98 0.01 0.00 0.01
+    y            4629  0.08   0.03   7:0.72   0:0.03  10:0.02   3:0.02   2:0.02   9:0.02   0.99 0.00 0.00 0.00
+    l             907  0.37   0.03   7:0.69   2:0.03   0:0.03  10:0.03  12:0.02   3:0.02   0.99 0.00 0.00 0.01
+    aiin          825  0.45   0.05   7:0.64  10:0.05   0:0.05  13:0.03  15:0.02   3:0.02   0.98 0.00 0.00 0.01
+    ar            776  0.59   0.03   7:0.69   0:0.03   3:0.03  10:0.03  16:0.03   2:0.02   0.98 0.00 0.01 0.01
+    ain           536  0.50   0.04   7:0.69   0:0.04  10:0.03  12:0.02   2:0.02   3:0.02   0.99 0.00 0.00 0.01
+    al            509  0.24   0.03   7:0.66  10:0.04   0:0.03   3:0.03   2:0.02  15:0.02   0.98 0.01 0.01 0.01
+    r             462  0.61   0.02   7:0.70  10:0.03   0:0.02   3:0.02  14:0.02  12:0.02   0.98 0.00 0.00 0.01
+    s             219  0.45   0.03   7:0.68   3:0.03  10:0.03   0:0.03   4:0.02   2:0.02   0.99 0.00 0.00 0.01
+    d             117  0.34   0.03   7:0.71  10:0.03   0:0.03   3:0.02   2:0.02  12:0.02   0.99 0.00 0.00 0.00
+    o             106  0.20   0.03   7:0.68  10:0.03   0:0.03   3:0.03   2:0.03   9:0.03   0.98 0.01 0.01 0.01
+    air            87  0.40   0.03   7:0.66  10:0.04   0:0.03   3:0.02   8:0.02   2:0.02   0.98 0.00 0.01 0.01
+    <other>       238  0.30   0.04   7:0.66   0:0.04  10:0.03  13:0.03  12:0.03   3:0.02   0.98 0.00 0.01 0.01
+  gain +0.0717; wheel 19/19 below (max +0.0590), seam 9/9 below (max +0.0583), place 9/9 below (max +0.0424), line 4/4 below (max +0.0044); ABOVE (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 0 0 0 0 0 0 0 1 1 2 2 3 8 11 12 15
+
+M2 states 68, written h3; 42 texts
+  manuscript   11703 words  free 2.9486  gain +0.0834  pooled top place shift 7 (0.73)  [28.7 s]
+    row             n  jump  stand  top place shifts (share of walking)   quarters of the top shift
+    <line>       1209  0.00   0.01   7:0.86   2:0.02   9:0.01  14:0.01   4:0.01  16:0.01   0.98 0.01 0.01 0.00
+    y            4262  0.22   0.03   7:0.77  10:0.03   0:0.03  12:0.02   2:0.02   3:0.02   0.99 0.00 0.00 0.00
+    aiin         1299  0.49   0.02   7:0.65  10:0.05  13:0.04   3:0.03   0:0.02   6:0.02   0.98 0.01 0.01 0.01
+    ar            951  0.63   0.03   7:0.71   0:0.03  16:0.03  10:0.03   8:0.03   3:0.02   0.98 0.01 0.01 0.01
+    l             805  0.32   0.03   7:0.75  10:0.04   0:0.03   2:0.02   3:0.02  12:0.02   0.98 0.01 0.00 0.01
+    al            719  0.28   0.05   7:0.67   0:0.05  10:0.05   6:0.03   3:0.02  13:0.02   0.98 0.00 0.01 0.01
+    ain           700  0.57   0.05   7:0.74   0:0.05  10:0.03   3:0.02   4:0.02  12:0.02   0.99 0.00 0.00 0.00
+    r             449  0.48   0.02   7:0.76  10:0.03   2:0.02   0:0.02   3:0.02   9:0.02   0.98 0.01 0.00 0.01
+    o             338  0.14   0.03   7:0.62   4:0.09   2:0.05   9:0.03   0:0.03  14:0.03   0.98 0.01 0.01 0.01
+    s             246  0.52   0.03   7:0.72  10:0.03  12:0.03   0:0.03   3:0.02   4:0.02   0.98 0.01 0.01 0.01
+    air           223  0.46   0.03   7:0.68  10:0.04   3:0.04   0:0.03   1:0.02   6:0.02   0.98 0.01 0.01 0.01
+    d             161  0.34   0.05   7:0.67  10:0.07   0:0.05   5:0.03   3:0.02  14:0.02   0.98 0.01 0.01 0.00
+    am             61  0.35   0.03   7:0.70  10:0.05   0:0.03   3:0.02   2:0.02   1:0.02   0.98 0.01 0.01 0.00
+    <other>       280  0.44   0.03   7:0.66  15:0.06   0:0.03  10:0.03  13:0.02  14:0.02   0.98 0.01 0.01 0.01
+  gain +0.0834; wheel 18/19 below (max +0.0860), seam 9/9 below (max +0.0721), place 9/9 below (max +0.0653), line 4/4 below (max +0.0008); not above (wheel)
+  pooled top place shift of the shuffled wheels: 0 0 0 1 1 1 2 2 3 3 7 9 9 11 12 15 15 16 16
+
+M3a states 17, bucket h1; 42 texts
+  manuscript   10330 words  free 13.6571  gain +0.7557  pooled top place shift 1 (0.53)  [261.1 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     33592  0.49   0.00   1:0.56   3:0.20   6:0.11  10:0.10   7:0.01   8:0.01
+    <word>       8345  0.71   0.01   1:0.32  14:0.15  16:0.15   3:0.10  12:0.07   8:0.04
+  gain +0.7557; wheel 3/19 below (max +1.0219), seam 9/9 below (max +0.7557), place 9/9 below (max +0.7453), line 3/4 below (max +0.7579); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 1 1 2 2 4 5 6 6 7 8 9 9 11 12 13 13 13 14
+
+M3a states 17, bucket h2; 42 texts
+  manuscript   10633 words  free 14.6698  gain +0.9696  pooled top place shift 6 (0.36)  [225.6 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     36855  0.13   0.00   6:0.36   1:0.23  10:0.22   3:0.10   5:0.07   8:0.01
+    <word>       9240  0.91   0.00   6:0.42   5:0.28   4:0.17  14:0.04   9:0.03   7:0.01
+  gain +0.9696; wheel 10/19 below (max +1.2541), seam 9/9 below (max +0.9674), place 9/9 below (max +0.9647), line 4/4 below (max +0.9610); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 2 3 4 4 6 6 7 8 8 9 10 11 12 12 13 13 16 16
+
+M3a states 17, bucket h3; 42 texts
+  manuscript   11856 words  free 14.4833  gain +0.8294  pooled top place shift 6 (0.45)  [562.9 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     39801  0.17   0.00   6:0.45  10:0.27   1:0.12   3:0.08   5:0.05   8:0.01
+    <word>      10647  0.95   0.01   6:0.56   5:0.26   1:0.03   4:0.03   9:0.02   7:0.02
+  gain +0.8294; wheel 18/19 below (max +0.8944), seam 9/9 below (max +0.8275), place 9/9 below (max +0.8265), line 4/4 below (max +0.8220); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 2 2 3 5 6 6 6 7 8 8 9 11 12 13 13 14 15 16 16
+
+M3a states 17, careful h1; 42 texts
+  manuscript   11630 words  free 12.1310  gain +0.6770  pooled top place shift 1 (0.56)  [198.2 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     32293  0.48   0.00   1:0.60   3:0.19   6:0.10  10:0.09   7:0.01   8:0.01
+    <word>       9645  0.72   0.01   1:0.33  16:0.15  14:0.13   3:0.12  12:0.07  10:0.06
+  gain +0.6770; wheel 3/19 below (max +0.9396), seam 9/9 below (max +0.6706), place 9/9 below (max +0.6594), line 4/4 below (max +0.6572); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 1 1 2 2 4 5 6 6 7 8 9 9 11 12 13 13 13 14
+
+M3a states 17, careful h2; 42 texts
+  manuscript   12693 words  free 12.2890  gain +0.9350  pooled top place shift 6 (0.39)  [215.6 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     34795  0.09   0.00   6:0.41   1:0.25  10:0.22   3:0.10   8:0.01   5:0.01
+    <word>      11300  0.88   0.00   5:0.75   6:0.06   9:0.06  14:0.04   4:0.03   7:0.03
+  gain +0.9350; wheel 13/19 below (max +1.1459), seam 9/9 below (max +0.9224), place 9/9 below (max +0.9200), line 4/4 below (max +0.9167); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 2 3 4 4 6 6 7 8 8 9 10 11 12 12 13 13 16 16
+
+M3a states 17, careful h3; 42 texts
+  manuscript   14160 words  free 12.1267  gain +0.7989  pooled top place shift 6 (0.43)  [534.5 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     37497  0.18   0.00   6:0.44  10:0.29   1:0.14   3:0.08   5:0.02   8:0.02
+    <word>      12951  0.87   0.00   5:0.74   6:0.16   9:0.04   1:0.02   7:0.02   4:0.01
+  gain +0.7989; wheel 19/19 below (max +0.7559), seam 9/9 below (max +0.7794), place 9/9 below (max +0.7789), line 4/4 below (max +0.7746); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 2 2 3 5 6 6 6 6 7 8 8 9 11 12 13 13 14 15 16
+
+M3a states 17, clean h1; 42 texts
+  manuscript   10246 words  free 13.7696  gain +0.7526  pooled top place shift 1 (0.54)  [153.2 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     33677  0.50   0.00   1:0.57   3:0.19   6:0.10  10:0.10   7:0.01   2:0.01
+    <word>       8261  0.70   0.01   1:0.32  14:0.19  16:0.15   3:0.13  12:0.06   8:0.04
+  gain +0.7526; wheel 5/19 below (max +1.0208), seam 9/9 below (max +0.7493), place 9/9 below (max +0.7334), line 4/4 below (max +0.7404); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 1 1 2 2 4 5 6 6 7 8 9 9 11 12 13 13 13 14
+
+M3a states 17, clean h2; 42 texts
+  manuscript   10711 words  free 14.5630  gain +0.9880  pooled top place shift 6 (0.37)  [311.1 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     36777  0.12   0.00   6:0.37   1:0.23  10:0.22   3:0.09   5:0.07   8:0.01
+    <word>       9318  0.94   0.00   5:0.39   6:0.32   4:0.12  14:0.05   9:0.03   7:0.01
+  gain +0.9880; wheel 11/19 below (max +1.2558), seam 9/9 below (max +0.9867), place 9/9 below (max +0.9858), line 4/4 below (max +0.9818); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 2 3 4 4 6 6 7 8 8 9 10 11 12 12 13 13 16 16
+
+M3a states 17, clean h3; 42 texts
+  manuscript   11591 words  free 14.8144  gain +0.8676  pooled top place shift 6 (0.43)  [173.2 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     40066  0.18   0.00   6:0.43  10:0.27   1:0.12   3:0.08   5:0.08   8:0.01
+    <word>      10382  0.94   0.01   6:0.51   1:0.18   5:0.16   4:0.03   7:0.03   9:0.02
+  gain +0.8676; wheel 18/19 below (max +0.9129), seam 8/9 below (max +0.8717), place 9/9 below (max +0.8637), line 4/4 below (max +0.8391); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 2 2 3 5 6 6 6 7 8 8 9 11 12 13 13 14 15 16 16
+
+M3a states 17, loose h1; 42 texts
+  manuscript   12153 words  free 11.6090  gain +0.6616  pooled top place shift 1 (0.51)  [223.6 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     31770  0.47   0.00   1:0.54   3:0.21   6:0.12  10:0.10   7:0.01   8:0.01
+    <word>      10168  0.71   0.01   1:0.34   2:0.16  14:0.10  16:0.09   3:0.08  12:0.08
+  gain +0.6616; wheel 3/19 below (max +0.9064), seam 9/9 below (max +0.6550), place 9/9 below (max +0.6499), line 4/4 below (max +0.6502); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 1 1 2 2 4 5 6 7 8 8 9 9 11 12 13 13 13 14
+
+M3a states 17, loose h2; 42 texts
+  manuscript   13126 words  free 11.8836  gain +0.9128  pooled top place shift 6 (0.41)  [85.5 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     34362  0.08   0.00   6:0.43   1:0.24  10:0.22   3:0.09   8:0.01   7:0.00
+    <word>      11733  0.89   0.00   5:0.75   4:0.07  14:0.06   6:0.04   9:0.03   7:0.02
+  gain +0.9128; wheel 13/19 below (max +1.1030), seam 9/9 below (max +0.9054), place 9/9 below (max +0.9040), line 4/4 below (max +0.9004); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 2 2 3 4 6 6 7 8 8 9 10 11 12 12 13 13 16 16
+
+M3a states 17, loose h3; 42 texts
+  manuscript   14774 words  free 11.6228  gain +0.7914  pooled top place shift 6 (0.45)  [168.0 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     36883  0.15   0.00   6:0.46  10:0.29   1:0.13   3:0.08   8:0.02   5:0.01
+    <word>      13565  0.89   0.00   5:0.81   6:0.07   7:0.03   9:0.02   4:0.02   1:0.02
+  gain +0.7914; wheel 19/19 below (max +0.7353), seam 9/9 below (max +0.7796), place 9/9 below (max +0.7798), line 4/4 below (max +0.7770); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 2 2 3 5 6 6 6 6 7 8 8 9 10 11 12 13 13 15 16
+
+M3a states 17, standing h1; 42 texts
+  manuscript   11497 words  free 12.2714  gain +0.6982  pooled top place shift 1 (0.54)  [153.4 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     32426  0.48   0.00   1:0.57   3:0.19   6:0.11  10:0.10   7:0.01   8:0.01
+    <word>       9512  0.73   0.01   1:0.32  14:0.15  16:0.14   3:0.10  12:0.07   2:0.05
+  gain +0.6982; wheel 3/19 below (max +0.9589), seam 9/9 below (max +0.6922), place 9/9 below (max +0.6860), line 4/4 below (max +0.6855); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 1 1 2 2 4 5 6 6 7 8 9 9 11 12 13 13 13 14
+
+M3a states 17, standing h2; 42 texts
+  manuscript   11849 words  free 13.1643  gain +0.9313  pooled top place shift 6 (0.37)  [166.2 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     35639  0.10   0.00   6:0.38   1:0.23  10:0.22   3:0.09   5:0.05   8:0.01
+    <word>      10456  0.93   0.00   5:0.60   6:0.17   4:0.08  14:0.04   9:0.03   7:0.03
+  gain +0.9313; wheel 11/19 below (max +1.1814), seam 9/9 below (max +0.9279), place 9/9 below (max +0.9268), line 4/4 below (max +0.9237); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 2 3 4 4 6 6 7 8 8 9 10 11 12 12 13 13 16 16
+
+M3a states 17, standing h3; 42 texts
+  manuscript   13236 words  free 12.9732  gain +0.8216  pooled top place shift 6 (0.42)  [545.2 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     38421  0.16   0.00   6:0.42  10:0.28   1:0.13   3:0.07   5:0.07   8:0.02
+    <word>      12027  0.94   0.01   5:0.57   6:0.27   1:0.05   7:0.02   9:0.02   4:0.02
+  gain +0.8216; wheel 19/19 below (max +0.8143), seam 9/9 below (max +0.8134), place 9/9 below (max +0.8111), line 4/4 below (max +0.7991); ABOVE (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 2 2 3 5 6 6 6 6 7 8 8 9 11 12 13 13 14 15 16
+
+M3a states 17, written h1; 42 texts
+  manuscript   10481 words  free 14.0214  gain +0.7474  pooled top place shift 1 (0.53)  [527.5 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     35061  0.50   0.00   1:0.56   3:0.19   6:0.11  10:0.09   7:0.02   2:0.01
+    <word>       8483  0.67   0.01   1:0.31  14:0.17  16:0.14   3:0.12  12:0.08   8:0.05
+  gain +0.7474; wheel 4/19 below (max +1.0194), seam 9/9 below (max +0.7419), place 9/9 below (max +0.7296), line 4/4 below (max +0.7323); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 1 1 2 2 4 4 5 6 6 6 7 9 9 11 12 13 13 13
+
+M3a states 17, written h2; 42 texts
+  manuscript   10806 words  free 14.7726  gain +0.9737  pooled top place shift 6 (0.37)  [217.5 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     37582  0.12   0.00   6:0.37   1:0.23  10:0.21   3:0.09   5:0.07   8:0.01
+    <word>       9411  0.94   0.00   5:0.37   6:0.32   4:0.14  14:0.05   9:0.04   7:0.01
+  gain +0.9737; wheel 9/19 below (max +1.2473), seam 9/9 below (max +0.9723), place 9/9 below (max +0.9710), line 4/4 below (max +0.9673); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 1 3 4 4 4 6 6 8 8 9 10 11 12 13 13 13 14 16 16
+
+M3a states 17, written h3; 42 texts
+  manuscript   11703 words  free 14.9980  gain +0.8346  pooled top place shift 6 (0.43)  [252.8 s]
+    row             n  jump  stand  top place shifts (share of walking)
+    <glyph>     40944  0.20   0.00   6:0.43  10:0.26   1:0.12   3:0.08   5:0.07   8:0.02
+    <word>      10494  0.93   0.01   6:0.48   1:0.22   5:0.15   4:0.04   7:0.03   9:0.02
+  gain +0.8346; wheel 17/19 below (max +0.9167), seam 8/9 below (max +0.8352), place 9/9 below (max +0.8299), line 4/4 below (max +0.8253); not above (wheel+seam+place)
+  pooled top place shift of the shuffled wheels: 2 2 3 5 6 6 6 6 7 8 8 9 10 11 12 13 13 15 16

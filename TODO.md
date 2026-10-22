@@ -88,7 +88,7 @@ Dál v tomhle pořadí:
 - **Zbylé 4 testy z auditu** ([studie e](docs/studie/e_audit_testu_lamacu.md)); test 2 hotový jako I127.
 - **Otočení per řádek na f66r, v2 a dva zbylé řezy** ([studie c](docs/studie/f66r_c_rotace_per_radek.md); v1 řez 2/3 záporný).
 - **Rosetta (I129) na řezech 23+12 / 23+34** (`f66r_stateful_wheel.py --cuts … --second-turn T`): řez 2/3 plným během 0 zásahů; druhý řez × 68 nastavení, napřed cena jednoho kusu.
-- **Rosetta f66r v kanonu s tolerancí jedné chyby** (`kostra_p4c`, běží): verdikt po doběhnutí; staré čtení dalo 0 (I150, slabé).
+- **Rosetta f66r v kanonu s tolerancí jedné chyby** (`kostra_p4c`, běží): verdikt po doběhnutí; průběžně s nulou chyb nic a zásahy jen s uklouznutým stavem na `copy4proj_above` řezu 34 (I155); staré čtení dalo 0 (I150, slabé).
 - **Pevná tichá písmena**: kontrola patra 3 s tichou sadou samohlásek prošla (I132); zbývá nápis f66r bez samohlásek (`uen mue clef` → `n m clf`) a sady `top<N>`.
 - **Hrubá síla s3b, po prevword:** indikátor + krok skórem s3b (kontrola prošla, I141; úlohy `data/hruba_s3b_indicator_jobs.txt`); kandidát = rank ≥ +0,15 po vyřazení tabulek, pak π-nula, čtení `cap1` i `cap2` a opakování na druhé půlce rukopisu.
 - **Práh pro homofony:** plant s homofony při F 0,8 dává +0,145, těsně pod +0,15 (I143); ověřit na víc programech, než se práh pro rodiny s homofony použije.
@@ -97,11 +97,11 @@ Dál v tomhle pořadí:
 - **Krok po řadě, k = 13** (po I146: krok +1 ne): skrytá poloha bere ve všech rukou k = 13, ale nuly švu a místa v řádku trhají řádek, takže nad nimi získá každé k; změřit k = 13 jen pod nulou, která drží šev i řádek (`scripts/seam_row_step.py`).
 - **Síto strojů, model písaře** (po I152): patro 3 vyřadí všechny stroje gramatiky na `q` na začátku slova a podílu hapaxů; do gramatiky přidat `q-` jako začátek slova a uzavřenější slovník, pak test dosažitelnosti (dosáhne gramatika hodnot rukopisu vůbec?).
 - **Prevring** (I153): kontrola prošla 3 ze 4, rukopis neměří (4 z 1 119 programů); čeká na skóre, které rukopis změří.
-- **Solver s naučeným pohybem** (po I147, `scripts/solver_kolo_motion.py`): modely M1 až M3 běží, verdikt proti zamíchaným kolům a nulám švu a místa.
+- **Čtení zpět jako tvrdá podmínka síta** (I158): ze 23 zasazených strojů síta projde 1; ověřit, že nevyřezává správné stroje s homofony, než se pustí nad celou gramatikou.
 - **Adaptér hrubé síly na programy gramatiky síta**: přeživší síta (patra 1+2, I152) přeložit na programy lamače hrubé síly, ať se hrubá síla pouští jen nad nimi.
 - **Přeměřit závěry na vadném hodnocení nebo čtení** (RemoteFox 21. 10.): seznam s prioritami `data/remeasure_audit_2026-10-21.md` (běží), pak přepočty podle priority 1.
 - **Programy `first1` / `last1` v hrubé síle** (s3, kontrola napřed): písař vezme z položky jen první nebo poslední znak.
-- **Otočení po každém písmenu** (teorie RemoteFoxe) jako pravidlo otáčení hrubé síly, stejnou cestou: kontrola s3, pak rukopis.
+- **Otočení po každém písmenu** (teorie RemoteFoxe) jako pravidlo otáčení hrubé síly, stejnou cestou: kontrola s3, pak rukopis (solver s jedním krokem po znaku slabé, I156).
 - **Kostra, patro 2, míra v3:** `k2c23copy4wholernearest` ne (I144); po doběhnutí zbylých dílů malé mřížky souhrn přes zařízení. „Stands out“ u kroku 0 se švem je shoda s nulovými koly na 3 místa (šum plovoucí čárky): v souhrnu k 0 vynechat z verdiktu, nebo dát ostrý okraj.
 - **Kostra, skupina `word`:** vnitřní kontrola na zasazeném textu nepřečte nic (bity 0, pokrytí 0; `kostra_unwind.py` ř. 203, 222, 420, 451), takže 298 hotových dílů nic nevylučuje; zjistit proč (tvar zasazeného textu proti `Unwinder(align="coverage")`), než se skupina znovu pustí.
 - **Kostra, druhá vlna** (po první vlně _s8, 20. 10.): (1) `data/kostra_p2v2_rest_jobs.txt`: podoba A a skupiny 2, 3, 4, 1 (5 120 úloh; skupinu `word` v něm nechat, dokud nemá kontrolu, která čte); (2) kde něco vystoupí, rozšířit mřížku: kroky 5 až 16 a ostatní, švy s pravděpodobností 0,8 a 0,6, sloučení p/f a r/s (`--folds sent`), q strip jako parametr, 19 nul místo 5; (3) patro 5 (`kostra_anneal`) po opravě skóre v lamac a nové kontrole; (4) patro 1 se jako síto nepoužívá (odřízne ~12 %).

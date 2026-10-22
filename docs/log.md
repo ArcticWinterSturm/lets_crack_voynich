@@ -363,3 +363,20 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - → I153 nerozhodnuto, zaparkováno
 - I75/I81 v kanonu (`data/seam_ring_place_run.txt`): test B průměrné p 0,20 až 0,89, test A 0,13 až 0,99
 - → I154 ne (bez zasazené kontroly)
+
+### 22. 10. 22:20 · Rosetta p4c průběžně, solver pohybu, geometrie řady, čtení zpět, začátek řádku, `q`, popisky a stav (zápis výsledků; Claude)
+
+- Rosetta f66r `kostra_p4c` (`data/kostra_p4c_candidates_run.txt`, checkpointy): 2 082 ze 4 005 dílů (782 sloučených), 3 774 773 konfigurací, skládá 2 778, všechny `k2c34`/`k4c34copy4proj_above*` (176 + 484 + 484 + 718 + 718 + 198); s nulou chyb 0, s jednou chybou bez uklouznutí (`slips` prázdné) 0; kontrola metody: s uklouznutím vzorek 31 ze 40; zařízení 317 až 340 kusů, 30 nulových tabulek p 0,26 až 0,58, součet 0,77
+- → I155 ✖ pro zařízení `copy4proj_above` (stav se nesmí rozhodit); celek běží
+- solver pohybu (`data/solver_kolo_motion_run.txt`, kontrola `data/solver_kolo_motion_check_run.txt`): M1 nad koly + švem + místem 3 z 18 (h1 0, h2 1, h3 2), zisk 0,037 až 0,040, náskok 0,0002 až 0,0024; M2 řádky = sloučená tabulka, nad švem h2 1 ze 6, h3 4 ze 6; M3a h3 3 ze 6, mezera 0,007 až 0,020 při zisku ~0,8, posun 6 0,42 až 0,46; M3b kontrolou neprošel (32 % pohybů)
+- → I156 slabé; poslední jednotka předchozího slova pohyb neřídí
+- geometrie řady (`data/row_shift_geometry_run.txt`): `o` 0, `l` 1, `r` 3, `k` 6, `t` 10; posuny nesou `ol` 90 až 98 %, `or` 91 až 99 %, `ok` 96 až 99 %, `ot` 86 až 96 %; sada {1,3,6,10} z −0,1 až +0,2 proti 19 zamíchaným řadám, rostoucí krok z −1,2 až +1,8 (kontrola +5,4 až +7,0)
+- → I157 vlastnost kola, ne textu
+- čtení zpět (`data/sieve_readback_check_run.txt`, `data/sieve_readback_pilot_run.txt`): kontrola 2 ze 2, planty síta 1 z 23; přeživší pater 1 až 3 13 z 15 ven, patro 1 344 z 381 (90,3 %); aritmetika: 2,42e5 až 3,32e5 strojů, 18,3 až 25,1 dne
+- → I158 řeže silně, ověřit na homofonech
+- začátek řádku (`data/line_start_state_run.txt`): all3 nad švem h1 +0,0045 až +0,0057 (z 3,3 až 4,4), h2 +0,0069 až +0,0081 (z 5,3 až 7,5), h3 +0,0005 až +0,0017 (z 0,4 až 1,5); plant +0,0247
+- → I159 slabé, ruce 1 a 2
+- `q` (`data/q_origin_run.txt`, 5 stránek): prev_end 0,111 bitu p < 0,003, next_unit 0,214 p < 0,003; po `-y` 91 ze 148 slov `q o` proti 103 z 293 `o`; podpis volné předpony mlčí; lexikální plant spouští značku 0,93
+- → I160 `q` není volná předpona, šev přes `q`
+- popisky a stav (`data/label_state_run.txt`): vzdálenost bez stavu 6,1, oddíl 12,3, stránka 19,8, výskyt 34,5; multi_kind 53 proti 72,8 ± 12,9; kind_same 0,441 proti 0,336 / 0,335; kontrola 0,72 až 0,95
+- → I161 popisky stav nepotřebují; stav nulovaný na řádku nevyvratitelný

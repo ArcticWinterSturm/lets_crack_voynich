@@ -10,39 +10,19 @@ text = "První jednotka řádku nastaví kolo (místo v řadě prstence 2), po k
 kdo = "oba"
 stav = "zkouseno_blbe"
 verdikt = "skóre s2 slabé (nejlépe +0,16), rukopis s3b nikdy neběžel; kontrola s3b prošla"
-fakta = "I140, I141"
+fakta = "I140, I141, I159"
 osa = "A, D, L"
-poznamka = "RemoteFox 6. 10.: řada se nastaví podle prvního písmene řádku; pevné k po slově, vstup jen v řadě a přeskočení řádku bez indikátoru doplnil kód (21084aff). s3c indikátor (~10 800 úloh) čeká na řadě. Rovnou čte."
-
-[[teorie]]
-id = "otoceni_po_pismenu"
-text = "Kolo se posune po každém napsaném písmenu, ne po slově."
-kdo = "RemoteFox"
-stav = "bezi"
-verdikt = "v hrubé síle nikdy; síto se stavem (I128) kontrolou neprošlo; Rosetta (I129) jen nápis f66r"
-fakta = "I128, I129"
-osa = "D"
-poznamka = "Solver s naučeným pohybem (M3 = pohyb mezi jednotkami) běží 22. 10. Celá rodina programů hrubé síly."
-
-[[teorie]]
-id = "pohyb_se_uci"
-text = "Pohyb kola mezi slovy a znaky se z textu naučí (tabulka posunů), místo aby ho někdo předepsal."
-kdo = "RemoteFox"
-stav = "bezi"
-verdikt = ""
-fakta = ""
-osa = "D, E"
-poznamka = "RemoteFox 22. 10.: „chci něco co najde jak to má vypadat a ten constraint měl snížit bruteforce space z let na dny“. scripts/solver_kolo_motion.py: M1 jedna tabulka, M2 podle poslední jednotky slova před, M3 mezi jednotkami."
+poznamka = "RemoteFox 6. 10.: řada se nastaví podle prvního písmene řádku; pevné k po slově, vstup jen v řadě a přeskočení řádku bez indikátoru doplnil kód (21084aff). s3c indikátor (~10 800 úloh) čeká na řadě. Rovnou čte. I159: první znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě (pětina až třetina zasazeného indikátoru), v ruce 3 ne."
 
 [[teorie]]
 id = "napis_f66r_substituce"
 text = "Nápis latinkou na f66r (`u en mue clef`) složí kolo, když se na výstupu smí znak nahradit partnerem z párů značek prstenců 1 a 3."
 kdo = "oba"
 stav = "bezi"
-verdikt = "ve čtení před kanonem 0 z 5 879 328 konfigurací, slabé"
-fakta = "I150"
+verdikt = "ve čtení před kanonem 0 z 5 879 328 konfigurací, slabé; v kanonu průběžně (2 082 ze 4 005 dílů) s nulou chyb nic, 2 778 zásahů s jednou chybou jen na `copy4proj_above` řezu 34 a všechny na uklouznutém otočení"
+fakta = "I150, I155"
 osa = "F, I"
-poznamka = "Latinské čtení nápisu a prstence 1 a 3 jako přepisovací pravidla jsou jeho hypotézy; přesný CSP a tabulku 12 dvojic doplnil kód. Přepočet v kanonu s tolerancí jedné písařské chyby (kostra_p4c) běží. Rosetta = rovnou klíč."
+poznamka = "Latinské čtení nápisu a prstence 1 a 3 jako přepisovací pravidla jsou jeho hypotézy; přesný CSP a tabulku 12 dvojic doplnil kód. Přepočet v kanonu s tolerancí jedné písařské chyby (kostra_p4c) běží; uklouznutý stav není písařská chyba (RemoteFox 22. 10.: chyby jen lokální). Rosetta = rovnou klíč."
 
 [[teorie]]
 id = "ridka_sifra"
@@ -265,16 +245,6 @@ osa = "G"
 poznamka = ""
 
 [[teorie]]
-id = "odkud_q"
-text = "Odkud bere písař `q` na začátku slova a dalších 21 pravidel textu, která na kole nejsou."
-kdo = "agent"
-stav = "nezkouseno"
-verdikt = ""
-fakta = "I152"
-osa = "F, J"
-poznamka = "Mez programů. Síto strojů (I152): gramatika nedosáhne podílu `q` na začátku slova."
-
-[[teorie]]
 id = "v_hvezdicka"
 text = "`v` na kole je hvězdička, vsuvka nebo oddělovač (`v r` = cokoliv na `-r`)."
 kdo = "RemoteFox"
@@ -320,9 +290,9 @@ text = "Popisky mají klíč měnící celé slovo; názvy a zodiak hrubou silou
 kdo = "agent"
 stav = "nezkouseno"
 verdikt = ""
-fakta = "I29"
+fakta = "I29, I161"
 osa = "C, H"
-poznamka = "Jen jako crib; v abecedě kola to nikdo nezkoušel."
+poznamka = "Jen jako crib; v abecedě kola to nikdo nezkoušel. I161: popisky stav nepotřebují (nejblíž stroji bez stavu)."
 
 [[teorie]]
 id = "pismeno_na_slovo"
@@ -349,8 +319,8 @@ id = "sito_stroju"
 text = "Síto nutných podmínek nad gramatikou strojů (vstup, pohyb, úprava, výstup, otočení) zúží prostor hrubé síly."
 kdo = "oba"
 stav = "bezi"
-verdikt = "patra 1 a 2 propustí 21,6 %; patro 3 vyřadí 150 ze 150 (`q` na začátku slova, hapaxy)"
-fakta = "I152"
+verdikt = "patra 1 a 2 propustí 21,6 %; patro 3 vyřadí 150 ze 150 (`q` na začátku slova, hapaxy); čtení zpět řeže 13 z 15 přeživších pater 1 až 3"
+fakta = "I152, I158"
 osa = "A, B, D, F, J"
 poznamka = "Cíl síta je jeho (22. 10.); gramatika a podmínky M1 až M27 jsou agentovy (katalog podmínek). Zjištění o mechanismu, ne o programech; model písaře pro patro 3 se dělá."
 
@@ -364,7 +334,57 @@ fakta = "I153"
 osa = "A, D"
 poznamka = "RemoteFox 22. 10.: vstup na prstenci 4, kde je `s`, výstup přes řadu. Zaparkováno, dokud skóre neumí změřit; otáčení podle napsaného znaku řeší solver pohybu."
 
+[[teorie]]
+id = "fyzicky_sev"
+text = "Šev je fyzická vlastnost používání kola: poloha kola po posledním kusu slova určuje, odkud začne další slovo; šev nezávisí na klíči a první jednotka slova je zčásti otisk polohy."
+kdo = "oba"
+stav = "bezi"
+verdikt = "úzké pravidlo „místo poslední jednotky“ v kanonu nic (jen prstenec 4 u ruky 1 stopa)"
+fakta = "I75, I81, I154"
+osa = "A, D"
+poznamka = "RemoteFox 22. 10.: „šev bude určitě nějaká fyzická vlastnost toho, jak se to používá“. I75/I81 (EVA, před kanonem) zkoušeno blbě; seam_ring_place.py 22. 10. (kanon, úzké pravidlo) úzké; rozšíření na víc fyzických pravidel a celou tabulku švu proti zamíchaným kolům běží. Osa gramatiky síta: značka word_first, mode state."
+
 # --- zkoušené: verdikt na prošlé kontrole a čtení podle kanonu ---
+
+[[teorie]]
+id = "otoceni_po_pismenu"
+text = "Kolo se posune po každém napsaném písmenu, ne po slově."
+kdo = "RemoteFox"
+stav = "zkouseno"
+verdikt = "solver M3a (jeden krok po znaku) slabé: ruka 3 nad nulami ve 3 ze 6 podob s mezerou 0,007 až 0,020 bitu, ruce 1 a 2 nic; nahoře posun 6 = dvojice `o`→`k`; tabulka po znaku (M3b) kontrolou neprošla"
+fakta = "I128, I129, I156, I157"
+osa = "D"
+poznamka = "V hrubé síle nikdy; celá rodina programů hrubé síly zbývá."
+
+[[teorie]]
+id = "pohyb_se_uci"
+text = "Pohyb kola mezi slovy a znaky se z textu naučí (tabulka posunů), místo aby ho někdo předepsal."
+kdo = "RemoteFox"
+stav = "zkouseno"
+verdikt = "slabé: M1 nad koly, švem i místem 3 z 18 (ruka 1 nic); M2 řádky = sloučená tabulka, konec předchozího slova pohyb neřídí; M3a ruka 3 slabě"
+fakta = "I156"
+osa = "D, E"
+poznamka = "RemoteFox 22. 10.: „chci něco co najde jak to má vypadat a ten constraint měl snížit bruteforce space z let na dny“. scripts/solver_kolo_motion.py: M1 jedna tabulka, M2 podle poslední jednotky slova před, M3 mezi jednotkami."
+
+[[teorie]]
+id = "odkud_q"
+text = "Odkud bere písař `q` na začátku slova a dalších 21 pravidel textu, která na kole nejsou."
+kdo = "agent"
+stav = "zkouseno"
+verdikt = "volná předpona ne: `q` závisí na konci předchozího slova (po `-y`) a na jednotce za `o` (`k`/`t`/`p` ano, `l`/`r` skoro nikdy), šev jde přes `q`; značka nastavení, pravidlo a vazba na slovo nerozlišitelné"
+fakta = "I152, I160"
+osa = "F, J"
+poznamka = "Mez programů. Síto strojů (I152): gramatika nedosáhne podílu `q` na začátku slova. I160 jen na 5 stránkách (f66r, f49v, f58r, f85r1, f85r2), na pokyn RemoteFoxe."
+
+[[teorie]]
+id = "popisky_stav"
+text = "Popisky potřebují šifru se stavem: stejné slovo stojí u různých věcí, takže totéž šifrové slovo znamená na různých stránkách různé věci."
+kdo = "RemoteFox"
+stav = "zkouseno"
+verdikt = "ne: rukopis nejblíž stroji bez stavu (6,1 proti 12,3 až 34,5); stav po stránce a volba po výskytu vyvráceny; stav nulovaný na začátku řádku popisky vyvrátit nemohou"
+fakta = "I28, I29, I161"
+osa = "E, H"
+poznamka = "RemoteFox 22. 10. Stroje (bez stavu, stránka, oddíl, výskyt) a jejich nastavení doplnil kód."
 
 [[teorie]]
 id = "otoceni_na_stranku"
