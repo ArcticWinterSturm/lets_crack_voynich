@@ -1,0 +1,49 @@
+# Čtení f85r1 ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
+# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {kee|eke|eek} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
+# Zápis: ee = lavice; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
+# Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
+
+f85r1.1	pde[s|r|d]eeody e[s|r|d]edol e[s|r|d]eey oteedy de[s|r|d]eedy soeeedy deeefoey sair e[s|r|d]eedy sodair,e[s|r|d]eey
+f85r1.2	yoin eeeey qo{tee|ete|eet}dy otedy dol ar,aiin oke[s|r|d]ed okeeedy otedy ee{kee|eke|eek}dy otam
+f85r1.3	tarar otedy opeeeey ykdair eey qotedy qokeedy otedy eeeol saiin otedam
+f85r1.4	odeedaiin qokeeey daiin eeekeey ole[s|r|d]eedy qokeedy dolte[s|r|d]edy otar oteedy ols
+f85r1.5	teeedy keeedy qodaiin olkeedy oraiin ole[s|r|d]eedy okeey kedy tedy tdam
+f85r1.6	roraiin e[s|r|d]eey peeey qokeey eeor ol e[s|r|d]eedy
+
+f85r1.7	peeedy oraiin e[s|r|d]eefeedy qopar e[s|r|d]eeedy qokedy qoteeedy keedar ypeedy,ldo
+f85r1.8	daiin ee{kee|eke|eek}dy qoteedy opeesd qokeedy oteey qodal daiin dal e[s|r|d]edar oram
+f85r1.9	te[s|r|d]eeed leeey qokee[s|r|d]ey d{air|ain} e[s|r|d]eedar e[s|r|d]eeol qo,{ar|ir} eeofeedy qotde(178)y ofar	# slovo 4: ZL váhá; slovo 8: ZL váhá; slovo 10: v ZL spojené tahy
+f85r1.10	dair eeotaiin eeeod eeeolkeedy
+
+f85r1.11	pdar ol e[s|r|d]edair qopeeeedy dal eedal eeor e[s|r|d]eefe[s|r|d]eoro raiin dolor aiin opakam
+f85r1.12	tdain okeody leedy lkor oeeseary dar e[s|r|d]eedaiin oto daiin dlar am	# ZL: zvednuté nad řádek
+f85r1.13	re[s|r|d]eeodar qo{tee|ete|eet}{y|o} kar okaiin ykeeeody qotal ol,s,aiin ol daldy e[s|r|d]eody	# slovo 2: ZL váhá; ZL: možná opravené
+f85r1.14	daror e[s|r|d]eeedy keody oteody s,ar aiin eeeedy otaiin dar al odaiiin
+f85r1.15	qokeeodaiin eeey okaiin okal al dl e[s|r|d]eeokey eeeokaiin ol,keeo dal olky
+f85r1.16	e[s|r|d]eoin qokar okar,y,eeeey
+
+f85r1.17	polky e[s|r|d]eey olkedaiin e[s|r|d]eor {pee|epe|eep}edy dair e[s|r|d]e{pee|epe|eep}ey opeeey e[s|r|d]etor aiine[s|r|d]eam	# slovo 7: v ZL spojené tahy
+f85r1.18	olkeey oteeey qokedy qodaiin ee{et|tee|ete|eet}aey eee{pee|epe|eep}ey ote[s|r|d]eey qoke[s|r|d]eey seedy dam	# slovo 5: v ZL spojené tahy
+f85r1.19	okeey okeedy oteeedy dam lam
+
+f85r1.20	peeeo,y,ke[s|r|d]eedy qo{pee|epe|eep}dy qofol e[s|r|d]edaldy dairar eeeeteey oteeedy qokeedy dy
+f85r1.21	daiir eeeody oraiin ol okaiin eeeo{tee|ete|eet}ey olor otedy qotaiin eeor eeedy
+f85r1.22	ydair tar eeedy oraiin yeeedy okedy
+
+f85r1.23	peedaiin e[s|r|d]eodaiin e[s|r|d]eofe[s|r|d]eedy yteody ypar eees aiin eeol,dy qopar e[s|r|d]eetam
+f85r1.24	tedair ykeedy dain eeeedy qokar eeedy okar e[s|r|d]eee{k|t}eey qokedy oleeedy	# slovo 8: ZL váhá
+f85r1.25	seeedaiir oteody ee{tee|ete|eet}dy qokaiin ykeeedy
+
+f85r1.26	peedair or e[s|r|d]ee[s|r|d]edar qopeeedy opeedy qofeedy dar s aiin ee{pee|epe|eep}dy dar,or,daiin
+f85r1.27	yeeedy e[s|r|d]eete[s|r|d]edy qotar okedy qokal saiin ol,karar odeeem
+
+f85r1.28	keeedar yteol okeedy q{e|o}kedy otor odor ar eeedy oteeedy dal,{pee|epe|eep}edy	# slovo 4: ZL váhá
+f85r1.29	oees aiin ol,keeody or,s eeeey qokeedy qotol okar otar oteey okam
+f85r1.30	doreedy o{r|s}aiin okeder ee{tee|ete|eet}y okedy eedy eedy otal oteedy otalom	# slovo 2: ZL váhá
+
+f85r1.31	podaiin e[s|r|d]edar ypeedar dar ypeedy qopol dar kee[s|r|d]ear deedal eeol,air,y
+f85r1.32	ytor eeol e[s|r|d]edy,tody qoteedy oteeol eeees or eeodaiin or aral olkam
+f85r1.33	raraiiin e[s|r|d]eey osaiin otar ytar otedy or aiin otar olar olkeedy
+f85r1.34	ye[s|r|d]eeedy ke[s|r|d]eeey qokor or eeod lkeeedy qotody qokar e[s|r|d]ety otarar
+f85r1.35	s,ar,eeedar olpeedy otol oteeedy
