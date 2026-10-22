@@ -917,7 +917,7 @@ def pilot(workers: int, l3: int) -> None:
     estimate(by_length, any_pass, one_pass, sizes)
     survivors = [r["machine"] + f" | F {r['f_pass']:.2f} {r['group']}" for r in passed]
     sieve_data.put("sieve_pilot_survivors", list(survivors))
-    print(f"\n  survivors listed in sieve_pilot_survivors.txt ({len(survivors)})")
+    print(f"\n  survivors listed in scripts/sieve_pilot_survivors.json ({len(survivors)})")
 
 
 def estimate(by_length: dict[int, float], any_pass: float, one_pass: float, sizes: dict[int, int]) -> None:
@@ -1127,7 +1127,7 @@ def pilot3(workers: int, n: int, without: tuple[str, ...] = ()) -> None:
     jobs = [(parse_machine(l), float(l.split(" | ")[3].split()[1]), rng.randrange(2**31), without) for l in sample]
     if without:
         print(f"WITHOUT {', '.join(without)} (diagnostic: what the other conditions cut)")
-    print(f"Pilot of floor 3 over {len(jobs)} of the {len(lines)} machines that passed floors 1+2 (sieve_pilot_survivors.txt).")
+    print(f"Pilot of floor 3 over {len(jobs)} of the {len(lines)} machines that passed floors 1+2 (scripts/sieve_pilot_survivors.json).")
     print(f"A machine passes when ONE text (one of {len(LANGUAGES)} languages with a fresh key, one F of {F_GRID}) has every kept")
     print(f"condition inside the manuscript's band: floor 2 {', '.join(codes['floor2_kept'])}; floor 3 {', '.join(codes['floor3_kept'])}.")
     print("PREDICTION (written before the numbers): floor 3 cuts 40-70 % of the survivors, mostly by M22/M19/M20 (pieces too")
@@ -1320,7 +1320,7 @@ def marker_pilot(workers: int, part: tuple[int, int] = (0, 1)) -> None:
     """
     The 200 machines of pilotseam, each with every marker combination (paired: the same machine, seed and floor
     1); floors 2+3 jointly by axis_pilot_job. Without a marker the machines are the pilotseam run itself
-    (sieve_seam_survivors.txt, rebuilt texts identical: Setting draws the rng in the old order). With part k/n
+    (scripts/sieve_seam_survivors.json, rebuilt texts identical: Setting draws the rng in the old order). With part k/n
     only every n-th job from k (a piece for the pool); the results go to stdout as one compact JSON line
     (MARKER_RESULTS, compact_marker_results: a machine as its index in marker_pilot_machines and MARKER_COMBOS, under
     MARKER_LINE_LIMIT, since a try's output is cut at 40 kB), pilotmarkermerge puts the pieces together.
@@ -1392,7 +1392,7 @@ def report_marker_pilot(results: list[dict], n_base: int, seconds: float, worker
     codes = sieve_data.load("sieve_check3_axes")
     print(f"PILOT OF THE MARKER AXIS: the {n_base} machines of pilotseam x {len(MARKER_COMBOS)} marker combinations, constant markers left out = {len(results)} machines;")
     print(f"  floors 2+3 jointly as pilotseam ({', '.join(codes['floor2_kept'] + codes['floor3_kept'])}), {len(LANGUAGES)} languages x F {AXIS_F}.")
-    print(f"  Without a marker (pilotseam, sieve_seam_survivors.txt): {len(survivors_none)} of {n_base} pass.")
+    print(f"  Without a marker (pilotseam, scripts/sieve_seam_survivors.json): {len(survivors_none)} of {n_base} pass.")
     print("PREDICTION (written before the numbers): state markers change little (a row sign more per line or word, +-3 points);")
     print("  word_first and word_last pseudorandom break the seam M1 (a free sign at the seam) and pass fewer, line_first")
     print("  pseudorandom about as many as none; no combination passes more than twice the none rate.")
@@ -1412,7 +1412,7 @@ def report_marker_pilot(results: list[dict], n_base: int, seconds: float, worker
     any_combo = {r["base"] for r in results if r["passed"]}
     print(f"\n  machines passing with SOME marker combination: {len(any_combo)} of {n_base} ({len(any_combo - survivors_none)} not passing without a marker)")
     sieve_data.put("sieve_marker_survivors", [f"{r['machine']} | {r['at']}" for r in results if r["passed"]])
-    print(f"  survivors listed in sieve_marker_survivors.txt ({sum(r['passed'] for r in results)})")
+    print(f"  survivors listed in scripts/sieve_marker_survivors.json ({sum(r['passed'] for r in results)})")
 
 
 def marker_pilot_job(job: tuple) -> dict:

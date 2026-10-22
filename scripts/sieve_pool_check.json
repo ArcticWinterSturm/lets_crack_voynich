@@ -1,0 +1,21 @@
+{
+ "kept": [
+  "M2",
+  "M3y",
+  "M4",
+  "M6",
+  "M7",
+  "M8",
+  "M9e",
+  "M9a",
+  "M11",
+  "M13",
+  "M15",
+  "M27h",
+  "M27x"
+ ],
+ "passed": true,
+ "joint_min": 0.95,
+ "readback_ok": false,
+ "floor1_ok": true
+}

@@ -422,7 +422,7 @@ def pilot_marker(workers: int) -> None:
     """
     The readback of the 200 machines of pilotseam (floor-1 survivors) without a marker and with each pseudorandom
     marker (the reader takes the turn from the marker; a state marker reads as no marker), the same seed per machine
-    as pilot; and the machines that passed floors 1-3 with a marker (sieve_marker_survivors.txt).
+    as pilot; and the machines that passed floors 1-3 with a marker (scripts/sieve_marker_survivors.json).
     """
     seam = seam_pilot_machines()
     rng = random.Random(SEED)
@@ -434,7 +434,7 @@ def pilot_marker(workers: int) -> None:
     jobs = [("extra", dataclasses.replace(m, marker=mk, marker_mode=mode), seed) for m, seed in alive for mk, mode in combos]
     print(f"READBACK WITH THE MARKER AXIS (L = {LOOK}, TAU = {TAU}, {KEYS} keys, {PAGES} pages, homophones any/one): the {len(alive)} floor-1")
     print(f"  survivors of pilotseam's {len(seam)} machines, without a marker and with every pseudorandom marker; a state marker reads as")
-    print(f"  none (cut off by its place). Then the {len(passed13)} machine x marker combinations that passed floors 1-3 (sieve_marker_survivors.txt).")
+    print(f"  none (cut off by its place). Then the {len(passed13)} machine x marker combinations that passed floors 1-3 (scripts/sieve_marker_survivors.json).")
     print("PREDICTION (written before the numbers): a pseudorandom marker resets the turn but not the codebook, so the cut")
     print("  rate stays within +-5 points of none (~86 %); of the marker survivors of floors 1-3 about 1 in 10 reads back.")
     t0 = time.time()

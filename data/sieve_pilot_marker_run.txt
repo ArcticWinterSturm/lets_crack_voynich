@@ -1,0 +1,20 @@
+PILOT OF THE MARKER AXIS: the 200 machines of pilotseam x 6 marker combinations, constant markers left out = 1008 machines;
+  floors 2+3 jointly as pilotseam (M1, M2, M4, M6, M7, M9e, M9a, M13, M15, M3y, M11, M14, M14b, M20e, M27h, M27x), 9 languages x F (0.14, 0.32, 0.5).
+  Without a marker (pilotseam, sieve_seam_survivors.txt): 15 of 200 pass.
+PREDICTION (written before the numbers): state markers change little (a row sign more per line or word, +-3 points);
+  word_first and word_last pseudorandom break the seam M1 (a free sign at the seam) and pass fewer, line_first
+  pseudorandom about as many as none; no combination passes more than twice the none rate.
+
+  1008 machines, 20008 texts in nan s on 0 workers
+  floor 1 (static, the marker does not touch it) cuts 232 of 1008
+
+  combination            pass floors 1-3   of none-survivors   new (none cut them)   commonest fails
+    line_first state         17 of 200 =  8.5%    11 of 15     6   M1 65, M27x 63, M20e 19, M27h 15
+    line_first pseudorandom  23 of 200 = 11.5%    11 of 15    12   M1 70, M27x 65, M20e 18, M27h 16
+    word_first state          2 of 104 =  1.9%     2 of 15     0   M27x 37, M1 21, M14b 19, M27h 15
+    word_first pseudorandom   8 of 200 =  4.0%     4 of 15     4   M1 102, M27x 72, M27h 24, M20e 13
+    word_last  state          0 of 104 =  0.0%     0 of 15     0   M27x 35, M1 33, M14b 20, M27h 15
+    word_last  pseudorandom  12 of 200 =  6.0%     5 of 15     7   M27x 87, M1 53, M27h 29, M20e 10
+
+  machines passing with SOME marker combination: 31 of 200 (18 not passing without a marker)
+  survivors listed in sieve_marker_survivors.txt (62)

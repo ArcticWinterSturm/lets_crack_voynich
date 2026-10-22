@@ -1,0 +1,101 @@
+CHECK of the sieve pool: planted machines over every value of every new axis must pass every floor >= 95 %.
+  23 plants; plant i in the shape of hand 1, 2, 3[i % 3]; scribe axes cycled; errors only local (4%:
+  a wrong piece or a copy error inside a piece, never a slipped state). Parts run in the pool (check --plants a:b).
+  floor 1 against the plant's own M19/M22; readback over 20 seeds (3 keys each); floors 2+3 against the
+  plant's own text +- tol over 20 draws x 9 languages (its own + 8 drawn) x F (0.14, 0.23, 0.32, 0.41, 0.5); candidates M1, M2, M3a, M3y, M4, M6, M7, M8, M9e, M9a, M11, M13, M14, M14b, M15, M16, M19, M20q, M20y, M20e, M21, M22, M22cv, M27h, M27x, M27t.
+PREDICTION (written before the numbers of this run; the run before had 3 languages a draw, the plant's
+  own and 2 drawn, and kept only M4 M6 M7 M8 M9e M9a M27h M27x, M1 lost on plant 2 at 50 %, M14/M14b/M16/M27t at
+  35-45 % on single plants, M20q 20 % on plant 12): with all 9 languages a draw, as run scans them, the key- and
+  language-dependent conditions rise; M1, M13, M15, M2, M22 stay; M14/M14b/M16/M27t/M20q stay or drop on one plant;
+  12-18 kept. Floor 1 passes all; the readback (a mark) passes 22 of 23 (plant 17 amb2 0.17); garbled fails.
+  plant  0 hand 1: in1sign . out1spoke | none k0 | cell any | quarters none || letter null inside state update q none marker none state   (ring 1 writes its own sign, no turn)
+  plant  1 hand 2: in2sign . out2spoke | page k0 | cell beak | quarters none || group null word state update q none marker line_first state   (the row, beak, page)
+  plant  2 hand 3: in2item . out2spoke | line k1 | cell quarter | quarters none || syllable null seamword state update q prefix_o_seam marker line_first pseudorandom   (the row from quarter 1)
+  plant  3 hand 1: in3sign . out3spoke | word k3 | cell one | quarters inscriptions char input || word null inside state skip q prefix_o_seam marker word_first state   (ring 3, inscriptions after a letter on the input)
+  plant  4 hand 2: in2item . out2spoke | letter k2 | cell one | quarters inscriptions word output || letter null word state skip q prefix_o_next marker word_first pseudorandom   (the row, inscriptions after a word on the output)
+  plant  5 hand 3: in2item . out2arc | prevword k1 | cell one | quarters inscriptions line both || group null seamword state skip q prefix_o_next marker word_last state   (the row's arc, inscriptions after a line on both)
+  plant  6 hand 1: in1sign . out1arc | indicator k2 | cell any | quarters hands char input || syllable null inside state update q y_to_qo marker word_last pseudorandom   (ring 1 arc, hands after a letter)
+  plant  7 hand 2: in2sign . out2arc | word k1 | cell beak | quarters hands word output || word null word state update q y_to_qo marker none state   (the row's arc, hands after a word on the output)
+  plant  8 hand 3: in2sign . out2arc | line k2 | cell one | quarters hands line both || letter null seamword state update q none marker line_first state   (the row's arc, hands after a line on both)
+  plant  9 hand 1: in2item cut>aiin out2spoke | letter k2 | cell one | quarters views word output || group null inside state skip q none marker line_first pseudorandom   (the row cut at aiin, views after a word)
+  plant 10 hand 2: in3sign . out3arc | page k0 | cell any | quarters views char input || syllable null word state skip q prefix_o_seam marker word_first state   (ring 3 arc, views after a letter)
+  plant 11 hand 3: in2unit . out2spoke | word k5 | cell one | quarters views line both || word null seamword state skip q prefix_o_seam marker word_first pseudorandom   (the row by unit, views after a line)
+  plant 12 hand 1: in1item . out1spoke | prevword k0 | cell beak | quarters free char input || letter null inside state update q prefix_o_next marker word_last state   (ring 1 item, free after a letter)
+  plant 13 hand 2: in2sign . out2spoke | indicator k1 | cell one | quarters free word output || group null word state update q prefix_o_next marker word_last pseudorandom   (the row, free after a word on the output)
+  plant 14 hand 3: in2item . out2arc | line k4 | cell beak | quarters free line both || syllable null seamword state update q y_to_qo marker none state   (the row's arc, free after a line on both)
+  plant 15 hand 1: in2sign . out2spoke | word k2 | cell any | quarters inscriptions char both || word null inside state skip q y_to_qo marker line_first state   (the row, inscriptions after a letter on both)
+  plant 16 hand 2: in1sign . out1spoke | letter k1 | cell quarter | quarters none || letter null word state skip q none marker line_first pseudorandom   (ring 1, quarter 1)
+  plant 17 hand 3: in3item . out4above | page k0 | cell beak | quarters none || group null seamword state skip q none marker word_first state   (ring 3 in, the stretch of ring 3 over ring 4 out)
+  plant 18 hand 1: in3sign . out2below | line k3 | cell one | quarters none || syllable null inside state update q prefix_o_seam marker word_first pseudorandom   (ring 3 in, the stretch of ring 3 under the row out)
+  plant 19 hand 2: in1sign . out2arc | word k1 | cell one | quarters none || word null word state update q prefix_o_seam marker word_last state   (ring 1 in, the row's arc out)
+  plant 20 hand 3: in1item . out1arc | prevword k2 | cell beak | quarters none || letter null seamword state update q prefix_o_next marker word_last pseudorandom   (ring 1 item, its arc)
+  plant 21 hand 1: in4sign . out4spoke | letter k2 | cell one | quarters inscriptions word input || group null inside state skip q prefix_o_next marker none state   (ring 4, inscriptions after a word on the input)
+  plant 22 hand 2: in4sign . out4arc | line k2 | cell one | quarters hands line input || syllable null word state skip q y_to_qo marker line_first state   (ring 4 arc, hands after a line on the input)
+
+  FLOOR 1 and READBACK per plant:
+   plant  0: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  ring 1 writes its own sign, no turn
+   plant  1: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row, beak, page
+   plant  2: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row from quarter 1
+   plant  3: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  ring 3, inscriptions after a letter on the input
+   plant  4: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row, inscriptions after a word on the output
+   plant  5: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row's arc, inscriptions after a line on both
+   plant  6: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  ring 1 arc, hands after a letter
+   plant  7: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row's arc, hands after a word on the output
+   plant  8: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row's arc, hands after a line on both
+   plant  9: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row cut at aiin, views after a word
+   plant 10: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  ring 3 arc, views after a letter
+   plant 11: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row by unit, views after a line
+   plant 12: floor 1 pass; readback 100% (amb2 median 0.004, lost 0.000)  ring 1 item, free after a letter
+   plant 13: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row, free after a word on the output
+   plant 14: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row's arc, free after a line on both
+   plant 15: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  the row, inscriptions after a letter on both
+   plant 16: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  ring 1, quarter 1
+   plant 17: floor 1 pass; readback 10% (amb2 median 0.167, lost 0.079)  ring 3 in, the stretch of ring 3 over ring 4 out
+   plant 18: floor 1 pass; readback 100% (amb2 median 0.028, lost 0.331)  ring 3 in, the stretch of ring 3 under the row out
+   plant 19: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.499)  ring 1 in, the row's arc out
+   plant 20: floor 1 pass; readback 100% (amb2 median 0.005, lost 0.000)  ring 1 item, its arc
+   plant 21: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  ring 4, inscriptions after a word on the input
+   plant 22: floor 1 pass; readback 100% (amb2 median 0.000, lost 0.000)  ring 4 arc, hands after a line on the input
+   garbled machine (must fail): amb2 0.960 -> FAILS, OK
+
+  FLOORS 2+3, P(pass) per condition and plant (some language x F of a draw inside the plant's own value +- tol; . = not computable on the plant's own text):
+  cond     0    1    2    3    4    5    6    7    8    9   10   11   12   13   14   15   16   17   18   19   20   21   22   min  verdict
+  M1     100  100   95  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100   95%  KEEP  [floor 2]
+  M2     100  100  100    .    .  100    .  100  100  100    .  100  100    .  100  100  100  100  100    .    .  100  100  100%  KEEP  [floor 2]
+  M3a    100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 3]
+  M3y    100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 3]
+  M4     100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 2]
+  M6     100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 2]
+  M7     100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 2]
+  M8     100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 3]
+  M9e    100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 2]
+  M9a    100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 2]
+  M11    100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 3]
+  M13    100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 2]
+  M14    100  100  100  100  100   85  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100   85%  DROP  [floor 3]
+  M14b   100  100  100  100  100  100  100  100  100  100  100  100  100  100  100   80  100  100  100  100  100  100  100   80%  DROP  [floor 3]
+  M15    100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 2]
+  M16    100  100   80  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100   80%  DROP  [floor 3]
+  M19    100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100   95  100   95  100  100  100   95%  KEEP  [floor 2]
+  M20q   100  100  100  100  100  100  100  100  100  100  100  100   65  100  100  100  100  100  100  100  100  100  100   65%  DROP  [floor 2]
+  M20y   100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 2]
+  M20e   100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100   90  100   90%  DROP  [floor 2]
+  M21    100  100  100  100  100  100  100  100  100  100  100  100  100  100   70  100  100  100  100  100  100  100  100   70%  DROP  [floor 3]
+  M22    100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 2]
+  M22cv  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 2]
+  M27h   100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 3]
+  M27x   100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100%  KEEP  [floor 3]
+  M27t   100  100   60  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100  100   60%  DROP  [floor 3]
+
+  joint of the 19 kept in one text: 35 100 70 65 90 100 90 75 100 100 70 35 15 100 95 10 100 20 100 95 55 100 100; min 10%
+  joint under 95%: dropped M19; joint min now 30%
+  joint under 95%: dropped M22cv; joint min now 35%
+  joint under 95%: dropped M20y; joint min now 75%
+  joint under 95%: dropped M3a; joint min now 80%
+  joint under 95%: dropped M1; joint min now 90%
+  joint under 95%: dropped M22; joint min now 95%
+
+  ALL FLOORS per plant (readback x floors 2+3): 95 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 10 100 100 100 100 100; min 10%
+  kept: M2, M3y, M4, M6, M7, M8, M9e, M9a, M11, M13, M15, M27h, M27x
+  dropped: M1, M3a, M14, M14b, M16, M19, M20q, M20y, M20e, M21, M22, M22cv, M27t
+  CHECK PASSED (floor 1 True, garbled fails True, floors 2+3 joint min 95%; readback >= 95% for all False: a mark, not a floor, FAKTA I158)
