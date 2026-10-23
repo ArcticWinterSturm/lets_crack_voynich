@@ -509,6 +509,59 @@ class Setting:
         return [sign]
 
 
+def rule_blind(device: Device, core: Core) -> bool:
+    """
+    The scribe's piece and the reader's codebook do not depend on the turn: no rule of turning can show in the text
+    but through the scribe's state markers (text_group). The rule enters the text only by the turn passed to
+    Device.write and Device.options (Setting.current); this holds when, in every cell and every quarter the
+    automaton can be in: a cell rule other than any writes the same piece at every turn (it takes no randomness);
+    under any, every position writes the same piece at every turn and the automaton's input sort (by the quarter of
+    the position, which turns for rings 3, 4) is the same at every turn, or all pieces the cell can write are one.
+    """
+    automaton = core.graph != "none"
+    out_q = automaton and core.control in ("output", "both")
+    in_q = automaton and core.control in ("input", "both")
+    turns = range(sg.STEPS)
+    for c, ps in enumerate(device.cells):
+        for q in range(4) if automaton else (0,):
+            if core.cell != "any":
+                if len({device.write(c, t, q, core, None) for t in turns}) > 1:
+                    return False
+                continue
+            table = [[device.piece(p, t, q if out_q else None) for p in ps] for t in turns]
+            same = all(row == table[0] for row in table)
+            sorted_alike = not in_q or all([device.quarter_of(p, t) != q for p in ps] == [device.quarter_of(p, 0) != q for p in ps] for t in turns)
+            one = len({x for row in table for x in row if x}) <= 1 and len({any(row) for row in table}) == 1
+            if not ((same and sorted_alike) or one):
+                return False
+    return True
+
+
+STATE_DRAWS = ("word", "letter", "prevword", "autokey", "prevfirst")
+
+
+def text_group(core: Core, scribe: Scribe) -> str:
+    """
+    For a rule-blind core: rules with the same group write bit for bit the same text (and the reader the same
+    readback) from the same random stream. What tells rules apart then is only what Setting draws and writes:
+    the line's turn is drawn for STATE_DRAWS (none, page, line compute it), indicator draws and writes its sign, a
+    periodic skip draws a phase in [0, N); a state marker writes the sign of the current turn: at word_first and
+    word_last that follows the rule (a group of its own), at line_first it is the turn of the line's first word,
+    the drawn line turn for STATE_DRAWS, 0 for none, the page's turn for page, page + k x line for line.
+    """
+    base, kind, every, _ = driver_parts(core.driver)
+    state = scribe.marker != "none" and scribe.marker_mode == "state"
+    own = f"{core.driver} k{core.step}"
+    if state and scribe.marker in ("word_first", "word_last"):
+        return own
+    if base == "indicator":
+        return "indicator"
+    draws = base in STATE_DRAWS
+    if state and not draws:
+        return own
+    return ("draw" if draws else "fixed") + (f"/p{every}" if kind == "p" else "")
+
+
 def row_sign(place: int) -> list[str]:
     return list(sg.units_of(sg.wheel().rings[2][place % sg.STEPS][0]))
 

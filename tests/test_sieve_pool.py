@@ -295,3 +295,165 @@ def test_run_drops_a_checkpoint_made_under_another_mark_only(tmp_path, monkeypat
     assert state["mark_only"] == {"2": ["M11"]} and state["finished"] and all(r["i"] != -1 for r in state["records"])
     sieve_pool.run(args)
     assert json.loads(cp.read_text())["records"] == state["records"]
+
+
+BLIND_PROGRAM = sx.sg.Program((1, "item"), (), (1, "spoke"))
+STATE_WORD = sx.Scribe("group", "inside", "update", "none", "word_first", "state")
+STATE_LINE = sx.Scribe("group", "word", "update", "prefix_o_seam", "line_first", "state")
+
+
+def tiny_pages(monkeypatch):
+    for h in sx.HANDS:
+        monkeypatch.setitem(sx._SHAPES, h, [[4, 5, 3], [5, 4]])
+
+
+def test_rule_blind_class_writes_one_text_per_group_and_only_a_state_marker_tells_rules_apart(monkeypatch):
+    import json
+    import random
+    from collections import defaultdict
+
+    tiny_pages(monkeypatch)
+    space = sieve_pool.Space("l2xd")
+    device = sieve_pool.device_of(BLIND_PROGRAM)
+    assert sx.rule_blind(device, sx.Core(BLIND_PROGRAM, "none", 0))
+    for scribe in (sx.Scribe(), STATE_LINE, STATE_WORD):
+        texts = defaultdict(set)
+        for d, k in space.rules[::4]:
+            core = sx.Core(BLIND_PROGRAM, d, k)
+            texts[sx.text_group(core, scribe)].add(json.dumps(sx.generate(device, core, scribe, "latin", 0.3, random.Random(5), "1")[0]))
+        assert all(len(t) == 1 for t in texts.values())
+    word = [json.dumps(sx.generate(device, sx.Core(BLIND_PROGRAM, "word", k), STATE_WORD, "latin", 0.3, random.Random(5), "1")[0]) for k in (1, 2)]
+    assert word[0] != word[1]
+    seeing = sieve_pool.NEW_AXIS_PROGRAM
+    sdev = sieve_pool.device_of(seeing)
+    assert not sx.rule_blind(sdev, sx.Core(seeing, "word", 1, "one"))
+    pair = [json.dumps(sx.generate(sdev, sx.Core(seeing, "word", k, "one"), sx.Scribe(), "latin", 0.3, random.Random(5), "1")[0]) for k in (1, 2)]
+    assert pair[0] != pair[1]
+
+
+def test_class_mode_is_each_members_own_evaluation_bit_for_bit_and_one_group_one_verdict(monkeypatch):
+    import json
+    import zlib
+
+    tiny_pages(monkeypatch)
+
+    def measures(pages, rng, only):
+        text = json.dumps(pages)
+        for _ in range(len(text) % 7):
+            rng.random()
+        return {c: zlib.crc32((text + c).encode()) % 1000 / 1000 for c in sorted(only)}
+
+    monkeypatch.setattr(sieve_pool.st, "measures", measures)
+    monkeypatch.setattr(sieve_pool.sx, "bands", lambda: {h: {c: (0.0, 0.3) for c in KEPT + ["M1"]} for h in sx.HANDS})
+    monkeypatch.setattr(sieve_pool, "floor1_of", lambda core: [])
+    monkeypatch.setattr(sieve_pool.sg, "LANGUAGES", ("latin", "castilian", "enhg"))
+    monkeypatch.setattr(sieve_pool.sx, "AXIS_F", (0.14, 0.41))
+    monkeypatch.setattr(sieve_pool, "scribes_for", lambda seed, n=4: [STATE_WORD, sx.Scribe(), STATE_LINE])
+    space = sieve_pool.Space("l2xd")
+    auto = space.autos.index(("any", "none", "word", "input"))
+    prog = next(p for p in range(space.programs) if sx.program_at(p, (2,)) == BLIND_PROGRAM)
+    seed_index = space.index_of(prog, 0, auto)
+    rules = [space.rules.index(r) for r in (("none", 0), ("line", 3), ("word", 2), ("word", 9), ("prevfirst", 4), ("letter/w1-k", 5), ("indicator", 1), ("indicator", 6))]
+    memo: dict = {}
+    shared, alone = [], []
+    for r in rules:
+        i = space.index_of(prog, r, auto)
+        shared.append(sieve_pool.evaluate(i, space.core_at(i), KEPT, readback="mark", seed_index=seed_index, memo=memo))
+        alone.append(sieve_pool.evaluate(i, space.core_at(i), KEPT, readback="mark", seed_index=seed_index, memo={}))
+    strip = lambda rec: {k: v for k, v in rec.items() if k not in ("sec", "rb_sec")}
+    assert [strip(x) for x in shared] == [strip(x) for x in alone]
+    verdict = lambda rec: {k: v for k, v in strip(rec).items() if k not in ("i", "core")}
+    by_group = {}
+    for rec in shared:
+        by_group.setdefault(sx.text_group(sx.parse_core(rec["core"]), sx.Scribe()), []).append(verdict(rec))
+    assert set(by_group) == {"fixed", "draw", "indicator"}
+    assert all(rec["si"] == seed_index and rec["rs"] == "split" and "hands" in rec for rec in shared)
+    assert any(r["hands"][h]["p"] for r in shared for h in sx.HANDS) and any(not r["hands"][h]["p"] for r in shared for h in sx.HANDS)
+
+
+def test_class_record_expands_into_the_l2x_cores_and_merges_with_l2x(tmp_path, monkeypatch):
+    import json
+
+    monkeypatch.chdir(tmp_path)
+    l2x, l2xd = sieve_pool.Space("l2x"), sieve_pool.Space("l2xd")
+    prog, auto = 37, 85
+    rec = {"cls": [prog, auto], "a": 19, "si": l2xd.index_of(prog, 0, auto), "v": [], "m": [], "sec": 0.0, "rb_sec": 0.0}
+    members = []
+    for r in range(19, 25):
+        i = l2xd.index_of(prog, r, auto)
+        m = {"i": i, "core": str(l2xd.core_at(i)), "f1": [], "rb": 0.05, "lost": 0.0, "rbp": True, "rb_sec": 0.5, "hands": {h: {"p": r % 2 == 0, "t": 3} for h in sx.HANDS}, "sec": 10.0}
+        sieve_pool.class_add(rec, m)
+        members.append(m)
+    assert len(rec["v"]) == 2 and rec["m"] == [0, 1, 0, 1, 0, 1] and rec["sec"] == 60.0 and rec["rb_sec"] == 3.0
+    old_i = members[0]["i"]
+    old = {"i": old_i, "core": members[0]["core"], "f1": [], "rbp": False, "rb": 0.3, "rb_sec": 0.4, "sec": 0.4}
+    (tmp_path / "checkpoints" / "zz").mkdir(parents=True)
+    (tmp_path / "checkpoints" / "sieve_pool_l2xd_cut_c37_85_19.json").write_text(json.dumps({"records": [rec, {"i": 5, "blind": 1}]}))
+    (tmp_path / "checkpoints" / "sieve_pool_l2x_cut_0of36040.json").write_text(json.dumps({"records": [old]}))
+    got = {r["i"]: r for r in sieve_pool.load_records([])}
+    assert sorted(got) == sorted(m["i"] for m in members) and 5 not in got
+    for m in members:
+        assert got[m["i"]]["core"] == str(l2x.core_at(m["i"])) == m["core"]
+        assert got[m["i"]]["hands"] == m["hands"] and got[m["i"]]["sec"] == 10.0
+    assert got[old_i]["rbp"] is True
+
+
+def test_rule_blocks_keep_one_readback_group_and_cover_every_rule():
+    blocks = sieve_pool.rule_blocks()
+    assert blocks == [(0, 19), (19, 44), (44, 70), (70, 87), (87, 134), (134, 181)]
+    rules = sieve_pool.Space("l2xd").rules
+    for lo, hi in blocks:
+        assert len({sx.text_group(sx.Core(BLIND_PROGRAM, *rules[r]), sx.Scribe()) for r in range(lo, hi)}) == 1 and hi - lo <= sieve_pool.BLOCK
+
+
+def test_l2xd_jobs_leave_taken_shards_to_l2x_and_name_every_job_apart(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "checkpoints" / "zpracovano").mkdir(parents=True)
+    (tmp_path / "checkpoints" / "zpracovano" / "sieve_pool_l2x_cut_2of10.json").write_text('{"finished": true, "records": []}')
+    (tmp_path / "checkpoints" / "sieve_pool_l2x_cut_3of10.json").write_text('{"finished": false, "records": []}')
+    (tmp_path / "inflight.txt").write_text("sieve_pool_l2x_cut_0of10 @t14\nsieve_pool_l2x_compl_4of10\n")
+    monkeypatch.setattr(sieve_pool, "L2XD_SHARDS", {"cut": 10, "complement": 10})
+    monkeypatch.setattr(sieve_pool, "blind_classes", lambda: [(1, 2, True), (3, 4, False), (5, 6, False)])
+    (tmp_path / "checkpoints" / "sieve_pool_l2x_cut_1of10.json").write_text('{"finished": true, "records": []}')
+    lines = sieve_pool.l2xd_jobs("cut", [str(tmp_path / "inflight.txt")])
+    names = [lamac_queue.job_name(x.split()) for x in lines]
+    assert len(set(names)) == len(names) and all(n.startswith("sieve_pool_l2xd_cut_") for n in names)
+    shards = [int(s) for x in lines if "--l2x-shards" in x for s in x.split("--l2x-shards ")[1].split()[0].split(",")]
+    assert shards == [3, 4, 5, 6, 7, 8, 9]
+    assert sum("--units 1.2." in x for x in lines) == 6 and sum("3.4.0.181,5.6.0.181" in x for x in lines) == 1
+
+
+def test_run_l2xd_runs_classes_and_the_seeing_cores_and_drops_a_checkpoint_for_other_work(tmp_path, monkeypatch):
+    import json
+    import argparse
+
+    monkeypatch.chdir(tmp_path)
+    calls = []
+
+    def fake_evaluate(index, core, kept, readback="mark", seed_index=None, memo=None):
+        calls.append((index, seed_index, memo is not None))
+        return {"i": index, "core": str(core), "f1": [], "rb": 0.0, "rbp": True, "rb_sec": 0.1, "hands": {h: {"p": core.driver == "indicator", "t": 1} for h in sx.HANDS}, "sec": 1.0}
+
+    monkeypatch.setattr(sieve_pool, "evaluate", fake_evaluate)
+    monkeypatch.setattr(sieve_pool, "report", lambda records: None)
+    monkeypatch.setattr(sieve_pool, "blind", lambda core: core.driver != "word")
+    space = sieve_pool.Space("l2xd")
+    cp = tmp_path / "checkpoints" / "sieve_pool_l2xd_cut_c3_4_70.json"
+    cp.parent.mkdir()
+    args = argparse.Namespace(kept=",".join(KEPT), space="l2xd", units="3.4.70.87,3.4.0.5", l2x_shards=None, shards=36040, job=None, checkpoint=cp, readback="cut")
+    sieve_pool.run_l2xd(args)
+    state = json.loads(cp.read_text())
+    assert state["finished"] and [len(r["m"]) for r in state["records"]] == [17, 5] and [len(r["v"]) for r in state["records"]] == [1, 1]
+    assert {s for _, s, m in calls} == {space.index_of(3, 0, 4)} and all(m for _, _, m in calls)
+    calls.clear()
+    sieve_pool.run_l2xd(args)
+    assert not calls and json.loads(cp.read_text())["records"] == state["records"]
+    sieve_pool.run_l2xd(argparse.Namespace(**{**vars(args), "units": "3.4.70.72"}))
+    assert [len(r["m"]) for r in json.loads(cp.read_text())["records"]] == [2]
+    single = tmp_path / "checkpoints" / "sieve_pool_l2xd_cut_s5n1.json"
+    calls.clear()
+    sieve_pool.run_l2xd(argparse.Namespace(**{**vars(args), "units": None, "l2x_shards": "5", "checkpoint": single}))
+    recs = json.loads(single.read_text())["records"]
+    cores = [space.core(p) for p in space.shard(5, 36040)]
+    assert [r.get("blind", 0) for r in recs] == [int(c.driver != "word") for _, c in cores]
+    assert [i for i, s, m in calls] == [i for i, c in cores if c.driver == "word"] and not any(m or s is not None for _, s, m in calls)

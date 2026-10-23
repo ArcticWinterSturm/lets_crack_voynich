@@ -23,6 +23,12 @@ Space     a preset of SPACES: program lengths x rules (driver x k; l2x with the 
           on the row, row_shift_geometry.py) x cell/automaton (sieve_axes.automata: 4 without an
           automaton, 4 graphs x 3 triggers x 3 controls x 3 cell rules with one). The cores are visited in an affine
           permutation of their index, so the first shards are a uniform sample and the summary is valid at any point.
+          l2xd (23 Oct 2026, RemoteFox: "optimalizaci udělej") = the cores of l2x under the same index; a rule-blind
+          core (sieve_axes.rule_blind, 6 108 of the 21 504 classes program x cell x automaton) writes and is read
+          the same under every rule but through a state marker, so its class runs as one: every member with the
+          class's seed and a stream per hand x scribe, the readback and the scans shared by sieve_axes.text_group
+          (evaluate, class mode); one record a rule block, "v" its distinct member records, "m" the variant of each
+          rule; summary expands it into one record a core (expand), so counts and denominators stay those of l2x.
 Check     (check) planted machines over every value of every new axis (cell, graph, trigger, control, in and out ring,
           out mode arc, every driver incl. those of 23 Oct, every marker setting, null, state, q, unit C), each a
           readable machine; a plant of a new driver (sieve_axes.NEW_DRIVERS) also has its text read with the turns of
@@ -55,6 +61,7 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py check-
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py jobs --space l2 --cores-per-job 100 > sieve_pool_jobs.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py summary [files] > sieve_pool_summary_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py redo-jobs sieve_pool_l2x_cut_jobs.txt > sieve_pool_l2x_cut_redo_jobs.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py l2xd-jobs --readback cut sieve_pool_l2x_cut_redo_jobs.txt <inflight list> > sieve_pool_l2xd_cut_jobs.txt
 ~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --timeout 3600 ../scripts/sieve_pool.py skip-pilot --pairs 0:40
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py skip-pilot-summary try/<part 1>.txt ... > sieve_pool_skip_pilot_run.txt
 """
@@ -101,7 +108,12 @@ SPACES = {
     "l3": {"lengths": (3,), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS},
     "l3k5": {"lengths": (3,), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS, "steps": (0, 1, 3, 6, 10)},
     "l2x": {"lengths": (2,), "graphs": tuple(sx.GRAPHS), "drivers": sx.DRIVERS},
+    "l2xd": {"lengths": (2,), "graphs": tuple(sx.GRAPHS), "drivers": sx.DRIVERS},
 }
+# l2xd = the cores of l2x with the same index (records of both merge by "i"); a core that is rule-blind
+# (sieve_axes.rule_blind) is run in its class (program x cell x automaton, every rule) with one seed, see run_l2xd.
+L2XD_SHARDS = {"cut": 36040, "complement": 299402}
+BLOCK = 47
 
 
 class Space:
@@ -129,6 +141,19 @@ class Space:
     def shard(self, shard: int, shards: int) -> range:
         return range(shard * self.size // shards, (shard + 1) * self.size // shards)
 
+    def index_of(self, prog: int, rule: int, auto: int) -> int:
+        return (prog * len(self.rules) + rule) * len(self.autos) + auto
+
+    def parts(self, index: int) -> tuple[int, int, int]:
+        """index -> (program, rule, automaton) numbers."""
+        rest, auto = divmod(index, len(self.autos))
+        prog, rule = divmod(rest, len(self.rules))
+        return prog, rule, auto
+
+    def core_at(self, index: int) -> sx.Core:
+        prog, rule, auto = self.parts(index)
+        return sx.Core(sx.program_at(prog, self.lengths), *self.rules[rule], *self.autos[auto])
+
 
 _DEVICES: dict[sg.Program, sx.Device] = {}
 _FLOOR1: dict[tuple, list[str]] = {}
@@ -140,6 +165,15 @@ def device_of(program: sg.Program) -> sx.Device:
             _DEVICES.clear()
         _DEVICES[program] = sx.Device(sg.wheel(), program)
     return _DEVICES[program]
+
+
+def floor1_of(core: sx.Core) -> list[str]:
+    """Floor 1 of a core: a property of its program, cell rule and whether the automaton moves the output."""
+    moves_output = core.graph != "none" and core.control in ("output", "both")
+    key = (core.program, core.cell, moves_output)
+    if key not in _FLOOR1:
+        _FLOOR1[key] = sx.floor1(sx.static(device_of(core.program), core))
+    return _FLOOR1[key]
 
 
 def kept_conditions() -> list[str]:
@@ -161,11 +195,17 @@ def mark_only(kept: list[str]) -> dict[str, list[str]]:
     return {h: [c for c in cs if c in kept] for h, cs in MARK_ONLY.items() if any(c in kept for c in cs)}
 
 
-def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_PER_CORE, readback: str = "mark") -> dict:
+def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_PER_CORE, readback: str = "mark", seed_index: int | None = None, memo: dict | None = None) -> dict:
     """
     Floor 1, readback, floors 2+3 per hand; the compact record of a core. The readback (rb, rbp) is not verified yet
     (FAKTA I158): mark runs floors 2+3 for every floor-1 survivor; cut only for a core that reads back; complement
     only for one that does not (the other cores of a complement run carry "in_cut": they are the cut run's).
+
+    Class mode (memo given, l2xd): the seed is the class's (seed_index, recorded as "si"), and every hand x scribe
+    scans with a stream of its own (seed, hand, scribe; "rs": "split") instead of one stream through the hands, so
+    that the result of a scan is a function of its text alone. For a rule-blind core the readback and every scan
+    are then shared by the rules of one sieve_axes.text_group: memo holds them, keyed by the group. The measurement
+    is the one of the shared stream; only the random numbers differ.
 
     MARK_ONLY: for a hand with mark-only conditions the verdict p (and s, at, m1, fails) is over the other kept
     conditions; the scan runs as with every kept condition (the same texts and random draws, so the hands after it
@@ -174,18 +214,24 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
     The record carries the exception it was made under as "mo".
     """
     t0 = time.time()
-    seed = SEED * 1_000_003 + index
+    seed = SEED * 1_000_003 + (index if seed_index is None else seed_index)
     out: dict = {"i": index, "core": str(core)}
+    if seed_index is not None:
+        out["si"] = seed_index
+    if memo is not None:
+        out["rs"] = "split"
     device = device_of(core.program)
-    moves_output = core.graph != "none" and core.control in ("output", "both")
-    key = (core.program, core.cell, moves_output)
-    if key not in _FLOOR1:
-        _FLOOR1[key] = sx.floor1(sx.static(device, core))
-    out["f1"] = _FLOOR1[key]
+    out["f1"] = floor1_of(core)
     if out["f1"]:
         out["sec"] = round(time.time() - t0, 2)
         return out
-    rb = sx.judge_readback(device, core, seed)
+    if memo is None:
+        rb = sx.judge_readback(device, core, seed)
+    else:
+        key = ("rb", sx.text_group(core, sx.Scribe()))
+        if key not in memo:
+            memo[key] = sx.judge_readback(device, core, seed)
+        rb = memo[key]
     out["rb"] = round(rb["amb2"], 3)
     out["lost"] = round(rb["lost"], 3)
     out["rbp"] = rb["passed"]
@@ -204,7 +250,13 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
         rec = {"p": False, "t": 0}
         mk = {c: [None, False, 0, 0] for c in marks}
         for scribe in scribes_for(seed, scribes):
-            r = floors23_m1(device, core, scribe, hand, kept, rng, marks)
+            if memo is None:
+                r = floors23_m1(device, core, scribe, hand, kept, rng, marks)
+            else:
+                key = ("f23", hand, str(scribe), sx.text_group(core, scribe))
+                if key not in memo:
+                    memo[key] = floors23_m1(device, core, scribe, hand, kept, random.Random(f"{seed}/{hand}/{scribe}"), marks)
+                r = memo[key]
             rec["t"] += r["texts"]
             if marks:
                 for c in marks:
@@ -366,7 +418,145 @@ def run(args: argparse.Namespace) -> None:
     report(state["records"])
 
 
-VARIANTS = (("kept conditions", "plain"), ("+ readback as a cut", "readback"), ("+ M1 on its own", "m1"), ("+ marked as a cut", "full"))
+_BLIND: dict[tuple, bool] = {}
+
+
+def blind(core: sx.Core) -> bool:
+    """sieve_axes.rule_blind, cached by what it reads (not the rule, not the automaton's graph or trigger)."""
+    key = (core.program, core.cell, core.graph != "none", core.control if core.graph != "none" else "")
+    if key not in _BLIND:
+        _BLIND[key] = sx.rule_blind(device_of(core.program), core)
+    return _BLIND[key]
+
+
+def parse_units(text: str) -> list[tuple[int, int, int, int]]:
+    """'p.a.lo.hi,...' -> class units: program and automaton numbers of l2xd, rules lo:hi."""
+    return [tuple(int(x) for x in u.split(".")) for u in text.split(",")]
+
+
+def class_add(rec: dict, member: dict) -> None:
+    """Append a member's record to a class record: its variant (the record without index, core and times) by number."""
+    v = {k: x for k, x in member.items() if k not in ("i", "core", "sec", "rb_sec", "si", "rs")}
+    key = json.dumps(v, sort_keys=True)
+    keys = [json.dumps(x, sort_keys=True) for x in rec["v"]]
+    if key not in keys:
+        rec["v"].append(v)
+        keys.append(key)
+    rec["m"].append(keys.index(key))
+    rec["sec"] = round(rec["sec"] + member["sec"], 2)
+    rec["rb_sec"] = round(rec["rb_sec"] + member.get("rb_sec", 0.0), 2)
+
+
+_SPACE: dict[str, Space] = {}
+
+
+def space_of(name: str) -> Space:
+    if name not in _SPACE:
+        _SPACE[name] = Space(name)
+    return _SPACE[name]
+
+
+def expand(r: dict):
+    """A class record -> one record a member (index and core of l2x, its variant, the class's time split evenly)."""
+    if "cls" not in r:
+        if not r.get("blind"):
+            yield r
+        return
+    space = space_of("l2xd")
+    prog, auto = r["cls"]
+    n = len(r["m"])
+    for j, vid in enumerate(r["m"]):
+        index = space.index_of(prog, r["a"] + j, auto)
+        out = {"i": index, "core": str(space.core_at(index)), **r["v"][vid], "si": r["si"], "rs": "split", "sec": r["sec"] / n}
+        if "rb" in out:
+            out["rb_sec"] = r["rb_sec"] / n
+        yield out
+
+
+def run_l2xd(args: argparse.Namespace) -> None:
+    """
+    l2xd: --l2x-shards s,... (of --shards, the l2x sharding of the readback mode): the cores of those l2x shards
+    that see the turn, one by one exactly as l2x (a rule-blind core leaves a placeholder: its class runs it);
+    --units p.a.lo.hi,...: rule-blind classes (program p, automaton a of l2xd), rules lo:hi, every member with the
+    seed of the class (the index of rule 0) in class mode (evaluate); one class record a unit. A checkpoint made
+    for other shards or units, or under another MARK_ONLY, is dropped.
+    """
+    import lamac
+
+    kept = args.kept.split(",") if args.kept else kept_conditions()
+    space = space_of("l2xd")
+    what = {"l2x_shards": args.l2x_shards, "shards": args.shards} if args.l2x_shards else {"units": args.units}
+    name = status_name(args) or "sieve_pool_l2xd"
+    state = {"space": "l2xd", **what, "kept": kept, "mark_only": mark_only(kept), "readback": args.readback, "records": [], "finished": False}
+    if args.checkpoint:
+        lamac.pull_checkpoint(args.checkpoint)
+        if args.checkpoint.exists():
+            old = json.loads(args.checkpoint.read_text())
+            if all(old.get(k) == state[k] for k in (*what, "mark_only", "readback")):
+                state = old
+            else:
+                print(f"checkpoint made for other work or under another mark-only: {len(old['records'])} records dropped", flush=True)
+    lamac.install_stop()
+    print(__doc__.split("\n\n")[0].strip())
+    records = state["records"]
+
+    def stop(progress: Progress) -> None:
+        if lamac.stop_requested():
+            if args.checkpoint:
+                save(args.checkpoint, state, force=True)
+            progress.put("stopped", force=True)
+            sys.exit(lamac.STOPPED)
+
+    def keep(progress: Progress) -> None:
+        progress.put("cores")
+        if args.checkpoint:
+            save(args.checkpoint, state, force=False)
+
+    if args.l2x_shards:
+        positions = [p for s in args.l2x_shards.split(",") for p in space.shard(int(s), args.shards)]
+        print(f"space l2xd: l2x shards {args.l2x_shards} of {args.shards}: {len(positions)} cores, {len(records)} done; kept {', '.join(kept)}", flush=True)
+        progress = Progress(name, len(positions), len(records))
+        for position in positions[len(records) :]:
+            stop(progress)
+            index, core = space.core(position)
+            rec = {"i": index, "blind": 1} if blind(core) else evaluate(index, core, kept, readback=args.readback)
+            records.append(rec)
+            if "blind" not in rec:
+                print("RESULT " + json.dumps(rec), flush=True)
+            progress.done += 1
+            keep(progress)
+    else:
+        units = parse_units(args.units)
+        total = sum(hi - lo for _, _, lo, hi in units)
+        done = sum(len(r["m"]) for r in records)
+        print(f"space l2xd: {len(units)} class units, {total} cores, {done} done; kept {', '.join(kept)}", flush=True)
+        progress = Progress(name, total, done)
+        for u, (prog, auto, lo, hi) in enumerate(units):
+            seed_index = space.index_of(prog, 0, auto)
+            if u == len(records):
+                records.append({"cls": [prog, auto], "a": lo, "si": seed_index, "v": [], "m": [], "sec": 0.0, "rb_sec": 0.0})
+            rec = records[u]
+            if len(rec["m"]) == hi - lo:
+                continue
+            memo: dict = {}
+            for rule in range(lo + len(rec["m"]), hi):
+                stop(progress)
+                index = space.index_of(prog, rule, auto)
+                core = space.core_at(index)
+                if not blind(core):
+                    raise SystemExit(f"class unit {prog}.{auto}: {core} is not rule-blind, a class runs only rule-blind cores")
+                class_add(rec, evaluate(index, core, kept, readback=args.readback, seed_index=seed_index, memo=memo))
+                progress.done += 1
+                keep(progress)
+            print("RESULT " + json.dumps(rec, separators=(",", ":")), flush=True)
+    state["finished"] = True
+    if args.checkpoint:
+        save(args.checkpoint, state, force=True)
+    progress.put("done", force=True)
+    report([x for r in records for x in expand(r)])
+
+
+VARIANTS =(("kept conditions", "plain"), ("+ readback as a cut", "readback"), ("+ M1 on its own", "m1"), ("+ marked as a cut", "full"))
 
 
 def stale(r: dict, hand: str) -> bool:
@@ -494,6 +684,8 @@ def load_records(files: list[str]) -> list[dict]:
     """
     One record a core from the checkpoints or RESULT lines; a cut run and its complement are merged: the record where
     floors 2+3 ran wins, a complement's "in_cut" placeholder never does, one under today's MARK_ONLY beats a stale one.
+    l2xd: a class record counts as its members (expand), a rule-blind placeholder as nothing; l2x and l2xd share the
+    index, so a core run by both is one record.
     """
     best: dict[int, dict] = {}
     paths = [Path(f) for f in files] if files else sorted(Path("checkpoints").glob("sieve_pool_*.json")) + sorted(Path(".").glob("lamac_sieve_pool_*_run.txt"))
@@ -502,7 +694,7 @@ def load_records(files: list[str]) -> list[dict]:
             recs = json.loads(path.read_text()).get("records", [])
         else:
             recs = (json.loads(line[7:]) for line in path.read_text().splitlines() if line.startswith("RESULT "))
-        for r in recs:
+        for r in (x for rec in recs for x in expand(rec)):
             old = best.get(r["i"])
             if old is None or ("hands" in r and "hands" not in old) or (old.get("in_cut") and not r.get("in_cut")) or (any(stale(old, h) for h in sx.HANDS) and "hands" in r and not any(stale(r, h) for h in sx.HANDS)):
                 best[r["i"]] = r
@@ -525,7 +717,7 @@ def redo_jobs(jobs_file: str) -> list[str]:
         path = Path("checkpoints") / f"{words[words.index('--job') + 1]}.json"
         if path.exists():
             state = json.loads(path.read_text())
-            if state.get("mark_only", {}) != mark_only(state["kept"]) and any("hands" in r for r in state["records"]):
+            if state.get("mark_only", {}) != mark_only(state["kept"]) and any("hands" in x for r in state["records"] for x in expand(r)):
                 out.append(line)
     return out
 
@@ -533,6 +725,131 @@ def redo_jobs(jobs_file: str) -> list[str]:
 def job_lines(space_name: str, shards: int, readback: str = "mark") -> list[str]:
     tag = JOB_TAG[readback]
     return [f"sieve_pool: run --space {space_name} --readback {readback} --shard {i} --shards {shards} --job sieve_pool_{space_name}_{tag}{i}of{shards}" for i in range(shards)]
+
+
+SINGLES_PER_JOB = {"cut": 3, "complement": 1}
+FLOOR1_CLASSES_PER_JOB = 100
+L2X_JOBS_PER_HOUR = 99
+
+
+def taken_shards(readback: str, files: list[str]) -> set[int]:
+    """
+    The l2x shards of the readback mode that l2xd leaves to l2x: a finished checkpoint under checkpoints/ (any depth)
+    and every job name in the files (redo jobs still queued, jobs in flight).
+    """
+    import re
+
+    tag, n = JOB_TAG[readback].rstrip("_"), L2XD_SHARDS[readback]
+    name = re.compile(rf"sieve_pool_l2x_{tag}_(\d+)of{n}\b")
+    out = {int(name.search(p.stem)[1]) for p in Path("checkpoints").rglob(f"sieve_pool_l2x_{tag}_*of{n}.json") if json.loads(p.read_text()).get("finished")}
+    for f in files:
+        out |= {int(m[1]) for m in name.finditer(Path(f).read_text())}
+    return out
+
+
+def rule_blocks() -> list[tuple[int, int]]:
+    """Runs of rules with one readback group (text_group under the plain scribe), split into parts of <= BLOCK."""
+    space = space_of("l2xd")
+    groups = [sx.text_group(sx.Core(NEW_AXIS_PROGRAM, d, k), sx.Scribe()) for d, k in space.rules]
+    out, lo = [], 0
+    for r in range(1, len(groups) + 1):
+        if r == len(groups) or groups[r] != groups[lo]:
+            parts = math.ceil((r - lo) / BLOCK)
+            out += [(lo + (r - lo) * j // parts, lo + (r - lo) * (j + 1) // parts) for j in range(parts)]
+            lo = r
+    return out
+
+
+def blind_classes() -> list[tuple[int, int, bool]]:
+    """Every rule-blind class of l2xd: (program, automaton, passes floor 1)."""
+    space = space_of("l2xd")
+    out = []
+    for prog in range(space.programs):
+        for auto in range(len(space.autos)):
+            core = space.core_at(space.index_of(prog, 0, auto))
+            if blind(core):
+                out.append((prog, auto, not floor1_of(core)))
+    return out
+
+
+def l2xd_jobs(readback: str, files: list[str]) -> list[str]:
+    """
+    The jobs of l2xd for a readback mode, in place of the l2x jobs not taken: the seeing cores of every untaken
+    l2x shard (SINGLES_PER_JOB shards a job) and every rule-blind class (a job a rule block when it passes floor 1,
+    FLOOR1_CLASSES_PER_JOB whole classes a job when it does not), interleaved evenly. Members of a class in a taken
+    shard run again (a second record of the core; load_records keeps one). The cost, from the finished l2x cut
+    checkpoints, goes to stderr.
+    """
+    n = L2XD_SHARDS[readback]
+    head = f"sieve_pool: run --space l2xd --readback {readback}"
+    tag = f"sieve_pool_l2xd_{JOB_TAG[readback]}"
+    taken = taken_shards(readback, files)
+    left = [s for s in range(n) if s not in taken]
+    per = SINGLES_PER_JOB[readback]
+    singles = [left[j : j + per] for j in range(0, len(left), per)]
+    single_lines = [f"{head} --shards {n} --l2x-shards {','.join(map(str, ss))} --job {tag}s{ss[0]}n{len(ss)}" for ss in singles]
+    classes = blind_classes()
+    blocks = rule_blocks()
+    class_lines = [f"{head} --units {p}.{a}.{lo}.{hi} --job {tag}c{p}_{a}_{lo}" for p, a, f1 in classes if f1 for lo, hi in blocks]
+    cut1 = [(p, a) for p, a, f1 in classes if not f1]
+    rules = len(space_of("l2xd").rules)
+    for j in range(0, len(cut1), FLOOR1_CLASSES_PER_JOB):
+        part = cut1[j : j + FLOOR1_CLASSES_PER_JOB]
+        class_lines.append(f"{head} --units {','.join(f'{p}.{a}.0.{rules}' for p, a in part)} --job {tag}f{part[0][0]}_{part[0][1]}n{len(part)}")
+    random.Random(SEED).shuffle(class_lines)
+    lines = interleave(single_lines, class_lines)
+    l2xd_cost(readback, n, len(taken), len(single_lines), classes, blocks, len(class_lines))
+    return lines
+
+
+def interleave(a: list[str], b: list[str]) -> list[str]:
+    """Both lists in their order, merged by the fraction of each done (a uniform mix at any point of the queue)."""
+    keyed = [((i + 0.5) / len(a), 0, x) for i, x in enumerate(a)] + [((i + 0.5) / len(b), 1, x) for i, x in enumerate(b)]
+    return [x for _, _, x in sorted(keyed)]
+
+
+def l2xd_cost(readback: str, n: int, taken: int, singles: int, classes: list, blocks: list, class_jobs: int) -> None:
+    """
+    Core-seconds of what is left: l2x as queued against l2xd, a model from the finished l2x cut checkpoints. Per core:
+    floor 1 pass share, readback seconds, P(reads back), floors 2+3 seconds, for rule-blind and seeing cores apart;
+    a class block of m members in one readback group costs the readback once and, when it goes on, floors 2+3 once
+    for the scans shared by its group and m times for the share OWN of the scans whose scribe has a group of its own
+    (a word_first / word_last state marker). Complement: floors 2+3 of a core that does not read back cost as those
+    of one that does (no l2x complement checkpoint to measure). Days: the pool's rate on l2x cut (L2X_JOBS_PER_HOUR
+    jobs an hour) times the mean core-seconds of a finished l2x cut job.
+    """
+    space = space_of("l2xd")
+    stats = {True: [], False: []}
+    job_secs = []
+    for p in Path("checkpoints").rglob("sieve_pool_l2x_cut_*of36040.json"):
+        state = json.loads(p.read_text())
+        if state.get("finished"):
+            job_secs.append(sum(r["sec"] for r in state["records"]))
+            for r in state["records"]:
+                stats[blind(space.core_at(r["i"]))].append(r)
+    if not stats[True] or not stats[False]:
+        print("cost: no finished l2x cut checkpoint with both kinds of core under checkpoints/, no estimate", file=sys.stderr)
+        return
+    own = statistics.fmean(sx.text_group(sx.Core(NEW_AXIS_PROGRAM, "word", 1), s) == "word k1" for s in sx.SCRIBES)
+    m = {}
+    for b, recs in stats.items():
+        f1 = [r for r in recs if not r["f1"]]
+        f23 = [r["sec"] - r["rb_sec"] for r in f1 if "hands" in r]
+        m[b] = {"f1": len(f1) / len(recs), "rb": statistics.fmean(r["rb_sec"] for r in f1), "p": statistics.fmean(bool(r.get("rbp")) for r in f1), "f23": statistics.fmean(f23)}
+    go = (lambda x: x["p"]) if readback == "cut" else (lambda x: 1 - x["p"])
+    per_core = {b: x["f1"] * (x["rb"] + go(x) * x["f23"]) for b, x in m.items()}
+    beta = len(classes) * len(space.rules) / space.size
+    cores_left = space.size * (n - taken) / n
+    l2x = cores_left * (beta * per_core[True] + (1 - beta) * per_core[False])
+    b = m[True]
+    block = sum(b["rb"] + go(b) * ((1 - own) * b["f23"] + (hi - lo) * own * b["f23"]) for lo, hi in blocks)
+    passing = sum(f1 for _, _, f1 in classes)
+    l2xd_seeing = cores_left * (1 - beta) * per_core[False]
+    l2xd = l2xd_seeing + passing * block
+    rate = L2X_JOBS_PER_HOUR * statistics.fmean(job_secs)
+    print(f"cost model from {len(job_secs)} finished l2x cut jobs ({sum(map(len, stats.values()))} cores): " + "; ".join(f"{'blind' if k else 'seeing'} floor 1 {x['f1']:.1%}, readback {x['rb']:.2f} s, reads back {x['p']:.1%}, floors 2+3 {x['f23']:.0f} s" for k, x in m.items()) + f"; scans of a scribe with a group of its own {own:.1%}", file=sys.stderr)
+    print(f"{readback}: l2x shards taken {taken} of {n}; rule-blind classes {len(classes)} ({passing} pass floor 1) = {beta:.1%} of the cores; blocks {blocks}", file=sys.stderr)
+    print(f"{readback}: l2x left {n - taken} jobs, {l2x / 3600:,.0f} core-h = {l2x / rate / 24:.1f} days; l2xd {singles} seeing jobs + {class_jobs} class jobs = {singles + class_jobs}, {l2xd / 3600:,.0f} core-h (seeing {l2xd_seeing / 3600:,.0f}, classes {passing * block / 3600:,.0f}) = {l2xd / rate / 24:.1f} days; saved {1 - l2xd / l2x:.0%}", file=sys.stderr)
 
 
 NEW_AXIS_PROGRAM = sg.Program((3, "item"), (), (1, "arc"))
@@ -889,11 +1206,6 @@ def skip_pilot_pairs() -> list[tuple[int, sx.Core, sx.Core]]:
     return out
 
 
-def turn_blind(device: sx.Device, core: sx.Core) -> bool:
-    """Every cell writes the same piece at every turn (in every quarter): no rule of turning can show in the text."""
-    return all(len({device.write(c, t, q, core, None) for t in range(sg.STEPS)}) == 1 for c in range(len(device.cells)) for q in range(4))
-
-
 def short(r: dict) -> list:
     hands = "".join(h for h in sx.HANDS if r["hands"][h]["p"]) if "hands" in r else None
     return [int(bool(r["f1"])), r.get("rb"), int(r.get("rbp", False)), hands]
@@ -914,7 +1226,7 @@ def skip_pilot_part(args: argparse.Namespace) -> None:
     progress = Progress(name, b - a, 0) if name else None
     for index, core, skip in pairs[a:b]:
         device = device_of(core.program)
-        rec = {"i": index, "skip": skip.driver.split("/")[1], "blind": int(turn_blind(device, core))}
+        rec = {"i": index, "skip": skip.driver.split("/")[1], "blind": int(sx.rule_blind(device, core))}
         rec["t"] = short(evaluate(index, core, kept, readback="cut"))
         rec["k"] = short(evaluate(index, skip, kept, readback="cut"))
         rec["n"] = short(evaluate(index + NOISE_SEED, core, kept, readback="cut"))
@@ -977,7 +1289,7 @@ def check_jobs(per: int) -> list[str]:
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary", "skip-pilot", "skip-pilot-summary", "redo-jobs"))
+    p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary", "skip-pilot", "skip-pilot-summary", "redo-jobs", "l2xd-jobs"))
     p.add_argument("--plants", default="0:999")
     p.add_argument("--pairs", default="0:999")
     p.add_argument("--readback", default="mark", choices=READBACK_MODES, help="run, jobs: mark (floors 2+3 for every floor-1 survivor), cut (only cores that read back), complement (only cores that do not)")
@@ -989,6 +1301,8 @@ def main() -> None:
     p.add_argument("--cores-per-job", type=int, default=0)
     p.add_argument("--job", default=None)
     p.add_argument("--checkpoint", type=Path, default=None)
+    p.add_argument("--l2x-shards", default=None, help="run --space l2xd: the l2x shards (of --shards) whose seeing cores to run")
+    p.add_argument("--units", default=None, help="run --space l2xd: rule-blind class units p.a.lo.hi,...")
     p.add_argument("files", nargs="*")
     a = p.parse_args()
     if a.what == "check":
@@ -1003,8 +1317,15 @@ def main() -> None:
         per = a.cores_per_job or max(1, int(1200 / CORE_SECONDS))
         for line in job_lines(a.space, math.ceil(space.size / per), a.readback):
             print(line)
+    elif a.what == "run" and a.space == "l2xd":
+        if bool(a.l2x_shards) == bool(a.units):
+            raise SystemExit("run --space l2xd takes --l2x-shards or --units")
+        run_l2xd(a)
     elif a.what == "run":
         run(a)
+    elif a.what == "l2xd-jobs":
+        for line in l2xd_jobs(a.readback, a.files):
+            print(line)
     elif a.what == "skip-pilot":
         skip_pilot_part(a)
     elif a.what == "skip-pilot-summary":
