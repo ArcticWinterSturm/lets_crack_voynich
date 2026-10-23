@@ -61,6 +61,8 @@ machines and rendering rates, the factors and strata of part 5.
 
 Source of the text: by default his readings (page_readings: the pages he has read, ZL rendered in the reading notation
 for the rest; the run of 23 Oct was made so); --reading zl renders all five pages from ZL.
+Randomness (page_seed): the check, the wheel and text nulls per reading and the choice part draw from streams of
+their own.
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bench_reading_axis.py > bench_reading_axis_run.txt
 """
 
@@ -80,6 +82,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
 import lamac_kolo  # noqa: E402
 import page_readings  # noqa: E402
+import page_seed  # noqa: E402
 import sieve_grammar as sg  # noqa: E402
 from q_marker import LOCUS  # noqa: E402
 from q_marker import PAGE_VAR  # noqa: E402
@@ -139,7 +142,6 @@ def main() -> None:
     global READING
     if any(arg.startswith("--reading") for arg in sys.argv):
         READING = corpus.reading_from_argv()
-    rng = random.Random(SEED)
     hands = page_hands()
     pages = {p: load_reading(p) for p in PAGES}
     main_readings, side_readings = build_readings()
@@ -150,18 +152,18 @@ def main() -> None:
     print(f"bench {{ee}} on the five pages: {bench_count} (in A units: {units_A} units)\n")
 
     print("=== Part 3: CHECK of the wheel measure (predicted: the true reading has the highest gain in units/piece in >= 80 % of plants)")
-    check_ok = plant_check(pages, main_readings, rng)
+    check_ok = plant_check(pages, main_readings, page_seed.rng(SEED, "five", "check"))
 
     print("\n=== Part 1: WHEEL, five pages (D = A in values)")
     print(f"  {'reading':<14} {'writable':>9} {'standalone':>11} {'units/piece':>12} {'null':>7} {'gain':>7} {'z':>6}   bench standalone on wheel / bench inside items")
     for reading in main_readings + side_readings:
-        report_wheel(reading, all_words(pages), rng, NULLS)
+        report_wheel(reading, all_words(pages), page_seed.rng(SEED, "five", "wheel null", reading.name), NULLS)
     print(f"\n  check {'PASSED' if check_ok else 'FAILED'}")
 
     print("\n=== Part 2: TEXT, five pages, canonical (first) reading per word")
     print(f"  {'reading':<14} {'merged tok':>10} {'merged typ':>10} {'seam exc':>9} {'z':>6} {'build exc':>10} {'z':>6}   ring 3 rows (count of e)")
     for reading in main_readings + side_readings:
-        report_text(reading, pages, rng)
+        report_text(reading, pages, page_seed.rng(SEED, "five", "text null", reading.name))
 
     print("\n=== Example: three words of f66r with a bench, in every reading, and the pieces the wheel writes them with")
     show_examples(pages["f66r"], main_readings)
@@ -171,7 +173,7 @@ def main() -> None:
     report_runs(book, pages, hands)
 
     print("\n=== Part 5: DOES THE CHOICE OF SHAPE CARRY STATE (E)")
-    report_choice(book, pages, hands, rng)
+    report_choice(book, pages, hands, page_seed.rng(SEED, "five", "choice"))
 
 
 def page_hands() -> dict[str, str]:

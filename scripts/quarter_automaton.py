@@ -66,6 +66,8 @@ test 4, the strata of the nulls and every rate of the plants.
 
 Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
 (page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
+Randomness (page_seed): tests 1, 3, 4 and their controls draw from streams of their own per group (page, five) and
+test; the HMM parts (hmm, ranks, inflow) run one group per job with a seed of their own.
 Run from data/ (tests 1, 3, 4, minutes): PYTHONPATH=../scripts timeout -s KILL 1800 ~/voynich_venv/bin/python3 ../scripts/quarter_automaton.py > quarter_automaton_run.txt
 Test 2 per group on the pool (about 10 to 35 min each): lamac_api.py try quarter_automaton.py --part hmm --group <f66r|f49v|f58r|f85r1|f85r2|five>;
 the six outputs (data/try/) are appended to the run file under "Test 2".
@@ -88,6 +90,7 @@ import corpus  # noqa: E402
 import metrics  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 import solver_kolo as sk  # noqa: E402
+import page_seed  # noqa: E402
 
 Unit = tuple[tuple[str, ...], ...]
 
@@ -803,11 +806,12 @@ def fmt_p(t: tuple) -> str:
     return f"{obs:+.3f} z {z:+.1f} p {p:.3f}"
 
 
-def section_controls(rng_np, rng, texts: dict[str, list[Line]]) -> dict[str, dict[str, float]]:
+def section_controls(texts: dict[str, list[Line]]) -> dict[str, dict[str, float]]:
     """Plants of tests 1, 3, 4 on every group: detection rate over REPS, false rate of the shuffled plant."""
     power: dict[str, dict[str, float]] = {}
     print("Controls on the pages themselves (plant found in k of REPS; shuffled plant found in k of REPS):")
     for name, lines in texts.items():
+        rng, rng_np = page_seed.rng(SEED, name, "check plant"), page_seed.np_rng(SEED, name, "check null")
         occs = occurrences(lines, {"f": 0, "p": 1})
         base = np.mean([o.label for o in occs]) if occs else 0.75
         gocc = first_gallows(lines)
@@ -1027,15 +1031,13 @@ def part_hmm(group: str) -> None:
 
 def part_local() -> None:
     """Tests 1, 3, 4 with their controls on every group (minutes)."""
-    rng = random.Random(SEED)
-    rng_np = np.random.default_rng(SEED)
     texts = groups(load("clean"))
     header(texts)
-    power = section_controls(rng_np, rng, texts)
+    power = section_controls(texts)
     print()
     print("Manuscript, test 1 (f/p; D_in and back against the place null; first lines / other lines apart):")
     for name, lines in texts.items():
-        r = test1(lines, None, rng_np)
+        r = test1(lines, None, page_seed.np_rng(SEED, name, "t1 null"))
         print(f"  {name:6} n {r['n']:3} f {r['f']:3} pairs in {r['in']:3} across {r['x']:3}  -> {verdict(found1(r), power[name]['t1'])}")
         for part in ("all", "first", "other"):
             d, bk = r[part]
@@ -1044,28 +1046,28 @@ def part_local() -> None:
             print(row)
     print("  five pages, other forms (D_in all):")
     for form in FORMS[1:] + ("written",):
-        r = test1(groups(load(form))["five"], None, rng_np)
+        r = test1(groups(load(form))["five"], None, page_seed.np_rng(SEED, "five", "t1 null", form))
         print(f"    {form:9} n {r['n']:3}  D_in {fmt_p(r['all'][0])}")
     print()
 
     print("Manuscript, test 3 (Mealy, inscriptions as conditions; M against the place null; rank of the real split of 6):")
     for name, lines in texts.items():
-        r = test3(lines, None, rng_np)
+        r = test3(lines, None, page_seed.np_rng(SEED, name, "t3 null"))
         print(f"  {name:6} pairs {r['pairs']:3}  M {fmt_p(r['real'])}  rank {r['rank']}/6  -> {verdict(found3(r), power[name]['t3'])}")
-    r = test3(groups(load("clean", rs=True))["five"], None, rng_np)
+    r = test3(groups(load("clean", rs=True))["five"], None, page_seed.np_rng(SEED, "five", "t3 null", "rs"))
     print(f"  five rs_hook   M {fmt_p(r['real'])}  rank {r['rank']}/6")
     for form in FORMS[1:] + ("written",):
-        r = test3(groups(load(form))["five"], None, rng_np)
+        r = test3(groups(load(form))["five"], None, page_seed.np_rng(SEED, "five", "t3 null", form))
         print(f"  five {form:9} M {fmt_p(r['real'])}  rank {r['rank']}/6")
     print()
 
     print("Manuscript, test 4 (gallows K / FP / T: MI with the cell against the seam null; order S against the seam and place nulls):")
     for name, lines in texts.items():
-        r = test4(lines, None, rng_np)
+        r = test4(lines, None, page_seed.np_rng(SEED, name, "t4 null"))
         k, fp, t = r["counts"]
         print(f"  {name:6} words {r['n']:3} K {k} FP {fp} T {t} pairs {r['pairs']:3}  MI {fmt_p(r['mi'])} -> {verdict(r['mi'][2] < P_FOUND, power[name]['t4mi'])}   S seam {fmt_p(r['s_seam'])}  S place {fmt_p(r['s_place'])} -> {verdict(r['s_place'][2] < P_FOUND, power[name]['t4s'])}")
     for form in FORMS[1:] + ("written",):
-        r = test4(groups(load(form))["five"], None, rng_np)
+        r = test4(groups(load(form))["five"], None, page_seed.np_rng(SEED, "five", "t4 null", form))
         print(f"  five {form:9} MI {fmt_p(r['mi'])}  S seam {fmt_p(r['s_seam'])}  S place {fmt_p(r['s_place'])}")
 
 

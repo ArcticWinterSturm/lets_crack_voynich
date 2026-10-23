@@ -60,6 +60,8 @@ a state marker is the row item at the turn.
 
 Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
 (page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
+Randomness (page_seed): every page set draws its check, plants and manuscript nulls from its own streams, so a
+page's numbers do not move when another page's text changes.
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/marker_position.py > marker_position_run.txt
 """
@@ -78,6 +80,7 @@ import corpus  # noqa: E402
 import metrics  # noqa: E402
 import sieve_grammar as sg  # noqa: E402
 import line_start_state as ls  # noqa: E402
+import page_seed  # noqa: E402
 
 Word = tuple[str, ...]
 
@@ -111,7 +114,6 @@ Page = list[Line]
 
 def main() -> None:
     corpus.reading_from_argv()
-    rng = np.random.default_rng(SEED)
     print("SETTING MARKERS ON FIVE PAGES (RemoteFox 22 Oct 2026: only these longer pages, not the whole text): " + ", ".join(PAGES))
     print("  each page alone and the five together. For each position X, (a) I(X; previous context) and (b) I(X; following")
     print(f"  context), excess in bits over the nulls (page = within page x place; both = page x the symbol before the following")
@@ -132,12 +134,13 @@ def main() -> None:
     print("  with every marker x mode; per page set, position and plant class the share read pseudorandom):")
     distinguishable = {}
     for pages in PAGE_SETS:
-        distinguishable.update(check(pages, rng))
+        distinguishable.update(check(pages))
 
     print("\nMANUSCRIPT (" + ("ZL" if corpus.READING == "zl" else "RemoteFox's readings of the pages he has read, ZL elsewhere,") + " through the canon):")
     verdicts: dict[tuple[str, str], list[str]] = {}
     for pages in PAGE_SETS:
         name = "+".join(pages) if len(pages) > 1 else pages[0]
+        rng = page_seed.np_rng(SEED, page_seed.scope(pages), "manuscript null")
         for stack in metrics.STACKS:
             for rs, bn in HOOKS:
                 text = manuscript_pages(pages, stack, rs, bn)
@@ -156,9 +159,10 @@ def main() -> None:
             print(f"  {name:28} {position:10} {label:17} " + ", ".join(f"{v} {vs.count(v)}" for v in ("pseudorandom", "driven", "nothing") if vs.count(v)))
 
 
-def check(pages: tuple[str, ...], rng: np.random.Generator) -> dict[tuple[str, str], bool]:
+def check(pages: tuple[str, ...]) -> dict[tuple[str, str], bool]:
     """Plants in the shape of the page set; whether each position is distinguishable there."""
     name = "+".join(pages) if len(pages) > 1 else pages[0]
+    rng = page_seed.np_rng(SEED, page_seed.scope(pages), "check null")
     shape = [[len(line.words) for line in page] for page in manuscript_pages(pages, "bucket", False, False)]
     program = sg.Program((2, "sign"), ("twin",), (4, "spoke"))
     reads: dict[tuple[str, bool | None], list[bool]] = {}
@@ -169,7 +173,7 @@ def check(pages: tuple[str, ...], rng: np.random.Generator) -> dict[tuple[str, s
         for marker, mode in (("none", "state"),) + sg.MARKER_COMBOS:
             machine = sg.Machine(program, driver, k, "group", marker=marker, marker_mode=mode)
             for rep in range(PLANT_REPS):
-                text = plant_pages(machine, random.Random(SEED * 100 + rep))
+                text = plant_pages(machine, page_seed.rng(SEED, page_seed.scope(pages), "plant", driver, marker, mode, rep))
                 for rs, bn in HOOKS:
                     hooked = [[dataclasses.replace(ln, words=hook_words(ln.words, rs, bn)) for ln in page] for page in text]
                     for position in POSITIONS:

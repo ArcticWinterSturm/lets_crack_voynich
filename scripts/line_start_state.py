@@ -40,6 +40,7 @@ the two nulls, the bn merge and the plant's error rates.
 
 Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
 (page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
+Randomness (page_seed): every measurement (hand, stack, hooks; check per plant) draws its null from its own stream.
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/line_start_state.py > line_start_state_run.txt
 """
@@ -60,6 +61,7 @@ import corpus  # noqa: E402
 import metrics  # noqa: E402
 import sieve_targets as st  # noqa: E402
 import sieve_grammar as sg  # noqa: E402
+import page_seed  # noqa: E402
 
 Word = tuple[str, ...]
 
@@ -260,7 +262,6 @@ def hooked(lines: list[Line], rs: bool, bn: bool) -> list[Line]:
 
 def main() -> None:
     corpus.reading_from_argv()
-    rng = random.Random(SEED)
     print("THE SETTING OF A LINE FROM ITS START: I(X; rest of the line) in bits, excess over the nulls seam / page / both, z;")
     print(f"  * = found (excess > 0 and z > {Z_FOUND} over both nulls). Features: w2 first symbol of word 2, first3 first symbols")
     print("  of words 3.., all3 every symbol of words 3...")
@@ -282,9 +283,9 @@ def main() -> None:
     want = {"indicator": True, "indicator shuffled": False, "none": False, "page": False}
     ok = True
     for name in ("indicator", "indicator shuffled", "none", "page"):
-        base = plant_lines(machines[name.split()[0]], random.Random(SEED), shuffle="shuffled" in name)
+        base = plant_lines(machines[name.split()[0]], page_seed.rng(SEED, "check", "plant"), shuffle="shuffled" in name)
         for rs, bn in ((False, False), (True, True)):
-            m = measure(hooked(base, rs, bn), rng)
+            m = measure(hooked(base, rs, bn), page_seed.rng(SEED, "check", name, rs, bn, "null"))
             show(f"{name} hooks {'on ' if rs else 'off'}", m)
             hit = found(m, "first3") or found(m, "all3")
             if hit != want[name]:
@@ -298,11 +299,11 @@ def main() -> None:
             for rs, bn in ((False, False), (True, False), (False, True), (True, True)):
                 if stack != "bucket" and (rs, bn) not in ((False, False), (True, True)):
                     continue
-                show(f"hand {hand} {stack:8} rs {int(rs)} bn {int(bn)}", measure(manuscript_lines(hand, stack, rs, bn, "first"), rng))
+                show(f"hand {hand} {stack:8} rs {int(rs)} bn {int(bn)}", measure(manuscript_lines(hand, stack, rs, bn, "first"), page_seed.rng(SEED, f"hand {hand}", "first", stack, rs, bn, "null")))
     print("\nMANUSCRIPT, X = the extra glyph (lines with one by the letters rule), bucket stack:")
     for hand in HANDS + ("123",):
         for rs, bn in ((False, False), (True, True)):
-            show(f"hand {hand} letter rs {int(rs)} bn {int(bn)}", measure(manuscript_lines(hand, "bucket", rs, bn, "letter"), rng))
+            show(f"hand {hand} letter rs {int(rs)} bn {int(bn)}", measure(manuscript_lines(hand, "bucket", rs, bn, "letter"), page_seed.rng(SEED, f"hand {hand}", "letter", rs, bn, "null")))
 
 
 if __name__ == "__main__":

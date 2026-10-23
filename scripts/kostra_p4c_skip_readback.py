@@ -37,6 +37,8 @@ Limits    one pf / rs variant per step; the cipher word stands in for the Latin 
 
 Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
 (page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
+Randomness: the control draws its plants, measures and random keys from streams of their own (page_seed); a probe
+arm from its own seed by name, as before.
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/kostra_p4c_skip_readback.py --section inscription > kostra_p4c_skip_readback_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/kostra_p4c_skip_readback.py --section control > kostra_p4c_skip_readback_control_run.txt
@@ -61,6 +63,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
+import page_seed  # noqa: E402
 import kostra  # noqa: E402
 import word_link as wl  # noqa: E402
 import fingerprints as fp  # noqa: E402
@@ -251,7 +254,6 @@ def cipher_starts(plain_words: tuple[str, ...], fold: dict[str, str]) -> dict[in
 
 def control(true_cfgs: list[rb.Config]) -> None:
     """Section control: planted Latin with a skip by rule, decrypted with the right and wrong schedules and keys."""
-    rng = random.Random(rb.SEED)
     lang = Language("latin")
     cfg = true_cfgs[0]
     ws = rb.Wheelset(cfg.pf, cfg.rs)
@@ -262,7 +264,7 @@ def control(true_cfgs: list[rb.Config]) -> None:
     print(f"   key of the inscription: {''.join(rd[0][i] for i in sorted(sol.key.values()))} on items {sorted(sol.key.values())}")
     print("   prediction (before the run): fails as without skip (kostra_p4c_readback section 5: full key z +0.61, random keys read as much) - the device's pieces are ambiguous")
     for planted in (Schedule("period", CONTROL_PERIOD, -cfg.step, cfg.step), Schedule("word", CONTROL_WORD_EVERY, -cfg.step, cfg.step)):
-        text, key, errs, sample, ambiguity = plant(ws, cfg, sol, rd, pages, lang, planted, rng)
+        text, key, errs, sample, ambiguity = plant(ws, cfg, sol, rd, pages, lang, planted, page_seed.rng(rb.SEED, "five", "plant", planted.name))
         print(f"\n-- plant with {planted.name} (phase random per line)")
         print(f"   plain: {sample} ...")
         print(f"   errors of the scribe: {dict(errs)}; letters {len(key)}")
@@ -277,7 +279,7 @@ def control(true_cfgs: list[rb.Config]) -> None:
             dec = arm.decrypt(frozenset(letters), sched)
             if band is None:
                 band = wl.language_band(wl_lines(dec, letters), seed=1)
-            st = measure(dec, [letters], lang, rng, band)
+            st = measure(dec, [letters], lang, page_seed.rng(rb.SEED, "five", "control measure", planted.name, label), band)
             rows[label] = st
             print(f"   {label} [{sched.name}]: {fmt(st)}")
             if label.startswith("full key, right"):
@@ -285,10 +287,10 @@ def control(true_cfgs: list[rb.Config]) -> None:
                     for i in range(2):
                         print(f"      {page} {i + 1}: {' '.join(rb.render(dec[page][i], letters))}")
         rand = []
-        for _ in range(CONTROL_RANDOM):
-            items = rng.sample(ws.device.writing, len(full))
+        for r in range(CONTROL_RANDOM):
+            items = page_seed.rng(rb.SEED, "five", "control random key", planted.name, r).sample(ws.device.writing, len(full))
             rl = dict(zip(items, full.values()))
-            rand.append(measure(arm.decrypt(frozenset(rl), planted), [rl], lang, rng, band))
+            rand.append(measure(arm.decrypt(frozenset(rl), planted), [rl], lang, page_seed.rng(rb.SEED, "five", "control random key measure", planted.name, r), band))
         print(f"   random keys of {len(full)} items, right schedule (n {len(rand)}): {fmt_mean(rand)}")
         right = rows["full key, right schedule"]
         passed = right["z"] > max(r["z"] for r in rand) + 2 and right["wl"]["word"] > max(r["wl"]["word"] for r in rand)

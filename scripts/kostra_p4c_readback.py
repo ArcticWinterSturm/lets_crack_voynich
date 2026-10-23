@@ -41,6 +41,8 @@ Limits    the key cell is an item here, not a character (canon rule 5: items of 
 
 Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
 (page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
+Randomness (page_seed): every purpose (cipher MI, stats per configuration, random keys, the plant) draws from its own
+stream, so the random keys stay the same items whatever the text.
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/kostra_p4c_readback.py > kostra_p4c_readback_run.txt
 """
 
@@ -62,6 +64,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
+import page_seed  # noqa: E402
 import kostra  # noqa: E402
 import metrics  # noqa: E402
 import fingerprints as fp  # noqa: E402
@@ -628,13 +631,12 @@ def plant(ws: Wheelset, cfg: Config, sol: Solution, pages: dict[str, list[list]]
 
 def main() -> None:
     corpus.reading_from_argv()
-    rng = random.Random(SEED)
     lang = Language("latin")
     true_cfgs, null_cfgs = load_hits()
     print(f"== kostra_p4c read-back: device {BASE.device_name}, turn char, empty no, mode merged; pages {' '.join(PAGES)}")
     print(f"   hits with the manuscript's table: {sum(c.seams for c in true_cfgs)} rows = {len(true_cfgs)} distinct (step, pf, rs) x seam variants (merged: the seam has nothing to act on)")
     print(f"   hits with a null table: {len(null_cfgs)} distinct (step, pf, rs, table), {sum(c.seams for c in null_cfgs)} rows")
-    null_pick = rng.sample(null_cfgs, len(true_cfgs))
+    null_pick = random.Random(SEED).sample(null_cfgs, len(true_cfgs))
     sets = {}
     page_cache = {}
 
@@ -647,7 +649,7 @@ def main() -> None:
     ws0, pages0 = wheelset(true_cfgs[0])
     print(f"   device: {ws0.device.n_settings} settings, {ws0.device.n_items} items, {len(ws0.device.always)} write at every setting ({' '.join(str(i) for i in ws0.device.always)}), longest piece {ws0.device.longest}")
     print(f"   pages: {', '.join(f'{p} {len(ls)} lines {sum(len(w) for l in ls for w in l)} words' for p, ls in pages0.items())}")
-    print(f"   {cipher_mi(pages0, rng)}")
+    print(f"   {cipher_mi(pages0, page_seed.rng(SEED, 'five', 'cipher mi'))}")
 
     print("\n== 1. the configurations and their keys (search again; 'subs' = units replaced by the table)")
     patterns_all = sorted({"".join(k) for k in kv.patterns("main")})
@@ -679,19 +681,19 @@ def main() -> None:
         rd = readings_of(sol.pattern, sol.key)
         keyed = frozenset(sol.key.values())
         dec = arm.decrypt(keyed)
-        st = stats(dec, rd, lang, rng)
+        st = stats(dec, rd, lang, page_seed.rng(SEED, "five", "stats", cfg.name))
         kind = "true" if cfg.table < 0 else "null"
         summary[kind].append(st)
         print(f"\n-- {cfg.name}, key {''.join(rd[0][i] for i in sorted(keyed))} on items {sorted(keyed)}\n   {fmt(st)}")
         if kind == "true":
-            show(arm, dec, rd[0], rng)
+            show(arm, dec, rd[0], page_seed.rng(SEED, "five", "show", cfg.name))
             if first_arm is None:
                 first_arm = (arm, cfg, sol, rd)
-            for _ in range(RANDOM_KEYS):
-                items = frozenset(rng.sample(ws.device.writing, len(keyed)))
+            for r in range(RANDOM_KEYS):
+                items = frozenset(page_seed.rng(SEED, "five", "random key", cfg.name, r).sample(ws.device.writing, len(keyed)))
                 letters = list(rd[0].values())
                 rk = [dict(zip(sorted(items), letters))]
-                summary["random"].append(stats(arm.decrypt(items), rk, lang, rng, RANDOM_PERMUTATIONS))
+                summary["random"].append(stats(arm.decrypt(items), rk, lang, page_seed.rng(SEED, "five", "random key stats", cfg.name, r), RANDOM_PERMUTATIONS))
 
     print("\n== summary (mean over arms; per arm above)")
     for kind, rows in summary.items():
@@ -705,29 +707,31 @@ def main() -> None:
 
     print("\n== 5. control: planted Latin enciphered by the first true configuration")
     arm0, cfg, sol, rd = first_arm
+    rng = page_seed.rng(SEED, "five", "plant")
     planted, full_key, errs, sample = plant(arm0.ws, cfg, sol, page_cache[(cfg.pf, cfg.rs)], lang, rng)
     print(f"   plain: {sample} ...")
     print(f"   errors of the scribe: {dict(errs)}; letters {len(full_key)}")
     parm = Arm(arm0.ws, cfg, planted)
-    print(f"   {cipher_mi(planted, rng)}")
+    print(f"   {cipher_mi(planted, page_seed.rng(SEED, 'five', 'plant cipher mi'))}")
     inv = {i: c for c, i in full_key.items()}
-    half_letters = rng.sample(sorted(full_key), len(full_key) // 2)
+    hrng = page_seed.rng(SEED, "five", "half key")
+    half_letters = hrng.sample(sorted(full_key), len(full_key) // 2)
     wrong_pool = [i for i in arm0.ws.device.writing if i not in full_key.values()]
-    half = {c: (full_key[c] if c in half_letters else wrong_pool.pop(rng.randrange(len(wrong_pool)))) for c in full_key}
+    half = {c: (full_key[c] if c in half_letters else wrong_pool.pop(hrng.randrange(len(wrong_pool)))) for c in full_key}
     arms = [("full key", {i: c for c, i in full_key.items()}), ("inscription key (8 letters)", rd[0]), ("half key wrong", {i: c for c, i in half.items()})]
     for label, letters in arms:
         dec = parm.decrypt(frozenset(letters))
-        st = stats(dec, [letters], lang, rng)
+        st = stats(dec, [letters], lang, page_seed.rng(SEED, "five", "plant stats", label))
         print(f"   {label}: {fmt(st)}")
         if label == "full key":
             for page in PAGES[:2]:
                 for i in range(2):
                     print(f"      {page} {i + 1}: {' '.join(render(dec[page][i], letters))}")
             rand = []
-            for _ in range(RANDOM_KEYS // 2):
-                items = rng.sample(arm0.ws.device.writing, len(letters))
+            for r in range(RANDOM_KEYS // 2):
+                items = page_seed.rng(SEED, "five", "plant random key", r).sample(arm0.ws.device.writing, len(letters))
                 rl = dict(zip(items, letters.values()))
-                rand.append(stats(parm.decrypt(frozenset(rl)), [rl], lang, rng, RANDOM_PERMUTATIONS))
+                rand.append(stats(parm.decrypt(frozenset(rl)), [rl], lang, page_seed.rng(SEED, "five", "plant random key stats", r), RANDOM_PERMUTATIONS))
             print(f"   random keys of {len(letters)} items on the plant (n {len(rand)}): read {sum(r['read'] for r in rand) / len(rand):.3f}, LM bits {sum(r['bits'] for r in rand) / len(rand):.3f}, z {sum(r['z'] for r in rand) / len(rand):+.2f}, MI whole {sum(r['mi_whole'][0] for r in rand) / len(rand):+.4f}, inner {sum(r['mi_inner'][0] for r in rand) / len(rand):+.4f}")
     _ = inv
 

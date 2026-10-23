@@ -57,6 +57,8 @@ Merged    nothing beyond the canon; words with an unreadable glyph stay in the l
 
 Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
 (page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
+Randomness (page_seed): every scope (page, the five) draws its nulls and plants from its own streams, so a page's
+numbers do not move when another page's text changes.
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/q_origin.py > q_origin_run.txt
 """
 
@@ -70,6 +72,7 @@ from dataclasses import dataclass
 import numpy as np
 
 import corpus
+import page_seed
 from canon_alphabet import unit_readings
 
 PAGES = ("f66r", "f49v", "f58r", "f85r1", "f85r2")
@@ -77,6 +80,7 @@ KINDS = "PC"
 PERMS = 400
 ALPHA = 0.01
 SEEDS = 30
+SEED = 20261022
 ODDS = 3.0
 ERRORS = 0.03
 POWER = 0.5
@@ -381,15 +385,16 @@ def report_real(name: str, lines: list[Line], pooled: bool, rng: np.random.Gener
     return perm, a, sig, rate
 
 
-def check(lines: list[Line], rate: float, pooled: bool, rng_np: np.random.Generator) -> dict[str, dict[str, float]]:
+def check(lines: list[Line], rate: float, pooled: bool, scope: str) -> dict[str, dict[str, float]]:
     """
     For every plant, the share of SEEDS texts on which every signature fires.
     """
     out = {}
-    for ki, kind in enumerate(("free", "lexical", "marker", "qokar", "rule", "seam")):
+    rng_np = page_seed.np_rng(SEED, scope, "check null")
+    for kind in ("free", "lexical", "marker", "qokar", "rule", "seam"):
         fired = Counter()
         for seed in range(SEEDS):
-            text = plant(lines, kind, rate, pooled, random.Random(seed * 7919 + ki))
+            text = plant(lines, kind, rate, pooled, page_seed.rng(SEED, scope, "plant", kind, seed))
             perm = perm_tests(population(text), pooled, rng_np)
             a = a_tests(text)
             for h, on in signatures(perm, a, pooled).items():
@@ -412,13 +417,13 @@ def main() -> None:
     print("  single page (11 to 44 q words) most are indistinguishable, f49v (11 q words) all.")
     print("  (second run: the first showed a_drop cannot tell the free plant from the lexical one, a is now the absence")
     print("  signature; the prediction for a stays: silent wherever any context fires.)")
-    rng_np = np.random.default_rng(20261022)
     lines_all = load()
     scopes = [(p, [line for line in lines_all if line.page == p], False) for p in PAGES] + [("all five", lines_all, True)]
     results = []
     for name, lines, pooled in scopes:
-        perm, a, sig, rate = report_real(name, lines, pooled, rng_np)
-        table = check(lines, rate, pooled, rng_np)
+        scope = "five" if pooled else name
+        perm, a, sig, rate = report_real(name, lines, pooled, page_seed.np_rng(SEED, scope, "manuscript null"))
+        table = check(lines, rate, pooled, scope)
         print(f"  check ({SEEDS} planted texts per plant, rate {rate:.2f}, odds {ODDS:g}, errors {ERRORS:.0%}): share of texts each signature fires")
         print("    plant      " + "  ".join(f"  {h}  " for h in "abcde"))
         for kind, row in table.items():
