@@ -1312,9 +1312,31 @@ status = "reads"
 note = "Read with scripts/hruba_family_verdict.py report > data/hruba_family_verdict_run.txt once the controls pass."
 
 [[family]]
+id = "sieve_pool_cut"
+pattern = '^sieve_pool_l2_cut_'
+title = "sieve pool · l2 · readback cut"
+description = "the sieve of machines over l2 (programs of length 2, every rule, cell rule and quarter automaton): floors 2+3 per hand only for the cores that read back (scripts/sieve_pool.py run --readback cut)"
+writeup = ""
+status = "reads"
+note = "Variant 2 of the pilot (data/sieve_pool_pilot_l2_run.txt): ~11 core-s a core, ~4 days of the pool, 1.7 % of the cores left for some hand; read with sieve_pool.py summary together with the complement."
+remotefox = "Čtení zpět jako řez napřed, za ním doplněk (23. 10.); nevybírat jednu hypotézu, otestovat všechny (22. 10.); každá ruka mohla mít jiné nastavení i algoritmus (22. 10.)."
+agent = "Čtení zpět (TAU 0,10, výhled 2 jednotky, 3 klíče) není ověřené (FAKTA I158); 13 podmínek z kontroly sieve_pool (M1 vypadl ze společné sady kvůli jednomu zasazenému stroji); 4 ze 672 nastavení písaře na jádro (dolní mez) (agent 23. 10.)."
+
+[[family]]
+id = "sieve_pool_compl"
+pattern = '^sieve_pool_l2_compl_'
+title = "sieve pool · l2 · cut complement"
+description = "the cores of l2 the readback cuts, through floors 2+3 per hand (scripts/sieve_pool.py run --readback complement); cut + complement = the sieve without the readback, no core run twice"
+writeup = ""
+status = "reads"
+note = "~129 core-s a core, ~47 days of the pool for l2; runs after the cut family; summary merges both by core."
+remotefox = "Doplněk za řezem čtením zpět, ať se neopakuje, co prošla varianta 2 (23. 10.)."
+agent = "Stejné osy a meze jako sieve_pool_cut; úloha 13 jader (~28 min v průměru) kvůli počtu úloh (agent 23. 10.)."
+
+[[family]]
 id = "sieve_pool"
 pattern = '^sieve_pool_'
-title = "sieve of machines · every axis, per hand"
+title = "sieve pool · every axis, per hand"
 description = "machines of the grammar (program x rule x cell rule x quarter automaton) through floor 1, the readback and floors 2+3 per hand 1, 2, 3, with scribe settings drawn per core (scripts/sieve_pool.py, scripts/sieve_axes.py)"
 writeup = ""
 status = "reads"

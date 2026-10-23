@@ -103,3 +103,42 @@ def test_marker_pilot_output_fits_a_try_and_round_trips():
     assert [(r["machine"], r["fails"], r["texts"]) for r in back] == [(r["machine"], r["fails"], r["texts"]) for r in results]
     with pytest.raises(ValueError):
         sg.compact_marker_results(results * 3, base)
+
+
+def test_cut_and_complement_jobs_are_named_apart():
+    cut = sieve_pool.job_lines("l2", 17323, "cut")[3].split()
+    compl = sieve_pool.job_lines("l2", 143912, "complement")[3].split()
+    assert lamac_queue.job_name(cut) == "sieve_pool_l2_cut_3of17323" and "cut" in cut
+    assert lamac_queue.job_name(compl) == "sieve_pool_l2_compl_3of143912" and "complement" in compl
+
+
+def test_cut_and_complement_run_floors_2_3_on_disjoint_cores_and_merge_into_mark(monkeypatch, tmp_path):
+    import json
+
+    space = sieve_pool.Space("l2")
+    reads_back = {}
+
+    def fake_readback(device, core, seed):
+        reads_back.setdefault(seed, seed % 2 == 0)
+        return {"amb2": 0.0 if reads_back[seed] else 0.5, "passed": reads_back[seed], "lost": 0.0}
+
+    def fake_floors(device, core, scribe, hand, kept, rng):
+        return {"passed": True, "texts": 1, "at": "latin F 0.14", "m1": True}
+
+    monkeypatch.setattr(sieve_pool.sx, "judge_readback", fake_readback)
+    monkeypatch.setattr(sieve_pool, "floors23_m1", fake_floors)
+    monkeypatch.setitem(sieve_pool._FLOOR1, "x", [])
+    monkeypatch.setattr(sieve_pool.sx, "floor1", lambda stat: [])
+    monkeypatch.setattr(sieve_pool.sx, "static", lambda device, core: {})
+    out = {}
+    for mode in ("mark", "cut", "complement"):
+        out[mode] = [sieve_pool.evaluate(*space.core(p), ["M4"], readback=mode) for p in range(12)]
+    ran_cut = {r["i"] for r in out["cut"] if "hands" in r}
+    ran_compl = {r["i"] for r in out["complement"] if "hands" in r}
+    assert ran_cut and ran_compl and not ran_cut & ran_compl
+    assert ran_cut | ran_compl == {r["i"] for r in out["mark"] if "hands" in r}
+    path = tmp_path / "both_run.txt"
+    path.write_text("\n".join("RESULT " + json.dumps(r) for r in out["complement"] + out["cut"]) + "\n")
+    merged = sieve_pool.load_records([str(path)])
+    assert sorted(r["i"] for r in merged) == sorted(r["i"] for r in out["mark"])
+    assert all("hands" in r for r in merged)

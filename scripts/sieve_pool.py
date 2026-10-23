@@ -7,8 +7,9 @@ Question  which values of which axes can the mechanism have, per hand: which cor
           automaton) survive floor 1, the readback and floors 2+3 for hand 1, 2, 3, and with which scribe.
 Floors    in order, the cheapest first: floor 1 (static on the program with the core's output control,
           sieve_grammar.floor1 against the widest hand band), readback (sieve_axes.judge_readback: some of 3 keys
-          reads back with amb2 <= 0.10) as a MARK, not a cut, until it is verified (FAKTA I158; --readback-cut makes
-          it a cut), floors 2+3 per hand (sieve_axes.floors23: SCRIBES_PER_CORE scribe settings drawn from the 672
+          reads back with amb2 <= 0.10; --readback: mark = floors 2+3 for every floor-1 survivor, cut = only for
+          the cores that read back, complement = only for those that do not; cut + complement = mark, without a
+          core run twice; RemoteFox 23 Oct: cut first, the complement after it), floors 2+3 per hand (sieve_axes.floors23: SCRIBES_PER_CORE scribe settings drawn from the 672
           of sieve_axes.SCRIBES by the core's seed, the same ones for every hand; a hand passes when some setting
           gives, in some language at some F of (0.14, 0.23, 0.32, 0.41, 0.5), ONE text with every kept condition
           inside the hand's band). A core that fails floor 1 is not tried further. The summary and the cost count
@@ -130,11 +131,14 @@ def scribes_for(seed: int, n: int = SCRIBES_PER_CORE) -> list[sx.Scribe]:
     return random.Random(seed).sample(sx.SCRIBES, n)
 
 
-def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_PER_CORE, readback_cut: bool = False) -> dict:
+READBACK_MODES = ("mark", "cut", "complement")
+
+
+def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_PER_CORE, readback: str = "mark") -> dict:
     """
-    Floor 1, readback, floors 2+3 per hand; the compact record of a core. The readback is a MARK (rb, rbp) unless
-    readback_cut: it is not verified yet (FAKTA I158), so floors 2+3 run for every floor-1 survivor and the summary
-    counts survivors with and without it.
+    Floor 1, readback, floors 2+3 per hand; the compact record of a core. The readback (rb, rbp) is not verified yet
+    (FAKTA I158): mark runs floors 2+3 for every floor-1 survivor; cut only for a core that reads back; complement
+    only for one that does not (the other cores of a complement run carry "in_cut": they are the cut run's).
     """
     t0 = time.time()
     seed = SEED * 1_000_003 + index
@@ -153,8 +157,10 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
     out["lost"] = round(rb["lost"], 3)
     out["rbp"] = rb["passed"]
     out["rb_sec"] = round(time.time() - t0, 2)
-    if readback_cut and not rb["passed"]:
+    if (readback == "cut" and not rb["passed"]) or (readback == "complement" and rb["passed"]):
         out["sec"] = out["rb_sec"]
+        if readback == "complement":
+            out["in_cut"] = True
         return out
     rng = random.Random(seed)
     hands = {}
@@ -263,7 +269,7 @@ def run(args: argparse.Namespace) -> None:
             progress.put("stopped", force=True)
             sys.exit(lamac.STOPPED)
         index, core = space.core(position)
-        rec = evaluate(index, core, kept, readback_cut=args.readback_cut)
+        rec = evaluate(index, core, kept, readback=args.readback)
         state["records"].append(rec)
         print("RESULT " + json.dumps(rec), flush=True)
         progress.done += 1
@@ -339,7 +345,7 @@ def report(records: list[dict]) -> None:
 
 
 def summary(args: argparse.Namespace) -> None:
-    records = list(load_records(args.files))
+    records = load_records(args.files)
     print("SUMMARY of the sieve pool: survivors per hand and axis value (share of all cores of the value that survive")
     print("every floor for the hand; n = cores with the value). A lower bound: SCRIBES_PER_CORE scribe settings a core.")
     report(records)
@@ -378,8 +384,12 @@ def summary(args: argparse.Namespace) -> None:
     print(f"\n  survivors without readback (any hand) listed in {SURVIVORS} with the readback mark: {len(kept_rows)}")
 
 
-def load_records(files: list[str]):
-    seen = set()
+def load_records(files: list[str]) -> list[dict]:
+    """
+    One record a core from the checkpoints or RESULT lines; a cut run and its complement are merged: the record where
+    floors 2+3 ran wins, a complement's "in_cut" placeholder never does.
+    """
+    best: dict[int, dict] = {}
     paths = [Path(f) for f in files] if files else sorted(Path("checkpoints").glob("sieve_pool_*.json")) + sorted(Path(".").glob("lamac_sieve_pool_*_run.txt"))
     for path in paths:
         if path.suffix == ".json":
@@ -387,13 +397,18 @@ def load_records(files: list[str]):
         else:
             recs = (json.loads(line[7:]) for line in path.read_text().splitlines() if line.startswith("RESULT "))
         for r in recs:
-            if r["i"] not in seen:
-                seen.add(r["i"])
-                yield r
+            old = best.get(r["i"])
+            if old is None or ("hands" in r and "hands" not in old) or (old.get("in_cut") and not r.get("in_cut")):
+                best[r["i"]] = r
+    return [r for r in best.values() if not r.get("in_cut")]
 
 
-def job_lines(space_name: str, shards: int) -> list[str]:
-    return [f"sieve_pool: run --space {space_name} --shard {i} --shards {shards} --job sieve_pool_{space_name}_{i}of{shards}" for i in range(shards)]
+JOB_TAG = {"mark": "", "cut": "cut_", "complement": "compl_"}
+
+
+def job_lines(space_name: str, shards: int, readback: str = "mark") -> list[str]:
+    tag = JOB_TAG[readback]
+    return [f"sieve_pool: run --space {space_name} --readback {readback} --shard {i} --shards {shards} --job sieve_pool_{space_name}_{tag}{i}of{shards}" for i in range(shards)]
 
 
 def plants() -> list[tuple[sx.Core, sx.Scribe, str]]:
@@ -631,7 +646,7 @@ def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary"))
     p.add_argument("--plants", default="0:999")
-    p.add_argument("--readback-cut", action="store_true", help="run: the readback cuts (default: a mark only, floors 2+3 for every floor-1 survivor)")
+    p.add_argument("--readback", default="mark", choices=READBACK_MODES, help="run, jobs: mark (floors 2+3 for every floor-1 survivor), cut (only cores that read back), complement (only cores that do not)")
     p.add_argument("--kept", default=None, help="run: comma-separated kept conditions instead of sieve_pool_check.json (a try on a machine without it)")
     p.add_argument("--space", default="l2", choices=tuple(SPACES))
     p.add_argument("--shard", type=int, default=0)
@@ -652,7 +667,7 @@ def main() -> None:
     elif a.what == "jobs":
         space = Space(a.space)
         per = a.cores_per_job or max(1, int(1200 / CORE_SECONDS))
-        for line in job_lines(a.space, math.ceil(space.size / per)):
+        for line in job_lines(a.space, math.ceil(space.size / per), a.readback):
             print(line)
     elif a.what == "run":
         run(a)
