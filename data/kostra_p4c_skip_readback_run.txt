@@ -1,0 +1,1051 @@
+== kostra_p4c skip read-back, 1. the inscription under a skip by rule (0 errors of the scribe)
+   schedules: period N 2..12 x every phase x shift (+-1, +-step); latin word / cipher word every k (1, 2, 3) x phase x shift
+   per configuration: the schedules composing (keys found, up to the cap), and whether the key of the slip solution is among them
+
+-- manuscript's table
+   char53 pfasis rsasis table manuscript: composing schedules 8 (period 8)
+      period 5 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 0 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 6 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 1 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 7 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 2 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 8 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 3 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 9 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 4 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 10 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 5 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 11 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 6 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 12 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 7 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+   char53 pfasis rsmerge table manuscript: composing schedules 8 (period 8)
+      period 5 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 0 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 6 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 1 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 7 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 2 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 8 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 3 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 9 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 4 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 10 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 5 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 11 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 6 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 12 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 7 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.f f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+   char42 pfasis rsmerge table manuscript: composing schedules 8 (latin 2, period 6)
+      period 7 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 4 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      period 8 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 5 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      period 9 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 6 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      period 10 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 7 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      period 11 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 8 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      period 12 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 9 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      latin 2 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 1 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      latin 3 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 1 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+   char4 pfasis rsmerge table manuscript: composing schedules 8 (latin 2, period 6)
+      period 7 -1: 112 solutions, 112 with a slip key; e.g. start 3 phase 4 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      period 8 -1: 176 solutions, 176 with a slip key; e.g. start 3 phase 5 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      period 9 -1: 176 solutions, 176 with a slip key; e.g. start 3 phase 6 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      period 10 -1: 176 solutions, 176 with a slip key; e.g. start 3 phase 7 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      period 11 -1: 176 solutions, 176 with a slip key; e.g. start 3 phase 8 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      period 12 -1: 176 solutions, 176 with a slip key; e.g. start 3 phase 9 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      latin 2 -1: 112 solutions, 112 with a slip key; e.g. start 3 phase 1 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      latin 3 -1: 112 solutions, 112 with a slip key; e.g. start 3 phase 1 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+   char53 pfmerge rsasis table manuscript: composing schedules 8 (period 8)
+      period 5 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 0 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 6 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 1 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 7 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 2 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 8 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 3 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 9 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 4 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 10 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 5 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 11 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 6 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+      period 12 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 7 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:s.e.e b@34:e h@19:l
+   char53 pfmerge rsmerge table manuscript: composing schedules 8 (period 8)
+      period 5 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 0 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 6 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 1 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 7 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 2 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 8 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 3 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 9 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 4 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 10 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 5 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 11 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 6 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+      period 12 -step: 60 solutions, 60 with a slip key; e.g. start 3 phase 7 pattern abcdaefgbh pieces a@3:o.t.e.e b@56:e.d c@41:d.aiin d@26:e.e a@11:t e@11:y.p f@64:k.e.e g@49:r.e.e b@34:e h@19:l
+   char42 pfmerge rsmerge table manuscript: composing schedules 8 (latin 2, period 6)
+      period 7 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 4 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      period 8 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 5 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      period 9 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 6 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      period 10 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 7 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      period 11 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 8 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      period 12 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 9 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      latin 2 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 1 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+      latin 3 +1: 24 solutions, 24 with a slip key; e.g. start 33 phase 1 pattern abacdefgbh pieces a@33:o.t b@7:e.e.e a@49:o c@24:d.aiin d@66:e.e e@40:t.y f@14:r.o g@56:e.e.r b@30:e.e.e h@4:l
+   char4 pfmerge rsmerge table manuscript: composing schedules 8 (latin 2, period 6)
+      period 7 -1: 112 solutions, 112 with a slip key; e.g. start 3 phase 4 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      period 8 -1: 176 solutions, 176 with a slip key; e.g. start 3 phase 5 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      period 9 -1: 176 solutions, 176 with a slip key; e.g. start 3 phase 6 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      period 10 -1: 176 solutions, 176 with a slip key; e.g. start 3 phase 7 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      period 11 -1: 176 solutions, 176 with a slip key; e.g. start 3 phase 8 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      period 12 -1: 176 solutions, 176 with a slip key; e.g. start 3 phase 9 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      latin 2 -1: 112 solutions, 112 with a slip key; e.g. start 3 phase 1 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+      latin 3 -1: 112 solutions, 112 with a slip key; e.g. start 3 phase 1 pattern abacdefgbh pieces a@3:o.t.e.e b@7:e a@11:v c@14:d.aiin d@18:e.e e@22:t.y f@26:r.o g@30:e.e.r b@34:e.e.e h@38:l
+   total composing (configuration x schedule): {'period': 56, 'latin': 8}
+
+-- null table (kostra_p4c_readback's pick)
+   char34 pfasis rsasis null table 2: composing schedules 8 (period 8)
+      period 2 +1: 8 solutions, 0 with a slip key; e.g. start 7 phase 1 pattern abacdebfgh pieces a@7:o b@42:r.e.e.e a@8:o c@43:d.aiin d@9:e.e.r e@44:y b@10:y f@45:k g@11:e.e.s.e h@46:e.e.r
+      period 6 +step: 80 solutions, 0 with a slip key; e.g. start 29 phase 2 pattern abacdefgbh pieces a@29:o b@63:r.e.e.e a@29:o c@63:d.aiin d@63:e e@29:e.t.y f@63:y g@29:n b@63:e.e.s.e h@29:e.e.r
+      period 7 +step: 80 solutions, 0 with a slip key; e.g. start 29 phase 3 pattern abacdefgbh pieces a@29:o b@63:r.e.e.e a@29:o c@63:d.aiin d@63:e e@29:e.t.y f@63:y g@29:n b@63:e.e.s.e h@29:e.e.r
+      period 8 +step: 80 solutions, 0 with a slip key; e.g. start 29 phase 4 pattern abacdefgbh pieces a@29:o b@63:r.e.e.e a@29:o c@63:d.aiin d@63:e e@29:e.t.y f@63:y g@29:n b@63:e.e.s.e h@29:e.e.r
+      period 9 +step: 80 solutions, 0 with a slip key; e.g. start 29 phase 5 pattern abacdefgbh pieces a@29:o b@63:r.e.e.e a@29:o c@63:d.aiin d@63:e e@29:e.t.y f@63:y g@29:n b@63:e.e.s.e h@29:e.e.r
+      period 10 +step: 80 solutions, 0 with a slip key; e.g. start 29 phase 6 pattern abacdefgbh pieces a@29:o b@63:r.e.e.e a@29:o c@63:d.aiin d@63:e e@29:e.t.y f@63:y g@29:n b@63:e.e.s.e h@29:e.e.r
+      period 11 +step: 80 solutions, 0 with a slip key; e.g. start 29 phase 7 pattern abacdefgbh pieces a@29:o b@63:r.e.e.e a@29:o c@63:d.aiin d@63:e e@29:e.t.y f@63:y g@29:n b@63:e.e.s.e h@29:e.e.r
+      period 12 +step: 80 solutions, 0 with a slip key; e.g. start 29 phase 8 pattern abacdefgbh pieces a@29:o b@63:r.e.e.e a@29:o c@63:d.aiin d@63:e e@29:e.t.y f@63:y g@29:n b@63:e.e.s.e h@29:e.e.r
+   char12 pfasis rsmerge null table 2: composing schedules 50 (latin 9, period 41)
+      period 2 +step: 400+ solutions, 0 with a slip key; e.g. start 50 phase 1 pattern abcdaebfgh pieces a@50:o b@6:t c@18:e.e d@42:e a@54:o.d e@10:d.e.e b@22:t.y f@46:d.k.e.d g@58:r.e.e h@14:d.ar
+      period 3 +1: 200+ solutions, 0 with a slip key; e.g. start 12 phase 0 pattern abacadefgh pieces a@12:o b@24:t.e.e a@36:d.o c@49:e.d.e a@61:d d@5:t.y e@18:d f@30:i g@42:e.e.r.e h@55:e.e.d
+      period 3 -1: 564+ solutions, 0 with a slip key; e.g. start 18 phase 2 pattern aabcdefgah pieces a@18:o.t a@29:e.e b@41:e.o c@53:e.d.e.e d@64:t.y e@8:y f@20:k.e.e g@31:r a@43:e.e h@55:e.d
+      period 3 +step: 616+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern abacdefgbh pieces a@18:o.t b@30:e a@42:e.e.o c@66:e.d.e.e d@10:t e@22:y f@46:d.k.e.d g@58:r b@2:d.e h@26:e.d
+      period 3 -step: 460+ solutions, 0 with a slip key; e.g. start 3 phase 1 pattern aabcbdefgh pieces a@3:o.t.e.e a@15:v.o b@15:y c@27:d.e b@39:e.t d@39:d e@51:y f@63:i g@63:e.e.r.e h@7:e.e.d
+      period 4 +1: 400+ solutions, 0 with a slip key; e.g. start 12 phase 1 pattern abacadefgh pieces a@12:o b@24:t.e.e a@36:d.o c@49:e.d.e a@61:d d@5:t.y e@17:d f@30:i g@42:e.e.r.e h@54:e.e.d
+      period 4 -1: 206+ solutions, 0 with a slip key; e.g. start 3 phase 0 pattern aabcdefgah pieces a@3:o.t.e.e a@15:v.o b@27:e.d.e c@39:e.t d@50:d e@62:d.k.e f@6:e g@18:r.e.e a@29:v h@41:y
+      period 4 +step: 376+ solutions, 0 with a slip key; e.g. start 18 phase 2 pattern abcdaefgbh pieces a@18:o.t b@30:e.e.e c@54:o d@66:e.d.e.e a@10:t e@22:y f@46:d.k.e.d g@58:r.e.e b@2:d h@14:d
+      period 4 -step: 43 solutions, 0 with a slip key; e.g. start 39 phase 1 pattern abcdaefgbh pieces a@39:o.t b@51:e.d c@63:e.o d@63:e.d.e.e a@7:t e@19:y f@31:y g@31:k.e b@43:e.r.e h@55:e.e.d
+      period 5 +1: 416+ solutions, 0 with a slip key; e.g. start 12 phase 2 pattern abacadefgh pieces a@12:o b@24:t.e.e a@36:d.o c@49:e.d.e a@61:d d@5:t.y e@17:d f@29:k g@42:e.e.r.e h@54:e.e.d
+      period 5 -1: 200+ solutions, 0 with a slip key; e.g. start 3 phase 0 pattern aabcdefgah pieces a@3:o.t.e.e a@15:v.o b@27:e.d.e c@39:e.t d@51:y e@62:d.k.e f@6:e g@18:r.e.e a@30:v h@42:d
+      period 5 +step: 200+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern abacdefgfh pieces a@18:o.t b@30:e a@42:e.e.o c@54:e.d.e d@66:d e@22:t f@34:y g@46:d.k.e.d f@58:r.e.e h@2:e.y
+      period 5 -step: 32 solutions, 0 with a slip key; e.g. start 61 phase 1 pattern abcdefbgbh pieces a@61:o.t b@5:d c@17:e.e.o d@29:e.d.e e@29:e.t.y f@41:y b@53:k.e g@65:e.r.e b@9:d h@9:e.d
+      period 6 +1: 448+ solutions, 0 with a slip key; e.g. start 3 phase 1 pattern abacdebfgh pieces a@3:o.t.e.e b@15:d a@27:o c@39:e.d d@51:e.d e@64:t.y b@8:d f@20:k.e.e g@32:r.e.e h@44:d.ar
+      period 6 -1: 236+ solutions, 0 with a slip key; e.g. start 3 phase 1 pattern aabcdefgah pieces a@3:o.t.e.e a@15:v.o b@27:e.d.e c@39:e.t d@51:y e@62:d.k.e f@6:e g@18:r.e.e a@30:v h@42:d
+      period 6 +step: 266+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern abacdefgfh pieces a@18:o.t b@30:e a@42:e.e.o c@54:e.d.e d@66:d e@10:t f@34:y g@46:d.k.e.d f@58:r.e.e h@2:e.y
+      period 6 -step: 64 solutions, 0 with a slip key; e.g. start 61 phase 2 pattern abcdefbgbh pieces a@61:o.t b@5:d c@17:e.e.o d@29:e.d.e e@29:e.t.y f@41:y b@53:k.e g@65:e.r.e b@9:d h@21:e.d
+      period 7 +1: 400+ solutions, 0 with a slip key; e.g. start 3 phase 2 pattern abacdebfgh pieces a@3:o.t.e.e b@15:d a@27:o c@39:e.d d@51:e.d e@64:t.y b@8:d f@20:k.e.e g@32:r.e.e h@44:d.ar
+      period 7 -1: 654+ solutions, 0 with a slip key; e.g. start 3 phase 2 pattern aabcdefgah pieces a@3:o.t.e.e a@15:v.o b@27:e.d.e c@39:e.t d@51:y e@62:d.k.e f@6:e g@18:r.e.e a@30:v h@42:d
+      period 7 +step: 272+ solutions, 0 with a slip key; e.g. start 18 phase 1 pattern abacdefgfh pieces a@18:o.t b@30:e a@42:e.e.o c@54:e.d.e d@66:d e@10:t f@34:y g@46:d.k.e.d f@58:r.e.e h@2:e.y
+      period 7 -step: 64 solutions, 0 with a slip key; e.g. start 61 phase 3 pattern abcdefbgbh pieces a@61:o.t b@5:d c@17:e.e.o d@29:e.d.e e@29:e.t.y f@41:y b@53:k.e g@65:e.r.e b@9:d h@21:e.d
+      period 8 +1: 400+ solutions, 0 with a slip key; e.g. start 3 phase 3 pattern abacdebfgh pieces a@3:o.t.e.e b@15:d a@27:o c@39:e.d d@51:e.d e@64:t.y b@8:d f@20:k.e.e g@32:r.e.e h@44:d.ar
+      period 8 -1: 654+ solutions, 0 with a slip key; e.g. start 3 phase 3 pattern aabcdefgah pieces a@3:o.t.e.e a@15:v.o b@27:e.d.e c@39:e.t d@51:y e@62:d.k.e f@6:e g@18:r.e.e a@30:v h@42:d
+      period 8 +step: 200+ solutions, 0 with a slip key; e.g. start 18 phase 2 pattern abacdefgfh pieces a@18:o.t b@30:e a@42:e.e.o c@54:e.d.e d@66:d e@10:t f@34:y g@46:d.k.e.d f@58:r.e.e h@2:e.y
+      period 8 -step: 64 solutions, 0 with a slip key; e.g. start 61 phase 4 pattern abcdefbgbh pieces a@61:o.t b@5:d c@17:e.e.o d@29:e.d.e e@29:e.t.y f@41:y b@53:k.e g@65:e.r.e b@9:d h@21:e.d
+      period 9 +1: 400+ solutions, 0 with a slip key; e.g. start 3 phase 4 pattern abacdebfgh pieces a@3:o.t.e.e b@15:d a@27:o c@39:e.d d@51:e.d e@64:t.y b@8:d f@20:k.e.e g@32:r.e.e h@44:d.ar
+      period 9 -1: 654+ solutions, 0 with a slip key; e.g. start 3 phase 4 pattern aabcdefgah pieces a@3:o.t.e.e a@15:v.o b@27:e.d.e c@39:e.t d@51:y e@62:d.k.e f@6:e g@18:r.e.e a@30:v h@42:d
+      period 9 +step: 200+ solutions, 0 with a slip key; e.g. start 18 phase 3 pattern abacdefgfh pieces a@18:o.t b@30:e a@42:e.e.o c@54:e.d.e d@66:d e@10:t f@34:y g@46:d.k.e.d f@58:r.e.e h@2:e.y
+      period 9 -step: 64 solutions, 0 with a slip key; e.g. start 61 phase 5 pattern abcdefbgbh pieces a@61:o.t b@5:d c@17:e.e.o d@29:e.d.e e@29:e.t.y f@41:y b@53:k.e g@65:e.r.e b@9:d h@21:e.d
+      period 10 +1: 400+ solutions, 0 with a slip key; e.g. start 3 phase 5 pattern abacdebfgh pieces a@3:o.t.e.e b@15:d a@27:o c@39:e.d d@51:e.d e@64:t.y b@8:d f@20:k.e.e g@32:r.e.e h@44:d.ar
+      period 10 -1: 654+ solutions, 0 with a slip key; e.g. start 3 phase 5 pattern aabcdefgah pieces a@3:o.t.e.e a@15:v.o b@27:e.d.e c@39:e.t d@51:y e@62:d.k.e f@6:e g@18:r.e.e a@30:v h@42:d
+      period 10 +step: 200+ solutions, 0 with a slip key; e.g. start 18 phase 4 pattern abacdefgfh pieces a@18:o.t b@30:e a@42:e.e.o c@54:e.d.e d@66:d e@10:t f@34:y g@46:d.k.e.d f@58:r.e.e h@2:e.y
+      period 10 -step: 64 solutions, 0 with a slip key; e.g. start 61 phase 6 pattern abcdefbgbh pieces a@61:o.t b@5:d c@17:e.e.o d@29:e.d.e e@29:e.t.y f@41:y b@53:k.e g@65:e.r.e b@9:d h@21:e.d
+      period 11 +1: 400+ solutions, 0 with a slip key; e.g. start 3 phase 6 pattern abacdebfgh pieces a@3:o.t.e.e b@15:d a@27:o c@39:e.d d@51:e.d e@64:t.y b@8:d f@20:k.e.e g@32:r.e.e h@44:d.ar
+      period 11 -1: 654+ solutions, 0 with a slip key; e.g. start 3 phase 6 pattern aabcdefgah pieces a@3:o.t.e.e a@15:v.o b@27:e.d.e c@39:e.t d@51:y e@62:d.k.e f@6:e g@18:r.e.e a@30:v h@42:d
+      period 11 +step: 200+ solutions, 0 with a slip key; e.g. start 18 phase 5 pattern abacdefgfh pieces a@18:o.t b@30:e a@42:e.e.o c@54:e.d.e d@66:d e@10:t f@34:y g@46:d.k.e.d f@58:r.e.e h@2:e.y
+      period 11 -step: 64 solutions, 0 with a slip key; e.g. start 61 phase 7 pattern abcdefbgbh pieces a@61:o.t b@5:d c@17:e.e.o d@29:e.d.e e@29:e.t.y f@41:y b@53:k.e g@65:e.r.e b@9:d h@21:e.d
+      period 12 +1: 400+ solutions, 0 with a slip key; e.g. start 3 phase 7 pattern abacdebfgh pieces a@3:o.t.e.e b@15:d a@27:o c@39:e.d d@51:e.d e@64:t.y b@8:d f@20:k.e.e g@32:r.e.e h@44:d.ar
+      period 12 -1: 654+ solutions, 0 with a slip key; e.g. start 3 phase 7 pattern aabcdefgah pieces a@3:o.t.e.e a@15:v.o b@27:e.d.e c@39:e.t d@51:y e@62:d.k.e f@6:e g@18:r.e.e a@30:v h@42:d
+      period 12 +step: 200+ solutions, 0 with a slip key; e.g. start 18 phase 6 pattern abacdefgfh pieces a@18:o.t b@30:e a@42:e.e.o c@54:e.d.e d@66:d e@10:t f@34:y g@46:d.k.e.d f@58:r.e.e h@2:e.y
+      period 12 -step: 64 solutions, 0 with a slip key; e.g. start 61 phase 8 pattern abcdefbgbh pieces a@61:o.t b@5:d c@17:e.e.o d@29:e.d.e e@29:e.t.y f@41:y b@53:k.e g@65:e.r.e b@9:d h@21:e.d
+      latin 1 +1: 200+ solutions, 0 with a slip key; e.g. start 12 phase 0 pattern abacadefgh pieces a@12:o b@24:t.e.e a@36:d.o c@49:e.d.e a@61:d d@5:t.y e@18:d f@30:i g@42:e.e.r.e h@54:e.e.d
+      latin 1 +step: 800+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern abacdefgbh pieces a@18:o.t b@30:e a@42:e.e.o c@66:e.d.e.e d@10:t e@22:y f@46:d.k.e.d g@58:r b@2:d.e h@14:d.ar
+      latin 1 -step: 119 solutions, 0 with a slip key; e.g. start 39 phase 0 pattern abcdaebfgh pieces a@39:o.t b@51:e.d c@63:e.o d@63:e.d.e.e a@7:t e@19:y b@19:d f@31:k.e g@43:e.r.e h@55:e.e.d
+      latin 2 +1: 400+ solutions, 0 with a slip key; e.g. start 3 phase 1 pattern abacdebfgh pieces a@3:o.t.e.e b@15:d a@27:o c@40:e.d.e d@52:e e@64:t.y b@8:d f@20:k.e.e g@32:r.e.e h@44:d.ar
+      latin 2 -1: 36 solutions, 0 with a slip key; e.g. start 47 phase 0 pattern abcdcefgbh pieces a@47:o.t b@59:d.e.e c@3:o d@15:d c@27:d.e e@39:e.t f@50:d g@62:d.k.e b@6:e.r.e h@18:e.e.d
+      latin 2 +step: 200+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern abacdefgfh pieces a@18:o.t b@30:e a@42:e.e.o c@54:e.d.e d@66:d e@10:t f@34:y g@46:d.k.e.d f@58:r.e.e h@2:e.y
+      latin 3 +1: 400+ solutions, 0 with a slip key; e.g. start 3 phase 1 pattern abacdebfgh pieces a@3:o.t.e.e b@15:d a@27:o c@40:e.d.e d@52:e e@64:t.y b@8:d f@20:k.e.e g@32:r.e.e h@44:d.ar
+      latin 3 -1: 36 solutions, 0 with a slip key; e.g. start 47 phase 2 pattern abcdcefgbh pieces a@47:o.t b@59:d.e.e c@3:o d@15:d c@27:d.e e@39:e.t f@50:d g@62:d.k.e b@6:e.r.e h@18:e.e.d
+      latin 3 +step: 200+ solutions, 0 with a slip key; e.g. start 18 phase 1 pattern abacdefgfh pieces a@18:o.t b@30:e a@42:e.e.o c@66:d d@10:d.e.e e@22:t f@34:y g@46:d.k.e.d f@58:r.e.e h@2:e.y
+   char27 pfmerge rsasis null table 1: composing schedules 68 (cipher 12, latin 12, period 44)
+      period 2 +1: 1000+ solutions, 0 with a slip key; e.g. start 58 phase 0 pattern aabcdefgah pieces a@58:s.e.e a@17:e.s.o.d b@45:aiin c@4:t.e d@32:e.y e@59:y f@19:k g@46:s.e.e a@6:s.e.e h@33:y
+      period 2 -1: 224+ solutions, 0 with a slip key; e.g. start 66 phase 1 pattern abacdefgbh pieces a@66:o b@24:t.e.e a@51:e.s c@9:d.aiin d@36:s.e.e e@62:y f@21:y g@47:k.e.e.o b@6:t h@32:e.e.s
+      period 2 +step: 2888+ solutions, 0 with a slip key; e.g. start 25 phase 1 pattern aabcbdefag pieces a@25:o a@11:t b@38:t.e.e.o c@24:d.aiin b@51:t.e.e d@37:x e@64:y f@50:k.e a@9:t g@63:e.e.e.t.y
+      period 2 -step: 1000+ solutions, 0 with a slip key; e.g. start 55 phase 1 pattern aabcdefgah pieces a@55:s.e.e a@55:e.e.s b@14:d.aiin c@14:s d@41:e.t e@41:y f@0:y g@0:k.e a@27:s.e.e h@27:e.e.s
+      period 3 +1: 2400+ solutions, 0 with a slip key; e.g. start 22 phase 1 pattern aabcdeafag pieces a@22:s.e.e a@49:e.e.s b@9:d.aiin c@36:s.e.e d@63:y e@23:y a@50:k f@9:e a@37:s.e.e g@64:e.e.s
+      period 3 -1: 1506+ solutions, 0 with a slip key; e.g. start 33 phase 2 pattern aabcdefgah pieces a@33:s.e.e.e.s a@59:s b@18:d c@45:aiin d@3:e.e.e e@30:x f@57:y g@15:k.e a@42:s.e.e.e h@1:s.y
+      period 3 +step: 2296+ solutions, 0 with a slip key; e.g. start 20 phase 0 pattern aabcbdefgh pieces a@20:s.e.e.e.s a@47:s b@6:d c@60:aiin b@19:e d@46:e.t.y.x e@32:k f@59:e g@18:s.e.e h@4:e.e.s
+      period 3 -step: 1112+ solutions, 0 with a slip key; e.g. start 49 phase 2 pattern aabcbdefgh pieces a@49:s.e.e a@49:e.e.s b@8:d c@35:aiin b@35:e.e.e d@62:y e@21:y f@21:k g@48:s.e.e.e h@7:e.e.s
+      period 4 +1: 2212+ solutions, 0 with a slip key; e.g. start 22 phase 2 pattern aabcdeafag pieces a@22:s.e.e a@49:e.e.s b@9:d.aiin c@36:s.e.e d@63:y e@22:y a@50:k f@9:e.e a@36:s.e.e g@63:e.y
+      period 4 -1: 1752+ solutions, 0 with a slip key; e.g. start 10 phase 2 pattern aabcdefgah pieces a@10:s.e.e a@37:e.e.s b@63:d.aiin c@22:e.e d@49:e.y e@8:y f@34:k g@61:e.e a@20:s.e.e h@47:e.y
+      period 4 +step: 2596+ solutions, 0 with a slip key; e.g. start 20 phase 0 pattern aabcbdefgh pieces a@20:s.e.e.e.s a@47:s b@6:d c@33:aiin b@19:e d@46:e.t.y.x e@5:k.e f@32:e.e g@18:s.e.e h@45:y
+      period 4 -step: 2148+ solutions, 0 with a slip key; e.g. start 22 phase 0 pattern aabcbdefgh pieces a@22:s.e.e a@49:e.e.s b@8:d c@35:aiin b@35:e.e.e d@62:y e@21:y f@48:k g@48:s.e.e.e h@7:e.e.s
+      period 5 +1: 1724+ solutions, 0 with a slip key; e.g. start 40 phase 1 pattern aabcdefgah pieces a@40:s.e.e a@67:e.e.s b@26:s c@53:aiin d@13:e.t e@40:e.y f@67:y g@26:k.e a@53:s.e.e.e h@13:e.s
+      period 5 -1: 2232+ solutions, 0 with a slip key; e.g. start 58 phase 2 pattern aabcbdefgh pieces a@58:o a@17:e.e b@44:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e.d g@0:s.s h@27:e.e.s
+      period 5 +step: 2311+ solutions, 0 with a slip key; e.g. start 20 phase 0 pattern aabcbdefag pieces a@20:s.e.e.e.s a@47:s b@6:s c@33:aiin b@60:s d@46:e.t.y.x e@5:k.e f@32:e.e a@59:s.e.e g@18:y
+      period 5 -step: 2200+ solutions, 0 with a slip key; e.g. start 16 phase 3 pattern aabcbdefgh pieces a@16:o a@43:e.e b@43:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@15:k.e g@42:e h@1:s.e.e.e.s
+      period 6 +1: 1475+ solutions, 0 with a slip key; e.g. start 9 phase 0 pattern aabcdefgah pieces a@9:s.e.e a@36:e.e.s b@63:d.aiin c@22:e.e d@49:e.y e@8:y f@36:k g@63:e.e a@22:s.e.e h@49:e.s
+      period 6 -1: 2888+ solutions, 0 with a slip key; e.g. start 58 phase 3 pattern aabcbdefgh pieces a@58:o a@17:e.e b@44:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@27:y
+      period 6 +step: 3048+ solutions, 0 with a slip key; e.g. start 20 phase 1 pattern aabcbdefag pieces a@20:s.e.e.e.s a@47:s b@6:s c@33:aiin b@60:s d@46:e.t.y.x e@5:k.e f@32:e.e a@59:s.e.e g@18:y
+      period 6 -step: 2466+ solutions, 0 with a slip key; e.g. start 16 phase 4 pattern aabcbdefgh pieces a@16:o a@43:e.e b@43:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@42:e h@1:s.e.e.e.s
+      period 7 +1: 1786+ solutions, 0 with a slip key; e.g. start 9 phase 0 pattern aabcdefgah pieces a@9:s.e.e a@36:e.e.s b@63:d.aiin c@22:e.e d@49:e.y e@8:y f@35:k.e g@63:s a@22:s.e.e h@49:e.s
+      period 7 -1: 2690+ solutions, 0 with a slip key; e.g. start 58 phase 4 pattern aabcbdefgh pieces a@58:o a@17:e.e b@44:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      period 7 +step: 2714+ solutions, 0 with a slip key; e.g. start 20 phase 2 pattern aabcbdefag pieces a@20:s.e.e.e.s a@47:s b@6:s c@33:aiin b@60:s d@46:e.t.y.x e@5:k.e f@32:e.e a@59:s.e.e g@18:y
+      period 7 -step: 2762+ solutions, 0 with a slip key; e.g. start 16 phase 5 pattern aabcbdefgh pieces a@16:o a@43:e.e b@43:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:t h@1:s.e.e.e.s
+      period 8 +1: 1904+ solutions, 0 with a slip key; e.g. start 9 phase 0 pattern aabcdefgah pieces a@9:s.e.e a@36:e.e.s b@63:d.aiin c@22:e.e d@49:e.y e@8:y f@35:k.e g@62:e a@22:s.e.e h@49:e.s
+      period 8 -1: 2736+ solutions, 0 with a slip key; e.g. start 58 phase 7 pattern aabcbdefag pieces a@58:o a@16:e.e b@43:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e.d a@1:e.e g@27:e.e.s
+      period 8 +step: 3246+ solutions, 0 with a slip key; e.g. start 20 phase 3 pattern aabcbdefag pieces a@20:s.e.e.e.s a@47:s b@6:s c@33:aiin b@60:s d@46:e.t.y.x e@5:k.e f@32:e.e a@59:s.e.e g@18:y
+      period 8 -step: 2950+ solutions, 0 with a slip key; e.g. start 16 phase 6 pattern aabcbdefgh pieces a@16:o a@43:e.e b@43:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      period 9 +1: 2078+ solutions, 0 with a slip key; e.g. start 9 phase 1 pattern aabcdefgah pieces a@9:s.e.e a@36:e.e.s b@63:d.aiin c@22:e.e d@49:e.y e@8:y f@35:k.e g@62:e a@22:s.e.e h@49:e.s
+      period 9 -1: 2694+ solutions, 0 with a slip key; e.g. start 58 phase 6 pattern aabcbdefgh pieces a@58:o a@17:e.e b@44:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      period 9 +step: 3046+ solutions, 0 with a slip key; e.g. start 20 phase 4 pattern aabcbdefag pieces a@20:s.e.e.e.s a@47:s b@6:s c@33:aiin b@60:s d@46:e.t.y.x e@5:k.e f@32:e.e a@59:s.e.e g@18:y
+      period 9 -step: 2950+ solutions, 0 with a slip key; e.g. start 16 phase 7 pattern aabcbdefgh pieces a@16:o a@43:e.e b@43:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      period 10 +1: 2200+ solutions, 0 with a slip key; e.g. start 9 phase 2 pattern aabcdefgah pieces a@9:s.e.e a@36:e.e.s b@63:d.aiin c@22:e.e d@49:e.y e@8:y f@35:k.e g@62:e a@22:s.e.e h@49:e.s
+      period 10 -1: 2694+ solutions, 0 with a slip key; e.g. start 58 phase 7 pattern aabcbdefgh pieces a@58:o a@17:e.e b@44:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      period 10 +step: 3046+ solutions, 0 with a slip key; e.g. start 20 phase 5 pattern aabcbdefag pieces a@20:s.e.e.e.s a@47:s b@6:s c@33:aiin b@60:s d@46:e.t.y.x e@5:k.e f@32:e.e a@59:s.e.e g@18:y
+      period 10 -step: 2950+ solutions, 0 with a slip key; e.g. start 16 phase 8 pattern aabcbdefgh pieces a@16:o a@43:e.e b@43:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      period 11 +1: 2200+ solutions, 0 with a slip key; e.g. start 9 phase 3 pattern aabcdefgah pieces a@9:s.e.e a@36:e.e.s b@63:d.aiin c@22:e.e d@49:e.y e@8:y f@35:k.e g@62:e a@22:s.e.e h@49:e.s
+      period 11 -1: 2694+ solutions, 0 with a slip key; e.g. start 58 phase 8 pattern aabcbdefgh pieces a@58:o a@17:e.e b@44:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      period 11 +step: 3046+ solutions, 0 with a slip key; e.g. start 20 phase 6 pattern aabcbdefag pieces a@20:s.e.e.e.s a@47:s b@6:s c@33:aiin b@60:s d@46:e.t.y.x e@5:k.e f@32:e.e a@59:s.e.e g@18:y
+      period 11 -step: 2950+ solutions, 0 with a slip key; e.g. start 16 phase 9 pattern aabcbdefgh pieces a@16:o a@43:e.e b@43:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      period 12 +1: 2200+ solutions, 0 with a slip key; e.g. start 9 phase 4 pattern aabcdefgah pieces a@9:s.e.e a@36:e.e.s b@63:d.aiin c@22:e.e d@49:e.y e@8:y f@35:k.e g@62:e a@22:s.e.e h@49:e.s
+      period 12 -1: 2694+ solutions, 0 with a slip key; e.g. start 58 phase 9 pattern aabcbdefgh pieces a@58:o a@17:e.e b@44:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      period 12 +step: 3046+ solutions, 0 with a slip key; e.g. start 20 phase 7 pattern aabcbdefag pieces a@20:s.e.e.e.s a@47:s b@6:s c@33:aiin b@60:s d@46:e.t.y.x e@5:k.e f@32:e.e a@59:s.e.e g@18:y
+      period 12 -step: 2950+ solutions, 0 with a slip key; e.g. start 16 phase 10 pattern aabcbdefgh pieces a@16:o a@43:e.e b@43:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      latin 1 +1: 200+ solutions, 0 with a slip key; e.g. start 36 phase 0 pattern abcdaebfgh pieces a@36:s.e.e b@63:s c@22:s.o.d d@50:aiin a@9:s.e.e e@36:y b@64:y f@23:k.e g@50:e.e.e h@9:t.e.y
+      latin 1 -1: 696+ solutions, 0 with a slip key; e.g. start 26 phase 0 pattern abacdefgfh pieces a@26:s.e.e.e.s.o.d b@53:aiin a@12:e c@38:e.e d@65:x e@24:y f@50:k g@9:e.e f@36:s.e.e h@63:e.y
+      latin 1 +step: 2094+ solutions, 0 with a slip key; e.g. start 20 phase 0 pattern aabcbdefgh pieces a@20:s.e.e.e.s a@47:s b@6:d c@60:aiin b@19:e d@46:e.t.y.x e@32:k f@59:s.e.e g@18:s.e.e h@45:y
+      latin 1 -step: 884+ solutions, 0 with a slip key; e.g. start 16 phase 0 pattern abacdefgbh pieces a@16:s b@43:e.e.e a@2:s.s c@2:d.aiin d@29:s.e.e e@56:y f@56:y g@15:k.e b@42:e h@1:s.e.e.e.s
+      latin 2 +1: 422+ solutions, 0 with a slip key; e.g. start 9 phase 0 pattern aabcdefgah pieces a@9:s.e.e a@36:e.e.s b@63:d.aiin c@22:e.e d@49:e.y e@8:y f@36:k g@63:e.e a@22:s.e.e h@49:e.s
+      latin 2 -1: 1076+ solutions, 0 with a slip key; e.g. start 58 phase 1 pattern aabcbdefgh pieces a@58:o a@17:e.e b@44:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      latin 2 +step: 1746+ solutions, 0 with a slip key; e.g. start 20 phase 1 pattern aabcbdefag pieces a@20:s.e.e.e.s a@47:s b@6:d c@60:aiin b@19:e d@46:e.t.y.x e@5:k.e f@32:s a@59:s.e.e g@18:t.y
+      latin 2 -step: 1678+ solutions, 0 with a slip key; e.g. start 6 phase 1 pattern abacdefgbh pieces a@6:s b@33:e.s.e.e.s a@60:s c@60:aiin d@19:e e@46:e.t.y.x f@5:k.e g@32:e.e b@59:s.e.e h@18:y
+      latin 3 +1: 980+ solutions, 0 with a slip key; e.g. start 9 phase 2 pattern aabcdefgah pieces a@9:s.e.e a@36:e.e.s b@63:d.aiin c@22:e.e d@49:e.y e@8:y f@36:k g@63:e.e a@22:s.e.e h@49:e.s
+      latin 3 -1: 1278+ solutions, 0 with a slip key; e.g. start 58 phase 1 pattern aabcbdefgh pieces a@58:o a@17:e.e b@44:e.e.s c@2:d.aiin b@29:s.e.e d@56:y e@15:y f@42:k.e g@1:s.e.e.e.s h@28:s
+      latin 3 +step: 2176+ solutions, 0 with a slip key; e.g. start 20 phase 1 pattern aabcbdefag pieces a@20:s.e.e.e.s a@47:s b@6:d c@60:aiin b@19:e d@46:e.t.y.x e@5:k.e f@32:s a@59:s.e.e g@18:t.y
+      latin 3 -step: 1878+ solutions, 0 with a slip key; e.g. start 6 phase 1 pattern abacdefgbh pieces a@6:s b@33:e.s.e.e.s a@60:s c@60:aiin d@19:e e@46:e.t.y.x f@5:k.e g@32:e.e b@59:s.e.e h@18:y
+      cipher 1 +1: 419+ solutions, 0 with a slip key; e.g. start 10 phase 0 pattern abcdaefgbh pieces a@10:o b@38:e.e c@65:e.e.s d@24:d.aiin a@51:t.e.e e@10:y f@37:x g@64:k.e.e b@23:e.t h@50:t.e.y
+      cipher 1 -1: 615+ solutions, 0 with a slip key; e.g. start 21 phase 0 pattern abcdaefgfh pieces a@21:s.e.e.e.s.o b@48:d c@7:aiin d@34:s.e.e a@61:y e@20:x f@47:k.e.e.e g@6:e f@33:t h@60:e.s
+      cipher 1 +step: 528+ solutions, 0 with a slip key; e.g. start 21 phase 0 pattern abcdaefgfh pieces a@21:s.e.e.e.s.o b@48:d c@7:aiin d@34:s.e.e a@61:y e@20:x f@47:k.e.e.e g@6:e f@33:t h@60:e.s
+      cipher 1 -step: 528+ solutions, 0 with a slip key; e.g. start 21 phase 0 pattern abcdaefgfh pieces a@21:s.e.e.e.s.o b@48:d c@7:aiin d@34:s.e.e a@61:y e@20:x f@47:k.e.e.e g@6:e f@33:t h@60:e.s
+      cipher 2 +1: 649+ solutions, 0 with a slip key; e.g. start 10 phase 1 pattern abcdaefgbh pieces a@10:o b@38:e.e c@65:e.e.s d@24:d.aiin a@51:t.e.e e@10:y f@37:x g@64:k.e.e b@23:e.t h@50:t.e.y
+      cipher 2 -1: 667+ solutions, 0 with a slip key; e.g. start 36 phase 1 pattern abacdefgbh pieces a@36:o b@62:t a@21:t.e.e c@48:o.d d@7:aiin e@34:e f@61:e.t.y.x g@20:k.e.e b@47:o.t h@6:e.e.s
+      cipher 2 +step: 630+ solutions, 0 with a slip key; e.g. start 21 phase 0 pattern abcdaefgfh pieces a@21:s.e.e.e.s.o b@48:d c@7:aiin d@34:s.e.e a@61:y e@20:x f@47:k.e.e.e g@6:e f@33:t h@60:e.s
+      cipher 2 -step: 830+ solutions, 0 with a slip key; e.g. start 21 phase 0 pattern abcdaefgfh pieces a@21:s.e.e.e.s.o b@48:d c@7:aiin d@34:s.e.e a@61:y e@20:x f@47:k.e.e.e g@6:e f@33:t h@60:e.s
+      cipher 3 +1: 679+ solutions, 0 with a slip key; e.g. start 10 phase 1 pattern abcdaefgbh pieces a@10:o b@38:e.e c@65:e.e.s d@24:d.aiin a@51:t.e.e e@10:y f@37:x g@64:k.e.e b@23:e.t h@50:t.e.y
+      cipher 3 -1: 697+ solutions, 0 with a slip key; e.g. start 36 phase 1 pattern abacdefgbh pieces a@36:o b@62:t a@21:t.e.e c@48:o.d d@7:aiin e@34:e f@61:e.t.y.x g@20:k.e.e b@47:o.t h@6:e.e.s
+      cipher 3 +step: 660+ solutions, 0 with a slip key; e.g. start 21 phase 0 pattern abcdaefgfh pieces a@21:s.e.e.e.s.o b@48:d c@7:aiin d@34:s.e.e a@61:y e@20:x f@47:k.e.e.e g@6:e f@33:t h@60:e.s
+      cipher 3 -step: 860+ solutions, 0 with a slip key; e.g. start 21 phase 0 pattern abcdaefgfh pieces a@21:s.e.e.e.s.o b@48:d c@7:aiin d@34:s.e.e a@61:y e@20:x f@47:k.e.e.e g@6:e f@33:t h@60:e.s
+   char36 pfmerge rsmerge null table 3: composing schedules 7 (latin 1, period 6)
+      period 2 -1: 56 solutions, 0 with a slip key; e.g. start 36 phase 0 pattern abacdebfgh pieces a@36:o.t.e b@4:e.e a@39:o c@7:d.o d@42:e.e.o e@10:y b@45:y f@13:k.e g@48:e.r.e.e h@16:e.d
+      period 2 +step: 7 solutions, 0 with a slip key; e.g. start 30 phase 0 pattern abcdcebfgh pieces a@30:o.t b@66:e.e.e.d c@2:d.aiin d@38:e.e c@42: e@10:y b@14:y f@50:k g@54:e.e.r h@22:e.e.e.d
+      period 4 +step: 128 solutions, 0 with a slip key; e.g. start 28 phase 1 pattern abacdebfgh pieces a@28:al. b@64:e.e.e a@32:d c@36:d.o d@4:e.e e@40:t.y b@8:y f@12:k.e.e g@48:r.e.e.e h@16:d
+      period 5 +step: 176 solutions, 0 with a slip key; e.g. start 28 phase 2 pattern abacdebfgh pieces a@28:al. b@64:e.e.e a@32:d c@36:d.o d@4:e.e e@40:t.y b@8:y f@44:k.e g@48:e.r.e.e h@16:e.d
+      period 7 -1: 48 solutions, 0 with a slip key; e.g. start 67 phase 5 pattern abcdaefgbh pieces a@67:o.t.e b@35:e.e.d c@2:d.aiin d@38:e.e a@6:o e@42:y f@10:y g@46:k.e b@14:e.r.e h@49:e.e.d
+      period 8 -1: 48 solutions, 0 with a slip key; e.g. start 67 phase 7 pattern abcdaefgbh pieces a@67:o.t.e b@34:e.e.d c@2:d.aiin d@38:e.e a@6:o e@42:y f@10:y g@46:k.e b@14:e.r.e h@49:e.e.d
+      latin 1 -1: 12 solutions, 0 with a slip key; e.g. start 24 phase 0 pattern abacadefgh pieces a@24:o b@60:t.e a@28:e.e.o c@63:d.aiin a@31:e.e.o d@67:y e@34:y f@2:k.e g@38:e.r.e h@6:e.e.d
+   char0 pfasis rsmerge null table 2: composing schedules 13 (period 13)
+      period 2 +1: 8 solutions, 0 with a slip key; e.g. start 61 phase 1 pattern abcdcefgbh pieces a@61:o.t b@62:e c@62:d d@63:e.o c@63:e e@64:d.e.e f@64:t.y g@65:d.k b@65:e.e.r h@66:e.e.e.d
+      period 2 -1: 628+ solutions, 0 with a slip key; e.g. start 3 phase 1 pattern aabcbdefgh pieces a@3:o.t.e.e a@2:v.o b@2:d c@1:i b@1:e.e d@0:t e@0:d f@67:d.k g@67:e.e.r h@66:e.e.e.d
+      period 3 +1: 344+ solutions, 0 with a slip key; e.g. start 3 phase 1 pattern abcdcebfgh pieces a@3:o.t.e.e b@3:e.o.d c@4:d d@4:d c@4:d e@5:t.y b@5:d f@5:k.e g@6:e.r.e h@6:e.e.d
+      period 4 -1: 200+ solutions, 0 with a slip key; e.g. start 36 phase 3 pattern abacdefgbh pieces a@36:o.t.e b@35:e.e.o.d a@35:aiin c@35:e.e d@35:t.y e@34:y f@34:k g@34:e.e.r b@34:d.e.e h@33:y
+      period 5 -1: 230+ solutions, 0 with a slip key; e.g. start 36 phase 4 pattern abacdefgbh pieces a@36:o.t.e b@35:e.e.o.d a@35:aiin c@35:e.e d@35:t.y e@35:d f@34:k g@34:e.e.r b@34:d.e.e h@34:y
+      period 6 -1: 326+ solutions, 0 with a slip key; e.g. start 36 phase 5 pattern abacdefgbh pieces a@36:o.t.e b@35:e.e.o.d a@35:aiin c@35:e.e d@35:t.y e@35:d f@35:i g@34:e.e.r b@34:d.e.e h@34:y
+      period 7 +1: 72 solutions, 0 with a slip key; e.g. start 8 phase 6 pattern abcdceafgh pieces a@8:o b@9:t c@9:d.e.e d@9:o c@9:e.d.e e@9:e.t.y a@9:d f@9:k.e.e g@10:r.e.e h@10:e.d
+      period 7 -1: 182 solutions, 0 with a slip key; e.g. start 36 phase 6 pattern abacdefgbh pieces a@36:o.t.e b@35:e.e.o.d a@35:aiin c@35:e.e d@35:t.y e@35:d f@35:i g@35:e.e.r b@34:d.e.e h@34:y
+      period 8 -1: 30 solutions, 0 with a slip key; e.g. start 10 phase 3 pattern abcdceafgh pieces a@10:o b@10:t c@10:d.e.e d@10:o c@10:e.d.e e@9:e.t.y a@9:d f@9:k.e.e g@9:r.e.e h@9:e.d
+      period 9 -1: 30 solutions, 0 with a slip key; e.g. start 10 phase 4 pattern abcdceafgh pieces a@10:o b@10:t c@10:d.e.e d@10:o c@10:e.d.e e@9:e.t.y a@9:d f@9:k.e.e g@9:r.e.e h@9:e.d
+      period 10 -1: 30 solutions, 0 with a slip key; e.g. start 10 phase 5 pattern abcdceafgh pieces a@10:o b@10:t c@10:d.e.e d@10:o c@10:e.d.e e@9:e.t.y a@9:d f@9:k.e.e g@9:r.e.e h@9:e.d
+      period 11 -1: 30 solutions, 0 with a slip key; e.g. start 10 phase 6 pattern abcdceafgh pieces a@10:o b@10:t c@10:d.e.e d@10:o c@10:e.d.e e@9:e.t.y a@9:d f@9:k.e.e g@9:r.e.e h@9:e.d
+      period 12 -1: 30 solutions, 0 with a slip key; e.g. start 10 phase 7 pattern abcdceafgh pieces a@10:o b@10:t c@10:d.e.e d@10:o c@10:e.d.e e@9:e.t.y a@9:d f@9:k.e.e g@9:r.e.e h@9:e.d
+   char58 pfmerge rsmerge null table 1: composing schedules 7 (period 7)
+      period 6 -1: 16 solutions, 0 with a slip key; e.g. start 47 phase 2 pattern aabcbdefgh pieces a@47:o a@37:t.e.e b@27:e.o.d.a c@17:e b@6:e d@64:t.y e@54:y f@44:k.e g@34:e.r.e h@24:e.e.d
+      period 7 -1: 16 solutions, 0 with a slip key; e.g. start 47 phase 3 pattern aabcbdefgh pieces a@47:o a@37:t.e.e b@27:e.o.d.a c@17:e b@6:e d@64:t.y e@54:y f@44:k.e g@34:e.r.e h@24:e.e.d
+      period 8 -1: 16 solutions, 0 with a slip key; e.g. start 47 phase 4 pattern aabcbdefgh pieces a@47:o a@37:t.e.e b@27:e.o.d.a c@17:e b@6:e d@64:t.y e@54:y f@44:k.e g@34:e.r.e h@24:e.e.d
+      period 9 -1: 16 solutions, 0 with a slip key; e.g. start 47 phase 5 pattern aabcbdefgh pieces a@47:o a@37:t.e.e b@27:e.o.d.a c@17:e b@6:e d@64:t.y e@54:y f@44:k.e g@34:e.r.e h@24:e.e.d
+      period 10 -1: 16 solutions, 0 with a slip key; e.g. start 47 phase 6 pattern aabcbdefgh pieces a@47:o a@37:t.e.e b@27:e.o.d.a c@17:e b@6:e d@64:t.y e@54:y f@44:k.e g@34:e.r.e h@24:e.e.d
+      period 11 -1: 16 solutions, 0 with a slip key; e.g. start 47 phase 7 pattern aabcbdefgh pieces a@47:o a@37:t.e.e b@27:e.o.d.a c@17:e b@6:e d@64:t.y e@54:y f@44:k.e g@34:e.r.e h@24:e.e.d
+      period 12 -1: 16 solutions, 0 with a slip key; e.g. start 47 phase 8 pattern aabcbdefgh pieces a@47:o a@37:t.e.e b@27:e.o.d.a c@17:e b@6:e d@64:t.y e@54:y f@44:k.e g@34:e.r.e h@24:e.e.d
+   char37 pfmerge rsasis null table 1: composing schedules 68 (cipher 12, latin 12, period 44)
+      period 2 +1: 1696+ solutions, 0 with a slip key; e.g. start 9 phase 0 pattern aabcdefgah pieces a@9:s.e.e a@46:e.e.s b@16:d.aiin c@53:t d@23:e.t e@60:y f@30:x g@67:k.e a@37:s.e.e h@6:e.e.s
+      period 2 -1: 2184+ solutions, 0 with a slip key; e.g. start 9 phase 0 pattern aabcdefgah pieces a@9:s.e.e a@46:e.e.s b@14:d.aiin c@51:t.e.e d@19:y e@56:y f@24:k g@61:e.e a@29:s.e.e h@66:e.y
+      period 2 +step: 394+ solutions, 0 with a slip key; e.g. start 12 phase 0 pattern abcdceafbg pieces a@12:s b@49:e.s c@55:e.e.s d@24:d.aiin c@30:s.e.e e@67:y a@5:y f@42:k.e.d b@48:s.e.e.e g@17:y
+      period 2 -step: 4088+ solutions, 0 with a slip key; e.g. start 3 phase 0 pattern aabcbdefag pieces a@3:o a@40:e b@40:t.e.e.o c@9:d.aiin b@9:t d@46:e.t.y.x e@46:k.e f@15:s a@15:d.e g@52:e.e.s
+      period 3 +1: 2728+ solutions, 0 with a slip key; e.g. start 7 phase 1 pattern aabcdefgah pieces a@7:s.e.e a@44:e.e.s b@14:d.aiin c@51:e.s d@20:e e@58:y f@27:y g@64:k.e.e a@34:s.e.e h@3:e.y
+      period 3 -1: 2800+ solutions, 0 with a slip key; e.g. start 9 phase 1 pattern aabcdefgah pieces a@9:s.e.e a@46:e.e.s b@14:d.aiin c@51:e.s d@20:e e@56:y f@25:y g@62:k.e.e.e a@30:s.e.e h@67:s
+      period 3 +step: 666+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern aabcdeafgh pieces a@18:s.e.e a@55:e.e.s b@24:d.aiin c@30:e.e.e d@67:y e@36:y a@42:k.e.d f@11:d g@48:t h@54:e.e.s
+      period 3 -step: 2996+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern aabcdeafgh pieces a@18:s.e.e a@55:e.e.s b@24:d.aiin c@24:s d@61:e.t.y.x e@30:k a@30:s.e.e f@67:e.e g@36:t h@36:y
+      period 4 +1: 3088+ solutions, 0 with a slip key; e.g. start 9 phase 1 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@66:k.e a@35:s.e.e g@4:e.e.s
+      period 4 -1: 3146+ solutions, 0 with a slip key; e.g. start 64 phase 0 pattern aabcbdefgh pieces a@64:s a@33:e.s.e.e.s b@2:d c@39:aiin b@7:e.e.e d@44:y e@13:y f@50:k.e g@18:s.e.e h@55:e.e.s
+      period 4 +step: 764+ solutions, 0 with a slip key; e.g. start 7 phase 0 pattern aabcdefgah pieces a@7:s.e.e a@44:e.e.s b@13:s c@50:aiin d@56:e.e.e e@25:y f@62:y g@31:k.e a@37:s.e.e h@6:e.e.s
+      period 4 -step: 1448+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern aabcdefgah pieces a@18:s.e.e a@55:e.e.s b@24:d.aiin c@61:e d@61:e.t.y.x e@30:k f@67:s g@36:t a@36:s.e.e h@5:t.y
+      period 5 +1: 1984+ solutions, 0 with a slip key; e.g. start 9 phase 2 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@65:k.e a@35:s.e.e g@4:e.e.s
+      period 5 -1: 3025+ solutions, 0 with a slip key; e.g. start 7 phase 0 pattern aabcbdefag pieces a@7:s.e.e a@44:e.e.s b@13:s c@50:aiin b@19:s.s d@55:e.y e@24:y f@61:k.e a@30:s.e.e g@67:e.e.s
+      period 5 +step: 1108+ solutions, 0 with a slip key; e.g. start 64 phase 1 pattern aabcdefgah pieces a@64:s a@33:e.s.e.e.s b@2:d.aiin c@39:e d@45:e.e e@14:y f@51:y g@20:k a@57:e.s h@63:e.e.e.t.y
+      period 5 -step: 1024+ solutions, 0 with a slip key; e.g. start 64 phase 0 pattern aabcdefgah pieces a@64:s a@33:e.s.e.e.s b@2:d.aiin c@39:e d@8:e.e e@8:y f@45:y g@14:k a@51:e.s h@20:s.e.e.e.s
+      period 6 +1: 1280+ solutions, 0 with a slip key; e.g. start 9 phase 3 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@65:k.e a@34:s.e.e g@4:e.e.s
+      period 6 -1: 2548+ solutions, 0 with a slip key; e.g. start 7 phase 1 pattern aabcbdefag pieces a@7:s.e.e a@44:e.e.s b@13:s c@50:aiin b@19:s.s d@55:e.y e@24:y f@61:k.e a@30:s.e.e g@67:e.e.s
+      period 6 +step: 1396+ solutions, 0 with a slip key; e.g. start 64 phase 3 pattern aabcdefgah pieces a@64:s a@33:e.s.e.e.s b@2:d.aiin c@8:e d@45:e.e e@14:y f@51:y g@20:k a@57:e.s h@63:e.e.e.t.y
+      period 6 -step: 1684+ solutions, 0 with a slip key; e.g. start 27 phase 5 pattern aabcbdefgh pieces a@27:s.e.e a@27:e.e.s b@64:s c@33:aiin b@2:s.s d@39:e.y e@8:y f@8:k g@45:s.e.e.e h@14:e.e.s
+      period 7 +1: 1362+ solutions, 0 with a slip key; e.g. start 9 phase 4 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@65:k.e a@34:s.e.e g@3:e.t.y
+      period 7 -1: 2422+ solutions, 0 with a slip key; e.g. start 7 phase 2 pattern aabcbdefag pieces a@7:s.e.e a@44:e.e.s b@13:s c@50:aiin b@19:s.s d@55:e.y e@24:y f@61:k.e a@30:s.e.e g@67:e.e.s
+      period 7 +step: 1480+ solutions, 0 with a slip key; e.g. start 49 phase 5 pattern aabcdefgah pieces a@49:s.e.e a@18:e.e.s b@24:d.aiin c@61:e d@30:s e@67:e f@36:y g@5:y a@42:k.e.d h@48:e.e.e.t.y
+      period 7 -step: 1636+ solutions, 0 with a slip key; e.g. start 27 phase 6 pattern aabcbdefgh pieces a@27:s.e.e a@27:e.e.s b@64:s c@33:aiin b@2:s.s d@39:e.y e@8:y f@45:k g@45:s.e.e.e h@14:e.e.s
+      period 8 +1: 1482+ solutions, 0 with a slip key; e.g. start 9 phase 5 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@65:k.e a@34:s.e.e g@3:e.t.y
+      period 8 -1: 2410+ solutions, 0 with a slip key; e.g. start 7 phase 3 pattern aabcbdefag pieces a@7:s.e.e a@44:e.e.s b@13:s c@50:aiin b@19:s.s d@55:e.y e@24:y f@61:k.e a@30:s.e.e g@67:e.e.s
+      period 8 +step: 1462+ solutions, 0 with a slip key; e.g. start 49 phase 7 pattern aabcdefgah pieces a@49:s.e.e a@55:e.e.s b@24:d.aiin c@61:e d@30:s e@67:e f@36:y g@5:y a@42:k.e.d h@48:e.e.e.t.y
+      period 8 -step: 2300+ solutions, 0 with a slip key; e.g. start 27 phase 7 pattern aabcbdefgh pieces a@27:s.e.e a@27:e.e.s b@64:s c@33:aiin b@2:s.s d@39:e.y e@8:y f@45:k.e.d g@14:e.e h@14:e.e.s
+      period 9 +1: 1972+ solutions, 0 with a slip key; e.g. start 9 phase 6 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@65:k.e a@34:s.e.e g@3:e.t.y
+      period 9 -1: 2434+ solutions, 0 with a slip key; e.g. start 7 phase 4 pattern aabcbdefag pieces a@7:s.e.e a@44:e.e.s b@13:s c@50:aiin b@19:s.s d@55:e.y e@24:y f@61:k.e a@30:s.e.e g@67:e.e.s
+      period 9 +step: 1522+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern aabcdefgah pieces a@18:s.e.e a@55:e.e.s b@24:d.aiin c@61:e d@30:s e@67:e f@36:y g@5:y a@42:k.e.d h@48:e.e.e.t.y
+      period 9 -step: 2556+ solutions, 0 with a slip key; e.g. start 27 phase 8 pattern aabcbdefag pieces a@27:s.e.e a@27:e.e.s b@64:s c@33:aiin b@2:s.s d@39:e.y e@8:y f@45:k.e.d a@14:s.e.e g@51:e.s
+      period 10 +1: 2220+ solutions, 0 with a slip key; e.g. start 9 phase 7 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@65:k.e a@34:s.e.e g@3:e.t.y
+      period 10 -1: 2458+ solutions, 0 with a slip key; e.g. start 7 phase 5 pattern aabcbdefag pieces a@7:s.e.e a@44:e.e.s b@13:s c@50:aiin b@19:s.s d@55:e.y e@24:y f@61:k.e a@30:s.e.e g@67:e.e.s
+      period 10 +step: 1738+ solutions, 0 with a slip key; e.g. start 18 phase 1 pattern aabcdefgah pieces a@18:s.e.e a@55:e.e.s b@24:d.aiin c@61:e d@30:s e@67:e f@36:y g@5:y a@42:k.e.d h@48:e.e.e.t.y
+      period 10 -step: 2708+ solutions, 0 with a slip key; e.g. start 27 phase 9 pattern aabcbdefag pieces a@27:s.e.e a@27:e.e.s b@64:s c@33:aiin b@2:s.s d@39:e.y e@8:y f@45:k.e.d a@14:s.e.e g@51:e.s
+      period 11 +1: 2268+ solutions, 0 with a slip key; e.g. start 9 phase 8 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@65:k.e a@34:s.e.e g@3:e.t.y
+      period 11 -1: 2482+ solutions, 0 with a slip key; e.g. start 7 phase 6 pattern aabcbdefag pieces a@7:s.e.e a@44:e.e.s b@13:s c@50:aiin b@19:s.s d@55:e.y e@24:y f@61:k.e a@30:s.e.e g@67:e.e.s
+      period 11 +step: 1770+ solutions, 0 with a slip key; e.g. start 18 phase 2 pattern aabcdefgah pieces a@18:s.e.e a@55:e.e.s b@24:d.aiin c@61:e d@30:s e@67:e f@36:y g@5:y a@42:k.e.d h@48:e.e.e.t.y
+      period 11 -step: 2756+ solutions, 0 with a slip key; e.g. start 27 phase 10 pattern aabcbdefag pieces a@27:s.e.e a@27:e.e.s b@64:s c@33:aiin b@2:s.s d@39:e.y e@8:y f@45:k.e.d a@14:s.e.e g@51:e.s
+      period 12 +1: 2316+ solutions, 0 with a slip key; e.g. start 9 phase 9 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@65:k.e a@34:s.e.e g@3:e.t.y
+      period 12 -1: 2506+ solutions, 0 with a slip key; e.g. start 7 phase 7 pattern aabcbdefag pieces a@7:s.e.e a@44:e.e.s b@13:s c@50:aiin b@19:s.s d@55:e.y e@24:y f@61:k.e a@30:s.e.e g@67:e.e.s
+      period 12 +step: 1794+ solutions, 0 with a slip key; e.g. start 18 phase 3 pattern aabcdefgah pieces a@18:s.e.e a@55:e.e.s b@24:d.aiin c@61:e d@30:s e@67:e f@36:y g@5:y a@42:k.e.d h@48:e.e.e.t.y
+      period 12 -step: 2804+ solutions, 0 with a slip key; e.g. start 27 phase 11 pattern aabcbdefag pieces a@27:s.e.e a@27:e.e.s b@64:s c@33:aiin b@2:s.s d@39:e.y e@8:y f@45:k.e.d a@14:s.e.e g@51:e.s
+      latin 1 +1: 1052+ solutions, 0 with a slip key; e.g. start 9 phase 0 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@29:y f@66:k.e a@35:s.e.e g@4:e.e.s
+      latin 1 -1: 544+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern aabcbdefgh pieces a@18:s.e.e a@55:e.e.s b@24:d c@60:aiin b@29:e.e d@66:e.y e@34:y f@3:k.e g@40:s.e.e h@9:t.e.y
+      latin 1 +step: 320+ solutions, 0 with a slip key; e.g. start 21 phase 0 pattern aabcdefgah pieces a@21:s.e.e.e.s.o a@58:s b@27:aiin c@33:t d@2:t e@39:e.y f@45:y g@14:k a@51:e.s h@20:s.e.e.e.s
+      latin 1 -step: 1728+ solutions, 0 with a slip key; e.g. start 18 phase 0 pattern aabcdeafgh pieces a@18:s.e.e a@55:e.e.s b@24:d.aiin c@24:s d@61:e.t.y.x e@30:k a@30:s.e.e f@67:s g@36:t h@5:t.y
+      latin 2 +1: 952+ solutions, 0 with a slip key; e.g. start 9 phase 1 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@65:k.e a@34:s.e.e g@3:e.t.y
+      latin 2 -1: 496+ solutions, 0 with a slip key; e.g. start 7 phase 0 pattern aabcdefgah pieces a@7:s.e.e a@44:e.e.s b@13:s c@50:aiin d@19:e e@56:e.t.y.x f@24:k g@61:e a@30:s.e.e h@67:e.e.s
+      latin 2 +step: 536+ solutions, 0 with a slip key; e.g. start 58 phase 0 pattern abcdceafbg pieces a@58:s.e.e b@27:e.e.s c@64:s d@33:aiin c@2:s.s e@39:e.y a@45:y f@14:k b@51:e.d g@20:s.e.e.e.s
+      latin 2 -step: 1200+ solutions, 0 with a slip key; e.g. start 64 phase 0 pattern aabcdefgah pieces a@64:s a@33:e.s.e.e.s b@2:d.aiin c@39:e.e d@8:e e@45:y f@45:y g@14:k a@51:e.s h@20:s.e.e.e.s
+      latin 3 +1: 1392+ solutions, 0 with a slip key; e.g. start 9 phase 1 pattern aabcbdefag pieces a@9:s.e.e a@46:e.e.s b@15:s c@53:aiin b@22:s d@59:t.e.y e@28:y f@65:k.e a@34:s.e.e g@3:e.t.y
+      latin 3 -1: 1136+ solutions, 0 with a slip key; e.g. start 21 phase 1 pattern aabcdefgah pieces a@21:s.e.e.e.s.o a@58:s b@27:aiin c@63:e.e d@32:e.y e@1:y f@38:k g@7:e.e.e a@44:e.s h@13:e.s
+      latin 3 +step: 1128+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      latin 3 -step: 1440+ solutions, 0 with a slip key; e.g. start 64 phase 1 pattern aabcdefgah pieces a@64:s a@33:e.s.e.e.s b@2:d.aiin c@2:s.s d@39:e.y e@8:y f@45:k g@14:e.e a@51:e.s h@20:e.e.s
+      cipher 1 +1: 688+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 1 -1: 688+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 1 +step: 688+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 1 -step: 688+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 2 +1: 792+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 2 -1: 792+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 2 +step: 792+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 2 -step: 792+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 3 +1: 888+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 3 -1: 888+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 3 +step: 888+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+      cipher 3 -step: 888+ solutions, 0 with a slip key; e.g. start 50 phase 0 pattern abcdaefgbh pieces a@50:s.e.e.e.s b@19:s.s c@56:aiin d@25:e.e a@62:e.y e@31:y f@0:k.e g@37:e b@6:o.s h@43:e.e.s
+   char60 pfasis rsmerge null table 2: composing schedules 48 (cipher 2, latin 7, period 39)
+      period 2 -1: 122 solutions, 0 with a slip key; e.g. start 14 phase 0 pattern aabcbdefgh pieces a@14:o a@6:t b@65:d.e.e c@57:o b@48:e.d.e.e d@40:t.y e@31:y f@23:k.e g@14:e.r.e h@6:e.e.d
+      period 2 -step: 64 solutions, 0 with a slip key; e.g. start 18 phase 1 pattern abacdebfgh pieces a@18:o.t b@18:e.e a@10:v.o c@10:e.d d@2:d.e e@2:t b@62:d f@62:d.k.e g@54:e.r.e h@54:e.e.d
+      period 3 +1: 180 solutions, 0 with a slip key; e.g. start 3 phase 2 pattern abcdaefgfh pieces a@3:o.t.e.e b@64:e c@56:o d@48:e.d.e.e a@41:t e@33:y f@25:d.k g@18:e.e.r f@10:e.d h@2:e.y
+      period 3 -1: 768+ solutions, 0 with a slip key; e.g. start 58 phase 1 pattern abacdebfgh pieces a@58:o.t b@50:e.e.e a@41:o c@33:e.d d@25:e.e e@16:t.y b@8:y f@0:k.e.e g@59:r.e.e h@51:e.d
+      period 3 -step: 320+ solutions, 0 with a slip key; e.g. start 46 phase 1 pattern abacdefgbh pieces a@46:o.t b@38:d.e.e a@38:o c@30:e d@22:d.e.e e@22:t.y f@14:d.k g@6:e.e b@6:r.d.e.e h@66:d
+      period 4 -1: 280+ solutions, 0 with a slip key; e.g. start 27 phase 0 pattern abcdaefgbh pieces a@27:o.t b@19:e.e c@11:e.o d@3:e.d.e.e a@62:t e@54:d f@46:d.k.e.d g@38:r b@29:e.e h@21:e.d
+      period 4 +step: 24 solutions, 0 with a slip key; e.g. start 63 phase 3 pattern abacdefgfh pieces a@63:o b@47:t.e a@39:e.e.o.d c@31:d.e.e d@23:t e@7:y f@67:d.k g@59:e.e.r f@51:d h@35:e.e.d
+      period 4 -step: 208+ solutions, 0 with a slip key; e.g. start 33 phase 3 pattern abacdebfgh pieces a@33:o b@33:t a@25:v c@17:e.e.o d@9:e.d.e e@9:e.t.y b@1:y f@61:k.e g@53:e.r.e.e h@53:e.y
+      period 5 +1: 64 solutions, 0 with a slip key; e.g. start 43 phase 0 pattern abcdcebfgh pieces a@43:o.t b@35:e.e c@27:d d@19:o c@11:e.d e@4:e.e b@64:t.y f@56:d.k.e g@48:e.r.e.e h@40:e.y
+      period 5 -1: 741+ solutions, 0 with a slip key; e.g. start 37 phase 1 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@13:e d@4:d.e.e e@64:t.y f@56:d.k.e g@48:d b@40:r.d.e.e h@31:y
+      period 5 +step: 308+ solutions, 0 with a slip key; e.g. start 10 phase 0 pattern abacdebfgh pieces a@10:o b@2:t a@62:d c@54:d d@46:e.o.d e@30:d.e.e b@22:t.y f@14:d.k g@6:e.e.r h@66:e.e.e.d
+      period 6 +1: 64 solutions, 0 with a slip key; e.g. start 43 phase 1 pattern abcdcebfgh pieces a@43:o.t b@35:e.e c@27:d d@19:o c@11:e.d e@4:e.e b@64:t.y f@56:d.k.e g@48:e.r.e.e h@40:e.y
+      period 6 -1: 836+ solutions, 0 with a slip key; e.g. start 37 phase 2 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@13:e d@4:d.e.e e@64:t.y f@56:d.k.e g@48:d b@40:r.d.e.e h@32:y
+      period 6 +step: 252+ solutions, 0 with a slip key; e.g. start 10 phase 0 pattern abacdebfgh pieces a@10:o b@2:t a@62:d c@54:d d@46:e.o.d e@38:d.e.e b@22:t.y f@14:d.k g@6:e.e.r h@66:e.e.e.d
+      period 6 -step: 224+ solutions, 0 with a slip key; e.g. start 37 phase 3 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@21:e.d d@13:d.e e@5:t.y f@65:d.k g@57:d b@49:e.r.e h@49:e.e.d
+      period 7 +1: 64 solutions, 0 with a slip key; e.g. start 43 phase 2 pattern abcdcebfgh pieces a@43:o.t b@35:e.e c@27:d d@19:o c@11:e.d e@4:e.e b@64:t.y f@56:d.k.e g@48:e.r.e.e h@40:e.y
+      period 7 -1: 700+ solutions, 0 with a slip key; e.g. start 37 phase 3 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@13:e d@4:d.e.e e@64:t.y f@56:d.k.e g@48:d b@40:r.d.e.e h@32:y
+      period 7 +step: 36 solutions, 0 with a slip key; e.g. start 10 phase 1 pattern abacdebfgh pieces a@10:o b@2:t a@62:d c@54:d d@46:e.o.d e@38:d.e.e b@22:t.y f@14:d.k g@6:e.e.r h@66:e.e.e.d
+      period 7 -step: 272+ solutions, 0 with a slip key; e.g. start 37 phase 5 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@29:o c@21:e.d d@13:d.e e@5:t.y f@65:d.k g@57:d b@49:e.r.e h@49:e.e.d
+      period 8 +1: 156 solutions, 0 with a slip key; e.g. start 43 phase 3 pattern abcdcebfgh pieces a@43:o.t b@35:e.e c@27:d d@19:o c@11:e.d e@4:e.e b@64:t.y f@56:d.k.e g@48:e.r.e.e h@40:e.y
+      period 8 -1: 608+ solutions, 0 with a slip key; e.g. start 37 phase 4 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@13:e d@4:d.e.e e@64:t.y f@56:d.k.e g@48:d b@40:r.d.e.e h@32:y
+      period 8 +step: 36 solutions, 0 with a slip key; e.g. start 10 phase 2 pattern abacdebfgh pieces a@10:o b@2:t a@62:d c@54:d d@46:e.o.d e@38:d.e.e b@22:t.y f@14:d.k g@6:e.e.r h@66:e.e.e.d
+      period 8 -step: 400+ solutions, 0 with a slip key; e.g. start 37 phase 7 pattern abacdefgbh pieces a@37:o.t b@37:d.e.e a@29:o c@21:e.d d@13:d.e e@5:t.y f@65:d.k g@57:d b@49:e.r.e h@49:e.e.d
+      period 9 +1: 156 solutions, 0 with a slip key; e.g. start 43 phase 4 pattern abcdcebfgh pieces a@43:o.t b@35:e.e c@27:d d@19:o c@11:e.d e@4:e.e b@64:t.y f@56:d.k.e g@48:e.r.e.e h@40:e.y
+      period 9 -1: 608+ solutions, 0 with a slip key; e.g. start 37 phase 5 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@13:e d@4:d.e.e e@64:t.y f@56:d.k.e g@48:d b@40:r.d.e.e h@32:y
+      period 9 +step: 504+ solutions, 0 with a slip key; e.g. start 10 phase 3 pattern abacdebfgh pieces a@10:o b@2:t a@62:d c@54:d d@46:e.o.d e@38:d.e.e b@22:t.y f@14:d.k g@6:e.e.r h@66:e.e.e.d
+      period 9 -step: 200+ solutions, 0 with a slip key; e.g. start 63 phase 1 pattern abcdcefgbh pieces a@63:o.t b@55:d.e.e c@47:o d@39:e.d c@31:v e@23:e.t f@15:d g@7:d.k.e b@7:e.r.e h@67:e.e.d
+      period 10 +1: 156 solutions, 0 with a slip key; e.g. start 43 phase 5 pattern abcdcebfgh pieces a@43:o.t b@35:e.e c@27:d d@19:o c@11:e.d e@4:e.e b@64:t.y f@56:d.k.e g@48:e.r.e.e h@40:e.y
+      period 10 -1: 608+ solutions, 0 with a slip key; e.g. start 37 phase 6 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@13:e d@4:d.e.e e@64:t.y f@56:d.k.e g@48:d b@40:r.d.e.e h@32:y
+      period 10 +step: 504+ solutions, 0 with a slip key; e.g. start 10 phase 4 pattern abacdebfgh pieces a@10:o b@2:t a@62:d c@54:d d@46:e.o.d e@38:d.e.e b@22:t.y f@14:d.k g@6:e.e.r h@66:e.e.e.d
+      period 10 -step: 200+ solutions, 0 with a slip key; e.g. start 63 phase 2 pattern abcdcefgbh pieces a@63:o.t b@55:d.e.e c@47:o d@39:e.d c@31:v e@23:e.t f@15:d g@7:d.k.e b@7:e.r.e h@67:e.e.d
+      period 11 +1: 156 solutions, 0 with a slip key; e.g. start 43 phase 6 pattern abcdcebfgh pieces a@43:o.t b@35:e.e c@27:d d@19:o c@11:e.d e@4:e.e b@64:t.y f@56:d.k.e g@48:e.r.e.e h@40:e.y
+      period 11 -1: 608+ solutions, 0 with a slip key; e.g. start 37 phase 7 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@13:e d@4:d.e.e e@64:t.y f@56:d.k.e g@48:d b@40:r.d.e.e h@32:y
+      period 11 +step: 504+ solutions, 0 with a slip key; e.g. start 10 phase 5 pattern abacdebfgh pieces a@10:o b@2:t a@62:d c@54:d d@46:e.o.d e@38:d.e.e b@22:t.y f@14:d.k g@6:e.e.r h@66:e.e.e.d
+      period 11 -step: 200+ solutions, 0 with a slip key; e.g. start 63 phase 3 pattern abcdcefgbh pieces a@63:o.t b@55:d.e.e c@47:o d@39:e.d c@31:v e@23:e.t f@15:d g@7:d.k.e b@7:e.r.e h@67:e.e.d
+      period 12 +1: 156 solutions, 0 with a slip key; e.g. start 43 phase 7 pattern abcdcebfgh pieces a@43:o.t b@35:e.e c@27:d d@19:o c@11:e.d e@4:e.e b@64:t.y f@56:d.k.e g@48:e.r.e.e h@40:e.y
+      period 12 -1: 608+ solutions, 0 with a slip key; e.g. start 37 phase 8 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@13:e d@4:d.e.e e@64:t.y f@56:d.k.e g@48:d b@40:r.d.e.e h@32:y
+      period 12 +step: 504+ solutions, 0 with a slip key; e.g. start 10 phase 6 pattern abacdebfgh pieces a@10:o b@2:t a@62:d c@54:d d@46:e.o.d e@38:d.e.e b@22:t.y f@14:d.k g@6:e.e.r h@66:e.e.e.d
+      period 12 -step: 200+ solutions, 0 with a slip key; e.g. start 63 phase 4 pattern abcdcefgbh pieces a@63:o.t b@55:d.e.e c@47:o d@39:e.d c@31:v e@23:e.t f@15:d g@7:d.k.e b@7:e.r.e h@67:e.e.d
+      latin 1 -1: 32 solutions, 0 with a slip key; e.g. start 46 phase 0 pattern abcdcebfgh pieces a@46:o.t b@38:e.e c@30:e d@21:o.d c@13:d.e e@5:e b@64:t.y f@56:d.k.e g@48:e.r.e.e h@40:e.y
+      latin 2 -1: 404+ solutions, 0 with a slip key; e.g. start 37 phase 1 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@12:y d@4:d.e.e e@64:t.y f@56:d.k.e g@48:d b@40:r.d.e.e h@32:y
+      latin 2 +step: 24 solutions, 0 with a slip key; e.g. start 10 phase 0 pattern abacdebfgh pieces a@10:o b@2:t a@62:d c@54:d d@46:e.o.d e@38:d.e.e b@22:t.y f@14:d.k g@6:e.e.r h@66:e.e.e.d
+      latin 2 -step: 48 solutions, 0 with a slip key; e.g. start 54 phase 1 pattern abcdcefgbh pieces a@54:o.t.e b@46:v c@38:e.o d@38:e.d.e c@30:e e@22:t.y f@14:d.k g@6:e.e.r b@66:v h@58:e.e.d
+      latin 3 -1: 404+ solutions, 0 with a slip key; e.g. start 37 phase 1 pattern abacdefgbh pieces a@37:o.t b@29:d.e.e a@21:o c@12:y d@4:d.e.e e@64:t.y f@56:d.k.e g@48:d b@40:r.d.e.e h@32:y
+      latin 3 +step: 24 solutions, 0 with a slip key; e.g. start 10 phase 2 pattern abacdebfgh pieces a@10:o b@2:t a@62:d c@54:d d@46:e.o.d e@38:d.e.e b@22:t.y f@14:d.k g@6:e.e.r h@66:e.e.e.d
+      latin 3 -step: 48 solutions, 0 with a slip key; e.g. start 54 phase 1 pattern abcdcefgbh pieces a@54:o.t.e b@46:v c@38:e.o d@38:e.d.e c@30:e e@22:t.y f@14:d.k g@6:e.e.r b@66:v h@58:e.e.d
+      cipher 2 -1: 96 solutions, 0 with a slip key; e.g. start 49 phase 0 pattern abcdefagah pieces a@49:o b@41:t c@32:d.e.e.o.d d@24:d.e.e e@16:t.y f@8:d.k a@0:d g@60:e.r a@52:d h@44:e.e.d
+      cipher 3 -1: 96 solutions, 0 with a slip key; e.g. start 49 phase 2 pattern abcdefagah pieces a@49:o b@41:t c@32:d.e.e.o.d d@24:d.e.e e@16:t.y f@8:d.k a@0:d g@60:e.r a@52:d h@44:e.e.d
+   total composing (configuration x schedule): {'period': 202, 'latin': 41, 'cipher': 26}
+
+   elapsed 20.1 min
+
+== 2. decrypting the five pages with a skip by rule
+   arms: true char53 pfasis rsasis table manuscript, char42 pfasis rsmerge table manuscript, char4 pfasis rsmerge table manuscript; null char34 pfasis rsasis null table 2, char12 pfasis rsmerge null table 2; random keys 1 per true configuration
+   schedules per arm: none, period N 2..12 x shifts (+-1, +-step), word k (1, 2, 3) x shifts; phase free per line
+   LM permutations 20; word_link null seam, 20 draws; band of the first true arm without skip (once)
+   band (raw low..high): word +0.0220..+0.4702, inner -0.2096..+0.2760, core -0.2475..+0.0475, predict +0.0143..+0.2050
+
+-- true char53 pfasis rsasis table manuscript
+   key ngfomule on items [0, 11, 12, 22, 28, 43, 45, 49]
+   no skip            read 0.642  LM z  +9.38 (4.423 b)  wl word +0.0569 inner +0.1638 core +0.0274 predict 0.041 language
+   period 2 +1        read 0.653  LM z  +7.40 (4.472 b)  wl word -0.0055 inner +0.0897 core +0.0093 predict 0.026 none
+   period 2 -1        read 0.655  LM z +11.15 (4.438 b)  wl word +0.0306 inner +0.0737 core -0.0247 predict 0.039 none
+   period 2 +step     read 0.650  LM z +12.66 (4.417 b)  wl word +0.0019 inner +0.1028 core +0.0036 predict 0.026 none
+   period 2 -step     read 0.649  LM z  +8.19 (4.619 b)  wl word +0.0437 inner +0.0626 core +0.0230 predict 0.055 none
+   period 3 +1        read 0.650  LM z  +8.78 (4.415 b)  wl word -0.0263 inner +0.1305 core +0.0129 predict 0.024 none
+   period 3 -1        read 0.654  LM z  +9.77 (4.416 b)  wl word -0.0071 inner +0.1060 core +0.0136 predict 0.044 none
+   period 3 +step     read 0.655  LM z  +8.90 (4.362 b)  wl word +0.0734 inner +0.1730 core +0.0300 predict 0.012 language
+   period 3 -step     read 0.664  LM z  +9.34 (4.491 b)  wl word -0.0006 inner +0.1021 core +0.0146 predict 0.017 language
+   period 4 +1        read 0.676  LM z  +9.77 (4.390 b)  wl word +0.0063 inner +0.1407 core +0.0350 predict 0.031 language
+   period 4 -1        read 0.664  LM z +12.37 (4.433 b)  wl word +0.0477 inner +0.2009 core -0.0025 predict 0.032 language
+   period 4 +step     read 0.658  LM z +10.21 (4.394 b)  wl word +0.0246 inner +0.1591 core +0.0030 predict 0.014 language
+   period 4 -step     read 0.658  LM z  +6.46 (4.509 b)  wl word +0.0617 inner +0.1609 core +0.0507 predict 0.034 language
+   period 5 +1        read 0.675  LM z  +7.54 (4.413 b)  wl word -0.0217 inner +0.1263 core +0.0272 predict 0.028 language
+   period 5 -1        read 0.669  LM z +12.28 (4.416 b)  wl word +0.0014 inner +0.1331 core +0.0317 predict 0.026 language
+   period 5 +step     read 0.654  LM z +11.33 (4.371 b)  wl word +0.0289 inner +0.1241 core +0.0188 predict 0.036 none
+   period 5 -step     read 0.661  LM z  +7.94 (4.472 b)  wl word +0.0202 inner +0.1276 core +0.0329 predict 0.022 none
+   period 6 +1        read 0.664  LM z +11.61 (4.407 b)  wl word -0.0170 inner +0.1868 core +0.0181 predict 0.018 language
+   period 6 -1        read 0.672  LM z  +8.18 (4.433 b)  wl word +0.0372 inner +0.1252 core -0.0193 predict 0.031 none
+   period 6 +step     read 0.659  LM z  +8.44 (4.400 b)  wl word +0.0153 inner +0.1146 core +0.0084 predict 0.041 none
+   period 6 -step     read 0.667  LM z +10.90 (4.454 b)  wl word +0.0212 inner +0.1366 core +0.0077 predict 0.017 language
+   period 7 +1        read 0.654  LM z  +9.16 (4.394 b)  wl word +0.0141 inner +0.1743 core +0.0343 predict 0.035 language
+   period 7 -1        read 0.674  LM z  +9.20 (4.432 b)  wl word +0.0400 inner +0.1451 core +0.0346 predict 0.021 language
+   period 7 +step     read 0.662  LM z  +6.59 (4.395 b)  wl word +0.0247 inner +0.1026 core +0.0424 predict 0.020 none
+   period 7 -step     read 0.666  LM z  +6.44 (4.454 b)  wl word +0.0134 inner +0.1296 core +0.0356 predict 0.032 language
+   period 8 +1        read 0.662  LM z  +9.77 (4.418 b)  wl word +0.0569 inner +0.1736 core +0.0239 predict 0.034 language
+   period 8 -1        read 0.684  LM z  +7.88 (4.436 b)  wl word +0.0376 inner +0.0801 core +0.0383 predict 0.032 none
+   period 8 +step     read 0.665  LM z +11.20 (4.383 b)  wl word -0.0034 inner +0.0866 core +0.0338 predict 0.029 none
+   period 8 -step     read 0.664  LM z  +7.78 (4.491 b)  wl word +0.0173 inner +0.1654 core +0.0280 predict 0.024 language
+   period 9 +1        read 0.661  LM z  +7.29 (4.424 b)  wl word +0.0625 inner +0.1799 core +0.0292 predict 0.035 language
+   period 9 -1        read 0.690  LM z  +6.83 (4.456 b)  wl word +0.0241 inner +0.0854 core +0.0868 predict 0.033 language
+   period 9 +step     read 0.660  LM z  +9.08 (4.379 b)  wl word +0.0215 inner +0.1599 core +0.0370 predict 0.023 language
+   period 9 -step     read 0.667  LM z  +5.87 (4.443 b)  wl word +0.0077 inner +0.1618 core +0.0265 predict 0.025 none
+   period 10 +1       read 0.662  LM z  +8.42 (4.423 b)  wl word -0.0070 inner +0.1187 core +0.0158 predict 0.015 none
+   period 10 -1       read 0.684  LM z  +7.81 (4.408 b)  wl word +0.0644 inner +0.1495 core +0.0473 predict 0.041 language
+   period 10 +step    read 0.663  LM z  +8.91 (4.438 b)  wl word +0.0167 inner +0.0969 core +0.0170 predict 0.030 none
+   period 10 -step    read 0.672  LM z  +7.47 (4.438 b)  wl word +0.0187 inner +0.1492 core +0.0120 predict 0.036 none
+   period 11 +1       read 0.664  LM z  +8.51 (4.406 b)  wl word -0.0161 inner +0.1088 core +0.0158 predict 0.013 language
+   period 11 -1       read 0.683  LM z  +6.07 (4.417 b)  wl word +0.0023 inner +0.1853 core +0.0531 predict 0.032 language
+   period 11 +step    read 0.663  LM z +11.90 (4.384 b)  wl word -0.0424 inner +0.1222 core +0.0471 predict 0.030 none
+   period 11 -step    read 0.667  LM z  +8.98 (4.452 b)  wl word +0.0465 inner +0.1275 core +0.0039 predict 0.041 language
+   period 12 +1       read 0.661  LM z  +9.34 (4.446 b)  wl word +0.0229 inner +0.1615 core -0.0017 predict 0.021 language
+   period 12 -1       read 0.681  LM z +10.11 (4.419 b)  wl word +0.0059 inner +0.1678 core +0.0542 predict 0.024 language
+   period 12 +step    read 0.664  LM z +11.64 (4.424 b)  wl word +0.0177 inner +0.1442 core +0.0270 predict 0.032 language
+   period 12 -step    read 0.671  LM z +10.22 (4.434 b)  wl word -0.0198 inner +0.1176 core +0.0001 predict 0.028 none
+   word 1 +1          read 0.652  LM z  +8.76 (4.408 b)  wl word +0.0183 inner +0.1268 core +0.0071 predict 0.032 language
+   word 1 -1          read 0.650  LM z  +8.18 (4.406 b)  wl word +0.0268 inner +0.1701 core +0.0596 predict 0.033 language
+   word 1 +step       read 0.645  LM z  +9.95 (4.356 b)  wl word -0.0121 inner +0.1028 core +0.0178 predict 0.023 none
+   word 1 -step       read 0.645  LM z  +9.48 (4.443 b)  wl word +0.0007 inner +0.1224 core +0.0222 predict 0.028 none
+   word 2 +1          read 0.653  LM z +10.83 (4.401 b)  wl word -0.0093 inner +0.1386 core +0.0100 predict 0.035 language
+   word 2 -1          read 0.665  LM z  +6.29 (4.397 b)  wl word +0.0295 inner +0.1112 core +0.0166 predict 0.028 none
+   word 2 +step       read 0.651  LM z  +8.81 (4.379 b)  wl word +0.0599 inner +0.2205 core +0.0182 predict 0.035 language
+   word 2 -step       read 0.656  LM z  +6.38 (4.441 b)  wl word +0.0343 inner +0.1517 core -0.0192 predict 0.037 language
+   word 3 +1          read 0.649  LM z +10.48 (4.402 b)  wl word +0.0190 inner +0.1074 core +0.0339 predict 0.037 none
+   word 3 -1          read 0.671  LM z  +8.20 (4.380 b)  wl word +0.0291 inner +0.0733 core +0.0358 predict 0.027 none
+   word 3 +step       read 0.657  LM z +11.93 (4.418 b)  wl word +0.0034 inner +0.1307 core +0.0285 predict 0.041 language
+   word 3 -step       read 0.658  LM z  +6.63 (4.428 b)  wl word +0.0444 inner +0.1814 core +0.0129 predict 0.039 language
+   best by LM z: period 2 +step; lines:
+      f66r 1: daiin oteedy opeeedy eeap eeefeey seed dy ypeees eeolpeed okedal s
+        -> en _f_?e__g_l_o f!g__g_f__o ml! g?_o?eo emmf o !gmm _mof!g_e_g efe! o
+      f66r 2: sair seeekey qokeed ar okal okedy qokeedy qokal okedy qokseed
+        -> o! ngg?o !l_g_mf ? o_l? uu__?__eo !ul_ego !el? og_g_lo !ougl_gl
+      f58r 1: or eeolfy seeofeey otor al eey eeof eeol seeoly otaly dal m
+        -> le eg?oo glogmg? lu?n ! g?o g?fg _mf_l __moufo __gu__?m f? f
+      f58r 2: dseeo dal or keey ol eeear eear tal ytal ytar ol eeokal
+        -> ugll f? f__l _ulo _l_u e_e_m! m? u? ou? o_u_! of uof!
+      f49v 1: seeor seeol peeokeeol
+        -> egme? eglf e?!f?g_egg
+      f49v 2: qokeey qokeeod seeo keey
+        -> !fgem !e_n_mff m_fo gleo
+      f85r1 1: pdseeeody seed ol seeey oteedy dseeedy soeeedy deeefoey sair seeedy s odair seeey
+        -> !umge__o_f_o gmgg l _om_g_o fumg_o fng_eo oue?eg? em_gmoeo ?! og_e__g_l? o lu! l_g_mo
+      f85r1 2: oin eeeey qoteedy otedy dol ar aiin okseed okeeedy otedy eekeedy otam
+        -> o?! g_e_uo !l??ugo _ug_f__o ffl ! ? l_uemel ggm_guo _fnfo gge_geo _?u!
+      f85r2 1: sain or or aiin opeedy
+        -> o! ol fl ? o!mg_o
+      f85r2 2: qotor seeeedy seeo daiin ol far ary
+        -> !nu_fe mmfo gleo n ef o !o
+
+-- true char42 pfasis rsmerge table manuscript
+   key ulfgemvo on items [1, 6, 13, 24, 28, 29, 32, 34]
+   no skip            read 0.682  LM z  +6.91 (4.837 b)  wl word +0.0266 inner +0.1398 core +0.0194 predict 0.022 language
+   period 2 +1        read 0.692  LM z  -0.18 (4.986 b)  wl word +0.0485 inner +0.1500 core +0.0469 predict 0.057 language
+   period 2 -1        read 0.681  LM z  +3.76 (4.882 b)  wl word +0.0720 inner +0.1145 core -0.0034 predict 0.031 language
+   period 2 +step     read 0.686  LM z  +6.11 (4.845 b)  wl word +0.0303 inner +0.1388 core +0.0133 predict 0.029 language
+   period 2 -step     read 0.679  LM z +11.06 (4.781 b)  wl word +0.0214 inner +0.1309 core +0.0113 predict 0.036 language
+   period 3 +1        read 0.692  LM z  +1.35 (4.968 b)  wl word +0.0250 inner +0.1601 core +0.0391 predict 0.056 language
+   period 3 -1        read 0.692  LM z  +4.67 (4.871 b)  wl word +0.0219 inner +0.1262 core +0.0201 predict 0.043 language
+   period 3 +step     read 0.689  LM z  +5.21 (4.833 b)  wl word +0.0098 inner +0.1887 core +0.0131 predict 0.048 language
+   period 3 -step     read 0.688  LM z  +9.06 (4.754 b)  wl word +0.0167 inner +0.0961 core +0.0153 predict 0.026 language
+   period 4 +1        read 0.686  LM z  +1.91 (4.941 b)  wl word -0.0164 inner +0.1355 core +0.0102 predict 0.013 none
+   period 4 -1        read 0.696  LM z  +7.03 (4.801 b)  wl word +0.0267 inner +0.1685 core +0.0283 predict 0.037 language
+   period 4 +step     read 0.697  LM z  +7.44 (4.829 b)  wl word +0.0488 inner +0.1759 core +0.0563 predict 0.037 language
+   period 4 -step     read 0.694  LM z  +9.34 (4.790 b)  wl word +0.0112 inner +0.0936 core +0.0214 predict 0.032 none
+   period 5 +1        read 0.694  LM z  +3.75 (4.825 b)  wl word +0.0091 inner +0.1558 core +0.0528 predict 0.047 language
+   period 5 -1        read 0.707  LM z  +5.62 (4.790 b)  wl word +0.0076 inner +0.1963 core +0.0502 predict 0.035 language
+   period 5 +step     read 0.697  LM z  +6.55 (4.856 b)  wl word +0.0323 inner +0.1971 core +0.0442 predict 0.031 language
+   period 5 -step     read 0.697  LM z  +9.93 (4.796 b)  wl word +0.0327 inner +0.1331 core +0.0165 predict 0.023 none
+   period 6 +1        read 0.696  LM z  +3.41 (4.906 b)  wl word -0.0168 inner +0.1643 core +0.0366 predict 0.038 language
+   period 6 -1        read 0.723  LM z  +4.66 (4.753 b)  wl word +0.0390 inner +0.1210 core +0.0233 predict 0.025 language
+   period 6 +step     read 0.702  LM z  +8.41 (4.851 b)  wl word +0.0381 inner +0.1782 core +0.0343 predict 0.032 language
+   period 6 -step     read 0.709  LM z  +7.23 (4.798 b)  wl word -0.0178 inner +0.1271 core +0.0289 predict 0.036 language
+   period 7 +1        read 0.699  LM z  +3.65 (4.917 b)  wl word -0.0046 inner +0.1671 core +0.0227 predict 0.031 language
+   period 7 -1        read 0.723  LM z  +4.04 (4.752 b)  wl word +0.0130 inner +0.1276 core +0.0182 predict 0.051 language
+   period 7 +step     read 0.703  LM z  +8.35 (4.847 b)  wl word +0.0639 inner +0.1353 core +0.0235 predict 0.027 language
+   period 7 -step     read 0.701  LM z  +8.53 (4.805 b)  wl word +0.0134 inner +0.1834 core +0.0499 predict 0.020 language
+   period 8 +1        read 0.703  LM z  +2.26 (4.920 b)  wl word +0.0115 inner +0.1701 core +0.0150 predict 0.055 language
+   period 8 -1        read 0.725  LM z  +5.14 (4.792 b)  wl word +0.0189 inner +0.1451 core -0.0010 predict 0.038 language
+   period 8 +step     read 0.702  LM z  +4.85 (4.834 b)  wl word +0.0664 inner +0.1675 core +0.0154 predict 0.030 language
+   period 8 -step     read 0.705  LM z  +8.04 (4.805 b)  wl word +0.0083 inner +0.1413 core +0.0437 predict 0.034 none
+   period 9 +1        read 0.703  LM z  +3.42 (4.900 b)  wl word +0.0183 inner +0.1179 core -0.0035 predict 0.035 none
+   period 9 -1        read 0.719  LM z  +4.66 (4.839 b)  wl word +0.0084 inner +0.1384 core +0.0089 predict 0.029 none
+   period 9 +step     read 0.702  LM z  +6.56 (4.843 b)  wl word +0.0733 inner +0.1581 core +0.0113 predict 0.029 language
+   period 9 -step     read 0.710  LM z +12.04 (4.781 b)  wl word +0.0513 inner +0.1624 core +0.0375 predict 0.025 language
+   period 10 +1       read 0.703  LM z  +0.80 (4.959 b)  wl word +0.0085 inner +0.0986 core +0.0201 predict 0.029 none
+   period 10 -1       read 0.716  LM z  +7.35 (4.831 b)  wl word +0.0474 inner +0.1262 core +0.0308 predict 0.052 none
+   period 10 +step    read 0.702  LM z  +6.42 (4.845 b)  wl word +0.0140 inner +0.1413 core +0.0347 predict 0.038 language
+   period 10 -step    read 0.710  LM z  +9.14 (4.803 b)  wl word +0.0291 inner +0.1332 core +0.0158 predict 0.032 none
+   period 11 +1       read 0.703  LM z  +2.75 (4.928 b)  wl word +0.0219 inner +0.1430 core +0.0197 predict 0.036 language
+   period 11 -1       read 0.715  LM z  +5.58 (4.837 b)  wl word +0.0252 inner +0.0873 core +0.0272 predict 0.026 none
+   period 11 +step    read 0.702  LM z  +4.94 (4.863 b)  wl word +0.0205 inner +0.1519 core +0.0270 predict 0.020 language
+   period 11 -step    read 0.708  LM z  +6.40 (4.805 b)  wl word +0.0074 inner +0.1039 core +0.0322 predict 0.027 none
+   period 12 +1       read 0.701  LM z  +2.71 (4.934 b)  wl word -0.0023 inner +0.1112 core +0.0337 predict 0.039 language
+   period 12 -1       read 0.712  LM z  +6.08 (4.842 b)  wl word +0.0522 inner +0.1344 core +0.0058 predict 0.024 language
+   period 12 +step    read 0.706  LM z  +7.21 (4.848 b)  wl word +0.0292 inner +0.1252 core +0.0260 predict 0.019 language
+   period 12 -step    read 0.708  LM z  +6.80 (4.819 b)  wl word +0.0384 inner +0.1140 core +0.0058 predict 0.039 none
+   word 1 +1          read 0.680  LM z  +2.12 (4.924 b)  wl word +0.0499 inner +0.1484 core +0.0295 predict 0.038 language
+   word 1 -1          read 0.685  LM z  +3.45 (4.857 b)  wl word +0.0310 inner +0.1316 core +0.0395 predict 0.045 language
+   word 1 +step       read 0.687  LM z  +7.68 (4.810 b)  wl word -0.0487 inner +0.1103 core +0.0241 predict 0.036 language
+   word 1 -step       read 0.685  LM z  +8.51 (4.841 b)  wl word -0.0005 inner +0.1553 core +0.0140 predict 0.024 language
+   word 2 +1          read 0.691  LM z  +2.58 (4.925 b)  wl word +0.0278 inner +0.1631 core +0.0114 predict 0.032 language
+   word 2 -1          read 0.710  LM z  +5.74 (4.801 b)  wl word +0.0729 inner +0.1637 core +0.0001 predict 0.050 language
+   word 2 +step       read 0.695  LM z  +6.74 (4.833 b)  wl word +0.0322 inner +0.1728 core +0.0230 predict 0.034 language
+   word 2 -step       read 0.698  LM z  +6.48 (4.857 b)  wl word -0.0045 inner +0.1520 core +0.0225 predict 0.046 language
+   word 3 +1          read 0.693  LM z  +2.61 (4.914 b)  wl word +0.0214 inner +0.1118 core +0.0172 predict 0.026 none
+   word 3 -1          read 0.706  LM z  +7.37 (4.834 b)  wl word -0.0041 inner +0.1124 core +0.0114 predict 0.030 none
+   word 3 +step       read 0.696  LM z  +6.71 (4.842 b)  wl word +0.0591 inner +0.1152 core +0.0207 predict 0.029 none
+   word 3 -step       read 0.696  LM z  +8.47 (4.816 b)  wl word +0.0552 inner +0.1210 core +0.0125 predict 0.034 none
+   best by LM z: period 9 -step; lines:
+      f66r 1: daiin oteedy opeeedy eeap eeefeey reed dy ypeeer eeolpeed okedal r
+        -> u f_ooofe v!m_e_ul e?! l_vfo?o lo?f mg g!v!g eff!?_of _fvmu! g
+      f66r 2: rair reeekey qokeed ar okal okedy qokeedy qokal okedy qokreed
+        -> g! eo_ev_ol _!fvvf ? mv! f__vofg !u_ue_ul !f?? f_vo_fg !vfgee_f
+      f58r 1: or eeolfy reeofeey otor al eey eeof eeol reeoly otaly dal m
+        -> fo effe_? o?gfumml _u!vl ? ll_e o?vl o?vf ge?ffg vu_?g ? _f
+      f58r 2: dreeo dal or keey ol eeear eear tal ytal ytar ol eeokal
+        -> ffeef ? vg ve_o vg vo_g __mm! v_? go? ??_! ff vfv?
+      f49v 1: reeor reeol peeokeeol
+        -> lvml eoo?f !o?fveevf
+      f49v 2: qokeey qokeeod reeo keey
+        -> !ffve !ffeeuf egm efo
+      f85r1 1: pdreeeody reed ol reeey oteedy dreeedy roeeedy deeefoey rair reeedy r odair reeey
+        -> !felovf? e?ef fm ef?g ooou_g umle_ul ofvlfe fo_e_ufl g! g?vfo o ff! ?eo_g
+      f85r1 2: oin eeeey qoteedy otedy dol ar aiin okreed okeeedy otedy eekeedy otam
+        -> v?u vv__o !f_oooue f!mu_? uff g u _f_vo__gof fvee?__mo _f__oofg evmul v!!
+      f85r2 1: rain or or aiin opeedy
+        -> g! ul ml u _f!oo_fl
+      f85r2 2: qotor reeeedy reeo daiin ol far ary
+        -> !mufe ?eooue g_m__?__m fu mf eg g_o
+
+-- true char4 pfasis rsmerge table manuscript
+   key veofulmg on items [28, 33, 34, 40, 41, 47, 55, 64]
+   no skip            read 0.586  LM z  +5.77 (4.700 b)  wl word -0.0571 inner -0.0384 core -0.0143 predict 0.071 none
+   period 2 +1        read 0.616  LM z  +0.97 (4.881 b)  wl word -0.0443 inner +0.0354 core +0.0018 predict 0.057 none
+   period 2 -1        read 0.594  LM z  -0.38 (4.917 b)  wl word +0.0267 inner +0.0395 core -0.0043 predict 0.082 none
+   period 2 +step     read 0.590  LM z  +0.96 (4.899 b)  wl word -0.0050 inner -0.0330 core -0.0182 predict 0.063 none
+   period 2 -step     read 0.586  LM z  +1.45 (4.903 b)  wl word +0.0088 inner +0.0019 core -0.0061 predict 0.080 none
+   period 3 +1        read 0.612  LM z  +3.24 (4.804 b)  wl word -0.0002 inner +0.0633 core -0.0156 predict 0.033 none
+   period 3 -1        read 0.608  LM z  +1.14 (4.900 b)  wl word +0.0505 inner +0.0832 core -0.0146 predict 0.068 language
+   period 3 +step     read 0.601  LM z  +1.83 (4.866 b)  wl word -0.0396 inner -0.0335 core -0.0116 predict 0.074 none
+   period 3 -step     read 0.593  LM z  +2.25 (4.853 b)  wl word -0.0455 inner +0.0243 core -0.0166 predict 0.086 none
+   period 4 +1        read 0.631  LM z  +4.12 (4.724 b)  wl word +0.0061 inner +0.0568 core -0.0069 predict 0.067 none
+   period 4 -1        read 0.617  LM z  +0.43 (4.894 b)  wl word -0.0168 inner +0.0085 core +0.0088 predict 0.046 none
+   period 4 +step     read 0.602  LM z  +4.54 (4.790 b)  wl word -0.0798 inner -0.0002 core -0.0217 predict 0.072 none
+   period 4 -step     read 0.596  LM z  +2.09 (4.871 b)  wl word -0.0552 inner +0.0777 core -0.0211 predict 0.074 none
+   period 5 +1        read 0.613  LM z  +0.52 (4.889 b)  wl word +0.0656 inner +0.0888 core -0.0191 predict 0.083 none
+   period 5 -1        read 0.615  LM z  +2.21 (4.800 b)  wl word +0.0244 inner +0.0497 core -0.0047 predict 0.087 none
+   period 5 +step     read 0.606  LM z  +3.79 (4.794 b)  wl word -0.0489 inner -0.0380 core -0.0199 predict 0.067 none
+   period 5 -step     read 0.604  LM z  +1.79 (4.843 b)  wl word -0.0960 inner +0.0843 core -0.0100 predict 0.070 none
+   period 6 +1        read 0.609  LM z  +0.85 (4.892 b)  wl word +0.0714 inner +0.1056 core -0.0008 predict 0.067 none
+   period 6 -1        read 0.608  LM z  +2.87 (4.855 b)  wl word +0.0134 inner +0.0051 core -0.0057 predict 0.074 none
+   period 6 +step     read 0.608  LM z  +4.33 (4.786 b)  wl word +0.0171 inner +0.0243 core -0.0286 predict 0.072 none
+   period 6 -step     read 0.602  LM z  +2.37 (4.829 b)  wl word -0.0559 inner +0.0428 core -0.0116 predict 0.084 none
+   period 7 +1        read 0.606  LM z  +2.00 (4.851 b)  wl word +0.0511 inner +0.1000 core +0.0085 predict 0.062 language
+   period 7 -1        read 0.613  LM z  +3.65 (4.830 b)  wl word -0.0808 inner +0.0444 core +0.0028 predict 0.067 none
+   period 7 +step     read 0.609  LM z  +3.96 (4.771 b)  wl word -0.0240 inner +0.0196 core -0.0044 predict 0.080 none
+   period 7 -step     read 0.606  LM z  +2.96 (4.842 b)  wl word -0.0415 inner +0.0433 core -0.0032 predict 0.070 none
+   period 8 +1        read 0.604  LM z  +2.21 (4.837 b)  wl word -0.0214 inner +0.0686 core +0.0084 predict 0.072 none
+   period 8 -1        read 0.605  LM z  +2.72 (4.841 b)  wl word -0.0312 inner +0.0437 core -0.0131 predict 0.075 none
+   period 8 +step     read 0.608  LM z  +4.54 (4.757 b)  wl word +0.0006 inner +0.0277 core -0.0165 predict 0.061 none
+   period 8 -step     read 0.609  LM z  +3.83 (4.812 b)  wl word -0.0306 inner +0.0729 core +0.0001 predict 0.051 none
+   period 9 +1        read 0.609  LM z  +2.96 (4.810 b)  wl word +0.0419 inner +0.0758 core -0.0089 predict 0.072 none
+   period 9 -1        read 0.608  LM z  +1.35 (4.848 b)  wl word -0.0899 inner +0.0501 core -0.0150 predict 0.081 none
+   period 9 +step     read 0.608  LM z  +4.44 (4.784 b)  wl word -0.0734 inner +0.0131 core -0.0169 predict 0.086 none
+   period 9 -step     read 0.611  LM z  +1.54 (4.836 b)  wl word -0.0589 inner +0.0581 core -0.0071 predict 0.083 none
+   period 10 +1       read 0.610  LM z  +2.77 (4.812 b)  wl word +0.0031 inner +0.0604 core +0.0001 predict 0.069 none
+   period 10 -1       read 0.610  LM z  +2.24 (4.842 b)  wl word -0.0021 inner +0.0401 core -0.0025 predict 0.060 none
+   period 10 +step    read 0.609  LM z  +3.44 (4.758 b)  wl word -0.0604 inner -0.0547 core -0.0090 predict 0.070 none
+   period 10 -step    read 0.614  LM z  +2.81 (4.809 b)  wl word -0.0100 inner +0.0664 core -0.0085 predict 0.072 none
+   period 11 +1       read 0.618  LM z  +1.38 (4.892 b)  wl word +0.0082 inner +0.0222 core -0.0165 predict 0.076 none
+   period 11 -1       read 0.609  LM z  +1.12 (4.848 b)  wl word -0.0462 inner -0.0119 core -0.0066 predict 0.056 none
+   period 11 +step    read 0.607  LM z  +4.02 (4.794 b)  wl word -0.0031 inner +0.0063 core +0.0093 predict 0.083 none
+   period 11 -step    read 0.611  LM z  +2.28 (4.832 b)  wl word +0.0417 inner +0.0461 core +0.0025 predict 0.062 none
+   period 12 +1       read 0.612  LM z  +2.67 (4.836 b)  wl word -0.0396 inner +0.0201 core -0.0040 predict 0.029 none
+   period 12 -1       read 0.613  LM z  +2.11 (4.823 b)  wl word -0.0670 inner -0.0103 core -0.0111 predict 0.059 none
+   period 12 +step    read 0.610  LM z  +5.54 (4.754 b)  wl word -0.0576 inner +0.0169 core -0.0157 predict 0.069 none
+   period 12 -step    read 0.612  LM z  +4.35 (4.774 b)  wl word +0.0071 inner +0.0518 core -0.0251 predict 0.083 none
+   word 1 +1          read 0.603  LM z  +1.86 (4.828 b)  wl word -0.0467 inner +0.0168 core -0.0052 predict 0.075 none
+   word 1 -1          read 0.592  LM z  +1.14 (4.851 b)  wl word -0.0324 inner +0.0072 core -0.0092 predict 0.065 none
+   word 1 +step       read 0.591  LM z  +3.73 (4.785 b)  wl word +0.0012 inner +0.0227 core +0.0032 predict 0.069 none
+   word 1 -step       read 0.596  LM z  +2.27 (4.842 b)  wl word -0.0462 inner +0.0251 core -0.0109 predict 0.073 none
+   word 2 +1          read 0.604  LM z  +3.16 (4.803 b)  wl word -0.0050 inner +0.0102 core -0.0115 predict 0.062 none
+   word 2 -1          read 0.601  LM z  +1.85 (4.840 b)  wl word -0.0438 inner -0.0189 core -0.0230 predict 0.082 none
+   word 2 +step       read 0.597  LM z  +3.21 (4.742 b)  wl word -0.0189 inner +0.0034 core +0.0044 predict 0.084 none
+   word 2 -step       read 0.599  LM z  +4.13 (4.777 b)  wl word -0.0098 inner +0.0486 core +0.0053 predict 0.077 none
+   word 3 +1          read 0.608  LM z  +3.12 (4.825 b)  wl word -0.0765 inner +0.0420 core -0.0145 predict 0.070 none
+   word 3 -1          read 0.602  LM z  +4.18 (4.816 b)  wl word +0.0111 inner -0.0282 core -0.0241 predict 0.080 none
+   word 3 +step       read 0.599  LM z  +5.10 (4.752 b)  wl word -0.0081 inner -0.0026 core -0.0111 predict 0.086 none
+   word 3 -step       read 0.604  LM z  +4.39 (4.774 b)  wl word -0.0409 inner +0.0119 core +0.0014 predict 0.072 none
+   best by LM z: no skip; lines:
+      f66r 1: daiin oteedy opeeedy eeap eeefeey reed dy ypeeer eeolpeed okedal r
+        -> ?! g?e?o u!ee?l g_! ?vegl uvf ?o ?!el _l?!veg fl?? u
+      f66r 2: rair reeekey qokeed ar okal okedy qokeedy qokal okedy qokreed
+        -> v_! uv?g!g !g_gv? ! u_lf eg?g? !?gvgo _!u_lf eg?g_g !g_goe?
+      f58r 1: or eeolfy reeofeey otor al eey eeof eeol reeoly otaly dal m
+        -> lu vg_g?g _gvgoe? u!lv f vl g? ?!g_g oe??v lof_? gf ?
+      f58r 2: dreeo dal or keey ol eeear eear tal ytal ytar ol eeokal
+        -> go_v__l gf gl g_g _g? ev? v_? !f ge__f g?_g g __vu_lf
+      f49v 1: reeor reeol peeokeeol
+        -> veffv ovu? e!?_u__?vef?
+      f49v 2: qokeey qokeeod reeo keey
+        -> !fl_vv !u?e_u_? mve_f lvo
+      f85r1 1: pdreeeody reed ol reeey oteedy dreeedy roeeedy deeefoey rair reeedy r odair reeey
+        -> !geuvl?o vl ul g!g !vef? uefv ou_e__lg _ve_evlo u! e_fl? g ?! vegev
+      f85r1 2: oin eeeey qoteedy otedy dol ar aiin okreed okeeedy otedy eekeedy otam
+        -> u_?? ve?ev !fe_e_?? u__!_eg__o fu? g _? _u_?mvef flef_o __u_!l? ?vege?o l?!
+      f85r2 1: rain or or aiin opeedy
+        -> o! uo u_u ! u__!vef_v
+      f85r2 2: qotor reeeedy reeo daiin ol far ary
+        -> !u?lu oe_e__l? mvef ?! ?f v? g?
+
+-- null char34 pfasis rsasis null table 2
+   key megvlofu on items [0, 7, 21, 28, 30, 34, 47, 61]
+   no skip            read 0.620  LM z  +3.52 (4.501 b)  wl word +0.0844 inner +0.1061 core +0.0004 predict 0.108 none
+   period 2 +1        read 0.594  LM z  -1.00 (4.910 b)  wl word +0.0908 inner +0.0627 core +0.0080 predict 0.058 none
+   period 2 -1        read 0.598  LM z  -0.24 (4.884 b)  wl word -0.0056 inner +0.0615 core +0.0158 predict 0.032 none
+   period 2 +step     read 0.639  LM z  +3.44 (4.461 b)  wl word +0.0877 inner +0.1434 core +0.0016 predict 0.068 language
+   period 3 +1        read 0.603  LM z  +0.42 (4.863 b)  wl word +0.0024 inner +0.0435 core -0.0031 predict 0.053 none
+   period 3 -1        read 0.606  LM z  -0.71 (4.942 b)  wl word +0.0484 inner +0.0888 core -0.0117 predict 0.054 none
+   period 3 +step     read 0.646  LM z  +3.39 (4.411 b)  wl word +0.0286 inner +0.0984 core +0.0215 predict 0.090 none
+   period 4 +1        read 0.605  LM z  -0.59 (4.900 b)  wl word -0.0333 inner +0.0965 core -0.0076 predict 0.072 none
+   period 4 -1        read 0.607  LM z  -0.60 (4.908 b)  wl word +0.0555 inner +0.0876 core -0.0166 predict 0.079 none
+   period 4 +step     read 0.645  LM z  +3.80 (4.497 b)  wl word -0.0060 inner +0.1420 core +0.0156 predict 0.080 language
+   period 5 +1        read 0.608  LM z  +0.63 (4.820 b)  wl word +0.0186 inner +0.0528 core +0.0004 predict 0.060 none
+   period 5 -1        read 0.618  LM z  -0.88 (4.903 b)  wl word +0.0637 inner +0.0964 core -0.0045 predict 0.092 language
+   period 5 +step     read 0.650  LM z  +3.44 (4.463 b)  wl word +0.0356 inner +0.0853 core +0.0220 predict 0.094 none
+   period 6 +1        read 0.621  LM z  -1.82 (4.920 b)  wl word +0.0588 inner +0.1015 core +0.0063 predict 0.048 none
+   period 6 -1        read 0.622  LM z  -0.40 (4.854 b)  wl word +0.0865 inner +0.0626 core -0.0133 predict 0.076 none
+   period 6 +step     read 0.642  LM z  +3.96 (4.540 b)  wl word +0.0916 inner +0.1177 core +0.0109 predict 0.099 language
+   period 7 +1        read 0.618  LM z  -1.60 (4.918 b)  wl word +0.0067 inner +0.0935 core +0.0187 predict 0.042 none
+   period 7 -1        read 0.626  LM z  -0.63 (4.859 b)  wl word +0.0513 inner +0.0750 core -0.0193 predict 0.088 none
+   period 7 +step     read 0.650  LM z  +5.57 (4.467 b)  wl word +0.0140 inner +0.1229 core +0.0238 predict 0.093 language
+   period 8 +1        read 0.621  LM z  -1.65 (4.932 b)  wl word -0.0056 inner +0.0559 core -0.0201 predict 0.048 none
+   period 8 -1        read 0.624  LM z  -0.94 (4.880 b)  wl word +0.0512 inner +0.0249 core +0.0016 predict 0.082 none
+   period 8 +step     read 0.642  LM z  +4.70 (4.488 b)  wl word +0.0341 inner +0.0959 core -0.0002 predict 0.080 language
+   period 9 +1        read 0.618  LM z  +0.06 (4.855 b)  wl word +0.0201 inner +0.0970 core -0.0073 predict 0.052 none
+   period 9 -1        read 0.628  LM z  -1.21 (4.876 b)  wl word +0.0189 inner +0.0511 core +0.0227 predict 0.060 none
+   period 9 +step     read 0.650  LM z  +3.62 (4.510 b)  wl word +0.0897 inner +0.1396 core -0.0003 predict 0.101 language
+   period 10 +1       read 0.616  LM z  -0.52 (4.864 b)  wl word -0.0006 inner +0.0489 core +0.0196 predict 0.051 none
+   period 10 -1       read 0.626  LM z  -1.71 (4.872 b)  wl word +0.0796 inner +0.1157 core -0.0017 predict 0.051 language
+   period 10 +step    read 0.642  LM z  +4.49 (4.502 b)  wl word +0.0438 inner +0.1685 core +0.0222 predict 0.090 language
+   period 11 +1       read 0.618  LM z  -0.70 (4.860 b)  wl word -0.0166 inner +0.0806 core +0.0166 predict 0.058 none
+   period 11 -1       read 0.628  LM z  -1.55 (4.888 b)  wl word +0.0582 inner +0.1085 core +0.0178 predict 0.093 none
+   period 11 +step    read 0.645  LM z  +3.80 (4.493 b)  wl word +0.0811 inner +0.1561 core +0.0233 predict 0.108 language
+   period 12 +1       read 0.621  LM z  -1.03 (4.880 b)  wl word +0.0342 inner +0.0449 core +0.0163 predict 0.073 none
+   period 12 -1       read 0.629  LM z  -0.19 (4.809 b)  wl word +0.0274 inner +0.0796 core +0.0161 predict 0.099 none
+   period 12 +step    read 0.639  LM z  +3.76 (4.514 b)  wl word +0.0483 inner +0.1209 core +0.0013 predict 0.095 none
+   word 1 +1          read 0.579  LM z  +2.18 (4.743 b)  wl word +0.0639 inner +0.0479 core +0.0034 predict 0.071 none
+   word 1 -1          read 0.586  LM z  +1.23 (4.776 b)  wl word -0.0093 inner +0.0889 core -0.0148 predict 0.095 none
+   word 1 +step       read 0.622  LM z  +2.62 (4.593 b)  wl word -0.0121 inner +0.1180 core +0.0147 predict 0.074 language
+   word 2 +1          read 0.601  LM z  -0.14 (4.762 b)  wl word +0.0337 inner +0.0735 core +0.0314 predict 0.085 none
+   word 2 -1          read 0.607  LM z  -0.08 (4.793 b)  wl word +0.0516 inner +0.1109 core +0.0193 predict 0.086 language
+   word 2 +step       read 0.629  LM z  +1.49 (4.562 b)  wl word +0.0519 inner +0.1164 core +0.0205 predict 0.081 language
+   word 3 +1          read 0.610  LM z  +0.15 (4.763 b)  wl word +0.0115 inner +0.1015 core +0.0496 predict 0.084 none
+   word 3 -1          read 0.612  LM z  +0.79 (4.728 b)  wl word +0.0042 inner +0.1227 core +0.0486 predict 0.078 language
+   word 3 +step       read 0.631  LM z  +2.16 (4.543 b)  wl word +0.0916 inner +0.1355 core +0.0390 predict 0.082 language
+   best by LM z: period 7 +step; lines:
+      f66r 1: daiin oteedy opeeedy eeap eeefeey seed dy ypeees eeolpeed okedal s
+        -> u! ?u_evu? ?!vevu? ee?! vevgev? vgvu u? ?!eve? ve?g_!evu ?uvu! ?
+      f66r 2: sair seeekey qokeed ar okal okedy qokeedy qokal okedy qokseed
+        -> ?! oooolo! !ulo_oo ? ul? u_loo? !uu?oo? !u_l? uuoo? _!uuoooo
+      f58r 1: or eeolfy seeofeey otor al eey eeof eeol seeoly otaly dal m
+        -> ug _eeug_g? ge_eug?e? ugug ! ee? e_eug e_eug ?eeug_? ug!? ?! g
+      f58r 2: dseeo dal or keey ol eeear eear tal ytal ytar ol eeokal
+        -> oooou u? uu lo_o? u_o o_oo! o_o! u? !u! ?g _?o o_oul?
+      f49v 1: seeor seeol peeokeeol
+        -> ooouu ooou_o !o_ou_loou_o
+      f49v 2: qokeey qokeeod seeo keey
+        -> !uuo_o! !uuo_ouu ooou olo_?
+      f85r1 1: pdseeeody seed ol seeey oteedy dseeedy soeeedy deeefoey sair seeedy s odair seeey
+        -> !u_geve?u? uevu ?g vuev? ?uveu? uvgveu? ??eveu? uvevg?v? ?! vuevu? ? ?u! vuve?
+      f85r1 2: oin eeeey qoteedy otedy dol ar aiin okseed okeeedy otedy eekeedy otam
+        -> u!l oo?o! !uuo_oo? uuoo? _uu__o ? m _ulooo_u uuo?oo? uuoo? _o_ooloo? uu!
+      f85r2 1: sain or or aiin opeedy
+        -> ?! uu uu m u!?oo?
+      f85r2 2: qotor seeeedy seeo daiin ol far ary
+        -> !uuuu ooo?oo? ooou um ?o ?? !?
+
+-- null char12 pfasis rsmerge null table 2
+   key ugfomanl on items [3, 5, 9, 18, 34, 42, 46, 47]
+   no skip            read 0.634  LM z  +3.47 (4.577 b)  wl word +0.0988 inner +0.1141 core +0.0380 predict 0.057 none
+   period 2 +1        read 0.640  LM z  +0.47 (4.767 b)  wl word +0.0752 inner +0.1673 core +0.0230 predict 0.045 language
+   period 2 -1        read 0.643  LM z  +4.04 (4.681 b)  wl word +0.0531 inner +0.1763 core +0.0818 predict 0.049 none
+   period 2 +step     read 0.648  LM z  -1.78 (4.830 b)  wl word +0.1174 inner +0.0983 core +0.0470 predict 0.071 none
+   period 2 -step     read 0.640  LM z  +2.79 (4.780 b)  wl word +0.0496 inner +0.1285 core +0.0331 predict 0.056 none
+   period 3 +1        read 0.665  LM z  +1.55 (4.664 b)  wl word +0.0217 inner +0.1335 core +0.0202 predict 0.064 none
+   period 3 -1        read 0.657  LM z  +2.73 (4.715 b)  wl word +0.0373 inner +0.1349 core +0.0476 predict 0.044 none
+   period 3 +step     read 0.652  LM z  +0.06 (4.748 b)  wl word +0.0994 inner +0.1448 core +0.0391 predict 0.042 none
+   period 3 -step     read 0.643  LM z  +2.13 (4.728 b)  wl word -0.0006 inner +0.0944 core +0.0580 predict 0.055 none
+   period 4 +1        read 0.649  LM z  +2.14 (4.720 b)  wl word +0.0578 inner +0.1756 core +0.0202 predict 0.069 none
+   period 4 -1        read 0.648  LM z  +1.86 (4.684 b)  wl word +0.1006 inner +0.1381 core +0.0174 predict 0.071 none
+   period 4 +step     read 0.653  LM z  +0.14 (4.755 b)  wl word +0.0505 inner +0.1422 core +0.0433 predict 0.028 none
+   period 4 -step     read 0.650  LM z  +3.25 (4.699 b)  wl word +0.0801 inner +0.1427 core +0.0531 predict 0.065 none
+   period 5 +1        read 0.649  LM z  +3.34 (4.675 b)  wl word +0.0808 inner +0.1690 core +0.0404 predict 0.053 language
+   period 5 -1        read 0.651  LM z  +2.28 (4.682 b)  wl word +0.0163 inner +0.1009 core +0.0396 predict 0.042 none
+   period 5 +step     read 0.656  LM z  +0.92 (4.687 b)  wl word +0.0961 inner +0.1226 core +0.0392 predict 0.042 none
+   period 5 -step     read 0.652  LM z  +4.18 (4.648 b)  wl word +0.1117 inner +0.1803 core +0.0471 predict 0.061 language
+   period 6 +1        read 0.650  LM z  +3.25 (4.640 b)  wl word +0.0391 inner +0.1711 core +0.0391 predict 0.055 language
+   period 6 -1        read 0.654  LM z  +2.35 (4.633 b)  wl word +0.0338 inner +0.1194 core +0.0023 predict 0.055 none
+   period 6 +step     read 0.659  LM z  +1.87 (4.657 b)  wl word +0.0947 inner +0.1499 core +0.0456 predict 0.055 language
+   period 6 -step     read 0.650  LM z  +3.07 (4.673 b)  wl word +0.0522 inner +0.1681 core +0.0153 predict 0.067 language
+   period 7 +1        read 0.654  LM z  +2.74 (4.676 b)  wl word +0.0414 inner +0.0710 core +0.0284 predict 0.032 none
+   period 7 -1        read 0.653  LM z  +3.56 (4.653 b)  wl word -0.0100 inner +0.1452 core +0.0653 predict 0.043 language
+   period 7 +step     read 0.655  LM z  +2.59 (4.623 b)  wl word +0.0667 inner +0.1093 core +0.0335 predict 0.072 none
+   period 7 -step     read 0.652  LM z  +3.06 (4.638 b)  wl word +0.0862 inner +0.1352 core +0.0509 predict 0.047 none
+   period 8 +1        read 0.652  LM z  +2.24 (4.673 b)  wl word +0.0313 inner +0.1551 core +0.0287 predict 0.039 none
+   period 8 -1        read 0.655  LM z  +2.26 (4.659 b)  wl word +0.0688 inner +0.1335 core +0.0730 predict 0.063 language
+   period 8 +step     read 0.658  LM z  +2.38 (4.649 b)  wl word +0.0961 inner +0.1085 core +0.0287 predict 0.049 none
+   period 8 -step     read 0.650  LM z  +2.81 (4.627 b)  wl word +0.0581 inner +0.1390 core +0.0266 predict 0.066 none
+   period 9 +1        read 0.653  LM z  +2.30 (4.651 b)  wl word +0.0216 inner +0.1584 core +0.0641 predict 0.037 language
+   period 9 -1        read 0.655  LM z  +3.67 (4.625 b)  wl word +0.0708 inner +0.1592 core +0.0687 predict 0.038 language
+   period 9 +step     read 0.657  LM z  +2.79 (4.614 b)  wl word +0.0780 inner +0.1447 core +0.0173 predict 0.047 none
+   period 9 -step     read 0.655  LM z  +3.67 (4.614 b)  wl word +0.0375 inner +0.1475 core +0.0300 predict 0.061 none
+   period 10 +1       read 0.651  LM z  +2.31 (4.650 b)  wl word +0.0732 inner +0.1165 core +0.0141 predict 0.018 none
+   period 10 -1       read 0.652  LM z  +2.59 (4.637 b)  wl word +0.1085 inner +0.1699 core +0.0394 predict 0.042 language
+   period 10 +step    read 0.661  LM z  +1.04 (4.663 b)  wl word +0.1017 inner +0.1621 core +0.0292 predict 0.026 language
+   period 10 -step    read 0.655  LM z  +4.23 (4.614 b)  wl word +0.0445 inner +0.1328 core +0.0374 predict 0.058 none
+   period 11 +1       read 0.655  LM z  +2.91 (4.598 b)  wl word +0.0506 inner +0.1310 core +0.0363 predict 0.038 none
+   period 11 -1       read 0.654  LM z  +2.61 (4.628 b)  wl word +0.0862 inner +0.1720 core +0.0344 predict 0.053 language
+   period 11 +step    read 0.655  LM z  +2.96 (4.624 b)  wl word +0.0635 inner +0.1228 core +0.0517 predict 0.059 none
+   period 11 -step    read 0.654  LM z  +3.83 (4.653 b)  wl word +0.0835 inner +0.1253 core +0.0451 predict 0.079 none
+   period 12 +1       read 0.655  LM z  +2.72 (4.615 b)  wl word +0.0547 inner +0.1526 core +0.0608 predict 0.033 none
+   period 12 -1       read 0.660  LM z  +3.00 (4.661 b)  wl word +0.0520 inner +0.1720 core +0.0758 predict 0.037 language
+   period 12 +step    read 0.657  LM z  +2.96 (4.635 b)  wl word +0.0545 inner +0.1320 core +0.0396 predict 0.049 none
+   period 12 -step    read 0.656  LM z  +2.85 (4.604 b)  wl word +0.0227 inner +0.0876 core +0.0127 predict 0.066 none
+   word 1 +1          read 0.642  LM z  +2.71 (4.664 b)  wl word +0.1242 inner +0.1825 core +0.0122 predict 0.055 language
+   word 1 -1          read 0.639  LM z  +1.93 (4.679 b)  wl word +0.0376 inner +0.1127 core +0.0445 predict 0.031 none
+   word 1 +step       read 0.641  LM z  +2.37 (4.601 b)  wl word +0.0620 inner +0.1093 core +0.0206 predict 0.070 none
+   word 1 -step       read 0.634  LM z  +3.62 (4.601 b)  wl word +0.0427 inner +0.0973 core +0.0244 predict 0.055 none
+   word 2 +1          read 0.644  LM z  +4.71 (4.647 b)  wl word +0.0872 inner +0.1645 core +0.0483 predict 0.039 language
+   word 2 -1          read 0.646  LM z  +3.13 (4.626 b)  wl word +0.0231 inner +0.1127 core +0.0494 predict 0.039 none
+   word 2 +step       read 0.644  LM z  +2.38 (4.609 b)  wl word +0.0721 inner +0.1691 core +0.0475 predict 0.059 language
+   word 2 -step       read 0.640  LM z  +2.87 (4.594 b)  wl word +0.0497 inner +0.0970 core +0.0392 predict 0.073 none
+   word 3 +1          read 0.645  LM z  +3.63 (4.624 b)  wl word +0.0827 inner +0.1341 core +0.0524 predict 0.039 language
+   word 3 -1          read 0.649  LM z  +3.53 (4.618 b)  wl word +0.0679 inner +0.1425 core +0.0793 predict 0.038 language
+   word 3 +step       read 0.649  LM z  +2.97 (4.577 b)  wl word +0.0433 inner +0.1373 core +0.0337 predict 0.037 none
+   word 3 -step       read 0.647  LM z  +3.17 (4.578 b)  wl word +0.0461 inner +0.1105 core +0.0503 predict 0.059 language
+   best by LM z: word 2 +1; lines:
+      f66r 1: daiin oteedy opeeedy eeap eeefeey reed dy ypeeer eeolpeed okedal r
+        -> m_f ?aom__mf ?!aofo af?! fo!f?m aanf uf o!fo_?o _agu?!af? flm_g? ?
+      f66r 2: rair reeekey qokeed ar okal okedy qokeedy qokal okedy qokreed
+        -> ?! anf_ooau !f_l_f?m ? a_l! flm__mf _!f_ofm_u !fo_? u!a_uo !fonau
+      f58r 1: or eeolfy reeofeey otor al eey eeof eeol reeoly otaly dal m
+        -> an _a?a!?m na_ff??au umuo a ?f of! af?? omnf!f ?m!o m_? u
+      f58r 2: dreeo dal or keey ol eeear eear tal ytal ytar ol eeokal
+        -> mna_of g! ?n ?mf? u? og? af? !? ?m? fm? a? f?fl?
+      f49v 1: reeor reeol peeokeeol
+        -> omnf__n nagu? af!unaa?
+      f49v 2: qokeey qokeeod reeo keey
+        -> !uo?af !unaau __na_ff ooau
+      f85r1 1: pdreeeody reed ol reeey oteedy dreeedy roeeedy deeefoey rair reeedy r odair reeey
+        -> !goanofo anaf u? afn__a_u uma?uo oo_nau _n_af__aa_f_o oafo?u__?f ?! maf_mmu f g! aanaf
+      f85r1 2: oin eeeey qoteedy otedy dol ar aiin okreed okeeedy otedy eekeedy otam
+        -> uaf foaf !u?mmu __fmgf ?f? ? f f_lanag u_?af_mou _umamu ooo_af_?u am!
+      f85r2 1: rain or or aiin opeedy
+        -> ?! u? f_n f f!oago
+      f85r2 2: qotor reeeedy reeo daiin ol far ary
+        -> !umuo naf?fm_f uma m? u? !? ?f
+
+-- random char53 pfasis rsasis table manuscript random key 1
+   key uenmoglf on items [0, 4, 19, 36, 39, 50, 62, 63]
+   no skip            read 0.542  LM z  +1.66 (4.808 b)  wl word -0.0394 inner +0.0255 core -0.0002 predict 0.057 none
+   period 2 +1        read 0.563  LM z  +1.50 (4.820 b)  wl word +0.0248 inner +0.1166 core -0.0048 predict 0.045 language
+   period 2 -1        read 0.546  LM z  +1.18 (4.878 b)  wl word +0.0157 inner -0.0142 core -0.0019 predict 0.043 none
+   period 2 +step     read 0.558  LM z  +0.94 (4.889 b)  wl word +0.0343 inner +0.0305 core -0.0107 predict 0.055 none
+   period 2 -step     read 0.551  LM z  +0.92 (5.087 b)  wl word +0.0221 inner +0.0558 core +0.0179 predict 0.080 none
+   period 3 +1        read 0.563  LM z  +1.56 (4.770 b)  wl word +0.0242 inner +0.0318 core -0.0107 predict 0.054 none
+   period 3 -1        read 0.559  LM z  +0.97 (4.856 b)  wl word -0.0118 inner +0.0626 core +0.0013 predict 0.055 none
+   period 3 +step     read 0.558  LM z  +1.04 (4.807 b)  wl word -0.0106 inner -0.0374 core -0.0064 predict 0.063 none
+   period 3 -step     read 0.554  LM z  +0.38 (5.054 b)  wl word -0.0165 inner +0.0610 core -0.0027 predict 0.037 none
+   period 4 +1        read 0.571  LM z  +1.27 (4.777 b)  wl word -0.0226 inner +0.0189 core +0.0133 predict 0.038 none
+   period 4 -1        read 0.563  LM z  +0.93 (4.828 b)  wl word +0.0069 inner +0.0857 core +0.0028 predict 0.050 language
+   period 4 +step     read 0.558  LM z  +1.17 (4.857 b)  wl word +0.0151 inner +0.0353 core +0.0067 predict 0.038 none
+   period 4 -step     read 0.562  LM z  +1.19 (4.989 b)  wl word +0.0086 inner +0.0542 core -0.0066 predict 0.072 none
+   period 5 +1        read 0.577  LM z  +1.33 (4.791 b)  wl word -0.0665 inner +0.0465 core -0.0094 predict 0.051 none
+   period 5 -1        read 0.559  LM z  +0.70 (4.903 b)  wl word +0.0058 inner +0.0783 core -0.0088 predict 0.034 none
+   period 5 +step     read 0.564  LM z  +1.70 (4.833 b)  wl word -0.0056 inner +0.0011 core +0.0086 predict 0.036 none
+   period 5 -step     read 0.558  LM z  +0.25 (5.032 b)  wl word -0.0558 inner +0.0076 core -0.0043 predict 0.052 none
+   period 6 +1        read 0.569  LM z  +1.35 (4.768 b)  wl word -0.0271 inner +0.0711 core -0.0017 predict 0.053 none
+   period 6 -1        read 0.567  LM z  +0.72 (4.915 b)  wl word -0.0631 inner +0.0300 core +0.0133 predict 0.042 none
+   period 6 +step     read 0.563  LM z  +1.08 (4.847 b)  wl word -0.0616 inner -0.0100 core -0.0027 predict 0.041 none
+   period 6 -step     read 0.565  LM z  +0.90 (4.981 b)  wl word -0.0209 inner +0.0223 core +0.0098 predict 0.061 none
+   period 7 +1        read 0.568  LM z  +1.55 (4.791 b)  wl word +0.0294 inner +0.0796 core +0.0017 predict 0.048 none
+   period 7 -1        read 0.573  LM z  +0.72 (4.936 b)  wl word +0.0500 inner +0.0610 core -0.0035 predict 0.054 none
+   period 7 +step     read 0.570  LM z  +1.54 (4.840 b)  wl word -0.0122 inner +0.0301 core -0.0073 predict 0.051 none
+   period 7 -step     read 0.563  LM z  +1.44 (4.943 b)  wl word +0.0016 inner -0.0403 core -0.0079 predict 0.068 none
+   period 8 +1        read 0.571  LM z  +1.36 (4.768 b)  wl word -0.0736 inner +0.0733 core +0.0045 predict 0.053 none
+   period 8 -1        read 0.593  LM z  +0.13 (4.916 b)  wl word +0.0208 inner +0.0669 core +0.0351 predict 0.045 none
+   period 8 +step     read 0.569  LM z  +1.01 (4.828 b)  wl word -0.0022 inner +0.0235 core -0.0063 predict 0.052 none
+   period 8 -step     read 0.564  LM z  +1.38 (4.887 b)  wl word -0.0520 inner +0.0246 core -0.0068 predict 0.053 none
+   period 9 +1        read 0.561  LM z  +1.37 (4.819 b)  wl word -0.0201 inner +0.0281 core -0.0134 predict 0.069 none
+   period 9 -1        read 0.603  LM z  +0.83 (4.882 b)  wl word +0.0446 inner +0.0876 core +0.0088 predict 0.045 none
+   period 9 +step     read 0.565  LM z  +1.05 (4.871 b)  wl word -0.0333 inner -0.0021 core -0.0078 predict 0.041 none
+   period 9 -step     read 0.561  LM z  +0.97 (4.893 b)  wl word -0.0497 inner +0.0138 core -0.0098 predict 0.052 none
+   period 10 +1       read 0.563  LM z  +1.17 (4.851 b)  wl word -0.0388 inner -0.0038 core -0.0144 predict 0.061 none
+   period 10 -1       read 0.596  LM z  +0.49 (4.899 b)  wl word +0.0529 inner +0.0440 core -0.0008 predict 0.058 none
+   period 10 +step    read 0.564  LM z  +1.09 (4.822 b)  wl word -0.0360 inner +0.0453 core -0.0030 predict 0.049 none
+   period 10 -step    read 0.568  LM z  +1.50 (4.895 b)  wl word -0.0260 inner +0.0177 core -0.0136 predict 0.051 none
+   period 11 +1       read 0.562  LM z  +1.11 (4.802 b)  wl word -0.0384 inner +0.0058 core -0.0165 predict 0.066 none
+   period 11 -1       read 0.591  LM z  +0.93 (4.896 b)  wl word -0.0403 inner +0.0446 core +0.0267 predict 0.046 none
+   period 11 +step    read 0.561  LM z  +1.38 (4.798 b)  wl word -0.0327 inner +0.0424 core -0.0024 predict 0.046 none
+   period 11 -step    read 0.565  LM z  +0.54 (4.896 b)  wl word -0.0507 inner +0.0063 core -0.0063 predict 0.073 none
+   period 12 +1       read 0.565  LM z  +0.92 (4.803 b)  wl word -0.0152 inner -0.0089 core -0.0173 predict 0.059 none
+   period 12 -1       read 0.582  LM z  +0.32 (4.907 b)  wl word -0.0134 inner +0.0521 core +0.0159 predict 0.053 none
+   period 12 +step    read 0.562  LM z  +1.15 (4.845 b)  wl word +0.0011 inner +0.0299 core +0.0032 predict 0.051 none
+   period 12 -step    read 0.563  LM z  +0.63 (4.949 b)  wl word -0.0565 inner +0.0101 core -0.0022 predict 0.024 none
+   word 1 +1          read 0.559  LM z  +1.28 (4.755 b)  wl word -0.0032 inner +0.0197 core -0.0076 predict 0.048 none
+   word 1 -1          read 0.555  LM z  +0.49 (4.869 b)  wl word +0.0424 inner +0.1556 core +0.0134 predict 0.064 language
+   word 1 +step       read 0.544  LM z  +1.31 (4.821 b)  wl word -0.0247 inner -0.0050 core +0.0053 predict 0.060 none
+   word 1 -step       read 0.541  LM z  +1.62 (4.898 b)  wl word -0.0452 inner +0.0346 core -0.0021 predict 0.052 none
+   word 2 +1          read 0.559  LM z  +1.11 (4.791 b)  wl word -0.0630 inner +0.0233 core -0.0135 predict 0.045 none
+   word 2 -1          read 0.577  LM z  +0.47 (4.879 b)  wl word +0.0029 inner +0.0136 core +0.0061 predict 0.061 none
+   word 2 +step       read 0.555  LM z  +1.72 (4.885 b)  wl word -0.0146 inner +0.0237 core +0.0019 predict 0.049 none
+   word 2 -step       read 0.551  LM z  +1.23 (4.868 b)  wl word -0.0191 inner +0.0279 core -0.0024 predict 0.049 none
+   word 3 +1          read 0.556  LM z  +1.70 (4.756 b)  wl word -0.0218 inner +0.0149 core -0.0103 predict 0.056 none
+   word 3 -1          read 0.577  LM z  +0.45 (4.912 b)  wl word -0.0066 inner +0.0655 core +0.0021 predict 0.028 none
+   word 3 +step       read 0.556  LM z  +0.95 (4.862 b)  wl word -0.0092 inner +0.0251 core +0.0031 predict 0.050 none
+   word 3 -step       read 0.552  LM z  +0.97 (4.841 b)  wl word +0.0152 inner +0.0119 core -0.0171 predict 0.048 none
+   best by LM z: word 2 +step; lines:
+      f66r 1: daiin oteedy opeeedy eeap eeefeey seed dy ypeees eeolpeed okedal s
+        -> e! o!moe? f!???__e_e _e_g! ??eoe e!o ?e ?!n_o? ?ee!e__l gnfl e
+      f66r 2: sair seeekey qokeed ar okal okedy qokeedy qokal okedy qokseed
+        -> ?! ?g?ne !meo? g ee? _n?o__f_n !l?n? !fo? ?eoo? !ne?gf
+      f58r 1: or eeolfy seeofeey otor al eey eeof eeol seeoly otaly dal m
+        -> e_g e?e l??eeoe e__lf ! n?e o_e ee lene g_ll_e _lo _l
+      f58r 2: dseeo dal or keey ol eeear eear tal ytal ytar ol eeokal
+        -> eone l? ?g _?nee ?m ?g e! !? ?ll _el_g _ef ?e?l
+      f49v 1: seeor seeol peeokeeol
+        -> e?en egf_o !eeone
+      f49v 2: qokeey qokeeod seeo keey
+        -> !meo? !ee_en? ogn _on
+      f85r1 1: pdseeeody seed ol seeey oteedy dseeedy soeeedy deeefoey sair seeedy s odair seeey
+        -> !f?n?flm n?l le ??eoe lon? _f??g?l? ?e?e_f? o?ee?e ?! ?_g_?nee _? ee! l?o?
+      f85r1 2: oin eeeey qoteedy otedy dol ar aiin okseed okeeedy otedy eekeedy otam
+        -> ?u _oo? !e?ee_? g_lon fll ? ! fo??fl e?moo? ???u? on? el!
+      f85r2 1: sain or or aiin opeedy
+        -> m_! lg e_f ! o!moe?
+      f85r2 2: qotor seeeedy seeo daiin ol far ary
+        -> !l_?lg f???e? gmoe u fn uf !?
+
+-- random char42 pfasis rsmerge table manuscript random key 1
+   key uemvoglf on items [3, 12, 20, 23, 30, 40, 53, 57]
+   no skip            read 0.550  LM z  +1.57 (5.047 b)  wl word +0.0193 inner +0.0413 core +0.0029 predict 0.050 none
+   period 2 +1        read 0.639  LM z  +1.27 (5.031 b)  wl word +0.0315 inner +0.0675 core -0.0037 predict 0.051 none
+   period 2 -1        read 0.562  LM z  +0.62 (5.183 b)  wl word +0.0416 inner +0.0072 core -0.0037 predict 0.042 none
+   period 2 +step     read 0.554  LM z  +1.40 (5.036 b)  wl word -0.0033 inner +0.0253 core -0.0021 predict 0.047 none
+   period 2 -step     read 0.546  LM z  +1.13 (5.152 b)  wl word -0.0053 inner +0.0147 core -0.0013 predict 0.062 none
+   period 3 +1        read 0.572  LM z  +1.25 (5.077 b)  wl word +0.0253 inner +0.0682 core -0.0021 predict 0.039 language
+   period 3 -1        read 0.568  LM z  +0.42 (5.141 b)  wl word +0.0426 inner +0.0349 core +0.0017 predict 0.029 none
+   period 3 +step     read 0.561  LM z  +1.00 (5.030 b)  wl word +0.0175 inner +0.0239 core +0.0006 predict 0.035 none
+   period 3 -step     read 0.553  LM z  +1.07 (5.160 b)  wl word -0.0339 inner +0.0295 core -0.0013 predict 0.053 none
+   period 4 +1        read 0.573  LM z  +2.04 (5.026 b)  wl word -0.0176 inner +0.0178 core -0.0016 predict 0.045 none
+   period 4 -1        read 0.571  LM z  +0.60 (5.123 b)  wl word +0.0322 inner +0.0451 core -0.0046 predict 0.019 none
+   period 4 +step     read 0.564  LM z  +0.91 (5.094 b)  wl word -0.0013 inner +0.0764 core -0.0035 predict 0.035 language
+   period 4 -step     read 0.561  LM z  +0.64 (5.197 b)  wl word -0.0281 inner +0.0323 core +0.0020 predict 0.049 none
+   period 5 +1        read 0.582  LM z  +2.37 (4.989 b)  wl word +0.0289 inner +0.0586 core -0.0037 predict 0.050 none
+   period 5 -1        read 0.574  LM z  +1.05 (5.099 b)  wl word -0.0447 inner +0.0335 core -0.0076 predict 0.042 none
+   period 5 +step     read 0.566  LM z  +1.36 (5.114 b)  wl word +0.0113 inner +0.0365 core +0.0066 predict 0.035 none
+   period 5 -step     read 0.563  LM z  +0.71 (5.173 b)  wl word -0.0386 inner +0.0380 core +0.0041 predict 0.045 none
+   period 6 +1        read 0.581  LM z  +1.84 (5.026 b)  wl word +0.0048 inner +0.0207 core -0.0047 predict 0.041 none
+   period 6 -1        read 0.600  LM z  +1.41 (5.055 b)  wl word -0.0202 inner +0.0698 core -0.0051 predict 0.031 language
+   period 6 +step     read 0.569  LM z  +1.67 (5.048 b)  wl word -0.0207 inner +0.0522 core +0.0024 predict 0.030 none
+   period 6 -step     read 0.564  LM z  +0.70 (5.140 b)  wl word -0.0409 inner +0.0232 core +0.0021 predict 0.027 none
+   period 7 +1        read 0.578  LM z  +1.32 (5.038 b)  wl word -0.0019 inner +0.0317 core -0.0028 predict 0.037 none
+   period 7 -1        read 0.604  LM z  +1.77 (5.024 b)  wl word +0.0297 inner +0.0859 core -0.0030 predict 0.034 language
+   period 7 +step     read 0.573  LM z  +1.34 (5.063 b)  wl word -0.0016 inner +0.0448 core -0.0036 predict 0.043 none
+   period 7 -step     read 0.566  LM z  +1.18 (5.098 b)  wl word -0.0070 inner +0.0325 core +0.0004 predict 0.027 none
+   period 8 +1        read 0.585  LM z  +1.65 (5.002 b)  wl word -0.0157 inner +0.0441 core -0.0059 predict 0.036 none
+   period 8 -1        read 0.592  LM z  +1.22 (5.040 b)  wl word -0.0083 inner +0.0314 core +0.0012 predict 0.028 none
+   period 8 +step     read 0.568  LM z  +0.97 (5.096 b)  wl word +0.0292 inner +0.0210 core -0.0018 predict 0.056 none
+   period 8 -step     read 0.565  LM z  +1.28 (5.124 b)  wl word +0.0081 inner +0.0494 core +0.0008 predict 0.033 none
+   period 9 +1        read 0.592  LM z  +1.87 (4.978 b)  wl word +0.0243 inner +0.0231 core -0.0019 predict 0.030 none
+   period 9 -1        read 0.586  LM z  +1.83 (5.032 b)  wl word +0.0137 inner +0.0440 core -0.0032 predict 0.024 none
+   period 9 +step     read 0.569  LM z  +2.05 (5.059 b)  wl word +0.0442 inner +0.0691 core +0.0107 predict 0.061 language
+   period 9 -step     read 0.565  LM z  +1.26 (5.125 b)  wl word -0.0071 inner +0.0253 core -0.0012 predict 0.038 none
+   period 10 +1       read 0.599  LM z  +1.85 (4.994 b)  wl word +0.0192 inner +0.0419 core -0.0052 predict 0.046 none
+   period 10 -1       read 0.587  LM z  +1.68 (5.070 b)  wl word +0.0358 inner +0.0417 core -0.0011 predict 0.020 none
+   period 10 +step    read 0.567  LM z  +0.99 (5.096 b)  wl word +0.0288 inner +0.0513 core +0.0032 predict 0.041 none
+   period 10 -step    read 0.566  LM z  +1.23 (5.112 b)  wl word -0.0113 inner +0.0156 core +0.0059 predict 0.026 none
+   period 11 +1       read 0.598  LM z  +1.47 (4.984 b)  wl word +0.0079 inner +0.0426 core -0.0043 predict 0.037 none
+   period 11 -1       read 0.583  LM z  +1.15 (5.064 b)  wl word -0.0112 inner +0.0205 core -0.0041 predict 0.026 none
+   period 11 +step    read 0.568  LM z  +0.82 (5.077 b)  wl word +0.0463 inner +0.0360 core +0.0065 predict 0.059 none
+   period 11 -step    read 0.569  LM z  +1.24 (5.132 b)  wl word -0.0382 inner +0.0087 core -0.0004 predict 0.030 none
+   period 12 +1       read 0.596  LM z  +1.97 (4.987 b)  wl word +0.0081 inner +0.0606 core -0.0003 predict 0.032 language
+   period 12 -1       read 0.584  LM z  +1.62 (5.064 b)  wl word -0.0054 inner +0.0469 core +0.0080 predict 0.030 none
+   period 12 +step    read 0.570  LM z  +1.89 (5.053 b)  wl word +0.0173 inner +0.0260 core +0.0029 predict 0.056 none
+   period 12 -step    read 0.570  LM z  +0.85 (5.131 b)  wl word -0.0435 inner +0.0543 core +0.0012 predict 0.036 language
+   word 1 +1          read 0.570  LM z  +1.53 (5.022 b)  wl word +0.0169 inner +0.0672 core +0.0062 predict 0.052 language
+   word 1 -1          read 0.563  LM z  +1.05 (5.129 b)  wl word +0.0072 inner +0.0450 core -0.0028 predict 0.054 none
+   word 1 +step       read 0.558  LM z  +1.59 (5.037 b)  wl word -0.0153 inner +0.0178 core -0.0028 predict 0.041 none
+   word 1 -step       read 0.556  LM z  +1.21 (5.132 b)  wl word -0.0106 inner +0.0462 core +0.0024 predict 0.042 none
+   word 2 +1          read 0.577  LM z  +1.82 (5.000 b)  wl word -0.0194 inner +0.0389 core -0.0036 predict 0.030 none
+   word 2 -1          read 0.577  LM z  +1.17 (5.156 b)  wl word -0.0199 inner +0.0245 core +0.0006 predict 0.017 none
+   word 2 +step       read 0.564  LM z  +0.79 (5.147 b)  wl word +0.0103 inner +0.0348 core +0.0018 predict 0.033 none
+   word 2 -step       read 0.561  LM z  +1.34 (5.133 b)  wl word +0.0211 inner +0.0375 core -0.0014 predict 0.051 none
+   word 3 +1          read 0.580  LM z  +1.99 (5.035 b)  wl word +0.0006 inner +0.0158 core +0.0011 predict 0.049 none
+   word 3 -1          read 0.580  LM z  +1.44 (5.086 b)  wl word -0.0102 inner +0.0509 core +0.0006 predict 0.026 none
+   word 3 +step       read 0.561  LM z  +1.08 (5.088 b)  wl word +0.0211 inner +0.0390 core -0.0008 predict 0.054 none
+   word 3 -step       read 0.560  LM z  +1.15 (5.083 b)  wl word -0.0387 inner +0.0327 core +0.0035 predict 0.047 none
+   best by LM z: period 5 +1; lines:
+      f66r 1: daiin oteedy opeeedy eeap eeefeey reed dy ypeeer eeolpeed okedal r
+        -> g_f e!??gm u!??em ?m! ??u?m _u_ve _em u!??u ?eu_!?e eu?el o
+      f66r 2: rair reeekey qokeed ar okal okedy qokeedy qokal okedy qokreed
+        -> m! m??u!m !?u?e v _uul _u??fv !le?e__m !lu_g l??fm !uu?m?e
+      f58r 1: or eeolfy reeofeey otor al eey eeof eeol reeoly otaly dal m
+        -> ev euem_u _v?fe_??_m v!ev g _?m ?!uu _eue ?f?elv _e_?__gm gg l
+      f58r 2: dreeo dal or keey ol eeear eear tal ytal ytar ol eeokal
+        -> fo?e ug ef ?eu e ?_v ?v ?l m!l m!m __g__e ?gug
+      f49v 1: reeor reeol peeokeeol
+        -> m?um m??e_f u!fe?el
+      f49v 2: qokeey qokeeod reeo keey
+        -> !uu?m !e?ef uel e??m
+      f85r1 1: pdreeeody reed ol reeey oteedy dreeedy roeeedy deeefoey rair reeedy r odair reeey
+        -> !um??eem ful fe u??u e!??gm l?m?em _mu!??lm fu?mv_?m l! f???e? v ee! m??u
+      f85r1 2: oin eeeey qoteedy otedy dol ar aiin okreed okeeedy otedy eekeedy otam
+        -> lo__? _???v !l??g_u e?fv gel _m o _euv?_?e e_?u?fv ??lu ???egm u?!
+      f85r2 1: rain or or aiin opeedy
+        -> m! em fg f f!?em
+      f85r2 2: qotor reeeedy reeo daiin ol far ary
+        -> !e?um m???lm fu? f e_e uv v_m
+
+-- random char4 pfasis rsmerge table manuscript random key 1
+   key uemvoglf on items [16, 20, 30, 33, 37, 47, 59, 67]
+   no skip            read 0.580  LM z  -0.03 (5.190 b)  wl word +0.0424 inner +0.0680 core +0.0145 predict 0.067 none
+   period 2 +1        read 0.601  LM z  +0.34 (5.285 b)  wl word +0.0228 inner +0.0325 core -0.0205 predict 0.037 none
+   period 2 -1        read 0.591  LM z  +0.08 (5.266 b)  wl word +0.0259 inner +0.0105 core -0.0066 predict 0.064 none
+   period 2 +step     read 0.599  LM z  +0.07 (5.279 b)  wl word -0.0191 inner +0.0051 core -0.0156 predict 0.042 none
+   period 2 -step     read 0.578  LM z  -0.01 (5.394 b)  wl word +0.0012 inner +0.0793 core +0.0143 predict 0.057 none
+   period 3 +1        read 0.596  LM z  +0.44 (5.271 b)  wl word +0.0326 inner +0.0514 core -0.0022 predict 0.033 none
+   period 3 -1        read 0.599  LM z  -0.38 (5.334 b)  wl word +0.0444 inner +0.0349 core -0.0046 predict 0.054 none
+   period 3 +step     read 0.602  LM z  +0.23 (5.285 b)  wl word -0.0198 inner +0.0450 core -0.0062 predict 0.042 none
+   period 3 -step     read 0.588  LM z  +0.28 (5.267 b)  wl word +0.0671 inner +0.0330 core -0.0114 predict 0.062 none
+   period 4 +1        read 0.606  LM z  -0.36 (5.298 b)  wl word +0.0225 inner +0.0542 core -0.0119 predict 0.033 none
+   period 4 -1        read 0.605  LM z  -0.15 (5.274 b)  wl word +0.0309 inner +0.0136 core -0.0133 predict 0.085 none
+   period 4 +step     read 0.596  LM z  +0.05 (5.274 b)  wl word +0.0015 inner +0.0236 core -0.0134 predict 0.065 none
+   period 4 -step     read 0.591  LM z  -0.43 (5.332 b)  wl word -0.0148 inner +0.0322 core -0.0019 predict 0.054 none
+   period 5 +1        read 0.601  LM z  +0.21 (5.236 b)  wl word -0.0520 inner -0.0157 core +0.0050 predict 0.046 none
+   period 5 -1        read 0.607  LM z  +0.62 (5.251 b)  wl word +0.0178 inner +0.0300 core -0.0032 predict 0.053 none
+   period 5 +step     read 0.599  LM z  +0.18 (5.181 b)  wl word +0.0125 inner +0.0393 core -0.0206 predict 0.037 none
+   period 5 -step     read 0.587  LM z  +0.10 (5.291 b)  wl word -0.0000 inner -0.0051 core +0.0031 predict 0.056 none
+   period 6 +1        read 0.597  LM z  -0.02 (5.310 b)  wl word +0.0127 inner +0.0165 core -0.0231 predict 0.053 none
+   period 6 -1        read 0.607  LM z  +0.71 (5.252 b)  wl word +0.0284 inner +0.0010 core -0.0207 predict 0.061 none
+   period 6 +step     read 0.600  LM z  +0.64 (5.208 b)  wl word +0.0262 inner +0.0407 core -0.0049 predict 0.044 none
+   period 6 -step     read 0.592  LM z  +0.15 (5.300 b)  wl word +0.0245 inner +0.0450 core -0.0058 predict 0.056 none
+   period 7 +1        read 0.602  LM z  -0.18 (5.268 b)  wl word +0.0366 inner +0.0719 core -0.0086 predict 0.044 none
+   period 7 -1        read 0.607  LM z  +0.10 (5.276 b)  wl word -0.0133 inner +0.0140 core -0.0113 predict 0.051 none
+   period 7 +step     read 0.599  LM z  +0.46 (5.215 b)  wl word +0.0222 inner +0.0624 core -0.0126 predict 0.056 none
+   period 7 -step     read 0.597  LM z  +0.06 (5.266 b)  wl word +0.0563 inner +0.0381 core -0.0180 predict 0.051 none
+   period 8 +1        read 0.603  LM z  -0.21 (5.268 b)  wl word +0.0361 inner +0.0400 core +0.0016 predict 0.040 none
+   period 8 -1        read 0.607  LM z  +0.11 (5.246 b)  wl word +0.0116 inner +0.0308 core -0.0035 predict 0.060 none
+   period 8 +step     read 0.600  LM z  +0.22 (5.258 b)  wl word -0.0238 inner +0.0903 core -0.0055 predict 0.040 none
+   period 8 -step     read 0.596  LM z  +0.14 (5.282 b)  wl word +0.0493 inner +0.0340 core -0.0068 predict 0.053 none
+   period 9 +1        read 0.599  LM z  +0.15 (5.241 b)  wl word -0.0010 inner +0.0087 core -0.0077 predict 0.051 none
+   period 9 -1        read 0.609  LM z  +0.19 (5.276 b)  wl word +0.0026 inner +0.0316 core -0.0084 predict 0.045 none
+   period 9 +step     read 0.605  LM z  +0.84 (5.208 b)  wl word +0.0358 inner +0.0274 core +0.0027 predict 0.045 none
+   period 9 -step     read 0.600  LM z  -0.16 (5.312 b)  wl word +0.0631 inner +0.0044 core -0.0132 predict 0.047 none
+   period 10 +1       read 0.600  LM z  +0.47 (5.216 b)  wl word -0.0466 inner +0.0225 core -0.0114 predict 0.038 none
+   period 10 -1       read 0.607  LM z  -0.03 (5.294 b)  wl word +0.0244 inner +0.0080 core -0.0015 predict 0.055 none
+   period 10 +step    read 0.604  LM z  -0.16 (5.233 b)  wl word +0.0043 inner +0.0399 core +0.0043 predict 0.053 none
+   period 10 -step    read 0.602  LM z  +0.11 (5.286 b)  wl word +0.0387 inner +0.0531 core -0.0081 predict 0.055 none
+   period 11 +1       read 0.599  LM z  +0.23 (5.249 b)  wl word +0.0137 inner -0.0051 core -0.0060 predict 0.037 none
+   period 11 -1       read 0.606  LM z  +0.25 (5.283 b)  wl word +0.0193 inner +0.0330 core -0.0032 predict 0.036 none
+   period 11 +step    read 0.598  LM z  +0.08 (5.202 b)  wl word +0.0141 inner +0.0293 core -0.0014 predict 0.055 none
+   period 11 -step    read 0.599  LM z  -0.13 (5.253 b)  wl word +0.0306 inner +0.0493 core -0.0221 predict 0.061 none
+   period 12 +1       read 0.598  LM z  +0.16 (5.211 b)  wl word -0.0052 inner -0.0209 core -0.0136 predict 0.054 none
+   period 12 -1       read 0.598  LM z  +0.02 (5.280 b)  wl word +0.0228 inner +0.0282 core +0.0087 predict 0.048 none
+   period 12 +step    read 0.601  LM z  -0.03 (5.238 b)  wl word +0.0295 inner +0.0201 core -0.0175 predict 0.047 none
+   period 12 -step    read 0.600  LM z  +0.39 (5.232 b)  wl word +0.0870 inner +0.0431 core -0.0107 predict 0.055 none
+   word 1 +1          read 0.595  LM z  -0.24 (5.291 b)  wl word +0.0471 inner +0.0656 core +0.0220 predict 0.025 language
+   word 1 -1          read 0.595  LM z  +0.17 (5.243 b)  wl word -0.0028 inner +0.0551 core +0.0017 predict 0.058 none
+   word 1 +step       read 0.581  LM z  +0.31 (5.239 b)  wl word +0.0052 inner +0.0337 core -0.0001 predict 0.043 none
+   word 1 -step       read 0.585  LM z  +0.56 (5.192 b)  wl word +0.0666 inner +0.0502 core -0.0031 predict 0.059 none
+   word 2 +1          read 0.594  LM z  +0.70 (5.213 b)  wl word -0.0146 inner +0.0018 core +0.0022 predict 0.050 none
+   word 2 -1          read 0.600  LM z  -0.46 (5.330 b)  wl word +0.0184 inner +0.0222 core -0.0112 predict 0.041 none
+   word 2 +step       read 0.587  LM z  +0.36 (5.199 b)  wl word +0.0390 inner +0.0525 core -0.0067 predict 0.080 none
+   word 2 -step       read 0.589  LM z  +0.31 (5.201 b)  wl word +0.0534 inner +0.0786 core -0.0043 predict 0.056 language
+   word 3 +1          read 0.592  LM z  +0.55 (5.223 b)  wl word +0.0120 inner +0.0384 core -0.0018 predict 0.043 none
+   word 3 -1          read 0.594  LM z  -0.24 (5.290 b)  wl word +0.0270 inner +0.0359 core -0.0100 predict 0.045 none
+   word 3 +step       read 0.588  LM z  +0.34 (5.225 b)  wl word +0.0816 inner +0.0756 core +0.0039 predict 0.044 none
+   word 3 -step       read 0.592  LM z  +0.95 (5.198 b)  wl word +0.0083 inner +0.0270 core -0.0027 predict 0.067 none
+   best by LM z: word 3 -step; lines:
+      f66r 1: daiin oteedy opeeedy eeap eeefeey reed dy ypeeer eeolpeed okedal r
+        -> o_m ??v__ue u!v_v_ue v?! v_v??_?e lv?u u__e e!vvl _?g_u!v?u ugu? e
+      f66r 2: rair reeekey qokeed ar okal okedy qokeedy qokal okedy qokreed
+        -> e! lvv?e !ugv? ! f?? f_?ue !f_u?ue !ov__? f__?_vf_e !ugvlf
+      f58r 1: or eeolfy reeofeey otor al eey eeof eeol reeoly otaly dal m
+        -> u_e vuo_?? o!fuu?e uvu? ? vg o? v_fg fuu_e uv?_e o? ?
+      f58r 2: dreeo dal or keey ol eeear eear tal ytal ytar ol eeokal
+        -> uevv f_? fl ?_ue ff v_?e ??e _v_? ??! e!? ff vu??
+      f49v 1: reeor reeol peeokeeol
+        -> evuf lv_fg !uuuu
+      f49v 2: qokeey qokeeod reeo keey
+        -> !f?ve !ugvvf oo o_?e
+      f85r1 1: pdreeeody reed ol reeey oteedy dreeedy roeeedy deeefoey rair reeedy r odair reeey
+        -> !ulv?vf_oe ovo __uu gg u!v?ue _oe_v_v__ue eu?v?ue oveo? m! v_ug_e l u_! ve_ve
+      f85r1 2: oin eeeey qoteedy otedy dol ar aiin okreed okeeedy otedy eekeedy otam
+        -> um? ?vv? !ov_vo? ??ue u_u _e m ggeu ?vvo_? u!?u? v?vgue g?!
+      f85r2 1: rain or or aiin opeedy
+        -> f! fe ul m u!o?e
+      f85r2 2: qotor reeeedy reeo daiin ol far ary
+        -> !u!ul v?vv_oe ovo o? _uu _e__e e_e
+
+== 3. summary: arm kind x schedule (mean over arms and shifts; max LM z in brackets)
+   schedule   arm       n  read   LM z  [max]    wl word   wl core  classes
+   none       true      3  0.637  +7.35 [ +9.38] +0.0088  +0.0109  {'language': 2, 'none': 1}
+   none       null      2  0.627  +3.49 [ +3.52] +0.0916  +0.0192  {'none': 2}
+   none       random    3  0.557  +1.07 [ +1.66] +0.0074  +0.0057  {'none': 3}
+   period 2   true     12  0.644  +5.26 [+12.66] +0.0191  +0.0044  {'none': 8, 'language': 4}
+   period 2   null      7  0.629  +1.10 [ +4.04] +0.0669  +0.0300  {'none': 5, 'language': 2}
+   period 2   random   12  0.574  +0.79 [ +1.50] +0.0160  -0.0032  {'language': 1, 'none': 11}
+   period 3   true     12  0.650  +5.46 [ +9.77] +0.0065  +0.0084  {'none': 5, 'language': 7}
+   period 3   null      7  0.639  +1.37 [ +3.39] +0.0339  +0.0245  {'none': 7}
+   period 3   random   12  0.573  +0.69 [ +1.56] +0.0134  -0.0037  {'none': 11, 'language': 1}
+   period 4   true     12  0.656  +6.31 [+12.37] +0.0054  +0.0135  {'language': 6, 'none': 6}
+   period 4   null      7  0.637  +1.43 [ +3.80] +0.0436  +0.0179  {'none': 6, 'language': 1}
+   period 4   random   12  0.577  +0.66 [ +2.04] +0.0028  -0.0027  {'none': 10, 'language': 2}
+   period 5   true     12  0.658  +6.10 [+12.28] +0.0046  +0.0184  {'language': 5, 'none': 7}
+   period 5   null      7  0.640  +1.99 [ +4.18] +0.0604  +0.0263  {'none': 4, 'language': 3}
+   period 5   random   12  0.578  +0.88 [ +2.37] -0.0156  -0.0025  {'none': 12}
+   period 6   true     12  0.660  +6.11 [+11.61] +0.0121  +0.0076  {'language': 6, 'none': 6}
+   period 6   null      7  0.642  +1.75 [ +3.96] +0.0652  +0.0152  {'none': 3, 'language': 4}
+   period 6   random   12  0.581  +0.93 [ +1.84] -0.0131  -0.0034  {'none': 11, 'language': 1}
+   period 7   true     12  0.660  +5.71 [ +9.20] +0.0069  +0.0221  {'language': 8, 'none': 4}
+   period 7   null      7  0.644  +2.18 [ +5.57] +0.0366  +0.0288  {'none': 5, 'language': 2}
+   period 7   random   12  0.583  +0.94 [ +1.77] +0.0158  -0.0064  {'none': 11, 'language': 1}
+   period 8   true     12  0.661  +5.85 [+11.20] +0.0109  +0.0147  {'language': 5, 'none': 7}
+   period 8   null      7  0.643  +1.69 [ +4.70] +0.0477  +0.0198  {'none': 5, 'language': 2}
+   period 8   random   12  0.585  +0.77 [ +1.65] -0.0017  +0.0005  {'none': 12}
+   period 9   true     12  0.662  +5.50 [+12.04] +0.0072  +0.0155  {'language': 5, 'none': 7}
+   period 9   null      7  0.645  +2.13 [ +3.67] +0.0481  +0.0279  {'none': 4, 'language': 3}
+   period 9   random   12  0.585  +1.02 [ +2.05] +0.0098  -0.0037  {'none': 11, 'language': 1}
+   period 10  true     12  0.663  +5.63 [ +9.14] +0.0102  +0.0145  {'none': 10, 'language': 2}
+   period 10  null      7  0.643  +1.77 [ +4.49] +0.0644  +0.0229  {'none': 3, 'language': 4}
+   period 10  random   12  0.585  +0.87 [ +1.85] +0.0038  -0.0038  {'none': 12}
+   period 11  true     12  0.662  +5.33 [+11.90] +0.0055  +0.0179  {'language': 5, 'none': 7}
+   period 11  null      7  0.644  +1.98 [ +3.83] +0.0581  +0.0322  {'none': 5, 'language': 2}
+   period 11  random   12  0.583  +0.76 [ +1.47] -0.0066  -0.0028  {'none': 12}
+   period 12  true     12  0.663  +6.56 [+11.64] -0.0011  +0.0079  {'language': 6, 'none': 6}
+   period 12  null      7  0.645  +2.01 [ +3.76] +0.0420  +0.0318  {'none': 6, 'language': 1}
+   period 12  random   12  0.582  +0.82 [ +1.97] +0.0022  -0.0018  {'none': 10, 'language': 2}
+   word 1     true     12  0.643  +5.59 [ +9.95] -0.0049  +0.0160  {'language': 6, 'none': 6}
+   word 1     null      7  0.620  +2.38 [ +3.62] +0.0441  +0.0150  {'none': 5, 'language': 2}
+   word 1     random   12  0.567  +0.91 [ +1.62] +0.0070  +0.0027  {'none': 9, 'language': 3}
+   word 2     true     12  0.652  +5.52 [+10.83] +0.0138  +0.0048  {'language': 7, 'none': 5}
+   word 2     null      7  0.630  +2.05 [ +4.71] +0.0528  +0.0365  {'none': 3, 'language': 4}
+   word 2     random   12  0.574  +0.88 [ +1.82] -0.0005  -0.0025  {'none': 11, 'language': 1}
+   word 3     true     12  0.653  +6.60 [+11.93] +0.0094  +0.0104  {'none': 10, 'language': 2}
+   word 3     null      7  0.635  +2.34 [ +3.63] +0.0496  +0.0504  {'none': 2, 'language': 5}
+   word 3     random   12  0.574  +0.94 [ +1.99] +0.0066  -0.0024  {'none': 12}
+   true arms with a skip: LM z max +12.66, mean +5.82; null and random with a skip: max +5.57, mean +1.22
+
+   elapsed 35.0 min

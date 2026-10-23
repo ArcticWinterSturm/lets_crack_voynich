@@ -1,0 +1,35 @@
+== kostra_p4c skip read-back, control: planted Latin enciphered by char53 pfasis rsasis table manuscript with a skip by rule
+   key of the inscription: ngfomule on items [0, 11, 12, 22, 28, 43, 45, 49]
+   prediction (before the run): fails as without skip (kostra_p4c_readback section 5: full key z +0.61, random keys read as much) - the device's pieces are ambiguous
+
+-- plant with period 7 -step (phase random per line)
+   plain: siue fortuna fuerit siue infortuna ille cui tunc luna iungitur vel quem aspexerit nisi planeta cuius dignitas fuerit mansio contrarium operetur sic enim dignitas veneris fuerit quoniam eius natura versus ...
+   errors of the scribe: {'silent letter': 1029, 'wrong piece': 113, 'copied wrong': 103, 'left out': 129}; letters 26
+   ambiguity of the true cut: 0.546 of written letters have one keyed writer of their piece at their setting, mean writers 1.70
+   full key, right schedule [period 7 -step]: read 0.811  LM z  +0.68 (5.849 b)  wl word -0.0010 inner -0.0015 core -0.0259 predict 0.000 none
+      f66r 1: tctebayq__hlw k_klqqxuffv__d__d__cji_uo xtubc_orx_axxxeeo i_omgxe!t aii!ngtfr_lj_xlux!x_uqy_l n_tctp czxx uuectxlu?dghhitjgu itueetcadoq qbu_eq_xlmixxlb_yy__xltr qbuog_umt
+      f66r 2: iuugz yvl!xr_ozhhfq_xp_xw_tex_oxxfhh _nn_cuqoxs_fqtxlck xekhpk__lld_bc_xxy__gfwl cqgkugg_xlavyyxz r!jbqlj_tlzatxp_qqff _u__px!iqxuprfag z!gnghsak__izi xbifcn_r__xx!tyi_!mgxll__iy__h zzkbljftpr_tnp_cqxf?uwwtr
+      f58r 1: kh_tknuu_cy bc_x?oxfgfn_ixngz g_y_ltaixzzltgqlxox!s gteb p_tqfkz i_tprioxks fstss__gx?bhptguiftc?a! aky!xgu_ee qjgp__o__?yy_uosbgs_lhg ?afit?buq ql?si!tqh piq_ujzoys?a
+      f58r 2: zw_qcq? qxupoxgxzum__hta_s _zdiueixar y_qxubtoqigaibxox?ixxxlhtk?uzs gxla_tn?ao_lfh lnnp jaoxks_vzqslc mxg?__txuuzicec__!yuqv _r__qxgep__y_apxykoxzjjq_u_ysw_ijpa!qxd n_n _tq_qq_zze_qszui?de?i !kgmuo_seaoi?ua
+   full key, no skip [no skip]: read 0.805  LM z  -0.25 (5.866 b)  wl word -0.0029 inner -0.0044 core -0.0596 predict 0.000 none
+   full key, wrong every [period 8 -step]: read 0.811  LM z  -0.19 (5.875 b)  wl word -0.0024 inner +0.0037 core -0.0284 predict 0.000 none
+   inscription key, right schedule [period 7 -step]: read 0.602  LM z  -0.85 (5.229 b)  wl word +0.0039 inner -0.0485 core -0.0428 predict 0.000 none
+   random keys of 26 items, right schedule (n 5): read 0.787  LM z +0.33 [max +2.66]  wl word -0.0020 core -0.0238  classes {'none': 5}
+   control FAILED: full key LM z +0.68 vs random max +2.66; wl word excess -0.0010 vs random max +0.0016; read 0.811 vs random 0.787
+
+-- plant with word 2 -step (phase random per line)
+   plain: tamen virtutem inmutandi elementa et composita ex eis ad diuersas qualitates ex quibus disponuntur humana corpora ad varias infirmitates sicut ex dominio martis colera accenditur ex qua accensione non solummodo ...
+   errors of the scribe: {'silent letter': 1224, 'wrong piece': 139, 'copied wrong': 123, 'left out': 141}; letters 26
+   ambiguity of the true cut: 0.388 of written letters have one keyed writer of their piece at their setting, mean writers 2.01
+   full key, right schedule [word 2 -step]: read 0.784  LM z  -0.41 (5.866 b)  wl word +0.0011 inner -0.0152 core -0.0179 predict 0.000 none
+      f66r 1: zkrohhg_whop!f _pnxwrrf?_jpek__rhho xe__mrbuzzg__pryidvcxfn_z_rx ggeg_r!?zxy??yck_jy p?fyn n!mq_lqpp!esrx?_efk e_gg xkxd? z zjmlodepgkrs_rs ze?glmgrc__zk_nl_s?sj?
+      f66r 2: mhg_whrx ?uo_blqmxhwj_hs ll??ue_pk__xax_nk_xu_deixc!ur g_z_o_qmg_l_b!? ryorpglwjxx ?_pexlz_f f?wa?vxlry_s a?evgyk?hzcg__pxedxoc_fgs s__?_uegrc_bury b
+      f58r 1: pxt?pb_h__xts_ryufaxx_gm__hnzrxxprkd _vwu_gs_erdgogh !rnbzoxohpi l?_gr?!px eblzrxiwgty vlx_upj?s j?gygkhzzro?m_ed_r?_f! i?efg gvuwrl wpzbf_gpfls?grk um_xxoz?xjugtek_o_ufjjeu gm__hnnnuup!vcq!?u?grze
+      f58r 2: xypxcry__rhdh ryerhrwbzrysgps _lhjgrcm_xxoz?xhwp!jlr?y u_jxxmgxrkmnxro!b_sp!vxsen rnlph_gk g__cphogeepy g_hu_xq!pe_mpr_h_pi jhoxru_apeve ?gkehn?txlpxedrn _xggn_phgxmrxcv? p!ru!mhg_whgw_uob_ol rlyp?_vhrrruefpevgm_e!nkrx
+   full key, no skip [no skip]: read 0.783  LM z  -0.17 (5.872 b)  wl word -0.0027 inner -0.0073 core +0.0043 predict 0.000 none
+   full key, wrong every [word 3 -step]: read 0.787  LM z  -0.56 (5.874 b)  wl word -0.0002 inner -0.0022 core +0.0024 predict 0.000 none
+   inscription key, right schedule [word 2 -step]: read 0.599  LM z  -1.01 (5.212 b)  wl word +0.0003 inner +0.0038 core -0.0360 predict 0.000 none
+   random keys of 26 items, right schedule (n 5): read 0.785  LM z +0.43 [max +2.10]  wl word +0.0009 core -0.0002  classes {'none': 5}
+   control FAILED: full key LM z -0.41 vs random max +2.10; wl word excess +0.0011 vs random max +0.0039; read 0.784 vs random 0.785
+
+   elapsed 4.4 min
