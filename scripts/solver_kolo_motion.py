@@ -43,6 +43,8 @@ Control   (check) the lines of the manuscript, the first unit of a share F of th
 Merged    nothing beyond the canon (solver_kolo: k and t apart, p and f apart, the a family one unit, q kept).
 Reading   only in the alphabet of the wheel, solver_kolo.manuscript over canon_alphabet.unit_readings.
 
+Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
+(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
 Run from data/:
   check:  PYTHONPATH=../scripts python ../scripts/solver_kolo_motion.py check --variant M2 --mechanism table --f 0.5 --texts plant wheel0-18 seam0-2 place0-2
           python ../scripts/solver_kolo_motion.py check-summary try/try_solver-kolo-motion_*.txt > solver_kolo_motion_check_run.txt
@@ -67,6 +69,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import canon_alphabet as canon  # noqa: E402
+import corpus  # noqa: E402
 import solver_kolo as sk  # noqa: E402
 
 LINE = "<line>"
@@ -732,6 +735,7 @@ def work_of(args: argparse.Namespace) -> float:
 
 
 def main() -> None:
+    corpus.reading_from_argv()
     args = parse_args()
     if args.states is None:
         args.states = sk.PLACES if args.variant.startswith("M3") else sk.POSITIONS

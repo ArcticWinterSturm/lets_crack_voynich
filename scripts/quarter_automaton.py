@@ -64,6 +64,8 @@ gazes and inscriptions of the centre and that the five pages are the scope. The 
 (glyph mixture, best reading), the turn grid (TURNS), the window of test 3, the log-ratio weights, the cells of
 test 4, the strata of the nulls and every rate of the plants.
 
+Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
+(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
 Run from data/ (tests 1, 3, 4, minutes): PYTHONPATH=../scripts timeout -s KILL 1800 ~/voynich_venv/bin/python3 ../scripts/quarter_automaton.py > quarter_automaton_run.txt
 Test 2 per group on the pool (about 10 to 35 min each): lamac_api.py try quarter_automaton.py --part hmm --group <f66r|f49v|f58r|f85r1|f85r2|five>;
 the six outputs (data/try/) are appended to the run file under "Test 2".
@@ -1072,6 +1074,7 @@ PAGES_AND_FIVE = PAGES + ("five",)
 
 
 def main() -> None:
+    corpus.reading_from_argv()
     parser = argparse.ArgumentParser(description="The centre of the wheel as an automaton over the quarters.")
     parser.add_argument("--part", choices=("local", "hmm", "ranks", "inflow"), default="local")
     parser.add_argument("--group", choices=PAGES_AND_FIVE, default="five")

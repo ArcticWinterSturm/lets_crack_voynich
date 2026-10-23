@@ -35,6 +35,8 @@ Control   Latin of the held-out part enciphered by the first true configuration 
 Merged    pf / rs folded per configuration (kostra.fold_of); words with every canonical reading (fp.read_word).
 Limits    one pf / rs variant per step; the cipher word stands in for the Latin word in the decryption.
 
+Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
+(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/kostra_p4c_skip_readback.py --section inscription > kostra_p4c_skip_readback_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/kostra_p4c_skip_readback.py --section control > kostra_p4c_skip_readback_control_run.txt
@@ -58,6 +60,7 @@ from multiprocessing import Pool
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import corpus  # noqa: E402
 import kostra  # noqa: E402
 import word_link as wl  # noqa: E402
 import fingerprints as fp  # noqa: E402
@@ -83,6 +86,7 @@ NEG = rb.NEG
 
 
 def main() -> None:
+    corpus.reading_from_argv()
     p = argparse.ArgumentParser()
     p.add_argument("--section", choices=("inscription", "control", "probe"), required=True)
     args = p.parse_args()

@@ -39,6 +39,8 @@ Merged    pf / rs folded per configuration on the wheel and the manuscript alike
 Limits    the key cell is an item here, not a character (canon rule 5: items of the same glyph share a letter) -
           the kostra_p4c search does it so; only the f66r paragraph text (not labels) is read; seam not undone.
 
+Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
+(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/kostra_p4c_readback.py > kostra_p4c_readback_run.txt
 """
 
@@ -625,6 +627,7 @@ def plant(ws: Wheelset, cfg: Config, sol: Solution, pages: dict[str, list[list]]
 
 
 def main() -> None:
+    corpus.reading_from_argv()
     rng = random.Random(SEED)
     lang = Language("latin")
     true_cfgs, null_cfgs = load_hits()

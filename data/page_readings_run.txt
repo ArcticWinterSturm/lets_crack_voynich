@@ -1,0 +1,26 @@
+RemoteFox's readings against ZL, word by word (units of the canon, main variants; page_readings.py)
+read by him: f49v; still ZL: f66r, f58r, f85r1, f85r2
+
+== f49v: text of paragraphs 143 words / 542 units in ZL, 132 words / 540 units in his reading
+   column signs (ZL kind L): 26 loci, changed 0
+   uncertain words (?) 0; words with alternatives: ZL 3, his 3
+
+   locus     change            ZL -> his
+   f49v.6    glyphs                             {tee|ete|eet}ey -> {tee|ete|eet}y
+   f49v.18   joined (uncertain space)           k{e[s|r|d]e}eo,dl -> k{e[s|r|d]e}eodl
+   f49v.20   glyphs                             qok{e[s|r|d]e}o -> q{sa|so|a}k{e[s|r|d]e}odaiin
+   f49v.20   joined (uncertain space)           qok{e[s|r|d]e}o,daiin -> q{sa|so|a}k{e[s|r|d]e}odaiin
+   f49v.26   joined (uncertain space)           k{ee}o,s -> k{ee}os
+   f49v.30   joined (space)                     d{ee}o d -> d{ee}od{ee}ol
+   f49v.30   joined (space)                     d {ee}ol -> d{ee}od{ee}ol
+   f49v.32   joined (space)                     d{ee}o d{ee}om -> d{ee}od{ee}om
+   f49v.36   joined (uncertain space)           {ee}ol,s -> {ee}ols
+   f49v.36   joined (uncertain space)           {ee}o,{ee}{tee|ete|eet}ey -> {ee}o{ee}{tee|ete|eet}ey
+   f49v.42   glyphs                             d{ais|air}in -> dairin
+   f49v.42   joined (space)                     {ee}eo {ee}or -> {ee}eo{ee}or
+   f49v.46   glyphs                             (243) -> r
+   f49v.48   joined (uncertain space)           {ee}or,dal -> {ee}ordal
+   f49v.48   joined (uncertain space)           {ee}aiin,d -> {ee}aiind
+
+   changes by type: joined (uncertain space) 7, glyphs 4, joined (space) 4
+   units changed (edit distance on the main readings' units, spaces aside): 7 of 542

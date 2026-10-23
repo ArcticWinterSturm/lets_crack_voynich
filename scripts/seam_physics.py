@@ -46,6 +46,8 @@ The controller named the families (nearest, ray, same quarter, neighbouring ring
 shuffled wheels). The agent chose the inputs sign / end / any, first unit of the target item as the output, the
 support score, G and the error rate of the plant.
 
+Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
+(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/seam_physics.py > seam_physics_run.txt
 """
@@ -92,6 +94,7 @@ class Rule:
 
 
 def main() -> None:
+    corpus.reading_from_argv()
     rings = kolo.load_rings()
     geometry = srp.Geometry(rings)
     units = {r: list(geometry.units[r]) for r in RING_IDS}

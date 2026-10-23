@@ -58,6 +58,8 @@ or pick and set by it), and to keep to the five pages. The agent chose the featu
 FALSE, the plant program and drivers, the row signs as the pseudorandom alphabet (sieve_grammar.ROW_SIGNS) and that
 a state marker is the row item at the turn.
 
+Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
+(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/marker_position.py > marker_position_run.txt
 """
@@ -108,6 +110,7 @@ Page = list[Line]
 
 
 def main() -> None:
+    corpus.reading_from_argv()
     rng = np.random.default_rng(SEED)
     print("SETTING MARKERS ON FIVE PAGES (RemoteFox 22 Oct 2026: only these longer pages, not the whole text): " + ", ".join(PAGES))
     print("  each page alone and the five together. For each position X, (a) I(X; previous context) and (b) I(X; following")

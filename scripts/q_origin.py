@@ -55,6 +55,8 @@ Check     planted texts of the size of each scope: the scope's text with every l
             c = okar;  d = place or page;  e = prev_end.  c is a special case of b (its plant fires b as well).
 Merged    nothing beyond the canon; words with an unreadable glyph stay in the line (they hold the seam and the place).
 
+Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
+(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/q_origin.py > q_origin_run.txt
 """
 
@@ -400,6 +402,7 @@ OWN = {"a": "free", "b": "marker", "c": "qokar", "d": "rule", "e": "seam"}
 
 
 def main() -> None:
+    corpus.reading_from_argv()
     print(__doc__.split("Run from")[0])
     print("PREDICTION (written before the numbers):")
     print("  real: q depends on the end of the word before (y before q o, the known -y | q o seam) -> e fires on the pooled")

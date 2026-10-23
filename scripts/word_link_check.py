@@ -47,6 +47,8 @@ Sieve     (sieve) the conditions M28 (inner), M28c (core) and M28w (whole words)
           random rule and C, sieve_grammar.random_machine), one text each at a random F, outside the manuscript's
           band of hand 2 (sieve_axes.bands) for M28, M28w, and M13 (the old whole-word condition) beside them.
 
+Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
+(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/word_link_check.py check > word_link_check_run.txt
 (--parts guard / machines / manuscript runs a part alone, --workers 1 for one worker)
@@ -87,6 +89,7 @@ SIEVE_RANDOM = 120
 
 
 def main() -> None:
+    corpus.reading_from_argv()
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("mode", choices=("check", "retro", "sieve"))
     p.add_argument("--parts", default="guard,machines,manuscript", help="check: the parts to run (guard, machines, manuscript)")

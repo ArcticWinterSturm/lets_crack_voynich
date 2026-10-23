@@ -73,16 +73,25 @@ lines and paragraphs(layers, ...) by paragraphs, cut the way lines.voynich_parag
 paragraph_tokens(...) gives the same paragraphs as rows and in_layers(rows, layers) their words. letters_off(text)
 is the rule of the letters for a text that is not in the table (a machine).
 
+Source of the text (one place for every script that reads through this module): use_reading("zl") (the default,
+the table as built from ZL) or use_reading("remotefox"): the pages RemoteFox has read from the scan
+(page_readings.READ_BY_REMOTEFOX, today f49v) replace their ZL loci, the layers are learned again on the whole
+text in memory (~5 s; on ZL the same code gives the table row for row), and only the rows of the read pages are
+taken from it, every other page keeps its row of the table. A script takes the switch from its command line with
+reading_from_argv() (--reading zl|remotefox). An alternative of his ({a|b}) enters as its first, as a ZL [a:b] does.
+
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus.py build > corpus/build_run.txt
 """
 
 from __future__ import annotations
 
+import io
 import re
 import sys
 import math
 import random
 import functools
+import contextlib
 import word_parts
 from pathlib import Path
 from lines import GLYPHS
@@ -109,6 +118,8 @@ from unglued import manuscript_cutter
 
 SOURCE = Path("ZL3b-n.txt")
 TABLE = Path("corpus/tokens.tsv")
+READINGS = ("zl", "remotefox")
+READING = "zl"
 LAYERS = ("unreadable", "noise", "letters", "careful", "loose", "pieces", "standing", "bucket", "ends", "merged")
 CUTS = ("careful", "loose", "pieces", "standing", "bucket")
 WHOLE_LINE = ("pieces", "standing", "bucket")
@@ -157,6 +168,24 @@ def main() -> None:
 
 def build() -> None:
     rows = read_source()
+    glued_pieces = layered(rows)
+    TABLE.parent.mkdir(exist_ok=True)
+    names = [f.name for f in fields(Token)]
+    TABLE.write_text("\t".join(names) + "\n" + "".join("\t".join(str(getattr(row, name)) for name in names) + "\n" for row in rows))
+    seen = Counter(row.noise for row in rows)
+    print(f"{len(rows)} words written to {TABLE}; unreadable {seen['unreadable']}, rare glyph {seen['rare']}")
+    print(f"cut carefully {sum(' ' in row.careful for row in rows)}, loosely {sum(' ' in row.loose for row in rows)}")
+    print(f"cut to the end {sum(' ' in row.pieces_stem for row in rows)} (in two {sum(row.pieces_stem.count(' ') == 1 for row in rows)}, in three {sum(row.pieces_stem.count(' ') == 2 for row in rows)}, in more {sum(row.pieces_stem.count(' ') > 2 for row in rows)}), into words standing {COMMON} times and more ({len(alone_of(rows))} words) {sum(' ' in row.standing_stem for row in rows)}")
+    lines_of_text = {(row.page, row.locus): row.broken for row in rows if row.kind == "P"}
+    print(f"lines of the text of paragraphs {len(lines_of_text)}, broken by a drawing {sum(lines_of_text.values())}; pieces of writing {len({(row.page, row.locus, row.part) for row in rows if row.kind == 'P'})}")
+    text = [row for row in rows if row.kind == "P" and row.noise == "-"]
+    check_pieces(pattern_of(rows), alone_of(rows), text)
+    told_buckets(rows, glued_pieces)
+    check_buckets(text)
+
+
+def layered(rows: list[Token]) -> frozenset[Word]:
+    """Every layer marked on the rows (the rules learned on them); the pieces the layer bucket glues."""
     mark_letters(rows)
     mark_ends(rows)
     cutter = manuscript_cutter()
@@ -165,29 +194,24 @@ def build() -> None:
         row.careful_stem, row.loose_stem = cuts(cutter, row.stem, row.noise)
         row.careful_restored, row.loose_restored = cuts(cutter, row.restored, row.noise) if decided(row) else (row.careful, row.loose)
 
-    text = [row for row in rows if row.kind == "P" and row.noise == "-"]
-    pattern = PatternCut(Counter(glyphs_of(part, True) for row in text for part in row.loose_stem.split()))
-    alone = standing_alone([glyphs_of(row.stem, True) for row in text])
+    pattern, alone = pattern_of(rows), alone_of(rows)
     for row in rows:
         row.pieces, row.standing = cuts_to_the_end(pattern, alone, row.written, row.noise)
         row.pieces_stem, row.standing_stem = cuts_to_the_end(pattern, alone, row.stem, row.noise)
-
-    glued_pieces = mark_buckets(rows)
-    TABLE.parent.mkdir(exist_ok=True)
-    names = [f.name for f in fields(Token)]
-    TABLE.write_text("\t".join(names) + "\n" + "".join("\t".join(str(getattr(row, name)) for name in names) + "\n" for row in rows))
-    seen = Counter(row.noise for row in rows)
-    print(f"{len(rows)} words written to {TABLE}; unreadable {seen['unreadable']}, rare glyph {seen['rare']}")
-    print(f"cut carefully {sum(' ' in row.careful for row in rows)}, loosely {sum(' ' in row.loose for row in rows)}")
-    print(f"cut to the end {sum(' ' in row.pieces_stem for row in rows)} (in two {sum(row.pieces_stem.count(' ') == 1 for row in rows)}, in three {sum(row.pieces_stem.count(' ') == 2 for row in rows)}, in more {sum(row.pieces_stem.count(' ') > 2 for row in rows)}), into words standing {COMMON} times and more ({len(alone)} words) {sum(' ' in row.standing_stem for row in rows)}")
-    lines_of_text = {(row.page, row.locus): row.broken for row in rows if row.kind == "P"}
-    print(f"lines of the text of paragraphs {len(lines_of_text)}, broken by a drawing {sum(lines_of_text.values())}; pieces of writing {len({(row.page, row.locus, row.part) for row in rows if row.kind == 'P'})}")
-    check_pieces(pattern, alone, text)
-    told_buckets(rows, glued_pieces)
-    check_buckets(text)
+    return mark_buckets(rows)
 
 
-def read_source() -> list[Token]:
+def pattern_of(rows: list[Token]) -> PatternCut:
+    text = [row for row in rows if row.kind == "P" and row.noise == "-"]
+    return PatternCut(Counter(glyphs_of(part, True) for row in text for part in row.loose_stem.split()))
+
+
+def alone_of(rows: list[Token]) -> frozenset[Word]:
+    return standing_alone([glyphs_of(row.stem, True) for row in rows if row.kind == "P" and row.noise == "-"])
+
+
+def read_source(replaced: dict[str, str] | None = None) -> list[Token]:
+    """The rows of ZL; a locus named in `replaced` (f49v.12 -> text in ZL notation) takes that text, its paragraph marks kept."""
     out, page, name = [], {}, ""
     for raw in SOURCE.read_text(encoding="latin-1").splitlines():
         header = PAGE_HEADER.match(raw)
@@ -197,6 +221,11 @@ def read_source() -> list[Token]:
 
         locus = LOCUS.match(raw)
         if locus:
+            key = f"{locus.group(1)}.{locus.group(2)}"
+            if replaced and key in replaced:
+                text = locus.group(6)
+                new = ("<%>" if "<%>" in text else "") + replaced[key] + ("<$>" if "<$>" in text else "")
+                locus = LOCUS.match(raw[: locus.start(6)] + new)
             out += locus_tokens(locus, name, page)
     return out
 
@@ -711,11 +740,61 @@ def vocabulary(words: list[Word]) -> str:
     return f"{len(seen):>9} {once / len(seen):>5.0%} {once / len(words):>8.1%}"
 
 
+def use_reading(name: str) -> None:
+    """The source of the text for tokens() and everything built on it (see the module): "zl" or "remotefox"."""
+    global READING
+    if name not in READINGS:
+        raise ValueError(f"unknown reading {name!r}: one of {', '.join(READINGS)}")
+    READING = name
+    tokens.cache_clear()
+
+
+def reading_from_argv(argv: list[str] | None = None) -> str:
+    """Take --reading NAME (or --reading=NAME) out of the command line (sys.argv by default), switch to it, return the reading in force (and say it on stdout when it is not ZL)."""
+    argv = sys.argv if argv is None else argv
+    for k, arg in enumerate(argv):
+        if arg == "--reading" or arg.startswith("--reading="):
+            name = arg.partition("=")[2] if "=" in arg else argv[k + 1] if k + 1 < len(argv) else ""
+            del argv[k : k + (1 if "=" in arg else 2)]
+            use_reading(name)
+            break
+    if READING != "zl":
+        import page_readings
+
+        print(f"reading: {READING} (pages read by RemoteFox from the scan replace ZL: {', '.join(page_readings.READ_BY_REMOTEFOX)}; corpus.use_reading)", flush=True)
+    return READING
+
+
 @functools.lru_cache
 def tokens() -> tuple[Token, ...]:
     lines = TABLE.read_text().splitlines()
     kinds = [f.type for f in fields(Token)]
-    return tuple(Token(*(int(value) if kind == "int" else sys.intern(value) for kind, value in zip(kinds, line.split("\t")))) for line in lines[1:])
+    table = tuple(Token(*(int(value) if kind == "int" else sys.intern(value) for kind, value in zip(kinds, line.split("\t")))) for line in lines[1:])
+    if READING == "zl":
+        return table
+    return with_readings(table)
+
+
+def with_readings(table: tuple[Token, ...]) -> tuple[Token, ...]:
+    """The table with the rows of the pages RemoteFox has read replaced by rows learned on the text with his readings."""
+    import page_readings
+
+    pages = set(page_readings.READ_BY_REMOTEFOX)
+    replaced = {line.locus: line.zl_text() for page in pages for line in page_readings.load(page, "remotefox")}
+    rows = read_source(replaced)
+    with contextlib.redirect_stdout(io.StringIO()):
+        layered(rows)
+    fresh = [row for row in rows if row.page in pages]
+    out: list[Token] = []
+    for row in table:
+        if row.page in pages:
+            if fresh and fresh[0].page == row.page:
+                page = row.page
+                while fresh and fresh[0].page == page:
+                    out.append(fresh.pop(0))
+        else:
+            out.append(row)
+    return tuple(out)
 
 
 def words_of(token: Token, layers: tuple[str, ...]) -> list[Word]:

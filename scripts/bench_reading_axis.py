@@ -59,6 +59,8 @@ write the text, ch looks like ee but che appears, the choice ee/ch might be a tu
 added: readings B, C, D, E as named, the piece = any stretch of an item, the within-item shuffle as null, the plant
 machines and rendering rates, the factors and strata of part 5.
 
+Source of the text: by default his readings (page_readings: the pages he has read, ZL rendered in the reading notation
+for the rest; the run of 23 Oct was made so); --reading zl renders all five pages from ZL.
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bench_reading_axis.py > bench_reading_axis_run.txt
 """
 
@@ -75,7 +77,9 @@ from collections import defaultdict
 from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import corpus  # noqa: E402
 import lamac_kolo  # noqa: E402
+import page_readings  # noqa: E402
 import sieve_grammar as sg  # noqa: E402
 from q_marker import LOCUS  # noqa: E402
 from q_marker import PAGE_VAR  # noqa: E402
@@ -83,7 +87,7 @@ from q_marker import tokenize  # noqa: E402
 from q_marker import PAGE_HEADER  # noqa: E402
 
 PAGES = ("f66r", "f49v", "f58r", "f85r1", "f85r2")
-READINGS_DIR = Path("../remotefox/cteni")
+READING = "remotefox"
 ZL = Path("ZL3b-n.txt")
 NULLS = 50
 PLANT_NULLS = 10
@@ -132,6 +136,9 @@ def build_readings() -> tuple[list[Reading], list[Reading]]:
 
 
 def main() -> None:
+    global READING
+    if any(arg.startswith("--reading") for arg in sys.argv):
+        READING = corpus.reading_from_argv()
     rng = random.Random(SEED)
     hands = page_hands()
     pages = {p: load_reading(p) for p in PAGES}
@@ -179,7 +186,7 @@ def page_hands() -> dict[str, str]:
 def load_reading(page: str) -> list[list[Tokens]]:
     """The paragraph and circle lines of one reading file as lines of words of tokens (B bench, S sh, G:x bench gallows)."""
     lines: list[list[Tokens]] = []
-    for raw in (READINGS_DIR / f"{page}.txt").read_text().splitlines():
+    for raw in page_readings.page_text(page, READING).splitlines():
         if raw.startswith("#") or "\t" not in raw:
             continue
         _, rest = raw.split("\t", 1)

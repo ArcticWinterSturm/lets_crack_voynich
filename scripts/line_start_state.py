@@ -38,6 +38,8 @@ What RemoteFox said vs what the agent added: RemoteFox said the reader must be a
 transcription has systematic slips (r/s, n/b). The agent chose X (first symbol, extra glyph), the rest features,
 the two nulls, the bn merge and the plant's error rates.
 
+Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
+(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/line_start_state.py > line_start_state_run.txt
 """
@@ -257,6 +259,7 @@ def hooked(lines: list[Line], rs: bool, bn: bool) -> list[Line]:
 
 
 def main() -> None:
+    corpus.reading_from_argv()
     rng = random.Random(SEED)
     print("THE SETTING OF A LINE FROM ITS START: I(X; rest of the line) in bits, excess over the nulls seam / page / both, z;")
     print(f"  * = found (excess > 0 and z > {Z_FOUND} over both nulls). Features: w2 first symbol of word 2, first3 first symbols")

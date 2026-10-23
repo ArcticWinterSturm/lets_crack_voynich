@@ -47,6 +47,8 @@ Text    pairs of neighbouring words in a line, both of more than one glyph as wr
 Control none planted here: lamac_hruba's control (a planted program of the rule, the manuscript's shape) is
         the control of the rule; this script only says which inputs the seam favours, before any key.
 
+Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
+(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/seam_ring_place.py > seam_ring_place_run.txt
 """
@@ -75,6 +77,7 @@ RINGS = (1, 3, 4)
 
 
 def main() -> None:
+    corpus.reading_from_argv()
     rings = kolo.load_rings()
     geometry = Geometry(rings)
     print("Seam by the place of the last unit on a ring of f57v, wheel's alphabet (canon_alphabet.unit_readings)")
