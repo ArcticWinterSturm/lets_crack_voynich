@@ -1,4 +1,5 @@
 # Čtení f58r ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
+# Sken: https://www.jasondavies.com/voynich/#f58r/0.5/0.5/2.00 · popis stránky: https://www.voynich.nu/q08/index.html#f58r
 # Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {kee|eke|eek} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
 # Zápis: ee = lavice; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).

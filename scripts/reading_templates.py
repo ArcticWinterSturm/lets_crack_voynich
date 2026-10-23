@@ -52,9 +52,17 @@ COMMENTS = {"N": "sever růžice", "E": "východ růžice", "S": "jih růžice",
 CLOCK = re.compile(r"\d\d:\d\d")
 KINDS = {"L": "popisek (mimo odstavec)", "C": "text v kruhu"}
 
+SCANS = {
+    "f49v": ("f49v/0.5/0.5/2.00", "q07/index.html#f49v"),
+    "f58r": ("f58r/0.5/0.5/2.00", "q08/index.html#f58r"),
+    "f66r": ("f66r/0.5/0.5/2.00", "q08/index.html#f66r"),
+    "f85r1": ("f85r1/0.5/0.5/2.00", "q14/index.html#f85r1"),
+    "f85r2": ("f85r2_f86v4_f86v6/0.5/0.5/2.50", "q14/index.html#f85r2"),
+}
+
 HEADER = """\
 # Čtení {page} ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
-# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {{kee|eke|eek}} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
+{scan}# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {{kee|eke|eek}} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
 # Zápis: ee = lavice; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {{kee|eke|eek}} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
@@ -74,8 +82,16 @@ def main() -> None:
         path = OUT / f"{page}.txt"
         if path.exists():
             raise ValueError(f"{path} exists and may hold his corrections; move it away by hand first")
-        path.write_text(HEADER.format(page=page) + "\n" + render_page(loci[page]), encoding="utf-8")
+        path.write_text(HEADER.format(page=page, scan=scan_line(page)) + "\n" + render_page(loci[page]), encoding="utf-8")
         print(f"{path}: {sum(1 for _ in loci[page])} lines")
+
+
+def scan_line(page: str) -> str:
+    """The header line with the links to the scan (zoomable Beinecke scan) and the page's description."""
+    if page not in SCANS:
+        return f"# Sken: https://www.jasondavies.com/voynich/#{page}/0.5/0.5/2.00 (odkaz neověřený)\n"
+    viewer, description = SCANS[page]
+    return f"# Sken: https://www.jasondavies.com/voynich/#{viewer} · popis stránky: https://www.voynich.nu/{description}\n"
 
 
 def read_pages(pages: set[str]) -> dict[str, list[tuple[str, str, str, str]]]:
