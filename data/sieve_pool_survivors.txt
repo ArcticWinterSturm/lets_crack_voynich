@@ -1,0 +1,14 @@
+in2sign . out4arc | none k0 | cell any | quarters free line both | hands 3 | readback amb2 0.098 pass
+in3sign . out2below | word k9 | cell one | quarters hands line input | hands 1 | readback amb2 0.035 pass
+in1sign . out2below | letter k8 | cell one | quarters free line input | hands 3 | readback amb2 0.38 FAIL
+in1sign . out2below | line k9 | cell beak | quarters free line output | hands 1 | readback amb2 0.611 FAIL
+in4sign . out3arc | none k0 | cell beak | quarters inscriptions char input | hands 1+3 | readback amb2 0.317 FAIL
+in3sign . out3arc | word k5 | cell beak | quarters free char input | hands 1+2 | readback amb2 0.0 pass
+in1item . out2above | prevword k9 | cell beak | quarters hands char output | hands 3 | readback amb2 0.611 FAIL
+in1unit . out3spoke | letter k3 | cell beak | quarters hands word both | hands 1 | readback amb2 0.866 FAIL
+in2item . out3below | none k0 | cell beak | quarters free line output | hands 1 | readback amb2 0.877 FAIL
+in4sign . out3arc | prevword k12 | cell one | quarters free line both | hands 1 | readback amb2 0.45 FAIL
+in1sign . out1arc | line k4 | cell beak | quarters hands line input | hands 3 | readback amb2 0.0 pass
+in3item . out4arc | line k3 | cell beak | quarters views char input | hands 1+3 | readback amb2 0.139 FAIL
+in2unit . out1spoke | letter k9 | cell beak | quarters free char both | hands 1 | readback amb2 0.535 FAIL
+in1sign . out1arc | letter k3 | cell one | quarters hands word both | hands 1 | readback amb2 0.546 FAIL

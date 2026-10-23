@@ -1,0 +1,105 @@
+PILOT of l2: 16 shards x 15 cores = 240 cores, uniform sample (shards 0-15 of 124723 in the permuted order); kept conditions of the check (M2 M3y M4 M6 M7 M8 M9e M9a M11 M13 M15 M27h M27x); readback a mark.
+Variant '+ M1 on its own' holds only in sieve_pool_pilot_l2_m1_run.txt (shards 0-7 ran before M1 was recorded).
+SUMMARY of the sieve pool: survivors per hand and axis value (share of all cores of the value that survive
+every floor for the hand; n = cores with the value). A lower bound: SCRIBES_PER_CORE scribe settings a core.
+
+  floor 1 cuts 35 of 240 = 14.6%; reasons F1w 34, F1n 33
+  readback (a mark, not verified, FAKTA I158) would cut 187 of 205 floor-1 survivors = 91.2%
+  hand 1: floors 2+3 cut 195 of 205 = 95.1%; survive of 240: 13 conditions 10 = 4.17%, + readback as a cut 2 = 0.83%, + M1 on its own 5 = 2.08%; failing in every text: M27x 5, M9e 3, M7 2, M27h 1
+  hand 2: floors 2+3 cut 204 of 205 = 99.5%; survive of 240: 13 conditions 1 = 0.42%, + readback as a cut 1 = 0.42%, + M1 on its own 0 = 0.00%; failing in every text: M11 182, M27h 8, M27x 5, M7 3
+  hand 3: floors 2+3 cut 199 of 205 = 97.1%; survive of 240: 13 conditions 6 = 2.50%, + readback as a cut 2 = 0.83%, + M1 on its own 2 = 0.83%; failing in every text: M11 100, M27x 5, M9a 1, M7 1
+  hands 4, 5: undecidable (no targets), never cut
+
+  COST from 240 cores: floor 1 + readback 0.57 s a floor-1 survivor, floors 2+3 163.0 s a core that reaches them
+   13 conditions (n 240): 139.70 core-s a core (median 154.33, max 241); a job of 8 cores ~ 20 min; left for some hand 5.83%
+     space full :   4,963,359,744 cores x 139.70 s = 192,603,979 core-h = 133,752.8 days of a 60-slot pool; 289,529,318 cores left
+     space l23  :      97,284,096 cores x 139.70 s = 3,775,125 core-h = 2,621.6 days of a 60-slot pool; 5,674,906 cores left
+     space l2   :       1,870,848 cores x 139.70 s = 72,599 core-h = 50.4 days of a 60-slot pool; 109,133 cores left
+     space l3   :      95,413,248 cores x 139.70 s = 3,702,527 core-h = 2,571.2 days of a 60-slot pool; 5,565,773 cores left
+     space l3k5 :      29,611,008 cores x 139.70 s = 1,149,060 core-h = 798.0 days of a 60-slot pool; 1,727,309 cores left
+   + readback as a cut (n 240): 11.04 core-s a core (median 0.46, max 191); a job of 108 cores ~ 20 min; left for some hand 1.67%
+     space full :   4,963,359,744 cores x 11.04 s = 15,218,844 core-h = 10,568.6 days of a 60-slot pool; 82,722,662 cores left
+     space l23  :      97,284,096 cores x 11.04 s = 298,296 core-h = 207.2 days of a 60-slot pool; 1,621,402 cores left
+     space l2   :       1,870,848 cores x 11.04 s = 5,736 core-h = 4.0 days of a 60-slot pool; 31,181 cores left
+     space l3   :      95,413,248 cores x 11.04 s = 292,560 core-h = 203.2 days of a 60-slot pool; 1,590,221 cores left
+     space l3k5 :      29,611,008 cores x 11.04 s = 90,794 core-h = 63.1 days of a 60-slot pool; 493,517 cores left
+   + M1 on its own (n 240): 139.70 core-s a core (median 154.33, max 241); a job of 8 cores ~ 20 min; left for some hand 2.92%
+     space full :   4,963,359,744 cores x 139.70 s = 192,603,979 core-h = 133,752.8 days of a 60-slot pool; 144,764,659 cores left
+     space l23  :      97,284,096 cores x 139.70 s = 3,775,125 core-h = 2,621.6 days of a 60-slot pool; 2,837,453 cores left
+     space l2   :       1,870,848 cores x 139.70 s = 72,599 core-h = 50.4 days of a 60-slot pool; 54,566 cores left
+     space l3   :      95,413,248 cores x 139.70 s = 3,702,527 core-h = 2,571.2 days of a 60-slot pool; 2,782,886 cores left
+     space l3k5 :      29,611,008 cores x 139.70 s = 1,149,060 core-h = 798.0 days of a 60-slot pool; 863,654 cores left
+
+  SURVIVAL BY AXIS VALUE, % of the value's cores, hand 1 / 2 / 3, 13 conditions || + readback as a cut || + M1 on its own (- = none)
+   length:
+     2              n    240   4.17 /  0.42 /  2.50  ||   0.83 /  0.42 /  0.83  ||   2.08 /     - /  0.83
+   in_ring:
+     1              n     60   5.00 /     - /  5.00  ||      - /     - /  1.67  ||   3.33 /     - /  3.33
+     2              n     60   3.33 /     - /  1.67  ||      - /     - /  1.67  ||   1.67 /     - /     -
+     3              n     60   5.00 /  1.67 /  1.67  ||   3.33 /  1.67 /     -  ||   1.67 /     - /     -
+     4              n     60   3.33 /     - /  1.67  ||      - /     - /     -  ||   1.67 /     - /     -
+   in:
+     1item          n     22      - /     - /  4.55  ||      - /     - /     -  ||      - /     - /  4.55
+     1sign          n     20  10.00 /     - / 10.00  ||      - /     - /  5.00  ||   5.00 /     - /  5.00
+     1unit          n     18   5.56 /     - /     -  ||      - /     - /     -  ||   5.56 /     - /     -
+     2item          n     22   4.55 /     - /     -  ||      - /     - /     -  ||      - /     - /     -
+     2sign          n     20      - /     - /  5.00  ||      - /     - /  5.00  ||      - /     - /     -
+     2unit          n     18   5.56 /     - /     -  ||      - /     - /     -  ||   5.56 /     - /     -
+     3item          n     22   4.55 /     - /  4.55  ||      - /     - /     -  ||      - /     - /     -
+     3sign          n     20  10.00 /  5.00 /     -  ||  10.00 /  5.00 /     -  ||   5.00 /     - /     -
+     3unit          n     18      - /     - /     -  ||      - /     - /     -  ||      - /     - /     -
+     4item          n     21      - /     - /     -  ||      - /     - /     -  ||      - /     - /     -
+     4sign          n     21   9.52 /     - /  4.76  ||      - /     - /     -  ||   4.76 /     - /     -
+     4unit          n     18      - /     - /     -  ||      - /     - /     -  ||      - /     - /     -
+   out_ring:
+     1              n     62   3.23 /     - /  1.61  ||      - /     - /  1.61  ||   3.23 /     - /  1.61
+     2              n     62   3.23 /     - /  3.23  ||   1.61 /     - /     -  ||      - /     - /  1.61
+     3              n     59   8.47 /  1.69 /  1.69  ||   1.69 /  1.69 /     -  ||   5.08 /     - /     -
+     4              n     57   1.75 /     - /  3.51  ||      - /     - /  1.75  ||      - /     - /     -
+   out_mode:
+     above          n     60      - /     - /  1.67  ||      - /     - /     -  ||      - /     - /  1.67
+     arc            n     60   8.33 /  1.67 /  6.67  ||   1.67 /  1.67 /  3.33  ||   5.00 /     - /  1.67
+     below          n     60   5.00 /     - /  1.67  ||   1.67 /     - /     -  ||      - /     - /     -
+     spoke          n     60   3.33 /     - /     -  ||      - /     - /     -  ||   3.33 /     - /     -
+   driver:
+     indicator      n     46      - /     - /     -  ||      - /     - /     -  ||      - /     - /     -
+     letter         n     45   6.67 /     - /  2.22  ||      - /     - /     -  ||   6.67 /     - /     -
+     line           n     44   4.55 /     - /  4.55  ||      - /     - /  2.27  ||      - /     - /  2.27
+     none           n      5  40.00 /     - / 40.00  ||      - /     - / 20.00  ||      - /     - /     -
+     page           n      3      - /     - /     -  ||      - /     - /     -  ||      - /     - /     -
+     prevword       n     48   2.08 /     - /  2.08  ||      - /     - /     -  ||   2.08 /     - /  2.08
+     word           n     49   4.08 /  2.04 /     -  ||   4.08 /  2.04 /     -  ||   2.04 /     - /     -
+   cell:
+     any            n     81      - /     - /  1.23  ||      - /     - /  1.23  ||      - /     - /     -
+     beak           n     79   8.86 /  1.27 /  5.06  ||   1.27 /  1.27 /  1.27  ||   3.80 /     - /  2.53
+     one            n     78   3.85 /     - /  1.28  ||   1.28 /     - /     -  ||   2.56 /     - /     -
+     quarter        n      2      - /     - /     -  ||      - /     - /     -  ||      - /     - /     -
+   graph:
+     free           n     57   8.77 /  1.75 /  3.51  ||   1.75 /  1.75 /  1.75  ||   5.26 /     - /     -
+     hands          n     58   5.17 /     - /  3.45  ||   1.72 /     - /  1.72  ||   3.45 /     - /  3.45
+     inscriptions   n     58   1.72 /     - /  1.72  ||      - /     - /     -  ||      - /     - /     -
+     none           n      9      - /     - /     -  ||      - /     - /     -  ||      - /     - /     -
+     views          n     58   1.72 /     - /  1.72  ||      - /     - /     -  ||      - /     - /     -
+   trigger:
+     -              n      9      - /     - /     -  ||      - /     - /     -  ||      - /     - /     -
+     char           n     76   5.26 /  1.32 /  3.95  ||   1.32 /  1.32 /     -  ||   2.63 /     - /  1.32
+     line           n     76   5.26 /     - /  3.95  ||   1.32 /     - /  2.63  ||   1.32 /     - /  1.32
+     word           n     79   2.53 /     - /     -  ||      - /     - /     -  ||   2.53 /     - /     -
+   control:
+     -              n      9      - /     - /     -  ||      - /     - /     -  ||      - /     - /     -
+     both           n     77   5.19 /     - /  1.30  ||      - /     - /  1.30  ||   5.19 /     - /     -
+     input          n     76   5.26 /  1.32 /  5.26  ||   2.63 /  1.32 /  1.32  ||   1.32 /     - /  1.32
+     output         n     78   2.56 /     - /  1.28  ||      - /     - /     -  ||      - /     - /  1.28
+
+  SCRIBE VALUES of the passing settings, per hand (counts):
+   hand 1: unit syllable 5, group 2, word 2, letter 1; null word 6, seamword 4; nullstate skip 6, update 4; q none 5, y_to_qo 3, prefix_o_seam 1, prefix_o_next 1; marker none state 6, word_first pseudorandom 1, word_last pseudorandom 1, word_last state 1, line_first pseudorandom 1
+   hand 2: unit word 1; null seamword 1; nullstate skip 1; q prefix_o_seam 1; marker none state 1
+   hand 3: unit syllable 4, word 2; null seamword 4, word 2; nullstate skip 5, update 1; q none 3, y_to_qo 1, prefix_o_next 1, prefix_o_seam 1; marker line_first state 3, none state 2, word_first state 1
+
+  CORES BY THE SET OF HANDS THEY SURVIVE FOR, 13 conditions: 1+2 1, 1+3 2, 1 7, 3 4, none 226
+
+  CORES BY THE SET OF HANDS THEY SURVIVE FOR, + readback as a cut: 1+2 1, 1 1, 3 2, none 236
+
+  CORES BY THE SET OF HANDS THEY SURVIVE FOR, + M1 on its own: 1 5, 3 2, none 233
+
+  survivors without readback (any hand) listed in sieve_pool_survivors.txt with the readback mark: 14
