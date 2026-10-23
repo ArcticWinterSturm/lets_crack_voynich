@@ -1,50 +1,50 @@
 # Čtení f58r ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
 # Sken: http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f58r.jpg.html
 # Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {kee|eke|eek} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
-# Zápis: ee = lavice; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Zápis: {ee} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
 
-f58r.1	kor,eeolfy e[s|r|d]eofeey otoraleey eeofeeol e[s|r|d]eoly otaly dal,m
-f58r.2	de[s|r|d]eodal or {kee|eke|eek}y oleeear eear tal ytal ytar oleeokal
-f58r.3	ykeeeod dalaldam ytam eeoty oteey otaly e[s|r|d]eoty s
-f58r.4	de[s|r|d]eor e[s|r|d]eolar aiin,e[s|r|d]ealom e[s|r|d]ealy daleey oteom dal e[s|r|d]eolala(210)
-f58r.5	qor deeair,am otar otar eear ar al eear ar,ary ytalar eeam
-f58r.6	toreeey otaiin eeary oteor,y otal daleeor ykeey eeoltam
-f58r.7	saiin eeolkeey dal e[s|r|d]eom e[s|r|d]eolteol ytalody otey eeeoly o teey
-f58r.8	toleee[s|r|d]eal oleeam dalor eey oteodeey yteoeey otey,kal,dy alam
-f58r.9	e[s|r|d]eolaiin eeeey yteodaiin qoar aiin arary e[s|r|d]eeey daiin e,alam
-f58r.10	tal ar am e[s|r|d]ear eeepeeey otar aldy otal,eeeam qokaiin ote {s|r}y	# slovo 12: ZL váhá
-f58r.11	qo{pee|epe|eep}ody qokalam eeairal qo{et|tee|ete|eet}aiin otalal dalor orar	# slovo 4: v ZL spojené tahy
-f58r.12	e[s|r|d]eoar,ar eeoldal otaleeal dal eeoldy okalys airaldy e[s|r|d]ear
-f58r.13	ytar e[s|r|d]eeear eeeoldy ykeol eeeal eeeody eeal eeaiin ol oly
-f58r.14	e[s|r|d]earam okair eeekaiin yteealy daleeal ykal okalal oly eeal
-f58r.15	daiir e[s|r|d]eal qopaim eeolaly dy e[s|r|d]eedy	# ZL: e+d je v jazyce A vzácné
+f58r.1	kor,{ee}olfy e[s|r|d]eof{ee}y otoral{ee}y {ee}of{ee}ol e[s|r|d]eoly otaly dal,m
+f58r.2	de[s|r|d]eodal or {kee|eke|eek}y ol{ee}ear {ee}ar tal ytal ytar ol{ee}okal
+f58r.3	yke{ee}od dalaldam ytam {ee}oty ot{ee}y otaly e[s|r|d]eoty s
+f58r.4	de[s|r|d]eor e[s|r|d]eolar aiin,e[s|r|d]ealom e[s|r|d]ealy dal{ee}y oteom dal e[s|r|d]eolala(210)
+f58r.5	qor d{ee}air,am otar otar {ee}ar ar al {ee}ar ar,ary ytalar {ee}am
+f58r.6	tor{ee}ey otaiin {ee}ary oteor,y otal dal{ee}or ykeey {ee}oltam
+f58r.7	saiin {ee}olkeey dal e[s|r|d]eom e[s|r|d]eolteol ytalody otey {ee}eoly o t{ee}y
+f58r.8	toleee[s|r|d]eal oleeam dalor {ee}y oteod{ee}y yteo{ee}y otey,kal,dy alam
+f58r.9	e[s|r|d]eolaiin {ee}eey yteodaiin qoar aiin arary e[s|r|d]eeey daiin e,alam
+f58r.10	tal ar am e[s|r|d]ear {ee}ep{ee}ey otar aldy otal,{ee}eam qokaiin ote {s|r}y	# slovo 12: ZL váhá
+f58r.11	qo{pee|epe|eep}ody qokalam {ee}airal qo{et|tee|ete|eet}aiin otalal dalor orar	# slovo 4: v ZL spojené tahy
+f58r.12	e[s|r|d]eoar,ar {ee}oldal otal{ee}al dal {ee}oldy okalys airaldy e[s|r|d]ear
+f58r.13	ytar e[s|r|d]eeear {ee}eoldy ykeol {ee}eal {ee}eody {ee}al {ee}aiin ol oly
+f58r.14	e[s|r|d]earam okair {ee}ekaiin yt{ee}aly dal{ee}al ykal okalal oly {ee}al
+f58r.15	daiir e[s|r|d]eal qopaim {ee}olaly dy e[s|r|d]eedy	# ZL: e+d je v jazyce A vzácné
 
-f58r.16	typeeey ar air ytae[s|r|d]ey qotye[s|r|d]eey peedy de[s|r|d]ealy pydaly eeoky,opy
-f58r.17	ye[s|r|d]eole[s|r|d]ey qotoly daiin ykal daleedy qoky dal yteeody s olar,aly
-f58r.18	darar e[s|r|d]eol eeolraly eeolaiin odaiin eealy dalar aiin okal otal
-f58r.19	todal qotey eealy dal qokaldy otary okalal e[s|r|d]eees eeal {o|a}eealy	# slovo 8: v ZL spojené tahy; slovo 8: v ZL lavice s čárkou, čteno jako e[s|r|d]e; slovo 10: ZL váhá
-f58r.20	ye[s|r|d]eeo{kee|eke|eek}y oleeey oleesey alaiin olkeal daldy otalar ar aroda{i|_}m	# slovo 9: ZL váhá
-f58r.21	teeeos yeeeor e[s|r|d]eeain okey qotaily daiin eey eeolkor olkeol oty
-f58r.22	deeoly ytar eeol dal qoaiir eealolky osal eeotam eeal olseem
-f58r.23	e[s|r|d]eol {al|ol}eedy eeotar okeal e[s|r|d]eeody qokaleear otal eeoky sar	# slovo 2: ZL váhá
-f58r.24	tazain oteeos okeal ar otalor eeeoekar eeeky otak{as|ar}	# slovo 8: ZL váhá
-f58r.25	oar eeeekey oteeoaly otar alkar or,aldar
+f58r.16	typ{ee}ey ar air ytae[s|r|d]ey qotye[s|r|d]eey p{ee}dy de[s|r|d]ealy pydaly {ee}oky,opy
+f58r.17	ye[s|r|d]eole[s|r|d]ey qotoly daiin ykal dal{ee}dy qoky dal yt{ee}ody s olar,aly
+f58r.18	darar e[s|r|d]eol {ee}olraly {ee}olaiin odaiin {ee}aly dalar aiin okal otal
+f58r.19	todal qotey {ee}aly dal qokaldy otary okalal e[s|r|d]eees {ee}al {o|a}{ee}aly	# slovo 8: v ZL spojené tahy; slovo 8: v ZL lavice s čárkou, čteno jako e[s|r|d]e; slovo 10: ZL váhá
+f58r.20	ye[s|r|d]eeo{kee|eke|eek}y ol{ee}ey oleesey alaiin olkeal daldy otalar ar aroda{i|_}m	# slovo 9: ZL váhá
+f58r.21	t{ee}eos y{ee}eor e[s|r|d]eeain okey qotaily daiin {ee}y {ee}olkor olkeol oty
+f58r.22	d{ee}oly ytar {ee}ol dal qoaiir {ee}alolky osal {ee}otam {ee}al olseem
+f58r.23	e[s|r|d]eol {al|ol}eedy {ee}otar okeal e[s|r|d]eeody qokal{ee}ar otal {ee}oky sar	# slovo 2: ZL váhá
+f58r.24	tazain oteeos okeal ar otalor {ee}eoekar {ee}eky otak{as|ar}	# slovo 8: ZL váhá
+f58r.25	oar {ee}eekey oteeoaly otar alkar or,aldar
 
-f58r.26	ke[s|r|d]ear e[s|r|d]eoky opeeeear ofadain ope[s|r|d]eeolaiin opydaiin podaiir
-f58r.27	yteor oty eealtar ar e[s|r|d]eeeeteey tal,al,eeear eeear eeor,ar,am
-f58r.28	ye[s|r|d]eealkair odalaly dalal eey s,air e[s|r|d]eokar olaldy okalody
-f58r.29	odalar eeeor sar alol,daly eeeom eeor,ar,aldam eeal eeeal {r|s},omy	# slovo 12: ZL váhá
-f58r.30	ytor ar alom qokalor eedy dair eeody eeeol okoleey otaldy
-f58r.31	ode[s|r|d]eeeol taiin okal,or eeol,ol,ekar otareeol eeol kam qokal
-f58r.32	oqotaly qokaiin eetaldy qoky dar al eeol,taly qokaldy
-f58r.33	seeo{tee|ete|eet}ey dalols qokalos eeeor oekeody qokaly qokar dy	# slovo 1: v ZL spojené tahy
-f58r.34	yse[s|r|d]eeol eeokey dalol e[s|r|d]eokalol qokaly kaldy ytaipom
+f58r.26	ke[s|r|d]ear e[s|r|d]eoky op{ee}eear ofadain ope[s|r|d]eeolaiin opydaiin podaiir
+f58r.27	yteor oty {ee}altar ar e[s|r|d]eeeet{ee}y tal,al,{ee}ear {ee}ear {ee}or,ar,am
+f58r.28	ye[s|r|d]eealkair odalaly dalal {ee}y s,air e[s|r|d]eokar olaldy okalody
+f58r.29	odalar {ee}eor sar alol,daly {ee}eom {ee}or,ar,aldam {ee}al {ee}eal {r|s},omy	# slovo 12: ZL váhá
+f58r.30	ytor ar alom qokalor {ee}dy dair {ee}ody {ee}eol okol{ee}y otaldy
+f58r.31	ode[s|r|d]e{ee}ol taiin okal,or {ee}ol,ol,ekar otar{ee}ol {ee}ol kam qokal
+f58r.32	oqotaly qokaiin {ee}taldy qoky dar al {ee}ol,taly qokaldy
+f58r.33	s{ee}o{tee|ete|eet}ey dalols qokalos {ee}eor oekeody qokaly qokar dy	# slovo 1: v ZL spojené tahy
+f58r.34	yse[s|r|d]eeol {ee}okey dalol e[s|r|d]eokalol qokaly kaldy ytaipom
 f58r.35	dto{s|r} e[s|r|d]eeol qokor e[s|r|d]earal {kee|eke|eek}ol e[s|r|d]eol,ar aiin e[s|r|d]eeo{tee|ete|eet}am	# slovo 1: ZL váhá
-f58r.36	skaiin e[s|r|d]eokal eeo{kee|eke|eek}y qoky ee{tee|ete|eet}y ykeee[s|r|d]ey e[s|r|d]eoekar
-f58r.37	opolkeor oleeo{fee|efe|eef}y {pee|epe|eep}ol eeykaldy eeolols eekaiin,olfeeam
-f58r.38	s,ye[s|r|d]eeos okaly eeeos otey ykar ls aiin okaiin ytolkal
+f58r.36	skaiin e[s|r|d]eokal {ee}o{kee|eke|eek}y qoky {ee}{tee|ete|eet}y ykeee[s|r|d]ey e[s|r|d]eoekar
+f58r.37	opolkeor ol{ee}o{fee|efe|eef}y {pee|epe|eep}ol {ee}ykaldy {ee}olols {ee}kaiin,olf{ee}am
+f58r.38	s,ye[s|r|d]eeos okaly {ee}eos otey ykar ls aiin okaiin ytolkal
 f58r.39	dte[s|r|d]eol dytal okar,olol e[s|r|d]eeol qo{kee|eke|eek}y qokaly salol dalam
-f58r.40	y{r|_}oleeey ar,airaly peeody te[s|r|d]ealy alols ykaly kar aram	# slovo 1: ZL váhá
-f58r.41	deeol eeokal saiin dal okal,s,aleeey
+f58r.40	y{r|_}oleeey ar,airaly p{ee}ody te[s|r|d]ealy alols ykaly kar aram	# slovo 1: ZL váhá
+f58r.41	d{ee}ol {ee}okal saiin dal okal,s,al{ee}ey

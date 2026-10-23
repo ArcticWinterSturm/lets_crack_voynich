@@ -1,7 +1,7 @@
 # Čtení f66r ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
 # Sken: http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f66r.jpg.html · http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f66r_full.jpg.html
 # Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {kee|eke|eek} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
-# Zápis: ee = lavice; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Zápis: {ee} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
 
@@ -56,41 +56,41 @@ f66r.47	x
 f66r.48	p
 f66r.49	d
 
-f66r.50	pdaiin oteedy opeeedy eeap eeefeey e[s|r|d]eddy ypeees eeolpeed okedals
+f66r.50	pdaiin oteedy op{ee}edy {ee}ap {ee}ef{ee}y e[s|r|d]eddy yp{ee}es {ee}olp{ee}d okedals
 f66r.51	sair e[s|r|d]eekey qokeedar okal okedy qokeedy qokal okedy qoke[s|r|d]ed
-f66r.52	yke[s|r|d]eedy eeady {tee|ete|eet}dy qokees eeeeo okeeo,dy eeekeey eeedy ee{kee|eke|eek}y
-f66r.53	e[s|r|d]edy qotedy eedy eeedy qotedal ee{pee|epe|eep}eor ykady dar qotey,k{ol|al},ar	# slovo 10: ZL váhá
+f66r.52	yke[s|r|d]eedy {ee}ady {tee|ete|eet}dy qokees {ee}eeo ok{ee}o,dy {ee}ekeey {ee}edy {ee}{kee|eke|eek}y
+f66r.53	e[s|r|d]edy qotedy {ee}dy {ee}edy qotedal {ee}{pee|epe|eep}eor ykady dar qotey,k{ol|al},ar	# slovo 10: ZL váhá
 f66r.54	qokeeody qokeody qokeody qokar e[s|r|d]eeky qokeeody okedy kodary
-f66r.55	ykeeody eeoekeey okeody eeekeody qokeey dyky ee{tee|ete|eet}o rotaiin
+f66r.55	ykeeody {ee}oekeey okeody {ee}ekeody qokeey dyky {ee}{tee|ete|eet}o rotaiin
 f66r.56	de[s|r|d]eeol okaiin e[s|r|d]eeodaiin
 
-f66r.57	to{pee|epe|eep}eey dol keeody qokeody qoke[s|r|d]ey qopaiin dairykodas okyd
-f66r.58	de[s|r|d]eoldaiir dalky e[s|r|d]eky qoky e[s|r|d]eekair eeoty dar okeey e[s|r|d]edy ykol
-f66r.59	qo,eeeky e[s|r|d]e{tee|ete|eet}y dalale[s|r|d]eedy eeeta,r,e[s|r|d]eeod e[s|r|d]eokaiir ee{kee|eke|eek}ey d{ar|as}d	# slovo 9: v ZL spojené tahy; slovo 10: ZL váhá
-f66r.60	e[s|r|d]eor e[s|r|d]eeodal e[s|r|d]eoldy qokeeedy qopeey qoty,eeedaiir eeees,kardy
-f66r.61	qokeeey qokaiir eeeky daly daiin dal,e[s|r|d]eedy eeedy lkar ol okedy
-f66r.62	ol eeeeky daiir eeky axor akar,ie,y daiin	# slovo 7: v ZL spojené tahy; slovo 7: v ZL čárka nad znakem, vynechána
+f66r.57	to{pee|epe|eep}eey dol k{ee}ody qokeody qoke[s|r|d]ey qopaiin dairykodas okyd
+f66r.58	de[s|r|d]eoldaiir dalky e[s|r|d]eky qoky e[s|r|d]eekair {ee}oty dar okeey e[s|r|d]edy ykol
+f66r.59	qo,{ee}eky e[s|r|d]e{tee|ete|eet}y dalale[s|r|d]eedy {ee}eta,r,e[s|r|d]eeod e[s|r|d]eokaiir {ee}{kee|eke|eek}ey d{ar|as}d	# slovo 9: v ZL spojené tahy; slovo 10: ZL váhá
+f66r.60	e[s|r|d]eor e[s|r|d]eeodal e[s|r|d]eoldy qok{ee}edy qop{ee}y qoty,{ee}edaiir {ee}ees,kardy
+f66r.61	qok{ee}ey qokaiir {ee}eky daly daiin dal,e[s|r|d]eedy {ee}edy lkar ol okedy
+f66r.62	ol {ee}eeky daiir {ee}ky axor akar,ie,y daiin	# slovo 7: v ZL spojené tahy; slovo 7: v ZL čárka nad znakem, vynechána
 
-f66r.63	peeof e[s|r|d]eolfordaiin qotar otalor feeedy{r|s} eeedy dar odair ofaram	# slovo 5: ZL váhá
-f66r.64	daleeeeeky e[s|r|d]eeol dairody eeekeey e[s|r|d]eed ykee[s|r|d]eo l lor e[s|r|d]eeor,eee{al|ol}	# slovo 10: ZL váhá
-f66r.65	dor e[s|r|d]eedy okar e[s|r|d]eedy keeeody eexar daly feedar eeeor,aly {r|s}y	# slovo 11: ZL váhá
+f66r.63	p{ee}of e[s|r|d]eolfordaiin qotar otalor f{ee}edy{r|s} {ee}edy dar odair ofaram	# slovo 5: ZL váhá
+f66r.64	dal{ee}eeeky e[s|r|d]eeol dairody {ee}ek{ee}y e[s|r|d]eed ykee[s|r|d]eo l lor e[s|r|d]eeor,{ee}e{al|ol}	# slovo 10: ZL váhá
+f66r.65	dor e[s|r|d]eedy okar e[s|r|d]eedy k{ee}eody {ee}xar daly f{ee}dar {ee}eor,aly {r|s}y	# slovo 11: ZL váhá
 f66r.66	e[s|r|d]eor e[s|r|d]e{kee|eke|eek}eody dal,e[s|r|d]eedy qokor,al,e[s|r|d]ees
 
 f66r.67	pe[s|r|d]eeody {fee|efe|eef}ol e[s|r|d]eofol okeody qokaldy ytarody e[s|r|d]eedy e[s|r|d]eedy dair
-f66r.68	sair,ol daiin daiin dal dol eeeody dair,aly dairal dolare[s|r|d]ey,dor
-f66r.69	toe[s|r|d]eeo qokaldy oky ol keeeeky qoky dary okees oly
+f66r.68	sair,ol daiin daiin dal dol {ee}eody dair,aly dairal dolare[s|r|d]ey,dor
+f66r.69	toe[s|r|d]eeo qokaldy oky ol k{ee}eeky qoky dary okees oly
 
-f66r.70	todeeey keody eedy keody e[s|r|d]eedy e[s|r|d]eekeefy eedy e[s|r|d]eeol e[s|r|d]eol kedy daly
-f66r.71	saiir eeeol kal e[s|r|d]eeody ee{tee|ete|eet}edy dal e[s|r|d]eol qokeody eeody keeeody
-f66r.72	se[s|r|d]eedy oteedy ykeeody e[s|r|d]eeo{tee|ete|eet}y ol,ld,le[s|r|d]eedy eeokeey eeekey eeey
-f66r.73	ye[s|r|d]eeeod qoteeod qotol,qoky ee{kee|eke|eek}edy e[s|r|d]eey deeeol eeeky eeeo,dor
-f66r.74	ydaiin e[s|r|d]eedy oteeedy oteoeeey toleeedy le[s|r|d]eeody qoky,daiin otam
-f66r.75	teeeo e[s|r|d]eeor oteody lpeeees,ol,ar alkey otey lte[s|r|d]eoly e[s|r|d]ee{tee|ete|eet}y r,ol
-f66r.76	daiin e[s|r|d]eeol qo{tee|ete|eet}edy qokedy leeey qokaly e[s|r|d]e{tee|ete|eet}y qotal oteedy
-f66r.77	qokey ar olkeol qokal eeeoky ykeedy eeody e[s|r|d]eeody qoky ldy
-f66r.78	dor aiin e[s|r|d]eeeol le[s|r|d]eedy leeedy eeeedy e[s|r|d]eekol dalol lodaiin
-f66r.79	e[s|r|d]eeol oteey,ldaiin okaleeedy peeedy kody qoteeedy {pee|epe|eep}edy
+f66r.70	todeeey keody {ee}dy keody e[s|r|d]eedy e[s|r|d]eekeefy {ee}dy e[s|r|d]eeol e[s|r|d]eol kedy daly
+f66r.71	saiir {ee}eol kal e[s|r|d]eeody {ee}{tee|ete|eet}edy dal e[s|r|d]eol qokeody {ee}ody ke{ee}ody
+f66r.72	se[s|r|d]eedy oteedy ykeeody e[s|r|d]eeo{tee|ete|eet}y ol,ld,le[s|r|d]eedy {ee}okeey {ee}ekey {ee}ey
+f66r.73	ye[s|r|d]eeeod qoteeod qotol,qoky {ee}{kee|eke|eek}edy e[s|r|d]eey d{ee}eol {ee}eky {ee}eo,dor
+f66r.74	ydaiin e[s|r|d]eedy ot{ee}edy oteo{ee}ey tol{ee}edy le[s|r|d]eeody qoky,daiin otam
+f66r.75	t{ee}eo e[s|r|d]eeor oteody lp{ee}ees,ol,ar alkey otey lte[s|r|d]eoly e[s|r|d]ee{tee|ete|eet}y r,ol
+f66r.76	daiin e[s|r|d]eeol qo{tee|ete|eet}edy qokedy l{ee}ey qokaly e[s|r|d]e{tee|ete|eet}y qotal ot{ee}dy
+f66r.77	qokey ar olkeol qokal {ee}eoky yk{ee}dy {ee}ody e[s|r|d]eeody qoky ldy
+f66r.78	dor aiin e[s|r|d]eeeol le[s|r|d]eedy l{ee}edy {ee}eedy e[s|r|d]eekol dalol lodaiin
+f66r.79	e[s|r|d]eeol oteey,ldaiin okal{ee}edy p{ee}edy kody qot{ee}edy {pee|epe|eep}edy
 f66r.80	daiin e[s|r|d]eey qoteoly raiin e[s|r|d]eeedy e[s|r|d]e{tee|ete|eet}y lkeol qokol dkar
-f66r.81	leeey lkeedy eeety e[s|r|d]eekaly e[s|r|d]e{kee|eke|eek}ar
+f66r.81	l{ee}ey lkeedy {ee}ety e[s|r|d]eekaly e[s|r|d]e{kee|eke|eek}ar
 
-f66r.82	oteeeo,daiin eety ykees,eeem	# popisek (mimo odstavec)
+f66r.82	ot{ee}eo,daiin {ee}ty ykees,{ee}em	# popisek (mimo odstavec)

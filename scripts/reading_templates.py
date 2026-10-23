@@ -9,7 +9,7 @@ Question: none; this writes a starting point for a human reading, not a measure.
 The reading of every word goes through canon_alphabet.unit_readings (the canon, remotefox_abeceda.md), the
 alternatives kept per unit and written compactly:
 
-    ch -> ee; bench gallows (ckh, cth, cph, cfh) -> {kee|eke|eek} etc.; sh -> e[s|r|d]e (nine readings: s, r or d,
+    ch -> {ee} (a bench, one unit; a bare ee is two e); bench gallows (ckh, cth, cph, cfh) -> {kee|eke|eek} etc.; sh -> e[s|r|d]e (nine readings: s, r or d,
     any order in the bench); bare c before a gallows -> {et|tee|ete|eet}; the a family (aiin, ain, air, ar, al, am)
     as written, one sign; runs of i -> i; g -> m, j -> d, b -> in, u -> an, bare h and c -> e
 
@@ -64,7 +64,7 @@ SCANS = {
 HEADER = """\
 # Čtení {page} ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
 {scan}# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {{kee|eke|eek}} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
-# Zápis: ee = lavice; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {{kee|eke|eek}} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Zápis: {{ee}} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {{kee|eke|eek}} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
 """
@@ -200,6 +200,8 @@ def join_variants(variants: list[list[str]]) -> str:
 def render_unit(readings: tuple[tuple[str, ...], ...]) -> str:
     if frozenset(readings) == SH_SET:
         return "e[s|r|d]e"
+    if readings == (("e", "e"),):
+        return "{ee}"
     shown = ["".join(render_glyph(g) for g in reading) for reading in readings]
     return shown[0] if len(shown) == 1 else "{" + "|".join(shown) + "}"
 
