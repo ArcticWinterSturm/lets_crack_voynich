@@ -16,18 +16,24 @@ Floors    in order, the cheapest first: floor 1 (static on the program with the 
           survivors twice: without the readback and with it. Hands 4 and 5 have no targets (544 and 874 words):
           undecidable, never cut; a hand whose floors 2+3 cut under POWER is reported as undecidable too.
 Kept      the conditions of floors 2+3 the check kept (scripts/sieve_pool_check.json via sieve_data, or --kept); run refuses without a passed check.
-Space     a preset of SPACES: program lengths x rules (driver x k; l3k5 only k 0, 1, 3, 6, 10, the places of o l r k t
+Space     a preset of SPACES: program lengths x rules (driver x k; l2x with the drivers of 23 Oct 2026, autokey,
+          prevfirst and the word skip, sieve_axes.NEW_DRIVERS; l3k5 only k 0, 1, 3, 6, 10, the places of o l r k t
           on the row, row_shift_geometry.py) x cell/automaton (sieve_axes.automata: 4 without an
           automaton, 4 graphs x 3 triggers x 3 controls x 3 cell rules with one). The cores are visited in an affine
           permutation of their index, so the first shards are a uniform sample and the summary is valid at any point.
 Check     (check) planted machines over every value of every new axis (cell, graph, trigger, control, in and out ring,
-          out mode arc, every driver, every marker setting, null, state, q, unit C), each a readable machine: floor 1
+          out mode arc, every driver incl. those of 23 Oct, every marker setting, null, state, q, unit C), each a
+          readable machine; a plant of a new driver (sieve_axes.NEW_DRIVERS) also has its text read with the turns of
+          its twin without the axis (sieve_axes.twin_of): that must fail, or the sieve does not see the axis: floor 1
           against its own M19/M22; readback in >= 95 % of SEEDS seeds; floors 2+3 against the plant's OWN text (its hand's
           shape, its scribe, F drawn in [0.14, 0.5], a language drawn) +- tol: per condition P(pass) over DRAWS draws
           (a fresh key in each of the 9 languages x 5 F, as run scans them); a condition stays when every plant passes >= 95 %, then
           while some plant's joint P(pass) is under 95 % the condition whose removal raises the lowest joint most is
           dropped (sieve_grammar.check3). Negative control: a garbled machine (every cell a random o/l/d string) must
           fail the readback. Errors only local (sieve_axes).
+Skip      (skip-pilot, 23 Oct 2026) whether the sieve sees the FULL periodic skip (every N letters, N 2..12): 240
+          cores of l2 and each with a skip, cut mode, beside the twin with another seed as noise; if not, the axis
+          belongs to the decryption, not to the sieve (skip-pilot-summary).
 Summary   (summary) the records of the shards (checkpoints or RESULT lines): the share each floor cuts; per hand the
           survival share by every axis value (what the mechanism must have, by hand), the scribe values of the
           passing settings, the cores that survive for several hands; survivors to sieve_pool_survivors.txt.
@@ -41,6 +47,8 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py check-
 ~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --timeout 3600 ../scripts/sieve_pool.py run --space l2 --shard 0 --shards 20000 --kept M3y,M4,...
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py jobs --space l2 --cores-per-job 100 > sieve_pool_jobs.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py summary [files] > sieve_pool_summary_run.txt
+~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --timeout 3600 ../scripts/sieve_pool.py skip-pilot --pairs 0:40
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py skip-pilot-summary try/<part 1>.txt ... > sieve_pool_skip_pilot_run.txt
 """
 
 from __future__ import annotations
@@ -79,6 +87,7 @@ SPACES = {
     "l2": {"lengths": (2,), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS},
     "l3": {"lengths": (3,), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS},
     "l3k5": {"lengths": (3,), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS, "steps": (0, 1, 3, 6, 10)},
+    "l2x": {"lengths": (2,), "graphs": tuple(sx.GRAPHS), "drivers": sx.DRIVERS},
 }
 
 
@@ -89,7 +98,7 @@ class Space:
         spec = SPACES[name]
         self.name = name
         self.lengths = spec["lengths"]
-        self.rules = [r for r in sx.rules() if r[0] in spec["drivers"] and r[1] in spec.get("steps", range(sg.STEPS))]
+        self.rules = [r for r in sx.rules(spec["drivers"]) if r[1] in spec.get("steps", range(sg.STEPS))]
         self.autos = [a for a in sx.automata() if a[1] in spec["graphs"]]
         self.programs = sum(sx.program_count(n) for n in self.lengths)
         self.size = self.programs * len(self.rules) * len(self.autos)
@@ -411,6 +420,11 @@ def job_lines(space_name: str, shards: int, readback: str = "mark") -> list[str]
     return [f"sieve_pool: run --space {space_name} --readback {readback} --shard {i} --shards {shards} --job sieve_pool_{space_name}_{tag}{i}of{shards}" for i in range(shards)]
 
 
+NEW_AXIS_PROGRAM = sg.Program((3, "item"), (), (1, "arc"))
+NEW_AXIS_PLANTS = (("autokey", 3), ("prevfirst", 2), ("letter/w1+1", 2), ("letter/w1-1", 5), ("letter/w1+k", 4), ("letter/w1-k", 6))
+NOT_CANDIDATES = ("M28c", "M28w")
+
+
 def plants() -> list[tuple[sx.Core, sx.Scribe, str]]:
     """Readable planted machines over every value of every new axis; the scribe axes cycled over them."""
     P = sg.Program
@@ -438,7 +452,7 @@ def plants() -> list[tuple[sx.Core, sx.Scribe, str]]:
         (sx.Core(P((1, "item"), (), (1, "arc")), "prevword", 2, "beak"), "ring 1 item, its arc"),
         (sx.Core(P((4, "sign"), (), (4, "spoke")), "letter", 2, "one", "inscriptions", "word", "input"), "ring 4, inscriptions after a word on the input"),
         (sx.Core(P((4, "sign"), (), (4, "arc")), "line", 2, "one", "hands", "line", "input"), "ring 4 arc, hands after a line on the input"),
-    ]
+    ] + [(sx.Core(NEW_AXIS_PROGRAM, d, k, "one"), f"new axis {d} on ring 3 item -> ring 1 arc (sees the turn)") for d, k in NEW_AXIS_PLANTS]
     out = []
     for i, (core, name) in enumerate(cores):
         marker, mode = sx.MARKER_SETTINGS[i % len(sx.MARKER_SETTINGS)]
@@ -457,8 +471,11 @@ class Garbled(sx.Device):
 
 
 def candidates() -> list[str]:
-    """Every condition of floors 2 and 3 in sieve_targets.json: the check decides which stay."""
-    return [c for c, v in sg.load_targets()["conditions"].items() if v["floor"] in (2, 3)]
+    """
+    Every condition of floors 2 and 3 in sieve_targets.json but NOT_CANDIDATES: the check decides which stay
+    (M28 in, decided 23 Oct 2026; M28c and M28w not decided).
+    """
+    return [c for c, v in sg.load_targets()["conditions"].items() if v["floor"] in (2, 3) and c not in NOT_CANDIDATES]
 
 
 def centre_of(i: int) -> tuple[str, float]:
@@ -528,6 +545,11 @@ def check_part(args: argparse.Namespace) -> None:
             if progress:
                 progress.done += 1
                 progress.put(f"plant {i} readback")
+        twin = sx.twin_of(core)
+        tw = []
+        for s_ in range(SEEDS if twin else 0):
+            r = sx.judge_readback(device, core, 1000 * i + s_, twin=twin)
+            tw.append([round(r["wrong"], 3), r["passed"]])
         centre = check_text(i, 0, 0, 0)
         f1 = sg.floor1(sx.static(device, core), centre["M19"], centre["M22"])
         nan = [c for c in codes if centre[c] != centre[c]]
@@ -543,7 +565,7 @@ def check_part(args: argparse.Namespace) -> None:
                         progress.done += 1
                         progress.put(f"plant {i} texts")
         print(f"  plant {i}: {core} || {scribe} ({label})", flush=True)
-        print("RESULT " + json.dumps({"kind": "plant", "i": i, "core": str(core), "f1": f1, "rb": rb, "nan": nan, "codes": codes, "masks": masks}), flush=True)
+        print("RESULT " + json.dumps({"kind": "plant", "i": i, "core": str(core), "f1": f1, "rb": rb, "tw": tw, "nan": nan, "codes": codes, "masks": masks}), flush=True)
     if progress:
         progress.put("done", force=True)
 
@@ -621,20 +643,135 @@ def check_summary(args: argparse.Namespace) -> None:
         keep.remove(worst)
         joint = [p_pass(i, keep) for i in range(len(ps))]
         print(f"  joint under {KEEP:.0%}: dropped {worst}; joint min now {min(joint):.0%}")
+    print("\n  NEW AXES (23 Oct 2026): the plant of every new driver value must pass floor 1, read back >= 95 %, pass floors 2+3")
+    print(f"  jointly >= 95 % on its own text, and its text read by a reader WITHOUT the axis (sieve_axes.twin_of) must fail the")
+    print(f"  readback (share of letters not read exactly > {sx.TAU}) in >= 95 % of {SEEDS} seeds; else the sieve does not see the axis.")
+    axes = {}
+    for i, (core, _, _) in enumerate(ps):
+        if core.driver not in sx.NEW_DRIVERS:
+            continue
+        r = recs[i]
+        twin_fail = statistics.fmean(not x[1] for x in r["tw"]) if r.get("tw") else 0.0
+        ok = {"floor 1": not r["f1"], "readback": rb_rates[i] >= KEEP, "floors 2+3": joint[i] >= KEEP, "twin fails": twin_fail >= KEEP}
+        axes[core.driver] = all(ok.values())
+        wrong = statistics.median(x[0] for x in r["tw"]) if r.get("tw") else float("nan")
+        print(f"   {core.driver:12} plant {i:2} ({sx.twin_of(core).driver} as the twin): readback {rb_rates[i]:.0%}, floors 2+3 joint {joint[i]:.0%}, twin fails {twin_fail:.0%} (wrong median {wrong:.3f}) -> {'INCLUDE' if axes[core.driver] else 'EXCLUDE: ' + ', '.join(k for k, v in ok.items() if not v)}")
     overall = [rb_rates[i] * joint[i] for i in range(len(ps))]
     print("\n  ALL FLOORS per plant (readback x floors 2+3): " + " ".join(f"{100 * o:.0f}" for o in overall) + f"; min {min(overall):.0%}")
     passed = f1_ok and not garbled["passed"] and min(joint) >= KEEP and bool(keep)
     print(f"  kept: {', '.join(keep)}")
     print(f"  dropped: {', '.join(c for c in codes if c not in keep)}")
     print(f"  CHECK {'PASSED' if passed else 'FAILED'} (floor 1 {f1_ok}, garbled fails {not garbled['passed']}, floors 2+3 joint min {min(joint):.0%}; readback >= {KEEP:.0%} for all {rb_ok}: a mark, not a floor, FAKTA I158)")
-    sieve_data.put("sieve_pool_check", {"kept": keep, "passed": passed, "joint_min": min(joint), "readback_ok": rb_ok, "floor1_ok": f1_ok})
+    sieve_data.put("sieve_pool_check", {"kept": keep, "passed": passed, "joint_min": min(joint), "readback_ok": rb_ok, "floor1_ok": f1_ok, "new_axes": axes})
 
 
-PREDICTION = """PREDICTION (written before the numbers of this run; the run before had 3 languages a draw, the plant's
-  own and 2 drawn, and kept only M4 M6 M7 M8 M9e M9a M27h M27x, M1 lost on plant 2 at 50 %, M14/M14b/M16/M27t at
-  35-45 % on single plants, M20q 20 % on plant 12): with all 9 languages a draw, as run scans them, the key- and
-  language-dependent conditions rise; M1, M13, M15, M2, M22 stay; M14/M14b/M16/M27t/M20q stay or drop on one plant;
-  12-18 kept. Floor 1 passes all; the readback (a mark) passes 22 of 23 (plant 17 amb2 0.17); garbled fails."""
+PREDICTION = """PREDICTION (written before the numbers of this run, 23 Oct 2026; the run before kept M2 M3y M4 M6 M7 M8
+  M9e M9a M11 M13 M15 M27h M27x at joint min 95 %, plant 17 read back 10 %): 29 plants (6 new: autokey, prevfirst,
+  the word skip +1/-1/+k/-k, all on ring 3 item -> ring 1 arc, the only kind of readable program that sees the
+  turn). M28 (inner word link, tol 0.13 around the plant's own value) stays alone >= 95 % on every plant; the joint
+  may drop one more condition. The new plants read back >= 95 % (amb2 median ~0.06 locally, max 0.099: close to
+  TAU, one may fall under 95 %), their twins fail 100 % (wrong 0.55 to 0.92 locally). Floor 1 all, garbled fails."""
+
+
+SKIP_PILOT = 240
+NOISE_SEED = 7_777_777
+
+
+def skip_pilot_pairs() -> list[tuple[int, sx.Core, sx.Core]]:
+    """
+    The first SKIP_PILOT cores of l2 (a uniform sample) and each with a periodic skip (driver/pN+-1|+-k: N 2..12,
+    a shift distinct mod 17 for its step, kostra_p4c_skip_readback's schedule 'period'), drawn by the core's index.
+    """
+    space = Space("l2")
+    out = []
+    for position in range(SKIP_PILOT):
+        index, core = space.core(position)
+        rng = random.Random(SEED * 131 + index)
+        n = rng.randint(2, 12)
+        spec = rng.choice(sx.shifts_for(core.step))
+        out.append((index, core, sx.replace(core, driver=f"{core.driver}/p{n}{spec}")))
+    return out
+
+
+def turn_blind(device: sx.Device, core: sx.Core) -> bool:
+    """Every cell writes the same piece at every turn (in every quarter): no rule of turning can show in the text."""
+    return all(len({device.write(c, t, q, core, None) for t in range(sg.STEPS)}) == 1 for c in range(len(device.cells)) for q in range(4))
+
+
+def short(r: dict) -> list:
+    hands = "".join(h for h in sx.HANDS if r["hands"][h]["p"]) if "hands" in r else None
+    return [int(bool(r["f1"])), r.get("rb"), int(r.get("rbp", False)), hands]
+
+
+def skip_pilot_part(args: argparse.Namespace) -> None:
+    """
+    Pairs a:b (--pairs) of skip_pilot_pairs, cut mode (floors 2+3 only for a core that reads back): the twin without
+    the skip, the machine with it (same seed), the twin again with another seed (noise of the verdicts), and the
+    machine's text read with the twin's turns (share of letters not read exactly). One compact RESULT line a pair.
+    """
+    kept = args.kept.split(",") if args.kept else kept_conditions()
+    pairs = skip_pilot_pairs()
+    a, b = (int(x) for x in args.pairs.split(":"))
+    b = min(b, len(pairs))
+    name = status_name(args)
+    print(f"SKIP PILOT pairs {a}:{b} of {len(pairs)}; kept {','.join(kept)}", flush=True)
+    progress = Progress(name, b - a, 0) if name else None
+    for index, core, skip in pairs[a:b]:
+        device = device_of(core.program)
+        rec = {"i": index, "skip": skip.driver.split("/")[1], "blind": int(turn_blind(device, core))}
+        rec["t"] = short(evaluate(index, core, kept, readback="cut"))
+        rec["k"] = short(evaluate(index, skip, kept, readback="cut"))
+        rec["n"] = short(evaluate(index + NOISE_SEED, core, kept, readback="cut"))
+        if not rec["t"][0]:
+            rec["x"] = round(sx.judge_readback(device, skip, SEED * 1_000_003 + index, twin=core)["wrong"], 3)
+        print("RESULT " + json.dumps(rec, separators=(",", ":")), flush=True)
+        if progress:
+            progress.done += 1
+            progress.put("pairs")
+    if progress:
+        progress.put("done", force=True)
+
+
+def skip_pilot_summary(args: argparse.Namespace) -> None:
+    recs = {}
+    for path in args.files:
+        for line in Path(path).read_text().splitlines():
+            if line.startswith("RESULT "):
+                r = json.loads(line[7:])
+                recs[r["i"]] = r
+    pairs = {i: (core, skip) for i, core, skip in skip_pilot_pairs()}
+    rows = [r for i, r in recs.items() if i in pairs]
+    print("SKIP PILOT: does the sieve (readback, floors 2+3 per hand) tell a machine with a periodic skip (every N letters,")
+    print("N 2..12, shift +-1 or +-k, phase per line) from its twin without it? Pairs of l2 (uniform sample), cut mode; noise =")
+    print("the twin again with another seed (how often the verdicts differ by chance). Cross = the skip machine's text read")
+    print(f"with the twin's turns (share of letters not read exactly; > {sx.TAU} = the reader without the skip fails).")
+    print(f"  pairs {len(rows)} of {len(pairs)}" + ("" if len(rows) == len(pairs) else "  INCOMPLETE"))
+    for label, sub in (("all", rows), ("turn-blind programs", [r for r in rows if r["blind"]]), ("programs that see the turn", [r for r in rows if not r["blind"]])):
+        f1 = [r for r in sub if not r["t"][0]]
+        if not f1:
+            print(f"\n  {label}: no floor-1 survivors")
+            continue
+        rb_tk = statistics.fmean(r["t"][2] != r["k"][2] for r in f1)
+        rb_tn = statistics.fmean(r["t"][2] != r["n"][2] for r in f1)
+        rb_pass = [statistics.fmean(r[a][2] for r in f1) for a in "tkn"]
+        both_k = [r for r in f1 if r["t"][3] is not None and r["k"][3] is not None]
+        both_n = [r for r in f1 if r["t"][3] is not None and r["n"][3] is not None]
+        h_tk = statistics.fmean(r["t"][3] != r["k"][3] for r in both_k) if both_k else float("nan")
+        h_tn = statistics.fmean(r["t"][3] != r["n"][3] for r in both_n) if both_n else float("nan")
+        surv = [sum(bool(r[a][3]) for r in f1) for a in "tkn"]
+        cross = [r["x"] for r in f1 if "x" in r]
+        cross_fail = statistics.fmean(x > sx.TAU for x in cross) if cross else float("nan")
+        print(f"\n  {label}: {len(sub)} pairs, {len(f1)} pass floor 1 (the skip does not change floor 1)")
+        print(f"    readback passes: twin {rb_pass[0]:.1%}, skip {rb_pass[1]:.1%}, twin other seed {rb_pass[2]:.1%}; verdict differs twin/skip {rb_tk:.1%}, twin/noise {rb_tn:.1%}")
+        print(f"    floors 2+3 (pairs where both reached them): the set of surviving hands differs twin/skip {h_tk:.1%} of {len(both_k)}, twin/noise {h_tn:.1%} of {len(both_n)}; cores surviving some hand: twin {surv[0]}, skip {surv[1]}, noise {surv[2]}")
+        print(f"    cross-read (skip text, twin's reader): fails {cross_fail:.1%} of {len(cross)}, wrong median {statistics.median(cross) if cross else float('nan'):.3f}")
+    f1 = [r for r in rows if not r["t"][0]]
+    if f1:
+        rb_gap = statistics.fmean(r["t"][2] != r["k"][2] for r in f1) - statistics.fmean(r["t"][2] != r["n"][2] for r in f1)
+        both = [r for r in f1 if r["t"][3] is not None and r["k"][3] is not None and r["n"][3] is not None]
+        h_gap = (statistics.fmean(r["t"][3] != r["k"][3] for r in both) - statistics.fmean(r["t"][3] != r["n"][3] for r in both)) if both else 0.0
+        sees = rb_gap > POWER or h_gap > POWER
+        print(f"\n  VERDICT: twin/skip minus twin/noise: readback {rb_gap:+.1%}, floors 2+3 {h_gap:+.1%} (of {len(both)} pairs with all three); the sieve {'SEES' if sees else 'DOES NOT SEE'} the periodic skip (threshold {POWER:.0%})")
 
 
 def check_jobs(per: int) -> list[str]:
@@ -644,8 +781,9 @@ def check_jobs(per: int) -> list[str]:
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary"))
+    p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary", "skip-pilot", "skip-pilot-summary"))
     p.add_argument("--plants", default="0:999")
+    p.add_argument("--pairs", default="0:999")
     p.add_argument("--readback", default="mark", choices=READBACK_MODES, help="run, jobs: mark (floors 2+3 for every floor-1 survivor), cut (only cores that read back), complement (only cores that do not)")
     p.add_argument("--kept", default=None, help="run: comma-separated kept conditions instead of sieve_pool_check.json (a try on a machine without it)")
     p.add_argument("--space", default="l2", choices=tuple(SPACES))
@@ -671,6 +809,10 @@ def main() -> None:
             print(line)
     elif a.what == "run":
         run(a)
+    elif a.what == "skip-pilot":
+        skip_pilot_part(a)
+    elif a.what == "skip-pilot-summary":
+        skip_pilot_summary(a)
     else:
         summary(a)
 

@@ -4,7 +4,8 @@ to build something that tests all of them, as several families if need be, put i
 something"; and: every scribe (hand) may have used another setting and another algorithm). The machine, its text,
 its readback and its targets per hand; the pool family is sieve_pool.py.
 
-Machine   the grammar of sieve_grammar.py (VSTUP . 0-2 of POHYB/UPRAVA . VYSTUP, a rule of turning: driver x k) and,
+Machine   the grammar of sieve_grammar.py (VSTUP . 0-2 of POHYB/UPRAVA . VYSTUP, a rule of turning: driver x k; the
+          drivers of 23 Oct 2026, autokey, prevfirst and a skip, in Setting) and,
           as axes, never fixed:
           cell      which item of a cell (a cell is a SIGN, skill rule 5) the scribe writes from: any (at random, as
                     sieve_grammar.generate), one (the first in the ring's order that writes at the turn), beak (the
@@ -104,6 +105,53 @@ LOOK = 2
 TAU = 0.10
 KEYS = 3
 READ_PAGES = 20
+NEW_DRIVERS = ("autokey", "prevfirst", "letter/w1+1", "letter/w1-1", "letter/w1+k", "letter/w1-k")
+DRIVERS = sg.DRIVERS + NEW_DRIVERS
+SHIFTS = ("+1", "-1", "+k", "-k")
+
+
+def driver_parts(driver: str) -> tuple[str, str, int, str]:
+    """'letter/w1+1' -> ('letter', 'w', 1, '+1'); 'word/p7-k' -> ('word', 'p', 7, '-k'); 'autokey' -> ('autokey', '', 0, '')."""
+    base, _, mod = driver.partition("/")
+    if not mod:
+        return base, "", 0, ""
+    return base, mod[0], int(mod[1:-2]), mod[-2:]
+
+
+def shift_of(spec: str, step: int) -> int:
+    return (1 if spec[0] == "+" else -1) * (1 if spec[1] == "1" else step)
+
+
+def shifts_for(step: int) -> tuple[str, ...]:
+    """The shift specs distinct mod 17 and not zero for a step (kostra_p4c_skip_readback.shifts)."""
+    out, seen = [], set()
+    for s in SHIFTS:
+        d = shift_of(s, step) % sg.STEPS
+        if d and d not in seen:
+            seen.add(d)
+            out.append(s)
+    return tuple(out)
+
+
+def steps_of(driver: str) -> tuple[int, ...]:
+    """
+    The steps k of a driver. A word skip on the letter driver at k 0 is the word driver at k +-1, and +-k equal
+    +-1 at k 1 and 16: those rules are left out (the probe's x1.71 counted them).
+    """
+    if driver in ("none", "page"):
+        return (0,)
+    base, kind, _, spec = driver_parts(driver)
+    if kind == "w":
+        return tuple(k for k in range(sg.STEPS) if spec in shifts_for(k) and (k > 0 if spec[1] == "1" else k not in (1, sg.STEPS - 1)))
+    return tuple(range(sg.STEPS))
+
+
+def twin_of(core: "Core") -> "Core | None":
+    """The core without the new axis: autokey -> letter, prevfirst -> prevword, a skip -> its base driver."""
+    base, kind, _, _ = driver_parts(core.driver)
+    if kind:
+        return dataclasses.replace(core, driver=base)
+    return {"autokey": dataclasses.replace(core, driver="letter"), "prevfirst": dataclasses.replace(core, driver="prevword")}.get(core.driver)
 
 
 @dataclass(frozen=True)
@@ -148,8 +196,8 @@ def cores_of_program(program: sg.Program):
             yield Core(program, *rule, *extra)
 
 
-def rules() -> list[tuple[str, int]]:
-    return [(d, k) for d in sg.DRIVERS for k in ((0,) if d in ("none", "page") else range(sg.STEPS))]
+def rules(drivers: tuple[str, ...] = DRIVERS) -> list[tuple[str, int]]:
+    return [(d, k) for d in drivers for k in steps_of(d)]
 
 
 def automata() -> list[tuple[str, str, str, str]]:
@@ -208,6 +256,7 @@ class Device(sg.Device):
     def __init__(self, wheel, program: sg.Program) -> None:
         super().__init__(wheel, program)
         self.beak = next(wheel.mid[BEAK[0]][i] for i, (t, _, _) in enumerate(wheel.rings[BEAK[0]]) if t == BEAK[1])
+        self.cell_place = [round(wheel.mid[ps[0][0]][ps[0][1]] / kolo.CLICK) % sg.STEPS for ps in self.cells]
         self.quarters: dict[tuple[Pos, int], int] = {}
         self.place_cache: dict[float, int] = {}
         self.cache: dict = {}
@@ -354,30 +403,46 @@ class Setting:
     sieve_grammar.Setting, 22 Oct 2026): a pseudorandom marker is a row sign the scribe picks and sets the wheel to
     its row place for the marker's scope (line_first the line, word_first the word, word_last the next word); a
     state marker copies the row sign at the current turn. The letter driver counts written letters.
+
+    The drivers of 23 Oct 2026 (RemoteFox's decision): autokey = the turn of a letter is the place of the cell of
+    the previous WRITTEN plain letter + k, back to the line's turn at every word start (a scribe's error stays in
+    its word); prevfirst = the place of the first unit of the previous cipher word + k (the whole previous word;
+    the sum of its units' places mod 17 + k is the other option, not built: one copy error anywhere in the word
+    would move the next word); a skip (driver/wN or /pN with a shift +-1 or +-k) adds the shift to an offset of the
+    line before the first letter of every N-th word (w) or before the letter j >= 1 of the line with
+    (phase + j) % N == 0 (p, phase drawn per line, the reader knows it); a marker that sets the wheel clears it.
     """
 
     def __init__(self, device: Device, core: Core, scribe: Scribe, rng: random.Random, page_turn: int, line_no: int) -> None:
         self.device, self.core, self.scribe, self.rng, self.page_turn = device, core, scribe, rng, page_turn
         self.pseudo = scribe.marker_mode == "pseudorandom"
         k = core.step
-        self.line_turn = rng.randrange(sg.STEPS) if core.driver in ("word", "letter", "prevword") else (page_turn + k * line_no) % sg.STEPS
+        self.base, self.skip, self.every, spec = driver_parts(core.driver)
+        self.shift = shift_of(spec, k) if self.skip else 0
+        self.line_turn = rng.randrange(sg.STEPS) if self.base in ("word", "letter", "prevword", "autokey", "prevfirst") else (page_turn + k * line_no) % sg.STEPS
         self.indicator = None
-        if core.driver == "indicator":
+        if self.base == "indicator":
             self.indicator = rng.choice(sg.ROW_SIGNS)
             self.line_turn = sg.row_place(self.indicator)
         self.line_marker = None
         if scribe.marker == "line_first" and self.pseudo:
             self.line_marker = rng.choice(sg.ROW_SIGNS)
             self.line_turn = sg.row_place(self.line_marker)
+        self.phase = rng.randrange(self.every) if self.skip == "p" else 0
         self.turn = self.line_turn
         self.letter_base, self.letter_no = self.line_turn, 0
+        self.line_letters = 0
+        self.off = 0
         self.forced: int | None = None
         self.prev_last: str | None = None
+        self.prev_first: str | None = None
+        self.prev_cell: int | None = None
         self.word_no = -1
 
     def start_word(self) -> list[str]:
-        c, s, k = self.core, self.scribe, self.core.step
+        c, s, k, base = self.core, self.scribe, self.core.step, self.base
         self.word_no += 1
+        self.prev_cell = None
         sign = None
         if self.forced is not None:
             self.reset(self.forced)
@@ -385,16 +450,21 @@ class Setting:
         elif s.marker == "word_first" and self.pseudo:
             sign = self.rng.choice(sg.ROW_SIGNS)
             self.reset(sg.row_place(sign))
-        elif c.driver == "none":
+        elif base == "none":
             self.turn = self.line_turn if self.line_marker else 0
-        elif c.driver == "page":
+        elif base == "page":
             self.turn = self.line_turn if self.line_marker else self.page_turn
-        elif c.driver in ("word", "indicator"):
+        elif base in ("word", "indicator"):
             self.turn = (self.line_turn + k * self.word_no) % sg.STEPS
-        elif c.driver == "prevword" and self.prev_last is not None:
-            place = self.device.places.get(self.prev_last)
+        elif base == "autokey":
+            self.turn = self.line_turn
+        elif base in ("prevword", "prevfirst"):
+            prev = self.prev_last if base == "prevword" else self.prev_first
+            place = self.device.places.get(prev) if prev is not None else None
             if place is not None:
                 self.turn = (place + k) % sg.STEPS
+        if self.skip == "w" and self.word_no and self.word_no % self.every == 0:
+            self.off += self.shift
         front: list[str] = []
         if self.indicator is not None and self.word_no == 0:
             front.append(self.indicator)
@@ -407,17 +477,28 @@ class Setting:
     def reset(self, turn: int) -> None:
         self.turn = self.letter_base = turn
         self.letter_no = 0
+        self.off = 0
 
     def current(self) -> int:
-        if self.core.driver == "letter":
-            return (self.letter_base + self.core.step * self.letter_no) % sg.STEPS
-        return self.turn
+        if self.base == "letter":
+            t = self.letter_base + self.core.step * self.letter_no
+        elif self.base == "autokey" and self.prev_cell is not None:
+            t = self.device.cell_place[self.prev_cell] + self.core.step
+        else:
+            t = self.turn
+        return (t + self.off) % sg.STEPS
 
-    def advance(self) -> None:
+    def advance(self, cell: int | None = None) -> None:
         self.letter_no += 1
+        self.line_letters += 1
+        self.prev_cell = cell
+        if self.skip == "p" and (self.phase + self.line_letters) % self.every == 0:
+            self.off += self.shift
 
-    def end_word(self, last_unit: str) -> list[str]:
+    def end_word(self, last_unit: str, first_unit: str | None = None) -> list[str]:
         self.prev_last = last_unit
+        if first_unit is not None:
+            self.prev_first = first_unit
         if self.scribe.marker != "word_last":
             return []
         if not self.pseudo:
@@ -463,11 +544,12 @@ def shape(hand: str) -> list[list[int]]:
     return _SHAPES[hand]
 
 
-def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Random, pages_shape: list[list[int]], f: float, errors: float, clean: bool):
+def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Random, pages_shape: list[list[int]], f: float, errors: float, clean: bool, twin: Core | None = None):
     """
     The machine's text: yields (page, line, word) records. clean=True is the reader's view: no nulls, no q, no
     errors, markers cut off (they still set the wheel). Returns via StopIteration nothing; the share of lost
-    letters is in the last record ('lost').
+    letters is in the last record ('lost'). twin (clean only): the contexts of the words are the turns a reader
+    with the twin's rule would set (same line turn, fed the true letters): the text read without the axis.
     """
     key = sg.key_of(device, group, rng)
     letters = list(key)
@@ -481,6 +563,11 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
         page_turn = rng.randrange(sg.STEPS)
         auto.reset("page")
         for line_no, n_words in enumerate(page_shape):
+            reader = None
+            if twin is not None:
+                clone = random.Random()
+                clone.setstate(rng.getstate())
+                reader = Setting(device, twin, scribe, clone, page_turn, line_no)
             setting = Setting(device, core, scribe, rng, page_turn, line_no)
             before_last = None
             auto.reset("line")
@@ -488,13 +575,15 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
             last_cell = 0
             while words < n_words:
                 marks_front = setting.start_word()
+                if reader is not None:
+                    reader.start_word()
                 units: list[str] = []
                 cut: list[tuple[int, int]] = []
                 ctx: list[tuple[int, int]] = []
                 front: list[str] = []
                 back: list[str] = []
                 null_words = 0
-                true_last = None
+                true_last = true_first = None
                 for _ in range(8):
                     for c in next(chunks):
                         done += 1
@@ -504,8 +593,13 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
                         if not piece:
                             lost += 1
                             continue
-                        setting.advance()
+                        read_turn = reader.current() if reader is not None else turn
+                        setting.advance(cell)
+                        if reader is not None:
+                            reader.advance(cell)
                         true_last = piece[-1]
+                        if true_first is None:
+                            true_first = piece[0]
                         written = piece
                         if not clean:
                             roll = rng.random()
@@ -517,7 +611,7 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
                                 written = piece[:j] + (rng.choice(pool),) + piece[j + 1 :]
                         units.extend(written)
                         cut.append((cell, len(written)))
-                        ctx.append((turn, quarter))
+                        ctx.append((read_turn, quarter))
                         auto.fire(cell, "char")
                         last_cell = cell
                         if clean:
@@ -535,10 +629,12 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
                 if not units:
                     if clean:
                         setting.end_word(setting.prev_last or "o")
+                        if reader is not None:
+                            reader.end_word(reader.prev_last or "o")
                         words += 1
                         continue
                     units = list(rng.choice(source))
-                    true_last = units[-1]
+                    true_last, true_first = units[-1], units[0]
                 auto.fire(last_cell, "word")
                 if not clean:
                     if scribe.q == "prefix_o_seam" and units[0] == "o" and before_last == "y":
@@ -547,7 +643,9 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
                         units.insert(0, "q")
                     elif scribe.q == "y_to_qo" and units[0] == "y" and rng.random() < 0.5:
                         units[0:1] = ["q", "o"]
-                marks_back = setting.end_word(true_last)
+                marks_back = setting.end_word(true_last, true_first)
+                if reader is not None:
+                    reader.end_word(true_last, true_first)
                 words += 1
                 if clean:
                     yield ("word", Written(tuple(units), cut, ctx))
@@ -564,7 +662,7 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
                         yield ("word", st.coarse(null))
                         before_last = null[-1]
                         if scribe.nullstate == "update":
-                            setting.prev_last = null[-1]
+                            setting.prev_last, setting.prev_first = null[-1], null[0]
             auto.fire(last_cell, "line")
             yield ("line", None)
         yield ("page", None)
@@ -610,8 +708,12 @@ class Reader:
             self.books[ctx] = first
         return self.books[ctx]
 
-    def ambiguous(self, w: Written) -> int:
-        """Letters of the word with more than one candidate surviving the look ahead LOOK on the true cut."""
+    def ambiguous(self, w: Written) -> tuple[int, int]:
+        """
+        Letters of the word with more than one candidate surviving the look ahead LOOK on the true cut, and letters
+        whose surviving candidates are not exactly the true (cell, end): with the true contexts the true one always
+        survives, so both counts are equal; with a twin's contexts the second counts misreads and unread letters.
+        """
         u, n_units = w.units, len(w.units)
         memo: dict[tuple[int, int, int], bool] = {}
 
@@ -637,9 +739,9 @@ class Reader:
                 memo[key] = found
             return memo[key]
 
-        amb = 0
+        amb = wrong = 0
         i = 0
-        for n, (_, length) in enumerate(w.cut):
+        for n, (cell, length) in enumerate(w.cut):
             alive = set()
             for p, cells in self.book(ctx(n)).get(u[i], ()):
                 e = i + len(p)
@@ -648,36 +750,45 @@ class Reader:
                     if len(alive) > 1:
                         break
             amb += len(alive) > 1
+            wrong += alive != {(cell, i + length)}
             i += length
-        return amb
+        return amb, wrong
 
 
-def readback(device: Device, core: Core, group: str, seed: int, pages: int = READ_PAGES) -> dict:
+def readback(device: Device, core: Core, group: str, seed: int, pages: int = READ_PAGES, twin: Core | None = None) -> dict:
     rng = random.Random(seed)
     words: list[Written] = []
     lost = 0.0
-    for kind, value in walk(device, core, Scribe(), group, rng, shape("2")[:pages], 0.0, 0.0, clean=True):
+    for kind, value in walk(device, core, Scribe(), group, rng, shape("2")[:pages], 0.0, 0.0, clean=True, twin=twin):
         if kind == "word":
             words.append(value)
         elif kind == "lost":
             lost = value
     reader = Reader(device, core, {c for w in words for c, _ in w.cut})
     letters = sum(len(w.cut) for w in words)
-    amb = sum(reader.ambiguous(w) for w in words)
-    return {"amb2": amb / max(1, letters), "lost": lost, "letters": letters}
+    amb = wrong = 0
+    for w in words:
+        a, b = reader.ambiguous(w)
+        amb, wrong = amb + a, wrong + b
+    return {"amb2": amb / max(1, letters), "wrong": wrong / max(1, letters), "lost": lost, "letters": letters}
 
 
-def judge_readback(device: Device, core: Core, seed: int, keys: int = KEYS, pages: int = READ_PAGES) -> dict:
-    """KEYS texts, a language and key each; pass when some text has amb2 <= TAU (the true machine has one key)."""
+def judge_readback(device: Device, core: Core, seed: int, keys: int = KEYS, pages: int = READ_PAGES, twin: Core | None = None) -> dict:
+    """
+    KEYS texts, a language and key each; pass when some text has amb2 <= TAU (the true machine has one key). With
+    a twin the text of `core` is read with the twin's turns and judged by the share of letters not read exactly
+    (wrong): the reader without the axis must fail.
+    """
     rng = random.Random(seed)
+    measure = "wrong" if twin is not None else "amb2"
     best = None
     for group in rng.sample(sg.LANGUAGES, keys):
-        r = readback(device, core, group, rng.randrange(2**31), pages)
-        if best is None or r["amb2"] < best["amb2"]:
+        r = readback(device, core, group, rng.randrange(2**31), pages, twin)
+        if best is None or r[measure] < best[measure]:
             best = r
-        if best["amb2"] <= TAU:
+        if best[measure] <= TAU:
             break
-    return {**best, "passed": best["amb2"] <= TAU}
+    return {**best, "passed": best[measure] <= TAU}
 
 
 _BANDS: dict | None = None

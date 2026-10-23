@@ -11,7 +11,44 @@ def test_program_at_follows_the_enumeration():
 
 def test_automata_and_rules_count():
     assert len(sx.automata()) == 4 + 4 * 3 * 3 * 3
-    assert len(sx.rules()) == 2 + 5 * 17
+    assert len(sx.rules(sx.sg.DRIVERS)) == 2 + 5 * 17
+    assert len(sx.rules()) == 87 + 17 + 17 + 2 * 16 + 2 * 14
+
+
+def test_new_drivers_round_trip_and_keep_the_old_space():
+    old, new = sieve_pool.Space("l2"), sieve_pool.Space("l2x")
+    assert len(old.rules) == 87 and len(new.rules) == 181 and new.size == old.size // 87 * 181
+    for position in (0, 3, 777, new.size - 1):
+        _, core = new.core(position)
+        assert sx.parse_core(str(core)) == core
+    assert sx.driver_parts("word/p7-k") == ("word", "p", 7, "-k") and sx.shifts_for(0) == ("+1", "-1")
+
+
+def test_autokey_and_word_skip_turns():
+    import random
+
+    prog = sieve_pool.NEW_AXIS_PROGRAM
+    device = sieve_pool.device_of(prog)
+    s = sx.Setting(device, sx.Core(prog, "autokey", 3), sx.Scribe(), random.Random(1), 0, 0)
+    s.start_word()
+    assert s.current() == s.line_turn
+    s.advance(4)
+    assert s.current() == (device.cell_place[4] + 3) % 17
+    s.start_word()
+    assert s.current() == s.line_turn
+    w = sx.Setting(device, sx.Core(prog, "letter/w1-k", 4), sx.Scribe(), random.Random(1), 0, 0)
+    w.start_word()
+    w.advance(0)
+    w.start_word()
+    assert w.current() == (w.line_turn + 4 - 4) % 17
+
+
+def test_new_axis_plant_reads_back_and_its_twin_does_not():
+    plant = next(core for core, _, _ in sieve_pool.plants() if core.driver == "letter/w1+1")
+    device = sieve_pool.device_of(plant.program)
+    assert sx.judge_readback(device, plant, 3, pages=4)["passed"]
+    twin = sx.judge_readback(device, plant, 3, pages=4, twin=sx.twin_of(plant))
+    assert not twin["passed"] and twin["wrong"] > 0.3
 
 
 def test_quarter_graphs_as_remotefox_reads_them():

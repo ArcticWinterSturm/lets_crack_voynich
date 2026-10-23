@@ -1335,6 +1335,28 @@ remotefox = "Doplněk za řezem čtením zpět, ať se neopakuje, co prošla var
 agent = "Stejné osy a meze jako sieve_pool_cut; úloha 13 jader (~28 min v průměru) kvůli počtu úloh (agent 23. 10.)."
 
 [[family]]
+id = "sieve_pool_l2x_cut"
+pattern = '^sieve_pool_l2x_cut_'
+title = "sieve pool · l2x · readback cut"
+description = "the sieve of machines over l2 with the turn drivers of 23 Oct 2026 (autokey, prevfirst, a skip at every word boundary) and M28 among the conditions: floors 2+3 per hand only for the cores that read back (scripts/sieve_pool.py run --space l2x --readback cut)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Replaces sieve_pool_l2_cut (l2 is a subset of l2x: 87 of its 181 rules). 36 040 jobs of 108 cores, ~10 days of the pool (l2 cut ~4 days x 181/87, + ~20 % for M28). Runs only after the check with the new plants passed."
+remotefox = "Tři osy pohybu kola: autoklíč s návratem na začátku slova, otočení podle celého předchozího šifrového slova, periodické vynechání jen na hranici slova k = 1; plné periodické vynechání ne do síta, jen pilot viditelnosti; M28 do příští kontroly síta (23. 10.)."
+agent = "Autoklíč = místo buňky předchozího zapsaného písmene + k, na začátku slova otočení řádku; celé předchozí slovo jako místo jeho PRVNÍ jednotky na vstupním prstenci + k (součet míst mod 17 je druhá možnost, nepostavená); vynechání na hranici slova jen na řidiči letter (jinde splývá s jiným pravidlem), posun +1/-1/+k/-k, letter k0 a +-k při k 1, 16 vynechány jako duplicity (60 pravidel místo 62 sondy); M28 na syrovém excess, ne na z (agent 23. 10.)."
+
+[[family]]
+id = "sieve_pool_l2x_compl"
+pattern = '^sieve_pool_l2x_compl_'
+title = "sieve pool · l2x · cut complement"
+description = "the cores of l2x the readback cuts, through floors 2+3 per hand (scripts/sieve_pool.py run --space l2x --readback complement); cut + complement = the sieve without the readback"
+writeup = "sito_stroju"
+status = "reads"
+note = "Replaces sieve_pool_l2_compl. 299 402 jobs of 13 cores, ~115 days of the pool (l2 compl ~47 days x 181/87, + M28); runs after the cut family."
+remotefox = "Doplněk za řezem čtením zpět (23. 10.); nové osy pohybu kola a M28 (23. 10.)."
+agent = "Stejné osy a meze jako sieve_pool_l2x_cut; 13 jader na úlohu jako sieve_pool_l2_compl (agent 23. 10.)."
+
+[[family]]
 id = "sieve_pool"
 pattern = '^sieve_pool_'
 title = "sieve pool · every axis, per hand"

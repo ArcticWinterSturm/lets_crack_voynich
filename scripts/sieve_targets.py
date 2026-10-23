@@ -366,8 +366,10 @@ def measures(pages: list[Page], rng: random.Random, only: set[str] | None = None
         out["M22"] = mean
         out["M22cv"] = statistics.pstdev(lengths) / mean
     if want("M28") or want("M28c") or want("M28w"):
-        link = wl.word_link(lines, ("word", "inner", "core"), WORD_LINK_DRAWS, WORD_LINK_SEED)
-        out["M28"], out["M28c"], out["M28w"] = link["inner"].excess, link["core"].excess, link["word"].excess
+        named = {"M28": "inner", "M28c": "core", "M28w": "word"}
+        link = wl.word_link(lines, tuple(v for c, v in named.items() if want(c)), WORD_LINK_DRAWS, WORD_LINK_SEED)
+        for c, v in named.items():
+            out[c] = link[v].excess if v in link else math.nan
     if want("M27h") or want("M27x") or want("M27t"):
         counts = Counter(words)
         out["M27h"] = entropy(counts)
