@@ -147,6 +147,7 @@ HOME_CARDS = [
     ("remotefox/remotefox_abeceda.md", "Abeceda", "co víme o každém znaku EVA: kde je na kole, kde chybí, kde přepis čte jinak"),
     ("remotefox/remotefox_f66r_alt_prepis.md", "f66r: přepis z papíru", "list f66r, jak ho RemoteFox přečetl sám, a čím se liší od přepisu ZL"),
     ("tools/reverse_index/index.html", "Slova po stránkách", "kde které slovo stojí: na stránce, v odstavci, v popisku, v kruhu, na okraji řádku"),
+    ("tools/f57v_pohyb/index.html", "Kolo f57v v pohybu", "kolo nakreslené inkoustem, vnitřní prstence se otáčejí a index skládá řádek (obrázek, ne měření)"),
     ("SYSTEM.md", "Jak měříme", "korpusy, míry, tabulky a stroje: jedna cesta měření"),
     ("TODO.md", "Co dál", "otevřené otázky a plány"),
     ("docs/EXPERIMENTY.md", "Experimenty", "všechny pokusy a jak dopadly"),

@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>html,body{margin:0}*{box-sizing:border-box}</style>
+<title>Kolo f57v v pohybu</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica:ital@0;1&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+/* Layout: one leaf of parchment, the wheel drawn in ink at its centre, the written line under it like a line of the book. */
+:root {
+  --parchment: #ece2cc;
+  --parchment-edge: #dccdab;
+  --ink: #4a3220;
+  --ink-faint: rgba(74, 50, 32, 0.38);
+  --rubric: #9b3a22;
+  --verdigris: rgba(96, 150, 128, 0.20);
+  --display: "IM Fell DW Pica", "Iowan Old Style", Georgia, serif;
+  --body: "Spectral", "Iowan Old Style", Georgia, serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --parchment: #241b13; --parchment-edge: #1a130d; --ink: #d9c39c; --ink-faint: rgba(217, 195, 156, 0.36);
+    --rubric: #d8765a; --verdigris: rgba(110, 170, 145, 0.16); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --parchment: #241b13; --parchment-edge: #1a130d; --ink: #d9c39c; --ink-faint: rgba(217, 195, 156, 0.36);
+  --rubric: #d8765a; --verdigris: rgba(110, 170, 145, 0.16); color-scheme: dark;
+}
+body {
+  background: radial-gradient(ellipse at 50% 40%, var(--parchment) 55%, var(--parchment-edge) 100%);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.55;
+  min-height: 100%;
+}
+.leaf {
+  max-width: 760px;
+  margin: 0 auto;
+  padding-block: 28px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid;
+  gap: 20px;
+}
+h1 {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(30px, 6vw, 44px);
+  line-height: 1.1;
+  margin: 0;
+  text-wrap: balance;
+}
+h1 em { color: var(--rubric); font-style: italic; }
+.wheel { width: 100%; max-width: 100%; aspect-ratio: 1 / 1; display: block; }
+.written {
+  font-family: var(--display);
+  font-size: clamp(20px, 4.4vw, 28px);
+  min-height: 2.6em;
+  border-bottom: 1px solid var(--ink-faint);
+  padding-block: 6px;
+  overflow-wrap: anywhere;
+}
+.written .fresh { color: var(--rubric); }
+.bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: 15px; }
+button {
+  font: inherit;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--ink-faint);
+  border-radius: 2px;
+  padding: 4px 14px;
+  cursor: pointer;
+}
+button:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+.state { font-style: italic; opacity: 0.8; }
+p { margin: 0; max-width: 62ch; }
+.note { font-size: 15px; opacity: 0.85; }
+</style>
+</head>
+<body>
+
+<main class="leaf">
+  <h1>Kolo <em>f57v</em> v pohybu</h1>
+  <canvas class="wheel" id="wheel" width="1000" height="1000" aria-label="Kolo f57v: čtyři prstence textu, vnitřní dva se otáčejí, nahoře index"></canvas>
+  <div class="written" id="written" aria-live="polite"></div>
+  <div class="bar">
+    <button id="toggle" type="button">Zastavit</button>
+    <span class="state" id="state"></span>
+  </div>
+  <p>Vnější dva prstence stojí, vnitřní dva se otáčejí jedním kusem. Index nahoře ukazuje, co kolo v té poloze dává: znak řady sedmnácti a položku čtvrtého prstence. Písař opíše položku, a po pár kusech, jako u Albertiho „po třech čtyřech slovech“, kolo pootočí.</p>
+  <p class="note">Je to obrázek, ne měření. Položky a jejich úhly jsou z dat projektu (prstence 1 až 4, abeceda kola), pohyb si představuju já. Že vnitřek se točí a vnějšek stojí, je hypotéza RemoteFoxe.</p>
+</main>
+
+<script>
+const WHEEL = [{"ring": 1, "text": "v", "a0": 308.25, "a1": 310.05}, {"ring": 1, "text": "sal", "a0": 311.6, "a1": 318.2}, {"ring": 1, "text": "y", "a0": 319.25, "a1": 321.0}, {"ring": 1, "text": "soeos", "a0": 323.5, "a1": 330.75}, {"ring": 1, "text": "vs", "a0": 332.35, "a1": 336.45}, {"ring": 1, "text": "ar", "a0": 338.0, "a1": 341.15}, {"ring": 1, "text": "okees", "a0": 343.55, "a1": 350.15}, {"ring": 1, "text": "o", "a0": 351.25, "a1": 352.5}, {"ring": 1, "text": "d", "a0": 353.9, "a1": 355.45}, {"ring": 1, "text": "soefeeees", "a0": 357.75, "a1": 8.4}, {"ring": 1, "text": "l", "a0": 9.45, "a1": 11.1}, {"ring": 1, "text": "m", "a0": 11.6, "a1": 13.9}, {"ring": 1, "text": "sos", "a0": 16.05, "a1": 20.5}, {"ring": 1, "text": "okey", "a0": 21.75, "a1": 26.85}, {"ring": 1, "text": "defo", "a0": 30.2, "a1": 35.15}, {"ring": 1, "text": "f", "a0": 37.05, "a1": 40.1}, {"ring": 1, "text": "o", "a0": 40.4, "a1": 41.8}, {"ring": 1, "text": "rkedam", "a0": 43.8, "a1": 52.45}, {"ring": 1, "text": "see", "a0": 55.4, "a1": 58.45}, {"ring": 1, "text": "ofol", "a0": 61.8, "a1": 67.2}, {"ring": 1, "text": "sar", "a0": 69.55, "a1": 74.7}, {"ring": 1, "text": "ddal", "a0": 78.2, "a1": 85.1}, {"ring": 1, "text": "yty", "a0": 89.55, "a1": 94.35}, {"ring": 1, "text": "s", "a0": 96.25, "a1": 98.8}, {"ring": 1, "text": "y", "a0": 100.25, "a1": 101.9}, {"ring": 1, "text": "daiir", "a0": 104.55, "a1": 111.6}, {"ring": 1, "text": "otey", "a0": 114.1, "a1": 119.9}, {"ring": 1, "text": "dseedy", "a0": 123.0, "a1": 130.3}, {"ring": 1, "text": "dkals", "a0": 133.35, "a1": 141.9}, {"ring": 1, "text": "oty", "a0": 143.8, "a1": 147.7}, {"ring": 1, "text": "peeeey", "a0": 148.35, "a1": 156.25}, {"ring": 1, "text": "a", "a0": 158.55, "a1": 160.35}, {"ring": 1, "text": "r", "a0": 162.65, "a1": 164.2}, {"ring": 1, "text": "opaiin", "a0": 166.1, "a1": 174.7}, {"ring": 1, "text": "dal", "a0": 176.6, "a1": 180.7}, {"ring": 1, "text": "karody", "a0": 182.7, "a1": 192.2}, {"ring": 1, "text": "v", "a0": 195.5, "a1": 197.15}, {"ring": 1, "text": "r", "a0": 198.45, "a1": 200.15}, {"ring": 1, "text": "okeey", "a0": 202.3, "a1": 209.3}, {"ring": 1, "text": "daram", "a0": 211.55, "a1": 220.1}, {"ring": 1, "text": "qokar", "a0": 222.3, "a1": 231.45}, {"ring": 1, "text": "okal", "a0": 233.35, "a1": 239.1}, {"ring": 1, "text": "okal", "a0": 240.45, "a1": 247.1}, {"ring": 1, "text": "d", "a0": 248.2, "a1": 249.95}, {"ring": 1, "text": "o", "a0": 251.35, "a1": 253.2}, {"ring": 1, "text": "l", "a0": 254.55, "a1": 256.45}, {"ring": 1, "text": "seekeal", "a0": 258.7, "a1": 268.1}, {"ring": 1, "text": "dy", "a0": 269.9, "a1": 273.3}, {"ring": 1, "text": "das", "a0": 274.05, "a1": 279.35}, {"ring": 1, "text": "o", "a0": 281.6, "a1": 283.05}, {"ring": 1, "text": "k", "a0": 284.6, "a1": 287.4}, {"ring": 1, "text": "seeer", "a0": 289.0, "a1": 295.85}, {"ring": 1, "text": "s", "a0": 297.55, "a1": 299.6}, {"ring": 1, "text": "aiin", "a0": 299.75, "a1": 306.1}, {"ring": 2, "text": "o", "a0": 308.55, "a1": 310.1}, {"ring": 2, "text": "l", "a0": 312.95, "a1": 314.7}, {"ring": 2, "text": "d", "a0": 318.15, "a1": 320.2}, {"ring": 2, "text": "r", "a0": 323.8, "a1": 325.75}, {"ring": 2, "text": "v", "a0": 328.55, "a1": 331.0}, {"ring": 2, "text": "x", "a0": 333.95, "a1": 337.05}, {"ring": 2, "text": "k", "a0": 339.6, "a1": 341.6}, {"ring": 2, "text": "m", "a0": 342.95, "a1": 347.05}, {"ring": 2, "text": "f", "a0": 348.0, "a1": 352.15}, {"ring": 2, "text": "\ue0a9v", "a0": 354.1, "a1": 359.3}, {"ring": 2, "text": "t", "a0": 1.7, "a1": 5.7}, {"ring": 2, "text": "r", "a0": 8.85, "a1": 11.6}, {"ring": 2, "text": "\ue0aa", "a0": 15.8, "a1": 17.8}, {"ring": 2, "text": "\ue0ab", "a0": 20.85, "a1": 26.45}, {"ring": 2, "text": "y", "a0": 28.45, "a1": 30.7}, {"ring": 2, "text": "e", "a0": 33.65, "a1": 37.1}, {"ring": 2, "text": "\ue0ac", "a0": 40.2, "a1": 43.1}, {"ring": 2, "text": "o", "a0": 46.25, "a1": 48.1}, {"ring": 2, "text": "l", "a0": 50.5, "a1": 52.5}, {"ring": 2, "text": "d", "a0": 55.85, "a1": 57.8}, {"ring": 2, "text": "r", "a0": 60.05, "a1": 62.2}, {"ring": 2, "text": "v", "a0": 64.0, "a1": 66.35}, {"ring": 2, "text": "x", "a0": 69.65, "a1": 72.3}, {"ring": 2, "text": "k", "a0": 74.75, "a1": 77.4}, {"ring": 2, "text": "m", "a0": 77.4, "a1": 81.55}, {"ring": 2, "text": "f", "a0": 82.25, "a1": 87.65}, {"ring": 2, "text": "\ue0a9v", "a0": 88.25, "a1": 92.4}, {"ring": 2, "text": "t", "a0": 93.5, "a1": 97.05}, {"ring": 2, "text": "r", "a0": 98.7, "a1": 101.55}, {"ring": 2, "text": "\ue0aa", "a0": 103.65, "a1": 108.85}, {"ring": 2, "text": "\ue0ab", "a0": 110.75, "a1": 117.7}, {"ring": 2, "text": "y", "a0": 119.9, "a1": 122.0}, {"ring": 2, "text": "e", "a0": 125.1, "a1": 127.7}, {"ring": 2, "text": "\ue0ac", "a0": 129.85, "a1": 133.0}, {"ring": 2, "text": "o", "a0": 135.2, "a1": 137.35}, {"ring": 2, "text": "l", "a0": 139.2, "a1": 141.9}, {"ring": 2, "text": "d", "a0": 145.25, "a1": 147.1}, {"ring": 2, "text": "r", "a0": 149.65, "a1": 151.95}, {"ring": 2, "text": "v", "a0": 153.7, "a1": 156.35}, {"ring": 2, "text": "x", "a0": 158.6, "a1": 162.05}, {"ring": 2, "text": "k", "a0": 164.35, "a1": 167.45}, {"ring": 2, "text": "m", "a0": 167.5, "a1": 171.95}, {"ring": 2, "text": "p", "a0": 172.7, "a1": 177.75}, {"ring": 2, "text": "\ue0a9v", "a0": 178.35, "a1": 183.1}, {"ring": 2, "text": "t", "a0": 184.25, "a1": 188.45}, {"ring": 2, "text": "r", "a0": 189.5, "a1": 191.85}, {"ring": 2, "text": "\ue0aa", "a0": 194.15, "a1": 196.6}, {"ring": 2, "text": "\ue0ab", "a0": 197.75, "a1": 204.15}, {"ring": 2, "text": "y", "a0": 206.25, "a1": 208.0}, {"ring": 2, "text": "e", "a0": 209.6, "a1": 212.4}, {"ring": 2, "text": "\ue0ac", "a0": 215.2, "a1": 218.4}, {"ring": 2, "text": "o", "a0": 219.85, "a1": 221.65}, {"ring": 2, "text": "l", "a0": 222.3, "a1": 224.15}, {"ring": 2, "text": "d", "a0": 225.3, "a1": 228.0}, {"ring": 2, "text": "r", "a0": 229.95, "a1": 232.55}, {"ring": 2, "text": "v", "a0": 234.35, "a1": 236.65}, {"ring": 2, "text": "x", "a0": 237.75, "a1": 241.05}, {"ring": 2, "text": "k", "a0": 242.7, "a1": 246.0}, {"ring": 2, "text": "m", "a0": 247.2, "a1": 249.7}, {"ring": 2, "text": "p", "a0": 251.85, "a1": 257.95}, {"ring": 2, "text": "\ue0a9v", "a0": 258.2, "a1": 263.05}, {"ring": 2, "text": "t", "a0": 264.45, "a1": 269.2}, {"ring": 2, "text": "r", "a0": 272.2, "a1": 274.55}, {"ring": 2, "text": "\ue0aa", "a0": 277.0, "a1": 280.1}, {"ring": 2, "text": "\ue0ab", "a0": 281.25, "a1": 287.85}, {"ring": 2, "text": "y", "a0": 289.95, "a1": 291.95}, {"ring": 2, "text": "e", "a0": 293.0, "a1": 296.0}, {"ring": 2, "text": "\ue0ac", "a0": 297.3, "a1": 300.0}, {"ring": 3, "text": "daiin", "a0": 305.65, "a1": 314.75}, {"ring": 3, "text": "otey", "a0": 316.6, "a1": 325.9}, {"ring": 3, "text": "ofeeey", "a0": 329.3, "a1": 341.9}, {"ring": 3, "text": "seees", "a0": 344.15, "a1": 353.05}, {"ring": 3, "text": "o", "a0": 355.6, "a1": 358.1}, {"ring": 3, "text": "d", "a0": 1.45, "a1": 4.0}, {"ring": 3, "text": "okeeod", "a0": 8.05, "a1": 20.15}, {"ring": 3, "text": "l", "a0": 21.7, "a1": 25.3}, {"ring": 3, "text": "o", "a0": 26.45, "a1": 28.95}, {"ring": 3, "text": "lkeeol", "a0": 32.1, "a1": 45.85}, {"ring": 3, "text": "dkedar", "a0": 48.95, "a1": 63.8}, {"ring": 3, "text": "yf", "a0": 66.7, "a1": 75.05}, {"ring": 3, "text": "aros", "a0": 77.5, "a1": 87.95}, {"ring": 3, "text": "s", "a0": 90.85, "a1": 94.1}, {"ring": 3, "text": "y", "a0": 96.35, "a1": 98.95}, {"ring": 3, "text": "eeedaiin", "a0": 102.4, "a1": 119.95}, {"ring": 3, "text": "k", "a0": 124.2, "a1": 128.4}, {"ring": 3, "text": "eeety", "a0": 130.95, "a1": 141.6}, {"ring": 3, "text": "x", "a0": 146.75, "a1": 150.5}, {"ring": 3, "text": "deeodal", "a0": 154.35, "a1": 169.1}, {"ring": 3, "text": "vo", "a0": 173.2, "a1": 179.45}, {"ring": 3, "text": "teeor", "a0": 181.95, "a1": 196.15}, {"ring": 3, "text": "ee'", "a0": 198.9, "a1": 203.45}, {"ring": 3, "text": "kedar", "a0": 207.2, "a1": 220.35}, {"ring": 3, "text": "dal", "a0": 223.3, "a1": 230.75}, {"ring": 3, "text": "\ue0ac", "a0": 233.25, "a1": 237.05}, {"ring": 3, "text": "daiin", "a0": 242.25, "a1": 253.35}, {"ring": 3, "text": "aiin", "a0": 256.1, "a1": 264.7}, {"ring": 3, "text": "otal", "a0": 267.7, "a1": 278.0}, {"ring": 3, "text": "daro", "a0": 280.25, "a1": 289.1}, {"ring": 3, "text": "v", "a0": 292.4, "a1": 295.55}, {"ring": 4, "text": "o", "a0": 298.85, "a1": 302.35}, {"ring": 4, "text": "v", "a0": 305.2, "a1": 309.05}, {"ring": 4, "text": "l", "a0": 313.8, "a1": 316.6}, {"ring": 4, "text": "r", "a0": 321.15, "a1": 325.3}, {"ring": 4, "text": "m", "a0": 326.0, "a1": 334.6}, {"ring": 4, "text": "aiin", "a0": 337.15, "a1": 348.35}, {"ring": 4, "text": "d", "a0": 352.9, "a1": 356.75}, {"ring": 4, "text": "\ue0aa", "a0": 359.6, "a1": 4.4}, {"ring": 4, "text": "e", "a0": 7.7, "a1": 12.35}, {"ring": 4, "text": "f", "a0": 13.5, "a1": 20.5}, {"ring": 4, "text": "s", "a0": 22.45, "a1": 26.0}, {"ring": 4, "text": "y", "a0": 30.2, "a1": 33.3}, {"ring": 4, "text": "l", "a0": 35.25, "a1": 41.15}, {"ring": 4, "text": "k", "a0": 44.0, "a1": 49.2}, {"ring": 4, "text": "x", "a0": 52.35, "a1": 57.35}, {"ring": 4, "text": "l", "a0": 60.4, "a1": 63.75}, {"ring": 4, "text": "r", "a0": 67.3, "a1": 71.8}, {"ring": 4, "text": "\ue0ab", "a0": 74.35, "a1": 84.95}, {"ring": 4, "text": "ar", "a0": 85.9, "a1": 93.35}, {"ring": 4, "text": "o", "a0": 97.6, "a1": 101.2}, {"ring": 4, "text": "r", "a0": 103.95, "a1": 108.45}, {"ring": 4, "text": "a", "a0": 111.4, "a1": 114.55}, {"ring": 4, "text": "t", "a0": 117.65, "a1": 125.65}, {"ring": 4, "text": "l", "a0": 126.95, "a1": 129.95}, {"ring": 4, "text": "s", "a0": 135.3, "a1": 139.4}, {"ring": 4, "text": "d", "a0": 144.25, "a1": 148.25}, {"ring": 4, "text": "y", "a0": 151.9, "a1": 154.25}, {"ring": 4, "text": "dar", "a0": 160.6, "a1": 172.4}, {"ring": 4, "text": "teodar", "a0": 175.2, "a1": 197.75}, {"ring": 4, "text": "otodal", "a0": 202.65, "a1": 224.05}, {"ring": 4, "text": "seeeky", "a0": 228.85, "a1": 243.85}, {"ring": 4, "text": "oteeody", "a0": 248.85, "a1": 269.0}, {"ring": 4, "text": "x", "a0": 272.1, "a1": 277.8}, {"ring": 4, "text": "s", "a0": 280.05, "a1": 283.85}, {"ring": 4, "text": "l", "a0": 283.9, "a1": 288.4}];
+const canvas = document.getElementById("wheel");
+const ctx = canvas.getContext("2d");
+const writtenEl = document.getElementById("written");
+const stateEl = document.getElementById("state");
+const toggle = document.getElementById("toggle");
+const R = { 1: [455, 410], 2: [405, 365], 3: [325, 285], 4: [280, 240] };
+const C = 500;
+const STATIC_RINGS = [1, 2];
+const TURNING_RINGS = [3, 4];
+const INDEX_DEG = 0;
+const STEP_DEG = 360 / 68;
+
+function cssVar(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+function label(text) { return text.replace(/[-]/g, ch => "(" + (ch.charCodeAt(0) - 0xe000) + ")"); }
+function rad(deg) { return (deg - 90) * Math.PI / 180; }
+function mid(item) { let a = item.a1 < item.a0 ? item.a1 + 360 : item.a1; return ((item.a0 + a) / 2) % 360; }
+
+let rotation = 0;
+let target = 0;
+let highlight = null;
+
+function drawStars(ink) {
+  ctx.save();
+  ctx.strokeStyle = cssVar("--verdigris");
+  ctx.lineWidth = 9;
+  ctx.lineCap = "round";
+  for (const [x, y, s] of [[210, 860, 70], [430, 900, 60], [820, 860, 80], [300, 520, 55], [700, 760, 50]]) {
+    for (let k = 0; k < 8; k++) {
+      const a = k * Math.PI / 4 + 0.3;
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      ctx.lineTo(x + Math.cos(a) * s, y + Math.sin(a) * s);
+      ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+
+function drawRingLines(ink) {
+  ctx.strokeStyle = ink;
+  ctx.lineWidth = 1.4;
+  for (const r of [460, 410, 360, 330, 285, 235]) {
+    ctx.beginPath();
+    ctx.arc(C, C, r, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+}
+
+function drawItems(ring, offset, ink, rubric) {
+  const [outer, inner] = R[ring];
+  const radius = (outer + inner) / 2 - 2;
+  const size = ring === 2 ? 22 : 17;
+  ctx.font = `${size}px ${cssVar("--display")}`;
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  for (const item of WHEEL.filter(x => x.ring === ring)) {
+    const deg = (mid(item) + offset) % 360;
+    const hot = highlight && highlight.ring === ring && highlight.item === item;
+    ctx.save();
+    ctx.translate(C + Math.cos(rad(deg)) * radius, C + Math.sin(rad(deg)) * radius);
+    ctx.rotate(rad(deg) + Math.PI / 2);
+    ctx.fillStyle = hot ? rubric : ink;
+    ctx.fillText(label(item.text), 0, 0);
+    ctx.restore();
+  }
+}
+
+function drawCentre(ink) {
+  ctx.save();
+  ctx.translate(C, C);
+  ctx.rotate(rotation * Math.PI / 180);
+  ctx.strokeStyle = ink;
+  ctx.lineWidth = 1.6;
+  for (let k = 0; k < 8; k++) {
+    const a = k * Math.PI / 4;
+    ctx.beginPath();
+    ctx.arc(Math.cos(a) * 26, Math.sin(a) * 26, 16, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+  ctx.beginPath();
+  ctx.arc(0, 0, 9, 0, Math.PI * 2);
+  ctx.stroke();
+  for (let k = 0; k < 4; k++) {
+    const a = k * Math.PI / 2 + Math.PI / 4;
+    const x = Math.cos(a) * 150, y = Math.sin(a) * 150;
+    ctx.beginPath();
+    ctx.arc(x, y, 30, 0, Math.PI * 2);
+    ctx.stroke();
+    for (let h = -3; h <= 3; h++) {
+      const b = a + Math.PI + h * 0.16;
+      ctx.beginPath();
+      ctx.moveTo(x + Math.cos(b) * 30, y + Math.sin(b) * 30);
+      ctx.lineTo(x + Math.cos(b) * 42, y + Math.sin(b) * 42);
+      ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+
+function drawIndex(rubric) {
+  ctx.fillStyle = rubric;
+  ctx.beginPath();
+  ctx.moveTo(C, 30);
+  ctx.lineTo(C - 11, 10);
+  ctx.lineTo(C + 11, 10);
+  ctx.closePath();
+  ctx.fill();
+  ctx.strokeStyle = rubric;
+  ctx.lineWidth = 1;
+  ctx.setLineDash([3, 6]);
+  ctx.beginPath();
+  ctx.moveTo(C, 32);
+  ctx.lineTo(C, 235);
+  ctx.stroke();
+  ctx.setLineDash([]);
+}
+
+function draw() {
+  const ink = cssVar("--ink"), rubric = cssVar("--rubric");
+  ctx.clearRect(0, 0, 1000, 1000);
+  drawStars(ink);
+  drawRingLines(ink);
+  for (const ring of STATIC_RINGS) drawItems(ring, 0, ink, rubric);
+  for (const ring of TURNING_RINGS) drawItems(ring, rotation, ink, rubric);
+  drawCentre(ink);
+  drawIndex(rubric);
+}
+
+function underIndex(ring, offset) {
+  let best = null, bestGap = 999;
+  for (const item of WHEEL.filter(x => x.ring === ring)) {
+    const deg = (mid(item) + offset + 360) % 360;
+    const gap = Math.min(Math.abs(deg - INDEX_DEG), 360 - Math.abs(deg - INDEX_DEG));
+    if (gap < bestGap) { bestGap = gap; best = item; }
+  }
+  return best;
+}
+
+const words = [];
+let current = [];
+let piecesInWord = 0;
+let wordsSinceTurn = 0;
+let running = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function render() {
+  const shown = words.slice(-7).map(w => label(w)).join(" ");
+  const fresh = current.map(label).join("");
+  writtenEl.innerHTML = "";
+  writtenEl.append(document.createTextNode(shown + (shown && fresh ? " " : "")));
+  const span = document.createElement("span");
+  span.className = "fresh";
+  span.textContent = fresh;
+  writtenEl.append(span);
+}
+
+function tick() {
+  if (!running) return;
+  if (Math.abs(target - rotation) > 0.05) return;
+  const item = underIndex(4, rotation);
+  highlight = { ring: 4, item };
+  current.push(item.text);
+  piecesInWord += 1;
+  if (piecesInWord >= 2 + Math.floor(Math.random() * 2)) {
+    words.push(current.join(""));
+    current = [];
+    piecesInWord = 0;
+    wordsSinceTurn += 1;
+    if (wordsSinceTurn >= 3 + Math.floor(Math.random() * 2)) {
+      wordsSinceTurn = 0;
+      const steps = 3 + Math.floor(Math.random() * 9);
+      target = rotation + steps * STEP_DEG;
+      stateEl.textContent = `Písař pootáčí vnitřek o ${steps} míst.`;
+    } else {
+      stateEl.textContent = "Mezera mezi slovy, kolo stojí.";
+    }
+  } else {
+    target = rotation + STEP_DEG;
+    stateEl.textContent = "Další kus téhož slova, krok o jedno místo.";
+  }
+  render();
+}
+
+function frame() {
+  if (Math.abs(target - rotation) > 0.05) rotation += (target - rotation) * 0.08;
+  else rotation = target;
+  draw();
+  requestAnimationFrame(frame);
+}
+
+toggle.addEventListener("click", () => {
+  running = !running;
+  toggle.textContent = running ? "Zastavit" : "Pustit";
+  if (!running) stateEl.textContent = "Zastaveno.";
+});
+toggle.textContent = running ? "Zastavit" : "Pustit";
+if (!running) stateEl.textContent = "Pohyb je vypnutý podle nastavení systému. Pustíš ho tlačítkem.";
+
+for (let k = 0; k < 7; k++) { running = true; tick(); rotation = target; }
+running = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+toggle.textContent = running ? "Zastavit" : "Pustit";
+render();
+setInterval(tick, 1100);
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
