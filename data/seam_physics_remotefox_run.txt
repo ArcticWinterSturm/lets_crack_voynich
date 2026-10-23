@@ -1,0 +1,309 @@
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v; corpus.use_reading)
+THE SEAM FROM THE WHEEL ALONE: after the last unit X of a word the wheel stands at an item holding X; the next word
+  starts with the first unit of an item related to it. Rules new against seam_ring_place.py (test A same-ring steps,
+  test B with a key): 102 rules = source ring x input (sign / end / any) x relation (ray to another ring,
+  quarter of a ring, next / prev on the same ring for the new inputs). z of the hits on the predicted cells; nulls: the
+  touched rings dealt (200) and 19 shuffled wheels (solver_kolo.Wheel.shuffled).
+PREDICTION (written before the numbers): the check finds every planted rule (top z, 0 of 19 shuffled wheels above,
+  dealt p <= 0.01) and the G = 0 table gives about the chance count. On the manuscript at most a few rules pass the
+  dealt null at p <= 0.01 (about the chance count of 1), the strongest a ray from ring 4 (the old trace of I81) on
+  hand 1 only; no rule beats all 19 shuffled wheels on the book and the five pages both: the seam table is not
+  a fixed geometric relation of the wheel.
+
+CHECK (planted tables, size of the book's bucket hands 1-3 table, G 0.2, 3 % errors):
+  planted ring3 end  ray     ring1: z +32.3, shuffled at or above 0/19, dealt p 0.005; top rule ring3 end  ray     ring1 (z +32.3); rules at p <= 0.01: 4  ok
+  planted ring4 any  quarter ring2: z +1.4, shuffled at or above 0/19, dealt p 0.035; top rule ring3 sign ray     ring2 (z +1.8); rules at p <= 0.01: 1  FAIL
+  planted ring1 sign ray     ring2: z +57.5, shuffled at or above 0/19, dealt p 0.005; top rule ring1 sign ray     ring2 (z +57.5); rules at p <= 0.01: 4  ok
+  G = 0: rules at p <= 0.01: 0 (chance 1.0)  ok
+  CHECK FAILED
+
+################ rs_hook False ################
+
+  book bucket hands 123: 28394 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z  +9.38  hits   16388 vs   15231  shuffled >=  0/19  dealt p 0.134
+    ring4 any  quarter ring1         z  +8.27  hits   16802 vs   15764  shuffled >=  2/19  dealt p 0.229
+    ring3 any  ray     ring4         z  +7.64  hits    6437 vs    5852  shuffled >=  2/19  dealt p 0.174
+    ring2 sign quarter ring1         z  +7.55  hits   13528 vs   12678  shuffled >= 10/19  dealt p 0.567
+    ring2 end  quarter ring1         z  +7.55  hits   13528 vs   12678  shuffled >= 10/19  dealt p 0.562
+    ring2 any  quarter ring1         z  +7.55  hits   13528 vs   12678  shuffled >= 10/19  dealt p 0.488
+    ring1 end  next    ring1         z  +7.38  hits    5125 vs    4623  shuffled >=  3/19  dealt p 0.234
+    ring3 end  ray     ring4         z  +7.05  hits    5752 vs    5241  shuffled >=  3/19  dealt p 0.154
+
+  book bucket hands 23: 19799 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z  +8.91  hits   11797 vs   10867  shuffled >=  3/19  dealt p 0.214
+    ring2 sign quarter ring1         z  +8.81  hits    9527 vs    8705  shuffled >= 11/19  dealt p 0.542
+    ring2 end  quarter ring1         z  +8.81  hits    9527 vs    8705  shuffled >= 11/19  dealt p 0.557
+    ring2 any  quarter ring1         z  +8.81  hits    9527 vs    8705  shuffled >= 11/19  dealt p 0.488
+    ring4 any  quarter ring1         z  +8.20  hits   12096 vs   11228  shuffled >=  3/19  dealt p 0.269
+    ring1 end  next    ring1         z  +6.89  hits    3234 vs    2865  shuffled >=  3/19  dealt p 0.234
+    ring1 end  quarter ring1         z  +6.25  hits   12457 vs   11779  shuffled >=  4/19  dealt p 0.299
+    ring3 sign quarter ring4         z  +6.11  hits    6500 vs    6026  shuffled >=  3/19  dealt p 0.139
+
+  book bucket hands 1: 8595 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring1 end  next    ring1         z  +6.34  hits    1891 vs    1634  shuffled >=  2/19  dealt p 0.020
+    ring3 sign ray     ring2         z  +4.13  hits     197 vs     147  shuffled >=  3/19  dealt p 0.219
+    ring3 any  ray     ring4         z  +3.37  hits    1555 vs    1428  shuffled >=  5/19  dealt p 0.129
+    ring2 sign ray     ring3         z  +2.83  hits    2489 vs    2351  shuffled >=  4/19  dealt p 0.169
+    ring2 end  ray     ring3         z  +2.83  hits    2489 vs    2351  shuffled >=  4/19  dealt p 0.194
+    ring2 any  ray     ring3         z  +2.83  hits    2489 vs    2351  shuffled >=  4/19  dealt p 0.194
+    ring3 any  ray     ring2         z  +1.83  hits    1893 vs    1815  shuffled >=  5/19  dealt p 0.308
+    ring3 end  ray     ring4         z  +1.74  hits    1325 vs    1263  shuffled >=  6/19  dealt p 0.279
+
+  book written hands 123: 27211 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z  +9.50  hits   15410 vs   14275  shuffled >=  0/19  dealt p 0.119
+    ring4 any  quarter ring1         z  +9.04  hits   15750 vs   14656  shuffled >=  0/19  dealt p 0.144
+    ring2 sign quarter ring1         z  +7.40  hits   12659 vs   11853  shuffled >= 15/19  dealt p 0.552
+    ring2 end  quarter ring1         z  +7.40  hits   12659 vs   11853  shuffled >= 15/19  dealt p 0.557
+    ring2 any  quarter ring1         z  +7.40  hits   12659 vs   11853  shuffled >= 15/19  dealt p 0.468
+    ring1 end  next    ring1         z  +5.88  hits    4479 vs    4103  shuffled >=  3/19  dealt p 0.239
+    ring1 end  quarter ring1         z  +5.76  hits   16304 vs   15584  shuffled >= 12/19  dealt p 0.418
+    ring3 sign quarter ring4         z  +5.39  hits    9005 vs    8508  shuffled >=  4/19  dealt p 0.154
+
+  book clean hands 123: 26786 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z  +9.47  hits   15225 vs   14101  shuffled >=  0/19  dealt p 0.119
+    ring4 any  quarter ring1         z  +9.01  hits   15562 vs   14477  shuffled >=  0/19  dealt p 0.144
+    ring2 sign quarter ring1         z  +7.34  hits   12480 vs   11687  shuffled >= 15/19  dealt p 0.547
+    ring2 end  quarter ring1         z  +7.34  hits   12480 vs   11687  shuffled >= 15/19  dealt p 0.552
+    ring2 any  quarter ring1         z  +7.34  hits   12480 vs   11687  shuffled >= 15/19  dealt p 0.468
+    ring1 end  next    ring1         z  +6.04  hits    4431 vs    4047  shuffled >=  3/19  dealt p 0.234
+    ring1 end  quarter ring1         z  +5.82  hits   16134 vs   15411  shuffled >= 12/19  dealt p 0.403
+    ring3 end  ray     ring4         z  +5.34  hits    5223 vs    4851  shuffled >=  5/19  dealt p 0.269
+
+  book careful hands 123: 29282 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z +11.39  hits   15959 vs   14583  shuffled >=  0/19  dealt p 0.065
+    ring3 end  ray     ring4         z +10.64  hits    5275 vs    4557  shuffled >=  0/19  dealt p 0.060
+    ring4 any  quarter ring1         z  +8.86  hits   16182 vs   15094  shuffled >=  0/19  dealt p 0.184
+    ring3 sign quarter ring4         z  +7.60  hits    9210 vs    8509  shuffled >=  1/19  dealt p 0.075
+    ring3 any  ray     ring4         z  +7.55  hits    5728 vs    5185  shuffled >=  0/19  dealt p 0.104
+    ring1 end  next    ring1         z  +7.15  hits    5050 vs    4566  shuffled >=  3/19  dealt p 0.249
+    ring3 end  quarter ring4         z  +5.82  hits   13059 vs   12411  shuffled >=  1/19  dealt p 0.055
+    ring1 end  quarter ring1         z  +5.34  hits   16749 vs   16072  shuffled >= 10/19  dealt p 0.507
+
+  book loose hands 123: 29163 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 any  ray     ring4         z +11.62  hits    6402 vs    5537  shuffled >=  0/19  dealt p 0.060
+    ring3 end  ray     ring4         z +10.82  hits    5499 vs    4753  shuffled >=  0/19  dealt p 0.040
+    ring4 end  quarter ring1         z  +9.60  hits   16331 vs   15150  shuffled >=  1/19  dealt p 0.134
+    ring3 sign ray     ring4         z  +8.98  hits    3624 vs    3122  shuffled >=  0/19  dealt p 0.164
+    ring4 any  quarter ring1         z  +8.41  hits   16885 vs   15827  shuffled >=  0/19  dealt p 0.204
+    ring3 sign quarter ring4         z  +7.98  hits    8982 vs    8256  shuffled >=  1/19  dealt p 0.040
+    ring2 sign quarter ring1         z  +6.57  hits   13738 vs   12990  shuffled >= 10/19  dealt p 0.567
+    ring2 end  quarter ring1         z  +6.57  hits   13738 vs   12990  shuffled >= 10/19  dealt p 0.577
+
+  book standing hands 123: 28413 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z  +9.78  hits   16030 vs   14839  shuffled >=  0/19  dealt p 0.139
+    ring4 any  quarter ring1         z  +8.67  hits   16371 vs   15298  shuffled >=  0/19  dealt p 0.199
+    ring2 sign quarter ring1         z  +7.15  hits   13072 vs   12280  shuffled >= 12/19  dealt p 0.572
+    ring2 end  quarter ring1         z  +7.15  hits   13072 vs   12280  shuffled >= 12/19  dealt p 0.582
+    ring2 any  quarter ring1         z  +7.15  hits   13072 vs   12280  shuffled >= 12/19  dealt p 0.522
+    ring3 end  ray     ring4         z  +7.04  hits    5433 vs    4939  shuffled >=  3/19  dealt p 0.154
+    ring3 any  ray     ring4         z  +6.96  hits    5948 vs    5435  shuffled >=  4/19  dealt p 0.184
+    ring3 sign quarter ring4         z  +6.48  hits    9184 vs    8583  shuffled >=  3/19  dealt p 0.114
+
+  five pages written: 1056 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 any  ray     ring4         z  +2.02  hits     240 vs     211  shuffled >=  1/19  dealt p 0.075
+    ring3 end  ray     ring4         z  +1.84  hits     219 vs     194  shuffled >=  2/19  dealt p 0.109
+    ring2 sign quarter ring1         z  +1.67  hits     457 vs     423  shuffled >=  9/19  dealt p 0.473
+    ring2 end  quarter ring1         z  +1.67  hits     457 vs     423  shuffled >=  9/19  dealt p 0.458
+    ring2 any  quarter ring1         z  +1.67  hits     457 vs     423  shuffled >=  9/19  dealt p 0.373
+    ring3 sign quarter ring4         z  +1.54  hits     348 vs     320  shuffled >=  2/19  dealt p 0.129
+    ring4 end  quarter ring1         z  +1.43  hits     599 vs     566  shuffled >=  2/19  dealt p 0.234
+    ring4 any  quarter ring1         z  +1.39  hits     608 vs     575  shuffled >=  3/19  dealt p 0.299
+
+  five pages clean: 1042 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 any  ray     ring4         z  +1.90  hits     235 vs     207  shuffled >=  2/19  dealt p 0.090
+    ring3 end  ray     ring4         z  +1.70  hits     214 vs     191  shuffled >=  2/19  dealt p 0.124
+    ring2 sign quarter ring1         z  +1.63  hits     454 vs     421  shuffled >= 10/19  dealt p 0.453
+    ring2 end  quarter ring1         z  +1.63  hits     454 vs     421  shuffled >= 10/19  dealt p 0.453
+    ring2 any  quarter ring1         z  +1.63  hits     454 vs     421  shuffled >= 10/19  dealt p 0.368
+    ring3 sign quarter ring4         z  +1.46  hits     344 vs     318  shuffled >=  2/19  dealt p 0.119
+    ring4 end  quarter ring1         z  +1.35  hits     591 vs     559  shuffled >=  2/19  dealt p 0.269
+    ring4 any  quarter ring1         z  +1.32  hits     600 vs     569  shuffled >=  3/19  dealt p 0.323
+
+  five pages careful: 1237 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 end  ray     ring4         z  +3.11  hits     236 vs     192  shuffled >=  0/19  dealt p 0.030
+    ring3 any  ray     ring4         z  +2.80  hits     259 vs     218  shuffled >=  0/19  dealt p 0.035
+    ring3 sign quarter ring4         z  +2.29  hits     389 vs     346  shuffled >=  0/19  dealt p 0.035
+    ring3 sign ray     ring4         z  +2.27  hits     145 vs     120  shuffled >=  1/19  dealt p 0.119
+    ring1 end  next    ring1         z  +2.02  hits     275 vs     243  shuffled >=  6/19  dealt p 0.234
+    ring4 end  quarter ring1         z  +1.76  hits     674 vs     630  shuffled >=  1/19  dealt p 0.179
+    ring3 end  quarter ring4         z  +1.70  hits     608 vs     567  shuffled >=  1/19  dealt p 0.035
+    ring4 end  next    ring4         z  +1.58  hits     277 vs     252  shuffled >=  3/19  dealt p 0.154
+
+  five pages loose: 1218 pairs; rules at dealt p <= 0.01: 1 (chance 1.0); of them above all 19 shuffled wheels: 1
+    ring3 end  ray     ring4         z  +3.37  hits     251 vs     203  shuffled >=  0/19  dealt p 0.045
+    ring3 any  ray     ring4         z  +3.29  hits     293 vs     242  shuffled >=  0/19  dealt p 0.040
+    ring3 sign ray     ring4         z  +3.23  hits     151 vs     116  shuffled >=  0/19  dealt p 0.114
+    ring3 sign quarter ring4         z  +2.22  hits     369 vs     328  shuffled >=  0/19  dealt p 0.030
+    ring4 any  ray     ring1         z  +2.05  hits     401 vs     362  shuffled >=  0/19  dealt p 0.060
+    ring3 end  quarter ring4         z  +1.75  hits     599 vs     557  shuffled >=  0/19  dealt p 0.010
+    ring2 sign quarter ring1         z  +1.53  hits     547 vs     512  shuffled >=  9/19  dealt p 0.512
+    ring2 end  quarter ring1         z  +1.53  hits     547 vs     512  shuffled >=  9/19  dealt p 0.478
+
+  five pages standing: 1161 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 any  ray     ring4         z  +2.43  hits     257 vs     221  shuffled >=  0/19  dealt p 0.050
+    ring3 end  ray     ring4         z  +2.12  hits     230 vs     200  shuffled >=  1/19  dealt p 0.090
+    ring3 sign ray     ring4         z  +1.75  hits     142 vs     123  shuffled >=  1/19  dealt p 0.144
+    ring3 sign quarter ring4         z  +1.67  hits     357 vs     327  shuffled >=  1/19  dealt p 0.080
+    ring2 sign quarter ring1         z  +1.50  hits     481 vs     449  shuffled >=  7/19  dealt p 0.463
+    ring2 end  quarter ring1         z  +1.50  hits     481 vs     449  shuffled >=  7/19  dealt p 0.502
+    ring2 any  quarter ring1         z  +1.50  hits     481 vs     449  shuffled >=  7/19  dealt p 0.403
+    ring3 end  quarter ring4         z  +1.46  hits     578 vs     543  shuffled >=  1/19  dealt p 0.015
+
+  five pages bucket: 1153 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 any  ray     ring4         z  +2.27  hits     270 vs     235  shuffled >=  0/19  dealt p 0.060
+    ring3 end  ray     ring4         z  +1.95  hits     239 vs     210  shuffled >=  1/19  dealt p 0.114
+    ring1 end  next    ring1         z  +1.85  hits     263 vs     234  shuffled >=  3/19  dealt p 0.199
+    ring3 sign ray     ring4         z  +1.70  hits     146 vs     126  shuffled >=  2/19  dealt p 0.199
+    ring3 sign quarter ring4         z  +1.57  hits     370 vs     341  shuffled >=  1/19  dealt p 0.104
+    ring2 sign quarter ring1         z  +1.49  hits     495 vs     463  shuffled >=  8/19  dealt p 0.478
+    ring2 end  quarter ring1         z  +1.49  hits     495 vs     463  shuffled >=  8/19  dealt p 0.512
+    ring2 any  quarter ring1         z  +1.49  hits     495 vs     463  shuffled >=  8/19  dealt p 0.468
+
+  rules at dealt p <= 0.01 AND above all 19 shuffled wheels, and on which texts (14 texts):
+    ring3 end  quarter ring4          1: five pages loose
+
+################ rs_hook True ################
+
+  book bucket hands 123: 28394 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z  +9.34  hits   16372 vs   15219  shuffled >=  1/19  dealt p 0.109
+    ring2 sign quarter ring1         z  +8.87  hits   13196 vs   12216  shuffled >= 10/19  dealt p 0.572
+    ring2 end  quarter ring1         z  +8.87  hits   13196 vs   12216  shuffled >= 10/19  dealt p 0.562
+    ring2 any  quarter ring1         z  +8.87  hits   13196 vs   12216  shuffled >= 10/19  dealt p 0.488
+    ring4 any  quarter ring1         z  +7.62  hits   16817 vs   15858  shuffled >=  3/19  dealt p 0.274
+    ring3 any  ray     ring4         z  +7.57  hits    6574 vs    5989  shuffled >=  3/19  dealt p 0.174
+    ring3 end  ray     ring4         z  +7.52  hits    5768 vs    5225  shuffled >=  3/19  dealt p 0.134
+    ring1 end  next    ring1         z  +6.56  hits    5048 vs    4602  shuffled >=  3/19  dealt p 0.234
+
+  book bucket hands 23: 19799 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring2 sign quarter ring1         z  +9.58  hits    9404 vs    8520  shuffled >= 11/19  dealt p 0.542
+    ring2 end  quarter ring1         z  +9.58  hits    9404 vs    8520  shuffled >= 11/19  dealt p 0.562
+    ring2 any  quarter ring1         z  +9.58  hits    9404 vs    8520  shuffled >= 11/19  dealt p 0.488
+    ring4 end  quarter ring1         z  +8.85  hits   11790 vs   10868  shuffled >=  3/19  dealt p 0.219
+    ring4 any  quarter ring1         z  +7.76  hits   12100 vs   11277  shuffled >=  4/19  dealt p 0.303
+    ring1 end  next    ring1         z  +6.68  hits    3248 vs    2889  shuffled >=  3/19  dealt p 0.234
+    ring1 end  quarter ring1         z  +6.60  hits   12447 vs   11732  shuffled >=  3/19  dealt p 0.224
+    ring3 end  ray     ring4         z  +6.58  hits    4464 vs    4045  shuffled >=  5/19  dealt p 0.199
+
+  book bucket hands 1: 8595 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring1 end  next    ring1         z  +5.59  hits    1800 vs    1578  shuffled >=  2/19  dealt p 0.020
+    ring3 sign ray     ring2         z  +4.13  hits     197 vs     147  shuffled >=  3/19  dealt p 0.144
+    ring3 any  ray     ring4         z  +3.70  hits    1605 vs    1464  shuffled >=  4/19  dealt p 0.090
+    ring2 sign ray     ring3         z  +3.08  hits    2275 vs    2133  shuffled >=  4/19  dealt p 0.134
+    ring2 end  ray     ring3         z  +3.08  hits    2275 vs    2133  shuffled >=  4/19  dealt p 0.179
+    ring2 any  ray     ring3         z  +3.08  hits    2275 vs    2133  shuffled >=  4/19  dealt p 0.199
+    ring3 end  ray     ring4         z  +2.40  hits    1305 vs    1221  shuffled >=  6/19  dealt p 0.234
+    ring2 sign quarter ring1         z  +2.16  hits    3792 vs    3661  shuffled >= 10/19  dealt p 0.532
+
+  book written hands 123: 27211 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z  +9.46  hits   15397 vs   14267  shuffled >=  0/19  dealt p 0.095
+    ring2 sign quarter ring1         z  +8.56  hits   12356 vs   11440  shuffled >= 15/19  dealt p 0.552
+    ring2 end  quarter ring1         z  +8.56  hits   12356 vs   11440  shuffled >= 15/19  dealt p 0.562
+    ring2 any  quarter ring1         z  +8.56  hits   12356 vs   11440  shuffled >= 15/19  dealt p 0.468
+    ring4 any  quarter ring1         z  +8.39  hits   15769 vs   14751  shuffled >=  2/19  dealt p 0.204
+    ring1 end  quarter ring1         z  +6.35  hits   16274 vs   15483  shuffled >=  7/19  dealt p 0.269
+    ring3 end  ray     ring4         z  +5.66  hits    5290 vs    4895  shuffled >=  5/19  dealt p 0.219
+    ring1 end  next    ring1         z  +5.30  hits    4442 vs    4103  shuffled >=  3/19  dealt p 0.239
+
+  book clean hands 123: 26786 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z  +9.43  hits   15213 vs   14093  shuffled >=  0/19  dealt p 0.095
+    ring2 sign quarter ring1         z  +8.51  hits   12179 vs   11276  shuffled >= 15/19  dealt p 0.547
+    ring2 end  quarter ring1         z  +8.51  hits   12179 vs   11276  shuffled >= 15/19  dealt p 0.557
+    ring2 any  quarter ring1         z  +8.51  hits   12179 vs   11276  shuffled >= 15/19  dealt p 0.468
+    ring4 any  quarter ring1         z  +8.36  hits   15581 vs   14573  shuffled >=  2/19  dealt p 0.209
+    ring1 end  quarter ring1         z  +6.41  hits   16104 vs   15310  shuffled >=  7/19  dealt p 0.264
+    ring3 end  ray     ring4         z  +5.63  hits    5232 vs    4841  shuffled >=  6/19  dealt p 0.214
+    ring1 end  next    ring1         z  +5.46  hits    4393 vs    4046  shuffled >=  3/19  dealt p 0.239
+
+  book careful hands 123: 29282 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z +11.45  hits   15946 vs   14564  shuffled >=  0/19  dealt p 0.055
+    ring3 end  ray     ring4         z +11.20  hits    5284 vs    4530  shuffled >=  0/19  dealt p 0.035
+    ring4 any  quarter ring1         z  +8.21  hits   16202 vs   15190  shuffled >=  1/19  dealt p 0.219
+    ring3 any  ray     ring4         z  +7.91  hits    5901 vs    5324  shuffled >=  0/19  dealt p 0.080
+    ring3 sign quarter ring4         z  +7.19  hits    9484 vs    8808  shuffled >=  2/19  dealt p 0.080
+    ring1 end  next    ring1         z  +6.73  hits    4936 vs    4485  shuffled >=  3/19  dealt p 0.249
+    ring3 end  quarter ring4         z  +6.43  hits   13523 vs   12796  shuffled >=  1/19  dealt p 0.045
+    ring2 sign quarter ring1         z  +6.41  hits   12561 vs   11863  shuffled >= 18/19  dealt p 0.557
+
+  book loose hands 123: 29163 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 any  ray     ring4         z +12.10  hits    6570 vs    5660  shuffled >=  0/19  dealt p 0.045
+    ring3 end  ray     ring4         z +11.44  hits    5498 vs    4713  shuffled >=  0/19  dealt p 0.045
+    ring4 end  quarter ring1         z  +9.66  hits   16317 vs   15129  shuffled >=  2/19  dealt p 0.134
+    ring3 sign ray     ring4         z  +9.03  hits    3602 vs    3100  shuffled >=  0/19  dealt p 0.159
+    ring2 sign quarter ring1         z  +7.97  hits   13397 vs   12506  shuffled >= 10/19  dealt p 0.567
+    ring2 end  quarter ring1         z  +7.97  hits   13397 vs   12506  shuffled >= 10/19  dealt p 0.582
+    ring2 any  quarter ring1         z  +7.97  hits   13397 vs   12506  shuffled >= 10/19  dealt p 0.517
+    ring4 any  quarter ring1         z  +7.81  hits   16903 vs   15918  shuffled >=  3/19  dealt p 0.249
+
+  book standing hands 123: 28413 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring4 end  quarter ring1         z  +9.77  hits   16017 vs   14828  shuffled >=  0/19  dealt p 0.119
+    ring2 sign quarter ring1         z  +8.44  hits   12742 vs   11823  shuffled >= 12/19  dealt p 0.582
+    ring2 end  quarter ring1         z  +8.44  hits   12742 vs   11823  shuffled >= 12/19  dealt p 0.582
+    ring2 any  quarter ring1         z  +8.44  hits   12742 vs   11823  shuffled >= 12/19  dealt p 0.527
+    ring4 any  quarter ring1         z  +8.02  hits   16390 vs   15396  shuffled >=  2/19  dealt p 0.249
+    ring3 end  ray     ring4         z  +7.35  hits    5436 vs    4920  shuffled >=  2/19  dealt p 0.119
+    ring3 any  ray     ring4         z  +7.06  hits    6100 vs    5572  shuffled >=  4/19  dealt p 0.179
+    ring3 sign ray     ring2         z  +5.96  hits     453 vs     343  shuffled >=  5/19  dealt p 0.259
+
+  five pages written: 1056 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 end  ray     ring4         z  +2.11  hits     223 vs     193  shuffled >=  1/19  dealt p 0.050
+    ring3 any  ray     ring4         z  +1.99  hits     244 vs     215  shuffled >=  2/19  dealt p 0.055
+    ring2 sign quarter ring1         z  +1.91  hits     449 vs     410  shuffled >= 10/19  dealt p 0.468
+    ring2 end  quarter ring1         z  +1.91  hits     449 vs     410  shuffled >= 10/19  dealt p 0.453
+    ring2 any  quarter ring1         z  +1.91  hits     449 vs     410  shuffled >= 10/19  dealt p 0.373
+    ring4 end  quarter ring1         z  +1.45  hits     599 vs     565  shuffled >=  3/19  dealt p 0.234
+    ring3 sign quarter ring4         z  +1.39  hits     354 vs     329  shuffled >=  4/19  dealt p 0.159
+    ring3 sign ray     ring4         z  +1.29  hits     140 vs     126  shuffled >=  5/19  dealt p 0.189
+
+  five pages clean: 1042 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 end  ray     ring4         z  +2.01  hits     218 vs     190  shuffled >=  2/19  dealt p 0.050
+    ring3 any  ray     ring4         z  +1.91  hits     239 vs     212  shuffled >=  2/19  dealt p 0.065
+    ring2 sign quarter ring1         z  +1.90  hits     446 vs     408  shuffled >= 10/19  dealt p 0.453
+    ring2 end  quarter ring1         z  +1.90  hits     446 vs     408  shuffled >= 10/19  dealt p 0.443
+    ring2 any  quarter ring1         z  +1.90  hits     446 vs     408  shuffled >= 10/19  dealt p 0.378
+    ring4 end  quarter ring1         z  +1.38  hits     591 vs     559  shuffled >=  3/19  dealt p 0.264
+    ring3 sign quarter ring4         z  +1.31  hits     350 vs     326  shuffled >=  4/19  dealt p 0.154
+    ring3 end  quarter ring4         z  +1.26  hits     538 vs     509  shuffled >=  1/19  dealt p 0.055
+
+  five pages careful: 1237 pairs; rules at dealt p <= 0.01: 1 (chance 1.0); of them above all 19 shuffled wheels: 1
+    ring3 end  ray     ring4         z  +3.70  hits     244 vs     193  shuffled >=  0/19  dealt p 0.005
+    ring3 any  ray     ring4         z  +2.99  hits     269 vs     224  shuffled >=  0/19  dealt p 0.025
+    ring3 sign ray     ring4         z  +2.59  hits     149 vs     121  shuffled >=  0/19  dealt p 0.095
+    ring3 sign quarter ring4         z  +1.97  hits     396 vs     359  shuffled >=  1/19  dealt p 0.060
+    ring1 end  next    ring1         z  +1.94  hits     273 vs     242  shuffled >=  6/19  dealt p 0.224
+    ring3 end  quarter ring4         z  +1.84  hits     629 vs     585  shuffled >=  1/19  dealt p 0.030
+    ring4 end  quarter ring1         z  +1.78  hits     674 vs     630  shuffled >=  1/19  dealt p 0.159
+    ring2 sign quarter ring1         z  +1.49  hits     492 vs     460  shuffled >= 16/19  dealt p 0.468
+
+  five pages loose: 1218 pairs; rules at dealt p <= 0.01: 1 (chance 1.0); of them above all 19 shuffled wheels: 1
+    ring3 end  ray     ring4         z  +3.90  hits     258 vs     202  shuffled >=  0/19  dealt p 0.025
+    ring3 sign ray     ring4         z  +3.50  hits     154 vs     116  shuffled >=  0/19  dealt p 0.114
+    ring3 any  ray     ring4         z  +3.43  hits     301 vs     247  shuffled >=  0/19  dealt p 0.030
+    ring2 sign quarter ring1         z  +1.96  hits     538 vs     494  shuffled >=  9/19  dealt p 0.507
+    ring2 end  quarter ring1         z  +1.96  hits     538 vs     494  shuffled >=  9/19  dealt p 0.488
+    ring2 any  quarter ring1         z  +1.96  hits     538 vs     494  shuffled >=  9/19  dealt p 0.448
+    ring3 sign quarter ring4         z  +1.90  hits     375 vs     340  shuffled >=  1/19  dealt p 0.050
+    ring3 end  quarter ring4         z  +1.87  hits     617 vs     572  shuffled >=  0/19  dealt p 0.005
+
+  five pages standing: 1161 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 end  ray     ring4         z  +2.46  hits     234 vs     199  shuffled >=  0/19  dealt p 0.055
+    ring3 any  ray     ring4         z  +2.39  hits     262 vs     226  shuffled >=  0/19  dealt p 0.050
+    ring3 sign ray     ring4         z  +2.04  hits     145 vs     123  shuffled >=  1/19  dealt p 0.124
+    ring2 sign quarter ring1         z  +1.85  hits     472 vs     434  shuffled >=  8/19  dealt p 0.463
+    ring2 end  quarter ring1         z  +1.85  hits     472 vs     434  shuffled >=  8/19  dealt p 0.498
+    ring2 any  quarter ring1         z  +1.85  hits     472 vs     434  shuffled >=  8/19  dealt p 0.413
+    ring3 end  quarter ring4         z  +1.55  hits     594 vs     557  shuffled >=  1/19  dealt p 0.020
+    ring3 sign quarter ring4         z  +1.41  hits     363 vs     337  shuffled >=  4/19  dealt p 0.100
+
+  five pages bucket: 1153 pairs; rules at dealt p <= 0.01: 0 (chance 1.0); of them above all 19 shuffled wheels: 0
+    ring3 end  ray     ring4         z  +2.36  hits     244 vs     210  shuffled >=  0/19  dealt p 0.045
+    ring3 any  ray     ring4         z  +2.27  hits     276 vs     241  shuffled >=  0/19  dealt p 0.060
+    ring3 sign ray     ring4         z  +2.08  hits     150 vs     127  shuffled >=  1/19  dealt p 0.124
+    ring2 sign quarter ring1         z  +1.82  hits     485 vs     447  shuffled >=  9/19  dealt p 0.483
+    ring2 end  quarter ring1         z  +1.82  hits     485 vs     447  shuffled >=  9/19  dealt p 0.522
+    ring2 any  quarter ring1         z  +1.82  hits     485 vs     447  shuffled >=  9/19  dealt p 0.478
+    ring1 end  next    ring1         z  +1.53  hits     257 vs     233  shuffled >=  4/19  dealt p 0.229
+    ring3 sign quarter ring4         z  +1.33  hits     378 vs     353  shuffled >=  5/19  dealt p 0.149
+
+  rules at dealt p <= 0.01 AND above all 19 shuffled wheels, and on which texts (14 texts):
+    ring3 end  ray     ring4          1: five pages careful
+    ring3 end  quarter ring4          1: five pages loose

@@ -1,0 +1,159 @@
+Five pages, RemoteFox's readings: 1364 words in 205 lines; hands f66r 5, f49v 1, f58r 3, f85r1 2, f85r2 2
+bench {ee} on the five pages: 418 (in A units: 6162 units)
+
+=== Part 3: CHECK of the wheel measure (predicted: the true reading has the highest gain in units/piece in >= 80 % of plants)
+  truth A rep 0 (1, 3, 4) half2 : A gain +0.091 z   5.5 writ 99%  B gain +0.081 z   2.8 writ 99%  C gain +0.107 z   3.9 writ 99%   -> top C
+  truth A rep 1 (1, 3) first2: A gain +0.083 z   2.7 writ 99%  B gain +0.120 z   2.4 writ 99%  C gain +0.040 z   1.0 writ 99%   -> top B
+  truth A rep 2 (3, 4) first2: A gain -0.040 z  -3.0 writ 99%  B gain -0.022 z  -1.7 writ 99%  C gain -0.040 z  -2.4 writ 99%   -> top B
+  truth A rep 3 (1, 3) half2 : A gain +0.165 z   6.0 writ 98%  B gain +0.177 z   7.1 writ 98%  C gain +0.165 z   6.3 writ 98%   -> top B
+  truth A rep 4 (1, 3, 4) first2: A gain +0.036 z   1.2 writ 99%  B gain +0.041 z   1.4 writ 99%  C gain +0.026 z   0.8 writ 99%   -> top B
+  truth A rep 5 (1, 3) first2: A gain +0.127 z   2.2 writ 99%  B gain +0.119 z   2.8 writ 99%  C gain +0.056 z   1.0 writ 99%   -> top A
+  truth B rep 0 (1, 3) half2 : A gain +0.105 z   3.3 writ 98%  B gain +0.130 z   3.6 writ 98%  C gain +0.125 z   5.3 writ 98%   -> top B
+  truth B rep 1 (1, 3, 4) whole : A gain +0.445 z  10.5 writ 99%  B gain +0.602 z  15.2 writ 99%  C gain +0.371 z   6.9 writ 99%   -> top B
+  truth B rep 2 (1, 3) whole : A gain +0.566 z  15.5 writ 98%  B gain +0.731 z  14.9 writ 98%  C gain +0.408 z   7.0 writ 98%   -> top B
+  truth B rep 3 (1, 3) half2 : A gain +0.150 z   3.7 writ 98%  B gain +0.177 z   6.4 writ 98%  C gain +0.218 z   5.5 writ 98%   -> top C
+  truth B rep 4 (1, 3) first2: A gain +0.125 z   2.3 writ 99%  B gain +0.141 z   3.0 writ 99%  C gain +0.077 z   1.9 writ 99%   -> top B
+  truth B rep 5 (1, 3) whole : A gain +0.565 z  11.3 writ 98%  B gain +0.715 z  13.4 writ 98%  C gain +0.392 z   8.9 writ 98%   -> top B
+  truth C rep 0 (3, 4) half1 : A gain +0.015 z   0.6 writ 97%  B gain -0.005 z  -0.2 writ 97%  C gain +0.046 z   1.9 writ 97%   -> top C
+  truth C rep 1 (1, 3) last2 : A gain +0.152 z   3.5 writ 98%  B gain +0.128 z   2.7 writ 98%  C gain +0.182 z   3.6 writ 98%   -> top C
+  truth C rep 2 (3, 4) whole : A gain +0.326 z  11.0 writ 98%  B gain +0.320 z  12.4 writ 98%  C gain +0.352 z   8.0 writ 98%   -> top C
+  truth C rep 3 (1, 3) whole : A gain +0.715 z  22.4 writ 97%  B gain +0.656 z  15.0 writ 97%  C gain +0.734 z  13.0 writ 97%   -> top C
+  truth C rep 4 (1, 3, 4) whole : A gain +0.344 z  13.1 writ 97%  B gain +0.338 z  16.7 writ 97%  C gain +0.400 z  15.1 writ 97%   -> top C
+  truth C rep 5 (3, 4) last2 : A gain -0.012 z  -0.5 writ 98%  B gain -0.005 z  -0.2 writ 98%  C gain -0.010 z  -0.5 writ 98%   -> top B
+  truth A: top A 1, B 4, C 1
+  truth B: top B 5, C 1
+  truth C: top B 1, C 5
+  true reading on top in 11 of 18 plants (61%)
+
+=== Part 1: WHEEL, five pages (D = A in values)
+  reading         writable  standalone  units/piece    null    gain      z   bench standalone on wheel / bench inside items
+  A                  94.9%       92.2%        2.316   1.989  +0.327    4.5   0 / 6 items
+  B                  94.9%       91.2%        2.082   1.784  +0.298    4.7   5 / 6 items
+  C                  90.4%       81.6%        1.806   1.526  +0.280    4.8   0 / 6 items
+  A cth=Xee          94.9%       92.2%        2.309   1.985  +0.324    4.9   0 / 6 items
+  A cth=eXe          94.9%       92.2%        2.293   1.966  +0.327    5.3   0 / 6 items
+  A cth=eeX          94.9%       92.2%        2.291   1.982  +0.309    5.4   0 / 6 items
+  A cth=Xe           94.9%       92.1%        2.290   1.949  +0.341    6.7   0 / 6 items
+  A cth=eX           94.9%       92.1%        2.285   1.952  +0.333    4.8   0 / 6 items
+  A cth=own          90.4%       91.0%        2.275   1.944  +0.331    4.5   0 / 6 items
+  A sh=Xee           94.9%       92.2%        2.290   1.891  +0.399    5.5   0 / 6 items
+  A sh=eXe           94.9%       92.2%        2.256   1.930  +0.326    4.8   0 / 6 items
+  A sh=eeX           94.9%       92.2%        2.227   1.915  +0.312    4.7   0 / 6 items
+  A sh=Xe            94.9%       91.9%        2.184   1.838  +0.346    6.2   0 / 6 items
+  A sh=eX            94.9%       91.9%        2.157   1.851  +0.305    4.8   0 / 6 items
+  A sh=own           94.9%       91.7%        2.064   1.719  +0.345    6.9   0 / 6 items
+
+  check FAILED
+
+=== Part 2: TEXT, five pages, canonical (first) reading per word
+  reading        merged tok merged typ  seam exc      z  build exc      z   ring 3 rows (count of e)
+  A                    6.3%       6.1%     0.116    9.1      0.200  243.2   3 3 2 2 1 0 | 3 3 2 2 1 0
+  B                    9.2%       7.8%     0.115    8.8      0.194  217.2   2 2 2 2 1 0 | 2 2 2 1 1 0
+  C                    0.0%       0.0%     0.118    6.8      0.196  192.0   1 1 2 2 1 0 | 1 1 2 0 1 0
+  A cth=Xee            6.3%       6.1%     0.114    8.4      0.201  241.7   3 3 2 2 1 0 | 3 3 2 2 1 0
+  A cth=eXe            5.4%       5.2%     0.120    7.6      0.199  186.6   3 3 2 2 1 0 | 3 3 2 2 1 0
+  A cth=eeX            5.4%       5.1%     0.119    8.0      0.200  244.1   3 3 2 2 1 0 | 3 3 2 2 1 0
+  A cth=Xe             6.9%       6.9%     0.117    7.7      0.199  195.9   3 3 2 2 1 0 | 3 3 2 2 1 0
+  A cth=eX             6.0%       5.3%     0.123    8.6      0.199  242.8   3 3 2 2 1 0 | 3 3 2 2 1 0
+  A cth=own            4.8%       4.3%     0.120    7.7      0.197  196.5   3 3 2 2 1 0 | 3 3 2 2 1 0
+  A sh=Xee             6.3%       6.1%     0.116    8.3      0.201  241.0   3 3 2 2 1 0 | 3 3 2 2 1 0
+  A sh=eXe             6.0%       5.9%     0.120    7.6      0.196  198.8   3 3 2 2 1 0 | 3 3 2 2 1 0
+  A sh=eeX             6.0%       5.9%     0.120    9.0      0.197  274.9   3 3 2 2 1 0 | 3 3 2 2 1 0
+  A sh=Xe              7.2%       6.1%     0.115    7.3      0.197  195.2   3 2 2 2 1 0 | 3 3 2 2 1 0
+  A sh=eX              6.0%       5.9%     0.120    8.2      0.192  228.6   3 2 2 2 1 0 | 3 3 2 2 1 0
+  A sh=own             6.0%       5.9%     0.114    8.4      0.194  206.3   3 1 2 2 1 0 | 3 3 2 2 1 0
+
+=== Example: three words of f66r with a bench, in every reading, and the pieces the wheel writes them with
+  op{ee}edy
+     A: o p e e e d y          o<soeos> + pe<pchchy> + eedy<dshdy>
+     B: o p e e d y            o<soeos> + pe<pchchy> + edy<dshdy>
+     C: o p ch e d y           op<opaiin> + che<soefchees> + dy<dshdy>
+  {ee}ap
+     A: e e a p                ee<okees> + a<a> + p<pchchy>
+     B: e a p                  e<soeos> + a<a> + p<pchchy>
+     C: ch a p                 ch<soefchees> + a<a> + p<pchchy>
+  {ee}ef{ee}y
+     A: e e e f e e y          ee<okees> + ef<soefchees> + eey<pchchy>
+     B: e e f e y              e<soeos> + ef<soefchees> + ey<okey>
+     C: ch e f ch y            ch<soefchees> + ef<soefchees> + chy<pchchy>
+
+=== Part 4: WHERE THE BENCH STANDS in a run of e (book ZL paragraph text 34863 words as context; five pages)
+  book: C 5283, e 5235, Ce 3958, ee 3261, Cee 693, eee 330, eC 70, eCe 31, Ceee 24, eeC 24, CC 11, CeC 7
+    bench at the start of a run 9981, bench later in a run 158 (C=bench; eC, CC, eCe ...): ratio 63 : 1
+    model A: joining probability by value 2: 0.62 (8544)  3: 0.92 (4288)  4: 0.99 (723);  G = 1928 on 2 df
+    model B: joining probability by value 1: 0.50 (10518)  2: 0.55 (7219)  3: 0.68 (1023)  4: 0.80 (30);  G = 143 on 3 df
+  five pages: C 259, e 228, Ce 131, ee 80, Cee 21, eee 7, eC 4, Ceee 1, eCC 1
+    bench at the start of a run 412, bench later in a run 5 (C=bench; eC, CC, eCe ...): ratio 82 : 1
+    model A: joining probability by value 2: 0.76 (339)  3: 0.95 (138)  4: 1.00 (22);  G = 36 on 2 df
+    model B: joining probability by value 1: 0.53 (487)  2: 0.62 (211)  3: 0.75 (28)  4: 1.00 (1);  G = 10 on 3 df
+
+  candidate scribe's rule 'after a gallows apart, elsewhere joined': joined share of runs of value >= 2 (A) by the glyph before, per hand (book)
+    hand 1: # 99%/2061  k 60%/767  t 86%/550  p 99%/148  f 100%/35  G: 3%/36  S 4%/83  l 87%/60  o 53%/137  d 88%/185  y 98%/103
+    hand 2: # 99%/1392  k 22%/798  t 46%/350  p 99%/197  f 98%/59  S 0%/205  l 99%/290  o 36%/56  d 78%/79  y 100%/37
+    hand 3: # 99%/1887  k 21%/1341  t 39%/580  p 99%/319  f 96%/70  S 3%/189  l 94%/265  o 30%/126  d 65%/77  y 100%/79
+    hand 4: # 100%/80  k 33%/43  t 55%/22
+    hand 5: # 99%/139  k 27%/81  t 50%/44  p 100%/22
+    hand ?: # 100%/113  k 46%/59  t 73%/33
+    five pages: # 100%/228  k 47%/77  t 75%/63  p 100%/31  f 100%/11  G: 0%/1  S 6%/16  l 79%/19  o 69%/13  d 72%/18  y 100%/3
+
+=== Part 5: DOES THE CHOICE OF SHAPE CARRY STATE (E)
+
+  book, A/D/E pairing: bench-led run vs e e... (value >= 2 in A): 13555 runs, bench-led 73%
+    factor                       held-out acc   base  excess info      z
+    glyph after the run                 90.2%  89.9%         5.7%   12.9
+    place in word                       89.9%  89.9%         0.2%    2.2
+    word place in line                  89.5%  89.9%         1.0%    2.6
+    first line of paragraph             89.7%  89.9%         0.5%    3.1
+    seam (last glyph before)            89.5%  89.9%         2.3%    5.1
+    hand                                89.9%  89.9%         0.0%    0.0
+    page                                89.9%  89.9%        16.7%   28.5
+    words since last run                89.8%  89.9%         1.1%    3.2
+    previous choice on line             90.0%  89.9%         3.3%   13.3
+
+  book, B pairing: bench+e vs e e (value 2 in B): 7219 runs, bench-led 55%
+    factor                       held-out acc   base  excess info      z
+    glyph after the run                 89.0%  89.2%         2.6%    5.7
+    place in word                       89.2%  89.2%         0.1%    1.2
+    word place in line                  88.8%  89.2%         1.4%    3.1
+    first line of paragraph             89.1%  89.2%        -0.1%   -0.3
+    seam (last glyph before)            88.7%  89.2%         2.6%    4.5
+    hand                                89.2%  89.2%         0.0%    0.0
+    page                                89.2%  89.2%        12.1%   15.5
+    words since last run                88.6%  89.2%         2.1%    5.1
+    previous choice on line             89.0%  89.2%         2.6%    8.3
+
+  CHECK on book places (A pairing), strength FOLLOW 0.5: z of each state factor (must find: s1 seam, s2 word place, s3 page; r nothing)
+    r random       word place in line -0.8  first line of paragraph -0.1  seam 1.4  hand 0.0  page 0.8  words since last run 0.5  previous choice on line 0.4
+    s1 seam        word place in line 33.5  first line of paragraph 0.5  seam 103.4  hand 0.0  page 1.7  words since last run 24.7  previous choice on line 24.4
+    s2 word place  word place in line 185.2  first line of paragraph 0.7  seam 14.3  hand 0.0  page -0.8  words since last run 10.2  previous choice on line 9.5
+    s3 page        word place in line -1.1  first line of paragraph -0.5  seam 0.4  hand 0.0  page 22.8  words since last run -1.7  previous choice on line -0.0
+
+  five pages, A/D/E pairing: bench-led run vs e e... (value >= 2 in A): 499 runs, bench-led 83%
+    factor                       held-out acc   base  excess info      z
+    glyph after the run                 88.2%  86.0%         2.8%    0.7
+    place in word                       86.0%  86.0%         0.0%    0.0
+    word place in line                  87.3%  86.0%         5.6%    1.4
+    first line of paragraph             85.2%  86.0%        -2.5%   -1.1
+    seam (last glyph before)            88.2%  86.0%         4.7%    1.2
+    hand                                86.0%  86.0%         0.0%    0.0
+    page                                86.0%  86.0%         3.4%    2.4
+    words since last run                88.2%  86.0%        -3.7%   -0.9
+    previous choice on line             88.6%  86.0%         2.7%    0.7
+
+  five pages, B pairing: bench+e vs e e (value 2 in B): 211 runs, bench-led 62%
+    factor                       held-out acc   base  excess info      z
+    glyph after the run                 80.2%  74.1%         4.2%    0.9
+    place in word                       74.1%  74.1%         0.0%    0.0
+    word place in line                  76.5%  74.1%         7.6%    1.6
+    first line of paragraph             71.6%  74.1%        -2.1%   -0.8
+    seam (last glyph before)            74.1%  74.1%        -2.0%   -0.3
+    hand                                74.1%  74.1%         0.0%    0.0
+    page                                74.1%  74.1%         1.6%    0.7
+    words since last run                77.8%  74.1%         3.1%    0.6
+    previous choice on line             75.3%  74.1%         1.8%    0.4
+
+  CHECK on five pages places (A pairing), strength FOLLOW 0.5: z of each state factor (must find: s1 seam, s2 word place, s3 page; r nothing)
+    r random       word place in line -0.3  first line of paragraph -0.5  seam 1.5  hand 0.0  page -0.6  words since last run 1.0  previous choice on line 0.7
+    s1 seam        word place in line 0.2  first line of paragraph 1.2  seam 6.0  hand 0.0  page -1.0  words since last run 1.9  previous choice on line -0.9
+    s2 word place  word place in line 10.6  first line of paragraph -0.8  seam -0.1  hand 0.0  page 0.3  words since last run 2.4  previous choice on line 1.7
+    s3 page        word place in line 1.8  first line of paragraph -0.5  seam -0.6  hand 0.0  page 6.8  words since last run -1.5  previous choice on line -2.3
