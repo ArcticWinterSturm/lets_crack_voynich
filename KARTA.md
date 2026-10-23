@@ -1,6 +1,6 @@
 # Voynichův rukopis: kde to stojí
 
-Stav k 13. 10. 2026, Vyloučeno a Otevřené k 21. 10. Vstupní stránka: co platí, jedním řádkem na fakt, s kódem řádku v `docs/FAKTA.md`. Plné znění starší karty: `docs/archiv/KARTA_2026-10-13.md`.
+Stav k 23. 10. 2026. Vstupní stránka: co platí, jedním řádkem na fakt, s kódem řádku v `docs/FAKTA.md`. Plné znění starší karty: `docs/archiv/KARTA_2026-10-13.md`.
 
 ## Axiomy
 
@@ -22,7 +22,8 @@ Stav k 13. 10. 2026, Vyloučeno a Otevřené k 21. 10. Vstupní stránka: co pla
 | [`docs/HYPOTEZY.md`](docs/HYPOTEZY.md) | hypotézy se stavem | krátké |
 | [`TODO.md`](TODO.md) | co je otevřené | krátké |
 | [`ZMENY.md`](ZMENY.md) | log: co je nového, jen čerstvé dny | 38 kB |
-| [`RUKOPIS.md`](RUKOPIS.md), [`PISARI.md`](PISARI.md), [`SYSTEM.md`](SYSTEM.md), [`DIVNE.md`](DIVNE.md) | rukopis a přepis, pět rukou, jak měříme, zvláštnosti | 9 až 25 kB |
+| [`SYSTEM.md`](SYSTEM.md) | jak měříme a luštíme: čtení podle kanonu, gramatika strojů, rodiny v poolu, kontrola, soudci | 22 kB |
+| [`RUKOPIS.md`](RUKOPIS.md), [`PISARI.md`](PISARI.md), [`DIVNE.md`](DIVNE.md) | rukopis a přepis, pět rukou, zvláštnosti | 9 až 25 kB |
 
 Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měření), `docs/EXPERIMENTY.md`, `remotefox/remotefox_analyza_kola_pokusy.md`, `remotefox/remotefox_analyza_spojeni_dokumentu.md` (zápisy pokusů), `docs/hypotezy_agenti/mechanismus.md` (74 strojů), `docs/archiv/` (i starý log, `log_01.md` až `log_07.md`).
 
@@ -31,6 +32,7 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 - Lavice `ch` = `ee` spojené čárkou; `sh` = lavice se vepsaným `s`, `r` nebo `d` (`see`, `ese`, `ees`, totéž s `r` a `d`), devět čtení jako alternativy po výskytu, nikdy samostatný glyf (I107; kanon 19. 10.).
 - `cth`, `ckh`, `cph`, `cfh` = vysoký znak, který si nese `e`; pořadí uvnitř (`ete`, `eet`, `tee`) otevřené (I106).
 - Rodina `a`: `aiin`, `ain`, `ar`, `al`, `am`, `air`, `aiir` je jeden znak; drží 96 % všech `a` (P52).
+- `k` a `t` jsou dvě písmena (I96, I106), `p`/`f` zvlášť, sloučení jen jako parametr. `r` a `s` jsou dvě písmena, ale přepis ZL je plete; měření, na kterých něco stojí, se uvádějí i s háčkem `r`/`s` (obě čtení).
 - Znaky nejsou: `g` (= `m`), holé `h` (= `e`), `b` (= `-in`), `u` (= `-an`), `j` (= `d`, někdy `l`), `I` (= `e`). Holé `c` je načatá lavice (I111). `z` nerozhodnuto.
 - Čtení znaků 16. 10.: všechny `cXh` = `e` + vysoký znak + `e` (pořadí spíš `tee`), `sh` nejspíš lavice s vepsaným `s`/`r`/`d`, `I` a holé `c` = `e`; nástroje porovnávají v abecedě kola (`scripts/canon_alphabet.py`).
 - Přepis bez těch znaků: `data/ZL3b-n_normalized.txt`. Měření do 12. 10. jsou počítaná v EVA.
@@ -43,7 +45,9 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 - Skupina značek a slovo za ní na prstencích 1 a 3 je políčko tabulky švu: 12 skupin ze 14 (I90).
 - Stav se mění po slovech a na novém řádku začíná znovu: slova s `e` u začátku řádku, s rodinou `a` u konce (33 % → 52 %); `t` mezi `k` a `t` 27 % → 38 % (I95, I96).
 - Dvě nezávislé složky stavu: hrubá (třída slova) a jemná (počítadlo po řádku); výstup závisí na stavu, ne na přechodu (I101).
-- Písmeno navíc na začátku řádku (`d`, `s`, `y`, `p`) nastavuje první slovo jako šev, nikdy před `q` (I99).
+- Písmeno navíc na začátku řádku (`d`, `s`, `y`, `p`) nastavuje první slovo jako šev, nikdy před `q` (I99). První znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě (pětina až třetina zasazeného indikátoru), v ruce 3 ne (I159).
+- `q` na začátku slova není volná předpona: závisí na konci předchozího slova (po `-y` 61 % slov `q o`) a na jednotce za `o` (`q o k`, `q o t` ano, `q o l`, `q o r` skoro nikdy; I160).
+- Řada sedmnácti má `o l r k t` na místech 0, 1, 3, 6, 10; posuny 1, 3, 6, 10 solveru jsou dvojice `ol`, `or`, `ok`, `ot`, vlastnost kola, ne textu (I157).
 - Stránka má vlastní barvu (22 až 28 % rozptylu), řádek po odečtení stránky ne (I110, I112).
 - Klíč ve slově: začátek a vysoký znak (I103). Kandidáti na obsah: poslední znak, počet `e`, koncovka. Obsah není jedno písmeno na slovo v pořadí slov (I108).
 - U vysokého znaku je uvnitř slova řez ostřejší než mezera (I105).
@@ -51,13 +55,14 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 ## Text v číslech
 
 - Návaznost slov 0,005 bitu; nejnižší z 83 textů 0,012 (C14). Slévání slov to nevyrobí (C12).
-- Šev: konec slova o začátku dalšího 0,13 / 0,25 / 0,24 bitu u rukou 1 / 2 / 3 (D1, D18); přes konec řádku nic (E1). Tabulka: `images/teorie/sev_jako_tabulka.png`.
+- Šev: konec slova o začátku dalšího 0,13 / 0,25 / 0,24 bitu u rukou 1 / 2 / 3 (D1, D18); přes konec řádku nic (E1). V abecedě kola (ruce 1 až 3) první jednotka 0,212 bitu, nad nulou 0,190; silné švy drží a zostří se (`-s`>`aiin` 7,53×, `-air`>`al` 5,88×; I145). Tabulka: `images/teorie/sev_jako_tabulka.png`.
+- Vazba slovo → slovo (`word_link`, I163): na pěti stránkách ~0, celá kniha nad nulou, která drží šev, jen slabě (celá slova +0,039 bitu, jazyky +0,09 až +0,65) a nese ji délka slov a mělký šev, který sahá dvě jednotky.
 - Slovo = začátek + jádro + koncovka; čtyři jádra dělají 54 % slov. Začátek je svázán se svým jádrem 0,57 bitu, s koncovkou slova před sebou 0,12 (D19).
 - Slitá slova jsou zvyk psaní mezer: `l` se píše dohromady v 90 %, `ol` v 71 %, `ar` v 31 % (P48).
 - Řádek: znak navíc před 24,1 % prvních slov řádku (druhá slova 2,1 %), před 45,5 % prvních slov odstavce. `-am` 135 na tisíc posledních slov řádku, 5 uvnitř (A30). Za kresbou se začíná znovu (A35).
 - Arch má svou oblibu koncovek a slov; je to četnost, ne klíč (H17).
 - Slova psaná jednou: první slovo řádku 14,8 %, poslední 12,3 %, uvnitř 5,7 %, první slovo odstavce 35,5 %.
-- Popisky: stejné slovo u úplně jiných věcí v 75 případech ze 121 (I28); znak navíc nemají častěji než slova uvnitř řádku (I34).
+- Popisky: stejné slovo u úplně jiných věcí v 75 případech ze 121 (I28); znak navíc nemají častěji než slova uvnitř řádku (I34). Šifru se stavem nepotřebují: rukopis je nejblíž stroji bez stavu, stav po stránce a volba po výskytu vyvráceny, stav nulovaný na začátku řádku vyvrátit nemůžou (I161).
 - Pět rukou píše podle stejných pravidel, styl jde za rukou ([`PISARI.md`](PISARI.md)).
 
 ## Vyloučeno
@@ -66,7 +71,9 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 - Kolo otočené jednou na stránku (bez homofonů, programy s pokrytím ≥ 0,4) rukopis nepřečte: s3b, 9 jazyků, 27 016 programů, max +0,145 pod prahem +0,15 (I143).
 - Patro 2 kostry, zařízení `k2c23copy4wholernearest` (skupina 2 až 4, podoba B, malá mřížka): rukopis se na kolo nerozvine líp než na zamíchaných kolech, p 0,83 (I144).
 - Krok +1 po řadě sedmnácti mezi začátky sousedních slov: v žádné ruce ani podobě (I146).
-- Jádro jako jedno písmeno pevným klíčem, rám jako stav (`cap1`, nula drží rámy, šev a místo v řádku): v 9 jazycích zisk −0,019 až +0,011 v rozpětí nul, kontrola prošla ([rám je stav](docs/rodiny/ram_stav.md); FAKTA řádek zatím není, výpisy `data/lamac_ramstav_*_run.txt`, `data/ramstav_check_0627.txt`).
+- Krok k po slově pod měkkým solverem nad kolem (HMM, poloha pod každým slovem): stopa v ruce 2 se s hlavou ze švu nezopakovala (I147).
+- Otočení z posledního znaku předchozího slova na řadě (prevword, s3b): žádný program nečte, ani podle ranku, ani podle zisku (I148).
+- Jádro jako jedno písmeno pevným klíčem, rám jako stav (`cap1`, nula drží rámy, šev a místo v řádku): v 9 jazycích zisk −0,019 až +0,011 v rozpětí nul, kontrola prošla (I149, [rám je stav](docs/rodiny/ram_stav.md)).
 - Písmeno na slovo z tabulky v pořadí řeči do 45 % nulových slov (F25, F27, F29, F30, I36); přeskládání písmen a pevné trasy slov přes mřížku (F26). Měří návaznost slov, kterou šifra smazala.
 - Řídká zpráva ve volných tvarech (B9), slabika jako slovo (C10, C11), gramatika jazyka (P46), číslice, popisky jako názvy.
 - Ze 74 strojů nevyrobí rukopis celý žádný ([`mechanismus.md`](docs/hypotezy_agenti/mechanismus.md)).
@@ -94,5 +101,5 @@ Stažené závěry, ke kterým se nevrací: `docs/FAKTA.md`, oddíl N.
 - Síto strojů v poolu nad `l2` (I168): kontrola prošla, řez čtením zpět (~4 dny) a doplněk ve frontě.
 - Krok po řadě k = 13 skrytou polohou: nuly švu a místa v řádku ho neoddělí (I146).
 - Tabulka švu v abecedě kola (I145): silné švy drží a zostří se, skupiny značek I90 12 ze 14; rozdíl mezi `-r` a `-s` stojí na přepisu. Napasovat ji na kolo.
-- Měkký solver nad kolem: krok k po slově ne (I147), naučený pohyb slabé (I156).
+- Měkký solver nad kolem: naučený pohyb slabé (I156).
 - Co nastavuje stránku.

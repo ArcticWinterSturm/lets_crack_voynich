@@ -1,6 +1,6 @@
 # Let's crack Voynich
 
-Hobby výzkum Voynichova rukopisu. Neluštíme ho: vyškrtáváme, co to být nemůže, a měříme, co text dělá. Dokumenty jsou česky, skripty anglicky.
+Hobby výzkum Voynichova rukopisu. Kolo na f57v bereme jako šifrovací pomůcku a hledáme, jak se jím šifruje: stroje kola čtou rukopis v abecedě kola a hrubá síla na strojích poolu hledá ten, který ho přečte jako jazyk. Co text dělá, měříme jako zúžení hledání. Dokumenty jsou česky, skripty anglicky.
 
 *A hobby study of the Voynich manuscript. The documents are in Czech.*
 
@@ -10,8 +10,10 @@ Hobby výzkum Voynichova rukopisu. Neluštíme ho: vyškrtáváme, co to být ne
 
 - [`KARTA.md`](KARTA.md): stav na jedné stránce
 - [`ZMENY.md`](ZMENY.md): co je nového
-- [`remotefox_teorie.md`](remotefox_teorie.md): pracovní teorie, co ji podporuje a co ne
-- [`remotefox_analyza_kola_pokusy.md`](remotefox_analyza_kola_pokusy.md): kolo na f57v a sloupce značek
+- [`SYSTEM.md`](SYSTEM.md): jak měříme a luštíme
+- [`remotefox/remotefox_abeceda.md`](remotefox/remotefox_abeceda.md): abeceda kola, jak se rukopis čte
+- [`remotefox/remotefox_teorie.md`](remotefox/remotefox_teorie.md): pracovní teorie, co ji podporuje a co ne
+- [`remotefox/remotefox_analyza_kola.md`](remotefox/remotefox_analyza_kola.md): kolo na f57v a list f66r
 - [`docs/FAKTA.md`](docs/FAKTA.md): tabulky měření
 
 ## Jak to pustit

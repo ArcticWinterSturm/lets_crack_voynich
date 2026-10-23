@@ -67,7 +67,7 @@ Ruka 3 píše obě podoby textu, A i B, a v obou má svůj šev a své `-am`. [S
 
 **Šev je u všech tří velkých rukou stejného druhu: mělký a rozložený přes slovník.** Druhý znak dalšího slova nese u rukou 1 / 2 / 3 jen 15 / 10 / 9 % toho, co první, a bez padesáti nejčastějších slov zbude 80 / 66 / 69 % švu. U šesti jazyků, které mají šev stejně velký, je to 52 až 144 % a u velštiny, sardštiny a tagalogu třetina až polovina ([šev v jazycích](docs/pozorovani/sev_v_jazycich.md), C16; bez recenze).
 
-**[Volné tvary](EXPERIMENTY.md#2-volne-varianty-dva-tvary-jedno-pismeno) jsou zvyk ruky.** Volbu mezi `k` a `t` nic nepředpoví, ale ruka má setrvačnost: stejný tvar se na řádku opakuje v 62,5 % případů místo 57,5 %, a účinek slábne se vzdáleností. Kostka by žádnou setrvačnost neměla; člověk, který se snaží o náhodu, by naopak střídal.
+**[Volné tvary](EXPERIMENTY.md#2-volne-varianty-dva-tvary-jedno-pismeno) jsou zvyk ruky.** Volbu mezi `k` a `t` nic nepředpoví, ale ruka má setrvačnost: stejný tvar se na řádku opakuje v 62,5 % případů místo 57,5 %, a účinek slábne se vzdáleností. Kostka by žádnou setrvačnost neměla; člověk, který se snaží o náhodu, by naopak střídal. Měřeno v EVA; kanon `k` a `t` drží jako dvě písmena (I96, I106).
 
 ## Ruka 2 je zvláštní
 
@@ -84,6 +84,7 @@ Lázně (ruka 2) jsou nejpravidelnější část rukopisu: nejméně koncovek, n
 - **[Slitá slova](EXPERIMENTY.md#ktere-vlastnosti-textu-byly-vec-slitych-slov) a [slova psaná jednou](EXPERIMENTY.md#jsou-slova-psana-jednou-preklepy-slita-slova-nebo-vyjimky) po rukách** (`scripts/unglued.py`, `scripts/rare_words.py`, `scripts/metrics.py`): kolik která ruka slévá a co se u ní po rozdělení změní; `docs/pozorovani/odlity_korpus.md`, `docs/system/tabulky.md`.
 - **Konec řádku a začátek za kresbou po rukách** (`scripts/line_end_hand1.py`, `scripts/drawing_restart.py`, `scripts/ending_swap.py`): [konec řádku](docs/pozorovani/konec_radku_m.md), [koncovky a strany obliby](docs/pozorovani/koncovky_strany_obliby.md), FAKTA A33 až A35.
 - **[Písařské opravy v přepisu](EXPERIMENTY.md#pisarske-opravy-v-prepisu)** (log, „Písařské opravy v přepisu“): dvacet míst; bez srovnání s jinými rukopisy to nic nerozhoduje.
+- **Mechanismus po rukách** (od 21. 10., v abecedě kola): první znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě, v ruce 3 ne (I159); šev v abecedě kola se počítá po rukách 1 až 3 (I145); stopa kroku po slově pod měkkým solverem jen v ruce 2 a nezopakovala se (I147). Každý písař mohl mít své nastavení a svůj postup (RemoteFox 22. 10.), síto strojů proto soudí podmínky po rukách 1, 2 a 3; ruce 4 a 5 mají na podmínky málo textu (I168).
 
 Ruka 4 zvlášť: její čísla v tabulce jsou z odstavců (540 slov). Většinu textu ale píše do prstenců zodiaku, a ty se chovají jinak. Písmo a stavba slova jsou stejné, jenže [prstenec není řádek](EXPERIMENTY.md#ruka-4-je-prstenec-radek): na začátku nemá značku `y`/`s`/`d`, tři čtvrtiny prstenců začínají slovem na `o-` jako popisky, `qo-` skoro chybí a šev je slabý jako u ruky 1. Slovníkem leží mezi podobou A a B (`scripts/todo_debts.py`, FAKTA H13).
 

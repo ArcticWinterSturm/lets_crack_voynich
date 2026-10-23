@@ -1,6 +1,6 @@
 # Vlastnosti šifry
 
-Plné znění (105 kB, všechny tabulky a postupy) je v [archivu](docs/archiv/SIFRA_2026-10-13.md); tady je jádro, stav k 12. 10. 2026. Axiomy: kolo na f57v je šifrovací pomůcka, text nese obsah, není to generátor; že na sebe slova nenavazují, je výchozí bod, ne otázka. Měří se, co šifra nesmazala: šev a stavba slova. Obraz stroje a slovníček: [zjištění](remotefox_sifra_zjisteni.md); abeceda: [Abeceda](remotefox_abeceda.md). Kódy (D18, I90…) jsou řádky `docs/FAKTA.md`. Čísla platí pro text, jak je psán; po rozdělení slitých slov viz [odlitý korpus](docs/pozorovani/odlity_korpus.md).
+Plné znění (105 kB, všechny tabulky a postupy) je v [archivu](docs/archiv/SIFRA_2026-10-13.md); tady je jádro, stav k 23. 10. 2026. Axiomy: kolo na f57v je šifrovací pomůcka, text nese obsah, není to generátor; že na sebe slova nenavazují, je výchozí bod, ne otázka. Měří se, co šifra nesmazala: šev a stavba slova. Obraz stroje a slovníček: [zjištění](remotefox_sifra_zjisteni.md); abeceda: [Abeceda](remotefox_abeceda.md). Kódy (D18, I90…) jsou řádky `docs/FAKTA.md`. Čísla platí pro text, jak je psán; po rozdělení slitých slov viz [odlitý korpus](docs/pozorovani/odlity_korpus.md).
 
 ## Krátce
 
@@ -8,7 +8,7 @@ Plné znění (105 kB, všechny tabulky a postupy) je v [archivu](docs/archiv/SI
 - **Pravidla stroje jsou páry, čtou se jako inverze:** co pravidlo nahradilo, v textu není; kandidáti stojí na kole (`v`, 169 až 172, 24 slov jen z kola). Skupina značek a slovo za ní je políčko tabulky švu: 12 skupin ze 14 (I90).
 - **Jednotka je slovo = rám + jádro** (začátek, vysoký znak s během `e`, koncovka); části jsou svázané. Začátek je lepidlo švu (zbytek slova o něm říká nejvýš 0,05 bitu).
 - **Stav:** konec slova řídí začátek dalšího a to, jestli dostane vysoký znak (0,13 / 0,25 / 0,24 bitu; D1, D18); přes konec řádku nevede nic (E1). Že má stav jeden článek, je hypotéza RemoteFox.
-- **Klíč v textu zapsaný není:** řádek, odstavec, stránka ani arch nic nepřepínají, mezi archy se mění obliba, ne význam (H17); perioda není. Pořadí řeči ve výstupu není: 0,005 bitu, jazyky nejméně 0,012 (C14); slévání to nevyrobí (C12).
+- **Klíč v textu zapsaný není:** řádek, odstavec, stránka ani arch nic nepřepínají (první znak řádku nese jen slabý stav v rukou 1 a 2, I159), mezi archy se mění obliba, ne význam (H17); perioda není. Pořadí řeči ve výstupu není: 0,005 bitu, jazyky nejméně 0,012 (C14); slévání to nevyrobí (C12).
 - **Psalo se z hlavy, plynule, [pěti lidmi](PISARI.md).** Otevřené: kudy do slova vstupuje otevřený text (čtyři postupy z [pokusu 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit) dělají jen kraje slov a řádků).
 
 ## Kolo na f57v jako stroj
@@ -24,12 +24,12 @@ Plné znění (105 kB, všechny tabulky a postupy) je v [archivu](docs/archiv/SI
 
 ![Tabulka švu: řádek je poslední znak slova, sloupec začátek, první znak a koncovka slova za ním; červeně častěji, modře řidčeji než jinde](images/teorie/sev_jako_tabulka.png)
 
-- **Šev je tabulka:** 0,26 bitu o prvním znaku, 0,03 o koncovce. Skupiny značek: 12 ze 14 (ruka 1 11 ze 13), po značce 8 z 8, po slově 8 z 19 (I90). Tentýž spoj má první prstenec čtyřikrát (rozdaná slova ho nedají v 5 000 rozdáních ([pokus 26](remotefox_analyza_spojeni_dokumentu.md#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude)).
+- **Šev je tabulka:** 0,26 bitu o prvním znaku, 0,03 o koncovce; v abecedě kola 0,212 bitu o první jednotce, nad nulou 0,190, silné švy drží a zostří se (I145). Z geometrie kola samotné (paprsek, čtvrtina, sousední položka) ho žádné ze 102 pravidel nevysvětlí (I167). Skupiny značek: 12 ze 14 (ruka 1 11 ze 13), po značce 8 z 8, po slově 8 z 19 (I90). Tentýž spoj má první prstenec čtyřikrát (rozdaná slova ho nedají v 5 000 rozdáních ([pokus 26](remotefox_analyza_spojeni_dokumentu.md#pokus-26-pravidlo-svu-jako-dane-jak-ho-kolo-rika-a-co-po-nem-zbude)).
 - **Rámy kolem jednoho jádra** (hypotéza, neměřeno): `okeeod`, `lkeeol`, `dkedar`, `rkedam` mají totéž `k`+`e` a liší se rámem; v knize nosí tytéž středy oba rámy (I68). Počet `e` jde po prstenci 3 jako 3 3 2 2 1 0.
 - **Na kole a ne v knize:** prstence 1 a 3 mají 16 slov, která kniha jinde nepíše, 14 u skupiny značek (rozdaná 0,5 %, po opravě 3,5 %). Potvrdit by to mohla díra v knize a předpověď z kola na list; neudělané.
 - **List f66r:** znak na okraji zavírá řádek (11 ze 14 proti 0 z 11) a jde po řadě dopředu (18 dvojic z 24); jako natočení čtené znak za znak nevychází (I72; pokusy 22, 24, 28).
 - **Abeceda:** 13 znaků stojí na kole samo a dělá 72 % textu; po snížení abecedy má čtvrtý prstenec místo pro 94 % znaků f66r, bez místa zůstává `q`, `al`, `am`, holé `a` ([pokus 28](remotefox_analyza_spojeni_dokumentu.md#pokus-28-list-pres-dve-kola-se-snizenou-abecedou)).
-- **Latinka na řadě** (hypotéza RemoteFox, 13. 10. 2026, neměřeno): řada je otevřená strana (17 míst = latinka se samohláskami), čtvrtý prstenec míchá, prstence 1 a 3 převádějí; klíč se nastaví na začátku řádku, pak se kolo obchází. Po `-o` jdou `l`, `d`, `r`, tři místa hned za `o` (3,91 / 3,39 / 5,60krát). [Stránka teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani).
+- **Latinka na řadě** (hypotéza RemoteFox, 13. 10. 2026; jako celek neměřeno, krok +1 po řadě mezi začátky slov rukopis nemá, I146): řada je otevřená strana (17 míst = latinka se samohláskami), čtvrtý prstenec míchá, prstence 1 a 3 převádějí; klíč se nastaví na začátku řádku, pak se kolo obchází. Po `-o` jdou `l`, `d`, `r`, tři místa hned za `o` (3,91 / 3,39 / 5,60krát). [Stránka teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani).
 
 ## Jednotka
 
@@ -45,14 +45,14 @@ Plné znění (105 kB, všechny tabulky a postupy) je v [archivu](docs/archiv/SI
 
 ## Co nenese nic
 
-- Volné tvary `k`/`t`, `p`/`f`, `ch`/`sh` (B2, B3) a počet čárek `ain`/`aiin` (B4, P29) nenesou nic, jen zvyk ruky a archu; kód v bitech v nich není (B8, B9).
+- Volné tvary `k`/`t`, `p`/`f`, `ch`/`sh` (B2, B3) a počet čárek `ain`/`aiin` (B4, P29) nenesou nic, jen zvyk ruky a archu; kód v bitech v nich není (B8, B9). Měřeno v EVA; kanon je drží zvlášť: `k` a `t` jsou dvě písmena (I96, I106), `sh` je lavice s `s`, `r` nebo `d`, ne podoba `ch` (I107).
 - Proud koncovek 0,03 bitu (G9); proud jader nejvýš 0,003 (F2); jeden rys slova nejvýš 0,05 (F9); akrostich vyloučen jen slabě (E16). Počet `e` a volbu `a`/`o` jádro předpoví (B5).
 
 ## Stav: co se kdy mění
 
-- **Po slově, šev** ([hranice slov](docs/pozorovani/hranice_slov.md)): 0,13 / 0,25 / 0,24 bitu (ruce 1 / 2 / 3); po `-y` začíná další na `qo-` v 31 %, jinde 5 až 9 % (D1, D2). Rozhoduje znak, ne slovo (D5).
+- **Po slově, šev** ([hranice slov](docs/pozorovani/hranice_slov.md)): 0,13 / 0,25 / 0,24 bitu (ruce 1 / 2 / 3); po `-y` začíná další na `qo-` v 31 %, jinde 5 až 9 % (D1, D2). Rozhoduje znak, ne slovo (D5). `q` není volná předpona: šev jde přes něj a za `o` stojí `k`, `t`, ne `l`, `r` (I160).
 - **Šev sahá za první znak:** další slovo na `ch` po `-l` 18 / 14 / 16 % proti 22 / 25 / 27 % (D18). Paměť je jeden článek (F16, F17).
-- **Po řádku:** šev se přetrhne (E1). První slovo dostane písmeno navíc (`y`, `d`, `s`, `o`; E3, E12, E14); pravidlo ho sejme u 24,1 % prvních slov (A21), skoro stejně první slovo za kresbou (A35). První znak řádku o dalších slovech neříká nic.
+- **Po řádku:** šev se přetrhne (E1). První slovo dostane písmeno navíc (`y`, `d`, `s`, `o`; E3, E12, E14); pravidlo ho sejme u 24,1 % prvních slov (A21), skoro stejně první slovo za kresbou (A35). První znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě (pětina až třetina zasazeného indikátoru), v ruce 3 ne (I159).
 - **Po archu:** obliba koncovek a slov, ne klíč (0,12 až 0,13 bitu; H5, H17). Společná pravidla, osobní síla rukou (H11).
 
 ## Klíč
@@ -63,6 +63,7 @@ Vyloučeno jako klíč zapsaný v textu:
 - **Kolo krokované po slově:** žádná perioda 2 až 40 (`docs/pozorovani/periody_kol.md`); po řádku ne, pokud řídí první slovo řádku. **Klíč posouvaný po slovech:** žádná perioda ani restart (F20). **Otočná mřížka, mřížka po arších:** vyloučená jen slabě (E23 až E25).
 - **Znak na okraji f66r** jako natočení čtené znak za znak: ne (I72); jako místo na řadě, které zavírá řádek: ano. **Natočení vnitřního kola:** žádná poloha nevyskočí (pokusy 20, 27).
 - Znaky řady jako písmena (I35), střed jako návod k přeskládání (F26), tabulka otáčená švem u rukou 2 a 3 (I36), kolo se skrytou polohou nad jedním rysem (F22): ne.
+- **V abecedě kola s prošlou kontrolou:** kolo otočené jednou na stránku (I143), otočení z posledního znaku předchozího slova na řadě (I148), krok +1 po řadě mezi začátky slov (I146), krok k po slově pod solverem (I147), jádro jako písmeno pevným klíčem s rámem jako stavem (I149): ne. Pseudonáhodná značka nastavení na žádném místě slova ani řádku (I165).
 - Axiom kola vyřazuje jen způsoby obsluhy: písmeno za znak přes řadu a čtvrtý prstenec, Alberti doslova (I32), šev jako krok po prstenci (I75), řada a čtvrtý prstenec pootočené proti sobě (I80).
 
 ## Pořadí
@@ -76,7 +77,7 @@ Výchozí bod, ne otázka; neměří se znovu, jestli se slova k sobě hodí.
 
 ## Popisky
 
-- Stejné slovo stojí jako popisek u různých věcí na různých stránkách: 75 ze 121 slov, která jsou popiskem víckrát (I28). Pravidlo mezi stránkami se nenašlo (I29): klíč podle stránky by zodiak ukázal s +49 až +61, rukopis má +0,9. Tři čtení (obecná slova, klíč podle stránky, žádný obsah) nerozhodnuta.
+- Stejné slovo stojí jako popisek u různých věcí na různých stránkách: 75 ze 121 slov, která jsou popiskem víckrát (I28). Pravidlo mezi stránkami se nenašlo (I29): klíč podle stránky by zodiak ukázal s +49 až +61, rukopis má +0,9. Šifru se stavem popisky nepotřebují: rukopis je nejblíž stroji bez stavu (vzdálenost 6,1 proti 12,3 až 34,5), stav po stránce a volba po výskytu vyvráceny; stav nulovaný na začátku řádku popisky vyvrátit nemůžou (I161).
 - Popisek je slovo bez souseda: začátek `ok-`/`ot-` 92 %, konec jako poslední slovo řádku (D9, D16). První písmeno o druhu věci +0,005 bitu. 47 % popisků se v textu nevyskytuje (I2). Nejsou to čísla, názvy ani jména (I18, I20).
 
 ## Provedení
@@ -93,13 +94,14 @@ Drží i po rozdělení slitých slov. Důvody: [archiv](docs/archiv/SIFRA_2026-
 - Jeden znak za písmeno: lamač rozlomí každý ze 463 textů (A1, A2). Slovo za slovo, kódová kniha (F1, F18). Slabika na slovo (C2, C10). Výplň (A10). Písmeno na slovo z jedné tabulky (C3, H3).
 - Přeskládání písmen a sloupců (E8, E15, F26). Klíč po slovech nebo řádcích (F20). Šifra v pořadí řeči nad třemi částmi slova: návaznost 0,07 až 0,94 proti 0,031 až 0,045 (C13). Stav měněný po každém slově: čtyři jádra 70 až 73 % proti 9 až 34 % u šifer.
 - Klíč po stránkách nebo arších přejmenující koncovky (H17); dvojice „znak řádku × stránka“ není (A24).
-- Kolo bez stavu (písmeno = položka, otočení jen na stránku a řádek) z francouzštiny text tvaru rukopisu nevyrobí: síto 743 tisíc programů ne, zasazená šifra proti rukopisu 5/36, nejlepší z 200 programů 8/36 (I122, I124, I127). Stav je nutný; síto se stavem zatím nemá míru, která otáčení vidí (I128).
+- Kolo otočené jednou na stránku (písmeno = položka, bez homofonů, programy, které píšou aspoň 0,4 kusů) rukopis nepřečte: 27 016 programů v 9 jazycích, nejvýš +0,145 pod prahem +0,15 (I143). Starší síto bez stavu z francouzštiny (I122, I124, I127) četlo rukopis před kanonem, je jen slabé.
+- Nápis latinkou na f66r kostrou kola v kanonu s jednou lokální chybou písaře: žádné zařízení ho nesloží bez uklouznutého stavu (0 z 5 900 544 konfigurací, I164).
 - Ze 74 strojů v [přehledu](docs/hypotezy_agenti/mechanismus.md#souhrnna-tabulka-vsech-stroju-proti-rukopisu-jak-je-psan) nevyrobí celý rukopis žádný.
 
 ## Co šifra ještě být může
 
 - **Rámec je [teorie RemoteFox](remotefox_teorie.md).** Pro: pomůcka se stavem schová pořadí a jde číst (I39), na kole jsou znaky z okrajů (I44), konec slova řídí začátek dalšího jen uvnitř řádku (D6), řádek nezačíná jako řádek nad ním (I46), začátek chybí tam, kde by zdvojil znak před sebou (I47). Proti: poslední znak sám tabulkou neotáčí (I36), znak na začátku řádku sám nic nenastavuje u rukou 2 a 3 (I42, I57), pravidlo kořen → koncovka v textu není (I56), doslovné kolo text nepřečte (I32). Nerozhodnutelné: obě kola naráz (I53), otočení lamačem (I54, I58).
-- **Stroj z rámce nikdo nepostavil:** vnitřní kolo s nezapsaným nastavením, vnější s rámy a tabulkou švu, snížená abeceda.
+- **Stroje z gramatiky lidských operací** (vstup, pohyb nebo úprava kusu, výstup, pravidlo otočení, s osami buňky, automatu čtvrtin a písaře) prochází síto strojů v poolu (I152, I168) a programy kola hrubá síla se skóre s3c; nic zatím nečte. Celý rámec (vnitřní kolo s nezapsaným nastavením, vnější s rámy a tabulkou švu, snížená abeceda) jako jeden stroj nikdo nepostavil.
 - **Stroje před kolem (3. až 6. 10.):** žádný z 68 nevyrobí rukopis (`docs/system/vysledky_stroju.md`); nejblíž Naibbe a seznamy slov S1 až S8, oba bez švu a bez slov jednou. Šifra srovnávaná podle posledního znaku: šev vznikne jen tehdy, když stav mění začátek slova, ne celé slovo.
 - **Písmeno na slovo s volnou výplní:** vyloučená jen s jednou pevnou tabulkou; padá u rukou 2 a 3 při nejvýš čtvrtině nul (F24, F25, F27). Přeházení slov v řádku je od losování bez paměti nerozlišitelné (F25).
 
@@ -114,7 +116,8 @@ Kralyk, 3. 10. (`docs/hypotezy_agenti/kralyk.md`):
 
 ## Kde testy nevidí
 
-- **Program kola, který píše jen část kusů** (hrubá síla, skóre s2, I140): zahozený kus stojí skoro tolik co pokrytý, takže pravý program s méně než ~0,32 kusů v otočení prohraje s tabulkou; program kontroly píše na rukopisu v otočení 0,11 až 0,18 kusů. Rodiny otočení jsou proto netestované, ne vyvrácené; měří se znovu skórem s3 (I141).
+- **Program kola, který píše jen část kusů:** skóre s2 ho nevidí (I140), rodiny s2 jsou jen slabé; s3b kontrolu prošlo (I141), s3c běží. Programy, které píšou pod 0,4 kusů rukopisu, hlavní běh neprohledal (I143); skóre s3c změří otočení z předchozího slova jen u ~1 % programů (I153).
+- **Klíč pod vazbou slovo → slovo:** míra vidí špatný stav a otočení, přejmenování písmen ne (I162). **Automat čtvrtin a značka nastavení** jsou změřené jen na pěti stránkách (I165, I166).
 - **Inverzi pravidla:** nahrazená strana v textu není; potvrdit může jen díra v knize, stejná dvojice na dvou místech kola a předpověď z kola na list.
 - **Natočení vnitřního kola řídící méně než desetinu až pětinu slov** (I80); stav závislý na slovech už napsaných (pokus 24); volbu mezi místy téhož znaku (`l` pětkrát ve čtvrtém prstenci); kolo nebo klíč řídící čtvrtinu slov a míň.
 - **Ruku 1** (nejmíň textu, slabý šev; I59). **Znaky k řádkům f66r pod řádkem 66** (devět znaků vedle osmi řádků 73 až 80): nálezy o znaku na okraji na tom visí.

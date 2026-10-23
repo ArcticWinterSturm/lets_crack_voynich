@@ -52,7 +52,7 @@ Rudolf II. tedy rukopis nanejvýš koupil. Vznikl o 150 let dřív, takže podvr
 
 Skoro každý, kdo se o šifry zajímal. Filolog William Newbold oznámil roku 1921 rozluštění přes mikroskopické tahy v písmenech; ukázalo se, že četl praskliny v inkoustu. Rukopisem se zabývali přední vojenští kryptologové 20. století (William Friedman, John Tiltman) a nerozlomili ho. Prescott Currier si v 70. letech všiml, že text má dvě podoby, kterým se dodnes říká „jazyk“ A a B. Lisa Fagin Davis roku 2020 rozlišila podle tvaru písma [pět písařů](PISARI.md). Každých pár let někdo ohlásí rozluštění; žádné neprošlo kontrolou ostatních.
 
-Tenhle projekt rukopis neluští. Měří, co text dělá, a vyškrtává, co to být nemůže; viz `HYPOTEZY.md`.
+Tenhle projekt se ho snaží přečíst: kolo na f57v bere jako šifrovací pomůcku a hledá, jak se jím šifruje; měření textu slouží jako zúžení hledání. Co to být nemůže, je v `HYPOTEZY.md`, jak měříme a luštíme, v `SYSTEM.md`.
 
 ## Písmo
 
@@ -83,7 +83,7 @@ Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá 
 
 **EVA.** Nejrozšířenější dohoda se jmenuje EVA a navrhli ji koncem 90. let René Zandbergen a Gabriel Landini. Písmena jsou vybraná tak, aby se znaku trochu podobala a aby se slova dala vyslovit. Nic víc: `qokeedy` není výslovnost, je to jméno pro tvar. Když v tomhle projektu stojí, že slovo „končí na `-y`“, znamená to „končí znakem podobným devítce“.
 
-**Jedno písmeno není vždy jeden znak.** EVA zapisuje jednotlivé tahy, takže některé znaky rukopisu mají v přepisu dvě nebo tři písmena: `ch` a `sh` jsou jeden tvar, `ckh` a `cth` jsou vysoký znak vrostlý do `ch`, řada čárek je `i`, `ii` nebo `iii`. Naše skripty proto čtou `ch`, `sh`, `ckh`, `cth`, `cph`, `cfh` a běhy `i` jako jeden znak.
+**Jedno písmeno není vždy jeden znak.** EVA zapisuje jednotlivé tahy, takže některé znaky rukopisu mají v přepisu dvě nebo tři písmena: `ch` a `sh` jsou jeden tvar, `ckh` a `cth` jsou vysoký znak vrostlý do `ch`, řada čárek je `i`, `ii` nebo `iii`. Starší měření tvaru textu proto čtou `ch`, `sh`, `ckh`, `cth`, `cph`, `cfh` a běhy `i` jako jeden znak. Lamače a síto čtou rukopis v abecedě kola ([Abeceda](remotefox/remotefox_abeceda.md)): `ch` jsou dvě `e`, znak vepsaný do lavice je `e` + znak + `e`, `sh` je lavice s `s`, `r` nebo `d`, rodina `a` (`aiin`, `ain`, `ar`, `al` …) je jeden znak, `k` a `t` dvě písmena; všechna čtení slova jsou alternativy.
 
 **Soubor, ze kterého měříme.** Přepis Zandbergena a Landiniho, verze 3b z 13. 5. 2025: `data/ZL3b-n.txt`, 227 stránek. Řádek rukopisu v něm vypadá takhle:
 
@@ -101,7 +101,7 @@ Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá 
 
 **Mezera a slitá slova.** [Krátký kus se píše dohromady s dalším slovem podle toho, který to je](EXPERIMENTY.md#jsou-slita-slova-chyba-pisare-nebo-zpusob-psani-mezer): `l` v 90 % případů, `ol` v 71 %, `ar` v 31 %. Kde takový kus stojí zvlášť, mají přepisovatelé nejistou mezeru ve 36 až 62 % míst; v celém textu v 8 %. Je to tedy zvyk v psaní mezer, ne chyba přepisu ani písaře, a „slovo“ přepisu jsou dost často dvě slova bez mezery. Slovník rukopisu je tím asi dvakrát větší, než jaký vyjde po rozdělení (`docs/FAKTA.md`, řádky A17 až A19 a A22).
 
-**Čtyři podoby téhož textu.** Přepis se nikdy nepřepisuje. Každé slovo je v jedné tabulce (`data/corpus/tokens.tsv`, 39 026 slov) s polohou a s tím, co z něj udělá která úprava, a měří se na čtyřech podobách: jak je psán, očištěný, opatrně rozdělený a volně rozdělený. Řádek f50r.4 ruky 2:
+**Čtyři podoby téhož textu.** Přepis se nikdy nepřepisuje. Každé slovo je v jedné tabulce (`data/corpus/tokens.tsv`, 39 026 slov) s polohou a s tím, co z něj udělá která úprava, a měří se na čtyřech základních podobách: jak je psán, očištěný, opatrně rozdělený a volně rozdělený (další dvě, na samostatná slova a bucket korpus, jsou v `docs/system/korpusy.md`). Řádek f50r.4 ruky 2:
 
 | podoba | text | co se změnilo |
 |---|---|---|

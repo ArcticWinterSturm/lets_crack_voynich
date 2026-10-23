@@ -28,7 +28,11 @@ Vyškrtnuto proti textu, jak je psán; po rozdělení slitých slov drží, kde 
 - **Záměna písmen 1:1** ✖ (A1, A2): znaky nesou 1,9 bitu; [lamač](EXPERIMENTY.md#lamac-prisne-zameny-proti-463-textum) rozlomil všech 463 textů, Voynich žádný.
 - **Jazyk vlastním písmem slovo za slovo** ✖ (F1, G1, G5, C13, C14): v 503 textech nejméně 0,020 bitu návaznosti, Voynich 0,005; po řezu mezi plnými slovy 0,006, dvojice 1,13 až 1,15krát proti nejméně 1,35krát (A19, C10).
 - **Kódová kniha, záměna celých slov** ✖ pro ruce 1 a 3 (F1, F18): čtveřice slov se nevrací (0 až 1 z tisíce, texty typicky 87).
-- **Kolo bez stavu** ✖ (I122, I124, I127; písmeno = položka, otočení jen na stránku a řádek): z francouzštiny text tvaru rukopisu nevyrobí: síto 743 tisíc programů ne, zasazená šifra proti rukopisu 5/36, nejlepší z 200 programů 8/36 (I122, I124, I127). Stav je nutný; síto se stavem zatím nemá míru, která otáčení vidí (I128).
+- **Kolo otočené jednou na stránku** ✖ (I143; písmeno = položka, bez homofonů, programy s pokrytím ≥ 0,4, skóre s3b): 27 016 programů v 9 jazycích, nejvýš +0,145 pod prahem +0,15. Starší „kolo bez stavu“ ze síta nad francouzštinou (I122, I124, I127) četlo rukopis před kanonem, je jen ▽.
+- **Otočení z posledního znaku předchozího slova na řadě (prevword)** ✖ (I148): žádný program nečte, ani podle ranku, ani podle zisku. **Krok +1 po řadě sedmnácti mezi začátky slov** ✖ (I146). **Krok k po slově pod měkkým solverem** ✖ (I147).
+- **Rám je stav, jádro je jedno písmeno pevným klíčem** (`cap1`) ✖ v 9 jazycích (I149).
+- **Nápis latinkou na f66r z kola (Rosetta)** ✖ v kanonu s jednou lokální chybou písaře: 0 z 5 900 544 konfigurací bez uklouznutého stavu (I164).
+- **Šev jen z geometrie kola** (paprsek, sousední položka) ✖ (I167): žádné ze 102 pravidel; pravidla čtvrtiny jen ▽ (kontrola čtvrtinu nenašla).
 - **Slabika = slovo** ✖ (C2, I1, C10): po řezu drží jen pořadí (dvojice 1,13 až 1,15krát, slabiky nejméně 1,57krát), velikost slovníku už ne.
 - **Přeskládání, svisle, šikmo, trasa přes mřížku 4 × 17** ✖ (A2, E8, E15, F26); přeházení slov v řádku je otevřené (F25).
 - **`q` nebo vysoký znak jako skrytá mezera** ✖ (I9, D10, D19).
@@ -59,13 +63,15 @@ Vyškrtnuto proti textu, jak je psán; po rozdělení slitých slov drží, kde 
 ## Co zůstává ve hře
 
 - **Postup bez čitelného obsahu** ⊘ a **zápis se stavem** ○: viz níže.
-- **Kolo otočené jednou na stránku, indikátorem + krokem nebo posledním znakem slova před** ○ (I140, I141): hrubá síla se skórem s2 nic nepřečetla, ale s2 částečnou šifru nevidí, takže nevyvráceno; skóre s3b kontrolu prošlo; otočení jednou na stránku s3b nic (I143, bez homofonů, pokrytí ≥ 0,4), prevword běží, indikátor po něm.
+- **Indikátor řádku + krok** ○ (I140, I141, I159): skórem s2 slabé, se skórem s3c běží; první znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě. **Otočení podle poslední jednotky předchozího slova na prstencích 1, 3, 4 (prevring)** ○ (I153): kontrola prošla, skóre s3c ho na rukopisu nezměří. **Řídká šifra** (program píše pod 0,4 kusů) a **homofony** ○ (I143): neprohledáno, plant s homofony těsně pod prahem.
+- **Stroj z gramatiky lidských operací** ○ (I152, I158, I168): síto strojů v poolu se všemi osami (buňka, automat čtvrtin, písař, značka nastavení) po rukách běží; patro 3 vyřadilo stroje bez `q` na začátku slova a s jiným podílem hapaxů, proto přibyly osy `q` a cizích kusů.
+- **Automat čtvrtin středu** ▽ (I166) a **značka nastavení** ▽ (I165): na pěti stránkách ne nebo nerozlišitelné; zůstávají osami síta.
 - **[RemoteFoxova teorie kola](remotefox_teorie.md)** ○: jako celek neměřeno; vrstvy zvlášť nevyšly (I36, F27, F29, A24), nikdo neměřil význam uvnitř archu.
 - **Přeházení slov v řádku, střed kola jako návod k přeskládání** ○ (F25, F28): u ruky 3 se pořadí od přeházeného neliší víc, než test rozliší.
 - **Písmeno nebo malá jednotka na slovo, zbytek volí písař** ○ (F24, F25, F27, F28): sedí na oblibu archu; proti kapacita a to, že části slova pořadí nenesou. Zbývá tabulka s víc než polovinou nul, měněná po arších.
 - **Řídká šifra s pevným odstupem (kralyk)** ○ zúženo: zbývá přeskok podle celého slova, stálý přeskok.
 - **Písmo se třemi a více tvary na písmeno** ○; **mřížka měněná po arších, kolo jen po arších** ○ (E24, E25): test nemá sílu; **pevný předpis u ruky 2** ○ slabé (F18, P41); **slabá zpráva v malé části slov** ○.
-- **Latinka na řadě sedmnácti** ○ (RemoteFox, 13. 10. 2026; neměřeno): písmeno → místo řady → položka čtvrtého prstence po natočení → slovo nebo značky prstence 3 nebo 1; kolo se uvnitř řádku netočí, obchází se. Šev po `-o` jde na tři místa řady hned za `o` (3,91 / 3,39 / 5,60krát, 460 dvojic); `-y` → `qo` a `-s`, `-r` → `a` řada nevysvětlí. [Stránka teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani).
+- **Latinka na řadě sedmnácti** ○ (RemoteFox, 13. 10. 2026; jako celek neměřeno, krok +1 po řadě ✖ I146, nápis na f66r ✖ I164): písmeno → místo řady → položka čtvrtého prstence po natočení → slovo nebo značky prstence 3 nebo 1; kolo se uvnitř řádku netočí, obchází se. Šev po `-o` jde na tři místa řady hned za `o` (3,91 / 3,39 / 5,60krát, 460 dvojic); `-y` → `qo` a `-s`, `-r` → `a` řada nevysvětlí. [Stránka teorie](remotefox_teorie.md#latinka-na-rade-postup-sifrovani).
 
 ### Postup bez čitelného obsahu
 
@@ -77,7 +83,7 @@ Vyškrtnuto proti textu, jak je psán; po rozdělení slitých slov drží, kde 
 
 ### Zápis se stavem
 
-○ Stejná věc vychází podle místa jinak (55 z 85 popiskových slov u více druhů věcí, I28); sedí tabulky po arších nebo otočné kruhy.
+○ Stejná věc vychází podle místa jinak (55 z 85 popiskových slov u více druhů věcí, I28); sedí tabulky po arších nebo otočné kruhy. Popisky samy stav nedokazují: rukopis je nejblíž stroji bez stavu, stav po stránce a volba po výskytu vyvráceny, stav nulovaný na řádku vyvrátit nemůžou (I161).
 ![f57v: soustředné kruhy se znaky a čtyřmi postavami uprostřed](images/cisla/f57v_kruhy.jpg)
 
 Stroje (`docs/hypotezy_agenti/mechanismus.md`; 74, žádný nevyrobí rukopis celý):

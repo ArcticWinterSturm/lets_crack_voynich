@@ -14,8 +14,8 @@ Hustý souhrn vlastností textu; plné znění s příklady, kontrolami a výhra
 Kanonická abeceda (lavice `ch` = `ee`, rodina `a` jeden znak, `g` = `m`, `h` = `e`, `b` = `-in`, `u` = `-an`, `j` = `d`, holé `c` načatá lavice) je v `remotefox_abeceda.md`; měření níž jsou počítaná v EVA přepisu.
 
 - Znak nese 1,9 bitu, hláskové písmo 2,7 až 3,5; jediná výjimka je klasická čínština po slabikách (2,1). (A2)
-- Pevné místo ve slově: `q` začátek (99,4 %), `n` a `m` konec (98,8 %, 96,2 %), `i` a `e` uprostřed; podobně jen čínština a vietnamština. (A1, A3)
-- `k`/`t`, `p`/`f`, `ch`/`sh` jsou dvě podoby jednoho znaku; volbu nepředpoví nic, ale ruka má setrvačnost (po `k` spíš `k`). (B1–B3)
+- Pevné místo ve slově: `q` začátek (99,4 %), `n` a `m` konec (98,8 %, 96,2 %), `i` a `e` uprostřed; podobně jen čínština a vietnamština. (A1, A3) `q` není volná předpona: závisí na konci předchozího slova a na jednotce za `o` (I160).
+- `k`/`t`, `p`/`f`, `ch`/`sh` se v EVA střídají jako volné tvary; volbu nepředpoví nic, ale ruka má setrvačnost (po `k` spíš `k`). (B1–B3) Kanon je drží zvlášť: `k` a `t` jsou dvě písmena (I96, I106), `sh` je lavice s `s`, `r` nebo `d` (I107), `p`/`f` otevřené.
 - Vysoký znak je ve slově nejvýš jeden; dva zároveň má jedno slovo ze sta. (A7)
 - `p` a `f` nestojí před `e`; po `k` následuje `e` ve 39 %, po `p` skoro nikdy. (A12)
 
@@ -40,13 +40,14 @@ Kanonická abeceda (lavice `ch` = `ee`, rodina `a` jeden znak, `g` = `m`, `h` = 
 - Po rozdělení slitých slov 0,24 → 0,35 (opatrně) → 0,41 (volně) bitu v B; přes konec řádku nulový. (A19)
 - Slovo bez následníka (konec řádku, popisek) končí 2× častěji na `-y`. (D16, D9)
 - Mezeru z okolních dvou znaků vlevo a vpravo vrátí 94–96 %; nestálá je u krátkých kusů. (E11, A17)
+- V abecedě kola (rodina `a` jedna jednotka, lavice `e`+X+`e`, `k` ≠ `t`, ruce 1 až 3): první jednotka 0,212 bitu, nad nulou 0,190; silné švy drží a zostří se (`-s`>`aiin` 7,53×, `-e`>`k` 4,87×), skupiny značek kola sedí 12 ze 14. Rozdíl mezi `-r` a `-s` stojí na přepisu. (I145)
 
 ## Řádek a odstavec
 
 - Šev se na konci řádku přeruší; řádky se lámou podle kresby, zalomená próza si vazbu drží. (E1, E2, E6)
 - První slovo řádku má znak navíc (`y`, `d`, `s`, `o`; před `t` `y` 93 %): pravidlo ho sejme u 24,1 % prvních slov řádku, u druhých 2,1 %; u prvního slova odstavce 45,5 %. Spolehlivé u `y`, `d`, `s`. (E3, E14, A21)
 - Řádek začíná slovem se začátkem: 75 %, uvnitř řádku 51 %; přebytek dělají `d`, `y`, `s`, tedy tatáž čtvrtina řádků se znakem navíc. (A25)
-- Znak navíc: netvoří řadu (zasazená +11, rukopis −1,8), není šev (`n`, `l`, `r` nikdy), nese 2,16 bitu, z toho začátek slova vysvětlí 0,45, není klíč. Stojí tam, kde se začíná psát (i za kresbou), ne u popisků. Mechanismus nerozhodnut. (A23, A24, A35, I34) [Archiv](docs/archiv/VLASTNOSTI_2026-10-13.md#radek-a-odstavec).
+- Znak navíc: netvoří řadu (zasazená +11, rukopis −1,8), není šev (`n`, `l`, `r` nikdy), nese 2,16 bitu, z toho začátek slova vysvětlí 0,45, není klíč. Stojí tam, kde se začíná psát (i za kresbou), ne u popisků. Mechanismus nerozhodnut. (A23, A24, A35, I34) První znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě (+0,0045 až +0,0081 bitu na jednotky slov 3 a dál nad nulou švu), v ruce 3 ne. (I159) [Archiv](docs/archiv/VLASTNOSTI_2026-10-13.md#radek-a-odstavec).
 - Za kresbou se začíná znovu: `d`/`y`/`s` u 41,7 % prvních slov za kresbou, 47,9 % řádku, 15,9 % uvnitř. (A35)
 - Začátek řádku se vyhýbá začátku řádku o jeden výš (5,5 % místo 14 %), ob řádek nic. (E12)
 - Okraje jsou zvláštní, vnitřek ne; druhé slovo řádku má míň začátků (33/48/37 % proti 48/56/49 %, ruce 1/2/3). (A26, A27)
@@ -61,6 +62,7 @@ Kanonická abeceda (lavice `ch` = `ee`, rodina `a` jeden znak, `g` = `m`, `h` = 
 - Sousední slova nesdílejí koncovky víc než náhoda. (G1, G2)
 - Skoro žádné formule: opakované dvojice 1,24× oproti zamíchání (1,13× po rozdělení), čtveřice 0–1 z tisíce (texty 87); výjimka ruka 2 v lázních. Paralelní místa: nejvýš čtyři shodná slova (`docs/gramatika/PARALELY.md`). (F5, F18, E10)
 - Návrat ob jedno (`chedy qokain chedy`) 2,6× častěji než náhodou; do 3 až 4 slov se vrací jádro. (F6)
+- Vazba slovo → slovo v abecedě kola (`word_link`): na pěti stránkách ~0; celá kniha nad nulou, která drží šev, jen slabě (celá slova +0,039 bitu, jazyky +0,09 až +0,65) a nese ji délka slov a šev, který sahá dvě jednotky. (I163)
 
 ## Slovník
 
@@ -93,6 +95,7 @@ Přehled: `docs/popisky/PREHLED.md`.
 - Popisek není slovo se znakem navíc: sejmutí dá běžné slovo v 7,9 % (uvnitř řádku 7,3 %, první slovo 33,1 %). (I34)
 - První slovo herbářové stránky není jméno rostliny (`pchor` nad třemi rostlinami). (E9, I16)
 - Táž rostlina dvakrát: podobnost popisku nepotvrzena na osmi předem vybraných párech. (I4, I17)
+- Stejné slovo u různých věcí stav nedokazuje: rukopis je nejblíž stroji bez stavu, stav po stránce a volba po výskytu vyvráceny. (I161)
 
 ## Co se těžko skládá dohromady
 
