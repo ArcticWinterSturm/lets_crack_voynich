@@ -34,8 +34,15 @@ Tolerance per condition: tol = max(2 * the largest |even - odd| over stacks and 
 Control   none here: these are descriptions of the manuscript; the check of each condition is the planted machines
           of sieve_grammar.py.
 
+M28 M28c M28w (23 Oct 2026, word_link.py) the word -> next word link inside a line above the in-line permutation,
+          of the inner parts, the cores and whole words; its null draws from a generator of its own (WORD_LINK_SEED), so the
+          other conditions keep their values bit by bit. --add M28 M28w measures only the codes named and merges
+          them into the existing sieve_targets.json (values of every stack, hand and half; the targets recomputed
+          from the values, the old ones the same).
+
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py > sieve_targets_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py --add M28 M28c M28w > sieve_targets_m28_run.txt
 (writes scripts/sieve_targets.json, shipped in the code bundle: sieve_data.py)
 """
 
@@ -53,6 +60,7 @@ from dataclasses import dataclass
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
 import metrics  # noqa: E402
+import word_link as wl  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 
 HANDS = ("1", "2", "3", "23", "123")
@@ -71,6 +79,8 @@ PERIODS = range(2, 11)
 REL = 0.1
 SEED = 1
 READING_CHECK = 64
+WORD_LINK_DRAWS = 10
+WORD_LINK_SEED = 28
 
 Word = tuple[str, ...]
 Page = list[list[Word]]
@@ -113,11 +123,17 @@ CONDITIONS = (
     Condition("M27h", "word entropy (bits, plug-in)", 3, "range", 0.3, "J strongly"),
     Condition("M27x", "share of word types seen once", 3, "range", 0.03, "J strongly"),
     Condition("M27t", "share of the 10 commonest words in the tokens", 3, "range", 0.03, "J strongly"),
+    Condition("M28", "word link: MI of the inner parts (edges off) of neighbouring words in a line above the in-line permutation (word_link)", 2, "range", 0.02, "inv; RemoteFox 23 Oct: the manuscript does not predict words"),
+    Condition("M28c", "word link: MI of the cores (two units off each side) of neighbouring words in a line above the in-line permutation (word_link)", 2, "range", 0.02, "inv; the seam reaches the second unit"),
+    Condition("M28w", "word link: MI of neighbouring whole words in a line above the in-line permutation (word_link)", 2, "range", 0.02, "inv; M13 with the null inside the line"),
 )
 BY_CODE = {c.code: c for c in CONDITIONS}
 
 
 def main() -> None:
+    if sys.argv[1:2] == ["--add"]:
+        add(sys.argv[2:])
+        return
     rng = random.Random(SEED)
     print("Sieve targets in the coarse alphabet of the wheel (canon_alphabet.unit_readings, canonical reading, coarse())")
     print("PREDICTION (written before the numbers): seam M1 0.15 to 0.25 bits for hands 2 and 3, under 0.1 for hand 1;")
@@ -154,6 +170,37 @@ def main() -> None:
     }
     import sieve_data
 
+    sieve_data.put("sieve_targets", out)
+    print("\nwritten scripts/sieve_targets.json")
+
+
+def add(codes: list[str]) -> None:
+    """Measure only `codes` and merge them into scripts/sieve_targets.json (module, M28)."""
+    import sieve_data
+
+    unknown = [c for c in codes if c not in BY_CODE]
+    if not codes or unknown:
+        raise ValueError(f"--add needs codes of CONDITIONS, unknown: {unknown}")
+    out = sieve_data.load("sieve_targets")
+    rng = random.Random(SEED)
+    print(f"Sieve targets: adding {' '.join(codes)} to scripts/sieve_targets.json")
+    for variant, hook in (("plain", False), ("rs_hook", True)):
+        values = out["variants"][variant]["values"]
+        for stack, layers in metrics.STACKS.items():
+            for hands in HANDS:
+                pages = manuscript(layers, hands, hook)
+                for half, part in (("all", pages), ("even", pages[0::2]), ("odd", pages[1::2])):
+                    values[stack][hands][half] |= measures(part, rng, set(codes))
+        old = out["variants"][variant]["targets"]
+        new = targets(values)
+        changed = [c for c in old if c in new and old[c] != new[c]]
+        if changed:
+            raise ValueError(f"recomputing the targets changed {changed}: the stored values and targets() disagree")
+        out["variants"][variant]["targets"] = new
+        print(f"\n######## variant {variant}")
+        report(values, new, out["variants"][variant]["extra"])
+    for c in CONDITIONS:
+        out["conditions"][c.code] = {"name": c.name, "floor": c.floor, "direction": c.direction, "note": c.note}
     sieve_data.put("sieve_targets", out)
     print("\nwritten scripts/sieve_targets.json")
 
@@ -318,6 +365,9 @@ def measures(pages: list[Page], rng: random.Random, only: set[str] | None = None
         mean = statistics.fmean(lengths)
         out["M22"] = mean
         out["M22cv"] = statistics.pstdev(lengths) / mean
+    if want("M28") or want("M28c") or want("M28w"):
+        link = wl.word_link(lines, ("word", "inner", "core"), WORD_LINK_DRAWS, WORD_LINK_SEED)
+        out["M28"], out["M28c"], out["M28w"] = link["inner"].excess, link["core"].excess, link["word"].excess
     if want("M27h") or want("M27x") or want("M27t"):
         counts = Counter(words)
         out["M27h"] = entropy(counts)

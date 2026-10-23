@@ -167,6 +167,13 @@ Score        (s2, 20 Oct 2026) a piece no item writes at the line's turn writes 
              pieces). Records keep score s3 (the ranking as s3) with s3_null exact, null_draws, null_overlap,
              gain_sd. Cost: 2 + K anneals a program, 3 + 2K with nsh (s3b 3 and 5).
 
+Word link    (23 Oct 2026, RemoteFox: everywhere, to verify) every annealed program's record carries wl_* fields: the
+             text read with the key found (per word the letters of its pieces, a word without a turn splits the
+             line) through word_link.judge: the excess of the word -> next word MI over the in-line permutation
+             (whole words, inner without the edge letters, length, top 20), z, the diversity and the class
+             (degenerate / garbage / language / none) against period languages of the same shape. Reported in the
+             record and the line; the ranking does not use it. Records before it have no wl_* fields.
+
 Source     the list of programs (--programs, else VOYNICH_PROGRAMS, else wheel_programs_list.jsonl in data/; 19 MB,
              on every machine), the shard's programs by the same modulo split as the tables file, each program's
              table built right before it is annealed (25 ms); --tables reads the prebuilt tables of a tagged round
@@ -202,6 +209,7 @@ import lamac_sito as sito  # noqa: E402
 import wheel_programs as wp  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 from lines import GLYPHS  # noqa: E402
+import word_link as wl  # noqa: E402
 from language_model import Language  # noqa: E402
 
 OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "prevring", "rev", "indword", "msh", "nsh"}
@@ -222,6 +230,9 @@ S3C_SWAPS = 1000
 S3C_MAX_OVERLAP = 0.25
 ROW_SAME_PLACE = {"p": "f"}
 INDICATOR_LETTERS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "t", "y", "e")
+WL_DRAWS = 10
+WL_BAND_WINDOWS = 2
+WL_BAND_DRAWS = 5
 
 
 def main() -> None:
@@ -356,7 +367,7 @@ def main() -> None:
                 against += f" | shuffled: written {line['written_shuffled']}, gain {line['gain_shuffled']:+.3f}{sd} | diff {line['gain_diff']:+.3f} | rank {line['rank']:+.3f}"
         else:
             against = f"null {line['null']:.3f} | gain {line['gain']:+.3f}"
-        print(f"   {name:<60} cover {cover:.0%}{at_rule} | single {line['single']:.3f} | program {line['program_bits']:.3f} | {against} | lexicon {share:.2f} | {time.time() - started:.0f} s")
+        print(f"   {name:<60} cover {cover:.0%}{at_rule} | single {line['single']:.3f} | program {line['program_bits']:.3f} | {against} | lexicon {share:.2f} | word link {line['wl_class']} inner {line['wl_inner']:+.3f} z {line['wl_inner_z']} | {time.time() - started:.0f} s")
         sys.stdout.flush()
     if args.plant:
         print(plant_verdict(records, args.plant), flush=True)
@@ -422,10 +433,11 @@ def score_program(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list
     b1 = job.anneal("p:single", single, 1, set(), job.floor)[0]
     if rel is None:
         bw, turns, key_found, sc = anneal_at_coverage_turns(job, "p:states", device, cut, pages, state)
+        word_turns = [[t] * len(row) for t, row in zip(turns, cut)]
     else:
         bw, _, word_turns, key_found, sc = anneal_at_rule_turns(job, "p:states", device, cut, rel)
         turns = [row[0] for row in word_turns if row and row[0] is not None]
-    fields = {"single": round(b1, 3), "program_bits": round(bw, 3)}
+    fields = {"single": round(b1, 3), "program_bits": round(bw, 3)} | word_link_fields(read_lines(cut, word_turns, sc))
     if score == "s3":
         fields |= s3_fields(job, device, cut, fixed_word_turns(device, cut, pages, state, rel), bw)
     elif score == "s3c":
@@ -438,6 +450,31 @@ def score_program(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list
         fields |= {"null": round(null, 3), "gain": round(null - bw, 3)}
     fields |= {"vs_single": round(b1 - bw, 3), "turns": Counter(turns).most_common(3)}
     return fields, key_found, sc
+
+
+def read_lines(cut: list[list[list[str]]], word_turns: list[list[int | None]], sc: kolo.WheelScorer) -> list[list[str | None]]:
+    """The text read by the scorer's key, line by line: a word the letters of its pieces ('' none), None a word without a turn."""
+    out, k = [], 0
+    for row, trow in zip(cut, word_turns):
+        line: list[str | None] = []
+        for ps, t in zip(row, trow):
+            if t is None:
+                line.append(None)
+                continue
+            line.append("".join(sc.out[k : k + len(ps)]))
+            k += len(ps)
+        out.append(line)
+    return out
+
+
+def word_link_fields(lines: list[list[str | None]]) -> dict:
+    """
+    The word -> word link of the text read (word_link.py, RemoteFox 23 Oct 2026): excess over the in-line
+    permutation per variant, the diversity and the class against the period languages of the same shape (a
+    band of WL_BAND_WINDOWS windows a language: one window cut real prose as garbage). Reported, never ranked by.
+    """
+    verdict = wl.judge(lines, draws=WL_DRAWS, band_windows=WL_BAND_WINDOWS, band_draws=WL_BAND_DRAWS)
+    return wl.record_fields(verdict)
 
 
 def s3_fields(job: kolo.WheelJob, device: ProgramDevice, cut: list[list[list[str]]], word_turns: list[list[int | None]], program_bits: float, phase: str = "p") -> dict:

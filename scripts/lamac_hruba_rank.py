@@ -59,7 +59,7 @@ def main() -> None:
         print("   ●●●● velmi dobrý · ●●●○ dobrý · ●●○○ nevíme · ●○○○ meh · ○○○○ špatný")
         for r in records[: args.top]:
             print(f"   {balls(LEVELS[verdict(r)])}  {program_words(r['program'])}   [{r['program']}]")
-            print(f"         {LANGUAGE_NAMES.get(r['lang'], r['lang'])}: kolo umí napsat {r['cover']:.0%} kusů textu · s kolem {r['program_bits']:.2f} bitu, bez kola {r['single']:.2f}, {'přeskupené kusy' if r.get('score') == 's3' else 'zpřeházené kolo'} {r.get('null', r.get('regrouped', float('nan'))):.2f} · ve slovech jazyka {r['lexicon']:.0%} textu")
+            print(f"         {LANGUAGE_NAMES.get(r['lang'], r['lang'])}: kolo umí napsat {r['cover']:.0%} kusů textu · s kolem {r['program_bits']:.2f} bitu, bez kola {r['single']:.2f}, {'přeskupené kusy' if r.get('score') == 's3' else 'zpřeházené kolo'} {r.get('null', r.get('regrouped', float('nan'))):.2f} · ve slovech jazyka {r['lexicon']:.0%} textu" + (f" · vazba slov {r['wl_class']} {r['wl_inner']:+.3f}" if "wl_class" in r else ""))
 
 
 def read_shards(lang: str | None) -> list[dict]:

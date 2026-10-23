@@ -34,6 +34,9 @@ Control    --plant PROGRAM: the text is the language enciphered by that program 
            printed under the reading. Without --program the plant is the program read.
 Tag        --tag as lamac_hruba (lamac_hruba.tag_error): the reading, s2 and the cap (shbench_open_s2_cap1,
            shbench_open_s2_cap2), printed in the head so the runs without homophones and with them never mix.
+Word link  (23 Oct 2026) the text read, every word the letters of its pieces, through word_link.judge (full band:
+           3 windows a language): excess of word -> next word over the in-line permutation, diversity, class; for a
+           control also the planted plain text, the same way.
 Output     the numbers, the key (item of the start ring -> letter), then every page with its offset and its first
            --lines lines: the line in the wheel's alphabet (pieces joined by '.', words by spaces), under it the
            text read ('->'), under that the planted text ('=') for a control.
@@ -58,6 +61,7 @@ import lamac  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import lamac_sito as sito  # noqa: E402
 import lamac_hruba as hruba  # noqa: E402
+import word_link as wl  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 import wheel_programs as wp  # noqa: E402
 from language_model import Language  # noqa: E402
@@ -129,9 +133,12 @@ def main() -> None:
         s3 = f"\ns3c: written {f['written']} ({f['turn_written']:.0%}) | letters {f['letters']:.3f} per written piece, exact null {f['letters_null']:.3f} over {f['null_draws']} draws | gain {f['gain']:+.3f} sd {f['gain_sd']:.3f} | null overlap {f['null_overlap']:.2f}{verdict}"
 
     print(f"\nsingle {b1:.3f} | program {bits:.3f} (chains {' '.join(f'{c[0]:.3f}' for c in chains)}) | null {null:.3f} | gain over the shuffled wheel {null - bits:+.3f} | vs single {b1 - bits:+.3f} | lexicon {share:.2f}{s3}")
+    print(wl.describe(wl.judge(hruba.read_lines(cut, turns, sc))))
     if args.plant:
         right, of = hruba.letters_back(device, planted_key, key)
         print(f"PLANT {args.plant}: key letters back {right}/{of}")
+        if plain_lines:
+            print(f"planted plain text: {wl.describe(wl.judge(plain_lines))}")
     print_key(device, key, lamac.occurring(sc.by_out))
     print_pages(pages, cut, sc, turns, indicators, plain_lines, args.lines)
     print(f"\n{time.time() - started:.0f} s for the program")

@@ -1,0 +1,10 @@
+# lamac_hruba_read of the best programs of the s3b round (rank from data/checkpoints, prevword, hand 23, 18 pages), for word_link on the whole reading.
+# Needs word_link.py and the new lamac_hruba / lamac_hruba_read on the pool (deploy), or run locally from data/.
+--program "k1 below opposite proj_above + below facing proj_below" --lang frm --turns prevword --step -1 --cap 1 --score s3 --sample 18 --tag shbench_open_s3b_cap1_prevword_km1
+--program "k3 above proj_below + above facing whole" --lang castilian --turns prevword --step 1 --cap 1 --score s3 --sample 18 --tag shbench_open_s3b_cap1_prevword_k1
+--program "k2 quarter facing proj_above + next opposite proj_below" --lang frm --turns prevword --step 1 --cap 1 --score s3 --sample 18 --tag shbench_open_s3b_cap1_prevword_k1
+--program "k2 opposite next whole + next next proj_below" --lang frm --turns prevword --step 0 --cap 1 --score s3 --sample 18 --tag shbench_open_s3b_cap1_prevword_k0
+--program "k2 above quarter proj_below + quarter quarter proj_below" --lang frm --turns prevword --step 0 --direction -1 --cap 1 --score s3 --sample 18 --tag shbench_open_s3b_cap1_prevword_k0_rev
+--program "k4 next above proj_above" --lang frm --turns prevword --step 0 --cap 1 --score s3 --sample 18 --tag shbench_open_s3b_cap1_prevword_k0
+--program "k2 facing proj_below + prev below proj_above" --lang castilian --turns prevword --step 0 --direction -1 --cap 1 --score s3 --sample 18 --tag shbench_open_s3b_cap1_prevword_k0_rev
+--program "k3 above whole + above proj_below" --lang mhg --turns prevword --step 0 --direction -1 --cap 1 --score s3 --sample 18 --tag shbench_open_s3b_cap1_prevword_k0_rev

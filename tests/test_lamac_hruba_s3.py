@@ -97,7 +97,7 @@ def s3b_fingerprint(wheel, lang) -> dict:
             job = job_of(lang, device)
             f = hruba.score_program(job, device, cut, MS_PAGES, "pageline", rel, "s3")[0]
             f |= hruba.shuffled_fields(job, device, null_text, MS_PAGES, "pageline", f["gain"])
-            out[f"{mode} {name}"] = {k: v for k, v in f.items() if k != "turns"}
+            out[f"{mode} {name}"] = {k: v for k, v in f.items() if k != "turns" and not k.startswith("wl_")}
     return out
 
 
