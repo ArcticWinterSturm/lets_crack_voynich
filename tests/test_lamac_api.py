@@ -8,7 +8,7 @@ STATEFUL = "sito: --shard 1 --shards 10 --lang ofr --cuts 23 --tag stateful"
 
 
 class FakeQueue:
-    """The job queue in memory: messages are visible or in flight; peek reads, take_all takes, ack deletes any."""
+    """The job queue in memory: messages are visible or in flight; peek reads, take_batch and take_all take, ack deletes any."""
 
     def __init__(self, messages: list[tuple[str, str, bool]], skip: list[str] = ()):
         self.messages = {f"r{i}": {"topic": topic, "line": line, "in_flight": in_flight} for i, (topic, line, in_flight) in enumerate(messages)}
@@ -26,6 +26,9 @@ class FakeQueue:
 
     def peek(self, amount, topic=None):
         return [{"receipt": r, "topic": m["topic"], "content_str": m["line"]} for r, m in self.messages.items() if not m["in_flight"] and m["topic"] == topic][:amount]
+
+    def take_batch(self, topic, amount=50):
+        return self.take_all(topic)[:amount]
 
     def take_all(self, topic):
         taken = [(r, m["line"]) for r, m in self.messages.items() if not m["in_flight"] and m["topic"] == topic]

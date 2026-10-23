@@ -177,6 +177,8 @@ DEPLOY_WAIT = 180
 SCRIPTS_DIR = Path(__file__).resolve().parent
 PEEK_LIMIT = 5000
 PURGE_PEEK_LIMIT = 100_000
+PURGE_BATCH = 1000  # messages taken per batch: a purge of 35 000 taken at once restarted the vps (23 Oct 2026)
+PURGE_PAUSE = 0.2  # seconds between batches
 PURGE_EXAMPLES = 5
 ORPHAN_GRACE = 300
 TRACE = bool(os.environ.get("VOYNICH_API_TRACE"))
@@ -598,8 +600,9 @@ def scan_waiting(api: Api, matches: Callable[[str], bool], topics: list[str] | N
 
 def purge_waiting(api: Api, matches: Callable[[str], bool], take: list[str], topics: list[str] | None) -> tuple[list[str], int]:
     """
-    Takes every visible message of each topic in `take`, puts the ones that do not match back at once, then acks the
-    matching ones. Only visible messages are taken, so a job in flight (someone else's receipt) is never
+    Takes the visible messages of each topic in `take` in batches of PURGE_BATCH with a pause between them, acks the matching
+    ones of every batch at once, holds the others and puts them back at the end (put back earlier, they would be
+    taken again). Only visible messages are taken, so a job in flight (someone else's receipt) is never
     touched; neither are the results and the DLQ, which are other queues.
 
     Returns:
@@ -607,13 +610,15 @@ def purge_waiting(api: Api, matches: Callable[[str], bool], take: list[str], top
     """
     deleted, returned = [], 0
     for topic in take:
-        taken = api.take_all(topic)
-        doomed = [(receipt, name_of(line)) for receipt, line in taken if matches(name_of(line)) and is_purgeable(topic, line, topics)]
-        doomed_receipts = {receipt for receipt, _ in doomed}
-        back = [receipt for receipt, _ in taken if receipt not in doomed_receipts]
-        returned += sum(run_concurrently(api, lambda client, receipt: client.put_back(receipt), back))
-        acked = run_concurrently(api, lambda client, receipt: client.ack(receipt), [receipt for receipt, _ in doomed])
-        deleted.extend(name for (_, name), ok in zip(doomed, acked) if ok)
+        held = []
+        while taken := api.take_batch(topic, PURGE_BATCH):
+            doomed = [(receipt, name_of(line)) for receipt, line in taken if matches(name_of(line)) and is_purgeable(topic, line, topics)]
+            doomed_receipts = {receipt for receipt, _ in doomed}
+            held.extend(receipt for receipt, _ in taken if receipt not in doomed_receipts)
+            acked = run_concurrently(api, lambda client, receipt: client.ack(receipt), [receipt for receipt, _ in doomed])
+            deleted.extend(name for (_, name), ok in zip(doomed, acked) if ok)
+            time.sleep(PURGE_PAUSE)
+        returned += sum(run_concurrently(api, lambda client, receipt: client.put_back(receipt), held))
     return deleted, returned
 
 
@@ -872,14 +877,16 @@ class Api:
             return None
         return msg["receipt"], msg["content_str"].strip()
 
+    def take_batch(self, topic: str, amount: int = 50) -> list[tuple[str, str]]:
+        """(receipt, job line) of up to `amount` visible jobs of the topic, held in flight for the caller to settle."""
+        msgs = self.call("GET", f"/queue/sqs/{QUEUE}/messages?amount={amount}&topic={topic}") or []
+        return [(m["receipt"], m["content_str"].strip()) for m in msgs]
+
     def take_all(self, topic: str) -> list[tuple[str, str]]:
         """(receipt, job line) of every visible job of the topic, all held in flight for the caller to settle."""
         taken = []
-        while True:
-            msgs = self.call("GET", f"/queue/sqs/{QUEUE}/messages?amount=50&topic={topic}") or []
-            if not msgs:
-                break
-            taken.extend((m["receipt"], m["content_str"].strip()) for m in msgs)
+        while batch := self.take_batch(topic):
+            taken.extend(batch)
         return taken
 
     def ack(self, receipt: str) -> bool:
