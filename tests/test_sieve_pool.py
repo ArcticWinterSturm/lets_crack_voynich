@@ -159,7 +159,7 @@ def test_cut_and_complement_run_floors_2_3_on_disjoint_cores_and_merge_into_mark
         reads_back.setdefault(seed, seed % 2 == 0)
         return {"amb2": 0.0 if reads_back[seed] else 0.5, "passed": reads_back[seed], "lost": 0.0}
 
-    def fake_floors(device, core, scribe, hand, kept, rng):
+    def fake_floors(device, core, scribe, hand, kept, rng, marks=()):
         return {"passed": True, "texts": 1, "at": "latin F 0.14", "m1": True}
 
     monkeypatch.setattr(sieve_pool.sx, "judge_readback", fake_readback)
@@ -200,3 +200,98 @@ def test_check_masks_round_trip_and_two_plants_fit_a_try():
     packed = sieve_pool.pack_masks(*lists)
     assert sieve_pool.unpack_masks(packed) == lists
     assert 2 * len(packed) < 36_000
+
+
+def fake_machine(monkeypatch, bands):
+    """generate and measures without a wheel run: the values come from the scan's rng, as the real measures draw it."""
+    monkeypatch.setattr(sieve_pool.sx, "generate", lambda device, core, scribe, group, f, rng, hand: ((group, f), None))
+    monkeypatch.setattr(sieve_pool.st, "measures", lambda pages, rng, only: {c: rng.random() for c in sorted(only)})
+    monkeypatch.setattr(sieve_pool.sx, "bands", lambda: bands)
+    monkeypatch.setattr(sieve_pool.sx, "floor1", lambda stat: [])
+    monkeypatch.setattr(sieve_pool.sx, "static", lambda device, core: {})
+    monkeypatch.setattr(sieve_pool.sx, "judge_readback", lambda device, core, seed: {"amb2": 0.0, "passed": True, "lost": 0.0})
+    monkeypatch.setattr(sieve_pool, "_FLOOR1", {})
+
+
+KEPT = ["M4", "M11", "M13"]
+
+
+def test_mark_only_leaves_hands_1_and_3_bit_for_bit_and_keeps_the_old_verdict_as_full(monkeypatch):
+    bands = {h: {c: (0.0, 0.5) for c in KEPT + ["M1"]} for h in sx.HANDS}
+    bands["2"] = {c: (0.0, 0.95) for c in KEPT + ["M1"]}
+    bands["2"]["M11"] = (0.0, 0.003)
+    fake_machine(monkeypatch, bands)
+    space = sieve_pool.Space("l2x")
+    changed = full = 0
+    for p in range(30):
+        monkeypatch.setattr(sieve_pool, "MARK_ONLY", {})
+        before = sieve_pool.evaluate(*space.core(p), KEPT)
+        monkeypatch.setattr(sieve_pool, "MARK_ONLY", {"2": ("M11",)})
+        after = sieve_pool.evaluate(*space.core(p), KEPT)
+        assert "mo" not in before and after["mo"] == {"2": ["M11"]}
+        assert after["hands"]["1"] == before["hands"]["1"] and after["hands"]["3"] == before["hands"]["3"]
+        assert after["hands"]["2"]["full"] == before["hands"]["2"]["p"] and after["hands"]["2"]["t"] == before["hands"]["2"]["t"]
+        assert before["hands"]["2"]["p"] <= after["hands"]["2"]["p"]
+        changed += after["hands"]["2"]["p"] != before["hands"]["2"]["p"]
+        full += after["hands"]["2"]["full"]
+    assert changed and 0 < full < 30
+
+
+def test_hand_2_passes_where_m11_was_the_only_problem(monkeypatch):
+    bands = {h: {c: (0.0, 1.0) for c in KEPT + ["M1"]} for h in sx.HANDS}
+    for h in sx.HANDS:
+        bands[h]["M11"] = (2.0, 3.0)
+    fake_machine(monkeypatch, bands)
+    core = sieve_pool.Space("l2x").core(0)
+    monkeypatch.setattr(sieve_pool, "MARK_ONLY", {})
+    before = sieve_pool.evaluate(*core, KEPT)
+    monkeypatch.setattr(sieve_pool, "MARK_ONLY", {"2": ("M11",)})
+    after = sieve_pool.evaluate(*core, KEPT)
+    assert all(not before["hands"][h]["p"] and before["hands"][h]["fails"] == ["M11"] for h in sx.HANDS)
+    h2 = after["hands"]["2"]
+    assert h2["p"] and h2["full"] is False and h2["m1"] and h2["at"]
+    value, inside, n_in, n = h2["mk"]["M11"]
+    assert not inside and 0 <= value <= 1 and n_in == 0 and n == h2["t"]
+    assert after["hands"]["1"] == before["hands"]["1"] and after["hands"]["3"] == before["hands"]["3"]
+
+
+def test_summary_leaves_stale_hand_2_records_out_and_the_rerun_wins(tmp_path, monkeypatch):
+    import json
+
+    monkeypatch.chdir(tmp_path)
+    old = {"i": 5, "core": "x", "f1": [], "rbp": True, "hands": {h: {"p": True, "t": 1} for h in sx.HANDS}}
+    new = dict(old, mo={"2": ["M11"]}, hands={h: {"p": True, "t": 1, **({"full": False, "mk": {"M11": [2.5, False, 0, 1]}} if h == "2" else {})} for h in sx.HANDS})
+    cut_only = {"i": 6, "core": "y", "f1": [], "rbp": False}
+    assert [sieve_pool.stale(old, h) for h in sx.HANDS] == [False, True, False]
+    assert sieve_pool.alive(old, "1", "plain") and not sieve_pool.alive(old, "2", "plain")
+    assert sieve_pool.alive(new, "2", "plain") and not sieve_pool.alive(new, "2", "full") and sieve_pool.alive(new, "1", "full")
+    path = tmp_path / "run.txt"
+    path.write_text("\n".join("RESULT " + json.dumps(r) for r in (new, old, cut_only)) + "\n")
+    assert sorted(json.dumps(r, sort_keys=True) for r in sieve_pool.load_records([str(path)])) == sorted(json.dumps(r, sort_keys=True) for r in (new, cut_only))
+    (tmp_path / "checkpoints").mkdir()
+    kept = ["M4", "M11"]
+    states = {"a": [old], "b": [cut_only], "c": [new]}
+    for job, recs in states.items():
+        state = {"kept": kept, "records": recs, "finished": True, **({"mark_only": {"2": ["M11"]}} if job == "c" else {})}
+        (tmp_path / "checkpoints" / f"sieve_pool_l2x_cut_{job}.json").write_text(json.dumps(state))
+    jobs = tmp_path / "jobs.txt"
+    jobs.write_text("".join(f"sieve_pool: run --space l2x --job sieve_pool_l2x_cut_{j}\n" for j in "abcd"))
+    assert sieve_pool.redo_jobs(str(jobs)) == ["sieve_pool: run --space l2x --job sieve_pool_l2x_cut_a"]
+
+
+def test_run_drops_a_checkpoint_made_under_another_mark_only(tmp_path, monkeypatch):
+    import json
+    import argparse
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(sieve_pool, "evaluate", lambda index, core, kept, readback="mark": {"i": index, "core": str(core), "f1": ["x"]})
+    monkeypatch.setattr(sieve_pool, "report", lambda records: None)
+    cp = tmp_path / "checkpoints" / "sieve_pool_l2x_cut_0of99999999.json"
+    cp.parent.mkdir()
+    cp.write_text(json.dumps({"kept": KEPT, "records": [{"i": -1}], "finished": True}))
+    args = argparse.Namespace(kept=",".join(KEPT), space="l2x", shard=0, shards=99_999_999, limit=0, job=None, checkpoint=cp, readback="cut")
+    sieve_pool.run(args)
+    state = json.loads(cp.read_text())
+    assert state["mark_only"] == {"2": ["M11"]} and state["finished"] and all(r["i"] != -1 for r in state["records"])
+    sieve_pool.run(args)
+    assert json.loads(cp.read_text())["records"] == state["records"]

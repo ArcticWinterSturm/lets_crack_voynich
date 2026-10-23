@@ -15,6 +15,8 @@ Floors    in order, the cheapest first: floor 1 (static on the program with the 
           inside the hand's band). A core that fails floor 1 is not tried further. The summary and the cost count
           survivors twice: without the readback and with it. Hands 4 and 5 have no targets (544 and 874 words):
           undecidable, never cut; a hand whose floors 2+3 cut under POWER is reported as undecidable too.
+          MARK_ONLY (RemoteFox 23 Oct 2026: M11 for hand 2): a kept condition that marks the hand, never cuts it; the
+          record keeps its value and the verdict with it as a cut ("full"), and the exception it was made under ("mo").
 Kept      the conditions of floors 2+3 the check kept (scripts/sieve_pool_check.json via sieve_data, or --kept); run refuses without a passed check.
 Space     a preset of SPACES: program lengths x rules (driver x k; l2x with the drivers of 23 Oct 2026, autokey,
           prevfirst and the word skip, sieve_axes.NEW_DRIVERS; l3k5 only k 0, 1, 3, 6, 10, the places of o l r k t
@@ -41,6 +43,7 @@ Skip      (skip-pilot, 23 Oct 2026) whether the sieve sees the FULL periodic ski
 Summary   (summary) the records of the shards (checkpoints or RESULT lines): the share each floor cuts; per hand the
           survival share by every axis value (what the mechanism must have, by hand), the scribe values of the
           passing settings, the cores that survive for several hands; survivors to sieve_pool_survivors.txt.
+          A record made under another MARK_ONLY is left out of the hands it concerns (redo-jobs lists their jobs).
 
 What RemoteFox said vs what the agent added: sieve_axes.py docstring; here the agent chose SCRIBES_PER_CORE (a
 lower bound on survival: a core with an untried passing scribe is counted as cut), POWER, the order of floors.
@@ -51,6 +54,7 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py check-
 ~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --timeout 3600 ../scripts/sieve_pool.py run --space l2 --shard 0 --shards 20000 --kept M3y,M4,...
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py jobs --space l2 --cores-per-job 100 > sieve_pool_jobs.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py summary [files] > sieve_pool_summary_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py redo-jobs sieve_pool_l2x_cut_jobs.txt > sieve_pool_l2x_cut_redo_jobs.txt
 ~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --timeout 3600 ../scripts/sieve_pool.py skip-pilot --pairs 0:40
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py skip-pilot-summary try/<part 1>.txt ... > sieve_pool_skip_pilot_run.txt
 """
@@ -84,6 +88,11 @@ KEEP = 0.95
 SEED = 23
 PERM_A = 2_654_435_761
 CORE_SECONDS = 12.0
+# Kept conditions that only mark, never cut, per hand. RemoteFox 23 Oct 2026: M11 (clustering of the 20 commonest
+# words in blocks of 200) off as a cut for hand 2; after 126 jobs hand 2 had no survivor and 680 of the 934 cores that
+# reached floors 2+3 failed M11 in every text. Natural texts 1.05 to 1.80, hand 2 2.2 to 2.7 (band hull 1.68 to 3.19):
+# above every natural text, so the cut most likely measures the plain text (the content), not the machine.
+MARK_ONLY = {"2": ("M11",)}
 
 SPACES = {
     "full": {"lengths": (2, 3, 4), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS},
@@ -147,11 +156,22 @@ def scribes_for(seed: int, n: int = SCRIBES_PER_CORE) -> list[sx.Scribe]:
 READBACK_MODES = ("mark", "cut", "complement")
 
 
+def mark_only(kept: list[str]) -> dict[str, list[str]]:
+    """MARK_ONLY limited to the kept conditions, per hand with any: what the records carry as "mo"."""
+    return {h: [c for c in cs if c in kept] for h, cs in MARK_ONLY.items() if any(c in kept for c in cs)}
+
+
 def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_PER_CORE, readback: str = "mark") -> dict:
     """
     Floor 1, readback, floors 2+3 per hand; the compact record of a core. The readback (rb, rbp) is not verified yet
     (FAKTA I158): mark runs floors 2+3 for every floor-1 survivor; cut only for a core that reads back; complement
     only for one that does not (the other cores of a complement run carry "in_cut": they are the cut run's).
+
+    MARK_ONLY: for a hand with mark-only conditions the verdict p (and s, at, m1, fails) is over the other kept
+    conditions; the scan runs as with every kept condition (the same texts and random draws, so the hands after it
+    stay bit for bit), "full" says whether some text passed every kept condition (the verdict before the exception),
+    "mk" per marked condition [its value in the passing text, inside the band there, texts inside of those measured].
+    The record carries the exception it was made under as "mo".
     """
     t0 = time.time()
     seed = SEED * 1_000_003 + index
@@ -176,39 +196,77 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
             out["in_cut"] = True
         return out
     rng = random.Random(seed)
+    mo = mark_only(kept)
     hands = {}
     for hand in sx.HANDS:
+        marks = mo.get(hand, [])
         fails: set[str] | None = None
         rec = {"p": False, "t": 0}
+        mk = {c: [None, False, 0, 0] for c in marks}
         for scribe in scribes_for(seed, scribes):
-            r = floors23_m1(device, core, scribe, hand, kept, rng)
+            r = floors23_m1(device, core, scribe, hand, kept, rng, marks)
             rec["t"] += r["texts"]
-            if r["passed"]:
+            if marks:
+                for c in marks:
+                    mk[c][2] += r["mk"][c][0]
+                    mk[c][3] += r["mk"][c][1]
+                if r["cut"]["passed"] and not rec["p"]:
+                    rec.update(p=True, s=str(scribe), at=r["cut"]["at"], m1=r["cut"]["m1"])
+                    for c in marks:
+                        mk[c][:2] = r["cut"]["mk"][c]
+                elif not rec["p"]:
+                    fails = set(r["cut"]["fails"]) if fails is None else fails & set(r["cut"]["fails"])
+            elif r["passed"]:
                 rec.update(p=True, s=str(scribe), at=r["at"], m1=r["m1"])
+            else:
+                fails = set(r["fails"]) if fails is None else fails & set(r["fails"])
+            if r["passed"]:
                 break
-            fails = set(r["fails"]) if fails is None else fails & set(r["fails"])
         if not rec["p"]:
             rec["fails"] = sorted(fails or ())
+        if marks:
+            rec["full"] = r["passed"]
+            rec["mk"] = mk
         hands[hand] = rec
+    if mo:
+        out["mo"] = mo
     out["hands"] = hands
     out["sec"] = round(time.time() - t0, 2)
     return out
 
 
-def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, kept: list[str], rng: random.Random) -> dict:
+def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, kept: list[str], rng: random.Random, marks: list[str] = ()) -> dict:
     """
     sieve_axes.floors23, and whether the seam M1 is inside the hand's band in SOME text of the scan (M1 on its own,
     not jointly: the check kept it at 95 % alone and dropped it from the joint set over one plant). Once the kept
     conditions pass, the scan goes on for M1 alone until found.
+
+    marks (MARK_ONLY of the hand): the scan, its texts and its random draws stay those of every kept condition (the
+    return without "cut" is the verdict with them); "cut" is the verdict over the kept conditions but the marks, taken
+    at its first passing text of the same scan, with the marks' [value, inside] there; "mk" counts per mark the texts
+    it was inside of those measured.
     """
     band = sx.bands()[hand]
     want = set(kept) | {"M1"}
+    cut = [c for c in kept if c not in marks]
     order = list(sg.LANGUAGES)
     rng.shuffle(order)
     fails_every: set[str] | None = None
+    cut_fails: set[str] | None = None
+    cut_at = None
+    cut_mk: dict[str, list] = {}
+    mk = {c: [0, 0] for c in marks}
     texts = 0
     passed_at = None
     m1 = False
+
+    def result(passed: bool, at: str | None = None) -> dict:
+        r = {"passed": True, "texts": texts, "at": at, "m1": m1} if passed else {"passed": False, "texts": texts, "fails": sorted(fails_every or ())}
+        if marks:
+            r["mk"] = mk
+            r["cut"] = {"passed": True, "at": cut_at, "m1": m1, "mk": cut_mk} if cut_at else {"passed": False, "fails": sorted(cut_fails or ())}
+        return r
+
     for group in order:
         key_seed = rng.randrange(2**31)
         for f in sx.AXIS_F:
@@ -221,11 +279,19 @@ def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, 
                 fails_every = fails if fails_every is None else fails_every & fails
                 if not fails:
                     passed_at = f"{group} F {f}"
+                if marks:
+                    for c in marks:
+                        mk[c][0] += c not in fails
+                        mk[c][1] += 1
+                    if cut_at is None:
+                        cf = fails - set(marks)
+                        cut_fails = cf if cut_fails is None else cut_fails & cf
+                        if not cf:
+                            cut_at = f"{group} F {f}"
+                            cut_mk = {c: [round(values[c], 4), c not in fails] for c in marks}
             if passed_at is not None and m1:
-                return {"passed": True, "texts": texts, "at": passed_at, "m1": True}
-    if passed_at is not None:
-        return {"passed": True, "texts": texts, "at": passed_at, "m1": False}
-    return {"passed": False, "texts": texts, "fails": sorted(fails_every or ())}
+                return result(True, passed_at)
+    return result(passed_at is not None, passed_at)
 
 
 class Progress:
@@ -266,11 +332,15 @@ def run(args: argparse.Namespace) -> None:
     if args.limit:
         positions = positions[: args.limit]
     name = status_name(args) or f"sieve_pool_{args.space}_{args.shard}of{args.shards}"
-    state = {"space": args.space, "shard": args.shard, "shards": args.shards, "kept": kept, "records": [], "finished": False}
+    state = {"space": args.space, "shard": args.shard, "shards": args.shards, "kept": kept, "mark_only": mark_only(kept), "records": [], "finished": False}
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
         if args.checkpoint.exists():
-            state = json.loads(args.checkpoint.read_text())
+            old = json.loads(args.checkpoint.read_text())
+            if old.get("mark_only", {}) == state["mark_only"]:
+                state = old
+            else:
+                print(f"checkpoint made under mark-only {old.get('mark_only', {})}, now {state['mark_only']}: {len(old['records'])} records dropped, the shard starts afresh", flush=True)
     lamac.install_stop()
     print(__doc__.split("\n\n")[0].strip())
     print(f"space {space.name}: {space.size:,} cores; shard {args.shard}/{args.shards}: {len(positions)} cores, {len(state['records'])} done; kept {', '.join(kept)}", flush=True)
@@ -296,20 +366,30 @@ def run(args: argparse.Namespace) -> None:
     report(state["records"])
 
 
-VARIANTS = (("13 conditions", "plain"), ("+ readback as a cut", "readback"), ("+ M1 on its own", "m1"))
+VARIANTS = (("kept conditions", "plain"), ("+ readback as a cut", "readback"), ("+ M1 on its own", "m1"), ("+ marked as a cut", "full"))
+
+
+def stale(r: dict, hand: str) -> bool:
+    """A record whose floors 2+3 for the hand ran under another MARK_ONLY than now (records before it carry no "mo")."""
+    return "hands" in r and r.get("mo", {}).get(hand, []) != list(MARK_ONLY.get(hand, ()))
 
 
 def alive(r: dict, hand: str, variant) -> bool:
-    """variant: plain / readback (also the readback mark) / m1 (also M1 inside in some text; None when not recorded)."""
+    """
+    variant: plain / readback (also the readback mark) / m1 (also M1 inside in some text; None when not recorded) /
+    full (also the MARK_ONLY conditions as a cut, the verdict before the exception). A stale record is never alive.
+    """
     if variant is True:
         variant = "readback"
     elif variant is False:
         variant = "plain"
-    ok = "hands" in r and r["hands"][hand]["p"]
+    ok = "hands" in r and not stale(r, hand) and r["hands"][hand]["p"]
     if variant == "readback":
         return ok and r.get("rbp", False)
     if variant == "m1":
         return ok and r["hands"][hand].get("m1", False)
+    if variant == "full":
+        return ok and r["hands"][hand].get("full", True)
     return ok
 
 
@@ -324,6 +404,8 @@ def cost(records: list[dict]) -> None:
     print(f"\n  COST from {len(records)} cores: floor 1 + readback {statistics.fmean(rb) if rb else 0:.2f} s a floor-1 survivor, floors 2+3 {statistics.fmean(f23) if f23 else 0:.1f} s a core that reaches them")
     for label, variant in VARIANTS:
         rows = with_m1 if variant == "m1" else records
+        if variant == "full":
+            continue
         secs = [r["rb_sec"] if variant == "readback" and "rb_sec" in r and not r.get("rbp", False) else r["sec"] for r in rows]
         if not secs:
             print(f"   {label}: no records that hold it")
@@ -348,12 +430,23 @@ def report(records: list[dict]) -> None:
     print(f"\n  floor 1 cuts {n - len(f1)} of {n} = {(n - len(f1)) / n:.1%}; reasons " + ", ".join(f"{k} {v}" for k, v in Counter(x for r in records for x in r["f1"]).most_common()))
     print(f"  readback (a mark, not verified, FAKTA I158) would cut {len(f1) - len(rbp)} of {len(f1)} floor-1 survivors = {(len(f1) - len(rbp)) / max(1, len(f1)):.1%}")
     for hand in sx.HANDS:
-        ok = [r for r in reached if r["hands"][hand]["p"]]
-        cut = 1 - len(ok) / max(1, len(reached))
-        power = "" if cut >= POWER or not reached else "  UNDECIDABLE (no power)"
-        fails = Counter(c for r in reached if not r["hands"][hand]["p"] for c in r["hands"][hand].get("fails", ()))
+        old = [r for r in reached if stale(r, hand)]
+        if old:
+            print(f"  hand {hand}: {len(old)} records that reached floors 2+3 under another mark-only (before {', '.join(MARK_ONLY.get(hand, ())) or 'it'} was lifted) LEFT OUT of this hand (its cores counted as not surviving; send their jobs again)")
+        fresh = [r for r in reached if not stale(r, hand)]
+        if reached and not fresh:
+            print(f"  hand {hand}: no record under today's mark-only reached floors 2+3")
+            continue
+        ok = [r for r in fresh if r["hands"][hand]["p"]]
+        cut = 1 - len(ok) / max(1, len(fresh))
+        power = "" if cut >= POWER or not fresh else "  UNDECIDABLE (no power)"
+        fails = Counter(c for r in fresh if not r["hands"][hand]["p"] for c in r["hands"][hand].get("fails", ()))
         alive_n = {v: sum(alive(r, hand, v) for r in records) for _, v in VARIANTS}
-        print(f"  hand {hand}: floors 2+3 cut {len(reached) - len(ok)} of {len(reached)} = {cut:.1%}{power}; survive of {n}: " + ", ".join(f"{label} {alive_n[v]} = {alive_n[v] / n:.2%}" for label, v in VARIANTS) + "; failing in every text: " + ", ".join(f"{c} {k}" for c, k in fails.most_common(8)))
+        print(f"  hand {hand}: floors 2+3 cut {len(fresh) - len(ok)} of {len(fresh)} = {cut:.1%}{power}; survive of {n}: " + ", ".join(f"{label} {alive_n[v]} = {alive_n[v] / n:.2%}" for label, v in VARIANTS) + "; failing in every text: " + ", ".join(f"{c} {k}" for c, k in fails.most_common(8)))
+        for c in MARK_ONLY.get(hand, ()):
+            mk = [r["hands"][hand]["mk"][c] for r in fresh]
+            out_there = sum(not r["hands"][hand]["mk"][c][1] for r in ok)
+            print(f"    {c} only marks hand {hand}: of its {len(ok)} floors-2+3 survivors {c} is outside the band in the passing text of {out_there}, and {len(ok) - sum(r['hands'][hand]['full'] for r in ok)} pass no text with {c} as a cut; {c} inside in {sum(m[2] for m in mk)} of {sum(m[3] for m in mk)} measured texts")
     print(f"  hands {', '.join(sx.UNDECIDABLE_HANDS)}: undecidable (no targets), never cut")
 
 
@@ -400,7 +493,7 @@ def summary(args: argparse.Namespace) -> None:
 def load_records(files: list[str]) -> list[dict]:
     """
     One record a core from the checkpoints or RESULT lines; a cut run and its complement are merged: the record where
-    floors 2+3 ran wins, a complement's "in_cut" placeholder never does.
+    floors 2+3 ran wins, a complement's "in_cut" placeholder never does, one under today's MARK_ONLY beats a stale one.
     """
     best: dict[int, dict] = {}
     paths = [Path(f) for f in files] if files else sorted(Path("checkpoints").glob("sieve_pool_*.json")) + sorted(Path(".").glob("lamac_sieve_pool_*_run.txt"))
@@ -411,12 +504,30 @@ def load_records(files: list[str]) -> list[dict]:
             recs = (json.loads(line[7:]) for line in path.read_text().splitlines() if line.startswith("RESULT "))
         for r in recs:
             old = best.get(r["i"])
-            if old is None or ("hands" in r and "hands" not in old) or (old.get("in_cut") and not r.get("in_cut")):
+            if old is None or ("hands" in r and "hands" not in old) or (old.get("in_cut") and not r.get("in_cut")) or (any(stale(old, h) for h in sx.HANDS) and "hands" in r and not any(stale(r, h) for h in sx.HANDS)):
                 best[r["i"]] = r
     return [r for r in best.values() if not r.get("in_cut")]
 
 
 JOB_TAG = {"mark": "", "cut": "cut_", "complement": "compl_"}
+
+
+def redo_jobs(jobs_file: str) -> list[str]:
+    """
+    The lines of a job file whose checkpoint in checkpoints/ (run from data/) was made under another MARK_ONLY than
+    now and holds a core that reached floors 2+3 (a shard where none did reads the same under any MARK_ONLY).
+    """
+    out = []
+    for line in Path(jobs_file).read_text().splitlines():
+        if "--job" not in line.split():
+            continue
+        words = line.split()
+        path = Path("checkpoints") / f"{words[words.index('--job') + 1]}.json"
+        if path.exists():
+            state = json.loads(path.read_text())
+            if state.get("mark_only", {}) != mark_only(state["kept"]) and any("hands" in r for r in state["records"]):
+                out.append(line)
+    return out
 
 
 def job_lines(space_name: str, shards: int, readback: str = "mark") -> list[str]:
@@ -732,6 +843,11 @@ def check_summary(args: argparse.Namespace) -> None:
         axes[core.driver] = all(ok.values())
         wrong = statistics.median(x[0] for x in r["tw"]) if r.get("tw") else float("nan")
         print(f"   {core.driver:12} plant {i:2} ({sx.twin_of(core).driver} as the twin): readback {rb_rates[i]:.0%}, floors 2+3 joint {joint[i]:.0%}, twin fails {twin_fail:.0%} (wrong median {wrong:.3f}) -> {'INCLUDE' if axes[core.driver] else 'EXCLUDE: ' + ', '.join(k for k, v in ok.items() if not v)}")
+    for hand, marks in MARK_ONLY.items():
+        own = [i for i in range(len(ps)) if sx.HANDS[i % 3] == hand]
+        lifted = [p_pass(i, [c for c in keep if c not in marks]) for i in own]
+        print(f"\n  MARK ONLY for hand {hand} ({', '.join(marks)} marks, never cuts): joint of its plants without it "
+              + " ".join(f"{100 * x:.0f}" for x in lifted) + f" (with it {' '.join(f'{100 * joint[i]:.0f}' for i in own)}); a subset of the kept conditions passes at least as often")
     overall = [rb_rates[i] * joint[i] for i in range(len(ps))]
     print("\n  ALL FLOORS per plant (readback x floors 2+3): " + " ".join(f"{100 * o:.0f}" for o in overall) + f"; min {min(overall):.0%}")
     passed = f1_ok and not garbled["passed"] and min(joint) >= KEEP and bool(keep)
@@ -861,7 +977,7 @@ def check_jobs(per: int) -> list[str]:
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary", "skip-pilot", "skip-pilot-summary"))
+    p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary", "skip-pilot", "skip-pilot-summary", "redo-jobs"))
     p.add_argument("--plants", default="0:999")
     p.add_argument("--pairs", default="0:999")
     p.add_argument("--readback", default="mark", choices=READBACK_MODES, help="run, jobs: mark (floors 2+3 for every floor-1 survivor), cut (only cores that read back), complement (only cores that do not)")
@@ -893,6 +1009,9 @@ def main() -> None:
         skip_pilot_part(a)
     elif a.what == "skip-pilot-summary":
         skip_pilot_summary(a)
+    elif a.what == "redo-jobs":
+        for line in redo_jobs(a.files[0]):
+            print(line)
     else:
         summary(a)
 
