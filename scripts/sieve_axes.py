@@ -42,8 +42,9 @@ Readback  as sieve_readback.py: the reader knows the setting (and the automaton'
           pass when some of KEYS keys (a language each) has amb2 <= TAU. Markers are cut off by place (the reader
           reads them as the setting). The look ahead past the true cut uses the true contexts (turn, quarter) of
           the following letters: generous to the machine.
-Targets   per hand 1, 2, 3 (sieve_targets.json, plain): band = [min over the six stacks - tol, max + tol] of that
-          hand; the text in the shape of the hand's even pages (bucket stack). Hands 4 and 5 (544 and 874 words of
+Targets   per hand 1, 2, 3 (sieve_targets.json, plain and plain_bench_e): band = [min over the six stacks - tol,
+          max + tol] of that hand, the hull over the bare bench read as e e and as e (23 Oct 2026, an alternative of
+          every word, sieve_targets.py Bench); the text in the shape of the hand's even pages (bucket stack). Hands 4 and 5 (544 and 874 words of
           paragraphs) have no targets: undecidable, never cut.
 
 What RemoteFox said vs what the agent added (axes, not fixed choices): RemoteFox said the cell is a sign with
@@ -791,26 +792,39 @@ def judge_readback(device: Device, core: Core, seed: int, keys: int = KEYS, page
     return {**best, "passed": best[measure] <= TAU}
 
 
-_BANDS: dict | None = None
+BENCH_READINGS = ("plain", "plain_bench_e")
+_BANDS: dict[tuple[str, ...], dict] = {}
 
 
-def bands() -> dict[str, dict[str, tuple[float | None, float | None]]]:
-    """Per hand and condition the band of the manuscript: [min over stacks - tol, max + tol] by direction."""
-    global _BANDS
-    if _BANDS is None:
-        data = sieve_data.load("sieve_targets")
-        conditions, plain = data["conditions"], data["variants"]["plain"]
-        _BANDS = {}
-        for hand in HANDS:
-            _BANDS[hand] = {}
-            for code, t in plain["targets"].items():
-                vals = [plain["values"][stack][hand]["all"][code] for stack in plain["values"]]
+def bands(readings: tuple[str, ...] = BENCH_READINGS) -> dict[str, dict[str, tuple[float | None, float | None]]]:
+    """
+    Per hand and condition the band of the manuscript: [min over stacks - tol, max + tol] by direction, the hull
+    over the readings of the bare bench (sieve_targets, Bench: e e and e are alternatives of every word, a mixture
+    lies between them); each reading with its own tol.
+    """
+    if readings in _BANDS:
+        return _BANDS[readings]
+    data = sieve_data.load("sieve_targets")
+    conditions = data["conditions"]
+    out: dict[str, dict[str, tuple[float | None, float | None]]] = {}
+    for hand in HANDS:
+        out[hand] = {}
+        for code in data["variants"]["plain"]["targets"]:
+            los, his = [], []
+            for name in readings:
+                variant = data["variants"][name]
+                t = variant["targets"][code]
+                vals = [variant["values"][stack][hand]["all"][code] for stack in variant["values"]]
                 vals = [v for v in vals if v == v]
-                d = conditions[code]["direction"]
-                lo = min(vals) - t["tol"] if vals and d in ("range", "min") else None
-                hi = max(vals) + t["tol"] if vals and d in ("range", "max") else None
-                _BANDS[hand][code] = (lo, hi)
-    return _BANDS
+                if vals:
+                    los.append(min(vals) - t["tol"])
+                    his.append(max(vals) + t["tol"])
+            d = conditions[code]["direction"]
+            lo = min(los) if los and d in ("range", "min") else None
+            hi = max(his) if his and d in ("range", "max") else None
+            out[hand][code] = (lo, hi)
+    _BANDS[readings] = out
+    return out
 
 
 def floors23(device: Device, core: Core, scribe: Scribe, hand: str, kept: list[str], rng: random.Random, langs: tuple[str, ...] = sg.LANGUAGES, fs: tuple[float, ...] = AXIS_F) -> dict:

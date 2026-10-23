@@ -30,7 +30,11 @@ Check     (check) planted machines over every value of every new axis (cell, gra
           (a fresh key in each of the 9 languages x 5 F, as run scans them); a condition stays when every plant passes >= 95 %, then
           while some plant's joint P(pass) is under 95 % the condition whose removal raises the lowest joint most is
           dropped (sieve_grammar.check3). Negative control: a garbled machine (every cell a random o/l/d string) must
-          fail the readback. Errors only local (sieve_axes).
+          fail the readback. Errors only local (sieve_axes). The bench (23 Oct 2026): the plant's own text is read
+          with the bare bench as e e and as e (the wheel's pieces and the nulls, sieve_grammar.bench_reading), the
+          band is the hull of the two (as the run's band over the manuscript's two readings, sieve_axes.bands); the
+          summary prints the joint with the e e centre alone and the e centre alone beside it: the plant read with
+          the bench as e must pass as with e e.
 Skip      (skip-pilot, 23 Oct 2026) whether the sieve sees the FULL periodic skip (every N letters, N 2..12): 240
           cores of l2 and each with a skip, cut mode, beside the twin with another seed as noise; if not, the axis
           belongs to the decryption, not to the sieve (skip-pilot-summary).
@@ -491,10 +495,13 @@ def draw_languages(i: int, d: int) -> list[str]:
     return [own] + others
 
 
-def check_text(i: int, d: int, l: int, fi: int) -> dict[str, float]:
-    """Plant i, draw d (0 = its own 'manuscript'), language l of the draw, F index fi: the values of every candidate."""
+def check_text(i: int, d: int, l: int, fi: int, device: sx.Device | None = None) -> dict[str, float]:
+    """
+    Plant i, draw d (0 = its own 'manuscript'), language l of the draw, F index fi: the values of every candidate.
+    device: another Device of the plant's program (one built under sieve_grammar.bench_reading for the bench as e).
+    """
     core, scribe, _ = plants()[i]
-    device = device_of(core.program)
+    device = device or device_of(core.program)
     if d == 0:
         rng = random.Random(SEED * 7919 + i)
         group, f = centre_of(i)
@@ -515,18 +522,57 @@ def status_name(args: argparse.Namespace) -> str | None:
     return stem if stem.startswith("try_") else None
 
 
+def bench_centre(i: int) -> dict[str, float]:
+    """Plant i's own 'manuscript' read with the bare bench as e: the wheel's pieces and the nulls (same seed, fresh Device)."""
+    core = plants()[i][0]
+    with sg.bench_reading("e"):
+        return check_text(i, 0, 0, 0, sx.Device(sg.wheel(), core.program))
+
+
+def hull(a: tuple[float | None, float | None], b: tuple[float | None, float | None]) -> tuple[float | None, float | None]:
+    return (None if a[0] is None else min(a[0], b[0]), None if a[1] is None else max(a[1], b[1]))
+
+
+def pack_masks(*lists: list[int]) -> str:
+    """Equal lists of bit masks (< 2**32) as one zlib-compressed base85 string (~4 to 5 characters a text for three)."""
+    import zlib
+    import base64
+
+    data = b"".join(x.to_bytes(4, "little") for xs in lists for x in xs)
+    return base64.b85encode(zlib.compress(data, 9)).decode()
+
+
+def unpack_masks(packed: str, parts: int = 3) -> list[list[int]]:
+    import zlib
+    import base64
+
+    data = zlib.decompress(base64.b85decode(packed))
+    xs = [int.from_bytes(data[k : k + 4], "little") for k in range(0, len(data), 4)]
+    n = len(xs) // parts
+    return [xs[k * n : (k + 1) * n] for k in range(parts)]
+
+
 def check_part(args: argparse.Namespace) -> None:
     """
     The plants a:b (--plants), one process: per plant one RESULT line with floor 1, the SEEDS readback judgements and,
-    for every text of the draws, a bit mask of the candidates inside the plant's own value +- tol (compact: a try's
-    output is cut at ~40 kB). check-summary joins the parts.
+    for every text of the draws, a bit mask of the candidates inside the plant's band (compact: a try's output is cut
+    at ~40 kB). check-summary joins the parts.
+
+    The band (23 Oct 2026, bench): the plant's own text read with the bare bench as e e (the canon, centre) and as e
+    (bench_centre), each +- its reading's tol (sieve_targets plain / plain_bench_e), the hull of the two, as the
+    run's band is the hull over the manuscript's two readings (sieve_axes.bands). masks = inside the hull (the
+    verdict); xee / xe = the bits inside the hull but outside the band of the e e / e centre alone (mostly 0).
+    The draws are the machine as the run writes it (canonical reading).
     """
     tg = sg.load_targets()
     conditions, targets = tg["conditions"], tg["targets"]
+    targets_e = sieve_data.load("sieve_targets")["variants"][st.BENCH_VARIANTS["plain"]]["targets"]
     ps = plants()
     a, b = (int(x) for x in args.plants.split(":"))
     b = min(b, len(ps))
     codes = candidates()
+    if len(codes) > 32:
+        raise ValueError(f"{len(codes)} candidates do not fit the 32-bit masks of pack_masks")
     name = status_name(args)
     print(f"CHECK PART plants {a}:{b} of {len(ps)}; candidates {' '.join(codes)}", flush=True)
     per_plant = SEEDS + 1 + DRAWS * CHECK_LANGUAGES * len(sx.AXIS_F)
@@ -551,21 +597,29 @@ def check_part(args: argparse.Namespace) -> None:
             r = sx.judge_readback(device, core, 1000 * i + s_, twin=twin)
             tw.append([round(r["wrong"], 3), r["passed"]])
         centre = check_text(i, 0, 0, 0)
-        f1 = sg.floor1(sx.static(device, core), centre["M19"], centre["M22"])
-        nan = [c for c in codes if centre[c] != centre[c]]
-        bands = {c: sg.band_around(centre, targets, conditions, c) for c in codes if c not in nan}
-        masks = []
+        centre_e = bench_centre(i)
+        f1 = sg.floor1(sx.static(device, core), max(centre["M19"], centre_e["M19"]), max(centre["M22"], centre_e["M22"]))
+        nan = [c for c in codes if centre[c] != centre[c] or centre_e[c] != centre_e[c]]
+        band_ee = {c: sg.band_around(centre, targets, conditions, c) for c in codes if c not in nan}
+        band_e = {c: sg.band_around(centre_e, targets_e, conditions, c) for c in codes if c not in nan}
+        bands = {c: hull(band_ee[c], band_e[c]) for c in band_ee}
+        masks, xee, xe = [], [], []
         for d in range(1, DRAWS + 1):
             for l in range(CHECK_LANGUAGES):
                 for fi in range(len(sx.AXIS_F)):
                     v = check_text(i, d, l, fi)
                     bits = sum(1 << k for k, c in enumerate(codes) if c in nan or sg.inside(v[c], *bands[c]))
-                    masks.append(format(bits, "x"))
+                    out_ee = sum(1 << k for k, c in enumerate(codes) if c not in nan and not sg.inside(v[c], *band_ee[c]))
+                    out_e = sum(1 << k for k, c in enumerate(codes) if c not in nan and not sg.inside(v[c], *band_e[c]))
+                    masks.append(bits)
+                    xee.append(bits & out_ee)
+                    xe.append(bits & out_e)
                     if progress:
                         progress.done += 1
                         progress.put(f"plant {i} texts")
         print(f"  plant {i}: {core} || {scribe} ({label})", flush=True)
-        print("RESULT " + json.dumps({"kind": "plant", "i": i, "core": str(core), "f1": f1, "rb": rb, "tw": tw, "nan": nan, "codes": codes, "masks": masks}), flush=True)
+        shift = {c: round(centre_e[c] - centre[c], 4) for c in codes if c not in nan}
+        print("RESULT " + json.dumps({"kind": "plant", "i": i, "core": str(core), "f1": f1, "rb": rb, "tw": tw, "nan": nan, "codes": codes, "packed": pack_masks(masks, xee, xe), "shift": shift}), flush=True)
     if progress:
         progress.put("done", force=True)
 
@@ -583,6 +637,10 @@ def check_summary(args: argparse.Namespace) -> None:
             if r["kind"] == "garbled":
                 garbled = r
             elif r["core"] == str(ps[r["i"]][0]):
+                if "packed" in r:
+                    r["masks"], r["xee"], r["xe"] = unpack_masks(r.pop("packed"))
+                else:
+                    r["masks"] = [int(x, 16) for x in r["masks"]]
                 recs[r["i"]] = r
     missing = [i for i in range(len(ps)) if i not in recs]
     codes = candidates()
@@ -600,9 +658,12 @@ def check_summary(args: argparse.Namespace) -> None:
     texts = DRAWS * CHECK_LANGUAGES * len(sx.AXIS_F)
     per_draw = CHECK_LANGUAGES * len(sx.AXIS_F)
 
-    def p_pass(i: int, cs: list[str]) -> float:
+    def p_pass(i: int, cs: list[str], alone: str | None = None) -> float:
+        """alone: None the hull (the verdict), "xee" / "xe" the band of the e e / e centre alone."""
         need = sum(1 << codes.index(c) for c in cs)
-        m = [int(x, 16) for x in recs[i]["masks"]]
+        m = recs[i]["masks"]
+        if alone:
+            m = [a & ~x for a, x in zip(m, recs[i][alone])]
         return statistics.fmean(any(m[d * per_draw + k] & need == need for k in range(per_draw)) for d in range(texts // per_draw))
 
     print("\n  FLOOR 1 and READBACK per plant:")
@@ -633,7 +694,7 @@ def check_summary(args: argparse.Namespace) -> None:
 
         def misses(c: str) -> int:
             bit = 1 << codes.index(c)
-            return sum(not int(x, 16) & bit for i in low_plants for x in recs[i]["masks"])
+            return sum(not x & bit for i in low_plants for x in recs[i]["masks"])
 
         def gain(c: str) -> tuple[float, float, int]:
             after = [p_pass(i, [k for k in keep if k != c]) for i in range(len(ps))]
@@ -643,6 +704,21 @@ def check_summary(args: argparse.Namespace) -> None:
         keep.remove(worst)
         joint = [p_pass(i, keep) for i in range(len(ps))]
         print(f"  joint under {KEEP:.0%}: dropped {worst}; joint min now {min(joint):.0%}")
+    bench = None
+    if all("xe" in recs[i] for i in range(len(ps))):
+        print("\n  BENCH (23 Oct 2026): the plant's own text read with the bare bench as e e and as e, the band the hull of both")
+        print("  (as the run's band over the manuscript's two readings); joint of the kept per plant, hull / e e alone / e alone:")
+        j_ee = [p_pass(i, keep, "xee") for i in range(len(ps))]
+        j_e = [p_pass(i, keep, "xe") for i in range(len(ps))]
+        for i in range(len(ps)):
+            moved = sorted(recs[i]["shift"].items(), key=lambda kv: -abs(kv[1]))[:3]
+            print(f"   plant {i:2}: {100 * joint[i]:4.0f} / {100 * j_ee[i]:4.0f} / {100 * j_e[i]:4.0f}   centre e - e e, largest: " + ", ".join(f"{c} {v:+.3f}" for c, v in moved))
+        print(f"   min: hull {min(joint):.0%}, e e alone {min(j_ee):.0%}, e alone {min(j_e):.0%} -> the plant read with the bench as e "
+              + ("passes as with e e" if min(j_e) >= KEEP else "passes only through the hull"))
+        bench = {"joint_min_ee": min(j_ee), "joint_min_e": min(j_e)}
+    else:
+        print("\n  BENCH: parts from before 23 Oct 2026 (masks without the bench): the band is the e e centre alone, no bench check")
+
     print("\n  NEW AXES (23 Oct 2026): the plant of every new driver value must pass floor 1, read back >= 95 %, pass floors 2+3")
     print(f"  jointly >= 95 % on its own text, and its text read by a reader WITHOUT the axis (sieve_axes.twin_of) must fail the")
     print(f"  readback (share of letters not read exactly > {sx.TAU}) in >= 95 % of {SEEDS} seeds; else the sieve does not see the axis.")
@@ -662,7 +738,7 @@ def check_summary(args: argparse.Namespace) -> None:
     print(f"  kept: {', '.join(keep)}")
     print(f"  dropped: {', '.join(c for c in codes if c not in keep)}")
     print(f"  CHECK {'PASSED' if passed else 'FAILED'} (floor 1 {f1_ok}, garbled fails {not garbled['passed']}, floors 2+3 joint min {min(joint):.0%}; readback >= {KEEP:.0%} for all {rb_ok}: a mark, not a floor, FAKTA I158)")
-    sieve_data.put("sieve_pool_check", {"kept": keep, "passed": passed, "joint_min": min(joint), "readback_ok": rb_ok, "floor1_ok": f1_ok, "new_axes": axes})
+    sieve_data.put("sieve_pool_check", {"kept": keep, "passed": passed, "joint_min": min(joint), "readback_ok": rb_ok, "floor1_ok": f1_ok, "new_axes": axes, "bench": bench})
 
 
 PREDICTION = """PREDICTION (written before the numbers of this run, 23 Oct 2026; the run before kept M2 M3y M4 M6 M7 M8
@@ -670,7 +746,11 @@ PREDICTION = """PREDICTION (written before the numbers of this run, 23 Oct 2026;
   the word skip +1/-1/+k/-k, all on ring 3 item -> ring 1 arc, the only kind of readable program that sees the
   turn). M28 (inner word link, tol 0.13 around the plant's own value) stays alone >= 95 % on every plant; the joint
   may drop one more condition. The new plants read back >= 95 % (amb2 median ~0.06 locally, max 0.099: close to
-  TAU, one may fall under 95 %), their twins fail 100 % (wrong 0.55 to 0.92 locally). Floor 1 all, garbled fails."""
+  TAU, one may fall under 95 %), their twins fail 100 % (wrong 0.55 to 0.92 locally). Floor 1 all, garbled fails.
+  Bench (added the same day, 3 plants x 2 draws locally): the plant read with the bench as e passes about as with e e
+  (joint per text 0.07 / 0.48 / 0.30 against 0.09 / 0.53 / 0.29); the hull widens the band, so the kept set holds
+  or grows. The e centre is a fresh draw as well (its nulls are shorter, the random stream parts): the hull of the
+  two centres also carries the noise of a second draw, a margin the run's hull (two fixed readings) does not have."""
 
 
 SKIP_PILOT = 240

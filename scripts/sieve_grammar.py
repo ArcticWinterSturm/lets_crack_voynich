@@ -113,6 +113,7 @@ import math
 import time
 import random
 import argparse
+import contextlib
 import dataclasses
 import itertools
 import statistics
@@ -298,12 +299,36 @@ class Device:
 
 
 _UNITS: dict[str, Word] = {}
+BENCH = "ee"
 
 
 def units_of(text: str) -> Word:
     if text not in _UNITS:
-        _UNITS[text] = st.canonical_units(text)
+        _UNITS[text] = st.canonical_units(text, BENCH)
     return _UNITS[text]
+
+
+@contextlib.contextmanager
+def bench_reading(bench: str):
+    """
+    The machine's side read with the bare bench as `bench` (sieve_targets.BENCHES) inside the block: the wheel's
+    pieces (units_of) and the nulls drawn from the manuscript (foreign_source, seam_source); the caches are dropped
+    on entry and on exit. A Device built before the block keeps its pieces: build a fresh one inside. Only for the
+    check (sieve_pool check: the plant's own text with the bench read as e); a run reads the canon, e e.
+    """
+    global BENCH, _FOREIGN, _SEAM
+    if bench not in st.BENCHES:
+        raise ValueError(f"bench reads as one of {st.BENCHES}, not {bench!r}")
+    before = BENCH
+    BENCH = bench
+    _UNITS.clear()
+    _FOREIGN = _SEAM = None
+    try:
+        yield
+    finally:
+        BENCH = before
+        _UNITS.clear()
+        _FOREIGN = _SEAM = None
 
 
 def edit(units: Word, name: str, wheel: wp.Wheel, out: tuple[int, int], turn: int) -> Word | None:
@@ -377,7 +402,7 @@ def shape() -> list[list[int]]:
 def foreign_source() -> list[Word]:
     global _FOREIGN
     if _FOREIGN is None:
-        _FOREIGN = [st.canonical_units("".join(w)) for p in corpus.paragraphs(metrics.STACKS["bucket"], hands="23") for line in p for w in line]
+        _FOREIGN = [st.canonical_units("".join(w), BENCH) for p in corpus.paragraphs(metrics.STACKS["bucket"], hands="23") for line in p for w in line]
         _FOREIGN = [w for w in _FOREIGN if w]
     return _FOREIGN
 
@@ -392,7 +417,7 @@ def seam_source() -> dict[str, list[Word]]:
         _SEAM = {}
         for p in corpus.paragraphs(metrics.STACKS["bucket"], hands="23"):
             for line in p:
-                units = [st.canonical_units("".join(w)) for w in line]
+                units = [st.canonical_units("".join(w), BENCH) for w in line]
                 units = [u for u in units if u]
                 for a, b in zip(units, units[1:]):
                     _SEAM.setdefault(st.coarse(a)[-1], []).append(b)

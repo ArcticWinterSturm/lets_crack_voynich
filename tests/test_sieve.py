@@ -59,3 +59,19 @@ def test_measures_see_a_planted_seam():
     values = st.measures(pages, rng)
     assert values["M1"] > 1.0
     assert values["M4"] < 0.1
+
+
+def test_bench_e_reads_only_the_bare_bench_as_one_e():
+    assert st.canonical_units("chedy") == ("e", "e", "e", "d", "y")
+    assert st.canonical_units("chedy", "e") == ("e", "e", "d", "y")
+    for written in ("cthy", "shey", "qokeedy", "ckhey"):
+        assert st.canonical_units(written, "e") == st.canonical_units(written)
+
+
+def test_bench_reading_switches_the_machine_side_and_restores_the_canon():
+    before = sg.units_of("pchchy")
+    assert before == ("p", "e", "e", "e", "e", "y")
+    with sg.bench_reading("e"):
+        assert sg.units_of("pchchy") == ("p", "e", "e", "y")
+    assert sg.units_of("pchchy") == before
+    assert sg.BENCH == "ee"

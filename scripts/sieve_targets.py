@@ -39,10 +39,21 @@ M28 M28c M28w (23 Oct 2026, word_link.py) the word -> next word link inside a li
           other conditions keep their values bit by bit. --add M28 M28w measures only the codes named and merges
           them into the existing sieve_targets.json (values of every stack, hand and half; the targets recomputed
           from the values, the old ones the same).
+Bench     (23 Oct 2026, RemoteFox: the bare bench ch read as e e or as e is an alternative of the same word, not an
+          axis; bench_reading_axis.py: the wheel does not tell them apart) --bench-e measures every condition with
+          the bare bench read as one e (canonical_units bench "e", every other unit as before) into the variants
+          plain_bench_e and rs_hook_bench_e beside the old ones, which stay bit by bit. The sieve's band per hand is
+          the HULL of the two readings' bands (sieve_axes.bands): a word takes either reading, a text with some
+          benches read e e and others e lies between the two pure readings (the measures move with the share of
+          benches read e), so the hull holds every mixture at the price of one targets run; the pool pays nothing.
+          The machine's side (the wheel's pieces, the nulls drawn from the manuscript) stays in the canonical
+          reading e e: it is one end of the hull, the same conversion on both sides. --add does not touch the
+          bench variants: after a new --add run --bench-e again (bands() fails loud on a code it lacks).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py > sieve_targets_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py --add M28 M28c M28w > sieve_targets_m28_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py --bench-e > sieve_targets_bench_e_run.txt
 (writes scripts/sieve_targets.json, shipped in the code bundle: sieve_data.py)
 """
 
@@ -81,6 +92,9 @@ SEED = 1
 READING_CHECK = 64
 WORD_LINK_DRAWS = 10
 WORD_LINK_SEED = 28
+BENCHES = ("ee", "e")
+BENCH_E_UNIT = (("e", "e"), ("e",))
+BENCH_VARIANTS = {"plain": "plain_bench_e", "rs_hook": "rs_hook_bench_e"}
 
 Word = tuple[str, ...]
 Page = list[list[Word]]
@@ -133,6 +147,9 @@ BY_CODE = {c.code: c for c in CONDITIONS}
 def main() -> None:
     if sys.argv[1:2] == ["--add"]:
         add(sys.argv[2:])
+        return
+    if sys.argv[1:2] == ["--bench-e"]:
+        add_bench_e()
         return
     rng = random.Random(SEED)
     print("Sieve targets in the coarse alphabet of the wheel (canon_alphabet.unit_readings, canonical reading, coarse())")
@@ -205,6 +222,54 @@ def add(codes: list[str]) -> None:
     print("\nwritten scripts/sieve_targets.json")
 
 
+def add_bench_e() -> None:
+    """
+    The variants with the bare bench read as e (BENCH_VARIANTS) beside the old ones, every condition, merged into
+    scripts/sieve_targets.json; the old variants are not touched. The sieve's band is the hull over both readings
+    (sieve_axes.bands): the bench is an alternative of every word, and a text read with some benches as e e and
+    others as e lies between the two (module, Bench).
+    """
+    import sieve_data
+
+    out = sieve_data.load("sieve_targets")
+    print("Sieve targets with the bare bench read as e (canon_alphabet.unit_readings bench_e, the second reading of ch)")
+    print("PREDICTION (written before the numbers): M22 shorter by ~0.3 symbols, M20e lower, the seam M1 a little")
+    print("  different; the conditions without e (M3, M7, M19, M20q) the same up to the null's noise.")
+    for variant, hook in (("plain", False), ("rs_hook", True)):
+        rng = random.Random(SEED)
+        values: dict = {}
+        for stack, layers in metrics.STACKS.items():
+            for hands in HANDS:
+                pages = manuscript(layers, hands, hook, "e")
+                values.setdefault(stack, {})[hands] = {
+                    "all": measures(pages, rng),
+                    "even": measures(pages[0::2], rng),
+                    "odd": measures(pages[1::2], rng),
+                    "words": sum(len(line) for page in pages for line in page),
+                    "pages": len(pages),
+                }
+            print(f"  stack {stack:9}: " + ", ".join(f"hands {h} {values[stack][h]['words']} words" for h in HANDS), flush=True)
+        new = targets(values)
+        name = BENCH_VARIANTS[variant]
+        out["variants"][name] = {"values": values, "targets": new, "extra": out["variants"][variant]["extra"], "bench": "e"}
+        print(f"\n######## variant {name} (rs_hook {hook}, bench e)")
+        report(values, new, out["variants"][variant]["extra"])
+        old = out["variants"][variant]["targets"]
+        print(f"\n  the band of {variant} (bench e e) and {name} (bench e), all stacks, hands 1-3; hull = the sieve's band:")
+        for c in CONDITIONS:
+            if c.code in old and c.code in new:
+                a, b = old[c.code], new[c.code]
+                lo = None if a["lo"] is None else min(a["lo"], b["lo"])
+                hi = None if a["hi"] is None else max(a["hi"], b["hi"])
+                print(f"  {c.code:6} ee [{fmt_end(a['lo'])}, {fmt_end(a['hi'])}]  e [{fmt_end(b['lo'])}, {fmt_end(b['hi'])}]  hull [{fmt_end(lo)}, {fmt_end(hi)}]")
+    sieve_data.put("sieve_targets", out)
+    print("\nwritten scripts/sieve_targets.json")
+
+
+def fmt_end(x: float | None) -> str:
+    return "   -inf/+inf" if x is None else f"{x:7.3f}"
+
+
 def coarse(units: Word, hook: bool = False, merge_pf: bool = False) -> Word:
     """A string of the wheel's units in the coarse alphabet (module docstring); the same function for both sides."""
     u = [("p" if x == "f" else x) if merge_pf else x for x in units]
@@ -224,18 +289,24 @@ def coarse(units: Word, hook: bool = False, merge_pf: bool = False) -> Word:
     return tuple(out)
 
 
-def canonical_units(written: str) -> Word:
-    """The canonical reading of a written word (the first reading of every unit), flattened into the wheel's units."""
-    return tuple(s for unit in canon.unit_readings(written) for s in unit[0])
+def canonical_units(written: str, bench: str = "ee") -> Word:
+    """
+    The canonical reading of a written word (the first reading of every unit), flattened into the wheel's units;
+    bench "e" takes the other reading of a bare ch (canon_alphabet.unit_readings bench_e), every other unit as before.
+    """
+    if bench not in BENCHES:
+        raise ValueError(f"bench reads as one of {BENCHES}, not {bench!r}")
+    units = canon.unit_readings(written, bench_e=bench == "e")
+    return tuple(s for unit in units for s in (unit[1] if bench == "e" and unit == BENCH_E_UNIT else unit[0]))
 
 
-_WORDS: dict[tuple[str, bool], Word] = {}
+_WORDS: dict[tuple[str, bool, str], Word] = {}
 
 
-def coarse_word(written: str, hook: bool) -> Word:
-    key = (written, hook)
+def coarse_word(written: str, hook: bool, bench: str = "ee") -> Word:
+    key = (written, hook, bench)
     if key not in _WORDS:
-        _WORDS[key] = coarse(canonical_units(written), hook)
+        _WORDS[key] = coarse(canonical_units(written, bench), hook)
     return _WORDS[key]
 
 
@@ -251,12 +322,12 @@ def reading_residue(hook: bool) -> tuple[int, int]:
     return changed, len(types)
 
 
-def manuscript(layers: tuple[str, ...], hands: str, hook: bool) -> list[Page]:
+def manuscript(layers: tuple[str, ...], hands: str, hook: bool, bench: str = "ee") -> list[Page]:
     """Pages (corpus order) of lines of coarse words: paragraphs of the hands under the layers, lines kept apart."""
     pages: dict[str, Page] = {}
     for paragraph in corpus.paragraph_tokens(hands=hands):
         for line in paragraph:
-            words = [coarse_word("".join(w), hook) for token in line for w in corpus.words_of(token, layers)]
+            words = [coarse_word("".join(w), hook, bench) for token in line for w in corpus.words_of(token, layers)]
             words = [w for w in words if w]
             if words:
                 pages.setdefault(line[0].page, []).append(words)

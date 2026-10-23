@@ -63,3 +63,10 @@ def test_rs_hook_reads_a_bare_r_or_s_as_either_and_leaves_the_a_family_alone():
     assert canon.unit_readings("sor", rs_hook=True) == [(("s",), ("r",)), (("o",),), (("r",), ("s",))]
     assert canon.unit_readings("dair", rs_hook=True) == [(("d",),), (("air",),)]
     assert canon.unit_readings("sor") == [(("s",),), (("o",),), (("r",),)]
+
+
+def test_bench_e_offers_the_bare_bench_as_one_e_and_the_default_is_unchanged():
+    assert canon.unit_readings("chey", bench_e=True)[0] == (("e", "e"), ("e",))
+    assert canon.unit_readings("chey") == [(("e", "e"),), (("e",),), (("y",),)]
+    assert canon.unit_readings("cthy", bench_e=True) == canon.unit_readings("cthy")
+    assert canon.unit_readings("shey", bench_e=True) == canon.unit_readings("shey")

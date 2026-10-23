@@ -179,3 +179,24 @@ def test_cut_and_complement_run_floors_2_3_on_disjoint_cores_and_merge_into_mark
     merged = sieve_pool.load_records([str(path)])
     assert sorted(r["i"] for r in merged) == sorted(r["i"] for r in out["mark"])
     assert all("hands" in r for r in merged)
+
+
+def test_band_is_the_hull_over_both_bench_readings():
+    old, both = sx.bands(("plain",)), sx.bands()
+    for hand in sx.HANDS:
+        for code, (lo, hi) in old[hand].items():
+            nlo, nhi = both[hand][code]
+            assert (lo is None) == (nlo is None) and (hi is None) == (nhi is None)
+            assert lo is None or nlo <= lo
+            assert hi is None or nhi >= hi
+
+
+def test_check_masks_round_trip_and_two_plants_fit_a_try():
+    import random
+
+    rng = random.Random(1)
+    texts = sieve_pool.DRAWS * sieve_pool.CHECK_LANGUAGES * len(sx.AXIS_F)
+    lists = [[rng.getrandbits(26) for _ in range(texts)] for _ in range(3)]
+    packed = sieve_pool.pack_masks(*lists)
+    assert sieve_pool.unpack_masks(packed) == lists
+    assert 2 * len(packed) < 36_000

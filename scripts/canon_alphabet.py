@@ -29,8 +29,9 @@ reading an alternative per word, as fingerprints.readings(alphabet="units") hand
 
     a word is cut into units (UNIT, as wheel_part_gate): the a family (ain, aiin, air, ar, al, am ...) is one
                        unit kept as written; any other run of i -> i
-    ch -> e e; ckh cth cph cfh -> the bench with k, t, p, f in every order of `orders`; sh -> the bench with
-                       s, r or d (or one glyph when not sh_bench)
+    ch -> e e (with bench_e also e: the two readings of the bare bench, 23 Oct 2026); ckh cth cph cfh -> the bench
+                       with k, t, p, f in every order of `orders`; sh -> the bench with s, r or d (or one glyph when not
+                       sh_bench)
     bare c             e, and before a bare gallows also the begun bench with it: c t -> e t | t e e | e t e | e e t
                        (I111: a bare c is a bench begun, its profile nearest cth)
     t k p f            apart, k and t always; f -> p only with merge_pf (RemoteFox: disputable, ring 2 alternates them)
@@ -101,7 +102,7 @@ def text_to_wheel(text: Text, order: str = DEFAULT_ORDER, sh: str | None = None)
     return [[[to_wheel(w, order, sh) for w in line] for line in paragraph] for paragraph in text]
 
 
-def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = True, merge_pf: bool = False, rs_hook: bool = False) -> list[tuple[Word, ...]]:
+def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = True, merge_pf: bool = False, rs_hook: bool = False, bench_e: bool = False) -> list[tuple[Word, ...]]:
     """
     A word as written (EVA) in the units alphabet (see the module): for every unit in order, or a bare c with the
     gallows after it, its readings, the canonical first (the bench with the letter in front).
@@ -109,6 +110,10 @@ def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool =
     rs_hook: a bare r or s is read as either, the written one first (RemoteFox 21 Oct 2026: the transcription mixes
     up r and s often; on f66r 9 of the 14 words his reading from paper differs in are this hook, and the wheel's
     hooks are one shape to blind readers, I79). The a family (ar, air ...) keeps its r: as is not one of its signs.
+
+    bench_e: a bare ch is read as e e or as one e, e e first (RemoteFox 23 Oct 2026; bench_reading_axis.py: the wheel
+    does not tell ch as e e from ch as e, so both are alternatives of the same word; the bench as its own unit is
+    weakly against and not offered). Default off: the canon for the rest of the code is unchanged.
     """
     orders = tuple(orders)
     letter = (lambda g: "p" if g == "f" else g) if merge_pf else (lambda g: g)
@@ -132,6 +137,8 @@ def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool =
             out.append(((unit,),))
         elif unit.startswith("i") and unit.strip("i") == "":
             out.append((("i",),))
+        elif bench_e and unit == "ch":
+            out.append((("e", "e"), ("e",)))
         elif rs_hook and unit in ("r", "s"):
             out.append(((unit,), ("s" if unit == "r" else "r",)))
         else:
