@@ -1,50 +1,50 @@
 # Čtení f85r1 ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
 # Sken: http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/c_85r_part_part_of_85_86_foldout.jpg.html
 # Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {kee|eke|eek} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
-# Zápis: {ee} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Zápis: {ee} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; {e[s|r|d]e} = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
 
-f85r1.1	pde[s|r|d]eeody e[s|r|d]edol e[s|r|d]eey ot{ee}dy de[s|r|d]eedy soeeedy d{ee}efoey sair e[s|r|d]eedy sodair,e[s|r|d]eey
-f85r1.2	yoin {ee}eey qo{tee|ete|eet}dy otedy dol ar,aiin oke[s|r|d]ed ok{ee}edy otedy {ee}{kee|eke|eek}dy otam
+f85r1.1	pd{e[s|r|d]e}eody {e[s|r|d]e}dol {e[s|r|d]e}ey ot{ee}dy d{e[s|r|d]e}edy soeeedy d{ee}efoey sair {e[s|r|d]e}edy sodair,{e[s|r|d]e}ey
+f85r1.2	yoin {ee}eey qo{tee|ete|eet}dy otedy dol ar,aiin ok{e[s|r|d]e}d ok{ee}edy otedy {ee}{kee|eke|eek}dy otam
 f85r1.3	tarar otedy op{ee}eey ykdair {ee}y qotedy qok{ee}dy otedy {ee}eol saiin otedam
-f85r1.4	odeedaiin qoke{ee}y daiin {ee}ek{ee}y ole[s|r|d]eedy qokeedy dolte[s|r|d]edy otar ot{ee}dy ols
-f85r1.5	t{ee}edy k{ee}edy qodaiin olkeedy oraiin ole[s|r|d]eedy ok{ee}y kedy tedy tdam
-f85r1.6	roraiin e[s|r|d]eey p{ee}ey qokeey {ee}or ol e[s|r|d]eedy
+f85r1.4	odeedaiin qoke{ee}y daiin {ee}ek{ee}y ol{e[s|r|d]e}edy qokeedy dolt{e[s|r|d]e}dy otar ot{ee}dy ols
+f85r1.5	t{ee}edy k{ee}edy qodaiin olkeedy oraiin ol{e[s|r|d]e}edy ok{ee}y kedy tedy tdam
+f85r1.6	roraiin {e[s|r|d]e}ey p{ee}ey qokeey {ee}or ol {e[s|r|d]e}edy
 
-f85r1.7	p{ee}edy oraiin e[s|r|d]eef{ee}dy qopar e[s|r|d]eeedy qokedy qot{ee}edy k{ee}dar yp{ee}dy,ldo
-f85r1.8	daiin {ee}{kee|eke|eek}dy qot{ee}dy op{ee}sd qok{ee}dy ot{ee}y qodal daiin dal e[s|r|d]edar oram
-f85r1.9	te[s|r|d]eeed l{ee}ey qokee[s|r|d]ey d{air|ain} e[s|r|d]eedar e[s|r|d]eeol qo,{ar|ir} {ee}of{ee}dy qotde(178)y ofar	# slovo 4: ZL váhá; slovo 8: ZL váhá; slovo 10: v ZL spojené tahy
+f85r1.7	p{ee}edy oraiin {e[s|r|d]e}ef{ee}dy qopar {e[s|r|d]e}eedy qokedy qot{ee}edy k{ee}dar yp{ee}dy,ldo
+f85r1.8	daiin {ee}{kee|eke|eek}dy qot{ee}dy op{ee}sd qok{ee}dy ot{ee}y qodal daiin dal {e[s|r|d]e}dar oram
+f85r1.9	t{e[s|r|d]e}eed l{ee}ey qoke{e[s|r|d]e}y d{air|ain} {e[s|r|d]e}edar {e[s|r|d]e}eol qo,{ar|ir} {ee}of{ee}dy qotde(178)y ofar	# slovo 4: ZL váhá; slovo 8: ZL váhá; slovo 10: v ZL spojené tahy
 f85r1.10	dair {ee}otaiin {ee}eod {ee}eolkeedy
 
-f85r1.11	pdar ol e[s|r|d]edair qop{ee}eedy dal {ee}dal {ee}or e[s|r|d]eefe[s|r|d]eoro raiin dolor aiin opakam
-f85r1.12	tdain okeody l{ee}dy lkor oeeseary dar e[s|r|d]eedaiin oto daiin dlar am	# ZL: zvednuté nad řádek
-f85r1.13	re[s|r|d]eeodar qo{tee|ete|eet}{y|o} kar okaiin ykeeeody qotal ol,s,aiin ol daldy e[s|r|d]eody	# slovo 2: ZL váhá; ZL: možná opravené
-f85r1.14	daror e[s|r|d]eeedy keody oteody s,ar aiin {ee}eedy otaiin dar al odaiiin
-f85r1.15	qokeeodaiin {ee}ey okaiin okal al dl e[s|r|d]eeokey {ee}eokaiin ol,keeo dal olky
-f85r1.16	e[s|r|d]eoin qokar okar,y,{ee}eey
+f85r1.11	pdar ol {e[s|r|d]e}dair qop{ee}eedy dal {ee}dal {ee}or {e[s|r|d]e}ef{e[s|r|d]e}oro raiin dolor aiin opakam
+f85r1.12	tdain okeody l{ee}dy lkor oeeseary dar {e[s|r|d]e}edaiin oto daiin dlar am	# ZL: zvednuté nad řádek
+f85r1.13	r{e[s|r|d]e}eodar qo{tee|ete|eet}{y|o} kar okaiin ykeeeody qotal ol,s,aiin ol daldy {e[s|r|d]e}ody	# slovo 2: ZL váhá; ZL: možná opravené
+f85r1.14	daror {e[s|r|d]e}eedy keody oteody s,ar aiin {ee}eedy otaiin dar al odaiiin
+f85r1.15	qokeeodaiin {ee}ey okaiin okal al dl {e[s|r|d]e}eokey {ee}eokaiin ol,keeo dal olky
+f85r1.16	{e[s|r|d]e}oin qokar okar,y,{ee}eey
 
-f85r1.17	polky e[s|r|d]eey olkedaiin e[s|r|d]eor {pee|epe|eep}edy dair e[s|r|d]e{pee|epe|eep}ey op{ee}ey e[s|r|d]etor aiine[s|r|d]eam	# slovo 7: v ZL spojené tahy
-f85r1.18	olkeey ot{ee}ey qokedy qodaiin {ee}{et|tee|ete|eet}aey {ee}e{pee|epe|eep}ey ote[s|r|d]eey qoke[s|r|d]eey s{ee}dy dam	# slovo 5: v ZL spojené tahy
+f85r1.17	polky {e[s|r|d]e}ey olkedaiin {e[s|r|d]e}or {pee|epe|eep}edy dair {e[s|r|d]e}{pee|epe|eep}ey op{ee}ey {e[s|r|d]e}tor aiin{e[s|r|d]e}am	# slovo 7: v ZL spojené tahy
+f85r1.18	olkeey ot{ee}ey qokedy qodaiin {ee}{et|tee|ete|eet}aey {ee}e{pee|epe|eep}ey ot{e[s|r|d]e}ey qok{e[s|r|d]e}ey s{ee}dy dam	# slovo 5: v ZL spojené tahy
 f85r1.19	ok{ee}y ok{ee}dy ot{ee}edy dam lam
 
-f85r1.20	p{ee}eo,y,ke[s|r|d]eedy qo{pee|epe|eep}dy qofol e[s|r|d]edaldy dairar {ee}eeteey ot{ee}edy qok{ee}dy dy
+f85r1.20	p{ee}eo,y,k{e[s|r|d]e}edy qo{pee|epe|eep}dy qofol {e[s|r|d]e}daldy dairar {ee}eeteey ot{ee}edy qok{ee}dy dy
 f85r1.21	daiir {ee}eody oraiin ol okaiin {ee}eo{tee|ete|eet}ey olor otedy qotaiin {ee}or {ee}edy
 f85r1.22	ydair tar {ee}edy oraiin y{ee}edy okedy
 
-f85r1.23	p{ee}daiin e[s|r|d]eodaiin e[s|r|d]eofe[s|r|d]eedy yteody ypar {ee}es aiin {ee}ol,dy qopar e[s|r|d]eetam
-f85r1.24	tedair ykeedy dain {ee}eedy qokar {ee}edy okar e[s|r|d]eee{k|t}eey qokedy ol{ee}edy	# slovo 8: ZL váhá
+f85r1.23	p{ee}daiin {e[s|r|d]e}odaiin {e[s|r|d]e}of{e[s|r|d]e}edy yteody ypar {ee}es aiin {ee}ol,dy qopar {e[s|r|d]e}etam
+f85r1.24	tedair ykeedy dain {ee}eedy qokar {ee}edy okar {e[s|r|d]e}ee{k|t}eey qokedy ol{ee}edy	# slovo 8: ZL váhá
 f85r1.25	s{ee}edaiir oteody {ee}{tee|ete|eet}dy qokaiin yk{ee}edy
 
-f85r1.26	p{ee}dair or e[s|r|d]ee[s|r|d]edar qop{ee}edy op{ee}dy qof{ee}dy dar s aiin {ee}{pee|epe|eep}dy dar,or,daiin
-f85r1.27	y{ee}edy e[s|r|d]eete[s|r|d]edy qotar okedy qokal saiin ol,karar odeeem
+f85r1.26	p{ee}dair or {e[s|r|d]e}{e[s|r|d]e}dar qop{ee}edy op{ee}dy qof{ee}dy dar s aiin {ee}{pee|epe|eep}dy dar,or,daiin
+f85r1.27	y{ee}edy {e[s|r|d]e}et{e[s|r|d]e}dy qotar okedy qokal saiin ol,karar odeeem
 
 f85r1.28	k{ee}edar yteol ok{ee}dy q{e|o}kedy otor odor ar {ee}edy ote{ee}dy dal,{pee|epe|eep}edy	# slovo 4: ZL váhá
 f85r1.29	oees aiin ol,keeody or,s {ee}eey qok{ee}dy qotol okar otar ot{ee}y okam
 f85r1.30	dor{ee}dy o{r|s}aiin okeder {ee}{tee|ete|eet}y okedy {ee}dy {ee}dy otal ot{ee}dy otalom	# slovo 2: ZL váhá
 
-f85r1.31	podaiin e[s|r|d]edar yp{ee}dar dar yp{ee}dy qopol dar kee[s|r|d]ear d{ee}dal {ee}ol,air,y
-f85r1.32	ytor {ee}ol e[s|r|d]edy,tody qot{ee}dy ot{ee}ol {ee}ees or eeodaiin or aral olkam
-f85r1.33	raraiiin e[s|r|d]eey osaiin otar ytar otedy or aiin otar olar olkeedy
-f85r1.34	ye[s|r|d]eeedy ke[s|r|d]eeey qokor or {ee}od lk{ee}edy qotody qokar e[s|r|d]ety otarar
+f85r1.31	podaiin {e[s|r|d]e}dar yp{ee}dar dar yp{ee}dy qopol dar ke{e[s|r|d]e}ar d{ee}dal {ee}ol,air,y
+f85r1.32	ytor {ee}ol {e[s|r|d]e}dy,tody qot{ee}dy ot{ee}ol {ee}ees or eeodaiin or aral olkam
+f85r1.33	raraiiin {e[s|r|d]e}ey osaiin otar ytar otedy or aiin otar olar olkeedy
+f85r1.34	y{e[s|r|d]e}eedy k{e[s|r|d]e}eey qokor or {ee}od lk{ee}edy qotody qokar {e[s|r|d]e}ty otarar
 f85r1.35	s,ar,{ee}edar olp{ee}dy otol ot{ee}edy
