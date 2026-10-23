@@ -29,7 +29,11 @@ Guard    (RemoteFox 23 Oct: degenerate outputs like `aiai aiaia aiai`, `iiiii`, 
          tested text's word lengths, position by position, a goulash of the same lengths; an empty word counts
          one letter, else a reading of mostly empty words brings its own degenerate band); the band is the min and
          max over them widened by SLACK of its width on both sides (the bare min and max of 54 samples cut a fresh
-         window of a language in about one text of ten). classify():
+         window of a language in about one text of ten); the diversity's band by a factor, DIVERSITY_FACTOR: entropy
+         and types per token down to the lowest language's / 2, the commonest word's share up to the highest x 2 (a
+         read Latin plant of 600 words had et at 0.117 against a high end of 0.115 with the additive slack; the
+         degenerate readings stand at 0.4 to 0.86 and 0.7 to 2.3 bits; an additive slack over a band that spans
+         natural words and one-letter goulash, 4 to 13 bits, went below zero). classify():
            degenerate  diversity under the band (entropy or types per token below its low end, or the commonest
                        word's share above its high end): never promoted, whatever the link;
            garbage     the predictability (observed) or the excess of word, inner, core or top above the band's high
@@ -71,6 +75,7 @@ DRAWS = 20
 WINDOWS = 3
 Z_MIN = 3.0
 SLACK = 0.25
+DIVERSITY_FACTOR = 2.0
 PERIOD_CHARS = 400_000
 OTHER = "*"
 
@@ -379,7 +384,7 @@ class Sample:
 
 
 class Band:
-    """The low and high end (raw, and widened by SLACK) of every variant's excess and every diversity measure over period samples."""
+    """The low and high end (raw, and widened: SLACK for the link, DIVERSITY_FACTOR for the diversity) of every measure over period samples."""
 
     def __init__(self, samples: list[Sample]) -> None:
         self.samples = samples
@@ -387,9 +392,9 @@ class Band:
         values = {k: [x for x in xs if x == x] for k, xs in values.items()}
         self.raw_low = {k: min(xs, default=math.nan) for k, xs in values.items()}
         self.raw_high = {k: max(xs, default=math.nan) for k, xs in values.items()}
-        width = {k: self.raw_high[k] - self.raw_low[k] for k in values}
-        self.low = {k: self.raw_low[k] - SLACK * width[k] for k in values}
-        self.high = {k: self.raw_high[k] + SLACK * width[k] for k in values}
+        width = {k: SLACK * (self.raw_high[k] - self.raw_low[k]) for k in values}
+        self.low = {k: self.raw_low[k] / DIVERSITY_FACTOR if k in DIVERSITY else self.raw_low[k] - width[k] for k in values}
+        self.high = {k: self.raw_high[k] * DIVERSITY_FACTOR if k in DIVERSITY else self.raw_high[k] + width[k] for k in values}
 
 
 @dataclass(frozen=True)

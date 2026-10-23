@@ -1,0 +1,39 @@
+SIEVE CHECK of M28 / M28w (word link of the cipher text, in-line null) and M13 beside them
+manuscript targets (plain): M28 median +0.059 band [-0.16964210997352258, 0.268] tol 0.130; M28c median +0.011 band [-0.0384087989185567, 0.056] tol 0.036; M28w median +0.014 band [-0.33907414893932675, 0.394] tol 0.123; M13 median +0.159 band [-inf, 0.448] tol 0.067
+PREDICTION (before the numbers): every plant passes M28 and M28w >= 95 % (the tol is wide, ~0.12); the random machines
+  of C = word with a fixed turn fall outside the manuscript's band, the rest inside: M28 cuts a few %, mostly what M13 cuts.
+
+== plants (23), 10 draws x F grid (0.14, 0.23, 0.32, 0.41, 0.5), a draw passes at ANY F
+   0 aiin from ring 4 (row sign in, ring 4 on the spoke)     M28 -0.019 pass 100% | M28c -0.009 pass 100% | M28w -0.025 pass 100% | M13 -0.015 pass 100%
+   1 d.aiin cut: ring 3 on the spoke, from aiin on           M28 -0.116 pass 100% | M28c -0.105 pass 50% | M28w -0.049 pass 100% | M13 -0.011 pass 100%
+   2 in on ring 4, out from the row                          M28 -0.019 pass 100% | M28c +0.019 pass 100% | M28w -0.024 pass 100% | M13 -0.011 pass 100%
+   3 rewrite of the last unit by the item below              M28 +0.120 pass 100% | M28c +0.022 pass 90% | M28w +0.124 pass 100% | M13 +0.102 pass 100%
+   4 rewrite of the first unit by the item above             M28 -0.240 pass 100% | M28c -0.112 pass 100% | M28w -0.181 pass 100% | M13 +0.003 pass 100%
+   5 d of daiin (cut before aiin)                            M28 -0.005 pass 100% | M28c -0.068 pass 90% | M28w -0.010 pass 100% | M13 -0.006 pass 100%
+   6 row in, ring 1 out                                      M28 +0.015 pass 100% | M28c -0.006 pass 100% | M28w +0.065 pass 100% | M13 +0.079 pass 100%
+   7 opposite, ring 3                                        M28 +0.014 pass 100% | M28c +0.035 pass 90% | M28w +0.001 pass 100% | M13 -0.011 pass 100%
+   8 ring 3 half, no turn                                    M28 -0.038 pass 100% | M28c -0.075 pass 70% | M28w +0.019 pass 100% | M13 +0.019 pass 100%
+   9 quarter, stretch above ring 4                           M28 +0.001 pass 100% | M28c +0.063 pass 30% | M28w -0.005 pass 100% | M13 +0.007 pass 100%
+  10 ring 1 next, last two                                   M28 -0.001 pass 100% | M28c -0.006 pass 100% | M28w +0.064 pass 100% | M13 +0.048 pass 100%
+  11 ring 4 unit, prev, ring 3                               M28 -0.020 pass 100% | M28c -0.041 pass 90% | M28w +0.077 pass 100% | M13 +0.061 pass 100%
+  12 row in, ring 1 first two                                M28 -0.039 pass 100% | M28c -0.097 pass 100% | M28w -0.008 pass 100% | M13 +0.001 pass 100%
+  13 ring 3 unit, below, ring 4                              M28 -0.016 pass 100% | M28c -0.032 pass 100% | M28w +0.037 pass 100% | M13 +0.026 pass 100%
+  14 ring 4 opposite, ring 3 half                            M28 -0.026 pass 100% | M28c -0.036 pass 100% | M28w -0.022 pass 100% | M13 +0.002 pass 100%
+  15 row twin on ring 4                                      M28 -0.016 pass 100% | M28c -0.004 pass 100% | M28w -0.152 pass 100% | M13 +0.056 pass 100%
+  16 ring 1 facing, row out                                  M28 -0.029 pass 100% | M28c -0.008 pass 100% | M28w +0.079 pass 100% | M13 +0.108 pass 100%
+  17 ring 1 last unit                                        M28 -0.037 pass 100% | M28c -0.017 pass 80% | M28w -0.002 pass 100% | M13 -0.009 pass 100%
+  18 ring 3 sign, stretch of ring 1 over the row item        M28 +0.035 pass 100% | M28c +0.010 pass 100% | M28w +0.030 pass 100% | M13 +0.028 pass 100%
+  19 ring 1 first three, last rewritten                      M28 +0.011 pass 100% | M28c +0.001 pass 100% | M28w +0.014 pass 100% | M13 +0.007 pass 100%
+  20 ring 4 quarter, stretch below ring 1                    M28 -0.028 pass 100% | M28c +0.005 pass 100% | M28w -0.013 pass 100% | M13 -0.001 pass 100%
+  21 ring 1 from d on, a plain word a word                   M28 +0.004 pass 100% | M28c +0.006 pass 90% | M28w -0.000 pass 100% | M13 +0.000 pass 100%
+  22 row in, ring 4 stretch under ring 3                     M28 -0.007 pass 100% | M28c -0.002 pass 100% | M28w +0.003 pass 100% | M13 +0.011 pass 100%
+  usable (every plant >= 95 %): M28 yes, M28c NO, M28w yes, M13 yes
+
+== 120 random machines (one text each, hand 2's band per condition: M28 [-0.083, 0.268], M28c [-0.029, 0.056], M28w [-0.257, 0.394], M13 [None, 0.448])
+  outside M28: 13 of 102
+  outside M28c: 47 of 102
+  outside M28w: 2 of 102
+  outside M13: 2 of 102
+  outside M28 but inside M13 (what M28 adds): 13 of 102
+  outside M28 by unit C and driver: word/page 3, word/letter 2, group/indicator 2, word/none 1, word/indicator 1, group/none 1, word/line 1, syllable/indicator 1, syllable/none 1
+EXIT 0

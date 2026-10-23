@@ -34,7 +34,8 @@ Manuscript (also with the null "seam" of word_link: every word swapped for a wor
           unit, the seam kept; the measuring rules want a null that keeps what is known) ZL through the canon (sieve_targets.coarse_word: canonical reading, coarse alphabet, benches one
           symbol; rs_hook as a second variant, canon rule 6), stack bucket; RemoteFox's readings of the five
           pages (remotefox/cteni/) are unfilled templates and are not used.
-Retro     the printed readings of lamac_hruba_read (data/try/, data/*hruba_read*_run.txt): every `   -> ` line is
+Retro     the printed readings of lamac_hruba_read (data/try/, data/*hruba_read*_run.txt, and the readings of the best
+          s3b programs, data/word_link_retro_read*_run.txt, whose own `word link` line is on the whole reading): every `   -> ` line is
           a line of read words (`_` an empty word, `?` a word without a turn, which splits the line); the band
           of each file's own shape. Only the printed lines (10 to 15 a page), not the whole sample.
 
@@ -310,7 +311,7 @@ def manuscript_report() -> None:
             v = wl.judge(lines, seed=1, band_windows=BAND_WINDOWS, band_draws=BAND_DRAWS)
             print(f"  rs_hook {hook!s:<5} {name:<16} {sum(map(len, lines)):>6} words  {wl.describe(v)}", flush=True)
             seam = wl.word_link(lines, wl.VARIANTS, wl.DRAWS, 1, null="seam")
-            print(f"  {'':30}{'':6}        null seam (words swapped for words with the same edges): " + " | ".join(f"{x} {wl.band_value(x, k) if x == 'predict' else k.excess:+.3f} (z {k.z:.1f})" for x, k in seam.items()), flush=True)
+            print(f"  {'':30}{'':6}        null seam (words swapped for words with the same edges): " + " | ".join(f"{x} {k.excess:+.3f} (z {k.z:.1f})" for x, k in seam.items()) + " (excess, predict too)", flush=True)
 
 
 def manuscript_pages(pages: tuple[str, ...], hook: bool) -> dict[str, list[list[tuple]]]:
@@ -409,7 +410,7 @@ def sieve_random_job(job: tuple[int, sg.Machine]) -> dict | None:
 
 
 def retro() -> None:
-    files = sorted(set(glob.glob("try/try_*hruba-read*.txt") + glob.glob("try/try_s3-read-try_*.txt") + glob.glob("*hruba_read*_run.txt")))
+    files = sorted(set(glob.glob("try/try_*hruba-read*.txt") + glob.glob("try/try_s3-read-try_*.txt") + glob.glob("*hruba_read*_run.txt") + glob.glob("word_link_retro_read*_run.txt")))
     print("RETRO: word_link on the printed readings of lamac_hruba_read (`   -> ` lines; `_` an empty word, `?` splits the line)")
     print("PREDICTION (before the numbers): every reading degenerate (few distinct words, `_` the commonest), none language.")
     rows = []
@@ -433,14 +434,18 @@ def read_printed(path: Path) -> tuple[str, list[list[str | None]], list[str]]:
     """The program line, the read lines and the cipher lines above them from a lamac_hruba_read output."""
     head, lines, alphabet, previous = "", [], [], ""
     for raw in path.read_text(errors="replace").splitlines():
-        if raw.startswith(("the language ", "hand ")):
-            head += ("PLANT: " if raw.startswith("the language") else "MANUSCRIPT: ") + raw[:90] + " / "
+        if raw.startswith("PLANT "):
+            head = "PLANT: " + head
+        if raw.startswith("word link "):
+            head += "WHOLE READING: " + raw + " / "
         if raw.startswith(("run ", "single ", "s3")):
             head += raw[:160] + " / "
         if raw.startswith("   -> "):
             lines.append([None if w == "?" else ("" if w == "_" else w) for w in raw[6:].split(" ")])
             alphabet.append(previous.strip())
         previous = raw
+    if not head.startswith("PLANT"):
+        head = "MANUSCRIPT: " + head
     return head, lines, alphabet
 
 

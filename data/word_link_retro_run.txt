@@ -1,0 +1,280 @@
+RETRO: word_link on the printed readings of lamac_hruba_read (`   -> ` lines; `_` an empty word, `?` splits the line)
+PREDICTION (before the numbers): every reading degenerate (few distinct words, `_` the commonest), none language.
+
+  try/try_lamac-hruba-read_20261019T223458_95df9a.txt
+    PLANT: single 3.978 | program 3.168 (chains 3.168 3.168) | null 3.925 | gain over the shuffled wheel +0.757 | vs single +0.810 | lexicon 0.59 / 
+    word link none: | word +0.022 (z 0.6) [-0.075, +0.308] | inner -0.007 (z -0.1) [-0.212, +0.192] | core -0.085 (z -1.1) [-0.416, +0.350] | length +0.004 (z 0.2) [-0.080, +0.176] | top +0.042 (z 2.3) [-0.123, +0.448] | predict +0.069 (z 7.9) [-0.048, +0.238] | entropy 7.986 [3.433, 18.037] | types 0.642 [0.188, 1.931] | top_share 0.033 [0.002, 0.249]
+      v@170;@171;.lkeeolye o@171;.v@170;@171;.dal@172;.lkeeolye.arosdrvx xdrv.daiinye.arosdrvx.lkeeolye.v@170;@171;.o@171; daiinye.o@171;.v@170;@171;.o@171;.ltr.v@170;@171;.ltr daiinye.ltr.eeety@172;o daiinye.ltr eeety@172;o.okeeodkmf.k@171;ye otalf@169;v.arosdrvx.eeety@172;o lkeeolye.arosdrvx.lkeeolye daiinrv.okeeodkmf.daiinye.yp@169;v.v@170;@171;.ltr daiinrv.seeesldr.eeety@172;o.ltr.seeesldr k@171;ye.arosdrvx.vop@169;v.v@170;@171;.o@171;
+      -> in sitno leonis esistit etc et cum coc non suerit sacta modis
+      v@171;.xrvx.xrvx.v@171;.eeetyld.v@171;.lr@170;.v@171;.oy oy.okeeodf@169;v.teeorr.daiine.y@169;vt.v@171;.okeeodf@169;v.oy vop@169;vt.daiine.oye.e.e.t.y.l.d.y@169;vt.v@171;.teeorr.lr@170;.v@171;.oy eeetyld.y@169;vt.daiine.vop@169;vt.daiine.y@169;vt.daiine.lkeeole@172;.lr@170; seeesdrv.xrvx.@172;dr.daiine.y@169;vt.lr@170;.okeeodf@169;v.oy daiine.v@171;.okeeodf@169;v.oy.kedarye@172;.okeeodf@169;v.daiine oy.daiine.kedarye@172;.okeeodf@169;v.seeesdrv.eeetyld.daiine.oy lr@170;.seeesdrv.xrvx.daiine.kye v@171;.kye.seeesdrv.dalo.v@171;.lkeeole@172;.daiine.kye otal@169;v.seeesdrv.@172;dr.daiine.y@169;vt.daiine okeeodf@169;v.v@171;.kye
+      -> illicitis superius deriptis crederent albertus eiusque sequaces talem imatinem cabere uim
+      ke@172;o.arosxkm.ytr.@172;rv.v@171;y ytr.daiin@172;.lkeeol@172;ol.okeeod@169;vt.ke@172;o eeetydr.okeeod@169;vt.ytr.seeesrvx.l@170;@171;.v@171;y.okeeod@169;vt.seeesrvx.ke@172;o okeeod@169;vt.daiin@172;.xvxkm teeor@170;.ytr.seeesrvx.daiin@172;.oye.daiin@172;.ytr.okeeod@169;vt.seeesrvx.l@170;@171;.v@171;y.okeeod@169;vt.seeesrvx.ke@172;o seeesrvx eeetydr.seeesrvx.daiin@172;.xvxkm.arosxkm.ytr.okeeod@169;vt.ke@172;o eeetydr.arosxkm.lkeeol@172;ol.oye.l@170;@171;.daiin@172;.xvxkm.xvxkm.seeesrvx.l@170;@171;.v@171;y.arosxkm.lkeeol@172;ol.daiin@172; vo@169;vt.v@171;y.eeetydr.l@170;@171;.seeesrvx daiin@172;.l@170;@171;
+      -> morbi renum curatiuam uel praeseruatiuam a caelorum constellatione dicta et
+
+  try/try_lamac-hruba-read_20261019T223458_b1078f.txt
+    PLANT: single 4.000 | program 3.188 (chains 3.188 3.188) | null 3.926 | gain over the shuffled wheel +0.738 | vs single +0.811 | lexicon 0.72 / 
+    word link none: | word +0.022 (z 0.6) [-0.075, +0.308] | inner -0.007 (z -0.1) [-0.212, +0.192] | core -0.090 (z -1.2) [-0.416, +0.350] | length +0.004 (z 0.2) [-0.080, +0.176] | top +0.042 (z 2.3) [-0.123, +0.448] | predict +0.069 (z 7.9) [-0.048, +0.238] | entropy 7.986 [3.433, 18.037] | types 0.642 [0.188, 1.931] | top_share 0.033 [0.002, 0.249]
+      v@170;@171;.lkeeolye o@171;.v@170;@171;.dal@172;.lkeeolye.arosdrvx xdrv.daiinye.arosdrvx.lkeeolye.v@170;@171;.o@171; daiinye.o@171;.v@170;@171;.o@171;.ltr.v@170;@171;.ltr daiinye.ltr.eeety@172;o daiinye.ltr eeety@172;o.okeeodkmf.k@171;ye otalf@169;v.arosdrvx.eeety@172;o lkeeolye.arosdrvx.lkeeolye daiinrv.okeeodkmf.daiinye.yp@169;v.v@170;@171;.ltr daiinrv.seeesldr.eeety@172;o.ltr.seeesldr k@171;ye.arosdrvx.vop@169;v.v@170;@171;.o@171;
+      -> in signo leonis esistit etc et cum hoc non fuerit facta modis
+      v@171;.xrvx.xrvx.v@171;.eeetyld.v@171;.lr@170;.v@171;.oy oy.okeeodf@169;v.teeorr.daiine.y@169;vt.v@171;.okeeodf@169;v.oy vop@169;vt.daiine.oye.e.e.t.y.l.d.y@169;vt.v@171;.teeorr.lr@170;.v@171;.oy eeetyld.y@169;vt.daiine.vop@169;vt.daiine.y@169;vt.daiine.lkeeole@172;.lr@170; seeesdrv.xrvx.@172;dr.daiine.y@169;vt.lr@170;.okeeodf@169;v.oy daiine.v@171;.okeeodf@169;v.oy.kedarye@172;.okeeodf@169;v.daiine oy.daiine.kedarye@172;.okeeodf@169;v.seeesdrv.eeetyld.daiine.oy lr@170;.seeesdrv.xrvx.daiine.kye v@171;.kye.seeesdrv.dalo.v@171;.lkeeole@172;.daiine.kye otal@169;v.seeesdrv.@172;dr.daiine.y@169;vt.daiine okeeodf@169;v.v@171;.kye
+      -> illicitis superius deriptis crederent albertus eiusque sequaces talem imaginem habere uim
+      ke@172;o.arosxkm.ytr.@172;rv.v@171;y ytr.daiin@172;.lkeeol@172;ol.okeeod@169;vt.ke@172;o eeetydr.okeeod@169;vt.ytr.seeesrvx.l@170;@171;.v@171;y.okeeod@169;vt.seeesrvx.ke@172;o okeeod@169;vt.daiin@172;.xvxkm teeor@170;.ytr.seeesrvx.daiin@172;.oye.daiin@172;.ytr.okeeod@169;vt.seeesrvx.l@170;@171;.v@171;y.okeeod@169;vt.seeesrvx.ke@172;o seeesrvx eeetydr.seeesrvx.daiin@172;.xvxkm.arosxkm.ytr.okeeod@169;vt.ke@172;o eeetydr.arosxkm.lkeeol@172;ol.oye.l@170;@171;.daiin@172;.xvxkm.xvxkm.seeesrvx.l@170;@171;.v@171;y.arosxkm.lkeeol@172;ol.daiin@172; vo@169;vt.v@171;y.eeetydr.l@170;@171;.seeesrvx daiin@172;.l@170;@171;
+      -> morbi renum curatiuam uel praeseruatiuam a caelorum constellatione dicta et
+
+  try/try_lamac-hruba-read_20261019T224424_03ff4e.txt
+    PLANT: single 4.001 | program 3.182 (chains 3.182 3.182) | null 3.926 | gain over the shuffled wheel +0.745 | vs single +0.819 | lexicon 0.72 / 
+    word link none: | word +0.028 (z 0.9) [-0.094, +0.408] | inner +0.015 (z 0.3) [-0.267, +0.270] | core -0.123 (z -2.0) [-0.361, +0.194] | length +0.000 (z 0.0) [-0.084, +0.170] | top +0.020 (z 0.9) [-0.128, +0.439] | predict +0.061 (z 7.9) [-0.045, +0.226] | entropy 8.010 [3.433, 18.124] | types 0.646 [0.189, 1.949] | top_share 0.034 [0.003, 0.253]
+      seeesldr.arosdrvx lkeeolye.ltr.@172;ld.arosdrvx.yp@169;v vop@169;v.v@170;@171;.yp@169;v.arosdrvx.seeesldr.lkeeolye v@170;@171;.lkeeolye.ltr.lkeeolye.o@171;.ltr.o@171; v@170;@171;.o@171;.xdrv v@170;@171;.o@171; xdrv.okeeodkmf.eeety@172;o darot.yp@169;v.xdrv arosdrvx.yp@169;v.arosdrvx otalf@169;v.okeeodkmf.v@170;@171;.k@171;ye.ltr.o@171; otalf@169;v.daiinye.xdrv.o@171;.daiinye eeety@172;o.yp@169;v.teeort.ltr.lkeeolye
+      -> in signo leonis esistit etc et cum hoc non fuerit facta modis
+      seeesdrv.vop@169;vt.vop@169;vt.lr@170;.xrvx.lr@170;.oy.lr@170;.lkeeole@172; lkeeole@172;.okeeodf@169;v.kedarye@172;.v@171;.kye.seeesdrv.okeeodf@169;v.lkeeole@172; teeorrv.@171;.lkeeole@172;.xrvx.kye.lr@170;.kedarye@172;.oy.seeesdrv.lkeeole@172; xrvx.kye.v@171;.teeorrv.@171;.kye.v@171;.arosrvxk.oy daiine.vop@169;vt.daiinvx.v@171;.kye.oy.okeeodf@169;v.lkeeole@172; v@171;.seeesdrv.okeeodf@169;v.lkeeole@172;.dalo.okeeodf@169;v.v@171; lkeeole@172;.v@171;.dalo.okeeodf@169;v.daiine.xrvx.v@171;.lkeeole@172; oy.daiine.vop@169;vt.v@171;.eeetyld lr@170;.eeetyld.daiine.@172;dr.lr@170;.arosrvxk.v@171;.eeetyld daror.daiine.daiinvx.v@171;.kye.v@171; okeeodf@169;v.lr@170;.eeetyld
+      -> illicitis superius scriptis crerent albertus eiusque sequaces talem imaginem habere uim
+      eeetydr.ytr.ke@172;o.daiinxk.l@170;@171; ke@172;o.v@171;y.arosxkm.okeeod@169;vt.eeetydr xvxkm.okeeod@169;vt.ke@172;o.daiin@172;.oye.seeesrvx.okeeod@169;vt.daiin@172;.eeetydr okeeod@169;vt.v@171;y.vo@169;vt kedar@172;.ke@172;o.daiin@172;.v@171;y.lkeeol@172;ol.v@171;y.ke@172;o.okeeod@169;vt.daiin@172;.oye.seeesrvx.okeeod@169;vt.daiin@172;.eeetydr daiin@172; xvxkm.daiin@172;.v@171;y.vo@169;vt.ytr.ke@172;o.okeeod@169;vt.eeetydr xvxkm.ytr.arosxkm.lkeeol@172;ol.oye.v@171;y.vo@169;vt.vo@169;vt.daiin@172;.oye.l@170;@171;.ytr.arosxkm.v@171;y teeor@170;.seeesrvx.xvxkm.oye.daiin@172; v@171;y.oye
+      -> morbi renum curatiuam uel praeseruatiuam a caelorum constellatione dicta et
+
+  try/try_lamac-hruba-read_20261019T224424_34c53b.txt
+    PLANT: single 3.981 | program 3.160 (chains 3.160 3.160) | null 3.924 | gain over the shuffled wheel +0.763 | vs single +0.820 | lexicon 0.59 / 
+    word link none: | word +0.028 (z 0.9) [-0.094, +0.408] | inner +0.015 (z 0.3) [-0.267, +0.270] | core -0.118 (z -1.8) [-0.361, +0.194] | length +0.000 (z 0.0) [-0.084, +0.170] | top +0.020 (z 0.9) [-0.128, +0.439] | predict +0.061 (z 7.9) [-0.045, +0.226] | entropy 8.010 [3.433, 18.124] | types 0.646 [0.189, 1.949] | top_share 0.034 [0.003, 0.253]
+      seeesldr.arosdrvx lkeeolye.ltr.@172;ld.arosdrvx.yp@169;v vop@169;v.v@170;@171;.yp@169;v.arosdrvx.seeesldr.lkeeolye v@170;@171;.lkeeolye.ltr.lkeeolye.o@171;.ltr.o@171; v@170;@171;.o@171;.xdrv v@170;@171;.o@171; xdrv.okeeodkmf.eeety@172;o darot.yp@169;v.xdrv arosdrvx.yp@169;v.arosdrvx otalf@169;v.okeeodkmf.v@170;@171;.k@171;ye.ltr.o@171; otalf@169;v.daiinye.xdrv.o@171;.daiinye eeety@172;o.yp@169;v.teeort.ltr.lkeeolye
+      -> in sitno leonis esistit etc et cum coc non suerit sacta modis
+      seeesdrv.vop@169;vt.vop@169;vt.lr@170;.xrvx.lr@170;.oy.lr@170;.lkeeole@172; lkeeole@172;.okeeodf@169;v.kedarye@172;.v@171;.kye.seeesdrv.okeeodf@169;v.lkeeole@172; teeorrv.@171;.lkeeole@172;.xrvx.kye.lr@170;.kedarye@172;.oy.seeesdrv.lkeeole@172; xrvx.kye.v@171;.teeorrv.@171;.kye.v@171;.arosrvxk.oy daiine.vop@169;vt.daiinvx.v@171;.kye.oy.okeeodf@169;v.lkeeole@172; v@171;.seeesdrv.okeeodf@169;v.lkeeole@172;.dalo.okeeodf@169;v.v@171; lkeeole@172;.v@171;.dalo.okeeodf@169;v.daiine.xrvx.v@171;.lkeeole@172; oy.daiine.vop@169;vt.v@171;.eeetyld lr@170;.eeetyld.daiine.@172;dr.lr@170;.arosrvxk.v@171;.eeetyld daror.daiine.daiinvx.v@171;.kye.v@171; okeeodf@169;v.lr@170;.eeetyld
+      -> illicitis superius scriptis crerent albertus eiusque sequaces talem imatinem cabere uim
+      eeetydr.ytr.ke@172;o.daiinxk.l@170;@171; ke@172;o.v@171;y.arosxkm.okeeod@169;vt.eeetydr xvxkm.okeeod@169;vt.ke@172;o.daiin@172;.oye.seeesrvx.okeeod@169;vt.daiin@172;.eeetydr okeeod@169;vt.v@171;y.vo@169;vt kedar@172;.ke@172;o.daiin@172;.v@171;y.lkeeol@172;ol.v@171;y.ke@172;o.okeeod@169;vt.daiin@172;.oye.seeesrvx.okeeod@169;vt.daiin@172;.eeetydr daiin@172; xvxkm.daiin@172;.v@171;y.vo@169;vt.ytr.ke@172;o.okeeod@169;vt.eeetydr xvxkm.ytr.arosxkm.lkeeol@172;ol.oye.v@171;y.vo@169;vt.vo@169;vt.daiin@172;.oye.l@170;@171;.ytr.arosxkm.v@171;y teeor@170;.seeesrvx.xvxkm.oye.daiin@172; v@171;y.oye
+      -> morbi renum curatiuam uel praeseruatiuam a caelorum constellatione dicta et
+
+  try/try_lamac-hruba-read_20261019T224425_476f6c.txt
+    PLANT: single 3.903 | program 3.254 (chains 3.254 3.254) | null 3.890 | gain over the shuffled wheel +0.636 | vs single +0.649 | lexicon 0.56 / 
+    word link none: | word +0.013 (z 0.3) [-0.130, +0.380] | inner -0.016 (z -0.3) [-0.321, +0.222] | core -0.115 (z -1.5) [-0.347, +0.217] | length +0.023 (z 1.4) [-0.084, +0.164] | top +0.009 (z 0.4) [-0.131, +0.427] | predict +0.063 (z 6.1) [-0.047, +0.237] | entropy 8.030 [3.444, 18.151] | types 0.651 [0.190, 1.940] | top_share 0.034 [0.003, 0.252]
+      ds.mal kyt.tok.rsee.mal.pdy @170;o.@172;y.py.maro.dl.kds @172;ty.kyt.tokey.kseek.xnd.tok.xeso @172;k.xal.rka @172;y.xnd rka.vdd.or fl.ro mal.fy.maro vd.@172;see.@169;vs.tokey.xal lk.rr.xnd.ly oso.fl.@171;s.tok.kseek
+      -> in signo leonis esistit etc et cum oc non uerit acta modis
+      dsa.@170;o.@170;seed.ds.ar.r.dsa.xnd.dsa.kds kyt.vpa.yv.@172;ty.@169;vda.da.voke.kal @171;ra.@172;y.kyt.rr.@169;vv.dsa.ye.xal.tok.kseek rka.@169;vv.@172;k.@171;ra.@172;see.@169;vv.@172;k.mfeee.xol los.@170;r.@172;y.@169;vs.xal.vpa.kyt @172;y.dl.vpa.kyt.em.vdd.@172;ty kal.@172;k.eq.vdd.lk.rka.@172;see.kseek xol.lo.@170;o.@172;see.or tro.oso.lk.re.tokey.maro.@172;ty.oee los.@172;y.@169;vs.@172;ty voke.tokey.oso
+      -> illiitis superius descriptis crederent alertus eiusque sequaces talem imaginem aere uim
+      oee.fy.@169;vs.ds @169;vs.@172;y.mal.voke.or rka.vdd.@169;vv.ly.xnd.dsa.v.p.al.y.or vdd.@172;see.@170;r yv.@169;vs.los.@172;y.kyt.@172;k.@169;vs.v.p.al.y.xnd.tokey.voke.ly.oee lk ro.lk.@172;k.@170;o.pdy.@169;vda.voke.oso rr.pdy.my.kds.xnd.@172;y.@170;seed.@170;o.lk.xnd.tro.fl.mfeee.@172;y @171;ra.tro.ro.xol.los @172;k.xol
+      -> mori renum curatim uel praesertiuam a caelorum constellatione dicta et
+
+  try/try_lamac-hruba-read_20261019T224425_90d477.txt
+    PLANT: single 3.908 | program 3.241 (chains 3.241 3.241) | null 3.885 | gain over the shuffled wheel +0.644 | vs single +0.667 | lexicon 0.51 / 
+    word link none: | word +0.013 (z 0.3) [-0.130, +0.380] | inner -0.016 (z -0.3) [-0.321, +0.222] | core -0.120 (z -1.6) [-0.347, +0.217] | length +0.023 (z 1.4) [-0.084, +0.164] | top +0.009 (z 0.4) [-0.131, +0.427] | predict +0.063 (z 6.1) [-0.047, +0.237] | entropy 8.030 [3.444, 18.151] | types 0.651 [0.190, 1.940] | top_share 0.034 [0.003, 0.252]
+      ds.mal kyt.tok.rsee.mal.pdy @170;o.@172;y.py.maro.dl.kds @172;ty.kyt.tokey.kseek.xnd.tok.xeso @172;k.xal.rka @172;y.xnd rka.vdd.or fl.ro mal.fy.maro vd.@172;see.@169;vs.tokey.xal lk.rr.xnd.ly oso.fl.@171;s.tok.kseek
+      -> in sitno leonis esistit etc et cum oc non uerit acta modis
+      dsa.@170;o.@170;seed.ds.ar.r.dsa.xnd.dsa.kds kyt.vpa.yv.@172;ty.@169;vda.da.voke.kal @171;ra.@172;y.kyt.rr.@169;vv.dsa.ye.xal.tok.kseek rka.@169;vv.@172;k.@171;ra.@172;see.@169;vv.@172;k.mfeee.xol los.@170;r.@172;y.@169;vs.xal.vpa.kyt @172;y.dl.vpa.kyt.em.vdd.@172;ty kal.@172;k.eq.vdd.lk.rka.@172;see.kseek xol.lo.@170;o.@172;see.or tro.oso.lk.re.tokey.maro.@172;ty.oee los.@172;y.@169;vs.@172;ty voke.tokey.oso
+      -> illiitis superius descriptis crederent alertus eiusque sequaces talem imatinem aere uim
+      oee.fy.@169;vs.ds @169;vs.@172;y.mal.voke.or rka.vdd.@169;vv.ly.xnd.dsa.v.p.al.y.or vdd.@172;see.@170;r yv.@169;vs.los.@172;y.kyt.@172;k.@169;vs.v.p.al.y.xnd.tokey.voke.ly.oee lk ro.lk.@172;k.@170;o.pdy.@169;vda.voke.oso rr.pdy.my.kds.xnd.@172;y.@170;seed.@170;o.lk.xnd.tro.fl.mfeee.@172;y @171;ra.tro.ro.xol.los @172;k.xol
+      -> mori renum curatim uel praesertiuam a caelorum constellatione dicta et
+
+  try/try_lamac-hruba-read_20261019T232334_12a468.txt
+    PLANT: run shbench_open_s2_cap1_ind_k2; turn by the indicator + step 2, direction +1, indicator a glyph; scribe's errors 4% of the chunks; program k3 prev whole + next / single 4.000 | program 3.287 (chains 3.287 3.287) | null 3.921 | gain over the shuffled wheel +0.634 | vs single +0.713 | lexicon 0.71 / 
+    word link language: | word +0.216 (z 6.4) [-0.128, +0.652] | inner +0.123 (z 2.8) [-0.206, +0.268] | core -0.051 (z -0.9) [-0.296, +0.200] | length +0.243 (z 6.9) [-0.105, +0.329] | top +0.166 (z 5.1) [-0.131, +0.481] | predict +0.230 (z 8.9) [-0.050, +0.252] | entropy 7.527 [3.303, 17.445] | types 0.600 [0.171, 1.737] | top_share 0.117 [0.007, 0.190]
+      [o] ltr.arosdrvx lkeeol@172;ol.l@170;@171;.@172;rv.arosxkm.ytr vor@170;.ve@172;.y@170;@171;.arosmp@169;v.l@171;ye.lkeeoldr vol.lkeeolvx.le@172;o.lkeeolvx.od.le@172;o.od vdrv.ov.xtr@170; vxkm.okm x@171;ye.okeeodldr.eeetyr daromf.yxk.xe@172;o arosldrv.ymp.arosldrv otal@169;v.okeeodf@169;v.v@171;.kye.lr@170;.oy otalr.daiino.xkm.oe@172;.daiino eeetyk.okeeod@170;@171;.teeore@172;.seeesmf.lkeeolrv
+      -> in signo leonis esistit etc et cum hoc non fuerit facta mudis
+      [y] seeese@172;.vovxk.vovxk.seeese@172;.xe@172;o.lkmf.otr.lkmf.lkeeol@170;@171; lkeeoly.okeeodxkm.kedar@171;.vr@170;.k@170;@171;.l@169;vtr.okeeodxkm.lkeeoly teeorrv.@171;.lkeeole@172;.xrvx.kye.seeesdrv.kedarye@172;.oy.lr@170;.lkeeole@172; xkm.k@172;old.vye.teeor@171;.vye.k@172;old.vye.aroskmp.oe@172; daiindr.vo@170;@171;.daiinf@169;v.v@172;o.kldrv.ool.okeeod@170;@171;.lkeeolrv vldr.l@172;ol.okeeod@171;y.lkeeolxk.dalk.okeeod@171;y.vldr lkeeolmf.vvxk.dal@169;v.okeeode@172;.daiinmf.xtr@170;.vvxk.lkeeolmf omf.daiin@169;v.voold.vkmf.eeetyt lxkmf.eeety@170;.daiinr.@172;ye@172;.lxkmf.arose@172;ol.v@169;v.eeety@170; darof@169;v.daiin@170;@171;.daiinld.vtr.ktr@170;.vtr okeeodkmf.seeesldr.eeety@172;o
+      -> illicitis superius scriptis crederent albertus eiusque sequaces talem imaginem habere uim
+      [d] eeetydr.ytr.ke@172;o.daiinxk.seeesrvx koldr.ve@172;.arosmp@169;v.okeeodr@170;.eeetyx x@169;vt.okeeod@170;@171;.krvx.daiinrv.od.le@172;o.okeeod@170;@171;.daiinrv.eeetym okeeodye.vdrv.voe@172; kedarmp.kxkm.daiinf@169;v.vxkm.lkeeolf@169;v.vxkm.kxkm.okeeod@172;o.daiinf@169;v.okm.seees@170;@171;.okeeod@172;o.daiinf@169;v.eeety@169;v daiint xe@172;o.daiin@170;.v@169;vt.vovxk.yxk.ktr@170;.okeeodrvx.eeety@171; xoldr.ymp.arosldrv.lkeeoly.o@170;.vr@170;.vokmp.vokmp.daiin@171;y.o@170;.l@169;vtr.ymp.arosldrv.vr@170; teeorr.seeesdrv.xrvx.oy.daiine vye.oe@172;
+      -> morbi renum curatiuam uel praeseruatiuam a caelorum constellatione dicta et
+
+  try/try_lamac-hruba-read_20261019T232334_44ab3e.txt
+    PLANT: run shbench_open_s2_cap1_ind_k2; turn by the indicator + step 2, direction +1, indicator a glyph; program k3 prev whole + next next proj_above: 432 pieces, turn / single 3.996 | program 3.182 (chains 3.182 3.182) | null 3.920 | gain over the shuffled wheel +0.738 | vs single +0.815 | lexicon 0.72 / 
+    word link none: | word +0.016 (z 0.4) [-0.077, +0.308] | inner -0.008 (z -0.2) [-0.212, +0.192] | core -0.088 (z -1.3) [-0.416, +0.350] | length -0.006 (z -0.3) [-0.080, +0.176] | top +0.042 (z 2.3) [-0.130, +0.449] | predict +0.068 (z 8.4) [-0.048, +0.238] | entropy 7.982 [3.433, 18.056] | types 0.642 [0.188, 1.934] | top_share 0.035 [0.003, 0.249]
+      [o] ltr.arosdrvx lkeeol@172;ol.l@170;@171;.@172;rv.arosxkm.ytr vor@170;.ve@172;.y@170;@171;.arosmp@169;v.l@171;ye.lkeeoldr vol.lkeeolvx.le@172;o.lkeeolvx.od.le@172;o.od vdrv.ov.xtr@170; vxkm.okm x@171;ye.okeeodldr.eeetyr daromf.yxk.xe@172;o arosldrv.ymp.arosldrv otal@169;v.okeeodf@169;v.v@171;.kye.lr@170;.oy otalr.daiino.xkm.oe@172;.daiino eeetyk.y@171;y.teeore@172;.seeesmf.lkeeolrv
+      -> in signo leonis esistit etc et cum hoc non fuerit facta modis
+      [f] lold.voe@172;.voe@172;.seeestr.xtr@170;.seeestr.ov.lold.lkeeolkm lkeeolf@169;v.okeeod@172;o.kedarmp.vxkm.kxkm.seees@170;@171;.okeeod@172;o.lkeeolf@169;v teeorxk.vf@169;v.lkeeoltr.x@171;ye.kp@169;v.lvxkm.kedar@169;vt.of@169;v.seeesye.lkeeoltr xe@172;o.ktr@170;.v@169;vt.teeorp.v@169;vt.ktr@170;.v@169;vt.aros@172;old.otr daiin@171;y.vokmp.daiindr.vr@170;.k@170;@171;.o@170;.okeeodxkm.lkeeoly v@171;.seeesdrv.okeeodf@169;v.lkeeole@172;.dalo.okeeodf@169;v.v@171; lkeeolold.vye.dald.okeeodtr.daiino.xkm.vye.lkeeolold ool.daiindr.vo@170;@171;.v@172;o.eeetyk l@172;ol.eeetyp.daiinvx.@172;f@169;v.l@172;ol.arostr@170;.vldr.eeetyp darodr.daiinmf.daiin@171;.vvxk.kvxk.vvxk okeeodol.seees@171;y.eeetyt
+      -> illicitis superius descriptis crederent albertus eiusque sequaces talem imaginem habere uim
+      [d] eeetydr.ytr.ke@172;o.daiinxk.seeesrvx koldr.ve@172;.arosmp@169;v.okeeodr@170;.eeetyx x@169;vt.okeeod@170;@171;.krvx.daiinrv.od.le@172;o.okeeod@170;@171;.daiinrv.eeetym okeeodye.vdrv.voe@172; kedarmp.kxkm.daiinf@169;v.vxkm.lkeeolf@169;v.vxkm.kxkm.okeeod@172;o.daiinf@169;v.okm.seees@170;@171;.okeeod@172;o.daiinf@169;v.eeety@169;v daiint xe@172;o.daiin@170;.v@169;vt.vovxk.yxk.ktr@170;.okeeodrvx.eeety@171; xoldr.ymp.arosldrv.lkeeoly.o@170;.vr@170;.vokmp.vokmp.daiin@171;y.o@170;.l@169;vtr.ymp.arosldrv.vr@170; teeorr.seeesdrv.xrvx.oy.daiine vye.oe@172;
+      -> morbi renum curatiuam uel praeseruatiuam a caelorum constellatione dicta et
+
+  try/try_lamac-hruba-read_20261019T232335_0148c0.txt
+    PLANT: run shbench_open_s2_cap1_prevword_k1; turn by the indicator, then the last unit of the word before + 1, direction +1, indicator a glyph; scribe's errors 4% of t / single 3.989 | program 3.204 (chains 3.204 3.204) | null 3.922 | gain over the shuffled wheel +0.718 | vs single +0.785 | lexicon 0.72 / 
+    word link none: | word +0.019 (z 0.6) [-0.119, +0.430] | inner +0.002 (z 0.1) [-0.237, +0.241] | core -0.113 (z -1.8) [-0.423, +0.225] | length +0.000 (z 0.0) [-0.069, +0.152] | top +0.016 (z 0.7) [-0.144, +0.427] | predict +0.069 (z 10.0) [-0.040, +0.200] | entropy 7.970 [3.431, 18.024] | types 0.644 [0.188, 1.923] | top_share 0.035 [0.003, 0.248]
+      [o] ltr.arosdrvx lkeeolvx.le@172;o.@172;mf.aros@169;vtr.yye vokmp.vr@170;.ymp.arosldrv.l@169;vtr.lkeeoly vtr.lkeeol@171;.lf@169;vt.lkeeol@171;.or@170;.lf@169;vt.or@170; v@169;v.o@169;vt.xye@172; v@170;@171;.o@171; xe@172;o.okeeodrvx.eeety@171; daromf.yxk.xe@172;o arosrvxk.y@169;vt.arosrvxk otaly.okeeod@171;y.vldr.kvxkm.l@172;ol.odr otalr@170;.daiinl.xmp.o@172;o.daiinl eeetydr.okeeod@169;vt.teeor@170;.seeesrvx.lkeeol@172;ol
+      -> in signo leonis esistit etc et cum hoc non fuerit facta mudis
+      [y] seeese@172;.vovxk.vovxk.seeese@172;.xe@172;o.lkmf.otr.lkmf.lkeeol@170;@171; lkeeol@170;@171;.okeeodrvx.kedarr@170;.v@169;vt.ktr@170;.lkmf.okeeodrvx.lkeeol@170;@171; teeorp.v@169;vt.lkeeol@170;@171;.xe@172;o.ktr@170;.seeese@172;.kedarr@170;.otr.lkmf.lkeeol@170;@171; xe@172;o.ktr@170;.v@169;vt.teeorp.v@169;vt.ktr@170;.v@169;vt.aros@172;old.otr daiinl.vor@170;.daiinmf.ve@172;.koldr.o@172;o.okeeodr@170;.lkeeoldr ve@172;.l@171;ye.okeeodr@170;.lkeeoldr.dalr.okeeodr@170;.ve@172; lkeeolye.v@170;@171;.dal@172;.okeeodkmf.daiinye.xdrv.v@170;@171;.lkeeolye o@170;.daiin@171;y.vokmp.vr@170;.eeetye l@169;vtr.eeetye.daiin@171;y.@172;ol.l@169;vtr.arosldrv.vr@170;.eeetye daro@169;v.daiin@171;y.daiindr.vr@170;.k@170;@171;.vr@170; okeeoddrv.seeesye.eeety@170;
+      -> illicitis superius descriptis crederent albertus eiusque sequaces talem imaginem habere uim
+      [d] eeetydr.ytr.ke@172;o.daiinxk.seeesrvx krvx.vol.aros@169;vtr.okeeod@170;@171;.eeetym xtr@170;.okeeodye.kxkm.daiinxk.ov.lold.okeeodye.daiinxk.eeety@169;v okeeod@170;@171;.v@172;o.vo@170;@171; kedarr@170;.ktr@170;.daiin@170;.v@169;vt.lkeeol@170;@171;.v@169;vt.ktr@170;.okeeodrvx.daiin@170;.otr.seeese@172;.okeeodrvx.daiin@170;.eeety@171; daiin@170; xye@172;.daiinrv.@169;.v.vorvx.yvx.k@169;vt.okeeoddrv.eeety@170; xye@172;.yvx.arose@172;ol.lkeeolr@170;.o@169;vt.v@169;v.vorvx.vorvx.daiinr.o@169;vt.lxkmf.yvx.arose@172;ol.v@169;v teeore@172;.seeesmf.xp@169;v.ool.daiindr ve@172;.o@172;o
+      -> morbi renum curatiuam uel praeseruatiuam a clorum constellatione dicta et
+
+  try/try_lamac-hruba-read_20261019T232335_aecb83.txt
+    PLANT: run shbench_open_s2_cap1_prevword_k1; turn by the indicator, then the last unit of the word before + 1, direction +1, indicator a glyph; program k3 prev whole + / single 3.995 | program 3.185 (chains 3.185 3.185) | null 3.923 | gain over the shuffled wheel +0.738 | vs single +0.810 | lexicon 0.72 / 
+    word link none: | word +0.014 (z 0.3) [-0.071, +0.307] | inner -0.012 (z -0.2) [-0.212, +0.192] | core -0.094 (z -1.3) [-0.416, +0.350] | length +0.008 (z 0.3) [-0.080, +0.176] | top +0.028 (z 1.4) [-0.139, +0.451] | predict +0.067 (z 7.9) [-0.048, +0.238] | entropy 7.989 [3.433, 18.049] | types 0.644 [0.188, 1.938] | top_share 0.035 [0.003, 0.249]
+      [o] ltr.arosdrvx lkeeolvx.le@172;o.@172;mf.aros@169;vtr.yye vokmp.vr@170;.ymp.arosldrv.l@169;vtr.lkeeoly vtr.lkeeol@171;.lf@169;vt.lkeeol@171;.or@170;.lf@169;vt.or@170; v@169;v.o@169;vt.xye@172; v@170;@171;.o@171; xe@172;o.okeeodrvx.eeety@171; daromf.yxk.xe@172;o arosrvxk.y@169;vt.arosrvxk otaly.okeeod@171;y.vldr.kvxkm.l@172;ol.odr otalr@170;.daiinl.xmp.o@172;o.daiinl eeetydr.ytr.teeor@170;.seeesrvx.lkeeol@172;ol
+      -> in signo leonis esistit etc et cum hoc non fuerit facta modis
+      [f] lold.voe@172;.voe@172;.seeestr.xtr@170;.seeestr.ov.lold.lkeeolkm lkeeolkm.okeeodye.kedarvx.vdrv.kxkm.seeestr.okeeodye.lkeeolkm teeorol.vdrv.lkeeolkm.xtr@170;.kxkm.lold.kedarvx.ov.seeestr.lkeeolkm xtr@170;.kxkm.vdrv.teeorol.vdrv.kxkm.vdrv.arosr@170;@171;.ov daiindr.vo@170;@171;.daiinf@169;v.v@172;o.kldrv.ool.okeeod@170;@171;.lkeeolrv v@172;o.seeesmf.okeeod@170;@171;.lkeeolrv.dalv.okeeod@170;@171;.v@172;o lkeeole@172;.v@171;.dalo.okeeodf@169;v.daiine.xrvx.v@171;.lkeeole@172; o@171;.daiinye.vop@169;v.v@170;@171;.eeety@172;o lr@170;.eeetyld.daiine.@172;dr.lr@170;.arosrvxk.v@171;.eeetyld daro@170;@171;.daiino.daiinkm.vye.k@172;old.vye okeeodxkm.seeesold.eeetye
+      -> illicitis superius descriptis crederent albertus eiusque sequaces talem imaginem habere uim
+      [d] eeetydr.ytr.ke@172;o.daiinxk.seeesrvx krvx.vol.aros@169;vtr.okeeod@170;@171;.eeetym xtr@170;.okeeodye.kxkm.daiinxk.ov.lold.okeeodye.daiinxk.eeety@169;v okeeod@170;@171;.v@172;o.vo@170;@171; kedarr@170;.ktr@170;.daiin@170;.v@169;vt.lkeeol@170;@171;.v@169;vt.ktr@170;.okeeodrvx.daiin@170;.otr.seeese@172;.okeeodrvx.daiin@170;.eeety@171; daiin@170; xye@172;.daiinrv.@169;.v.vorvx.yvx.k@169;vt.okeeoddrv.eeety@170; xye@172;.yvx.arose@172;ol.lkeeolr@170;.o@169;vt.v@169;v.vorvx.vorvx.daiinr.o@169;vt.lxkmf.yvx.arose@172;ol.v@169;v teeore@172;.seeesmf.xp@169;v.ool.daiindr ve@172;.o@172;o
+      -> morbi renum curatiuam uel praeseruatiuam a clorum constellatione dicta et
+
+  try/try_lamac-hruba-read_20261019T234910_27953b.txt
+    MANUSCRIPT: run shbench_open_s2_cap1; turns per page by coverage; program k4 opposite proj_above: 20 pieces, turn does not matter; reading sh bench, bench order open, p and / single 3.378 | program 3.239 (chains 3.239 3.240) | null 3.805 | gain over the shuffled wheel +0.566 | vs single +0.139 | lexicon 0.10 / 
+    word link degenerate: | word -0.043 (z -1.0) [-0.120, +0.612] | inner -0.016 (z -0.7) [-0.385, +0.286] | core -0.002 (z -0.2) [-0.371, +0.222] | length -0.005 (z -0.3) [-0.091, +0.200] | top +0.024 (z 0.9) [-0.104, +0.485] | predict +0.174 (z 0.6) [-0.048, +0.250] | entropy 4.250 [3.309, 17.103] | types 0.119 [0.170, 1.553] | top_share 0.197 [0.011, 0.220]
+      p.e.e.e.d.al q.ok.e.e.d.ar o.t.e.d.y q.ok.e.e.d.y l.k.y l.t.al aiin o.t.e.o f.e.e.e.ey o.t.e.d.ar am o.l
+      -> iiiil iii iii iii s sil _ ii iii iii _ s
+      d.aiin d.e.e.al q.ok.e.d.y q.o.e.e.e.ey ok.ain o.t.e.ey e.e.e.ke.ey l.ke.e.d.y q.ok.e.e.d.ar ar.aiin ok.am
+      -> i iiil ii iii _ ii iiio soii iii _ _
+      s.d.e.e.e.e.d.al o.l l.ke.d.y l.ke.e.d.y e.e.e.d.al.ke.d.y l.ke.e.d.y q.ok.e.e.e.e.d.y o.t.e.d.ain o.t.e.ey l.o.l
+      -> iiiiiil s soi soii iiiiloi soii iiiii iii ii ss
+
+  try/try_lamac-hruba-read_20261019T234911_652577.txt
+    MANUSCRIPT: run shbench_open_s2_cap2; turns per page by coverage; program k4 opposite proj_above: 20 pieces, turn does not matter; reading sh bench, bench order open, p and / single 3.276 | program 2.988 (chains 2.988 2.988) | null 3.753 | gain over the shuffled wheel +0.764 | vs single +0.288 | lexicon 0.11 / 
+    word link degenerate: | word -0.056 (z -1.7) [-0.113, +0.611] | inner -0.010 (z -0.6) [-0.385, +0.286] | core -0.015 (z -1.2) [-0.371, +0.222] | length -0.024 (z -1.3) [-0.091, +0.200] | top +0.006 (z 0.2) [-0.147, +0.493] | predict +0.159 (z 0.0) [-0.048, +0.250] | entropy 3.815 [3.309, 17.103] | types 0.083 [0.170, 1.553] | top_share 0.191 [0.011, 0.199]
+      p.e.e.e.d.al q.ok.e.e.d.ar o.t.e.d.y q.ok.e.e.d.y l.k.y l.t.al aiin o.t.e.o f.e.e.e.ey o.t.e.d.ar am o.l
+      -> iiiis iii iiii iiii i is _ ii iii iii _ _
+      d.aiin d.e.e.al q.ok.e.d.y q.o.e.e.e.ey ok.ain o.t.e.ey e.e.e.ke.ey l.ke.e.d.y q.ok.e.e.d.ar ar.aiin ok.am
+      -> i iiis iii iii _ ii iiis siii iii _ _
+      s.d.e.e.e.e.d.al o.l l.ke.d.y l.ke.e.d.y e.e.e.d.al.ke.d.y l.ke.e.d.y q.ok.e.e.e.e.d.y o.t.e.d.ain o.t.e.ey l.o.l
+      -> iiiiiis _ sii siii iiiissii siii iiiiii iii ii _
+
+  try/try_lamac-hruba-read_20261020T095023_c4434a.txt
+    MANUSCRIPT: run shbench_open_s2_cap1_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k2 opposite pre / single 3.764 | program 3.768 (chains 3.769 3.768) | null 3.863 | gain over the shuffled wheel +0.094 | vs single -0.004 | lexicon 0.23 / 
+    word link degenerate: | word +0.019 (z 1.2) [-0.132, +0.654] | inner +0.000 (z 1.8) [-0.257, +0.255] | core +0.000 (z 0.0) [-0.286, +0.077] | length +0.031 (z 4.6) [-0.101, +0.199] | top +0.019 (z 1.2) [-0.120, +0.587] | predict +0.736 (z -0.2) [-0.064, +0.331] | entropy 1.566 [2.139, 17.024] | types 0.028 [0.047, 1.569] | top_share 0.740 [0.010, 0.394]
+      [p] esee.al qo.ke.e.dar ote.dy qo.ke.e.dy lk.y l.t.al aiin ote.o feeee.y ote.dar am ol
+      -> _ _ _ ne _ _ _ _ _ _ _ _
+      [d] aiin see.al qo.ke.dy qo.ee.eey ok.ain ote.ey ee.ek.eey lk.seey qo.ke.e.dar ar.aiin ok.am
+      -> _ _ s n _ i _ _ ne _ _
+      [s] seee.e.dal ol lk.e.dy lk.seey esee.alke.dy lk.seey qo.ke.esee.y ote.d.ain ote.ey lo.l
+      -> ? ? _ _ _ _ ne _ i _
+
+  try/try_lamac-hruba-read_20261020T121102_90be74.txt
+    PLANT: run shbench_open_s2_cap1; turns per page by coverage; program k2 quarter next proj_above + facing prev proj_below: 470 pieces, turn matters; reading sh bench, b / single 4.056 | program 3.425 (chains 3.425 3.425) | null 3.923 | gain over the shuffled wheel +0.498 | vs single +0.630 | lexicon 0.40 / 
+    word link none: | word -0.007 (z -0.2) [-0.132, +0.614] | inner -0.020 (z -0.3) [-0.385, +0.286] | core -0.121 (z -1.6) [-0.371, +0.222] | length +0.025 (z 1.3) [-0.091, +0.200] | top -0.019 (z -1.0) [-0.135, +0.491] | predict +0.024 (z 2.2) [-0.050, +0.251] | entropy 8.310 [3.309, 17.911] | types 0.739 [0.170, 1.851] | top_share 0.028 [0.004, 0.199]
+      dal.esox on.lda.esox.la ro.feeeeee.soo.esox.yy.on feeeeee.osl.kayf.osl.ron.sol.otl oked.otl.sai feeeeee.ron old.dd@172;.rdeeo ma.sai esox.soo.aln alk.yke.ko.oked.otl aroeee.old.otl.aroeee seekd.m.ar.a.e.e.yy.dr
+      -> in sino leonis esistit etc et cum oc non ueret acta mis
+      yeee.lse.ra.kay.sad.yeee.oto.vn.oa oa.ddl.oly.lk.ay.eee.ndo.osd ray.feeek.oa.olk.ka.vn.olo.t.oy.eee.oa olk.kay.lsee.do.okk.yv.feeek.yol.roa sed.lse.okk.yv.oto.ndo.oa feeek.dao.okex.osd.ddl.feeek oa.okk.ddl.ytr.se.okk.osd seesee.arok.lse.yl.seekk sod.seekk.dsty.vsee.od.aldai.okk.rd arok.okk.yv.yl ddl.yeee.rd
+      -> illicitis suus descris cierent alertus eiusue seuaces talem imanem aere uim
+      pao.sol.tyee.dal kf.oksee.esot.ndai.pao oo.alok.f.dseee.ssee.dal.ddda.ytd.rx ndai.yo.rf ke.kf.dseee.yo.ose.dyin.tyee.alo.dseee.roe.soe.ndai.sk.rx ytd oo.sk.oksee.ei.eeee.kf.ddda.pao oo.sol.esot.dke.ssee.oksee.rf.ei.ytd.ssee.kaar.sol.esot.dyin vee.yof.oo.roe.dseee oksee.otke
+      -> mori renum caiuam uel praeseruatiuam a caelorum consellaione dicta et
+
+  try/try_lamac-hruba-read_20261020T123130_e81421.txt
+    PLANT: run shbench_open_s2_cap1_for70; turns per page by coverage; 70% of the plant's pieces foreign; program k2 opposite prev proj_above + prev prev proj_below: 457 p / single 3.952 | program 3.921 (chains 3.921 3.921) | null 3.918 | gain over the shuffled wheel -0.003 | vs single +0.031 | lexicon 0.05 / 
+    word link degenerate: | word +0.037 (z 0.7) [-0.090, +0.606] | inner +0.019 (z 0.7) [-0.385, +0.286] | core +0.000 (z 0.3) [-0.371, +0.222] | length -0.005 (z -0.5) [-0.091, +0.200] | top +0.010 (z 0.4) [-0.099, +0.484] | predict +0.295 (z 1.4) [-0.051, +0.265] | entropy 5.019 [2.860, 17.103] | types 0.271 [0.140, 1.553] | top_share 0.321 [0.011, 0.301]
+      lst.okeydeeo t.eeo.ke.do.ol.ke.eeo.dy.qo.k t.ee.ke.seer.ry.t.seer.seey.od.y.sasee ke.ey.e.dyo.t.seekl.t.oee.et.esee.aly qo.ke.esee.ok.ar o.p.eey.ok seeda.ke.eeo.ke e.do.v okeeo.leee.rr.qo.p.ee.eo.dy ol.t.eey.kad.okes.esee.al qo.k.aiin.seeda.olo.qo.k.ar ke.eey.ee.ey.aly.lst.sasee
+      -> i u s s _ _ _ _ a un t is
+      ote.dy.ke.ey.al.am.esee.seedn.p.ee.eo.l.lso.sk.al.ee alo.dyte.ke.seey.t.ain.ev.qeee.e.dy eey.qo.ke.son.dy.t.aiin.t.eo.ve.t.alsee.seee.dar.x.y ke.ek.yee.eo.ke.dsk.seee.ee.ey.ok.okea ee.eo.ee.d.p.al.ee.eel.dy.ke.et.e.d eey.dy.kok.seeo.n.ok.ain.ey.alke qo.ke.dyo.t.do.i.eo.eey.ee.ey.oto qo.ke.ee.kal.ke.all yted.all.ke.ee.feeeeee.f.aiir.alke.l.p dar.oto.esee.ee qo.ke.ee.ar.aiin
+      -> _ i _ et n e r m imie _ _
+      otd.y.e.dy.ke dyd.dseeo.t.dye.ol seee.vf.ee.ee.seey.olod.t.seee.or.leee.ot.aiin oe.qo.lo.ss esee.eo.dyai.kal.seee.od.dseee.se.yo.ee.dar.seey.t.ee.ek.ain.e.dy.alar yd p.ee.qo.ddsee.oss.ee.alk.ot.y.vf.pav esee.seee.do.ke.y.x.p.ee.alok.ar.ddsee.oss.ee.ar.t.ai.ke.d.qo.t.ok.yee.ek.al lee.sos.dy.kal.dye.eo e.f.aiin.ada
+      -> _ d ut u d _ ecum ec i t
+
+  try/try_s3-read-try_20261020T214550_0155b9.txt
+    MANUSCRIPT: run shbench_open_s3_cap1_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k2 prev proj_ab / single 3.793 | program 3.877 (chains 3.878 3.877) | null 3.904 | gain over the shuffled wheel +0.026 | vs single -0.084 | lexicon 0.11 / s3: written 2225 (13%) | letters 3.601 per written piece, regrouped 3.900 | gain +0.299 / 
+    word link degenerate: | word +0.008 (z 1.0) [-0.052, +0.688] | inner +0.000 (z 0.0) [-0.190, +0.224] | core +0.000 (z 0.0) [-0.353, +0.161] | length -0.001 (z -0.3) [-0.040, +0.133] | top +0.008 (z 1.0) [-0.106, +0.704] | predict +0.746 (z -4.0) [-0.013, +0.333] | entropy 1.340 [1.999, 17.420] | types 0.017 [0.022, 1.359] | top_share 0.764 [0.018, 0.413]
+      [p] eee.dal qo.ksee.ar ot.ed.y qo.ksee.y lk.y l.t.al aiin ot.eo feeee.y ot.ed.ar am ol
+      -> _ _ _ s _ _ _ i _ i _ _
+      [d] aiin seeal qo.ke.dy qo.eeee.y ok.ain otee.y eeee.ke.y lk.seey qo.ksee.ar ar.aiin ok.am
+      -> _ _ e s _ _ e _ s _ _
+      [s] seesee.al ol lk.ed.y lk.seey eee.dal.ke.dy lk.seey qo.ke.eee.dy ot.ed.ain otee.y lo.l
+      -> ? ? _ _ e _ se i _ t
+
+  try/try_s3-read-try_20261020T214550_c90da5.txt
+    MANUSCRIPT: run shbench_open_s3_cap2_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k2 prev proj_ab / single 3.649 | program 3.861 (chains 3.861 3.861) | null 3.898 | gain over the shuffled wheel +0.037 | vs single -0.211 | lexicon 0.16 / s3: written 2225 (13%) | letters 3.475 per written piece, regrouped 3.900 | gain +0.425 / 
+    word link degenerate: | word +0.009 (z 1.6) [-0.053, +0.692] | inner +0.000 (z 0.0) [-0.190, +0.224] | core +0.000 (z 0.0) [-0.353, +0.161] | length -0.002 (z -0.6) [-0.040, +0.133] | top +0.009 (z 1.6) [-0.105, +0.699] | predict +0.740 (z -2.9) [-0.016, +0.349] | entropy 1.284 [1.988, 17.420] | types 0.012 [0.022, 1.359] | top_share 0.755 [0.018, 0.413]
+      [p] eee.dal qo.ksee.ar ot.ed.y qo.ksee.y lk.y l.t.al aiin ot.eo feeee.y ot.ed.ar am ol
+      -> _ _ s s _ _ _ i _ i _ _
+      [d] aiin seeal qo.ke.dy qo.eeee.y ok.ain otee.y eeee.ke.y lk.seey qo.ksee.ar ar.aiin ok.am
+      -> _ _ i s _ _ i _ s _ _
+      [s] seesee.al ol lk.ed.y lk.seey eee.dal.ke.dy lk.seey qo.ke.eee.dy ot.ed.ain otee.y lo.l
+      -> ? ? _ _ i _ si i _ u
+
+  try/try_s3-read-try_20261020T214551_6181db.txt
+    MANUSCRIPT: run shbench_open_s3_cap2_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k1 below quarte / single 3.491 | program 3.878 (chains 3.878 3.878) | null 3.925 | gain over the shuffled wheel +0.047 | vs single -0.387 | lexicon 0.20 / s3: written 2271 (11%) | letters 3.542 per written piece, regrouped 3.955 | gain +0.412 / 
+    word link degenerate: | word +0.013 (z 1.6) [-0.062, +0.737] | inner +0.000 (z 0.0) [-0.190, +0.224] | core +0.000 (z 0.0) [-0.353, +0.161] | length +0.011 (z 2.9) [-0.040, +0.133] | top +0.013 (z 1.6) [-0.116, +0.755] | predict +0.702 (z -1.3) [-0.016, +0.348] | entropy 1.444 [1.989, 17.420] | types 0.012 [0.021, 1.359] | top_share 0.710 [0.018, 0.404]
+      [p] e.e.ed.al q.ok.seear o.t.ed.y q.ok.seey lk.y l.t.al aiin o.t.e.o f.e.e.e.ey o.t.ed.ar am ol
+      -> _ _ _ si _ _ _ _ _ _ u _
+      [d] aiin ees.al q.ok.ed.y q.o.e.e.e.ey ok.ain o.t.e.ey e.e.ek.e.ey lk.seey q.ok.seear ar.aiin ok.am
+      -> _ u _ _ s _ _ i s _ su
+      [s] e.edsee.al ol lk.ed.y lk.seey e.e.ed.al.ked.y lk.seey q.ok.e.e.seey o.t.ed.ain o.t.e.ey l.ol
+      -> ? ? _ i _ i si _ _ _
+
+  try/try_s3-read-try_20261020T214551_6d92fc.txt
+    MANUSCRIPT: run shbench_open_s3_cap1_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k2 opposite pre / single 3.711 | program 3.889 (chains 3.889 3.889) | null 3.891 | gain over the shuffled wheel +0.002 | vs single -0.178 | lexicon 0.15 / s3: written 2015 (11%) | letters 3.641 per written piece, regrouped 3.975 | gain +0.334 / 
+    word link degenerate: | word +0.027 (z 3.0) [-0.068, +0.770] | inner +0.000 (z 0.0) [-0.190, +0.224] | core +0.000 (z 0.0) [-0.353, +0.161] | length +0.007 (z 2.8) [-0.040, +0.133] | top +0.027 (z 3.0) [-0.119, +0.770] | predict +0.761 (z -1.6) [-0.019, +0.361] | entropy 1.292 [1.925, 17.420] | types 0.018 [0.015, 1.359] | top_share 0.768 [0.018, 0.420]
+      [p] esee.al q.ok.ee.d.ar ot.ed.y q.ok.ee.dy lk.y lt.al aiin ot.eo fee.ee.y ot.ed.ar am ol
+      -> _ _ _ s u _ _ _ _ _ _ _
+      [d] aiin ree.al q.ok.ed.y q.oe.eee.y ok.ain ot.ee.y eeee.key lk.ee.dy q.ok.ee.d.ar ar.aiin ok.am
+      -> _ _ u _ s _ e u s _ s
+      [s] esee.ed.al ol lk.ed.y lk.ee.dy esee.al.ke.dy lk.ee.dy q.ok.eeee.dy ot.ed.ain ot.ee.y lo.l
+      -> ? ? _ u i u s _ _ _
+
+  try/try_s3-read-try_20261020T214551_7baac8.txt
+    MANUSCRIPT: run shbench_open_s3_cap1_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k1 below quarte / single 3.711 | program 3.885 (chains 3.885 3.885) | null 3.925 | gain over the shuffled wheel +0.040 | vs single -0.174 | lexicon 0.19 / s3: written 2271 (11%) | letters 3.607 per written piece, regrouped 3.955 | gain +0.348 / 
+    word link degenerate: | word +0.023 (z 3.4) [-0.068, +0.769] | inner +0.000 (z 0.0) [-0.190, +0.224] | core +0.000 (z 0.0) [-0.353, +0.161] | length +0.019 (z 4.5) [-0.040, +0.133] | top +0.023 (z 3.4) [-0.119, +0.770] | predict +0.750 (z -2.2) [-0.019, +0.363] | entropy 1.278 [1.978, 17.420] | types 0.013 [0.021, 1.359] | top_share 0.762 [0.018, 0.411]
+      [p] e.e.ed.al q.ok.seear o.t.ed.y q.ok.seey lk.y l.t.al aiin o.t.e.o f.e.e.e.ey o.t.ed.ar am ol
+      -> _ _ _ si _ _ _ _ _ _ u _
+      [d] aiin ees.al q.ok.ed.y q.o.e.e.e.ey ok.ain o.t.e.ey e.e.ek.e.ey lk.seey q.ok.seear ar.aiin ok.am
+      -> _ _ _ _ s _ _ i s _ su
+      [s] e.edsee.al ol lk.ed.y lk.seey e.e.ed.al.ked.y lk.seey q.ok.e.e.seey o.t.ed.ain o.t.e.ey l.ol
+      -> ? ? _ i _ i si _ _ _
+
+  try/try_s3-read-try_20261020T214551_f74148.txt
+    MANUSCRIPT: run shbench_open_s3_cap2_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k2 opposite pre / single 3.551 | program 3.880 (chains 3.880 3.880) | null 3.885 | gain over the shuffled wheel +0.005 | vs single -0.329 | lexicon 0.23 / s3: written 2015 (11%) | letters 3.557 per written piece, regrouped 3.975 | gain +0.418 / 
+    word link degenerate: | word +0.022 (z 3.4) [-0.064, +0.748] | inner +0.000 (z 0.0) [-0.190, +0.224] | core +0.000 (z 0.0) [-0.353, +0.161] | length +0.006 (z 2.1) [-0.040, +0.133] | top +0.022 (z 3.4) [-0.116, +0.754] | predict +0.756 (z -0.9) [-0.016, +0.348] | entropy 1.234 [1.926, 17.420] | types 0.015 [0.014, 1.359] | top_share 0.760 [0.018, 0.422]
+      [p] esee.al q.ok.ee.d.ar ot.ed.y q.ok.ee.dy lk.y lt.al aiin ot.eo fee.ee.y ot.ed.ar am ol
+      -> _ _ s s i _ _ _ _ _ _ _
+      [d] aiin ree.al q.ok.ed.y q.oe.eee.y ok.ain ot.ee.y eeee.key lk.ee.dy q.ok.ee.d.ar ar.aiin ok.am
+      -> _ _ i _ s _ u i s _ s
+      [s] esee.ed.al ol lk.ed.y lk.ee.dy esee.al.ke.dy lk.ee.dy q.ok.eeee.dy ot.ed.ain ot.ee.y lo.l
+      -> ? ? _ i i i s _ _ _
+
+  try/try_s3-read-try_20261020T214552_4f8169.txt
+    MANUSCRIPT: run shbench_open_s3_cap1_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k2 twin whole + / single 3.720 | program 3.871 (chains 3.871 3.871) | null 3.872 | gain over the shuffled wheel +0.001 | vs single -0.150 | lexicon 0.14 / s3: written 2444 (13%) | letters 3.552 per written piece, regrouped 3.890 | gain +0.337 / 
+    word link degenerate: | word +0.020 (z 1.5) [-0.053, +0.693] | inner +0.000 (z 0.3) [-0.190, +0.224] | core +0.000 (z 0.0) [-0.353, +0.161] | length +0.001 (z 0.2) [-0.040, +0.133] | top +0.020 (z 1.5) [-0.098, +0.664] | predict +0.703 (z -0.3) [-0.018, +0.359] | entropy 1.609 [2.139, 17.420] | types 0.023 [0.036, 1.359] | top_share 0.705 [0.018, 0.394]
+      [p] esee.al q.ok.ee.d.ar ot.ed.y q.ok.ee.dy lk.y lt.al aiin ot.eo f.eeee.y ot.ed.ar am ol
+      -> _ _ s si _ _ _ s _ s _ _
+      [d] aiin ree.al q.ok.ed.y q.oee.ee.y ok.ain ot.ee.y eee.kee.y lk.ee.dy q.ok.ee.d.ar ar.aiin ok.am
+      -> _ _ s s _ s _ si s _ _
+      [s] esee.ed.al ol lk.ed.y lk.ee.dy esee.al.ked.y lk.ee.dy q.ok.eeee.dy ot.ed.ain ot.ee.y lo.l
+      -> ? ? _ si _ si i s s _
+
+  try/try_s3-read-try_20261020T214552_53c302.txt
+    MANUSCRIPT: run shbench_open_s3_cap2_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k2 below prev p / single 3.433 | program 3.878 (chains 3.878 3.878) | null 3.921 | gain over the shuffled wheel +0.043 | vs single -0.445 | lexicon 0.29 / s3: written 2511 (12%) | letters 3.563 per written piece, regrouped 3.943 | gain +0.380 / 
+    word link degenerate: | word +0.000 (z 0.0) [-0.049, +0.675] | inner -0.000 (z -2.3) [-0.190, +0.224] | core +0.000 (z 0.0) [-0.353, +0.161] | length +0.003 (z 0.6) [-0.040, +0.133] | top +0.000 (z 0.0) [-0.098, +0.664] | predict +0.680 (z 0.2) [-0.015, +0.343] | entropy 1.514 [2.086, 17.420] | types 0.013 [0.032, 1.359] | top_share 0.683 [0.018, 0.397]
+      [p] ee.ed.al q.o.ke.ed.ar o.t.ed.y q.o.ke.ed.y l.ky l.t.al aiin o.t.eo f.ee.ee.y o.t.ed.ar am o.l
+      -> si i i s _ _ _ _ _ s _ _
+      [d] aiin ee.ral q.o.ke.dy q.o.ee.ee.y o.k.ain o.t.ee.y ee.e.ke.ey l.ke.ed.y q.o.ke.ed.ar ar.aiin o.k.am
+      -> _ _ _ ii _ i i s s _ _
+      [s] ee.rsee.al o.l l.ke.dy l.ke.ed.y ee.ed.al.ke.dy l.ke.ed.y q.o.keee.ed.y o.t.ed.ain o.t.ee.y lo.l
+      -> ? ? _ s is s s s i _
+
+  try/try_s3-read-try_20261020T214552_e2da5e.txt
+    MANUSCRIPT: run shbench_open_s3_cap1_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k2 below prev p / single 3.624 | program 3.886 (chains 3.886 3.886) | null 3.921 | gain over the shuffled wheel +0.035 | vs single -0.262 | lexicon 0.14 / s3: written 2511 (12%) | letters 3.634 per written piece, regrouped 3.943 | gain +0.309 / 
+    word link degenerate: | word +0.016 (z 1.1) [-0.049, +0.675] | inner -0.000 (z -2.3) [-0.190, +0.224] | core +0.000 (z 0.0) [-0.353, +0.161] | length +0.002 (z 0.4) [-0.040, +0.133] | top +0.016 (z 1.1) [-0.098, +0.664] | predict +0.681 (z 0.1) [-0.015, +0.343] | entropy 1.683 [2.086, 17.420] | types 0.017 [0.032, 1.359] | top_share 0.685 [0.018, 0.397]
+      [p] ee.ed.al q.o.ke.ed.ar o.t.ed.y q.o.ke.ed.y l.ky l.t.al aiin o.t.eo f.ee.ee.y o.t.ed.ar am o.l
+      -> iu u u e _ _ _ _ _ e _ _
+      [d] aiin ee.ral q.o.ke.dy q.o.ee.ee.y o.k.ain o.t.ee.y ee.e.ke.ey l.ke.ed.y q.o.ke.ed.ar ar.aiin o.k.am
+      -> _ _ _ ss _ s s e e _ _
+      [s] ee.rsee.al o.l l.ke.dy l.ke.ed.y ee.ed.al.ke.dy l.ke.ed.y q.o.keee.ed.y o.t.ed.ain o.t.ee.y lo.l
+      -> ? ? _ e se e e e s _
+
+  try/try_s3-read-try_20261020T214552_fb5886.txt
+    MANUSCRIPT: run shbench_open_s3_cap2_prevword_k0; turn by the indicator, then the last unit of the word before + 0, direction +1, indicator a glyph; program k2 twin whole + / single 3.560 | program 3.862 (chains 3.862 3.862) | null 3.865 | gain over the shuffled wheel +0.003 | vs single -0.302 | lexicon 0.17 / s3: written 2444 (13%) | letters 3.489 per written piece, regrouped 3.864 | gain +0.375 / 
+    word link degenerate: | word +0.006 (z 0.6) [-0.050, +0.679] | inner +0.000 (z 0.3) [-0.190, +0.224] | core +0.000 (z 0.0) [-0.353, +0.161] | length -0.001 (z -0.3) [-0.040, +0.133] | top +0.006 (z 0.6) [-0.091, +0.627] | predict +0.692 (z -1.3) [-0.015, +0.342] | entropy 1.587 [2.140, 17.420] | types 0.021 [0.038, 1.359] | top_share 0.698 [0.018, 0.404]
+      [p] esee.al q.ok.ee.d.ar ot.ed.y q.ok.ee.dy lk.y lt.al aiin ot.eo f.eeee.y ot.ed.ar am ol
+      -> _ _ s si _ _ _ s _ s _ _
+      [d] aiin ree.al q.ok.ed.y q.oee.ee.y ok.ain ot.ee.y eee.kee.y lk.ee.dy q.ok.ee.d.ar ar.aiin ok.am
+      -> _ _ s s _ s _ si s _ _
+      [s] esee.ed.al ol lk.ed.y lk.ee.dy esee.al.ked.y lk.ee.dy q.ok.eeee.dy ot.ed.ain ot.ee.y lo.l
+      -> ? ? _ si _ si i s s _
+
+  word_link_retro_read0_run.txt
+    MANUSCRIPT: run shbench_open_s3b_cap1_prevword_km1; turn by the indicator, then the last unit of the word before + -1, direction +1, indicator a glyph; program k1 below opp / single 3.669 | program 3.757 (chains 3.757 3.757) | null 3.812 | gain over the shuffled wheel +0.055 | vs single -0.087 | lexicon 0.03 / s3: written 2153 (11%) | letters 3.034 per written piece, regrouped 3.065 | gain +0.031 / WHOLE READING: word link degenerate: | word +0.001 (z 1.1) [-0.088, +0.948] | inner +0.000 (z 0.5) [-0.220, +0.230] | core +0.000 (z 0.0) [-0.250, +0.133] | length +0.001 (z 1.8) [-0.020, +0.096] | top +0.001 (z 1.1) [-0.158, +0.950] | predict +0.853 (z -8.4) [-0.016, +0.357] | entropy 0.708 [2.384, 11.840] | types 0.002 [-0.090, 0.530] | top_share 0.864 [-0.018, 0.215] / 
+    word link degenerate: | word +0.000 (z 0.1) [-0.048, +0.715] | inner +0.000 (z 0.0) [-0.169, +0.144] | core +0.000 (z 0.0) [-0.268, +0.130] | length +0.002 (z 0.8) [-0.034, +0.159] | top +0.000 (z 0.1) [-0.113, +0.718] | predict +0.851 (z -2.1) [-0.013, +0.364] | entropy 0.719 [1.938, 17.575] | types 0.010 [0.014, 1.267] | top_share 0.857 [0.018, 0.417]
+      [p] esee.al q.okee.d.ar ot.e.dy q.okee.dy l.k.y l.t.al aiin ot.eo f.ee.ee.y ot.e.d.ar am ol
+      -> _ _ _ _ _ _ _ _ _ _ _ _
+      [d] aiin ee.sal q.oke.dy q.oee.ee.y o.k.ain ot.ee.y ee.ee.ke.y l.kee.dy q.okee.d.ar ar.aiin o.k.am
+      -> _ _ _ i _ i ii _ _ _ _
+      [s] seesee.al ol l.ke.dy l.kee.dy esee.al.ke.dy l.kee.dy q.okee.ee.dy ot.e.d.ain ot.ee.y l.ol
+      -> ? ? _ _ _ _ i _ i _
+
+  word_link_retro_read1_run.txt
+    MANUSCRIPT: run shbench_open_s3b_cap1_prevword_k1; turn by the indicator, then the last unit of the word before + 1, direction +1, indicator a glyph; program k3 above proj_ / single 3.775 | program 3.800 (chains 3.800 3.800) | null 3.787 | gain over the shuffled wheel -0.013 | vs single -0.025 | lexicon 0.14 / s3: written 1880 (10%) | letters 3.229 per written piece, regrouped 3.196 | gain -0.033 / WHOLE READING: word link degenerate: | word +0.004 (z 2.5) [-0.096, +0.988] | inner -0.000 (z -1.7) [-0.220, +0.230] | core +0.000 (z 0.0) [-0.250, +0.133] | length +0.002 (z 3.9) [-0.019, +0.096] | top +0.004 (z 2.7) [-0.169, +1.004] | predict +0.831 (z -5.3) [-0.022, +0.387] | entropy 0.787 [2.170, 11.882] | types 0.003 [-0.103, 0.533] | top_share 0.837 [-0.019, 0.219] / 
+    word link degenerate: | word +0.006 (z 0.7) [-0.049, +0.721] | inner +0.000 (z 0.0) [-0.169, +0.144] | core +0.000 (z 0.0) [-0.268, +0.130] | length -0.000 (z -0.3) [-0.034, +0.159] | top +0.006 (z 0.7) [-0.116, +0.735] | predict +0.830 (z -1.4) [-0.013, +0.363] | entropy 0.854 [1.880, 17.575] | types 0.012 [0.008, 1.267] | top_share 0.836 [0.018, 0.426]
+      [p] eeed.al q.ok.eed.ar ot.edy q.ok.seey l.k.y l.t.al aiin ot.eo f.eee.ey ot.ed.ar am ol
+      -> _ _ _ i _ _ _ _ u _ _ _
+      [d] aiin eer.al q.ok.edy q.o.eee.ey ok.ain ot.eey eee.k.eey l.k.seey q.ok.eed.ar ar.aiin ok.am
+      -> _ _ _ _ i _ _ _ i _ i
+      [s] seee.ed.al ol l.k.edy l.k.seey eeed.al.k.edy l.k.seey q.ok.eee.edy ot.ed.ain ot.eey l.ol
+      -> ? ? _ _ _ _ i _ _ _
+
+  summary: degenerate 16, none 10, language 1
+  highest z (any of word, inner, top):
+    try_lamac-hruba-read_20261019T232334_12a468.txt: language; word +0.216 z 6.4, inner +0.123 z 2.8, core -0.051 z -0.9, top +0.166 z 5.1
+    try_s3-read-try_20261020T214551_7baac8.txt: degenerate; word +0.023 z 3.4, inner +0.000 z 0.0, core +0.000 z 0.0, top +0.023 z 3.4
+    try_s3-read-try_20261020T214551_f74148.txt: degenerate; word +0.022 z 3.4, inner +0.000 z 0.0, core +0.000 z 0.0, top +0.022 z 3.4
+    try_s3-read-try_20261020T214551_6d92fc.txt: degenerate; word +0.027 z 3.0, inner +0.000 z 0.0, core +0.000 z 0.0, top +0.027 z 3.0
+    try_lamac-hruba-read_20261019T232334_44ab3e.txt: none; word +0.016 z 0.4, inner -0.008 z -0.2, core -0.088 z -1.3, top +0.042 z 2.3

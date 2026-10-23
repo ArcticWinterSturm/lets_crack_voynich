@@ -1,0 +1,264 @@
+hand 23: 800 lines on 18 pages, 7851 words, 18926 pieces, 60% of them pieces of the program
+run shbench_open_s3b_cap1_prevword_k1; turn by the indicator, then the last unit of the word before + 1, direction +1, indicator a glyph; program k3 above proj_below + above facing whole: 228 pieces, turn matters; reading sh bench, bench order open, p and f apart, foreign pieces drop, key cells per sign; language castilian; 1000000 moves x 2 chains
+   anneal backend: native (x86_64, lib add0977de130)
+offset of the beak 0: the program writes 10% of the pieces at the rule's turns; 94% of the words have a turn
+
+single 3.775 | program 3.800 (chains 3.800 3.800) | null 3.787 | gain over the shuffled wheel -0.013 | vs single -0.025 | lexicon 0.14
+s3: written 1880 (10%) | letters 3.229 per written piece, regrouped 3.196 | gain -0.033
+word link degenerate: | word +0.004 (z 2.5) [-0.096, +0.988] | inner -0.000 (z -1.7) [-0.220, +0.230] | core +0.000 (z 0.0) [-0.250, +0.133] | length +0.002 (z 3.9) [-0.019, +0.096] | top +0.004 (z 2.7) [-0.169, +1.004] | predict +0.831 (z -5.3) [-0.022, +0.387] | entropy 0.787 [2.170, 11.882] | types 0.003 [-0.103, 0.533] | top_share 0.837 [-0.019, 0.219]
+key (21 of 30 cells of ring 3 write a piece of the text; cell -> letter): daiin->_  otey->_  ofchey->_  okeeod->_  chety->_  shes->a  sh->c  s->d  yf->e  lkeeol->f  chedaiin->g  o->i  aiin->l  tchor->m  deeodal->n  dal->o  daro->p  l->q  daiin->r  y->s  dkedar->u
+
+== page f108v, turn of its first word 8
+   [p] eeed.al q.ok.eed.ar ot.edy q.ok.seey l.k.y l.t.al aiin ot.eo f.eee.ey ot.ed.ar am ol
+   -> _ _ _ i _ _ _ _ u _ _ _
+   [d] aiin eer.al q.ok.edy q.o.eee.ey ok.ain ot.eey eee.k.eey l.k.seey q.ok.eed.ar ar.aiin ok.am
+   -> _ _ _ _ i _ _ _ i _ i
+   [s] seee.ed.al ol l.k.edy l.k.seey eeed.al.k.edy l.k.seey q.ok.eee.edy ot.ed.ain ot.eey l.ol
+   -> ? ? _ _ _ _ i _ _ _
+   [d] eeed.y seee.dy q.ok.eed q.ot.seey q.ot.seey ar.ain al k.seey
+   -> _ _ i _ _ _ _ _
+   [p] ol.aiin ok.ed.ain ok.al ot.eeed.y q.ok.seey r.ar.aiin o k.seey q.ok.ar q.ok.al dam
+   -> _ _ _ _ i _ _ _ i i _
+   [o] eeed.ain eee.y l.ok.eey l.eeed.y l.o.e.t.y q.ok.seey q.ok.eey q.ok.ar ok.seey k.ed.ar.x.y
+   -> _ _ i _ _ i i i i _
+
+== page f113r, turn of its first word 14
+   [y] p.eee.edy f.seey eee.tar q.op.eeed.aiin ot.eey ot.y l.k.eey ee.od.ain al.ar eeed.y
+   -> _ _ _ _ _ _ _ _ _ _
+   [d] ar ok.seey ot.ee.od.y q.ok.edy ot.eee.eey ok.eor.l al k.ee.o.s eeed al ar eee.k.eey yk.ol.air.ol
+   -> _ _ _ i _ i _ _ _ _ _ _ _
+   [s] eee.e.s o.al ee.s aiin ot.ee.o.sy
+   -> ? ? ? ? ?
+   [k] eee.eo.s ol.k.seey se.eo.aiin eee.eo.dy q.ok.eeed.y eee.k.eo.dy q.ok.edy q.ot.aly l.k.ar ar al o.m
+   -> _ _ _ _ i _ i _ _ _ _ _
+   [y] eee.ee.k.ey o.s.aiin eee.o.ar q.ok.aiin eee.k.al ot.ar se.eo.s aiin ee.k.eey eed.o ok.ol eeed.y eeed.y
+   -> _ _ _ i _ _ _ _ _ _ _ _ _
+   [s] or eee.o eee.ey ot.ee.o.s aiin ot.ain ot.al eee.s aiin al.ee.l seee.ey k.ee.ol ok.ee.o l k.aiin ol
+   -> ? _ u _ _ _ _ _ _ _ _ _ _ _ _ _
+
+== page f111v, turn of its first word 6
+   [k] or.eee.y q.ok.al ee.k.eee.al op.eee.od.air al.k.ain seee.ok.ain eee.ok ok.e.al seee.dy r.al.eey
+   -> i i _ _ _ i i _ c _
+   [s] eee.e.k.eey eee.ol k.seey q.ok.air seee.te.ey q.ok.eo.l ok.eee.edy q.ok.edy q.op.eeed.y q.ok.ed.am eey
+   -> ? _ _ i _ i _ i _ i _
+   [d] ain eeed.y seee.d.al ot.edy ot.eey eeed.y q.ok.eey d.ain eee.te.ar ot.ar q.ot.ain ot.aim
+   -> _ _ _ _ _ _ i _ _ _ _ _
+   [d] aiin eee.y ee.ok.ed.air air al.o l.seee.dy q.ot.edy q.ok.ed.ar ot.seey ok.edy eeed.y l.k.am
+   -> _ _ i _ _ _ _ i _ i _ _
+   [q] ok.eed o aiin ot.edy q.ok.edy eeed.y q.ok.eey q.ok.seey q.ok.eo.l seee.dy q.ot.ed.al l.ol
+   -> ? _ _ _ i _ i i i _ _ _
+   [o] k.ee.o ok.ee.or ot.seey eee.al q.ok.eey l.k.eey ee.ol l k.aiin ot.eed.aiin a.s al.k.seey.m
+   -> _ _ _ _ i _ _ _ _ _ _ _
+
+== page f116r, turn of its first word 6
+   [k] eed.p.y seee.y q.ok.ain q.ot.eey seee.ar ain or l.l.or.y ie.e.ar.am.o.m
+   -> _ _ i _ _ _ _ _ _
+   [s] ee.ain eee.or ain ok.eey ok.eey seey l.ar ar aiiin ok.y ee.ar ar ok.ain yk.an.am
+   -> ? ? _ _ i _ _ _ _ i _ _ i _
+   [d] ain ee.l lr.eee.y te.ey l.seee.dy ot.eor seee.y q.o s.aly
+   -> _ _ _ _ _ _ _ _ _
+   [p] a.dar seee.y or.eee.e.k.y q.ol l.aiin ee.k.eey ok.am eeed.y ot.seey q.ot.ar ar.al.ar y
+   -> _ _ _ _ _ _ i _ _ _ _ _
+   [d] ain seee.ed q.ok.seey ot.al eeed.y l.k.ain ot.seey ot.or aiin ot.y l.ol r.ol ol.y
+   -> _ _ _ _ _ _ _ _ _ _ _ _ _
+   [s] ain ol l.eeed.y eeed.y ot.ey eeed.y yk.ol.ain ot.edy ot.eey
+   -> ? ? _ _ _ _ _ _ _
+
+== page f107v, turn of its first word 6
+   [k] a.i.s.ar ol.k.eee.y ot.al.k.eey l.k.aiin ot.od.y q.ok.air l.k.al eee.y ee.od.y ot.al eee.ey
+   -> _ _ _ _ _ i _ _ _ _ _
+   [d] aiin seek.y ol d.aiin ee.k.al q.ok.edy ot.al eeed.y ot.eo.s aiin ot.ar al.k.ain ol
+   -> _ _ _ _ _ _ _ _ _ _ _ _ _
+   [s] ain ain aiiin q.ok.aiin eer.ol k.al q.ok.ar al o.eeed.y l.k.aiin ot.al ol.k.ir al.od.y
+   -> ? ? ? ? ? _ _ _ _ _ _ _ _
+   [d] ain eee.k.y ok.eee.y q.ok.ain se.eot.eey ot.aiin al.k.aiin
+   -> _ _ i i _ _ _
+   [t] ol seee.ok.eeed.y q.ot.ol eed.or ot.eeed.y te.ol ted.aiin op.eeed.y q.op.seey yt.ar a.il
+   -> _ _ _ _ _ _ _ _ _ s _
+   [p] aiin ok.aiin q.ok.a.iy ol.k.seey q.ok.eey q.ot.aiin ok.y l.k.al ot.aiin aiin q.ok.al.dy
+   -> _ _ _ _ i _ i _ _ _ i
+
+== page f113v, turn of its first word 8
+   [f] ol.or.ar.o.m ot.eee.y q.ot.ar air ot.air op.eeed.y q.ok.eed.od.y eee.y k.ee.oy r.ol l.k.ar ee.s.o.m ok.y
+   -> _ _ _ _ _ _ i _ _ _ _ _ _
+   [t] eo.ar ain q.ot.ar ye.eee.y ot.aiir ot.aiin ok.eey l.k.seey ot.eo.l ar al ar aiin ok.al eee.y.or
+   -> a _ _ _ _ _ i _ _ _ _ _ _ _ _
+   [s] ar aiin eeot.ar ok.ee.od.ar q.ok.ain ol.ol ol.am
+   -> ? ? ? ? ? ? _
+   [f] eeot.eee.od.y k.ee.od.ar ot.seey seee.dy q.ok.eee.y ot.eee.r op.ar.aiin ot.eo.dy ot.aiin ot.l ar.or.eey
+   -> _ _ _ _ i _ _ _ _ _ _
+   [d] eee.o.s ot.aiin ot.edy ot.od.aiin q.ok.eey seee.ey q.o.ee.ar ot.seey q.ok.seey ot.ed.ar ar ot ot.ee.s al
+   -> _ _ _ _ i _ _ _ i _ _ _ i _
+   [f] eee.seed te.od.y l.k.ee.od.y ot.seey l.eee.al.aim eer.ok.ee.ol op.eeed.y q.ot.aiin ot.ar ar al ot.e.al
+   -> _ _ _ _ _ _ _ _ _ _ _ _
+
+== page f107r, turn of its first word 8
+   [p] seel.ar seee.ol.or yk.ee.ol q.ok.eey ot.or ok.ee.s.od.ar tar.air ot.eey ot.aiin yt.ar
+   -> _ _ _ _ _ _ _ _ _ s
+   [d] eee.y q.ot.eo.s aiin seee.dy ot.eed q.or aiin eee.ok.eey ol.k.eey q.ot.ain eee.y q.eee.y l.or
+   -> _ _ _ _ _ _ _ _ _ _ _ _ _
+   [o] l.eee.ey eee.o.s q.ok.eee.y ye.eeed.y q.ot.ain yk.ain ok.eey r.aiin
+   -> _ _ i _ _ _ i _
+   [t] ee.od.y eeed.ain q.ot.eey q.ok.ar de.eo.l.ted.y ot.ar ain ee.a.dy ot.ok.ee.o q.ok.ed ok.eeed.y
+   -> _ _ _ i _ _ _ _ i _ _
+   [o] l.k.eeed.y ted.y ot.eee.y ok.eeed.y q.ok.eed q.ok.e.ar eeed.y ee.ok.eeed.y q.ok.ain ar
+   -> _ _ _ i i _ _ i i _
+   [o] k.eee.ey q.ok.seey eeot.eeed.y d.aiin.ar ot.eey l.te.ey eeed.aiin ok.eee.y ot.aiin am
+   -> _ i _ _ _ _ _ i _ _
+
+== page f75r, turn of its first word 6
+   [k] eeed.yk.ar.y ok.eey q.ok.ar seey.k eeed.y q.ot.ar seee.dy
+   -> _ i i _ _ _ _
+   [d] ain seee.y ly sr.eee.ol q.ol.eeed.y eeed.yk.ar eee.k.seey r.or
+   -> _ _ _ d _ _ _ _
+   [q] ok.ain ee.al or.eee.y q.ey k.ain seee.e.k.y l.t.ain ol.k.ar or
+   -> ? ? ? _ _ _ _ _ _
+   [d] ak.eey l.k.am.o yk.eey lr.eee.y k.al dy seee.y ok seee.y q.ok.seey
+   -> _ _ _ _ _ _ _ i c i
+   [s] eee.y k.ar eee.y ee.k.ey r ain ol ol.seee.edy q.ok.eey q.ok.y
+   -> ? _ _ _ _ _ _ _ i i
+   [p] eee.yk.ee.or ol.k.y dar ok.ey q.ok.ain ee.te.ey q.ok.seey q.ok.y
+   -> _ _ _ i i _ i i
+
+== page f106r, turn of its first word 8
+   [p] seed.ar se.eo.ef.y yt.seey eer.al k.or.eey seee.k.y ot.eeed.y ok.seee.d q.ot.edy q.ot.ed yt.ee.od.y
+   -> _ _ s _ _ _ _ i _ _ e
+   [s] eeed.eey yt.eeed.y eee.e.s ot.seee.s ok.ee.o seey q.ok.seey eeed eeed.y eeed.y q.ot.ar r.od
+   -> ? s _ _ i _ i _ _ _ _ _
+   [d] seee.s l.eeed.y l.k.eeed.y yt.seey or eee.o.s
+   -> _ _ _ s _ _
+   [p] eee.od.air ok.eeed.y ol.k.eeed.y or ar.od.y q.op.seey eer.ol.f.seey eee.e.k.y l.eeed.y q.ok.am
+   -> _ _ _ _ _ _ _ _ _ i
+   [y] seee.or aiin ee.ar ok.aiin q.ok.eee.ey eee.k.eey q.ok.eo.d ar q.ok.eo l.k.eo l.ee.or.o.m
+   -> _ _ _ _ f _ i _ _ _ _
+   [s] ee.or seee.or or.k.seed ot.air or q.ok.ee.o r.aiin q.ok.ee.ol.eeed.y ol.eeed.y q.ok.eo.l q.ok.y
+   -> ? _ c _ _ _ _ _ _ i _
+
+== page f106v, turn of its first word 8
+   [f] seee.d.a l.o.o.i.n op.aiir.al ot.eo.d.aiin ee.op.eey ot.air k.ar al.al.or aiin aly k.ar
+   -> _ _ _ _ _ _ _ _ _ _ _
+   [d] aiin al seee.eo.dar y ee.t.ain ee.ar ot.ar q.ok.ar ot.ar seee.d seee.o k.eor.ain am.eey
+   -> _ _ _ _ _ _ _ i _ _ _ _ _
+   [y] seee.d.aiin seek.eey eee.ok.eey s.ar al ee.o l.eeed.y yt.ain ot.ar al seey d.aly l.od.y
+   -> _ _ i _ _ _ _ s _ _ _ _ _
+   [y] eee.ot.o lr.eee.o aiin ee.te.ey ok.ain eed.al eed.am ee.ar.am
+   -> _ q _ u i _ _ _
+   [t] se.eo.ar o.eey q.ok.ain seey.p.eeed.y op.eeed q.op.eeed.y ot.aiin eee.p.ar aiin ot.eey d.air ry
+   -> da _ i _ _ _ _ _ _ _ _ _
+   [d] aiin se.eo.dy k.eeed.y seee.od.y ol.k.aiin seek.ar ee.od.y t.alr.seey q.ok.ain k.ar.ar.o
+   -> _ _ _ _ _ _ _ _ i _
+
+== page f112r, turn of its first word 8
+   [f] ol.eee.y q.ok.eey yk.air ot.eed.al or aiin ee.p.eey
+   -> _ i _ _ _ _ _
+   [s] aiin o.ar q.ol.k.aiin ot.a.il ol ol.aiin ee.ol ot.ar
+   -> ? ? ? ? _ _ _ _
+   [o] r eeed.ar eee.ey ot.seey ot.seey ot.aiin ot.y od.y.s
+   -> _ _ f _ _ _ _ _
+   [q] ok.seey ee.ok.ain ot.ain ot.ar eeed.y t.aim or.am
+   -> ? i _ _ _ _ _
+   [o] t.air o k.od.y ot.od.y ot.al ok.eee.y ot.ar am o.ain oy
+   -> _ _ _ _ _ i _ _ _ _
+   [e] eed.al ot.seey ok.eey q.ok.seey ol.k.seey ot.eey.or.am
+   -> _ _ i i _ _
+
+== page f79r, turn of its first word 10
+   [t] or.ain seee.dy p.ee.or or seee.k ot.ar.p.seey op.ee.ol.or ot.al seee.dy
+   -> i _ _ _ _ _ _ _ _
+   [q] ot.seey lr.seey ot.eeed.y ol.seee.y ol.seee.e q.ol seee.ey q.ot.eey l.ol.y
+   -> ? _ _ _ _ _ _ _ _
+   [y] seee.al.dy seer.edy q.ot.seey eee.k.eey q.o y eee.y l.eee.y q.ok.eey seee.dy
+   -> _ _ _ _ _ _ _ _ i _
+   [t] eey dar q.ot.ar seee.d.s seee.e.k.eey q.ok.eey ok.ey q.ol.seey ol.eee.y q.ok.y ol
+   -> _ _ _ _ _ i i _ _ i _
+   [q] ok.al seee.dy ee.te.ey or eee.ar s.al.eee.y q.ol eer.al eee.y l eee.ol ee.ol eey
+   -> ? ? _ _ _ _ _ _ _ _ _ _ _
+   [s] ee.ol ok.ar ol ol.k.eey q.ok.ey s.ain ol.eee.ey q.ol eee.y
+   -> ? _ _ _ i _ _ _ _
+
+== page f79v, turn of its first word 8
+   [p] ol.seer.edy ol.k.or.y q.ot.ol.ol ot.al.dy yt.ed.ol or ol.or.ol
+   -> _ _ _ _ s _ _
+   [q] ot.seey q.ok.eee.y q.ot.y lr.eee.y q.ok.ain seee.y q.or.eeed.y
+   -> ? i _ _ i _ _
+   [d] ol.seee.ol ok.eey q.ok.ain seee.edy q.ok.seee.dy q.ok.seey ot.ar.am
+   -> _ _ i _ i i _
+   [q] ok.seey q.ok.seey q.ot.ain s.ol eeed.y seee.y q.ok.y l.eeed.y
+   -> ? i _ _ _ _ i _
+   [q] ol.k.seey q.ok.edy q.ot.al s.aiin or.y q.ok.edy ot.seey l.eee.am
+   -> ? i _ _ _ i _ _
+   [y] eee.ee.k.ey r ain eeed.y q.ok.ain eeed.y ol seee.dy dar yt.am
+   -> _ _ _ _ i _ _ _ _ s
+
+== page f58r, turn of its first word 6
+   [k] or ee.ol.f.y eer.of.eey ot.or.al.eey ee.of.ee.ol se.eo.ly ot.aly d.al m
+   -> i _ _ _ _ _ _ _ _
+   [d] eer.od.al or k.eey ol.eee.ar ee.ar t.al yt.al yt.ar ol.ee.ok.al
+   -> _ _ _ _ _ _ s s i
+   [y] k.eee.od d.al.al.dam yt.am eeot.y ot.eey ot.aly se.eot.y s
+   -> _ _ e n _ _ _ _
+   [d] se.eor eer.ol.ar aiin eer.al.o.m eer.aly d.al.eey ot.eo.m d.al
+   -> _ _ _ _ _ _ _ _
+   [q] or de.e.air am ot.ar ot.ar ee.ar ar al ee.ar ar ar.y yt.al.ar ee.am
+   -> ? _ _ _ _ _ _ _ _ _ _ s _
+   [t] or.eee.y ot.aiin ee.ar.y ot.eor y ot.al d.al.ee.or yk.eey ee.ol.t.am
+   -> i _ _ _ _ _ _ _ _
+
+== page f114v, turn of its first word 8
+   [p] eed.ol dar eeed.ain ee.od.alr f.eee.ey seee.dy q.op.seey ot.d.a.dy q.ot.ed.ar d.aiin
+   -> _ _ _ _ f _ _ _ _ _
+   [d] seee.d.al q.ot.eo.dy ee.od.dy ot.ol eeed.al ot.ain eeed.ol eeed.ain seee.dy q.ot.eeed dl
+   -> _ _ _ _ _ _ _ _ _ _ _
+   [o] eo.s q.ot.eee.o od.ain q.ot.ain ot.ar q.ot.eed d.ol q.ot.eeed.y eeot.y ol l.eed.aiin d.al
+   -> _ _ _ _ _ _ _ _ _ _ _ _
+   [q] ok.edy eee.ot.eeed.y q.ot.ed q.ot.ed.ol eeed.ar q.ot.edy ok.seey d.aiin eeed.aiin ok.y
+   -> ? _ _ _ _ _ i _ _ i
+   [e] seey q.ok.seey ok.aly eee.ed.ain seee.dy
+   -> _ i i _ _
+   [t] seee.eo eee.o te.seey q.ot.eeed.y q.ot.aiin op.eeed.y seee.dy q.e.p.o.e.p.y eeed.ar d.air.y
+   -> a _ _ _ _ _ _ _ _ _
+
+== page f76v, turn of its first word 8
+   [p] ol.ar.ar ok.or op.eee.ey yt.eey op.ee.aly l.seee.dy q.of.eed.al l.k.od.ol op.a k.or.ol.s
+   -> _ _ f s _ _ _ _ _ _
+   [s] seee.dy k.seey ee.ol.k.eee.y ot.ed.or ok.or seee.dy eeed.y q.ok.seey ol.y seee.y q.oy.k.y
+   -> ? _ _ _ _ _ _ i _ _ _
+   [d] eeed.y q.ok.seey ot.seey eeed.aiin eee.y q.ok.seey ol.k.edy r.or ot.seey ok.al
+   -> _ i _ _ _ i _ _ _ i
+   [s] al.k.eey s.or seee.te.ey d.aiin ok.or ee.p.eeed.y p.eee.ey ot.y ol.or ot.eey r al.ee.l
+   -> ? _ f _ i _ _ _ _ _ _ _
+   [s] ot.ain ok.ain ee.te.seey q.ot.eed y k.edy ok.edy eeed.y ot.edy te.yt.em
+   -> ? ? ? _ _ _ i _ _ s
+   [q] ot.ee.s ol.k.eey ok.seey q.o.eeed.y eee.k.eey seee.or aiin ot.ar eee.edy l.eeed.y
+   -> ? ? i _ _ _ _ _ _ _
+
+== page f86v5, turn of its first word 8
+   [p] seed.al ee.ok.y seee.od.y l.f.eey f.ye.seey q.ot.y op.y y.p.ar o r.aiin yt.or aiin op.y
+   -> _ _ _ _ _ _ _ _ _ _ _ _ _
+   [l] o.s.air yt.eo.dy q.ok.ar seey q.ok.ar se.eor q.op.ee.ol t.al ol yt.ol ot.am ot.am
+   -> _ _ i _ i _ _ _ _ _ _ _
+   [s] eeed.y seey q.ok.ar ok.eee.y seee.ok.aiin eee.ok.y ot.ee.od.a.il ot.aiin ot.ain
+   -> ? _ i i i i _ _ _
+   [y] p.eee.sy ok.y seee.eey q.ot.y q.ot.aiin s.a.il eee.p.y l.ted.y dar ol.k.ar am
+   -> _ i _ _ _ _ _ _ _ _ _
+   [d] aiin or ot.ol ot.seee.y ot.al ol.k.ey ee.te.eo.dy yt.ar d.al ar ok.ar.y
+   -> _ _ _ _ _ _ _ s _ _ i
+   [o] l.k.seey seee.t.y yt.ar yt.aiin seed.am ar.aiiin yt.aiin
+   -> _ _ s s _ _ s
+
+== page f77r, turn of its first word 8
+   [p] ol.dar.a.i.s ol q.ok.ol eee.y q.op.eeed.y q.op.eeed.y dy.l.eee.s ol.k.edy l.ol.y
+   -> _ _ _ _ _ _ _ _ _
+   [t] ol.eed ar seee.y q.ot.aiin q.ot.edy q.ok.ol seey q.ok.ain eee.te.y s.al
+   -> _ _ _ _ _ i _ i _ _
+   [q] ot.seey q.ok.aiin seee.dy ee.ol seee.dy seee.te.ey q.ok.seey ot.seey ee.am
+   -> ? i _ _ _ _ i _ _
+   [s] ol.te.edy q.ot.seey q.od.seey eeed.aiin eeed.y seee.d.aiin seee.al.ol eeed
+   -> ? _ _ _ _ _ _ _
+   [q] ok.seey q.ol seee.edy eer.ol ted.y eeed.y lr.eee.edy q.ok.edy q.ol.al eeed.y
+   -> ? _ _ _ _ _ _ i _ _
+   [s] ok.eee.ey s.ain seee.eo.l q.ot.seey q.ok.aiin seee.dy q.ok.seey q.ot.edy
+   -> ? _ _ _ i _ i _
+
+233 s for the program
+EXIT 0
