@@ -37,7 +37,7 @@ Jádro samo, čtené jedním klíčem přes celou knihu, jazyk nenese, ani když
 - Klíč je jeden pro celou knihu; homofony a klíč po třídě rámu bez prošlé kontroly.
 - Řez jádra je pevný (první až poslední vysoký znak nebo lavice); jádro jako celek s rámem (víc písmen) jen ve variantě `unit`, která kontrolou neprošla.
 - F 0,5 prošla jen v 6 z 9 jazyků; řidší šifra může propadnout.
-- FAKTA řádek zatím není.
+- FAKTA I149.
 
 ## Soubory a kódy
 

@@ -81,7 +81,8 @@ Stojí na skóre s2, vadné nule s3 nebo čtení rukopisu před kanonem; řádky
 - Kolo bez stavu z francouzštiny text tvaru rukopisu nevyrobí (síto, I122, I124, I127): čtení `canon_alphabet.to_wheel` (`t`→`k`, lavice se znakem jedním čtením na knihu); zastaveno, týž směr luští hrubá síla (I143).
 - Stroj podle teorie v deseti jazycích (I123), jádro jako písmeno nebo slabika (I121), reverzní solver (I125, I126), klíč podle stavu (I113, I115, I117), kolo jako tabulka pravidel (I116, I114).
 - Indikátor + krok a otočení z předchozího slova se skórem s2 (I140); s3 (N26).
-- Nápis latinkou na f66r kostrou kola: 0 z 2 950 272 a 0 z 11 801 088 konfigurací (I130, I131), cíl s řezanou rodinou `a`.
+- Nápis latinkou na f66r kostrou kola: 0 z 2 950 272 a 0 z 11 801 088 konfigurací (I130, I131), cíl s řezanou rodinou `a`; v kanonu s jednou chybou písaře 0 z 5 900 544 bez uklouznutého stavu, zásahy jen na posuvném okně `copy4proj_above` řezu 34, zpětně kaše (I164).
+- Šev jen z geometrie kola (paprsek, čtvrtina, sousední položka; 102 pravidel, I167); automat čtvrtin na pěti stránkách (I166); pseudonáhodná značka nastavení (I165).
 - Znaky před řádky na f49v, f76r, f66r neříkají nic o řádku (I99, I104); čtvrtina kola jako stav tažený slovy před je místo v řádku (I95).
 
 Stažené závěry, ke kterým se nevrací: `docs/FAKTA.md`, oddíl N.
@@ -89,9 +90,9 @@ Stažené závěry, ke kterým se nevrací: `docs/FAKTA.md`, oddíl N.
 ## Otevřené
 
 - Kudy do slova vstupuje otevřený text.
-- Otočení z posledního znaku předchozího slova (s3b): běží; 30 kandidátů přepočítaných přes 20 losů nuly, žádný nedrží; čtyři nad prahem stojí na druhé vadě nuly s3b (obsazení buněk při převládajícím kusu), rozhodne skóre s3c ([hrubá síla](docs/rodiny/hruba_sila.md)).
-- Indikátor řádku + krok (s3b, kontrola prošla, I141) a otočení na stránku s pokrytím 0,2 až 0,4: čekají za předchozím slovem.
+- Indikátor řádku + krok skórem s3c: běží ([hrubá síla](docs/rodiny/hruba_sila.md)); otočení z předchozího slova s3b nic nečte (I148). Každé čtení nese vazbu slovo → slovo (I162), zatím vše `degenerate` (I163).
+- Síto strojů v poolu nad `l2` (I168): kontrola prošla, řez čtením zpět (~4 dny) a doplněk ve frontě.
 - Krok po řadě k = 13 skrytou polohou: nuly švu a místa v řádku ho neoddělí (I146).
 - Tabulka švu v abecedě kola (I145): silné švy drží a zostří se, skupiny značek I90 12 ze 14; rozdíl mezi `-r` a `-s` stojí na přepisu. Napasovat ji na kolo.
-- Měkký solver nad kolem: skrytá poloha na kole po slovech, rámy vázané na kolo (`scripts/solver_kolo.py`, ve vývoji).
+- Měkký solver nad kolem: krok k po slově ne (I147), naučený pohyb slabé (I156).
 - Co nastavuje stránku.

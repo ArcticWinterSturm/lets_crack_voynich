@@ -88,7 +88,6 @@ Dál v tomhle pořadí:
 - **Zbylé 4 testy z auditu** ([studie e](docs/studie/e_audit_testu_lamacu.md)); test 2 hotový jako I127.
 - **Otočení per řádek na f66r, v2 a dva zbylé řezy** ([studie c](docs/studie/f66r_c_rotace_per_radek.md); v1 řez 2/3 záporný).
 - **Rosetta (I129) na řezech 23+12 / 23+34** (`f66r_stateful_wheel.py --cuts … --second-turn T`): řez 2/3 plným během 0 zásahů; druhý řez × 68 nastavení, napřed cena jednoho kusu.
-- **Rosetta f66r v kanonu s tolerancí jedné chyby** (`kostra_p4c`, běží): verdikt po doběhnutí; průběžně s nulou chyb nic a zásahy jen s uklouznutým stavem na `copy4proj_above` řezu 34 (I155); staré čtení dalo 0 (I150, slabé).
 - **Pevná tichá písmena**: kontrola patra 3 s tichou sadou samohlásek prošla (I132); zbývá nápis f66r bez samohlásek (`uen mue clef` → `n m clf`) a sady `top<N>`.
 - **Hrubá síla s3b, po prevword:** indikátor + krok skórem s3b (kontrola prošla, I141; úlohy `data/hruba_s3b_indicator_jobs.txt`); kandidát = rank ≥ +0,15 po vyřazení tabulek, pak π-nula, čtení `cap1` i `cap2` a opakování na druhé půlce rukopisu.
 - **Práh pro homofony:** plant s homofony při F 0,8 dává +0,145, těsně pod +0,15 (I143); ověřit na víc programech, než se práh pro rodiny s homofony použije.
@@ -97,7 +96,10 @@ Dál v tomhle pořadí:
 - **Krok po řadě, k = 13** (po I146: krok +1 ne): skrytá poloha bere ve všech rukou k = 13, ale nuly švu a místa v řádku trhají řádek, takže nad nimi získá každé k; změřit k = 13 jen pod nulou, která drží šev i řádek (`scripts/seam_row_step.py`).
 - **Síto strojů, model písaře** (po I152): patro 3 vyřadí všechny stroje gramatiky na `q` na začátku slova a podílu hapaxů; do gramatiky přidat `q-` jako začátek slova a uzavřenější slovník, pak test dosažitelnosti (dosáhne gramatika hodnot rukopisu vůbec?).
 - **Prevring** (I153): kontrola prošla 3 ze 4, rukopis neměří (4 z 1 119 programů); čeká na skóre, které rukopis změří.
-- **Čtení zpět jako tvrdá podmínka síta** (I158): ze 23 zasazených strojů síta projde 1; ověřit, že nevyřezává správné stroje s homofony, než se pustí nad celou gramatikou.
+- **Síto `l2` v poolu** (I168): po doběhu `sieve_pool_l2_cut` a `sieve_pool_l2_compl` z `data/`: `sieve_pool.py summary` (slučuje řez a doplněk po jádrech); co přežije pro kterou ruku, jde do hrubé síly.
+- **Síto s M28** (vazba slovo → slovo na vnitřku, I162): přidat do příští kontroly síta; M28c a M28w ne.
+- **Čtení zpět jako tvrdá podmínka síta** (I158): ze 23 zasazených strojů síta projde 1 (v kontrole `sieve_pool` 22 z 23 jako značka); v `l2` je řezem s doplňkem, ověřit, že nevyřezává správné stroje s homofony, než se řezem pustí nad větším prostorem.
+- **Vazba slovo → slovo jako standard?** (I162, I163, zkušební míra RemoteFoxe 23. 10.): je slepá ke klíči a všechno dosavadní je `degenerate`; o standardu rozhodnout až po hlášení falešných poplachů z hrubé síly s `wl_*`.
 - **Adaptér hrubé síly na programy gramatiky síta**: přeživší síta (patra 1+2, I152) přeložit na programy lamače hrubé síly, ať se hrubá síla pouští jen nad nimi.
 - **Přeměřit závěry na vadném hodnocení nebo čtení** (RemoteFox 21. 10.): seznam s prioritami `data/remeasure_audit_2026-10-21.md` (běží), pak přepočty podle priority 1.
 - **Programy `first1` / `last1` v hrubé síle** (s3, kontrola napřed): písař vezme z položky jen první nebo poslední znak.

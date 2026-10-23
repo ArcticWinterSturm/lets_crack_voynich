@@ -352,6 +352,62 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Soubory:** `scripts/label_state.py`, `data/label_state_run.txt`, FAKTA I161.
 
+### Vazba slovo → slovo (`word_link`) jako míra čteného textu (I162)
+
+**Výsledek: platí jako míra stavu, ne klíče.** Vzájemná informace sousedních slov v řádku (celá slova, vnitřek bez krajních jednotek, jádro bez dvou, délka, top 20 slov, předvídatelnost dalšího slova) nad nulou na témž textu: přeházení slov v řádku, nebo švová nula (každé slovo vyměněné za slovo se stejnými okraji). Pojistka třídí čtení proti pásmu 9 dobových jazyků téhož tvaru: `degenerate` (pod pásmem rozmanitosti, kaše z pár slov), `garbage` (nad pásmem, cyklus), `language`, `none`. Na 23 zasazených strojích síta klesá podíl `language` se správností čtení: plný klíč 21, polovina 9, čtvrtina 8, nic 5; klíč 0 % při pravém stavu dá zase 21 (přejmenování písmen vazbu nemění), stav 0 % při pravém klíči 5. Míra tedy pozná, že stav a otočení sedí, ale klíč ne. Přirozená slova jazyků vyjdou `language` ve 23 z 27, guláš z půlek slov (písmena přeřezaná na délky slov rukopisu) jen v 5 z 27: jazyk rozsekaný jinak než po slovech míra neprozradí. Do síta: M28 (vnitřek proti švové nule) zasazené stroje 23 z 23 ve 100 % tahů, řeže 13 ze 102 náhodných strojů (hlavně jednotka slovo) → do příští kontroly síta ano; M28c (jádro) kontrolou neprošla (30 až 100 %); M28w (celá slova) řeže 2 ze 102 jako M13, nic navíc.
+
+**Meze:** zkušební míra, ne pravidlo (RemoteFox 23. 10.); pořadí programů nemění, je to hlášený sloupec. Od v54 ho nese každý záznam `lamac_hruba` (pole `wl_*`) a `lamac_hruba_read`. Tvar 5 stránek (1 349 slov), 4 % lokálních chyb písaře.
+
+**Soubory:** `scripts/word_link.py`, `scripts/word_link_check.py`, `data/word_link_check_run.txt`, `data/word_link_check_machines_run.txt`, `data/word_link_sieve_run.txt`, FAKTA I162.
+
+### Vazba slovo → slovo na rukopisu a zpětně (I163)
+
+**Výsledek: slabé.** Pět stránek (f66r, f49v, f58r, f85r1, f85r2) proti švové nule ~0 (slovo −0,034, vnitřek +0,014, jádro +0,035 bitu). Celá kniha (32 819 slov) je nad švovou nulou (slovo +0,039, z 6,4; vnitřek +0,069, z 10,1; délka +0,011, z 15,0), ale jen zlomek dobových jazyků (celá slova +0,09 až +0,65) a nese to délka slov a mělký šev: jádro bez dvou krajních jednotek spadne na +0,011, šev tedy sahá dvě jednotky do slova. Třída `language` u celé knihy stojí na nule přeházení v řádku, kterou šev rozbíjí; na stejné špatné nule stálo i Rosettino +0,087 (šifrový text proti přeházení na stránce). Zpětně: 17 čtení rukopisu lamači (15 starých, 2 nejlepší programy s3b nově přežíhané) `degenerate`, 6 dalších čtení `lamac_hruba_read` 6 z 6 `degenerate`; 18 140 záznamů hruby s3c pod v54 (1 325 checkpointů) všechny `degenerate`. Zisk dvou přežíhaných programů s3b se nezopakoval.
+
+**Meze:** čtení přes kanon, bucket; s háčkem `r`/`s` tatáž čísla na dvě desetinná místa. `degenerate` u hruby s3c je očekávané (nic nečte), míra je zkušební.
+
+**Soubory:** `scripts/word_link_check.py`, `data/word_link_check_run.txt`, `data/word_link_retro_run.txt`, `data/word_link_retro_reads.txt`, `data/try/try_lamac-hruba-read_20261023T0325*`, FAKTA I163.
+
+### Rosetta f66r v kanonu s jednou chybou písaře, celá (I164)
+
+**Výsledek: slabé ne / slepé.** Hotovo 4 005 ze 4 005 dílů, 5 900 544 konfigurací. Nápis složí 9 252, všechny na zařízení `copy4proj_above` na řezu 34 (`k2c34` 878 + 2 174 + 2 252, `k4c34` 3 × 1 316; 7 410 sloučených, 1 738 po slovech); s lokální chybou písaře žádná, každý zásah potřebuje uklouznuté otočení, které písař udělat nesmí. Ani 104 zásahů bez prázdných položek (8 konfigurací × 13 variant švu) nemá klíč s nulou chyb. Dešifrování pěti stránek klíči těch osmi konfigurací dá kaši: přečteno 0,646 proti nulovým tabulkám 0,606 a náhodným klíčům 0,609; jazykový model z +6,9 proti nulám +3,1 je stopa napasovaného klíče. Kontrola čtení zpět neprošla: zasazená latina zašifrovaná první konfigurací se klíčem z nápisu nepřečte (z −1,33) a ani plný klíč ji nepřečte líp než náhodný (z +0,61), takže rodina `copy4proj_above` c34 je pro čtení zpět z principu slepá.
+
+**Meze:** kontroly 73 293 nalezeno, 1 minuto, 30 836 bez plantu; 630 sloučených dílů a 350 po slovech nemá jediný plant (zařízení nenapíše všechna tři slova), u nich je „ne“ jen slabé.
+
+**Soubory:** `scripts/kostra_inscription_subst.py`, `scripts/kostra_p4c_candidates.py`, `scripts/kostra_p4c_readback.py`, `data/kostra_p4c_jobs.txt`, `data/kostra_p4c_readback_run.txt`, FAKTA I164 (průběžně I155).
+
+### Značka nastavení, pilot (I165)
+
+**Výsledek: žádná poloha není pseudonáhodná značka.** Značka = znak, který kolo nenapíše, jen jím písař kolo nastaví (stavová: opíše znak řady u otočení; pseudonáhodná: vybere znak a kolo podle něj nastaví). Na pěti stránkách dohromady jsou první i poslední znak slova rozlišitelné a čtou se `driven` ve 12 z 12 čtení (stav, nebo žádná značka; to se rozlišit nedá); první znak řádku kontrola nerozliší. Na jednotlivých stránkách je skoro všechno nerozlišitelné. V sítu (200 strojů, patra 1 až 3) projde bez značky 15, s některou značkou 31 (18 nových), nejvíc s pseudonáhodnou (23) a stavovou (17) značkou na začátku řádku; stavová na konci slova 0. Přeživší jdou do `scripts/sieve_marker_survivors.json`.
+
+**Meze:** jen 5 stránek (RemoteFox 22. 10.); kontrola v tvaru každé sady stránek (latina, F 0,3, 4 % chyb).
+
+**Soubory:** `scripts/marker_position.py`, `scripts/sieve_grammar.py`, `data/marker_position_run.txt`, `data/sieve_pilot_marker_run.txt`, FAKTA I165.
+
+### Automat čtvrtin (I166)
+
+**Výsledek: ne nebo nerozlišitelné; automat zůstává osou síta.** Stav = čtvrtina řady, ze které písař píše (RemoteFox 22. 10.); místo 9 nese ve čtvrtinách 1 a 2 `f`, ve 3 a 4 `p`. f/p jako viditelná půlka stavu: 81 výskytů na pěti stránkách, nerozlišitelné všude. HMM se čtyřmi stavy vázanými na kolo: pravé kolo 7., 8. a 11. z 20 (osa jednotka, slovo, řádek; 19 zamíchaných kol). Nápisy středu jako podmínky Mealy: p 0,073, nerozlišitelné. Vysoký znak K / FP / T nese buňku nad švovou nulou (pět stránek z +12,8, f58r a f85r1 zvlášť), pořadí po řádku ne. Přítok do čtvrtiny 1 kontrolou neprošel (míra neoddělí start řádku od návratu); normovaný obsazeností dá rukopis spíš vysoko (20., 18. a 11. z 20), test uzavřen.
+
+**Meze:** jen 5 stránek; testy vidí čtvrtinu jen přes to, co kolo píše, čtvrtina, která volí jen vstup otevřeného textu, je jim neviditelná.
+
+**Soubory:** `scripts/quarter_automaton.py`, `data/quarter_automaton_run.txt`, FAKTA I166.
+
+### Fyzický šev z geometrie kola (I167)
+
+**Výsledek: ne pro paprsek a sousední položku, slabé pro čtvrtinu.** Po poslední jednotce slova stojí kolo na položce, která ji nese; další slovo začne první jednotkou položky s ní svázané (paprsek na jiný prstenec, táž čtvrtina, další nebo předchozí položka). Ze 102 pravidel (prstenec × vstup značka / konec / cokoli × vztah) na knize (8 podob a rozdělení rukou, 8 594 až 29 281 dvojic) žádné s p ≤ 0,01 proti rozdaným prstencům; na pěti stránkách jedno v podobě careful a jiné v loose (náhoda čeká 1), nad všemi 19 zamíchanými koly na obou nikde.
+
+**Meze:** kontrola našla 2 ze 3 zasazených pravidel (paprsek z +32,1 a +58,0), pravidlo čtvrtiny ne (z +1,4), takže čtvrtina jen slabé; bez klíče.
+
+**Soubory:** `scripts/seam_physics.py`, `data/seam_physics_run.txt`, FAKTA I167.
+
+### Síto strojů v poolu: kontrola a pilot `l2` (I168)
+
+**Výsledek: kontrola prošla, cena je známá.** Síto strojů se všemi osami (program, pravidlo otočení, pravidlo buňky, automat čtvrtin, osy písaře) po rukách 1, 2, 3. Kontrola (9 jazyků v losu, 23 zasazených strojů přes všechny hodnoty nových os): patro 1 projdou všechny, patra 2+3 drží 13 podmínek (M2 M3y M4 M6 M7 M8 M9e M9a M11 M13 M15 M27h M27x) se společnou propustností ≥ 95 %; M1 sám 95 %, ze společné sady vypadl; čtení zpět 22 z 23 (jen značka, ne patro). Pilot `l2` (240 jader): patro 1 vyřadí 14,6 %, čtení zpět by vyřízlo 91,2 % zbytku, patra 2+3 vyřadí po rukách 95,1 / 99,5 / 97,1 % (ruka 2 hlavně M11). Cena `l2`: bez řezu 139,7 jádro-s na jádro, ~50 dní poolu, pro nějakou ruku zbude 5,83 % jader; se čtením zpět jako řezem 11,0 jádro-s, ~4 dny, 1,67 %. Ve frontě (RemoteFox 23. 10.): napřed řez (`sieve_pool_l2_cut`, 17 323 úloh), za ním doplněk (`sieve_pool_l2_compl`, 143 912 úloh, jen jádra, která řez vyřízl; řez + doplněk = síto bez řezu).
+
+**Meze:** čtení zpět je neověřená podmínka (I158), řez může vyhodit správný stroj s homofony, proto doplněk; 4 ze 672 nastavení písaře na jádro = dolní mez; indikátor jako řidič otočení v pilotu nepřežil v žádném jádře.
+
+**Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_axes.py`, `data/sieve_pool_check_run.txt`, `data/sieve_pool_pilot_l2_run.txt`, `data/sieve_pool_pilot_l2_m1_run.txt`, FAKTA I168.
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?

@@ -380,3 +380,21 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - → I160 `q` není volná předpona, šev přes `q`
 - popisky a stav (`data/label_state_run.txt`): vzdálenost bez stavu 6,1, oddíl 12,3, stránka 19,8, výskyt 34,5; multi_kind 53 proti 72,8 ± 12,9; kind_same 0,441 proti 0,336 / 0,335; kontrola 0,72 až 0,95
 - → I161 popisky stav nepotřebují; stav nulovaný na řádku nevyvratitelný
+
+### 23. 10. 08:25 · Noční výsledky 22./23. 10.: word_link, Rosetta p4c celá, síto v poolu, značka, automat čtvrtin, fyzický šev (zápis výsledků; Claude)
+
+- word_link na strojích síta (`data/word_link_check_machines_run.txt`): `language` při klíči 100 / 50 / 25 / 0 % 21 / 9 / 8 / 5 z 23, klíč 0 % s pravým stavem 21, stav 0 % s pravým klíčem 5, šifrový text 1; jazyky (`data/word_link_check_run.txt`) přirozená slova 23 z 27, přeřezaná na délky rukopisu 5 z 27; kaše `degenerate`, cyklus `garbage`
+- → I162 platí jako míra stavu, slepá ke klíči
+- síto (`data/word_link_sieve_run.txt`): M28 planty 23 z 23 ve 100 %, venku 13 ze 102 náhodných; M28c 30 až 100 %, nepoužitelná; M28w 2 ze 102 jako M13
+- rukopis proti švové nule: 5 stránek slovo −0,034, vnitřek +0,014; kniha slovo +0,039 (z 6,4), vnitřek +0,069 (z 10,1), jádro +0,011, délka +0,011 (z 15,0); retro (`data/word_link_retro_run.txt`) 17 čtení rukopisu `degenerate`, nová čtení `try_lamac-hruba-read_20261023T0325*` 6 z 6 `degenerate`; checkpointy hruby s3c od v54: 1 325 souborů, 18 140 záznamů, vše `degenerate`
+- → I163 slabé; šev dvě jednotky hluboko, třída `language` knihy stojí na nule bez švu
+- Rosetta p4c (checkpointy, proudový souhrn): 4 005 dílů hotových, 5 900 544 konfigurací, 9 252 zásahů jen `k2c34`/`k4c34copy4proj_above*` (merged 7 410, words 1 738; 104 bez prázdných položek); kontroly 73 293 / 1 / 30 836 bez plantu, bez plantu 630 merged + 350 words dílů; readback (`data/kostra_p4c_readback_run.txt`): klíčů při 0 chybách 0, přečteno 0,646 / nuly 0,606 / náhodné 0,609, zasazená latina klíčem z nápisu z −1,33
+- → I164 ✖ slabé ne / slepé
+- síto v poolu (`data/sieve_pool_check_run.txt`, `data/sieve_pool_pilot_l2_run.txt`): 13 podmínek, M1 vypadl, čtení zpět 22 z 23; pilot 240 jader: patro 1 14,6 %, řez 91,2 %, patra 2+3 95,1 / 99,5 / 97,1 %; 139,7 jádro-s / ~50 dní / 5,83 % bez řezu, 11,0 jádro-s / ~4 dny / 1,67 % s řezem
+- → I168 kontrola prošla; ve frontě řez, pak doplněk
+- značka (`data/marker_position_run.txt`, `data/sieve_pilot_marker_run.txt`): 5 stránek word_first, word_last `driven` 12 z 12, line_first nerozlišitelné; síto 15 → 31 z 200 s některou značkou
+- → I165 žádná pseudonáhodná značka
+- automat čtvrtin (`data/quarter_automaton_run.txt`): f/p 81 výskytů nerozlišitelné; HMM 7. / 8. / 11. z 20; Mealy p 0,073; K/FP/T v buňce z +12,8; přítok do 1 kontrolou neprošel, rukopis 20. / 18. / 11. z 20
+- → I166 ne nebo nerozlišitelné, test uzavřen
+- fyzický šev (`data/seam_physics_run.txt`): kontrola 2 ze 3 (čtvrtina ne); kniha 0 ze 102 pravidel s p ≤ 0,01, pět stránek 1 + 1 v různých podobách
+- → I167 ne (čtvrtina slabé)

@@ -1250,6 +1250,15 @@ agent = "Skrytá poloha = 68 míst řady, pohyb krok k po slově s resetem na ř
 note = "Real wheel against 19 shuffled wheels and the nulls holding the seam and the place in the line; the plant checked first (data/solver_kolo_check_run.txt)."
 
 [[family]]
+id = "solvermotion"
+pattern = '^solvermotion_'
+title = "solver kolo · learned motion"
+description = "the wheel HMM of solver_kolo with the motion between words learned, not prescribed: M1 one shift table, M2 a shift table per last unit of the word before; M3 the motion between units (scripts/solver_kolo_motion.py)"
+writeup = "solver"
+status = "reads"
+note = "Output is the table of motion; the real wheel against 19 shuffled wheels (M2: the seam null keeps the pair table by construction); the plant checked first (data/solver_kolo_motion_check_run.txt)."
+
+[[family]]
 id = "ramstav_check"
 pattern = '^ramstav_check_'
 title = "ramstav · controls"
@@ -1295,15 +1304,6 @@ status = "control"
 note = "A: the plant's lexicon gain over its shuffled words must clear the family x language threshold; B: the plant must beat all 20 permutations (scripts/hruba_family_verdict.py report)."
 
 [[family]]
-id = "solvermotion"
-pattern = '^solvermotion_'
-title = "solver kolo · learned motion"
-description = "the wheel HMM of solver_kolo with the motion between words learned, not prescribed: M1 one shift table, M2 a shift table per last unit of the word before; M3 the motion between units (scripts/solver_kolo_motion.py)"
-writeup = "solver"
-status = "reads"
-note = "Output is the table of motion; the real wheel against 19 shuffled wheels (M2: the seam null keeps the pair table by construction); the plant checked first (data/solver_kolo_motion_check_run.txt)."
-
-[[family]]
 id = "verdict"
 pattern = '^verdict_[AB]_'
 title = "verdict · s3b families without null"
@@ -1317,7 +1317,7 @@ id = "sieve_pool_cut"
 pattern = '^sieve_pool_l2_cut_'
 title = "sieve pool · l2 · readback cut"
 description = "the sieve of machines over l2 (programs of length 2, every rule, cell rule and quarter automaton): floors 2+3 per hand only for the cores that read back (scripts/sieve_pool.py run --readback cut)"
-writeup = ""
+writeup = "sito_stroju"
 status = "reads"
 note = "Variant 2 of the pilot (data/sieve_pool_pilot_l2_run.txt): ~11 core-s a core, ~4 days of the pool, 1.7 % of the cores left for some hand; read with sieve_pool.py summary together with the complement."
 remotefox = "Čtení zpět jako řez napřed, za ním doplněk (23. 10.); nevybírat jednu hypotézu, otestovat všechny (22. 10.); každá ruka mohla mít jiné nastavení i algoritmus (22. 10.)."
@@ -1328,7 +1328,7 @@ id = "sieve_pool_compl"
 pattern = '^sieve_pool_l2_compl_'
 title = "sieve pool · l2 · cut complement"
 description = "the cores of l2 the readback cuts, through floors 2+3 per hand (scripts/sieve_pool.py run --readback complement); cut + complement = the sieve without the readback, no core run twice"
-writeup = ""
+writeup = "sito_stroju"
 status = "reads"
 note = "~129 core-s a core, ~47 days of the pool for l2; runs after the cut family; summary merges both by core."
 remotefox = "Doplněk za řezem čtením zpět, ať se neopakuje, co prošla varianta 2 (23. 10.)."
@@ -1339,7 +1339,7 @@ id = "sieve_pool"
 pattern = '^sieve_pool_'
 title = "sieve pool · every axis, per hand"
 description = "machines of the grammar (program x rule x cell rule x quarter automaton) through floor 1, the readback and floors 2+3 per hand 1, 2, 3, with scribe settings drawn per core (scripts/sieve_pool.py, scripts/sieve_axes.py)"
-writeup = ""
+writeup = "sito_stroju"
 status = "reads"
 note = "Output is which axis values survive per hand (sieve_pool.py summary); a lower bound, 4 of 672 scribe settings a core. Runs only after the planted-machine check passed (data/sieve_pool_check_run.txt)."
 remotefox = "Nevybírat jednu hypotézu, otestovat všechny jako rodinu v poolu (22. 10.); buňka klíče je znak s víc položkami (20. 10.); střed má čtvrtiny, postavy ukazují a dívají se, nápisy spojují čtvrtiny (12. 10.); chyby jen lokální, kniha se musí dát přečíst (22. 10.); každá ruka mohla mít jiné nastavení i algoritmus (22. 10.)."

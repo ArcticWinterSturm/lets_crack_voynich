@@ -15,16 +15,6 @@ osa = "A, D, L"
 poznamka = "RemoteFox 6. 10.: řada se nastaví podle prvního písmene řádku; pevné k po slově, vstup jen v řadě a přeskočení řádku bez indikátoru doplnil kód (21084aff). s3c indikátor (~10 800 úloh) čeká na řadě. Rovnou čte. I159: první znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě (pětina až třetina zasazeného indikátoru), v ruce 3 ne."
 
 [[teorie]]
-id = "napis_f66r_substituce"
-text = "Nápis latinkou na f66r (`u en mue clef`) složí kolo, když se na výstupu smí znak nahradit partnerem z párů značek prstenců 1 a 3."
-kdo = "oba"
-stav = "bezi"
-verdikt = "ve čtení před kanonem 0 z 5 879 328 konfigurací, slabé; v kanonu průběžně (2 082 ze 4 005 dílů) s nulou chyb nic, 2 778 zásahů s jednou chybou jen na `copy4proj_above` řezu 34 a všechny na uklouznutém otočení"
-fakta = "I150, I155"
-osa = "F, I"
-poznamka = "Latinské čtení nápisu a prstence 1 a 3 jako přepisovací pravidla jsou jeho hypotézy; přesný CSP a tabulku 12 dvojic doplnil kód. Přepočet v kanonu s tolerancí jedné písařské chyby (kostra_p4c) běží; uklouznutý stav není písařská chyba (RemoteFox 22. 10.: chyby jen lokální). Rosetta = rovnou klíč."
-
-[[teorie]]
 id = "ridka_sifra"
 text = "Pravý program píše jen 20 až 40 % kusů (pokrytí pod 0,4), zbytek jsou cizí kusy."
 kdo = "agent"
@@ -319,8 +309,8 @@ id = "sito_stroju"
 text = "Síto nutných podmínek nad gramatikou strojů (vstup, pohyb, úprava, výstup, otočení) zúží prostor hrubé síly."
 kdo = "oba"
 stav = "bezi"
-verdikt = "patra 1 a 2 propustí 21,6 %; patro 3 vyřadí 150 ze 150 (`q` na začátku slova, hapaxy); čtení zpět řeže 13 z 15 přeživších pater 1 až 3"
-fakta = "I152, I158"
+verdikt = "patra 1 a 2 propustí 21,6 %; patro 3 vyřadí 150 ze 150 (`q` na začátku slova, hapaxy); čtení zpět řeže 13 z 15 přeživších pater 1 až 3; v poolu kontrola prošla s 13 podmínkami, pilot `l2`: se čtením zpět jako řezem ~4 dny a 1,67 % jader zbude, bez řezu ~50 dní a 5,83 %; řez a doplněk ve frontě"
+fakta = "I152, I158, I168"
 osa = "A, B, D, F, J"
 poznamka = "Cíl síta je jeho (22. 10.); gramatika a podmínky M1 až M27 jsou agentovy (katalog podmínek). Zjištění o mechanismu, ne o programech; model písaře pro patro 3 se dělá."
 
@@ -334,17 +324,57 @@ fakta = "I153"
 osa = "A, D"
 poznamka = "RemoteFox 22. 10.: vstup na prstenci 4, kde je `s`, výstup přes řadu. Zaparkováno, dokud skóre neumí změřit; otáčení podle napsaného znaku řeší solver pohybu."
 
+# --- zkoušené: verdikt na prošlé kontrole a čtení podle kanonu ---
+
+[[teorie]]
+id = "napis_f66r_substituce"
+text = "Nápis latinkou na f66r (`u en mue clef`) složí kolo, když se na výstupu smí znak nahradit partnerem z párů značek prstenců 1 a 3."
+kdo = "oba"
+stav = "zkouseno"
+verdikt = "ne / slepé: v kanonu 4 005 ze 4 005 dílů, 5 900 544 konfigurací, s lokální chybou písaře nic; 9 252 zásahů jen na `copy4proj_above` řezu 34 a všechny na uklouznutém otočení; klíče 104 zásahů čtou pět stránek jako kaši a rodina zasazenou latinu zpět nepřečte; 980 dílů bez kontroly jen slabé; ve čtení před kanonem 0 z 5 879 328 (slabé)"
+fakta = "I150, I155, I164"
+osa = "F, I"
+poznamka = "Latinské čtení nápisu a prstence 1 a 3 jako přepisovací pravidla jsou jeho hypotézy; přesný CSP a tabulku 12 dvojic doplnil kód. Uklouznutý stav není písařská chyba (RemoteFox 22. 10.: chyby jen lokální). Rosetta = rovnou klíč; jiné tvary nápisu (dva řezy, bez samohlásek) jsou samostatné teorie."
+
 [[teorie]]
 id = "fyzicky_sev"
 text = "Šev je fyzická vlastnost používání kola: poloha kola po posledním kusu slova určuje, odkud začne další slovo; šev nezávisí na klíči a první jednotka slova je zčásti otisk polohy."
 kdo = "oba"
-stav = "bezi"
-verdikt = "úzké pravidlo „místo poslední jednotky“ v kanonu nic (jen prstenec 4 u ruky 1 stopa)"
-fakta = "I75, I81, I154"
+stav = "zkouseno"
+verdikt = "ne: žádné ze 102 pravidel (paprsek, čtvrtina, sousední položka; prstenec × vstup) nad rozdanými prstenci ani zamíchanými koly, kniha 0, pět stránek 1 + 1 jako náhoda; pravidlo čtvrtiny jen slabé (kontrola ho nenašla); úzké pravidlo „místo poslední jednotky“ v kanonu nic"
+fakta = "I75, I81, I154, I167"
 osa = "A, D"
-poznamka = "RemoteFox 22. 10.: „šev bude určitě nějaká fyzická vlastnost toho, jak se to používá“. I75/I81 (EVA, před kanonem) zkoušeno blbě; seam_ring_place.py 22. 10. (kanon, úzké pravidlo) úzké; rozšíření na víc fyzických pravidel a celou tabulku švu proti zamíchaným kolům běží. Osa gramatiky síta: značka word_first, mode state."
+poznamka = "RemoteFox 22. 10.: „šev bude určitě nějaká fyzická vlastnost toho, jak se to používá“. I75/I81 (EVA, před kanonem) zkoušeno blbě; seam_ring_place.py (úzké pravidlo) a seam_physics.py (102 pravidel) v kanonu, obojí bez klíče. Šev s klíčem nese hrubá síla a síto (M1). Osa gramatiky síta: značka word_first, mode state."
 
-# --- zkoušené: verdikt na prošlé kontrole a čtení podle kanonu ---
+[[teorie]]
+id = "znacka_nastaveni"
+text = "Jednotka na pevném místě řádku nebo slova (první znak řádku, první nebo poslední znak slova) není od kola, ale značka nastavení: písař ji opíše ze stavu kola, nebo ji zvolí a kolo podle ní nastaví."
+kdo = "RemoteFox"
+stav = "zkouseno"
+verdikt = "žádná poloha není pseudonáhodná značka; první a poslední znak slova na pěti stránkách „řízené“ (stav, nebo žádná značka, nerozlišitelné); první znak řádku bez síly; v sítu s některou značkou projde 31 z 200 strojů proti 15"
+fakta = "I160, I165"
+osa = "A, J"
+poznamka = "RemoteFox 22. 10.: „neříkám, že to tak je, ale může být a musíme s tím počítat“. Jen 5 stránek. Zůstává osou síta (marker)."
+
+[[teorie]]
+id = "automat_ctvrtin"
+text = "Střed kola je automat nad čtyřmi čtvrtinami řady: stav je čtvrtina, ze které písař píše; `f`/`p` na místě 9 je viditelná půlka stavu, nápisy středu spojují čtvrtiny."
+kdo = "RemoteFox"
+stav = "zkouseno"
+verdikt = "na pěti stránkách ne nebo nerozlišitelné: f/p (81 výskytů) a podmínky Mealy nerozlišitelné, HMM 4 čtvrtin pravé kolo 7. až 11. z 20, přítok do čtvrtiny 1 kontrolou neprošel; vysoký znak nese buňku (z +12,8)"
+fakta = "I166"
+osa = "A, D, I"
+poznamka = "RemoteFox 22. 10. (jen pět stránek). Test vidí čtvrtinu jen přes to, co kolo píše; čtvrtina, která volí jen vstup, je mu neviditelná, proto zůstává osou síta."
+
+[[teorie]]
+id = "vazba_slovo_slovo"
+text = "Vazba slovo → slovo (celá slova, vnitřky) proti nule na stejném textu a rozmanitost slov proti pásmu dobových jazyků jsou další míra čteného textu vedle trigramu a slovníku."
+kdo = "RemoteFox"
+stav = "zkouseno"
+verdikt = "jako míra stavu a otočení funguje (zasazené stroje `language` 21 / 9 / 8 / 5 z 23 se správností), ke klíči slepá; guláš z půlek slov neprozradí (5 z 27); rukopis 5 stránek ~0, kniha slabě nad švovou nulou; všechna čtení rukopisu `degenerate`; v sítu M28 (vnitřek) ano"
+fakta = "I162, I163"
+osa = "K"
+poznamka = "RemoteFox 23. 10.: „ne jako pravidlo, prostě jen jako něco, co bych zvážil a zkusil“. Hlášený sloupec (`wl_*`), pořadí programů nemění; o standardu až po falešných poplaších."
 
 [[teorie]]
 id = "otoceni_po_pismenu"

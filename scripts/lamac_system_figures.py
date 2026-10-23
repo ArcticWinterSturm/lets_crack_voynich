@@ -2,9 +2,9 @@
 Pictures for the two pages about the breaker, remotefox/remotefox_bruteforcer.md (what it measures) and
 remotefox/lamac_design.md (how it runs), for a reader who has never seen the system:
 
-  architektura.svg     the breaker as icons: the seven machines with their cores at the bottom, rfox_api with its three
-                       stores (the queue, kv, the metrics) in the middle, Claude, the control plane and the results on
-                       the Pi above, the overview page and the storage of the bootstrap at the side (d2; icons from
+  architektura.svg     the breaker as icons: the machines of the pool at the bottom (generic, no host names), rfox_api
+                       with its three stores (the queue, kv, the metrics) in the middle, Claude, the control plane and
+                       the results on the controller above, the overview page and the storage of the bootstrap at the side (d2; icons from
                        https://icons.terrastruct.com, kept in images/lamac/icons/ and embedded into the SVG)
   zivot_ulohy.svg      the life of one job: message -> taken -> running (checkpoint, status) -> finished -> collected
                        -> written up -> put aside, and the ways back into the queue (d2)
@@ -439,7 +439,7 @@ classes: {
   area: {style: {fill: "#F6F8FB"; stroke: "#9AA5B1"; stroke-dash: 3; border-radius: 14; font-color: "#1F2A37"; font-size: 17; bold: true}}
 }
 
-pi: "Pi (rpi5)" {
+pi: "controller" {
   class: area
   claude: "Claude\\nhodinová kontrola" {class: big; icon: @icons/robot.svg}
   ctl: "řídicí rovina\\nlamac_api.py" {class: big; icon: @icons/terminal.svg}
@@ -455,21 +455,21 @@ api: "rfox_api" {
   metrics: "metriky\\njádro-čas · fronta v čase" {class: big; icon: @icons/chart.svg}
 }
 
-dash: "přehled\\nlamac_dashboard.py\\n(na Pi)" {class: big; icon: @icons/browser.svg}
+dash: "přehled\\nlamac_dashboard.py\\n(na controlleru)" {class: big; icon: @icons/browser.svg}
 
 storage: "storage\\nbootstrap · datový balík" {class: icon; icon: @icons/box.svg}
 
-pool: "Stroje: 53 jader, na každém jedna služba voynich-lamac-queue" {
+pool: "Stroje poolu: na každém jedna služba voynich-lamac-queue" {
   class: area
   grid-columns: 7
   grid-gap: 28
-  rfoxstaging: "rfoxstaging\\n14" {class: icon; icon: @icons/server.svg}
-  t14: "t14\\n13" {class: icon; icon: @icons/laptop.svg}
-  rfoxplayground: "rfoxplayground\\n8" {class: icon; icon: @icons/server.svg}
-  vps: "vps\\n7" {class: icon; icon: @icons/server.svg}
-  jirkavpsfree: "jirkavpsfree\\n6" {class: icon; icon: @icons/server.svg}
-  rpi5: "rpi5\\n3" {class: icon; icon: @icons/server.svg}
-  shoggden: "shoggden\\n2" {class: icon; icon: @icons/server.svg}
+  m1: "stroj" {class: icon; icon: @icons/server.svg}
+  m2: "stroj" {class: icon; icon: @icons/laptop.svg}
+  m3: "stroj" {class: icon; icon: @icons/server.svg}
+  m4: "stroj" {class: icon; icon: @icons/server.svg}
+  m5: "stroj" {class: icon; icon: @icons/server.svg}
+  m6: "stroj" {class: icon; icon: @icons/server.svg}
+  m7: "stroj" {class: icon; icon: @icons/server.svg}
 }
 
 pi.claude -> pi.ctl: "ovládá" {class: flow}

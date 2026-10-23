@@ -6,13 +6,21 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 22. 10. 2026, 22:20.
+Stav k 23. 10. 2026, 08:25.
 
-- Rosetta f66r v abecedě kola s tolerancí jedné chyby písaře (`kostra_p4c`, přepočet I150): běží (2 082 ze 4 005 dílů, I155).
-- Síto strojů se všemi osami včetně čtení zpět (I158) nad celou gramatikou.
-- Automat čtvrtin (`scripts/quarter_automaton.py`).
-- Značka nastavení: poloha značky ve slově a na řádku (`scripts/marker_position.py`).
+- Indikátor + krok skórem s3c (hrubá síla, ~14 000 úloh): běží; každý záznam nese vazbu slovo → slovo (`wl_*`), zatím vše `degenerate` (I163).
+- Síto strojů v poolu nad `l2`: řez čtením zpět (17 323 úloh) stojí ve frontě za hrubou silou, za ním doplněk (143 912); po doběhu `sieve_pool.py summary` (I168).
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
+
+## 23. 10. 2026
+
+- 08:25 · **Vazba slovo → slovo (`word_link`) funguje jako míra čteného textu, ale je slepá ke klíči (I162).** Na 23 zasazených strojích síta `language` 21 → 9 → 8 → 5 se správností čtení (klíč 100 / 50 / 25 / 0 %); klíč 0 % při pravém stavu zase 21. Guláš z půlek slov jazyk neprozradí (5 z 27). Zkušební míra, ne pravidlo; od v54 v každém záznamu `lamac_hruba` (`wl_*`). Síto: M28 (vnitřek) do příští kontroly ano, M28c kontrolou neprošla, M28w nic navíc. → `scripts/word_link.py`, `data/word_link_check_machines_run.txt`, `data/word_link_sieve_run.txt`, `docs/FAKTA.md` I162
+- 08:25 · **Rukopis pod `word_link`: 5 stránek ~0, celá kniha nad švovou nulou jen slabě (délka slov a šev dvě jednotky hluboko); všechna dosavadní čtení rukopisu `degenerate` (I163).** 17 starých čtení + 6 nových 6 z 6, 18 140 záznamů hruby s3c pod v54 všechny `degenerate`. Rosettino +0,087 stálo na nule, která šev nedrží. → `data/word_link_check_run.txt`, `data/word_link_retro_run.txt`, `docs/FAKTA.md` I163
+- 08:25 · **Rosetta f66r v kanonu, celá: nápis bez uklouznutého stavu nesloží žádné zařízení; slabé ne / slepé (I164).** 4 005 ze 4 005 dílů, 5 900 544 konfigurací, 9 252 zásahů jen `copy4proj_above` řez 34, každý s uklouznutým otočením; dešifrování pěti stránek klíči 104 zásahů bez prázdných položek je kaše (0,646 proti nulám 0,606); zasazenou latinu zařízení zpět nepřečte. 630 + 350 dílů bez kontroly = slabé ne. → `scripts/kostra_p4c_readback.py`, `data/kostra_p4c_readback_run.txt`, `docs/FAKTA.md` I164
+- 08:25 · **Síto strojů v poolu: kontrola prošla s 13 podmínkami, pilot `l2` dá cenu ~4 dny se čtením zpět jako řezem, ~50 dní bez něj (I168).** Čtení zpět by vyřízlo 91,2 % přeživších patra 1; ve frontě napřed řez, pak doplněk. → `scripts/sieve_pool.py`, `data/sieve_pool_check_run.txt`, `data/sieve_pool_pilot_l2_run.txt`, `docs/FAKTA.md` I168
+- 08:25 · **Značka nastavení: žádná poloha není pseudonáhodná značka; konec a začátek slova „řízené“, začátek řádku bez síly (I165).** V sítu projde s některou značkou 31 z 200 strojů proti 15 bez ní. → `data/marker_position_run.txt`, `data/sieve_pilot_marker_run.txt`, `docs/FAKTA.md` I165
+- 08:25 · **Automat čtvrtin na pěti stránkách: ne nebo nerozlišitelné, test uzavřen; zůstává osou síta (I166).** HMM pravé kolo 7. až 11. z 20, f/p (81 výskytů) a Mealy nerozlišitelné, přítok do čtvrtiny 1 kontrolou neprošel. → `scripts/quarter_automaton.py`, `data/quarter_automaton_run.txt`, `docs/FAKTA.md` I166
+- 08:25 · **Šev jen z geometrie kola: žádné ze 102 pravidel (I167).** Kniha 0 pravidel s p ≤ 0,01, pět stránek 1 a 1 v různých podobách (náhoda 1); pravidlo čtvrtiny jen slabé (kontrola ho nenašla). → `scripts/seam_physics.py`, `data/seam_physics_run.txt`, `docs/FAKTA.md` I167
 
 ## 22. 10. 2026
 
