@@ -585,7 +585,7 @@ def scan_waiting(api: Api, matches: Callable[[str], bool], topics: list[str] | N
     for topic in topics or sorted(api.stats().get("topics", {})):
         messages = api.peek(PURGE_PEEK_LIMIT, topic)
         if len(messages) >= PURGE_PEEK_LIMIT:
-            raise ValueError(f"topic {topic} has {PURGE_PEEK_LIMIT}+ waiting messages, more than one peek reads")
+            print(f"topic {topic} has {PURGE_PEEK_LIMIT}+ waiting messages, one peek reads only those: the counts below are partial; --yes still deletes every match in it (purge_waiting takes the whole topic)")
         for msg in messages:
             line = (msg["content_str"] or "").strip()
             name = name_of(line)
