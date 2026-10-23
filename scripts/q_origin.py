@@ -18,7 +18,7 @@ Reading   ZL through canon_alphabet.unit_readings (the canon): a word is its uni
           readings and named by the first (ch -> ee, a bench with k -> kee standing for kee/eke/eek, sh -> see
           standing for its nine readings, the a family one unit: ar, aiin ...). Identity of words and of units is the
           identity of these classes, so the alternatives do not change any count here. RemoteFox's own readings of
-          the five pages (remotefox/cteni/) are templates not filled yet. r and s: the seam context is also counted
+          the pages he has read (--reading remotefox) replace ZL there. r and s: the seam context is also counted
           with r and s as one class (rs_hook).
 Population the words whose core starts with o (core = the word without a leading q): every q o ... word and every
           o ... word. The q flag on them is the choice the hypotheses explain. q words whose core does not start with

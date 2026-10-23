@@ -125,3 +125,23 @@ def test_reading_from_argv_takes_the_option_out():
     assert argv == ["script.py", "--part", "a"]
     with pytest.raises(ValueError):
         corpus.reading_from_argv(["s", "--reading", "eva"])
+
+
+@pytest.mark.parametrize("page", pr.READ_BY_REMOTEFOX)
+def test_the_bundle_for_the_pool_holds_the_current_reading(page):
+    """Fails after he edits a reading or a page is added: regenerate with page_readings.py bundle."""
+    assert pr.read_text(page) == (pr.READINGS_DIR / f"{page}.txt").read_text(encoding="utf-8")
+
+
+def test_where_remotefox_is_not_the_bundle_is_read(monkeypatch, tmp_path):
+    page = pr.READ_BY_REMOTEFOX[0]
+    here = pr.load(page)
+    monkeypatch.setattr(pr, "READINGS_DIR", tmp_path)
+    assert pr.load(page) == here
+
+
+def test_a_stale_bundle_is_an_error(monkeypatch):
+    page = pr.READ_BY_REMOTEFOX[0]
+    monkeypatch.setattr(pr, "bundled", lambda: {page: {"sha256": "0" * 64, "text": ""}})
+    with pytest.raises(ValueError, match="regenerate"):
+        pr.load(page)

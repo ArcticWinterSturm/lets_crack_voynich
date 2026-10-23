@@ -32,15 +32,24 @@ tests/test_page_readings.py), and its units are canon_alphabet.unit_readings of 
 reading goes through the canon exactly as a ZL word does (orders, sh_bench, merge_pf, rs_hook and any later
 switch pass through). corpus.py puts the read pages into its table this way (corpus.use_reading).
 
+The pool gets only scripts/*.py and scripts/*.json, not remotefox/: the read pages travel as
+scripts/page_readings.json (the text of every read file and its sha256), read through lamac.bundle_file where
+remotefox/cteni/ is not there. Where the file is there, its hash must match the bundle; a reading changed or a page
+added without a new bundle is an error, never a silent old state.
+
 Run from data/ (the difference of every read page against ZL, word by word):
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/page_readings.py > page_readings_run.txt
+After a reading changes or a page is added to READ_BY_REMOTEFOX, the bundle for the pool:
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/page_readings.py bundle
 """
 
 from __future__ import annotations
 
 import re
 import sys
+import json
 import difflib
+import hashlib
 import itertools
 from pathlib import Path
 from collections import Counter
@@ -55,6 +64,8 @@ READ_BY_REMOTEFOX = ("f49v",)
 FIVE_PAGES = ("f66r", "f49v", "f58r", "f85r1", "f85r2")
 READINGS_DIR = Path("../remotefox/cteni")
 ZL = Path("ZL3b-n.txt")
+BUNDLE = "page_readings.json"
+REGENERATE = "PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/page_readings.py bundle (from data/)"
 GALLOWS = "ktpf"
 SH_BRACE = "e[s|r|d]e"
 DRAWING = "<->"
@@ -131,9 +142,53 @@ def page_text(page: str, reading: str = "remotefox") -> str:
     """The text of the page in the notation of the reading files (his file or the ZL rendering, as load chooses)."""
     if reading not in ("remotefox", "zl", "file"):
         raise ValueError(f"unknown reading {reading!r}: remotefox, zl or file")
-    if reading == "file" or (reading == "remotefox" and is_read(page)):
+    if reading == "file":
         return (READINGS_DIR / f"{page}.txt").read_text(encoding="utf-8")
+    if reading == "remotefox" and is_read(page):
+        return read_text(page)
     return zl_template(page)
+
+
+def read_text(page: str) -> str:
+    """His reading of a read page: the file where remotefox/cteni/ is (checked against the bundle), the bundle elsewhere."""
+    local = READINGS_DIR / f"{page}.txt"
+    entry = bundled().get(page)
+    if local.exists():
+        text = local.read_text(encoding="utf-8")
+        if entry is None or entry["sha256"] != sha256(text):
+            raise ValueError(f"{BUNDLE} does not hold the current {local}; regenerate: {REGENERATE}")
+        return text
+    if entry is None:
+        raise ValueError(f"no {local} here and {page} not in {BUNDLE}")
+    if entry["sha256"] != sha256(entry["text"]):
+        raise ValueError(f"{BUNDLE}: the text of {page} does not match its hash")
+    return entry["text"]
+
+
+def bundled() -> dict[str, dict[str, str]]:
+    import lamac
+
+    try:
+        path = lamac.bundle_file(BUNDLE)
+    except FileNotFoundError:
+        return {}
+    return json.loads(path.read_text(encoding="utf-8"))["pages"]
+
+
+def sha256(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def write_bundle() -> None:
+    """scripts/page_readings.json from the read files (beside this module, where lamac.bundle_file finds it)."""
+    pages = {}
+    for page in READ_BY_REMOTEFOX:
+        text = (READINGS_DIR / f"{page}.txt").read_text(encoding="utf-8")
+        parse_page(page, text, zl_kinds(page))
+        pages[page] = {"sha256": sha256(text), "text": text}
+    path = Path(__file__).resolve().parent / BUNDLE
+    path.write_text(json.dumps({"source": "remotefox/cteni", "pages": pages}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{path}: " + ", ".join(f"{page} {entry['sha256'][:12]}" for page, entry in pages.items()))
 
 
 def zl_template(page: str) -> str:
@@ -277,6 +332,9 @@ def split_top(inside: str) -> list[str]:
 
 
 def main() -> None:
+    if sys.argv[1:] == ["bundle"]:
+        write_bundle()
+        return
     print("RemoteFox's readings against ZL, word by word (units of the canon, main variants; page_readings.py)")
     print(f"read by him: {', '.join(READ_BY_REMOTEFOX)}; still ZL: {', '.join(p for p in FIVE_PAGES if not is_read(p))}")
     for page in READ_BY_REMOTEFOX:

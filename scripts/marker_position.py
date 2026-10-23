@@ -39,8 +39,8 @@ Verdict   per position (pre-registered): a = some previous feature with excess >
 Reading   the canon through sieve_targets.coarse_word (canon_alphabet.unit_readings, canonical reading, benches one
           symbol), as line_start_state.read; hooks off, and on (rs: a bare r and s one symbol, canon rule 6; bn: the
           a-family i-chain before n merged and n = i n). The letters layer is taken off every stack: the extra glyph
-          of a line stays on its first word (it is written there). The ZL transcription: RemoteFox's own readings
-          of these pages (remotefox/cteni/) are templates not yet filled.
+          of a line stays on its first word (it is written there). The ZL transcription; with --reading remotefox
+          RemoteFox's own readings of the pages he has read in its place.
 Text      ONLY the pages f66r, f49v, f58r, f85r1, f85r2 (RemoteFox 22 Oct 2026: "don't analyse the whole text, keep to
           these longer pages"), every paragraph line of each, each page alone and the five together, under every
           stack of metrics.STACKS; lines in the corpus's order on each page.
@@ -134,7 +134,7 @@ def main() -> None:
     for pages in PAGE_SETS:
         distinguishable.update(check(pages, rng))
 
-    print("\nMANUSCRIPT (ZL through the canon; RemoteFox's own readings in remotefox/cteni/ are still the unfilled templates):")
+    print("\nMANUSCRIPT (" + ("ZL" if corpus.READING == "zl" else "RemoteFox's readings of the pages he has read, ZL elsewhere,") + " through the canon):")
     verdicts: dict[tuple[str, str], list[str]] = {}
     for pages in PAGE_SETS:
         name = "+".join(pages) if len(pages) > 1 else pages[0]

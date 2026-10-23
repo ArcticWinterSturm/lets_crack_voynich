@@ -32,8 +32,8 @@ Prediction (written before the numbers) the excess falls with "key X %" and is ~
           Manuscript: inner ~0 on every page and the book; whole words a little above 0 through the seam.
 Manuscript (also with the null "seam" of word_link: every word swapped for a word with the same first and last
           unit, the seam kept; the measuring rules want a null that keeps what is known) ZL through the canon (sieve_targets.coarse_word: canonical reading, coarse alphabet, benches one
-          symbol; rs_hook as a second variant, canon rule 6), stack bucket; RemoteFox's readings of the five
-          pages (remotefox/cteni/) are unfilled templates and are not used.
+          symbol; rs_hook as a second variant, canon rule 6), stack bucket; RemoteFox's readings of the pages
+          he has read replace ZL with --reading remotefox.
 Retro     the printed readings of lamac_hruba_read (data/try/, data/*hruba_read*_run.txt, and the readings of the best
           s3b programs, data/word_link_retro_read*_run.txt, whose own `word link` line is on the whole reading): every `   -> ` line is
           a line of read words (`_` an empty word, `?` a word without a turn, which splits the line); the band
