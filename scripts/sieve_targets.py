@@ -449,6 +449,135 @@ def measures(pages: list[Page], rng: random.Random, only: set[str] | None = None
     return out
 
 
+# The steps of measures() that draw from its rng, in the order it draws; a code -> its step.
+RNG_STEPS = ("M1", "M2", "M3a", "M3y", "M4", "M6", "M9e", "M9a", "M13", "M14", "M16")
+STEP_OF = {**{s: s for s in RNG_STEPS}, "M14b": "M14"}
+# The codes measures() computes together without its rng (one call gives them all).
+FREE_GROUPS = (("M7",), ("M8",), ("M11",), ("M15",), ("M19",), ("M20q", "M20y", "M20e"), ("M21",), ("M22", "M22cv"), ("M28", "M28c", "M28w"), ("M27h", "M27x", "M27t"))
+GROUP_OF = {c: g for g in FREE_GROUPS for c in g}
+assert random.Random._randbelow is random.Random._randbelow_with_getrandbits, "burn() replays _randbelow_with_getrandbits"
+
+
+def burn(rng: random.Random, lengths) -> None:
+    """Draw from rng what rng.shuffle draws for lists of these lengths, without a list (random.Random.shuffle)."""
+    getrandbits = rng.getrandbits
+    for length in lengths:
+        for n in range(length, 1, -1):
+            k = n.bit_length()
+            while getrandbits(k) >= n:
+                pass
+
+
+class Lazy:
+    """
+    measures(pages, rng, only) one condition at a time, in any order: value(code) is the value measures() gives, and
+    finish() leaves rng where measures() leaves it, so a scan can stop measuring a text at its first failing
+    condition and the next text draws the same random numbers. A step of RNG_STEPS not measured is burned: its
+    draws taken without the statistic (a shuffle's draws depend on the list's length only), its rng state at the
+    start kept, so it can still be measured later from there. M1 is never burned: whether M2 draws depends on its
+    value. The codes outside RNG_STEPS draw nothing (word_link has a generator of its own).
+    """
+
+    def __init__(self, pages: list[Page], rng: random.Random, only: set[str]) -> None:
+        self.pages, self.rng, self.only = pages, rng, set(only)
+        self.lines = [line for page in pages for line in page]
+        self.words = [w for line in self.lines for w in line]
+        self.steps = [s for s in RNG_STEPS if any(c in self.only for c, t in STEP_OF.items() if t == s) or (s == "M1" and "M2" in self.only)]
+        self.at = 0
+        self.starts: dict[str, tuple] = {}
+        self.values: dict[str, float] = {}
+        self.measured: set[str] = set()
+
+    def value(self, code: str) -> float:
+        if code not in self.values:
+            step = STEP_OF.get(code)
+            if step is None:
+                self.free(GROUP_OF[code])
+            else:
+                self.step(step)
+        return self.values[code]
+
+    def step(self, step: str) -> None:
+        i = self.steps.index(step)
+        while self.at < i:
+            self.skip()
+        if self.at == i:
+            self.at += 1
+            self.measure(step, self.rng)
+        else:
+            rng = random.Random()
+            rng.setstate(self.starts[step])
+            self.measure(step, rng)
+
+    def skip(self) -> None:
+        step = self.steps[self.at]
+        self.at += 1
+        if step == "M1":
+            self.measure(step, self.rng)
+            return
+        self.starts[step] = self.rng.getstate()
+        burn(self.rng, self.draws(step))
+
+    def finish(self) -> None:
+        while self.at < len(self.steps):
+            self.skip()
+
+    def draws(self, step: str) -> list[int]:
+        """The lengths of the lists the step shuffles, in its order (the functions measure() calls)."""
+        lines, words = self.lines, self.words
+        dealt = [len(line) for line in lines] * DEALS
+        if step == "M2":
+            return dealt if self.values["M1"] > 0.005 else []
+        if step in ("M3a", "M3y", "M16"):
+            return dealt
+        if step == "M4":
+            pairs = sum(len(page) - 1 for page in self.pages if page)
+            return [pairs] * DEALS if pairs >= 50 else []
+        if step == "M6":
+            return [len(page) for page in self.pages] * (DEALS * 2)
+        if step in ("M9e", "M9a"):
+            return [len(lines)] * PAGE_DEALS
+        if step == "M13":
+            return [len(words)] * 3
+        if step == "M14":
+            return [len(words)] * DEALS
+        raise ValueError(step)
+
+    def measure(self, step: str, rng: random.Random) -> None:
+        if step in self.measured:
+            return
+        self.measured.add(step)
+        lines, pages, words, out = self.lines, self.pages, self.words, self.values
+        afam = lambda w: any(canon.A_FAMILY.fullmatch(s) for s in w)  # noqa: E731
+        if step == "M1":
+            out["M1"] = seam_above_null(lines, lambda w: w[0], rng)
+        elif step == "M2":
+            m1 = out["M1"]
+            out["M2"] = seam_above_null(lines, lambda w: w[1] if len(w) > 1 else None, rng) / m1 if m1 > 0.005 else float("nan")
+        elif step == "M3a":
+            out["M3a"] = gallows_after(lines, lambda w: w[-1] == "l", rng)
+        elif step == "M3y":
+            out["M3y"] = gallows_after(lines, lambda w: w[-1] == "y", rng)
+        elif step == "M4":
+            out["M4"] = line_cross(pages, rng)
+        elif step == "M6":
+            out["M6"] = first_above(pages, rng)
+        elif step == "M9e":
+            out["M9e"] = page_r2(pages, lambda w: sum(s == "e" for s in w), rng)
+        elif step == "M9a":
+            out["M9a"] = page_r2(pages, lambda w: float(afam(w)), rng)
+        elif step == "M13":
+            out["M13"] = bigram_gain(words, rng)
+        elif step == "M14":
+            out["M14"], out["M14b"] = repeats(words, rng)
+        elif step == "M16":
+            out["M16"] = endings_alike(lines, rng)
+
+    def free(self, group: tuple[str, ...]) -> None:
+        want = [c for c in group if c in self.only]
+        self.values.update(measures(self.pages, random.Random(0), set(want)))
+
+
 def gallows_after(lines: list[list[Word]], before, rng: random.Random) -> float:
     def share(ls):
         hit = n = 0

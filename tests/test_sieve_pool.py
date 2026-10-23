@@ -202,10 +202,24 @@ def test_check_masks_round_trip_and_two_plants_fit_a_try():
     assert 2 * len(packed) < 36_000
 
 
+class EagerLazy:
+    """st.Lazy over a patched st.measures: every value at once, as a full measure draws them."""
+
+    def __init__(self, pages, rng, only):
+        self.values = sieve_pool.st.measures(pages, rng, only)
+
+    def value(self, code):
+        return self.values[code]
+
+    def finish(self):
+        pass
+
+
 def fake_machine(monkeypatch, bands):
     """generate and measures without a wheel run: the values come from the scan's rng, as the real measures draw it."""
     monkeypatch.setattr(sieve_pool.sx, "generate", lambda device, core, scribe, group, f, rng, hand: ((group, f), None))
     monkeypatch.setattr(sieve_pool.st, "measures", lambda pages, rng, only: {c: rng.random() for c in sorted(only)})
+    monkeypatch.setattr(sieve_pool.st, "Lazy", EagerLazy)
     monkeypatch.setattr(sieve_pool.sx, "bands", lambda: bands)
     monkeypatch.setattr(sieve_pool.sx, "floor1", lambda stat: [])
     monkeypatch.setattr(sieve_pool.sx, "static", lambda device, core: {})
@@ -344,6 +358,7 @@ def test_class_mode_is_each_members_own_evaluation_bit_for_bit_and_one_group_one
         return {c: zlib.crc32((text + c).encode()) % 1000 / 1000 for c in sorted(only)}
 
     monkeypatch.setattr(sieve_pool.st, "measures", measures)
+    monkeypatch.setattr(sieve_pool.st, "Lazy", EagerLazy)
     monkeypatch.setattr(sieve_pool.sx, "bands", lambda: {h: {c: (0.0, 0.3) for c in KEPT + ["M1"]} for h in sx.HANDS})
     monkeypatch.setattr(sieve_pool, "floor1_of", lambda core: [])
     monkeypatch.setattr(sieve_pool.sg, "LANGUAGES", ("latin", "castilian", "enhg"))

@@ -100,6 +100,15 @@ CORE_SECONDS = 12.0
 # reached floors 2+3 failed M11 in every text. Natural texts 1.05 to 1.80, hand 2 2.2 to 2.7 (band hull 1.68 to 3.19):
 # above every natural text, so the cut most likely measures the plain text (the content), not the machine.
 MARK_ONLY = {"2": ("M11",)}
+# The order floors 2+3 measure a text in (floors23_m1; it changes the time, never the result): greedy by P(fails |
+# the ones before passed) / its cost net of its burned draws, per hand, from 960 texts of 16 cores of l2x cut that
+# reached floors 2+3 (24 Oct 2026; per text: M27h+M27x 0.002 s and fail 49 / 39 %, M11 0.005 s 82 %, M7 0.002 s 31 %,
+# M9e 0.014 s, M9a 0.017 s, M14b 0.024 s, M28 0.081 s; M1 0.046 s is measured in every text anyway).
+FLOORS23_ORDER = {
+    "1": ("M27h", "M27x", "M7", "M11", "M9e", "M14b", "M3y", "M28", "M13", "M2", "M3a", "M9a", "M6", "M4", "M15", "M8"),
+    "2": ("M11", "M27h", "M27x", "M7", "M9a", "M14b", "M2", "M28", "M13", "M3y", "M3a", "M9e", "M6", "M4", "M15", "M8"),
+    "3": ("M27h", "M27x", "M7", "M11", "M9a", "M3y", "M28", "M13", "M14b", "M2", "M3a", "M9e", "M6", "M4", "M15", "M8"),
+}
 
 SPACES = {
     "full": {"lengths": (2, 3, 4), "graphs": tuple(sx.GRAPHS), "drivers": sg.DRIVERS},
@@ -297,6 +306,12 @@ def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, 
     return without "cut" is the verdict with them); "cut" is the verdict over the kept conditions but the marks, taken
     at its first passing text of the same scan, with the marks' [value, inside] there; "mk" counts per mark the texts
     it was inside of those measured.
+
+    A text is measured only until it is decided (sieve_targets.Lazy, in the order FLOORS23_ORDER of the hand): M1, the
+    marks and every condition that failed in every text of the scan so far are always measured, the rest stops at
+    the first failing condition (with marks, while the cut has not passed, at the first failing condition that is
+    not a mark). Lazy leaves rng where a full measure leaves it, so the next text, scribe and hand draw the same
+    numbers; the verdict, "fails" (failing in every text), "mk" and "texts" are those of measuring every condition.
     """
     band = sx.bands()[hand]
     want = set(kept) | {"M1"}
@@ -319,15 +334,25 @@ def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, 
             r["cut"] = {"passed": True, "at": cut_at, "m1": m1, "mk": cut_mk} if cut_at else {"passed": False, "fails": sorted(cut_fails or ())}
         return r
 
+    rank = {c: j for j, c in enumerate(FLOORS23_ORDER[hand])}
+    by_rank = sorted(kept, key=lambda c: rank.get(c, len(rank)))
     for group in order:
         key_seed = rng.randrange(2**31)
         for f in sx.AXIS_F:
             pages, _ = sx.generate(device, core, scribe, group, f, random.Random(key_seed), hand)
-            values = st.measures(pages, rng, want if passed_at is None else {"M1"})
             texts += 1
-            m1 = m1 or sg.inside(values["M1"], *band["M1"])
-            if passed_at is None:
-                fails = {c for c in kept if not sg.inside(values[c], *band[c])}
+            if passed_at is not None:
+                m1 = m1 or sg.inside(st.measures(pages, rng, {"M1"})["M1"], *band["M1"])
+            else:
+                values = st.Lazy(pages, rng, want)
+                m1 = m1 or sg.inside(values.value("M1"), *band["M1"])
+                fails = set()
+                must = set(marks) | (set(kept) if fails_every is None else fails_every) | (cut_fails if marks and cut_at is None and cut_fails is not None else set())
+                stop = set(cut) if marks and cut_at is None else set(kept)
+                for c in by_rank:
+                    if (c in must or not fails & stop) and not sg.inside(values.value(c), *band[c]):
+                        fails.add(c)
+                values.finish()
                 fails_every = fails if fails_every is None else fails_every & fails
                 if not fails:
                     passed_at = f"{group} F {f}"
@@ -340,7 +365,7 @@ def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, 
                         cut_fails = cf if cut_fails is None else cut_fails & cf
                         if not cf:
                             cut_at = f"{group} F {f}"
-                            cut_mk = {c: [round(values[c], 4), c not in fails] for c in marks}
+                            cut_mk = {c: [round(values.value(c), 4), c not in fails] for c in marks}
             if passed_at is not None and m1:
                 return result(True, passed_at)
     return result(passed_at is not None, passed_at)
