@@ -52,12 +52,13 @@ COMMENTS = {"N": "sever růžice", "E": "východ růžice", "S": "jih růžice",
 CLOCK = re.compile(r"\d\d:\d\d")
 KINDS = {"L": "popisek (mimo odstavec)", "C": "text v kruhu"}
 
+GALLERY = "http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/"
 SCANS = {
-    "f49v": ("f49v/0.5/0.5/2.00", "q07/index.html#f49v"),
-    "f58r": ("f58r/0.5/0.5/2.00", "q08/index.html#f58r"),
-    "f66r": ("f66r/0.5/0.5/2.00", "q08/index.html#f66r"),
-    "f85r1": ("f85r1/0.5/0.5/2.00", "q14/index.html#f85r1"),
-    "f85r2": ("f85r2_f86v4_f86v6/0.5/0.5/2.50", "q14/index.html#f85r2"),
+    "f49v": ["f49v.jpg", "f49v_full.jpg"],
+    "f58r": ["f58r.jpg"],
+    "f66r": ["f66r.jpg", "f66r_full.jpg"],
+    "f85r1": ["c_85r_part_part_of_85_86_foldout.jpg"],
+    "f85r2": ["c_85r_part_86v_part_part_of_85_86_foldout.jpg"],
 }
 
 HEADER = """\
@@ -87,11 +88,10 @@ def main() -> None:
 
 
 def scan_line(page: str) -> str:
-    """The header line with the links to the scan (zoomable Beinecke scan) and the page's description."""
+    """The header line with the links to the page's scans in the project's gallery."""
     if page not in SCANS:
-        return f"# Sken: https://www.jasondavies.com/voynich/#{page}/0.5/0.5/2.00 (odkaz neověřený)\n"
-    viewer, description = SCANS[page]
-    return f"# Sken: https://www.jasondavies.com/voynich/#{viewer} · popis stránky: https://www.voynich.nu/{description}\n"
+        raise ValueError(f"no scan of {page} in SCANS; find it in data/scans and add it")
+    return "# Sken: " + " · ".join(GALLERY + name + ".html" for name in SCANS[page]) + "\n"
 
 
 def read_pages(pages: set[str]) -> dict[str, list[tuple[str, str, str, str]]]:
