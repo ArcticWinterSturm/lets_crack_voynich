@@ -65,3 +65,6 @@ raral   p     daiin        (sh)ey           qoteoly      raiin        (sh)eedy  
 
 
 
+
+# label at the drawing below the text (from papir_prepis_zbytek.txt, 11. 10. 2026)
+# ot(ch)eo,daiin   (ch)ty   ykees,(ch)eg
