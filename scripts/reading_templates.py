@@ -50,7 +50,8 @@ SH_SET = frozenset(r for x in SH_LETTERS for r in bench_with(x, ORDERS))
 DRAWING = " / "
 COMMENTS = {"N": "sever růžice", "E": "východ růžice", "S": "jih růžice", "W": "západ růžice", "raised": "ZL: zvednuté nad řádek", "corr?": "ZL: možná opravené", "rare 'ed' in A language": "ZL: e+d je v jazyce A vzácné", "cf f57v seq.": "ZL: srovnej s řadou na f57v", "cf f57v?": "ZL: srovnej s f57v?"}
 CLOCK = re.compile(r"\d\d:\d\d")
-KINDS = {"L": "popisek (mimo odstavec)", "C": "text v kruhu"}
+KINDS = {"L": "popisek (v ZL mimo odstavec)", "C": "text v kruhu"}
+PAGE_KINDS = {("f49v", "L"): "znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)"}
 
 GALLERY = "http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/"
 SCANS = {
@@ -114,7 +115,7 @@ def render_page(loci: list[tuple[str, str, str, str]]) -> str:
             out.append("")
         reading, notes = render_line(name, text)
         if kind in KINDS and (mark == "@" or kind != previous_kind):
-            notes.insert(0, KINDS[kind])
+            notes.insert(0, PAGE_KINDS.get((name.split(".")[0], kind), KINDS[kind]))
         previous_kind = kind
         out.append(f"{name}\t{reading}" + (f"\t# {'; '.join(notes)}" if notes else ""))
         if "<$>" in text:

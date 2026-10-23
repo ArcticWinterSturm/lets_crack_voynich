@@ -5,7 +5,7 @@
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
 
-f66r.1	rary	# popisek (mimo odstavec)
+f66r.1	rary	# popisek (v ZL mimo odstavec)
 f66r.2	{r|s}als	# slovo 1: ZL váhá
 f66r.3	qo{r|n}	# slovo 1: ZL váhá
 f66r.4	dary
@@ -21,7 +21,7 @@ f66r.13	qokal
 f66r.14	qolsa
 f66r.15	raral
 
-f66r.16	y	# popisek (mimo odstavec)
+f66r.16	y	# popisek (v ZL mimo odstavec)
 f66r.17	o
 f66r.18	s
 f66r.19	e[s|r|d]e
@@ -93,4 +93,4 @@ f66r.79	e[s|r|d]eeol oteey,ldaiin okal{ee}edy p{ee}edy kody qot{ee}edy {pee|epe|
 f66r.80	daiin e[s|r|d]eey qoteoly raiin e[s|r|d]eeedy e[s|r|d]e{tee|ete|eet}y lkeol qokol dkar
 f66r.81	l{ee}ey lkeedy {ee}ety e[s|r|d]eekaly e[s|r|d]e{kee|eke|eek}ar
 
-f66r.82	ot{ee}eo,daiin {ee}ty ykees,{ee}em	# popisek (mimo odstavec)
+f66r.82	ot{ee}eo,daiin {ee}ty ykees,{ee}em	# popisek (v ZL mimo odstavec)
