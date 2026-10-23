@@ -453,22 +453,24 @@ def test_run_l2xd_runs_classes_and_the_seeing_cores_and_drops_a_checkpoint_for_o
     monkeypatch.setattr(sieve_pool, "report", lambda records: None)
     monkeypatch.setattr(sieve_pool, "blind", lambda core: core.driver != "word")
     space = sieve_pool.Space("l2xd")
-    cp = tmp_path / "checkpoints" / "sieve_pool_l2xd_cut_c3_4_70.json"
+    cp = tmp_path / "checkpoints" / "sieve_pool_l2xd_cut_c4_4_70.json"
     cp.parent.mkdir()
-    args = argparse.Namespace(kept=",".join(KEPT), space="l2xd", units="3.4.70.87,3.4.0.5", l2x_shards=None, shards=36040, job=None, checkpoint=cp, readback="cut")
+    args = argparse.Namespace(kept=",".join(KEPT), space="l2xd", units="4.4.70.87,4.4.0.5", l2x_shards=None, shards=36040, job=None, checkpoint=cp, readback="cut")
     sieve_pool.run_l2xd(args)
     state = json.loads(cp.read_text())
     assert state["finished"] and [len(r["m"]) for r in state["records"]] == [17, 5] and [len(r["v"]) for r in state["records"]] == [1, 1]
-    assert {s for _, s, m in calls} == {space.index_of(3, 0, 4)} and all(m for _, _, m in calls)
+    assert sieve_pool.twin_index(space, space.index_of(4, 0, 4)) is None
+    assert {s for _, s, m in calls} == {space.index_of(4, 0, 4)} and all(m for _, _, m in calls)
     calls.clear()
     sieve_pool.run_l2xd(args)
     assert not calls and json.loads(cp.read_text())["records"] == state["records"]
-    sieve_pool.run_l2xd(argparse.Namespace(**{**vars(args), "units": "3.4.70.72"}))
+    sieve_pool.run_l2xd(argparse.Namespace(**{**vars(args), "units": "4.4.70.72"}))
     assert [len(r["m"]) for r in json.loads(cp.read_text())["records"]] == [2]
     single = tmp_path / "checkpoints" / "sieve_pool_l2xd_cut_s5n1.json"
     calls.clear()
     sieve_pool.run_l2xd(argparse.Namespace(**{**vars(args), "units": None, "l2x_shards": "5", "checkpoint": single}))
     recs = json.loads(single.read_text())["records"]
     cores = [space.core(p) for p in space.shard(5, 36040)]
-    assert [r.get("blind", 0) for r in recs] == [int(c.driver != "word") for _, c in cores]
-    assert [i for i, s, m in calls] == [i for i, c in cores if c.driver == "word"] and not any(m or s is not None for _, s, m in calls)
+    twin = {i for i, _ in cores if sieve_pool.twin_index(space, i) is not None}
+    assert [r.get("blind", 0) for r in recs] == [int(c.driver != "word" and i not in twin) for i, c in cores]
+    assert [i for i, s, m in calls] == [i for i, c in cores if c.driver == "word" and i not in twin] and not any(m or s is not None for _, s, m in calls)

@@ -29,6 +29,10 @@ Space     a preset of SPACES: program lengths x rules (driver x k; l2x with the 
           class's seed and a stream per hand x scribe, the readback and the scans shared by sieve_axes.text_group
           (evaluate, class mode); one record a rule block, "v" its distinct member records, "m" the variant of each
           rule; summary expands it into one record a core (expand), so counts and denominators stay those of l2x.
+          Twins (24 Oct 2026): a core whose program writes exactly what a program with a lower number writes
+          (twin_program: arc onto the input ring or a neighbouring one is spoke / below / above, out1above and
+          out4below write nothing; 42 of the 192 programs, 15 when the automaton moves the output) is not run in
+          l2xd; its record is its twin's (load_records), the twin core being the same machine.
 Check     (check) planted machines over every value of every new axis (cell, graph, trigger, control, in and out ring,
           out mode arc, every driver incl. those of 23 Oct, every marker setting, null, state, q, unit C), each a
           readable machine; a plant of a new driver (sieve_axes.NEW_DRIVERS) also has its text read with the turns of
@@ -454,6 +458,50 @@ def blind(core: sx.Core) -> bool:
     return _BLIND[key]
 
 
+def twin_program(program: sg.Program, moves_output: bool) -> sg.Program | None:
+    """
+    The program of length 2 that writes exactly what this one writes (or None): the representative of its class,
+    the one with the lower number. Why: Device.compute in arc mode writes the glyphs of the output ring R lying over
+    the arc of the input item (ring r), which for R = r is the whole item (spoke), for R = r - 1 and r + 1 what
+    Wheel.emit's proj_above and proj_below of the item write; out1above and out4below project onto rings 0 and 5,
+    which do not exist, and write nothing. The cells, places and quarters are those of the input (the same in both),
+    so every call of Device returns the same and a core with the twin program writes the same text from the same
+    seed. When the automaton moves the output (a quarter shift) arc and the projections shift apart and only ring
+    2 (the row, 17 items a quarter) keeps arc = spoke. Exhaustive check over every position x turn x quarter:
+    tests/test_sieve_twins.py.
+    """
+    if program.mids:
+        return None
+    (r, grain), (ring, mode) = program.vin, program.vout
+    twin = None
+    if (ring, mode) == (4, "below"):
+        twin = (1, "above")
+    elif moves_output:
+        twin = (2, "spoke") if r == ring == 2 and mode == "arc" else None
+    elif mode == "arc" and ring == r:
+        twin = (r, "spoke")
+    elif mode == "arc" and ring == r + 1:
+        twin = (r, "below")
+    elif mode == "above" and ring == r and r > 1:
+        twin = (r - 1, "arc")
+    return sg.Program(program.vin, (), twin) if twin else None
+
+
+_PROGRAM_NO: dict[str, int] = {}
+
+
+def twin_index(space: Space, index: int) -> int | None:
+    """The l2xd index of the core's twin (same rule and automaton, the twin program), or None."""
+    _, rule, auto = space.parts(index)
+    core = space.core_at(index)
+    twin = twin_program(core.program, core.graph != "none" and core.control in ("output", "both"))
+    if twin is None:
+        return None
+    if not _PROGRAM_NO:
+        _PROGRAM_NO.update({str(sx.program_at(p, (2,))): p for p in range(space.programs)})
+    return space.index_of(_PROGRAM_NO[str(twin)], rule, auto)
+
+
 def parse_units(text: str) -> list[tuple[int, int, int, int]]:
     """'p.a.lo.hi,...' -> class units: program and automaton numbers of l2xd, rules lo:hi."""
     return [tuple(int(x) for x in u.split(".")) for u in text.split(",")]
@@ -489,6 +537,10 @@ def expand(r: dict):
         return
     space = space_of("l2xd")
     prog, auto = r["cls"]
+    if "tw" in r:
+        for rule in range(r["a"], r["a"] + r["n"]):
+            yield {"i": space.index_of(prog, rule, auto), "tw": space.index_of(r["tw"], rule, auto)}
+        return
     n = len(r["m"])
     for j, vid in enumerate(r["m"]):
         index = space.index_of(prog, r["a"] + j, auto)
@@ -544,23 +596,36 @@ def run_l2xd(args: argparse.Namespace) -> None:
         for position in positions[len(records) :]:
             stop(progress)
             index, core = space.core(position)
-            rec = {"i": index, "blind": 1} if blind(core) else evaluate(index, core, kept, readback=args.readback)
+            twin = twin_index(space, index)
+            if twin is not None:
+                rec = {"i": index, "tw": twin}
+            elif blind(core):
+                rec = {"i": index, "blind": 1}
+            else:
+                rec = evaluate(index, core, kept, readback=args.readback)
             records.append(rec)
-            if "blind" not in rec:
+            if "blind" not in rec and "tw" not in rec:
                 print("RESULT " + json.dumps(rec), flush=True)
             progress.done += 1
             keep(progress)
     else:
         units = parse_units(args.units)
         total = sum(hi - lo for _, _, lo, hi in units)
-        done = sum(len(r["m"]) for r in records)
+        done = sum(r["n"] if "tw" in r else len(r["m"]) for r in records)
         print(f"space l2xd: {len(units)} class units, {total} cores, {done} done; kept {', '.join(kept)}", flush=True)
         progress = Progress(name, total, done)
         for u, (prog, auto, lo, hi) in enumerate(units):
             seed_index = space.index_of(prog, 0, auto)
+            twin = twin_index(space, seed_index)
+            if u == len(records) and twin is not None:
+                records.append({"cls": [prog, auto], "a": lo, "n": hi - lo, "tw": space.parts(twin)[0]})
+                progress.done += hi - lo
+                keep(progress)
             if u == len(records):
                 records.append({"cls": [prog, auto], "a": lo, "si": seed_index, "v": [], "m": [], "sec": 0.0, "rb_sec": 0.0})
             rec = records[u]
+            if "tw" in rec:
+                continue
             if len(rec["m"]) == hi - lo:
                 continue
             memo: dict = {}
@@ -578,7 +643,7 @@ def run_l2xd(args: argparse.Namespace) -> None:
     if args.checkpoint:
         save(args.checkpoint, state, force=True)
     progress.put("done", force=True)
-    report([x for r in records for x in expand(r)])
+    report([x for r in records for x in expand(r) if "tw" not in x])
 
 
 VARIANTS =(("kept conditions", "plain"), ("+ readback as a cut", "readback"), ("+ M1 on its own", "m1"), ("+ marked as a cut", "full"))
@@ -710,9 +775,12 @@ def load_records(files: list[str]) -> list[dict]:
     One record a core from the checkpoints or RESULT lines; a cut run and its complement are merged: the record where
     floors 2+3 ran wins, a complement's "in_cut" placeholder never does, one under today's MARK_ONLY beats a stale one.
     l2xd: a class record counts as its members (expand), a rule-blind placeholder as nothing; l2x and l2xd share the
-    index, so a core run by both is one record.
+    index, so a core run by both is one record. A twin placeholder (twin_program: the core writes what the core "tw"
+    writes) takes, when the core has no record of its own, the record of its twin under its own index and core, with
+    "tw" and no time (it cost nothing); without the twin's record it counts as not run.
     """
     best: dict[int, dict] = {}
+    twins: dict[int, int] = {}
     paths = [Path(f) for f in files] if files else sorted(Path("checkpoints").glob("sieve_pool_*.json")) + sorted(Path(".").glob("lamac_sieve_pool_*_run.txt"))
     for path in paths:
         if path.suffix == ".json":
@@ -720,9 +788,16 @@ def load_records(files: list[str]) -> list[dict]:
         else:
             recs = (json.loads(line[7:]) for line in path.read_text().splitlines() if line.startswith("RESULT "))
         for r in (x for rec in recs for x in expand(rec)):
+            if "tw" in r:
+                twins[r["i"]] = r["tw"]
+                continue
             old = best.get(r["i"])
             if old is None or ("hands" in r and "hands" not in old) or (old.get("in_cut") and not r.get("in_cut")) or (any(stale(old, h) for h in sx.HANDS) and "hands" in r and not any(stale(r, h) for h in sx.HANDS)):
                 best[r["i"]] = r
+    space = space_of("l2xd")
+    for i, t in twins.items():
+        if i not in best and t in best:
+            best[i] = {**best[t], "i": i, "core": str(space.core_at(i)), "tw": t, "sec": 0.0, **({"rb_sec": 0.0} if "rb_sec" in best[t] else {})}
     return [r for r in best.values() if not r.get("in_cut")]
 
 
@@ -815,7 +890,10 @@ def l2xd_jobs(readback: str, files: list[str]) -> list[str]:
     single_lines = [f"{head} --shards {n} --l2x-shards {','.join(map(str, ss))} --job {tag}s{ss[0]}n{len(ss)}" for ss in singles]
     classes = blind_classes()
     blocks = rule_blocks()
-    class_lines = [f"{head} --units {p}.{a}.{lo}.{hi} --job {tag}c{p}_{a}_{lo}" for p, a, f1 in classes if f1 for lo, hi in blocks]
+    space = space_of("l2xd")
+    twins = {(p, a) for p, a, f1 in classes if f1 and twin_index(space, space.index_of(p, 0, a)) is not None}
+    class_lines = [f"{head} --units {p}.{a}.{lo}.{hi} --job {tag}c{p}_{a}_{lo}" for p, a, f1 in classes if f1 and (p, a) not in twins for lo, hi in blocks]
+    print(f"{readback}: {len(twins)} rule-blind classes passing floor 1 are twins of another (twin_program), left out: {len(twins) * len(blocks)} jobs; the cost below still counts them", file=sys.stderr)
     cut1 = [(p, a) for p, a, f1 in classes if not f1]
     rules = len(space_of("l2xd").rules)
     for j in range(0, len(cut1), FLOOR1_CLASSES_PER_JOB):
