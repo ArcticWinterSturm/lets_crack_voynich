@@ -1102,10 +1102,12 @@ def is_number(value: object) -> bool:
 def core_time_html(view: StoreView, hosts: list[str]) -> str:
     """
     The core time the runners report (lamac_metrics): per machine its busy slots now, core-hours today and in
-    all, the pool's row; under it the last 24 hours as stacked bars of mean busy cores per hour.
+    all, the pool's row; under it the last 24 hours as stacked bars of mean busy cores per hour. A retired
+    machine keeps its row here: the core time it gave stays counted (RemoteFox, 23 Oct 2026).
     """
     now = time.time()
     hours = lamac_metrics.chart_hours(now)
+    hosts = hosts + [host for host in lamac_view.RETIRED_MACHINES if host not in hosts]
     try:
         per_host = lamac_metrics.read_core_time(view.api, hosts, lamac_metrics.midnight(now), hours[0])
     except (OSError, ValueError):
