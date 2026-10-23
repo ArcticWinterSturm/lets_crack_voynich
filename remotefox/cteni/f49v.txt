@@ -1,20 +1,20 @@
 # Čtení f49v ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
 # Sken: http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f49v.jpg.html · http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f49v_full.jpg.html
 # Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {kee|eke|eek} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
-# Zápis: {ee} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; e[s|r|d]e = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Zápis: {ee} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; {e[s|r|d]e} = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
 
 f49v.1	f	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.2	ke[s|r|d]eor e[s|r|d]eol {pee|epe|eep}ok{ee}ol {ee}{fee|efe|eef}ey	# slovo 4: v ZL spojené tahy
+f49v.2	k{e[s|r|d]e}or {e[s|r|d]e}ol {pee|epe|eep}ok{ee}ol {ee}{fee|efe|eef}ey	# slovo 4: v ZL spojené tahy
 f49v.3	o	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.4	qok{ee}y qok{ee}od e[s|r|d]eo {kee|eke|eek}y
+f49v.4	qok{ee}y qok{ee}od {e[s|r|d]e}o {kee|eke|eek}y
 f49v.5	r	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.6	{ee}ot{ee}y {ee}{tee|ete|eet}y {tee|ete|eet}ey koddy
+f49v.6	{ee}ot{ee}y {ee}{tee|ete|eet}y {tee|ete|eet}y koddy
 f49v.7	y	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.8	okeode[s|r|d]eo {ee}ote[s|r|d]eol dam
+f49v.8	okeod{e[s|r|d]e}o {ee}ot{e[s|r|d]e}ol dam
 f49v.9	e	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.10	e[s|r|d]eol e[s|r|d]eodaiin qot{ee}ar
+f49v.10	{e[s|r|d]e}ol {e[s|r|d]e}odaiin qot{ee}ar
 f49v.11	(140)	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
 f49v.12	qot{{ee}|ee}y {ee}ok{ee}y {ee}oky	# slovo 1: ZL váhá
 f49v.13	k	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
@@ -22,9 +22,9 @@ f49v.14	{ee}ot{ee}y {ee}odaiin dan
 f49v.15	s	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
 f49v.16	qoteees {ee}eo daiin,dol
 f49v.17	p	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.18	o{ee}or e[s|r|d]eeeod ke[s|r|d]eeo,dl
+f49v.18	o{ee}or {e[s|r|d]e}eeod k{e[s|r|d]e}eo,dl
 f49v.19	o	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.20	qoke[s|r|d]eo,daiin e[s|r|d]e{kee|eke|eek}y,dar	# slovo 1: v ZL čárka nad znakem, vynechána
+f49v.20	qok{e[s|r|d]e}o,daiin {e[s|r|d]e}{kee|eke|eek}y,dar	# slovo 1: v ZL čárka nad znakem, vynechána
 f49v.21	(192)	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
 f49v.22	d{ee}ol {tee|ete|eet}ol daiin {ee}oky
 f49v.23	y	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
@@ -33,20 +33,20 @@ f49v.25	e	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho v
 f49v.26	qokeol,{ee}okeeody otol k{ee}o,s {ee}ol daiin
 
 f49v.27	(140)	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.28	f{ee}o{ee}or e[s|r|d]eol t{ee}ol op{ee}eodal d{ee}sy / {ee}ot{ee}y
+f49v.28	f{ee}o{ee}or {e[s|r|d]e}ol t{ee}ol op{ee}eodal d{ee}sy / {ee}ot{ee}y
 f49v.29	(164)	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
 f49v.30	d{ee}o d {ee}ol {ee}ok{ee}odaiin {ee}ok{ee}y t{ee}ol / ok{ee}okol
 f49v.31	p	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
 f49v.32	t{ee}ot{ee}ey {ee}okeeodol r{ee}eey ot{ee}odar / d{ee}o d{ee}om
 f49v.33	o	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.34	e[s|r|d]eo{ee}o oaiin e[s|r|d]eeo {ee}oty
+f49v.34	{e[s|r|d]e}o{ee}o oaiin {e[s|r|d]e}eo {ee}oty
 
 f49v.35	(192)	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
 f49v.36	qot{ee}o {ee}eol {ee}ol,s {ee}o,{ee}{tee|ete|eet}ey d{ee}eol / {ee}ot{ee}ody
 f49v.37	y	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.38	{ee}okeo e[s|r|d]eo {ee}eor {ee}eok{ee}et {ee}or daiin,dy / daiin qok{m|d}	# slovo 9: ZL váhá
+f49v.38	{ee}okeo {e[s|r|d]e}o {ee}eor {ee}eok{ee}et {ee}or daiin,dy / daiin qok{m|d}	# slovo 9: ZL váhá
 f49v.39	e	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
-f49v.40	oaiin {ee}y daiin {ee}ol {ee}aiin ke[s|r|d]eardy / {ee}ok{ee}y
+f49v.40	oaiin {ee}y daiin {ee}ol {ee}aiin k{e[s|r|d]e}ardy / {ee}ok{ee}y
 f49v.41	(140)	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
 f49v.42	qokeaiin {ee}eo {ee}or {ee}oteey k{ee}eol dain / {ee}o d{ais|air}in	# slovo 8: ZL váhá
 f49v.43	d	# znak ve sloupci nalevo od řádku odstavce (tabulková data; ZL ho vede jako popisek)
