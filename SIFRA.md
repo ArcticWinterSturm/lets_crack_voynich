@@ -33,15 +33,17 @@ Plné znění (105 kB, všechny tabulky a postupy) je v [archivu](docs/archiv/SI
 
 ## Jednotka
 
-- Slovo nese 8,9 bitu (B), 9,1 (A); jazyky 8,3 až 11,3 (C1). Znak 1,9 bitu, hlásková písma 2,7 až 3,5 (A2): málo je ve znaku, ne ve slově.
-- Slovník 3 290 slov na 20 000 (B), jazyky medián 3 442; slov jednou 65 až 68 % (C2). Slova se tvoří, neberou se ze seznamu.
-- Délka slova 4,4 znaku (A6); mezera není spolehlivá hranice jednotky (slovo jde rozříznout na dvě běžná v 33 až 41 %; P4).
-- Po opatrném rozdělení slitých slov: 1 894 slov místo 3 290, jednou 63 %, délka 3,7 (A18, A19).
+V abecedě kola (lavice `ee`, znak v lavici `e`+znak+`e`, `k` ≠ `t`, rodina `a` jeden znak); rozsah přes čtyři pevná čtení lavic a `sh`, v závorce EVA se sloučenými volnými tvary (`scripts/canon_recount.py`, I169 až I171).
+
+- Slovo nese 9,5 bitu (B i A; v EVA 8,9 a 9,1); jazyky 8,3 až 11,3 (C1). Znak 2,06 až 2,12 bitu (B), 2,27 až 2,33 (A), v EVA 1,9; hlásková písma 2,7 až 3,5 (A2): málo je ve znaku, ne ve slově.
+- Slovník 3 884 až 3 967 slov na 20 000 (B; v EVA 3 290), jazyky medián 3 442; slov jednou 67 až 69 % (C2). Slova se tvoří, neberou se ze seznamu.
+- Délka slova 4,5 jednotky ± 2,0 (v EVA 4,4 ± 1,5; I170): poměr rozptylu k průměru 0,45 už není daleko od zápisů přirozených slov (0,5 až 0,6), „skoro stejně dlouhá“ slova (A6) platí jen v EVA, kde je lavice jeden znak. Mezera není spolehlivá hranice jednotky (slovo jde rozříznout na dvě běžná v 33 až 41 %; P4, v EVA).
+- Po opatrném rozdělení slitých slov (řez v EVA, pak převod): 2 021 až 2 079 různých slov v prvních 20 000 místo 3 884 až 3 967, jednou 60 %, délka 3,7 (A18, A19).
 
 ## Tvar slova
 
-- Tři přihrádky: začátek, jádro, jedna z 16 koncovek (A4). Části jsou svázané: přední × zadní kus 0,56 až 0,74 bitu.
-- Čtyři jádra dělají 45 % (A) a 53 % (B) slov (G11). Vysoký znak ve slově nejvýš jeden (A7); `p` a `f` nestojí před `e` (A12). Kmen si koncovku nedrží (G12).
+- Tři přihrádky: začátek, jádro, jedna z 20 koncovek v abecedě kola (`eey`, `eedy`, `edy`, `ey`, `dy`, `y`, `ol`, `or`, `l`, `r`, `n` a rodina `a` jako jeden znak: `aiin`, `ain`, `aiiin`, `air`, `aiir`, `ar`, `al`, `am`, `an`; v EVA 16, A4). Části jsou svázané: přední × zadní kus 0,56 až 0,74 bitu (v EVA).
+- Čtyři jádra dělají 38 až 43 % (A) a 46 až 49 % (B) slov: prázdné, `k`, `t`, `e` (v A `ee` místo `e`); v EVA, kde `t` bylo `k` a `ch` jeden znak, 45 a 53 % (G11, I171). Vysoký znak ve slově nejvýš jeden (1,1 %; A7). Po `p` a `f` stojí `ee` (v přepisu lavice `ch`, po `p` 54 %), samotné `e` skoro nikdy (pod 1 %); `e` za `p` a `f` (51 až 66 % v abecedě kola) je tedy skoro vždy začátek `ee`; „`p` a `f` nestojí před `e`“ platilo jen v EVA (A12). Kmen si koncovku nedrží (G12).
 
 ## Co nenese nic
 
@@ -70,10 +72,10 @@ Vyloučeno jako klíč zapsaný v textu:
 
 Výchozí bod, ne otázka; neměří se znovu, jestli se slova k sobě hodí.
 
-- Předchozí slovo nenapovídá další: 0,005 bitu (B), 0,003 (A); texty nejméně 0,020, typicky 0,25 (F1).
-- Po rozdělení návaznost B 0,033, z části ji vyrábí řez; bez odříznutých kusů 0,006 (A19). Slévání slov pořadí neschová (C12, C13, P46).
+- Předchozí slovo nenapovídá další: 0,002 až 0,003 bitu (B), 0,002 (A) v abecedě kola (v EVA 0,005 a 0,003); texty nejméně 0,020, typicky 0,25 (F1, I171).
+- Po rozdělení návaznost B 0,020 až 0,023 (v EVA 0,033), z části ji vyrábí řez; bez odříznutých kusů 0,006 (A19, v EVA). Slévání slov pořadí neschová (C12, C13, P46).
 - Přeskládání po sloupcích, šikmo, trasou 4 × 17: nic (E8, E15, F26). Přeházení slov uvnitř řádku vyloučené není (F25): vnitřek řádku ruky 3 je k nerozeznání od slov v libovolném pořadí.
-- Nad šev je pořadí malé: 0,021 / 0,042 / 0,023 bitu, z větší části šev za prvním znakem (D18), ozvěna a slova s mezerou; častá slova se shlukují (H3), rodiny tvarů, ne slova (H4).
+- Nad šev je pořadí malé: v abecedě kola 0,012 až 0,014 / 0,020 až 0,024 / 0,009 až 0,011 bitu (ruce 1 / 2 / 3; v EVA 0,021 / 0,042 / 0,023; texty nejméně 0,031; I169), z větší části šev za prvním znakem (D18), ozvěna a slova s mezerou; častá slova se shlukují (H3), rodiny tvarů, ne slova (H4). Opakované řady čtyř slov má i ruka 2 v abecedě kola pod skutečnými texty (4 až 5 z tisíce; v EVA se sloučenými tvary 29; I169).
 
 ## Popisky
 

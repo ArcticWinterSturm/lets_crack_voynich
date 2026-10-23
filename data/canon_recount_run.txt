@@ -1,0 +1,410 @@
+
+The numbers of DIVNE.md, PISARI.md and SIFRA.md (sections Jednotka, Tvar slova, Pořadí) measured again in the
+alphabet of the wheel (RemoteFox, 23 Oct 2026: the documents of 5 and 6 Oct still count in EVA).
+
+Question  which of the numbers measured on 5 and 6 Oct 2026 in EVA, with the free variants merged (t > k, f > p,
+          sh > ch, cth > ckh, runs of i > i), change when the text is read in the canon
+          (remotefox/remotefox_abeceda.md), and does any conclusion change with them.
+Measure   the functions of the scripts that gave the numbers, imported, not rewritten: forward.fingerprint
+          (bits per glyph, positional rigidity, hapax, boundary information; A2, A3, A6, C2), facts (word entropy,
+          Zipf, ending agreement, couplings, last glyph against word, word-bigram gain, bursts; C1, C5, G1, E1,
+          D5, F1, H3), machines_grille.seam_bits (D1, A19), the hand measures of hands.py (seam_rule.guess and
+          start, ending_typology.features; H11), the depth of the seam of seam_languages (C16), the order above
+          the seam of order_beyond_seam and the runs of repeats.covered (F18, the gain above the seam), the places
+          of drawing_restart (A35: words beginning with d, y, s first in a line, behind a drawing, inside). Where a
+          measure names EVA glyphs, the same question in the canon's units: a word ending in -n is a word
+          ending in an a-family unit with n (ain, aiin ...) or in a bare n; -am is the unit am; the gallows are
+          k t p f, with the letter of a bench; the beginning, core and ending of a word are cut by
+          seam_table_canon.split (the canon's cut, an a-family unit at the end is an ending).
+          Simplified here, no script of the original: the words drawn glyph by glyph from the two before (A46)
+          as a trigram model of the text itself, hapax among the types of TRIGRAM_WORDS words. EVA goes through
+          the same simplified code, so the change is the alphabet's. The letter in front of the first word of a
+          line (A21, the rule of corpus.py) is not measured; what the canon does to words beginning with s or d
+          is in the places of drawing_restart.
+Readings  EVA merged: the corpus as the old measures read it (metrics.sample_text, merged). Canon: the same
+          words unmerged (metrics.sample_text merged=False, order_beyond_seam.voynich for the hands), every
+          word through canon_alphabet.unit_readings, ONE fixed reading for the whole book per column (a
+          temporary bound, rule 2 of the canon: the readings per occurrence are the canon; a statistic of the
+          whole text needs one text): the bench with the letter in order tee, ete or eet; sh as the bench
+          with s or d; a bare c before a gallows read e + gallows. The four columns are the spread the choice
+          makes. Bare r and s kept apart (rs_hook not taken: it is an alternative per occurrence, not a
+          reading of the text).
+Null      each measure's own (the shuffles of the original functions); EVA through the same code beside it.
+Control   the EVA column reproduces the stored numbers (data/metrics/tables/written.tsv, FAKTA rows); a
+          measure whose EVA column does not, is reported as such.
+Merged    in EVA what the old readers merged; in the canon nothing but the canon's readings (g = m, bare h and
+          c = e, j = d, b = i n, u = an, runs of i outside the a family = i).
+
+
+== 1. The book, as written: languages A and B (DIVNE, SIFRA Jednotka, Tvar slova, Pořadí)
+
+  written B
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    words                                                 23084          23084          23084          23084          23084
+    types in the first 20000                               3290           3905           3884           3967           3964
+    once among types (9000 words)                        0.6582         0.6719         0.6722         0.6704         0.6697
+    word entropy (bits)                                   8.913          9.522          9.507          9.553          9.547
+    bits per glyph                                        1.887          2.057          2.081          2.109          2.118
+    positional rigidity                                  0.8035         0.8111         0.7979         0.7921         0.7921
+    word length                                           4.497          4.524          4.524          4.524          4.524
+    word length spread                                    1.575          2.015          2.015          2.015          2.015
+    glyph rule x (length+1) / word entropy                1.164          1.193          1.209           1.22          1.225
+    Zipf top-20 length ratio                             0.9451         0.7736         0.7736         0.7736         0.7957
+    ending agreement (last glyph)                          1.04          1.046          1.046          1.046          1.045
+    seam (bits)                                          0.2445         0.2488         0.2392         0.2565         0.2556
+    coupling inside line (mbit)                           246.6          251.8            242          259.1          258.2
+    coupling across line (mbit)                           4.892          1.886           1.04          1.773          1.773
+    last glyph / word as predictor                        1.378          1.597          1.544          1.612          1.593
+    word-bigram gain (bits)                            0.004545       0.002582       0.002811       0.002272       0.002377
+    frequent words in bursts                              1.543            1.4          1.391          1.397          1.378
+    four commonest cores                                  0.535         0.4899         0.4899         0.4577         0.4708
+    four commonest cores are                         k - ch kch        - k t e        - k t e        - k t e      - k t ees
+    two gallows in a word                               0.01092        0.01092        0.01092        0.01092        0.01092
+    trigram words: once among types                      0.6808         0.7335         0.7365         0.7446         0.7418
+    q o k after -y                                       0.5886         0.6768         0.6768         0.6772         0.6772
+    o k after -n                                         0.7428          0.661          0.661         0.6699         0.6699
+    bare k after -o                                      0.5258         0.5802         0.5802         0.5405         0.5405
+    q o t after -y                                                      0.4093         0.4093         0.4149         0.4149
+    o t after -n                                                          0.81           0.81         0.8263         0.8263
+    bare t after -o                                                     0.5714         0.5714         0.4783         0.4783
+    q o kt after -y                                                     0.5854         0.5854         0.5886         0.5886
+    o kt after -n                                                       0.7291         0.7291         0.7412         0.7412
+    bare kt after -o                                                     0.578          0.578         0.5258         0.5258
+
+  written A
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    words                                                 11231          11231          11231          11231          11231
+    types in the first 20000                               2578           2894           2875           3023           3005
+    once among types (9000 words)                        0.6831         0.6867         0.6852         0.6888         0.6888
+    word entropy (bits)                                   9.108          9.516          9.485          9.629          9.612
+    bits per glyph                                        2.158          2.271          2.267          2.334          2.332
+    positional rigidity                                  0.7728         0.7774         0.7779         0.7604         0.7604
+    word length                                           4.007          4.329          4.329          4.329          4.329
+    word length spread                                    1.517          1.905          1.905          1.905          1.905
+    glyph rule x (length+1) / word entropy                1.186          1.272          1.274          1.292          1.293
+    Zipf top-20 length ratio                             0.6988          0.693          0.693         0.7046         0.7046
+    ending agreement (last glyph)                         1.138          1.175          1.174          1.176          1.177
+    seam (bits)                                          0.1372         0.1264         0.1201         0.1428         0.1412
+    coupling inside line (mbit)                           138.1          127.5          121.6          144.2          142.6
+    coupling across line (mbit)                           2.214          3.408          6.608          8.131           6.58
+    last glyph / word as predictor                        1.284          1.385          1.337          1.619            1.6
+    word-bigram gain (bits)                            0.002603       0.002351       0.002059       0.002385       0.002457
+    frequent words in bursts                              1.425          1.363           1.41          1.394          1.397
+    four commonest cores                                 0.4535         0.4273         0.4273         0.3833         0.3833
+    four commonest cores are                         - ch k kch       - ee k t       - ee k t       - k ee t       - k ee t
+    two gallows in a word                               0.01086        0.01086        0.01086        0.01086        0.01086
+    trigram words: once among types                      0.6978         0.7193         0.7181         0.7323         0.7528
+    q o k after -y                                       0.3313          0.346          0.346         0.3531         0.3531
+    o k after -n                                         0.5736         0.4427         0.4427         0.5578         0.5578
+    bare k after -o                                      0.7115         0.7478         0.7478         0.7476         0.7476
+    q o t after -y                                                       0.233          0.233         0.2958         0.2958
+    o t after -n                                                          0.31           0.31         0.5932         0.5932
+    bare t after -o                                                     0.7297         0.7297         0.6415         0.6415
+    q o kt after -y                                                     0.2974         0.2974         0.3313         0.3313
+    o kt after -n                                                       0.3705         0.3705         0.5736         0.5736
+    bare kt after -o                                                    0.7407         0.7407         0.7115         0.7115
+
+== 2. Hands as written (PISARI, H11; hands 4 and 5 have little paragraph text)
+
+  written hand 1
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    words                                                 10481          10481          10481          10481          10481
+    bits per glyph (windows of 500)                       2.036          2.127          2.125          2.196          2.194
+    endings for 90 % (windows of 500)                     20.15           32.6           32.6             33          36.05
+    cut endings for 90 % (windows of 500)                     9           9.55           9.55          10.35           10.2
+    q at word start                                      0.9922         0.9922         0.9922         0.9922         0.9922
+    n at word end                                          0.99         0.9901         0.9901         0.9901         0.9901
+    words with two gallows                              0.01116        0.01116        0.01116        0.01116        0.01116
+    qo- after -y                                          0.138          0.138          0.138          0.138          0.138
+    seam: accuracy gained (points)                            0        -0.7108          1.066        -0.1555        -0.1555
+    seam (bits)                                          0.1394         0.1243         0.1187         0.1414         0.1397
+    line start with y/s/d                                0.3596         0.4265         0.4265         0.3596         0.3596
+    inner word with y/s/d                                0.2174         0.3201         0.3201         0.2175         0.2175
+    -am at line end                                     0.06272        0.06272        0.06272        0.06272        0.06272
+    -am inside line                                    0.008495       0.008495       0.008495       0.008495       0.008495
+    once among types (9000 words)                        0.6681         0.6768         0.6763         0.6803         0.6815
+    types in the first 10000                               2306           2598           2582           2724           2705
+    word-bigram gain (bits)                            0.002126       0.002268       0.001995       0.002428       0.002501
+    frequent words in bursts                               1.44           1.35          1.366          1.393          1.394
+    seam depth: second / first glyph                     0.1548         0.1345         0.1754         0.1126        0.06444
+    seam left without the 50 commonest words             0.8454         0.8001         0.8303         0.8195         0.8149
+
+  written hand 2
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    words                                                 10806          10806          10806          10806          10806
+    bits per glyph (windows of 500)                       1.755          1.939          1.966          1.992          1.999
+    endings for 90 % (windows of 500)                     12.19          29.29          29.29          29.33          30.29
+    cut endings for 90 % (windows of 500)                  11.1          11.67          11.67          12.24          12.33
+    q at word start                                      0.9929         0.9929         0.9929         0.9929         0.9929
+    n at word end                                        0.9901         0.9901         0.9901         0.9901         0.9901
+    words with two gallows                             0.008606       0.008606       0.008606       0.008606       0.008606
+    qo- after -y                                         0.3235         0.3235         0.3235         0.3235         0.3235
+    seam: accuracy gained (points)                        10.94          5.763          6.473           7.83          7.851
+    seam (bits)                                          0.2585         0.2523         0.2396          0.264         0.2629
+    line start with y/s/d                                0.4037         0.4336         0.4336         0.4037         0.4037
+    inner word with y/s/d                                0.1294         0.2468         0.2468         0.1294         0.1294
+    -am at line end                                      0.1146         0.1146         0.1146         0.1146         0.1146
+    -am inside line                                    0.004782       0.004782       0.004782       0.004782       0.004782
+    once among types (9000 words)                        0.6475         0.6654         0.6682         0.6641         0.6674
+    types in the first 10000                               1771           2113           2106           2147           2148
+    word-bigram gain (bits)                            0.003164      0.0008796      0.0009821      0.0006503       0.000678
+    frequent words in bursts                              1.702          1.517           1.51          1.518          1.517
+    seam depth: second / first glyph                    0.09626       0.002751        0.06635      -0.008172       -0.02083
+    seam left without the 50 commonest words             0.6846         0.6555         0.6657         0.6354         0.6528
+
+  written hand 3
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    words                                                 11703          11703          11703          11703          11703
+    bits per glyph (windows of 500)                       1.865          2.086          2.105          2.127          2.134
+    endings for 90 % (windows of 500)                     14.43          40.35          40.35          40.35          41.91
+    cut endings for 90 % (windows of 500)                 11.43          11.74          11.74          12.09           12.3
+    q at word start                                      0.9948         0.9948         0.9948         0.9948         0.9948
+    n at word end                                        0.9869         0.9869         0.9869         0.9869         0.9869
+    words with two gallows                              0.01213        0.01213        0.01213        0.01213        0.01213
+    qo- after -y                                         0.3064         0.3064         0.3064         0.3064         0.3064
+    seam: accuracy gained (points)                        6.485          4.507          4.507           6.39           6.39
+    seam (bits)                                          0.2395         0.2514         0.2445         0.2569          0.256
+    line start with y/s/d                                0.4374         0.4763         0.4763         0.4374         0.4374
+    inner word with y/s/d                               0.06237         0.1473         0.1473        0.06237        0.06237
+    -am at line end                                      0.1954         0.1954         0.1954         0.1954         0.1954
+    -am inside line                                    0.006108       0.006108       0.006108       0.006108       0.006108
+    once among types (9000 words)                        0.6613         0.6708         0.6708         0.6715         0.6719
+    types in the first 10000                               2365           2737           2722           2783           2774
+    word-bigram gain (bits)                            0.001895       0.002182       0.002149       0.002507       0.002612
+    frequent words in bursts                              1.398          1.408          1.393          1.383          1.383
+    seam depth: second / first glyph                    0.08773       -0.01819       0.005751       -0.01773       -0.01803
+    seam left without the 50 commonest words             0.6822         0.6292         0.6404         0.6427         0.6404
+
+  written hand 4
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    words                                                   540            540            540            540            540
+    bits per glyph (windows of 500)                       2.203          2.328           2.32          2.391            2.4
+    endings for 90 % (windows of 500)                        19             55             55             55             56
+    cut endings for 90 % (windows of 500)                    11             11             11             11             11
+    q at word start                                           1              1              1              1              1
+    n at word end                                             1              1              1              1              1
+    words with two gallows                             0.009259       0.009259       0.009259       0.009259       0.009259
+    qo- after -y                                         0.1173         0.1173         0.1173         0.1173         0.1173
+    seam: accuracy gained (points)                        3.636              0          3.636         -1.364         -1.364
+    seam (bits)                                          0.1275         0.1572         0.1811         0.1676         0.1676
+    line start with y/s/d                                0.4588         0.5059         0.5059         0.4588         0.4588
+    inner word with y/s/d                                0.2058          0.342          0.342         0.2058         0.2058
+    -am at line end                                      0.1765         0.1765         0.1765         0.1765         0.1765
+    -am inside line                                     0.01449        0.01449        0.01449        0.01449        0.01449
+    once among types (9000 words)                        0.7784         0.8048         0.8048         0.8153         0.8122
+    types in the first 10000                                343            374            374            379            378
+    word-bigram gain (bits)                                   0              0              0              0              0
+    frequent words in bursts                              2.102          2.465          2.487          2.653          2.653
+    seam depth: second / first glyph                    -0.2152        -0.4335        -0.3419        -0.1841        -0.2598
+    seam left without the 50 commonest words                nan            nan            nan            nan            nan
+
+  written hand 5
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    words                                                   873            873            873            873            873
+    bits per glyph (windows of 500)                       2.002           2.08          2.095          2.135          2.148
+    endings for 90 % (windows of 500)                        19             33             33             33             33
+    cut endings for 90 % (windows of 500)                    11             11             11             12             12
+    q at word start                                           1              1              1              1              1
+    n at word end                                             1              1              1              1              1
+    words with two gallows                               0.0252         0.0252         0.0252         0.0252         0.0252
+    qo- after -y                                         0.1601         0.1601         0.1601         0.1601         0.1601
+    seam: accuracy gained (points)                            0          2.828        -0.2571         -1.285         -1.542
+    seam (bits)                                          0.1392         0.1523          0.124          0.134         0.1334
+    line start with y/s/d                                0.3936         0.4894         0.4894         0.3936         0.3936
+    inner word with y/s/d                                0.1985         0.3168         0.3168         0.1985         0.1985
+    -am at line end                                      0.1809         0.1809         0.1809         0.1809         0.1809
+    -am inside line                                    0.008759       0.008759       0.008759       0.008759       0.008759
+    once among types (9000 words)                        0.7478         0.7588         0.7578         0.7673         0.7635
+    types in the first 10000                                460            514            512            520            520
+    word-bigram gain (bits)                                   0              0              0              0              0
+    frequent words in bursts                               1.58          1.862          1.816          1.898          1.898
+    seam depth: second / first glyph                    -0.1417        -0.6262        -0.4955        -0.4652        -0.5992
+    seam left without the 50 commonest words                nan         0.8396         0.9629         0.5634         0.9244
+
+== 3. Cut carefully (A19: the split words)
+
+  careful B
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    words                                                 27485          27485          27485          27485          27485
+    types in the first 20000                               1708           2026           2021           2079           2074
+    once among types (9000 words)                        0.6132            0.6         0.6005         0.6032         0.6037
+    word entropy (bits)                                   7.498          8.065          8.058          8.093          8.085
+    bits per glyph                                        1.791          1.981          2.005           2.03          2.041
+    positional rigidity                                   0.815         0.8091         0.7828         0.7785         0.7785
+    word length                                           3.713           3.73           3.73           3.73           3.73
+    word length spread                                    1.633          2.048          2.048          2.048          2.048
+    glyph rule x (length+1) / word entropy                1.126          1.162          1.177          1.187          1.194
+    Zipf top-20 length ratio                             0.9427         0.8445         0.8445         0.8445         0.8445
+    ending agreement (last glyph)                        0.9907          1.012          1.012          1.012          1.012
+    seam (bits)                                          0.3516         0.3659         0.3552         0.3668         0.3661
+    coupling inside line (mbit)                           352.7          368.5          357.8          369.3          368.7
+    coupling across line (mbit)                           7.903          1.953          4.113          3.478          3.478
+    last glyph / word as predictor                        1.167          1.185          1.138          1.149          1.145
+    word-bigram gain (bits)                             0.03091        0.02042        0.02221        0.02305         0.0232
+    frequent words in bursts                              1.345          1.272          1.274          1.275          1.275
+    four commonest cores                                 0.7016         0.6627         0.6627         0.6234           0.63
+    four commonest cores are                         - k ch kch        - k t e        - k t e        - k t e      - k t ees
+    two gallows in a word                              0.006403       0.006403       0.006403       0.006403       0.006403
+    trigram words: once among types                      0.6262         0.6703         0.6493         0.6693          0.671
+    q o k after -y                                       0.5805         0.6677         0.6677         0.6684         0.6684
+    o k after -n                                         0.7393         0.6533         0.6533         0.6627         0.6627
+    bare k after -o                                      0.7143         0.7424         0.7424         0.7213         0.7213
+    q o t after -y                                                      0.4024         0.4024          0.408          0.408
+    o t after -n                                                        0.8145         0.8145          0.831          0.831
+    bare t after -o                                                     0.7895         0.7895         0.6923         0.6923
+    q o kt after -y                                                     0.5772         0.5772         0.5805         0.5805
+    o kt after -n                                                        0.727          0.727         0.7393         0.7393
+    bare kt after -o                                                    0.7566         0.7566         0.7143         0.7143
+
+  careful hand 1
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    seam (bits)                                          0.1969         0.1844         0.1749         0.1954          0.193
+
+  careful hand 2
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    seam (bits)                                          0.3503         0.3515          0.341         0.3542         0.3533
+
+  careful hand 3
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    seam (bits)                                          0.3533         0.3825         0.3727          0.385         0.3844
+
+== 4. Herbal A against herbal B, clean text, the first 3358 words (A48)
+
+  clean herbal A
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    seam (bits)                                          0.1477         0.1115         0.1097         0.1354         0.1346
+    word length                                           3.756          4.174          4.174          4.174          4.174
+
+  clean herbal B
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    seam (bits)                                          0.2165         0.1997         0.1842         0.2083         0.2036
+    word length                                           4.205          4.236          4.236          4.236          4.236
+
+== 5. Order above the seam and repeated runs, hands 1 to 3, spaces made regular (order_beyond_seam, F18)
+
+  hand 1
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    gain written (bits)                                 0.02387         0.0149        0.01476        0.01606        0.01583
+    gain, seam kept (bits)                              0.01089       0.004117       0.005067       0.004678       0.004579
+    gain above the seam (bits)                          0.01297        0.01078       0.009691        0.01138        0.01125
+    runs of 3 per 1000, written                            54.1          21.48          22.08          19.39          19.39
+    runs of 3 per 1000, seam kept                         40.74          15.36          14.58          14.57          14.29
+    runs of 4 per 1000, written                           1.293         0.7955         0.7955              0              0
+    runs of 4 per 1000, seam kept                         2.088         0.5304         0.1326              0              0
+    runs of 5 per 1000, written                               0              0              0              0              0
+    runs of 5 per 1000, seam kept                        0.5304              0              0              0              0
+    runs of 6 per 1000, written                               0              0              0              0              0
+    runs of 6 per 1000, seam kept                         0.232              0              0              0              0
+
+  hand 1, first and last word of the line dropped
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    gain written (bits)                                 0.02628        0.01972        0.01913        0.01955        0.01958
+    gain, seam kept (bits)                             0.005266       0.007144       0.006907       0.005564        0.00563
+    gain above the seam (bits)                          0.02101        0.01258        0.01223        0.01399        0.01395
+    runs of 3 per 1000, written                           65.43          26.48          27.32          23.68          24.52
+    runs of 3 per 1000, seam kept                         52.38          17.58          17.23          18.85          17.23
+    runs of 4 per 1000, written                          0.7006          1.121          1.121              0              0
+    runs of 4 per 1000, seam kept                         2.032         0.3736         0.1868         0.3736         0.1868
+    runs of 5 per 1000, written                               0              0              0              0              0
+    runs of 5 per 1000, seam kept                             0              0              0              0              0
+    runs of 6 per 1000, written                               0              0              0              0              0
+    runs of 6 per 1000, seam kept                             0              0              0              0              0
+
+  hand 2
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    gain written (bits)                                 0.07545        0.04152        0.04173        0.04093        0.04187
+    gain, seam kept (bits)                              0.03623        0.02641        0.02121        0.02305        0.02357
+    gain above the seam (bits)                          0.03921        0.01511        0.02052        0.01788        0.01829
+    runs of 3 per 1000, written                           185.5          67.61           68.5          66.62           68.1
+    runs of 3 per 1000, seam kept                         151.6           46.9           43.9          45.42           45.5
+    runs of 4 per 1000, written                           29.26          4.349           5.14          4.349          4.349
+    runs of 4 per 1000, seam kept                         16.89          2.438          2.455          2.224          2.224
+    runs of 5 per 1000, written                           3.657          1.186          1.186          1.186          1.186
+    runs of 5 per 1000, seam kept                         0.659              0              0         0.1647         0.1647
+    runs of 6 per 1000, written                           1.186          1.186          1.186          1.186          1.186
+    runs of 6 per 1000, seam kept                             0              0              0              0              0
+
+  hand 2, first and last word of the line dropped
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    gain written (bits)                                 0.08492        0.04798        0.04807        0.04707        0.04713
+    gain, seam kept (bits)                              0.04287        0.02806        0.02409        0.02441        0.02527
+    gain above the seam (bits)                          0.04205        0.01992        0.02398        0.02266        0.02186
+    runs of 3 per 1000, written                           227.2          77.14          78.23          76.42          78.83
+    runs of 3 per 1000, seam kept                         182.7          54.67          54.21          52.01          53.49
+    runs of 4 per 1000, written                           43.38          5.768          5.768          5.768          5.768
+    runs of 4 per 1000, seam kept                         24.21          2.804          3.465          1.963          1.963
+    runs of 5 per 1000, written                           3.124              0              0              0              0
+    runs of 5 per 1000, seam kept                         1.863         0.2403              0         0.2003         0.2003
+    runs of 6 per 1000, written                               0              0              0              0              0
+    runs of 6 per 1000, seam kept                        0.1402         0.2403              0              0              0
+
+  hand 3
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    gain written (bits)                                 0.02833        0.01683        0.01674        0.01588        0.01583
+    gain, seam kept (bits)                             0.009841       0.006609       0.005814       0.007064        0.00737
+    gain above the seam (bits)                          0.01849        0.01023        0.01093       0.008815       0.008463
+    runs of 3 per 1000, written                           67.56          13.55          13.55          12.96          12.96
+    runs of 3 per 1000, seam kept                         50.34          6.513          8.396          7.283          7.004
+    runs of 4 per 1000, written                          0.7855              0              0              0              0
+    runs of 4 per 1000, seam kept                         1.571              0         0.1309         0.2128         0.2128
+    runs of 5 per 1000, written                               0              0              0              0              0
+    runs of 5 per 1000, seam kept                             0              0              0              0              0
+    runs of 6 per 1000, written                               0              0              0              0              0
+    runs of 6 per 1000, seam kept                             0              0              0              0              0
+
+  hand 3, first and last word of the line dropped
+                                                     EVA merged    canon tee s    canon tee d    canon ete s    canon eet s
+    gain written (bits)                                 0.02987        0.01723        0.01717         0.0169        0.01679
+    gain, seam kept (bits)                             0.007057        0.00635       0.008038       0.007436       0.006709
+    gain above the seam (bits)                          0.02281        0.01088       0.009134        0.00946        0.01008
+    runs of 3 per 1000, written                           103.1          17.92          17.92          17.26          17.26
+    runs of 3 per 1000, seam kept                         75.31          9.434          11.89          9.636          10.19
+    runs of 4 per 1000, written                           2.638              0              0              0              0
+    runs of 4 per 1000, seam kept                         3.517         0.1466              0         0.1466         0.1466
+    runs of 5 per 1000, written                               0              0              0              0              0
+    runs of 5 per 1000, seam kept                             0              0              0              0              0
+    runs of 6 per 1000, written                               0              0              0              0              0
+    runs of 6 per 1000, seam kept                             0              0              0              0              0
+
+== 6. What follows p and f (A12, raw EVA against the canon), and the endings (A4)
+  EVA merged     after p: n 1646: ch 58% o 17% a 13% y 6% $ 3%   after f: n 0: 
+  canon tee s    after p: n 1491: e 61% o 15% s 5% y 4% ar 3%   after f: n 419: e 58% o 13% y 6% ar 5% $ 4%
+  canon tee d    after p: n 1491: e 61% o 15% d 7% y 4% ar 3%   after f: n 419: e 58% o 13% y 6% ar 5% $ 4%
+  canon ete s    after p: n 1491: e 66% o 15% y 4% ar 3% al 2%   after f: n 419: e 62% o 13% y 6% ar 5% $ 4%
+  canon eet s    after p: n 1491: e 58% o 18% y 7% ar 3% aiin 3%   after f: n 419: e 51% o 16% y 11% ar 6% $ 4%
+  raw EVA        after p: n 1293: ch 54% o 17% a 12% sh 6% y 5%   after f: n 353: ch 49% a 17% o 15% y 7% $ 5%
+  EVA merged     endings: 16 kinds, none 10.4%; ain 15.4% y 12.9% - 10.4% edy 8.1% ol 7.4% ar 6.9% dy 5.8% ey 5.6% al 5.2% eey 5.0% or 4.8% eedy 3.4% r 3.2% l 2.9% am 2.0% n 1.0%
+  canon tee s    endings: 21 kinds, none 10.4%; eey 15.1% eedy 10.9% aiin 10.4% - 10.4% ol 7.4% y 6.9% ar 6.9% al 5.2% or 4.8% ain 4.6% dy 3.9% l 2.9% edy 2.6% am 2.0% r 1.8% ey 1.3% air 1.2%
+  canon tee d    endings: 21 kinds, none 10.4%; eey 15.1% eedy 10.9% aiin 10.4% - 10.4% ol 7.4% y 6.9% ar 6.9% al 5.2% or 4.8% ain 4.6% dy 3.9% l 2.9% edy 2.6% am 2.0% r 1.8% ey 1.3% air 1.2%
+  canon ete s    endings: 21 kinds, none 10.4%; eey 12.0% aiin 10.4% eedy 10.4% - 10.4% ol 7.4% y 6.9% ar 6.9% al 5.2% or 4.8% ain 4.6% ey 4.4% dy 3.9% edy 3.0% l 2.9% am 2.0% r 1.8% air 1.2%
+  canon eet s    endings: 21 kinds, none 10.4%; aiin 10.4% - 10.4% y 10.0% eey 10.0% eedy 8.3% ol 7.4% ar 6.9% al 5.2% or 4.8% edy 4.7% ain 4.6% dy 4.4% ey 3.4% l 2.9% am 2.0% r 1.8% air 1.2%
+
+== 7. Words beginning with d, y or s by place in the line, behind a drawing too (drawing_restart, A35)
+
+  all hands
+                                                EVA (first glyph)    canon tee s    canon tee d    canon ete s    canon eet s
+    first of a line (3250)                               0.4791          0.536          0.536         0.4791         0.4791
+    first behind a drawing (750)                         0.4173          0.504          0.504         0.4173         0.4173
+    inside broken lines (2697)                           0.1594         0.2684         0.2684         0.1598         0.1598
+    inside (25127)                                       0.1207         0.2237         0.2237         0.1208         0.1208
+
+  hand 1
+                                                EVA (first glyph)    canon tee s    canon tee d    canon ete s    canon eet s
+    first of a line (1228)                                0.421         0.4967         0.4967          0.421          0.421
+    first behind a drawing (520)                         0.4288         0.5192         0.5192         0.4288         0.4288
+    inside broken lines (1745)                           0.1742         0.2894         0.2894         0.1748         0.1748
+    inside (6727)                                        0.1946         0.3006         0.3006         0.1947         0.1947
+
+  hand 2
+                                                EVA (first glyph)    canon tee s    canon tee d    canon ete s    canon eet s
+    first of a line (993)                                0.4602         0.4945         0.4945         0.4602         0.4602
+    first behind a drawing (167)                         0.3713         0.4611         0.4611         0.3713         0.3713
+    inside broken lines (663)                            0.1237         0.2247         0.2247         0.1237         0.1237
+    inside (7817)                                        0.1226         0.2429         0.2429         0.1226         0.1226
+
+  hand 3
+                                                EVA (first glyph)    canon tee s    canon tee d    canon ete s    canon eet s
+    first of a line (886)                                0.5666         0.6185         0.6185         0.5666         0.5666
+    first behind a drawing (23)                          0.3913         0.4783         0.4783         0.3913         0.3913
+    inside broken lines (94)                            0.08511         0.2021         0.2021        0.08511        0.08511
+    inside (9332)                                       0.06194          0.147          0.147        0.06194        0.06194
