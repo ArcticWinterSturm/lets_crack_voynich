@@ -60,7 +60,7 @@ from q_marker import tokenize
 from q_marker import PAGE_HEADER
 from canon_alphabet import unit_readings
 
-READ_BY_REMOTEFOX = ("f49v",)
+READ_BY_REMOTEFOX = ("f49v", "f66r")
 FIVE_PAGES = ("f66r", "f49v", "f58r", "f85r1", "f85r2")
 READINGS_DIR = Path("../remotefox/cteni")
 ZL = Path("ZL3b-n.txt")
