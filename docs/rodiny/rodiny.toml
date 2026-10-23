@@ -1222,6 +1222,7 @@ numbers = true
 id = "seamc"
 pattern = '^(seamc|seam_constraints)(_|$)'
 title = "seam constraints"
+writeup = "kostra"
 status = "old"
 
 [[family]]
@@ -1242,7 +1243,7 @@ id = "solverkolo"
 pattern = '^solverkolo_'
 title = "solver kolo · soft wheel HMM"
 description = "soft constraint solver over the wheel: a hidden position on ring 2 under every word, step k a word, the frames bound to the wheel (scripts/solver_kolo.py)"
-writeup = ""
+writeup = "solver"
 status = "reads"
 remotefox = "Popsat, co je v textu, jako omezení, pustit to nad kolem a nechat vypadnout konfiguraci (21. 10.); constraint má zúžit hrubou sílu z let na dny, pohyb se má najít, ne předepsat (22. 10.)."
 agent = "Skrytá poloha = 68 míst řady, pohyb krok k po slově s resetem na řádku předepsalo zadání agentovi (21. 10.), ne RemoteFox; emise vázané na řadu a prstence 1, 3, 4. Naučený pohyb dělá rodina solvermotion."
@@ -1253,7 +1254,7 @@ id = "ramstav_check"
 pattern = '^ramstav_check_'
 title = "ramstav · controls"
 description = "frame = state, core = content: the real lines and frames, the cores a fixed key of the language, F 0.3 / 0.5 filler, and the manuscript's cores shuffled (scripts/lamac_ramstav.py --check)"
-writeup = ""
+writeup = "ram_stav"
 status = "control"
 note = "Each part must PASS (plant: gain > max(0.05, 3 x null spread) and 12 of 16 letters; shuffled: gain within the spread) before the language's manuscript job is read."
 
@@ -1262,7 +1263,7 @@ id = "ramstav"
 pattern = '^ramstav_(cap1|cap2|unit|frame)_'
 title = "ramstav · frame state, core content"
 description = "the cores of the words (a high sign with its runs of e) read by one key, the front frame the state; gain over the cores shuffled within hand x front frame x place in the line (scripts/lamac_ramstav.py)"
-writeup = ""
+writeup = "ram_stav"
 status = "reads"
 note = "Verdict = gain over the null by the same code and draws; read the key and the decoded lines in data/lamac_ramstav_<variant>_<lang>_run.txt."
 
@@ -1271,7 +1272,7 @@ id = "verdictg_check"
 pattern = '^verdictg_[AB]_.+_plant'
 title = "verdict by gain · controls"
 description = "the plants (msh ins80) of the verdict on the s3b programs new in the top 20 by gain, for the families the morning verdict did not read: B the true row places over 20 permutations (scripts/lamac_verdict.py)"
-writeup = ""
+writeup = "hruba_sila"
 status = "control"
 note = "The plant must beat all 20 permutations (scripts/hruba_family_verdict_gain.py report); page, prevword_k0 and prevword_k1 use the morning's verdict_* plants."
 
@@ -1280,7 +1281,7 @@ id = "verdictg"
 pattern = '^verdictg_[AB]_'
 title = "verdict by gain · new s3b programs"
 description = "the s3b programs that enter the top 20 by gain alone and not by min(gain, gain - gain_shuffled): page A reading over the shuffled words, prevword B bits at the true row places over 20 permutations (scripts/lamac_verdict.py)"
-writeup = ""
+writeup = "hruba_sila"
 status = "reads"
 note = "Read with scripts/hruba_family_verdict_gain.py report > data/hruba_family_verdict_gain_run.txt once the controls pass."
 
@@ -1289,7 +1290,7 @@ id = "verdict_check"
 pattern = '^verdict_[AB]_.+_plant'
 title = "verdict · controls"
 description = "the plants (msh ins80) of the verdict without the s3b null: A read over the shuffled words, B the true row places over 20 permutations (scripts/lamac_verdict.py)"
-writeup = ""
+writeup = "hruba_sila"
 status = "control"
 note = "A: the plant's lexicon gain over its shuffled words must clear the family x language threshold; B: the plant must beat all 20 permutations (scripts/hruba_family_verdict.py report)."
 
@@ -1298,7 +1299,7 @@ id = "solvermotion"
 pattern = '^solvermotion_'
 title = "solver kolo · learned motion"
 description = "the wheel HMM of solver_kolo with the motion between words learned, not prescribed: M1 one shift table, M2 a shift table per last unit of the word before; M3 the motion between units (scripts/solver_kolo_motion.py)"
-writeup = ""
+writeup = "solver"
 status = "reads"
 note = "Output is the table of motion; the real wheel against 19 shuffled wheels (M2: the seam null keeps the pair table by construction); the plant checked first (data/solver_kolo_motion_check_run.txt)."
 
@@ -1307,7 +1308,7 @@ id = "verdict"
 pattern = '^verdict_[AB]_'
 title = "verdict · s3b families without null"
 description = "the top programs of the finished s3b families: A second-stage reading, lexicon on the text against its words shuffled across lines; B prevword bits at the true row places against 20 permutations (scripts/lamac_verdict.py)"
-writeup = ""
+writeup = "hruba_sila"
 status = "reads"
 note = "Read with scripts/hruba_family_verdict.py report > data/hruba_family_verdict_run.txt once the controls pass."
 

@@ -237,6 +237,8 @@ def bar(pct: float, width: int = BAR) -> str:
 
 
 KNOWN_MACHINES = ("rpi5", "vps", "rfoxstaging", "shoggden", "t14", "rfoxplayground", "bherzet", "jirkavpsfree", "desktop")
+# A dead machine stays in KNOWN_MACHINES, which fixes each machine's chart colour; here it leaves the pool's lists and is not shown as a fault.
+RETIRED_MACHINES = {"rpi5": "out of service since 21 Oct 2026"}
 
 
 @functools.cache

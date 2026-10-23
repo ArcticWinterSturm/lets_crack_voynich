@@ -24,8 +24,8 @@ Each run also records the queue for the chart "Queue over time" (lamac_metrics.r
 minute at most, the time of the last one in `<out>.queue_stamp`) and the jobs left per family for its second chart
 (lamac_metrics.record_queue_families: one snapshot per 10 minutes at most, `<out>.queue_family_stamp`); a switch
 over the chart picks one of the two, kept in localStorage; --no-record-queue only reads. Only one machine may run
-it: two would write the snapshots twice. On the Pi a
-systemd user timer (voynich-lamac-dashboard.timer) runs it every 30 s.
+it: two would write the snapshots twice. On the vps a systemd user timer (voynich-lamac-dashboard.timer) runs it
+every 30 s in its Syncthing copy of the repository, which the controller's machine (rfoxstaging) feeds.
 """
 
 from __future__ import annotations
@@ -210,8 +210,10 @@ def render_page(view: StoreView | None, summaries: Summaries, notice: str = "", 
 
 
 def pool_hosts(view: StoreView) -> list[str]:
-    """The known machines, those beating and those the store lists, in the overview's machine order."""
-    return sorted(set(lamac_view.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []) | set(view.occupancy.by_host), key=lamac_view.host_order)
+    """The known machines, those beating and those the store lists, in the overview's machine order; a retired machine only when it beats or runs something."""
+    hosts = set(lamac_view.KNOWN_MACHINES) | set(view.machines) | set(view.api.kv_get("voynich/hosts") or []) | set(view.occupancy.by_host)
+    retired = {host for host in lamac_view.RETIRED_MACHINES if not view.machines.get(host) and not view.occupancy.on(host)}
+    return sorted(hosts - retired, key=lamac_view.host_order)
 
 
 def running_rows(view: StoreView) -> list[Row]:
@@ -460,7 +462,7 @@ def header_html(view: StoreView | None, running: list[Row], generated: float, no
     """
     The title, the time, the pool and queue totals in one line, the warnings. Beside the time the page's age
     counts up in red from `generated` (PAGE_SCRIPT): a failed or unfinished reload keeps the old page, and the timer
-    on the Pi may lag too. Without JavaScript the span stays empty.
+    on the vps may lag too. Without JavaScript the span stays empty.
     """
     stamp = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(generated))
     out = [f'<header><h1>Breakers: operations</h1><p class="when">generated {esc(stamp)} · reloads every {REFRESH_SECONDS} s <span class="age" data-generated="{generated:.0f}"></span></p>']
@@ -531,7 +533,7 @@ def flow_svg(view: StoreView, hosts: list[str], running: list[Row], order: list[
     metric_lines.append("core time · queue over time")
 
     nodes = [
-        flow_group(10, 8, 660, 172, "controller (rpi5)"),
+        flow_group(10, 8, 660, 172, "controller (rfoxstaging)"),
         flow_group(860, 8, 230, 172, "vps", end=True),
         flow_group(60, 232, 800, 186, "rfox_api", end=True),
         '<use href="#fl-cloud" x="70" y="238" width="30" height="30"/>',
@@ -540,7 +542,7 @@ def flow_svg(view: StoreView, hosts: list[str], running: list[Row], order: list[
         flow_node(250, 34, "folder", ["data/checkpoints/", f"{len(local) - put_aside:,} collected", f"{put_aside:,} put aside"], "Finished jobs collected from the result queue (collect-results); put aside (zpracovano/) once written up."),
         flow_node(430, 34, "terminal", ["control plane", "lamac_api.py", *last_order_lines(orders)], "lamac_api.py: add (jobs into the queue) · deploy · pause · nice · slots · drain (orders to the machines through kv)"),
         flow_node(590, 34, "robot", ["Claude", "hourly check"], "Once an hour Claude goes through the queue, the results and the crashes and feeds more jobs."),
-        flow_node(975, 34, "browser", ["this page", "lamac_dashboard.py", f"refreshed {clock}"], "This page: a timer regenerates it every 30 s from rfox_api."),
+        flow_node(975, 34, "browser", ["this page", "lamac_dashboard.py", f"refreshed {clock}"], "This page: a timer on the vps regenerates it every 30 s from rfox_api, in the copy of the repository Syncthing brings from rfoxstaging."),
         flow_node(1040, 300, "box", ["storage", "bootstrap ·", "data bundle"], "storage: the bootstrap of a new machine and the data bundle (corpora) a runner downloads when it joins."),
         flow_node(230, 250, "queue", queue_lines, f"Queue voynich_lamac: waiting {counts['ceka']:,}" + (f" ({by_topic})" if by_topic else "") + f"; in flight {counts['bezi']}; results to collect {counts['vysledky']}; DLQ {counts['dlq']}"),
         flow_node(470, 250, "database", kv_lines, "kv: the code bundle, the machines, pauses, orders and their answers, checkpoints of unfinished jobs, heartbeats."),
@@ -698,7 +700,7 @@ def machines_html(view: StoreView, hosts: list[str], running: list[Row]) -> str:
             f'<td class="num">{max(0, now - beat["time"]):.0f} s ago</td>{finished}</tr>'
         )
     for host in sorted(set(done.total) - set(hosts)):
-        cells.append(f'<tr class="silent"><td>{esc(host)}</td><td colspan="5">not in the pool</td>{done_cells(done, host)}</tr>')
+        cells.append(f'<tr class="silent"><td>{esc(host)}</td><td colspan="5">{esc(lamac_view.RETIRED_MACHINES.get(host, "not in the pool"))}</td>{done_cells(done, host)}</tr>')
     busy, slots, alive = lamac_view.pool_cores(view.machines, view.occupancy)
     runs = sum(done.total.values())
     jobs = f" · {done.jobs} distinct jobs done ({runs - done.jobs} finished on two machines too)" if runs > done.jobs else ""

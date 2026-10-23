@@ -815,6 +815,18 @@ def test_machines_table_shows_done_per_machine_the_ones_out_of_the_pool_and_the_
     assert re.search(r'<tr class="total">.*<td class="num">2</td><td class="num">3</td></tr>', machines)
 
 
+def test_a_retired_machine_is_out_of_service_not_silent_and_leaves_the_flow(data, monkeypatch):
+    monkeypatch.setattr(lamac_view, "KNOWN_MACHINES", ("vps", "t14", "rpi5"))
+    monkeypatch.setattr(lamac_view, "RETIRED_MACHINES", {"rpi5": "out of service since 21 Oct 2026"})
+    (data / "data" / "results_log.jsonl").write_text(result("a", "rpi5", "2026-01-01T00:00:00"))
+    page = render(fake_view(), Summaries(data / "summaries.json"), monkeypatch)
+    machines = section(page, "Machines")
+    assert '<tr class="silent"><td>rpi5</td><td colspan="5">out of service since 21 Oct 2026</td>' in machines
+    assert not re.search(r"<td>rpi5</td><td colspan=\"5\">silent", machines)
+    flow = section(page, "How it flows")
+    assert "controller (rfoxstaging)" in flow and ">rpi5<" not in flow
+
+
 def test_running_is_one_table_with_a_heading_row_per_machine(page):
     running = section(page, "Running")
     assert running.count("<table") == 1 and '<tr class="host"><th colspan="5">vps' in running

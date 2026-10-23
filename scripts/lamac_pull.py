@@ -9,7 +9,8 @@ Nothing goes the other way: until 17 Oct 2026 this also pushed ../scripts/ to th
 working tree of the repository reached the runners past deploy (shoggden reported v6+dirty). Code reaches the
 machines only through `lamac_api.py deploy` and the runner's catch-up with voynich/code/current at a fresh start.
 
-Run from data/ (the Pi runs it as the user unit voynich-lamac-pull):
+Run from data/ (rpi5 ran it as the user unit voynich-lamac-pull until that machine went out of service on 21 Oct
+2026; no machine runs it since, so the outputs here end that evening):
 PYTHONPATH=../scripts python ../scripts/lamac_pull.py [--every 300] [--once]
 """
 
