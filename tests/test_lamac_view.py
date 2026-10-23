@@ -156,6 +156,36 @@ def test_collect_results_takes_a_bigger_finished_copy_and_one_already_put_aside(
     assert api.acked == ["r0", "r1"]
 
 
+def test_collect_results_saves_a_new_run_over_an_equal_put_aside_copy_but_never_a_shorter_one(tmp_path):
+    folder = tmp_path / "checkpoints"
+    (folder / "zpracovano").mkdir(parents=True)
+    (folder / "zpracovano" / "sito_0of4_ofr_c23.json").write_text(json.dumps({"finished": True, "records": [1, 2]}))
+    (folder / "sito_1of4_ofr_c23.json").write_text(json.dumps({"finished": True, "records": [1, 2, 3]}))
+    api = FakeApi(
+        {"sito_0of4_ofr_c23": {"finished": True, "records": [1, 2], "mark_only": "M11"}, "sito_1of4_ofr_c23": {"finished": True, "records": [1, 2]}},
+        [("r0", message("sito_0of4_ofr_c23")), ("r1", message("sito_1of4_ofr_c23"))],
+    )
+    assert lamac_api.collect_results(api, folder) == {"sito_0of4_ofr_c23": "saved 2 records, acked", "sito_1of4_ofr_c23": "already here, acked"}
+    assert json.loads((folder / "sito_0of4_ofr_c23.json").read_text())["mark_only"] == "M11"
+    assert len(json.loads((folder / "sito_1of4_ofr_c23.json").read_text())["records"]) == 3
+
+
+def test_refetch_saves_only_the_acked_already_here_jobs_the_store_holds_more_of(tmp_path):
+    folder = tmp_path / "checkpoints"
+    (folder / "zpracovano").mkdir(parents=True)
+    (folder / "zpracovano" / "sito_0of4_ofr_c23.json").write_text(json.dumps({"finished": True, "records": [1]}))
+    (folder / "sito_1of4_ofr_c23.json").write_text(json.dumps({"finished": True, "records": [1, 2]}))
+    collect = tmp_path / "collect.txt"
+    collect.write_text("sito_0of4_ofr_c23: already here, acked\nsito_1of4_ofr_c23: already here, acked\nsito_2of4_ofr_c23: saved 1 records, acked\nsito_3of4_ofr_c23: already here, acked\n")
+    api = FakeApi({"sito_0of4_ofr_c23": {"finished": True, "records": [1]}, "sito_1of4_ofr_c23": {"finished": True, "records": [1]}, "sito_2of4_ofr_c23": {"finished": True, "records": [1]}})
+    assert dict(lamac_api.refetch_results(api, folder, collect, pause=0)) == {
+        "sito_0of4_ofr_c23": "saved 1 records",
+        "sito_1of4_ofr_c23": "already here",
+        "sito_3of4_ofr_c23": "nothing in the store",
+    }
+    assert not (folder / "sito_2of4_ofr_c23.json").exists()
+
+
 def test_put_aside_fetches_from_the_store_and_forgets_only_after_the_move(tmp_path, monkeypatch):
     monkeypatch.setattr(lamac_view, "DATA", tmp_path)
     (tmp_path / "checkpoints").mkdir()

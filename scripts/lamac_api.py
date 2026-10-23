@@ -149,6 +149,7 @@ from dataclasses import field
 from dataclasses import replace
 from dataclasses import dataclass
 from collections.abc import Callable
+from collections.abc import Iterator
 from lamac_api_setup import known_hosts
 from concurrent.futures import ThreadPoolExecutor
 
@@ -243,6 +244,9 @@ def main() -> None:
     elif args.command == "collect-results":
         for name, verdict in collect_results(api, Path("checkpoints")).items():
             print(f"{name}: {verdict}")
+    elif args.command == "refetch":
+        for name, verdict in refetch_results(api, Path("checkpoints"), Path(args.collect_output)):
+            print(f"{name}: {verdict}", flush=True)
     elif args.command == "priority":
         if args.topics or args.slow is not None or args.skip is not None:
             current = api.priority()
@@ -681,6 +685,21 @@ def collect_results(api: Api, folder: Path) -> dict[str, str]:
     return verdicts
 
 
+def refetch_results(api: Api, folder: Path, collect_output: Path, pause: float = 1.0) -> Iterator[tuple[str, str]]:
+    """
+    The jobs a saved `collect-results` output says were "already here, acked", their store checkpoints read one
+    at a time and laid down by copy_result_here: what the store holds beyond the copy in `folder` is saved, the
+    rest is left. Read only; the queue is not touched. On 23 Oct 2026 25 redone sieve shards were acked against
+    their put-aside copies without being saved.
+    """
+    names = dict.fromkeys(m.group(1) for m in re.finditer(r"^(\S+)(?: \S+)?: already here, acked$", collect_output.read_text(), re.M))
+    for i, name in enumerate(names):
+        if i:
+            time.sleep(pause)
+        data = api.fetch_checkpoint(name)
+        yield name, "nothing in the store" if data is None else copy_result_here(folder, name, data)
+
+
 def save_try_output(folder: Path, name: str, output: str) -> str:
     """
     The output of a try (its result message carries it, there is no checkpoint) into `<folder>/<name>.txt`.
@@ -698,15 +717,22 @@ def save_try_output(folder: Path, name: str, output: str) -> str:
 def copy_result_here(folder: Path, name: str, data: bytes | None) -> str:
     """
     The finished checkpoint of the job (`data`, the store's copy unzipped, None when the store has none) onto
-    the local disk, unless a finished local copy with at least as many records is already here (in the folder
-    or put aside in its zpracovano/). A verdict starting with "NOT acked" means the data is not safely here.
+    the local disk, unless a finished local copy in the folder with at least as many records is already here.
+    A verdict starting with "NOT acked" means the data is not safely here.
+
+    A copy put aside in zpracovano/ only stands for the data when the store has none: putting aside deletes the
+    job from the store, so a checkpoint in the store under a put-aside name is a new run of that name. On 23 Oct
+    2026 the put-aside copies of 25 redone sieve shards had as many records as the redo and the redo was acked
+    without being saved.
     """
     if name == "?":
         return "NOT acked: the message carries no job name"
 
     path = folder / f"{name}.json"
-    local = max((read_finished(p) for p in (path, folder / "zpracovano" / path.name)), key=record_count, default=None)
+    local = read_finished(path)
     if data is None:
+        if local is None:
+            local = read_finished(folder / "zpracovano" / path.name)
         return "already here" if local is not None else "NOT acked: no checkpoint in the store and none here"
 
     try:
@@ -1397,6 +1423,8 @@ def parse_args() -> argparse.Namespace:
     pg.add_argument("--dry-run", action="store_true", help="only count (the default without --yes); wins over --yes")
     pg.add_argument("--yes", action="store_true", help="really delete")
     sub.add_parser("results", help="finished jobs waiting to be collected and written up")
+    rf = sub.add_parser("refetch", help="run from data/: for the jobs a saved collect-results output reports `already here, acked`, the store's finished checkpoint into checkpoints/ when it holds more than the copy there; reads the store one job at a time, never touches the queue")
+    rf.add_argument("collect_output", help="the saved output of collect-results, e.g. collect_2328.txt")
     sub.add_parser("collect-results", help="run from data/: every finished job's checkpoint from the store into checkpoints/ here, its result message logged into results_log.jsonl and acked only once the copy is on disk (RemoteFox 15 Oct: the jobs send their data through the API, it is collected here)")
     done = sub.add_parser("result-done", help="ack one result message by hand")
     done.add_argument("receipt")
