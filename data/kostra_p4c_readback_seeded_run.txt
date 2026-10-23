@@ -1,0 +1,677 @@
+== kostra_p4c read-back: device k2c34copy4proj_abovernext, turn char, empty no, mode merged; pages f66r f58r f49v f85r1 f85r2
+   hits with the manuscript's table: 104 rows = 8 distinct (step, pf, rs) x seam variants (merged: the seam has nothing to act on)
+   hits with a null table: 241 distinct (step, pf, rs, table), 3133 rows
+   device: 68 settings, 68 items, 8 write at every setting (5 11 15 18 19 24 29 57), longest piece 10
+   pages: f66r 32 lines 1453 words, f58r 41 lines 1586 words, f49v 26 lines 667 words, f85r1 35 lines 1555 words, f85r2 22 lines 453 words
+   MI excess on the cipher words: whole +0.0866 (1371 pairs), inner (without first and last unit) +0.0562 (825 pairs)
+
+== 1. the configurations and their keys (search again; 'subs' = units replaced by the table)
+
+-- char53 pfasis rsasis table manuscript (13 seam rows): patterns abcdaefgbh; keys at 0 errors 0, at <= 1 error 60
+   start 3, target oteeeodaiineetyykeeseeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 12 (['@170;'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.f g@64:k.e.e l@49:s.e.e e@34:e f@19:l
+   subs: d>o f>y l>m
+   start 3, target oteeeodaiineetyykeeseeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 13 (['@171;'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.f g@64:k.e.e l@49:s.e.e e@34:e f@19:l
+   subs: d>o f>y l>m
+   start 3, target oteeeodaiineetyykeeseeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 40 (['k'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.f g@64:k.e.e l@49:s.e.e e@34:e f@19:l
+   subs: d>o f>y l>m
+
+-- char53 pfasis rsmerge table manuscript (13 seam rows): patterns abcdaefgbh; keys at 0 errors 0, at <= 1 error 60
+   start 3, target oteeeodaiineetyykeereeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 12 (['@170;'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.f g@64:k.e.e l@49:r.e.e e@34:e f@19:l
+   subs: d>o f>y l>m
+   start 3, target oteeeodaiineetyykeereeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 13 (['@171;'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.f g@64:k.e.e l@49:r.e.e e@34:e f@19:l
+   subs: d>o f>y l>m
+   start 3, target oteeeodaiineetyykeereeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 40 (['k'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.f g@64:k.e.e l@49:r.e.e e@34:e f@19:l
+   subs: d>o f>y l>m
+
+-- char42 pfasis rsmerge table manuscript (13 seam rows): patterns abacdefgbh; keys at 0 errors 0, at <= 1 error 24
+   start 33, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 1 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 1 (['l']), e -> 28 (['r']), m -> 29 (['@170;']), v -> 32 (['e']), o -> 34 (['o']), g -> 24 (['m']), l -> 6 (['k']), f -> 13 (['@171;'])
+   pieces: u@33:o.t e@7:e.e.e u@49:o m@24:d.aiin v@66:e.e o@40:t.y g@14:r.o l@56:e.e.r e@30:e.e.e f@4:l
+   subs: r>y o>k l>m
+   start 33, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 1 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 1 (['l']), e -> 28 (['r']), m -> 29 (['@170;']), v -> 32 (['e']), o -> 34 (['o']), g -> 24 (['m']), l -> 6 (['k']), f -> 16 (['@172;'])
+   pieces: u@33:o.t e@7:e.e.e u@49:o m@24:d.aiin v@66:e.e o@40:t.y g@14:r.o l@56:e.e.r e@30:e.e.e f@4:l
+   subs: r>y o>k l>m
+   start 33, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 1 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 1 (['l']), e -> 28 (['r']), m -> 29 (['@170;']), v -> 32 (['e']), o -> 34 (['o']), g -> 24 (['m']), l -> 7 (['m']), f -> 13 (['@171;'])
+   pieces: u@33:o.t e@7:e.e.e u@49:o m@24:d.aiin v@66:e.e o@40:t.y g@14:r.o l@56:e.e.r e@30:e.e.e f@4:l
+   subs: r>y o>k l>m
+
+-- char4 pfasis rsmerge table manuscript (13 seam rows): patterns abacdefgbh; keys at 0 errors 0, at <= 1 error 176
+   start 3, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 67 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 41 (['m']), e -> 33 (['@172;']), m -> 55 (['v']), v -> 28 (['r']), o -> 34 (['o']), g -> 64 (['@171;']), l -> 47 (['@171;']), f -> 40 (['k'])
+   pieces: u@3:o.t.e.e e@7:e u@11:v m@14:d.aiin v@18:e.e o@22:t.y g@26:r.o l@30:e.e.r e@34:e.e.e f@38:l
+   subs: v>o r>y o>k l>m
+   start 3, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 67 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 41 (['m']), e -> 33 (['@172;']), m -> 55 (['v']), v -> 28 (['r']), o -> 34 (['o']), g -> 64 (['@171;']), l -> 47 (['@171;']), f -> 53 (['d'])
+   pieces: u@3:o.t.e.e e@7:e u@11:v m@14:d.aiin v@18:e.e o@22:t.y g@26:r.o l@30:e.e.r e@34:e.e.e f@38:l
+   subs: v>o r>y o>k l>m
+   start 3, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 67 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 41 (['m']), e -> 33 (['@172;']), m -> 55 (['v']), v -> 28 (['r']), o -> 34 (['o']), g -> 64 (['@171;']), l -> 47 (['@171;']), f -> 54 (['r'])
+   pieces: u@3:o.t.e.e e@7:e u@11:v m@14:d.aiin v@18:e.e o@22:t.y g@26:r.o l@30:e.e.r e@34:e.e.e f@38:l
+   subs: v>o r>y o>k l>m
+
+-- char53 pfmerge rsasis table manuscript (13 seam rows): patterns abcdaefgbh; keys at 0 errors 0, at <= 1 error 60
+   start 3, target oteeeodaiineetyykeeseeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 12 (['@170;'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.p g@64:k.e.e l@49:s.e.e e@34:e f@19:l
+   subs: d>o p>y l>m
+   start 3, target oteeeodaiineetyykeeseeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 13 (['@171;'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.p g@64:k.e.e l@49:s.e.e e@34:e f@19:l
+   subs: d>o p>y l>m
+   start 3, target oteeeodaiineetyykeeseeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 40 (['k'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.p g@64:k.e.e l@49:s.e.e e@34:e f@19:l
+   subs: d>o p>y l>m
+
+-- char53 pfmerge rsmerge table manuscript (13 seam rows): patterns abcdaefgbh; keys at 0 errors 0, at <= 1 error 60
+   start 3, target oteeeodaiineetyykeereeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 12 (['@170;'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.p g@64:k.e.e l@49:r.e.e e@34:e f@19:l
+   subs: d>o p>y l>m
+   start 3, target oteeeodaiineetyykeereeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 13 (['@171;'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.p g@64:k.e.e l@49:r.e.e e@34:e f@19:l
+   subs: d>o p>y l>m
+   start 3, target oteeeodaiineetyykeereeem, pattern abcdaefgbh, error: slip 15 before letter 5
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 43 (['@169;v']), e -> 49 (['e']), n -> 0 (['o']), m -> 28 (['r']), o -> 22 (['x']), g -> 11 (['r']), l -> 45 (['r']), f -> 40 (['k'])
+   pieces: u@3:o.t.e.e e@56:e.d n@41:d.aiin m@26:e.e u@11:t o@11:y.p g@64:k.e.e l@49:r.e.e e@34:e f@19:l
+   subs: d>o p>y l>m
+
+-- char42 pfmerge rsmerge table manuscript (13 seam rows): patterns abacdefgbh; keys at 0 errors 0, at <= 1 error 24
+   start 33, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 1 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 1 (['l']), e -> 28 (['r']), m -> 29 (['@170;']), v -> 32 (['e']), o -> 34 (['o']), g -> 24 (['m']), l -> 6 (['k']), f -> 13 (['@171;'])
+   pieces: u@33:o.t e@7:e.e.e u@49:o m@24:d.aiin v@66:e.e o@40:t.y g@14:r.o l@56:e.e.r e@30:e.e.e f@4:l
+   subs: r>y o>k l>m
+   start 33, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 1 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 1 (['l']), e -> 28 (['r']), m -> 29 (['@170;']), v -> 32 (['e']), o -> 34 (['o']), g -> 24 (['m']), l -> 6 (['k']), f -> 16 (['@172;'])
+   pieces: u@33:o.t e@7:e.e.e u@49:o m@24:d.aiin v@66:e.e o@40:t.y g@14:r.o l@56:e.e.r e@30:e.e.e f@4:l
+   subs: r>y o>k l>m
+   start 33, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 1 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 1 (['l']), e -> 28 (['r']), m -> 29 (['@170;']), v -> 32 (['e']), o -> 34 (['o']), g -> 24 (['m']), l -> 7 (['m']), f -> 13 (['@171;'])
+   pieces: u@33:o.t e@7:e.e.e u@49:o m@24:d.aiin v@66:e.e o@40:t.y g@14:r.o l@56:e.e.r e@30:e.e.e f@4:l
+   subs: r>y o>k l>m
+
+-- char4 pfmerge rsmerge table manuscript (13 seam rows): patterns abacdefgbh; keys at 0 errors 0, at <= 1 error 176
+   start 3, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 67 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 41 (['m']), e -> 33 (['@172;']), m -> 55 (['v']), v -> 28 (['r']), o -> 34 (['o']), g -> 64 (['@171;']), l -> 47 (['@171;']), f -> 40 (['k'])
+   pieces: u@3:o.t.e.e e@7:e u@11:v m@14:d.aiin v@18:e.e o@22:t.y g@26:r.o l@30:e.e.r e@34:e.e.e f@38:l
+   subs: v>o r>y o>k l>m
+   start 3, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 67 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 41 (['m']), e -> 33 (['@172;']), m -> 55 (['v']), v -> 28 (['r']), o -> 34 (['o']), g -> 64 (['@171;']), l -> 47 (['@171;']), f -> 53 (['d'])
+   pieces: u@3:o.t.e.e e@7:e u@11:v m@14:d.aiin v@18:e.e o@22:t.y g@26:r.o l@30:e.e.r e@34:e.e.e f@38:l
+   subs: v>o r>y o>k l>m
+   start 3, target oteeeodaiineetyykeereeem, pattern abacdefgbh, error: slip 67 before letter 3
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 41 (['m']), e -> 33 (['@172;']), m -> 55 (['v']), v -> 28 (['r']), o -> 34 (['o']), g -> 64 (['@171;']), l -> 47 (['@171;']), f -> 54 (['r'])
+   pieces: u@3:o.t.e.e e@7:e u@11:v m@14:d.aiin v@18:e.e o@22:t.y g@26:r.o l@30:e.e.r e@34:e.e.e f@38:l
+   subs: v>o r>y o>k l>m
+
+-- char34 pfasis rsasis null table 2 (13 seam rows): patterns 31 fitting; keys at 0 errors 0, at <= 1 error 80
+   start 29, target oteeeodaiineetyykeeseeem, pattern abacdefgbh, error: slip 34 before letter 4
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 61 (['t']), e -> 7 (['m']), m -> 0 (['o']), v -> 28 (['r']), o -> 34 (['o']), g -> 21 (['v']), l -> 30 (['@171;']), f -> 47 (['@171;'])
+   pieces: u@29:o e@63:r.e.e.e u@29:o m@63:d.aiin v@63:e o@29:e.t.y g@63:y l@29:n e@63:e.e.s.e f@29:e.e.r
+   subs: r>t n>k r>m
+   start 29, target oteeeodaiineetyykeeseeem, pattern abacdefgbh, error: slip 34 before letter 4
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 61 (['t']), e -> 7 (['m']), m -> 0 (['o']), v -> 28 (['r']), o -> 34 (['o']), g -> 21 (['v']), l -> 31 (['y']), f -> 47 (['@171;'])
+   pieces: u@29:o e@63:r.e.e.e u@29:o m@63:d.aiin v@63:e o@29:e.t.y g@63:y l@29:n e@63:e.e.s.e f@29:e.e.r
+   subs: r>t n>k r>m
+   start 29, target oteeeodaiineetyykeeseeem, pattern abacdefgbh, error: slip 34 before letter 4
+   readings: ueumvoglef / ueumvoglep / ueumvogief / ueumvogiep / ueumvoclef / ueumvoclep / ueumvocief / ueumvociep / ueumvoalef / ueumvoalep / ueumvoaief / ueumvoaiep / ueumvsglef / ueumvsglep / ueumvsgief / ueumvsgiep / ueumvsclef / ueumvsclep / ueumvscief / ueumvsciep / ueumvsalef / ueumvsalep / ueumvsaief / ueumvsaiep / uaumvoglaf / uaumvoglap / uaumvogiaf / uaumvogiap / uaumvoclaf / uaumvoclap / uaumvociaf / uaumvociap / uaumvsglaf / uaumvsglap / uaumvsgiaf / uaumvsgiap / uaumvsclaf / uaumvsclap / uaumvsciaf / uaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 61 (['t']), e -> 7 (['m']), m -> 0 (['o']), v -> 28 (['r']), o -> 34 (['o']), g -> 21 (['v']), l -> 32 (['e']), f -> 47 (['@171;'])
+   pieces: u@29:o e@63:r.e.e.e u@29:o m@63:d.aiin v@63:e o@29:e.t.y g@63:y l@29:k e@63:e.e.s.e f@29:e.e.r
+   subs: r>t r>m
+
+-- char12 pfasis rsmerge null table 2 (13 seam rows): patterns 31 fitting; keys at 0 errors 0, at <= 1 error 1270
+   start 3, target oteeeodaiineetyykeereeem, pattern aabcdefgah, error: slip 67 before letter 5
+   readings: aanmuoglaf / aanmuoglap / aanmuogiaf / aanmuogiap / aanmuoclaf / aanmuoclap / aanmuociaf / aanmuociap / aanmusglaf / aanmusglap / aanmusgiaf / aanmusgiap / aanmusclaf / aanmusclap / aanmusciaf / aanmusciap / aanmvoglaf / aanmvoglap / aanmvogiaf / aanmvogiap / aanmvoclaf / aanmvoclap / aanmvociaf / aanmvociap / aanmvsglaf / aanmvsglap / aanmvsgiaf / aanmvsgiap / aanmvsclaf / aanmvsclap / aanmvsciaf / aanmvsciap / aaumvoglaf / aaumvoglap / aaumvogiaf / aaumvogiap / aaumvoclaf / aaumvoclap / aaumvociaf / aaumvociap / aaumvsglaf / aaumvsglap / aaumvsgiaf / aaumvsgiap / aaumvsclaf / aaumvsclap / aaumvsciaf / aaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 42 (['p']), n -> 46 (['@170;']), m -> 34 (['o']), u -> 3 (['r']), o -> 18 (['l']), g -> 5 (['x']), l -> 47 (['@171;']), f -> 9 (['@169;v'])
+   pieces: a@3:o.t.e.e a@15:v.o n@27:e.d.e m@39:e.t u@51:y o@62:d.k.e g@6:e l@18:r.e.e a@30:v f@42:d
+   subs: v>e e>d d>aiin d>y v>e d>m
+   start 3, target oteeeodaiineetyykeereeem, pattern aabcdefgah, error: slip 67 before letter 5
+   readings: aanmuoglaf / aanmuoglap / aanmuogiaf / aanmuogiap / aanmuoclaf / aanmuoclap / aanmuociaf / aanmuociap / aanmusglaf / aanmusglap / aanmusgiaf / aanmusgiap / aanmusclaf / aanmusclap / aanmusciaf / aanmusciap / aanmvoglaf / aanmvoglap / aanmvogiaf / aanmvogiap / aanmvoclaf / aanmvoclap / aanmvociaf / aanmvociap / aanmvsglaf / aanmvsglap / aanmvsgiaf / aanmvsgiap / aanmvsclaf / aanmvsclap / aanmvsciaf / aanmvsciap / aaumvoglaf / aaumvoglap / aaumvogiaf / aaumvogiap / aaumvoclaf / aaumvoclap / aaumvociaf / aaumvociap / aaumvsglaf / aaumvsglap / aaumvsgiaf / aaumvsgiap / aaumvsclaf / aaumvsclap / aaumvsciaf / aaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 42 (['p']), n -> 46 (['@170;']), m -> 34 (['o']), u -> 3 (['r']), o -> 18 (['l']), g -> 5 (['x']), l -> 47 (['@171;']), f -> 10 (['t'])
+   pieces: a@3:o.t.e.e a@15:v.o n@27:e.d.e m@39:e.t u@51:y o@62:d.k.e g@6:e l@18:r.e.e a@30:v f@42:d
+   subs: v>e e>d d>aiin d>y v>e d>m
+   start 3, target oteeeodaiineetyykeereeem, pattern aabcdefgah, error: slip 67 before letter 5
+   readings: aanmuoglaf / aanmuoglap / aanmuogiaf / aanmuogiap / aanmuoclaf / aanmuoclap / aanmuociaf / aanmuociap / aanmusglaf / aanmusglap / aanmusgiaf / aanmusgiap / aanmusclaf / aanmusclap / aanmusciaf / aanmusciap / aanmvoglaf / aanmvoglap / aanmvogiaf / aanmvogiap / aanmvoclaf / aanmvoclap / aanmvociaf / aanmvociap / aanmvsglaf / aanmvsglap / aanmvsgiaf / aanmvsgiap / aanmvsclaf / aanmvsclap / aanmvsciaf / aanmvsciap / aaumvoglaf / aaumvoglap / aaumvogiaf / aaumvogiap / aaumvoclaf / aaumvoclap / aaumvociaf / aaumvociap / aaumvsglaf / aaumvsglap / aaumvsgiaf / aaumvsgiap / aaumvsclaf / aaumvsclap / aaumvsciaf / aaumvsciap
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 42 (['p']), n -> 46 (['@170;']), m -> 34 (['o']), u -> 3 (['r']), o -> 18 (['l']), g -> 5 (['x']), l -> 47 (['@171;']), f -> 12 (['@170;'])
+   pieces: a@3:o.t.e.e a@15:v.o n@27:e.d.e m@39:e.t u@51:y o@62:d.k.e g@6:e l@18:r.e.e a@30:v f@42:d
+   subs: v>e e>d d>aiin d>y v>e d>m
+
+-- char27 pfmerge rsasis null table 1 (13 seam rows): patterns 31 fitting; keys at 0 errors 558, at <= 1 error 5400
+   start 21, target oteeeodaiineetyykeeseeem, pattern abcdaefgfh, error: none
+   readings: uenmuoalaf / uenmuoalap / uenmuoaiaf / uenmuoaiap / uenmusalaf / uenmusalap / uenmusaiaf / uenmusaiap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 6 (['k']), e -> 10 (['t']), n -> 30 (['@171;']), m -> 47 (['@171;']), o -> 36 (['d']), a -> 33 (['@172;']), l -> 5 (['x']), f -> 7 (['m'])
+   pieces: u@21:s.e.e.e.s.o e@48:d n@7:aiin m@34:s.e.e u@61:y o@20:x a@47:k.e.e.e l@6:e a@33:t f@60:e.s
+   subs: s>o e>t s>e s>e e>t x>y e>s t>e s>m
+   start 21, target oteeeodaiineetyykeeseeem, pattern abcdaefgfh, error: none
+   readings: uenmuoalaf / uenmuoalap / uenmuoaiaf / uenmuoaiap / uenmusalaf / uenmusalap / uenmusaiaf / uenmusaiap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 6 (['k']), e -> 10 (['t']), n -> 30 (['@171;']), m -> 47 (['@171;']), o -> 36 (['d']), a -> 33 (['@172;']), l -> 5 (['x']), f -> 8 (['f'])
+   pieces: u@21:s.e.e.e.s.o e@48:d n@7:aiin m@34:s.e.e u@61:y o@20:x a@47:k.e.e.e l@6:e a@33:t f@60:e.s
+   subs: s>o e>t s>e s>e e>t x>y e>s t>e s>m
+   start 21, target oteeeodaiineetyykeeseeem, pattern abcdaefgfh, error: none
+   readings: uenmuoalaf / uenmuoalap / uenmuoaiaf / uenmuoaiap / uenmusalaf / uenmusalap / uenmusaiaf / uenmusaiap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 6 (['k']), e -> 10 (['t']), n -> 30 (['@171;']), m -> 47 (['@171;']), o -> 36 (['d']), a -> 33 (['@172;']), l -> 19 (['d']), f -> 7 (['m'])
+   pieces: u@21:s.e.e.e.s.o e@48:d n@7:aiin m@34:s.e.e u@61:y o@20:x a@47:k.e.e.e l@6:e a@33:t f@60:e.s
+   subs: s>o e>t s>e s>e e>t x>y e>s t>e s>m
+
+-- char36 pfmerge rsmerge null table 3 (13 seam rows): patterns 31 fitting; keys at 0 errors 0, at <= 1 error 664
+   start 51, target oteeeodaiineetyykeereeem, pattern aabcbdefgh, error: wrong piece at letter 1
+   readings: aaumuoglef / aaumuoglep / aaumuogief / aaumuogiep / aaumuoclef / aaumuoclep / aaumuocief / aaumuociep / aaumusglef / aaumusglep / aaumusgief / aaumusgiep / aaumusclef / aaumusclep / aaumuscief / aaumusciep
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 1 (['l']), u -> 12 (['@170;']), m -> 57 (['k']), o -> 21 (['v']), g -> 27 (['t']), l -> 48 (['y']), e -> 6 (['k']), f -> 47 (['@171;'])
+   pieces: a@51:o.t A*@19:e u@55:e.e.o.d m@23:aiin u@59:e.e.o o@27:y g@63:y l@31:k.e e@67:e.r.e f@35:e.e.d
+   subs: o>t d>m
+   start 51, target oteeeodaiineetyykeereeem, pattern aabcbdefgh, error: wrong piece at letter 1
+   readings: aaumuoglef / aaumuoglep / aaumuogief / aaumuogiep / aaumuoclef / aaumuoclep / aaumuocief / aaumuociep / aaumusglef / aaumusglep / aaumusgief / aaumusgiep / aaumusclef / aaumusclep / aaumuscief / aaumusciep
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 1 (['l']), u -> 12 (['@170;']), m -> 57 (['k']), o -> 21 (['v']), g -> 27 (['t']), l -> 48 (['y']), e -> 7 (['m']), f -> 47 (['@171;'])
+   pieces: a@51:o.t A*@19:e u@55:e.e.o.d m@23:aiin u@59:e.e.o o@27:y g@63:y l@31:k.e e@67:e.r.e f@35:e.e.d
+   subs: o>t d>m
+   start 51, target oteeeodaiineetyykeereeem, pattern aabcbdefgh, error: wrong piece at letter 1
+   readings: aaumuoglef / aaumuoglep / aaumuogief / aaumuogiep / aaumuoclef / aaumuoclep / aaumuocief / aaumuociep / aaumusglef / aaumusglep / aaumusgief / aaumusgiep / aaumusclef / aaumusclep / aaumuscief / aaumusciep
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 1 (['l']), u -> 12 (['@170;']), m -> 57 (['k']), o -> 21 (['v']), g -> 27 (['t']), l -> 49 (['e']), e -> 6 (['k']), f -> 47 (['@171;'])
+   pieces: a@51:o.t A*@19:e u@55:e.e.o.d m@23:aiin u@59:e.e.o o@27:y g@63:y l@31:k.e e@67:e.r.e f@35:e.e.d
+   subs: o>t d>m
+
+-- char0 pfasis rsmerge null table 2 (13 seam rows): patterns 31 fitting; keys at 0 errors 0, at <= 1 error 766
+   start 40, target oteeeodaiineetyykeereeem, pattern abcdaefgbh, error: wrong piece at letter 4
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 61 (['t']), e -> 7 (['m']), n -> 1 (['l']), m -> 9 (['@169;v']), o -> 34 (['o']), g -> 10 (['t']), l -> 57 (['k']), f -> 5 (['x'])
+   pieces: u@40:o.t e@40:d.e.e n@40:o m@40:d A*@40:d.e.e o@40:t.y g@40:d l@40:i e@40:e.e.r f@40:e.e.e.y
+   subs: d>e d>aiin d>y i>k y>m
+   start 40, target oteeeodaiineetyykeereeem, pattern abcdaefgbh, error: wrong piece at letter 4
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 61 (['t']), e -> 7 (['m']), n -> 1 (['l']), m -> 9 (['@169;v']), o -> 34 (['o']), g -> 10 (['t']), l -> 57 (['k']), f -> 6 (['k'])
+   pieces: u@40:o.t e@40:d.e.e n@40:o m@40:d A*@40:d.e.e o@40:t.y g@40:d l@40:i e@40:e.e.r f@40:e.e.e.y
+   subs: d>e d>aiin d>y i>k y>m
+   start 40, target oteeeodaiineetyykeereeem, pattern abcdaefgbh, error: wrong piece at letter 4
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 61 (['t']), e -> 7 (['m']), n -> 1 (['l']), m -> 9 (['@169;v']), o -> 34 (['o']), g -> 10 (['t']), l -> 58 (['m']), f -> 5 (['x'])
+   pieces: u@40:o.t e@40:d.e.e n@40:o m@40:d A*@40:d.e.e o@40:t.y g@40:d l@40:i e@40:e.e.r f@40:e.e.e.y
+   subs: d>e d>aiin d>y i>k y>m
+
+-- char58 pfmerge rsmerge null table 1 (13 seam rows): patterns 31 fitting; keys at 0 errors 0, at <= 1 error 16
+   start 47, target oteeeodaiineetyykeereeem, pattern aabcbdefgh, error: slip 67 before letter 4
+   readings: aaumuoglef / aaumuoglep / aaumuogief / aaumuogiep / aaumuoclef / aaumuoclep / aaumuocief / aaumuociep / aaumusglef / aaumusglep / aaumusgief / aaumusgiep / aaumusclef / aaumusclep / aaumuscief / aaumusciep
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 43 (['@169;v']), u -> 39 (['x']), m -> 48 (['y']), o -> 33 (['@172;']), g -> 21 (['v']), l -> 49 (['e']), e -> 47 (['@171;']), f -> 46 (['@170;'])
+   pieces: a@47:o a@37:t.e.e u@27:e.o.d.a m@17:e u@6:e o@64:t.y g@54:y l@44:k.e e@34:e.r.e f@24:e.e.d
+   subs: a>aiin d>m
+   start 47, target oteeeodaiineetyykeereeem, pattern aabcbdefgh, error: slip 67 before letter 4
+   readings: aaumuoglef / aaumuoglep / aaumuogief / aaumuogiep / aaumuoclef / aaumuoclep / aaumuocief / aaumuociep / aaumusglef / aaumusglep / aaumusgief / aaumusgiep / aaumusclef / aaumusclep / aaumuscief / aaumusciep
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 43 (['@169;v']), u -> 39 (['x']), m -> 48 (['y']), o -> 34 (['o']), g -> 21 (['v']), l -> 49 (['e']), e -> 47 (['@171;']), f -> 46 (['@170;'])
+   pieces: a@47:o a@37:t.e.e u@27:e.o.d.a m@17:e u@6:e o@64:t.y g@54:y l@44:k.e e@34:e.r.e f@24:e.e.d
+   subs: a>aiin d>m
+   start 47, target oteeeodaiineetyykeereeem, pattern aabcbdefgh, error: slip 67 before letter 4
+   readings: aaumuoglef / aaumuoglep / aaumuogief / aaumuogiep / aaumuoclef / aaumuoclep / aaumuocief / aaumuociep / aaumusglef / aaumusglep / aaumusgief / aaumusgiep / aaumusclef / aaumusclep / aaumuscief / aaumusciep
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 43 (['@169;v']), u -> 39 (['x']), m -> 48 (['y']), o -> 35 (['l']), g -> 21 (['v']), l -> 49 (['e']), e -> 47 (['@171;']), f -> 46 (['@170;'])
+   pieces: a@47:o a@37:t.e.e u@27:e.o.d.a m@17:e u@6:e o@64:t.y g@54:y l@44:k.e e@34:e.r.e f@24:e.e.d
+   subs: a>aiin d>m
+
+-- char37 pfmerge rsasis null table 1 (13 seam rows): patterns 31 fitting; keys at 0 errors 688, at <= 1 error 4674
+   start 50, target oteeeodaiineetyykeeseeem, pattern abcdaefgbh, error: none
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 6 (['k']), e -> 25 (['f']), n -> 60 (['@169;v']), m -> 32 (['e']), o -> 3 (['r']), g -> 18 (['l']), l -> 7 (['m']), f -> 47 (['@171;'])
+   pieces: u@50:s.e.e.e.s e@19:s.s n@56:aiin m@25:e.e u@62:e.y o@31:y g@0:k.e l@37:e e@6:o.s f@43:e.e.s
+   subs: s>o e>t s>e s>o s>d e>t o>s s>e s>m
+   start 50, target oteeeodaiineetyykeeseeem, pattern abcdaefgbh, error: none
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 6 (['k']), e -> 25 (['f']), n -> 60 (['@169;v']), m -> 32 (['e']), o -> 3 (['r']), g -> 19 (['d']), l -> 7 (['m']), f -> 47 (['@171;'])
+   pieces: u@50:s.e.e.e.s e@19:s.s n@56:aiin m@25:e.e u@62:e.y o@31:y g@0:k.e l@37:e e@6:o.s f@43:e.e.s
+   subs: s>o e>t s>e s>o s>d e>t o>s s>e s>m
+   start 50, target oteeeodaiineetyykeeseeem, pattern abcdaefgbh, error: none
+   readings: uenmuoglef / uenmuoglep / uenmuogief / uenmuogiep / uenmuoclef / uenmuoclep / uenmuocief / uenmuociep / uenmuoalef / uenmuoalep / uenmuoaief / uenmuoaiep / uenmusglef / uenmusglep / uenmusgief / uenmusgiep / uenmusclef / uenmusclep / uenmuscief / uenmusciep / uenmusalef / uenmusalep / uenmusaief / uenmusaiep / uanmuoglaf / uanmuoglap / uanmuogiaf / uanmuogiap / uanmuoclaf / uanmuoclap / uanmuociaf / uanmuociap / uanmusglaf / uanmusglap / uanmusgiaf / uanmusgiap / uanmusclaf / uanmusclap / uanmusciaf / uanmusciap
+   key (letter of the first reading -> item, its glyph on ring 2): u -> 6 (['k']), e -> 25 (['f']), n -> 60 (['@169;v']), m -> 32 (['e']), o -> 35 (['l']), g -> 18 (['l']), l -> 7 (['m']), f -> 47 (['@171;'])
+   pieces: u@50:s.e.e.e.s e@19:s.s n@56:aiin m@25:e.e u@62:e.y o@31:y g@0:k.e l@37:e e@6:o.s f@43:e.e.s
+   subs: s>o e>t s>e s>o s>d e>t o>s s>e s>m
+
+-- char60 pfasis rsmerge null table 2 (13 seam rows): patterns 31 fitting; keys at 0 errors 0, at <= 1 error 3548
+   start 55, target oteeeodaiineetyykeereeem, pattern aabcbdefgh, error: wrong piece at letter 4
+   readings: aaumuoglef / aaumuoglep / aaumuogief / aaumuogiep / aaumuoclef / aaumuoclep / aaumuocief / aaumuociep / aaumusglef / aaumusglep / aaumusgief / aaumusgiep / aaumusclef / aaumusclep / aaumuscief / aaumusciep
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 2 (['d']), u -> 11 (['r']), m -> 37 (['r']), o -> 9 (['@169;v']), g -> 18 (['l']), l -> 6 (['k']), e -> 5 (['x']), f -> 47 (['@171;'])
+   pieces: a@55:o a@47:t.e u@39:e.e.o.d m@31:d.e.e B*@23:t o@15:d g@7:d.k.e l@67:e.r.e e@59:e f@51:e.d
+   subs: d>aiin d>y d>y d>m
+   start 55, target oteeeodaiineetyykeereeem, pattern aabcbdefgh, error: wrong piece at letter 4
+   readings: aaumuoglef / aaumuoglep / aaumuogief / aaumuogiep / aaumuoclef / aaumuoclep / aaumuocief / aaumuociep / aaumusglef / aaumusglep / aaumusgief / aaumusgiep / aaumusclef / aaumusclep / aaumuscief / aaumusciep
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 2 (['d']), u -> 11 (['r']), m -> 37 (['r']), o -> 9 (['@169;v']), g -> 18 (['l']), l -> 6 (['k']), e -> 5 (['x']), f -> 48 (['y'])
+   pieces: a@55:o a@47:t.e u@39:e.e.o.d m@31:d.e.e B*@23:t o@15:d g@7:d.k.e l@67:e.r.e e@59:e f@51:e.d
+   subs: d>aiin d>y d>y d>m
+   start 55, target oteeeodaiineetyykeereeem, pattern aabcbdefgh, error: wrong piece at letter 4
+   readings: aaumuoglef / aaumuoglep / aaumuogief / aaumuogiep / aaumuoclef / aaumuoclep / aaumuocief / aaumuociep / aaumusglef / aaumusglep / aaumusgief / aaumusgiep / aaumusclef / aaumusclep / aaumuscief / aaumusciep
+   key (letter of the first reading -> item, its glyph on ring 2): a -> 2 (['d']), u -> 11 (['r']), m -> 37 (['r']), o -> 9 (['@169;v']), g -> 18 (['l']), l -> 6 (['k']), e -> 5 (['x']), f -> 49 (['e'])
+   pieces: a@55:o a@47:t.e u@39:e.e.o.d m@31:d.e.e B*@23:t o@15:d g@7:d.k.e l@67:e.r.e e@59:e f@51:e.d
+   subs: d>aiin d>y d>y d>m
+
+== 2-4. decrypting the pages (best start per line: an extra freedom; turn char per letter)
+   costs: ! 0.5, _ 0.5 (at most 2 in a row), ? 0, read +1; LM over runs >= 3; random keys 20 per configuration
+
+-- char53 pfasis rsasis table manuscript, key ngfomule on items [0, 11, 12, 22, 28, 43, 45, 49]
+   read 0.642  (? 780, ! 473, _ 871, read 3814)  LM 4.423 b/letter on 2366 letters vs permuted 4.810 +- 0.046 (z +8.45, 0/200 permutations as good)  longest runs [12, 11, 11]  MI excess whole +0.0447 (1210 pairs) inner +0.0639 (728 pairs)
+      f66r line 18: seeeody feeol seeo fol okeody qokal dy ytar ody seeedy seeedy dair
+        -> m?gelo mfl mog _mof f_l__elo !uu? fo _mu? ge? ?egum mgee_o f!
+      f66r line 25: daiin seeedy oteeedy oteo eeey tol eeedy l seeeody qoky daiin otam
+        -> u? mo_gum fue?go fu_gf ueo __u_o_l ???fo g gfel_o !lfo g_? __fu!
+      f66r line 29: dor aiin seeeeol l seeedy l eeedy eeeedy seeek ol dal ol l odaiin
+        -> fl ! gfueog g mgf!l_o ? gem gg?lo g_lmg g ?! of f ?n
+      f66r line 30: seeeol oteey l daiin okal eeedy peeedy kody qoteeedy peeedy
+        -> em_e?gg uumo ? n ul? gee_o _!ggf__o gge_o !lu_?lo !gg_lo
+      f58r line 3: ykeeeod dalal dam ytam eeoty oteey otaly seeo ty s
+        -> o?gmlf f_?? _f! o_u! e?_gu_o _luo ?u?m ?gll uo ?
+      f58r line 9: seeol aiin eeeey y teodaiin qoar aiin ar ary seeeey daiin e al am
+        -> em_mue _! ?gmm m uee?n !o! n _! ?o gumgo _l! ? ? !
+      f58r line 12: seeo ar ar eeol dal otal eeal dal eeol dy okaly s air aldy seear
+        -> eme ? ? !mee _n_? uu? g? f? !?oe _l_o og!o o ! !l_o o_me
+      f58r line 14: seear am okair eeek aiin yteealy dal eeal ykal okal al oly eeal
+        -> mo? ! ul_! e?g n ?u?g_?o f! u? of! l_?? ? og? g??
+      f49v line 1: seeor seeol peeokeeol
+        -> mmoe eo__?of g_!e_ggmgf_l
+      f49v line 2: qokeey qokeeod seeo keey
+        -> !uue__em !gum?n egu l_?eo
+      f49v line 6: qoteey eeok eey eeoky
+        -> !gumo ?gul ?l ef?o
+      f49v line 23: oaiin eeeky eeo reeseesy keeor sol eeteeo s
+        -> f? ggl_o ?g lmg_?!?oo eel ?f_l mg_uf o
+      f85r1 line 3: tar ar otedy opeeeey ykdair eey qotedy qokeedy otedy eeeol saiin otedam
+        -> ?! ? lum_eo !?gmo ?f! mo !fu_gl_o !ggmgf? l_u?f_m gg_l? ?? lu?g!
+      f85r1 line 5: eeedy keeedy qod aiin ol keedy or aiin ol seeedy okeey kedy tedy tdam
+        -> g_?l_o u?efo _!gn ge _n?g_em __e? n _of gfu?o ggmgo _l??o uem !f!
+      f85r1 line 9: seeeed l eeey qokeseey dair seeed ar seeeol qo ar eeof eedy ofar
+        -> o?gme f geo !og_og__eo g! mgfe ! ?ogl !g ? g?lo g_eo oe
+      f85r1 line 31: odaiin seed ar y peedar dar ypeedy qopol dar keseear deedal eeol air y
+        -> of? lm? e _m !mf? l_? __o!?_efo !l!gu e! n_gmm! fe?__f_? g__eog ! o
+      f85r2 line 4: okeedar ol kar seeor al
+        -> f?elg? ge _n? _mmfe ?
+      f85r2 line 7: oteeedy eeotey qoteeey oteey ol oloqorain
+        -> lum_m?o ?g__fueo !o?ugo uuo fg fo!fl!
+      f85r2 line 9: yteeedy qod ar qoted ar qokar qoteed qotom
+        -> o_um?g__o !f_l _? !lu_?u ? !og? _!uumn _!uuof
+      f85r2 line 11: otees seeed or eeey sor ain
+        -> uumo ?gme oe em_o __o_ll !
+      longest read runs: gfuefggmgfel (f49v), leeogueoogl (f66r), uuofggmgffl (f49v), fomfooggeeo (f66r), foogmgggmmn (f66r), gfueoggmgf (f66r)
+
+-- char53 pfasis rsmerge table manuscript, key ngfomule on items [0, 11, 12, 22, 28, 43, 45, 49]
+   read 0.657  (? 725, ! 473, _ 832, read 3896)  LM 4.411 b/letter on 2534 letters vs permuted 4.843 +- 0.051 (z +8.43, 0/200 permutations as good)  longest runs [15, 14, 12]  MI excess whole +0.0464 (1221 pairs) inner +0.0656 (735 pairs)
+      f66r line 8: topeeeey dol keeody qokeody qokreey qopaiin dairykodar oky d
+        -> uo!u_go __lo_u ulfo !lgmge_o _!ulml !f!n f!offl? ogl e
+      f66r line 11: reeor reeeo dal reeol dy qokeeedy qopeey qoty eeedaiir eeeer kar dy
+        -> lmfn lg_e l? o?_eo? gm !gu_m__gum !f!mo !fuo __uef! umg_l l__! fo
+      f66r line 13: ol eeeeky daiir eeky akar y daiin
+        -> fg umgfl l! ??lo l?? l l?
+      f66r line 31: daiin reeey qoteoly r aiin reeeedy reeteey l keol qokol dkar
+        -> u? mo_go !fue__ofo o n gle?gl mg_l_uo ? leg !f_lof _lf_e
+      f58r line 5: qor deeair am otar otar eear ar al eear ar ary ytal ar eeam
+        -> !e gmg! ! l_u? u_e g? ? ? ?g_? __e !m o?_? ? g!
+      f58r line 9: reeol aiin eeeey y teodaiin qoar aiin ar ary reeeey daiin e al am
+        -> em_mee _! ?gmm m uef?n !o! n _! ?o gumg_l l! ? ? !
+      f58r line 18: dar ar reeol eeol raly eeol aiin odaiin eealy dal ar aiin okal otal
+        -> f? ! em_mue mn_? o?m ?ee? n _oen g?o f! ! ! ?f! l_u?
+      f58r line 19: od al qotey eealy dal qokal dy otary okal al eeeer eeal oeealy
+        -> gl ? !gu?o ?g?m f! !e?! fo e_u!o og! ? g__!??o g? gg?l
+      f49v line 10: qokreeo daiin reekeey dar
+        -> !feefg n mg_ll??o l_e
+      f49v line 14: feeo eeor reeol teeol opeeeodal deery eeot eey
+        -> oe__mg m?o ?goef ue?_of o!g_uof! gmg_l__o gu mm
+      f49v line 15: eeo d eeol eeokeeo daiin eeok eey teeol okeeokol
+        -> ?el g m!e_n ?gul_?ee ?n l? g? uuof ggmgffl
+      f49v line 24: qoteeeol eeey eeor eeokaly eeor dal eeaiin d
+        -> !ouem__f_e ggl e?gl mgf_l_!o gom _f_? ?g? l
+      f85r1 line 4: odeedaiin qokeeey daiin eeek eey ol reeedy qokeedy dol treedy otar oteedy ol r
+        -> uemn? !ul__em_o f? ggl uo fg lmg_!l__o !ougfl lof _umog__o _fu? o__u?o uu o
+      f85r1 line 10: dair eeot aiin eeeod eeeol keedy
+        -> f! me! n ?_g?l uefg gmgfl
+      f85r1 line 20: eeeo y kreeedy qopeedy qofol reedal dy dair ar eeeeteey oteeedy qokeedy dy
+        -> mf o g!lmfl !lg!l !oouu em_el? g? e_! ? gm_?ue?_o fuggll !oguel fl
+      f85r1 line 31: odaiin reed ar y peedar dar ypeedy qopol dar kereear deedal eeol air y
+        -> of? lm? e _l !mf? l_? __o!?_efo !l!gu e! n_gmm! fe?__f_? g__efg ! o
+      f85r2 line 4: okeedar ol kar reeor al
+        -> f?elg? ge _n? go!fe ?
+      f85r2 line 12: or reeedy tedy r odaiiin eey
+        -> um mgee_o _u_gfl ? fg! mgo
+      f85r2 line 14: ypreeedy dar eeedy or am
+        -> o!mgee_o f? ggl__o gl !
+      f85r2 line 22: ol l eeeol eeol ol reeeoly
+        -> uf f _e?_mue mn__u ef eem_ofo
+      longest read runs: ogguuofmgmgfull (f49v), oogfueoggmgfel (f49v), eollofgumgfl (f66r), feeoggmgfllu (f85r1), gglofegugfl (f85r1), uuofggmgffl (f49v)
+
+-- char42 pfasis rsmerge table manuscript, key ulfgemvo on items [1, 6, 13, 24, 28, 29, 32, 34]
+   read 0.682  (? 624, ! 462, _ 785, read 4014)  LM 4.837 b/letter on 2763 letters vs permuted 5.058 +- 0.037 (z +6.03, 0/200 permutations as good)  longest runs [18, 13, 13]  MI excess whole +0.0245 (1262 pairs) inner +0.0731 (730 pairs)
+      f66r line 13: ol eeeeky daiir eeky akar y daiin
+        -> fu m?eul m! v?l gg ? fu
+      f66r line 20: toreeeo qokal dy oky ol keeeeky qoky dary okeer oly
+        -> !umleu !vf_? fe v_vg vf foeve !mv_e __u!e vvm?g ufo
+      f66r line 24: yreeeeod qoteeod qotol qoky eekeeedy reeey deeeol eeeky eeeo dor
+        -> loevmf !fue_uf !m!vf !mv_e ?eou_?ue le?l m?vmf vo_vg o__?ev ffo
+      f66r line 28: qokey ar ol keol qokal eeeoky ykeedy eeody reeeody qoky l dy
+        -> !f_f?_g ? vf vevf !mv_? ?euug gum?_ul ef_ml eo_e_vf? !fve f mo
+      f58r line 2: dreeo dal or keey ol eeear eear tal ytal ytar ol eeokal
+        -> me?gf m! fe ?_oug fu m_e? _eg ?? lo_? _l?g fm e?f?!
+      f58r line 6: tor eeey otaiin eeary oteor y otal dal eeor ykeey eeol tam
+        -> o_fg ??ml v!m eg__l _fu__o__mg _e _mu! f? ev? ev?ml e_fm ?!
+      f58r line 8: toleereeal oleeam dal or eey oteod eey y teo eey otey kal dy al am
+        -> uff?eof! fum?! u? ml _l!e vu__o_fm e?e _o u_m __o?g f!ml _u? ml ? !
+      f58r line 31: odreeeeol taiin okal or eeol ol ekar otar eeol eeol kam qokal
+        -> vffevf? m _mf? _ue lu ff mf__g _o_? _vff v_vf f! !fv_?
+      f49v line 2: qokeey qokeeod reeo keey
+        -> !ffel !v?emf ovu of?o
+      f49v line 11: eeol teeol daiin eeoky
+        -> vmf oef fu o?fvg
+      f49v line 19: eeokeo reeo eeeor eeeokeeet eeor daiin dy daiin
+        -> euf?m vgf vo_fl o?fve_v_? efe __u__u u_l _um
+      f49v line 21: qokeaiin eeeo eeor eeoteey keeeol dain eeo dairin
+        -> !fve! v!m efe loo?_g um_e_fm f! l__of g?eu
+      f85r1 line 5: eeedy keeedy qod aiin ol keedy or aiin ol reeedy okeey kedy tedy tdam
+        -> mfo fvlfe !?f u uf f?e?e fg ! ff ?eofe vvm__?l v?_ml oo_fg ?f!
+      f85r1 line 10: dair eeot aiin eeeod eeeol keedy
+        -> m! vvu _u o?fm e_vfm vle
+      f85r1 line 23: eedaiin reeo daiin reeo freeedy yteody ypar eeer aiin eeol dy qopar reeet am
+        -> o?fu o__gev f? gef e?eofg g!m_vg l!g vll ! o?v? ul !v!? vf!u !
+      f85r1 line 33: rar aiiin reeey oraiin otar ytar otedy or aiin otar ol ar ol keedy
+        -> eg ! elol __f_e? mu! e_o! u?__m__ul vl u _fog _f_u g _vf vvfo
+      f85r2 line 7: oteeedy eeotey qoteeey oteey ol oloqorain
+        -> f!m_eul ef?ll !fue_ol f!e?e fm vff__!fg!
+      f85r2 line 12: or reeedy tedy r odaiiin eey
+        -> fo lmml oo_fl e vf! el
+      f85r2 line 16: or ar ol dar ain
+        -> fg g ff _mg !
+      f85r2 line 20: qokeody qoekedy dody reeedy qod aiin
+        -> !fve__fmo !f__ou_?ue u_ufo lvlfe !?f u
+      longest read runs: vomlvffmlvlfeefelo (f66r), vfvevgfmefele (f58r), lvufogvlfevue (f85r1), mleufmfullvv (f66r), mgeulmgvlfev (f85r2), vueleufflvl (f85r1)
+
+-- char4 pfasis rsmerge table manuscript, key veofulmg on items [28, 33, 34, 40, 41, 47, 55, 64]
+   read 0.586  (? 1029, ! 438, _ 922, read 3385)  LM 4.700 b/letter on 1844 letters vs permuted 4.923 +- 0.052 (z +4.24, 0/200 permutations as good)  longest runs [11, 9, 9]  MI excess whole +0.1004 (1171 pairs) inner +0.0560 (691 pairs)
+      f66r line 14: peeof reeolfordaiin qotar otal or feeedy r eeedy dar odair ofar am
+        -> !veg? uvl?ouf? !u__!g _g?f _lv oee? l _lg _g ?f! lo? !
+      f66r line 21: todeeey keody eedy keody reeedy reeekeefy eedy reeeol reeol kedy daly
+        -> ?g_?v?v l?egl gg ??g? eoe?v vegvgl g_g _gve?? v_vlg e?? gfg
+      f66r line 24: yreeeeod qoteeod qotol qoky eekeeedy reeey deeeol eeeky eeeo dor
+        -> ovee_u_? !?e_el_f _!u?u? !??? vege_vfv oee? l_l? ?veg_v el go
+      f66r line 29: dor aiin reeeeol l reeedy l eeedy eeeedy reeek ol dal ol l odaiin
+        -> g_go ? vv?lg l g?g_g ? !vgo elv veg eg _gf ?? g ?g!
+      f58r line 4: reeor reeol ar aiin reealom reealy dal eey oteom dal
+        -> veffv ovu? g ? e_f?? mve!? f vo u?e_u? f
+      f58r line 17: yreeol reey qotoly daiin ykal dal eedy qoky dal yteeody r ol ar aly
+        -> g_gvg_? vvv _!ue_u?g _g_? o__?f _gf v_g_g !g_go ?f _v_ovg_g_g ? g_g _? fv
+      f58r line 23: reeol al eedy eeot ar okeal reeeody qokal eear otal eeoky rar
+        -> mveg? f vf_o e_?_u__! g ?gef ov__ef? !u_?? ve? ? e?lv og
+      f58r line 41: eeol eeok al raiin dal okal r al eeey
+        -> eug lg f g_? _gf ?f v f ev
+      f49v line 3: eeot eey eeteey teeey kod dy
+        -> vg? _vv ?eog e??_?g g? go
+      f49v line 19: eeokeo reeo eeeor eeeokeeet eeor daiin dy daiin
+        -> e_eull vl eeu_g _??v?gee? vuo ?? ?g !
+      f49v line 25: eeol eeor eeer eekal eey eeokeeoky eeokoran
+        -> eul u__m ve_eu vl__f _el u__?vef?v vfgo!
+      f49v line 26: ykeeokeo r eeeey daiin
+        -> g?euef __u veo f?
+      f85r1 line 12: dain okeody l eedy l kor oeereary dar reeed aiin oto daiin dl ar am
+        -> ?! ug?g?g _g vgo ? ?uv leu__?!g _g? eoe? u!l g_? g !
+      f85r1 line 16: reeoin qokar okar y eeeey
+        -> vegf?? !u?g _u_?_! ? ve?ev
+      f85r1 line 17: ol ky reeey olkedaiin reeor peeedy dair opeeey reetor aiinreeam
+        -> u? lv oel u??l! mvegf !ef_o ?! u!?_l mve!fu !vu!
+      f85r1 line 20: eeeo y kreeedy qopeedy qofol reedal dy dair ar eeeeteey oteeedy qokeedy dy
+        -> ve_eu o l_oee? !u__!vef__o !uoug e_f ?g ! g v?e?vo u?ee? !u__?vef__o fv
+      f85r2 line 4: okeedar ol kar reeor al
+        -> lgvg? u? ?? gvgo _f
+      f85r2 line 12: or reeedy tedy r odaiiin eey
+        -> ?v vegg e?g_g g g! e??
+      f85r2 line 19: or aiin keeeda or ain ol eeey qokal reeedy
+        -> uv _! ev?gg g ! g? ev? !u_lf gv?g_g
+      f85r2 line 21: lo r ar reeedy qokreeey or aiin
+        -> fu o g _e_gl_? !?geuvo uo ?
+      longest read runs: vgoelvvegeg (f66r), mvefmevlv (f49v), eullvleeu (f49v), mvvffvvvv (f85r2), uvfvoeeu (f66r), veffvovu (f49v)
+
+-- char53 pfmerge rsasis table manuscript, key ngfomule on items [0, 11, 12, 22, 28, 43, 45, 49]
+   read 0.650  (? 787, ! 417, _ 879, read 3867)  LM 4.423 b/letter on 2450 letters vs permuted 4.812 +- 0.051 (z +7.66, 0/200 permutations as good)  longest runs [12, 12, 11]  MI excess whole +0.0403 (1210 pairs) inner +0.0759 (731 pairs)
+      f66r line 11: seeor seeeo dal seeol dy qokeeedy qopeey qoty eeedaiir eeees kar dy
+        -> em_el? m_emn ?? mmff _eo !f?ggf_o !ggmgo !l_u__o _gg_l! g_?mo go
+      f66r line 18: seeeody peeol seeo pol okeody qokal dy ytar ody seeedy seeedy dair
+        -> m?gelo mfl mog _mof f_l__elo !uu? fo _mu? ge? ?egum mgee_o f!
+      f66r line 25: daiin seeedy oteeedy oteo eeey tol eeedy l seeeody qoky daiin otam
+        -> u? mo_gum fue?go fu_gf ueo __u_o_l ???fo g gfel_o !lfo g_? __fu!
+      f66r line 31: daiin seeey qoteoly r aiin seeeedy seeteey l keol qokol dkar
+        -> fn gleo !gugo_l__o ? ! mgg?lo g?muo g __eff _!o__lo? uu?
+      f58r line 4: seeor seeol ar aiin seealom seealy dal eey oteom dal
+        -> ?mef? em_mge ! ! ?go?of mo?o f_? g__eo _gugo? l!
+      f58r line 11: qopeeody qokal am eeairal otal al dal or or ar
+        -> !ueoegm !gu? _! ?g!? fu_? ? _f! e? fl ?
+      f58r line 22: eeoly ytar eeol dal qoaiir eeal olky os al eeot am eeal
+        -> gelo o__u_e _?of f? !o! ?? o?um fm ! e__muu _! ?g?
+      f58r line 28: yseeealkair odalaly dal al eey s air seeo kar ol aldy okal ody
+        -> oogg??! gg?!o _l_! ? go m ! gl__g_l f_e __o_f ?lo _?l? _uuo
+      f49v line 18: qoteeo eeeol eeol s eeo eeteeey deeeol eeot eeo dy
+        -> !gumn _gm_ff e?_of _o g__ef ?uugo _l__?gou _g?lu g_e fo
+      f49v line 21: qokeaiin eeeo eeor eeoteey keeeol dain eeo daisin
+        -> !og? ggf _e?gl mg__l_u_go ugg_lg ! ?l f_n?m_n
+      f49v line 24: qoteeeol eeey eeor eeokaly eeor dal eeaiin d
+        -> !ouem__f_e g_uo ?gl mgf_l_!o gol _f_? ?g? l
+      f49v line 25: eeol eeor eees eekal eey eeokeeoky eeokoran
+        -> e?gg mgol _??o _mu? g?_o g_ef?f?o mfgn!
+      f85r1 line 8: daiin eekeedy qoteedy opeesd qokeedy oteey qod al daiin dal seed ar or am
+        -> g_? _me?lo _!lu??uo ooe??g !e_n?gum fumo !of ! fn l? e_ge el !
+      f85r1 line 21: daiir eeeody or aiin ol okaiin eeeo teeey ol or otedy qotaiin eeor eeedy
+        -> f! em_ofo f_? n of gg! g?_l _u?go u? fl lug__fo !?u! mfn _g_?lo
+      f85r1 line 27: eeedy seeet seedy qotar okedy qokal saiin ol kar ar
+        -> gem _gl_?g_u mog__o !fu? o??lo !uu? m! gl g? !
+      f85r1 line 35: s ar eeed ar ol peedy otol oteeedy
+        -> o ? ?e?g ? ee _n?gum fu__o? fuggl_o
+      f85r2 line 9: yteeedy qod ar qoted ar qokar qoteed qotom
+        -> o_um?g__o !f_l _? !lu_?u ? !og? _!uumn _!uuof
+      f85r2 line 16: or ar ol dar ain
+        -> ll ! uu f? !
+      f85r2 line 20: qokeody qoekedy dody seeedy qod aiin
+        -> !uueuo _!gmu_?n? fum mgee_o !oe n
+      f85r2 line 22: ol l eeeol eeol ol seeeoly
+        -> gl g m_m?n ?gul of eo?ofo
+      longest read runs: gfuefggmgfel (f49v), ufglueougmgf (f66r), leeogueoogl (f66r), uuofggmgffl (f49v), fomfooggeeo (f66r), foogmgggmmn (f66r)
+
+-- char53 pfmerge rsmerge table manuscript, key ngfomule on items [0, 11, 12, 22, 28, 43, 45, 49]
+   read 0.665  (? 723, ! 417, _ 847, read 3953)  LM 4.411 b/letter on 2635 letters vs permuted 4.846 +- 0.046 (z +9.49, 0/200 permutations as good)  longest runs [15, 14, 12]  MI excess whole +0.0528 (1222 pairs) inner +0.0744 (740 pairs)
+      f66r line 3: ykreeedy eeady teedy qokeer eeeeo okeeo dy eeekeey eeedy eekeey
+        -> mgmum?o ?goeo umfo !f?o g_ueo ggmgf _lm _?lml gg_lo g!lmo
+      f66r line 12: qokeeey qokaiir eeeky daly daiin dal reeedy eeedy l kar ol okedy
+        -> !uue_?em __!e_n! gmlo f?o ?n f_? g_le?gl m?fl l _?? l ou?fl
+      f66r line 28: qokey ar ol keol qokal eeeoky ykeedy eeody reeeody qoky l dy
+        -> !uuem ! gl gm_e_n _!ul? _em_o?o o_l_e?gl mgf_l_o ?lmu_fl !go _l fo
+      f66r line 32: l eeey l keedy eeety reeekaly reekeear
+        -> f ueo g gmgfl _???uo lgg??o g?mf_e
+      f58r line 13: ytar reeeear eeeol dy ykeol eeeal eeeody eeal eeaiin ol oly
+        -> lu? g??? m_?uf fo _mgm_e_n _gm_? _em_ofo g! gn of ggo
+      f58r line 21: eeeor yeeeor reeeain okey qotaily daiin eey eeol kor ol keol oty
+        -> m__mnm gmlm eem! ogo !?ul?f? n mg_l __??_ou ?fl lg gf luo
+      f58r line 27: yteor oty eeal tar ar reeeeeteey tal al eeear eeear eeor ar am
+        -> ?u?um f?o e__m! u! ? egm_?ue?o !? ! gg! ue? __mgfl ! !
+      f58r line 32: oqotaly qokaiin eetal dy qoky dar al eeol taly qokal dy
+        -> u!ou?o !o?? ?gu_? __go !f_l__o l_e ? g?l? o !lf? g_m
+      f49v line 9: oeeor reeeeod kreeeo dl
+        -> e?oo gfueog gmgfe l?
+      f49v line 14: peeo eeor reeol teeol opeeeodal deery eeot eey
+        -> oe__mg m?o ?goef ue?_of oog_uof! gmg_l__o gu mm
+      f49v line 15: eeo d eeol eeokeeo daiin eeok eey teeol okeeokol
+        -> ?el g m!e_n ?gul_?ee ?n l? g? uuof ggmgffl
+      f49v line 22: eeok aiin eeo dl r eearin daiin eeain dy eeeteeo dy
+        -> gel ? g_e f_g __l _u_?nn _? m! um e_?eu!mu e_o
+      f85r1 line 1: pdreeeody reed ol reeey oteedy dreeedy roeeedy deeepoey rair reeedy r odair reeey
+        -> uuem_e__mge_o egu lf eem_o fu?gf_o fgum?o ll???fl ugg_log__? o! !lmfl n l?! ?lmo
+      f85r1 line 6: ror aiin reeey peeey qokeey eeor ol reeedy
+        -> ?oo n gleo gumo !?l??o gol _f_l _g_lm_g_o
+      f85r1 line 11: dar ol reedair qopeeeedy dal eed al eeor reeepreeoro r aiin dol or aiin opakam
+        -> l! gu emn! !ul?gee_o f! ?gl ? e?gl mg_l_?oogol_f l _? f?l fo ? _oo__nl!
+      f85r1 line 18: ol keey oteeey qokedy qod aiin eeepeeey otreeey qokreeey reedy dam
+        -> o_u ue!o _lum__mo _!ul?f_o !of ? gglueo ?uego !l?o?gl lgfl l!
+      f85r2 line 5: roreer
+        -> moemo
+      f85r2 line 12: or reeedy tedy r odaiiin eey
+        -> um mgee_o _u_gfl ? fg! mgo
+      f85r2 line 17: okeer ol aiin qokal eedy rary
+        -> uue__em gn !e_n_? mem e!o
+      f85r2 line 21: lo r ar reeedy qokreeey or aiin
+        -> uu o ? ?em_m_e_o _!ul_eem_o _oo n
+      longest read runs: ogguuofmgmgfull (f49v), oogfueoggmgfel (f49v), eollofgumgfl (f66r), feeoggmgfllu (f85r1), oongleogumo (f85r1), gglofegugfl (f85r1)
+
+-- char42 pfmerge rsmerge table manuscript, key ulfgemvo on items [1, 6, 13, 24, 28, 29, 32, 34]
+   read 0.688  (? 639, ! 400, _ 801, read 4062)  LM 4.819 b/letter on 2838 letters vs permuted 5.065 +- 0.041 (z +6.05, 0/200 permutations as good)  longest runs [18, 16, 14]  MI excess whole +0.0327 (1261 pairs) inner +0.0865 (734 pairs)
+      f66r line 1: daiin oteedy opeeedy eeap eeepeey reed dy ypeeer eeolpeed okedal r
+        -> fu _foo?fl _vf_e_vfo e?e _eou?g lmu _ul ofvll vv_flo_?m fvm! g
+      f66r line 10: qo eeeky reeteey dalal reeedy eeeta r reeeod reeo kaiir dar d
+        -> !f _eoug loml _u?? lvlfe eog l ol??f? vfm v! f?
+      f66r line 14: peeop reeolpordaiin qotar otal or peeedy r eeedy dar odair opar am
+        -> lvml eo?v_ulfgf_! !mu_g _o! f_g um_e_fo l _l__o?fg ug fm! ve? !
+      f66r line 28: qokey ar ol keol qokal eeeoky ykeedy eeody reeeody qoky l dy
+        -> !f_f?_g ? vf vevf !mv_? ?euug gum?_ul ef_ml eo_e_vf? !fve f mo
+      f58r line 18: dar ar reeol eeol raly eeol aiin odaiin eealy dal ar aiin okal otal
+        -> fg g _l_eo_f? o?fm g_?_o eff _? vf_u _m??? f? g u m!? fu!
+      f58r line 30: ytor ar al om qokal or eedy dair eeody eeeol okol eey otal dy
+        -> ooum ? ? vf !m?? fg m?f_e f! v__ff_e _?emm fvgu o_?o __mv? fg
+      f58r line 34: yrreeeol eeokey dal ol reeokal ol qokaly kal dy ytaipom
+        -> ol_llvv_f _o?fve_e f! vf e_euu! vu _!vu?o f? ml e_ug?uf?
+      f58r line 37: opolkeor ol eeopeey peeol eey kaldy eeol olr eekaiin olpeeam
+        -> v_uvfvevg fm efel euf_f ?e u?ul em? mfe o?vu vff?e!
+      f49v line 2: qokeey qokeeod reeo keey
+        -> !ffel !v?emf ovu of?o
+      f49v line 4: okeod reeo eeot reeol dam
+        -> ffeuf egv e_vo vefu f!
+      f49v line 13: qokeol eeokeeo dy otol keeo r eeol daiin
+        -> !vvm_vu ?mfvm fe fuvf o?f g e?ff m!
+      f49v line 25: eeol eeor eeer eekal eey eeokeeoky eeokoran
+        -> m?vu ?vl vll vf? eg o?fve?__mv_e ?_of_vue!
+      f85r1 line 15: qokeeo daiin eeey okaiin okal al dl reeeo key eeeo kaiin ol keeo dal ol ky
+        -> !vfvm f! o_el _ff! fv? ! m_f e_eo__v uml e?_m fu mf _f_e_v f? mf ve
+      f85r1 line 25: reeedaiir oteody eeteedy qokaiin ykeeedy
+        -> lvlf! vu__ovf? e?v__ufe _!uu? gvm_eul
+      f85r1 line 28: eeed ar yteol okeedy qekedy otor od or ar eeedy oteeedy dal peeedy
+        -> e_vf ? __e_oof_f v_ueul !??lfe vufl vf fg ? ?v_mo _f_oefe f! mueul
+      f85r1 line 29: oeer aiin ol keeody or r eeeey qokeedy qotol okar otar oteey okam
+        -> fel u mf ?o?f_ul fg g ?v!g !f??_ofg !u_!vu fvg __u? fueg vv!
+      f85r2 line 1: rain or or aiin opeedy
+        -> e! ue ug _m mfvml
+      f85r2 line 7: oteeedy eeotey qoteeey oteey ol oloqorain
+        -> f!m_eul ef?ll !fue_ol f!e?e fm vff__!fg!
+      f85r2 line 9: yteeedy qod ar qoted ar qokar qoteed qotom
+        -> e_oo?_?ue !vu ! !m?lf _g !v_vg !v!?m !muff
+      f85r2 line 11: oteer reeed or eeey ror ain
+        -> foe? egof fg e_v_o ofe !
+      longest read runs: vomlvffmlvlfeefelo (f66r), uvfvevgfmefeleuf (f58r), gumgeulmgvlfev (f85r2), mleufmfullvv (f66r), vueleufflvl (f85r1), lfevuflvffg (f85r1)
+
+-- char4 pfmerge rsmerge table manuscript, key veofulmg on items [28, 33, 34, 40, 41, 47, 55, 64]
+   read 0.593  (? 1035, ! 374, _ 940, read 3428)  LM 4.698 b/letter on 1894 letters vs permuted 4.913 +- 0.051 (z +4.25, 0/200 permutations as good)  longest runs [11, 9, 9]  MI excess whole +0.0985 (1177 pairs) inner +0.0436 (690 pairs)
+      f66r line 4: reedy qotedy eedy eeedy qoted al eepeeeor ykady dar qotey kol ar
+        -> vv?? !ue?g_g __vgo ?v?v _!ee?g f ?__?eo_vuv ?ggg? g_! !g?eo ??? ?
+      f66r line 21: todeeey keody eedy keody reeedy reeekeepy eedy reeeol reeol kedy daly
+        -> ?g_?v?v l?egl gg ??g? eoe?v vegvgl g_g _gve?? v_vlg e?? gfg
+      f66r line 27: daiin reeeol qoteeedy qokedy l eeey qokaly reeteey qotal oteedy
+        -> g! eo_vu? !uve?g_g !g_g_??v ? ev !g_gfg __?eoe?v !lof g?g_g
+      f66r line 32: l eeey l keedy eeety reeekaly reekeear
+        -> g veo ? e?v eog l?gfg _gvgv?
+      f58r line 8: toleereeal oleeam dal or eey oteod eey y teo eey otey kal dy al am
+        -> ?g?evvf lgv! ?f ?l ? g?e?? v_v __g e?g ?g _g?eo ?f ?v _f !
+      f58r line 9: reeol aiin eeeey y teodaiin qoar aiin ar ary reeeey daiin e al am
+        -> mve? ? evo v ?ef? !u_! ! g ?? fevo ?? e ? !
+      f58r line 38: r yreeeor okaly eeeor otey ykar l r aiin okaiin y tol kal
+        -> ? vvegu g_gfg _!vgo __u!?v gg? g _g ? g_g_? __v _oeg _gf
+      f58r line 41: eeol eeok al raiin dal okal r al eeey
+        -> eug lg f g_? _gf ?f v f ev
+      f49v line 4: okeod reeo eeot reeol dam
+        -> fg?l__? evf !efo vu_f g!
+      f49v line 7: eeot eey eeod aiin dan
+        -> veg? eo vu? !
+      f49v line 14: peeo eeor reeol teeol opeeeodal deery eeot eey
+        -> o_eu lu __mveg? ?vlg oeeu_f ?l? veg? eo
+      f49v line 15: eeo d eeol eeokeeo daiin eeok eey teeol okeeokol
+        -> eu ee? vu?eu f? _?? ev olf f?vu?fg
+      f85r1 line 3: tar ar otedy opeeeey ykdair eey qotedy qokeedy otedy eeeol raiin otedam
+        -> e? ! ??!g? goevv vlg! v___g !g?e__?v !lgvg? u_?!g? ev?? u! lo!g!
+      f85r1 line 18: ol keey oteeey qokedy qod aiin eeepeeey otreeey qokreeey reedy dam
+        -> eg _g?g _g?e__v_v _!eg?g_g !g_g _? v?vev ee?u?g !g_go_v?v vgg g!
+      f85r1 line 20: eeeo y kreeedy qopeedy qopol reedal dy dair ar eeeeteey oteeedy qokeedy dy
+        -> ve_eu o l_oee? !u__?vef__o !uoug e_f ?g ! g v?e?vo u?ee? !u__?vef__o fv
+      f85r1 line 31: odaiin reed ar y peedar dar ypeedy qopol dar kereear deedal eeol air y
+        -> f_m fe? ? g e_f_g ?! gv?_ef? !u?fg f_g _egg f!eff vu? ! o
+      f85r2 line 7: oteeedy eeotey qoteeey oteey ol oloqorain
+        -> lo_v?g_l _g?eo _!u!ev eel g? ??g!go!
+      f85r2 line 12: or reeedy tedy r odaiiin eey
+        -> ?v vegg e?g_g g g! e??
+      f85r2 line 17: okeer ol aiin qokal eedy rary
+        -> ueu f ? !u_?? veg_v o?v
+      f85r2 line 20: qokeody qoekedy dody reeedy qod aiin
+        -> !ug?u?g !g_e???v ?lgg l?g_g !g? ?
+      longest read runs: vgoelvvegeg (f66r), mvefmevlv (f49v), eullvleeu (f49v), goevvvlg (f85r1), ulfvoeeu (f85r2), veffvovu (f58r)
+
+-- char34 pfasis rsasis null table 2, key megvlofu on items [0, 7, 21, 28, 30, 34, 47, 61]
+   read 0.620  (? 1216, ! 482, _ 656, read 3844)  LM 4.501 b/letter on 2028 letters vs permuted 4.825 +- 0.100 (z +3.23, 0/200 permutations as good)  longest runs [16, 12, 10]  MI excess whole +0.1454 (1185 pairs) inner +0.2998 (757 pairs)
+
+-- char12 pfasis rsmerge null table 2, key ugfomanl on items [3, 5, 9, 18, 34, 42, 46, 47]
+   read 0.634  (? 907, ! 516, _ 957, read 4126)  LM 4.577 b/letter on 2473 letters vs permuted 4.719 +- 0.059 (z +2.39, 2/200 permutations as good)  longest runs [12, 12, 11]  MI excess whole +0.0265 (1183 pairs) inner +0.0435 (751 pairs)
+
+-- char27 pfmerge rsasis null table 1, key lufenaom on items [5, 6, 7, 10, 30, 33, 36, 47]
+   read 0.567  (? 1326, ! 442, _ 829, read 3399)  LM 4.388 b/letter on 1782 letters vs permuted 4.554 +- 0.085 (z +1.97, 4/200 permutations as good)  longest runs [10, 10, 8]  MI excess whole +0.0350 (1136 pairs) inner +0.0802 (700 pairs)
+
+-- char36 pfmerge rsmerge null table 3, key aeuogflm on items [1, 6, 12, 21, 27, 47, 48, 57]
+   read 0.577  (? 1163, ! 388, _ 1079, read 3586)  LM 4.372 b/letter on 1510 letters vs permuted 4.734 +- 0.068 (z +5.37, 0/200 permutations as good)  longest runs [9, 8, 8]  MI excess whole +0.0865 (1221 pairs) inner +0.0260 (695 pairs)
+
+-- char0 pfasis rsmerge null table 2, key nfemgolu on items [1, 5, 7, 9, 10, 34, 57, 61]
+   read 0.783  (? 713, ! 523, _ 0, read 4452)  LM 4.895 b/letter on 3903 letters vs permuted 5.017 +- 0.073 (z +1.67, 8/200 permutations as good)  longest runs [33, 30, 29]  MI excess whole +0.1265 (1186 pairs) inner +0.1965 (773 pairs)
+
+-- char58 pfmerge rsmerge null table 1, key gouafeml on items [21, 33, 39, 43, 46, 47, 48, 49]
+   read 0.508  (? 1498, ! 450, _ 1087, read 3138)  LM 4.450 b/letter on 1285 letters vs permuted 4.630 +- 0.070 (z +2.59, 0/200 permutations as good)  longest runs [6, 6, 6]  MI excess whole +0.0771 (1104 pairs) inner -0.0857 (661 pairs)
+
+-- char37 pfmerge rsasis null table 1, key oulgemfn on items [3, 6, 7, 18, 25, 32, 47, 60]
+   read 0.570  (? 1169, ! 489, _ 1067, read 3615)  LM 4.438 b/letter on 1699 letters vs permuted 4.738 +- 0.051 (z +5.93, 0/200 permutations as good)  longest runs [10, 9, 9]  MI excess whole +0.0592 (1160 pairs) inner +0.0997 (751 pairs)
+
+-- char60 pfasis rsmerge null table 2, key aelougmf on items [2, 5, 6, 9, 11, 18, 37, 47]
+   read 0.592  (? 1136, ! 480, _ 983, read 3777)  LM 4.437 b/letter on 2224 letters vs permuted 4.656 +- 0.081 (z +2.71, 1/200 permutations as good)  longest runs [11, 10, 9]  MI excess whole +0.0418 (1146 pairs) inner +0.0275 (721 pairs)
+
+== summary (mean over arms; per arm above)
+   true   n   8: read 0.646 [0.586-0.688], LM z +6.83, bits 4.590, longest 14.0, MI whole +0.0551, inner +0.0674
+   null   n   8: read 0.606 [0.508-0.783], LM z +3.23, bits 4.507, longest 13.4, MI whole +0.0748, inner +0.0859
+   random n 160: read 0.611 [0.451-0.701], LM z +0.66, bits 5.085, longest 11.5, MI whole +0.0570, inner +0.0717
+
+== 5. control: planted Latin enciphered by the first true configuration
+   plain: ualeat earum debilitas tolerare ut per sudorem ualeat ad exteriora expellere natura sicut in uiris propter hoc ad caloris ipsarum pauperiem temperandam quandam purgationem precipuam eis destinauit natura scilicet menstrua ...
+   errors of the scribe: {'copied wrong': 104, 'silent letter': 494, 'left out': 117, 'wrong piece': 104}; letters 26
+   MI excess on the cipher words: whole +0.0000 (1370 pairs), inner (without first and last unit) -0.0001 (1317 pairs)
+   full key: read 0.812  (? 874, ! 330, _ 3251, read 19224)  LM 5.896 b/letter on 17494 letters vs permuted 5.868 +- 0.076 (z -0.37, 109/200 permutations as good)  longest runs [36, 31, 29]  MI excess whole +0.0000 (1369 pairs) inner +0.0000 (1310 pairs)
+      f66r 1: u?ba_woara?uvkn?!vmpd e__dr_pg__qqp_mdo__br?f _kpslldgiltia_olwbk_qbp_?p vmswoaram_eknqp_mb_e__o__pj u_v oclmd_dr!wd vopkdyusfqlqizk _phbk__hyyu_b_rfoaram_vkw q_mmfdi ?swxvwgslqq!hmd__a ardvvkks?!sg_rddnz
+      f66r 2: ??dksyusf?t _dzxomdbvc_hc!sphvswpgw td! kk_?xwvbpemdn_hfns _q?dxmo_olbvdv_ekz_l vhjldw pxoopbhq n__rwjb_r__grubuy_oz!vpb_eq gn?vwp__ip_d_d__z_whfv kkdylvodr_dzk!ppyk
+      f58r 1: qeysjb_r_par_mdycnzzvkpze?_oyopg_lcf s?mdp_rqrs?_kkg__vg_r_qwzcl dfr_!h _xtpbkswo _jdm__knw__mb_e_oortdg _kifc !mddzrb ddhopks_log_r_owju twpk_?bp _oob?r_qavu m__ko? p__fu_t__dwog__ipsl
+      f58r 2: ompfcu nh_tv?bvr_parahdvknqp_uq?it_d?_pqsx_o?dudo_zv rwvmmdz_lkiqrgifzc_dp _dqqxjdp!krfwcl am_eqn?pvdf?eqddyw_qu_ippled__!bn_!kkkzv lvg_rdwaxw_hbk_qqyjr pb!r__dvum__knyvm!wd?o dndu_gqazt sdmd_dlbdy?k ddg?lsfbufd?xwtwpvq?_pks pcar_?jmubgykn? zxtp_emso?_pjqxvo
+   random keys of 26 items on the plant (n 10): read 0.785, LM bits 5.853, z -0.23, MI whole +0.0000, inner -0.0000
+   inscription key (8 letters): read 0.626  (? 3620, ! 867, _ 4274, read 14695)  LM 5.251 b/letter on 9031 letters vs permuted 5.097 +- 0.101 (z -1.53, 188/200 permutations as good)  longest runs [16, 15, 13]  MI excess whole -0.0001 (1363 pairs) inner -0.0007 (1281 pairs)
+   half key wrong: read 0.774  (? 1431, ! 568, _ 3398, read 18450)  LM 5.597 b/letter on 16076 letters vs permuted 5.828 +- 0.108 (z +2.14, 7/200 permutations as good)  longest runs [27, 25, 24]  MI excess whole +0.0000 (1366 pairs) inner +0.0000 (1308 pairs)

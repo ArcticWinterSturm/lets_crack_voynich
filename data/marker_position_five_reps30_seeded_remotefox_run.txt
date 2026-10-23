@@ -1,0 +1,75 @@
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+SETTING MARKERS ON FIVE PAGES (RemoteFox 22 Oct 2026: only these longer pages, not the whole text): f66r, f49v, f58r, f85r1, f85r2
+  each page alone and the five together. For each position X, (a) I(X; previous context) and (b) I(X; following
+  context), excess in bits over the nulls (page = within page x place; both = page x the symbol before the following
+  context, for b), z; 200 draws. a = some previous feature excess > 0, z > 3.0; b = some following feature
+  excess > 0, z > 3.0 over every null of b. verdict: pseudorandom = not a and b; driven (state marker or no marker) =
+  a and b; nothing = not b.
+  Distinguishable (per page set and position, from the check in the shape of that page set, 30 texts per plant):
+  pseudorandom plants at the position read pseudorandom in >= 80% AND plants that must not read pseudorandom do
+  in <= 20%; otherwise the manuscript's verdict there is INDISTINGUISHABLE.
+PREDICTION (written before the numbers): on one page (100-400 words, 20-40 lines) line_first is indistinguishable
+  everywhere (20-40 lines are too few for z > 3 from one symbol); word_first and word_last are distinguishable on
+  f58r, f66r, f85r1 and the five together, maybe not on f49v and f85r2 (under 150 words). Where distinguishable the
+  manuscript reads driven at word_first (the seam) and word_last (the end hangs on the rest of the word): no
+  pseudorandom marker at a word position; line_first indistinguishable even on the five together.
+
+CHECK (planted texts in the shape of each page set, program in2sign twin out4spoke, latin, F 0.3, scribe errors 4 %,
+  transcription errors 3 %, r/s and n/in swaps 25 %; drivers line, word, prevword k1; each plant without a marker and
+  with every marker x mode; per page set, position and plant class the share read pseudorandom):
+  f66r+f49v+f58r+f85r1+f85r2: 156 lines, 1357 words
+    line_first pseudorandom plants read pseudorandom  91%, must-not plants   0%  -> distinguishable
+      line     none 47%, line_first state 0%, line_first pseudorandom 97%, word_first state 0%, word_first pseudorandom 82%, word_last state 27%, word_last pseudorandom 27%
+      word     none 33%, line_first state 93%, line_first pseudorandom 95%, word_first state 100%, word_first pseudorandom 92%, word_last state 85%, word_last pseudorandom 17%
+      prevword none 17%, line_first state 95%, line_first pseudorandom 82%, word_first state 85%, word_first pseudorandom 73%, word_last state 82%, word_last pseudorandom 47%
+    word_first pseudorandom plants read pseudorandom 100%, must-not plants   6%  -> distinguishable
+      line     none 8%, line_first state 7%, line_first pseudorandom 0%, word_first state 0%, word_first pseudorandom 100%, word_last state 0%, word_last pseudorandom 0%
+      word     none 20%, line_first state 15%, line_first pseudorandom 10%, word_first state 0%, word_first pseudorandom 100%, word_last state 0%, word_last pseudorandom 0%
+      prevword none 0%, line_first state 0%, line_first pseudorandom 0%, word_first state 0%, word_first pseudorandom 100%, word_last state 0%, word_last pseudorandom 0%
+    word_last  pseudorandom plants read pseudorandom  99%, must-not plants   0%  -> distinguishable
+      line     none 0%, line_first state 0%, line_first pseudorandom 0%, word_first state 0%, word_first pseudorandom 0%, word_last state 0%, word_last pseudorandom 100%
+      word     none 0%, line_first state 0%, line_first pseudorandom 0%, word_first state 0%, word_first pseudorandom 0%, word_last state 0%, word_last pseudorandom 98%
+      prevword none 0%, line_first state 0%, line_first pseudorandom 0%, word_first state 0%, word_first pseudorandom 0%, word_last state 0%, word_last pseudorandom 100%
+
+MANUSCRIPT (RemoteFox's readings of the pages he has read, ZL elsewhere, through the canon):
+  f66r+f49v+f58r+f85r1+f85r2   written  hooks off line_first n   156 X 16 pseudorandom a | prev_last ex +0.024 z +1  prev_first ex +0.023 z +0  prev_all ex -0.000 z -0 | b | rest_w1 ex +0.094/+0.068 z +4/+3*  first3 ex +0.013/+0.030 z +1/+2  all3 ex -0.001/+0.019 z -0/+3
+  f66r+f49v+f58r+f85r1+f85r2   written  hooks off word_first n  1093 X 25 driven       a | prev_last ex +0.146 z +11*  prev_first ex +0.050 z +3*  prev_all ex +0.037 z +7* | b | rest ex +0.170/+0.171 z +26/+25*  next_all ex +0.012/+0.011 z +2/+2
+  f66r+f49v+f58r+f85r1+f85r2   written  hooks off word_last  n  1168 X 23 driven       a | penult ex +0.797 z +60*  rest ex +0.110 z +20*  prev_last ex +0.022 z +2 | b | next_first ex +0.111 z +7*  next_all ex +0.020 z +4*
+  f66r+f49v+f58r+f85r1+f85r2   written  hooks on  line_first n   156 X 15 pseudorandom a | prev_last ex +0.006 z +0  prev_first ex +0.036 z +1  prev_all ex -0.001 z -0 | b | rest_w1 ex +0.087/+0.070 z +4/+3*  first3 ex +0.011/+0.032 z +1/+2  all3 ex +0.001/+0.021 z +0/+3
+  f66r+f49v+f58r+f85r1+f85r2   written  hooks on  word_first n  1093 X 23 driven       a | prev_last ex +0.149 z +12*  prev_first ex +0.056 z +4*  prev_all ex +0.042 z +8* | b | rest ex +0.180/+0.180 z +29/+26*  next_all ex +0.011/+0.010 z +2/+2
+  f66r+f49v+f58r+f85r1+f85r2   written  hooks on  word_last  n  1168 X 20 driven       a | penult ex +0.749 z +62*  rest ex +0.101 z +20*  prev_last ex +0.026 z +2 | b | next_first ex +0.119 z +9*  next_all ex +0.020 z +4*
+  f66r+f49v+f58r+f85r1+f85r2   clean    hooks off line_first n   156 X 16 nothing      a | prev_last ex +0.021 z +0  prev_first ex +0.045 z +1  prev_all ex +0.001 z +0 | b | rest_w1 ex +0.093/+0.069 z +4/+3  first3 ex +0.017/+0.033 z +1/+2  all3 ex -0.000/+0.019 z -0/+3
+  f66r+f49v+f58r+f85r1+f85r2   clean    hooks off word_first n  1081 X 25 driven       a | prev_last ex +0.145 z +11*  prev_first ex +0.046 z +3  prev_all ex +0.035 z +7* | b | rest ex +0.172/+0.173 z +27/+27*  next_all ex +0.009/+0.007 z +1/+1
+  f66r+f49v+f58r+f85r1+f85r2   clean    hooks off word_last  n  1156 X 23 driven       a | penult ex +0.797 z +62*  rest ex +0.111 z +21*  prev_last ex +0.019 z +1 | b | next_first ex +0.114 z +8*  next_all ex +0.021 z +4*
+  f66r+f49v+f58r+f85r1+f85r2   clean    hooks on  line_first n   156 X 15 pseudorandom a | prev_last ex +0.002 z +0  prev_first ex +0.054 z +1  prev_all ex +0.001 z +0 | b | rest_w1 ex +0.099/+0.077 z +5/+4*  first3 ex +0.016/+0.036 z +1/+2  all3 ex +0.001/+0.022 z +0/+4
+  f66r+f49v+f58r+f85r1+f85r2   clean    hooks on  word_first n  1081 X 23 driven       a | prev_last ex +0.151 z +12*  prev_first ex +0.054 z +4*  prev_all ex +0.039 z +8* | b | rest ex +0.182/+0.181 z +26/+28*  next_all ex +0.009/+0.007 z +2/+1
+  f66r+f49v+f58r+f85r1+f85r2   clean    hooks on  word_last  n  1156 X 20 driven       a | penult ex +0.752 z +57*  rest ex +0.101 z +19*  prev_last ex +0.023 z +2 | b | next_first ex +0.120 z +9*  next_all ex +0.020 z +4*
+  f66r+f49v+f58r+f85r1+f85r2   careful  hooks off line_first n   156 X 16 nothing      a | prev_last ex +0.024 z +0  prev_first ex +0.037 z +1  prev_all ex +0.001 z +0 | b | rest_w1 ex +0.090/+0.048 z +3/+2  first3 ex +0.013/+0.031 z +1/+2  all3 ex +0.002/+0.021 z +0/+3
+  f66r+f49v+f58r+f85r1+f85r2   careful  hooks off word_first n  1368 X 28 driven       a | prev_last ex +0.214 z +17*  prev_first ex +0.069 z +5*  prev_all ex +0.060 z +11* | b | rest ex +0.258/+0.258 z +33/+33*  next_all ex +0.019/+0.017 z +3/+3
+  f66r+f49v+f58r+f85r1+f85r2   careful  hooks off word_last  n  1287 X 26 driven       a | penult ex +0.886 z +68*  rest ex +0.181 z +32*  prev_last ex +0.017 z +1 | b | next_first ex +0.190 z +14*  next_all ex +0.034 z +6*
+  f66r+f49v+f58r+f85r1+f85r2   careful  hooks on  line_first n   156 X 15 nothing      a | prev_last ex +0.006 z +0  prev_first ex +0.062 z +1  prev_all ex +0.000 z +0 | b | rest_w1 ex +0.097/+0.053 z +4/+2  first3 ex +0.017/+0.033 z +1/+2  all3 ex +0.004/+0.021 z +1/+4
+  f66r+f49v+f58r+f85r1+f85r2   careful  hooks on  word_first n  1368 X 25 driven       a | prev_last ex +0.221 z +20*  prev_first ex +0.077 z +6*  prev_all ex +0.063 z +13* | b | rest ex +0.270/+0.269 z +37/+40*  next_all ex +0.018/+0.017 z +3/+3
+  f66r+f49v+f58r+f85r1+f85r2   careful  hooks on  word_last  n  1287 X 23 driven       a | penult ex +0.857 z +82*  rest ex +0.171 z +32*  prev_last ex +0.019 z +1 | b | next_first ex +0.200 z +15*  next_all ex +0.030 z +6*
+  f66r+f49v+f58r+f85r1+f85r2   loose    hooks off line_first n   156 X 16 nothing      a | prev_last ex +0.027 z +1  prev_first ex +0.042 z +1  prev_all ex +0.001 z +0 | b | rest_w1 ex +0.106/+0.035 z +3/+1  first3 ex +0.020/+0.041 z +2/+3  all3 ex -0.000/+0.018 z -0/+3
+  f66r+f49v+f58r+f85r1+f85r2   loose    hooks off word_first n  1470 X 28 driven       a | prev_last ex +0.263 z +23*  prev_first ex +0.088 z +8*  prev_all ex +0.080 z +14* | b | rest ex +0.319/+0.319 z +43/+42*  next_all ex +0.033/+0.033 z +5/+5*
+  f66r+f49v+f58r+f85r1+f85r2   loose    hooks off word_last  n  1374 X 24 driven       a | penult ex +0.940 z +86*  rest ex +0.206 z +35*  prev_last ex +0.083 z +6* | b | next_first ex +0.240 z +18*  next_all ex +0.066 z +12*
+  f66r+f49v+f58r+f85r1+f85r2   loose    hooks on  line_first n   156 X 15 nothing      a | prev_last ex +0.014 z +0  prev_first ex +0.050 z +1  prev_all ex +0.001 z +0 | b | rest_w1 ex +0.113/+0.043 z +4/+2  first3 ex +0.019/+0.045 z +2/+3  all3 ex +0.001/+0.020 z +0/+3
+  f66r+f49v+f58r+f85r1+f85r2   loose    hooks on  word_first n  1470 X 26 driven       a | prev_last ex +0.270 z +25*  prev_first ex +0.092 z +8*  prev_all ex +0.084 z +17* | b | rest ex +0.323/+0.321 z +47/+43*  next_all ex +0.034/+0.033 z +6/+5*
+  f66r+f49v+f58r+f85r1+f85r2   loose    hooks on  word_last  n  1372 X 21 driven       a | penult ex +0.910 z +93*  rest ex +0.194 z +36*  prev_last ex +0.088 z +7* | b | next_first ex +0.250 z +20*  next_all ex +0.066 z +12*
+  f66r+f49v+f58r+f85r1+f85r2   standing hooks off line_first n   156 X 15 pseudorandom a | prev_last ex +0.023 z +0  prev_first ex +0.050 z +1  prev_all ex +0.001 z +0 | b | rest_w1 ex +0.137/+0.101 z +4/+4*  first3 ex +0.005/+0.029 z +0/+2  all3 ex +0.004/+0.022 z +1/+4
+  f66r+f49v+f58r+f85r1+f85r2   standing hooks off word_first n  1345 X 27 driven       a | prev_last ex +0.172 z +13*  prev_first ex +0.076 z +6*  prev_all ex +0.054 z +10* | b | rest ex +0.247/+0.247 z +33/+33*  next_all ex +0.015/+0.013 z +3/+2
+  f66r+f49v+f58r+f85r1+f85r2   standing hooks off word_last  n  1285 X 25 driven       a | penult ex +0.884 z +74*  rest ex +0.167 z +30*  prev_last ex +0.058 z +4* | b | next_first ex +0.149 z +11*  next_all ex +0.031 z +5*
+  f66r+f49v+f58r+f85r1+f85r2   standing hooks on  line_first n   156 X 14 pseudorandom a | prev_last ex +0.012 z +0  prev_first ex +0.076 z +1  prev_all ex +0.001 z +0 | b | rest_w1 ex +0.139/+0.101 z +5/+4*  first3 ex +0.001/+0.022 z +0/+2  all3 ex +0.005/+0.022 z +1/+4
+  f66r+f49v+f58r+f85r1+f85r2   standing hooks on  word_first n  1345 X 24 driven       a | prev_last ex +0.180 z +15*  prev_first ex +0.083 z +7*  prev_all ex +0.059 z +12* | b | rest ex +0.260/+0.259 z +35/+40*  next_all ex +0.015/+0.014 z +3/+3
+  f66r+f49v+f58r+f85r1+f85r2   standing hooks on  word_last  n  1285 X 22 driven       a | penult ex +0.852 z +79*  rest ex +0.158 z +29*  prev_last ex +0.060 z +5* | b | next_first ex +0.158 z +12*  next_all ex +0.030 z +5*
+  f66r+f49v+f58r+f85r1+f85r2   bucket   hooks off line_first n   156 X 15 pseudorandom a | prev_last ex +0.034 z +1  prev_first ex +0.047 z +1  prev_all ex +0.000 z +0 | b | rest_w1 ex +0.101/+0.075 z +4/+4*  first3 ex -0.007/+0.016 z -0/+1  all3 ex +0.003/+0.022 z +1/+4
+  f66r+f49v+f58r+f85r1+f85r2   bucket   hooks off word_first n  1201 X 26 driven       a | prev_last ex +0.162 z +11*  prev_first ex +0.074 z +5*  prev_all ex +0.056 z +10* | b | rest ex +0.206/+0.208 z +29/+32*  next_all ex +0.006/+0.006 z +1/+1
+  f66r+f49v+f58r+f85r1+f85r2   bucket   hooks off word_last  n  1262 X 25 driven       a | penult ex +0.842 z +65*  rest ex +0.146 z +29*  prev_last ex +0.031 z +2 | b | next_first ex +0.153 z +11*  next_all ex +0.027 z +4*
+  f66r+f49v+f58r+f85r1+f85r2   bucket   hooks on  line_first n   156 X 14 pseudorandom a | prev_last ex +0.020 z +0  prev_first ex +0.056 z +1  prev_all ex +0.000 z +0 | b | rest_w1 ex +0.100/+0.084 z +4/+4*  first3 ex -0.002/+0.017 z -0/+1  all3 ex +0.004/+0.024 z +1/+4
+  f66r+f49v+f58r+f85r1+f85r2   bucket   hooks on  word_first n  1201 X 23 driven       a | prev_last ex +0.169 z +14*  prev_first ex +0.081 z +6*  prev_all ex +0.059 z +13* | b | rest ex +0.213/+0.213 z +31/+30*  next_all ex +0.009/+0.009 z +2/+1
+  f66r+f49v+f58r+f85r1+f85r2   bucket   hooks on  word_last  n  1262 X 22 driven       a | penult ex +0.808 z +67*  rest ex +0.132 z +24*  prev_last ex +0.041 z +3* | b | next_first ex +0.160 z +12*  next_all ex +0.027 z +5*
+
+SUMMARY (verdicts over 6 stacks x 2 hooks = 12 readings; INDISTINGUISHABLE where the check has no power):
+  f66r+f49v+f58r+f85r1+f85r2   line_first distinguishable   pseudorandom 7, nothing 5
+  f66r+f49v+f58r+f85r1+f85r2   word_first distinguishable   driven 12
+  f66r+f49v+f58r+f85r1+f85r2   word_last  distinguishable   driven 12

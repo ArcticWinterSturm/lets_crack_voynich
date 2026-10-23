@@ -1,0 +1,12 @@
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+Test 2, group f66r (gain bits/unit of 4 quarters over the pooled wheel; rank of the real wheel of 20 per axis):
+  Test 2: the plant is found on the five pages together, maybe on single pages at the word axis. The manuscript:
+    the real wheel not first of 20 on any axis (the quarters of rings 1/3/4 are short lists of items, and I88-I89
+    say the wheel's words are not the paragraphs' vocabulary).
+  control unit: plant first 0/3, shuffled plant first 0/3, plant gaze mass 0.37 (uniform 0.33)
+  control word: plant first 1/3, shuffled plant first 0/3, plant gaze mass 0.45 (uniform 0.33)
+  control line: plant first 0/3, shuffled plant first 0/3, plant gaze mass 0.44 (uniform 0.33)
+  manuscript    unit: gain -0.0022 turn  8 rank 18/20 (shuffled median -0.0022)  hands 0.63 (0.48)  gazes 0.37 (0.33)  rays 0.33 (0.33)  arcs 0.67 (0.67)  -> indistinguishable
+  manuscript    word: gain -0.0017 turn 48 rank  7/20 (shuffled median -0.0019)  hands 0.65 (0.53)  gazes 0.36 (0.34)  rays 0.33 (0.34)  arcs 0.67 (0.66)  -> indistinguishable
+  manuscript    line: gain -0.0010 turn 48 rank  7/20 (shuffled median -0.0018)  hands 0.62 (0.53)  gazes 0.34 (0.32)  rays 0.34 (0.34)  arcs 0.66 (0.66)  -> indistinguishable
+    word-axis A (manuscript): 0.16 0.40 0.21 0.23 | 0.01 0.91 0.04 0.04 | 0.05 0.32 0.49 0.14 | 0.04 0.32 0.10 0.54

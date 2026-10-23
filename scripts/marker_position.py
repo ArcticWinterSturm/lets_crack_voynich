@@ -64,12 +64,14 @@ Randomness (page_seed): every page set draws its check, plants and manuscript nu
 page's numbers do not move when another page's text changes.
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/marker_position.py > marker_position_run.txt
+(--plant-reps N: more texts per plant in the check; --sets five: only the five pages together)
 """
 
 from __future__ import annotations
 
 import sys
 import random
+import argparse
 import dataclasses
 from pathlib import Path
 
@@ -113,7 +115,15 @@ Page = list[Line]
 
 
 def main() -> None:
+    global PLANT_REPS, PAGE_SETS
     corpus.reading_from_argv()
+    args = argparse.ArgumentParser(description="Setting markers on the five pages.")
+    args.add_argument("--plant-reps", type=int, default=PLANT_REPS, help="texts per plant in the check")
+    args.add_argument("--sets", choices=("all", "five"), default="all", help="five: only the five pages together")
+    opts = args.parse_args()
+    PLANT_REPS = opts.plant_reps
+    if opts.sets == "five":
+        PAGE_SETS = (PAGES,)
     print("SETTING MARKERS ON FIVE PAGES (RemoteFox 22 Oct 2026: only these longer pages, not the whole text): " + ", ".join(PAGES))
     print("  each page alone and the five together. For each position X, (a) I(X; previous context) and (b) I(X; following")
     print(f"  context), excess in bits over the nulls (page = within page x place; both = page x the symbol before the following")
