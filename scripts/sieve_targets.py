@@ -73,6 +73,7 @@ import corpus  # noqa: E402
 import metrics  # noqa: E402
 import word_link as wl  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
+import native_sieve  # noqa: E402
 
 HANDS = ("1", "2", "3", "23", "123")
 BAND_HANDS = ("1", "2", "3")
@@ -460,6 +461,9 @@ assert random.Random._randbelow is random.Random._randbelow_with_getrandbits, "b
 
 def burn(rng: random.Random, lengths) -> None:
     """Draw from rng what rng.shuffle draws for lists of these lengths, without a list (random.Random.shuffle)."""
+    if native_sieve.active():
+        native_sieve.burn(rng, lengths)
+        return
     getrandbits = rng.getrandbits
     for length in lengths:
         for n in range(length, 1, -1):
@@ -547,6 +551,8 @@ class Lazy:
         if step in self.measured:
             return
         self.measured.add(step)
+        if native_sieve.lazy_step(self, step, rng):
+            return
         lines, pages, words, out = self.lines, self.pages, self.words, self.values
         afam = lambda w: any(canon.A_FAMILY.fullmatch(s) for s in w)  # noqa: E731
         if step == "M1":

@@ -1,0 +1,25 @@
+Where the time of the sieve (sieve_pool.py, l2x / l2xd) goes, on real cores.
+backend native (x86_64, lib 8e79ec521fde); 12 cores, 540 texts of floors 2+3, 27 s
+part                       share  ms/text
+walk (generate)            24.0 %     12.0
+measure M1                 13.7 %      6.8
+readback                   11.9 %      5.9
+burn                       11.0 %      5.5
+measure M9e                 9.5 %      4.8
+measure M11                 9.2 %      4.6
+measure M9a                 5.4 %      2.7
+measure M28                 3.8 %      1.9
+measure M13                 1.9 %      0.9
+measure M7                  1.9 %      0.9
+measure M27h                1.9 %      0.9
+floor 1                     1.6 %      0.8
+measure M14                 0.6 %      0.3
+measure M4                  0.3 %      0.2
+measure M3y                 0.3 %      0.1
+measure M6                  0.2 %      0.1
+measure M15                 0.2 %      0.1
+measure M8                  0.2 %      0.1
+measure M3a                 0.1 %      0.1
+measure M2                  0.1 %      0.0
+rest of floors 2+3          2.3 %      1.1
+floors 2+3 together        86.5 %     43.0

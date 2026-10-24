@@ -1,0 +1,687 @@
+/*
+ * The hot loops of the sieve (sieve_axes.walk for a text with the scribe, and the shuffling measures of
+ * sieve_targets.Lazy) in native code, bit for bit the Python ones: the random generator IS CPython's (MT19937
+ * with getrandbits, _randbelow, random, shuffle, choice, choices as random.py draws them); the Python side
+ * hands its state in and takes it back, so every draw is the draw Python would make. Floating point: only
+ * IEEE + - * / (built with -ffp-contract=off, no FMA) and log2 through the pointer of the libm log2 the
+ * Python process uses for math.log2. Sums of floats are left to Python (sum() differs between versions).
+ *
+ * Freestanding: no libc, every buffer comes from the caller (native_sieve.py). Built by build_native_sieve.py.
+ */
+
+typedef unsigned int u32;
+typedef int i32;
+typedef long long i64;
+typedef unsigned char u8;
+
+#define EXPORT __attribute__((visibility("default")))
+#define MT_N 624
+#define MT_M 397
+#define TURNS 17
+#define SIGNS 12
+#define WORD_CAP 16384
+
+#define ABI 1
+
+typedef struct {
+    u32 mt[MT_N];
+    i32 index;
+} Rng;
+
+static u32 genrand(Rng *r) {
+    u32 y;
+    if (r->index >= MT_N) {
+        int kk;
+        for (kk = 0; kk < MT_N - MT_M; kk++) {
+            y = (r->mt[kk] & 0x80000000u) | (r->mt[kk + 1] & 0x7fffffffu);
+            r->mt[kk] = r->mt[kk + MT_M] ^ (y >> 1) ^ ((y & 1u) ? 0x9908b0dfu : 0u);
+        }
+        for (; kk < MT_N - 1; kk++) {
+            y = (r->mt[kk] & 0x80000000u) | (r->mt[kk + 1] & 0x7fffffffu);
+            r->mt[kk] = r->mt[kk + (MT_M - MT_N)] ^ (y >> 1) ^ ((y & 1u) ? 0x9908b0dfu : 0u);
+        }
+        y = (r->mt[MT_N - 1] & 0x80000000u) | (r->mt[0] & 0x7fffffffu);
+        r->mt[MT_N - 1] = r->mt[MT_M - 1] ^ (y >> 1) ^ ((y & 1u) ? 0x9908b0dfu : 0u);
+        r->index = 0;
+    }
+    y = r->mt[r->index++];
+    y ^= (y >> 11);
+    y ^= (y << 7) & 0x9d2c5680u;
+    y ^= (y << 15) & 0xefc60000u;
+    y ^= (y >> 18);
+    return y;
+}
+
+/* random._randbelow_with_getrandbits for 0 < n < 2**32: getrandbits(k) = genrand >> (32 - k). */
+static u32 randbelow(Rng *r, u32 n) {
+    int k = 32 - __builtin_clz(n);
+    u32 x = genrand(r) >> (32 - k);
+    while (x >= n)
+        x = genrand(r) >> (32 - k);
+    return x;
+}
+
+static double random01(Rng *r) {
+    u32 a = genrand(r) >> 5, b = genrand(r) >> 6;
+    return (a * 67108864.0 + b) * (1.0 / 9007199254740992.0);
+}
+
+static void shuffle(Rng *r, i32 *x, i32 n) {
+    for (i32 i = n - 1; i >= 1; i--) {
+        i32 j = (i32)randbelow(r, (u32)(i + 1));
+        i32 t = x[i];
+        x[i] = x[j];
+        x[j] = t;
+    }
+}
+
+static i32 mod17(i64 x) {
+    i64 m = x % TURNS;
+    return (i32)(m < 0 ? m + TURNS : m);
+}
+
+/* ------------------------------------------------------------------------------------------------ the walk */
+
+typedef struct {
+    /* the machine (device x core) */
+    const i32 *cell_start, *cell_pos;      /* n_cells + 1; the positions of every cell, in Device.cells order */
+    const i32 *piece_at;                   /* (pos * 17 + turn) * 4 + quarter -> piece, -1 none */
+    const i32 *quarter_of;                 /* pos * 17 + turn */
+    const i32 *det_write;                  /* (cell * 17 + turn) * 4 + quarter -> piece, -1 (cell rule not any) */
+    const i32 *piece_off, *piece_len, *piece_units;
+    const i32 *cell_place;                 /* per cell */
+    const i32 *unit_place;                 /* per unit, -1 */
+    const i32 *succ, *succ_len;            /* 4 x 4, 4 */
+    const i32 *row_off, *row_len, *row_units; /* row sign units of the 17 places */
+    const i32 *sign_unit, *sign_place;     /* the 12 ROW_SIGNS */
+    /* the text */
+    const i32 *key_cell;                   /* char -> cell, -1 */
+    const i32 *letter_cell;                /* the key's letters in order -> cell */
+    const i32 *word_off, *word_len, *chars;
+    const i32 *syl_off, *syl_start, *syl_len;
+    const i32 *src_off, *src_len, *src_units;
+    const i32 *seam_off, *seam_word;       /* per coarse symbol: the seam words that may follow */
+    const i32 *sw_off, *sw_len, *sw_units;
+    const i32 *pool;
+    const i32 *bench_of;                   /* unit -> bench symbol, -1 */
+    const i32 *shape, *page_lines;
+    double f, errors;
+    i32 n_cells, n_lang_words, n_src, n_pool, n_letters, n_pages, n_units;
+    i32 any, in_q, graph_on, trigger;      /* trigger 0 char, 1 word, 2 line */
+    i32 base, step, skip, every, shift;    /* base: see native_sieve.BASES; skip 0, 'w' 1, 'p' 2 */
+    i32 unit_kind, null_kind, nullstate, q_mode, marker, pseudo;
+    i32 u_e, u_o, u_y, u_q, u_k, u_t, u_p, u_f;
+    /* out */
+    i32 *tok_type, *type_off, *type_len, *type_syms, *hash;
+    i32 cap_tokens, cap_types, cap_syms, hcap;
+    i32 n_tokens, n_types, n_type_syms, error;
+    i64 lost, done;
+    Rng rng;
+} Walk;
+
+enum { B_NONE, B_PAGE, B_LINE, B_WORD, B_LETTER, B_PREVWORD, B_INDICATOR, B_AUTOKEY, B_PREVFIRST };
+enum { U_LETTER, U_GROUP, U_SYLLABLE, U_WORD };
+enum { N_INSIDE, N_WORD, N_SEAMWORD };
+enum { Q_NONE, Q_SEAM, Q_NEXT, Q_YQO };
+enum { M_NONE, M_LINE_FIRST, M_WORD_FIRST, M_WORD_LAST };
+
+typedef struct {
+    i32 page_turn, line_turn, indicator, line_marker, phase, turn, letter_base, letter_no, line_letters, off, forced;
+    i32 prev_last, prev_first, prev_cell, word_no;
+} Setting;
+
+typedef struct {
+    i32 started, need, w, j, s;
+    i64 i;
+} Chunks;
+
+static i32 state_draws(i32 base) {
+    return base == B_WORD || base == B_LETTER || base == B_PREVWORD || base == B_AUTOKEY || base == B_PREVFIRST;
+}
+
+static void setting_init(Walk *W, Setting *s, i32 page_turn, i32 line_no) {
+    Rng *r = &W->rng;
+    s->page_turn = page_turn;
+    s->line_turn = state_draws(W->base) ? (i32)randbelow(r, TURNS) : mod17((i64)page_turn + (i64)W->step * line_no);
+    s->indicator = -1;
+    if (W->base == B_INDICATOR) {
+        s->indicator = (i32)randbelow(r, SIGNS);
+        s->line_turn = W->sign_place[s->indicator];
+    }
+    s->line_marker = -1;
+    if (W->marker == M_LINE_FIRST && W->pseudo) {
+        s->line_marker = (i32)randbelow(r, SIGNS);
+        s->line_turn = W->sign_place[s->line_marker];
+    }
+    s->phase = W->skip == 2 ? (i32)randbelow(r, (u32)W->every) : 0;
+    s->turn = s->letter_base = s->line_turn;
+    s->letter_no = s->line_letters = s->off = 0;
+    s->forced = s->prev_last = s->prev_first = s->prev_cell = -1;
+    s->word_no = -1;
+}
+
+static void setting_reset(Setting *s, i32 turn) {
+    s->turn = s->letter_base = turn;
+    s->letter_no = 0;
+    s->off = 0;
+}
+
+static i32 setting_current(Walk *W, Setting *s) {
+    i64 t;
+    if (W->base == B_LETTER)
+        t = (i64)s->letter_base + (i64)W->step * s->letter_no;
+    else if (W->base == B_AUTOKEY && s->prev_cell >= 0)
+        t = (i64)W->cell_place[s->prev_cell] + W->step;
+    else
+        t = s->turn;
+    return mod17(t + s->off);
+}
+
+static i32 push_row_sign(Walk *W, i32 place, i32 *out, i32 n) {
+    i32 p = mod17(place);
+    for (i32 k = 0; k < W->row_len[p]; k++)
+        out[n++] = W->row_units[W->row_off[p] + k];
+    return n;
+}
+
+/* Setting.start_word: the marks in front go to out; returns their count. */
+static i32 setting_start_word(Walk *W, Setting *s, i32 *out) {
+    i32 k = W->step, n = 0, sign = -1;
+    s->word_no += 1;
+    s->prev_cell = -1;
+    if (s->forced >= 0) {
+        setting_reset(s, s->forced);
+        s->forced = -1;
+    } else if (W->marker == M_WORD_FIRST && W->pseudo) {
+        sign = (i32)randbelow(&W->rng, SIGNS);
+        setting_reset(s, W->sign_place[sign]);
+    } else if (W->base == B_NONE) {
+        s->turn = s->line_marker >= 0 ? s->line_turn : 0;
+    } else if (W->base == B_PAGE) {
+        s->turn = s->line_marker >= 0 ? s->line_turn : s->page_turn;
+    } else if (W->base == B_WORD || W->base == B_INDICATOR) {
+        s->turn = mod17((i64)s->line_turn + (i64)k * s->word_no);
+    } else if (W->base == B_AUTOKEY) {
+        s->turn = s->line_turn;
+    } else if (W->base == B_PREVWORD || W->base == B_PREVFIRST) {
+        i32 prev = W->base == B_PREVWORD ? s->prev_last : s->prev_first;
+        i32 place = prev >= 0 ? W->unit_place[prev] : -1;
+        if (place >= 0)
+            s->turn = mod17((i64)place + k);
+    }
+    if (W->skip == 1 && s->word_no && s->word_no % W->every == 0)
+        s->off += W->shift;
+    if (s->indicator >= 0 && s->word_no == 0)
+        out[n++] = W->sign_unit[s->indicator];
+    if (W->marker == M_LINE_FIRST && s->word_no == 0) {
+        if (W->pseudo)
+            out[n++] = W->sign_unit[s->line_marker];
+        else
+            n = push_row_sign(W, setting_current(W, s), out, n);
+    }
+    if (W->marker == M_WORD_FIRST) {
+        if (W->pseudo)
+            out[n++] = W->sign_unit[sign];
+        else
+            n = push_row_sign(W, setting_current(W, s), out, n);
+    }
+    return n;
+}
+
+static void setting_advance(Walk *W, Setting *s, i32 cell) {
+    s->letter_no += 1;
+    s->line_letters += 1;
+    s->prev_cell = cell;
+    if (W->skip == 2 && (s->phase + s->line_letters) % W->every == 0)
+        s->off += W->shift;
+}
+
+static i32 setting_end_word(Walk *W, Setting *s, i32 last, i32 first, i32 *out) {
+    s->prev_last = last;
+    if (first >= 0)
+        s->prev_first = first;
+    if (W->marker != M_WORD_LAST)
+        return 0;
+    if (!W->pseudo)
+        return push_row_sign(W, setting_current(W, s), out, 0);
+    i32 sign = (i32)randbelow(&W->rng, SIGNS);
+    s->forced = W->sign_place[sign];
+    out[0] = W->sign_unit[sign];
+    return 1;
+}
+
+/* Device.write: the piece of the cell at the turn and quarter, -1 for none. */
+static i32 device_write(Walk *W, i32 cell, i32 turn, i32 quarter) {
+    if (!W->any)
+        return W->det_write[(cell * TURNS + turn) * 4 + quarter];
+    i32 ps[64], n = W->cell_start[cell + 1] - W->cell_start[cell];
+    if (n > 64) {
+        W->error = 1;
+        return -1;
+    }
+    for (i32 k = 0; k < n; k++)
+        ps[k] = W->cell_pos[W->cell_start[cell] + k];
+    shuffle(&W->rng, ps, n);
+    if (W->in_q) {
+        i32 tmp[64], m = 0;
+        for (i32 k = 0; k < n; k++)
+            if (W->quarter_of[ps[k] * TURNS + turn] == quarter)
+                tmp[m++] = ps[k];
+        for (i32 k = 0; k < n; k++)
+            if (W->quarter_of[ps[k] * TURNS + turn] != quarter)
+                tmp[m++] = ps[k];
+        for (i32 k = 0; k < n; k++)
+            ps[k] = tmp[k];
+    }
+    for (i32 k = 0; k < n; k++) {
+        i32 pc = W->piece_at[(ps[k] * TURNS + turn) * 4 + quarter];
+        if (pc >= 0)
+            return pc;
+    }
+    return -1;
+}
+
+static void automaton_fire(Walk *W, i32 *quarter, i32 cell, i32 event) {
+    if (W->graph_on && event == W->trigger)
+        *quarter = W->succ[*quarter * 4 + cell % W->succ_len[*quarter]];
+}
+
+/* sieve_grammar.plain_chunks: the next chunk as (word, start, length) in the language's chars. */
+static void next_chunk(Walk *W, Chunks *g, i32 *w, i32 *start, i32 *len) {
+    Rng *r = &W->rng;
+    if (!g->started) {
+        g->i = randbelow(r, (u32)W->n_lang_words);
+        g->started = 1;
+        g->need = 1;
+    }
+    for (;;) {
+        if (g->need) {
+            g->w = (i32)(g->i % W->n_lang_words);
+            g->i += 1;
+            g->j = 0;
+            g->s = W->syl_off[g->w];
+            g->need = 0;
+            if (W->unit_kind == U_WORD || (W->unit_kind == U_SYLLABLE && W->syl_off[g->w + 1] == g->s)) {
+                g->need = 1;
+                *w = g->w;
+                *start = 0;
+                *len = W->word_len[g->w];
+                return;
+            }
+        }
+        i32 wl = W->word_len[g->w];
+        if (W->unit_kind == U_SYLLABLE) {
+            if (g->s < W->syl_off[g->w + 1]) {
+                *w = g->w;
+                *start = W->syl_start[g->s];
+                *len = W->syl_len[g->s];
+                g->s += 1;
+                return;
+            }
+        } else if (W->unit_kind == U_LETTER) {
+            if (g->j < wl) {
+                *w = g->w;
+                *start = g->j;
+                *len = 1;
+                g->j += 1;
+                return;
+            }
+        } else if (g->j < wl) {
+            /* rng.choices((1, 2, 3), (0.4, 0.4, 0.2))[0]: bisect(cum, random() * total, 0, 2) */
+            double cum0 = 0.4, cum1 = 0.4 + 0.4, total = cum1 + 0.2 + 0.0;
+            double x = random01(r) * total;
+            i32 lo = 0, hi = 2;
+            while (lo < hi) {
+                i32 mid = (lo + hi) / 2;
+                double a = mid == 0 ? cum0 : cum1;
+                if (x < a)
+                    hi = mid;
+                else
+                    lo = mid + 1;
+            }
+            i32 gsize = lo + 1;
+            *w = g->w;
+            *start = g->j;
+            *len = gsize < wl - g->j ? gsize : wl - g->j;
+            g->j += gsize;
+            return;
+        }
+        g->need = 1;
+    }
+}
+
+/* sieve_targets.coarse (hook off, p and f apart). */
+static i32 coarse(Walk *W, const i32 *u, i32 n, i32 *out) {
+    i32 m = 0, i = 0;
+    while (i < n) {
+        if (i + 3 <= n) {
+            i32 e = (u[i] == W->u_e) + (u[i + 1] == W->u_e) + (u[i + 2] == W->u_e);
+            if (e == 2) {
+                i32 x = u[i] != W->u_e ? u[i] : (u[i + 1] != W->u_e ? u[i + 1] : u[i + 2]);
+                if (W->bench_of[x] >= 0) {
+                    out[m++] = W->bench_of[x];
+                    i += 3;
+                    continue;
+                }
+            }
+        }
+        out[m++] = u[i];
+        i += 1;
+    }
+    return m;
+}
+
+static void emit(Walk *W, const i32 *sym, i32 n) {
+    if (W->n_tokens >= W->cap_tokens) {
+        W->error = 2;
+        return;
+    }
+    u32 h = 2166136261u;
+    for (i32 k = 0; k < n; k++)
+        h = (h ^ (u32)sym[k]) * 16777619u;
+    h = (h ^ (u32)n) * 16777619u;
+    u32 mask = (u32)W->hcap - 1;
+    for (u32 slot = h & mask;; slot = (slot + 1) & mask) {
+        i32 t = W->hash[slot];
+        if (t < 0) {
+            if (W->n_types >= W->cap_types || W->n_type_syms + n > W->cap_syms) {
+                W->error = 3;
+                return;
+            }
+            t = W->n_types++;
+            W->type_off[t] = W->n_type_syms;
+            W->type_len[t] = n;
+            for (i32 k = 0; k < n; k++)
+                W->type_syms[W->n_type_syms++] = sym[k];
+            W->hash[slot] = t;
+            W->tok_type[W->n_tokens++] = t;
+            return;
+        }
+        if (W->type_len[t] == n) {
+            const i32 *a = W->type_syms + W->type_off[t];
+            i32 same = 1;
+            for (i32 k = 0; k < n && same; k++)
+                same = a[k] == sym[k];
+            if (same) {
+                W->tok_type[W->n_tokens++] = t;
+                return;
+            }
+        }
+    }
+}
+
+static i32 append(i32 *buf, i32 n, const i32 *x, i32 m, Walk *W) {
+    if (n + m > WORD_CAP) {
+        W->error = 4;
+        return n;
+    }
+    for (i32 k = 0; k < m; k++)
+        buf[n + k] = x[k];
+    return n + m;
+}
+
+EXPORT i32 sn_abi(void) { return ABI; }
+EXPORT i32 sn_walk_size(void) { return (i32)sizeof(Walk); }
+
+/* sieve_axes.walk with clean=False (no twin): the coarse words of the text, interned. */
+EXPORT void sn_walk(Walk *W) {
+    Rng *r = &W->rng;
+    static i32 units[WORD_CAP], word[WORD_CAP], sym[WORD_CAP], front[64], back[64];
+    Chunks g;
+    g.started = 0;
+    g.need = 1;
+    g.w = g.j = g.s = 0;
+    g.i = 0;
+    for (i32 k = 0; k < W->hcap; k++)
+        W->hash[k] = -1;
+    W->n_tokens = W->n_types = W->n_type_syms = W->error = 0;
+    W->lost = W->done = 0;
+    i32 quarter = 0, line = 0;
+    double half = W->errors / 2;
+    for (i32 page = 0; page < W->n_pages && !W->error; page++) {
+        i32 page_turn = (i32)randbelow(r, TURNS);
+        if (W->trigger == 2)
+            quarter = 0;
+        for (i32 line_no = 0; line_no < W->page_lines[page] && !W->error; line_no++, line++) {
+            i32 n_words = W->shape[line];
+            Setting s;
+            setting_init(W, &s, page_turn, line_no);
+            i32 before_last = -1;
+            if (W->trigger == 0 || W->trigger == 1)
+                quarter = 0;
+            i32 words = 0, last_cell = 0;
+            while (words < n_words && !W->error) {
+                i32 nf = setting_start_word(W, &s, front);
+                i32 nu = 0, null_words = 0, true_last = -1, true_first = -1;
+                for (i32 attempt = 0; attempt < 8 && !W->error; attempt++) {
+                    i32 cw, cs, cl;
+                    next_chunk(W, &g, &cw, &cs, &cl);
+                    const i32 *cc = W->chars + W->word_off[cw] + cs;
+                    for (i32 ci = 0; ci < cl; ci++) {
+                        W->done += 1;
+                        i32 cell = W->key_cell[cc[ci]];
+                        i32 turn = setting_current(W, &s);
+                        i32 piece = cell >= 0 ? device_write(W, cell, turn, quarter) : -1;
+                        if (piece < 0) {
+                            W->lost += 1;
+                            continue;
+                        }
+                        setting_advance(W, &s, cell);
+                        const i32 *pu = W->piece_units + W->piece_off[piece];
+                        i32 pl = W->piece_len[piece];
+                        true_last = pu[pl - 1];
+                        if (true_first < 0)
+                            true_first = pu[0];
+                        double roll = random01(r);
+                        if (roll < half) {
+                            i32 other = (i32)randbelow(r, (u32)W->n_letters);
+                            i32 alt = device_write(W, W->letter_cell[other], turn, quarter);
+                            if (alt < 0)
+                                alt = piece;
+                            nu = append(units, nu, W->piece_units + W->piece_off[alt], W->piece_len[alt], W);
+                        } else if (roll < W->errors) {
+                            i32 j = (i32)randbelow(r, (u32)pl);
+                            i32 x = W->pool[randbelow(r, (u32)W->n_pool)];
+                            i32 at = nu;
+                            nu = append(units, nu, pu, pl, W);
+                            if (!W->error)
+                                units[at + j] = x;
+                        } else {
+                            nu = append(units, nu, pu, pl, W);
+                        }
+                        automaton_fire(W, &quarter, cell, 0);
+                        last_cell = cell;
+                        while (random01(r) < W->f) {
+                            i32 src = (i32)randbelow(r, (u32)W->n_src);
+                            i32 sl = W->src_len[src];
+                            i32 n = pl < sl ? pl : sl;
+                            if (W->null_kind == N_INSIDE) {
+                                i32 st = (i32)randbelow(r, (u32)(sl - n + 1));
+                                nu = append(units, nu, W->src_units + W->src_off[src] + st, n, W);
+                            } else {
+                                null_words += 1;
+                            }
+                        }
+                    }
+                    if (nu)
+                        break;
+                }
+                if (!nu) {
+                    i32 src = (i32)randbelow(r, (u32)W->n_src);
+                    nu = append(units, 0, W->src_units + W->src_off[src], W->src_len[src], W);
+                    true_last = units[nu - 1];
+                    true_first = units[0];
+                }
+                automaton_fire(W, &quarter, last_cell, 1);
+                if (W->q_mode == Q_SEAM && units[0] == W->u_o && before_last == W->u_y) {
+                    for (i32 k = nu; k > 0; k--)
+                        units[k] = units[k - 1];
+                    units[0] = W->u_q;
+                    nu += 1;
+                } else if (W->q_mode == Q_NEXT && units[0] == W->u_o && nu > 1 &&
+                           (units[1] == W->u_k || units[1] == W->u_t || units[1] == W->u_p || units[1] == W->u_f)) {
+                    for (i32 k = nu; k > 0; k--)
+                        units[k] = units[k - 1];
+                    units[0] = W->u_q;
+                    nu += 1;
+                } else if (W->q_mode == Q_YQO && units[0] == W->u_y && random01(r) < 0.5) {
+                    for (i32 k = nu; k > 0; k--)
+                        units[k] = units[k - 1];
+                    units[0] = W->u_q;
+                    units[1] = W->u_o;
+                    nu += 1;
+                }
+                i32 nb = setting_end_word(W, &s, true_last, true_first, back);
+                words += 1;
+                i32 nw = append(word, 0, front, nf, W);
+                nw = append(word, nw, units, nu, W);
+                nw = append(word, nw, back, nb, W);
+                if (W->error)
+                    break;
+                emit(W, sym, coarse(W, word, nw, sym));
+                before_last = nb ? back[nb - 1] : units[nu - 1];
+                for (i32 k = 0; k < null_words; k++) {
+                    if (words >= n_words)
+                        continue;
+                    const i32 *nul;
+                    i32 nl;
+                    if (W->null_kind == N_SEAMWORD) {
+                        i32 cn = coarse(W, units, nu, sym);
+                        i32 last = sym[cn - 1];
+                        i32 a = W->seam_off[last], b = W->seam_off[last + 1];
+                        if (b > a) {
+                            i32 sw = W->seam_word[a + (i32)randbelow(r, (u32)(b - a))];
+                            nul = W->sw_units + W->sw_off[sw];
+                            nl = W->sw_len[sw];
+                        } else {
+                            i32 src = (i32)randbelow(r, (u32)W->n_src);
+                            nul = W->src_units + W->src_off[src];
+                            nl = W->src_len[src];
+                        }
+                    } else {
+                        i32 src = (i32)randbelow(r, (u32)W->n_src);
+                        nul = W->src_units + W->src_off[src];
+                        nl = W->src_len[src];
+                    }
+                    words += 1;
+                    emit(W, sym, coarse(W, nul, nl, sym));
+                    before_last = nul[nl - 1];
+                    if (W->nullstate == 0) {
+                        s.prev_last = nul[nl - 1];
+                        s.prev_first = nul[0];
+                    }
+                }
+            }
+            automaton_fire(W, &quarter, last_cell, 2);
+        }
+    }
+}
+
+/* ------------------------------------------------------------------------------------------ the measures */
+
+static double (*log2_of)(double) = 0;
+
+EXPORT void sn_set_log2(double (*f)(double)) { log2_of = f; }
+
+EXPORT double sn_log2(double x) { return log2_of(x); }
+
+/* sieve_targets.burn: what shuffles of lists of these lengths draw. */
+EXPORT void sn_burn(Rng *r, const i32 *lengths, i32 n) {
+    for (i32 k = 0; k < n; k++)
+        for (i32 m = lengths[k]; m > 1; m--)
+            randbelow(r, (u32)m);
+}
+
+/*
+ * The terms c / n * log2(c * n / (left[a] * right[b])) of sieve_targets.mutual_information over in_line_pairs,
+ * in the Counter's order (first occurrence), for the lines as they are (draw 0) and dealt draws times
+ * (dealt_lines: every line a fresh copy shuffled). Per draw: terms_n[d] terms at terms + d * n_sym * n_sym,
+ * pairs_n[d] the pair count. right < 0 = None. counts: n_sym * n_sym, order: n_sym * n_sym, lt, rt: n_sym,
+ * idx: one per word.
+ */
+EXPORT void sn_seam(Rng *r, const i32 *line_off, i32 n_lines, const i32 *left, const i32 *right, i32 n_sym, i32 draws,
+                    i32 *idx, i64 *counts, i32 *order, i64 *lt, i64 *rt, double *terms, i32 *terms_n, i64 *pairs_n) {
+    i32 cells = n_sym * n_sym;
+    for (i32 d = 0; d <= draws; d++) {
+        for (i32 k = 0; k < cells; k++)
+            counts[k] = 0;
+        for (i32 k = 0; k < n_sym; k++)
+            lt[k] = rt[k] = 0;
+        i32 no = 0;
+        i64 n = 0;
+        for (i32 l = 0; l < n_lines; l++) {
+            i32 a = line_off[l], b = line_off[l + 1];
+            for (i32 k = a; k < b; k++)
+                idx[k] = k;
+            if (d)
+                shuffle(r, idx + a, b - a);
+            for (i32 k = a; k + 1 < b; k++) {
+                i32 x = left[idx[k]], y = right[idx[k + 1]];
+                if (x < 0 || y < 0)
+                    continue;
+                i32 c = x * n_sym + y;
+                if (!counts[c])
+                    order[no++] = c;
+                counts[c] += 1;
+                n += 1;
+            }
+        }
+        pairs_n[d] = n;
+        terms_n[d] = n ? no : 0;
+        if (!n)
+            continue;
+        for (i32 k = 0; k < no; k++) {
+            lt[order[k] / n_sym] += counts[order[k]];
+            rt[order[k] % n_sym] += counts[order[k]];
+        }
+        double *t = terms + (i64)d * cells;
+        for (i32 k = 0; k < no; k++) {
+            i64 c = counts[order[k]];
+            i64 lr = lt[order[k] / n_sym] * rt[order[k] % n_sym];
+            t[k] = ((double)c / (double)n) * log2_of((double)(c * n) / (double)lr);
+        }
+    }
+}
+
+/* sieve_targets.gallows_after: (hit, n) for the lines (draw 0) and dealt draws times. */
+EXPORT void sn_gallows(Rng *r, const i32 *line_off, i32 n_lines, const u8 *before, const u8 *gallows, i32 draws, i32 *idx, i64 *out) {
+    for (i32 d = 0; d <= draws; d++) {
+        i64 hit = 0, n = 0;
+        for (i32 l = 0; l < n_lines; l++) {
+            i32 a = line_off[l], b = line_off[l + 1];
+            for (i32 k = a; k < b; k++)
+                idx[k] = k;
+            if (d)
+                shuffle(r, idx + a, b - a);
+            for (i32 k = a; k + 1 < b; k++)
+                if (before[idx[k]]) {
+                    n += 1;
+                    hit += gallows[idx[k + 1]];
+                }
+        }
+        out[2 * d] = hit;
+        out[2 * d + 1] = n;
+    }
+}
+
+/* sieve_targets.repeats: xx, aba of the words, and their sums over draws cumulative shuffles. */
+EXPORT void sn_repeats(Rng *r, const i32 *ids, i32 n, i32 draws, i32 *work, i64 *out) {
+    i64 xx = 0, aba = 0, nx = 0, na = 0;
+    for (i32 k = 0; k + 1 < n; k++)
+        xx += ids[k] == ids[k + 1];
+    for (i32 k = 0; k + 2 < n; k++)
+        aba += ids[k] == ids[k + 2];
+    for (i32 k = 0; k < n; k++)
+        work[k] = ids[k];
+    for (i32 d = 0; d < draws; d++) {
+        shuffle(r, work, n);
+        for (i32 k = 0; k + 1 < n; k++)
+            nx += work[k] == work[k + 1];
+        for (i32 k = 0; k + 2 < n; k++)
+            na += work[k] == work[k + 2];
+    }
+    out[0] = xx;
+    out[1] = aba;
+    out[2] = nx;
+    out[3] = na;
+}

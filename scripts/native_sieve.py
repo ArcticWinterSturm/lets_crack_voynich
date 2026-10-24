@@ -1,0 +1,694 @@
+"""
+The sieve's hot loops in native code (native_sieve.c through ctypes), optional and bit for bit the Python ones:
+sieve_axes.generate (the walk of a text with the scribe), sieve_targets.burn and the shuffling steps of
+sieve_targets.Lazy (M1, M2, M3a, M3y, M14). The random generator is CPython's own MT19937: the Python
+random.Random's state goes in (getstate), the C side draws exactly what random.py would draw (getrandbits,
+_randbelow, random, shuffle, choice, choices), the state comes back (setstate). So the texts, the measures and
+every later draw of the scan are the same numbers with or without the native code (test_native_sieve.py).
+
+Floating point: the C side does only IEEE + - * / built with -ffp-contract=off (no FMA on aarch64 either) and
+log2 through the pointer of libm's log2, the function math.log2 calls; sums of floats stay in Python (sum() of
+floats is compensated from Python 3.12 on, plain before). A self-test at load compares the native log2 with
+math.log2.
+
+The shared objects for x86_64 and aarch64 ride inside native_sieve_lib.py (base64, sha256; built by
+build_native_sieve.py), so they deploy with the scripts, loaded through a memfd as lamac_native. Anything
+wrong (VOYNICH_NATIVE=0, an unknown architecture, a hash that does not match, a stale build, ctypes or libm
+failing) leaves LIB None and the Python code runs: the same result, slower. `BACKEND` says which.
+
+Run from data/ (the identity check on this machine: native against Python on real cores, every text and every
+record of floors 2+3 compared; in the pool by try on each architecture):
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/native_sieve.py selfcheck --cores 6
+~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --hosts rpi5-16-compute-1 --timeout 3600 ../scripts/native_sieve.py selfcheck --cores 6
+"""
+
+from __future__ import annotations
+
+import os
+import sys
+import math
+import time
+import base64
+import ctypes
+import random
+import hashlib
+import argparse
+import platform
+from array import array
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+ABI = 1
+SOURCE = Path(__file__).resolve().with_name("native_sieve.c")
+TURNS = 17
+WORD_CAP = 16384
+BASES = ("none", "page", "line", "word", "letter", "prevword", "indicator", "autokey", "prevfirst")
+UNIT_KINDS = ("letter", "group", "syllable", "word")
+NULL_KINDS = ("inside", "word", "seamword")
+Q_MODES = ("none", "prefix_o_seam", "prefix_o_next", "y_to_qo")
+MARKERS = ("none", "line_first", "word_first", "word_last")
+TRIGGERS = ("char", "word", "line")
+
+P = ctypes.c_void_p
+I32 = ctypes.c_int32
+
+
+class Rng(ctypes.Structure):
+    _fields_ = [("mt", ctypes.c_uint32 * 624), ("index", I32)]  # noqa: RUF012
+
+
+class Walk(ctypes.Structure):
+    """The mirror of Walk in native_sieve.c, field for field."""
+
+    _fields_ = [  # noqa: RUF012
+        *((name, P) for name in (
+            "cell_start", "cell_pos", "piece_at", "quarter_of", "det_write", "piece_off", "piece_len", "piece_units",
+            "cell_place", "unit_place", "succ", "succ_len", "row_off", "row_len", "row_units", "sign_unit", "sign_place",
+            "key_cell", "letter_cell", "word_off", "word_len", "chars", "syl_off", "syl_start", "syl_len",
+            "src_off", "src_len", "src_units", "seam_off", "seam_word", "sw_off", "sw_len", "sw_units", "pool", "bench_of",
+            "shape", "page_lines")),
+        ("f", ctypes.c_double), ("errors", ctypes.c_double),
+        *((name, I32) for name in (
+            "n_cells", "n_lang_words", "n_src", "n_pool", "n_letters", "n_pages", "n_units",
+            "any", "in_q", "graph_on", "trigger", "base", "step", "skip", "every", "shift",
+            "unit_kind", "null_kind", "nullstate", "q_mode", "marker", "pseudo",
+            "u_e", "u_o", "u_y", "u_q", "u_k", "u_t", "u_p", "u_f")),
+        *((name, P) for name in ("tok_type", "type_off", "type_len", "type_syms", "hash")),
+        *((name, I32) for name in ("cap_tokens", "cap_types", "cap_syms", "hcap", "n_tokens", "n_types", "n_type_syms", "error")),
+        ("lost", ctypes.c_int64), ("done", ctypes.c_int64),
+        ("rng", Rng),
+    ]
+
+
+def load() -> tuple[ctypes.CDLL | None, str]:
+    """The library for this machine and the backend line, or None and why the Python code runs."""
+    if os.environ.get("VOYNICH_NATIVE", "1") == "0":
+        return None, "python (VOYNICH_NATIVE=0)"
+    try:
+        import native_sieve_lib as built
+
+        arch = {"arm64": "aarch64", "amd64": "x86_64"}.get(platform.machine().lower(), platform.machine().lower())
+        if SOURCE.exists() and hashlib.sha256(SOURCE.read_bytes()).hexdigest() != built.SOURCE_SHA256:
+            return None, "python (native_sieve.c changed since the build: run build_native_sieve.py)"
+        entry = built.LIBRARIES.get(arch)
+        if entry is None:
+            return None, f"python (no native build for {arch})"
+        blob = base64.b64decode(entry["data"])
+        if hashlib.sha256(blob).hexdigest() != entry["sha256"]:
+            return None, f"python (sha256 of the {arch} build does not match)"
+        fd = os.memfd_create("native_sieve")
+        os.write(fd, blob)
+        lib = ctypes.CDLL(f"/proc/self/fd/{fd}")
+        declare(lib)
+        if lib.sn_abi() != ABI or lib.sn_walk_size() != ctypes.sizeof(Walk):
+            return None, "python (native ABI does not match native_sieve.py)"
+        libm = ctypes.CDLL("libm.so.6")
+        lib.sn_set_log2(ctypes.cast(libm.log2, P).value)
+        rng = random.Random(5)
+        for _ in range(2000):
+            x = rng.randrange(1, 10**7) / rng.randrange(1, 10**7)
+            if lib.sn_log2(x) != math.log2(x):
+                return None, "python (libm log2 is not the log2 of math.log2)"
+        return lib, f"native ({arch}, lib {entry['sha256'][:12]})"
+    except Exception as e:  # noqa: BLE001  any failure of the optional backend means the Python code
+        return None, f"python (native load failed: {type(e).__name__}: {e})"
+
+
+def declare(lib: ctypes.CDLL) -> None:
+    lib.sn_abi.restype = I32
+    lib.sn_walk_size.restype = I32
+    lib.sn_set_log2.restype = None
+    lib.sn_set_log2.argtypes = [P]
+    lib.sn_log2.restype = ctypes.c_double
+    lib.sn_log2.argtypes = [ctypes.c_double]
+    lib.sn_walk.restype = None
+    lib.sn_walk.argtypes = [ctypes.POINTER(Walk)]
+    lib.sn_burn.restype = None
+    lib.sn_burn.argtypes = [ctypes.POINTER(Rng), P, I32]
+    lib.sn_seam.restype = None
+    lib.sn_seam.argtypes = [ctypes.POINTER(Rng), P, I32, P, P, I32, I32, P, P, P, P, P, P, P, P]
+    lib.sn_gallows.restype = None
+    lib.sn_gallows.argtypes = [ctypes.POINTER(Rng), P, I32, P, P, I32, P, P]
+    lib.sn_repeats.restype = None
+    lib.sn_repeats.argtypes = [ctypes.POINTER(Rng), P, I32, I32, P, P]
+
+
+LIB, BACKEND = load()
+# Switch for the identity check: both paths in one process.
+ACTIVE = LIB is not None
+
+
+def active() -> bool:
+    return ACTIVE
+
+
+def buffer_of(code: str, ctype, values) -> ctypes.Array:
+    a = array(code, values)
+    if not a:
+        a.append(0)
+    return (ctype * len(a)).from_buffer(a)
+
+
+def i32s(values) -> ctypes.Array:
+    return buffer_of("i", I32, values)
+
+
+def u8s(values) -> ctypes.Array:
+    return buffer_of("B", ctypes.c_uint8, values)
+
+
+RNG_BYTES = ctypes.sizeof(Rng)
+assert RNG_BYTES == 625 * 4
+
+
+def put_rng(state: tuple, r: Rng) -> None:
+    """random.Random.getstate()[1] is the 624 words and the index: Rng's layout."""
+    ctypes.memmove(ctypes.addressof(r), array("I", state[1]).tobytes(), RNG_BYTES)
+
+
+def take_rng(rng: random.Random, state: tuple, r: Rng) -> None:
+    internal = array("I")
+    internal.frombytes(ctypes.string_at(ctypes.addressof(r), RNG_BYTES))
+    rng.setstate((state[0], tuple(internal), state[2]))
+
+
+# ------------------------------------------------------------------------------------------------ vocabulary
+
+VOCAB: list[str] = []
+VOCAB_ID: dict[str, int] = {}
+
+
+def uid(unit: str) -> int:
+    i = VOCAB_ID.get(unit)
+    if i is None:
+        i = VOCAB_ID[unit] = len(VOCAB)
+        VOCAB.append(unit)
+    return i
+
+
+def uids(units) -> list[int]:
+    return [uid(u) for u in units]
+
+
+_UNIT_TABLES: dict = {}
+
+
+def unit_tables() -> dict:
+    """Per vocabulary size: the bench symbol of every unit (sieve_targets.BENCH_LETTERS), -1 if none."""
+    import sieve_targets as st
+
+    n = len(VOCAB)
+    if _UNIT_TABLES.get("n") != n:
+        bench = {u: uid(b) for u, b in st.BENCH_LETTERS.items()}
+        n = len(VOCAB)
+        _UNIT_TABLES.clear()
+        _UNIT_TABLES.update(n=n, bench_of=i32s(bench.get(VOCAB[i], -1) for i in range(n)))
+    return _UNIT_TABLES
+
+
+_SOURCES: dict = {}
+
+
+def sources() -> dict:
+    """The foreign source words and the seam words (sieve_grammar.foreign_source, seam_source) as unit arrays."""
+    import sieve_grammar as sg
+
+    of = _SOURCES.get("of")
+    if of is None or of[0] is not sg.foreign_source() or of[1] is not sg.seam_source():
+        import sieve_targets as st
+
+        _SOURCES.clear()
+        _SEAM_INDEX.clear()
+        src = sg.foreign_source()
+        off, lens, units = [], [], []
+        for w in src:
+            off.append(len(units))
+            lens.append(len(w))
+            units.extend(uids(w))
+        seams = sg.seam_source()
+        sw_off, sw_len, sw_units, by_sym = [], [], [], {}
+        for last, words in seams.items():
+            ids = []
+            for w in words:
+                ids.append(len(sw_off))
+                sw_off.append(len(sw_units))
+                sw_len.append(len(w))
+                sw_units.extend(uids(w))
+            by_sym[uid(last)] = ids
+        for b in st.BENCH_LETTERS.values():
+            uid(b)
+        import sieve_axes as sx
+
+        pool = uids(sx.unit_pool())
+        _SOURCES.update(of=(src, seams), src_off=i32s(off), src_len=i32s(lens), src_units=i32s(units), n_src=len(src), by_sym=by_sym,
+                        sw_off=i32s(sw_off), sw_len=i32s(sw_len), sw_units=i32s(sw_units), pool=i32s(pool), n_pool=len(pool))
+    return _SOURCES
+
+
+_SEAM_INDEX: dict = {}
+
+
+def seam_index() -> tuple:
+    """seam_off over the whole vocabulary (it grows), seam_word."""
+    n = len(VOCAB)
+    if _SEAM_INDEX.get("n") != n:
+        by_sym = sources()["by_sym"]
+        off, words = [0], []
+        for s in range(n):
+            words.extend(by_sym.get(s, ()))
+            off.append(len(words))
+        _SEAM_INDEX.clear()
+        _SEAM_INDEX.update(n=n, off=i32s(off), words=i32s(words))
+    return _SEAM_INDEX["off"], _SEAM_INDEX["words"]
+
+
+_GROUPS: dict = {}
+
+
+def group_tables(group: str) -> dict:
+    """The language's words as char ids, their syllables, the key's letters in key_of's order."""
+    import sieve_grammar as sg
+
+    words = sg.language_words(group)
+    if group not in _GROUPS or _GROUPS[group]["words"] is not words:
+        from collections import Counter
+
+        letters = [c for c, _ in Counter("".join(words[:20000])).most_common()]
+        char_id: dict[str, int] = {c: i for i, c in enumerate(letters)}
+        off, lens, chars, syl_off, syl_start, syl_len = [], [], [], [], [], []
+        for w in words:
+            off.append(len(chars))
+            lens.append(len(w))
+            chars.extend(char_id.setdefault(c, len(char_id)) for c in w)
+            syl_off.append(len(syl_start))
+            for m in sg.SYLLABLE.finditer(w):
+                syl_start.append(m.start())
+                syl_len.append(m.end() - m.start())
+        syl_off.append(len(syl_start))
+        _GROUPS[group] = {"words": words, "letters": letters, "char_id": char_id, "n": len(words), "word_off": i32s(off), "word_len": i32s(lens), "chars": i32s(chars),
+                          "syl_off": i32s(syl_off), "syl_start": i32s(syl_start), "syl_len": i32s(syl_len)}
+    return _GROUPS[group]
+
+
+def machine_tables(device, core) -> dict:
+    """What the walk needs of the device and the core, cached on the device by the core's cell rule and automaton."""
+    import sieve_axes as sx
+    import sieve_grammar as sg
+
+    cache = device.__dict__.setdefault("_native", {})
+    automaton = core.graph != "none"
+    out_q = automaton and core.control in ("output", "both")
+    in_q = automaton and core.control in ("input", "both")
+    key = (core.cell, core.graph, core.control)
+    if key in cache:
+        return cache[key]
+    positions = [p for ps in device.cells for p in ps]
+    pos_id = {p: i for i, p in enumerate(positions)}
+    pieces: dict[tuple, int] = {}
+    piece_off, piece_len, piece_units = [], [], []
+
+    def piece_id(piece) -> int:
+        if not piece:
+            return -1
+        if piece not in pieces:
+            pieces[piece] = len(pieces)
+            piece_off.append(len(piece_units))
+            piece_len.append(len(piece))
+            piece_units.extend(uids(piece))
+        return pieces[piece]
+
+    cell_start = [0]
+    for ps in device.cells:
+        cell_start.append(cell_start[-1] + len(ps))
+    piece_at = [piece_id(device.piece(p, t, q if out_q else None)) for p in positions for t in range(TURNS) for q in range(4)]
+    quarter_of = [device.quarter_of(p, t) for p in positions for t in range(TURNS)]
+    det = [piece_id(device.write(c, t, q, core, None)) for c in range(len(device.cells)) for t in range(TURNS) for q in range(4)] if core.cell != "any" else []
+    graph = sx.GRAPHS[core.graph]
+    succ, succ_len = [], []
+    for q in range(4):
+        nxt = graph[q] if graph is not None else (0,)
+        succ.extend([*nxt, *[0] * (4 - len(nxt))])
+        succ_len.append(len(nxt))
+    row_off, row_len, row_units = [], [], []
+    for place in range(TURNS):
+        units = sx.row_sign(place)
+        row_off.append(len(row_units))
+        row_len.append(len(units))
+        row_units.extend(uids(units))
+    out = {
+        "cell_start": i32s(cell_start), "cell_pos": i32s(pos_id[p] for ps in device.cells for p in ps), "piece_at": i32s(piece_at),
+        "quarter_of": i32s(quarter_of), "det_write": i32s(det), "piece_off": i32s(piece_off), "piece_len": i32s(piece_len),
+        "piece_units": i32s(piece_units), "cell_place": i32s(device.cell_place), "succ": i32s(succ), "succ_len": i32s(succ_len),
+        "row_off": i32s(row_off), "row_len": i32s(row_len), "row_units": i32s(row_units),
+        "sign_unit": i32s(uids(sg.ROW_SIGNS)), "sign_place": i32s(sg.row_place(s) for s in sg.ROW_SIGNS),
+        "places": dict(device.places), "n_cells": len(device.cells), "any": core.cell == "any", "in_q": in_q, "graph_on": automaton,
+        "max_cell": max(len(ps) for ps in device.cells),
+    }
+    if len(cache) > 32:
+        cache.clear()
+    cache[key] = out
+    return out
+
+
+_SHAPES: dict = {}
+
+
+def shape_tables(hand: str) -> tuple:
+    """Cached by the shape object sieve_axes.shape returns (a test may put another one there)."""
+    import sieve_axes as sx
+
+    pages = sx.shape(hand)
+    got = _SHAPES.get(hand)
+    if got is None or got[0] is not pages:
+        lines = [n for page in pages for n in page]
+        got = _SHAPES[hand] = (pages, i32s(lines), i32s(len(page) for page in pages), sum(lines))
+    return got
+
+
+_BUFFERS: dict = {}
+
+
+def buffers(tokens: int) -> dict:
+    b = _BUFFERS.get("b")
+    if b is None or b["tokens"] < tokens:
+        hcap = 1
+        while hcap < 2 * tokens:
+            hcap *= 2
+        b = {"tokens": tokens, "tok_type": (I32 * tokens)(), "type_off": (I32 * tokens)(), "type_len": (I32 * tokens)(),
+             "type_syms": (I32 * (tokens * 64))(), "hash": (I32 * hcap)(), "hcap": hcap, "cap_syms": tokens * 64}
+        _BUFFERS["b"] = b
+    return b
+
+
+def generate(device, core, scribe, group: str, f: float, rng: random.Random, hand: str, errors: float) -> tuple[list, float] | None:
+    """
+    sieve_axes.generate natively; None when this core cannot run natively (then the caller walks in Python, the
+    same text). key_of runs here in Python on rng, the rest of the walk in C on rng's state.
+    """
+    import sieve_axes as sx
+    import sieve_grammar as sg
+
+    m = machine_tables(device, core)
+    if m["max_cell"] > 64:
+        return None
+    g = group_tables(group)
+    src = sources()
+    cells = list(range(m["n_cells"]))
+    rng.shuffle(cells)
+    key = {c: cells[i] if i < len(cells) else rng.choice(cells) for i, c in enumerate(g["letters"])}
+    pages_shape, lines, page_lines, tokens = shape_tables(hand)
+    base, kind, every, spec = sx.driver_parts(core.driver)
+    for u in ("e", "o", "y", "q", "k", "t", "p", "f", *m["places"]):
+        uid(u)
+    ut = unit_tables()
+    seam_off, seam_word = seam_index()
+    unit_place = [-1] * len(VOCAB)
+    for u, place in m["places"].items():
+        unit_place[VOCAB_ID[u]] = place
+    if ut["n"] != len(VOCAB):
+        raise RuntimeError("native_sieve: the vocabulary grew while the tables were built")
+    key_cell = [-1] * len(g["char_id"])
+    for c, cell in key.items():
+        key_cell[g["char_id"][c]] = cell
+    b = buffers(tokens)
+    keep = {"key_cell": i32s(key_cell), "letter_cell": i32s(key[c] for c in key), "unit_place": i32s(unit_place)}
+    w = Walk()
+    for name in ("cell_start", "cell_pos", "piece_at", "quarter_of", "det_write", "piece_off", "piece_len", "piece_units", "cell_place",
+                 "succ", "succ_len", "row_off", "row_len", "row_units", "sign_unit", "sign_place"):
+        setattr(w, name, ctypes.addressof(m[name]))
+    for name in ("word_off", "word_len", "chars", "syl_off", "syl_start", "syl_len"):
+        setattr(w, name, ctypes.addressof(g[name]))
+    for name in ("src_off", "src_len", "src_units", "sw_off", "sw_len", "sw_units", "pool"):
+        setattr(w, name, ctypes.addressof(src[name]))
+    for name, a in keep.items():
+        setattr(w, name, ctypes.addressof(a))
+    w.seam_off, w.seam_word, w.bench_of = ctypes.addressof(seam_off), ctypes.addressof(seam_word), ctypes.addressof(ut["bench_of"])
+    w.shape, w.page_lines = ctypes.addressof(lines), ctypes.addressof(page_lines)
+    w.f, w.errors = f, errors
+    w.n_cells, w.n_lang_words, w.n_src, w.n_pool, w.n_letters, w.n_pages, w.n_units = m["n_cells"], g["n"], src["n_src"], src["n_pool"], len(key), len(pages_shape), len(VOCAB)
+    w.any, w.in_q, w.graph_on, w.trigger = m["any"], m["in_q"], m["graph_on"], TRIGGERS.index(core.trigger)
+    w.base, w.step, w.skip, w.every = BASES.index(base), core.step, ("", "w", "p").index(kind), every or 1
+    w.shift = sx.shift_of(spec, core.step) if kind else 0
+    w.unit_kind, w.null_kind, w.nullstate = UNIT_KINDS.index(scribe.unit), NULL_KINDS.index(scribe.null), ("update", "skip").index(scribe.nullstate)
+    w.q_mode, w.marker, w.pseudo = Q_MODES.index(scribe.q), MARKERS.index(scribe.marker), scribe.marker_mode == "pseudorandom"
+    w.u_e, w.u_o, w.u_y, w.u_q, w.u_k, w.u_t, w.u_p, w.u_f = (VOCAB_ID[u] for u in ("e", "o", "y", "q", "k", "t", "p", "f"))
+    for name in ("tok_type", "type_off", "type_len", "type_syms", "hash"):
+        setattr(w, name, ctypes.addressof(b[name]))
+    w.cap_tokens, w.cap_types, w.cap_syms, w.hcap = tokens, tokens, b["cap_syms"], b["hcap"]
+    state = rng.getstate()
+    put_rng(state, w.rng)
+    LIB.sn_walk(ctypes.byref(w))
+    if w.error:
+        raise RuntimeError(f"native_sieve walk: error {w.error} for {core} / {scribe}")
+    take_rng(rng, state, w.rng)
+    syms = b["type_syms"][: w.n_type_syms]
+    offs, lens = b["type_off"][: w.n_types], b["type_len"][: w.n_types]
+    vocab = VOCAB
+    types = [tuple([vocab[s] for s in syms[o : o + n]]) for o, n in zip(offs, lens)]
+    toks = b["tok_type"][: w.n_tokens]
+    pages, at = Pages(), 0
+    for page in pages_shape:
+        out = []
+        for n in page:
+            out.append([types[t] for t in toks[at : at + n]])
+            at += n
+        pages.append(out)
+    pages.native = (types, toks)
+    if sg.STEPS != TURNS:
+        raise ValueError("native_sieve assumes 17 turns")
+    return pages, (w.lost / w.done if w.done else 0.0)
+
+
+# ------------------------------------------------------------------------------------------------ measures
+
+
+def burn(rng: random.Random, lengths) -> None:
+    lengths = list(lengths)
+    if not lengths:
+        return
+    state = rng.getstate()
+    r = Rng()
+    put_rng(state, r)
+    held = i32s(lengths)
+    LIB.sn_burn(ctypes.byref(r), ctypes.addressof(held), len(lengths))
+    take_rng(rng, state, r)
+
+
+class Pages(list):
+    """The pages of a native text; .native = (word types, the type of every word in order)."""
+
+    native: tuple
+
+
+class Text:
+    """
+    The arrays of a text (Lazy's lines) the native measures read, built once per Lazy: per word type, then per
+    word through the type of every word (a native text knows them, a Python one is typed here).
+    """
+
+    def __init__(self, pages, lines) -> None:
+        import sieve_targets as st
+
+        off = [0]
+        for line in lines:
+            off.append(off[-1] + len(line))
+        native = getattr(pages, "native", None)
+        if native is None:
+            ids: dict = {}
+            toks = [ids.setdefault(w, len(ids)) for line in lines for w in line]
+            types = list(ids)
+        else:
+            types, toks = native
+        self.n_lines, self.n = len(lines), len(toks)
+        self.line_off = i32s(off)
+        gal = st.GALLOWS_SYMBOLS
+        first = [uid(w[0]) for w in types]
+        last = [uid(w[-1]) for w in types]
+        second = [uid(w[1]) if len(w) > 1 else -1 for w in types]
+        has = [any(x in gal for x in w) for w in types]
+        is_l = [w[-1] == "l" for w in types]
+        is_y = [w[-1] == "y" for w in types]
+        self.first = i32s([first[t] for t in toks])
+        self.last = i32s([last[t] for t in toks])
+        self.second = i32s([second[t] for t in toks])
+        self.ids = i32s(toks)
+        self.gallows = u8s([has[t] for t in toks])
+        self.after_l = u8s([is_l[t] for t in toks])
+        self.after_y = u8s([is_y[t] for t in toks])
+        self.idx = (I32 * max(1, self.n))()
+
+
+def text_of(lazy) -> Text:
+    t = lazy.__dict__.get("_native")
+    if t is None:
+        t = lazy._native = Text(lazy.pages, lazy.lines)
+    return t
+
+
+def seam(t: Text, right: str, rng: random.Random, deals: int) -> float:
+    """sieve_targets.seam_above_null with left = the last symbol, right = the first or the second symbol."""
+    import statistics
+
+    n_sym = len(VOCAB)
+    cells = n_sym * n_sym
+    counts, order = (ctypes.c_int64 * cells)(), (I32 * cells)()
+    lt, rt = (ctypes.c_int64 * n_sym)(), (ctypes.c_int64 * n_sym)()
+    terms = (ctypes.c_double * (cells * (deals + 1)))()
+    terms_n, pairs_n = (I32 * (deals + 1))(), (ctypes.c_int64 * (deals + 1))()
+    state = rng.getstate()
+    r = Rng()
+    put_rng(state, r)
+    LIB.sn_seam(ctypes.byref(r), ctypes.addressof(t.line_off), t.n_lines, ctypes.addressof(t.last), ctypes.addressof(t.first if right == "first" else t.second),
+                n_sym, deals, ctypes.addressof(t.idx), ctypes.addressof(counts), ctypes.addressof(order), ctypes.addressof(lt), ctypes.addressof(rt),
+                ctypes.addressof(terms), ctypes.addressof(terms_n), ctypes.addressof(pairs_n))
+    take_rng(rng, state, r)
+    mi = [sum(terms[d * cells : d * cells + terms_n[d]]) if pairs_n[d] else 0.0 for d in range(deals + 1)]
+    return mi[0] - statistics.fmean(mi[1:])
+
+
+def gallows_after(t: Text, last: str, rng: random.Random, deals: int) -> float:
+    """sieve_targets.gallows_after with before = the last symbol is `last` (l or y)."""
+    import statistics
+
+    out = (ctypes.c_int64 * (2 * (deals + 1)))()
+    state = rng.getstate()
+    r = Rng()
+    put_rng(state, r)
+    LIB.sn_gallows(ctypes.byref(r), ctypes.addressof(t.line_off), t.n_lines, ctypes.addressof(t.after_l if last == "l" else t.after_y),
+                   ctypes.addressof(t.gallows), deals, ctypes.addressof(t.idx), ctypes.addressof(out))
+    take_rng(rng, state, r)
+    shares = [out[2 * d] / out[2 * d + 1] if out[2 * d + 1] else float("nan") for d in range(deals + 1)]
+    null = statistics.fmean(shares[1:])
+    return shares[0] / null if null else float("nan")
+
+
+def repeats(t: Text, rng: random.Random, deals: int) -> tuple[float, float]:
+    """sieve_targets.repeats."""
+    out = (ctypes.c_int64 * 4)()
+    work = (I32 * max(1, t.n))()
+    state = rng.getstate()
+    r = Rng()
+    put_rng(state, r)
+    LIB.sn_repeats(ctypes.byref(r), ctypes.addressof(t.ids), t.n, deals, ctypes.addressof(work), ctypes.addressof(out))
+    take_rng(rng, state, r)
+    xx, aba, nx, na = out
+    return xx / (nx / deals) if nx else float("nan"), aba / (na / deals) if na else float("nan")
+
+
+def lazy_step(lazy, step: str, rng: random.Random) -> bool:
+    """One step of sieve_targets.Lazy.measure natively: True when done (values set), False for the Python code."""
+    import sieve_targets as st
+
+    if not ACTIVE or step not in ("M1", "M2", "M3a", "M3y", "M14"):
+        return False
+    t = text_of(lazy)
+    out = lazy.values
+    if step == "M1":
+        out["M1"] = seam(t, "first", rng, st.DEALS)
+    elif step == "M2":
+        m1 = out["M1"]
+        out["M2"] = seam(t, "second", rng, st.DEALS) / m1 if m1 > 0.005 else float("nan")
+    elif step == "M3a":
+        out["M3a"] = gallows_after(t, "l", rng, st.DEALS)
+    elif step == "M3y":
+        out["M3y"] = gallows_after(t, "y", rng, st.DEALS)
+    else:
+        out["M14"], out["M14b"] = repeats(t, rng, st.DEALS)
+    return True
+
+
+# ------------------------------------------------------------------------------------------------ selfcheck
+
+
+def same(a, b) -> bool:
+    """Equal, with nan equal to nan (the measures give nan for an empty statistic)."""
+    if isinstance(a, float) and isinstance(b, float):
+        return a == b or (a != a and b != b)
+    if isinstance(a, dict) and isinstance(b, dict):
+        return a.keys() == b.keys() and all(same(a[k], b[k]) for k in a)
+    if isinstance(a, (list, tuple)) and isinstance(b, (list, tuple)):
+        return len(a) == len(b) and all(same(x, y) for x, y in zip(a, b))
+    return a == b
+
+
+def selfcheck(args: argparse.Namespace) -> None:
+    """
+    Native against Python on this machine: for real cores (sieve_pool l2x, every cell rule, automaton and driver
+    family), texts of several scribes, languages and F compared word for word with the rng state after them, the
+    measures of Lazy in the scan order with the rng after each, and the record of floors 2+3 of one hand.
+    """
+    global ACTIVE
+    import sieve_pool as sp
+    import sieve_axes as sx
+    import sieve_targets as st
+
+    print(f"backend: {BACKEND}; python {platform.python_version()}, {platform.machine()}", flush=True)
+    if LIB is None:
+        raise SystemExit("no native library here: nothing to compare")
+    space = sp.Space("l2x")
+    pick = random.Random(args.seed)
+    kept = sp.kept_conditions()
+    want = set(kept) | {"M1"}
+    texts = records = 0
+    t_py = t_nat = 0.0
+    for c in range(args.cores):
+        index = pick.randrange(space.size)
+        core = space.core_at(index)
+        device = sp.device_of(core.program)
+        for s in range(args.scribes):
+            scribe = sx.SCRIBES[pick.randrange(len(sx.SCRIBES))]
+            group = sx.sg.LANGUAGES[pick.randrange(len(sx.sg.LANGUAGES))]
+            f = sx.AXIS_F[pick.randrange(len(sx.AXIS_F))]
+            hand = sx.HANDS[pick.randrange(3)]
+            seed = pick.randrange(2**31)
+            got = {}
+            for mode in (False, True):
+                ACTIVE = mode
+                r = random.Random(seed)
+                t0 = time.perf_counter()
+                pages, lost = sx.generate(device, core, scribe, group, f, r, hand)
+                lazy = st.Lazy(pages, r, want)
+                vals = {}
+                for code in sp.FLOORS23_ORDER[hand]:
+                    if code in want:
+                        vals[code] = lazy.value(code)
+                vals["M1"] = lazy.value("M1")
+                lazy.finish()
+                dt = time.perf_counter() - t0
+                if mode:
+                    t_nat += dt
+                else:
+                    t_py += dt
+                got[mode] = (pages, lost, vals, r.getstate())
+            texts += 1
+            if not same(got[False][:3], got[True][:3]) or got[False][3] != got[True][3]:
+                raise SystemExit(f"DIFFER: core {index} {core} / {scribe} / {group} F {f} hand {hand} seed {seed}")
+        hand = sx.HANDS[c % 3]
+        scribe = sp.scribes_for(index)[0]
+        recs = {}
+        for mode in (False, True):
+            ACTIVE = mode
+            recs[mode] = sp.floors23_m1(device, core, scribe, hand, kept, random.Random(f"{index}/{hand}/{scribe}"))
+        records += 1
+        if not same(recs[False], recs[True]):
+            raise SystemExit(f"DIFFER floors 2+3: core {index} {core} / {scribe} hand {hand}: {recs[False]} vs {recs[True]}")
+        print(f"core {c + 1}/{args.cores} {core}: {args.scribes} texts and floors 2+3 of hand {hand} ({recs[True]['texts']} texts) the same", flush=True)
+    ACTIVE = LIB is not None
+    print(f"selfcheck passed: {texts} texts with their measures and rng, {records} records of floors 2+3, bit for bit; "
+          f"text + measures {t_py / texts:.3f} s python, {t_nat / texts:.3f} s native (x{t_py / max(t_nat, 1e-9):.1f})")
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = p.add_subparsers(dest="command", required=True)
+    c = sub.add_parser("selfcheck")
+    c.add_argument("--cores", type=int, default=6)
+    c.add_argument("--scribes", type=int, default=4)
+    c.add_argument("--seed", type=int, default=24)
+    args = p.parse_args()
+    selfcheck(args)
+
+
+if __name__ == "__main__":
+    main()

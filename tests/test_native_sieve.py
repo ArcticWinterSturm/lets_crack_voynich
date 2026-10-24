@@ -1,0 +1,83 @@
+import os
+import sys
+import random
+import hashlib
+import subprocess
+from pathlib import Path
+
+import pytest
+
+import native_sieve
+import native_sieve_lib
+
+needs_native = pytest.mark.skipif(native_sieve.LIB is None, reason=native_sieve.BACKEND)
+SCRIPTS = Path(native_sieve.__file__).parent
+DATA = SCRIPTS.parent / "data"
+
+
+def test_the_build_is_of_the_current_source():
+    assert hashlib.sha256(native_sieve.SOURCE.read_bytes()).hexdigest() == native_sieve_lib.SOURCE_SHA256
+    assert set(native_sieve_lib.LIBRARIES) == {"aarch64", "x86_64"}
+
+
+def test_voynich_native_0_forces_python():
+    code = "import native_sieve; print(native_sieve.LIB is None, native_sieve.BACKEND)"
+    out = subprocess.run([sys.executable, "-c", code], cwd=SCRIPTS, env=dict(os.environ, VOYNICH_NATIVE="0"), capture_output=True, text=True, check=True).stdout
+    assert out.strip() == "True python (VOYNICH_NATIVE=0)"
+
+
+def test_a_stale_source_or_a_bad_hash_falls_back_to_python(monkeypatch, tmp_path):
+    monkeypatch.delenv("VOYNICH_NATIVE", raising=False)
+    changed = tmp_path / "native_sieve.c"
+    changed.write_text("/* not the source of the build */")
+    monkeypatch.setattr(native_sieve, "SOURCE", changed)
+    lib, backend = native_sieve.load()
+    assert lib is None and "changed since the build" in backend
+
+    monkeypatch.setattr(native_sieve, "SOURCE", tmp_path / "missing.c")
+    tampered = {arch: dict(entry, sha256="0" * 64) for arch, entry in native_sieve_lib.LIBRARIES.items()}
+    monkeypatch.setattr(native_sieve_lib, "LIBRARIES", tampered)
+    lib, backend = native_sieve.load()
+    assert lib is None and "does not match" in backend
+
+
+@needs_native
+def test_the_generator_is_cpythons():
+    r = random.Random(11)
+    for n in (1, 2, 3, 17, 100, 2**31 - 1, 2**32 - 1):
+        expected = random.Random()
+        expected.setstate(r.getstate())
+        lengths = [n % 50 + 1, 7, 1, 0]
+        for length in lengths:
+            for m in range(length, 1, -1):
+                expected._randbelow(m)
+        native_sieve.burn(r, lengths)
+        assert r.getstate() == expected.getstate()
+
+
+@needs_native
+def test_a_text_and_its_measures_are_the_pythons(monkeypatch):
+    import sieve_pool as sp
+    import sieve_axes as sx
+    import sieve_targets as st
+
+    monkeypatch.chdir(DATA)
+    space = sp.Space("l2x")
+    kept = sp.kept_conditions()
+    pick = random.Random(3)
+    for _ in range(2):
+        core = space.core_at(pick.randrange(space.size))
+        device = sp.device_of(core.program)
+        scribe = sx.SCRIBES[pick.randrange(len(sx.SCRIBES))]
+        group = sx.sg.LANGUAGES[pick.randrange(9)]
+        got = []
+        for active in (False, True):
+            monkeypatch.setattr(native_sieve, "ACTIVE", active)
+            r = random.Random(9)
+            pages, lost = sx.generate(device, core, scribe, group, 0.32, r, "1")
+            lazy = st.Lazy(pages, r, set(kept) | {"M1"})
+            values = {c: lazy.value(c) for c in ("M27h", "M14b", "M3y", "M2", "M1", "M3a")}
+            lazy.finish()
+            got.append((pages, lost, values, r.getstate()))
+        assert native_sieve.same(got[0][:3], got[1][:3]), str(core)
+        assert got[0][3] == got[1][3]

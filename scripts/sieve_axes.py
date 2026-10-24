@@ -72,6 +72,7 @@ import lamac_kolo as kolo  # noqa: E402
 import sieve_grammar as sg  # noqa: E402
 import sieve_targets as st  # noqa: E402
 import sieve_data  # noqa: E402
+import native_sieve  # noqa: E402
 
 Word = tuple[str, ...]
 Pos = tuple[int, int]
@@ -725,6 +726,10 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
 
 def generate(device: Device, core: Core, scribe: Scribe, group: str, f: float, rng: random.Random, hand: str, errors: float = ERRORS) -> tuple[list, float]:
     """One text of the machine with the scribe, in the shape of the hand: pages of lines of coarse words."""
+    if native_sieve.active():
+        native = native_sieve.generate(device, core, scribe, group, f, rng, hand, errors)
+        if native is not None:
+            return native
     pages: list = []
     page: list = []
     line: list = []
