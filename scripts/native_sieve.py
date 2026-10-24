@@ -1,7 +1,8 @@
 """
 The sieve's hot loops in native code (native_sieve.c through ctypes), optional and bit for bit the Python ones:
 sieve_axes.generate (the walk of a text with the scribe), sieve_axes.readback without a twin (the reader's walk
-and Reader.ambiguous), sieve_targets.burn, the steps M1, M2, M3a, M3y, M9e, M9a, M14 of sieve_targets.Lazy, and
+and Reader.ambiguous; measure 3 also the reader with the language, sieve_lmreader.lmcer_errors, sn_lmcer: the
+trigram's logp table comes from Python, the C side only adds in Python's order), sieve_targets.burn, the steps M1, M2, M3a, M3y, M9e, M9a, M14 of sieve_targets.Lazy, and
 M11, M27 on word ids. The random generator is CPython's own MT19937: the Python
 random.Random's state goes in (getstate), the C side draws exactly what random.py would draw (getrandbits,
 _randbelow, random, shuffle, choice, choices), the state comes back (setstate). So the texts, the measures and
@@ -40,7 +41,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-ABI = 2
+ABI = 3
 SOURCE = Path(__file__).resolve().with_name("native_sieve.c")
 TURNS = 17
 WORD_CAP = 16384
@@ -90,14 +91,21 @@ class Read(ctypes.Structure):
         *((name, I32) for name in ("cap_units", "cap_letters", "cap_words", "n_words", "n_units", "n_letters", "error")),
         ("amb", ctypes.c_int64), ("wrong", ctypes.c_int64),
         *((name, P) for name in ("book_n", "book_piece", "book_mask", "book_done")),
+        ("line_end", P), ("cap_lines", I32), ("n_lines", I32),
     ]
+
+
+class Lm(ctypes.Structure):
+    """The mirror of Lm in native_sieve.c: the trigram of the reader with the language (sieve_lmreader)."""
+
+    _fields_ = [("table", P), ("rank_of", P), ("flat", ctypes.c_double), ("v", I32), ("error", I32), ("errors", ctypes.c_int64)]  # noqa: RUF012
 
 
 BOOK_CAP = 512
 # The architectures whose build passed `selfcheck` on a machine of the pool; another one runs the Python code
 # until it does (selfcheck --force loads it there for the check). aarch64 passed on rpi5-16-compute-1 on 24 Oct
-# 2026 for ABI 1; ABI 2 (readback on letters, neutral nulls) is not verified there yet.
-VERIFIED = ("x86_64", "aarch64")
+# 2026 for ABI 1 and 2; ABI 3 (the reader with the language, sn_lmcer) is not verified there yet.
+VERIFIED = ("x86_64",)
 
 
 def load(force: bool = False) -> tuple[ctypes.CDLL | None, str]:
@@ -151,6 +159,8 @@ def declare(lib: ctypes.CDLL) -> None:
     lib.sn_walk.argtypes = [ctypes.POINTER(Walk)]
     lib.sn_readback.restype = None
     lib.sn_readback.argtypes = [ctypes.POINTER(Walk), ctypes.POINTER(Read)]
+    lib.sn_lmcer.restype = None
+    lib.sn_lmcer.argtypes = [ctypes.POINTER(Walk), ctypes.POINTER(Read), ctypes.POINTER(Lm)]
     lib.sn_burn.restype = None
     lib.sn_burn.argtypes = [ctypes.POINTER(Rng), P, I32]
     lib.sn_seam.restype = None
@@ -430,11 +440,15 @@ def prepare(device, core, scribe, group: str, f: float, errors: float, rng: rand
     m = machine_tables(device, core)
     if m["max_cell"] > 64:
         return None
-    g = group_tables(group, sg.alphabet_name(core.alphabet, m["n_cells"]))
+    alphabet = sg.alphabet_name(core.alphabet, m["n_cells"])
+    g = group_tables(group, alphabet)
     src = sources()
-    cells = list(range(m["n_cells"]))
-    rng.shuffle(cells)
-    key = {c: cells[i] if i < len(cells) else rng.choice(cells) for i, c in enumerate(g["letters"])}
+    if core.key == "drawn":
+        cells = list(range(m["n_cells"]))
+        rng.shuffle(cells)
+        key = {c: cells[i] if i < len(cells) else rng.choice(cells) for i, c in enumerate(g["letters"])}
+    else:
+        key = sx.key_for(device, core, group, rng, alphabet)
     pages_shape, lines, page_lines, tokens, _ = shape
     base, kind, every, spec = sx.driver_parts(core.driver)
     for u in ("e", "o", "y", "q", "k", "t", "p", "f", *m["places"]):
@@ -521,21 +535,44 @@ def generate(device, core, scribe, group: str, f: float, rng: random.Random, han
 _READ: dict = {}
 
 
-def read_buffers(words: int) -> tuple[Read, list]:
-    got = _READ.get(words)
+def read_buffers(words: int, lines: int) -> tuple[Read, list]:
+    got = _READ.get((words, lines))
     if got is None:
         letters, units = words * 64, words * 256
         keep = [(I32 * units)(), (I32 * (words + 1))(), (I32 * (words + 1))(), *((I32 * letters)() for _ in range(5)),
-                (I32 * (TURNS * 4))(), (I32 * (TURNS * 4 * BOOK_CAP))(), (ctypes.c_uint64 * (TURNS * 4 * BOOK_CAP))(), (I32 * (TURNS * 4))()]
+                (I32 * (TURNS * 4))(), (I32 * (TURNS * 4 * BOOK_CAP))(), (ctypes.c_uint64 * (TURNS * 4 * BOOK_CAP))(), (I32 * (TURNS * 4))(), (I32 * max(1, lines))()]
         r = Read()
-        for name, a in zip(("units", "word_off", "word_cut", "cut_cell", "cut_len", "cut_letter", "ctx_turn", "ctx_q", "book_n", "book_piece", "book_mask", "book_done"), keep):
+        for name, a in zip(("units", "word_off", "word_cut", "cut_cell", "cut_len", "cut_letter", "ctx_turn", "ctx_q", "book_n", "book_piece", "book_mask", "book_done", "line_end"), keep):
             setattr(r, name, ctypes.addressof(a))
-        r.cap_units, r.cap_letters, r.cap_words = units, letters, words
-        got = _READ[words] = (r, keep)
+        r.cap_units, r.cap_letters, r.cap_words, r.cap_lines = units, letters, words, max(1, lines)
+        got = _READ[words, lines] = (r, keep)
     return got
 
 
-def readback(device, core, group: str, seed: int, pages: int) -> dict | None:
+_LM: dict = {}
+
+
+def lm_tables(group: str, alphabet: str, char_id: dict[str, int]) -> tuple[Lm, list]:
+    """The trigram of the language for sn_lmcer: its logp table by rank and the walk's char ids mapped to ranks."""
+    import sieve_lmreader as lmr
+
+    lm = lmr.trigram(group, alphabet)
+    key = (group, alphabet, len(char_id))
+    got = _LM.get(key)
+    if got is None or got[2] is not lm:
+        rank = {c: i for i, c in enumerate(lm.letters)}
+        rank_of = [-1] * max(64, len(char_id))
+        for c, i in char_id.items():
+            rank_of[i] = rank.get(c, -1)
+        keep = [buffer_of("d", ctypes.c_double, lm.table()), i32s(rank_of)]
+        L = Lm()
+        L.table, L.rank_of = ctypes.addressof(keep[0]), ctypes.addressof(keep[1])
+        L.flat, L.v = -math.log(lm.v), lm.v
+        got = _LM[key] = (L, keep, lm)
+    return got[0], got[1]
+
+
+def readback(device, core, group: str, seed: int, pages: int, measure: int = 2) -> dict | None:
     """sieve_axes.readback without a twin natively; None: let Python do it (the same numbers)."""
     import sieve_axes as sx
 
@@ -545,13 +582,20 @@ def readback(device, core, group: str, seed: int, pages: int) -> dict | None:
     if prepared is None or prepared[1][0]["n_cells"] > 64:
         return None
     w, refs, _ = prepared
-    r, _ = read_buffers(shape[3])
+    r, _ = read_buffers(shape[3], len(shape[1]))
     put_rng(rng.getstate(), w.rng)
     LIB.sn_readback(ctypes.byref(w), ctypes.byref(r))
     if w.error or r.error:
         return None
     letters = r.n_letters
-    return {"amb2": r.amb / max(1, letters), "wrong": r.wrong / max(1, letters), "lost": w.lost / w.done if w.done else 0.0, "letters": letters}
+    out = {"amb2": r.amb / max(1, letters), "wrong": r.wrong / max(1, letters), "lost": w.lost / w.done if w.done else 0.0, "letters": letters}
+    if measure == 3:
+        L, _ = lm_tables(group, sx.sg.alphabet_name(core.alphabet, refs[0]["n_cells"]), refs[1]["char_id"])
+        LIB.sn_lmcer(ctypes.byref(w), ctypes.byref(r), ctypes.byref(L))
+        if L.error or r.error:
+            return None
+        out["lmcer"] = L.errors / max(1, letters)
+    return out
 
 
 # ------------------------------------------------------------------------------------------------ measures
@@ -846,8 +890,8 @@ def selfcheck(args: argparse.Namespace) -> None:
     pick = random.Random(args.seed)
     kept = sp.kept_conditions()
     want = set(kept) | {"M1"}
-    texts = records = 0
-    t_py = t_nat = 0.0
+    texts = records = readbacks3 = 0
+    t_py = t_nat = t_py3 = t_nat3 = 0.0
     for c in range(args.cores):
         index = pick.randrange(space.size)
         core = space.core_at(index)
@@ -888,6 +932,23 @@ def selfcheck(args: argparse.Namespace) -> None:
             rb[mode] = sx.judge_readback(device, core, index)
         if not same(rb[False], rb[True]):
             raise SystemExit(f"DIFFER readback: core {index} {core}: {rb[False]} vs {rb[True]}")
+        for variant in measure3_variants(core, len(device.cells)):
+            got3 = {}
+            for mode in (False, True):
+                module.ACTIVE = mode
+                r = random.Random(index)
+                t0 = time.perf_counter()
+                text = sx.generate(device, variant, sx.SCRIBES[index % len(sx.SCRIBES)], sx.sg.LANGUAGES[index % 9], sx.AXIS_F[index % 5], r, sx.HANDS[index % 3])
+                rb3 = sx.judge_readback(device, variant, index, measure=3)
+                dt = time.perf_counter() - t0
+                if mode:
+                    t_nat3 += dt
+                else:
+                    t_py3 += dt
+                got3[mode] = (text, r.getstate(), rb3)
+            readbacks3 += 1
+            if not same(got3[False][0], got3[True][0]) or got3[False][1] != got3[True][1] or not same(got3[False][2], got3[True][2]):
+                raise SystemExit(f"DIFFER measure 3: core {index} {variant}: {got3[False][2]} vs {got3[True][2]}")
         hand = sx.HANDS[c % 3]
         scribe = sp.scribes_for(index)[0]
         recs = {}
@@ -900,7 +961,18 @@ def selfcheck(args: argparse.Namespace) -> None:
         print(f"core {c + 1}/{args.cores} {core}: {args.scribes} texts, the readback and floors 2+3 of hand {hand} ({recs[True]['texts']} texts) the same", flush=True)
     module.ACTIVE = module.LIB is not None
     print(f"selfcheck passed: {texts} texts with their measures and rng, {records} readbacks and records of floors 2+3, bit for bit; "
-          f"a text with every measure (the scan stops at the first failing one) {t_py / texts:.3f} s python, {t_nat / texts:.3f} s native")
+          f"a text with every measure (the scan stops at the first failing one) {t_py / texts:.3f} s python, {t_nat / texts:.3f} s native; "
+          f"measure 3: {readbacks3} texts and readbacks by lmcer (key drawn / designed, alphabet fold / merge) the same, a text and a judgement of 3 keys {t_py3 / max(1, readbacks3):.3f} s python, {t_nat3 / max(1, readbacks3):.3f} s native")
+
+
+def measure3_variants(core, cells: int) -> list:
+    """The core under the axes of measure 3 its input takes: fold drawn and designed, or merge drawn and designed."""
+    import dataclasses
+    import sieve_grammar as sg
+
+    if cells >= sg.FOLD_LETTERS:
+        return [core, dataclasses.replace(core, key="designed")]
+    return [core, dataclasses.replace(core, alphabet="merge"), dataclasses.replace(core, alphabet="merge", key="designed")]
 
 
 def main() -> None:

@@ -155,7 +155,7 @@ def test_cut_and_complement_run_floors_2_3_on_disjoint_cores_and_merge_into_mark
     space = sieve_pool.Space("l2")
     reads_back = {}
 
-    def fake_readback(device, core, seed):
+    def fake_readback(device, core, seed, measure=2):
         reads_back.setdefault(seed, seed % 2 == 0)
         return {"amb2": 0.0 if reads_back[seed] else 0.5, "passed": reads_back[seed], "lost": 0.0}
 
@@ -223,7 +223,7 @@ def fake_machine(monkeypatch, bands):
     monkeypatch.setattr(sieve_pool.sx, "bands", lambda: bands)
     monkeypatch.setattr(sieve_pool.sx, "floor1", lambda stat: [])
     monkeypatch.setattr(sieve_pool.sx, "static", lambda device, core: {})
-    monkeypatch.setattr(sieve_pool.sx, "judge_readback", lambda device, core, seed: {"amb2": 0.0, "passed": True, "lost": 0.0})
+    monkeypatch.setattr(sieve_pool.sx, "judge_readback", lambda device, core, seed, measure=2: {"amb2": 0.0, "passed": True, "lost": 0.0})
     monkeypatch.setattr(sieve_pool, "_FLOOR1", {})
 
 
@@ -299,7 +299,7 @@ def test_run_drops_a_checkpoint_made_under_another_mark_only(tmp_path, monkeypat
     import argparse
 
     monkeypatch.chdir(tmp_path)
-    monkeypatch.setattr(sieve_pool, "evaluate", lambda index, core, kept, readback="mark": {"i": index, "core": str(core), "f1": ["x"]})
+    monkeypatch.setattr(sieve_pool, "evaluate", lambda index, core, kept, readback="mark", measure=2: {"i": index, "core": str(core), "f1": ["x"]})
     monkeypatch.setattr(sieve_pool, "report", lambda records: None)
     cp = tmp_path / "checkpoints" / "sieve_pool_l2x_cut_0of99999999.json"
     cp.parent.mkdir()
@@ -450,7 +450,7 @@ def test_run_l2xd_runs_classes_and_the_seeing_cores_and_drops_a_checkpoint_for_o
     monkeypatch.chdir(tmp_path)
     calls = []
 
-    def fake_evaluate(index, core, kept, readback="mark", seed_index=None, memo=None):
+    def fake_evaluate(index, core, kept, readback="mark", seed_index=None, memo=None, measure=2):
         calls.append((index, seed_index, memo is not None))
         return {"i": index, "core": str(core), "f1": [], "rb": 0.0, "rbp": True, "rb_sec": 0.1, "hands": {h: {"p": core.driver == "indicator", "t": 1} for h in sx.HANDS}, "sec": 1.0}
 

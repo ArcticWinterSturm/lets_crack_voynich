@@ -37,6 +37,12 @@ Measure   (24 Oct 2026, sieve_axes.MEASURE 2: readback on letters, neutral nulls
           and checkpoints of another measure never merge or resume; the l2xd jobs of measure 2 are sieve_pool_l2xd2_.
           The plants are readable under it: a key of 19 letters needs >= 19 cells, so no input of ring 2 and no
           sign input can be a plant (they fold letters, the readback cuts them).
+          Measure 3 (24 Oct 2026, RemoteFox "asi to udělej"): the readback by a reader with the language
+          (sieve_lmreader, lmcer <= TAU, every key read; the record keeps lm, lmk and rb), the key an axis
+          (--key drawn / designed, Core.key; designed only where the input has as many cells as letters), the text
+          and floors 2+3 as measure 2. The measure is the job's (--measure, default sieve_axes.MEASURE = 2): a job
+          line of measure 2 names none and runs as before after the deploy; its check is sieve_pool_check.json,
+          that of measure 3 sieve_pool_check_m3.json (CHECK_FILES); the jobs are sieve_pool_l2xd3<alphabet><des>_.
 Check     (check) planted machines over every value of every new axis (cell, graph, trigger, control, in and out ring,
           out mode arc, every driver incl. those of 23 Oct, every marker setting, null, state, q, unit C), each a
           readable machine; a plant of a new driver (sieve_axes.NEW_DRIVERS) also has its text read with the turns of
@@ -51,6 +57,11 @@ Check     (check) planted machines over every value of every new axis (cell, gra
           band is the hull of the two (as the run's band over the manuscript's two readings, sieve_axes.bands); the
           summary prints the joint with the e e centre alone and the e centre alone beside it: the plant read with
           the bench as e must pass as with e e.
+Check 3   (check --measure 3) check_variants: every plant under every value of the alphabet and key axes it can take
+          (88 variants); the readback by lmcer in >= 95 % of SEEDS seeds; the null (the same texts read with a wrong
+          key, null_readback) fails; garbled and blind machines fail; floors 2+3 of the kept conditions of measure 2
+          jointly >= 95 % over --draws draws; fold with the drawn key is measure 2's text: draw 1 compared bit for
+          bit with the check of measure 2 (check-summary --measure 3 --m2-parts).
 Skip      (skip-pilot, 23 Oct 2026) whether the sieve sees the FULL periodic skip (every N letters, N 2..12): 240
           cores of l2 and each with a skip, cut mode, beside the twin with another seed as noise; if not, the axis
           belongs to the decryption, not to the sieve (skip-pilot-summary).
@@ -77,6 +88,9 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py jobs -
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py summary [files] > sieve_pool_summary_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py redo-jobs sieve_pool_l2x_cut_jobs.txt > sieve_pool_l2x_cut_redo_jobs.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py l2xd-jobs --readback cut sieve_pool_l2x_cut_redo_jobs.txt <inflight list> > sieve_pool_l2xd_cut_jobs.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py check-jobs --measure 3 --draws 20 --plants-per-part 6   (the parts of the check of measure 3)
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py check-summary --measure 3 --m2-parts try/<part of measure 2>,... try/<part 1>.txt ... > sieve_pool_check_m3_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut [--alphabet merge] [--key designed] > sieve_pool_l2xd3_cut_jobs.txt
 ~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --timeout 3600 ../scripts/sieve_pool.py skip-pilot --pairs 0:40
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py skip-pilot-summary try/<part 1>.txt ... > sieve_pool_skip_pilot_run.txt
 """
@@ -201,13 +215,19 @@ def floor1_of(core: sx.Core) -> list[str]:
     return _FLOOR1[key]
 
 
-def kept_conditions(for_run: bool = False) -> list[str]:
-    """The kept conditions of the passed check; for_run: also under today's measure (a run never uses another's)."""
-    data = sieve_data.load("sieve_pool_check")
+# The check of each measure in its own file: a job of measure 2 keeps reading its check after measure 3 is deployed.
+CHECK_FILES = {2: "sieve_pool_check", 3: "sieve_pool_check_m3"}
+
+
+def kept_conditions(for_run: bool = False, measure: int | None = None) -> list[str]:
+    """The kept conditions of the passed check of the measure (default sieve_axes.MEASURE); for_run: the check must have run under that measure."""
+    measure = sx.MEASURE if measure is None else measure
+    name = CHECK_FILES[measure]
+    data = sieve_data.load(name)
     if not data.get("passed"):
-        raise SystemExit("scripts/sieve_pool_check.json: the check did not pass, nothing runs")
-    if for_run and data.get("measure", 1) != sx.MEASURE:
-        raise SystemExit(f"scripts/sieve_pool_check.json: the check ran under measure {data.get('measure', 1)}, the sieve measures {sx.MEASURE}: run the check again")
+        raise SystemExit(f"scripts/{name}.json: the check did not pass, nothing runs")
+    if for_run and data.get("measure", 1) != measure:
+        raise SystemExit(f"scripts/{name}.json: the check ran under measure {data.get('measure', 1)}, the job measures {measure}: run the check again")
     return data["kept"]
 
 
@@ -223,7 +243,7 @@ def mark_only(kept: list[str]) -> dict[str, list[str]]:
     return {h: [c for c in cs if c in kept] for h, cs in MARK_ONLY.items() if any(c in kept for c in cs)}
 
 
-def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_PER_CORE, readback: str = "mark", seed_index: int | None = None, memo: dict | None = None) -> dict:
+def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_PER_CORE, readback: str = "mark", seed_index: int | None = None, memo: dict | None = None, measure: int | None = None) -> dict:
     """
     Floor 1, readback, floors 2+3 per hand; the compact record of a core. The readback (rb, rbp) is not verified yet
     (FAKTA I158): mark runs floors 2+3 for every floor-1 survivor; cut only for a core that reads back; complement
@@ -240,10 +260,15 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
     stay bit for bit), "full" says whether some text passed every kept condition (the verdict before the exception),
     "mk" per marked condition [its value in the passing text, inside the band there, texts inside of those measured].
     The record carries the exception it was made under as "mo".
+
+    Measure 3: the readback passes on lmcer (sieve_axes.judge_readback_lm); the record keeps "lm" (the least lmcer of
+    the keys) and "lmk" (per key) beside "rb" (the least amb2), so that the threshold can move without a recount;
+    a designed key is "ky".
     """
     t0 = time.time()
+    measure = sx.MEASURE if measure is None else measure
     seed = SEED * 1_000_003 + (index if seed_index is None else seed_index)
-    out: dict = {"i": index, "core": str(core), "mv": sx.MEASURE}
+    out: dict = {"i": index, "core": str(core), "mv": measure}
     if seed_index is not None:
         out["si"] = seed_index
     if memo is not None:
@@ -251,18 +276,23 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
     device = device_of(core.program)
     if core.alphabet != "fold":
         out["ab"] = sg.alphabet_name(core.alphabet, len(device.cells))
+    if core.key != "drawn":
+        out["ky"] = core.key
     out["f1"] = floor1_of(core)
     if out["f1"]:
         out["sec"] = round(time.time() - t0, 2)
         return out
     if memo is None:
-        rb = sx.judge_readback(device, core, seed)
+        rb = sx.judge_readback(device, core, seed, measure=measure)
     else:
         key = ("rb", sx.text_group(core, sx.Scribe()))
         if key not in memo:
-            memo[key] = sx.judge_readback(device, core, seed)
+            memo[key] = sx.judge_readback(device, core, seed, measure=measure)
         rb = memo[key]
     out["rb"] = round(rb["amb2"], 3)
+    if measure == 3:
+        out["lm"] = round(rb["lmcer"], 4)
+        out["lmk"] = [round(x, 4) for x in rb["lmk"]]
     out["lost"] = round(rb["lost"], 3)
     out["rbp"] = rb["passed"]
     out["rb_sec"] = round(time.time() - t0, 2)
@@ -424,21 +454,22 @@ def save(path: Path, state: dict, force: bool) -> None:
 def run(args: argparse.Namespace) -> None:
     import lamac
 
-    kept = args.kept.split(",") if args.kept else kept_conditions(for_run=True)
+    measure = getattr(args, "measure", sx.MEASURE)
+    kept = args.kept.split(",") if args.kept else kept_conditions(for_run=True, measure=measure)
     space = Space(args.space)
     positions = space.shard(args.shard, args.shards)
     if args.limit:
         positions = positions[: args.limit]
     name = status_name(args) or f"sieve_pool_{args.space}_{args.shard}of{args.shards}"
-    state = {"space": args.space, "shard": args.shard, "shards": args.shards, "kept": kept, "mark_only": mark_only(kept), "measure": sx.MEASURE, "records": [], "finished": False}
+    state = {"space": args.space, "shard": args.shard, "shards": args.shards, "kept": kept, "mark_only": mark_only(kept), "measure": measure, "records": [], "finished": False}
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
         if args.checkpoint.exists():
             old = json.loads(args.checkpoint.read_text())
-            if old.get("mark_only", {}) == state["mark_only"] and old.get("measure", 1) == sx.MEASURE:
+            if old.get("mark_only", {}) == state["mark_only"] and old.get("measure", 1) == measure:
                 state = old
             else:
-                print(f"checkpoint made under mark-only {old.get('mark_only', {})} and measure {old.get('measure', 1)}, now {state['mark_only']} and {sx.MEASURE}: {len(old['records'])} records dropped, the shard starts afresh", flush=True)
+                print(f"checkpoint made under mark-only {old.get('mark_only', {})} and measure {old.get('measure', 1)}, now {state['mark_only']} and {measure}: {len(old['records'])} records dropped, the shard starts afresh", flush=True)
     lamac.install_stop()
     print(__doc__.split("\n\n")[0].strip())
     print(f"space {space.name}: {space.size:,} cores; shard {args.shard}/{args.shards}: {len(positions)} cores, {len(state['records'])} done; kept {', '.join(kept)}", flush=True)
@@ -450,7 +481,7 @@ def run(args: argparse.Namespace) -> None:
             progress.put("stopped", force=True)
             sys.exit(lamac.STOPPED)
         index, core = space.core(position)
-        rec = evaluate(index, core, kept, readback=args.readback)
+        rec = evaluate(index, core, kept, readback=args.readback, measure=measure)
         state["records"].append(rec)
         print("RESULT " + json.dumps(rec), flush=True)
         progress.done += 1
@@ -561,7 +592,7 @@ def expand(r: dict):
     n = len(r["m"])
     for j, vid in enumerate(r["m"]):
         index = space.index_of(prog, r["a"] + j, auto)
-        core = space.core_at(index) if "al" not in r else dataclasses.replace(space.core_at(index), alphabet=r["al"])
+        core = with_axes(space.core_at(index), r.get("al", "fold"), r.get("ky", "drawn"))
         out = {"i": index, "core": str(core), **r["v"][vid], "si": r["si"], "rs": "split", "sec": r["sec"] / n}
         if "rb" in out:
             out["rb_sec"] = r["rb_sec"] / n
@@ -573,8 +604,13 @@ def alphabet_applies(program: sg.Program, alphabet: str) -> bool:
     return alphabet == "fold" or len(device_of(program).cells) < sg.FOLD_LETTERS
 
 
-def with_alphabet(core: sx.Core, alphabet: str) -> sx.Core:
-    return core if alphabet == "fold" else dataclasses.replace(core, alphabet=alphabet)
+def axes_apply(program: sg.Program, alphabet: str, key: str) -> bool:
+    """The alphabet changes the machine (alphabet_applies) and a designed key exists (sieve_axes.key_applies)."""
+    return alphabet_applies(program, alphabet) and (key == "drawn" or sx.key_applies(len(device_of(program).cells), alphabet, key))
+
+
+def with_axes(core: sx.Core, alphabet: str, key: str = "drawn") -> sx.Core:
+    return core if (alphabet, key) == ("fold", "drawn") else dataclasses.replace(core, alphabet=alphabet, key=key)
 
 
 def alphabet_mode(r: dict) -> str:
@@ -592,18 +628,22 @@ def run_l2xd(args: argparse.Namespace) -> None:
     """
     import lamac
 
-    kept = args.kept.split(",") if args.kept else kept_conditions(for_run=True)
+    measure = getattr(args, "measure", sx.MEASURE)
+    kept = args.kept.split(",") if args.kept else kept_conditions(for_run=True, measure=measure)
     space = space_of("l2xd")
     what = {"l2x_shards": args.l2x_shards, "shards": args.shards} if args.l2x_shards else {"units": args.units}
     name = status_name(args) or "sieve_pool_l2xd"
     alphabet = getattr(args, "alphabet", "fold")
-    state = {"space": "l2xd", **what, "kept": kept, "mark_only": mark_only(kept), "readback": args.readback, "measure": sx.MEASURE, **({"alphabet": alphabet} if alphabet != "fold" else {}), "records": [], "finished": False}
-    defaults = {"measure": 1, "alphabet": "fold"}
+    key = getattr(args, "key", "drawn")
+    if key != "drawn" and measure < 3:
+        raise SystemExit("--key designed is an axis of measure 3")
+    state = {"space": "l2xd", **what, "kept": kept, "mark_only": mark_only(kept), "readback": args.readback, "measure": measure, **({"alphabet": alphabet} if alphabet != "fold" else {}), **({"key": key} if key != "drawn" else {}), "records": [], "finished": False}
+    defaults = {"measure": 1, "alphabet": "fold", "key": "drawn"}
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
         if args.checkpoint.exists():
             old = json.loads(args.checkpoint.read_text())
-            if all(old.get(k, defaults.get(k)) == state.get(k, defaults.get(k)) for k in (*what, "mark_only", "readback", "measure", "alphabet")):
+            if all(old.get(k, defaults.get(k)) == state.get(k, defaults.get(k)) for k in (*what, "mark_only", "readback", "measure", "alphabet", "key")):
                 state = old
             else:
                 print(f"checkpoint made for other work or under another mark-only: {len(old['records'])} records dropped", flush=True)
@@ -631,14 +671,14 @@ def run_l2xd(args: argparse.Namespace) -> None:
             stop(progress)
             index, core = space.core(position)
             twin = twin_index(space, index)
-            if not alphabet_applies(core.program, alphabet):
+            if not axes_apply(core.program, alphabet, key):
                 rec = {"i": index, "na": 1}
             elif twin is not None:
                 rec = {"i": index, "tw": twin}
             elif blind(core):
                 rec = {"i": index, "blind": 1}
             else:
-                rec = evaluate(index, with_alphabet(core, alphabet), kept, readback=args.readback)
+                rec = evaluate(index, with_axes(core, alphabet, key), kept, readback=args.readback, measure=measure)
             records.append(rec)
             if "blind" not in rec and "tw" not in rec and "na" not in rec:
                 print("RESULT " + json.dumps(rec), flush=True)
@@ -651,8 +691,8 @@ def run_l2xd(args: argparse.Namespace) -> None:
         print(f"space l2xd: {len(units)} class units, {total} cores, {done} done; kept {', '.join(kept)}", flush=True)
         progress = Progress(name, total, done)
         for u, (prog, auto, lo, hi) in enumerate(units):
-            if not alphabet_applies(sx.program_at(prog, (2,)), alphabet):
-                raise SystemExit(f"class unit {prog}.{auto}: its input has >= {sg.FOLD_LETTERS} cells, the alphabet {alphabet} is fold there")
+            if not axes_apply(sx.program_at(prog, (2,)), alphabet, key):
+                raise SystemExit(f"class unit {prog}.{auto}: alphabet {alphabet} with key {key} does not apply to its input (fold there, or fewer cells than letters)")
             seed_index = space.index_of(prog, 0, auto)
             twin = twin_index(space, seed_index)
             if u == len(records) and twin is not None:
@@ -660,7 +700,7 @@ def run_l2xd(args: argparse.Namespace) -> None:
                 progress.done += hi - lo
                 keep(progress)
             if u == len(records):
-                records.append({"cls": [prog, auto], "a": lo, "si": seed_index, "v": [], "m": [], "sec": 0.0, "rb_sec": 0.0, **({"al": alphabet} if alphabet != "fold" else {})})
+                records.append({"cls": [prog, auto], "a": lo, "si": seed_index, "v": [], "m": [], "sec": 0.0, "rb_sec": 0.0, **({"al": alphabet} if alphabet != "fold" else {}), **({"ky": key} if key != "drawn" else {})})
             rec = records[u]
             if "tw" in rec:
                 continue
@@ -673,7 +713,7 @@ def run_l2xd(args: argparse.Namespace) -> None:
                 core = space.core_at(index)
                 if not blind(core):
                     raise SystemExit(f"class unit {prog}.{auto}: {core} is not rule-blind, a class runs only rule-blind cores")
-                class_add(rec, evaluate(index, with_alphabet(core, alphabet), kept, readback=args.readback, seed_index=seed_index, memo=memo))
+                class_add(rec, evaluate(index, with_axes(core, alphabet, key), kept, readback=args.readback, seed_index=seed_index, memo=memo, measure=measure))
                 progress.done += 1
                 keep(progress)
             print("RESULT " + json.dumps(rec, separators=(",", ":")), flush=True)
@@ -769,7 +809,10 @@ def report(records: list[dict]) -> None:
 
 
 def summary(args: argparse.Namespace) -> None:
-    records = load_records(args.files, alphabet=getattr(args, "alphabet", "fold"))
+    measure = getattr(args, "measure", sx.MEASURE)
+    records = load_records(args.files, measure=measure, alphabet=getattr(args, "alphabet", "fold"), key=getattr(args, "key", "drawn"))
+    if measure == 3:
+        lm_rejudge(records, getattr(args, "lm_tau", None))
     print("SUMMARY of the sieve pool: survivors per hand and axis value (share of all cores of the value that survive")
     print("every floor for the hand; n = cores with the value). A lower bound: SCRIBES_PER_CORE scribe settings a core.")
     report(records)
@@ -804,11 +847,43 @@ def summary(args: argparse.Namespace) -> None:
         combos = Counter(tuple(h for h in sx.HANDS if alive(r, h, w)) for r in records)
         print(f"\n  CORES BY THE SET OF HANDS THEY SURVIVE FOR, {label}: " + ", ".join(f"{'+'.join(k) or 'none'} {v}" for k, v in sorted(combos.items(), key=lambda x: (-len(x[0]), x[0]))))
     kept_rows = [r for r in records if any(alive(r, h, False) for h in sx.HANDS)]
-    SURVIVORS.write_text("\n".join(f"{r['core']} | hands {'+'.join(h for h in sx.HANDS if alive(r, h, False))} | readback amb2 {r.get('rb')} {'pass' if r.get('rbp') else 'FAIL'}" for r in kept_rows) + "\n")
-    print(f"\n  survivors without readback (any hand) listed in {SURVIVORS} with the readback mark: {len(kept_rows)}")
+    survivors = survivors_file(measure, getattr(args, "alphabet", "fold"), getattr(args, "key", "drawn"))
+    survivors.write_text("\n".join(f"{r['core']} | hands {'+'.join(h for h in sx.HANDS if alive(r, h, False))} | readback amb2 {r.get('rb')} {'pass' if r.get('rbp') else 'FAIL'}" for r in kept_rows) + "\n")
+    print(f"\n  survivors without readback (any hand) listed in {survivors} with the readback mark: {len(kept_rows)}")
 
 
-def load_records(files: list[str], measure: int | None = None, alphabet: str = "fold") -> list[dict]:
+def survivors_file(measure: int, alphabet: str, key: str) -> Path:
+    """SURVIVORS for measure 2 (as before); measure 3 a file of its own per alphabet and key."""
+    if measure < 3:
+        return SURVIVORS
+    return Path(f"sieve_pool_survivors_m3{'' if alphabet == 'fold' else '_' + alphabet}{'' if key == 'drawn' else '_designed'}.txt")
+
+
+LM_THRESHOLDS = (0.02, 0.05, 0.10, 0.15, 0.20, 0.30)
+
+
+def lm_rejudge(records: list[dict], tau: float | None) -> None:
+    """
+    Measure 3: the lmcer of the floor-1 survivors at several thresholds; with tau, the readback mark re-judged as
+    lm <= tau (the records keep lm, so a lower threshold needs no recount; a higher one finds cores without floors
+    2+3 under a cut run: they stay without a hand until a complement run measures them).
+    """
+    lms = [r["lm"] for r in records if not r["f1"] and "lm" in r]
+    if not lms:
+        print("  measure 3: no floor-1 survivor with lmcer")
+        return
+    print(f"  measure 3: lmcer of {len(lms)} floor-1 survivors, median {statistics.median(lms):.4f}; read back at " + ", ".join(f"<= {x}: {sum(v <= x for v in lms) / len(lms):.1%}" for x in LM_THRESHOLDS))
+    if tau is None:
+        return
+    lacking = 0
+    for r in records:
+        if "lm" in r:
+            r["rbp"] = r["lm"] <= tau
+            lacking += r["rbp"] and "hands" not in r and not r["f1"]
+    print(f"  measure 3: the readback re-judged at lmcer <= {tau}" + (f"; {lacking} cores pass it but have no floors 2+3 (a cut run at {sx.TAU}): counted as not surviving" if lacking else ""))
+
+
+def load_records(files: list[str], measure: int | None = None, alphabet: str = "fold", key: str = "drawn") -> list[dict]:
     """
     One record a core from the checkpoints or RESULT lines; a cut run and its complement are merged: the record where
     floors 2+3 ran wins, a complement's "in_cut" placeholder never does, one under today's MARK_ONLY beats a stale one.
@@ -817,7 +892,7 @@ def load_records(files: list[str], measure: int | None = None, alphabet: str = "
     writes) takes, when the core has no record of its own, the record of its twin under its own index and core, with
     "tw" and no time (it cost nothing); without the twin's record it counts as not run. Only the records of the
     measurement `measure` (sieve_axes.MEASURE; a record without "mv" is of measure 1): measures never merge; and only
-    those of the alphabet mode `alphabet` (alphabet_mode; an "na" placeholder is nothing).
+    those of the alphabet mode `alphabet` (alphabet_mode; an "na" placeholder is nothing) and the key `key` ("ky").
     """
     measure = sx.MEASURE if measure is None else measure
     best: dict[int, dict] = {}
@@ -829,7 +904,7 @@ def load_records(files: list[str], measure: int | None = None, alphabet: str = "
         else:
             recs = (json.loads(line[7:]) for line in path.read_text().splitlines() if line.startswith("RESULT "))
         for r in (x for rec in recs for x in expand(rec)):
-            if r.get("na") or ("tw" not in r and (r.get("mv", 1) != measure or alphabet_mode(r) != alphabet)):
+            if r.get("na") or ("tw" not in r and (r.get("mv", 1) != measure or alphabet_mode(r) != alphabet or r.get("ky", "drawn") != key)):
                 continue
             if "tw" in r:
                 twins[r["i"]] = r["tw"]
@@ -840,7 +915,7 @@ def load_records(files: list[str], measure: int | None = None, alphabet: str = "
     space = space_of("l2xd")
     for i, t in twins.items():
         if i not in best and t in best:
-            best[i] = {**best[t], "i": i, "core": str(space.core_at(i)), "tw": t, "sec": 0.0, **({"rb_sec": 0.0} if "rb_sec" in best[t] else {})}
+            best[i] = {**best[t], "i": i, "core": str(with_axes(space.core_at(i), alphabet, key)), "tw": t, "sec": 0.0, **({"rb_sec": 0.0} if "rb_sec" in best[t] else {})}
     return [r for r in best.values() if not r.get("in_cut")]
 
 
@@ -877,6 +952,8 @@ def job_lines(space_name: str, shards: int, readback: str = "mark") -> list[str]
 SINGLES_PER_JOB = {"cut": 22, "complement": 3}
 BLOCKS_PER_JOB = {"cut": 17, "complement": 2}
 FLOOR1_CLASSES_PER_JOB = 100
+# Measure 3 cut (l2x shards a seeing job, rule blocks a class job) per alphabet x key, for ~10 to 20 min a job.
+PER_JOB_M3 = {("fold", "drawn"): (3, 2), ("fold", "designed"): (6, 4), ("merge", "drawn"): (4, 3), ("merge", "designed"): (4, 3), ("drop", "drawn"): (4, 3), ("drop", "designed"): (4, 3)}
 L2X_JOBS_PER_HOUR = 99
 
 
@@ -920,7 +997,7 @@ def blind_classes() -> list[tuple[int, int, bool]]:
     return out
 
 
-def l2xd_jobs(readback: str, files: list[str], alphabet: str = "fold") -> list[str]:
+def l2xd_jobs(readback: str, files: list[str], alphabet: str = "fold", measure: int | None = None, key: str = "drawn") -> list[str]:
     """
     The jobs of l2xd for a readback mode, in place of the l2x jobs not taken: the seeing cores of every untaken
     l2x shard (SINGLES_PER_JOB shards a job) and every rule-blind class (BLOCKS_PER_JOB rule blocks a job, shuffled,
@@ -930,21 +1007,27 @@ def l2xd_jobs(readback: str, files: list[str], alphabet: str = "fold") -> list[s
     is measured again. The cost, from the finished l2x cut checkpoints (measure 1), goes to stderr. A shrunk alphabet
     (--alphabet merge / drop) names the family sieve_pool_l2xd<measure><alphabet>_ and keeps only the class units
     of programs whose input has fewer cells than FOLD_LETTERS, no floor-1 classes, no cost model.
+
+    Measure 3 names the measure in every line (--measure 3: a job line without it is of measure 2, so the jobs of
+    measure 2 still queued run as before after a deploy) and in the family (sieve_pool_l2xd3...); the designed key
+    (--key designed) adds "des" to the family and, like a shrunk alphabet, keeps only the class units whose input
+    it applies to (axes_apply) and no floor-1 classes. Job sizes: PER_JOB_M3.
     """
+    measure = sx.MEASURE if measure is None else measure
     n = L2XD_SHARDS[readback]
-    head = f"sieve_pool: run --space l2xd --readback {readback}" + ("" if alphabet == "fold" else f" --alphabet {alphabet}")
-    tag = f"sieve_pool_l2xd{sx.MEASURE if sx.MEASURE > 1 else ''}{'' if alphabet == 'fold' else alphabet}_{JOB_TAG[readback]}"
-    taken = taken_shards(readback, files) if sx.MEASURE == 1 else set()
+    head = "sieve_pool: run --space l2xd" + ("" if measure == sx.MEASURE else f" --measure {measure}") + f" --readback {readback}" + ("" if alphabet == "fold" else f" --alphabet {alphabet}") + ("" if key == "drawn" else f" --key {key}")
+    tag = f"sieve_pool_l2xd{measure if measure > 1 else ''}{'' if alphabet == 'fold' else alphabet}{'' if key == 'drawn' else 'des'}_{JOB_TAG[readback]}"
+    taken = taken_shards(readback, files) if measure == 1 else set()
     left = [s for s in range(n) if s not in taken]
-    per = SINGLES_PER_JOB[readback]
+    per = PER_JOB_M3[alphabet, key][0] if measure == 3 else SINGLES_PER_JOB[readback]
     singles = [left[j : j + per] for j in range(0, len(left), per)]
     single_lines = [f"{head} --shards {n} --l2x-shards {','.join(map(str, ss))} --job {tag}s{ss[0]}n{len(ss)}" for ss in singles]
     classes = blind_classes()
     blocks = rule_blocks()
     space = space_of("l2xd")
     twins = {(p, a) for p, a, f1 in classes if f1 and twin_index(space, space.index_of(p, 0, a)) is not None}
-    units = [(p, a, lo, hi) for p, a, f1 in classes if f1 and (p, a) not in twins and alphabet_applies(sx.program_at(p, (2,)), alphabet) for lo, hi in blocks]
-    per_block = BLOCKS_PER_JOB[readback]
+    units = [(p, a, lo, hi) for p, a, f1 in classes if f1 and (p, a) not in twins and axes_apply(sx.program_at(p, (2,)), alphabet, key) for lo, hi in blocks]
+    per_block = PER_JOB_M3[alphabet, key][1] if measure == 3 else BLOCKS_PER_JOB[readback]
     if per_block == 1:
         class_lines = [f"{head} --units {p}.{a}.{lo}.{hi} --job {tag}c{p}_{a}_{lo}" for p, a, lo, hi in units]
     else:
@@ -955,14 +1038,14 @@ def l2xd_jobs(readback: str, files: list[str], alphabet: str = "fold") -> list[s
             p, a, lo, _ = part[0]
             class_lines.append(f"{head} --units {','.join(f'{x}.{y}.{l}.{h}' for x, y, l, h in part)} --job {tag}c{p}_{a}_{lo}n{len(part)}")
     print(f"{readback}: {len(twins)} rule-blind classes passing floor 1 are twins of another (twin_program), left out: {len(twins) * len(blocks)} jobs; the cost below still counts them", file=sys.stderr)
-    cut1 = [(p, a) for p, a, f1 in classes if not f1] if alphabet == "fold" else []
+    cut1 = [(p, a) for p, a, f1 in classes if not f1] if (alphabet, key) == ("fold", "drawn") else []
     rules = len(space_of("l2xd").rules)
     for j in range(0, len(cut1), FLOOR1_CLASSES_PER_JOB):
         part = cut1[j : j + FLOOR1_CLASSES_PER_JOB]
         class_lines.append(f"{head} --units {','.join(f'{p}.{a}.0.{rules}' for p, a in part)} --job {tag}f{part[0][0]}_{part[0][1]}n{len(part)}")
     random.Random(SEED).shuffle(class_lines)
     lines = interleave(single_lines, class_lines)
-    if alphabet == "fold":
+    if alphabet == "fold" and measure < 3:
         l2xd_cost(readback, n, len(taken), len(single_lines), classes, blocks, len(class_lines))
     return lines
 
@@ -1098,12 +1181,14 @@ def draw_languages(i: int, d: int) -> list[str]:
     return [own] + others
 
 
-def check_text(i: int, d: int, l: int, fi: int, device: sx.Device | None = None) -> dict[str, float]:
+def check_text(i: int, d: int, l: int, fi: int, device: sx.Device | None = None, core: sx.Core | None = None) -> dict[str, float]:
     """
     Plant i, draw d (0 = its own 'manuscript'), language l of the draw, F index fi: the values of every candidate.
     device: another Device of the plant's program (one built under sieve_grammar.bench_reading for the bench as e).
+    core: the plant's core under other axes (check_variants), the plant's scribe and seeds.
     """
-    core, scribe, _ = plants()[i]
+    plant, scribe, _ = plants()[i]
+    core = core or plant
     device = device or device_of(core.program)
     if d == 0:
         rng = random.Random(SEED * 7919 + i)
@@ -1125,11 +1210,11 @@ def status_name(args: argparse.Namespace) -> str | None:
     return stem if stem.startswith("try_") else None
 
 
-def bench_centre(i: int) -> dict[str, float]:
+def bench_centre(i: int, core: sx.Core | None = None) -> dict[str, float]:
     """Plant i's own 'manuscript' read with the bare bench as e: the wheel's pieces and the nulls (same seed, fresh Device)."""
-    core = plants()[i][0]
+    core = core or plants()[i][0]
     with sg.bench_reading("e"):
-        return check_text(i, 0, 0, 0, sx.Device(sg.wheel(), core.program))
+        return check_text(i, 0, 0, 0, sx.Device(sg.wheel(), core.program), core)
 
 
 def hull(a: tuple[float | None, float | None], b: tuple[float | None, float | None]) -> tuple[float | None, float | None]:
@@ -1363,6 +1448,205 @@ PREDICTION = """PREDICTION (written before the numbers of this run, 24 Oct 2026,
   garbled fails."""
 
 
+# Measure 3 check (24 Oct 2026): the plants of plants() over the axes of measure 3, nulls, draws of floors 2+3.
+NULL_SEEDS = 5
+DRAWS_M3 = 6
+
+
+def check_variants() -> list[tuple[int, sx.Core]]:
+    """
+    (plant, core) for every value of the axes of measure 3 a plant can take: fold with the drawn key always; with the
+    designed key where the input has >= FOLD_LETTERS cells; merge and drop, each with both keys, where it has fewer.
+    """
+    out = []
+    for i, (core, _, _) in enumerate(plants()):
+        out.append((i, core))
+        if len(device_of(core.program).cells) >= sg.FOLD_LETTERS:
+            out.append((i, with_axes(core, "fold", "designed")))
+        else:
+            out += [(i, with_axes(core, alphabet, key)) for alphabet in ("merge", "drop") for key in sx.KEY_MODES]
+    return out
+
+
+def null_readback(device: sx.Device, core: sx.Core, seed: int) -> dict:
+    """
+    The NULL of measure 3: the texts of judge_readback (same seed, keys and languages), each read by the reader with
+    the language but a wrong key: the letters of the text dealt to the reader's cells at random (a permutation of
+    the true letter sets). It must fail: what the trigram reads without the key.
+    """
+    rng = random.Random(seed)
+    best = None
+    for group in rng.sample(sg.LANGUAGES, sx.KEYS):
+        walk_rng = random.Random(rng.randrange(2**31))
+        lines: list[list] = [[]]
+        for kind, value in sx.walk(device, core, sx.Scribe(), group, walk_rng, sx.shape("2")[: sx.READ_PAGES], 0.0, 0.0, clean=True):
+            if kind == "word":
+                lines[-1].append(value)
+            elif kind == "line":
+                lines.append([])
+        lines = [x for x in lines if x]
+        on_cell: dict[int, set[str]] = {}
+        for w in (w for line in lines for w in line):
+            for (c, _), ch in zip(w.cut, w.chars):
+                on_cell.setdefault(c, set()).add(ch)
+        reader = sx.Reader(device, core, set(on_cell), {c: len(chs) for c, chs in on_cell.items()})
+        cells = sorted(on_cell)
+        dealt = cells[:]
+        random.Random(seed * 31 + len(cells)).shuffle(dealt)
+        wrong = {c: sorted(on_cell[d]) for c, d in zip(cells, dealt)}
+        letters = sum(len(w.cut) for line in lines for w in line)
+        alphabet = sg.alphabet_name(core.alphabet, len(device.cells))
+        lm = sx.lmr.lmcer_errors(lines, reader, wrong, sx.lmr.trigram(group, alphabet), check_truth=False) / max(1, letters)
+        best = lm if best is None else min(best, lm)
+    return {"lmcer": best, "passed": best <= sx.TAU}
+
+
+def variant_masks(i: int, core: sx.Core, draws: int, codes: list[str]) -> tuple[list[str], list[int]]:
+    """As check_part for one plant under the variant's core: the candidates without a value and the masks of draws 1..draws."""
+    tg = sg.load_targets()
+    conditions, targets = tg["conditions"], tg["targets"]
+    targets_e = sieve_data.load("sieve_targets")["variants"][st.BENCH_VARIANTS["plain"]]["targets"]
+    centre = check_text(i, 0, 0, 0, core=core)
+    centre_e = bench_centre(i, core)
+    nan = [c for c in codes if centre[c] != centre[c] or centre_e[c] != centre_e[c]]
+    bands = {c: hull(sg.band_around(centre, targets, conditions, c), sg.band_around(centre_e, targets_e, conditions, c)) for c in codes if c not in nan}
+    masks = []
+    for d in range(1, draws + 1):
+        for l in range(CHECK_LANGUAGES):
+            for fi in range(len(sx.AXIS_F)):
+                v = check_text(i, d, l, fi, core=core)
+                masks.append(sum(1 << k for k, c in enumerate(codes) if c in nan or sg.inside(v[c], *bands[c])))
+    return nan, masks
+
+
+def check_part_m3(args: argparse.Namespace) -> None:
+    """
+    The variants a:b (--plants, of check_variants) under measure 3, one RESULT line each: floor 1, SEEDS judgements
+    of the readback by lmcer [lm, passed, lost, amb2], NULL_SEEDS null readbacks [lm, passed], and the masks of the
+    candidates for floors 2+3 over --draws draws (fold with the drawn key: draw 1 only, the regress against the
+    check of measure 2, whose text it is; --draws 0: none). Part 0 also the garbled and the blind machine.
+    """
+    variants = check_variants()
+    a, b = (int(x) for x in args.plants.split(":"))
+    b = min(b, len(variants))
+    codes = candidates()
+    name = status_name(args)
+    print(f"CHECK PART measure 3, variants {a}:{b} of {len(variants)}; draws {args.draws}; candidates {' '.join(codes)}", flush=True)
+    progress = Progress(name, b - a, 0) if name else None
+    if a == 0:
+        core = sx.Core(sg.Program((2, "sign"), (), (2, "spoke")), "line", 1, "one")
+        for kind, device in (("garbled", Garbled(sg.wheel(), core.program)), ("blind", Blind(sg.wheel(), core.program))):
+            g = sx.judge_readback(device, core, 1, measure=3)
+            print("RESULT " + json.dumps({"kind": kind, "lm": round(g["lmcer"], 4), "amb2": round(g["amb2"], 3), "passed": g["passed"]}), flush=True)
+    for j in range(a, b):
+        i, core = variants[j]
+        device = device_of(core.program)
+        rb = []
+        for s_ in range(SEEDS):
+            r = sx.judge_readback(device, core, 1000 * i + s_, measure=3)
+            rb.append([round(r["lmcer"], 4), r["passed"], round(r["lost"], 3), round(r["amb2"], 3)])
+        null = []
+        for s_ in range(NULL_SEEDS):
+            r = null_readback(device, core, 1000 * i + s_)
+            null.append([round(r["lmcer"], 4), r["passed"]])
+        draws = min(1, args.draws) if (core.alphabet, core.key) == ("fold", "drawn") else args.draws
+        nan, masks = variant_masks(i, core, draws, codes) if draws else ([], [])
+        centre = check_text(i, 0, 0, 0, core=core)
+        f1 = sg.floor1(sx.static(device, core), centre["M19"], centre["M22"])
+        print("RESULT " + json.dumps({"kind": "variant", "j": j, "i": i, "core": str(core), "f1": f1, "rb": rb, "null": null, "draws": draws, "codes": codes, "nan": nan, "packed": pack_masks(masks) if masks else ""}), flush=True)
+        if progress:
+            progress.done += 1
+            progress.put(f"variant {j}")
+    if progress:
+        progress.put("done", force=True)
+
+
+def check_summary_m3(args: argparse.Namespace) -> None:
+    variants = check_variants()
+    recs: dict[int, dict] = {}
+    controls: dict[str, dict] = {}
+    for path in args.files:
+        for line in Path(path).read_text().splitlines():
+            if not line.startswith("RESULT "):
+                continue
+            r = json.loads(line[7:])
+            if r["kind"] in ("garbled", "blind"):
+                controls[r["kind"]] = r
+            elif r["kind"] == "variant" and r["core"] == str(variants[r["j"]][1]):
+                r["masks"] = unpack_masks(r["packed"], 1)[0] if r["packed"] else []
+                recs[r["j"]] = r
+    kept2 = kept_conditions(measure=2)
+    print("CHECK of the sieve pool under measure 3: the readback by the reader with the language (lmcer <= TAU, sieve_lmreader),")
+    print(f"  the axes key (drawn, designed) and alphabet (fold, merge, drop) on the {len(plants())} plants; {len(variants)} variants (check_variants).")
+    print(f"  readback: {SEEDS} seeds (3 keys each), pass when some key has lmcer <= {sx.TAU}; null: the same texts read with a wrong")
+    print(f"  key (the letters dealt to the cells at random), {NULL_SEEDS} seeds, must fail; garbled and blind machines must fail;")
+    print(f"  floors 2+3: the kept conditions of measure 2 ({', '.join(kept2)}) jointly in one text of a draw, against the")
+    print("  variant's own text; fold with the drawn key: the text of measure 2, draw 1 compared bit for bit with its check (--m2-parts).")
+    print(PREDICTION_M3)
+    missing = [j for j in range(len(variants)) if j not in recs]
+    if missing or len(controls) < 2:
+        print(f"  INCOMPLETE: variants missing {missing}, controls {sorted(controls)}")
+        return
+    codes = recs[0]["codes"]
+    need = sum(1 << codes.index(c) for c in kept2)
+
+    def joint(r: dict, cs: int) -> float | None:
+        per = CHECK_LANGUAGES * len(sx.AXIS_F)
+        if not r["masks"]:
+            return None
+        nan = sum(1 << codes.index(c) for c in r["nan"])
+        return statistics.fmean(any((m | nan) & cs == cs for m in r["masks"][d * per : (d + 1) * per]) for d in range(r["draws"]))
+
+    print("\n  PER VARIANT: floor 1; readback (lmcer median, amb2 median); null fails; floors 2+3 joint of the kept over its draws")
+    rb_ok = null_ok = f1_ok = f23_ok = True
+    for j, (i, core) in enumerate(variants):
+        r = recs[j]
+        rate = statistics.fmean(x[1] for x in r["rb"])
+        null_fail = statistics.fmean(not x[1] for x in r["null"])
+        jt = joint(r, need)
+        rb_ok &= rate >= KEEP
+        null_ok &= null_fail >= KEEP
+        f1_ok &= not r["f1"]
+        f23_ok &= jt is None or jt >= KEEP
+        tag = f"{core.alphabet}/{core.key}"
+        print(f"   {j:3} plant {i:2} {tag:15} floor 1 {'pass' if not r['f1'] else 'FAIL ' + ','.join(r['f1'])}; readback {rate:4.0%} (lm {statistics.median(x[0] for x in r['rb']):.4f}, amb2 {statistics.median(x[3] for x in r['rb']):.3f});"
+              f" null fails {null_fail:4.0%} (lm {statistics.median(x[0] for x in r['null']):.3f}); floors 2+3 {'-' if jt is None else f'{jt:.0%} of {r["draws"]}'}")
+    regress = None
+    if args.m2_parts:
+        m2 = {}
+        for path in args.m2_parts.split(","):
+            for line in Path(path).read_text().splitlines():
+                if line.startswith("RESULT "):
+                    x = json.loads(line[7:])
+                    if x.get("kind") == "plant":
+                        m2[x["i"]] = unpack_masks(x["packed"])[0] if "packed" in x else [int(h, 16) for h in x["masks"]]
+        per = CHECK_LANGUAGES * len(sx.AXIS_F)
+        same = [j for j, (i, core) in enumerate(variants) if (core.alphabet, core.key) == ("fold", "drawn") and i in m2 and recs[j]["masks"] == m2[i][:per]]
+        base = [j for j, (i, core) in enumerate(variants) if (core.alphabet, core.key) == ("fold", "drawn") and recs[j]["masks"]]
+        regress = len(same) == len(base) == len(plants())
+        print(f"\n  REGRESS: fold with the drawn key, draw 1 ({per} texts) equal to the check of measure 2 in {len(same)} of {len(base)} plants ({len(m2)} plants in the parts of measure 2) -> {'SAME' if regress else 'DIFFERENT'}")
+    print("\n  CONTROLS (must fail): " + "; ".join(f"{k} lmcer {v['lm']:.3f} amb2 {v['amb2']:.3f} -> {'FAILS, OK' if not v['passed'] else 'PASSES, CHECK BROKEN'}" for k, v in sorted(controls.items())))
+    controls_ok = not any(v["passed"] for v in controls.values())
+    passed = rb_ok and null_ok and f1_ok and f23_ok and controls_ok and regress is not False
+    print(f"  CHECK {'PASSED' if passed else 'FAILED'} (readback >= {KEEP:.0%} every variant {rb_ok}, nulls fail {null_ok}, floor 1 {f1_ok}, floors 2+3 joint {f23_ok}, controls fail {controls_ok}, regress {regress})")
+    sieve_data.put("sieve_pool_check_m3", {"measure": 3, "kept": kept2, "passed": passed, "readback_ok": rb_ok, "nulls_fail": null_ok, "floor1_ok": f1_ok, "floors23_ok": f23_ok, "controls_fail": controls_ok, "regress": regress, "variants": len(variants)})
+
+
+PREDICTION_M3 = """PREDICTION (written before the numbers of this run, 24 Oct 2026): every variant reads back by lmcer in >= 95 % of the
+  seeds (the audit: 29 of 29 plants lmcer <= 0.017 under fold and the drawn key, the lossy ones too; merge and drop
+  read amb2 0.000, so lmcer ~0); the designed key reads at least as well; the nulls fail in every seed (lmcer of a
+  reader with a wrong key ~0.8 to 0.9, as the blind machine of the audit 0.932); garbled (audit 0.389) and blind fail;
+  floors 2+3 of the new variants pass jointly as under measure 2 (sieve_alphabet: merge and drop 100 %; the designed
+  key only changes which letter sits on which cell); fold with the drawn key is measure 2's text bit for bit."""
+
+
+class Blind(sx.Device):
+    """Every cell writes the piece o at every turn: the text carries the number of letters only."""
+
+    def compute(self, pos, turn, quarter=None):
+        return ("o",)
+
+
 SKIP_PILOT = 240
 NOISE_SEED = 7_777_777
 
@@ -1459,6 +1743,11 @@ def skip_pilot_summary(args: argparse.Namespace) -> None:
         print(f"\n  VERDICT: twin/skip minus twin/noise: readback {rb_gap:+.1%}, floors 2+3 {h_gap:+.1%} (of {len(both)} pairs with all three); the sieve {'SEES' if sees else 'DOES NOT SEE'} the periodic skip (threshold {POWER:.0%})")
 
 
+def check_jobs_m3(per: int, draws: int) -> list[str]:
+    n = len(check_variants())
+    return [f"sieve_pool.py check --measure 3 --draws {draws} --plants {a}:{min(n, a + per)}" for a in range(0, n, per)]
+
+
 def check_jobs(per: int) -> list[str]:
     n = len(plants())
     return [f"sieve_pool.py check --plants {a}:{min(n, a + per)}" for a in range(0, n, per)]
@@ -1481,12 +1770,25 @@ def main() -> None:
     p.add_argument("--l2x-shards", default=None, help="run --space l2xd: the l2x shards (of --shards) whose seeing cores to run")
     p.add_argument("--units", default=None, help="run --space l2xd: rule-blind class units p.a.lo.hi,...")
     p.add_argument("--alphabet", default="fold", choices=sg.ALPHABET_MODES, help="run --space l2xd, summary: the plain alphabet (sieve_grammar Alphabet), fitted to the input's cells")
+    p.add_argument("--measure", type=int, default=sx.MEASURE, choices=sx.MEASURES, help="run, l2xd-jobs, summary, check, check-summary: the measurement (sieve_axes MEASURE); a job line without it is of measure 2")
+    p.add_argument("--key", default="drawn", choices=sx.KEY_MODES, help="measure 3, run --space l2xd, l2xd-jobs, summary: the machine's key (sieve_axes.key_for)")
+    p.add_argument("--plants-per-part", type=int, default=8, help="check-jobs --measure 3: variants a part")
+    p.add_argument("--draws", type=int, default=DRAWS_M3, help="check --measure 3: draws of floors 2+3 a new variant (0: readback and nulls only)")
+    p.add_argument("--m2-parts", default=None, help="check-summary --measure 3: comma-separated parts of the check of measure 2 (the regress of fold, drawn key)")
+    p.add_argument("--lm-tau", type=float, default=None, help="summary, measure 3: re-judge the readback at lmcer <= this")
     p.add_argument("files", nargs="*")
     a = p.parse_args()
-    if a.what == "check":
+    if a.what == "check" and a.measure == 3:
+        check_part_m3(a)
+    elif a.what == "check":
         check_part(a)
+    elif a.what == "check-summary" and a.measure == 3:
+        check_summary_m3(a)
     elif a.what == "check-summary":
         check_summary(a)
+    elif a.what == "check-jobs" and a.measure == 3:
+        for line in check_jobs_m3(a.plants_per_part, a.draws):
+            print(line)
     elif a.what == "check-jobs":
         for line in check_jobs(3):
             print(line)
@@ -1502,7 +1804,7 @@ def main() -> None:
     elif a.what == "run":
         run(a)
     elif a.what == "l2xd-jobs":
-        for line in l2xd_jobs(a.readback, a.files, a.alphabet):
+        for line in l2xd_jobs(a.readback, a.files, a.alphabet, a.measure, a.key):
             print(line)
     elif a.what == "skip-pilot":
         skip_pilot_part(a)

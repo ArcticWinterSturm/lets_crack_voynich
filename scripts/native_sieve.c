@@ -21,7 +21,7 @@ typedef unsigned char u8;
 #define SIGNS 12
 #define WORD_CAP 16384
 
-#define ABI 2
+#define ABI 3
 #define SEAM_TRIES 8
 
 typedef struct {
@@ -478,6 +478,8 @@ typedef struct {
     i32 *book_n, *book_piece;               /* per context (turn * 4 + quarter): BOOK_CAP pieces */
     unsigned long long *book_mask;          /* the cells (of the reader's) that write the piece there */
     i32 *book_done;
+    i32 *line_end;                          /* the number of words at the end of every line (sn_lmcer) */
+    i32 cap_lines, n_lines;
 } Read;
 
 /* sieve_axes.walk: clean (R given) is the reader's view, else the coarse words of the text, interned. */
@@ -660,6 +662,14 @@ static void walk(Walk *W, Read *R) {
                 }
             }
             automaton_fire(W, &quarter, last_cell, 2);
+            if (R) {
+                if (R->n_lines >= R->cap_lines) {
+                    R->error = 7;
+                    W->error = 5;
+                    break;
+                }
+                R->line_end[R->n_lines++] = R->n_words;
+            }
         }
     }
 }
@@ -773,6 +783,7 @@ EXPORT void sn_readback(Walk *W, Read *R) {
     R->n_words = R->n_units = R->n_letters = R->error = 0;
     R->word_off[0] = R->word_cut[0] = 0;
     R->amb = R->wrong = 0;
+    R->n_lines = 0;
     for (i32 k = 0; k < TURNS * 4; k++)
         R->book_done[k] = 0;
     walk(W, R);
@@ -828,6 +839,497 @@ EXPORT void sn_readback(Walk *W, Read *R) {
             R->wrong += !(alive == 1 && one_cell == R->cut_cell[cut0 + n] && one_end == i + R->cut_len[cut0 + n]);
             i += R->cut_len[cut0 + n];
         }
+    }
+}
+
+/* ------------------------------------------------------------------------- the reader with the language */
+
+/* sieve_lmreader.lmcer_errors over the reader's text of sn_readback (run it first: its codebook is reused). */
+typedef struct {
+    const double *table;                    /* logp of history a b and letter c at (a * v + b) * v + c, by rank */
+    const i32 *rank_of;                     /* the walk's char id -> the trigram's rank (sorted letters), -1 none */
+    double flat;                            /* logp with a history shorter than 2 letters: -log(v) */
+    i32 v, error;
+    i64 errors;
+} Lm;
+
+#define LM_BEAM 12
+#define LM_MAX 400
+#define LM_UNITS 256
+#define LM_POOL (1 << 22)
+#define LM_STRS (1 << 18)
+#define LM_TEXT_WORDS (1 << 15)
+#define LM_WCACHE (1 << 16)
+#define LM_WORDS 512
+#define LM_HASH 2048
+#define LM_VOCAB 1024
+
+static i32 lm_cnt[(LM_UNITS + 1) * (LM_UNITS + 1)];
+static u8 lm_pool[LM_POOL];
+static i32 lm_str_off[LM_STRS], lm_str_len[LM_STRS], lm_str_slot[LM_STRS];
+static i32 lm_n_pool, lm_n_strs;
+static i32 lm_wc[LM_WCACHE], lm_wc_first[LM_TEXT_WORDS], lm_wc_count[LM_TEXT_WORDS], lm_wc_none[LM_TEXT_WORDS];
+static i32 lm_back_parent[LM_WORDS * LM_BEAM], lm_back_str[LM_WORDS * LM_BEAM];
+static i32 lm_hash[LM_HASH];
+static i32 lm_tuple[LM_UNITS];
+static u8 lm_letters[64][64];
+static i32 lm_n_letters[64];
+static i32 lm_idx_done[TURNS * 4], lm_idx_off[TURNS * 4][LM_VOCAB + 1], lm_idx[TURNS * 4][BOOK_CAP];
+
+typedef struct {
+    const Walk *W;
+    Read *R;
+    Lm *L;
+    unsigned long long cells;
+    const i32 *u;
+    i32 n_units, cut0, letters, n_pool, n_strs, word_strs, overflow;
+} LmWord;
+
+/* The codebook at a context bucketed by the first unit of the piece (the order in a bucket is the book's; the
+   counts and the set of strings do not depend on it); NULL when the book overflowed. */
+static const i32 *lm_index(LmWord *X, i32 ctx) {
+    if (lm_idx_done[ctx])
+        return lm_idx[ctx];
+    i32 m = book(X->W, X->R, ctx, X->cells);
+    if (X->R->error)
+        return 0;
+    const i32 *bp = X->R->book_piece + ctx * BOOK_CAP;
+    i32 *off = lm_idx_off[ctx], nu = X->W->n_units;
+    for (i32 k = 0; k <= nu; k++)
+        off[k] = 0;
+    for (i32 x = 0; x < m; x++)
+        off[X->W->piece_units[X->W->piece_off[bp[x]]] + 1] += 1;
+    for (i32 k = 0; k < nu; k++)
+        off[k + 1] += off[k];
+    i32 fill[LM_VOCAB];
+    for (i32 k = 0; k < nu; k++)
+        fill[k] = off[k];
+    for (i32 x = 0; x < m; x++)
+        lm_idx[ctx][fill[X->W->piece_units[X->W->piece_off[bp[x]]]]++] = x;
+    lm_idx_done[ctx] = 1;
+    return lm_idx[ctx];
+}
+
+/* cuts' count of cell strings from (i, n) on, duplicates counted; -1 past LM_MAX (cuts returns None). */
+static i32 lm_count(LmWord *X, i32 i, i32 n) {
+    if (i == X->n_units)
+        return 1;
+    i32 *memo = &lm_cnt[i * (X->n_units + 1) + n];
+    if (*memo != -2)
+        return *memo;
+    i32 ctx = ctx_of(X->R, X->cut0, X->letters, n);
+    const i32 *ix = lm_index(X, ctx);
+    if (!ix)
+        return 0;
+    const i32 *bp = X->R->book_piece + ctx * BOOK_CAP;
+    const unsigned long long *bm = X->R->book_mask + ctx * BOOK_CAP;
+    i64 total = 0;
+    for (i32 j = lm_idx_off[ctx][X->u[i]]; j < lm_idx_off[ctx][X->u[i] + 1]; j++) {
+        i32 x = ix[j];
+        const i32 *p = X->W->piece_units + X->W->piece_off[bp[x]];
+        i32 pl = X->W->piece_len[bp[x]], e = i + pl;
+        if (e > X->n_units || !same_units(p, X->u + i, pl))
+            continue;
+        i32 rest = lm_count(X, e, n + 1);
+        if (rest < 0) {
+            *memo = -1;
+            return -1;
+        }
+        i32 k = 0;
+        for (unsigned long long b = bm[x]; b; b &= b - 1)
+            k += 1;
+        total += (i64)k * rest;
+        if (total > LM_MAX) {
+            *memo = -1;
+            return -1;
+        }
+    }
+    *memo = (i32)total;
+    return *memo;
+}
+
+static u32 lm_hash_of(const u8 *s, i32 n) {
+    u32 h = 2166136261u ^ (u32)n;
+    for (i32 k = 0; k < n; k++)
+        h = (h ^ s[k]) * 16777619u;
+    return h;
+}
+
+static i32 lm_same(const u8 *a, i32 na, const u8 *b, i32 nb) {
+    if (na != nb)
+        return 0;
+    for (i32 k = 0; k < na; k++)
+        if (a[k] != b[k])
+            return 0;
+    return 1;
+}
+
+/* Python's str order on letters by rank: the first differing letter, else the shorter first. */
+static i32 lm_less(i32 a, i32 b) {
+    const u8 *x = lm_pool + lm_str_off[a], *y = lm_pool + lm_str_off[b];
+    i32 nx = lm_str_len[a], ny = lm_str_len[b];
+    for (i32 k = 0; k < nx && k < ny; k++)
+        if (x[k] != y[k])
+            return x[k] < y[k];
+    return nx < ny;
+}
+
+/* Sort the strings lo..hi (distinct) in place, bottom-up merge sort. */
+static void lm_sort(i32 lo, i32 hi) {
+    static i32 tmp_off[LM_MAX + 1], tmp_len[LM_MAX + 1];
+    i32 n = hi - lo;
+    for (i32 width = 1; width < n; width *= 2) {
+        for (i32 a = 0; a < n; a += 2 * width) {
+            i32 mid = a + width < n ? a + width : n, end = a + 2 * width < n ? a + 2 * width : n;
+            i32 i = a, j = mid, k = 0;
+            while (i < mid || j < end) {
+                i32 take_j = i >= mid || (j < end && lm_less(lo + j, lo + i));
+                i32 from = lo + (take_j ? j++ : i++);
+                tmp_off[k] = lm_str_off[from];
+                tmp_len[k] = lm_str_len[from];
+                k++;
+            }
+            for (i32 x = 0; x < k; x++) {
+                lm_str_off[lo + a + x] = tmp_off[x];
+                lm_str_len[lo + a + x] = tmp_len[x];
+            }
+        }
+    }
+}
+
+/* strings_of for one cell string: every letter string of it into the word's distinct strings. */
+static void lm_expand(LmWord *X, i32 depth) {
+    i32 total = 1;
+    for (i32 k = 0; k < depth; k++) {
+        total *= lm_n_letters[lm_tuple[k]];
+        if (total > LM_MAX) {
+            X->overflow = 1;
+            return;
+        }
+    }
+    for (i32 idx = 0; idx < total && !X->overflow; idx++) {
+        if (X->n_pool + depth > LM_POOL || X->n_strs >= LM_STRS) {
+            X->L->error = 2;
+            X->overflow = 1;
+            return;
+        }
+        u8 *s = lm_pool + X->n_pool;
+        i32 rest = idx;
+        for (i32 k = depth - 1; k >= 0; k--) {
+            i32 c = lm_tuple[k], nl = lm_n_letters[c];
+            s[k] = lm_letters[c][rest % nl];
+            rest /= nl;
+        }
+        u32 h = lm_hash_of(s, depth) & (LM_HASH - 1);
+        i32 found = 0;
+        while (lm_hash[h] >= 0) {
+            i32 o = lm_hash[h];
+            if (lm_same(lm_pool + lm_str_off[o], lm_str_len[o], s, depth)) {
+                found = 1;
+                break;
+            }
+            h = (h + 1) & (LM_HASH - 1);
+        }
+        if (found)
+            continue;
+        if (X->word_strs >= LM_MAX) {
+            X->overflow = 1;
+            return;
+        }
+        lm_str_off[X->n_strs] = X->n_pool;
+        lm_str_len[X->n_strs] = depth;
+        lm_str_slot[X->n_strs] = (i32)h;
+        lm_hash[h] = X->n_strs;
+        X->n_pool += depth;
+        X->n_strs += 1;
+        X->word_strs += 1;
+    }
+}
+
+/* cuts' enumeration: every cell string of the word (only along counts > 0), each expanded. */
+static void lm_walk_cuts(LmWord *X, i32 i, i32 n, i32 depth) {
+    if (X->overflow)
+        return;
+    if (i == X->n_units) {
+        lm_expand(X, depth);
+        return;
+    }
+    i32 ctx = ctx_of(X->R, X->cut0, X->letters, n);
+    const i32 *ix = lm_index(X, ctx);
+    if (!ix)
+        return;
+    const i32 *bp = X->R->book_piece + ctx * BOOK_CAP;
+    const unsigned long long *bm = X->R->book_mask + ctx * BOOK_CAP;
+    for (i32 j = lm_idx_off[ctx][X->u[i]]; j < lm_idx_off[ctx][X->u[i] + 1] && !X->overflow; j++) {
+        i32 x = ix[j];
+        const i32 *p = X->W->piece_units + X->W->piece_off[bp[x]];
+        i32 pl = X->W->piece_len[bp[x]], e = i + pl;
+        if (e > X->n_units || !same_units(p, X->u + i, pl))
+            continue;
+        if (lm_count(X, e, n + 1) <= 0)
+            continue;
+        for (i32 c = 0; c < 64 && !X->overflow; c++)
+            if (bm[x] >> c & 1ull) {
+                lm_tuple[depth] = c;
+                lm_walk_cuts(X, e, n + 1, depth + 1);
+            }
+    }
+}
+
+static i32 lm_edit(const u8 *a, i32 na, const u8 *b, i32 nb) {
+    static i32 prev[LM_UNITS + 2], cur[LM_UNITS + 2];
+    for (i32 j = 0; j <= nb; j++)
+        prev[j] = j;
+    for (i32 i = 1; i <= na; i++) {
+        cur[0] = i;
+        for (i32 j = 1; j <= nb; j++) {
+            i32 v = prev[j] + 1;
+            if (cur[j - 1] + 1 < v)
+                v = cur[j - 1] + 1;
+            if (prev[j - 1] + (a[i - 1] != b[j - 1]) < v)
+                v = prev[j - 1] + (a[i - 1] != b[j - 1]);
+            cur[j] = v;
+        }
+        for (i32 j = 0; j <= nb; j++)
+            prev[j] = cur[j];
+    }
+    return prev[nb];
+}
+
+static u32 lm_word_hash(const Read *R, i32 w) {
+    u32 h = 2166136261u;
+    for (i32 k = R->word_off[w]; k < R->word_off[w + 1]; k++)
+        h = (h ^ (u32)R->units[k]) * 16777619u;
+    h = (h ^ 0xffffu) * 16777619u;
+    for (i32 k = R->word_cut[w]; k < R->word_cut[w + 1]; k++)
+        h = (h ^ (u32)(R->ctx_turn[k] * 4 + R->ctx_q[k])) * 16777619u;
+    return h;
+}
+
+/* The same cipher word in the same contexts: the same cuts and strings (the letters on the cells are the text's). */
+static i32 lm_same_word(const Read *R, i32 a, i32 b) {
+    i32 na = R->word_off[a + 1] - R->word_off[a], nb = R->word_off[b + 1] - R->word_off[b];
+    i32 la = R->word_cut[a + 1] - R->word_cut[a], lb = R->word_cut[b + 1] - R->word_cut[b];
+    if (na != nb || la != lb || !same_units(R->units + R->word_off[a], R->units + R->word_off[b], na))
+        return 0;
+    for (i32 k = 0; k < la; k++) {
+        i32 x = R->word_cut[a] + k, y = R->word_cut[b] + k;
+        if (R->ctx_turn[x] != R->ctx_turn[y] || R->ctx_q[x] != R->ctx_q[y])
+            return 0;
+    }
+    return 1;
+}
+
+/* cuts + strings_of of word w into the text's string pool: its strings sorted, or one empty string (None). */
+static void lm_word_strings(const Walk *W, Read *R, Lm *L, unsigned long long cells, i32 w, i32 *first, i32 *count, i32 *none) {
+    u32 hw = lm_word_hash(R, w) & (LM_WCACHE - 1);
+    while (lm_wc[hw] >= 0) {
+        i32 o = lm_wc[hw];
+        if (lm_same_word(R, o, w)) {
+            *first = lm_wc_first[o];
+            *count = lm_wc_count[o];
+            *none = lm_wc_none[o];
+            return;
+        }
+        hw = (hw + 1) & (LM_WCACHE - 1);
+    }
+    LmWord X = {W, R, L, cells, R->units + R->word_off[w], R->word_off[w + 1] - R->word_off[w], R->word_cut[w], R->word_cut[w + 1] - R->word_cut[w], lm_n_pool, lm_n_strs, 0, 0};
+    if (X.n_units > LM_UNITS || X.letters > LM_UNITS) {
+        L->error = 4;
+        return;
+    }
+    for (i32 k = 0; k < (X.n_units + 1) * (X.n_units + 1); k++)
+        lm_cnt[k] = -2;
+    if (lm_count(&X, 0, 0) >= 0)
+        lm_walk_cuts(&X, 0, 0, 0);
+    else
+        X.overflow = 1;
+    for (i32 s = lm_n_strs; s < X.n_strs; s++)
+        lm_hash[lm_str_slot[s]] = -1;
+    if (L->error)
+        return;
+    if (R->error) {
+        L->error = 6;
+        return;
+    }
+    i32 lo = lm_n_strs;
+    if (X.overflow) {
+        if (lo >= LM_STRS) {
+            L->error = 2;
+            return;
+        }
+        X.n_pool = lm_n_pool;
+        X.n_strs = lo + 1;
+        lm_str_off[lo] = lm_n_pool;
+        lm_str_len[lo] = 0;
+    } else {
+        lm_sort(lo, X.n_strs);
+    }
+    lm_n_pool = X.n_pool;
+    lm_n_strs = X.n_strs;
+    lm_wc[hw] = w;
+    lm_wc_first[w] = *first = lo;
+    lm_wc_count[w] = *count = X.n_strs - lo;
+    lm_wc_none[w] = *none = X.overflow;
+}
+
+EXPORT void sn_lmcer(const Walk *W, Read *R, Lm *L) {
+    L->errors = 0;
+    L->error = 0;
+    if (W->n_units > LM_VOCAB) {
+        L->error = 7;
+        return;
+    }
+    if (R->n_words > LM_TEXT_WORDS) {
+        L->error = 8;
+        return;
+    }
+    for (i32 k = 0; k < TURNS * 4; k++)
+        lm_idx_done[k] = 0;
+    for (i32 k = 0; k < LM_HASH; k++)
+        lm_hash[k] = -1;
+    for (i32 k = 0; k < LM_WCACHE; k++)
+        lm_wc[k] = -1;
+    lm_n_pool = lm_n_strs = 0;
+    unsigned long long cells = 0, on_cell[64];
+    for (i32 c = 0; c < 64; c++)
+        on_cell[c] = 0;
+    for (i32 k = 0; k < R->n_letters; k++) {
+        cells |= 1ull << R->cut_cell[k];
+        on_cell[R->cut_cell[k]] |= 1ull << R->cut_letter[k];
+    }
+    for (i32 c = 0; c < 64; c++) {
+        lm_n_letters[c] = 0;
+        for (i32 ch = 0; ch < 64; ch++)
+            if (on_cell[c] >> ch & 1ull) {
+                if (L->rank_of[ch] < 0) {
+                    L->error = 1;
+                    return;
+                }
+                lm_letters[c][lm_n_letters[c]++] = (u8)L->rank_of[ch];
+            }
+    }
+    i32 v = L->v, w0 = 0;
+    static u8 truth[LM_UNITS];
+    for (i32 line = 0; line < R->n_lines; line++) {
+        i32 w1 = R->line_end[line], n_words = w1 - w0;
+        if (n_words > LM_WORDS) {
+            L->error = 3;
+            return;
+        }
+        double score[LM_BEAM];
+        i32 h1[LM_BEAM], h2[LM_BEAM], hn[LM_BEAM], beam = 1;
+        score[0] = 0.0;
+        hn[0] = 0;
+        h1[0] = h2[0] = 0;
+        for (i32 wi = 0; wi < n_words; wi++) {
+            i32 w = w0 + wi, lo, n, none;
+            lm_word_strings(W, R, L, cells, w, &lo, &n, &none);
+            if (L->error)
+                return;
+            i32 letters = R->word_cut[w + 1] - R->word_cut[w];
+            if (!none) {
+                for (i32 k = 0; k < letters; k++)
+                    truth[k] = (u8)L->rank_of[R->cut_letter[R->word_cut[w] + k]];
+                i32 has_truth = 0;
+                for (i32 s = lo; s < lo + n && !has_truth; s++)
+                    has_truth = lm_same(lm_pool + lm_str_off[s], lm_str_len[s], truth, letters);
+                if (!has_truth) {
+                    L->error = 5;
+                    return;
+                }
+            }
+            static double psc[LM_UNITS + 1];
+            static i32 p1[LM_UNITS + 1], p2[LM_UNITS + 1], pn[LM_UNITS + 1];
+            double ns[LM_BEAM];
+            i32 n1[LM_BEAM], n2[LM_BEAM], nn[LM_BEAM], np[LM_BEAM], nstr[LM_BEAM], count = 0;
+            /* every logp is <= 0, so a score only falls: once the new beam is full, a candidate whose partial
+               score is not above its worst cannot enter it (the stable sort's ties stay out as well) */
+            /* every logp is <= 0, so a score only falls: once the new beam is full, a candidate whose partial
+               score is not above its worst cannot enter it (the stable sort's ties stay out as well). The strings
+               are sorted: a string sharing a prefix with the one before it shares its partial scores (the same
+               additions in the same order), and one sharing a prefix that already fell below the worst is out. */
+            for (i32 b = 0; b < beam; b++) {
+                if (count == LM_BEAM && !(score[b] > ns[count - 1]))
+                    break;
+                psc[0] = score[b];
+                p1[0] = h1[b];
+                p2[0] = h2[b];
+                pn[0] = hn[b];
+                i32 prev = -1, valid = 0, dead = LM_UNITS + 1;
+                for (i32 s = lo; s < lo + n; s++) {
+                    i32 len = lm_str_len[s], shared = 0;
+                    const u8 *str = lm_pool + lm_str_off[s];
+                    if (prev >= 0) {
+                        const u8 *ps = lm_pool + lm_str_off[prev];
+                        i32 pl = lm_str_len[prev];
+                        while (shared < len && shared < pl && ps[shared] == str[shared])
+                            shared++;
+                    }
+                    if (shared >= dead)
+                        continue;
+                    dead = LM_UNITS + 1;
+                    prev = s;
+                    i32 k = shared < valid ? shared : valid, cut = 0;
+                    for (; k < len; k++) {
+                        i32 ch = str[k];
+                        psc[k + 1] = psc[k] + (pn[k] < 2 ? L->flat : L->table[(p1[k] * v + p2[k]) * v + ch]);
+                        p1[k + 1] = p2[k];
+                        p2[k + 1] = ch;
+                        pn[k + 1] = pn[k] + (pn[k] < 2);
+                        if (count == LM_BEAM && !(psc[k + 1] > ns[LM_BEAM - 1])) {
+                            dead = k + 1;
+                            cut = 1;
+                            k++;
+                            break;
+                        }
+                    }
+                    valid = k;
+                    double sc = psc[len];
+                    if (cut || (count == LM_BEAM && !(sc > ns[LM_BEAM - 1])))
+                        continue;
+                    i32 a1 = p1[len], a2 = p2[len], an = pn[len];
+                    i32 at = count < LM_BEAM ? count : LM_BEAM - 1;
+                    while (at > 0 && ns[at - 1] < sc)
+                        at--;
+                    for (i32 k = count < LM_BEAM ? count : LM_BEAM - 1; k > at; k--) {
+                        ns[k] = ns[k - 1];
+                        n1[k] = n1[k - 1];
+                        n2[k] = n2[k - 1];
+                        nn[k] = nn[k - 1];
+                        np[k] = np[k - 1];
+                        nstr[k] = nstr[k - 1];
+                    }
+                    ns[at] = sc;
+                    n1[at] = a1;
+                    n2[at] = a2;
+                    nn[at] = an;
+                    np[at] = b;
+                    nstr[at] = s;
+                    if (count < LM_BEAM)
+                        count++;
+                }
+            }
+            for (i32 b = 0; b < count; b++) {
+                score[b] = ns[b];
+                h1[b] = n1[b];
+                h2[b] = n2[b];
+                hn[b] = nn[b];
+                lm_back_parent[wi * LM_BEAM + b] = np[b];
+                lm_back_str[wi * LM_BEAM + b] = nstr[b];
+            }
+            beam = count;
+        }
+        i32 b = 0;
+        for (i32 wi = n_words - 1; wi >= 0; wi--) {
+            i32 s = lm_back_str[wi * LM_BEAM + b], w = w0 + wi;
+            i32 cut0 = R->word_cut[w], letters = R->word_cut[w + 1] - cut0;
+            for (i32 k = 0; k < letters; k++)
+                truth[k] = (u8)L->rank_of[R->cut_letter[cut0 + k]];
+            L->errors += lm_edit(lm_pool + lm_str_off[s], lm_str_len[s], truth, letters);
+            b = lm_back_parent[wi * LM_BEAM + b];
+        }
+        w0 = w1;
     }
 }
 

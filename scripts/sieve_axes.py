@@ -49,6 +49,9 @@ Readback  as sieve_readback.py, but on LETTERS (RemoteFox, 24 Oct 2026, "oprav o
           some of KEYS keys (a language each) has amb2 <= TAU. Markers are cut off by place (the reader reads them
           as the setting). The look ahead past the true cut uses the true contexts (turn, quarter) of the
           following letters: generous to the machine. The letters are those the reader's text has (MEASURE).
+          Measure 3 (24 Oct 2026): the reader also knows the language (sieve_lmreader.lmcer_errors: every cut of a
+          word read as letter strings, a beam over the line scored by a letter trigram); pass when some key has
+          lmcer <= TAU, every key read (judge_readback_lm). The key: drawn (key_of) or designed (key_for).
 Nulls     neutral (MEASURE 2, 24 Oct 2026): the scribe writes a null with the wheel, never with the manuscript: a
           null is the piece a random letter's cell writes at the current turn and quarter (Device.write, so cell any
           draws its item); inside = one such piece after the letter, word = a null word of as many such pieces as
@@ -91,6 +94,7 @@ import sieve_grammar as sg  # noqa: E402
 import sieve_targets as st  # noqa: E402
 import sieve_data  # noqa: E402
 import native_sieve  # noqa: E402
+import sieve_lmreader as lmr  # noqa: E402
 
 Word = tuple[str, ...]
 Pos = tuple[int, int]
@@ -127,7 +131,14 @@ KEYS = 3
 READ_PAGES = 20
 # The measurement a record is made under: 1 = readback on cells, nulls from the manuscript (to 24 Oct 2026);
 # 2 = readback on letters, neutral nulls. Records of different measures never merge (sieve_pool.load_records).
+# 3 (24 Oct 2026, RemoteFox "asi to udělej"): the readback by a reader with the language, lmcer <= TAU (sieve_lmreader),
+# the value in the record; the text and floors 2+3 as measure 2. MEASURE stays the measure of a job that names none
+# (the jobs of measure 2 in the queue do not), a job of measure 3 says --measure 3.
 MEASURE = 2
+MEASURES = (2, 3)
+# The key of the machine, an axis of measure 3: drawn (sieve_grammar.key_of) or designed (sieve_lmreader.designed_key,
+# only where the input has at least as many cells as the alphabet has letters).
+KEY_MODES = ("drawn", "designed")
 SEAM_TRIES = 8
 NEW_DRIVERS = ("autokey", "prevfirst", "letter/w1+1", "letter/w1-1", "letter/w1+k", "letter/w1-k")
 DRIVERS = sg.DRIVERS + NEW_DRIVERS
@@ -190,10 +201,12 @@ class Core:
     trigger: str = "word"
     control: str = "input"
     alphabet: str = "fold"
+    key: str = "drawn"
 
     def __str__(self) -> str:
         quarters = "quarters none" if self.graph == "none" else f"quarters {self.graph} {self.trigger} {self.control}"
         tail = "" if self.alphabet == "fold" else f" | alphabet {self.alphabet}"
+        tail += "" if self.key == "drawn" else f" | key {self.key}"
         return f"{self.program} | {self.driver} k{self.step} | cell {self.cell} | {quarters}{tail}"
 
 
@@ -271,10 +284,11 @@ def parse_core(text: str) -> Core:
     driver, step = parts[1].split()
     cell = parts[2].split()[1]
     q = parts[3].split()[1:]
-    alphabet = parts[4].split()[1] if len(parts) > 4 else "fold"
+    tail = dict(x.split() for x in parts[4:])
+    alphabet, key = tail.get("alphabet", "fold"), tail.get("key", "drawn")
     if q[0] == "none":
-        return Core(sg.Program(vin, mids, vout), driver, int(step[1:]), cell, alphabet=alphabet)
-    return Core(sg.Program(vin, mids, vout), driver, int(step[1:]), cell, q[0], q[1], q[2], alphabet)
+        return Core(sg.Program(vin, mids, vout), driver, int(step[1:]), cell, alphabet=alphabet, key=key)
+    return Core(sg.Program(vin, mids, vout), driver, int(step[1:]), cell, q[0], q[1], q[2], alphabet, key)
 
 
 class Device(sg.Device):
@@ -650,6 +664,21 @@ def shape(hand: str) -> list[list[int]]:
     return _SHAPES[hand]
 
 
+def key_for(device: Device, core: Core, group: str, rng: random.Random, alphabet: str) -> dict[str, int]:
+    """The machine's key: drawn from rng (sieve_grammar.key_of), or the designed key (no draw)."""
+    if core.key == "drawn":
+        return sg.key_of(device, group, rng, alphabet)
+    key = lmr.designed_key(device, core, group, alphabet)
+    if key is None:
+        raise ValueError(f"{core}: the input has fewer cells ({len(device.cells)}) than {alphabet} has letters, no designed key")
+    return key
+
+
+def key_applies(cells: int, alphabet: str, key: str) -> bool:
+    """A designed key needs at least as many cells as letters: under fold FOLD_LETTERS, under merge / drop always (fitted)."""
+    return key == "drawn" or alphabet != "fold" or cells >= sg.FOLD_LETTERS
+
+
 def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Random, pages_shape: list[list[int]], f: float, errors: float, clean: bool, twin: Core | None = None):
     """
     The machine's text: yields (page, line, word) records. clean=True is the reader's view: no nulls, no q, no
@@ -658,7 +687,7 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
     with the twin's rule would set (same line turn, fed the true letters): the text read without the axis.
     """
     alphabet = sg.alphabet_name(core.alphabet, len(device.cells))
-    key = sg.key_of(device, group, rng, alphabet)
+    key = key_for(device, core, group, rng, alphabet)
     letters = list(key)
     source = neutral_source()
     seams = seam_firsts() if scribe.null == "seamword" and not clean else None
@@ -889,19 +918,26 @@ class Reader:
         return amb, wrong
 
 
-def readback(device: Device, core: Core, group: str, seed: int, pages: int = READ_PAGES, twin: Core | None = None) -> dict:
+def readback(device: Device, core: Core, group: str, seed: int, pages: int = READ_PAGES, twin: Core | None = None, measure: int | None = None) -> dict:
+    """
+    The reader's text of one key: amb2 and wrong (Reader.ambiguous); measure 3 also lmcer, the share of letters the
+    reader with the language reads wrong (sieve_lmreader.lmcer_errors over the lines of the text).
+    """
     if twin is None and native_sieve.active():
-        native = native_sieve.readback(device, core, group, seed, pages)
+        native = native_sieve.readback(device, core, group, seed, pages, measure)
         if native is not None:
             return native
     rng = random.Random(seed)
-    words: list[Written] = []
+    lines: list[list[Written]] = [[]]
     lost = 0.0
     for kind, value in walk(device, core, Scribe(), group, rng, shape("2")[:pages], 0.0, 0.0, clean=True, twin=twin):
         if kind == "word":
-            words.append(value)
+            lines[-1].append(value)
+        elif kind == "line":
+            lines.append([])
         elif kind == "lost":
             lost = value
+    words = [w for line in lines for w in line]
     on_cell: dict[int, set[str]] = {}
     for w in words:
         for (c, _), ch in zip(w.cut, w.chars):
@@ -912,15 +948,26 @@ def readback(device: Device, core: Core, group: str, seed: int, pages: int = REA
     for w in words:
         a, b = reader.ambiguous(w)
         amb, wrong = amb + a, wrong + b
-    return {"amb2": amb / max(1, letters), "wrong": wrong / max(1, letters), "lost": lost, "letters": letters}
+    out = {"amb2": amb / max(1, letters), "wrong": wrong / max(1, letters), "lost": lost, "letters": letters}
+    if measure == 3:
+        alphabet = sg.alphabet_name(core.alphabet, len(device.cells))
+        sorted_on_cell = {c: sorted(chs) for c, chs in on_cell.items()}
+        out["lmcer"] = lmr.lmcer_errors([x for x in lines if x], reader, sorted_on_cell, lmr.trigram(group, alphabet)) / max(1, letters)
+    return out
 
 
-def judge_readback(device: Device, core: Core, seed: int, keys: int = KEYS, pages: int = READ_PAGES, twin: Core | None = None) -> dict:
+def judge_readback(device: Device, core: Core, seed: int, keys: int = KEYS, pages: int = READ_PAGES, twin: Core | None = None, measure: int | None = None) -> dict:
     """
     KEYS texts, a language and key each; pass when some text has amb2 <= TAU (the true machine has one key). With
     a twin the text of `core` is read with the twin's turns and judged by the share of letters not read exactly
     (wrong): the reader without the axis must fail.
+
+    Measure 3 (no twin): pass when some text has lmcer <= TAU; every key is read (no stop at the first that
+    passes), so that the record's lmcer (the least) and lmk (per key) hold under any later threshold; amb2 the
+    least of the keys, lost and letters those of the key with the least lmcer.
     """
+    if measure == 3 and twin is None:
+        return judge_readback_lm(device, core, seed, keys, pages)
     rng = random.Random(seed)
     measure = "wrong" if twin is not None else "amb2"
     best = None
@@ -931,6 +978,13 @@ def judge_readback(device: Device, core: Core, seed: int, keys: int = KEYS, page
         if best[measure] <= TAU:
             break
     return {**best, "passed": best[measure] <= TAU}
+
+
+def judge_readback_lm(device: Device, core: Core, seed: int, keys: int, pages: int) -> dict:
+    rng = random.Random(seed)
+    per_key = [readback(device, core, group, rng.randrange(2**31), pages, measure=3) for group in rng.sample(sg.LANGUAGES, keys)]
+    best = min(per_key, key=lambda r: r["lmcer"])
+    return {**best, "amb2": min(r["amb2"] for r in per_key), "lmk": [r["lmcer"] for r in per_key], "passed": best["lmcer"] <= TAU}
 
 
 BENCH_READINGS = ("plain", "plain_bench_e")
