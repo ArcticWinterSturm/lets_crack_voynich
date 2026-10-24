@@ -423,8 +423,23 @@ static i32 append(i32 *buf, i32 n, const i32 *x, i32 m, Walk *W) {
 EXPORT i32 sn_abi(void) { return ABI; }
 EXPORT i32 sn_walk_size(void) { return (i32)sizeof(Walk); }
 
-/* sieve_axes.walk with clean=False (no twin): the coarse words of the text, interned. */
-EXPORT void sn_walk(Walk *W) {
+/*
+ * The reader's view of a text (sieve_axes.walk with clean=True, no twin) and what sieve_axes.Reader makes of it:
+ * every word's units, its true cut (cell, length) and the context (turn, quarter) of every letter; then the books
+ * of the reader per context and the counts of Reader.ambiguous.
+ */
+typedef struct {
+    i32 *units, *word_off, *word_cut, *cut_cell, *cut_len, *ctx_turn, *ctx_q;
+    i32 cap_units, cap_letters, cap_words;
+    i32 n_words, n_units, n_letters, error;
+    i64 amb, wrong;
+    i32 *book_n, *book_piece;               /* per context (turn * 4 + quarter): BOOK_CAP pieces */
+    unsigned long long *book_mask;          /* the cells (of the reader's) that write the piece there */
+    i32 *book_done;
+} Read;
+
+/* sieve_axes.walk: clean (R given) is the reader's view, else the coarse words of the text, interned. */
+static void walk(Walk *W, Read *R) {
     Rng *r = &W->rng;
     static i32 units[WORD_CAP], word[WORD_CAP], sym[WORD_CAP], front[64], back[64];
     Chunks g;
@@ -472,6 +487,21 @@ EXPORT void sn_walk(Walk *W) {
                         true_last = pu[pl - 1];
                         if (true_first < 0)
                             true_first = pu[0];
+                        if (R) {
+                            if (R->n_letters >= R->cap_letters) {
+                                R->error = 1;
+                                break;
+                            }
+                            R->cut_cell[R->n_letters] = cell;
+                            R->cut_len[R->n_letters] = pl;
+                            R->ctx_turn[R->n_letters] = turn;
+                            R->ctx_q[R->n_letters] = quarter;
+                            R->n_letters += 1;
+                            nu = append(units, nu, pu, pl, W);
+                            automaton_fire(W, &quarter, cell, 0);
+                            last_cell = cell;
+                            continue;
+                        }
                         double roll = random01(r);
                         if (roll < half) {
                             i32 other = (i32)randbelow(r, (u32)W->n_letters);
@@ -503,8 +533,17 @@ EXPORT void sn_walk(Walk *W) {
                             }
                         }
                     }
-                    if (nu)
+                    if (nu || (R && R->error))
                         break;
+                }
+                if (R && R->error) {
+                    W->error = 5;
+                    break;
+                }
+                if (!nu && R) {
+                    setting_end_word(W, &s, s.prev_last >= 0 ? s.prev_last : W->u_o, -1, back);
+                    words += 1;
+                    continue;
                 }
                 if (!nu) {
                     i32 src = (i32)randbelow(r, (u32)W->n_src);
@@ -513,6 +552,22 @@ EXPORT void sn_walk(Walk *W) {
                     true_first = units[0];
                 }
                 automaton_fire(W, &quarter, last_cell, 1);
+                if (R) {
+                    setting_end_word(W, &s, true_last, true_first, back);
+                    words += 1;
+                    if (R->n_words >= R->cap_words || R->n_units + nu > R->cap_units) {
+                        R->error = 2;
+                        W->error = 5;
+                        break;
+                    }
+                    for (i32 k = 0; k < nu; k++)
+                        R->units[R->n_units + k] = units[k];
+                    R->n_units += nu;
+                    R->n_words += 1;
+                    R->word_off[R->n_words] = R->n_units;
+                    R->word_cut[R->n_words] = R->n_letters;
+                    continue;
+                }
                 if (W->q_mode == Q_SEAM && units[0] == W->u_o && before_last == W->u_y) {
                     for (i32 k = nu; k > 0; k--)
                         units[k] = units[k - 1];
@@ -573,6 +628,164 @@ EXPORT void sn_walk(Walk *W) {
                 }
             }
             automaton_fire(W, &quarter, last_cell, 2);
+        }
+    }
+}
+
+EXPORT void sn_walk(Walk *W) { walk(W, 0); }
+
+#define LOOK 2
+#define BOOK_CAP 512
+
+/* Device.options: the pieces the cell may write at (turn, quarter), into out; returns their count. */
+static i32 options(const Walk *W, i32 cell, i32 turn, i32 quarter, i32 *out) {
+    i32 n = 0;
+    if (!W->any) {
+        i32 pc = W->det_write[(cell * TURNS + turn) * 4 + quarter];
+        if (pc >= 0)
+            out[n++] = pc;
+        return n;
+    }
+    i32 a = W->cell_start[cell], b = W->cell_start[cell + 1];
+    for (i32 pass = W->in_q ? 0 : 1; pass < 2; pass++) {
+        for (i32 k = a; k < b; k++) {
+            i32 pos = W->cell_pos[k];
+            if (pass == 0 && W->quarter_of[pos * TURNS + turn] != quarter)
+                continue;
+            i32 pc = W->piece_at[(pos * TURNS + turn) * 4 + quarter];
+            if (pc < 0)
+                continue;
+            i32 seen = 0;
+            for (i32 j = 0; j < n && !seen; j++)
+                seen = out[j] == pc;
+            if (!seen)
+                out[n++] = pc;
+        }
+        if (n)
+            return n;
+    }
+    return n;
+}
+
+/* Reader.book: the pieces at the context with the reader's cells that write them. */
+static i32 book(const Walk *W, Read *R, i32 ctx, unsigned long long cells) {
+    if (R->book_done[ctx])
+        return R->book_n[ctx];
+    i32 m = 0, opt[BOOK_CAP];
+    i32 *bp = R->book_piece + ctx * BOOK_CAP;
+    unsigned long long *bm = R->book_mask + ctx * BOOK_CAP;
+    for (i32 c = 0; c < W->n_cells; c++) {
+        if (!(cells >> c & 1ull))
+            continue;
+        i32 k = options(W, c, ctx / 4, ctx % 4, opt);
+        for (i32 j = 0; j < k; j++) {
+            i32 at = -1;
+            for (i32 x = 0; x < m && at < 0; x++)
+                if (bp[x] == opt[j])
+                    at = x;
+            if (at < 0) {
+                if (m >= BOOK_CAP) {
+                    R->error = 3;
+                    return 0;
+                }
+                at = m++;
+                bp[at] = opt[j];
+                bm[at] = 0;
+            }
+            bm[at] |= 1ull << c;
+        }
+    }
+    R->book_n[ctx] = m;
+    R->book_done[ctx] = 1;
+    return m;
+}
+
+static i32 same_units(const i32 *a, const i32 *b, i32 n) {
+    for (i32 k = 0; k < n; k++)
+        if (a[k] != b[k])
+            return 0;
+    return 1;
+}
+
+static i32 ctx_of(Read *R, i32 cut0, i32 letters, i32 n) {
+    i32 k = cut0 + (n < letters - 1 ? n : letters - 1);
+    return R->ctx_turn[k] * 4 + R->ctx_q[k];
+}
+
+/* Reader.ambiguous's ok: some reading of the units from i on reaches target. */
+static i32 reads_on(const Walk *W, Read *R, unsigned long long cells, const i32 *u, i32 n_units, i32 cut0, i32 letters, i32 i, i32 n, i32 target) {
+    if (i >= target)
+        return 1;
+    i32 ctx = ctx_of(R, cut0, letters, n);
+    i32 m = book(W, R, ctx, cells);
+    const i32 *bp = R->book_piece + ctx * BOOK_CAP;
+    for (i32 x = 0; x < m; x++) {
+        const i32 *p = W->piece_units + W->piece_off[bp[x]];
+        i32 pl = W->piece_len[bp[x]];
+        if (p[0] != u[i])
+            continue;
+        i32 e = i + pl;
+        if (e > target) {
+            if (target < n_units && same_units(p, u + i, target - i))
+                return 1;
+            continue;
+        }
+        if (same_units(p, u + i, pl) && reads_on(W, R, cells, u, n_units, cut0, letters, e, n + 1, target))
+            return 1;
+    }
+    return 0;
+}
+
+/* sieve_axes.readback (no twin): the reader's text, then amb and wrong of Reader.ambiguous over its words. */
+EXPORT void sn_readback(Walk *W, Read *R) {
+    R->n_words = R->n_units = R->n_letters = R->error = 0;
+    R->word_off[0] = R->word_cut[0] = 0;
+    R->amb = R->wrong = 0;
+    for (i32 k = 0; k < TURNS * 4; k++)
+        R->book_done[k] = 0;
+    walk(W, R);
+    if (R->error || W->error)
+        return;
+    unsigned long long cells = 0;
+    for (i32 k = 0; k < R->n_letters; k++) {
+        if (R->cut_cell[k] >= 64) {
+            R->error = 4;
+            return;
+        }
+        cells |= 1ull << R->cut_cell[k];
+    }
+    for (i32 w = 0; w < R->n_words; w++) {
+        const i32 *u = R->units + R->word_off[w];
+        i32 n_units = R->word_off[w + 1] - R->word_off[w];
+        i32 cut0 = R->word_cut[w], letters = R->word_cut[w + 1] - cut0;
+        i32 i = 0;
+        for (i32 n = 0; n < letters; n++) {
+            i32 ctx = ctx_of(R, cut0, letters, n);
+            i32 m = book(W, R, ctx, cells);
+            if (R->error)
+                return;
+            const i32 *bp = R->book_piece + ctx * BOOK_CAP;
+            const unsigned long long *bm = R->book_mask + ctx * BOOK_CAP;
+            i32 alive = 0, one_cell = -1, one_end = -1;
+            for (i32 x = 0; x < m && alive <= 1; x++) {
+                const i32 *p = W->piece_units + W->piece_off[bp[x]];
+                i32 pl = W->piece_len[bp[x]];
+                i32 e = i + pl;
+                if (p[0] != u[i] || e > n_units || !same_units(p, u + i, pl))
+                    continue;
+                i32 target = e + LOOK < n_units ? e + LOOK : n_units;
+                if (!reads_on(W, R, cells, u, n_units, cut0, letters, e, n + 1, target))
+                    continue;
+                for (i32 c = 0; c < 64; c++)
+                    if (bm[x] >> c & 1ull) {
+                        alive += 1;
+                        one_cell = c;
+                        one_end = e;
+                    }
+            }
+            R->amb += alive > 1;
+            R->wrong += !(alive == 1 && one_cell == R->cut_cell[cut0 + n] && one_end == i + R->cut_len[cut0 + n]);
+            i += R->cut_len[cut0 + n];
         }
     }
 }

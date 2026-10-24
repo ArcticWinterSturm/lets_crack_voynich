@@ -81,3 +81,22 @@ def test_a_text_and_its_measures_are_the_pythons(monkeypatch):
             got.append((pages, lost, values, r.getstate()))
         assert native_sieve.same(got[0][:3], got[1][:3]), str(core)
         assert got[0][3] == got[1][3]
+
+
+@needs_native
+def test_the_readback_is_the_pythons(monkeypatch):
+    import sieve_pool as sp
+    import sieve_axes as sx
+
+    monkeypatch.chdir(DATA)
+    space = sp.Space("l2x")
+    pick = random.Random(41)
+    for _ in range(3):
+        index = pick.randrange(space.size)
+        core = space.core_at(index)
+        device = sp.device_of(core.program)
+        got = []
+        for active in (False, True):
+            monkeypatch.setattr(native_sieve, "ACTIVE", active)
+            got.append(sx.readback(device, core, "latin", index, pages=6))
+        assert got[0] == got[1], str(core)

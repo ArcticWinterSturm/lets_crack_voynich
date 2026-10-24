@@ -1,7 +1,8 @@
 """
 The sieve's hot loops in native code (native_sieve.c through ctypes), optional and bit for bit the Python ones:
-sieve_axes.generate (the walk of a text with the scribe), sieve_targets.burn and the shuffling steps of
-sieve_targets.Lazy (M1, M2, M3a, M3y, M14). The random generator is CPython's own MT19937: the Python
+sieve_axes.generate (the walk of a text with the scribe), sieve_axes.readback without a twin (the reader's walk
+and Reader.ambiguous), sieve_targets.burn, the steps M1, M2, M3a, M3y, M9e, M9a, M14 of sieve_targets.Lazy, and
+M11, M27 on word ids. The random generator is CPython's own MT19937: the Python
 random.Random's state goes in (getstate), the C side draws exactly what random.py would draw (getrandbits,
 _randbelow, random, shuffle, choice, choices), the state comes back (setstate). So the texts, the measures and
 every later draw of the scan are the same numbers with or without the native code (test_native_sieve.py).
@@ -81,6 +82,20 @@ class Walk(ctypes.Structure):
     ]
 
 
+class Read(ctypes.Structure):
+    """The mirror of Read in native_sieve.c."""
+
+    _fields_ = [  # noqa: RUF012
+        *((name, P) for name in ("units", "word_off", "word_cut", "cut_cell", "cut_len", "ctx_turn", "ctx_q")),
+        *((name, I32) for name in ("cap_units", "cap_letters", "cap_words", "n_words", "n_units", "n_letters", "error")),
+        ("amb", ctypes.c_int64), ("wrong", ctypes.c_int64),
+        *((name, P) for name in ("book_n", "book_piece", "book_mask", "book_done")),
+    ]
+
+
+BOOK_CAP = 512
+
+
 def load() -> tuple[ctypes.CDLL | None, str]:
     """The library for this machine and the backend line, or None and why the Python code runs."""
     if os.environ.get("VOYNICH_NATIVE", "1") == "0":
@@ -128,6 +143,8 @@ def declare(lib: ctypes.CDLL) -> None:
     lib.sn_log2.argtypes = [ctypes.c_double]
     lib.sn_walk.restype = None
     lib.sn_walk.argtypes = [ctypes.POINTER(Walk)]
+    lib.sn_readback.restype = None
+    lib.sn_readback.argtypes = [ctypes.POINTER(Walk), ctypes.POINTER(Read)]
     lib.sn_burn.restype = None
     lib.sn_burn.argtypes = [ctypes.POINTER(Rng), P, I32]
     lib.sn_seam.restype = None
@@ -372,15 +389,19 @@ def machine_tables(device, core) -> dict:
 _SHAPES: dict = {}
 
 
-def shape_tables(hand: str) -> tuple:
-    """Cached by the shape object sieve_axes.shape returns (a test may put another one there)."""
+def shape_tables(hand: str, pages: int | None = None) -> tuple:
+    """
+    The shape of the hand (its first `pages` pages), cached by the shape object sieve_axes.shape returns (a test
+    may put another one there): (pages of line lengths, line lengths, lines a page, words).
+    """
     import sieve_axes as sx
 
-    pages = sx.shape(hand)
-    got = _SHAPES.get(hand)
-    if got is None or got[0] is not pages:
-        lines = [n for page in pages for n in page]
-        got = _SHAPES[hand] = (pages, i32s(lines), i32s(len(page) for page in pages), sum(lines))
+    whole = sx.shape(hand)
+    got = _SHAPES.get((hand, pages))
+    if got is None or got[4] is not whole:
+        shape = whole if pages is None else whole[:pages]
+        lines = [n for page in shape for n in page]
+        got = _SHAPES[hand, pages] = (shape, i32s(lines), i32s(len(page) for page in shape), sum(lines), whole)
     return got
 
 
@@ -399,13 +420,12 @@ def buffers(tokens: int) -> dict:
     return b
 
 
-def generate(device, core, scribe, group: str, f: float, rng: random.Random, hand: str, errors: float) -> tuple[list, float] | None:
+def prepare(device, core, scribe, group: str, f: float, errors: float, rng: random.Random, shape: tuple) -> tuple | None:
     """
-    sieve_axes.generate natively; None when this core cannot run natively (then the caller walks in Python, the
-    same text). key_of runs here in Python on rng, the rest of the walk in C on rng's state.
+    The Walk of sieve_axes.walk for this text, with key_of already drawn from rng here in Python (its first draws);
+    (walk, the arrays it points into, the unit tables), or None when the core cannot run natively.
     """
     import sieve_axes as sx
-    import sieve_grammar as sg
 
     m = machine_tables(device, core)
     if m["max_cell"] > 64:
@@ -415,7 +435,7 @@ def generate(device, core, scribe, group: str, f: float, rng: random.Random, han
     cells = list(range(m["n_cells"]))
     rng.shuffle(cells)
     key = {c: cells[i] if i < len(cells) else rng.choice(cells) for i, c in enumerate(g["letters"])}
-    pages_shape, lines, page_lines, tokens = shape_tables(hand)
+    pages_shape, lines, page_lines, tokens, _ = shape
     base, kind, every, spec = sx.driver_parts(core.driver)
     for u in ("e", "o", "y", "q", "k", "t", "p", "f", *m["places"]):
         uid(u)
@@ -454,6 +474,22 @@ def generate(device, core, scribe, group: str, f: float, rng: random.Random, han
     for name in ("tok_type", "type_off", "type_len", "type_syms", "hash"):
         setattr(w, name, ctypes.addressof(b[name]))
     w.cap_tokens, w.cap_types, w.cap_syms, w.hcap = tokens, tokens, b["cap_syms"], b["hcap"]
+    return w, (m, g, src, keep, b, seam_off, seam_word, lines, page_lines), ut
+
+
+def generate(device, core, scribe, group: str, f: float, rng: random.Random, hand: str, errors: float) -> tuple[list, float] | None:
+    """
+    sieve_axes.generate natively; None when this core cannot run natively (then the caller walks in Python, the
+    same text). key_of runs in Python on rng, the rest of the walk in C on rng's state.
+    """
+    import sieve_grammar as sg
+
+    shape = shape_tables(hand)
+    prepared = prepare(device, core, scribe, group, f, errors, rng, shape)
+    if prepared is None:
+        return None
+    w, refs, ut = prepared
+    pages_shape, b = shape[0], refs[4]
     state = rng.getstate()
     put_rng(state, w.rng)
     LIB.sn_walk(ctypes.byref(w))
@@ -480,6 +516,42 @@ def generate(device, core, scribe, group: str, f: float, rng: random.Random, han
     if sg.STEPS != TURNS:
         raise ValueError("native_sieve assumes 17 turns")
     return pages, (w.lost / w.done if w.done else 0.0)
+
+
+_READ: dict = {}
+
+
+def read_buffers(words: int) -> tuple[Read, list]:
+    got = _READ.get(words)
+    if got is None:
+        letters, units = words * 64, words * 256
+        keep = [(I32 * units)(), (I32 * (words + 1))(), (I32 * (words + 1))(), *((I32 * letters)() for _ in range(4)),
+                (I32 * (TURNS * 4))(), (I32 * (TURNS * 4 * BOOK_CAP))(), (ctypes.c_uint64 * (TURNS * 4 * BOOK_CAP))(), (I32 * (TURNS * 4))()]
+        r = Read()
+        for name, a in zip(("units", "word_off", "word_cut", "cut_cell", "cut_len", "ctx_turn", "ctx_q", "book_n", "book_piece", "book_mask", "book_done"), keep):
+            setattr(r, name, ctypes.addressof(a))
+        r.cap_units, r.cap_letters, r.cap_words = units, letters, words
+        got = _READ[words] = (r, keep)
+    return got
+
+
+def readback(device, core, group: str, seed: int, pages: int) -> dict | None:
+    """sieve_axes.readback without a twin natively; None: let Python do it (the same numbers)."""
+    import sieve_axes as sx
+
+    rng = random.Random(seed)
+    shape = shape_tables("2", pages)
+    prepared = prepare(device, core, sx.Scribe(), group, 0.0, 0.0, rng, shape)
+    if prepared is None or prepared[1][0]["n_cells"] > 64:
+        return None
+    w, refs, _ = prepared
+    r, _ = read_buffers(shape[3])
+    put_rng(rng.getstate(), w.rng)
+    LIB.sn_readback(ctypes.byref(w), ctypes.byref(r))
+    if w.error or r.error:
+        return None
+    letters = r.n_letters
+    return {"amb2": r.amb / max(1, letters), "wrong": r.wrong / max(1, letters), "lost": w.lost / w.done if w.done else 0.0, "letters": letters}
 
 
 # ------------------------------------------------------------------------------------------------ measures
@@ -757,6 +829,12 @@ def selfcheck(args: argparse.Namespace) -> None:
             texts += 1
             if not same(got[False][:3], got[True][:3]) or got[False][3] != got[True][3]:
                 raise SystemExit(f"DIFFER: core {index} {core} / {scribe} / {group} F {f} hand {hand} seed {seed}")
+        rb = {}
+        for mode in (False, True):
+            ACTIVE = mode
+            rb[mode] = sx.judge_readback(device, core, index)
+        if not same(rb[False], rb[True]):
+            raise SystemExit(f"DIFFER readback: core {index} {core}: {rb[False]} vs {rb[True]}")
         hand = sx.HANDS[c % 3]
         scribe = sp.scribes_for(index)[0]
         recs = {}
@@ -766,10 +844,10 @@ def selfcheck(args: argparse.Namespace) -> None:
         records += 1
         if not same(recs[False], recs[True]):
             raise SystemExit(f"DIFFER floors 2+3: core {index} {core} / {scribe} hand {hand}: {recs[False]} vs {recs[True]}")
-        print(f"core {c + 1}/{args.cores} {core}: {args.scribes} texts and floors 2+3 of hand {hand} ({recs[True]['texts']} texts) the same", flush=True)
+        print(f"core {c + 1}/{args.cores} {core}: {args.scribes} texts, the readback and floors 2+3 of hand {hand} ({recs[True]['texts']} texts) the same", flush=True)
     ACTIVE = LIB is not None
-    print(f"selfcheck passed: {texts} texts with their measures and rng, {records} records of floors 2+3, bit for bit; "
-          f"text + measures {t_py / texts:.3f} s python, {t_nat / texts:.3f} s native (x{t_py / max(t_nat, 1e-9):.1f})")
+    print(f"selfcheck passed: {texts} texts with their measures and rng, {records} readbacks and records of floors 2+3, bit for bit; "
+          f"a text with every measure (the scan stops at the first failing one) {t_py / texts:.3f} s python, {t_nat / texts:.3f} s native")
 
 
 def main() -> None:

@@ -815,6 +815,10 @@ class Reader:
 
 
 def readback(device: Device, core: Core, group: str, seed: int, pages: int = READ_PAGES, twin: Core | None = None) -> dict:
+    if twin is None and native_sieve.active():
+        native = native_sieve.readback(device, core, group, seed, pages)
+        if native is not None:
+            return native
     rng = random.Random(seed)
     words: list[Written] = []
     lost = 0.0
