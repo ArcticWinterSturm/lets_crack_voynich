@@ -20,7 +20,7 @@ failing) leaves LIB None and the Python code runs: the same result, slower. `BAC
 Run from data/ (the identity check on this machine: native against Python on real cores, every text and every
 record of floors 2+3 compared; in the pool by try on each architecture):
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/native_sieve.py selfcheck --cores 6
-~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --hosts rpi5-16-compute-1 --timeout 3600 ../scripts/native_sieve.py selfcheck --cores 6
+~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --hosts rpi5-16-compute-1 --timeout 3600 ../scripts/native_sieve.py selfcheck --cores 6 --force
 """
 
 from __future__ import annotations
@@ -94,9 +94,12 @@ class Read(ctypes.Structure):
 
 
 BOOK_CAP = 512
+# The architectures whose build passed `selfcheck` on a machine of the pool; another one runs the Python code
+# until it does (selfcheck --force loads it there for the check).
+VERIFIED = ("x86_64",)
 
 
-def load() -> tuple[ctypes.CDLL | None, str]:
+def load(force: bool = False) -> tuple[ctypes.CDLL | None, str]:
     """The library for this machine and the backend line, or None and why the Python code runs."""
     if os.environ.get("VOYNICH_NATIVE", "1") == "0":
         return None, "python (VOYNICH_NATIVE=0)"
@@ -109,6 +112,8 @@ def load() -> tuple[ctypes.CDLL | None, str]:
         entry = built.LIBRARIES.get(arch)
         if entry is None:
             return None, f"python (no native build for {arch})"
+        if arch not in VERIFIED and not force:
+            return None, f"python (the {arch} build is not verified yet: native_sieve.py selfcheck --force on such a machine)"
         blob = base64.b64decode(entry["data"])
         if hashlib.sha256(blob).hexdigest() != entry["sha256"]:
             return None, f"python (sha256 of the {arch} build does not match)"
@@ -783,13 +788,18 @@ def selfcheck(args: argparse.Namespace) -> None:
     family), texts of several scribes, languages and F compared word for word with the rng state after them, the
     measures of Lazy in the scan order with the rng after each, and the record of floors 2+3 of one hand.
     """
-    global ACTIVE
     import sieve_pool as sp
     import sieve_axes as sx
     import sieve_targets as st
 
-    print(f"backend: {BACKEND}; python {platform.python_version()}, {platform.machine()}", flush=True)
-    if LIB is None:
+    # Run as a script this is __main__; the sieve uses the module native_sieve, whose switch is the one to flip.
+    module = sys.modules["native_sieve"]
+    if args.force and module.LIB is None:
+        module.LIB, module.BACKEND = module.load(force=True)
+        module.ACTIVE = module.LIB is not None
+
+    print(f"backend: {module.BACKEND}; python {platform.python_version()}, {platform.machine()}", flush=True)
+    if module.LIB is None:
         raise SystemExit("no native library here: nothing to compare")
     space = sp.Space("l2x")
     pick = random.Random(args.seed)
@@ -809,10 +819,12 @@ def selfcheck(args: argparse.Namespace) -> None:
             seed = pick.randrange(2**31)
             got = {}
             for mode in (False, True):
-                ACTIVE = mode
+                module.ACTIVE = mode
                 r = random.Random(seed)
                 t0 = time.perf_counter()
                 pages, lost = sx.generate(device, core, scribe, group, f, r, hand)
+                if hasattr(pages, "native") != mode:
+                    raise SystemExit("the switch did not reach the sieve: both runs would be the same code")
                 lazy = st.Lazy(pages, r, want)
                 vals = {}
                 for code in sp.FLOORS23_ORDER[hand]:
@@ -831,7 +843,7 @@ def selfcheck(args: argparse.Namespace) -> None:
                 raise SystemExit(f"DIFFER: core {index} {core} / {scribe} / {group} F {f} hand {hand} seed {seed}")
         rb = {}
         for mode in (False, True):
-            ACTIVE = mode
+            module.ACTIVE = mode
             rb[mode] = sx.judge_readback(device, core, index)
         if not same(rb[False], rb[True]):
             raise SystemExit(f"DIFFER readback: core {index} {core}: {rb[False]} vs {rb[True]}")
@@ -839,13 +851,13 @@ def selfcheck(args: argparse.Namespace) -> None:
         scribe = sp.scribes_for(index)[0]
         recs = {}
         for mode in (False, True):
-            ACTIVE = mode
+            module.ACTIVE = mode
             recs[mode] = sp.floors23_m1(device, core, scribe, hand, kept, random.Random(f"{index}/{hand}/{scribe}"))
         records += 1
         if not same(recs[False], recs[True]):
             raise SystemExit(f"DIFFER floors 2+3: core {index} {core} / {scribe} hand {hand}: {recs[False]} vs {recs[True]}")
         print(f"core {c + 1}/{args.cores} {core}: {args.scribes} texts, the readback and floors 2+3 of hand {hand} ({recs[True]['texts']} texts) the same", flush=True)
-    ACTIVE = LIB is not None
+    module.ACTIVE = module.LIB is not None
     print(f"selfcheck passed: {texts} texts with their measures and rng, {records} readbacks and records of floors 2+3, bit for bit; "
           f"a text with every measure (the scan stops at the first failing one) {t_py / texts:.3f} s python, {t_nat / texts:.3f} s native")
 
@@ -857,6 +869,7 @@ def main() -> None:
     c.add_argument("--cores", type=int, default=6)
     c.add_argument("--scribes", type=int, default=4)
     c.add_argument("--seed", type=int, default=24)
+    c.add_argument("--force", action="store_true", help="load a build of an architecture not in VERIFIED (to verify it)")
     args = p.parse_args()
     selfcheck(args)
 

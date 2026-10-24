@@ -41,6 +41,15 @@ def test_a_stale_source_or_a_bad_hash_falls_back_to_python(monkeypatch, tmp_path
     assert lib is None and "does not match" in backend
 
 
+def test_an_unverified_architecture_runs_python_unless_forced(monkeypatch):
+    monkeypatch.delenv("VOYNICH_NATIVE", raising=False)
+    monkeypatch.setattr(native_sieve, "VERIFIED", ())
+    lib, backend = native_sieve.load()
+    assert lib is None and "not verified" in backend
+    lib, backend = native_sieve.load(force=True)
+    assert (lib is None) == (native_sieve.LIB is None)
+
+
 @needs_native
 def test_the_generator_is_cpythons():
     r = random.Random(11)
