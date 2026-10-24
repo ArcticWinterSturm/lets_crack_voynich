@@ -40,7 +40,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-ABI = 1
+ABI = 2
 SOURCE = Path(__file__).resolve().with_name("native_sieve.c")
 TURNS = 17
 WORD_CAP = 16384
@@ -67,7 +67,7 @@ class Walk(ctypes.Structure):
             "cell_start", "cell_pos", "piece_at", "quarter_of", "det_write", "piece_off", "piece_len", "piece_units",
             "cell_place", "unit_place", "succ", "succ_len", "row_off", "row_len", "row_units", "sign_unit", "sign_place",
             "key_cell", "letter_cell", "word_off", "word_len", "chars", "syl_off", "syl_start", "syl_len",
-            "src_off", "src_len", "src_units", "seam_off", "seam_word", "sw_off", "sw_len", "sw_units", "pool", "bench_of",
+            "src_off", "src_len", "src_units", "seam_off", "seam_first", "pool", "bench_of",
             "shape", "page_lines")),
         ("f", ctypes.c_double), ("errors", ctypes.c_double),
         *((name, I32) for name in (
@@ -86,7 +86,7 @@ class Read(ctypes.Structure):
     """The mirror of Read in native_sieve.c."""
 
     _fields_ = [  # noqa: RUF012
-        *((name, P) for name in ("units", "word_off", "word_cut", "cut_cell", "cut_len", "ctx_turn", "ctx_q")),
+        *((name, P) for name in ("units", "word_off", "word_cut", "cut_cell", "cut_len", "cut_letter", "ctx_turn", "ctx_q")),
         *((name, I32) for name in ("cap_units", "cap_letters", "cap_words", "n_words", "n_units", "n_letters", "error")),
         ("amb", ctypes.c_int64), ("wrong", ctypes.c_int64),
         *((name, P) for name in ("book_n", "book_piece", "book_mask", "book_done")),
@@ -94,10 +94,10 @@ class Read(ctypes.Structure):
 
 
 BOOK_CAP = 512
-# The architectures whose build passed `selfcheck` on a machine of the pool (aarch64: rpi5-16-compute-1, 24 Oct
-# 2026); another one runs the Python code
-# until it does (selfcheck --force loads it there for the check).
-VERIFIED = ("x86_64", "aarch64")
+# The architectures whose build passed `selfcheck` on a machine of the pool; another one runs the Python code
+# until it does (selfcheck --force loads it there for the check). aarch64 passed on rpi5-16-compute-1 on 24 Oct
+# 2026 for ABI 1; ABI 2 (readback on letters, neutral nulls) is not verified there yet.
+VERIFIED = ("x86_64",)
 
 
 def load(force: bool = False) -> tuple[ctypes.CDLL | None, str]:
@@ -254,38 +254,28 @@ _SOURCES: dict = {}
 
 
 def sources() -> dict:
-    """The foreign source words and the seam words (sieve_grammar.foreign_source, seam_source) as unit arrays."""
-    import sieve_grammar as sg
+    """The wheel's items and the seam's first symbols (sieve_axes.neutral_source, seam_firsts) as id arrays."""
+    import sieve_axes as sx
 
     of = _SOURCES.get("of")
-    if of is None or of[0] is not sg.foreign_source() or of[1] is not sg.seam_source():
+    if of is None or of[0] is not sx.neutral_source() or of[1] is not sx.seam_firsts():
         import sieve_targets as st
 
         _SOURCES.clear()
         _SEAM_INDEX.clear()
-        src = sg.foreign_source()
+        src = sx.neutral_source()
         off, lens, units = [], [], []
         for w in src:
             off.append(len(units))
             lens.append(len(w))
             units.extend(uids(w))
-        seams = sg.seam_source()
-        sw_off, sw_len, sw_units, by_sym = [], [], [], {}
-        for last, words in seams.items():
-            ids = []
-            for w in words:
-                ids.append(len(sw_off))
-                sw_off.append(len(sw_units))
-                sw_len.append(len(w))
-                sw_units.extend(uids(w))
-            by_sym[uid(last)] = ids
+        firsts = sx.seam_firsts()
+        by_sym = {uid(last): uids(symbols) for last, symbols in firsts.items()}
         for b in st.BENCH_LETTERS.values():
             uid(b)
-        import sieve_axes as sx
-
         pool = uids(sx.unit_pool())
-        _SOURCES.update(of=(src, seams), src_off=i32s(off), src_len=i32s(lens), src_units=i32s(units), n_src=len(src), by_sym=by_sym,
-                        sw_off=i32s(sw_off), sw_len=i32s(sw_len), sw_units=i32s(sw_units), pool=i32s(pool), n_pool=len(pool))
+        _SOURCES.update(of=(src, firsts), src_off=i32s(off), src_len=i32s(lens), src_units=i32s(units), n_src=len(src), by_sym=by_sym,
+                        pool=i32s(pool), n_pool=len(pool))
     return _SOURCES
 
 
@@ -293,7 +283,7 @@ _SEAM_INDEX: dict = {}
 
 
 def seam_index() -> tuple:
-    """seam_off over the whole vocabulary (it grows), seam_word."""
+    """seam_off over the whole vocabulary (it grows), seam_first."""
     n = len(VOCAB)
     if _SEAM_INDEX.get("n") != n:
         by_sym = sources()["by_sym"]
@@ -465,11 +455,11 @@ def prepare(device, core, scribe, group: str, f: float, errors: float, rng: rand
         setattr(w, name, ctypes.addressof(m[name]))
     for name in ("word_off", "word_len", "chars", "syl_off", "syl_start", "syl_len"):
         setattr(w, name, ctypes.addressof(g[name]))
-    for name in ("src_off", "src_len", "src_units", "sw_off", "sw_len", "sw_units", "pool"):
+    for name in ("src_off", "src_len", "src_units", "pool"):
         setattr(w, name, ctypes.addressof(src[name]))
     for name, a in keep.items():
         setattr(w, name, ctypes.addressof(a))
-    w.seam_off, w.seam_word, w.bench_of = ctypes.addressof(seam_off), ctypes.addressof(seam_word), ctypes.addressof(ut["bench_of"])
+    w.seam_off, w.seam_first, w.bench_of = ctypes.addressof(seam_off), ctypes.addressof(seam_word), ctypes.addressof(ut["bench_of"])
     w.shape, w.page_lines = ctypes.addressof(lines), ctypes.addressof(page_lines)
     w.f, w.errors = f, errors
     w.n_cells, w.n_lang_words, w.n_src, w.n_pool, w.n_letters, w.n_pages, w.n_units = m["n_cells"], g["n"], src["n_src"], src["n_pool"], len(key), len(pages_shape), len(VOCAB)
@@ -533,10 +523,10 @@ def read_buffers(words: int) -> tuple[Read, list]:
     got = _READ.get(words)
     if got is None:
         letters, units = words * 64, words * 256
-        keep = [(I32 * units)(), (I32 * (words + 1))(), (I32 * (words + 1))(), *((I32 * letters)() for _ in range(4)),
+        keep = [(I32 * units)(), (I32 * (words + 1))(), (I32 * (words + 1))(), *((I32 * letters)() for _ in range(5)),
                 (I32 * (TURNS * 4))(), (I32 * (TURNS * 4 * BOOK_CAP))(), (ctypes.c_uint64 * (TURNS * 4 * BOOK_CAP))(), (I32 * (TURNS * 4))()]
         r = Read()
-        for name, a in zip(("units", "word_off", "word_cut", "cut_cell", "cut_len", "ctx_turn", "ctx_q", "book_n", "book_piece", "book_mask", "book_done"), keep):
+        for name, a in zip(("units", "word_off", "word_cut", "cut_cell", "cut_len", "cut_letter", "ctx_turn", "ctx_q", "book_n", "book_piece", "book_mask", "book_done"), keep):
             setattr(r, name, ctypes.addressof(a))
         r.cap_units, r.cap_letters, r.cap_words = units, letters, words
         got = _READ[words] = (r, keep)

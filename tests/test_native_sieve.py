@@ -109,3 +109,34 @@ def test_the_readback_is_the_pythons(monkeypatch):
             monkeypatch.setattr(native_sieve, "ACTIVE", active)
             got.append(sx.readback(device, core, "latin", index, pages=6))
         assert got[0] == got[1], str(core)
+
+
+@needs_native
+def test_every_null_kind_and_a_folded_key_are_the_pythons(monkeypatch):
+    """The neutral nulls (inside, word, seamword) at a high F, cell any and one; the readback of a key on 10 cells."""
+    import sieve_pool as sp
+    import sieve_axes as sx
+
+    monkeypatch.chdir(DATA)
+    P = sx.sg.Program
+    cores = [sx.Core(P((3, "item"), (), (1, "arc")), "letter", 2, "one"), sx.Core(P((1, "item"), (), (1, "spoke")), "word", 3, "any", "free", "char", "input")]
+    for core in cores:
+        device = sp.device_of(core.program)
+        for null in sx.NULLS:
+            scribe = sx.Scribe("group", null, "update", "prefix_o_next", "word_last", "state")
+            got = []
+            for active in (False, True):
+                monkeypatch.setattr(native_sieve, "ACTIVE", active)
+                r = random.Random(11)
+                pages, lost = sx.generate(device, core, scribe, "latin", 0.5, r, "2")
+                got.append((pages, lost, r.getstate()))
+            assert native_sieve.same(got[0][:2], got[1][:2]), f"{core} {null}"
+            assert got[0][2] == got[1][2]
+    folded = sx.Core(P((3, "sign"), (), (3, "spoke")), "page", 0, "any", "free", "line", "input")
+    device = sp.device_of(folded.program)
+    got = []
+    for active in (False, True):
+        monkeypatch.setattr(native_sieve, "ACTIVE", active)
+        got.append(sx.readback(device, folded, "latin", 12345, pages=6))
+    assert got[0] == got[1]
+    assert got[0]["amb2"] > sx.TAU, "19 letters on 10 cells must not read back"

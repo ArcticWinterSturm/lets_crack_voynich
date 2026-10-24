@@ -83,6 +83,7 @@ def test_a_core_and_its_twin_write_the_same_text_and_get_the_same_record_from_th
 
 def test_twin_placeholders_take_their_twins_record_in_the_summary(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(sx, "MEASURE", 1)
     space = sieve_pool.space_of("l2xd")
     names = {str(sx.program_at(p, (2,))): p for p in range(space.programs)}
     dup, rep = names["in2item . out2above"], names["in2item . out1arc"]

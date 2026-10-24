@@ -1379,6 +1379,28 @@ remotefox = "Doplněk za řezem čtením zpět (23. 10.); optimalizaci udělej (
 agent = "Stejné jako sieve_pool_l2xd_cut; jednotlivá jádra po 1 shardu l2x complement (13 jader) na úlohu (agent 23. 10.)."
 
 [[family]]
+id = "sieve_pool_l2xd2_cut"
+pattern = '^sieve_pool_l2xd2_cut_'
+title = "sieve pool · l2xd2 · readback cut"
+description = "l2xd cut under measure 2 (sieve_axes.MEASURE): the readback on letters (two letters of the key on one cell are ambiguous) and neutral nulls (pieces the wheel writes, never words of the manuscript); every l2x shard and class again, records carry mv 2 and never merge with measure 1 (scripts/sieve_pool.py l2xd-jobs --readback cut)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Replaces sieve_pool_l2xd_cut (measure 1: readback on cells read a lossy key back with 0.0, nulls copied the manuscript into the text). Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo>n<k> = k rule blocks of classes, ...f<p>_<a>n<k> = k classes that fail floor 1."
+remotefox = "Oprav obojí (24. 10.): čtení zpět na písmenech, jak by četl čtenář s klíčem; výplně nesmí přidávat hotová slova rukopisu, šev dělá šifra (osa seamword zůstává)."
+agent = "Výplň = kus, který píše buňka náhodného písmene za daného otočení a čtvrtiny; nulové slovo má tolik kusů, kolik písmen mělo slovo před ním; šev: první kus losovaný až 8× tak, aby začínal prvním znakem slova, které v rukopisu (ruce 2+3) následuje po posledním znaku slova; prázdné slovo = náhodná položka kola; písmena čtenáře = ta, která jeho text má (agent 24. 10.)."
+
+[[family]]
+id = "sieve_pool_l2xd2_compl"
+pattern = '^sieve_pool_l2xd2_compl_'
+title = "sieve pool · l2xd2 · cut complement"
+description = "the complement of l2xd2 cut (floors 2+3 for the cores that do not read back on letters), measure 2 (scripts/sieve_pool.py l2xd-jobs --readback complement)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Replaces sieve_pool_l2xd_compl and sieve_pool_l2x_compl; runs after the cut family."
+remotefox = "Oprav obojí (24. 10.); doplněk za řezem čtením zpět (23. 10.)."
+agent = "Stejné jako sieve_pool_l2xd2_cut (agent 24. 10.)."
+
+[[family]]
 id = "sieve_pool"
 pattern = '^sieve_pool_'
 title = "sieve pool · every axis, per hand"

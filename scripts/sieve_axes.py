@@ -36,12 +36,25 @@ Machine   the grammar of sieve_grammar.py (VSTUP . 0-2 of POHYB/UPRAVA . VYSTUP,
                     wheel's state, the letter count and the automaton follow the true letter: never a slipped turn
                     or a left-out step.
 Core      program x rule x cell x quarters: what the reader must know. The scribe's axes are tried per core.
-Readback  as sieve_readback.py: the reader knows the setting (and the automaton's quarter of every letter), the
-          codebook at (turn, quarter) is what the scribe writes there (cell any: every item; else the one item the
-          rule picks); amb2 = share of letters with more than one candidate surviving a look ahead of 2 units;
-          pass when some of KEYS keys (a language each) has amb2 <= TAU. Markers are cut off by place (the reader
-          reads them as the setting). The look ahead past the true cut uses the true contexts (turn, quarter) of
-          the following letters: generous to the machine.
+Readback  as sieve_readback.py, but on LETTERS (RemoteFox, 24 Oct 2026, "oprav obojí"): the reader knows the key, the
+          setting (and the automaton's quarter of every letter); the codebook at (turn, quarter) is what the scribe
+          writes there (cell any: every item; else the one item the rule picks), each piece standing for every
+          letter of the text whose key cell writes it; amb2 = share of letters with more than one candidate
+          (letter, end) surviving a look ahead of 2 units: two letters on one cell (a key of 19 letters on fewer
+          cells, sieve_grammar.key_of) are ambiguous wherever that cell is written. Until 24 Oct the candidates
+          were cells, so a lossy substitution read back with 0.0 (671 of the 914 survivors of l2xd). Pass when
+          some of KEYS keys (a language each) has amb2 <= TAU. Markers are cut off by place (the reader reads them
+          as the setting). The look ahead past the true cut uses the true contexts (turn, quarter) of the
+          following letters: generous to the machine. The letters are those the reader's text has (MEASURE).
+Nulls     neutral (MEASURE 2, 24 Oct 2026): the scribe writes a null with the wheel, never with the manuscript: a
+          null is the piece a random letter's cell writes at the current turn and quarter (Device.write, so cell any
+          draws its item); inside = one such piece after the letter, word = a null word of as many such pieces as
+          the word before it has letters, seamword = the same, its first piece drawn (up to SEAM_TRIES times) to
+          begin with a coarse symbol that follows the word's last one in a line of the manuscript (hands 2+3,
+          seam_firsts: the seam rule is an axis, the scribe makes the seam; only the transition is taken, no word).
+          A word that writes nothing (every letter lost) is a random item of the wheel (neutral_source). Until 24
+          Oct the nulls were words of hands 2+3 (sieve_grammar.foreign_source, seam_source): at F 0.3 to 0.5 half
+          the text was the manuscript itself and floors 2+3 matched it by construction.
 Targets   per hand 1, 2, 3 (sieve_targets.json, plain and plain_bench_e): band = [min over the six stacks - tol,
           max + tol] of that hand, the hull over the bare bench read as e e and as e (23 Oct 2026, an alternative of
           every word, sieve_targets.py Bench); the text in the shape of the hand's even pages (bucket stack). Hands 4 and 5 (544 and 874 words of
@@ -51,7 +64,9 @@ What RemoteFox said vs what the agent added (axes, not fixed choices): RemoteFox
 several items, the centre has quarters and figures that point and look (hands, views), the inscriptions join the
 quarters, errors are local, every hand may have its own setting and algorithm. The agent chose: the successor by
 the letter's cell mod out-degree, the start in quarter 1, quarter 1 = the repetition from 309 degrees, the beak =
-the v of ring 4, arc as an output mode, the letter driver counts written letters only, error rate 4 % split evenly.
+the v of ring 4, arc as an output mode, the letter driver counts written letters only, error rate 4 % split evenly;
+and (24 Oct 2026, the controller's fix of the nulls) a null as a random letter's piece, a null word as long in
+letters as the word before it, SEAM_TRIES draws for the seam, a random wheel item for a word that writes nothing.
 """
 
 from __future__ import annotations
@@ -107,6 +122,10 @@ LOOK = 2
 TAU = 0.10
 KEYS = 3
 READ_PAGES = 20
+# The measurement a record is made under: 1 = readback on cells, nulls from the manuscript (to 24 Oct 2026);
+# 2 = readback on letters, neutral nulls. Records of different measures never merge (sieve_pool.load_records).
+MEASURE = 2
+SEAM_TRIES = 8
 NEW_DRIVERS = ("autokey", "prevfirst", "letter/w1+1", "letter/w1-1", "letter/w1+k", "letter/w1-k")
 DRIVERS = sg.DRIVERS + NEW_DRIVERS
 SHIFTS = ("+1", "-1", "+k", "-k")
@@ -579,13 +598,39 @@ def unit_pool() -> tuple[str, ...]:
     return _UNIT_POOL
 
 
+_NEUTRAL: dict[str, list[Word]] = {}
+
+
+def neutral_source() -> list[Word]:
+    """Every item of the wheel (all rings) as units, under the bench reading in force: the scribe's material."""
+    if sg.BENCH not in _NEUTRAL:
+        w = sg.wheel()
+        _NEUTRAL[sg.BENCH] = [u for r in sorted(w.rings) for t, _, _ in w.rings[r] if (u := sg.units_of(t))]
+    return _NEUTRAL[sg.BENCH]
+
+
+_SEAM_FIRSTS: list = [None, None]
+
+
+def seam_firsts() -> dict[str, list[str]]:
+    """For the last coarse symbol of a word, the first coarse symbols of the words after it (sieve_grammar.seam_source)."""
+    seams = sg.seam_source()
+    if _SEAM_FIRSTS[0] is not seams:
+        _SEAM_FIRSTS[:] = [seams, {last: [st.coarse(w)[0] for w in words] for last, words in seams.items()}]
+    return _SEAM_FIRSTS[1]
+
+
 @dataclass
 class Written:
-    """A word as the reader gets it: units (markers cut off), the true cut and the context of every letter."""
+    """
+    A word as the reader gets it: units (markers cut off), the true cut (cell, length) and the context of every
+    letter, and the plain letter of every cut.
+    """
 
     units: Word
     cut: list[tuple[int, int]]
     ctx: list[tuple[int, int]]
+    chars: list[str] = dataclasses.field(default_factory=list)
 
 
 _SHAPES: dict[str, list[list[int]]] = {}
@@ -608,8 +653,26 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
     """
     key = sg.key_of(device, group, rng)
     letters = list(key)
-    source = sg.foreign_source()
-    seams = sg.seam_source() if scribe.null == "seamword" and not clean else None
+    source = neutral_source()
+    seams = seam_firsts() if scribe.null == "seamword" and not clean else None
+
+    def null_piece(turn: int, quarter: int) -> Word | None:
+        return device.write(key[rng.choice(letters)], turn, quarter, core, rng)
+
+    def null_word(n_letters: int, last: str | None, turn: int, quarter: int) -> Word:
+        firsts = seams.get(last) if last is not None else None
+        target = rng.choice(firsts) if firsts else None
+        out: list[str] = []
+        for j in range(max(1, n_letters)):
+            p = null_piece(turn, quarter)
+            if j == 0 and target is not None:
+                for _ in range(SEAM_TRIES - 1):
+                    if p and st.coarse(p)[0] == target:
+                        break
+                    p = null_piece(turn, quarter)
+            if p:
+                out.extend(p)
+        return tuple(out) if out else rng.choice(source)
     chunks = sg.plain_chunks(group, scribe.unit, rng)
     pool = unit_pool()
     auto = Automaton(core)
@@ -635,6 +698,7 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
                 units: list[str] = []
                 cut: list[tuple[int, int]] = []
                 ctx: list[tuple[int, int]] = []
+                chars: list[str] = []
                 front: list[str] = []
                 back: list[str] = []
                 null_words = 0
@@ -667,16 +731,16 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
                         units.extend(written)
                         cut.append((cell, len(written)))
                         ctx.append((read_turn, quarter))
+                        chars.append(c)
                         auto.fire(cell, "char")
                         last_cell = cell
                         if clean:
                             continue
                         while rng.random() < f:
-                            src = rng.choice(source)
-                            n = min(len(piece), len(src))
                             if scribe.null == "inside":
-                                s = rng.randrange(len(src) - n + 1)
-                                units.extend(src[s : s + n])
+                                extra = null_piece(turn, quarter)
+                                if extra:
+                                    units.extend(extra)
                             else:
                                 null_words += 1
                     if units:
@@ -703,16 +767,13 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
                     reader.end_word(true_last, true_first)
                 words += 1
                 if clean:
-                    yield ("word", Written(tuple(units), cut, ctx))
+                    yield ("word", Written(tuple(units), cut, ctx, chars))
                 else:
                     yield ("word", st.coarse(tuple(marks_front + front + units + back + marks_back)))
                     before_last = (back + marks_back or units)[-1]
                 for _ in range(null_words):
                     if words < n_words:
-                        if seams is not None:
-                            null = rng.choice(seams.get(st.coarse(tuple(units))[-1]) or source)
-                        else:
-                            null = rng.choice(source)
+                        null = null_word(len(cut), st.coarse(tuple(units))[-1] if seams is not None else None, setting.current(), auto.quarter)
                         words += 1
                         yield ("word", st.coarse(null))
                         before_last = null[-1]
@@ -749,10 +810,13 @@ def generate(device: Device, core: Core, scribe: Scribe, group: str, f: float, r
 
 
 class Reader:
-    """The codebook of a device for the cells of a key at (turn, quarter), indexed by the first unit."""
+    """
+    The codebook of a device for the cells of a key at (turn, quarter), indexed by the first unit; letters: the
+    number of the text's letters on every cell (the key puts several letters on one cell when it has fewer cells).
+    """
 
-    def __init__(self, device: Device, core: Core, cells: set[int]) -> None:
-        self.device, self.core, self.cells = device, core, sorted(cells)
+    def __init__(self, device: Device, core: Core, cells: set[int], letters: dict[int, int]) -> None:
+        self.device, self.core, self.cells, self.letters = device, core, sorted(cells), letters
         self.books: dict[tuple[int, int], dict[str, list[tuple[Word, frozenset[int]]]]] = {}
 
     def book(self, ctx: tuple[int, int]) -> dict[str, list[tuple[Word, frozenset[int]]]]:
@@ -769,9 +833,10 @@ class Reader:
 
     def ambiguous(self, w: Written) -> tuple[int, int]:
         """
-        Letters of the word with more than one candidate surviving the look ahead LOOK on the true cut, and letters
-        whose surviving candidates are not exactly the true (cell, end): with the true contexts the true one always
-        survives, so both counts are equal; with a twin's contexts the second counts misreads and unread letters.
+        Letters of the word with more than one candidate (letter, end) surviving the look ahead LOOK on the true cut
+        (a piece stands for every letter of its cells), and letters whose surviving candidates are not exactly the
+        true (letter, end): with the true contexts the true one always survives, so both counts are equal; with a
+        twin's contexts the second counts misreads and unread letters.
         """
         u, n_units = w.units, len(w.units)
         memo: dict[tuple[int, int, int], bool] = {}
@@ -802,14 +867,17 @@ class Reader:
         i = 0
         for n, (cell, length) in enumerate(w.cut):
             alive = set()
+            count = 0
             for p, cells in self.book(ctx(n)).get(u[i], ()):
                 e = i + len(p)
                 if e <= n_units and p == u[i:e] and ok(e, n + 1, min(n_units, e + LOOK)):
-                    alive.update((c, e) for c in cells)
-                    if len(alive) > 1:
+                    for c in cells:
+                        alive.add((c, e))
+                        count += self.letters[c]
+                    if count > 1:
                         break
-            amb += len(alive) > 1
-            wrong += alive != {(cell, i + length)}
+            amb += count > 1
+            wrong += not (count == 1 and alive == {(cell, i + length)})
             i += length
         return amb, wrong
 
@@ -827,7 +895,11 @@ def readback(device: Device, core: Core, group: str, seed: int, pages: int = REA
             words.append(value)
         elif kind == "lost":
             lost = value
-    reader = Reader(device, core, {c for w in words for c, _ in w.cut})
+    on_cell: dict[int, set[str]] = {}
+    for w in words:
+        for (c, _), ch in zip(w.cut, w.chars):
+            on_cell.setdefault(c, set()).add(ch)
+    reader = Reader(device, core, set(on_cell), {c: len(chs) for c, chs in on_cell.items()})
     letters = sum(len(w.cut) for w in words)
     amb = wrong = 0
     for w in words:

@@ -21,7 +21,8 @@ typedef unsigned char u8;
 #define SIGNS 12
 #define WORD_CAP 16384
 
-#define ABI 1
+#define ABI 2
+#define SEAM_TRIES 8
 
 typedef struct {
     u32 mt[MT_N];
@@ -99,9 +100,8 @@ typedef struct {
     const i32 *letter_cell;                /* the key's letters in order -> cell */
     const i32 *word_off, *word_len, *chars;
     const i32 *syl_off, *syl_start, *syl_len;
-    const i32 *src_off, *src_len, *src_units;
-    const i32 *seam_off, *seam_word;       /* per coarse symbol: the seam words that may follow */
-    const i32 *sw_off, *sw_len, *sw_units;
+    const i32 *src_off, *src_len, *src_units; /* the wheel's items (sieve_axes.neutral_source) */
+    const i32 *seam_off, *seam_first;      /* per coarse symbol: the first symbols of the words that may follow */
     const i32 *pool;
     const i32 *bench_of;                   /* unit -> bench symbol, -1 */
     const i32 *shape, *page_lines;
@@ -420,16 +420,58 @@ static i32 append(i32 *buf, i32 n, const i32 *x, i32 m, Walk *W) {
     return n + m;
 }
 
+/* sieve_axes.walk's null_piece: the piece a random letter's cell writes at the turn and quarter, -1 none. */
+static i32 null_piece(Walk *W, i32 turn, i32 quarter) {
+    i32 other = (i32)randbelow(&W->rng, (u32)W->n_letters);
+    return device_write(W, W->letter_cell[other], turn, quarter);
+}
+
+/*
+ * sieve_axes.walk's null_word into out: max(1, n_letters) null pieces, the first drawn up to SEAM_TRIES times to
+ * begin with a first symbol of the seam after `last` (-1: no seam rule); none written: a random wheel item.
+ * sym is scratch for coarse.
+ */
+static i32 null_word(Walk *W, i32 n_letters, i32 last, i32 turn, i32 quarter, i32 *out, i32 *sym) {
+    Rng *r = &W->rng;
+    i32 target = -1;
+    if (last >= 0) {
+        i32 a = W->seam_off[last], b = W->seam_off[last + 1];
+        if (b > a)
+            target = W->seam_first[a + (i32)randbelow(r, (u32)(b - a))];
+    }
+    i32 n = 0, pieces = n_letters > 1 ? n_letters : 1;
+    for (i32 j = 0; j < pieces && !W->error; j++) {
+        i32 p = null_piece(W, turn, quarter);
+        if (j == 0 && target >= 0) {
+            for (i32 t = 0; t < SEAM_TRIES - 1; t++) {
+                if (p >= 0) {
+                    coarse(W, W->piece_units + W->piece_off[p], W->piece_len[p], sym);
+                    if (sym[0] == target)
+                        break;
+                }
+                p = null_piece(W, turn, quarter);
+            }
+        }
+        if (p >= 0)
+            n = append(out, n, W->piece_units + W->piece_off[p], W->piece_len[p], W);
+    }
+    if (!n) {
+        i32 src = (i32)randbelow(r, (u32)W->n_src);
+        n = append(out, 0, W->src_units + W->src_off[src], W->src_len[src], W);
+    }
+    return n;
+}
+
 EXPORT i32 sn_abi(void) { return ABI; }
 EXPORT i32 sn_walk_size(void) { return (i32)sizeof(Walk); }
 
 /*
  * The reader's view of a text (sieve_axes.walk with clean=True, no twin) and what sieve_axes.Reader makes of it:
- * every word's units, its true cut (cell, length) and the context (turn, quarter) of every letter; then the books
- * of the reader per context and the counts of Reader.ambiguous.
+ * every word's units, its true cut (cell, length, plain letter) and the context (turn, quarter) of every letter;
+ * then the books of the reader per context and the counts of Reader.ambiguous (candidates are letters).
  */
 typedef struct {
-    i32 *units, *word_off, *word_cut, *cut_cell, *cut_len, *ctx_turn, *ctx_q;
+    i32 *units, *word_off, *word_cut, *cut_cell, *cut_len, *cut_letter, *ctx_turn, *ctx_q;
     i32 cap_units, cap_letters, cap_words;
     i32 n_words, n_units, n_letters, error;
     i64 amb, wrong;
@@ -467,7 +509,7 @@ static void walk(Walk *W, Read *R) {
             i32 words = 0, last_cell = 0;
             while (words < n_words && !W->error) {
                 i32 nf = setting_start_word(W, &s, front);
-                i32 nu = 0, null_words = 0, true_last = -1, true_first = -1;
+                i32 nu = 0, null_words = 0, true_last = -1, true_first = -1, word_letters = 0;
                 for (i32 attempt = 0; attempt < 8 && !W->error; attempt++) {
                     i32 cw, cs, cl;
                     next_chunk(W, &g, &cw, &cs, &cl);
@@ -475,13 +517,14 @@ static void walk(Walk *W, Read *R) {
                     for (i32 ci = 0; ci < cl; ci++) {
                         W->done += 1;
                         i32 cell = W->key_cell[cc[ci]];
-                        i32 turn = setting_current(W, &s);
+                        i32 turn = setting_current(W, &s), letter_quarter = quarter;
                         i32 piece = cell >= 0 ? device_write(W, cell, turn, quarter) : -1;
                         if (piece < 0) {
                             W->lost += 1;
                             continue;
                         }
                         setting_advance(W, &s, cell);
+                        word_letters += 1;
                         const i32 *pu = W->piece_units + W->piece_off[piece];
                         i32 pl = W->piece_len[piece];
                         true_last = pu[pl - 1];
@@ -494,6 +537,7 @@ static void walk(Walk *W, Read *R) {
                             }
                             R->cut_cell[R->n_letters] = cell;
                             R->cut_len[R->n_letters] = pl;
+                            R->cut_letter[R->n_letters] = cc[ci];
                             R->ctx_turn[R->n_letters] = turn;
                             R->ctx_q[R->n_letters] = quarter;
                             R->n_letters += 1;
@@ -522,12 +566,10 @@ static void walk(Walk *W, Read *R) {
                         automaton_fire(W, &quarter, cell, 0);
                         last_cell = cell;
                         while (random01(r) < W->f) {
-                            i32 src = (i32)randbelow(r, (u32)W->n_src);
-                            i32 sl = W->src_len[src];
-                            i32 n = pl < sl ? pl : sl;
                             if (W->null_kind == N_INSIDE) {
-                                i32 st = (i32)randbelow(r, (u32)(sl - n + 1));
-                                nu = append(units, nu, W->src_units + W->src_off[src] + st, n, W);
+                                i32 extra = null_piece(W, turn, letter_quarter);
+                                if (extra >= 0)
+                                    nu = append(units, nu, W->piece_units + W->piece_off[extra], W->piece_len[extra], W);
                             } else {
                                 null_words += 1;
                             }
@@ -598,26 +640,16 @@ static void walk(Walk *W, Read *R) {
                 for (i32 k = 0; k < null_words; k++) {
                     if (words >= n_words)
                         continue;
-                    const i32 *nul;
-                    i32 nl;
+                    i32 last = -1;
                     if (W->null_kind == N_SEAMWORD) {
                         i32 cn = coarse(W, units, nu, sym);
-                        i32 last = sym[cn - 1];
-                        i32 a = W->seam_off[last], b = W->seam_off[last + 1];
-                        if (b > a) {
-                            i32 sw = W->seam_word[a + (i32)randbelow(r, (u32)(b - a))];
-                            nul = W->sw_units + W->sw_off[sw];
-                            nl = W->sw_len[sw];
-                        } else {
-                            i32 src = (i32)randbelow(r, (u32)W->n_src);
-                            nul = W->src_units + W->src_off[src];
-                            nl = W->src_len[src];
-                        }
-                    } else {
-                        i32 src = (i32)randbelow(r, (u32)W->n_src);
-                        nul = W->src_units + W->src_off[src];
-                        nl = W->src_len[src];
+                        last = sym[cn - 1];
                     }
+                    static i32 nbuf[WORD_CAP];
+                    i32 nl = null_word(W, word_letters, last, setting_current(W, &s), quarter, nbuf, sym);
+                    const i32 *nul = nbuf;
+                    if (W->error)
+                        break;
                     words += 1;
                     emit(W, sym, coarse(W, nul, nl, sym));
                     before_last = nul[nl - 1];
@@ -746,13 +778,22 @@ EXPORT void sn_readback(Walk *W, Read *R) {
     walk(W, R);
     if (R->error || W->error)
         return;
-    unsigned long long cells = 0;
+    unsigned long long cells = 0, on_cell[64];
+    i32 letters_on[64];
+    for (i32 c = 0; c < 64; c++)
+        on_cell[c] = 0;
     for (i32 k = 0; k < R->n_letters; k++) {
-        if (R->cut_cell[k] >= 64) {
+        if (R->cut_cell[k] >= 64 || R->cut_letter[k] >= 64) {
             R->error = 4;
             return;
         }
         cells |= 1ull << R->cut_cell[k];
+        on_cell[R->cut_cell[k]] |= 1ull << R->cut_letter[k];
+    }
+    for (i32 c = 0; c < 64; c++) {
+        letters_on[c] = 0;
+        for (unsigned long long m = on_cell[c]; m; m &= m - 1)
+            letters_on[c] += 1;
     }
     for (i32 w = 0; w < R->n_words; w++) {
         const i32 *u = R->units + R->word_off[w];
@@ -778,7 +819,7 @@ EXPORT void sn_readback(Walk *W, Read *R) {
                     continue;
                 for (i32 c = 0; c < 64; c++)
                     if (bm[x] >> c & 1ull) {
-                        alive += 1;
+                        alive += letters_on[c];
                         one_cell = c;
                         one_end = e;
                     }

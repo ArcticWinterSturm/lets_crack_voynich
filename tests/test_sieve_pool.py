@@ -273,6 +273,7 @@ def test_summary_leaves_stale_hand_2_records_out_and_the_rerun_wins(tmp_path, mo
     import json
 
     monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(sx, "MEASURE", 1)
     old = {"i": 5, "core": "x", "f1": [], "rbp": True, "hands": {h: {"p": True, "t": 1} for h in sx.HANDS}}
     new = dict(old, mo={"2": ["M11"]}, hands={h: {"p": True, "t": 1, **({"full": False, "mk": {"M11": [2.5, False, 0, 1]}} if h == "2" else {})} for h in sx.HANDS})
     cut_only = {"i": 6, "core": "y", "f1": [], "rbp": False}
@@ -390,6 +391,7 @@ def test_class_record_expands_into_the_l2x_cores_and_merges_with_l2x(tmp_path, m
     import json
 
     monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(sx, "MEASURE", 1)
     l2x, l2xd = sieve_pool.Space("l2x"), sieve_pool.Space("l2xd")
     prog, auto = 37, 85
     rec = {"cls": [prog, auto], "a": 19, "si": l2xd.index_of(prog, 0, auto), "v": [], "m": [], "sec": 0.0, "rb_sec": 0.0}
@@ -423,6 +425,9 @@ def test_rule_blocks_keep_one_readback_group_and_cover_every_rule():
 
 def test_l2xd_jobs_leave_taken_shards_to_l2x_and_name_every_job_apart(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(sx, "MEASURE", 1)
+    monkeypatch.setattr(sieve_pool, "SINGLES_PER_JOB", {"cut": 3, "complement": 1})
+    monkeypatch.setattr(sieve_pool, "BLOCKS_PER_JOB", {"cut": 1, "complement": 1})
     (tmp_path / "checkpoints" / "zpracovano").mkdir(parents=True)
     (tmp_path / "checkpoints" / "zpracovano" / "sieve_pool_l2x_cut_2of10.json").write_text('{"finished": true, "records": []}')
     (tmp_path / "checkpoints" / "sieve_pool_l2x_cut_3of10.json").write_text('{"finished": false, "records": []}')
@@ -474,3 +479,26 @@ def test_run_l2xd_runs_classes_and_the_seeing_cores_and_drops_a_checkpoint_for_o
     twin = {i for i, _ in cores if sieve_pool.twin_index(space, i) is not None}
     assert [r.get("blind", 0) for r in recs] == [int(c.driver != "word" and i not in twin) for i, c in cores]
     assert [i for i, s, m in calls] == [i for i, c in cores if c.driver == "word" and i not in twin] and not any(m or s is not None for _, s, m in calls)
+
+
+def test_measure_2_records_never_merge_with_measure_1_and_its_jobs_take_nothing(tmp_path, monkeypatch):
+    import json
+
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "checkpoints").mkdir()
+    old = {"i": 5, "core": "x", "f1": [], "rbp": True, "hands": {h: {"p": True, "t": 1} for h in sx.HANDS}}
+    new = dict(old, i=6, mv=2)
+    (tmp_path / "checkpoints" / "sieve_pool_l2x_cut_1of10.json").write_text(json.dumps({"finished": True, "records": [old, new]}))
+    assert [r["i"] for r in sieve_pool.load_records([])] == [6]
+    assert [r["i"] for r in sieve_pool.load_records([], measure=1)] == [5]
+    monkeypatch.setattr(sieve_pool, "L2XD_SHARDS", {"cut": 10, "complement": 10})
+    monkeypatch.setattr(sieve_pool, "SINGLES_PER_JOB", {"cut": 4, "complement": 1})
+    monkeypatch.setattr(sieve_pool, "BLOCKS_PER_JOB", {"cut": 4, "complement": 1})
+    monkeypatch.setattr(sieve_pool, "blind_classes", lambda: [(1, 2, True), (3, 4, False)])
+    lines = sieve_pool.l2xd_jobs("cut", [])
+    names = [lamac_queue.job_name(x.split()) for x in lines]
+    assert len(set(names)) == len(names) and all(n.startswith("sieve_pool_l2xd2_cut_") for n in names)
+    shards = sorted(int(s) for x in lines if "--l2x-shards" in x for s in x.split("--l2x-shards ")[1].split()[0].split(","))
+    assert shards == list(range(10))
+    units = [u for x in lines if "--units 1.2." in x for u in x.split("--units ")[1].split()[0].split(",")]
+    assert sorted(units) == sorted(f"1.2.{lo}.{hi}" for lo, hi in sieve_pool.rule_blocks()) and sum("--units 1.2." in x for x in lines) == 2
