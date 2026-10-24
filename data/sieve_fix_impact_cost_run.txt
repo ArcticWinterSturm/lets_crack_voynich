@@ -1,0 +1,8 @@
+COST of measure 2 from the l2xd cut jobs of the last 1.25 h: 430 seeing jobs, 574 class blocks; floors 2+3 of a core that reached them 38.7 s (mean of 1567)
+  per l2x shard (seeing cores): cut measure 1 62.0 s, measure 2 40.5 s; complement measure 2 2807.7 s
+  per l2x shard, measure 2 cut: median 18.9 s, p90 119.8 s
+  per class block: cut measure 1 144.0 s (median 2.1), measure 2 53.1 s (median 1.8, max 3677); complement measure 2 492.3 s
+  cut: 36040 l2x shards x 40.5 s + 15780 class blocks x 53.1 s = 638 core-h = 0.4 days of 60 slots
+    jobs of ~15 min: 22 l2x shards a seeing job (1639 jobs), 17 class blocks a class job (929 jobs)
+  complement: 36040 l2x shards x 2807.7 s + 15780 class blocks x 492.3 s = 30,266 core-h = 21.0 days of 60 slots
+    jobs of ~15 min: 1 l2x shards a seeing job (36040 jobs), 2 class blocks a class job (7890 jobs)

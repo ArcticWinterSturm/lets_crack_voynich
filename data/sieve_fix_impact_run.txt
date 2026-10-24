@@ -1,0 +1,86 @@
+What the two fixes of 24 Oct 2026 (RemoteFox: "oprav obojí") do to the results of the sieve l2x / l2xd measured
+before them (measure 1: readback on cells, nulls = words of hands 2+3), per hand.
+
+records of measure 1 that reached floors 2+3 (local checkpoints): 13856; survivors of some hand 2571; cut for every hand 11285
+survivors per hand: hand 1 1081, hand 2 1638, hand 3 215
+kept conditions: M2, M3a, M3y, M4, M6, M7, M8, M9e, M9a, M11, M13, M14b, M15, M27h, M27x, M28; mark only {'2': ('M11',)}
+
+1. READBACK ON LETTERS (measure 2), the records' own seeds
+  survivors: reads back on letters 975 of 2571
+   hand 1: 1081 survivors -> 297 read back on letters, the fix cuts 784
+   hand 2: 1638 survivors -> 732 read back on letters, the fix cuts 906
+   hand 3: 215 survivors -> 108 read back on letters, the fix cuts 107
+  by cells >= 19 (the 19 letters of every language fit) x reads back: {(False, False): 1596, (True, True): 699, (False, True): 276}
+  cut for every hand, sample 1000 of 11285: reads back on letters 367 (36.7%); all of them read back on cells
+
+2. NEUTRAL NULLS (measure 2): floors 2+3 again for 60 survivors and 60 cores cut for every hand (readback mark)
+  survivors:
+   hand 1: survived 31, still pass floors 2+3 0, and read back on letters 0; new passes 1 of 29 cut before, 0 of them read back on letters
+   hand 2: survived 31, still pass floors 2+3 8, and read back on letters 5; new passes 11 of 29 cut before, 0 of them read back on letters
+   hand 3: survived 3, still pass floors 2+3 2, and read back on letters 0; new passes 0 of 57 cut before, 0 of them read back on letters
+  cut for every hand:
+   hand 1: survived 0, still pass floors 2+3 0, and read back on letters 0; new passes 4 of 60 cut before, 0 of them read back on letters
+   hand 2: survived 0, still pass floors 2+3 0, and read back on letters 0; new passes 11 of 60 cut before, 2 of them read back on letters
+   hand 3: survived 0, still pass floors 2+3 0, and read back on letters 0; new passes 0 of 60 cut before, 0 of them read back on letters
+   in3sign . out3spoke | prevword k12 | cell one | quarters free char input: hands before 1, now 2; readback letters 0.53 FAIL; fails now 1: ; 3: 
+   in2unit . out2spoke | letter/w1-1 k4 | cell any | quarters views line both: hands before 1, now 2; readback letters 0.216 FAIL; fails now 1: ; 3: 
+   in3sign . out3below | prevfirst k13 | cell any | quarters inscriptions char input: hands before 1, now none; readback letters 0.429 FAIL; fails now 1: ; 2: ; 3: 
+   in3sign . out3spoke | prevword k2 | cell one | quarters free char input: hands before 1, now 2; readback letters 0.53 FAIL; fails now 1: ; 3: 
+   in3sign . out3spoke | prevfirst k10 | cell any | quarters inscriptions char input: hands before 1, now none; readback letters 0.587 FAIL; fails now 1: ; 2: ; 3: 
+   in1item . out2above | letter/w1-k k8 | cell beak | quarters hands word input: hands before 2, now none; readback letters 0.097 pass; fails now 1: ; 2: ; 3: 
+   in4item . out3arc | line k16 | cell beak | quarters views line input: hands before 2, now none; readback letters 0.091 pass; fails now 1: ; 2: ; 3: 
+   in2unit . out2spoke | autokey k8 | cell one | quarters free line input: hands before 1, now none; readback letters 0.152 FAIL; fails now 1: ; 2: ; 3: M11
+   in4item . out4above | letter/w1+1 k4 | cell one | quarters none: hands before 2, now 2; readback letters 0.099 pass; fails now 1: ; 3: M11
+   in3sign . out3spoke | word k15 | cell beak | quarters inscriptions char input: hands before 2, now none; readback letters 0.602 FAIL; fails now 1: ; 2: ; 3: 
+   in2sign . out4arc | none k0 | cell any | quarters free line both: hands before 2, now none; readback letters 0.212 FAIL; fails now 1: ; 2: ; 3: 
+   in2unit . out2spoke | letter/w1-1 k15 | cell any | quarters views line both: hands before 1, now 2; readback letters 0.216 FAIL; fails now 1: ; 3: 
+   in3sign . out3spoke | prevfirst k12 | cell one | quarters none: hands before 1, now none; readback letters 0.676 FAIL; fails now 1: ; 2: ; 3: 
+   in2unit . out2arc | letter/w1+k k7 | cell any | quarters free word input: hands before 1, now none; readback letters 0.141 FAIL; fails now 1: ; 2: ; 3: 
+   in1sign . out2arc | letter/w1+k k3 | cell beak | quarters free word output: hands before 1, now none; readback letters 0.478 FAIL; fails now 1: ; 2: ; 3: 
+   in3sign . out3below | line k3 | cell any | quarters free char input: hands before 1+2, now none; readback letters 0.504 FAIL; fails now 1: ; 2: ; 3: 
+   in2unit . out2spoke | letter/w1+1 k10 | cell one | quarters free line input: hands before 1, now none; readback letters 0.152 FAIL; fails now 1: ; 2: ; 3: M11
+   in1sign . out2arc | letter/w1+1 k13 | cell any | quarters free line both: hands before 1+2, now 2; readback letters 0.035 pass; fails now 1: ; 3: M11
+   in3sign . out3below | letter/w1+1 k3 | cell any | quarters views line input: hands before 2, now 1; readback letters 0.61 FAIL; fails now 2: ; 3: 
+   in1item . out1spoke | letter/w1+k k10 | cell one | quarters free word input: hands before 1, now none; readback letters 0.072 pass; fails now 1: ; 2: ; 3: 
+   in3sign . out3spoke | prevword k0 | cell any | quarters inscriptions line input: hands before 1+2, now 2; readback letters 0.59 FAIL; fails now 1: ; 3: 
+   in1sign . out1spoke | letter/w1-1 k16 | cell one | quarters hands char input: hands before 2, now none; readback letters 0.529 FAIL; fails now 1: ; 2: ; 3: 
+   in1sign . out2arc | prevfirst k13 | cell one | quarters hands word both: hands before 3, now 2+3; readback letters 0.166 FAIL; fails now 1: 
+   in3sign . out3spoke | autokey k11 | cell any | quarters inscriptions char input: hands before 1, now none; readback letters 0.587 FAIL; fails now 1: ; 2: ; 3: 
+   in3item . out1arc | prevfirst k12 | cell any | quarters free char input: hands before 2, now none; readback letters 0.071 pass; fails now 1: M27x; 2: M27x; 3: M27x
+   in1sign . out2arc | line k15 | cell any | quarters free line both: hands before 2, now 2; readback letters 0.032 pass; fails now 1: ; 3: M11
+   in1sign . out2arc | letter k12 | cell beak | quarters views char both: hands before 2, now none; readback letters 0.224 FAIL; fails now 1: ; 2: ; 3: 
+   in3item . out1spoke | letter/w1-k k12 | cell beak | quarters inscriptions word input: hands before 2, now none; readback letters 0.085 pass; fails now 1: ; 2: ; 3: 
+   in1item . out1spoke | indicator k4 | cell any | quarters hands word input: hands before 2, now none; readback letters 0.0 pass; fails now 1: ; 2: ; 3: 
+   in3sign . out3spoke | letter/w1+1 k14 | cell one | quarters inscriptions line input: hands before 1, now none; readback letters 0.66 FAIL; fails now 1: ; 2: ; 3: 
+   in3sign . out3spoke | letter k15 | cell beak | quarters inscriptions line input: hands before 2, now none; readback letters 0.598 FAIL; fails now 1: ; 2: ; 3: 
+   in3sign . out3arc | line k15 | cell any | quarters views char input: hands before 2, now none; readback letters 0.561 FAIL; fails now 1: ; 2: ; 3: M11
+   in1sign . out1below | letter/w1+k k9 | cell beak | quarters inscriptions line input: hands before 2, now 2; readback letters 0.584 FAIL; fails now 1: ; 3: 
+   in1sign . out1spoke | letter/w1-k k3 | cell one | quarters hands char input: hands before 2, now none; readback letters 0.529 FAIL; fails now 1: ; 2: ; 3: 
+   in3sign . out3below | letter/w1-1 k9 | cell any | quarters inscriptions word input: hands before 1, now none; readback letters 0.416 FAIL; fails now 1: ; 2: ; 3: 
+   in3sign . out3spoke | letter/w1+1 k12 | cell any | quarters inscriptions char input: hands before 1, now none; readback letters 0.587 FAIL; fails now 1: ; 2: ; 3: 
+   in3sign . out1spoke | prevfirst k5 | cell beak | quarters inscriptions char input: hands before 2, now none; readback letters 0.62 FAIL; fails now 1: ; 2: ; 3: 
+   in2unit . out2spoke | letter/w1-1 k9 | cell any | quarters views line both: hands before 1, now 2; readback letters 0.216 FAIL; fails now 1: ; 3: 
+   in3item . out3spoke | letter/w1-k k9 | cell any | quarters free word input: hands before 1, now none; readback letters 0.073 pass; fails now 1: M27h; 2: M27h; 3: M27h
+   in3item . out1arc | prevword k0 | cell beak | quarters none: hands before 2, now none; readback letters 0.045 pass; fails now 1: M27x; 2: M27x; 3: M27x
+   in4item . out4above | prevword k16 | cell one | quarters views char input: hands before 2, now none; readback letters 0.072 pass; fails now 1: ; 2: ; 3: 
+   in3sign . out2below | prevfirst k10 | cell one | quarters none: hands before 2, now none; readback letters 0.517 FAIL; fails now 1: ; 2: ; 3: 
+   in1sign . out2arc | line k5 | cell any | quarters free line both: hands before 2, now 2; readback letters 0.032 pass; fails now 1: ; 3: 
+   in2item . out2spoke | line k4 | cell one | quarters views line output: hands before 1, now 2; readback letters 0.114 FAIL; fails now 1: ; 3: 
+   in1sign . out2arc | letter/w1+k k7 | cell beak | quarters inscriptions line both: hands before 2, now none; readback letters 0.411 FAIL; fails now 1: ; 2: ; 3: M11
+   in3item . out3spoke | autokey k12 | cell any | quarters free word input: hands before 1, now none; readback letters 0.073 pass; fails now 1: M27h; 2: M27h; 3: M27h
+   in1sign . out2arc | letter/w1+1 k6 | cell one | quarters hands word both: hands before 3, now 3; readback letters 0.166 FAIL; fails now 1: ; 2: 
+   in2item . out2spoke | line k6 | cell one | quarters views line output: hands before 1, now 2; readback letters 0.114 FAIL; fails now 1: ; 3: 
+   in2unit . out2spoke | letter/w1-1 k12 | cell any | quarters views line both: hands before 1, now 2; readback letters 0.216 FAIL; fails now 1: ; 3: 
+   in3sign . out2below | autokey k14 | cell any | quarters free word input: hands before 1, now none; readback letters 0.571 FAIL; fails now 1: ; 2: ; 3: 
+   in3sign . out3below | line k2 | cell any | quarters free char input: hands before 1+2, now none; readback letters 0.504 FAIL; fails now 1: ; 2: ; 3: 
+   in2unit . out2spoke | letter/w1-1 k13 | cell any | quarters views line both: hands before 1, now 2; readback letters 0.216 FAIL; fails now 1: ; 3: 
+   in3sign . out3below | letter/w1+1 k6 | cell any | quarters inscriptions char input: hands before 1, now none; readback letters 0.429 FAIL; fails now 1: ; 2: ; 3: 
+   in3item . out3below | letter/w1+k k5 | cell any | quarters free line input: hands before 2, now 2; readback letters 0.0 pass; fails now 1: ; 3: 
+   in4sign . out4arc | letter/w1+k k6 | cell any | quarters inscriptions word input: hands before 2, now none; readback letters 0.053 pass; fails now 1: ; 2: ; 3: 
+   in3item . out3spoke | letter/w1+k k11 | cell beak | quarters hands char input: hands before 3, now none; readback letters 0.097 pass; fails now 1: ; 2: ; 3: 
+   in1sign . out2arc | letter/w1-1 k10 | cell beak | quarters free line both: hands before 2, now 2; readback letters 0.212 FAIL; fails now 1: ; 3: M11
+   in2unit . out2spoke | letter/w1+k k9 | cell any | quarters views line both: hands before 1, now 2; readback letters 0.216 FAIL; fails now 1: ; 3: 
+   in3sign . out3below | line k0 | cell any | quarters free char input: hands before 1+2, now none; readback letters 0.504 FAIL; fails now 1: ; 2: ; 3: 
+   in4sign . out4spoke | letter/w1+1 k7 | cell one | quarters hands line input: hands before 2, now none; readback letters 0.059 pass; fails now 1: ; 2: ; 3: 
+
+  time of a re-run (3 hands, readback mark): mean 9.7 s, max 16 s; total 1194 s
