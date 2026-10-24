@@ -1,0 +1,42 @@
+backend: native (x86_64, lib 4f560da8b830)
+  in4item . out1arc | prevword k16 | cell one | quarters views word output: cover 0.413 amb 0.185 word +0.4869 inner -0.0018  codebook 0.193 s, measure 0.143 s, python 5.64 s, same
+  in2sign . out4arc | letter k2 | cell beak | quarters free char output: cover 0.573 amb 0.329 word +0.4551 inner +0.0521  codebook 0.140 s, measure 0.279 s, python 8.12 s, same
+  in4sign . out4above | letter/w1+1 k16 | cell beak | quarters free char input: cover 0.467 amb 0.466 word +0.0786 inner -0.0008  codebook 0.059 s, measure 0.159 s
+  in3sign . out3spoke | prevfirst k0 | cell beak | quarters views char output: cover 0.168 amb 0.070 word +0.4901 inner -0.0004  codebook 0.039 s, measure 0.063 s
+  in1unit . out2above | letter/w1-1 k4 | cell one | quarters free word both: cover 0.419 amb 0.491 word +0.5819 inner -0.0029  codebook 0.173 s, measure 0.175 s
+  in1unit . out4above | word k9 | cell one | quarters free line output: cover 0.266 amb 0.499 word +0.2930 inner -0.0029  codebook 0.097 s, measure 0.106 s
+  in1unit . out1below | prevfirst k8 | cell beak | quarters hands char both: cover 0.165 amb 0.073 word +0.1723 inner +0.0002  codebook 0.096 s, measure 0.061 s
+  in1unit . out3spoke | word k9 | cell any | quarters views line output: cover 0.186 amb 0.502 word -0.0000 inner -0.0042  codebook 0.076 s, measure 0.095 s
+  in1unit . out1arc | line k5 | cell any | quarters free word both: cover 0.320 amb 0.318 word +0.6201 inner +0.0030  codebook 0.215 s, measure 0.139 s
+  in3unit . out3below | letter/w1-1 k10 | cell one | quarters inscriptions word input: cover 0.252 amb 0.119 word +0.1437 inner -0.0002  codebook 0.030 s, measure 0.105 s
+  in3unit . out4above | line k4 | cell any | quarters inscriptions line both: cover 0.217 amb 0.456 word -0.0037 inner -0.0041  codebook 0.116 s, measure 0.107 s
+  in1sign . out1below | letter/w1-k k14 | cell beak | quarters hands char output: cover 0.121 amb 0.051 word +0.3728 inner -0.0000  codebook 0.094 s, measure 0.081 s
+  in4item . out1below | line k6 | cell one | quarters free char output: cover 0.276 amb 0.328 word +0.2635 inner +0.0057  codebook 0.138 s, measure 0.176 s
+  in4item . out4spoke | letter/w1-1 k4 | cell any | quarters views word input: cover 0.772 amb 0.000 word +0.0426 inner +0.0029  codebook 0.021 s, measure 0.283 s
+  in1sign . out4arc | prevword k2 | cell any | quarters inscriptions char output: cover 0.301 amb 0.213 word +0.8324 inner -0.0034  codebook 0.080 s, measure 0.108 s
+  in4sign . out2below | letter/w1-1 k16 | cell beak | quarters hands word input: cover 0.633 amb 0.626 word +0.1949 inner +0.0340  codebook 0.071 s, measure 0.216 s
+  in4item . out1below | word k15 | cell beak | quarters inscriptions line output: cover 0.261 amb 0.386 word +0.7411 inner +0.0007  codebook 0.134 s, measure 0.096 s
+  in2item . out3below | prevfirst k10 | cell beak | quarters none: cover 0.092 amb 0.072 word +0.1079 inner -0.0000  codebook 0.015 s, measure 0.069 s
+  in4item . out2above | letter/w1+k k10 | cell any | quarters none: cover 0.784 amb 0.669 word +0.2165 inner +0.0829  codebook 0.073 s, measure 0.317 s
+  in4unit . out4below | letter/w1-1 k8 | cell any | quarters free word input: cover 0.000 amb 0.000 word None inner None  codebook 0.018 s, measure 0.064 s
+  in4item . out4below | indicator k15 | cell any | quarters free word both: cover 0.000 amb 0.000 word None inner None  codebook 0.041 s, measure 0.022 s
+  in1item . out1below | prevfirst k10 | cell any | quarters inscriptions char input: cover 0.697 amb 0.441 word +0.0605 inner +0.0133  codebook 0.081 s, measure 0.270 s
+  in2unit . out3arc | prevword k5 | cell beak | quarters inscriptions line input: cover 0.566 amb 0.584 word +0.0804 inner +0.0059  codebook 0.090 s, measure 0.130 s
+  in3item . out1spoke | letter/w1-1 k5 | cell beak | quarters inscriptions line input: cover 0.537 amb 0.402 word +0.6902 inner +0.0756  codebook 0.050 s, measure 0.199 s
+  in4unit . out1arc | word k4 | cell beak | quarters hands word both: cover 0.344 amb 0.063 word +0.2554 inner -0.0024  codebook 0.144 s, measure 0.142 s
+  in4item . out2above | word k13 | cell one | quarters free word both: cover 0.598 amb 0.681 word +0.4070 inner +0.0413  codebook 0.189 s, measure 0.183 s
+  in3unit . out1arc | indicator k5 | cell beak | quarters free char both: cover 0.236 amb 0.039 word +0.4306 inner -0.0000  codebook 0.113 s, measure 0.097 s
+  in1sign . out2arc | letter/w1+k k14 | cell beak | quarters free word output: cover 0.234 amb 0.000 word +0.0011 inner -0.0022  codebook 0.107 s, measure 0.101 s
+  in1item . out2above | letter/w1-1 k13 | cell any | quarters free line output: cover 0.592 amb 0.856 word +0.0309 inner +0.0027  codebook 0.386 s, measure 0.196 s
+  in3item . out3below | letter/w1-k k6 | cell any | quarters inscriptions line both: cover 0.150 amb 0.335 word -0.0182 inner -0.0052  codebook 0.147 s, measure 0.068 s
+  in1unit . out1below | letter/w1+k k10 | cell one | quarters free word input: cover 0.302 amb 0.195 word +0.5933 inner -0.0030  codebook 0.073 s, measure 0.102 s
+  in3item . out2above | prevfirst k14 | cell beak | quarters inscriptions word input: cover 0.624 amb 0.720 word +0.2366 inner +0.0173  codebook 0.084 s, measure 0.166 s
+  in4item . out3spoke | letter/w1-k k3 | cell beak | quarters hands line both: cover 0.175 amb 0.424 word +0.0725 inner -0.0015  codebook 0.043 s, measure 0.092 s
+  in4sign . out4below | letter/w1+k k7 | cell one | quarters views char both: cover 0.000 amb 0.000 word None inner None  codebook 0.033 s, measure 0.062 s
+  in2unit . out3arc | letter/w1+k k13 | cell one | quarters inscriptions word both: cover 0.614 amb 0.551 word +0.1993 inner +0.0255  codebook 0.131 s, measure 0.246 s
+  in3unit . out4above | line k11 | cell one | quarters free char output: cover 0.220 amb 0.308 word +0.2651 inner +0.0097  codebook 0.055 s, measure 0.141 s
+  in2item . out4arc | line k2 | cell one | quarters inscriptions char input: cover 0.613 amb 0.451 word +0.0950 inner +0.0197  codebook 0.054 s, measure 0.295 s
+  in3item . out2arc | indicator k2 | cell beak | quarters views char input: cover 0.462 amb 0.001 word +0.8269 inner +0.0542  codebook 0.079 s, measure 0.194 s
+  in1sign . out1above | prevfirst k6 | cell one | quarters views word input: cover 0.000 amb 0.000 word None inner None  codebook 0.004 s, measure 0.039 s
+  in3unit . out4below | word k15 | cell any | quarters inscriptions word both: cover 0.000 amb 0.000 word None inner None  codebook 0.069 s, measure 0.064 s
+hand 2, 10633 words: codebook 0.096 s, measure (native: two readings + link of word and inner, 10 draws each) 0.1413 s a machine; python 6.88 s

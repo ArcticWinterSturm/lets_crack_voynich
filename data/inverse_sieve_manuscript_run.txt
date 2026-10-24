@@ -1,0 +1,108 @@
+MANUSCRIPT through the inverse sieve (native (x86_64, lib 4f560da8b830)); text: ZL through the canon (coarse), RemoteFox's readings of f49v and f66r in place of ZL; stack bucket
+  machines: 914 survivors of the sieve (sieve_pool_survivors.txt), 300 random cores of l2x; reader marker none
+  link: excess on the text minus the excess on the seam-kept shuffle of the hand (every word swapped for one with the same first and last
+  symbol) read by the same machine; cover_x: coverage of the text minus coverage of the text with the units shuffled inside the words
+
+  HAND 1: 10333 words, 3642 readings in 269 s
+   survivor word   : -0.0441 / -0.0279 / -0.0007 / +0.0157 / +0.0425   (min / q10 / median / q90 / max, n 914)
+   survivor inner  : -0.0286 / -0.0243 / -0.0074 / +0.0006 / +0.0201   (min / q10 / median / q90 / max, n 914)
+   survivor cover  : +0.1644 / +0.2749 / +0.5696 / +0.8131 / +0.8136   (min / q10 / median / q90 / max, n 914)
+   survivor cover_x: -0.0387 / -0.0003 / +0.0000 / +0.0164 / +0.0626   (min / q10 / median / q90 / max, n 914)
+   random   word   : -0.0595 / -0.0347 / -0.0019 / +0.0298 / +0.0755   (min / q10 / median / q90 / max, n 266)
+   random   inner  : -0.0335 / -0.0169 / -0.0009 / +0.0071 / +0.0260   (min / q10 / median / q90 / max, n 266)
+   random   cover  : +0.0000 / +0.0000 / +0.3662 / +0.7342 / +0.8622   (min / q10 / median / q90 / max, n 300)
+   random   cover_x: -0.0516 / -0.0002 / +0.0091 / +0.0306 / +0.0579   (min / q10 / median / q90 / max, n 300)
+   top 5 by word (z by median/MAD over the 1180 machines):
+     +0.0755 (z +5.7)  link word +0.4441 inner -0.0054 cover 0.190 amb 0.11  random  in3unit . out1below | prevfirst k3 | cell one | quarters views char output
+     +0.0723 (z +5.5)  link word +0.4623 inner +0.0091 cover 0.206 amb 0.32  random  in4item . out3above | indicator k5 | cell beak | quarters inscriptions char output
+     +0.0719 (z +5.5)  link word +0.1086 inner -0.0000 cover 0.134 amb 0.13  random  in4unit . out4above | letter/w1+k k11 | cell any | quarters hands char output
+     +0.0606 (z +4.6)  link word +0.1676 inner -0.0079 cover 0.233 amb 0.35  random  in2unit . out3below | word k2 | cell one | quarters hands word output
+     +0.0554 (z +4.2)  link word +0.8235 inner +0.0041 cover 0.360 amb 0.32  random  in3sign . out2arc | letter k4 | cell one | quarters inscriptions word both
+   top 5 by inner (z by median/MAD over the 1180 machines):
+     +0.0260 (z +3.0)  link word +0.4210 inner +0.1597 cover 0.650 amb 0.41  random  in3item . out1below | letter/w1+k k11 | cell any | quarters views line input
+     +0.0232 (z +2.8)  link word -0.0341 inner +0.0234 cover 0.775 amb 0.74  random  in1item . out3arc | letter/w1+k k15 | cell any | quarters hands word both
+     +0.0222 (z +2.7)  link word +0.2252 inner +0.0327 cover 0.552 amb 0.67  random  in4unit . out2below | letter/w1+k k13 | cell beak | quarters views line both
+     +0.0204 (z +2.5)  link word +0.0321 inner -0.0027 cover 0.171 amb 0.22  random  in2unit . out4above | line k15 | cell one | quarters hands line both
+     +0.0201 (z +2.5)  link word +0.0081 inner +0.0170 cover 0.356 amb 0.10  survivor  in4sign . out1spoke | line k1 | cell beak | quarters hands line input
+   top 5 by cover (z by median/MAD over the 1214 machines):
+     +0.8622 (z +1.1)  link word -0.0715 inner -0.0197 cover 0.862 amb 0.70  random  in1item . out4arc | autokey k3 | cell any | quarters hands word input
+     +0.8499 (z +1.0)  link word +0.0553 inner +0.0737 cover 0.850 amb 0.08  random  in1item . out2below | letter/w1+1 k5 | cell any | quarters views char input
+     +0.8417 (z +1.0)  link word -0.0218 inner -0.0142 cover 0.842 amb 0.89  random  in2unit . out2below | line k15 | cell any | quarters none
+     +0.8136 (z +0.9)  link word -0.0369 inner -0.0138 cover 0.814 amb 0.00  survivor  in4item . out4spoke | word k8 | cell any | quarters inscriptions line input
+     +0.8136 (z +0.9)  link word -0.0369 inner -0.0138 cover 0.814 amb 0.00  survivor  in4item . out4spoke | word k10 | cell beak | quarters inscriptions line input
+   top 5 by cover_x (z by median/MAD over the 1214 machines):
+     +0.0626 (z +100.7)  link word +0.1577 inner +0.0050 cover 0.398 amb 0.06  survivor  in3item . out1arc | prevfirst k2 | cell beak | quarters inscriptions word input
+     +0.0579 (z +93.0)  link word +0.3021 inner +0.0628 cover 0.634 amb 0.47  random  in4item . out1below | letter/w1-1 k8 | cell any | quarters free line input
+     +0.0568 (z +91.3)  link word -0.0345 inner -0.0013 cover 0.647 amb 0.39  random  in4item . out1arc | autokey k15 | cell any | quarters hands line output
+     +0.0566 (z +91.0)  link word +0.4249 inner +0.0292 cover 0.500 amb 0.33  random  in4unit . out1below | word k13 | cell one | quarters inscriptions word input
+     +0.0538 (z +86.5)  link word +0.6973 inner +0.0003 cover 0.326 amb 0.12  random  in3unit . out1arc | prevfirst k3 | cell any | quarters free char input
+
+  HAND 2: 10633 words, 3642 readings in 291 s
+   survivor word   : -0.1088 / +0.0017 / +0.0209 / +0.0310 / +0.0561   (min / q10 / median / q90 / max, n 914)
+   survivor inner  : -0.0171 / -0.0069 / +0.0021 / +0.0080 / +0.0232   (min / q10 / median / q90 / max, n 914)
+   survivor cover  : +0.1603 / +0.2251 / +0.5703 / +0.7716 / +0.7723   (min / q10 / median / q90 / max, n 914)
+   survivor cover_x: -0.0618 / -0.0005 / +0.0000 / +0.0180 / +0.0873   (min / q10 / median / q90 / max, n 914)
+   random   word   : -0.0541 / -0.0175 / +0.0128 / +0.0430 / +0.1116   (min / q10 / median / q90 / max, n 266)
+   random   inner  : -0.0266 / -0.0069 / +0.0017 / +0.0152 / +0.0415   (min / q10 / median / q90 / max, n 266)
+   random   cover  : +0.0000 / +0.0000 / +0.3523 / +0.6904 / +0.8420   (min / q10 / median / q90 / max, n 300)
+   random   cover_x: -0.0751 / -0.0005 / +0.0084 / +0.0342 / +0.0788   (min / q10 / median / q90 / max, n 300)
+   top 5 by word (z by median/MAD over the 1180 machines):
+     +0.1116 (z +7.5)  link word +0.4966 inner +0.0495 cover 0.425 amb 0.54  random  in2sign . out4spoke | indicator k3 | cell any | quarters inscriptions char input
+     +0.0955 (z +6.2)  link word +0.1649 inner +0.0016 cover 0.171 amb 0.37  random  in3item . out3below | letter/w1+1 k14 | cell one | quarters hands word both
+     +0.0738 (z +4.4)  link word +0.4438 inner -0.0002 cover 0.125 amb 0.29  random  in3item . out3below | prevfirst k10 | cell any | quarters free word both
+     +0.0737 (z +4.4)  link word +0.3177 inner -0.0075 cover 0.174 amb 0.37  random  in2sign . out3above | indicator k8 | cell any | quarters hands word output
+     +0.0727 (z +4.3)  link word +0.3740 inner -0.0011 cover 0.175 amb 0.09  random  in1sign . out3below | prevword k0 | cell quarter | quarters none
+   top 5 by inner (z by median/MAD over the 1180 machines):
+     +0.0415 (z +7.0)  link word +0.6807 inner +0.1352 cover 0.564 amb 0.41  random  in4sign . out2arc | letter/w1-k k8 | cell any | quarters free char input
+     +0.0390 (z +6.5)  link word +0.4258 inner +0.0825 cover 0.586 amb 0.46  random  in4item . out1below | letter/w1-1 k8 | cell any | quarters free line input
+     +0.0345 (z +5.7)  link word +0.9513 inner +0.0725 cover 0.437 amb 0.47  random  in3sign . out2spoke | letter/w1-1 k16 | cell beak | quarters free line input
+     +0.0315 (z +5.2)  link word +0.8100 inner +0.1329 cover 0.372 amb 0.64  random  in1item . out3above | letter/w1+k k7 | cell any | quarters free char both
+     +0.0313 (z +5.2)  link word +0.3139 inner +0.1216 cover 0.710 amb 0.82  random  in3item . out2spoke | letter/w1-k k12 | cell beak | quarters hands word input
+   top 5 by cover (z by median/MAD over the 1214 machines):
+     +0.8420 (z +1.2)  link word -0.0567 inner -0.0327 cover 0.842 amb 0.66  random  in1item . out4arc | autokey k3 | cell any | quarters hands word input
+     +0.8185 (z +1.1)  link word +0.0505 inner +0.0975 cover 0.819 amb 0.08  random  in1item . out2below | letter/w1+1 k5 | cell any | quarters views char input
+     +0.8151 (z +1.1)  link word +0.0006 inner +0.0141 cover 0.815 amb 0.87  random  in2unit . out2below | line k15 | cell any | quarters none
+     +0.8037 (z +1.1)  link word +0.0494 inner +0.0086 cover 0.804 amb 0.90  random  in1unit . out2above | indicator k9 | cell any | quarters none
+     +0.7971 (z +1.0)  link word -0.0289 inner -0.0122 cover 0.797 amb 0.83  random  in1item . out2above | letter/w1-1 k6 | cell any | quarters hands word input
+   top 5 by cover_x (z by median/MAD over the 1214 machines):
+     +0.0873 (z +113.1)  link word +0.5854 inner +0.0223 cover 0.453 amb 0.10  survivor  in3item . out1arc | letter k14 | cell one | quarters hands char input
+     +0.0788 (z +102.2)  link word +0.0011 inner -0.0026 cover 0.647 amb 0.32  random  in4item . out1arc | autokey k15 | cell any | quarters hands line output
+     +0.0734 (z +95.2)  link word +0.4086 inner +0.0049 cover 0.366 amb 0.30  survivor  in3item . out1arc | prevfirst k10 | cell one | quarters inscriptions line input
+     +0.0704 (z +91.3)  link word +0.2369 inner +0.0994 cover 0.673 amb 0.14  random  in1item . out2above | letter/w1-k k2 | cell any | quarters views char output
+     +0.0690 (z +89.4)  link word +0.6141 inner +0.0124 cover 0.459 amb 0.18  survivor  in3item . out1arc | letter/w1+1 k4 | cell any | quarters inscriptions word input
+
+  HAND 3: 11856 words, 3642 readings in 337 s
+   survivor word   : -0.0434 / +0.0023 / +0.0177 / +0.0382 / +0.0699   (min / q10 / median / q90 / max, n 914)
+   survivor inner  : -0.0188 / -0.0021 / +0.0055 / +0.0092 / +0.0171   (min / q10 / median / q90 / max, n 914)
+   survivor cover  : +0.1444 / +0.2307 / +0.5221 / +0.7604 / +0.7608   (min / q10 / median / q90 / max, n 914)
+   survivor cover_x: -0.0468 / -0.0006 / +0.0000 / +0.0192 / +0.0714   (min / q10 / median / q90 / max, n 914)
+   random   word   : -0.1121 / -0.0225 / +0.0088 / +0.0403 / +0.1048   (min / q10 / median / q90 / max, n 266)
+   random   inner  : -0.0422 / -0.0070 / +0.0014 / +0.0117 / +0.0365   (min / q10 / median / q90 / max, n 266)
+   random   cover  : +0.0000 / +0.0000 / +0.3276 / +0.6642 / +0.8152   (min / q10 / median / q90 / max, n 300)
+   random   cover_x: -0.0439 / -0.0022 / +0.0070 / +0.0284 / +0.0740   (min / q10 / median / q90 / max, n 300)
+   top 5 by word (z by median/MAD over the 1180 machines):
+     +0.1048 (z +4.7)  link word +0.8199 inner +0.0007 cover 0.204 amb 0.45  random  in1unit . out1below | prevfirst k3 | cell any | quarters free word both
+     +0.0979 (z +4.3)  link word +0.2869 inner -0.0050 cover 0.156 amb 0.31  random  in2sign . out3above | indicator k8 | cell any | quarters hands word output
+     +0.0850 (z +3.6)  link word +0.8090 inner +0.0023 cover 0.170 amb 0.29  random  in3unit . out1below | letter k1 | cell one | quarters views line both
+     +0.0699 (z +2.8)  link word +0.4306 inner -0.0002 cover 0.148 amb 0.01  survivor  in3sign . out1spoke | prevfirst k2 | cell beak | quarters free word input
+     +0.0659 (z +2.6)  link word +0.1056 inner +0.0000 cover 0.099 amb 0.08  random  in2sign . out4above | prevword k15 | cell any | quarters hands char output
+   top 5 by inner (z by median/MAD over the 1180 machines):
+     +0.0365 (z +5.0)  link word +0.0249 inner +0.0262 cover 0.529 amb 0.39  random  in1unit . out2arc | word k14 | cell any | quarters views line both
+     +0.0306 (z +4.1)  link word +0.0109 inner +0.0461 cover 0.721 amb 0.60  random  in3item . out2below | indicator k0 | cell one | quarters hands word input
+     +0.0301 (z +4.0)  link word -0.0027 inner +0.0345 cover 0.711 amb 0.75  random  in1item . out3arc | letter/w1+k k15 | cell any | quarters hands word both
+     +0.0274 (z +3.6)  link word +0.3748 inner +0.1041 cover 0.623 amb 0.42  random  in4sign . out2spoke | letter k13 | cell one | quarters inscriptions char output
+     +0.0258 (z +3.3)  link word +0.0565 inner +0.1289 cover 0.761 amb 0.89  random  in1item . out4spoke | letter/w1+k k4 | cell one | quarters free line input
+   top 5 by cover (z by median/MAD over the 1214 machines):
+     +0.8152 (z +1.1)  link word -0.0757 inner -0.0168 cover 0.815 amb 0.64  random  in1item . out4arc | autokey k3 | cell any | quarters hands word input
+     +0.7878 (z +1.0)  link word +0.0663 inner +0.0677 cover 0.788 amb 0.09  random  in1item . out2below | letter/w1+1 k5 | cell any | quarters views char input
+     +0.7839 (z +1.0)  link word +0.0030 inner +0.0143 cover 0.784 amb 0.84  random  in2unit . out2below | line k15 | cell any | quarters none
+     +0.7737 (z +1.0)  link word +0.0406 inner +0.0039 cover 0.774 amb 0.88  random  in1unit . out2above | indicator k9 | cell any | quarters none
+     +0.7697 (z +1.0)  link word -0.0356 inner -0.0018 cover 0.770 amb 0.78  random  in1item . out2above | letter/w1-1 k6 | cell any | quarters hands word input
+   top 5 by cover_x (z by median/MAD over the 1214 machines):
+     +0.0740 (z +83.7)  link word -0.0146 inner +0.0072 cover 0.616 amb 0.34  random  in4item . out1arc | autokey k15 | cell any | quarters hands line output
+     +0.0714 (z +80.8)  link word +0.4508 inner +0.0119 cover 0.401 amb 0.09  survivor  in3item . out1arc | letter k14 | cell one | quarters hands char input
+     +0.0637 (z +72.1)  link word +0.0211 inner +0.0026 cover 0.413 amb 0.35  survivor  in4item . out3arc | autokey k9 | cell quarter | quarters none
+     +0.0630 (z +71.3)  link word +0.4963 inner +0.0043 cover 0.382 amb 0.15  survivor  in3item . out1arc | letter k5 | cell one | quarters inscriptions line input
+     +0.0620 (z +70.2)  link word +0.2917 inner +0.0034 cover 0.335 amb 0.34  survivor  in3item . out1arc | prevfirst k10 | cell one | quarters inscriptions line input
+
+  reference: the level of a decipherment (true machines on plants of the shape of hand 2) is in inverse_sieve_check_run.txt
