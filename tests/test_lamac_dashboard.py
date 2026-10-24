@@ -327,6 +327,8 @@ FAMILY_SAMPLES = {
     "sieve_pool_l2xd2_compl": ["sieve_pool_l2xd2_compl_s7n4", "sieve_pool_l2xd2_compl_c37_85_134n20"],
     "sieve_pool_l2xd2merge_cut": ["sieve_pool_l2xd2merge_cut_s0n22", "sieve_pool_l2xd2merge_cut_c52_46_0n17"],
     "sieve_pool_l2xd2drop_cut": ["sieve_pool_l2xd2drop_cut_s0n22", "sieve_pool_l2xd2drop_cut_c52_46_0n17"],
+    "survread": ["survread_h2_0of47", "survread_h1_26of27"],
+    "survread_null": ["survread_null_h2_0of9", "survread_null_h3_0of1"],
     "sieve_pool": ["sieve_pool_l2_0of1000", "sieve_pool_l23_17of90000"],
 }
 SHADOWED_ON_PURPOSE = {

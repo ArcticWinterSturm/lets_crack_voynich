@@ -1423,6 +1423,28 @@ remotefox = "Postavit osu „abeceda zmenšená na počet buněk“ (RemoteFox 2
 agent = "Konkrétní sloučení doplnil agent (24. 10.), je to osa, ne pevná volba: abeceda se zmenší přesně na počet buněk vstupu; merge = pořadí h pryč (Alberti nemá H), q>c, g>c, f>p (jedno místo řady), b>p, d>t, m>n, l>r, o>u; drop = písmena jazyka za n nejčastějšími z textu vypadnou; výchozí skládání FOLD (k>c, x z>s, y j>i, v w>u, 19 písmen) je taky agentovo; jen vstupy pod 19 buněk, jádra se vstupem s >= 19 buňkami nechá úloha jako zástupce na."
 
 [[family]]
+id = "survread_null"
+pattern = '^survread_null_h'
+title = "survivor read · null machines"
+description = "random machines of the survivors' programs (another reading) and of any program reading hand 1, 2 or 3 the way the survivors are read: the null of the hand's gain (scripts/sieve_survivor_read.py null)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Jobs ...h<hand>_<n>of<k>: a few programs x NULL_N machines; summary pools them per hand x program with the far ones."
+remotefox = "Každého slibného kandidáta prověřit čtením jiného textu, výsledek vedle nul (23. 10.)."
+agent = "Nula = náhodná jádra téhož programu s jiným čtením a jádra libovolného programu, 8 na program; přeživší proti jejich rozložení (z přes medián/MAD) (agent 24. 10.)."
+
+[[family]]
+id = "survread"
+pattern = '^survread_h'
+title = "survivor read · l2xd2 fold survivors"
+description = "every survivor of the sieve l2xd2 cut (measure 2, fold; hand 2 with M11 only a mark) broken on its hand: key annealed under a letter trigram on the even pages, scored on the odd, with a Latin and an Old Czech plant of the same machine read among random machines (scripts/sieve_survivor_read.py part)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Jobs ...h<hand>_<n>of<k>: a few reading groups (rule-blind cores with one reader are one group); verdict reads / does not read / undecidable in sieve_survivor_read.py summary."
+remotefox = "Nasypat rukopis do stroje a koukat, co vyleze; slibné prověřit čtením jiného textu; chyby jen lokální (23. 10.)."
+agent = "Nástroj hand2_survivor_read.py beze změny (trigram, žíhání, sudé/liché stránky, FAKTA I179); planty latina a stará čeština žíhané jen vlastním jazykem; 4 blízké + 4 vzdálené náhodné stroje na plant; klíč >= 50 % stropu; z >= 3 nad nulou ruky (agent 24. 10.)."
+
+[[family]]
 id = "sieve_pool"
 pattern = '^sieve_pool_'
 title = "sieve pool · every axis, per hand"
