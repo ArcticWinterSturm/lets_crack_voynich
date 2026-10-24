@@ -1216,8 +1216,11 @@ def span_plants() -> list[tuple[sx.Core, sx.Scribe, str]]:
     length (1, 2, 3, to the item's end), end of the item (stop, run, fit), the output on the input ring and on
     another, every input ring, cell rules, automata on the input and on both, drivers seeing the turn and blind to
     it; the scribe axes cycled as in plants(). Each reads back by lmcer (tried locally, 4 of 4 seeds, 24 Oct 2026);
-    two unreadable candidates (in1unit out2fw1, in3unit out1fw1 under merge) are not plants. Their numbers in the
-    check are SPAN_BASE + k (plant_at), so their seeds are their own.
+    two unreadable candidates (in1unit out2fw1, in3unit out1fw1 under merge) are not plants. Rings 2 and 4 hold
+    mostly one-unit items: a span that stays in its item writes there what the whole item writes (the row by unit
+    fw2stop differs from out2spoke in one item of 68), the reader without the axis reads it (check of 24 Oct 2026:
+    in4unit out4fwx and in2unit out2fw2stop, lmcer 0.000 to 0.037), so their plants run on into the next item.
+    Their numbers in the check are SPAN_BASE + k (plant_at), so their seeds are their own.
     """
     P = sg.Program
     cores = [
@@ -1234,8 +1237,8 @@ def span_plants() -> list[tuple[sx.Core, sx.Scribe, str]]:
         (sx.Core(P((1, "unit"), (), (1, "fw2stop")), "prevfirst", 2, "one", "views", "line", "both"), "two on, views after a line on both (the output moved)"),
         (sx.Core(P((1, "unit"), (), (3, "fw2run")), "word", 1, "one"), "ring 1 unit -> ring 3 from the unit's angle (sees the turn)"),
         (sx.Core(P((3, "unit"), (), (3, "fw2run")), "letter", 3, "any"), "ring 3 from the unit on"),
-        (sx.Core(P((4, "unit"), (), (4, "fwx")), "word", 1, "one"), "ring 4 to the item's end"),
-        (sx.Core(P((2, "unit"), (), (2, "fw2stop")), "line", 2, "one"), "the row from the unit on"),
+        (sx.Core(P((4, "unit"), (), (4, "fw2run")), "word", 1, "one"), "ring 4 two units on into the next item"),
+        (sx.Core(P((2, "unit"), (), (2, "fw2run")), "line", 2, "one"), "the row, two signs from the unit on"),
         (sx.Core(P((4, "unit"), (), (3, "fw2run")), "line", 1, "one"), "ring 4 unit -> ring 3 from its angle"),
     ]
     out = []

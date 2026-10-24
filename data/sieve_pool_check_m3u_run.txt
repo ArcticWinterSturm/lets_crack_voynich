@@ -1,0 +1,75 @@
+CHECK of the span plants under measure 3 (the output from the unit entered, sieve_grammar Span): the readback by
+  the reader with the language on the 16 span plants, 40 variants (check_variants(span=True)); the
+  reader without the axis (twin_readback: the whole item on the spoke) must fail; the kept conditions of measure 3.
+PREDICTION (written before the numbers of this run, 24 Oct 2026): every span variant reads back by lmcer in >= 95 %
+  of the seeds (locally 4 of 4 seeds each, lmcer 0.000 to 0.067: the output starts at the cell's own unit, so on the
+  input ring the first (fw) or last (bw) unit of a piece names its cell); the nulls fail in every seed; the reader
+  without the axis (the whole item) fails in every seed; garbled and blind fail; floor 1 passes; floors 2+3 of the
+  kept conditions of measure 3 pass jointly >= 95 % (the plant's own text is the centre), perhaps one condition fewer
+  for the plants whose pieces are a single unit (fw1: word length and the seam move with the plain text alone).
+  readback: 20 seeds (3 keys each), pass when some key has lmcer <= 0.1; null: the same texts read with a wrong
+  key (the letters dealt to the cells at random), 5 seeds, must fail; garbled and blind machines must fail;
+  floors 2+3: the kept conditions of measure 3 (M1, M4, M6, M7, M8, M9e, M9a, M11, M13, M15, M16, M21, M27h, M27x, M28) jointly in one text of a draw, against the
+  variant's own text.
+  M1    P(pass) min over 40 variants 100%  KEEP
+  M4    P(pass) min over 40 variants 100%  KEEP
+  M6    P(pass) min over 40 variants 100%  KEEP
+  M7    P(pass) min over 40 variants 100%  KEEP
+  M8    P(pass) min over 40 variants 100%  KEEP
+  M9e   P(pass) min over 40 variants 100%  KEEP
+  M9a   P(pass) min over 40 variants 100%  KEEP
+  M11   P(pass) min over 40 variants 100%  KEEP
+  M13   P(pass) min over 40 variants 100%  KEEP
+  M15   P(pass) min over 40 variants 100%  KEEP
+  M16   P(pass) min over 40 variants 100%  KEEP
+  M21   P(pass) min over 40 variants 100%  KEEP
+  M27h  P(pass) min over 40 variants 100%  KEEP
+  M27x  P(pass) min over 40 variants 100%  KEEP
+  M28   P(pass) min over 40 variants 100%  KEEP
+
+  kept under measure 3: M1, M4, M6, M7, M8, M9e, M9a, M11, M13, M15, M16, M21, M27h, M27x, M28 (as measure 2)
+
+  PER VARIANT: floor 1; readback (lmcer median, amb2 median); null fails; floors 2+3 joint of the kept over its draws
+     0 plant 1000 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.926); without the axis fails 100% (lm 0.958); floors 2+3 100% of 20  in1unit . out1fw2run | word k1 | cell any | quarters none
+     1 plant 1000 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.896); without the axis fails 100% (lm 0.974); floors 2+3 100% of 20  in1unit . out1fw2run | word k1 | cell any | quarters none | key designed
+     2 plant 1001 fold/drawn      floor 1 pass; readback 100% (lm 0.0034, amb2 0.277); null fails 100% (lm 0.890); without the axis fails 100% (lm 0.699); floors 2+3 100% of 20  in1unit . out1fwx | none k0 | cell any | quarters none
+     3 plant 1001 fold/designed   floor 1 pass; readback 100% (lm 0.0096, amb2 0.458); null fails 100% (lm 0.919); without the axis fails 100% (lm 0.727); floors 2+3 100% of 20  in1unit . out1fwx | none k0 | cell any | quarters none | key designed
+     4 plant 1002 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.872); without the axis fails 100% (lm 0.820); floors 2+3 100% of 20  in1unit . out1fw1 | page k0 | cell one | quarters none
+     5 plant 1002 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.935); without the axis fails 100% (lm 0.899); floors 2+3 100% of 20  in1unit . out1fw1 | page k0 | cell one | quarters none | key designed
+     6 plant 1003 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.932); without the axis fails 100% (lm 0.857); floors 2+3 100% of 20  in1unit . out1fw3stop | letter k2 | cell beak | quarters none
+     7 plant 1003 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.986); without the axis fails 100% (lm 0.872); floors 2+3 100% of 20  in1unit . out1fw3stop | letter k2 | cell beak | quarters none | key designed
+     8 plant 1004 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.801); without the axis fails 100% (lm 0.998); floors 2+3 100% of 20  in1unit . out1fw2fit | prevword k1 | cell one | quarters none
+     9 plant 1004 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.901); without the axis fails 100% (lm 0.999); floors 2+3 100% of 20  in1unit . out1fw2fit | prevword k1 | cell one | quarters none | key designed
+    10 plant 1005 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.891); without the axis fails 100% (lm 0.933); floors 2+3 100% of 20  in1unit . out1bw2run | line k1 | cell any | quarters none
+    11 plant 1005 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.930); without the axis fails 100% (lm 0.951); floors 2+3 100% of 20  in1unit . out1bw2run | line k1 | cell any | quarters none | key designed
+    12 plant 1006 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.005); null fails 100% (lm 0.891); without the axis fails 100% (lm 0.685); floors 2+3 100% of 20  in1unit . out1bw3stop | word k2 | cell quarter | quarters none
+    13 plant 1006 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.022); null fails 100% (lm 0.962); without the axis fails 100% (lm 0.813); floors 2+3 100% of 20  in1unit . out1bw3stop | word k2 | cell quarter | quarters none | key designed
+    14 plant 1007 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.950); without the axis fails 100% (lm 0.646); floors 2+3 95% of 20  in1unit . out1bwx | indicator k2 | cell one | quarters none
+    15 plant 1007 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.931); without the axis fails 100% (lm 0.809); floors 2+3 100% of 20  in1unit . out1bwx | indicator k2 | cell one | quarters none | key designed
+    16 plant 1008 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.986); without the axis fails 100% (lm 0.981); floors 2+3 100% of 20  in1unit . out1fw3run | autokey k3 | cell one | quarters inscriptions char input
+    17 plant 1008 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.989); without the axis fails 100% (lm 0.963); floors 2+3 100% of 20  in1unit . out1fw3run | autokey k3 | cell one | quarters inscriptions char input | key designed
+    18 plant 1009 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.909); without the axis fails 100% (lm 0.950); floors 2+3 100% of 20  in1unit . out1bw2fit | letter/w1+1 k2 | cell any | quarters hands word input
+    19 plant 1009 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.898); without the axis fails 100% (lm 0.976); floors 2+3 100% of 20  in1unit . out1bw2fit | letter/w1+1 k2 | cell any | quarters hands word input | key designed
+    20 plant 1010 fold/drawn      floor 1 pass; readback 100% (lm 0.0324, amb2 0.259); null fails 100% (lm 0.883); without the axis fails 100% (lm 0.916); floors 2+3 100% of 20  in1unit . out1fw2stop | prevfirst k2 | cell one | quarters views line both
+    21 plant 1010 fold/designed   floor 1 pass; readback 100% (lm 0.0163, amb2 0.156); null fails 100% (lm 0.945); without the axis fails 100% (lm 0.934); floors 2+3 100% of 20  in1unit . out1fw2stop | prevfirst k2 | cell one | quarters views line both | key designed
+    22 plant 1011 fold/drawn      floor 1 pass; readback 100% (lm 0.0479, amb2 0.325); null fails 100% (lm 0.905); without the axis fails 100% (lm 0.992); floors 2+3 100% of 20  in1unit . out3fw2run | word k1 | cell one | quarters none
+    23 plant 1011 fold/designed   floor 1 pass; readback 100% (lm 0.0246, amb2 0.188); null fails 100% (lm 0.974); without the axis fails 100% (lm 0.997); floors 2+3 100% of 20  in1unit . out3fw2run | word k1 | cell one | quarters none | key designed
+    24 plant 1012 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.889); without the axis fails 100% (lm 0.959); floors 2+3 100% of 20  in3unit . out3fw2run | letter k3 | cell any | quarters none | alphabet merge
+    25 plant 1012 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.937); without the axis fails 100% (lm 0.951); floors 2+3 100% of 20  in3unit . out3fw2run | letter k3 | cell any | quarters none | alphabet merge | key designed
+    26 plant 1012 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.891); without the axis fails 100% (lm 0.956); floors 2+3 100% of 20  in3unit . out3fw2run | letter k3 | cell any | quarters none | alphabet drop
+    27 plant 1012 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.938); without the axis fails 100% (lm 0.953); floors 2+3 100% of 20  in3unit . out3fw2run | letter k3 | cell any | quarters none | alphabet drop | key designed
+    28 plant 1013 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.874); without the axis fails 100% (lm 1.000); floors 2+3 100% of 20  in4unit . out4fw2run | word k1 | cell one | quarters none | alphabet merge
+    29 plant 1013 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.869); without the axis fails 100% (lm 1.000); floors 2+3 100% of 20  in4unit . out4fw2run | word k1 | cell one | quarters none | alphabet merge | key designed
+    30 plant 1013 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.900); without the axis fails 100% (lm 1.000); floors 2+3 100% of 20  in4unit . out4fw2run | word k1 | cell one | quarters none | alphabet drop
+    31 plant 1013 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.948); without the axis fails 100% (lm 1.000); floors 2+3 100% of 20  in4unit . out4fw2run | word k1 | cell one | quarters none | alphabet drop | key designed
+    32 plant 1014 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.877); without the axis fails 100% (lm 0.941); floors 2+3 100% of 20  in2unit . out2fw2run | line k2 | cell one | quarters none | alphabet merge
+    33 plant 1014 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.942); without the axis fails 100% (lm 0.942); floors 2+3 100% of 20  in2unit . out2fw2run | line k2 | cell one | quarters none | alphabet merge | key designed
+    34 plant 1014 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.871); without the axis fails 100% (lm 0.953); floors 2+3 100% of 20  in2unit . out2fw2run | line k2 | cell one | quarters none | alphabet drop
+    35 plant 1014 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.943); without the axis fails 100% (lm 0.936); floors 2+3 100% of 20  in2unit . out2fw2run | line k2 | cell one | quarters none | alphabet drop | key designed
+    36 plant 1015 merge/drawn     floor 1 pass; readback 100% (lm 0.0052, amb2 0.068); null fails 100% (lm 0.919); without the axis fails 100% (lm 1.111); floors 2+3 100% of 20  in4unit . out3fw2run | line k1 | cell one | quarters none | alphabet merge
+    37 plant 1015 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.925); without the axis fails 100% (lm 1.031); floors 2+3 100% of 20  in4unit . out3fw2run | line k1 | cell one | quarters none | alphabet merge | key designed
+    38 plant 1015 drop/drawn      floor 1 pass; readback 100% (lm 0.0064, amb2 0.068); null fails 100% (lm 0.919); without the axis fails 100% (lm 1.111); floors 2+3 100% of 20  in4unit . out3fw2run | line k1 | cell one | quarters none | alphabet drop
+    39 plant 1015 drop/designed   floor 1 pass; readback 100% (lm 0.0004, amb2 0.014); null fails 100% (lm 0.935); without the axis fails 100% (lm 1.034); floors 2+3 100% of 20  in4unit . out3fw2run | line k1 | cell one | quarters none | alphabet drop | key designed
+
+  CONTROLS (must fail): blind lmcer 0.932 amb2 1.000 -> FAILS, OK; garbled lmcer 0.389 amb2 0.971 -> FAILS, OK
+  CHECK PASSED (readback >= 95% every variant True, nulls fail True, floor 1 True, floors 2+3 joint True, controls fail True, regress None, without the axis fails True)
