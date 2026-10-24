@@ -1467,6 +1467,28 @@ remotefox = "Osa abecedy (24. 10. 2026), klíč navržený / náhodný jako osa 
 agent = "Jako sieve_pool_l2xd3drop_cut a sieve_pool_l2xd3des_cut (agent 24. 10.)."
 
 [[family]]
+id = "sieve_pool_l2u3_cut"
+pattern = '^sieve_pool_l2u3_cut_'
+title = "sieve pool · l2u3 · from the entry unit"
+description = "l2u under measure 3: the output measured from the unit the scribe entered by, on the input ring (sieve_grammar Span: direction x length x end of the item, 60 programs), drawn key, fold alphabet; readback cut as sieve_pool_l2xd3_cut (scripts/sieve_pool.py l2xd-jobs --space l2u --measure 3 --readback cut)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Measure 3 only; check scripts/sieve_pool_check_m3u.json (data/sieve_pool_check_m3u_run.txt), cost data/sieve_pool_span_cost_run.txt (4 666 jobs, ~1 386 core-h). Jobs ...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>, ...f<p>_<a>n<k> as sieve_pool_l2xd3_cut; records carry sp; summary --space l2u --measure 3."
+remotefox = "Výstup vztažený k jednotce, kterou se vstoupilo: „napiš od `aiin` dál“ (RemoteFox 24. 10. 2026); pustit před měřením 3 (25. 10., „ok, asi jo“)."
+agent = "Směr, délka, konec položky a výstup na jiném prstenci podle úhlu (l2uo) jsou osy agenta (24. 10.); l2u = výstup na prstenci vstupu."
+
+[[family]]
+id = "sieve_pool_l2u3merge_cut"
+pattern = '^sieve_pool_l2u3merge_cut_'
+title = "sieve pool · l2u3 · merge alphabet"
+description = "l2u3 cut with the plain alphabet merged to the input's cells (as sieve_pool_l2xd3merge_cut, drawn key): only inputs under 19 cells (scripts/sieve_pool.py l2xd-jobs --space l2u --measure 3 --readback cut --alphabet merge)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Jobs as sieve_pool_l2u3_cut, no floor-1 classes (3 660 jobs, ~893 core-h); summary --space l2u --measure 3 --alphabet merge."
+remotefox = "„napiš od `aiin` dál“ (24. 10. 2026) a osa abecedy (24. 10. 2026); pustit před měřením 3 (25. 10., „ok, asi jo“)."
+agent = "Jako sieve_pool_l2u3_cut a sieve_pool_l2xd3merge_cut (agent 24. 10.)."
+
+[[family]]
 id = "sieve_pool_l2xd2merge_cut"
 pattern = '^sieve_pool_l2xd2merge_cut_'
 title = "sieve pool · l2xd2 · merge alphabet"
