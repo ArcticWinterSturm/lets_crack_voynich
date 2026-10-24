@@ -1228,6 +1228,9 @@ def memory_family(name: str) -> str:
     """
     if name.startswith("kostra_"):
         return "_".join(name.split("_")[:2])
+    if name.startswith("sieve_pool_") and not re.search(r"\d+of\d+", name):
+        # l2xd jobs are named by class or shard block (`sieve_pool_l2xd_cut_c104_105_0`), not NofM: one family a space x mode
+        return "_".join(name.split("_")[:4])
     return PIECE_TAIL.sub("_*", job_family(name)).replace("*", "N")
 
 

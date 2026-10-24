@@ -779,6 +779,13 @@ def test_memory_family_stars_the_shard_and_the_piece():
     assert queue.memory_family("jadro_letter_ofr") == "jadro_letter_ofr"
 
 
+def test_sieve_jobs_without_nofm_share_their_space_and_mode():
+    assert queue.memory_family("sieve_pool_l2xd_cut_s11913n3") == "sieve_pool_l2xd_cut"
+    assert queue.memory_family("sieve_pool_l2xd_cut_c104_105_0") == "sieve_pool_l2xd_cut"
+    assert queue.memory_family("sieve_pool_l2xd_cut_f12_3n100") == "sieve_pool_l2xd_cut"
+    assert queue.memory_family("sieve_pool_l2x_cut_244of36040") == "sieve_pool_l2x_cut_Nof36040"
+
+
 def test_skeleton_shards_share_their_floors_family():
     assert queue.memory_family("kostra_p2v2_k2c23copy3first1rnearest_g2-4_A") == "kostra_p2v2"
     assert queue.memory_family("kostra_p2v2_d_g7_B") == "kostra_p2v2"
