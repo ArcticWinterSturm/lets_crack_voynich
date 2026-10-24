@@ -1,0 +1,142 @@
+The six cores of the sieve l2xd that survive for hand 2 with M11 as a cut (summary of 24 Oct 2026 03:29): do they read
+hand 2? Three questions.
+
+1. READBACK 0.0: what sieve_axes.readback reads for the six cores (seed 12345, latin) and judge_readback (seed 7)
+  in3sign . out3spoke | page k0 | cell any | quarters free line input
+    readback: letters 7621, ambiguous 0 (0.000), not read exactly 0; judge amb2 0.000 over 7167 letters, passed True
+    cells 10, pieces a cell writes over 17 turns x 4 quarters: min 1 max 1; rule-blind True; letters of the latin key 19, folded onto a shared cell 9
+    the piece of every cell: o d l s y k x  aiin v
+  in3sign . out3spoke | line k0 | cell any | quarters free line input
+    readback: letters 7621, ambiguous 0 (0.000), not read exactly 0; judge amb2 0.000 over 7167 letters, passed True
+    cells 10, pieces a cell writes over 17 turns x 4 quarters: min 1 max 1; rule-blind True; letters of the latin key 19, folded onto a shared cell 9
+    the piece of every cell: o d l s y k x  aiin v
+  in3sign . out3arc | line k0 | cell any | quarters free line input
+    readback: letters 7621, ambiguous 0 (0.000), not read exactly 0; judge amb2 0.000 over 7167 letters, passed True
+    cells 10, pieces a cell writes over 17 turns x 4 quarters: min 1 max 1; rule-blind True; letters of the latin key 19, folded onto a shared cell 9
+    the piece of every cell: o d l s y k x  aiin v
+  in3item . out1spoke | page k0 | cell beak | quarters views line input
+    readback: letters 7656, ambiguous 826 (0.108), not read exactly 826; judge amb2 0.093 over 7477 letters, passed True
+    cells 29, pieces a cell writes over 17 turns x 4 quarters: min 10 max 19; rule-blind False; letters of the latin key 19, folded onto a shared cell 0
+  in3item . out1spoke | line k0 | cell one | quarters views char input
+    readback: letters 7656, ambiguous 825 (0.108), not read exactly 825; judge amb2 0.094 over 7477 letters, passed True
+    cells 29, pieces a cell writes over 17 turns x 4 quarters: min 10 max 19; rule-blind False; letters of the latin key 19, folded onto a shared cell 0
+  in3item . out1arc | line k0 | cell beak | quarters inscriptions line input
+    readback: letters 7548, ambiguous 656 (0.087), not read exactly 656; judge amb2 0.048 over 7122 letters, passed True
+    cells 29, pieces a cell writes over 17 turns x 4 quarters: min 11 max 28; rule-blind False; letters of the latin key 19, folded onto a shared cell 0
+  sieve_pool_survivors.txt: 914 cores, readback amb2 0.0 in 671; of those rule-blind 632, with fewer cells than the 19 letters of the key 648, both 615
+
+2+3. HAND 2: 46 pages, 1228 lines, 10633 words (ZL through the canon, coarse); anneal fitted on the even pages, scored on the odd
+  band of the period languages (9, plain words, shape of hand 2), raw link excess: word +0.0691 to +0.6216, inner -0.1334 to +0.1560
+  reference: latin held-out plain text under its own trigram 3.322 bits a letter (runs of 10 words without spaces); letters 19
+  gain = held-out code bits of the same reading with its cells shuffled inside every line minus those of the reading, best of the languages each
+PREDICTION (written before the numbers): the plant of Latin reads (key recovered, gain the highest among the random machines)
+  for cores 4-6; for cores 1-3 only partly (9 of 19 letters folded onto shared cells). On hand 2 no survivor stands out of the
+  random machines by the gain, and its link of words stays at the seam-kept shuffle's.
+  106 readings (5 distinct survivors, 16 random cores of l2x as the null of hand 2 and of every plant), 2 processes
+  106 readings in 1190 s; random machines on hand 2 with a reading: 16 of 16
+
+  CORE 1: in3sign . out3spoke | page k0 | cell any | quarters free line input
+    scribe group null word state update q prefix_o_next marker word_last state; passed hand 2 with me F 0.5
+    link (raw excess) hand 2: word +0.0561 inner +0.0059; seam-kept shuffle: word +0.0449 inner +0.0022; plant: word -0.0932 inner -0.0098
+    plant latin : cover 0.606, held out 3.911 bits (cells shuffled in the line 4.142), gain +0.230, rank 2/17 (random machines: median +0.108, max +0.233); key recovered 0% of the cell tokens (ceiling of the key's folding 80%)
+    hand 2      : cover 0.546, ambiguous words 0.00, best language mhg, held out 3.336 bits (cells shuffled in the line 3.723), gain +0.388, rank 1/17 (random machines: median +0.164, max +0.378)
+    sample, hand 2, first lines of the first odd page (cipher, coarse units of the wheel / reading in mhg letters, cipher words kept apart):
+      e[S]ar qodary daiiin [p][t]y sair [S]edy y[p]edy y[p]dy qopy [S]dy
+      -> _ ein i n d in nin nin en in
+      sar aiir e[k]edy qokedy otedy sar y[t]dy qokedy or aly [S]edy
+      -> d _ in esin ein d nin esin e n in
+      [S]ar opar dar eeeeol o[f]dy otedy odar e[S]y ytedy o[k]dy
+      -> _ e i er ein ein ei n nin ein
+    sample, plant latin, first lines of the first odd page (cipher, coarse units of the wheel / reading in latin letters, cipher words kept apart):
+      yxr dar o[t]odail rai[k]y e[k]eeey or kaiirr dail l[t]dyro vor
+      -> sr e ttei s s t a ei iest ct
+      ddr qo[k]y vvr otor xsr le[S]y le[S]y olor lvdr olp[S]edy rl[S]ed
+      -> ee ts cc tt ro is is tit ice ties ie
+      kr oteaiin ol[k]y qokey r e[S]y kr kr lr [S][k]y
+      -> a tn tis tas u s a a ui s
+
+  CORE 2: in3sign . out3spoke | line k0 | cell any | quarters free line input
+    scribe group null word state update q prefix_o_next marker word_last state; passed hand 2 with me F 0.5
+    rule-blind with the program, cell rule and automaton of core 1: the same text and reading bit for bit, see there
+
+  CORE 3: in3sign . out3arc | line k0 | cell any | quarters free line input
+    scribe group null word state update q prefix_o_next marker word_last state; passed hand 2 with me F 0.5
+    link (raw excess) hand 2: word +0.0561 inner +0.0059; seam-kept shuffle: word +0.0449 inner +0.0022; plant: word -0.0937 inner -0.0048
+    plant latin : cover 0.611, held out 3.888 bits (cells shuffled in the line 4.119), gain +0.232, rank 1/17 (random machines: median +0.107, max +0.232); key recovered 6% of the cell tokens (ceiling of the key's folding 80%)
+    hand 2      : cover 0.546, ambiguous words 0.00, best language mhg, held out 3.336 bits (cells shuffled in the line 3.695), gain +0.360, rank 2/17 (random machines: median +0.164, max +0.378)
+    sample, hand 2, first lines of the first odd page (cipher, coarse units of the wheel / reading in mhg letters, cipher words kept apart):
+      e[S]ar qodary daiiin [p][t]y sair [S]edy y[p]edy y[p]dy qopy [S]dy
+      -> _ ein i n d in nin nin en in
+      sar aiir e[k]edy qokedy otedy sar y[t]dy qokedy or aly [S]edy
+      -> d _ in esin ein d nin esin e n in
+      [S]ar opar dar eeeeol o[f]dy otedy odar e[S]y ytedy o[k]dy
+      -> _ e i er ein ein ei n nin ein
+    sample, plant latin, first lines of the first odd page (cipher, coarse units of the wheel / reading in latin letters, cipher words kept apart):
+      f qo[k]y aral kkf olxf e[S]ain ol[S]eoly yof qoked df
+      -> c ts _ ii tam _ tatas st tie e
+      xdaiinf kxdf [S]eor aiinykf qotedy ary lk[S]y olom ee[S] o[t]ey o[p]ear
+      -> men ime t nsi tes s ais tat _ ts t
+      df dair kaiinf qo[k]dy rom xf [S][k]ey df aiinkf eeos
+      -> e e in tes t m s e ni tr
+
+  CORE 4: in3item . out1spoke | page k0 | cell beak | quarters views line input
+    scribe group null seamword state skip q none marker none state; passed hand 2 with occitan F 0.14
+    link (raw excess) hand 2: word +0.0576 inner +0.0020; seam-kept shuffle: word +0.0433 inner +0.0034; plant: word +0.1797 inner +0.0003
+    plant latin : cover 0.900, held out 4.197 bits (cells shuffled in the line 4.866), gain +0.669, rank 1/17 (random machines: median +0.119, max +0.268); key recovered 100% of the cell tokens (ceiling of the key's folding 100%)
+    hand 2      : cover 0.579, ambiguous words 0.46, best language mhg, held out 3.374 bits (cells shuffled in the line 3.777), gain +0.403, rank 1/17 (random machines: median +0.164, max +0.378)
+    sample, hand 2, first lines of the first odd page (cipher, coarse units of the wheel / reading in mhg letters, cipher words kept apart):
+      e[S]ar qodary daiiin [p][t]y sair [S]edy y[p]edy y[p]dy qopy [S]dy
+      -> us eisn i n _ uin nin nin en uin
+      sar aiir e[k]edy qokedy otedy sar y[t]dy qokedy or aly [S]edy
+      -> s _ in ein ein s nin ein e n uin
+      [S]ar opar dar eeeeol o[f]dy otedy odar e[S]y ytedy o[k]dy
+      -> us es is er ein ein eis un nin ein
+    sample, plant latin, first lines of the first odd page (cipher, coarse units of the wheel / reading in latin letters, cipher words kept apart):
+      [S] vo so[f]e[S] vv e[S] so l[k]y daram vvv odaiin
+      -> l ie m ii l re _ g iii e
+      vo qokarokalso[f]e[S] vv v v defo o v ookal d[S]dy m
+      -> ie dom ii i i q e i eo c a
+      daiir os [S]ee o[k]y od[S]dys aiin d[S]dy f[S]y okaly daiiroso[f]e[S]
+      -> t er l s ecr _ c rl o tem
+
+  CORE 5: in3item . out1spoke | line k0 | cell one | quarters views char input
+    scribe letter null seamword state update q prefix_o_seam marker line_first state; passed hand 2 with enhg F 0.5
+    link (raw excess) hand 2: word +0.0576 inner +0.0020; seam-kept shuffle: word +0.0433 inner +0.0034; plant: word +0.0518 inner +0.0016
+    plant latin : cover 0.707, held out 5.030 bits (cells shuffled in the line 5.147), gain +0.117, rank 9/17 (random machines: median +0.116, max +0.300); key recovered 4% of the cell tokens (ceiling of the key's folding 100%)
+    hand 2      : cover 0.579, ambiguous words 0.00, best language mhg, held out 3.403 bits (cells shuffled in the line 3.770), gain +0.368, rank 2/17 (random machines: median +0.164, max +0.378)
+    sample, hand 2, first lines of the first odd page (cipher, coarse units of the wheel / reading in mhg letters, cipher words kept apart):
+      e[S]ar qodary daiiin [p][t]y sair [S]edy y[p]edy y[p]dy qopy [S]dy
+      -> ut eitn i n _ uin nin nin en uin
+      sar aiir e[k]edy qokedy otedy sar y[t]dy qokedy or aly [S]edy
+      -> t _ in ein ein t nin ein e n uin
+      [S]ar opar dar eeeeol o[f]dy otedy odar e[S]y ytedy o[k]dy
+      -> ut et it es ein ein eit un nin ein
+    sample, plant latin, first lines of the first odd page (cipher, coarse units of the wheel / reading in latin letters, cipher words kept apart):
+      xvs o k or otey [S]keal o[k]y vs aiin ain
+      -> h a _ ap f b ae h _ _
+      xo leeor y[p]edy vs arr olee[S] aiin qokar otey o[k]dy k
+      -> a ap ete h p ar _ p f ate _
+      xx m [S]ee daram daiir ale[S]y okar [S]keal oeealy [S]y
+      -> _ u r t t re a b ae re
+
+  CORE 6: in3item . out1arc | line k0 | cell beak | quarters inscriptions line input
+    scribe group null seamword state skip q y_to_qo marker none state; passed hand 2 with frm F 0.32
+    link (raw excess) hand 2: word +0.0208 inner +0.0048; seam-kept shuffle: word +0.0260 inner +0.0013; plant: word +0.0357 inner -0.0038
+    plant latin : cover 0.754, held out 4.434 bits (cells shuffled in the line 4.863), gain +0.429, rank 1/17 (random machines: median +0.107, max +0.340); key recovered 91% of the cell tokens (ceiling of the key's folding 100%)
+    hand 2      : cover 0.487, ambiguous words 0.09, best language enhg, held out 3.724 bits (cells shuffled in the line 4.034), gain +0.310, rank 2/17 (random machines: median +0.164, max +0.378)
+    sample, hand 2, first lines of the first odd page (cipher, coarse units of the wheel / reading in enhg letters, cipher words kept apart):
+      e[S]ar qodary daiiin [p][t]y sair [S]edy y[p]edy y[p]dy qopy [S]dy
+      -> _ tis i s _ is sis sis ts is
+      sar aiir e[k]edy qokedy otedy sar y[t]dy qokedy or aly [S]edy
+      -> c _ is teis tis c sis teis t s is
+      [S]ar opar dar eeeeol o[f]dy otedy odar e[S]y ytedy o[k]dy
+      -> _ t i t tis tis ti s sis lis
+    sample, plant latin, first lines of the first odd page (cipher, coarse units of the wheel / reading in latin letters, cipher words kept apart):
+      aitodlys or oss soef lysarod arod aiin lysmqokar osvsarod ain
+      -> nou _ _ t us s _ um es _
+      fo d ail aiosvs aiin osvs osvssoef ar ar soeflys olar
+      -> f o n ne _ e et _ _ tu _
+      ka ral mqokar aida raiin rlkam lkaiin ar m ersmarod
+      -> a p m nob _ _ _ _ i lis
+
+  total 1190 s
