@@ -1,0 +1,25 @@
+CONTROL: the plants of sieve_pool.plants() must pass lmcer <= 0.1 (some of 3 keys), the garbled and the blind machine must fail; 2 seeds, 20 pages of hand 2; key designed
+PREDICTION (written before the numbers): the readable plants pass every measure; the lossy plants (4 5 7 8 9 11 13 14 15)
+  fail amb2 but pass amb2let? no: their ambiguity is key collisions (two letters on a cell), so amb2let fails too;
+  lmcer passes them only where the shared letters are rare (u/v-like); garbled and blind fail lmcer at > 0.5.
+  plant  0: amb2 2/2 (med 0.000)  amb2let 2/2 (med 0.000)  wordamb 2/2 (med 0.000)  lmcer 2/2 (med 0.000)   ring 1 writes its own item, no turn
+  plant  1: amb2 2/2 (med 0.000)  amb2let 2/2 (med 0.000)  wordamb 2/2 (med 0.000)  lmcer 2/2 (med 0.000)   ring 1 item, beak, page
+  plant  2: amb2 2/2 (med 0.000)  amb2let 2/2 (med 0.000)  wordamb 2/2 (med 0.000)  lmcer 2/2 (med 0.000)   ring 1 item from quarter 1
+  plant  3: amb2 2/2 (med 0.000)  amb2let 2/2 (med 0.000)  wordamb 2/2 (med 0.000)  lmcer 2/2 (med 0.000)   ring 1 item, inscriptions after a letter on the input
+  plant  6: amb2 2/2 (med 0.045)  amb2let 2/2 (med 0.045)  wordamb 2/2 (med 0.002)  lmcer 2/2 (med 0.000)   ring 3 item -> ring 1 arc, hands after a letter
+  plant 10: amb2 2/2 (med 0.040)  amb2let 2/2 (med 0.040)  wordamb 2/2 (med 0.001)  lmcer 2/2 (med 0.000)   ring 3 item -> ring 1 arc, views after a letter
+  plant 12: amb2 2/2 (med 0.000)  amb2let 2/2 (med 0.000)  wordamb 2/2 (med 0.000)  lmcer 2/2 (med 0.000)   ring 1 item, free after a letter
+  plant 16: amb2 2/2 (med 0.000)  amb2let 2/2 (med 0.000)  wordamb 2/2 (med 0.000)  lmcer 2/2 (med 0.000)   ring 1 item, quarter 1
+  plant 17: amb2 2/2 (med 0.040)  amb2let 2/2 (med 0.040)  wordamb 2/2 (med 0.001)  lmcer 2/2 (med 0.000)   ring 3 item -> ring 1 arc, beak, page
+  plant 18: amb2 2/2 (med 0.042)  amb2let 2/2 (med 0.042)  wordamb 2/2 (med 0.002)  lmcer 2/2 (med 0.000)   ring 3 item -> ring 1 arc, line
+  plant 19: amb2 2/2 (med 0.041)  amb2let 2/2 (med 0.041)  wordamb 2/2 (med 0.003)  lmcer 2/2 (med 0.000)   ring 3 item -> ring 1 arc, word
+  plant 20: amb2 2/2 (med 0.000)  amb2let 2/2 (med 0.000)  wordamb 2/2 (med 0.000)  lmcer 2/2 (med 0.000)   ring 1 item, its arc
+  plant 21: amb2 2/2 (med 0.000)  amb2let 2/2 (med 0.000)  wordamb 2/2 (med 0.000)  lmcer 2/2 (med 0.000)   ring 1 item, inscriptions after a word on the input
+  plant 23: amb2 2/2 (med 0.037)  amb2let 2/2 (med 0.037)  wordamb 2/2 (med 0.005)  lmcer 2/2 (med 0.000)   new axis autokey on ring 3 item -> ring 1 arc (sees the turn)
+  plant 24: amb2 1/2 (med 0.066)  amb2let 1/2 (med 0.066)  wordamb 2/2 (med 0.000)  lmcer 2/2 (med 0.000)   new axis prevfirst on ring 3 item -> ring 1 arc (sees the turn)
+  plant 25: amb2 2/2 (med 0.039)  amb2let 2/2 (med 0.039)  wordamb 2/2 (med 0.004)  lmcer 2/2 (med 0.000)   new axis letter/w1+1 on ring 3 item -> ring 1 arc (sees the turn)
+  plant 26: amb2 2/2 (med 0.040)  amb2let 2/2 (med 0.040)  wordamb 2/2 (med 0.006)  lmcer 2/2 (med 0.000)   new axis letter/w1-1 on ring 3 item -> ring 1 arc (sees the turn)
+  plant 27: amb2 2/2 (med 0.035)  amb2let 2/2 (med 0.035)  wordamb 2/2 (med 0.002)  lmcer 2/2 (med 0.000)   new axis letter/w1+k on ring 3 item -> ring 1 arc (sees the turn)
+  plant 28: amb2 2/2 (med 0.034)  amb2let 2/2 (med 0.034)  wordamb 2/2 (med 0.005)  lmcer 2/2 (med 0.000)   new axis letter/w1-k on ring 3 item -> ring 1 arc (sees the turn)
+  garbled: amb2 0.971  amb2let 0.971  wordamb 0.907  lmcer 0.389  | amb2 = key 0.008 + seg 0.000 + cell 0.962  -> FAILS, OK
+  blind:   amb2 1.000  amb2let 1.000  wordamb 0.774  lmcer 0.932  | amb2 = key 0.000 + seg 0.000 + cell 1.000  -> FAILS, OK

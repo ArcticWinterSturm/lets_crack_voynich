@@ -1,0 +1,14 @@
+SAMPLE of l2xd2 cut: 2594 checkpoints; floor-1 survivors and readback per input; a reservoir of 40 cut cores per input
+  in1item  survivors  269302  read back   9510 (3.5%)  cut  259792  amb2 of the sample: median 0.534, min 0.187
+  in1sign  survivors  248915  read back    578 (0.2%)  cut  248337  amb2 of the sample: median 0.763, min 0.268
+  in1unit  survivors  269276  read back      0 (0.0%)  cut  269276  amb2 of the sample: median 0.813, min 0.331
+  in2item  survivors  249031  read back   7765 (3.1%)  cut  241266  amb2 of the sample: median 0.591, min 0.111
+  in2sign  survivors  249056  read back    237 (0.1%)  cut  248819  amb2 of the sample: median 0.552, min 0.105
+  in2unit  survivors  248970  read back   2896 (1.2%)  cut  246074  amb2 of the sample: median 0.585, min 0.127
+  in3item  survivors  261994  read back  19693 (7.5%)  cut  242301  amb2 of the sample: median 0.728, min 0.131
+  in3sign  survivors  248992  read back      0 (0.0%)  cut  248992  amb2 of the sample: median 0.752, min 0.313
+  in3unit  survivors  262088  read back      0 (0.0%)  cut  262088  amb2 of the sample: median 0.690, min 0.316
+  in4item  survivors  269328  read back   9838 (3.7%)  cut  259490  amb2 of the sample: median 0.522, min 0.106
+  in4sign  survivors  269255  read back   5529 (2.1%)  cut  263726  amb2 of the sample: median 0.706, min 0.160
+  in4unit  survivors  269328  read back    254 (0.1%)  cut  269074  amb2 of the sample: median 0.628, min 0.154
+  written sieve_readback_audit_sample.json

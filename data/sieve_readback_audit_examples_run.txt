@@ -1,0 +1,300 @@
+EXAMPLES: what the readback does on cut cores of l2xd2 cut (the record's seed; key 1 of 3), in the units of the wheel
+
+  (record rb 0.998)
+=== in1unit . out3spoke | letter/w1+1 k5 | cell any | quarters free word output   (record index 824977; key 1 of 3: italianmed)
+  amb2 0.999  amb2let 0.999  wordamb 0.793  lmcer 0.868  | amb2 = key 0.000 + seg 0.000 + cell 0.999
+  cells of the input in1unit: 20; the key (letter -> cell = the sign the scribe looks up, and its items on ring 1):
+    u     -> cell 'aiin'     items opaiin saiin
+    o     -> cell 'k'        items okees okey rkedam dkals karody okeey qokar okal okal shkeal k
+    m     -> cell 'f'        items soefchees defo f ofol
+    i     -> cell 'al'       items saly ddal dkals dal okal okal shkeal
+    t     -> cell 'am|d'     items rkedam daram
+    l     -> cell 'ar|k|o|q' items qokar
+    a     -> cell 'o'        items soeos okees o soefchees sos okey defo o ofol otey oty opaiin karody okeey qokar okal okal o o
+    d     -> cell 'p'        items pchchy opaiin
+    e     -> cell 's'        items saly soeos vs okees soefchees sos sh sar s dshdy dkals shkeal dydas sher saiin
+    n     -> cell 'l'        items l ofol l
+    p     -> cell 'r'        items rkedam r r sher
+    r     -> cell 'd'        items d defo rkedam ddal daiir dshdy dkals dal karody daram d dydas
+    s     -> cell 'm'        items m
+    c     -> cell 'v'        items v vs v
+    b     -> cell 'ar'       items ar sar karody daram qokar
+    h     -> cell 't|y'      items yty otey oty
+    q     -> cell 'e'        items soeos okees soefchees okey defo rkedam sh otey dshdy pchchy okeey shkeal sher
+    f     -> cell 'aiir|d'   items daiir
+    g     -> cell 'a'        items a dydas
+  codebook at (turn 15, quarter 0): 8 distinct pieces, 8 written by more than one cell; examples:
+    piece aiin                   <- cells 'v'=c, 's'=e, 'al'=i, 'o'=a, 'ar'=b, 'k'=o, 'd'=r, 'r'=p, 'p'=d, 'a'=g, 'aiin'=u
+    piece d aiin                 <- cells 's'=e, 'al'=i, 'o'=a, 'e'=q, 'k'=o, 'd'=r, 'f'=m, 'l'=n, 'r'=p, 't|y'=h, 'p'=d
+    piece d ar o                 <- cells 's'=e, 'al'=i, 'o'=a, 'e'=q, 'ar'=b, 'k'=o, 'd'=r, 'f'=m, 't|y'=h
+    piece                       <- cells 's'=e, 'al'=i, 'o'=a, 'e'=q, 'ar'=b, 'k'=o, 'd'=r, 't|y'=h, 'ar|k|o|q'=l
+    piece v                      <- cells 'v'=c, 's'=e, 'o'=a, 'd'=r, 'l'=n, 'm'=s, 'aiir|d'=f, 'a'=g
+    piece o t e y                <- cells 's'=e, 'o'=a, 'e'=q, 'ar'=b, 'd'=r, 'f'=m, 'am|d'=t, 'aiin'=u
+  the first words of line 1, letter by letter at the true cut (piece -> surviving candidates at L = 2):
+    word aiin                           plain u    readings of the whole word 11: u:[aiin] cell [('a', 1), ('b', 1), ('c', 1), ('d', 1), ('e', 1), ('g', 1), ('i', 1), ('o', 1), ('p', 1), ('r', 1), ('u', 1)]
+    word v o                            plain o    readings of the whole word 12: o:[v o] cell [('a', 2), ('c', 2), ('e', 2), ('f', 2), ('g', 2), ('h', 2), ('n', 2), ('o', 2), ('p', 2), ('q', 2), ('r', 2), ('s', 2)]
+    word v o                            plain m    readings of the whole word 12: m:[v o] cell [('a', 2), ('b', 2), ('d', 2), ('e', 2), ('h', 2), ('i', 2), ('l', 2), ('m', 2), ('n', 2), ('o', 2), ('q', 2), ('r', 2)]
+    word o f e e e y e e e d aiin       plain it   readings of the whole word 88: i:[o f e e e y] cell [('a', 6), ('b', 6), ('d', 6), ('e', 6), ('h', 6), ('i', 6), ('l', 6), ('m', 6), ('n', 6), ('o', 6), ('q', 6)]; t:[e e e d aiin] cell [('a', 5), ('b', 5), ('e', 5), ('m', 5), ('q', 5), ('r', 5), ('t', 5), ('u', 5)]
+    word d k e d ar                     plain o    readings of the whole word 10: o:[d k e d ar] cell [('a', 5), ('c', 5), ('e', 5), ('f', 5), ('g', 5), ('o', 5), ('p', 5), ('q', 5), ('r', 5), ('s', 5)]
+    word e e e t y d al                 plain la   readings of the whole word 120: l:[e e e t y] cell [('a', 5), ('b', 5), ('c', 5), ('e', 5), ('h', 5), ('i', 5), ('l', 5), ('o', 5), ('p', 5), ('q', 5), ('r', 5), ('t', 5)]; a:[d al] cell [('a', 2), ('b', 2), ('d', 2), ('e', 2), ('i', 2), ('o', 2), ('p', 2), ('q', 2), ('r', 2), ('u', 2)]
+
+  (record rb 0.925)
+=== in1unit . out3above | autokey k4 | cell one | quarters free word output   (record index 841442; key 1 of 3: castilian)
+  amb2 0.925  amb2let 0.925  wordamb 0.976  lmcer 0.329  | amb2 = key 0.000 + seg 0.000 + cell 0.925
+  cells of the input in1unit: 20; the key (letter -> cell = the sign the scribe looks up, and its items on ring 1):
+    d     -> cell 'ar'       items ar sar karody daram qokar
+    e     -> cell 'am|d'     items rkedam daram
+    m     -> cell 'ar|k|o|q' items qokar
+    a     -> cell 'aiir|d'   items daiir
+    s     -> cell 'aiin'     items opaiin saiin
+    o     -> cell 'e'        items soeos okees soefchees okey defo rkedam sh otey dshdy pchchy okeey shkeal sher
+    t     -> cell 'r'        items rkedam r r sher
+    r     -> cell 'a'        items a dydas
+    p     -> cell 'o'        items soeos okees o soefchees sos okey defo o ofol otey oty opaiin karody okeey qokar okal okal o o
+    b     -> cell 'd'        items d defo rkedam ddal daiir dshdy dkals dal karody daram d dydas
+    i     -> cell 'f'        items soefchees defo f ofol
+    u     -> cell 'v'        items v vs v
+    n     -> cell 'm'        items m
+    q     -> cell 's'        items saly soeos vs okees soefchees sos sh sar s dshdy dkals shkeal dydas sher saiin
+    c     -> cell 'l'        items l ofol l
+    l     -> cell 'al'       items saly ddal dkals dal okal okal shkeal
+    g     -> cell 'k'        items okees okey rkedam dkals karody okeey qokar okal okal shkeal k
+    f     -> cell 'y'        items saly okey yty y otey dshdy oty pchchy karody okeey dydas
+    h     -> cell 't|y'      items yty otey oty
+  codebook at (turn 7, quarter 0): 6 distinct pieces, 6 written by more than one cell; examples:
+    piece d r                    <- cells 's'=q, 'al'=l, 'y'=f, 'ar|k|o|q'=m
+    piece o l                    <- cells 'v'=u, 'r'=t, 'am|d'=e
+    piece v                      <- cells 'o'=p, 'e'=o, 'a'=r
+    piece m f                    <- cells 'ar'=d, 'k'=g, 'aiin'=s
+    piece  v                    <- cells 'd'=b, 'f'=i, 't|y'=h
+    piece r                     <- cells 'l'=c, 'm'=n, 'aiir|d'=a
+  the first words of line 1, letter by letter at the true cut (piece -> surviving candidates at L = 2):
+    word m f                            plain d    readings of the whole word 3: d:[m f] cell [('d', 2), ('g', 2), ('s', 2)]
+    word e                              plain e    readings of the whole word 1: e:[e] clear [('e', 1)]
+    word r                              plain m    readings of the whole word 1: m:[r] clear [('m', 1)]
+    word                               plain a    readings of the whole word 1: a:[] clear [('a', 1)]
+    word k m p                          plain s    readings of the whole word 2: s:[k m p] cell [('g', 3), ('s', 3)]
+    word l d r v                        plain m    readings of the whole word 6: m:[l d r v] cell [('f', 4), ('l', 4), ('m', 4), ('o', 4), ('p', 4), ('q', 4)]
+
+  (record rb 0.289)
+=== in1item . out1arc | letter/w1+1 k10 | cell any | quarters free word both   (record index 60916; key 1 of 3: castilian)
+  amb2 0.289  amb2let 0.289  wordamb 0.439  lmcer 0.022  | amb2 = key 0.000 + seg 0.000 + cell 0.289
+  cells of the input in1item: 43; the key (letter -> cell = the sign the scribe looks up, and its items on ring 1):
+    m     -> cell 's aiin'   items saiin
+    u     -> cell 's o e f e e e e s' items soefchees
+    c     -> cell 'q o k ar' items qokar
+    h     -> cell 'o'        items o o o o
+    a     -> cell 'o k e e y' items okeey
+    s     -> cell 'd s e e d y' items dshdy
+    l     -> cell 'd e f o'  items defo
+    d     -> cell 's'        items s
+    e     -> cell 'd'        items d d
+    i     -> cell 'd aiir'   items daiir
+    o     -> cell 'o p aiin' items opaiin
+    r     -> cell 'v s'      items vs
+    q     -> cell 'm'        items m
+    t     -> cell 's e e e r' items sher
+    p     -> cell 's ar'     items sar
+    n     -> cell 'r k e d am' items rkedam
+    g     -> cell 's e e'    items sh
+    b     -> cell 'a'        items a
+    f     -> cell 'ar'       items ar
+  codebook at (turn 0, quarter 0): 18 distinct pieces, 1 written by more than one cell; examples:
+    piece v s                    <- cells 'v s'=r, 'r k e d am'=n
+  the first words of line 1, letter by letter at the true cut (piece -> surviving candidates at L = 2):
+    word o r k e d s o e f e e e e s    plain mu   readings of the whole word 1: m:[o r k e d] clear [('m', 5)]; u:[s o e f e e e e s] cell [('b', 1), ('u', 9)]
+    word al y                           plain c    readings of the whole word 1: c:[al y] clear [('c', 2)]
+    word o                              plain h    readings of the whole word 1: h:[o] clear [('h', 1)]
+    word o k e e y y d a                plain as   readings of the whole word 1: a:[o k e e y] clear [('a', 5)]; s:[y d a] clear [('s', 3)]
+    word d k a                          plain m    readings of the whole word 1: m:[d k a] clear [('m', 3)]
+    word o k e e y                      plain a    readings of the whole word 1: a:[o k e e y] clear [('a', 5)]
+
+  (record rb 0.897)
+=== in1item . out3below | indicator k3 | cell beak | quarters views word output   (record index 210968; key 1 of 3: occitan)
+  amb2 0.942  amb2let 0.942  wordamb 0.970  lmcer 0.438  | amb2 = key 0.000 + seg 0.000 + cell 0.942
+  cells of the input in1item: 43; the key (letter -> cell = the sign the scribe looks up, and its items on ring 1):
+    e     -> cell 's e e e r' items sher
+    i     -> cell 'o'        items o o o o
+    t     -> cell 's o e o s' items soeos
+    r     -> cell 's e e'    items sh
+    o     -> cell 'f'        items f
+    a     -> cell 'm'        items m
+    n     -> cell 'o k e e s' items okees
+    h     -> cell 'r k e d am' items rkedam
+    b     -> cell 'o k e y'  items okey
+    c     -> cell 'l'        items l l
+    u     -> cell 'd al'     items dal
+    l     -> cell 'd y d a s' items dydas
+    p     -> cell 'v'        items v v
+    m     -> cell 'q o k ar' items qokar
+    g     -> cell 's ar'     items sar
+    s     -> cell 'd ar am'  items daram
+    d     -> cell 'y'        items y
+    q     -> cell 's e e k e al' items shkeal
+    f     -> cell 'o t y'    items oty
+  codebook at (turn 3, quarter 0): 7 distinct pieces, 4 written by more than one cell; examples:
+    piece v                      <- cells 's o e o s'=t, 's e e'=r, 'o t y'=f, 'q o k ar'=m
+    piece m a                    <- cells 'o k e e s'=n, 'o'=i, 'l'=c, 'd al'=u
+    piece e f                    <- cells 'o k e y'=b, 's e e e r'=e
+    piece s                      <- cells 'f'=o, 'd ar am'=s
+  the first words of line 1, letter by letter at the true cut (piece -> surviving candidates at L = 2):
+    word e f                            plain e    readings of the whole word 2: e:[e f] cell [('b', 2), ('e', 2)]
+    word x l                            plain i    readings of the whole word 4: i:[x l] cell [('i', 2), ('n', 2), ('q', 2), ('u', 2)]
+    word r y                            plain t    readings of the whole word 2: t:[r y] cell [('g', 2), ('t', 2)]
+    word d a e                          plain ro   readings of the whole word 10: r:[d a] cell [('f', 2), ('h', 2), ('m', 2), ('p', 2), ('r', 2)]; o:[e] cell [('o', 1), ('s', 1)]
+    word r y                            plain a    readings of the whole word 4: a:[r y] cell [('a', 2), ('c', 2), ('d', 2), ('l', 2)]
+    word o t                            plain n    readings of the whole word 3: n:[o t] cell [('c', 2), ('n', 2), ('u', 2)]
+
+  (record rb 0.83)
+=== in3sign . out3below | letter k3 | cell beak | quarters free word both   (record index 2477654; key 1 of 3: castilian)
+  amb2 0.954  amb2let 0.954  wordamb 0.981  lmcer 0.488  | amb2 = key 0.269 + seg 0.000 + cell 0.685
+  cells of the input in3sign: 10; the key (letter -> cell = the sign the scribe looks up, and its items on ring 3):
+    b/s/t -> cell 'l'        items l
+    d/f/g -> cell 'v'        items v
+    e/q   -> cell 'aiin'     items aiin
+    a/c   -> cell 's'        items s
+    l/m   -> cell '\ue0ac'   items @172;
+    i/p   -> cell 'k'        items k
+    h/o   -> cell 'y'        items y
+    u     -> cell 'x'        items x
+    r     -> cell 'o'        items o o
+    n     -> cell 'd'        items d
+  codebook at (turn 9, quarter 0): 4 distinct pieces, 2 written by more than one cell; examples:
+    piece e o d                  <- cells 'o'=r, 'd'=n, 's'=a/c, 'aiin'=e/q
+    piece m a                    <- cells 'x'=u, '\ue0ac'=l/m
+  the first words of line 1, letter by letter at the true cut (piece -> surviving candidates at L = 2):
+    word e o d                          plain q    readings of the whole word 6: q:[e o d] cell [('a/c', 3), ('e/q', 3), ('n', 3), ('r', 3)]
+    word m a x m a                      plain ual  readings of the whole word 30: u:[m a] cell [('l/m', 2), ('u', 2)]; a:[x] cell [('a/c', 1), ('h/o', 1), ('n', 1)]; l:[m a] key [('l/m', 2)]
+    word s e e e o d                    plain ue   readings of the whole word 6: u:[s e e] clear [('u', 3)]; e:[e o d] cell [('a/c', 3), ('e/q', 3), ('n', 3), ('r', 3)]
+    word e o d                          plain q    readings of the whole word 6: q:[e o d] cell [('a/c', 3), ('e/q', 3), ('n', 3), ('r', 3)]
+    word m a e o d                      plain ue   readings of the whole word 9: u:[m a] cell [('l/m', 2), ('u', 2)]; e:[e o d] cell [('e/q', 3), ('r', 3)]
+    word r                              plain u    readings of the whole word 1: u:[r] clear [('u', 1)]
+
+  (record rb 0.433)
+=== in2item . out1arc | autokey k5 | cell one | quarters inscriptions char both   (record index 1033883; key 1 of 3: frm)
+  amb2 0.445  amb2let 0.445  wordamb 0.610  lmcer 0.073  | amb2 = key 0.168 + seg 0.000 + cell 0.277
+  cells of the input in2item: 16; the key (letter -> cell = the sign the scribe looks up, and its items on ring 2):
+    g/o   -> cell 'x'        items x x x x
+    h/i   -> cell '\ue0ac'   items @172; @172; @172; @172;
+    b/t   -> cell 't'        items t t t t
+    s     -> cell 'f'        items f f p p
+    a     -> cell 'k'        items k k k k
+    e     -> cell 'e'        items e e e e
+    p     -> cell 'd'        items d d d d
+    r     -> cell 'y'        items y y y y
+    n     -> cell 'o'        items o o o o
+    u     -> cell '\ue0a9 v' items @169;v @169;v @169;v @169;v
+    f     -> cell '\ue0aa'   items @170; @170; @170; @170;
+    l     -> cell 'l'        items l l l l
+    c     -> cell 'v'        items v v v v
+    q     -> cell '\ue0ab'   items @171; @171; @171; @171;
+    d     -> cell 'm'        items m m m m
+    m     -> cell 'r'        items r r r r r r r r
+  codebook at (turn 7, quarter 0): 13 distinct pieces, 2 written by more than one cell; examples:
+    piece s                      <- cells 'x'=g/o, '\ue0aa'=f
+    piece o                      <- cells 'e'=e, '\ue0ac'=h/i
+  the first words of line 1, letter by letter at the true cut (piece -> surviving candidates at L = 2):
+    word e s o                          plain s    readings of the whole word 1: s:[e s o] clear [('s', 3)]
+    word k a                            plain a    readings of the whole word 1: a:[k a] clear [('a', 2)]
+    word s s                            plain oi   readings of the whole word 9: o:[s] cell [('f', 1), ('g/o', 1)]; i:[s] cell [('f', 1), ('h/i', 1)]
+    word o                              plain e    readings of the whole word 3: e:[o] cell [('e', 1), ('h/i', 1)]
+    word k                              plain p    readings of the whole word 2: p:[k] cell [('c', 1), ('p', 1)]
+    word o                              plain a    readings of the whole word 1: a:[o] clear [('a', 1)]
+
+  (record rb 0.316)
+=== in4item . out2arc | word k14 | cell one | quarters free word input   (record index 3064863; key 1 of 3: me)
+  amb2 0.317  amb2let 0.317  wordamb 0.451  lmcer 0.043  | amb2 = key 0.000 + seg 0.000 + cell 0.317
+  cells of the input in4item: 22; the key (letter -> cell = the sign the scribe looks up, and its items on ring 4):
+    e     -> cell '\ue0aa'   items @170;
+    r     -> cell 'r'        items r r r
+    h     -> cell 't e o d ar' items teodar
+    u     -> cell 'e'        items e
+    a     -> cell 'o t e e o d y' items oteeody
+    s     -> cell 'd ar'     items dar
+    t     -> cell 's e e e k y' items sheky
+    g     -> cell 't'        items t
+    n     -> cell 'x'        items x x
+    f     -> cell '\ue0ab'   items @171;
+    l     -> cell 'd'        items d d
+    i     -> cell 'aiin'     items aiin
+    d     -> cell 'k'        items k
+    o     -> cell 'v'        items v
+    m     -> cell 'y'        items y y y
+    p     -> cell 's'        items s s s
+    b     -> cell 'f'        items f
+    c     -> cell 'l'        items l l l l l
+    q     -> cell 'o'        items o o
+  codebook at (turn 9, quarter 0): 13 distinct pieces, 5 written by more than one cell; examples:
+    piece d                      <- cells 'o'=q, 'e'=u
+    piece t                      <- cells 'l'=c, 'k'=d
+    piece r                      <- cells 'r'=r, 'x'=n
+    piece v                      <- cells 'f'=b, 's'=p
+    piece e                     <- cells '\ue0ab'=f, 'd ar'=s
+  the first words of line 1, letter by letter at the true cut (piece -> surviving candidates at L = 2):
+    word l r                            plain er   readings of the whole word 2: e:[l] clear [('e', 1)]; r:[r] cell [('n', 1), ('r', 1)]
+    word y e  o l d e                  plain he   readings of the whole word 1: h:[y e  o l d] clear [('h', 6)]; e:[e] clear [('e', 1)]
+    word  t r                        plain ua   readings of the whole word 2: u:[] cell [('q', 1), ('u', 1)]; a:[t r  ] clear [('a', 4)]
+    word k m                            plain s    readings of the whole word 2: s:[k m] cell [('i', 2), ('s', 2)]
+    word o l                            plain t    readings of the whole word 1: t:[o l] clear [('t', 2)]
+    word o l d r                        plain a    readings of the whole word 2: a:[o l d r] cell [('a', 4), ('s', 3)]
+
+  plant 0: ring 1 writes its own item, no turn
+=== in1item . out1spoke | none k0 | cell any | quarters none   (record index -22999069; key 1 of 3: mhg)
+  amb2 0.069  amb2let 0.069  wordamb 0.121  lmcer 0.000  | amb2 = key 0.000 + seg 0.000 + cell 0.069
+  cells of the input in1item: 43; the key (letter -> cell = the sign the scribe looks up, and its items on ring 1):
+    i     -> cell 'o k e e s' items okees
+    r     -> cell 'o t y'    items oty
+    d     -> cell 'k ar o d y' items karody
+    o     -> cell 'd aiir'   items daiir
+    c     -> cell 'a'        items a
+    h     -> cell 'o f o l'  items ofol
+    n     -> cell 'f'        items f
+    t     -> cell 'v s'      items vs
+    u     -> cell 'y'        items y
+    e     -> cell 's'        items s
+    l     -> cell 's e e k e al' items shkeal
+    a     -> cell 'v'        items v v
+    s     -> cell 'd e f o'  items defo
+    f     -> cell 's o s'    items sos
+    g     -> cell 'k'        items k
+    b     -> cell 'p e e e e y' items pchchy
+    m     -> cell 's e e e r' items sher
+    p     -> cell 'o t e y'  items otey
+  codebook at (turn 0, quarter 0): 18 distinct pieces, 0 written by more than one cell; examples:
+  the first words of line 1, letter by letter at the true cut (piece -> surviving candidates at L = 2):
+    word o k e e s o t y                plain ir   readings of the whole word 1: i:[o k e e s] clear [('i', 5)]; r:[o t y] clear [('r', 3)]
+    word k ar o d y                     plain d    readings of the whole word 1: d:[k ar o d y] clear [('d', 5)]
+    word d aiir a                       plain oc   readings of the whole word 1: o:[d aiir] clear [('o', 2)]; c:[a] clear [('c', 1)]
+    word o f o l                        plain h    readings of the whole word 1: h:[o f o l] clear [('h', 4)]
+    word f                              plain n    readings of the whole word 1: n:[f] clear [('n', 1)]
+    word o k e e s                      plain i    readings of the whole word 1: i:[o k e e s] clear [('i', 5)]
+
+  plant 22: ring 4 arc, hands after a line on the input
+=== in4sign . out4arc | line k2 | cell one | quarters hands line input   (record index -22999069; key 1 of 3: mhg)
+  amb2 0.100  amb2let 0.100  wordamb 0.175  lmcer 0.005  | amb2 = key 0.100 + seg 0.000 + cell 0.000
+  cells of the input in4sign: 17; the key (letter -> cell = the sign the scribe looks up, and its items on ring 4):
+    p/s   -> cell 'aiin'     items aiin
+    i     -> cell 'r'        items r r r
+    t     -> cell 'o'        items o o
+    o     -> cell 'x'        items x x
+    l     -> cell 's'        items s s s
+    e     -> cell 'e'        items e
+    u     -> cell 'd'        items d d
+    a     -> cell 'v'        items v
+    n     -> cell '\ue0ab'   items @171;
+    g     -> cell 'y'        items y y y
+    m     -> cell 'k'        items k
+    d     -> cell '\ue0aa'   items @170;
+    h     -> cell 't'        items t
+    r     -> cell 'f'        items f
+    f     -> cell 'm'        items m
+    c     -> cell 'l'        items l l l l l
+    b     -> cell 'ar'       items ar
+  codebook at (turn 12, quarter 0): 17 distinct pieces, 0 written by more than one cell; examples:
+  the first words of line 1, letter by letter at the true cut (piece -> surviving candidates at L = 2):
+    word r                              plain i    readings of the whole word 1: i:[r] clear [('i', 1)]
+    word aiin                           plain s    readings of the whole word 2: s:[aiin] key [('p/s', 1)]
+    word o                              plain t    readings of the whole word 1: t:[o] clear [('t', 1)]
+    word aiin                           plain s    readings of the whole word 2: s:[aiin] key [('p/s', 1)]
+    word x                              plain o    readings of the whole word 1: o:[x] clear [('o', 1)]
+    word s                              plain l    readings of the whole word 1: l:[s] clear [('l', 1)]
