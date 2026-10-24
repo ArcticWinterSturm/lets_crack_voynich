@@ -105,11 +105,15 @@ def load() -> tuple[ctypes.CDLL | None, str]:
             return None, "python (native ABI does not match native_sieve.py)"
         libm = ctypes.CDLL("libm.so.6")
         lib.sn_set_log2(ctypes.cast(libm.log2, P).value)
+        lib.sn_set_pow(ctypes.cast(libm.pow, P).value)
         rng = random.Random(5)
         for _ in range(2000):
             x = rng.randrange(1, 10**7) / rng.randrange(1, 10**7)
             if lib.sn_log2(x) != math.log2(x):
                 return None, "python (libm log2 is not the log2 of math.log2)"
+            y = (rng.random() - 0.5) * 10 ** rng.randrange(-8, 4)
+            if lib.sn_square(y) != y**2 or lib.sn_square(x) != x**2:
+                return None, "python (libm pow is not the pow of float ** 2)"
         return lib, f"native ({arch}, lib {entry['sha256'][:12]})"
     except Exception as e:  # noqa: BLE001  any failure of the optional backend means the Python code
         return None, f"python (native load failed: {type(e).__name__}: {e})"
@@ -129,7 +133,15 @@ def declare(lib: ctypes.CDLL) -> None:
     lib.sn_seam.restype = None
     lib.sn_seam.argtypes = [ctypes.POINTER(Rng), P, I32, P, P, I32, I32, P, P, P, P, P, P, P, P]
     lib.sn_gallows.restype = None
-    lib.sn_gallows.argtypes = [ctypes.POINTER(Rng), P, I32, P, P, I32, P, P]
+    lib.sn_gallows.argtypes = [ctypes.POINTER(Rng), P, I32, P, I32, I32, I32, P, P]
+    lib.sn_text.restype = None
+    lib.sn_text.argtypes = [ctypes.POINTER(Walk), P, P, I32, *[P] * 10]
+    lib.sn_set_pow.restype = None
+    lib.sn_set_pow.argtypes = [P]
+    lib.sn_square.restype = ctypes.c_double
+    lib.sn_square.argtypes = [ctypes.c_double]
+    lib.sn_page_r2.restype = I32
+    lib.sn_page_r2.argtypes = [ctypes.POINTER(Rng), P, P, I32, P, I32, I32, I32, P, P, P, I32, P]
     lib.sn_repeats.restype = None
     lib.sn_repeats.argtypes = [ctypes.POINTER(Rng), P, I32, I32, P, P]
 
@@ -195,15 +207,21 @@ _UNIT_TABLES: dict = {}
 
 
 def unit_tables() -> dict:
-    """Per vocabulary size: the bench symbol of every unit (sieve_targets.BENCH_LETTERS), -1 if none."""
+    """
+    Per vocabulary size: the bench symbol of every unit (sieve_targets.BENCH_LETTERS), -1 if none; whether a
+    symbol is a gallows (sieve_targets.GALLOWS_SYMBOLS) or of the a family (canon_alphabet.A_FAMILY).
+    """
     import sieve_targets as st
 
     n = len(VOCAB)
     if _UNIT_TABLES.get("n") != n:
         bench = {u: uid(b) for u, b in st.BENCH_LETTERS.items()}
+        uid("l")
         n = len(VOCAB)
         _UNIT_TABLES.clear()
-        _UNIT_TABLES.update(n=n, bench_of=i32s(bench.get(VOCAB[i], -1) for i in range(n)))
+        _UNIT_TABLES.update(n=n, bench_of=i32s(bench.get(VOCAB[i], -1) for i in range(n)),
+                            gallows=u8s(VOCAB[i] in st.GALLOWS_SYMBOLS for i in range(n)),
+                            afam=u8s(bool(st.canon.A_FAMILY.fullmatch(VOCAB[i])) for i in range(n)))
     return _UNIT_TABLES
 
 
@@ -447,6 +465,10 @@ def generate(device, core, scribe, group: str, f: float, rng: random.Random, han
     vocab = VOCAB
     types = [tuple([vocab[s] for s in syms[o : o + n]]) for o, n in zip(offs, lens)]
     toks = b["tok_type"][: w.n_tokens]
+    per_word = {k: (I32 * max(1, w.n_tokens))() for k in ("first", "last", "second", "flags", "e")}
+    per_type = [(I32 * max(1, w.n_types))() for _ in range(5)]
+    LIB.sn_text(ctypes.byref(w), ctypes.addressof(ut["gallows"]), ctypes.addressof(ut["afam"]), VOCAB_ID["l"],
+                *(ctypes.addressof(per_word[k]) for k in ("first", "last", "second", "flags", "e")), *(ctypes.addressof(a) for a in per_type))
     pages, at = Pages(), 0
     for page in pages_shape:
         out = []
@@ -454,7 +476,7 @@ def generate(device, core, scribe, group: str, f: float, rng: random.Random, han
             out.append([types[t] for t in toks[at : at + n]])
             at += n
         pages.append(out)
-    pages.native = (types, toks)
+    pages.native = (types, toks, per_word)
     if sg.STEPS != TURNS:
         raise ValueError("native_sieve assumes 17 turns")
     return pages, (w.lost / w.done if w.done else 0.0)
@@ -483,8 +505,8 @@ class Pages(list):
 
 class Text:
     """
-    The arrays of a text (Lazy's lines) the native measures read, built once per Lazy: per word type, then per
-    word through the type of every word (a native text knows them, a Python one is typed here).
+    The arrays of a text (Lazy's pages and lines) the native measures read, built once per Lazy: from the walk for
+    a native text, else typed here (the same arrays).
     """
 
     def __init__(self, pages, lines) -> None:
@@ -493,29 +515,30 @@ class Text:
         off = [0]
         for line in lines:
             off.append(off[-1] + len(line))
-        native = getattr(pages, "native", None)
-        if native is None:
-            ids: dict = {}
-            toks = [ids.setdefault(w, len(ids)) for line in lines for w in line]
-            types = list(ids)
-        else:
-            types, toks = native
-        self.n_lines, self.n = len(lines), len(toks)
+        self.n_lines, self.n_pages = len(lines), len(pages)
         self.line_off = i32s(off)
-        gal = st.GALLOWS_SYMBOLS
-        first = [uid(w[0]) for w in types]
-        last = [uid(w[-1]) for w in types]
-        second = [uid(w[1]) if len(w) > 1 else -1 for w in types]
-        has = [any(x in gal for x in w) for w in types]
-        is_l = [w[-1] == "l" for w in types]
-        is_y = [w[-1] == "y" for w in types]
-        self.first = i32s([first[t] for t in toks])
-        self.last = i32s([last[t] for t in toks])
-        self.second = i32s([second[t] for t in toks])
-        self.ids = i32s(toks)
-        self.gallows = u8s([has[t] for t in toks])
-        self.after_l = u8s([is_l[t] for t in toks])
-        self.after_y = u8s([is_y[t] for t in toks])
+        self.line_page = i32s(p for p, page in enumerate(pages) for _ in page)
+        native = getattr(pages, "native", None)
+        if native is not None and sum(len(line) for line in lines) == len(native[1]):
+            types, self.toks, arrays = native
+            self.first, self.last, self.second, self.flags, self.e = (arrays[k] for k in ("first", "last", "second", "flags", "e"))
+        else:
+            ids: dict = {}
+            self.toks = [ids.setdefault(w, len(ids)) for line in lines for w in line]
+            types = list(ids)
+            gal, afam = st.GALLOWS_SYMBOLS, st.canon.A_FAMILY
+            first = [uid(w[0]) for w in types]
+            last = [uid(w[-1]) for w in types]
+            second = [uid(w[1]) if len(w) > 1 else -1 for w in types]
+            flags = [any(x in gal for x in w) | (w[-1] == "l") << 1 | (w[-1] == "y") << 2 | any(afam.fullmatch(x) for x in w) << 3 for w in types]
+            e = [sum(x == "e" for x in w) for w in types]
+            self.first = i32s([first[t] for t in self.toks])
+            self.last = i32s([last[t] for t in self.toks])
+            self.second = i32s([second[t] for t in self.toks])
+            self.flags = i32s([flags[t] for t in self.toks])
+            self.e = i32s([e[t] for t in self.toks])
+        self.n = len(self.toks)
+        self.ids = i32s(self.toks)
         self.idx = (I32 * max(1, self.n))()
 
 
@@ -555,8 +578,8 @@ def gallows_after(t: Text, last: str, rng: random.Random, deals: int) -> float:
     state = rng.getstate()
     r = Rng()
     put_rng(state, r)
-    LIB.sn_gallows(ctypes.byref(r), ctypes.addressof(t.line_off), t.n_lines, ctypes.addressof(t.after_l if last == "l" else t.after_y),
-                   ctypes.addressof(t.gallows), deals, ctypes.addressof(t.idx), ctypes.addressof(out))
+    LIB.sn_gallows(ctypes.byref(r), ctypes.addressof(t.line_off), t.n_lines, ctypes.addressof(t.flags), 2 if last == "l" else 4, 1,
+                   deals, ctypes.addressof(t.idx), ctypes.addressof(out))
     take_rng(rng, state, r)
     shares = [out[2 * d] / out[2 * d + 1] if out[2 * d + 1] else float("nan") for d in range(deals + 1)]
     null = statistics.fmean(shares[1:])
@@ -576,11 +599,76 @@ def repeats(t: Text, rng: random.Random, deals: int) -> tuple[float, float]:
     return xx / (nx / deals) if nx else float("nan"), aba / (na / deals) if na else float("nan")
 
 
+def page_r2(t: Text, afam: bool, rng: random.Random, deals: int) -> float | None:
+    """sieve_targets.page_r2 with the value e per word (M9e) or a-family word (M9a); None: let Python do it."""
+    import statistics
+
+    n, n_pages = t.n_lines, t.n_pages
+    vals = (ctypes.c_double * max(1, n))()
+    total = (ctypes.c_double * max(1, n * (deals + 1)))()
+    between = (ctypes.c_double * max(1, n_pages * (deals + 1)))()
+    groups = I32()
+    state = rng.getstate()
+    r = Rng()
+    put_rng(state, r)
+    value, shift, mask = (t.flags, 3, 1) if afam else (t.e, 0, -1)
+    if LIB.sn_page_r2(ctypes.byref(r), ctypes.addressof(t.line_off), ctypes.addressof(t.line_page), n, ctypes.addressof(value), shift, mask, deals,
+                      ctypes.addressof(vals), ctypes.addressof(total), ctypes.addressof(between), n_pages, ctypes.byref(groups)):
+        return None
+    take_rng(rng, state, r)
+    g = groups.value
+    r2 = []
+    for d in range(deals + 1):
+        tot = sum(total[d * n : (d + 1) * n])
+        r2.append(sum(between[d * n_pages : d * n_pages + g]) / tot if tot else 0.0)
+    return r2[0] - statistics.fmean(r2[1:])
+
+
+def clumping(toks: list[int]) -> float:
+    """sieve_targets.clumping on word ids (the first occurrence orders them as the words)."""
+    import statistics
+    from collections import Counter
+
+    import sieve_targets as st
+
+    top = [w for w, _ in Counter(toks).most_common(st.TOP_WORDS)]
+    starts = range(0, len(toks) - st.BLOCK + 1, st.BLOCK)
+    if len(starts) < 5:
+        return float("nan")
+    blocks = [Counter(toks[i : i + st.BLOCK]) for i in starts]
+    ratios = []
+    for w in top:
+        counts = [b[w] for b in blocks]
+        mean = statistics.fmean(counts)
+        if mean > 0:
+            ratios.append(statistics.pvariance(counts) / mean)
+    return statistics.fmean(ratios)
+
+
+def lazy_free(lazy, group: tuple[str, ...]) -> bool:
+    """A free group of sieve_targets.Lazy (M11, M27h/x/t) on word ids: True when done, False for the Python code."""
+    from collections import Counter
+
+    import sieve_targets as st
+
+    if not ACTIVE or group[0] not in ("M11", "M27h") or not any(c in lazy.only for c in group):
+        return False
+    t = text_of(lazy)
+    if group[0] == "M11":
+        lazy.values["M11"] = clumping(t.toks)
+    else:
+        counts = Counter(t.toks)
+        lazy.values["M27h"] = st.entropy(counts)
+        lazy.values["M27x"] = sum(1 for c in counts.values() if c == 1) / len(counts)
+        lazy.values["M27t"] = sum(c for _, c in counts.most_common(10)) / len(t.toks)
+    return True
+
+
 def lazy_step(lazy, step: str, rng: random.Random) -> bool:
     """One step of sieve_targets.Lazy.measure natively: True when done (values set), False for the Python code."""
     import sieve_targets as st
 
-    if not ACTIVE or step not in ("M1", "M2", "M3a", "M3y", "M14"):
+    if not ACTIVE or step not in ("M1", "M2", "M3a", "M3y", "M9e", "M9a", "M14"):
         return False
     t = text_of(lazy)
     out = lazy.values
@@ -593,6 +681,11 @@ def lazy_step(lazy, step: str, rng: random.Random) -> bool:
         out["M3a"] = gallows_after(t, "l", rng, st.DEALS)
     elif step == "M3y":
         out["M3y"] = gallows_after(t, "y", rng, st.DEALS)
+    elif step in ("M9e", "M9a"):
+        value = page_r2(t, step == "M9a", rng, st.PAGE_DEALS)
+        if value is None:
+            return False
+        out[step] = value
     else:
         out["M14"], out["M14b"] = repeats(t, rng, st.DEALS)
     return True

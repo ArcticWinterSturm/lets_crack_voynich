@@ -580,6 +580,8 @@ class Lazy:
             out["M16"] = endings_alike(lines, rng)
 
     def free(self, group: tuple[str, ...]) -> None:
+        if native_sieve.lazy_free(self, group):
+            return
         want = [c for c in group if c in self.only]
         self.values.update(measures(self.pages, random.Random(0), set(want)))
 

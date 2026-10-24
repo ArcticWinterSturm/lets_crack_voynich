@@ -643,8 +643,8 @@ EXPORT void sn_seam(Rng *r, const i32 *line_off, i32 n_lines, const i32 *left, c
     }
 }
 
-/* sieve_targets.gallows_after: (hit, n) for the lines (draw 0) and dealt draws times. */
-EXPORT void sn_gallows(Rng *r, const i32 *line_off, i32 n_lines, const u8 *before, const u8 *gallows, i32 draws, i32 *idx, i64 *out) {
+/* sieve_targets.gallows_after: (hit, n) for the lines (draw 0) and dealt draws times; before and gallows are bits of flags. */
+EXPORT void sn_gallows(Rng *r, const i32 *line_off, i32 n_lines, const i32 *flags, i32 before, i32 gallows, i32 draws, i32 *idx, i64 *out) {
     for (i32 d = 0; d <= draws; d++) {
         i64 hit = 0, n = 0;
         for (i32 l = 0; l < n_lines; l++) {
@@ -654,9 +654,9 @@ EXPORT void sn_gallows(Rng *r, const i32 *line_off, i32 n_lines, const u8 *befor
             if (d)
                 shuffle(r, idx + a, b - a);
             for (i32 k = a; k + 1 < b; k++)
-                if (before[idx[k]]) {
+                if (flags[idx[k]] & before) {
                     n += 1;
-                    hit += gallows[idx[k + 1]];
+                    hit += (flags[idx[k + 1]] & gallows) != 0;
                 }
         }
         out[2 * d] = hit;
@@ -684,4 +684,151 @@ EXPORT void sn_repeats(Rng *r, const i32 *ids, i32 n, i32 draws, i32 *work, i64 
     out[1] = aba;
     out[2] = nx;
     out[3] = na;
+}
+
+/* ------------------------------------------------------------------------------------------- text arrays */
+
+/*
+ * The per word arrays of the last walk's text (its types and the type of every word): the first, the last and
+ * the second symbol (-1 none), flags (1 a gallows symbol, 2 the last symbol is l, 4 it is y, 8 an a-family
+ * symbol) and the count of e. is_gallows, is_afam: per vocabulary id.
+ */
+EXPORT void sn_text(const Walk *W, const u8 *is_gallows, const u8 *is_afam, i32 u_l, i32 *first, i32 *last, i32 *second, i32 *flags, i32 *e_count,
+                    i32 *type_first, i32 *type_last, i32 *type_second, i32 *type_flags, i32 *type_e) {
+    for (i32 t = 0; t < W->n_types; t++) {
+        const i32 *s = W->type_syms + W->type_off[t];
+        i32 n = W->type_len[t], fl = 0, e = 0;
+        for (i32 k = 0; k < n; k++) {
+            if (is_gallows[s[k]])
+                fl |= 1;
+            if (is_afam[s[k]])
+                fl |= 8;
+            e += s[k] == W->u_e;
+        }
+        if (s[n - 1] == u_l)
+            fl |= 2;
+        if (s[n - 1] == W->u_y)
+            fl |= 4;
+        type_first[t] = s[0];
+        type_last[t] = s[n - 1];
+        type_second[t] = n > 1 ? s[1] : -1;
+        type_flags[t] = fl;
+        type_e[t] = e;
+    }
+    for (i32 k = 0; k < W->n_tokens; k++) {
+        i32 t = W->tok_type[k];
+        first[k] = type_first[t];
+        last[k] = type_last[t];
+        second[k] = type_second[t];
+        flags[k] = type_flags[t];
+        e_count[k] = type_e[t];
+    }
+}
+
+/* ------------------------------------------------------------------------------------------------ page R2 */
+
+static double (*pow_of)(double, double) = 0;
+
+EXPORT void sn_set_pow(double (*f)(double, double)) { pow_of = f; }
+
+EXPORT double sn_square(double x) { return x == 0.0 ? 0.0 : pow_of(x < 0.0 ? -x : x, 2.0); }
+
+#define PARTIALS 256
+
+/* math.fsum for finite values (CPython's msum with its half-even correction); err set when out of partials. */
+static double fsum(const double *xs, i32 n, i32 *err) {
+    double p[PARTIALS];
+    i32 m = 0;
+    for (i32 k = 0; k < n; k++) {
+        double x = xs[k];
+        i32 i = 0;
+        for (i32 j = 0; j < m; j++) {
+            double y = p[j];
+            if ((x < 0 ? -x : x) < (y < 0 ? -y : y)) {
+                double t = x;
+                x = y;
+                y = t;
+            }
+            double hi = x + y;
+            double yr = hi - x;
+            double lo = y - yr;
+            if (lo != 0.0)
+                p[i++] = lo;
+            x = hi;
+        }
+        m = i;
+        if (x != 0.0) {
+            if (m >= PARTIALS) {
+                *err = 1;
+                return 0.0;
+            }
+            p[m++] = x;
+        }
+    }
+    double hi = 0.0, lo = 0.0;
+    if (m > 0) {
+        hi = p[--m];
+        while (m > 0) {
+            double x = hi, y = p[--m];
+            hi = x + y;
+            double yr = hi - x;
+            lo = y - yr;
+            if (lo != 0.0)
+                break;
+        }
+        if (m > 0 && ((lo < 0.0 && p[m - 1] < 0.0) || (lo > 0.0 && p[m - 1] > 0.0))) {
+            double y = lo * 2.0;
+            double x = hi + y;
+            double yr = x - hi;
+            if (y == yr)
+                hi = x;
+        }
+    }
+    return hi;
+}
+
+/*
+ * sieve_targets.page_r2 with value = the per word integer: rows = the mean of every line (fmean of integers), the
+ * line's page; then for the rows (draw 0) and after each of draws cumulative shuffles of the values: the terms
+ * (v - grand) ** 2 of every row at total + d * n_lines and len(g) * (fmean(g) - grand) ** 2 of every page with a
+ * line at between + d * n_pages (n_groups of them); Python sums them. Returns 0, or 1 for an empty line (the
+ * Python code raises there) or a sum out of partials.
+ */
+EXPORT i32 sn_page_r2(Rng *r, const i32 *line_off, const i32 *line_page, i32 n_lines, const i32 *value, i32 shift, i32 mask, i32 draws, double *vals, double *total,
+                      double *between, i32 n_pages, i32 *n_groups) {
+    i32 err = 0;
+    for (i32 l = 0; l < n_lines; l++) {
+        i32 a = line_off[l], b = line_off[l + 1];
+        if (b == a)
+            return 1;
+        i64 s = 0;
+        for (i32 k = a; k < b; k++)
+            s += (value[k] >> shift) & mask;
+        vals[l] = (double)s / (double)(b - a);
+    }
+    for (i32 d = 0; d <= draws; d++) {
+        if (d) {
+            for (i32 i = n_lines - 1; i >= 1; i--) {
+                i32 j = (i32)randbelow(r, (u32)(i + 1));
+                double t = vals[i];
+                vals[i] = vals[j];
+                vals[j] = t;
+            }
+        }
+        double grand = fsum(vals, n_lines, &err) / (double)n_lines;
+        double *tt = total + (i64)d * n_lines;
+        for (i32 l = 0; l < n_lines; l++)
+            tt[l] = sn_square(vals[l] - grand);
+        double *bt = between + (i64)d * n_pages;
+        i32 g = 0, l = 0;
+        while (l < n_lines) {
+            i32 a = l;
+            while (l < n_lines && line_page[l] == line_page[a])
+                l++;
+            double mean = fsum(vals + a, l - a, &err) / (double)(l - a);
+            bt[g++] = (double)(l - a) * sn_square(mean - grand);
+        }
+        *n_groups = g;
+    }
+    return err;
 }

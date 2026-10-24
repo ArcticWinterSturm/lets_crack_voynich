@@ -1,25 +1,25 @@
 Where the time of the sieve (sieve_pool.py, l2x / l2xd) goes, on real cores.
-backend native (x86_64, lib 8e79ec521fde); 12 cores, 540 texts of floors 2+3, 27 s
+backend native (x86_64, lib fa515baf394e); 12 cores, 540 texts of floors 2+3, 19 s
 part                       share  ms/text
-walk (generate)            24.0 %     12.0
-measure M1                 13.7 %      6.8
-readback                   11.9 %      5.9
-burn                       11.0 %      5.5
-measure M9e                 9.5 %      4.8
-measure M11                 9.2 %      4.6
-measure M9a                 5.4 %      2.7
-measure M28                 3.8 %      1.9
-measure M13                 1.9 %      0.9
-measure M7                  1.9 %      0.9
-measure M27h                1.9 %      0.9
-floor 1                     1.6 %      0.8
-measure M14                 0.6 %      0.3
-measure M4                  0.3 %      0.2
-measure M3y                 0.3 %      0.1
-measure M6                  0.2 %      0.1
-measure M15                 0.2 %      0.1
+walk (generate)            35.2 %     12.1
+readback                   16.4 %      5.6
+burn                       13.8 %      4.7
+measure M1                  6.9 %      2.4
+measure M28                 5.5 %      1.9
+measure M11                 3.6 %      1.2
+measure M7                  2.6 %      0.9
+measure M13                 2.3 %      0.8
+measure M27h                2.2 %      0.8
+floor 1                     1.9 %      0.7
+measure M9e                 1.9 %      0.7
+measure M14                 1.1 %      0.4
+measure M9a                 0.9 %      0.3
+measure M4                  0.5 %      0.2
+measure M3y                 0.5 %      0.2
+measure M6                  0.4 %      0.1
+measure M15                 0.3 %      0.1
 measure M8                  0.2 %      0.1
-measure M3a                 0.1 %      0.1
+measure M3a                 0.2 %      0.1
 measure M2                  0.1 %      0.0
-rest of floors 2+3          2.3 %      1.1
-floors 2+3 together        86.5 %     43.0
+rest of floors 2+3          3.5 %      1.2
+floors 2+3 together        81.6 %     28.0
