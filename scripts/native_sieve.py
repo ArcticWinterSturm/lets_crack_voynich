@@ -94,9 +94,10 @@ class Read(ctypes.Structure):
 
 
 BOOK_CAP = 512
-# The architectures whose build passed `selfcheck` on a machine of the pool; another one runs the Python code
+# The architectures whose build passed `selfcheck` on a machine of the pool (aarch64: rpi5-16-compute-1, 24 Oct
+# 2026); another one runs the Python code
 # until it does (selfcheck --force loads it there for the check).
-VERIFIED = ("x86_64",)
+VERIFIED = ("x86_64", "aarch64")
 
 
 def load(force: bool = False) -> tuple[ctypes.CDLL | None, str]:
@@ -162,6 +163,8 @@ def declare(lib: ctypes.CDLL) -> None:
     lib.sn_set_pow.argtypes = [P]
     lib.sn_square.restype = ctypes.c_double
     lib.sn_square.argtypes = [ctypes.c_double]
+    lib.sn_link.restype = I32
+    lib.sn_link.argtypes = [ctypes.POINTER(Rng), P, I32, P, I32, I32, P, P, P, I32, P, P, P, I32, P, P, P, P, P]
     lib.sn_page_r2.restype = I32
     lib.sn_page_r2.argtypes = [ctypes.POINTER(Rng), P, P, I32, P, I32, I32, I32, P, P, P, I32, P]
     lib.sn_repeats.restype = None
@@ -597,12 +600,12 @@ class Text:
         self.line_page = i32s(p for p, page in enumerate(pages) for _ in page)
         native = getattr(pages, "native", None)
         if native is not None and sum(len(line) for line in lines) == len(native[1]):
-            types, self.toks, arrays = native
+            self.types, self.toks, arrays = native
             self.first, self.last, self.second, self.flags, self.e = (arrays[k] for k in ("first", "last", "second", "flags", "e"))
         else:
             ids: dict = {}
             self.toks = [ids.setdefault(w, len(ids)) for line in lines for w in line]
-            types = list(ids)
+            types = self.types = list(ids)
             gal, afam = st.GALLOWS_SYMBOLS, st.canon.A_FAMILY
             first = [uid(w[0]) for w in types]
             last = [uid(w[-1]) for w in types]
@@ -616,6 +619,7 @@ class Text:
             self.e = i32s([e[t] for t in self.toks])
         self.n = len(self.toks)
         self.ids = i32s(self.toks)
+        self.lines = lines
         self.idx = (I32 * max(1, self.n))()
 
 
@@ -722,16 +726,61 @@ def clumping(toks: list[int]) -> float:
     return statistics.fmean(ratios)
 
 
+_LINK_STATE: dict = {}
+
+
+def inner_link(t: Text, draws: int, seed: int) -> float:
+    """word_link.word_link(lines, ("inner",), draws, seed)["inner"].excess: the inner parts of neighbouring words."""
+    import word_link as wl
+
+    inner: dict = {}
+    of_type = [inner.setdefault(w[1:-1] if len(w) > 2 else (), len(inner)) for w in t.types]
+    segments = [line for line in t.lines if line]
+    off = [0]
+    for line in segments:
+        off.append(off[-1] + len(line))
+    if off[-1] != t.n:
+        raise RuntimeError("native_sieve: a line of the text has a None word")
+    tok = i32s([of_type[x] for x in t.toks])
+    n_sym, n, cap = len(inner), max(1, t.n), max(1, t.n)
+    hcap = 1
+    while hcap < 2 * cap:
+        hcap *= 2
+    perm, pool, hsh = (I32 * n)(), (I32 * n)(), (I32 * hcap)()
+    pa, pb, pc = (I32 * cap)(), (I32 * cap)(), (ctypes.c_int64 * cap)()
+    lt, rt = (ctypes.c_int64 * max(1, n_sym))(), (ctypes.c_int64 * max(1, n_sym))()
+    terms = (ctypes.c_double * (cap * (draws + 1)))()
+    terms_n, pairs_n = (I32 * (draws + 1))(), (ctypes.c_int64 * (draws + 1))()
+    if seed not in _LINK_STATE:
+        _LINK_STATE[seed] = random.Random(seed).getstate()
+    r = Rng()
+    put_rng(_LINK_STATE[seed], r)
+    seg_off = i32s(off)
+    if LIB.sn_link(ctypes.byref(r), ctypes.addressof(seg_off), len(segments), ctypes.addressof(tok), n_sym, draws, ctypes.addressof(perm), ctypes.addressof(pool),
+                   ctypes.addressof(hsh), hcap, ctypes.addressof(pa), ctypes.addressof(pb), ctypes.addressof(pc), cap, ctypes.addressof(lt), ctypes.addressof(rt),
+                   ctypes.addressof(terms), ctypes.addressof(terms_n), ctypes.addressof(pairs_n)):
+        raise RuntimeError("native_sieve: sn_link refused its input")
+    mi = [sum(terms[d * cap : d * cap + terms_n[d]]) if pairs_n[d] else math.nan for d in range(draws + 1)]
+    return wl.Link(mi[0], *wl.mean_and_sd(mi[1:]), pairs_n[0]).excess
+
+
 def lazy_free(lazy, group: tuple[str, ...]) -> bool:
-    """A free group of sieve_targets.Lazy (M11, M27h/x/t) on word ids: True when done, False for the Python code."""
+    """
+    A free group of sieve_targets.Lazy (M11, M27h/x/t, M28 alone) on word ids: True when done, False for the
+    Python code.
+    """
     from collections import Counter
 
     import sieve_targets as st
 
-    if not ACTIVE or group[0] not in ("M11", "M27h") or not any(c in lazy.only for c in group):
+    if not ACTIVE or group[0] not in ("M11", "M27h", "M28") or not any(c in lazy.only for c in group):
+        return False
+    if group[0] == "M28" and [c for c in group if c in lazy.only] != ["M28"]:
         return False
     t = text_of(lazy)
-    if group[0] == "M11":
+    if group[0] == "M28":
+        lazy.values["M28"] = inner_link(t, st.WORD_LINK_DRAWS, st.WORD_LINK_SEED)
+    elif group[0] == "M11":
         lazy.values["M11"] = clumping(t.toks)
     else:
         counts = Counter(t.toks)

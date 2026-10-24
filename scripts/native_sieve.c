@@ -1045,3 +1045,81 @@ EXPORT i32 sn_page_r2(Rng *r, const i32 *line_off, const i32 *line_page, i32 n_l
     }
     return err;
 }
+
+/* -------------------------------------------------------------------------------------------- word link */
+
+/*
+ * word_link.word_link for one variant with the in-line null: tok is the variant's token of every word, line_off
+ * the segments (every non-empty line). Draw 0 is the text; draws 1.. permute every segment by
+ * rng.sample(range(n), n) (random.sample's pool branch: always taken when k == n). Per draw the MI terms
+ * c / n * log2(c * n / (left[a] * right[b])) in the Counter's order at terms + d * cap, terms_n[d] of them,
+ * pairs_n[d] the pairs. hash: hcap (a power of 2) slots; pa, pb, pc: cap; lt, rt: n_sym; perm, pool: words.
+ * Returns 0, 1 when the pairs outgrow cap, 2 for a token outside n_sym.
+ */
+EXPORT i32 sn_link(Rng *r, const i32 *line_off, i32 n_lines, const i32 *tok, i32 n_sym, i32 draws, i32 *perm, i32 *pool, i32 *hash, i32 hcap,
+                   i32 *pa, i32 *pb, i64 *pc, i32 cap, i64 *lt, i64 *rt, double *terms, i32 *terms_n, i64 *pairs_n) {
+    u32 mask = (u32)hcap - 1;
+    for (i32 k = 0; k < line_off[n_lines]; k++)
+        if (tok[k] < 0 || tok[k] >= n_sym)
+            return 2;
+    for (i32 d = 0; d <= draws; d++) {
+        for (i32 k = 0; k < hcap; k++)
+            hash[k] = -1;
+        i32 np = 0;
+        i64 n = 0;
+        for (i32 l = 0; l < n_lines; l++) {
+            i32 a = line_off[l], m = line_off[l + 1] - a;
+            if (d) {
+                for (i32 k = 0; k < m; k++)
+                    pool[k] = k;
+                for (i32 k = 0; k < m; k++) {
+                    i32 j = (i32)randbelow(r, (u32)(m - k));
+                    perm[k] = tok[a + pool[j]];
+                    pool[j] = pool[m - k - 1];
+                }
+            } else {
+                for (i32 k = 0; k < m; k++)
+                    perm[k] = tok[a + k];
+            }
+            for (i32 k = 0; k + 1 < m; k++) {
+                i32 x = perm[k], y = perm[k + 1];
+                u32 h = ((u32)x * 2654435761u) ^ ((u32)y * 2246822519u);
+                u32 slot = h & mask;
+                for (;; slot = (slot + 1) & mask) {
+                    i32 e = hash[slot];
+                    if (e < 0) {
+                        if (np >= cap)
+                            return 1;
+                        hash[slot] = np;
+                        pa[np] = x;
+                        pb[np] = y;
+                        pc[np] = 1;
+                        np += 1;
+                        break;
+                    }
+                    if (pa[e] == x && pb[e] == y) {
+                        pc[e] += 1;
+                        break;
+                    }
+                }
+                n += 1;
+            }
+        }
+        pairs_n[d] = n;
+        terms_n[d] = np;
+        if (!n)
+            continue;
+        for (i32 k = 0; k < np; k++)
+            lt[pa[k]] = rt[pb[k]] = 0;
+        for (i32 k = 0; k < np; k++) {
+            lt[pa[k]] += pc[k];
+            rt[pb[k]] += pc[k];
+        }
+        double *t = terms + (i64)d * cap;
+        for (i32 k = 0; k < np; k++) {
+            i64 c = pc[k];
+            t[k] = ((double)c / (double)n) * log2_of((double)(c * n) / (double)(lt[pa[k]] * rt[pb[k]]));
+        }
+    }
+    return 0;
+}
