@@ -808,22 +808,29 @@ class Api:
             basic = base64.b64encode(f"{cfg['basic_user']}:{cfg['basic_password']}".encode()).decode()
         return cls(cfg["url"].rstrip("/"), basic, cfg["token"], machine_name(path))
 
-    def call(self, method: str, path: str, body: dict | list | bytes | None = None, content_type: str = "application/json") -> object:
+    def call(self, method: str, path: str, body: dict | list | bytes | None = None, content_type: str = "application/json", retry: bool | None = None) -> object:
         data = body if isinstance(body, bytes) or body is None else json.dumps(body, ensure_ascii=False).encode()
-        text = self.request(method, path, data, content_type).decode()
+        text = self.request(method, path, data, content_type, retry).decode()
         return json.loads(text) if text else None
 
-    def request(self, method: str, path: str, body: bytes | None = None, content_type: str = "application/json") -> bytes:
+    def request(self, method: str, path: str, body: bytes | None = None, content_type: str = "application/json", retry: bool | None = None) -> bytes:
         """
         One request over a connection kept open between calls: a TLS handshake per call was most of what the
         API's server did (15 Oct 2026, 87 requests a second from the breakers). A connection the server closed
-        meanwhile is opened again and the request repeated once, for the idempotent methods only. An answer of
-        400 and up raises HTTPError as urllib did, so the callers' 404 handling stays.
+        meanwhile is opened again and the request repeated once, for the idempotent methods only (`retry`
+        defaults to every method but POST; a take of a message is a GET that is not idempotent and passes
+        False). An answer of 400 and up raises HTTPError as urllib did, so the callers' 404 handling stays.
+
+        Raises:
+            ConnectionError: For a broken exchange (http.client's IncompleteRead, BadStatusLine, ...): those are
+                no OSError, and on 24 Oct 2026 one of them most likely ended the runners of every machine at once, each
+                catching only URLError, OSError and ValueError, and systemd took their jobs with them.
         """
         headers = {"X-API-Key": self.token, "Content-Type": content_type}
         if self.basic:
             headers["Authorization"] = f"Basic {self.basic}"
         base = urllib.parse.urlsplit(self.url)
+        retry = method != "POST" if retry is None else retry
         for attempt in (1, 2):
             connection = self.connection(base)
             began = time.time()
@@ -831,11 +838,13 @@ class Api:
                 connection.request(method, base.path + path, body=body, headers=headers)
                 response = connection.getresponse()
                 data = response.read()
-            except (http.client.HTTPException, OSError):
+            except (http.client.HTTPException, OSError) as error:
                 self.link.clear()
-                if attempt == 2 or method == "POST":
+                if attempt == 1 and retry:
+                    continue
+                if isinstance(error, OSError):
                     raise
-                continue
+                raise ConnectionError(f"{method} {path}: {type(error).__name__}: {error}") from error
             if TRACE:
                 print(f"api {method} {path} {response.status} {len(data)} B {1000 * (time.time() - began):.0f} ms", file=sys.stderr, flush=True)
             if response.status >= 400:
@@ -898,14 +907,14 @@ class Api:
 
     def take_job(self, topic: str) -> tuple[str, str] | None:
         """(receipt, job line) of the next visible job of the topic, or None."""
-        msg = self.call("GET", f"/queue/sqs/{QUEUE}/message?topic={topic}")
+        msg = self.call("GET", f"/queue/sqs/{QUEUE}/message?topic={topic}", retry=False)
         if not msg:
             return None
         return msg["receipt"], msg["content_str"].strip()
 
     def take_batch(self, topic: str, amount: int = 50) -> list[tuple[str, str]]:
         """(receipt, job line) of up to `amount` visible jobs of the topic, held in flight for the caller to settle."""
-        msgs = self.call("GET", f"/queue/sqs/{QUEUE}/messages?amount={amount}&topic={topic}") or []
+        msgs = self.call("GET", f"/queue/sqs/{QUEUE}/messages?amount={amount}&topic={topic}", retry=False) or []
         return [(m["receipt"], m["content_str"].strip()) for m in msgs]
 
     def take_all(self, topic: str) -> list[tuple[str, str]]:
@@ -973,7 +982,7 @@ class Api:
     def _read_all(self, queue: str, keep: bool = True) -> list[tuple[str, dict]]:
         taken = []
         while True:
-            msgs = self.call("GET", f"/queue/sqs/{queue}/messages?amount=50") or []
+            msgs = self.call("GET", f"/queue/sqs/{queue}/messages?amount=50", retry=False) or []
             if not msgs:
                 break
             taken.extend(msgs)
@@ -986,7 +995,7 @@ class Api:
         """Every message of the DLQ, read and put straight back, so reading changes nothing."""
         taken = []
         while True:
-            msgs = self.call("GET", f"/queue/sqs/{DLQ}/messages?amount=50") or []
+            msgs = self.call("GET", f"/queue/sqs/{DLQ}/messages?amount=50", retry=False) or []
             if not msgs:
                 break
             taken.extend(msgs)

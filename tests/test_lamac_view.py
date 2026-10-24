@@ -236,7 +236,7 @@ class WireApi(lamac_api.Api):
     def clone(self):
         return self
 
-    def request(self, method, path, body=None, content_type="application/json"):
+    def request(self, method, path, body=None, content_type="application/json", retry=None):
         with self.lock:
             self.asked.append(f"{method} {path}")
             if method == "GET" and path.startswith("/kv/voynich/"):

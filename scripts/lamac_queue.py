@@ -35,6 +35,12 @@ Stop       every machine runs exactly one runner, the unit voynich-lamac-queue, 
            save), the messages go back into the queue and the runner ends. `lamac_queue.py --drain` (SIGUSR1)
            does the same by hand. Kill a single job by its own PID: its message is put back when the runner sees
            it end.
+Failure    a round that fails on the store (API_ERRORS; Api.request turns http.client's errors into ConnectionError)
+           is logged and retried next round. Anything else is logged with its traceback and the runner re-executes
+           itself, so its jobs go on as its children: the runner's own end would let systemd (KillMode=mixed) SIGKILL
+           every job (24 Oct 2026: most likely a broken exchange with the store ended the runners of all machines). A taken
+           message whose start fails before its in-flight record goes back at once. Before every re-exec the log's
+           tail goes to the store and the new process starts from it.
 Orders     every round the runner reads `voynich/command/<host>` in the store (`lamac_api.py command <host>|all …`)
            and answers in `voynich/command_ack/<host>`:
              pause          the jobs stopped as in a drain, then the runner idles: it beats (state "paused"),
@@ -146,6 +152,7 @@ import tarfile
 import argparse
 import tempfile
 import threading
+import traceback
 import subprocess
 import urllib.error
 from pathlib import Path
@@ -195,6 +202,8 @@ CODE_CHECK_EVERY = 3600
 LOG_TAIL: deque[str] = deque(maxlen=LOG_LINES)
 CODE_DIR = Path(__file__).resolve().parent
 REEXEC_ENV = "VOYNICH_RUNNER_REEXEC"
+# What a call to the store raises when the store or the way to it fails (lamac_api.Api.request turns http.client's errors into ConnectionError).
+API_ERRORS = (urllib.error.URLError, OSError, ValueError)
 SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "ramstav:": "lamac_ramstav.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py", "f66r_stateful:": "lamac_f66r.py", "sito_stateful:": "sito_stateful.py", "seam_constraints:": "seam_constraints.py", "kostra_p1:": "kostra_fingerprints.py", "kostra_p2:": "kostra_unwind.py", "kostra_p2v4:": "kostra_sieve.py", "kostra_p3:": "kostra_alphabet.py", "kostra_p4:": "kostra_inscription.py", "kostra_p4v:": "kostra_inscription_variants.py", "kostra_p4s:": "kostra_inscription_subst.py", "kostra_p4c:": "kostra_inscription_subst.py", "kostra_p5:": "kostra_anneal.py", "solverkolo:": "solver_kolo.py", "solvermotion:": "solver_kolo_motion.py", "verdict:": "lamac_verdict.py", "sieve_pool:": "sieve_pool.py", "survread:": "sieve_survivor_read.py"}
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 # lamac_sito.MEASURE_MARK, not imported: the sieve pulls in every measure module (test_lamac_sito checks they agree)
@@ -243,6 +252,7 @@ def main() -> None:
         log(f"slots {args.slots} -> {free}: " + ("that many cores" if args.all_cores else "one core stays free (RemoteFox 14 Oct)"))
         args.slots = free
     runner = Runner(Api.from_config(), args.slots, args.python, table_topics(), mem_floor_mb=args.mem_floor, all_cores=args.all_cores)
+    runner.resume_log()
     if os.environ.pop(REEXEC_ENV, None) is None:
         try:
             text = catch_up_code(runner.api, CODE_DIR)
@@ -251,7 +261,17 @@ def main() -> None:
             text = None
         if text is not None:
             log(f"{text} at start")
-            reexec()
+            reexec(runner)
+    try:
+        serve(runner, args)
+    except Exception:
+        log(f"runner failed, re-executing it so its jobs go on (a crash would leave them to systemd's SIGKILL):\n{traceback.format_exc().rstrip()}")
+        time.sleep(POLL_SECONDS)
+        reexec(runner)
+
+
+def serve(runner: Runner, args: argparse.Namespace) -> None:
+    """The runner from its start's settings and adoptions through its rounds, until a drain or an `exit`."""
     runner.paused = runner.api.is_paused()
     runner.version, runner.release = running_version(CODE_DIR)
     log(f"queue {runner.api.url}, machine {runner.api.host}, code {runner.release or '?'} ({runner.version}), slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {available_mb()} MB, floor {args.mem_floor} MB" + (", PAUSED (resume with `lamac_api.py command <host> resume`)" if runner.paused else ""))
@@ -271,16 +291,24 @@ def main() -> None:
             if order == "exit":
                 return
             if order == "exec":
-                reexec()
+                reexec(runner)
             runner.round()
-        except (urllib.error.URLError, OSError, ValueError) as error:
+        except API_ERRORS as error:
             log(f"round failed, retrying shortly: {type(error).__name__}: {str(error)[:120]}")
         time.sleep(POLL_SECONDS)
 
 
-def reexec() -> None:
-    """The runner again with the same arguments and the code on its disk, marked so it skips the start's catch-up."""
+def reexec(runner: Runner) -> None:
+    """
+    The runner again with the same arguments and the code on its disk, marked so it skips the start's catch-up.
+    The log's tail goes to the store first: the new process starts from it (Runner.resume_log), so the lines that
+    led here stay readable with `lamac_api.py logs`.
+    """
     log(f"restarting: {sys.executable} {' '.join(sys.argv)}")
+    try:
+        runner.send_log(force=True)
+    except API_ERRORS as error:
+        print(f"log tail not sent before the re-exec: {type(error).__name__}: {str(error)[:120]}", flush=True)
     os.environ[REEXEC_ENV] = "1"
     os.execv(sys.executable, [sys.executable, *sys.argv])
 
@@ -766,15 +794,33 @@ class Runner:
         free = (self.free_mb or available_mb)()
         return free - self.mem_floor_mb + self.rss_now.get(skip, 0), free
 
-    def send_log(self) -> None:
-        """The tail of this runner's log into the store, at most once in LOG_EVERY seconds and only when it changed."""
-        if time.time() - self.log_sent_at < LOG_EVERY:
+    def send_log(self, force: bool = False) -> None:
+        """The tail of this runner's log into the store, at most once in LOG_EVERY seconds (unless `force`) and only when it changed."""
+        if not force and time.time() - self.log_sent_at < LOG_EVERY:
             return
         text = "\n".join(LOG_TAIL)
         if text == self.log_sent:
             return
         self.api.put_log(text)
         self.log_sent, self.log_sent_at = text, time.time()
+
+    def resume_log(self) -> None:
+        """
+        The tail the store keeps for this machine (the process before a re-exec or a restart sent it) ahead of this
+        process's own lines, so `lamac_api.py logs` reads across the restart. A store that does not answer: the
+        tail starts empty.
+        """
+        try:
+            before = self.api.runner_log(self.api.host)
+        except API_ERRORS as error:
+            log(f"log tail of the previous run not read: {type(error).__name__}: {str(error)[:120]}")
+            return
+        if not before:
+            return
+        own = list(LOG_TAIL)
+        LOG_TAIL.clear()
+        LOG_TAIL.extend(before.splitlines()[-LOG_LINES:])
+        LOG_TAIL.extend(own)
 
     def start_heartbeats(self, api: Api) -> None:
         """A daemon thread with its own connection beats every running job each HEARTBEAT_EVERY seconds; the first
@@ -785,7 +831,7 @@ class Runner:
                 for name in list(self.running):
                     try:
                         api.beat(name)
-                    except (urllib.error.URLError, OSError, ValueError) as error:
+                    except API_ERRORS as error:
                         log(f"heartbeat of {name} failed: {type(error).__name__}: {str(error)[:80]}")
                         break
         self.beating = True
@@ -889,15 +935,18 @@ class Runner:
 
     def settle_try(self, name: str, r: Running) -> None:
         """
-        A try that ended: stopped by SIGTERM (pause, drain, make_room) it is put back and starts afresh elsewhere;
-        any other end, a crash and the timeout included, is its result. The temporary folder goes either way.
+        A try that ended: stopped by SIGTERM (pause, drain, make_room) or gone while no runner watched it (an
+        adopted try without an exit code: the runner before was killed and its unit took the try along) it is put
+        back and starts afresh elsewhere; any other end, a crash and the timeout included, is its result. The
+        temporary folder goes either way. Until 24 Oct 2026 a gone try posted its cut output as the result
+        ("exit code -1000 … 0 done").
         """
         code = r.proc.returncode
-        if code == -signal.SIGTERM:
+        if code in (-signal.SIGTERM, VANISHED):
             self.api.put_back(r.receipt)
             self.api.clear_inflight(name)
             remove_try_folder(name)
-            log(f"{name} stopped, put back into the queue (a try keeps no checkpoint)")
+            log(f"{name} " + ("stopped" if code == -signal.SIGTERM else "gone while no runner watched it (adopted, no exit code)") + ", put back into the queue (a try keeps no checkpoint)")
             return
 
         folder = try_folder(name)
@@ -1024,81 +1073,100 @@ class Runner:
             (busy slots, whether any message was taken, whether it stopped for want of memory).
         """
         took_any = False
-        while busy < self.slots:
-            room, available = self.room_mb()
-            if available < self.mem_floor_mb:
-                self.note("memory", f"free {available} MB, floor {self.mem_floor_mb} MB: no further job launched, so the machine does not hit OOM")
-                self.make_room(topics, skip)
-                return busy, took_any, True
-            if room <= 0 or (self.mem_blocked and room < self.mem_blocked[1] and time.time() - self.mem_blocked[0] < MEM_RETRY_SECONDS):
-                self.note("memory room", f"free {available} MB, floor {self.mem_floor_mb} MB: no room for the waiting jobs now")
-                self.make_room(topics, skip)
-                return busy, took_any, True
-            if len(too_big) >= MEM_SKIPS_PER_ROUND:
-                break
-            taken, taken_topic = None, None
-            for topic in topics:
-                if topic in left_alone:
-                    continue
-                taken = self.api.take_job(topic)
-                if taken:
-                    taken_topic = topic
+        try:
+            while busy < self.slots:
+                unsettled = None
+                room, available = self.room_mb()
+                if available < self.mem_floor_mb:
+                    self.note("memory", f"free {available} MB, floor {self.mem_floor_mb} MB: no further job launched, so the machine does not hit OOM")
+                    self.make_room(topics, skip)
+                    return busy, took_any, True
+                if room <= 0 or (self.mem_blocked and room < self.mem_blocked[1] and time.time() - self.mem_blocked[0] < MEM_RETRY_SECONDS):
+                    self.note("memory room", f"free {available} MB, floor {self.mem_floor_mb} MB: no room for the waiting jobs now")
+                    self.make_room(topics, skip)
+                    return busy, took_any, True
+                if len(too_big) >= MEM_SKIPS_PER_ROUND:
                     break
-            if taken is None:
-                break
-            receipt, line = taken
-            job = Job(shlex.split(line))
-            took_any = True
-            if job.is_try and not job.may_run_on(self.api.host):
-                self.api.put_back(receipt)
-                left_alone.add(taken_topic)
-                self.note(job.name, f"a try for {job.args[4]}, not this machine: put back")
-                continue
-            if skip and job.name.startswith(skip):
-                self.park(receipt, line, job.name)
-                continue
-            if slow and job.name.startswith(slow) and taken_topic != "pomalu":
-                self.api.requeue_as(receipt, line, "pomalu")
-                self.note(job.name, "the priority calls this family slow, message requeued under pomalu")
-                continue
-            if self.finished_before_start(job.name):
-                self.api.post_result(job.name, line, status_text(self.api, job.name))
-                self.api.ack(receipt)
-                self.api.clear_inflight(job.name)
-                log(f"{job.name}: checkpoint says finished, acked, the result waits to be written up")
-                continue
-            if job.name in self.running or job.name in held_here:
-                self.api.put_back(receipt)
-                self.note(job.name, "already running here, message put back")
-                break
-            if time.time() - self.failed_at.get(job.name, 0) < FAIL_COOLDOWN:
-                cooled.append(receipt)
-                self.note(job.name, "stopped or killed here recently, not taken here for an hour; message put back at the end of the round")
-                continue
-            need = self.need_mb(job.name)
-            if need > room:
-                too_big.append(receipt)
-                left_alone.add(taken_topic)
-                unfit[memory_family(job.name)] = need
-                continue
-            if job.is_try:
-                try:
-                    proc = launch_try(self.api, job, self.python)
-                except ValueError as error:
-                    self.api.post_result(job.name, line, f"REFUSED on {self.api.host}: {error}", TRY_OUTPUT_LIMIT)
-                    self.api.ack(receipt)
-                    log(f"{job.name}: refused, {error}")
+                taken, taken_topic = None, None
+                for topic in topics:
+                    if topic in left_alone:
+                        continue
+                    taken = self.api.take_job(topic)
+                    if taken:
+                        taken_topic = topic
+                        break
+                if taken is None:
+                    break
+                receipt, line = taken
+                unsettled = receipt
+                job = Job(shlex.split(line))
+                took_any = True
+                if job.is_try and not job.may_run_on(self.api.host):
+                    self.api.put_back(receipt)
+                    left_alone.add(taken_topic)
+                    self.note(job.name, f"a try for {job.args[4]}, not this machine: put back")
                     continue
-            else:
-                proc = (self.launch or launch)(job, self.python)
-            self.running[job.name] = Running(job, proc, receipt, taken_topic)
-            self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"))
-            busy += 1
-            self.noted.discard("memory")
-            self.noted.discard("memory room")
-            log(f"launched {job.name}, PID {proc.pid}")
-            time.sleep(LAUNCH_SETTLE_SECONDS)
+                if skip and job.name.startswith(skip):
+                    self.park(receipt, line, job.name)
+                    continue
+                if slow and job.name.startswith(slow) and taken_topic != "pomalu":
+                    self.api.requeue_as(receipt, line, "pomalu")
+                    self.note(job.name, "the priority calls this family slow, message requeued under pomalu")
+                    continue
+                if self.finished_before_start(job.name):
+                    self.api.post_result(job.name, line, status_text(self.api, job.name))
+                    self.api.ack(receipt)
+                    self.api.clear_inflight(job.name)
+                    log(f"{job.name}: checkpoint says finished, acked, the result waits to be written up")
+                    continue
+                if job.name in self.running or job.name in held_here:
+                    self.api.put_back(receipt)
+                    self.note(job.name, "already running here, message put back")
+                    break
+                if time.time() - self.failed_at.get(job.name, 0) < FAIL_COOLDOWN:
+                    cooled.append(receipt)
+                    self.note(job.name, "stopped or killed here recently, not taken here for an hour; message put back at the end of the round")
+                    continue
+                need = self.need_mb(job.name)
+                if need > room:
+                    too_big.append(receipt)
+                    left_alone.add(taken_topic)
+                    unfit[memory_family(job.name)] = need
+                    continue
+                if job.is_try:
+                    try:
+                        proc = launch_try(self.api, job, self.python)
+                    except ValueError as error:
+                        self.api.post_result(job.name, line, f"REFUSED on {self.api.host}: {error}", TRY_OUTPUT_LIMIT)
+                        self.api.ack(receipt)
+                        log(f"{job.name}: refused, {error}")
+                        continue
+                else:
+                    proc = (self.launch or launch)(job, self.python)
+                self.running[job.name] = Running(job, proc, receipt, taken_topic)
+                self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"))
+                unsettled = None
+                busy += 1
+                self.noted.discard("memory")
+                self.noted.discard("memory room")
+                log(f"launched {job.name}, PID {proc.pid}")
+                time.sleep(LAUNCH_SETTLE_SECONDS)
+        except Exception:
+            if unsettled is not None and unsettled not in cooled + too_big:
+                self.give_back(unsettled)
+            raise
         return busy, took_any, False
+
+    def give_back(self, receipt: str) -> None:
+        """
+        A message taken this round whose start failed half-way (no record names it yet, so no runner and no reaper
+        would ever return it; 24 Oct 2026), back into the queue before the error goes on. A store that does not
+        answer leaves it to `lamac_api.py in-flight --put-back`.
+        """
+        try:
+            self.api.put_back(receipt)
+        except API_ERRORS as error:
+            log(f"message {receipt} not put back after a failed start, it waits for `in-flight --put-back`: {type(error).__name__}: {str(error)[:120]}")
 
     def note_memory_skips(self, unfit: dict[str, int], count: int, room: int) -> None:
         """One line a round for the jobs put back for memory; the same families again only after MEM_LOG_EVERY."""

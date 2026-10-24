@@ -4,6 +4,7 @@ import gzip
 import json
 import time
 import subprocess
+import http.client
 import urllib.error
 from pathlib import Path
 from dataclasses import field
@@ -114,6 +115,9 @@ class FakeApi:
 
     def put_log(self, text):
         self.kv[f"voynich/log/{self.host}"] = text
+
+    def runner_log(self, host):
+        return self.kv.get(f"voynich/log/{host}")
 
     def current_release(self):
         self.current_asked += 1
@@ -1400,8 +1404,8 @@ def test_the_in_flight_record_carries_the_first_heartbeat(monkeypatch):
     assert puts == ["voynich/inflight/j", "voynich/heartbeat/j"]
 
 
-class Execed(Exception):
-    pass
+class Execed(BaseException):
+    """os.execv never returns: a BaseException, so the runner's catch-all for a failed round does not swallow it."""
 
 
 def start_runner(api: FakeApi, scripts: Path, monkeypatch, reexec: bool = False) -> tuple[list, list]:
@@ -1702,7 +1706,7 @@ class Recorded(lamac_api.Api):
         object.__setattr__(self, "answers", answers)
         object.__setattr__(self, "asked", [])
 
-    def request(self, method, path, body=None, content_type="application/json"):
+    def request(self, method, path, body=None, content_type="application/json", retry=None):
         self.asked.append(f"{method} {path}")
         return self.answers[path]
 
@@ -2132,3 +2136,178 @@ def test_unpack_refuses_a_file_neither_py_nor_json(tmp_path):
         tar.addfile(info, io.BytesIO(b"n"))
     with pytest.raises(ValueError, match="notes.md"):
         queue.unpack_bundle(buffer.getvalue())
+
+
+class FlakyConnection:
+    """An HTTP connection that fails its next exchanges with the given errors, then answers `{}`; every request is recorded."""
+
+    def __init__(self, errors: list[Exception], asked: list[str]):
+        self.errors, self.asked = errors, asked
+
+    def request(self, method, path, body=None, headers=None):
+        self.asked.append(f"{method} {path}")
+
+    def getresponse(self):
+        if self.errors:
+            raise self.errors.pop(0)
+        return FakeResponse()
+
+
+class FakeResponse:
+    status, reason, headers = 200, "OK", {}
+
+    def read(self):
+        return b"{}"
+
+
+def flaky_api(monkeypatch, errors: list[Exception]) -> tuple[lamac_api.Api, list[str]]:
+    asked = []
+    api = lamac_api.Api("https://store.invalid", "", "token", "here")
+    monkeypatch.setattr(lamac_api.Api, "connection", lambda self, base: self.link.append(FlakyConnection(errors, asked)) or self.link[0] if not self.link else self.link[0])
+    return api, asked
+
+
+def test_a_broken_exchange_is_a_connection_error_the_runner_catches(monkeypatch):
+    """24 Oct 2026: an http.client error is no OSError; it went past every handler and ended the runners of all machines."""
+    api, asked = flaky_api(monkeypatch, [http.client.IncompleteRead(b""), http.client.BadStatusLine("")])
+    with pytest.raises(ConnectionError, match="BadStatusLine") as caught:
+        api.call("GET", "/kv/x")
+    assert isinstance(caught.value, queue.API_ERRORS) and asked == ["GET /kv/x", "GET /kv/x"]
+    api, asked = flaky_api(monkeypatch, [http.client.IncompleteRead(b"")])
+    with pytest.raises(ConnectionError, match="IncompleteRead"):
+        api.call("POST", "/queue/x")
+    assert asked == ["POST /queue/x"]
+
+
+def test_a_stale_connection_is_retried_but_a_take_is_never_repeated(monkeypatch):
+    """A take whose answer was lost may have taken the message: a second take would leave that one in flight without a record."""
+    api, asked = flaky_api(monkeypatch, [http.client.RemoteDisconnected("closed")])
+    assert api.call("GET", "/kv/x") == {} and asked == ["GET /kv/x", "GET /kv/x"]
+    api, asked = flaky_api(monkeypatch, [http.client.RemoteDisconnected("closed")])
+    with pytest.raises(ConnectionError):
+        api.take_job("cpu")
+    assert asked == [f"GET /queue/sqs/{lamac_api.QUEUE}/message?topic=cpu"]
+
+
+def crashing_start(api: FakeApi, monkeypatch, error: BaseException) -> list:
+    """main() whose first round raises `error`; the re-exec recorded with the mark it sets, the sleeps skipped."""
+    import argparse
+    execs = []
+    monkeypatch.delenv(queue.REEXEC_ENV, raising=False)
+    monkeypatch.setattr(queue, "catch_up_code", lambda api, scripts: None)
+    monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=1, all_cores=True, mem_floor=0, python="python3"))
+    monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
+    monkeypatch.setattr(queue, "table_topics", list)
+    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(queue, "POLL_SECONDS", 0)
+    monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
+
+    def failing_round(self):
+        raise error
+
+    def fake_execv(path, argv):
+        execs.append(os.environ.get(queue.REEXEC_ENV))
+        raise Execed
+
+    monkeypatch.setattr(Runner, "round", failing_round)
+    monkeypatch.setattr(queue.os, "execv", fake_execv)
+    previous = queue.signal.getsignal(queue.signal.SIGTERM)
+    try:
+        queue.main()
+    except Execed:
+        pass
+    finally:
+        queue.signal.signal(queue.signal.SIGTERM, previous)
+    return execs
+
+
+def test_a_round_that_fails_unexpectedly_re_executes_the_runner_and_keeps_the_jobs(data_dir, monkeypatch):
+    """The runner's end would let systemd (KillMode=mixed) SIGKILL every job; a re-exec keeps them as its children."""
+    api = FakeApi()
+    api.add("--variant states64 --lang ofr")
+    receipt, _ = api.take_job("cpu")
+    api.mark_inflight("states64_ofr", receipt, os.getpid(), "t")
+    killed = []
+    monkeypatch.setattr(queue.os, "kill", lambda pid, sig: sig and killed.append((pid, sig)))
+    monkeypatch.setattr(queue, "breaker_processes", dict)
+    execs = crashing_start(api, monkeypatch, KeyError("boom"))
+    assert execs == ["1"] and killed == []
+    assert "voynich/inflight/states64_ofr" in api.kv and api.in_flight
+    sent = api.kv[f"voynich/log/{api.host}"]
+    assert "runner failed, re-executing it so its jobs go on" in sent and "KeyError: 'boom'" in sent and "restarting:" in sent
+
+
+def test_a_store_error_in_a_round_is_logged_and_the_runner_goes_on(data_dir, monkeypatch):
+    execs = []
+
+    def two_rounds(self):
+        execs.append("round")
+        if len(execs) == 1:
+            raise ConnectionError("GET /kv/x: IncompleteRead: IncompleteRead(0 bytes read)")
+        os.kill(os.getpid(), queue.signal.SIGTERM)
+
+    monkeypatch.setattr(Runner, "drain", lambda self: None)
+    api = FakeApi()
+    import argparse
+    monkeypatch.delenv(queue.REEXEC_ENV, raising=False)
+    monkeypatch.setattr(queue, "catch_up_code", lambda api, scripts: None)
+    monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=1, all_cores=True, mem_floor=0, python="python3"))
+    monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
+    monkeypatch.setattr(queue, "table_topics", list)
+    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(queue, "POLL_SECONDS", 0)
+    monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
+    monkeypatch.setattr(Runner, "round", two_rounds)
+    monkeypatch.setattr(queue.os, "execv", lambda path, argv: pytest.fail("no re-exec for a store error"))
+    previous = queue.signal.getsignal(queue.signal.SIGTERM)
+    try:
+        queue.main()
+    finally:
+        queue.signal.signal(queue.signal.SIGTERM, previous)
+    assert execs == ["round", "round"]
+    assert any("round failed, retrying shortly: ConnectionError" in line for line in queue.LOG_TAIL)
+
+
+def test_the_log_tail_reads_across_a_restart(data_dir, monkeypatch):
+    monkeypatch.setattr(queue, "LOG_TAIL", queue.deque(maxlen=queue.LOG_LINES))
+    api = FakeApi()
+    api.put_log("12:00:00 the old process\n12:00:01 restarting: python lamac_queue.py")
+    queue.log("own line before the store answered")
+    r, _ = runner(api)
+    r.resume_log()
+    assert list(queue.LOG_TAIL)[-3:] == ["12:00:00 the old process", "12:00:01 restarting: python lamac_queue.py", list(queue.LOG_TAIL)[-1]]
+    assert list(queue.LOG_TAIL)[-1].endswith("own line before the store answered")
+
+
+def test_a_taken_message_whose_start_fails_goes_back_into_the_queue(data_dir):
+    """No record names a message between its take and mark_inflight: a failure there left it in flight for 48 hours."""
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    r, _ = runner(api, slots=1)
+
+    def broken_launch(job, python):
+        raise OSError("fork failed")
+
+    r.launch = broken_launch
+    with pytest.raises(OSError, match="fork failed"):
+        r.round()
+    assert [l for _, l, _ in api.visible] == ["jadro: --unit letter --lang ofr"] and api.in_flight == {}
+
+
+def test_a_try_gone_while_no_runner_watched_it_goes_back_not_as_a_result(data_dir, monkeypatch):
+    """24 Oct 2026: the tries of the agents came back as `exit code -1000 … 0 done` results after the runner's restart."""
+    api = FakeApi()
+    name = "try_check_20261024T103216_ba0ff3"
+    api.add(f"try: {'0' * 64} {name} 3600 any check")
+    receipt, line = api.take_job(lamac_api.TRY_TOPIC)
+    api.mark_inflight(name, receipt, 4242, "t")
+
+    def not_a_child(pid, flags):
+        raise ChildProcessError
+
+    monkeypatch.setattr(queue.os, "waitpid", not_a_child)
+    monkeypatch.setattr(queue.lamac, "pid_alive", lambda pid: False)
+    r, _ = runner(api, slots=1)
+    r.adopt_running()
+    r.settle_ended()
+    assert api.results == [] and [l for _, l, _ in api.visible] == [line] and f"voynich/inflight/{name}" not in api.kv
