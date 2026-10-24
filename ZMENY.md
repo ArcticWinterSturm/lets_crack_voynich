@@ -8,12 +8,16 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 Stav k 24. 10. 2026, 08:25.
 
+- Ověřovač přeživších síta: hypotéza, že „neověřitelné“ (780 jader) dělají výplně v proudu čtení (klíč nemá cíl „nula“, F 0,14 až 0,5); diagnostika F 0 proti F plantu, pak oprava a přepočet 597 skupin měření 2.
+- Síto, nová osa: výstup vztažený k jednotce, kterou se vstoupilo (RemoteFox: „napiš od `aiin` dál“); stavba a kontrola pod měřením 3.
 - Síto strojů, měření 2 (prostor `l2xd`, I181): řez běží, k 07:28 hotovo 979 z 2 595 úloh; průběžně přežije ruka 1 80, ruka 2 200, ruka 3 2 jader, ruka 2 s M11 jako řezem 0 (stav běhu, ne verdikt). Po doběhnutí souhrn po rukách a ověření každého přeživšího luštěním se zasazenou kontrolou; doplněk (~21 dní) ve frontě za ním.
 - Indikátor + krok skórem s3c (hrubá síla): dojíždí za sítem; každý záznam nese vazbu slovo → slovo (`wl_*`), zatím vše `degenerate` (I163).
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
 
 ## 24. 10. 2026
 
+- 19:11 · **Stavební kameny šifrového textu (RemoteFox): rukopis se rozloží na kusy, ale na f57v nesedí líp než na přeházeném kole; ne, kontroly prošly (I182).** Ruka 2 `qok`, `ol`, `eedy`, `dy`; souvislá chůze z −0,6 až +0,7 proti přeházeným kolům, celá slova kola pod nulou (z −4,1 až −6,4), řada se z přechodů nevrátí. Jen stroje se souvislým úsekem, celou položkou nebo chůzí po řadě. → `scripts/cipher_units.py`, `data/cipher_units_run.txt`, `docs/FAKTA.md` I182
+- 18:43 · **Číslice 1 až 5 u sloupce f49v mají tvar jako foliace (RemoteFox, okem): pravděpodobně pozdější ruka foliátora, nerozhodnuto.** Inkoust stejně sytý jako sloupec (`cisla.md`); paleograf nerozhodl. → `TODO.md` (Záchytné body zvenku)
 - 08:25 · **Kontrola síta měření 2 prošla s 16 podmínkami (I181).** M1 M2 M4 M6 M7 M8 M9e M9a M11 M13 M15 M16 M21 M27h M27x M28; 29 plantů, 9 ztrátových jen pro patra 2+3; čtení zpět × patra 2+3 ≥ 95 % u každého čitelného plantu. → `scripts/sieve_pool.py`, `data/sieve_pool_check_run.txt`, `docs/FAKTA.md` I181
 - 08:25 · **Dvě vady síta (čtení zpět na buňkách, výplně ze slov rukopisu) opravené jako měření 2; měření 1 přeživší nadsazovalo (I180).** Čtení zpět na písmenech nechá z přeživších rukou 1 / 2 / 3 297 z 1 081, 732 z 1 638, 108 z 215; s neutrálními výplněmi projde dál 0 z 31 / 8 z 31 / 2 ze 3. Cena řezu ~0,4 dne, doplňku ~21 dní. → `scripts/sieve_fix_impact.py`, `data/sieve_fix_impact_run.txt`, `docs/FAKTA.md` I180
 - 08:25 · **Přeživší `l2xd` ruky 2: žádný ruku 2 nečte; čtení zpět 0,0 je slepé ke klíči (I179).** 10 buněk, 9 z 19 písmen na sdílené buňce, 671 z 914 přeživších má čtení zpět 0,0; plant přečten jen u jader 4 a 6. → `scripts/hand2_survivor_read.py`, `data/hand2_survivor_read_run.txt`, `docs/FAKTA.md` I179

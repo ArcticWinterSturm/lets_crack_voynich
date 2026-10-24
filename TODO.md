@@ -55,7 +55,7 @@ Dál v tomhle pořadí:
 
 ## 4. Záchytné body zvenku
 
-- **Sloupec f49v a kruh 17 znaků na f57v:** proč místa 1, 4, 9, 12, 15; kde řada začíná vůči postavám; kdo a kdy psal číslice 1 až 5 (`docs/pozorovani/rada_znacek.md`, `skeny_dluhy.md`, `cisla.md`). Stáří číslic: literatura nebo paleograf.
+- **Sloupec f49v a kruh 17 znaků na f57v:** proč místa 1, 4, 9, 12, 15; kde řada začíná vůči postavám; číslice 1 až 5 u sloupce f49v mají tvar jako foliace (RemoteFox 24. 10., okem: pravděpodobně pozdější ruka foliátora, nerozhodnuto; inkoust měřen stejně sytý jako sloupec, `cisla.md`), jistotu dá jen paleograf (`docs/pozorovani/rada_znacek.md`, `skeny_dluhy.md`, `cisla.md`).
 - **Herbář v plném rozlišení** (dnes 1 500 bodů v `data/scans/`). **Páry „táž rostlina dvakrát“ od lidí:** 20+ předem. **Popisky ve skutečných rukopisech:** dobové popsané obrázky (v projektu nejsou).
 - **„Stav archu“ v literatuře dřív** (Sterneck, Polish a Bowern 2021)? **Tabulka `LINE` ve `scripts/glossary_f66r.py`** podle `data/f66r_sloupce.tsv` (znaky 26, 32).
 

@@ -163,6 +163,37 @@ RemoteFox: „kdybych to chtěla jako člověk použít, tak asi nějak takhle, 
 - **Prstence 1 a 3 do šifrování vstupují:** je to výstup kroku 3, ne jen pravidla stranou.
 - **Řada není zásoba znaků nastavení,** je to otevřená strana.
 
+## Kolo jako pomůcka, chybějící listy a stavební kameny (24. 10. 2026)
+
+> ?? **RemoteFox, 24. 10. 2026 (z rozhovoru):** „to jak se na něm opakují řady písmen, z nichž některý jiný nejsou nikde jinde, na různých prstencích … čekal bych, že to bude šifrovací pomůcka, nevím, co by to bylo jinak, a nemá to žádný astronomický ilustrace“; „to kolo je graficky komplikovaný … brkem na pergamen spíš mnoho hodin, ne něco, co děláš pro srandu. a je velmi specifický“; „‚před Albertim‘ není argument“ (rukopis někde ležel, Alberti ho mohl vidět); číslice u sloupce f49v „tam připsal někdo později, kdo to zkoušel luštit“, „mohl mít chybějící stránky rukopisu, ze kterých bylo všechno jasný … a jen si to počítal vedle“; „proto máme jen f66r, co už je tak komplikovaný, že to člověk úplně neodhadne. ale pořád by mělo jít použít“.
+
+### Co je ověřené z dat
+
+- **Ze složky H zbyl jen vnější obal.** Podle hlaviček přepisu ZL má složka H dnes listy f57, f58, f65, f66; čísla f59 až f64 chybí. Foliátor číslo psal souvisle 57 až 66, takže složka měla deset listů (pět vnořených dvojlistů). Zbyl vnější dvojlist f57/f66 (kolo a f66r) a f58/f65; **tři vnitřní dvojlisty, dvanáct stran mezi kolem a f66r, chybí** a ztratily se až po foliaci. Předpoklad: foliátor čísla nepřeskakoval. Další díry ve foliaci: f12, f74, f91, f92, f97, f98, f109, f110 (`RUKOPIS.md`).
+- **Číslice 1 až 5 u sloupce f49v** mají tvar jako čísla folií (RemoteFox, okem): pravděpodobně pozdější ruka foliátora, nerozhodnuto. Inkoust je stejně sytý jako znaky sloupce (`docs/pozorovani/cisla.md`). Číslice k sobě vzal druhý až šestý znak, ne první: ten, kdo je psal, četl sloupec jako uspořádanou řadu. Na kole f57v ani na f66r arabské číslice nejsou.
+
+### Co doplnila Claude (z literatury, z paměti, v projektu neověřeno)
+
+- Jediná dobová alternativa ke kolu jako šifrovací pomůcce jsou lullovská kola (kolem 1300, soustředné kruhy s písmeny pro kombinace pojmů). Mají ale každé písmeno na prstenci jednou; řada čtyřikrát dokola na prstenci 2 ukazuje spíš na stav podle polohy. I u lullovského kola by slovo vznikalo z kroků kola (kanon, pravidlo 1).
+- Pergamen 1404 až 1438 (radiokarbon, Arizona 2009); Albertiho disk 1467 (vnější prstenec stojí, vnitřní se točí; indexové písmeno v textu říká nové nastavení; číslice 1 až 4 pro kódovou knihu 336 frází). Homofony v kancelářské šifře už 1401 (Mantova, Simeone de Crema). Cimbuří s vlaštovčími ocasy na listu růžic se čte jako stopa severní Itálie. Prostředí sedí; jestli se Alberti inspiroval Voynichem, rozhodnout nejde.
+- Albertiho stojící vnější a otočný vnitřní prstenec odpovídá tezi „dvě kola po dvou pásech“; indexové písmeno odpovídá znaku navíc na začátku řádku (I99, I159). Obojí v hrubé síle běží (indikátor + krok).
+
+### Stavební kameny šifrového textu (zadáno 24. 10. 2026, běží)
+
+> ?? **RemoteFox:** „jde nějak rozložit ta voynichština na základní stavební kameny ciphertextu, ať vidíme, jestli a kam to sedne na kole, případně jaký jiný kolo to skládá?“
+
+Tři kroky: (1) rozložit slova bez kola na kusy, které se opakují (po rukách, v abecedě kola), s kontrolou na textu známého stroje; (2) zjistit, jestli se každý kus dá složit pár kroky po kole, proti zamíchaným kolům; (3) z toho, co ve slovech následuje po čem, poskládat kruhové pořadí a porovnat ho s prstenci f57v.
+
+**Výsledek (24. 10. večer, I182): rozložit to jde, ale na pořadí kola nezáleží. Ne pro tyhle tři míry, kontroly prošly.**
+
+- **Kameny existují.** Slovo ruky 2 je z 39 % jeden kus, z 54 % dva, z 6 % tři. Nejčastější kusy ruky 2: `y` (57 % na konci), `ol`, `qok` (99 % na začátku), `o`, `dy`, `l`, `eedy`, `or`, `eeedy`, `aiin`. Příklady: `qokedy` = `qoke|dy` (200× přesně takhle), `qokeedy` = `qok|eedy` (197×), `ytoldy` = `y|tol|dy`, `eeoteey` = `ee|ot|eey`. Na textu ze stroje kola (s cizími kusy a 4 % lokálních chyb) metoda najde řezy s F1 0,85 až 0,88 a vlastní kusy stroje celé v 95 až 100 %.
+- **Na kole se dají najít:** `qok` = prstenec 1 `qokar`, jednotky 1→2→3, souvisle; `ol` = prstenec 1 `ofol`[3→4]; `eedy` = prstenec 1 `dseedy`[3–6]; `dy` = `d` řady a paprskem `saly`[3]; `daiin` = prstenec 3 `daiin`. `qot` už souvisle ne (6 kroků navíc, `t` za `qo` na kole není); `kain` na kole vůbec (je tam jen `aiin`, ne `ain`).
+- **Ale přeházené kolo je najde stejně dobře.** Souvisle leží 79 až 92 % kusů na f57v i na kole se stejnými položkami v jiném pořadí nebo v jiných prstencích (z −0,6 až +0,7; kontrola, kde stroj opravdu chodí po prstenci, dá z +9,8 až +11,8). Kusy nosí obsah položek, a ten vypadá jako běžná voynichština, ne jejich pořadí.
+- **Kusy nejsou celé položky kola:** jen 6 až 10 % kusů je slovem kola, náhodná slova textu jsou jím ve 22 až 34 % (z −4,1 až −6,4). Tvůj příklad „`a` → opíšu `aiin`“ jako stroj „celá položka“ by dal z +8,2; rukopis tak nepíše.
+- **Jaké kolo by to skládalo:** z přechodů se řada sedmnácti nevrátí (nejlepší cyklus sdílí s řadou 0 až 3 z 10 párů; u stroje, který po řadě chodí, se vrátí). Nejlepší cyklus rukopisu je `o l k e d y t m r p` – to je pořadí uvnitř slova (`olkeedy`), ne kolo.
+
+Meze: test vidí jen stroje, které vydávají souvislý úsek prstence, celou položku nebo jdou po řadě. Stroj, kde písmeno a otočení určí místo jinak (Alberti: písmeno → místo na otočeném kole, krok po písmenu), přechody kusů na pořadí kola vázat nemusí; ten tímhle nevyloučíme. Seriace jen pro řadu, ne pro prstence 1, 3, 4. → `scripts/cipher_units.py`, `data/cipher_units_run.txt`
+
 ## Co si myslím
 
 ### Postup psaní

@@ -6,7 +6,7 @@ Pro čtenáře, kteří Voynichův rukopis neznají: co to je, odkud se vzal, ja
 
 Kniha psaná neznámým písmem, kterou nikdo nepřečetl. Leží v knihovně vzácných tisků a rukopisů Yaleovy univerzity (Beinecke Library) pod signaturou MS 408 a celá je naskenovaná a volně k prohlížení. Skeny máme i tady, s přepisem listu pod obrázkem: [jak si rukopis prohlédnout](#jak-si-rukopis-prohlednout).
 
-- **Materiál:** pergamen, asi 23 × 16 cm, zhruba 240 stran. Část listů chybí (číslování jde do 116, dochovaných listů je kolem stovky) a několik listů je rozkládacích.
+- **Materiál:** pergamen, asi 23 × 16 cm, zhruba 240 stran. Část listů chybí (číslování jde do 116, dochovaných listů je kolem stovky) a několik listů je rozkládacích. Chybějí čísla f12, f59 až f64, f74, f91, f92, f97, f98, f109, f110 (přepis ZL, hlavičky stránek). Ze složky H (f57 až f66) zbyl jen vnější dvojlist f57/f66 (kolo a f66r) a f58/f65; tři vnitřní dvojlisty f59 až f64, dvanáct stran mezi kolem a f66r, chybí. Foliátor je ještě očísloval, ztratily se až po něm (předpoklad: čísla nepřeskakoval).
 - **Stáří:** radiokarbonové datování pergamenu (2009) dalo roky 1404–1438. Písmo a číslování složek odpovídají 15. století.
 - **Kde vznikl:** neví se. Kresby (hradby s cimbuřím ve tvaru vlaštovčího ocasu, oblečení) ukazují na severní Itálii nebo její okolí.
 - **Kdo ho psal:** pět písařů; podrobně v `PISARI.md`.

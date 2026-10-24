@@ -496,6 +496,16 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_pool_check.json`, `data/sieve_pool_check_run.txt`, FAKTA I181.
 
+### Stavební kameny šifrového textu (I182)
+
+Otázka RemoteFoxe (24. 10.): z jakých kusů se skládá šifrový text, sedí na kole a jaké kolo by je skládalo?
+
+**Výsledek: ne pro tři míry, kontroly prošly.** Rukopis se rozloží (MDL, po rukách; ruka 2 nahoře `y`, `ol`, `qok`, `dy`, `eedy`; `qoke|dy`, `qok|eedy`), ale kusy leží na f57v souvisle stejně často jako na kole s přeházenými položkami nebo rozdanými do jiných prstenců (z −0,6 až +0,7), celými slovy kola jsou méně často než náhodná slova textu (z −4,1 až −6,4) a z přechodů se pořadí řady nevrátí (nejlepší cyklus = pořadí slova `olkeedy`). Kontroly strojů kola (celá položka, chůze po prstenci, chůze po řadě; cizí kusy F 0,3, 4 % lokálních chyb) řez i polohu najdou (z +7,8 až +11,8).
+
+**Meze:** jen stroje, které čtou souvislý úsek prstence, celou položku nebo jdou po řadě; Albertiho krok po písmenu ne. Psát stejnou pozici znovu je zdarma, paprsek stojí krok; položky s `sh` v prvním čtení; seriace jen řady, ne prstenců 1, 3, 4.
+
+**Soubory:** `scripts/cipher_units.py`, `data/cipher_units_run.txt`, `data/cipher_units_rs_run.txt`, FAKTA I182.
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?
