@@ -1,0 +1,718 @@
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+What the ciphertext is built of: the manuscript cut into its recurring pieces without the wheel, whether the pieces
+lie on the wheel of f57v, and which order of the row of seventeen the pieces themselves imply.
+
+reading: corpus remotefox (his pages from the scan, ZL elsewhere), stack ('noise',), rs_hook True, draws 200
+
+Prediction (written before the run):
+  A  the manuscript's inventory is short pieces: qo, o, k / t, e e (ch), e, d y / y, aiin / ain / ar / al / ol / or,
+     s; most words are 2 to 3 pieces; the null of dealt units saves clearly fewer bits per unit. The check finds the
+     walk and row machines' pieces with cut F1 >= 0.7; the item machine's long items are found less well.
+  B  the manuscript's pieces are NOT placed better on f57v than on rearranged wheels: z within +-2 against both
+     nulls (as I144 for the skeleton). The walk machine stands out (z > 5).
+     (added after the first smoke run showed the order nulls blind to the item machine, before any full run:)
+     whole items - the manuscript's pieces are words of the wheel no more often than random words of its own text
+     (z <= 0: the wheel's words are rare in the book, I84); the item machine stands out.
+  C  the best cycle of the manuscript shares 1 to 3 of the row's 10 pairs (chance 10/9 ~ 1.1), p > 0.05; the row's
+     own cycle not in the top 5 % of cycles. The row machine gives the row back (>= 8 of 10 pairs).
+
+====================================================================================================
+A  inventory without the wheel
+
+##### hand 1: 10240 words, 2778 types, 15690 units in the types; 203 pieces in use; bits per unit of the types: single units 3.260, cut 2.878, saved 0.382
+  pieces per word: 1 45%  2 46%  3 8%  4 1%  5 0%  6 0%
+  piece         count  share   whole  start middle   end
+  y              1562   9.3%      5%   31%    3%   60%
+  ol              739   4.4%     14%   18%    9%   59%
+  o               719   4.3%      9%   64%    9%   18%
+  ee              613   3.6%      0%   83%   15%    1%
+  daiin           604   3.6%     81%    1%    0%   18%
+  s               560   3.3%     43%   32%    5%   20%
+  or              416   2.5%     27%   11%    6%   57%
+  eey             414   2.5%     27%    4%    1%   68%
+  eeol            402   2.4%     66%   13%    2%   20%
+  dy              350   2.1%     34%    6%    1%   59%
+  eeor            324   1.9%     60%   13%    1%   27%
+  d               300   1.8%     12%   53%    7%   28%
+  deee            287   1.7%      5%   82%   12%    1%
+  aiin            273   1.6%     27%    0%    0%   73%
+  deeo            244   1.4%     43%   38%    4%   14%
+  eee             228   1.4%      0%   84%   16%    0%
+  qokee           175   1.0%      1%   99%    0%    0%
+  qok             171   1.0%      3%   96%    1%    0%
+  keey            170   1.0%     45%    1%    1%   52%
+  deeol           168   1.0%     76%   11%    2%   11%
+  qo              168   1.0%     12%   85%    2%    1%
+  tee             159   0.9%      3%   91%    5%    1%
+  eeo             159   0.9%     34%   37%    8%   21%
+  al              152   0.9%     12%    5%   22%   61%
+  dee             150   0.9%      7%   80%   13%    0%
+  te              149   0.9%      0%   71%   29%    0%
+  ody             149   0.9%      7%    1%    1%   91%
+  l               147   0.9%     19%   38%   11%   32%
+  deey            146   0.9%     62%    5%    0%   34%
+  ar              144   0.9%     19%    8%    8%   65%
+  dar             144   0.9%     65%   12%    2%   21%
+  dal             143   0.8%     48%   22%    4%   27%
+  deeor           141   0.8%     70%   11%    1%   18%
+  eeey            140   0.8%     64%    1%    0%   35%
+  qoke            134   0.8%      0%   99%    1%    0%
+  qotee           129   0.8%      1%   99%    0%    0%
+  kol             126   0.7%     21%   11%   15%   52%
+  dain            125   0.7%     79%    2%    1%   18%
+  eeok            122   0.7%      3%   89%    5%    3%
+  qot             119   0.7%      8%   91%    1%    0%
+  commonest cuts: daiin 489,  eeol 265,  s 243,  eeor 194,  deeol 128,  tee|y 121,  dy 120,  or 111,  eey 111,  deeo 106,  ol 102,  dain 99,  deeor 99,  dar 94,  deey 90
+
+##### hand 2: 10711 words, 2332 types, 13043 units in the types; 172 pieces in use; bits per unit of the types: single units 3.316, cut 2.868, saved 0.448
+  pieces per word: 1 40%  2 53%  3 6%  4 1%  5 0%  6 0%
+  piece         count  share   whole  start middle   end
+  ol             1089   6.1%     26%   45%    7%   22%
+  y              1053   5.9%      7%   37%    2%   53%
+  qok             918   5.1%      0%   99%    1%    0%
+  o               764   4.2%      4%   81%    8%    7%
+  l               554   3.1%      6%   78%    5%   11%
+  dy              542   3.0%     17%    5%    1%   77%
+  eedy            531   3.0%     17%    0%    0%   82%
+  or              529   2.9%     33%   14%    6%   47%
+  eeedy           477   2.7%     57%    1%    0%   41%
+  deeedy          432   2.4%     71%    0%    0%   29%
+  eed             424   2.4%      1%   74%   17%    8%
+  s               398   2.2%     27%   42%    7%   24%
+  aiin            382   2.1%     39%    1%    0%   60%
+  ar              362   2.0%     31%   10%    4%   55%
+  eee             352   2.0%      0%   84%   16%    0%
+  qoke            289   1.6%      0%   99%    1%    0%
+  ee              285   1.6%      1%   68%   27%    4%
+  qot             281   1.6%      0%  100%    0%    0%
+  ain             275   1.5%     14%    0%    0%   85%
+  eeey            270   1.5%     43%    1%    0%   56%
+  dar             238   1.3%     54%   12%    3%   31%
+  al              225   1.3%     19%   22%   16%   43%
+  keey            219   1.2%      5%    0%    0%   94%
+  keedy           210   1.2%     20%    0%    0%   79%
+  daiin           208   1.2%     77%    1%    0%   22%
+  eey             207   1.2%     11%    1%    1%   87%
+  deee            205   1.1%      2%   82%   15%    0%
+  qol             198   1.1%     55%   44%    1%    1%
+  deeey           190   1.1%     61%    4%    1%   35%
+  dal             184   1.0%     48%   29%    6%   17%
+  d               168   0.9%      5%   67%   11%   17%
+  kaiin           160   0.9%     14%    0%    0%   86%
+  kain            147   0.8%     14%    0%    1%   86%
+  tedy            144   0.8%     20%    1%    2%   77%
+  qokal           141   0.8%     86%   14%    0%    0%
+  ky              138   0.8%      3%    0%    0%   97%
+  teey            136   0.8%     10%    0%    0%   90%
+  ody             127   0.7%     15%    0%    1%   84%
+  qo              111   0.6%     14%   82%    2%    2%
+  ot              107   0.6%      3%   93%    4%    0%
+  commonest cuts: deeedy 306,  ol 288,  eeedy 274,  qoke|dy 200,  qok|eedy 197,  or 174,  qok|ain 172,  daiin 160,  aiin 150,  dar 129,  qokal 121,  qok|aiin 116,  deeey 115,  eeey 115,  ar 111
+
+##### hand 3: 11591 words, 3184 types, 17889 units in the types; 219 pieces in use; bits per unit of the types: single units 3.346, cut 2.958, saved 0.388
+  pieces per word: 1 35%  2 56%  3 8%  4 1%  5 0%  6 0%
+  piece         count  share   whole  start middle   end
+  y              1406   7.0%      6%   24%    2%   69%
+  l               812   4.0%     13%   70%    7%   11%
+  ol              746   3.7%     17%   35%   10%   38%
+  aiin            710   3.5%     31%    1%    1%   68%
+  eedy            519   2.6%     12%    1%    1%   86%
+  ar              518   2.6%     32%   12%    6%   51%
+  ee              509   2.5%      1%   74%   23%    3%
+  o               490   2.4%      9%   59%   11%   22%
+  al              484   2.4%     29%   23%    7%   41%
+  qok             472   2.3%      1%   99%    0%    0%
+  or              464   2.3%     19%   12%    6%   63%
+  eed             464   2.3%      1%   78%   13%    8%
+  s               432   2.1%     17%   45%    7%   31%
+  eee             379   1.9%      0%   85%   15%    0%
+  ain             378   1.9%     15%    0%    2%   83%
+  ot              372   1.8%      2%   96%    2%    1%
+  eeey            331   1.6%     38%    2%    0%   60%
+  dy              321   1.6%      6%    2%    1%   91%
+  qot             317   1.6%      1%   98%    1%    0%
+  eeedy           315   1.6%     63%    2%    0%   35%
+  kaiin           260   1.3%     14%    0%    0%   86%
+  qokee           232   1.1%      0%   99%    1%    0%
+  daiin           225   1.1%     59%    2%    0%   39%
+  qo              219   1.1%      6%   94%    0%    0%
+  qoke            205   1.0%      0%  100%    0%    0%
+  deee            203   1.0%      1%   83%   14%    1%
+  eey             200   1.0%      8%    3%    0%   88%
+  ote             196   1.0%      1%   95%    4%    0%
+  am              192   1.0%     18%    2%    2%   78%
+  deeedy          188   0.9%     69%    0%    0%   31%
+  qokeed          188   0.9%      6%   94%    0%    0%
+  oke             172   0.9%      0%   93%    7%    0%
+  d               154   0.8%      1%   56%   16%   27%
+  air             152   0.8%     26%    9%    8%   57%
+  dal             151   0.7%     25%   32%    3%   40%
+  dar             146   0.7%     32%    8%    3%   58%
+  okeey           140   0.7%     73%    2%    0%   25%
+  eeo             136   0.7%     12%   46%    9%   33%
+  keedy           134   0.7%     27%    0%    1%   72%
+  dain            132   0.7%     39%    2%    0%   60%
+  commonest cuts: aiin 217,  eeedy 199,  qokee|y 183,  ar 164,  qokeed|y 155,  al 141,  daiin 133,  qok|aiin 131,  deeedy 130,  ol 126,  eeey 126,  o|kaiin 102,  okeey 102,  l 102,  qok|ain 100
+
+##### five pages: 1237 words, 739 types, 3967 units in the types; 97 pieces in use; bits per unit of the types: single units 3.308, cut 3.010, saved 0.298
+  pieces per word: 1 23%  2 52%  3 19%  4 4%  5 1%  6 0%
+  piece         count  share   whole  start middle   end
+  y               192   7.5%      3%   24%    3%   70%
+  ol              130   5.1%     14%   28%   18%   41%
+  s               124   4.8%     11%   52%   19%   19%
+  ee              108   4.2%      0%   73%   27%    0%
+  or              103   4.0%     17%   11%   13%   60%
+  ar              102   4.0%     21%    7%   13%   60%
+  eee              75   2.9%      0%   72%   28%    0%
+  eeedy            69   2.7%     14%    0%    1%   84%
+  eedy             68   2.7%     10%    0%    1%   88%
+  deee             67   2.6%      0%   78%   22%    0%
+  aiin             63   2.5%     30%    2%    2%   67%
+  t                61   2.4%      0%   52%   46%    2%
+  dy               61   2.4%     13%    2%    0%   85%
+  dal              54   2.1%     28%   43%   11%   19%
+  ody              53   2.1%      0%    0%    0%  100%
+  o                50   2.0%      2%   46%   34%   18%
+  al               47   1.8%     13%   28%   13%   47%
+  qok              46   1.8%      0%  100%    0%    0%
+  ot               45   1.8%      0%   82%   18%    0%
+  eey              44   1.7%     14%    2%    0%   84%
+  daiin            44   1.7%     59%    0%    0%   41%
+  d                37   1.4%      0%   68%   16%   16%
+  ke               37   1.4%      0%   43%   57%    0%
+  eed              34   1.3%      3%   74%   18%    6%
+  l                32   1.2%      3%   78%    9%    9%
+  eeol             32   1.2%     38%   38%    0%   25%
+  qot              29   1.1%      0%   97%    3%    0%
+  am               28   1.1%     18%    0%    0%   82%
+  p                28   1.1%      0%   61%   36%    4%
+  dar              26   1.0%     46%   15%    0%   38%
+  ok               25   1.0%      0%   76%   24%    0%
+  eeo              24   0.9%     12%   58%    4%   25%
+  ote              24   0.9%      4%   83%   12%    0%
+  deeol            23   0.9%     43%   30%    9%   17%
+  ky               22   0.9%      0%    0%    0%  100%
+  keey             21   0.8%     10%    0%    0%   90%
+  oke              21   0.8%      0%   76%   24%    0%
+  dair             19   0.7%     37%   26%    0%   37%
+  qokal            18   0.7%     33%   67%    0%    0%
+  otee             17   0.7%      0%   59%   41%    0%
+  commonest cuts: daiin 26,  ar 21,  aiin 19,  ol 18,  or 17,  dal 15,  s 14,  s|eeedy 14,  dar 12,  eeol 12,  deeol 10,  eeedy 10,  deee|ol 9,  ee|or 8,  dy 8
+
+##### hand 2, units dealt: 10711 words, 2316 types, 12984 units in the types; 153 pieces in use; bits per unit of the types: single units 3.315, cut 3.506, saved -0.191
+  pieces per word: 1 21%  2 39%  3 27%  4 8%  5 3%  6 0%  7 0%  8 0%
+  piece         count  share   whole  start middle   end
+  y              1500   6.0%      5%   21%   34%   40%
+  o              1239   4.9%      3%   47%   14%   36%
+  l              1094   4.3%      3%   28%   28%   41%
+  q               993   3.9%      0%    9%   64%   27%
+  dee             933   3.7%      0%   51%   25%   24%
+  ee              756   3.0%      0%   57%   22%   21%
+  ar              683   2.7%     16%   33%   15%   36%
+  lo              649   2.6%     46%   20%   16%   18%
+  e               639   2.5%      0%   26%    7%   67%
+  aiin            637   2.5%     24%   26%   36%   15%
+  ok              632   2.5%      0%    8%   35%   57%
+  s               602   2.4%     18%   36%   15%   31%
+  al              584   2.3%      7%   22%   41%   29%
+  ye              528   2.1%      0%   36%    5%   59%
+  dy              519   2.1%     18%   24%   26%   32%
+  d               510   2.0%      2%   31%   39%   28%
+  de              481   1.9%      0%   58%   22%   20%
+  t               466   1.8%      0%   42%   17%   41%
+  k               421   1.7%      0%   35%    5%   60%
+  yee             409   1.6%      5%   64%   13%   19%
+  ain             375   1.5%     10%   62%   16%   12%
+  oe              375   1.5%      0%   29%   62%    9%
+  deede           362   1.4%      2%   91%    2%    5%
+  eedy            356   1.4%      6%   85%    2%    7%
+  to              346   1.4%      1%   30%   43%   26%
+  yd              345   1.4%      0%   40%   20%   40%
+  qo              315   1.3%      5%   42%   14%   38%
+  ro              302   1.2%     57%    6%   13%   25%
+  eee             286   1.1%      0%   37%   23%   40%
+  or              260   1.0%      2%   30%   13%   56%
+  ky              258   1.0%      1%   60%    9%   30%
+  qk              236   0.9%      0%   42%    2%   56%
+  eede            235   0.9%      5%   28%   22%   45%
+  yk              222   0.9%      2%    6%   49%   43%
+  ko              222   0.9%      0%   36%   20%   44%
+  oq              218   0.9%      0%   16%   25%   60%
+  ol              218   0.9%      0%   36%   24%   40%
+  ed              200   0.8%      0%   21%   40%   40%
+  ot              197   0.8%      0%   63%   18%   19%
+  eek             190   0.8%      0%   25%   17%   57%
+  commonest cuts: lo 298,  deede|y 290,  eedy|e 272,  de|q|y|ok 200,  ain|ok|q 172,  ro 171,  ye|oe|q|d|k 165,  daiin 160,  aiin 150,  dar 129,  o|al|qk 121,  k|aiin|oq 116,  eeye 115,  ar 111,  dee|ye 111
+
+##### machine item: 10655 words, 5632 types, 43884 units in the types; 213 pieces in use; bits per unit of the types: single units 3.620, cut 2.646, saved 0.974
+  pieces per word: 1 31%  2 36%  3 20%  4 8%  5 3%  6 1%  7 0%  8 0%  9 0%
+  piece         count  share   whole  start middle   end
+  o              1254   5.3%     13%   27%   26%   33%
+  y               957   4.1%     13%   27%   22%   38%
+  s               866   3.7%     15%   25%   24%   36%
+  l               720   3.1%     14%   29%   26%   31%
+  r               707   3.0%     17%   39%   17%   27%
+  d               643   2.7%     16%   34%   20%   30%
+  dal             627   2.7%     16%   38%   17%   30%
+  see             571   2.4%     14%   36%   25%   25%
+  k               493   2.1%     17%   32%   22%   29%
+  daiin           431   1.8%     16%   36%   17%   32%
+  otey            422   1.8%     19%   39%   14%   28%
+  aiin            368   1.6%     14%   26%   26%   35%
+  kedar           367   1.6%     15%   46%   15%   25%
+  x               363   1.5%     21%   40%   11%   28%
+  ar              352   1.5%      8%   22%   33%   38%
+  teeor           342   1.5%     18%   43%   16%   24%
+  ol              334   1.4%      3%    1%   53%   43%
+  aros            294   1.3%     18%   42%   17%   23%
+  eeety           292   1.2%     20%   40%   19%   22%
+  (172)           290   1.2%     21%   46%   10%   23%
+  e               285   1.2%      4%    7%   48%   41%
+  dkedar          284   1.2%     12%   45%   18%   25%
+  eeedaiin        283   1.2%     17%   42%   13%   28%
+  yty             274   1.2%     18%   43%   12%   27%
+  seees           274   1.2%     18%   43%   16%   23%
+  yf              271   1.2%     14%   43%   16%   27%
+  v               271   1.2%     18%   41%   11%   30%
+  ddal            265   1.1%     16%   42%   19%   23%
+  okal            258   1.1%     14%   42%   16%   27%
+  sar             256   1.1%     16%   43%   19%   23%
+  t               249   1.1%     12%   24%   37%   27%
+  dar             237   1.0%     13%   31%   27%   30%
+  okeeod          225   1.0%     17%   44%   16%   23%
+  ofeeey          224   1.0%     20%   41%   20%   20%
+  ofol            219   0.9%     19%   41%   14%   26%
+  teodar          208   0.9%     21%   43%   13%   22%
+  seeeky          208   0.9%     14%   48%   14%   24%
+  lkeeol          207   0.9%     14%   42%   14%   30%
+  daiir           207   0.9%     16%   46%   15%   22%
+  vo              204   0.9%     23%   43%   14%   21%
+  commonest cuts: o 168,  y 129,  s 128,  r 118,  d 106,  l 99,  dal 98,  k 83,  see 82,  otey 80,  x 78,  daiin 68,  (172) 62,  teeor 60,  eeety 57
+
+##### machine walk: 10625 words, 6096 types, 37356 units in the types; 292 pieces in use; bits per unit of the types: single units 3.871, cut 3.438, saved 0.433
+  pieces per word: 1 32%  2 38%  3 21%  4 7%  5 2%  6 1%  7 0%  8 0%  9 0%
+  piece         count  share   whole  start middle   end
+  o               655   2.9%     18%   34%   14%   34%
+  d               614   2.7%     17%   29%   18%   36%
+  eee             576   2.6%     12%   27%   23%   37%
+  ee              564   2.5%     17%   25%   21%   37%
+  e               542   2.4%     25%   27%   17%   30%
+  ar              397   1.8%     14%   33%   16%   37%
+  ol              343   1.5%      6%   20%   34%   39%
+  kee             327   1.5%     15%   30%   25%   30%
+  t               322   1.4%     19%   30%   20%   31%
+  al              322   1.4%     16%   31%   19%   34%
+  y               309   1.4%     10%   25%   33%   33%
+  edy             303   1.4%      7%   23%   32%   37%
+  ed              299   1.3%     17%   30%   21%   32%
+  aiin            283   1.3%     12%   25%   21%   42%
+  eey             279   1.2%     12%   26%   24%   38%
+  eeo             272   1.2%     17%   36%   13%   33%
+  k               266   1.2%     19%   33%   16%   32%
+  dyd             247   1.1%     16%   40%   20%   23%
+  ke              228   1.0%     14%   25%   27%   33%
+  s               217   1.0%     16%   32%   19%   33%
+  aro             209   0.9%     16%   40%   15%   28%
+  eod             207   0.9%     16%   40%   16%   28%
+  daiin           204   0.9%     12%   25%   26%   36%
+  oke             191   0.9%     13%   24%   25%   39%
+  dy              191   0.9%      6%   19%   33%   42%
+  eed             175   0.8%      5%    5%   37%   54%
+  dar             174   0.8%     17%   24%   24%   34%
+  (172)           169   0.8%     20%   40%   11%   28%
+  see             163   0.7%      7%   23%   29%   40%
+  ye              161   0.7%     25%   42%    4%   29%
+  ok              160   0.7%     14%   16%   26%   44%
+  os              154   0.7%     13%   39%   17%   31%
+  l               153   0.7%      3%   11%   54%   32%
+  sod             149   0.7%     17%   40%   20%   23%
+  old             147   0.7%     21%   33%   16%   30%
+  or              141   0.6%      0%    4%   52%   44%
+  pee             140   0.6%     11%   34%   21%   33%
+  dal             138   0.6%      9%   29%   31%   30%
+  dr              135   0.6%     13%   42%   13%   32%
+  ary             134   0.6%     19%   34%   19%   28%
+  commonest cuts: e 138,  o 117,  d 106,  ee 94,  eee 72,  t 60,  ar 56,  al 52,  k 51,  ed 50,  kee 49,  eeo 47,  dyd 40,  ye 40,  s 35
+
+##### machine row: 10638 words, 5686 types, 36896 units in the types; 263 pieces in use; bits per unit of the types: single units 4.189, cut 3.124, saved 1.065
+  pieces per word: 1 32%  2 37%  3 20%  4 8%  5 2%  6 1%  7 0%  8 0%  9 0%
+  piece         count  share   whole  start middle   end
+  ol              685   3.0%     12%   23%   26%   39%
+  vxk             568   2.5%     18%   40%   16%   26%
+  (169)vt         542   2.4%     17%   43%   15%   24%
+  (171)ye         539   2.4%     18%   42%   18%   23%
+  ldr             531   2.3%     19%   42%   15%   24%
+  e(172)o         495   2.2%     18%   46%   14%   22%
+  vtr             487   2.1%     15%   45%   15%   24%
+  y               485   2.1%      7%   17%   38%   39%
+  tr(170)         477   2.1%     19%   42%   14%   24%
+  (170)(171)y     475   2.1%     18%   43%   14%   26%
+  ye(172)         475   2.1%     18%   45%   13%   24%
+  rvx             474   2.1%     18%   43%   16%   24%
+  drv             453   2.0%     20%   40%   13%   26%
+  old             429   1.9%     17%   38%   16%   30%
+  vx              405   1.8%     19%   42%   13%   27%
+  kmf             390   1.7%     16%   41%   17%   25%
+  (172)ol         388   1.7%     17%   44%   15%   24%
+  (169)v          385   1.7%     17%   41%   14%   29%
+  tr              379   1.7%     18%   43%   14%   25%
+  xkm             371   1.6%     20%   42%   14%   24%
+  (170)(171)      370   1.6%     18%   37%   17%   27%
+  xk              367   1.6%     19%   40%   14%   27%
+  ld              366   1.6%     20%   35%   16%   29%
+  dr              349   1.5%     16%   42%   15%   26%
+  (172)o          347   1.5%     16%   44%   14%   27%
+  km              335   1.5%     21%   42%   12%   25%
+  r(170)(171)     330   1.4%     18%   47%   15%   21%
+  f(169)v         329   1.4%     21%   41%   16%   22%
+  vt              328   1.4%     16%   40%   14%   30%
+  r               322   1.4%     18%   35%   19%   28%
+  r(170)          319   1.4%     25%   35%   13%   26%
+  o               316   1.4%     10%   19%   35%   36%
+  e               309   1.4%     12%   23%   40%   26%
+  e(172)          295   1.3%     26%   37%   12%   24%
+  (171)y          294   1.3%     25%   35%   11%   29%
+  ye              293   1.3%     20%   38%   15%   27%
+  mf(169)         277   1.2%     17%   44%   17%   22%
+  rv              235   1.0%     24%   41%   11%   24%
+  eee             212   0.9%      0%    0%   34%   66%
+  v               209   0.9%     21%   35%   19%   25%
+  commonest cuts: vxk 104,  ldr 103,  (171)ye 95,  (169)vt 94,  tr(170) 93,  drv 91,  e(172)o 87,  ye(172) 85,  (170)(171)y 84,  rvx 84,  r(170) 80,  ol 80,  e(172) 78,  vx 76,  vtr 75
+
+##### machine walk, size of the pages: 1232 words, 1060 types, 6315 units in the types; 146 pieces in use; bits per unit of the types: single units 4.001, cut 3.820, saved 0.181
+  pieces per word: 1 20%  2 27%  3 23%  4 15%  5 8%  6 4%  7 2%  8 1%  9 0%
+  piece         count  share   whole  start middle   end
+  ee              249   7.0%      3%   20%   47%   30%
+  d               128   3.6%      4%   31%   37%   28%
+  ol              102   2.9%      4%   20%   47%   29%
+  y                90   2.5%      4%   20%   41%   34%
+  dy               87   2.4%      6%   23%   39%   32%
+  ar               82   2.3%      4%   20%   45%   32%
+  e                79   2.2%      4%   22%   39%   35%
+  s                75   2.1%      1%   13%   61%   24%
+  k                62   1.7%      2%   35%   34%   29%
+  t                60   1.7%      5%   23%   42%   30%
+  ek               59   1.7%      5%   19%   47%   29%
+  al               56   1.6%      5%   36%   41%   18%
+  aiin             55   1.5%      2%    5%   42%   51%
+  ok               52   1.5%      0%   12%   52%   37%
+  eee              50   1.4%     12%   12%   40%   36%
+  sl               48   1.3%      8%   33%   31%   27%
+  ald              47   1.3%     15%   32%   30%   23%
+  kal              46   1.3%      9%   26%   41%   24%
+  yo               46   1.3%     11%   28%   39%   22%
+  o                42   1.2%     12%   31%   36%   21%
+  l                41   1.2%     10%   29%   32%   29%
+  od               40   1.1%     10%   45%   32%   12%
+  eo               38   1.1%      8%   32%   26%   34%
+  ed               38   1.1%      0%   11%   37%   53%
+  lo               38   1.1%     13%   37%   26%   24%
+  p(169)           38   1.1%      3%   34%   42%   21%
+  do               37   1.0%     14%   27%   32%   27%
+  ot               37   1.0%      0%   19%   43%   38%
+  ke               36   1.0%      8%   14%   44%   33%
+  se               36   1.0%      8%   17%   44%   31%
+  ye               34   1.0%      9%   38%   24%   29%
+  eeo              33   0.9%      9%   30%   45%   15%
+  rm               33   0.9%      6%   33%   30%   30%
+  mp               33   0.9%      9%   52%   21%   18%
+  (172)o           32   0.9%      3%   34%   38%   25%
+  vt               31   0.9%     13%   35%   32%   19%
+  lk               30   0.8%     13%   17%   27%   43%
+  maiin            30   0.8%      3%   37%   33%   27%
+  vl               30   0.8%     10%   37%   37%   17%
+  tee              29   0.8%      3%   41%   38%   17%
+  commonest cuts: ee 8,  ald 7,  sy 6,  eee 6,  yxd 5,  o 5,  do 5,  lo 5,  d 5,  yo 5,  da 5,  dy 5,  od 4,  lk 4,  dr 4
+
+##### check of A: the cut against the pieces the machine wrote (cuts inside words; own = the machine's own pieces, weighted by count, found as pieces of the inventory)
+  machine item                         cut precision 0.87 recall 0.89 F1 0.88;  own pieces found whole 100% (66 kinds)
+  machine walk                         cut precision 0.88 recall 0.84 F1 0.86;  own pieces found whole 100% (197 kinds)
+  machine row                          cut precision 0.89 recall 0.88 F1 0.88;  own pieces found whole 100% (58 kinds)
+  machine walk, size of the pages      cut precision 0.82 recall 0.88 F1 0.85;  own pieces found whole 96% (160 kinds)
+
+##### check of A on a period text: latin_platearius_practica.txt, first 12000 words in letters
+  commonest last pieces of cut words: -a 871  -o 535  -e 403  -um 402  -is 393  -i 344  -s 330  -l 274  -us 217  -it 198  -c 186  -am 167  -te 158  -d 150  -at 134  -orum 131  -m 123  -unt 115  -ta 108  -ne 108
+  commonest pieces: a 1207  e 1123  s 896  et 779  i 768  o 763  in 685  u 522  um 435  is 430  ex 395  c 390  de 311  l 307  f 302  us 278  si 278  it 272  ti 248  ta 247  d 228  m 223  re 221  cum 213  te 205
+
+====================================================================================================
+B  do the pieces sit on the wheel (f57v against rearranged wheels)
+
+##### hand 1: pieces of 2+ units 74% of the pieces written; of them with every unit on the wheel 96% (158 kinds)
+  f57v: contiguous 0.846, extra <= 2 0.936, mean extra 0.43
+  null order  contiguous null 0.834 +- 0.020, z +0.6, p 0.254;  extra<=2 null 0.964 +- 0.017, z -1.7, p 0.995;  mean extra null 0.333 +- 0.069, z +1.4, p 0.905
+  null rings  contiguous null 0.828 +- 0.020, z +0.9, p 0.194;  extra<=2 null 0.963 +- 0.016, z -1.7, p 0.965;  mean extra null 0.344 +- 0.069, z +1.2, p 0.876
+  whole items: 0.100 of the pieces written are a word of the wheel (11 kinds); null of words of the text 0.315 +- 0.042, z -5.1, p 1.000
+
+##### hand 2: pieces of 2+ units 75% of the pieces written; of them with every unit on the wheel 96% (134 kinds)
+  f57v: contiguous 0.792, extra <= 2 0.920, mean extra 0.55
+  null order  contiguous null 0.794 +- 0.035, z -0.1, p 0.502;  extra<=2 null 0.945 +- 0.019, z -1.3, p 0.886;  mean extra null 0.452 +- 0.089, z +1.1, p 0.876
+  null rings  contiguous null 0.796 +- 0.034, z -0.1, p 0.517;  extra<=2 null 0.944 +- 0.018, z -1.4, p 0.915;  mean extra null 0.457 +- 0.088, z +1.0, p 0.841
+  whole items: 0.059 of the pieces written are a word of the wheel (6 kinds); null of words of the text 0.335 +- 0.042, z -6.6, p 1.000
+
+##### hand 3: pieces of 2+ units 70% of the pieces written; of them with every unit on the wheel 95% (171 kinds)
+  f57v: contiguous 0.809, extra <= 2 0.908, mean extra 0.58
+  null order  contiguous null 0.819 +- 0.024, z -0.4, p 0.667;  extra<=2 null 0.940 +- 0.025, z -1.3, p 0.801;  mean extra null 0.438 +- 0.095, z +1.5, p 0.886
+  null rings  contiguous null 0.816 +- 0.025, z -0.3, p 0.627;  extra<=2 null 0.938 +- 0.024, z -1.3, p 0.816;  mean extra null 0.450 +- 0.098, z +1.3, p 0.905
+  whole items: 0.068 of the pieces written are a word of the wheel (8 kinds); null of words of the text 0.224 +- 0.038, z -4.1, p 1.000
+
+##### five pages: pieces of 2+ units 67% of the pieces written; of them with every unit on the wheel 98% (68 kinds)
+  f57v: contiguous 0.914, extra <= 2 0.960, mean extra 0.28
+  null order  contiguous null 0.918 +- 0.010, z -0.4, p 0.657;  extra<=2 null 0.966 +- 0.012, z -0.5, p 0.617;  mean extra null 0.241 +- 0.058, z +0.6, p 0.746
+  null rings  contiguous null 0.916 +- 0.010, z -0.2, p 0.517;  extra<=2 null 0.965 +- 0.012, z -0.4, p 0.607;  mean extra null 0.251 +- 0.064, z +0.4, p 0.657
+  whole items: 0.093 of the pieces written are a word of the wheel (6 kinds); null of words of the text 0.280 +- 0.048, z -3.9, p 1.000
+
+##### hand 2, units dealt: pieces of 2+ units 59% of the pieces written; of them with every unit on the wheel 98% (119 kinds)
+  f57v: contiguous 0.900, extra <= 2 0.978, mean extra 0.18
+  null order  contiguous null 0.903 +- 0.023, z -0.1, p 0.667;  extra<=2 null 0.985 +- 0.009, z -0.7, p 0.741;  mean extra null 0.163 +- 0.047, z +0.3, p 0.682
+  null rings  contiguous null 0.906 +- 0.015, z -0.4, p 0.731;  extra<=2 null 0.988 +- 0.009, z -1.2, p 0.811;  mean extra null 0.146 +- 0.035, z +0.9, p 0.831
+  whole items: 0.032 of the pieces written are a word of the wheel (4 kinds); null of words of the text 0.142 +- 0.032, z -3.4, p 1.000
+
+##### machine item: pieces of 2+ units 62% of the pieces written; of them with every unit on the wheel 99% (167 kinds)
+  f57v: contiguous 0.966, extra <= 2 0.988, mean extra 0.09
+  null order  contiguous null 0.968 +- 0.004, z -0.3, p 0.672;  extra<=2 null 0.990 +- 0.002, z -1.1, p 0.866;  mean extra null 0.081 +- 0.012, z +1.1, p 0.841
+  null rings  contiguous null 0.966 +- 0.005, z +0.1, p 0.468;  extra<=2 null 0.990 +- 0.002, z -0.9, p 0.841;  mean extra null 0.084 +- 0.013, z +0.7, p 0.756
+  whole items: 0.718 of the pieces written are a word of the wheel (47 kinds); null of words of the text 0.284 +- 0.047, z +9.2, p 0.005
+
+##### machine walk: pieces of 2+ units 79% of the pieces written; of them with every unit on the wheel 99% (248 kinds)
+  f57v: contiguous 0.983, extra <= 2 0.995, mean extra 0.04
+  null order  contiguous null 0.784 +- 0.020, z +9.7, p 0.005;  extra<=2 null 0.948 +- 0.013, z +3.8, p 0.005;  mean extra null 0.443 +- 0.052, z -7.7, p 0.005
+  null rings  contiguous null 0.849 +- 0.016, z +8.4, p 0.005;  extra<=2 null 0.968 +- 0.010, z +2.7, p 0.005;  mean extra null 0.290 +- 0.036, z -6.9, p 0.005
+  whole items: 0.068 of the pieces written are a word of the wheel (13 kinds); null of words of the text 0.158 +- 0.029, z -3.1, p 1.000
+
+##### machine row: pieces of 2+ units 83% of the pieces written; of them with every unit on the wheel 99% (218 kinds)
+  f57v: contiguous 0.968, extra <= 2 0.990, mean extra 0.09
+  null order  contiguous null 0.506 +- 0.051, z +9.1, p 0.005;  extra<=2 null 0.828 +- 0.051, z +3.1, p 0.005;  mean extra null 1.241 +- 0.218, z -5.3, p 0.005
+  null rings  contiguous null 0.962 +- 0.004, z +1.8, p 0.025;  extra<=2 null 0.989 +- 0.002, z +0.3, p 0.413;  mean extra null 0.091 +- 0.011, z -0.3, p 0.423
+  whole items: 0.043 of the pieces written are a word of the wheel (10 kinds); null of words of the text 0.381 +- 0.044, z -7.7, p 1.000
+
+##### machine walk, size of the pages: pieces of 2+ units 74% of the pieces written; of them with every unit on the wheel 100% (115 kinds)
+  f57v: contiguous 0.996, extra <= 2 1.000, mean extra 0.01
+  null order  contiguous null 0.841 +- 0.021, z +7.5, p 0.005;  extra<=2 null 0.954 +- 0.015, z +3.1, p 0.005;  mean extra null 0.374 +- 0.077, z -4.8, p 0.005
+  null rings  contiguous null 0.930 +- 0.018, z +3.7, p 0.005;  extra<=2 null 0.994 +- 0.007, z +0.9, p 0.209;  mean extra null 0.102 +- 0.030, z -3.2, p 0.005
+  whole items: 0.021 of the pieces written are a word of the wheel (4 kinds); null of words of the text 0.206 +- 0.056, z -3.3, p 1.000
+
+##### where the commonest pieces of hand 1 lie on f57v (ring: item[unit] per written unit; extra = steps beyond a contiguous read)
+  ol           739  extra 0  r1:ofol[3] -> r1:ofol[4]
+  ee           613  extra 0  r1:soeos[3] -> r1:soeos[3]
+  daiin        604  extra 0  r3:daiin[1] -> r3:daiin[2]
+  or           416  extra 0  r1:o -> r1:rkedam[1]
+  eey          414  extra 0  r1:okey[3] -> r1:okey[3] -> r1:okey[4]
+  eeol         402  extra 0  r1:rkedam[3] -> r1:rkedam[3] -> r2:o -> r2:l
+  dy           350  extra 0  r2:d -> r1:saly[3]
+  eeor         324  extra 0  r3:okeeod[3] -> r4:e -> r3:okeeod[1] -> r2:r
+  deee         287  extra 0  r1:defo[1] -> r1:defo[2] -> r1:defo[2] -> r1:defo[2]
+  deeo         244  extra 0  r2:d -> r1:see[2] -> r1:see[3] -> r1:ofol[1]
+  eee          228  extra 0  r1:soeos[3] -> r1:soeos[3] -> r1:soeos[3]
+  qokee        175  extra 4  r1:qokar[1] -> r1:qokar[2] -> r1:qokar[3] -> r4:seeeky[2] -> r4:seeeky[2]
+  qok          171  extra 0  r1:qokar[1] -> r1:qokar[2] -> r1:qokar[3]
+  keey         170  extra 0  r1:okey[2] -> r1:okey[3] -> r1:okey[3] -> r1:okey[4]
+  deeol        168  extra 1  r1:dseedy[5] -> r2:e -> r2:e -> r2:o -> r2:l
+  qo           168  extra 0  r1:qokar[1] -> r1:qokar[2]
+  tee          159  extra 0  r2:t -> r1:soefeeees[6] -> r1:soefeeees[6]
+  eeo          159  extra 0  r1:soeos[3] -> r1:soeos[3] -> r1:soeos[4]
+  dee          150  extra 0  r1:defo[1] -> r1:defo[2] -> r1:defo[2]
+  te           149  extra 0  r2:t -> r1:soefeeees[6]
+  ody          149  extra 0  r3:otey[1] -> r2:d -> r1:saly[3]
+  deey         146  extra 0  r1:defo[1] -> r1:defo[2] -> r1:defo[2] -> r2:y
+  dar          144  extra 0  r1:daram[1] -> r1:daram[2]
+  dal          143  extra 0  r1:ddal[2] -> r1:ddal[3]
+  deeor        141  extra 0  r2:d -> r1:see[2] -> r1:see[3] -> r1:ofol[1] -> r2:r
+
+##### where the commonest pieces of hand 2 lie on f57v (ring: item[unit] per written unit; extra = steps beyond a contiguous read)
+  ol          1089  extra 0  r1:ofol[3] -> r1:ofol[4]
+  qok          918  extra 0  r1:qokar[1] -> r1:qokar[2] -> r1:qokar[3]
+  dy           542  extra 0  r2:d -> r1:saly[3]
+  eedy         531  extra 0  r1:dseedy[3] -> r1:dseedy[4] -> r1:dseedy[5] -> r1:dseedy[6]
+  or           529  extra 0  r1:o -> r1:rkedam[1]
+  eeedy        477  extra 0  r1:dseedy[3] -> r1:dseedy[3] -> r1:dseedy[4] -> r1:dseedy[5] -> r1:dseedy[6]
+  deeedy       432  extra 0  r1:dseedy[5] -> r2:e -> r1:dseedy[3] -> r1:dseedy[4] -> r1:dseedy[5] -> r1:dseedy[6]
+  eed          424  extra 0  r1:rkedam[3] -> r1:rkedam[3] -> r1:rkedam[4]
+  eee          352  extra 0  r1:soeos[3] -> r1:soeos[3] -> r1:soeos[3]
+  qoke         289  extra 4  r1:qokar[1] -> r1:qokar[2] -> r1:qokar[3] -> r4:seeeky[2]
+  ee           285  extra 0  r1:soeos[3] -> r1:soeos[3]
+  qot          281  extra 6  r1:qokar[1] -> r4:oteeody[1] -> r4:oteeody[2]
+  eeey         270  extra 0  r1:okey[3] -> r1:okey[3] -> r1:okey[3] -> r1:okey[4]
+  dar          238  extra 0  r1:daram[1] -> r1:daram[2]
+  keey         219  extra 0  r1:okey[2] -> r1:okey[3] -> r1:okey[3] -> r1:okey[4]
+  keedy        210  extra 1  r3:k -> r2:e -> r1:dseedy[3] -> r1:dseedy[5] -> r1:dseedy[6]
+  daiin        208  extra 0  r3:daiin[1] -> r3:daiin[2]
+  eey          207  extra 0  r1:okey[3] -> r1:okey[3] -> r1:okey[4]
+  deee         205  extra 0  r1:defo[1] -> r1:defo[2] -> r1:defo[2] -> r1:defo[2]
+  qol          198  extra 5  r1:qokar[1] -> r2:o -> r2:l
+  deeey        190  extra 0  r1:defo[1] -> r1:defo[2] -> r1:defo[2] -> r1:defo[2] -> r2:y
+  dal          184  extra 0  r1:ddal[2] -> r1:ddal[3]
+  kaiin        160  extra 1  r2:k -> r3:daiin[2]
+  kain         147  not on the wheel (missing: ain)
+  tedy         144  extra 1  r1:otey[2] -> r1:otey[3] -> r1:dseedy[1] -> r2:y
+
+##### where the commonest pieces of hand 3 lie on f57v (ring: item[unit] per written unit; extra = steps beyond a contiguous read)
+  ol           746  extra 0  r1:ofol[3] -> r1:ofol[4]
+  eedy         519  extra 0  r1:dseedy[3] -> r1:dseedy[4] -> r1:dseedy[5] -> r1:dseedy[6]
+  ee           509  extra 0  r1:soeos[3] -> r1:soeos[3]
+  qok          472  extra 0  r1:qokar[1] -> r1:qokar[2] -> r1:qokar[3]
+  or           464  extra 0  r1:o -> r1:rkedam[1]
+  eed          464  extra 0  r1:rkedam[3] -> r1:rkedam[3] -> r1:rkedam[4]
+  eee          379  extra 0  r1:soeos[3] -> r1:soeos[3] -> r1:soeos[3]
+  ot           372  extra 0  r1:otey[1] -> r1:otey[2]
+  eeey         331  extra 0  r1:okey[3] -> r1:okey[3] -> r1:okey[3] -> r1:okey[4]
+  dy           321  extra 0  r2:d -> r1:saly[3]
+  qot          317  extra 6  r1:qokar[1] -> r4:oteeody[1] -> r4:oteeody[2]
+  eeedy        315  extra 0  r1:dseedy[3] -> r1:dseedy[3] -> r1:dseedy[4] -> r1:dseedy[5] -> r1:dseedy[6]
+  kaiin        260  extra 1  r2:k -> r3:daiin[2]
+  qokee        232  extra 4  r1:qokar[1] -> r1:qokar[2] -> r1:qokar[3] -> r4:seeeky[2] -> r4:seeeky[2]
+  daiin        225  extra 0  r3:daiin[1] -> r3:daiin[2]
+  qo           219  extra 0  r1:qokar[1] -> r1:qokar[2]
+  qoke         205  extra 4  r1:qokar[1] -> r1:qokar[2] -> r1:qokar[3] -> r4:seeeky[2]
+  deee         203  extra 0  r1:defo[1] -> r1:defo[2] -> r1:defo[2] -> r1:defo[2]
+  eey          200  extra 0  r1:okey[3] -> r1:okey[3] -> r1:okey[4]
+  ote          196  extra 0  r1:otey[1] -> r1:otey[2] -> r1:otey[3]
+  deeedy       188  extra 0  r1:dseedy[5] -> r2:e -> r1:dseedy[3] -> r1:dseedy[4] -> r1:dseedy[5] -> r1:dseedy[6]
+  qokeed       188  extra 5  r1:qokar[1] -> r1:qokar[2] -> r1:qokar[3] -> r4:seeeky[2] -> r4:seeeky[2] -> r3:daiin[1]
+  oke          172  extra 0  r1:okees[1] -> r1:okees[2] -> r1:okees[3]
+  dal          151  extra 0  r1:ddal[2] -> r1:ddal[3]
+  dar          146  extra 0  r1:daram[1] -> r1:daram[2]
+
+##### where the commonest pieces of five pages lie on f57v (ring: item[unit] per written unit; extra = steps beyond a contiguous read)
+  ol           130  extra 0  r1:ofol[3] -> r1:ofol[4]
+  ee           108  extra 0  r1:soeos[3] -> r1:soeos[3]
+  or           103  extra 0  r1:o -> r1:rkedam[1]
+  eee           75  extra 0  r1:soeos[3] -> r1:soeos[3] -> r1:soeos[3]
+  eeedy         69  extra 0  r1:dseedy[3] -> r1:dseedy[3] -> r1:dseedy[4] -> r1:dseedy[5] -> r1:dseedy[6]
+  eedy          68  extra 0  r1:dseedy[3] -> r1:dseedy[4] -> r1:dseedy[5] -> r1:dseedy[6]
+  deee          67  extra 0  r1:defo[1] -> r1:defo[2] -> r1:defo[2] -> r1:defo[2]
+  dy            61  extra 0  r2:d -> r1:saly[3]
+  dal           54  extra 0  r1:ddal[2] -> r1:ddal[3]
+  ody           53  extra 0  r3:otey[1] -> r2:d -> r1:saly[3]
+  qok           46  extra 0  r1:qokar[1] -> r1:qokar[2] -> r1:qokar[3]
+  ot            45  extra 0  r1:otey[1] -> r1:otey[2]
+  eey           44  extra 0  r1:okey[3] -> r1:okey[3] -> r1:okey[4]
+  daiin         44  extra 0  r3:daiin[1] -> r3:daiin[2]
+  ke            37  extra 0  r1:okees[2] -> r1:okees[3]
+  eed           34  extra 0  r1:rkedam[3] -> r1:rkedam[3] -> r1:rkedam[4]
+  eeol          32  extra 0  r1:rkedam[3] -> r1:rkedam[3] -> r2:o -> r2:l
+  qot           29  extra 6  r1:qokar[1] -> r4:oteeody[1] -> r4:oteeody[2]
+  dar           26  extra 0  r1:daram[1] -> r1:daram[2]
+  ok            25  extra 0  r1:okees[1] -> r1:okees[2]
+  eeo           24  extra 0  r1:soeos[3] -> r1:soeos[3] -> r1:soeos[4]
+  ote           24  extra 0  r1:otey[1] -> r1:otey[2] -> r1:otey[3]
+  deeol         23  extra 1  r1:dseedy[5] -> r2:e -> r2:e -> r2:o -> r2:l
+  ky            22  extra 0  r1:okeey[2] -> r2:y
+  keey          21  extra 0  r1:okey[2] -> r1:okey[3] -> r1:okey[3] -> r1:okey[4]
+
+##### the five pages one by one (pieces from the cut of the five pages pooled)
+
+##### page f66r: pieces of 2+ units 71% of the pieces written; of them with every unit on the wheel 98% (59 kinds)
+  f57v: contiguous 0.909, extra <= 2 0.949, mean extra 0.32
+  null order  contiguous null 0.915 +- 0.011, z -0.6, p 0.721;  extra<=2 null 0.960 +- 0.014, z -0.8, p 0.816;  mean extra null 0.263 +- 0.066, z +0.8, p 0.776
+  null rings  contiguous null 0.915 +- 0.011, z -0.5, p 0.672;  extra<=2 null 0.960 +- 0.014, z -0.8, p 0.811;  mean extra null 0.268 +- 0.070, z +0.7, p 0.751
+
+##### page f49v: pieces of 2+ units 77% of the pieces written; of them with every unit on the wheel 98% (47 kinds)
+  f57v: contiguous 0.910, extra <= 2 0.967, mean extra 0.24
+  null order  contiguous null 0.920 +- 0.017, z -0.6, p 0.751;  extra<=2 null 0.979 +- 0.011, z -1.1, p 0.955;  mean extra null 0.178 +- 0.055, z +1.1, p 0.866
+  null rings  contiguous null 0.912 +- 0.016, z -0.1, p 0.512;  extra<=2 null 0.977 +- 0.012, z -0.9, p 0.886;  mean extra null 0.194 +- 0.058, z +0.7, p 0.781
+
+##### page f58r: pieces of 2+ units 62% of the pieces written; of them with every unit on the wheel 98% (64 kinds)
+  f57v: contiguous 0.906, extra <= 2 0.983, mean extra 0.20
+  null order  contiguous null 0.912 +- 0.014, z -0.4, p 0.692;  extra<=2 null 0.970 +- 0.011, z +1.2, p 0.204;  mean extra null 0.237 +- 0.062, z -0.6, p 0.333
+  null rings  contiguous null 0.909 +- 0.014, z -0.2, p 0.612;  extra<=2 null 0.969 +- 0.011, z +1.3, p 0.164;  mean extra null 0.246 +- 0.063, z -0.7, p 0.289
+
+##### page f85r1: pieces of 2+ units 68% of the pieces written; of them with every unit on the wheel 97% (59 kinds)
+  f57v: contiguous 0.929, extra <= 2 0.953, mean extra 0.29
+  null order  contiguous null 0.928 +- 0.009, z +0.2, p 0.443;  extra<=2 null 0.968 +- 0.013, z -1.1, p 0.836;  mean extra null 0.232 +- 0.061, z +1.0, p 0.831
+  null rings  contiguous null 0.927 +- 0.010, z +0.2, p 0.383;  extra<=2 null 0.966 +- 0.013, z -1.0, p 0.816;  mean extra null 0.243 +- 0.070, z +0.7, p 0.736
+
+##### page f85r2: pieces of 2+ units 64% of the pieces written; of them with every unit on the wheel 97% (36 kinds)
+  f57v: contiguous 0.913, extra <= 2 0.929, mean extra 0.43
+  null order  contiguous null 0.911 +- 0.011, z +0.2, p 0.453;  extra<=2 null 0.945 +- 0.026, z -0.6, p 0.806;  mean extra null 0.321 +- 0.120, z +0.9, p 0.781
+  null rings  contiguous null 0.912 +- 0.014, z +0.1, p 0.328;  extra<=2 null 0.944 +- 0.026, z -0.6, p 0.801;  mean extra null 0.339 +- 0.130, z +0.7, p 0.736
+
+====================================================================================================
+C  which order of the row the pieces imply (exact seriation over all 9! directed cycles)
+
+##### hand 1
+  inside a piece   16107 pairs; best cycle o l r p m d y t e k: 1 of 10 pairs of the row (p 0.669); row's own cycle in the top 48.7% of cycles, reversed row top 64.8%
+  piece to piece    4771 pairs; best cycle o k m p d l r e y t: 2 of 10 pairs of the row (p 0.305); row's own cycle in the top 47.1% of cycles, reversed row top 15.6%
+  seam              5000 pairs; best cycle o l d y t m r p e k: 2 of 10 pairs of the row (p 0.305); row's own cycle in the top 74.7% of cycles, reversed row top 53.8%
+
+##### hand 2
+  inside a piece   16870 pairs; best cycle o l k e d y t m r p: 1 of 10 pairs of the row (p 0.669); row's own cycle in the top 47.2% of cycles, reversed row top 80.3%
+  piece to piece    5294 pairs; best cycle o t y m p e d l k r: 2 of 10 pairs of the row (p 0.305); row's own cycle in the top 73.2% of cycles, reversed row top 40.6%
+  seam              3985 pairs; best cycle o l t d y r p e k m: 2 of 10 pairs of the row (p 0.305); row's own cycle in the top 50.0% of cycles, reversed row top 44.9%
+
+##### hand 3
+  inside a piece   17387 pairs; best cycle o l k e d y t m r p: 1 of 10 pairs of the row (p 0.669); row's own cycle in the top 54.5% of cycles, reversed row top 65.5%
+  piece to piece    5415 pairs; best cycle o p d y t e k l m r: 0 of 10 pairs of the row (p 1.000); row's own cycle in the top 71.4% of cycles, reversed row top 65.3%
+  seam              3843 pairs; best cycle o l k d y p e t m r: 1 of 10 pairs of the row (p 0.669); row's own cycle in the top 28.7% of cycles, reversed row top 81.0%
+
+##### five pages
+  inside a piece    1751 pairs; best cycle o l r t p m d y k e: 2 of 10 pairs of the row (p 0.305); row's own cycle in the top 44.9% of cycles, reversed row top 70.9%
+  piece to piece     828 pairs; best cycle o p r d l k m y t e: 2 of 10 pairs of the row (p 0.305); row's own cycle in the top 48.1% of cycles, reversed row top 14.2%
+  seam               465 pairs; best cycle o t e p d l k m r y: 1 of 10 pairs of the row (p 0.669); row's own cycle in the top 74.8% of cycles, reversed row top 38.2%
+
+##### hand 2, units dealt
+  inside a piece   14933 pairs; best cycle o r l m k y t e d p: 0 of 10 pairs of the row (p 1.000); row's own cycle in the top 38.6% of cycles, reversed row top 13.3%
+  piece to piece    7770 pairs; best cycle o t d k r m l p e y: 0 of 10 pairs of the row (p 1.000); row's own cycle in the top 60.6% of cycles, reversed row top 55.6%
+  seam              4980 pairs; best cycle o l t y k d p r e m: 2 of 10 pairs of the row (p 0.305); row's own cycle in the top 32.5% of cycles, reversed row top 65.7%
+
+##### machine item
+  inside a piece   19582 pairs; best cycle o l t m r k e d y p: 2 of 10 pairs of the row (p 0.305); row's own cycle in the top 5.6% of cycles, reversed row top 68.2%
+  piece to piece    4955 pairs; best cycle o p y t m r l k d e: 1 of 10 pairs of the row (p 0.669); row's own cycle in the top 95.7% of cycles, reversed row top 58.0%
+  seam              3618 pairs; best cycle o d r m y l t e p k: 1 of 10 pairs of the row (p 0.669); row's own cycle in the top 49.0% of cycles, reversed row top 92.3%
+
+##### machine walk
+  inside a piece   13850 pairs; best cycle o t y d l k m p e r: 3 of 10 pairs of the row (p 0.103); row's own cycle in the top 0.3% of cycles, reversed row top 59.9%
+  piece to piece    5473 pairs; best cycle o r p d e l y t m k: 0 of 10 pairs of the row (p 1.000); row's own cycle in the top 83.6% of cycles, reversed row top 76.4%
+  seam              4250 pairs; best cycle o r l p d k y t e m: 0 of 10 pairs of the row (p 1.000); row's own cycle in the top 40.6% of cycles, reversed row top 86.8%
+
+##### machine row
+  inside a piece   12692 pairs; best cycle o l d y t r e k m p: 4 of 10 pairs of the row (p 0.027); row's own cycle in the top 0.0% of cycles, reversed row top 54.8%
+  piece to piece    4825 pairs; best cycle o p t d l e y k r m: 1 of 10 pairs of the row (p 0.669); row's own cycle in the top 99.8% of cycles, reversed row top 39.5%
+  seam              3377 pairs; best cycle o r y e l d p t k m: 4 of 10 pairs of the row (p 0.027); row's own cycle in the top 0.1% of cycles, reversed row top 96.9%
+
+##### machine walk, size of the pages
+  inside a piece    1390 pairs; best cycle o l k e t r m p d y: 2 of 10 pairs of the row (p 0.305); row's own cycle in the top 0.0% of cycles, reversed row top 94.3%
+  piece to piece    1040 pairs; best cycle o e k m y d l p t r: 2 of 10 pairs of the row (p 0.305); row's own cycle in the top 48.7% of cycles, reversed row top 98.0%
+  seam               513 pairs; best cycle o r k t l y m d e p: 1 of 10 pairs of the row (p 0.669); row's own cycle in the top 78.2% of cycles, reversed row top 100.0%
+
+====================================================================================================
+Words of the manuscript cut into pieces (hand inventory), in the wheel's alphabet
+
+##### hand 1: the commonest words of three pieces or more
+  ykeol             7  y | ke [extra 0: r1:okees[2]] | ol [extra 0: r1:ofol[3]]
+  yeeeey            6  y | ee [extra 0: r1:soeos[3]] | eey [extra 0: r1:okey[3]]
+  ykeor             6  y | ke [extra 0: r1:okees[2]] | or [extra 0: r1:o]
+  yteeey            5  y | te [extra 0: r2:t] | eey [extra 0: r1:okey[3]]
+  ytey              5  y | te [extra 0: r2:t] | y
+  yeeeol            5  y | eee [extra 0: r1:soeos[3]] | ol [extra 0: r1:ofol[3]]
+  ytoldy            4  y | tol [extra 0: r3:eeety[4]] | dy [extra 0: r2:d]
+  otey              4  o | te [extra 0: r2:t] | y
+
+##### hand 2: the commonest words of three pieces or more
+  eeeeky           13  ee [extra 0: r1:soeos[3]] | ee [extra 0: r1:soeos[3]] | ky [extra 0: r1:okeey[2]]
+  eedeeky           8  eed [extra 0: r1:rkedam[3]] | ee [extra 0: r1:soeos[3]] | ky [extra 0: r1:okeey[2]]
+  peeedar           6  p | eee [extra 0: r1:soeos[3]] | dar [extra 0: r1:daram[1]]
+  loly              5  l | ol [extra 0: r1:ofol[3]] | y
+  leedeedy          5  l | eed [extra 0: r1:rkedam[3]] | eedy [extra 0: r1:dseedy[3]]
+  yteody            4  y | te [extra 0: r2:t] | ody [extra 0: r3:otey[1]]
+  eeepy             4  eee [extra 0: r1:soeos[3]] | p | y
+  ypar              3  y | p | ar
+
+##### hand 3: the commonest words of three pieces or more
+  leeeedy           7  l | ee [extra 0: r1:soeos[3]] | eedy [extra 0: r1:dseedy[3]]
+  eeeeky            6  ee [extra 0: r1:soeos[3]] | ee [extra 0: r1:soeos[3]] | ky [extra 0: r1:okeey[2]]
+  eedeeky           6  eed [extra 0: r1:rkedam[3]] | ee [extra 0: r1:soeos[3]] | ky [extra 0: r1:okeey[2]]
+  yteeedy           5  y | teeed [extra 0: r2:t] | y
+  ykaly             4  y | kal [extra 0: r1:dkals[2]] | y
+  yeeeeo            4  y | ee [extra 0: r1:soeos[3]] | eeo [extra 0: r1:soeos[3]]
+  yeeeedy           4  y | ee [extra 0: r1:soeos[3]] | eedy [extra 0: r1:dseedy[3]]
+  olkeol            3  ol [extra 0: r1:ofol[3]] | ke [extra 0: r1:okees[2]] | ol [extra 0: r1:ofol[3]]
+
+##### five pages: the commonest words of three pieces or more
+  eeoteey           3  ee [extra 0: r1:soeos[3]] | otee [extra 0: r1:otey[1]] | y
+  eeoty             3  ee [extra 0: r1:soeos[3]] | ot [extra 0: r1:otey[1]] | y
+  leeey             3  l | eee [extra 0: r1:soeos[3]] | y
+  eeteeo            2  ee [extra 0: r1:soeos[3]] | t | eeo [extra 0: r1:soeos[3]]
+  oleeey            2  ol [extra 0: r1:ofol[3]] | eee [extra 0: r1:soeos[3]] | y
+  olkeol            2  ol [extra 0: r1:ofol[3]] | ke [extra 0: r1:okees[2]] | ol [extra 0: r1:ofol[3]]
+  ytor              2  y | t | or [extra 0: r1:o]
+  qokeeody          2  qok [extra 0: r1:qokar[1]] | ee [extra 0: r1:soeos[3]] | ody [extra 0: r3:otey[1]]
