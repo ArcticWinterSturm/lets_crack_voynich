@@ -1,0 +1,64 @@
+Diagnosis of the undecidable verdicts: the Latin plant of each group of --groups (hand:i,...) at the group's F
+and at F 0 (one seed, so one key), read by its own machine and by PROBE_FAR far machines (the same ones at both
+F); the share of the plant's units that are nulls (counted where walk writes them); the ceiling: the same
+anneal on the clean stream of the true cells (no nulls, no errors, the reader perfect).
+PREDICTION (written before the numbers): if the nulls are the cause, at F 0 the true machine's held-out bits fall
+  toward the ceiling, its gain rises and it is rank 1 among the far machines in most groups, while at the group's F it
+  is not; the null share of the units is about F for nulls inside and higher for null words. If at F 0 far machines
+  still out-gain the true one, the cause is the gain itself, not the nulls.
+
+hand 1 | in1item . out1spoke | page k0 | cell one | quarters hands char input | scribe letter null inside state update q prefix_o_next marker line_first state | F 0.32
+  ceiling (clean true cells, same anneal): held 3.862 bits
+  F 0.32: null units 29.1%; true: cover 0.933 key 91% held 4.638 shuffled 4.931 gain +0.294; gain rank 2/9, held rank 9/9
+    far: 3.62/4.06/+0.44  3.87/4.00/+0.13  4.23/4.33/+0.10  4.32/4.42/+0.10  4.08/4.35/+0.27  4.49/4.73/+0.24  4.11/4.27/+0.16  4.27/4.24/-0.03   (held/shuffled/gain)
+  F 0.00: null units 0.0%; true: cover 0.903 key 100% held 4.075 shuffled 4.758 gain +0.683; gain rank 1/9, held rank 4/9
+    far: 3.74/4.04/+0.30  3.87/4.07/+0.19  4.25/4.34/+0.09  4.34/4.45/+0.11  4.04/4.31/+0.27  4.57/4.81/+0.24  4.14/4.31/+0.17  4.28/4.30/+0.02   (held/shuffled/gain)
+  296 s
+
+hand 2 | in1item . out1spoke | prevword k4 | cell beak | quarters free word input | scribe group null seamword state update q prefix_o_next marker word_first state | F 0.41
+  ceiling (clean true cells, same anneal): held 3.558 bits
+  F 0.41: null units 45.2%; true: cover 0.975 key 87% held 4.683 shuffled 4.939 gain +0.257; gain rank 3/9, held rank 8/9
+    far: 4.14/4.16/+0.01  4.52/4.77/+0.25  3.96/4.11/+0.15  3.82/4.23/+0.41  4.07/4.23/+0.15  4.44/4.50/+0.06  3.99/4.31/+0.32  9.06/9.06/+0.00   (held/shuffled/gain)
+  F 0.00: null units 0.0%; true: cover 0.957 key 100% held 3.816 shuffled 4.705 gain +0.889; gain rank 1/9, held rank 2/9
+    far: 4.07/4.12/+0.05  4.44/4.72/+0.29  3.90/4.09/+0.19  3.80/4.22/+0.42  3.96/4.16/+0.20  4.43/4.50/+0.07  3.92/4.32/+0.40  9.06/9.06/+0.00   (held/shuffled/gain)
+  398 s
+
+hand 1 | in1item . out1below | prevfirst k3 | cell beak | quarters hands line input | scribe group null word state skip q prefix_o_next marker word_first state | F 0.5
+  ceiling (clean true cells, same anneal): held 3.714 bits
+  F 0.50: null units 42.5%; true: cover 0.976 key 56% held 4.377 shuffled 4.477 gain +0.100; gain rank 9/9, held rank 8/9
+    far: 4.22/4.34/+0.13  4.13/4.30/+0.17  4.06/4.24/+0.18  3.99/4.24/+0.24  4.37/4.50/+0.13  4.03/4.30/+0.27  4.64/4.76/+0.12  4.23/4.33/+0.10   (held/shuffled/gain)
+  F 0.00: null units 0.0%; true: cover 0.988 key 71% held 3.946 shuffled 4.334 gain +0.389; gain rank 1/9, held rank 2/9
+    far: 4.24/4.31/+0.07  4.08/4.18/+0.10  4.06/4.24/+0.18  3.93/4.21/+0.28  4.31/4.46/+0.16  4.03/4.24/+0.22  4.64/4.72/+0.08  4.11/4.25/+0.14   (held/shuffled/gain)
+  236 s
+
+hand 2 | in1item . out1below | prevword k12 | cell beak | quarters none | scribe syllable null word state update q prefix_o_seam marker word_first state | F 0.5
+  ceiling (clean true cells, same anneal): held 3.782 bits
+  F 0.50: null units 49.2%; true: cover 0.985 key 28% held 4.321 shuffled 4.403 gain +0.082; gain rank 4/9, held rank 5/9
+    far: 4.45/4.54/+0.08  4.04/4.16/+0.12  9.06/9.06/+0.00  4.02/4.37/+0.35  4.32/4.39/+0.07  4.38/4.41/+0.03  4.03/4.18/+0.15  4.47/4.48/+0.01   (held/shuffled/gain)
+  F 0.00: null units 0.0%; true: cover 0.991 key 39% held 3.901 shuffled 4.139 gain +0.238; gain rank 2/9, held rank 2/9
+    far: 4.38/4.50/+0.12  3.94/4.08/+0.14  9.06/9.06/+0.00  3.76/4.26/+0.50  4.25/4.39/+0.14  4.92/4.92/+0.00  3.97/4.14/+0.17  4.46/4.50/+0.04   (held/shuffled/gain)
+  275 s
+
+hand 1 | in1item . out2arc | letter/w1+1 k10 | cell beak | quarters inscriptions word both | scribe group null seamword state skip q none marker line_first state | F 0.14
+  ceiling (clean true cells, same anneal): held 3.950 bits
+  F 0.14: null units 16.2%; true: cover 0.955 key 43% held 4.498 shuffled 4.690 gain +0.191; gain rank 1/9, held rank 7/9
+    far: 4.77/4.75/-0.01  4.31/4.31/-0.00  4.23/4.23/+0.00  4.18/4.20/+0.02  4.22/4.36/+0.14  4.33/4.46/+0.13  9.06/9.06/+0.00  4.32/4.45/+0.13   (held/shuffled/gain)
+  F 0.00: null units 0.0%; true: cover 0.959 key 40% held 4.362 shuffled 4.642 gain +0.280; gain rank 1/9, held rank 7/9
+    far: 4.77/4.76/-0.01  4.36/4.36/-0.00  4.22/4.19/-0.03  4.15/4.21/+0.06  4.29/4.29/+0.01  4.35/4.46/+0.11  9.06/9.06/+0.00  4.23/4.43/+0.19   (held/shuffled/gain)
+  210 s
+
+hand 2 | in1sign . out1below | prevword k16 | cell beak | quarters free char input | scribe word null word state skip q prefix_o_next marker word_first state | F 0.23
+  ceiling (clean true cells, same anneal): held 3.770 bits
+  F 0.23: null units 27.5%; true: cover 0.901 key 0% held 3.849 shuffled 3.964 gain +0.115; gain rank 3/9, held rank 2/9
+    far: 4.32/4.48/+0.15  4.43/4.37/-0.06  4.03/4.05/+0.02  4.04/4.21/+0.17  3.87/3.95/+0.08  3.82/3.85/+0.04  4.30/4.35/+0.05  9.06/9.06/+0.00   (held/shuffled/gain)
+  F 0.00: null units 0.0%; true: cover 0.972 key 0% held 3.786 shuffled 3.962 gain +0.176; gain rank 3/9, held rank 2/9
+    far: 4.23/4.43/+0.21  4.42/4.33/-0.09  4.09/4.09/-0.00  3.89/4.07/+0.18  3.81/3.97/+0.17  3.77/3.84/+0.07  4.29/4.35/+0.06  9.06/9.06/+0.00   (held/shuffled/gain)
+  256 s
+
+hand 1 | in1item . out1below | autokey k7 | cell beak | quarters free word input | scribe syllable null seamword state update q prefix_o_seam marker line_first state | F 0.23
+  ceiling (clean true cells, same anneal): held 3.773 bits
+  F 0.23: null units 30.8%; true: cover 0.981 key 48% held 4.137 shuffled 4.399 gain +0.262; gain rank 2/9, held rank 3/9
+    far: 4.37/4.51/+0.14  4.07/4.19/+0.12  4.34/4.49/+0.15  9.06/9.06/+0.00  3.60/3.95/+0.36  4.19/4.24/+0.06  4.51/4.58/+0.08  4.36/4.61/+0.25   (held/shuffled/gain)
+  F 0.00: null units 0.0%; true: cover 0.981 key 47% held 3.774 shuffled 4.271 gain +0.498; gain rank 1/9, held rank 2/9
+    far: 4.38/4.51/+0.13  4.02/4.15/+0.12  4.35/4.45/+0.09  9.06/9.06/+0.00  3.53/3.89/+0.36  4.17/4.22/+0.05  4.57/4.56/-0.01  4.23/4.58/+0.35   (held/shuffled/gain)
+  324 s

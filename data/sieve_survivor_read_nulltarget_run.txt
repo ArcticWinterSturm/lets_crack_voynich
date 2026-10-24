@@ -1,0 +1,10 @@
+The null target of the controller's hypothesis, tried where it can only win: Latin held-out letters as cells (a
+random injective key, lines of 20 letters), random nulls inserted at F (a null = a random letter's cell, as the
+nulls of measure 2), read by the trigram of version 1 and by the trigram with nulls (nt_*: every cell is a letter
+or a null that leaves the context and pays -log2 phi + its unigram; hard EM: Viterbi labels, the map annealed on
+the letters, NT_ROUNDS rounds from version 1's map; held-out = the mixture summed over every labelling on the odd
+lines). If the null target is the fix, its gain (shuffled minus held) stays near F 0's as F grows.
+PREDICTION (written before the numbers): the null target lowers the held-out bits under nulls but does not keep the gain.
+F 0.0: version 1 held 3.485 shuffled 4.588 gain +1.103 key 100% | null target held 3.493 shuffled 4.127 gain +0.634 phi 0.02 / 0.35 key 100%  (17 s)
+F 0.3: version 1 held 4.314 shuffled 4.770 gain +0.455 key 98% | null target held 4.094 shuffled 4.292 gain +0.198 phi 0.16 / 0.35 key 100%  (23 s)
+F 0.5: version 1 held 4.635 shuffled 4.822 gain +0.187 key 94% | null target held 4.264 shuffled 4.346 gain +0.082 phi 0.28 / 0.35 key 94%  (27 s)

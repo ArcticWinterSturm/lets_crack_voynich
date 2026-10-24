@@ -1489,6 +1489,28 @@ remotefox = "Postavit osu „abeceda zmenšená na počet buněk“ (RemoteFox 2
 agent = "Konkrétní sloučení doplnil agent (24. 10.), je to osa, ne pevná volba: abeceda se zmenší přesně na počet buněk vstupu; merge = pořadí h pryč (Alberti nemá H), q>c, g>c, f>p (jedno místo řady), b>p, d>t, m>n, l>r, o>u; drop = písmena jazyka za n nejčastějšími z textu vypadnou; výchozí skládání FOLD (k>c, x z>s, y j>i, v w>u, 19 písmen) je taky agentovo; jen vstupy pod 19 buněk, jádra se vstupem s >= 19 buňkami nechá úloha jako zástupce na."
 
 [[family]]
+id = "survdl_null"
+pattern = '^survdl_null_h'
+title = "survivor read v2 · null machines"
+description = "the null machines of survread_null again (same seeds, so the same cores and gains), now with the description length a unit of the text (dl) beside the gain: the null pool of the version 2 verdict (scripts/sieve_survivor_read.py null)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Jobs ...h<hand>_<n>of<k>: a few programs x NULL_N machines; summary --version 2 pools their dl per hand x program with the far ones."
+remotefox = "Každého slibného kandidáta prověřit čtením jiného textu, výsledek vedle nul (23. 10.)."
+agent = "Nula = náhodná jádra téhož programu s jiným čtením a jádra libovolného programu, 8 na program; přeživší proti rozložení jejich dl (z přes medián/MAD) (agent 24. 10.)."
+
+[[family]]
+id = "survdl"
+pattern = '^survdl_h'
+title = "survivor read v2 · dl a unit"
+description = "the 597 reading groups of survread again with verdict version 2: machines compared by the description length of the text a coarse unit (reading bits + skipped units), against the text's own unit trigram (surface) and 12 far machines on each plant; the hand's gain against its own plants' gain (scripts/sieve_survivor_read.py part --version 2)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Jobs ...h<hand>_<n>of<k>: a few reading groups; verdict reads / does not read / undecidable and the version 1 verdict on the same readings in sieve_survivor_read.py summary --version 2."
+remotefox = "Nasypat rukopis do stroje a koukat, co vyleze; slibné prověřit čtením jiného textu; chyby jen lokální (23. 10.)."
+agent = "Verze 1 nechala 780 jader neověřitelných: výplň měření 2 je kus náhodného písmene (stejné buňky), půlí zisk pravého stroje, vzdálený stroj má zisk z rozsekání kusů; verze 2: dl na jednotku textu (přeskočená jednotka za unigram), povrch = trigram jednotek téhož textu, 12 vzdálených strojů, zisk ruky >= 0,5 x zisk plantů téhož stroje (agent 24. 10. večer)."
+
+[[family]]
 id = "survread_null"
 pattern = '^survread_null_h'
 title = "survivor read · null machines"
