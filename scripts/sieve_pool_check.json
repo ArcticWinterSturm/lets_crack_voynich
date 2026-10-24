@@ -1,8 +1,8 @@
 {
+ "measure": 2,
  "kept": [
+  "M1",
   "M2",
-  "M3a",
-  "M3y",
   "M4",
   "M6",
   "M7",
@@ -11,15 +11,16 @@
   "M9a",
   "M11",
   "M13",
-  "M14b",
   "M15",
+  "M16",
+  "M21",
   "M27h",
   "M27x",
   "M28"
  ],
  "passed": true,
  "joint_min": 0.95,
- "readback_ok": false,
+ "readback_ok": true,
  "floor1_ok": true,
  "new_axes": {
   "autokey": true,
@@ -30,7 +31,7 @@
   "letter/w1-k": true
  },
  "bench": {
-  "joint_min_ee": 0.55,
-  "joint_min_e": 0.15
+  "joint_min_ee": 0.25,
+  "joint_min_e": 0.85
  }
 }

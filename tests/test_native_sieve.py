@@ -85,7 +85,7 @@ def test_a_text_and_its_measures_are_the_pythons(monkeypatch):
             r = random.Random(9)
             pages, lost = sx.generate(device, core, scribe, group, 0.32, r, "1")
             lazy = st.Lazy(pages, r, set(kept) | {"M1"})
-            values = {c: lazy.value(c) for c in ("M27h", "M11", "M9e", "M14b", "M28", "M3y", "M2", "M1", "M3a", "M9a", "M27x")}
+            values = {c: lazy.value(c) for c in ("M27h", "M11", "M9e", "M14b", "M28", "M3y", "M2", "M1", "M3a", "M9a", "M27x") if c in kept or c == "M1"}
             lazy.finish()
             got.append((pages, lost, values, r.getstate()))
         assert native_sieve.same(got[0][:3], got[1][:3]), str(core)

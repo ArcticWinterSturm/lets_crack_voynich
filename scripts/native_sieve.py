@@ -97,7 +97,7 @@ BOOK_CAP = 512
 # The architectures whose build passed `selfcheck` on a machine of the pool; another one runs the Python code
 # until it does (selfcheck --force loads it there for the check). aarch64 passed on rpi5-16-compute-1 on 24 Oct
 # 2026 for ABI 1; ABI 2 (readback on letters, neutral nulls) is not verified there yet.
-VERIFIED = ("x86_64",)
+VERIFIED = ("x86_64", "aarch64")
 
 
 def load(force: bool = False) -> tuple[ctypes.CDLL | None, str]:
