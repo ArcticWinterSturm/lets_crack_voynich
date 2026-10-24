@@ -14,7 +14,9 @@ Machine   the grammar of sieve_grammar.py (VSTUP . 0-2 of POHYB/UPRAVA . VYSTUP,
                     quarter automaton: with one, the automaton's quarter is control input, see below).
           output    VYSTUP ring 1-4 x (spoke, above, below as sieve_grammar; arc: the stretch of the output ring
                     exactly over the arc of the item the letter sits on after the moves, not a whole item: the
-                    exact angle under the letter). The input ring is any of 1-4 already (VSTUP).
+                    exact angle under the letter). The input ring is any of 1-4 already (VSTUP). Span
+                    (sieve_grammar, 24 Oct 2026): the output from the unit entered, its own spaces
+                    (span_programs, sieve_pool l2u / l2uo).
           quarters  a quarter automaton: none, or a graph over the four quarters of the row (quarter 1 at the top,
                     clockwise, as on the wheel): inscriptions (the eight inscriptions of the centre: every quarter
                     to every other, remotefox_analyza_kola.md "Prechodovy graf stredu"), hands (1->2,4 2->4 3->4
@@ -252,6 +254,20 @@ def programs(length: int):
                 yield sg.Program(vin, mids, vout)
 
 
+SPAN_SIDES = ("same", "other")
+
+
+def span_programs(side: str) -> list[sg.Program]:
+    """
+    The programs of length 2 with the output from the unit entered (sieve_grammar.SPAN_MODES): input by unit on ring
+    1-4; side same = the output on the input ring (RemoteFox's "from aiin on"), other = on another ring, from the
+    unit nearest to the entered unit's angle. In order: input ring, output ring, mode.
+    """
+    if side not in SPAN_SIDES:
+        raise ValueError(f"side {side!r}: one of {SPAN_SIDES}")
+    return [sg.Program((r, "unit"), (), (ring, mode)) for r in sg.RINGS for ring in sg.RINGS if (ring == r) == (side == "same") for mode in sg.SPAN_MODES]
+
+
 def program_count(length: int) -> int:
     return len(sg.RINGS) * len(sg.GRAINS) * len(sg.RINGS) * len(OUT_MODES) * len(sg.MIDS) ** (length - 2)
 
@@ -323,12 +339,22 @@ class Device(sg.Device):
         return min(d, 360 - d)
 
     def piece(self, pos: Pos, turn: int, quarter: int | None = None) -> Word | None:
-        key = (pos[0], pos[1], turn, quarter)
+        key = (*pos, turn, quarter)
         if key not in self.cache:
             self.cache[key] = self.compute(pos, turn, quarter)
         return self.cache[key]
 
+    def quarter_shift(self, p: Pos, turn: int, quarter: int) -> float:
+        """The angle the quarter automaton moves the output of item p by: to the same place of the row in `quarter`."""
+        w = self.wheel
+        r, i = p
+        outer = (w.mid[r][i] + (turn * kolo.CLICK if r >= 3 else 0.0)) % 360
+        place = self.row_place(outer)
+        return (w.mid[2][place % ROW + ROW * quarter] - w.mid[2][place]) % 360
+
     def compute(self, pos: Pos, turn: int, quarter: int | None = None) -> Word | None:
+        if self.span is not None:
+            return self.compute_span(pos, turn, None if quarter is None else lambda p: self.quarter_shift(p, turn, quarter))
         w = self.wheel
         p: Pos | None = pos
         for m in self.program.mids:

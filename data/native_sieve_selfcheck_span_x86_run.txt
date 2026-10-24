@@ -1,0 +1,16 @@
+backend: native (x86_64, lib 9cee502cbe4f); python 3.13.17, x86_64
+core 1/6 in3unit . out3bw2run | prevfirst k5 | cell one | quarters free word both: 4 texts, the readback and floors 2+3 of hand 1 (45 texts) the same
+core 2/6 in3unit . out3fw2stop | autokey k5 | cell any | quarters views char input: 4 texts, the readback and floors 2+3 of hand 2 (45 texts) the same
+core 3/6 in4unit . out4fw3run | prevfirst k12 | cell one | quarters hands line output: 4 texts, the readback and floors 2+3 of hand 3 (45 texts) the same
+core 4/6 in4unit . out4fwx | prevfirst k11 | cell any | quarters free char both: 4 texts, the readback and floors 2+3 of hand 1 (45 texts) the same
+core 5/6 in4unit . out4bwx | indicator k5 | cell beak | quarters views char both: 4 texts, the readback and floors 2+3 of hand 2 (45 texts) the same
+core 6/6 in3unit . out3bw2fit | letter/w1-k k13 | cell one | quarters inscriptions char both: 4 texts, the readback and floors 2+3 of hand 3 (45 texts) the same
+selfcheck passed: 24 texts with their measures and rng, 6 readbacks and records of floors 2+3, bit for bit; a text with every measure (the scan stops at the first failing one) 0.630 s python, 0.181 s native; measure 3: 18 texts and readbacks by lmcer (key drawn / designed, alphabet fold / merge) the same, a text and a judgement of 3 keys 2.382 s python, 0.335 s native
+backend: native (x86_64, lib 9cee502cbe4f); python 3.13.17, x86_64
+core 1/6 in4unit . out1bw3run | prevword k16 | cell one | quarters views word output: 4 texts, the readback and floors 2+3 of hand 1 (45 texts) the same
+core 2/6 in4unit . out1fw3fit | line k11 | cell one | quarters free char output: 4 texts, the readback and floors 2+3 of hand 2 (45 texts) the same
+core 3/6 in4unit . out1fw2run | prevfirst k7 | cell one | quarters views char output: 4 texts, the readback and floors 2+3 of hand 3 (45 texts) the same
+core 4/6 in3unit . out2fw1 | letter k14 | cell any | quarters views word output: 4 texts, the readback and floors 2+3 of hand 1 (45 texts) the same
+core 5/6 in4unit . out2fw2fit | letter/w1+1 k15 | cell any | quarters views line output: 4 texts, the readback and floors 2+3 of hand 2 (45 texts) the same
+core 6/6 in3unit . out2bwx | letter k9 | cell one | quarters views word both: 4 texts, the readback and floors 2+3 of hand 3 (45 texts) the same
+selfcheck passed: 24 texts with their measures and rng, 6 readbacks and records of floors 2+3, bit for bit; a text with every measure (the scan stops at the first failing one) 0.722 s python, 0.205 s native; measure 3: 18 texts and readbacks by lmcer (key drawn / designed, alphabet fold / merge) the same, a text and a judgement of 3 keys 3.221 s python, 0.248 s native

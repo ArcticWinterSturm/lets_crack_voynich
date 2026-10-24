@@ -433,7 +433,7 @@ def test_l2xd_jobs_leave_taken_shards_to_l2x_and_name_every_job_apart(tmp_path, 
     (tmp_path / "checkpoints" / "sieve_pool_l2x_cut_3of10.json").write_text('{"finished": false, "records": []}')
     (tmp_path / "inflight.txt").write_text("sieve_pool_l2x_cut_0of10 @t14\nsieve_pool_l2x_compl_4of10\n")
     monkeypatch.setattr(sieve_pool, "L2XD_SHARDS", {"cut": 10, "complement": 10})
-    monkeypatch.setattr(sieve_pool, "blind_classes", lambda: [(1, 2, True), (3, 4, False), (5, 6, False)])
+    monkeypatch.setattr(sieve_pool, "blind_classes", lambda *_: [(1, 2, True), (3, 4, False), (5, 6, False)])
     (tmp_path / "checkpoints" / "sieve_pool_l2x_cut_1of10.json").write_text('{"finished": true, "records": []}')
     lines = sieve_pool.l2xd_jobs("cut", [str(tmp_path / "inflight.txt")])
     names = [lamac_queue.job_name(x.split()) for x in lines]
@@ -494,7 +494,7 @@ def test_measure_2_records_never_merge_with_measure_1_and_its_jobs_take_nothing(
     monkeypatch.setattr(sieve_pool, "L2XD_SHARDS", {"cut": 10, "complement": 10})
     monkeypatch.setattr(sieve_pool, "SINGLES_PER_JOB", {"cut": 4, "complement": 1})
     monkeypatch.setattr(sieve_pool, "BLOCKS_PER_JOB", {"cut": 4, "complement": 1})
-    monkeypatch.setattr(sieve_pool, "blind_classes", lambda: [(1, 2, True), (3, 4, False)])
+    monkeypatch.setattr(sieve_pool, "blind_classes", lambda *_: [(1, 2, True), (3, 4, False)])
     lines = sieve_pool.l2xd_jobs("cut", [])
     names = [lamac_queue.job_name(x.split()) for x in lines]
     assert len(set(names)) == len(names) and all(n.startswith("sieve_pool_l2xd2_cut_") for n in names)

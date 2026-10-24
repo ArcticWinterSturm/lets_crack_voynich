@@ -21,6 +21,7 @@ failing) leaves LIB None and the Python code runs: the same result, slower. `BAC
 Run from data/ (the identity check on this machine: native against Python on real cores, every text and every
 record of floors 2+3 compared; in the pool by try on each architecture):
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/native_sieve.py selfcheck --cores 6
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/native_sieve.py selfcheck --cores 6 --space l2u   (and l2uo: the span spaces)
 ~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --hosts rpi5-16-compute-1 --timeout 3600 ../scripts/native_sieve.py selfcheck --cores 6 --force
 """
 
@@ -871,8 +872,9 @@ def same(a, b) -> bool:
 def selfcheck(args: argparse.Namespace) -> None:
     """
     Native against Python on this machine: for real cores (sieve_pool l2x, every cell rule, automaton and driver
-    family), texts of several scribes, languages and F compared word for word with the rng state after them, the
-    measures of Lazy in the scan order with the rng after each, and the record of floors 2+3 of one hand.
+    family; --space l2u / l2uo: the output from the unit entered), texts of several scribes, languages and F
+    compared word for word with the rng state after them, the measures of Lazy in the scan order with the rng after
+    each, and the record of floors 2+3 of one hand.
     """
     import sieve_pool as sp
     import sieve_axes as sx
@@ -887,7 +889,7 @@ def selfcheck(args: argparse.Namespace) -> None:
     print(f"backend: {module.BACKEND}; python {platform.python_version()}, {platform.machine()}", flush=True)
     if module.LIB is None:
         raise SystemExit("no native library here: nothing to compare")
-    space = sp.Space("l2x")
+    space = sp.Space(args.space)
     pick = random.Random(args.seed)
     kept = sp.kept_conditions()
     want = set(kept) | {"M1"}
@@ -983,6 +985,7 @@ def main() -> None:
     c.add_argument("--cores", type=int, default=6)
     c.add_argument("--scribes", type=int, default=4)
     c.add_argument("--seed", type=int, default=24)
+    c.add_argument("--space", default="l2x", help="the sieve_pool space whose cores to compare (l2x; l2u, l2uo: the span spaces)")
     c.add_argument("--force", action="store_true", help="load a build of an architecture not in VERIFIED (to verify it)")
     args = p.parse_args()
     selfcheck(args)

@@ -15,7 +15,7 @@ BIG, SMALL = 0, 16
 
 def jobs(monkeypatch, **kw) -> list[str]:
     monkeypatch.setattr(sieve_pool, "L2XD_SHARDS", {"cut": 10, "complement": 10})
-    monkeypatch.setattr(sieve_pool, "blind_classes", lambda: [(BIG, 2, True), (SMALL, 2, True), (BIG, 5, False)])
+    monkeypatch.setattr(sieve_pool, "blind_classes", lambda *_: [(BIG, 2, True), (SMALL, 2, True), (BIG, 5, False)])
     monkeypatch.setattr(sieve_pool, "PER_JOB_M3", {k: (4, 4) for k in sieve_pool.PER_JOB_M3})
     monkeypatch.setattr(sieve_pool, "l2xd_cost", lambda *a: None)
     return sieve_pool.l2xd_jobs("cut", [], **kw)

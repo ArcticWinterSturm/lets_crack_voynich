@@ -93,6 +93,25 @@ Alphabet  (axis, RemoteFox 24 Oct 2026: the plain alphabet shrunk to the number 
           alphabet has no H, then q>c, g>c, f>p (one place on the row), b>p, d>t, m>n, l>r, o>u), drop<n> (the
           letters of the language beyond its n commonest, counted as key_of counts them, left out of the text).
           alphabet_name fits merge / drop to a device's cells. The order of the merges and the drop are the agent's.
+Span      (axis of VYSTUP, 24 Oct 2026) the output measured from the unit the scribe entered by: out<R><mode>, mode in
+          SPAN_MODES = direction x length x end of the item: fw (the unit and the units after it) or bw (the units
+          before it and the unit, in the ring's order); 1, 2, 3 units or x (to the end, from the start, of its
+          item); at the end of the item stop (write what the item holds), run (on into the next item of the ring,
+          round the ring) or fit (write nothing: the scribe takes another item of the cell); fw1 = the unit alone,
+          end irrelevant. 15 modes. The anchor is the angle of the entered unit (UnitStream: an item's arc split
+          evenly among its units); on the input ring, unmoved, the output starts at that unit itself, on another
+          ring at the unit nearest to its angle, the turn applied across the cut 2/3, the quarter automaton's shift
+          on top (sieve_axes). Input by unit (or sign) only: a cell's positions are then (ring, item, unit), one a
+          unit, so cells of one item write different pieces. Moves carry the item and keep the unit's offset; edits
+          apply to what the span writes. Not in OUT_MODES: the programs of l2 / l2x / l2xd and their numbers stay;
+          the pool runs the span programs as spaces of their own (sieve_pool l2u: the output on the input ring,
+          60 programs; l2uo: on another ring, 180).
+          RemoteFox said (24 Oct 2026): a scribe enters the wheel by a unit (aiin in an item of ring 1) and writes
+          "from aiin on" ("napiš od aiin dál"), the output measured from the place of that unit, not the whole item.
+          The agent added (axes, not fixed choices): how many units (1, 2, 3, to the item's end), the direction (on
+          or back to it), what happens at the item's end (stop, run, fit), the output on another ring by the unit's
+          angle, the even split of an item's arc among its units, the reading order of a ring = the order of its
+          items in the data, a backward span written in the ring's order (written reversed: not built).
 Pilot     random machines (all of length 2 and a sample of length 3, a random rule, C and language each), floor 1,
           then floor 2 with the conditions that stayed, F scanned over F_GRID until one passes; the share each
           floor cuts, the conditions that cut most, the survivors by axis; a sub-sample of machines over every unit
@@ -167,6 +186,10 @@ FOLD = {"v": "u", "w": "u", "j": "i", "y": "i", "k": "c", "z": "s", "x": "s"}
 FOLD_LETTERS = 19
 MERGES = (("h", ""), ("q", "c"), ("g", "c"), ("f", "p"), ("b", "p"), ("d", "t"), ("m", "n"), ("l", "r"), ("o", "u"))
 ALPHABET_MODES = ("fold", "merge", "drop")
+SPAN_ENDS = ("stop", "run", "fit")
+SPAN_MODES = ("fw1",) + tuple(f"fw{n}{e}" for n in (2, 3) for e in SPAN_ENDS) + ("fwx",) + tuple(f"bw{n}{e}" for n in (2, 3) for e in SPAN_ENDS) + ("bwx",)
+SPAN_GRAINS = ("unit", "sign")
+SPAN = re.compile(r"(fw|bw)([123x])(stop|run|fit)?")
 SYLLABLE = re.compile(r"[^aeiou]*[aeiou]+(?:[^aeiou]+$)?")
 DRAWS = 20
 F_GRID = (0.14, 0.23, 0.32, 0.41, 0.5)
@@ -229,9 +252,19 @@ class Device:
     def __init__(self, wheel: wp.Wheel, program: Program) -> None:
         self.wheel, self.program = wheel, program
         ring, grain = program.vin
-        cells: dict[str, list[tuple[int, int]]] = {}
+        self.span = span_of(program.vout[1])
+        if self.span is not None and grain not in SPAN_GRAINS:
+            raise ValueError(f"{program}: an output from the unit entered needs an input by {' or '.join(SPAN_GRAINS)}")
+        cells: dict[str, list[tuple[int, ...]]] = {}
         for i, (text, _, _) in enumerate(wheel.rings[ring]):
             units = units_of(text)
+            if self.span is not None:
+                keys = list(enumerate(units)) if grain == "unit" else [(0, text)] if len(units) == 1 else []
+                for j, key in keys:
+                    if ring == 2 and key in ("f", "p"):
+                        key = "f|p"
+                    cells.setdefault(key, []).append((ring, i, j))
+                continue
             if grain == "item":
                 keys = [text]
             elif grain == "sign":
@@ -249,13 +282,15 @@ class Device:
             for u in units_of(text):
                 self.places.setdefault(u, round(wheel.mid[ring][i] / kolo.CLICK) % STEPS)
 
-    def piece(self, pos: tuple[int, int], turn: int) -> Word | None:
-        key = (pos[0], pos[1], turn)
+    def piece(self, pos: tuple[int, ...], turn: int) -> Word | None:
+        key = (*pos, turn)
         if key not in self.cache:
             self.cache[key] = self.compute(pos, turn)
         return self.cache[key]
 
-    def compute(self, pos: tuple[int, int], turn: int) -> Word | None:
+    def compute(self, pos: tuple[int, ...], turn: int) -> Word | None:
+        if self.span is not None:
+            return self.compute_span(pos, turn)
         w = self.wheel
         p: tuple[int, int] | None = pos
         for m in self.program.mids:
@@ -278,6 +313,47 @@ class Device:
         if not text:
             return None
         units = units_of(text)
+        for m in self.program.mids:
+            if m not in wp.MOVES:
+                units = edit(units, m, w, out, turn)
+                if not units:
+                    return None
+        return units
+
+    def compute_span(self, pos: tuple[int, int, int], turn: int, quarter_shift=None) -> Word | None:
+        """
+        The output measured from the unit entered (Span): the anchor is the angle of unit j of the input item; the
+        moves carry the item and keep the unit's offset from the item's middle; crossing the cut 2/3 applies the
+        turn (as compute); quarter_shift(item) is the angle the quarter automaton moves the output by (sieve_axes).
+        On the input ring, unmoved and unshifted, the output starts at the entered unit itself; else at the unit of
+        the output ring nearest to the anchor. The edits apply to what the span writes.
+        """
+        w = self.wheel
+        r, i, j = pos
+        offset = unit_stream(w, r).angle_of(i, j) - w.mid[r][i]
+        p: tuple[int, int] | None = (r, i)
+        for m in self.program.mids:
+            if m in wp.MOVES:
+                p = w.move(p, m, turn)
+                if p is None:
+                    return None
+        ring, mode = self.program.vout
+        r2, i2 = p
+        shift = quarter_shift(p) if quarter_shift is not None else 0.0
+        frame = 0.0
+        if r2 <= 2 < ring:
+            frame = -turn * kolo.CLICK
+        elif ring <= 2 < r2:
+            frame = turn * kolo.CLICK
+        stream = unit_stream(w, ring)
+        if ring == r and p == (r, i) and not shift:
+            k = stream.at[i, j]
+        else:
+            k = stream.nearest((w.mid[r2][i2] + offset + frame + shift) % 360)
+        units = stream.take(k, mode)
+        if not units:
+            return None
+        out = (ring, stream.item[k])
         for m in self.program.mids:
             if m not in wp.MOVES:
                 units = edit(units, m, w, out, turn)
@@ -317,6 +393,78 @@ def units_of(text: str) -> Word:
     if text not in _UNITS:
         _UNITS[text] = st.canonical_units(text, BENCH)
     return _UNITS[text]
+
+
+def span_of(mode: str) -> tuple[str, int | None, str] | None:
+    """'fw2run' -> ('fw', 2, 'run'); 'bwx' -> ('bw', None, 'stop'); an output mode that is not a span -> None."""
+    m = SPAN.fullmatch(mode)
+    if m is None:
+        return None
+    direction, n, end = m.groups()
+    return direction, None if n == "x" else int(n), end or "stop"
+
+
+class UnitStream:
+    """
+    The units of one ring in the ring's order (the order of its items, each read left to right), with the item and
+    the angle of every unit: the item's arc split evenly among its units (glyph widths are not in the data). Under
+    the bench reading in force (units_of).
+    """
+
+    def __init__(self, wheel: wp.Wheel, ring: int) -> None:
+        self.units: list[str] = []
+        self.item: list[int] = []
+        self.angle: list[float] = []
+        self.lo: list[int] = []
+        self.hi: list[int] = []
+        self.at: dict[tuple[int, int], int] = {}
+        for i, (text, s, e) in enumerate(wheel.rings[ring]):
+            units = units_of(text)
+            start, arc = len(self.units), (e - s) % 360
+            for j, u in enumerate(units):
+                self.at[i, j] = len(self.units)
+                self.units.append(u)
+                self.item.append(i)
+                self.angle.append((s + arc * (j + 0.5) / len(units)) % 360)
+                self.lo.append(start)
+                self.hi.append(start + len(units))
+        self.near: dict[float, int] = {}
+
+    def angle_of(self, i: int, j: int) -> float:
+        return self.angle[self.at[i, j]]
+
+    def nearest(self, angle: float) -> int:
+        key = round(angle, 9)
+        if key not in self.near:
+            self.near[key] = min(range(len(self.units)), key=lambda k: min((angle - self.angle[k]) % 360, (self.angle[k] - angle) % 360))
+        return self.near[key]
+
+    def take(self, k: int, mode: str) -> Word | None:
+        """
+        From unit k: forward (fw) the unit and the ones after it, backward (bw) the ones before it and the unit, in
+        the ring's order; n units, or x = to the end (from the start) of its item. At the item's end: stop writes
+        what the item holds, run goes on into the next item of the ring (round the ring), fit writes nothing when
+        the item holds fewer than n (the scribe takes another item of the cell).
+        """
+        direction, n, end = span_of(mode)
+        lo, hi = self.lo[k], self.hi[k]
+        if n is None:
+            return tuple(self.units[k:hi]) if direction == "fw" else tuple(self.units[lo : k + 1])
+        if end == "run":
+            first = k if direction == "fw" else k - n + 1
+            return tuple(self.units[(first + t) % len(self.units)] for t in range(n))
+        got = self.units[k : min(hi, k + n)] if direction == "fw" else self.units[max(lo, k - n + 1) : k + 1]
+        if len(got) < n and end == "fit":
+            return None
+        return tuple(got)
+
+
+def unit_stream(wheel: wp.Wheel, ring: int) -> UnitStream:
+    streams = wheel.__dict__.setdefault("_unit_streams", {})
+    key = (BENCH, ring)
+    if key not in streams:
+        streams[key] = UnitStream(wheel, ring)
+    return streams[key]
 
 
 @contextlib.contextmanager
