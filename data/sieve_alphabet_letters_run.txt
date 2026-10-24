@@ -1,0 +1,132 @@
+Letters of the plain text per language and alphabet; cells per input of the grammar.
+  latin       fold 19: i 11.5 e 10.6 u 8.9 a 8.7 s 8.4 t 8.3 r 6.8 o 5.7 n 5.7 m 5.2 c 4.8 l 3.8 d 3.4 p 2.9 b 1.4 g 1.3 q 1.2 f 1.1 h 0.7
+    merge10  10 letters aceinprstu  letters left out 0.7 %, words 56431 of 56433
+    merge12  12 letters aceilnoprstu  letters left out 0.7 %, words 56431 of 56433
+    merge15  15 letters abcdeilmnoprstu  letters left out 0.7 %, words 56431 of 56433
+    merge16  16 letters abcdefilmnoprstu  letters left out 0.7 %, words 56431 of 56433
+    merge17  17 letters abcdefgilmnoprstu  letters left out 0.7 %, words 56431 of 56433
+    merge18  18 letters abcdefgilmnopqrstu  letters left out 0.7 %, words 56431 of 56433
+    drop10   10 letters aeimnorstu  letters left out 20.4 %, words 56312 of 56433
+    drop12   12 letters aceilmnorstu  letters left out 11.9 %, words 56317 of 56433
+    drop15   15 letters abcdeilmnoprstu  letters left out 4.3 %, words 56426 of 56433
+    drop16   16 letters abcdegilmnoprstu  letters left out 3.0 %, words 56428 of 56433
+    drop17   17 letters abcdefgilmnoprstu  letters left out 1.9 %, words 56430 of 56433
+    drop18   18 letters abcdefgilmnopqrstu  letters left out 0.7 %, words 56431 of 56433
+  castilian   fold 19: e 14.0 a 11.8 o 9.9 s 9.4 n 7.4 r 6.9 i 6.0 u 5.8 l 5.6 d 5.2 t 4.1 c 3.5 m 2.5 p 2.4 q 1.7 g 1.1 b 1.1 f 1.0 h 0.6
+    merge10  10 letters aceinprstu  letters left out 0.6 %, words 68841 of 68841
+    merge12  12 letters aceilnoprstu  letters left out 0.6 %, words 68841 of 68841
+    merge15  15 letters abcdeilmnoprstu  letters left out 0.6 %, words 68841 of 68841
+    merge16  16 letters abcdefilmnoprstu  letters left out 0.6 %, words 68841 of 68841
+    merge17  17 letters abcdefgilmnoprstu  letters left out 0.6 %, words 68841 of 68841
+    merge18  18 letters abcdefgilmnopqrstu  letters left out 0.6 %, words 68841 of 68841
+    drop10   10 letters adeilnorsu  letters left out 17.9 %, words 68838 of 68841
+    drop12   12 letters acdeilnorstu  letters left out 10.4 %, words 68839 of 68841
+    drop15   15 letters acdeilmnopqrstu  letters left out 3.8 %, words 68841 of 68841
+    drop16   16 letters acdegilmnopqrstu  letters left out 2.6 %, words 68841 of 68841
+    drop17   17 letters abcdegilmnopqrstu  letters left out 1.5 %, words 68841 of 68841
+    drop18   18 letters abcdefgilmnopqrstu  letters left out 0.6 %, words 68841 of 68841
+  enhg        fold 19: e 13.3 s 9.2 n 9.2 i 8.9 u 7.6 a 6.9 r 6.5 d 6.2 t 6.1 h 4.8 c 4.6 l 3.7 o 3.3 g 2.9 m 2.7 b 1.8 f 1.2 p 1.0 q 0.1
+    merge10  10 letters aceinprstu  letters left out 4.8 %, words 72089 of 72123
+    merge12  12 letters aceilnoprstu  letters left out 4.8 %, words 72089 of 72123
+    merge15  15 letters abcdeilmnoprstu  letters left out 4.8 %, words 72089 of 72123
+    merge16  16 letters abcdefilmnoprstu  letters left out 4.8 %, words 72089 of 72123
+    merge17  17 letters abcdefgilmnoprstu  letters left out 4.8 %, words 72089 of 72123
+    merge18  18 letters abcdefgilmnopqrstu  letters left out 4.8 %, words 72089 of 72123
+    drop10   10 letters adehinrstu  letters left out 21.3 %, words 71245 of 72123
+    drop12   12 letters acdehilnrstu  letters left out 13.0 %, words 71512 of 72123
+    drop15   15 letters acdeghilmnorstu  letters left out 4.0 %, words 72032 of 72123
+    drop16   16 letters abcdeghilmnorstu  letters left out 2.2 %, words 72045 of 72123
+    drop17   17 letters abcdeghilmnoprstu  letters left out 1.2 %, words 72060 of 72123
+    drop18   18 letters abcdefghilmnoprstu  letters left out 0.1 %, words 72070 of 72123
+  frm         fold 19: e 17.5 s 9.0 u 8.7 i 8.3 t 7.5 a 7.2 n 6.9 r 6.2 o 6.0 l 5.6 d 3.2 m 3.0 c 2.9 p 2.4 q 1.5 f 1.2 g 1.1 b 1.0 h 0.8
+    merge10  10 letters aceinprstu  letters left out 0.8 %, words 75860 of 75860
+    merge12  12 letters aceilnoprstu  letters left out 0.8 %, words 75860 of 75860
+    merge15  15 letters abcdeilmnoprstu  letters left out 0.8 %, words 75860 of 75860
+    merge16  16 letters abcdefilmnoprstu  letters left out 0.8 %, words 75860 of 75860
+    merge17  17 letters abcdefgilmnoprstu  letters left out 0.8 %, words 75860 of 75860
+    merge18  18 letters abcdefgilmnopqrstu  letters left out 0.8 %, words 75860 of 75860
+    drop10   10 letters aeilnorstu  letters left out 17.2 %, words 74959 of 75860
+    drop12   12 letters adeilmnorstu  letters left out 10.9 %, words 75737 of 75860
+    drop15   15 letters acdeilmnopqrstu  letters left out 4.2 %, words 75860 of 75860
+    drop16   16 letters acdefilmnopqrstu  letters left out 3.0 %, words 75860 of 75860
+    drop17   17 letters acdefgilmnopqrstu  letters left out 1.9 %, words 75860 of 75860
+    drop18   18 letters abcdefgilmnopqrstu  letters left out 0.8 %, words 75860 of 75860
+  italianmed  fold 19: e 13.4 a 11.0 i 9.9 o 9.8 l 6.6 n 6.5 s 5.9 t 5.8 r 5.6 c 5.3 u 4.9 d 3.8 m 2.8 p 2.7 g 1.8 f 1.2 h 1.2 b 1.0 q 0.8
+    merge10  10 letters aceinprstu  letters left out 1.2 %, words 69541 of 69543
+    merge12  12 letters aceilnoprstu  letters left out 1.2 %, words 69541 of 69543
+    merge15  15 letters abcdeilmnoprstu  letters left out 1.2 %, words 69541 of 69543
+    merge16  16 letters abcdefilmnoprstu  letters left out 1.2 %, words 69541 of 69543
+    merge17  17 letters abcdefgilmnoprstu  letters left out 1.2 %, words 69541 of 69543
+    merge18  18 letters abcdefgilmnopqrstu  letters left out 1.2 %, words 69541 of 69543
+    drop10   10 letters aceilnorst  letters left out 20.2 %, words 68940 of 69543
+    drop12   12 letters acdeilnorstu  letters left out 11.5 %, words 69425 of 69543
+    drop15   15 letters acdegilmnoprstu  letters left out 4.2 %, words 69453 of 69543
+    drop16   16 letters acdefgilmnoprstu  letters left out 2.9 %, words 69507 of 69543
+    drop17   17 letters acdefgilmnopqrstu  letters left out 2.1 %, words 69525 of 69543
+    drop18   18 letters acdefghilmnopqrstu  letters left out 1.0 %, words 69527 of 69543
+  me          fold 19: e 12.2 i 10.0 a 9.8 n 7.2 t 7.1 s 7.0 o 7.0 u 6.8 r 5.6 d 5.5 h 5.5 m 3.4 c 2.7 f 2.6 l 2.6 g 1.7 p 1.6 b 1.4 q 0.1
+    merge10  10 letters aceinprstu  letters left out 5.5 %, words 75888 of 75892
+    merge12  12 letters aceilnoprstu  letters left out 5.5 %, words 75888 of 75892
+    merge15  15 letters abcdeilmnoprstu  letters left out 5.5 %, words 75888 of 75892
+    merge16  16 letters abcdefilmnoprstu  letters left out 5.5 %, words 75888 of 75892
+    merge17  17 letters abcdefgilmnoprstu  letters left out 5.5 %, words 75888 of 75892
+    merge18  18 letters abcdefgilmnopqrstu  letters left out 5.5 %, words 75888 of 75892
+    drop10   10 letters aehinorstu  letters left out 21.6 %, words 75718 of 75892
+    drop12   12 letters adehimnorstu  letters left out 12.7 %, words 75748 of 75892
+    drop15   15 letters acdefhilmnorstu  letters left out 4.8 %, words 75883 of 75892
+    drop16   16 letters acdefghilmnorstu  letters left out 3.1 %, words 75887 of 75892
+    drop17   17 letters abcdefghilmnorstu  letters left out 1.7 %, words 75890 of 75892
+    drop18   18 letters abcdefghilmnoprstu  letters left out 0.1 %, words 75892 of 75892
+  mhg         fold 19: e 15.7 n 11.0 i 9.2 s 9.0 u 8.0 t 6.3 d 6.2 a 5.7 r 5.4 h 4.7 l 3.7 c 2.9 o 2.9 g 2.9 m 2.8 b 2.1 f 0.8 p 0.6 q 0.0
+    merge10  10 letters aceinprstu  letters left out 4.7 %, words 73510 of 73526
+    merge12  12 letters aceilnoprstu  letters left out 4.7 %, words 73510 of 73526
+    merge15  15 letters abcdeilmnoprstu  letters left out 4.7 %, words 73510 of 73526
+    merge16  16 letters abcdefilmnoprstu  letters left out 4.7 %, words 73510 of 73526
+    merge17  17 letters abcdefgilmnoprstu  letters left out 4.7 %, words 73510 of 73526
+    merge18  18 letters abcdefgilmnopqrstu  letters left out 4.7 %, words 73510 of 73526
+    drop10   10 letters adehinrstu  letters left out 18.8 %, words 73106 of 73526
+    drop12   12 letters adehilnorstu  letters left out 12.1 %, words 73407 of 73526
+    drop15   15 letters acdeghilmnorstu  letters left out 3.5 %, words 73517 of 73526
+    drop16   16 letters abcdeghilmnorstu  letters left out 1.4 %, words 73522 of 73526
+    drop17   17 letters abcdefghilmnorstu  letters left out 0.6 %, words 73522 of 73526
+    drop18   18 letters abcdefghilmnoprstu  letters left out 0.0 %, words 73523 of 73526
+  occitan     fold 19: e 13.3 a 12.5 s 10.7 n 7.3 o 7.2 i 7.2 r 6.7 u 6.1 l 5.8 t 5.1 d 3.2 m 3.2 c 3.0 p 2.5 q 1.7 g 1.4 b 1.3 f 1.1 h 0.7
+    merge10  10 letters aceinprstu  letters left out 0.7 %, words 79089 of 79089
+    merge12  12 letters aceilnoprstu  letters left out 0.7 %, words 79089 of 79089
+    merge15  15 letters abcdeilmnoprstu  letters left out 0.7 %, words 79089 of 79089
+    merge16  16 letters abcdefilmnoprstu  letters left out 0.7 %, words 79089 of 79089
+    merge17  17 letters abcdefgilmnoprstu  letters left out 0.7 %, words 79089 of 79089
+    merge18  18 letters abcdefgilmnopqrstu  letters left out 0.7 %, words 79089 of 79089
+    drop10   10 letters aeilnorstu  letters left out 18.0 %, words 78266 of 79089
+    drop12   12 letters adeilmnorstu  letters left out 11.6 %, words 78933 of 79089
+    drop15   15 letters abcdeilmnoprstu  letters left out 4.8 %, words 79077 of 79089
+    drop16   16 letters abcdeilmnopqrstu  letters left out 3.2 %, words 79080 of 79089
+    drop17   17 letters abcdegilmnopqrstu  letters left out 1.8 %, words 79085 of 79089
+    drop18   18 letters abcdefgilmnopqrstu  letters left out 0.7 %, words 79089 of 79089
+  oldczech    fold 19: i 12.7 e 11.8 s 9.6 a 8.7 o 8.1 u 7.9 c 6.2 t 6.2 n 5.8 l 4.0 r 3.9 d 3.6 m 3.3 p 3.0 h 2.8 b 2.3 f 0.1 g 0.0 q 0.0
+    merge10  10 letters aceinprstu  letters left out 2.8 %, words 68850 of 68850
+    merge12  12 letters aceilnoprstu  letters left out 2.8 %, words 68850 of 68850
+    merge15  15 letters abcdeilmnoprstu  letters left out 2.8 %, words 68850 of 68850
+    merge16  16 letters abcdefilmnoprstu  letters left out 2.8 %, words 68850 of 68850
+    merge17  17 letters abcdefgilmnoprstu  letters left out 2.8 %, words 68850 of 68850
+    merge18  18 letters abcdefgilmnopqrstu  letters left out 2.8 %, words 68850 of 68850
+    drop10   10 letters aceinorstu  letters left out 19.1 %, words 68833 of 68850
+    drop12   12 letters acdeilnorstu  letters left out 11.5 %, words 68844 of 68850
+    drop15   15 letters acdehilmnoprstu  letters left out 2.4 %, words 68845 of 68850
+    drop16   16 letters abcdehilmnoprstu  letters left out 0.1 %, words 68848 of 68850
+    drop17   17 letters abcdefhilmnoprstu  letters left out 0.0 %, words 68849 of 68850
+    drop18   18 letters abcdefghilmnoprstu  letters left out 0.0 %, words 68850 of 68850
+
+  cells per input (sieve_grammar.Device; ring 2 f|p one cell):
+   in1item   43
+   in1sign   12  < 19 letters: merge/drop 12
+   in1unit   20
+   in2item   16  < 19 letters: merge/drop 16
+   in2sign   15  < 19 letters: merge/drop 15
+   in2unit   16  < 19 letters: merge/drop 16
+   in3item   29
+   in3sign   10  < 19 letters: merge/drop 10
+   in3unit   16  < 19 letters: merge/drop 16
+   in4item   22
+   in4sign   17  < 19 letters: merge/drop 17
+   in4unit   18  < 19 letters: merge/drop 18

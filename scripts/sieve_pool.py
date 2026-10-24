@@ -59,6 +59,13 @@ Summary   (summary) the records of the shards (checkpoints or RESULT lines): the
           passing settings, the cores that survive for several hands; survivors to sieve_pool_survivors.txt.
           A record made under another MARK_ONLY is left out of the hands it concerns (redo-jobs lists their jobs).
 
+Alphabet  (--alphabet merge / drop, RemoteFox 24 Oct 2026: the plain alphabet shrunk to the number of cells; the merges
+          are the agent's, sieve_grammar Alphabet) run --space l2xd with every core in the alphabet fitted to its
+          input's cells; a core whose input has >= 19 cells (FOLD_LETTERS) is left as an "na" placeholder (the
+          alphabet would be fold itself). Records carry "ab" (merge16 ...), their core the "alphabet" part; records of
+          one alphabet mode never merge with another (load_records alphabet=). Jobs: l2xd-jobs --alphabet (every l2x
+          shard, the class units of inputs under 19 cells only, no class that fails floor 1: it fails it in any alphabet).
+
 What RemoteFox said vs what the agent added: sieve_axes.py docstring; here the agent chose SCRIBES_PER_CORE (a
 lower bound on survival: a core with an untried passing scribe is counted as cut), POWER, the order of floors.
 
@@ -82,6 +89,7 @@ import math
 import time
 import random
 import argparse
+import dataclasses
 import statistics
 from pathlib import Path
 from collections import Counter, defaultdict
@@ -241,6 +249,8 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
     if memo is not None:
         out["rs"] = "split"
     device = device_of(core.program)
+    if core.alphabet != "fold":
+        out["ab"] = sg.alphabet_name(core.alphabet, len(device.cells))
     out["f1"] = floor1_of(core)
     if out["f1"]:
         out["sec"] = round(time.time() - t0, 2)
@@ -551,10 +561,25 @@ def expand(r: dict):
     n = len(r["m"])
     for j, vid in enumerate(r["m"]):
         index = space.index_of(prog, r["a"] + j, auto)
-        out = {"i": index, "core": str(space.core_at(index)), **r["v"][vid], "si": r["si"], "rs": "split", "sec": r["sec"] / n}
+        core = space.core_at(index) if "al" not in r else dataclasses.replace(space.core_at(index), alphabet=r["al"])
+        out = {"i": index, "core": str(core), **r["v"][vid], "si": r["si"], "rs": "split", "sec": r["sec"] / n}
         if "rb" in out:
             out["rb_sec"] = r["rb_sec"] / n
         yield out
+
+
+def alphabet_applies(program: sg.Program, alphabet: str) -> bool:
+    """A shrunk alphabet changes the machine only when the input has fewer cells than the folded letters."""
+    return alphabet == "fold" or len(device_of(program).cells) < sg.FOLD_LETTERS
+
+
+def with_alphabet(core: sx.Core, alphabet: str) -> sx.Core:
+    return core if alphabet == "fold" else dataclasses.replace(core, alphabet=alphabet)
+
+
+def alphabet_mode(r: dict) -> str:
+    """The alphabet mode of a record: fold, merge or drop ("ab" merge16 -> merge)."""
+    return r.get("ab", "fold").rstrip("0123456789")
 
 
 def run_l2xd(args: argparse.Namespace) -> None:
@@ -571,12 +596,14 @@ def run_l2xd(args: argparse.Namespace) -> None:
     space = space_of("l2xd")
     what = {"l2x_shards": args.l2x_shards, "shards": args.shards} if args.l2x_shards else {"units": args.units}
     name = status_name(args) or "sieve_pool_l2xd"
-    state = {"space": "l2xd", **what, "kept": kept, "mark_only": mark_only(kept), "readback": args.readback, "measure": sx.MEASURE, "records": [], "finished": False}
+    alphabet = getattr(args, "alphabet", "fold")
+    state = {"space": "l2xd", **what, "kept": kept, "mark_only": mark_only(kept), "readback": args.readback, "measure": sx.MEASURE, **({"alphabet": alphabet} if alphabet != "fold" else {}), "records": [], "finished": False}
+    defaults = {"measure": 1, "alphabet": "fold"}
     if args.checkpoint:
         lamac.pull_checkpoint(args.checkpoint)
         if args.checkpoint.exists():
             old = json.loads(args.checkpoint.read_text())
-            if all(old.get(k, 1 if k == "measure" else None) == state[k] for k in (*what, "mark_only", "readback", "measure")):
+            if all(old.get(k, defaults.get(k)) == state.get(k, defaults.get(k)) for k in (*what, "mark_only", "readback", "measure", "alphabet")):
                 state = old
             else:
                 print(f"checkpoint made for other work or under another mark-only: {len(old['records'])} records dropped", flush=True)
@@ -604,14 +631,16 @@ def run_l2xd(args: argparse.Namespace) -> None:
             stop(progress)
             index, core = space.core(position)
             twin = twin_index(space, index)
-            if twin is not None:
+            if not alphabet_applies(core.program, alphabet):
+                rec = {"i": index, "na": 1}
+            elif twin is not None:
                 rec = {"i": index, "tw": twin}
             elif blind(core):
                 rec = {"i": index, "blind": 1}
             else:
-                rec = evaluate(index, core, kept, readback=args.readback)
+                rec = evaluate(index, with_alphabet(core, alphabet), kept, readback=args.readback)
             records.append(rec)
-            if "blind" not in rec and "tw" not in rec:
+            if "blind" not in rec and "tw" not in rec and "na" not in rec:
                 print("RESULT " + json.dumps(rec), flush=True)
             progress.done += 1
             keep(progress)
@@ -622,6 +651,8 @@ def run_l2xd(args: argparse.Namespace) -> None:
         print(f"space l2xd: {len(units)} class units, {total} cores, {done} done; kept {', '.join(kept)}", flush=True)
         progress = Progress(name, total, done)
         for u, (prog, auto, lo, hi) in enumerate(units):
+            if not alphabet_applies(sx.program_at(prog, (2,)), alphabet):
+                raise SystemExit(f"class unit {prog}.{auto}: its input has >= {sg.FOLD_LETTERS} cells, the alphabet {alphabet} is fold there")
             seed_index = space.index_of(prog, 0, auto)
             twin = twin_index(space, seed_index)
             if u == len(records) and twin is not None:
@@ -629,7 +660,7 @@ def run_l2xd(args: argparse.Namespace) -> None:
                 progress.done += hi - lo
                 keep(progress)
             if u == len(records):
-                records.append({"cls": [prog, auto], "a": lo, "si": seed_index, "v": [], "m": [], "sec": 0.0, "rb_sec": 0.0})
+                records.append({"cls": [prog, auto], "a": lo, "si": seed_index, "v": [], "m": [], "sec": 0.0, "rb_sec": 0.0, **({"al": alphabet} if alphabet != "fold" else {})})
             rec = records[u]
             if "tw" in rec:
                 continue
@@ -642,7 +673,7 @@ def run_l2xd(args: argparse.Namespace) -> None:
                 core = space.core_at(index)
                 if not blind(core):
                     raise SystemExit(f"class unit {prog}.{auto}: {core} is not rule-blind, a class runs only rule-blind cores")
-                class_add(rec, evaluate(index, core, kept, readback=args.readback, seed_index=seed_index, memo=memo))
+                class_add(rec, evaluate(index, with_alphabet(core, alphabet), kept, readback=args.readback, seed_index=seed_index, memo=memo))
                 progress.done += 1
                 keep(progress)
             print("RESULT " + json.dumps(rec, separators=(",", ":")), flush=True)
@@ -738,7 +769,7 @@ def report(records: list[dict]) -> None:
 
 
 def summary(args: argparse.Namespace) -> None:
-    records = load_records(args.files)
+    records = load_records(args.files, alphabet=getattr(args, "alphabet", "fold"))
     print("SUMMARY of the sieve pool: survivors per hand and axis value (share of all cores of the value that survive")
     print("every floor for the hand; n = cores with the value). A lower bound: SCRIBES_PER_CORE scribe settings a core.")
     report(records)
@@ -777,7 +808,7 @@ def summary(args: argparse.Namespace) -> None:
     print(f"\n  survivors without readback (any hand) listed in {SURVIVORS} with the readback mark: {len(kept_rows)}")
 
 
-def load_records(files: list[str], measure: int | None = None) -> list[dict]:
+def load_records(files: list[str], measure: int | None = None, alphabet: str = "fold") -> list[dict]:
     """
     One record a core from the checkpoints or RESULT lines; a cut run and its complement are merged: the record where
     floors 2+3 ran wins, a complement's "in_cut" placeholder never does, one under today's MARK_ONLY beats a stale one.
@@ -785,7 +816,8 @@ def load_records(files: list[str], measure: int | None = None) -> list[dict]:
     index, so a core run by both is one record. A twin placeholder (twin_program: the core writes what the core "tw"
     writes) takes, when the core has no record of its own, the record of its twin under its own index and core, with
     "tw" and no time (it cost nothing); without the twin's record it counts as not run. Only the records of the
-    measurement `measure` (sieve_axes.MEASURE; a record without "mv" is of measure 1): measures never merge.
+    measurement `measure` (sieve_axes.MEASURE; a record without "mv" is of measure 1): measures never merge; and only
+    those of the alphabet mode `alphabet` (alphabet_mode; an "na" placeholder is nothing).
     """
     measure = sx.MEASURE if measure is None else measure
     best: dict[int, dict] = {}
@@ -797,7 +829,7 @@ def load_records(files: list[str], measure: int | None = None) -> list[dict]:
         else:
             recs = (json.loads(line[7:]) for line in path.read_text().splitlines() if line.startswith("RESULT "))
         for r in (x for rec in recs for x in expand(rec)):
-            if "tw" not in r and r.get("mv", 1) != measure:
+            if r.get("na") or ("tw" not in r and (r.get("mv", 1) != measure or alphabet_mode(r) != alphabet)):
                 continue
             if "tw" in r:
                 twins[r["i"]] = r["tw"]
@@ -888,18 +920,20 @@ def blind_classes() -> list[tuple[int, int, bool]]:
     return out
 
 
-def l2xd_jobs(readback: str, files: list[str]) -> list[str]:
+def l2xd_jobs(readback: str, files: list[str], alphabet: str = "fold") -> list[str]:
     """
     The jobs of l2xd for a readback mode, in place of the l2x jobs not taken: the seeing cores of every untaken
     l2x shard (SINGLES_PER_JOB shards a job) and every rule-blind class (BLOCKS_PER_JOB rule blocks a job, shuffled,
     when it passes floor 1, FLOOR1_CLASSES_PER_JOB whole classes a job when it does not), interleaved evenly. Members
     of a class in a taken shard run again (a second record of the core; load_records keeps one). Under a measure
     above 1 the family is named after it (sieve_pool_l2xd2_...) and nothing is taken: every result of measure 1
-    is measured again. The cost, from the finished l2x cut checkpoints (measure 1), goes to stderr.
+    is measured again. The cost, from the finished l2x cut checkpoints (measure 1), goes to stderr. A shrunk alphabet
+    (--alphabet merge / drop) names the family sieve_pool_l2xd<measure><alphabet>_ and keeps only the class units
+    of programs whose input has fewer cells than FOLD_LETTERS, no floor-1 classes, no cost model.
     """
     n = L2XD_SHARDS[readback]
-    head = f"sieve_pool: run --space l2xd --readback {readback}"
-    tag = f"sieve_pool_l2xd{sx.MEASURE if sx.MEASURE > 1 else ''}_{JOB_TAG[readback]}"
+    head = f"sieve_pool: run --space l2xd --readback {readback}" + ("" if alphabet == "fold" else f" --alphabet {alphabet}")
+    tag = f"sieve_pool_l2xd{sx.MEASURE if sx.MEASURE > 1 else ''}{'' if alphabet == 'fold' else alphabet}_{JOB_TAG[readback]}"
     taken = taken_shards(readback, files) if sx.MEASURE == 1 else set()
     left = [s for s in range(n) if s not in taken]
     per = SINGLES_PER_JOB[readback]
@@ -909,7 +943,7 @@ def l2xd_jobs(readback: str, files: list[str]) -> list[str]:
     blocks = rule_blocks()
     space = space_of("l2xd")
     twins = {(p, a) for p, a, f1 in classes if f1 and twin_index(space, space.index_of(p, 0, a)) is not None}
-    units = [(p, a, lo, hi) for p, a, f1 in classes if f1 and (p, a) not in twins for lo, hi in blocks]
+    units = [(p, a, lo, hi) for p, a, f1 in classes if f1 and (p, a) not in twins and alphabet_applies(sx.program_at(p, (2,)), alphabet) for lo, hi in blocks]
     per_block = BLOCKS_PER_JOB[readback]
     if per_block == 1:
         class_lines = [f"{head} --units {p}.{a}.{lo}.{hi} --job {tag}c{p}_{a}_{lo}" for p, a, lo, hi in units]
@@ -921,14 +955,15 @@ def l2xd_jobs(readback: str, files: list[str]) -> list[str]:
             p, a, lo, _ = part[0]
             class_lines.append(f"{head} --units {','.join(f'{x}.{y}.{l}.{h}' for x, y, l, h in part)} --job {tag}c{p}_{a}_{lo}n{len(part)}")
     print(f"{readback}: {len(twins)} rule-blind classes passing floor 1 are twins of another (twin_program), left out: {len(twins) * len(blocks)} jobs; the cost below still counts them", file=sys.stderr)
-    cut1 = [(p, a) for p, a, f1 in classes if not f1]
+    cut1 = [(p, a) for p, a, f1 in classes if not f1] if alphabet == "fold" else []
     rules = len(space_of("l2xd").rules)
     for j in range(0, len(cut1), FLOOR1_CLASSES_PER_JOB):
         part = cut1[j : j + FLOOR1_CLASSES_PER_JOB]
         class_lines.append(f"{head} --units {','.join(f'{p}.{a}.0.{rules}' for p, a in part)} --job {tag}f{part[0][0]}_{part[0][1]}n{len(part)}")
     random.Random(SEED).shuffle(class_lines)
     lines = interleave(single_lines, class_lines)
-    l2xd_cost(readback, n, len(taken), len(single_lines), classes, blocks, len(class_lines))
+    if alphabet == "fold":
+        l2xd_cost(readback, n, len(taken), len(single_lines), classes, blocks, len(class_lines))
     return lines
 
 
@@ -1445,6 +1480,7 @@ def main() -> None:
     p.add_argument("--checkpoint", type=Path, default=None)
     p.add_argument("--l2x-shards", default=None, help="run --space l2xd: the l2x shards (of --shards) whose seeing cores to run")
     p.add_argument("--units", default=None, help="run --space l2xd: rule-blind class units p.a.lo.hi,...")
+    p.add_argument("--alphabet", default="fold", choices=sg.ALPHABET_MODES, help="run --space l2xd, summary: the plain alphabet (sieve_grammar Alphabet), fitted to the input's cells")
     p.add_argument("files", nargs="*")
     a = p.parse_args()
     if a.what == "check":
@@ -1466,7 +1502,7 @@ def main() -> None:
     elif a.what == "run":
         run(a)
     elif a.what == "l2xd-jobs":
-        for line in l2xd_jobs(a.readback, a.files):
+        for line in l2xd_jobs(a.readback, a.files, a.alphabet):
             print(line)
     elif a.what == "skip-pilot":
         skip_pilot_part(a)

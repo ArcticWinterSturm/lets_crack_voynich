@@ -140,3 +140,25 @@ def test_every_null_kind_and_a_folded_key_are_the_pythons(monkeypatch):
         got.append(sx.readback(device, folded, "latin", 12345, pages=6))
     assert got[0] == got[1]
     assert got[0]["amb2"] > sx.TAU, "19 letters on 10 cells must not read back"
+
+
+@needs_native
+def test_a_shrunk_alphabet_is_the_pythons(monkeypatch):
+    """merge and drop fitted to the row (16 cells) and to ring 3 by sign (10): the text and the readback in C and Python."""
+    import sieve_pool as sp
+    import sieve_axes as sx
+
+    monkeypatch.chdir(DATA)
+    P = sx.sg.Program
+    for base in (sx.Core(P((2, "item"), (), (2, "spoke")), "letter", 2, "one", "inscriptions", "word", "output"), sx.Core(P((3, "sign"), (), (3, "spoke")), "page", 0, "any", "free", "line", "input")):
+        device = sp.device_of(base.program)
+        for alphabet in ("merge", "drop"):
+            core = sx.dataclasses.replace(base, alphabet=alphabet)
+            got = []
+            for active in (False, True):
+                monkeypatch.setattr(native_sieve, "ACTIVE", active)
+                r = random.Random(13)
+                pages, lost = sx.generate(device, core, sx.Scribe("letter", "word", "update", "none", "none", "state"), "mhg", 0.32, r, "1")
+                got.append((pages, lost, r.getstate(), sx.readback(device, core, "latin", 777, pages=6)))
+            assert native_sieve.same(got[0][:2], got[1][:2]), str(core)
+            assert got[0][2:] == got[1][2:], str(core)

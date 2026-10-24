@@ -85,6 +85,14 @@ Marker    (check3marker, pilotmarker; RemoteFox 22 Oct 2026: "I don't say it is 
           readback (sieve_readback.py) reads the marker as the setting: cut off by its place, never read as a letter.
           check3marker: the plants of the seam axes, each twice with one marker combination; pilotmarker: the 200
           machines of pilotseam x every combination, paired with the pilotseam run without a marker.
+Alphabet  (axis, RemoteFox 24 Oct 2026: the plain alphabet shrunk to the number of cells) the plain text is folded to
+          19 letters (FOLD: a b c d e f g h i l m n o p q r s t u in every language of data/period), but most inputs
+          have fewer cells (ring 2 item 16, sign inputs 10 to 17): two letters on one cell and the readback cuts the
+          machine by the assumption, not by the manuscript. Values: fold (FOLD alone, the default: every text bit
+          for bit as before), merge<n> (MERGES in order until n letters are left: h dropped as Alberti's 20-letter
+          alphabet has no H, then q>c, g>c, f>p (one place on the row), b>p, d>t, m>n, l>r, o>u), drop<n> (the
+          letters of the language beyond its n commonest, counted as key_of counts them, left out of the text).
+          alphabet_name fits merge / drop to a device's cells. The order of the merges and the drop are the agent's.
 Pilot     random machines (all of length 2 and a sample of length 3, a random rule, C and language each), floor 1,
           then floor 2 with the conditions that stayed, F scanned over F_GRID until one passes; the share each
           floor cuts, the conditions that cut most, the survivors by axis; a sub-sample of machines over every unit
@@ -156,6 +164,9 @@ F_RANGE = (0.14, 0.5)
 ERRORS = 0.04
 ROW_SIGNS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "t", "y", "e")
 FOLD = {"v": "u", "w": "u", "j": "i", "y": "i", "k": "c", "z": "s", "x": "s"}
+FOLD_LETTERS = 19
+MERGES = (("h", ""), ("q", "c"), ("g", "c"), ("f", "p"), ("b", "p"), ("d", "t"), ("m", "n"), ("l", "r"), ("o", "u"))
+ALPHABET_MODES = ("fold", "merge", "drop")
 SYLLABLE = re.compile(r"[^aeiou]*[aeiou]+(?:[^aeiou]+$)?")
 DRAWS = 20
 F_GRID = (0.14, 0.23, 0.32, 0.41, 0.5)
@@ -386,6 +397,37 @@ def language_words(group: str) -> list[str]:
     return _LANG[group]
 
 
+def alphabet_name(mode: str, cells: int) -> str:
+    """fold stays fold; merge / drop fitted to `cells` (never below FOLD_LETTERS - len(MERGES)): 'merge16'."""
+    if mode == "fold":
+        return "fold"
+    if mode not in ALPHABET_MODES:
+        raise ValueError(f"alphabet {mode!r}: one of {ALPHABET_MODES}")
+    return f"{mode}{max(FOLD_LETTERS - len(MERGES), min(FOLD_LETTERS, cells))}"
+
+
+_REDUCED: dict[tuple[str, str], list[str]] = {}
+
+
+def alphabet_words(group: str, alphabet: str = "fold") -> list[str]:
+    """
+    language_words in the alphabet `alphabet` ('fold', 'merge<n>', 'drop<n>'); fold is language_words itself (the
+    same list object). A word left without letters is left out.
+    """
+    if alphabet == "fold":
+        return language_words(group)
+    if (group, alphabet) not in _REDUCED:
+        mode, n = re.fullmatch(r"(merge|drop)(\d+)", alphabet).groups()
+        words = language_words(group)
+        if mode == "merge":
+            table = str.maketrans(dict(MERGES[: FOLD_LETTERS - int(n)]))
+        else:
+            ranked = [c for c, _ in Counter("".join(words[:20000])).most_common()]
+            table = str.maketrans({c: "" for c in ranked[int(n) :]})
+        _REDUCED[group, alphabet] = [x for x in (w.translate(table) for w in words) if x]
+    return _REDUCED[group, alphabet]
+
+
 _SHAPE: list[list[int]] | None = None
 _FOREIGN: list[Word] | None = None
 
@@ -424,8 +466,8 @@ def seam_source() -> dict[str, list[Word]]:
     return _SEAM
 
 
-def plain_chunks(group: str, unit: str, rng: random.Random):
-    words = language_words(group)
+def plain_chunks(group: str, unit: str, rng: random.Random, alphabet: str = "fold"):
+    words = alphabet_words(group, alphabet)
     i = rng.randrange(len(words))
     while True:
         w = words[i % len(words)]
@@ -444,8 +486,8 @@ def plain_chunks(group: str, unit: str, rng: random.Random):
                 j += g
 
 
-def key_of(device: Device, group: str, rng: random.Random) -> dict[str, int]:
-    counts = Counter("".join(language_words(group)[:20000]))
+def key_of(device: Device, group: str, rng: random.Random, alphabet: str = "fold") -> dict[str, int]:
+    counts = Counter("".join(alphabet_words(group, alphabet)[:20000]))
     letters = [c for c, _ in counts.most_common()]
     cells = list(range(len(device.cells)))
     rng.shuffle(cells)

@@ -1401,6 +1401,28 @@ remotefox = "Oprav obojí (24. 10.); doplněk za řezem čtením zpět (23. 10.)
 agent = "Stejné jako sieve_pool_l2xd2_cut (agent 24. 10.)."
 
 [[family]]
+id = "sieve_pool_l2xd2merge_cut"
+pattern = '^sieve_pool_l2xd2merge_cut_'
+title = "sieve pool · l2xd2 · merge alphabet"
+description = "l2xd2 cut with the plain alphabet shrunk to the input's cells by merge (sieve_grammar Alphabet, sieve_axes Core.alphabet): only inputs with fewer cells than the 19 folded letters, records carry ab and never merge with fold (scripts/sieve_pool.py l2xd-jobs --readback cut --alphabet merge)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Abeceda zvukové slučování. Jobs as sieve_pool_l2xd2_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --alphabet merge. Check: data/sieve_alphabet_check_run.txt."
+remotefox = "Postavit osu „abeceda zmenšená na počet buněk“ (RemoteFox 24. 10. 2026, schválil osu): klíč s 19 písmeny na kole s méně buňkami vyřadí řadu sedmnácti a vstupy podle znaku z předpokladu, ne z rukopisu; historicky Alberti 20 písmen (I=J, U=V, bez H K Y W)."
+agent = "Konkrétní sloučení doplnil agent (24. 10.), je to osa, ne pevná volba: abeceda se zmenší přesně na počet buněk vstupu; merge = pořadí h pryč (Alberti nemá H), q>c, g>c, f>p (jedno místo řady), b>p, d>t, m>n, l>r, o>u; drop = písmena jazyka za n nejčastějšími z textu vypadnou; výchozí skládání FOLD (k>c, x z>s, y j>i, v w>u, 19 písmen) je taky agentovo; jen vstupy pod 19 buněk, jádra se vstupem s >= 19 buňkami nechá úloha jako zástupce na."
+
+[[family]]
+id = "sieve_pool_l2xd2drop_cut"
+pattern = '^sieve_pool_l2xd2drop_cut_'
+title = "sieve pool · l2xd2 · drop alphabet"
+description = "l2xd2 cut with the plain alphabet shrunk to the input's cells by drop (sieve_grammar Alphabet, sieve_axes Core.alphabet): only inputs with fewer cells than the 19 folded letters, records carry ab and never merge with fold (scripts/sieve_pool.py l2xd-jobs --readback cut --alphabet drop)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Abeceda vynechání nejvzácnějších písmen. Jobs as sieve_pool_l2xd2_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --alphabet drop. Check: data/sieve_alphabet_check_run.txt."
+remotefox = "Postavit osu „abeceda zmenšená na počet buněk“ (RemoteFox 24. 10. 2026, schválil osu): klíč s 19 písmeny na kole s méně buňkami vyřadí řadu sedmnácti a vstupy podle znaku z předpokladu, ne z rukopisu; historicky Alberti 20 písmen (I=J, U=V, bez H K Y W)."
+agent = "Konkrétní sloučení doplnil agent (24. 10.), je to osa, ne pevná volba: abeceda se zmenší přesně na počet buněk vstupu; merge = pořadí h pryč (Alberti nemá H), q>c, g>c, f>p (jedno místo řady), b>p, d>t, m>n, l>r, o>u; drop = písmena jazyka za n nejčastějšími z textu vypadnou; výchozí skládání FOLD (k>c, x z>s, y j>i, v w>u, 19 písmen) je taky agentovo; jen vstupy pod 19 buněk, jádra se vstupem s >= 19 buňkami nechá úloha jako zástupce na."
+
+[[family]]
 id = "sieve_pool"
 pattern = '^sieve_pool_'
 title = "sieve pool · every axis, per hand"

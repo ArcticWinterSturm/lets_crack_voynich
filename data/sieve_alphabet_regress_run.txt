@@ -1,0 +1,33 @@
+REGRESS: the plants of sieve_pool.plants() under fold against 29 RESULT lines of the check of measure 2
+  (10 parts): floor 1, the 20 readback seeds, the masks of draw 1 x 9 languages x 5 F, bit for bit.
+  plant  0: core same, floor 1 same, readback same, masks same
+  plant  1: core same, floor 1 same, readback same, masks same
+  plant  2: core same, floor 1 same, readback same, masks same
+  plant  3: core same, floor 1 same, readback same, masks same
+  plant  4: core same, floor 1 same, readback same, masks same
+  plant  5: core same, floor 1 same, readback same, masks same
+  plant  6: core same, floor 1 same, readback same, masks same
+  plant  7: core same, floor 1 same, readback same, masks same
+  plant  8: core same, floor 1 same, readback same, masks same
+  plant  9: core same, floor 1 same, readback same, masks same
+  plant 10: core same, floor 1 same, readback same, masks same
+  plant 11: core same, floor 1 same, readback same, masks same
+  plant 12: core same, floor 1 same, readback same, masks same
+  plant 13: core same, floor 1 same, readback same, masks same
+  plant 14: core same, floor 1 same, readback same, masks same
+  plant 15: core same, floor 1 same, readback same, masks same
+  plant 16: core same, floor 1 same, readback same, masks same
+  plant 17: core same, floor 1 same, readback same, masks same
+  plant 18: core same, floor 1 same, readback same, masks same
+  plant 19: core same, floor 1 same, readback same, masks same
+  plant 20: core same, floor 1 same, readback same, masks same
+  plant 21: core same, floor 1 same, readback same, masks same
+  plant 22: core same, floor 1 same, readback same, masks same
+  plant 23: core same, floor 1 same, readback same, masks same
+  plant 24: core same, floor 1 same, readback same, masks same
+  plant 25: core same, floor 1 same, readback same, masks same
+  plant 26: core same, floor 1 same, readback same, masks same
+  plant 27: core same, floor 1 same, readback same, masks same
+  plant 28: core same, floor 1 same, readback same, masks same
+
+  plants that differ: 0 of 29

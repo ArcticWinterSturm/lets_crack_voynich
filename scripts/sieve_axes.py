@@ -35,7 +35,10 @@ Machine   the grammar of sieve_grammar.py (VSTUP . 0-2 of POHYB/UPRAVA . VYSTUP,
                     quarter), half a copy error inside the piece (one unit replaced by a unit of the wheel); the
                     wheel's state, the letter count and the automaton follow the true letter: never a slipped turn
                     or a left-out step.
-Core      program x rule x cell x quarters: what the reader must know. The scribe's axes are tried per core.
+          alphabet  the plain alphabet (sieve_grammar, Alphabet): fold (19 letters, the default), merge or drop
+                    fitted to the input's cells (alphabet_name), so that a key on fewer cells than 19 letters can
+                    be injective (RemoteFox 24 Oct 2026: the axis; the merges and their order the agent's).
+Core      program x rule x cell x quarters x alphabet: what the reader must know. The scribe's axes are tried per core.
 Readback  as sieve_readback.py, but on LETTERS (RemoteFox, 24 Oct 2026, "oprav obojí"): the reader knows the key, the
           setting (and the automaton's quarter of every letter); the codebook at (turn, quarter) is what the scribe
           writes there (cell any: every item; else the one item the rule picks), each piece standing for every
@@ -186,10 +189,12 @@ class Core:
     graph: str = "none"
     trigger: str = "word"
     control: str = "input"
+    alphabet: str = "fold"
 
     def __str__(self) -> str:
         quarters = "quarters none" if self.graph == "none" else f"quarters {self.graph} {self.trigger} {self.control}"
-        return f"{self.program} | {self.driver} k{self.step} | cell {self.cell} | {quarters}"
+        tail = "" if self.alphabet == "fold" else f" | alphabet {self.alphabet}"
+        return f"{self.program} | {self.driver} k{self.step} | cell {self.cell} | {quarters}{tail}"
 
 
 @dataclass(frozen=True)
@@ -266,9 +271,10 @@ def parse_core(text: str) -> Core:
     driver, step = parts[1].split()
     cell = parts[2].split()[1]
     q = parts[3].split()[1:]
+    alphabet = parts[4].split()[1] if len(parts) > 4 else "fold"
     if q[0] == "none":
-        return Core(sg.Program(vin, mids, vout), driver, int(step[1:]), cell)
-    return Core(sg.Program(vin, mids, vout), driver, int(step[1:]), cell, q[0], q[1], q[2])
+        return Core(sg.Program(vin, mids, vout), driver, int(step[1:]), cell, alphabet=alphabet)
+    return Core(sg.Program(vin, mids, vout), driver, int(step[1:]), cell, q[0], q[1], q[2], alphabet)
 
 
 class Device(sg.Device):
@@ -651,7 +657,8 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
     letters is in the last record ('lost'). twin (clean only): the contexts of the words are the turns a reader
     with the twin's rule would set (same line turn, fed the true letters): the text read without the axis.
     """
-    key = sg.key_of(device, group, rng)
+    alphabet = sg.alphabet_name(core.alphabet, len(device.cells))
+    key = sg.key_of(device, group, rng, alphabet)
     letters = list(key)
     source = neutral_source()
     seams = seam_firsts() if scribe.null == "seamword" and not clean else None
@@ -673,7 +680,7 @@ def walk(device: Device, core: Core, scribe: Scribe, group: str, rng: random.Ran
             if p:
                 out.extend(p)
         return tuple(out) if out else rng.choice(source)
-    chunks = sg.plain_chunks(group, scribe.unit, rng)
+    chunks = sg.plain_chunks(group, scribe.unit, rng, alphabet)
     pool = unit_pool()
     auto = Automaton(core)
     lost = done = 0

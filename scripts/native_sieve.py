@@ -299,12 +299,13 @@ def seam_index() -> tuple:
 _GROUPS: dict = {}
 
 
-def group_tables(group: str) -> dict:
-    """The language's words as char ids, their syllables, the key's letters in key_of's order."""
+def group_tables(group: str, alphabet: str = "fold") -> dict:
+    """The language's words (in the alphabet) as char ids, their syllables, the key's letters in key_of's order."""
     import sieve_grammar as sg
 
-    words = sg.language_words(group)
-    if group not in _GROUPS or _GROUPS[group]["words"] is not words:
+    words = sg.alphabet_words(group, alphabet)
+    key = group if alphabet == "fold" else (group, alphabet)
+    if key not in _GROUPS or _GROUPS[key]["words"] is not words:
         from collections import Counter
 
         letters = [c for c, _ in Counter("".join(words[:20000])).most_common()]
@@ -319,9 +320,9 @@ def group_tables(group: str) -> dict:
                 syl_start.append(m.start())
                 syl_len.append(m.end() - m.start())
         syl_off.append(len(syl_start))
-        _GROUPS[group] = {"words": words, "letters": letters, "char_id": char_id, "n": len(words), "word_off": i32s(off), "word_len": i32s(lens), "chars": i32s(chars),
+        _GROUPS[key] = {"words": words, "letters": letters, "char_id": char_id, "n": len(words), "word_off": i32s(off), "word_len": i32s(lens), "chars": i32s(chars),
                           "syl_off": i32s(syl_off), "syl_start": i32s(syl_start), "syl_len": i32s(syl_len)}
-    return _GROUPS[group]
+    return _GROUPS[key]
 
 
 def machine_tables(device, core) -> dict:
@@ -424,11 +425,12 @@ def prepare(device, core, scribe, group: str, f: float, errors: float, rng: rand
     (walk, the arrays it points into, the unit tables), or None when the core cannot run natively.
     """
     import sieve_axes as sx
+    import sieve_grammar as sg
 
     m = machine_tables(device, core)
     if m["max_cell"] > 64:
         return None
-    g = group_tables(group)
+    g = group_tables(group, sg.alphabet_name(core.alphabet, m["n_cells"]))
     src = sources()
     cells = list(range(m["n_cells"]))
     rng.shuffle(cells)

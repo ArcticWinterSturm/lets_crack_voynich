@@ -1,0 +1,57 @@
+CHECK of the alphabet axis: the plants lossy under fold (ring 2 and sign inputs) and plant 22 (ring 4 sign,
+17 cells, readable under fold) under fold, merge and drop fitted to their cells; readback over 20 seeds
+(3 keys each), floors 2+3 joint of the 16 kept conditions over 6 draws (the check had 20).
+PREDICTION (written before the numbers): under fold the lossy plants read back in 0-45 % of the seeds as in
+  the check of measure 2; under merge and drop >= 95 % (the key is injective, what is left is the codebook);
+  floors 2+3 joint >= 95 % in every alphabet (the conditions are on the cipher text, the alphabet only
+  changes the letter frequencies); plant 22 reads back in every alphabet.
+
+  plant  4: in2item . out2spoke | letter k2 | cell one | quarters inscriptions word output || letter null word state skip q prefix_o_next marker word_first pseudorandom  (the row, inscriptions after a word on the output; 16 cells)
+   fold     readback   45% (amb2 median 0.126)  floors 2+3 joint  100%  fail
+   merge16  readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+   drop16   readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+
+  plant  5: in2item . out2arc | prevword k1 | cell one | quarters inscriptions line both || group null seamword state skip q prefix_o_next marker word_last state  (the row's arc, inscriptions after a line on both; 16 cells)
+   fold     readback   15% (amb2 median 0.134)  floors 2+3 joint  100%  fail
+   merge16  readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+   drop16   readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+
+  plant  7: in2sign . out2arc | word k1 | cell beak | quarters hands word output || word null word state update q y_to_qo marker none state  (the row's arc, hands after a word on the output; 15 cells)
+   fold     readback    0% (amb2 median 0.211)  floors 2+3 joint  100%  fail
+   merge15  readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+   drop15   readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+
+  plant  8: in2sign . out2arc | line k2 | cell one | quarters hands line both || letter null seamword state update q none marker line_first state  (the row's arc, hands after a line on both; 15 cells)
+   fold     readback    0% (amb2 median 0.190)  floors 2+3 joint  100%  fail
+   merge15  readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+   drop15   readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+
+  plant  9: in2item cut>aiin out2spoke | letter k2 | cell one | quarters views word output || group null inside state skip q none marker line_first pseudorandom  (the row cut at aiin, views after a word; 16 cells)
+   fold     readback   15% (amb2 median 0.139)  floors 2+3 joint  100%  fail
+   merge16  readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+   drop16   readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+
+  plant 11: in2unit . out2spoke | word k5 | cell one | quarters views line both || word null seamword state skip q prefix_o_seam marker word_first pseudorandom  (the row by unit, views after a line; 16 cells)
+   fold     readback   25% (amb2 median 0.159)  floors 2+3 joint  100%  fail
+   merge16  readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+   drop16   readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+
+  plant 13: in2sign . out2spoke | indicator k1 | cell one | quarters free word output || group null word state update q prefix_o_next marker word_last pseudorandom  (the row, free after a word on the output; 15 cells)
+   fold     readback   10% (amb2 median 0.182)  floors 2+3 joint  100%  fail
+   merge15  readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+   drop15   readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+
+  plant 14: in2item . out2arc | line k4 | cell beak | quarters free line both || syllable null seamword state update q y_to_qo marker none state  (the row's arc, free after a line on both; 16 cells)
+   fold     readback   20% (amb2 median 0.124)  floors 2+3 joint  100%  fail
+   merge16  readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+   drop16   readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+
+  plant 15: in2sign . out2spoke | word k2 | cell any | quarters inscriptions char both || word null inside state skip q y_to_qo marker line_first state  (the row, inscriptions after a letter on both; 15 cells)
+   fold     readback   10% (amb2 median 0.177)  floors 2+3 joint  100%  fail
+   merge15  readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+   drop15   readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+
+  plant 22: in4sign . out4arc | line k2 | cell one | quarters hands line input || syllable null word state skip q y_to_qo marker line_first state  (ring 4 arc, hands after a line on the input; 17 cells)
+   fold     readback  100% (amb2 median 0.064)  floors 2+3 joint  100%  PASS
+   merge17  readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
+   drop17   readback  100% (amb2 median 0.000)  floors 2+3 joint  100%  PASS
