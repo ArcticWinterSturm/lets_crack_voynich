@@ -45,7 +45,7 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 - Skupina značek a slovo za ní na prstencích 1 a 3 je políčko tabulky švu: 12 skupin ze 14 (I90).
 - Stav se mění po slovech a na novém řádku začíná znovu: slova s `e` u začátku řádku, s rodinou `a` u konce (33 % → 52 %); `t` mezi `k` a `t` 27 % → 38 % (I95, I96).
 - Dvě nezávislé složky stavu: hrubá (třída slova) a jemná (počítadlo po řádku); výstup závisí na stavu, ne na přechodu (I101).
-- Písmeno navíc na začátku řádku (`d`, `s`, `y`, `p`) nastavuje první slovo jako šev, nikdy před `q` (I99). První znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě (pětina až třetina zasazeného indikátoru), v ruce 3 ne (I159).
+- Písmeno navíc na začátku řádku (`d`, `s`, `y`, `p`) nastavuje první slovo jako šev, nikdy před `q` (I99; nerozhodnuto, může to být jen stavba slova, I165). První znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě (pětina až třetina zasazeného indikátoru), v ruce 3 ne (I159).
 - `q` na začátku slova není volná předpona: závisí na konci předchozího slova (po `-y` 61 % slov `q o`) a na jednotce za `o` (`q o k`, `q o t` ano, `q o l`, `q o r` skoro nikdy; I160).
 - Řada sedmnácti má `o l r k t` na místech 0, 1, 3, 6, 10; posuny 1, 3, 6, 10 solveru jsou dvojice `ol`, `or`, `ok`, `ot`, vlastnost kola, ne textu (I157).
 - Stránka má vlastní barvu (22 až 28 % rozptylu), řádek po odečtení stránky ne (I110, I112).

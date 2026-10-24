@@ -398,3 +398,14 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - → I166 ne nebo nerozlišitelné, test uzavřen
 - fyzický šev (`data/seam_physics_run.txt`): kontrola 2 ze 3 (čtvrtina ne); kniha 0 ze 102 pravidel s p ≤ 0,01, pět stránek 1 + 1 v různých podobách
 - → I167 ne (čtvrtina slabé)
+
+### 24. 10. 08:25 · Zápis výsledků 23./24. 10.: periodický skip, lavice, pevná náhoda na stránku, síto (M11, zrychlení, dvoufázové, inverzní, přeživší ruky 2, dvě vady, měření 2) (denní update; Claude)
+
+- skip (`data/kostra_p4c_skip_readback_run.txt`): nápis s 0 chybami 64 rozvrhů (perioda 56, latinka 8) vše s klíčem uklouznutí; nulové tabulky 269 (202 / 41 / 26), žádný; pět stránek bez skipu z +7,35, se skipem +5,82 (max +12,66), nuly a náhodné se skipem +1,22 (max +5,57); kontrola (`*_control*_run.txt`) neprošla: plný klíč +0,68 / −0,41 proti náhodným až +2,66 (seeded +1,22 / +0,35, čtení RemoteFoxe +1,13 / +0,43); pilot síta (`data/sieve_pool_skip_pilot_run.txt`) 240 párů, patra 2+3 +11,8 % nad šumem ze 17 párů (šum 17,6 %)
+- → I172 nerozhodnuto: osa algoritmu nevyvrácená, jen neodlišitelná
+- lavice (`data/bench_reading_axis*_run.txt`): kolo A / B / C +0,343 / +0,287 / +0,296, kontrola 9 / 11 / 11 / 10 z 18; kniha 9 981 : 158 (63 : 1), pět stránek 412 : 5; síto v56 (historie `data/sieve_pool_check_run.txt`) prošlo, 16 podmínek, plant s `e` jen přes obal 95 % (samotné 55 / 15 %)
+- → I173 kolo nerozliší, síto bere obojí
+- pevná náhoda na stránku (`data/*_seeded*_run.txt`): I159 plant +0,0207, ruce +0,0044–0,0056 / +0,0071–0,0079 / +0,0005–0,0017; I164 0,646 / 0,606 / 0,611; I165 line_first s 30 planty síla 90 / 91 %, rukopis pseudonáhodně 8 / 7 z 12 přes `rest_w1`; I166 Mealy p 0,092 / 0,089, K/FP/T z +12,5 / +13,0
+- → I174 žádný verdikt se neobrátil; I99 nerozhodnuto
+- síto: M11 u ruky 2 jen značka (RemoteFox, I175); dvoufázové síto (`data/sieve_two_phase_run.txt`) nejvýš 15 ze 175 (I176 ne); zrychlení bit po bitu, C ×5,7 až ×7,9 (`data/sieve_profile*_run.txt`, I177); inverzní síto (`data/inverse_sieve_*_run.txt`) vazba slov první 0 z 16, pokrytí 10, `cover_x` 6 (I178 ne); přeživší ruky 2 (`data/hand2_survivor_read_run.txt`) nečtou, čtení zpět 0,0 u 671 z 914 slepé ke klíči (I179); dvě vady (`data/sieve_fix_impact*_run.txt`) 1 081 → 297, 1 638 → 732, 215 → 108 (I180); kontrola měření 2 (`data/sieve_pool_check_run.txt`) prošla, 16 podmínek (I181)
+- → síto měření 2 běží; přeživší po doběhnutí ověřit luštěním se zasazenou kontrolou

@@ -10,9 +10,9 @@ text = "První jednotka řádku nastaví kolo (místo v řadě prstence 2), po k
 kdo = "oba"
 stav = "zkouseno_blbe"
 verdikt = "skóre s2 slabé (nejlépe +0,16), rukopis s3b nikdy neběžel; kontrola s3b prošla"
-fakta = "I140, I141, I159"
+fakta = "I140, I141, I159, I174"
 osa = "A, D, L"
-poznamka = "RemoteFox 6. 10.: řada se nastaví podle prvního písmene řádku; pevné k po slově, vstup jen v řadě a přeskočení řádku bez indikátoru doplnil kód (21084aff). s3c indikátor (~10 800 úloh) čeká na řadě. Rovnou čte. I159: první znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě (pětina až třetina zasazeného indikátoru), v ruce 3 ne."
+poznamka = "RemoteFox 6. 10.: řada se nastaví podle prvního písmene řádku; pevné k po slově, vstup jen v řadě a přeskočení řádku bez indikátoru doplnil kód (21084aff). s3c indikátor dojíždí za sítem. Rovnou čte. I159: první znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě (pětina až dvě pětiny zasazeného indikátoru, pod pevnou náhodou na stránku i se čteními RemoteFoxe, I174), v ruce 3 ne. Sloupec f49v jako napsané nastavení (RemoteFox 23. 10.) zkusit na přeživších síta s řidičem indikátor."
 
 [[teorie]]
 id = "ridka_sifra"
@@ -309,10 +309,10 @@ id = "sito_stroju"
 text = "Síto nutných podmínek nad gramatikou strojů (vstup, pohyb, úprava, výstup, otočení) zúží prostor hrubé síly."
 kdo = "oba"
 stav = "bezi"
-verdikt = "patra 1 a 2 propustí 21,6 %; patro 3 vyřadí 150 ze 150 (`q` na začátku slova, hapaxy); čtení zpět řeže 13 z 15 přeživších pater 1 až 3; v poolu kontrola prošla s 13 podmínkami, pilot `l2`: se čtením zpět jako řezem ~4 dny a 1,67 % jader zbude, bez řezu ~50 dní a 5,83 %; řez a doplněk ve frontě"
-fakta = "I152, I158, I168"
+verdikt = "patra 1 a 2 propustí 21,6 %; patro 3 vyřadí 150 ze 150 (`q` na začátku slova, hapaxy); čtení zpět řeže 13 z 15 přeživších pater 1 až 3; měření 1 v poolu mělo dvě vady (čtení zpět na buňkách, výplně ze slov rukopisu) a přeživší nadsazovalo (ruka 1 1 081 → 297 jen opravou čtení zpět), jeho přeživší ruky 2 ruku 2 nečtou; měření 2 kontrolou prošlo s 16 podmínkami a běží (průběžné přeživší jsou stav běhu, ne verdikt); dvoufázové síto ne, inverzní síto bez klíče kontrolou neprošlo"
+fakta = "I152, I158, I168, I173, I175, I176, I177, I178, I179, I180, I181"
 osa = "A, B, D, F, J"
-poznamka = "Cíl síta je jeho (22. 10.); gramatika a podmínky M1 až M27 jsou agentovy (katalog podmínek). Zjištění o mechanismu, ne o programech; model písaře pro patro 3 se dělá."
+poznamka = "Cíl síta je jeho (22. 10.); gramatika a podmínky M1 až M28 jsou agentovy (katalog podmínek). RemoteFox: M11 u ruky 2 jen značí, neřeže (23. 10.); tři osy pohybu (autoklíč, předchozí šifrové slovo, vynechání na hranici slova; plné periodické vynechání jen pilot, 23. 10.); slepá jádra počítat jednou (23. 10.); „oprav obojí“: čtení zpět na písmenech a výplně bez hotových slov rukopisu (24. 10.); drahé části do C (24. 10.). Agent: 19 písmen jako počet buněk čtení zpět, výplň = kus kola pro náhodné písmeno, pořadí podmínek pater 2+3, dvojčata programů. Zjištění o mechanismu, ne o programech; model písaře pro patro 3 se dělá. Přeživší měření 2 se ověří luštěním se zasazenou kontrolou."
 
 [[teorie]]
 id = "prevring"
@@ -323,6 +323,26 @@ verdikt = "kontrola 3 ze 4 plantů rank 1; skóre s3c na rukopisu změří jen 4
 fakta = "I153"
 osa = "A, D"
 poznamka = "RemoteFox 22. 10.: vstup na prstenci 4, kde je `s`, výstup přes řadu. Zaparkováno, dokud skóre neumí změřit; otáčení podle napsaného znaku řeší solver pohybu."
+
+[[teorie]]
+id = "periodicky_skip"
+text = "Písař otočení kola podle pravidla vynechá (každých N písmen nebo každou k-tou hranici slova, posun ±1 nebo ±krok, fáze volná na řádek); je to osa algoritmu, ne chyba písaře."
+kdo = "oba"
+stav = "zkouseno_blbe"
+verdikt = "nerozhodnuto, jen neodlišitelné: Rosetta f66r s 0 chybami složí 64 rozvrhů skipu, všechny s klíči uklouznutého řešení, nulové tabulky 269; kontrola (zasazená latina se skipem) neprošla, pět stránek se skipem nečte líp než bez něj; pilot síta +11,8 % nad šumem jen ze 17 párů (šum 17,6 %)"
+fakta = "I164, I172"
+osa = "D, J"
+poznamka = "RemoteFox 23. 10.: do síta periodické vynechání jen na hranici slova (k = 1), plné periodické vynechání ne do síta, jen pilot. Rozvrhy (perioda 2 až 12, posun ±1 / ±krok, fáze na řádek) a sondu Rosetty doplnil agent. Zařízení Rosetty je pro čtení zpět slepé, takže kontrola padá na zařízení; skip vyvrácený není. Další krok: větší pilot síta."
+
+[[teorie]]
+id = "inverzni_sito"
+text = "Místo šifrovat dopředu číst rukopis zpátky každým strojem bez klíče a soudit čtení vazbou slov, takže prostor se projde za hodiny místo měsíců poolu."
+kdo = "oba"
+stav = "zkouseno_blbe"
+verdikt = "kontrola neprošla: vazba slov dá pravý stroj první v 0 z 16 zasazených textů; pokrytí první mezi náhodnými v 10 z 16, `cover_x` v 6 z 16; na rukopisu přeživší síta nad náhodnými jádry nevystoupí"
+fakta = "I178"
+osa = "A, D, H"
+poznamka = "RemoteFox 24. 10.: „počítat něco na poolu měsíce není optimální“, zkratka bez klíče s přednostní prioritou. Čtenáře (buňka = znak, skryté otočení, Viterbiho řez), vazbu slov jako skóre a `cover_x` doplnil agent. Netestované záchrany: srovnání při stejném pokrytí, token odolný proti jedné chybné buňce; pokrytí jako levné předsíto." 
 
 # --- zkoušené: verdikt na prošlé kontrole a čtení podle kanonu ---
 
@@ -351,8 +371,8 @@ id = "znacka_nastaveni"
 text = "Jednotka na pevném místě řádku nebo slova (první znak řádku, první nebo poslední znak slova) není od kola, ale značka nastavení: písař ji opíše ze stavu kola, nebo ji zvolí a kolo podle ní nastaví."
 kdo = "RemoteFox"
 stav = "zkouseno"
-verdikt = "žádná poloha není pseudonáhodná značka; první a poslední znak slova na pěti stránkách „řízené“ (stav, nebo žádná značka, nerozlišitelné); první znak řádku bez síly; v sítu s některou značkou projde 31 z 200 strojů proti 15"
-fakta = "I160, I165"
+verdikt = "žádná poloha není pseudonáhodná značka; první a poslední znak slova na pěti stránkách „řízené“ (stav, nebo žádná značka, nerozlišitelné); první znak řádku s 30 planty rozlišitelný, rukopis pseudonáhodně 8 / 7 z 12 čtení (ZL / čtení RemoteFoxe), ale nese ho jen zbytek prvního slova, nejspíš stavba slova (nerozhodnuto, I99 taky); v sítu s některou značkou projde 31 z 200 strojů proti 15"
+fakta = "I99, I160, I165, I174"
 osa = "A, J"
 poznamka = "RemoteFox 22. 10.: „neříkám, že to tak je, ale může být a musíme s tím počítat“. Jen 5 stránek. Zůstává osou síta (marker)."
 
@@ -361,8 +381,8 @@ id = "automat_ctvrtin"
 text = "Střed kola je automat nad čtyřmi čtvrtinami řady: stav je čtvrtina, ze které písař píše; `f`/`p` na místě 9 je viditelná půlka stavu, nápisy středu spojují čtvrtiny."
 kdo = "RemoteFox"
 stav = "zkouseno"
-verdikt = "na pěti stránkách ne nebo nerozlišitelné: f/p (81 výskytů) a podmínky Mealy nerozlišitelné, HMM 4 čtvrtin pravé kolo 7. až 11. z 20, přítok do čtvrtiny 1 kontrolou neprošel; vysoký znak nese buňku (z +12,8)"
-fakta = "I166"
+verdikt = "na pěti stránkách ne nebo nerozlišitelné: f/p (81 výskytů) a podmínky Mealy nerozlišitelné, HMM 4 čtvrtin pravé kolo 7. až 11. z 20 (se čteními RemoteFoxe na f66r 18., 7., 7., na f49v 5., 9., 3.), Mealy p 0,092 / 0,089, přítok do čtvrtiny 1 kontrolou neprošel; vysoký znak nese buňku (z +12,5 / +13,0)"
+fakta = "I166, I174"
 osa = "A, D, I"
 poznamka = "RemoteFox 22. 10. (jen pět stránek). Test vidí čtvrtinu jen přes to, co kolo píše; čtvrtina, která volí jen vstup, je mu neviditelná, proto zůstává osou síta."
 
@@ -537,6 +557,16 @@ verdikt = "měřeno zčásti; zúžení na 2 až 5 čtení nikdo nezkusil"
 fakta = "I106, I107"
 osa = "I"
 poznamka = "RemoteFox 20. 10.: `eye` skoro jistě ne, nejlíp `see`/`dee`."
+
+[[teorie]]
+id = "lavice_ee_e"
+text = "Holá lavice (ZL `ch`) je dvě `e` (`ee`), nebo jedno `e`, nebo vlastní jednotka."
+kdo = "oba"
+stav = "zkouseno_blbe"
+verdikt = "kolo nerozliší: kontrola míry kola neprošla (pravé čtení navrch v 9 až 11 z 18 plantů); lavice stojí na začátku běhu `e` (kniha 63 : 1, pět stránek 82 : 1), volbu lavice proti `e e` předpovídá znak před během; síto čte po slově `ee` i `e` (obal), kontrola s tím prošla (16 podmínek)"
+fakta = "I173"
+osa = "I"
+poznamka = "Kanon `ch` = `ee` je jeho (19. 10.), šablony čtení ho od 23. 10. značí jako hypotézu; levnou variantu do síta (`ee` | `e` jako alternativa po slově, ne osa) schválil 23. 10. Čtení `e` a vlastní jednotku jako osu měření, pravidlo „po vysokém znaku zvlášť, jinde lavicí“ jako kandidát doplnil agent."
 
 [[teorie]]
 id = "ain_aiin"

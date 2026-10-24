@@ -408,6 +408,94 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_axes.py`, `data/sieve_pool_check_run.txt`, `data/sieve_pool_pilot_l2_run.txt`, `data/sieve_pool_pilot_l2_m1_run.txt`, FAKTA I168.
 
+### Přepočet DIVNE, PÍSAŘŮ a SIFRA v abecedě kola (I169 až I171)
+
+**Výsledek: závěry drží kromě tří.** Funkce původních skriptů puštěné na EVA se sloučenými volnými tvary (reprodukují uložená čísla) a na kanonu ve čtyřech pevných čteních lavic a lavice s `s`/`r`/`d`. Ruka 2 bez slučování `k`/`t`, `ee`/lavice a `aiin`/`ain` nemá opakované řady slov v rozsahu skutečných textů (4 až 5 z tisíce, v EVA 29; I169); herbář A a B se délkou slova neliší (4,17 / 4,24, v EVA 3,76 / 4,21) a slova nejsou skoro stejně dlouhá (I170); „ruce 2 a 3 mají málo koncovek“ platilo jen v EVA (I171).
+
+**Meze:** čtyři pevná čtení místo alternativ po výskytu (dočasná mez); čísla po rukách v FAKTA.
+
+**Soubory:** `scripts/canon_recount.py`, `data/canon_recount_run.txt`, FAKTA I169 až I171.
+
+### Periodický skip: Rosetta f66r a pilot síta (I172)
+
+**Výsledek: nerozhodnuto (nevyvrácené, jen neodlišitelné).** Otočení vynechané podle pravidla (perioda N 2 až 12 písmen nebo každá k-tá hranice slova, posun ±1 nebo ±krok, fáze volná na řádek) je osa algoritmu, ne chyba písaře. Nápis f66r s 0 chybami písaře složí 64 rozvrhů skipu (perioda 56, latinka 8), všechny právě s klíči uklouznutého řešení z I164; nulové tabulky složí 269 (perioda 202, latinka 41, šifra 26), žádný s takovým klíčem. Kontrola (zasazená latina s periodickým a se slovním skipem) neprošla: plný klíč se správným rozvrhem LM z +0,68 / −0,41 proti náhodným klíčům až +2,66 (pod pevnou náhodou na stránku +1,22 / +0,35 v ZL, +1,13 / +0,43 se čteními RemoteFoxe, náhodné až +2,37). Dešifrování pěti stránek se skipem pravé klíče nad běh bez skipu nezvedne (bez skipu průměr LM z +7,35, se skipem +5,82, max +12,66; nuly a náhodné klíče se skipem průměr +1,22, max +5,57). Pilot síta (240 párů `l2`: stroj se skipem proti dvojčeti bez něj): čtení zpět se liší v 0,5 % párů, stejně jako dvojče s jiným seedem; množina přeživších rukou v patrech 2+3 o 11,8 % víc než šum, ale jen ze 17 párů a šum sám 17,6 %; čtenář bez skipu text se skipem nepřečte v 92,2 % párů.
+
+**Meze:** zařízení Rosetty je pro čtení zpět slepé (I164), takže kontrola padá na zařízení, ne na skip; pilot síta má 17 párů v patrech 2+3, „vidí“ jen podle prahu 5 %; plné periodické vynechání v sítu zůstává otevřené.
+
+**Soubory:** `scripts/kostra_p4c_skip_readback.py`, `data/kostra_p4c_skip_readback_run.txt`, `data/kostra_p4c_skip_readback_control_run.txt`, `data/kostra_p4c_skip_readback_control_seeded_run.txt`, `data/kostra_p4c_skip_readback_control_seeded_remotefox_run.txt`, `data/sieve_pool_skip_pilot_run.txt`, FAKTA I172.
+
+### Holá lavice (ZL `ch`) jako `ee`, nebo `e` (I173)
+
+**Výsledek: kolo `ee` od `e` nerozliší; síto bere obojí a kontrola s tím prošla.** Pět stránek (čtení RemoteFoxe f49v a f66r, jinde ZL; 418 lavic): zisk jednotek na kus kola nad nulou A (`ee`) +0,343, B (`e`) +0,287, C (vlastní jednotka) +0,296 (z 5,2 / 5,5 / 5,8), ale kontrola míry kola neprošla: pravé čtení vyjde navrch v 9 z 18 zasazených textů (v ZL 11 z 18, pod pevnou náhodou na stránku 11 a 10). Lavice stojí na začátku běhu `e`: v knize (ZL, 34 863 slov odstavců) 9 981 na začátku proti 158 dál v běhu (63 : 1), na pěti stránkách 412 : 5 (82 : 1). Volbu lavice proti `e e` předpovídá znak před během: po začátku slova lavicí 99 %, po `p`/`f` 96 až 100 %, po `k` 21 až 60 % a po `t` 39 až 86 % podle ruky. Jestli volba nese stav, na pěti stránkách nevyjde (žádný činitel nad z 3); v knize nese hlavně stránku (z 26,2), znak za během a předchozí volbu na řádku (z 12,8). Síto (lavice čtená po slově `ee` nebo `e`, pásmo = obal obou, 29 plantů): kontrola prošla, drží 16 podmínek (M2 M3a M3y M4 M6 M7 M8 M9e M9a M11 M13 M14b M15 M27h M27x M28), nové řidiče otočení zařazeny; plant čtený s lavicí `e` projde jen obalem (nejmenší společná propustnost obal 95 %, samotné `ee` 55 %, samotné `e` 15 %).
+
+**Meze:** pět stránek je málo na míru kola; pravidlo „po vysokém znaku zvlášť, jinde lavicí“ je kandidát z tabulky, ne test; strana stroje v sítu zůstává kanonická (`ee`).
+
+**Soubory:** `scripts/bench_reading_axis.py`, `data/bench_reading_axis_run.txt`, `data/bench_reading_axis_zl_run.txt`, `data/bench_reading_axis_seeded_run.txt`, `data/bench_reading_axis_seeded_zl_run.txt`, `data/sieve_targets_bench_e_run.txt`, `data/sieve_pool_check_run.txt` (stav v56 v historii souboru), FAKTA I173.
+
+### Pevná náhoda na stránku a přepočet pod čteními RemoteFoxe (I174)
+
+**Výsledek: žádný verdikt FAKTA se neobrátil.** Proudy náhody se odvozují z (seed, stránka nebo skupina, účel), ne z jednoho proudu přes stránky; los stránky se nehne s textem jiné stránky (test: f49v vyříznutá, ostatní stránky bit po bitu stejně). Analýzy pěti stránek přepočítané pod ZL i pod čteními RemoteFoxe (f49v, f66r): posuny jen na prazích kontrol. I159: zasazený indikátor +0,0207 (dřív +0,0247), ruce 1 / 2 / 3 nad nulou švu +0,0044 až +0,0056 / +0,0071 až +0,0079 / +0,0005 až +0,0017 bitu, tedy pětina až dvě pětiny plantu. I164: přečteno 0,646 proti nulovým tabulkám 0,606 a náhodným klíčům 0,611 (čtení RemoteFoxe 0,646 / 0,607 / 0,611), zasazená latina plným klíčem z −0,37 (−0,40). I165: první znak řádku je s 30 planty na pěti stránkách rozlišitelný (síla 90 / 91 %), rukopis vyjde pseudonáhodný v 8 z 12 čtení (ZL) a 7 z 12 (čtení RemoteFoxe), ale nese ho jen zbytek prvního slova, takže nejspíš stavba slova, ne značka. I166: Mealy p 0,092 (0,089), vysoký znak K/FP/T v buňce z +12,5 (+13,0); HMM čtvrtin na f66r 18., 7. a 7. z 20, na f49v 5., 9. a 3. z 20 (nerozlišitelné).
+
+**Meze:** staré výpisy se bit po bitu nezopakují (jiný los); čtení RemoteFoxe pokrývá jen f49v a f66r; I99 tím přechází na „nerozhodnuto“.
+
+**Soubory:** `scripts/page_seed.py`, `scripts/page_readings.py`, `data/*_seeded_run.txt`, `data/*_seeded_remotefox_run.txt`, `data/*_remotefox_run.txt`, `data/marker_position_five_reps30_seeded_run.txt`, `data/marker_position_five_reps30_seeded_remotefox_run.txt`, FAKTA I174.
+
+### Síto: M11 u ruky 2 jen značka (I175)
+
+**Výsledek: rozhodnutí RemoteFoxe 23. 10.** M11 (shlukování 20 nejčastějších slov v blocích po 200) má ruka 2 vysoko (2,36; ruka 1 1,77, ruka 3 2,02; přes všechny podoby 1,66 až 2,51), a jako řez vyřízla v prvních dílech `l2x` skoro všechna jádra ruky 2. U ruky 2 proto M11 jen značí: verdikt jde přes ostatní podmínky, měření (texty, losy) zůstává stejné, ruce 1 a 3 bit po bitu beze změny; záznam nese starý verdikt, značené hodnoty a výjimku. Kontrola měření 2: plant ruky 2 projde bez M11 aspoň tak často jako s ní.
+
+**Meze:** u ruky 3 M11 řeže dál; jestli je vysoké shlukování ruky 2 vlastnost textu, nebo obsahu stránek, neměřeno.
+
+**Soubory:** `scripts/sieve_pool.py` (`MARK_ONLY`), `data/sieve_targets_bench_e_run.txt`, `data/sieve_pool_check_run.txt`, FAKTA I175.
+
+### Dvoufázové síto (I176)
+
+**Výsledek: ne.** Malý vzorek textů (1 až 24 ze 180 na ruku) by smel jádro vyříznout jen s okrajem nad nejhorší procházející rukou; na 94 jádrech (280 dvojic jádro × ruka, 105 projde plné patro 2+3) tak vyřízne nejvýš 15 ze 175 padajících (~2 % ušetřených textů, bez rezervy). Jeden písař × 3 jazyky × 1 F s okrajem 1 vyřízne 37 ze 105 procházejících. Padající ruce padají společně: jen 22 / 43 / 317 z ~2 100 až 2 300 (ruce 1 / 2 / 3) mají podmínku mimo ve všech 180 textech.
+
+**Meze:** 94 jader z checkpointů měření 1.
+
+**Soubory:** `scripts/sieve_two_phase.py`, `data/sieve_two_phase_run.txt`, FAKTA I176.
+
+### Síto zrychlené, verdikty bit po bitu (I177)
+
+**Výsledek: platí.** (1) Jádra slepá k řidiči otočení (`sieve_axes.rule_blind`: 6 108 z 21 504 tříd program × buňka × automat, 28,4 % jader, 76 % jádro-sekund řezu `l2x`) píšou pod každým pravidlem týž text, takže se třída počítá jednou (prostor `l2xd`). (2) Patra 2+3 měří text jen do první padlé podmínky a přeskočené losy „spálí“, takže verdikt, pády a značky jsou jako plné měření; na 8 jádrech 2 258 → 958 s (−58 %). (3) Dvojčata programů (výstup obloukem na týž prstenec = paprsek, na sousední = projekce; 42 ze 192 programů délky 2) se nepouštějí, berou záznam dvojčete; přejmenování znaků jako symetrie neplatí. (4) Nativní jádro v C (chůze, čtení zpět, spálení losů, M1 M2 M3a M3y M9e M9a M14 M28; generátor = MT19937 Pythonu, `-ffp-contract=off`, `log2` z libm) pro x86_64 i aarch64, shodné s Pythonem bit po bitu; patra 2+3 221 → 28 ms na text (×7,9), přehrané úlohy ×5,7 až ×7,1. Profil v Pythonu: chůze 39 %, M1 27 %, spálení 14 %, M14 5 %.
+
+**Meze:** čistá optimalizace, výsledky se nemění; aarch64 běží v C až po prošlém selfchecku na stroji.
+
+**Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_axes.py`, `scripts/sieve_targets.py`, `scripts/native_sieve.py`, `scripts/native_sieve.c`, `scripts/build_native_sieve.py`, `scripts/sieve_profile.py`, `data/sieve_profile_run.txt`, `data/sieve_profile_native_run.txt`, `tests/test_sieve_twins.py`, `tests/test_native_sieve.py`, FAKTA I177.
+
+### Inverzní síto bez klíče (I178)
+
+**Výsledek: kontrola neprošla.** Text se čte zpátky strojem bez klíče (buňka = znak, skryté otočení řádku nebo stránky podle nejlepšího čtení, Viterbiho řez, výplně přeskočené); skóre = vazba slov čtení a pokrytí nad nulou s jednotkami zamíchanými ve slovech. Na 16 zasazených textech (8 strojů, latina a stará čeština, tvar ruky 2) dá vazba slov pravý stroj na první místo v 0 z 16 (první nebo shodně v 10); pokrytí ho dá první mezi náhodnými v 10 z 16, `cover_x` první v 6 z 16 (u strojů s víceznakovými kusy +0,37 až +0,47). Na rukopisu (914 přeživších síta měření 1 a 300 náhodných jader, ruce 1 až 3) přeživší nad náhodnými nevystoupí: `cover_x` přeživších nejvýš +0,063 / +0,087 / +0,071, náhodných +0,058 / +0,079 / +0,074.
+
+**Meze:** řídká čtení cizích strojů nafukují odhad vzájemné informace; netestované záchrany: srovnání při stejném pokrytí, token odolný proti jedné chybné buňce; přeživší byli z vadného měření 1 (I180). C jádro ~0,14 s na stroj.
+
+**Soubory:** `scripts/inverse_sieve.py`, `scripts/inverse_native.py`, `scripts/inverse_native.c`, `scripts/build_inverse_native.py`, `data/inverse_sieve_check_run.txt`, `data/inverse_sieve_check_small_run.txt`, `data/inverse_sieve_manuscript_run.txt`, `data/inverse_sieve_bench_run.txt`, FAKTA I178.
+
+### Přeživší `l2xd` ruky 2 (I179)
+
+**Výsledek: žádný ruku 2 nečte.** Šest jader, která pro ruku 2 přežila i s M11 jako řezem (měření 1). Čtení zpět 0,0 u tří jader `in3sign` je na buňkách skutečné, ale slepé ke klíči: 10 buněk, každá píše jediný kus, 9 z 19 písmen latiny padne na sdílenou buňku, jádro je slepé k pravidlu otočení; v souhrnu má čtení zpět 0,0 671 z 914 přeživších, z toho 615 slepých s méně buňkami než 19 písmen. Zasazená latina se přečte jen u jader 4 a 6 (klíč 100 a 91 %), u 1 až 3 a 5 ne. Ruka 2 vyjde se ziskem +0,31 až +0,40 (náhodná jádra medián +0,164, max +0,378), ale čte opakovanou kaši (`ein nin nin en`), pod ziskem plantu (+0,669, +0,429).
+
+**Meze:** u jader 1 až 3 a 5 kontrola neprošla, tam nerozhodnuto; zisk je nejlepší z devíti jazyků.
+
+**Soubory:** `scripts/hand2_survivor_read.py`, `data/hand2_survivor_read_run.txt`, FAKTA I179.
+
+### Dvě vady síta a měření 2 (I180)
+
+**Výsledek: platí; měření 1 přeživší nadsazovalo.** (1) Čtení zpět porovnávalo buňky, takže klíč 19 písmen složený na méně buněk četl zpět s 0,0; čtenář teď rozlišuje písmena (víc písmen na jedné buňce je víceznačných). (2) Výplně byly slova rukou 2+3, takže při F 0,3 až 0,5 byla polovina „šifry“ rukopis; výplň je teď kus, který kolo napíše pro náhodné písmeno (pravidlo švu volí jen první symbol). Dopad na 13 856 záznamů měření 1, které došly do pater 2+3: čtení zpět na písmenech nechá z přeživších ruky 1 297 z 1 081, ruky 2 732 z 1 638, ruky 3 108 z 215. Neutrální výplně na vzorku přeživších: patra 2+3 projde dál ruka 1 0 z 31, ruka 2 8 z 31 (z toho 5 čte zpět na písmenech), ruka 3 2 ze 3 (0); z jader dřív vyříznutých u všech rukou projde nově ruka 2 11 z 60 (2 čtou zpět). Cena měření 2: řez ~0,4 dne poolu (638 jádro-hodin), doplněk ~21 dní (30 266 jádro-hodin).
+
+**Meze:** vzorek 60 + 60 jader pro neutrální výplně; obě vady opraveny v Pythonu i v C bit po bitu, záznamy nesou verzi měření a měření se nemíchají.
+
+**Soubory:** `scripts/sieve_axes.py`, `scripts/sieve_pool.py`, `scripts/native_sieve.c`, `scripts/sieve_fix_impact.py`, `data/sieve_fix_impact_run.txt`, `data/sieve_fix_impact_cost_run.txt`, FAKTA I180.
+
+### Kontrola síta, měření 2 (I181)
+
+**Výsledek: kontrola prošla.** 29 zasazených strojů, 11 z nich na novém čitelném programu (méně buněk než 19 písmen: vstupy znakem, prstenec 2), 9 ztrátových (automat posouvá výstup, žádný program délky 2 tam 19 písmen zpět nepřečte) jen pro patra 2+3. Drží 16 podmínek: M1 M2 M4 M6 M7 M8 M9e M9a M11 M13 M15 M16 M21 M27h M27x M28 (proti měření 1 navíc M1, M16, M21, bez M3a, M3y, M14b). Čtení zpět × patra 2+3 nejméně 95 % u každého čitelného plantu; rozházený stroj padá (amb2 0,971); nové řidiče otočení zařazeny (dvojče bez osy padá ve 100 %); plant ruky 2 projde bez M11 aspoň tak často jako s ní.
+
+**Meze:** ztrátové planty kontrolují jen patra 2+3; síto měření 2 běží (průběžně 24. 10. 07:28: 979 z 2 595 úloh řezu, přeživší ruka 1 80, ruka 2 200, ruka 3 2, ruka 2 s M11 jako řezem 0) — to je stav běhu, ne verdikt; po doběhnutí souhrn a ověření přeživších luštěním se zasazenou kontrolou.
+
+**Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_pool_check.json`, `data/sieve_pool_check_run.txt`, FAKTA I181.
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?
