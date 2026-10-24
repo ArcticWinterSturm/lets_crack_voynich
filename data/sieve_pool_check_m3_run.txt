@@ -1,0 +1,126 @@
+CHECK of the sieve pool under measure 3: the readback by the reader with the language (lmcer <= TAU, sieve_lmreader),
+  the axes key (drawn, designed) and alphabet (fold, merge, drop) on the 29 plants; 88 variants (check_variants).
+  readback: 20 seeds (3 keys each), pass when some key has lmcer <= 0.1; null: the same texts read with a wrong
+  key (the letters dealt to the cells at random), 5 seeds, must fail; garbled and blind machines must fail;
+  floors 2+3: the kept conditions of measure 2 (M1, M2, M4, M6, M7, M8, M9e, M9a, M11, M13, M15, M16, M21, M27h, M27x, M28) jointly in one text of a draw, against the
+  variant's own text; fold with the drawn key: the text of measure 2, draw 1 compared bit for bit with its check (--m2-parts).
+PREDICTION (written before the numbers of this run, 24 Oct 2026): every variant reads back by lmcer in >= 95 % of the
+  seeds (the audit: 29 of 29 plants lmcer <= 0.017 under fold and the drawn key, the lossy ones too; merge and drop
+  read amb2 0.000, so lmcer ~0); the designed key reads at least as well; the nulls fail in every seed (lmcer of a
+  reader with a wrong key ~0.8 to 0.9, as the blind machine of the audit 0.932); garbled (audit 0.389) and blind fail;
+  floors 2+3 of the new variants pass jointly as under measure 2 (sieve_alphabet: merge and drop 100 %; the designed
+  key only changes which letter sits on which cell); fold with the drawn key is measure 2's text bit for bit.
+  M1    P(pass) min over 59 variants 100%  KEEP
+  M2    P(pass) min over 59 variants 100%  KEEP
+  M4    P(pass) min over 59 variants 100%  KEEP
+  M6    P(pass) min over 59 variants 100%  KEEP
+  M7    P(pass) min over 59 variants 100%  KEEP
+  M8    P(pass) min over 59 variants 100%  KEEP
+  M9e   P(pass) min over 59 variants 100%  KEEP
+  M9a   P(pass) min over 59 variants 100%  KEEP
+  M11   P(pass) min over 59 variants 100%  KEEP
+  M13   P(pass) min over 59 variants 100%  KEEP
+  M15   P(pass) min over 59 variants 100%  KEEP
+  M16   P(pass) min over 59 variants 100%  KEEP
+  M21   P(pass) min over 59 variants 100%  KEEP
+  M27h  P(pass) min over 59 variants 100%  KEEP
+  M27x  P(pass) min over 59 variants 100%  KEEP
+  M28   P(pass) min over 59 variants 100%  KEEP
+  joint under 95%: dropped M2; joint min now 100%
+
+  kept under measure 3: M1, M4, M6, M7, M8, M9e, M9a, M11, M13, M15, M16, M21, M27h, M27x, M28 (dropped from measure 2's: M2)
+
+  PER VARIANT: floor 1; readback (lmcer median, amb2 median); null fails; floors 2+3 joint of the kept over its draws
+     0 plant  0 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.944); floors 2+3 100% of 1
+     1 plant  0 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.961); floors 2+3 100% of 20
+     2 plant  1 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.924); floors 2+3 100% of 1
+     3 plant  1 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.944); floors 2+3 100% of 20
+     4 plant  2 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.951); floors 2+3 100% of 1
+     5 plant  2 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.960); floors 2+3 100% of 20
+     6 plant  3 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.870); floors 2+3 100% of 1
+     7 plant  3 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.943); floors 2+3 100% of 20
+     8 plant  4 fold/drawn      floor 1 pass; readback 100% (lm 0.0084, amb2 0.126); null fails 100% (lm 0.999); floors 2+3 100% of 1
+     9 plant  4 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.997); floors 2+3 100% of 20
+    10 plant  4 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.999); floors 2+3 100% of 20
+    11 plant  4 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.997); floors 2+3 100% of 20
+    12 plant  4 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.999); floors 2+3 100% of 20
+    13 plant  5 fold/drawn      floor 1 pass; readback 100% (lm 0.0090, amb2 0.134); null fails 100% (lm 0.885); floors 2+3 100% of 1
+    14 plant  5 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.891); floors 2+3 100% of 20
+    15 plant  5 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.921); floors 2+3 100% of 20
+    16 plant  5 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.889); floors 2+3 100% of 20
+    17 plant  5 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.918); floors 2+3 100% of 20
+    18 plant  6 fold/drawn      floor 1 pass; readback 100% (lm 0.0022, amb2 0.053); null fails 100% (lm 0.909); floors 2+3 100% of 1
+    19 plant  6 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.052); null fails 100% (lm 0.982); floors 2+3 100% of 20
+    20 plant  7 fold/drawn      floor 1 pass; readback 100% (lm 0.0181, amb2 0.210); null fails 100% (lm 0.888); floors 2+3 100% of 1
+    21 plant  7 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.896); floors 2+3 100% of 20
+    22 plant  7 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.980); floors 2+3 100% of 20
+    23 plant  7 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.892); floors 2+3 100% of 20
+    24 plant  7 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.969); floors 2+3 100% of 20
+    25 plant  8 fold/drawn      floor 1 pass; readback 100% (lm 0.0144, amb2 0.190); null fails 100% (lm 0.926); floors 2+3 100% of 1
+    26 plant  8 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.927); floors 2+3 100% of 20
+    27 plant  8 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.984); floors 2+3 100% of 20
+    28 plant  8 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.926); floors 2+3 100% of 20
+    29 plant  8 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.945); floors 2+3 100% of 20
+    30 plant  9 fold/drawn      floor 1 pass; readback 100% (lm 0.0080, amb2 0.139); null fails 100% (lm 0.998); floors 2+3 100% of 1
+    31 plant  9 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.999); floors 2+3 100% of 20
+    32 plant  9 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.999); floors 2+3 100% of 20
+    33 plant  9 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.999); floors 2+3 100% of 20
+    34 plant  9 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.999); floors 2+3 100% of 20
+    35 plant 10 fold/drawn      floor 1 pass; readback 100% (lm 0.0011, amb2 0.046); null fails 100% (lm 0.876); floors 2+3 100% of 1
+    36 plant 10 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.034); null fails 100% (lm 0.895); floors 2+3 100% of 20
+    37 plant 11 fold/drawn      floor 1 pass; readback 100% (lm 0.0090, amb2 0.159); null fails 100% (lm 0.999); floors 2+3 100% of 1
+    38 plant 11 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.999); floors 2+3 100% of 20
+    39 plant 11 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.999); floors 2+3 100% of 20
+    40 plant 11 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.998); floors 2+3 100% of 20
+    41 plant 11 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.998); floors 2+3 100% of 20
+    42 plant 12 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.999); floors 2+3 100% of 1
+    43 plant 12 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.999); floors 2+3 100% of 20
+    44 plant 13 fold/drawn      floor 1 pass; readback 100% (lm 0.0168, amb2 0.182); null fails 100% (lm 0.901); floors 2+3 100% of 1
+    45 plant 13 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.903); floors 2+3 100% of 20
+    46 plant 13 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.961); floors 2+3 100% of 20
+    47 plant 13 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.899); floors 2+3 100% of 20
+    48 plant 13 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.964); floors 2+3 100% of 20
+    49 plant 14 fold/drawn      floor 1 pass; readback 100% (lm 0.0091, amb2 0.124); null fails 100% (lm 0.889); floors 2+3 100% of 1
+    50 plant 14 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.867); floors 2+3 100% of 20
+    51 plant 14 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.931); floors 2+3 100% of 20
+    52 plant 14 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.865); floors 2+3 100% of 20
+    53 plant 14 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.939); floors 2+3 100% of 20
+    54 plant 15 fold/drawn      floor 1 pass; readback 100% (lm 0.0158, amb2 0.177); null fails 100% (lm 0.911); floors 2+3 100% of 1
+    55 plant 15 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.911); floors 2+3 100% of 20
+    56 plant 15 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.972); floors 2+3 100% of 20
+    57 plant 15 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.912); floors 2+3 100% of 20
+    58 plant 15 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.970); floors 2+3 100% of 20
+    59 plant 16 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.928); floors 2+3 100% of 1
+    60 plant 16 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.983); floors 2+3 100% of 20
+    61 plant 17 fold/drawn      floor 1 pass; readback 100% (lm 0.0005, amb2 0.029); null fails 100% (lm 0.911); floors 2+3 100% of 1
+    62 plant 17 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.026); null fails 100% (lm 0.999); floors 2+3 100% of 20
+    63 plant 18 fold/drawn      floor 1 pass; readback 100% (lm 0.0023, amb2 0.045); null fails 100% (lm 0.963); floors 2+3 100% of 1
+    64 plant 18 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.025); null fails 100% (lm 0.986); floors 2+3 100% of 20
+    65 plant 19 fold/drawn      floor 1 pass; readback 100% (lm 0.0011, amb2 0.038); null fails 100% (lm 0.931); floors 2+3 100% of 1
+    66 plant 19 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.024); null fails 100% (lm 0.965); floors 2+3 100% of 20
+    67 plant 20 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.907); floors 2+3 100% of 1
+    68 plant 20 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.894); floors 2+3 100% of 20
+    69 plant 21 fold/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.848); floors 2+3 100% of 1
+    70 plant 21 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.947); floors 2+3 100% of 20
+    71 plant 22 fold/drawn      floor 1 pass; readback 100% (lm 0.0042, amb2 0.063); null fails 100% (lm 0.900); floors 2+3 100% of 1
+    72 plant 22 merge/drawn     floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.892); floors 2+3 100% of 20
+    73 plant 22 merge/designed  floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.960); floors 2+3 100% of 20
+    74 plant 22 drop/drawn      floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.895); floors 2+3 100% of 20
+    75 plant 22 drop/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.000); null fails 100% (lm 0.955); floors 2+3 100% of 20
+    76 plant 23 fold/drawn      floor 1 pass; readback 100% (lm 0.0011, amb2 0.042); null fails 100% (lm 0.890); floors 2+3 100% of 1
+    77 plant 23 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.021); null fails 100% (lm 0.967); floors 2+3 100% of 20
+    78 plant 24 fold/drawn      floor 1 pass; readback 100% (lm 0.0006, amb2 0.042); null fails 100% (lm 0.900); floors 2+3 100% of 1
+    79 plant 24 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.029); null fails 100% (lm 0.897); floors 2+3 100% of 20
+    80 plant 25 fold/drawn      floor 1 pass; readback 100% (lm 0.0011, amb2 0.048); null fails 100% (lm 0.952); floors 2+3 100% of 1
+    81 plant 25 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.026); null fails 100% (lm 0.950); floors 2+3 100% of 20
+    82 plant 26 fold/drawn      floor 1 pass; readback 100% (lm 0.0014, amb2 0.051); null fails 100% (lm 0.814); floors 2+3 100% of 1
+    83 plant 26 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.024); null fails 100% (lm 0.883); floors 2+3 100% of 20
+    84 plant 27 fold/drawn      floor 1 pass; readback 100% (lm 0.0012, amb2 0.044); null fails 100% (lm 0.927); floors 2+3 100% of 1
+    85 plant 27 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.024); null fails 100% (lm 0.992); floors 2+3 100% of 20
+    86 plant 28 fold/drawn      floor 1 pass; readback 100% (lm 0.0012, amb2 0.048); null fails 100% (lm 0.806); floors 2+3 100% of 1
+    87 plant 28 fold/designed   floor 1 pass; readback 100% (lm 0.0000, amb2 0.022); null fails 100% (lm 0.848); floors 2+3 100% of 20
+
+  REGRESS: fold with the drawn key, draw 1 (45 texts) equal to the check of measure 2 in 29 of 29 plants (29 plants in the parts of measure 2) -> SAME
+
+  CONTROLS (must fail): blind lmcer 0.932 amb2 1.000 -> FAILS, OK; garbled lmcer 0.389 amb2 0.971 -> FAILS, OK
+  CHECK PASSED (readback >= 95% every variant True, nulls fail True, floor 1 True, floors 2+3 joint True, controls fail True, regress True)

@@ -952,8 +952,12 @@ def job_lines(space_name: str, shards: int, readback: str = "mark") -> list[str]
 SINGLES_PER_JOB = {"cut": 22, "complement": 3}
 BLOCKS_PER_JOB = {"cut": 17, "complement": 2}
 FLOOR1_CLASSES_PER_JOB = 100
-# Measure 3 cut (l2x shards a seeing job, rule blocks a class job) per alphabet x key, for ~10 to 20 min a job.
-PER_JOB_M3 = {("fold", "drawn"): (3, 2), ("fold", "designed"): (6, 4), ("merge", "drawn"): (4, 3), ("merge", "designed"): (4, 3), ("drop", "drawn"): (4, 3), ("drop", "designed"): (4, 3)}
+# Measure 3 cut (l2x shards a seeing job, rule blocks a class job) per alphabet x key, for ~13 to 15 min a job (24 Oct
+# 2026, x86 pool by try: a seeing core 0.14 s floor 1 + readback and 12.5 s floors 2+3 when it reads back, a rule block
+# 59 s; 74 seeing cores an l2x shard, 26 of them on inputs of >= 19 cells; read back fold 39 % (>= 19 cells) / 21 %
+# (< 19), designed 55 %, merge 34 / 42 %, drop 29 / 41 % drawn / designed, 240 random floor-1 survivors). One real line
+# of every file by try: 9 to 16 min, but 15 rule blocks of merge / drop with the drawn key 33 to 37 min: 8 blocks there.
+PER_JOB_M3 = {("fold", "drawn"): (3, 15), ("fold", "designed"): (5, 10), ("merge", "drawn"): (4, 8), ("merge", "designed"): (3, 12), ("drop", "drawn"): (5, 8), ("drop", "designed"): (3, 12)}
 L2X_JOBS_PER_HOUR = 99
 
 
@@ -1588,7 +1592,9 @@ def check_summary_m3(args: argparse.Namespace) -> None:
         print(f"  INCOMPLETE: variants missing {missing}, controls {sorted(controls)}")
         return
     codes = recs[0]["codes"]
-    need = sum(1 << codes.index(c) for c in kept2)
+    drawn = [j for j in range(len(variants)) if recs[j]["draws"] > 1]
+    kept = kept_m3(recs, drawn, kept2, codes)
+    need = sum(1 << codes.index(c) for c in kept)
 
     def joint(r: dict, cs: int) -> float | None:
         per = CHECK_LANGUAGES * len(sx.AXIS_F)
@@ -1597,6 +1603,7 @@ def check_summary_m3(args: argparse.Namespace) -> None:
         nan = sum(1 << codes.index(c) for c in r["nan"])
         return statistics.fmean(any((m | nan) & cs == cs for m in r["masks"][d * per : (d + 1) * per]) for d in range(r["draws"]))
 
+    print(f"\n  kept under measure 3: {', '.join(kept)}" + (f" (dropped from measure 2's: {', '.join(c for c in kept2 if c not in kept)})" if kept != kept2 else " (as measure 2)"))
     print("\n  PER VARIANT: floor 1; readback (lmcer median, amb2 median); null fails; floors 2+3 joint of the kept over its draws")
     rb_ok = null_ok = f1_ok = f23_ok = True
     for j, (i, core) in enumerate(variants):
@@ -1629,7 +1636,36 @@ def check_summary_m3(args: argparse.Namespace) -> None:
     controls_ok = not any(v["passed"] for v in controls.values())
     passed = rb_ok and null_ok and f1_ok and f23_ok and controls_ok and regress is not False
     print(f"  CHECK {'PASSED' if passed else 'FAILED'} (readback >= {KEEP:.0%} every variant {rb_ok}, nulls fail {null_ok}, floor 1 {f1_ok}, floors 2+3 joint {f23_ok}, controls fail {controls_ok}, regress {regress})")
-    sieve_data.put("sieve_pool_check_m3", {"measure": 3, "kept": kept2, "passed": passed, "readback_ok": rb_ok, "nulls_fail": null_ok, "floor1_ok": f1_ok, "floors23_ok": f23_ok, "controls_fail": controls_ok, "regress": regress, "variants": len(variants)})
+    sieve_data.put("sieve_pool_check_m3", {"measure": 3, "kept": kept, "passed": passed, "readback_ok": rb_ok, "nulls_fail": null_ok, "floor1_ok": f1_ok, "floors23_ok": f23_ok, "controls_fail": controls_ok, "regress": regress, "variants": len(variants)})
+
+
+def kept_m3(recs: dict[int, dict], drawn: list[int], kept2: list[str], codes: list[str]) -> list[str]:
+    """
+    As check_summary for measure 2, over the variants with draws: a kept condition of measure 2 stays when every
+    variant passes it in >= KEEP of its draws, then while some variant's joint is under KEEP the condition whose
+    removal raises the lowest joint most is dropped. Prints what it drops.
+    """
+    per = CHECK_LANGUAGES * len(sx.AXIS_F)
+
+    def p_pass(j: int, cs: list[str]) -> float:
+        r = recs[j]
+        need = sum(1 << codes.index(c) for c in cs)
+        nan = sum(1 << codes.index(c) for c in r["nan"])
+        return statistics.fmean(any((m | nan) & need == need for m in r["masks"][d * per : (d + 1) * per]) for d in range(r["draws"]))
+
+    keep = []
+    for c in kept2:
+        low = min(p_pass(j, [c]) for j in drawn)
+        print(f"  {c:5} P(pass) min over {len(drawn)} variants {low:4.0%}  {'KEEP' if low >= KEEP else 'DROP'}")
+        if low >= KEEP:
+            keep.append(c)
+    joint = [p_pass(j, keep) for j in drawn]
+    while keep and min(joint) < KEEP:
+        worst = max(keep, key=lambda c: (min(p_pass(j, [k for k in keep if k != c]) for j in drawn), statistics.fmean(p_pass(j, [k for k in keep if k != c]) for j in drawn)))
+        keep.remove(worst)
+        joint = [p_pass(j, keep) for j in drawn]
+        print(f"  joint under {KEEP:.0%}: dropped {worst}; joint min now {min(joint):.0%}")
+    return keep
 
 
 PREDICTION_M3 = """PREDICTION (written before the numbers of this run, 24 Oct 2026): every variant reads back by lmcer in >= 95 % of the

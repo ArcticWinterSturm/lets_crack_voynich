@@ -1,0 +1,28 @@
+{
+ "measure": 3,
+ "kept": [
+  "M1",
+  "M4",
+  "M6",
+  "M7",
+  "M8",
+  "M9e",
+  "M9a",
+  "M11",
+  "M13",
+  "M15",
+  "M16",
+  "M21",
+  "M27h",
+  "M27x",
+  "M28"
+ ],
+ "passed": true,
+ "readback_ok": true,
+ "nulls_fail": true,
+ "floor1_ok": true,
+ "floors23_ok": true,
+ "controls_fail": true,
+ "regress": true,
+ "variants": 88
+}
