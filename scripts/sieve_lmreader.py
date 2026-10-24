@@ -10,7 +10,8 @@ lmcer     a reader who knows the key, the setting and the language: every cipher
           letter string of its cells; per line a beam (BEAM) over the strings of the words, scored by a letter
           trigram of the text's language (the language's words run on without spaces, add-one smoothing); the
           share of letters of the best reading that differ from the plain text (edit distance per word / letters).
-          A word with more than MAX_STRINGS cuts or strings is read as nothing (all its letters wrong).
+          A word with more than MAX_STRINGS cuts or strings, or with no cut at all (a reader with another
+          codebook than the scribe's, sieve_pool.twin_readback), is read as nothing (all its letters wrong).
 Key       designed_key: the key a designer could pick on an input with at least as many cells as letters: drop
           the cell with the most shared pieces (over every turn x quarter) until as many are left as letters, the
           frequent letters on the cleanest cells. None when the input has fewer cells than letters.
@@ -49,7 +50,7 @@ def lmcer_errors(lines, reader, on_cell: dict[int, list[str]], lm: Trigram, chec
         for w in line:
             truth = "".join(w.chars)
             cell_cuts = cuts(reader, w)
-            strings = strings_of(cell_cuts, on_cell) if cell_cuts is not None else None
+            strings = strings_of(cell_cuts, on_cell) if cell_cuts else None
             if strings is None:
                 strings = [""]
             elif check_truth and truth not in strings:

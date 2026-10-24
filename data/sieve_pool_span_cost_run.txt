@@ -1,0 +1,26 @@
+SPAN FAMILY: time of a job by try (24 Oct 2026, measure 3, the kept conditions of measure 3 by --kept) and the cost of every job file.
+A seeing job's output was cut at 40 kB in the middle: its time = the seconds of the records left x (cores in the final report / records left).
+  l2u fold drawn, seeing (3 shards), vps      16.5 min  (105 records in the output, 191 cores in the report)
+  l2u fold drawn, seeing, rpi5-16             16.9 min  (112 records in the output, 190 cores in the report)
+  l2u fold drawn, class (15 blocks), vps      23.3 min  (15 records in the output, 408 cores in the report)
+  l2u fold drawn, class, rpi5-16              32.3 min  (15 records in the output, 429 cores in the report)
+  l2u merge drawn, seeing (4 shards), vps     13.7 min  (110 records in the output, 212 cores in the report)
+  l2u merge drawn, class (8 blocks), vps      17.8 min  (8 records in the output, 277 cores in the report)
+  l2uo fold drawn, seeing (3 shards), vps     23.8 min  (107 records in the output, 298 cores in the report)
+  l2uo fold drawn, class (15 blocks), vps     16.5 min  (15 records in the output, 463 cores in the report)
+
+  COST (x86 times of vps; rpi5-16 is 1.0 to 1.4x slower; a pool day = 47 core-days; the designed key's job sizes differ from the drawn's, its time is the drawn's: an estimate)
+  sieve_pool_l2u3_cut_jobs.txt               4666 jobs (3755 seeing x 16.5 min + 911 class x 23.3 min; measured):   1,386 core-h =   57.8 core-days = 1.23 pool days
+  sieve_pool_l2u3des_cut_jobs.txt            2936 jobs (2253 seeing x 16.5 min + 683 class x 23.3 min; as the drawn key):     885 core-h =   36.9 core-days = 0.78 pool days
+  sieve_pool_l2u3merge_cut_jobs.txt          3660 jobs (2816 seeing x 13.7 min + 844 class x 17.8 min; measured):     893 core-h =   37.2 core-days = 0.79 pool days
+  sieve_pool_l2u3mergedes_cut_jobs.txt       4318 jobs (3755 seeing x 13.7 min + 563 class x 17.8 min; as the drawn key):   1,023 core-h =   42.6 core-days = 0.91 pool days
+  sieve_pool_l2u3drop_cut_jobs.txt           3097 jobs (2253 seeing x 13.7 min + 844 class x 17.8 min; as merge (not measured)):     764 core-h =   31.8 core-days = 0.68 pool days
+  sieve_pool_l2u3dropdes_cut_jobs.txt        4318 jobs (3755 seeing x 13.7 min + 563 class x 17.8 min; as merge, drawn key):   1,023 core-h =   42.6 core-days = 0.91 pool days
+  sieve_pool_l2uo3_cut_jobs.txt             12057 jobs (11263 seeing x 23.8 min + 794 class x 16.5 min; measured):   4,688 core-h =  195.4 core-days = 4.16 pool days
+  sieve_pool_l2uo3des_cut_jobs.txt           7253 jobs (6758 seeing x 23.8 min + 495 class x 16.5 min; as the drawn key):   2,818 core-h =  117.4 core-days = 2.50 pool days
+  sieve_pool_l2uo3merge_cut_jobs.txt         9296 jobs (8447 seeing x 19.8 min + 849 class x 12.6 min; l2uo fold x l2u merge/fold):   2,960 core-h =  123.3 core-days = 2.62 pool days
+  sieve_pool_l2uo3mergedes_cut_jobs.txt     11829 jobs (11263 seeing x 19.8 min + 566 class x 12.6 min; l2uo fold x l2u merge/fold, drawn key):   3,827 core-h =  159.5 core-days = 3.39 pool days
+  sieve_pool_l2uo3drop_cut_jobs.txt          7607 jobs (6758 seeing x 19.8 min + 849 class x 12.6 min; l2uo fold x l2u merge/fold):   2,404 core-h =  100.2 core-days = 2.13 pool days
+  sieve_pool_l2uo3dropdes_cut_jobs.txt      11829 jobs (11263 seeing x 19.8 min + 566 class x 12.6 min; l2uo fold x l2u merge/fold, drawn key):   3,827 core-h =  159.5 core-days = 3.39 pool days
+  l2u all six files: 5,975 core-h = 249 core-days = 5.3 pool days
+  l2uo all six files: 20,525 core-h = 855 core-days = 18.2 pool days

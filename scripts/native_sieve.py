@@ -895,6 +895,8 @@ def selfcheck(args: argparse.Namespace) -> None:
     want = set(kept) | {"M1"}
     texts = records = readbacks3 = 0
     t_py = t_nat = t_py3 = t_nat3 = 0.0
+    stem = Path(sys.argv[0]).stem
+    progress = sp.Progress(stem, args.cores, 0) if stem.startswith("try_") else None
     for c in range(args.cores):
         index = pick.randrange(space.size)
         core = space.core_at(index)
@@ -962,6 +964,9 @@ def selfcheck(args: argparse.Namespace) -> None:
         if not same(recs[False], recs[True]):
             raise SystemExit(f"DIFFER floors 2+3: core {index} {core} / {scribe} hand {hand}: {recs[False]} vs {recs[True]}")
         print(f"core {c + 1}/{args.cores} {core}: {args.scribes} texts, the readback and floors 2+3 of hand {hand} ({recs[True]['texts']} texts) the same", flush=True)
+        if progress:
+            progress.done += 1
+            progress.put("selfcheck cores", force=c + 1 == args.cores)
     module.ACTIVE = module.LIB is not None
     print(f"selfcheck passed: {texts} texts with their measures and rng, {records} readbacks and records of floors 2+3, bit for bit; "
           f"a text with every measure (the scan stops at the first failing one) {t_py / texts:.3f} s python, {t_nat / texts:.3f} s native; "
