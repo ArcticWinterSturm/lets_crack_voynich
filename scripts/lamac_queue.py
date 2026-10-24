@@ -189,6 +189,7 @@ VANISHED = -1000
 TAKEN_ELSEWHERE = 3
 STOPPED = 4
 NOT_YET = 5
+UNRUNNABLE = -1001
 DEFER_SECONDS = 900
 DEFER_LIMIT = 48
 DEFER_TTL = 3 * 86400
@@ -911,6 +912,15 @@ class Runner:
         self.failed_at[name] = time.time()
         log(f"{name} killed (SIGKILL, {count} of {KILL_LIMIT}), put back into the queue; not taken here for an hour")
 
+    def reject(self, receipt: str, line: str) -> None:
+        """
+        A message no job can be launched from (no words, or quoting shlex cannot split) into the DLQ, not taken
+        again: on 24 Oct 2026 seventeen such messages in `cpu` took down every runner that reached them.
+        """
+        stored = self.api.dead_letter("unrunnable", line, UNRUNNABLE, f"no job in the message: {line[:200]!r}")
+        self.api.ack(receipt)
+        log(f"a message with no job in it ({line[:80]!r}), stored in the DLQ as {stored}")
+
     def defer(self, name: str, r: Running) -> None:
         """A job whose lower floor is missing: back into the queue after DEFER_SECONDS, into the DLQ after DEFER_LIMIT deferrals."""
         line = shlex.join(r.job.args)
@@ -1099,8 +1109,12 @@ class Runner:
                     break
                 receipt, line = taken
                 unsettled = receipt
-                job = Job(shlex.split(line))
+                job = parsed_job(line)
                 took_any = True
+                if job is None:
+                    self.reject(receipt, line)
+                    unsettled = None
+                    continue
                 if job.is_try and not job.may_run_on(self.api.host):
                     self.api.put_back(receipt)
                     left_alone.add(taken_topic)
@@ -1194,7 +1208,10 @@ class Runner:
             taken = self.api.take_job(topic)
             if taken is None:
                 continue
-            waiting_job = Job(shlex.split(taken[1]))
+            waiting_job = parsed_job(taken[1])
+            if waiting_job is None:
+                self.reject(*taken)
+                continue
             waiting = waiting_job.name
             if skip and waiting.startswith(skip):
                 self.park(taken[0], taken[1], waiting)
@@ -1496,6 +1513,15 @@ def stop_orphans(known: set[int], why: str, kill=os.kill, processes=breaker_proc
         log(f"{name} (PID {pid}): orphan process, not held by this runner, SIGTERM ({why})")
         stopped.append(name)
     return stopped
+
+
+def parsed_job(line: str) -> "Job | None":
+    """The job of a message line, None when there is none to launch (launch reads its first word)."""
+    try:
+        args = shlex.split(line)
+    except ValueError:
+        return None
+    return Job(args) if args else None
 
 
 def job_name(job: list[str]) -> str:

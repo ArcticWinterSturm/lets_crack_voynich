@@ -2311,3 +2311,16 @@ def test_a_try_gone_while_no_runner_watched_it_goes_back_not_as_a_result(data_di
     r.adopt_running()
     r.settle_ended()
     assert api.results == [] and [l for _, l, _ in api.visible] == [line] and f"voynich/inflight/{name}" not in api.kv
+
+
+def test_a_message_with_no_job_goes_to_the_dead_letter_queue_and_the_round_goes_on(data_dir):
+    """24 Oct 2026: messages with no words in `cpu` made launch fail on args[0] and took every runner down."""
+    api = FakeApi()
+    api.visible.append(("e0", "", "cpu"))
+    api.visible.append(("e1", "jadro: --unit 'letter", "cpu"))
+    api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.round()
+    assert [d["code"] for d in api.dlq] == [queue.UNRUNNABLE, queue.UNRUNNABLE]
+    assert {"e0", "e1"} <= set(api.acked)
+    assert [j.name for j, _ in procs] == ["jadro_letter_ofr"]
