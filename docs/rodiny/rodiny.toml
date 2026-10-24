@@ -1497,7 +1497,7 @@ writeup = "sito_stroju"
 status = "reads"
 note = "Jobs ...h<hand>_<n>of<k>: a few programs x NULL_N machines; summary --version 2 pools their dl per hand x program with the far ones."
 remotefox = "Každého slibného kandidáta prověřit čtením jiného textu, výsledek vedle nul (23. 10.)."
-agent = "Nula = náhodná jádra téhož programu s jiným čtením a jádra libovolného programu, 8 na program; přeživší proti rozložení jejich dl (z přes medián/MAD) (agent 24. 10.)."
+agent = "Nula = náhodná jádra téhož programu s jiným čtením a jádra libovolného programu, 8 na program; přeživší musí mít dl pod každým z nich (agent 24. 10. večer)."
 
 [[family]]
 id = "survdl"

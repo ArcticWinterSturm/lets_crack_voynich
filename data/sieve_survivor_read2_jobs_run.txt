@@ -1,0 +1,1 @@
+320 jobs in sieve_survivor_read2_jobs.txt: 299 part jobs of <= 2 groups (597 groups), 21 null jobs of <= 3 programs x 8 machines (496 readings); estimate 79 core-h (x86: SEC_HAND2 55 s, SEC_PLANT2 15 s, SEC_NULL2 40 s)

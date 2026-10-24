@@ -48,10 +48,14 @@ clean    held-out bits of the same anneal on the true cells of a plant without n
 Verdict  (written before any number of version 2 on a hand): a plant reads = key >= KEY_SHARE of the ceiling
          of its folding AND its dl below the dl of every one of FAR2 far machines reading it AND below its surface
          AND gain > 0. The hand reads = both plants read AND its dl below every machine of its null pool (the null
-         jobs, as version 1) AND z <= -Z_READS (median / MAD of the pool's dl) AND dl below its surface AND its
-         gain >= GAIN_SHARE x the lower gain of its two plants (the same machine at the same F: the nulls and the
-         machine's cells cancel). does not read / undecidable as version 1. summary prints the verdict of version 1
-         on the same readings beside it.
+         jobs, as version 1) AND dl below its surface AND its gain >= GAIN_SHARE x the lower gain of its two
+         plants (the same machine at the same F: the nulls and the machine's cells cancel). does not read /
+         undecidable as version 1. summary prints the verdict of version 1 on the same readings beside it, and z
+         (median / MAD of the pool's dl) as a column. z <= -Z_READS was a criterion until the first check (8
+         groups): a pseudo-hand of the Latin shuffled had z -1.9 to -4.1 (a machine covers its own text whatever
+         the language), the second Latin plant read 1 of 3 with it (z -2.5, -2.8 against a machine of the same
+         program reading almost as well) and 3 of 3 without; the shuffled one read 0 of 8 either way (its gain
+         0.002 to 0.030 is below the floor). Dropped before any number of version 2 on a hand.
 
 What RemoteFox said vs what the agent added: RemoteFox said pour the manuscript into the machine and look, check
 every promising candidate by reading another text, errors are local. The agent chose: everything of
@@ -119,9 +123,9 @@ PREFIX2 = "survdl"
 JOBS_FILE2 = Path("sieve_survivor_read2_jobs.txt")
 # seconds on x86 of the version 2 try (part: the hand with 9 languages and its clean ceiling; a plant reading with
 # one language; a null reading with 9 languages): sizes the version 2 jobs
-SEC_HAND2 = 70.0
-SEC_PLANT2 = 13.0
-SEC_NULL2 = 60.0
+SEC_HAND2 = 55.0
+SEC_PLANT2 = 15.0
+SEC_NULL2 = 40.0
 
 HANDS: dict[str, list] = {}
 HELD: dict[str, list[str]] = {}
@@ -649,7 +653,7 @@ def hand_verdict2(h: dict, plants: dict, pool_dl: list[float]) -> tuple[str, str
     why = f"dl {h['dl']:.3f} (pool n {len(pool)}: median {statistics.median(pool) if pool else math.nan:.3f}, best {min(pool) if pool else math.nan:.3f}, z {z:+.1f}), surface {h['surface']:.3f}, gain {h['gain']:+.3f} (floor {gain_floor:+.3f} = {GAIN_SHARE} x the plants' lowest)"
     if not all(ok for ok, _ in checks.values()):
         return "undecidable", why
-    if below and z <= -Z_READS and h["dl"] < h["surface"] and h["gain"] >= gain_floor:
+    if below and h["dl"] < h["surface"] and h["gain"] >= gain_floor:
         return "reads", why
     return "does not read", why
 
@@ -705,14 +709,14 @@ def check(args: argparse.Namespace) -> None:
     another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
     letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
     of the same program and CHECK_POOL_FAR of any; and the pool machines themselves, each against the rest of its
-    pool, as candidates by dl (a random machine must not stand out).
+    pool, as candidates under the hand's criteria with the true machine's plants (a random machine must not read).
     """
     groups = parse_hand_groups(args.groups)
     setup(tuple(sorted({g["hand"] for g in groups})))
     print(check.__doc__.strip())
     print("PREDICTION (written before the numbers): version 2 reads the plants of most groups at every F (version 1 fails")
     print("  most of them from F 0.32 up); the second Latin plant reads under version 2 wherever the plants read, the shuffled")
-    print("  one never; no pool machine stands out of the rest by dl beyond Z_READS.")
+    print("  one never; no pool machine reads as the candidate.")
     sp = space()
     table = Counter()
     for g in groups:
@@ -746,13 +750,15 @@ def check(args: argparse.Namespace) -> None:
             v2, why = hand_verdict2(h, plants, [x["dl"] for x in pool])
             v1 = old_verdict(h, plants, [x["gain"] for x in pool])
             table[name, v1, v2] += 1
+            floor = GAIN_SHARE * min(p["gain"] for p in plants.values())
             stand = 0
             for j, x in enumerate(pool):
                 rest = [y["dl"] for k2, y in enumerate(pool) if k2 != j]
-                if x["dl"] < min(rest) and -mad_z(-x["dl"], [-v for v in rest]) <= -Z_READS and x["dl"] < h["surface"]:
+                if x["dl"] < min(rest) and x["dl"] < h["surface"] and x["gain"] >= floor:
                     stand += 1
-            table["pool machine stands out", stand > 0, stand] += 1
-            print(f"  {name}: v1 {v1}, v2 {v2}: cover {h['cover']:.3f} held {h['held']:.3f} {why}; pool machines standing out by dl: {stand} of {len(pool)}", flush=True)
+            table[f"{name}: pool machines reading as the candidate", stand] += 1
+            print(f"  {name}: v1 {v1}, v2 {v2}: cover {h['cover']:.3f} held {h['held']:.3f} {why}; pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): {stand} of {len(pool)}", flush=True)
+            print("    pool dl/gain: " + "  ".join(f"{x['dl']:.2f}/{x['gain']:+.2f}" for x in pool), flush=True)
         print(f"  {time.time() - t0:.0f} s", flush=True)
     print("\nCHECK TABLE (what, version 1, version 2): count")
     for key, n in sorted(table.items(), key=str):

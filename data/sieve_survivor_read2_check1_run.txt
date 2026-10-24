@@ -1,0 +1,128 @@
+FIRST CHECK ROUND (24 Oct 2026 ~19:00, try on vps and rpi5-16-compute-1): the hand criterion still had z <= -Z_READS, the pool line counted machines standing out by dl alone (with z, no gain floor). The criterion was changed after this round, before any version 2 number of a hand: see the module docstring, Verdict.
+
+== exit code 0 on vps (7fd5d6)
+Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
+another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
+letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
+of the same program and CHECK_POOL_FAR of any; and the pool machines themselves, each against the rest of its
+pool, as candidates by dl (a random machine must not stand out).
+PREDICTION (written before the numbers): version 2 reads the plants of most groups at every F (version 1 fails
+  most of them from F 0.32 up); the second Latin plant reads under version 2 wherever the plants read, the shuffled
+  one never; no pool machine stands out of the rest by dl beyond Z_READS.
+
+hand 1 | in1item . out1spoke | page k0 | cell one | quarters hands char input | scribe letter null inside state update q prefix_o_next marker line_first state | F 0.32
+  plant latin   : v1 reads, v2 reads: key 90% of ceiling 100%, dl 1.907 rank 1/13 among far (best far 3.180), surface 2.195, gain +0.269, held 4.569 (clean ceiling 3.881)
+  plant oldczech: v1 no, v2 reads: key 96% of ceiling 100%, dl 1.685 rank 1/13 among far (best far 2.716), surface 2.028, gain +0.247, held 4.406 (clean ceiling 3.765)
+  second latin plant: v1 undecidable, v2 does not read: cover 0.945 held 4.628 dl 1.778 (pool n 12: median 3.585, best 1.925, z -2.5), surface 2.061, gain +0.162 (floor +0.124 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  shuffled latin: v1 undecidable, v2 does not read: cover 0.936 held 4.765 dl 2.012 (pool n 12: median 3.666, best 2.200, z -2.4), surface 2.254, gain +0.014 (floor +0.124 = 0.5 x the plants' lowest); pool machines standing out by dl: 1 of 12
+  931 s
+
+hand 2 | in1item . out1spoke | prevword k4 | cell beak | quarters free word input | scribe group null seamword state update q prefix_o_next marker word_first state | F 0.41
+  plant latin   : v1 no, v2 reads: key 86% of ceiling 100%, dl 1.741 rank 1/13 among far (best far 3.387), surface 2.134, gain +0.265, held 4.661 (clean ceiling 3.535)
+  plant oldczech: v1 reads, v2 reads: key 85% of ceiling 100%, dl 1.514 rank 1/13 among far (best far 3.805), surface 2.076, gain +0.206, held 4.572 (clean ceiling 3.498)
+  second latin plant: v1 undecidable, v2 reads: cover 0.962 held 4.669 dl 1.716 (pool n 12: median 3.796, best 2.112, z -3.6), surface 2.226, gain +0.128 (floor +0.103 = 0.5 x the plants' lowest); pool machines standing out by dl: 1 of 12
+  shuffled latin: v1 undecidable, v2 does not read: cover 0.979 held 4.782 dl 1.919 (pool n 12: median 3.790, best 2.353, z -4.1), surface 2.444, gain +0.030 (floor +0.103 = 0.5 x the plants' lowest); pool machines standing out by dl: 1 of 12
+  895 s
+
+CHECK TABLE (what, version 1, version 2): count
+  ('plant', False, True): 2
+  ('plant', True, True): 2
+  ('pool machine stands out', False, 0): 1
+  ('pool machine stands out', True, 1): 3
+  ('second latin plant', 'undecidable', 'does not read'): 1
+  ('second latin plant', 'undecidable', 'reads'): 1
+  ('shuffled latin', 'undecidable', 'does not read'): 2
+
+== exit code 0 on rpi5-16-compute-1 (672a27)
+Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
+another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
+letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
+of the same program and CHECK_POOL_FAR of any; and the pool machines themselves, each against the rest of its
+pool, as candidates by dl (a random machine must not stand out).
+PREDICTION (written before the numbers): version 2 reads the plants of most groups at every F (version 1 fails
+  most of them from F 0.32 up); the second Latin plant reads under version 2 wherever the plants read, the shuffled
+  one never; no pool machine stands out of the rest by dl beyond Z_READS.
+
+hand 1 | in1item . out1below | prevfirst k3 | cell beak | quarters hands line input | scribe group null word state skip q prefix_o_next marker word_first state | F 0.5
+  plant latin   : v1 no, v2 no: key 27% of ceiling 100%, dl 2.901 rank 1/13 among far (best far 3.617), surface 3.264, gain +0.081, held 4.413 (clean ceiling 4.049)
+  plant oldczech: v1 no, v2 no: key 38% of ceiling 100%, dl 2.952 rank 1/13 among far (best far 3.303), surface 3.382, gain +0.095, held 4.312 (clean ceiling 3.691)
+  second latin plant: v1 undecidable, v2 undecidable: cover 0.982 held 4.271 dl 3.099 (pool n 12: median 3.734, best 3.570, z -3.8), surface 3.495, gain +0.044 (floor +0.041 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  shuffled latin: v1 undecidable, v2 undecidable: cover 0.961 held 4.265 dl 2.982 (pool n 12: median 3.735, best 3.491, z -2.2), surface 3.457, gain +0.040 (floor +0.041 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  687 s
+
+hand 2 | in1item . out1below | prevword k12 | cell beak | quarters none | scribe syllable null word state update q prefix_o_seam marker word_first state | F 0.5
+  plant latin   : v1 no, v2 no: key 19% of ceiling 100%, dl 2.940 rank 1/13 among far (best far 3.746), surface 3.240, gain +0.078, held 4.363 (clean ceiling 3.925)
+  plant oldczech: v1 no, v2 no: key 21% of ceiling 100%, dl 2.665 rank 1/13 among far (best far 3.425), surface 2.822, gain +0.058, held 4.179 (clean ceiling 3.527)
+  second latin plant: v1 undecidable, v2 undecidable: cover 0.985 held 4.280 dl 2.721 (pool n 12: median 3.729, best 3.207, z -2.9), surface 3.071, gain +0.071 (floor +0.029 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  shuffled latin: v1 undecidable, v2 undecidable: cover 0.995 held 4.309 dl 2.915 (pool n 12: median 3.550, best 3.222, z -3.7), surface 3.042, gain +0.002 (floor +0.029 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  787 s
+
+CHECK TABLE (what, version 1, version 2): count
+  ('plant', False, False): 4
+  ('pool machine stands out', False, 0): 4
+  ('second latin plant', 'undecidable', 'undecidable'): 2
+  ('shuffled latin', 'undecidable', 'undecidable'): 2
+
+== exit code 0 on vps (c1b280)
+Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
+another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
+letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
+of the same program and CHECK_POOL_FAR of any; and the pool machines themselves, each against the rest of its
+pool, as candidates by dl (a random machine must not stand out).
+PREDICTION (written before the numbers): version 2 reads the plants of most groups at every F (version 1 fails
+  most of them from F 0.32 up); the second Latin plant reads under version 2 wherever the plants read, the shuffled
+  one never; no pool machine stands out of the rest by dl beyond Z_READS.
+
+hand 1 | in1item . out2arc | letter/w1+1 k10 | cell beak | quarters inscriptions word both | scribe group null seamword state skip q none marker line_first state | F 0.14
+  plant latin   : v1 no, v2 no: key 40% of ceiling 100%, dl 3.309 rank 1/13 among far (best far 3.590), surface 3.263, gain +0.159, held 4.552 (clean ceiling 3.685)
+  plant oldczech: v1 no, v2 no: key 19% of ceiling 100%, dl 3.215 rank 1/13 among far (best far 3.634), surface 3.342, gain +0.149, held 3.971 (clean ceiling 3.732)
+  second latin plant: v1 undecidable, v2 undecidable: cover 0.975 held 4.186 dl 3.420 (pool n 12: median 3.861, best 3.679, z -2.0), surface 3.467, gain +0.110 (floor +0.075 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  shuffled latin: v1 undecidable, v2 undecidable: cover 0.974 held 4.203 dl 3.475 (pool n 12: median 3.891, best 3.735, z -2.4), surface 3.487, gain +0.015 (floor +0.075 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  634 s
+
+hand 2 | in1sign . out1below | prevword k16 | cell beak | quarters free char input | scribe word null word state skip q prefix_o_next marker word_first state | F 0.23
+  plant latin   : v1 no, v2 no: key 19% of ceiling 88%, dl 3.480 rank 1/13 among far (best far 3.586), surface 3.474, gain +0.084, held 3.910 (clean ceiling 3.775)
+  plant oldczech: v1 no, v2 no: key 39% of ceiling 89%, dl 3.267 rank 1/13 among far (best far 3.658), surface 3.467, gain +0.036, held 3.678 (clean ceiling 3.590)
+  second latin plant: v1 undecidable, v2 undecidable: cover 0.899 held 3.709 dl 3.342 (pool n 12: median 3.769, best 3.535, z -4.5), surface 3.461, gain +0.082 (floor +0.018 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  shuffled latin: v1 undecidable, v2 undecidable: cover 0.875 held 3.748 dl 3.408 (pool n 12: median 3.784, best 3.596, z -4.0), surface 3.523, gain -0.010 (floor +0.018 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  516 s
+
+CHECK TABLE (what, version 1, version 2): count
+  ('plant', False, False): 4
+  ('pool machine stands out', False, 0): 4
+  ('second latin plant', 'undecidable', 'undecidable'): 2
+  ('shuffled latin', 'undecidable', 'undecidable'): 2
+
+== exit code 0 on rpi5-16-compute-1 (4faf07)
+Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
+another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
+letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
+of the same program and CHECK_POOL_FAR of any; and the pool machines themselves, each against the rest of its
+pool, as candidates by dl (a random machine must not stand out).
+PREDICTION (written before the numbers): version 2 reads the plants of most groups at every F (version 1 fails
+  most of them from F 0.32 up); the second Latin plant reads under version 2 wherever the plants read, the shuffled
+  one never; no pool machine stands out of the rest by dl beyond Z_READS.
+
+hand 1 | in1item . out1below | autokey k7 | cell beak | quarters free word input | scribe syllable null seamword state update q prefix_o_seam marker line_first state | F 0.23
+  plant latin   : v1 no, v2 no: key 46% of ceiling 100%, dl 3.133 rank 1/13 among far (best far 3.658), surface 3.115, gain +0.181, held 4.191 (clean ceiling 3.937)
+  plant oldczech: v1 reads, v2 reads: key 68% of ceiling 100%, dl 2.991 rank 1/13 among far (best far 3.593), surface 3.193, gain +0.262, held 4.033 (clean ceiling 3.568)
+  second latin plant: v1 undecidable, v2 undecidable: cover 0.985 held 4.127 dl 3.073 (pool n 12: median 3.846, best 3.312, z -2.7), surface 3.216, gain +0.155 (floor +0.091 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  shuffled latin: v1 undecidable, v2 undecidable: cover 0.995 held 4.275 dl 2.705 (pool n 12: median 3.348, best 2.834, z -1.9), surface 2.696, gain +0.013 (floor +0.091 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  752 s
+
+hand 2 | in3item . out1spoke | word k4 | cell one | quarters hands char input | scribe letter null inside state update q prefix_o_seam marker line_first pseudorandom | F 0.14
+  plant latin   : v1 reads, v2 reads: key 97% of ceiling 100%, dl 1.796 rank 1/13 among far (best far 3.730), surface 2.739, gain +0.461, held 4.329 (clean ceiling 3.771)
+  plant oldczech: v1 no, v2 reads: key 98% of ceiling 100%, dl 1.730 rank 1/13 among far (best far 3.652), surface 2.753, gain +0.395, held 4.144 (clean ceiling 3.673)
+  second latin plant: v1 undecidable, v2 does not read: cover 0.972 held 4.210 dl 1.720 (pool n 12: median 3.770, best 2.418, z -2.8), surface 2.747, gain +0.430 (floor +0.198 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  shuffled latin: v1 undecidable, v2 does not read: cover 0.971 held 4.631 dl 1.891 (pool n 12: median 3.772, best 2.410, z -2.5), surface 2.759, gain +0.021 (floor +0.198 = 0.5 x the plants' lowest); pool machines standing out by dl: 0 of 12
+  748 s
+
+CHECK TABLE (what, version 1, version 2): count
+  ('plant', False, False): 1
+  ('plant', False, True): 1
+  ('plant', True, True): 2
+  ('pool machine stands out', False, 0): 4
+  ('second latin plant', 'undecidable', 'does not read'): 1
+  ('second latin plant', 'undecidable', 'undecidable'): 1
+  ('shuffled latin', 'undecidable', 'does not read'): 1
+  ('shuffled latin', 'undecidable', 'undecidable'): 1

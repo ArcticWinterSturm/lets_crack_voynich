@@ -1,0 +1,193 @@
+CHECK, version 2 with the final criterion (no z): second round, try on vps and rpi5-16-compute-1 (24 Oct 2026 ~19:35-20:15).
+Groups: 6 picked for a key >= 85 % on both plants under version 1 (a bias: decidable machines on purpose, to test the hand
+criterion) and 3 of the first round again (1:144, 2:6480, 2:1948720: bit for bit the numbers of the first round, the other arch).
+
+TABLE before (version 1) / after (version 2), 14 distinct groups of both rounds (pseudo-hands: the second round only, 9 groups):
+  ('group: both plants read', False, False): 5
+  ('group: both plants read', False, True): 6
+  ('group: both plants read', True, True): 3
+  ('plant', 'no', 'no'): 9
+  ('plant', 'no', 'reads'): 7
+  ('plant', 'reads', 'reads'): 12
+  ('random candidate trials', 'second latin plant'): 108
+  ('random candidate trials', 'shuffled latin'): 108
+  ('random candidates reading', 'second latin plant'): 2
+  ('random candidates reading', 'shuffled latin'): 1
+  ('second latin plant', 'does not read', 'reads'): 3
+  ('second latin plant', 'undecidable', 'reads'): 6
+  ('shuffled latin', 'does not read', 'does not read'): 3
+  ('shuffled latin', 'undecidable', 'does not read'): 6
+
+== exit code 0 on vps (850978)
+Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
+another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
+letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
+of the same program and CHECK_POOL_FAR of any; and the pool machines themselves, each against the rest of its
+pool, as candidates under the hand's criteria with the true machine's plants (a random machine must not read).
+PREDICTION (written before the numbers): version 2 reads the plants of most groups at every F (version 1 fails
+  most of them from F 0.32 up); the second Latin plant reads under version 2 wherever the plants read, the shuffled
+  one never; no pool machine reads as the candidate.
+
+hand 1 | in3item . out1spoke | prevword k9 | cell beak | quarters hands word input | scribe group null seamword state update q prefix_o_next marker line_first pseudorandom | F 0.32
+  plant latin   : v1 no, v2 reads: key 88% of ceiling 100%, dl 2.273 rank 1/13 among far (best far 3.543), surface 2.625, gain +0.285, held 4.870 (clean ceiling 3.628)
+  plant oldczech: v1 reads, v2 reads: key 85% of ceiling 100%, dl 2.128 rank 1/13 among far (best far 3.618), surface 2.521, gain +0.274, held 4.722 (clean ceiling 3.623)
+  second latin plant: v1 undecidable, v2 reads: cover 0.878 held 4.930 dl 2.252 (pool n 12: median 3.829, best 2.910, z -3.9), surface 2.579, gain +0.192 (floor +0.137 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 3.49/+0.07  3.18/+0.13  2.91/+0.12  2.98/+0.09  3.60/+0.11  3.68/-0.01  4.08/+0.01  4.23/+0.01  4.00/+0.16  4.09/+0.06  3.97/+0.18  4.11/+0.03
+  shuffled latin: v1 undecidable, v2 does not read: cover 0.890 held 4.985 dl 2.283 (pool n 12: median 3.874, best 2.993, z -4.3), surface 2.622, gain +0.048 (floor +0.137 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 3.38/+0.11  3.22/+0.17  2.99/+0.13  3.06/+0.11  3.68/+0.06  3.77/-0.01  4.08/+0.04  4.24/+0.03  4.00/+0.16  4.11/+0.10  3.98/+0.14  4.13/+0.04
+  858 s
+
+hand 1 | in3item . out1spoke | prevword k0 | cell any | quarters views line input | scribe group null word state update q prefix_o_seam marker line_first pseudorandom | F 0.32
+  plant latin   : v1 reads, v2 reads: key 96% of ceiling 100%, dl 2.164 rank 1/13 among far (best far 3.237), surface 2.594, gain +0.317, held 4.848 (clean ceiling 3.634)
+  plant oldczech: v1 reads, v2 reads: key 97% of ceiling 100%, dl 2.133 rank 1/13 among far (best far 3.704), surface 2.606, gain +0.233, held 4.722 (clean ceiling 3.590)
+  second latin plant: v1 does not read, v2 reads: cover 0.908 held 4.949 dl 2.228 (pool n 12: median 3.729, best 2.625, z -2.7), surface 2.662, gain +0.151 (floor +0.117 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 2.62/+0.09  3.19/+0.06  3.46/+0.15  2.83/+0.03  3.26/+0.01  3.55/+0.12  4.05/+0.01  3.91/+0.10  3.94/+0.14  4.53/+0.09  4.04/+0.12  4.15/+0.17
+  shuffled latin: v1 does not read, v2 does not read: cover 0.915 held 4.972 dl 2.181 (pool n 12: median 3.685, best 2.656, z -2.6), surface 2.613, gain +0.026 (floor +0.117 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 2.66/+0.12  3.20/+0.06  3.42/+0.20  2.75/+0.07  3.25/+0.01  3.48/+0.16  4.03/-0.00  3.89/+0.14  3.92/+0.12  4.55/+0.06  4.04/+0.06  4.13/+0.16
+  906 s
+
+CHECK TABLE (what, version 1, version 2): count
+  ('plant', False, True): 1
+  ('plant', True, True): 3
+  ('second latin plant', 'does not read', 'reads'): 1
+  ('second latin plant', 'undecidable', 'reads'): 1
+  ('second latin plant: pool machines reading as the candidate', 0): 2
+  ('shuffled latin', 'does not read', 'does not read'): 1
+  ('shuffled latin', 'undecidable', 'does not read'): 1
+  ('shuffled latin: pool machines reading as the candidate', 0): 2
+== exit code 0 on rpi5-16-compute-1 (aebef1)
+Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
+another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
+letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
+of the same program and CHECK_POOL_FAR of any; and the pool machines themselves, each against the rest of its
+pool, as candidates under the hand's criteria with the true machine's plants (a random machine must not read).
+PREDICTION (written before the numbers): version 2 reads the plants of most groups at every F (version 1 fails
+  most of them from F 0.32 up); the second Latin plant reads under version 2 wherever the plants read, the shuffled
+  one never; no pool machine reads as the candidate.
+
+hand 2 | in3item . out1spoke | prevword k0 | cell one | quarters views word input | scribe letter null inside state update q prefix_o_next marker line_first pseudorandom | F 0.23
+  plant latin   : v1 no, v2 reads: key 95% of ceiling 100%, dl 2.099 rank 1/13 among far (best far 3.567), surface 2.520, gain +0.312, held 4.679 (clean ceiling 3.764)
+  plant oldczech: v1 no, v2 reads: key 97% of ceiling 100%, dl 2.064 rank 1/13 among far (best far 3.717), surface 2.501, gain +0.269, held 4.547 (clean ceiling 3.643)
+  second latin plant: v1 undecidable, v2 reads: cover 0.886 held 4.785 dl 2.114 (pool n 12: median 3.511, best 2.788, z -2.3), surface 2.449, gain +0.156 (floor +0.134 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 3.36/+0.07  3.07/+0.15  3.48/+0.10  3.36/+0.01  2.79/+0.13  3.23/+0.08  4.02/+0.20  4.22/+0.03  4.10/+0.07  3.91/-0.02  3.54/-0.00  4.24/+0.00
+  shuffled latin: v1 undecidable, v2 does not read: cover 0.900 held 4.867 dl 2.236 (pool n 12: median 3.488, best 2.836, z -2.1), surface 2.603, gain +0.021 (floor +0.134 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 3.49/+0.05  3.15/+0.12  3.48/+0.09  3.33/-0.01  2.84/+0.11  3.27/+0.06  4.10/+0.19  4.25/+0.01  4.12/+0.09  3.96/+0.03  3.48/-0.02  4.29/+0.00
+  844 s
+
+hand 1 | in3item . out1spoke | autokey k0 | cell quarter | quarters none | scribe group null seamword state update q prefix_o_seam marker line_first state | F 0.23
+  plant latin   : v1 reads, v2 reads: key 97% of ceiling 100%, dl 2.037 rank 1/13 among far (best far 3.860), surface 2.655, gain +0.339, held 4.835 (clean ceiling 3.610)
+  plant oldczech: v1 reads, v2 reads: key 96% of ceiling 100%, dl 2.130 rank 1/13 among far (best far 3.466), surface 2.793, gain +0.294, held 4.804 (clean ceiling 3.626)
+  second latin plant: v1 does not read, v2 reads: cover 0.950 held 4.872 dl 2.141 (pool n 12: median 3.621, best 2.494, z -2.5), surface 2.745, gain +0.236 (floor +0.147 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 3.44/+0.09  3.64/+0.15  3.25/+0.03  2.72/+0.05  3.60/+0.01  2.49/+0.04  4.04/+0.00  4.05/+0.37  4.16/+0.04  4.28/+0.00  3.82/+0.06  3.60/-0.01
+  shuffled latin: v1 does not read, v2 does not read: cover 0.949 held 5.107 dl 2.190 (pool n 12: median 3.591, best 2.398, z -2.2), surface 2.700, gain +0.021 (floor +0.147 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 3.44/+0.10  3.60/+0.11  3.20/+0.06  2.69/+0.08  3.59/-0.01  2.40/+0.05  4.10/-0.00  4.08/+0.37  4.21/+0.06  4.33/+0.00  3.84/+0.12  3.53/-0.01
+  1031 s
+
+CHECK TABLE (what, version 1, version 2): count
+  ('plant', False, True): 2
+  ('plant', True, True): 2
+  ('second latin plant', 'does not read', 'reads'): 1
+  ('second latin plant', 'undecidable', 'reads'): 1
+  ('second latin plant: pool machines reading as the candidate', 0): 2
+  ('shuffled latin', 'does not read', 'does not read'): 1
+  ('shuffled latin', 'undecidable', 'does not read'): 1
+  ('shuffled latin: pool machines reading as the candidate', 0): 2
+== exit code 0 on vps (6f4368)
+Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
+another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
+letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
+of the same program and CHECK_POOL_FAR of any; and the pool machines themselves, each against the rest of its
+pool, as candidates under the hand's criteria with the true machine's plants (a random machine must not read).
+PREDICTION (written before the numbers): version 2 reads the plants of most groups at every F (version 1 fails
+  most of them from F 0.32 up); the second Latin plant reads under version 2 wherever the plants read, the shuffled
+  one never; no pool machine reads as the candidate.
+
+hand 1 | in4item . out3arc | line k0 | cell beak | quarters inscriptions char input | scribe syllable null word state update q prefix_o_seam marker line_first state | F 0.14
+  plant latin   : v1 reads, v2 reads: key 99% of ceiling 100%, dl 2.387 rank 1/13 among far (best far 3.878), surface 2.773, gain +0.415, held 4.260 (clean ceiling 3.482)
+  plant oldczech: v1 reads, v2 reads: key 89% of ceiling 100%, dl 2.060 rank 1/13 among far (best far 2.624), surface 2.490, gain +0.410, held 3.995 (clean ceiling 3.444)
+  second latin plant: v1 does not read, v2 reads: cover 0.970 held 4.152 dl 2.383 (pool n 12: median 3.760, best 2.491, z -4.0), surface 2.684, gain +0.225 (floor +0.205 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 3.58/+0.09  2.50/+0.17  3.58/+0.05  3.37/+0.22  2.49/+0.14  3.37/+0.23  3.97/+0.09  3.95/+0.07  4.05/+0.39  3.94/+0.07  3.98/+0.09  4.00/-0.02
+  shuffled latin: v1 does not read, v2 does not read: cover 0.978 held 4.372 dl 2.284 (pool n 12: median 3.626, best 2.335, z -4.0), surface 2.568, gain +0.026 (floor +0.205 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 3.48/+0.09  2.36/-0.01  3.40/+0.01  3.17/+0.19  2.34/+0.01  3.22/+0.18  3.78/+0.05  3.78/+0.08  3.87/+0.47  3.78/+0.09  3.85/+0.10  3.85/-0.08
+  1012 s
+
+hand 2 | in3item . out3below | prevfirst k13 | cell any | quarters inscriptions char input | scribe group null inside state skip q none marker word_first state | F 0.14
+  plant latin   : v1 reads, v2 reads: key 93% of ceiling 100%, dl 1.965 rank 1/13 among far (best far 3.805), surface 2.940, gain +0.439, held 3.952 (clean ceiling 3.692)
+  plant oldczech: v1 no, v2 reads: key 86% of ceiling 100%, dl 1.894 rank 1/13 among far (best far 3.531), surface 2.942, gain +0.328, held 3.999 (clean ceiling 3.708)
+  second latin plant: v1 undecidable, v2 reads: cover 0.984 held 3.950 dl 2.043 (pool n 12: median 3.693, best 3.297, z -4.9), surface 2.885, gain +0.181 (floor +0.164 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 3.30/+0.17  3.65/+0.19  3.36/+0.25  3.30/+0.19  3.69/+0.12  3.69/+0.05  4.04/+0.25  4.04/+0.12  3.71/+0.46  3.69/+0.13  3.87/+0.13  3.97/+0.14
+  shuffled latin: v1 undecidable, v2 does not read: cover 0.958 held 4.134 dl 2.041 (pool n 12: median 3.547, best 3.183, z -4.1), surface 2.853, gain +0.033 (floor +0.164 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 3.23/+0.12  3.45/+0.12  3.18/+0.23  3.22/+0.06  3.43/+0.06  3.53/+0.00  3.95/+0.28  3.92/+0.03  3.71/+0.34  3.57/+0.08  3.76/+0.17  3.83/+0.08
+  683 s
+
+CHECK TABLE (what, version 1, version 2): count
+  ('plant', False, True): 1
+  ('plant', True, True): 3
+  ('second latin plant', 'does not read', 'reads'): 1
+  ('second latin plant', 'undecidable', 'reads'): 1
+  ('second latin plant: pool machines reading as the candidate', 0): 2
+  ('shuffled latin', 'does not read', 'does not read'): 1
+  ('shuffled latin', 'undecidable', 'does not read'): 1
+  ('shuffled latin: pool machines reading as the candidate', 0): 2
+== exit code 0 on rpi5-16-compute-1 (b28865)
+Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
+another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
+letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
+of the same program and CHECK_POOL_FAR of any; and the pool machines themselves, each against the rest of its
+pool, as candidates under the hand's criteria with the true machine's plants (a random machine must not read).
+PREDICTION (written before the numbers): version 2 reads the plants of most groups at every F (version 1 fails
+  most of them from F 0.32 up); the second Latin plant reads under version 2 wherever the plants read, the shuffled
+  one never; no pool machine reads as the candidate.
+
+hand 1 | in1item . out1spoke | page k0 | cell one | quarters hands char input | scribe letter null inside state update q prefix_o_next marker line_first state | F 0.32
+  plant latin   : v1 reads, v2 reads: key 90% of ceiling 100%, dl 1.907 rank 1/13 among far (best far 3.180), surface 2.195, gain +0.269, held 4.569 (clean ceiling 3.881)
+  plant oldczech: v1 no, v2 reads: key 96% of ceiling 100%, dl 1.685 rank 1/13 among far (best far 2.716), surface 2.028, gain +0.247, held 4.406 (clean ceiling 3.765)
+  second latin plant: v1 undecidable, v2 reads: cover 0.945 held 4.628 dl 1.778 (pool n 12: median 3.585, best 1.925, z -2.5), surface 2.061, gain +0.162 (floor +0.124 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 1 of 12
+    pool dl/gain: 1.93/+0.22  1.93/+0.22  3.48/+0.02  3.28/+0.09  1.93/+0.18  1.93/+0.21  3.98/+0.22  3.89/+0.40  4.15/+0.00  4.09/+0.13  4.03/+0.24  3.69/+0.12
+  shuffled latin: v1 undecidable, v2 does not read: cover 0.936 held 4.765 dl 2.012 (pool n 12: median 3.666, best 2.200, z -2.4), surface 2.254, gain +0.014 (floor +0.124 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 2.21/+0.04  2.20/+0.07  3.55/+0.04  3.47/+0.10  2.20/+0.08  2.21/+0.05  4.00/+0.17  3.89/+0.34  4.21/+0.00  4.08/+0.12  4.17/+0.17  3.78/+0.08
+  1027 s
+
+hand 2 | in1item . out1spoke | prevword k4 | cell beak | quarters free word input | scribe group null seamword state update q prefix_o_next marker word_first state | F 0.41
+  plant latin   : v1 no, v2 reads: key 86% of ceiling 100%, dl 1.741 rank 1/13 among far (best far 3.387), surface 2.134, gain +0.265, held 4.661 (clean ceiling 3.535)
+  plant oldczech: v1 reads, v2 reads: key 85% of ceiling 100%, dl 1.514 rank 1/13 among far (best far 3.805), surface 2.076, gain +0.206, held 4.572 (clean ceiling 3.498)
+  second latin plant: v1 undecidable, v2 reads: cover 0.962 held 4.669 dl 1.716 (pool n 12: median 3.796, best 2.112, z -3.6), surface 2.226, gain +0.128 (floor +0.103 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 1 of 12
+    pool dl/gain: 3.51/+0.12  3.53/+0.10  3.27/+0.44  2.11/+0.20  3.54/+0.14  3.20/+0.47  4.05/+0.09  4.12/+0.21  4.22/+0.09  4.21/-0.04  4.16/+0.15  4.25/+0.13
+  shuffled latin: v1 undecidable, v2 does not read: cover 0.979 held 4.782 dl 1.919 (pool n 12: median 3.790, best 2.353, z -4.1), surface 2.444, gain +0.030 (floor +0.103 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 1 of 12
+    pool dl/gain: 3.62/+0.04  3.60/+0.05  3.40/+0.13  2.35/+0.13  3.61/+0.05  3.33/+0.22  3.96/+0.13  4.03/+0.21  4.15/+0.11  4.12/-0.01  4.06/+0.17  4.20/+0.13
+  1116 s
+
+CHECK TABLE (what, version 1, version 2): count
+  ('plant', False, True): 2
+  ('plant', True, True): 2
+  ('second latin plant', 'undecidable', 'reads'): 2
+  ('second latin plant: pool machines reading as the candidate', 1): 2
+  ('shuffled latin', 'undecidable', 'does not read'): 2
+  ('shuffled latin: pool machines reading as the candidate', 0): 1
+  ('shuffled latin: pool machines reading as the candidate', 1): 1
+== exit code 0 on vps (ba0844)
+Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
+another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
+letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
+of the same program and CHECK_POOL_FAR of any; and the pool machines themselves, each against the rest of its
+pool, as candidates under the hand's criteria with the true machine's plants (a random machine must not read).
+PREDICTION (written before the numbers): version 2 reads the plants of most groups at every F (version 1 fails
+  most of them from F 0.32 up); the second Latin plant reads under version 2 wherever the plants read, the shuffled
+  one never; no pool machine reads as the candidate.
+
+hand 2 | in3item . out1spoke | word k4 | cell one | quarters hands char input | scribe letter null inside state update q prefix_o_seam marker line_first pseudorandom | F 0.14
+  plant latin   : v1 reads, v2 reads: key 97% of ceiling 100%, dl 1.796 rank 1/13 among far (best far 3.730), surface 2.739, gain +0.461, held 4.329 (clean ceiling 3.771)
+  plant oldczech: v1 no, v2 reads: key 98% of ceiling 100%, dl 1.730 rank 1/13 among far (best far 3.652), surface 2.753, gain +0.395, held 4.144 (clean ceiling 3.673)
+  second latin plant: v1 undecidable, v2 reads: cover 0.972 held 4.210 dl 1.720 (pool n 12: median 3.770, best 2.418, z -2.8), surface 2.747, gain +0.430 (floor +0.198 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 2.71/+0.09  2.81/+0.08  3.72/-0.04  3.20/+0.02  3.37/+0.07  2.42/+0.05  4.17/+0.03  4.35/+0.00  3.91/+0.05  4.35/+0.00  3.82/+0.21  4.08/+0.04
+  shuffled latin: v1 undecidable, v2 does not read: cover 0.971 held 4.631 dl 1.891 (pool n 12: median 3.772, best 2.410, z -2.5), surface 2.759, gain +0.021 (floor +0.198 = 0.5 x the plants' lowest); pool machines that read as the candidate (dl below the rest and the surface, gain >= the floor): 0 of 12
+    pool dl/gain: 2.69/+0.14  2.76/+0.11  3.71/+0.02  3.17/+0.02  3.39/+0.11  2.41/+0.03  4.20/+0.03  4.37/+0.00  3.90/+0.07  4.37/+0.00  3.84/+0.17  4.07/+0.06
+  668 s
+
+CHECK TABLE (what, version 1, version 2): count
+  ('plant', False, True): 1
+  ('plant', True, True): 1
+  ('second latin plant', 'undecidable', 'reads'): 1
+  ('second latin plant: pool machines reading as the candidate', 0): 1
+  ('shuffled latin', 'undecidable', 'does not read'): 1
+  ('shuffled latin: pool machines reading as the candidate', 0): 1
