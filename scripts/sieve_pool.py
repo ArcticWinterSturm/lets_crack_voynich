@@ -681,7 +681,7 @@ def run_l2xd(args: argparse.Namespace) -> None:
     if args.checkpoint:
         save(args.checkpoint, state, force=True)
     progress.put("done", force=True)
-    report([x for r in records for x in expand(r) if "tw" not in x])
+    report([x for r in records for x in expand(r) if "tw" not in x and "na" not in x])
 
 
 VARIANTS =(("kept conditions", "plain"), ("+ readback as a cut", "readback"), ("+ M1 on its own", "m1"), ("+ marked as a cut", "full"))
