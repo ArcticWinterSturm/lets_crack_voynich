@@ -59,6 +59,10 @@ Checks   machines of f57v (plain text Latin, Platearius; letters across word bor
                  for the ring 3 item at the core's place): frame from the core, nothing from the line.
          B       a turn per word (one setting, a fixed alphabet inside the word), 2 to 5 letters a word, no frame,
                  no foreign pieces: must come out B (no driver above its null).
+         Extra checks after the review of c37da991 (voynich-24, 26 Oct; a section at the end of the run):
+         B-seam  B with the state from the seam: the turn of a word read off a fixed table of the last unit of the
+                 word before (the line's turn for its first word).
+         hybrid  A-ext seam unit phi 0.5 with the core turned per word (B's setting) instead of per line.
          Thresholds are what the checks give: the manuscript is placed against B, A-int, A-ext at phi 1 / 0.5 /
          0.25 and the band of languages, size for size.
 Band     every text of data/period with at least FIVE_WORDS words, cut by the same code at three sizes: a hand
@@ -125,6 +129,7 @@ DRIVERS = ("seam unit", "seam piece", "prev first", "prev word", "word index", "
 NULL_OF = {"seam unit": "inline", "seam piece": "inline", "prev first": "inline", "prev word": "inline", "word index": "inline", "seam x index": "inline", "line index": "lines", "paragraph": "lines", "length": "labels"}
 RULE_DRIVERS = ("seam unit", "seam piece", "prev first", "prev word", "word index", "line index", "paragraph")
 LINE_RULES = ("word index", "line index", "paragraph")
+WITHOUT_FRAME = ("B", "B-seam")
 RULE_SLOTS = {driver: ("end",) if driver == "prev first" else TARGETS if driver in LINE_RULES else ("start",) for driver in RULE_DRIVERS}
 CORE_LETTERS = {1: 0.7, 2: 0.3}
 B_LETTERS = {2: 0.39, 3: 0.54, 4: 0.06, 5: 0.01}
@@ -142,6 +147,17 @@ Prediction (written before the run on the manuscript; orderings, the thresholds 
       in its null) and above the Latin point; below A-int (the end is not fixed by the core). The pieces
       definition and the units definitions give the same order.
   Pages one by one are under the resolution (104 to 373 words); the checks at the size of the pages say so."""
+
+EXTRA_PREDICTION = """\
+Prediction for the extra checks (written before they ran; the review of c37da991 read the seam as on top of the band
+and A with the seam as open, the end bound to the start and the core):
+  voynich-24: (a) B-seam: MI start <-> end stays at B (units2 0.11 to 0.13), the start predicted from the seam
+      between A-ext phi 0.5 and phi 1.
+  agent: (a) as voynich-24 on both axes, so B-seam overshoots the manuscript's seam (0.07 to 0.10) and undershoots
+      its MI (0.18 to 0.23). (b) hybrid (A-ext seam phi 0.5, core with a turn per word): the seam at A-ext phi 0.5
+      (0.13 to 0.17), MI start <-> end below B (its end is drawn by count): it misses the manuscript's MI. Neither
+      control hits both axes; the manuscript lies between B-seam and the hybrid on the seam and above both on
+      the MI."""
 
 Units = tuple[str, ...]
 Key = tuple[tuple[Units, ...], ...]
@@ -185,6 +201,10 @@ def main() -> None:
 
     print("\n" + "=" * 110 + "\nPLACING THE MANUSCRIPT")
     place_manuscript(results, controls, band)
+
+    print("\n" + "=" * 110 + "\nEXTRA CHECKS AFTER THE REVIEW (B with the state from the seam, hybrid of A-ext seam and a B core)")
+    print(EXTRA_PREDICTION)
+    extra_checks(docs, cuts, results, controls, band, rng, args.draws)
 
 
 def parse_args() -> argparse.Namespace:
@@ -299,6 +319,7 @@ def machine_doc(name: str, kind: str, driver: str | None, phi: float | None, sha
     write = cu.machine_writer("walk", wheel, alphabet, rng)
     unit_pool = [u for units, _, _ in wheel.items() for u in units]
     tables: dict[str, dict] = {"start": {}, "end": {}}
+    seam_turns: dict[str, int] = {}
     at = rng.randrange(len(letters) // 2)
 
     def frame_piece(slot: str, value) -> Units:
@@ -326,9 +347,13 @@ def machine_doc(name: str, kind: str, driver: str | None, phi: float | None, sha
         line: list[Key] = []
         previous: Written | None = None
         for i in range(len(line_words)):
-            if kind == "B":
+            if kind in ("B", "hybrid"):
                 turn = rng.randrange(17)
-            count = draw(B_LETTERS if kind == "B" else CORE_LETTERS, rng)
+            elif kind == "B-seam" and previous is not None:
+                if previous.units[-1] not in seam_turns:
+                    seam_turns[previous.units[-1]] = rng.randrange(17)
+                turn = seam_turns[previous.units[-1]]
+            count = draw(B_LETTERS if kind in WITHOUT_FRAME else CORE_LETTERS, rng)
             core: list[Units] = []
             clean: list[Units] = []
             for _ in range(count):
@@ -337,7 +362,7 @@ def machine_doc(name: str, kind: str, driver: str | None, phi: float | None, sha
                 piece = write(letter, turn)
                 clean.append(piece)
                 core.append(scribe(piece, lambda: write(rng.choice(alphabet), turn)))
-                if kind != "B" and rng.random() < FOREIGN:
+                if kind not in WITHOUT_FRAME and rng.random() < FOREIGN:
                     source = rng.choice(foreign)
                     k = rng.randrange(max(1, len(source) - len(piece) + 1))
                     core.append(source[k : k + len(piece)])
@@ -345,14 +370,14 @@ def machine_doc(name: str, kind: str, driver: str | None, phi: float | None, sha
             if kind == "A-int":
                 start = frame_piece("start", clean[0][0])
                 end = frame_piece("end", clean[-1][-1])
-            elif kind == "A-ext":
+            elif kind in ("A-ext", "hybrid"):
                 value = rule_value(driver, previous, i, len(line_words), meta) if rng.random() < phi else None
                 start = frame_piece("start", None if driver == "prev first" else value)
                 end = frame_piece("end", value if driver in ("prev first",) + LINE_RULES else None)
             pieces = [start] if start else []
             pieces += core
             pieces += [end] if end else []
-            if kind != "B":
+            if kind not in WITHOUT_FRAME:
                 pieces = [scribe(pieces[0], lambda: frame_piece("start", None))] + pieces[1:-1] + [scribe(pieces[-1], lambda: frame_piece("end", None))]
             units = tuple(u for p in pieces for u in p)
             if not units:
@@ -706,6 +731,50 @@ def place_manuscript(results: dict[str, dict[str, Stat]], controls: dict[str, di
         for driver in ("length", "seam x index"):
             key = f"pred|units2|start|{driver}"
             print(f"  {driver:<12} units2 start {result[key].value:.3f} (z {result[key].z:+.1f}); B {controls[f'B [{shape}]'][key].value:.3f}; band {band_points(band, size, fields.index(key))}")
+
+
+def extra_checks(docs: dict[str, Doc], cuts: dict[str, cu.Segmentation], results: dict[str, dict[str, Stat]], controls: dict[str, dict[str, Stat]], band: dict, rng: random.Random, draws: int) -> None:
+    """
+    (a) B-seam: a turn per word read off a fixed table of the last unit of the word before (the line's turn for
+    its first word), 2 to 5 letters, no frame. (b) hybrid: A-ext seam unit phi 0.5 with the core turned per word.
+    Both against the manuscript on the two axes, the seam and the MI, next to B and A-ext seam, size for size; and
+    the share of the band's texts whose seam reaches the manuscript's.
+    """
+    wheel = cu.f57v_wheel()
+    plaintext = cu.latin_letters()
+    hand2 = docs["hand 2"]
+    frames = frame_inventories(hand2, cuts["hand 2"])
+    foreign = [cu.readings_of(word)[0] for line in hand2.lines for word in line]
+    made = {}
+    for shape_name, shape in (("hand 2", hand2), ("five pages", docs["five pages"])):
+        for kind, driver, phi in (("B-seam", None, None), ("hybrid", "seam unit", 0.5)):
+            name = f"{kind} [{shape_name}]"
+            doc = machine_doc(name, kind, driver, phi, shape, frames, plaintext, wheel, foreign, rng)
+            made[name] = measure(doc, cu.segment(cu.Text(name, doc.lines)), draws, rng)
+            report_machine(name, "seam unit", made[name])
+
+    keys = [f"pred|{d}|start|seam unit" for d in DEFINITIONS] + [f"mi|{d}|start-end" for d in DEFINITIONS] + ["mi|units2|core-end"]
+    for name, shape in (("five pages", "five pages"), ("hand 1", "hand 2"), ("hand 2", "hand 2"), ("hand 3", "hand 2")):
+        print(f"\n##### {name} on the two axes (checks in the shape of {shape}); seam = share of the start explained by the seam unit")
+        rows = {"manuscript": results[name], "B": controls[f"B [{shape}]"], "B-seam": made[f"B-seam [{shape}]"], "hybrid": made[f"hybrid [{shape}]"]}
+        rows.update({f"A-ext seam phi {phi:g}": controls[f"A-ext seam unit phi {phi:g} [{shape}]"] for phi in PHIS})
+        labels = [k.replace("pred|", "seam ").replace("|start|seam unit", "").replace("mi|", "MI ").replace("start-end", "s-e").replace("core-end", "c-e").replace("|", " ") for k in keys]
+        print(f"  {'':<20}" + "".join(f"{label:>16}" for label in labels))
+        for label, result in rows.items():
+            print(f"  {label:<20}" + "".join(f"{result[k].value:>16.3f}" for k in keys))
+
+    if not band:
+        return
+    fields = band_fields()
+    print("\n##### the band's texts whose seam reaches the manuscript's (start explained by the seam unit, size hand / five)")
+    for name, size in (("five pages", "five"), ("hand 1", "hand"), ("hand 2", "hand"), ("hand 3", "hand")):
+        for definition in DEFINITIONS:
+            k = fields.index(f"pred|{definition}|start|seam unit")
+            value = results[name][f"pred|{definition}|start|seam unit"].value
+            have = [(band[s][size][k], s) for s in band if size in band[s] and band[s][size][k] is not None]
+            reach = sorted((v, s) for v, s in have if v >= value)
+            latin = [v for v, s in have if s.startswith("latin")]
+            print(f"  {name:<10} {definition:<7} {value:.3f}: {len(reach)} of {len(have)} texts ({len(reach) / len(have):.1%}) reach it, Latin max {max(latin):.3f};  " + ", ".join(f"{s} {v:.3f}" for v, s in reach[::-1][:8]))
 
 
 def band_points(band: dict, size: str, k: int) -> dict[str, float]:

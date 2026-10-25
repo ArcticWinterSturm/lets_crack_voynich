@@ -98,3 +98,17 @@ def test_letters_doc_shapes_lines_and_pages():
     assert len(doc.lines) == slots.PAGE_LINES + 1
     assert doc.meta[slots.PAGE_LINES] == slots.LineMeta("p1", 0, True)
     assert len(doc.lines[-1]) == 3
+
+
+def test_b_seam_machine_turns_by_the_seam():
+    rng = random.Random(7)
+    wheel = slots.cu.f57v_wheel()
+    plaintext = ["abcdefghilmnopqrstuxyz" * 40]
+    words = [[((("d",),),)] * 8 for _ in range(60)]
+    shape = slots.Doc("shape", words, [slots.LineMeta(f"p{n // 20}", n % 20, n % 20 == 0) for n in range(60)])
+    frames = {"start": ([("q", "o")], [1.0]), "end": ([("d", "y")], [1.0])}
+    doc = slots.machine_doc("b-seam", "B-seam", None, None, shape, frames, plaintext, wheel, [("o", "l")], rng)
+    assert len(doc.lines) == len(doc.meta) == 60
+    hybrid = slots.machine_doc("hybrid", "hybrid", "seam unit", 0.5, shape, frames, plaintext, wheel, [("o", "l")], rng)
+    words = [w for line in hybrid.lines for w in line]
+    assert sum(w[:2] == ((("q",),), (("o",),)) for w in words) > 0.9 * len(words)

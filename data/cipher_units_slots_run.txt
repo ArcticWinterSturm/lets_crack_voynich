@@ -625,3 +625,77 @@ PLACING THE MANUSCRIPT
   => A no for the drivers: prev first, word index, line index (a frame by rule in 25 % of the words or more would show, both halves);  reaches A-ext phi 0.25 and above the band of languages: paragraph;  reaches it but inside the band: seam unit, seam piece, prev word;  not measured as a rule: every other driver
   length       units2 start 0.227 (z +47.3); B 0.043; band {'band median': 0.216, 'band max': 0.335, 'band min': 0.011, 'latin max': 0.24, 'Platearius': 0.204}
   seam x index units2 start 0.113 (z +19.6); B 0.004; band {'band median': 0.036, 'band max': 0.183, 'band min': -0.003, 'latin max': 0.044, 'Platearius': 0.039}
+
+==============================================================================================================
+EXTRA CHECKS AFTER THE REVIEW (B with the state from the seam, hybrid of A-ext seam and a B core)
+Prediction for the extra checks (written before they ran; the review of c37da991 read the seam as on top of the band
+and A with the seam as open, the end bound to the start and the core):
+  voynich-24: (a) B-seam: MI start <-> end stays at B (units2 0.11 to 0.13), the start predicted from the seam
+      between A-ext phi 0.5 and phi 1.
+  agent: (a) as voynich-24 on both axes, so B-seam overshoots the manuscript's seam (0.07 to 0.10) and undershoots
+      its MI (0.18 to 0.23). (b) hybrid (A-ext seam phi 0.5, core with a turn per word): the seam at A-ext phi 0.5
+      (0.13 to 0.17), MI start <-> end below B (its end is drawn by count): it misses the manuscript's MI. Neither
+      control hits both axes; the manuscript lies between B-seam and the hybrid on the seam and above both on
+      the MI.
+  B-seam [hand 2]                              MI s-e pieces 0.115(+90.9)  units1 0.038(+64.6)  units2 0.174(+169.9)
+                                               by seam unit: pieces start 0.393(+72.7)  pieces end 0.395(+80.9)  units1 start 0.201(+66.2)  units1 end 0.185(+56.3)  units2 start 0.354(+70.0)  units2 end 0.316(+73.6)
+  hybrid [hand 2]                              MI s-e pieces -0.005(-3.2)  units1 0.000(+0.3)  units2 0.012(+8.8)
+                                               by seam unit: pieces start 0.127(+21.4)  pieces end 0.006(+1.3)  units1 start 0.154(+60.6)  units1 end 0.005(+1.3)  units2 start 0.089(+20.5)  units2 end 0.005(+1.1)
+  B-seam [five pages]                          MI s-e pieces 0.069(+19.7)  units1 0.035(+8.1)  units2 0.056(+14.7)
+                                               by seam unit: pieces start 0.399(+24.2)  pieces end 0.392(+22.6)  units1 start 0.256(+12.4)  units1 end 0.248(+15.7)  units2 start 0.332(+23.9)  units2 end 0.295(+22.6)
+  hybrid [five pages]                          MI s-e pieces -0.002(-0.6)  units1 0.004(+1.0)  units2 0.011(+1.6)
+                                               by seam unit: pieces start 0.112(+8.8)  pieces end 0.006(+0.5)  units1 start 0.143(+18.3)  units1 end 0.009(+0.7)  units2 start 0.115(+8.5)  units2 end 0.019(+1.3)
+
+##### five pages on the two axes (checks in the shape of five pages); seam = share of the start explained by the seam unit
+                           seam pieces     seam units1     seam units2   MI pieces s-e   MI units1 s-e   MI units2 s-e   MI units2 c-e
+  manuscript                     0.069           0.071           0.076           0.070           0.084           0.115           0.150
+  B                              0.007          -0.011          -0.009           0.061           0.033           0.079           0.055
+  B-seam                         0.399           0.256           0.332           0.069           0.035           0.056           0.093
+  hybrid                         0.112           0.143           0.115          -0.002           0.004           0.011          -0.018
+  A-ext seam phi 1               0.518           0.734           0.581          -0.006          -0.001          -0.003          -0.012
+  A-ext seam phi 0.5             0.148           0.163           0.137          -0.001          -0.004           0.002          -0.033
+  A-ext seam phi 0.25            0.016           0.020           0.005          -0.000          -0.000           0.019          -0.030
+
+##### hand 1 on the two axes (checks in the shape of hand 2); seam = share of the start explained by the seam unit
+                           seam pieces     seam units1     seam units2   MI pieces s-e   MI units1 s-e   MI units2 s-e   MI units2 c-e
+  manuscript                     0.048           0.047           0.063           0.132           0.070           0.197           0.224
+  B                              0.011           0.004           0.002           0.113           0.021           0.134           0.108
+  B-seam                         0.393           0.201           0.354           0.115           0.038           0.174           0.154
+  hybrid                         0.127           0.154           0.089          -0.005           0.000           0.012           0.003
+  A-ext seam phi 1               0.344           0.845           0.584           0.016           0.001           0.023           0.012
+  A-ext seam phi 0.5             0.118           0.172           0.133          -0.000           0.000           0.010           0.011
+  A-ext seam phi 0.25            0.033           0.027           0.019          -0.012          -0.001           0.011           0.014
+
+##### hand 2 on the two axes (checks in the shape of hand 2); seam = share of the start explained by the seam unit
+                           seam pieces     seam units1     seam units2   MI pieces s-e   MI units1 s-e   MI units2 s-e   MI units2 c-e
+  manuscript                     0.071           0.096           0.091           0.210           0.100           0.225           0.233
+  B                              0.011           0.004           0.002           0.113           0.021           0.134           0.108
+  B-seam                         0.393           0.201           0.354           0.115           0.038           0.174           0.154
+  hybrid                         0.127           0.154           0.089          -0.005           0.000           0.012           0.003
+  A-ext seam phi 1               0.344           0.845           0.584           0.016           0.001           0.023           0.012
+  A-ext seam phi 0.5             0.118           0.172           0.133          -0.000           0.000           0.010           0.011
+  A-ext seam phi 0.25            0.033           0.027           0.019          -0.012          -0.001           0.011           0.014
+
+##### hand 3 on the two axes (checks in the shape of hand 2); seam = share of the start explained by the seam unit
+                           seam pieces     seam units1     seam units2   MI pieces s-e   MI units1 s-e   MI units2 s-e   MI units2 c-e
+  manuscript                     0.079           0.103           0.091           0.166           0.096           0.183           0.219
+  B                              0.011           0.004           0.002           0.113           0.021           0.134           0.108
+  B-seam                         0.393           0.201           0.354           0.115           0.038           0.174           0.154
+  hybrid                         0.127           0.154           0.089          -0.005           0.000           0.012           0.003
+  A-ext seam phi 1               0.344           0.845           0.584           0.016           0.001           0.023           0.012
+  A-ext seam phi 0.5             0.118           0.172           0.133          -0.000           0.000           0.010           0.011
+  A-ext seam phi 0.25            0.033           0.027           0.019          -0.012          -0.001           0.011           0.014
+
+##### the band's texts whose seam reaches the manuscript's (start explained by the seam unit, size hand / five)
+  five pages pieces  0.069: 148 of 659 texts (22.5%) reach it, Latin max 0.066;  castilian_propietatibus_rerum 0.220, castilian_libro_ajedrez_dados_tablas 0.216, castilian_picatrix 0.188, tibetan_kangyur_vinaya_vol1 0.179, castilian_cronica_alfonso_x_sancho_iv 0.178, enhg_landregister_sorau_unruh_nitze 0.176, castilian_libros_saber_astronomia 0.166, castilian_libro_formas_imagenes 0.159
+  five pages units1  0.071: 37 of 659 texts (5.6%) reach it, Latin max 0.047;  castilian_propietatibus_rerum 0.231, castilian_picatrix 0.193, castilian_libro_ajedrez_dados_tablas 0.191, castilian_cronica_alfonso_x_sancho_iv 0.156, enhg_landregister_sorau_unruh_nitze 0.144, castilian_libro_formas_imagenes 0.141, sanskrit_pancatantra 0.123, welsh_brut_y_tywysogion_red_book 0.117
+  five pages units2  0.076: 100 of 659 texts (15.2%) reach it, Latin max 0.075;  castilian_propietatibus_rerum 0.233, castilian_libro_ajedrez_dados_tablas 0.214, enhg_landregister_sorau_unruh_nitze 0.199, tibetan_kangyur_vinaya_vol1 0.185, castilian_libros_saber_astronomia 0.182, castilian_picatrix 0.181, castilian_cronica_alfonso_x_sancho_iv 0.175, welsh_brut_y_tywysogion_red_book 0.153
+  hand 1     pieces  0.048: 330 of 513 texts (64.3%) reach it, Latin max 0.072;  castilian_libro_formas_imagenes 0.174, castilian_libros_saber_astronomia 0.171, enhg_landregister_sorau_unruh_nitze 0.159, enhg_runtingerbuch_angehorige_kontor_der_familie_runtinger 0.157, castilian_propietatibus_rerum 0.156, geez_bible_exodus 0.139, castilian_libro_ajedrez_dados_tablas 0.135, castilian_cronica_alfonso_x_sancho_iv 0.134
+  hand 1     units1  0.047: 28 of 513 texts (5.5%) reach it, Latin max 0.030;  castilian_libro_formas_imagenes 0.152, castilian_propietatibus_rerum 0.128, castilian_libros_saber_astronomia 0.122, tamil_tiruvacakam 0.111, sanskrit_vagbhata_astangahrdaya 0.108, sanskrit_pancatantra 0.108, castilian_libro_ajedrez_dados_tablas 0.103, geez_bible_exodus 0.102
+  hand 1     units2  0.063: 61 of 513 texts (11.9%) reach it, Latin max 0.045;  castilian_libro_formas_imagenes 0.157, castilian_libros_saber_astronomia 0.155, castilian_propietatibus_rerum 0.143, enhg_landregister_sorau_unruh_nitze 0.142, enhg_runtingerbuch_angehorige_kontor_der_familie_runtinger 0.140, tibetan_kangyur_vinaya_vol1 0.137, geez_bible_exodus 0.129, castilian_libro_ajedrez_dados_tablas 0.125
+  hand 2     pieces  0.071: 91 of 513 texts (17.7%) reach it, Latin max 0.072;  castilian_libro_formas_imagenes 0.174, castilian_libros_saber_astronomia 0.171, enhg_landregister_sorau_unruh_nitze 0.159, enhg_runtingerbuch_angehorige_kontor_der_familie_runtinger 0.157, castilian_propietatibus_rerum 0.156, geez_bible_exodus 0.139, castilian_libro_ajedrez_dados_tablas 0.135, castilian_cronica_alfonso_x_sancho_iv 0.134
+  hand 2     units1  0.096: 10 of 513 texts (1.9%) reach it, Latin max 0.030;  castilian_libro_formas_imagenes 0.152, castilian_propietatibus_rerum 0.128, castilian_libros_saber_astronomia 0.122, tamil_tiruvacakam 0.111, sanskrit_vagbhata_astangahrdaya 0.108, sanskrit_pancatantra 0.108, castilian_libro_ajedrez_dados_tablas 0.103, geez_bible_exodus 0.102
+  hand 2     units2  0.091: 21 of 513 texts (4.1%) reach it, Latin max 0.045;  castilian_libro_formas_imagenes 0.157, castilian_libros_saber_astronomia 0.155, castilian_propietatibus_rerum 0.143, enhg_landregister_sorau_unruh_nitze 0.142, enhg_runtingerbuch_angehorige_kontor_der_familie_runtinger 0.140, tibetan_kangyur_vinaya_vol1 0.137, geez_bible_exodus 0.129, castilian_libro_ajedrez_dados_tablas 0.125
+  hand 3     pieces  0.079: 65 of 513 texts (12.7%) reach it, Latin max 0.072;  castilian_libro_formas_imagenes 0.174, castilian_libros_saber_astronomia 0.171, enhg_landregister_sorau_unruh_nitze 0.159, enhg_runtingerbuch_angehorige_kontor_der_familie_runtinger 0.157, castilian_propietatibus_rerum 0.156, geez_bible_exodus 0.139, castilian_libro_ajedrez_dados_tablas 0.135, castilian_cronica_alfonso_x_sancho_iv 0.134
+  hand 3     units1  0.103: 7 of 513 texts (1.4%) reach it, Latin max 0.030;  castilian_libro_formas_imagenes 0.152, castilian_propietatibus_rerum 0.128, castilian_libros_saber_astronomia 0.122, tamil_tiruvacakam 0.111, sanskrit_vagbhata_astangahrdaya 0.108, sanskrit_pancatantra 0.108, castilian_libro_ajedrez_dados_tablas 0.103
+  hand 3     units2  0.091: 22 of 513 texts (4.3%) reach it, Latin max 0.045;  castilian_libro_formas_imagenes 0.157, castilian_libros_saber_astronomia 0.155, castilian_propietatibus_rerum 0.143, enhg_landregister_sorau_unruh_nitze 0.142, enhg_runtingerbuch_angehorige_kontor_der_familie_runtinger 0.140, tibetan_kangyur_vinaya_vol1 0.137, geez_bible_exodus 0.129, castilian_libro_ajedrez_dados_tablas 0.125
