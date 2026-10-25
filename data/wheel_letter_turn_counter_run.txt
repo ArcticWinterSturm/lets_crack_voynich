@@ -1,0 +1,634 @@
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+The wheel of f57v turned after every letter (RemoteFox's theory otoceni_po_pismenu; I188: the wheel's unit inventory
+covers 98 to 99 % of the manuscript's units while the programs of I140 that turn once a page or word write only 0.11
+to 0.18, so if the wheel writes the text it writes it by units, one unit a letter, the wheel turned between letters).
+Two machines, generators only (no breaking): does a text written by them hold the manuscript's blocks at all?
+
+Letter    (a scribe with the wheel, three operations a letter) the letter's cell is a SIGN (canon rule 5): a unit
+machine   that stands on the input ring(s), every occurrence of it a position carrying the same letter (homophones
+          built into the wheel and tied); the scribe finds one occurrence (choice: random, or always the first), reads
+          across the cut 2/3 the unit of the output ring nearest that angle with the inner rings (3, 4) turned by t
+          clicks of 360/68 degrees (one place of the row), writes that unit, then turns:
+            step   t <- t + k                  ("o k": k clicks after every letter, k = 0 a fixed alphabet)
+            beak+  t <- clicks(position) + k   (the beak aligned with the letter just entered, then k on)
+            beak-  t <- k - clicks(position)   (the same, the inner disc read the other way round)
+          The setting is reset to s at every page, line or word (scope). Devices (input set -> output ring): r1, r2,
+          r12 (rings 1 and 2, any occurrence on the fixed part) -> 3 or 4; r3, r4, r34 -> 1 or 2; 12 devices. The
+          units of an item share its arc evenly (sieve_grammar.unit_stream), so a letter -> one unit. Output only
+          into the book's inventory: an occurrence whose output at this turn is a unit the read text never has
+          (v, x and the odd signs 169 to 172 of the row; INVENTORY) is not used, the scribe takes another occurrence
+          of the cell (random, or the first usable); a cell with none usable at this turn writes the unit anyway and
+          is counted (off-inventory units per 1000 letters, before and after the exclusion, are printed). On ring 2
+          f and p are one cell (place 9); written f and p stay apart, k and t apart; the a family one unit, its
+          variants the wheel lacks written as the wheel's variant with the same ending (ai+n -> aiin, ai+r -> aiir;
+          I188: 52 of the 65 units the wheel cannot write are such variants); benches with all their readings.
+Frame     (axis, controller 25 Oct 2026 from RemoteFox's blocks: qok first in 96 to 99 %, ody last in 91 %, daiin a
+          whole word in 81 %, a word one or two pieces in 91 %; turning over the whole word would wipe them as
+          Vigenere does) none: every unit of a word is a letter (words: stream = the plain text run on, cut to the
+          manuscript's lengths in units; plain = the language's own words); core: only the core is letters, the
+          front and back frames are not letters and do not move the wheel. The cut of the core (axis): span =
+          lamac_ramstav's (first to last gallows or lettered bench with the runs of e beside them; a word without
+          either its first run of e), as many letters as units; one = one letter in place of the first gallows or
+          bench (the gallows is core); oneafter = one letter on the unit right after the first gallows or bench (the
+          gallows is frame: the k of qok stays); a word without gallows or bench: one letter on its first e, none
+          without e. Who chooses the frame (chooser): copy (the manuscript word in that slot, the ceiling), seam (a
+          manuscript word that followed a word with the same last unit), place (a manuscript word at the same place
+          in its line), ring3 (cut span only: the frame of the ring-3 item under the beak at the current turn).
+Counter   (controller 25 Oct, axis G of the catalog: "the count of e as a counter", ring 3's six words count 3 3 2 2
+machine   1 0 with a bench as two e) a word with a gallows in its core carries ONE letter: the letter's cell (as above)
+          picks the gallows, the gallows of the output ring nearest the occurrence's angle at the turn; the turn or
+          state gives the run of e (emode): quarter = 3 - the quarter of the turn, mod4 = t mod 4, cycle = 3 3 2 2 1
+          0 along the letters since the reset, ring3e = the e of the ring-3 item under the beak (a bench two); the
+          run after or before the gallows (eplace); then the turn as above. Frame none: every word is the core alone;
+          copy / seam / place: the chooser's manuscript word, its core (span cut) replaced when it holds a gallows,
+          else the word written as it is (no letter, the wheel stands). Capacity: four gallows, so at most 2 bits of
+          the letter a word.
+Scribe    4 % of the letters a LOCAL error: letter machine half a copy error (a unit of the manuscript instead,
+          the wheel goes on from the right position), half a wrong piece (another occurrence's unit at the same
+          turn; under beak the next turn follows it and heals after one letter); counter machine half a wrong
+          gallows, half a run of e one too long or short. Never a slipped turn or a lost step.
+Writer    a machine's units go back through the same reader as the manuscript: the inverse of the reader's first
+          reading (X e e with X a gallows -> cXh, s e e -> sh, every other unit as it is), then
+          canon_alphabet.unit_readings with all readings of a bench.
+
+What RemoteFox said vs what the agent added: RemoteFox said (theory otoceni_po_pismenu) the wheel turns after every
+letter written, not after a word; the key cell is a sign with its occurrences tied (20 Oct); the scribe is a human
+with few operations a letter and only local errors (20 and 22 Oct); qok is a block (25 Oct, through the controller).
+The controller (25 Oct) set the frame axis, its choosers, the one-sign core with the gallows as frame or core, the
+counter machine and the exclusion of units the book never writes. The agent added, as axes: the input sets and
+output rings, the click of 360/68, the unit nearest the angle with an item's arc split evenly, the rules step /
+beak+ / beak- and their k, the scope, the choice of occurrence, the a-family endings rule, the inventory as the units
+of the read text, where the one letter of the cuts one / oneafter sits, the counter's gallows as the nearest gallows
+of the output ring, its emodes quarter / mod4 / cycle / ring3e and eplace.
+
+Test      every machine x axis of the grid writes Latin (data/period, folded; the plain text from the second half)
+          in the shape of hand 2 (first BLOCK_WORDS words, its pages and lines); the same statistics for the machine's
+          text and for hands 1, 2, 3 and the five pages: per 1000 words and the share at the place of qok (first),
+          dy and ody (last), daiin (whole word); the share of tokens among the 50 commonest types of the book;
+          I(unit; place in the word); H(unit | unit before) inside the word; core types per 1000 cores. Held, the
+          hands taken as their first BLOCK_WORDS words like the machines' texts (core types grow slower than the
+          text): a block's rate >= half the lowest hand's and its share >= the lowest hand's - 0.1; H inside the
+          hands' band +- 0.15, I inside it +- 0.1, core types from half the lowest hand's to twice the highest (two-
+          sided: a text more regular than the book, the counter's H 1.9, is degenerate, not a hit; the first run's
+          one-sided bands are printed beside as "one-sided").
+Check     of the path (controller 25 Oct: without it "0 of n" cannot be told from thresholds the reading path never
+          reaches): (a) hand 2 written back through the writer and the reader (frame copy, core copied: the
+          ceiling), (b) hand 2 with its words shuffled over the text, through the same path; both must hold
+          everything.
+Limits    one language (Latin) and one key a machine: the frame none verdict does not hang on them (a unit a letter
+          at a turning setting loses the place in the word whatever the key), the core and counter verdicts do.
+Run from data/ (two parts per machine, then the report):
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks --kind letter --part 1/2 --out wheel_letter_turn_letter_1of2.jsonl
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks --kind letter --part 2/2 --out wheel_letter_turn_letter_2of2.jsonl
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py report --kind letter wheel_letter_turn_letter_*of2.jsonl > wheel_letter_turn_blocks_run.txt
+  (the same with --kind counter, wheel_letter_turn_counter_*of2.jsonl > wheel_letter_turn_counter_run.txt)
+
+==============================================================================================================
+A  the manuscript (the same statistics for every text; the thresholds from the hands' first 2000 words, as long as the machines' texts)
+   hand 1                             qok  46.9/k 100%  dy  69.2/k  97%  ody  38.8/k  99%  daiin  83.4/k  72%  top50 32.4%  I 0.627  H 2.382  core types/k  35.5
+   hand 2                             qok 125.9/k  99%  dy 279.2/k  98%  ody  16.2/k  98%  daiin  31.9/k  65%  top50 44.1%  I 0.737  H 2.246  core types/k  32.6
+   hand 3                             qok 101.8/k 100%  dy 192.6/k  99%  ody  25.8/k  99%  daiin  44.9/k  36%  top50 36.5%  I 0.694  H 2.400  core types/k  34.0
+   five pages                         qok  63.9/k 100%  dy 204.5/k  99%  ody  44.5/k 100%  daiin  50.9/k  48%  top50 28.8%  I 0.618  H 2.477  core types/k 117.1
+   hand 1, first 2000 words           qok  21.4/k 100%  dy  62.8/k  96%  ody  31.9/k  98%  daiin  87.2/k  71%  top50 33.6%  I 0.639  H 2.400  core types/k  58.5
+   hand 2, first 2000 words           qok  62.3/k 100%  dy 279.9/k  97%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 38.4%  I 0.669  H 2.399  core types/k  86.0
+   hand 3, first 2000 words           qok 115.1/k 100%  dy 168.9/k  98%  ody  21.4/k  98%  daiin  38.4/k  45%  top50 37.8%  I 0.700  H 2.425  core types/k  75.6
+   inventory (units of the read text): 21 units; the rings' units outside it: v, x, (169), (170), (171), (172)
+
+A2 check of the path: texts that must hold everything, through the writer and the reader
+   hand 2 through writer and reader   qok  62.3/k 100%  dy 279.9/k  97%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 38.4%  I 0.669  H 2.399  core types/k  86.0  -> holds everything
+   hand 2, words shuffled, same path  qok  62.3/k 100%  dy 279.9/k  97%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 38.4%  I 0.669  H 2.399  core types/k  86.0  -> holds everything
+
+Prediction (written before the counter's numbers): the cores are gallows and runs of e as in the book, so under
+copy / seam / place the blocks and the shape inside the word hold for most rules; which gallows (k against t)
+and how long the runs depend on the output ring and the emode, so qok's rate (k) and the core types decide;
+frame none fails the blocks (no q, no d, no aiin). Holding the blocks says nothing about the content: at most
+2 bits of a letter a word.
+
+==============================================================================================================
+B  texts of the machines (36864 machines, one text each), latin in the shape of hand 2, first 2000 words
+   held: a block's rate >= half the lowest hand's and its share at its place >= the lowest hand's - 0.1;
+   H inside the hands' band +- 0.15; I inside it +- 0.1; cores = core types per 1000 cores from half the lowest hand's to twice the highest
+   bands: H 2.249 to 2.575, I 0.539 to 0.800, core types 29.2 to 172.1
+   group                    rule        texts     qok      dy     ody   daiin       H       I   cores  blocks  bl+H+I     all  1-sided   top50
+   copy/cycle/after         beak+         288   95.5%  100.0%  100.0%  100.0%   32.6%  100.0%    0.0%   95.5%   31.2%    0.0%    95.5%  100.0%
+   copy/cycle/after         beak-         288   97.9%  100.0%  100.0%  100.0%   32.6%  100.0%    0.0%   97.9%   32.6%    0.0%    97.9%  100.0%
+   copy/cycle/after         static k=0     72   94.4%  100.0%  100.0%  100.0%   25.0%  100.0%    0.0%   94.4%   25.0%    0.0%    94.4%  100.0%
+   copy/cycle/after         step          504   95.6%  100.0%  100.0%  100.0%   32.7%  100.0%    0.0%   95.6%   32.5%    0.0%    95.6%  100.0%
+   copy/cycle/before        beak+         288    0.0%  100.0%  100.0%  100.0%   46.5%  100.0%    0.0%    0.0%    0.0%    0.0%     0.0%  100.0%
+   copy/cycle/before        beak-         288    0.0%  100.0%  100.0%  100.0%   50.0%  100.0%    0.0%    0.0%    0.0%    0.0%     0.0%  100.0%
+   copy/cycle/before        static k=0     72    0.0%  100.0%  100.0%  100.0%   43.1%  100.0%    0.0%    0.0%    0.0%    0.0%     0.0%  100.0%
+   copy/cycle/before        step          504    0.0%  100.0%  100.0%  100.0%   45.6%  100.0%    0.0%    0.0%    0.0%    0.0%     0.0%  100.0%
+   copy/mod4/after          beak+         288   96.5%  100.0%  100.0%  100.0%   80.6%  100.0%    0.0%   96.5%   77.8%    0.0%    96.2%  100.0%
+   copy/mod4/after          beak-         288   97.2%  100.0%  100.0%  100.0%   74.3%  100.0%    0.0%   97.2%   73.6%    0.0%    96.9%  100.0%
+   copy/mod4/after          static k=0     72   93.1%  100.0%  100.0%  100.0%   45.8%  100.0%    0.0%   93.1%   43.1%    0.0%    91.7%  100.0%
+   copy/mod4/after          step          504   98.8%  100.0%  100.0%  100.0%   79.2%  100.0%    0.0%   98.8%   78.6%    0.0%    98.0%  100.0%
+   copy/mod4/before         beak+         288   28.5%  100.0%  100.0%  100.0%   81.6%  100.0%    0.0%   28.5%   27.8%    0.0%    27.8%  100.0%
+   copy/mod4/before         beak-         288   26.4%  100.0%  100.0%  100.0%   83.0%  100.0%    0.0%   26.4%   26.0%    0.0%    26.0%  100.0%
+   copy/mod4/before         static k=0     72   34.7%  100.0%  100.0%  100.0%   63.9%  100.0%    0.0%   34.7%   30.6%    0.0%    30.6%  100.0%
+   copy/mod4/before         step          504   27.4%  100.0%  100.0%  100.0%   81.5%  100.0%    0.0%   27.4%   27.2%    0.0%    27.2%  100.0%
+   copy/quarter/after       beak+         288   95.1%  100.0%  100.0%  100.0%   70.8%  100.0%    0.0%   95.1%   68.1%    0.0%    95.1%  100.0%
+   copy/quarter/after       beak-         288   96.9%  100.0%  100.0%  100.0%   73.3%  100.0%    0.0%   96.9%   71.5%    0.0%    96.2%  100.0%
+   copy/quarter/after       static k=0     72   98.6%  100.0%  100.0%  100.0%   45.8%  100.0%    0.0%   98.6%   44.4%    0.0%    98.6%  100.0%
+   copy/quarter/after       step          504   95.8%  100.0%  100.0%  100.0%   68.3%  100.0%    0.0%   95.8%   66.1%    0.0%    94.8%  100.0%
+   copy/quarter/before      beak+         288   24.7%  100.0%  100.0%  100.0%   75.7%  100.0%    0.0%   24.7%   24.7%    0.0%    24.7%  100.0%
+   copy/quarter/before      beak-         288   19.8%  100.0%  100.0%  100.0%   78.1%  100.0%    0.0%   19.8%   19.8%    0.0%    19.8%  100.0%
+   copy/quarter/before      static k=0     72   30.6%  100.0%  100.0%  100.0%   55.6%  100.0%    0.0%   30.6%   29.2%    0.0%    29.2%  100.0%
+   copy/quarter/before      step          504   27.8%  100.0%  100.0%  100.0%   77.4%  100.0%    0.0%   27.8%   26.0%    0.0%    26.0%  100.0%
+   copy/ring3e/after        beak+         288   95.1%  100.0%  100.0%  100.0%   87.8%  100.0%    0.0%   95.1%   84.0%    0.0%    93.4%  100.0%
+   copy/ring3e/after        beak-         288   96.5%  100.0%  100.0%  100.0%   87.5%  100.0%    0.0%   96.5%   84.0%    0.0%    93.4%  100.0%
+   copy/ring3e/after        static k=0     72   93.1%  100.0%  100.0%  100.0%   69.4%  100.0%    0.0%   93.1%   63.9%    0.0%    90.3%  100.0%
+   copy/ring3e/after        step          504   96.4%  100.0%  100.0%  100.0%   81.9%  100.0%    0.0%   96.4%   80.4%    0.0%    91.7%  100.0%
+   copy/ring3e/before       beak+         288   69.4%  100.0%  100.0%  100.0%   84.7%  100.0%    0.0%   69.4%   63.5%    0.0%    63.5%  100.0%
+   copy/ring3e/before       beak-         288   74.0%  100.0%  100.0%  100.0%   83.0%  100.0%    0.0%   74.0%   65.3%    0.0%    65.3%  100.0%
+   copy/ring3e/before       static k=0     72   52.8%  100.0%  100.0%  100.0%   69.4%  100.0%    0.0%   52.8%   48.6%    0.0%    48.6%  100.0%
+   copy/ring3e/before       step          504   72.6%  100.0%  100.0%  100.0%   81.9%  100.0%    0.0%   72.6%   64.5%    0.0%    64.5%  100.0%
+   none/cycle/after         beak+         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/cycle/after         beak-         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/cycle/after         static k=0     72    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/cycle/after         step          504    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/cycle/before        beak+         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/cycle/before        beak-         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/cycle/before        static k=0     72    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/cycle/before        step          504    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/mod4/after          beak+         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/mod4/after          beak-         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/mod4/after          static k=0     72    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/mod4/after          step          504    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/mod4/before         beak+         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/mod4/before         beak-         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/mod4/before         static k=0     72    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/mod4/before         step          504    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/quarter/after       beak+         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/quarter/after       beak-         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/quarter/after       static k=0     72    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/quarter/after       step          504    0.0%    0.0%    0.0%    0.0%    0.0%    0.4%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/quarter/before      beak+         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/quarter/before      beak-         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/quarter/before      static k=0     72    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/quarter/before      step          504    0.0%    0.0%    0.0%    0.0%    0.0%    0.2%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/ring3e/after        beak+         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/ring3e/after        beak-         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.3%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/ring3e/after        static k=0     72    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/ring3e/after        step          504    0.0%    0.0%    0.0%    0.0%    0.0%    1.2%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/ring3e/before       beak+         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/ring3e/before       beak-         288    0.0%    0.0%    0.0%    0.0%    0.0%    1.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/ring3e/before       static k=0     72    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/ring3e/before       step          504    0.0%    0.0%    0.0%    0.0%    0.0%    0.6%    0.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   place/cycle/after        beak+         288   97.6%  100.0%  100.0%  100.0%   36.8%  100.0%    0.0%   97.6%   36.8%    0.0%    97.6%  100.0%
+   place/cycle/after        beak-         288   99.0%  100.0%  100.0%  100.0%   37.8%  100.0%    0.0%   99.0%   37.5%    0.0%    99.0%  100.0%
+   place/cycle/after        static k=0     72   93.1%  100.0%  100.0%  100.0%   36.1%  100.0%    0.0%   93.1%   34.7%    0.0%    93.1%  100.0%
+   place/cycle/after        step          504   98.4%  100.0%  100.0%  100.0%   38.1%  100.0%    0.0%   98.4%   38.1%    0.0%    98.4%  100.0%
+   place/cycle/before       beak+         288    8.3%  100.0%  100.0%  100.0%   64.6%  100.0%    0.0%    8.3%    8.3%    0.0%     8.3%  100.0%
+   place/cycle/before       beak-         288    8.7%  100.0%  100.0%  100.0%   65.6%  100.0%    0.0%    8.7%    8.7%    0.0%     8.7%  100.0%
+   place/cycle/before       static k=0     72   13.9%  100.0%  100.0%  100.0%   59.7%  100.0%    0.0%   13.9%   13.9%    0.0%    13.9%  100.0%
+   place/cycle/before       step          504    8.5%  100.0%  100.0%  100.0%   64.3%  100.0%    0.0%    8.5%    8.5%    0.0%     8.5%  100.0%
+   place/mod4/after         beak+         288   98.3%  100.0%  100.0%  100.0%   83.0%  100.0%    0.0%   98.3%   81.9%    0.0%    97.2%  100.0%
+   place/mod4/after         beak-         288   98.6%  100.0%  100.0%  100.0%   80.6%  100.0%    0.0%   98.6%   79.5%    0.0%    95.8%  100.0%
+   place/mod4/after         static k=0     72   95.8%  100.0%  100.0%  100.0%   44.4%  100.0%    0.0%   95.8%   43.1%    0.0%    86.1%  100.0%
+   place/mod4/after         step          504   98.4%  100.0%  100.0%  100.0%   79.0%  100.0%    0.0%   98.4%   78.2%    0.0%    95.4%  100.0%
+   place/mod4/before        beak+         288   43.4%  100.0%  100.0%  100.0%   88.5%  100.0%    0.0%   43.4%   40.6%    0.0%    40.6%  100.0%
+   place/mod4/before        beak-         288   46.2%  100.0%  100.0%  100.0%   84.7%  100.0%    0.0%   46.2%   43.4%    0.0%    43.4%  100.0%
+   place/mod4/before        static k=0     72   23.6%  100.0%  100.0%  100.0%   65.3%  100.0%    0.0%   23.6%   16.7%    0.0%    16.7%  100.0%
+   place/mod4/before        step          504   51.6%  100.0%  100.0%  100.0%   86.9%  100.0%    0.0%   51.6%   48.8%    0.0%    48.8%  100.0%
+   place/quarter/after      beak+         288   97.2%  100.0%  100.0%  100.0%   77.8%  100.0%    0.0%   97.2%   75.7%    0.0%    96.2%  100.0%
+   place/quarter/after      beak-         288   99.3%  100.0%  100.0%  100.0%   74.0%  100.0%    0.0%   99.3%   74.0%    0.0%    97.2%  100.0%
+   place/quarter/after      static k=0     72   95.8%  100.0%  100.0%  100.0%   56.9%  100.0%    0.0%   95.8%   54.2%    0.0%    94.4%  100.0%
+   place/quarter/after      step          504   98.8%  100.0%  100.0%  100.0%   74.6%  100.0%    0.0%   98.8%   74.2%    0.0%    95.4%  100.0%
+   place/quarter/before     beak+         288   39.2%  100.0%  100.0%  100.0%   86.5%  100.0%    0.0%   39.2%   38.2%    0.0%    38.2%  100.0%
+   place/quarter/before     beak-         288   42.0%  100.0%  100.0%  100.0%   86.5%  100.0%    0.0%   42.0%   38.5%    0.0%    38.5%  100.0%
+   place/quarter/before     static k=0     72   22.2%  100.0%  100.0%  100.0%   59.7%  100.0%    0.0%   22.2%   12.5%    0.0%    12.5%  100.0%
+   place/quarter/before     step          504   40.1%  100.0%  100.0%  100.0%   82.1%  100.0%    0.0%   40.1%   37.5%    0.0%    37.5%  100.0%
+   place/ring3e/after       beak+         288   98.3%  100.0%  100.0%  100.0%   82.6%  100.0%    0.0%   98.3%   81.9%    0.0%    90.6%  100.0%
+   place/ring3e/after       beak-         288   97.2%  100.0%  100.0%  100.0%   80.2%  100.0%    0.0%   97.2%   78.1%    0.0%    87.2%  100.0%
+   place/ring3e/after       static k=0     72   95.8%  100.0%  100.0%  100.0%   65.3%  100.0%    0.0%   95.8%   63.9%    0.0%    91.7%  100.0%
+   place/ring3e/after       step          504   98.4%  100.0%  100.0%  100.0%   76.0%  100.0%    0.0%   98.4%   75.4%    0.0%    87.5%  100.0%
+   place/ring3e/before      beak+         288   80.9%  100.0%  100.0%  100.0%   71.2%  100.0%    0.0%   80.9%   59.4%    0.0%    59.4%  100.0%
+   place/ring3e/before      beak-         288   84.4%  100.0%  100.0%  100.0%   67.0%  100.0%    0.0%   84.4%   56.2%    0.0%    56.2%  100.0%
+   place/ring3e/before      static k=0     72   50.0%  100.0%  100.0%  100.0%   72.2%  100.0%    0.0%   50.0%   37.5%    0.0%    37.5%  100.0%
+   place/ring3e/before      step          504   81.2%  100.0%  100.0%  100.0%   69.8%  100.0%    0.0%   81.2%   56.3%    0.0%    56.3%  100.0%
+   seam/cycle/after         beak+         288   99.7%  100.0%  100.0%  100.0%   36.5%  100.0%    0.0%   99.7%   36.1%    0.0%    99.7%  100.0%
+   seam/cycle/after         beak-         288   99.0%  100.0%  100.0%  100.0%   38.9%  100.0%    0.0%   99.0%   38.9%    0.0%    99.0%  100.0%
+   seam/cycle/after         static k=0     72   93.1%  100.0%  100.0%  100.0%   33.3%  100.0%    0.0%   93.1%   33.3%    0.0%    93.1%  100.0%
+   seam/cycle/after         step          504   98.8%  100.0%  100.0%  100.0%   35.5%  100.0%    0.0%   98.8%   35.1%    0.0%    98.8%  100.0%
+   seam/cycle/before        beak+         288   11.1%  100.0%  100.0%  100.0%   64.2%  100.0%    0.0%   11.1%   11.1%    0.0%    11.1%  100.0%
+   seam/cycle/before        beak-         288    8.0%  100.0%  100.0%  100.0%   63.5%  100.0%    0.0%    8.0%    8.0%    0.0%     8.0%  100.0%
+   seam/cycle/before        static k=0     72   12.5%  100.0%  100.0%  100.0%   59.7%  100.0%    0.0%   12.5%   12.5%    0.0%    12.5%  100.0%
+   seam/cycle/before        step          504   11.1%  100.0%  100.0%  100.0%   62.7%  100.0%    0.0%   11.1%   11.1%    0.0%    11.1%  100.0%
+   seam/mod4/after          beak+         288   98.6%  100.0%  100.0%  100.0%   79.2%  100.0%    0.0%   98.6%   78.1%    0.0%    97.9%  100.0%
+   seam/mod4/after          beak-         288   97.9%  100.0%  100.0%  100.0%   83.3%  100.0%    0.0%   97.9%   81.9%    0.0%    96.5%  100.0%
+   seam/mod4/after          static k=0     72   94.4%  100.0%  100.0%  100.0%   50.0%  100.0%    0.0%   94.4%   48.6%    0.0%    94.4%  100.0%
+   seam/mod4/after          step          504   97.8%  100.0%  100.0%  100.0%   79.0%  100.0%    0.0%   97.8%   78.2%    0.0%    96.8%  100.0%
+   seam/mod4/before         beak+         288   46.9%  100.0%  100.0%  100.0%   86.1%  100.0%    0.0%   46.9%   45.8%    0.0%    45.8%  100.0%
+   seam/mod4/before         beak-         288   47.9%  100.0%  100.0%  100.0%   88.9%  100.0%    0.0%   47.9%   47.2%    0.0%    47.2%  100.0%
+   seam/mod4/before         static k=0     72   22.2%  100.0%  100.0%  100.0%   63.9%  100.0%    0.0%   22.2%   18.1%    0.0%    18.1%  100.0%
+   seam/mod4/before         step          504   49.8%  100.0%  100.0%  100.0%   86.3%  100.0%    0.0%   49.8%   47.6%    0.0%    47.6%  100.0%
+   seam/quarter/after       beak+         288   98.6%  100.0%  100.0%  100.0%   76.4%  100.0%    0.0%   98.6%   75.7%    0.0%    97.9%  100.0%
+   seam/quarter/after       beak-         288   99.3%  100.0%  100.0%  100.0%   75.3%  100.0%    0.0%   99.3%   75.0%    0.0%    98.3%  100.0%
+   seam/quarter/after       static k=0     72   94.4%  100.0%  100.0%  100.0%   55.6%  100.0%    0.0%   94.4%   54.2%    0.0%    94.4%  100.0%
+   seam/quarter/after       step          504   98.2%  100.0%  100.0%  100.0%   71.2%  100.0%    0.0%   98.2%   69.8%    0.0%    96.2%  100.0%
+   seam/quarter/before      beak+         288   43.8%  100.0%  100.0%  100.0%   86.1%  100.0%    0.0%   43.8%   43.1%    0.0%    43.1%  100.0%
+   seam/quarter/before      beak-         288   40.3%  100.0%  100.0%  100.0%   85.4%  100.0%    0.0%   40.3%   39.2%    0.0%    39.2%  100.0%
+   seam/quarter/before      static k=0     72   11.1%  100.0%  100.0%  100.0%   59.7%  100.0%    0.0%   11.1%    8.3%    0.0%     8.3%  100.0%
+   seam/quarter/before      step          504   39.3%  100.0%  100.0%  100.0%   81.2%  100.0%    0.0%   39.3%   37.1%    0.0%    37.1%  100.0%
+   seam/ring3e/after        beak+         288   97.9%  100.0%  100.0%  100.0%   85.1%  100.0%    0.0%   97.9%   84.0%    0.0%    92.0%  100.0%
+   seam/ring3e/after        beak-         288   98.3%  100.0%  100.0%  100.0%   84.4%  100.0%    0.0%   98.3%   83.3%    0.0%    91.7%  100.0%
+   seam/ring3e/after        static k=0     72   95.8%  100.0%  100.0%  100.0%   73.6%  100.0%    0.0%   95.8%   69.4%    0.0%    91.7%  100.0%
+   seam/ring3e/after        step          504   97.6%  100.0%  100.0%  100.0%   79.4%  100.0%    0.0%   97.6%   78.0%    0.0%    88.3%  100.0%
+   seam/ring3e/before       beak+         288   80.9%  100.0%  100.0%  100.0%   77.8%  100.0%    0.0%   80.9%   64.6%    0.0%    64.6%  100.0%
+   seam/ring3e/before       beak-         288   83.0%  100.0%  100.0%  100.0%   75.7%  100.0%    0.0%   83.0%   63.9%    0.0%    63.9%  100.0%
+   seam/ring3e/before       static k=0     72   52.8%  100.0%  100.0%  100.0%   59.7%  100.0%    0.0%   52.8%   43.1%    0.0%    43.1%  100.0%
+   seam/ring3e/before       step          504   77.8%  100.0%  100.0%  100.0%   75.2%  100.0%    0.0%   77.8%   60.9%    0.0%    60.9%  100.0%
+   cell: share of the group's texts that hold it; blocks: all four blocks; bl+H+I: blocks, H and I (two-sided), core types left out; all: blocks and H, I, cores (two-sided); 1-sided: the same under the first run's one-sided bands; top50: the commonest types' share >= half the lowest hand's
+   over every machine: all (two-sided) 0 of 36864; blocks + H + I 13809 of 36864; one-sided 17921 of 36864
+
+   the range over the group's texts (H, I, core types per 1000 cores; qok rate highest), texts holding everything:
+   copy/cycle/after         beak+      H 1.947-2.325  I 0.699-0.705  core types/k   13.4-  21.9  qok  74.7/k  all 0 of 288
+   copy/cycle/after         beak-      H 1.941-2.315  I 0.699-0.705  core types/k   12.7-  21.9  qok  73.7/k  all 0 of 288
+   copy/cycle/after         static k=0 H 1.997-2.317  I 0.699-0.705  core types/k   13.4-  21.2  qok  71.7/k  all 0 of 72
+   copy/cycle/after         step       H 1.909-2.318  I 0.699-0.705  core types/k   12.0-  21.9  qok  68.2/k  all 0 of 504
+   copy/cycle/before        beak+      H 1.980-2.357  I 0.672-0.678  core types/k   13.4-  21.9  qok   7.5/k  all 0 of 288
+   copy/cycle/before        beak-      H 1.944-2.373  I 0.672-0.678  core types/k   12.7-  21.9  qok   8.0/k  all 0 of 288
+   copy/cycle/before        static k=0 H 2.006-2.366  I 0.672-0.677  core types/k   13.4-  21.9  qok   7.0/k  all 0 of 72
+   copy/cycle/before        step       H 1.985-2.366  I 0.671-0.679  core types/k   12.7-  21.9  qok   9.0/k  all 0 of 504
+   copy/mod4/after          beak+      H 2.001-2.602  I 0.680-0.705  core types/k   11.3-  21.9  qok  71.2/k  all 0 of 288
+   copy/mod4/after          beak-      H 1.958-2.577  I 0.680-0.705  core types/k   11.3-  21.9  qok  75.7/k  all 0 of 288
+   copy/mod4/after          static k=0 H 2.006-2.586  I 0.680-0.705  core types/k   12.0-  16.2  qok  72.7/k  all 0 of 72
+   copy/mod4/after          step       H 1.964-2.598  I 0.680-0.705  core types/k   11.3-  21.9  qok  72.7/k  all 0 of 504
+   copy/mod4/before         beak+      H 1.987-2.589  I 0.667-0.717  core types/k   11.3-  22.6  qok  60.8/k  all 0 of 288
+   copy/mod4/before         beak-      H 1.994-2.575  I 0.667-0.718  core types/k   12.0-  22.6  qok  68.2/k  all 0 of 288
+   copy/mod4/before         static k=0 H 2.021-2.594  I 0.672-0.717  core types/k   11.3-  16.9  qok  70.2/k  all 0 of 72
+   copy/mod4/before         step       H 1.976-2.581  I 0.667-0.719  core types/k   12.0-  21.9  qok  71.7/k  all 0 of 504
+   copy/quarter/after       beak+      H 1.995-2.567  I 0.680-0.705  core types/k   11.3-  21.9  qok  66.7/k  all 0 of 288
+   copy/quarter/after       beak-      H 1.991-2.577  I 0.680-0.706  core types/k   12.0-  21.9  qok  77.2/k  all 0 of 288
+   copy/quarter/after       static k=0 H 2.002-2.559  I 0.680-0.705  core types/k   11.3-  16.2  qok  77.2/k  all 0 of 72
+   copy/quarter/after       step       H 1.990-2.627  I 0.680-0.705  core types/k   12.0-  21.2  qok  72.7/k  all 0 of 504
+   copy/quarter/before      beak+      H 2.023-2.568  I 0.667-0.719  core types/k   11.3-  22.6  qok  73.7/k  all 0 of 288
+   copy/quarter/before      beak-      H 2.018-2.572  I 0.665-0.719  core types/k   12.0-  22.6  qok  73.2/k  all 0 of 288
+   copy/quarter/before      static k=0 H 2.021-2.579  I 0.672-0.718  core types/k   11.3-  16.9  qok  79.2/k  all 0 of 72
+   copy/quarter/before      step       H 2.016-2.633  I 0.660-0.719  core types/k   11.3-  22.6  qok  65.7/k  all 0 of 504
+   copy/ring3e/after        beak+      H 2.011-2.594  I 0.680-0.705  core types/k   11.3-  21.2  qok  74.2/k  all 0 of 288
+   copy/ring3e/after        beak-      H 2.000-2.599  I 0.680-0.705  core types/k   11.3-  21.2  qok  71.7/k  all 0 of 288
+   copy/ring3e/after        static k=0 H 1.965-2.585  I 0.680-0.705  core types/k   11.3-  15.5  qok  75.2/k  all 0 of 72
+   copy/ring3e/after        step       H 1.930-2.641  I 0.680-0.705  core types/k   11.3-  21.2  qok  75.2/k  all 0 of 504
+   copy/ring3e/before       beak+      H 2.026-2.610  I 0.667-0.717  core types/k   12.0-  21.9  qok  70.7/k  all 0 of 288
+   copy/ring3e/before       beak-      H 2.018-2.627  I 0.669-0.717  core types/k   11.3-  21.2  qok  80.7/k  all 0 of 288
+   copy/ring3e/before       static k=0 H 2.073-2.599  I 0.672-0.718  core types/k   11.3-  16.9  qok  58.8/k  all 0 of 72
+   copy/ring3e/before       step       H 1.997-2.648  I 0.664-0.717  core types/k   11.3-  21.9  qok  63.7/k  all 0 of 504
+   none/cycle/after         beak+      H 0.034-0.649  I 0.810-0.938  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 288
+   none/cycle/after         beak-      H 0.025-0.619  I 0.810-0.937  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 288
+   none/cycle/after         static k=0 H 0.142-0.639  I 0.811-0.936  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 72
+   none/cycle/after         step       H 0.031-0.603  I 0.810-0.966  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 504
+   none/cycle/before        beak+      H 0.774-1.526  I 0.811-0.937  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 288
+   none/cycle/before        beak-      H 0.803-1.500  I 0.810-0.937  core types/k    3.5-  10.0  qok   0.0/k  all 0 of 288
+   none/cycle/before        static k=0 H 0.722-1.491  I 0.811-0.937  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 72
+   none/cycle/before        step       H 0.723-1.468  I 0.811-0.957  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 504
+   none/mod4/after          beak+      H 0.087-1.707  I 0.050-1.022  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 288
+   none/mod4/after          beak-      H 0.135-1.661  I 0.049-1.033  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 288
+   none/mod4/after          static k=0 H 0.275-1.888  I 0.049-1.003  core types/k    3.0-   6.0  qok   0.0/k  all 0 of 72
+   none/mod4/after          step       H 0.039-1.674  I 0.041-1.187  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 504
+   none/mod4/before         beak+      H 0.454-1.797  I 0.048-1.028  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 288
+   none/mod4/before         beak-      H 0.128-1.929  I 0.047-1.018  core types/k    2.5-  10.0  qok   0.0/k  all 0 of 288
+   none/mod4/before         static k=0 H 0.501-1.793  I 0.046-1.001  core types/k    3.5-   6.0  qok   0.0/k  all 0 of 72
+   none/mod4/before         step       H 0.153-1.846  I 0.049-1.116  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 504
+   none/quarter/after       beak+      H 0.140-1.744  I 0.054-1.116  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 288
+   none/quarter/after       beak-      H 0.046-1.720  I 0.054-1.085  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 288
+   none/quarter/after       static k=0 H 0.039-1.706  I 0.054-1.002  core types/k    3.0-   6.0  qok   0.0/k  all 0 of 72
+   none/quarter/after       step       H 0.197-1.790  I 0.050-1.245  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 504
+   none/quarter/before      beak+      H 0.229-1.856  I 0.034-1.153  core types/k    2.5-  10.0  qok   0.0/k  all 0 of 288
+   none/quarter/before      beak-      H 0.444-1.700  I 0.049-1.094  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 288
+   none/quarter/before      static k=0 H 0.535-1.629  I 0.070-1.001  core types/k    3.0-   6.0  qok   0.0/k  all 0 of 72
+   none/quarter/before      step       H 0.432-1.965  I 0.048-1.300  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 504
+   none/ring3e/after        beak+      H 0.174-1.935  I 0.039-1.047  core types/k    2.5-   9.5  qok   0.0/k  all 0 of 288
+   none/ring3e/after        beak-      H 0.091-1.669  I 0.045-1.064  core types/k    2.5-   9.5  qok   0.0/k  all 0 of 288
+   none/ring3e/after        static k=0 H 0.038-1.818  I 0.053-1.001  core types/k    2.5-   6.0  qok   0.0/k  all 0 of 72
+   none/ring3e/after        step       H 0.204-1.889  I 0.051-1.320  core types/k    3.0-  10.0  qok   0.0/k  all 0 of 504
+   none/ring3e/before       beak+      H 0.402-2.016  I 0.053-1.046  core types/k    2.5-  10.0  qok   0.0/k  all 0 of 288
+   none/ring3e/before       beak-      H 0.180-2.001  I 0.042-1.031  core types/k    2.5-   9.5  qok   0.0/k  all 0 of 288
+   none/ring3e/before       static k=0 H 0.202-1.798  I 0.056-1.001  core types/k    2.5-   6.0  qok   0.0/k  all 0 of 72
+   none/ring3e/before       step       H 0.233-2.009  I 0.053-1.356  core types/k    2.5-  10.0  qok   0.0/k  all 0 of 504
+   place/cycle/after        beak+      H 1.976-2.356  I 0.653-0.713  core types/k   10.6-  22.7  qok 115.0/k  all 0 of 288
+   place/cycle/after        beak-      H 1.995-2.360  I 0.660-0.713  core types/k   10.6-  21.7  qok 115.0/k  all 0 of 288
+   place/cycle/after        static k=0 H 1.996-2.382  I 0.661-0.708  core types/k   10.7-  21.2  qok 120.5/k  all 0 of 72
+   place/cycle/after        step       H 1.945-2.356  I 0.650-0.714  core types/k    9.9-  21.8  qok 122.5/k  all 0 of 504
+   place/cycle/before       beak+      H 2.021-2.414  I 0.645-0.694  core types/k   10.9-  24.1  qok  16.9/k  all 0 of 288
+   place/cycle/before       beak-      H 2.049-2.404  I 0.646-0.698  core types/k   10.9-  24.7  qok  19.4/k  all 0 of 288
+   place/cycle/before       static k=0 H 2.067-2.397  I 0.652-0.695  core types/k   11.5-  22.5  qok  24.9/k  all 0 of 72
+   place/cycle/before       step       H 2.001-2.400  I 0.647-0.700  core types/k   10.0-  22.4  qok  21.9/k  all 0 of 504
+   place/mod4/after         beak+      H 2.046-2.596  I 0.650-0.713  core types/k    9.3-  22.0  qok 103.6/k  all 0 of 288
+   place/mod4/after         beak-      H 2.047-2.594  I 0.649-0.716  core types/k    9.3-  20.8  qok 128.5/k  all 0 of 288
+   place/mod4/after         static k=0 H 1.933-2.606  I 0.648-0.704  core types/k    9.8-  16.9  qok 115.5/k  all 0 of 72
+   place/mod4/after         step       H 2.009-2.615  I 0.650-0.717  core types/k    9.4-  22.3  qok 125.5/k  all 0 of 504
+   place/mod4/before        beak+      H 2.012-2.611  I 0.646-0.721  core types/k    9.6-  22.8  qok  88.1/k  all 0 of 288
+   place/mod4/before        beak-      H 2.075-2.607  I 0.638-0.726  core types/k    9.4-  22.6  qok  86.7/k  all 0 of 288
+   place/mod4/before        static k=0 H 1.997-2.597  I 0.649-0.719  core types/k   10.0-  17.3  qok  98.1/k  all 0 of 72
+   place/mod4/before        step       H 2.058-2.606  I 0.649-0.726  core types/k    9.3-  23.6  qok 122.0/k  all 0 of 504
+   place/quarter/after      beak+      H 2.036-2.589  I 0.648-0.715  core types/k   10.7-  22.4  qok 101.1/k  all 0 of 288
+   place/quarter/after      beak-      H 2.021-2.615  I 0.656-0.712  core types/k    8.9-  22.1  qok 111.1/k  all 0 of 288
+   place/quarter/after      static k=0 H 2.016-2.586  I 0.655-0.708  core types/k    9.3-  16.2  qok 116.0/k  all 0 of 72
+   place/quarter/after      step       H 2.022-2.609  I 0.644-0.714  core types/k    8.7-  22.9  qok 119.0/k  all 0 of 504
+   place/quarter/before     beak+      H 2.068-2.584  I 0.642-0.715  core types/k    9.2-  22.3  qok  91.6/k  all 0 of 288
+   place/quarter/before     beak-      H 2.093-2.603  I 0.644-0.736  core types/k    8.8-  22.0  qok  93.1/k  all 0 of 288
+   place/quarter/before     static k=0 H 2.075-2.620  I 0.648-0.726  core types/k    9.4-  17.2  qok 114.0/k  all 0 of 72
+   place/quarter/before     step       H 2.064-2.660  I 0.644-0.723  core types/k    8.8-  23.2  qok  99.6/k  all 0 of 504
+   place/ring3e/after       beak+      H 2.000-2.620  I 0.653-0.715  core types/k    9.2-  20.8  qok 109.1/k  all 0 of 288
+   place/ring3e/after       beak-      H 1.984-2.624  I 0.635-0.705  core types/k    9.3-  21.7  qok 115.0/k  all 0 of 288
+   place/ring3e/after       static k=0 H 2.062-2.598  I 0.642-0.714  core types/k   10.0-  15.4  qok 113.5/k  all 0 of 72
+   place/ring3e/after       step       H 1.941-2.654  I 0.647-0.709  core types/k    8.7-  21.0  qok 116.0/k  all 0 of 504
+   place/ring3e/before      beak+      H 2.076-2.661  I 0.647-0.707  core types/k    8.8-  21.0  qok 104.1/k  all 0 of 288
+   place/ring3e/before      beak-      H 2.093-2.667  I 0.639-0.722  core types/k    8.8-  22.1  qok 133.5/k  all 0 of 288
+   place/ring3e/before      static k=0 H 2.099-2.626  I 0.643-0.719  core types/k    8.9-  17.7  qok 105.1/k  all 0 of 72
+   place/ring3e/before      step       H 2.065-2.689  I 0.639-0.732  core types/k    9.3-  21.6  qok 114.0/k  all 0 of 504
+   seam/cycle/after         beak+      H 2.001-2.357  I 0.653-0.707  core types/k   10.2-  21.5  qok 115.5/k  all 0 of 288
+   seam/cycle/after         beak-      H 1.942-2.379  I 0.653-0.711  core types/k   10.5-  22.7  qok 133.0/k  all 0 of 288
+   seam/cycle/after         static k=0 H 2.006-2.361  I 0.660-0.708  core types/k   11.4-  21.0  qok 117.0/k  all 0 of 72
+   seam/cycle/after         step       H 1.989-2.354  I 0.656-0.719  core types/k   10.0-  23.3  qok 123.0/k  all 0 of 504
+   seam/cycle/before        beak+      H 1.981-2.395  I 0.650-0.696  core types/k   10.7-  23.0  qok  18.4/k  all 0 of 288
+   seam/cycle/before        beak-      H 1.991-2.400  I 0.646-0.701  core types/k    9.4-  22.6  qok  16.4/k  all 0 of 288
+   seam/cycle/before        static k=0 H 2.050-2.391  I 0.650-0.694  core types/k   11.4-  24.3  qok  20.4/k  all 0 of 72
+   seam/cycle/before        step       H 2.008-2.402  I 0.643-0.701  core types/k   10.5-  24.3  qok  19.9/k  all 0 of 504
+   seam/mod4/after          beak+      H 2.009-2.577  I 0.648-0.712  core types/k    9.4-  21.3  qok 128.0/k  all 0 of 288
+   seam/mod4/after          beak-      H 1.933-2.615  I 0.655-0.710  core types/k    8.7-  21.9  qok 114.5/k  all 0 of 288
+   seam/mod4/after          static k=0 H 1.979-2.573  I 0.654-0.708  core types/k    9.2-  15.6  qok 117.0/k  all 0 of 72
+   seam/mod4/after          step       H 1.955-2.593  I 0.641-0.713  core types/k    9.3-  21.4  qok 112.5/k  all 0 of 504
+   seam/mod4/before         beak+      H 2.076-2.604  I 0.640-0.716  core types/k    9.9-  23.5  qok  92.6/k  all 0 of 288
+   seam/mod4/before         beak-      H 2.059-2.623  I 0.640-0.724  core types/k    9.8-  23.1  qok 102.1/k  all 0 of 288
+   seam/mod4/before         static k=0 H 2.070-2.597  I 0.653-0.724  core types/k    9.2-  17.4  qok 104.6/k  all 0 of 72
+   seam/mod4/before         step       H 2.024-2.624  I 0.645-0.728  core types/k    9.5-  22.4  qok 123.0/k  all 0 of 504
+   seam/quarter/after       beak+      H 2.020-2.601  I 0.650-0.710  core types/k    8.7-  23.0  qok 117.5/k  all 0 of 288
+   seam/quarter/after       beak-      H 2.009-2.603  I 0.646-0.721  core types/k    8.6-  21.7  qok 131.0/k  all 0 of 288
+   seam/quarter/after       static k=0 H 2.049-2.575  I 0.654-0.720  core types/k    9.2-  16.3  qok  95.1/k  all 0 of 72
+   seam/quarter/after       step       H 2.006-2.621  I 0.654-0.713  core types/k    8.6-  22.9  qok 116.0/k  all 0 of 504
+   seam/quarter/before      beak+      H 2.073-2.579  I 0.650-0.715  core types/k    9.4-  23.4  qok 102.1/k  all 0 of 288
+   seam/quarter/before      beak-      H 2.039-2.593  I 0.648-0.731  core types/k    9.2-  22.8  qok  96.1/k  all 0 of 288
+   seam/quarter/before      static k=0 H 2.073-2.587  I 0.656-0.718  core types/k   10.2-  16.6  qok 105.1/k  all 0 of 72
+   seam/quarter/before      step       H 2.062-2.647  I 0.641-0.720  core types/k    9.4-  22.7  qok 109.1/k  all 0 of 504
+   seam/ring3e/after        beak+      H 1.987-2.623  I 0.648-0.721  core types/k    9.2-  20.7  qok 116.5/k  all 0 of 288
+   seam/ring3e/after        beak-      H 2.007-2.614  I 0.646-0.707  core types/k    8.7-  21.3  qok 121.0/k  all 0 of 288
+   seam/ring3e/after        static k=0 H 2.026-2.596  I 0.636-0.711  core types/k    8.7-  15.4  qok 114.0/k  all 0 of 72
+   seam/ring3e/after        step       H 1.997-2.641  I 0.644-0.718  core types/k    8.5-  22.3  qok 134.5/k  all 0 of 504
+   seam/ring3e/before       beak+      H 2.004-2.643  I 0.642-0.717  core types/k    8.7-  21.4  qok 122.5/k  all 0 of 288
+   seam/ring3e/before       beak-      H 2.052-2.656  I 0.638-0.719  core types/k    9.2-  22.7  qok 116.5/k  all 0 of 288
+   seam/ring3e/before       static k=0 H 2.037-2.609  I 0.649-0.716  core types/k    9.3-  16.0  qok  99.6/k  all 0 of 72
+   seam/ring3e/before       step       H 2.000-2.671  I 0.639-0.725  core types/k    8.7-  21.9  qok 138.4/k  all 0 of 504
+
+==============================================================================================================
+C  the closest texts of every group (distance = sum over the eight block numbers of |text - hand 2| / hand 2)
+   copy/cycle/after:
+      r2o3 step k11 word first e:cycle/after frame copy  d  0.01  qok  62.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 26.9%  I 0.699  H 1.986  core types/k  13.4
+      r2o3 step k34 word first e:cycle/after frame copy  d  0.01  qok  62.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 26.8%  I 0.699  H 1.986  core types/k  13.4
+      r4o1 beak- k34 word first e:cycle/after frame copy  d  0.01  qok  62.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 26.9%  I 0.699  H 1.986  core types/k  12.7
+   copy/cycle/before:
+      r4o1 step k23 page first e:cycle/before frame copy  d  0.86  qok   9.0/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 27.9%  I 0.676  H 2.326  core types/k  20.5
+      r34o1 beak- k0 page random e:cycle/before frame copy  d  0.88  qok   8.0/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 27.8%  I 0.672  H 2.332  core types/k  20.5
+      r34o1 beak- k17 page random e:cycle/before frame copy  d  0.88  qok   8.0/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 27.8%  I 0.673  H 2.326  core types/k  19.7
+   copy/mod4/after:
+      r3o1 beak- k7 word first e:mod4/after frame copy  d  0.01  qok  62.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 36.6%  I 0.704  H 2.164  core types/k  13.4
+      r3o1 step k17 word random e:mod4/after frame copy  d  0.02  qok  61.8/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 34.9%  I 0.704  H 2.174  core types/k  12.7
+      r34o1 beak+ k0 page first e:mod4/after frame copy  d  0.02  qok  61.8/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 31.7%  I 0.697  H 2.467  core types/k  19.0
+   copy/mod4/before:
+      r34o1 beak+ k0 word first e:mod4/before frame copy  d  0.03  qok  60.8/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 33.1%  I 0.680  H 2.501  core types/k  12.0
+      r3o1 beak- k17 word first e:mod4/before frame copy  d  0.04  qok  60.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 33.5%  I 0.680  H 2.483  core types/k  12.7
+      r3o1 beak- k34 word first e:mod4/before frame copy  d  0.04  qok  64.2/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 33.4%  I 0.680  H 2.477  core types/k  12.0
+   copy/quarter/after:
+      r4o1 step k1 word random e:quarter/after frame copy  d  0.01  qok  62.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 33.0%  I 0.681  H 2.515  core types/k  12.7
+      r3o1 step k0 word first e:quarter/after frame copy  d  0.02  qok  61.8/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 33.3%  I 0.680  H 2.468  core types/k  12.0
+      r34o1 step k5 line first e:quarter/after frame copy  d  0.02  qok  61.8/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 31.7%  I 0.695  H 2.483  core types/k  18.3
+   copy/quarter/before:
+      r4o1 step k23 word first e:quarter/before frame copy  d  0.02  qok  61.8/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 32.7%  I 0.680  H 2.502  core types/k  12.0
+      r4o1 step k0 page random e:quarter/before frame copy  d  0.02  qok  61.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 33.6%  I 0.680  H 2.476  core types/k  12.7
+      r34o1 beak+ k0 word first e:quarter/before frame copy  d  0.02  qok  63.2/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 34.0%  I 0.681  H 2.464  core types/k  12.0
+   copy/ring3e/after:
+      r1o3 step k1 line first e:ring3e/after frame copy  d  0.01  qok  62.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 32.9%  I 0.703  H 2.244  core types/k  16.2
+      r34o1 beak+ k0 page first e:ring3e/after frame copy  d  0.01  qok  62.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 31.9%  I 0.694  H 2.517  core types/k  19.0
+      r2o3 beak- k0 word first e:ring3e/after frame copy  d  0.02  qok  61.8/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 29.5%  I 0.699  H 2.274  core types/k  13.4
+   copy/ring3e/before:
+      r2o3 step k3 word first e:ring3e/before frame copy  d  0.01  qok  62.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 32.8%  I 0.680  H 2.447  core types/k  11.3
+      r3o2 step k5 word first e:ring3e/before frame copy  d  0.02  qok  61.8/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 33.6%  I 0.680  H 2.478  core types/k  12.7
+      r3o2 step k34 word first e:ring3e/before frame copy  d  0.02  qok  61.3/k 100%  dy 278.9/k  98%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 33.5%  I 0.680  H 2.463  core types/k  12.0
+   none/cycle/after:
+      r1o3 step k0 page random e:cycle/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.936  H 0.522  core types/k   9.5
+      r1o3 step k0 page first e:cycle/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.935  H 0.553  core types/k   9.0
+      r1o3 step k0 line random e:cycle/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.913  H 0.504  core types/k   9.0
+   none/cycle/before:
+      r1o3 step k0 page random e:cycle/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.937  H 1.404  core types/k   8.5
+      r1o3 step k0 page first e:cycle/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.936  H 1.309  core types/k   8.5
+      r1o3 step k0 line random e:cycle/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.914  H 1.339  core types/k   9.0
+   none/mod4/after:
+      r1o3 step k0 page random e:mod4/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.919  H 0.532  core types/k   5.0
+      r1o3 step k0 page first e:mod4/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.811  H 0.353  core types/k   5.0
+      r1o3 step k0 line random e:mod4/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.093  H 1.564  core types/k   3.5
+   none/mod4/before:
+      r1o3 step k0 page random e:mod4/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.811  H 1.049  core types/k   5.0
+      r1o3 step k0 page first e:mod4/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.071  H 1.400  core types/k   3.5
+      r1o3 step k0 line random e:mod4/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.918  H 1.180  core types/k   5.0
+   none/quarter/after:
+      r1o3 step k0 page random e:quarter/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.919  H 0.518  core types/k   5.0
+      r1o3 step k0 page first e:quarter/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.811  H 0.390  core types/k   5.0
+      r1o3 step k0 line random e:quarter/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 1.001  H 0.760  core types/k   5.0
+   none/quarter/before:
+      r1o3 step k0 page random e:quarter/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.918  H 1.179  core types/k   5.0
+      r1o3 step k0 page first e:quarter/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.811  H 0.976  core types/k   5.0
+      r1o3 step k0 line random e:quarter/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.812  H 1.055  core types/k   5.0
+   none/ring3e/after:
+      r1o3 step k0 page random e:ring3e/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.106  H 1.538  core types/k   3.5
+      r1o3 step k0 page first e:ring3e/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.811  H 0.405  core types/k   5.0
+      r1o3 step k0 line random e:ring3e/after frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.063  H 1.490  core types/k   3.5
+   none/ring3e/before:
+      r1o3 step k0 page random e:ring3e/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.104  H 1.577  core types/k   3.5
+      r1o3 step k0 page first e:ring3e/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.080  H 1.448  core types/k   3.5
+      r1o3 step k0 line random e:ring3e/before frame none  d  8.00  qok   0.0/k   0%  dy   0.0/k   0%  ody   0.0/k   0%  daiin   0.0/k   0%  top50  0.0%  I 0.812  H 1.095  core types/k   5.0
+   place/cycle/after:
+      r4o2 beak+ k7 word first e:cycle/after frame place  d  0.53  qok  65.2/k  99%  dy 197.2/k  99%  ody  33.9/k 100%  daiin  45.3/k  59%  top50 26.5%  I 0.692  H 2.082  core types/k  14.1
+      r4o1 beak+ k17 line first e:cycle/after frame place  d  0.57  qok  64.7/k  99%  dy 182.8/k  99%  ody  33.9/k  99%  daiin  45.8/k  59%  top50 29.6%  I 0.680  H 2.263  core types/k  22.7
+      r1o3 beak+ k34 page random e:cycle/after frame place  d  0.59  qok  60.8/k 100%  dy 190.2/k  97%  ody  30.9/k  98%  daiin  44.8/k  61%  top50 27.4%  I 0.679  H 2.280  core types/k  17.6
+   place/cycle/before:
+      r12o3 beak+ k34 page random e:cycle/before frame place  d  1.29  qok  13.9/k 100%  dy 202.7/k  98%  ody  32.4/k  98%  daiin  44.3/k  62%  top50 26.4%  I 0.674  H 2.332  core types/k  18.6
+      r2o3 beak- k34 line random e:cycle/before frame place  d  1.37  qok   5.5/k 100%  dy 200.2/k  99%  ody  35.9/k 100%  daiin  46.3/k  57%  top50 23.9%  I 0.666  H 2.282  core types/k  18.1
+      r3o1 step k23 page first e:cycle/before frame place  d  1.37  qok  21.9/k 100%  dy 181.8/k  98%  ody  31.4/k  97%  daiin  48.8/k  55%  top50 25.2%  I 0.680  H 2.349  core types/k  20.5
+   place/mod4/after:
+      r34o1 beak+ k17 page first e:mod4/after frame place  d  0.50  qok  61.8/k 100%  dy 194.2/k  99%  ody  35.9/k  97%  daiin  48.3/k  59%  top50 27.5%  I 0.687  H 2.369  core types/k  18.4
+      r4o2 beak+ k7 line first e:mod4/after frame place  d  0.60  qok  59.3/k 100%  dy 195.7/k  97%  ody  32.9/k  98%  daiin  48.3/k  60%  top50 29.2%  I 0.666  H 2.532  core types/k  18.0
+      r3o2 beak+ k0 page first e:mod4/after frame place  d  0.62  qok  55.8/k 100%  dy 186.3/k  98%  ody  34.9/k 100%  daiin  46.8/k  60%  top50 28.7%  I 0.692  H 2.446  core types/k  16.8
+   place/mod4/before:
+      r34o2 beak+ k7 word random e:mod4/before frame place  d  0.62  qok  57.3/k 100%  dy 202.2/k  98%  ody  31.9/k 100%  daiin  44.8/k  62%  top50 31.1%  I 0.651  H 2.581  core types/k  12.3
+      r2o4 beak+ k17 word first e:mod4/before frame place  d  0.69  qok  55.3/k 100%  dy 187.3/k  98%  ody  32.4/k 100%  daiin  47.3/k  59%  top50 33.3%  I 0.673  H 2.496  core types/k   9.6
+      r4o1 step k0 word random e:mod4/before frame place  d  0.70  qok  73.2/k  99%  dy 194.7/k  98%  ody  32.9/k 100%  daiin  45.8/k  58%  top50 31.0%  I 0.676  H 2.597  core types/k  11.5
+   place/quarter/after:
+      r34o2 step k11 word first e:quarter/after frame place  d  0.54  qok  61.3/k  99%  dy 187.7/k  98%  ody  33.4/k  99%  daiin  45.3/k  60%  top50 31.8%  I 0.690  H 2.270  core types/k  12.9
+      r4o2 step k23 line random e:quarter/after frame place  d  0.59  qok  65.7/k  99%  dy 220.1/k  99%  ody  31.9/k 100%  daiin  40.8/k  60%  top50 28.0%  I 0.669  H 2.427  core types/k  18.3
+      r1o4 step k0 page first e:quarter/after frame place  d  0.60  qok  63.2/k 100%  dy 199.2/k  98%  ody  29.9/k  97%  daiin  43.3/k  59%  top50 32.4%  I 0.691  H 2.509  core types/k  11.2
+   place/quarter/before:
+      r3o1 step k34 page first e:quarter/before frame place  d  0.74  qok  60.8/k 100%  dy 197.7/k  98%  ody  32.4/k 100%  daiin  52.3/k  63%  top50 31.6%  I 0.669  H 2.469  core types/k  14.9
+      r2o3 beak- k34 word random e:quarter/before frame place  d  0.80  qok  57.8/k  99%  dy 182.8/k  98%  ody  32.4/k 100%  daiin  52.8/k  59%  top50 31.6%  I 0.657  H 2.556  core types/k  11.3
+      r4o1 step k1 line random e:quarter/before frame place  d  0.83  qok  65.7/k  99%  dy 192.2/k  98%  ody  24.4/k 100%  daiin  45.3/k  56%  top50 30.2%  I 0.671  H 2.554  core types/k  14.2
+   place/ring3e/after:
+      r1o3 beak- k7 word random e:ring3e/after frame place  d  0.59  qok  62.3/k 100%  dy 199.7/k  99%  ody  31.9/k  98%  daiin  46.8/k  63%  top50 27.0%  I 0.683  H 2.356  core types/k  12.7
+      r2o3 step k1 page first e:ring3e/after frame place  d  0.59  qok  55.8/k 100%  dy 197.2/k  98%  ody  35.9/k 100%  daiin  47.8/k  57%  top50 28.1%  I 0.663  H 2.544  core types/k  16.2
+      r2o3 step k0 line random e:ring3e/after frame place  d  0.66  qok  61.3/k 100%  dy 198.2/k  98%  ody  30.4/k  98%  daiin  49.3/k  58%  top50 33.5%  I 0.696  H 2.219  core types/k  15.4
+   place/ring3e/before:
+      r4o2 step k34 page first e:ring3e/before frame place  d  0.64  qok  51.3/k 100%  dy 188.7/k  99%  ody  36.4/k 100%  daiin  43.3/k  60%  top50 32.2%  I 0.667  H 2.553  core types/k  10.1
+      r34o1 step k5 line random e:ring3e/before frame place  d  0.67  qok  61.8/k  99%  dy 199.2/k  99%  ody  30.9/k  98%  daiin  47.3/k  64%  top50 33.0%  I 0.678  H 2.576  core types/k  14.8
+      r1o3 beak- k7 line first e:ring3e/before frame place  d  0.68  qok  57.3/k 100%  dy 196.7/k  99%  ody  33.9/k  97%  daiin  48.8/k  62%  top50 30.8%  I 0.687  H 2.553  core types/k  17.3
+   seam/cycle/after:
+      r12o3 step k5 page random e:cycle/after frame seam  d  0.51  qok  61.8/k  98%  dy 199.7/k  98%  ody  36.4/k  99%  daiin  47.8/k  55%  top50 28.5%  I 0.685  H 2.303  core types/k  16.3
+      r4o2 beak- k7 word random e:cycle/after frame seam  d  0.60  qok  61.8/k  99%  dy 176.3/k  99%  ody  33.9/k 100%  daiin  46.8/k  59%  top50 22.9%  I 0.681  H 2.112  core types/k  13.3
+      r12o3 step k1 page random e:cycle/after frame seam  d  0.62  qok  63.2/k 100%  dy 197.7/k  99%  ody  33.4/k 100%  daiin  39.8/k  57%  top50 28.9%  I 0.688  H 2.292  core types/k  17.1
+   seam/cycle/before:
+      r4o2 step k5 line first e:cycle/before frame seam  d  1.27  qok   5.0/k 100%  dy 207.7/k  98%  ody  38.8/k  97%  daiin  46.8/k  61%  top50 24.0%  I 0.645  H 2.267  core types/k  18.4
+      r34o1 step k5 page first e:cycle/before frame seam  d  1.33  qok  17.4/k 100%  dy 196.2/k  99%  ody  32.9/k 100%  daiin  47.8/k  62%  top50 26.7%  I 0.674  H 2.355  core types/k  18.4
+      r4o1 step k0 page first e:cycle/before frame seam  d  1.36  qok  20.4/k  98%  dy 192.2/k  99%  ody  32.4/k  98%  daiin  50.3/k  56%  top50 26.0%  I 0.666  H 2.256  core types/k  18.5
+   seam/mod4/after:
+      r1o3 step k5 page random e:mod4/after frame seam  d  0.52  qok  56.3/k 100%  dy 196.2/k  99%  ody  35.4/k 100%  daiin  44.8/k  59%  top50 27.4%  I 0.677  H 2.376  core types/k  16.1
+      r4o1 beak+ k7 line first e:mod4/after frame seam  d  0.56  qok  59.3/k  97%  dy 194.2/k  99%  ody  37.4/k 100%  daiin  47.8/k  56%  top50 27.8%  I 0.682  H 2.490  core types/k  16.3
+      r12o3 beak- k34 line random e:mod4/after frame seam  d  0.60  qok  60.8/k  99%  dy 184.3/k  99%  ody  33.4/k  97%  daiin  46.8/k  59%  top50 27.2%  I 0.673  H 2.339  core types/k  18.5
+   seam/mod4/before:
+      r34o2 beak- k0 word random e:mod4/before frame seam  d  0.66  qok  69.2/k 100%  dy 190.2/k  99%  ody  38.8/k 100%  daiin  46.8/k  50%  top50 30.4%  I 0.687  H 2.556  core types/k   9.9
+      r1o3 step k0 page first e:mod4/before frame seam  d  0.74  qok  64.7/k  99%  dy 186.8/k  98%  ody  31.4/k 100%  daiin  50.3/k  60%  top50 33.8%  I 0.675  H 2.556  core types/k  12.9
+      r12o3 beak- k7 word first e:mod4/before frame seam  d  0.76  qok  55.8/k 100%  dy 195.7/k  98%  ody  33.9/k 100%  daiin  37.8/k  62%  top50 30.1%  I 0.679  H 2.545  core types/k  10.6
+   seam/quarter/after:
+      r3o1 step k17 line first e:quarter/after frame seam  d  0.58  qok  60.3/k 100%  dy 191.7/k  97%  ody  31.9/k  98%  daiin  45.8/k  58%  top50 29.3%  I 0.663  H 2.413  core types/k  17.6
+      r34o2 beak+ k7 word first e:quarter/after frame seam  d  0.61  qok  69.7/k 100%  dy 195.2/k  98%  ody  34.9/k  99%  daiin  47.3/k  58%  top50 32.6%  I 0.674  H 2.493  core types/k  11.9
+      r1o3 step k34 word first e:quarter/after frame seam  d  0.61  qok  65.2/k  98%  dy 186.8/k  97%  ody  31.9/k  97%  daiin  44.3/k  58%  top50 25.7%  I 0.676  H 2.350  core types/k  12.5
+   seam/quarter/before:
+      r4o2 step k3 line random e:quarter/before frame seam  d  0.67  qok  58.3/k 100%  dy 197.2/k  97%  ody  31.4/k  98%  daiin  48.8/k  57%  top50 32.2%  I 0.674  H 2.561  core types/k  14.7
+      r4o2 step k11 word random e:quarter/before frame seam  d  0.75  qok  60.3/k 100%  dy 181.8/k 100%  ody  30.9/k 100%  daiin  46.8/k  54%  top50 29.9%  I 0.696  H 2.550  core types/k  10.7
+      r3o1 beak- k17 word random e:quarter/before frame seam  d  0.78  qok  68.2/k  99%  dy 184.3/k  98%  ody  28.9/k 100%  daiin  43.8/k  57%  top50 32.5%  I 0.677  H 2.576  core types/k  12.7
+   seam/ring3e/after:
+      r12o3 step k17 page first e:ring3e/after frame seam  d  0.57  qok  57.8/k 100%  dy 190.2/k  99%  ody  37.4/k 100%  daiin  47.8/k  61%  top50 29.9%  I 0.703  H 2.333  core types/k  18.8
+      r12o3 beak- k0 line random e:ring3e/after frame seam  d  0.61  qok  56.8/k 100%  dy 191.7/k  99%  ody  34.4/k 100%  daiin  47.3/k  59%  top50 29.3%  I 0.686  H 2.532  core types/k  16.8
+      r4o2 step k34 page random e:ring3e/after frame seam  d  0.64  qok  52.8/k  98%  dy 206.2/k  98%  ody  34.9/k  99%  daiin  48.8/k  59%  top50 31.1%  I 0.660  H 2.519  core types/k  10.3
+   seam/ring3e/before:
+      r3o2 beak+ k7 page first e:ring3e/before frame seam  d  0.57  qok  60.3/k  99%  dy 188.7/k  98%  ody  36.9/k  97%  daiin  49.8/k  60%  top50 30.1%  I 0.665  H 2.504  core types/k  16.5
+      r34o1 beak+ k34 line random e:ring3e/before frame seam  d  0.65  qok  59.8/k  99%  dy 195.7/k  99%  ody  28.9/k  98%  daiin  45.3/k  58%  top50 28.2%  I 0.676  H 2.588  core types/k  16.9
+      r34o1 step k34 word random e:ring3e/before frame seam  d  0.71  qok  57.3/k 100%  dy 193.2/k  98%  ody  33.9/k  99%  daiin  46.8/k  67%  top50 30.7%  I 0.673  H 2.577  core types/k  12.9
+
+==============================================================================================================
+D  the first 3 lines of the closest machine of every group
+   r2o3 step k11 word first e:cycle/after frame copy
+      keeey odaiir qoy okeeeod eeyfeeey ykeeedy aiin eeokeeeo
+      deeey adeeody ykeeey eeedy yfeeedy dy keeedy ls
+      oaiin feeey keeedy oloy ykeeedy oleeedy dal y seeeey s aiin s
+   r4o1 step k23 page first e:cycle/before frame copy
+      eeeky odaiir qoy oeeefod eeyeeky yeekdy aiin eeoeto
+      deeey adeeody ypy eeedy yeeekdy dy eeefdy ls
+      oaiin eeky eekdy oloy yefdy oleeedy dal y seeeey s aiin s
+   r3o1 beak- k7 word first e:mod4/after frame copy
+      keey odaiir qoy okeeod eeykeey ykeedy aiin eeokeeo
+      deeey adeeody yteey eeedy ykeedy dy teedy ls
+      oaiin keey keedy oloy ykeedy oleeedy dal y seeeey s aiin s
+   r34o1 beak+ k0 word first e:mod4/before frame copy
+      ky odaiir qoy otod eeyky ykdy aiin eeoko
+      deeey adeeody yky eeedy ykdy dy kdy ls
+      oaiin ky kdy oloy ytdy oleeedy dal y seeeey s aiin s
+   r4o1 step k1 word random e:quarter/after frame copy
+      ky odaiir qoy ofod eeyky yfdy aiin eeofo
+      deeey adeeody yky eeedy ykdy dy kedy ls
+      oaiin py kdy oloy ykdy oleeedy dal y seeeey s aiin s
+   r4o1 step k23 word first e:quarter/before frame copy
+      py odaiir qoy okod eeyky ykdy aiin eeoko
+      deeey adeeody yky eeedy yekdy dy kdy ls
+      oaiin py kdy oloy ykdy oleeedy dal y seeeey s aiin s
+   r1o3 step k1 line first e:ring3e/after frame copy
+      keey odaiir qoy okeeod eeyfeey ykedy aiin eeokeo
+      deeey adeeody yfeey eeedy yfeedy dy keedy ls
+      oaiin keey teedy oloy ykeedy oleeedy dal y seeeey s aiin s
+   r2o3 step k3 word first e:ring3e/before frame copy
+      ky odaiir qoy okod eeyky ykdy aiin eeoko
+      deeey adeeody yky eeedy ykdy dy kdy ls
+      oaiin ky kdy oloy ykdy oleeedy dal y seeeey s aiin s
+   r1o3 step k0 page random e:cycle/after frame none
+      keee feee fee kee fe t keee keee
+      te tee fe k teee feee kee kee
+      ke t keee feee keee kee ke k teee teee tee tee
+   r1o3 step k0 page random e:cycle/before frame none
+      eeet eeek eek eek ek t eeek eeef
+      eek eek et t eeet eeet eek eek
+      et t eeet eeek eet eek ek k eeet eeek eek eek
+   r1o3 step k0 page random e:mod4/after frame none
+      tee kee kee tee kee fe fee fee
+      tee kee fee tee kee kee kee tee
+      fee tee kee kee kee fee kee tee te kee fee kee
+   r1o3 step k0 page random e:mod4/before frame none
+      eeek eeeek eeek eeek eeek eeek eeek eeet
+      eeek eeef eeet eeet eeek eeek eeek eeek
+      eeek eeek eeet eeef eeek eeet eeek eeek eeef eeet eeet eeet
+   r1o3 step k0 page random e:quarter/after frame none
+      tee fee kee kee kee kee kee tee
+      tee fee kee kee fee tee kee tee
+      kee kee kee fee kee fee kee tee tee kee kee fee
+   r1o3 step k0 page random e:quarter/before frame none
+      eet eet eef eek eet eet eet eet
+      eet eef eet eet eek eet eef eek
+      eet eek eet eek eet eet eef eek eet eet eef eef
+   r1o3 step k0 page random e:ring3e/after frame none
+      t t t t f k k f
+      k t k f t k k k
+      t t t t f k k f k k te t
+   r1o3 step k0 page random e:ring3e/before frame none
+      k k t f t t t t
+      k f ef t k t k k
+      t t t k k f t f t f t t
+   r4o2 beak+ k7 word first e:cycle/after frame place
+      dar seeo qoleeseey eeey eeoteeeaiin oldar okeeey dol
+      solteeeaiin alteeey eeey lkeeedy qoteeedy seeeo keeeol seeedy
+      seey oteeeaiin qoteeeaiin qokeeey ol eeey dor eedy ody okeeey keeey seeedy
+   r12o3 beak+ k34 page random e:cycle/before frame place
+      ol eeeeor eeekaiir eedy eeedy eeedy oeeetaiin laiin
+      eeedy eeeol eeos oleeod eeky eeory os eety
+      seeos oeky s okody seeo seeor eeeky qoeeetaiin doleekdy oeekol aiin oetdar
+   r34o1 beak+ k17 page first e:mod4/after frame place
+      deedar qokdy qokod qofeeaiir dol qofeeedy okearam qokedy
+      qsafeodaiin eeear eeol l okeeor eeedaiin qokeeey daiin
+      qoeedaiin kar olkeedy eeedy eeaiin eeeokeor s ofeeaiin feeeol ar or seeo
+   r34o2 beak+ k7 word random e:mod4/before frame place
+      daiin seear daiin saiin tdy py okdy eeedy
+      yseeey eeos otdy eeey ar oleeedy dal qoky
+      kdal qotody qotdy okdy qokaldy fs doin lolom dar okaiin qotaldy daiin
+   r34o2 step k11 word first e:quarter/after frame place
+      feedy ol dalseedy eeedy s ol okeeol qoteey
+      okeeaiin seeeeody qoteedy keey qoteeal oteeaiir olseey yfeeaiin
+      dseeol eees dseey qokeey oteeaiin al qolfeey seeedy oly dal peey sam
+   r3o1 step k34 page first e:quarter/before frame place
+      daiir ky oeetody eeedy daiir eeoeeor eeey kdy
+      ysaiin oleeeeo qoeetdy seey ykaiin qoeekdy kaiin eetdy
+      ykar deekdy qokdy eetydy ky eedal da yeetdy qokaiin qoeety seeey alkaiin
+   r1o3 beak- k7 word random e:ring3e/after frame place
+      yseeey qoeedy lkeaiin ykeo al qokey kedy al
+      deeeol kedy otedy eeokeol seeol qokey s ar
+      yseeedy seeedy qotedy ol tey qol keodaiir qokey oteaiin loly key kedy
+   r4o2 step k34 page first e:ring3e/before frame place
+      kosaiin eey tor ofy qokdy ty otaiin okody
+      qody ty kdy or laiin aiin qokaiin eeaiin
+      yeeol qoety okal daor eeedeey ytdy eeees qokaiin dy rky eeedy al
+   r12o3 step k5 page random e:cycle/after frame seam
+      ydeeody dal alor seeeor seeeey qokeeedy qokeeeaiin olteedy
+      keey seeor daiir qod otey qotdy qokeeealom dy
+      saiin qoteeeol teeal eeey eedaiin seeeey okeey qokeaiin ytdy qoteeey ol seeedy
+   r4o2 step k5 line first e:cycle/before frame seam
+      daiin ol eey daldar yd yeeetaiin yeeefdy qoeefol
+      yeeod yeeetody qoeeeky seeol oeekor oeetaiin eky ty
+      eeekar seeol seeol eeol eeeey dy qoeeepal eekdy eetaiin eeor oetaiin eeo
+   r1o3 step k5 page random e:mod4/after frame seam
+      qo teeey eeddy dy tol okeaiin keey dar
+      yeeeey feeeodol eeedy qoty qofeam eeey oteey eeokeeey
+      daiir eeeody okaiin eeey qofol qokeedy teeey qotold y qotedy daiin olaiin
+   r34o2 beak- k0 word random e:mod4/before frame seam
+      kd qoko l seeeedy otol saiin oeedaiin otaiin
+      ky daiin seeedy eeyky lkaiin otdaiin okdy leeedy
+      qoky ol ks eey ty kal tdy ty qokar eedar aiin otal
+   r3o1 step k17 line first e:quarter/after frame seam
+      feeol keol eeedy eeodaiin ykar laiin olal keeel
+      o keeol sol seeeedy opedy qoky qokeeey qoly
+      dokeey fey qoaiin okaiin eeedar seeedy ofeeedy leeedy feedy eeody okeal dal
+   r4o2 step k3 line random e:quarter/before frame seam
+      seeo eeol eeedy eeokor qoky eeol eeey oka
+      sar seeey seeey eeedar olksd aiin olleey eeeolky
+      seeor otdy mol opol oly s sol oty qokdy oky seeeeol ty
+   r12o3 step k17 page first e:ring3e/after frame seam
+      qodaiin ty ltear s aiin qokeedy ofeeear seeedaiin
+      saiir okol oir eeso keo r seeorody rol
+      daleey eeeeo aiin okeeaiin dal oteeeaiin eey qofaiir fel eeedy daiir oteeaiin
+   r3o2 beak+ k7 page first e:ring3e/before frame seam
+      deeedy lseeedy qoeetdal orol eeeo s aiin dyetor
+      oir eeeey qotdy qoeetal y kaiin oeeekody eeolal
+      daiin ody saiin ty leetoldy eekal daiir ofal tdy eetdydy oldy ky

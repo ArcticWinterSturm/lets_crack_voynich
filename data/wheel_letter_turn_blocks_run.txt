@@ -2,9 +2,10 @@ reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r
 The wheel of f57v turned after every letter (RemoteFox's theory otoceni_po_pismenu; I188: the wheel's unit inventory
 covers 98 to 99 % of the manuscript's units while the programs of I140 that turn once a page or word write only 0.11
 to 0.18, so if the wheel writes the text it writes it by units, one unit a letter, the wheel turned between letters).
+Two machines, generators only (no breaking): does a text written by them hold the manuscript's blocks at all?
 
-Machine   (a scribe with the wheel, three operations a letter) the letter's cell is a SIGN (canon rule 5): a unit
-          that stands on the input ring(s), every occurrence of it a position carrying the same letter (homophones
+Letter    (a scribe with the wheel, three operations a letter) the letter's cell is a SIGN (canon rule 5): a unit
+machine   that stands on the input ring(s), every occurrence of it a position carrying the same letter (homophones
           built into the wheel and tied); the scribe finds one occurrence (choice: random, or always the first), reads
           across the cut 2/3 the unit of the output ring nearest that angle with the inner rings (3, 4) turned by t
           clicks of 360/68 degrees (one place of the row), writes that unit, then turns:
@@ -13,169 +14,318 @@ Machine   (a scribe with the wheel, three operations a letter) the letter's cell
             beak-  t <- k - clicks(position)   (the same, the inner disc read the other way round)
           The setting is reset to s at every page, line or word (scope). Devices (input set -> output ring): r1, r2,
           r12 (rings 1 and 2, any occurrence on the fixed part) -> 3 or 4; r3, r4, r34 -> 1 or 2; 12 devices. The
-          units of an item share its arc evenly (sieve_grammar.unit_stream), so a letter -> one unit. On ring 2 f and
-          p are one cell (place 9); written f and p stay apart, k and t apart; the a family one unit, its variants the
-          wheel lacks written as the wheel's variant with the same ending (ai+n -> aiin, ai+r -> aiir; I188: 52 of the
-          65 units the wheel cannot write are such variants); benches read with all their readings at every
-          occurrence.
+          units of an item share its arc evenly (sieve_grammar.unit_stream), so a letter -> one unit. Output only
+          into the book's inventory: an occurrence whose output at this turn is a unit the read text never has
+          (v, x and the odd signs 169 to 172 of the row; INVENTORY) is not used, the scribe takes another occurrence
+          of the cell (random, or the first usable); a cell with none usable at this turn writes the unit anyway and
+          is counted (off-inventory units per 1000 letters, before and after the exclusion, are printed). On ring 2
+          f and p are one cell (place 9); written f and p stay apart, k and t apart; the a family one unit, its
+          variants the wheel lacks written as the wheel's variant with the same ending (ai+n -> aiin, ai+r -> aiir;
+          I188: 52 of the 65 units the wheel cannot write are such variants); benches with all their readings.
 Frame     (axis, controller 25 Oct 2026 from RemoteFox's blocks: qok first in 96 to 99 %, ody last in 91 %, daiin a
           whole word in 81 %, a word one or two pieces in 91 %; turning over the whole word would wipe them as
-          Vigenere does) none: every unit of a word is a letter; core: only the core of the word (lamac_ramstav's
-          cut: first to last gallows or lettered bench with the runs of e beside them, a word without either its
-          first run of e) is letters, the front and back frames are not letters and do not move the wheel. Who
-          chooses the frame (chooser): copy (the frame of the manuscript word in that slot, the ceiling), seam (the
-          frame of a manuscript word that followed a word with the same last unit), place (a manuscript word at the
-          same place in its line), ring3 (the frame of the ring-3 item under the beak at the current turn).
-Words     (axis of frame none) stream: the plain text runs on, the words cut to the manuscript's lengths in units;
-          plain: the plain text's own words are the cipher's words.
-Scribe    4 % of the letters a LOCAL error, half a copy error (the unit written replaced by a unit drawn from the
-          manuscript's units, the wheel goes on from the right position) and half a wrong piece (the unit of another
-          cell's occurrence at the same turn; under beak the next turn follows that position, so it heals after one
-          letter). Never a slipped turn or a lost step (skill voynich, the scribe).
-Writer    a machine's units go back through the same reader as the manuscript: e X e with X a gallows -> cXh, with X
-          one of s r d -> sh, everything else as the unit; then canon_alphabet.unit_readings (every reading of a bench
-          at the occurrence).
+          Vigenere does) none: every unit of a word is a letter (words: stream = the plain text run on, cut to the
+          manuscript's lengths in units; plain = the language's own words); core: only the core is letters, the
+          front and back frames are not letters and do not move the wheel. The cut of the core (axis): span =
+          lamac_ramstav's (first to last gallows or lettered bench with the runs of e beside them; a word without
+          either its first run of e), as many letters as units; one = one letter in place of the first gallows or
+          bench (the gallows is core); oneafter = one letter on the unit right after the first gallows or bench (the
+          gallows is frame: the k of qok stays); a word without gallows or bench: one letter on its first e, none
+          without e. Who chooses the frame (chooser): copy (the manuscript word in that slot, the ceiling), seam (a
+          manuscript word that followed a word with the same last unit), place (a manuscript word at the same place
+          in its line), ring3 (cut span only: the frame of the ring-3 item under the beak at the current turn).
+Counter   (controller 25 Oct, axis G of the catalog: "the count of e as a counter", ring 3's six words count 3 3 2 2
+machine   1 0 with a bench as two e) a word with a gallows in its core carries ONE letter: the letter's cell (as above)
+          picks the gallows, the gallows of the output ring nearest the occurrence's angle at the turn; the turn or
+          state gives the run of e (emode): quarter = 3 - the quarter of the turn, mod4 = t mod 4, cycle = 3 3 2 2 1
+          0 along the letters since the reset, ring3e = the e of the ring-3 item under the beak (a bench two); the
+          run after or before the gallows (eplace); then the turn as above. Frame none: every word is the core alone;
+          copy / seam / place: the chooser's manuscript word, its core (span cut) replaced when it holds a gallows,
+          else the word written as it is (no letter, the wheel stands). Capacity: four gallows, so at most 2 bits of
+          the letter a word.
+Scribe    4 % of the letters a LOCAL error: letter machine half a copy error (a unit of the manuscript instead,
+          the wheel goes on from the right position), half a wrong piece (another occurrence's unit at the same
+          turn; under beak the next turn follows it and heals after one letter); counter machine half a wrong
+          gallows, half a run of e one too long or short. Never a slipped turn or a lost step.
+Writer    a machine's units go back through the same reader as the manuscript: the inverse of the reader's first
+          reading (X e e with X a gallows -> cXh, s e e -> sh, every other unit as it is), then
+          canon_alphabet.unit_readings with all readings of a bench.
 
 What RemoteFox said vs what the agent added: RemoteFox said (theory otoceni_po_pismenu) the wheel turns after every
 letter written, not after a word; the key cell is a sign with its occurrences tied (20 Oct); the scribe is a human
-with few operations a letter and only local errors (20 and 22 Oct). The agent added, as axes: the input sets and
-output rings, the click of 360/68, reading the unit nearest the angle with an item's arc split evenly, the rules
-step / beak+ / beak- and their k, the scope of the reset, the choice of occurrence, the a-family endings rule; the
-frame axis and its choosers are the controller's (25 Oct).
+with few operations a letter and only local errors (20 and 22 Oct); qok is a block (25 Oct, through the controller).
+The controller (25 Oct) set the frame axis, its choosers, the one-sign core with the gallows as frame or core, the
+counter machine and the exclusion of units the book never writes. The agent added, as axes: the input sets and
+output rings, the click of 360/68, the unit nearest the angle with an item's arc split evenly, the rules step /
+beak+ / beak- and their k, the scope, the choice of occurrence, the a-family endings rule, the inventory as the units
+of the read text, where the one letter of the cuts one / oneafter sits, the counter's gallows as the nearest gallows
+of the output ring, its emodes quarter / mod4 / cycle / ring3e and eplace.
 
-Blocks    (this subcommand: does a text written by such a machine hold the manuscript's blocks at all?) every device
-          x rule x k x scope x choice x frame (none: stream, plain; core: copy, seam, place, ring3), Latin through it
-          in the shape of hand 2 (first BLOCK_WORDS = 2000 words), the same statistics for the generated text and for hands
-          1, 2, 3 and the five pages: per 1000 words and the share at the place of qok (first), dy and ody (last),
-          daiin (whole word); the share of tokens among the manuscript's 50 commonest word types; I(unit; place in
-          the word); H(unit | unit before) inside the word. A block is held when its rate is at least half the
-          lowest hand's and its share at most 0.1 under the lowest hand's.
-Run from data/ (two parts, then the report):
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks --part 1/2 --out wheel_letter_turn_blocks_1of2.jsonl
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks --part 2/2 --out wheel_letter_turn_blocks_2of2.jsonl
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks-report wheel_letter_turn_blocks_*of2.jsonl > wheel_letter_turn_blocks_run.txt
-
-==============================================================================================================
-A  the manuscript (the same statistics for every text)
-   hand 1       qok  46.9/k 100%  dy  69.5/k  96%  ody  38.8/k  99%  daiin  83.4/k  72%  top50 32.4%  I 0.627  H 2.382  core types/k  35.5
-   hand 2       qok 125.9/k  99%  dy 279.8/k  98%  ody  16.2/k  98%  daiin  31.9/k  65%  top50 44.1%  I 0.737  H 2.246  core types/k  32.6
-   hand 3       qok 101.8/k 100%  dy 192.7/k  99%  ody  25.8/k  99%  daiin  44.9/k  36%  top50 36.5%  I 0.694  H 2.400  core types/k  34.0
-   five pages   qok  63.9/k 100%  dy 204.5/k  99%  ody  44.5/k 100%  daiin  50.9/k  48%  top50 28.8%  I 0.618  H 2.477  core types/k 117.1
-
-Prediction (written before the machines' numbers): frame none wipes the blocks under every rule that turns
-(k > 0, beak): a unit a letter at a turning setting is Vigenere, the place of a unit in the word is lost,
-qok and daiin fall below half the manuscript's rate; only k = 0 (a fixed alphabet, not a turning machine) can
-keep repeated blocks. Frame core keeps what sits in the frame (daiin, dy, ody, the qo of qok) by construction
-under copy and less under the other choosers, and loses qok's k and the cores' own shape (gallows and runs
-of e), so the commonest word types fall far under the manuscript's share.
-
-==============================================================================================================
-B  texts of the machines (6912: devices x rules x k x scope x choice x frame), latin in the shape of hand 2, first 2000 words
-   held = the block's rate >= half the lowest hand's and its share at its place >= the lowest hand's - 0.1;
-   H = H(unit|before) <= the highest hand's + 0.15; I = I(unit;place) >= the lowest hand's - 0.1; cores = core types per 1000 cores <= twice the highest hand's
-   frame          rule        texts     qok      dy     ody   daiin       H       I   cores  blocks     all   top50
-   core/copy      beak+         288    0.0%   99.0%   99.0%  100.0%    0.0%    8.3%   28.5%    0.0%    0.0%  100.0%
-   core/copy      beak-         288    0.0%   99.7%   98.6%  100.0%    0.0%   11.5%   27.1%    0.0%    0.0%  100.0%
-   core/copy      static k=0     72    0.0%   98.6%   98.6%  100.0%    0.0%   19.4%   44.4%    0.0%    0.0%  100.0%
-   core/copy      step          504    0.0%   99.2%   99.0%  100.0%    0.0%    8.7%   30.4%    0.0%    0.0%  100.0%
-   core/place     beak+         288    0.7%   96.5%   95.5%  100.0%    0.0%    2.8%   38.9%    0.7%    0.0%   60.4%
-   core/place     beak-         288    0.7%   97.6%   95.5%  100.0%    0.0%    3.1%   35.8%    0.7%    0.0%   61.1%
-   core/place     static k=0     72    2.8%   91.7%   88.9%  100.0%    0.0%    8.3%   54.2%    2.8%    0.0%   62.5%
-   core/place     step          504    0.4%   97.8%   95.2%   99.8%    0.0%    3.8%   41.5%    0.4%    0.0%   64.1%
-   core/ring3     beak+         288    0.0%    2.1%    1.7%   36.8%   26.0%   30.6%   26.4%    0.0%    0.0%   24.3%
-   core/ring3     beak-         288    0.0%    1.7%    1.7%   43.1%   29.9%   33.0%   24.3%    0.0%    0.0%   35.4%
-   core/ring3     static k=0     72    0.0%    4.2%    2.8%   13.9%   91.7%   90.3%   47.2%    0.0%    0.0%   58.3%
-   core/ring3     step          504    0.0%    3.0%    1.4%   38.7%   32.7%   39.7%   29.4%    0.0%    0.0%   27.0%
-   core/seam      beak+         288    1.4%   96.5%   92.4%  100.0%    0.0%    3.5%   39.6%    1.4%    0.0%   48.6%
-   core/seam      beak-         288    1.7%   96.5%   96.2%  100.0%    0.0%    3.5%   36.1%    1.7%    0.0%   43.1%
-   core/seam      static k=0     72    4.2%   90.3%   93.1%   98.6%    0.0%    9.7%   48.6%    4.2%    0.0%   51.4%
-   core/seam      step          504    0.4%   98.2%   94.6%  100.0%    0.0%    4.0%   39.1%    0.4%    0.0%   44.4%
-   none/plain     beak+         288    0.0%    0.0%    0.3%    0.3%    0.0%    0.0%    2.4%    0.0%    0.0%    0.0%
-   none/plain     beak-         288    0.0%    0.0%    0.0%    0.3%    0.0%    0.0%    1.0%    0.0%    0.0%    0.0%
-   none/plain     static k=0     72    0.0%    0.0%    0.0%    2.8%    2.8%    0.0%    9.7%    0.0%    0.0%    0.0%
-   none/plain     step          504    0.0%    0.2%    0.0%    0.8%    0.0%    0.0%    4.0%    0.0%    0.0%    0.0%
-   none/stream    beak+         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    9.7%    0.0%    0.0%    0.0%
-   none/stream    beak-         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    2.1%    0.0%    0.0%    0.0%
-   none/stream    static k=0     72    0.0%    0.0%    0.0%    0.0%    1.4%    0.0%   27.8%    0.0%    0.0%    0.0%
-   none/stream    step          504    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%    4.6%    0.0%    0.0%    0.0%
-   cell: share of the group's texts that hold it; blocks: all four blocks; all: blocks and H, I, cores; top50: the commonest types' share >= half the lowest hand's
-
-   the best value any text of the group reaches (H lowest, I highest, core types lowest; qok rate highest):
-   core/copy      beak+      H 3.007  I 0.584  core types/k   34.7  qok  21.9/k
-   core/copy      beak-      H 2.976  I 0.568  core types/k   40.1  qok  15.4/k
-   core/copy      static k=0 H 2.841  I 0.602  core types/k   19.7  qok  17.9/k
-   core/copy      step       H 2.921  I 0.625  core types/k   21.7  qok  18.4/k
-   core/place     beak+      H 2.986  I 0.566  core types/k   34.9  qok  24.4/k
-   core/place     beak-      H 3.054  I 0.553  core types/k   30.5  qok  25.9/k
-   core/place     static k=0 H 2.859  I 0.594  core types/k   18.8  qok  25.9/k
-   core/place     step       H 2.968  I 0.583  core types/k   21.9  qok  39.8/k
-   core/ring3     beak+      H 1.378  I 1.299  core types/k   29.6  qok   0.6/k
-   core/ring3     beak-      H 1.441  I 1.400  core types/k   46.8  qok   1.0/k
-   core/ring3     static k=0 H 1.304  I 1.424  core types/k   22.4  qok   0.5/k
-   core/ring3     step       H 1.427  I 1.277  core types/k   25.2  qok   1.0/k
-   core/seam      beak+      H 3.028  I 0.547  core types/k   34.8  qok  26.4/k
-   core/seam      beak-      H 3.032  I 0.614  core types/k   35.2  qok  29.4/k
-   core/seam      static k=0 H 2.807  I 0.604  core types/k   16.1  qok  29.9/k
-   core/seam      step       H 2.928  I 0.567  core types/k   22.9  qok  33.4/k
-   none/plain     beak+      H 2.880  I 0.356  core types/k   60.2  qok   5.5/k
-   none/plain     beak-      H 3.049  I 0.366  core types/k   57.5  qok   5.5/k
-   none/plain     static k=0 H 2.261  I 0.170  core types/k   10.4  qok   3.5/k
-   none/plain     step       H 2.827  I 0.250  core types/k   29.1  qok   2.0/k
-   none/stream    beak+      H 2.967  I 0.316  core types/k   31.5  qok   1.5/k
-   none/stream    beak-      H 3.056  I 0.323  core types/k   51.2  qok   3.0/k
-   none/stream    static k=0 H 2.534  I 0.010  core types/k   13.4  qok   3.5/k
-   none/stream    step       H 2.792  I 0.256  core types/k   29.8  qok   2.5/k
+Test      every machine x axis of the grid writes Latin (data/period, folded; the plain text from the second half)
+          in the shape of hand 2 (first BLOCK_WORDS words, its pages and lines); the same statistics for the machine's
+          text and for hands 1, 2, 3 and the five pages: per 1000 words and the share at the place of qok (first),
+          dy and ody (last), daiin (whole word); the share of tokens among the 50 commonest types of the book;
+          I(unit; place in the word); H(unit | unit before) inside the word; core types per 1000 cores. Held, the
+          hands taken as their first BLOCK_WORDS words like the machines' texts (core types grow slower than the
+          text): a block's rate >= half the lowest hand's and its share >= the lowest hand's - 0.1; H inside the
+          hands' band +- 0.15, I inside it +- 0.1, core types from half the lowest hand's to twice the highest (two-
+          sided: a text more regular than the book, the counter's H 1.9, is degenerate, not a hit; the first run's
+          one-sided bands are printed beside as "one-sided").
+Check     of the path (controller 25 Oct: without it "0 of n" cannot be told from thresholds the reading path never
+          reaches): (a) hand 2 written back through the writer and the reader (frame copy, core copied: the
+          ceiling), (b) hand 2 with its words shuffled over the text, through the same path; both must hold
+          everything.
+Limits    one language (Latin) and one key a machine: the frame none verdict does not hang on them (a unit a letter
+          at a turning setting loses the place in the word whatever the key), the core and counter verdicts do.
+Run from data/ (two parts per machine, then the report):
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks --kind letter --part 1/2 --out wheel_letter_turn_letter_1of2.jsonl
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks --kind letter --part 2/2 --out wheel_letter_turn_letter_2of2.jsonl
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py report --kind letter wheel_letter_turn_letter_*of2.jsonl > wheel_letter_turn_blocks_run.txt
+  (the same with --kind counter, wheel_letter_turn_counter_*of2.jsonl > wheel_letter_turn_counter_run.txt)
 
 ==============================================================================================================
-C  the closest texts of every frame (distance = sum over the eight block numbers of |text - hand 2| / hand 2)
-   frame core / copy:
-      r34o2 step k3 word first core/copy  d  2.93  qok  12.5/k 100%  dy 286.4/k  96%  ody  39.8/k  99%  daiin  45.3/k  58%  top50 19.9%  I 0.625  H 3.494  core types/k  73.7
-      r4o2 step k5 word first core/copy  d  2.95  qok   7.5/k 100%  dy 289.3/k  96%  ody  39.3/k  99%  daiin  45.3/k  58%  top50 19.5%  I 0.547  H 3.540  core types/k 111.4
-      r34o2 step k0 line first core/copy  d  3.04  qok  10.0/k 100%  dy 285.9/k  97%  ody  41.8/k  99%  daiin  44.8/k  59%  top50 19.6%  I 0.602  H 3.473  core types/k  98.1
-   frame core / place:
-      r3o2 step k3 word first core/place  d  2.26  qok  39.8/k 100%  dy 188.7/k  97%  ody  28.4/k 100%  daiin  44.8/k  61%  top50 18.1%  I 0.563  H 3.500  core types/k  92.1
-      r3o2 step k0 line first core/place  d  2.35  qok   7.5/k 100%  dy 186.8/k  97%  ody  24.9/k 100%  daiin  48.3/k  65%  top50 15.1%  I 0.594  H 3.495  core types/k 105.2
-      r4o2 step k11 word first core/place  d  2.40  qok  15.9/k 100%  dy 190.2/k  97%  ody  24.4/k 100%  daiin  51.3/k  61%  top50 17.7%  I 0.526  H 3.536  core types/k  98.6
-   frame core / ring3:
-      r4o1 step k0 word random core/ring3  d  4.13  qok   0.5/k 100%  dy 174.3/k  87%  ody  24.9/k  88%  daiin   0.0/k   0%  top50 34.2%  I 0.703  H 2.854  core types/k  56.7
-      r12o3 step k0 page random core/ring3  d  4.25  qok   0.0/k   0%  dy 164.8/k  93%  ody   9.0/k  94%  daiin  22.4/k   0%  top50 34.9%  I 0.790  H 3.056  core types/k  72.5
-      r12o3 step k1 word random core/ring3  d  4.27  qok   0.0/k   0%  dy 131.0/k  92%  ody  16.9/k  85%  daiin  15.9/k   0%  top50 32.6%  I 0.763  H 3.069  core types/k  72.0
-   frame core / seam:
-      r34o2 step k1 page random core/seam  d  2.32  qok   7.0/k 100%  dy 189.7/k  96%  ody  23.9/k  96%  daiin  45.8/k  59%  top50 15.7%  I 0.497  H 3.684  core types/k 127.3
-      r4o2 beak+ k0 page first core/seam  d  2.44  qok   8.0/k 100%  dy 175.8/k  94%  ody  26.9/k  98%  daiin  42.8/k  59%  top50 15.4%  I 0.513  H 3.606  core types/k 112.4
-      r34o2 beak+ k7 page random core/seam  d  2.46  qok  10.5/k 100%  dy 197.2/k  94%  ody  26.4/k  92%  daiin  43.8/k  56%  top50 15.8%  I 0.497  H 3.662  core types/k 137.4
-   frame none / plain:
-      r1o4 step k34 word first none/plain  d  4.65  qok   0.0/k   0%  dy 205.2/k  37%  ody  12.0/k  42%  daiin  54.8/k  52%  top50  3.9%  I 0.111  H 3.066  core types/k 121.3
-      r1o3 step k0 line random none/plain  d  4.89  qok   0.0/k   0%  dy  76.2/k  31%  ody  16.9/k  38%  daiin  27.9/k  20%  top50  1.4%  I 0.034  H 3.182  core types/k 183.8
-      r4o1 step k1 page first none/plain  d  5.10  qok   0.5/k 100%  dy  69.7/k  21%  ody   9.0/k  39%  daiin  13.9/k   4%  top50  0.9%  I 0.004  H 3.745  core types/k 158.6
-   frame none / stream:
-      r1o3 beak- k7 line random none/stream  d  4.80  qok   0.5/k 100%  dy  37.4/k  28%  ody   5.5/k  36%  daiin  34.4/k  10%  top50  5.8%  I 0.005  H 3.562  core types/k 109.6
-      r2o3 beak- k0 word first none/stream  d  5.25  qok   0.5/k 100%  dy  32.9/k  24%  ody  11.5/k  13%  daiin  11.0/k  14%  top50  4.5%  I 0.110  H 3.107  core types/k  98.4
-      r4o1 step k34 page random none/stream  d  5.27  qok   1.0/k  50%  dy  97.1/k  25%  ody   5.5/k  18%  daiin  31.9/k   6%  top50  6.9%  I 0.005  H 3.596  core types/k 140.6
+A  the manuscript (the same statistics for every text; the thresholds from the hands' first 2000 words, as long as the machines' texts)
+   hand 1                             qok  46.9/k 100%  dy  69.2/k  97%  ody  38.8/k  99%  daiin  83.4/k  72%  top50 32.4%  I 0.627  H 2.382  core types/k  35.5
+   hand 2                             qok 125.9/k  99%  dy 279.2/k  98%  ody  16.2/k  98%  daiin  31.9/k  65%  top50 44.1%  I 0.737  H 2.246  core types/k  32.6
+   hand 3                             qok 101.8/k 100%  dy 192.6/k  99%  ody  25.8/k  99%  daiin  44.9/k  36%  top50 36.5%  I 0.694  H 2.400  core types/k  34.0
+   five pages                         qok  63.9/k 100%  dy 204.5/k  99%  ody  44.5/k 100%  daiin  50.9/k  48%  top50 28.8%  I 0.618  H 2.477  core types/k 117.1
+   hand 1, first 2000 words           qok  21.4/k 100%  dy  62.8/k  96%  ody  31.9/k  98%  daiin  87.2/k  71%  top50 33.6%  I 0.639  H 2.400  core types/k  58.5
+   hand 2, first 2000 words           qok  62.3/k 100%  dy 279.9/k  97%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 38.4%  I 0.669  H 2.399  core types/k  86.0
+   hand 3, first 2000 words           qok 115.1/k 100%  dy 168.9/k  98%  ody  21.4/k  98%  daiin  38.4/k  45%  top50 37.8%  I 0.700  H 2.425  core types/k  75.6
+   inventory (units of the read text): 21 units; the rings' units outside it: v, x, (169), (170), (171), (172)
+
+A2 check of the path: texts that must hold everything, through the writer and the reader
+   hand 2 through writer and reader   qok  62.3/k 100%  dy 279.9/k  97%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 38.4%  I 0.669  H 2.399  core types/k  86.0  -> holds everything
+   hand 2, words shuffled, same path  qok  62.3/k 100%  dy 279.9/k  97%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 38.4%  I 0.669  H 2.399  core types/k  86.0  -> holds everything
+
+Prediction (written before the machines' numbers, 25 Oct, kept): frame none wipes the blocks under every rule that
+turns: a unit a letter at a turning setting is Vigenere and the place of a unit in the word is lost. Frame core
+keeps what sits in the frame by construction under copy, less under the other choosers, and the core's own shape
+is lost. New for cut one / oneafter (written before their numbers): one letter a word leaves most of the word
+to the frame, so under copy the blocks and H come close to the manuscript; oneafter keeps qok, one loses its k;
+H stays above the manuscript's by the one random unit a word.
 
 ==============================================================================================================
-D  a sample of a text of the closest machine of every frame (first 3 lines)
-   r34o2 step k3 word first core/copy
-      (170)et(171)lory odaiir qoy oktl(169)od eeymteey ykt(169)edy aiin eeoyo
-      dkfyy adxtody yvdev(172)vy mt(170)dy ymfdy dy v(171)k(172)yvmdy ls
-      oaiin xtee(172)ry rt(172)(171)dy oloy ykm(171)dy olktddy dal y e(169)(170)(172)ly s aiin s
-   r3o2 step k3 word first core/place
-      qok(169)toy omf(172)rdy eeorolk xfvo oy(169)dar eeeokam x(169)rsry s
-      omtxo qoxar eeeo(172)aiin y(169)(171)y(172)y lx(169)rdy kfeaiin sal d
-      rais vdry tety o(172)(169)(169)dy dk(172)ol k(169)xey lol y(169)le(172)y vaiinaloly dod kfey kmx(171)y
-   r4o1 step k0 word random core/ring3
-      ldevkqary y y deyry dpaloy odody y dy
-      oddy arsy rovddey yooy ooy y srdvvdey y
-      y eokarfdy vdooy y srly dosy y y srosly y y y
-   r34o2 step k1 page random core/seam
-      ral qo(171)ye(172)ol yd(171)(170)or (169)kly l(171)aiin kto(172)ody yraiin am
-      doelkol dalam orkrdy y(171)odaiin sal ttkely qorddar ar
-      o(169)(171)o qomry (172)dody rar vaiinrxy eeotar fvaram qo(171)(172)(172)am vrdar qo(169)aiin v(172)omaiin s
-   r1o4 step k34 word first none/plain
-      tlrlr rlaraiir rlardrt dmly tlrlr ardrkyo larlorarmarylr tolarydr
-      toy lol tlroyoraiinr dkylrldedaiinaro lly earm arkyo edldl
-      arktolarl dkylrltesaiinaro todddolarlyder ltrerodaiinr rkrdroydl tlyarmdrdl dldorkyarl art arddkry arordlaiin lly dyy
-   r1o3 beak- k7 line random none/stream
-      aryoardyde ktaiin alaiinl ealeyaiindy koaloyvov edarttde aiin eyeso
-      kdkvx elofkalk etyvaiinearl odvod ss(172)ed vk k(172)vsyoaraiind ke
-      aral ovyteel oodoalo yaiined dteeeaiin ssartoald ee al arvdsaiind aiin o e
+B  texts of the machines (13824 machines, one text each), latin in the shape of hand 2, first 2000 words
+   held: a block's rate >= half the lowest hand's and its share at its place >= the lowest hand's - 0.1;
+   H inside the hands' band +- 0.15; I inside it +- 0.1; cores = core types per 1000 cores from half the lowest hand's to twice the highest
+   bands: H 2.249 to 2.575, I 0.539 to 0.800, core types 29.2 to 172.1
+   group                    rule        texts     qok      dy     ody   daiin       H       I   cores  blocks  bl+H+I     all  1-sided   top50
+   core/one/copy            beak+         288    2.8%  100.0%  100.0%  100.0%    0.7%   89.9%  100.0%    2.8%    0.0%    0.0%     0.0%  100.0%
+   core/one/copy            beak-         288    3.5%  100.0%  100.0%  100.0%    0.3%   91.7%  100.0%    3.5%    0.0%    0.0%     0.0%  100.0%
+   core/one/copy            static k=0     72    5.6%  100.0%  100.0%  100.0%    0.0%   86.1%  100.0%    5.6%    0.0%    0.0%     0.0%  100.0%
+   core/one/copy            step          504    6.0%  100.0%  100.0%  100.0%    0.2%   91.9%  100.0%    6.0%    0.0%    0.0%     0.0%  100.0%
+   core/one/place           beak+         288   22.2%  100.0%  100.0%   99.7%    0.0%   84.0%  100.0%   22.2%    0.0%    0.0%     0.0%   97.9%
+   core/one/place           beak-         288   27.1%  100.0%  100.0%  100.0%    0.3%   79.2%  100.0%   27.1%    0.0%    0.0%     0.0%   99.0%
+   core/one/place           static k=0     72   31.9%  100.0%  100.0%  100.0%    0.0%   86.1%  100.0%   31.9%    0.0%    0.0%     0.0%   94.4%
+   core/one/place           step          504   19.2%  100.0%  100.0%  100.0%    0.0%   83.1%  100.0%   19.2%    0.0%    0.0%     0.0%   98.2%
+   core/one/seam            beak+         288   22.2%  100.0%  100.0%  100.0%    0.0%   81.9%   99.7%   22.2%    0.0%    0.0%     0.0%   95.8%
+   core/one/seam            beak-         288   26.0%  100.0%  100.0%  100.0%    0.0%   81.9%  100.0%   26.0%    0.0%    0.0%     0.0%   96.9%
+   core/one/seam            static k=0     72   31.9%  100.0%  100.0%  100.0%    1.4%   81.9%  100.0%   31.9%    0.0%    0.0%     0.0%   91.7%
+   core/one/seam            step          504   23.6%  100.0%  100.0%  100.0%    0.2%   81.3%  100.0%   23.6%    0.0%    0.0%     0.0%   95.4%
+   core/oneafter/copy       beak+         288  100.0%  100.0%  100.0%  100.0%    0.0%    0.7%  100.0%  100.0%    0.0%    0.0%     0.0%  100.0%
+   core/oneafter/copy       beak-         288  100.0%  100.0%  100.0%  100.0%    0.0%    1.4%  100.0%  100.0%    0.0%    0.0%     0.0%  100.0%
+   core/oneafter/copy       static k=0     72  100.0%  100.0%  100.0%  100.0%    1.4%    0.0%  100.0%  100.0%    0.0%    0.0%     0.0%  100.0%
+   core/oneafter/copy       step          504  100.0%  100.0%  100.0%  100.0%    0.0%    1.2%  100.0%  100.0%    0.0%    0.0%     0.0%  100.0%
+   core/oneafter/place      beak+         288  100.0%  100.0%  100.0%  100.0%    0.0%    2.4%  100.0%  100.0%    0.0%    0.0%     0.0%   92.0%
+   core/oneafter/place      beak-         288  100.0%  100.0%  100.0%  100.0%    0.0%    1.7%  100.0%  100.0%    0.0%    0.0%     0.0%   93.1%
+   core/oneafter/place      static k=0     72  100.0%  100.0%  100.0%  100.0%    1.4%    6.9%  100.0%  100.0%    0.0%    0.0%     0.0%   88.9%
+   core/oneafter/place      step          504  100.0%  100.0%  100.0%  100.0%    0.0%    2.0%  100.0%  100.0%    0.0%    0.0%     0.0%   92.5%
+   core/oneafter/seam       beak+         288  100.0%  100.0%  100.0%  100.0%    0.0%    1.7%  100.0%  100.0%    0.0%    0.0%     0.0%   92.4%
+   core/oneafter/seam       beak-         288  100.0%  100.0%  100.0%  100.0%    0.0%    2.1%  100.0%  100.0%    0.0%    0.0%     0.0%   95.5%
+   core/oneafter/seam       static k=0     72  100.0%  100.0%  100.0%  100.0%    0.0%    0.0%  100.0%  100.0%    0.0%    0.0%     0.0%   90.3%
+   core/oneafter/seam       step          504  100.0%  100.0%  100.0%  100.0%    0.0%    2.6%  100.0%  100.0%    0.0%    0.0%     0.0%   92.9%
+   core/span/copy           beak+         288    3.1%   99.7%   99.7%   97.6%    0.0%    0.7%   98.6%    3.1%    0.0%    0.0%     0.0%  100.0%
+   core/span/copy           beak-         288    4.2%  100.0%  100.0%   97.9%    0.0%    1.0%   96.9%    4.2%    0.0%    0.0%     0.0%  100.0%
+   core/span/copy           static k=0     72    6.9%   95.8%   94.4%   97.2%    0.0%    6.9%   90.3%    6.9%    0.0%    0.0%     0.0%  100.0%
+   core/span/copy           step          504    4.4%  100.0%   99.8%   97.0%    0.0%    1.6%   96.2%    4.2%    0.0%    0.0%     0.0%  100.0%
+   core/span/place          beak+         288   21.2%   98.6%   93.8%   94.8%    0.0%    0.0%   98.3%   19.8%    0.0%    0.0%     0.0%   41.0%
+   core/span/place          beak-         288   26.0%   98.3%   95.1%   95.8%    0.0%    0.0%  100.0%   23.6%    0.0%    0.0%     0.0%   42.7%
+   core/span/place          static k=0     72   23.6%   94.4%   95.8%   98.6%    0.0%    2.8%   93.1%   22.2%    0.0%    0.0%     0.0%   34.7%
+   core/span/place          step          504   23.0%   98.8%   96.4%   94.4%    0.0%    0.2%   97.8%   21.2%    0.0%    0.0%     0.0%   43.5%
+   core/span/ring3          beak+         288    0.0%    2.8%    2.4%    3.1%    7.6%   15.6%   96.9%    0.0%    0.0%    0.0%     0.0%   24.3%
+   core/span/ring3          beak-         288    0.0%    3.1%    1.4%    1.4%   11.8%   16.7%   96.5%    0.0%    0.0%    0.0%     0.0%   34.7%
+   core/span/ring3          static k=0     72    0.0%    1.4%    0.0%    0.0%   16.7%   51.4%   86.1%    0.0%    0.0%    0.0%     0.0%   44.4%
+   core/span/ring3          step          504    0.0%    3.8%    1.8%    2.2%   12.1%   23.2%   95.8%    0.0%    0.0%    0.0%     0.0%   23.4%
+   core/span/seam           beak+         288   27.8%   99.0%   96.9%   94.1%    0.0%    0.0%   99.3%   25.3%    0.0%    0.0%     0.0%   28.5%
+   core/span/seam           beak-         288   23.3%   98.6%   98.3%   96.5%    0.0%    0.0%   99.3%   22.6%    0.0%    0.0%     0.0%   28.1%
+   core/span/seam           static k=0     72   25.0%   81.9%   84.7%   90.3%    0.0%    0.0%   93.1%   18.1%    0.0%    0.0%     0.0%   30.6%
+   core/span/seam           step          504   21.8%   97.0%   95.0%   91.7%    0.0%    0.6%   99.0%   18.7%    0.0%    0.0%     0.0%   28.4%
+   none/plain               beak+         288    0.0%    0.0%    0.0%    0.7%    0.0%    0.0%   42.4%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/plain               beak-         288    0.0%    0.0%    0.3%    0.3%    0.0%    0.0%   45.5%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/plain               static k=0     72    0.0%    0.0%    0.0%    0.0%    6.9%    0.0%   47.2%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/plain               step          504    0.0%    0.0%    0.0%    0.2%    0.0%    0.0%   39.9%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/stream              beak+         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%   74.7%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/stream              beak-         288    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%   74.0%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/stream              static k=0     72    0.0%    0.0%    0.0%    0.0%    4.2%    0.0%   70.8%    0.0%    0.0%    0.0%     0.0%    0.0%
+   none/stream              step          504    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%   76.2%    0.0%    0.0%    0.0%     0.0%    0.0%
+   cell: share of the group's texts that hold it; blocks: all four blocks; bl+H+I: blocks, H and I (two-sided), core types left out; all: blocks and H, I, cores (two-sided); 1-sided: the same under the first run's one-sided bands; top50: the commonest types' share >= half the lowest hand's
+   over every machine: all (two-sided) 0 of 13824; blocks + H + I 0 of 13824; one-sided 0 of 13824
+
+   the range over the group's texts (H, I, core types per 1000 cores; qok rate highest), texts holding everything:
+   core/one/copy            beak+      H 2.553-2.884  I 0.504-0.658  core types/k   37.8-  79.2  qok  18.9/k  all 0 of 288
+   core/one/copy            beak-      H 2.574-2.887  I 0.495-0.659  core types/k   38.3-  76.1  qok  18.9/k  all 0 of 288
+   core/one/copy            static k=0 H 2.579-2.846  I 0.503-0.653  core types/k   40.9-  77.0  qok  16.4/k  all 0 of 72
+   core/one/copy            step       H 2.544-2.896  I 0.515-0.653  core types/k   39.4-  81.9  qok  26.9/k  all 0 of 504
+   core/one/place           beak+      H 2.594-2.898  I 0.462-0.649  core types/k   31.1-  71.9  qok  29.9/k  all 0 of 288
+   core/one/place           beak-      H 2.555-2.907  I 0.506-0.660  core types/k   31.2-  68.4  qok  30.4/k  all 0 of 288
+   core/one/place           static k=0 H 2.626-2.878  I 0.507-0.644  core types/k   29.4-  70.9  qok  31.9/k  all 0 of 72
+   core/one/place           step       H 2.597-2.915  I 0.506-0.672  core types/k   30.0-  68.5  qok  32.9/k  all 0 of 504
+   core/one/seam            beak+      H 2.579-2.912  I 0.475-0.643  core types/k   28.1-  70.3  qok  24.9/k  all 0 of 288
+   core/one/seam            beak-      H 2.586-2.891  I 0.479-0.642  core types/k   31.2-  70.2  qok  27.9/k  all 0 of 288
+   core/one/seam            static k=0 H 2.560-2.851  I 0.474-0.646  core types/k   31.4-  63.8  qok  25.9/k  all 0 of 72
+   core/one/seam            step       H 2.545-2.886  I 0.494-0.672  core types/k   31.8-  71.3  qok  46.3/k  all 0 of 504
+   core/oneafter/copy       beak+      H 2.620-2.941  I 0.452-0.543  core types/k   75.5- 138.4  qok  63.2/k  all 0 of 288
+   core/oneafter/copy       beak-      H 2.638-2.945  I 0.457-0.559  core types/k   77.7- 139.7  qok  63.2/k  all 0 of 288
+   core/oneafter/copy       static k=0 H 2.552-2.909  I 0.461-0.538  core types/k   83.3- 132.8  qok  63.2/k  all 0 of 72
+   core/oneafter/copy       step       H 2.610-2.948  I 0.453-0.555  core types/k   77.0- 146.8  qok  63.2/k  all 0 of 504
+   core/oneafter/place      beak+      H 2.613-2.957  I 0.448-0.547  core types/k   69.9- 124.9  qok 110.6/k  all 0 of 288
+   core/oneafter/place      beak-      H 2.632-2.969  I 0.452-0.551  core types/k   68.7- 129.8  qok 116.0/k  all 0 of 288
+   core/oneafter/place      static k=0 H 2.556-2.933  I 0.456-0.565  core types/k   70.7- 122.2  qok 103.6/k  all 0 of 72
+   core/oneafter/place      step       H 2.626-2.961  I 0.450-0.560  core types/k   63.0- 132.6  qok 115.0/k  all 0 of 504
+   core/oneafter/seam       beak+      H 2.629-2.967  I 0.451-0.553  core types/k   66.4- 122.2  qok 108.6/k  all 0 of 288
+   core/oneafter/seam       beak-      H 2.629-2.983  I 0.449-0.547  core types/k   69.4- 122.0  qok 107.1/k  all 0 of 288
+   core/oneafter/seam       static k=0 H 2.647-2.941  I 0.456-0.539  core types/k   70.4- 121.2  qok 102.6/k  all 0 of 72
+   core/oneafter/seam       step       H 2.596-2.967  I 0.456-0.557  core types/k   60.3- 124.7  qok 110.1/k  all 0 of 504
+   core/span/copy           beak+      H 2.982-3.568  I 0.307-0.542  core types/k   36.7- 196.3  qok  29.4/k  all 0 of 288
+   core/span/copy           beak-      H 2.978-3.584  I 0.323-0.571  core types/k   42.5- 185.6  qok  17.4/k  all 0 of 288
+   core/span/copy           static k=0 H 2.760-3.526  I 0.329-0.609  core types/k   15.6- 181.5  qok  20.4/k  all 0 of 72
+   core/span/copy           step       H 2.872-3.602  I 0.329-0.565  core types/k   28.8- 208.3  qok  19.4/k  all 0 of 504
+   core/span/place          beak+      H 2.991-3.584  I 0.304-0.515  core types/k   34.0- 179.1  qok  32.4/k  all 0 of 288
+   core/span/place          beak-      H 2.993-3.618  I 0.320-0.515  core types/k   38.9- 166.1  qok  29.4/k  all 0 of 288
+   core/span/place          static k=0 H 2.729-3.554  I 0.273-0.558  core types/k   13.1- 156.4  qok  33.9/k  all 0 of 72
+   core/span/place          step       H 2.929-3.615  I 0.309-0.552  core types/k   25.8- 195.1  qok  40.8/k  all 0 of 504
+   core/span/ring3          beak+      H 1.458-3.602  I 0.022-1.352  core types/k   38.5- 184.7  qok   0.5/k  all 0 of 288
+   core/span/ring3          beak-      H 1.332-3.577  I 0.016-1.390  core types/k   32.0- 201.6  qok   1.5/k  all 0 of 288
+   core/span/ring3          static k=0 H 1.242-3.347  I 0.009-1.171  core types/k   12.3- 213.3  qok   0.5/k  all 0 of 72
+   core/span/ring3          step       H 1.309-3.713  I 0.025-1.205  core types/k   26.5- 216.2  qok   2.0/k  all 0 of 504
+   core/span/seam           beak+      H 2.993-3.611  I 0.320-0.519  core types/k   38.3- 176.1  qok  36.4/k  all 0 of 288
+   core/span/seam           beak-      H 2.920-3.619  I 0.315-0.518  core types/k   35.5- 178.2  qok  25.4/k  all 0 of 288
+   core/span/seam           static k=0 H 2.814-3.575  I 0.293-0.531  core types/k   16.6- 185.8  qok  30.4/k  all 0 of 72
+   core/span/seam           step       H 2.919-3.597  I 0.308-0.547  core types/k   24.0- 190.3  qok  28.4/k  all 0 of 504
+   none/plain               beak+      H 2.848-3.852  I 0.004-0.242  core types/k   64.7- 434.1  qok   2.5/k  all 0 of 288
+   none/plain               beak-      H 2.863-3.902  I 0.004-0.208  core types/k   63.2- 445.4  qok   2.0/k  all 0 of 288
+   none/plain               static k=0 H 2.399-3.650  I 0.017-0.153  core types/k   12.1- 501.8  qok   1.5/k  all 0 of 72
+   none/plain               step       H 2.628-3.930  I 0.002-0.197  core types/k    8.5- 517.0  qok   4.5/k  all 0 of 504
+   none/stream              beak+      H 2.903-3.870  I 0.003-0.258  core types/k   49.9- 305.1  qok   2.0/k  all 0 of 288
+   none/stream              beak-      H 2.871-3.886  I 0.003-0.233  core types/k   53.9- 308.5  qok   1.5/k  all 0 of 288
+   none/stream              static k=0 H 2.185-3.656  I 0.003-0.007  core types/k   12.0- 377.5  qok   5.0/k  all 0 of 72
+   none/stream              step       H 2.754-3.928  I 0.003-0.225  core types/k   19.4- 356.8  qok   2.5/k  all 0 of 504
+
+==============================================================================================================
+E  units the machine would write outside the book's inventory, per 1000 letters (frame none, mean over its texts):
+   raw = the occurrence the choice takes writes such a unit; left = no occurrence of the cell is usable at the turn
+   r1o3   raw   80.6  left   12.3
+   r1o4   raw  110.2  left   19.1
+   r2o3   raw   79.4  left    0.0
+   r2o4   raw  109.9  left    0.0
+   r12o3  raw   82.8  left    6.2
+   r12o4  raw  110.0  left   12.0
+   r3o1   raw   32.4  left    5.0
+   r3o2   raw  388.2  left  100.7
+   r4o1   raw   31.2  left   13.2
+   r4o2   raw  385.3  left  175.6
+   r34o1  raw   31.1  left    5.1
+   r34o2  raw  385.1  left   90.9
+
+==============================================================================================================
+C  the closest texts of every group (distance = sum over the eight block numbers of |text - hand 2| / hand 2)
+   core/one/copy:
+      r4o2 beak- k7 word first core/one/copy  d  0.71  qok  18.9/k 100%  dy 279.9/k  97%  ody  39.3/k  99%  daiin  44.8/k  59%  top50 21.8%  I 0.638  H 2.686  core types/k  47.4
+      r4o2 step k0 page first core/one/copy  d  0.75  qok  16.4/k 100%  dy 280.4/k  97%  ody  39.3/k  99%  daiin  44.8/k  59%  top50 23.7%  I 0.622  H 2.774  core types/k  54.9
+      r4o2 step k0 page random core/one/copy  d  0.84  qok  12.9/k 100%  dy 283.9/k  97%  ody  39.3/k  99%  daiin  45.3/k  58%  top50 24.1%  I 0.653  H 2.846  core types/k  71.5
+   core/one/place:
+      r3o2 step k5 line random core/one/place  d  1.32  qok   7.5/k 100%  dy 198.7/k  96%  ody  36.4/k  99%  daiin  46.8/k  61%  top50 18.1%  I 0.592  H 2.783  core types/k  59.3
+      r12o3 step k23 word first core/one/place  d  1.34  qok  32.9/k 100%  dy 186.3/k  98%  ody  28.9/k  98%  daiin  49.3/k  49%  top50 21.3%  I 0.632  H 2.729  core types/k  50.3
+      r3o2 step k11 word first core/one/place  d  1.34  qok  25.9/k 100%  dy 182.3/k  98%  ody  30.4/k  97%  daiin  51.3/k  60%  top50 20.9%  I 0.591  H 2.754  core types/k  50.0
+   core/one/seam:
+      r4o2 step k3 word random core/one/seam  d  1.22  qok  31.9/k 100%  dy 198.2/k  96%  ody  34.4/k  97%  daiin  53.3/k  65%  top50 20.4%  I 0.612  H 2.793  core types/k  59.8
+      r34o2 step k0 word random core/one/seam  d  1.27  qok  16.9/k 100%  dy 194.7/k  99%  ody  40.3/k 100%  daiin  50.8/k  57%  top50 20.5%  I 0.629  H 2.786  core types/k  60.4
+      r4o1 beak+ k7 line first core/one/seam  d  1.30  qok   6.5/k 100%  dy 209.7/k  97%  ody  38.8/k  96%  daiin  46.3/k  54%  top50 17.8%  I 0.547  H 2.782  core types/k  46.4
+   core/oneafter/copy:
+      r1o3 step k1 line first core/oneafter/copy  d  0.02  qok  62.3/k 100%  dy 279.4/k  97%  ody  38.8/k 100%  daiin  44.8/k  59%  top50 23.1%  I 0.484  H 2.735  core types/k 105.2
+      r12o4 beak- k34 page first core/oneafter/copy  d  0.02  qok  62.3/k 100%  dy 273.9/k  97%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 21.6%  I 0.476  H 2.836  core types/k 119.4
+      r1o4 step k3 line random core/oneafter/copy  d  0.03  qok  62.3/k 100%  dy 272.9/k  97%  ody  38.8/k  99%  daiin  44.8/k  59%  top50 21.7%  I 0.480  H 2.860  core types/k 107.3
+   core/oneafter/place:
+      r2o3 step k17 page first core/oneafter/place  d  0.77  qok  73.7/k 100%  dy 181.8/k  97%  ody  38.3/k  99%  daiin  52.8/k  61%  top50 18.7%  I 0.486  H 2.827  core types/k 111.6
+      r12o3 step k11 line first core/oneafter/place  d  0.77  qok  86.2/k 100%  dy 199.7/k  98%  ody  36.4/k 100%  daiin  44.3/k  58%  top50 19.8%  I 0.499  H 2.779  core types/k  99.8
+      r1o4 beak- k0 word first core/oneafter/place  d  0.78  qok  77.7/k 100%  dy 197.2/k  97%  ody  34.4/k  99%  daiin  48.8/k  57%  top50 19.9%  I 0.481  H 2.780  core types/k 104.9
+   core/oneafter/seam:
+      r12o3 beak+ k17 line first core/oneafter/seam  d  0.73  qok  76.7/k  99%  dy 192.7/k  98%  ody  40.8/k 100%  daiin  47.8/k  56%  top50 19.5%  I 0.465  H 2.836  core types/k  93.5
+      r12o3 beak- k7 word random core/oneafter/seam  d  0.79  qok  81.2/k  99%  dy 185.3/k  97%  ody  36.4/k  99%  daiin  45.8/k  62%  top50 20.3%  I 0.491  H 2.780  core types/k 100.1
+      r1o3 step k3 word first core/oneafter/seam  d  0.84  qok  78.7/k 100%  dy 173.8/k  98%  ody  37.8/k 100%  daiin  44.8/k  68%  top50 22.1%  I 0.506  H 2.674  core types/k  71.7
+   core/span/copy:
+      r3o2 step k34 word first core/span/copy  d  0.89  qok  10.5/k 100%  dy 280.9/k  97%  ody  40.8/k  99%  daiin  44.8/k  59%  top50 19.6%  I 0.452  H 3.312  core types/k  96.1
+      r34o2 step k1 word first core/span/copy  d  0.91  qok  18.4/k 100%  dy 285.4/k  98%  ody  45.8/k  99%  daiin  44.8/k  59%  top50 20.9%  I 0.554  H 3.336  core types/k 201.0
+      r3o2 step k0 page first core/span/copy  d  0.98  qok   7.5/k 100%  dy 281.4/k  97%  ody  42.3/k  99%  daiin  44.8/k  59%  top50 19.4%  I 0.461  H 3.329  core types/k 104.2
+   core/span/place:
+      r34o2 step k3 word first core/span/place  d  0.88  qok  40.8/k 100%  dy 196.2/k  93%  ody  40.8/k 100%  daiin  48.8/k  61%  top50 17.6%  I 0.461  H 3.339  core types/k 103.1
+      r2o4 step k1 word first core/span/place  d  1.14  qok  25.9/k 100%  dy 211.7/k  94%  ody  42.8/k  98%  daiin  52.3/k  59%  top50 16.9%  I 0.374  H 3.134  core types/k  76.9
+      r1o4 beak- k34 word first core/span/place  d  1.21  qok  29.4/k 100%  dy 211.2/k  98%  ody  42.8/k 100%  daiin  56.8/k  56%  top50 19.4%  I 0.395  H 3.215  core types/k  79.8
+   core/span/ring3:
+      r3o1 step k34 line random core/span/ring3  d  4.31  qok   0.5/k 100%  dy  80.7/k  83%  ody  19.4/k  85%  daiin   8.0/k   0%  top50 16.0%  I 0.713  H 2.833  core types/k  73.1
+      r4o1 step k3 word first core/span/ring3  d  4.50  qok   1.0/k 100%  dy 132.0/k  71%  ody   8.5/k  88%  daiin   7.5/k   0%  top50 31.8%  I 0.649  H 2.602  core types/k  59.4
+      r12o3 step k1 line first core/span/ring3  d  4.58  qok   0.0/k   0%  dy  47.4/k  64%  ody  22.0/k  77%  daiin  39.4/k  22%  top50 12.3%  I 0.210  H 2.906  core types/k  66.5
+   core/span/seam:
+      r34o2 beak+ k34 word first core/span/seam  d  1.16  qok  24.4/k 100%  dy 210.7/k  94%  ody  42.3/k  98%  daiin  51.3/k  60%  top50 17.2%  I 0.479  H 3.285  core types/k 142.5
+      r4o2 beak+ k0 word first core/span/seam  d  1.17  qok  36.4/k 100%  dy 195.7/k  97%  ody  49.8/k  99%  daiin  48.8/k  63%  top50 18.1%  I 0.493  H 3.461  core types/k 144.7
+      r34o2 beak+ k0 word random core/span/seam  d  1.21  qok  12.0/k 100%  dy 202.7/k  94%  ody  37.4/k  96%  daiin  43.8/k  59%  top50 17.0%  I 0.431  H 3.446  core types/k 157.4
+   none/plain:
+      r4o2 beak- k17 page first none/span/plain  d  5.14  qok   0.0/k   0%  dy  62.7/k  72%  ody  39.3/k  90%  daiin   0.0/k   0%  top50  3.8%  I 0.065  H 3.616  core types/k 365.4
+      r12o3 beak+ k34 line first none/span/plain  d  5.17  qok   0.0/k   0%  dy  97.1/k  31%  ody  14.9/k  80%  daiin  46.3/k   0%  top50  2.9%  I 0.034  H 3.130  core types/k 103.6
+      r4o1 step k23 word random none/span/plain  d  5.28  qok   0.5/k 100%  dy  64.2/k  17%  ody  15.9/k  12%  daiin  34.4/k   0%  top50  0.2%  I 0.102  H 3.527  core types/k 171.1
+   none/stream:
+      r2o3 step k23 line random none/span/stream  d  5.17  qok   0.5/k 100%  dy  39.8/k  30%  ody   2.5/k  20%  daiin  42.3/k   9%  top50  7.0%  I 0.006  H 3.311  core types/k 118.4
+      r1o4 step k0 line first none/span/stream  d  5.42  qok   0.0/k   0%  dy 124.5/k  29%  ody  30.9/k  47%  daiin  23.9/k   2%  top50  7.8%  I 0.006  H 2.856  core types/k  73.7
+      r2o3 step k0 line first none/span/stream  d  5.43  qok   0.0/k   0%  dy  67.7/k  33%  ody  28.4/k  33%  daiin  53.3/k   7%  top50  6.3%  I 0.004  H 2.185  core types/k  12.2
+
+==============================================================================================================
+D  the first 3 lines of the closest machine of every group
+   r4o2 beak- k7 word first core/one/copy
+      rseeeoky odaiir qoy okseeod eeyveeey yreeedy aiin eeoro
+      dkeey adleody yxeteeey eeedy yredy dy eeexedy ls
+      oaiin rteey vedy oloy yreedy olmeedy dal y veey s aiin s
+   r3o2 step k5 line random core/one/place
+      yredy ol qovey qoteedy ovalol arl eeemy qokal
+      oyxeey olfar oleeedy daiin yoal qoeeoly yeeol olraiin
+      yyeeokeo eeeolor oky aiin (170)eos oraiin sor eeeooaiin lpeedy okar dar qofy
+   r4o2 step k3 word random core/one/seam
+      yfeeedy kodaly qoreeo lkeol daiin eeeky vaiir ykeedam
+      ol lotees al dys yoedy opaiin (170)eey dvdy
+      sreor pol tedor ol qoeol ley ky ol raiin oty qoreedy olpeedy
+   r1o3 step k1 line first core/oneafter/copy
+      pdeeeoky odaiir qoy ofeeeod eeypoeey ypveedy aiin eeofe
+      ddeey adyeody ykdteeey teedy ytkdy dy eeeteeody ls
+      oaiin seedeey teeedy oloy ykeedy olaleedy dal y seedey s aiin s
+   r2o3 step k17 page first core/oneafter/place
+      koeear teeyeey lkeedy teeor daiin keeey saiin dal
+      ykyey dol daiin qokoeey seefs oloeeo dy os
+      or daiin ol olols oeol deol aiir qol eeofeeaiiny olo keeoey tool
+   r12o3 beak+ k17 line first core/oneafter/seam
+      saiin amaiin okaleody eeor or daiin otaiinody oky
+      daiin otaiineey daim qokos ol daiin dy okaley
+      ydeeor seefey otd keeedy qol seeool eeokl seeddy qottdy doeo peealo deeeor
+   r3o2 step k34 word first core/span/copy
+      rfeltl(171)y odaiir qoy oyereod eeyrkkry ylyrmdy aiin eeo(172)o
+      dr(172)ty adyrody ytktftyy rxydy yl(171)dy dy rfmrk(171)edy ls
+      oaiin rmexyey e(171)mfdy oloy ytkmdy olr(172)mdy dal y yf(171)yry s aiin s
+   r34o2 step k3 word first core/span/place
+      saiin (170)meol ooy oll dorody qokaiin okkyry rremaiinqol
+      oaiin mrdy peeol kroreey ar omoraiin orekdy dol
+      daiin ooal oyeoy qoral qooyrly mety (171)fal qokal ofeod alal lmar lraiin
+   r3o1 step k34 line random core/span/ring3
+      eeyfyyaly oy oy odsovy osyrmy oflyvy oy ody
+      esdy omsy ooderyaiiry oymsy aiirdy y ypamseomy oy
+      y yssaiintky esvry y aiineoy oydty y y oyysoy oy oy oy
+   r34o2 beak+ k34 word first core/span/seam
+      foar ar daiin oloypry qol as aiin tkody
+      drorrdy qomal s ydy oolol rool rypkdy pyemy
+      deeeoty dyoy orar or dar qooal omdky ryyty ryr(170)oaiin ar aty qory
+   r4o2 beak- k17 page first none/span/plain
+      pdrmrolmy toofrtdye oerkry et(170)yer eddp tf(170) (169)lrymye f
+      ydvrfmody or ro(171)rlrtddkk mkr(171)(171)yky tr tytm(170) tlvry(172)rrtso k(171)k(172)te
+      ydertm v(169)rm(170)em k mdvrfmo(171)d or rytm(170) kmokrte(171)ydoe ddv(169) yyr m(172)k mky olye(170)ko
+   r2o3 step k23 line random none/span/stream
+      yesefddaiin aiinall yol eoaroekd eyeddoear dseosye aiin eedld
+      kokals araredardaiin ddkdaiindst ydety lddke tar aiintydddyet lx
+      aiine ooddylt ylaiindso oalye oarlalyo eroddtar le s aiinyedary o aiin r

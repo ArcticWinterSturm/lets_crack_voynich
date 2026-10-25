@@ -2,9 +2,10 @@
 The wheel of f57v turned after every letter (RemoteFox's theory otoceni_po_pismenu; I188: the wheel's unit inventory
 covers 98 to 99 % of the manuscript's units while the programs of I140 that turn once a page or word write only 0.11
 to 0.18, so if the wheel writes the text it writes it by units, one unit a letter, the wheel turned between letters).
+Two machines, generators only (no breaking): does a text written by them hold the manuscript's blocks at all?
 
-Machine   (a scribe with the wheel, three operations a letter) the letter's cell is a SIGN (canon rule 5): a unit
-          that stands on the input ring(s), every occurrence of it a position carrying the same letter (homophones
+Letter    (a scribe with the wheel, three operations a letter) the letter's cell is a SIGN (canon rule 5): a unit
+machine   that stands on the input ring(s), every occurrence of it a position carrying the same letter (homophones
           built into the wheel and tied); the scribe finds one occurrence (choice: random, or always the first), reads
           across the cut 2/3 the unit of the output ring nearest that angle with the inner rings (3, 4) turned by t
           clicks of 360/68 degrees (one place of the row), writes that unit, then turns:
@@ -13,47 +14,74 @@ Machine   (a scribe with the wheel, three operations a letter) the letter's cell
             beak-  t <- k - clicks(position)   (the same, the inner disc read the other way round)
           The setting is reset to s at every page, line or word (scope). Devices (input set -> output ring): r1, r2,
           r12 (rings 1 and 2, any occurrence on the fixed part) -> 3 or 4; r3, r4, r34 -> 1 or 2; 12 devices. The
-          units of an item share its arc evenly (sieve_grammar.unit_stream), so a letter -> one unit. On ring 2 f and
-          p are one cell (place 9); written f and p stay apart, k and t apart; the a family one unit, its variants the
-          wheel lacks written as the wheel's variant with the same ending (ai+n -> aiin, ai+r -> aiir; I188: 52 of the
-          65 units the wheel cannot write are such variants); benches read with all their readings at every
-          occurrence.
+          units of an item share its arc evenly (sieve_grammar.unit_stream), so a letter -> one unit. Output only
+          into the book's inventory: an occurrence whose output at this turn is a unit the read text never has
+          (v, x and the odd signs 169 to 172 of the row; INVENTORY) is not used, the scribe takes another occurrence
+          of the cell (random, or the first usable); a cell with none usable at this turn writes the unit anyway and
+          is counted (off-inventory units per 1000 letters, before and after the exclusion, are printed). On ring 2
+          f and p are one cell (place 9); written f and p stay apart, k and t apart; the a family one unit, its
+          variants the wheel lacks written as the wheel's variant with the same ending (ai+n -> aiin, ai+r -> aiir;
+          I188: 52 of the 65 units the wheel cannot write are such variants); benches with all their readings.
 Frame     (axis, controller 25 Oct 2026 from RemoteFox's blocks: qok first in 96 to 99 %, ody last in 91 %, daiin a
           whole word in 81 %, a word one or two pieces in 91 %; turning over the whole word would wipe them as
-          Vigenere does) none: every unit of a word is a letter; core: only the core of the word (lamac_ramstav's
-          cut: first to last gallows or lettered bench with the runs of e beside them, a word without either its
-          first run of e) is letters, the front and back frames are not letters and do not move the wheel. Who
-          chooses the frame (chooser): copy (the frame of the manuscript word in that slot, the ceiling), seam (the
-          frame of a manuscript word that followed a word with the same last unit), place (a manuscript word at the
-          same place in its line), ring3 (the frame of the ring-3 item under the beak at the current turn).
-Words     (axis of frame none) stream: the plain text runs on, the words cut to the manuscript's lengths in units;
-          plain: the plain text's own words are the cipher's words.
-Scribe    4 % of the letters a LOCAL error, half a copy error (the unit written replaced by a unit drawn from the
-          manuscript's units, the wheel goes on from the right position) and half a wrong piece (the unit of another
-          cell's occurrence at the same turn; under beak the next turn follows that position, so it heals after one
-          letter). Never a slipped turn or a lost step (skill voynich, the scribe).
-Writer    a machine's units go back through the same reader as the manuscript: e X e with X a gallows -> cXh, with X
-          one of s r d -> sh, everything else as the unit; then canon_alphabet.unit_readings (every reading of a bench
-          at the occurrence).
+          Vigenere does) none: every unit of a word is a letter (words: stream = the plain text run on, cut to the
+          manuscript's lengths in units; plain = the language's own words); core: only the core is letters, the
+          front and back frames are not letters and do not move the wheel. The cut of the core (axis): span =
+          lamac_ramstav's (first to last gallows or lettered bench with the runs of e beside them; a word without
+          either its first run of e), as many letters as units; one = one letter in place of the first gallows or
+          bench (the gallows is core); oneafter = one letter on the unit right after the first gallows or bench (the
+          gallows is frame: the k of qok stays); a word without gallows or bench: one letter on its first e, none
+          without e. Who chooses the frame (chooser): copy (the manuscript word in that slot, the ceiling), seam (a
+          manuscript word that followed a word with the same last unit), place (a manuscript word at the same place
+          in its line), ring3 (cut span only: the frame of the ring-3 item under the beak at the current turn).
+Counter   (controller 25 Oct, axis G of the catalog: "the count of e as a counter", ring 3's six words count 3 3 2 2
+machine   1 0 with a bench as two e) a word with a gallows in its core carries ONE letter: the letter's cell (as above)
+          picks the gallows, the gallows of the output ring nearest the occurrence's angle at the turn; the turn or
+          state gives the run of e (emode): quarter = 3 - the quarter of the turn, mod4 = t mod 4, cycle = 3 3 2 2 1
+          0 along the letters since the reset, ring3e = the e of the ring-3 item under the beak (a bench two); the
+          run after or before the gallows (eplace); then the turn as above. Frame none: every word is the core alone;
+          copy / seam / place: the chooser's manuscript word, its core (span cut) replaced when it holds a gallows,
+          else the word written as it is (no letter, the wheel stands). Capacity: four gallows, so at most 2 bits of
+          the letter a word.
+Scribe    4 % of the letters a LOCAL error: letter machine half a copy error (a unit of the manuscript instead,
+          the wheel goes on from the right position), half a wrong piece (another occurrence's unit at the same
+          turn; under beak the next turn follows it and heals after one letter); counter machine half a wrong
+          gallows, half a run of e one too long or short. Never a slipped turn or a lost step.
+Writer    a machine's units go back through the same reader as the manuscript: the inverse of the reader's first
+          reading (X e e with X a gallows -> cXh, s e e -> sh, every other unit as it is), then
+          canon_alphabet.unit_readings with all readings of a bench.
 
 What RemoteFox said vs what the agent added: RemoteFox said (theory otoceni_po_pismenu) the wheel turns after every
 letter written, not after a word; the key cell is a sign with its occurrences tied (20 Oct); the scribe is a human
-with few operations a letter and only local errors (20 and 22 Oct). The agent added, as axes: the input sets and
-output rings, the click of 360/68, reading the unit nearest the angle with an item's arc split evenly, the rules
-step / beak+ / beak- and their k, the scope of the reset, the choice of occurrence, the a-family endings rule; the
-frame axis and its choosers are the controller's (25 Oct).
+with few operations a letter and only local errors (20 and 22 Oct); qok is a block (25 Oct, through the controller).
+The controller (25 Oct) set the frame axis, its choosers, the one-sign core with the gallows as frame or core, the
+counter machine and the exclusion of units the book never writes. The agent added, as axes: the input sets and
+output rings, the click of 360/68, the unit nearest the angle with an item's arc split evenly, the rules step /
+beak+ / beak- and their k, the scope, the choice of occurrence, the a-family endings rule, the inventory as the units
+of the read text, where the one letter of the cuts one / oneafter sits, the counter's gallows as the nearest gallows
+of the output ring, its emodes quarter / mod4 / cycle / ring3e and eplace.
 
-Blocks    (this subcommand: does a text written by such a machine hold the manuscript's blocks at all?) every device
-          x rule x k x scope x choice x frame (none: stream, plain; core: copy, seam, place, ring3), Latin through it
-          in the shape of hand 2 (first BLOCK_WORDS = 2000 words), the same statistics for the generated text and for hands
-          1, 2, 3 and the five pages: per 1000 words and the share at the place of qok (first), dy and ody (last),
-          daiin (whole word); the share of tokens among the manuscript's 50 commonest word types; I(unit; place in
-          the word); H(unit | unit before) inside the word. A block is held when its rate is at least half the
-          lowest hand's and its share at most 0.1 under the lowest hand's.
-Run from data/ (two parts, then the report):
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks --part 1/2 --out wheel_letter_turn_blocks_1of2.jsonl
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks --part 2/2 --out wheel_letter_turn_blocks_2of2.jsonl
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks-report wheel_letter_turn_blocks_*of2.jsonl > wheel_letter_turn_blocks_run.txt
+Test      every machine x axis of the grid writes Latin (data/period, folded; the plain text from the second half)
+          in the shape of hand 2 (first BLOCK_WORDS words, its pages and lines); the same statistics for the machine's
+          text and for hands 1, 2, 3 and the five pages: per 1000 words and the share at the place of qok (first),
+          dy and ody (last), daiin (whole word); the share of tokens among the 50 commonest types of the book;
+          I(unit; place in the word); H(unit | unit before) inside the word; core types per 1000 cores. Held, the
+          hands taken as their first BLOCK_WORDS words like the machines' texts (core types grow slower than the
+          text): a block's rate >= half the lowest hand's and its share >= the lowest hand's - 0.1; H inside the
+          hands' band +- 0.15, I inside it +- 0.1, core types from half the lowest hand's to twice the highest (two-
+          sided: a text more regular than the book, the counter's H 1.9, is degenerate, not a hit; the first run's
+          one-sided bands are printed beside as "one-sided").
+Check     of the path (controller 25 Oct: without it "0 of n" cannot be told from thresholds the reading path never
+          reaches): (a) hand 2 written back through the writer and the reader (frame copy, core copied: the
+          ceiling), (b) hand 2 with its words shuffled over the text, through the same path; both must hold
+          everything.
+Limits    one language (Latin) and one key a machine: the frame none verdict does not hang on them (a unit a letter
+          at a turning setting loses the place in the word whatever the key), the core and counter verdicts do.
+Run from data/ (two parts per machine, then the report):
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks --kind letter --part 1/2 --out wheel_letter_turn_letter_1of2.jsonl
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py blocks --kind letter --part 2/2 --out wheel_letter_turn_letter_2of2.jsonl
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_letter_turn.py report --kind letter wheel_letter_turn_letter_*of2.jsonl > wheel_letter_turn_blocks_run.txt
+  (the same with --kind counter, wheel_letter_turn_counter_*of2.jsonl > wheel_letter_turn_counter_run.txt)
 """
 
 from __future__ import annotations
@@ -84,9 +112,12 @@ DEVICES = tuple(f"{i}o{o}" for i in INPUTS for o in OUTPUT_RINGS[i])
 RULES = ("step", "beak+", "beak-")
 SCOPES = ("page", "line", "word")
 CHOICES = ("random", "first")
-FRAMES = ("none", "core")
 CHOOSERS = ("copy", "seam", "place", "ring3")
+CUTS = ("span", "one", "oneafter")
 WORD_MODES = ("stream", "plain")
+EMODES = ("quarter", "mod4", "cycle", "ring3e")
+EPLACES = ("after", "before")
+COUNTER_CYCLE = (3, 3, 2, 2, 1, 0)
 GALLOWS = frozenset("ktpf")
 BENCH_SIGNS = frozenset("srd")
 ROW_SAME_CELL = {"p": "f"}
@@ -100,16 +131,23 @@ SEED = 25
 
 BLOCKS = {"qok": ("q", "o", "k"), "dy": ("d", "y"), "ody": ("o", "d", "y"), "daiin": ("d", "aiin")}
 BLOCK_PLACE = {"qok": "first", "dy": "last", "ody": "last", "daiin": "whole"}
+SEP = "\x00"
 TOP_TYPES = 50
 BLOCK_WORDS = 2000
 BLOCK_LANGUAGE = "latin"
-BLOCK_STEPS = (0, 1, 3, 5, 11, 17, 23, 34)
-BLOCK_BEAKS = (0, 7, 17, 34)
+LETTER_RULES = tuple(("step", k) for k in (0, 1, 3, 5, 11, 17, 23, 34)) + tuple((rule, k) for rule in ("beak+", "beak-") for k in (0, 7, 17, 34))
+LETTER_SCOPES = tuple(itertools.product(SCOPES, CHOICES))
+LETTER_FRAMES = (("none", "stream", "span"), ("none", "plain", "span")) + tuple(("core", c, "span") for c in CHOOSERS) + tuple(("core", c, cut) for cut in ("one", "oneafter") for c in CHOOSERS[:3])
+COUNTER_RULES = LETTER_RULES
+COUNTER_SCOPES = LETTER_SCOPES
+COUNTER_FRAMES = ("none", "copy", "seam", "place")
 RATE_SHARE = 0.5
 PLACE_SLACK = 0.1
 H_SLACK = 0.15
 I_SLACK = 0.1
 SHAPE_KEYS = ("H", "I", "cores")
+BLOCK_SHAPE = tuple(BLOCKS) + ("H", "I")
+WORD_CACHE = 50_000
 
 Units = tuple[str, ...]
 
@@ -119,19 +157,21 @@ def main() -> None:
     corpus.reading_from_argv(["--reading", "remotefox"])
     if args.command == "blocks":
         blocks(args)
-    elif args.command == "blocks-report":
-        blocks_report(args)
+    elif args.command == "report":
+        report(args)
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.strip().splitlines()[0])
     sub = parser.add_subparsers(dest="command", required=True)
     b = sub.add_parser("blocks", help="write the block numbers of the machines' texts, one JSON line a text")
+    b.add_argument("--kind", choices=("letter", "counter"), required=True)
     b.add_argument("--words", type=int, default=BLOCK_WORDS)
     b.add_argument("--language", default=BLOCK_LANGUAGE)
     b.add_argument("--part", default="1/1", help="i/n: every n-th device from the i-th")
     b.add_argument("--out", required=True)
-    r = sub.add_parser("blocks-report", help="the report over the parts")
+    r = sub.add_parser("report", help="the report over the parts")
+    r.add_argument("--kind", choices=("letter", "counter"), required=True)
     r.add_argument("parts", nargs="+")
     r.add_argument("--words", type=int, default=BLOCK_WORDS)
     r.add_argument("--language", default=BLOCK_LANGUAGE)
@@ -140,50 +180,79 @@ def parse_args() -> argparse.Namespace:
 
 def blocks(args: argparse.Namespace) -> None:
     i, n = (int(x) for x in args.part.split("/"))
-    hands, _, top = references_and_top()
-    shape = first_words(hands["2"], args.words)
-    sources = FrameSources.of([w for h in HANDS for w in words_of_lines(hands[h])])
+    book = Book.read()
+    shape = first_words(book.hands["2"], args.words)
     plain = sg.alphabet_words(args.language, "fold")
     with open(args.out, "w") as out:
         for device_name in DEVICES[i - 1::n]:
-            device = build_device(device_name)
-            for rule, k in rules_for_blocks():
-                for scope, choice in itertools.product(SCOPES, CHOICES):
-                    for frame, mode in frame_modes():
-                        machine = Machine(device_name, rule, k, scope, choice, frame, mode)
-                        text = encipher(device, machine, shape, plain, sources, random.Random(f"{SEED}:{machine}"))
-                        out.write(json.dumps({"machine": dataclasses.asdict(machine), "stats": block_stats(words_of(text), top)}) + "\n")
+            device = build_device(device_name, book.inventory)
+            for machine in machines(args.kind, device_name):
+                tally: Counter = Counter()
+                rng = random.Random(f"{SEED}:{machine}")
+                if args.kind == "letter":
+                    text = encipher(device, machine, shape, plain, book.sources, rng, tally=tally)
+                else:
+                    text = encipher_counter(device, machine, shape, plain, book.sources, rng)
+                stats = block_stats(words_of(text), book.top)
+                stats.update(off_inventory(tally))
+                out.write(json.dumps({"machine": dataclasses.asdict(machine), "stats": stats}) + "\n")
             print(f"   {device_name} done", file=sys.stderr, flush=True)
 
 
-def references_and_top() -> tuple[dict[str, list[Page]], dict[str, list[Page]], frozenset[Units]]:
-    hands = {h: manuscript(hands=h) for h in HANDS}
-    references = {f"hand {h}": hands[h] for h in HANDS}
-    references["five pages"] = manuscript(pages=frozenset(PAGES))
-    top = top_types([w.units for h in HANDS for w in words_of(hands[h])])
-    return hands, references, top
+def machines(kind: str, device: str) -> list:
+    if kind == "letter":
+        return [Machine(device, rule, k, scope, choice, frame, mode, cut) for rule, k in LETTER_RULES for scope, choice in LETTER_SCOPES for frame, mode, cut in LETTER_FRAMES]
+    return [CounterMachine(device, rule, k, scope, choice, emode, eplace, frame)
+            for rule, k in COUNTER_RULES for scope, choice in COUNTER_SCOPES for emode in EMODES for eplace in EPLACES for frame in COUNTER_FRAMES]
 
 
-def blocks_report(args: argparse.Namespace) -> None:
+def off_inventory(tally: Counter) -> dict[str, float]:
+    letters = tally["letters"]
+    return {"off raw/k": 1000 * tally["off raw"] / letters if letters else 0.0, "off left/k": 1000 * tally["off left"] / letters if letters else 0.0}
+
+
+def report(args: argparse.Namespace) -> None:
     print(__doc__.strip())
     print()
-    hands, references, top = references_and_top()
+    book = Book.read()
     print("=" * 110)
-    print("A  the manuscript (the same statistics for every text)")
+    print(f"A  the manuscript (the same statistics for every text; the thresholds from the hands' first {args.words} words, as long as the machines' texts)")
     ref_stats = {}
+    references = dict(book.references)
+    for h in HANDS:
+        references[f"hand {h}, first {args.words} words"] = first_words(book.hands[h], args.words)
     for name, text in references.items():
-        ref_stats[name] = block_stats(words_of(text), top)
-        print(f"   {name:<12} {format_stats(ref_stats[name])}")
-    floor = {key: min(ref_stats[f"hand {h}"][key] for h in HANDS) for key in ref_stats["hand 1"]}
-    ceiling = {key: max(ref_stats[f"hand {h}"][key] for h in HANDS) for key in ref_stats["hand 1"]}
+        ref_stats[name] = block_stats(words_of(text), book.top)
+        print(f"   {name:<34} {format_stats(ref_stats[name])}")
+    sized = [f"hand {h}, first {args.words} words" for h in HANDS]
+    floor = {key: min(ref_stats[name][key] for name in sized) for key in ref_stats[sized[0]]}
+    ceiling = {key: max(ref_stats[name][key] for name in sized) for key in ref_stats[sized[0]]}
+    print(f"   inventory (units of the read text): {len(book.inventory)} units; the rings' units outside it: " + ", ".join(show(u) for u in sorted(book.off_wheel)))
 
     print()
-    print("Prediction (written before the machines' numbers): frame none wipes the blocks under every rule that turns")
-    print("(k > 0, beak): a unit a letter at a turning setting is Vigenere, the place of a unit in the word is lost,")
-    print("qok and daiin fall below half the manuscript's rate; only k = 0 (a fixed alphabet, not a turning machine) can")
-    print("keep repeated blocks. Frame core keeps what sits in the frame (daiin, dy, ody, the qo of qok) by construction")
-    print("under copy and less under the other choosers, and loses qok's k and the cores' own shape (gallows and runs")
-    print("of e), so the commonest word types fall far under the manuscript's share.")
+    print("A2 check of the path: texts that must hold everything, through the writer and the reader")
+    shape = first_words(book.hands["2"], args.words)
+    every = tuple(BLOCKS) + SHAPE_KEYS
+    for name, text in path_checks(shape, random.Random(SEED)).items():
+        stats = block_stats(words_of(text), book.top)
+        flags = held(stats, floor, ceiling)
+        verdict = "holds everything" if all(flags.values()) else "FAILS " + " ".join(k for k in every if not flags[k])
+        print(f"   {name:<34} {format_stats(stats)}  -> {verdict}")
+
+    print()
+    if args.kind == "letter":
+        print("Prediction (written before the machines' numbers, 25 Oct, kept): frame none wipes the blocks under every rule that")
+        print("turns: a unit a letter at a turning setting is Vigenere and the place of a unit in the word is lost. Frame core")
+        print("keeps what sits in the frame by construction under copy, less under the other choosers, and the core's own shape")
+        print("is lost. New for cut one / oneafter (written before their numbers): one letter a word leaves most of the word")
+        print("to the frame, so under copy the blocks and H come close to the manuscript; oneafter keeps qok, one loses its k;")
+        print("H stays above the manuscript's by the one random unit a word.")
+    else:
+        print("Prediction (written before the counter's numbers): the cores are gallows and runs of e as in the book, so under")
+        print("copy / seam / place the blocks and the shape inside the word hold for most rules; which gallows (k against t)")
+        print("and how long the runs depend on the output ring and the emode, so qok's rate (k) and the core types decide;")
+        print("frame none fails the blocks (no q, no d, no aiin). Holding the blocks says nothing about the content: at most")
+        print("2 bits of a letter a word.")
     print()
 
     rows = []
@@ -191,78 +260,121 @@ def blocks_report(args: argparse.Namespace) -> None:
         with open(path) as f:
             for line in f:
                 record = json.loads(line)
-                machine = Machine(**record["machine"])
+                machine = (Machine if args.kind == "letter" else CounterMachine)(**record["machine"])
                 rows.append((machine, record["stats"], held(record["stats"], floor, ceiling)))
-
     print("=" * 110)
-    print(f"B  texts of the machines ({len(rows)}: devices x rules x k x scope x choice x frame), {args.language} in the shape of hand 2, first {args.words} words")
-    print("   held = the block's rate >= half the lowest hand's and its share at its place >= the lowest hand's - 0.1;")
-    print(f"   H = H(unit|before) <= the highest hand's + {H_SLACK}; I = I(unit;place) >= the lowest hand's - {I_SLACK}; cores = core types per 1000 cores <= twice the highest hand's")
-    keys = tuple(BLOCKS) + SHAPE_KEYS
-    print(f"   {'frame':<14} {'rule':<10} {'texts':>6}  " + "  ".join(f"{b:>6}" for b in keys) + f"  {'blocks':>6}  {'all':>6}  {'top50':>6}")
+    print(f"B  texts of the machines ({len(rows)} machines, one text each), {args.language} in the shape of hand 2, first {args.words} words")
+    print("   held: a block's rate >= half the lowest hand's and its share at its place >= the lowest hand's - 0.1;")
+    print(f"   H inside the hands' band +- {H_SLACK}; I inside it +- {I_SLACK}; cores = core types per 1000 cores from half the lowest hand's to twice the highest")
+    print(f"   bands: H {floor['H(unit|before)'] - H_SLACK:.3f} to {ceiling['H(unit|before)'] + H_SLACK:.3f}, I {floor['I(unit;place)'] - I_SLACK:.3f} to {ceiling['I(unit;place)'] + I_SLACK:.3f},"
+          f" core types {floor['core types/k'] / 2:.1f} to {2 * ceiling['core types/k']:.1f}")
+    print(f"   {'group':<24} {'rule':<10} {'texts':>6}  " + "  ".join(f"{b:>6}" for b in every) + f"  {'blocks':>6}  {'bl+H+I':>6}  {'all':>6}  {'1-sided':>7}  {'top50':>6}")
     for group, members in grouped(rows):
-        line = [sum(1 for _, _, h in members if h[b]) / len(members) for b in keys]
+        line = [sum(1 for _, _, h in members if h[b]) / len(members) for b in every]
         blocks_ok = sum(1 for _, _, h in members if all(h[b] for b in BLOCKS)) / len(members)
-        every = sum(1 for _, _, h in members if all(h[b] for b in keys)) / len(members)
+        all_ok = sum(1 for _, _, h in members if all(h[b] for b in every)) / len(members)
+        shape_ok = sum(1 for _, _, h in members if all(h[b] for b in BLOCK_SHAPE)) / len(members)
+        one_sided = sum(1 for _, s, _ in members if held_one_sided(s, floor, ceiling)) / len(members)
         top_ok = sum(1 for _, s, _ in members if s["top"] >= RATE_SHARE * floor["top"]) / len(members)
-        print(f"   {group[0]:<14} {group[1]:<10} {len(members):>6}  " + "  ".join(f"{v:6.1%}" for v in line) + f"  {blocks_ok:6.1%}  {every:6.1%}  {top_ok:6.1%}")
-    print("   cell: share of the group's texts that hold it; blocks: all four blocks; all: blocks and H, I, cores; top50: the commonest types' share >= half the lowest hand's")
+        print(f"   {group[0]:<24} {group[1]:<10} {len(members):>6}  " + "  ".join(f"{v:6.1%}" for v in line) + f"  {blocks_ok:6.1%}  {shape_ok:6.1%}  {all_ok:6.1%}  {one_sided:7.1%}  {top_ok:6.1%}")
+    print("   cell: share of the group's texts that hold it; blocks: all four blocks; bl+H+I: blocks, H and I (two-sided), core types left out; all: blocks and H, I, cores (two-sided); 1-sided: the same under the first run's one-sided bands; top50: the commonest types' share >= half the lowest hand's")
+    total_all = sum(1 for _, _, h in rows if all(h[b] for b in every))
+    total_one = sum(1 for _, s, _ in rows if held_one_sided(s, floor, ceiling))
+    total_shape = sum(1 for _, _, h in rows if all(h[b] for b in BLOCK_SHAPE))
+    print(f"   over every machine: all (two-sided) {total_all} of {len(rows)}; blocks + H + I {total_shape} of {len(rows)}; one-sided {total_one} of {len(rows)}")
     print()
-    print("   the best value any text of the group reaches (H lowest, I highest, core types lowest; qok rate highest):")
+    print("   the range over the group's texts (H, I, core types per 1000 cores; qok rate highest), texts holding everything:")
     for group, members in grouped(rows):
-        print(f"   {group[0]:<14} {group[1]:<10} H {min(s['H(unit|before)'] for _, s, _ in members):.3f}  I {max(s['I(unit;place)'] for _, s, _ in members):.3f}"
-              f"  core types/k {min(s['core types/k'] for _, s, _ in members):6.1f}  qok {max(s['qok rate'] for _, s, _ in members):5.1f}/k")
+        passing = sum(1 for _, _, h in members if all(h[b] for b in every))
+        hs = [s["H(unit|before)"] for _, s, _ in members]
+        i_s = [s["I(unit;place)"] for _, s, _ in members]
+        cs = [s["core types/k"] for _, s, _ in members]
+        print(f"   {group[0]:<24} {group[1]:<10} H {min(hs):.3f}-{max(hs):.3f}  I {min(i_s):.3f}-{max(i_s):.3f}"
+              f"  core types/k {min(cs):6.1f}-{max(cs):6.1f}  qok {max(s['qok rate'] for _, s, _ in members):5.1f}/k  all {passing} of {len(members)}")
+
+    if args.kind == "letter":
+        print()
+        print("=" * 110)
+        print("E  units the machine would write outside the book's inventory, per 1000 letters (frame none, mean over its texts):")
+        print("   raw = the occurrence the choice takes writes such a unit; left = no occurrence of the cell is usable at the turn")
+        by_device: dict[str, list] = {}
+        for m, s, _ in rows:
+            if m.frame == "none":
+                by_device.setdefault(m.device, []).append(s)
+        for device_name in DEVICES:
+            if device_name in by_device:
+                values = by_device[device_name]
+                print(f"   {device_name:<6} raw {sum(v['off raw/k'] for v in values) / len(values):6.1f}  left {sum(v['off left/k'] for v in values) / len(values):6.1f}")
 
     print()
     print("=" * 110)
-    print("C  the closest texts of every frame (distance = sum over the eight block numbers of |text - hand 2| / hand 2)")
-    target = ref_stats["hand 2"]
-    for frame_mode in sorted({(m.frame, m.mode) for m, _, _ in rows}):
-        members = [(m, s) for m, s, _ in rows if (m.frame, m.mode) == frame_mode]
-        members.sort(key=lambda ms: distance(ms[1], target))
-        print(f"   frame {frame_mode[0]} / {frame_mode[1]}:")
+    print("C  the closest texts of every group (distance = sum over the eight block numbers of |text - hand 2| / hand 2)")
+    target = ref_stats[sized[1]]
+    for group in sorted({group_of(m)[0] for m, _, _ in rows}):
+        members = sorted(((m, s) for m, s, _ in rows if group_of(m)[0] == group), key=lambda ms: distance(ms[1], target))
+        print(f"   {group}:")
         for machine, stats in members[:3]:
             print(f"      {machine}  d {distance(stats, target):5.2f}  {format_stats(stats)}")
 
     print()
     print("=" * 110)
-    print("D  a sample of a text of the closest machine of every frame (first 3 lines)")
-    shape = first_words(hands["2"], args.words)
-    sources = FrameSources.of([w for h in HANDS for w in words_of_lines(hands[h])])
+    print("D  the first 3 lines of the closest machine of every group")
     plain = sg.alphabet_words(args.language, "fold")
-    for frame_mode in sorted({(m.frame, m.mode) for m, _, _ in rows}):
-        members = [(m, s) for m, s, _ in rows if (m.frame, m.mode) == frame_mode]
-        best = min(members, key=lambda ms: distance(ms[1], target))[0]
-        text = encipher(build_device(best.device), best, shape, plain, sources, random.Random(f"{SEED}:{best}"))
+    for group in sorted({group_of(m)[0] for m, _, _ in rows}):
+        best = min(((m, s) for m, s, _ in rows if group_of(m)[0] == group), key=lambda ms: distance(ms[1], target))[0]
+        device = build_device(best.device, book.inventory)
+        rng = random.Random(f"{SEED}:{best}")
+        text = encipher(device, best, shape, plain, book.sources, rng) if args.kind == "letter" else encipher_counter(device, best, shape, plain, book.sources, rng)
         print(f"   {best}")
         for line in text[0].lines[:3]:
             print("      " + " ".join(w.spelled for w in line))
 
 
-def rules_for_blocks() -> list[tuple[str, int]]:
-    return [("step", k) for k in BLOCK_STEPS] + [(rule, k) for rule in ("beak+", "beak-") for k in BLOCK_BEAKS]
+def path_checks(shape: list[Page], rng: random.Random) -> dict[str, list[Page]]:
+    """Hand 2 through the writer and the reader, as it is and with its words shuffled over the text."""
+    copied = [Page(p.name, [[read_word(spell(w.units)) for w in line] for line in p.lines]) for p in shape]
+    words = [w for p in copied for line in p.lines for w in line]
+    rng.shuffle(words)
+    shuffled = []
+    taken = 0
+    for p in copied:
+        lines = []
+        for line in p.lines:
+            lines.append(words[taken:taken + len(line)])
+            taken += len(line)
+        shuffled.append(Page(p.name, lines))
+    return {"hand 2 through writer and reader": copied, "hand 2, words shuffled, same path": shuffled}
 
 
-def frame_modes() -> list[tuple[str, str]]:
-    return [("none", mode) for mode in WORD_MODES] + [("core", chooser) for chooser in CHOOSERS]
+def group_of(machine) -> tuple[str, str]:
+    kind = "static k=0" if machine.rule == "step" and machine.k == 0 else machine.rule
+    if isinstance(machine, CounterMachine):
+        return f"{machine.frame}/{machine.emode}/{machine.eplace}", kind
+    if machine.frame == "none":
+        return f"none/{machine.mode}", kind
+    return f"core/{machine.cut}/{machine.mode}", kind
 
 
 def grouped(rows: list) -> list[tuple[tuple[str, str], list]]:
     groups: dict[tuple[str, str], list] = {}
     for row in rows:
-        machine = row[0]
-        kind = "static k=0" if machine.rule == "step" and machine.k == 0 else machine.rule
-        groups.setdefault((f"{machine.frame}/{machine.mode}", kind), []).append(row)
+        groups.setdefault(group_of(row[0]), []).append(row)
     return sorted(groups.items())
 
 
 def held(stats: dict[str, float], floor: dict[str, float], ceiling: dict[str, float]) -> dict[str, bool]:
-    """Which blocks the text holds, and its shape inside the word: H at most the highest hand's + H_SLACK, I at least the lowest hand's - I_SLACK, core types per 1000 cores at most twice the highest hand's."""
+    """Which blocks the text holds, and its shape inside the word (the thresholds of the module's Test)."""
     out = {b: stats[f"{b} rate"] >= RATE_SHARE * floor[f"{b} rate"] and stats[f"{b} at place"] >= floor[f"{b} at place"] - PLACE_SLACK for b in BLOCKS}
-    out["H"] = stats["H(unit|before)"] <= ceiling["H(unit|before)"] + H_SLACK
-    out["I"] = stats["I(unit;place)"] >= floor["I(unit;place)"] - I_SLACK
-    out["cores"] = stats["core types/k"] <= 2 * ceiling["core types/k"]
+    out["H"] = floor["H(unit|before)"] - H_SLACK <= stats["H(unit|before)"] <= ceiling["H(unit|before)"] + H_SLACK
+    out["I"] = floor["I(unit;place)"] - I_SLACK <= stats["I(unit;place)"] <= ceiling["I(unit;place)"] + I_SLACK
+    out["cores"] = floor["core types/k"] / 2 <= stats["core types/k"] <= 2 * ceiling["core types/k"]
     return out
+
+
+def held_one_sided(stats: dict[str, float], floor: dict[str, float], ceiling: dict[str, float]) -> bool:
+    """Everything under the first, one-sided bands of H, I and core types (a text more regular than the book passed them)."""
+    blocks_ok = all(held(stats, floor, ceiling)[b] for b in BLOCKS)
+    return blocks_ok and stats["H(unit|before)"] <= ceiling["H(unit|before)"] + H_SLACK and stats["I(unit;place)"] >= floor["I(unit;place)"] - I_SLACK and stats["core types/k"] <= 2 * ceiling["core types/k"]
 
 
 DISTANCE_KEYS = tuple(f"{b} {what}" for b in BLOCKS for what in ("rate", "at place"))
@@ -272,8 +384,11 @@ def distance(stats: dict[str, float], target: dict[str, float]) -> float:
     return sum(abs(stats[key] - target[key]) / target[key] for key in DISTANCE_KEYS)
 
 
-def build_device(name: str) -> Device:
-    """The positions of the input set (every unit of its rings, at its angle) and the output unit of every position at every turn."""
+def build_device(name: str, inventory: frozenset[str] | None = None) -> Device:
+    """
+    The positions of the input set (every unit of its rings, at its angle), the output unit of every position at
+    every turn, whether that unit is in the book's inventory, and the nearest gallows of the output ring.
+    """
     inputs, out_ring = name.split("o")
     wheel = sg.wheel()
     cells: list[str] = []
@@ -289,15 +404,26 @@ def build_device(name: str) -> Device:
             angle.append(a)
     out_stream = sg.unit_stream(wheel, int(out_ring))
     out_units = [a_merged(u) for u in out_stream.units]
+    gallows_at = [i for i, u in enumerate(out_units) if u in GALLOWS]
     out = []
+    gallows = []
     for a in angle:
         row = []
+        grow = []
         for t in range(CLICKS):
-            row.append(out_units[out_stream.nearest((a + t * CLICK) % 360)])
+            target = (a + t * CLICK) % 360
+            row.append(out_units[out_stream.nearest(target)])
+            grow.append(out_units[min(gallows_at, key=lambda i: arc(target, out_stream.angle[i]))])
         out.append(tuple(row))
+        gallows.append(tuple(grow))
+    usable = [tuple(inventory is None or u in inventory for u in row) for row in out]
     positions_of = [[p for p, c in enumerate(cell_of) if c == cell] for cell in range(len(cells))]
     clicks = [round(a / CLICK) % CLICKS for a in angle]
-    return Device(name, cells, cell_of, angle, clicks, out, positions_of, sorted(set(out_units)))
+    return Device(name, cells, cell_of, angle, clicks, out, usable, gallows, positions_of)
+
+
+def arc(a: float, b: float) -> float:
+    return min((a - b) % 360, (b - a) % 360)
 
 
 def a_merged(unit: str) -> str:
@@ -307,21 +433,16 @@ def a_merged(unit: str) -> str:
     return unit
 
 
-def encipher(device: Device, machine: Machine, shape: list[Page], plain: list[str], sources: FrameSources, rng: random.Random, errors: float = ERRORS) -> list[Page]:
-    """
-    A text written by the machine in the shape of `shape`: its pages, lines and words (frame none, stream: the
-    manuscript word's length in units; plain: the language's words; core: the frame of the chooser, the core as
-    long as the manuscript word's core).
-    """
+def encipher(device: Device, machine: Machine, shape: list[Page], plain: list[str], sources: FrameSources, rng: random.Random, errors: float = ERRORS, tally: Counter | None = None) -> list[Page]:
+    """A text written by the letter machine in the shape of `shape`: its pages, lines and words (see Frame)."""
+    tally = Counter() if tally is None else tally
     key = random_key(device, plain, rng)
     letters = letter_stream(plain, rng)
     words = word_stream(plain, rng)
     start = rng.randrange(CLICKS)
-    unit_pool = sources.units
     out_pages = []
     for page in shape:
         turn = start
-        previous = LINE
         out_lines = []
         for line in page.lines:
             if machine.scope in ("line", "word"):
@@ -332,17 +453,17 @@ def encipher(device: Device, machine: Machine, shape: list[Page], plain: list[st
                 if machine.scope == "word":
                     turn = start
                 if machine.frame == "none":
-                    if machine.mode == "plain":
-                        word_letters = next(words)
-                    else:
-                        word_letters = [next(letters) for _ in range(len(word.units))]
+                    word_letters = next(words) if machine.mode == "plain" else [next(letters) for _ in range(len(word.units))]
                     front, back = (), ()
+                elif machine.mode == "ring3":
+                    front, back = sources.ring3_frame(turn)
+                    word_letters = [next(letters) for _ in range(cut_of(word, "span")[2])]
                 else:
-                    front, back, core_length = sources.frame(machine.mode, word, previous, place, turn, rng)
-                    word_letters = [next(letters) for _ in range(core_length)]
+                    front, back, n = cut_of(sources.pick(machine.mode, word, previous, place, rng), machine.cut)
+                    word_letters = [next(letters) for _ in range(n)]
                 core = []
                 for letter in word_letters:
-                    unit, turn = write_letter(device, machine, key[letter], turn, rng, errors, unit_pool)
+                    unit, turn = write_letter(device, machine, key[letter], turn, rng, errors, sources.units, tally)
                     core.append(unit)
                 written = read_word(spell(front + tuple(core) + back))
                 if not written.units:
@@ -356,10 +477,18 @@ def encipher(device: Device, machine: Machine, shape: list[Page], plain: list[st
     return out_pages
 
 
-def write_letter(device: Device, machine: Machine, cell: int, turn: int, rng: random.Random, errors: float, unit_pool: list[str]) -> tuple[str, int]:
-    """The unit the scribe writes for a letter on `cell` at `turn`, and the turn after it."""
+def write_letter(device: Device, machine: Machine, cell: int, turn: int, rng: random.Random, errors: float, unit_pool: list[str], tally: Counter) -> tuple[str, int]:
+    """The unit the scribe writes for a letter on `cell` at `turn` (only into the inventory when he can), and the turn after it."""
     positions = device.positions_of[cell]
     position = positions[0] if machine.choice == "first" else rng.choice(positions)
+    tally["letters"] += 1
+    if not device.usable[position][turn]:
+        tally["off raw"] += 1
+        usable = [p for p in positions if device.usable[p][turn]]
+        if usable:
+            position = usable[0] if machine.choice == "first" else rng.choice(usable)
+        else:
+            tally["off left"] += 1
     roll = rng.random()
     if roll < errors / 2:
         position = rng.randrange(len(device.cell_of))
@@ -369,7 +498,7 @@ def write_letter(device: Device, machine: Machine, cell: int, turn: int, rng: ra
     return unit, next_turn(device, machine, position, turn)
 
 
-def next_turn(device: Device, machine: Machine, position: int, turn: int) -> int:
+def next_turn(device: Device, machine, position: int, turn: int) -> int:
     if machine.rule == "step":
         return (turn + machine.k) % CLICKS
     if machine.rule == "beak+":
@@ -377,6 +506,91 @@ def next_turn(device: Device, machine: Machine, position: int, turn: int) -> int
     if machine.rule == "beak-":
         return (machine.k - device.clicks[position]) % CLICKS
     raise ValueError(machine.rule)
+
+
+def cut_of(word: Word, cut: str) -> tuple[Units, Units, int]:
+    """The front frame, the back frame and the number of letters of a word under a cut of the core (see Frame)."""
+    units = word.units
+    if cut == "span":
+        return units[:word.core_start], units[word.core_end:], word.core_end - word.core_start
+    if cut == "counter":
+        core = units[word.core_start:word.core_end]
+        if not any(u in GALLOWS for u in core):
+            return units, (), 0
+        return units[:word.core_start], units[word.core_end:], 1
+    if word.bearer is not None:
+        lo, hi = word.bearer
+        if cut == "one":
+            return units[:lo], units[hi:], 1
+        if cut == "oneafter":
+            return (units[:hi], units[hi + 1:], 1) if hi < len(units) else (units, (), 0)
+        raise ValueError(cut)
+    if word.first_e is not None:
+        return units[:word.first_e], units[word.first_e + 1:], 1
+    return units, (), 0
+
+
+def encipher_counter(device: Device, machine: CounterMachine, shape: list[Page], plain: list[str], sources: FrameSources, rng: random.Random, errors: float = ERRORS) -> list[Page]:
+    """A text written by the counter machine: per word with a gallows in its core one letter as gallows + a run of e (see Counter)."""
+    key = random_key(device, plain, rng)
+    letters = letter_stream(plain, rng)
+    start = rng.randrange(CLICKS)
+    out_pages = []
+    for page in shape:
+        turn = start
+        count = 0
+        out_lines = []
+        for line in page.lines:
+            if machine.scope == "line":
+                turn = start
+                count = 0
+            previous = LINE
+            written_line = []
+            for place, word in enumerate(line):
+                if machine.scope == "word":
+                    turn = start
+                    count = 0
+                if machine.frame == "none":
+                    front, back, n = (), (), 1
+                else:
+                    front, back, n = cut_of(sources.pick(machine.frame, word, previous, place, rng), "counter")
+                core: Units = ()
+                if n:
+                    cell = key[next(letters)]
+                    positions = device.positions_of[cell]
+                    position = positions[0] if machine.choice == "first" else rng.choice(positions)
+                    gallows = device.gallows[position][turn]
+                    run = e_run(machine, turn, count, sources)
+                    roll = rng.random()
+                    if roll < errors / 2:
+                        gallows = rng.choice(sorted(GALLOWS))
+                    elif roll < errors:
+                        run = max(0, run + rng.choice((-1, 1)))
+                    core = (gallows,) + ("e",) * run if machine.eplace == "after" else ("e",) * run + (gallows,)
+                    turn = next_turn(device, machine, position, turn)
+                    count += 1
+                written = read_word(spell(front + core + back))
+                if not written.units:
+                    continue
+
+                written_line.append(written)
+                previous = written.units[-1]
+            if written_line:
+                out_lines.append(written_line)
+        out_pages.append(Page(page.name, out_lines))
+    return out_pages
+
+
+def e_run(machine: CounterMachine, turn: int, count: int, sources: FrameSources) -> int:
+    if machine.emode == "quarter":
+        return 3 - turn * 4 // CLICKS
+    if machine.emode == "mod4":
+        return turn % 4
+    if machine.emode == "cycle":
+        return COUNTER_CYCLE[count % len(COUNTER_CYCLE)]
+    if machine.emode == "ring3e":
+        return sources.ring3_es(turn)
+    raise ValueError(machine.emode)
 
 
 def random_key(device: Device, plain: list[str], rng: random.Random) -> dict[str, int]:
@@ -389,7 +603,7 @@ def random_key(device: Device, plain: list[str], rng: random.Random) -> dict[str
 
 
 def letter_stream(plain: list[str], rng: random.Random):
-    """The letters of the language's second half from a random word on, run on without spaces (the first half trains the reader's model)."""
+    """The letters of the language's second half from a random word on, run on without spaces (the first half trains a reader's model)."""
     half = len(plain) // 2
     i = half + rng.randrange(half)
     while True:
@@ -406,17 +620,15 @@ def word_stream(plain: list[str], rng: random.Random):
 
 
 def spell(units: Units) -> str:
-    """The machine's units written as the manuscript writes them, so that the same reader reads both."""
+    """
+    Units written as the manuscript writes them, the inverse of the reader's first reading (X e e with X a gallows
+    -> cXh, s e e -> sh, every other unit as it is), so that the same reader reads the machine and the book alike.
+    """
     out = []
     i = 0
     while i < len(units):
-        if i + 2 < len(units) and units[i] == "e" and units[i + 2] == "e" and units[i + 1] in GALLOWS:
-            out.append(f"c{units[i + 1]}h")
-            i += 3
-            continue
-
-        if i + 2 < len(units) and units[i] == "e" and units[i + 2] == "e" and units[i + 1] in BENCH_SIGNS:
-            out.append("sh")
+        if i + 2 < len(units) and units[i + 1] == "e" and units[i + 2] == "e" and (units[i] in GALLOWS or units[i] == "s"):
+            out.append(f"c{units[i]}h" if units[i] in GALLOWS else "sh")
             i += 3
             continue
 
@@ -427,13 +639,12 @@ def spell(units: Units) -> str:
 
 
 _WORDS: dict[str, Word] = {}
-WORD_CACHE = 50_000
 
 
 def read_word(written: str) -> Word:
     """
     A written word through the canon's reader: its first reading as units, every slot with the units its readings
-    put there, and the cut front / core / back of lamac_ramstav (in slots).
+    put there, the cut front / core / back of lamac_ramstav, the first gallows or bench and the first e (in slots).
     """
     if written not in _WORDS:
         if len(_WORDS) > WORD_CACHE:
@@ -451,9 +662,12 @@ def read_word(written: str) -> Word:
                 slots.append(frozenset(a_merged(r[j]) for r in readings))
             units.extend(a_merged(u) for u in readings[0])
         block_start.append(len(slots))
-        span = ramstav.core_span([ramstav.unit_kind(r) for r in blocks], "he", True, "erun")
+        kinds = [ramstav.unit_kind(r) for r in blocks]
+        span = ramstav.core_span(kinds, "he", True, "erun")
         lo, hi = (block_start[span[0]], block_start[span[1]]) if span else (len(slots), len(slots))
-        _WORDS[written] = Word(written, tuple(units), tuple(slots), lo, hi)
+        bearer = next(((block_start[b], block_start[b + 1]) for b, kind in enumerate(kinds) if kind in ("high", "bench")), None)
+        first_e = next((i for i, u in enumerate(units) if u == "e"), None)
+        _WORDS[written] = Word(written, tuple(units), tuple(slots), lo, hi, bearer, first_e)
     return _WORDS[written]
 
 
@@ -504,23 +718,27 @@ def top_types(words: list[Units]) -> frozenset[Units]:
     return frozenset(w for w, _ in Counter(words).most_common(TOP_TYPES))
 
 
+BLOCK_TEXT = {name: SEP + SEP.join(block) + SEP for name, block in BLOCKS.items()}
+
+
 def block_stats(read: list[Word], top: frozenset[Units]) -> dict[str, float]:
     """The block numbers of a text: rate per 1000 words and share at the block's place, top-type share, I(unit; place), H(unit | before), core types."""
     words = [w.units for w in read]
+    texts = [SEP + SEP.join(w) + SEP for w in words]
     n = len(words)
     out: dict[str, float] = {}
-    for name, block in BLOCKS.items():
+    for name, block in BLOCK_TEXT.items():
         found = 0
         at_place = 0
-        for w in words:
-            for i in range(len(w) - len(block) + 1):
-                if w[i:i + len(block)] != block:
-                    continue
+        place = BLOCK_PLACE[name]
+        for t in texts:
+            c = t.count(block)
+            if not c:
+                continue
 
-                found += 1
-                place = BLOCK_PLACE[name]
-                if (place == "first" and i == 0) or (place == "last" and i + len(block) == len(w)) or (place == "whole" and len(w) == len(block)):
-                    at_place += 1
+            found += c
+            if (place == "first" and t.startswith(block)) or (place == "last" and t.endswith(block)) or (place == "whole" and t == block):
+                at_place += 1
         out[f"{name} rate"] = 1000 * found / n if n else 0.0
         out[f"{name} at place"] = at_place / found if found else 0.0
     out["top"] = sum(1 for w in words if w in top) / n if n else 0.0
@@ -534,8 +752,9 @@ def block_stats(read: list[Word], top: frozenset[Units]) -> dict[str, float]:
 def place_information(words: list[Units]) -> float:
     joint: Counter = Counter()
     for w in words:
+        last = len(w) - 1
         for i, u in enumerate(w):
-            place = "single" if len(w) == 1 else "first" if i == 0 else "last" if i == len(w) - 1 else "inner"
+            place = "single" if last == 0 else "first" if i == 0 else "last" if i == last else "inner"
             joint[place, u] += 1
     return mutual_information(joint)
 
@@ -543,10 +762,7 @@ def place_information(words: list[Units]) -> float:
 def conditional_entropy(words: list[Units]) -> float:
     joint: Counter = Counter()
     for w in words:
-        before = "<w>"
-        for u in w:
-            joint[before, u] += 1
-            before = u
+        joint.update(zip(("<w>",) + w[:-1], w))
     total = sum(joint.values())
     left: Counter = Counter()
     for (a, _), c in joint.items():
@@ -569,13 +785,40 @@ def format_stats(stats: dict[str, float]) -> str:
     return "  ".join(parts) + f"  top50 {stats['top']:5.1%}  I {stats['I(unit;place)']:.3f}  H {stats['H(unit|before)']:.3f}  core types/k {stats['core types/k']:5.1f}"
 
 
+def show(unit: str) -> str:
+    return f"({ord(unit) - canon.PRIVATE_USE})" if len(unit) == 1 and ord(unit) >= canon.PRIVATE_USE else unit
+
+
+@dataclass
+class Book:
+    """The manuscript as the test needs it: hands, reference texts, the 50 commonest types, the inventory, the frame sources."""
+
+    hands: dict[str, list[Page]]
+    references: dict[str, list[Page]]
+    top: frozenset[Units]
+    inventory: frozenset[str]
+    off_wheel: frozenset[str]
+    sources: FrameSources
+
+    @classmethod
+    def read(cls) -> Book:
+        hands = {h: manuscript(hands=h) for h in HANDS}
+        references = {f"hand {h}": hands[h] for h in HANDS}
+        references["five pages"] = manuscript(pages=frozenset(PAGES))
+        top = top_types([w.units for h in HANDS for w in words_of(hands[h])])
+        inventory = frozenset(u for text in references.values() for w in words_of(text) for slot in w.slots for u in slot)
+        wheel_units = {a_merged(u) for ring in (1, 2, 3, 4) for u in sg.unit_stream(sg.wheel(), ring).units}
+        sources = FrameSources.of([line for h in HANDS for line in words_of_lines(hands[h])])
+        return cls(hands, references, top, inventory, frozenset(wheel_units - inventory), sources)
+
+
 @dataclass
 class FrameSources:
-    """Frames of the manuscript's words (front units, back units, core length in letters) by the chooser's key."""
+    """The manuscript's words by the chooser's key (the last unit of the word before; the place in the line) and ring 3's items."""
 
-    by_seam: dict[str, list[tuple[Units, Units, int]]]
-    by_place: dict[int, list[tuple[Units, Units, int]]]
-    ring3: list[tuple[Units, Units, float]]
+    by_seam: dict[str, list[Word]]
+    by_place: dict[int, list[Word]]
+    ring3: list[tuple[Word, float]]
     units: list[str]
 
     @classmethod
@@ -586,30 +829,34 @@ class FrameSources:
         for line in lines:
             previous = LINE
             for place, w in enumerate(line):
-                frame = (w.units[:w.core_start], w.units[w.core_end:], w.core_end - w.core_start)
-                by_seam.setdefault(previous, []).append(frame)
-                by_place.setdefault(min(place, PLACE_CAP), []).append(frame)
+                by_seam.setdefault(previous, []).append(w)
+                by_place.setdefault(min(place, PLACE_CAP), []).append(w)
                 previous = w.units[-1]
                 units.extend(w.units)
-        wheel = sg.wheel()
-        ring3 = []
-        for text, s, e in wheel.rings[3]:
-            w = read_word(text)
-            ring3.append((w.units[:w.core_start], w.units[w.core_end:], (s + (e - s) % 360 / 2) % 360))
+        ring3 = [(read_word(text), (s + (e - s) % 360 / 2) % 360) for text, s, e in sg.wheel().rings[3]]
         return cls(by_seam, by_place, ring3, units)
 
-    def frame(self, chooser: str, word: Word, previous: str, place: int, turn: int, rng: random.Random) -> tuple[Units, Units, int]:
+    def pick(self, chooser: str, word: Word, previous: str, place: int, rng: random.Random) -> Word:
+        """The manuscript word whose frame the scribe writes."""
         if chooser == "copy":
-            return word.units[:word.core_start], word.units[word.core_end:], word.core_end - word.core_start
+            return word
         if chooser == "seam":
             return rng.choice(self.by_seam.get(previous) or self.by_seam[LINE])
         if chooser == "place":
             return rng.choice(self.by_place[min(place, PLACE_CAP)])
-        if chooser == "ring3":
-            beak = (turn * CLICK) % 360
-            front, back, _ = min(self.ring3, key=lambda item: min((beak - item[2]) % 360, (item[2] - beak) % 360))
-            return front, back, word.core_end - word.core_start
         raise ValueError(chooser)
+
+    def under_beak(self, turn: int) -> Word:
+        beak = (turn * CLICK) % 360
+        return min(self.ring3, key=lambda item: arc(beak, item[1]))[0]
+
+    def ring3_frame(self, turn: int) -> tuple[Units, Units]:
+        w = self.under_beak(turn)
+        return w.units[:w.core_start], w.units[w.core_end:]
+
+    def ring3_es(self, turn: int) -> int:
+        """The e of the ring-3 item under the beak, a bench two (its first reading holds them as units)."""
+        return self.under_beak(turn).units.count("e")
 
 
 @dataclass(frozen=True)
@@ -621,9 +868,25 @@ class Machine:
     choice: str
     frame: str = "none"
     mode: str = "stream"
+    cut: str = "span"
 
     def __str__(self) -> str:
-        return f"{self.device} {self.rule} k{self.k} {self.scope} {self.choice} {self.frame}/{self.mode}"
+        return f"{self.device} {self.rule} k{self.k} {self.scope} {self.choice} {self.frame}/{self.cut}/{self.mode}"
+
+
+@dataclass(frozen=True)
+class CounterMachine:
+    device: str
+    rule: str
+    k: int
+    scope: str
+    choice: str
+    emode: str
+    eplace: str
+    frame: str
+
+    def __str__(self) -> str:
+        return f"{self.device} {self.rule} k{self.k} {self.scope} {self.choice} e:{self.emode}/{self.eplace} frame {self.frame}"
 
 
 @dataclass
@@ -634,8 +897,9 @@ class Device:
     angle: list[float]
     clicks: list[int]
     out: list[tuple[str, ...]]
+    usable: list[tuple[bool, ...]]
+    gallows: list[tuple[str, ...]]
     positions_of: list[list[int]]
-    out_units: list[str]
 
 
 @dataclass(frozen=True)
@@ -645,10 +909,12 @@ class Word:
     slots: tuple[frozenset[str], ...]
     core_start: int
     core_end: int
+    bearer: tuple[int, int] | None = None
+    first_e: int | None = None
 
     @property
     def spelled(self) -> str:
-        return "".join(u if len(u) > 1 or ord(u) < canon.PRIVATE_USE else f"({ord(u) - canon.PRIVATE_USE})" for u in self.units)
+        return "".join(show(u) for u in self.units)
 
 
 @dataclass
