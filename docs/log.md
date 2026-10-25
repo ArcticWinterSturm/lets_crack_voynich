@@ -409,3 +409,16 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - → I174 žádný verdikt se neobrátil; I99 nerozhodnuto
 - síto: M11 u ruky 2 jen značka (RemoteFox, I175); dvoufázové síto (`data/sieve_two_phase_run.txt`) nejvýš 15 ze 175 (I176 ne); zrychlení bit po bitu, C ×5,7 až ×7,9 (`data/sieve_profile*_run.txt`, I177); inverzní síto (`data/inverse_sieve_*_run.txt`) vazba slov první 0 z 16, pokrytí 10, `cover_x` 6 (I178 ne); přeživší ruky 2 (`data/hand2_survivor_read_run.txt`) nečtou, čtení zpět 0,0 u 671 z 914 slepé ke klíči (I179); dvě vady (`data/sieve_fix_impact*_run.txt`) 1 081 → 297, 1 638 → 732, 215 → 108 (I180); kontrola měření 2 (`data/sieve_pool_check_run.txt`) prošla, 16 podmínek (I181)
 - → síto měření 2 běží; přeživší po doběhnutí ověřit luštěním se zasazenou kontrolou
+
+### 25. 10. 08:29 · Zápis výsledků 24. 10. odpoledne a noci: ověření přeživších síta (verze 1 a 2), osa abecedy, audit čtení zpět, měření 3 a osa výstupu od vstupní jednotky (denní update; Claude)
+
+- ověření v1 (`data/sieve_survivor_read_run.txt`): 597 skupin, 1 163 jader (263 / 891 / 9); nečte 93 / 289 / 1, neověřitelné 170 / 602 / 8; max z ruky +2,7
+- → I183 slabé: nikdo nečte, většina neověřitelná (výplň měření 2 půlí zisk pravého stroje)
+- ověření v2 (`data/sieve_survivor_read2_run.txt`, kontrola `data/sieve_survivor_read2_check_run.txt`): 320 z 320 úloh; nečte 154 / 512 / 5, neověřitelné 109 / 379 / 4 (+248 rozhodnutých, vše „nečte“); dl − povrch nejméně +0,283, medián +0,732, 0 z 597 pod povrchem, 86 pod nejlepším strojem z poolu; kontrola planty 12 → 19 z 28, skupiny 3 → 9 ze 14, druhá latina 9 / 9, přeházená 0 / 9, náhodný kandidát 3 / 216
+- → I184 ne: žádné jádro nečte svou ruku
+- osa abecedy (`data/sieve_alphabet_*_run.txt`): 8 z 12 vstupů < 19 buněk; ztrátové planty fold 0–45 %, merge / drop 100 %; regres 0 z 29 se liší
+- → I185 platí
+- audit čtení zpět (`data/sieve_readback_audit_*_run.txt`): 480 vyříznutých jader, amb2 ≤ 0,1 0, lmcer ≤ 0,1 147 (30,6 %), navržený klíč 166 (34,6 %); řada sedmnácti 12–19 ze 40, znaky 1–4 ze 40
+- → I186 zčásti artefakt: „ne“ pro řadu sedmnácti a znaky jen pro čtenáře bez jazyka (výhrada u I180, I181)
+- měření 3 (`data/sieve_pool_check_m3_run.txt`, `data/sieve_pool_check_m3u_run.txt`): 88 variant, čtení zpět 100 %, chybný klíč padá 100 %, 15 podmínek bez M2, fold = měření 2 bit po bitu; osa `l2u` 40 variant, čtenář bez osy padá 100 %
+- → I187 kontrola prošla; `l2u3` běží (25. 10. ráno 1 496 z 4 666 úloh, 2 499 z 397 358 jader = 0,63 %, stav běhu)

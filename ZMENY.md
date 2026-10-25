@@ -6,13 +6,19 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 24. 10. 2026, 08:25.
+Stav k 25. 10. 2026, 08:30.
 
-- Ověřovač přeživších síta: hypotéza, že „neověřitelné“ (780 jader) dělají výplně v proudu čtení (klíč nemá cíl „nula“, F 0,14 až 0,5); diagnostika F 0 proti F plantu, pak oprava a přepočet 597 skupin měření 2.
-- Síto, nová osa: výstup vztažený k jednotce, kterou se vstoupilo (RemoteFox: „napiš od `aiin` dál“); stavba a kontrola pod měřením 3.
-- Síto strojů, měření 2 (prostor `l2xd`, I181): řez běží, k 07:28 hotovo 979 z 2 595 úloh; průběžně přežije ruka 1 80, ruka 2 200, ruka 3 2 jader, ruka 2 s M11 jako řezem 0 (stav běhu, ne verdikt). Po doběhnutí souhrn po rukách a ověření každého přeživšího luštěním se zasazenou kontrolou; doplněk (~21 dní) ve frontě za ním.
+- Síto měření 3 (čtenář s jazykem, I187), osa výstupu od vstupní jednotky (`l2u3`; RemoteFox: „napiš od `aiin` dál“): řez běží od 25. 10. kolem půlnoci; k ránu 1 496 z 4 666 úloh, 397 358 jader, přežije pro aspoň jednu ruku 2 499 = 0,63 % (ruka 1 997, ruka 2 1 610, ruka 3 62). Stav běhu, ne verdikt; bez souhrnu a ověření nic neplyne. Za ním abeceda merge (`l2u3merge`, nezačala), pak měření 3 nad `l2xd` (`l2xd3*`). Zbytek `l2u` (navržený klíč, drop) a `l2uo` čeká na rozhodnutí o ceně.
+- Síto měření 2, abeceda drop: 2 242 z 2 248 úloh; merge měření 2 nedojel, pokryje ho měření 3.
 - Indikátor + krok skórem s3c (hrubá síla): dojíždí za sítem; každý záznam nese vazbu slovo → slovo (`wl_*`), zatím vše `degenerate` (I163).
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
+
+## 25. 10. 2026
+
+- 08:29 · **Přeživší síta měření 2 nic nečtou: žádné z 1 163 jader nečte svou ruku, ověřovač verze 2 s prošlou kontrolou (I184).** 597 skupin: nečte 154 / 512 / 5, neověřitelné 109 / 379 / 4; žádná skupina nemá délku popisu pod vlastním trigramem textu (dl − povrch nejméně +0,283, medián +0,732). Kontrola: planty 19 z 28, druhá latina 9 z 9, přeházená 0 z 9, náhodný stroj jako kandidát 3 z 216. Verze 1 nechala většinu neověřitelnou (nečte 93 / 289 / 1, max z +2,7 = šum; I183). → `scripts/sieve_survivor_read.py`, `data/sieve_survivor_read2_run.txt`, `data/sieve_survivor_read_run.txt`, `docs/FAKTA.md` I183, I184
+- 08:29 · **Audit čtení zpět síta: víceznačnost je kola, ale řez měřil čtenáře bez jazyka; zčásti artefakt (I186).** Čtenář s trigramem písmen přečte 147 z 480 vyříznutých jader = 30,6 % (navržený klíč 34,6 %), bez jazyka 0 z 480; „ne“ pro řadu sedmnácti a vstupy ze znaků (I180, I181) platí jen pro čtenáře bez jazyka. → `scripts/sieve_readback_audit.py`, `data/sieve_readback_audit_measure_run.txt`, `docs/FAKTA.md` I186
+- 08:29 · **Osa abecedy síta: abeceda zmenšená na počet buněk čte ztrátové planty zpět (I185).** 8 z 12 vstupů má méně buněk než 19 písmen; 9 ztrátových plantů pod fold 0 až 45 % losů, pod merge a drop 100 %; fold bit po bitu jako měření 2. → `scripts/sieve_alphabet.py`, `data/sieve_alphabet_check_run.txt`, `docs/FAKTA.md` I185
+- 08:29 · **Kontrola síta měření 3 prošla, i pro osu výstupu od vstupní jednotky (I187).** 88 variant 29 plantů: čtenář s jazykem čte zpět 100 %, chybný klíč padá 100 %, 15 podmínek (bez M2); osa `l2u` 40 variant 16 plantů, čtenář bez osy padá 100 %. → `scripts/sieve_pool.py`, `scripts/sieve_lmreader.py`, `data/sieve_pool_check_m3_run.txt`, `data/sieve_pool_check_m3u_run.txt`, `docs/FAKTA.md` I187
 
 ## 24. 10. 2026
 

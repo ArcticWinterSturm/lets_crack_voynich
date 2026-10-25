@@ -98,7 +98,7 @@ Stažené závěry, ke kterým se nevrací: `docs/FAKTA.md`, oddíl N.
 
 - Kudy do slova vstupuje otevřený text.
 - Indikátor řádku + krok skórem s3c: běží ([hrubá síla](docs/rodiny/hruba_sila.md)); otočení z předchozího slova s3b nic nečte (I148). Každé čtení nese vazbu slovo → slovo (I162), zatím vše `degenerate` (I163).
-- Síto strojů v poolu nad `l2` (I168): kontrola prošla, řez čtením zpět (~4 dny) a doplněk ve frontě.
+- Síto strojů v poolu (I168): měření 2 dojelo, žádný z 1 163 přeživších nečte svou ruku (I184), ale jeho čtení zpět bylo bez jazyka (I186); měření 3 se čtenářem s jazykem a osami klíče, abecedy a výstupu od vstupní jednotky kontrolou prošlo a běží (I185, I187).
 - Krok po řadě k = 13 skrytou polohou: nuly švu a místa v řádku ho neoddělí (I146).
 - Tabulka švu v abecedě kola (I145): silné švy drží a zostří se, skupiny značek I90 12 ze 14; rozdíl mezi `-r` a `-s` stojí na přepisu. Napasovat ji na kolo.
 - Měkký solver nad kolem: naučený pohyb slabé (I156).

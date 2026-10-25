@@ -64,7 +64,7 @@ Vyškrtnuto proti textu, jak je psán; po rozdělení slitých slov drží, kde 
 
 - **Postup bez čitelného obsahu** ⊘ a **zápis se stavem** ○: viz níže.
 - **Indikátor řádku + krok** ○ (I140, I141, I159): skórem s2 slabé, se skórem s3c běží; první znak řádku nese stav pro zbytek řádku v rukou 1 a 2 slabě. **Otočení podle poslední jednotky předchozího slova na prstencích 1, 3, 4 (prevring)** ○ (I153): kontrola prošla, skóre s3c ho na rukopisu nezměří. **Řídká šifra** (program píše pod 0,4 kusů) a **homofony** ○ (I143): neprohledáno, plant s homofony těsně pod prahem.
-- **Stroj z gramatiky lidských operací** ○ (I152, I158, I168): síto strojů v poolu se všemi osami (buňka, automat čtvrtin, písař, značka nastavení) po rukách běží; patro 3 vyřadilo stroje bez `q` na začátku slova a s jiným podílem hapaxů, proto přibyly osy `q` a cizích kusů.
+- **Stroj z gramatiky lidských operací** ○ (I152, I158, I168): síto strojů v poolu se všemi osami (buňka, automat čtvrtin, písař, značka nastavení) po rukách běží; patro 3 vyřadilo stroje bez `q` na začátku slova a s jiným podílem hapaxů, proto přibyly osy `q` a cizích kusů. Přeživší měření 2 svou ruku nečtou (I184); měření 3 (čtenář s jazykem, abeceda na počet buněk, výstup od vstupní jednotky) běží (I185 až I187).
 - **Automat čtvrtin středu** ▽ (I166) a **značka nastavení** ▽ (I165): na pěti stránkách ne nebo nerozlišitelné; zůstávají osami síta.
 - **[RemoteFoxova teorie kola](remotefox_teorie.md)** ○: jako celek neměřeno; vrstvy zvlášť nevyšly (I36, F27, F29, A24), nikdo neměřil význam uvnitř archu.
 - **Přeházení slov v řádku, střed kola jako návod k přeskládání** ○ (F25, F28): u ruky 3 se pořadí od přeházeného neliší víc, než test rozliší.

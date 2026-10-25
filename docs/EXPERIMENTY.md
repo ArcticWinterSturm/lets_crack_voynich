@@ -492,7 +492,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Výsledek: kontrola prošla.** 29 zasazených strojů, 11 z nich na novém čitelném programu (méně buněk než 19 písmen: vstupy znakem, prstenec 2), 9 ztrátových (automat posouvá výstup, žádný program délky 2 tam 19 písmen zpět nepřečte) jen pro patra 2+3. Drží 16 podmínek: M1 M2 M4 M6 M7 M8 M9e M9a M11 M13 M15 M16 M21 M27h M27x M28 (proti měření 1 navíc M1, M16, M21, bez M3a, M3y, M14b). Čtení zpět × patra 2+3 nejméně 95 % u každého čitelného plantu; rozházený stroj padá (amb2 0,971); nové řidiče otočení zařazeny (dvojče bez osy padá ve 100 %); plant ruky 2 projde bez M11 aspoň tak často jako s ní.
 
-**Meze:** ztrátové planty kontrolují jen patra 2+3; síto měření 2 běží (průběžně 24. 10. 07:28: 979 z 2 595 úloh řezu, přeživší ruka 1 80, ruka 2 200, ruka 3 2, ruka 2 s M11 jako řezem 0) — to je stav běhu, ne verdikt; po doběhnutí souhrn a ověření přeživších luštěním se zasazenou kontrolou.
+**Meze:** ztrátové planty kontrolují jen patra 2+3. **Výhrada:** „ztrátové“ a „ne“ pro vstupy z řady sedmnácti a ze znaků platí jen pro čtenáře bez jazyka (amb2) a abecedu 19 písmen; čtenář s trigramem jazyka tytéž planty čte zpět ve 100 % losů (lmcer 0,008 až 0,018 proti amb2 0,124 až 0,210, [I187](#kontrola-sita-mereni-3-i187)), osa abecedy pod merge a drop taky ([I185](#osa-abecedy-sita-i185)). Řez měření 2 (fold) dojel, 2 595 z 2 595 úloh; přeživší ruka 1 263, ruka 2 891 (s M11 jen jako značkou), ruka 3 9 jader, ověření luštěním: nikdo nečte svou ruku ([I184](#overeni-prezivsich-sita-lustenim-verze-2-i184)).
 
 **Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_pool_check.json`, `data/sieve_pool_check_run.txt`, FAKTA I181.
 
@@ -505,6 +505,48 @@ Otázka RemoteFoxe (24. 10.): z jakých kusů se skládá šifrový text, sedí 
 **Meze:** jen stroje, které čtou souvislý úsek prstence, celou položku nebo jdou po řadě; Albertiho krok po písmenu ne. Psát stejnou pozici znovu je zdarma, paprsek stojí krok; položky s `sh` v prvním čtení; seriace jen řady, ne prstenců 1, 3, 4.
 
 **Soubory:** `scripts/cipher_units.py`, `data/cipher_units_run.txt`, `data/cipher_units_rs_run.txt`, FAKTA I182.
+
+### Ověření přeživších síta luštěním, verze 1 (I183)
+
+**Výsledek: slabé; žádný přeživší nečte svou ruku, většina neověřitelná.** Každý přeživší řezu měření 2 (`l2xd2`, fold; ruka 1 263, ruka 2 891 s M11 jako značkou, ruka 3 9 jader; 597 skupin čtení) rozlámán na své ruce jako v I179, se zasazenou latinou a starou češtinou téhož stroje mezi blízkými a vzdálenými náhodnými stroji. Nečte 93 / 289 / 1 jader, neověřitelné 170 / 602 / 8; nejvyšší z ruky nad nulou přes 597 skupin je +2,7, maximum šumu.
+
+**Meze:** neověřitelné hlavně tam, kde vzdálený náhodný stroj přebije zisk plantu (i při klíči 70 až 90 %): výplň měření 2 je kus náhodného písmene, půlí zisk pravého stroje a vzdálený stroj má zisk z rozsekání kusů. Nahrazeno verzí 2 (I184).
+
+**Soubory:** `scripts/sieve_survivor_read.py`, `data/sieve_survivor_read_run.txt`, `data/sieve_survivor_read_probe_run.txt`, FAKTA I183.
+
+### Ověření přeživších síta luštěním, verze 2 (I184)
+
+**Výsledek: ne; žádné jádro nečte svou ruku.** Stroje se srovnávají délkou popisu textu na jednotku (bity čtení + přeskočené jednotky) proti vlastnímu trigramu jednotek textu (povrch) a 12 vzdáleným strojům, zisk ruky proti ziskům plantů. 320 z 320 úloh, 597 skupin, 1 163 jader: nečte 154 / 512 / 5, neověřitelné 109 / 379 / 4; proti verzi 1 rozhodne o 248 jader víc, všechna jako „nečte“ (tabulka v1 → v2 na konci výpisu). Žádná z 597 skupin nemá dl pod povrchem (dl − povrch nejméně +0,283, medián +0,732); pod nejlepším strojem z poolu je 86.
+
+**Meze:** kontrola na 14 skupinách (dvě kola) prošla: planty čtené 12 → 19 z 28, rozhodnutelné skupiny 3 → 9 ze 14, druhá latina téhož stroje 9 z 9, latina s přeházenými písmeny 0 z 9, náhodný stroj z poolu jako kandidát 3 z 216; výběr skupin s klíčem ≥ 85 % je záměrně zaujatý k rozhodnutelným. U 492 neověřitelných jader je „nečte“ slabé. Přeživší jsou z měření 2 (čtenář bez jazyka, abeceda 19 písmen).
+
+**Soubory:** `scripts/sieve_survivor_read.py`, `data/sieve_survivor_read2_run.txt`, `data/sieve_survivor_read2_check_run.txt`, `data/sieve_survivor_read2_check1_run.txt`, FAKTA I184.
+
+### Osa abecedy síta (I185)
+
+Otázka RemoteFoxe (24. 10.): klíč s 19 písmeny na kole s méně buňkami vyřadí řadu sedmnácti a vstupy podle znaku z předpokladu, ne z rukopisu; historicky Alberti 20 písmen.
+
+**Výsledek: platí.** Otevřená abeceda se zmenší přesně na počet buněk vstupu: merge (pevné pořadí sloučení po Albertim) nebo drop (vynechat nejvzácnější písmena). 8 z 12 vstupů gramatiky má méně buněk než 19 (řada sedmnácti 15 až 16, znaky 10 až 17). Ztrátové planty pod fold čtou zpět v 0 až 45 % losů, pod merge a drop ve 100 %, patra 2+3 všude 100 %; plant 22 (17 buněk) čte zpět ve všech třech. Fold proti měření 2 bit po bitu.
+
+**Meze:** sloučení a pořadí vynechání doplnil agent (osa, ne pevná volba); merge vynechá 0,6 až 5,5 % písmen podle jazyka (9 jazyků), drop při 10 buňkách 17,2 až 21,6 %. Merge měření 2 nedojel celý, pokryje ho měření 3.
+
+**Soubory:** `scripts/sieve_alphabet.py`, `scripts/sieve_grammar.py`, `data/sieve_alphabet_check_run.txt`, `data/sieve_alphabet_letters_run.txt`, `data/sieve_alphabet_regress_run.txt`, FAKTA I185.
+
+### Audit čtení zpět síta (I186)
+
+**Výsledek: zčásti artefakt.** Na vzorku 480 jader, která řez měření 2 vyřízl (40 na vstup), je víceznačnost čtení zpět skoro celá z kola (kusy různých buněk vypadají stejně; amb2 ≤ 0,1 0 z 480). Řez ale měřil čtenáře bez jazyka a tři náhodné klíče: čtenář s trigramem písmen (≤ 10 % chybných písmen) přečte 147 z 480 = 30,6 %, s navrženým klíčem 34,6 %. Vstupy z řady sedmnácti čte 12 až 19 ze 40, ze znaků prstenců 1 a 3 1 až 4 ze 40.
+
+**Meze:** vzorek, ne celé síto; kontrola: 29 plantů projde, rozházený a slepý stroj padají. Z auditu vzniklo měření 3 (I187).
+
+**Soubory:** `scripts/sieve_readback_audit.py`, `data/sieve_readback_audit_sample_run.txt`, `data/sieve_readback_audit_measure_run.txt`, `data/sieve_readback_audit_measure_designed_run.txt`, `data/sieve_readback_audit_control_run.txt`, `data/sieve_readback_audit_control_designed_run.txt`, FAKTA I186.
+
+### Kontrola síta, měření 3 (I187)
+
+**Výsledek: kontrola prošla.** Čtení zpět čtenářem s jazykem (lmcer ≤ 0,10, hodnota v záznamu, práh jde dolů bez přepočtu), klíč náhodný nebo navržený a abeceda fold / merge / drop jako osy. 88 variant 29 plantů: čtení zpět ve 100 % losů, tytéž texty s chybným klíčem padají ve 100 %, rozházený a slepý stroj padají; drží 15 podmínek (bez M2, která společně s ostatními nedosáhla 95 %); fold s náhodným klíčem dá text měření 2 bit po bitu. Osa výstupu vztaženého k jednotce, kterou se vstoupilo (RemoteFox: „napiš od `aiin` dál“; prostor `l2u`): 40 variant 16 plantů, čtení zpět 100 %, čtenář bez osy (celá položka) padá ve 100 %, patra 2+3 ≥ 95 %.
+
+**Meze:** M2 vyřadil agent; směr, délka a konec položky jsou osy agenta; prostor `l2uo` (výstup na jiném prstenci) a zbytek `l2u` (navržený klíč, drop) čekají na rozhodnutí o ceně. Řez `l2u3` běží (průběžná čísla v [rodině](rodiny/sito_stroju.md)).
+
+**Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_lmreader.py`, `scripts/sieve_grammar.py`, `scripts/sieve_pool_check_m3.json`, `scripts/sieve_pool_check_m3u.json`, `data/sieve_pool_check_m3_run.txt`, `data/sieve_pool_check_m3u_run.txt`, FAKTA I187.
 
 ## 4. Mezera a oddělovače
 

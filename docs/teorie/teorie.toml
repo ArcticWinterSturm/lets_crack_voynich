@@ -309,10 +309,10 @@ id = "sito_stroju"
 text = "Síto nutných podmínek nad gramatikou strojů (vstup, pohyb, úprava, výstup, otočení) zúží prostor hrubé síly."
 kdo = "oba"
 stav = "bezi"
-verdikt = "patra 1 a 2 propustí 21,6 %; patro 3 vyřadí 150 ze 150 (`q` na začátku slova, hapaxy); čtení zpět řeže 13 z 15 přeživších pater 1 až 3; měření 1 v poolu mělo dvě vady (čtení zpět na buňkách, výplně ze slov rukopisu) a přeživší nadsazovalo (ruka 1 1 081 → 297 jen opravou čtení zpět), jeho přeživší ruky 2 ruku 2 nečtou; měření 2 kontrolou prošlo s 16 podmínkami a běží (průběžné přeživší jsou stav běhu, ne verdikt); dvoufázové síto ne, inverzní síto bez klíče kontrolou neprošlo"
-fakta = "I152, I158, I168, I173, I175, I176, I177, I178, I179, I180, I181"
+verdikt = "patra 1 a 2 propustí 21,6 %; patro 3 vyřadí 150 ze 150 (`q` na začátku slova, hapaxy); čtení zpět řeže 13 z 15 přeživších pater 1 až 3; měření 1 v poolu mělo dvě vady (čtení zpět na buňkách, výplně ze slov rukopisu) a přeživší nadsazovalo (ruka 1 1 081 → 297 jen opravou čtení zpět), jeho přeživší ruky 2 ruku 2 nečtou; měření 2 kontrolou prošlo s 16 podmínkami, řez dojel (přežije 263 / 891 / 9 jader) a žádné jádro nečte svou ruku (ověření verze 2 s prošlou kontrolou, 0 z 597 skupin pod vlastním trigramem textu); „ne“ pro řadu sedmnácti a vstupy ze znaků platí jen pro čtenáře bez jazyka (čtenář s trigramem přečte 30,6 % vyříznutých jader); měření 3 (čtenář s jazykem, osy klíče a abecedy) kontrolou prošlo s 15 podmínkami a běží (průběžné přeživší jsou stav běhu, ne verdikt); dvoufázové síto ne, inverzní síto bez klíče kontrolou neprošlo"
+fakta = "I152, I158, I168, I173, I175, I176, I177, I178, I179, I180, I181, I183, I184, I185, I186, I187"
 osa = "A, B, D, F, J"
-poznamka = "Cíl síta je jeho (22. 10.); gramatika a podmínky M1 až M28 jsou agentovy (katalog podmínek). RemoteFox: M11 u ruky 2 jen značí, neřeže (23. 10.); tři osy pohybu (autoklíč, předchozí šifrové slovo, vynechání na hranici slova; plné periodické vynechání jen pilot, 23. 10.); slepá jádra počítat jednou (23. 10.); „oprav obojí“: čtení zpět na písmenech a výplně bez hotových slov rukopisu (24. 10.); drahé části do C (24. 10.). Agent: 19 písmen jako počet buněk čtení zpět, výplň = kus kola pro náhodné písmeno, pořadí podmínek pater 2+3, dvojčata programů. Zjištění o mechanismu, ne o programech; model písaře pro patro 3 se dělá. Přeživší měření 2 se ověří luštěním se zasazenou kontrolou."
+poznamka = "Cíl síta je jeho (22. 10.); gramatika a podmínky M1 až M28 jsou agentovy (katalog podmínek). RemoteFox: M11 u ruky 2 jen značí, neřeže (23. 10.); tři osy pohybu (autoklíč, předchozí šifrové slovo, vynechání na hranici slova; plné periodické vynechání jen pilot, 23. 10.); slepá jádra počítat jednou (23. 10.); „oprav obojí“: čtení zpět na písmenech a výplně bez hotových slov rukopisu (24. 10.); drahé části do C (24. 10.). Agent: 19 písmen jako počet buněk čtení zpět, výplň = kus kola pro náhodné písmeno, pořadí podmínek pater 2+3, dvojčata programů. Zjištění o mechanismu, ne o programech; model písaře pro patro 3 se dělá. RemoteFox 24. 10. („asi to udělej“, „ok ke všemu“): čtenář s klíčem smí číst podle jazyka, hodnota lmcer do záznamu; klíč navržený / náhodný jako osa. Agent: práh lmcer 0,10, trigram písmen, navržený klíč, M2 vyřazená pod měřením 3. Předpoklad agenta (19 písmen, čtenář bez jazyka) se pod měřením 2 stal řezem."
 
 [[teorie]]
 id = "prevring"
@@ -344,7 +344,37 @@ fakta = "I178"
 osa = "A, D, H"
 poznamka = "RemoteFox 24. 10.: „počítat něco na poolu měsíce není optimální“, zkratka bez klíče s přednostní prioritou. Čtenáře (buňka = znak, skryté otočení, Viterbiho řez), vazbu slov jako skóre a `cover_x` doplnil agent. Netestované záchrany: srovnání při stejném pokrytí, token odolný proti jedné chybné buňce; pokrytí jako levné předsíto." 
 
+[[teorie]]
+id = "vystup_od_vstupu"
+text = "Písař vstoupí na kolo jednotkou, kterou najde (třeba `aiin`), a opíše od ní dál, ne celou položku od začátku."
+kdo = "oba"
+stav = "bezi"
+verdikt = "kontrola prošla (40 variant 16 plantů, čtení zpět čtenářem s jazykem 100 %, čtenář bez osy padá 100 %); řez `l2u3` běží (průběžné přeživší jsou stav běhu, ne verdikt)"
+fakta = "I187"
+osa = "A, B"
+poznamka = "RemoteFox 24. 10.: „napiš od `aiin` dál“ (schválený bod 3); směr, délka, konec položky a výstup na jiném prstenci (`l2uo`) jsou osy agenta. Zbytek `l2u` (navržený klíč, drop) a `l2uo` čeká na rozhodnutí o ceně. Rovnou zúží prostor hrubé síly."
+
+[[teorie]]
+id = "abeceda_na_bunky"
+text = "Otevřená abeceda je menší než 19 písmen, tolik, kolik má vstup buněk (Alberti 20 písmen); písař slučuje nebo vynechává písmena."
+kdo = "oba"
+stav = "bezi"
+verdikt = "osa síta: ztrátové planty pod merge a drop čtou zpět ve 100 %, fold beze změny bit po bitu; měření 3 ji nese jako osu (`l2xd3merge`, `l2xd3drop`, `l2u3merge`)"
+fakta = "I185, I187"
+osa = "C, H"
+poznamka = "RemoteFox 24. 10. schválil osu: klíč s 19 písmeny na kole s méně buňkami vyřadí řadu sedmnácti a vstupy podle znaku z předpokladu, ne z rukopisu. Konkrétní sloučení (pořadí po Albertim) a vynechání nejvzácnějších doplnil agent: osa, ne pevná volba. Merge měření 2 nedojel celý."
+
 # --- zkoušené: verdikt na prošlé kontrole a čtení podle kanonu ---
+
+[[teorie]]
+id = "stavebni_kameny"
+text = "Šifrový text se skládá z kusů, které na f57v stojí jako souvislé úseky prstence, celé položky nebo chůze po řadě."
+kdo = "RemoteFox"
+stav = "zkouseno"
+verdikt = "ne: rukopis se rozloží na kusy (ruka 2 `y`, `ol`, `qok`, `dy`, `eedy`), ale souvislá chůze po kole z −0,6 až +0,7 proti přeházeným kolům, celá slova kola pod slovy textu (z −4,1 až −6,4), pořadí řady se z přechodů nevrátí; kontroly prošly"
+fakta = "I182"
+osa = "A, B"
+poznamka = "RemoteFox 24. 10.: z jakých kusů se šifrový text skládá, sedí na kole a jaké kolo by je skládalo? MDL řez a nuly doplnil agent. Jen stroje se souvislým úsekem, celou položkou nebo chůzí po řadě, ne Albertiho krok po písmenu; prstence 1, 3, 4 seriací ne."
 
 [[teorie]]
 id = "napis_f66r_substituce"
