@@ -1,0 +1,627 @@
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+Is the frame of a word (the blocks qok-, -dy, -aiin, daiin, o...od, l...ol that repeat bound to a place in the word)
+made by a rule of the mechanism, with the wheel writing only the core (branch A), or is it content, one setting of
+the wheel per word and a fixed alphabet inside the word (branch B)?
+
+reading: corpus remotefox (his pages from the scan, ZL elsewhere), stack ('noise',), rs_hook False, draws 50 (band 20)
+
+Prediction (written before the run on the manuscript; orderings, the thresholds are what the checks give):
+  (2) frame from the mechanism, five pages and each hand: for every driver of the line (seam, piece and word
+      before, index of the word, index of the line, paragraph start) the manuscript lies between B and A-ext at
+      phi 0.25 of the same driver, above its null for the seam drivers (the seam is known, I90, I119: 0.17 bit of
+      5.85 for the frame) and nowhere near A-ext at phi 1. Seam drivers explain the most (a few % of the start),
+      the index of the word less, the index of the line nearly nothing. Length explains a lot in every text,
+      languages included (it is not the mechanism). So: A no for the drivers measured, at a frame by rule in 25 %
+      of the words or more.
+  (1) MI start <-> end: the manuscript above B, in or above the band of languages (I118: 2.29 bits against 0.97
+      in its null) and above the Latin point; below A-int (the end is not fixed by the core). The pieces
+      definition and the units definitions give the same order.
+  Pages one by one are under the resolution (104 to 373 words); the checks at the size of the pages say so.
+
+==============================================================================================================
+CHECKS: machines of f57v with a known frame (shape of hand 2 / of the five pages)
+  frame inventory of the machines (hand 2's cut, n >= 2): starts qok o ol l y eed qoke qot eee s ee r;  ends y eedy dy aiin ain or ol ar keey eeedy eey keedy
+  B [hand 2]                                   MI s-e pieces 0.113(+81.6)  units1 0.021(+42.2)  units2 0.134(+101.1)
+                                               by seam unit: pieces start 0.011(+1.8)  pieces end -0.002(-0.3)  units1 start 0.004(+1.1)  units1 end -0.001(-0.3)  units2 start 0.002(+0.4)  units2 end 0.009(+1.8)
+  A-int [hand 2]                               MI s-e pieces 0.262(+183.8)  units1 0.050(+44.5)  units2 0.064(+51.3)
+                                               by seam unit: pieces start 0.009(+3.2)  pieces end 0.007(+1.8)  units1 start -0.001(-0.4)  units1 end -0.008(-1.3)  units2 start 0.002(+0.7)  units2 end 0.004(+1.2)
+  A-ext seam unit phi 1 [hand 2]               MI s-e pieces 0.016(+8.3)  units1 0.001(+1.9)  units2 0.023(+17.0)
+                                               by seam unit: pieces start 0.344(+69.6)  pieces end 0.017(+4.5)  units1 start 0.845(+165.4)  units1 end -0.003(-0.7)  units2 start 0.584(+101.4)  units2 end 0.016(+3.7)
+  A-ext seam unit phi 0.5 [hand 2]             MI s-e pieces -0.000(-0.2)  units1 0.000(+0.5)  units2 0.010(+5.7)
+                                               by seam unit: pieces start 0.118(+26.0)  pieces end 0.007(+1.8)  units1 start 0.172(+59.0)  units1 end 0.004(+1.1)  units2 start 0.133(+20.3)  units2 end 0.006(+1.2)
+  A-ext seam unit phi 0.25 [hand 2]            MI s-e pieces -0.012(-5.5)  units1 -0.001(-1.6)  units2 0.011(+9.5)
+                                               by seam unit: pieces start 0.033(+6.4)  pieces end 0.006(+1.5)  units1 start 0.027(+10.6)  units1 end 0.004(+1.1)  units2 start 0.019(+5.3)  units2 end 0.004(+0.8)
+  A-ext seam piece phi 1 [hand 2]              MI s-e pieces -0.006(-3.0)  units1 0.000(+0.2)  units2 0.013(+8.4)
+                                               by seam piece: pieces start 0.468(+76.4)  pieces end 0.003(+0.5)  units1 start 0.742(+201.6)  units1 end -0.009(-1.7)  units2 start 0.480(+89.3)  units2 end 0.005(+0.9)
+  A-ext seam piece phi 0.5 [hand 2]            MI s-e pieces -0.005(-3.1)  units1 0.001(+1.0)  units2 0.016(+10.0)
+                                               by seam piece: pieces start 0.123(+23.8)  pieces end 0.004(+0.9)  units1 start 0.175(+49.9)  units1 end -0.011(-2.0)  units2 start 0.118(+20.9)  units2 end 0.006(+0.8)
+  A-ext seam piece phi 0.25 [hand 2]           MI s-e pieces -0.005(-3.2)  units1 -0.000(-0.1)  units2 0.010(+6.5)
+                                               by seam piece: pieces start 0.040(+9.6)  pieces end -0.002(-0.3)  units1 start 0.047(+12.2)  units1 end 0.006(+1.2)  units2 start 0.028(+4.3)  units2 end 0.001(+0.1)
+  A-ext prev first phi 1 [hand 2]              MI s-e pieces -0.008(-4.4)  units1 0.001(+1.3)  units2 0.005(+2.0)
+                                               by prev first: pieces start 0.001(+0.2)  pieces end 0.414(+91.3)  units1 start -0.005(-1.1)  units1 end 0.701(+101.8)  units2 start -0.001(-0.2)  units2 end 0.584(+81.9)
+  A-ext prev first phi 0.5 [hand 2]            MI s-e pieces -0.008(-4.3)  units1 0.000(+0.8)  units2 0.011(+6.1)
+                                               by prev first: pieces start 0.002(+0.4)  pieces end 0.142(+26.7)  units1 start -0.002(-0.6)  units1 end 0.180(+34.0)  units2 start -0.004(-0.8)  units2 end 0.120(+21.6)
+  A-ext prev first phi 0.25 [hand 2]           MI s-e pieces -0.005(-2.2)  units1 -0.000(-0.1)  units2 0.008(+5.4)
+                                               by prev first: pieces start 0.016(+3.5)  pieces end 0.051(+9.0)  units1 start 0.001(+0.1)  units1 end 0.024(+3.8)  units2 start 0.002(+0.3)  units2 end 0.027(+4.5)
+  A-ext prev word phi 1 [hand 2]               MI s-e pieces -0.002(-1.3)  units1 0.001(+1.2)  units2 0.014(+10.2)
+                                               by prev word: pieces start 0.075(+24.3)  pieces end 0.005(+1.8)  units1 start 0.156(+82.8)  units1 end 0.000(+0.2)  units2 start 0.088(+30.9)  units2 end -0.001(-0.2)
+  A-ext prev word phi 0.5 [hand 2]             MI s-e pieces -0.003(-2.3)  units1 -0.001(-1.6)  units2 0.011(+7.1)
+                                               by prev word: pieces start 0.018(+5.3)  pieces end 0.001(+0.4)  units1 start 0.026(+10.4)  units1 end 0.000(+0.0)  units2 start 0.015(+5.1)  units2 end -0.004(-1.5)
+  A-ext prev word phi 0.25 [hand 2]            MI s-e pieces -0.005(-2.8)  units1 0.000(+0.3)  units2 0.010(+6.5)
+                                               by prev word: pieces start 0.002(+0.6)  pieces end 0.004(+1.6)  units1 start 0.006(+2.6)  units1 end -0.001(-0.6)  units2 start 0.001(+0.4)  units2 end 0.002(+0.8)
+  A-ext word index phi 1 [hand 2]              MI s-e pieces 0.115(+69.0)  units1 0.116(+76.1)  units2 0.062(+20.3)
+                                               by word index: pieces start 0.235(+46.3)  pieces end 0.306(+56.1)  units1 start 0.789(+180.6)  units1 end 0.668(+63.3)  units2 start 0.600(+93.7)  units2 end 0.446(+39.1)
+  A-ext word index phi 0.5 [hand 2]            MI s-e pieces 0.097(+53.0)  units1 0.065(+84.2)  units2 0.120(+84.3)
+                                               by word index: pieces start 0.109(+16.5)  pieces end 0.103(+23.3)  units1 start 0.162(+64.6)  units1 end 0.085(+17.9)  units2 start 0.127(+29.1)  units2 end 0.101(+18.0)
+  A-ext word index phi 0.25 [hand 2]           MI s-e pieces 0.045(+25.8)  units1 0.070(+110.7)  units2 0.053(+31.6)
+                                               by word index: pieces start 0.064(+11.5)  pieces end 0.045(+8.6)  units1 start 0.079(+29.9)  units1 end 0.068(+16.9)  units2 start 0.053(+11.1)  units2 end 0.034(+8.1)
+  A-ext line index phi 1 [hand 2]              MI s-e pieces 0.147(+88.9)  units1 0.430(+341.6)  units2 0.118(+105.3)
+                                               by line index: pieces start 0.092(+13.6)  pieces end 0.182(+28.1)  units1 start 0.563(+18.5)  units1 end 0.668(+32.9)  units2 start 0.108(+15.7)  units2 end 0.180(+35.0)
+  A-ext line index phi 0.5 [hand 2]            MI s-e pieces 0.084(+51.9)  units1 0.081(+104.8)  units2 0.113(+59.1)
+                                               by line index: pieces start 0.039(+7.7)  pieces end 0.056(+14.7)  units1 start 0.076(+28.0)  units1 end 0.069(+17.7)  units2 start 0.056(+10.3)  units2 end 0.027(+5.8)
+  A-ext line index phi 0.25 [hand 2]           MI s-e pieces 0.038(+19.4)  units1 0.023(+32.1)  units2 0.039(+25.5)
+                                               by line index: pieces start 0.020(+4.2)  pieces end 0.012(+3.1)  units1 start 0.026(+14.2)  units1 end -0.000(-0.1)  units2 start 0.022(+4.1)  units2 end -0.001(-0.3)
+  A-ext paragraph phi 1 [hand 2]               MI s-e pieces 0.108(+76.2)  units1 0.200(+65.6)  units2 0.241(+36.3)
+                                               by paragraph: pieces start 0.067(+22.2)  pieces end 0.129(+31.8)  units1 start 0.260(+15.1)  units1 end 0.604(+78.6)  units2 start 0.212(+18.1)  units2 end 0.124(+51.6)
+  A-ext paragraph phi 0.5 [hand 2]             MI s-e pieces 0.090(+63.7)  units1 0.033(+36.1)  units2 0.061(+27.1)
+                                               by paragraph: pieces start 0.021(+6.1)  pieces end 0.034(+9.5)  units1 start 0.056(+29.9)  units1 end 0.015(+4.0)  units2 start 0.045(+9.2)  units2 end 0.015(+3.3)
+  A-ext paragraph phi 0.25 [hand 2]            MI s-e pieces 0.069(+34.4)  units1 0.175(+244.8)  units2 0.089(+73.5)
+                                               by paragraph: pieces start 0.025(+6.2)  pieces end 0.013(+3.9)  units1 start 0.019(+11.0)  units1 end 0.020(+7.2)  units2 start 0.013(+4.5)  units2 end 0.012(+4.6)
+  B [five pages]                               MI s-e pieces 0.061(+21.2)  units1 0.033(+9.1)  units2 0.079(+20.8)
+                                               by seam unit: pieces start 0.007(+0.5)  pieces end -0.021(-1.3)  units1 start -0.011(-0.6)  units1 end -0.017(-1.0)  units2 start -0.009(-0.5)  units2 end -0.023(-1.5)
+    f66r    285 words  MI s-e units2 0.025(+5.5)  by seam unit: units1 start 0.011(+0.3)  units2 end 0.005(+0.3)
+    f49v    132 words  MI s-e units2 0.027(+3.7)  by seam unit: units1 start 0.031(+0.8)  units2 end -0.038(-1.4)
+    f58r    373 words  MI s-e units2 0.032(+5.2)  by seam unit: units1 start -0.034(-1.1)  units2 end -0.010(-0.5)
+    f85r1   343 words  MI s-e units2 0.037(+6.6)  by seam unit: units1 start -0.036(-1.3)  units2 end -0.046(-2.6)
+    f85r2   104 words  MI s-e units2 0.014(+2.0)  by seam unit: units1 start 0.005(+0.1)  units2 end -0.003(-0.1)
+  A-int [five pages]                           MI s-e pieces 0.217(+44.6)  units1 0.061(+15.7)  units2 0.175(+29.5)
+                                               by seam unit: pieces start -0.010(-0.7)  pieces end 0.001(+0.1)  units1 start -0.002(-0.3)  units1 end 0.024(+2.0)  units2 start -0.007(-0.7)  units2 end 0.018(+1.2)
+    f66r    285 words  MI s-e units2 0.183(+11.1)  by seam unit: units1 start 0.024(+0.8)  units2 end 0.004(+0.1)
+    f49v    132 words  MI s-e units2 0.129(+5.4)  by seam unit: units1 start 0.043(+1.1)  units2 end -0.019(-0.5)
+    f58r    373 words  MI s-e units2 0.169(+14.3)  by seam unit: units1 start -0.027(-1.5)  units2 end 0.019(+0.8)
+    f85r1   343 words  MI s-e units2 0.163(+11.7)  by seam unit: units1 start 0.013(+0.4)  units2 end -0.004(-0.1)
+    f85r2   104 words  MI s-e units2 0.115(+4.3)  by seam unit: units1 start -0.040(-0.7)  units2 end 0.014(+0.4)
+  A-ext seam unit phi 1 [five pages]           MI s-e pieces -0.006(-1.1)  units1 -0.001(-0.2)  units2 -0.003(-0.4)
+                                               by seam unit: pieces start 0.518(+34.0)  pieces end -0.004(-0.3)  units1 start 0.734(+63.8)  units1 end 0.013(+0.8)  units2 start 0.581(+33.6)  units2 end -0.026(-1.7)
+    f66r    285 words  MI s-e units2 -0.006(-0.3)  by seam unit: units1 start 0.660(+19.2)  units2 end -0.036(-1.2)
+    f49v    132 words  MI s-e units2 0.035(+1.1)  by seam unit: units1 start 0.643(+13.3)  units2 end -0.011(-0.4)
+    f58r    373 words  MI s-e units2 0.015(+0.8)  by seam unit: units1 start 0.696(+22.7)  units2 end 0.009(+0.3)
+    f85r1   343 words  MI s-e units2 -0.027(-1.3)  by seam unit: units1 start 0.950(+24.4)  units2 end -0.005(-0.2)
+    f85r2   104 words  MI s-e units2 0.011(+0.3)  by seam unit: units1 start 0.880(+13.6)  units2 end 0.003(+0.1)
+  A-ext seam unit phi 0.5 [five pages]         MI s-e pieces -0.001(-0.2)  units1 -0.004(-1.1)  units2 0.002(+0.3)
+                                               by seam unit: pieces start 0.148(+11.3)  pieces end 0.012(+0.9)  units1 start 0.163(+12.2)  units1 end -0.004(-0.3)  units2 start 0.137(+8.1)  units2 end -0.010(-0.6)
+  A-ext seam unit phi 0.25 [five pages]        MI s-e pieces -0.000(-0.1)  units1 -0.000(-0.1)  units2 0.019(+2.7)
+                                               by seam unit: pieces start 0.016(+1.4)  pieces end -0.013(-1.0)  units1 start 0.020(+2.1)  units1 end -0.002(-0.2)  units2 start 0.005(+0.3)  units2 end -0.027(-1.5)
+  A-ext seam piece phi 1 [five pages]          MI s-e pieces -0.002(-0.4)  units1 0.003(+0.8)  units2 0.006(+0.9)
+                                               by seam piece: pieces start 0.608(+42.5)  pieces end -0.009(-0.6)  units1 start 0.753(+52.2)  units1 end 0.009(+0.6)  units2 start 0.553(+38.9)  units2 end 0.006(+0.4)
+  A-ext seam piece phi 0.5 [five pages]        MI s-e pieces 0.000(+0.1)  units1 -0.004(-1.0)  units2 0.009(+1.0)
+                                               by seam piece: pieces start 0.172(+12.2)  pieces end 0.016(+1.0)  units1 start 0.161(+11.3)  units1 end 0.012(+0.5)  units2 start 0.089(+6.4)  units2 end 0.010(+0.7)
+  A-ext seam piece phi 0.25 [five pages]       MI s-e pieces -0.002(-0.5)  units1 -0.003(-0.7)  units2 -0.014(-2.2)
+                                               by seam piece: pieces start 0.079(+6.2)  pieces end -0.039(-2.8)  units1 start 0.051(+4.4)  units1 end -0.035(-2.0)  units2 start 0.081(+5.5)  units2 end -0.024(-1.6)
+  A-ext prev first phi 1 [five pages]          MI s-e pieces 0.002(+0.4)  units1 0.004(+1.5)  units2 0.010(+1.4)
+                                               by prev first: pieces start -0.012(-0.8)  pieces end 0.573(+35.7)  units1 start 0.007(+0.5)  units1 end 0.804(+50.5)  units2 start 0.003(+0.2)  units2 end 0.537(+39.2)
+  A-ext prev first phi 0.5 [five pages]        MI s-e pieces 0.003(+0.6)  units1 -0.000(-0.0)  units2 0.000(+0.0)
+                                               by prev first: pieces start 0.006(+0.4)  pieces end 0.149(+10.3)  units1 start 0.001(+0.1)  units1 end 0.196(+14.2)  units2 start -0.002(-0.2)  units2 end 0.112(+8.7)
+  A-ext prev first phi 0.25 [five pages]       MI s-e pieces -0.001(-0.2)  units1 -0.002(-0.6)  units2 0.010(+1.3)
+                                               by prev first: pieces start 0.026(+1.9)  pieces end 0.040(+2.9)  units1 start 0.006(+0.4)  units1 end 0.053(+2.7)  units2 start 0.025(+1.7)  units2 end 0.053(+3.6)
+  A-ext prev word phi 1 [five pages]           MI s-e pieces 0.004(+0.9)  units1 0.001(+0.3)  units2 -0.000(-0.0)
+                                               by prev word: pieces start 0.071(+9.7)  pieces end -0.004(-0.7)  units1 start 0.105(+21.3)  units1 end 0.013(+1.5)  units2 start 0.094(+8.5)  units2 end 0.011(+1.1)
+  A-ext prev word phi 0.5 [five pages]         MI s-e pieces 0.005(+1.1)  units1 0.001(+0.4)  units2 0.005(+0.8)
+                                               by prev word: pieces start 0.027(+3.1)  pieces end -0.007(-1.0)  units1 start 0.012(+2.0)  units1 end -0.024(-3.1)  units2 start -0.007(-0.6)  units2 end -0.005(-0.4)
+  A-ext prev word phi 0.25 [five pages]        MI s-e pieces 0.006(+1.5)  units1 0.008(+2.2)  units2 0.025(+3.5)
+                                               by prev word: pieces start -0.006(-0.7)  pieces end 0.000(+0.1)  units1 start 0.008(+1.5)  units1 end 0.000(+0.0)  units2 start -0.007(-0.7)  units2 end -0.003(-0.3)
+  A-ext word index phi 1 [five pages]          MI s-e pieces 0.556(+115.5)  units1 0.533(+136.5)  units2 0.282(+43.4)
+                                               by word index: pieces start 0.627(+42.7)  pieces end 0.785(+47.6)  units1 start 0.834(+73.9)  units1 end 0.852(+46.5)  units2 start 0.585(+32.0)  units2 end 0.581(+36.2)
+  A-ext word index phi 0.5 [five pages]        MI s-e pieces 0.125(+24.9)  units1 0.068(+13.2)  units2 0.038(+6.4)
+                                               by word index: pieces start 0.128(+9.5)  pieces end 0.083(+6.0)  units1 start 0.109(+9.1)  units1 end 0.045(+2.1)  units2 start 0.154(+9.5)  units2 end 0.031(+1.9)
+  A-ext word index phi 0.25 [five pages]       MI s-e pieces 0.054(+10.9)  units1 0.067(+20.5)  units2 0.055(+7.5)
+                                               by word index: pieces start 0.022(+1.8)  pieces end 0.047(+3.7)  units1 start 0.034(+2.4)  units1 end 0.073(+4.6)  units2 start 0.063(+4.1)  units2 end 0.023(+1.4)
+  A-ext line index phi 1 [five pages]          MI s-e pieces 0.130(+26.3)  units1 0.365(+30.1)  units2 0.315(+21.1)
+                                               by line index: pieces start 0.135(+8.5)  pieces end 0.205(+11.9)  units1 start 0.638(+8.2)  units1 end 0.405(+4.8)  units2 start 0.512(+7.7)  units2 end 0.394(+6.2)
+  A-ext line index phi 0.5 [five pages]        MI s-e pieces 0.131(+22.1)  units1 0.150(+36.7)  units2 0.111(+14.5)
+                                               by line index: pieces start 0.070(+4.6)  pieces end 0.072(+5.2)  units1 start 0.090(+6.0)  units1 end 0.093(+5.2)  units2 start 0.028(+1.6)  units2 end 0.048(+4.1)
+  A-ext line index phi 0.25 [five pages]       MI s-e pieces 0.054(+11.3)  units1 0.032(+7.7)  units2 0.019(+2.2)
+                                               by line index: pieces start 0.021(+2.0)  pieces end 0.013(+1.3)  units1 start 0.046(+4.4)  units1 end -0.012(-1.0)  units2 start 0.011(+0.9)  units2 end 0.005(+0.3)
+  A-ext paragraph phi 1 [five pages]           MI s-e pieces 0.184(+29.0)  units1 0.250(+21.9)  units2 0.137(+33.2)
+                                               by paragraph: pieces start 0.145(+11.2)  pieces end 0.222(+14.8)  units1 start 0.241(+7.7)  units1 end 0.641(+21.6)  units2 start 0.152(+11.9)  units2 end 0.191(+13.8)
+  A-ext paragraph phi 0.5 [five pages]         MI s-e pieces 0.155(+27.2)  units1 0.082(+16.8)  units2 0.114(+11.4)
+                                               by paragraph: pieces start 0.068(+6.8)  pieces end 0.077(+8.3)  units1 start 0.093(+11.7)  units1 end 0.023(+1.5)  units2 start 0.038(+3.0)  units2 end -0.001(-0.1)
+  A-ext paragraph phi 0.25 [five pages]        MI s-e pieces 0.046(+7.9)  units1 0.013(+3.1)  units2 0.029(+3.8)
+                                               by paragraph: pieces start 0.022(+1.7)  pieces end 0.013(+1.4)  units1 start 0.011(+1.6)  units1 end -0.047(-3.2)  units2 start 0.001(+0.1)  units2 end 0.003(+0.3)
+
+##### did the checks pass?
+  A-ext phi 1 [hand 2]: seam unit pass (z +165.4);  seam piece pass (z +201.6);  prev first pass (z +101.8);  prev word pass (z +82.8);  word index pass (z +180.6);  line index pass (z +35.0);  paragraph pass (z +78.6)
+  B [hand 2]: pass (highest driver z +2.8, units2 start seam piece)
+  A-int [hand 2]: pass (units1 start-core 0.492 vs B 0.191;  units1 core-end 0.407 vs B 0.196;  units2 start-core 0.363 vs B 0.073;  units2 core-end 0.303 vs B 0.108)
+  A-ext phi 1 [five pages]: seam unit pass (z +63.8);  seam piece pass (z +52.2);  prev first pass (z +50.5);  prev word pass (z +21.3);  word index pass (z +73.9);  line index pass (z +11.9);  paragraph pass (z +21.6)
+  B [five pages]: pass (highest driver z +1.1, units2 start seam piece)
+  A-int [five pages]: pass (units1 start-core 0.404 vs B 0.045;  units1 core-end 0.360 vs B 0.048;  units2 start-core 0.228 vs B 0.054;  units2 core-end 0.155 vs B 0.055)
+
+==============================================================================================================
+MANUSCRIPT
+
+##### five pages: 1237 words, 156 lines, 5 pages
+  MI pieces  start-end 0.070(+12.4);  start-core 0.079(+8.7);  core-end 0.093(+11.3)
+  MI units1  start-end 0.084(+24.9);  start-core 0.257(+38.4);  core-end 0.168(+23.9)
+  MI units2  start-end 0.115(+20.7);  start-core 0.094(+12.4);  core-end 0.150(+21.1)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.069(+3.8)     0.039(+2.6)     0.071(+4.4)     0.016(+1.0)     0.076(+6.1)    -0.004(-0.2)
+  seam piece         0.059(+3.5)     0.034(+2.4)     0.098(+5.1)     0.025(+1.2)     0.070(+5.9)     0.006(+0.4)
+  prev first         0.030(+2.1)     0.016(+1.1)     0.061(+3.8)     0.021(+1.3)     0.018(+1.4)     0.011(+0.8)
+  prev word          0.016(+1.4)    -0.003(-0.2)     0.052(+4.8)    -0.011(-1.0)     0.031(+2.4)     0.003(+0.2)
+  word index         0.017(+0.9)     0.013(+0.7)     0.010(+0.7)     0.008(+0.5)     0.038(+3.1)     0.034(+2.6)
+  line index         0.004(+0.4)     0.005(+0.4)     0.014(+1.4)    -0.003(-0.2)    -0.000(-0.0)    -0.012(-1.0)
+  paragraph          0.039(+3.6)     0.020(+1.9)     0.034(+3.4)     0.015(+1.7)     0.056(+5.8)     0.004(+0.4)
+  length            0.297(+15.0)    0.309(+19.4)    0.155(+10.6)    0.193(+13.1)    0.227(+14.5)    0.348(+18.8)
+  seam x index       0.076(+5.1)     0.038(+2.5)     0.080(+4.4)     0.060(+3.3)     0.060(+4.1)     0.027(+1.9)
+
+##### five pages, half 1: 521 words, 80 lines, 3 pages
+  MI pieces  start-end 0.078(+8.5);  start-core 0.067(+5.6);  core-end 0.104(+6.1)
+  MI units1  start-end 0.057(+6.9);  start-core 0.225(+17.9);  core-end 0.134(+9.7)
+  MI units2  start-end 0.099(+9.9);  start-core 0.088(+7.2);  core-end 0.114(+10.6)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.070(+3.1)     0.077(+3.5)     0.082(+2.8)     0.058(+2.3)     0.061(+2.5)     0.048(+2.1)
+  seam piece         0.030(+1.6)     0.045(+2.8)     0.052(+2.0)     0.084(+3.5)     0.025(+1.4)     0.050(+3.1)
+  prev first         0.048(+3.1)     0.032(+1.6)     0.068(+3.3)     0.050(+1.9)     0.057(+3.4)     0.024(+1.4)
+  prev word          0.027(+1.2)     0.015(+0.8)     0.033(+1.7)     0.023(+1.4)    -0.004(-0.1)     0.038(+1.4)
+  word index         0.033(+1.5)     0.051(+2.5)     0.054(+2.5)     0.027(+0.9)     0.054(+2.3)     0.040(+1.9)
+  line index        -0.003(-0.1)     0.030(+1.4)    -0.007(-0.4)     0.035(+1.7)    -0.004(-0.2)     0.053(+2.0)
+  paragraph          0.019(+1.2)     0.008(+0.5)     0.035(+2.0)     0.003(+0.2)     0.019(+1.2)    -0.011(-0.5)
+  length             0.239(+9.6)    0.257(+11.7)     0.103(+4.3)     0.148(+5.6)     0.201(+8.6)    0.314(+14.5)
+  seam x index       0.047(+3.0)     0.051(+2.7)     0.040(+1.7)     0.038(+1.7)     0.050(+2.8)     0.035(+1.9)
+
+##### five pages, half 2: 716 words, 76 lines, 2 pages
+  MI pieces  start-end 0.034(+4.1);  start-core 0.076(+7.1);  core-end 0.052(+4.3)
+  MI units1  start-end 0.094(+14.7);  start-core 0.200(+21.6);  core-end 0.130(+15.0)
+  MI units2  start-end 0.096(+11.5);  start-core 0.058(+5.5);  core-end 0.157(+20.5)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.055(+3.0)     0.007(+0.4)     0.101(+5.6)    -0.002(-0.1)     0.068(+4.5)    -0.004(-0.2)
+  seam piece         0.067(+4.4)     0.001(+0.1)     0.133(+6.0)     0.020(+1.0)     0.054(+3.7)    -0.029(-1.5)
+  prev first         0.056(+4.1)    -0.001(-0.1)     0.088(+4.7)     0.009(+0.4)     0.012(+0.8)     0.006(+0.3)
+  prev word          0.014(+0.9)    -0.021(-1.1)     0.063(+3.9)    -0.002(-0.1)     0.033(+2.1)     0.004(+0.2)
+  word index        -0.005(-0.2)    -0.030(-1.9)     0.012(+0.6)     0.018(+1.0)    -0.012(-0.7)     0.043(+2.0)
+  line index        -0.021(-1.3)    -0.014(-0.9)    -0.015(-1.3)    -0.028(-2.8)    -0.016(-1.0)    -0.022(-1.4)
+  paragraph          0.019(+1.3)     0.007(+0.5)     0.055(+3.2)    -0.011(-0.5)     0.069(+4.2)     0.012(+0.9)
+  length            0.283(+17.4)    0.305(+15.2)     0.152(+7.7)    0.233(+10.1)    0.221(+13.1)    0.371(+17.4)
+  seam x index       0.070(+3.7)     0.010(+0.6)     0.084(+3.8)     0.012(+0.6)     0.034(+2.2)     0.012(+0.7)
+
+##### hand 1: 10240 words, 1476 lines, 112 pages
+  MI pieces  start-end 0.132(+66.3);  start-core 0.092(+15.6);  core-end 0.068(+11.5)
+  MI units1  start-end 0.070(+111.6);  start-core 0.380(+219.9);  core-end 0.294(+161.1)
+  MI units2  start-end 0.197(+145.9);  start-core 0.174(+86.6);  core-end 0.224(+114.4)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.048(+8.9)     0.038(+6.9)    0.047(+15.7)     0.014(+4.3)    0.063(+15.2)     0.011(+2.8)
+  seam piece        0.048(+11.1)     0.035(+7.1)    0.057(+12.5)     0.020(+3.9)    0.068(+11.1)     0.018(+3.4)
+  prev first         0.038(+7.9)     0.024(+5.1)     0.043(+8.6)     0.012(+2.1)     0.052(+9.8)     0.010(+1.8)
+  prev word          0.033(+9.6)     0.025(+8.0)    0.038(+12.4)     0.010(+2.4)    0.044(+11.0)     0.012(+2.6)
+  word index         0.033(+6.7)     0.026(+4.8)     0.016(+5.8)     0.017(+5.6)     0.031(+6.8)     0.016(+4.0)
+  line index         0.006(+1.2)     0.006(+1.2)     0.002(+0.7)     0.002(+0.5)    -0.000(-0.0)     0.001(+0.2)
+  paragraph          0.016(+4.3)     0.005(+1.5)     0.018(+9.9)     0.001(+0.6)     0.021(+8.6)    -0.001(-0.5)
+  length            0.315(+61.6)    0.322(+52.3)    0.125(+55.2)    0.169(+56.8)    0.230(+53.0)    0.332(+54.9)
+  seam x index       0.061(+9.6)     0.037(+6.3)    0.053(+11.2)     0.024(+5.8)    0.079(+15.1)     0.017(+3.1)
+
+##### hand 1, half 1: 5306 words, 752 lines, 56 pages
+  MI pieces  start-end 0.108(+34.8);  start-core 0.071(+9.6);  core-end 0.052(+6.6)
+  MI units1  start-end 0.066(+64.3);  start-core 0.360(+134.7);  core-end 0.262(+81.0)
+  MI units2  start-end 0.183(+89.2);  start-core 0.162(+53.8);  core-end 0.214(+71.8)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.040(+4.8)     0.033(+4.1)    0.044(+11.4)     0.017(+3.2)     0.061(+8.2)     0.002(+0.4)
+  seam piece         0.034(+4.9)     0.037(+5.8)    0.064(+10.4)     0.017(+2.2)     0.055(+7.2)     0.012(+1.3)
+  prev first         0.040(+4.5)     0.036(+5.1)     0.035(+5.2)     0.007(+1.0)     0.044(+5.7)     0.008(+1.0)
+  prev word          0.029(+4.6)     0.021(+3.3)     0.046(+9.7)     0.007(+1.2)     0.031(+5.1)     0.007(+1.1)
+  word index         0.044(+6.0)     0.032(+4.8)     0.020(+4.1)     0.019(+4.3)     0.032(+4.3)     0.014(+1.8)
+  line index         0.011(+1.2)     0.009(+0.9)     0.009(+2.2)     0.008(+1.4)     0.009(+1.3)     0.013(+1.5)
+  paragraph          0.022(+4.7)     0.018(+3.4)    0.021(+10.3)     0.005(+1.8)     0.028(+6.4)     0.003(+0.6)
+  length            0.328(+38.9)    0.350(+40.3)    0.119(+30.0)    0.160(+35.9)    0.236(+37.1)    0.330(+52.7)
+  seam x index       0.040(+5.3)     0.030(+4.3)     0.060(+9.3)     0.022(+3.1)     0.072(+8.7)     0.004(+0.5)
+
+##### hand 1, half 2: 4934 words, 724 lines, 56 pages
+  MI pieces  start-end 0.116(+34.7);  start-core 0.070(+7.4);  core-end 0.050(+6.9)
+  MI units1  start-end 0.074(+70.0);  start-core 0.362(+123.8);  core-end 0.291(+87.4)
+  MI units2  start-end 0.191(+82.1);  start-core 0.156(+54.3);  core-end 0.214(+62.6)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.054(+7.7)     0.037(+5.6)     0.051(+8.3)     0.028(+5.5)     0.066(+8.3)     0.025(+3.2)
+  seam piece         0.048(+5.6)     0.031(+4.3)     0.064(+7.9)     0.011(+1.2)     0.071(+8.2)     0.015(+2.0)
+  prev first         0.029(+4.5)     0.020(+2.9)     0.046(+5.3)     0.001(+0.2)     0.051(+6.0)     0.013(+1.8)
+  prev word          0.029(+4.8)     0.015(+2.5)     0.042(+6.6)     0.011(+1.8)     0.046(+7.8)     0.007(+1.2)
+  word index         0.041(+4.9)     0.021(+2.4)     0.026(+6.1)     0.026(+5.8)     0.025(+4.7)     0.024(+3.5)
+  line index         0.003(+0.3)    -0.001(-0.2)     0.016(+2.6)     0.006(+1.1)     0.003(+0.4)     0.004(+0.6)
+  paragraph          0.014(+2.1)     0.009(+1.5)     0.019(+7.2)     0.002(+0.6)     0.010(+2.2)     0.003(+0.7)
+  length            0.336(+40.1)    0.354(+45.7)    0.122(+22.9)    0.174(+33.5)    0.234(+34.7)    0.339(+45.9)
+  seam x index       0.057(+7.4)     0.030(+4.1)    0.077(+10.5)     0.027(+3.5)    0.082(+10.3)     0.022(+2.5)
+
+##### hand 2: 10711 words, 1228 lines, 46 pages
+  MI pieces  start-end 0.210(+140.0);  start-core 0.081(+11.5);  core-end 0.085(+15.6)
+  MI units1  start-end 0.100(+144.6);  start-core 0.433(+304.7);  core-end 0.323(+135.3)
+  MI units2  start-end 0.225(+144.9);  start-core 0.212(+106.0);  core-end 0.233(+113.2)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit         0.071(+18.9)    0.047(+12.2)    0.096(+32.4)     0.013(+3.3)    0.091(+20.3)     0.007(+1.5)
+  seam piece        0.084(+14.9)     0.053(+9.3)    0.116(+20.3)     0.022(+3.9)    0.114(+18.6)     0.023(+4.9)
+  prev first         0.051(+9.8)     0.031(+5.5)    0.073(+15.5)     0.008(+1.8)    0.069(+12.8)     0.008(+1.6)
+  prev word         0.055(+13.2)     0.029(+7.7)    0.075(+26.9)     0.008(+1.8)    0.071(+17.5)     0.010(+2.3)
+  word index         0.039(+8.3)     0.029(+7.4)    0.033(+12.1)     0.018(+5.8)     0.040(+8.1)     0.015(+3.4)
+  line index         0.009(+1.6)     0.003(+0.5)     0.003(+1.3)     0.004(+1.4)     0.004(+1.0)    -0.001(-0.3)
+  paragraph          0.015(+4.8)     0.010(+2.9)     0.012(+9.3)     0.003(+1.6)     0.019(+6.8)     0.004(+1.3)
+  length            0.320(+68.0)    0.343(+65.6)    0.155(+78.7)    0.247(+71.0)    0.252(+43.1)   0.386(+105.5)
+  seam x index      0.082(+15.2)    0.056(+11.3)    0.104(+21.1)     0.028(+5.7)    0.109(+17.6)     0.027(+6.2)
+
+##### hand 2, half 1: 5509 words, 622 lines, 23 pages
+  MI pieces  start-end 0.201(+75.4);  start-core 0.063(+9.1);  core-end 0.072(+7.8)
+  MI units1  start-end 0.105(+85.5);  start-core 0.413(+171.5);  core-end 0.301(+114.2)
+  MI units2  start-end 0.220(+100.4);  start-core 0.202(+69.5);  core-end 0.228(+72.9)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit         0.076(+12.4)     0.048(+8.4)    0.099(+20.3)     0.028(+5.4)    0.091(+10.8)     0.020(+3.0)
+  seam piece         0.074(+9.2)     0.045(+6.0)    0.114(+13.5)     0.023(+3.3)    0.103(+12.8)     0.021(+2.9)
+  prev first         0.045(+5.7)     0.034(+5.6)    0.075(+10.1)     0.024(+2.6)     0.062(+8.0)     0.007(+1.0)
+  prev word          0.040(+6.9)     0.029(+5.2)    0.075(+12.6)     0.015(+2.8)     0.047(+8.7)     0.000(+0.1)
+  word index         0.038(+5.6)     0.029(+3.7)    0.038(+10.9)     0.022(+3.5)     0.037(+5.7)     0.026(+3.5)
+  line index         0.003(+0.5)     0.001(+0.2)     0.008(+1.7)     0.009(+2.1)    -0.008(-1.3)    -0.004(-0.6)
+  paragraph          0.018(+4.4)     0.010(+1.8)     0.018(+9.4)     0.007(+2.1)     0.024(+4.8)     0.006(+1.1)
+  length            0.336(+57.9)    0.369(+50.9)    0.166(+49.8)    0.259(+55.8)    0.259(+40.4)    0.399(+62.8)
+  seam x index      0.069(+10.3)     0.049(+7.0)    0.100(+15.6)     0.033(+4.3)    0.093(+12.2)     0.033(+4.6)
+
+##### hand 2, half 2: 5202 words, 606 lines, 23 pages
+  MI pieces  start-end 0.196(+70.4);  start-core 0.067(+9.6);  core-end 0.047(+6.1)
+  MI units1  start-end 0.096(+81.7);  start-core 0.409(+151.0);  core-end 0.308(+79.3)
+  MI units2  start-end 0.208(+101.2);  start-core 0.191(+64.8);  core-end 0.223(+66.3)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit         0.091(+13.2)     0.049(+7.6)    0.096(+21.8)     0.016(+2.5)    0.101(+16.1)     0.014(+2.2)
+  seam piece        0.086(+14.1)     0.058(+7.9)    0.116(+13.7)     0.028(+3.0)    0.111(+14.3)     0.010(+1.1)
+  prev first         0.058(+9.6)     0.031(+4.2)     0.079(+9.3)     0.021(+3.0)    0.078(+10.3)     0.015(+1.6)
+  prev word          0.050(+9.2)     0.023(+3.8)    0.070(+11.9)     0.018(+2.7)    0.068(+11.9)     0.013(+1.5)
+  word index         0.053(+8.0)     0.033(+5.0)     0.032(+6.3)     0.017(+3.1)     0.044(+7.5)     0.024(+3.8)
+  line index         0.005(+0.8)    -0.001(-0.2)    -0.001(-0.3)    -0.002(-0.5)     0.002(+0.4)    -0.002(-0.3)
+  paragraph          0.012(+2.2)     0.004(+0.9)     0.011(+4.7)     0.002(+0.5)     0.011(+2.2)    -0.002(-0.5)
+  length            0.342(+55.1)    0.359(+53.3)    0.156(+33.1)    0.247(+44.3)    0.259(+32.6)    0.394(+56.6)
+  seam x index      0.085(+12.1)     0.054(+7.8)    0.108(+17.9)     0.026(+3.8)    0.111(+12.8)     0.027(+3.7)
+
+##### hand 3: 11591 words, 1186 lines, 31 pages
+  MI pieces  start-end 0.166(+114.0);  start-core 0.097(+18.4);  core-end 0.081(+16.1)
+  MI units1  start-end 0.096(+162.7);  start-core 0.411(+272.5);  core-end 0.284(+158.9)
+  MI units2  start-end 0.183(+147.4);  start-core 0.174(+85.5);  core-end 0.219(+134.1)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit         0.079(+17.9)     0.048(+9.6)    0.103(+29.7)     0.024(+7.7)    0.091(+22.6)     0.023(+4.9)
+  seam piece        0.093(+16.1)    0.056(+11.8)    0.117(+24.7)     0.021(+4.2)    0.114(+20.7)     0.027(+5.5)
+  prev first        0.072(+13.3)     0.037(+8.1)    0.083(+17.6)     0.014(+2.9)    0.088(+16.2)     0.011(+2.2)
+  prev word         0.050(+16.6)     0.028(+9.7)    0.070(+23.3)     0.011(+3.4)    0.064(+18.6)     0.013(+3.2)
+  word index        0.047(+12.1)     0.029(+6.4)    0.045(+18.3)    0.028(+10.4)    0.053(+11.8)     0.026(+6.8)
+  line index         0.007(+2.1)     0.007(+1.7)     0.001(+0.3)     0.003(+1.5)     0.001(+0.4)     0.003(+0.9)
+  paragraph          0.019(+7.3)     0.010(+3.2)    0.021(+13.2)     0.003(+2.2)     0.021(+7.1)     0.007(+2.8)
+  length            0.303(+72.2)    0.289(+65.5)    0.154(+54.2)    0.222(+74.0)    0.227(+47.3)    0.326(+85.7)
+  seam x index      0.085(+16.7)    0.058(+10.4)    0.106(+19.7)     0.038(+7.8)    0.113(+19.6)     0.043(+8.0)
+
+##### hand 3, half 1: 5871 words, 596 lines, 16 pages
+  MI pieces  start-end 0.161(+65.1);  start-core 0.082(+12.0);  core-end 0.066(+11.2)
+  MI units1  start-end 0.099(+92.6);  start-core 0.393(+179.6);  core-end 0.276(+113.2)
+  MI units2  start-end 0.180(+81.6);  start-core 0.163(+52.5);  core-end 0.220(+79.4)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.081(+9.7)     0.049(+6.3)    0.110(+20.4)     0.024(+5.2)    0.105(+14.8)     0.027(+3.9)
+  seam piece        0.086(+11.6)     0.054(+6.0)    0.127(+17.0)     0.034(+5.1)    0.110(+15.6)     0.031(+4.7)
+  prev first         0.061(+8.7)     0.029(+4.2)    0.093(+12.6)     0.006(+0.8)    0.080(+12.4)     0.007(+0.9)
+  prev word          0.052(+9.2)     0.020(+4.1)    0.083(+18.9)     0.010(+2.1)    0.066(+13.1)     0.009(+1.4)
+  word index         0.041(+6.8)     0.030(+4.0)     0.039(+9.2)     0.021(+5.9)     0.049(+6.7)     0.035(+5.3)
+  line index        -0.008(-1.4)    -0.003(-0.6)    -0.002(-0.4)    -0.001(-0.2)    -0.005(-0.9)    -0.000(-0.0)
+  paragraph          0.024(+5.0)     0.009(+1.8)     0.021(+6.5)     0.004(+1.7)     0.022(+4.1)     0.008(+2.0)
+  length            0.347(+50.3)    0.341(+44.8)    0.171(+42.2)    0.229(+58.2)    0.268(+40.9)    0.353(+54.7)
+  seam x index      0.085(+11.1)     0.052(+7.2)    0.119(+14.8)     0.033(+5.6)    0.121(+15.9)     0.031(+3.9)
+
+##### hand 3, half 2: 5720 words, 590 lines, 15 pages
+  MI pieces  start-end 0.149(+62.1);  start-core 0.071(+11.1);  core-end 0.052(+8.4)
+  MI units1  start-end 0.092(+73.3);  start-core 0.383(+135.9);  core-end 0.263(+81.2)
+  MI units2  start-end 0.164(+77.8);  start-core 0.154(+50.1);  core-end 0.204(+86.1)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit         0.093(+12.8)     0.055(+7.2)    0.116(+20.6)     0.033(+5.9)    0.105(+14.8)     0.020(+3.1)
+  seam piece        0.101(+16.7)     0.051(+8.9)    0.127(+20.5)     0.039(+5.4)    0.113(+15.6)     0.013(+1.8)
+  prev first        0.065(+10.4)     0.030(+4.1)    0.088(+11.6)     0.010(+1.2)    0.086(+14.2)     0.011(+1.7)
+  prev word          0.047(+9.0)     0.023(+4.0)    0.072(+15.9)     0.019(+3.8)    0.060(+10.9)     0.009(+1.5)
+  word index         0.062(+8.4)     0.039(+5.3)    0.046(+14.1)     0.025(+5.4)     0.057(+9.7)     0.049(+6.8)
+  line index         0.008(+1.1)     0.002(+0.3)     0.007(+1.6)     0.001(+0.2)     0.005(+1.0)    -0.000(-0.0)
+  paragraph          0.021(+3.8)     0.009(+1.8)     0.021(+8.7)     0.003(+1.1)     0.019(+4.9)     0.006(+1.3)
+  length            0.329(+44.5)    0.310(+43.5)    0.151(+36.2)    0.215(+48.3)    0.241(+42.1)    0.335(+47.8)
+  seam x index      0.097(+14.6)     0.054(+8.0)    0.123(+16.2)     0.033(+5.1)    0.118(+17.4)     0.039(+6.8)
+
+##### page f66r: 285 words, 32 lines, 1 pages
+  MI pieces  start-end 0.077(+6.7);  start-core 0.051(+3.6);  core-end 0.118(+5.7)
+  MI units1  start-end 0.059(+4.5);  start-core 0.194(+11.7);  core-end 0.096(+5.6)
+  MI units2  start-end 0.096(+6.5);  start-core 0.083(+6.3);  core-end 0.091(+7.2)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.068(+2.8)     0.081(+3.7)     0.100(+3.2)    -0.005(-0.2)     0.069(+2.9)     0.040(+2.1)
+  seam piece         0.034(+1.8)     0.017(+0.8)     0.042(+1.4)     0.032(+1.0)     0.031(+1.2)     0.044(+1.9)
+  prev first         0.059(+3.5)     0.022(+1.2)     0.090(+4.0)     0.011(+0.4)     0.076(+3.6)     0.010(+0.5)
+  prev word          0.034(+1.2)     0.038(+1.5)     0.033(+1.3)     0.011(+0.4)     0.009(+0.4)     0.029(+1.2)
+  word index         0.043(+1.7)     0.039(+1.6)     0.087(+2.9)     0.017(+0.4)     0.066(+3.3)     0.010(+0.4)
+  line index        -0.049(-1.5)    -0.025(-1.2)    -0.053(-2.6)    -0.012(-1.1)    -0.045(-1.6)     0.000(+0.0)
+  paragraph         -0.012(-0.3)    -0.001(-0.0)     0.011(+0.4)    -0.021(-0.9)     0.005(+0.2)    -0.004(-0.1)
+  length             0.162(+6.0)     0.182(+6.7)     0.113(+3.7)     0.132(+3.1)     0.127(+5.4)    0.282(+10.2)
+  seam x index       0.035(+1.8)     0.046(+2.1)     0.064(+2.5)     0.029(+1.0)     0.068(+2.5)     0.013(+0.5)
+
+##### page f49v: 132 words, 26 lines, 1 pages
+  MI pieces  start-end 0.065(+3.1);  start-core 0.087(+3.4);  core-end 0.062(+3.9)
+  MI units1  start-end 0.025(+1.0);  start-core 0.217(+6.6);  core-end 0.162(+8.4)
+  MI units2  start-end 0.112(+4.5);  start-core 0.085(+3.3);  core-end 0.139(+6.1)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.048(+1.3)     0.050(+1.7)     0.091(+1.6)     0.027(+0.9)     0.058(+1.6)     0.035(+1.1)
+  seam piece        -0.020(-0.7)     0.045(+2.1)     0.025(+0.6)     0.054(+1.8)     0.011(+0.3)     0.030(+1.0)
+  prev first         0.017(+0.6)     0.033(+1.3)     0.095(+2.0)     0.052(+1.2)     0.071(+1.8)     0.033(+1.0)
+  prev word         -0.059(-1.5)    -0.011(-0.3)     0.117(+2.7)     0.016(+0.4)     0.026(+0.6)     0.041(+1.2)
+  word index        -0.023(-0.6)     0.052(+1.5)     0.070(+1.2)     0.048(+1.1)     0.070(+1.7)     0.085(+2.5)
+  line index         0.012(+0.4)     0.017(+0.5)     0.019(+0.9)    -0.017(-0.5)     0.029(+1.0)    -0.052(-1.4)
+  paragraph          0.031(+0.8)     0.032(+0.9)     0.023(+1.0)     0.067(+2.4)     0.047(+1.4)     0.039(+1.4)
+  length             0.243(+6.4)     0.269(+6.4)     0.210(+3.8)     0.183(+4.4)     0.255(+6.0)     0.238(+6.1)
+  seam x index      -0.029(-0.9)     0.017(+0.7)     0.020(+0.4)    -0.015(-0.5)     0.029(+0.9)     0.031(+1.1)
+
+##### page f58r: 373 words, 41 lines, 1 pages
+  MI pieces  start-end 0.007(+0.5);  start-core 0.055(+3.4);  core-end 0.035(+2.8)
+  MI units1  start-end 0.075(+8.8);  start-core 0.170(+16.6);  core-end 0.093(+6.8)
+  MI units2  start-end 0.036(+4.0);  start-core 0.030(+1.7);  core-end 0.153(+10.9)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.061(+2.4)     0.030(+1.2)     0.110(+3.5)     0.030(+1.0)     0.074(+3.0)     0.017(+0.8)
+  seam piece         0.029(+1.6)     0.003(+0.1)     0.103(+3.8)     0.043(+1.7)     0.053(+2.4)    -0.038(-1.8)
+  prev first         0.035(+1.8)     0.010(+0.6)     0.099(+3.4)     0.017(+0.7)     0.006(+0.3)    -0.047(-2.7)
+  prev word          0.036(+1.5)    -0.014(-0.7)     0.085(+4.3)    -0.002(-0.1)     0.032(+1.6)    -0.010(-0.5)
+  word index        -0.025(-0.9)    -0.044(-1.5)    -0.002(-0.1)    -0.029(-1.1)    -0.007(-0.3)     0.030(+1.2)
+  line index        -0.005(-0.2)     0.018(+0.8)    -0.001(-0.1)    -0.022(-1.5)    -0.014(-0.6)     0.021(+0.9)
+  paragraph          0.009(+0.5)     0.019(+1.1)     0.007(+0.5)     0.007(+0.5)     0.019(+1.1)     0.014(+0.9)
+  length             0.214(+8.9)     0.205(+8.6)     0.168(+5.2)     0.185(+6.4)     0.204(+7.9)    0.293(+10.4)
+  seam x index       0.055(+2.7)     0.020(+1.1)     0.080(+2.9)    -0.027(-1.1)     0.037(+1.7)     0.010(+0.6)
+
+##### page f85r1: 343 words, 35 lines, 1 pages
+  MI pieces  start-end 0.078(+6.7);  start-core 0.069(+5.2);  core-end 0.086(+3.9)
+  MI units1  start-end 0.117(+13.5);  start-core 0.175(+12.2);  core-end 0.121(+7.3)
+  MI units2  start-end 0.134(+9.8);  start-core 0.056(+3.3);  core-end 0.152(+9.2)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.083(+3.1)    -0.029(-1.3)     0.117(+3.9)    -0.068(-2.3)     0.037(+1.3)    -0.014(-0.6)
+  seam piece         0.058(+2.5)    -0.017(-0.8)     0.120(+4.1)    -0.055(-1.7)     0.049(+2.5)    -0.053(-2.0)
+  prev first         0.022(+1.2)    -0.032(-1.7)     0.037(+1.4)    -0.029(-1.2)     0.003(+0.2)    -0.019(-0.9)
+  prev word          0.062(+2.4)     0.014(+0.6)     0.061(+2.9)    -0.020(-0.9)    -0.001(-0.0)     0.002(+0.1)
+  word index         0.031(+1.0)     0.011(+0.4)     0.061(+2.4)     0.036(+1.2)     0.060(+2.2)     0.013(+0.5)
+  line index        -0.019(-0.8)     0.014(+0.6)    -0.002(-0.2)     0.004(+0.2)     0.013(+0.6)     0.005(+0.3)
+  paragraph          0.015(+0.5)    -0.017(-0.7)     0.026(+0.8)     0.036(+1.2)     0.016(+0.6)    -0.001(-0.0)
+  length            0.276(+11.5)    0.334(+11.7)     0.208(+6.7)    0.322(+10.0)    0.268(+10.6)    0.389(+16.7)
+  seam x index       0.001(+0.0)    -0.033(-1.3)     0.075(+2.0)    -0.031(-1.1)     0.016(+0.5)    -0.042(-2.0)
+
+##### page f85r2: 104 words, 22 lines, 1 pages
+  MI pieces  start-end 0.025(+1.6);  start-core 0.028(+1.8);  core-end -0.006(-0.4)
+  MI units1  start-end 0.132(+5.2);  start-core 0.124(+4.2);  core-end 0.079(+2.6)
+  MI units2  start-end 0.095(+4.2);  start-core 0.096(+2.6);  core-end 0.105(+3.2)
+  share of the frame explained over its null, value (z):
+  driver            pieces start      pieces end    units1 start      units1 end    units2 start      units2 end
+  seam unit          0.019(+0.5)    -0.024(-0.7)     0.014(+0.3)     0.103(+2.5)    -0.009(-0.3)     0.020(+0.4)
+  seam piece         0.007(+0.3)    -0.008(-0.3)     0.026(+0.7)     0.105(+2.1)    -0.008(-0.3)     0.046(+1.4)
+  prev first        -0.003(-0.1)    -0.013(-0.6)    -0.027(-0.7)     0.034(+0.7)    -0.051(-1.6)     0.016(+0.5)
+  prev word          0.003(+0.1)    -0.033(-0.8)     0.018(+0.4)     0.031(+0.5)    -0.026(-0.7)     0.017(+0.5)
+  word index         0.037(+1.3)     0.053(+1.5)     0.006(+0.2)     0.080(+1.8)    -0.000(-0.0)     0.022(+0.5)
+  line index        -0.031(-0.8)     0.005(+0.1)    -0.034(-1.1)     0.021(+0.7)     0.000(+0.0)    -0.007(-0.2)
+  paragraph          0.003(+0.1)    -0.035(-0.7)    -0.023(-0.6)     0.027(+0.6)    -0.027(-0.7)    -0.001(-0.0)
+  length             0.161(+4.7)     0.129(+3.1)     0.080(+1.8)     0.208(+3.3)     0.152(+3.8)     0.241(+4.9)
+  seam x index       0.037(+1.4)    -0.001(-0.1)     0.007(+0.2)     0.067(+1.6)    -0.025(-0.9)    -0.001(-0.0)
+
+==============================================================================================================
+BAND OF LANGUAGES
+  659 texts, 25 of them latin_*; cells: median [min, max] of all texts / band of latin_* [min, max] / Platearius
+
+  ##### size hand: 513 texts
+    mi|pieces|start-end                0.368 [0.052, 0.617]   latin 0.285 [0.153, 0.380]   Platearius 0.320
+    mi|pieces|start-core               0.312 [0.049, 0.869]   latin 0.265 [0.136, 0.392]   Platearius 0.337
+    mi|pieces|core-end                 0.303 [0.055, 0.750]   latin 0.251 [0.121, 0.363]   Platearius 0.303
+    mi|units1|start-end                0.185 [0.012, 0.389]   latin 0.151 [0.092, 0.196]   Platearius 0.189
+    mi|units1|start-core               0.471 [0.140, 0.718]   latin 0.488 [0.338, 0.579]   Platearius 0.526
+    mi|units1|core-end                 0.444 [0.150, 0.736]   latin 0.428 [0.289, 0.518]   Platearius 0.484
+    mi|units2|start-end                0.413 [0.034, 0.614]   latin 0.338 [0.214, 0.390]   Platearius 0.357
+    mi|units2|start-core               0.297 [0.049, 0.566]   latin 0.270 [0.203, 0.340]   Platearius 0.293
+    mi|units2|core-end                 0.328 [0.110, 0.633]   latin 0.263 [0.188, 0.348]   Platearius 0.316
+    pred|pieces|start|seam unit        0.053 [0.002, 0.174]   latin 0.037 [0.014, 0.072]   Platearius 0.072
+    pred|pieces|start|seam piece       0.114 [0.023, 0.337]   latin 0.073 [0.023, 0.125]   Platearius 0.125
+    pred|pieces|start|word index       0.000 [-0.015, 0.020]   latin 0.000 [-0.004, 0.003]   Platearius -0.003
+    pred|pieces|start|line index       0.001 [-0.012, 0.012]   latin 0.001 [-0.007, 0.006]   Platearius 0.001
+    pred|pieces|start|length           0.327 [0.098, 0.407]   latin 0.323 [0.267, 0.355]   Platearius 0.338
+    pred|pieces|end|seam unit          0.049 [-0.001, 0.192]   latin 0.038 [0.015, 0.055]   Platearius 0.048
+    pred|pieces|end|seam piece         0.110 [0.019, 0.335]   latin 0.081 [0.038, 0.112]   Platearius 0.112
+    pred|pieces|end|word index         0.001 [-0.017, 0.014]   latin -0.001 [-0.012, 0.008]   Platearius 0.005
+    pred|pieces|end|line index         0.001 [-0.009, 0.013]   latin 0.001 [-0.006, 0.007]   Platearius 0.006
+    pred|pieces|end|length             0.307 [0.106, 0.399]   latin 0.275 [0.230, 0.303]   Platearius 0.285
+    pred|units1|start|seam unit        0.018 [0.000, 0.152]   latin 0.008 [0.001, 0.030]   Platearius 0.017
+    pred|units1|start|seam piece       0.060 [0.008, 0.254]   latin 0.030 [0.015, 0.050]   Platearius 0.050
+    pred|units1|start|word index       0.000 [-0.009, 0.004]   latin 0.000 [-0.002, 0.003]   Platearius 0.001
+    pred|units1|start|line index       0.000 [-0.007, 0.004]   latin 0.000 [-0.004, 0.003]   Platearius -0.003
+    pred|units1|start|length           0.125 [0.004, 0.250]   latin 0.101 [0.066, 0.134]   Platearius 0.115
+    pred|units1|end|seam unit          0.021 [-0.002, 0.174]   latin 0.018 [0.003, 0.030]   Platearius 0.021
+    pred|units1|end|seam piece         0.062 [0.008, 0.277]   latin 0.051 [0.015, 0.073]   Platearius 0.073
+    pred|units1|end|word index         0.000 [-0.007, 0.010]   latin 0.000 [-0.003, 0.003]   Platearius 0.000
+    pred|units1|end|line index         0.001 [-0.007, 0.006]   latin 0.000 [-0.003, 0.002]   Platearius 0.000
+    pred|units1|end|length             0.168 [0.015, 0.370]   latin 0.138 [0.097, 0.198]   Platearius 0.175
+    pred|units2|start|seam unit        0.038 [-0.001, 0.157]   latin 0.020 [0.007, 0.045]   Platearius 0.045
+    pred|units2|start|seam piece       0.100 [0.025, 0.317]   latin 0.058 [0.025, 0.103]   Platearius 0.103
+    pred|units2|start|word index       0.000 [-0.016, 0.012]   latin -0.001 [-0.007, 0.006]   Platearius 0.006
+    pred|units2|start|line index       0.001 [-0.008, 0.010]   latin 0.001 [-0.008, 0.005]   Platearius 0.002
+    pred|units2|start|length           0.216 [0.011, 0.335]   latin 0.188 [0.134, 0.240]   Platearius 0.204
+    pred|units2|end|seam unit          0.038 [0.001, 0.182]   latin 0.025 [0.009, 0.041]   Platearius 0.029
+    pred|units2|end|seam piece         0.096 [0.012, 0.335]   latin 0.074 [0.026, 0.106]   Platearius 0.106
+    pred|units2|end|word index         0.000 [-0.015, 0.014]   latin 0.001 [-0.007, 0.007]   Platearius 0.001
+    pred|units2|end|line index         0.001 [-0.010, 0.011]   latin 0.001 [-0.009, 0.005]   Platearius 0.003
+    pred|units2|end|length             0.351 [0.032, 0.514]   latin 0.283 [0.213, 0.320]   Platearius 0.282
+
+  ##### size five: 659 texts
+    mi|pieces|start-end                0.264 [0.047, 0.605]   latin 0.193 [0.084, 0.271]   Platearius 0.203
+    mi|pieces|start-core               0.230 [0.036, 0.694]   latin 0.173 [0.065, 0.269]   Platearius 0.169
+    mi|pieces|core-end                 0.222 [0.039, 0.692]   latin 0.158 [0.047, 0.248]   Platearius 0.157
+    mi|units1|start-end                0.196 [0.018, 0.423]   latin 0.156 [0.085, 0.221]   Platearius 0.193
+    mi|units1|start-core               0.341 [0.114, 0.663]   latin 0.326 [0.178, 0.405]   Platearius 0.319
+    mi|units1|core-end                 0.319 [0.114, 0.620]   latin 0.284 [0.128, 0.369]   Platearius 0.284
+    mi|units2|start-end                0.333 [0.044, 0.650]   latin 0.266 [0.145, 0.327]   Platearius 0.267
+    mi|units2|start-core               0.222 [-0.012, 0.608]   latin 0.179 [0.084, 0.243]   Platearius 0.166
+    mi|units2|core-end                 0.277 [0.090, 0.713]   latin 0.185 [0.105, 0.271]   Platearius 0.200
+    pred|pieces|start|seam unit        0.050 [-0.010, 0.220]   latin 0.032 [-0.002, 0.066]   Platearius 0.052
+    pred|pieces|start|seam piece       0.073 [-0.009, 0.278]   latin 0.044 [-0.009, 0.075]   Platearius 0.049
+    pred|pieces|start|word index       0.001 [-0.048, 0.051]   latin 0.003 [-0.018, 0.051]   Platearius 0.001
+    pred|pieces|start|line index       -0.001 [-0.031, 0.035]   latin -0.004 [-0.017, 0.009]   Platearius -0.017
+    pred|pieces|start|length           0.329 [0.063, 0.487]   latin 0.288 [0.219, 0.348]   Platearius 0.293
+    pred|pieces|end|seam unit          0.049 [-0.012, 0.243]   latin 0.032 [0.003, 0.062]   Platearius 0.061
+    pred|pieces|end|seam piece         0.074 [0.008, 0.303]   latin 0.051 [0.017, 0.087]   Platearius 0.054
+    pred|pieces|end|word index         0.001 [-0.065, 0.046]   latin 0.001 [-0.026, 0.022]   Platearius 0.001
+    pred|pieces|end|line index         0.000 [-0.031, 0.027]   latin -0.001 [-0.021, 0.008]   Platearius 0.008
+    pred|pieces|end|length             0.320 [0.085, 0.481]   latin 0.277 [0.202, 0.319]   Platearius 0.277
+    pred|units1|start|seam unit        0.029 [-0.016, 0.231]   latin 0.018 [-0.005, 0.047]   Platearius 0.029
+    pred|units1|start|seam piece       0.057 [-0.016, 0.283]   latin 0.034 [-0.010, 0.070]   Platearius 0.047
+    pred|units1|start|word index       0.001 [-0.047, 0.047]   latin 0.004 [-0.010, 0.015]   Platearius -0.006
+    pred|units1|start|line index       0.003 [-0.022, 0.025]   latin 0.004 [-0.011, 0.015]   Platearius 0.001
+    pred|units1|start|length           0.154 [0.010, 0.393]   latin 0.119 [0.081, 0.166]   Platearius 0.111
+    pred|units1|end|seam unit          0.032 [-0.018, 0.218]   latin 0.024 [-0.008, 0.036]   Platearius 0.017
+    pred|units1|end|seam piece         0.058 [-0.008, 0.283]   latin 0.042 [0.014, 0.083]   Platearius 0.034
+    pred|units1|end|word index         0.001 [-0.048, 0.029]   latin 0.004 [-0.021, 0.019]   Platearius 0.001
+    pred|units1|end|line index         0.003 [-0.025, 0.028]   latin 0.003 [-0.012, 0.012]   Platearius 0.006
+    pred|units1|end|length             0.204 [0.022, 0.396]   latin 0.166 [0.118, 0.204]   Platearius 0.190
+    pred|units2|start|seam unit        0.050 [-0.015, 0.233]   latin 0.030 [-0.005, 0.075]   Platearius 0.051
+    pred|units2|start|seam piece       0.073 [0.006, 0.292]   latin 0.040 [0.006, 0.064]   Platearius 0.058
+    pred|units2|start|word index       0.001 [-0.064, 0.059]   latin 0.004 [-0.030, 0.059]   Platearius 0.005
+    pred|units2|start|line index       -0.001 [-0.027, 0.023]   latin 0.002 [-0.016, 0.014]   Platearius -0.001
+    pred|units2|start|length           0.290 [0.029, 0.466]   latin 0.251 [0.154, 0.306]   Platearius 0.225
+    pred|units2|end|seam unit          0.049 [-0.009, 0.263]   latin 0.032 [-0.009, 0.064]   Platearius 0.064
+    pred|units2|end|seam piece         0.071 [0.000, 0.309]   latin 0.051 [0.000, 0.090]   Platearius 0.056
+    pred|units2|end|word index         0.001 [-0.047, 0.040]   latin 0.001 [-0.029, 0.024]   Platearius 0.007
+    pred|units2|end|line index         -0.001 [-0.040, 0.028]   latin -0.003 [-0.016, 0.012]   Platearius -0.003
+    pred|units2|end|length             0.404 [0.026, 0.593]   latin 0.354 [0.254, 0.390]   Platearius 0.363
+
+  ##### size page: 659 texts
+    mi|pieces|start-end                0.184 [0.029, 0.492]   latin 0.136 [0.049, 0.201]   Platearius 0.124
+    mi|pieces|start-core               0.139 [0.022, 0.448]   latin 0.098 [0.022, 0.170]   Platearius 0.105
+    mi|pieces|core-end                 0.139 [0.016, 0.473]   latin 0.094 [0.016, 0.180]   Platearius 0.099
+    mi|units1|start-end                0.185 [0.006, 0.402]   latin 0.150 [0.076, 0.225]   Platearius 0.171
+    mi|units1|start-core               0.248 [0.048, 0.525]   latin 0.215 [0.086, 0.282]   Platearius 0.195
+    mi|units1|core-end                 0.228 [0.043, 0.487]   latin 0.183 [0.069, 0.264]   Platearius 0.169
+    mi|units2|start-end                0.239 [0.034, 0.493]   latin 0.188 [0.071, 0.241]   Platearius 0.172
+    mi|units2|start-core               0.178 [-0.062, 0.422]   latin 0.148 [0.051, 0.189]   Platearius 0.118
+    mi|units2|core-end                 0.255 [0.035, 0.573]   latin 0.143 [0.068, 0.208]   Platearius 0.143
+    pred|pieces|start|seam unit        0.041 [-0.035, 0.205]   latin 0.026 [-0.024, 0.071]   Platearius 0.060
+    pred|pieces|start|seam piece       0.043 [-0.025, 0.229]   latin 0.020 [-0.009, 0.066]   Platearius 0.015
+    pred|pieces|start|word index       0.002 [-0.078, 0.055]   latin -0.003 [-0.026, 0.049]   Platearius -0.016
+    pred|pieces|start|line index       -0.033 [-0.102, 0.025]   latin -0.039 [-0.060, -0.009]   Platearius -0.057
+    pred|pieces|start|length           0.284 [0.019, 0.498]   latin 0.214 [0.122, 0.330]   Platearius 0.249
+    pred|pieces|end|seam unit          0.043 [-0.039, 0.229]   latin 0.013 [-0.024, 0.091]   Platearius 0.036
+    pred|pieces|end|seam piece         0.048 [-0.023, 0.240]   latin 0.026 [-0.007, 0.095]   Platearius -0.007
+    pred|pieces|end|word index         0.002 [-0.059, 0.064]   latin 0.004 [-0.046, 0.045]   Platearius 0.019
+    pred|pieces|end|line index         -0.032 [-0.100, 0.024]   latin -0.039 [-0.073, -0.003]   Platearius -0.045
+    pred|pieces|end|length             0.287 [0.017, 0.484]   latin 0.224 [0.129, 0.330]   Platearius 0.276
+    pred|units1|start|seam unit        0.035 [-0.044, 0.214]   latin 0.019 [-0.016, 0.071]   Platearius 0.011
+    pred|units1|start|seam piece       0.045 [-0.034, 0.240]   latin 0.025 [-0.026, 0.070]   Platearius 0.035
+    pred|units1|start|word index       0.002 [-0.102, 0.088]   latin -0.001 [-0.043, 0.046]   Platearius -0.026
+    pred|units1|start|line index       -0.031 [-0.131, 0.027]   latin -0.037 [-0.078, -0.004]   Platearius -0.025
+    pred|units1|start|length           0.182 [-0.033, 0.440]   latin 0.158 [0.080, 0.232]   Platearius 0.139
+    pred|units1|end|seam unit          0.036 [-0.071, 0.208]   latin 0.029 [-0.024, 0.088]   Platearius 0.032
+    pred|units1|end|seam piece         0.048 [-0.058, 0.266]   latin 0.034 [-0.037, 0.063]   Platearius 0.023
+    pred|units1|end|word index         0.001 [-0.080, 0.089]   latin 0.001 [-0.068, 0.040]   Platearius -0.011
+    pred|units1|end|line index         -0.027 [-0.113, 0.042]   latin -0.035 [-0.068, -0.007]   Platearius -0.050
+    pred|units1|end|length             0.226 [-0.021, 0.446]   latin 0.190 [0.087, 0.263]   Platearius 0.227
+    pred|units2|start|seam unit        0.040 [-0.036, 0.229]   latin 0.025 [-0.032, 0.073]   Platearius 0.045
+    pred|units2|start|seam piece       0.043 [-0.020, 0.268]   latin 0.025 [-0.015, 0.068]   Platearius 0.025
+    pred|units2|start|word index       0.000 [-0.084, 0.069]   latin 0.002 [-0.022, 0.031]   Platearius -0.013
+    pred|units2|start|line index       -0.031 [-0.088, 0.031]   latin -0.035 [-0.060, 0.003]   Platearius -0.026
+    pred|units2|start|length           0.264 [0.028, 0.473]   latin 0.231 [0.118, 0.311]   Platearius 0.226
+    pred|units2|end|seam unit          0.043 [-0.064, 0.220]   latin 0.024 [-0.017, 0.076]   Platearius 0.059
+    pred|units2|end|seam piece         0.046 [-0.052, 0.240]   latin 0.024 [-0.011, 0.062]   Platearius 0.028
+    pred|units2|end|word index         -0.001 [-0.074, 0.092]   latin -0.004 [-0.038, 0.067]   Platearius 0.017
+    pred|units2|end|line index         -0.030 [-0.128, 0.037]   latin -0.032 [-0.077, -0.005]   Platearius -0.037
+    pred|units2|end|length             0.379 [0.022, 0.610]   latin 0.316 [0.202, 0.359]   Platearius 0.317
+
+==============================================================================================================
+PLACING THE MANUSCRIPT
+
+##### five pages (checks in the shape of five pages, band at size five)
+  MI start-end  pieces : A-ext seam unit phi 1 -0.006 < band min 0.047 < B 0.061 < manuscript 0.070 < Platearius 0.203 < A-int 0.217 < band median 0.264 < latin max 0.271 < band max 0.605
+  MI start-core pieces : A-ext seam unit phi 1 0.022 < band min 0.036 < B 0.037 < A-int 0.054 < manuscript 0.079 < Platearius 0.169 < band median 0.230 < latin max 0.269 < band max 0.694
+  MI core-end   pieces : A-ext seam unit phi 1 0.022 < B 0.039 < band min 0.039 < A-int 0.051 < manuscript 0.093 < Platearius 0.157 < band median 0.222 < latin max 0.248 < band max 0.692
+  MI start-end  units1 : A-ext seam unit phi 1 -0.001 < band min 0.018 < B 0.033 < A-int 0.061 < manuscript 0.084 < Platearius 0.193 < band median 0.196 < latin max 0.221 < band max 0.423
+  MI start-core units1 : B 0.045 < A-ext seam unit phi 1 0.088 < band min 0.114 < manuscript 0.257 < Platearius 0.319 < band median 0.341 < A-int 0.404 < latin max 0.405 < band max 0.663
+  MI core-end   units1 : A-ext seam unit phi 1 0.021 < B 0.048 < band min 0.114 < manuscript 0.168 < Platearius 0.284 < band median 0.319 < A-int 0.360 < latin max 0.369 < band max 0.620
+  MI start-end  units2 : A-ext seam unit phi 1 -0.003 < band min 0.044 < B 0.079 < manuscript 0.115 < A-int 0.175 < Platearius 0.267 < latin max 0.327 < band median 0.333 < band max 0.650
+  MI start-core units2 : band min -0.012 < A-ext seam unit phi 1 -0.010 < B 0.054 < manuscript 0.094 < Platearius 0.166 < band median 0.222 < A-int 0.228 < latin max 0.243 < band max 0.608
+  MI core-end   units2 : A-ext seam unit phi 1 -0.012 < B 0.055 < band min 0.090 < manuscript 0.150 < A-int 0.155 < Platearius 0.200 < latin max 0.271 < band median 0.277 < band max 0.713
+  seam unit    pieces start 0.069 [>= phi 0.25, phi.25 0.016, band max 0.220, halves z +3.1/+3.0];  units1 start 0.071 [>= phi 0.25, phi.25 0.020, band max 0.231, halves z +2.8/+5.6];  units2 start 0.076 [>= phi 0.25, phi.25 0.005, band max 0.233, halves z +2.5/+4.5]
+  seam piece   pieces start 0.059 [< phi 0.25, phi.25 0.079, band max 0.278, halves z +1.6/+4.4];  units1 start 0.098 [>= phi 0.25, phi.25 0.051, band max 0.283, halves z +2.0/+6.0];  units2 start 0.070 [< phi 0.25, phi.25 0.081, band max 0.292, halves z +1.4/+3.7]
+  prev first   pieces end 0.016 [< phi 0.25, phi.25 0.040, band max 0.305, halves z +1.6/-0.1];  units1 end 0.021 [< phi 0.25, phi.25 0.053, band max 0.278, halves z +1.9/+0.4];  units2 end 0.011 [< phi 0.25, phi.25 0.053, band max 0.378, halves z +1.4/+0.3]
+  prev word    pieces start 0.016 [>= phi 0.25, phi.25 -0.006, band max 0.407, halves z +1.2/+0.9];  units1 start 0.052 [>= phi 0.5, phi.25 0.008, band max 0.428, halves z +1.7/+3.9];  units2 start 0.031 [>= phi 0.5, phi.25 -0.007, band max 0.418, halves z -0.1/+2.1]
+  word index   pieces start 0.017 [< phi 0.25, phi.25 0.022, band max 0.051, halves z +1.5/-0.2];  pieces end 0.013 [< phi 0.25, phi.25 0.047, band max 0.046, halves z +2.5/-1.9];  units1 start 0.010 [< phi 0.25, phi.25 0.034, band max 0.047, halves z +2.5/+0.6];  units1 end 0.008 [< phi 0.25, phi.25 0.073, band max 0.029, halves z +0.9/+1.0];  units2 start 0.038 [< phi 0.25, phi.25 0.063, band max 0.059, halves z +2.3/-0.7];  units2 end 0.034 [>= phi 0.5, phi.25 0.023, band max 0.040, halves z +1.9/+2.0]
+  line index   pieces start 0.004 [< phi 0.25, phi.25 0.021, band max 0.035, halves z -0.1/-1.3];  pieces end 0.005 [< phi 0.25, phi.25 0.013, band max 0.027, halves z +1.4/-0.9];  units1 start 0.014 [< phi 0.25, phi.25 0.046, band max 0.025, halves z -0.4/-1.3];  units1 end -0.003 [>= phi 0.25, phi.25 -0.012, band max 0.028, halves z +1.7/-2.8];  units2 start -0.000 [< phi 0.25, phi.25 0.011, band max 0.023, halves z -0.2/-1.0];  units2 end -0.012 [< phi 0.25, phi.25 0.005, band max 0.028, halves z +2.0/-1.4]
+  paragraph    pieces start 0.039 [>= phi 0.25, phi.25 0.022, band max 0.011, halves z +1.2/+1.3];  pieces end 0.020 [>= phi 0.25, phi.25 0.013, band max 0.012, halves z +0.5/+0.5];  units1 start 0.034 [>= phi 0.25, phi.25 0.011, band max 0.011, halves z +2.0/+3.2];  units1 end 0.015 [>= phi 0.25, phi.25 -0.047, band max 0.011, halves z +0.2/-0.5];  units2 start 0.056 [>= phi 0.5, phi.25 0.001, band max 0.011, halves z +1.2/+4.2];  units2 end 0.004 [>= phi 0.5, phi.25 0.003, band max 0.016, halves z -0.5/+0.9]
+  => A no for the drivers: seam piece, prev first, prev word, word index, line index (a frame by rule in 25 % of the words or more would show, both halves);  reaches A-ext phi 0.25 and above the band of languages: paragraph;  reaches it but inside the band: seam unit;  not measured as a rule: every other driver
+  length       units2 start 0.227 (z +14.5); B 0.002; band {'band median': 0.29, 'band max': 0.466, 'band min': 0.029, 'latin max': 0.306, 'Platearius': 0.225}
+  seam x index units2 start 0.060 (z +4.1); B 0.003; band {'band median': 0.029, 'band max': 0.208, 'band min': -0.011, 'latin max': 0.041, 'Platearius': 0.041}
+
+##### hand 1 (checks in the shape of hand 2, band at size hand)
+  MI start-end  pieces : A-ext seam unit phi 1 0.016 < band min 0.052 < B 0.113 < manuscript 0.132 < A-int 0.262 < Platearius 0.320 < band median 0.368 < latin max 0.380 < band max 0.617
+  MI start-core pieces : A-ext seam unit phi 1 0.025 < A-int 0.033 < band min 0.049 < manuscript 0.092 < B 0.103 < band median 0.312 < Platearius 0.337 < latin max 0.392 < band max 0.869
+  MI core-end   pieces : A-ext seam unit phi 1 0.021 < A-int 0.043 < band min 0.055 < manuscript 0.068 < B 0.105 < band median 0.303 < Platearius 0.303 < latin max 0.363 < band max 0.750
+  MI start-end  units1 : A-ext seam unit phi 1 0.001 < band min 0.012 < B 0.021 < A-int 0.050 < manuscript 0.070 < band median 0.185 < Platearius 0.189 < latin max 0.196 < band max 0.389
+  MI start-core units1 : band min 0.140 < B 0.191 < A-ext seam unit phi 1 0.268 < manuscript 0.380 < band median 0.471 < A-int 0.492 < Platearius 0.526 < latin max 0.579 < band max 0.718
+  MI core-end   units1 : A-ext seam unit phi 1 0.091 < band min 0.150 < B 0.196 < manuscript 0.294 < A-int 0.407 < band median 0.444 < Platearius 0.484 < latin max 0.518 < band max 0.736
+  MI start-end  units2 : A-ext seam unit phi 1 0.023 < band min 0.034 < A-int 0.064 < B 0.134 < manuscript 0.197 < Platearius 0.357 < latin max 0.390 < band median 0.413 < band max 0.614
+  MI start-core units2 : band min 0.049 < B 0.073 < A-ext seam unit phi 1 0.091 < manuscript 0.174 < Platearius 0.293 < band median 0.297 < latin max 0.340 < A-int 0.363 < band max 0.566
+  MI core-end   units2 : A-ext seam unit phi 1 0.012 < B 0.108 < band min 0.110 < manuscript 0.224 < A-int 0.303 < Platearius 0.316 < band median 0.328 < latin max 0.348 < band max 0.633
+  seam unit    pieces start 0.048 [>= phi 0.25, phi.25 0.033, band max 0.174, halves z +4.8/+7.7];  units1 start 0.047 [>= phi 0.25, phi.25 0.027, band max 0.152, halves z +11.4/+8.3];  units2 start 0.063 [>= phi 0.25, phi.25 0.019, band max 0.157, halves z +8.2/+8.3]
+  seam piece   pieces start 0.048 [>= phi 0.25, phi.25 0.040, band max 0.337, halves z +4.9/+5.6];  units1 start 0.057 [>= phi 0.25, phi.25 0.047, band max 0.254, halves z +10.4/+7.9];  units2 start 0.068 [>= phi 0.25, phi.25 0.028, band max 0.317, halves z +7.2/+8.2]
+  prev first   pieces end 0.024 [< phi 0.25, phi.25 0.051, band max 0.346, halves z +5.1/+2.9];  units1 end 0.012 [< phi 0.25, phi.25 0.024, band max 0.267, halves z +1.0/+0.2];  units2 end 0.010 [< phi 0.25, phi.25 0.027, band max 0.338, halves z +1.0/+1.8]
+  prev word    pieces start 0.033 [>= phi 0.5, phi.25 0.002, band max 0.280, halves z +4.6/+4.8];  units1 start 0.038 [>= phi 0.5, phi.25 0.006, band max 0.254, halves z +9.7/+6.6];  units2 start 0.044 [>= phi 0.5, phi.25 0.001, band max 0.273, halves z +5.1/+7.8]
+  word index   pieces start 0.033 [< phi 0.25, phi.25 0.064, band max 0.020, halves z +6.0/+4.9];  pieces end 0.026 [< phi 0.25, phi.25 0.045, band max 0.014, halves z +4.8/+2.4];  units1 start 0.016 [< phi 0.25, phi.25 0.079, band max 0.004, halves z +4.1/+6.1];  units1 end 0.017 [< phi 0.25, phi.25 0.068, band max 0.010, halves z +4.3/+5.8];  units2 start 0.031 [< phi 0.25, phi.25 0.053, band max 0.012, halves z +4.3/+4.7];  units2 end 0.016 [< phi 0.25, phi.25 0.034, band max 0.014, halves z +1.8/+3.5]
+  line index   pieces start 0.006 [< phi 0.25, phi.25 0.020, band max 0.012, halves z +1.2/+0.3];  pieces end 0.006 [< phi 0.25, phi.25 0.012, band max 0.013, halves z +0.9/-0.2];  units1 start 0.002 [< phi 0.25, phi.25 0.026, band max 0.004, halves z +2.2/+2.6];  units1 end 0.002 [>= phi 0.25, phi.25 -0.000, band max 0.006, halves z +1.4/+1.1];  units2 start -0.000 [< phi 0.25, phi.25 0.022, band max 0.010, halves z +1.3/+0.4];  units2 end 0.001 [>= phi 0.25, phi.25 -0.001, band max 0.011, halves z +1.5/+0.6]
+  paragraph    pieces start 0.016 [< phi 0.25, phi.25 0.025, band max 0.005, halves z +4.7/+2.1];  pieces end 0.005 [< phi 0.25, phi.25 0.013, band max 0.004, halves z +3.4/+1.5];  units1 start 0.018 [< phi 0.25, phi.25 0.019, band max 0.002, halves z +10.3/+7.2];  units1 end 0.001 [< phi 0.25, phi.25 0.020, band max 0.002, halves z +1.8/+0.6];  units2 start 0.021 [>= phi 0.25, phi.25 0.013, band max 0.004, halves z +6.4/+2.2];  units2 end -0.001 [< phi 0.25, phi.25 0.012, band max 0.005, halves z +0.6/+0.7]
+  => A no for the drivers: prev first, word index, line index (a frame by rule in 25 % of the words or more would show, both halves);  reaches A-ext phi 0.25 and above the band of languages: paragraph;  reaches it but inside the band: seam unit, seam piece, prev word;  not measured as a rule: every other driver
+  length       units2 start 0.230 (z +53.0); B 0.043; band {'band median': 0.216, 'band max': 0.335, 'band min': 0.011, 'latin max': 0.24, 'Platearius': 0.204}
+  seam x index units2 start 0.079 (z +15.1); B 0.004; band {'band median': 0.036, 'band max': 0.183, 'band min': -0.003, 'latin max': 0.044, 'Platearius': 0.039}
+
+##### hand 2 (checks in the shape of hand 2, band at size hand)
+  MI start-end  pieces : A-ext seam unit phi 1 0.016 < band min 0.052 < B 0.113 < manuscript 0.210 < A-int 0.262 < Platearius 0.320 < band median 0.368 < latin max 0.380 < band max 0.617
+  MI start-core pieces : A-ext seam unit phi 1 0.025 < A-int 0.033 < band min 0.049 < manuscript 0.081 < B 0.103 < band median 0.312 < Platearius 0.337 < latin max 0.392 < band max 0.869
+  MI core-end   pieces : A-ext seam unit phi 1 0.021 < A-int 0.043 < band min 0.055 < manuscript 0.085 < B 0.105 < band median 0.303 < Platearius 0.303 < latin max 0.363 < band max 0.750
+  MI start-end  units1 : A-ext seam unit phi 1 0.001 < band min 0.012 < B 0.021 < A-int 0.050 < manuscript 0.100 < band median 0.185 < Platearius 0.189 < latin max 0.196 < band max 0.389
+  MI start-core units1 : band min 0.140 < B 0.191 < A-ext seam unit phi 1 0.268 < manuscript 0.433 < band median 0.471 < A-int 0.492 < Platearius 0.526 < latin max 0.579 < band max 0.718
+  MI core-end   units1 : A-ext seam unit phi 1 0.091 < band min 0.150 < B 0.196 < manuscript 0.323 < A-int 0.407 < band median 0.444 < Platearius 0.484 < latin max 0.518 < band max 0.736
+  MI start-end  units2 : A-ext seam unit phi 1 0.023 < band min 0.034 < A-int 0.064 < B 0.134 < manuscript 0.225 < Platearius 0.357 < latin max 0.390 < band median 0.413 < band max 0.614
+  MI start-core units2 : band min 0.049 < B 0.073 < A-ext seam unit phi 1 0.091 < manuscript 0.212 < Platearius 0.293 < band median 0.297 < latin max 0.340 < A-int 0.363 < band max 0.566
+  MI core-end   units2 : A-ext seam unit phi 1 0.012 < B 0.108 < band min 0.110 < manuscript 0.233 < A-int 0.303 < Platearius 0.316 < band median 0.328 < latin max 0.348 < band max 0.633
+  seam unit    pieces start 0.071 [>= phi 0.25, phi.25 0.033, band max 0.174, halves z +12.4/+13.2];  units1 start 0.096 [>= phi 0.25, phi.25 0.027, band max 0.152, halves z +20.3/+21.8];  units2 start 0.091 [>= phi 0.25, phi.25 0.019, band max 0.157, halves z +10.8/+16.1]
+  seam piece   pieces start 0.084 [>= phi 0.25, phi.25 0.040, band max 0.337, halves z +9.2/+14.1];  units1 start 0.116 [>= phi 0.25, phi.25 0.047, band max 0.254, halves z +13.5/+13.7];  units2 start 0.114 [>= phi 0.25, phi.25 0.028, band max 0.317, halves z +12.8/+14.3]
+  prev first   pieces end 0.031 [< phi 0.25, phi.25 0.051, band max 0.346, halves z +5.6/+4.2];  units1 end 0.008 [< phi 0.25, phi.25 0.024, band max 0.267, halves z +2.6/+3.0];  units2 end 0.008 [< phi 0.25, phi.25 0.027, band max 0.338, halves z +1.0/+1.6]
+  prev word    pieces start 0.055 [>= phi 0.5, phi.25 0.002, band max 0.280, halves z +6.9/+9.2];  units1 start 0.075 [>= phi 0.5, phi.25 0.006, band max 0.254, halves z +12.6/+11.9];  units2 start 0.071 [>= phi 0.5, phi.25 0.001, band max 0.273, halves z +8.7/+11.9]
+  word index   pieces start 0.039 [< phi 0.25, phi.25 0.064, band max 0.020, halves z +5.6/+8.0];  pieces end 0.029 [< phi 0.25, phi.25 0.045, band max 0.014, halves z +3.7/+5.0];  units1 start 0.033 [< phi 0.25, phi.25 0.079, band max 0.004, halves z +10.9/+6.3];  units1 end 0.018 [< phi 0.25, phi.25 0.068, band max 0.010, halves z +3.5/+3.1];  units2 start 0.040 [< phi 0.25, phi.25 0.053, band max 0.012, halves z +5.7/+7.5];  units2 end 0.015 [< phi 0.25, phi.25 0.034, band max 0.014, halves z +3.5/+3.8]
+  line index   pieces start 0.009 [< phi 0.25, phi.25 0.020, band max 0.012, halves z +0.5/+0.8];  pieces end 0.003 [< phi 0.25, phi.25 0.012, band max 0.013, halves z +0.2/-0.2];  units1 start 0.003 [< phi 0.25, phi.25 0.026, band max 0.004, halves z +1.7/-0.3];  units1 end 0.004 [>= phi 0.25, phi.25 -0.000, band max 0.006, halves z +2.1/-0.5];  units2 start 0.004 [< phi 0.25, phi.25 0.022, band max 0.010, halves z -1.3/+0.4];  units2 end -0.001 [< phi 0.25, phi.25 -0.001, band max 0.011, halves z -0.6/-0.3]
+  paragraph    pieces start 0.015 [< phi 0.25, phi.25 0.025, band max 0.005, halves z +4.4/+2.2];  pieces end 0.010 [< phi 0.25, phi.25 0.013, band max 0.004, halves z +1.8/+0.9];  units1 start 0.012 [< phi 0.25, phi.25 0.019, band max 0.002, halves z +9.4/+4.7];  units1 end 0.003 [< phi 0.25, phi.25 0.020, band max 0.002, halves z +2.1/+0.5];  units2 start 0.019 [>= phi 0.25, phi.25 0.013, band max 0.004, halves z +4.8/+2.2];  units2 end 0.004 [< phi 0.25, phi.25 0.012, band max 0.005, halves z +1.1/-0.5]
+  => A no for the drivers: prev first, word index, line index (a frame by rule in 25 % of the words or more would show, both halves);  reaches A-ext phi 0.25 and above the band of languages: paragraph;  reaches it but inside the band: seam unit, seam piece, prev word;  not measured as a rule: every other driver
+  length       units2 start 0.252 (z +43.1); B 0.043; band {'band median': 0.216, 'band max': 0.335, 'band min': 0.011, 'latin max': 0.24, 'Platearius': 0.204}
+  seam x index units2 start 0.109 (z +17.6); B 0.004; band {'band median': 0.036, 'band max': 0.183, 'band min': -0.003, 'latin max': 0.044, 'Platearius': 0.039}
+
+##### hand 3 (checks in the shape of hand 2, band at size hand)
+  MI start-end  pieces : A-ext seam unit phi 1 0.016 < band min 0.052 < B 0.113 < manuscript 0.166 < A-int 0.262 < Platearius 0.320 < band median 0.368 < latin max 0.380 < band max 0.617
+  MI start-core pieces : A-ext seam unit phi 1 0.025 < A-int 0.033 < band min 0.049 < manuscript 0.097 < B 0.103 < band median 0.312 < Platearius 0.337 < latin max 0.392 < band max 0.869
+  MI core-end   pieces : A-ext seam unit phi 1 0.021 < A-int 0.043 < band min 0.055 < manuscript 0.081 < B 0.105 < band median 0.303 < Platearius 0.303 < latin max 0.363 < band max 0.750
+  MI start-end  units1 : A-ext seam unit phi 1 0.001 < band min 0.012 < B 0.021 < A-int 0.050 < manuscript 0.096 < band median 0.185 < Platearius 0.189 < latin max 0.196 < band max 0.389
+  MI start-core units1 : band min 0.140 < B 0.191 < A-ext seam unit phi 1 0.268 < manuscript 0.411 < band median 0.471 < A-int 0.492 < Platearius 0.526 < latin max 0.579 < band max 0.718
+  MI core-end   units1 : A-ext seam unit phi 1 0.091 < band min 0.150 < B 0.196 < manuscript 0.284 < A-int 0.407 < band median 0.444 < Platearius 0.484 < latin max 0.518 < band max 0.736
+  MI start-end  units2 : A-ext seam unit phi 1 0.023 < band min 0.034 < A-int 0.064 < B 0.134 < manuscript 0.183 < Platearius 0.357 < latin max 0.390 < band median 0.413 < band max 0.614
+  MI start-core units2 : band min 0.049 < B 0.073 < A-ext seam unit phi 1 0.091 < manuscript 0.174 < Platearius 0.293 < band median 0.297 < latin max 0.340 < A-int 0.363 < band max 0.566
+  MI core-end   units2 : A-ext seam unit phi 1 0.012 < B 0.108 < band min 0.110 < manuscript 0.219 < A-int 0.303 < Platearius 0.316 < band median 0.328 < latin max 0.348 < band max 0.633
+  seam unit    pieces start 0.079 [>= phi 0.25, phi.25 0.033, band max 0.174, halves z +9.7/+12.8];  units1 start 0.103 [>= phi 0.25, phi.25 0.027, band max 0.152, halves z +20.4/+20.6];  units2 start 0.091 [>= phi 0.25, phi.25 0.019, band max 0.157, halves z +14.8/+14.8]
+  seam piece   pieces start 0.093 [>= phi 0.25, phi.25 0.040, band max 0.337, halves z +11.6/+16.7];  units1 start 0.117 [>= phi 0.25, phi.25 0.047, band max 0.254, halves z +17.0/+20.5];  units2 start 0.114 [>= phi 0.25, phi.25 0.028, band max 0.317, halves z +15.6/+15.6]
+  prev first   pieces end 0.037 [< phi 0.25, phi.25 0.051, band max 0.346, halves z +4.2/+4.1];  units1 end 0.014 [< phi 0.25, phi.25 0.024, band max 0.267, halves z +0.8/+1.2];  units2 end 0.011 [< phi 0.25, phi.25 0.027, band max 0.338, halves z +0.9/+1.7]
+  prev word    pieces start 0.050 [>= phi 0.5, phi.25 0.002, band max 0.280, halves z +9.2/+9.0];  units1 start 0.070 [>= phi 0.5, phi.25 0.006, band max 0.254, halves z +18.9/+15.9];  units2 start 0.064 [>= phi 0.5, phi.25 0.001, band max 0.273, halves z +13.1/+10.9]
+  word index   pieces start 0.047 [< phi 0.25, phi.25 0.064, band max 0.020, halves z +6.8/+8.4];  pieces end 0.029 [< phi 0.25, phi.25 0.045, band max 0.014, halves z +4.0/+5.3];  units1 start 0.045 [< phi 0.25, phi.25 0.079, band max 0.004, halves z +9.2/+14.1];  units1 end 0.028 [< phi 0.25, phi.25 0.068, band max 0.010, halves z +5.9/+5.4];  units2 start 0.053 [< phi 0.25, phi.25 0.053, band max 0.012, halves z +6.7/+9.7];  units2 end 0.026 [< phi 0.25, phi.25 0.034, band max 0.014, halves z +5.3/+6.8]
+  line index   pieces start 0.007 [< phi 0.25, phi.25 0.020, band max 0.012, halves z -1.4/+1.1];  pieces end 0.007 [< phi 0.25, phi.25 0.012, band max 0.013, halves z -0.6/+0.3];  units1 start 0.001 [< phi 0.25, phi.25 0.026, band max 0.004, halves z -0.4/+1.6];  units1 end 0.003 [>= phi 0.25, phi.25 -0.000, band max 0.006, halves z -0.2/+0.2];  units2 start 0.001 [< phi 0.25, phi.25 0.022, band max 0.010, halves z -0.9/+1.0];  units2 end 0.003 [>= phi 0.25, phi.25 -0.001, band max 0.011, halves z -0.0/-0.0]
+  paragraph    pieces start 0.019 [< phi 0.25, phi.25 0.025, band max 0.005, halves z +5.0/+3.8];  pieces end 0.010 [< phi 0.25, phi.25 0.013, band max 0.004, halves z +1.8/+1.8];  units1 start 0.021 [>= phi 0.25, phi.25 0.019, band max 0.002, halves z +6.5/+8.7];  units1 end 0.003 [< phi 0.25, phi.25 0.020, band max 0.002, halves z +1.7/+1.1];  units2 start 0.021 [>= phi 0.25, phi.25 0.013, band max 0.004, halves z +4.1/+4.9];  units2 end 0.007 [< phi 0.25, phi.25 0.012, band max 0.005, halves z +2.0/+1.3]
+  => A no for the drivers: prev first, word index, line index (a frame by rule in 25 % of the words or more would show, both halves);  reaches A-ext phi 0.25 and above the band of languages: paragraph;  reaches it but inside the band: seam unit, seam piece, prev word;  not measured as a rule: every other driver
+  length       units2 start 0.227 (z +47.3); B 0.043; band {'band median': 0.216, 'band max': 0.335, 'band min': 0.011, 'latin max': 0.24, 'Platearius': 0.204}
+  seam x index units2 start 0.113 (z +19.6); B 0.004; band {'band median': 0.036, 'band max': 0.183, 'band min': -0.003, 'latin max': 0.044, 'Platearius': 0.039}
