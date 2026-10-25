@@ -699,3 +699,64 @@ and A with the seam as open, the end bound to the start and the core):
   hand 3     pieces  0.079: 65 of 513 texts (12.7%) reach it, Latin max 0.072;  castilian_libro_formas_imagenes 0.174, castilian_libros_saber_astronomia 0.171, enhg_landregister_sorau_unruh_nitze 0.159, enhg_runtingerbuch_angehorige_kontor_der_familie_runtinger 0.157, castilian_propietatibus_rerum 0.156, geez_bible_exodus 0.139, castilian_libro_ajedrez_dados_tablas 0.135, castilian_cronica_alfonso_x_sancho_iv 0.134
   hand 3     units1  0.103: 7 of 513 texts (1.4%) reach it, Latin max 0.030;  castilian_libro_formas_imagenes 0.152, castilian_propietatibus_rerum 0.128, castilian_libros_saber_astronomia 0.122, tamil_tiruvacakam 0.111, sanskrit_vagbhata_astangahrdaya 0.108, sanskrit_pancatantra 0.108, castilian_libro_ajedrez_dados_tablas 0.103
   hand 3     units2  0.091: 22 of 513 texts (4.3%) reach it, Latin max 0.045;  castilian_libro_formas_imagenes 0.157, castilian_libros_saber_astronomia 0.155, castilian_propietatibus_rerum 0.143, enhg_landregister_sorau_unruh_nitze 0.142, enhg_runtingerbuch_angehorige_kontor_der_familie_runtinger 0.140, tibetan_kangyur_vinaya_vol1 0.137, geez_bible_exodus 0.129, castilian_libro_ajedrez_dados_tablas 0.125
+
+==============================================================================================================
+HYBRID WITH THE END FROM THE CORE (A-ext seam phi 0.5 / 0.25 for the start, A-int's end, core turned per word)
+Prediction for the hybrid with the end from the core (written before it ran):
+  the seam as the hybrid of the same phi (phi 0.5: 0.09 to 0.15 of the start, above the manuscript; phi 0.25: 0.02 to
+  0.05, below it), so the manuscript's seam falls between phi 0.25 and 0.5. MI core <-> end at A-int's level
+  (units2 0.15 to 0.30), at or above the manuscript (0.15 to 0.23). MI start <-> end near zero (start from the seam,
+  end from the core's last unit, which share nothing): it misses the manuscript's 0.12 to 0.23 like the hybrid.
+  So it hits the seam and the core-end axis, not the start-end axis.
+  voynich-24: the seam ~0.13 (phi 0.5) or ~0.02 (phi 0.25), the manuscript between them; MI start <-> end above the
+  hybrid (0.01) and below A-int (0.26); MI start <-> core near A-int (units1 0.49, units2 0.36; the manuscript 0.43,
+  0.21). Three axes hit (seam, start-end, start-core) at a phi between 0.25 and 0.5 = the shape of the machine.
+  outcome of voynich-24's prediction (a) for the MI: B-seam units2 start-end 0.174 against B 0.134, predicted 0.11 to 0.13: NOT met
+  hybrid-int phi 0.5 [hand 2]                  MI s-e pieces 0.022(+13.1)  units1 -0.001(-1.0)  units2 0.042(+24.5)
+                                               by seam unit: pieces start 0.126(+26.6)  pieces end 0.005(+0.9)  units1 start 0.165(+49.1)  units1 end -0.003(-0.8)  units2 start 0.124(+25.5)  units2 end 0.008(+2.0)
+  hybrid-int phi 0.25 [hand 2]                 MI s-e pieces 0.029(+16.0)  units1 0.002(+2.3)  units2 0.065(+33.0)
+                                               by seam unit: pieces start 0.034(+6.8)  pieces end 0.004(+1.3)  units1 start 0.039(+19.6)  units1 end 0.006(+1.2)  units2 start 0.026(+5.9)  units2 end -0.002(-0.4)
+  hybrid-int phi 0.5 [five pages]              MI s-e pieces 0.001(+0.2)  units1 -0.001(-0.2)  units2 0.073(+10.2)
+                                               by seam unit: pieces start 0.108(+8.9)  pieces end -0.032(-2.5)  units1 start 0.132(+15.2)  units1 end -0.023(-2.7)  units2 start 0.136(+8.6)  units2 end -0.018(-1.2)
+  hybrid-int phi 0.25 [five pages]             MI s-e pieces 0.005(+0.9)  units1 -0.007(-1.9)  units2 0.012(+1.7)
+                                               by seam unit: pieces start 0.049(+3.5)  pieces end 0.038(+3.0)  units1 start 0.030(+2.3)  units1 end -0.008(-0.6)  units2 start 0.011(+0.8)  units2 end -0.005(-0.4)
+
+##### five pages on the axes (checks in the shape of five pages); seam = share of the start explained by the seam unit
+                           seam pieces     seam units1     seam units2   MI pieces s-e   MI units1 s-e   MI units2 s-e   MI units1 s-c   MI units2 s-c   MI units1 c-e   MI units2 c-e
+  manuscript                     0.069           0.071           0.076           0.070           0.084           0.115           0.257           0.094           0.168           0.150
+  B                              0.007          -0.011          -0.009           0.061           0.033           0.079           0.045           0.054           0.048           0.055
+  A-int                         -0.010          -0.002          -0.007           0.217           0.061           0.175           0.404           0.228           0.360           0.155
+  B-seam                         0.399           0.256           0.332           0.069           0.035           0.056           0.078           0.011           0.067           0.093
+  hybrid                         0.112           0.143           0.115          -0.002           0.004           0.011           0.025          -0.000           0.015          -0.018
+  hybrid-int phi 0.5             0.108           0.132           0.136           0.001          -0.001           0.073           0.107           0.015           0.241           0.067
+  hybrid-int phi 0.25            0.049           0.030           0.011           0.005          -0.007           0.012           0.077           0.010           0.146           0.104
+
+##### hand 1 on the axes (checks in the shape of hand 2); seam = share of the start explained by the seam unit
+                           seam pieces     seam units1     seam units2   MI pieces s-e   MI units1 s-e   MI units2 s-e   MI units1 s-c   MI units2 s-c   MI units1 c-e   MI units2 c-e
+  manuscript                     0.048           0.047           0.063           0.132           0.070           0.197           0.380           0.174           0.294           0.224
+  B                              0.011           0.004           0.002           0.113           0.021           0.134           0.191           0.073           0.196           0.108
+  A-int                          0.009          -0.001           0.002           0.262           0.050           0.064           0.492           0.363           0.407           0.303
+  B-seam                         0.393           0.201           0.354           0.115           0.038           0.174           0.291           0.121           0.302           0.154
+  hybrid                         0.127           0.154           0.089          -0.005           0.000           0.012           0.108           0.036           0.043           0.003
+  hybrid-int phi 0.5             0.126           0.165           0.124           0.022          -0.001           0.042           0.236           0.095           0.358           0.205
+  hybrid-int phi 0.25            0.034           0.039           0.026           0.029           0.002           0.065           0.286           0.102           0.396           0.178
+
+##### hand 2 on the axes (checks in the shape of hand 2); seam = share of the start explained by the seam unit
+                           seam pieces     seam units1     seam units2   MI pieces s-e   MI units1 s-e   MI units2 s-e   MI units1 s-c   MI units2 s-c   MI units1 c-e   MI units2 c-e
+  manuscript                     0.071           0.096           0.091           0.210           0.100           0.225           0.433           0.212           0.323           0.233
+  B                              0.011           0.004           0.002           0.113           0.021           0.134           0.191           0.073           0.196           0.108
+  A-int                          0.009          -0.001           0.002           0.262           0.050           0.064           0.492           0.363           0.407           0.303
+  B-seam                         0.393           0.201           0.354           0.115           0.038           0.174           0.291           0.121           0.302           0.154
+  hybrid                         0.127           0.154           0.089          -0.005           0.000           0.012           0.108           0.036           0.043           0.003
+  hybrid-int phi 0.5             0.126           0.165           0.124           0.022          -0.001           0.042           0.236           0.095           0.358           0.205
+  hybrid-int phi 0.25            0.034           0.039           0.026           0.029           0.002           0.065           0.286           0.102           0.396           0.178
+
+##### hand 3 on the axes (checks in the shape of hand 2); seam = share of the start explained by the seam unit
+                           seam pieces     seam units1     seam units2   MI pieces s-e   MI units1 s-e   MI units2 s-e   MI units1 s-c   MI units2 s-c   MI units1 c-e   MI units2 c-e
+  manuscript                     0.079           0.103           0.091           0.166           0.096           0.183           0.411           0.174           0.284           0.219
+  B                              0.011           0.004           0.002           0.113           0.021           0.134           0.191           0.073           0.196           0.108
+  A-int                          0.009          -0.001           0.002           0.262           0.050           0.064           0.492           0.363           0.407           0.303
+  B-seam                         0.393           0.201           0.354           0.115           0.038           0.174           0.291           0.121           0.302           0.154
+  hybrid                         0.127           0.154           0.089          -0.005           0.000           0.012           0.108           0.036           0.043           0.003
+  hybrid-int phi 0.5             0.126           0.165           0.124           0.022          -0.001           0.042           0.236           0.095           0.358           0.205
+  hybrid-int phi 0.25            0.034           0.039           0.026           0.029           0.002           0.065           0.286           0.102           0.396           0.178

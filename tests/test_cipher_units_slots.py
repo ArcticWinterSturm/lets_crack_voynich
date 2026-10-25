@@ -112,3 +112,15 @@ def test_b_seam_machine_turns_by_the_seam():
     hybrid = slots.machine_doc("hybrid", "hybrid", "seam unit", 0.5, shape, frames, plaintext, wheel, [("o", "l")], rng)
     words = [w for line in hybrid.lines for w in line]
     assert sum(w[:2] == ((("q",),), (("o",),)) for w in words) > 0.9 * len(words)
+
+
+def test_hybrid_int_end_follows_the_core():
+    rng = random.Random(8)
+    wheel = slots.cu.f57v_wheel()
+    plaintext = ["abcdefghilmnopqrstuxyz" * 40]
+    shape = slots.Doc("shape", [[((("d",),),)] * 8 for _ in range(60)], [slots.LineMeta(f"p{n // 20}", n % 20, n % 20 == 0) for n in range(60)])
+    frames = {"start": ([("q", "o"), ("s",)], [1.0, 1.0]), "end": ([("d", "y"), ("n",), ("l",), ("r",)], [1.0, 1.0, 1.0, 1.0])}
+    doc = slots.machine_doc("hint", "hybrid-int", "seam unit", 0.5, shape, frames, plaintext, wheel, [("o", "l")], rng)
+    cut = slots.cu.segment(slots.cu.Text("hint", doc.lines))
+    result = slots.measure(doc, cut, 8, rng)
+    assert result["mi|units1|core-end"].value > 0.2
