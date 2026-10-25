@@ -67,10 +67,10 @@ Test      every machine x axis of the grid writes Latin (data/period, folded; th
           dy and ody (last), daiin (whole word); the share of tokens among the 50 commonest types of the book;
           I(unit; place in the word); H(unit | unit before) inside the word; core types per 1000 cores. Held, the
           hands taken as their first BLOCK_WORDS words like the machines' texts (core types grow slower than the
-          text): a block's rate >= half the lowest hand's and its share >= the lowest hand's - 0.1; H inside the
-          hands' band +- 0.15, I inside it +- 0.1, core types from half the lowest hand's to twice the highest (two-
-          sided: a text more regular than the book, the counter's H 1.9, is degenerate, not a hit; the first run's
-          one-sided bands are printed beside as "one-sided").
+          text): a block's rate >= half the lowest hand's and its share >= the lowest hand's - 0.1; the shape
+          inside the word under the fixed rule ShapeBands (H +- 0.15, I +- 0.1, core types half to twice, closed
+          from below: a text more regular than the book is degenerate, not a hit). The bands were made two-sided
+          after the first numbers of the counter were seen; the one-sided count is printed beside ("1-sided").
 Check     of the path (controller 25 Oct: without it "0 of n" cannot be told from thresholds the reading path never
           reaches): (a) hand 2 written back through the writer and the reader (frame copy, core copied: the
           ceiling), (b) hand 2 with its words shuffled over the text, through the same path; both must hold
@@ -143,13 +143,42 @@ COUNTER_SCOPES = LETTER_SCOPES
 COUNTER_FRAMES = ("none", "copy", "seam", "place")
 RATE_SHARE = 0.5
 PLACE_SLACK = 0.1
-H_SLACK = 0.15
-I_SLACK = 0.1
 SHAPE_KEYS = ("H", "I", "cores")
 BLOCK_SHAPE = tuple(BLOCKS) + ("H", "I")
 WORD_CACHE = 50_000
 
 Units = tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class ShapeBands:
+    """
+    The rule for the shape inside the word, fixed before any run and the same for every machine and every batch
+    (controller 25 Oct 2026, review round 2): H(unit | before) inside the hands' band (lowest to highest hand, the
+    hands as long as the machine's text) widened by h_margin on both sides, I(unit; place) likewise by i_margin,
+    core types per 1000 cores from core_low x the lowest hand's to core_high x the highest. Closed from below on
+    purpose: a text under the band of variety is degenerate, not a hit (skill voynich-dev, word_link). The bands
+    were one-sided in the first run of 25 Oct and made two-sided after the counter machine's first numbers were
+    seen (H 1.9, 9 to 25 core types); the reports print the one-sided count beside ("1-sided") for that reason.
+    Not a parameter of a batch: held() takes no switch, tests/test_wheel_letter_turn.py pins the values.
+    """
+
+    h_margin: float = 0.15
+    i_margin: float = 0.1
+    core_low: float = 0.5
+    core_high: float = 2.0
+
+    def of(self, floor: dict[str, float], ceiling: dict[str, float]) -> dict[str, tuple[float, float]]:
+        """The closed band (low, high) of H, I and core types from the hands' lowest and highest values."""
+        return {
+            "H": (floor["H(unit|before)"] - self.h_margin, ceiling["H(unit|before)"] + self.h_margin),
+            "I": (floor["I(unit;place)"] - self.i_margin, ceiling["I(unit;place)"] + self.i_margin),
+            "cores": (self.core_low * floor["core types/k"], self.core_high * ceiling["core types/k"]),
+        }
+
+
+SHAPE_BANDS = ShapeBands()
+SHAPE_STAT = {"H": "H(unit|before)", "I": "I(unit;place)", "cores": "core types/k"}
 
 
 def main() -> None:
@@ -265,9 +294,9 @@ def report(args: argparse.Namespace) -> None:
     print("=" * 110)
     print(f"B  texts of the machines ({len(rows)} machines, one text each), {args.language} in the shape of hand 2, first {args.words} words")
     print("   held: a block's rate >= half the lowest hand's and its share at its place >= the lowest hand's - 0.1;")
-    print(f"   H inside the hands' band +- {H_SLACK}; I inside it +- {I_SLACK}; cores = core types per 1000 cores from half the lowest hand's to twice the highest")
-    print(f"   bands: H {floor['H(unit|before)'] - H_SLACK:.3f} to {ceiling['H(unit|before)'] + H_SLACK:.3f}, I {floor['I(unit;place)'] - I_SLACK:.3f} to {ceiling['I(unit;place)'] + I_SLACK:.3f},"
-          f" core types {floor['core types/k'] / 2:.1f} to {2 * ceiling['core types/k']:.1f}")
+    bands = SHAPE_BANDS.of(floor, ceiling)
+    print(f"   H inside the hands' band +- {SHAPE_BANDS.h_margin}; I inside it +- {SHAPE_BANDS.i_margin}; cores = core types per 1000 cores from {SHAPE_BANDS.core_low} x the lowest hand's to {SHAPE_BANDS.core_high} x the highest")
+    print(f"   bands: H {bands['H'][0]:.3f} to {bands['H'][1]:.3f}, I {bands['I'][0]:.3f} to {bands['I'][1]:.3f}, core types {bands['cores'][0]:.1f} to {bands['cores'][1]:.1f}")
     print(f"   {'group':<24} {'rule':<10} {'texts':>6}  " + "  ".join(f"{b:>6}" for b in every) + f"  {'blocks':>6}  {'bl+H+I':>6}  {'all':>6}  {'1-sided':>7}  {'top50':>6}")
     for group, members in grouped(rows):
         line = [sum(1 for _, _, h in members if h[b]) / len(members) for b in every]
@@ -363,18 +392,18 @@ def grouped(rows: list) -> list[tuple[tuple[str, str], list]]:
 
 
 def held(stats: dict[str, float], floor: dict[str, float], ceiling: dict[str, float]) -> dict[str, bool]:
-    """Which blocks the text holds, and its shape inside the word (the thresholds of the module's Test)."""
+    """Which blocks the text holds, and its shape inside the word under SHAPE_BANDS (no switch: the rule holds for every run)."""
     out = {b: stats[f"{b} rate"] >= RATE_SHARE * floor[f"{b} rate"] and stats[f"{b} at place"] >= floor[f"{b} at place"] - PLACE_SLACK for b in BLOCKS}
-    out["H"] = floor["H(unit|before)"] - H_SLACK <= stats["H(unit|before)"] <= ceiling["H(unit|before)"] + H_SLACK
-    out["I"] = floor["I(unit;place)"] - I_SLACK <= stats["I(unit;place)"] <= ceiling["I(unit;place)"] + I_SLACK
-    out["cores"] = floor["core types/k"] / 2 <= stats["core types/k"] <= 2 * ceiling["core types/k"]
+    for name, (lo, hi) in SHAPE_BANDS.of(floor, ceiling).items():
+        out[name] = lo <= stats[SHAPE_STAT[name]] <= hi
     return out
 
 
 def held_one_sided(stats: dict[str, float], floor: dict[str, float], ceiling: dict[str, float]) -> bool:
     """Everything under the first, one-sided bands of H, I and core types (a text more regular than the book passed them)."""
     blocks_ok = all(held(stats, floor, ceiling)[b] for b in BLOCKS)
-    return blocks_ok and stats["H(unit|before)"] <= ceiling["H(unit|before)"] + H_SLACK and stats["I(unit;place)"] >= floor["I(unit;place)"] - I_SLACK and stats["core types/k"] <= 2 * ceiling["core types/k"]
+    bands = SHAPE_BANDS.of(floor, ceiling)
+    return blocks_ok and stats["H(unit|before)"] <= bands["H"][1] and stats["I(unit;place)"] >= bands["I"][0] and stats["core types/k"] <= bands["cores"][1]
 
 
 DISTANCE_KEYS = tuple(f"{b} {what}" for b in BLOCKS for what in ("rate", "at place"))

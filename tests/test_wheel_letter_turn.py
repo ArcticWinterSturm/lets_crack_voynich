@@ -1,4 +1,5 @@
 import random
+import inspect
 import dataclasses
 
 import pytest
@@ -172,3 +173,27 @@ def test_path_checks_keep_every_word():
     for text in checks.values():
         assert [len(line) for line in text[0].lines] == [len(line) for line in shape[0].lines]
         assert sorted(w.units for w in wlt.words_of(text)) == sorted(w.units for w in wlt.words_of(shape))
+
+
+def test_shape_bands_are_the_fixed_two_sided_rule():
+    assert wlt.SHAPE_BANDS == wlt.ShapeBands(h_margin=0.15, i_margin=0.1, core_low=0.5, core_high=2.0)
+    with pytest.raises(dataclasses.FrozenInstanceError):
+        wlt.SHAPE_BANDS.h_margin = 9.0
+    assert list(inspect.signature(wlt.held).parameters) == ["stats", "floor", "ceiling"]
+
+
+def test_held_rejects_a_text_more_regular_than_the_book():
+    floor = {"H(unit|before)": 2.4, "I(unit;place)": 0.64, "core types/k": 58.5}
+    ceiling = {"H(unit|before)": 2.43, "I(unit;place)": 0.70, "core types/k": 86.0}
+    for b in wlt.BLOCKS:
+        floor[f"{b} rate"] = ceiling[f"{b} rate"] = 50.0
+        floor[f"{b} at place"] = ceiling[f"{b} at place"] = 0.9
+    inside = dict(floor, **{"H(unit|before)": 2.41, "I(unit;place)": 0.66, "core types/k": 70.0})
+    assert all(wlt.held(inside, floor, ceiling).values())
+    degenerate = dict(inside, **{"H(unit|before)": 1.9, "core types/k": 20.0})
+    flags = wlt.held(degenerate, floor, ceiling)
+    assert not flags["H"] and not flags["cores"]
+    assert wlt.held_one_sided(degenerate, floor, ceiling)
+    noisy = dict(inside, **{"H(unit|before)": 2.7, "I(unit;place)": 0.85})
+    flags = wlt.held(noisy, floor, ceiling)
+    assert not flags["H"] and not flags["I"]
