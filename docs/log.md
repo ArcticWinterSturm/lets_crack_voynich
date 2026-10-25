@@ -421,3 +421,13 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - → I186 zčásti artefakt: „ne“ pro řadu sedmnácti a znaky jen pro čtenáře bez jazyka (výhrada u I180, I181)
 - měření 3 (`data/sieve_pool_check_m3_run.txt`, `data/sieve_pool_check_m3u_run.txt`): 88 variant, čtení zpět 100 %, chybný klíč padá 100 %, 15 podmínek bez M2, fold = měření 2 bit po bitu; osa `l2u` 40 variant, čtenář bez osy padá 100 %
 - → I187 kontrola prošla; `l2u3` běží (25. 10. ráno 1 496 z 4 666 úloh, 2 499 z 397 358 jader = 0,63 %, stav běhu)
+
+### 25. 10. 17:48 · Horní mez pokrytí rukopisu kolem (`scripts/wheel_coverage_bound.py`, `data/wheel_coverage_bound_run.txt`; voynich-24, audit)
+
+- libovolný podřetězec kterékoli položky, pět stránek / ruce 1 / 2 / 3: jednotky 98,9 / 98,3 / 98,1 / 97,4 %, celá slova 95,1 / 93,9 / 92,1 / 88,9 %; nepokryté `ain` 14 / 228 / 594 / 773, `air` 32 / 85 / 103 / 281, `i`, `n`, `an`, `aiiin`
+- jednoznakové položky prstence 4: 90,8 / 93,5 / 90,5 / 89,2 % jednotek; všechny jednoznakové 92,2 / 94,7 / 91,5 / 90,7 %; řada 85,5 / 88,4 / 86,1 / 84,3 %; celé položky 94,3 / 95,2 / 92,8 / 91,8 % jednotek, 75,3 / 81,3 / 71,0 / 67,1 % slov
+- kusů na celé slovo (libovolný podřetězec) 2,02 / 1,82 / 1,93 / 1,96, nejdelší kus 3,06 / 3,12 / 3,07 / 3,09
+- nula „slova knihy“ (položky nahrazené náhodnými slovy rukou 1–3 stejné délky, 20 losů): pět stránek kusů 2,02 vs 1,99 ± 0,05 (z +0,7), nejdelší 3,06 vs 3,11 ± 0,06 (z −0,9); ruka 2 kusů 1,93 vs 1,78 ± 0,03 (z +4,8), nejdelší 3,07 vs 3,26 ± 0,05 (z −3,7)
+- nula „rozdané jednotky“: pět stránek z −7,0 / +8,6, ruka 2 z −5,5 / +6,6 (měří jen I88)
+- kontrola míry: vlastní text kola celými položkami 100 %; ruka 2 s přeházenými jednotkami 2,80 kusu místo 1,93
+- → I188: inventář jednotek pokrývá text, 0,11 až 0,18 z I140 je model programů; delší kusy kolo nedává líp než náhodná slova knihy

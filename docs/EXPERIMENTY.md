@@ -548,6 +548,18 @@ Otázka RemoteFoxe (24. 10.): klíč s 19 písmeny na kole s méně buňkami vy�
 
 **Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_lmreader.py`, `scripts/sieve_grammar.py`, `scripts/sieve_pool_check_m3.json`, `scripts/sieve_pool_check_m3u.json`, `data/sieve_pool_check_m3_run.txt`, `data/sieve_pool_check_m3u_run.txt`, FAKTA I187.
 
+### Horní mez pokrytí rukopisu kolem (I188)
+
+Otázka z auditu 25. 10.: nejlepší programy hrubé síly píšou na rukopisu 0,11 až 0,18 kusů (I140). Je to inventář kola, nebo model otočení a výstupu programů? Tady se povolí všechno: kterákoli položka, kterékoli otočení, kterýkoli souvislý podřetězec textu položky, pro každý kus znovu. Co zůstane nepokryté, nenapíše žádný program kola; co je pokryté, je jen strop.
+
+**Výsledek: inventář jednotek kola pokryje 98 až 99 % jednotek textu; delší kusy kolo nedává líp než náhodná slova knihy.** Pět stránek / ruce 1 / 2 / 3 s libovolným podřetězcem: jednotky 98,9 / 98,3 / 98,1 / 97,4 %, celá slova 95,1 / 93,9 / 92,1 / 88,9 %; nepokryté jsou skoro jen varianty rodiny `a` (`ain`, `air`, `an`, `aiiin`; s rodinou `a` jako jedním znakem zbývá 0,2 až 0,8 %). Jednoznakové položky prstence 4 samy pokryjí 89 až 94 % jednotek, všechny jednoznakové položky 91 až 95 %, řada sedmnácti 84 až 88 %, celé položky 92 až 95 % jednotek a 67 až 81 % celých slov. Celé slovo se složí v průměru ze 2,02 / 1,82 / 1,93 / 1,96 kusů, nejdelší kus 3,06 až 3,12 jednotky. Proti kolu, kde je každá položka nahrazená náhodným slovem rukou 1 až 3 stejné délky (20 losů), kolo f57v nevyčnívá: pět stránek z +0,7 (kusů na slovo) a −0,9 (nejdelší kus), ruka 2 z +4,8 a −3,7, tedy kolo je horší (jeho slova jsou v knize vzácná, I84, I182). Nula s rozdanými jednotkami dává z −7,0 a +8,6, ale měří jen to, že položky kola jsou stavěné jako slova knihy (I88).
+
+Co z toho plyne: číslo 0,11 až 0,18 z I140 není inventář, je to model programů (jeden druh výstupu, jedno otočení na stránku nebo slovo). Pokud kolo text píše, píše ho po jednotkách (písmeno → znak, s volbou výskytu nebo otočením po písmenu), ne opisem víceznakových kusů položek; „cizí kusy F“ hrubé síly a síta jsou pak důsledek vynuceného výstupu po kusech při pevném otočení.
+
+**Meze:** strop, ne test: po jednotkách pokryje text každý inventář, který má abecedu (stránka textu taky). Kontrola míry: vlastní text kola (prstence 1 a 3) celými položkami 100 %; ruka 2 s přeházenými jednotkami uvnitř slov potřebuje 2,80 kusu na slovo místo 1,93. Čtení kola podle RemoteFoxe (`f57v_reading.joined`), první čtení položky; slovo bere čtení kanonu s nejmenším počtem nepokrytých jednotek; `k`/`t` a `p`/`f` zvlášť, bez háčku `r`/`s`; 24 čtení na slovo nejvýš.
+
+**Soubory:** `scripts/wheel_coverage_bound.py`, `data/wheel_coverage_bound_run.txt`, FAKTA I188.
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?
