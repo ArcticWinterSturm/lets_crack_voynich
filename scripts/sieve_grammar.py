@@ -26,7 +26,7 @@ Grammar   a program is VSTUP . [0 to 2 of POHYB or UPRAVA] . VYSTUP, and a rule 
                     not built.
           Length 2: 144 programs, 3: 144 * 51 = 7 344, 4: 144 * 51^2 = 374 544 (ordered).
 Machine   program + rule + the unit of plain text (axis C: letter, group of 1-3 letters, syllable, word) + the
-          scribe: a share F of foreign pieces (an axis, F in [0.14, 0.5]: after every letter's piece the next is a
+          scribe: a share F of foreign pieces (an axis, F in F_RANGE: after every letter's piece the next is a
           null with probability F; a null is a run of as many units as the piece just written out of a random word
           of the manuscript (hands 2+3), as lamac_hruba's --plant-foreign-mode insert), 4 % errors per letter split
           evenly into a wrong letter, a letter left out, the wheel slipped one click for the rest of the word.
@@ -179,7 +179,6 @@ QS = ("none", "prefix_o", "y_to_qo")
 MARKERS = ("none", "line_first", "word_first", "word_last")
 MARKER_MODES = ("state", "pseudorandom")
 MARKER_COMBOS = tuple((m, mode) for m in MARKERS[1:] for mode in MARKER_MODES)
-F_RANGE = (0.14, 0.5)
 ERRORS = 0.04
 ROW_SIGNS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "t", "y", "e")
 FOLD = {"v": "u", "w": "u", "j": "i", "y": "i", "k": "c", "z": "s", "x": "s"}
@@ -192,7 +191,12 @@ SPAN_GRAINS = ("unit", "sign")
 SPAN = re.compile(r"(fw|bw)([123x])(stop|run|fit)?")
 SYLLABLE = re.compile(r"[^aeiou]*[aeiou]+(?:[^aeiou]+$)?")
 DRAWS = 20
-F_GRID = (0.14, 0.23, 0.32, 0.41, 0.5)
+# F is the share of FOREIGN pieces (a null after a letter's piece with probability F: exactly F of the pieces under
+# inside nulls, more under null words). The best programs write 0.11 to 0.18 of the manuscript's pieces (FAKTA I140),
+# so 0.82 to 0.89 are foreign; until 25 Oct 2026 the grid stopped at 0.5, the written share 0.14 taken for the
+# foreign one. 0.14, 0.32 and 0.5 stay from the old grid for comparison. sieve_axes.AXIS_F is this grid.
+F_GRID = (0.14, 0.32, 0.5, 0.7, 0.82, 0.89)
+F_RANGE = (F_GRID[0], F_GRID[-1])
 KEEP = 0.95
 SEED = 7
 PILOT_L3 = 1000

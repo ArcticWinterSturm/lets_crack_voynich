@@ -162,3 +162,24 @@ def test_a_shrunk_alphabet_is_the_pythons(monkeypatch):
                 got.append((pages, lost, r.getstate(), sx.readback(device, core, "latin", 777, pages=6)))
             assert native_sieve.same(got[0][:2], got[1][:2]), str(core)
             assert got[0][2:] == got[1][2:], str(core)
+
+
+@needs_native
+def test_long_words_at_the_top_of_the_f_grid_are_the_pythons(monkeypatch):
+    """Inside nulls at the highest F with a unit of syllables or words: the symbol buffer grows (error 3 until 25 Oct 2026)."""
+    import sieve_pool as sp
+    import sieve_axes as sx
+
+    monkeypatch.chdir(DATA)
+    core = sx.Core(sx.sg.Program((1, "item"), (), (1, "spoke")), "none", 0, "any")
+    device = sp.device_of(core.program)
+    for unit in ("syllable", "word"):
+        scribe = sx.Scribe(unit, "inside", "update", "none", "none", "state")
+        got = []
+        for active in (False, True):
+            monkeypatch.setattr(native_sieve, "ACTIVE", active)
+            r = random.Random(3)
+            pages, lost = sx.generate(device, core, scribe, "latin", max(sx.AXIS_F), r, "2")
+            got.append((pages, lost, r.getstate()))
+        assert native_sieve.same(got[0][:2], got[1][:2]), unit
+        assert got[0][2] == got[1][2]

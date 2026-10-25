@@ -419,16 +419,24 @@ def shape_tables(hand: str, pages: int | None = None) -> tuple:
 _BUFFERS: dict = {}
 
 
-def buffers(tokens: int) -> dict:
+def buffers(tokens: int, syms: int = 0) -> dict:
+    """The walk's output arrays for `tokens` words; the symbols of the distinct words at least `syms` (64 a word by default)."""
+    syms = max(tokens * 64, syms)
     b = _BUFFERS.get("b")
-    if b is None or b["tokens"] < tokens:
+    if b is None or b["tokens"] < tokens or b["cap_syms"] < syms:
         hcap = 1
         while hcap < 2 * tokens:
             hcap *= 2
         b = {"tokens": tokens, "tok_type": (I32 * tokens)(), "type_off": (I32 * tokens)(), "type_len": (I32 * tokens)(),
-             "type_syms": (I32 * (tokens * 64))(), "hash": (I32 * hcap)(), "hcap": hcap, "cap_syms": tokens * 64}
+             "type_syms": (I32 * syms)(), "hash": (I32 * hcap)(), "hcap": hcap, "cap_syms": syms}
         _BUFFERS["b"] = b
     return b
+
+
+def wire_buffers(w: "Walk", b: dict, tokens: int) -> None:
+    for name in ("tok_type", "type_off", "type_len", "type_syms", "hash"):
+        setattr(w, name, ctypes.addressof(b[name]))
+    w.cap_tokens, w.cap_types, w.cap_syms, w.hcap = tokens, tokens, b["cap_syms"], b["hcap"]
 
 
 def prepare(device, core, scribe, group: str, f: float, errors: float, rng: random.Random, shape: tuple) -> tuple | None:
@@ -487,9 +495,7 @@ def prepare(device, core, scribe, group: str, f: float, errors: float, rng: rand
     w.unit_kind, w.null_kind, w.nullstate = UNIT_KINDS.index(scribe.unit), NULL_KINDS.index(scribe.null), ("update", "skip").index(scribe.nullstate)
     w.q_mode, w.marker, w.pseudo = Q_MODES.index(scribe.q), MARKERS.index(scribe.marker), scribe.marker_mode == "pseudorandom"
     w.u_e, w.u_o, w.u_y, w.u_q, w.u_k, w.u_t, w.u_p, w.u_f = (VOCAB_ID[u] for u in ("e", "o", "y", "q", "k", "t", "p", "f"))
-    for name in ("tok_type", "type_off", "type_len", "type_syms", "hash"):
-        setattr(w, name, ctypes.addressof(b[name]))
-    w.cap_tokens, w.cap_types, w.cap_syms, w.hcap = tokens, tokens, b["cap_syms"], b["hcap"]
+    wire_buffers(w, b, tokens)
     return w, (m, g, src, keep, b, seam_off, seam_word, lines, page_lines), ut
 
 
@@ -509,6 +515,13 @@ def generate(device, core, scribe, group: str, f: float, rng: random.Random, han
     state = rng.getstate()
     put_rng(state, w.rng)
     LIB.sn_walk(ctypes.byref(w))
+    while w.error == 3:
+        # The distinct words outgrew the symbol buffer (long words: inside nulls at a high F, 25 Oct 2026). The walk
+        # starts from scratch on every call, so the same state redone with a larger buffer gives the same text.
+        b = buffers(w.cap_tokens, 4 * b["cap_syms"])
+        wire_buffers(w, b, w.cap_tokens)
+        put_rng(state, w.rng)
+        LIB.sn_walk(ctypes.byref(w))
     if w.error:
         raise RuntimeError(f"native_sieve walk: error {w.error} for {core} / {scribe}")
     take_rng(rng, state, w.rng)

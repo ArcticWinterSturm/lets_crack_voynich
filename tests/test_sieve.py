@@ -75,3 +75,29 @@ def test_bench_reading_switches_the_machine_side_and_restores_the_canon():
         assert sg.units_of("pchchy") == ("p", "e", "e", "y")
     assert sg.units_of("pchchy") == before
     assert sg.BENCH == "ee"
+
+
+def test_the_f_axis_reaches_the_manuscripts_share_of_foreign_pieces():
+    """F is the share of FOREIGN pieces; the best programs write 0.11 to 0.18 of the manuscript's (FAKTA I140)."""
+    import sieve_axes as sx
+
+    assert sx.AXIS_F is sg.F_GRID
+    assert sg.F_RANGE == (sg.F_GRID[0], sg.F_GRID[-1])
+    assert max(sg.F_GRID) >= 1 - 0.11 - 0.01
+    assert any(0.82 <= f <= 0.89 for f in sg.F_GRID[:-1]), "two points inside the manuscript's regime"
+    assert {0.14, 0.32, 0.5} <= set(sg.F_GRID), "the old regime stays for comparison"
+
+
+def test_f_is_the_share_of_foreign_units_under_inside_nulls(monkeypatch):
+    from pathlib import Path
+
+    import sieve_axes as sx
+    import sieve_f_regime_check as check
+
+    monkeypatch.chdir(Path(sg.__file__).resolve().parent.parent / "data")
+    monkeypatch.setattr(check, "SHARE_PAGES", 2)
+    core = sx.Core(sg.Program((1, "item"), (), (1, "spoke")), "none", 0, "any")
+    scribe = sx.Scribe("letter", "inside", "update", "prefix_o_seam", "word_first", "state")
+    for f in (0.3, 0.85):
+        share, _ = check.foreign_share(core, scribe, f)
+        assert abs(share - f) < 0.04, (f, share)

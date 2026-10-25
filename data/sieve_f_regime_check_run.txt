@@ -1,0 +1,96 @@
+F axis of the sieve: old grid (0.14, 0.23, 0.32, 0.41, 0.5), new grid (0.14, 0.32, 0.5, 0.7, 0.82, 0.89) (sieve_grammar.F_GRID = sieve_axes.AXIS_F), plants' centre range (0.14, 0.89).
+Kept conditions (measure 3): M1 M4 M6 M7 M8 M9e M9a M11 M13 M15 M16 M21 M27h M27x M28
+PREDICTION (written before the numbers): (1) inside nulls: share = F, words grow as 1/(1-F); null words: share
+  above F and capped by the line (a null word is as long as the word before it, the line keeps its words), the word
+  length flat in F. (2) centre 0.85: on the old grid the plants with inside nulls fail the conditions that move with
+  the share of nulls (their texts at F <= 0.5 have shorter words and fewer nulls), on the new grid they pass (0.82
+  and 0.89 lie on both sides); the plants with null words fail less on the old grid (their share saturates).
+  Centre 0.3 passes on both grids. The plants at 0.85 lie outside the manuscript's band in word length (inside).
+
+== (1) foreign share of the units / units per word, by null mode x unit C (8 pages of hand 2, core in1item . out1spoke | none k0 | cell any | quarters none, errors 0)
+  unit      nulls           0.14        0.3       0.32        0.5        0.7       0.82       0.85       0.89
+  letter    inside     0.14/4.1   0.28/4.9   0.31/5.1   0.49/6.9   0.70/11.6  0.81/18.4  0.84/22.4  0.88/29.9
+  letter    word       0.12/3.5   0.27/3.5   0.29/3.4   0.48/3.4   0.64/3.3   0.72/3.4   0.76/3.4   0.77/3.3 
+  letter    seamword   0.12/3.5   0.27/3.5   0.29/3.5   0.43/3.5   0.61/3.5   0.74/3.5   0.75/3.5   0.78/3.5 
+  group     inside     0.14/6.8   0.29/8.3   0.31/8.4   0.49/11.5  0.69/19.4  0.81/30.3  0.84/37.2  0.88/50.9
+  group     word       0.24/6.0   0.41/6.0   0.40/6.0   0.58/6.1   0.73/6.2   0.81/5.8   0.84/6.2   0.85/5.8 
+  group     seamword   0.22/5.9   0.42/6.2   0.41/6.0   0.60/6.3   0.76/6.6   0.82/6.1   0.83/5.9   0.85/6.3 
+  syllable  inside     0.15/10.5  0.29/12.5  0.30/12.7  0.49/17.4  0.68/28.3  0.81/45.9  0.84/55.5  0.88/75.3
+  syllable  word       0.27/9.0   0.49/9.1   0.50/9.1   0.65/9.2   0.78/8.8   0.84/8.6   0.85/8.4   0.86/8.3 
+  syllable  seamword   0.29/9.2   0.49/9.1   0.51/9.2   0.68/9.2   0.81/9.3   0.84/9.0   0.86/8.6   0.87/8.6 
+  word      inside     0.13/24.0  0.30/29.6  0.31/30.1  0.48/40.0  0.68/65.2  0.81/107.8  0.84/130.4  0.88/177.3
+  word      word       0.46/21.4  0.68/22.7  0.70/22.9  0.81/23.3  0.86/21.9  0.88/20.9  0.88/21.3  0.89/21.1
+  word      seamword   0.50/22.2  0.70/23.1  0.70/23.0  0.81/22.9  0.86/22.2  0.88/21.4  0.88/20.7  0.89/20.8
+
+== (2) planted machines (0, 1, 2, 3) at the centre F (0.85, 0.3): 4 draws x 9 languages x F (0.14, 0.23, 0.32, 0.41, 0.5, 0.7, 0.82, 0.89) (2304 texts, 2 processes)
+
+  plant 0 hand 1 centre F 0.85 (oldczech): in1item . out1spoke | none k0 | cell any | quarters none || letter null inside state update q none marker none state   (ring 1 writes its own item, no turn)
+    own text: foreign share of the units 0.84, 22.4 units a word; M22 19.12, manuscript's band (2.5137272464863645, 3.862838564905286); outside the manuscript's band in the kept: M1 M9e M21 M27h M27x
+    old grid: joint 0% of 4 draws; joint passes at F -
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 0% M15 100% M16 100% M21 100% M27h 0% M27x 0% M28 100%
+      the best text of a draw failing jointly misses: M27h 4, M13 4, M27x 4
+    new grid: joint 100% of 4 draws; joint passes at F {0.82: 27, 0.89: 26}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    (114 s)
+
+  plant 1 hand 2 centre F 0.85 (latin): in1item . out1spoke | page k0 | cell beak | quarters none || group null word state update q none marker line_first state   (ring 1 item, beak, page)
+    own text: foreign share of the units 0.84, 6.3 units a word; M22 4.71, manuscript's band (2.5221688754559426, 3.9500994558065337); outside the manuscript's band in the kept: M1 M7 M9a M11 M13
+    old grid: joint 100% of 4 draws; joint passes at F {0.14: 4, 0.23: 13, 0.32: 1, 0.41: 1}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    new grid: joint 100% of 4 draws; joint passes at F {0.14: 4, 0.32: 1, 0.7: 2, 0.82: 6, 0.89: 3}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    (95 s)
+
+  plant 2 hand 3 centre F 0.85 (frm): in1item . out1spoke | line k1 | cell quarter | quarters none || syllable null seamword state update q prefix_o_seam marker line_first pseudorandom   (ring 1 item from quarter 1)
+    own text: foreign share of the units 0.86, 8.8 units a word; M22 7.84, manuscript's band (2.4035655542827983, 3.9659400271419822); outside the manuscript's band in the kept: M1 M9a M27h M27x
+    old grid: joint 100% of 4 draws; joint passes at F {0.14: 1, 0.23: 11, 0.32: 14, 0.41: 15, 0.5: 14}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    new grid: joint 100% of 4 draws; joint passes at F {0.14: 1, 0.32: 14, 0.5: 14, 0.7: 17, 0.82: 17, 0.89: 14}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    (131 s)
+
+  plant 3 hand 1 centre F 0.85 (frm): in1item . out1spoke | word k3 | cell one | quarters inscriptions char input || word null inside state skip q prefix_o_seam marker word_first state   (ring 1 item, inscriptions after a letter on the input)
+    own text: foreign share of the units 0.84, 135.5 units a word; M22 73.36, manuscript's band (2.5137272464863645, 3.862838564905286); outside the manuscript's band in the kept: M1 M6 M9e M11 M21 M27h M27x
+    old grid: joint 100% of 4 draws; joint passes at F {0.14: 2, 0.23: 12, 0.32: 25, 0.41: 24, 0.5: 25}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    new grid: joint 100% of 4 draws; joint passes at F {0.14: 2, 0.32: 25, 0.5: 25, 0.7: 19, 0.82: 17, 0.89: 19}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    (191 s)
+
+  plant 0 hand 1 centre F 0.3 (oldczech): in1item . out1spoke | none k0 | cell any | quarters none || letter null inside state update q none marker none state   (ring 1 writes its own item, no turn)
+    own text: foreign share of the units 0.28, 4.9 units a word; M22 3.85, manuscript's band (2.5137272464863645, 3.862838564905286); outside the manuscript's band in the kept: M9e M11 M21 M27h
+    old grid: joint 100% of 4 draws; joint passes at F {0.23: 13, 0.32: 28}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    new grid: joint 100% of 4 draws; joint passes at F {0.32: 28}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    (119 s)
+
+  plant 1 hand 2 centre F 0.3 (latin): in1item . out1spoke | page k0 | cell beak | quarters none || group null word state update q none marker line_first state   (ring 1 item, beak, page)
+    own text: foreign share of the units 0.39, 6.2 units a word; M22 4.57, manuscript's band (2.5221688754559426, 3.9500994558065337); outside the manuscript's band in the kept: M1 M7 M9a M11
+    old grid: joint 100% of 4 draws; joint passes at F {0.14: 21, 0.23: 23, 0.32: 22, 0.41: 18, 0.5: 11}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    new grid: joint 100% of 4 draws; joint passes at F {0.14: 21, 0.32: 22, 0.5: 11}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    (98 s)
+
+  plant 2 hand 3 centre F 0.3 (frm): in1item . out1spoke | line k1 | cell quarter | quarters none || syllable null seamword state update q prefix_o_seam marker line_first pseudorandom   (ring 1 item from quarter 1)
+    own text: foreign share of the units 0.52, 9.2 units a word; M22 8.35, manuscript's band (2.4035655542827983, 3.9659400271419822); outside the manuscript's band in the kept: M1 M9a M11 M21 M27h M27x
+    old grid: joint 100% of 4 draws; joint passes at F {0.14: 5, 0.23: 18, 0.32: 21, 0.41: 20, 0.5: 17}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    new grid: joint 100% of 4 draws; joint passes at F {0.14: 5, 0.32: 21, 0.5: 17, 0.7: 17, 0.82: 15, 0.89: 14}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    (133 s)
+
+  plant 3 hand 1 centre F 0.3 (frm): in1item . out1spoke | word k3 | cell one | quarters inscriptions char input || word null inside state skip q prefix_o_seam marker word_first state   (ring 1 item, inscriptions after a letter on the input)
+    own text: foreign share of the units 0.29, 30.5 units a word; M22 16.68, manuscript's band (2.5137272464863645, 3.862838564905286); outside the manuscript's band in the kept: M1 M9e M11 M21 M27h M27x
+    old grid: joint 100% of 4 draws; joint passes at F {0.14: 27, 0.23: 22, 0.32: 23, 0.41: 19, 0.5: 17}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    new grid: joint 100% of 4 draws; joint passes at F {0.14: 27, 0.32: 23, 0.5: 17, 0.7: 12, 0.82: 10, 0.89: 9}
+      P(pass) per condition: M1 100% M4 100% M6 100% M7 100% M8 100% M9e 100% M9a 100% M11 100% M13 100% M15 100% M16 100% M21 100% M27h 100% M27x 100% M28 100%
+    (186 s)
+
+== summary: joint P(pass) per plant, old grid / new grid
+  centre F 0.85: plant 0 0% / 100%  plant 1 100% / 100%  plant 2 100% / 100%  plant 3 100% / 100%
+  centre F 0.3: plant 0 100% / 100%  plant 1 100% / 100%  plant 2 100% / 100%  plant 3 100% / 100%
+
+593 s
