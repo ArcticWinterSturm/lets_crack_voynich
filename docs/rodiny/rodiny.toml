@@ -1262,14 +1262,14 @@ note = "Output is the table of motion; the real wheel against 19 shuffled wheels
 id = "ramstav_check"
 pattern = '^ramstav_check_'
 title = "ramstav · controls"
-description = "frame = state, core = content: the real lines and frames, the cores a fixed key of the language, F 0.3 / 0.5 filler, and the manuscript's cores shuffled (scripts/lamac_ramstav.py --check)"
+description = "frame = state, core = content: the real lines and frames, the cores a fixed key of the language (shift: one key turned per frame class), F 0.3 / 0.5 filler (shift: 0.5 / 0.85), and the manuscript's cores shuffled (scripts/lamac_ramstav.py --check)"
 writeup = "ram_stav"
 status = "control"
 note = "Each part must PASS (plant: gain > max(0.05, 3 x null spread) and 12 of 16 letters; shuffled: gain within the spread) before the language's manuscript job is read."
 
 [[family]]
 id = "ramstav"
-pattern = '^ramstav_(cap1|cap2|unit|frame)_'
+pattern = '^ramstav_(cap1|cap2|unit|frame|shift)_'
 title = "ramstav · frame state, core content"
 description = "the cores of the words (a high sign with its runs of e) read by one key, the front frame the state; gain over the cores shuffled within hand x front frame x place in the line (scripts/lamac_ramstav.py)"
 writeup = "ram_stav"

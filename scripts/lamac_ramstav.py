@@ -43,9 +43,60 @@ Control   (--check) the real lines of the sample, their frames real, the cores r
 Merged    nothing beyond the canon's readings (g = m, bare h = e, j = d, b = i n, u = an, a run of i -> i); p and
           f only with --merge-pf; q only with --strip-q.
 
+Shift     (--variant shift, 25 Oct 2026, asked by the review of voynich-24 after frame failed its check) The frame
+          says where the wheel stands, the core is read at that turn: the classes of the front frame (the commonest
+          16 and the rest, --classes 17) share ONE key letter -> cell, turned by k cells per class. Parameters: one
+          key and 17 shifts instead of 17 keys.
+  Question  Is the sequence of the cores a language under one key turned by the frame class?
+  Cells     the commonest cores of the text (4/3 of the language's letters - 2, as cap1), in the order of the
+            wheel (axis I, --order): row = by the place of the core's sign (its first glyph that is not e) on
+            the row of seventeen (k 6, p and f 8, t 10, a run of e 15 where the row's c is read e, s off the row
+            = 17), ring3 = by the first item of ring 3 whose core has that sign (t 1, f and p 2, s 3, k 6, e 15);
+            inside one sign by the e before it, the glyphs after it, the spelling. The shift is counted in cells
+            of this cycle, not in places of the wheel: hands 2 and 3 write 441 core types (over 5 bits a core),
+            the row has seven places whose sign is a core's (d r k p t r e). Said by the review: one key turned per class, the order by
+            ring 3 or by the row, homophones by canon 5. Added by the agent: the cycle is the inventory sorted
+            by the sign's place, the order inside a sign, s after the row, words whose core is empty or rare
+            carry nothing and are left out of the stream.
+  Homophones  canon 5 (the cell is the sign, its occurrences tied): a cell is a core type, every occurrence of
+            a core in one class reads one letter, and the classes are tied by the one key; a letter on one cell
+            at most (--homophones 1, in the plant and in the key alike): a homophone the wheel does not show
+            would be the breaker's freedom. The spare cells carry nothing (at most a quarter, as cap1).
+  Breaker   per text: the shifts from the classes' profiles of cells (the profile of a class less the
+            profile of the text, turned to fit the largest class: under the hypothesis a class's profile is the
+            letters' profile turned by its shift), every cell turned back by its class's shift, the one key
+            annealed as cap1 by lamac (native, phase base<phase>); the shifts refined with that key class by
+            class (the shift whose turned cells read the stream in the fewest bits, two rounds), the key
+            annealed again from where it stood. 25 Oct 2026, first try: an EM breaker with a bigram chain and every word
+            either a letter or a foreign piece of the book found 0 of 16 letters at F 0.5 where the planted key
+            scored 0.06 bits a core below what it found; the shifts were right, the key search was not.
+  Score     the search anneals lamac.Scorer's bits as cap1 (trigrams over the cores in order, lines whole).
+            The verdict is MixtureScore: every word a letter of the language (trigram over the last two letters
+            written, x 1 - F) or a foreign piece of the book (F x its core's share of the stream), F the best of
+            one grid for every text; gain = bits per core of the nulls - of the text, for the found key and for
+            the planted key and shifts. 25 Oct 2026: under the Scorer's bits the planted key scored 0.10 above
+            its nulls at F 0.5 (the filler's letters break its trigrams, a key that drops the cells the filler
+            hits most scores lower), so the score did not see the planted solution; the mixture prices the
+            foreign pieces as pieces of the book.
+  Null      as above (cores shuffled within hand x front frame x place in the line), every null through the
+            same breaker with the same draws.
+  Control   (--check) the real lines and frames, the cores replaced: the letters of the held-out text on random
+            cells, random planted shifts, a word with a core writes the cell (letter's cell + its class's shift);
+            a share F of the words with a core a filler, a core of the book drawn by the counts of all its
+            cores, the cores of the key among them (the foreign pieces are pieces of the book, not noise outside
+            it); 4 % wrong cores (another core of the cycle) and 2 % letters skipped, both local, the shift of a
+            class never slips. F = 0.5 and 0.85 (I140: the best programs write 0.11 to 0.18 of the manuscript),
+            and the manuscript's cores shuffled once. Passes: a plant's verdict gain above max(0.05, 3 x the null
+            spread) for the found key and for the planted one, at least 12 of the 16 commonest planted letters read off all their cells in the largest class, the
+            read stream not degenerate (its letter entropy at most 0.3 bits under held-out text of its length);
+            the shuffled text's gain within the spread.
+  Text      corpus (--reading remotefox: RemoteFox's pages from the scan, ZL elsewhere), --hand or --pages.
+
 Run from data/:
 PYTHONPATH=../scripts uv run --project .. python ../scripts/lamac_ramstav.py --check --variant cap1 --lang latin > lamac_ramstav_check_run.txt
 PYTHONPATH=../scripts uv run --project .. python ../scripts/lamac_ramstav.py --variant cap1 --lang latin --job ramstav_cap1_latin --checkpoint checkpoints/ramstav_cap1_latin.json > lamac_ramstav_cap1_latin_run.txt
+PYTHONPATH=../scripts uv run --project .. python ../scripts/lamac_ramstav.py --reading remotefox --variant shift --check --lang latin > lamac_ramstav_shift_control_run.txt
+PYTHONPATH=../scripts uv run --project .. python ../scripts/lamac_ramstav.py --reading remotefox --variant shift --lang latin --pages f66r,f49v,f58r,f85r1,f85r2 > lamac_ramstav_shift_run.txt
 """
 
 from __future__ import annotations
@@ -63,8 +114,11 @@ from collections import defaultdict
 from collections.abc import Iterator
 from contextlib import contextmanager
 
+import numpy as np
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
+import corpus  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 from label_pages import read as read_pages  # noqa: E402
 from language_model import Language  # noqa: E402
@@ -74,8 +128,18 @@ BENCH_SIGNS = frozenset("srd")
 EMPTY = "∅"
 RARE = "·"
 OTHER_CLASS = "·"
-VARIANTS = ("cap1", "cap2", "unit", "frame")
+VARIANTS = ("cap1", "cap2", "unit", "frame", "shift")
 CHECK_PARTS = ("plant30", "plant50", "shuffled")
+SHIFT_PARTS = ("plant50", "plant85", "shuffled")
+ORDERS = ("row", "ring3")
+# The row of seventeen as the canon reads it (f57v_items.ROW, its sixteenth place `c` read `e` by f57v_reading.READ).
+ROW = ("o", "l", "d", "r", "v", "x", "k", "m", "p", "@169;", "t", "r", "@170;", "@171;", "y", "e", "@172;")
+# Ring 3 in its order (data/f57v_prstence.tsv, ring 3, through f57v_reading.joined: `ch'` = `sh`, `eeety` = `chety`);
+# written out here because a pool job sees only scripts/ (tests/test_lamac_ramstav.py checks it against the table).
+RING3 = ("daiin", "otey", "ofchey", "shes", "o", "d", "okeeod", "l", "o", "lkeeol", "dkedar", "yf", "aros", "s", "y", "chedaiin", "k", "chety", "x", "deeodal", "vo", "tchor", "sh", "kedar", "dal", "@172;", "daiin", "aiin", "otal", "daro", "v")
+ONE_PLACE = {"f": "p", "p": "f"}
+CELL = "#%02d"
+FOREIGN_GRID = (0.05, 0.2, 0.35, 0.5, 0.65, 0.75, 0.85, 0.9, 0.95)
 WRONG_CORE = 0.04
 SKIPPED_LETTER = 0.02
 TOP_LETTERS = 16
@@ -87,21 +151,29 @@ NULL_SEED = 1000
 
 def main() -> None:
     started = time.time()
+    source = corpus.reading_from_argv()
     args = parse_args()
     reading = Reading(args.core, args.sh_core == "yes", args.no_high, args.merge_pf, args.strip_q)
-    lines = manuscript_lines(args.hand, reading)
+    if args.variant == "shift":
+        lines = corpus_lines(None if args.pages else args.hand, args.pages, reading, args.min_words)
+    else:
+        lines = manuscript_lines(args.hand, reading)
     lang = Language(args.lang, "medieval")
     job = RamJob(args, lang, lamac.unigram_entropy(lang))
     n_words = sum(len(line.cores) for line in lines)
     cores = Counter(c for line in lines for c in line.cores)
+    sample = f"pages {','.join(sorted(args.pages))}" if args.pages else f"hand {args.hand}"
+    search = f"{args.moves} moves, {args.homophones} cell(s) at most a letter, order {args.order}" if args.variant == "shift" else f"{args.moves} moves"
     print(
-        f"hand {args.hand}: {len(lines)} lines, {n_words} words, {len(cores)} core types, empty core {cores[EMPTY] / n_words:.1%}; "
+        f"{sample} ({source} reading{'' if args.variant == 'shift' else ', label_pages'}): {len(lines)} lines, {n_words} words, {len(cores)} core types, empty core {cores[EMPTY] / max(1, n_words):.1%}; "
         f"variant {args.variant}; language {args.lang} ({len(letters_of(lang))} letters); core {args.core}, sh in the core {args.sh_core}, "
         f"no high sign: {args.no_high}, p and f {'merged' if args.merge_pf else 'apart'}, q {'stripped' if args.strip_q else 'kept'}; "
-        f"null: cores shuffled within hand x front frame x place in the line (places from {args.place_cap} on one), {args.draws} draws; {args.moves} moves"
+        f"null: cores shuffled within hand x front frame x place in the line (places from {args.place_cap} on one), {args.draws} draws; {search}"
     )
     sys.stdout.flush()
-    if args.check:
+    if args.variant == "shift":
+        run_shift(lines, lang, args, job)
+    elif args.check:
         run_check(job, lines, lang, args)
     else:
         print("\n== manuscript")
@@ -308,20 +380,411 @@ def print_key(text: list[Line], keys: list[dict], classes: list[str] | None) -> 
         print(f"   key{name}: " + " ".join(f"{c}->{key[c] or '_'}" for c in common if c in key))
 
 
+def run_shift(lines: list[Line], lang: Language, args: argparse.Namespace, job: RamJob) -> None:
+    """The variant shift (see Shift in the module): the control's parts or the manuscript, all through report_shift."""
+    cycle = shift_cycle(lines, len(letters_of(lang)) * 4 // 3 - 2, args.order, Reading(args.core, args.sh_core == "yes", args.no_high, args.merge_pf, args.strip_q))
+    classes = front_classes(lines, args.classes)
+    places, end = sign_places(args.order, Reading())
+    print(f"   cycle ({args.order}, sign place on the {'row of seventeen' if args.order == 'row' else 'ring 3'}, {end} = off it): " + " ".join(f"{c}@{places.get(core_sign(c), end)}" for c in cycle))
+    cells = set(cycle)
+    sizes = Counter(f if f in classes else OTHER_CLASS for line in lines for f, c in zip(line.fronts, line.cores) if c in cells)
+    print(f"   frame classes ({len(classes) + 1}, words with a core of the cycle): " + " ".join(f"{f or '-'}:{sizes[f]}" for f in [*classes, OTHER_CLASS]))
+    if not args.check:
+        print("\n== manuscript")
+        print("   prediction: the hypothesis holds -> gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread")
+        report_shift(job, "rukopis", lines, lang, args, cycle, classes, None)
+        return
+
+    print(f"\n== check: the real lines, their frames, the cores replaced by one key letter -> cell of the cycle shifted per frame class (planted shifts drawn at random), {args.homophones} cells at most a letter, {WRONG_CORE:.0%} wrong cores, {SKIPPED_LETTER:.0%} letters skipped; filler = cores of the book drawn by their counts")
+    print(f"   prediction: plant50 and plant85 give a verdict gain above max(0.05, 3 x the null spread) for the found key AND for the planted key and shifts, at least {LETTERS_NEEDED} of the {TOP_LETTERS} commonest letters back and a read stream that is not degenerate; shuffled: gain within the null spread")
+    print("   expected beforehand (written before the numbers): plant50 passes; plant85 is at the edge (about 2 500 letters among 14 000 foreign pieces, two letters in a row in 2 % of the word pairs only)")
+    sys.stdout.flush()
+    parts = SHIFT_PARTS if args.check_part == "all" else (args.check_part,)
+    passed = []
+    for part in parts:
+        if part == "shuffled":
+            text, plant = shuffled_cores(lines, random.Random(SHUFFLE_SEED), args.place_cap)[0], None
+            print(f"\n-- {part}: the manuscript's cores shuffled once as the null shuffles them")
+        else:
+            foreign = int(part.removeprefix("plant")) / 100
+            text, plant = planted_shift(lines, lang, foreign, random.Random(PLANT_SEED), cycle, classes, args.homophones)
+            print(f"\n-- {part}: a share {foreign:.2f} of the words with a core filler, {len(plant['letters'])} letters planted")
+        gain, spread, back, degenerate, planted_gain = report_shift(job, part, text, lang, args, cycle, classes, plant)
+        if math.isnan(gain):
+            continue
+        clear = max(0.05, 3 * spread)
+        ok = abs(gain) <= max(spread, 0.02) if plant is None else gain > clear and planted_gain > clear and back >= LETTERS_NEEDED and not degenerate
+        passed.append(ok)
+        print(f"   {part}: {'PASSED' if ok else 'FAILED'}", flush=True)
+    if len(passed) == len(parts):
+        print(f"\ncheck{'' if len(parts) == len(SHIFT_PARTS) else ' ' + parts[0]} {'PASSED' if all(passed) else 'FAILED: the manuscript numbers of this variant are not to be trusted'}", flush=True)
+
+
+def core_sign(core: str) -> str:
+    """The sign of a core: its first glyph that is not e (the gallows or the bench's letter), e for a run of e."""
+    return next((g for g in core if g != "e"), "e")
+
+
+def sign_places(order: str, reading: Reading) -> tuple[dict[str, int], int]:
+    """
+    The first place of every sign on the row of seventeen (order row) or among the items of ring 3 (ring3, the
+    sign of an item's core as this script reads the item), f and p one place (canon 5); and the place given to a
+    sign that is not there (one past the end).
+    """
+    if order == "row":
+        signs: list[str | None] = list(ROW)
+    else:
+        signs = [None if core == EMPTY else core_sign(core) for core in (parse_word(item, reading).cores[0] for item in RING3)]
+    places: dict[str, int] = {}
+    for i, sign in enumerate(signs):
+        if sign is not None:
+            places.setdefault(sign, i)
+    for sign, same in ONE_PLACE.items():
+        if sign not in places and same in places:
+            places[sign] = places[same]
+    return places, len(signs)
+
+
+def shift_cycle(lines: list[Line], size: int, order: str, reading: Reading) -> list[str]:
+    """
+    The cells of the shifted key: the `size` commonest non-empty cores of the text in the order of the wheel (axis
+    I): by the place of the core's sign (sign_places), then by the e before the sign, the glyphs after it and the
+    spelling (the order inside one sign is the agent's).
+    """
+    counts = Counter(c for line in lines for c in line.cores if c != EMPTY)
+    places, end = sign_places(order, reading)
+
+    def key(core: str) -> tuple:
+        sign = core_sign(core)
+        at = core.find(sign) if sign != "e" else 0
+        return places.get(sign, end), at, len(core) - at - 1, core
+
+    return sorted((c for c, _ in counts.most_common(size)), key=key)
+
+
+def planted_shift(lines: list[Line], lang: Language, foreign: float, rng: random.Random, cycle: list[str], classes: list[str], homophones: int) -> tuple[list[Line], dict]:
+    """
+    The control text of the variant shift: the real lines and frames; the letters of the held-out plain text sit
+    on the cells of the cycle (one cell each, the commonest letters a second cell while cells are left and
+    `homophones` allows), every frame class turns the cycle by its own planted shift, and a word with a core
+    writes the core at (cell + shift) of its class, the cell of a homophone drawn at random. A share `foreign`
+    of the words with a core write a filler instead: a core of the book drawn by the counts of all its non-empty
+    cores, the cores of the key among them (the foreign pieces are pieces of the book). A letter is skipped with
+    SKIPPED_LETTER, a written core is another core of the cycle with WRONG_CORE; the empty cores stay empty.
+    Returns the text and the plant: owners (letter -> cells), shifts (per class) and letters ((line, word) -> letter).
+    """
+    plain = [c for w in lang.held_out for c in w]
+    alphabet = [c for c, _ in Counter(plain).most_common()]
+    n = len(cycle)
+    cells = list(range(n))
+    rng.shuffle(cells)
+    owners: dict[str, list[int]] = defaultdict(list)
+    for letter, cell in zip(alphabet, cells):
+        owners[letter].append(cell)
+    if homophones > 1:
+        for letter, cell in zip(alphabet, cells[len(alphabet):]):
+            owners[letter].append(cell)
+    state = {f: i + 1 for i, f in enumerate(classes)}
+    shifts = [rng.randrange(n) for _ in range(len(classes) + 1)]
+    counts = Counter(c for line in lines for c in line.cores if c != EMPTY)
+    filler = list(counts)
+    cum = list(itertools.accumulate(counts[c] for c in filler))
+    at = 0
+    out, letters = [], {}
+    for li, line in enumerate(lines):
+        written = []
+        for j, (front, core) in enumerate(zip(line.fronts, line.cores)):
+            if core == EMPTY:
+                written.append(EMPTY)
+                continue
+            if rng.random() < foreign:
+                written.append(rng.choices(filler, cum_weights=cum)[0])
+                continue
+            if rng.random() < SKIPPED_LETTER:
+                at += 1
+            while at < len(plain) and plain[at] not in owners:
+                at += 1
+            if at >= len(plain):
+                raise ValueError(f"the held-out text of {lang.group} ({len(plain)} letters) is shorter than the plant needs")
+            letter = plain[at]
+            at += 1
+            letters[(li, j)] = letter
+            written.append(rng.choice(cycle) if rng.random() < WRONG_CORE else cycle[(rng.choice(owners[letter]) + shifts[state.get(front, 0)]) % n])
+        out.append(Line(line.page, line.hand, list(line.fronts), written, list(line.backs)))
+    return out, {"owners": dict(owners), "shifts": shifts, "letters": letters}
+
+
+@dataclass
+class Stream:
+    """The words of a text whose core is a cell of the cycle, in order: per word its frame class, its cell and (line, word)."""
+
+    states: np.ndarray
+    cells: np.ndarray
+    where: list[tuple[int, int]]
+
+
+def shift_stream(text: list[Line], cycle: list[str], classes: list[str]) -> Stream:
+    index = {c: i for i, c in enumerate(cycle)}
+    state = {f: i + 1 for i, f in enumerate(classes)}
+    states, cells, where = [], [], []
+    for li, line in enumerate(text):
+        for j, (front, core) in enumerate(zip(line.fronts, line.cores)):
+            if core in index:
+                states.append(state.get(front, 0))
+                cells.append(index[core])
+                where.append((li, j))
+    return Stream(np.array(states, dtype=np.int64), np.array(cells, dtype=np.int64), where)
+
+
+def aligned_shifts(stream: Stream, n_states: int, n_cells: int) -> np.ndarray:
+    """
+    A first guess of the shifts: every class's profile of cells, less the profile of the whole text, turned to
+    fit the largest class's best (circular correlation); the largest class gets 0. Under the hypothesis the
+    profile of a class is the profile of the letters turned by the class's shift.
+    """
+    counts = np.zeros((n_states, n_cells))
+    np.add.at(counts, (stream.states, stream.cells), 1.0)
+    whole = counts.sum(0) / max(1.0, counts.sum())
+    centred = counts / np.maximum(counts.sum(1, keepdims=True), 1.0) - whole
+    ref = int(np.argmax(counts.sum(1)))
+    turned = np.array([[centred[s, (np.arange(n_cells) + d) % n_cells] for d in range(n_cells)] for s in range(n_states)])
+    return np.argmax(turned @ centred[ref], axis=1)
+
+
+def turned_items(text: list[Line], stream: Stream, shifts: np.ndarray, n_cells: int) -> list[list[tuple[int, list[str]]]]:
+    """The stream as lamac's items, one state: a row per line, every word its cell turned back by its class's shift (symbol CELL % cell)."""
+    rows: list[list[tuple[int, list[str]]]] = [[] for _ in text]
+    for (li, _), cell in zip(stream.where, (stream.cells - shifts[stream.states]) % n_cells):
+        rows[li].append((0, [CELL % cell]))
+    return rows
+
+
+class TrigramTable:
+    """lamac.Scorer's bits of a key for one-letter cells as a numpy table: the letters' trigram terms, the dropped cells at the drop price."""
+
+    def __init__(self, lang: Language, drop_cost: float):
+        self.letters = letters_of(lang)
+        self.index = {c: i for i, c in enumerate(self.letters)}
+        names = [*self.letters, None]
+        self.start = len(self.letters)
+        self.table = np.array([[[-math.log2(lang.prob(a, b, c)) for c in self.letters] for b in names] for a in names])
+        self.drop_cost = drop_cost
+
+    def bits(self, letters: np.ndarray) -> float:
+        kept = letters[letters >= 0]
+        padded = np.concatenate(([self.start, self.start], kept))
+        return float(self.table[padded[:-2], padded[1:-1], padded[2:]].sum() + self.drop_cost * (len(letters) - len(kept)))
+
+
+def refined_shifts(stream: Stream, key: dict, shifts: np.ndarray, n_cells: int, table: TrigramTable, rounds: int = 2) -> np.ndarray:
+    """
+    The shifts with the key fixed: class by class (the largest first), the shift whose turned cells read the
+    stream in the fewest bits (lamac.Scorer's terms), `rounds` times over the classes.
+    """
+    letter = np.array([table.index.get(key.get(CELL % cell, ""), -1) for cell in range(n_cells)])
+    shifts = shifts.copy()
+    order = np.argsort(-np.bincount(stream.states, minlength=len(shifts)), kind="stable")
+    for _ in range(rounds):
+        for s in order:
+            if not (stream.states == s).any():
+                continue
+            scores = []
+            for k in range(n_cells):
+                shifts[s] = k
+                scores.append(table.bits(letter[(stream.cells - shifts[stream.states]) % n_cells]))
+            shifts[s] = int(np.argmin(scores))
+    return shifts
+
+
+class MixtureScore:
+    """
+    The verdict's score of the variant shift: the bits per core of the stream when every word is either a letter
+    of the language or a foreign piece of the book. A letter: P(letter | the last two letters written) of the
+    language's trigrams (lamac's model, renormalised over the breaker's letters) times 1 - F, written as the cell
+    of the key that holds it (a cell without a letter writes only foreign pieces); a foreign piece: F times the
+    share of its core among the words of the stream, the two letters before kept. Forward over the hidden last two
+    letters; F the best of FOREIGN_GRID, the same grid for the text, its nulls and the planted key.
+    """
+
+    def __init__(self, lang: Language):
+        self.letters = letters_of(lang)
+        self.index = {c: i for i, c in enumerate(self.letters)}
+        names = [*self.letters, None]
+        tri = np.array([[[lang.prob(a, b, c) for c in self.letters] for b in names] for a in names])
+        self.tri = tri / tri.sum(2, keepdims=True)
+
+    def bits(self, stream: Stream, key: dict, shifts: np.ndarray, n_cells: int) -> tuple[float, float]:
+        """Bits per core and the F they are best at."""
+        letter = np.array([self.index.get(key.get(CELL % cell, ""), -1) for cell in range(n_cells)])
+        written = letter[(stream.cells - shifts[stream.states]) % n_cells]
+        share = np.bincount(stream.cells, minlength=n_cells) / len(stream.cells)
+        foreign = np.array(FOREIGN_GRID)[:, None, None]
+        size = len(self.letters) + 1
+        alpha = np.zeros((len(FOREIGN_GRID), size, size))
+        alpha[:, -1, -1] = 1.0
+        ll = np.zeros(len(FOREIGN_GRID))
+        for cell, c in zip(stream.cells, written):
+            nxt = alpha * (foreign * share[cell])
+            if c >= 0:
+                nxt[:, :, c] += (1 - foreign[:, :, 0]) * np.einsum("gab,ab->gb", alpha, self.tri[:, :, c])
+            total = nxt.sum((1, 2))
+            ll += np.log(total)
+            alpha = nxt / total[:, None, None]
+        best = int(np.argmax(ll))
+        return float(-ll[best] / len(stream.cells) / math.log(2)), FOREIGN_GRID[best]
+
+
+@dataclass
+class Fit:
+    """What the breaker reads in one text: bits per core (lamac.Scorer's), the key (cell symbol -> letter), the shifts and the scorer."""
+
+    bits: float
+    key: dict
+    shifts: np.ndarray
+    sc: lamac.Scorer
+
+
+def break_shift(job: RamJob, part: str, phase: str, text: list[Line], stream: Stream, n_cells: int, n_states: int, table: TrigramTable) -> Fit:
+    """
+    The breaker of the variant shift on one text (phase `part:phase`, drawing the generator of `part:states` as the
+    text does): the shifts from the classes' profiles (aligned_shifts), every cell turned back by them, the one key
+    annealed as cap1 (phase `part:base<phase>`); the shifts refined with that key (refined_shifts), the key annealed
+    again from where it stood.
+    """
+    shifts = aligned_shifts(stream, n_states, n_cells)
+    first, keys, _ = job.anneal_seeded(f"{part}:base{phase}", f"{part}:basestates", turned_items(text, stream, shifts, n_cells), 1, set())
+    if math.isnan(first):
+        return Fit(math.nan, {}, shifts, None)
+    shifts = refined_shifts(stream, keys[0], shifts, n_cells, table)
+    bits, keys, sc = job.anneal_seeded(f"{part}:{phase}", f"{part}:states", turned_items(text, stream, shifts, n_cells), 1, set(), keys)
+    return Fit(bits, keys[0], shifts, sc)
+
+
+def report_shift(job: RamJob, part: str, text: list[Line], lang: Language, args: argparse.Namespace, cycle: list[str], classes: list[str], plant: dict | None) -> tuple[float, float, int, bool, float]:
+    """
+    One text of the variant shift and its nulls, every one through break_shift with the same draws. Prints the
+    numbers (the breaker's own bits and the verdict's MixtureScore), the key, the shifts and the read stream of
+    the text beside a null's. Returns the verdict's gain and null spread, the letters back (0 without a plant),
+    whether the read stream is degenerate and the planted key's verdict gain (nan without a plant).
+    """
+    n_cells, n_states = len(cycle), len(classes) + 1
+    table = TrigramTable(lang, job.drop_cost)
+    texts = [text] + [shuffled_cores(text, random.Random(NULL_SEED + k), args.place_cap)[0] for k in range(args.draws)]
+    streams = [shift_stream(t, cycle, classes) for t in texts]
+    fits = [break_shift(job, part, "states" if k == 0 else f"null{k - 1}", t, st, n_cells, n_states, table) for k, (t, st) in enumerate(zip(texts, streams))]
+    if any(math.isnan(f.bits) for f in fits):
+        print(f"   {part}: a phase of another piece, numbers in its checkpoint")
+        return math.nan, math.nan, 0, False, math.nan
+
+    fit, nulls = fits[0], fits[1:]
+    m = sum(f.bits for f in nulls) / len(nulls)
+    spread = max(f.bits for f in nulls) - min(f.bits for f in nulls)
+    mixture = MixtureScore(lang)
+    mixed = [mixture.bits(st, f.key, f.shifts, n_cells) for st, f in zip(streams, fits)]
+    mix_null = sum(b for b, _ in mixed[1:]) / len(nulls)
+    mix_spread = max(b for b, _ in mixed[1:]) - min(b for b, _ in mixed[1:])
+    mix_gain = mix_null - mixed[0][0]
+    n = len(streams[0].cells)
+    covered = n / max(1, sum(c != EMPTY for line in text for c in line.cores))
+    lexicon = [lang.segment(f.sc.stream(), min_len=5) for f in fits]
+    h, h_lang, degenerate = diversity(fit.sc.stream(), lang)
+    null_h = [diversity(f.sc.stream(), lang)[0] for f in nulls]
+    found = " ".join(p for p in lexicon[0][0] if len(p) >= 5 and p in lang.lexicon)[:100]
+    print(
+        f"   {args.lang:<10} {n_cells} cells (cover {covered:.0%} of the words with a core), {n_states} classes, {n} words | text {fit.bits:.3f} | null {m:.3f} "
+        f"({' '.join(f'{f.bits:.3f}' for f in nulls)}; spread {spread:.3f}) | gain {m - fit.bits:+.3f} | lexicon {lexicon[0][1]:.2f}, nulls {min(x[1] for x in lexicon[1:]):.2f} to {max(x[1] for x in lexicon[1:]):.2f}"
+    )
+    print(f"   verdict score (letter or foreign piece): text {mixed[0][0]:.3f} (F {mixed[0][1]:.2f}) | null {mix_null:.3f} ({' '.join(f'{b:.3f}' for b, _ in mixed[1:])}; spread {mix_spread:.3f}; F {' '.join(f'{f:.2f}' for _, f in mixed[1:])}) | gain {mix_gain:+.3f}")
+    print(f"   read stream: {len(fit.sc.stream())} letters, entropy {h:.2f} (held-out text of that length {h_lang:.2f}; nulls {min(null_h):.2f} to {max(null_h):.2f}){' DEGENERATE' if degenerate else ''} | {found}")
+    back, planted_gain = 0, math.nan
+    if plant is not None:
+        back = letters_back_shift(plant, fit, streams[0], n_cells)
+        right = [fit.sc.out[k] == plant["letters"][w] for k, w in enumerate(streams[0].where) if w in plant["letters"]]
+        true_key = {CELL % c: a for a, cells in plant["owners"].items() for c in cells if a in table.index}
+        true_sc = lamac.Scorer(turned_items(text, streams[0], np.array(plant["shifts"]), n_cells), lang, job.drop_cost)
+        true_sc.set_keys([{CELL % c: true_key.get(CELL % c, "") for c in range(n_cells)}])
+        planted_bits, planted_f = mixture.bits(streams[0], true_key, np.array(plant["shifts"]), n_cells)
+        planted_gain = mix_null - planted_bits
+        print(f"   verdict score of the planted key and shifts: {planted_bits:.3f} (F {planted_f:.2f}), gain over the nulls {planted_gain:+.3f}")
+        print(f"   letters back: {back} of the {TOP_LETTERS} commonest; planted letters read right {sum(right) / max(1, len(right)):.0%} of {len(right)}; "
+              f"the planted key and shifts score {true_sc.score():.3f} (gain over the nulls {m - true_sc.score():+.3f}; a found key may score lower by dropping the cells the filler hits most)")
+        print("   planted key: " + " ".join(f"{cycle[c]}->{a}" for a, _ in Counter(plant["letters"].values()).most_common(TOP_LETTERS) for c in plant["owners"][a]))
+        ref = int(np.argmax(np.bincount(streams[0].states)))
+        print("   planted shifts (to the largest class): " + " ".join(f"{(k - plant['shifts'][ref]) % n_cells}" for k in plant["shifts"]))
+    print("   key (cell of the cycle -> letter): " + " ".join(f"{c}->{fit.key.get(CELL % i) or '_'}" for i, c in enumerate(cycle)))
+    ref = int(np.argmax(np.bincount(streams[0].states)))
+    print("   shifts (to the largest class): " + " ".join(f"{f or '-'}:{(k - fit.shifts[ref]) % n_cells}" for f, k in zip([OTHER_CLASS, *classes], fit.shifts)))
+    for label, t, f in (("text", text, fit), ("null 0", texts[1], nulls[0])):
+        print(f"   read stream, {label}:")
+        for line, decoded in zip(t[:4], f.sc.decoded_rows([0, 1, 2, 3])):
+            print(f"      {' '.join(f'{fr}|{c}|{bk}' for fr, c, bk in zip(line.fronts, line.cores, line.backs))}")
+            print(f"      -> {decoded}")
+        print(f"      lines 1 to 12 read: {' / '.join(f.sc.decoded_rows(list(range(12))))}"[:400])
+    sys.stdout.flush()
+    return mix_gain, mix_spread, back, degenerate, planted_gain
+
+
+def diversity(stream: list[str], lang: Language) -> tuple[float, float, bool]:
+    """
+    The unigram entropy of the letters read and of as many letters of held-out text; degenerate (a key collapsed
+    on a few letters) when the read letters fall 0.3 bits or more below it, or fewer than 50 letters are read.
+    """
+    if len(stream) < 50:
+        return 0.0, 0.0, True
+    h, h_lang = entropy(stream), entropy(lang.control(len(stream), random.Random(1)))
+    return h, h_lang, h < h_lang - 0.3
+
+
+def entropy(stream: list[str]) -> float:
+    counts = Counter(stream)
+    n = sum(counts.values())
+    return -sum(k / n * math.log2(k / n) for k in counts.values())
+
+
+def letters_back_shift(plant: dict, fit: Fit, stream: Stream, n_cells: int) -> int:
+    """How many of the TOP_LETTERS commonest planted letters the found key and shifts read off every one of their planted cells in the largest class."""
+    top = [c for c, _ in Counter(plant["letters"].values()).most_common(TOP_LETTERS)]
+    s = int(np.argmax(np.bincount(stream.states)))
+    return sum(all(fit.key.get(CELL % ((cell + plant["shifts"][s] - fit.shifts[s]) % n_cells)) == letter for cell in plant["owners"][letter]) for letter in top)
+
+
+def corpus_lines(hand: str | None, pages: frozenset[str] | None, reading: Reading, min_words: int) -> list[Line]:
+    """
+    The paragraph lines through corpus (the reading in force: RemoteFox's pages from the scan with --reading
+    remotefox, ZL elsewhere): no f57v, no word with ?, lines of `min_words` words and more, every word cut by
+    `reading`, the cores chosen over the whole sample (as manuscript_lines).
+    """
+    raw = []
+    for paragraph in corpus.paragraph_tokens(hands=hand, pages=pages):
+        for line in paragraph:
+            if line[0].page == "f57v":
+                continue
+            words = ["".join(w) for token in line for w in corpus.words_of(token, ())]
+            words = [w for w in words if "?" not in w and canon.GLYPHS.findall(w)]
+            if len(words) >= min_words:
+                raw.append((line[0].page, line[0].hand, [parse_word(w, reading) for w in words]))
+    cores = iter(choose_cores([p for _, _, ps in raw for p in ps]))
+    return [Line(name, h, [p.front for p in ps], [next(cores) for _ in ps], [p.back for p in ps]) for name, h, ps in raw]
+
+
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--variant", choices=VARIANTS, default="cap1")
     p.add_argument("--lang", default="latin")
     p.add_argument("--hand", default="23")
     p.add_argument("--check", action="store_true", help="run the control (plants F 0.3 and 0.5, the shuffled manuscript) instead of the manuscript")
-    p.add_argument("--check-part", choices=("all", *CHECK_PARTS), default="all", help="one part of the control only (a piece of the queue's size)")
+    p.add_argument("--check-part", choices=("all", *dict.fromkeys(CHECK_PARTS + SHIFT_PARTS)), default="all", help="one part of the control only (a piece of the queue's size); plant85 is a part of shift's control only")
     p.add_argument("--core", choices=("he", "h"), default="he", help="he: the runs of e next to the high signs belong to the core; h: to the frames")
     p.add_argument("--sh-core", choices=("yes", "no"), default="yes", help="a bench with s, r or d written into it (sh) bears a core as a high sign does")
     p.add_argument("--no-high", choices=("erun", "empty"), default="erun", help="the core of a word without a high sign: its first run of e, or empty")
     p.add_argument("--merge-pf", action="store_true")
     p.add_argument("--strip-q", action="store_true")
     p.add_argument("--place-cap", type=int, default=8, help="places in the line from this one on are one place of the null")
-    p.add_argument("--classes", type=int, default=8, help="frame: the commonest classes - 1 front frames, the rest one class")
+    p.add_argument("--classes", type=int, default=None, help="frame and shift: the commonest classes - 1 front frames, the rest one class (default 8, shift 17)")
+    p.add_argument("--order", choices=ORDERS, default="row", help="shift: the order of the cycle of cores, by the place of the core's sign on the row of seventeen or on ring 3 (axis I)")
+    p.add_argument("--homophones", type=int, default=1, help="shift: cells a letter may sit on at most, in the plant and in the key (canon 5: 1, a homophone the wheel does not show is the breaker's freedom)")
+    p.add_argument("--pages", type=lambda v: frozenset(v.split(",")), default=None, help="shift: these pages (comma separated) instead of --hand")
+    p.add_argument("--min-words", type=int, default=5, help="shift: lines of this many words and more")
     p.add_argument("--inventory", type=int, default=120, help="unit: core symbols of their own, the rest RARE")
     p.add_argument("--moves", type=int, default=400000)
     p.add_argument("--draws", type=int, default=4)
@@ -334,13 +797,18 @@ def parse_args() -> argparse.Namespace:
     args = p.parse_args()
     if args.no_status:
         args.status_dir = None
-    args.cap = 1 if args.variant in ("cap1", "frame") else 2
+    if args.check_part == "plant85" and args.variant != "shift" or args.check_part == "plant30" and args.variant == "shift":
+        p.error(f"--check-part {args.check_part} is not a part of the {args.variant} control")
+    if args.classes is None:
+        args.classes = 17 if args.variant == "shift" else 8
+    args.cap = args.homophones if args.variant == "shift" else 1 if args.variant in ("cap1", "frame") else 2
     args.bench, args.restarts, args.null, args.control_draws, args.part, args.phase, args.seed = "sign", 1, "random", args.draws, "all", None, None
     if args.freq_cost is None:
         args.freq_cost = 0.3 if args.variant in ("cap2", "unit") else 0.0
     if args.variant != "frame":
         args.tie_cost = 0.0
-    args.job = args.job or f"ramstav_{'check_' if args.check else ''}{args.variant}_{args.lang}" + ("" if not args.check or args.check_part == "all" else f"_{args.check_part}")
+    sample = "" if args.variant != "shift" else f"_{args.order}" + (f"_p{'-'.join(sorted(args.pages))}" if args.pages else "" if args.hand == "23" else f"_h{args.hand}")
+    args.job = args.job or f"ramstav_{'check_' if args.check else ''}{args.variant}{sample}_{args.lang}" + ("" if not args.check or args.check_part == "all" else f"_{args.check_part}")
     return args
 
 
@@ -471,7 +939,9 @@ class RamJob(lamac.Job):
     def __init__(self, args: argparse.Namespace, lang: Language, drop_cost: float):
         super().__init__(args, lang, drop_cost)
         self.name = args.job
-        parts = ([*CHECK_PARTS] if args.check_part == "all" else [args.check_part]) if args.check else ["rukopis"]
+        every = SHIFT_PARTS if args.variant == "shift" else CHECK_PARTS
+        parts = ([*every] if args.check_part == "all" else [args.check_part]) if args.check else ["rukopis"]
+        self.parts = parts
         phases = ("states", *(f"null{k}" for k in range(args.draws)))
         bases = () if args.variant == "cap1" else tuple(f"base{p}" for p in phases)
         self.all_phases = self.phases = [f"{part}:{p}" for part in parts for pair in zip(bases or phases, phases) for p in dict.fromkeys(pair)]
