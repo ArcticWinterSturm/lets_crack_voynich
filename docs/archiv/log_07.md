@@ -437,10 +437,9 @@ RemoteFox: zelený rámeček na stránce analýzy kola tvrdí, že `e` v řadě 
 ### 12. 10. 18:34 · Lavice jako běhy e (`benches_as_e.py`; voynich-fa, 12. 10. 2026 večer)
 - dvojčata: ch→ee 253/2412 typů, ch→e 394; sh→eye 0, sh→ee 156/1072, sh→e 233; místo E 0,489, C 0,506, S 0,431 (z −9) → I107; modrý blok na abecedě
 
-### 12. 10. 20:16 · Obsahové proudy a lamač jako součin funkcí (`content_stream_climb.py`, `wheel_brute.py`; voynich-fa, 12. 10. 2026 večer, zčásti na VPS kitakitsune)
+### 12. 10. 20:16 · Obsahové proudy a lamač jako součin funkcí (`content_stream_climb.py`, `wheel_brute.py`; voynich-fa, 12. 10. 2026 večer)
 - 16 proudů (poslední glyf, koncovka, počet e, jádro × ruky): bity po záměně = přeházené; skupiny podle prvního znaku totéž → I108
 - lamač 7040 hypotéz nad f66r a rukou 1: špička statická, jen koncovky, 3,8 bitu, salát; kontrola 4. z 5280 → I109
-- VPS: OOM při čtyřech procesech navíc zabil syncthing, commafeed a tmux (nahodily se jen první dva); od teď nejvýš dva procesy, nice 19
 
 ### 12. 10. 21:12 · Stavba obsahu v pořadí po řádku (`content_sequence_mi.py`, `content_distance_profile.py`; voynich-fa, 12. 10. 2026 noc)
 - nad nulou držící šev i místo: smyčky × e 0,042/0,038/0,050 (ruky 1/2/3), koncovka 0,029/0,051/0,038, vzdálenost 2 0,02–0,03
@@ -458,6 +457,6 @@ Nová relace po vyčerpání tokenů (restore z `/tmp`). Rychlá verze sudoku po
 
 ### 13. 10. 03:15 · Smoke test rychlého sudoku a start nočního běhu (`state_sudoku_fast.py`; voynich-fa)
 - 30 řádků, ofr: 20 000 tahů kontrola NEPROŠLA (3,37 bitu, čistý text 3,02); 150 000 tahů prošla (2,97); rukopis zisk stavů +0,05, slovník 0,24; 3 700 tahů/s na 1 474 znacích
-- noc: SAMPLE=250 (11 965 znaků, 64 stavů), MOVES=2 000 000, DRAWS=1; VPS latin, ofr, oldczech, frm; Pi mhg a POSITION=1 MERGE=1 ofr, latin (10 203 znaků, 248 stavů)
+- noc: SAMPLE=250 (11 965 znaků, 64 stavů), MOVES=2 000 000, DRAWS=1; latin, ofr, oldczech, frm, mhg; POSITION=1 MERGE=1 ofr, latin (10 203 znaků, 248 stavů)
 - stránka `remotefox_bruteforcer.md` se čtyřmi obrázky (`bruteforcer_figures.py`); bez řádku FAKTA, přijde I113 po doběhu
 

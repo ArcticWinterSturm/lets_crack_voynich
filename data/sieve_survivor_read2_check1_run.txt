@@ -1,6 +1,6 @@
-FIRST CHECK ROUND (24 Oct 2026 ~19:00, try on vps and rpi5-16-compute-1): the hand criterion still had z <= -Z_READS, the pool line counted machines standing out by dl alone (with z, no gain floor). The criterion was changed after this round, before any version 2 number of a hand: see the module docstring, Verdict.
+FIRST CHECK ROUND (24 Oct 2026 ~19:00, try on x86 and aarch64): the hand criterion still had z <= -Z_READS, the pool line counted machines standing out by dl alone (with z, no gain floor). The criterion was changed after this round, before any version 2 number of a hand: see the module docstring, Verdict.
 
-== exit code 0 on vps (7fd5d6)
+== exit code 0 on x86 (7fd5d6)
 Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
 another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
 letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
@@ -33,7 +33,7 @@ CHECK TABLE (what, version 1, version 2): count
   ('second latin plant', 'undecidable', 'reads'): 1
   ('shuffled latin', 'undecidable', 'does not read'): 2
 
-== exit code 0 on rpi5-16-compute-1 (672a27)
+== exit code 0 on aarch64 (672a27)
 Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
 another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
 letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
@@ -63,7 +63,7 @@ CHECK TABLE (what, version 1, version 2): count
   ('second latin plant', 'undecidable', 'undecidable'): 2
   ('shuffled latin', 'undecidable', 'undecidable'): 2
 
-== exit code 0 on vps (c1b280)
+== exit code 0 on x86 (c1b280)
 Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
 another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
 letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
@@ -93,7 +93,7 @@ CHECK TABLE (what, version 1, version 2): count
   ('second latin plant', 'undecidable', 'undecidable'): 2
   ('shuffled latin', 'undecidable', 'undecidable'): 2
 
-== exit code 0 on rpi5-16-compute-1 (4faf07)
+== exit code 0 on aarch64 (4faf07)
 Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
 another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
 letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines

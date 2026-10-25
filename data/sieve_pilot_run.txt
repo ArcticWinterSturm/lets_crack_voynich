@@ -74,7 +74,7 @@ PREDICTION (written before the numbers): floor 1 cuts 20-40 % (unwritable progra
     survival by length: 2 25.5%, 3 19.3%, 4 14.6% (4 extrapolated: 3 x (3 / 2)); any unit C scale x1.71
     this grammar: 3.32e+07 machines (programs x 87 rules) -> 8.37e+06 after floors 1+2
     the catalog's 8.8e7 at the same survival: 2.22e+07
-    brute force at 392 core-s a machine (this grammar): 3.8e+04 core-days, 633 days of a 60-slot pool
-    brute force at 392 core-s a machine (catalog): 1.01e+05 core-days, 1.68e+03 days of a 60-slot pool
+    brute force at 392 core-s a machine (this grammar): 3.8e+04 core-days
+    brute force at 392 core-s a machine (catalog): 1.01e+05 core-days
 
   survivors listed in sieve_pilot_survivors.txt (340)

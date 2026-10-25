@@ -12,23 +12,23 @@ every floor for the hand; n = cores with the value). A lower bound: SCRIBES_PER_
 
   COST from 240 cores: floor 1 + readback 0.57 s a floor-1 survivor, floors 2+3 163.0 s a core that reaches them
    13 conditions (n 240): 139.70 core-s a core (median 154.33, max 241); a job of 8 cores ~ 20 min; left for some hand 5.83%
-     space full :   4,963,359,744 cores x 139.70 s = 192,603,979 core-h = 133,752.8 days of a 60-slot pool; 289,529,318 cores left
-     space l23  :      97,284,096 cores x 139.70 s = 3,775,125 core-h = 2,621.6 days of a 60-slot pool; 5,674,906 cores left
-     space l2   :       1,870,848 cores x 139.70 s = 72,599 core-h = 50.4 days of a 60-slot pool; 109,133 cores left
-     space l3   :      95,413,248 cores x 139.70 s = 3,702,527 core-h = 2,571.2 days of a 60-slot pool; 5,565,773 cores left
-     space l3k5 :      29,611,008 cores x 139.70 s = 1,149,060 core-h = 798.0 days of a 60-slot pool; 1,727,309 cores left
+     space full :   4,963,359,744 cores x 139.70 s = 192,603,979 core-h; 289,529,318 cores left
+     space l23  :      97,284,096 cores x 139.70 s = 3,775,125 core-h; 5,674,906 cores left
+     space l2   :       1,870,848 cores x 139.70 s = 72,599 core-h; 109,133 cores left
+     space l3   :      95,413,248 cores x 139.70 s = 3,702,527 core-h; 5,565,773 cores left
+     space l3k5 :      29,611,008 cores x 139.70 s = 1,149,060 core-h; 1,727,309 cores left
    + readback as a cut (n 240): 11.04 core-s a core (median 0.46, max 191); a job of 108 cores ~ 20 min; left for some hand 1.67%
-     space full :   4,963,359,744 cores x 11.04 s = 15,218,844 core-h = 10,568.6 days of a 60-slot pool; 82,722,662 cores left
-     space l23  :      97,284,096 cores x 11.04 s = 298,296 core-h = 207.2 days of a 60-slot pool; 1,621,402 cores left
-     space l2   :       1,870,848 cores x 11.04 s = 5,736 core-h = 4.0 days of a 60-slot pool; 31,181 cores left
-     space l3   :      95,413,248 cores x 11.04 s = 292,560 core-h = 203.2 days of a 60-slot pool; 1,590,221 cores left
-     space l3k5 :      29,611,008 cores x 11.04 s = 90,794 core-h = 63.1 days of a 60-slot pool; 493,517 cores left
+     space full :   4,963,359,744 cores x 11.04 s = 15,218,844 core-h; 82,722,662 cores left
+     space l23  :      97,284,096 cores x 11.04 s = 298,296 core-h; 1,621,402 cores left
+     space l2   :       1,870,848 cores x 11.04 s = 5,736 core-h; 31,181 cores left
+     space l3   :      95,413,248 cores x 11.04 s = 292,560 core-h; 1,590,221 cores left
+     space l3k5 :      29,611,008 cores x 11.04 s = 90,794 core-h; 493,517 cores left
    + M1 on its own (n 240): 139.70 core-s a core (median 154.33, max 241); a job of 8 cores ~ 20 min; left for some hand 2.92%
-     space full :   4,963,359,744 cores x 139.70 s = 192,603,979 core-h = 133,752.8 days of a 60-slot pool; 144,764,659 cores left
-     space l23  :      97,284,096 cores x 139.70 s = 3,775,125 core-h = 2,621.6 days of a 60-slot pool; 2,837,453 cores left
-     space l2   :       1,870,848 cores x 139.70 s = 72,599 core-h = 50.4 days of a 60-slot pool; 54,566 cores left
-     space l3   :      95,413,248 cores x 139.70 s = 3,702,527 core-h = 2,571.2 days of a 60-slot pool; 2,782,886 cores left
-     space l3k5 :      29,611,008 cores x 139.70 s = 1,149,060 core-h = 798.0 days of a 60-slot pool; 863,654 cores left
+     space full :   4,963,359,744 cores x 139.70 s = 192,603,979 core-h; 144,764,659 cores left
+     space l23  :      97,284,096 cores x 139.70 s = 3,775,125 core-h; 2,837,453 cores left
+     space l2   :       1,870,848 cores x 139.70 s = 72,599 core-h; 54,566 cores left
+     space l3   :      95,413,248 cores x 139.70 s = 3,702,527 core-h; 2,782,886 cores left
+     space l3k5 :      29,611,008 cores x 139.70 s = 1,149,060 core-h; 863,654 cores left
 
   SURVIVAL BY AXIS VALUE, % of the value's cores, hand 1 / 2 / 3, 13 conditions || + readback as a cut || + M1 on its own (- = none)
    length:

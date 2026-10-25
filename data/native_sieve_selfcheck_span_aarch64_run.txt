@@ -1,4 +1,4 @@
-exit code 0 on rpi5-16-compute-1
+exit code 0
 bundle: native_sieve.py, sieve_axes.py, sieve_grammar.py, sieve_pool.py from the working tree
 backend: native (aarch64, lib fe0ec4856b68); python 3.14.8, aarch64
 core 1/6 in3unit . out3bw2run | prevfirst k5 | cell one | quarters free word both: 4 texts, the readback and floors 2+3 of hand 1 (45 texts) the same
@@ -8,7 +8,7 @@ core 4/6 in4unit . out4fwx | prevfirst k11 | cell any | quarters free char both:
 core 5/6 in4unit . out4bwx | indicator k5 | cell beak | quarters views char both: 4 texts, the readback and floors 2+3 of hand 2 (45 texts) the same
 core 6/6 in3unit . out3bw2fit | letter/w1-k k13 | cell one | quarters inscriptions char both: 4 texts, the readback and floors 2+3 of hand 3 (45 texts) the same
 selfcheck passed: 24 texts with their measures and rng, 6 readbacks and records of floors 2+3, bit for bit; a text with every measure (the scan stops at the first failing one) 0.501 s python, 0.156 s native; measure 3: 18 texts and readbacks by lmcer (key drawn / designed, alphabet fold / merge) the same, a text and a judgement of 3 keys 2.138 s python, 0.280 s native
-exit code 0 on rpi5-16-compute-1
+exit code 0
 bundle: native_sieve.py, sieve_axes.py, sieve_grammar.py, sieve_pool.py from the working tree
 backend: native (aarch64, lib fe0ec4856b68); python 3.14.8, aarch64
 core 1/6 in4unit . out1bw3run | prevword k16 | cell one | quarters views word output: 4 texts, the readback and floors 2+3 of hand 1 (45 texts) the same

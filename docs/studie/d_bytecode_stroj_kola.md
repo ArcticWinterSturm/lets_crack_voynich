@@ -1,6 +1,6 @@
 # Studie (d): bytecode stroj kola a Kolo-assembly
 
-Nápad RemoteFox 16. 10. 2026 ~05:00 (TODO, bod d). Jen studie, nic se nepouští. Profil `cProfile` na Pi 16. 10. ráno při load 6,9 / 4 jádra: wall 2,4 až 5× nad CPU, proto **podíly z profilu, absolutní časy ze záznamů fronty** (613 811 záznamů síta v `data/checkpoints/sito*.json`).
+Nápad RemoteFox 16. 10. 2026 ~05:00 (TODO, bod d). Jen studie, nic se nepouští. Profil `cProfile` na aarch64 16. 10. ráno při zátěži 1,7× nad počtem jader: wall 2,4 až 5× nad CPU, proto **podíly z profilu, absolutní časy ze záznamů fronty** (613 811 záznamů síta v `data/checkpoints/sito*.json`).
 
 ## 1. Kam jde čas dnes
 
@@ -39,7 +39,7 @@ Cena jednoho `Wheel.run` (CPU, bez profileru): `k2 · whole` 0,6 µs, `k4 facing
 |---|---|---|---|---|
 | (0) Python: memo `Wheel.run` + `findall` per (položka, otočení) v `encipher`/`keys_for` | síto, solver | kolo 39 % → ~1 %: síto **1,6×**; solver pool ~10× | nic, bundle `.py` | žádné, táž funkce |
 | (i) NumPy: mřížka μ/λ v `lm_gain.evaluate` jako matice (dnes 49 Python průchodů přes události) | síto | s (0): 3,05 → ~1,25 s, **2,4×** | nic, numpy 2.5.3 už je | argmin μ může při shodě přeskočit: diferenciální test hodnot |
-| (ii) C přes `ctypes` (cffi netřeba, volání ~1 µs, proto celé žíhání v jednom volání) | žíhání, interpret asm | scorer sám: 1/(0,10 + 0,90/100) ≈ **9×**; celá smyčka `anneal_wheel`: odhad **50 až 100×** (392 → 4 až 8 s/program) | bundle nese jen `scripts/*.py`: C zdroj jako řetězec v `.py`, kompilace `cc -O3 -shared` při prvním běhu do cache podle sha256; gcc 14 na Pi je, **na VPS ověřit** | ruční paměť; jiný float pořadí sčítání (tolerance 1e-9) |
+| (ii) C přes `ctypes` (cffi netřeba, volání ~1 µs, proto celé žíhání v jednom volání) | žíhání, interpret asm | scorer sám: 1/(0,10 + 0,90/100) ≈ **9×**; celá smyčka `anneal_wheel`: odhad **50 až 100×** (392 → 4 až 8 s/program) | bundle nese jen `scripts/*.py`: C zdroj jako řetězec v `.py`, kompilace `cc -O3 -shared` při prvním běhu do cache podle sha256; gcc 14 na aarch64 je, **na x86 ověřit** | ruční paměť; jiný float pořadí sčítání (tolerance 1e-9) |
 | (iii) Rust, PyO3 + maturin | totéž | jako (ii) | na Pi není `cargo`/`rustc`; wheel per arch (aarch64 + x86_64), instalace přes `uv sync` z path/git závislosti, mimo `lamac_api.py deploy` | nejdražší build, nejbezpečnější kód |
 | (iv) Numba | totéž | ~jako (ii), JIT ~s na proces (`cache=True`) | deploy jako dnes (čistý `.py`), závislost přes `uv sync`; numba v venv není | **numba drží horní mez numpy; projekt chce `numpy>=2.5.3`: ověřit `uv add numba` (hypotéza: dnes nejde)**; llvmlite aarch64 + py3.13 ověřit |
 

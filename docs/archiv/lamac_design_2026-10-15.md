@@ -96,7 +96,7 @@ Co z toho běží: otočení per řádek s obcházením (`kolo: --state line --s
 - Výstup (b) jsou kusy prstence 3 (10 znaků, 20 slov na půlky): slova knihy z nich jdou beze zbytku poskládat ve 43,5 %, ale půlky dvaceti **náhodných slov knihy** stejných délek dají 27 až 74 %, medián 41,5 %. Slova knihy nejsou ze slov prstence 3 poskládaná o nic víc než z kterýchkoli dvaceti slov.
 - (a) zůstává u 8, 9, 2, 2 samostatných položek pod místy řady ve čtyřech čtvrtinách.
 
-Dešifrovač k (b) běží na staging jako `lamac_prstenec3.py` (kus slova → položka 3 → znak kola 4 pod ní při otočení → jeden klíč). Otáčí ale prstenec 3 proti prstenci 4; podle [stránky teorie](../../remotefox/remotefox_teorie.md#latinka-na-rade-postup-sifrovani) jsou 3 a 4 jedno vnitřní kolo a točí se proti řadě. Měří tedy jiný stroj, než stránka popisuje.
+Dešifrovač k (b) běží jako `lamac_prstenec3.py` (kus slova → položka 3 → znak kola 4 pod ní při otočení → jeden klíč). Otáčí ale prstenec 3 proti prstenci 4; podle [stránky teorie](../../remotefox/remotefox_teorie.md#latinka-na-rade-postup-sifrovani) jsou 3 a 4 jedno vnitřní kolo a točí se proti řadě. Měří tedy jiný stroj, než stránka popisuje.
 
 **Lamač teorie, 13. 10. 22:00 (`lamac_teorie.py`): stroj přesně podle stránky teorie, s jejími otevřenými místy jako volbami.** Vnější kolo = prstenec 1 a řada, vnitřní = prstence 3 a 4; jediné otočení je mezi nimi, o celá místa řady (0 až 16). Čtení: kus slova → položka psaného prstence → co pod ní leží napevno → co nad tím leží při otočení → písmeno jedním klíčem.
 
@@ -146,7 +146,7 @@ Do čtení obcházení nevstupuje (číslo místa je ve všech čtvrtinách stej
 | jednotky z více glyfů (`lamac_jednotky.py`) | 250 řádků | 40 dvojic + 20 trojic glyfů zapínaných žíháním, jeden klíč, bity na glyf, nula glyfy zpřeházené v řádku | napsaný, **neběží**: kontrola (rozvláčná záměna) zapne 1 z 8 zasazených skupin a 9 falešných sloučení častých párů písmen; trigram odmění každé zkrácení výstupu stejně (2,58 bitu pod čistým textem 3,02). Chce jinou míru (slovník, nebo úplný model glyfů), ne další ladění |
 | lamač teorie (`lamac_teorie.py`) | 6 stránek | otevřená strana 2 / 4 × psaný prstenec 3 / 1 / oba × otočení stránka / stránka + řádek; `--pieces projection`, `--click item3/search` | **ne** (I120): kontrola prošla 2 z 9 variant, tam kolo čte o 0,9 až 1,4 bitu hůř než bez kola |
 | hrubá síla přes postupy (`wheel_programs.py`, `lamac_hruba.py`) | 6 stránek | 111 859 tabulek programů (písmeno na kruhu 1–4, až dva tahy, opis kusu, dvě cesty), nula = program na zpřeházeném kole | **ne** (I120): 0 z 3 909 lepší než bez kola; dvojice s krytím pod 40 % neprožíhané |
-| jádro → písmeno / slabika (`lamac_jadro.py`) | celé ruce 2 a 3 | klíč jádro → 0–1 písmeno nebo 0–3 písmena, rámy stranou, nula zpřeházená jádra | smoke: slabika kontrola prošla (30 %), písmeno ne (1 %, 400 řádků); ve frontách Pi a VPS |
+| jádro → písmeno / slabika (`lamac_jadro.py`) | celé ruce 2 a 3 | klíč jádro → 0–1 písmeno nebo 0–3 písmena, rámy stranou, nula zpřeházená jádra | smoke: slabika kontrola prošla (30 %), písmeno ne (1 %, 400 řádků); zařazeno |
 | třídy písmen (samohláska / souhláska), jen šev / jen třída, místo v řádku přímo, část slova jako jednotka, jádro jako číslo | | | nenapsané; po dnešním výsledku má smysl jen to, co nestaví na klíči podle stavu slova |
 
 Výsledky s čísly jsou na [stránce lamače](../../remotefox/remotefox_bruteforcer.md).
@@ -155,17 +155,16 @@ Výsledky s čísly jsou na [stránce lamače](../../remotefox/remotefox_brutefo
 
 **Dohodnuto** (RemoteFox 13. 10.)
 
-- **Stroje.** VPS kitakitsune na všech jádrech kromě posledních dvou: osm jader, tedy **šest procesů**. Zároveň Pi (tři procesy, `nice 19`) a případně notebook RemoteFox na některé běhy. Paměť na VPS je 4 GB v cgroupu a OOM už jednou při pěti procesech zabil jeho syncthing a irssi; šest procesů se vejde při 200 až 450 MB na proces (nuly jedou za sebou, ne naráz), před startem `free -m`, pod 1 GB rezervy jen pět.
+- **Paměť.** 200 až 450 MB na proces (nuly jedou za sebou, ne naráz); počet procesů podle volné RAM, před startem `free -m`.
 - **Fronta na stroj** (`scripts/lamac_queue.py`): seznam úloh v `data/lamac_jobs_<stroj>.txt`, runner drží N úloh naráz, hotové (checkpoint `finished`) přeskočí, nové řádky v souboru si vezme sám. Do fronty se dá všechno, co je napsané; RemoteFox 13. 10.: počítat všechno naráz, mez je jen RAM.
 - **Úloha = varianta × jazyk** (per jazyk je v pořádku). Každá úloha má vlastní výpis `data/state_sudoku_fast_<varianta>_<jazyk>_run.txt` a vlastní checkpoint `data/checkpoints/<varianta>_<jazyk>.json`: nejlepší klíče, číslo tahu, stav generátoru, hotové kusy (jeden klíč, klíče po stavech, kolikátá nula, kontrola).
 - **Pozastavit a pokračovat.** Běh se zabije podle PID (nikdy podle jména procesu); checkpoint se ukládá každých pár minut. Příští start téže úlohy na kterémkoli stroji pokračuje od checkpointu a hotové kusy neopakuje; hotová úloha má ve checkpointu značku `done` a přeskočí se. Checkpointy se synchronizují Syncthingem jako výpisy; jednu úlohu nikdy nespouštět na dvou strojích naráz (konflikt souboru). Úlohy strojům přiděluju jmenovitě při startu, žádné automatické braní z fronty.
 - `nohup` s PID souborem; běh se nesleduje, stav se čte, až se RemoteFox ozve. Před plným během krátký test (30 řádků, 150 000 tahů), že kontrola projde.
-- První vlna: 64 × 3 jazyky, 144 × 3 jazyky, místo ve slově × stará francouzština, primitivní pravidla; VPS šest, Pi zbytek.
+- První vlna: 64 × 3 jazyky, 144 × 3 jazyky, místo ve slově × stará francouzština, primitivní pravidla.
 
 **Otevřené**
 
-- Doba hlavního běhu: VPS 720 tahů/s na kontrole (4 000 znaků), rukopis (12 000 znaků) pomaleji; milion tahů × osm fází, odhad do večera.
-- Notebook: jaké prostředí (uv, `data/period`); stejný strom přes Syncthing, nebo kopie.
+- Doba hlavního běhu: x86 720 tahů/s na kontrole (4 000 znaků), rukopis (12 000 znaků) pomaleji; milion tahů × osm fází, odhad do večera.
 
 ## 10. Co je rozhodnuté
 
@@ -175,4 +174,4 @@ Výsledky s čísly jsou na [stránce lamače](../../remotefox/remotefox_brutefo
 
 ## 11. Stav kódu
 
-`scripts/lamac.py` (klíč podle stavu, 0–3 písmena, ceny za klíč, homofony, stránka, třídní nula `--null class`, kontrola se zasazeným klíčem, checkpoint, stav), `scripts/lamac_kolo.py` (řada → řada, otočení per stav / řádek / stránka, krok po znacích, `--row12`, tah prohledávající všech 17 otočení, kontrola na otočení až na společný posun), `scripts/lamac_slovo.py` (slovo = písmeno), `scripts/lamac_prstenec3.py` (postup (b)), `scripts/lamac_teorie.py` (stroj podle stránky teorie: `--open`, `--out`, `--state`, `--walk`), `scripts/lamac_slozeny.py` (řetěz; kontrola padá počítáním), `scripts/wheel_pair_rules.py`, `scripts/wheel_table_rules.py`; `scripts/lamac_queue.py` (fronta na stroj, `kolo:`, `slovo:`, `prstenec3:` a `teorie:` řádky, zámky), `scripts/lamac_prehled.py` (přehled, procenta, věty KONTROLA / VOYNICH, `--put-aside`), `scripts/lamac_pull.py` (stahování ze staging). Testy `tests/test_lamac.py`, `tests/test_lamac_kolo.py`, `tests/test_lamac_teorie.py` (45). Stroje: VPS 6 míst, Pi 3, staging `rfoxstaging` 14; venv mimo synchronizovaný strom (`~/voynich_venv`), `.venv` ve stromu se přes Syncthing rozbíjí.
+`scripts/lamac.py` (klíč podle stavu, 0–3 písmena, ceny za klíč, homofony, stránka, třídní nula `--null class`, kontrola se zasazeným klíčem, checkpoint, stav), `scripts/lamac_kolo.py` (řada → řada, otočení per stav / řádek / stránka, krok po znacích, `--row12`, tah prohledávající všech 17 otočení, kontrola na otočení až na společný posun), `scripts/lamac_slovo.py` (slovo = písmeno), `scripts/lamac_prstenec3.py` (postup (b)), `scripts/lamac_teorie.py` (stroj podle stránky teorie: `--open`, `--out`, `--state`, `--walk`), `scripts/lamac_slozeny.py` (řetěz; kontrola padá počítáním), `scripts/wheel_pair_rules.py`, `scripts/wheel_table_rules.py`; `scripts/lamac_queue.py` (fronta na stroj, `kolo:`, `slovo:`, `prstenec3:` a `teorie:` řádky, zámky), `scripts/lamac_prehled.py` (přehled, procenta, věty KONTROLA / VOYNICH, `--put-aside`), `scripts/lamac_pull.py` (stahování výsledků). Testy `tests/test_lamac.py`, `tests/test_lamac_kolo.py`, `tests/test_lamac_teorie.py` (45). Venv mimo synchronizovaný strom (`~/voynich_venv`), `.venv` ve stromu se přes Syncthing rozbíjí.

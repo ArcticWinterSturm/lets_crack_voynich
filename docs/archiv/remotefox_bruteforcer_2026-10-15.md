@@ -27,12 +27,12 @@ Kolik rodin: řádově dvacet. Miliony konkrétních klíčů prohledá lamač u
 | totéž, klíč úplně jiný v každém stavu (bez ceny za odchylku) | | **ne** (I116, I117): ofr +0,01, mhg +0,01 nad třídní nulou |
 | primitivní pravidla z párů značek (`wheel_pair_rules.py`) | `o d` = `o` → `d` v začátku a jádru, ±6 políček | **ne** (I114) |
 | kolo jako tabulka pravidel po úhlu (`wheel_table_rules.py`) | položka prstence ↔ místa řady nad ní, osm hypotéz (prstenec 3, 1, 4, dohromady, střídavě), oba směry | **ne** (I116): −0,07 až +0,09 proti zpřeházené tabulce, v šumu |
-| kolo řada → řada (`lamac_kolo.py`) | místo řady → místo řady posunem nebo naproti, otočení per stav nebo per řádek, krok po znacích 0 / 1 / hledaný, dvanácté místo `r` nebo `s`; jeden volný klíč míst → písmena | kontrola vrací všechna otočení (zisk +0,54; dvanácté místo `s` +0,40); rukopis **běží** na VPS, Pi; per řádek s volným otočením kontrolu nevrací (3 až 13 %), nahrazeno posunem stránky + pořadím řádku na staging |
+| kolo řada → řada (`lamac_kolo.py`) | místo řady → místo řady posunem nebo naproti, otočení per stav nebo per řádek, krok po znacích 0 / 1 / hledaný, dvanácté místo `r` nebo `s`; jeden volný klíč míst → písmena | kontrola vrací všechna otočení (zisk +0,54; dvanácté místo `s` +0,40); rukopis **běží**; per řádek s volným otočením kontrolu nevrací (3 až 13 %), nahrazeno posunem stránky + pořadím řádku |
 | kolo řada → kolo 4 → slovo podle části slova (`lamac_slozeny.py`) | řetěz RemoteFox | **padá počítáním** (viz níž); neběží |
 | slovo = písmeno (`lamac_slovo.py`) | typ slova → jedno písmeno, tisíce typů na písmeno, nula = slova zpřeházená | **ne** (I117): latin +0,05, ofr +0,03 |
 | hrubá síla přes postupy na kole (`wheel_programs.py`, `lamac_hruba.py`) | písmeno na kruhu 1 až 4, až dva tahy, opis kusu, případně dvě cesty; 111 859 tabulek | **ne** (I120): 0 z 3 909 programů čte líp než bez kola; dvojice s malým krytím běží dál |
 | stroj podle [stránky teorie](../../remotefox/remotefox_teorie.md#latinka-na-rade-postup-sifrovani) (`lamac_teorie.py`) | kus slova → položka prstence 3 (nebo 1) → slot kola 4 pod ní napevno → místo řady nad ním při otočení řádku nebo stránky → písmeno podle čísla místa (nebo podle položky kola 4), jeden klíč; obcházení čtvrtin jen v kontrole (po znaku / po slově / po pohledech postav) | **ne** (I120) na 6 stránkách: kde kontrola prošla, čte kolo o 1,4 a 0,9 bitu hůř než bez kola |
-| postup RemoteFox (b) (`lamac_prstenec3.py`) | kus slova → položka prstence 3 (nebo 1, nebo obou) → znak kola 4 pod ní při otočení řádku → písmeno jedním klíčem | počítáním: 15 ze 17 znaků řady má dvojníka, 10 až 17 výstupů na natočení; kusy prstence 3 skládají slova knihy ve 43,5 %, půlky dvaceti náhodných slov knihy 27 až 74 % (nejsou zvláštní); **běží** na staging |
+| postup RemoteFox (b) (`lamac_prstenec3.py`) | kus slova → položka prstence 3 (nebo 1, nebo obou) → znak kola 4 pod ní při otočení řádku → písmeno jedním klíčem | počítáním: 15 ze 17 znaků řady má dvojníka, 10 až 17 výstupů na natočení; kusy prstence 3 skládají slova knihy ve 43,5 %, půlky dvaceti náhodných slov knihy 27 až 74 % (nejsou zvláštní); **běží** |
 
 ## Co vyšlo (I115)
 
@@ -101,6 +101,6 @@ Stroj podle stránky teorie na 6 stránkách, 300 000 tahů (`lamac_teorie.py`, 
 
 ## Co běží
 
-VPS a Pi: kolo řada → řada s otočením po stavech (posun / naproti × krok 0 / hledaný × ofr, latina; dvanácté místo `s`). Staging (14 jader): otočení = posun stránky + pořadí řádku, řada → řada (krok 0 / 1 × ofr, latina) a postup RemoteFox (b) přes prstenec 3, 1, oba (× ofr, latina).
+Kolo řada → řada s otočením po stavech (posun / naproti × krok 0 / hledaný × ofr, latina; dvanácté místo `s`). Otočení = posun stránky + pořadí řádku, řada → řada (krok 0 / 1 × ofr, latina) a postup RemoteFox (b) přes prstenec 3, 1, oba (× ofr, latina).
 
 **Soubory:** `scripts/lamac.py`, `scripts/lamac_kolo.py`, `scripts/lamac_teorie.py`, `scripts/lamac_prstenec3.py`, `scripts/lamac_slovo.py`, `scripts/lamac_slozeny.py`, `scripts/wheel_pair_rules.py`, `scripts/wheel_table_rules.py`, `scripts/lamac_queue.py`, `scripts/lamac_prehled.py`, `scripts/lamac_pull.py`; výpisy `data/lamac_*_run.txt`, `data/wheel_table_rules_*_run.txt`; testy `tests/test_lamac.py`, `tests/test_lamac_kolo.py`, `tests/test_lamac_teorie.py`. Obrázky stavu, znaků, architektury a tahu z noční verze: `images/teorie/lamac_*.jpg` (platí s tím, že lavice je dnes vlastní znak).

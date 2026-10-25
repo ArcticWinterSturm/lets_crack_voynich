@@ -1,4 +1,4 @@
-CHECK, version 2 with the final criterion (no z): second round, try on vps and rpi5-16-compute-1 (24 Oct 2026 ~19:35-20:15).
+CHECK, version 2 with the final criterion (no z): second round, try on x86 and aarch64 (24 Oct 2026 ~19:35-20:15).
 Groups: 6 picked for a key >= 85 % on both plants under version 1 (a bias: decidable machines on purpose, to test the hand
 criterion) and 3 of the first round again (1:144, 2:6480, 2:1948720: bit for bit the numbers of the first round, the other arch).
 
@@ -18,7 +18,7 @@ TABLE before (version 1) / after (version 2), 14 distinct groups of both rounds 
   ('shuffled latin', 'does not read', 'does not read'): 3
   ('shuffled latin', 'undecidable', 'does not read'): 6
 
-== exit code 0 on vps (850978)
+== exit code 0 on x86 (850978)
 Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
 another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
 letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
@@ -55,7 +55,7 @@ CHECK TABLE (what, version 1, version 2): count
   ('shuffled latin', 'does not read', 'does not read'): 1
   ('shuffled latin', 'undecidable', 'does not read'): 1
   ('shuffled latin: pool machines reading as the candidate', 0): 2
-== exit code 0 on rpi5-16-compute-1 (aebef1)
+== exit code 0 on aarch64 (aebef1)
 Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
 another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
 letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
@@ -92,7 +92,7 @@ CHECK TABLE (what, version 1, version 2): count
   ('shuffled latin', 'does not read', 'does not read'): 1
   ('shuffled latin', 'undecidable', 'does not read'): 1
   ('shuffled latin: pool machines reading as the candidate', 0): 2
-== exit code 0 on vps (6f4368)
+== exit code 0 on x86 (6f4368)
 Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
 another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
 letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
@@ -129,7 +129,7 @@ CHECK TABLE (what, version 1, version 2): count
   ('shuffled latin', 'does not read', 'does not read'): 1
   ('shuffled latin', 'undecidable', 'does not read'): 1
   ('shuffled latin: pool machines reading as the candidate', 0): 2
-== exit code 0 on rpi5-16-compute-1 (b28865)
+== exit code 0 on aarch64 (b28865)
 Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
 another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
 letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines
@@ -165,7 +165,7 @@ CHECK TABLE (what, version 1, version 2): count
   ('shuffled latin', 'undecidable', 'does not read'): 2
   ('shuffled latin: pool machines reading as the candidate', 0): 1
   ('shuffled latin: pool machines reading as the candidate', 1): 1
-== exit code 0 on vps (ba0844)
+== exit code 0 on x86 (ba0844)
 Step 3 of the fix: for each group of --groups (hand:i/scribe/lang/F,...) the plants of both versions, a pseudo-hand that is
 another Latin plant of the same machine (it must read), a pseudo-hand of the same machine on Latin with its
 letters shuffled (it must not read), each read with CHECK_LANGUAGES against a pool of CHECK_POOL_NEAR machines

@@ -977,7 +977,7 @@ Pokud P1–P3 selžou i u nářečních textů s apokopou, hypotéza padá.
 - ~/Desktop/voynich/HANDOFF.md: stav, jak s RemoteFox pracovat, mapa skriptů, TODO (9 bodů), pasti
 - globální paměť: voynich-project → odkaz na HANDOFF.md
 
-## 30. 9. (nové vlákno, t14)  Zakončení: gramatika, razítko, nebo setrvačnost? — `endings.py`
+## 30. 9. (nové vlákno)  Zakončení: gramatika, razítko, nebo setrvačnost? — `endings.py`
 - projekt přesunut do ~/Syncthing/c0d3z/ai/voynich, závislosti přes uv (pyproject.toml)
 - OPRAVA plánu z handoffu: la/ma NENÍ negativní kontrola — výplň vkládá slabiky, italské koncovky (a shoda) zůstanou (la/ma 1,31 ≈ italština 1,36)
 - místo ní umělé kontroly nad italštinou: razítko (zakončení losované nezávisle) a setrvačnost (50 % zopakuje předchozí)

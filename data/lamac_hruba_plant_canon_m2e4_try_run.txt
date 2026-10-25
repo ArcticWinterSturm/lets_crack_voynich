@@ -1,5 +1,5 @@
-try_lamac-hruba_20261019T212750_d890bb on rfoxstaging at 2026-10-19T23:28:25:
-exit code 0 on rfoxstaging
+try_lamac-hruba_20261019T212750_d890bb on x86 at 2026-10-19T23:28:25:
+exit code 0 on x86
 the language latin enciphered by k3 prev whole + next next proj_above: 248 lines on 6 pages, 2355 words, 72941 glyphs, 11.40 readings per word (sh bench, bench order open, p and f apart); tables 29298 in all, 6 in this shard; language latin; 20000 moves per program, turn per pageline
    anneal backend: native (x86_64, lib add0977de130)
    k3 prev whole + next next proj_above                         cover 99% | single 3.810 | program 3.276 | null 3.858 | gain +0.583 | lexicon 0.09 | 3 s

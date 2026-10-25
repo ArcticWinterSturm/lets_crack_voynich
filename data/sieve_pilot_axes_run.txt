@@ -63,9 +63,9 @@ PREDICTION (written before the numbers): null 'word' makes M20q and M27x reachab
 
   ESTIMATE (arithmetic, not a measurement): a machine for the brute force = program x rule; it is left when SOME
   of its 36 scribe settings (C x null x q) passes. Lower bound: the pass rate p of one setting; upper bound min(1, 36 p).
-    this grammar 3.32e+07 x 0.000 (low) = 0 machines; at 392 core-s 0 days of a 60-slot pool
-    this grammar 3.32e+07 x 0.000 (high) = 0 machines; at 392 core-s 0 days of a 60-slot pool
-    catalog 8.8e+07 x 0.000 (low) = 0 machines; at 392 core-s 0 days of a 60-slot pool
-    catalog 8.8e+07 x 0.000 (high) = 0 machines; at 392 core-s 0 days of a 60-slot pool
+    this grammar 3.32e+07 x 0.000 (low) = 0 machines; at 392 core-s 0 core-days
+    this grammar 3.32e+07 x 0.000 (high) = 0 machines; at 392 core-s 0 core-days
+    catalog 8.8e+07 x 0.000 (low) = 0 machines; at 392 core-s 0 core-days
+    catalog 8.8e+07 x 0.000 (high) = 0 machines; at 392 core-s 0 core-days
 
   survivors listed in sieve_axes_survivors.txt (0)

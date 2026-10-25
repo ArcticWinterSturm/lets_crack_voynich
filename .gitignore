@@ -15,3 +15,5 @@ data/lamac_dashboard.html.queue_stamp
 scripts.deployed.json
 data/kostra_p2v2/*queued*.txt
 data/lamac_dashboard.html.*
+data/lamac_jobs_*.txt
+data/kostra_purge_20261018/

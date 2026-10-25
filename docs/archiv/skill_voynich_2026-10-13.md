@@ -240,7 +240,7 @@ uv run python scripts/build_site.py       # z kořene; píše index.html a site/
   přepne sám. Importy mezi skripty jsou ploché (`from word_parts import parts`).
 - `.venv` se mezi stroji nepřenáší; `uv run` ho postaví. `ruff` ani `black` v projektu
   nejsou. Testy jsou síto faktů (21 vlastností podoby B) + `test_night.py`.
-- Stroj je **Raspberry Pi 5, 4 jádra: `Pool` nejvýš 3** (starší skripty mají 4, nové 2–3).
+- Lokálně **`Pool` nejvýš 3** (starší skripty mají 4, nové 2–3).
   Dlouhé běhy na pozadí; výpis se průběžně synchronizuje, viz Syncthing níž.
 - Po změně dokumentů prezentaci přestavět; `site/` není v gitu, `index.html` ano.
 
@@ -405,7 +405,7 @@ Popsán v `SYSTEM.md` a `docs/system/`. Jedna cesta: korpusy (`scripts/corpus.py
 
 ## Konfliktní kopie Syncthingu
 
-Projekt leží ve dvou Syncthing složkách naráz, takže u rychle přepisovaných souborů vznikají `*.sync-conflict-*`. Uklízí je `scripts/clean_sync.py` (hodinový časovač `systemctl --user status voynich-clean-sync.timer` a hook `post-commit`): maže jen kopii shodnou s živým souborem, s obsahem v gitu, nebo starší a celou obsaženou v živém souboru. Kopii, kterou skript nechal, je potřeba porovnat ručně; může nést úpravu z jiného zařízení. Dočasné `.syncthing.*.tmp` se nechávají Syncthingu.
+Projekt leží ve dvou Syncthing složkách naráz, takže u rychle přepisovaných souborů vznikají `*.sync-conflict-*`. Uklízí je `scripts/clean_sync.py` (i z hooku `post-commit`): maže jen kopii shodnou s živým souborem, s obsahem v gitu, nebo starší a celou obsaženou v živém souboru. Kopii, kterou skript nechal, je potřeba porovnat ručně; může nést úpravu z jiného zařízení. Dočasné `.syncthing.*.tmp` se nechávají Syncthingu.
 
 ## Log
 

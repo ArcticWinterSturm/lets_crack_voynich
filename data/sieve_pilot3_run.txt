@@ -27,7 +27,7 @@ PREDICTION (written before the numbers): floor 3 cuts 40-70 % of the survivors, 
    by rule: indicator 0% (n 11), letter 0% (n 22), line 0% (n 8), none 0% (n 28), page 0% (n 13), prevword 0% (n 44), word 0% (n 24)
    by unit C: group 0% (n 53), letter 0% (n 53), syllable 0% (n 29), word 0% (n 15)
    by length: 2 0% (n 64), 3 0% (n 86)
-  ESTIMATE (this grammar): 8.37e+06 after floors 1+2 x 0.00 = 0; at 392 core-s a machine 0 core-days = 0 days of a 60-slot pool
-  ESTIMATE (catalog): 2.22e+07 after floors 1+2 x 0.00 = 0; at 392 core-s a machine 0 core-days = 0 days of a 60-slot pool
+  ESTIMATE (this grammar): 8.37e+06 after floors 1+2 x 0.00 = 0; at 392 core-s a machine 0 core-days
+  ESTIMATE (catalog): 2.22e+07 after floors 1+2 x 0.00 = 0; at 392 core-s a machine 0 core-days
 
   survivors listed in sieve_pilot3_survivors.txt (0)

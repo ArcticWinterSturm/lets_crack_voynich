@@ -597,7 +597,7 @@ HMM: skryté stavy = písmena jazyka, přechody pevně z bigramů písmen (bez /
 - automatické přiřazení popisků ke kresbám 0/4 na ověřených → **PŘEDREGISTROVANÝ TEST NEPROVEDEN** (nová množina párů s důvěryhodným popiskem je prázdná); zůstávají jen 4 ručně přiřazené, už použité
 - závislosti přidané agentem: torch + torchvision (CPU index), open-clip-torch, timm; 108 nových skenů v `data/scans/`
 
-# 1. 10. 2026 (nové vlákno, rpi5, samostatný blok)
+# 1. 10. 2026 (nové vlákno, samostatný blok)
 
 ## Velikost cribu (jednorázové měření, bez skriptu v projektu)
 - kruhový text zodiaku: 966 slov na 12 stránkách (61–124 na stránku), 567 typů, 441 jednorázových; na stránku jen 19–39 slov ze 100 nejčastějších typů textu

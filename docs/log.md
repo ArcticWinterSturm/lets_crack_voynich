@@ -21,7 +21,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 ### 13. 10. 13:35 · Nový lamač `scripts/lamac.py` a start první vlny (voynich-fa)
 - lavice a rodina `a` jako znaky, políčko 0–3 písmena, cena za popis klíče (MDL) a za políčko lišící se od společného klíče znaku, omezení per stav (různé řetězce, písmeno nejvýš dvěma znakům, vyhozených do čtvrtiny), skóre bity na znak, vyhození stojí entropii písmene bez kontextu
 - smoke 30 řádků: bez cen lamač našel klíče pod čistým textem a špatné (14 %, 7 %, 13 %, 26 % políček); s cenami kontrola bity 3,40 proti 3,35, zisk +0,17; kritérium kontroly: bity do 0,25 a zisk ≥ 0,1
-- běží: VPS states64 a states144 × ofr, latin, mhg (720 tahů/s na kontrole); Pi position × ofr; checkpointy `data/checkpoints/`, stav `data/lamac_status/`
+- běží: states64 a states144 × ofr, latin, mhg (720 tahů/s na kontrole, x86); position × ofr; checkpointy `data/checkpoints/`, stav `data/lamac_status/`
 
 ### 13. 10. 13:41 · Primitivní pravidla z párů značek kola (`wheel_pair_rules.py`; voynich-fa)
 - 21 475 slov rukou 2 a 3, 7 022 typů knihy; nula 200 párů z 15 nejčastějších glyfů: průměr 0,186, sd 0,209, medián 0,099
@@ -33,7 +33,6 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - stránka (12 stránek): +0,02 / +0,02 / +0,05, kontrola 35–59 % písmen → ne
 - kontroly (zasazený klíč po stavech): zisk +0,21–0,33, písmen správně 64 stavů 20–49 %, 144 stavů 18–28 %, místo ve slově 16–18 %, homofony 8–23 % (neprošly)
 - volná nula ještě: místo ve slově ofr +0,28, latin +0,33, frm +0,32, oldczech +0,30; klíč jiný v každém stavu ofr +0,16, latin +0,09, mhg +0,19; třídní nuly pro ně ve frontě
-- stroje: VPS 6, Pi 3, staging rfoxstaging 14 jader; fronty `lamac_queue.py`, přehled `lamac_prehled.py`
 
 
 ### 13. 10. 19:35 · Latinka na řadě: postup šifrování, hypotéza RemoteFox (čtení `seam_table_figure_run.txt`; voynich-73)
@@ -50,7 +49,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - nula hrubé síly třikrát: permutace položek (klíč ji vstřebá, zisky ±šum), permutace per otočení (sken otočení dostane 17 náhodných tabulek, nula poráží program o 0,5), nakonec program na kole se zpřeházeným textem položek po obloucích
 - teorie `_s6` (6 stránek, 300 000 tahů), kontrola / rukopis bez kola / kolo / přeházené: o2 v3 page latin prošla 4 ze 6 / 3,327 / 4,689 / 4,209; o2 v3 pageline ofr prošla 248 z 248 / 3,270 / 4,137 / 4,620; o2 v3 page ofr ne 5 ze 6 / 3,244 / 4,646 / 4,358; o2 v3 pageline latin ne 127 z 248 / 3,356 / 4,573 / 4,531; o4 v13 page ofr ne / 3,184 / 4,015 / 4,437; o4 v13 page latin ne / 3,288 / 4,221 / 4,347; o4 v1 page ofr ne / 3,213 / 4,472 / 4,557; o4 v1 page latin ne / 3,231 / 4,439 / 4,454; o4 v3 page ofr ne / 3,351 / 4,517 / 4,553
 - řada → řada pageline: step0 ofr 520 z 520 / 3,070 / 4,323 / 4,295; step1 ofr 520 z 520 / 3,039 / 4,234 / 4,326; step1 latin 484 z 520 / 3,210 / 4,348 / 4,387; postup (b) pageline: prstenec 13 ofr 101 ze 146 / 3,326 / 4,566 / 4,891; 13 latin 52 ze 150 (ne) / 3,344 / 4,573 / 4,881; 1 ofr 52 ze 154 (ne) / 3,225 / 5,165 / 4,808; 3 ofr 101 ze 148 (ne) / 3,191 / 4,616 / 4,860
-- provoz: notebook `t14` (Mint z flashky, 14 jader) připojen tunelem, 12 střípků bez nice a po 3 GB (každý si stavěl všech 112 000 tabulek) ho shodil; tabulky teď v souboru mimo synchronizovaný strom (676 MB, `VOYNICH_TABLES`), střípek 300 MB; v 6:00 notebook vypadl (napájení); na Pi ráno tři runnery a jedna úloha třikrát (`pgrep -f` v jednořádkovém ssh zabíjel vlastní shell; od teď jen `lamac_restart.py`)
+- paměť: 12 střípků po 3 GB (každý si stavěl všech 112 000 tabulek) bylo moc; tabulky teď v souboru mimo synchronizovaný strom (676 MB, `VOYNICH_TABLES`), střípek 300 MB
 
 ### 14. 10. 01:10 · Rozpočet informace slova, kolové běhy dopočítané (`information_budget.py`; voynich-fa)
 - H(slovo) 9,99; H(rám) 5,85; H(jádro) 6,30; H(jádro | rám) 5,07; H(rám | jádro) 4,48
@@ -88,13 +87,13 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - stav = stránka: frm 3,095 proti 3,127 (+0,03), oldczech 3,099 proti 3,130 (+0,03) → ne
 - slovo = písmeno (nula zpřeházená slova): latin 3,273 proti 3,319 (+0,05), ofr 3,091 proti 3,118 (+0,03); kontrola ofr 79 % písmen, latin 1 % (bity prošly) → ne
 - kolo řada → řada s otočením po stavech, kontrola ofr: krok 0 zisk +0,54 nad přeházeným kolem, dvanácté místo `s` +0,40, všechna otočení trefena; rukopis: kolo s otočením 3,72 proti jednomu klíči bez kola 3,06, nuly dopočítávají
-- volná otočení per řádek (kontroly 3 až 13 % otočení) odloženy, místo nich pageline (posun stránky + pořadí řádku) na staging
+- volná otočení per řádek (kontroly 3 až 13 % otočení) odloženy, místo nich pageline (posun stránky + pořadí řádku)
 
 ### 13. 10. 20:16 · Tabulka pravidel po úhlu a další třídní nuly (`wheel_table_rules.py`, `lamac.py`; voynich-fa)
 - tabulka: směr A (slovo → znaky) rozdíl proti zpřeházené tabulce r3 +0,02, r1 −0,02, r4 −0,04, r31 +0,01, r314 0,00, alt_parity −0,05, alt_class +0,04, alt_quarter −0,03; směr B (běh → položka) r3 +0,09, r1 −0,01, r4 0 (nic zasaženo), r31 −0,07, r314 −0,03, alt_parity −0,07, alt_class −0,02, alt_quarter −0,03 → I116: ne
 - klíč jiný v každém stavu (tie0) s třídní nulou, ofr: +0,01 → ne
 - další jazyky, 64 stavů, volná nula: enhg +0,17, me +0,13, occitan +0,09, italianmed +0,10, castilian +0,09 (kontrola neprošla) → stejný obrázek jako I115
-- místo ve slově: třídní nula ofr dala +0,33, ale míchala tabulku začátku s tabulkou koncovky a podle špatně očíslovaných skupin (test); nová nula třída × část slova běží (Pi ofr, staging latin, oldczech)
+- místo ve slově: třídní nula ofr dala +0,33, ale míchala tabulku začátku s tabulkou koncovky a podle špatně očíslovaných skupin (test); nová nula třída × část slova běží (ofr, latin, oldczech)
 - postup RemoteFox (b): dvojník na kole 4, nad ním prstenec 3: 15 ze 17 znaků řady má dvojníka, 10 až 17 výstupů na natočení; slova knihy z kusů prstence 3 ve 43,5 %, půlky 20 náhodných slov knihy 27 až 74 % (medián 41,5 %) → kusy nejsou zvláštní; lamač `lamac_prstenec3.py` přesto ve frontě (prstenec 3 / 1 / oba × ofr, latin)
 
 ### 15. 10. 00:27 · Síto programů kola: nula přes bránu, integrační test se zasazenou šifrou (`lamac_sito.py --plant`; voynich-bf)
