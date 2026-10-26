@@ -28,6 +28,8 @@ Rukopis, `cap1`: zisk −0,019 až +0,011 při rozpětí nul 0,003 až 0,011, ve
 
 Verdikt: **ne** pro `cap1` (jádro = jedno písmeno pevným klíčem, rám jen stav); `cap2`, `unit` a `frame` bez verdiktu (kontrola neprošla).
 
+Varianta `shift` (25. a 26. 10., [I191](../EXPERIMENTY.md#ram-je-stav-jadro-cte-klic-otoceny-po-tride-ramu-i191)): jeden klíč jádro → buňka, buňky seřazené po řadě, po prstenci 3 nebo v mřížce znak × počet `e`, klíč otočený o posun podle třídy předního rámu. Kontrola čte zasazený text do 60 % slov výplně a zamíchané pořadí buněk padá (1 ze 16 písmen); rukopis ve všech 29 bězích (ruce 1 až 3, ruce 2+3 v 9 jazycích, pět stránek, stránky zvlášť) v nule: **ne do 60 % výplně**, nad tím je test slepý (rukopis v režimu I140 nejde od nuly odlišit). Pevný klíč v téže kostře čte zasazený text do 50 % výplně; podmínka „zasazený klíč musí projít“ u částečné šifry přefitování neměří.
+
 ## Co z toho plyne pro stroj
 
 Jádro samo, čtené jedním klíčem přes celou knihu, jazyk nenese, ani když se rám bere jako stav a nula drží rámy, šev i místo v řádku. Obsah tedy buď mění význam se stavem jinak než výměnou celé tabulky, nebo není v jádru jako jedno písmeno.
@@ -45,4 +47,4 @@ Jádro samo, čtené jedním klíčem přes celou knihu, jazyk nenese, ani když
 - Výpisy: kontrola latiny `data/lamac_ramstav_check_run.txt`, kontroly ostatních jazyků `data/lamac_ramstav_check_cap1_<jazyk>_<plant>_run.txt`, rukopis `data/lamac_ramstav_cap1_<jazyk>_run.txt`, souhrn všech 9 jazyků `data/ramstav_check_0627.txt`.
 - Starší test jádra ve čtení před kanonem: [jádro slova](jadro.md) (I121).
 
-Stav: **hotovo** pro `cap1` (21. 10.).
+Stav: **hotovo** pro `cap1` (21. 10.) a `shift` (26. 10.).
