@@ -25,6 +25,7 @@ Směr: kolo je pomůcka, ne generátor kusů textu; RemoteFoxovo čtení z 6. 10
 - **P1 · Síto s podílem cizích kusů do režimu rukopisu** · kontrola neprošla (I205): kept set vybraný jen podle plantů téhož písaře. Dál: kept set i podle specifity; lamač síta `lamac_sito` čte mimo kanon (`t`→`k`, `f`→`p`, `sh` glyf, ZL), opravit před dalším během · nikdo na tom nedělá.
 - **P1 · Pokus 28, počet `e` jako nastavení** · hotovo, zavřeno (I202).
 - **P1 · Vnější kotvy**: roh f66r ve vyšším rozlišení, `u en mue clef` čtené naslepo, paleograf na číslice f49v · čeká.
+- **P2 · Přepočítat staré výsledky nad f66r s jeho čtením** (ze 42 skriptů `f66r_*` jelo 35 nad ZL; teď přes `box.sources`): jen ty, na kterých stojí platný závěr; ostatní označit „nad ZL“ · čeká.
 - **P2 · Čtení RemoteFoxe jako výchozí zdroj** všude, kde existuje (`remotefox/cteni/`), a test, který spadne při ZL bez výslovné volby; starší výsledky nad f66r jely nad ZL · čeká na doběhnutí běžících měření.
 - **P2 · Architektura po krabičkách** (RemoteFox 26. 10.: „modul, co ostatní jen importují“): zdroje dat, reporting, chaining pater, checkpoint, úloha, kontrola se zasazeným textem (s negativní), rejstříky jako data (rodiny, teorie, TODO, měření a fakta: FAKTA a VLASTNOSTI generované z toml s poli kontrola, zdroj textu, model), zkušební běhy; každá s rozhraním, README a testy · návrh běží.
 - **P2 · Archiv starých skriptů a testů, struktura repa** (vstupy / odvozené / výsledky po pokusech / archiv, README v každém adresáři, odkazy přepsat skriptem) · návrh běží.
