@@ -1,6 +1,6 @@
 geo_readback-style checkpoints, registration 61662ef1e19645dea33d8c554fc657292af9346ae0b44c29f698d6a1c83bc30e, 44 files; units ['hand 1', 'hand 4']; machines 10368, readable 7776; floor margin 50.0 bits
 CONTROL box.control 0.1: geo_readback_floor
-registered 2026-10-26T19:46:06Z before any measurement; rule sha256 1b830b3837ae76327b405fbb0b2c2c9f9001b15ac97e2322e52c70b01de3be1b
+registered 2026-10-26T21:53:07Z before any measurement; rule sha256 37b08dcf13e333193533dd189d3e5adc98779a504543397772fa0a3901c83894
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -9,7 +9,7 @@ BEGIN REGISTRATION
  "name": "geo_readback_floor",
  "plant": null,
  "rule": {
-  "changes": "After a look (the merge of the 24 control checkpoints under the first registration): the glyph machines\n          out of the maximum, Timm as a floor instead of 'timm excess <= 0'. Nothing else; the searches are the\n          same checkpoints.",
+  "changes": "After a look (the merge of the 24 control checkpoints under the first registration): the glyph machines\n          out of the maximum, Timm as a floor instead of 'timm excess <= 0'. Nothing else; the searches are the\n          same checkpoints. Second look (the labels of the map under his readings, fRos): the plant read back at\n          +711 but its machine sat third, 1.3 bits behind 'step one | block place'. Merging line and block into one\n          class under --one-word-lines was tried and rejected: the block carries the beak's place across the labels\n          of a block, the scores differ, so on labels it is a real axis; the failed check stands as the finding\n          that 137 labels do not resolve the machine within ~1.5 bits. The classes are as before.",
   "checks": [
    {
     "candidates": [
@@ -61,7 +61,7 @@ BEGIN REGISTRATION
   ]
  },
  "script": "geo_readback_floor.py",
- "script sha256": "018c733887ee97f11762dd1ae418d190cc6489c7df1ef7488d781a68b0b5bf58",
+ "script sha256": "34293b7cadba2d2cfef31d1c2d80c38dc4179a2d3502442555a66e553125674d",
  "seed": 2610
 }
 END REGISTRATION
@@ -72,7 +72,11 @@ prediction (written before the run):
 changes of the tool after an earlier look (known before this run):
   After a look (the merge of the 24 control checkpoints under the first registration): the glyph machines
             out of the maximum, Timm as a floor instead of 'timm excess <= 0'. Nothing else; the searches are the
-            same checkpoints.
+            same checkpoints. Second look (the labels of the map under his readings, fRos): the plant read back at
+            +711 but its machine sat third, 1.3 bits behind 'step one | block place'. Merging line and block into one
+            class under --one-word-lines was tried and rejected: the block carries the beak's place across the labels
+            of a block, the scores differ, so on labels it is a real axis; the failed check stands as the finding
+            that 137 labels do not resolve the machine within ~1.5 bits. The classes are as before.
 
 hand 1: floor = Timm's excess over the dealt wheels: -204.4 bits (one text, one point: weak)
 
@@ -146,4 +150,4 @@ VERDICT (rule: above floor > 0 per unit)
   hand 1               value -131  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
   hand 4               value -462.7  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
   VERDICT: weak
-  rule sha256 1b830b3837ae76327b405fbb0b2c2c9f9001b15ac97e2322e52c70b01de3be1b, registered 2026-10-26T19:46:06Z; 10 rows, 0 s
+  rule sha256 37b08dcf13e333193533dd189d3e5adc98779a504543397772fa0a3901c83894, registered 2026-10-26T21:53:07Z; 10 rows, 0 s
