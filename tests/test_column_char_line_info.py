@@ -63,3 +63,14 @@ def test_label_null_never_draws_the_label_itself_when_it_is_alone():
     drawn, fallback = cc.label_null([word], pool, 50, random.Random(1))
     assert fallback == Counter({"page": 1})
     assert all(d == Counter({"t": 1}) for d in drawn)
+
+
+def test_page_x_last_null_moves_glyphs_only_between_lines_of_one_page_and_one_last_unit():
+    lines = [line(g, page, first, "qokeedy", "chol") for page in ("a", "b") for first in ("daiin", "chedy", "okal") for g in ("y", "d", "s")]
+    data = cc.coded(lines)
+    groups = cc.strata(lines, data, "page x last")
+    assert len(set(groups)) == 2 * len({cc.key_of(CANON.units(w)[-1]) for w in ("daiin", "chedy", "okal")})
+    for group in set(groups):
+        members = [lines[k] for k in np.flatnonzero(groups == group)]
+        assert len({m.page for m in members}) == 1
+        assert len({cc.key_of(m.first[-1]) for m in members}) == 1

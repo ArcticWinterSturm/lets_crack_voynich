@@ -44,11 +44,40 @@ Prediction, written before the measurement:
   A23 set, I(glyph; X | C) (not used)    508   3665 S      1.5553  page        1.9801 ±0.0473  -0.4248   -9.0  1.0000   0.6080 0.3496 0.2908 0.3069
                                                     S3     0.9959  page        1.2919 ±0.0333  -0.2960   -8.9  1.0000
 
-  A23 set, by the place of the word: excess over null (1) page / (3) hand x C in bits, z in brackets
+  A23 set, by the place of the word: excess over null page / hand x C in bits, z in brackets
     feature                              k=2                             k=3                            k=4+                            k=3+
     front    +0.0552 (+3.5) / +0.0389 (+2.5) +0.0200 (+1.2) / +0.0249 (+1.6) -0.0016 (-0.3) / +0.0043 (+0.8) +0.0006 (+0.1) / +0.0052 (+1.1)
     back     +0.0137 (+0.9) / +0.0254 (+1.9) +0.0363 (+2.4) / +0.0253 (+1.5) +0.0096 (+1.9) / +0.0099 (+2.1) +0.0076 (+1.7) / +0.0089 (+2.1)
     core     +0.0275 (+1.7) / +0.0186 (+1.1) +0.0366 (+2.3) / +0.0376 (+2.3) +0.0049 (+1.1) / +0.0082 (+2.0) +0.0021 (+0.5) / +0.0070 (+1.8)
+    first    +0.0776 (+5.2) / +0.0450 (+2.8)   (first unit of word 2, k=2 only)
+
+== Book: null (4) page x last unit of the first word (holds the seam and the page) ==
+  last unit of the first word: y 209 l 75 r 67 aiin 48 ar 33 o 27 s 15 ain 10 other 10 al 9 n 5
+  307 cells (page x last unit); lines in cells of two lines or more with two glyphs or more (the lines the null can move): 257 of 508
+  set                                  lines  pairs stat     real  null          mean sd        excess      z       p   per feature (real bits: first front back core)
+  A23 set, hands 1 2 3                   508   3665 S      0.5025  page x last  0.4474 ±0.0158  +0.0551   +3.5  0.0020   0.2609 0.1058 0.0782 0.0577
+                                                    S3     0.2542  page x last  0.2448 ±0.0068  +0.0094   +1.4  0.0889
+
+  A23 set, by the place of the word: excess over null page x last in bits, z in brackets
+    feature                              k=2                             k=3                            k=4+                            k=3+
+    front                     +0.0166 (+1.2)                  +0.0133 (+1.0)                  +0.0027 (+0.6)                  +0.0039 (+1.0)
+    back                      +0.0055 (+0.4)                  +0.0161 (+1.2)                  +0.0065 (+1.6)                  +0.0053 (+1.5)
+    core                      -0.0040 (-0.3)                  +0.0209 (+1.5)                  +0.0028 (+0.8)                  +0.0003 (+0.1)
+    first                     +0.0420 (+3.2)   (first unit of word 2, k=2 only)
+
+  control against null (4):
+  plant front, strength 0.05             508   3665 S      0.4985  page x last  0.4364 ±0.0160  +0.0621   +3.9  0.0030   0.2587 0.1030 0.0766 0.0602
+                                                    S3     0.2537  page x last  0.2347 ±0.0069  +0.0189   +2.8  0.0040
+  plant front, strength 0.10             508   3665 S      0.5160  page x last  0.4410 ±0.0165  +0.0750   +4.5  0.0010   0.2632 0.1248 0.0756 0.0523
+                                                    S3     0.2700  page x last  0.2488 ±0.0071  +0.0211   +3.0  0.0040
+  plant front, strength 0.20             508   3665 S      0.7921  page x last  0.5783 ±0.0242  +0.2137   +8.8  0.0010   0.3860 0.2135 0.0990 0.0936
+                                                    S3     0.4040  page x last  0.3035 ±0.0120  +0.1005   +8.3  0.0010
+  plant core, strength 0.05              508   3665 S      0.5167  page x last  0.4569 ±0.0155  +0.0598   +3.8  0.0010   0.2614 0.1084 0.0794 0.0675
+                                                    S3     0.2680  page x last  0.2539 ±0.0073  +0.0140   +1.9  0.0360
+  plant core, strength 0.10              508   3665 S      0.4831  page x last  0.4350 ±0.0143  +0.0481   +3.4  0.0010   0.2197 0.1156 0.0707 0.0771
+                                                    S3     0.2737  page x last  0.2481 ±0.0074  +0.0256   +3.5  0.0020
+  plant core, strength 0.20              508   3665 S      0.5137  page x last  0.4281 ±0.0149  +0.0857   +5.7  0.0010   0.2225 0.1066 0.0729 0.1117
+                                                    S3     0.3193  page x last  0.2595 ±0.0093  +0.0598   +6.5  0.0010
 
 == Control: planted setting in the A23 set ==
   set                                  lines  pairs stat     real  null          mean sd        excess      z       p   per feature (real bits: first front back core)
@@ -142,4 +171,4 @@ Prediction, written before the measurement:
     share v x:       labels 0.000; (a) 0.000; (b) 0.000; null mean 0.000, p(low) 1.0000
     per unit, labels/null: l 0.027/0.053  d 0.030/0.025  r 0.030/0.020  k 0.315/0.311  t 0.312/0.407; null fallbacks Counter({'page+length': 331, 'page': 2})
 
-time 117 s
+time 164 s

@@ -28,7 +28,9 @@ Nulls     The glyphs permuted among the lines and the features left where they a
           (1) among the lines of the same page (the main null: keeps page and hand, cuts glyph <-> line),
           (2) among the lines of the same hand across pages,
           (3) among the lines of the same hand with the same class C (keeps what the glyph says about the first
-          word: the excess over it is what the glyph says beyond the first word).
+          word: the excess over it is what the glyph says beyond the first word),
+          (4) among the lines of the same page with the same last unit of the first word (holds the seam and the
+          colour of the page at once; added after the review of 26 Oct 2026, own random generator).
           Verdict per set: p = (1 + nulls >= real) / (1 + draws).
 Control   A planted setting in the real text: every glyph value has a target front frame (or a target core),
           drawn from the eight commonest; in a marked line every word from the second on is, with probability
@@ -138,6 +140,8 @@ def main() -> None:
     report("A23 set, rs_hook", book_lines(words_at, A23_HANDS, True, RS_HOOK), ("page", "hand x C"), rng)
     report("A23 set, I(glyph; X | C) (not used)", a23, ("page",), rng, conditional=True)
     bands("A23 set, by the place of the word", a23, rng)
+
+    seam_page_null(a23)
 
     print("\n== Control: planted setting in the A23 set ==")
     print(header())
@@ -346,9 +350,15 @@ def strata(lines: list[Line], data: Coded, null: str) -> np.ndarray:
         "page": [line.page for line in lines],
         "hand": [line.hand for line in lines],
         "hand x C": [f"{line.hand}/{c}" for line, c in zip(lines, data.cond)],
+        "page x last": [f"{line.page}/{last}" for line, last in zip(lines, last_units(lines))],
     }[null]
     index = {k: n for n, k in enumerate(sorted(set(keys)))}
     return np.array([index[k] for k in keys], dtype=np.int64)
+
+
+def last_units(lines: list[Line]) -> list[str]:
+    """The last unit of the first word of every line, the rare ones (< RARE) one value."""
+    return lumped([key_of(line.first[-1]) if line.first else "0" for line in lines])
 
 
 def null_draws(data: Coded, groups: np.ndarray, draws: int, rng: random.Random, conditional: bool = False) -> list[dict[str, float]]:
@@ -385,23 +395,55 @@ def report(label: str, lines: list[Line], nulls: tuple[str, ...], rng: random.Ra
             print(f"{lead} {stat:<5}{real[stat]:>8.4f}  {null:<10}" + told(real[stat], [d[stat] for d in drawn]) + tail)
 
 
-def bands(label: str, lines: list[Line], rng: random.Random) -> None:
+def bands(label: str, lines: list[Line], rng: random.Random, nulls: tuple[str, ...] = ("page", "hand x C")) -> None:
     data = coded(lines)
     real = measures(data, data.glyph)
-    drawn = {null: null_draws(data, strata(lines, data, null), NULL_DRAWS, rng) for null in ("page", "hand x C")}
-    print(f"\n  {label}: excess over null (1) page / (3) hand x C in bits, z in brackets")
+    drawn = {null: null_draws(data, strata(lines, data, null), NULL_DRAWS, rng) for null in nulls}
+    print(f"\n  {label}: excess over null " + " / ".join(nulls) + " in bits, z in brackets")
     print(f"    {'feature':<8}" + "".join(f"{'k=' + band:>32}" for band in BANDS + ("3+",)))
     for name in ("front", "back", "core"):
         cells = []
         for band in BANDS + ("3+",):
             stat = f"{name}@{band}"
             parts = []
-            for null in ("page", "hand x C"):
+            for null in nulls:
                 values = [d[stat] for d in drawn[null]]
                 mean, spread = float(np.mean(values)), float(np.std(values)) or 1e-12
                 parts.append(f"{real[stat] - mean:+.4f} ({(real[stat] - mean) / spread:+.1f})")
             cells.append(" / ".join(parts))
         print(f"    {name:<8}" + "".join(f"{c:>32}" for c in cells))
+    parts = []
+    for null in nulls:
+        values = [d["first"] for d in drawn[null]]
+        mean, spread = float(np.mean(values)), float(np.std(values)) or 1e-12
+        parts.append(f"{real['first'] - mean:+.4f} ({(real['first'] - mean) / spread:+.1f})")
+    print(f"    {'first':<8}" + f"{' / '.join(parts):>32}" + "   (first unit of word 2, k=2 only)")
+
+
+def seam_page_null(a23: list[Line]) -> None:
+    """
+    Null (4), asked by the review of 26 Oct: glyphs permuted among the lines of the same page with the same last
+    unit of the first word. It holds the seam (end of the first word -> start of the second) and the colour of the
+    page at once, which null (1) and null (3) each hold only half of. Its own random generator, so that the
+    numbers of the other sections stay as they were.
+    """
+    rng = random.Random(210)
+    lasts = last_units(a23)
+    groups = Counter(f"{line.page}/{last}" for line, last in zip(a23, lasts))
+    glyphs: dict[str, set[str]] = {}
+    for line, last in zip(a23, lasts):
+        glyphs.setdefault(f"{line.page}/{last}", set()).add(line.glyph)
+    moving = sum(n for key, n in groups.items() if n >= 2 and len(glyphs[key]) >= 2)
+    print("\n== Book: null (4) page x last unit of the first word (holds the seam and the page) ==")
+    print("  last unit of the first word: " + " ".join(f"{u} {n}" for u, n in Counter(lasts).most_common()))
+    print(f"  {len(groups)} cells (page x last unit); lines in cells of two lines or more with two glyphs or more (the lines the null can move): {moving} of {len(a23)}")
+    print(header())
+    report("A23 set, hands 1 2 3", a23, ("page x last",), rng)
+    bands("A23 set, by the place of the word", a23, rng, ("page x last",))
+    print("\n  control against null (4):")
+    for kind in ("front", "core"):
+        for strength in STRENGTHS:
+            report(f"plant {kind}, strength {strength:.2f}", planted(a23, kind, strength, rng), ("page x last",), rng, PLANT_DRAWS)
 
 
 def planted(lines: list[Line], kind: str, strength: float, rng: random.Random) -> list[Line]:
