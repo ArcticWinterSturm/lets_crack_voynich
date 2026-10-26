@@ -1,0 +1,19 @@
+# RemoteFox's readings of the rosettes map labels (fRos) from the scan, 26 Oct 2026, as he said them in chat (to Fable and to the controller).
+# Columns: locus; ZL group:position; ZL reading; his reading (alternatives in the order he gave them, '|' between; a space = his word cut); certainty (certain / nearly certain / uncertain / not checked); his words and who heard them.
+# Where he did not read a label, the row is absent: ZL stands. 'uncertain' = he said the place is hard to read; the ZL reading stays as a further alternative.
+locus	group	zl	remotefox	certainty	note
+fRos.3	1:1	ofain,ain	ofain ain	nearly certain	"ofain ain -> skoro určitě" (to Fable 18:28); readable and confirmed (to the controller)
+fRos.4	1:2	ych,?ais		not checked	not commented; the left column "má ty čárky a otazník, možná je to špatně opsaný, je to hrozně slabé" (to Fable 18:28)
+fRos.5	1:3	ydekam	ydekam	certain	"ydekam určitě" (to Fable 18:31); readable and confirmed (to the controller)
+fRos.6	1:4	darchedy	darshedy|darchedy	uncertain	"darshedy určitě" (to Fable 18:31; sh = a bench with d/s/r/y, not ch); later to the controller: hard to read -> both kept, his first
+fRos.7	1:5	otochedy,sy	otochedy sy	uncertain	"něco nevím úplně otochedy sy? to tam má bejt?"; "je fucky že je tam fakt mezera mezi sy, sy taky divná kombinace" (to Fable 18:31)
+fRos.8	1:6	soeedoy.olal	doy olal|day olal|soeedoy olal	uncertain	"potom něco smazanýho skoro a doy olal, day olal možná" (to Fable 18:33): the start of the first word is erased
+fRos.9	1:7	dchor.orary	dchor orasy|dchor orary	uncertain	"pak dchor orasy?"; "spíš s než r"; "ora je jasný" (to Fable 18:34); the controller heard dchos as a further alternative of the first word
+fRos.10	1:8	sairo[j:d]am	sairodam	certain	"s na začátku je jasný, r je taky jasný, ai je tam trochu smazaný"; j does not exist, "by mě ani nenapadlo očekávat něco jinýho než d" (to Fable 18:35)
+fRos.13	2:10	ytedar	ytedar	certain	the path of three labels he asked to read as letters, not pieces (to Fable, 26 Oct)
+fRos.14	2:11	[d:?]dsschx	ddss{sh}x	certain	"88ss{sh}x", dd read as the shape 8 8; the bench {sh} with d/s/r/y as alternatives; "to je na tom nejvíc podezřelé a říká hrozně moc o kole" (to the controller); to Fable: "neříkám že to jsou čísla, jen že se tam divně opakují písmena, možná zapomněli kolo rotovat? možná se rotuje po slově a tohle je římské číslo s písmeny? nejsou to kusy slova, jsou to písmena"
+fRos.15	2:13	daldar	daldas	certain	the third label of the path; final s, not r (to Fable, 26 Oct)
+fRos.112	left of clock	opa{i'h}efchdy	opa{sh}efchdy	certain	"úplně jasný sh", ZL {i'h} is a transcription error (to the controller); the text around the clock is one turning inscription starting here
+fRos.113	above clock	sar.odaiin,or	sar odaiin or	not checked	the clock's ring: 8 inscriptions separated by 8 groups of 3 ticks at 45 degrees: 0h or, 1:30 oteoly, 3h d / aiind, 4:30 ar / dar, 6h o (d), 7:30 opa{sh}efchdy, 9h sar, 10:30 odaiin (to the controller)
+fRos.114	below clock	o.dar.[aiird:???]	o d ar aiind|o d ar aiird|o d ar aiisd	certain (n first)	"o d ar aiin d" after a second look; n primary, aiird and aiisd as alternatives (small n, a piece of r may be rubbed) (to the controller)
+fRos.115	right of clock	oteoly	oteoly	not checked	named in the clock's ring (to the controller)
