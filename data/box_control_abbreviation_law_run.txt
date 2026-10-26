@@ -1,0 +1,118 @@
+  latin_baldo_novus_esopus: 9058 words, left out (under 10000)
+  latin_de_mirabilibus_mundi: 9277 words, left out (under 10000)
+  latin_oresme_de_monetis: 9768 words, left out (under 10000)
+  latin_septem_sapientum: 7976 words, left out (under 10000)
+  latin_viterbo_de_balneis: 4815 words, left out (under 10000)
+  italianmed_aldobrandino_libro_segrete_cose_donne: 4403 words, left out (under 10000)
+  italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15: 4859 words, left out (under 10000)
+  italianmed_benvenuto_grasso_oftalmica_volgarizzamento: 9470 words, left out (under 10000)
+  italianmed_fisiognomia_versione_trecento: 1112 words, left out (under 10000)
+  italianmed_frammento_libro_cucina_sec14_guerrini: 6500 words, left out (under 10000)
+  italianmed_ippolito_lunense_lapidario_estratti: 7990 words, left out (under 10000)
+  italianmed_libro_nature_uccelli_re_danchi: 5310 words, left out (under 10000)
+  italianmed_lvii_ricette_libro_cucina_riccardiano: 9380 words, left out (under 10000)
+  italianmed_manuzzi_libro_cura_febbri: 4827 words, left out (under 10000)
+  italianmed_pronostichi_ippocrate_volgarizzati: 6190 words, left out (under 10000)
+  italianmed_regimento_viaggio_rasis_bencivenni: 4208 words, left out (under 10000)
+  italianmed_taddeo_alderotti_libello_conservare_sanita: 2540 words, left out (under 10000)
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d, rs_hook
+CONTROL box.control 0.1: abbreviation_law
+registered 2026-10-26T09:17:49Z before any measurement; rule sha256 1d205bc47755a696da2a15285363fb5c3ae1a48b8760d438d5765fd627a6bda5
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "0823dd0c3eaa9e135ca02db384f58fefabe73d1fe206c5f6656b4bc87864552b",
+ "name": "abbreviation_law",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "latin, letters",
+    "condition": "z < -3",
+    "name": "POS",
+    "summary": "every"
+   },
+   {
+    "candidates": "*",
+    "condition": "|null mean| <= 0.01",
+    "name": "NEG",
+    "summary": "every"
+   }
+  ],
+  "holds": "z < -3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "latin, letters",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "Prediction of voynich-24 (written before the run, as given by the controller): Latin clearly negative (rho -0.3 to\n  -0.5); the hands near 0 or weakly negative; the sd of the length narrower; the full frame alike in every decile ->\n  \"frequency buys no shortness in the manuscript\" (the signature of a code with a fixed shape). The opposite result\n  speaks against the code model.\nPrediction of the agent (written before the run; known beforehand: the hands' commonest words in units are short -\n  daiin = d aiin 2 units, aiin 1, ol 2, or 2, ar 1, s 1, y 1 - beside longer ones eeedy 5, qokeey 6, qokeedy 7):\n  Latin letters rho -0.25 to -0.45 (all types; hapaxes tie), syllables -0.2 to -0.4; italianmed alike.\n  hands rho -0.15 to -0.35, clearly below the null (z < -10): the manuscript does show a law of abbreviation,\n  weaker than Latin or as strong; against voynich-24.\n  sd / mean of the length: hands 0.35 to 0.45, Latin letters 0.5 to 0.6 (narrower in the hands).\n  full frame: rises from the commonest decile (0.2 to 0.4) to the rarest (0.5 to 0.7); not alike.\nChecks (pass rules, fixed before the run): POS and NEG in the docstring.\nRestated for box.control on 26 Oct 2026 after the night run (this is a regression of its numbers, not a new test):\n  the night run fixed POS and NEG before it ran, but no verdict rule; the rule here (rho below its null by z < -3\n  in a hand) is the usual bar, under the agent's predicted z < -10, and power at half of Latin's median.",
+  "show": [
+   "rho",
+   "z",
+   "null mean",
+   "rho2",
+   "types",
+   "mean",
+   "sd",
+   "cv"
+  ]
+ },
+ "script": "abbreviation_law.py",
+ "script sha256": "3c6bdd9db6634e93d44b6efabc65a3644a3af006831f71e89a489dc9b0d8374c",
+ "seed": 29
+}
+END REGISTRATION
+prediction (written before the run):
+  Prediction of voynich-24 (written before the run, as given by the controller): Latin clearly negative (rho -0.3 to
+    -0.5); the hands near 0 or weakly negative; the sd of the length narrower; the full frame alike in every decile ->
+    "frequency buys no shortness in the manuscript" (the signature of a code with a fixed shape). The opposite result
+    speaks against the code model.
+  Prediction of the agent (written before the run; known beforehand: the hands' commonest words in units are short -
+    daiin = d aiin 2 units, aiin 1, ol 2, or 2, ar 1, s 1, y 1 - beside longer ones eeedy 5, qokeey 6, qokeedy 7):
+    Latin letters rho -0.25 to -0.45 (all types; hapaxes tie), syllables -0.2 to -0.4; italianmed alike.
+    hands rho -0.15 to -0.35, clearly below the null (z < -10): the manuscript does show a law of abbreviation,
+    weaker than Latin or as strong; against voynich-24.
+    sd / mean of the length: hands 0.35 to 0.45, Latin letters 0.5 to 0.6 (narrower in the hands).
+    full frame: rises from the commonest decile (0.2 to 0.4) to the rarest (0.5 to 0.7); not alike.
+  Checks (pass rules, fixed before the run): POS and NEG in the docstring.
+  Restated for box.control on 26 Oct 2026 after the night run (this is a regression of its numbers, not a new test):
+    the night run fixed POS and NEG before it ran, but no verdict rule; the rule here (rho below its null by z < -3
+    in a hand) is the usual bar, under the agent's predicted z < -10, and power at half of Latin's median.
+changes of the tool after an earlier look (known before this run):
+  none
+
+==============================================================================================================
+CONTROL TABLE (abbreviation_law): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                        rho                          z                  null mean                       rho2                      types                       mean                         sd                         cv
+  latin, letters                  20  -0.2771 [-0.3660 -0.1755]   -16.234 [-24.544 -9.461]   -0.0002 [-0.0023 0.0014]  -0.3446 [-0.4184 -0.2339]           3244 [2580 5413]        5.690 [5.271 6.621]        2.775 [2.221 3.103]     0.4924 [0.3829 0.5445]
+  latin, syllables                20  -0.2556 [-0.3369 -0.1399]   -14.627 [-22.238 -7.424]    0.0003 [-0.0021 0.0037]  -0.3190 [-0.3980 -0.1999]           3244 [2580 5413]        2.407 [2.228 2.729]       1.227 [0.9503 1.408]     0.5093 [0.4052 0.5690]
+  italianmed, letters              6  -0.2572 [-0.2864 -0.1880]   -11.486 [-13.491 -7.847]    0.0005 [-0.0025 0.0013]  -0.2886 [-0.3411 -0.2573]           1904 [1769 2389]        4.407 [3.935 4.550]        2.515 [2.284 2.752]     0.5844 [0.5407 0.6109]
+  italianmed, syllables            6  -0.2439 [-0.2923 -0.1341]   -10.710 [-12.027 -5.908]    0.0008 [-0.0011 0.0031]  -0.2817 [-0.3273 -0.2218]           1904 [1769 2389]        2.015 [1.869 2.160]       1.064 [0.9101 1.173]     0.5224 [0.4871 0.5633]
+  hand 1                           1                    -0.3084                    -16.134                     0.0011                    -0.1940                       2470                      4.324                      1.892                     0.4377
+  hand 2                           1                    -0.2442                    -10.738                    -0.0023                    -0.1989                       2026                      4.489                      1.993                     0.4439
+  hand 3                           1                    -0.2729                    -13.646                    -0.0006                    -0.1782                       2658                      4.488                      2.017                     0.4494
+  hand 1, rs_hook (beside)         1                    -0.3113                    -14.426                     0.0019                    -0.1902                       2408                      4.324                      1.892                     0.4377
+  hand 2, rs_hook (beside)         1                    -0.2452                    -10.862                    -0.0029                    -0.1871                       1980                      4.489                      1.993                     0.4439
+  hand 3, rs_hook (beside)         1                    -0.2711                    -13.419                    -0.0002                    -0.1758                       2596                      4.488                      2.017                     0.4494
+  base (post hoc)                  4  -0.2834 [-0.3092 -0.2533]  -18.081 [-19.594 -16.070]    0.0003 [-0.0010 0.0012]  -0.3558 [-0.3715 -0.3152]           4252 [3856 5977]        5.687 [5.486 6.490]        2.694 [2.486 2.886]     0.4773 [0.3830 0.5194]
+  bigram words (post hoc)          4  -0.4195 [-0.4218 -0.4154]  -24.831 [-27.316 -24.194]   -0.0003 [-0.0013 0.0007]  -0.3701 [-0.3869 -0.3522]           3714 [3695 3765]        4.450 [4.421 4.479]        3.630 [3.578 3.713]     0.8146 [0.8093 0.8316]
+  garbled (post hoc)               4  -0.2920 [-0.3136 -0.2728]  -18.913 [-19.144 -17.268]    0.0007 [-0.0004 0.0016]  -0.3841 [-0.4028 -0.3111]           4114 [3178 5380]       9.049 [7.709 10.572]        4.288 [4.275 4.678]     0.4960 [0.4046 0.5546]
+  base, units in text (post hoc)     4  -0.3478 [-0.3696 -0.2421]  -32.675 [-35.001 -25.910]    0.0005 [-0.0012 0.0011]  -0.5901 [-0.6402 -0.3920]           8791 [8436 9610]        5.687 [5.486 6.490]        2.694 [2.486 2.886]     0.4773 [0.3830 0.5194]
+
+CHECKS (fixed in the registration)
+  POS        z < -3 over latin, letters (every): worst -9.461 of 20  -> pass
+  NEG        |null mean| <= 0.01 over * (every): worst +0.003678 of 58  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'latin, letters', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z < -3 per unit)
+  hand 1               value -16.13  power 1.00, effect seen at power 0.07368 = 0.27 of the reference  -> holds (z < -3)
+  hand 2               value -10.74  power 1.00, effect seen at power 0.08658 = 0.31 of the reference  -> holds (z < -3)
+  hand 3               value -13.65  power 1.00, effect seen at power 0.07668 = 0.28 of the reference  -> holds (z < -3)
+  VERDICT: holds
+  rule sha256 1d205bc47755a696da2a15285363fb5c3ae1a48b8760d438d5765fd627a6bda5, registered 2026-10-26T09:17:49Z; 74 rows, 22 s

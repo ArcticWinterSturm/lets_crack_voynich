@@ -722,7 +722,7 @@ Předpověď voynich-24 (zapsaná před během): latina zřetelně záporná (ρ
 
 **Meze:** latina 20 z 25 textů (≥ 10 000 slov), italianmed 6 z 18; decily po tokenech, ne po typech; nese to hrstka krátkých častých slov. Post hoc řádky jen nad 4 latinskými texty a mimo pravidlo. *Co by to shodilo:* generátor bez obsahu s délkou slova z rozdělení latiny a vnitřkem z bigramu jednotek by zřejmě trefil ρ i sd / průměr; pak by nediagnostický byl i tvar rozdělení délek (jeden negativ v `box.control`, nespuštěno).
 
-**Soubory:** `scripts/abbreviation_law.py`, `scripts/box/control/examples/abbreviation_law.py`, `data/abbreviation_law_run.txt`, `data/abbreviation_law_a_glyphs_run.txt`, FAKTA I207.
+**Soubory:** `scripts/abbreviation_law.py`, `scripts/box/control/examples/abbreviation_law.py`, `data/abbreviation_law_run.txt`, `data/abbreviation_law_a_glyphs_run.txt`, `data/box_control_abbreviation_law_run.txt` (post hoc řádky), FAKTA I207.
 
 ## 4. Mezera a oddělovače
 
