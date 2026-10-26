@@ -1,11 +1,11 @@
-geo_readback checkpoints, registration cde0aa112d5e20dc586866b9a750233eee0b23e2ef95b186002b3c3e919ae44c, 55 files; machines 10368, readable 7776; floor margin 50.0 bits
+geo_readback-style checkpoints, registration cde0aa112d5e20dc586866b9a750233eee0b23e2ef95b186002b3c3e919ae44c, 55 files; units ['f66r']; machines 10368, readable 7776; floor margin 50.0 bits
 CONTROL box.control 0.1: geo_readback_floor
-registered 2026-10-26T16:18:30Z before any measurement; rule sha256 d57a5d3e7b06a798c0275469d542dfabfdf08b33ad59493215557ccf3f9d0bd4
+registered 2026-10-26T17:46:23Z before any measurement; rule sha256 2313e637f27833b381c35c07e187a7a800302140b92b64f1cab79a766de409c9
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
  "measure": "__main__.measure",
- "measure sha256": "20dd0d1782aa01e485589b029ac56360b7044da78271b9b726f6c0d0e218eae3",
+ "measure sha256": "4483eeecbf67a2719bc988afcc1f2db58b22a4e724ee702cd29b335dd36a7f78",
  "name": "geo_readback_floor",
  "plant": null,
  "rule": {
@@ -61,7 +61,7 @@ BEGIN REGISTRATION
   ]
  },
  "script": "geo_readback_floor.py",
- "script sha256": "1ab047fe38413ad4f86c7c13514f4e76d458e1c3450a5d1a93f1ebefc4af2d94",
+ "script sha256": "93d4b01db927c77a99cfa1f26665798813c99482b3680e05824a9de8b7b9de8b",
  "seed": 2610
 }
 END REGISTRATION
@@ -73,9 +73,10 @@ changes of the tool after an earlier look (known before this run):
   After a look (the merge of the 24 control checkpoints under the first registration): the glyph machines
             out of the maximum, Timm as a floor instead of 'timm excess <= 0'. Nothing else; the searches are the
             same checkpoints.
-floor = Timm's excess over the dealt wheels: +2.9 bits (one text, one point: weak)
 
-plant: G wheel 3193.173, null G max wheel 1338.406, G 3193.173, excess 1854.767, above floor 1801.894, rank 1, best letter thread after step none | line place lone next 12|34 cw, margin share 0.581, true rank 1, first in unit 1, same but unit 1
+f66r: floor = Timm's excess over the dealt wheels: +2.9 bits (one text, one point: weak)
+
+f66r plant: G wheel 3193.173, null G max wheel 1338.406, G 3193.173, excess 1854.767, above floor 1801.894, rank 1, best letter thread after step none | line place lone next 12|34 cw, margin share 0.581, true rank 1, first in unit 1, same but unit 1
   excess over the mean of the dealt wheels, readable machines:
       bits  machine
     3193.2  letter thread after step none | line place lone next 1|2|34 cw
@@ -87,7 +88,7 @@ plant: G wheel 3193.173, null G max wheel 1338.406, G 3193.173, excess 1854.767,
     3156.8  letter thread after step cipherclass (agent) | line place lone next 1|2|34 cw
     3156.8  letter thread after step cipherclass (agent) | line place lone reset 1|2|34 cw
 
-plant2: G wheel 2344.008, null G max wheel 949.259, G 2344.008, excess 1394.749, above floor 1341.877, rank 1, best verbose thread after step letter (agent) | line ring4 lone reset 1|2|34 ccw, margin share 0.595, true rank 1, first in unit 1, same but unit 1
+f66r plant2: G wheel 2344.008, null G max wheel 949.259, G 2344.008, excess 1394.749, above floor 1341.877, rank 1, best verbose thread after step letter (agent) | line ring4 lone reset 1|2|34 ccw, margin share 0.595, true rank 1, first in unit 1, same but unit 1
   excess over the mean of the dealt wheels, readable machines:
       bits  machine
     2344.0  verbose thread after step letter (agent) | line ring4 lone reset 1|2|34 ccw  <- true
@@ -99,7 +100,7 @@ plant2: G wheel 2344.008, null G max wheel 949.259, G 2344.008, excess 1394.749,
     2295.0  verbose thread after step letter (agent) | line order lone next 1|2|34 ccw
     2291.4  letter thread after step wordlast (agent) | line place lone reset 12|34 cw
 
-plantF5: G wheel 2127.612, null G max wheel 1366.216, G 2127.612, excess 761.397, above floor 708.524, rank 1, best letter thread after step none | line place lone next 12|34 ccw, margin share 0.358, true rank 5, first in unit 0, same but unit 0
+f66r plantF5: G wheel 2127.612, null G max wheel 1366.216, G 2127.612, excess 761.397, above floor 708.524, rank 1, best letter thread after step none | line place lone next 12|34 ccw, margin share 0.358, true rank 5, first in unit 0, same but unit 0
   excess over the mean of the dealt wheels, readable machines:
       bits  machine
     2127.6  letter thread after step none | line place lone reset 12|34 ccw
@@ -111,7 +112,7 @@ plantF5: G wheel 2127.612, null G max wheel 1366.216, G 2127.612, excess 761.397
     2115.9  letter thread after step none | line place lone next 12|34 cw  <- true
     2115.9  letter thread after step none | line place lone reset 12|34 cw
 
-manuscript: G signs 169.744, null G max signs 215.253, G wheel 830.239, null G max wheel 924.561, G lines 138.025, null G max lines 201.347, G 830.239, excess -94.322, above floor -147.194, rank 4, best letter ruler after step none | line place lone reset 12|34 ccw, margin share -0.114
+f66r manuscript: G signs 169.744, null G max signs 215.253, G wheel 830.239, null G max wheel 924.561, G lines 138.025, null G max lines 201.347, G 830.239, excess -94.322, above floor -147.194, rank 4, best letter ruler after step none | line place lone reset 12|34 ccw, margin share -0.114
   excess over the mean of the dealt wheels, readable machines:
       bits  machine
      830.2  letter ruler after step none | line place lone reset 1|2|34 ccw
@@ -131,11 +132,8 @@ CONTROL TABLE (geo_readback_floor): candidates as median [min max] over their te
   plant2                           1                       2344                       1395                       1342                      1.000                          -                      1.000                      1.000                      1.000                     0.5950
   plantF5                          1                       2128                        761                        709                      1.000                          -                      5.000                     0.0000                     0.0000                     0.3579
   f66r                             1                        830                    -94.322                       -147                      4.000                          -                          -                          -                          -                    -0.1136
-  manuscript, unreadable machines (post hoc)     1                       1002                       -233                          -                          -                          -                          -                          -                          -                          -
   plant, unreadable machines (post hoc)     1                       2030                        786                          -                          -                          -                          -                          -                          -                          -
-  plant2, unreadable machines (post hoc)     1                       1576                        744                          -                          -                          -                          -                          -                          -                          -
-  plantF5, unreadable machines (post hoc)     1                       3009                       1049                          -                          -                          -                          -                          -                          -                          -
-  timm, unreadable machines (post hoc)     1                       1446                        138                          -                          -                          -                          -                          -                          -                          -
+  manuscript, unreadable machines (post hoc)     1                       1002                       -233                          -                          -                          -                          -                          -                          -                          -
 
 CHECKS (fixed in the registration)
   plants above the dealt wheels excess > 0 over plant, plant2 (every): worst +1395 of 2  -> pass
@@ -146,4 +144,4 @@ CHECKS (fixed in the registration)
 VERDICT (rule: above floor > 0 per unit)
   f66r                 value -147.2  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
   VERDICT: weak
-  rule sha256 d57a5d3e7b06a798c0275469d542dfabfdf08b33ad59493215557ccf3f9d0bd4, registered 2026-10-26T16:18:30Z; 10 rows, 0 s
+  rule sha256 2313e637f27833b381c35c07e187a7a800302140b92b64f1cab79a766de409c9, registered 2026-10-26T17:46:23Z; 7 rows, 0 s
