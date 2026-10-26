@@ -1,0 +1,164 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: word_link_bound
+registered 2026-10-26T12:06:30Z before any measurement; rule sha256 6ba85c50d14772fa3c83e5b5d60db87590765d6edf4673e62414da63b1322aa2
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "5609c21b64889f80f74529c921df428d3ec9210210595aa0292497edff8b0209",
+ "name": "word_link_bound",
+ "plant": null,
+ "rule": {
+  "changes": "1. a probe on hand 2 (lm_gain.evaluate only): word bigram over a constant class 0.016 bit, class bigram over the edge\n   class 0.049 and word over it 0.000; hence lm total = unigram - word bigram over the edge class.\n2. a reduced run (stride 8, rule fb7174d8 on 'z >= 3' of the lm_gain F1): the F1 z is undefined (F1 floored at 0 by\n   lambda 0 in lm_gain.GRID, null sd 0: hand 3 NaN, hand 2 z 12 from 0.0003) and F1 saw the never-moving hv row\n   cipher in 1 of 4 texts (0.003 of a truth of 0.44): control failed. The rule moved to the word_link z.\n3. the per-page ciphers (B) left the checks: pooled over pages their true MI is 0.01 to 0.07 (a mixture of settings);\n   wl page and true pg (given the page) added.\n4. a one-text run (rule 0d32bc21 on 'wl z >= 3', whole lines): the manuscript 'no' (wl -0.13 to -0.22, z -11 to -16),\n   but wl top +0.02 to +0.04 like the hv cipher; a probe found the line's first and last words making the excess\n   negative (without them +0.058 / +0.131 / +0.066; repeated words in a line do not). The word_link family now on\n   lines without their edge words (wl on whole lines kept), the rule on wl in z; wl seam and edge added; power share\n   1.0 (was 0.25); the nulls in numpy (the same plug-in MI), lm_gain nulls 5 draws (was 10).\n5. the full run of that rule (d17a148c: holds, checks passed) printed the truth only against the in-line null; under\n   a step per word that null keeps the line-local part of the link (C ring 'true' 0.20 against log2 68 - H(step) ~1.1).\n   true glob added (all tokens permuted); nothing else changed.",
+  "checks": [
+   {
+    "candidates": "A never row hv",
+    "condition": "wl in z >= 3",
+    "name": "K A never row hv",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "A never ring hv",
+    "condition": "wl in z >= 3",
+    "name": "K A never ring hv",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "null words in line",
+    "condition": "wl in z >= 3",
+    "name": "K null",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "wl in z >= 3",
+  "power": {
+   "effect": "wl in",
+   "power": 0.8,
+   "reference": "A never row hv",
+   "sd": "wl in null sd",
+   "share": 1.0
+  },
+  "prediction": "voynich-24 (before any run): the estimate on a hand's size with the hand's vocabulary 0.08 to 0.15 bit for a fixed\nstate, not 0.005; the true link of 17 letters 0.45 to 0.50, 9 classes 0.14 to 0.16; a fixed step per word keeps ~1.1\nbit with the output off 68 places (ring 1 / quarters) and ~0.06 off the row mod 17; the running key wipes the link;\nthe manuscript under the bound.\nMine, written AFTER the looks listed under changes: the checks pass; lm_gain recovers ~1 % of the truth with the hand\nvocabulary; the manuscript holds (wl in +0.06 to +0.13, at the level of the never-moving hv row cipher, ~0.08), so the\nmeasure does not put the manuscript under a fixed-state cipher; beyond the seam (wl seam) the manuscript ~0; its edge\nlink ~0.2 to 0.3 (the seam, I171 0.24 to 0.26): over the 9-class bound, under the 17-place one.",
+  "show": [
+   "lm total",
+   "lm F1",
+   "wl in",
+   "wl in z",
+   "wl seam",
+   "wl page",
+   "edge",
+   "true",
+   "true pg",
+   "types"
+  ]
+ },
+ "script": "word_link_bound.py",
+ "script sha256": "8b8a345788060a0bb9c06b5bac5315545a9aae1bfcd762868b97ec752b58b491",
+ "seed": 2610
+}
+END REGISTRATION
+prediction (written before the run):
+  voynich-24 (before any run): the estimate on a hand's size with the hand's vocabulary 0.08 to 0.15 bit for a fixed
+  state, not 0.005; the true link of 17 letters 0.45 to 0.50, 9 classes 0.14 to 0.16; a fixed step per word keeps ~1.1
+  bit with the output off 68 places (ring 1 / quarters) and ~0.06 off the row mod 17; the running key wipes the link;
+  the manuscript under the bound.
+  Mine, written AFTER the looks listed under changes: the checks pass; lm_gain recovers ~1 % of the truth with the hand
+  vocabulary; the manuscript holds (wl in +0.06 to +0.13, at the level of the never-moving hv row cipher, ~0.08), so the
+  measure does not put the manuscript under a fixed-state cipher; beyond the seam (wl seam) the manuscript ~0; its edge
+  link ~0.2 to 0.3 (the seam, I171 0.24 to 0.26): over the 9-class bound, under the 17-place one.
+changes of the tool after an earlier look (known before this run):
+  1. a probe on hand 2 (lm_gain.evaluate only): word bigram over a constant class 0.016 bit, class bigram over the edge
+     class 0.049 and word over it 0.000; hence lm total = unigram - word bigram over the edge class.
+  2. a reduced run (stride 8, rule fb7174d8 on 'z >= 3' of the lm_gain F1): the F1 z is undefined (F1 floored at 0 by
+     lambda 0 in lm_gain.GRID, null sd 0: hand 3 NaN, hand 2 z 12 from 0.0003) and F1 saw the never-moving hv row
+     cipher in 1 of 4 texts (0.003 of a truth of 0.44): control failed. The rule moved to the word_link z.
+  3. the per-page ciphers (B) left the checks: pooled over pages their true MI is 0.01 to 0.07 (a mixture of settings);
+     wl page and true pg (given the page) added.
+  4. a one-text run (rule 0d32bc21 on 'wl z >= 3', whole lines): the manuscript 'no' (wl -0.13 to -0.22, z -11 to -16),
+     but wl top +0.02 to +0.04 like the hv cipher; a probe found the line's first and last words making the excess
+     negative (without them +0.058 / +0.131 / +0.066; repeated words in a line do not). The word_link family now on
+     lines without their edge words (wl on whole lines kept), the rule on wl in z; wl seam and edge added; power share
+     1.0 (was 0.25); the nulls in numpy (the same plug-in MI), lm_gain nulls 5 draws (was 10).
+  5. the full run of that rule (d17a148c: holds, checks passed) printed the truth only against the in-line null; under
+     a step per word that null keeps the line-local part of the link (C ring 'true' 0.20 against log2 68 - H(step) ~1.1).
+     true glob added (all tokens permuted); nothing else changed.
+merges: 17 places A B C D E F G I L M N O P R S T U; j->i, y->i, v->u, w->u, k->c, q->c, x->s, z->s, h->(dropped)
+tokens per row 10,000; long sample up to 100,000; shape hand 2 (1148 lines, 44 pages)
+running key (units of the 51 items of ring 1): 1 3 5 2 1 5 1 1 8 1 1 3 4 4 1 1 5 1 4 2 3 3 1 1 2 4 4 4 3 4 1 1 3 2 5 1 1 5 3 4 3 3 1 1 1 4 5 1 1 3 2
+
+==============================================================================================================
+CONTROL TABLE (word_link_bound): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                   lm total                      lm F1                      wl in                    wl in z                    wl seam                    wl page                       edge                       true                    true pg                      types
+  A never row hv                  25     0.0022 [0.0004 0.0060]     0.0018 [0.0000 0.0046]     0.0688 [0.0215 0.1001]        5.106 [1.821 7.265]     0.0649 [0.0253 0.0916]    0.0048 [-0.0140 0.0240]    0.0021 [-0.0032 0.0067]     0.4182 [0.3802 0.4654]     0.2884 [0.2647 0.3724]           1388 [1337 1440]
+  null words in line              25   -0.0000 [-0.0005 0.0009]    0.0000 [-0.0002 0.0004]   -0.0015 [-0.0321 0.0301]     -0.1367 [-2.140 2.269]    0.0000 [-0.0229 0.0281]   -0.0034 [-0.0275 0.0150]   -0.0005 [-0.0058 0.0039]                          -                          -           1388 [1337 1440]
+  B page row hv                   25   -0.0000 [-0.0003 0.0005]    0.0000 [-0.0003 0.0004]    0.0069 [-0.0205 0.0328]      0.5518 [-1.406 3.137]    0.0072 [-0.0190 0.0441]    0.0042 [-0.0148 0.0221]    0.0006 [-0.0024 0.0039]     0.0482 [0.0404 0.0672]     0.2896 [0.2580 0.3700]           1522 [1486 1558]
+  C word+1 row hv                 25   -0.0000 [-0.0002 0.0006]    0.0000 [-0.0001 0.0000]    0.0103 [-0.0247 0.0286]      0.6183 [-2.608 2.557]    0.0072 [-0.0273 0.0258]    0.0023 [-0.0157 0.0113]    0.0000 [-0.0047 0.0069]     0.0477 [0.0400 0.0663]     0.0320 [0.0231 0.0446]           1521 [1481 1572]
+  D word rnd row hv               25   -0.0000 [-0.0001 0.0004]    0.0000 [-0.0001 0.0000]    0.0003 [-0.0333 0.0358]      0.0265 [-3.160 2.966]    0.0010 [-0.0191 0.0242]   -0.0025 [-0.0215 0.0117]   -0.0005 [-0.0033 0.0052]     0.0143 [0.0112 0.0196]     0.0094 [0.0056 0.0160]           1530 [1487 1547]
+  E running key row hv            25   -0.0000 [-0.0002 0.0005]    0.0000 [-0.0001 0.0000]    0.0032 [-0.0295 0.0339]      0.2608 [-2.017 2.344]    0.0014 [-0.0226 0.0344]    0.0044 [-0.0165 0.0210]   -0.0003 [-0.0044 0.0048]     0.0071 [0.0042 0.0090]    0.0047 [-0.0012 0.0117]           1520 [1480 1540]
+  A never ring hv                 25     0.0178 [0.0065 0.0269]     0.0106 [0.0052 0.0190]     0.1758 [0.1253 0.2117]     15.325 [10.465 22.192]     0.1312 [0.1065 0.1900]    0.0272 [-0.0200 0.0590]     0.0077 [0.0018 0.0121]     0.4191 [0.3801 0.4656]     0.2925 [0.2629 0.3703]              466 [453 487]
+  B page ring hv                  25    0.0032 [-0.0066 0.0108]    0.0027 [-0.0062 0.0102]    0.0134 [-0.0200 0.0461]       1.080 [-2.500 4.838]     0.1002 [0.0638 0.1439]    0.0261 [-0.0012 0.0557]   -0.0002 [-0.0053 0.0073]     0.0325 [0.0117 0.0776]     0.2895 [0.2590 0.3671]           1521 [1473 1557]
+  C word+1 ring hv                25    0.0042 [-0.0012 0.0131]    0.0034 [-0.0013 0.0121]    0.0108 [-0.0114 0.0375]     0.9219 [-0.6827 3.450]     0.0774 [0.0545 0.1145]    0.0007 [-0.0202 0.0130]    0.0000 [-0.0031 0.0067]     0.2044 [0.1825 0.2383]     0.0108 [0.0033 0.0205]           1585 [1561 1614]
+  D word rnd ring hv              25     0.0066 [0.0021 0.0109]     0.0059 [0.0016 0.0112]     0.0336 [0.0122 0.0489]       2.801 [0.8312 4.712]     0.0717 [0.0512 0.0950]    0.0018 [-0.0132 0.0152]    0.0005 [-0.0057 0.0063]     0.4735 [0.4188 0.4979]     0.0249 [0.0197 0.0310]           1585 [1527 1618]
+  E running key ring hv           25     0.0067 [0.0034 0.0150]     0.0059 [0.0023 0.0142]     0.0378 [0.0092 0.0613]       3.105 [0.6612 5.663]     0.0633 [0.0331 0.0955]    0.0005 [-0.0082 0.0193]    0.0009 [-0.0048 0.0059]     0.6429 [0.5695 0.6798]     0.0322 [0.0280 0.0380]           1575 [1542 1622]
+  A never row h5                  25     0.1006 [0.0700 0.1302]     0.0559 [0.0346 0.0786]     0.3010 [0.2701 0.3496]     32.644 [24.463 44.685]     0.1991 [0.1436 0.2456]     0.0267 [0.0122 0.0435]     0.0135 [0.0054 0.0257]     0.4184 [0.3807 0.4654]     0.2899 [0.2617 0.3725]     85.000 [85.000 85.000]
+  B page row h5                   25     0.0022 [0.0001 0.0044]    0.0013 [-0.0000 0.0033]     0.0448 [0.0268 0.0623]        4.441 [2.156 7.651]     0.0293 [0.0114 0.0496]     0.0262 [0.0014 0.0464]    0.0014 [-0.0026 0.0062]     0.0480 [0.0404 0.0664]     0.2911 [0.2622 0.3713]     85.000 [85.000 85.000]
+  C word+1 row h5                 25     0.0014 [0.0002 0.0033]    0.0012 [-0.0001 0.0032]     0.0366 [0.0129 0.0554]        3.761 [1.326 6.559]     0.0238 [0.0067 0.0573]    0.0015 [-0.0103 0.0190]    0.0008 [-0.0050 0.0085]     0.0475 [0.0402 0.0666]     0.0325 [0.0252 0.0448]     85.000 [85.000 85.000]
+  A never ring h5                 25     0.0973 [0.0802 0.1330]     0.0521 [0.0218 0.0706]     0.3009 [0.2616 0.3548]     33.075 [26.613 52.044]     0.1898 [0.1166 0.2461]     0.0263 [0.0140 0.0431]     0.0151 [0.0026 0.0314]     0.4197 [0.3799 0.4651]     0.2899 [0.2608 0.3715]     85.000 [85.000 85.000]
+  C word+1 ring h5                25     0.0137 [0.0062 0.0259]     0.0111 [0.0050 0.0209]     0.0181 [0.0109 0.0283]        2.958 [1.798 5.027]     0.0769 [0.0680 0.0850]    0.0023 [-0.0093 0.0113]    0.0006 [-0.0056 0.0056]     0.2018 [0.1814 0.2360]     0.0117 [0.0019 0.0204]              340 [340 340]
+  A never row h1                  25     0.3552 [0.3170 0.4239]     0.0838 [0.0093 0.1967]     0.4256 [0.3828 0.4875]           114 [70.531 224]     0.1160 [0.0144 0.2509]     0.2881 [0.2449 0.3782]     0.0859 [0.0430 0.1601]     0.4190 [0.3803 0.4647]     0.2903 [0.2602 0.3711]     17.000 [17.000 17.000]
+  latin letters raw               25     0.4266 [0.3747 0.5154]    0.0003 [-0.0001 0.0019]     0.4932 [0.4362 0.6047]           113 [84.873 153]     0.0000 [0.0000 0.0000]     0.2913 [0.2604 0.4073]     0.4932 [0.4389 0.6039]     0.5016 [0.4358 0.5828]     0.2935 [0.2625 0.3755]     23.000 [21.000 26.000]
+  latin letters 17                25     0.3612 [0.3226 0.4259]    0.0006 [-0.0001 0.0013]     0.4253 [0.3819 0.4879]           125 [72.375 152]    0.0000 [-0.0000 0.0000]     0.2846 [0.2449 0.3768]     0.4251 [0.3820 0.4875]     0.4191 [0.3793 0.4649]     0.2854 [0.2629 0.3697]     17.000 [17.000 17.000]
+  latin 9 classes                425     0.1314 [0.0740 0.1950]    0.0004 [-0.0001 0.0027]     0.1512 [0.0921 0.2223]        75.888 [40.260 162]    0.0000 [-0.0000 0.0000]     0.1550 [0.0906 0.2533]     0.1514 [0.0927 0.2224]     0.1515 [0.0943 0.2351]     0.1575 [0.1014 0.2580]        9.000 [9.000 9.000]
+  latin 5 classes                425     0.0215 [0.0028 0.0963]    0.0003 [-0.0003 0.0014]     0.0251 [0.0053 0.1035]         28.786 [5.611 106]    0.0000 [-0.0000 0.0000]     0.0314 [0.0035 0.1095]     0.0249 [0.0053 0.1026]     0.0247 [0.0064 0.0983]     0.0317 [0.0080 0.1090]        5.000 [5.000 5.000]
+  latin words                     20     0.2176 [0.0365 0.5741]     0.1359 [0.0292 0.3930]     0.1562 [0.0238 0.3630]       9.997 [1.469 19.689]     0.1701 [0.0326 0.3350]     0.0372 [0.0033 0.1175]     0.0363 [0.0072 0.1446]                          -                          -           3244 [2580 5413]
+  hand 1                           1                     0.0263                     0.0014                     0.0714                      3.448                     0.0347                    -0.0013                     0.1062                          -                          -                       2470
+  hand 2                           1                     0.0631                     0.0002                     0.1303                      8.918                     0.0841                     0.0358                     0.2203                          -                          -                       2026
+  hand 3                           1                     0.0591                     0.0002                     0.0673                      4.331                     0.0279                     0.0072                     0.2408                          -                          -                       2658
+  hand 1 rs_hook (beside)          1                     0.0220                     0.0014                     0.0740                      4.401                     0.0370                     0.0032                     0.0993                          -                          -                       2408
+  hand 2 rs_hook (beside)          1                     0.0642                     0.0005                     0.1365                     10.393                     0.0803                     0.0311                     0.2220                          -                          -                       1980
+  hand 3 rs_hook (beside)          1                     0.0603                     0.0000                     0.0693                      4.677                     0.0213                     0.0087                     0.2397                          -                          -                       2596
+
+CHECKS (fixed in the registration)
+  K A never row hv wl in z >= 3 over A never row hv (at least 0.9): 23 of 25 satisfy it  -> pass
+  K A never ring hv wl in z >= 3 over A never ring hv (at least 0.9): 25 of 25 satisfy it  -> pass
+  K null     wl in z >= 3 over null words in line (at most 0.1): 0 of 25 satisfy it  -> pass
+
+POWER: the effect to see = 1.0 x the median wl in of 'A never row hv', at power 0.8, against each unit's null sd (wl in null sd)
+
+VERDICT (rule: wl in z >= 3 per unit)
+  hand 1               value +3.448  power 0.63, effect seen at power 0.07955 = 1.16 of the reference  -> holds (wl in z >= 3)
+  hand 2               value +8.918  power 0.96, effect seen at power 0.05611 = 0.82 of the reference  -> holds (wl in z >= 3)
+  hand 3               value +4.331  power 0.92, effect seen at power 0.05973 = 0.87 of the reference  -> holds (wl in z >= 3)
+  VERDICT: holds
+  rule sha256 6ba85c50d14772fa3c83e5b5d60db87590765d6edf4673e62414da63b1322aa2, registered 2026-10-26T12:06:30Z; 1351 rows, 1014 s
+
+SIDE BY SIDE (bits per token; medians over texts, manuscript rows as measured)
+  row                      lm total    lm F1       wl    wl in  wl in z  wl seam   wl top  wl page     edgetrue glob     true  true pg   wl 10x
+  A never row hv              0.002    0.002    0.074    0.069    5.106    0.065    0.032    0.005    0.002    0.439    0.418    0.288    0.181
+  null words in line         -0.000    0.000    0.002   -0.001   -0.137    0.000   -0.001   -0.003   -0.001        -        -        -        -
+  B page row hv              -0.000    0.000    0.012    0.007    0.552    0.007    0.004    0.004    0.001    0.050    0.048    0.290    0.019
+  C word+1 row hv            -0.000    0.000    0.010    0.010    0.618    0.007    0.004    0.002    0.000    0.048    0.048    0.032    0.016
+  D word rnd row hv          -0.000    0.000   -0.000    0.000    0.027    0.001    0.000   -0.002   -0.001    0.015    0.014    0.009    0.008
+  E running key row hv       -0.000    0.000   -0.001    0.003    0.261    0.001    0.000    0.004   -0.000    0.008    0.007    0.005    0.003
+  A never ring hv             0.018    0.011    0.193    0.176   15.325    0.131    0.085    0.027    0.008    0.439    0.419    0.292    0.291
+  B page ring hv              0.003    0.003    0.011    0.013    1.080    0.100   -0.001    0.026   -0.000    1.221    0.033    0.290    0.007
+  C word+1 ring hv            0.004    0.003    0.025    0.011    0.922    0.077    0.004    0.001    0.000    1.205    0.204    0.011    0.057
+  D word rnd ring hv          0.007    0.006    0.051    0.034    2.801    0.072    0.009    0.002    0.000    1.147    0.474    0.025    0.131
+  E running key ring hv       0.007    0.006    0.066    0.038    3.105    0.063    0.009    0.000    0.001    1.106    0.643    0.032    0.179
+  A never row h5              0.101    0.056    0.341    0.301   32.644    0.199    0.095    0.027    0.013    0.439    0.418    0.290    0.409
+  B page row h5               0.002    0.001    0.052    0.045    4.441    0.029    0.007    0.026    0.001    0.049    0.048    0.291    0.047
+  C word+1 row h5             0.001    0.001    0.041    0.037    3.761    0.024    0.003    0.002    0.001    0.048    0.048    0.033    0.046
+  A never ring h5             0.097    0.052    0.334    0.301   33.075    0.190    0.095    0.026    0.015    0.439    0.420    0.290    0.402
+  C word+1 ring h5            0.014    0.011    0.028    0.018    2.958    0.077   -0.000    0.002    0.001    1.206    0.202    0.012    0.095
+  A never row h1              0.355    0.084    0.432    0.426  113.619    0.116    0.425    0.288    0.086    0.439    0.419    0.290    0.416
+  latin letters raw           0.427    0.000    0.507    0.493  112.630    0.000    0.490    0.291    0.493    0.529    0.502    0.294    0.502
+  latin letters 17            0.361    0.001    0.432    0.425  124.606    0.000    0.425    0.285    0.425    0.439    0.419    0.285    0.415
+  latin 9 classes             0.131    0.000    0.156    0.151   75.888    0.000    0.152    0.155    0.151    0.159    0.151    0.158    0.148
+  latin 5 classes             0.022    0.000    0.026    0.025   28.786    0.000    0.025    0.031    0.025    0.026    0.025    0.032    0.023
+  latin words                 0.218    0.136    0.187    0.156    9.997    0.170    0.053    0.037    0.036        -        -        -        -
+  hand 1                      0.026    0.001   -0.156    0.071    3.448    0.035    0.023   -0.001    0.106        -        -        -        -
+  hand 2                      0.063    0.000   -0.122    0.130    8.918    0.084    0.045    0.036    0.220        -        -        -        -
+  hand 3                      0.059    0.000   -0.222    0.067    4.331    0.028    0.028    0.007    0.241        -        -        -        -
+  hand 1 rs_hook              0.022    0.001   -0.155    0.074    4.401    0.037    0.027    0.003    0.099        -        -        -        -
+  hand 2 rs_hook              0.064    0.000   -0.118    0.136   10.393    0.080    0.060    0.031    0.222        -        -        -        -
+  hand 3 rs_hook              0.060    0.000   -0.206    0.069    4.677    0.021    0.029    0.009    0.240        -        -        -        -
