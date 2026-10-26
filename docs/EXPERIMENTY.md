@@ -822,6 +822,18 @@ Po I215 (lavice = tvar běhu `e` za vysokým znakem): proč se tytéž `e` jedno
 
 **Soubory:** `scripts/bench_written_out.py`, `data/bench_written_out_run.txt`.
 
+### `e` jako značka stavu (I219) a počet `i` (I220)
+
+RemoteFox 26. 10.: „ch je divné. je tam relativně často, ale na kole skoro není … chtělo by to vysvětlit, kde se v ciphertextu bere ch, když na kole je ho málo.“ Hypotéza (jeho I202 + Fable): `e`-materiál (`e`, `ee` = `ch`, lavice) není materiál kola, ale značka stavu psaná rukou podle nastavení stránky. Předpověď: počet `e` po stránkách všude ve slově, bez vazby na sousedy; „materiál kola“ jen u vysokého znaku. K tomu jeho druhá teze: „počet i může značit něco, skoky nebo něco takového; vezme se to z aiin, ze kterého utrhneš půlku.“ Stroj I202; nula = počet `e` (`i`) rozdaný uvnitř kostry slova v ruce; planty podle stránky 0,2 / 0,4 proti podle slova; registrace přes `box.control`, obě předpovědi v hlavičce. Text přes `box.sources`, ruce 1–3.
+
+**Výsledek `e`: platí, sedí „značka stavu“.** Počet `e` při dané kostře slova jde po stránkách ve všech slovech: z 9,9 / 11,0 / 10,3 (kontrola prošla); mezislovní korelace stránky z 23,8 / 31,6 / 32,1, tedy nastavení stránky, ne slovník typů. Platí i mimo vysoký znak: slova bez vysokého znaku z 8,0 / 12,3 / 6,3, začátek slova z 9,7 / 9,2 / 7,3; u vysokého znaku 3,5 / 5,8 / 6,2. Na sousedy nad stránku se počet `e` neváže (z −1,3 / −0,4 / −0,3, síla 0,85 až 0,98). Předpověď „materiál kola“ nesedí.
+
+**Výsledek `i` (rodina `a` výslovně rozložená na počet `i`): věcně po stránkách v rukou 2 a 3, formálně nerozhodnuto.** Mezislovní korelace stránky z 3,1 / 31,8 / 49,1 (kontrola prošla); hlavní míra z 1,8 / 11,8 / 12,8, ale kontrola na plantu 0,2 neprošla (0,4 ano), proto pod rozlišením. Normovaný efekt `i` v rukou 2 a 3 0,137 / 0,119, u `e` 0,036 / 0,051: počet `i` jde po stránkách relativně silněji než `e`. Vazba na sousedy ne. `ain` / `aiin` / `aiiin` 229 / 1 235 / 24, 594 / 915 / 45, 774 / 1 384 / 41.
+
+**Meze:** nastavení stránky od posunu zvyku písaře v čase neodliší (otevřené od I202); u `i` může stránkový efekt dělat i počítání minim při přepisu ZL nebo kvalita skenu. Agentka viděla čísla ruky 3 při časové sondě před registrací (předpověď byla zapsaná dřív), plant řádku kalibrovaný na rozdaném textu; v hlavičce.
+
+**Soubory:** `scripts/e_state_mark.py`, `scripts/i_state_mark.py`, `data/e_state_mark_run.txt`, `data/i_state_mark_run.txt`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11
