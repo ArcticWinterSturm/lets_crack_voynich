@@ -107,6 +107,44 @@ Pravidlo: teorie se neodkládá, dokud neprojde tímhle. „Ne“ platí jen z t
 
 **Kdy je teorie vyloučená:** až každá hodnota každé osy výš projde vlnou 1 s prošlou kontrolou a nic nepřečte nad maximum tří nul. Do té doby je stav v `docs/teorie/teorie.toml` nejvýš „zkoušeno zčásti“.
 
+## Lavice a materiál kola (26. 10. 2026 odpoledne)
+
+Dvě otázky RemoteFoxe z jednoho odpoledne a co na ně kniha a kolo odpověděly. Čísla jsou z korpusu odstavců (34 846 tokenů, 7 030 typů), jeho čtení kde je, v EVA (`ch` a lavice jako na pergamenu), bez f57v; kusy kola z `box.sources.wheel`.
+
+### Co z kola text nepíše
+
+Otázka: „je na kole slovo, u kterého jsme schopní říct, že se nepoužívá, ani jeho části?“
+
+- Ze 55 slov prstenců 1, 3, 4 je **11 v textu nikde, ani celých, ani jako část jiného slova**: `soeos`, `soefchees`, `defo`, `rkedam`, `dkals`, `pchchy`, `shkeal`, `dydas`, `sher` (prstenec 1), `dkedar`, `deeodal` (prstenec 3). Dalších 5 jen jako část (`ddal` 1×, `ofol` 7×, `aros` 5×, `daro` 25×, `okeeod` 47×). Všechna slova prstence 4 text píše.
+- Každé z těch 11 má ale **řez na dvě půlky, které text zná** (levá jako začátek slova, pravá jako konec): `so|eos`, `soef|chees`, `de|fo`, `rke|dam`, `dka|ls`, `pch|chy`, `shk|eal`, `dy|das`, `she|r`, `dke|dar`, `dee|odal`. Pravé půlky jsou běžné konce (`dam` 203, `dar` 731, `chy` 942, `al` 2 097, `odal` 100), levé vzácné nebo nepsané začátky (`rke` 1, `dka` 4, `dk` 19, `def` 0, `soe` 12). Text nikdy nemá `d` ani `r` přímo před vysokým znakem; kolo ano (`dkedar`, `rkedam`).
+- Nula písmen (každé slovo 100× s přeházenými písmeny): takový řez má `soefchees` v 1 %, `rkedam` ve 13 %, `deeodal` 33 %, `dkedar` 37 %, `shkeal` 43 %; krátká slova v 76 až 100 %. Síla řezu (menší z počtů „levá půlka jako začátek“, „pravá jako konec“) skutečná 6 až 1 880, přeházená 0 až 2.
+
+Co z toho plyne jistě: slova kola jsou psaná z kusů, které text používá jako začátky a konce, a není to náhoda písmen (I88 ostřeji). Směr („kniha skládá slova z kola“, nebo „kolo je napsané jazykem kusů knihy“) čísla nerozhodnou; rozhoduje ho RemoteFoxův prior, ne nález: „sepsat z textu random kolo, co ho nějak skládá, je náročné; udělat to naopak, sepsat kolo, co skládá text, je easy, jediné, co si musíš pohlídat, je, aby to nedělalo očividně duplikáty.“ Asymetrie začátků a konců mluví pro jeho čtení prstenců 1 a 3 jako pravidel: kolo předvádí rámy kolem kusů, které text zná, ne zásobu slov k opsání.
+
+### Co kolo nesloží
+
+Otázka obráceně: „co je v knize, co kolem složit nemůžeš, když takhle nadělíš znaky?“ Kusy = předpony a přípony (dva a víc znaků) všech slov prstenců 1, 3, 4; slovo knihy je složitelné, když je zřetězením kusů.
+
+| kusy | nesložitelné typy | nesložitelné tokeny | co zbývá |
+|---|---|---|---|
+| jen půlky slov (247 kusů) | 64 % | 38 % | jednoznaková slova (`s`, `y`, `l`, `o`, `r`), `qokeedy` 307, `qol` 142, `chckhy` 136, `sho`, `dol`, `cthy` |
+| půlky + samostatné značky prstenců 1, 3, 4 (267 kusů) | 19 % | 9 % | skoro jen vysoký znak v lavici: `chckhy` 136, `cthy` 104, `chcthy` 79, `shckhy` 59, `cthol` 56, `cthey` 48, `checkhy` 48, `cthor` 43, `ckhy` 35 …; k tomu `dan` 16 (`an`), `pol` 18 (`po`) |
+
+Dvojice znaků, které v žádném kusu kola nejsou: `ct`, `ck`, `cp`, `cf`, `kh`, `th`, `ph`, `fh`, `an`, `po`. **V jazyce půlek složí kolo knihu až na lavici s vysokým znakem**; ta je na kole jen jednou, ve středu (`ocfhor`).
+
+### Co je lavice
+
+Tři výklady RemoteFoxe („první písmeno, co opisuju najednou z kruhu 2/4, dám do lavice“; „v tuhle chvíli jsem otočil kolo“; „přešel jsem do dalšího kvadrantu, nebo skočil přes střed“) a jeho prior („napsat dvě `e` za sebou je jednodušší než napsat `e` spojené, musíš začínat odzdola; kdybych to dělal já, tak tím něco značím“) proti tomu, co vyšlo týž den:
+
+- Za vysokým znakem v lavici už jen znaky řady, bez rodiny `a`, `q`, `n`, `i` (87 % proti 63 % za holým; `bench_neighbours`, I215). Jenže totéž dělá každý vysoký znak, za kterým je `e`: `ckh` 91 % ≈ holé `k`+`e`/`ee` 92 %, holé `k` bez `e` 32 %. **Lavice se chová jako vysoký znak s `e` za sebou.** Pořadí uvnitř lavice: `eek` sedí nejhůř, `eke` a `kee` obě; kanon drží všechna tři.
+- Chochol (`sh`) je táž lavice (za `sh` 86 %, za holými `s r d` 21 / 11 / 63 %); holé `s` a `r` slovo zavírají, lavice ho otvírá.
+- Lavice podle stránky při držení pokračování: nerozlišitelné (I216). Otočení, čtvrtina, střed: nic, sousedé kolem lavice jsou si spíš podobnější (I217).
+- **Lavice se kreslí tam, kde pero zrovna vedlo lavici** (I218): předpona končící tahem `ee`/`sh` → vysoký znak v lavici v 88 až 96 %, bez takového tahu 5 až 32 %; začátek slova u ruky 1 91 %, u ostatních 28 %.
+
+Stav: výklad „přechod“ ztratil jedinou oporu, „událost“ nic nenašla, „pero“ nese nejvíc. Zbývají dvě věci k rozhodnutí: zda `ckhy`, `kchy` a `keey` jsou jedno slovo ve třech podobách pera (pod `kee`), nebo tři slova (pod `eke`), s jeho předpovědí „tři“; a odkud se v textu bere `ch`, když ho kolo skoro nemá (6 položek s `ch`, 8 s `ee`, `sh` 2× samostatně, text 29 % slov). Hypotéza k testu, z jeho I202 dotažená: **`e`-materiál (`e`, `ee` = `ch`, lavice) není materiál kola, je to značka stavu psaná rukou podle nastavení**; proto ho kolo nemá, proto stránka nastavuje počet `e` (I202), proto kolo v jazyce půlek složí všechno kromě lavice. Předpověď: počet `e`/`ch` ve slově drží stránku všude, ne jen u vysokého znaku, bez vazby na sousedy. Oba testy jsou zadané (`bench_written_out`, I218 a dál).
+
+Rezervy RemoteFoxe, doslova: „obojí je možné čtení, nejsem si tím jistý, je to zase intuice; možná je to příznak něčeho“; „ta lavice tam skoro určitě není jen pro ozdobu, nebo jako zkratka, nebo jako čitelnost.“
+
 ## Co se nedá rozhodnout
 
 - **Nastavení, nebo jiný postup po sekcích:** bez klíče nerozlišitelné; rozhodne až stroj, který přečte f66r, na stránce druhé ruky.
