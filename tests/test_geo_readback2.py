@@ -48,6 +48,8 @@ def test_the_beak_shape_is_not_built_where_both_beaks_turn_together():
 
 @pytest.mark.parametrize("batch", [
     g2.Batch("letter", "thread", "after", "none", "T234", "r1"),
+    g2.Batch("letter", "beak", "whole", "one", "T234", "r3", r1beak=195),
+    g2.Batch("verbose", "ruler", "after", "none", "T234", "alt13", r1beak=332),
     g2.Batch("verbose", "ruler", "before", "one", "T4", "alt31"),
     g2.Batch("letter", "beak", "whole", "none", "T3", "r3"),
     g2.Batch("letter", "thread", "after", "none", "T34", "r3", "e", "letter", "drawn"),
@@ -197,3 +199,23 @@ def test_parts_are_dealt_by_work_and_cover_every_batch_once():
         loads = [sum(g2.batch_cost(space, g2.space_batches(space)[k]) for k in part) for part in parts]
         assert max(loads) < 1.1 * min(loads)
     assert "NONE" not in g2.SPACE_GEOMETRIES["2a"]
+
+
+def test_ring_1_has_three_beaks_and_they_start_the_page_where_ring_1_points():
+    angles = g2.r1beak_angles()
+    assert [round(angles[b]) for b in g2.R1BEAKS] == [309, 333, 196]
+    assert [g2.start_of(g2.Batch("letter", "thread", "after", "none", "T234", "r1", r1beak=b)) for b in g2.R1BEAKS] == [0, 5, 46]
+    assert g2.start_of(g2.Batch("letter", "thread", "after", "none", "T34", "r3")) == 0
+    beaks = {b.r1beak for b in g2.space_batches("2a") if b.geometry == "T234"}
+    assert beaks == set(g2.R1BEAKS) and {b.r1beak for b in g2.space_batches("2a") if b.geometry != "T234"} == {308}
+
+
+def test_another_beak_of_ring_1_moves_the_start_of_the_key(world, page):
+    plain = g2.Batch("letter", "thread", "after", "none", "T234", "r1")
+    other = g2.Batch("letter", "thread", "after", "none", "T234", "r1", r1beak=195)
+    member = g2.Member("line", "place", "reset", 1, 0)
+    a, b = g2.events(page, world.real, plain, member), g2.events(page, world.real, other, member)
+    shown = a[0] >= 0
+    assert (b[0][shown] == (a[0][shown] + 46) % g2.NPOS).all() and (b[0][~shown] == -1).all()
+    wheel = g2.Wheel(world.real)
+    assert wheel.written(plain, 1, 0, 3) != wheel.written(other, 1, 0, 3) or wheel.written(plain, 1, 7, 3) != wheel.written(other, 1, 7, 3)

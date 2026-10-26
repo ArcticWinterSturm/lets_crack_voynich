@@ -295,7 +295,7 @@ def power_report(space: str, plants: list[dict], threshold: float, holds: bool |
     for p in plants:
         by_class.setdefault(p["class"], []).append(p["excess"] - floor_at(floor, p["machine"]))
     power_of = {c: float(np.mean(np.array(v) > threshold)) for c, v in by_class.items()}
-    rows = list(dict.fromkeys(c[:5] for c in classes))
+    rows = list(dict.fromkeys(c[:6] for c in classes))
     columns = [(unit, step) for unit in gr.UNITS_IN for step in gr.STEPS]
     lines = [f"\nPOWER {space}: {len(plants)} power plants over {len(by_class)} of {len(classes)} classes; threshold = T + {MARGIN:.0f} = {threshold:.1f} bits (power = share of a class's plants whose machine's excess less its Timm floor clears it)"]
     lines.append("  " + f"{'geometry out mechanism':34}" + " ".join(f"{(u[0] + ':' + s)[:7]:>7}" for u, s in columns))
@@ -314,8 +314,8 @@ def power_report(space: str, plants: list[dict], threshold: float, holds: bool |
             if word == "no":
                 no_list.append(key + (step, unit))
             cells.append(f"{value:6.1f}{'*' if word == 'no' else ' '}")
-        geometry, output, e16, trigger, ivalue = key
-        label = f"{geometry} {output}" + ("" if e16 == "none" and ivalue == "drawn" else f" {e16}@{trigger} i:{ivalue}")
+        geometry, r1beak, output, e16, trigger, ivalue = key
+        label = f"{geometry}{'' if r1beak == 308 else f'/{r1beak}'} {output}" + ("" if e16 == "none" and ivalue == "drawn" else f" {e16}@{trigger} i:{ivalue}")
         lines.append("  " + f"{label:34}" + " ".join(cells))
     lines.append(f"  * = 'no' (f66r not (a), power >= {POWER_LINE}); classes: " + ", ".join(f"{w} {n}" for w, n in word_counts.items()))
     lines.append("  'no' = no for a nearly complete cipher (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3-0.8) the power is not measured: below resolution there")
@@ -353,7 +353,7 @@ def sieve_report(space: str, writers: list[dict], found: dict | None) -> str:
     groups: dict[tuple, list] = {}
     for w, ok_e, ok_i, ok_edge in zip(writers, e, i, edge):
         batch = table[w["writer"]][0]
-        groups.setdefault((batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue), []).append((ok_e, ok_i, ok_edge, w))
+        groups.setdefault((f"{batch.geometry}{'' if batch.r1beak == 308 else f'/{batch.r1beak}'}", batch.output, batch.e16, batch.trigger, batch.ivalue), []).append((ok_e, ok_i, ok_edge, w))
     lines.append(f"  {'geometry out mechanism':34} {'n':>5} {'e':>5} {'i':>5} {'e+i':>5} {'edge':>5} {'all':>5} {'sigma_e med':>11} {'sigma_i med':>11} {'edge med':>8}")
     for (geometry, output, e16, trigger, ivalue), got in sorted(groups.items()):
         label = f"{geometry} {output}" + ("" if e16 == "none" and ivalue == "drawn" else f" {e16}@{trigger} i:{ivalue}")
