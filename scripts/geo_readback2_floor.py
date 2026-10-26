@@ -6,7 +6,7 @@ report does not invalidate the pool's checkpoints.
 Rule      geo_readback2's measure (imported): per null family the excess of every machine over its draws' mean, G,
           the leave-one-out null G; in the wheel family every machine's excess less its own floor F(m) = its largest
           excess over the dealt wheels on Timm's five seeds; excess = the smallest margin; above floor = excess - 50
-          bits. (a) / (b) / (c) as geo_readback2.MEANING, the class power as registered there (power plants: their
+          bits; (a) also needs the best machine's read >= 0.15. (a) / (b) / (c) as geo_readback2.MEANING, the class power as registered there (power plants: their
           machine's excess less its floor against T + 50).
 Checks    geo_readback2's registration (RULE.checks): the full plants above their dealt wheels, their best machine
           their batch but for the unit, read back >= 0.15, above their machines' floors + 50.
@@ -202,7 +202,7 @@ def merge(args: argparse.Namespace) -> None:
             row = box.manuscript(f"f66r {space}", (found, None, floor_used, space, None))
             verdict_rows[space] = row
             null_max += [row.values[f"null G max {f}"] for f in FAMILIES if f"null G max {f}" in row.values]
-            manuscript_holds = row.values["above floor"] > 0
+            manuscript_holds = row.values["candidate"] >= 1
             print(f"\n{space} f66r: " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
             print(top_table(found, space, None, floor_used))
             print(languages_report(found, space))

@@ -173,3 +173,16 @@ def test_the_floor_is_taken_off_each_machine_in_the_wheel_family_only():
     assert plain["G wheel"] > 490 and floored["G wheel"] < 30
     assert floored["G signs"] == plain["G signs"] and floored["G raw"] == plain["G raw"]
     assert floored["above floor"] == floored["excess"] - g2.MARGIN
+
+
+def test_a_reading_needs_the_best_machine_to_explain_some_of_the_page():
+    n = g2.space_layout("2b")[1][0] + g2.space_layout("2b")[1][1]
+    rng = np.random.default_rng(1)
+    real = np.zeros(n)
+    real[5] = 900.0
+    found = {"real": real, "read": np.zeros(n), "wheel": rng.normal(0, 1, (5, n))}
+    assert g2.measure((found, None, 0.0, "2b", None), None)["candidate"] == 0
+    found["read"][5] = 0.2
+    out = g2.measure((found, None, 0.0, "2b", None), None)
+    assert out["candidate"] == 1 and out["above floor"] > 0
+    assert g2.RULE.holds == "candidate >= 1"

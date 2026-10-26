@@ -119,6 +119,7 @@ PASS_STEPS = ("one", "quarter", "running", "letter")
 ORIGINS = tuple(range(NPLACE))
 FAMILIES = gr.FAMILIES
 MARGIN = 50.0
+READ_LINE = 0.15
 POWER_LINE = 0.8
 TIMM_SEEDS = (101, 202, 303, 404, 505)
 POWER_REPLICATES = 10
@@ -1363,10 +1364,13 @@ before any pool run, after the local smoke look (the first 9 batches of each spa
   every machine with pieces does so in some measure. So the floor is per machine: F(m) = the largest excess of m
   over its dealt wheels on Timm's five seeds (f66r's own vocabulary without content), taken off m's excess in the
   wheel family (the signs and lines families keep the real wheel on both sides and need none), for f66r, the
-  plants and the power plants alike; no global floor; G raw beside."""
+  plants and the power plants alike; no global floor; G raw beside. The floor is the largest of the five
+  seeds, not the median (decided now). (a) also needs the best machine to explain >= 0.15 of f66r's words
+  (read): an excess without reading is no reading."""
 
 MEANING = """\
-(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines) = a
+(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
+    the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a
     candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
     the eyes;
 (b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
@@ -1390,7 +1394,7 @@ f66r: mine, as in wave 1, inside the nulls in both spaces (excess < 0): "no" for
   steps that carry the beak across the word."""
 
 RULE = control.Rule(
-    holds="above floor > 0",
+    holds="candidate >= 1",
     checks=(
         control.Check("plants above the dealt wheels", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "excess > 0", "every"),
         control.Check("best machine is the plant's batch but for the unit", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "same but unit >= 1", "every"),
@@ -1398,7 +1402,7 @@ RULE = control.Rule(
         control.Check("plants above their floor + 50", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "above floor > 0", "every"),
     ),
     power=None,
-    show=("G", "excess", "above floor", "rank", "true rank", "true gap", "same but unit", "read back", "read", "margin share"),
+    show=("G", "excess", "above floor", "candidate", "rank", "true rank", "true gap", "same but unit", "read back", "read", "margin share"),
     prediction=MEANING + "\n" + PREDICTION + f"\nPer class (registered here): power = the share of its {POWER_REPLICATES} power plants whose own machine's excess over\n  10 dealt wheels less that machine's Timm floor clears T + {MARGIN:.0f} bits, T = the largest null G of the manuscript's\n  three families, the space's full plants and Timm's seeds; a class is 'no' when f66r is not (a) and its power >=\n  {POWER_LINE}, else 'below resolution'.",
     changes=CHANGES,
 )
@@ -1442,7 +1446,8 @@ def measure(data, rng: random.Random) -> dict[str, object]:
     wheel = raw - floor
     best = int(wheel.argmax())
     excess = float(min(margins))
-    out |= {"G": float(wheel.max()), "G raw": float(raw.max()), "excess": excess, "above floor": excess - MARGIN, "rank": max(ranks), "best": machine_at(space, best).describe(), "read": float(found["read"][best]), "margin share": excess / float(wheel.max()) if wheel.max() else math.nan}
+    read = float(found["read"][best])
+    out |= {"G": float(wheel.max()), "G raw": float(raw.max()), "excess": excess, "above floor": excess - MARGIN, "candidate": int(excess - MARGIN > 0 and read >= READ_LINE), "rank": max(ranks), "best": machine_at(space, best).describe(), "read": read, "margin share": excess / float(wheel.max()) if wheel.max() else math.nan}
     if truth is not None and machine_index(space, truth) < len(wheel):
         k = machine_index(space, truth)
         best_machine = machine_at(space, best)
@@ -1469,8 +1474,9 @@ SIEVE_SHARDS = {"2a": 10, "2b": 14}
 
 def jobs(args: argparse.Namespace) -> None:
     """
-    Two job files (not queued): first the controls of both spaces (Timm x 2, the full plants, each against 10 dealt
-    wheels; the power plants; the sieve), then f66r with its three null families x 20 and `beside`.
+    The job files (not queued): the controls of both spaces (Timm x 5, the full plants, each against 10 dealt wheels;
+    the power plants; the sieve), split into phase A (Timm, power, sieve: the power table before anything else) and
+    phase B (the full plants); then f66r with its three null families x 20 and `beside` (phase C).
     """
     controls, manuscript = [], []
     for space in SPACES:
@@ -1486,7 +1492,9 @@ def jobs(args: argparse.Namespace) -> None:
         for shard in range(SIEVE_SHARDS[space]):
             controls.append(f"geo_readback2: sieve --space {space} --shard {shard} --shards {SIEVE_SHARDS[space]} --job geo_readback2_{space}_sieve_{shard:02d}")
     manuscript.append("geo_readback2: beside --job geo_readback2_beside")
-    for path, lines in ((args.out, controls), (args.out_manuscript, manuscript)):
+    phase_a = [line for line in controls if re.search(r"_timm|_power_|_sieve_", line)]
+    phase_b = [line for line in controls if line not in phase_a]
+    for path, lines in ((args.out, controls), (args.out_manuscript, manuscript), ("geo_readback2_phaseA_jobs.txt", phase_a), ("geo_readback2_phaseB_jobs.txt", phase_b)):
         Path(path).write_text("\n".join(lines) + "\n")
         print(f"{len(lines)} jobs -> {path}")
 
