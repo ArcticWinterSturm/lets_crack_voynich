@@ -11,6 +11,8 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
+import shlex
+import lamac_queue
 import geo_readback as g
 
 
@@ -44,6 +46,18 @@ def test_shift_moves_the_beak_by_the_step_in_the_sense_of_the_discs():
     mass[:, 5, 2] = 1
     moved = g.shifted(mass, "letter", None, 0)
     assert moved[0, 8, 2] == 1 and moved[-1, 2, 2] == 1
+
+
+def test_every_job_line_runs_geo_readback_under_its_own_name():
+    lines = (Path(__file__).resolve().parents[1] / "data" / "geo_readback_jobs.txt").read_text().splitlines()
+    names = []
+    for line in lines:
+        job = shlex.split(line)
+        assert lamac_queue.SCRIPTS[job[0]] == "geo_readback.py"
+        assert job[1] in ("run", "beside")
+        names.append(lamac_queue.job_name(job))
+        assert names[-1] == job[job.index("--job") + 1]
+    assert len(set(names)) == len(names) == 165
 
 
 @pytest.mark.integration
