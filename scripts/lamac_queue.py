@@ -233,6 +233,9 @@ MEM_SKIPS_PER_ROUND = 4
 MEM_RETRY_SECONDS = 120
 MEM_LOG_EVERY = 600
 PIECE_TAIL = re.compile(r"_(?:kontrola|rukopis)-[a-z0-9]+(?:_s\d+)?$")
+# A slot is one core: numpy's BLAS and friends otherwise open a thread per core (26 Oct 2026, staging: 27 threads and
+# 1.2 to 1.5 cores per geo_readback2 job, load 40 on 14 cores). The native kernels are freestanding C, no threads of their own.
+JOB_THREAD_CAPS = {name: "1" for name in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS", "VECLIB_MAXIMUM_THREADS")}
 
 
 def table_topics() -> list[str]:
@@ -1281,7 +1284,7 @@ def launch_try(api: Api, job: Job, python: str) -> subprocess.Popen:
     folder = Path(tempfile.mkdtemp(prefix=f"{name}.", dir=tempfile.gettempdir()))
     path = folder / f"{name}.py"
     path.write_bytes(script)
-    env = dict(os.environ, PYTHONPATH=str(CODE_DIR))
+    env = job_env(str(CODE_DIR))
     with open(folder / "output.txt", "w") as output:
         return subprocess.Popen(["timeout", f"--kill-after={TRY_KILL_AFTER}", str(timeout), python, str(path), *job.args[5:]], stdout=output, stderr=subprocess.STDOUT, env=env, preexec_fn=prefer_for_oom_kill)
 
@@ -1616,10 +1619,15 @@ def status_text(api: Api, name: str) -> str:
 def launch(job: Job, python: str) -> subprocess.Popen:
     out = open(f"lamac_{job.name}_run.txt", "a")
     err = open(f"lamac_{job.name}.err", "w")
-    env = dict(os.environ, PYTHONPATH="../scripts")
+    env = job_env("../scripts")
     script = "../scripts/" + SCRIPTS.get(job.args[0], "lamac.py")
     args = job.args[1:] if job.args[0] in SCRIPTS else job.args
     return subprocess.Popen([python, script, *args, "--checkpoint", f"checkpoints/{job.name}.json"], stdout=out, stderr=err, env=env, preexec_fn=prefer_for_oom_kill)
+
+
+def job_env(pythonpath: str) -> dict[str, str]:
+    """The environment of every job and try: the runner's own, the scripts on PYTHONPATH, one thread per math library."""
+    return {**os.environ, **JOB_THREAD_CAPS, "PYTHONPATH": pythonpath}
 
 
 def prefer_for_oom_kill() -> None:

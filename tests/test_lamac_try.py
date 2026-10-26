@@ -92,6 +92,22 @@ def test_a_try_runs_from_the_store_and_posts_its_output_and_removes_its_folder(d
     assert leftover_folders("try_probe_1") == []
 
 
+def test_a_try_runs_with_one_thread_per_math_library(data_dir, monkeypatch):  # noqa: F811
+    script = b"import os\nfor name in sorted(os.environ):\n    print(f'{name}={os.environ[name]}')\n"
+    sha = hashlib.sha256(script).hexdigest()
+    api = TryApi()
+    api.kv[f"voynich/scratch/{sha}"] = script
+    monkeypatch.setenv("OPENBLAS_NUM_THREADS", "8")
+    proc = queue.launch_try(api, queue.Job(shlex.split(try_line(sha, "try_envprobe_1"))), sys.executable)
+    try:
+        assert proc.wait(timeout=30) == 0
+        seen = dict(line.split("=", 1) for line in (queue.try_folder("try_envprobe_1") / "output.txt").read_text().splitlines())
+    finally:
+        queue.remove_try_folder("try_envprobe_1")
+    assert {name: seen.get(name) for name in queue.JOB_THREAD_CAPS} == queue.JOB_THREAD_CAPS
+    assert seen["PYTHONPATH"] == str(queue.CODE_DIR)
+
+
 def test_a_try_whose_script_does_not_match_its_sha_is_refused(data_dir):  # noqa: F811
     api = TryApi()
     sha = hashlib.sha256(PROBE).hexdigest()
