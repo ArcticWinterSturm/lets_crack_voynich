@@ -1,0 +1,168 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL))
+CONTROL box.control 0.1: beak_window_words whole
+registered 2026-10-26T22:06:46Z before any measurement; rule sha256 2e841056929edf067a2ff2cc9b59e30d982136f6a14696d6d3b023af4dadf480
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "bf4c61c8390190647d13a2881df918dc8b71f655a3ca8abe6eb62fcb47288ada",
+ "name": "beak_window_words whole",
+ "plant": null,
+ "rule": {
+  "changes": "after a look (data/beak_window_words_look1_run.txt, 26 Oct 22:00 UTC): with one-unit items as pieces and\n          words of 2 units in, every stretch composed 0.50 to 0.66 of every section (`ol` = `o` + `l` everywhere)\n          and the plant stood at z 1.9, rank 5 of 72: no power. Pieces now need MIN_RUN units and words MIN_UNITS\n          (3); the q words beside are measured against the shifts too. Second look (beak_window_words_look2_run.txt,\n          22:01 UTC): arcs of one width differ in what they offer (sd of the share over the shifts 0.09 to 0.11 at\n          U3's width), so the plant at +0.09 over its base stood at z 1.7, rank 3: no power for 15 % of the tokens.\n          The value is now the section's share minus the other sections' share at the same arc, which cancels the\n          arc's richness and is the question as asked (one section more than the others). Nothing else. Whole items\n          (--pieces whole, the controller's yes after the third look): a separate registration and printout\n          (beak_window_items_run.txt), the same rule, prediction written before it ran: the plant passes (whole\n          items are rare, so 15 % of the tokens made of them stand out), the baths first at U3 among the sections\n          with z between 1.5 and 3 (not a verdict), carried by the qo- words, herbal B next; nothing at U1, U2.\nPrediction (written before the run) the plant as the control says; RemoteFox: the baths draw from U3. Mine: the\n          shares follow the width of the stretch and the letters of the row, which every stretch offers, so no\n          section stands out at any stretch under null (a); if one does, it is the baths at U3 by the qo- words, and\n          (b) will say whether it is more than the baths' vocabulary being different.",
+  "checks": [
+   {
+    "candidates": "plant | U3",
+    "condition": "z >= 3",
+    "name": "plant above the shifts at its stretch",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant | U3",
+    "condition": "rank <= 1",
+    "name": "plant's stretch first",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plant | U1",
+     "plant | U2"
+    ],
+    "condition": "z < 2",
+    "name": "plant inside the shifts elsewhere",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant | U3",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "whole items: the plant passes (whole\n          items are rare, so 15 % of the tokens made of them stand out), the baths first at U3 among the sections\n          with z between 1.5 and 3 (not a verdict), carried by the qo- words, herbal B next; nothing at U1, U2.\nPrediction (written before the run) the plant as the control says; RemoteFox: the baths draw from U3. Mine: the\n          shares follow the width of the stretch and the letters of the row, which every stretch offers, so no\n          section stands out at any stretch under null (a); if one does, it is the baths at U3 by the qo- words, and\n          (b) will say whether it is more than the baths' vocabulary being different.",
+  "show": [
+   "share",
+   "value",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "rank",
+   "z deal"
+  ]
+ },
+ "script": "beak_window_words.py",
+ "script sha256": "a7f5323ffc7cd8d672f2ab124e6fcac09e612fb2bf33f7e57052eb21bccd43d3",
+ "seed": 2610
+}
+END REGISTRATION
+prediction (written before the run):
+  whole items: the plant passes (whole
+            items are rare, so 15 % of the tokens made of them stand out), the baths first at U3 among the sections
+            with z between 1.5 and 3 (not a verdict), carried by the qo- words, herbal B next; nothing at U1, U2.
+  Prediction (written before the run) the plant as the control says; RemoteFox: the baths draw from U3. Mine: the
+            shares follow the width of the stretch and the letters of the row, which every stretch offers, so no
+            section stands out at any stretch under null (a); if one does, it is the baths at U3 by the qo- words, and
+            (b) will say whether it is more than the baths' vocabulary being different.
+changes of the tool after an earlier look (known before this run):
+  after a look (data/beak_window_words_look1_run.txt, 26 Oct 22:00 UTC): with one-unit items as pieces and
+            words of 2 units in, every stretch composed 0.50 to 0.66 of every section (`ol` = `o` + `l` everywhere)
+            and the plant stood at z 1.9, rank 5 of 72: no power. Pieces now need MIN_RUN units and words MIN_UNITS
+            (3); the q words beside are measured against the shifts too. Second look (beak_window_words_look2_run.txt,
+            22:01 UTC): arcs of one width differ in what they offer (sd of the share over the shifts 0.09 to 0.11 at
+            U3's width), so the plant at +0.09 over its base stood at z 1.7, rank 3: no power for 15 % of the tokens.
+            The value is now the section's share minus the other sections' share at the same arc, which cancels the
+            arc's richness and is the question as asked (one section more than the others). Nothing else. Whole items
+            (--pieces whole, the controller's yes after the third look): a separate registration and printout
+            (beak_window_items_run.txt), the same rule, prediction written before it ran: the plant passes (whole
+            items are rare, so 15 % of the tokens made of them stand out), the baths first at U3 among the sections
+            with z between 1.5 and 3 (not a verdict), carried by the qo- words, herbal B next; nothing at U1, U2.
+  Prediction (written before the run) the plant as the control says; RemoteFox: the baths draw from U3. Mine: the
+            shares follow the width of the stretch and the letters of the row, which every stretch offers, so no
+            section stands out at any stretch under null (a); if one does, it is the baths at U3 by the qo- words, and
+            (b) will say whether it is more than the baths' vocabulary being different.
+rings (1, 3, 4); pieces: whole items inside the arc; words of >= 3 units, a leading q dropped; shifts every 5.0 degrees
+  U1: from 308.25 degrees, width 24.10, 6 readings of pieces: v saly soeos
+  U2: from 332.35 degrees, width 223.15, 73 readings of pieces: vs ar okees o d soefchees l m sos okey defo f o rkedam sh ofol sar ddal yty s y daiir otey dshdy dkals oty pchchy a r opaiin dal karody
+  U3: from 195.50 degrees, width 112.75, 59 readings of pieces: v r okeey daram qokar okal okal d o l shkeal dydas o k sher saiin
+  herbal A: 95 pages (f1v to f96v), 8019 tokens, 5664 of >= 3 units
+  herbal B: 20 pages (f26r to f55v), 2361 tokens, 1719 of >= 3 units
+  astro: 13 pages (fRos to f86v4), 982 tokens, 731 of >= 3 units
+  baths: 19 pages (f75r to f84v), 6260 tokens, 5090 of >= 3 units
+  pharma: 16 pages (f88r to f102v2), 2339 tokens, 1814 of >= 3 units
+  recipes: 24 pages (f58r to f116r), 11185 tokens, 8900 of >= 3 units
+plant: herbal B with 15% of its tokens replaced by words of 1 or 2 pieces of U3; seed 2610
+
+==============================================================================================================
+CONTROL TABLE (beak_window_words whole): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      share                      value                  null mean                    null sd                     excess                          z                       rank                     z deal
+  plant | U1                       1                     0.0047                     0.0020                     0.0044                     0.0069                    -0.0024                    -0.3436                     39.000                          -
+  plant | U2                       1                     0.0849                     0.0266                     0.0824                     0.0452                    -0.0558                     -1.233                     56.000                          -
+  plant | U3                       1                     0.1873                     0.1220                     0.0383                     0.0319                     0.0837                      2.626                      1.000                          -
+  herbal A | U1                    1                     0.0007                    -0.0025                    -0.0028                     0.0057                     0.0003                     0.0490                     42.000                     -3.132
+  herbal B | U1                    1                     0.0017                    -0.0009                    -0.0024                     0.0037                     0.0015                     0.3972                     39.000                    -0.8236
+  astro | U1                       1                     0.0014                    -0.0013                    -0.0013                     0.0034                     0.0001                     0.0247                     45.000                    -0.7402
+  baths | U1                       1                     0.0041                     0.0019                     0.0061                     0.0095                    -0.0041                    -0.4362                     29.000                      2.512
+  pharma | U1                      1                     0.0011                    -0.0016                    -0.0020                     0.0039                     0.0004                     0.0923                     42.000                     -1.170
+  recipes | U1                     1                     0.0035                     0.0014                    -0.0008                     0.0039                     0.0022                     0.5649                      8.000                      1.984
+  herbal A | U2                    1                     0.0604                     0.0021                    -0.0068                     0.0129                     0.0089                     0.6923                     18.000                     0.6280
+  herbal B | U2                    1                     0.0646                     0.0063                    -0.0044                     0.0089                     0.0107                      1.203                      7.000                     0.9866
+  astro | U2                       1                     0.0643                     0.0057                     0.0016                     0.0074                     0.0041                     0.5602                     22.000                     0.7285
+  baths | U2                       1                     0.0719                     0.0167                     0.0194                     0.0069                    -0.0027                    -0.3842                     48.000                      4.573
+  pharma | U2                      1                     0.0386                    -0.0218                    -0.0230                     0.0075                     0.0012                     0.1571                     26.000                     -3.888
+  recipes | U2                     1                     0.0527                    -0.0096                    -0.0007                     0.0071                    -0.0089                     -1.252                     61.000                     -3.166
+  herbal A | U3                    1                     0.0424                    -0.0282                    -0.0060                     0.0106                    -0.0222                     -2.093                     71.000                     -7.864
+  herbal B | U3                    1                     0.0448                    -0.0206                    -0.0046                     0.0101                    -0.0160                     -1.576                     64.000                     -3.439
+  astro | U3                       1                     0.0643                     0.0004                    -0.0011                     0.0033                     0.0016                     0.4694                     25.000                     0.0993
+  baths | U3                       1                     0.0841                     0.0257                     0.0167                     0.0095                     0.0089                     0.9433                     12.000                      6.826
+  pharma | U3                      1                     0.0546                    -0.0101                    -0.0114                     0.0071                     0.0013                     0.1816                     33.000                     -1.601
+  recipes | U3                     1                     0.0716                     0.0122                    -0.0025                     0.0066                     0.0147                      2.237                      1.000                      4.210
+
+CHECKS (fixed in the registration)
+  plant above the shifts at its stretch z >= 3 over plant | U3 (every): worst +2.626 of 1  -> FAIL
+  plant's stretch first rank <= 1 over plant | U3 (every): worst +1 of 1  -> pass
+  plant inside the shifts elsewhere z < 2 over plant | U1, plant | U2 (every): worst -0.3436 of 2  -> pass
+
+POWER: the effect to see = 0.25 x the median excess of 'plant | U3', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  herbal A | U1        value +0.04897  power 0.74, effect seen at power 0.02198 = 0.26 of the reference  -> weak (power 0.74 under 0.8)
+  herbal B | U1        value +0.3972  power 1.00, effect seen at power 0.01428 = 0.17 of the reference  -> no (not z >= 3, power 1.00)
+  astro | U1           value +0.02465  power 1.00, effect seen at power 0.0129 = 0.15 of the reference  -> no (not z >= 3, power 1.00)
+  baths | U1           value -0.4362  power 0.22, effect seen at power 0.03634 = 0.43 of the reference  -> weak (power 0.22 under 0.8)
+  pharma | U1          value +0.09229  power 0.99, effect seen at power 0.01483 = 0.18 of the reference  -> no (not z >= 3, power 0.99)
+  recipes | U1         value +0.5649  power 0.99, effect seen at power 0.01499 = 0.18 of the reference  -> no (not z >= 3, power 0.99)
+  herbal A | U2        value +0.6923  power 0.08, effect seen at power 0.04948 = 0.59 of the reference  -> weak (power 0.08 under 0.8)
+  herbal B | U2        value +1.203  power 0.26, effect seen at power 0.03404 = 0.41 of the reference  -> weak (power 0.26 under 0.8)
+  astro | U2           value +0.5602  power 0.43, effect seen at power 0.02834 = 0.34 of the reference  -> weak (power 0.43 under 0.8)
+  baths | U2           value -0.3842  power 0.51, effect seen at power 0.02667 = 0.32 of the reference  -> weak (power 0.51 under 0.8)
+  pharma | U2          value +0.1571  power 0.41, effect seen at power 0.02896 = 0.35 of the reference  -> weak (power 0.41 under 0.8)
+  recipes | U2         value -1.252  power 0.48, effect seen at power 0.02733 = 0.33 of the reference  -> weak (power 0.48 under 0.8)
+  herbal A | U3        value -2.093  power 0.15, effect seen at power 0.04069 = 0.49 of the reference  -> weak (power 0.15 under 0.8)
+  herbal B | U3        value -1.576  power 0.18, effect seen at power 0.03889 = 0.46 of the reference  -> weak (power 0.18 under 0.8)
+  astro | U3           value +0.4694  power 1.00, effect seen at power 0.01269 = 0.15 of the reference  -> no (not z >= 3, power 1.00)
+  baths | U3           value +0.9433  power 0.22, effect seen at power 0.03634 = 0.43 of the reference  -> weak (power 0.22 under 0.8)
+  pharma | U3          value +0.1816  power 0.48, effect seen at power 0.02733 = 0.33 of the reference  -> weak (power 0.48 under 0.8)
+  recipes | U3         value +2.237  power 0.57, effect seen at power 0.02527 = 0.30 of the reference  -> weak (power 0.57 under 0.8)
+  VERDICT: control failed (checks failed: plant above the shifts at its stretch; the units' words are not a verdict)
+  rule sha256 2e841056929edf067a2ff2cc9b59e30d982136f6a14696d6d3b023af4dadf480, registered 2026-10-26T22:06:46Z; 21 rows, 23 s
+
+qo- words of the baths at U3: 1539 of 5090 tokens begin with q (the q dropped before composing)
+  q words: composed 0.2125 of 1539; shifts mean 0.1224 sd 0.0438, z +2.06, rank 1 of 73
+  other words: composed 0.0284 of 3551; shifts mean 0.0219 sd 0.0077, z +0.85, rank 19 of 73
+
+for the eyes: baths at U3, words composed from the stretch, most frequent first (35 types)
+  qol          x104  = o + l
+  qokal        x102  = okal
+  qokeey       x78   = okeey
+  qotal        x25   = otal
+  okal         x23   = okal
+  otal         x21   = otal
+  okeey        x15   = okeey
+  sheky        x14   = seeeky
+  qor          x7    = o + r
+  qokchy       x5    = okeey
+  keed         x3    = k + eed
+  okedar       x3    = o + kedar

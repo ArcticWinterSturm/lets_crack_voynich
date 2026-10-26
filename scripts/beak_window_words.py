@@ -11,7 +11,10 @@ Measure   for a section and a stretch: the share of word tokens (canon readings 
           dropped, q taken as a sign, not a piece; words under MIN_UNITS units out) that read as 1 or 2 pieces of
           the stretch. A piece is a run of MIN_RUN or more units of an item of rings 1, 3, 4 (the whole item or a
           part of it) lying inside the stretch's arc, in every reading of its units; one-unit items (`o`, `l`, `r`,
-          `d` ...) are not pieces. value = the section's share minus the share of the other sections together at
+          `d` ...) are not pieces. With --pieces whole a piece is a whole item (every reading of its units; one-unit
+          items in), so a word is one item or two items one after the other: rarer and more specific (U3 holds
+          `okeey`, `okal`, `qokar`: the baths' qokeey x78, qokal x102, qokar x45). value = the section's share minus
+          the share of the other sections together at
           the same arc (what the arc offers to every section cancels); beside, the share and the share per 100
           degrees of the stretch.
 Null      (a) the same arc width at every shift of STEP degrees round the wheel: the value at each, z and rank of
@@ -27,7 +30,11 @@ Changes   after a look (data/beak_window_words_look1_run.txt, 26 Oct 22:00 UTC):
           22:01 UTC): arcs of one width differ in what they offer (sd of the share over the shifts 0.09 to 0.11 at
           U3's width), so the plant at +0.09 over its base stood at z 1.7, rank 3: no power for 15 % of the tokens.
           The value is now the section's share minus the other sections' share at the same arc, which cancels the
-          arc's richness and is the question as asked (one section more than the others). Nothing else.
+          arc's richness and is the question as asked (one section more than the others). Nothing else. Whole items
+          (--pieces whole, the controller's yes after the third look): a separate registration and printout
+          (beak_window_items_run.txt), the same rule, prediction written before it ran: the plant passes (whole
+          items are rare, so 15 % of the tokens made of them stand out), the baths first at U3 among the sections
+          with z between 1.5 and 3 (not a verdict), carried by the qo- words, herbal B next; nothing at U1, U2.
 Prediction (written before the run) the plant as the control says; RemoteFox: the baths draw from U3. Mine: the
           shares follow the width of the stretch and the letters of the row, which every stretch offers, so no
           section stands out at any stretch under null (a); if one does, it is the baths at U3 by the qo- words, and
@@ -35,6 +42,7 @@ Prediction (written before the run) the plant as the control says; RemoteFox: th
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/beak_window_words.py > beak_window_words_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/beak_window_words.py --pieces whole > beak_window_items_run.txt
 """
 
 from __future__ import annotations
@@ -71,7 +79,12 @@ SECTIONS = {
     "pharma": {"hands": "1", "pictures": "P"},
     "recipes": {"hands": "3", "pictures": "S"},
 }
-RULE = control.Rule(
+def rule(mode: str) -> control.Rule:
+    """The rule of the run; the prediction of the whole-item run is the one written in Changes."""
+    prediction = __doc__.split("Prediction (written before the run) ")[1].split("\n\nRun from")[0]
+    if mode == "whole":
+        prediction = "whole items: " + __doc__.split("prediction written before it ran: ")[1].split("\n\nRun from")[0]
+    return control.Rule(
     holds=HOLDS,
     checks=(
         control.Check("plant above the shifts at its stretch", f"plant | {PLANT_STRETCH}", HOLDS, "every"),
@@ -80,9 +93,9 @@ RULE = control.Rule(
     ),
     power=control.Power(effect="excess", sd="null sd", reference=f"plant | {PLANT_STRETCH}", share=0.25),
     show=("share", "value", "null mean", "null sd", "excess", "z", "rank", "z deal"),
-    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\n\nRun from")[0],
+    prediction=prediction,
     changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
-)
+    )
 
 
 @dataclass(frozen=True)
@@ -97,7 +110,7 @@ def main() -> None:
     args = parse_args()
     stretches = beak_stretches()
     sections = {name: sources.pages(**where) for name, where in SECTIONS.items()}
-    run = control.Control("beak_window_words", RULE, measure, SEED, None, __file__)
+    run = control.Control(f"beak_window_words {args.pieces}", rule(args.pieces), measure, SEED, None, __file__)
     print(run.header(sources.banner(*(text.provenance for text in sections.values()))))
     print(describe(sections, stretches, args))
 
@@ -158,7 +171,8 @@ def beak_stretches() -> list[Stretch]:
 
 
 def describe(sections: dict[str, sources.Text], stretches: list[Stretch], args: argparse.Namespace) -> str:
-    lines = [f"rings {RINGS}; pieces: runs of >= {MIN_RUN} units of an item inside the arc; words of >= {MIN_UNITS} units, a leading q dropped; shifts every {args.step} degrees"]
+    pieces = "whole items" if args.pieces == "whole" else f"runs of >= {MIN_RUN} units of an item"
+    lines = [f"rings {RINGS}; pieces: {pieces} inside the arc; words of >= {MIN_UNITS} units, a leading q dropped; shifts every {args.step} degrees"]
     for s in stretches:
         lines.append(f"  {s.name}: from {s.start:.2f} degrees, width {s.width:.2f}, {len(window_pieces(s.start, s.width))} readings of pieces: {s.text}")
     for name, text in sections.items():
@@ -193,19 +207,18 @@ def shifts(step: float) -> list[float]:
     return [(i * step) % 360 for i in range(round(360 / step))]
 
 
+PIECES = "runs"
+
+
 def window_pieces(lo: float, width: float) -> frozenset[str]:
-    """Readings of every piece (a run of >= MIN_RUN units of an item) of RINGS lying inside [lo, lo + width]."""
+    """Readings of every piece of RINGS lying inside [lo, lo + width]: runs of >= MIN_RUN units, or whole items (PIECES)."""
     out: set[str] = set()
     for ring in RINGS:
         for item in wheel.glyphs(ring):
             units = item.units
-            for i in range(len(units)):
-                for j in range(i + 1, len(units) + 1):
-                    if j - i < MIN_RUN:
-                        continue
-                    if not inside(units[i].start, units[j - 1].end, lo, width):
-                        continue
-
+            spans = [(0, len(units))] if PIECES == "whole" else [(i, j) for i in range(len(units)) for j in range(i + MIN_RUN, len(units) + 1)]
+            for i, j in spans:
+                if inside(units[i].start, units[j - 1].end, lo, width):
                     out.update(unit_readings(units[i:j]))
     return frozenset(out)
 
@@ -302,7 +315,11 @@ def for_the_eyes(text: sources.Text, readings: list[tuple[str, ...]], pieces: fr
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--step", type=float, default=STEP, help="shift of the null windows in degrees")
-    return parser.parse_args()
+    parser.add_argument("--pieces", choices=("runs", "whole"), default="runs", help="runs of units of an item, or whole items only")
+    args = parser.parse_args()
+    global PIECES
+    PIECES = args.pieces
+    return args
 
 
 if __name__ == "__main__":
