@@ -65,3 +65,55 @@ def test_the_measures_tell_page_from_continuation():
     assert bwo.measure(bwo.tokens_b(page), rng)["z"] < 3
     assert bwo.measure(bwo.tokens_b(cont), rng)["z"] >= 3
     assert bwo.measure(bwo.tokens_a(cont), rng)["z"] < 3
+
+
+@pytest.mark.parametrize(
+    "prefix, cls, group",
+    [
+        ("", "start", None),
+        ("ch", "ee", "bench stroke"),
+        ("she", "ee", "bench stroke"),
+        ("chee", "other", "bench stroke"),
+        ("ckh", "other", "bench stroke"),
+        ("qo", "qo", "other stroke"),
+        ("cho", "other", "other stroke"),
+        ("d", "other", "other stroke"),
+        ("l", "l", "other stroke"),
+    ],
+)
+def test_prefix_classes_and_stroke_groups(prefix, cls, group):
+    assert (bwo.prefix_class(prefix), bwo.stroke_group(prefix)) == (cls, group)
+
+
+def by_prefix(preference: dict[str, float], rng: random.Random) -> list[bwo.Form]:
+    """Four prefixes (two per stroke group) on 30 pages, the bench drawn with the prefix's probability."""
+    return [
+        bwo.Form(f"p{k}", "", prefix, "k", 2, "y", int(rng.random() < preference[prefix]))
+        for k in range(30)
+        for prefix in preference
+        for _ in range(4)
+    ]
+
+
+def test_preference_plant_takes_the_preferred_form_where_the_hand_writes_it():
+    forms = by_prefix({"ch": 0.5, "qo": 0.5}, random.Random(6)) + [bwo.Form("p0", "", "qo", "k", 1, "dy", 0)]
+    out = bwo.preference_plant(forms, lambda f: f.prefix, {"ch": 1, "qo": 1}, 1.0, random.Random(7))
+    assert all(f.bench == (f.n_e == 2) for f in out)
+
+
+def test_within_group_sees_the_prefix_and_not_the_pen():
+    rng = random.Random(8)
+    pen = by_prefix({"ch": 0.8, "sh": 0.8, "qo": 0.2, "o": 0.2}, rng)
+    state = by_prefix({"ch": 0.8, "sh": 0.2, "qo": 0.8, "o": 0.2}, rng)
+    classes = bwo.fine_classes(pen)
+    assert bwo.measure(bwo.tokens_between(pen), rng)["z"] >= 3
+    for group in bwo.GROUPS:
+        assert bwo.measure(bwo.tokens_within(pen, group, classes), rng)["z"] < 3
+        assert bwo.measure(bwo.tokens_within(state, group, classes), rng)["z"] >= 3
+
+
+def test_dealt_in_cells_keeps_the_benches_of_every_cell():
+    forms = by_prefix({"ch": 0.8, "qo": 0.2}, random.Random(9))
+    out = bwo.dealt_in_cells(forms, random.Random(10))
+    for c in {bwo.cell(f) for f in forms}:
+        assert sum(f.bench for f in out if bwo.cell(f) == c) == sum(f.bench for f in forms if bwo.cell(f) == c)
