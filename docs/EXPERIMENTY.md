@@ -810,6 +810,18 @@ RemoteFox 26. 10.: lavice znamená „v tuhle chvíli jsem otočil kolo“, nebo
 
 **Soubory:** `scripts/bench_event.py`, `data/bench_event_run.txt`.
 
+### Lavice, nebo rozepsané `e` u téhož slova (I218)
+
+Po I215 (lavice = tvar běhu `e` za vysokým znakem): proč se tytéž `e` jednou kreslí jako lavice (`ckhy`) a jindy rozepíšou (`keey`)? Po stránkách (písař nebo nastavení), nebo podle pokračování (`y` / `dy`)? Slovo = (předpona, vysoký znak, počet `e`, pokračování), výskyty přes `bench_neighbours.occurrences()`; slov s oběma podobami na ≥ 2 stránkách 51 / 31 / 37 (616 / 629 / 708 výskytů). Registrace přes `box.control` před během, stroj T1(b) (I202, I216).
+
+**Výsledek: po stránkách slabě platí, pokračování podobu nevolí.** Mezislovní korelace stránky (podoba téhož slova se na stránce posouvá spolu s jinými slovy): z +4,86 / +2,46 / +3,86, kontrola prošla (plant 0,2 z 4,2; 0,4 z 15,2), síla na polovině plantu 0,2 jen 0,19. Vzájemná informace podoby se stránkou při daném slově z +2,5 / +2,3 / +2,7, kontrola neprošla. Pokračování (bez stránky v klíči): z −0,01 / +2,37 / +1,61, kontrola prošla, ne / slabé / ne.
+
+Mimo pravidlo, bez kontroly (hypotéza): podobu nejsilněji volí PŘEDPONA před znakem (z 2,4 / 15,8 / 22,1 při drženém znaku, počtu `e`, pokračování a stránce). Lavice stojí po `ee` / `sh` / `che` (89 až 100 %) a na začátku slova, rozepsané `e` po `qo` / `o` / `y` / `l` (0 až 24 % lavic; ruka 2: `qo` 5 % lavic, `ee` 96 %). Může to být tah perem (lavice navazuje na tah `ee`), ne šifra.
+
+**Meze:** pravidlo pro stránku mělo dva pokusy (MI nebo korelace), stránku nese jen korelace; písaře od nastavení test nerozliší.
+
+**Soubory:** `scripts/bench_written_out.py`, `data/bench_written_out_run.txt`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11
