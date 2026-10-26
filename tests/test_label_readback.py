@@ -79,3 +79,17 @@ def test_run_as_the_runner_launches_it_saves_and_pushes_the_finished_checkpoint(
     local = json.loads((tmp_path / "checkpoints" / f"{name}.json").read_text())
     assert local["finished"] and local["hand"] == "1" and set(local["searches"]) == {"real", "wheel:1", "wheel:2"}
     assert json.loads(store.checkpoints[name]) == local and "done" in store.statuses[name]
+
+
+def test_fros_readings_match_the_table():
+    table = Path(__file__).resolve().parents[1] / "data" / "fRos_remotefox_readings.tsv"
+    assert lr.fros_readings_of(table) == lr.FROS_READINGS
+
+
+def test_map_page_takes_his_readings_in_place_of_zl():
+    page = lr.label_pages("whole", (lr.MAP,), None)[lr.MAP]
+    written = [next(iter(line[0])) for line in page.lines]
+    flat = ["".join(w) for w in written]
+    assert page.size >= lr.MIN_LABELS
+    assert any(w.startswith("dds") for w in flat) and not any(w.startswith("dsschx") for w in flat)
+    assert any(w.startswith("darsh") or w.startswith("daresh") or w.startswith("dardesh") for w in flat) or any("dar" in w and "sh" not in w for w in flat)
