@@ -1,16 +1,24 @@
-geo_readback: run --texts plant --searches real wheel:1 wheel:2 --job geo_readback_f66r_plant_00
-geo_readback: run --texts plant --searches wheel:3 wheel:4 wheel:5 --job geo_readback_f66r_plant_01
-geo_readback: run --texts plant --searches wheel:6 wheel:7 wheel:8 --job geo_readback_f66r_plant_02
-geo_readback: run --texts plant --searches wheel:9 wheel:10 --job geo_readback_f66r_plant_03
-geo_readback: run --texts plantF5 --searches real wheel:1 wheel:2 --job geo_readback_f66r_plantF5_00
-geo_readback: run --texts plantF5 --searches wheel:3 wheel:4 wheel:5 --job geo_readback_f66r_plantF5_01
-geo_readback: run --texts plantF5 --searches wheel:6 wheel:7 wheel:8 --job geo_readback_f66r_plantF5_02
-geo_readback: run --texts plantF5 --searches wheel:9 wheel:10 --job geo_readback_f66r_plantF5_03
-geo_readback: run --texts plant2 --searches real wheel:1 wheel:2 --job geo_readback_f66r_plant2_00
-geo_readback: run --texts plant2 --searches wheel:3 wheel:4 wheel:5 --job geo_readback_f66r_plant2_01
-geo_readback: run --texts plant2 --searches wheel:6 wheel:7 wheel:8 --job geo_readback_f66r_plant2_02
-geo_readback: run --texts plant2 --searches wheel:9 wheel:10 --job geo_readback_f66r_plant2_03
-geo_readback: run --texts timm --searches real wheel:1 wheel:2 --job geo_readback_f66r_timm_00
-geo_readback: run --texts timm --searches wheel:3 wheel:4 wheel:5 --job geo_readback_f66r_timm_01
-geo_readback: run --texts timm --searches wheel:6 wheel:7 wheel:8 --job geo_readback_f66r_timm_02
-geo_readback: run --texts timm --searches wheel:9 wheel:10 --job geo_readback_f66r_timm_03
+geo_readback: run --texts plant --searches real wheel:1 --job geo_readback_f66r_plant_00
+geo_readback: run --texts plant --searches wheel:2 wheel:3 --job geo_readback_f66r_plant_01
+geo_readback: run --texts plant --searches wheel:4 wheel:5 --job geo_readback_f66r_plant_02
+geo_readback: run --texts plant --searches wheel:6 wheel:7 --job geo_readback_f66r_plant_03
+geo_readback: run --texts plant --searches wheel:8 wheel:9 --job geo_readback_f66r_plant_04
+geo_readback: run --texts plant --searches wheel:10 --job geo_readback_f66r_plant_05
+geo_readback: run --texts plantF5 --searches real wheel:1 --job geo_readback_f66r_plantF5_00
+geo_readback: run --texts plantF5 --searches wheel:2 wheel:3 --job geo_readback_f66r_plantF5_01
+geo_readback: run --texts plantF5 --searches wheel:4 wheel:5 --job geo_readback_f66r_plantF5_02
+geo_readback: run --texts plantF5 --searches wheel:6 wheel:7 --job geo_readback_f66r_plantF5_03
+geo_readback: run --texts plantF5 --searches wheel:8 wheel:9 --job geo_readback_f66r_plantF5_04
+geo_readback: run --texts plantF5 --searches wheel:10 --job geo_readback_f66r_plantF5_05
+geo_readback: run --texts plant2 --searches real wheel:1 --job geo_readback_f66r_plant2_00
+geo_readback: run --texts plant2 --searches wheel:2 wheel:3 --job geo_readback_f66r_plant2_01
+geo_readback: run --texts plant2 --searches wheel:4 wheel:5 --job geo_readback_f66r_plant2_02
+geo_readback: run --texts plant2 --searches wheel:6 wheel:7 --job geo_readback_f66r_plant2_03
+geo_readback: run --texts plant2 --searches wheel:8 wheel:9 --job geo_readback_f66r_plant2_04
+geo_readback: run --texts plant2 --searches wheel:10 --job geo_readback_f66r_plant2_05
+geo_readback: run --texts timm --searches real wheel:1 --job geo_readback_f66r_timm_00
+geo_readback: run --texts timm --searches wheel:2 wheel:3 --job geo_readback_f66r_timm_01
+geo_readback: run --texts timm --searches wheel:4 wheel:5 --job geo_readback_f66r_timm_02
+geo_readback: run --texts timm --searches wheel:6 wheel:7 --job geo_readback_f66r_timm_03
+geo_readback: run --texts timm --searches wheel:8 wheel:9 --job geo_readback_f66r_timm_04
+geo_readback: run --texts timm --searches wheel:10 --job geo_readback_f66r_timm_05

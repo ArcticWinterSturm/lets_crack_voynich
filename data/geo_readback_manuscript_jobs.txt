@@ -1,22 +1,32 @@
-geo_readback: run --texts manuscript --searches real signs:1 signs:2 --job geo_readback_f66r_manuscript_00
-geo_readback: run --texts manuscript --searches signs:3 signs:4 signs:5 --job geo_readback_f66r_manuscript_01
-geo_readback: run --texts manuscript --searches signs:6 signs:7 signs:8 --job geo_readback_f66r_manuscript_02
-geo_readback: run --texts manuscript --searches signs:9 signs:10 signs:11 --job geo_readback_f66r_manuscript_03
-geo_readback: run --texts manuscript --searches signs:12 signs:13 signs:14 --job geo_readback_f66r_manuscript_04
-geo_readback: run --texts manuscript --searches signs:15 signs:16 signs:17 --job geo_readback_f66r_manuscript_05
-geo_readback: run --texts manuscript --searches signs:18 signs:19 signs:20 --job geo_readback_f66r_manuscript_06
-geo_readback: run --texts manuscript --searches wheel:1 wheel:2 wheel:3 --job geo_readback_f66r_manuscript_07
-geo_readback: run --texts manuscript --searches wheel:4 wheel:5 wheel:6 --job geo_readback_f66r_manuscript_08
-geo_readback: run --texts manuscript --searches wheel:7 wheel:8 wheel:9 --job geo_readback_f66r_manuscript_09
-geo_readback: run --texts manuscript --searches wheel:10 wheel:11 wheel:12 --job geo_readback_f66r_manuscript_10
-geo_readback: run --texts manuscript --searches wheel:13 wheel:14 wheel:15 --job geo_readback_f66r_manuscript_11
-geo_readback: run --texts manuscript --searches wheel:16 wheel:17 wheel:18 --job geo_readback_f66r_manuscript_12
-geo_readback: run --texts manuscript --searches wheel:19 wheel:20 lines:1 --job geo_readback_f66r_manuscript_13
-geo_readback: run --texts manuscript --searches lines:2 lines:3 lines:4 --job geo_readback_f66r_manuscript_14
-geo_readback: run --texts manuscript --searches lines:5 lines:6 lines:7 --job geo_readback_f66r_manuscript_15
-geo_readback: run --texts manuscript --searches lines:8 lines:9 lines:10 --job geo_readback_f66r_manuscript_16
-geo_readback: run --texts manuscript --searches lines:11 lines:12 lines:13 --job geo_readback_f66r_manuscript_17
-geo_readback: run --texts manuscript --searches lines:14 lines:15 lines:16 --job geo_readback_f66r_manuscript_18
-geo_readback: run --texts manuscript --searches lines:17 lines:18 lines:19 --job geo_readback_f66r_manuscript_19
-geo_readback: run --texts manuscript --searches lines:20 --job geo_readback_f66r_manuscript_20
+geo_readback: run --texts manuscript --searches real signs:1 --job geo_readback_f66r_manuscript_00
+geo_readback: run --texts manuscript --searches signs:2 signs:3 --job geo_readback_f66r_manuscript_01
+geo_readback: run --texts manuscript --searches signs:4 signs:5 --job geo_readback_f66r_manuscript_02
+geo_readback: run --texts manuscript --searches signs:6 signs:7 --job geo_readback_f66r_manuscript_03
+geo_readback: run --texts manuscript --searches signs:8 signs:9 --job geo_readback_f66r_manuscript_04
+geo_readback: run --texts manuscript --searches signs:10 signs:11 --job geo_readback_f66r_manuscript_05
+geo_readback: run --texts manuscript --searches signs:12 signs:13 --job geo_readback_f66r_manuscript_06
+geo_readback: run --texts manuscript --searches signs:14 signs:15 --job geo_readback_f66r_manuscript_07
+geo_readback: run --texts manuscript --searches signs:16 signs:17 --job geo_readback_f66r_manuscript_08
+geo_readback: run --texts manuscript --searches signs:18 signs:19 --job geo_readback_f66r_manuscript_09
+geo_readback: run --texts manuscript --searches signs:20 wheel:1 --job geo_readback_f66r_manuscript_10
+geo_readback: run --texts manuscript --searches wheel:2 wheel:3 --job geo_readback_f66r_manuscript_11
+geo_readback: run --texts manuscript --searches wheel:4 wheel:5 --job geo_readback_f66r_manuscript_12
+geo_readback: run --texts manuscript --searches wheel:6 wheel:7 --job geo_readback_f66r_manuscript_13
+geo_readback: run --texts manuscript --searches wheel:8 wheel:9 --job geo_readback_f66r_manuscript_14
+geo_readback: run --texts manuscript --searches wheel:10 wheel:11 --job geo_readback_f66r_manuscript_15
+geo_readback: run --texts manuscript --searches wheel:12 wheel:13 --job geo_readback_f66r_manuscript_16
+geo_readback: run --texts manuscript --searches wheel:14 wheel:15 --job geo_readback_f66r_manuscript_17
+geo_readback: run --texts manuscript --searches wheel:16 wheel:17 --job geo_readback_f66r_manuscript_18
+geo_readback: run --texts manuscript --searches wheel:18 wheel:19 --job geo_readback_f66r_manuscript_19
+geo_readback: run --texts manuscript --searches wheel:20 lines:1 --job geo_readback_f66r_manuscript_20
+geo_readback: run --texts manuscript --searches lines:2 lines:3 --job geo_readback_f66r_manuscript_21
+geo_readback: run --texts manuscript --searches lines:4 lines:5 --job geo_readback_f66r_manuscript_22
+geo_readback: run --texts manuscript --searches lines:6 lines:7 --job geo_readback_f66r_manuscript_23
+geo_readback: run --texts manuscript --searches lines:8 lines:9 --job geo_readback_f66r_manuscript_24
+geo_readback: run --texts manuscript --searches lines:10 lines:11 --job geo_readback_f66r_manuscript_25
+geo_readback: run --texts manuscript --searches lines:12 lines:13 --job geo_readback_f66r_manuscript_26
+geo_readback: run --texts manuscript --searches lines:14 lines:15 --job geo_readback_f66r_manuscript_27
+geo_readback: run --texts manuscript --searches lines:16 lines:17 --job geo_readback_f66r_manuscript_28
+geo_readback: run --texts manuscript --searches lines:18 lines:19 --job geo_readback_f66r_manuscript_29
+geo_readback: run --texts manuscript --searches lines:20 --job geo_readback_f66r_manuscript_30
 geo_readback: beside --job geo_readback_f66r_beside

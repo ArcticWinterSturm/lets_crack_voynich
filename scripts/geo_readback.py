@@ -49,7 +49,8 @@ Measure   log2 P(page | machine) / P(page | book units): the forward algorithm o
 Languages beside, not the verdict (RemoteFox: "langdetect and look"; a general langdetect does not work on classes):
           the LANG_TOP machines with the best Latin score of every search, again under every period language of
           box.sources.corpora with Latin letters (75; same fold into the 17 classes, LANG_LETTERS letters each);
-          the best (machine, language) of the page against that of every null draw.
+          the largest gain of a language over Latin on the same machine (the raw score favours permissive
+          machines, the gain does not), the page's against every null draw's.
 Nulls     NULL_PLAN, each draw the whole search (maximum over machines): signs = the signs dealt among blocks of
           the same size; wheel = the items of rings 1, 3, 4 dealt among the slots of their ring (geometry, row and
           beaks stay); lines = the lines dealt among the line slots. f66r: all three x 20; the plants and Timm:
@@ -112,7 +113,6 @@ TOL = 1.0
 ERR = 0.04
 FOREIGN = 0.1
 FOREIGN_SECOND = 0.5
-NULLS = 20
 SD_FLOOR = 0.25
 SEED = 2610
 MAX_LETTERS = 10
@@ -164,9 +164,9 @@ RULE = control.Rule(
         "  lossy: one output stands for 1.1-2.6 letters at one beak position, more within the tolerance);\n"
         "plantF5 (as plant, F 0.5, read with F 0.1; no check, where resolution ends): its machine not first;\n"
         "timm: G inside the nulls of at least one family;\n"
-        "the letter unit with a step per letter is resolvable on f66r at F 0.1 (probe: rank 1 but for a quarter, rank\n"
-        "  2) and below resolution at F 0.5 (rank 25-30 for one place / running): if the manuscript's F were high,\n"
-        "  nothing above the nulls says nothing about those machines, they stay open ('undecided');\n"
+        "the letter unit with a step per letter is just resolvable on f66r at F 0.1 (probe: own key first, margins\n"
+        "  0.6-3.7 bits; a quarter third) and below resolution at F 0.5 (17th / 36th for one place / running key): at\n"
+        "  high F nothing above the nulls says nothing about those machines, they stay open ('undecided');\n"
         "f66r: A23 (26 Oct): in the book the sign before a line pulls only the 2nd word (weakly the 3rd), so a\n"
         "  setting for the whole line has no support in the book; on f66r it is open (below the measure). Fable\n"
         "  13:02: the signs null will not tell f66r apart (few values, the column repeats): a limit of the page.\n"
@@ -177,12 +177,12 @@ RULE = control.Rule(
         "  Below half of the words read: 'undecided', not 'no'. Mine: f66r inside the nulls."
     ),
     changes=(
-        "probes before this run, on the true machine's batch only (48 keys), plants in the manuscript's shape:\n"
-        "  F 0.1: the letter unit finds its own key with a step per letter (one place: rank 1, margin 7.5 bits;\n"
-        "  running key: 1, 19 bits; autokey by the letter: 1, 0.9 bits; one quarter: rank 2) and with no step\n"
-        "  (1, 5.3 bits); F 0.5: mostly not (one place 25, running 30, autokey 2, quarter 1, none 1).\n"
-        "  Glyph pieces read back at chance even clean (2.5 letters an output at one position, ~3x more within\n"
-        "  the tolerance). Plants were 36.6 units a word before the manuscript's shape (Fable: not its mode)."
+        "probes before this run, on the true machine's batch only (48 keys), the letter unit with half after,\n"
+        "  plants in the manuscript's shape (6.2 units a word): F 0.1: its own key first with a step per letter\n"
+        "  (one place: margin 3.7 bits; running key: 1.5; autokey by the letter: 0.6) and with no step (5.1),\n"
+        "  third with one quarter; F 0.5: first with no step, 2nd / 3rd with quarter / autokey, 17th and 36th\n"
+        "  with one place / running key. Glyph pieces read back at chance even clean (2.5 letters an output at one\n"
+        "  position, ~3x more within the tolerance). Plants were 36.6 units a word before the manuscript's shape."
     ),
 )
 
@@ -251,7 +251,7 @@ def run(args: argparse.Namespace) -> None:
     progress.finish()
     record["finished"] = True
     if args.checkpoint:
-        save(Path(args.checkpoint), record)
+        save(Path(args.checkpoint), record, push=args.job is not None)
 
 
 def merge(args: argparse.Namespace) -> None:
@@ -285,16 +285,17 @@ def merge(args: argparse.Namespace) -> None:
     print(run_box.report())
 
 
-def save(path: Path, record: dict) -> None:
-    """The finished record onto the disk and into the store (as solver_kolo.save)."""
-    import lamac
-
+def save(path: Path, record: dict, push: bool) -> None:
+    """The finished record onto the disk, and into the store when it runs as a pool job (as solver_kolo.save)."""
     data = json.dumps(record).encode()
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
     tmp.write_bytes(data)
     tmp.replace(path)
-    lamac.push_checkpoint_bytes(path.stem, data, force=True)
+    if push:
+        import lamac
+
+        lamac.push_checkpoint_bytes(path.stem, data, force=True)
 
 
 def encode(values: np.ndarray) -> str:
@@ -337,7 +338,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("mode", choices=("check", "run", "merge", "beside", "jobs"))
     p.add_argument("files", nargs="*", help="merge: the checkpoints of the pieces")
     p.add_argument("--searches", nargs="+", default=["real"], help="run: real, signs:K, wheel:K, lines:K")
-    p.add_argument("--per-job", type=int, default=3, help="jobs: searches a job")
+    p.add_argument("--per-job", type=int, default=2, help="jobs: searches a job")
     p.add_argument("--out-manuscript", default="geo_readback_manuscript_jobs.txt")
     p.add_argument("--checkpoint", default=None)
     p.add_argument("--texts", nargs="+", default=list(TEXTS), choices=TEXTS)
@@ -386,7 +387,8 @@ class Machine:
 
     def describe(self) -> str:
         b, m = self.batch, self.member
-        return f"{b.unit} {b.shape} {b.piece} step {b.step} | {m.setting} {m.rule} lone {m.lone} {m.discs} {'cw' if m.direction == 1 else 'ccw'}"
+        step = f"{b.step} (agent)" if b.step in AGENT_STEPS else b.step
+        return f"{b.unit} {b.shape} {b.piece} step {step} | {m.setting} {m.rule} lone {m.lone} {m.discs} {'cw' if m.direction == 1 else 'ccw'}"
 
 
 BATCHES = tuple(Batch(*values) for values in itertools.product(UNITS_IN, SHAPES, PIECES, STEPS))
@@ -1539,17 +1541,18 @@ def moved_best(value: np.ndarray, step: str, sense: int, table: WheelTable) -> t
 
 def languages_report(found: dict) -> str:
     """
-    Every language of box.sources.corpora: per search the best (machine, language) among the LANG_TOP machines with
-    the best Latin score; the real search's value against every null family's (a listing, not the verdict).
+    Every language of box.sources.corpora: per search, among the LANG_TOP machines with the best Latin score, the
+    largest gain of the best language over Latin on the same machine (the raw score favours permissive machines,
+    the gain does not); the real search's against every null family's (a listing, not the verdict).
     """
     def best(result: SearchResult) -> list:
-        return max(result.languages, key=lambda row: row[2]) if result.languages else [0, "-", float("nan"), float("nan")]
+        return max(result.languages, key=lambda row: row[2] - row[3]) if result.languages else [0, "-", float("nan"), float("nan")]
 
     real = best(found["real"])
-    lines = [f"  languages (best of {LANG_TOP} machines x every language): real {real[1]} {real[2]:.1f} (Latin {real[3]:.1f}) on {MACHINES[real[0]].describe()}"]
+    lines = [f"  languages (gain of the best language over Latin, best of {LANG_TOP} machines): real {real[1]} {real[2] - real[3]:+.1f} bits on {MACHINES[real[0]].describe()}"]
     for family in [f for f in FAMILIES if found.get(f)]:
-        values = [best(r)[2] for r in found[family]]
-        lines.append(f"    {family}: real above {sum(v < real[2] for v in values)} of {len(values)} draws; their best {max(values):.1f} ({best(found[family][int(np.argmax(values))])[1]})")
+        values = [best(r)[2] - best(r)[3] for r in found[family]]
+        lines.append(f"    {family}: real above {sum(v < real[2] - real[3] for v in values)} of {len(values)} draws; their largest gain {max(values):+.1f} ({best(found[family][int(np.argmax(values))])[1]})")
     return "\n".join(lines)
 
 
