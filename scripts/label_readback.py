@@ -133,7 +133,7 @@ def run(args: argparse.Namespace) -> None:
     progress.finish()
     record["finished"] = True
     if args.checkpoint:
-        gr.save(Path(args.checkpoint), record)
+        gr.save(Path(args.checkpoint), record, push=args.job is not None)
 
 
 def jobs(args: argparse.Namespace) -> None:

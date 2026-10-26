@@ -1,5 +1,8 @@
+import sys
+import json
 import shlex
 import pytest
+import lamac
 import lamac_queue
 import label_readback as lr
 from pathlib import Path
@@ -36,3 +39,43 @@ def test_label_pages_are_lines_of_one_word_with_the_first_glyph_as_the_sign():
     assert page.blocks == [[k, k] for k in range(40)] and len(page.row_sign) == 40
     whole = lr.label_pages("whole", ("2",), 40)["2"]
     assert any(len(lr.gr.Page.canonical(a)) > len(lr.gr.Page.canonical(b)) for a, b in zip(whole.words, page.words))
+
+
+class Store:
+    host = "test"
+
+    def __init__(self) -> None:
+        self.checkpoints: dict[str, bytes] = {}
+        self.statuses: dict[str, str] = {}
+
+    def inflight_record(self, job: str) -> None:
+        return None
+
+    def checkpoint_finished(self, job: str) -> bool:
+        return False
+
+    def put_checkpoint_bytes(self, job: str, data: bytes) -> None:
+        self.checkpoints[job] = data
+
+    def put_status(self, job: str, text: str) -> None:
+        self.statuses[job] = text
+
+
+@pytest.mark.integration
+def test_run_as_the_runner_launches_it_saves_and_pushes_the_finished_checkpoint(tmp_path, monkeypatch):
+    """26 Oct 2026: the hand 1 pieces fell into the DLQ on save() without push; the run path had not been tried."""
+    line = (Path(__file__).resolve().parents[1] / "data" / "label_readback_jobs.txt").read_text().splitlines()[0]
+    job = shlex.split(line)
+    name = lamac_queue.job_name(job)
+    store = Store()
+    monkeypatch.setattr(lamac, "remote_store", lambda: store)
+    monkeypatch.setattr(lr.gr, "BATCHES", lr.gr.BATCHES[:1])
+    monkeypatch.setattr(lr.gr, "MACHINES", lr.gr.MACHINES[: len(lr.gr.MEMBERS)])
+    for constant, value in (("LANG_LETTERS", 2000), ("LANG_MIN_LETTERS", 2000), ("LANG_CHARACTERS", 20_000), ("LANG_TOP", 2)):
+        monkeypatch.setattr(lr.gr, constant, value)
+    monkeypatch.setattr(sys, "argv", ["label_readback.py", *job[1:], "--checkpoint", f"checkpoints/{name}.json"])
+    monkeypatch.chdir(tmp_path)
+    lr.main()
+    local = json.loads((tmp_path / "checkpoints" / f"{name}.json").read_text())
+    assert local["finished"] and local["hand"] == "1" and set(local["searches"]) == {"real", "wheel:1", "wheel:2"}
+    assert json.loads(store.checkpoints[name]) == local and "done" in store.statuses[name]
