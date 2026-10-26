@@ -25,7 +25,8 @@ DLQ    `voynich_lamac_dlq`: a job that died on a traceback goes here as JSON (jo
        code, tail of its .err) and leaves the main queue, so a bug does not loop through the machines; the
        assistant reads it with `lamac_api.py dlq` now and then, fixes the cause and `dlq-retry <receipt>` sends
        the job back into the queue.
-Store  `voynich/inflight/<job>` = {"receipt", "host", "pid", "started"} while a job runs somewhere;
+Store  `voynich/inflight/<job>` = {"receipt", "host", "pid", "started", "line", "topic"} while a job runs somewhere
+       (line and topic for the runner that adopts it after a re-exec; records of runners before 26 Oct 2026 lack them);
        `voynich/heartbeat/<job>` = time, with a TTL, refreshed by the runner every round;
        `voynich/status/<job>` = {"host", "time", "text"}: the job's status file, TTL a day, so the overview
        reads it without a synced folder or ssh;
@@ -1087,8 +1088,8 @@ class Api:
         value = self.kv_get(f"voynich/inflight/{job}")
         return value if isinstance(value, dict) else None
 
-    def mark_inflight(self, job: str, receipt: str, pid: int, started: str) -> None:
-        self.kv_put(f"voynich/inflight/{job}", {"receipt": receipt, "host": self.host, "pid": pid, "started": started})
+    def mark_inflight(self, job: str, receipt: str, pid: int, started: str, line: str, topic: str) -> None:
+        self.kv_put(f"voynich/inflight/{job}", {"receipt": receipt, "host": self.host, "pid": pid, "started": started, "line": line, "topic": topic})
         self.beat(job)
 
     def priority(self) -> dict:
@@ -1215,7 +1216,7 @@ class Api:
         return {job: float(value) for job, value in self.kv_values_by_name("voynich/heartbeat/").items()}
 
     def inflight(self) -> dict[str, dict]:
-        """Jobs some runner holds: {job: {"receipt", "host", "pid", "started"}}."""
+        """Jobs some runner holds: {job: {"receipt", "host", "pid", "started", "line", "topic"}}."""
         return {job: info for job, info in self.kv_values_by_name("voynich/inflight/").items() if isinstance(info, dict) and "receipt" in info}
 
     def clear_inflight(self, job: str) -> None:

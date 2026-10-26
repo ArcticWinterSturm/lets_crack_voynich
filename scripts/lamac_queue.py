@@ -465,7 +465,11 @@ class Runner:
     def adopt_running(self) -> None:
         """Every job the store says this machine holds: alive, it is watched on; ended meanwhile (a child that
         ended while the runner was being re-executed, left a zombie), it is reaped now and settled in the first
-        round, so its message and its slot are not stuck for the reaper's quarter of an hour."""
+        round, so its message and its slot are not stuck for the reaper's quarter of an hour. Its line and topic
+        come from the in-flight record: until 26 Oct 2026 an adopted job had neither, ran as `cpu` and yielded to
+        the first job of `test` (label_readback_4_plant_00 on rpi5-8, killed without a checkpoint), and its result
+        went out with an empty line. A record of a runner before that has neither; the topic is then guessed
+        from the name."""
         self.held = self.api.inflight()
         self.swept_at = time.time()
         slow = tuple(self.api.priority().get("pomalu", []))
@@ -474,7 +478,8 @@ class Runner:
                 continue
             proc = Adopted(int(info["pid"]), name, self.is_finished)
             ended = proc.poll()
-            self.running[name] = Running(Job([]), proc, info["receipt"], topic_of_name(name, slow))
+            job = parsed_job(info.get("line", "")) or Job([])
+            self.running[name] = Running(job, proc, info["receipt"], info.get("topic") or topic_of_name(name, slow))
             log(f"{name}: running here from before (PID {info['pid']}), watching it" if ended is None else f"{name}: ended here meanwhile (PID {info['pid']}, code {ended}), settling it")
         stop_orphans({r.proc.pid for r in self.running.values()}, "runner start", self.kill or os.kill, self.processes or breaker_processes)
 
@@ -1162,7 +1167,7 @@ class Runner:
                 else:
                     proc = (self.launch or launch)(job, self.python)
                 self.running[job.name] = Running(job, proc, receipt, taken_topic)
-                self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"))
+                self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"), line, taken_topic)
                 unsettled = None
                 busy += 1
                 self.noted.discard("memory")
@@ -1471,7 +1476,7 @@ def check_hashes(found: dict[str, str], wanted: dict[str, str], where: str) -> N
 
 
 def topic_of_name(name: str, slow: tuple[str, ...]) -> str:
-    """The topic a job's message sits in, from its name (a job adopted after a restart has no line kept): sieve
+    """The topic a job's message sits in, from its name (a job adopted from an in-flight record without one): sieve
     shards `sito`, brute-force shards `hruba` or `hruba_<tag>`, the slow families `pomalu`, the rest `cpu`."""
     if name.startswith("sito_"):
         return "sito"

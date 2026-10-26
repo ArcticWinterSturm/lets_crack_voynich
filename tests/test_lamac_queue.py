@@ -3,6 +3,7 @@ import sys
 import gzip
 import json
 import time
+import shlex
 import subprocess
 import http.client
 import urllib.error
@@ -87,8 +88,8 @@ class FakeApi:
         self.visible.append((receipt, line, t))
         return True
 
-    def mark_inflight(self, job, receipt, pid, started):
-        self.kv[f"voynich/inflight/{job}"] = {"receipt": receipt, "host": self.host, "pid": pid, "started": started}
+    def mark_inflight(self, job, receipt, pid, started, line="", topic=""):
+        self.kv[f"voynich/inflight/{job}"] = {"receipt": receipt, "host": self.host, "pid": pid, "started": started, "line": line, "topic": topic}
         self.beat(job)
 
     def beat(self, job):
@@ -662,6 +663,38 @@ def test_adopt_settles_a_job_that_ended_meanwhile(monkeypatch):
     assert "states64_ofr" in r.running
     r.settle_ended()
     assert r.running == {} and [l for _, l, _ in api.visible] == [line] and "voynich/inflight/states64_ofr" not in api.kv
+
+
+def test_a_job_of_test_adopted_after_a_re_exec_keeps_its_topic_and_its_line(data_dir, monkeypatch):
+    """26 Oct 2026: the runner re-executed on a deploy adopted label_readback_4_plant_00 as Job([]) under `cpu`; the
+    first job of `test` made it yield (killed without a checkpoint) and a finished one went out with an empty line."""
+    line = "label_readback: run --hands 4 --texts plant --body rest --searches real wheel:1 wheel:2 --job label_readback_4_plant_00"
+    name = "label_readback_4_plant_00"
+    api = FakeApi(prio={"topics": ["test", "cpu", "pomalu"], "pomalu": []})
+    api.visible.append(("t0", line, "test"))
+    before, procs = runner(api, slots=1)
+    before.round()
+    assert [j.name for j, _ in procs] == [name]
+    alive = {str(procs[0][1].pid)}
+
+    def not_our_child(pid, flags):
+        raise ChildProcessError
+
+    monkeypatch.setattr(queue.os, "waitpid", not_our_child)
+    monkeypatch.setattr(queue.lamac, "pid_alive", lambda pid: pid in alive)
+    after, launched = runner(api, slots=1)
+    sent = []
+    after.kill = lambda pid, sig: sent.append((pid, sig))
+    after.processes = lambda: {}
+    after.adopt_running()
+    assert after.running[name].topic == "test" and after.running[name].job.args == shlex.split(line)
+    api.visible.append(("t1", line.replace("plant_00", "plant_01"), "test"))
+    after.round()
+    assert sent == [] and not after.running[name].stopping and launched == [] and [r for r, _, _ in api.visible] == ["t1"]
+    api.checkpoints[name] = {"finished": True}
+    alive.clear()
+    after.round()
+    assert api.acked == ["t0"] and api.results[0]["name"] == name and api.results[0]["line"] == line
 
 
 def test_inflight_is_read_once_per_reap_interval(tmp_path, monkeypatch):
@@ -1397,11 +1430,12 @@ def test_a_short_job_beats_at_launch_and_its_beat_goes_when_it_ends(data_dir):
 
 def test_the_in_flight_record_carries_the_first_heartbeat(monkeypatch):
     puts = []
-    monkeypatch.setattr(lamac_api.Api, "kv_put", lambda self, key, value, ttl=None: puts.append(key))
+    monkeypatch.setattr(lamac_api.Api, "kv_put", lambda self, key, value, ttl=None: puts.append((key, value)))
     api = Recorded({})
     object.__setattr__(api, "host", "here")
-    api.mark_inflight("j", "r", 1, "t")
-    assert puts == ["voynich/inflight/j", "voynich/heartbeat/j"]
+    api.mark_inflight("j", "r", 1, "t", "jadro: --unit letter --lang ofr", "test")
+    assert [key for key, _ in puts] == ["voynich/inflight/j", "voynich/heartbeat/j"]
+    assert puts[0][1]["line"] == "jadro: --unit letter --lang ofr" and puts[0][1]["topic"] == "test"
 
 
 class Execed(BaseException):
