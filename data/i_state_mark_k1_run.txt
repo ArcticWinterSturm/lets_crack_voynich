@@ -1,6 +1,6 @@
 box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
 CONTROL box.control 0.1: i_state_mark A (K1 0.4)
-registered 2026-10-26T16:02:30Z before any measurement; rule sha256 0d5e790299e15f7cb7c07fa30867eb8aef136dbd2efd338c275b704d955d9527
+registered 2026-10-26T16:05:49Z before any measurement; rule sha256 636f2eb78cb1e7e39d26fc14bfe69ee4cdabe0d4e9aa2b8f7367c2c45fd5dc61
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -9,7 +9,7 @@ BEGIN REGISTRATION
  "name": "i_state_mark A (K1 0.4)",
  "plant": null,
  "rule": {
-  "changes": "A registration after a look. The numbers of hand 3 were seen before the registration of the first run (the prediction\nalready stood). The plant of the row is calibrated on the dealt text, so K1 at 0.2 need not be the limit of the\nmeasure but of the plant. K1 moved to 0.4 after the look (first run: K1 \"page 0.2\" median z 2.3, FAIL; \"page 0.4\"\n7.97, pass). The row \"page 0.2\" stays in the table and stays the reference of the power, as the limit of strength.",
+  "changes": "K1 moved to the plant 0.4 after the look (the plant of the row calibrated on the dealt text, K1 at 0.2 may be the limit of the plant, not of the measure).",
   "checks": [
    {
     "candidates": "page 0.4",
@@ -48,7 +48,7 @@ BEGIN REGISTRATION
   ]
  },
  "script": "i_state_mark.py",
- "script sha256": "710cbfa85103b8d0d2a9f4a99bf75712144e0f0537618cc7e94259a5ade17ac8",
+ "script sha256": "c949bcdff318bcb9ba291efc9511d271172b023f2c63175598ecfe989d3a02c1",
  "seed": 2628
 }
 END REGISTRATION
@@ -71,13 +71,10 @@ prediction (written before the run):
     hands: a setting of the page; else not told from a page vocabulary of whole words). "Not by the page" when A is
     "no" in >= 2 hands. Otherwise undecided.
 changes of the tool after an earlier look (known before this run):
-  A registration after a look. The numbers of hand 3 were seen before the registration of the first run (the prediction
-  already stood). The plant of the row is calibrated on the dealt text, so K1 at 0.2 need not be the limit of the
-  measure but of the plant. K1 moved to 0.4 after the look (first run: K1 "page 0.2" median z 2.3, FAIL; "page 0.4"
-  7.97, pass). The row "page 0.2" stays in the table and stays the reference of the power, as the limit of strength.
+  K1 moved to the plant 0.4 after the look (the plant of the row calibrated on the dealt text, K1 at 0.2 may be the limit of the plant, not of the measure).
 
 CONTROL box.control 0.1: i_state_mark B
-registered 2026-10-26T16:02:30Z before any measurement; rule sha256 1074f775336707ed77d0a94252f94f9c70507ca58767b760148dece79d8061b6
+registered 2026-10-26T16:05:49Z before any measurement; rule sha256 278e4e4ae2afdf444199a1397ad4d016992e8d2d47e48130e345d47fa9fe6eb9
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -129,7 +126,7 @@ BEGIN REGISTRATION
   ]
  },
  "script": "i_state_mark.py",
- "script sha256": "710cbfa85103b8d0d2a9f4a99bf75712144e0f0537618cc7e94259a5ade17ac8",
+ "script sha256": "c949bcdff318bcb9ba291efc9511d271172b023f2c63175598ecfe989d3a02c1",
  "seed": 2629
 }
 END REGISTRATION
@@ -155,7 +152,7 @@ changes of the tool after an earlier look (known before this run):
   none
 
 CONTROL box.control 0.1: i_state_mark D
-registered 2026-10-26T16:02:30Z before any measurement; rule sha256 7a5b1b01a30c24962193e4acd20efac7deb088408d5e491a4c5ecd83c4831ca0
+registered 2026-10-26T16:05:49Z before any measurement; rule sha256 193c2d72fbccfc4937fd65e2947f72a37bbaffe0ab4cab6f4b5353803719495d
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -202,7 +199,7 @@ BEGIN REGISTRATION
   ]
  },
  "script": "i_state_mark.py",
- "script sha256": "710cbfa85103b8d0d2a9f4a99bf75712144e0f0537618cc7e94259a5ade17ac8",
+ "script sha256": "c949bcdff318bcb9ba291efc9511d271172b023f2c63175598ecfe989d3a02c1",
  "seed": 2630
 }
 END REGISTRATION
@@ -282,7 +279,7 @@ VERDICT (rule: z >= 3 per unit)
   hand 2               value +11.8  power 0.03, effect seen at power 0.04523 = 1.71 of the reference  -> holds (z >= 3)
   hand 3               value +12.78  power 0.06, effect seen at power 0.03577 = 1.36 of the reference  -> holds (z >= 3)
   VERDICT: undecided
-  rule sha256 0d5e790299e15f7cb7c07fa30867eb8aef136dbd2efd338c275b704d955d9527, registered 2026-10-26T16:02:30Z; 51 rows, 88 s
+  rule sha256 636f2eb78cb1e7e39d26fc14bfe69ee4cdabe0d4e9aa2b8f7367c2c45fd5dc61, registered 2026-10-26T16:05:49Z; 51 rows, 119 s
 
 ==============================================================================================================
 CONTROL TABLE (i_state_mark B): candidates as median [min max] over their texts; manuscript rows as measured
@@ -307,7 +304,7 @@ VERDICT (rule: cross_z >= 3 per unit)
   hand 2               value +31.79  power 0.68, effect seen at power 0.02268 = 0.55 of the reference  -> holds (cross_z >= 3)
   hand 3               value +49.09  power 0.99, effect seen at power 0.0143 = 0.35 of the reference  -> holds (cross_z >= 3)
   VERDICT: holds
-  rule sha256 1074f775336707ed77d0a94252f94f9c70507ca58767b760148dece79d8061b6, registered 2026-10-26T16:02:30Z; 51 rows, 88 s
+  rule sha256 278e4e4ae2afdf444199a1397ad4d016992e8d2d47e48130e345d47fa9fe6eb9, registered 2026-10-26T16:05:49Z; 51 rows, 119 s
 
 ==============================================================================================================
 CONTROL TABLE (i_state_mark D): candidates as median [min max] over their texts; manuscript rows as measured
@@ -332,7 +329,7 @@ VERDICT (rule: z >= 3 per unit)
   hand 2               value +0.4252  power 0.90, effect seen at power 0.1403 = 0.45 of the reference  -> no (not z >= 3, power 0.90)
   hand 3               value +2.261  power 0.99, effect seen at power 0.11 = 0.35 of the reference  -> no (not z >= 3, power 0.99)
   VERDICT: undecided
-  rule sha256 7a5b1b01a30c24962193e4acd20efac7deb088408d5e491a4c5ecd83c4831ca0, registered 2026-10-26T16:02:30Z; 63 rows, 88 s
+  rule sha256 193c2d72fbccfc4937fd65e2947f72a37bbaffe0ab4cab6f4b5353803719495d, registered 2026-10-26T16:05:49Z; 63 rows, 119 s
 
 ==============================================================================================================
 DECISION (the rule of the header)

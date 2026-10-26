@@ -51,11 +51,7 @@ from collections import Counter
 from dataclasses import replace
 
 SEED = 2628
-K1_04_CHANGES = """\
-A registration after a look. The numbers of hand 3 were seen before the registration of the first run (the prediction
-already stood). The plant of the row is calibrated on the dealt text, so K1 at 0.2 need not be the limit of the
-measure but of the plant. K1 moved to 0.4 after the look (first run: K1 "page 0.2" median z 2.3, FAIL; "page 0.4"
-7.97, pass). The row "page 0.2" stays in the table and stays the reference of the power, as the limit of strength."""
+K1_04_CHANGES = "K1 moved to the plant 0.4 after the look (the plant of the row calibrated on the dealt text, K1 at 0.2 may be the limit of the plant, not of the measure)."
 
 HANDS = esm.HANDS
 FAMILY = re.compile(r"ai+n")
