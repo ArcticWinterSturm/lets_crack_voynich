@@ -1,0 +1,1208 @@
+lamac_ramstav.py --reading remotefox --variant shift on the manuscript, local x86_64, 25 and 26 Oct 2026; every run its own process, the full outputs below the table
+verdict = MixtureScore (a word a letter of the language or a foreign piece of the book), gain = nulls - text in bits per core; above the null = gain > max(0.05, 3 x spread) and the read stream not degenerate
+bound: the control of shift (latin, hands 2+3, order row) reads up to 60 % filler words (0.5 and 0.6 pass, 0.7 and 0.85 fail); plant50 passes in 8 of 9 languages (oldczech fails); order ring3, lattice and 2 homophones fail plant50: their manuscript rows say nothing
+prediction of the review (voynich-24): no (the start of the word and its core are nearly bound across the book, a key turned per frame class would mix it); for the 18 runs of hands 2+3 and of the five pages together in nine languages and for f66r alone it was written after the run, before the numbers were read; the other runs printed it beforehand
+the runs started from 00:36 on (hands 1, 2, 3 alone and the plant50 checks in eight languages) ran on the code with the branch `fixed` added (cap1 in this frame), which changes nothing for shift
+
+| run | words read | text | null | spread | gain | read stream | prediction beforehand |
+|---|---|---|---|---|---|---|---|
+| ms_f49v_row_latin | 68 | 3.544 (F 0.65) | 3.378 | 0.306 | -0.166 | degenerate | yes |
+| ms_f58r_row_latin | 244 | 3.526 (F 0.85) | 3.535 | 0.029 | +0.009 | degenerate | yes |
+| ms_f66r_row_latin | 193 | 3.939 (F 0.65) | 3.928 | 0.089 | -0.011 | - | after the run, before the numbers were read |
+| ms_f85r1_row_latin | 216 | 3.968 (F 0.50) | 4.132 | 0.056 | +0.164 | - | yes |
+| ms_f85r2_row_latin | 52 | 3.259 (F 0.05) | 3.272 | 0.126 | +0.013 | - | yes |
+| ms_h1_row_latin | 6292 | 3.797 (F 0.95) | 3.798 | 0.003 | +0.001 | degenerate | yes |
+| ms_h23_lattice_latin | 16530 | 4.064 (F 0.95) | 4.068 | 0.007 | +0.004 | degenerate | yes |
+| ms_h23_ring3_latin | 14935 | 3.835 (F 0.90) | 3.844 | 0.004 | +0.008 | degenerate | yes |
+| ms_h23_row_castilian | 14935 | 3.842 (F 0.95) | 3.844 | 0.016 | +0.002 | degenerate | after the run, before the numbers were read |
+| ms_h23_row_enhg | 14935 | 3.844 (F 0.95) | 3.836 | 0.011 | -0.008 | degenerate | after the run, before the numbers were read |
+| ms_h23_row_frm | 14935 | 3.845 (F 0.95) | 3.846 | 0.007 | +0.001 | degenerate | after the run, before the numbers were read |
+| ms_h23_row_h2_latin | 14935 | 3.720 (F 0.65) | 3.705 | 0.015 | -0.015 | degenerate | yes |
+| ms_h23_row_italianmed | 14935 | 3.846 (F 0.95) | 3.854 | 0.005 | +0.008 | degenerate | after the run, before the numbers were read |
+| ms_h23_row_latin | 14935 | 3.840 (F 0.90) | 3.841 | 0.011 | +0.001 | degenerate | after the run, before the numbers were read |
+| ms_h23_row_me | 14993 | 3.869 (F 0.95) | 3.866 | 0.014 | -0.003 | degenerate | after the run, before the numbers were read |
+| ms_h23_row_mhg | 14876 | 3.808 (F 0.90) | 3.805 | 0.028 | -0.003 | degenerate | after the run, before the numbers were read |
+| ms_h23_row_occitan | 14935 | 3.845 (F 0.95) | 3.844 | 0.011 | -0.002 | degenerate | after the run, before the numbers were read |
+| ms_h23_row_oldczech | 14643 | 3.738 (F 0.95) | 3.738 | 0.004 | -0.001 | degenerate | after the run, before the numbers were read |
+| ms_h2_row_latin | 6939 | 3.799 (F 0.90) | 3.797 | 0.013 | -0.002 | degenerate | yes |
+| ms_h3_row_latin | 8033 | 3.849 (F 0.85) | 3.856 | 0.024 | +0.007 | degenerate | yes |
+| ms_pages_row_castilian | 744 | 3.945 (F 0.90) | 3.938 | 0.034 | -0.007 | degenerate | after the run, before the numbers were read |
+| ms_pages_row_enhg | 744 | 3.922 (F 0.75) | 3.940 | 0.025 | +0.018 | degenerate | after the run, before the numbers were read |
+| ms_pages_row_frm | 744 | 3.943 (F 0.85) | 3.947 | 0.023 | +0.004 | degenerate | after the run, before the numbers were read |
+| ms_pages_row_italianmed | 744 | 3.952 (F 0.90) | 3.951 | 0.042 | -0.001 | degenerate | after the run, before the numbers were read |
+| ms_pages_row_latin | 744 | 3.926 (F 0.85) | 3.949 | 0.016 | +0.024 | degenerate | after the run, before the numbers were read |
+| ms_pages_row_me | 749 | 3.988 (F 0.95) | 3.986 | 0.016 | -0.002 | degenerate | after the run, before the numbers were read |
+| ms_pages_row_mhg | 739 | 3.861 (F 0.65) | 3.911 | 0.019 | +0.049 | degenerate | after the run, before the numbers were read |
+| ms_pages_row_occitan | 744 | 3.930 (F 0.85) | 3.942 | 0.020 | +0.012 | degenerate | after the run, before the numbers were read |
+| ms_pages_row_oldczech | 721 | 3.787 (F 0.85) | 3.804 | 0.015 | +0.018 | degenerate | after the run, before the numbers were read |
+
+######## ms_f49v_row_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f49v (remotefox reading): 13 lines, 86 words, 22 core types, empty core 20.9%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 21 cores ordered by the sign's place on the row of seventeen, 21 turns): k:5 ke:3 kee:8 keee:2 ksee:1 keeet:1 keeok:2 eek:1 eeek:1 fee:1 peee:1 t:1 tee:7 teee:1 teeoteee:1 eetee:1 eeetee:2 ee:20 eee:6 eeee:1 see:2
+   frame classes (9, words with a core of a cell): -:36 eeo:15 qo:5 o:4 d:4 r:2 oeeo:1 eeeo:1 ·:0
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   prediction of the review (voynich-24, written before the numbers): no. Across the book the start of the word and its core are nearly bound (units1 0.433 against 0.49 of a fixed rule; machines whose alphabet turns with the state mix it to about 0.19), and a key turned per frame class would mix it too; a gain here is a surprise to be checked, not a hit
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      21 cells (cover 100% of the words with a core), 9 classes, 68 words | breaker's bits: text 3.487 | null 3.442 (3.567 3.323 3.546 3.333; spread 0.245) | gain -0.044 | lexicon 0.15, nulls 0.00 to 0.29
+   verdict score (letter or foreign piece): text 3.544 (F 0.65) | null 3.378 (3.545 3.239 3.417 3.312; spread 0.306; F 0.65 0.20 0.35 0.05) | gain -0.166
+   read stream: 40 letters, entropy 0.00 (held-out text of that length 0.00; nulls 0.00 to 3.20) DEGENERATE | mortes
+   key (cell -> letter): k->g ke->_ kee->m keee->q ksee->d keeet->_ keeok->s eek->n eeek->l fee->o peee->b t->_ tee->t teee->_ teeoteee->a eetee->u eeetee->e ee->_ eee->i eeee->_ see->r
+   shifts (to the largest class): ·:17 -:0 eeo:6 qo:5 o:15 d:0 r:2 oeeo:17 eeeo:20
+   read stream, text:
+      oeeo|kee|y |keee|y daiin|∅| dain|∅| eeo|k|am
+      -> squ
+      qo|ke|ol eeo|kee|ody o|t|ol |kee|os |ee|ol daiin|∅|
+      -> m
+      |fee|oeeor |see|ol |tee|ol o|peee|odal d|ee|sy eeo|tee|y
+      -> ortes
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |tee|ol o|keeok|ol
+      -> tt
+      lines 1 to 12 read: squ / m / ortes / tt / ai / nibis / erise / d / isq / ue / lumu / liu
+   read stream, null 0:
+      oeeo|kee|y |eee|y daiin|∅| dain|∅| eeo|keeok|am
+      -> esp
+      qo|teee|ol eeo|kee|ody o|t|ol |ee|os |ee|ol daiin|∅|
+      -> o
+      |ee|oeeor |ee|ol |eee|ol o|tee|odal d|ee|sy eeo|tee|y
+      -> sse
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |kee|ol o|keeok|ol
+      -> di
+      lines 1 to 12 read: esp / o / sse / di / cat / osuse / tsint / al / lend / ust / su / namb
+
+manuscript: within the null: verdict gain -0.166, spread 0.306
+
+done in 18 s
+
+######## ms_f58r_row_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f58r (remotefox reading): 41 lines, 377 words, 51 core types, empty core 28.1%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:47 ke:7 kee:6 keee:1 ek:2 eeek:2 f:2 p:5 fee:3 pee:4 t:47 te:11 tee:7 teee:2 tsee:2 ee:43 eee:18 eeee:2 see:18 seee:7 seeee:3 seeok:4 seeofee:1
+   frame classes (17, words with a core of a cell): -:99 o:50 y:22 qo:24 eeo:9 d:8 ol:7 eeol:4 dal:4 al:3 oleeo:2 eealol:1 ols:1 eeeo:1 eeal:1 od:1 ·:7
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   prediction of the review (voynich-24, written before the numbers): no. Across the book the start of the word and its core are nearly bound (units1 0.433 against 0.49 of a fixed rule; machines whose alphabet turns with the state mix it to about 0.19), and a key turned per frame class would mix it too; a gain here is a surprise to be checked, not a hit
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 90% of the words with a core), 17 classes, 244 words | breaker's bits: text 3.641 | null 3.680 (3.643 3.672 3.711 3.693; spread 0.068) | gain +0.039 | lexicon 0.13, nulls 0.07 to 0.13
+   verdict score (letter or foreign piece): text 3.526 (F 0.85) | null 3.535 (3.534 3.523 3.529 3.552; spread 0.029; F 0.85 0.85 0.85 0.95) | gain +0.009
+   read stream: 206 letters, entropy 3.06 (held-out text of that length 3.75; nulls 3.08 to 3.34) DEGENERATE | liiii medii sssui setis aurium
+   key (cell -> letter): k->_ ke->t kee->n keee->_ ek->p eeek->a f->f p->c fee->u pee->_ t->_ te->_ tee->q teee->b tsee->r ee->s eee->e eeee->m see->i seee->_ seeee->d seeok->o seeofee->l
+   shifts (to the largest class): ·:15 -:0 o:15 y:18 qo:8 eeo:5 d:0 ol:0 eeol:7 dal:0 al:21 oleeo:13 eealol:5 ols:0 eeeo:3 eeal:8 od:7
+   read stream, text:
+      |k|or eeol|f|y |seeofee|y o|t|oraleey eeo|fee|ol |see|oly o|t|aly dal|∅| m|∅|
+      -> lliii
+      d|see|odal or|∅| |kee|y ol|eee|ar |ee|ar |t|al y|t|al y|t|ar oleeo|k|al
+      -> inesss
+      y|keee|od dalaldam|∅| y|t|am eeo|t|y o|tee|y o|t|aly |seeot|y s|∅|
+      -> usadi
+      d|see|or |see|olar aiin|∅| |see|alom |see|aly dal|ee|y o|te|om dal|∅|
+      -> iiiis
+      lines 1 to 12 read: lliii / inesss / usadi / iiiis / siissss / isisc / iiseq / sse / imed / iiies / tsspi / isisui
+   read stream, null 0:
+      |t|or eeol|kee|y |ee|y o|f|oraleey eeo|fee|ol |seee|oly o|k|aly dal|∅| m|∅|
+      -> lligne
+      d|see|odal or|∅| |ee|y ol|eee|ar |seee|ar |eek|al y|k|al y|kee|ar oleeo|k|al
+      -> iuncr
+      y|t|od dalaldam|∅| y|te|am eeo|t|y o|t|y o|t|aly |ee|y s|∅|
+      -> iussi
+      d|ee|or |eeee|olar aiin|∅| |seeok|alom |eetee|aly dal|ee|y o|te|om dal|∅|
+      -> un
+      lines 1 to 12 read: lligne / iuncr / iussi / un / tatui / eissuis / iinmi / lissunu / iii / quiiiie / ribis / sosisi
+
+manuscript: within the null: verdict gain +0.009, spread 0.029
+
+done in 22 s
+
+######## ms_f66r_row_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f66r (remotefox reading): 31 lines, 284 words, 55 core types, empty core 20.4%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:34 ke:19 kee:14 keee:4 ksee:2 eeek:3 eeeke:3 eeekee:4 p:3 pee:2 peee:4 t:11 te:7 tee:6 teee:4 ee:7 eee:15 eeee:3 see:11 seee:27 seeee:3 seeek:4 seetee:3
+   frame classes (17, words with a core of a cell): -:87 qo:44 o:26 y:9 l:9 eeo:2 d:3 dal:2 eea:1 eeol:1 dy:1 ro:1 a:1 dor:1 dolar:1 s:1 ·:3
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 85% of the words with a core), 17 classes, 193 words | breaker's bits: text 3.647 | null 3.656 (3.660 3.722 3.614 3.626; spread 0.108) | gain +0.009 | lexicon 0.04, nulls 0.04 to 0.19
+   verdict score (letter or foreign piece): text 3.939 (F 0.65) | null 3.928 (3.942 3.884 3.912 3.973; spread 0.089; F 0.75 0.65 0.65 0.90) | gain -0.011
+   read stream: 154 letters, entropy 3.50 (held-out text of that length 3.75; nulls 3.24 to 3.52) | latine
+   key (cell -> letter): k->n ke->l kee->q keee->_ ksee->d eeek->_ eeeke->t eeekee->_ p->r pee->h peee->a t->f te->_ tee->b teee->p ee->u eee->e eeee->_ see->i seee->s seeee->c seeek->m seetee->o
+   shifts (to the largest class): ·:5 -:0 qo:7 o:17 y:13 l:4 eeo:2 d:0 dal:0 eea:4 eeol:0 dy:4 ro:16 a:17 dor:0 dolar:12 s:0
+   read stream, text:
+      |p|daiin o|tee|dy o|peee|dy eea|p| |eeefee|y |see|ddy y|peee|s eeol|pee|d o|ke|dals
+      -> rsedich
+      sair|∅| |seeeke|y qo|kee|dar o|k|al o|ke|dy qo|kee|dy qo|k|al o|ke|dy qo|ksee|d
+      -> itiec
+      y|kseee|dy |ee|ady |tee|dy qo|kee|s |eeee|o o|kee|ody |eeekee|y |eee|dy |eeeke|y
+      -> ubiret
+      |see|dy qo|te|dy |ee|dy |eee|dy qo|te|dal |eepeee|or y|k|ady dar|∅| qo|te|y |k|olar
+      -> iuean
+      lines 1 to 12 read: rsedich / itiec / ubiret / iuean / iemin / tisi / nclat / inemhria / moss / isisqden / seses / ti
+   read stream, null 0:
+      |peeof|daiin o|tee|dy o|teee|dy eea|p| |seekee|y |seee|ddy y|peee|s eeol|pee|d o|tee|dals
+      -> illitai
+      sair|∅| |seeeke|y qo|ke|dar o|ke|al o|ke|dy qo|t|dy qo|k|al o|ke|dy qo|ksee|d
+      -> neemel
+      y|kee|dy |eeeek|ady |seeee|dy qo|kee|s |keeeek|o o|kee|ody |seetee|y |eeek|dy |eeeke|y
+      -> lucpat
+      |topeeee|dy qo|ke|dy |eeek|dy |eee|dy qo|ksee|dal |eee|or y|k|ady dar|∅| qo|te|y |eeeke|olar
+      -> naliat
+      lines 1 to 12 read: illitai / neemel / lucpat / naliat / ienei / ueris / quit / dioniuui / bini / iiusi / uus / ini
+
+manuscript: within the null: verdict gain -0.011, spread 0.089
+
+done in 19 s
+
+######## ms_f85r1_row_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f85r1 (remotefox reading): 34 lines, 342 words, 50 core types, empty core 28.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:21 ke:11 kee:18 keee:7 kesee:2 eekee:2 f:2 p:6 fee:2 pee:9 peee:7 peeee:2 t:24 te:14 tee:10 teee:8 ee:19 eee:16 eeee:6 see:11 seee:14 seet:2 seeee:3
+   frame classes (17, words with a core of a cell): -:80 o:57 qo:37 y:15 ol:10 l:4 d:2 od:2 eeeo:2 s:2 so:1 dol:0 eeo:1 r:1 aiin:1 q:0 ·:1
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   prediction of the review (voynich-24, written before the numbers): no. Across the book the start of the word and its core are nearly bound (units1 0.433 against 0.49 of a fixed rule; machines whose alphabet turns with the state mix it to about 0.19), and a key turned per frame class would mix it too; a gain here is a surprise to be checked, not a hit
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 89% of the words with a core), 17 classes, 216 words | breaker's bits: text 3.680 | null 3.737 (3.731 3.734 3.763 3.722; spread 0.041) | gain +0.058 | lexicon 0.03, nulls 0.12 to 0.17
+   verdict score (letter or foreign piece): text 3.968 (F 0.50) | null 4.132 (4.157 4.149 4.122 4.100; spread 0.056; F 0.95 0.85 0.65 0.65) | gain +0.164
+   read stream: 182 letters, entropy 3.61 (held-out text of that length 3.76; nulls 3.47 to 3.68) | tutam
+   key (cell -> letter): k->p ke->_ kee->m keee->o kesee->b eekee->d f->r p->c fee->_ pee->_ peee->a peeee->_ t->n te->_ tee->q teee->h ee->u eee->_ eeee->e see->i seee->t seet->s seeee->l
+   shifts (to the largest class): ·:6 -:0 o:17 qo:5 y:16 ol:4 l:7 d:10 od:4 eeeo:7 s:19 so:5 dol:11 eeo:12 r:18 aiin:1 q:11
+   read stream, text:
+      |pdseee|ody |see|dol |seee|y o|tee|dy d|seee|dy so|eee|dy d|eeef|oey sair|∅| |seee|dy sodair|∅| |seee|y
+      -> ittantt
+      yoin|∅| |eeee|y qo|tee|dy o|te|dy dol|∅| ar|∅| aiin|∅| o|ksee|d o|keee|dy o|te|dy |eekee|dy o|t|am
+      -> eiide
+      |t|arar o|te|dy o|peeee|y y|k|dair |ee|y qo|te|dy qo|kee|dy o|te|dy |eee|ol saiin|∅| o|te|dam
+      -> nicutii
+      od|ee|daiin qo|keee|y daiin|∅| |eeekee|y ol|seee|dy qo|kee|dy dol|tsee|dy o|t|ar o|tee|dy ols|∅|
+      -> nsutet
+      lines 1 to 12 read: ittantt / eiide / nicutii / nsutet / hosun / tatut / amliamu / dhtti / alttin / ciruu / nculte / mpraci
+   read stream, null 0:
+      |peee|ody |t|dol |eetee|y o|k|dy d|seee|dy so|eee|dy d|eeef|oey sair|∅| |seee|dy sodair|∅| |te|y
+      -> dtem
+      yoin|∅| |keee|y qo|tee|dy o|te|dy dol|∅| ar|∅| aiin|∅| o|t|d o|t|dy o|keee|dy |kee|dy o|t|am
+      -> paac
+      |teee|arar o|te|dy o|k|y y|te|dair |seeee|y qo|kee|dy qo|t|dy o|peee|dy |seet|ol saiin|∅| o|te|dam
+      -> herest
+      od|ee|daiin qo|tee|y daiin|∅| |eetee|y ol|seee|dy qo|p|dy dol|tsee|dy o|t|ar o|te|dy ols|∅|
+      -> iamc
+      lines 1 to 12 read: dtem / paac / herest / iamc / ocmui / inote / setsit / iseeo / r / bil / ath / etpe
+
+manuscript: within the null: verdict gain +0.164, spread 0.056
+
+done in 19 s
+
+######## ms_f85r2_row_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f85r2 (remotefox reading): 16 lines, 88 words, 23 core types, empty core 40.9%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 22 cores ordered by the sign's place on the row of seventeen, 22 turns): k:3 ke:3 kee:2 keee:1 kseee:2 eke:1 eekee:1 eekeee:1 f:1 pee:1 peee:1 feeee:1 pseee:1 t:3 te:4 tee:4 teee:4 ee:4 eee:5 see:1 seee:7 seeee:1
+   frame classes (8, words with a core of a cell): -:23 qo:15 o:6 ol:3 y:3 eeo:1 l:1 ·:0
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   prediction of the review (voynich-24, written before the numbers): no. Across the book the start of the word and its core are nearly bound (units1 0.433 against 0.49 of a fixed rule; machines whose alphabet turns with the state mix it to about 0.19), and a key turned per frame class would mix it too; a gain here is a surprise to be checked, not a hit
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      22 cells (cover 100% of the words with a core), 8 classes, 52 words | breaker's bits: text 3.245 | null 3.263 (3.171 3.259 3.300 3.323; spread 0.152) | gain +0.018 | lexicon 0.31, nulls 0.10 to 0.29
+   verdict score (letter or foreign piece): text 3.259 (F 0.05) | null 3.272 (3.195 3.267 3.305 3.320; spread 0.126; F 0.05 0.05 0.05 0.05) | gain +0.013
+   read stream: 52 letters, entropy 3.53 (held-out text of that length 3.61; nulls 3.41 to 3.71) | cibus ciente reris
+   key (cell -> letter): k->_ ke->_ kee->b keee->o kseee->g eke->_ eekee->m eekeee->i f->u pee->c peee->p feeee->l pseee->_ t->_ te->n tee->_ teee->s ee->t eee->r see->a seee->e seeee->d
+   shifts (to the largest class): ·:14 -:0 qo:6 o:17 ol:4 y:14 eeo:16 l:2
+   read stream, text:
+      sain|∅| or|∅| or|∅| aiin|∅| o|pee|dy
+      -> n
+      qo|t|or |seeee|dy |see|odaiin ol|f|ar ary|∅|
+      -> idag
+      dair|∅| |seee|o oraiin|∅| |ee|ol daiin|∅|
+      -> et
+      |peee|deey ol|ke|y qo|ke|dy |seee|os |feeee|y
+      -> patel
+      lines 1 to 12 read: n / idag / et / patel / depe / isaci / busci / ent / er / er / ist / empr
+   read stream, null 0:
+      sain|∅| or|∅| or|∅| aiin|∅| o|pee|dy
+      -> u
+      qo|ke|or |seeee|dy |keee|odaiin ol|f|ar ary|∅|
+      -> ster
+      dair|∅| |seee|o oraiin|∅| |ee|ol daiin|∅|
+      -> is
+      |peee|deey ol|ke|y qo|ke|dy |ee|os |seee|y
+      -> ressi
+      lines 1 to 12 read: u / ster / is / ressi / ming / umaqu / ibiqu / ido / li / ac / hri / upro
+
+manuscript: within the null: verdict gain +0.013, spread 0.126
+
+done in 18 s
+
+######## ms_h1_row_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 1 (remotefox reading): 1192 lines, 9513 words, 265 core types, empty core 27.4%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:669 ke:291 kee:660 keee:145 ksee:49 eekee:56 f:32 p:78 fee:46 pee:146 peee:47 t:516 te:99 tee:684 teee:141 tsee:43 e:48 ee:1181 eee:446 eeee:101 see:530 seee:223 seeee:61
+   frame classes (17, words with a core of a cell): -:3438 o:936 qo:748 y:414 eeo:218 d:183 ol:45 s:34 eeeo:24 l:21 q:16 so:14 eey:15 dy:11 or:10 r:8 ·:157
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   prediction of the review (voynich-24, written before the numbers): no. Across the book the start of the word and its core are nearly bound (units1 0.433 against 0.49 of a fixed rule; machines whose alphabet turns with the state mix it to about 0.19), and a key turned per frame class would mix it too; a gain here is a surprise to be checked, not a hit
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 91% of the words with a core), 17 classes, 6292 words | breaker's bits: text 4.055 | null 4.003 (4.017 4.004 4.000 3.990; spread 0.027) | gain -0.052 | lexicon 0.04, nulls 0.04 to 0.06
+   verdict score (letter or foreign piece): text 3.797 (F 0.95) | null 3.798 (3.797 3.800 3.798 3.798; spread 0.003; F 0.95 0.95 0.95 0.95) | gain +0.001
+   read stream: 4267 letters, entropy 3.31 (held-out text of that length 3.91; nulls 3.31 to 3.34) DEGENERATE | suiiii sciasis siiii siiii misse sinit siiii ssiii honus sssii uenis dirimit iusti inito sitis uiuus
+   key (cell -> letter): k->_ ke->p kee->_ keee->d ksee->g eekee->n f->_ p->t fee->e pee->r peee->f t->m te->b tee->s teee->c tsee->o e->h ee->i eee->_ eeee->u see->_ seee->a seeee->l
+   shifts (to the largest class): ·:17 -:0 o:17 qo:6 y:17 eeo:17 d:0 ol:0 s:22 eeeo:6 l:0 q:5 so:16 eey:3 dy:16 or:0 r:21
+   read stream, text:
+      |f|aeeys y|k|al ar|∅| a|t|aiin |see|ol |see|ory |tee|res y|∅| |k|or |see|oldy
+      -> is
+      sory|∅| |kee|ar or|∅| y|∅| |k|air |eet|aiin |see|ar as|e| |tee|ar |tee|ar dan|∅|
+      -> lss
+      syaiir|∅| |seeek|y or|∅| y|k|aiin |see|od |tee|oary |teee|s daraiin|∅| sy|∅|
+      -> sc
+      soin|∅| o|tee|y o|te|os rolo|t|y |tee|iar daiin|∅| o|k|aiin or|∅| o|k|an
+      -> uis
+      lines 1 to 12 read: is / lss / sc / uis / sre / hre / geuuii / ffirh / fgig / drrc / iiis / diaiii
+   read stream, null 0:
+      |see|aeeys y|kee|al ar|∅| a|t|aiin |tee|ol |ee|ory |eee|res y|∅| |tee|or |ee|oldy
+      -> seitiuti
+      sory|∅| |see|ar or|∅| y|∅| |eee|air |ee|aiin |seeokeee|ar as|e| |ee|ar |tee|ar dan|∅|
+      -> suilit
+      syaiir|∅| |seeoqok|y or|∅| y|ke|aiin |eee|od |eet|oary |kee|s daraiin|∅| sy|∅|
+      -> u
+      soin|∅| o|k|y o|k|os rolo|t|y |p|iar daiin|∅| o|t|aiin or|∅| o|kee|an
+      -> iie
+      lines 1 to 12 read: seitiuti / suilit / u / iie / miii / imisr / udti / isii / ieiim / pici / iui / httuili
+
+manuscript: within the null: verdict gain +0.001, spread 0.003
+
+done in 159 s
+
+######## ms_h23_lattice_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order lattice
+   cells (lattice: sign by its place on the row x number of e 0 to 5, turned by the sign only (6 turns)): k0:2790 k1:955 k2:1752 k3:560 k4:276 k5:132 f0:59 f1:5 f2:56 f3:67 f4:22 f5:11 p0:289 p1:9 p2:221 p3:341 p4:57 p5:24 t0:1532 t1:596 t2:754 t3:375 t4:129 t5:57 e0:0 e1:43 e2:1001 e3:1753 e4:365 e5:15 s0:0 s1:0 s2:454 s3:1205 s4:481 s5:144
+   frame classes (17, words with a core of a cell): -:6595 qo:3504 o:3159 l:824 y:722 ol:550 d:179 eeo:137 qol:75 q:69 r:60 al:59 s:48 eeeo:46 dal:36 sol:35 ·:432
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   prediction of the review (voynich-24, written before the numbers): no. Across the book the start of the word and its core are nearly bound (units1 0.433 against 0.49 of a fixed rule; machines whose alphabet turns with the state mix it to about 0.19), and a key turned per frame class would mix it too; a gain here is a surprise to be checked, not a hit
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      36 cells (cover 99% of the words with a core), 17 classes, 16530 words | breaker's bits: text 3.914 | null 3.915 (3.911 3.915 3.922 3.914; spread 0.011) | gain +0.001 | lexicon 0.05, nulls 0.05 to 0.06
+   verdict score (letter or foreign piece): text 4.064 (F 0.95) | null 4.068 (4.063 4.070 4.068 4.070; spread 0.007; F 0.95 0.95 0.95 0.95) | gain +0.004
+   read stream: 8933 letters, entropy 3.19 (held-out text of that length 3.92; nulls 3.12 to 3.19) DEGENERATE | risus estas ssiiii tenue ssuiii testes sitit sitis sssuii ssiii ciiii sesus triti insidet estus risu
+   key (cell -> letter): k0->_ k1->o k2->_ k3->_ k4->a k5->d f0->_ f1->c f2->_ f3->m f4->g f5->q p0->_ p1->_ p2->_ p3->n p4->l p5->f t0->_ t1->p t2->_ t3->_ t4->r t5->b e1->_ e2->s e3->i e4->_ e5->h s2->u s3->e s4->_ s5->_
+   shifts (to the largest class): ·:5 -:0 qo:2 o:4 l:0 y:1 ol:2 d:0 eeo:4 qol:0 q:2 r:0 al:2 s:0 eeeo:2 dal:2 sol:0
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> nml
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> iui
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> un
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> ia
+      lines 1 to 12 read: nml / iui / un / ia / essss / eun / ess / bsa / eei / nlemu / aui / ti
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> aael
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> ti
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> seus
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> eat
+      lines 1 to 12 read: aael / ti / seus / eat / ses / nabss / tia / sm / ni / us / stts / ueu
+
+manuscript: within the null: verdict gain +0.004, spread 0.007
+
+done in 317 s
+
+######## ms_h23_ring3_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order ring3
+   cells (cycle of 23 cores ordered by the sign's place on ring 3, 23 turns): t:1505 te:572 tee:670 teee:264 eeeet:86 p:277 pee:174 peee:278 see:394 seee:1097 seeee:306 seekee:66 k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 ee:1001 eee:1753 eeee:365
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   prediction of the review (voynich-24, written before the numbers): no. Across the book the start of the word and its core are nearly bound (units1 0.433 against 0.49 of a fixed rule; machines whose alphabet turns with the state mix it to about 0.19), and a key turned per frame class would mix it too; a gain here is a surprise to be checked, not a hit
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 90% of the words with a core), 17 classes, 14935 words | breaker's bits: text 4.010 | null 4.103 (4.153 4.153 4.112 3.993; spread 0.160) | gain +0.093 | lexicon 0.04, nulls 0.03 to 0.04
+   verdict score (letter or foreign piece): text 3.835 (F 0.90) | null 3.844 (3.843 3.845 3.845 3.841; spread 0.004; F 0.95 0.95 0.95 0.95) | gain +0.008
+   read stream: 11494 letters, entropy 3.34 (held-out text of that length 3.92; nulls 3.33 to 3.75) DEGENERATE | iiiia sesus sssui istos sssuii intus sinit sssis istis susit esiit uitia iiiia ssiii iusti tutum tus
+   key (cell -> letter): t->h te->f tee->b teee->u eeeet->s p->i pee->_ peee->n see->o seee->d seeee->g seekee->l k->c ke->p kee->a keee->e kseee->t eeek->_ eeekee->r eeeek->_ ee->_ eee->_ eeee->m
+   shifts (to the largest class): ·:0 -:0 qo:16 o:15 l:0 y:13 ol:0 d:7 eeo:15 qol:0 q:1 r:7 al:22 s:1 eeeo:15 dal:11 sol:0
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> af
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> sir
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> goi
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> sirsr
+      lines 1 to 12 read: af / sir / goi / sirsr / tsssgisg / psthec / titsris / iuf / ttie / atfhe / stssi / ptir
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> tae
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> ps
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> ii
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> ucm
+      lines 1 to 12 read: tae / ps / ii / ucm / iooiuu / dci / muct / lirohs / dst / inalep / iermui / ptet
+
+manuscript: within the null: verdict gain +0.008, spread 0.004
+
+done in 459 s
+
+######## ms_h23_row_castilian
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language castilian (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   castilian  23 cells (cover 90% of the words with a core), 17 classes, 14935 words | breaker's bits: text 4.088 | null 4.057 (4.081 4.012 4.085 4.051; spread 0.072) | gain -0.031 | lexicon 0.05, nulls 0.04 to 0.06
+   verdict score (letter or foreign piece): text 3.842 (F 0.95) | null 3.844 (3.837 3.853 3.840 3.846; spread 0.016; F 0.90 0.95 0.95 0.95) | gain +0.002
+   read stream: 11078 letters, entropy 3.36 (held-out text of that length 3.84; nulls 3.29 to 3.37) DEGENERATE | dador acaec nefin uuena lssss tenie diese rrese oiese leues sases nabal errare aseara serie iadres r
+   key (cell -> letter): k->n ke->g kee->u keee->f kseee->q eeek->_ eeekee->s eeeek->i p->_ pee->o peee->m t->l te->_ tee->p teee->d eeeet->c ee->_ eee->e eeee->_ see->a seee->r seeee->t seekee->b
+   shifts (to the largest class): ·:5 -:0 qo:6 o:17 l:11 y:6 ol:5 d:1 eeo:17 qol:0 q:7 r:11 al:5 s:9 eeeo:6 dal:0 sol:0
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> q
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> les
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> dat
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> ess
+      lines 1 to 12 read: q / les / dat / ess / rdad / orfae / raissa / cii / rree / mrqfua / le / odes
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> qau
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> st
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> eele
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> erc
+      lines 1 to 12 read: qau / st / eele / erc / eeeec / oire / sesria / turn / oie / erard / errsete / deaee
+
+manuscript: within the null: verdict gain +0.002, spread 0.016
+
+done in 462 s
+
+######## ms_h23_row_enhg
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language enhg (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   enhg       23 cells (cover 90% of the words with a core), 17 classes, 14935 words | breaker's bits: text 4.000 | null 3.982 (4.002 3.997 3.951 3.977; spread 0.050) | gain -0.019 | lexicon 0.06, nulls 0.08 to 0.09
+   verdict score (letter or foreign piece): text 3.844 (F 0.95) | null 3.836 (3.831 3.832 3.842 3.840; spread 0.011; F 0.85 0.90 0.95 0.90) | gain -0.008
+   read stream: 11033 letters, entropy 3.37 (held-out text of that length 3.81; nulls 3.33 to 3.42) DEGENERATE | lince sssis musse ceien uiser sssis siine uiiss ceien sinre inrern iesus niemer sinai siiii meies ui
+   key (cell -> letter): k->r ke->p kee->m keee->o kseee->f eeek->_ eeekee->s eeeek->_ p->u pee->_ peee->g t->a te->d tee->h teee->c eeeet->t ee->_ eee->i eeee->_ see->e seee->n seeee->l seekee->b
+   shifts (to the largest class): ·:5 -:0 qo:6 o:17 l:8 y:5 ol:5 d:1 eeo:17 qol:5 q:20 r:11 al:4 s:0 eeeo:6 dal:0 sol:11
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> 
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> ai
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> cndl
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> i
+      lines 1 to 12 read:  / ai / cndl / i / ncec / nfeui / nese / tu / nnii / gnfme / ai / ciu
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> tn
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> sdu
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> eseme
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> esrl
+      lines 1 to 12 read: tn / sdu / eseme / esrl / eseeel / dten / iein / ouuh / due / rentg / eiede / gensee
+
+manuscript: within the null: verdict gain -0.008, spread 0.011
+
+done in 418 s
+
+######## ms_h23_row_frm
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language frm (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   frm        23 cells (cover 90% of the words with a core), 17 classes, 14935 words | breaker's bits: text 3.952 | null 3.953 (3.942 3.982 3.954 3.934; spread 0.048) | gain +0.000 | lexicon 0.02, nulls 0.02 to 0.03
+   verdict score (letter or foreign piece): text 3.845 (F 0.95) | null 3.846 (3.842 3.848 3.846 3.847; spread 0.007; F 0.95 0.95 0.95 0.95) | gain +0.001
+   read stream: 10519 letters, entropy 3.31 (held-out text of that length 3.84; nulls 3.27 to 3.37) DEGENERATE | peust nette ssuiie aures serue iiiie espes liees pitie ieudi esces deesse nette pesoit sceues tieng 
+   key (cell -> letter): k->l ke->b kee->a keee->g kseee->f eeek->_ eeekee->t eeeek->_ p->_ pee->u peee->d t->r te->c tee->o teee->p eeeet->n ee->_ eee->e eeee->i see->_ seee->s seeee->m seekee->h
+   shifts (to the largest class): ·:6 -:0 qo:6 o:17 l:8 y:6 ol:8 d:0 eeo:17 qol:8 q:7 r:0 al:6 s:0 eeeo:17 dal:0 sol:8
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> ff
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> edet
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> pum
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> ietit
+      lines 1 to 12 read: ff / edet / pum / ietit / spip / uisge / stti /  / ssee / dsfga / iiide / upiiet
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> iqe
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> ta
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> etune
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> etsc
+      lines 1 to 12 read: iqe / ta / etune / etsc / eltleeec / ruiee / sesu / alqm / rue / eed / eseae / detue
+
+manuscript: within the null: verdict gain +0.001, spread 0.007
+
+done in 394 s
+
+######## ms_h23_row_h2_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 2 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   prediction of the review (voynich-24, written before the numbers): no. Across the book the start of the word and its core are nearly bound (units1 0.433 against 0.49 of a fixed rule; machines whose alphabet turns with the state mix it to about 0.19), and a key turned per frame class would mix it too; a gain here is a surprise to be checked, not a hit
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 90% of the words with a core), 17 classes, 14935 words | breaker's bits: text 3.717 | null 3.697 (3.704 3.696 3.693 3.694; spread 0.011) | gain -0.020 | lexicon 0.08, nulls 0.06 to 0.08
+   verdict score (letter or foreign piece): text 3.720 (F 0.65) | null 3.705 (3.709 3.704 3.711 3.697; spread 0.015; F 0.65 0.65 0.65 0.65) | gain -0.015
+   read stream: 13193 letters, entropy 2.58 (held-out text of that length 3.92; nulls 2.61 to 2.65) DEGENERATE | sssiu tanum ustis tisis situs senis iiiia caste esset cesset niuis titus ssiii istis uisisse sssiii 
+   key (cell -> letter): k->t ke->a kee->a keee->c kseee->m eeek->u eeekee->i eeeek->t p->u pee->n peee->n t->_ te->_ tee->m teee->_ eeeet->_ ee->e eee->s eeee->s see->i seee->e seeee->_ seekee->c
+   shifts (to the largest class): ·:5 -:0 qo:6 o:17 l:11 y:6 ol:6 d:2 eeo:5 qol:5 q:21 r:1 al:9 s:11 eeeo:5 dal:0 sol:17
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> um
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> si
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> i
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> ssisi
+      lines 1 to 12 read: um / si / i / ssisi / eeeeis / nsecius / eitiiis / ttuu / eess / nemcai / ssss / nsssiu
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> tcim
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> e
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> suss
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> sutua
+      lines 1 to 12 read: tcim / e / suss / sutua / snunsssa / uttss / isitus / sinut / ues / esiiii / siiiss / ssuss
+
+manuscript: within the null: verdict gain -0.015, spread 0.015
+
+done in 369 s
+
+######## ms_h23_row_italianmed
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language italianmed (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   italianmed 23 cells (cover 90% of the words with a core), 17 classes, 14935 words | breaker's bits: text 4.055 | null 4.023 (4.007 4.035 4.031 4.021; spread 0.027) | gain -0.032 | lexicon 0.01, nulls 0.01 to 0.02
+   verdict score (letter or foreign piece): text 3.846 (F 0.95) | null 3.854 (3.853 3.851 3.856 3.855; spread 0.005; F 0.95 0.95 0.95 0.95) | gain +0.008
+   read stream: 10520 letters, entropy 3.37 (held-out text of that length 3.89; nulls 3.20 to 3.33) DEGENERATE | uitii cocti lomie lerpi uiene saluo talli siiii lassi gambe ilice ilice siiii minii prato aliis mini
+   key (cell -> letter): k->_ ke->h kee->r keee->f kseee->b eeek->_ eeekee->l eeeek->_ p->o pee->u peee->m t->c te->n tee->d teee->t eeeet->s ee->a eee->i eeee->e see->_ seee->_ seeee->p seekee->g
+   shifts (to the largest class): ·:6 -:0 qo:6 o:17 l:11 y:6 ol:8 d:1 eeo:6 qol:5 q:8 r:0 al:11 s:0 eeeo:6 dal:0 sol:0
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> bb
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> amil
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> tup
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> eilel
+      lines 1 to 12 read: bb / amil / tup / eilel / aaatet / uefoi / lle / so / ii / mbfr / eeemi / uteeilo
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> ihed
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> s
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> eae
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> etl
+      lines 1 to 12 read: ihed / s / eae / etl / eooeeel / aiec / tet / sohn / ae / reeu / etese / uee
+
+manuscript: within the null: verdict gain +0.008, spread 0.005
+
+done in 394 s
+
+######## ms_h23_row_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 90% of the words with a core), 17 classes, 14935 words | breaker's bits: text 4.066 | null 4.041 (4.052 4.060 3.999 4.053; spread 0.061) | gain -0.025 | lexicon 0.04, nulls 0.04 to 0.05
+   verdict score (letter or foreign piece): text 3.840 (F 0.90) | null 3.841 (3.843 3.840 3.845 3.834; spread 0.011; F 0.95 0.95 0.95 0.90) | gain +0.001
+   read stream: 11663 letters, entropy 3.38 (held-out text of that length 3.92; nulls 3.31 to 3.40) DEGENERATE | istis uiuat unius sssuii uitiis ursis sinit inito curti susit susit misit ciiii eicit uiuit tussi es
+   key (cell -> letter): k->m ke->g kee->o keee->b kseee->h eeek->_ eeekee->s eeeek->_ p->_ pee->a peee->l t->n te->_ tee->p teee->r eeeet->d ee->_ eee->i eeee->e see->u seee->t seeee->c seekee->f
+   shifts (to the largest class): ·:5 -:0 qo:6 o:17 l:11 y:6 ol:5 d:11 eeo:17 qol:11 q:7 r:0 al:4 s:5 eeeo:5 dal:0 sol:11
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> h
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> snis
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> ruc
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> eises
+      lines 1 to 12 read: h / snis / ruc / eises / truer / aetbui / tussue /  / ttii / lthbou / eeeni / areeis
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> hr
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> coe
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> iuii
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> iutm
+      lines 1 to 12 read: hr / coe / iuii / iutm / inuniiim / ii / sis / oinel / ei / tic / isioi / ciuii
+
+manuscript: within the null: verdict gain +0.001, spread 0.011
+
+done in 375 s
+
+######## ms_h23_row_me
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language me (20 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 24 cores ordered by the sign's place on the row of seventeen, 24 turns): k:2774 ke:934 kee:1632 keee:378 kseee:59 eek:58 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5636 qo:3371 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:57 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   me         24 cells (cover 90% of the words with a core), 17 classes, 14993 words | breaker's bits: text 4.029 | null 4.022 (4.013 4.017 4.039 4.018; spread 0.026) | gain -0.007 | lexicon 0.08, nulls 0.07 to 0.09
+   verdict score (letter or foreign piece): text 3.869 (F 0.95) | null 3.866 (3.859 3.864 3.873 3.866; spread 0.014; F 0.90 0.95 0.95 0.95) | gain -0.003
+   read stream: 9738 letters, entropy 3.08 (held-out text of that length 3.90; nulls 3.16 to 3.22) DEGENERATE | fenis uitis ssiiii iiiie luiii iiiie ssiii righe siiii iiiie iiiid liiii iiiie tutie uiuis ssiti lii
+   key (cell -> letter): k->_ ke->a kee->u keee->r kseee->p eek->g eeek->_ eeekee->t eeeek->_ p->n pee->o peee->c t->_ te->m tee->h teee->l eeeet->f ee->_ eee->i eeee->_ see->e seee->s seeee->d seekee->b
+   shifts (to the largest class): ·:0 -:0 qo:6 o:18 l:0 y:18 ol:6 d:0 eeo:18 qol:0 q:21 r:0 al:0 s:0 eeeo:6 dal:0 sol:0
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> c
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> ii
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> ld
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> i
+      lines 1 to 12 read: c / ii / ld / i / slel / osfeni / see / t / ssii / csfre / i / oli
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> ucto
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> sc
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> esee
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> esh
+      lines 1 to 12 read: ucto / sc / esee / esh / eseeeh / teu / ieitu / a / te / retun / eiee / netsee
+
+manuscript: within the null: verdict gain -0.003, spread 0.014
+
+done in 434 s
+
+######## ms_h23_row_mhg
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language mhg (18 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 22 cores ordered by the sign's place on the row of seventeen, 22 turns): k:2774 ke:934 kee:1632 keee:378 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5566 qo:3350 o:2938 l:779 y:667 ol:514 d:168 eeo:129 qol:72 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:388
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   mhg        22 cells (cover 90% of the words with a core), 17 classes, 14876 words | breaker's bits: text 3.973 | null 3.942 (3.937 3.934 3.954 3.941; spread 0.020) | gain -0.031 | lexicon 0.05, nulls 0.05 to 0.06
+   verdict score (letter or foreign piece): text 3.808 (F 0.90) | null 3.805 (3.785 3.808 3.813 3.813; spread 0.028; F 0.85 0.90 0.90 0.90) | gain -0.003
+   read stream: 11643 letters, entropy 3.29 (held-out text of that length 3.79; nulls 3.29 to 3.35) DEGENERATE | gisin isset innen sunen eines siiii liese etuer seneue einer ueuen uibes uuene teten sohte nenne gel
+   key (cell -> letter): k->r ke->o kee->a keee->c eeek->t eeekee->l eeeek->n p->_ pee->_ peee->_ t->_ te->f tee->h teee->m eeeet->g ee->u eee->e eeee->_ see->i seee->s seeee->d seekee->b
+   shifts (to the largest class): ·:6 -:0 qo:6 o:16 l:7 y:16 ol:6 d:0 eeo:16 qol:7 q:6 r:1 al:16 s:0 eeeo:4 dal:9 sol:4
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> cu
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> ee
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> md
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> e
+      lines 1 to 12 read: cu / ee / md / e / suuumim / sgi / sinni / unt / ssee / sugoi / e / me
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> tbsa
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> n
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> enee
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> enurg
+      lines 1 to 12 read: tbsa / n / enee / enurg / eneeeg / suee / ieiud / um / e / teustul / euuiee / lesnee
+
+manuscript: within the null: verdict gain -0.003, spread 0.028
+
+done in 394 s
+
+######## ms_h23_row_occitan
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language occitan (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   occitan    23 cells (cover 90% of the words with a core), 17 classes, 14935 words | breaker's bits: text 3.982 | null 3.959 (3.942 3.958 3.965 3.969; spread 0.027) | gain -0.023 | lexicon 0.04, nulls 0.05 to 0.06
+   verdict score (letter or foreign piece): text 3.845 (F 0.95) | null 3.844 (3.844 3.838 3.845 3.848; spread 0.011; F 0.95 0.90 0.95 0.95) | gain -0.002
+   read stream: 10694 letters, entropy 3.30 (held-out text of that length 3.88; nulls 3.27 to 3.34) DEGENERATE | disia sesar iesii assais iuret salir lssis uulas assas liais salsa lssss resso ueses aisso aissi iss
+   key (cell -> letter): k->l ke->h kee->r keee->p kseee->b eeek->_ eeekee->_ eeeek->_ p->_ pee->u peee->m t->o te->n tee->f teee->c eeeet->t ee->a eee->s eeee->i see->e seee->_ seeee->d seekee->g
+   shifts (to the largest class): ·:5 -:0 qo:6 o:17 l:8 y:6 ol:6 d:1 eeo:17 qol:11 q:20 r:0 al:7 s:1 eeeo:17 dal:11 sol:5
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> b
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> aos
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> ceod
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> isi
+      lines 1 to 12 read: b / aos / ceod / isi / aaaceic / uipe / eei / t / ss / mbpre / iiios / uciis
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> hsc
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> ud
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> sits
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> sier
+      lines 1 to 12 read: hsc / ud / sits / sier / sninsssr / tsm / ese / dsanho / ts / sasaau / saaesds / usis
+
+manuscript: within the null: verdict gain -0.002, spread 0.011
+
+done in 395 s
+
+######## ms_h23_row_oldczech
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language oldczech (16 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 19 cores ordered by the sign's place on the row of seventeen, 19 turns): k:2774 ke:934 kee:1632 keee:378 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306
+   frame classes (17, words with a core of a cell): -:5344 qo:3350 o:2937 l:778 y:667 ol:512 d:168 eeo:129 qol:72 q:35 r:57 al:56 s:42 eeeo:44 dal:32 sol:35 ·:385
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   oldczech   19 cells (cover 88% of the words with a core), 17 classes, 14643 words | breaker's bits: text 3.799 | null 3.774 (3.771 3.779 3.772 3.774; spread 0.007) | gain -0.025 | lexicon 0.08, nulls 0.08 to 0.08
+   verdict score (letter or foreign piece): text 3.738 (F 0.95) | null 3.738 (3.739 3.738 3.738 3.736; spread 0.004; F 0.95 0.95 0.95 0.90) | gain -0.001
+   read stream: 10923 letters, entropy 3.23 (held-out text of that length 3.80; nulls 3.20 to 3.23) DEGENERATE | smase suies iisti dauei nasim uiiiti uende pulsu uieli mieni sisca cleti uipiu uonei slibi uinni uii
+   key (cell -> letter): k->n ke->p kee->d keee->r eeekee->_ eeeek->_ p->_ pee->a peee->l t->c te->b tee->o teee->m ee->_ eee->i eeee->s see->u seee->e seeee->t
+   shifts (to the largest class): ·:5 -:0 qo:5 o:14 l:15 y:5 ol:7 d:0 eeo:14 qol:4 q:16 r:0 al:2 s:0 eeeo:5 dal:9 sol:7
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> rr
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeetee|dy ls|∅|
+      -> ili
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> muat
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> sis
+      lines 1 to 12 read: rr / ili / muat / sis / emusm / asedu / euus / a / eeii / lerdpu / sssli / aossia
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeeet|dy
+      -> i
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> ll
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> iuami
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> iused
+      lines 1 to 12 read: i / ll / iuami / iused / itutiiid / massii / eiesas / nitbr / mi / iil / ieili / lisuai
+
+manuscript: within the null: verdict gain -0.001, spread 0.004
+
+done in 422 s
+
+######## ms_h2_row_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 2 (remotefox reading): 1140 lines, 10533 words, 262 core types, empty core 26.8%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:1375 ke:525 kee:659 keee:108 eeek:48 eeekee:58 eeeek:103 p:91 pee:60 peee:108 t:651 te:290 tee:263 teee:106 eeete:47 ee:367 eee:850 eeee:138 see:191 seee:664 seeee:164 seekee:38 seeekee:35
+   frame classes (17, words with a core of a cell): -:2647 qo:1700 o:1123 y:360 ol:325 l:273 d:96 qol:64 r:40 s:32 q:15 sol:28 eeo:21 dy:19 dal:15 al:13 ·:168
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   prediction of the review (voynich-24, written before the numbers): no. Across the book the start of the word and its core are nearly bound (units1 0.433 against 0.49 of a fixed rule; machines whose alphabet turns with the state mix it to about 0.19), and a key turned per frame class would mix it too; a gain here is a surprise to be checked, not a hit
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 90% of the words with a core), 17 classes, 6939 words | breaker's bits: text 4.024 | null 4.003 (4.010 3.985 3.993 4.023; spread 0.038) | gain -0.022 | lexicon 0.04, nulls 0.03 to 0.05
+   verdict score (letter or foreign piece): text 3.799 (F 0.90) | null 3.797 (3.804 3.791 3.794 3.797; spread 0.013; F 0.95 0.90 0.90 0.90) | gain -0.002
+   read stream: 5264 letters, entropy 3.37 (held-out text of that length 3.91; nulls 3.33 to 3.41) DEGENERATE | uerum sssiu milii fusum serum masse essem sinis uelut iesus socii iiiia sciui stabat sitis esiit ess
+   key (cell -> letter): k->a ke->o kee->c keee->p eeek->_ eeekee->n eeeek->_ p->_ pee->m peee->_ t->r te->l tee->g teee->f eeete->d ee->_ eee->e eeee->s see->u seee->i seeee->t seekee->b seeekee->h
+   shifts (to the largest class): ·:19 -:0 qo:6 o:16 y:16 ol:19 l:0 d:0 qol:0 r:0 s:22 q:7 sol:0 eeo:17 dy:16 dal:12 al:8
+   read stream, text:
+      |pseeeok|y odaiir|∅| qoy|∅| o|fsee|od eey|peee|y y|peee|dy ain|∅| eeo|f|o |eeepe|dy
+      -> fe
+      d|eee|y ad|ee|ody y|keteee|y |eee|dy y|te|dy dy|∅| |eeeteee|dy ls|∅|
+      -> eieu
+      oaiin|∅| |seetee|y |teee|dy oloy|∅| y|kee|dy ol|eee|dy dal|∅| y|∅| |seeee|y s|∅| aiin|∅| s|∅|
+      -> ftt
+      qo|ke|dy |eee|os y|te|dy qo|ke|dy y|te|dy |eeeke|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> ueuuu
+      lines 1 to 12 read: fe / eieu / ftt / ueuuu / ifiuf / muiu / iiuiu / m / iies / ieou / uuuie / mdsueu
+   read stream, null 0:
+      |polke|y odaiir|∅| qoy|∅| o|ke|od eey|peee|y y|k|dy ain|∅| eeo|etee|o |eeete|dy
+      -> cop
+      d|seeee|y ad|ee|ody y|keteee|y |ee|dy y|fee|dy dy|∅| |eek|dy ls|∅|
+      -> s
+      oaiin|∅| |eee|y |seee|dy oloy|∅| y|t|dy ol|eee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> esite
+      qo|k|dy |seee|os y|te|dy qo|kalke|dy y|kee|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> isuam
+      lines 1 to 12 read: cop / s / esite / isuam / ensneiim / tue / uisur / aeunep / ti / eicu / euuuise / isii
+
+manuscript: within the null: verdict gain -0.002, spread 0.013
+
+done in 179 s
+
+######## ms_h3_row_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 3 (remotefox reading): 1137 lines, 11531 words, 312 core types, empty core 22.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:1399 ke:409 kee:973 keee:270 keeee:45 eek:39 eeeek:64 eeeeke:45 f:35 p:186 pee:114 peee:170 t:854 te:282 tee:407 teee:158 eetee:41 ee:634 eee:903 eeee:227 see:203 seee:433 seeee:142
+   frame classes (17, words with a core of a cell): -:2955 o:1835 qo:1666 l:514 y:308 ol:193 eeo:109 d:73 al:45 eeeo:36 q:20 r:19 eeol:17 dal:17 a:16 lo:15 ·:195
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   prediction of the review (voynich-24, written before the numbers): no. Across the book the start of the word and its core are nearly bound (units1 0.433 against 0.49 of a fixed rule; machines whose alphabet turns with the state mix it to about 0.19), and a key turned per frame class would mix it too; a gain here is a surprise to be checked, not a hit
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 90% of the words with a core), 17 classes, 8033 words | breaker's bits: text 4.021 | null 4.006 (4.011 3.996 4.006 4.009; spread 0.016) | gain -0.015 | lexicon 0.04, nulls 0.04 to 0.05
+   verdict score (letter or foreign piece): text 3.849 (F 0.85) | null 3.856 (3.841 3.865 3.865 3.852; spread 0.024; F 0.85 0.95 0.95 0.90) | gain +0.007
+   read stream: 6295 letters, entropy 3.34 (held-out text of that length 3.92; nulls 3.34 to 3.40) DEGENERATE | uidit suiii uisis iussu teste ustis iesus esiit sitis ignes esset uiuus iesum testas ssuii esiit ses
+   key (cell -> letter): k->_ ke->f kee->p keee->d keeee->h eek->b eeeek->u eeeeke->_ f->_ p->a pee->g peee->l t->_ te->r tee->c teee->o eetee->n ee->i eee->s eeee->e see->_ seee->t seeee->m
+   shifts (to the largest class): ·:5 -:0 o:17 qo:6 l:5 y:6 ol:6 eeo:17 d:0 al:4 eeeo:17 q:17 r:10 eeol:5 dal:5 a:5 lo:6
+   read stream, text:
+      |k|or eeol|f|y |seeofee|y o|t|oraleey eeo|fee|ol |see|oly o|t|aly dal|∅| m|∅|
+      -> dss
+      d|see|odal or|∅| |kee|y ol|eee|ar |ee|ar |t|al y|t|al y|t|ar oleeo|k|al
+      -> piuus
+      y|keee|od dalaldam|∅| y|t|am eeo|t|y o|tee|y o|t|aly |seeot|y s|∅|
+      -> uss
+      d|see|or |see|olar aiin|∅| |see|alom |see|aly dal|ee|y o|te|om dal|∅|
+      -> e
+      lines 1 to 12 read: dss / piuus / uss / e / issiiui / siese / uesc / liee / em / sssie / hiis / isiu
+   read stream, null 0:
+      |seeeekee|or eeol|k|y |ee|y o|keee|oraleey eeo|k|ol |eee|oly o|keeee|aly dal|∅| m|∅|
+      -> sseig
+      d|eeee|odal or|∅| |eee|y ol|teeee|ar |see|ar |seee|al y|kee|al y|t|ar oleeo|k|al
+      -> tiute
+      y|t|od dalaldam|∅| y|kee|am eeo|k|y o|t|y o|t|aly |seee|y s|∅|
+      -> eteii
+      d|ee|or |eee|olar aiin|∅| |ee|alom |kee|aly dal|eee|y o|pee|om dal|∅|
+      -> siscrr
+      lines 1 to 12 read: sseig / tiute / eteii / siscrr / sususc / auauitc / tesueii / nusflil / tsi / uuer / asubu / ditnr
+
+manuscript: within the null: verdict gain +0.007, spread 0.024
+
+done in 217 s
+
+######## ms_pages_row_castilian
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f49v,f58r,f66r,f85r1,f85r2 (remotefox reading): 135 lines, 1177 words, 101 core types, empty core 26.8%; variant shift; language castilian (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:110 ke:43 kee:48 keee:15 ksee:5 eeek:6 eeeke:6 eeekee:6 f:6 p:14 fee:8 pee:16 peee:13 t:86 te:36 tee:34 teee:19 ee:93 eee:60 eeee:12 see:43 seee:55 seeee:10
+   frame classes (17, words with a core of a cell): -:307 o:143 qo:120 y:48 eeo:26 ol:21 d:16 l:14 dal:6 eeeo:3 eeol:5 al:4 s:4 r:3 od:3 oleeo:2 ·:19
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   castilian  23 cells (cover 86% of the words with a core), 17 classes, 744 words | breaker's bits: text 3.880 | null 3.910 (3.909 3.915 3.893 3.922; spread 0.028) | gain +0.030 | lexicon 0.07, nulls 0.05 to 0.10
+   verdict score (letter or foreign piece): text 3.945 (F 0.90) | null 3.938 (3.920 3.953 3.948 3.932; spread 0.034; F 0.85 0.90 0.90 0.85) | gain -0.007
+   read stream: 516 letters, entropy 3.46 (held-out text of that length 3.76; nulls 3.43 to 3.47) DEGENERATE | essen estis braso asente uiesse geres essas
+   key (cell -> letter): k->n ke->h kee->g keee->l ksee->p eeek->d eeeke->_ eeekee->i f->_ p->r fee->u pee->m peee->o t->t te->f tee->b teee->c ee->e eee->_ eeee->s see->a seee->_ seeee->_
+   shifts (to the largest class): ·:1 -:0 o:17 qo:6 y:17 eeo:5 ol:5 d:0 l:11 dal:18 eeeo:13 eeol:14 al:13 s:1 r:14 od:1 oleeo:10
+   read stream, text:
+      oeeo|kee|y |keee|y daiin|∅| dain|∅| eeo|k|am
+      -> hl
+      qo|ke|ol eeo|kee|ody o|t|ol |kee|os |ee|ol daiin|∅|
+      -> asge
+      |fee|oeeor |see|ol |tee|ol o|peee|odal d|ee|sy eeo|tee|y
+      -> uabeu
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |tee|ol o|keeok|ol
+      -> eaab
+      lines 1 to 12 read: hl / asge / uabeu / eaab / ade / reu / saee / eeepa / ule / eee / delg / ueee
+   read stream, null 0:
+      oeeo|kee|y |eee|y daiin|∅| dain|∅| eeo|keeok|am
+      -> m
+      qo|teee|ol eeo|kee|ody o|t|ol |ee|os |ee|ol daiin|∅|
+      -> uiess
+      |ee|oeeor |ee|ol |eee|ol o|tee|odal d|ee|sy eeo|tee|y
+      -> ssisr
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |kee|ol o|keeok|ol
+      -> siif
+      lines 1 to 12 read: m / uiess / ssisr / siif / ies / cer / agss / assi / rf / ess / ssss / assq
+
+manuscript: within the null: verdict gain -0.007, spread 0.034
+
+done in 116 s
+
+######## ms_pages_row_enhg
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f49v,f58r,f66r,f85r1,f85r2 (remotefox reading): 135 lines, 1177 words, 101 core types, empty core 26.8%; variant shift; language enhg (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:110 ke:43 kee:48 keee:15 ksee:5 eeek:6 eeeke:6 eeekee:6 f:6 p:14 fee:8 pee:16 peee:13 t:86 te:36 tee:34 teee:19 ee:93 eee:60 eeee:12 see:43 seee:55 seeee:10
+   frame classes (17, words with a core of a cell): -:307 o:143 qo:120 y:48 eeo:26 ol:21 d:16 l:14 dal:6 eeeo:3 eeol:5 al:4 s:4 r:3 od:3 oleeo:2 ·:19
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   enhg       23 cells (cover 86% of the words with a core), 17 classes, 744 words | breaker's bits: text 3.872 | null 3.881 (3.894 3.906 3.846 3.877; spread 0.060) | gain +0.009 | lexicon 0.06, nulls 0.04 to 0.13
+   verdict score (letter or foreign piece): text 3.922 (F 0.75) | null 3.940 (3.936 3.945 3.952 3.927; spread 0.025; F 0.85 0.90 0.90 0.85) | gain +0.018
+   read stream: 570 letters, entropy 3.51 (held-out text of that length 3.88; nulls 3.46 to 3.47) DEGENERATE | cnient frena susses sehse deins sssis ceine
+   key (cell -> letter): k->_ ke->h kee->b keee->m ksee->p eeek->_ eeeke->_ eeekee->u f->_ p->r fee->t pee->l peee->a t->c te->o tee->f teee->g ee->i eee->_ eeee->n see->e seee->s seeee->d
+   shifts (to the largest class): ·:1 -:0 o:17 qo:6 y:17 eeo:5 ol:7 d:0 l:1 dal:12 eeeo:11 eeol:3 al:2 s:7 r:9 od:8 oleeo:3
+   read stream, text:
+      oeeo|kee|y |keee|y daiin|∅| dain|∅| eeo|k|am
+      -> hm
+      qo|ke|ol eeo|kee|ody o|t|ol |kee|os |ee|ol daiin|∅|
+      -> enbi
+      |fee|oeeor |see|ol |tee|ol o|peee|odal d|ee|sy eeo|tee|y
+      -> tefit
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |tee|ol o|keeok|ol
+      -> ieef
+      lines 1 to 12 read: hm / enbi / tefit / ieef / etsi / rit / neii / iiipe / tmi / iii / ib / tiii
+   read stream, null 0:
+      oeeo|kee|y |eee|y daiin|∅| dain|∅| eeo|keeok|am
+      -> bn
+      qo|teee|ol eeo|kee|ody o|t|ol |ee|os |ee|ol daiin|∅|
+      -> hiee
+      |ee|oeeor |ee|ol |eee|ol o|tee|odal d|ee|sy eeo|tee|y
+      -> eenseh
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |kee|ol o|keeok|ol
+      -> ec
+      lines 1 to 12 read: bn / hiee / eenseh / ec / ene / ngnnnh / infee / ee / nhc / nnee / eefe / eep
+
+manuscript: within the null: verdict gain +0.018, spread 0.025
+
+done in 44 s
+
+######## ms_pages_row_frm
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f49v,f58r,f66r,f85r1,f85r2 (remotefox reading): 135 lines, 1177 words, 101 core types, empty core 26.8%; variant shift; language frm (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:110 ke:43 kee:48 keee:15 ksee:5 eeek:6 eeeke:6 eeekee:6 f:6 p:14 fee:8 pee:16 peee:13 t:86 te:36 tee:34 teee:19 ee:93 eee:60 eeee:12 see:43 seee:55 seeee:10
+   frame classes (17, words with a core of a cell): -:307 o:143 qo:120 y:48 eeo:26 ol:21 d:16 l:14 dal:6 eeeo:3 eeol:5 al:4 s:4 r:3 od:3 oleeo:2 ·:19
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   frm        23 cells (cover 86% of the words with a core), 17 classes, 744 words | breaker's bits: text 3.803 | null 3.860 (3.875 3.867 3.886 3.810; spread 0.077) | gain +0.057 | lexicon 0.08, nulls 0.02 to 0.07
+   verdict score (letter or foreign piece): text 3.943 (F 0.85) | null 3.947 (3.935 3.941 3.958 3.954; spread 0.023; F 0.85 0.85 0.95 0.95) | gain +0.004
+   read stream: 565 letters, entropy 3.39 (held-out text of that length 3.84; nulls 3.40 to 3.45) DEGENERATE | ssiiiie seise leesse ueoit temps tiede bonne estas
+   key (cell -> letter): k->u ke->o kee->g keee->m ksee->b eeek->r eeeke->_ eeekee->n f->_ p->_ fee->a pee->d peee->q t->l te->p tee->c teee->f ee->e eee->t eeee->s see->i seee->_ seeee->_
+   shifts (to the largest class): ·:0 -:0 o:17 qo:6 y:17 eeo:5 ol:1 d:0 l:1 dal:0 eeeo:6 eeol:14 al:4 s:0 r:11 od:1 oleeo:5
+   read stream, text:
+      oeeo|kee|y |keee|y daiin|∅| dain|∅| eeo|k|am
+      -> gmt
+      qo|ke|ol eeo|kee|ody o|t|ol |kee|os |ee|ol daiin|∅|
+      -> tisge
+      |fee|oeeor |see|ol |tee|ol o|peee|odal d|ee|sy eeo|tee|y
+      -> aictea
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |tee|ol o|keeok|ol
+      -> eiic
+      lines 1 to 12 read: gmt / tisge / aictea / eiic / ie / teta / sitee / eeebi / ttame / teee / reg / atetee
+   read stream, null 0:
+      oeeo|kee|y |eee|y daiin|∅| dain|∅| eeo|keeok|am
+      -> d
+      qo|teee|ol eeo|kee|ody o|t|ol |ee|os |ee|ol daiin|∅|
+      -> lstee
+      |ee|oeeor |ee|ol |eee|ol o|tee|odal d|ee|sy eeo|tee|y
+      -> eeiel
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |kee|ol o|keeok|ol
+      -> essb
+      lines 1 to 12 read: d / lstee / eeiel / essb / sle / pl / tfee / scees / clb / ee / eee / mseeq
+
+manuscript: within the null: verdict gain +0.004, spread 0.023
+
+done in 27 s
+
+######## ms_pages_row_italianmed
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f49v,f58r,f66r,f85r1,f85r2 (remotefox reading): 135 lines, 1177 words, 101 core types, empty core 26.8%; variant shift; language italianmed (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:110 ke:43 kee:48 keee:15 ksee:5 eeek:6 eeeke:6 eeekee:6 f:6 p:14 fee:8 pee:16 peee:13 t:86 te:36 tee:34 teee:19 ee:93 eee:60 eeee:12 see:43 seee:55 seeee:10
+   frame classes (17, words with a core of a cell): -:307 o:143 qo:120 y:48 eeo:26 ol:21 d:16 l:14 dal:6 eeeo:3 eeol:5 al:4 s:4 r:3 od:3 oleeo:2 ·:19
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   italianmed 23 cells (cover 86% of the words with a core), 17 classes, 744 words | breaker's bits: text 3.883 | null 3.907 (3.926 3.868 3.937 3.896; spread 0.069) | gain +0.024 | lexicon 0.05, nulls 0.01 to 0.05
+   verdict score (letter or foreign piece): text 3.952 (F 0.90) | null 3.951 (3.965 3.923 3.956 3.960; spread 0.042; F 0.95 0.75 0.95 0.95) | gain -0.001
+   read stream: 510 letters, entropy 3.42 (held-out text of that length 3.87; nulls 3.43 to 3.50) DEGENERATE | lessa altra nette torno metti
+   key (cell -> letter): k->r ke->h kee->m keee->d ksee->g eeek->l eeeke->_ eeekee->_ f->s p->_ fee->n pee->f peee->o t->c te->b tee->p teee->u ee->e eee->_ eeee->t see->a seee->_ seeee->i
+   shifts (to the largest class): ·:1 -:0 o:17 qo:6 y:17 eeo:5 ol:5 d:0 l:1 dal:18 eeeo:6 eeol:14 al:9 s:22 r:11 od:6 oleeo:1
+   read stream, text:
+      oeeo|kee|y |keee|y daiin|∅| dain|∅| eeo|k|am
+      -> hd
+      qo|ke|ol eeo|kee|ody o|t|ol |kee|os |ee|ol daiin|∅|
+      -> atme
+      |fee|oeeor |see|ol |tee|ol o|peee|odal d|ee|sy eeo|tee|y
+      -> napen
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |tee|ol o|keeok|ol
+      -> eaap
+      lines 1 to 12 read: hd / atme / napen / eaap / ase / en / taee / eeega / nde / eee / lem / neee
+   read stream, null 0:
+      oeeo|kee|y |eee|y daiin|∅| dain|∅| eeo|keeok|am
+      -> m
+      qo|teee|ol eeo|kee|ody o|t|ol |ee|os |ee|ol daiin|∅|
+      -> see
+      |ee|oeeor |ee|ol |eee|ol o|tee|odal d|ee|sy eeo|tee|y
+      -> eeeo
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |kee|ol o|keeok|ol
+      -> ed
+      lines 1 to 12 read: m / see / eeeo / ed / ie / po / tbee / tcee / cod / ee / eepe / rteeh
+
+manuscript: within the null: verdict gain -0.001, spread 0.042
+
+done in 28 s
+
+######## ms_pages_row_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f49v,f58r,f66r,f85r1,f85r2 (remotefox reading): 135 lines, 1177 words, 101 core types, empty core 26.8%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:110 ke:43 kee:48 keee:15 ksee:5 eeek:6 eeeke:6 eeekee:6 f:6 p:14 fee:8 pee:16 peee:13 t:86 te:36 tee:34 teee:19 ee:93 eee:60 eeee:12 see:43 seee:55 seeee:10
+   frame classes (17, words with a core of a cell): -:307 o:143 qo:120 y:48 eeo:26 ol:21 d:16 l:14 dal:6 eeeo:3 eeol:5 al:4 s:4 r:3 od:3 oleeo:2 ·:19
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 86% of the words with a core), 17 classes, 744 words | breaker's bits: text 3.905 | null 3.936 (3.931 3.944 3.958 3.912; spread 0.047) | gain +0.031 | lexicon 0.08, nulls 0.04 to 0.09
+   verdict score (letter or foreign piece): text 3.926 (F 0.85) | null 3.949 (3.953 3.950 3.955 3.939; spread 0.016; F 0.90 0.90 0.95 0.85) | gain +0.024
+   read stream: 534 letters, entropy 3.45 (held-out text of that length 3.84; nulls 3.44 to 3.52) DEGENERATE | ciiii uisus sidia ducum iuris uteris binis cosis
+   key (cell -> letter): k->d ke->l kee->b keee->c ksee->f eeek->m eeeke->_ eeekee->_ f->_ p->n fee->r pee->h peee->a t->_ te->o tee->g teee->p ee->i eee->_ eeee->s see->e seee->u seeee->t
+   shifts (to the largest class): ·:1 -:0 o:17 qo:6 y:17 eeo:5 ol:5 d:22 l:11 dal:18 eeeo:3 eeol:17 al:5 s:22 r:9 od:21 oleeo:11
+   read stream, text:
+      oeeo|kee|y |keee|y daiin|∅| dain|∅| eeo|k|am
+      -> lc
+      qo|ke|ol eeo|kee|ody o|t|ol |kee|os |ee|ol daiin|∅|
+      -> esbi
+      |fee|oeeor |see|ol |tee|ol o|peee|odal d|ee|sy eeo|tee|y
+      -> regr
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |tee|ol o|keeok|ol
+      -> eeg
+      lines 1 to 12 read: lc / esbi / regr / eeg / eru / nisr / seii / iiife / rci / iii / mib / riii
+   read stream, null 0:
+      oeeo|kee|y |eee|y daiin|∅| dain|∅| eeo|keeok|am
+      -> cs
+      qo|teee|ol eeo|kee|ody o|t|ol |ee|os |ee|ol daiin|∅|
+      -> ueii
+      |ee|oeeor |ee|ol |eee|ol o|tee|odal d|ee|sy eeo|tee|y
+      -> iistiu
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |kee|ol o|keeok|ol
+      -> ip
+      lines 1 to 12 read: cs / ueii / iistiu / ip / si / sfsssu / esdii / ii / sup / ssii / iisi / miiq
+
+manuscript: within the null: verdict gain +0.024, spread 0.016
+
+done in 31 s
+
+######## ms_pages_row_me
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f49v,f58r,f66r,f85r1,f85r2 (remotefox reading): 135 lines, 1177 words, 101 core types, empty core 26.8%; variant shift; language me (20 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 24 cores ordered by the sign's place on the row of seventeen, 24 turns): k:110 ke:43 kee:48 keee:15 ksee:5 eeek:6 eeeke:6 eeekee:6 f:6 p:14 fee:8 pee:16 peee:13 t:86 te:36 tee:34 teee:19 eetee:5 ee:93 eee:60 eeee:12 see:43 seee:55 seeee:10
+   frame classes (17, words with a core of a cell): -:312 o:143 qo:120 y:48 eeo:26 ol:21 d:16 l:14 dal:6 eeeo:3 eeol:5 al:4 s:4 r:3 od:3 oleeo:2 ·:19
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   me         24 cells (cover 87% of the words with a core), 17 classes, 749 words | breaker's bits: text 3.928 | null 3.940 (3.913 3.965 3.940 3.944; spread 0.051) | gain +0.013 | lexicon 0.09, nulls 0.06 to 0.11
+   verdict score (letter or foreign piece): text 3.988 (F 0.95) | null 3.986 (3.978 3.978 3.994 3.993; spread 0.016; F 0.90 0.90 0.95 0.95) | gain -0.002
+   read stream: 480 letters, entropy 3.34 (held-out text of that length 3.84; nulls 3.29 to 3.35) DEGENERATE | liiii ioine urite iiiic conan neuire agein imago
+   key (cell -> letter): k->_ ke->f kee->d keee->h ksee->o eeek->n eeeke->a eeekee->_ f->r p->_ fee->l pee->m peee->c t->s te->þ tee->b teee->g eetee->t ee->i eee->_ eeee->_ see->e seee->_ seeee->u
+   shifts (to the largest class): ·:1 -:0 o:19 qo:6 y:18 eeo:5 ol:22 d:0 l:1 dal:1 eeeo:3 eeol:4 al:0 s:1 r:22 od:11 oleeo:3
+   read stream, text:
+      oeeo|kee|y |keee|y daiin|∅| dain|∅| eeo|k|am
+      -> fh
+      qo|ke|ol eeo|kee|ody o|t|ol |kee|os |ee|ol daiin|∅|
+      -> eidi
+      |fee|oeeor |see|ol |tee|ol o|peee|odal d|ee|sy eeo|tee|y
+      -> lebtil
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |tee|ol o|keeok|ol
+      -> ieeb
+      lines 1 to 12 read: fh / eidi / lebtil / ieeb / ei / il / eii / iiioe / lhi / iii / nidt / liii
+   read stream, null 0:
+      oeeo|kee|y |eee|y daiin|∅| dain|∅| eeo|keeok|am
+      -> b
+      qo|teee|ol eeo|kee|ody o|t|ol |ee|os |ee|ol daiin|∅|
+      -> beiii
+      |ee|oeeor |ee|ol |eee|ol o|tee|odal d|ee|sy eeo|tee|y
+      -> iisib
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |kee|ol o|keeok|ol
+      -> ieed
+      lines 1 to 12 read: b / beiii / iisib / ieed / enoi / tb / sfii / eriie / rbd / ii / iiio / ueiim
+
+manuscript: within the null: verdict gain -0.002, spread 0.016
+
+done in 67 s
+
+######## ms_pages_row_mhg
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f49v,f58r,f66r,f85r1,f85r2 (remotefox reading): 135 lines, 1177 words, 101 core types, empty core 26.8%; variant shift; language mhg (18 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 22 cores ordered by the sign's place on the row of seventeen, 22 turns): k:110 ke:43 kee:48 keee:15 eeek:6 eeeke:6 eeekee:6 f:6 p:14 fee:8 pee:16 peee:13 t:86 te:36 tee:34 teee:19 ee:93 eee:60 eeee:12 see:43 seee:55 seeee:10
+   frame classes (17, words with a core of a cell): -:305 o:142 qo:118 y:48 eeo:26 ol:21 d:16 l:14 dal:6 eeeo:3 eeol:5 al:4 s:4 r:3 od:3 oleeo:2 ·:19
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   mhg        22 cells (cover 86% of the words with a core), 17 classes, 739 words | breaker's bits: text 3.821 | null 3.817 (3.775 3.830 3.835 3.826; spread 0.059) | gain -0.005 | lexicon 0.09, nulls 0.06 to 0.09
+   verdict score (letter or foreign piece): text 3.861 (F 0.65) | null 3.911 (3.909 3.922 3.909 3.903; spread 0.019; F 0.85 0.90 0.85 0.85) | gain +0.049
+   read stream: 592 letters, entropy 3.46 (held-out text of that length 3.79; nulls 3.32 to 3.43) DEGENERATE | essen einer seime niene neman fluet sinne suget digen hornes sunde
+   key (cell -> letter): k->_ ke->l kee->h keee->g eeek->m eeeke->_ eeekee->_ f->_ p->r fee->t pee->b peee->a t->_ te->o tee->c teee->f ee->e eee->s eeee->n see->i seee->u seeee->d
+   shifts (to the largest class): ·:13 -:0 o:16 qo:6 y:16 eeo:5 ol:12 d:0 l:17 dal:0 eeeo:8 eeol:13 al:20 s:5 r:9 od:0 oleeo:3
+   read stream, text:
+      oeeo|kee|y |keee|y daiin|∅| dain|∅| eeo|k|am
+      -> ags
+      qo|ke|ol eeo|kee|ody o|t|ol |kee|os |ee|ol daiin|∅|
+      -> sinhe
+      |fee|oeeor |see|ol |tee|ol o|peee|odal d|ee|sy eeo|tee|y
+      -> ticset
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |tee|ol o|keeok|ol
+      -> eiic
+      lines 1 to 12 read: ags / sinhe / ticset / eiic / itue / rsest / nisee / eeei / sstge / seee / meh / tsesee
+   read stream, null 0:
+      oeeo|kee|y |eee|y daiin|∅| dain|∅| eeo|keeok|am
+      -> i
+      qo|teee|ol eeo|kee|ody o|t|ol |ee|os |ee|ol daiin|∅|
+      -> oenn
+      |ee|oeeor |ee|ol |eee|ol o|tee|odal d|ee|sy eeo|tee|y
+      -> nnine
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |kee|ol o|keeok|ol
+      -> nh
+      lines 1 to 12 read: i / oenn / nnine / nh / in / iririe / aicnn / ubnn / ibeh / rinn / nnen / unn
+
+manuscript: within the null: verdict gain +0.049, spread 0.019
+
+done in 28 s
+
+######## ms_pages_row_occitan
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f49v,f58r,f66r,f85r1,f85r2 (remotefox reading): 135 lines, 1177 words, 101 core types, empty core 26.8%; variant shift; language occitan (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 23 cores ordered by the sign's place on the row of seventeen, 23 turns): k:110 ke:43 kee:48 keee:15 ksee:5 eeek:6 eeeke:6 eeekee:6 f:6 p:14 fee:8 pee:16 peee:13 t:86 te:36 tee:34 teee:19 ee:93 eee:60 eeee:12 see:43 seee:55 seeee:10
+   frame classes (17, words with a core of a cell): -:307 o:143 qo:120 y:48 eeo:26 ol:21 d:16 l:14 dal:6 eeeo:3 eeol:5 al:4 s:4 r:3 od:3 oleeo:2 ·:19
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   occitan    23 cells (cover 86% of the words with a core), 17 classes, 744 words | breaker's bits: text 3.843 | null 3.859 (3.839 3.876 3.853 3.868; spread 0.037) | gain +0.016 | lexicon 0.08, nulls 0.06 to 0.12
+   verdict score (letter or foreign piece): text 3.930 (F 0.85) | null 3.942 (3.930 3.943 3.947 3.949; spread 0.020; F 0.85 0.85 0.90 0.85) | gain +0.012
+   read stream: 565 letters, entropy 3.44 (held-out text of that length 3.83; nulls 3.42 to 3.52) DEGENERATE | meses issis sssui uises ississ astre auets mesels uenes
+   key (cell -> letter): k->_ ke->l kee->p keee->n ksee->q eeek->t eeeke->u eeekee->_ f->_ p->_ fee->m pee->c peee->o t->d te->h tee->f teee->g ee->s eee->e eeee->i see->a seee->_ seeee->r
+   shifts (to the largest class): ·:17 -:0 o:17 qo:6 y:17 eeo:5 ol:0 d:0 l:20 dal:22 eeeo:5 eeol:14 al:0 s:1 r:0 od:0 oleeo:2
+   read stream, text:
+      oeeo|kee|y |keee|y daiin|∅| dain|∅| eeo|k|am
+      -> ne
+      qo|ke|ol eeo|kee|ody o|t|ol |kee|os |ee|ol daiin|∅|
+      -> eaips
+      |fee|oeeor |see|ol |tee|ol o|peee|odal d|ee|sy eeo|tee|y
+      -> mafesm
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |tee|ol o|keeok|ol
+      -> saaf
+      lines 1 to 12 read: ne / eaips / mafesm / saaf / ais / esem / iaess / sssqa / eemns / esss / tssp / mesess
+   read stream, null 0:
+      oeeo|kee|y |eee|y daiin|∅| dain|∅| eeo|keeok|am
+      -> m
+      qo|teee|ol eeo|kee|ody o|t|ol |ee|os |ee|ol daiin|∅|
+      -> uaiss
+      |ee|oeeor |ee|ol |eee|ol o|tee|odal d|ee|sy eeo|tee|y
+      -> ssesu
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |kee|ol o|keeok|ol
+      -> saac
+      lines 1 to 12 read: m / uaiss / ssesu / saac / aes / ou / iss / apssa / puc / ss / ssis / tassq
+
+manuscript: within the null: verdict gain +0.012, spread 0.020
+
+done in 30 s
+
+######## ms_pages_row_oldczech
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+pages f49v,f58r,f66r,f85r1,f85r2 (remotefox reading): 135 lines, 1177 words, 101 core types, empty core 26.8%; variant shift; language oldczech (16 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order row
+   cells (cycle of 19 cores ordered by the sign's place on the row of seventeen, 19 turns): k:110 ke:43 kee:48 keee:15 eeek:6 p:14 fee:8 pee:16 peee:13 t:86 te:36 tee:34 teee:19 ee:93 eee:60 eeee:12 see:43 seee:55 seeee:10
+   frame classes (17, words with a core of a cell): -:293 o:139 qo:117 y:48 eeo:26 ol:20 d:16 l:14 dal:6 eeeo:3 eeol:4 al:4 s:4 r:3 od:3 oleeo:2 ·:19
+
+== manuscript
+   prediction: the hypothesis holds -> verdict gain over the null above max(0.05, 3 x the spread of the null draws), the read stream not degenerate and with more words of the language than the nulls'; else the gain stays within the spread
+   bound: the control reads a plant up to the share of filler words it passed at (latin, hands 2+3: 0.5 passes, 0.85 does not); a no here holds only for a cipher with that much filler or less
+   anneal backend: native (x86_64, lib add0977de130)
+   oldczech   19 cells (cover 84% of the words with a core), 17 classes, 721 words | breaker's bits: text 3.712 | null 3.699 (3.718 3.716 3.687 3.675; spread 0.043) | gain -0.013 | lexicon 0.12, nulls 0.08 to 0.13
+   verdict score (letter or foreign piece): text 3.787 (F 0.85) | null 3.804 (3.804 3.812 3.804 3.798; spread 0.015; F 0.85 0.90 0.85 0.85) | gain +0.018
+   read stream: 562 letters, entropy 3.33 (held-out text of that length 3.83; nulls 3.31 to 3.36) DEGENERATE | siesi nesete sieci oiier uiieti iisti iedinu ostante uecnu dachu silne tacet
+   key (cell -> letter): k->n ke->c kee->b keee->_ eeek->r p->l fee->_ pee->o peee->a t->_ te->h tee->m teee->d ee->i eee->_ eeee->s see->e seee->u seeee->t
+   shifts (to the largest class): ·:1 -:0 o:13 qo:6 y:13 eeo:8 ol:5 d:0 l:6 dal:0 eeeo:3 eeol:6 al:0 s:18 r:4 od:0 oleeo:0
+   read stream, text:
+      oeeo|kee|y |keee|y daiin|∅| dain|∅| eeo|k|am
+      -> cm
+      qo|ke|ol eeo|kee|ody o|t|ol |kee|os |ee|ol daiin|∅|
+      -> isbi
+      |fee|oeeor |see|ol |tee|ol o|peee|odal d|ee|sy eeo|tee|y
+      -> emi
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |tee|ol o|keeok|ol
+      -> iiim
+      lines 1 to 12 read: cm / isbi / emi / iiim / imui / li / deii / iiii / i / miii / rib / imii
+   read stream, null 0:
+      oeeo|kee|y |eee|y daiin|∅| dain|∅| eeo|keeok|am
+      -> ha
+      qo|teee|ol eeo|kee|ody o|t|ol |ee|os |ee|ol daiin|∅|
+      -> suii
+      |ee|oeeor |ee|ol |eee|ol o|tee|odal d|ee|sy eeo|tee|y
+      -> iiai
+      d|ee|odeeol eeo|kee|odaiin eeo|kee|y |kee|ol o|keeok|ol
+      -> im
+      lines 1 to 12 read: ha / suii / iiai / im / uai / adasa / alii / eii / am / saii / iiii / teii
+
+manuscript: within the null: verdict gain +0.018, spread 0.015
+
+done in 36 s
+

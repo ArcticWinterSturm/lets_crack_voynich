@@ -1,0 +1,294 @@
+lamac_ramstav.py --reading remotefox --variant shift --order fixed --check: cap1 of I149 (one fixed key, no turn) in the frame of shift, the verdict by MixtureScore; latin, hands 2+3, local x86_64, 26 Oct 2026, one part a run
+prediction of the review (voynich-24, before the numbers): no up to 50 % filler words (I149), above that open; expected in the run: plant50 passes, 0.7 and 0.85 open
+prediction written 01:3x before plant30/plant40 fixed ran: the sequence share grows as (1-F)^2, 0.25 at F 0.5 -> 0.49 at 0.3, so the planted key about +0.04, at the edge of 0.05
+pass = verdict gain of the found key and of the planted key above max(0.05, 3 x the null spread), 12 of 16 letters, the read stream not degenerate
+result: no part passes; cap1 in this frame reads below 30 % filler words under the rule. The breaker's own bits (lamac.Scorer, I149's measure) see the plant: +0.398 / +0.320 / +0.215 / +0.006 / -0.007 at 0.3 / 0.4 / 0.5 / 0.7 / 0.85 with 14 / 13 / 13 / 4 / 0 letters back; the verdict does not, because the key the breaker anneals (Scorer's bits, it drops the cells the filler hits most) scores under the mixture below the planted key (0.3: found +0.033, planted +0.098)
+the manuscript is not run
+
+| run | words read | found key: text | null | spread | gain | letters back | planted key gain | part |
+|---|---|---|---|---|---|---|---|---|
+| ctl_plant30_fixed_latin | 16114 | 4.245 (F 0.50) | 4.278 | 0.001 | +0.033 | 14 | +0.098 | FAILED |
+| ctl_plant40_fixed_latin | 15937 | 4.290 (F 0.75) | 4.298 | 0.000 | +0.008 | 13 | +0.051 | FAILED |
+| ctl_plant50_fixed_latin | 15801 | 4.291 (F 0.85) | 4.294 | 0.000 | +0.002 | 13 | +0.020 | FAILED |
+| ctl_plant70_fixed_latin | 15481 | 4.214 (F 0.95) | 4.214 | 0.000 | +0.000 | 4 | +0.002 | FAILED |
+| ctl_plant85_fixed_latin | 15179 | 4.082 (F 0.95) | 4.082 | 0.001 | -0.001 | 0 | -0.000 | FAILED |
+| ctl_shuffled_fixed_latin | 14935 | 3.850 (F 0.95) | 3.850 | 0.001 | -0.000 | - | - | PASSED |
+
+######## ctl_plant30_fixed_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order fixed
+   cells (cap1: one fixed key over 23 cores, no turn (the cycle of row, one turn)): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== check: the real lines, their frames, the cores replaced by one key letter -> cell turned per frame class (planted shifts drawn at random; the plant's order same), 1 cell(s) at most a letter, 4% wrong cores, 2% letters skipped; filler = cores of the book drawn by their counts
+   prediction: a plant gives a verdict gain above max(0.05, 3 x the null spread) for the found key AND for the planted key and shifts, at least 12 of the 16 commonest letters back and a read stream that is not degenerate; shuffled: gain within the null spread
+   expected beforehand (written before the numbers): cap1, one fixed key: plant50 passes (I149's cap1 read 50 %), 0.7 and 0.85 open
+
+-- plant30: a share 0.30 of the words with a core filler, 11589 letters planted
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 97% of the words with a core), 17 classes, 16114 words | breaker's bits: text 3.859 | null 4.257 (4.258 4.261 4.255 4.253; spread 0.007) | gain +0.398 | lexicon 0.18, nulls 0.02 to 0.03
+   verdict score (letter or foreign piece): text 4.245 (F 0.50) | null 4.278 (4.278 4.278 4.278 4.278; spread 0.001; F 0.95 0.95 0.95 0.95) | gain +0.033
+   read stream: 12872 letters, entropy 3.88 (held-out text of that length 3.92; nulls 3.86 to 3.87) | thoma parti erunt thomam libro fuisse uinum comperit inter natur caeli fatum tamen inferiori isopo m
+   verdict score of the planted key and shifts: 4.180 (F 0.35), gain over the nulls +0.098
+   letters back: 14 of the 16 commonest; planted letters read right 91% of 11589
+   planted key: eeee->i pee->e keee->a eeeet->u seee->t peee->s ee->n seekee->r eeekee->o see->m eeeek->c ke->l kee->d kseee->p eee->q teee->f
+   planted shifts (to the largest class): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   key (cell -> letter): k->_ ke->l kee->_ keee->a kseee->p eeek->h eeekee->o eeeek->c p->g pee->e peee->s t->_ te->_ tee->d teee->f eeeet->u ee->n eee->_ eeee->i see->m seee->t seeee->b seekee->r
+   shifts (to the largest class): ·:0 -:0 qo:0 o:0 l:0 y:0 ol:0 d:0 eeo:0 qol:0 q:0 r:0 al:0 s:0 eeeo:0 dal:0 sol:0
+   read stream, text:
+      |eeeet|y odaiir|∅| qoy|∅| o|ee|od eey|ee|y y|fee|dy ain|∅| eeo|te|o |keee|dy
+      -> unna
+      d|eeek|y ad|ee|ody y|eeeek|y |eeeet|dy y|see|dy dy|∅| |seee|dy ls|∅|
+      -> hncumt
+      oaiin|∅| |eeek|y |eeekee|dy oloy|∅| y|see|dy ol|keee|dy dal|∅| y|∅| |seee|y s|∅| aiin|∅| s|∅|
+      -> homat
+      qo|k|dy |keee|os y|eee|dy qo|eeeet|dy y|k|dy |eeee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> aui
+      lines 1 to 12 read: unna / hncumt / homat / aui / nateem / aibspa / rltimab / stroo / ici / sparti / hmuero / nnicom
+   read stream, null 0:
+      |see|y odaiir|∅| qoy|∅| o|keee|od eey|ee|y y|te|dy ain|∅| eeo|kee|o |eeeek|dy
+      -> uaptc
+      d|t|y ad|ee|ody y|eeeek|y |k|dy y|tee|dy dy|∅| |eeee|dy ls|∅|
+      -> oacfe
+      oaiin|∅| |pee|y |pee|dy oloy|∅| y|eeee|dy ol|pee|dy dal|∅| y|∅| |pee|y s|∅| aiin|∅| s|∅|
+      -> iieii
+      qo|eeeek|dy |kee|os y|eeeet|dy qo|keee|dy y|seee|dy |p|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> ctuq
+      lines 1 to 12 read: uaptc / oacfe / iieii / ctuq / ceprcn / iorqidu / uata / reeur / see / aesrili / isi / tt
+   plant30: FAILED
+
+check plant30 FAILED: the manuscript numbers of this variant are not to be trusted
+
+done in 427 s
+
+######## ctl_plant40_fixed_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order fixed
+   cells (cap1: one fixed key over 23 cores, no turn (the cycle of row, one turn)): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== check: the real lines, their frames, the cores replaced by one key letter -> cell turned per frame class (planted shifts drawn at random; the plant's order same), 1 cell(s) at most a letter, 4% wrong cores, 2% letters skipped; filler = cores of the book drawn by their counts
+   prediction: a plant gives a verdict gain above max(0.05, 3 x the null spread) for the found key AND for the planted key and shifts, at least 12 of the 16 commonest letters back and a read stream that is not degenerate; shuffled: gain within the null spread
+   expected beforehand (written before the numbers): cap1, one fixed key: plant50 passes (I149's cap1 read 50 %), 0.7 and 0.85 open
+
+-- plant40: a share 0.40 of the words with a core filler, 9936 letters planted
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 96% of the words with a core), 17 classes, 15937 words | breaker's bits: text 3.952 | null 4.272 (4.277 4.273 4.270 4.268; spread 0.008) | gain +0.320 | lexicon 0.11, nulls 0.02 to 0.03
+   verdict score (letter or foreign piece): text 4.290 (F 0.75) | null 4.298 (4.298 4.298 4.298 4.298; spread 0.000; F 0.95 0.95 0.95 0.95) | gain +0.008
+   read stream: 11617 letters, entropy 3.89 (held-out text of that length 3.92; nulls 3.88 to 3.90) | dicis crisi tatem fuisse inter uirtute sanat tione densa super inferiori entes uirtutes linas natis 
+   verdict score of the planted key and shifts: 4.247 (F 0.50), gain over the nulls +0.051
+   letters back: 13 of the 16 commonest; planted letters read right 88% of 9936
+   planted key: eeee->i pee->e keee->a eeeet->u seee->t peee->s ee->n seekee->r eeekee->o see->m eeeek->c ke->l kee->d kseee->p eee->q teee->f
+   planted shifts (to the largest class): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   key (cell -> letter): k->_ ke->_ kee->_ keee->a kseee->p eeek->h eeekee->o eeeek->c p->g pee->e peee->s t->_ te->d tee->l teee->f eeeet->u ee->n eee->_ eeee->i see->m seee->t seeee->b seekee->r
+   shifts (to the largest class): ·:0 -:0 qo:0 o:0 l:0 y:0 ol:0 d:0 eeo:0 qol:0 q:0 r:0 al:0 s:0 eeeo:0 dal:0 sol:0
+   read stream, text:
+      |eeeet|y odaiir|∅| qoy|∅| o|ee|od eey|ee|y y|fee|dy ain|∅| eeo|te|o |keee|dy
+      -> unnda
+      d|eeek|y ad|ee|ody y|eeeek|y |seee|dy y|eeeet|dy dy|∅| |see|dy ls|∅|
+      -> hnctum
+      oaiin|∅| |tee|y |ee|dy oloy|∅| y|seee|dy ol|eeek|dy dal|∅| y|∅| |k|y s|∅| aiin|∅| s|∅|
+      -> lnth
+      qo|eeekee|dy |kseee|os y|eee|dy qo|see|dy y|keee|dy |k|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> opma
+      lines 1 to 12 read: unnda / hnctum / lnth / opma / auina / tnees / madici / spblna / rst / itmeia / stroh / odicris
+   read stream, null 0:
+      |eeeet|y odaiir|∅| qoy|∅| o|keee|od eey|ee|y y|tee|dy ain|∅| eeo|eee|o |ke|dy
+      -> upt
+      d|ke|y ad|ee|ody y|eeeek|y |kee|dy y|p|dy dy|∅| |eeeek|dy ls|∅|
+      -> tcafc
+      oaiin|∅| |peee|y |t|dy oloy|∅| y|seee|dy ol|seekee|dy dal|∅| y|∅| |eeeek|y s|∅| aiin|∅| s|∅|
+      -> soirc
+      qo|keee|dy |t|os y|seekee|dy qo|te|dy y|eeeet|dy |eeeet|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> uord
+      lines 1 to 12 read: upt / tcafc / soirc / uord / aadaia / muis / ruinas / nu / o / stguie / bsuaih / lasetsu
+   plant40: FAILED
+
+check plant40 FAILED: the manuscript numbers of this variant are not to be trusted
+
+done in 430 s
+
+######## ctl_plant50_fixed_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order fixed
+   cells (cap1: one fixed key over 23 cores, no turn (the cycle of row, one turn)): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== check: the real lines, their frames, the cores replaced by one key letter -> cell turned per frame class (planted shifts drawn at random; the plant's order same), 1 cell(s) at most a letter, 4% wrong cores, 2% letters skipped; filler = cores of the book drawn by their counts
+   prediction: a plant gives a verdict gain above max(0.05, 3 x the null spread) for the found key AND for the planted key and shifts, at least 12 of the 16 commonest letters back and a read stream that is not degenerate; shuffled: gain within the null spread
+   expected beforehand (written before the numbers): cap1, one fixed key: plant50 passes (I149's cap1 read 50 %), 0.7 and 0.85 open
+
+-- plant50: a share 0.50 of the words with a core filler, 8295 letters planted
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 95% of the words with a core), 17 classes, 15801 words | breaker's bits: text 4.055 | null 4.270 (4.265 4.271 4.279 4.265; spread 0.014) | gain +0.215 | lexicon 0.09, nulls 0.02 to 0.03
+   verdict score (letter or foreign piece): text 4.291 (F 0.85) | null 4.294 (4.294 4.294 4.294 4.294; spread 0.000; F 0.95 0.95 0.95 0.95) | gain +0.002
+   read stream: 10770 letters, entropy 3.91 (held-out text of that length 3.92; nulls 3.88 to 3.90) | propter sancti fuisse parua citur uirtute ponentem stant sanat materia tanum ipsum tione amari perit
+   verdict score of the planted key and shifts: 4.274 (F 0.65), gain over the nulls +0.020
+   letters back: 13 of the 16 commonest; planted letters read right 88% of 8295
+   planted key: eeee->i pee->e keee->a eeeet->u seee->t peee->s ee->n seekee->r eeekee->o see->m eeeek->c ke->l kee->d kseee->p eee->q teee->f
+   planted shifts (to the largest class): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   key (cell -> letter): k->_ ke->_ kee->_ keee->a kseee->p eeek->h eeekee->o eeeek->c p->g pee->e peee->s t->_ te->d tee->l teee->f eeeet->u ee->n eee->_ eeee->i see->m seee->t seeee->b seekee->r
+   shifts (to the largest class): ·:0 -:0 qo:0 o:0 l:0 y:0 ol:0 d:0 eeo:0 qol:0 q:0 r:0 al:0 s:0 eeeo:0 dal:0 sol:0
+   read stream, text:
+      |kee|y odaiir|∅| qoy|∅| o|p|od eey|eeeet|y y|eee|dy ain|∅| eeo|eee|o |keee|dy
+      -> gua
+      d|ee|y ad|eee|ody y|kee|y |pee|dy y|kee|dy dy|∅| |kee|dy ls|∅|
+      -> ne
+      oaiin|∅| |t|y |seeete|dy oloy|∅| y|keee|dy ol|k|dy dal|∅| y|∅| |eeeek|y s|∅| aiin|∅| s|∅|
+      -> ac
+      qo|eeeet|dy |see|os y|seee|dy qo|k|dy y|eeek|dy |kseee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> umthp
+      lines 1 to 12 read: gua / ne / ac / umthp / omaa / uinant / euem / afd / ti / gtncsi / stpeia / rtimhl
+   read stream, null 0:
+      |eeeetee|y odaiir|∅| qoy|∅| o|keee|od eey|eeeet|y y|f|dy ain|∅| eeo|eeee|o |see|dy
+      -> eo
+      d|eeee|y ad|eee|ody y|kee|y |eee|dy y|p|dy dy|∅| |keee|dy ls|∅|
+      -> eg
+      oaiin|∅| |see|y |eee|dy oloy|∅| y|seekee|dy ol|eeeek|dy dal|∅| y|∅| |see|y s|∅| aiin|∅| s|∅|
+      -> onco
+      qo|eeet|dy |pee|os y|ke|dy qo|kee|dy y|eee|dy |t|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> ats
+      lines 1 to 12 read: eo / eg / onco / ats / tufai / ehi / iuihs / nceueu / ea / tpbo / maet / ieiar
+   plant50: FAILED
+
+check plant50 FAILED: the manuscript numbers of this variant are not to be trusted
+
+done in 388 s
+
+######## ctl_plant70_fixed_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order fixed
+   cells (cap1: one fixed key over 23 cores, no turn (the cycle of row, one turn)): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== check: the real lines, their frames, the cores replaced by one key letter -> cell turned per frame class (planted shifts drawn at random; the plant's order same), 1 cell(s) at most a letter, 4% wrong cores, 2% letters skipped; filler = cores of the book drawn by their counts
+   prediction: a plant gives a verdict gain above max(0.05, 3 x the null spread) for the found key AND for the planted key and shifts, at least 12 of the 16 commonest letters back and a read stream that is not degenerate; shuffled: gain within the null spread
+   expected beforehand (written before the numbers): cap1, one fixed key: plant50 passes (I149's cap1 read 50 %), 0.7 and 0.85 open
+
+-- plant70: a share 0.70 of the words with a core filler, 4999 letters planted
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 93% of the words with a core), 17 classes, 15481 words | breaker's bits: text 4.206 | null 4.212 (4.215 4.204 4.216 4.213; spread 0.012) | gain +0.006 | lexicon 0.02, nulls 0.02 to 0.03
+   verdict score (letter or foreign piece): text 4.214 (F 0.95) | null 4.214 (4.214 4.214 4.214 4.214; spread 0.000; F 0.95 0.95 0.95 0.95) | gain +0.000
+   read stream: 10445 letters, entropy 3.79 (held-out text of that length 3.92; nulls 3.77 to 3.79) | uincit liiii lecti facie tamen genuit uiris mumie uitia etati pasta uidet senas tergo multa uiola te
+   verdict score of the planted key and shifts: 4.213 (F 0.95), gain over the nulls +0.002
+   letters back: 4 of the 16 commonest; planted letters read right 32% of 4999
+   planted key: eeee->i pee->e keee->a seee->t eeeet->u peee->s ee->n seekee->r eeekee->o see->m eeeek->c ke->l kee->d kseee->p seeee->b eee->q
+   planted shifts (to the largest class): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   key (cell -> letter): k->i ke->_ kee->_ keee->a kseee->f eeek->h eeekee->o eeeek->d p->b pee->u peee->s t->_ te->c tee->m teee->g eeeet->r ee->_ eee->e eeee->_ see->n seee->t seeee->p seekee->l
+   shifts (to the largest class): ·:0 -:0 qo:0 o:0 l:0 y:0 ol:0 d:0 eeo:0 qol:0 q:0 r:0 al:0 s:0 eeeo:0 dal:0 sol:0
+   read stream, text:
+      |kee|y odaiir|∅| qoy|∅| o|p|od eey|eeeet|y y|eee|dy ain|∅| eeo|eee|o |keee|dy
+      -> breea
+      d|kee|y ad|ee|ody y|kee|y |pee|dy y|kee|dy dy|∅| |kee|dy ls|∅|
+      -> u
+      oaiin|∅| |t|y |seeete|dy oloy|∅| y|keee|dy ol|k|dy dal|∅| y|∅| |k|y s|∅| aiin|∅| s|∅|
+      -> aii
+      qo|kee|dy |te|os y|k|dy qo|eeeek|dy y|eeeet|dy |keee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> cidra
+      lines 1 to 12 read: breea / u / aii / cidra / tinbtiit / hig / ona / iareir / ii / igeae / ibtt / sutuu
+   read stream, null 0:
+      |ee|y odaiir|∅| qoy|∅| o|seee|od eey|eeeet|y y|pee|dy ain|∅| eeo|ekee|o |seeee|dy
+      -> snab
+      d|eeke|y ad|ee|ody y|kee|y |seekee|dy y|ke|dy dy|∅| |seee|dy ls|∅|
+      -> ucts
+      oaiin|∅| |eee|y |eeeet|dy oloy|∅| y|seee|dy ol|see|dy dal|∅| y|∅| |kee|y s|∅| aiin|∅| s|∅|
+      -> ensmu
+      qo|eeee|dy |tseee|os y|k|dy qo|kee|dy y|seekee|dy |eeee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> iuc
+      lines 1 to 12 read: snab / ucts / ensmu / iuc / seetss / nip / crbibo / uesc / im / ec / iiiu / iauneis
+   plant70: FAILED
+
+check plant70 FAILED: the manuscript numbers of this variant are not to be trusted
+
+done in 383 s
+
+######## ctl_plant85_fixed_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order fixed
+   cells (cap1: one fixed key over 23 cores, no turn (the cycle of row, one turn)): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== check: the real lines, their frames, the cores replaced by one key letter -> cell turned per frame class (planted shifts drawn at random; the plant's order same), 1 cell(s) at most a letter, 4% wrong cores, 2% letters skipped; filler = cores of the book drawn by their counts
+   prediction: a plant gives a verdict gain above max(0.05, 3 x the null spread) for the found key AND for the planted key and shifts, at least 12 of the 16 commonest letters back and a read stream that is not degenerate; shuffled: gain within the null spread
+   expected beforehand (written before the numbers): cap1, one fixed key: plant50 passes (I149's cap1 read 50 %), 0.7 and 0.85 open
+
+-- plant85: a share 0.85 of the words with a core filler, 2511 letters planted
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 91% of the words with a core), 17 classes, 15179 words | breaker's bits: text 4.145 | null 4.138 (4.138 4.143 4.138 4.132; spread 0.011) | gain -0.007 | lexicon 0.03, nulls 0.02 to 0.03
+   verdict score (letter or foreign piece): text 4.082 (F 0.95) | null 4.082 (4.082 4.082 4.081 4.082; spread 0.001; F 0.95 0.95 0.95 0.95) | gain -0.001
+   read stream: 10475 letters, entropy 3.63 (held-out text of that length 3.92; nulls 3.61 to 3.61) | ciiii tensus purus nemini mirum missi minis indes uinea iiiia actis cisti elisi sensui uiuit ssiii r
+   verdict score of the planted key and shifts: 4.082 (F 0.95), gain over the nulls -0.000
+   letters back: 0 of the 16 commonest; planted letters read right 0% of 2511
+   planted key: eeee->i keee->a pee->e seee->t eeeet->u peee->s seekee->r ee->n eeekee->o eeeek->c see->m ke->l kseee->p kee->d teee->f seeee->b
+   planted shifts (to the largest class): 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   key (cell -> letter): k->i ke->_ kee->s keee->_ kseee->h eeek->f eeekee->g eeeek->r p->b pee->m peee->c t->_ te->_ tee->a teee->d eeeet->o ee->u eee->_ eeee->t see->n seee->e seeee->p seekee->l
+   shifts (to the largest class): ·:0 -:0 qo:0 o:0 l:0 y:0 ol:0 d:0 eeo:0 qol:0 q:0 r:0 al:0 s:0 eeeo:0 dal:0 sol:0
+   read stream, text:
+      |kee|y odaiir|∅| qoy|∅| o|p|od eey|eeeet|y y|eee|dy ain|∅| eeo|eee|o |keee|dy
+      -> sbo
+      d|kee|y ad|kee|ody y|ee|y |pee|dy y|kee|dy dy|∅| |kee|dy ls|∅|
+      -> ssumss
+      oaiin|∅| |t|y |seeete|dy oloy|∅| y|k|dy ol|ee|dy dal|∅| y|∅| |eee|y s|∅| aiin|∅| s|∅|
+      -> iu
+      qo|keee|dy |kee|os y|seee|dy qo|seee|dy y|t|dy |ee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> seeu
+      lines 1 to 12 read: sbo / ssumss / iu / seeu / rbse / osusi / dsine / eisc / e / efs / tgein / tcidi
+   read stream, null 0:
+      |seee|y odaiir|∅| qoy|∅| o|peee|od eey|eeeet|y y|see|dy ain|∅| eeo|t|o |pe|dy
+      -> urmn
+      d|te|y ad|kee|ody y|ee|y |ke|dy y|ee|dy dy|∅| |eeee|dy ls|∅|
+      -> aett
+      oaiin|∅| |kee|y |k|dy oloy|∅| y|seekee|dy ol|k|dy dal|∅| y|∅| |k|y s|∅| aiin|∅| s|∅|
+      -> eipii
+      qo|k|dy |tee|os y|k|dy qo|e|dy y|ke|dy |kee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> iie
+      lines 1 to 12 read: urmn / aett / eipii / iie / tti / amnoi / suog / etsi / oss / eusui / sretmai / sfuaet
+   plant85: FAILED
+
+check plant85 FAILED: the manuscript numbers of this variant are not to be trusted
+
+done in 401 s
+
+######## ctl_shuffled_fixed_latin
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+hand 23 (remotefox reading): 2277 lines, 22064 words, 441 core types, empty core 24.7%; variant shift; language latin (19 letters); core he, sh in the core yes, no high sign: erun, p and f apart, q kept; null: cores shuffled within hand x front frame x place in the line (places from 8 on one), 4 draws; 400000 moves, 1 cell(s) at most a letter, order fixed
+   cells (cap1: one fixed key over 23 cores, no turn (the cycle of row, one turn)): k:2774 ke:934 kee:1632 keee:378 kseee:59 eeek:81 eeekee:102 eeeek:167 p:277 pee:174 peee:278 t:1505 te:572 tee:670 teee:264 eeeet:86 ee:1001 eee:1753 eeee:365 see:394 seee:1097 seeee:306 seekee:66
+   frame classes (17, words with a core of a cell): -:5580 qo:3370 o:2948 l:784 y:670 ol:517 d:170 eeo:129 qol:73 q:35 r:59 al:56 s:44 eeeo:44 dal:32 sol:35 ·:389
+
+== check: the real lines, their frames, the cores replaced by one key letter -> cell turned per frame class (planted shifts drawn at random; the plant's order same), 1 cell(s) at most a letter, 4% wrong cores, 2% letters skipped; filler = cores of the book drawn by their counts
+   prediction: a plant gives a verdict gain above max(0.05, 3 x the null spread) for the found key AND for the planted key and shifts, at least 12 of the 16 commonest letters back and a read stream that is not degenerate; shuffled: gain within the null spread
+   expected beforehand (written before the numbers): cap1, one fixed key: plant50 passes (I149's cap1 read 50 %), 0.7 and 0.85 open
+
+-- shuffled: the manuscript's cores shuffled once as the null shuffles them
+   anneal backend: native (x86_64, lib add0977de130)
+   latin      23 cells (cover 90% of the words with a core), 17 classes, 14935 words | breaker's bits: text 3.987 | null 3.989 (3.989 3.986 3.987 3.992; spread 0.005) | gain +0.002 | lexicon 0.04, nulls 0.04 to 0.04
+   verdict score (letter or foreign piece): text 3.850 (F 0.95) | null 3.850 (3.850 3.849 3.850 3.850; spread 0.001; F 0.95 0.95 0.95 0.95) | gain -0.000
+   read stream: 11462 letters, entropy 3.33 (held-out text of that length 3.92; nulls 3.29 to 3.32) DEGENERATE | erigi sesus senas ueste missos uenisti istud esses estuat esses elisi sssuii emere salsis uersus sss
+   key (cell -> letter): k->s ke->_ kee->u keee->_ kseee->h eeek->f eeekee->d eeeek->p p->o pee->l peee->m t->e te->a tee->_ teee->c eeeet->b ee->t eee->i eeee->r see->_ seee->_ seeee->n seekee->g
+   shifts (to the largest class): ·:0 -:0 qo:0 o:0 l:0 y:0 ol:0 d:0 eeo:0 qol:0 q:0 r:0 al:0 s:0 eeeo:0 dal:0 sol:0
+   read stream, text:
+      |teee|y odaiir|∅| qoy|∅| o|k|od eey|peee|y y|keee|dy ain|∅| eeo|etee|o |seeekee|dy
+      -> csm
+      d|eee|y ad|ee|ody y|kee|y |seeet|dy y|tee|dy dy|∅| |ee|dy ls|∅|
+      -> itut
+      oaiin|∅| |seee|y |eee|dy oloy|∅| y|k|dy ol|seee|dy dal|∅| y|∅| |t|y s|∅| aiin|∅| s|∅|
+      -> ise
+      qo|k|dy |kseee|os y|t|dy qo|ke|dy y|eeee|dy |seee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> sher
+      lines 1 to 12 read: csm / itut / ise / sher / igiss / iisai / nsussu / teoai / euia / aussu / umst / oocie
+   read stream, null 0:
+      |peeeopee|y odaiir|∅| qoy|∅| o|f|od eey|peee|y y|k|dy ain|∅| eeo|f|o |tee|dy
+      -> os
+      d|eee|y ad|ee|ody y|kee|y |seee|dy y|k|dy dy|∅| |ke|dy ls|∅|
+      -> iteus
+      oaiin|∅| |seee|y |eeee|dy oloy|∅| y|teee|dy ol|ee|dy dal|∅| y|∅| |eeeet|y s|∅| aiin|∅| s|∅|
+      -> uantb
+      qo|kee|dy |seeedyte|os y|k|dy qo|tee|dy y|te|dy |ee|dy daiin|∅| odam|∅| s|∅| aldy|∅|
+      -> est
+      lines 1 to 12 read: os / iteus / uantb / est / iiidusa / isaibi / mess / iaeu / cruo / niea / esiett / iusas
+   shuffled: PASSED
+
+check shuffled PASSED
+
+done in 394 s
+

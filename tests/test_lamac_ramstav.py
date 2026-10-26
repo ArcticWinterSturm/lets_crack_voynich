@@ -132,7 +132,7 @@ def test_shift_plant_writes_the_letters_cell_turned_by_its_class(monkeypatch):
     cycle = ["k", "kee", "t", "eee", "ee", "see"]
     classes = ["", "qo", "o"]
     lang = SimpleNamespace(group="toy", held_out=["abcab"] * 2000)
-    out, plant = rs.planted_shift(lines, lang, 0.0, random.Random(5), cycle, classes, 1)
+    out, plant = rs.planted_shift(lines, lang, 0.0, random.Random(5), rs.cycle_geometry(cycle, "row", Counter()), classes, 1)
     state = {f: i + 1 for i, f in enumerate(classes)}
     assert all(len(cells) == 1 for cells in plant["owners"].values()) and set(plant["owners"]) == set("abc")
     for li, (a, b) in enumerate(zip(lines, out)):
@@ -146,7 +146,7 @@ def test_shift_plant_writes_the_letters_cell_turned_by_its_class(monkeypatch):
 def test_shift_filler_draws_the_books_cores_the_keys_among_them():
     lines = shift_lines_for_plant()
     lang = SimpleNamespace(group="toy", held_out=["abcab"] * 2000)
-    out, plant = rs.planted_shift(lines, lang, 1.0, random.Random(5), ["k", "kee", "t"], ["", "qo"], 1)
+    out, plant = rs.planted_shift(lines, lang, 1.0, random.Random(5), rs.cycle_geometry(["k", "kee", "t"], "row", Counter()), ["", "qo"], 1)
     assert not plant["letters"]
     written = Counter(c for line in out for c in line.cores if c != rs.EMPTY)
     assert {"k", "kee", "t", "eee", "ee", "see"} == set(written)
@@ -160,12 +160,13 @@ def test_aligned_and_turned_back_cells_give_the_planted_cells(monkeypatch):
     classes = ["", "qo", "o"]
     held = "".join(random.Random(2).choices("abcdef", weights=[30, 20, 12, 8, 5, 2], k=20000))
     lang = SimpleNamespace(group="toy", held_out=[held])
-    text, plant = rs.planted_shift(lines, lang, 0.0, random.Random(5), cycle, classes, 1)
-    stream = rs.shift_stream(text, cycle, classes)
-    found = rs.aligned_shifts(stream, len(classes) + 1, len(cycle))
+    geom = rs.cycle_geometry(cycle, "row", Counter())
+    text, plant = rs.planted_shift(lines, lang, 0.0, random.Random(5), geom, classes, 1)
+    stream = rs.shift_stream(text, geom, classes)
+    found = rs.aligned_shifts(stream, len(classes) + 1, geom)
     ref = int(np.argmax(np.bincount(stream.states)))
     assert [(k - found[ref]) % 6 for k in found] == [(k - plant["shifts"][ref]) % 6 for k in plant["shifts"]]
-    turned = rs.turned_items(text, stream, np.array(plant["shifts"]), len(cycle))
+    turned = rs.turned_items(text, stream, np.array(plant["shifts"]), geom)
     owner = {cells[0]: a for a, cells in plant["owners"].items()}
     read = [owner[int(sign[0][1:])] for row in turned for _, sign in row]
     assert read == [plant["letters"][w] for w in stream.where]
@@ -194,7 +195,8 @@ def test_refined_shifts_put_a_wrong_class_back():
     key = {rs.CELL % c: "abcd"[c] for c in range(n_cells)}
     wrong = planted.copy()
     wrong[2] = 0
-    assert list(rs.refined_shifts(stream, key, wrong, n_cells, table)) == list(planted)
+    geom = rs.cycle_geometry(list("wxyz"), "row", Counter())
+    assert list(rs.refined_shifts(stream, key, wrong, geom, table)) == list(planted)
 
 
 def test_shift_arguments_name_the_job_and_refuse_the_other_controls_parts(monkeypatch):
@@ -214,7 +216,38 @@ def test_mixture_score_sees_the_key_in_order_and_not_once_shuffled():
     letters = np.array([i % 4 for i in range(400)])
     states = np.zeros(400, dtype=np.int64)
     key = {rs.CELL % c: "abcd"[c] for c in range(n_cells)}
-    in_order = score.bits(rs.Stream(states, letters, []), key, np.zeros(1, dtype=np.int64), n_cells)
-    mixed = score.bits(rs.Stream(states, np.array(random.Random(1).sample(list(letters), 400)), []), key, np.zeros(1, dtype=np.int64), n_cells)
+    geom = rs.cycle_geometry(list("wxyz"), "row", Counter())
+    in_order = score.bits(rs.Stream(states, letters, []), key, np.zeros(1, dtype=np.int64), geom)
+    mixed = score.bits(rs.Stream(states, np.array(random.Random(1).sample(list(letters), 400)), []), key, np.zeros(1, dtype=np.int64), geom)
     assert in_order[0] < 1.0 < mixed[0]
     assert in_order[1] == min(rs.FOREIGN_GRID) and mixed[1] > in_order[1]
+
+
+def test_lattice_cells_are_sign_by_e_and_a_turn_moves_the_sign_only():
+    lines = [rs.Line("p", "2", [""] * 9, ["k", "kee", "eek", "t", "tee", "ee", "eee", "see", "seee"], [""] * 9)]
+    lang = SimpleNamespace(uni=Counter("abc" * 10), n_uni=30)
+    geom = rs.make_geometry(lines, lang, "lattice", rs.Reading())
+    assert geom.n_turns == 4 and geom.names[:3] == ["k0", "k1", "k2"]
+    assert geom.cell_of["kee"] == geom.cell_of["eek"] == geom.names.index("k2")
+    assert geom.names[geom.forward(1, geom.names.index("k2"))] == "t2"
+    assert geom.names[geom.forward(3, geom.names.index("k2"))] == "s2"
+    assert geom.writes[geom.names.index("k2")] in ("kee", "eek")
+    assert not geom.writable(geom.names.index("k0")) and geom.writable(geom.names.index("k2"))
+
+
+def test_shuffled_plant_order_draws_the_same_cells_in_another_order():
+    lines = shift_lines_for_plant()
+    lang = SimpleNamespace(uni=Counter("abcdefghijklmnopqrst"), n_uni=20)
+    same = rs.make_geometry(lines, lang, "row", rs.Reading())
+    other = rs.make_geometry(lines, lang, "row", rs.Reading(), random.Random(rs.ORDER_SEED))
+    assert sorted(same.names) == sorted(other.names) and same.names != other.names
+
+
+def test_fixed_order_is_one_key_without_a_turn():
+    lines = shift_lines_for_plant()
+    lang = SimpleNamespace(uni=Counter("abcdefghijklmnopqrst"), n_uni=20)
+    geom = rs.make_geometry(lines, lang, "fixed", rs.Reading())
+    assert geom.n_turns == 1 and geom.names == rs.make_geometry(lines, lang, "row", rs.Reading()).names
+    stream = rs.shift_stream(lines, geom, ["", "qo"])
+    assert list(rs.aligned_shifts(stream, 3, geom)) == [0, 0, 0]
+    assert all(geom.forward(0, c) == c for c in range(geom.n_cells))
