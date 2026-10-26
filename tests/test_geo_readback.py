@@ -49,7 +49,8 @@ def test_shift_moves_the_beak_by_the_step_in_the_sense_of_the_discs():
 
 
 def test_every_job_line_runs_geo_readback_under_its_own_name():
-    lines = (Path(__file__).resolve().parents[1] / "data" / "geo_readback_jobs.txt").read_text().splitlines()
+    data = Path(__file__).resolve().parents[1] / "data"
+    lines = (data / "geo_readback_jobs.txt").read_text().splitlines() + (data / "geo_readback_manuscript_jobs.txt").read_text().splitlines()
     names = []
     for line in lines:
         job = shlex.split(line)
@@ -57,7 +58,8 @@ def test_every_job_line_runs_geo_readback_under_its_own_name():
         assert job[1] in ("run", "beside")
         names.append(lamac_queue.job_name(job))
         assert names[-1] == job[job.index("--job") + 1]
-    assert len(set(names)) == len(names) == 165
+    searches = sum(1 + sum(draws for _, draws in plan) for plan in g.NULL_PLAN.values())
+    assert len(set(names)) == len(names) and sum(len(shlex.split(line)) - 7 for line in lines if " run " in line) == searches
 
 
 @pytest.mark.integration

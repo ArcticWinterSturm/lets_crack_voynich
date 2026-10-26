@@ -19,7 +19,8 @@ Unit      letter (his model, main): a Latin word -> one cipher word, a piece for
           says where on the wheel a syllable or a word stands).
 Step      the page's axis, after every letter: none = the sign's setting holds the line; one = one place; quarter =
           17 places; running = the units of the ring 1 item the beak points at. Driven by the text (RemoteFox 26 Oct:
-          "the autokey seemed very likely to me ... these are examples, test more variants"; a chosen subset):
+          "the autokey seemed very likely to me ... these are examples, test more variants"; the agent's addition, a
+          chosen subset):
           letter = after every letter by its order 1-17; after every word: length = by the units written,
           wordlast = by the place of the plain word's last letter, cipherlast = by the row place of the cipher
           word's last unit (0 off the row), cipherclass = one place when that unit is o l r k t. Not built: the
@@ -34,35 +35,50 @@ Key       one global rule sign -> setting: place = the beak on the sign's place 
           (box.sources.f66r.blocks(by="paper"), f66r.paper_rows()); block = a block's first sign sets the beak, its
           second the origin of the alphabet, a third beside a line sets that line. The lone o of fary and doly:
           next (they belong to the next block / close the paragraph) or reset (the beak back to 0).
-Reading   a share F = 0.5 of foreign units (box.control's with_foreign: a geometric run of book units before every
-          unit of a piece) and 4 % local slips. A word is read by a dynamic program over its units: every span is
-          one piece with its foreign units (at most FOREIGN_SPAN x the piece + 2 units), P(span | piece) /
-          P(span | book units); the pieces of a cell (beak, place) are those within TOL places of the line and the
-          one the scribe takes there; the cell's best. A word may be a slip (ERR, its letters unknown). Manuscript
-          words in their first canonical reading (letter unit) or every reading (verbose).
+Reading   a share F = 0.1 of foreign units (box.control's with_foreign: a geometric run of book units before every
+          unit of a piece; his theory has no filler, F small) and 4 % local slips. A word is read by a dynamic
+          program over its units: every span is one piece with its foreign units (at most FOREIGN_SPAN x the piece
+          + 2 units), P(span | piece) / P(span | book units); the pieces of a cell (beak, place) are those within
+          TOL places of the line and the one the scribe takes there; the cell's best. A word may be a slip (ERR,
+          its letters unknown). Manuscript words in their first canonical reading (letter unit) or every reading
+          (verbose). The plain text runs across the cipher words (no space class).
 Measure   log2 P(page | machine) / P(page | book units): the forward algorithm over (beak, class before) under a
           bigram model of Latin over the 17 classes of the row (box.sources.corpora, the plants' text held out).
           10368 machines (unit 2 x shape 3 x piece 4 x step 9 x setting 2 x rule 3 x lone o 2 x discs 2 x
           direction 2), each one setting: the page's. read = share of words its pieces explain better than a slip.
-Nulls     three, each the whole search (maximum over machines), NULLS draws: signs = the signs dealt among blocks
-          of the same size; wheel = the items of rings 1, 3, 4 dealt among the slots of their ring (geometry, row
-          and beaks stay); lines = the lines dealt among the line slots. Per family z per machine = (real - mean
-          of draws) / sd (sd at least SD_FLOOR bits), G = max z, the null G of every draw against the others
-          (leave one out, needs 3 draws). The page holds when G is above the largest null G in all three families
-          (excess = the smallest margin); below half of its words read it is below resolution ('undecided').
-Control   box.control, rule and prediction registered first. Plants: Latin held out of the model on f66r's lines
-          under their own column of signs (drawn from f66r's), F 0.5 and 4 % local slips (box.control.scribe):
-          plant = letter unit, half after, no step, rule place (his main reading); plant2 = verbose, half after,
-          autokey, rule ring4, 1|2|34 ccw. Negative: Timm's self-citation (self_citation.py) on f66r's lines.
+Languages beside, not the verdict (RemoteFox: "langdetect and look"; a general langdetect does not work on classes):
+          the LANG_TOP machines with the best Latin score of every search, again under every period language of
+          box.sources.corpora with Latin letters (75; same fold into the 17 classes, LANG_LETTERS letters each);
+          the best (machine, language) of the page against that of every null draw.
+Nulls     NULL_PLAN, each draw the whole search (maximum over machines): signs = the signs dealt among blocks of
+          the same size; wheel = the items of rings 1, 3, 4 dealt among the slots of their ring (geometry, row and
+          beaks stay); lines = the lines dealt among the line slots. f66r: all three x 20; the plants and Timm:
+          the wheel x 10 (Fable). Per family z per machine = (real - mean of draws) / sd (sd at least SD_FLOOR
+          bits), G = max z, the null G of every draw against the others (leave one out, needs 3 draws). The page
+          holds when G is above the largest null G in all three families (excess = the smallest margin); below
+          half of its words read it is below resolution ('undecided'). The plants' rank must be in before the
+          manuscript is read (two job files).
+Control   box.control, rule and prediction registered first. Plants in the manuscript's shape (Fable; voynich-dev,
+          the control): Latin held out of the model runs across the words, every cipher word is cut where it
+          reaches the length in units of f66r's word in its place; f66r's lines under the plant's own column of
+          signs (drawn from f66r's); 4 % local slips (box.control.scribe). plant = letter unit, half after, no step,
+          rule place, F 0.1 (his main reading); plantF5 = the same at F 0.5 (where resolution ends, no check);
+          plant2 = verbose, half after, autokey, rule ring4, 1|2|34 ccw, F 0.1. Negative: Timm's self-citation
+          (self_citation.py) on f66r's lines.
 Sieve     never the verdict, for the machines furthest above the dealt wheels: near neighbours, s-e (frame as a
           pair), lengths, the junction inside words against the seam table between words (I145; null: cuts one
-          unit on), outputs per letter (step none), f76r.3 written exactly. Mode `beside`: the machines that write
-          f76r.3 exactly from some Latin, start free, real wheel against dealt wheels.
+          unit on), the seam between words against I145, edge = I(last unit; first unit of the next word) (Fable:
+          under 0.15 bit no machine writes hands 2 and 3), outputs per letter (step none), the sign against the
+          first unit of the k-th word (A23), f76r.3 written exactly. Mode `beside`: the machines that write f76r.3
+          exactly from some Latin, start free, real wheel against dealt wheels.
+Eyes      merge (and check) print f66r line by line for the READ_TOP machines furthest above the dealt wheels and
+          for the best machine of every null family's best draw, in its best language: sign | word = classes.
 
 Run from data/:
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback.py check --nulls 3 > geo_readback_run.txt
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback.py beside > geo_readback_beside_run.txt
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback.py jobs --out geo_readback_jobs.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback.py jobs   (geo_readback_jobs.txt first, then geo_readback_manuscript_jobs.txt)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback.py run --texts plant --searches real wheel:1 wheel:2 --checkpoint x.json
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback.py merge lamac_results/geo_readback_f66r_*.json > geo_readback_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback.py check --texts plant --nulls 3   (all in one process)
 """
 
 from __future__ import annotations
@@ -94,7 +110,8 @@ NPLACE = 17
 CLICK = 360 / NPOS
 TOL = 1.0
 ERR = 0.04
-FOREIGN = 0.5
+FOREIGN = 0.1
+FOREIGN_SECOND = 0.5
 NULLS = 20
 SD_FLOOR = 0.25
 SEED = 2610
@@ -109,6 +126,11 @@ PLANT_TEXT = "latin_bacon_secretum_secretorum"
 UNIT_FLOOR = 1e-4
 F76R3 = ("qokeey", "qokey", "qokeed", "okedy")
 STATUS_DIR = Path("lamac_status")
+LANG_LETTERS = 300_000
+LANG_MIN_LETTERS = 20_000
+LANG_CHARACTERS = 3_000_000
+LANG_TOP = 10
+READ_TOP = 20
 
 UNITS_IN = ("letter", "verbose")
 SHAPES = ("thread", "ruler", "beak")
@@ -123,12 +145,13 @@ LONE = ("next", "reset")
 DISCS = {"12|34": 1, "1|2|34": -1}
 DIRECTIONS = (1, -1)
 FAMILIES = ("signs", "wheel", "lines")
-TEXTS = ("plant", "plant2", "timm", "manuscript")
+TEXTS = ("plant", "plantF5", "plant2", "timm", "manuscript")
+NULL_PLAN = {"manuscript": (("signs", 20), ("wheel", 20), ("lines", 20)), "plant": (("wheel", 10),), "plantF5": (("wheel", 10),), "plant2": (("wheel", 10),), "timm": (("wheel", 10),)}
 
 RULE = control.Rule(
     holds="excess > 0",
     checks=(
-        control.Check("plants above every null", ("plant", "plant2"), "excess > 0", "every"),
+        control.Check("plants above the dealt wheels", ("plant", "plant2"), "excess > 0", "every"),
         control.Check("plant's machine first", ("plant", "plant2"), "true rank <= 1", "every"),
         control.Check("plants read back above chance", ("plant", "plant2"), "read back >= 0.15", "every"),
         control.Check("timm not found", "timm", "excess <= 0", "every"),
@@ -136,13 +159,14 @@ RULE = control.Rule(
     power=None,
     show=("G", "excess", "rank", "true rank", "read back", "read"),
     prediction=(
-        "plant (letter unit, no step) and plant2 (verbose, autokey), F 0.5, 4 % slips: their machine first by z on the\n"
-        "  dealt wheels, G above every null in all three families, read back 0.2-0.4 of the letters (the machines\n"
-        "  are lossy: one output stands for 1.1-2.6 letters at one beak position, more within the tolerance);\n"
+        "plant (letter unit, no step, the manuscript's shape) and plant2 (verbose, autokey), F 0.1, 4 % slips: their\n"
+        "  machine first by z on 10 dealt wheels, G above them, read back 0.2-0.5 of the letters (the machines are\n"
+        "  lossy: one output stands for 1.1-2.6 letters at one beak position, more within the tolerance);\n"
+        "plantF5 (as plant, F 0.5, read with F 0.1; no check, where resolution ends): its machine not first;\n"
         "timm: G inside the nulls of at least one family;\n"
-        "the letter unit with a step per letter (one, quarter, running, letter) at F 0.5 is below resolution on one\n"
-        "  page (probe: its own key rank 31 of 48 in its batch, clean rank 1): nothing above the nulls says nothing\n"
-        "  about those machines on f66r, they stay open ('undecided');\n"
+        "the letter unit with a step per letter is resolvable on f66r at F 0.1 (probe: rank 1 but for a quarter, rank\n"
+        "  2) and below resolution at F 0.5 (rank 25-30 for one place / running): if the manuscript's F were high,\n"
+        "  nothing above the nulls says nothing about those machines, they stay open ('undecided');\n"
         "f66r: A23 (26 Oct): in the book the sign before a line pulls only the 2nd word (weakly the 3rd), so a\n"
         "  setting for the whole line has no support in the book; on f66r it is open (below the measure). Fable\n"
         "  13:02: the signs null will not tell f66r apart (few values, the column repeats): a limit of the page.\n"
@@ -153,11 +177,12 @@ RULE = control.Rule(
         "  Below half of the words read: 'undecided', not 'no'. Mine: f66r inside the nulls."
     ),
     changes=(
-        "probes before this run, on the true machine's batch only: the letter unit with a step per letter at F 0.5\n"
-        "  does not find its own key on one page (rank 31 of 48 for half after + one place; clean text: rank 1),\n"
-        "  so those machines are below resolution here; with no step (rank 1, margin 163 bits) and verbose with\n"
-        "  autokey (rank 1, margin 1.5 bits) it does: hence the two plants. Glyph pieces read back at chance even\n"
-        "  clean (2.5 letters an output at one position, ~3x more within the tolerance)."
+        "probes before this run, on the true machine's batch only (48 keys), plants in the manuscript's shape:\n"
+        "  F 0.1: the letter unit finds its own key with a step per letter (one place: rank 1, margin 7.5 bits;\n"
+        "  running key: 1, 19 bits; autokey by the letter: 1, 0.9 bits; one quarter: rank 2) and with no step\n"
+        "  (1, 5.3 bits); F 0.5: mostly not (one place 25, running 30, autokey 2, quarter 1, none 1).\n"
+        "  Glyph pieces read back at chance even clean (2.5 letters an output at one position, ~3x more within\n"
+        "  the tolerance). Plants were 36.6 units a word before the manuscript's shape (Fable: not its mode)."
     ),
 )
 
@@ -185,18 +210,21 @@ def check(args: argparse.Namespace) -> None:
     print(describe(page, world, args), flush=True)
 
     texts = {name: make_text(name, page, world) for name in args.texts}
-    progress = Progress(status_name(args), len(texts) * (1 + len(FAMILIES) * args.nulls) * len(BATCHES))
+    plans = {name: [(family, args.nulls or draws) for family, draws in NULL_PLAN[name]] for name in texts}
+    progress = Progress(status_name(args), sum(1 + sum(draws for _, draws in plan) for plan in plans.values()) * len(BATCHES))
     reader = Reader(world, args.tol, progress)
     for name, (text, truth) in texts.items():
         found = {"real": reader.search(text, world.real, name)}
-        for family in FAMILIES:
-            found[family] = [reader.search(*null_draw(family, text, world.real, k), f"{name} {family} {k}") for k in range(1, args.nulls + 1)]
+        for family, draws in plans[name]:
+            found[family] = [reader.search(*null_draw(family, text, world.real, k), f"{name} {family} {k}") for k in range(1, draws + 1)]
         data = (found, text, truth, reader)
         row = run_box.manuscript(name, data) if name == "manuscript" else run_box.candidate(name, name, data)
         print(f"\n{name}" + (f" (true machine: {truth.machine.describe()})" if truth else "") + ": " + ", ".join(f"{k} {fmt(v)}" for k, v in row.values.items()))
         print(top_table(found, text, truth, reader), flush=True)
+        print(languages_report(found), flush=True)
         if name == "manuscript":
             print(sieve_report(found, text, world), flush=True)
+            print(reading_report(found, text, reader, name), flush=True)
     progress.finish()
     print(run_box.report())
 
@@ -218,7 +246,7 @@ def run(args: argparse.Namespace) -> None:
         family, _, draw = search.partition(":")
         unit, table = (text, world.real) if family == "real" else null_draw(family, text, world.real, int(draw))
         result = reader.search(unit, table, f"{args.texts[0]} {search}")
-        record["searches"][search] = {"scores": encode(result.scores), "read": encode(result.read), "seconds": round(result.seconds, 1)}
+        record["searches"][search] = {"scores": encode(result.scores), "read": encode(result.read), "seconds": round(result.seconds, 1), "languages": result.languages}
         print(f"{search}: best {result.scores.max():.1f} ({MACHINES[int(result.scores.argmax())].describe()}), {result.seconds:.0f} s", flush=True)
     progress.finish()
     record["finished"] = True
@@ -238,20 +266,22 @@ def merge(args: argparse.Namespace) -> None:
         if record.get("registration") != run_box.sha:
             raise ValueError(f"{path}: registered under another rule ({str(record.get('registration'))[:12]})")
         for search, found in record["searches"].items():
-            collected.setdefault(record["text"], {})[search] = SearchResult(search, decode_array(found["scores"]), decode_array(found["read"]), found["seconds"])
+            collected.setdefault(record["text"], {})[search] = SearchResult(search, decode_array(found["scores"]), decode_array(found["read"]), found["seconds"], found.get("languages", []))
     reader = Reader(world, args.tol, Progress(None, 0))
     for name in TEXTS:
         if name not in collected or "real" not in collected[name]:
             continue
         text, truth = make_text(name, page, world)
         searches = collected[name]
-        found = {"real": searches["real"]} | {family: [searches[key] for key in sorted(searches, key=lambda k: int(k.partition(":")[2] or 0)) if key.startswith(family + ":")] for family in FAMILIES}
+        found = {"real": searches["real"]} | {family: [searches[key] for key in sorted(searches, key=lambda k: int(k.partition(":")[2] or 0)) if key.startswith(family + ":")] for family, _ in NULL_PLAN[name]}
         data = (found, text, truth, reader)
         row = run_box.manuscript(name, data) if name == "manuscript" else run_box.candidate(name, name, data)
         print(f"\n{name}: " + ", ".join(f"{k} {fmt(v)}" for k, v in row.values.items()))
         print(top_table(found, text, truth, reader), flush=True)
+        print(languages_report(found), flush=True)
         if name == "manuscript":
             print(sieve_report(found, text, world), flush=True)
+            print(reading_report(found, text, reader, name), flush=True)
     print(run_box.report())
 
 
@@ -285,19 +315,21 @@ def beside(args: argparse.Namespace) -> None:
 
 def jobs(args: argparse.Namespace) -> None:
     """
-    The job file (not queued: waits for the control, Fable's "sedí" and the runner that carries box/): every text's
-    real search and NULLS draws of each family, PER_JOB searches a job.
+    Two job files (not queued): first the controls (the plants and Timm with their dealt wheels: the plant's rank
+    must be in before the manuscript is read), then f66r with its three null families and `beside`.
     """
-    out = []
-    for name in TEXTS:
-        searches = ["real"] + [f"{family}:{k}" for family in FAMILIES for k in range(1, args.nulls + 1)]
-        per = 1 if name.startswith("plant") else args.per_job
-        for part, k in enumerate(range(0, len(searches), per)):
-            chunk = searches[k : k + per]
-            out.append(f"geo_readback: run --texts {name} --searches {' '.join(chunk)} --job geo_readback_f66r_{name}_{part:02d}")
-    out.append("geo_readback: beside --job geo_readback_f66r_beside")
-    Path(args.out).write_text("\n".join(out) + "\n")
-    print(f"{len(out)} jobs -> {args.out}")
+    sets = {args.out: [name for name in TEXTS if name != "manuscript"], args.out_manuscript: ["manuscript"]}
+    for path, names in sets.items():
+        out = []
+        for name in names:
+            searches = ["real"] + [f"{family}:{k}" for family, draws in NULL_PLAN[name] for k in range(1, (args.nulls or draws) + 1)]
+            for part, k in enumerate(range(0, len(searches), args.per_job)):
+                chunk = searches[k : k + args.per_job]
+                out.append(f"geo_readback: run --texts {name} --searches {' '.join(chunk)} --job geo_readback_f66r_{name}_{part:02d}")
+        if "manuscript" in names:
+            out.append("geo_readback: beside --job geo_readback_f66r_beside")
+        Path(path).write_text("\n".join(out) + "\n")
+        print(f"{len(out)} jobs -> {path}")
 
 
 def parse_args() -> argparse.Namespace:
@@ -305,10 +337,11 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("mode", choices=("check", "run", "merge", "beside", "jobs"))
     p.add_argument("files", nargs="*", help="merge: the checkpoints of the pieces")
     p.add_argument("--searches", nargs="+", default=["real"], help="run: real, signs:K, wheel:K, lines:K")
-    p.add_argument("--per-job", type=int, default=3, help="jobs: searches a job (plants: one)")
+    p.add_argument("--per-job", type=int, default=3, help="jobs: searches a job")
+    p.add_argument("--out-manuscript", default="geo_readback_manuscript_jobs.txt")
     p.add_argument("--checkpoint", default=None)
     p.add_argument("--texts", nargs="+", default=list(TEXTS), choices=TEXTS)
-    p.add_argument("--nulls", type=int, default=NULLS, help="draws of every null family")
+    p.add_argument("--nulls", type=int, default=0, help="draws of every null family (0: NULL_PLAN, the manuscript 3 x 20, the plants and Timm the wheel x 10)")
     p.add_argument("--tol", type=float, default=TOL, help="tolerance in places of the row")
     p.add_argument("--out", default="geo_readback_jobs.txt")
     p.add_argument("--job", default=None)
@@ -386,7 +419,9 @@ class Truth:
 
 def make_text(name: str, page: Page, world: World) -> tuple[Page, Truth | None]:
     """
-    f66r, Timm on its lines and signs, or a plant on its lines under its own column of signs.
+    f66r, Timm on its lines and signs, or a plant in the manuscript's shape on its lines under its own column of
+    signs: the plain text runs across the words, every cipher word is cut where it reaches the length in units
+    of f66r's word in its place (the letter unit; verbose writes a word a letter anyway).
 
     Raises:
         ValueError: An unknown text.
@@ -395,20 +430,23 @@ def make_text(name: str, page: Page, world: World) -> tuple[Page, Truth | None]:
         return page, None
     if name == "timm":
         return page.with_lines(timm_lines(page, random.Random(SEED + 101))), None
-    if name not in ("plant", "plant2"):
+    if name not in ("plant", "plantF5", "plant2"):
         raise ValueError(f"unknown text {name!r}")
 
     rng = random.Random(SEED + TEXTS.index(name))
-    if name == "plant":
-        machine = Machine(Batch("letter", "thread", "after", "none"), Member("12|34", "line", "place", "next", 1))
-        plain = world.lm.words_of(PLANT_TEXT, page.size)
-    else:
+    if name == "plant2":
         machine = Machine(Batch("verbose", "thread", "after", "letter"), Member("1|2|34", "line", "ring4", "reset", -1))
         plain = [(letter,) for letter in world.lm.letters_of(PLANT_TEXT, page.size)]
+        lengths = None
+    else:
+        machine = Machine(Batch("letter", "thread", "after", "none"), Member("12|34", "line", "place", "next", 1))
+        plain = [(letter,) for letter in world.lm.letters_of(PLANT_TEXT, 8 * page.size)]
+        lengths = [len(Page.canonical(word)) for word in page.words]
     column = page.with_signs([rng.choice(page.row_sign) for _ in page.row_sign])
-    spec = control.PlantSpec(phi=0.0, errors=ERR, foreign=FOREIGN)
-    written = forward(column, world.real, machine, plain, lambda word: control.plant.scribe((), word, world.book, spec, rng))
-    return column.with_lines(laid_out(written, column)), Truth(machine, plain)
+    spec = control.PlantSpec(phi=0.0, errors=ERR, foreign=FOREIGN_SECOND if name == "plantF5" else FOREIGN)
+    grouped: list[tuple[int, ...]] = []
+    written = forward(column, world.real, machine, plain, lambda word: control.plant.scribe((), word, world.book, spec, rng), lengths=lengths, grouped=grouped)
+    return column.with_lines(laid_out(written, column)), Truth(machine, grouped)
 
 
 def null_draw(family: str, page: Page, real: WheelTable, k: int) -> tuple[Page, WheelTable]:
@@ -423,36 +461,58 @@ def null_draw(family: str, page: Page, real: WheelTable, k: int) -> tuple[Page, 
     return page.with_lines(lines), real
 
 
-def forward(page: Page, table: WheelTable, machine: Machine, plain: list[tuple[int, ...]], write=lambda word: word, pieces_log: list | None = None) -> list[tuple[str, ...]]:
+def forward(page: Page, table: WheelTable, machine: Machine, plain: list[tuple[int, ...]], write=lambda word: word, pieces_log: list | None = None, lengths: list[int] | None = None, grouped: list | None = None) -> list[tuple[str, ...]]:
     """
     The machine writing plain words (tuples of letters): one cipher word per plain word, a piece per letter (the
-    letter unit; verbose: the plain words are single letters). The piece at the line's exact angle; the glyph of
-    ring 4 in front only in verbose.
+    letter unit; verbose: the plain words are single letters). With `lengths` the plain text is one stream (the
+    words of `plain` joined) and a cipher word takes letters while the next piece brings it nearer to lengths[t]
+    units (the manuscript's shape); `grouped` gets the letters every cipher word took. The piece at the line's
+    exact angle; the glyph of ring 4 in front only in verbose.
     """
     b, m = machine.batch, machine.member
     reset, turn, origin = page.events(table, m)
-    pieces = table.pieces(b.piece)
+    stream = [letter for word in plain for letter in word] if lengths is not None else []
+    at = 0
     out = []
     sigma = 0
-    for t, word in enumerate(plain):
+    for t in range(len(lengths) if lengths is not None else len(plain)):
         if reset[t] >= 0:
             sigma = int(reset[t])
         sigma = (sigma + int(turn[t])) % NPOS
+        word: tuple[int, ...] = ()
         written: tuple[str, ...] = ()
         cut: list[tuple[str, ...]] = []
-        for letter in word:
-            offset = (int(origin[t]) + m.direction * letter - sigma) % NPLACE
-            psi = float(table.lines(b.shape)[0][sigma, offset])
-            piece = pieces.pick(psi)
-            glyph = table.ring4_glyph(psi) if b.unit == "verbose" else None
-            written += ((glyph,) if glyph else ()) + piece
-            cut.append(((glyph,) if glyph else ()) + piece)
+        letters = iter(plain[t]) if lengths is None else None
+        while True:
+            letter = next(letters, None) if lengths is None else stream[at]
+            if letter is None:
+                break
+            piece = letter_output(table, b, int(origin[t]), m.direction, letter, sigma)
+            if lengths is not None and written and len(written) + len(piece) - lengths[t] > lengths[t] - len(written):
+                break
+            if lengths is not None:
+                at += 1
+            word += (letter,)
+            written += piece
+            cut.append(piece)
             sigma = table.run_move(sigma, m.sense) if b.step == "running" else (sigma + m.sense * step_size(b.step, letter)) % NPOS
+            if lengths is not None and len(written) >= lengths[t]:
+                break
         out.append(write(written))
         if pieces_log is not None:
             pieces_log.append(cut)
+        if grouped is not None:
+            grouped.append(word)
         sigma = (sigma + m.sense * word_move(b.step, out[-1], (int(origin[t]) + m.direction * word[-1]) % NPLACE, table)) % NPOS
     return out
+
+
+def letter_output(table: WheelTable, batch: Batch, origin: int, direction: int, letter: int, sigma: int) -> tuple[str, ...]:
+    """What the scribe writes for one letter with the beak at sigma: the piece on the line (and the ring 4 glyph in verbose)."""
+    offset = (origin + direction * letter - sigma) % NPLACE
+    psi = float(table.lines(batch.shape)[0][sigma, offset])
+    glyph = table.ring4_glyph(psi) if batch.unit == "verbose" else None
+    return ((glyph,) if glyph else ()) + table.pieces(batch.piece).pick(psi)
 
 
 def step_size(step: str, letter: int) -> int:
@@ -477,6 +537,133 @@ def word_move(step: str, written: tuple[str, ...], last_place: int, table: Wheel
     return 0
 
 
+@dataclass
+class LanguageModels:
+    """
+    A bigram model over the 17 classes of the row for every period language of box.sources.corpora that keeps at
+    least LANG_MIN_LETTERS letters after the fold (scripts without Latin letters fall out); Latin without the
+    plants' text. Rows of unigram / bigram are the languages.
+    """
+
+    names: list[str]
+    unigram: np.ndarray
+    bigram: np.ndarray
+    _powers: dict = field(default_factory=dict, repr=False)
+
+    @classmethod
+    def trained(cls) -> LanguageModels:
+        names, unigrams, bigrams = [], [], []
+        for language in sources.corpora.languages():
+            counts = np.full((NPLACE, NPLACE), 0.5)
+            single = np.full(NPLACE, 0.5)
+            previous, taken, read = None, 0, 0
+            for line in sources.corpora.words(language, tokenizer="model", held_out=PLANT_TEXT if language == "latin" else None):
+                text = "".join(line)
+                read += len(text)
+                for letter in fold(text):
+                    single[letter] += 1
+                    if previous is not None:
+                        counts[previous, letter] += 1
+                    previous = letter
+                    taken += 1
+                if taken >= LANG_LETTERS or read >= LANG_CHARACTERS:
+                    break
+            if taken < LANG_MIN_LETTERS:
+                continue
+            names.append(language)
+            unigrams.append(single / single.sum())
+            bigrams.append(counts / counts.sum(1, keepdims=True))
+        return cls(names, np.array(unigrams, dtype=np.float32), np.array(bigrams, dtype=np.float32))
+
+    def power(self, k: int) -> np.ndarray:
+        if k not in self._powers:
+            self._powers[k] = np.array([np.linalg.matrix_power(b.astype(np.float64), k) for b in self.bigram], dtype=np.float32)
+        return self._powers[k]
+
+    def one(self, name: str) -> SimpleModel:
+        k = self.names.index(name)
+        return SimpleModel(np.log2(self.unigram[k]), np.log2(self.bigram[k]))
+
+
+@dataclass
+class SimpleModel:
+    """One language for decode(): log2 unigram and bigram over the 17 classes."""
+
+    unigram: np.ndarray
+    bigram: np.ndarray
+
+
+def language_pass(page: Page, table: WheelTable, machine: Machine, models: LanguageModels, reader: Reader) -> np.ndarray:
+    """log2 P(page | machine) / P(page | book units) of one machine under every language at once (rows = languages)."""
+    b, m = machine.batch, machine.member
+    spans = reader.span_table(page, table, b)
+    reset, turn, origin = page.events(table, m)
+    rows = len(models.names)
+    alpha = np.zeros((rows, NPOS, NPLACE), dtype=np.float32)
+    alpha[:, 0, :] = models.unigram
+    total = np.zeros(rows)
+    beaks = np.arange(NPOS)[:, None]
+    lengths = ((1, 1.0),) if b.unit == "verbose" else reader.world.lm.slip_lengths
+    for t in range(page.size):
+        if reset[t] >= 0:
+            mass = alpha.sum(1)
+            alpha = np.zeros_like(alpha)
+            alpha[:, reset[t]] = mass
+        if turn[t]:
+            alpha = np.roll(alpha, int(turn[t]), 1)
+        places = (int(origin[t]) + m.direction * np.arange(NPLACE)) % NPLACE
+        cells = (beaks * NPLACE + (places[None, :] - beaks) % NPLACE).reshape(-1)
+        word = spans[page.type_of[t]]
+        layers: list[np.ndarray | None] = [alpha] + [None] * word.length
+        for a in range(word.length):
+            if layers[a] is None or a not in word.starts:
+                continue
+            before = layers[a] @ models.bigram
+            for end, weights in word.starts[a]:
+                moved = moved_rows(before * weights.reshape(-1)[cells].reshape(NPOS, NPLACE), b.step, m.sense, 1, table)
+                layers[end] = moved if layers[end] is None else layers[end] + moved
+        found = layers[word.length] if layers[word.length] is not None else np.zeros_like(alpha)
+        slip = np.zeros_like(alpha)
+        for k, share in lengths:
+            letters = alpha @ models.power(k)
+            if b.step == "letter" and k > 1:
+                slip += share * np.broadcast_to(letters.sum(1, keepdims=True) / NPOS, letters.shape)
+            else:
+                slip += share * moved_rows(letters, b.step, m.sense, k, table)
+        mass = found + ERR * slip
+        scale = mass.sum((1, 2), dtype=np.float64)
+        total += np.log2(scale)
+        alpha = (mass / scale[:, None, None]).astype(np.float32)
+        if b.step in WORD_STEPS:
+            written = Page.canonical(page.words[t])
+            if b.step == "wordlast":
+                alpha = np.take_along_axis(alpha, np.broadcast_to(((beaks - m.sense * places[None, :]) % NPOS)[None], alpha.shape), 1)
+            else:
+                alpha = np.roll(alpha, m.sense * word_move(b.step, written, 0, table), 1)
+    return total
+
+
+def moved_rows(mass: np.ndarray, step: str, sense: int, repeat: int, table: WheelTable) -> np.ndarray:
+    """language_pass(): the rows' mass after the beak moves by `repeat` letters of the step, one sense for all rows."""
+    if step == "running":
+        return (mass.transpose(0, 2, 1) @ table.running_matrix(sense, repeat).T).transpose(0, 2, 1)
+    move = "letter" if step == "letter" else {"one": repeat, "quarter": NPLACE * repeat}.get(step, 0)
+    if move == 0:
+        return mass
+    flat = mass.reshape(len(mass), -1)
+    return flat.take(source_index(move, sense), axis=1).reshape(mass.shape)
+
+
+def language_top(page: Page, table: WheelTable, scores: np.ndarray, models: LanguageModels, reader: Reader) -> list[list]:
+    """For the LANG_TOP machines with the highest score under Latin: [machine, best language, its score, Latin score]."""
+    out = []
+    for k in np.argsort(-scores)[:LANG_TOP]:
+        values = language_pass(page, table, MACHINES[int(k)], models, reader)
+        best = int(values.argmax())
+        out.append([int(k), models.names[best], round(float(values[best]), 2), round(float(scores[k]), 2)])
+    return out
+
+
 class Reader:
     """Reads pages back with every machine: the span tables per (wheel, shape, piece) and the batched forward pass."""
 
@@ -485,7 +672,14 @@ class Reader:
         self.tol = tol
         self.foreign = foreign
         self.progress = progress
+        self._languages: LanguageModels | None = None
         self.ratio: dict[tuple, float] = {}
+
+    @property
+    def languages(self) -> LanguageModels:
+        if self._languages is None:
+            self._languages = LanguageModels.trained()
+        return self._languages
 
     def search(self, page: Page, table: WheelTable, label: str) -> SearchResult:
         scores = np.empty(len(MACHINES))
@@ -496,7 +690,8 @@ class Reader:
             scores[k * len(MEMBERS) : (k + 1) * len(MEMBERS)] = total
             read[k * len(MEMBERS) : (k + 1) * len(MEMBERS)] = explained.mean(1)
             self.progress.advance(1, label)
-        return SearchResult(table.name, scores, read, time.time() - started)
+        languages = language_top(page, table, scores, self.languages, self)
+        return SearchResult(table.name, scores, read, time.time() - started, languages)
 
     def run_batch(self, page: Page, table: WheelTable, batch: Batch) -> tuple[np.ndarray, np.ndarray]:
         """The forward pass of the 48 machines of a batch: log2 likelihood ratio and the words explained."""
@@ -700,6 +895,7 @@ class SearchResult:
     scores: np.ndarray
     read: np.ndarray
     seconds: float
+    languages: list = field(default_factory=list)
 
 
 @dataclass
@@ -1214,7 +1410,7 @@ def measure(data, rng: random.Random) -> dict[str, object]:
     real = found["real"]
     out: dict[str, object] = {}
     margins, ranks = [], []
-    for family in FAMILIES:
+    for family in [f for f in FAMILIES if found.get(f)]:
         stats = statistic(real.scores, np.array([r.scores for r in found[family]]))
         out[f"G {family}"] = stats["G"]
         out[f"null G max {family}"] = stats["null G max"]
@@ -1254,13 +1450,13 @@ def edit_distance(a: tuple, b: tuple) -> int:
     return previous[-1]
 
 
-def decode(page: Page, reader: Reader, machine: Machine) -> list:
+def decode(page: Page, reader: Reader, machine: Machine, table: WheelTable | None = None, lm=None) -> list:
     """
     The best path of one machine (max instead of sum in the forward pass): for every word its letters (verbose:
     one letter); a word read as a slip gives None (the beak moves on as for the most likely number of letters).
     """
-    lm = reader.world.lm
-    table = reader.world.real
+    lm = lm or reader.world.lm
+    table = table or reader.world.real
     b, m = machine.batch, machine.member
     spans = reader.span_table(page, table, b)
     reset, turn, origin = page.events(table, m)
@@ -1341,17 +1537,70 @@ def moved_best(value: np.ndarray, step: str, sense: int, table: WheelTable) -> t
     return moved, source
 
 
+def languages_report(found: dict) -> str:
+    """
+    Every language of box.sources.corpora: per search the best (machine, language) among the LANG_TOP machines with
+    the best Latin score; the real search's value against every null family's (a listing, not the verdict).
+    """
+    def best(result: SearchResult) -> list:
+        return max(result.languages, key=lambda row: row[2]) if result.languages else [0, "-", float("nan"), float("nan")]
+
+    real = best(found["real"])
+    lines = [f"  languages (best of {LANG_TOP} machines x every language): real {real[1]} {real[2]:.1f} (Latin {real[3]:.1f}) on {MACHINES[real[0]].describe()}"]
+    for family in [f for f in FAMILIES if found.get(f)]:
+        values = [best(r)[2] for r in found[family]]
+        lines.append(f"    {family}: real above {sum(v < real[2] for v in values)} of {len(values)} draws; their best {max(values):.1f} ({best(found[family][int(np.argmax(values))])[1]})")
+    return "\n".join(lines)
+
+
+def reading_report(found: dict, page: Page, reader: Reader, name: str) -> str:
+    """
+    For the eyes: the READ_TOP machines furthest above the dealt wheels, and the best machine of every null
+    family's best draw, decoded line by line in their best language: sign | word in the wheel's letters = classes.
+    """
+    wheel = zscores(found["real"].scores, np.array([r.scores for r in found["wheel"]]))
+    blocks = []
+    for rank, k in enumerate(np.argsort(-wheel)[:READ_TOP], 1):
+        blocks.append(read_out(page, reader.world.real, MACHINES[int(k)], reader, f"#{rank} z {wheel[k]:.2f}"))
+    for family in [f for f in FAMILIES if found.get(f)]:
+        draws = np.array([r.scores for r in found[family]])
+        g_values = [zscores(draws[i], np.delete(draws, i, 0)).max() if len(draws) > 2 else draws[i].max() for i in range(len(draws))]
+        i = int(np.argmax(g_values))
+        k = int(np.argmax(zscores(draws[i], np.delete(draws, i, 0)) if len(draws) > 2 else draws[i]))
+        null_page, null_table = null_draw(family, page, reader.world.real, i + 1)
+        blocks.append(read_out(null_page, null_table, MACHINES[k], reader, f"null {family} draw {i + 1} (its G {g_values[i]:.2f})"))
+    return f"reading of {name} for the eyes (sign | word = classes read; ? a slip):\n" + "\n".join(blocks)
+
+
+def read_out(page: Page, table: WheelTable, machine: Machine, reader: Reader, label: str) -> str:
+    values = language_pass(page, table, machine, reader.languages, reader)
+    language = reader.languages.names[int(values.argmax())]
+    decoded = decode(page, reader, machine, table, reader.languages.one(language))
+    out = [f"  {label}: {machine.describe()}; best language {language} ({values.max():.1f}, Latin {values[reader.languages.names.index('latin')]:.1f})"]
+    at = 0
+    for line, row in zip(page.lines, page.line_row):
+        words = []
+        for word in line:
+            read = decoded[at]
+            shown = "?" if read is None else "".join(LETTERS17[x] for x in ((read,) if isinstance(read, int) else read))
+            words.append(f"{''.join(Page.canonical(word))}={shown}")
+            at += 1
+        out.append(f"    {page.row_sign[row]:>5} | " + " ".join(words))
+    return "\n".join(out)
+
+
 def top_table(found: dict, page: Page, truth: Truth | None, reader: Reader) -> str:
     """The ten machines furthest above the dealt wheels, their z in every family, read share; the best one's reading."""
     real = found["real"]
-    z = {family: zscores(real.scores, np.array([r.scores for r in found[family]])) for family in FAMILIES}
-    lines = [f"  {'z wheel':>7} {'z signs':>7} {'z lines':>7} {'read':>5} {'log2 LR':>9}  machine"]
+    families = [f for f in FAMILIES if len(found.get(f, ())) >= 2]
+    z = {family: zscores(real.scores, np.array([r.scores for r in found[family]])) for family in families}
+    lines = ["  " + " ".join(f"{'z ' + family:>8}" for family in families) + f" {'read':>5} {'log2 LR':>9}  machine"]
     order = list(np.argsort(-z["wheel"])[:10])
     if truth is not None and MACHINES.index(truth.machine) not in order:
         order.append(MACHINES.index(truth.machine))
     for k in order:
         mark = "  <- true" if truth is not None and MACHINES[k] == truth.machine else ""
-        lines.append(f"  {z['wheel'][k]:7.2f} {z['signs'][k]:7.2f} {z['lines'][k]:7.2f} {real.read[k]:5.2f} {real.scores[k]:9.1f}  {MACHINES[k].describe()}{mark}")
+        lines.append("  " + " ".join(f"{z[family][k]:8.2f}" for family in families) + f" {real.read[k]:5.2f} {real.scores[k]:9.1f}  {MACHINES[k].describe()}{mark}")
     best = MACHINES[int(z["wheel"].argmax())]
     decoded = decode(page, reader, best)
     shown = " ".join("?" if d is None else (LETTERS17[d] if isinstance(d, int) else "".join(LETTERS17[x] for x in d)) for d in decoded[:40])
@@ -1371,14 +1620,15 @@ def sieve_report(found: dict, page: Page, world: World, top: int = 10) -> str:
     lines = ["sieve, beside (never the verdict): near = neighbours in a line at unit edit distance 1-2; s-e = I(first; last unit) of a word;",
              "  lengths = mean / sd of units a word; seam r = correlation of the junction table inside words with the seam table between words (I145), beside it cuts moved one unit on; f76r.3 = writes it exactly",
              f"  f66r: near {own['near']:.3f}, s-e {own['s-e']:.3f} (hands at {own['words']} words: {own['hands s-e']}), lengths {own['lengths']}, sign k=2/3/4+ {own['sign']}",
+             f"  edge = I(last unit; first unit of the next word in the line), plug-in; the hands at as many pairs: {own['hands edge']} (Fable: under 0.15 bit a machine cannot write hands 2 and 3)",
              "  between = correlation of the seam table of the output between words with I145 (the hands); sign k=2/3/4+ = z of I(the line's sign; first unit of its k-th word)",
              "  over signs dealt among lines (A23 corrected: the 1st unit of the 2nd word +3.2 sd, the rest <= +1.6; low weight); outputs = outputs a letter has at one beak position (step none)",
-             f"  {'z':>6} {'near':>5} {'s-e':>5} {'lengths':>11} {'seam r':>13} {'between':>7} {'outputs':>7} {'sign k=2/3/4+':>17} {'f76r.3':>6}  machine"]
+             f"  {'z':>6} {'near':>5} {'s-e':>5} {'lengths':>11} {'seam r':>13} {'between':>7} {'edge':>5} {'outputs':>7} {'sign k=2/3/4+':>17} {'f76r.3':>6}  machine"]
     for k in np.argsort(-wheel)[:top]:
         machine = MACHINES[int(k)]
         profile = output_profile(machine, page, world, hands)
         f76 = "yes" if writes_f76r3(machine, world.real, world) else "no"
-        lines.append(f"  {wheel[k]:6.2f} {profile['near']:5.3f} {profile['s-e']:5.3f} {profile['lengths']:>11} {profile['seam']:>13} {profile['between']:+7.2f} {profile['outputs']:7.1f} {profile['sign']:>17} {f76:>6}  {machine.describe()}")
+        lines.append(f"  {wheel[k]:6.2f} {profile['near']:5.3f} {profile['s-e']:5.3f} {profile['lengths']:>11} {profile['seam']:>13} {profile['between']:+7.2f} {profile['edge']:5.3f} {profile['outputs']:7.1f} {profile['sign']:>17} {f76:>6}  {machine.describe()}")
     return "\n".join(lines)
 
 
@@ -1390,6 +1640,7 @@ class Hands:
     """The hands' words (box.control.hands, MDL reading) and the seam table between their words in a line."""
 
     words: dict[str, list[tuple[str, ...]]]
+    lines: dict[str, list[list[tuple[str, ...]]]]
     seam: Counter
 
     @classmethod
@@ -1399,14 +1650,14 @@ class Hands:
         for text in hands.values():
             for line in text.lines:
                 seam.update((a[-1], b[0]) for a, b in zip(line, line[1:]))
-        return cls({name: [w for line in text.lines for w in line] for name, text in hands.items()}, seam)
+        return cls({name: [w for line in text.lines for w in line] for name, text in hands.items()}, {name: text.lines for name, text in hands.items()}, seam)
 
 
 def f66r_profile(page: Page, hands: Hands) -> dict:
     words = [Page.canonical(w) for w in page.words]
     size = PROFILE_PAGES * page.size
     lines = [[Page.canonical(w) for w in line] for line in page.lines]
-    return {"near": near_share(lines), "s-e": frame_link(words), "words": size, "hands s-e": ", ".join(f"{name} {frame_link(w[:size]):.3f}" for name, w in hands.words.items()), "lengths": lengths_of(words), "sign": sign_profile(lines, [page.row_sign[row] for row in page.line_row])}
+    return {"near": near_share(lines), "s-e": frame_link(words), "words": size, "hands s-e": ", ".join(f"{name} {frame_link(w[:size]):.3f}" for name, w in hands.words.items()), "hands edge": ", ".join(f"{name} {pair_information([(a[-1], b[0]) for line in hands.lines[name] for a, b in zip(line, line[1:])][:size]):.3f}" for name in hands.words), "lengths": lengths_of(words), "sign": sign_profile(lines, [page.row_sign[row] for row in page.line_row])}
 
 
 def output_profile(machine: Machine, page: Page, world: World, hands: Hands) -> dict:
@@ -1432,7 +1683,7 @@ def output_profile(machine: Machine, page: Page, world: World, hands: Hands) -> 
     between = Counter((a[-1], b[0]) for line in lines_out for a, b in zip(line, line[1:]) if a and b)
     outputs = homophones(machine, world.real) if machine.batch.step == "none" else float("nan")
     signs = [page.row_sign[row] for _ in range(PROFILE_PAGES) for row in page.line_row]
-    return {"near": near_share(lines_out), "s-e": frame_link(written), "lengths": lengths_of(written), "seam": seam, "between": table_correlation(between, hands.seam), "outputs": outputs, "sign": sign_profile(lines_out, signs)}
+    return {"near": near_share(lines_out), "s-e": frame_link(written), "lengths": lengths_of(written), "seam": seam, "between": table_correlation(between, hands.seam), "edge": pair_information(list(between.elements())), "outputs": outputs, "sign": sign_profile(lines_out, signs)}
 
 
 def forward_with_cuts(page: Page, table: WheelTable, machine: Machine, plain: list[tuple[int, ...]]) -> tuple[list[tuple[str, ...]], list[list[int]]]:
