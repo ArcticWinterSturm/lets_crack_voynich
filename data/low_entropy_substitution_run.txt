@@ -1,0 +1,174 @@
+Which substitution with a fixed pattern lowers the entropy inside the word by about 1.1 bits (the hands 2.06 to
+2.22 bits a transition, every letter substitution of Latin 3.2 to 3.4: word_order_operations, f72eef44) and keeps
+the length of the word in units (hands 4.3 to 4.5) and the vocabulary (types M1 1 650 to 2 300 on 10 000 tokens,
+core_vocabulary)?
+
+reading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first 10000 tokens each; plants on the lines of hand 2
+
+Prediction (written before the run; the hands' H inside, length and types M1 were known from earlier runs, the
+orientation numbers below were looked at before the candidates were fixed, no candidate had been run):
+  orientation  hands: e 0.31 to 0.34 and o 0.13 to 0.18 of the units, length 4.32 / 4.49 / 4.49, H inside
+               2.21 / 2.06 / 2.22, so bits/word 11.8 / 11.3 / 12.2; ending signs (word-final >= 0.8, the 8 commonest)
+               y aiin ar ain am air n m. Latin: 5.3 to 6.1 letters a word, H inside 3.23 to 3.34 (bits/word about
+               21 to 24), vowels 0.45 of the letters, the 12 commonest two-letter ends cover 0.41 to 0.51 of the tokens.
+  the budget   a lossless substitution keeps the bits a word roughly (Latin about 22), so H inside falls only as
+               the length grows (H ~ 22 / (length + 1)): to reach 2.1 it needs length about 9, twice the hands'.
+               Length and H together ask for half the bigram bits a word: a lossy map, or units that carry
+               structure the letter bigram does not see.
+  N0 letter            H 3.25 to 3.40, length 5.6 to 6.6, types M1 2 800 to 6 000; every Latin text above the hands.
+  P+ letter + e        H 1.6 to 2.0 (half the transitions are fixed), length 11 to 13, bits/word about as N0.
+  K1 glue              H 2.7 to 3.0, length 7 to 8; types as N0 (lossless). Fails length and types.
+  K2 vowel e-run       H 2.4 to 2.8, length 7 to 8, types M1 2 300 to 5 000 (lossy on the vowels): nearer in H,
+                       fails the length.
+  K3 syllable          length 2.6 to 3.3 (lo), H inside 3.5 to 5 (hi), types as N0 (hi): the other side.
+  K4 ending + e/o      H 2.5 to 2.9, length 5.0 to 6.0 (hi), types M1 2 000 to 4 500.
+  K5 ending + skeleton length 3.6 to 4.6 (fits), H 2.9 to 3.4 (hi), types M1 1 600 to 3 500 (overlaps).
+  fit                  no candidate fits H inside, length and types M1 at once; bits/word of every lossless
+                       candidate 19 to 25, of the lossy ones 14 to 19, the hands 11.3 to 12.2.
+Checks (pass rules, fixed before the run):
+  NEG  every Latin text of N0 above the highest hand in H inside (else the measure or the plant is wrong).
+  POS  median H inside of P+ at least 1.0 bit below the median of N0 (else the measure does not see a verbose code).
+  MOVE the medians of H inside over the candidates spread over at least 0.5 bits (else H inside changes with nothing).
+Changes of the tool after a look at the manuscript: none. The orientation above was read before the candidates
+were written and is listed there; a test run on every 9th text (which printed the hands too) changed nothing.
+
+units: e o y d k l t q aiin r ar al s ain p am i air a f n m aiiin an aiir aiiir
+ending signs: y aiin ar ain am air n m;  body: d k l t q r al s p i a f aiiin an aiir aiiir
+
+==============================================================================================================
+MANUSCRIPT (same code)
+  text                           H inside     length   types M1  bits/word   types M0       seam        s-e        c-e
+  hand 1                            2.214      4.324       2278     11.788       2470      0.113      0.197      0.224
+  hand 2                            2.060      4.489       1678     11.306       2026      0.230      0.225      0.231
+  hand 3                            2.219      4.488       2304     12.176       2658      0.241      0.180      0.216
+  hand 1, rs_hook                   2.202      4.324       2216     11.724       2408      0.104      0.201      0.225
+  hand 2, rs_hook                   2.047      4.489       1568     11.238       1980      0.234      0.225      0.232
+  hand 3, rs_hook                   2.207      4.488       2208     12.113       2596      0.242      0.183      0.216
+  commonest words, hands 1-3: daiin ol eeedy deeedy aiin qokeey eeol qokeedy or eeey s ar qokedy dar qokain qokaiin deeey dy y eeor dain dal okaiin qokal al okeey eekeey eeeol l eeeey
+  [18 s]
+
+==============================================================================================================
+LATIN: 25 texts
+  latin_aegidius_corboliensis_medicaminum: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  latin_alphita: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  latin_bacon_secretum_secretorum: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  latin_baldo_novus_esopus: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 1, K5 1
+  latin_bernard_gordon_de_crisi: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  latin_carpini_historia_mongalorum: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  latin_de_bury_philobiblon: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  latin_de_mirabilibus_mundi: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  latin_gesta_romanorum: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 1, K5 1
+  latin_herbarium_egerton747: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  latin_kalila_et_dimna: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  latin_kempis_imitatio_christi: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  latin_legenda_aurea: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  latin_libellus_de_ingenio_bonae_nativitatis: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  latin_macer_floridus: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  latin_michael_scot_liber_introductorius: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  latin_oresme_de_monetis: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 1, K5 1
+  latin_petrarch_contra_medicum: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  latin_platearius_practica: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  latin_poggio_facetiae: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  latin_septem_sapientum: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  latin_torrella_imaginibus_astrologicis: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  latin_trotula: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  latin_vita_caroli_iv: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  latin_viterbo_de_balneis: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 1, K5 1
+
+  latin: median [min max] over the texts
+  candidate                           H inside                length              types M1             bits/word              types M0                  seam                   s-e                   c-e
+  N0 letter                3.347 [3.284 3.411]   6.035 [5.490 6.829]      3824 [3054 5560]23.492 [21.548 26.706]      4637 [3765 6153]   0.526 [0.202 0.797]   0.257 [0.176 0.323]   0.201 [0.145 0.267]
+  P+ letter + e            2.158 [2.070 2.227]11.860 [10.666 13.288]      4196 [3313 5788]27.939 [24.835 31.020]      4297 [3335 5797]  0.004 [-0.000 0.008]   0.139 [0.063 0.189]   0.362 [0.247 0.450]
+  K1 glue                  2.638 [2.559 2.669]  8.522 [7.653 10.042]      3746 [2919 5585]25.058 [22.922 28.835]      4690 [3255 6495]   0.467 [0.197 0.704]   0.237 [0.149 0.296]   0.252 [0.144 0.364]
+  K2 vowel e-run           2.529 [2.480 2.577]   7.416 [6.760 8.361]      3438 [2702 5351]21.266 [19.425 23.950]      4342 [3490 6089]   0.497 [0.261 0.757]   0.171 [0.123 0.217]   0.181 [0.101 0.262]
+  K3 syllable              3.869 [3.647 4.255]   2.751 [2.555 3.082]      4201 [3317 5847]14.415 [13.636 17.367]      4522 [3653 6541]   0.871 [0.689 0.978]   0.190 [0.111 0.274]   0.434 [0.306 0.519]
+  K4 ending + e/o          3.108 [3.028 3.187]   5.642 [5.316 6.639]      3690 [2780 5473]20.518 [19.714 23.912]      4334 [3382 6484]   0.460 [0.246 0.710]   0.235 [0.142 0.298]   0.187 [0.128 0.268]
+  K5 ending + skeleton     3.211 [3.078 3.285]   3.823 [3.438 4.567]      3218 [2325 4779]15.634 [14.079 17.983]      3986 [3251 5891]   0.469 [0.201 0.595]   0.199 [0.113 0.258]   0.238 [0.132 0.293]
+  hands 1/2/3            2.214 / 2.060 / 2.219 4.324 / 4.489 / 4.488    2278 / 1678 / 230411.788 / 11.306 / 12.176    2470 / 2026 / 2658 0.113 / 0.230 / 0.241 0.197 / 0.225 / 0.180 0.224 / 0.231 / 0.216
+  [119 s]
+
+==============================================================================================================
+ITALIANMED: 18 texts
+  italianmed_aldobrandino_libro_cura_malattie: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  italianmed_aldobrandino_libro_segrete_cose_donne: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  italianmed_benvenuto_grasso_oftalmica_volgarizzamento: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  italianmed_fisiognomia_versione_trecento: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  italianmed_frammento_libro_cucina_sec14_guerrini: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 2, K5 2
+  italianmed_ippolito_lunense_lapidario_estratti: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  italianmed_libro_dei_colori_sec15: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  italianmed_libro_di_cucina_sec14_frati_casanatense: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  italianmed_libro_nature_uccelli_re_danchi: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  italianmed_lvii_ricette_libro_cucina_riccardiano: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  italianmed_manuzzi_libro_cura_febbri: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 1, K5 1
+  italianmed_pronostichi_ippocrate_volgarizzati: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  italianmed_regimento_viaggio_rasis_bencivenni: letters sharing a unit (lossy beyond the targets): N0 0, P+ 1, K1 1, K2 0, K3 0, K4 4, K5 4
+  italianmed_ricettario_galante_sec16: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  italianmed_spezi_due_trattati_uccelli: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 3, K5 3
+  italianmed_taddeo_alderotti_libello_conservare_sanita: letters sharing a unit (lossy beyond the targets): N0 0, P+ 0, K1 0, K2 0, K3 0, K4 0, K5 0
+
+  italianmed: median [min max] over the texts
+  candidate                           H inside                length              types M1             bits/word              types M0                  seam                   s-e                   c-e
+  N0 letter                3.133 [3.093 3.193]   4.617 [4.083 4.940]      2152 [2010 2851]17.472 [15.789 18.968]      2572 [2460 3447]   0.470 [0.293 0.636]   0.387 [0.297 0.428]   0.328 [0.261 0.350]
+  P+ letter + e            2.126 [2.039 2.173]   9.422 [8.269 9.981]      2722 [2157 3219]21.727 [19.799 22.582]      2738 [2432 3455]   0.008 [0.003 0.013]   0.226 [0.154 0.312]   0.367 [0.329 0.398]
+  K1 glue                  2.658 [2.602 2.704]   6.365 [5.537 6.669]      2312 [2065 2799]19.435 [17.623 20.390]      2924 [2674 3405]   0.508 [0.282 0.609]   0.352 [0.289 0.410]   0.364 [0.329 0.392]
+  K2 vowel e-run           2.403 [2.346 2.416]   5.868 [4.993 6.090]      2367 [1911 2830]16.254 [14.428 16.998]      2660 [2117 3011]   0.198 [0.126 0.290]   0.258 [0.216 0.322]   0.297 [0.256 0.325]
+  K3 syllable              3.536 [3.356 3.646]   2.368 [2.222 2.527]      2628 [2141 3262]11.930 [11.126 12.858]      2938 [2784 3585]   1.159 [1.047 1.272]   0.334 [0.232 0.383]   0.565 [0.483 0.631]
+  K4 ending + e/o          2.956 [2.875 2.997]   4.592 [4.233 4.907]      1953 [1816 2405]16.362 [15.209 17.440]      2674 [2611 3521]   0.560 [0.391 0.694]   0.295 [0.221 0.318]   0.311 [0.242 0.326]
+  K5 ending + skeleton     3.101 [3.058 3.179]   2.986 [2.653 3.033]      1520 [1283 1908]12.351 [11.172 12.822]      2256 [2005 2778]   0.491 [0.385 0.566]   0.311 [0.259 0.355]   0.413 [0.362 0.473]
+  hands 1/2/3            2.214 / 2.060 / 2.219 4.324 / 4.489 / 4.488    2278 / 1678 / 230411.788 / 11.306 / 12.176    2470 / 2026 / 2658 0.113 / 0.230 / 0.241 0.197 / 0.225 / 0.180 0.224 / 0.231 / 0.216
+  [150 s]
+
+==============================================================================================================
+CHECKS (Latin)
+  NEG  lowest Latin H inside of N0 3.284 against the highest hand 2.219  -> pass
+  POS  median H inside N0 3.347, P+ 2.158, drop 1.190 (needs >= 1.0)  -> pass
+  MOVE medians of H inside over the candidates 2.158 to 3.869, spread 1.711 (needs >= 0.5)  -> pass
+
+==============================================================================================================
+FIT: the range of the texts (min - max) overlaps the range of hands 1 to 3
+
+  latin   (Y = overlaps the hands, lo / hi = the texts lie below / above; targets: H inside, length, types M1)
+  candidate                H inside     length   types M1  bits/word   types M0       seam        s-e        c-e   targets   all
+  N0 letter                      hi         hi         hi         hi         hi          Y          Y          Y   0/3       3/8
+  P+ letter + e                   Y         hi         hi         hi         hi         lo          Y         hi   1/3       2/8
+  K1 glue                        hi         hi         hi         hi         hi          Y          Y          Y   0/3       3/8
+  K2 vowel e-run                 hi         hi         hi         hi         hi         hi          Y          Y   0/3       2/8
+  K3 syllable                    hi         lo         hi         hi         hi         hi          Y         hi   0/3       1/8
+  K4 ending + e/o                hi         hi         hi         hi         hi         hi          Y          Y   0/3       2/8
+  K5 ending + skeleton           hi          Y         hi         hi         hi          Y          Y          Y   1/3       4/8
+
+  italianmed   (Y = overlaps the hands, lo / hi = the texts lie below / above; targets: H inside, length, types M1)
+  candidate                H inside     length   types M1  bits/word   types M0       seam        s-e        c-e   targets   all
+  N0 letter                      hi          Y          Y         hi          Y         hi         hi         hi   2/3       3/8
+  P+ letter + e                   Y         hi          Y         hi          Y         lo          Y         hi   2/3       4/8
+  K1 glue                        hi         hi          Y         hi         hi         hi         hi         hi   1/3       1/8
+  K2 vowel e-run                 hi         hi          Y         hi          Y          Y          Y         hi   1/3       4/8
+  K3 syllable                    hi         lo          Y          Y         hi         hi         hi         hi   1/3       2/8
+  K4 ending + e/o                hi          Y          Y         hi          Y         hi          Y         hi   2/3       4/8
+  K5 ending + skeleton           hi         lo          Y          Y          Y         hi         hi         hi   1/3       3/8
+
+==============================================================================================================
+SAMPLES: the first 12 words of the first Latin text, each candidate's core (no start, no errors)
+  N0 letter             incipit=kainaiirkaiiirkaiin  liber=rkoamair  de=nam  uirtutibus=ekairaiineaiinkoes  et=amaiin  laudibus=rtenkoes  compositorum=aiiraiiinpaiiiraiiinskaiinaiiinairep  medicaminum=pamnkaiirtpkainep  metrice=pamaiinairkaiiram  compositus=aiiraiiinpaiiiraiiinskaiines  editus=amnkaiines  a=t
+  P+ letter + e         incipit=feseanefenefete  liber=arefepedeale  de=aede  uirtutibus=oefealeteoetefepeoeaiine  et=dete  laudibus=areieoeaefepeoeaiine  compositorum=aneyeaiiineneyeaiinefeteyealeoeaiiine  medicaminum=aiiinedeaefeaneieaiiinefeseoeaiiine  metrice=aiiinedetealefeanede  compositus=aneyeaiiineneyeaiinefeteoeaiine  editus=deaefeteoeaiine  a=ie
+  K1 glue               incipit=alemeairaleraleain  liber=aiiinaleytef  de=nt  uirtutibus=salefeainseainaleyseaiiir  et=teain  laudibus=aiiinasenaleyseaiiir  compositorum=airqederqeaiiiraleainqefsed  medicaminum=dtenaleairaedalemsed  metrice=dteainefaleairt  compositus=airqederqeaiiiraleainseaiiir  editus=tenaleainseaiiir  a=a
+  K2 vowel e-run        incipit=eeoaiiireekeea  liber=peeteed  de=qee  uirtutibus=eeedaeaeetei  et=eea  laudibus=peeqeetei  compositorum=aiiireaiiinkeieeaedeaiiin  medicaminum=aiiineeqeeaiiireaiiineeoeaiiin  metrice=aiiineeadeeaiiiree  compositus=aiiireaiiinkeieeaei  editus=eeqeeaei  a=e
+  K3 syllable           incipit=σinσciσpit  liber=σliσber  de=σde  uirtutibus=σuirσtuσtiσbus  et=σet  laudibus=σlauσdiσbus  compositorum=σcomσpoσsiσtoσrum  medicaminum=σmeσdiσcaσmiσnum  metrice=σmeσtriσce  compositus=σcomσpoσsiσtus  editus=σeσdiσtus  a=σa
+  K4 ending + e/o       incipit=eaiirfeaiiiram  liber=letek  de=ale  uirtutibus=oekanoanetain  et=ean  laudibus=looaletain  compositorum=fopaiiiroqeanokm  medicaminum=pealefopeaiirm  metrice=peankefe  compositus=fopaiiiroqeanain  editus=ealeanain  a=o
+  K5 ending + skeleton  incipit=opanaair  liber=aiiirtr  de=al  uirtutibus=orlltn  et=ol  laudibus=aiiiraltn  compositorum=anqaaiiinlrain  medicaminum=qalanqpain  metrice=qlran  compositus=anqaaiiinln  editus=oalln  a=o
+
+  the commonest written words of the first Latin text per candidate, against the hands'
+  N0 letter             amaiin aiirep kain aiiraiiinainaiinairt damaiin sk nam amal tn aneam daiirep eamr aneaiiinn skok samn ainaiiinain ekainaiiin anek anekoes aramaiir
+  P+ letter + e         dete aneoeaiiine fese aneyesetealeie aede aiinefe deme ieae reoede seyese oedeare aiinefepefe reoeyeae deaiinete aiinedeae oefeseye reoefe ietereoede aineyeane aiinefete
+  K1 glue               teain airsed alem nt airqemeainefa aiiiral oteain aen tek ost mqem steaiiin aiiiraleyal osqen teaiiireain salemq aiiiraleain osal arqeair airsal
+  K2 vowel e-run        eea deea aiiireaiiin iee eeo aiiireoade meee qee eq daiiireaiiin diee dqee een oeo meei deeo dmeee ieetee eeia meeq
+  K3 syllable           σet σcum σin σde σsi σconσtra σad σex σque σnon σuσel σuiσno σquod σsiσbi oσet qoσet σsit σsed σper σhoc
+  K4 ending + e/o       ean fm qe eaiir ale foaiiranko ea oal aiiroaiir oel aiiinn oeaiiro aiiinooal eqan yean qete qeal qam aiiinoetain aiiinoo
+  K5 ending + skeleton  ol op anain aiiin al anplr oal d ian oaiiir os dam aiiint pp ool dal o oaiiinl daiiin dq
+  hands 1-3             daiin ol eeedy deeedy aiin qokeey eeol qokeedy or eeey s ar qokedy dar qokain qokaiin deeey dy y eeor
+
+best by the three targets: latin K5 ending + skeleton, italianmed K4 ending + e/o
+
+[done in 150 s]
