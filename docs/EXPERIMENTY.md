@@ -848,6 +848,16 @@ RemoteFox 26. 10.: „ta lavice tam imho skoro určitě není jen pro ozdobu …
 
 **Soubory:** `scripts/bench_three_forms.py`, `data/bench_three_forms_run.txt`.
 
+### Geometrické hledání se čtením zpět, vlna 1 na f66r (I223)
+
+RemoteFoxova teorie (`remotefox/remotefox_teorie.md`, „Jak se to má vyzkoušet“): klíč čtený ze sloupce f66r jedním pravidlem, kolo jako geometrické buffery, čtení zpět latinským LM po třídách řady; tři rodiny nul (přeházené kolo, znaky sloupce, řádky) po 20 tazích; plant latiny ve tvaru rukopisu (F 0,1, 4 % chyb) s vlastním sloupcem; Timmův text bez obsahu jako podlaha. Statistika přebytek v bitech nad průměrem tahů, stroje s kusem „jeden znak“ mimo maximum (čtou cokoli ze slovníku stránky, zpět nečtou ani čistý plant); obojí po pohledu na kontroly (`geo_readback_floor`).
+
+**Výsledek: slabé, stránka nepřečtena.** Vlna 1 (`geo_readback`, 10 368 strojů: jednotka písmeno / písmeno → slovo, nit / pravítko / bez čáry, kus celá / půlka před / půlka za (kus znak vyřazen z verdiktu: nečitelný), krok 9 hodnot, nastavení na řádek / blok, pravidlo znak → nastavení 3, disky 12|34 a 1|2|34, směr 2) na f66r v jeho čtení s klíčem ze sloupce: pravé kolo nečte stránku líp než přeházená kola (G 830 proti maximu nul 925), přeházené znaky (170 / 215) ani přeházené řádky (138 / 201); excess −94, pod podlahou Timma (−147). Plant téhož tvaru +1 855 a +1 395, pravý stroj první, čte zpět 0,43 / 0,36; Timm +2,9. Síla nedeklarovaná, proto „slabé“, ne „ne“. Jeho sázka (12|34, vstup řada, celá položka nebo půlka, krok o místo) byla uvnitř prostoru a stránku nepřečetla.
+
+**Meze:** nevylučuje teorii, vylučuje kombinace os vlny 1 v rozsahu, který plant vidí (F ≤ 0,1; krok po písmenu rozlišitelný jen o místo a běžící klíč, autoklíč nerozlišitelný). Varianta „jeden znak z kola“ neposouzena. Podlaha z jednoho Timmova textu (slabá). Zbývá: jednotka slabika / slovo, 6 rozdělení disků, sčítané otáčení, výstupní prstenec 1 / 2 / střídání, V2 / V3, graf postav, nápisy středu, zobáček jako skok, abeceda na prstenci 4, 17 začátků u nastavení na řádek, nastavení po stránce, slova sloupce, místo 16 jako znak lavice, `e` a počet `i` z kola (I219, I220).
+
+**Soubory:** `scripts/geo_readback.py` (5e41c79a), `scripts/geo_readback_floor.py`, `data/geo_readback_controls_run.txt`, `data/geo_readback_floor_run.txt`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11

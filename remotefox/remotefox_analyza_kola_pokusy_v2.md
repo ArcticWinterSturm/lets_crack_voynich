@@ -54,7 +54,11 @@ Předtesty 1 a 2 vlny 1. Nese znak navíc před řádkem informaci o slovech od 
 
 ### Geometrické hledání, vlna 1
 
-Běží; zadání = oddíl [Jak se to má vyzkoušet](remotefox_teorie.md#jak-se-to-ma-vyzkouset) na stránce teorie.
+RemoteFoxova teorie, klíč ze sloupce f66r, 10 368 strojů (nit / pravítko / bez čáry, celá položka / půlka, krok 9 hodnot, disky 12|34 a 1|2|34), čtení zpět latinským LM.
+
+**Výsledek: slabé, stránka nepřečtena (I223).** Pravé kolo nečte f66r líp než přeházená kola (830 proti 925 bitům), přeházené znaky sloupce ani přeházené řádky; zasazená latina téhož tvaru se najde a přečte (+1 855 bitů, zpět 43 % písmen). Jeho sázka (12|34, vstup řada, celá položka nebo půlka, krok o místo) byla uvnitř a stránku nepřečetla.
+
+**Meze:** vylučuje jen tyto kombinace os; zbývá většina os (slabika / slovo, další rozdělení disků, výstupní prstenec, graf postav, nápisy středu, zobáček jako skok, místo 16 jako znak lavice, `e` a `i` z kola). Varianta „jeden znak“ neposouzena.
 
 ## Slova kola, která text nepíše (26. 10., popis)
 
