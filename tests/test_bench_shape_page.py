@@ -54,3 +54,48 @@ def test_plant_keeps_key_and_page():
     base = tokens(rng)
     for out in (bsp.page_plant(base, 0.5, rng), bsp.word_plant(base, 0.5, rng), bsp.slips(base, rng), bsp.deal(base, rng)):
         assert [(t.page, t.key) for t in out] == [(t.page, t.key) for t in base]
+
+
+def test_minority_plant_moves_only_to_non_dominant_values():
+    rng = random.Random(3)
+    base = [bsp.Token(f"p{p}", ("qoky", 2), "bare" if k % 5 else "bench", False) for p in range(20) for k in range(20)]
+    planted = bsp.page_plant(base, 1.0, rng, minority=True)
+    changed = [(a, b) for a, b in zip(base, planted) if a.value != b.value]
+    assert changed
+    assert all(b.value == "bench" for _, b in changed)
+    assert len({t.page for _, t in changed}) < 20
+
+
+ROW = frozenset("deofgklmprtvxy")
+
+
+@pytest.mark.parametrize(
+    "written, gallows, srd",
+    [
+        ("qockhey", ("row", "piece"), None),
+        ("qokeey", ("piece", "piece"), None),
+        ("kchy", ("piece", "none"), None),
+        ("okal", ("piece", "row"), None),
+        ("shedy", None, ("sh", "row", "none")),
+        ("qokar", ("piece", "piece"), None),
+        ("chor", None, ("r", "none", "piece")),
+        ("oshey", None, ("sh", "row", "row")),
+    ],
+)
+def test_classes_after_and_before(written, gallows, srd):
+    assert bsp.gallows_context(written, ROW) == gallows
+    assert bsp.srd_context(written, ROW) == srd
+
+
+def test_transition_plant_sets_bench_by_class_only():
+    rng = random.Random(4)
+    base = [bsp.Token(f"p{k % 7}", ("qoky", 2, "row" if k % 2 else "piece"), k % 3 == 0, False) for k in range(200)]
+    base = [bsp.Token(t.page, t.key, int(t.value), False) for t in base]
+    planted = bsp.transition_plant(base, 1.0, rng)
+    assert all(t.value == int(t.key[2] == "row") for t in planted)
+
+
+
+@pytest.mark.parametrize("written, first", [("ckhy", "y"), ("key", "e"), ("kchy", "e"), ("cthol", "other"), ("ckh", "other")])
+def test_first_glyph_after_the_sign(written, first):
+    assert bsp.first_after(written) == first
