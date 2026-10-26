@@ -1,0 +1,957 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: bench_three_forms high (a) form | word against the page, MI: ckhy / kchy / keey (high signs)
+registered 2026-10-26T15:27:34Z before any measurement; rule sha256 f7e39ccbd359d21d14832a648b8c12ef922115190ba4a6b50defcf1bce9dfc6a
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.page_measure",
+ "measure sha256": "990510c8ff2c8cb55b1099e9ad71aa6405e9daf8c57bc36b84fde286ce20bfda",
+ "name": "bench_three_forms high (a) form | word against the page, MI: ckhy / kchy / keey (high signs)",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "page 0.2",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "page 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "cont 0.2",
+     "cont 0.4"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "page 0.2",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "RemoteFox (26 Oct, literally, diacritics dropped): \"ta lavice tam imho skoro urcite neni jen pro ozdobu, nebo jako zkratka, nebo jako citelnost. rukopis na nekterych mistech pise tri e za sebou. napsat dve e za sebou je jednodussi nez napsat e spojene, vyzaduje to jine psani, napises to sice jednim tahem, ale musis zacinat odzdola ... intuice rika, ze kdybych to delal ja, tak tim neco znacim. nastaveni, skok po kole. prechody.\"\n  His prediction: the three forms are NOT one word (the distribution over the pages or the neighbours differ above\n  the null).\nFable (26 Oct, literally): \"nevim; po I218 spis jedno slovo, proti tomu ruka 1 na zacatku slova a rozepsane eee\".\nSeen before the run (descriptive only, EVA substrings of the words of each hand, no measure, no null): kch 457 / 172\n  / 280, kee 290 / 610 / 1016, ckh 303 / 296 / 225, cth 544 / 175 / 124; sh 1257 / 1513 / 1218 against s+ee (see,\n  sch) 49 / 18 / 4 and ee+s (ees, chs) 106 / 73 / 100; chd 31 / 316 / 331, dch 161 / 62 / 50. I216: ch against ee\n  goes with the page beyond the number of e (z 5.3 / 7.1 / 4.1); I218: bench against written-out ee weakly with the\n  page (cross z 4.86 / 2.46 / 3.86), not with the continuation.\nMine (the agent's, before the run):\n  high (a) / (a'): holds in >= 2 hands (I216 carries it: ch against ee by the page), so by the brief's literal rule\n    the forms are not one word on the page half; the pair rows show ch | ee strongest.\n  high (b near): its K1 may fail (near pairs are too common, see the changes); (b same): no or weak in every hand\n    (under kee the forms are the same letters and keep the company of the word).\n  plume: too few words with two forms; undecided or weak.\n  The page half cannot tell different words from one word whose pen goes with the scribe or the page (I216); the\n  neighbour half is the sharper one.\nRules (fixed before the run; box.control per measure, per hand by \"holds\"):\n  (a)  holds z >= 3; K1 \"page 0.2\" and K1 0.4 \"page 0.4\" median z >= 3; K2 \"0 dealt\", \"cont 0.2\", \"cont 0.4\" z >= 3\n       in at most 0.1 of their texts; power 0.5 x the median excess of \"page 0.2\".\n  (a') the same on cross_z; power on the z scale (0.5 x the median cross_z of \"page 0.2\", sd 1).\n  (b near), (b same)  holds z >= 3 (same z for (b same)); K1 0.4 \"nbr 0.4\" median z >= 3; K2 \"0 dealt\", \"page 0.2\",\n       \"page 0.4\", \"cont 0.2\", \"cont 0.4\" z >= 3 in at most 0.1; power 0.5 x the median excess of \"nbr 0.4\".\n  Per family (high; plume), two halves: page = (a), (a'); neighbours = (b near), (b same). A half differs if one of\n  its measures with its checks passed holds in >= 2 hands; it is the same if none differs and one of them with its\n  checks passed says \"no\" (with power) in >= 2 hands. NOT ONE WORD (RemoteFox's prediction) \"holds\" if either half\n  differs; \"no\" (Fable's, one word) if both halves are the same; \"weak\" if every half has a measure with passed\n  checks but neither differs nor is the same; \"undecided\" if a half has none. The question's word is the high\n  family's; the plume is \"the same for sh\".",
+  "show": [
+   "tokens",
+   "kept",
+   "words",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "bench_three_forms.py",
+ "script sha256": "994179627b2e04e364c25b14dac4c481fd5b7bca5bca6314fa078dad826cd4d3",
+ "seed": 26102620
+}
+END REGISTRATION
+prediction (written before the run):
+  RemoteFox (26 Oct, literally, diacritics dropped): "ta lavice tam imho skoro urcite neni jen pro ozdobu, nebo jako zkratka, nebo jako citelnost. rukopis na nekterych mistech pise tri e za sebou. napsat dve e za sebou je jednodussi nez napsat e spojene, vyzaduje to jine psani, napises to sice jednim tahem, ale musis zacinat odzdola ... intuice rika, ze kdybych to delal ja, tak tim neco znacim. nastaveni, skok po kole. prechody."
+    His prediction: the three forms are NOT one word (the distribution over the pages or the neighbours differ above
+    the null).
+  Fable (26 Oct, literally): "nevim; po I218 spis jedno slovo, proti tomu ruka 1 na zacatku slova a rozepsane eee".
+  Seen before the run (descriptive only, EVA substrings of the words of each hand, no measure, no null): kch 457 / 172
+    / 280, kee 290 / 610 / 1016, ckh 303 / 296 / 225, cth 544 / 175 / 124; sh 1257 / 1513 / 1218 against s+ee (see,
+    sch) 49 / 18 / 4 and ee+s (ees, chs) 106 / 73 / 100; chd 31 / 316 / 331, dch 161 / 62 / 50. I216: ch against ee
+    goes with the page beyond the number of e (z 5.3 / 7.1 / 4.1); I218: bench against written-out ee weakly with the
+    page (cross z 4.86 / 2.46 / 3.86), not with the continuation.
+  Mine (the agent's, before the run):
+    high (a) / (a'): holds in >= 2 hands (I216 carries it: ch against ee by the page), so by the brief's literal rule
+      the forms are not one word on the page half; the pair rows show ch | ee strongest.
+    high (b near): its K1 may fail (near pairs are too common, see the changes); (b same): no or weak in every hand
+      (under kee the forms are the same letters and keep the company of the word).
+    plume: too few words with two forms; undecided or weak.
+    The page half cannot tell different words from one word whose pen goes with the scribe or the page (I216); the
+    neighbour half is the sharper one.
+  Rules (fixed before the run; box.control per measure, per hand by "holds"):
+    (a)  holds z >= 3; K1 "page 0.2" and K1 0.4 "page 0.4" median z >= 3; K2 "0 dealt", "cont 0.2", "cont 0.4" z >= 3
+         in at most 0.1 of their texts; power 0.5 x the median excess of "page 0.2".
+    (a') the same on cross_z; power on the z scale (0.5 x the median cross_z of "page 0.2", sd 1).
+    (b near), (b same)  holds z >= 3 (same z for (b same)); K1 0.4 "nbr 0.4" median z >= 3; K2 "0 dealt", "page 0.2",
+         "page 0.4", "cont 0.2", "cont 0.4" z >= 3 in at most 0.1; power 0.5 x the median excess of "nbr 0.4".
+    Per family (high; plume), two halves: page = (a), (a'); neighbours = (b near), (b same). A half differs if one of
+    its measures with its checks passed holds in >= 2 hands; it is the same if none differs and one of them with its
+    checks passed says "no" (with power) in >= 2 hands. NOT ONE WORD (RemoteFox's prediction) "holds" if either half
+    differs; "no" (Fable's, one word) if both halves are the same; "weak" if every half has a measure with passed
+    checks but neither differs nor is the same; "undecided" if a half has none. The question's word is the high
+    family's; the plume is "the same for sh".
+changes of the tool after an earlier look (known before this run):
+  none
+CONTROL box.control 0.1: bench_three_forms high (a') the same, cross-word correlation of the page
+registered 2026-10-26T15:27:34Z before any measurement; rule sha256 8f1e87fba326bbbe6020a9f5fc44fece4228423a1f9fa41491c2d5715fdfc064
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.page_measure",
+ "measure sha256": "990510c8ff2c8cb55b1099e9ad71aa6405e9daf8c57bc36b84fde286ce20bfda",
+ "name": "bench_three_forms high (a') the same, cross-word correlation of the page",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "page 0.2",
+    "condition": "cross_z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "page 0.4",
+    "condition": "cross_z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "cont 0.2",
+     "cont 0.4"
+    ],
+    "condition": "cross_z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "cross_z >= 3",
+  "power": {
+   "effect": "cross_z",
+   "power": 0.8,
+   "reference": "page 0.2",
+   "sd": "one",
+   "share": 0.5
+  },
+  "prediction": "see the high family's (a)",
+  "show": [
+   "tokens",
+   "kept",
+   "words",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "bench_three_forms.py",
+ "script sha256": "994179627b2e04e364c25b14dac4c481fd5b7bca5bca6314fa078dad826cd4d3",
+ "seed": 26102621
+}
+END REGISTRATION
+prediction (written before the run):
+  see the high family's (a)
+changes of the tool after an earlier look (known before this run):
+  none
+CONTROL box.control 0.1: bench_three_forms high (b near) the neighbours of the forms against each other, near = distance <= 2, page held
+registered 2026-10-26T15:27:34Z before any measurement; rule sha256 2a4c255cb4afcf116deadf3bd8fcf30285baebe38a69f10d7a98f8cb12ed8284
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.neighbour_measure",
+ "measure sha256": "dc096252086620087c2b3b9857eb1749256123e8828e2d6884410f8686ba7857",
+ "name": "bench_three_forms high (b near) the neighbours of the forms against each other, near = distance <= 2, page held",
+ "plant": null,
+ "rule": {
+  "changes": "Tuned on the plants only, before the registration (the dealt base of hands 1 and 3, no manuscript row measured):\n  a plant by the exact previous word, then by clusters of previous words, and a plant moving the neighbours of a\n  share of the tokens were not found by (b) near even at 0.4 (z about 0 to 2; near pairs are about 0.23 of all\n  pairs, so even a full split moves the near share 0.20 against 0.17); pairs on one page only had less power than\n  pairs on any pages under the same page-held null. Fixed: the plant by a share of the words, pairs on any pages\n  with the null inside the page, and (b same) registered beside (b near): on the plants nbr 0.4 z 3.8 to 7.2 for\n  (b same), 0.2 not reliably found (1.3 to 7.3), so K1 stands on 0.4 and the power on 0.5 x its excess.",
+  "checks": [
+   {
+    "candidates": "nbr 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.2",
+     "page 0.4",
+     "cont 0.2",
+     "cont 0.4"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "nbr 0.4",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see the high family's (a)",
+  "show": [
+   "tokens",
+   "kept",
+   "words",
+   "pairs",
+   "value",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "bench_three_forms.py",
+ "script sha256": "994179627b2e04e364c25b14dac4c481fd5b7bca5bca6314fa078dad826cd4d3",
+ "seed": 26102622
+}
+END REGISTRATION
+prediction (written before the run):
+  see the high family's (a)
+changes of the tool after an earlier look (known before this run):
+  Tuned on the plants only, before the registration (the dealt base of hands 1 and 3, no manuscript row measured):
+    a plant by the exact previous word, then by clusters of previous words, and a plant moving the neighbours of a
+    share of the tokens were not found by (b) near even at 0.4 (z about 0 to 2; near pairs are about 0.23 of all
+    pairs, so even a full split moves the near share 0.20 against 0.17); pairs on one page only had less power than
+    pairs on any pages under the same page-held null. Fixed: the plant by a share of the words, pairs on any pages
+    with the null inside the page, and (b same) registered beside (b near): on the plants nbr 0.4 z 3.8 to 7.2 for
+    (b same), 0.2 not reliably found (1.3 to 7.3), so K1 stands on 0.4 and the power on 0.5 x its excess.
+CONTROL box.control 0.1: bench_three_forms high (b same) the same with the neighbour itself (distance 0), page held
+registered 2026-10-26T15:27:34Z before any measurement; rule sha256 b5f11b2750fea194d33205895ce57c75c2b049227e5a8faf90e0a29ac0a7fb24
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.neighbour_measure",
+ "measure sha256": "dc096252086620087c2b3b9857eb1749256123e8828e2d6884410f8686ba7857",
+ "name": "bench_three_forms high (b same) the same with the neighbour itself (distance 0), page held",
+ "plant": null,
+ "rule": {
+  "changes": "Tuned on the plants only, before the registration (the dealt base of hands 1 and 3, no manuscript row measured):\n  a plant by the exact previous word, then by clusters of previous words, and a plant moving the neighbours of a\n  share of the tokens were not found by (b) near even at 0.4 (z about 0 to 2; near pairs are about 0.23 of all\n  pairs, so even a full split moves the near share 0.20 against 0.17); pairs on one page only had less power than\n  pairs on any pages under the same page-held null. Fixed: the plant by a share of the words, pairs on any pages\n  with the null inside the page, and (b same) registered beside (b near): on the plants nbr 0.4 z 3.8 to 7.2 for\n  (b same), 0.2 not reliably found (1.3 to 7.3), so K1 stands on 0.4 and the power on 0.5 x its excess.",
+  "checks": [
+   {
+    "candidates": "nbr 0.4",
+    "condition": "same z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.2",
+     "page 0.4",
+     "cont 0.2",
+     "cont 0.4"
+    ],
+    "condition": "same z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "same z >= 3",
+  "power": {
+   "effect": "same excess",
+   "power": 0.8,
+   "reference": "nbr 0.4",
+   "sd": "same sd",
+   "share": 0.5
+  },
+  "prediction": "see the high family's (a)",
+  "show": [
+   "tokens",
+   "kept",
+   "words",
+   "pairs",
+   "same value",
+   "same excess",
+   "same z"
+  ]
+ },
+ "script": "bench_three_forms.py",
+ "script sha256": "994179627b2e04e364c25b14dac4c481fd5b7bca5bca6314fa078dad826cd4d3",
+ "seed": 26102623
+}
+END REGISTRATION
+prediction (written before the run):
+  see the high family's (a)
+changes of the tool after an earlier look (known before this run):
+  Tuned on the plants only, before the registration (the dealt base of hands 1 and 3, no manuscript row measured):
+    a plant by the exact previous word, then by clusters of previous words, and a plant moving the neighbours of a
+    share of the tokens were not found by (b) near even at 0.4 (z about 0 to 2; near pairs are about 0.23 of all
+    pairs, so even a full split moves the near share 0.20 against 0.17); pairs on one page only had less power than
+    pairs on any pages under the same page-held null. Fixed: the plant by a share of the words, pairs on any pages
+    with the null inside the page, and (b same) registered beside (b near): on the plants nbr 0.4 z 3.8 to 7.2 for
+    (b same), 0.2 not reliably found (1.3 to 7.3), so K1 stands on 0.4 and the power on 0.5 x its excess.
+CONTROL box.control 0.1: bench_three_forms plume (a) form | word against the page, MI: sh / s+ee / ee+s / ese
+registered 2026-10-26T15:27:34Z before any measurement; rule sha256 2a3d51bc0caeb74f5f9430d23c799840247515318c761d61d86b9147b0d432f0
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.page_measure",
+ "measure sha256": "990510c8ff2c8cb55b1099e9ad71aa6405e9daf8c57bc36b84fde286ce20bfda",
+ "name": "bench_three_forms plume (a) form | word against the page, MI: sh / s+ee / ee+s / ese",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "page 0.2",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "page 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "cont 0.2",
+     "cont 0.4"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "page 0.2",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see the high family's (a)",
+  "show": [
+   "tokens",
+   "kept",
+   "words",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "bench_three_forms.py",
+ "script sha256": "994179627b2e04e364c25b14dac4c481fd5b7bca5bca6314fa078dad826cd4d3",
+ "seed": 26102630
+}
+END REGISTRATION
+prediction (written before the run):
+  see the high family's (a)
+changes of the tool after an earlier look (known before this run):
+  none
+CONTROL box.control 0.1: bench_three_forms plume (a') the same, cross-word correlation of the page
+registered 2026-10-26T15:27:34Z before any measurement; rule sha256 b10fc94fa65b9ab52b79adbc00feef7ba1385e788b87f819ac09114b04841eec
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.page_measure",
+ "measure sha256": "990510c8ff2c8cb55b1099e9ad71aa6405e9daf8c57bc36b84fde286ce20bfda",
+ "name": "bench_three_forms plume (a') the same, cross-word correlation of the page",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "page 0.2",
+    "condition": "cross_z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "page 0.4",
+    "condition": "cross_z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "cont 0.2",
+     "cont 0.4"
+    ],
+    "condition": "cross_z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "cross_z >= 3",
+  "power": {
+   "effect": "cross_z",
+   "power": 0.8,
+   "reference": "page 0.2",
+   "sd": "one",
+   "share": 0.5
+  },
+  "prediction": "see the high family's (a)",
+  "show": [
+   "tokens",
+   "kept",
+   "words",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "bench_three_forms.py",
+ "script sha256": "994179627b2e04e364c25b14dac4c481fd5b7bca5bca6314fa078dad826cd4d3",
+ "seed": 26102631
+}
+END REGISTRATION
+prediction (written before the run):
+  see the high family's (a)
+changes of the tool after an earlier look (known before this run):
+  none
+CONTROL box.control 0.1: bench_three_forms plume (b near) the neighbours of the forms against each other, near = distance <= 2, page held
+registered 2026-10-26T15:27:34Z before any measurement; rule sha256 5e97e256fd9b50af923ae51eb3b0b7cd40138f8bad2076017c5db853397c9c6f
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.neighbour_measure",
+ "measure sha256": "dc096252086620087c2b3b9857eb1749256123e8828e2d6884410f8686ba7857",
+ "name": "bench_three_forms plume (b near) the neighbours of the forms against each other, near = distance <= 2, page held",
+ "plant": null,
+ "rule": {
+  "changes": "Tuned on the plants only, before the registration (the dealt base of hands 1 and 3, no manuscript row measured):\n  a plant by the exact previous word, then by clusters of previous words, and a plant moving the neighbours of a\n  share of the tokens were not found by (b) near even at 0.4 (z about 0 to 2; near pairs are about 0.23 of all\n  pairs, so even a full split moves the near share 0.20 against 0.17); pairs on one page only had less power than\n  pairs on any pages under the same page-held null. Fixed: the plant by a share of the words, pairs on any pages\n  with the null inside the page, and (b same) registered beside (b near): on the plants nbr 0.4 z 3.8 to 7.2 for\n  (b same), 0.2 not reliably found (1.3 to 7.3), so K1 stands on 0.4 and the power on 0.5 x its excess.",
+  "checks": [
+   {
+    "candidates": "nbr 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.2",
+     "page 0.4",
+     "cont 0.2",
+     "cont 0.4"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "nbr 0.4",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see the high family's (a)",
+  "show": [
+   "tokens",
+   "kept",
+   "words",
+   "pairs",
+   "value",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "bench_three_forms.py",
+ "script sha256": "994179627b2e04e364c25b14dac4c481fd5b7bca5bca6314fa078dad826cd4d3",
+ "seed": 26102632
+}
+END REGISTRATION
+prediction (written before the run):
+  see the high family's (a)
+changes of the tool after an earlier look (known before this run):
+  Tuned on the plants only, before the registration (the dealt base of hands 1 and 3, no manuscript row measured):
+    a plant by the exact previous word, then by clusters of previous words, and a plant moving the neighbours of a
+    share of the tokens were not found by (b) near even at 0.4 (z about 0 to 2; near pairs are about 0.23 of all
+    pairs, so even a full split moves the near share 0.20 against 0.17); pairs on one page only had less power than
+    pairs on any pages under the same page-held null. Fixed: the plant by a share of the words, pairs on any pages
+    with the null inside the page, and (b same) registered beside (b near): on the plants nbr 0.4 z 3.8 to 7.2 for
+    (b same), 0.2 not reliably found (1.3 to 7.3), so K1 stands on 0.4 and the power on 0.5 x its excess.
+CONTROL box.control 0.1: bench_three_forms plume (b same) the same with the neighbour itself (distance 0), page held
+registered 2026-10-26T15:27:34Z before any measurement; rule sha256 dbc91d503ea1f90fbf30c13b7866f4e68859cc09a6d7623745e8b53682ec4dc1
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.neighbour_measure",
+ "measure sha256": "dc096252086620087c2b3b9857eb1749256123e8828e2d6884410f8686ba7857",
+ "name": "bench_three_forms plume (b same) the same with the neighbour itself (distance 0), page held",
+ "plant": null,
+ "rule": {
+  "changes": "Tuned on the plants only, before the registration (the dealt base of hands 1 and 3, no manuscript row measured):\n  a plant by the exact previous word, then by clusters of previous words, and a plant moving the neighbours of a\n  share of the tokens were not found by (b) near even at 0.4 (z about 0 to 2; near pairs are about 0.23 of all\n  pairs, so even a full split moves the near share 0.20 against 0.17); pairs on one page only had less power than\n  pairs on any pages under the same page-held null. Fixed: the plant by a share of the words, pairs on any pages\n  with the null inside the page, and (b same) registered beside (b near): on the plants nbr 0.4 z 3.8 to 7.2 for\n  (b same), 0.2 not reliably found (1.3 to 7.3), so K1 stands on 0.4 and the power on 0.5 x its excess.",
+  "checks": [
+   {
+    "candidates": "nbr 0.4",
+    "condition": "same z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.2",
+     "page 0.4",
+     "cont 0.2",
+     "cont 0.4"
+    ],
+    "condition": "same z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "same z >= 3",
+  "power": {
+   "effect": "same excess",
+   "power": 0.8,
+   "reference": "nbr 0.4",
+   "sd": "same sd",
+   "share": 0.5
+  },
+  "prediction": "see the high family's (a)",
+  "show": [
+   "tokens",
+   "kept",
+   "words",
+   "pairs",
+   "same value",
+   "same excess",
+   "same z"
+  ]
+ },
+ "script": "bench_three_forms.py",
+ "script sha256": "994179627b2e04e364c25b14dac4c481fd5b7bca5bca6314fa078dad826cd4d3",
+ "seed": 26102633
+}
+END REGISTRATION
+prediction (written before the run):
+  see the high family's (a)
+changes of the tool after an earlier look (known before this run):
+  Tuned on the plants only, before the registration (the dealt base of hands 1 and 3, no manuscript row measured):
+    a plant by the exact previous word, then by clusters of previous words, and a plant moving the neighbours of a
+    share of the tokens were not found by (b) near even at 0.4 (z about 0 to 2; near pairs are about 0.23 of all
+    pairs, so even a full split moves the near share 0.20 against 0.17); pairs on one page only had less power than
+    pairs on any pages under the same page-held null. Fixed: the plant by a share of the words, pairs on any pages
+    with the null inside the page, and (b same) registered beside (b near): on the plants nbr 0.4 z 3.8 to 7.2 for
+    (b same), 0.2 not reliably found (1.3 to 7.3), so K1 stands on 0.4 and the power on 0.5 x its excess.
+
+==============================================================================================================
+THE FORMS IN THE MANUSCRIPT (words = (prefix, sign, number of e, continuation); plume (prefix, number of e, continuation))
+
+  hand 1: 10471 words without ?
+    high: 2464 occurrences in the forms (bench 995, ch 1107, ee 362)
+      words with >= 2 forms: 149, occurrences 1721 (bench 700, ch 738, ee 283); of them on >= 2 pages 147 words, 1717 occurrences
+        ('', 't', 2, 'y'): 121 on 61 pages: cthy x95  tchy x22  teey x4
+        ('qo', 'k', 2, 'y'): 87 on 58 pages: qokchy x41  qokeey x34  qockhy x12
+        ('', 'k', 2, 'y'): 77 on 58 pages: kchy x30  ckhy x26  keey x21
+        ('', 't', 2, 'ol'): 66 on 45 pages: cthol x52  tchol x13  teeol x1
+        ('qo', 't', 2, 'y'): 64 on 47 pages: qotchy x49  qoteey x9  qocthy x6
+        ('', 't', 2, 'or'): 58 on 41 pages: cthor x41  tchor x17
+        ('o', 'k', 2, 'y'): 48 on 27 pages: okeey x31  okchy x13  ockhy x4
+        ('', 'k', 2, 'ol'): 47 on 36 pages: kchol x22  ckhol x18  keeol x7
+      beside bench | ch: words with >= 2 values 120, occurrences 1346
+      beside bench | ee: words with >= 2 values 52, occurrences 625
+      beside ch | ee: words with >= 2 values 67, occurrences 820
+      beside e count (reference): words with >= 2 values 254, occurrences 3505
+    plume: 1437 occurrences in the forms (bench 1271, after 45, before 104, both 17)
+      words with >= 2 forms: 36, occurrences 702 (bench 614, after 32, before 46, both 10); of them on >= 2 pages 36 words, 702 occurrences
+        ('', 2, 'ol'): 115 on 57 pages: shol x112  schol x3
+        ('', 2, 'o'): 106 on 58 pages: sho x102  scho x2  chso x2
+        ('', 2, 'or'): 71 on 48 pages: shor x68  schor x3
+        ('', 2, 'y'): 66 on 45 pages: shy x63  schy x2  seey x1
+        ('', 3, 'y'): 65 on 41 pages: shey x58  schey x5  chsey x2
+        ('', 4, 'y'): 41 on 32 pages: sheey x38  chshy x1  chesey x1  scheey x1
+        ('', 2, 'ody'): 27 on 19 pages: shody x26  schody x1
+        ('', 3, 'or'): 24 on 17 pages: sheor x23  scheor x1
+      beside sh | r: words with >= 2 values 13, occurrences 352
+      beside sh | d: words with >= 2 values 49, occurrences 841
+      beside sh | s or r (rs_hook): words with >= 2 values 41, occurrences 730
+
+  hand 2: 10806 words without ?
+    high: 1902 occurrences in the forms (bench 523, ch 585, ee 794)
+      words with >= 2 forms: 78, occurrences 1214 (bench 240, ch 316, ee 658); of them on >= 2 pages 77 words, 1212 occurrences
+        ('qo', 'k', 2, 'dy'): 197 on 35 pages: qokeedy x165  qokchdy x31  qockhdy x1
+        ('qo', 'k', 2, 'y'): 111 on 30 pages: qokeey x98  qokchy x12  qockhy x1
+        ('ch', 'k', 2, 'y'): 76 on 35 pages: chckhy x72  chkeey x4
+        ('o', 'k', 2, 'dy'): 62 on 29 pages: okeedy x52  okchdy x10
+        ('qo', 't', 2, 'dy'): 53 on 26 pages: qoteedy x45  qotchdy x7  qocthdy x1
+        ('', 'k', 2, 'dy'): 42 on 26 pages: keedy x25  kchdy x15  ckhdy x2
+        ('o', 't', 2, 'dy'): 37 on 20 pages: oteedy x27  otchdy x10
+        ('o', 't', 2, 'y'): 32 on 18 pages: oteey x24  otchy x5  octhy x3
+      beside bench | ch: words with >= 2 values 50, occurrences 399
+      beside bench | ee: words with >= 2 values 31, occurrences 629
+      beside ch | ee: words with >= 2 values 47, occurrences 866
+      beside e count (reference): words with >= 2 values 170, occurrences 3419
+    plume: 1644 occurrences in the forms (bench 1525, after 18, before 93, both 8)
+      words with >= 2 forms: 22, occurrences 582 (bench 518, after 14, before 46, both 4); of them on >= 2 pages 22 words, 582 occurrences
+        ('', 3, 'dy'): 296 on 39 pages: shedy x290  schedy x6
+        ('', 3, 'y'): 116 on 26 pages: shey x111  chesy x2  chsey x2  schey x1
+        ('', 2, 'ckhy'): 34 on 15 pages: shckhy x33  schckhy x1
+        ('', 2, 'dy'): 25 on 17 pages: shdy x21  chsdy x2  schdy x2
+        ('', 3, ''): 22 on 18 pages: ches x15  she x5  eees x2
+        ('', 4, ''): 17 on 12 pages: chees x11  shee x6
+        ('', 2, 'cthy'): 15 on 7 pages: shcthy x14  schcthy x1
+        ('ol', 3, 'y'): 9 on 7 pages: olshey x8  olchesy x1
+      beside sh | r: words with >= 2 values 11, occurrences 531
+      beside sh | d: words with >= 2 values 73, occurrences 1779
+      beside sh | s or r (rs_hook): words with >= 2 values 28, occurrences 706
+
+  hand 3: 11703 words without ?
+    high: 2646 occurrences in the forms (bench 402, ch 889, ee 1355)
+      words with >= 2 forms: 128, occurrences 1698 (bench 227, ch 430, ee 1041); of them on >= 2 pages 123 words, 1688 occurrences
+        ('qo', 'k', 2, 'y'): 183 on 24 pages: qokeey x167  qokchy x12  qockhy x4
+        ('qo', 'k', 2, 'dy'): 150 on 25 pages: qokeedy x133  qokchdy x17
+        ('o', 'k', 2, 'y'): 102 on 22 pages: okeey x97  okchy x3  ockhy x2
+        ('o', 't', 2, 'y'): 79 on 21 pages: oteey x67  otchy x8  octhy x4
+        ('o', 't', 2, 'dy'): 68 on 22 pages: oteedy x57  otchdy x9  octhdy x2
+        ('o', 'k', 2, 'dy'): 55 on 24 pages: okeedy x50  okchdy x5
+        ('ch', 'k', 2, 'y'): 46 on 20 pages: chckhy x44  chkeey x2
+        ('qo', 't', 2, 'dy'): 41 on 21 pages: qoteedy x29  qotchdy x12
+      beside bench | ch: words with >= 2 values 58, occurrences 423
+      beside bench | ee: words with >= 2 values 39, occurrences 719
+      beside ch | ee: words with >= 2 values 93, occurrences 1367
+      beside e count (reference): words with >= 2 values 275, occurrences 4391
+    plume: 1335 occurrences in the forms (bench 1224, after 5, before 103, both 3)
+      words with >= 2 forms: 14, occurrences 270 (bench 228, after 3, before 38, both 1); of them on >= 2 pages 14 words, 270 occurrences
+        ('', 3, 'dy'): 121 on 25 pages: shedy x120  schedy x1
+        ('', 4, 'y'): 55 on 22 pages: sheey x52  shchy x2  cheesy x1
+        ('', 3, ''): 19 on 11 pages: ches x12  eees x4  she x3
+        ('', 3, 'o'): 18 on 13 pages: sheo x17  scheo x1
+        ('', 4, ''): 14 on 12 pages: chees x10  shee x4
+        ('', 2, 'y'): 10 on 7 pages: shy x8  eesy x1  chsy x1
+        ('', 2, ''): 8 on 5 pages: sh x4  chs x4
+        ('', 2, 'ky'): 6 on 5 pages: shky x5  chsky x1
+      beside sh | r: words with >= 2 values 16, occurrences 341
+      beside sh | d: words with >= 2 values 84, occurrences 1594
+      beside sh | s or r (rs_hook): words with >= 2 values 24, occurrences 405
+
+==============================================================================================================
+CONTROL TABLE (bench_three_forms high (a) form | word against the page, MI: ckhy / kchy / keey (high signs)): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                      words                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12           1698 [1214 1721]           1682 [1179 1715]           122 [74.000 146]   -0.0002 [-0.0195 0.0124]     -0.0211 [-1.733 1.286]   -0.0003 [-0.0235 0.0165]    0.0003 [-0.0070 0.0057]      0.0079 [-1.865 1.128]
+  page 0.2                        12           1698 [1214 1721]           1676 [1203 1713]           118 [74.000 145]    0.0211 [-0.0059 0.0525]      1.821 [-0.4964 5.433]    0.0208 [-0.0060 0.0566]     0.0238 [0.0016 0.0469]       5.653 [0.2918 9.814]
+  cont 0.2                        12           1698 [1214 1721]           1633 [1151 1698]           112 [68.000 140]   -0.0015 [-0.0189 0.0134]     -0.1366 [-1.549 1.186]   -0.0016 [-0.0198 0.0144]    0.0001 [-0.0082 0.0067]     -0.0230 [-1.482 1.092]
+  nbr 0.2                         12           1698 [1214 1721]           1676 [1186 1714]           121 [75.000 146]   -0.0008 [-0.0117 0.0142]     -0.0652 [-1.105 1.707]   -0.0010 [-0.0144 0.0190]   -0.0018 [-0.0086 0.0066]     -0.2943 [-2.202 1.138]
+  page 0.4                        12           1698 [1214 1721]           1676 [1202 1709]           118 [73.000 144]     0.0670 [0.0253 0.1046]       4.763 [2.785 10.466]     0.0582 [0.0203 0.1006]     0.0735 [0.0515 0.0945]      18.211 [8.511 31.048]
+  cont 0.4                        12           1698 [1214 1721]           1534 [1121 1645]        96.000 [62.000 122]    0.0006 [-0.0211 0.0224]      0.0491 [-2.333 1.736]    0.0007 [-0.0205 0.0228]    0.0020 [-0.0144 0.0180]      0.3862 [-2.104 2.298]
+  nbr 0.4                         12           1698 [1214 1721]           1684 [1204 1717]           121 [76.000 147]   -0.0003 [-0.0054 0.0124]    -0.0416 [-0.5725 1.124]   -0.0005 [-0.0071 0.0166]    0.0003 [-0.0081 0.0106]      0.0212 [-1.462 2.236]
+  hand 1                           1                       1721                       1717                        147                     0.0651                      7.121                     0.0614                     0.1489                     24.438
+  hand 2                           1                       1214                       1212                     77.000                     0.1039                      8.985                     0.1345                     0.0835                     16.319
+  hand 3                           1                       1698                       1688                        123                     0.0598                      6.975                     0.0860                     0.0738                     28.483
+  hand 1 bench | ch (beside)       1                       1346                       1342                        118                     0.0416                      4.847                     0.0548                     0.1369                     14.551
+  hand 1 bench | ee (beside)       1                        625                        625                     52.000                     0.0316                      2.549                     0.0503                     0.1049                      5.175
+  hand 1 ch | ee (beside)          1                        820                        820                     67.000                     0.0731                      6.037                     0.0893                     0.4030                     22.763
+  hand 1 e count (reference) (beside)     1                       3505                       3503                        253                     0.0334                      4.301                     0.0241                     0.0460                     18.542
+  hand 2 bench | ch (beside)       1                        399                        397                     49.000                     0.0322                      2.391                     0.0506                     0.0503                      2.533
+  hand 2 bench | ee (beside)       1                        629                        629                     31.000                     0.0250                      2.601                     0.0778                     0.0288                      2.347
+  hand 2 ch | ee (beside)          1                        866                        866                     47.000                     0.1245                     10.460                     0.1873                     0.1505                     14.153
+  hand 2 e count (reference) (beside)     1                       3419                       3417                        169                     0.0426                      5.409                     0.0360                     0.0193                     13.131
+  hand 3 bench | ch (beside)       1                        423                        421                     57.000                     0.0448                      2.612                     0.0698                     0.0481                      2.749
+  hand 3 bench | ee (beside)       1                        719                        719                     39.000                     0.0225                      2.489                     0.0643                     0.0393                      4.399
+  hand 3 ch | ee (beside)          1                       1367                       1359                     89.000                     0.0572                      6.406                     0.1008                     0.1066                     25.527
+  hand 3 e count (reference) (beside)     1                       4391                       4387                        273                     0.0468                      6.548                     0.0408                     0.0303                     31.259
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over page 0.2 (median): median +1.821 of 12  -> FAIL
+  K1 0.4     z >= 3 over page 0.4 (median): median +4.763 of 12  -> pass
+  K2         z >= 3 over 0 dealt, cont 0.2, cont 0.4 (at most 0.1): 0 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'page 0.2', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +7.121  power 0.03, effect seen at power 0.03512 = 1.67 of the reference  -> holds (z >= 3)
+  hand 2               value +8.985  power 0.02, effect seen at power 0.04441 = 2.11 of the reference  -> holds (z >= 3)
+  hand 3               value +6.975  power 0.04, effect seen at power 0.03294 = 1.56 of the reference  -> holds (z >= 3)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 f7e39ccbd359d21d14832a648b8c12ef922115190ba4a6b50defcf1bce9dfc6a, registered 2026-10-26T15:27:34Z; 99 rows, 607 s
+
+==============================================================================================================
+CONTROL TABLE (bench_three_forms high (a') the same, cross-word correlation of the page): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                      words                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12           1698 [1214 1721]           1682 [1179 1715]           122 [74.000 146]    0.0004 [-0.0183 0.0123]      0.0515 [-1.543 1.280]    0.0006 [-0.0220 0.0164]    0.0003 [-0.0070 0.0057]     -0.0053 [-1.719 1.145]
+  page 0.2                        12           1698 [1214 1721]           1676 [1203 1713]           118 [74.000 145]    0.0229 [-0.0046 0.0546]      1.919 [-0.3630 5.496]    0.0226 [-0.0046 0.0588]     0.0238 [0.0016 0.0469]       5.991 [0.3579 9.573]
+  cont 0.2                        12           1698 [1214 1721]           1633 [1151 1698]           112 [68.000 140]   -0.0008 [-0.0187 0.0127]     -0.0692 [-1.767 1.420]   -0.0008 [-0.0196 0.0137]    0.0001 [-0.0082 0.0067]      0.1251 [-1.311 1.273]
+  nbr 0.2                         12           1698 [1214 1721]           1676 [1186 1714]           121 [75.000 146]   -0.0012 [-0.0115 0.0153]    -0.1256 [-0.9560 1.715]   -0.0016 [-0.0141 0.0205]   -0.0018 [-0.0086 0.0066]     -0.4635 [-2.620 1.033]
+  page 0.4                        12           1698 [1214 1721]           1676 [1202 1709]           118 [73.000 144]     0.0678 [0.0262 0.1033]       5.068 [2.651 10.714]     0.0593 [0.0210 0.0994]     0.0735 [0.0515 0.0945]      17.402 [8.472 31.640]
+  cont 0.4                        12           1698 [1214 1721]           1534 [1121 1645]        96.000 [62.000 122]   -0.0001 [-0.0199 0.0240]     -0.0009 [-2.350 1.782]   -0.0001 [-0.0194 0.0244]    0.0020 [-0.0144 0.0180]      0.2921 [-2.385 2.781]
+  nbr 0.4                         12           1698 [1214 1721]           1684 [1204 1717]           121 [76.000 147]    0.0002 [-0.0066 0.0124]     0.0164 [-0.6783 1.102]    0.0003 [-0.0087 0.0148]    0.0003 [-0.0081 0.0106]      0.0532 [-1.290 2.351]
+  hand 1                           1                       1721                       1717                        147                     0.0642                      6.760                     0.0606                     0.1489                     25.490
+  hand 2                           1                       1214                       1212                     77.000                     0.1047                     10.505                     0.1355                     0.0835                     18.227
+  hand 3                           1                       1698                       1688                        123                     0.0612                      7.802                     0.0880                     0.0738                     25.553
+  hand 1 bench | ch (beside)       1                       1346                       1342                        118                     0.0403                      4.357                     0.0531                     0.1369                     12.438
+  hand 1 bench | ee (beside)       1                        625                        625                     52.000                     0.0332                      2.737                     0.0529                     0.1049                      5.028
+  hand 1 ch | ee (beside)          1                        820                        820                     67.000                     0.0716                      5.133                     0.0875                     0.4030                     24.501
+  hand 1 e count (reference) (beside)     1                       3505                       3503                        253                     0.0339                      4.242                     0.0244                     0.0460                     16.989
+  hand 2 bench | ch (beside)       1                        399                        397                     49.000                     0.0302                      2.031                     0.0474                     0.0503                      2.333
+  hand 2 bench | ee (beside)       1                        629                        629                     31.000                     0.0262                      2.612                     0.0814                     0.0288                      2.281
+  hand 2 ch | ee (beside)          1                        866                        866                     47.000                     0.1254                      8.926                     0.1885                     0.1505                     17.786
+  hand 2 e count (reference) (beside)     1                       3419                       3417                        169                     0.0419                      5.925                     0.0354                     0.0193                     14.809
+  hand 3 bench | ch (beside)       1                        423                        421                     57.000                     0.0440                      2.548                     0.0686                     0.0481                      2.528
+  hand 3 bench | ee (beside)       1                        719                        719                     39.000                     0.0204                      2.272                     0.0582                     0.0393                      4.765
+  hand 3 ch | ee (beside)          1                       1367                       1359                     89.000                     0.0568                      5.968                     0.1001                     0.1066                     25.329
+  hand 3 e count (reference) (beside)     1                       4391                       4387                        273                     0.0466                      6.566                     0.0406                     0.0303                     28.019
+
+CHECKS (fixed in the registration)
+  K1         cross_z >= 3 over page 0.2 (median): median +5.991 of 12  -> pass
+  K1 0.4     cross_z >= 3 over page 0.4 (median): median +17.4 of 12  -> pass
+  K2         cross_z >= 3 over 0 dealt, cont 0.2, cont 0.4 (at most 0.1): 0 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median cross_z of 'page 0.2', at power 0.8, against each unit's null sd (one)
+
+VERDICT (rule: cross_z >= 3 per unit)
+  hand 1               value +25.49  power 0.50, effect seen at power 3.842 = 0.64 of the reference  -> holds (cross_z >= 3)
+  hand 2               value +18.23  power 0.50, effect seen at power 3.842 = 0.64 of the reference  -> holds (cross_z >= 3)
+  hand 3               value +25.55  power 0.50, effect seen at power 3.842 = 0.64 of the reference  -> holds (cross_z >= 3)
+  VERDICT: holds
+  rule sha256 8f1e87fba326bbbe6020a9f5fc44fece4228423a1f9fa41491c2d5715fdfc064, registered 2026-10-26T15:27:34Z; 99 rows, 607 s
+
+==============================================================================================================
+CONTROL TABLE (bench_three_forms high (b near) the neighbours of the forms against each other, near = distance <= 2, page held): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                      words                      pairs                      value                     excess                          z
+  0 dealt                         12           1698 [1214 1721]           1696 [1212 1717]           127 [77.000 147]        37492 [31059 49141]    0.0013 [-0.0071 0.0197]    0.0024 [-0.0041 0.0187]      0.3931 [-1.453 2.384]
+  page 0.2                        12           1698 [1214 1721]           1696 [1212 1717]           127 [77.000 147]        37493 [31076 49144]   -0.0023 [-0.0139 0.0151]   -0.0023 [-0.0070 0.0113]     -0.3922 [-1.561 1.380]
+  cont 0.2                        12           1698 [1214 1721]           1696 [1212 1717]           127 [77.000 147]        37454 [30946 49111]    0.0002 [-0.0090 0.0151]    0.0021 [-0.0054 0.0143]      0.3770 [-1.751 2.212]
+  nbr 0.2                         12           1698 [1214 1721]           1684 [1186 1714]           125 [75.000 146]        37492 [31067 49132]    0.0076 [-0.0098 0.0346]    0.0059 [-0.0042 0.0271]      1.089 [-0.5484 3.840]
+  page 0.4                        12           1698 [1214 1721]           1696 [1212 1717]           127 [77.000 147]        37492 [31073 49150]   -0.0001 [-0.0112 0.0136]   -0.0014 [-0.0086 0.0067]     -0.2979 [-1.878 1.239]
+  cont 0.4                        12           1698 [1214 1721]           1696 [1212 1717]           127 [77.000 147]        36886 [30882 48691]   -0.0001 [-0.0052 0.0063]    0.0015 [-0.0031 0.0066]      0.3916 [-1.045 1.472]
+  nbr 0.4                         12           1698 [1214 1721]           1690 [1204 1717]           125 [76.000 147]        37493 [31067 49144]    0.0211 [-0.0028 0.0433]    0.0094 [-0.0054 0.0431]      1.158 [-0.4617 3.736]
+  hand 1                           1                       1721                       1717                        147                      31073                     0.0199                     0.0080                      2.051
+  hand 2                           1                       1214                       1212                     77.000                      37494                     0.0339                     0.0073                      1.257
+  hand 3                           1                       1698                       1696                        127                      49144                     0.0363                     0.0103                      1.172
+  hand 1 bench | ch (beside)       1                       1346                       1342                        118                      22177                     0.0224                     0.0082                      1.340
+  hand 1 bench | ee (beside)       1                        625                        623                     51.000                      10936                     0.0265                     0.0075                      1.123
+  hand 1 ch | ee (beside)          1                        820                        820                     67.000                      11468                     0.0130                     0.0050                      1.821
+  hand 1 e count (reference) (beside)     1                       3505                       3501                        252                     108583                     0.0040                    -0.0015                    -0.5898
+  hand 2 bench | ch (beside)       1                        399                        397                     49.000                       2720                     0.0050                    -0.0045                    -0.7174
+  hand 2 bench | ee (beside)       1                        629                        629                     31.000                      23932                    -0.0101                    -0.0028                    -0.3023
+  hand 2 ch | ee (beside)          1                        866                        866                     47.000                      32016                     0.0401                     0.0095                      1.022
+  hand 2 e count (reference) (beside)     1                       3419                       3419                        170                     191123                     0.0021                     0.0009                     0.3911
+  hand 3 bench | ch (beside)       1                        423                        423                     58.000                       2729                     0.0086                    -0.0033                    -0.3745
+  hand 3 bench | ee (beside)       1                        719                        719                     39.000                      26307                     0.0244                    -0.0082                    -0.4082
+  hand 3 ch | ee (beside)          1                       1367                       1365                     92.000                      44594                     0.0399                     0.0167                      1.483
+  hand 3 e count (reference) (beside)     1                       4391                       4391                        275                     189902                     0.0075                     0.0018                     0.4388
+
+CHECKS (fixed in the registration)
+  K1 0.4     z >= 3 over nbr 0.4 (median): median +1.158 of 12  -> FAIL
+  K2         z >= 3 over 0 dealt, page 0.2, page 0.4, cont 0.2, cont 0.4 (at most 0.1): 0 of 60 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'nbr 0.4', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +2.051  power 0.04, effect seen at power 0.01506 = 1.61 of the reference  -> weak (power 0.04 under 0.8)
+  hand 2               value +1.257  power 0.01, effect seen at power 0.02236 = 2.39 of the reference  -> weak (power 0.01 under 0.8)
+  hand 3               value +1.172  power 0.01, effect seen at power 0.03376 = 3.61 of the reference  -> weak (power 0.01 under 0.8)
+  VERDICT: control failed (checks failed: K1 0.4; the units' words are not a verdict)
+  rule sha256 2a4c255cb4afcf116deadf3bd8fcf30285baebe38a69f10d7a98f8cb12ed8284, registered 2026-10-26T15:27:34Z; 99 rows, 607 s
+
+==============================================================================================================
+CONTROL TABLE (bench_three_forms high (b same) the same with the neighbour itself (distance 0), page held): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                      words                      pairs                 same value                same excess                     same z
+  0 dealt                         12           1698 [1214 1721]           1696 [1212 1717]           127 [77.000 147]        37492 [31059 49141]    0.0006 [-0.0017 0.0033]    0.0006 [-0.0016 0.0033]      0.5557 [-1.154 2.152]
+  page 0.2                        12           1698 [1214 1721]           1696 [1212 1717]           127 [77.000 147]        37493 [31076 49144]    0.0001 [-0.0023 0.0038]   -0.0001 [-0.0018 0.0035]     -0.0869 [-1.528 3.044]
+  cont 0.2                        12           1698 [1214 1721]           1696 [1212 1717]           127 [77.000 147]        37454 [30946 49111]   -0.0000 [-0.0008 0.0028]    0.0001 [-0.0013 0.0020]      0.0662 [-1.384 1.474]
+  nbr 0.2                         12           1698 [1214 1721]           1684 [1186 1714]           125 [75.000 146]        37492 [31067 49132]     0.0105 [0.0006 0.0565]    0.0056 [-0.0015 0.0283]       3.174 [-1.117 5.740]
+  page 0.4                        12           1698 [1214 1721]           1696 [1212 1717]           127 [77.000 147]        37492 [31073 49150]   -0.0002 [-0.0028 0.0030]    0.0002 [-0.0017 0.0026]      0.2594 [-2.372 2.949]
+  cont 0.4                        12           1698 [1214 1721]           1696 [1212 1717]           127 [77.000 147]        36886 [30882 48691]   -0.0000 [-0.0019 0.0045]    0.0003 [-0.0012 0.0031]      0.3091 [-1.220 2.569]
+  nbr 0.4                         12           1698 [1214 1721]           1690 [1204 1717]           125 [76.000 147]        37493 [31067 49144]     0.0319 [0.0101 0.0519]     0.0161 [0.0035 0.0339]        5.878 [2.513 8.477]
+  hand 1                           1                       1721                       1717                        147                      31073                     0.0066                     0.0033                      3.439
+  hand 2                           1                       1214                       1212                     77.000                      37494                     0.0063                     0.0007                     0.8480
+  hand 3                           1                       1698                       1696                        127                      49144                     0.0059                     0.0006                     0.5520
+  hand 1 bench | ch (beside)       1                       1346                       1342                        118                      22177                     0.0076                     0.0027                      2.022
+  hand 1 bench | ee (beside)       1                        625                        623                     51.000                      10936                     0.0101                     0.0034                     0.9141
+  hand 1 ch | ee (beside)          1                        820                        820                     67.000                      11468                     0.0025                     0.0004                     0.6308
+  hand 1 e count (reference) (beside)     1                       3505                       3501                        252                     108583                     0.0019                     0.0002                     0.2534
+  hand 2 bench | ch (beside)       1                        399                        397                     49.000                       2720                    -0.0037                    -0.0018                     -1.154
+  hand 2 bench | ee (beside)       1                        629                        629                     31.000                      23932                     0.0016                     0.0019                      1.123
+  hand 2 ch | ee (beside)          1                        866                        866                     47.000                      32016                     0.0073                     0.0007                     0.7130
+  hand 2 e count (reference) (beside)     1                       3419                       3419                        170                     191123                     0.0005                    -0.0002                    -0.2731
+  hand 3 bench | ch (beside)       1                        423                        423                     58.000                       2729                     0.0002                    -0.0000                    -0.0000
+  hand 3 bench | ee (beside)       1                        719                        719                     39.000                      26307                     0.0007                    -0.0034                     -1.019
+  hand 3 ch | ee (beside)          1                       1367                       1365                     92.000                      44594                     0.0071                     0.0016                      1.386
+  hand 3 e count (reference) (beside)     1                       4391                       4391                        275                     189902                     0.0018                     0.0013                      2.379
+
+CHECKS (fixed in the registration)
+  K1 0.4     same z >= 3 over nbr 0.4 (median): median +5.878 of 12  -> pass
+  K2         same z >= 3 over 0 dealt, page 0.2, page 0.4, cont 0.2, cont 0.4 (at most 0.1): 1 of 60 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median same excess of 'nbr 0.4', at power 0.8, against each unit's null sd (same sd)
+
+VERDICT (rule: same z >= 3 per unit)
+  hand 1               value +3.439  power 1.00, effect seen at power 0.0037 = 0.23 of the reference  -> holds (same z >= 3)
+  hand 2               value +0.848  power 1.00, effect seen at power 0.00304 = 0.19 of the reference  -> no (not same z >= 3, power 1.00)
+  hand 3               value +0.552  power 1.00, effect seen at power 0.004514 = 0.28 of the reference  -> no (not same z >= 3, power 1.00)
+  VERDICT: undecided
+  rule sha256 b5f11b2750fea194d33205895ce57c75c2b049227e5a8faf90e0a29ac0a7fb24, registered 2026-10-26T15:27:34Z; 99 rows, 607 s
+
+==============================================================================================================
+CONTROL TABLE (bench_three_forms plume (a) form | word against the page, MI: sh / s+ee / ee+s / ese): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                      words                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12              582 [270 702]              580 [268 702]     21.500 [13.000 36.000]    0.0016 [-0.0206 0.0348]      0.1135 [-1.858 1.967]    0.0040 [-0.0502 0.0856]   -0.0045 [-0.0261 0.0336]     -0.1685 [-1.615 2.456]
+  page 0.2                        12              582 [270 702]              579 [268 702]     20.500 [13.000 36.000]    0.0234 [-0.0142 0.0468]      1.590 [-0.7108 3.365]    0.0382 [-0.0279 0.0833]    0.0088 [-0.0144 0.0648]     0.4271 [-0.7480 4.214]
+  cont 0.2                        12              582 [270 702]              576 [255 698]     20.500 [12.000 35.000]   -0.0034 [-0.0330 0.0348]     -0.1979 [-1.381 2.196]   -0.0049 [-0.0559 0.0549]    0.0017 [-0.0255 0.0578]      0.1258 [-1.510 2.924]
+  nbr 0.2                         12              582 [270 702]              580 [268 702]     21.500 [13.000 36.000]    0.0087 [-0.0084 0.0243]     0.5610 [-0.6759 1.817]    0.0190 [-0.0203 0.0624]    0.0014 [-0.0214 0.0375]     -0.0345 [-1.469 2.324]
+  page 0.4                        12              582 [270 702]              582 [268 702]     22.000 [13.000 36.000]    0.0571 [-0.0169 0.1743]      3.243 [-0.6942 9.648]    0.0949 [-0.0320 0.2151]    0.0632 [-0.0270 0.1349]      6.183 [-1.407 12.487]
+  cont 0.4                        12              582 [270 702]              574 [202 688]      18.000 [8.000 31.000]    0.0005 [-0.0229 0.0395]      0.0363 [-1.350 1.307]    0.0005 [-0.0271 0.0440]   -0.0006 [-0.0635 0.0214]     -0.1167 [-2.164 2.333]
+  nbr 0.4                         12              582 [270 702]              581 [264 702]     21.500 [13.000 36.000]    0.0027 [-0.0101 0.0239]     0.2396 [-0.9191 1.424]    0.0065 [-0.0267 0.0606]   -0.0039 [-0.0519 0.0200]     -0.3507 [-2.246 1.417]
+  hand 1                           1                        702                        702                     36.000                     0.0055                     0.5555                     0.0129                     0.0382                      2.968
+  hand 2                           1                        582                        582                     22.000                     0.0214                      1.920                     0.0658                     0.0260                      2.213
+  hand 3                           1                        270                        270                     14.000                     0.0002                     0.0152                     0.0007                     0.0226                     0.6729
+  hand 1 sh | r (beside)           1                        352                        352                     13.000                     0.0057                     0.7583                     0.0264                     0.0154                     0.3719
+  hand 1 sh | d (beside)           1                        841                        841                     49.000                     0.0096                     0.8025                     0.0136                     0.0534                      3.416
+  hand 1 sh | s or r (rs_hook) (beside)     1                        730                        730                     41.000                     0.0089                     0.7560                     0.0187                     0.0515                      3.232
+  hand 2 sh | r (beside)           1                        531                        531                     11.000                     0.0062                     0.7342                     0.0248                     0.0332                      1.452
+  hand 2 sh | d (beside)           1                       1779                       1770                     69.000                     0.0374                      4.090                     0.0564                     0.0416                     11.268
+  hand 2 sh | s or r (rs_hook) (beside)     1                        706                        706                     28.000                     0.0176                      1.482                     0.0412                     0.0366                      4.192
+  hand 3 sh | r (beside)           1                        341                        341                     16.000                     0.0113                     0.8277                     0.0393                     0.0594                      3.556
+  hand 3 sh | d (beside)           1                       1594                       1594                     84.000                     0.0520                      5.293                     0.0770                     0.1096                     34.261
+  hand 3 sh | s or r (rs_hook) (beside)     1                        405                        405                     24.000                     0.0051                     0.3675                     0.0127                     0.0244                      1.932
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over page 0.2 (median): median +1.59 of 12  -> FAIL
+  K1 0.4     z >= 3 over page 0.4 (median): median +3.243 of 12  -> pass
+  K2         z >= 3 over 0 dealt, cont 0.2, cont 0.4 (at most 0.1): 0 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'page 0.2', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +0.5555  power 0.04, effect seen at power 0.03773 = 1.61 of the reference  -> weak (power 0.04 under 0.8)
+  hand 2               value +1.92  power 0.03, effect seen at power 0.04288 = 1.83 of the reference  -> weak (power 0.03 under 0.8)
+  hand 3               value +0.0152  power 0.01, effect seen at power 0.05449 = 2.33 of the reference  -> weak (power 0.01 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 2a3d51bc0caeb74f5f9430d23c799840247515318c761d61d86b9147b0d432f0, registered 2026-10-26T15:27:34Z; 96 rows, 607 s
+
+==============================================================================================================
+CONTROL TABLE (bench_three_forms plume (a') the same, cross-word correlation of the page): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                      words                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12              582 [270 702]              580 [268 702]     21.500 [13.000 36.000]    0.0007 [-0.0208 0.0322]      0.0366 [-1.931 1.824]    0.0017 [-0.0509 0.0790]   -0.0045 [-0.0261 0.0336]     -0.0975 [-1.645 2.338]
+  page 0.2                        12              582 [270 702]              579 [268 702]     20.500 [13.000 36.000]    0.0214 [-0.0161 0.0448]      1.538 [-0.6999 3.138]    0.0367 [-0.0316 0.0797]    0.0088 [-0.0144 0.0648]     0.4231 [-0.5860 4.856]
+  cont 0.2                        12              582 [270 702]              576 [255 698]     20.500 [12.000 35.000]   -0.0055 [-0.0338 0.0308]     -0.3287 [-1.696 2.127]   -0.0072 [-0.0572 0.0478]    0.0017 [-0.0255 0.0578]      0.1468 [-1.478 3.026]
+  nbr 0.2                         12              582 [270 702]              580 [268 702]     21.500 [13.000 36.000]    0.0079 [-0.0086 0.0231]     0.5782 [-0.6513 2.012]    0.0178 [-0.0228 0.0625]    0.0014 [-0.0214 0.0375]      0.0099 [-1.506 2.204]
+  page 0.4                        12              582 [270 702]              582 [268 702]     22.000 [13.000 36.000]    0.0584 [-0.0161 0.1740]      3.076 [-0.7117 9.250]    0.0979 [-0.0305 0.2146]    0.0632 [-0.0270 0.1349]      6.095 [-1.284 11.901]
+  cont 0.4                        12              582 [270 702]              574 [202 688]      18.000 [8.000 31.000]    0.0023 [-0.0217 0.0387]      0.1281 [-1.320 1.269]    0.0029 [-0.0256 0.0432]   -0.0006 [-0.0635 0.0214]     -0.0452 [-2.176 1.783]
+  nbr 0.4                         12              582 [270 702]              581 [264 702]     21.500 [13.000 36.000]    0.0032 [-0.0117 0.0223]     0.2209 [-0.8930 1.372]    0.0075 [-0.0285 0.0565]   -0.0039 [-0.0519 0.0200]     -0.1877 [-1.925 1.714]
+  hand 1                           1                        702                        702                     36.000                     0.0055                     0.5885                     0.0130                     0.0382                      2.698
+  hand 2                           1                        582                        582                     22.000                     0.0214                      1.997                     0.0657                     0.0260                      2.682
+  hand 3                           1                        270                        270                     14.000                    -0.0011                    -0.0778                    -0.0038                     0.0226                     0.8721
+  hand 1 sh | r (beside)           1                        352                        352                     13.000                     0.0046                     0.5022                     0.0209                     0.0154                     0.3802
+  hand 1 sh | d (beside)           1                        841                        841                     49.000                     0.0139                      1.078                     0.0198                     0.0534                      3.968
+  hand 1 sh | s or r (rs_hook) (beside)     1                        730                        730                     41.000                     0.0075                     0.6911                     0.0159                     0.0515                      3.748
+  hand 2 sh | r (beside)           1                        531                        531                     11.000                     0.0043                     0.4430                     0.0174                     0.0332                      1.937
+  hand 2 sh | d (beside)           1                       1779                       1770                     69.000                     0.0375                      4.417                     0.0565                     0.0416                     12.766
+  hand 2 sh | s or r (rs_hook) (beside)     1                        706                        706                     28.000                     0.0185                      1.800                     0.0431                     0.0366                      4.213
+  hand 3 sh | r (beside)           1                        341                        341                     16.000                     0.0087                     0.7270                     0.0301                     0.0594                      3.019
+  hand 3 sh | d (beside)           1                       1594                       1594                     84.000                     0.0526                      5.297                     0.0779                     0.1096                     26.090
+  hand 3 sh | s or r (rs_hook) (beside)     1                        405                        405                     24.000                     0.0034                     0.2620                     0.0084                     0.0244                      2.137
+
+CHECKS (fixed in the registration)
+  K1         cross_z >= 3 over page 0.2 (median): median +0.4231 of 12  -> FAIL
+  K1 0.4     cross_z >= 3 over page 0.4 (median): median +6.095 of 12  -> pass
+  K2         cross_z >= 3 over 0 dealt, cont 0.2, cont 0.4 (at most 0.1): 1 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median cross_z of 'page 0.2', at power 0.8, against each unit's null sd (one)
+
+VERDICT (rule: cross_z >= 3 per unit)
+  hand 1               value +2.698  power 0.00, effect seen at power 3.842 = 9.08 of the reference  -> weak (power 0.00 under 0.8)
+  hand 2               value +2.682  power 0.00, effect seen at power 3.842 = 9.08 of the reference  -> weak (power 0.00 under 0.8)
+  hand 3               value +0.8721  power 0.00, effect seen at power 3.842 = 9.08 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 b10fc94fa65b9ab52b79adbc00feef7ba1385e788b87f819ac09114b04841eec, registered 2026-10-26T15:27:34Z; 96 rows, 607 s
+
+==============================================================================================================
+CONTROL TABLE (bench_three_forms plume (b near) the neighbours of the forms against each other, near = distance <= 2, page held): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                      words                      pairs                      value                     excess                          z
+  0 dealt                         12              582 [270 702]              582 [270 702]     22.000 [14.000 36.000]         21039 [9241 51523]   -0.0113 [-0.0467 0.0504]   -0.0103 [-0.0526 0.0249]     -0.8497 [-2.992 1.916]
+  page 0.2                        12              582 [270 702]              582 [270 702]     22.000 [14.000 36.000]         21038 [9241 51523]    0.0011 [-0.0372 0.0382]   -0.0045 [-0.0281 0.0216]    -0.4080 [-1.829 0.9497]
+  cont 0.2                        12              582 [270 702]              582 [270 702]     22.000 [14.000 36.000]         21028 [9189 51523]    0.0024 [-0.0203 0.0189]    0.0019 [-0.0110 0.0142]      0.2598 [-1.489 1.746]
+  nbr 0.2                         12              582 [270 702]              580 [268 702]     21.500 [13.000 36.000]         21039 [9241 51523]    0.0004 [-0.0483 0.1072]   -0.0092 [-0.0443 0.0796]     -0.5005 [-1.466 2.131]
+  page 0.4                        12              582 [270 702]              582 [270 702]     22.000 [14.000 36.000]         21039 [9241 51523]   -0.0011 [-0.0185 0.0452]   -0.0004 [-0.0176 0.0146]     -0.0538 [-1.534 1.779]
+  cont 0.4                        12              582 [270 702]              582 [270 702]     22.000 [14.000 36.000]         21021 [7755 51523]   -0.0007 [-0.0165 0.0084]   -0.0010 [-0.0172 0.0071]     -0.2466 [-3.010 1.794]
+  nbr 0.4                         12              582 [270 702]              581 [264 702]     21.500 [13.000 36.000]         21039 [9226 51523]    0.0123 [-0.0471 0.0641]    0.0004 [-0.0538 0.0249]      0.0065 [-2.079 2.070]
+  hand 1                           1                        702                        702                     36.000                      21039                     0.0093                    -0.0182                     -1.533
+  hand 2                           1                        582                        582                     22.000                      51523                     0.0112                     0.0197                     0.9062
+  hand 3                           1                        270                        270                     14.000                       9241                     0.0742                     0.0381                      1.006
+  hand 1 sh | r (beside)           1                        352                        350                     12.000                      11362                     0.0353                     0.0141                     0.8741
+  hand 1 sh | d (beside)           1                        841                        839                     48.000                      27780                     0.0062                    -0.0051                    -0.6524
+  hand 1 sh | s or r (rs_hook) (beside)     1                        730                        728                     40.000                      21512                     0.0143                    -0.0107                     -1.093
+  hand 2 sh | r (beside)           1                        531                        531                     11.000                      52283                     0.0452                     0.0448                      2.651
+  hand 2 sh | d (beside)           1                       1779                       1779                     73.000                     141617                    -0.0019                     0.0045                     0.9420
+  hand 2 sh | s or r (rs_hook) (beside)     1                        706                        706                     28.000                      56042                     0.0302                     0.0358                      2.532
+  hand 3 sh | r (beside)           1                        341                        341                     16.000                      12901                     0.0615                     0.0410                      1.775
+  hand 3 sh | d (beside)           1                       1594                       1594                     84.000                      74577                     0.0167                     0.0180                      4.112
+  hand 3 sh | s or r (rs_hook) (beside)     1                        405                        405                     24.000                      13452                     0.0663                     0.0293                      1.447
+
+CHECKS (fixed in the registration)
+  K1 0.4     z >= 3 over nbr 0.4 (median): median +0.006477 of 12  -> FAIL
+  K2         z >= 3 over 0 dealt, page 0.2, page 0.4, cont 0.2, cont 0.4 (at most 0.1): 0 of 60 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'nbr 0.4', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value -1.533  power 0.00, effect seen at power 0.04551 = 108.70 of the reference  -> weak (power 0.00 under 0.8)
+  hand 2               value +0.9062  power 0.00, effect seen at power 0.08333 = 199.04 of the reference  -> weak (power 0.00 under 0.8)
+  hand 3               value +1.006  power 0.00, effect seen at power 0.1454 = 347.30 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: K1 0.4; the units' words are not a verdict)
+  rule sha256 5e97e256fd9b50af923ae51eb3b0b7cd40138f8bad2076017c5db853397c9c6f, registered 2026-10-26T15:27:34Z; 96 rows, 607 s
+
+==============================================================================================================
+CONTROL TABLE (bench_three_forms plume (b same) the same with the neighbour itself (distance 0), page held): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                      words                      pairs                 same value                same excess                     same z
+  0 dealt                         12              582 [270 702]              582 [270 702]     22.000 [14.000 36.000]         21039 [9241 51523]    0.0001 [-0.0082 0.0074]   -0.0017 [-0.0072 0.0018]     -0.6092 [-2.103 1.094]
+  page 0.2                        12              582 [270 702]              582 [270 702]     22.000 [14.000 36.000]         21038 [9241 51523]   -0.0014 [-0.0073 0.0012]   -0.0011 [-0.0073 0.0029]    -0.6344 [-2.386 0.9131]
+  cont 0.2                        12              582 [270 702]              582 [270 702]     22.000 [14.000 36.000]         21028 [9189 51523]   -0.0000 [-0.0030 0.0025]   -0.0000 [-0.0027 0.0015]     -0.0312 [-1.952 1.421]
+  nbr 0.2                         12              582 [270 702]              580 [268 702]     21.500 [13.000 36.000]         21039 [9241 51523]    0.0065 [-0.0052 0.0196]    0.0018 [-0.0052 0.0096]      0.5540 [-1.815 1.875]
+  page 0.4                        12              582 [270 702]              582 [270 702]     22.000 [14.000 36.000]         21039 [9241 51523]   -0.0000 [-0.0032 0.0037]   -0.0003 [-0.0040 0.0019]     -0.1280 [-2.500 1.909]
+  cont 0.4                        12              582 [270 702]              582 [270 702]     22.000 [14.000 36.000]         21021 [7755 51523]   -0.0004 [-0.0024 0.0024]   -0.0003 [-0.0027 0.0022]     -0.3578 [-2.077 1.905]
+  nbr 0.4                         12              582 [270 702]              581 [264 702]     21.500 [13.000 36.000]         21039 [9226 51523]    0.0116 [-0.0011 0.0229]    0.0038 [-0.0040 0.0181]       1.185 [-1.247 3.126]
+  hand 1                           1                        702                        702                     36.000                      21039                     0.0037                     0.0015                      1.994
+  hand 2                           1                        582                        582                     22.000                      51523                     0.0088                     0.0053                      1.545
+  hand 3                           1                        270                        270                     14.000                       9241                     0.0091                     0.0013                     0.7885
+  hand 1 sh | r (beside)           1                        352                        350                     12.000                      11362                     0.0064                    -0.0000                    -0.2227
+  hand 1 sh | d (beside)           1                        841                        839                     48.000                      27780                     0.0027                    -0.0009                    -0.7840
+  hand 1 sh | s or r (rs_hook) (beside)     1                        730                        728                     40.000                      21512                     0.0041                     0.0013                      1.970
+  hand 2 sh | r (beside)           1                        531                        531                     11.000                      52283                    -0.0008                     0.0002                     0.0438
+  hand 2 sh | d (beside)           1                       1779                       1779                     73.000                     141617                     0.0005                     0.0009                     0.9070
+  hand 2 sh | s or r (rs_hook) (beside)     1                        706                        706                     28.000                      56042                     0.0037                     0.0033                     0.9939
+  hand 3 sh | r (beside)           1                        341                        341                     16.000                      12901                     0.0044                     0.0002                     0.1043
+  hand 3 sh | d (beside)           1                       1594                       1594                     84.000                      74577                     0.0021                     0.0018                      3.387
+  hand 3 sh | s or r (rs_hook) (beside)     1                        405                        405                     24.000                      13452                     0.0056                     0.0006                     0.4569
+
+CHECKS (fixed in the registration)
+  K1 0.4     same z >= 3 over nbr 0.4 (median): median +1.185 of 12  -> FAIL
+  K2         same z >= 3 over 0 dealt, page 0.2, page 0.4, cont 0.2, cont 0.4 (at most 0.1): 0 of 60 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median same excess of 'nbr 0.4', at power 0.8, against each unit's null sd (same sd)
+
+VERDICT (rule: same z >= 3 per unit)
+  hand 1               value +1.994  power 0.34, effect seen at power 0.002859 = 0.75 of the reference  -> weak (power 0.34 under 0.8)
+  hand 2               value +1.545  power 0.01, effect seen at power 0.0132 = 3.44 of the reference  -> weak (power 0.01 under 0.8)
+  hand 3               value +0.7885  power 0.04, effect seen at power 0.006155 = 1.61 of the reference  -> weak (power 0.04 under 0.8)
+  VERDICT: control failed (checks failed: K1 0.4; the units' words are not a verdict)
+  rule sha256 dbc91d503ea1f90fbf30c13b7866f4e68859cc09a6d7623745e8b53682ec4dc1, registered 2026-10-26T15:27:34Z; 96 rows, 607 s
+
+==============================================================================================================
+READING (the rule of the header)
+  high (a): control failed (checks failed: K1); hands holds / holds / holds
+  high (a'): holds; hands holds / holds / holds
+  high (b near): control failed (checks failed: K1 0.4); hands weak / weak / weak
+  high (b same): undecided; hands holds / no / no
+  high: the page half: differs
+  high: the neighbours half: the same (no, with power)
+  high: NOT ONE WORD: holds
+  plume (a): control failed (checks failed: K1); hands weak / weak / weak
+  plume (a'): control failed (checks failed: K1); hands weak / weak / weak
+  plume (b near): control failed (checks failed: K1 0.4); hands weak / weak / weak
+  plume (b same): control failed (checks failed: K1 0.4); hands weak / weak / weak
+  plume: the page half: untested (every check failed)
+  plume: the neighbours half: untested (every check failed)
+  plume: NOT ONE WORD: undecided
+  THE THREE FORMS ARE DIFFERENT WORDS: holds; the prediction that fits: RemoteFox's; the same for sh: undecided
