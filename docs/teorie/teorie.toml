@@ -29,6 +29,18 @@ agent = "Fable 26. 10.: tvar hypotézy (e jako značka stavu, ne materiál kola)
 poznamka = "Předpověď hypotézy: po stránkách všude, bez vazby na sousedy; předpověď „materiál“: jen u vysokého znaku (kde to I202 našla)."
 
 [[teorie]]
+id = "i_pocet_stav"
+text = "Počet `i` v rodině `a` (`ain`, `aiin`, `aiiin`) značí stav: skok nebo nastavení; `ain` je utržená půlka `aiin`."
+kdo = "RemoteFox"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "D, E, G"
+remotefox = "26. 10.: „u iin pozor, máme lehké podezření, že tohle je něco divného; ain se hrozně často píše dohromady, počet i může značit něco, skoky nebo něco takového; vezme se to z aiin, ze kterého utrhneš půlku.“ Předpověď: po stránkách."
+agent = "Fable: druhá osa k e_znacka_stavu; stroj I202 pro i (I(počet i; stránka | slovo bez počtu i), nula permutace uvnitř slova, plant 0,2 / 0,4, sousedé). Předpověď Fable: nevím, pro i nikdo neměřil."
+poznamka = "Test za e_state_mark, týmž strojem."
+
+[[teorie]]
 id = "lavice_prechod"
 text = "Vysoký znak v lavici značí přechod v opisu: od kusu (položky) k jednotlivým znakům řady; první písmeno opsané zvlášť se dá do lavice. Varianta: přechod z prstence 4 na 2, nebo samostatný znak z prstence 4 rámovaný `e…e`."
 kdo = "RemoteFox"
