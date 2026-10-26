@@ -560,6 +560,142 @@ Co z toho plyne: číslo 0,11 až 0,18 z I140 není inventář, je to model prog
 
 **Soubory:** `scripts/wheel_coverage_bound.py`, `data/wheel_coverage_bound_run.txt`, FAKTA I188.
 
+### Kolo otočené po každém písmenu, generátory bez luštění (I189)
+
+Teorie `otoceni_po_pismenu` po I188: jediný tvar, při kterém kolo text píše, je po jednotkách. Napíše takový stroj text se stavbou slova rukopisu? Dva generátory: písmenový stroj (písmeno → jednotka prstence za řezem, otočení krokem nebo podle zobáčku, reset na stránce / řádku / slově, rám žádný nebo z jádra s voličem ze švu, z místa nebo z prstence 3) a stroj s počítadlem (šibenice podle písmene, běh `e` podle otočení: čtvrtina, mod 4, cyklus 3 3 2 2 1 0, `e` prstence 3 pod zobáčkem).
+
+**Výsledek: ne.** Písmenový stroj: 0 z 13 824 textů drží bloky rukopisu (`qok` na začátku, `dy` a `ody` na konci, `daiin` jako celé slovo) spolu s entropií uvnitř slova; bez rámu ztratí `qok`, `dy`, `ody` i `daiin` (Vigenère i obecně), s rámem z jádra drží bloky rámu jen opisem a H(jednotka | před) nikdy neklesne pod 2,81 (ruce 2,25 až 2,40); varianta `oneafter` slabé. Počítadlo drží bloky, H a I v 13 809 z 36 864 textů, ale typů jader má 9 až 25 na 1 000 jader proti 58,5 až 86,0 u rukou: ne pro abecedu jader šibenice × `e`. Rám ze švu nebo z místa bloky drží.
+
+**Meze:** generátory, ne luštění; jedna latina a jeden klíč na stroj (verdikt bez rámu na nich nevisí, verdikt s jádrem a počítadlem ano); výstup jen do inventáře knihy (`v`, `x`, 169 až 172 se nečtou). Kontrola cesty zapisovač → EVA → čtenář: ruka 2 i se zamíchanými slovy projde celá.
+
+**Soubory:** `scripts/wheel_letter_turn.py`, `data/wheel_letter_turn_blocks_run.txt`, `data/wheel_letter_turn_counter_run.txt`, FAKTA I189.
+
+### Rám nebo obsah: krok 4 stavebních kamenů (I190)
+
+Otázka RemoteFoxe (25. 10., krok 4 jeho postupu ze 6. 10.): je začátek a konec slova rám, který nastaví mechanismus, nebo obsah? Sloty slova (začátek / jádro / konec) z řezu `cipher_units`, vzájemná informace mezi sloty nad nulou a podíl začátku a konce, který vysvětlí mechanismus na odložených řádcích (šev, první kus a celé slovo před, index slova, index řádku, začátek odstavce, délka); kontroly stroji kola (rám pravidlem z řidiče, rám z jádra, otočení po slově, hybridy) a pásmo 659 textů `data/period`.
+
+**Výsledek: zčásti, čtyři omezení.** (1) Začátek nese šev u 25 až 50 % slov, nebo jako částečný přenos: šev vysvětlí 7 až 12 % začátku, víc než kterýkoli latinský text, ale uvnitř celého pásma; index slova 2 až 5 %, index řádku nic. (2) Začátek není nezávislý na zbytku slova. (3) Konec je zčásti z jádra. (4) Úplné přemapování po slovech je vyloučené: vnitřní vazba slotů je 60 až 80 % latinské. Žádná kontrola netrefí všechny tři osy naráz (šev, začátek–konec 0,02 až 0,07 proti 0,18 až 0,23, začátek–jádro), takže pravidlo proti přenosu zůstává nerozhodnuté (směs).
+
+**Meze:** ostatní řidiče rámu ne; stránky po jedné pod rozlišením.
+
+**Soubory:** `scripts/cipher_units_slots.py`, `data/cipher_units_slots_run.txt`, `data/cipher_units_slots_band_run.txt`, FAKTA I190.
+
+### Rám je stav, jádro čte klíč otočený po třídě rámu (I191)
+
+Varianta I149: jeden klíč písmeno → buňka, buňky seřazené po řadě, po prstenci 3 nebo v mřížce znak × počet `e`, klíč otočený o posun podle třídy předního rámu (17 posunů); verdikt směsovým skóre (slovo je písmeno jazyka, nebo kus knihy).
+
+**Výsledek: ne do 60 % slov výplně, nad tím je test slepý.** Kontrola: shift po řadě čte zasazený text do 60 % slov výplně, se zamíchaným pořadím buněk přečte 1 ze 16 písmen (pořadí nese); prstenec 3 a mřížka na hraně. Rukopis je ve všech 29 bězích (ruce 1 až 3, ruce 2+3 v 9 jazycích, pět stránek, stránky zvlášť) v nule. Pevný klíč bez posunu (cap1 v téže kostře): nalezený klíč čte zasazený text do 50 % slov výplně (13 ze 16, 88 % písmen, +0,215 nad nulami s rozptylem 0,014), při 70 % ne.
+
+**Meze:** nad 60 % výplně (režim I140) informační limit, rukopis je od nuly nerozlišitelný. Zasazený klíč je pod směsovým skóre od 40 % výplně pod nulami, protože mapuje i buňky zasypané výplní (`eee`, `k`, `t`, `kee`): podmínka „zasazený klíč musí projít“ u částečné šifry přefitování neměří (zamíchaná jádra pod týmž lamačem +0,002) a směsová brána ho nevidí ze strukturálního důvodu. Rukopis v rámu pevného klíče nepuštěn (cap1 do 50 % v 9 jazycích „ne“, I149).
+
+**Soubory:** `scripts/lamac_ramstav.py`, `data/lamac_ramstav_shift_run.txt`, `data/lamac_ramstav_shift_control_run.txt`, `data/lamac_ramstav_fixed_control_run.txt`, FAKTA I191.
+
+### Inverze substitucí a tabulka švu na kole (I90, I192 až I195)
+
+Dvě otevřené otázky RemoteFoxe o kole. Inverze (11. 10.): kde kolo píše něco, co kniha nepíše (`v`, `x`, 169 až 172, `vs`, `vo`, slova kola mimo knihu, `d`/`r` před vysokým znakem), co píše kniha na tom místě? Tabulka švu: kolik švů I145 stojí na prstencích 1 a 3 a jak drží I90 s nulou, která mu chyběla (N1 všechny položky rozdané, N2 značky a slova mezi svými místy, N3 jen slova rozdaná znovu; 20 a 1 000 losů; zasazené kolo jako kontrola).
+
+**Výsledek.** I90 drží s nulou: 12 ze 14 skupin proti průměru 6,2 při N3, p 0,004 (I90 → ✔). Kolo jako celé ale tabulku švu nenese: 10 švů z 34 míst proti 9,6 u rozdaného kola, p 0,52 (I192). Dvojice značek po směru hodinových ručiček jsou dvojice švu, 5 z 9 při liftu ≥ 2, p 0,007 (I193). Inverze jako záměna písmen ne: stálost náhrady 18 z 34 proti 58 ze 103, p 0,84 (I194). Na místě znaků mimo písmo kniha píše častěji nic, slabé, p 0,11 (I195).
+
+**Meze:** čtení „poslední značka = konec slova před“ bylo vybrané ze tří po pohledu (násobnost ×3 až 4, p ≈ 0,015); směr a třída „značka → značka“ vybrané z 8 tříd míst. Test nerozliší „značka nastavuje“ od „první znak slova psaný zvlášť“ (I38). Rozdíl stálosti 14 z 31 proti 85 ze 124 z první verze byl artefakt rozepsané rodiny `a`. Text ve čtení RemoteFoxe (`corpus.use_reading("remotefox")`).
+
+**Soubory:** `scripts/wheel_inversion_seam.py`, `data/wheel_inversion_seam_run.txt`, FAKTA I90, I192, I193, I194, I195.
+
+### Slovník jader bez švu (I196)
+
+Otázka RemoteFoxe (6. 10.) a krok 4 teorie `stavebni_kameny`: kolik různých slov zbude, když se odečtou pravidla okrajů? Začátky ze sloupce tabulky švu I145 (`qo o q d y s`) se sloučí jen tam, kde volbu předpoví konec slova před (podmíněná MI proti slovům zamíchaným v řádku); úrovně M0 až M3; slovník jader proti mraku zasazené latiny pod pevnou záměnou se švem pravidlem (slova W, slabiky S) a proti ostatním jazykům `data/period`.
+
+**Výsledek: slabé; slovník velikosti slov jazyka s méně tvary než latina; latina slovo za slovo ne, slabiky ne.** Po odečtení pravidel okrajů má rukopis na M1 1 646 až 2 217 typů na 10 000 slov, zasazená latina 3 549 až 4 253, slabiky 540 až 870. Pravidla okrajů dělají asi 17 % typů (M2), horní mez asi 30 % (M3); ruka 2: 2 026 → 1 681 → 1 412. `d-` je střídání `sh`/`ch` a `daiin`/`aiin` po švu, ne předpona.
+
+**Meze:** M1 hlavní, M2 horní mez, M3 strop; přeslučuje už M1 (`ol` → `l`, `or` → `r`). Tři úpravy nástroje po pohledu na rukopis jsou vyjmenované v hlavičce výpisu, proto slabé; slabičný plant přísně neprojde.
+
+**Soubory:** `scripts/core_vocabulary.py`, `data/core_vocabulary_run.txt`, FAKTA I196.
+
+### Atlas kola: slovo → odkud na kole
+
+RemoteFox 26. 10.: „vezmeš slova třeba z 66 a koukáš na kolo, odkud musím vzít které věci“. Nástroj, ne měření: každé slovo f66r v jeho čtení a 200 nejčastějších slov knihy složené z kusů položek f57v (celá položka, začátek, konec, vnitřek, jeden znak; prstence 1 až 4, střed, `dairal`), od nejmenšího počtu kusů, čtení po výskytu podle kanonu; zvlášť bez jednotlivých písmen, pozpátku a s `r`/`s` prohozeným. U každého kusu geometrie (úhel, čtvrtina, znak řady, sousedé, paprsek, značky, zobáček) a vztahy mezi kusy. Bez nul a skóre: složitelnost sama nic neříká (I188), nesou jen vztahy mezi kusy (I197, I198).
+
+**Soubory:** `scripts/wheel_atlas.py`, `data/wheel_atlas_f66r.md`, `data/wheel_atlas_top200.md`, `data/wheel_atlas_paths.jsonl`, `data/wheel_atlas_run.txt`.
+
+### Sdílené pravidlo skládání nad atlasem kola (I197)
+
+Jdou slova složit z kusů f57v tak, aby každé dva sousední kusy splňovaly totéž pravidlo (stejná položka, sousední položky, stejný paprsek, stejné místo řady v jiné čtvrtině, posun po řadě ±1 až ±8, jeden prstenec, jen celé položky, rám z dvojice značek; 23 pravidel), častěji než na kole se stejnými kusy rozdanými znovu? Předpověď zapsaná předem: nic.
+
+**Výsledek: ne.** Nejlepší z 3,1 v jedné nule ze 184 testů, žádné pravidlo nad z 3 v obou nulách (položky rozdané v prstenci; a k tomu řada v náhodném pořadí; 20 losů); rám z dvojice značek 4 až 7 slov proti 2 až 3 náhodně; hladové pokrytí v rozpětí nul.
+
+**Meze:** platí pro tahy celá položka, část, znak a střed; počet `e` jako parametr s místem, „pod čím po otočení“ (dva disky) a směr zobáčků atlas nemá. Jediný opakující se kandidát „posun řady −8“ (≡ +9 v cyklu 17) z 2,2 až 2,8, nestavět; podívat se znovu na f49v v jeho čtení. Pro skládání z kusů podle geometrie třetí „ne“ vedle I182 a I188.
+
+**Soubory:** `scripts/wheel_atlas_rules.py`, `data/wheel_atlas_rules_run.txt`, FAKTA I197.
+
+### Jeden posun řady na stránku nad atlasem (I198)
+
+„Vnější kolo nastavené po stránkách“ (RemoteFox 6. 10.) ve tvaru jednoho posunu řady na stránku: sdílejí slova jedné stránky posun mezi kusy víc, než dá jejich slovník?
+
+**Výsledek: ne.** Podíl tokenů stránky, které sdílejí jeden posun, je 0,81 s písmeny / 0,63 bez, proti 0,80 ± 0,03 / 0,58 ± 0,02, když se posuny permutují mezi slovy a slovník stránky zůstane (z 0,6 / 2,3). Nula, která rozdává tokeny po stránkách, dá z 9,6 / 8,7, ale měří slovník stránky, ne kolo; zasazený posun u poloviny slov projde obě nuly (z 3,8 / 12,7).
+
+**Meze:** 200 nejčastějších slov; první běh s nulou přes celou knihu dal z 17, falešný nález, proto nula s permutací mezi slovy.
+
+**Soubory:** `scripts/wheel_atlas_page_turn.py`, `data/wheel_atlas_page_turn_run.txt`, FAKTA I198.
+
+### Síla hrubé síly na částečnou šifru (I199)
+
+Audit 25. 10., bod 3: kontroly hrubé síly procházely, protože zasazené cizí kusy se losovaly mimo tabulku programu. Najde hrubá síla po programech zasazený program v režimu rukopisu (cizí kusy, jak padnou, F 0,5 / 0,7 / 0,85, lokální chyby písaře)? Jeden úsek rodiny s3c (indikátor + krok k2, 18 stran rukou 2+3), plant `replace`.
+
+**Výsledek: ne, hrubá síla po programech na částečnou šifru nestačí.** Filtry rodiny zasazený program od F 0,4 nežíhají (pokrytí 44 % → 37 % mezi F 0,3 a 0,4; při F 0,5 / 0,7 / 0,85 31 / 24 / 20 %). Protlačený filtry: latina F 0,5 zisk +0,094, rank 1 ze 40, klíč 5 z 19 písmen; F 0,7 a 0,85 neměřitelné (přesná nula se od seskupení programu neodlepí); stará čeština F 0,85 rank 8 z 33, 0 z 19 písmen. Rukopis pod tímto programem má pokrytí 14 %. „Ne“ z I143, I148 a I184 proto nejsou informace o kole.
+
+**Meze:** běhy narazily na časový limit 3 600 s (soupeři neúplní, pro plant optimistické); jeden text plantu na jazyk; text ZL.
+
+**Soubory:** `scripts/hruba_replace_strength.py`, `scripts/lamac_hruba.py` (volby `--plant-foreign-draw any`, `--plant-error-kind local`, `--plant-unfiltered`), `data/hruba_replace_strength_run.txt`, FAKTA I199.
+
+### Kudy mizí návaznost slov (I200)
+
+Mapa tezí, krok 2: zasazené texty z latiny (25 textů) a italštiny (18) v abecedě kola, pevná záměna se švem pravidlem a lokálními chybami; základna, slova přeházená v řádku / odstavci / na stránce, přepis slova stavem, režim I140 (písmeno na slovo s 85 % výplně), slovník v náhodném pořadí, seznam jmen; vedle sebe vazba slovo → slovo, stavba slova, počty tvarů, entropie uvnitř slova, barva stránky.
+
+**Výsledek: zčásti.** Vazbu smaže jakékoli přeházení slov od řádku výš (F1 0,000 proti základně 0,070 a rukám 0,002), takže rozsah přeházení test nerozliší. Přepis slova stavem vazbu nezabije a nafoukne slovník i šev. Žádný kandidát z jazyka nevysvětlí entropii uvnitř slova (jazyky 3,1 až 3,4, ruce 2,06 až 2,22) ani barvu stránky (jazyky nejvýš 0,05, ruce 0,13 až 0,19): ty musí nést mechanismus.
+
+**Meze:** 3 úpravy nástroje po zkušebním běhu (vyjmenované v hlavičce); F1 useknutý na 0; šev plantu silnější než rukopis; barva je míra v jednotkách textu, příbuzná I112, ne I112 doslova.
+
+**Soubory:** `scripts/word_order_operations.py`, `data/word_order_operations_run.txt`, FAKTA I200.
+
+### Kde bydlí barva stránky: rám, nebo jádro (I201)
+
+Krok A po I200 (RemoteFox 6. 10.: „vnější kolo nastavené po stránkách“): leží barva stránky jen v rámu slova, jak by ji dalo nastavení volící rám, nebo i v jádru? Dělení `lamac_ramstav` (přední rám / vysoký znak s běhy `e` / zadní rám), vedlejší dělení `units2`; nula stránky 20 losů; test ozvěny: jádra přeházená mezi slovy se stejným předním rámem.
+
+**Výsledek: platí, stránka mění jádro mimo cestu přes rám.** Barva leží v rámu i v jádru ve všech rukou; po přeházení jader mezi slovy se stejným předním rámem zůstane z barvy jádra jen 0,20 až 0,26, přesně tolik, kolik přenese kanál přední rám ↔ jádro (0,18 bitu). Stránka volí hlavně, jestli je šibenice holá, nebo s `e`, a kolik `e`. Ruce se liší: ruka 1 přední rám a jádro, ruka 2 jádro, ruka 3 zadní rám.
+
+**Meze:** zda jako nastavení, nebo jako slovník stránky, test nerozliší (opakování slov na stránce 0,37 až 0,44 proti 0,28 u latiny). Kontrola s jádrem závislým na rámu slabá.
+
+**Soubory:** `scripts/page_colour_slots.py`, `scripts/page_colour_core_echo.py`, `data/page_colour_slots_run.txt`, `data/page_colour_core_echo_run.txt`, FAKTA I201.
+
+### Počet `e` u vysokého znaku jako nastavení, pokus 28 (I202)
+
+Otázka RemoteFoxe: nastavuje se kolo na první písmeno řádku a je počet `e` nastavení? Čtyři kroky: stálost počtu `e` v jádře podél řádku a stránky (T5), podmíněná vazba na stránku u téhož slova bez `e` (T5b), skok na obrátce listu recto → verso (T5c), autokorelace po vzdálenosti stránek 1 / 2 / 4 / 8 / 16 (T5d); kontroly latinou s počtem `e` nastaveným na řádek, stránku, odstavec a slovo.
+
+**Výsledek: počet `e` je vlastnost stránky, ne řádku; nastavení, nebo slovník, nerozlišeno.** Platí i pro totéž slovo bez `e`, posouvá různá slova stránky spolu a má paměť jen na sousední stránku; volba `k`/`t` jde s ním, stránka tedy nastavuje jádro jako celek. Obrátka listu není skok ani spojitost nad rozlišením.
+
+**Meze:** posun přes řádky, korelace dvojic slov a autokorelace jsou míry dodatečné (bez pravidla předem); bloky po 3 řádcích kontroly neprošly; ruce 2 a 3 mají na obrátku málo folií. Šifra proti zvyku písaře je bez klíče nerozlišitelná.
+
+**Soubory:** `scripts/gallows_e_setting.py`, `scripts/page_e_given_skeleton.py`, `scripts/page_turn_jump.py`, `scripts/page_autocorrelation.py`, `data/gallows_e_setting_run.txt`, `data/page_e_given_skeleton_run.txt`, `data/page_turn_jump_run.txt`, `data/page_autocorrelation_run.txt`, FAKTA I202.
+
+### Záměna po písmenech proti entropii uvnitř slova (I203, I204)
+
+Krok B po I200: umí záměna písmen latiny s pevným vzorem snížit entropii uvnitř slova o ~1,1 bitu a udržet délku slova a slovník? Pět tvarů (písmeno → jednotka + `e`, lepidlo `e` před souhláskou, samohláska → běh `e`, slabika → jednotka, koncovka → koncový znak + samohlásky, koncovka + kostra souhlásek), záporná kontrola písmeno → jednotka; latina 25 textů, italština 18; ruce 1 až 3 týmž kódem. Druhý běh přidal entropii typu slova (Witten–Bell jako I119) a poměr hláskovací cena / H typu s kontrolou slovy z bigramu jednotek rukou.
+
+**Výsledek.** Žádný tvar netrefí zároveň H uvnitř, délku a typy (I203). Slova rukopisu nesou jako typy 9,1 až 10,0 bitu jako slova jazyka, ale hláskují se skoro beze zbytku: poměr 1,22 až 1,25 leží přesně na stropu slov z bigramu jednotek (1,216); záměny po písmenech 1,8 až 2,5 (I204).
+
+**Meze:** šev plantu silnější než u rukou (osa plantu); koncovkové tvary mají 16 jednotek na 18 až 20 souhlásek (sdílení je další ztráta). Bity nad H typu na přechod nejsou sloupec výpisu, jsou dopočtené z jeho mediánů.
+
+**Soubory:** `scripts/low_entropy_substitution.py`, `data/low_entropy_substitution_run.txt`, FAKTA I203, I204.
+
+### Síto měření 4: osa F do režimu rukopisu (I205)
+
+Audit 25. 10.: síto bralo podíl cizích kusů F jen do 0,5, rukopis jich má podle I140 82 až 89 %. Měření 4 = měření 3 na mřížce F 0,14 / 0,32 / 0,5 / 0,7 / 0,82 / 0,89, pásma ze čtení RemoteFoxe, planty ve tvaru rukopisu, kept set odvozený znovu, nově negativní kontrola (rozházený, slepý a substituční stroj, šum) v rámci rukopisu i v rámci plantů.
+
+**Výsledek: kontrola neprošla.** V rámci rukopisu ano (plant projde, negativní stroje padají u všech tří rukou, rukopis leží v pásmech); v rámci plantů ne: rozházený stroj projde 9 z 23, substituce 8 z 23, slepý 3 z 23, cizí planty se stejným písařem 43,5 % dvojic, s vylosovanými písaři projde plant jen 10 z 23. Kept set (13 podmínek) je vybraný jen podle úspěšnosti plantů téhož modelu písaře, takže vypadly právě rozlišující podmínky: síto písaře, ne mechanismu.
+
+**Meze:** lék je kept set vybraný i podle specifity (nová práce). M22 (délka slova) jako pevná brána zahozena; buňky `inside` × F 0,82 / 0,89 vynechané (délka slova analyticky mimo pásmo). Rodiny `lamac_sito` čtou mimo kanon (`t` → `k`, `f` → `p`, `sh` jako glyf, ZL).
+
+**Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_grammar.py`, `scripts/sieve_axes.py`, `scripts/native_sieve.py`, `scripts/sieve_targets.py`, `scripts/sieve_pool_check_m4.json`, `data/sieve_pool_check_m4_run.txt`, `data/sieve_pool_negative_m4_run.txt`, `data/sieve_word_length_gate_run.txt`, FAKTA I205.
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?

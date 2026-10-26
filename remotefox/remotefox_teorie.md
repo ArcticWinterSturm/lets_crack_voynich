@@ -178,7 +178,7 @@ RemoteFox: „kdybych to chtěla jako člověk použít, tak asi nějak takhle, 
 - Pergamen 1404 až 1438 (radiokarbon, Arizona 2009); Albertiho disk 1467 (vnější prstenec stojí, vnitřní se točí; indexové písmeno v textu říká nové nastavení; číslice 1 až 4 pro kódovou knihu 336 frází). Homofony v kancelářské šifře už 1401 (Mantova, Simeone de Crema). Cimbuří s vlaštovčími ocasy na listu růžic se čte jako stopa severní Itálie. Prostředí sedí; jestli se Alberti inspiroval Voynichem, rozhodnout nejde.
 - Albertiho stojící vnější a otočný vnitřní prstenec odpovídá tezi „dvě kola po dvou pásech“; indexové písmeno odpovídá znaku navíc na začátku řádku (I99, I159). Obojí v hrubé síle běží (indikátor + krok).
 
-### Stavební kameny šifrového textu (zadáno 24. 10. 2026, běží)
+### Stavební kameny šifrového textu (zadáno 24. 10. 2026, hotovo)
 
 > ?? **RemoteFox:** „jde nějak rozložit ta voynichština na základní stavební kameny ciphertextu, ať vidíme, jestli a kam to sedne na kole, případně jaký jiný kolo to skládá?“
 
