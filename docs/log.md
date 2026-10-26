@@ -462,3 +462,15 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 
 - ruce 0,106 / 0,221 / 0,240 bitu; strop šifer bez stavu po písmenech 0,15 (registrovaný předem); poloha přenesená přes slovo 0,282, reset 0,011
 - → ruce 2 a 3: konec slova nese stav (I214 ✔); ruka 1 nerozhodnuto; slabičná nebo kódová jednotka bez stavu otevřená
+
+### 27. 10. 00:05 · Večer 26. 10.: útok na mapu růžic, popisky ruky 4 a mapy, interpret `wheel_vm` na známé odpovědi, zobáčky, `q`, začátky slov, vazba `-y` → `qo-` (zápis výsledků; Claude)
+
+- útok se známým textem na mapu (`data/rosette_known_text_run.txt`): mapa 61 popisků proti max nul 62 / 68 (excess −7), první znak jako klíč 48 proti 56 / 59 (−11), tolerance 0 −5 / −1, přísný stroj −3 / 0; `ddss{sh}x` proveditelné při 340 z 340; obrácené hledání cesty (`data/rosette_path_reverse_free_run.txt`) −7,4 / −12,2 / −7,4, cesta −12,6; římské číslo (`data/rosette_roman_read_run.txt`) při 2 z 340 nastavení, nula 0 až 330 → I229: uvnitř nul, ale stroje bez kroku přes jiný prstenec, teorii netestuje; substituce po kroku kola zastavená (84 % kusů je znak řady)
+- popisky vlnou 1 (`data/label_readback_floor_run.txt`, `data/label_readback_fRos_floor_run.txt`): ruka 4 G 1 195 proti 1 608 (−413), plant +2 870; mapa v jeho čtení 238 proti 341 (−104), plant +711, ale jeho stroj třetí → I227 rozšířené: uvnitř nul, na mapě kontrola padá na identitě vnořených strojů
+- `wheel_vm` na známé odpovědi (`data/wheel_vm_known_run.txt`, `data/wheel_vm_known_overlap_run.txt`): oprava hlavičky A 0,37 → 0,70; díry prstence 4 (místa 10 a 17) dělaly plant C z 20 % vadný; `find` na prstenci ven, 132 192 z 347 004 programů patra 1 (38,1 %); přebytek A 3., B 7., C 4., zpět 0,44 / 0,30 / 0,11, C bez počátku → I230 slabé, víc losů běží
+- zobáčky × sekce (`data/beak_window_words_run.txt`, `data/beak_window_items_run.txt`): kontrola neprošla (plant z 1,95 a 2,63); `qo-` slova lázní na U3 z +2,06, rank 1 ze 73 → I231 nerozhodnuto
+- `q` ↔ čtvrtina (`data/q_quarter_sign_run.txt`): (a) z −1,6 / −6,5 / −7,7, (b) v písmenech bez periody 17, (c) `-y` 1,59 / 1,68 / 1,78×, `-e` nic → I232 nepodpořeno, `qo-` po `-y` je hláska `y`
+- začátky slov z prstence 1 (`data/word_start_ring_run.txt`, `_likelihood_run.txt`, `_beaks_run.txt`): z −1,8 / −1,3 / −2,0; prstenec 3 stejně dobrý; okna za zobáčky z nejvýš 1,51; kontrola neprošla → I233 slabé / proti
+- vazba `-y` → `qo-` po stránkách (`data/qo_after_y_pages_run.txt`): z −2,2 / −0,46 / −0,28, plant z 0,98 → I234 uniformní v mezích vzorkování, slabé
+- pozorování: `q` na kole jen v `qokar` (prstenec 1, 222,3°), v knize 5 434 z 39 008 slov (13,9 %); f76r.3 `qo-` po `-y` třikrát, přetržené po `-d` → I235; žádný prstenec nemá všech 17 znaků řady → I236; ciferník mapy 8 nápisů po 45° (jeho čtení) → I237
+- → večer zúžil hlavně stroje: záměna přiloženým kolem a `find` na prstenci jsou ven podmínkou, ne měřením; statistiky kolem `q` a zobáčků bez prošlé kontroly nic nerozhodly, `q` z `qokar` zůstává kotvou pro síto
