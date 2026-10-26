@@ -1,0 +1,66 @@
+label_readback: run --hands 1 --texts plant --body rest --searches real wheel:1 wheel:2 --job label_readback_1_plant_00
+label_readback: run --hands 1 --texts plant --body rest --searches wheel:3 wheel:4 wheel:5 --job label_readback_1_plant_01
+label_readback: run --hands 1 --texts plant --body rest --searches wheel:6 wheel:7 wheel:8 --job label_readback_1_plant_02
+label_readback: run --hands 1 --texts plant --body rest --searches wheel:9 wheel:10 --job label_readback_1_plant_03
+label_readback: run --hands 1 --texts timm --body rest --searches real wheel:1 wheel:2 --job label_readback_1_timm_00
+label_readback: run --hands 1 --texts timm --body rest --searches wheel:3 wheel:4 wheel:5 --job label_readback_1_timm_01
+label_readback: run --hands 1 --texts timm --body rest --searches wheel:6 wheel:7 wheel:8 --job label_readback_1_timm_02
+label_readback: run --hands 1 --texts timm --body rest --searches wheel:9 wheel:10 --job label_readback_1_timm_03
+label_readback: run --hands 1 --texts manuscript --body rest --searches real signs:1 signs:2 --job label_readback_1_manuscript_00
+label_readback: run --hands 1 --texts manuscript --body rest --searches signs:3 signs:4 signs:5 --job label_readback_1_manuscript_01
+label_readback: run --hands 1 --texts manuscript --body rest --searches signs:6 signs:7 signs:8 --job label_readback_1_manuscript_02
+label_readback: run --hands 1 --texts manuscript --body rest --searches signs:9 signs:10 signs:11 --job label_readback_1_manuscript_03
+label_readback: run --hands 1 --texts manuscript --body rest --searches signs:12 signs:13 signs:14 --job label_readback_1_manuscript_04
+label_readback: run --hands 1 --texts manuscript --body rest --searches signs:15 signs:16 signs:17 --job label_readback_1_manuscript_05
+label_readback: run --hands 1 --texts manuscript --body rest --searches signs:18 signs:19 signs:20 --job label_readback_1_manuscript_06
+label_readback: run --hands 1 --texts manuscript --body rest --searches wheel:1 wheel:2 wheel:3 --job label_readback_1_manuscript_07
+label_readback: run --hands 1 --texts manuscript --body rest --searches wheel:4 wheel:5 wheel:6 --job label_readback_1_manuscript_08
+label_readback: run --hands 1 --texts manuscript --body rest --searches wheel:7 wheel:8 wheel:9 --job label_readback_1_manuscript_09
+label_readback: run --hands 1 --texts manuscript --body rest --searches wheel:10 wheel:11 wheel:12 --job label_readback_1_manuscript_10
+label_readback: run --hands 1 --texts manuscript --body rest --searches wheel:13 wheel:14 wheel:15 --job label_readback_1_manuscript_11
+label_readback: run --hands 1 --texts manuscript --body rest --searches wheel:16 wheel:17 wheel:18 --job label_readback_1_manuscript_12
+label_readback: run --hands 1 --texts manuscript --body rest --searches wheel:19 wheel:20 --job label_readback_1_manuscript_13
+label_readback: run --hands 2 --texts plant --body rest --searches real wheel:1 wheel:2 --job label_readback_2_plant_00
+label_readback: run --hands 2 --texts plant --body rest --searches wheel:3 wheel:4 wheel:5 --job label_readback_2_plant_01
+label_readback: run --hands 2 --texts plant --body rest --searches wheel:6 wheel:7 wheel:8 --job label_readback_2_plant_02
+label_readback: run --hands 2 --texts plant --body rest --searches wheel:9 wheel:10 --job label_readback_2_plant_03
+label_readback: run --hands 2 --texts timm --body rest --searches real wheel:1 wheel:2 --job label_readback_2_timm_00
+label_readback: run --hands 2 --texts timm --body rest --searches wheel:3 wheel:4 wheel:5 --job label_readback_2_timm_01
+label_readback: run --hands 2 --texts timm --body rest --searches wheel:6 wheel:7 wheel:8 --job label_readback_2_timm_02
+label_readback: run --hands 2 --texts timm --body rest --searches wheel:9 wheel:10 --job label_readback_2_timm_03
+label_readback: run --hands 2 --texts manuscript --body rest --searches real signs:1 signs:2 --job label_readback_2_manuscript_00
+label_readback: run --hands 2 --texts manuscript --body rest --searches signs:3 signs:4 signs:5 --job label_readback_2_manuscript_01
+label_readback: run --hands 2 --texts manuscript --body rest --searches signs:6 signs:7 signs:8 --job label_readback_2_manuscript_02
+label_readback: run --hands 2 --texts manuscript --body rest --searches signs:9 signs:10 signs:11 --job label_readback_2_manuscript_03
+label_readback: run --hands 2 --texts manuscript --body rest --searches signs:12 signs:13 signs:14 --job label_readback_2_manuscript_04
+label_readback: run --hands 2 --texts manuscript --body rest --searches signs:15 signs:16 signs:17 --job label_readback_2_manuscript_05
+label_readback: run --hands 2 --texts manuscript --body rest --searches signs:18 signs:19 signs:20 --job label_readback_2_manuscript_06
+label_readback: run --hands 2 --texts manuscript --body rest --searches wheel:1 wheel:2 wheel:3 --job label_readback_2_manuscript_07
+label_readback: run --hands 2 --texts manuscript --body rest --searches wheel:4 wheel:5 wheel:6 --job label_readback_2_manuscript_08
+label_readback: run --hands 2 --texts manuscript --body rest --searches wheel:7 wheel:8 wheel:9 --job label_readback_2_manuscript_09
+label_readback: run --hands 2 --texts manuscript --body rest --searches wheel:10 wheel:11 wheel:12 --job label_readback_2_manuscript_10
+label_readback: run --hands 2 --texts manuscript --body rest --searches wheel:13 wheel:14 wheel:15 --job label_readback_2_manuscript_11
+label_readback: run --hands 2 --texts manuscript --body rest --searches wheel:16 wheel:17 wheel:18 --job label_readback_2_manuscript_12
+label_readback: run --hands 2 --texts manuscript --body rest --searches wheel:19 wheel:20 --job label_readback_2_manuscript_13
+label_readback: run --hands 4 --texts plant --body rest --searches real wheel:1 wheel:2 --job label_readback_4_plant_00
+label_readback: run --hands 4 --texts plant --body rest --searches wheel:3 wheel:4 wheel:5 --job label_readback_4_plant_01
+label_readback: run --hands 4 --texts plant --body rest --searches wheel:6 wheel:7 wheel:8 --job label_readback_4_plant_02
+label_readback: run --hands 4 --texts plant --body rest --searches wheel:9 wheel:10 --job label_readback_4_plant_03
+label_readback: run --hands 4 --texts timm --body rest --searches real wheel:1 wheel:2 --job label_readback_4_timm_00
+label_readback: run --hands 4 --texts timm --body rest --searches wheel:3 wheel:4 wheel:5 --job label_readback_4_timm_01
+label_readback: run --hands 4 --texts timm --body rest --searches wheel:6 wheel:7 wheel:8 --job label_readback_4_timm_02
+label_readback: run --hands 4 --texts timm --body rest --searches wheel:9 wheel:10 --job label_readback_4_timm_03
+label_readback: run --hands 4 --texts manuscript --body rest --searches real signs:1 signs:2 --job label_readback_4_manuscript_00
+label_readback: run --hands 4 --texts manuscript --body rest --searches signs:3 signs:4 signs:5 --job label_readback_4_manuscript_01
+label_readback: run --hands 4 --texts manuscript --body rest --searches signs:6 signs:7 signs:8 --job label_readback_4_manuscript_02
+label_readback: run --hands 4 --texts manuscript --body rest --searches signs:9 signs:10 signs:11 --job label_readback_4_manuscript_03
+label_readback: run --hands 4 --texts manuscript --body rest --searches signs:12 signs:13 signs:14 --job label_readback_4_manuscript_04
+label_readback: run --hands 4 --texts manuscript --body rest --searches signs:15 signs:16 signs:17 --job label_readback_4_manuscript_05
+label_readback: run --hands 4 --texts manuscript --body rest --searches signs:18 signs:19 signs:20 --job label_readback_4_manuscript_06
+label_readback: run --hands 4 --texts manuscript --body rest --searches wheel:1 wheel:2 wheel:3 --job label_readback_4_manuscript_07
+label_readback: run --hands 4 --texts manuscript --body rest --searches wheel:4 wheel:5 wheel:6 --job label_readback_4_manuscript_08
+label_readback: run --hands 4 --texts manuscript --body rest --searches wheel:7 wheel:8 wheel:9 --job label_readback_4_manuscript_09
+label_readback: run --hands 4 --texts manuscript --body rest --searches wheel:10 wheel:11 wheel:12 --job label_readback_4_manuscript_10
+label_readback: run --hands 4 --texts manuscript --body rest --searches wheel:13 wheel:14 wheel:15 --job label_readback_4_manuscript_11
+label_readback: run --hands 4 --texts manuscript --body rest --searches wheel:16 wheel:17 wheel:18 --job label_readback_4_manuscript_12
+label_readback: run --hands 4 --texts manuscript --body rest --searches wheel:19 wheel:20 --job label_readback_4_manuscript_13
