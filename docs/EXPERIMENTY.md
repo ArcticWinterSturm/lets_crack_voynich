@@ -792,7 +792,9 @@ RemoteFox 26. 10.: „co na kole by tě donutilo napsat znak do lavice?“; jeho
 
 **Výsledek: platí ve všech třech rukách, kontrola prošla.** Za lavicí jen znaky řady o 0,41 / 0,48 / 0,53 častěji než za holým vysokým znakem (z 22,2 / 22,1 / 18,3); první znak za lavicí z krajů řady o 0,38 / 0,37 / 0,43 častěji (z 17,4 / 20,2 / 16,0); `y` je první v 33 / 59 / 53 %, `e` v 23 / 26 / 30 %. Lavice s chocholem má za sebou znaky řady častěji než holé `s r d` (0,58 / 0,30 / 0,32), celý obraz přechodu ale nesplní: za ní znaky řady 63 až 77 %, před ní 18 až 22 % (podle měřidla; T4 agentky `bench_shape_page` a Fable se v absolutních podílech liší). Krok +4 jen slabě: 0,074 / 0,015 / 0,050 (z 4,2 / 1,0 / 3,2), nese ho hlavně `cth` → `y`. Vysoký znak v lavici tedy stojí tam, kde za ním následují už jen jednotlivé znaky řady (holý vysoký znak má za sebou kus), a `sh` je táž lavice.
 
-**Meze:** od jeho přechodu „kus → písmena“ to neodliší čtení „lavice vstřebá `e`“ (`ckhy` ↔ `key`, za holým `k` je `e` 3 161× proti 674 `y`); rozhodne T1b. U chocholu číst hodnotu proti negativu (≤ 0,025), ne z (nulové sd malé). Mřížka žije jen slabě.
+**Co to znamená (Fable, popis bez nuly):** „za lavicí jen znaky řady“ je vlastnost `e` za vysokým znakem, ne lavice. Za `ckh` 90 %, za `k`+`e` 83 %, za `k`+`ee` 92 %, za `ee`+`k` (`e` před znakem) 43 %, za holým `k` bez `e` 22 %; u `t` 86 / 81 / 91 / 50 / 24 %. Lavice je tedy tvar běhu `e` u vysokého znaku (ten je po stránkách, I202), ne značka přechodu; RemoteFoxovo „první písmeno opsané zvlášť dám do lavice“ tím ztrácí podpis v datech. Otevřené: proč se tytéž `e` jednou kreslí jako lavice (`ckhy`) a jindy rozepíšou (`keey`, `kedy`), po stránkách, nebo podle pokračování (test `bench_written_out`).
+
+**Meze:** T1b (přechod proti poloze) nerozlišitelný (I216). U chocholu číst hodnotu proti negativu (≤ 0,025), ne z (nulové sd malé). Mřížka žije jen slabě.
 
 **Soubory:** `scripts/bench_neighbours.py`, `data/bench_neighbours_run.txt` (Fable).
 
