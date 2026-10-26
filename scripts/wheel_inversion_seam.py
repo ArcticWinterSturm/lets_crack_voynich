@@ -14,7 +14,10 @@ Q1  Inversion of substitutions (RemoteFox, 11 Oct 2026: "what was substituted is
     run of marks)?
     Null: the same search for the ordinary glyphs of the wheel words the book does write (every glyph of every
     such word): how steady is the top replacement of an ordinary glyph, and how often is it a row neighbour or a
-    mark partner.
+    mark partner. Steadiness counts "nothing" as one more replacement (the book writes nothing in that place;
+    review voynich-24, 26 Oct 2026); for the signs the null is the ordinary marks of the wheel (those the book
+    writes) in the same contexts: is "nothing" the commonest outcome more often at v, x, 169 to 172 than at an
+    ordinary mark?
 Q2  The wheel as a seam table, whole. Every place on rings 1 and 3 where an end stands before a start: two
     neighbouring items of the ring (mark > mark inside a run, last mark > word after, word > first mark,
     word > word), read with the clock (end of item i, start of item i+1) and against it (end of item i+1, start
@@ -25,7 +28,8 @@ Q2  The wheel as a seam table, whole. Every place on rings 1 and 3 where an end 
     never at < 1 observed with expected >= MIN_EXPECTED. Which seams of the table the wheel carries and where,
     which not, which pairs the wheel carries though the text avoids or never writes them. I90 (the last mark of a
     run as the end of the word before, the word after it gets the commonest start the text gives there,
-    seam_table_canon.groups_i90 / fit) again, with what I90 lacked: a null and a planted control.
+    seam_table_canon.groups_i90 / fit) again, with what I90 lacked: a null and a planted control. The pairs of
+    marks with the clock as seams also at lift >= STRICT_LIFT (review voynich-24), against N1 and N2.
     Null: the wheel dealt anew, ring by ring, DEALS_ASKED (20, as asked) and DEALS_FINE draws of each of
     N1 every item among all places of its ring (the runs of marks re-form);
     N2 the marks among the places of marks and the words among the places of words (the runs keep their size);
@@ -37,8 +41,8 @@ Reading  the manuscript through corpus.use_reading("remotefox") (the pages Remot
          ZL, page_readings.READ_BY_REMOTEFOX; elsewhere ZL), bucket stack, through canon_alphabet.unit_readings
          (the a family one unit, ch = e e, a bench gallows e + X + e in the three orders, sh the nine benches, k
          and t apart, f and p apart); a word's readings share its one count (seam_table_canon.Reader). Q1
-         compares glyph by glyph on those readings (an a-family unit written out in its letters, so that v -> a
-         in v r gives ar; a wheel word the book does not write in its commonest reading); the book of Q1 is every locus of every page but f57v. Q2 is paragraphs, hands 1 to 3
+         compares unit by unit on those readings (an a-family unit stays one sign, as the canon has it: v r can
+         become o r, never the unit ar; a wheel word the book does not write in its commonest reading); the book of Q1 is every locus of every page but f57v. Q2 is paragraphs, hands 1 to 3
          (and hand 1 for I90). Both with and without rs_hook (a bare r or s read as either).
 The wheel  f57v_reading.joined over data/f57v_prstence.tsv (RemoteFox's reading of the rings: saly, dydas,
          saiin joined, ch' = sh, eeety = chety); a mark is an item of one glyph or one of f57v_reading.RED, as in
@@ -85,6 +89,10 @@ LONG_RUN = 3
 KINDS = ("mark>mark", "mark>word", "word>mark", "word>word")
 EXAMPLES = 3
 SEED = 1
+STRICT_LIFT = 2.0
+A_FAMILY_BASE = 0xF000
+CODES: dict[str, str] = {}
+NAMES: dict[str, str] = {}
 
 Strings = Counter
 
@@ -143,13 +151,23 @@ class Book:
 
 
 def strings(written: str, hook: bool) -> Strings:
-    """The glyph strings of a written word (every combination of its unit readings, the a family written out), weights summing to 1."""
+    """The sign strings of a written word (every combination of its unit readings; an a-family unit is one character, see code), weights summing to 1."""
     units = canon.unit_readings(written, rs_hook=hook)
     combos = list(itertools.islice(itertools.product(*units), MOST))
     out = Counter()
     for combo in combos:
-        out["".join(symbol for unit in combo for symbol in unit)] += 1 / len(combos)
+        out["".join(code(symbol) for unit in combo for symbol in unit)] += 1 / len(combos)
     return out
+
+
+def code(symbol: str) -> str:
+    """A symbol as one character: an a-family unit (aiin, ar ...) gets a character of its own above A_FAMILY_BASE."""
+    if len(symbol) == 1:
+        return symbol
+    if symbol not in CODES:
+        CODES[symbol] = chr(A_FAMILY_BASE + len(CODES))
+        NAMES[CODES[symbol]] = symbol
+    return CODES[symbol]
 
 
 def render(written: str, hook: bool) -> str:
@@ -167,7 +185,7 @@ def render(written: str, hook: bool) -> str:
 
 
 def show(text: str) -> str:
-    return seam.show(text)
+    return "".join(NAMES.get(ch) or seam.show(ch) for ch in text)
 
 
 def item_strings(ring: str, item: str, hook: bool, q1: bool) -> Strings:
@@ -211,6 +229,13 @@ class Query:
 
     def top(self) -> str | None:
         return self.subst.most_common(1)[0][0] if self.subst and self.subst.most_common(1)[0][1] >= 0.5 else None
+
+    def winner(self) -> str | None:
+        """The commonest outcome with "nothing" ("") as one more candidate, None when the book writes nothing alike."""
+        candidates = Counter(self.subst)
+        candidates[""] = self.nothing
+        best, weight = candidates.most_common(1)[0]
+        return best if weight >= 0.5 else None
 
     def told(self, book: Book) -> str:
         kept = [(y, w) for y, w in self.subst.most_common(SHOWN_Y) if w >= 0.5]
@@ -293,7 +318,9 @@ def inversion(rings: dict, book: Book, hook: bool) -> list[str]:
     md = ["## 1. Inverze substitucí: co kolo píše a co kniha píše na tom místě", ""]
     md += ["Pro každé místo na kole, kde stojí tvar, který kniha nepíše: slova knihy (všechny lokusy kromě f57v), která se od tvaru liší přesně v jednom znaku (stejné okolí, jiný znak), a slova, kde na tom místě nestojí nic. „Kolikrát“ = výskyty v knize (čtení se dělí váhou). Tvar značky = značka v okolí na prstenci: položka sama (`vs`, `vo`), skupina značek spojená (`v r` → `vr`), značka + slovo za ní, slovo před + značka.", ""]
 
-    rows_sign, steady = [], defaultdict(list)
+    steady = defaultdict(list)
+    sign_win = []
+    by_sign = defaultdict(list)
     print("\n  -- signs the book does not write (v, x, 169 to 172), in their contexts on the ring")
     md += ["### 1a. Značky `v`, `x`, ‹169› až ‹172›", "", "| tvar na kole | kde (prstenec, úhel) | kontext | kniha píše místo toho (jiný znak) | kniha tam nepíše nic |", "|---|---|---|---|---|"]
     for ring in RINGS_Q1:
@@ -311,6 +338,9 @@ def inversion(rings: dict, book: Book, hook: bool) -> list[str]:
                     query = Query(book, context, positions)
                     if query.top():
                         steady[x].append((query.top(), f"{form} ({label})"))
+                    if query.winner() is not None:
+                        sign_win.append(query.winner())
+                        by_sign[x].append(query.winner())
                     sign = "" if len(signs) == 1 else f" ({show(x)})"
                     print(f"     ring {ring[-1]} {item[1]:6.1f}  {render(item[0], hook):6}{sign} {label:13} [{form}]: other glyph {query.told(book)} | nothing {query.told_nothing(book)}")
                     md.append(f"| `{render(item[0], hook)}`{sign} v `{form}` | {where(ring, item)} | {label} | {query.told(book)} | {query.told_nothing(book)} |")
@@ -328,9 +358,33 @@ def inversion(rings: dict, book: Book, hook: bool) -> list[str]:
         md.append(f"- {line}")
     md.append("")
 
+    mark_win = []
+    for ring in RINGS_Q1:
+        items = rings[ring]
+        run_of = {p: run for run in runs(ring, items) for p in run}
+        for place, item in enumerate(items):
+            found = item_strings(ring, item[0], hook, True)
+            if not marked(ring, item[0]) or any(g in SIGNS for s in found for g in s):
+                continue
+            for label, places in contexts(ring, items, place, run_of.get(place)):
+                for x in sorted({g for string in found for g in string}):
+                    context, positions = joined_strings(ring, items, places, place, hook, lambda inner, k, x=x: inner[k] == x)
+                    query = Query(book, context, positions)
+                    if query.winner() is not None:
+                        mark_win.append(query.winner())
+    nic_sign, nic_mark = sign_win.count(""), mark_win.count("")
+    odds, p_nic = fisher_exact(((nic_sign, len(sign_win) - nic_sign), (nic_mark, len(mark_win) - nic_mark)))
+    print(f"\n  -- 'nothing' as the commonest outcome: signs (v, x, 169 to 172) {nic_sign} of {len(sign_win)} contexts; ordinary marks of the wheel in the same contexts {nic_mark} of {len(mark_win)}; Fisher p = {p_nic:.3f}")
+    print(f"     signs' outcomes {dict(Counter(show(y) or 'nic' for y in sign_win))}; ordinary marks' {dict(Counter(show(y) or 'nic' for y in mark_win).most_common(8))}")
+    per_sign = "; ".join(f"`{show(x)}` {ys.count('')} z {len(ys)}" for x, ys in sorted(by_sign.items(), key=lambda kv: show(kv[0])))
+    print(f"     'nothing' by sign: {per_sign}")
+    md += [f"„Nic“ po značkách: {per_sign} (`x` kniha píše, jen zřídka: {book.has(Counter({'x': 1.0})):.0f}× samo, ve slovech víc).", ""]
+    md += [f"**„Nic“ jako nejčastější výsledek:** u značek `v`, `x`, ‹169› až ‹172› kniha na jejich místě nejčastěji nepíše nic v {nic_sign} kontextech z {len(sign_win)} ({pct(nic_sign, len(sign_win))}); u obyčejných značek kola (těch, které kniha píše) ve stejných kontextech v {nic_mark} z {len(mark_win)} ({pct(nic_mark, len(mark_win))}); Fisher p = {czech(p_nic, 3)}. Výsledky u značek: " + ", ".join(f"`{show(y) or 'nic'}` {c}" for y, c in Counter(sign_win).most_common()) + "; u obyčejných značek: " + ", ".join(f"`{show(y) or 'nic'}` {c}" for y, c in Counter(mark_win).most_common(8)) + ".", ""]
+
     print("\n  -- words of rings 1, 3, 4 the book does not write; every glyph")
     words_md = ["### 1b. Slova kola, která kniha nepíše (každý znak), a `d`/`r` před vysokým znakem", "", "| tvar na kole | kde | u skupiny značek | znak (místo) | kniha píše místo toho (jiný znak) | nic |", "|---|---|---|---|---|---|"]
     book_tops, wheel_tops = [], []
+    book_win, wheel_win = [], []
     for ring in RINGS_Q1:
         items = rings[ring]
         for place, item in enumerate(items):
@@ -348,6 +402,8 @@ def inversion(rings: dict, book: Book, hook: bool) -> list[str]:
                     query = Query(book, Counter({first: 1.0}), {first: [k]})
                     if query.top():
                         book_tops.append((first[k], query.top()))
+                    if query.winner() is not None:
+                        book_win.append((first[k], query.winner()))
                 continue
             for k in range(len(first)):
                 if written >= 0.5 and k not in dr:
@@ -355,6 +411,8 @@ def inversion(rings: dict, book: Book, hook: bool) -> list[str]:
                 query = Query(book, Counter({first: 1.0}), {first: [k]})
                 if query.top() and written < 0.5:
                     wheel_tops.append((first[k], query.top()))
+                if query.winner() is not None and written < 0.5:
+                    wheel_win.append((first[k], query.winner()))
                 tag = " (d/r před vysokým)" if k in dr else ""
                 print(f"     ring {ring[-1]} {item[1]:6.1f}  {render(item[0], hook):10} in book {written:5.0f}  glyph {k + 1} {show(first[k])}{tag}: other {query.told(book)} | nothing {query.told_nothing(book)}")
                 if query.subst or query.nothing >= 0.5 or k in dr:
@@ -391,6 +449,19 @@ def inversion(rings: dict, book: Book, hook: bool) -> list[str]:
         told.append(f"{name} p = {czech(p, 3)}")
         print(f"     Fisher, words the book does not write against the null, {name}: {table}, p = {p:.3f}")
     md += [f"- Fisherův test (slova, která kniha nepíše, proti nule, oboustranně): " + "; ".join(told), ""]
+
+    def steadiness(wins: list[tuple[str, str]]) -> tuple[int, int, int, int]:
+        by_x = defaultdict(list)
+        for x, y in wins:
+            by_x[x].append(y)
+        multi = [ys for ys in by_x.values() if len(ys) >= 2]
+        return sum(Counter(ys).most_common(1)[0][1] for ys in multi), sum(len(ys) for ys in multi), sum(y == "" for _, y in wins), len(wins)
+    m1, c1, z1, t1 = steadiness(wheel_win)
+    m0, c0, z0, t0 = steadiness(book_win)
+    p_steady = fisher_exact(((m1, c1 - m1), (m0, c0 - m0)))[1]
+    p_nothing = fisher_exact(((z1, t1 - z1), (z0, t0 - z0)))[1]
+    print(f"     with 'nothing' as a replacement: words the book does not write steadiness {m1} of {c1}, 'nothing' wins {z1} of {t1}; null {m0} of {c0}, 'nothing' {z0} of {t0}; Fisher steadiness p = {p_steady:.3f}, 'nothing' p = {p_nothing:.3f}")
+    md += [f"- **S „nic“ jako jednou z náhrad:** slova, která kniha nepíše: stálost {m1} z {c1}, „nic“ vyhrává {z1} z {t1} ({pct(z1, t1)}); nula: stálost {m0} z {c0}, „nic“ {z0} z {t0} ({pct(z0, t0)}); Fisher stálost p = {czech(p_steady, 3)}, „nic“ p = {czech(p_nothing, 3)}.", ""]
     return md
 
 
@@ -645,6 +716,24 @@ def seam_cover(rings_full: dict, hook: bool) -> list[str]:
     md += [f"**Kontrola (zasazené kolo: za každou skupinu značek slovo téhož prstence, které tam podle tabulky sedí):** I90 sedí {plant['fits']} z {plant['judged']} (podíl {czech(plant['rate'], 2)}); N3 dá stejný nebo vyšší podíl v {czech(float(np.mean(n3_rate >= plant['rate'])), 3)} losů.", ""]
     md += [f"**I90 na skutečném kole:** {real['fits']} z {real['judged']} (podíl {czech(real['rate'], 2)}); N3 dá stejně nebo víc sedících skupin v {czech(float(np.mean(n3 >= real['fits'])), 3)} losů, stejný nebo vyšší podíl v {czech(float(np.mean(n3_rate >= real['rate'])), 3)}; průměr N3 {czech(float(n3.mean()), 1)} sedících, podíl {czech(float(n3_rate.mean()), 2)}.", ""]
 
+    print(f"\n  -- pairs of marks with the clock (mark > mark inside a run) as seams at lift >= {STRONG_LIFT} and >= {STRICT_LIFT}")
+    md += [f"**Dvojice značek po směru jako švy, při liftu ≥ {czech(STRONG_LIFT, 1)} a ≥ {czech(STRICT_LIFT, 1)}** (míst značka > značka po směru; z ≥ {czech(STRONG_Z, 0)}, ≥ {STRONG_MIN:.0f} výskytů):", ""]
+    for place in real["places"]:
+        if place["dir"] != "cw" or place["kind"] != "mark>mark":
+            continue
+        told = "; ".join(f"`-{show(pair[0])}` → `{show(pair[1])}` {seams.cell(pair).replace('of exp.', 'z čekaných').replace('.', ',')} [{seams.kind(pair)}]" + ("" if w > 0.99 else f" (váha {czech(w, 2)})") for pair, w in place["pairs"].most_common())
+        print(f"     ring {place['ring'][-1]} {angle[place['ring'], place['place']]:6.1f}  {render(place['a'], hook)} {render(place['b'], hook)}: " + "; ".join(f"-{show(pair[0])}>{show(pair[1])} {seams.cell(pair)} {seams.kind(pair)} w {w:.2f}" for pair, w in place["pairs"].most_common()))
+        md.append(f"- {place['ring'][-1]}, {czech(angle[place['ring'], place['place']], 0)}°: `{render(place['a'], hook)}` `{render(place['b'], hook)}` — {told}")
+    md.append("")
+    for lift_min in (STRONG_LIFT, STRICT_LIFT):
+        share, hit, total = mark_seams(rings, reader, seams, lift_min)
+        rng2 = random.Random(SEED + 2)
+        nulls2 = {how: np.array([mark_seams(dealt(rings, how, rng2), reader, seams, lift_min)[0] for _ in range(DEALS_FINE)]) for how in ("N1", "N2")}
+        tails = {how: float(np.mean(v >= share)) for how, v in nulls2.items()}
+        print(f"     lift >= {lift_min}: {hit:.1f} of {total:.1f} (share {share:.2f}); N1 mean {nulls2['N1'].mean():.2f} tail {tails['N1']:.3f}; N2 mean {nulls2['N2'].mean():.2f} tail {tails['N2']:.3f}")
+        md.append(f"- lift ≥ {czech(lift_min, 1)}: {czech(hit, 1)} z {czech(total, 1)} (podíl {czech(share, 2)}); N1 průměr {czech(float(nulls2['N1'].mean()), 2)}, ≥ kolo v {czech(tails['N1'], 3)}; N2 průměr {czech(float(nulls2['N2'].mean()), 2)}, ≥ kolo v {czech(tails['N2'], 3)} ({DEALS_FINE} losů)")
+    md += ["", "Citlivost na čtení `saiin`: kolo čtu jako RemoteFox (`saiin` jedno slovo, 8. 10.); ZL tam má nejistou mezeru `s,aiin`, a s ní by kolo neslo navíc nejsilnější šev tabulky `-s` → `aiin` (7,5×) po směru jako značka > slovo, tedy 11 švů z 34 místo 10.", ""]
+
     text1 = seam.Text(corpus.paragraphs(metrics.LAYERS["bucket"], hands="1"), reader)
     starts1 = text1.starts()
     fits1 = judged1 = 0
@@ -670,6 +759,22 @@ def seam_cover(rings_full: dict, hook: bool) -> list[str]:
     print(f"  hand 1: I90 {fits1} of {judged1} (rate {fits1 / judged1:.2f}); N3 rate mean {null1.mean():.2f}, >= real in {np.mean(null1 >= fits1 / judged1):.3f}")
     md += [f"**Ruka 1 (napsala kolo):** I90 {fits1} z {judged1}; N3 průměrný podíl {czech(float(null1.mean()), 2)}, stejný nebo vyšší v {czech(float(np.mean(null1 >= fits1 / judged1)), 3)} losů.", ""]
     return md
+
+
+def mark_seams(rings: dict[str, list[str]], reader: seam.Reader, seams: SeamTable, lift_min: float) -> tuple[float, float, float]:
+    """The weight of the pairs of marks with the clock that are seams of the table at lift >= lift_min, of the weight of those the table knows."""
+    hit = total = 0.0
+    for place in places(rings, reader):
+        if place["dir"] != "cw" or place["kind"] != "mark>mark":
+            continue
+        for pair, w in place["pairs"].items():
+            kind = seams.kind(pair)
+            if kind == "unknown":
+                continue
+            total += w
+            if kind == "seam" and seams.table.lift[seams.r[pair[0]], seams.c[pair[1]]] >= lift_min:
+                hit += w
+    return (hit / total if total else 0.0), hit, total
 
 
 def num(value: float, stat: str) -> str:

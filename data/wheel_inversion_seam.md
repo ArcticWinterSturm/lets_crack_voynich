@@ -15,7 +15,7 @@ Pro každé místo na kole, kde stojí tvar, který kniha nepíše: slova knihy 
 | `vs` v `vs` | 1, 332,4° | položka | `o` 59× (`os` 59); `a` 22× (`as` 22); `l` 15× (`ls` 15) | - |
 | `vs` v `vs ar` | 1, 332,4° | skupina | `o` 5× (`osar` 5); `y` 4× (`ysar` 4); `s` 1× (`ssar` 1) | 124× (`sar` 124) |
 | `vs` v `soeos vs` | 1, 332,4° | slovo před + | - | - |
-| `v` v `v r` | 1, 195,5° | skupina | `o` 592× (`or` 592); `a` 579× (`ar` 579); `l` 11× (`lr` 11) | - |
+| `v` v `v r` | 1, 195,5° | skupina | `o` 592× (`or` 592); `l` 11× (`lr` 11); `d` 1× (`dr` 1) | - |
 | `v` v `karody v` | 1, 195,5° | slovo před + | - | - |
 | `x` v `x deeodal` | 3, 146,8° | + slovo za | `e` 1× | - |
 | `x` v `eeety x` | 3, 146,8° | slovo před + | - | 23× (`eeety` 23) |
@@ -31,22 +31,26 @@ Pro každé místo na kole, kde stojí tvar, který kniha nepíše: slova knihy 
 | `v` v `daro v` | 3, 292,4° | slovo před + | `l` 2× (`darol` 2); `d` 1× (`darod` 1) | - |
 | `v` v `o v` | 4, 305,2° | značka před + | `r` 592× (`or` 592); `t` 89× (`ot` 89); `k` 59× (`ok` 59) | - |
 | `v` v `v l` | 4, 305,2° | + značka za | `d` 30× (`dl` 30); `k` 2× (`kl` 2); `o` 2× (`ol` 2) | - |
-| `‹170›` v `d ‹170›` | 4, 359,6° | značka před + | `y` 471× (`dy` 471); `o` 35× (`do` 35); `l` 30× (`dl` 30) | - |
+| `‹170›` v `d ‹170›` | 4, 359,6° | značka před + | `aiin` 902× (`daiin` 902); `y` 471× (`dy` 471); `ar` 434× (`dar` 434) | - |
 | `‹170›` v `‹170› e` | 4, 359,6° | + značka za | `e` 151× (`ee` 151); `l` 1× (`le` 1); `q` 1× (`qe` 1) | - |
-| `x` v `k x` | 4, 52,4° | značka před + | `y` 75× (`ky` 75); `o` 3× (`ko` 3); `l` 2× (`kl` 2) | - |
+| `x` v `k x` | 4, 52,4° | značka před + | `ar` 77× (`kar` 77); `aiin` 76× (`kaiin` 76); `y` 75× (`ky` 75) | - |
 | `x` v `x l` | 4, 52,4° | + značka za | `d` 30× (`dl` 30); `k` 2× (`kl` 2); `o` 2× (`ol` 2) | - |
-| `‹171›` v `r ‹171›` | 4, 74,3° | značka před + | `y` 14× (`ry` 14) | - |
-| `‹171›` v `‹171› ar` | 4, 74,3° | + slovo za | `d` 434× (`dar` 434); `s` 124× (`sar` 124); `k` 77× (`kar` 77) | 579× (`ar` 579) |
+| `‹171›` v `r ‹171›` | 4, 74,3° | značka před + | `aiin` 71× (`raiin` 71); `ain` 33× (`rain` 33); `ar` 28× (`rar` 28) | - |
+| `‹171›` v `‹171› ar` | 4, 74,3° | + slovo za | `d` 434× (`dar` 434); `s` 124× (`sar` 124); `k` 77× (`kar` 77) | - |
 | `x` v `x s` | 4, 272,1° | + značka za | `o` 59× (`os` 59); `a` 22× (`as` 22); `l` 15× (`ls` 15) | - |
 | `x` v `oteeody x` | 4, 272,1° | slovo před + | - | 18× (`oteeody` 17, `o{tee|ete|eet}ody` 1) |
 
 **Stálost u značek** (nejčastější jiný znak v každém kontextu, kde kniha něco píše):
 
 - `v`: 10 kontextů, nejčastěji `o` 5× (`o` 5, `d` 2, `q` 1, `l` 1, `r` 1); soused v řadě 1×, dvojice značek 7×
-- `x`: 4 kontextů, nejčastěji `e` 1× (`e` 1, `y` 1, `d` 1, `o` 1); soused v řadě 0×, dvojice značek 0×
-- `‹170›`: 2 kontextů, nejčastěji `y` 1× (`y` 1, `e` 1); soused v řadě 0×, dvojice značek 1×
-- `‹171›`: 2 kontextů, nejčastěji `y` 1× (`y` 1, `d` 1); soused v řadě 1×, dvojice značek 0×
+- `x`: 4 kontextů, nejčastěji `e` 1× (`e` 1, `ar` 1, `d` 1, `o` 1); soused v řadě 0×, dvojice značek 0×
+- `‹170›`: 2 kontextů, nejčastěji `aiin` 1× (`aiin` 1, `e` 1); soused v řadě 0×, dvojice značek 1×
+- `‹171›`: 2 kontextů, nejčastěji `aiin` 1× (`aiin` 1, `d` 1); soused v řadě 0×, dvojice značek 0×
 - `‹172›`: 2 kontextů, nejčastěji `o` 1× (`o` 1, `y` 1); soused v řadě 1×, dvojice značek 0×
+
+„Nic“ po značkách: `v` 5 z 11; `x` 2 z 6; `‹170›` 0 z 2; `‹171›` 0 z 2; `‹172›` 2 z 2 (`x` kniha píše, jen zřídka: 0× samo, ve slovech víc).
+
+**„Nic“ jako nejčastější výsledek:** u značek `v`, `x`, ‹169› až ‹172› kniha na jejich místě nejčastěji nepíše nic v 9 kontextech z 23 (39 %); u obyčejných značek kola (těch, které kniha píše) ve stejných kontextech v 17 z 79 (22 %); Fisher p = 0,106. Výsledky u značek: `nic` 9, `d` 4, `o` 3, `e` 2, `aiin` 2, `l` 1, `r` 1, `ar` 1; u obyčejných značek: `nic` 17, `o` 15, `d` 11, `aiin` 9, `y` 6, `k` 6, `r` 4, `ar` 3.
 
 ### 1b. Slova kola, která kniha nepíše (každý znak), a `d`/`r` před vysokým znakem
 
@@ -61,52 +65,52 @@ Pro každé místo na kole, kde stojí tvar, který kniha nepíše: slova knihy 
 | `rkedam` | 1, 43,8° | ano | `r[k]edam` | - | - |
 | `ofol` | 1, 61,8° | ano | `[o]fol` | `l` 1× (`lfol` 1); `q` 1× (`qfol` 1) | 3× (`fol` 3) |
 | `ofol` | 1, 61,8° | ano | `o[f]ol` | `t` 106× (`otol` 106); `k` 101× (`okol` 101); `l` 22× (`olol` 22) | - |
-| `ofol` | 1, 61,8° | ano | `of[o]l` | `a` 7× (`ofal` 7) | - |
 | `ofol` | 1, 61,8° | ano | `ofo[l]` | `r` 1× (`ofor` 1) | - |
-| `ddal` | 1, 78,2° | ne | `[d]dal` | `o` 35× (`odal` 35); `y` 3× (`ydal` 3); `l` 2× (`ldal` 2) | 398× (`dal` 398) |
-| `ddal` | 1, 78,2° | ne | `d[d]al` | `t` 1× (`dtal` 1) | 398× (`dal` 398) |
-| `ddal` | 1, 78,2° | ne | `dd[a]l` | - | 1× (`ddl` 1) |
-| `ddal` | 1, 78,2° | ne | `dda[l]` | `r` 1× (`ddar` 1) | - |
+| `ddal` | 1, 78,2° | ne | `[d]dal` | `o` 35× (`odal` 35); `al` 5× (`aldal` 5); `y` 3× (`ydal` 3) | 398× (`dal` 398) |
+| `ddal` | 1, 78,2° | ne | `d[d]al` | `ar` 4× (`daral` 4); `ain` 2× (`dainal` 2); `t` 1× (`dtal` 1) | 398× (`dal` 398) |
+| `ddal` | 1, 78,2° | ne | `dd[al]` | `y` 4× (`ddy` 4); `l` 1× (`ddl` 1); `ar` 1× (`ddar` 1) | 1× (`dd` 1) |
 | `d{e[s|r|d]e}dy` | 1, 123,0° | ne | `[d]seedy` | `e` 50× (`{e[s|r|d]e}edy` 50); `y` 1× (`yseedy` 1); `k` 1× | 11× (`{e[s|r|d]e}dy` 7, `seedy` 4) |
 | `d{e[s|r|d]e}dy` | 1, 123,0° | ne | `d[s]eedy` | `e` 63× (`{e[s|r|d]e}edy` 50, `deeedy` 13) | 19× (`deedy` 11, `{e[s|r|d]e}dy` 7) |
 | `d{e[s|r|d]e}dy` | 1, 123,0° | ne | `dsee[d]y` | `e` 1× | 1× |
 | `dkals` | 1, 133,3° | ne | `[d]kals` (d/r před vysokým) | - | - |
 | `dkals` | 1, 133,3° | ne | `d[k]als` | - | 9× (`dals` 9) |
 | `karody` | 1, 182,7° | ano | `[k]arody` | - | 12× (`arody` 12) |
-| `karody` | 1, 182,7° | ano | `ka[r]ody` | - | 1× (`kaody` 1) |
-| `daram` | 1, 211,6° | ne | `d[a]ram` | - | 1× (`dram` 1) |
-| `daram` | 1, 211,6° | ne | `da[r]am` | `d` 1× (`dadam` 1) | - |
-| `daram` | 1, 211,6° | ne | `dara[m]` | `l` 4× (`daral` 4) | - |
+| `karody` | 1, 182,7° | ano | `k[ar]ody` | `e` 24× (`keody` 24); `a` 1× (`kaody` 1) | 10× (`kody` 10) |
+| `daram` | 1, 211,6° | ne | `d[ar]am` | `r` 1× (`dram` 1) | 125× (`dam` 125) |
+| `daram` | 1, 211,6° | ne | `dar[am]` | `y` 28× (`dary` 28); `al` 4× (`daral` 4); `d` 1× (`dard` 1) | 434× (`dar` 434) |
 | `{e[s|r|d]e}keal` | 1, 258,7° | ano | `[s]eekeal` | `e` 2× (`ee{kee|eke|eek}al` 1, `eeekeal` 1) | - |
 | `{e[s|r|d]e}keal` | 1, 258,7° | ano | `see[k]eal` | - | 2× (`{e[s|r|d]e}eal` 2) |
-| `{e[s|r|d]e}keal` | 1, 258,7° | ano | `seeke[a]l` | - | - |
-| `{e[s|r|d]e}keal` | 1, 258,7° | ano | `seekea[l]` | - | - |
+| `{e[s|r|d]e}keal` | 1, 258,7° | ano | `seeke[al]` | `y` 1× (`seekey` 1) | - |
 | `{e[s|r|d]e}er` | 1, 289,0° | ano | `[s]eeer` | - | 3× (`eeer` 3) |
-| `{e[s|r|d]e}er` | 1, 289,0° | ano | `see[e]r` | `o` 17× (`{e[s|r|d]e}or` 13, `seeor` 4); `a` 7× (`{e[s|r|d]e}ar` 5, `seear` 2) | - |
+| `{e[s|r|d]e}er` | 1, 289,0° | ano | `see[e]r` | `o` 17× (`{e[s|r|d]e}or` 13, `seeor` 4) | - |
 | `{e[s|r|d]e}er` | 1, 289,0° | ano | `seee[r]` | `y` 38× (`{e[s|r|d]e}ey` 34, `seeey` 4); `o` 8× (`{e[s|r|d]e}eo` 7, `seeeo` 1); `e` 5× (`{e[s|r|d]e}ee` 5) | 14× (`{e[s|r|d]e}e` 10, `seee` 4) |
 | `dkedar` | 3, 49,0° | ano | `[d]kedar` (d/r před vysokým) | `o` 7× (`okedar` 7); `l` 1× (`lkedar` 1); `y` 1× (`ykedar` 1) | 3× (`kedar` 3) |
 | `dkedar` | 3, 49,0° | ano | `d[k]edar` | `e` 4× (`deedar` 3, `{e[s|r|d]e}dar` 1) | - |
-| `dkedar` | 3, 49,0° | ano | `dkeda[r]` | `m` 1× (`dkedam` 1) | - |
-| `aros` | 3, 77,5° | ano | `a[r]os` | `l` 1× (`alos` 1) | - |
+| `dkedar` | 3, 49,0° | ano | `dked[ar]` | `y` 2× (`dkedy` 2); `am` 1× (`dkedam` 1) | - |
+| `aros` | 3, 77,5° | ano | `[ar]os` | `s` 8× (`sos` 8); `l` 5× (`los` 5); `q` 4× (`qos` 4) | 59× (`os` 59) |
 | `aros` | 3, 77,5° | ano | `ar[o]s` | - | 1× (`ars` 1) |
 | `aros` | 3, 77,5° | ano | `aro[s]` | `l` 6× (`arol` 6); `d` 1× (`arod` 1) | 5× (`aro` 5) |
 | `deeodal` | 3, 154,3° | ano | `[d]eeodal` | `e` 11× (`eeeodal` 11); `p` 2× (`peeodal` 1); `q` 1× (`qeeodal` 1) | - |
 | `deeodal` | 3, 154,3° | ano | `dee[o]dal` | `e` 2× (`{e[s|r|d]e}edal` 1, `deeedal` 1) | 2× (`deedal` 1) |
 | `deeodal` | 3, 154,3° | ano | `deeo[d]al` | `k` 1× | - |
-| `deeodal` | 3, 154,3° | ano | `deeoda[l]` | - | - |
+| `deeodal` | 3, 154,3° | ano | `deeod[al]` | `y` 7× (`{e[s|r|d]e}ody` 6, `deeody` 1); `aiin` 4× (`{e[s|r|d]e}odaiin` 3, `deeodaiin` 1) | 4× (`deeod` 2, `{e[s|r|d]e}od` 2) |
 | `daro` | 3, 280,2° | ano | `[d]aro` | `o` 1× (`oaro` 1); `s` 1× (`saro` 1) | 5× (`aro` 5) |
-| `daro` | 3, 280,2° | ano | `da[r]o` | `i` 1× (`daio` 1); `l` 1× (`dalo` 1); `m` 1× (`damo` 1) | - |
-| `daro` | 3, 280,2° | ano | `dar[o]` | `y` 28× (`dary` 28); `d` 1× (`dard` 1) | 434× (`dar` 434) |
+| `daro` | 3, 280,2° | ano | `d[ar]o` | `al` 1× (`dalo` 1); `am` 1× (`damo` 1) | 35× (`do` 35) |
+| `daro` | 3, 280,2° | ano | `dar[o]` | `y` 28× (`dary` 28); `al` 4× (`daral` 4); `d` 1× (`dard` 1) | 434× (`dar` 434) |
 | `teodar` | 4, 175,2° | ne | `[t]eodar` | `e` 16× (`eeodar` 16) | 1× (`eodar` 1) |
 | `teodar` | 4, 175,2° | ne | `te[o]dar` | `e` 2× (`teedar` 2) | - |
+| `teodar` | 4, 175,2° | ne | `teod[ar]` | `y` 11× (`teody` 11) | - |
 | `otodal` | 4, 202,7° | ne | `ot[o]dal` | `e` 5× (`otedal` 5) | - |
 | `otodal` | 4, 202,7° | ne | `oto[d]al` | `l` 1× (`otolal` 1) | - |
+| `otodal` | 4, 202,7° | ne | `otod[al]` | `y` 28× (`otody` 28) | 2× (`otod` 2) |
 
 **Stálost a řada: slova, která kniha nepíše, proti nule (obyčejné znaky slov kola, která kniha píše):**
 
-- slova, která kniha nepíše: 35 míst se záměnou; stálost 14 z 31 (znaky s aspoň dvěma místy berou nejčastější záměnu svého znaku); soused v řadě 3 z 35 (9 %), dvojice značek 15 (43 %). `d` → `o`, `t`, `e`, `e`, `o`, `e`, `k`, `o`, `l`; `e` → `o`; `f` → `e`, `t`; `k` → `e`; `l` → `r`, `r`; `m` → `l`; `o` → `e`, `e`, `l`, `a`, `e`, `y`, `e`, `e`; `r` → `o`, `d`, `y`, `m`, `l`, `i`; `s` → `m`, `e`, `e`, `l`; `t` → `e`
-- nula: slova kola, která kniha píše: 126 míst se záměnou; stálost 85 z 124 (znaky s aspoň dvěma místy berou nejčastější záměnu svého znaku); soused v řadě 3 z 126 (2 %), dvojice značek 30 (24 %). `a` → `o`, `o`, `o`, `o`, `o`, `o`, `y`, `o`, `o`, `o`, `o`; `d` → `o`, `k`, `s`, `l`, `k`, `e`, `k`, `s`, `s`, `s`; `e` → `o`, `o`, `o`, `o`, `o`, `d`, `o`, `d`, `o`, `d`, `o`, `o`, `o`, `o`, `o`, `o`, `o`; `f` → `k`; `i` → `r`, `r`, `r`, `r`, `r`, `r`; `k` → `t`, `t`, `t`, `t`, `t`, `t`, `t`, `e`, `e`, `d`; `l` → `r`, `r`, `r`, `r`, `o`, `r`, `r`, `r`; `n` → `r`, `r`, `r`, `r`, `r`, `r`; `o` → `y`, `a`, `e`, `e`, `y`, `y`, `y`, `e`, `y`, `y`, `e`, `y`, `y`, `y`, `a`, `a`, `y`, `y`, `e`; `p` → `r`, `k`; `q` → `l`; `r` → `m`, `n`, `l`, `l`, `m`, `l`; `s` → `d`, `y`, `l`, `r`, `d`, `d`, `e`, `y`, `e`; `t` → `k`, `k`, `k`, `k`, `d`, `e`, `k`, `k`; `y` → `s`, `o`, `o`, `o`, `o`, `o`, `d`, `o`, `o`, `d`, `e`, `l`
-- Fisherův test (slova, která kniha nepíše, proti nule, oboustranně): stálost p = 0,021; soused v řadě p = 0,117; dvojice značek p = 0,034
+- slova, která kniha nepíše: 39 míst se záměnou; stálost 18 z 34 (znaky s aspoň dvěma místy berou nejčastější záměnu svého znaku); soused v řadě 2 z 39 (5 %), dvojice značek 12 (31 %). `al` → `y`, `y`, `y`, `y`; `am` → `y`; `ar` → `e`, `r`, `y`, `s`, `al`, `y`; `d` → `o`, `ar`, `e`, `e`, `o`, `e`, `k`, `o`, `l`; `e` → `o`; `f` → `e`, `t`; `k` → `e`; `l` → `r`; `o` → `e`, `e`, `l`, `e`, `y`, `e`, `e`; `r` → `o`, `y`; `s` → `m`, `e`, `e`, `l`; `t` → `e`
+- nula: slova kola, která kniha píše: 107 míst se záměnou; stálost 58 z 103 (znaky s aspoň dvěma místy berou nejčastější záměnu svého znaku); soused v řadě 2 z 107 (2 %), dvojice značek 20 (19 %). `aiin` → `al`, `ar`, `y`, `y`, `y`; `aiir` → `aiin`; `al` → `ar`, `aiin`, `aiin`, `aiin`, `aiin`, `ar`; `ar` → `aiin`, `ain`, `y`, `aiin`; `d` → `o`, `k`, `s`, `l`, `k`, `e`, `k`, `s`, `s`, `s`; `e` → `o`, `o`, `al`, `al`, `o`, `d`, `o`, `d`, `al`, `d`, `o`, `o`, `o`, `o`, `o`, `o`, `o`; `f` → `k`; `k` → `t`, `t`, `t`, `t`, `t`, `t`, `t`, `e`, `e`, `d`; `l` → `o`, `r`; `o` → `y`, `a`, `e`, `e`, `y`, `y`, `y`, `e`, `y`, `y`, `e`, `y`, `y`, `y`, `y`, `y`, `e`; `p` → `r`, `k`; `q` → `l`; `r` → `l`; `s` → `d`, `y`, `l`, `r`, `d`, `d`, `e`, `y`, `e`; `t` → `k`, `k`, `k`, `k`, `d`, `e`, `k`, `k`; `y` → `s`, `o`, `o`, `aiin`, `o`, `al`, `d`, `o`, `o`, `d`, `ar`, `al`, `l`
+- Fisherův test (slova, která kniha nepíše, proti nule, oboustranně): stálost p = 0,843; soused v řadě p = 0,290; dvojice značek p = 0,174
+
+- **S „nic“ jako jednou z náhrad:** slova, která kniha nepíše: stálost 23 z 41, „nic“ vyhrává 16 z 45 (36 %); nula: stálost 73 z 120, „nic“ 48 z 124 (39 %); Fisher stálost p = 0,713, „nic“ p = 0,858.
 
 ## 2. Kolo jako tabulka švu (prstence 1 a 3, obě strany, oba směry)
 
@@ -200,6 +204,27 @@ N1 = všechny položky prstence rozdané znovu mezi všechna místa (skupiny se 
 
 **I90 na skutečném kole:** 12 z 14 (podíl 0,86); N3 dá stejně nebo víc sedících skupin v 0,004 losů, stejný nebo vyšší podíl v 0,000; průměr N3 6,2 sedících, podíl 0,43.
 
+**Dvojice značek po směru jako švy, při liftu ≥ 1,5 a ≥ 2,0** (míst značka > značka po směru; z ≥ 3, ≥ 20 výskytů):
+
+- 1, 332°: `vs` `ar` — `-s` → `ar` 2,56× (z 5,6, 28 z čekaných 11) [seam]
+- 1, 351°: `o` `d` — `-o` → `d` 2,20× (z 8,4, 251 z čekaných 114) [seam]
+- 1, 9°: `l` `m` — `-l` → `m` nan× (z nan, 0 z čekaných 0) [unknown]
+- 1, 37°: `f` `o` — `-f` → `o` 0,00× (z -1,7, 0 z čekaných 2) [unknown]
+- 1, 96°: `s` `y` — `-s` → `y` 1,87× (z 3,9, 42 z čekaných 22) [seam]
+- 1, 159°: `a` `r` — `-a` → `r` 3,64× (z 3,9, 3 z čekaných 1) [unknown]
+- 1, 196°: `v` `r` — `-v` → `r` - [unknown]
+- 1, 248°: `d` `o` — `-d` → `o` 0,96× (z -0,9, 95 z čekaných 100) [ordinary]
+- 1, 251°: `o` `l` — `-o` → `l` 2,97× (z 13,7, 132 z čekaných 44) [seam]
+- 1, 282°: `o` `k` — `-o` → `k` 2,20× (z 5,7, 92 z čekaných 42) [seam]
+- 3, 356°: `o` `d` — `-o` → `d` 2,20× (z 8,4, 251 z čekaných 114) [seam]
+- 3, 22°: `l` `o` — `-l` → `o` 0,79× (z -5,3, 491 z čekaných 624) [ordinary]
+- 3, 91°: `s` `y` — `-s` → `y` 1,87× (z 3,9, 42 z čekaných 22) [seam]
+
+- lift ≥ 1,5: 7,0 z 9,0 (podíl 0,78); N1 průměr 0,23, ≥ kolo v 0,002; N2 průměr 0,23, ≥ kolo v 0,001 (1000 losů)
+- lift ≥ 2,0: 5,0 z 9,0 (podíl 0,56); N1 průměr 0,17, ≥ kolo v 0,007; N2 průměr 0,16, ≥ kolo v 0,008 (1000 losů)
+
+Citlivost na čtení `saiin`: kolo čtu jako RemoteFox (`saiin` jedno slovo, 8. 10.); ZL tam má nejistou mezeru `s,aiin`, a s ní by kolo neslo navíc nejsilnější šev tabulky `-s` → `aiin` (7,5×) po směru jako značka > slovo, tedy 11 švů z 34 místo 10.
+
 **Ruka 1 (napsala kolo):** I90 12 z 13; N3 průměrný podíl 0,46, stejný nebo vyšší v 0,000 losů.
 
 ## S háčkem `r`/`s` (rs_hook)
@@ -208,21 +233,25 @@ N1 = všechny položky prstence rozdané znovu mezi všechna místa (skupiny se 
 
 - `v`: 10 kontextů, nejčastěji `o` 5× (`o` 5, `d` 2, `q` 1, `l` 1, `r` 1); soused v řadě 1×, dvojice značek 7×
 
-- `x`: 4 kontextů, nejčastěji `e` 1× (`e` 1, `y` 1, `d` 1, `o` 1); soused v řadě 0×, dvojice značek 0×
+- `x`: 4 kontextů, nejčastěji `e` 1× (`e` 1, `ar` 1, `d` 1, `o` 1); soused v řadě 0×, dvojice značek 0×
 
-- `‹170›`: 2 kontextů, nejčastěji `y` 1× (`y` 1, `e` 1); soused v řadě 0×, dvojice značek 1×
+- `‹170›`: 2 kontextů, nejčastěji `aiin` 1× (`aiin` 1, `e` 1); soused v řadě 0×, dvojice značek 1×
 
-- `‹171›`: 2 kontextů, nejčastěji `y` 1× (`y` 1, `d` 1); soused v řadě 1×, dvojice značek 0×
+- `‹171›`: 2 kontextů, nejčastěji `aiin` 1× (`aiin` 1, `d` 1); soused v řadě 0×, dvojice značek 0×
 
 - `‹172›`: 2 kontextů, nejčastěji `o` 1× (`o` 1, `y` 1); soused v řadě 1×, dvojice značek 0×
 
+**„Nic“ jako nejčastější výsledek:** u značek `v`, `x`, ‹169› až ‹172› kniha na jejich místě nejčastěji nepíše nic v 9 kontextech z 23 (39 %); u obyčejných značek kola (těch, které kniha píše) ve stejných kontextech v 20 z 96 (21 %); Fisher p = 0,102. Výsledky u značek: `nic` 9, `d` 4, `o` 3, `e` 2, `aiin` 2, `l` 1, `r` 1, `ar` 1; u obyčejných značek: `nic` 20, `o` 20, `d` 16, `aiin` 9, `y` 6, `r` 6, `k` 6, `ar` 4.
+
 **Stálost a řada: slova, která kniha nepíše, proti nule (obyčejné znaky slov kola, která kniha píše):**
 
-- slova, která kniha nepíše: 35 míst se záměnou; stálost 14 z 31 (znaky s aspoň dvěma místy berou nejčastější záměnu svého znaku); soused v řadě 3 z 35 (9 %), dvojice značek 14 (40 %). `a` → `l`; `d` → `o`, `t`, `e`, `e`, `o`, `e`, `k`, `o`, `l`; `f` → `e`, `t`; `k` → `e`; `l` → `r`, `r`; `m` → `l`; `o` → `e`, `e`, `l`, `a`, `e`, `y`, `e`, `e`; `r` → `o`, `d`, `m`, `l`, `i`; `s` → `q`, `m`, `e`, `e`, `l`; `t` → `e`
+- slova, která kniha nepíše: 38 míst se záměnou; stálost 17 z 33 (znaky s aspoň dvěma místy berou nejčastější záměnu svého znaku); soused v řadě 2 z 38 (5 %), dvojice značek 10 (26 %). `al` → `y`, `y`, `y`, `y`; `am` → `y`; `ar` → `e`, `r`, `y`, `d`, `al`, `y`; `d` → `o`, `ar`, `e`, `e`, `o`, `e`, `k`, `o`, `l`; `f` → `e`, `t`; `k` → `e`; `l` → `r`; `o` → `e`, `e`, `l`, `e`, `y`, `e`, `e`; `r` → `o`; `s` → `q`, `m`, `e`, `e`, `l`; `t` → `e`
 
-- nula: slova kola, která kniha píše: 131 míst se záměnou; stálost 88 z 129 (znaky s aspoň dvěma místy berou nejčastější záměnu svého znaku); soused v řadě 6 z 131 (5 %), dvojice značek 29 (22 %). `a` → `o`, `o`, `o`, `o`, `o`, `o`, `y`, `o`, `o`, `o`, `o`; `d` → `o`, `k`, `r`, `l`, `k`, `e`, `k`, `r`, `k`, `l`; `e` → `o`, `o`, `o`, `o`, `o`, `d`, `o`, `d`, `o`, `o`, `o`, `d`, `o`, `o`, `o`, `o`, `o`, `o`, `o`; `f` → `k`; `i` → `n`, `r`, `r`, `r`, `r`, `r`, `r`; `k` → `t`, `t`, `t`, `t`, `t`, `t`, `t`, `e`, `e`, `d`; `l` → `r`, `r`, `r`, `r`, `o`, `r`, `r`, `r`; `n` → `r`, `r`, `r`, `r`, `r`, `r`; `o` → `y`, `a`, `e`, `e`, `y`, `y`, `y`, `e`, `y`, `y`, `e`, `y`, `y`, `y`, `a`, `a`, `y`, `y`, `e`; `p` → `r`, `k`; `q` → `l`; `r` → `m`, `n`, `l`, `y`, `l`, `m`, `l`; `s` → `d`, `y`, `d`, `l`, `d`, `e`, `d`, `e`, `y`, `e`; `t` → `k`, `k`, `k`, `k`, `d`, `e`, `k`, `k`; `y` → `f`, `o`, `o`, `o`, `o`, `o`, `d`, `o`, `o`, `d`, `e`, `l`
+- nula: slova kola, která kniha píše: 112 míst se záměnou; stálost 63 z 109 (znaky s aspoň dvěma místy berou nejčastější záměnu svého znaku); soused v řadě 5 z 112 (4 %), dvojice značek 18 (16 %). `aiin` → `al`, `ar`, `y`, `y`, `y`; `aiir` → `aiin`; `al` → `ar`, `aiin`, `aiin`, `aiin`, `aiin`, `ar`; `ar` → `aiin`, `ain`, `y`, `aiin`; `d` → `o`, `k`, `r`, `l`, `k`, `e`, `k`, `r`, `k`, `l`; `e` → `o`, `o`, `al`, `al`, `o`, `d`, `o`, `d`, `o`, `o`, `al`, `d`, `o`, `o`, `o`, `o`, `o`, `o`, `o`; `f` → `k`; `k` → `t`, `t`, `t`, `t`, `t`, `t`, `t`, `e`, `e`, `d`; `l` → `o`, `r`; `o` → `y`, `a`, `e`, `e`, `y`, `y`, `y`, `e`, `y`, `y`, `e`, `y`, `y`, `y`, `y`, `y`, `y`, `e`; `p` → `r`, `k`; `q` → `l`; `r` → `y`, `l`; `s` → `d`, `y`, `d`, `l`, `d`, `e`, `d`, `e`, `y`, `e`; `t` → `k`, `k`, `k`, `k`, `d`, `e`, `k`, `k`; `y` → `ar`, `o`, `o`, `aiin`, `o`, `al`, `d`, `o`, `o`, `d`, `ar`, `al`, `l`
 
-- Fisherův test (slova, která kniha nepíše, proti nule, oboustranně): stálost p = 0,022; soused v řadě p = 0,400; dvojice značek p = 0,049
+- Fisherův test (slova, která kniha nepíše, proti nule, oboustranně): stálost p = 0,553; soused v řadě p = 1,000; dvojice značek p = 0,227
+
+- **S „nic“ jako jednou z náhrad:** slova, která kniha nepíše: stálost 22 z 38, „nic“ vyhrává 14 z 42 (33 %); nula: stálost 78 z 127, „nic“ 53 z 130 (41 %); Fisher stálost p = 0,709, „nic“ p = 0,468.
 
 **Místa kola podle druhu a třídy dvojice v tabulce** (váha čtení; podíl švů ze známých):
 
@@ -263,6 +292,27 @@ N1 = všechny položky prstence rozdané znovu mezi všechna místa (skupiny se 
 **Kontrola (zasazené kolo: za každou skupinu značek slovo téhož prstence, které tam podle tabulky sedí):** I90 sedí 17 z 17 (podíl 1,00); N3 dá stejný nebo vyšší podíl v 0,000 losů.
 
 **I90 na skutečném kole:** 13 z 15 (podíl 0,87); N3 dá stejně nebo víc sedících skupin v 0,007 losů, stejný nebo vyšší podíl v 0,002; průměr N3 7,9 sedících, podíl 0,54.
+
+**Dvojice značek po směru jako švy, při liftu ≥ 1,5 a ≥ 2,0** (míst značka > značka po směru; z ≥ 3, ≥ 20 výskytů):
+
+- 1, 332°: `v{s|r}` `ar` — `-s` → `ar` 2,01× (z 6,7, 44 z čekaných 22) [seam] (váha 0,50); `-r` → `ar` 2,01× (z 6,7, 44 z čekaných 22) [seam] (váha 0,50)
+- 1, 351°: `o` `d` — `-o` → `d` 2,20× (z 8,4, 251 z čekaných 114) [seam]
+- 1, 9°: `l` `m` — `-l` → `m` nan× (z nan, 0 z čekaných 0) [unknown]
+- 1, 37°: `f` `o` — `-f` → `o` 0,00× (z -1,7, 0 z čekaných 2) [unknown]
+- 1, 96°: `{s|r}` `y` — `-s` → `y` 1,51× (z 4,6, 68 z čekaných 45) [seam] (váha 0,50); `-r` → `y` 1,51× (z 4,6, 68 z čekaných 45) [seam] (váha 0,50)
+- 1, 159°: `a` `{r|s}` — `-a` → `r` 3,12× (z 3,8, 3 z čekaných 1) [unknown] (váha 0,50); `-a` → `s` 3,12× (z 3,8, 3 z čekaných 1) [unknown] (váha 0,50)
+- 1, 196°: `v` `{r|s}` — `-v` → `r` - [unknown] (váha 0,50); `-v` → `s` - [unknown] (váha 0,50)
+- 1, 248°: `d` `o` — `-d` → `o` 0,96× (z -0,9, 95 z čekaných 100) [ordinary]
+- 1, 251°: `o` `l` — `-o` → `l` 2,97× (z 13,7, 132 z čekaných 44) [seam]
+- 1, 282°: `o` `k` — `-o` → `k` 2,20× (z 5,7, 92 z čekaných 42) [seam]
+- 3, 356°: `o` `d` — `-o` → `d` 2,20× (z 8,4, 251 z čekaných 114) [seam]
+- 3, 22°: `l` `o` — `-l` → `o` 0,79× (z -5,3, 491 z čekaných 624) [ordinary]
+- 3, 91°: `{s|r}` `y` — `-s` → `y` 1,51× (z 4,6, 68 z čekaných 45) [seam] (váha 0,50); `-r` → `y` 1,51× (z 4,6, 68 z čekaných 45) [seam] (váha 0,50)
+
+- lift ≥ 1,5: 7,0 z 9,0 (podíl 0,78); N1 průměr 0,27, ≥ kolo v 0,003; N2 průměr 0,27, ≥ kolo v 0,005 (1000 losů)
+- lift ≥ 2,0: 5,0 z 9,0 (podíl 0,56); N1 průměr 0,20, ≥ kolo v 0,014; N2 průměr 0,20, ≥ kolo v 0,021 (1000 losů)
+
+Citlivost na čtení `saiin`: kolo čtu jako RemoteFox (`saiin` jedno slovo, 8. 10.); ZL tam má nejistou mezeru `s,aiin`, a s ní by kolo neslo navíc nejsilnější šev tabulky `-s` → `aiin` (7,5×) po směru jako značka > slovo, tedy 11 švů z 34 místo 10.
 
 **Ruka 1 (napsala kolo):** I90 10 z 12; N3 průměrný podíl 0,57, stejný nebo vyšší v 0,017 losů.
 

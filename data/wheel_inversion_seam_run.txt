@@ -13,7 +13,7 @@ Q1 book: 38732 tokens, 14262 glyph strings (all loci but f57v)
      ring 1  332.4  vs     položka       [vs]: other glyph `o` 59× (`os` 59); `a` 22× (`as` 22); `l` 15× (`ls` 15) | nothing -
      ring 1  332.4  vs     skupina       [vs ar]: other glyph `o` 5× (`osar` 5); `y` 4× (`ysar` 4); `s` 1× (`ssar` 1) | nothing 124× (`sar` 124)
      ring 1  332.4  vs     slovo před +  [soeos vs]: other glyph - | nothing -
-     ring 1  195.5  v      skupina       [v r]: other glyph `o` 592× (`or` 592); `a` 579× (`ar` 579); `l` 11× (`lr` 11) | nothing -
+     ring 1  195.5  v      skupina       [v r]: other glyph `o` 592× (`or` 592); `l` 11× (`lr` 11); `d` 1× (`dr` 1) | nothing -
      ring 1  195.5  v      slovo před +  [karody v]: other glyph - | nothing -
      ring 3  146.8  x      + slovo za    [x deeodal]: other glyph `e` 1× | nothing -
      ring 3  146.8  x      slovo před +  [eeety x]: other glyph - | nothing 23× (`eeety` 23)
@@ -29,21 +29,25 @@ Q1 book: 38732 tokens, 14262 glyph strings (all loci but f57v)
      ring 3  292.4  v      slovo před +  [daro v]: other glyph `l` 2× (`darol` 2); `d` 1× (`darod` 1) | nothing -
      ring 4  305.2  v      značka před + [o v]: other glyph `r` 592× (`or` 592); `t` 89× (`ot` 89); `k` 59× (`ok` 59) | nothing -
      ring 4  305.2  v      + značka za   [v l]: other glyph `d` 30× (`dl` 30); `k` 2× (`kl` 2); `o` 2× (`ol` 2) | nothing -
-     ring 4  359.6  ‹170›  značka před + [d ‹170›]: other glyph `y` 471× (`dy` 471); `o` 35× (`do` 35); `l` 30× (`dl` 30) | nothing -
+     ring 4  359.6  ‹170›  značka před + [d ‹170›]: other glyph `aiin` 902× (`daiin` 902); `y` 471× (`dy` 471); `ar` 434× (`dar` 434) | nothing -
      ring 4  359.6  ‹170›  + značka za   [‹170› e]: other glyph `e` 151× (`ee` 151); `l` 1× (`le` 1); `q` 1× (`qe` 1) | nothing -
-     ring 4   52.4  x      značka před + [k x]: other glyph `y` 75× (`ky` 75); `o` 3× (`ko` 3); `l` 2× (`kl` 2) | nothing -
+     ring 4   52.4  x      značka před + [k x]: other glyph `ar` 77× (`kar` 77); `aiin` 76× (`kaiin` 76); `y` 75× (`ky` 75) | nothing -
      ring 4   52.4  x      + značka za   [x l]: other glyph `d` 30× (`dl` 30); `k` 2× (`kl` 2); `o` 2× (`ol` 2) | nothing -
-     ring 4   74.3  ‹171›  značka před + [r ‹171›]: other glyph `y` 14× (`ry` 14) | nothing -
-     ring 4   74.3  ‹171›  + slovo za    [‹171› ar]: other glyph `d` 434× (`dar` 434); `s` 124× (`sar` 124); `k` 77× (`kar` 77) | nothing 579× (`ar` 579)
+     ring 4   74.3  ‹171›  značka před + [r ‹171›]: other glyph `aiin` 71× (`raiin` 71); `ain` 33× (`rain` 33); `ar` 28× (`rar` 28) | nothing -
+     ring 4   74.3  ‹171›  + slovo za    [‹171› ar]: other glyph `d` 434× (`dar` 434); `s` 124× (`sar` 124); `k` 77× (`kar` 77) | nothing -
      ring 4  272.1  x      + značka za   [x s]: other glyph `o` 59× (`os` 59); `a` 22× (`as` 22); `l` 15× (`ls` 15) | nothing -
      ring 4  272.1  x      slovo před +  [oteeody x]: other glyph - | nothing 18× (`oteeody` 17, `o{tee|ete|eet}ody` 1)
 
   -- steadiness of the signs: the top other glyph in each context (with >= 0.5 tokens)
      v: 10 contexts, modal o 5; all {'o': 5, 'd': 2, 'q': 1, 'l': 1, 'r': 1}; row neighbour 1, mark partner 7
-     x: 4 contexts, modal e 1; all {'e': 1, 'y': 1, 'd': 1, 'o': 1}; row neighbour 0, mark partner 0
-     ‹170›: 2 contexts, modal y 1; all {'y': 1, 'e': 1}; row neighbour 0, mark partner 1
-     ‹171›: 2 contexts, modal y 1; all {'y': 1, 'd': 1}; row neighbour 1, mark partner 0
+     x: 4 contexts, modal e 1; all {'e': 1, 'ar': 1, 'd': 1, 'o': 1}; row neighbour 0, mark partner 0
+     ‹170›: 2 contexts, modal aiin 1; all {'aiin': 1, 'e': 1}; row neighbour 0, mark partner 1
+     ‹171›: 2 contexts, modal aiin 1; all {'aiin': 1, 'd': 1}; row neighbour 0, mark partner 0
      ‹172›: 2 contexts, modal o 1; all {'o': 1, 'y': 1}; row neighbour 1, mark partner 0
+
+  -- 'nothing' as the commonest outcome: signs (v, x, 169 to 172) 9 of 23 contexts; ordinary marks of the wheel in the same contexts 17 of 79; Fisher p = 0.106
+     signs' outcomes {'nic': 9, 'o': 3, 'e': 2, 'd': 4, 'l': 1, 'r': 1, 'aiin': 2, 'ar': 1}; ordinary marks' {'nic': 17, 'o': 15, 'd': 11, 'aiin': 9, 'y': 6, 'k': 6, 'r': 4, 'ar': 3}
+     'nothing' by sign: `v` 5 z 11; `x` 2 z 6; `‹170›` 0 z 2; `‹171›` 0 z 2; `‹172›` 2 z 2
 
   -- words of rings 1, 3, 4 the book does not write; every glyph
      ring 1  323.5  soeos      in book     0  glyph 1 s: other - | nothing 1× (`oeos` 1)
@@ -68,16 +72,14 @@ Q1 book: 38732 tokens, 14262 glyph strings (all loci but f57v)
      ring 1   43.8  rkedam     in book     0  glyph 2 k: other - | nothing -
      ring 1   43.8  rkedam     in book     0  glyph 3 e: other - | nothing -
      ring 1   43.8  rkedam     in book     0  glyph 4 d: other - | nothing -
-     ring 1   43.8  rkedam     in book     0  glyph 5 a: other - | nothing -
-     ring 1   43.8  rkedam     in book     0  glyph 6 m: other - | nothing -
+     ring 1   43.8  rkedam     in book     0  glyph 5 am: other - | nothing -
      ring 1   61.8  ofol       in book     0  glyph 1 o: other `l` 1× (`lfol` 1); `q` 1× (`qfol` 1) | nothing 3× (`fol` 3)
      ring 1   61.8  ofol       in book     0  glyph 2 f: other `t` 106× (`otol` 106); `k` 101× (`okol` 101); `l` 22× (`olol` 22) | nothing -
-     ring 1   61.8  ofol       in book     0  glyph 3 o: other `a` 7× (`ofal` 7) | nothing -
+     ring 1   61.8  ofol       in book     0  glyph 3 o: other - | nothing -
      ring 1   61.8  ofol       in book     0  glyph 4 l: other `r` 1× (`ofor` 1) | nothing -
-     ring 1   78.2  ddal       in book     0  glyph 1 d: other `o` 35× (`odal` 35); `y` 3× (`ydal` 3); `l` 2× (`ldal` 2) | nothing 398× (`dal` 398)
-     ring 1   78.2  ddal       in book     0  glyph 2 d: other `t` 1× (`dtal` 1) | nothing 398× (`dal` 398)
-     ring 1   78.2  ddal       in book     0  glyph 3 a: other - | nothing 1× (`ddl` 1)
-     ring 1   78.2  ddal       in book     0  glyph 4 l: other `r` 1× (`ddar` 1) | nothing -
+     ring 1   78.2  ddal       in book     0  glyph 1 d: other `o` 35× (`odal` 35); `al` 5× (`aldal` 5); `y` 3× (`ydal` 3) | nothing 398× (`dal` 398)
+     ring 1   78.2  ddal       in book     0  glyph 2 d: other `ar` 4× (`daral` 4); `ain` 2× (`dainal` 2); `t` 1× (`dtal` 1) | nothing 398× (`dal` 398)
+     ring 1   78.2  ddal       in book     0  glyph 3 al: other `y` 4× (`ddy` 4); `l` 1× (`ddl` 1); `ar` 1× (`ddar` 1) | nothing 1× (`dd` 1)
      ring 1  123.0  d{e[s|r|d]e}dy in book     0  glyph 1 d: other `e` 50× (`{e[s|r|d]e}edy` 50); `y` 1× (`yseedy` 1); `k` 1× | nothing 11× (`{e[s|r|d]e}dy` 7, `seedy` 4)
      ring 1  123.0  d{e[s|r|d]e}dy in book     0  glyph 2 s: other `e` 63× (`{e[s|r|d]e}edy` 50, `deeedy` 13) | nothing 19× (`deedy` 11, `{e[s|r|d]e}dy` 7)
      ring 1  123.0  d{e[s|r|d]e}dy in book     0  glyph 3 e: other - | nothing -
@@ -86,27 +88,22 @@ Q1 book: 38732 tokens, 14262 glyph strings (all loci but f57v)
      ring 1  123.0  d{e[s|r|d]e}dy in book     0  glyph 6 y: other - | nothing -
      ring 1  133.3  dkals      in book     0  glyph 1 d (d/r před vysokým): other - | nothing -
      ring 1  133.3  dkals      in book     0  glyph 2 k: other - | nothing 9× (`dals` 9)
-     ring 1  133.3  dkals      in book     0  glyph 3 a: other - | nothing -
-     ring 1  133.3  dkals      in book     0  glyph 4 l: other - | nothing -
-     ring 1  133.3  dkals      in book     0  glyph 5 s: other - | nothing -
+     ring 1  133.3  dkals      in book     0  glyph 3 al: other - | nothing -
+     ring 1  133.3  dkals      in book     0  glyph 4 s: other - | nothing -
      ring 1  182.7  karody     in book     0  glyph 1 k: other - | nothing 12× (`arody` 12)
-     ring 1  182.7  karody     in book     0  glyph 2 a: other - | nothing -
-     ring 1  182.7  karody     in book     0  glyph 3 r: other - | nothing 1× (`kaody` 1)
-     ring 1  182.7  karody     in book     0  glyph 4 o: other - | nothing -
-     ring 1  182.7  karody     in book     0  glyph 5 d: other - | nothing -
-     ring 1  182.7  karody     in book     0  glyph 6 y: other - | nothing -
+     ring 1  182.7  karody     in book     0  glyph 2 ar: other `e` 24× (`keody` 24); `a` 1× (`kaody` 1) | nothing 10× (`kody` 10)
+     ring 1  182.7  karody     in book     0  glyph 3 o: other - | nothing -
+     ring 1  182.7  karody     in book     0  glyph 4 d: other - | nothing -
+     ring 1  182.7  karody     in book     0  glyph 5 y: other - | nothing -
      ring 1  211.6  daram      in book     0  glyph 1 d: other - | nothing -
-     ring 1  211.6  daram      in book     0  glyph 2 a: other - | nothing 1× (`dram` 1)
-     ring 1  211.6  daram      in book     0  glyph 3 r: other `d` 1× (`dadam` 1) | nothing -
-     ring 1  211.6  daram      in book     0  glyph 4 a: other - | nothing -
-     ring 1  211.6  daram      in book     0  glyph 5 m: other `l` 4× (`daral` 4) | nothing -
+     ring 1  211.6  daram      in book     0  glyph 2 ar: other `r` 1× (`dram` 1) | nothing 125× (`dam` 125)
+     ring 1  211.6  daram      in book     0  glyph 3 am: other `y` 28× (`dary` 28); `al` 4× (`daral` 4); `d` 1× (`dard` 1) | nothing 434× (`dar` 434)
      ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 1 s: other `e` 2× (`ee{kee|eke|eek}al` 1, `eeekeal` 1) | nothing -
      ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 2 e: other - | nothing -
      ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 3 e: other - | nothing -
      ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 4 k: other - | nothing 2× (`{e[s|r|d]e}eal` 2)
      ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 5 e: other - | nothing -
-     ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 6 a: other - | nothing -
-     ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 7 l: other - | nothing -
+     ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 6 al: other `y` 1× (`seekey` 1) | nothing -
      ring 1  269.9  dydas      in book     0  glyph 1 d: other - | nothing -
      ring 1  269.9  dydas      in book     0  glyph 2 y: other - | nothing -
      ring 1  269.9  dydas      in book     0  glyph 3 d: other - | nothing -
@@ -115,50 +112,45 @@ Q1 book: 38732 tokens, 14262 glyph strings (all loci but f57v)
      ring 1  289.0  {e[s|r|d]e}er in book     0  glyph 1 s: other - | nothing 3× (`eeer` 3)
      ring 1  289.0  {e[s|r|d]e}er in book     0  glyph 2 e: other - | nothing -
      ring 1  289.0  {e[s|r|d]e}er in book     0  glyph 3 e: other - | nothing -
-     ring 1  289.0  {e[s|r|d]e}er in book     0  glyph 4 e: other `o` 17× (`{e[s|r|d]e}or` 13, `seeor` 4); `a` 7× (`{e[s|r|d]e}ar` 5, `seear` 2) | nothing -
+     ring 1  289.0  {e[s|r|d]e}er in book     0  glyph 4 e: other `o` 17× (`{e[s|r|d]e}or` 13, `seeor` 4) | nothing -
      ring 1  289.0  {e[s|r|d]e}er in book     0  glyph 5 r: other `y` 38× (`{e[s|r|d]e}ey` 34, `seeey` 4); `o` 8× (`{e[s|r|d]e}eo` 7, `seeeo` 1); `e` 5× (`{e[s|r|d]e}ee` 5) | nothing 14× (`{e[s|r|d]e}e` 10, `seee` 4)
      ring 3   49.0  dkedar     in book     0  glyph 1 d (d/r před vysokým): other `o` 7× (`okedar` 7); `l` 1× (`lkedar` 1); `y` 1× (`ykedar` 1) | nothing 3× (`kedar` 3)
      ring 3   49.0  dkedar     in book     0  glyph 2 k: other `e` 4× (`deedar` 3, `{e[s|r|d]e}dar` 1) | nothing -
      ring 3   49.0  dkedar     in book     0  glyph 3 e: other - | nothing -
      ring 3   49.0  dkedar     in book     0  glyph 4 d: other - | nothing -
-     ring 3   49.0  dkedar     in book     0  glyph 5 a: other - | nothing -
-     ring 3   49.0  dkedar     in book     0  glyph 6 r: other `m` 1× (`dkedam` 1) | nothing -
-     ring 3   77.5  aros       in book     0  glyph 1 a: other - | nothing -
-     ring 3   77.5  aros       in book     0  glyph 2 r: other `l` 1× (`alos` 1) | nothing -
-     ring 3   77.5  aros       in book     0  glyph 3 o: other - | nothing 1× (`ars` 1)
-     ring 3   77.5  aros       in book     0  glyph 4 s: other `l` 6× (`arol` 6); `d` 1× (`arod` 1) | nothing 5× (`aro` 5)
+     ring 3   49.0  dkedar     in book     0  glyph 5 ar: other `y` 2× (`dkedy` 2); `am` 1× (`dkedam` 1) | nothing -
+     ring 3   77.5  aros       in book     0  glyph 1 ar: other `s` 8× (`sos` 8); `l` 5× (`los` 5); `q` 4× (`qos` 4) | nothing 59× (`os` 59)
+     ring 3   77.5  aros       in book     0  glyph 2 o: other - | nothing 1× (`ars` 1)
+     ring 3   77.5  aros       in book     0  glyph 3 s: other `l` 6× (`arol` 6); `d` 1× (`arod` 1) | nothing 5× (`aro` 5)
      ring 3  154.3  deeodal    in book     0  glyph 1 d: other `e` 11× (`eeeodal` 11); `p` 2× (`peeodal` 1); `q` 1× (`qeeodal` 1) | nothing -
      ring 3  154.3  deeodal    in book     0  glyph 2 e: other - | nothing -
      ring 3  154.3  deeodal    in book     0  glyph 3 e: other - | nothing -
      ring 3  154.3  deeodal    in book     0  glyph 4 o: other `e` 2× (`{e[s|r|d]e}edal` 1, `deeedal` 1) | nothing 2× (`deedal` 1)
      ring 3  154.3  deeodal    in book     0  glyph 5 d: other `k` 1× | nothing -
-     ring 3  154.3  deeodal    in book     0  glyph 6 a: other - | nothing -
-     ring 3  154.3  deeodal    in book     0  glyph 7 l: other - | nothing -
+     ring 3  154.3  deeodal    in book     0  glyph 6 al: other `y` 7× (`{e[s|r|d]e}ody` 6, `deeody` 1); `aiin` 4× (`{e[s|r|d]e}odaiin` 3, `deeodaiin` 1) | nothing 4× (`deeod` 2, `{e[s|r|d]e}od` 2)
      ring 3  280.2  daro       in book     0  glyph 1 d: other `o` 1× (`oaro` 1); `s` 1× (`saro` 1) | nothing 5× (`aro` 5)
-     ring 3  280.2  daro       in book     0  glyph 2 a: other - | nothing -
-     ring 3  280.2  daro       in book     0  glyph 3 r: other `i` 1× (`daio` 1); `l` 1× (`dalo` 1); `m` 1× (`damo` 1) | nothing -
-     ring 3  280.2  daro       in book     0  glyph 4 o: other `y` 28× (`dary` 28); `d` 1× (`dard` 1) | nothing 434× (`dar` 434)
+     ring 3  280.2  daro       in book     0  glyph 2 ar: other `al` 1× (`dalo` 1); `am` 1× (`damo` 1) | nothing 35× (`do` 35)
+     ring 3  280.2  daro       in book     0  glyph 3 o: other `y` 28× (`dary` 28); `al` 4× (`daral` 4); `d` 1× (`dard` 1) | nothing 434× (`dar` 434)
      ring 4  175.2  teodar     in book     0  glyph 1 t: other `e` 16× (`eeodar` 16) | nothing 1× (`eodar` 1)
      ring 4  175.2  teodar     in book     0  glyph 2 e: other - | nothing -
      ring 4  175.2  teodar     in book     0  glyph 3 o: other `e` 2× (`teedar` 2) | nothing -
      ring 4  175.2  teodar     in book     0  glyph 4 d: other - | nothing -
-     ring 4  175.2  teodar     in book     0  glyph 5 a: other - | nothing -
-     ring 4  175.2  teodar     in book     0  glyph 6 r: other - | nothing -
+     ring 4  175.2  teodar     in book     0  glyph 5 ar: other `y` 11× (`teody` 11) | nothing -
      ring 4  202.7  otodal     in book     0  glyph 1 o: other - | nothing -
      ring 4  202.7  otodal     in book     0  glyph 2 t: other - | nothing -
      ring 4  202.7  otodal     in book     0  glyph 3 o: other `e` 5× (`otedal` 5) | nothing -
      ring 4  202.7  otodal     in book     0  glyph 4 d: other `l` 1× (`otolal` 1) | nothing -
-     ring 4  202.7  otodal     in book     0  glyph 5 a: other - | nothing -
-     ring 4  202.7  otodal     in book     0  glyph 6 l: other - | nothing -
+     ring 4  202.7  otodal     in book     0  glyph 5 al: other `y` 28× (`otody` 28) | nothing 2× (`otod` 2)
 
   -- steadiness and the row: words the book does not write against the null (ordinary glyphs of the wheel words the book writes)
-     slova, která kniha nepíše: 35 places with a replacement; steadiness (glyphs with >= 2 places) 14 of 31 take their glyph's modal replacement; row neighbour 3 of 35 (9%), mark partner 15 (43%)
-        d>o,t,e,e,o,e,k,o,l  e>o  f>e,t  k>e  l>r,r  m>l  o>e,e,l,a,e,y,e,e  r>o,d,y,m,l,i  s>m,e,e,l  t>e
-     nula: slova kola, která kniha píše: 126 places with a replacement; steadiness (glyphs with >= 2 places) 85 of 124 take their glyph's modal replacement; row neighbour 3 of 126 (2%), mark partner 30 (24%)
-        a>o,o,o,o,o,o,y,o,o,o,o  d>o,k,s,l,k,e,k,s,s,s  e>o,o,o,o,o,d,o,d,o,d,o,o,o,o,o,o,o  f>k  i>r,r,r,r,r,r  k>t,t,t,t,t,t,t,e,e,d  l>r,r,r,r,o,r,r,r  n>r,r,r,r,r,r  o>y,a,e,e,y,y,y,e,y,y,e,y,y,y,a,a,y,y,e  p>r,k  q>l  r>m,n,l,l,m,l  s>d,y,l,r,d,d,e,y,e  t>k,k,k,k,d,e,k,k  y>s,o,o,o,o,o,d,o,o,d,e,l
-     Fisher, words the book does not write against the null, stálost: ((14, 17), (85, 39)), p = 0.021
-     Fisher, words the book does not write against the null, soused v řadě: ((3, 32), (3, 123)), p = 0.117
-     Fisher, words the book does not write against the null, dvojice značek: ((15, 20), (30, 96)), p = 0.034
+     slova, která kniha nepíše: 39 places with a replacement; steadiness (glyphs with >= 2 places) 18 of 34 take their glyph's modal replacement; row neighbour 2 of 39 (5%), mark partner 12 (31%)
+        d>o,ar,e,e,o,e,k,o,l  e>o  f>e,t  k>e  l>r  o>e,e,l,e,y,e,e  r>o,y  s>m,e,e,l  t>e  al>y,y,y,y  ar>e,r,y,s,al,y  am>y
+     nula: slova kola, která kniha píše: 107 places with a replacement; steadiness (glyphs with >= 2 places) 58 of 103 take their glyph's modal replacement; row neighbour 2 of 107 (2%), mark partner 20 (19%)
+        d>o,k,s,l,k,e,k,s,s,s  e>o,o,al,al,o,d,o,d,al,d,o,o,o,o,o,o,o  f>k  k>t,t,t,t,t,t,t,e,e,d  l>o,r  o>y,a,e,e,y,y,y,e,y,y,e,y,y,y,y,y,e  p>r,k  q>l  r>l  s>d,y,l,r,d,d,e,y,e  t>k,k,k,k,d,e,k,k  y>s,o,o,aiin,o,al,d,o,o,d,ar,al,l  al>ar,aiin,aiin,aiin,aiin,ar  ar>aiin,ain,y,aiin  aiin>al,ar,y,y,y  aiir>aiin
+     Fisher, words the book does not write against the null, stálost: ((18, 16), (58, 45)), p = 0.843
+     Fisher, words the book does not write against the null, soused v řadě: ((2, 37), (2, 105)), p = 0.290
+     Fisher, words the book does not write against the null, dvojice značek: ((12, 27), (20, 87)), p = 0.174
+     with 'nothing' as a replacement: words the book does not write steadiness 23 of 41, 'nothing' wins 16 of 45; null 73 of 120, 'nothing' 48 of 124; Fisher steadiness p = 0.713, 'nothing' p = 0.858
 
 === Q2: the wheel as a seam table (paragraphs, bucket, hands 1 to 3, 28394 pairs)
   seams of the table (lift >= 1.5, z >= 3.0, >= 20 observed, row >= 150): 34
@@ -234,26 +226,43 @@ Q1 book: 38732 tokens, 14262 glyph strings (all loci but f57v)
      rate      real   0.857 | N1 20: mean  0.456 (0.250 to 0.688) tail 0.00; 1000: mean  0.409 tail 0.000 | N2 20: mean  0.409 (0.214 to 0.667) tail 0.00; 1000: mean  0.434 tail 0.000 | N3 20: mean  0.433 (0.143 to 0.714) tail 0.00; 1000: mean  0.430 tail 0.000
   control (planted: each run's word after it swapped for a fitting word of the ring): I90 fits 17 of 17 (rate 1.00); N3 rate >= planted in 0.000
   real wheel I90: 12 of 14 (rate 0.86); N3 fits >= real in 0.004, rate >= real in 0.000
+
+  -- pairs of marks with the clock (mark > mark inside a run) as seams at lift >= 1.5 and >= 2.0
+     ring 1  332.4  vs ar: -s>ar 2.56× (z 5.6, 28 of exp. 11) seam w 1.00
+     ring 1  351.2  o d: -o>d 2.20× (z 8.4, 251 of exp. 114) seam w 1.00
+     ring 1    9.4  l m: -l>m nan× (z nan, 0 of exp. 0) unknown w 1.00
+     ring 1   37.0  f o: -f>o 0.00× (z -1.7, 0 of exp. 2) unknown w 1.00
+     ring 1   96.2  s y: -s>y 1.87× (z 3.9, 42 of exp. 22) seam w 1.00
+     ring 1  158.6  a r: -a>r 3.64× (z 3.9, 3 of exp. 1) unknown w 1.00
+     ring 1  195.5  v r: -v>r - unknown w 1.00
+     ring 1  248.2  d o: -d>o 0.96× (z -0.9, 95 of exp. 100) ordinary w 1.00
+     ring 1  251.3  o l: -o>l 2.97× (z 13.7, 132 of exp. 44) seam w 1.00
+     ring 1  281.6  o k: -o>k 2.20× (z 5.7, 92 of exp. 42) seam w 1.00
+     ring 3  355.6  o d: -o>d 2.20× (z 8.4, 251 of exp. 114) seam w 1.00
+     ring 3   21.7  l o: -l>o 0.79× (z -5.3, 491 of exp. 624) ordinary w 1.00
+     ring 3   90.8  s y: -s>y 1.87× (z 3.9, 42 of exp. 22) seam w 1.00
+     lift >= 1.5: 7.0 of 9.0 (share 0.78); N1 mean 0.23 tail 0.002; N2 mean 0.23 tail 0.001
+     lift >= 2.0: 5.0 of 9.0 (share 0.56); N1 mean 0.17 tail 0.007; N2 mean 0.16 tail 0.008
   hand 1: I90 12 of 13 (rate 0.92); N3 rate mean 0.46, >= real in 0.000
 
 
 ################################ rs_hook True ################################
-Q1 book: 38732 tokens, 17630 glyph strings (all loci but f57v)
+Q1 book: 38732 tokens, 17690 glyph strings (all loci but f57v)
 
 === Q1: inversion of substitutions
   row of seventeen as glyphs: o l d r v x k m f ‹169› v t r ‹170› ‹171› y e ‹172› ...; neighbour pairs 20; pairs inside runs of marks 34
 
   -- signs the book does not write (v, x, 169 to 172), in their contexts on the ring
      ring 1  308.2  v      + slovo za    [v {s|r}aly]: other glyph - | nothing 4× (`{s|r}aly` 2, `{r|s}aly` 2)
-     ring 1  308.2  v      slovo před +  [{s|r}aiin v]: other glyph `o` 0×; `y` 0× | nothing 126× (`{s|r}aiin` 91, `{r|s}aiin` 36)
-     ring 1  332.4  v{s|r} položka       [v{s|r}]: other glyph `o` 326× (`o{r|s}` 296, `o{s|r}` 30); `a` 300× (`ar` 290, `a{s|r}` 11); `l` 13× (`l{s|r}` 8, `l{r|s}` 6) | nothing -
-     ring 1  332.4  v{s|r} skupina       [v{s|r} ar]: other glyph `o` 2× (`o{s|r}ar` 2); `y` 2× (`y{s|r}ar` 2) | nothing 77× (`{s|r}ar` 62, `{r|s}ar` 14)
+     ring 1  308.2  v      slovo před +  [{s|r}aiin v]: other glyph `o` 0×; `y` 0×; `al` 0× | nothing 126× (`{s|r}aiin` 91, `{r|s}aiin` 36)
+     ring 1  332.4  v{s|r} položka       [v{s|r}]: other glyph `o` 326× (`o{r|s}` 296, `o{s|r}` 30); `l` 13× (`l{s|r}` 8, `l{r|s}` 6); `a` 11× (`a{s|r}` 11) | nothing -
+     ring 1  332.4  v{s|r} skupina       [v{s|r} ar]: other glyph `o` 2× (`o{s|r}ar` 2); `y` 2× (`y{s|r}ar` 2); `al` 1× | nothing 76× (`{s|r}ar` 62, `{r|s}ar` 14)
      ring 1  332.4  v{s|r} slovo před +  [{s|r}oeo{s|r} v{s|r}]: other glyph - | nothing -
-     ring 1  195.5  v      skupina       [v {r|s}]: other glyph `o` 326× (`o{r|s}` 296, `o{s|r}` 30); `a` 300× (`ar` 290, `a{s|r}` 11); `l` 13× (`l{s|r}` 8, `l{r|s}` 6) | nothing -
+     ring 1  195.5  v      skupina       [v {r|s}]: other glyph `o` 326× (`o{r|s}` 296, `o{s|r}` 30); `l` 13× (`l{s|r}` 8, `l{r|s}` 6); `a` 11× (`a{s|r}` 11) | nothing -
      ring 1  195.5  v      slovo před +  [karody v]: other glyph - | nothing -
      ring 3  146.8  x      + slovo za    [x deeodal]: other glyph `e` 1× | nothing -
      ring 3  146.8  x      slovo před +  [eeety x]: other glyph - | nothing 23× (`eeety` 23)
-     ring 3  173.2  vo     (v) položka       [vo]: other glyph `d` 18× (`do` 18); `l` 14× (`lo` 14); `k` 2× (`ko` 2) | nothing -
+     ring 3  173.2  vo     (v) položka       [vo]: other glyph `d` 18× (`do` 18); `l` 14× (`lo` 14); `ar` 2× (`aro` 2) | nothing -
      ring 3  173.2  vo     (‹169›) položka       [vo]: other glyph - | nothing -
      ring 3  173.2  vo     (v) + slovo za    [vo teeo{r|s}]: other glyph `q` 4× (`qoteeo{r|s}` 3) | nothing 10× (`oteeo{r|s}` 6, `oteeo{s|r}` 4)
      ring 3  173.2  vo     (‹169›) + slovo za    [vo teeo{r|s}]: other glyph - | nothing -
@@ -265,21 +274,25 @@ Q1 book: 38732 tokens, 17630 glyph strings (all loci but f57v)
      ring 3  292.4  v      slovo před +  [daro v]: other glyph `l` 2× (`darol` 2); `d` 1× (`darod` 1) | nothing -
      ring 4  305.2  v      značka před + [o v]: other glyph `r` 326× (`o{r|s}` 296, `o{s|r}` 30); `s` 326× (`o{r|s}` 296, `o{s|r}` 30); `t` 89× (`ot` 89) | nothing -
      ring 4  305.2  v      + značka za   [v l]: other glyph `d` 30× (`dl` 30); `k` 2× (`kl` 2); `o` 2× (`ol` 2) | nothing -
-     ring 4  359.6  ‹170›  značka před + [d ‹170›]: other glyph `y` 471× (`dy` 471); `o` 35× (`do` 35); `l` 30× (`dl` 30) | nothing -
+     ring 4  359.6  ‹170›  značka před + [d ‹170›]: other glyph `aiin` 902× (`daiin` 902); `y` 471× (`dy` 471); `ar` 434× (`dar` 434) | nothing -
      ring 4  359.6  ‹170›  + značka za   [‹170› e]: other glyph `e` 151× (`ee` 151); `l` 1× (`le` 1); `q` 1× (`qe` 1) | nothing -
-     ring 4   52.4  x      značka před + [k x]: other glyph `y` 75× (`ky` 75); `o` 3× (`ko` 3); `l` 2× (`kl` 2) | nothing -
+     ring 4   52.4  x      značka před + [k x]: other glyph `ar` 77× (`kar` 77); `aiin` 76× (`kaiin` 76); `y` 75× (`ky` 75) | nothing -
      ring 4   52.4  x      + značka za   [x l]: other glyph `d` 30× (`dl` 30); `k` 2× (`kl` 2); `o` 2× (`ol` 2) | nothing -
-     ring 4   74.3  ‹171›  značka před + [{r|s} ‹171›]: other glyph `y` 35× (`{s|r}y` 28, `{r|s}y` 7); `o` 2× (`{s|r}o` 2); `a` 2× (`{s|r}a` 2) | nothing -
-     ring 4   74.3  ‹171›  + slovo za    [‹171› ar]: other glyph `d` 436× (`dar` 434, `da{s|r}` 2); `k` 78× (`kar` 77, `ka{s|r}` 1); `r` 77× (`{s|r}ar` 62, `{r|s}ar` 14) | nothing 590× (`ar` 579, `a{s|r}` 11)
-     ring 4  272.1  x      + značka za   [x {s|r}]: other glyph `o` 326× (`o{r|s}` 296, `o{s|r}` 30); `a` 300× (`ar` 290, `a{s|r}` 11); `l` 13× (`l{s|r}` 8, `l{r|s}` 6) | nothing -
+     ring 4   74.3  ‹171›  značka před + [{r|s} ‹171›]: other glyph `aiin` 126× (`{s|r}aiin` 91, `{r|s}aiin` 36); `ar` 76× (`{s|r}ar` 62, `{r|s}ar` 14); `ain` 52× (`{s|r}ain` 36, `{r|s}ain` 16) | nothing -
+     ring 4   74.3  ‹171›  + slovo za    [‹171› ar]: other glyph `d` 434× (`dar` 434); `k` 77× (`kar` 77); `r` 76× (`{s|r}ar` 62, `{r|s}ar` 14) | nothing -
+     ring 4  272.1  x      + značka za   [x {s|r}]: other glyph `o` 326× (`o{r|s}` 296, `o{s|r}` 30); `l` 13× (`l{s|r}` 8, `l{r|s}` 6); `a` 11× (`a{s|r}` 11) | nothing -
      ring 4  272.1  x      slovo před +  [oteeody x]: other glyph - | nothing 18× (`oteeody` 17, `o{tee|ete|eet}ody` 1)
 
   -- steadiness of the signs: the top other glyph in each context (with >= 0.5 tokens)
      v: 10 contexts, modal o 5; all {'o': 5, 'd': 2, 'q': 1, 'l': 1, 'r': 1}; row neighbour 1, mark partner 7
-     x: 4 contexts, modal e 1; all {'e': 1, 'y': 1, 'd': 1, 'o': 1}; row neighbour 0, mark partner 0
-     ‹170›: 2 contexts, modal y 1; all {'y': 1, 'e': 1}; row neighbour 0, mark partner 1
-     ‹171›: 2 contexts, modal y 1; all {'y': 1, 'd': 1}; row neighbour 1, mark partner 0
+     x: 4 contexts, modal e 1; all {'e': 1, 'ar': 1, 'd': 1, 'o': 1}; row neighbour 0, mark partner 0
+     ‹170›: 2 contexts, modal aiin 1; all {'aiin': 1, 'e': 1}; row neighbour 0, mark partner 1
+     ‹171›: 2 contexts, modal aiin 1; all {'aiin': 1, 'd': 1}; row neighbour 0, mark partner 0
      ‹172›: 2 contexts, modal o 1; all {'o': 1, 'y': 1}; row neighbour 1, mark partner 0
+
+  -- 'nothing' as the commonest outcome: signs (v, x, 169 to 172) 9 of 23 contexts; ordinary marks of the wheel in the same contexts 20 of 96; Fisher p = 0.102
+     signs' outcomes {'nic': 9, 'o': 3, 'e': 2, 'd': 4, 'l': 1, 'r': 1, 'aiin': 2, 'ar': 1}; ordinary marks' {'nic': 20, 'o': 20, 'd': 16, 'aiin': 9, 'y': 6, 'r': 6, 'k': 6, 'ar': 4}
+     'nothing' by sign: `v` 5 z 11; `x` 2 z 6; `‹170›` 0 z 2; `‹171›` 0 z 2; `‹172›` 2 z 2
 
   -- words of rings 1, 3, 4 the book does not write; every glyph
      ring 1  323.5  {s|r}oeo{s|r} in book     0  glyph 1 s: other `q` 1× (`qoeo{r|s}` 1) | nothing 1×
@@ -304,16 +317,14 @@ Q1 book: 38732 tokens, 17630 glyph strings (all loci but f57v)
      ring 1   43.8  {r|s}kedam in book     0  glyph 2 k: other - | nothing -
      ring 1   43.8  {r|s}kedam in book     0  glyph 3 e: other - | nothing -
      ring 1   43.8  {r|s}kedam in book     0  glyph 4 d: other - | nothing -
-     ring 1   43.8  {r|s}kedam in book     0  glyph 5 a: other - | nothing -
-     ring 1   43.8  {r|s}kedam in book     0  glyph 6 m: other - | nothing -
+     ring 1   43.8  {r|s}kedam in book     0  glyph 5 am: other - | nothing -
      ring 1   61.8  ofol       in book     0  glyph 1 o: other `l` 1× (`lfol` 1); `q` 1× (`qfol` 1) | nothing 3× (`fol` 3)
      ring 1   61.8  ofol       in book     0  glyph 2 f: other `t` 106× (`otol` 106); `k` 101× (`okol` 101); `l` 22× (`olol` 22) | nothing -
-     ring 1   61.8  ofol       in book     0  glyph 3 o: other `a` 7× (`ofal` 7) | nothing -
+     ring 1   61.8  ofol       in book     0  glyph 3 o: other - | nothing -
      ring 1   61.8  ofol       in book     0  glyph 4 l: other `r` 0×; `s` 0× | nothing -
-     ring 1   78.2  ddal       in book     0  glyph 1 d: other `o` 35× (`odal` 35); `y` 3× (`ydal` 3); `l` 2× (`ldal` 2) | nothing 398× (`dal` 398)
-     ring 1   78.2  ddal       in book     0  glyph 2 d: other `t` 1× (`dtal` 1) | nothing 398× (`dal` 398)
-     ring 1   78.2  ddal       in book     0  glyph 3 a: other - | nothing 1× (`ddl` 1)
-     ring 1   78.2  ddal       in book     0  glyph 4 l: other `r` 1× (`ddar` 1) | nothing -
+     ring 1   78.2  ddal       in book     0  glyph 1 d: other `o` 35× (`odal` 35); `al` 5× (`aldal` 5); `y` 3× (`ydal` 3) | nothing 398× (`dal` 398)
+     ring 1   78.2  ddal       in book     0  glyph 2 d: other `ar` 4× (`daral` 4); `ain` 2× (`dainal` 2); `t` 1× (`dtal` 1) | nothing 398× (`dal` 398)
+     ring 1   78.2  ddal       in book     0  glyph 3 al: other `y` 4× (`ddy` 4); `l` 1× (`ddl` 1); `ar` 1× (`ddar` 1) | nothing 1× (`dd` 1)
      ring 1  123.0  d{e[s|r|d]e}dy in book     0  glyph 1 d: other `e` 50× (`{e[s|r|d]e}edy` 50); `k` 1×; `t` 1× | nothing 9× (`{e[s|r|d]e}dy` 7, `{s|r}eedy` 2)
      ring 1  123.0  d{e[s|r|d]e}dy in book     0  glyph 2 s: other `e` 63× (`{e[s|r|d]e}edy` 50, `deeedy` 13) | nothing 19× (`deedy` 11, `{e[s|r|d]e}dy` 7)
      ring 1  123.0  d{e[s|r|d]e}dy in book     0  glyph 3 e: other - | nothing -
@@ -322,27 +333,22 @@ Q1 book: 38732 tokens, 17630 glyph strings (all loci but f57v)
      ring 1  123.0  d{e[s|r|d]e}dy in book     0  glyph 6 y: other - | nothing -
      ring 1  133.3  dkal{s|r}  in book     0  glyph 1 d (d/r před vysokým): other - | nothing -
      ring 1  133.3  dkal{s|r}  in book     0  glyph 2 k: other - | nothing 4× (`dal{s|r}` 4)
-     ring 1  133.3  dkal{s|r}  in book     0  glyph 3 a: other - | nothing -
-     ring 1  133.3  dkal{s|r}  in book     0  glyph 4 l: other - | nothing -
-     ring 1  133.3  dkal{s|r}  in book     0  glyph 5 s: other - | nothing -
+     ring 1  133.3  dkal{s|r}  in book     0  glyph 3 al: other - | nothing -
+     ring 1  133.3  dkal{s|r}  in book     0  glyph 4 s: other - | nothing -
      ring 1  182.7  karody     in book     0  glyph 1 k: other - | nothing 12× (`arody` 12)
-     ring 1  182.7  karody     in book     0  glyph 2 a: other - | nothing -
-     ring 1  182.7  karody     in book     0  glyph 3 r: other - | nothing 1× (`kaody` 1)
-     ring 1  182.7  karody     in book     0  glyph 4 o: other - | nothing -
-     ring 1  182.7  karody     in book     0  glyph 5 d: other - | nothing -
-     ring 1  182.7  karody     in book     0  glyph 6 y: other - | nothing -
+     ring 1  182.7  karody     in book     0  glyph 2 ar: other `e` 24× (`keody` 24); `a` 1× (`kaody` 1) | nothing 10× (`kody` 10)
+     ring 1  182.7  karody     in book     0  glyph 3 o: other - | nothing -
+     ring 1  182.7  karody     in book     0  glyph 4 d: other - | nothing -
+     ring 1  182.7  karody     in book     0  glyph 5 y: other - | nothing -
      ring 1  211.6  daram      in book     0  glyph 1 d: other - | nothing -
-     ring 1  211.6  daram      in book     0  glyph 2 a: other - | nothing 0×
-     ring 1  211.6  daram      in book     0  glyph 3 r: other `d` 1× (`dadam` 1) | nothing -
-     ring 1  211.6  daram      in book     0  glyph 4 a: other - | nothing -
-     ring 1  211.6  daram      in book     0  glyph 5 m: other `l` 4× (`daral` 4) | nothing -
+     ring 1  211.6  daram      in book     0  glyph 2 ar: other `r` 0×; `s` 0× | nothing 125× (`dam` 125)
+     ring 1  211.6  daram      in book     0  glyph 3 am: other `y` 28× (`dary` 28); `al` 4× (`daral` 4); `d` 1× (`dard` 1) | nothing 434× (`dar` 434)
      ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 1 s: other `e` 2× (`ee{kee|eke|eek}al` 1, `eeekeal` 1) | nothing -
      ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 2 e: other - | nothing -
      ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 3 e: other - | nothing -
      ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 4 k: other - | nothing 3× (`{e[s|r|d]e}eal` 2)
      ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 5 e: other - | nothing -
-     ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 6 a: other - | nothing -
-     ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 7 l: other - | nothing -
+     ring 1  258.7  {e[s|r|d]e}keal in book     0  glyph 6 al: other `y` 1× | nothing -
      ring 1  269.9  dyda{s|r}  in book     0  glyph 1 d: other - | nothing -
      ring 1  269.9  dyda{s|r}  in book     0  glyph 2 y: other - | nothing -
      ring 1  269.9  dyda{s|r}  in book     0  glyph 3 d: other - | nothing -
@@ -352,44 +358,39 @@ Q1 book: 38732 tokens, 17630 glyph strings (all loci but f57v)
      ring 3   49.0  dkedar     in book     0  glyph 2 k: other `e` 4× (`deedar` 3, `{e[s|r|d]e}dar` 1) | nothing -
      ring 3   49.0  dkedar     in book     0  glyph 3 e: other - | nothing -
      ring 3   49.0  dkedar     in book     0  glyph 4 d: other - | nothing -
-     ring 3   49.0  dkedar     in book     0  glyph 5 a: other - | nothing -
-     ring 3   49.0  dkedar     in book     0  glyph 6 r: other `m` 1× (`dkedam` 1) | nothing -
-     ring 3   77.5  aro{s|r}   in book     0  glyph 1 a: other `l` 0× | nothing 11× (`{r|s}o{r|s}` 6, `{s|r}o{r|s}` 2, `{s|r}o{s|r}` 2)
-     ring 3   77.5  aro{s|r}   in book     0  glyph 2 r: other `l` 4× (`alo{r|s}` 4); `d` 0× | nothing -
-     ring 3   77.5  aro{s|r}   in book     0  glyph 3 o: other - | nothing 1×
-     ring 3   77.5  aro{s|r}   in book     0  glyph 4 s: other `l` 6× (`arol` 6); `d` 1× (`arod` 1) | nothing 5× (`aro` 5)
+     ring 3   49.0  dkedar     in book     0  glyph 5 ar: other `y` 2× (`dkedy` 2); `am` 1× (`dkedam` 1) | nothing -
+     ring 3   77.5  aro{s|r}   in book     0  glyph 1 ar: other `d` 48× (`do{r|s}` 48); `l` 23× (`lo{r|s}` 20, `lo{s|r}` 2); `k` 18× (`ko{r|s}` 17, `ko{s|r}` 2) | nothing 326× (`o{r|s}` 296, `o{s|r}` 30)
+     ring 3   77.5  aro{s|r}   in book     0  glyph 2 o: other - | nothing 1×
+     ring 3   77.5  aro{s|r}   in book     0  glyph 3 s: other `l` 6× (`arol` 6); `d` 1× (`arod` 1) | nothing 5× (`aro` 5)
      ring 3  154.3  deeodal    in book     0  glyph 1 d: other `e` 11× (`eeeodal` 11); `p` 2× (`peeodal` 1); `q` 1× (`qeeodal` 1) | nothing -
      ring 3  154.3  deeodal    in book     0  glyph 2 e: other - | nothing -
      ring 3  154.3  deeodal    in book     0  glyph 3 e: other - | nothing -
      ring 3  154.3  deeodal    in book     0  glyph 4 o: other `e` 2× (`{e[s|r|d]e}edal` 1, `deeedal` 1) | nothing 2× (`deedal` 1)
      ring 3  154.3  deeodal    in book     0  glyph 5 d: other `k` 1× | nothing -
-     ring 3  154.3  deeodal    in book     0  glyph 6 a: other - | nothing -
-     ring 3  154.3  deeodal    in book     0  glyph 7 l: other - | nothing -
+     ring 3  154.3  deeodal    in book     0  glyph 6 al: other `y` 7× (`{e[s|r|d]e}ody` 6, `deeody` 1); `aiin` 4× (`{e[s|r|d]e}odaiin` 3, `deeodaiin` 1) | nothing 4× (`deeod` 2, `{e[s|r|d]e}od` 2)
      ring 3  280.2  daro       in book     0  glyph 1 d: other `o` 1× (`oaro` 1); `r` 0×; `s` 0× | nothing 5× (`aro` 5)
-     ring 3  280.2  daro       in book     0  glyph 2 a: other - | nothing -
-     ring 3  280.2  daro       in book     0  glyph 3 r: other `i` 1× (`daio` 1); `l` 1× (`dalo` 1); `m` 1× (`damo` 1) | nothing -
-     ring 3  280.2  daro       in book     0  glyph 4 o: other `y` 29× (`dary` 28, `da{s|r}y` 1); `d` 1× (`dard` 1) | nothing 436× (`dar` 434, `da{s|r}` 2)
+     ring 3  280.2  daro       in book     0  glyph 2 ar: other `al` 1× (`dalo` 1); `am` 1× (`damo` 1) | nothing 35× (`do` 35)
+     ring 3  280.2  daro       in book     0  glyph 3 o: other `y` 28× (`dary` 28); `al` 4× (`daral` 4); `d` 1× (`dard` 1) | nothing 434× (`dar` 434)
      ring 4  175.2  teodar     in book     0  glyph 1 t: other `e` 16× (`eeodar` 16) | nothing 1× (`eodar` 1)
      ring 4  175.2  teodar     in book     0  glyph 2 e: other - | nothing -
      ring 4  175.2  teodar     in book     0  glyph 3 o: other `e` 2× (`teedar` 2) | nothing -
      ring 4  175.2  teodar     in book     0  glyph 4 d: other - | nothing -
-     ring 4  175.2  teodar     in book     0  glyph 5 a: other - | nothing -
-     ring 4  175.2  teodar     in book     0  glyph 6 r: other - | nothing -
+     ring 4  175.2  teodar     in book     0  glyph 5 ar: other `y` 11× (`teody` 11) | nothing -
      ring 4  202.7  otodal     in book     0  glyph 1 o: other - | nothing -
      ring 4  202.7  otodal     in book     0  glyph 2 t: other - | nothing -
      ring 4  202.7  otodal     in book     0  glyph 3 o: other `e` 5× (`otedal` 5) | nothing -
      ring 4  202.7  otodal     in book     0  glyph 4 d: other `l` 1× (`otolal` 1) | nothing -
-     ring 4  202.7  otodal     in book     0  glyph 5 a: other - | nothing -
-     ring 4  202.7  otodal     in book     0  glyph 6 l: other - | nothing -
+     ring 4  202.7  otodal     in book     0  glyph 5 al: other `y` 28× (`otody` 28) | nothing 2× (`otod` 2)
 
   -- steadiness and the row: words the book does not write against the null (ordinary glyphs of the wheel words the book writes)
-     slova, která kniha nepíše: 35 places with a replacement; steadiness (glyphs with >= 2 places) 14 of 31 take their glyph's modal replacement; row neighbour 3 of 35 (9%), mark partner 14 (40%)
-        a>l  d>o,t,e,e,o,e,k,o,l  f>e,t  k>e  l>r,r  m>l  o>e,e,l,a,e,y,e,e  r>o,d,m,l,i  s>q,m,e,e,l  t>e
-     nula: slova kola, která kniha píše: 131 places with a replacement; steadiness (glyphs with >= 2 places) 88 of 129 take their glyph's modal replacement; row neighbour 6 of 131 (5%), mark partner 29 (22%)
-        a>o,o,o,o,o,o,y,o,o,o,o  d>o,k,r,l,k,e,k,r,k,l  e>o,o,o,o,o,d,o,d,o,o,o,d,o,o,o,o,o,o,o  f>k  i>n,r,r,r,r,r,r  k>t,t,t,t,t,t,t,e,e,d  l>r,r,r,r,o,r,r,r  n>r,r,r,r,r,r  o>y,a,e,e,y,y,y,e,y,y,e,y,y,y,a,a,y,y,e  p>r,k  q>l  r>m,n,l,y,l,m,l  s>d,y,d,l,d,e,d,e,y,e  t>k,k,k,k,d,e,k,k  y>f,o,o,o,o,o,d,o,o,d,e,l
-     Fisher, words the book does not write against the null, stálost: ((14, 17), (88, 41)), p = 0.022
-     Fisher, words the book does not write against the null, soused v řadě: ((3, 32), (6, 125)), p = 0.400
-     Fisher, words the book does not write against the null, dvojice značek: ((14, 21), (29, 102)), p = 0.049
+     slova, která kniha nepíše: 38 places with a replacement; steadiness (glyphs with >= 2 places) 17 of 33 take their glyph's modal replacement; row neighbour 2 of 38 (5%), mark partner 10 (26%)
+        d>o,ar,e,e,o,e,k,o,l  f>e,t  k>e  l>r  o>e,e,l,e,y,e,e  r>o  s>q,m,e,e,l  t>e  al>y,y,y,y  ar>e,r,y,d,al,y  am>y
+     nula: slova kola, která kniha píše: 112 places with a replacement; steadiness (glyphs with >= 2 places) 63 of 109 take their glyph's modal replacement; row neighbour 5 of 112 (4%), mark partner 18 (16%)
+        d>o,k,r,l,k,e,k,r,k,l  e>o,o,al,al,o,d,o,d,o,o,al,d,o,o,o,o,o,o,o  f>k  k>t,t,t,t,t,t,t,e,e,d  l>o,r  o>y,a,e,e,y,y,y,e,y,y,e,y,y,y,y,y,y,e  p>r,k  q>l  r>y,l  s>d,y,d,l,d,e,d,e,y,e  t>k,k,k,k,d,e,k,k  y>ar,o,o,aiin,o,al,d,o,o,d,ar,al,l  al>ar,aiin,aiin,aiin,aiin,ar  ar>aiin,ain,y,aiin  aiin>al,ar,y,y,y  aiir>aiin
+     Fisher, words the book does not write against the null, stálost: ((17, 16), (63, 46)), p = 0.553
+     Fisher, words the book does not write against the null, soused v řadě: ((2, 36), (5, 107)), p = 1.000
+     Fisher, words the book does not write against the null, dvojice značek: ((10, 28), (18, 94)), p = 0.227
+     with 'nothing' as a replacement: words the book does not write steadiness 22 of 38, 'nothing' wins 14 of 42; null 78 of 127, 'nothing' 53 of 130; Fisher steadiness p = 0.709, 'nothing' p = 0.468
 
 === Q2: the wheel as a seam table (paragraphs, bucket, hands 1 to 3, 28394 pairs)
   seams of the table (lift >= 1.5, z >= 3.0, >= 20 observed, row >= 150): 36
@@ -397,8 +398,8 @@ Q1 book: 38732 tokens, 17630 glyph strings (all loci but f57v)
   -- every seam of the table and where the wheel carries it (-> with the clock, <- against: a <- b is b's end before a's start)
      -air    > al     5.88× (z 6.0, 32 of exp. 5)                wheel  0.00  není
      -ar     > am     5.28× (z 8.6, 56 of exp. 11)               wheel  0.00  není
-     -s      > aiin   4.99× (z 20.0, 96 of exp. 19)              wheel  0.00  není
      -r      > aiin   4.99× (z 20.0, 96 of exp. 19)              wheel  0.00  není
+     -s      > aiin   4.99× (z 20.0, 96 of exp. 19)              wheel  0.00  není
      -e      > k      4.87× (z 10.4, 72 of exp. 15)              wheel  0.67  3: `{e[s|r|d]e}` → `kedar` 199° (0,67)
      -ar     > a      4.59× (z 5.8, 26 of exp. 6)                wheel  0.00  není
      -ar     > ain    4.39× (z 7.2, 39 of exp. 9)                wheel  0.00  není
@@ -408,15 +409,15 @@ Q1 book: 38732 tokens, 17630 glyph strings (all loci but f57v)
      -o      > l      2.97× (z 13.7, 132 of exp. 44)             wheel  3.00  1: `o` → `l` 251°; 3: `l` ← `o` 22°; 3: `o` → `lkeeol` 26°
      -e      > t      2.91× (z 5.3, 27 of exp. 9)                wheel  0.67  3: `teeo{r|s}` ← `{e[s|r|d]e}` 182° (0,67)
      -d      > ar     2.70× (z 6.0, 20 of exp. 7)                wheel  0.00  není
-     -o      > s      2.33× (z 9.0, 70 of exp. 30)               wheel  0.61  1: `o` → `{r|s}kedam` 40° (0,50); 3: `{e[s|r|d]e}e{s|r}` ← `o` 344° (0,11)
      -o      > r      2.33× (z 9.0, 70 of exp. 30)               wheel  0.61  1: `o` → `{r|s}kedam` 40° (0,50); 3: `{e[s|r|d]e}e{s|r}` ← `o` 344° (0,11)
+     -o      > s      2.33× (z 9.0, 70 of exp. 30)               wheel  0.61  1: `o` → `{r|s}kedam` 40° (0,50); 3: `{e[s|r|d]e}e{s|r}` ← `o` 344° (0,11)
      -d      > y      2.24× (z 4.8, 34 of exp. 15)               wheel  0.00  není
      -o      > d      2.20× (z 8.4, 251 of exp. 114)             wheel  5.11  1: `o` → `d` 351°; 1: `d` ← `o` 248°; 1: `dyda{s|r}` ← `o` 270°; 3: `{e[s|r|d]e}e{s|r}` ← `o` 344° (0,11); 3: `o` → `d` 356°; 3: `deeodal` ← `vo` 154°
      -o      > k      2.20× (z 5.7, 92 of exp. 42)               wheel  1.00  1: `o` → `k` 282°
      -l      > k      2.11× (z 10.8, 232 of exp. 110)            wheel  0.00  není
      -air    > y      2.08× (z 4.1, 29 of exp. 14)               wheel  0.00  není
-     -r      > ar     2.01× (z 6.7, 44 of exp. 22)               wheel  1.50  1: `v{s|r}` → `ar` 332° (0,50); 1: `ar` ← `okee{s|r}` 338° (0,50); 3: `aro{s|r}` ← `{s|r}` 78° (0,50)
      -s      > ar     2.01× (z 6.7, 44 of exp. 22)               wheel  1.50  1: `v{s|r}` → `ar` 332° (0,50); 1: `ar` ← `okee{s|r}` 338° (0,50); 3: `aro{s|r}` ← `{s|r}` 78° (0,50)
+     -r      > ar     2.01× (z 6.7, 44 of exp. 22)               wheel  1.50  1: `v{s|r}` → `ar` 332° (0,50); 1: `ar` ← `okee{s|r}` 338° (0,50); 3: `aro{s|r}` ← `{s|r}` 78° (0,50)
      -o      > ar     1.87× (z 5.0, 33 of exp. 18)               wheel  0.00  není
      -e      > d      1.85× (z 5.6, 74 of exp. 40)               wheel  0.00  není
      -y      > q      1.82× (z 37.2, 3258 of exp. 1794)          wheel  0.00  není
@@ -470,4 +471,21 @@ Q1 book: 38732 tokens, 17630 glyph strings (all loci but f57v)
      rate      real   0.867 | N1 20: mean  0.565 (0.417 to 0.812) tail 0.00; 1000: mean  0.532 tail 0.001 | N2 20: mean  0.500 (0.214 to 0.733) tail 0.00; 1000: mean  0.543 tail 0.004 | N3 20: mean  0.528 (0.357 to 0.714) tail 0.00; 1000: mean  0.544 tail 0.002
   control (planted: each run's word after it swapped for a fitting word of the ring): I90 fits 17 of 17 (rate 1.00); N3 rate >= planted in 0.000
   real wheel I90: 13 of 15 (rate 0.87); N3 fits >= real in 0.007, rate >= real in 0.002
+
+  -- pairs of marks with the clock (mark > mark inside a run) as seams at lift >= 1.5 and >= 2.0
+     ring 1  332.4  v{s|r} ar: -s>ar 2.01× (z 6.7, 44 of exp. 22) seam w 0.50; -r>ar 2.01× (z 6.7, 44 of exp. 22) seam w 0.50
+     ring 1  351.2  o d: -o>d 2.20× (z 8.4, 251 of exp. 114) seam w 1.00
+     ring 1    9.4  l m: -l>m nan× (z nan, 0 of exp. 0) unknown w 1.00
+     ring 1   37.0  f o: -f>o 0.00× (z -1.7, 0 of exp. 2) unknown w 1.00
+     ring 1   96.2  {s|r} y: -s>y 1.51× (z 4.6, 68 of exp. 45) seam w 0.50; -r>y 1.51× (z 4.6, 68 of exp. 45) seam w 0.50
+     ring 1  158.6  a {r|s}: -a>r 3.12× (z 3.8, 3 of exp. 1) unknown w 0.50; -a>s 3.12× (z 3.8, 3 of exp. 1) unknown w 0.50
+     ring 1  195.5  v {r|s}: -v>r - unknown w 0.50; -v>s - unknown w 0.50
+     ring 1  248.2  d o: -d>o 0.96× (z -0.9, 95 of exp. 100) ordinary w 1.00
+     ring 1  251.3  o l: -o>l 2.97× (z 13.7, 132 of exp. 44) seam w 1.00
+     ring 1  281.6  o k: -o>k 2.20× (z 5.7, 92 of exp. 42) seam w 1.00
+     ring 3  355.6  o d: -o>d 2.20× (z 8.4, 251 of exp. 114) seam w 1.00
+     ring 3   21.7  l o: -l>o 0.79× (z -5.3, 491 of exp. 624) ordinary w 1.00
+     ring 3   90.8  {s|r} y: -s>y 1.51× (z 4.6, 68 of exp. 45) seam w 0.50; -r>y 1.51× (z 4.6, 68 of exp. 45) seam w 0.50
+     lift >= 1.5: 7.0 of 9.0 (share 0.78); N1 mean 0.27 tail 0.003; N2 mean 0.27 tail 0.005
+     lift >= 2.0: 5.0 of 9.0 (share 0.56); N1 mean 0.20 tail 0.014; N2 mean 0.20 tail 0.021
   hand 1: I90 10 of 12 (rate 0.83); N3 rate mean 0.57, >= real in 0.017
