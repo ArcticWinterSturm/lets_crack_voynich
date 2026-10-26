@@ -1,0 +1,79 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL))
+CONTROL box.control 0.1: word_start_beaks
+registered 2026-10-26T22:30:41Z before any measurement; rule sha256 a067ef250c12ca67d28f2d6b8638e67f6956144ad8c1190183d84b048dcc150f
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "0721551c94252e6e88c9517f3ad567ff6891e7976c7e3a36c8e539f7596f9531",
+ "name": "word_start_beaks",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "(iii-a) above ring 1 by 0.2 to 0.5 bits per word (the windows hold ok, da,\n          qo, sa, so and drop ring 1's rare starts), but inside the random windows of ring 1 that hold `ok` (|z| < 2);\n          (iii-b) near (iii-a), `ot` added; U3 under ring 1.",
+  "show": [
+   "bits 1",
+   "bits U3",
+   "bits beaks 1",
+   "bits beaks 134",
+   "value",
+   "null mean",
+   "null sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "word_start_beaks.py",
+ "script sha256": "0186b6b04b6420fbb7eee3fa95fabbda4343c48230aaa594227f5cfde93f312f",
+ "seed": 2610
+}
+END REGISTRATION
+prediction (written before the run):
+  (iii-a) above ring 1 by 0.2 to 0.5 bits per word (the windows hold ok, da,
+            qo, sa, so and drop ring 1's rare starts), but inside the random windows of ring 1 that hold `ok` (|z| < 2);
+            (iii-b) near (iii-a), `ot` added; U3 under ring 1.
+changes of the tool after an earlier look (known before this run):
+  none
+beaks of ring 1 at 308.25, 332.35, 195.50 degrees; K 3 items after each on ring 1; arcs of 30.0 degrees after each over rings (1, 3, 4); smoothing alpha 0.5
+  beaks on ring 1 (9 items): saly soeos vs okees soefchees sos okeey daram qokar
+  beaks on rings 1, 3, 4 (10 items): saly(1) soeos(1) vs(1) otey(3) okees(1) shes(3) okeey(1) daram(1) kedar(3) otodal(4)
+  hand 1: 10573 words
+  hand 2: 10847 words
+  hand 3: 11765 words
+
+==============================================================================================================
+CONTROL TABLE (word_start_beaks): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     bits 1                    bits U3               bits beaks 1             bits beaks 134                      value                  null mean                    null sd                     excess                          z
+  q as a sign, beaks on ring 1 | hand 1     1                     -7.743                     -7.895                     -7.983                     -7.784                    -0.2401                    -0.2435                     0.0896                     0.0034                     0.0383
+  q as a sign, beaks on rings 1, 3, 4 | hand 1     1                     -7.743                     -7.895                     -7.983                     -7.784                    -0.0410                    -0.1945                     0.1282                     0.1536                      1.198
+  q as a piece, beaks on ring 1 | hand 1     1                     -7.814                     -7.866                     -7.932                     -7.954                    -0.1185                    -0.2250                     0.0885                     0.1065                      1.203
+  q as a piece, beaks on rings 1, 3, 4 | hand 1     1                     -7.814                     -7.866                     -7.932                     -7.954                    -0.1406                    -0.1874                     0.1072                     0.0469                     0.4372
+  q as a sign, beaks on ring 1 | hand 2     1                     -7.281                     -7.560                     -7.763                     -7.450                    -0.4820                    -0.5024                     0.1440                     0.0204                     0.1417
+  q as a sign, beaks on rings 1, 3, 4 | hand 2     1                     -7.281                     -7.560                     -7.763                     -7.450                    -0.1690                    -0.4872                     0.2105                     0.3183                      1.512
+  q as a piece, beaks on ring 1 | hand 2     1                     -7.507                     -7.607                     -7.747                     -7.838                    -0.2403                    -0.4499                     0.1722                     0.2095                      1.217
+  q as a piece, beaks on rings 1, 3, 4 | hand 2     1                     -7.507                     -7.607                     -7.747                     -7.838                    -0.3309                    -0.4163                     0.1671                     0.0855                     0.5116
+  q as a sign, beaks on ring 1 | hand 3     1                     -7.433                     -7.775                     -7.947                     -7.577                    -0.5141                    -0.4762                     0.1579                    -0.0379                    -0.2403
+  q as a sign, beaks on rings 1, 3, 4 | hand 3     1                     -7.433                     -7.775                     -7.947                     -7.577                    -0.1439                    -0.4259                     0.2066                     0.2820                      1.365
+  q as a piece, beaks on ring 1 | hand 3     1                     -7.631                     -7.801                     -7.920                     -7.915                    -0.2892                    -0.4380                     0.1607                     0.1488                     0.9258
+  q as a piece, beaks on rings 1, 3, 4 | hand 3     1                     -7.631                     -7.801                     -7.920                     -7.915                    -0.2844                    -0.3942                     0.1539                     0.1098                     0.7132
+
+CHECKS (fixed in the registration)
+
+VERDICT (rule: z >= 3 per unit)
+  q as a sign, beaks on ring 1 | hand 1 value +0.03832  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a sign, beaks on rings 1, 3, 4 | hand 1 value +1.198  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a piece, beaks on ring 1 | hand 1 value +1.203  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a piece, beaks on rings 1, 3, 4 | hand 1 value +0.4372  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a sign, beaks on ring 1 | hand 2 value +0.1417  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a sign, beaks on rings 1, 3, 4 | hand 2 value +1.512  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a piece, beaks on ring 1 | hand 2 value +1.217  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a piece, beaks on rings 1, 3, 4 | hand 2 value +0.5116  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a sign, beaks on ring 1 | hand 3 value -0.2403  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a sign, beaks on rings 1, 3, 4 | hand 3 value +1.365  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a piece, beaks on ring 1 | hand 3 value +0.9258  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  q as a piece, beaks on rings 1, 3, 4 | hand 3 value +0.7132  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 a067ef250c12ca67d28f2d6b8638e67f6956144ad8c1190183d84b048dcc150f, registered 2026-10-26T22:30:41Z; 12 rows, 275 s
