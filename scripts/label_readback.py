@@ -54,6 +54,23 @@ from box.sources import wheel as wheel_data
 from box.sources.manuscript import Word
 
 HANDS = ("1", "2", "4")
+MAP = "fRos"
+FROS_READINGS = {
+    "fRos.3": (("ofain",), ("ain",)),
+    "fRos.5": (("ydekam",),),
+    "fRos.6": (("darshedy", "darchedy"),),
+    "fRos.7": (("otochedy",), ("sy",)),
+    "fRos.8": (("doy", "day", "soeedoy"), ("olal",)),
+    "fRos.9": (("dchor",), ("orasy", "orary")),
+    "fRos.10": (("sairodam",),),
+    "fRos.13": (("ytedar",),),
+    "fRos.14": (("ddssshx",),),
+    "fRos.15": (("daldas",),),
+    "fRos.112": (("opashefchdy",),),
+    "fRos.113": (("sar",), ("odaiin",), ("or",)),
+    "fRos.114": (("o",), ("d",), ("ar",), ("aiind", "aiird", "aiisd")),
+    "fRos.115": (("oteoly",),),
+}
 MIN_GLYPHS = 3
 MIN_LABELS = 100
 LEFT_OUT = frozenset({"f49v", "f66r"})
@@ -193,9 +210,13 @@ def label_pages(body: str, hands: tuple[str, ...], size: int | None) -> dict[str
     text = sources.pages("remotefox", kind="L", layers=("noise",))
     by_hand: dict[str, list[Word]] = {}
     for word in text.words():
+        if word.page == MAP and MAP in hands:
+            by_hand.setdefault(MAP, []).append(word)
         if word.page in LEFT_OUT or len(word.written) < MIN_GLYPHS or word.hand not in hands:
             continue
         by_hand.setdefault(word.hand, []).append(word)
+    if MAP in by_hand:
+        by_hand[MAP] = [w for w in map_labels(by_hand[MAP]) if len(w.written) >= MIN_GLYPHS]
     pages = {}
     for hand in hands:
         words = by_hand.get(hand, [])
@@ -211,6 +232,46 @@ def label_pages(body: str, hands: tuple[str, ...], size: int | None) -> dict[str
         n = len(words)
         pages[hand] = gr.Page(lines, list(range(n)), signs, [[k, k] for k in range(n)], (words[0], wheel_data.glyphs(1)))
     return pages
+
+
+def map_labels(zl: list[Word]) -> list[Word]:
+    """
+    The labels of the rosettes map: RemoteFox's readings from the scan (FROS_READINGS, the copy of
+    data/fRos_remotefox_readings.tsv; a word's alternatives in his order, his first) in place of ZL's at their loci,
+    ZL's elsewhere, in the loci order.
+    """
+    out: list[Word] = []
+    done: set[str] = set()
+    for word in zl:
+        if word.locus not in FROS_READINGS:
+            out.append(word)
+            continue
+        if word.locus in done:
+            continue
+        done.add(word.locus)
+        for index, variants in enumerate(FROS_READINGS[word.locus]):
+            out.append(Word(variants[0], variants, word.page, word.locus, word.kind, word.hand, word.language, index, False, word.source, word.alphabet))
+    for locus, words in FROS_READINGS.items():
+        if locus not in done:
+            template = zl[0]
+            out += [Word(v[0], v, template.page, locus, template.kind, template.hand, template.language, k, False, template.source, template.alphabet) for k, v in enumerate(words)]
+    return out
+
+
+def fros_readings_of(table: Path) -> dict[str, tuple[tuple[str, ...], ...]]:
+    """FROS_READINGS as the table says it (tests keep the constant in step with the file)."""
+    out: dict[str, tuple[tuple[str, ...], ...]] = {}
+    for line in table.read_text().splitlines():
+        if line.startswith("#") or line.startswith("locus\t") or not line.strip():
+            continue
+        locus, _, _, his, _, _ = line.split("\t")
+        if not his:
+            continue
+        alternatives = [alt.replace("{", "").replace("}", "").split() for alt in his.split("|")]
+        if len({len(a) for a in alternatives}) != 1:
+            raise ValueError(f"{locus}: alternatives of different word counts: {his}")
+        out[locus] = tuple(tuple(dict.fromkeys(words)) for words in zip(*alternatives))
+    return out
 
 
 def first_glyph(written: str) -> str:

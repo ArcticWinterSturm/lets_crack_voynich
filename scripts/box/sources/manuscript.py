@@ -21,6 +21,7 @@ Wraps     corpus (the table, the paragraphs, the layers), page_readings (his rea
 
 from __future__ import annotations
 
+import re
 import corpus
 import itertools
 import contextlib
@@ -118,6 +119,20 @@ def words(reading: Reading = "remotefox", *, page: str | None = None, hand: str 
     """The words of pages(reading, ...) in order; page and hand narrow it to one page or to hands."""
     only = frozenset({page}) if page else filters.pop("only", None)
     return pages(reading, hands=hand or filters.pop("hands", None), only=only, **filters).words()
+
+
+def locus_notes(page: str) -> dict[str, str]:
+    """
+    ZL's own note on a locus (the <!...> after the locus tag that is not a $-variable header), keyed by locus
+    (fRos.14): on the rosettes map the group and position of a label (<!2:11>), elsewhere a placement word.
+    """
+    out: dict[str, str] = {}
+    tag = re.compile(r"<(" + re.escape(page) + r"\.\d+),[^>]*>\s*(?:<!\$[^>]*>\s*)*<!([^$>][^>]*)>")
+    for line in paths.ZL.read_text(encoding="utf-8").splitlines():
+        found = tag.match(line)
+        if found:
+            out[found.group(1)] = found.group(2)
+    return out
 
 
 def read_pages() -> tuple[str, ...]:

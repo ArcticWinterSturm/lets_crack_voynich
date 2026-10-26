@@ -52,3 +52,8 @@ def test_same_mode_is_within_free_mode():
     same, matched = kt.hits(bits, wheel, label.segs[0], letters)
     assert not (same & (matched < len(label.segs[0]))).any()
     assert kt.volumes(wheel, bits, label.segs).shape == (68, len(kt.STEP_LIST))
+
+
+def test_zl_groups_come_through_box_sources():
+    groups = kt.zl_groups()
+    assert groups["fRos.14"] == "2" and groups["fRos.65"] == "5" and groups["fRos.112"] == "left of clock"
