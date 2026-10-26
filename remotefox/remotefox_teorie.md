@@ -52,6 +52,7 @@ Fakta, která na postup padnou (kódy jsou řádky `docs/FAKTA.md`).
 | co | číslo | kde |
 |---|---|---|
 | šev je otisk mechanismu: skupiny značek prstenců 1 a 3 se čtou jako příklady pravidla švu, dvojice značek jsou švové dvojice po směru | 12 skupin ze 14; 5 z 9 dvojic s liftem ≥ 2 (p 0,007) | I90 ✔, I145, I193 ⚠ |
+| žádná šifra bez stavu po písmenech (záměna, homofony z kola, nastavení po stránce, celé položky) šev rukou 2 a 3 nevyrobí; šev unese jen poloha přenesená přes hranici slova (jeho axiom „šev = stav kola z konce předchozího slova“ v číslech) nebo jednotka slabiky či kódu bez stavu | ruce 0,106 / 0,221 / 0,240 bitu; strop 20 latinských textů 0,15, šifry bez stavu ≤ 0,11, celé položky bez stavu 0,002; poloha přenesená přes slovo 0,28, s resetem na slově 0,011; jednotka 3 písmen bez stavu 0,23; ruka 1 nerozhodnuto (pod veršovaným Macerem) | `seam_without_state` |
 | stránka nastavuje jádro slova (počet `e` u vysokého znaku, `k`/`t`) a pamatuje si jen sousední stránku; jednotka je stránka nebo pořadí psaní, ne dvojlist | z 10 až 35; dvojlist z +0,5 / +1,3 (síla 1,00) | I202 ✔, `bifolio_page_memory` |
 | žvatlání je skutečné a místní: sousední slova jsou si podobnější než slova téže stránky; latina tolik blízkých dvojic nemá | 17 až 21 % blízkých sousedních dvojic, latina 0,25 % | `neighbour_wheel_steps` |
 | skoro všechna slova se rozloží na jeden až tři kusy, které na kole leží | 1 kus 39 %, 2 kusy 54 %, 3 kusy 6 % | I182 |
