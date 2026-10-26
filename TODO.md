@@ -20,6 +20,9 @@ Směr: kolo je pomůcka, ne generátor kusů textu; RemoteFoxovo čtení z 6. 10
 - **P0 · Inverze substitucí** (RemoteFox 11. 10.) · hotovo: jako záměna písmen ✖ (I194); na místě `v`, `x`, 169–172 kniha píše častěji nic, slabé (I195); `v` jako oddělovač na 14 výskytech nerozhodne.
 - **P0 · Kolo jako tabulka švu celé** · hotovo: ✖ (I192); I90 s nulou ✔; dvojice značek po směru = švy, 5 z 9 při liftu ≥ 2 (I193).
 - **P0 · Kudy mizí návaznost slov** · hotovo, zčásti (I200): vazbu smaže každé přeházení od řádku výš; (A) barva stránky v rámu i jádru, stránka mění jádro mimo rám (I201); (B) záměna po písmenech ✖ (I203), slovo = typ hláskovaný poziční gramatikou (I204) → kódový plant ✖ (I206, výš).
+- **P1 · Přepočítat vazbu slov bez okrajových slov řádku** (I208): I162 a závěry ze starého `word_link` / `word_link_check` na řádcích bez prvního a posledního slova.
+- **P2 · Složení dvojlistů do `box.sources`** (`$Q $B $F`; dnes čte `bifolio_page_memory` přes `pages.voynich_pages`, rohatka to nevidí).
+- **P2 · Třídová vazba slov** (volitelné, předregistrovat; voynich-24): typy do k = 17 a 9 tříd (Brown), kalibrace na plantu s pevným stavem; plant ≥ 0,2 a rukopis zřetelně míň = mez zase kouše. Až po A23 a popiscích.
 - **P1 · Kolik variant na slovo dělají pravidla okrajů** · hotovo, slabé (I196): slovník velikosti slov jazyka s méně tvary než latina.
 - **P1 · Umí hrubá síla po programech najít zasazený klíč při 50 / 70 / 85 % cizích kusů?** · hotovo: ✖ (I199); I143, I148, I184 nerozhodnuto.
 - **P1 · Síto s podílem cizích kusů do režimu rukopisu** · kontrola neprošla (I205): kept set vybraný jen podle plantů téhož písaře. Dál: kept set i podle specifity; lamač síta `lamac_sito` čte mimo kanon (`t`→`k`, `f`→`p`, `sh` glyf, ZL), opravit před dalším během · nikdo na tom nedělá.

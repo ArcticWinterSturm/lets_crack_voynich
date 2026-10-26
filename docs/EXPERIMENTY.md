@@ -726,6 +726,26 @@ Předpověď voynich-24 (zapsaná před během): latina zřetelně záporná (ρ
 
 ## 4. Mezera a oddělovače
 
+
+### Vazba slov proti mezi šifry s pevným stavem (I208)
+
+Ranní mez (voynich-24): čitelná šifra s pevným stavem nechá mezi slovy aspoň vazbu písmen latiny (0,44 bitu na 17 místech), rukopis má F1 0,005, takže stav se musí měnit aspoň po slově. Test: táž měřidla (`lm` F1, `wl in` = vazba celých slov bez prvního a posledního slova řádku) na 10 000 tokenech rukopisu (každá ruka) a na latině zašifrované s pevným stavem, homofony ze slovníku ruky, výstup z řady nebo z 68 míst; pravda = plug-in MI míst na dlouhém vzorku.
+
+**Výsledek: mez s rukopisem srovnávala odhad s pravdou; „kdy se kolo točí“ z vazby slov nevyplývá nic.** Rukopis `wl in` 0,071 / 0,130 / 0,067, pevný stav s homofony a výstupem z řady 0,069 (pravda 0,439), s výstupem z 68 míst 0,176, s 5 homofony 0,301. F1 vrátí z pravdy ~0,5 %, `wl in` ~16 %. Pevný stav na řádek, blok nebo stránku vazbou slov vyloučit nejde, žije ale jen s desítkami výstupů na písmeno. Běžící klíč z délek prstence 1 vazbu při výstupu z 68 míst nesmaže (1,106). Okrajová slova řádku dělají exces celých slov záporný (−0,16 / −0,12 / −0,22), i ve starém `word_link_check`.
+
+**Meze:** verdikt pravidla „vazba je vidět“ (holds) registrovaný až po pohledu na rukopis (čtyři přeregistrace, v hlavičce); kalibrační čísla na tom nestojí. Oponentura voynich-24: souhlas, „musí se točit po slově“ staženo.
+
+**Soubory:** `scripts/word_link_bound.py`, `data/word_link_bound_run.txt`.
+
+### Paměť stránky po dvojlistech (I209)
+
+I202 měřila paměť na sousední stránku v dnešní foliaci; listy byly volné dvojlisty a dnešní pořadí není původní. Test: jsou si nesousedící strany téhož dvojlistu (složení podle ZL `$Q $B $F`, 51 dvojlistů, bez rozkládací složky N) v počtu `e` u vysokého znaku podobnější než páry jiných dvojlistů ve stejné vzdálenosti v dnešním pořadí? Nula: průměry stránek přeházené v ruce, 500 losů.
+
+**Výsledek: ne pro ruce 1 a 2, ruka 3 nerozhodnuto.** z +0,5 / +1,3 / +0,1, síla 1,00 (kontrola: plant po dvojlistu 19 a 18 z 20, stránka a drift 0 z 20); ruka 3 kontrolou neprošla (12 z 20, 16 párů). Jednotka nastavení je stránka nebo pořadí psaní, ne list; podpora driftu v pořadí psaní (RemoteFox 6. 10.: „otáčeli stránkovým kolem o malý počet“). Předpověď voynich-24 (strany dvojlistu podobné jako sousední stránky) nesplněna.
+
+**Meze:** složení dvojlistů z ZL, ze skenů neověřené.
+
+**Soubory:** `scripts/bifolio_page_memory.py`, `data/bifolio_page_memory_run.txt`.
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11

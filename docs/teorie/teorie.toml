@@ -115,6 +115,16 @@ osa = "D, E"
 poznamka = "825 teorií, levné."
 
 [[teorie]]
+id = "popisek_jako_radek"
+text = "Popisek stojí samostatně a jeho začátek (skoro vždy `ok-`) říká, jak se z kola opisuje. Dva tvary: (a) první písmeno popisku je nastavení kola (nebo jeho část) jako znak před řádkem, zbytek se čte z té polohy; (b) `o` + další znak je artefakt opisu: opis začíná vždy na čáře začátku (308°, místo 0 řady = `o`) a skočí na blízké místo řady (`ol od or ok ot` = `o` + místa 1, 2, 3, 6, 10; `ov`/`ox` kniha nepíše)."
+kdo = "RemoteFox"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "D9, I3, D16, D17, I34, A23"
+osa = "D, E"
+poznamka = "RemoteFox 26. 10.: „první písmeno popisku diktuje nastavení kola, nebo část nastavení; popisek stojí standalone … u popisku musíš nastavit podle prvního písmena, jako kdyby to byl samostatný řádek; tohle nám může zjednodušit dešifrování.“ Pak: „možná první písmeno není nastavení; možná je to artefakt toho, jak opisuješ z kola; správné je ptát se, co by vyrobilo pokaždé ok-“. Test tvaru (b): druhá jednotka popisků proti druhé jednotce slov uprostřed řádku a první jednotce začátků řádků, po rukách; předpověď: popisky preferují místa 6 a 10 (`k`, `t`) a 1 až 3; nula = tokeny popisků rozdané mezi slova stejné délky téže stránky. Agent (Fable): popisky začínají skoro všechny `o` (D9, I3) = pod pravidlem znak = místo řady nulová poloha; pauzální konec bez švu (D16, D17); obliba stránky v popiscích 3× slabší (0,13 proti 0,34); proti slabě I34. Test: tabulka první → druhá jednotka popisku vedle tabulky A23 (znak před řádkem → první znak slova), nula = druhá jednotka slov uprostřed řádku téže ruky; pak popisky (1 199) jako druhé svědectví vlny 1 bez volných knoflíků."
+
+[[teorie]]
 id = "jadro_slabika"
 text = "Jádro slova je slabika nebo dvě písmena, rám je stav (`cap2`, `unit`, `frame`)."
 kdo = "agent"
