@@ -1039,6 +1039,23 @@ def test_jobs_are_first_in_line_for_the_oom_killer(data_dir, monkeypatch):
     assert seen[0]["preexec_fn"] is queue.prefer_for_oom_kill
 
 
+ENV_PROBE = "import os\nfor name in sorted(os.environ):\n    print(f'{name}={os.environ[name]}')\n"
+
+
+def test_a_job_runs_with_one_thread_per_math_library(tmp_path, monkeypatch):
+    (tmp_path / "scripts").mkdir()
+    (tmp_path / "scripts" / "env_probe.py").write_text(ENV_PROBE)
+    (tmp_path / "data").mkdir()
+    monkeypatch.chdir(tmp_path / "data")
+    monkeypatch.setitem(queue.SCRIPTS, "geo_readback2:", "env_probe.py")
+    monkeypatch.setenv("OMP_NUM_THREADS", "8")
+    proc = queue.launch(queue.Job(["geo_readback2:", "--job", "envprobe"]), sys.executable)
+    assert proc.wait(timeout=30) == 0
+    seen = dict(line.split("=", 1) for line in Path("lamac_envprobe_run.txt").read_text().splitlines())
+    assert {name: seen.get(name) for name in queue.JOB_THREAD_CAPS} == queue.JOB_THREAD_CAPS
+    assert seen["PYTHONPATH"] == "../scripts"
+
+
 def test_parked_messages_are_never_taken_for_memory(data_dir):
     api = FakeApi()
     api.kv["voynich/mem/jadro_letter_ofr"] = {"peak_mb": 5000, "samples": 100}
