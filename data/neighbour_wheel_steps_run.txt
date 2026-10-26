@@ -1,0 +1,367 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d; units, bench orders tee/ete/eet, sh bench s|r|d, rs_hook
+CONTROL box.control 0.1: neighbour_wheel_steps
+registered 2026-10-26T11:07:23Z before any measurement; rule sha256 7d2155e8fb496535dea690ab822e6bcd769b832184338d2d6266af35eb0b0ed0
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "ae9fae656df25e86927fba383a90ae3863490347d6f2d3de8e826542043f6182",
+ "name": "neighbour_wheel_steps",
+ "plant": {
+  "error_kind": "local",
+  "errors": 0.04,
+  "foreign": 0.0,
+  "foreign_draw": "any",
+  "language": "latin",
+  "min_words": 0,
+  "phi": 0.5,
+  "read_limit": 30000,
+  "shape": "hand 2",
+  "size": 10000,
+  "stride": 5
+ },
+ "rule": {
+  "changes": "A development look before this run (the prediction above was written before it and is kept as it was): on hand 2\nthe measure gave geo 0.190 against dealt wheels 0.218 (z -0.9), E 0.086 of the edits, 1708 near pairs; f66r geo\n0.147 (z -1.5), 43 near pairs; H-opposite on hand 2 52 e-only pairs, 'some source pair opposite' 0.44 against\n0.11 (z 1.9), H-qo-sector diff -0.006 (z -0.1). Changed after it: (1) e-only excludes pairs written alike that\ndiffer only through the readings of sh (shedy shedy); (2) H-opposite takes per pair the share of source pairs that\nstand opposite (tied items split evenly) instead of 'some pair opposite', which the tied sources of qokedy (9\nitems) and qokeedy (4) decided alone. After the first full run (registered 11:01Z) only post hoc lines were added\n(which source item pairs make H-opposite, the hands without the pairs touching okey or okeey, the e-variant item\npairs of the wheel); the rules, measures, plants and predictions are as they were.",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "plant",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "timm",
+    "condition": "z >= 3",
+    "name": "timm",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "substitution",
+    "condition": "z >= 3",
+    "name": "substitution",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "noise",
+    "condition": "z >= 3",
+    "name": "noise",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": "null words",
+    "condition": "z >= 3",
+    "name": "null words",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "plant: z >= 3 in every text (the frame walks on N and O, a repeated word changes by one step); timm, substitution,\nnoise and the plant's words dealt across the text: z < 3 in at least 90 % of the texts.\nmanuscript (hands 1, 2, 3, f66r): geo not above the dealt wheels, z < 3 everywhere (\"no\" where the power reaches,\n\"weak\" on f66r, too few pairs); I201, I206 and I197 found no geometry of the wheel in the words. E is the largest\nnamed class in every hand (>= 25 % of the edits) and far above Timm's arbitrary edits (z c >= 3); G small. Null b:\nnear pairs more common among neighbours than among words dealt in the page (z b near >= 3, hands 1-3: the known\nrepeat excess), the class shares of neighbours not different from the page's (|z b| < 3).\nH-opposite: z < 3 in every unit (okeey / okey is one pair). H-qo-sector: z < 3 in every unit.",
+  "show": [
+   "near",
+   "repeat",
+   "geo",
+   "step",
+   "N",
+   "O",
+   "E",
+   "G",
+   "X",
+   "null mean",
+   "z"
+  ]
+ },
+ "script": "neighbour_wheel_steps.py",
+ "script sha256": "2e24d70f9ee23f0aa0de3e853a49b40f46d4f4946144c4f52e05a8e853d35475",
+ "seed": 2610
+}
+END REGISTRATION
+prediction (written before the run):
+  plant: z >= 3 in every text (the frame walks on N and O, a repeated word changes by one step); timm, substitution,
+  noise and the plant's words dealt across the text: z < 3 in at least 90 % of the texts.
+  manuscript (hands 1, 2, 3, f66r): geo not above the dealt wheels, z < 3 everywhere ("no" where the power reaches,
+  "weak" on f66r, too few pairs); I201, I206 and I197 found no geometry of the wheel in the words. E is the largest
+  named class in every hand (>= 25 % of the edits) and far above Timm's arbitrary edits (z c >= 3); G small. Null b:
+  near pairs more common among neighbours than among words dealt in the page (z b near >= 3, hands 1-3: the known
+  repeat excess), the class shares of neighbours not different from the page's (|z b| < 3).
+  H-opposite: z < 3 in every unit (okeey / okey is one pair). H-qo-sector: z < 3 in every unit.
+changes of the tool after an earlier look (known before this run):
+  A development look before this run (the prediction above was written before it and is kept as it was): on hand 2
+  the measure gave geo 0.190 against dealt wheels 0.218 (z -0.9), E 0.086 of the edits, 1708 near pairs; f66r geo
+  0.147 (z -1.5), 43 near pairs; H-opposite on hand 2 52 e-only pairs, 'some source pair opposite' 0.44 against
+  0.11 (z 1.9), H-qo-sector diff -0.006 (z -0.1). Changed after it: (1) e-only excludes pairs written alike that
+  differ only through the readings of sh (shedy shedy); (2) H-opposite takes per pair the share of source pairs that
+  stand opposite (tied items split evenly) instead of 'some pair opposite', which the tied sources of qokedy (9
+  items) and qokeedy (4) decided alone. After the first full run (registered 11:01Z) only post hoc lines were added
+  (which source item pairs make H-opposite, the hands without the pairs touching okey or okeey, the e-variant item
+  pairs of the wheel); the rules, measures, plants and predictions are as they were.
+CONTROL box.control 0.1: neighbour_wheel_steps: H-opposite
+registered 2026-10-26T11:07:23Z before any measurement; rule sha256 51ca5ad10276122d0fde68712003887272ed7425e134cbf735a29bb20ae11c81
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_opposite",
+ "measure sha256": "e3ed2fc424e679bf69a610aa78eadc2673fae1968a8043bec5e90864eb7117ca",
+ "name": "neighbour_wheel_steps: H-opposite",
+ "plant": null,
+ "rule": {
+  "changes": "A development look before this run (the prediction above was written before it and is kept as it was): on hand 2\nthe measure gave geo 0.190 against dealt wheels 0.218 (z -0.9), E 0.086 of the edits, 1708 near pairs; f66r geo\n0.147 (z -1.5), 43 near pairs; H-opposite on hand 2 52 e-only pairs, 'some source pair opposite' 0.44 against\n0.11 (z 1.9), H-qo-sector diff -0.006 (z -0.1). Changed after it: (1) e-only excludes pairs written alike that\ndiffer only through the readings of sh (shedy shedy); (2) H-opposite takes per pair the share of source pairs that\nstand opposite (tied items split evenly) instead of 'some pair opposite', which the tied sources of qokedy (9\nitems) and qokeedy (4) decided alone. After the first full run (registered 11:01Z) only post hoc lines were added\n(which source item pairs make H-opposite, the hands without the pairs touching okey or okeey, the e-variant item\npairs of the wheel); the rules, measures, plants and predictions are as they were.",
+  "checks": [
+   {
+    "candidates": "synthetic plant",
+    "condition": "z >= 3",
+    "name": "synthetic plant",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "dealt wheel",
+    "condition": "z >= 3",
+    "name": "dealt wheel",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "synthetic plant",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "H-opposite (named before the run): e-only neighbouring pairs have their source items opposite on one ring more often than on dealt wheels, z >= 3. Expected: no / weak (z < 3) in every unit.",
+  "show": [
+   "pairs",
+   "same item",
+   "value",
+   "null mean",
+   "z"
+  ]
+ },
+ "script": "neighbour_wheel_steps.py",
+ "script sha256": "2e24d70f9ee23f0aa0de3e853a49b40f46d4f4946144c4f52e05a8e853d35475",
+ "seed": 2611
+}
+END REGISTRATION
+prediction (written before the run):
+  H-opposite (named before the run): e-only neighbouring pairs have their source items opposite on one ring more often than on dealt wheels, z >= 3. Expected: no / weak (z < 3) in every unit.
+changes of the tool after an earlier look (known before this run):
+  A development look before this run (the prediction above was written before it and is kept as it was): on hand 2
+  the measure gave geo 0.190 against dealt wheels 0.218 (z -0.9), E 0.086 of the edits, 1708 near pairs; f66r geo
+  0.147 (z -1.5), 43 near pairs; H-opposite on hand 2 52 e-only pairs, 'some source pair opposite' 0.44 against
+  0.11 (z 1.9), H-qo-sector diff -0.006 (z -0.1). Changed after it: (1) e-only excludes pairs written alike that
+  differ only through the readings of sh (shedy shedy); (2) H-opposite takes per pair the share of source pairs that
+  stand opposite (tied items split evenly) instead of 'some pair opposite', which the tied sources of qokedy (9
+  items) and qokeedy (4) decided alone. After the first full run (registered 11:01Z) only post hoc lines were added
+  (which source item pairs make H-opposite, the hands without the pairs touching okey or okeey, the e-variant item
+  pairs of the wheel); the rules, measures, plants and predictions are as they were.
+CONTROL box.control 0.1: neighbour_wheel_steps: H-qo-sector
+registered 2026-10-26T11:07:23Z before any measurement; rule sha256 9de247cd20964245361087a031e6cb87f79d5b04dc050c93eb94088474a18607
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_sector",
+ "measure sha256": "85f71c523d2911fade7e83b03361af4f6055ad38277baae18fffabef9de84639",
+ "name": "neighbour_wheel_steps: H-qo-sector",
+ "plant": null,
+ "rule": {
+  "changes": "A development look before this run (the prediction above was written before it and is kept as it was): on hand 2\nthe measure gave geo 0.190 against dealt wheels 0.218 (z -0.9), E 0.086 of the edits, 1708 near pairs; f66r geo\n0.147 (z -1.5), 43 near pairs; H-opposite on hand 2 52 e-only pairs, 'some source pair opposite' 0.44 against\n0.11 (z 1.9), H-qo-sector diff -0.006 (z -0.1). Changed after it: (1) e-only excludes pairs written alike that\ndiffer only through the readings of sh (shedy shedy); (2) H-opposite takes per pair the share of source pairs that\nstand opposite (tied items split evenly) instead of 'some pair opposite', which the tied sources of qokedy (9\nitems) and qokeedy (4) decided alone. After the first full run (registered 11:01Z) only post hoc lines were added\n(which source item pairs make H-opposite, the hands without the pairs touching okey or okeey, the e-variant item\npairs of the wheel); the rules, measures, plants and predictions are as they were.",
+  "checks": [
+   {
+    "candidates": "synthetic plant",
+    "condition": "z >= 3",
+    "name": "synthetic plant",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "dealt wheel",
+    "condition": "z >= 3",
+    "name": "dealt wheel",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "synthetic plant",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "H-qo-sector (named before the run): the source items of qo- words (q left out, qokar excluded) stand in qokar's quarter more than those of o- words, beyond dealt wheels, z >= 3. Expected: no / weak in every unit.",
+  "show": [
+   "qo words",
+   "o words",
+   "value",
+   "null mean",
+   "z"
+  ]
+ },
+ "script": "neighbour_wheel_steps.py",
+ "script sha256": "2e24d70f9ee23f0aa0de3e853a49b40f46d4f4946144c4f52e05a8e853d35475",
+ "seed": 2612
+}
+END REGISTRATION
+prediction (written before the run):
+  H-qo-sector (named before the run): the source items of qo- words (q left out, qokar excluded) stand in qokar's quarter more than those of o- words, beyond dealt wheels, z >= 3. Expected: no / weak in every unit.
+changes of the tool after an earlier look (known before this run):
+  A development look before this run (the prediction above was written before it and is kept as it was): on hand 2
+  the measure gave geo 0.190 against dealt wheels 0.218 (z -0.9), E 0.086 of the edits, 1708 near pairs; f66r geo
+  0.147 (z -1.5), 43 near pairs; H-opposite on hand 2 52 e-only pairs, 'some source pair opposite' 0.44 against
+  0.11 (z 1.9), H-qo-sector diff -0.006 (z -0.1). Changed after it: (1) e-only excludes pairs written alike that
+  differ only through the readings of sh (shedy shedy); (2) H-opposite takes per pair the share of source pairs that
+  stand opposite (tied items split evenly) instead of 'some pair opposite', which the tied sources of qokedy (9
+  items) and qokeedy (4) decided alone. After the first full run (registered 11:01Z) only post hoc lines were added
+  (which source item pairs make H-opposite, the hands without the pairs touching okey or okeey, the e-variant item
+  pairs of the wheel); the rules, measures, plants and predictions are as they were.
+
+WHEEL STEPS (f57v, box.sources.wheel): unit pairs counted as N and O (ordered pairs / 2)
+  N 38 pairs: a-r ar-s d-l d-o d-r d-s d-y e-f e-y f-m f-o f-s f-y k-l k-m k-o k-x l-m l-o l-r l-s l-t l-v l-x l-y m-p m-r o-r o-v r-t r-v r-y s-v s-x s-y t-v t-y v-x
+  O 33 pairs: a-ar d-l d-m d-o d-r d-v d-x e-l e-y f-m f-t k-m k-p k-v k-x l-o l-r l-s l-v m-v m-x m-y o-s o-t o-v o-x o-y p-v r-s r-t r-v r-x v-x
+  dealt wheels (null a, 20): N 37 pairs, O 30 pairs (median)
+  tolerance of 'opposite': ring 1 3.53 deg, ring 2 2.65 deg, ring 3 5.81 deg, ring 4 5.14 deg
+  qokar ring 1 item 39 at 226.88 deg, quarter 4 (quarters start 308.55, 46.25, 135.20, 219.85)
+  letter units of the wheel (Timm's alphabet, null c): a aiin aiir al am ar d e f k l m o p q r s t v x y
+
+==============================================================================================================
+CONTROL TABLE (neighbour_wheel_steps): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                       near                     repeat                        geo                       step                          N                          O                          E                          G                          X                  null mean                          z
+  plant                            5     0.0025 [0.0010 0.0051]     0.0000 [0.0000 0.0000]     0.5301 [0.4706 0.7500]     0.5301 [0.4706 0.7500]     0.3778 [0.1765 0.6071]     0.1429 [0.1111 0.2941]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     0.4699 [0.2500 0.5294]     0.3705 [0.2824 0.4214]        2.739 [2.426 4.214]
+  timm                             5     0.0028 [0.0015 0.0059]     0.0000 [0.0000 0.0001]     0.2432 [0.0759 0.2979]     0.2432 [0.0759 0.2979]     0.1531 [0.0759 0.2979]     0.0541 [0.0000 0.0918]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0306]     0.7568 [0.7021 0.9241]     0.2418 [0.1247 0.2743]    -0.4684 [-1.657 0.3534]
+  substitution                     5     0.0279 [0.0081 0.0420]     0.0005 [0.0000 0.0012]     0.1029 [0.0393 0.1101]     0.1086 [0.0393 0.1101]     0.0656 [0.0246 0.0979]     0.0181 [0.0122 0.0435]     0.0000 [0.0000 0.0136]     0.0000 [0.0000 0.0113]     0.8914 [0.8899 0.9607]     0.1140 [0.0322 0.1185]     -0.1798 [-1.009 1.081]
+  noise                            5     0.0001 [0.0000 0.0002]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]        1.000 [1.000 1.000]     0.0000 [0.0000 0.0250]  -0.3249 [-0.3249 -0.3249]
+  null words                       5     0.0143 [0.0038 0.0182]     0.0001 [0.0001 0.0003]     0.3321 [0.2963 0.4011]     0.3321 [0.3113 0.4066]     0.2358 [0.1852 0.3077]     0.0934 [0.0660 0.1170]     0.0000 [0.0000 0.0055]     0.0047 [0.0000 0.0185]     0.6679 [0.5934 0.6887]     0.3142 [0.3119 0.3588]     0.8347 [-0.5273 1.412]
+  hand 1                           1                     0.2073                     0.0115                     0.2571                     0.3670                     0.1957                     0.0614                     0.0868                     0.0231                     0.6330                     0.2799                    -0.7037
+  hand 2                           1                     0.1930                     0.0112                     0.1898                     0.3206                     0.1470                     0.0428                     0.0863                     0.0445                     0.6794                     0.2177                    -0.9218
+  hand 3                           1                     0.1843                     0.0092                     0.1498                     0.2743                     0.1092                     0.0406                     0.0747                     0.0498                     0.7257                     0.1853                     -1.180
+  f66r                             1                     0.1686                     0.0118                     0.1467                     0.3200                     0.0933                     0.0533                     0.1467                     0.0267                     0.6800                     0.2147                     -1.506
+  hand 1 rs_hook (beside)          1                     0.2095                     0.0116                     0.2560                     0.3675                     0.1997                     0.0562                     0.0886                     0.0229                     0.6325                     0.2898                     -1.221
+  hand 2 rs_hook (beside)          1                     0.1935                     0.0112                     0.1964                     0.3270                     0.1551                     0.0414                     0.0861                     0.0445                     0.6730                     0.2226                    -0.9175
+  hand 3 rs_hook (beside)          1                     0.1848                     0.0092                     0.1537                     0.2782                     0.1139                     0.0397                     0.0749                     0.0497                     0.7218                     0.1896                     -1.243
+  f66r rs_hook (beside)            1                     0.1686                     0.0118                     0.1467                     0.3200                     0.0933                     0.0533                     0.1467                     0.0267                     0.6800                     0.2153                     -1.570
+  book words (post hoc)            5     0.1425 [0.1403 0.1479]     0.0042 [0.0034 0.0056]     0.1974 [0.1921 0.2090]     0.3104 [0.2975 0.3221]     0.1663 [0.1535 0.1733]     0.0351 [0.0289 0.0386]     0.0800 [0.0715 0.0950]     0.0299 [0.0295 0.0367]     0.6896 [0.6779 0.7025]     0.2229 [0.2175 0.2358]  -0.7905 [-0.9210 -0.5081]
+
+CHECKS (fixed in the registration)
+  plant      z >= 3 over plant (at least 0.9): 2 of 5 satisfy it  -> FAIL
+  timm       z >= 3 over timm (at most 0.1): 0 of 5 satisfy it  -> pass
+  substitution z >= 3 over substitution (at most 0.1): 0 of 5 satisfy it  -> pass
+  noise      z >= 3 over noise (at most 0.1): 0 of 5 satisfy it  -> pass
+  null words z >= 3 over null words (at most 0.1): 0 of 5 satisfy it  -> pass
+
+POWER: the effect to see = 0.25 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value -0.7037  power 0.04, effect seen at power 0.1241 = 0.78 of the reference  -> weak (power 0.04 under 0.8)
+  hand 2               value -0.9218  power 0.05, effect seen at power 0.1161 = 0.73 of the reference  -> weak (power 0.05 under 0.8)
+  hand 3               value -1.18  power 0.05, effect seen at power 0.1155 = 0.72 of the reference  -> weak (power 0.05 under 0.8)
+  f66r                 value -1.506  power 0.02, effect seen at power 0.1734 = 1.09 of the reference  -> weak (power 0.02 under 0.8)
+  VERDICT: control failed (checks failed: plant; the units' words are not a verdict)
+  rule sha256 7d2155e8fb496535dea690ab822e6bcd769b832184338d2d6266af35eb0b0ed0, registered 2026-10-26T11:07:23Z; 38 rows, 97 s
+
+==============================================================================================================
+NULLS b (words dealt in the page, 20 draws) AND c (Timm: the first word copied with as many arbitrary edits, 20 draws); real wheel
+(registered in the prediction; not part of the verdict rule)
+  text                         near   near b z near b      geo    geo b  z geo b    geo c  z geo c        E      E b    z E b      E c    z E c        G    z G c        X    z X b    z X c
+  plant latin_aegidius_cor    0.001    0.005   -5.353    0.471    0.317    5.109    0.094    4.152    0.000    0.000      nan    0.003   -0.224    0.000   -0.377    0.529   -4.937   -3.998
+  timm latin_aegidius_corb    0.001    0.004   -4.483    0.208    0.261   -0.939    0.103    1.614    0.000    0.001   -0.224    0.002   -0.224    0.000   -0.224    0.792    1.463   -1.513
+  plant latin_carpini_hist    0.002    0.014   -7.853    0.750    0.374   10.765    0.084   13.639    0.000    0.006   -1.233    0.029   -1.383    0.000   -0.409    0.250   -9.878  -10.989
+  timm latin_carpini_histo    0.003    0.014  -10.680    0.298    0.302   -0.123    0.086    6.516    0.000    0.009   -1.195    0.042   -1.385    0.000   -0.381    0.702    1.007   -3.689
+  plant latin_kalila_et_di    0.003    0.019  -12.385    0.533    0.339    6.950    0.143    7.041    0.000    0.000      nan    0.001   -0.224    0.000   -0.325    0.467   -6.874   -7.210
+  timm latin_kalila_et_dim    0.005    0.019   -9.985    0.076    0.270   -7.137    0.078   -0.067    0.000    0.001   -0.409    0.004   -0.452    0.000   -0.880    0.924    8.362    0.343
+  plant latin_michael_scot    0.005    0.018   -9.270    0.530    0.363    6.141    0.151    9.885    0.000    0.001   -0.409    0.004   -0.528    0.000   -0.518    0.470   -5.547  -10.381
+  timm latin_michael_scot_    0.006    0.018   -7.629    0.245    0.299   -2.269    0.161    2.059    0.000    0.001   -0.487    0.007   -0.868    0.031    4.303    0.724    1.705   -2.263
+  plant latin_septem_sapie    0.003    0.017   -9.342    0.472    0.359    2.797    0.148    6.675    0.000    0.000   -0.224    0.001   -0.224    0.000   -0.487    0.528   -2.531   -5.665
+  timm latin_septem_sapien    0.003    0.015   -8.620    0.243    0.293   -1.739    0.119    2.080    0.000    0.002   -0.529    0.003   -0.325    0.000   -0.522    0.757    2.198   -1.918
+  hand 1                      0.207    0.174    7.869    0.257    0.275   -2.265    0.160   13.954    0.087    0.079    1.320    0.101   -2.212    0.023   19.174    0.633    1.128  -11.667
+  hand 2                      0.193    0.173    5.645    0.190    0.197   -0.980    0.159    4.900    0.086    0.080    1.658    0.067    3.078    0.045   27.282    0.679   -1.336   -9.902
+  hand 3                      0.184    0.145   11.140    0.150    0.162   -1.786    0.147    0.541    0.075    0.072    0.533    0.073    0.404    0.050   29.512    0.726    0.545   -9.070
+  f66r                        0.169    0.113    3.371    0.147    0.202   -1.018    0.148   -0.045    0.147    0.078    1.435    0.093    1.614    0.027    2.859    0.680    0.004   -1.674
+
+==============================================================================================================
+CONTROL TABLE (neighbour_wheel_steps: H-opposite): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pairs                  same item                      value                  null mean                          z
+  synthetic plant                 40      40.000 [3.000 52.000]     0.4124 [0.0000 0.6667]     0.1855 [0.0000 0.3333]     0.0094 [0.0023 0.0154]     8.335 [-0.2406 13.121]
+  dealt wheel                     80      40.000 [3.000 52.000]     0.7601 [0.6667 0.8205]     0.0000 [0.0000 0.0683]     0.0045 [0.0021 0.0068]    -0.2413 [-0.5026 6.147]
+  hand 1                           1                     41.000                     0.7317                     0.0250                     0.0032                      2.733
+  hand 2                           1                     52.000                     0.7885                     0.0683                     0.0068                      4.567
+  hand 3                           1                     39.000                     0.8205                     0.1123                     0.0060                      7.666
+  f66r                             1                      3.000                     0.6667                     0.0000                     0.0023                    -0.2406
+
+CHECKS (fixed in the registration)
+  synthetic plant z >= 3 over synthetic plant (at least 0.9): 34 of 40 satisfy it  -> FAIL
+  dealt wheel z >= 3 over dealt wheel (at most 0.1): 5 of 80 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'synthetic plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +2.733  power 1.00, effect seen at power 0.03066 = 0.17 of the reference  -> no (not z >= 3, power 1.00)
+  hand 2               value +4.567  power 1.00, effect seen at power 0.05175 = 0.29 of the reference  -> holds (z >= 3)
+  hand 3               value +7.666  power 1.00, effect seen at power 0.05323 = 0.30 of the reference  -> holds (z >= 3)
+  f66r                 value -0.2406  power 1.00, effect seen at power 0.03658 = 0.21 of the reference  -> no (not z >= 3, power 1.00)
+  VERDICT: control failed (checks failed: synthetic plant; the units' words are not a verdict)
+  rule sha256 51ca5ad10276122d0fde68712003887272ed7425e134cbf735a29bb20ae11c81, registered 2026-10-26T11:07:23Z; 124 rows, 105 s
+
+==============================================================================================================
+CONTROL TABLE (neighbour_wheel_steps: H-qo-sector): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                   qo words                    o words                      value                  null mean                          z
+  synthetic plant                 40          826 [34.000 1165]          906 [23.000 1314]     0.3516 [0.1832 0.4170]  -0.0057 [-0.0153 -0.0028]        4.341 [2.070 5.389]
+  dealt wheel                     80          826 [34.000 1165]          906 [23.000 1314]   -0.0090 [-0.1164 0.1864]   -0.0027 [-0.0049 0.0000]     -0.1288 [-1.718 3.130]
+  hand 1                           1                        628                        822                    -0.0073                    -0.0001                    -0.1695
+  hand 2                           1                       1165                        989                    -0.0063                    -0.0012                    -0.0871
+  hand 3                           1                       1024                       1314                    -0.1152                    -0.0040                     -1.586
+  f66r                             1                     34.000                     23.000                     0.0224                    -0.0042                     0.4305
+
+CHECKS (fixed in the registration)
+  synthetic plant z >= 3 over synthetic plant (at least 0.9): 35 of 40 satisfy it  -> FAIL
+  dealt wheel z >= 3 over dealt wheel (at most 0.1): 1 of 80 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'synthetic plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value -0.1695  power 0.90, effect seen at power 0.1613 = 0.45 of the reference  -> no (not z >= 3, power 0.90)
+  hand 2               value -0.0871  power 0.51, effect seen at power 0.2276 = 0.64 of the reference  -> weak (power 0.51 under 0.8)
+  hand 3               value -1.586  power 0.33, effect seen at power 0.2693 = 0.75 of the reference  -> weak (power 0.33 under 0.8)
+  f66r                 value +0.4305  power 0.46, effect seen at power 0.2374 = 0.66 of the reference  -> weak (power 0.46 under 0.8)
+  VERDICT: control failed (checks failed: synthetic plant; the units' words are not a verdict)
+  rule sha256 9de247cd20964245361087a031e6cb87f79d5b04dc050c93eb94088474a18607, registered 2026-10-26T11:07:23Z; 124 rows, 275 s
+
+==============================================================================================================
+POST HOC (side stream, outside every rule): ring 1 items with ok or q, two opposite clusters?
+  items: okees 346.9, okey 24.3, okeey 205.8, qokar 226.9, okal 236.2, okal 243.8
+  axial R (doubled angles: two opposite clusters): f57v 0.661, ring 1 dealt anew 0.339 sd 0.167, z +1.93, 7 of 200 dealt wheels as high
+  R (one cluster): f57v 0.466, ring 1 dealt anew 0.378 sd 0.188, z +0.47, 60 of 200 dealt wheels as high
+
+==============================================================================================================
+POST HOC (side stream, outside every rule): what H-opposite stands on
+  hand 1: opposite made by okeey/okey 1.00 pairs, okeeod/tchor 0.02 pairs; without the 9 pairs touching okey or okeey: 32 pairs, value 0.0007, null 0.0020, z -0.24
+  hand 2: opposite made by okeey/okey 3.55 pairs; without the 31 pairs touching okey or okeey: 21 pairs, value 0.0000, null 0.0027, z -0.31
+  hand 3: opposite made by okeey/okey 4.28 pairs, kedar/lkeeol 0.10 pairs; without the 21 pairs touching okey or okeey: 18 pairs, value 0.0056, null 0.0029, z +0.44
+  f66r: opposite made by none; without the 0 pairs touching okey or okeey: 3 pairs, value 0.0000, null 0.0023, z -0.24
+  word items of one ring differing only by e: ring 1 okey / okeey 178.5 deg, ring 1 otey / oty 28.8 deg; opposite on f57v 1, on dealt wheels mean 0.040, as many or more in 8 of 200
+
+==============================================================================================================
+EXAMPLES: the line f76r.3 (RemoteFox's 'qokeey qokey qokeed okedy'; not on f66r, found here) and every e-only pair of f66r
+  f76r.3 (zl, hand 2): yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny
+    yshey -> qokeey: distance > 2; sources r1#29 pchchy 152.3, r1#49 sher 292.4, r3#2 ofchey 335.6, r3#3 shes 348.6, r4#30 sheky 236.3 | r1#37 okeey 205.8; same ring, 53.5 deg apart
+    qokeey -> qokey: distance 1 [del e at 3: E] e-only; sources r1#37 okeey 205.8 | r1#12 okey 24.3; OPPOSITE
+    qokey -> qokeed: distance 2 [ins e at 3: E; y -> d at 4: N]; sources r1#12 okey 24.3 | r1#5 okees 346.9, r1#37 okeey 205.8, r3#6 okeeod 14.1; OPPOSITE
+    qokeed -> okedy: distance > 2; sources r1#5 okees 346.9, r1#37 okeey 205.8, r3#6 okeeod 14.1 | r1#5 okees 346.9, r1#12 okey 24.3, r1#16 rkedam 48.1, r1#26 dshdy 126.7, r1#37 okeey 205.8, r3#6 okeeod 14.1, r3#10 dkedar 56.4, r3#23 kedar 213.8; same item
+    okedy -> shky: distance > 2; sources r1#5 okees 346.9, r1#12 okey 24.3, r1#16 rkedam 48.1, r1#26 dshdy 126.7, r1#37 okeey 205.8, r3#6 okeeod 14.1, r3#10 dkedar 56.4, r3#23 kedar 213.8 | r4#30 sheky 236.3; other rings
+    shky -> qotedy: distance > 2; sources r4#30 sheky 236.3 | r1#25 otey 117.0, r1#26 dshdy 126.7, r3#1 otey 321.2, r4#31 oteeody 258.9; same ring, 22.6 deg apart
+    qotedy -> otedy: distance 1 [del q at 0: X]; sources r1#25 otey 117.0, r1#26 dshdy 126.7, r3#1 otey 321.2, r4#31 oteeody 258.9 | r1#25 otey 117.0, r1#26 dshdy 126.7, r3#1 otey 321.2, r4#31 oteeody 258.9; same item
+    otedy -> shol: distance > 2; sources r1#25 otey 117.0, r1#26 dshdy 126.7, r3#1 otey 321.2, r4#31 oteeody 258.9 | r3#9 lkeeol 39.0, r3#19 deeodal 161.7; same ring, 77.7 deg apart
+    shol -> qoty: distance > 2; sources r3#9 lkeeol 39.0, r3#19 deeodal 161.7 | r1#28 oty 145.8; other rings
+    qoty -> ol: distance > 2; sources r1#28 oty 145.8 | -; 
+    ol -> chedy: distance > 2; sources - | r1#26 dshdy 126.7, r3#15 chedaiin 111.2; 
+    chedy -> aiiny: distance > 2; sources r1#26 dshdy 126.7, r3#15 chedaiin 111.2 | -; 
+  f66r, neighbouring pairs that differ only in e of the core:
+    f66r.53: chdy -> chedy: distance 1 [ins e at 0: E] e-only; sources r1#26 dshdy 126.7 | r1#26 dshdy 126.7, r3#15 chedaiin 111.2; same item
+    f66r.54: qokeeody -> qokeody: distance 1 [del e at 3: E] e-only; sources r3#6 okeeod 14.1 | r4#31 oteeody 258.9; other rings
+    f66r.70: sheol -> shol: distance 1 [del e at 1: E] e-only; sources r1#49 sher 292.4, r3#3 shes 348.6, r3#9 lkeeol 39.0, r4#30 sheky 236.3 | r3#9 lkeeol 39.0, r3#19 deeodal 161.7; same item
+
+done in 282 s; 2151056 word pairs, 441904 alignments cached
