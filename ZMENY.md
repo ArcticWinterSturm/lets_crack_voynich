@@ -13,6 +13,7 @@ Stav k 26. 10. 2026, 08:44.
 
 ## 26. 10. 2026
 
+- 19:26 · **Kolo a f66r psal jeden písař (I228):** `169` a `172` jen na f57v a f66r, z 41 `x` 12 tam; RemoteFoxovo zdůvodnění. Pro testy kolo = ruka 5. → FAKTA I228
 - 18:47 · **Popisky ruky 1 vlna 1 nepřečetla (I227, slabé), planty prošly; ruka 4 se počítá.** → `data/label_readback_floor_run.txt`, FAKTA I227
 - 18:24 · **Loupání slupky (I226, zčásti): sloupnutí běhů `e` vrátí vazbu mezi slovy, ale je to šev a slova rozdělená před `ain`, ne otevřený text; jádro → jádro nic.** → `scripts/peel_page_layer.py`, FAKTA I226
 - 17:39 · **Opis kusů kola nemůže měnit počet `i` (kolo zná jen `aiin`) a počet `e` jen useknutím položky (I224).** Žádný z 544 strojů vlny 1 nezopakuje stránkové kolísání `e` a `i`; počet `i` (a nejspíš `e`) musí psát krok podle stavu, ne opis. Osa pro vlnu 2. → `scripts/wheel_e_inverse.py`, FAKTA I224
