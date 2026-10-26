@@ -1,0 +1,164 @@
+import io
+import os
+import sys
+import json
+import tarfile
+import subprocess
+from pathlib import Path
+
+import pytest
+
+import lamac_api
+import lamac_queue as queue
+import lamac_bootstrap as bootstrap
+
+SCRIPTS = Path(lamac_api.__file__).resolve().parent
+
+
+class BundleApi:
+    def __init__(self, bundles: dict[str, tuple[bytes, dict]]):
+        self.bundles = bundles
+
+    def fetch_bundle(self, version: str) -> tuple[bytes | None, dict | None]:
+        return self.bundles.get(version, (None, None))
+
+
+def make_tree(root: Path, files: dict[str, str]) -> Path:
+    for name, text in files.items():
+        path = root / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text)
+    return root
+
+
+def tree_snapshot(root: Path) -> dict[str, bytes]:
+    return {p.relative_to(root).as_posix(): p.read_bytes() for p in sorted(root.rglob("*")) if p.is_file()}
+
+
+def tarball_of(names: list[str], symlink: str | None = None) -> bytes:
+    buffer = io.BytesIO()
+    with tarfile.open(fileobj=buffer, mode="w:gz") as tar:
+        for name in names:
+            info = tarfile.TarInfo(name)
+            info.size = 1
+            tar.addfile(info, io.BytesIO(b"x"))
+        if symlink:
+            info = tarfile.TarInfo(symlink)
+            info.type = tarfile.SYMTYPE
+            info.linkname = "/etc/passwd"
+            tar.addfile(info)
+    return buffer.getvalue()
+
+
+def old_runner_unpack(tarball: bytes) -> None:
+    """The rule of every runner before box/ (lamac_queue.unpack_bundle up to 26 Oct 2026), frozen here."""
+    with tarfile.open(fileobj=io.BytesIO(tarball), mode="r:gz") as tar:
+        for member in tar.getmembers():
+            if not member.isfile() or "/" in member.name or not member.name.endswith((".py", ".json")):
+                raise ValueError(f"the tarball holds {member.name!r}, not a flat .py or .json file")
+
+
+SOURCE = {
+    "lamac.py": "lamac",
+    "data.json": "{}",
+    "INDEX.md": "index",
+    "box/__init__.py": "",
+    "box/sources/__init__.py": "from box.sources.paths import ROOT\n",
+    "box/sources/paths.py": "from pathlib import Path\nROOT = Path(__file__).resolve().parents[3]\n",
+    "box/sources/README.md": "readme",
+    "box/sources/small.tsv": "a\tb\n",
+    "box/sources/scan.png": "png",
+    "box/sources/__pycache__/paths.cpython-314.pyc": "pyc",
+    "box/sources/paths.sync-conflict-20261026-1.py": "conflict",
+    "plants/view.py": "not box",
+}
+CARRIED = ["box/__init__.py", "box/sources/README.md", "box/sources/__init__.py", "box/sources/paths.py", "box/sources/small.tsv", "data.json", "lamac.py"]
+
+
+def test_bundle_carries_the_box_tree_with_its_folders(tmp_path):
+    source = make_tree(tmp_path / "src", SOURCE)
+    tarball, manifest = lamac_api.build_bundle(source, "v2")
+    assert sorted(manifest["sha256"]) == CARRIED
+    assert sorted(queue.unpack_bundle(tarball)) == CARRIED
+
+
+def test_flat_bundle_is_the_one_an_old_runner_installs(tmp_path):
+    source = make_tree(tmp_path / "src", SOURCE)
+    flat, manifest = lamac_api.build_bundle(source, "v1", subdirs=False)
+    assert sorted(manifest["sha256"]) == ["data.json", "lamac.py"]
+    old_runner_unpack(flat)
+
+    full, _ = lamac_api.build_bundle(source, "v2")
+    with pytest.raises(ValueError, match="box/"):
+        old_runner_unpack(full)
+
+
+def test_new_runner_installs_the_box_tree_and_verifies_it(tmp_path):
+    source = make_tree(tmp_path / "src", SOURCE)
+    api = BundleApi({"v2": lamac_api.build_bundle(source, "v2", seq=51)})
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "old", "notes.txt": "kept", "plants/view.py": "kept"})
+
+    text = queue.install_bundle(api, "v2", scripts)
+
+    assert text == f"deployed v2: {len(CARRIED)} scripts verified, tree swapped"
+    assert tree_snapshot(scripts) == {**{name: SOURCE[name].encode() for name in CARRIED}, "notes.txt": b"kept", "plants/view.py": b"kept"}
+    assert queue.running_version(scripts) == ("v2", "v51")
+    assert queue.install_bundle(api, "v2", scripts) == f"deployed v2: all {len(CARRIED)} scripts were already in place"
+
+
+def test_new_runner_takes_an_old_flat_bundle_and_drops_box(tmp_path):
+    source = make_tree(tmp_path / "src", SOURCE)
+    api = BundleApi({"v2": lamac_api.build_bundle(source, "v2", seq=2), "v1": lamac_api.build_bundle(source, "v1", seq=1, subdirs=False)})
+    scripts = make_tree(tmp_path / "live" / "scripts", {"lamac.py": "old"})
+    queue.install_bundle(api, "v2", scripts)
+    (scripts / "box" / "sources" / "__pycache__").mkdir()
+
+    queue.install_bundle(api, "v1", scripts)
+
+    assert tree_snapshot(scripts) == {"data.json": b"{}", "lamac.py": b"lamac"}
+    assert not (scripts / "box").exists()
+    assert queue.running_version(scripts) == ("v1", "v1")
+
+
+def test_bootstrap_installs_the_box_tree_and_removes_stale_box_files(tmp_path):
+    source = make_tree(tmp_path / "src", SOURCE)
+    tarball, manifest = lamac_api.build_bundle(source, "v2", seq=3)
+    kv = {"voynich/code/current": json.dumps("v2").encode(), "voynich/code/v2": tarball, "voynich/code/v2/manifest": json.dumps(manifest).encode()}
+
+    class FakeStore:
+        def get(self, key):
+            return kv[key]
+
+    scripts = make_tree(tmp_path / "voynich" / "scripts", {"box/gone/old.py": "stale", "plants/view.py": "kept"})
+    bootstrap.install_code(FakeStore(), scripts)
+    assert tree_snapshot(scripts) == {**{name: SOURCE[name].encode() for name in CARRIED}, "plants/view.py": b"kept"}
+    assert not (scripts / "box" / "gone").exists()
+    assert queue.running_version(scripts) == ("v2", "v3")
+
+
+@pytest.mark.parametrize("name", ["../evil.py", "/etc/evil.py", "box/../../evil.py", "box/./x.py", "box//x.py", "box\\..\\x.py", "plants/x.py", "box/x.png", "box/__pycache__/x.py", "INDEX.md"])
+def test_unpack_refuses_a_path_outside_scripts_or_box(name):
+    with pytest.raises(ValueError, match="not a top-level"):
+        queue.unpack_bundle(tarball_of(["lamac.py", name]))
+    with pytest.raises(ValueError, match="not a top-level"):
+        bootstrap.verified_bundle(tarball_of(["lamac.py", name]), {})
+
+
+def test_unpack_refuses_a_symlink_under_box():
+    with pytest.raises(ValueError, match="box/link.py"):
+        queue.unpack_bundle(tarball_of(["lamac.py"], symlink="box/link.py"))
+
+
+def test_box_imports_from_an_unpacked_tree(tmp_path):
+    api = BundleApi({"v9": lamac_api.build_bundle(SCRIPTS, "v9")})
+    tree = tmp_path / "pool"
+    (tree / "scripts").mkdir(parents=True)
+    (tree / "data").mkdir()
+    queue.install_bundle(api, "v9", tree / "scripts")
+    assert (tree / "scripts" / "box" / "sources" / "README.md").is_file()
+
+    probe = "import box.sources, box.wheel, box.control; from box.sources import paths; print(paths.ROOT, paths.READINGS_BUNDLE.is_file())"
+    env = dict(os.environ, PYTHONPATH=str(tree / "scripts"))
+    done = subprocess.run([sys.executable, "-c", probe], cwd=tree / "data", env=env, capture_output=True, text=True, timeout=60, check=False)
+    assert done.returncode == 0, done.stderr
+    assert done.stdout.split() == [str(tree.resolve()), "True"]

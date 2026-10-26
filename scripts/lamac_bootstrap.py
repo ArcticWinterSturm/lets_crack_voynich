@@ -57,6 +57,8 @@ PYTHONS = ("3.14", "3.13")
 HOST_NAME = re.compile(r"[a-z0-9][a-z0-9-]*")
 DATA_MARKER = ".data_bundle_sha256"
 BUNDLE_SUFFIXES = (".py", ".json")
+BUNDLE_SUBDIR = "box"
+SUBDIR_SUFFIXES = (".py", ".json", ".md", ".tsv")
 TOP_LEVEL_DATA = ("pyproject.toml", "uv.lock")
 REQUEST_TIMEOUT = 120
 CHUNK = 1 << 20
@@ -130,15 +132,63 @@ def install_code(store: Store, scripts: Path) -> str:
     files = verified_bundle(tarball, manifest["sha256"])
 
     scripts.mkdir(parents=True, exist_ok=True)
-    stale = [path for path in scripts.iterdir() if path.is_file() and path.suffix in BUNDLE_SUFFIXES and path.name not in files]
+    stale = [path for path in code_files(scripts) if bundle_name(path, scripts) not in files]
     for path in stale:
         path.unlink()
+    remove_empty_dirs(scripts / BUNDLE_SUBDIR)
     for name, (data, mode) in files.items():
-        (scripts / name).write_bytes(data)
-        (scripts / name).chmod(mode)
+        target = scripts / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+        target.chmod(mode)
     record_deployed(scripts, manifest)
     return f"{version}: {len(files)} scripts verified and installed, {len(stale)} stale removed"
 
+
+def code_files(scripts: Path, subdirs: bool = True) -> list[Path]:
+    """
+    The files a code bundle carries: the top-level .py and .json files and, with `subdirs`, every .py, .json,
+    .md and .tsv file under box/ (is_bundle_path; no __pycache__, no sync-conflict copy). Lives here, not in
+    lamac_api, because this bootstrap (stdlib only) removes the stale ones the same way a deploy does. A runner
+    older than the subfolder refuses a bundle with box/ in it; `lamac_api.py deploy --flat` builds one without.
+    """
+    found = [path for path in scripts.iterdir() if path.is_file()]
+    nested = scripts / BUNDLE_SUBDIR
+    if subdirs and nested.is_dir():
+        found += [path for path in nested.rglob("*") if path.is_file()]
+    return sorted(path for path in found if is_bundle_path(bundle_name(path, scripts)))
+
+
+def bundle_name(path: Path, scripts: Path) -> str:
+    """The name a file has in the bundle and its manifest: its path under scripts/, parts joined by `/`."""
+    return path.relative_to(scripts).as_posix()
+
+
+def is_bundle_path(name: str) -> bool:
+    """
+    Whether a code bundle may carry `name` (relative to scripts/): a top-level .py or .json file, or a .py,
+    .json, .md or .tsv file under box/. Never an absolute path, `..`, `.`, an empty part or a backslash, so an
+    unpacked bundle cannot write outside scripts/; never __pycache__ nor a sync-conflict copy.
+    """
+    parts = name.split("/")
+    if "\\" in name or ".sync-conflict-" in name or "__pycache__" in parts or any(part in ("", ".", "..") for part in parts):
+        return False
+    if len(parts) == 1:
+        return name.endswith(BUNDLE_SUFFIXES)
+    return parts[0] == BUNDLE_SUBDIR and name.endswith(SUBDIR_SUFFIXES)
+
+
+def remove_empty_dirs(root: Path) -> None:
+    """
+    Every directory under `root` (and `root`) left empty once a deploy removed its files: an empty folder of a
+    package the bundle dropped would still import, as a namespace package.
+    """
+    if not root.is_dir():
+        return
+
+    for path in sorted((p for p in [root, *root.rglob("*")] if p.is_dir()), reverse=True):
+        if not any(path.iterdir()):
+            path.rmdir()
 
 def deployed_record(scripts: Path) -> Path:
     """
@@ -159,16 +209,16 @@ def record_deployed(scripts: Path, manifest: dict) -> None:
 def verified_bundle(tarball: bytes, wanted: dict[str, str]) -> dict[str, tuple[bytes, int]]:
     """
     {file: (bytes, mode)} of a code bundle whose files match the manifest's sha256 exactly (same names, same
-    hashes); anything but flat .py and .json files is refused.
+    hashes); a member is_bundle_path refuses (outside scripts/, outside box/, another suffix) refuses the bundle.
 
     Raises:
-        ValueError: On a nested member or one neither .py nor .json, or any difference from the manifest.
+        ValueError: On a member that is not a file a bundle carries, or any difference from the manifest.
     """
     files = {}
     with tarfile.open(fileobj=io.BytesIO(tarball), mode="r:gz") as tar:
         for member in tar.getmembers():
-            if not member.isfile() or "/" in member.name or not member.name.endswith(BUNDLE_SUFFIXES):
-                raise ValueError(f"the code bundle holds {member.name!r}, not a flat .py or .json file")
+            if not member.isfile() or not is_bundle_path(member.name):
+                raise ValueError(f"the code bundle holds {member.name!r}, not a top-level .py or .json file nor a file under {BUNDLE_SUBDIR}/")
             files[member.name] = (tar.extractfile(member).read(), member.mode)
 
     got = {name: hashlib.sha256(data).hexdigest() for name, (data, _) in files.items()}

@@ -167,7 +167,6 @@ from lamac_api import TRY_TOPIC  # noqa: E402
 from lamac_api import SLOT_CAPS  # noqa: E402
 from lamac_api import topic_of  # noqa: E402
 from lamac_api import job_family  # noqa: E402
-from lamac_api import code_files, BUNDLE_SUFFIXES  # noqa: E402
 from lamac_api import git_revision  # noqa: E402
 from lamac_api import TRY_PREFIX  # noqa: E402
 from lamac_api import TRY_ANY_HOST  # noqa: E402
@@ -178,6 +177,11 @@ from lamac_api import SKIPPED_TOPIC  # noqa: E402
 from lamac_api import METRIC_CORES_TOTAL  # noqa: E402
 from lamac_bootstrap import deployed_record  # noqa: E402
 from lamac_bootstrap import record_deployed  # noqa: E402
+from lamac_bootstrap import code_files  # noqa: E402
+from lamac_bootstrap import bundle_name  # noqa: E402
+from lamac_bootstrap import BUNDLE_SUBDIR  # noqa: E402
+from lamac_bootstrap import is_bundle_path  # noqa: E402
+from lamac_bootstrap import remove_empty_dirs  # noqa: E402
 
 POLL_SECONDS = 20
 REAP_EVERY = 300
@@ -1360,11 +1364,11 @@ def log(text: str) -> None:
 def install_bundle(api: Api, version: str | None, scripts: Path) -> str:
     """
     The code bundle `version` from the store installed as `scripts`. Its files are checked against the
-    manifest's sha256 three times: in the tarball, in `<scripts>.new` (the current tree without its top-level
-    .py and .json files, plus the bundle's), and once swapped in (`scripts` -> `<scripts>.old`, `<scripts>.new` ->
-    `scripts`); a mismatch after the swap swaps the old tree back. A tree already equal to the manifest is
-    left alone (the machine the bundle comes from, a synced copy of it). Any failure raises and leaves the
-    old tree in place.
+    manifest's sha256 three times: in the tarball, in `<scripts>.new` (the current tree without the files a
+    bundle carries, code_files: top-level .py and .json, the tree under box/; plus the bundle's), and once
+    swapped in (`scripts` -> `<scripts>.old`, `<scripts>.new` -> `scripts`); a mismatch after the swap swaps
+    the old tree back. A tree already equal to the manifest is left alone (the machine the bundle comes from,
+    a synced copy of it). Any failure raises and leaves the old tree in place.
 
     Returns:
         The answer for the order, `deployed <version> …`.
@@ -1390,9 +1394,12 @@ def install_bundle(api: Api, version: str | None, scripts: Path) -> str:
     shutil.copytree(scripts, new, ignore=shutil.ignore_patterns("__pycache__", ".ruff_cache", "*.sync-conflict-*"))
     for path in code_files(new):
         path.unlink()
+    remove_empty_dirs(new / BUNDLE_SUBDIR)
     for name, (data, mode) in files.items():
-        (new / name).write_bytes(data)
-        (new / name).chmod(mode)
+        target = new / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+        target.chmod(mode)
     try:
         check_hashes(installed_hashes(new), wanted, f"the unpacked {new.name}")
     except ValueError:
@@ -1436,18 +1443,23 @@ def running_version(scripts: Path) -> tuple[str, str | None]:
 
 
 def unpack_bundle(tarball: bytes) -> dict[str, tuple[bytes, int]]:
-    """{file: (bytes, mode)} of a bundle; anything but flat .py and .json files is refused, nothing touches the disk."""
+    """
+    {file: (bytes, mode)} of a bundle, the file named by its path under scripts/ (`box/sources/paths.py`); a
+    member is_bundle_path refuses (absolute, `..`, outside box/, another suffix) refuses the whole bundle before
+    anything touches the disk. A runner older than this read every `/` as a refusal: it answers such a bundle
+    `deploy failed` and keeps its tree (the reason for `deploy --flat` first, see lamac_api's Code).
+    """
     files = {}
     with tarfile.open(fileobj=io.BytesIO(tarball), mode="r:gz") as tar:
         for member in tar.getmembers():
-            if not member.isfile() or "/" in member.name or not member.name.endswith(BUNDLE_SUFFIXES):
-                raise ValueError(f"the tarball holds {member.name!r}, not a flat .py or .json file")
+            if not member.isfile() or not is_bundle_path(member.name):
+                raise ValueError(f"the tarball holds {member.name!r}, not a top-level .py or .json file nor a file under {BUNDLE_SUBDIR}/")
             files[member.name] = (tar.extractfile(member).read(), member.mode & 0o777 or 0o644)
     return files
 
 
 def installed_hashes(scripts: Path) -> dict[str, str]:
-    return {path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in code_files(scripts)}
+    return {bundle_name(path, scripts): hashlib.sha256(path.read_bytes()).hexdigest() for path in code_files(scripts)}
 
 
 def check_hashes(found: dict[str, str], wanted: dict[str, str], where: str) -> None:

@@ -69,12 +69,13 @@ Control the control plane is the only way to operate the pool; ssh is for debugg
        `voynich/nice/<host>`, `voynich/slots/<host>` and `voynich/cores/<host>` = {"value", "time"} (no TTL) keep
        the last `nice`, `slots` and cap ("all" or "spare") across a restart or a deploy; at the runner's start
        the stored cap overrides --all-cores either way and the stored slots override --slots.
-Code   `lamac_api.py deploy` packs scripts/*.py into a tar.gz with a manifest {"version", "seq", "sha256":
-       {file: hash}} (`seq` the deploy's number from the counter `voynich/code/seq`, shown as v<seq>; the
+Code   `lamac_api.py deploy` packs scripts/*.py, scripts/*.json and the tree under scripts/box/ (.py, .json,
+       .md, .tsv; lamac_bootstrap.code_files) into a tar.gz with a manifest {"version", "seq", "sha256":
+       {path under scripts/: hash}} (`seq` the deploy's number from the counter `voynich/code/seq`, shown as v<seq>; the
        long version stays the bundle's key), stores them as `voynich/code/<version>` and `voynich/code/<version>/manifest` (TTL 30 days),
        sets `voynich/code/current` and sends `deploy <version>` to every host. The runner downloads both,
        checks every file of the tarball against the manifest, builds `scripts.new` (the current tree without
-       its top-level .py files, plus the bundle's), checks it again, swaps it in (`scripts` -> `scripts.old`,
+       the files a bundle carries, plus the bundle's), checks it again, swaps it in (`scripts` -> `scripts.old`,
        `scripts.new` -> `scripts`), checks the installed files a third time (a mismatch swaps the old tree
        back), removes `scripts.old`, answers `deployed <version>` and re-executes; a failure answers
        `deploy failed: <why>` and leaves the old tree as it was. A tree already equal to the manifest (the
@@ -82,7 +83,9 @@ Code   `lamac_api.py deploy` packs scripts/*.py into a tar.gz with a manifest {"
        started with, so a fix of a measurement needs `pause` -> `deploy` -> `resume`. An older version still
        in the store is a rollback: `command all deploy <version>`. Each deploy keeps the last KEEP_BUNDLES
        bundles by `seq` (plus `current` and any version a live machine beats or a pending order names) and
-       removes the older ones; the TTL is the fallback.
+       removes the older ones; the TTL is the fallback. A runner older than box/ refuses every bundle with a
+       `/` in a name (`deploy failed`, the old tree stays, the hourly catch-up fails the same way), so box/ came
+       in two phases: `deploy --flat` (the new runner, no box/) until every machine beats it, then `deploy`.
 Metrics compute accounting in rfox_api's metrics (claim METRICS_ALL, `lamac_api_setup.py claims --add
        METRICS_ALL`): every METRIC_EVERY seconds each runner increments `voynich_core_10min` (tag `host`) and
        `voynich_core_10min_total` (no tag) by the jobs it runs at that moment, so one core busy for ten minutes
@@ -109,7 +112,7 @@ python scripts/lamac_api.py purge hruba_ 're:^sito_\\d+of600_ofr_c23-' [--topic 
 python scripts/lamac_api.py command t14 restart        (also: pause, resume, drain, stop <job>, deploy <version>, nice <n>, slots <n|all|spare>)
 python scripts/lamac_api.py command all pause
 python scripts/lamac_api.py commands                   (pending orders and the last answers)
-python scripts/lamac_api.py deploy [--only rpi5,vps]   (the code of this tree to every runner)
+python scripts/lamac_api.py deploy [--only rpi5,vps] [--flat]   (the code of this tree to every runner)
 python scripts/lamac_api.py logs vps [--lines 50]
 python scripts/lamac_api.py metrics                    (core-ten-minutes and core-hours per host and for the pool)
 python scripts/lamac_api.py try [--hosts vps,rfoxstaging] probe.py [args…]   (a quick test on the pool, no deploy)
@@ -150,7 +153,9 @@ from dataclasses import replace
 from dataclasses import dataclass
 from collections.abc import Callable
 from collections.abc import Iterator
+from lamac_bootstrap import code_files
 from lamac_api_setup import known_hosts
+from lamac_bootstrap import bundle_name
 from concurrent.futures import ThreadPoolExecutor
 
 QUEUE = "voynich_lamac"
@@ -265,7 +270,7 @@ def main() -> None:
             order = api.send_command(host, args.order, args.argument)
             print(f"{host}: {describe_order(order)} sent ({order['id']}); the runner answers within a round, see `commands`")
     elif args.command == "deploy":
-        deploy(api, args.only.split(",") if args.only else known_hosts(api))
+        deploy(api, args.only.split(",") if args.only else known_hosts(api), args.flat)
     elif args.command == "logs":
         text = api.runner_log(args.host)
         if text is None:
@@ -401,18 +406,20 @@ def describe_order(order: dict) -> str:
     return order.get("command", "?") + (f" {argument}" if argument is not None else "")
 
 
-def deploy(api: Api, hosts: list[str]) -> None:
+def deploy(api: Api, hosts: list[str], flat: bool = False) -> None:
     """
-    The code of this tree into the store and the order `deploy <version>` to every host; then up to DEPLOY_WAIT
+    The code of this tree into the store (`flat`: without scripts/box/, for runners older than the subfolder)
+    and the order `deploy <version>` to every host; then up to DEPLOY_WAIT
     seconds for the answers of the hosts that beat, one line per host as it answers. A host that does not
     beat keeps the order for a day and installs it when its runner comes back. Bundles older than the last
     KEEP_BUNDLES go from the store (prune_bundles).
     """
     version = code_version(SCRIPTS_DIR)
     seq = api.next_seq()
-    tarball, manifest = build_bundle(SCRIPTS_DIR, version, seq)
+    tarball, manifest = build_bundle(SCRIPTS_DIR, version, seq, subdirs=not flat)
     api.put_bundle(version, tarball, manifest)
-    print(f"v{seq} {version}: {len(manifest['sha256'])} scripts, {len(tarball) // 1024} kB in the store", flush=True)
+    nested = sum("/" in name for name in manifest["sha256"])
+    print(f"v{seq} {version}: {len(manifest['sha256'])} files ({nested} under box/{', --flat' if flat else ''}), {len(tarball) // 1024} kB in the store", flush=True)
 
     alive = api.machines()
     orders = {host: api.send_command(host, "deploy", version) for host in hosts}
@@ -487,34 +494,25 @@ def git_revision(scripts: Path) -> str | None:
     return commit + ("+dirty" if dirty else "")
 
 
-def build_bundle(scripts: Path, version: str, seq: int | None = None) -> tuple[bytes, dict]:
+def build_bundle(scripts: Path, version: str, seq: int | None = None, subdirs: bool = True) -> tuple[bytes, dict]:
     """
-    A tar.gz of the top-level scripts/*.py and scripts/*.json (no sync-conflict copies) and its manifest {"version", "seq",
-    "sha256": {file: hash}}; every file is read once, so the hash is of the very bytes packed.
+    A tar.gz of the files code_files picks (top-level scripts/*.py and *.json, with `subdirs` the tree under
+    scripts/box/ too) and its manifest {"version", "seq", "sha256": {path under scripts/: hash}}; every file is
+    read once, so the hash is of the very bytes packed.
     """
     buffer = io.BytesIO()
     hashes = {}
     with tarfile.open(fileobj=buffer, mode="w:gz") as tar:
-        for path in code_files(scripts):
+        for path in code_files(scripts, subdirs):
             data = path.read_bytes()
-            hashes[path.name] = hashlib.sha256(data).hexdigest()
-            info = tarfile.TarInfo(path.name)
+            name = bundle_name(path, scripts)
+            hashes[name] = hashlib.sha256(data).hexdigest()
+            info = tarfile.TarInfo(name)
             info.size = len(data)
             info.mtime = int(path.stat().st_mtime)
             info.mode = path.stat().st_mode & 0o777
             tar.addfile(info, io.BytesIO(data))
     return buffer.getvalue(), {"version": version, "seq": seq, "sha256": hashes}
-
-
-BUNDLE_SUFFIXES = (".py", ".json")
-
-
-def code_files(scripts: Path) -> list[Path]:
-    """
-    The files a bundle carries: the top-level .py files and the .json data a job reads beside them (found through
-    lamac.bundle_file), without Syncthing's conflict copies.
-    """
-    return sorted(p for p in scripts.iterdir() if p.is_file() and p.suffix in BUNDLE_SUFFIXES and ".sync-conflict-" not in p.name)
 
 
 def release_skipped(api: Api, skip: list[str]) -> tuple[int, int]:
@@ -1448,6 +1446,7 @@ def parse_args() -> argparse.Namespace:
     sub.add_parser("commands", help="pending orders and the last answers of the runners")
     d = sub.add_parser("deploy", help="pack scripts/*.py into the store and order every runner to install it and re-execute")
     d.add_argument("--only", default=None, help="comma-separated machine names; default every known host (HOSTS plus the store)")
+    d.add_argument("--flat", action="store_true", help="leave scripts/box/ out: the bundle a runner older than the subfolder installs (two-phase deploy)")
     sub.add_parser("metrics", help="core-ten-minutes and core-hours the runners reported, per host and for the pool")
     lg = sub.add_parser("logs", help="the last lines of a runner's log, from the store")
     lg.add_argument("host")
