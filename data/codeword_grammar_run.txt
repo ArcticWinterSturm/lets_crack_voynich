@@ -1,0 +1,293 @@
+Can a coding of Latin built from a grammar that does NOT come out of the manuscript write text with the build of
+the manuscript? The words of the manuscript carry about 10 bits as types (I119, as Latin) but are spelled almost
+without rest by a positional grammar (spelling / H type 1.22 to 1.25, the ceiling of words drawn from the unit
+bigram; about 0.4 bits over H type a transition), and no letter-by-letter substitution gives that (1.2 to 1.8 bits a
+transition, low_entropy_substitution). Two candidates, one run, the whole profile, a pass rule fixed before the run.
+
+reading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first 10000 tokens each; plants on the lines of hand 2
+
+Pass rule (fixed before the run): a candidate fits only when, at one point of the grid below, the range of its 25
+  Latin texts overlaps the range of hands 1 to 3 in EVERY column of COLUMNS (H inside, length, types M1, H type,
+  ratio, bits/tr, s-e, c-e, seam, colour, F1 after the shuffle in the line); a partial hit does not count; nothing
+  is added after a look. italianmed is printed beside, not in the verdict.
+Grid of the axes (declared before the run; 14 points)
+  (i)  grammar {A wheel frames, B random} x vocabulary {all types, top 2000 + rest nearest, top 800 + rest nearest}
+       x seam start {table (plant W, manuscript seam table), own (the grammar's front options)}      12 points
+  (ii) syllable -> structured unit x seam start {table, own}                                           2 points
+  fixed on every point: PHI 0.25, errors 0.04, the shuffle in the line, Zipf by length. Lemmata left out.
+Prediction of voynich-24 (as given by the controller): (ii) gives types as Latin (3 000 to 4 000) and H type 11 to
+  12.5 -> fails on the types; (i) reaches types and H type by construction, s-e / c-e, the seam and bits/tr decide;
+  the grammar of the wheel's frames gives s-e below the hands (the frame independent of the core), unless the core
+  is chosen by the frame - that would be a result about how to build code words.
+Prediction of the agent (written before the run; the hands' numbers known from earlier runs, no candidate run):
+  hands        H inside 2.06 to 2.22, length 4.3 to 4.5, types M1 1 680 to 2 300, H type 9.05 to 9.96, ratio 1.22 to
+               1.25, bits/tr about 0.40, s-e 0.18 to 0.23, c-e 0.22 to 0.23, seam 0.11 to 0.24, colour 0.13 to 0.19,
+               F1 about 0.
+  colour       no candidate has anything that works by the page; Latin under every code earlier <= 0.05 -> colour
+               fails on every point of the grid, so by the rule no candidate fits; the verdict is then which
+               columns BESIDE colour a candidate reaches.
+  (i) A all    types M1 3 500 to 5 500 (hi), H type 10.1 to 12.5 (hi, lossless); length 3.5 to 5; H inside 1.6 to
+               2.1; ratio 1.0 to 1.2; bits/tr 0.1 to 0.4 (a product grammar is what the unit bigram models); s-e
+               0.05 to 0.15 (lo), c-e 0.05 to 0.2 (lo); seam 0.05 to 0.2; F1 0.
+  (i) A top 2000 / 800   types M1 and H type fall into or below the hands (top 800: below), the rest as A all.
+  (i) B        H inside 2.6 to 3.3 (hi), bits/tr 0.5 to 1.0 (random option strings the bigram cannot model), types and
+               H type as A; B differs from A in H inside and bits/tr -> the wheel's geometry (tall sign + run of e)
+               carries the low H inside.
+  (ii)         length 7 to 9 (hi: a lossless vowel as a run of e costs 1.3 or more units a syllable alone, so ~1.6
+               units a syllable cannot be reached losslessly), types M1 3 500 to 5 500 (hi), H type 10.1 to 12.5
+               (hi), H inside 1.8 to 2.5, bits/tr 0.5 to 1.0.
+  fit          no point fits all columns (colour); beside colour the nearest is A top 2000 with seam table.
+Checks (pass rules, fixed before the run)
+  N0     N0 through this writer must fail at least one column besides colour (else the profile does not see a
+         letter substitution).
+  RATIO  the words of the hands' unit bigram give bits/tr inside the hands' range widened by NEAR (0.1).
+  GEOM   (not a check of the tool, a reading of the result) grammar B giving the same as A in every column means the
+         geometry of the wheel carries nothing in this measure; a legitimate result, not an error.
+Changes of the tool after a look at the manuscript: none. A test run on every 9th text (3 Latin, 2 italianmed texts; it
+printed the hands and every point of the grid) was made before the full run and changed nothing.
+
+wheel alphabet (21): e o d s y k r l t v ar al f aiin x m p am a aiir q
+grammar A: front - o l d r; core (k | t | p | f) + e x 0..4; back - d l r m y dy aiin
+
+========================================================================================================================
+MANUSCRIPT (same code)
+  text                          H inside    length  types M1    H type     ratio   bits/tr       s-e       c-e      seam    colour        F1  types M0  spelling  F1 plain
+  hand 1                           2.214     4.324      2278     9.547     1.235     0.421     0.197     0.223     0.113     0.193     0.002      2470    11.788         -
+  hand 2                           2.060     4.489      1678     9.051     1.249     0.411     0.225     0.232     0.231     0.128     0.000      2026    11.306         -
+  hand 3                           2.219     4.488      2304     9.959     1.223     0.404     0.179     0.217     0.241     0.147     0.000      2658    12.176         -
+  hand 1, rs_hook                  2.202     4.324      2216     9.468     1.238     0.424     0.202     0.225     0.103     0.176     0.001      2408    11.724         -
+  hand 2, rs_hook                  2.047     4.489      1642     8.996     1.249     0.408     0.226     0.231     0.233     0.129     0.001      1980    11.238         -
+  hand 3, rs_hook                  2.207     4.488      2208     9.905     1.223     0.402     0.183     0.216     0.242     0.147     0.000      2596    12.113         -
+  check: hands' unit bigram        2.248     4.395      3616     9.790     1.239     0.434     0.198     0.194     0.001     0.001     0.000      3616    12.131         -
+  [19 s]
+
+========================================================================================================================
+LATIN: 25 texts
+  1/25 latin_aegidius_corboliensis_medicaminum: 10000 words, 4833 types
+  2/25 latin_alphita: 10000 words, 3770 types
+  3/25 latin_bacon_secretum_secretorum: 10000 words, 3160 types
+  4/25 latin_baldo_novus_esopus: 9058 words, 4059 types
+  5/25 latin_bernard_gordon_de_crisi: 10000 words, 2580 types
+  6/25 latin_carpini_historia_mongalorum: 10000 words, 3083 types
+  7/25 latin_de_bury_philobiblon: 10000 words, 5413 types
+  8/25 latin_de_mirabilibus_mundi: 9277 words, 2948 types
+  9/25 latin_gesta_romanorum: 10000 words, 2856 types
+  10/25 latin_herbarium_egerton747: 10000 words, 2935 types
+  11/25 latin_kalila_et_dimna: 10000 words, 3222 types
+  12/25 latin_kempis_imitatio_christi: 10000 words, 3488 types
+  13/25 latin_legenda_aurea: 10000 words, 3947 types
+  14/25 latin_libellus_de_ingenio_bonae_nativitatis: 10000 words, 2692 types
+  15/25 latin_macer_floridus: 10000 words, 3195 types
+  16/25 latin_michael_scot_liber_introductorius: 10000 words, 3092 types
+  17/25 latin_oresme_de_monetis: 9768 words, 2887 types
+  18/25 latin_petrarch_contra_medicum: 10000 words, 4125 types
+  19/25 latin_platearius_practica: 10000 words, 3004 types
+  20/25 latin_poggio_facetiae: 10000 words, 4228 types
+  21/25 latin_septem_sapientum: 7976 words, 2423 types
+  22/25 latin_torrella_imaginibus_astrologicis: 10000 words, 3593 types
+  23/25 latin_trotula: 10000 words, 3265 types
+  24/25 latin_vita_caroli_iv: 10000 words, 3511 types
+  25/25 latin_viterbo_de_balneis: 4815 words, 1312 types
+
+  latin: median [min max] over the texts
+  point                                 H inside                length              types M1                H type                 ratio               bits/tr                   s-e                   c-e                  seam                colour                    F1              types M0              spelling              F1 plain
+  i A all table              2.797 [2.701 2.878]   3.312 [2.969 4.059]      3134 [2115 5600]10.677 [10.137 11.959]   1.134 [1.113 1.149]   0.334 [0.280 0.366]   0.099 [0.068 0.127]   0.243 [0.204 0.296]   0.149 [0.029 0.291]   0.032 [0.013 0.098]   0.000 [0.000 0.005]      3834 [3166 5600]12.087 [11.336 13.677]   0.085 [0.017 0.214]
+  i A all own                2.835 [2.736 2.862]   3.389 [3.083 4.205]      3450 [2475 5422]10.813 [10.217 12.108]   1.146 [1.128 1.176]   0.360 [0.322 0.412]   0.093 [0.065 0.109]   0.221 [0.167 0.256]   0.158 [0.133 0.194]   0.039 [0.017 0.090]   0.000 [0.000 0.002]      3950 [3263 5818]12.342 [11.572 14.241]   0.045 [0.004 0.146]
+  i A top 2000 table         2.836 [2.791 2.882]   3.119 [2.872 3.486]      2078 [1616 2832] 10.276 [9.622 11.009]   1.138 [1.122 1.174]   0.344 [0.304 0.426]   0.110 [0.092 0.131]   0.236 [0.180 0.273]   0.145 [0.059 0.214]   0.035 [0.006 0.092]   0.000 [0.000 0.005]      2716 [2468 3207]11.642 [10.804 12.922]   0.093 [0.009 0.181]
+  i A top 2000 own           2.856 [2.831 2.868]   3.194 [3.010 3.548]      2518 [1996 3076] 10.457 [9.907 11.159]   1.146 [1.135 1.172]   0.363 [0.337 0.419]   0.100 [0.088 0.116]   0.219 [0.178 0.245]   0.168 [0.141 0.192]   0.036 [0.007 0.065]   0.000 [0.000 0.002]      3000 [2829 3339]11.932 [11.419 13.044]   0.049 [0.003 0.135]
+  i A top 800 table          2.809 [2.740 2.891]   2.833 [2.607 3.028]        990 [804 1287]   9.341 [8.749 9.788]   1.156 [1.133 1.190]   0.380 [0.323 0.461]   0.185 [0.164 0.206]   0.241 [0.220 0.293]   0.154 [0.070 0.234]  0.009 [-0.005 0.028]   0.000 [0.000 0.004]      1550 [1303 1797] 10.815 [9.978 11.643]   0.059 [0.007 0.169]
+  i A top 800 own            2.846 [2.809 2.860]   2.924 [2.759 3.133]      1476 [1140 1952]  9.691 [9.243 10.000]   1.152 [1.137 1.183]   0.373 [0.340 0.443]   0.160 [0.147 0.172]   0.262 [0.235 0.282]   0.174 [0.123 0.208]  0.010 [-0.002 0.045]   0.000 [0.000 0.002]      1842 [1772 1965]11.157 [10.595 11.802]   0.033 [0.001 0.119]
+  i B all table              2.925 [2.817 3.076]   3.356 [3.013 4.175]      3530 [2311 5163]10.839 [10.138 12.051]   1.183 [1.137 1.305]   0.457 [0.341 0.709]   0.118 [0.070 0.152]   0.344 [0.308 0.387]   0.191 [0.059 0.271]  0.009 [-0.004 0.034]   0.001 [0.000 0.007]      4073 [3268 5926]12.626 [11.636 15.723]   0.089 [0.016 0.305]
+  i B all own                2.883 [2.761 3.024]   3.448 [3.135 4.279]      3684 [3038 5876]10.806 [10.225 12.164]   1.190 [1.123 1.293]   0.465 [0.303 0.674]   0.113 [0.066 0.145]   0.326 [0.300 0.366]   0.145 [0.117 0.168]   0.008 [0.000 0.026]   0.000 [0.000 0.002]      3938 [3209 5876]12.878 [11.680 15.724]   0.049 [0.003 0.136]
+  i B top 2000 table         2.859 [2.726 3.013]   3.165 [3.015 3.521]      2301 [1845 2728] 10.251 [9.840 10.964]   1.161 [1.110 1.242]   0.396 [0.270 0.588]   0.164 [0.141 0.177]   0.335 [0.303 0.385]   0.171 [0.076 0.280]  0.010 [-0.004 0.024]   0.000 [0.000 0.008]      2830 [2559 3112]11.826 [11.087 13.622]   0.079 [0.009 0.275]
+  i B top 2000 own           2.825 [2.719 2.959]   3.269 [3.069 3.583]      2766 [2052 3229] 10.443 [9.998 11.097]   1.152 [1.114 1.222]   0.376 [0.277 0.538]   0.147 [0.111 0.163]   0.342 [0.311 0.363]   0.150 [0.104 0.174]  0.012 [-0.002 0.023]   0.000 [0.000 0.002]      2972 [2828 3229]11.962 [11.466 13.564]   0.039 [0.001 0.111]
+  i B top 800 table          2.808 [2.707 2.984]   2.875 [2.693 3.067]        972 [852 1413]   9.347 [8.940 9.791]   1.153 [1.125 1.240]   0.377 [0.307 0.577]   0.249 [0.213 0.303]   0.271 [0.229 0.325]   0.185 [0.070 0.338]  0.007 [-0.005 0.035]   0.001 [0.000 0.005]      1636 [1244 1853]10.854 [10.150 12.137]   0.066 [0.004 0.235]
+  i B top 800 own            2.752 [2.682 2.921]   2.965 [2.781 3.174]      1578 [1177 1989]  9.654 [9.161 10.090]   1.135 [1.111 1.208]   0.327 [0.269 0.504]   0.211 [0.163 0.243]   0.335 [0.287 0.394]   0.158 [0.132 0.192]  0.009 [-0.011 0.024]   0.000 [0.000 0.002]      1858 [1649 1989]10.951 [10.322 12.193]   0.035 [0.001 0.110]
+  ii syllable table          2.327 [2.229 2.389]  9.076 [8.379 10.501]      3724 [3048 5543]10.916 [10.133 12.220]   2.144 [2.012 2.295]   1.239 [1.181 1.313]   0.197 [0.098 0.233]   0.285 [0.184 0.373]   0.134 [0.060 0.294]  0.021 [-0.002 0.050]   0.001 [0.000 0.007]      4138 [3256 5959]23.482 [22.154 26.617]   0.107 [0.012 0.366]
+  ii syllable own            2.365 [2.276 2.422]  9.182 [8.537 10.641]      4316 [3347 6227]11.157 [10.670 12.408]   2.132 [2.008 2.264]   1.247 [1.188 1.330]   0.187 [0.101 0.230]   0.265 [0.165 0.340]   0.267 [0.178 0.341]  0.022 [-0.001 0.054]   0.000 [0.000 0.003]      4541 [3852 6443]24.137 [22.733 27.513]   0.057 [0.008 0.205]
+  N0 letter                  3.351 [3.286 3.397]   5.841 [5.437 6.753]      3576 [2811 5859]10.880 [10.249 12.195]   2.081 [1.967 2.215]   1.745 [1.655 1.828]   0.292 [0.176 0.343]   0.214 [0.151 0.291]   0.183 [0.054 0.329]   0.018 [0.001 0.039]   0.000 [0.000 0.006]      4082 [3407 6087]22.788 [21.486 26.335]   0.099 [0.015 0.196]
+  P+ letter + e              2.167 [2.121 2.207]11.534 [10.785 13.483]      4158 [3349 6167]10.927 [10.355 12.289]   2.451 [2.313 2.684]   1.292 [1.226 1.361]   0.141 [0.089 0.191]   0.356 [0.217 0.442]  0.001 [-0.000 0.004]   0.022 [0.001 0.062]   0.000 [0.000 0.007]      4167 [3368 6172]27.539 [25.415 31.286]   0.107 [0.008 0.485]
+  K1 glue                    2.605 [2.567 2.642]   8.356 [7.531 9.803]      3628 [2897 5661]10.811 [10.456 12.114]   2.213 [2.096 2.360]   1.436 [1.371 1.480]   0.267 [0.170 0.293]   0.280 [0.167 0.347]   0.169 [0.031 0.278]   0.020 [0.002 0.050]   0.001 [0.000 0.005]      4054 [3424 6057]24.319 [22.177 27.986]   0.084 [0.013 0.176]
+  K2 vowel e-run             2.521 [2.459 2.569]   7.122 [6.697 8.257]      3374 [2618 5421] 10.639 [9.937 12.063]   1.893 [1.806 2.077]   1.192 [1.124 1.303]   0.190 [0.126 0.237]   0.203 [0.113 0.281]   0.155 [0.021 0.365]   0.018 [0.003 0.037]   0.000 [0.000 0.006]      3880 [3152 5926]20.554 [18.936 23.576]   0.115 [0.010 0.308]
+  K3 syllable                3.891 [3.639 4.301]   2.580 [2.419 2.895]      3645 [2715 5685]10.863 [10.322 12.145]   1.275 [1.211 1.379]   0.863 [0.679 1.183]   0.242 [0.151 0.312]   0.478 [0.331 0.571]   0.309 [0.232 0.351]  0.013 [-0.002 0.037]   0.000 [0.000 0.000]      4142 [3355 6113]13.974 [13.158 16.753]   0.002 [0.000 0.010]
+  K4 ending + e/o            3.119 [3.050 3.159]   5.476 [5.048 6.378]      3498 [2677 5644] 10.886 [9.803 12.132]   1.824 [1.762 1.998]   1.413 [1.365 1.523]   0.244 [0.160 0.321]   0.211 [0.153 0.306]   0.152 [0.049 0.253]   0.019 [0.000 0.036]   0.000 [0.000 0.005]      4134 [2905 5996]20.062 [19.047 23.202]   0.065 [0.011 0.255]
+  K5 ending + skeleton       3.218 [3.116 3.329]   3.623 [3.286 4.144]      3086 [2500 4988] 10.377 [9.792 11.772]   1.412 [1.366 1.516]   0.945 [0.836 1.070]   0.236 [0.144 0.283]   0.267 [0.173 0.328]   0.129 [0.048 0.234]  0.014 [-0.002 0.028]   0.000 [0.000 0.005]      3574 [2904 5260]14.823 [13.531 17.097]   0.063 [0.010 0.157]
+  hands 1/2/3              2.214 / 2.060 / 2.219 4.324 / 4.489 / 4.488    2278 / 1678 / 2304 9.547 / 9.051 / 9.959 1.235 / 1.249 / 1.223 0.421 / 0.411 / 0.404 0.197 / 0.225 / 0.179 0.223 / 0.232 / 0.217 0.113 / 0.231 / 0.241 0.193 / 0.128 / 0.147 0.002 / 0.000 / 0.000    2470 / 2026 / 265811.788 / 11.306 / 12.176             - / - / -
+  [351 s]
+
+========================================================================================================================
+ITALIANMED: 18 texts
+  1/18 italianmed_aldobrandino_libro_cura_malattie: 10000 words, 1769 types
+  2/18 italianmed_aldobrandino_libro_segrete_cose_donne: 4403 words, 1141 types
+  3/18 italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15: 4859 words, 1420 types
+  4/18 italianmed_benvenuto_grasso_oftalmica_volgarizzamento: 9470 words, 2951 types
+  5/18 italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento: 10000 words, 2389 types
+  6/18 italianmed_fisiognomia_versione_trecento: 1112 words, 370 types
+  7/18 italianmed_frammento_libro_cucina_sec14_guerrini: 6500 words, 1162 types
+  8/18 italianmed_ippolito_lunense_lapidario_estratti: 7990 words, 2022 types
+  9/18 italianmed_libro_dei_colori_sec15: 10000 words, 1959 types
+  10/18 italianmed_libro_di_cucina_sec14_frati_casanatense: 10000 words, 1887 types
+  11/18 italianmed_libro_nature_uccelli_re_danchi: 5310 words, 1248 types
+  12/18 italianmed_lvii_ricette_libro_cucina_riccardiano: 9380 words, 1085 types
+  13/18 italianmed_manuzzi_libro_cura_febbri: 4827 words, 1189 types
+  14/18 italianmed_pronostichi_ippocrate_volgarizzati: 6190 words, 1443 types
+  15/18 italianmed_regimento_viaggio_rasis_bencivenni: 4208 words, 1265 types
+  16/18 italianmed_ricettario_galante_sec16: 10000 words, 1828 types
+  17/18 italianmed_spezi_due_trattati_uccelli: 10000 words, 1921 types
+  18/18 italianmed_taddeo_alderotti_libello_conservare_sanita: 2540 words, 874 types
+
+  italianmed: median [min max] over the texts
+  point                                 H inside                length              types M1                H type                 ratio               bits/tr                   s-e                   c-e                  seam                colour                    F1              types M0              spelling              F1 plain
+  i A all table              2.793 [2.772 2.832]   2.701 [2.640 2.944]      1552 [1488 2389]   9.349 [9.033 9.918]   1.109 [1.099 1.126]   0.273 [0.252 0.317]   0.129 [0.123 0.140]   0.322 [0.280 0.326]   0.183 [0.088 0.231]  0.011 [-0.002 0.022]   0.001 [0.001 0.005]      2347 [2213 2994]10.334 [10.091 11.169]   0.229 [0.119 0.331]
+  i A all own                2.816 [2.778 2.828]   2.804 [2.728 2.981]      1789 [1710 2466]   9.498 [9.344 9.910]   1.130 [1.108 1.138]   0.325 [0.271 0.343]   0.124 [0.114 0.132]   0.282 [0.270 0.297]   0.171 [0.138 0.187]   0.013 [0.001 0.024]   0.000 [0.000 0.002]      2461 [2392 2951]10.725 [10.355 11.213]   0.136 [0.064 0.271]
+  i A top 2000 table         2.795 [2.729 2.864]   2.697 [2.672 2.834]      1798 [1520 1993]   9.324 [9.034 9.635]   1.113 [1.108 1.139]   0.283 [0.268 0.349]   0.126 [0.124 0.151]   0.308 [0.293 0.332]   0.161 [0.085 0.289]  0.007 [-0.003 0.014]   0.001 [0.000 0.005]      2360 [2192 2529]10.487 [10.020 10.746]   0.246 [0.103 0.337]
+  i A top 2000 own           2.819 [2.763 2.842]   2.805 [2.728 2.945]      2087 [1975 2430]   9.546 [9.384 9.939]   1.122 [1.097 1.131]   0.308 [0.245 0.327]   0.121 [0.117 0.128]   0.282 [0.260 0.303]   0.180 [0.134 0.184]   0.008 [0.003 0.020]   0.001 [0.000 0.002]      2482 [2407 2761]10.750 [10.298 11.150]   0.150 [0.060 0.233]
+  i A top 800 table          2.754 [2.706 2.830]   2.551 [2.463 2.672]        955 [749 1100]   8.727 [8.431 9.089]   1.117 [1.111 1.128]   0.285 [0.275 0.322]   0.180 [0.168 0.202]   0.304 [0.288 0.346]   0.160 [0.073 0.248]  0.005 [-0.001 0.009]   0.001 [0.000 0.004]      1384 [1276 1646]  9.794 [9.389 10.145]   0.224 [0.100 0.372]
+  i A top 800 own            2.800 [2.757 2.812]   2.651 [2.553 2.705]      1127 [1074 1369]   9.147 [8.721 9.272]   1.122 [1.116 1.132]   0.303 [0.292 0.327]   0.159 [0.151 0.170]   0.287 [0.280 0.302]   0.192 [0.180 0.204]  0.013 [-0.004 0.025]   0.001 [0.000 0.006]      1637 [1607 1700] 10.243 [9.795 10.357]   0.145 [0.067 0.205]
+  i B all table              2.816 [2.745 2.839]   2.743 [2.673 3.043]      1946 [1756 2227]   9.322 [8.962 9.815]   1.135 [1.124 1.147]   0.330 [0.313 0.361]   0.173 [0.159 0.192]   0.386 [0.340 0.412]   0.157 [0.107 0.225]   0.005 [0.003 0.018]   0.002 [0.000 0.006]      2431 [2311 2922]10.566 [10.280 11.096]   0.294 [0.115 0.384]
+  i B all own                2.771 [2.728 2.834]   2.851 [2.812 3.066]      2334 [1412 2541]   9.577 [9.157 9.993]   1.125 [1.120 1.147]   0.308 [0.294 0.364]   0.159 [0.145 0.172]   0.375 [0.365 0.400]   0.168 [0.118 0.179]   0.009 [0.003 0.036]   0.001 [0.000 0.002]      2484 [2373 2966]10.787 [10.397 11.190]   0.156 [0.062 0.230]
+  i B top 2000 table         2.801 [2.735 2.854]   2.794 [2.662 3.063]      1864 [1492 2156]   9.462 [8.816 9.912]   1.138 [1.125 1.143]   0.339 [0.312 0.349]   0.170 [0.162 0.192]   0.382 [0.304 0.415]   0.261 [0.067 0.321]   0.007 [0.002 0.020]   0.003 [0.000 0.007]      2556 [2143 2861]10.747 [10.018 11.329]   0.273 [0.093 0.329]
+  i B top 2000 own           2.762 [2.748 2.828]   2.859 [2.808 3.022]      2340 [1681 2512]   9.498 [9.212 9.930]   1.128 [1.116 1.144]   0.312 [0.287 0.355]   0.159 [0.141 0.164]   0.368 [0.354 0.397]   0.147 [0.100 0.179]  0.008 [-0.001 0.024]   0.001 [0.000 0.004]      2441 [2375 2720]10.751 [10.466 11.084]   0.157 [0.070 0.244]
+  i B top 800 table          2.743 [2.711 2.796]   2.650 [2.515 2.758]       1016 [869 1181]   8.946 [8.388 9.263]   1.124 [1.116 1.143]   0.304 [0.283 0.340]   0.226 [0.206 0.244]   0.318 [0.310 0.333]   0.211 [0.117 0.317]   0.010 [0.004 0.015]   0.001 [0.000 0.003]      1548 [1329 1905] 10.002 [9.585 10.508]   0.217 [0.100 0.396]
+  i B top 800 own            2.714 [2.660 2.775]   2.701 [2.629 2.797]       1503 [891 1702]   9.089 [8.655 9.228]   1.116 [1.095 1.132]   0.282 [0.230 0.314]   0.201 [0.197 0.207]   0.337 [0.330 0.371]   0.152 [0.135 0.181]   0.014 [0.002 0.016]   0.000 [0.000 0.002]      1668 [1570 1702] 10.101 [9.795 10.178]   0.162 [0.074 0.250]
+  ii syllable table          2.288 [2.268 2.368]   6.946 [6.282 7.194]      2342 [2125 3140]  9.451 [9.135 10.245]   1.910 [1.808 1.984]   1.106 [1.014 1.165]   0.281 [0.250 0.347]   0.357 [0.283 0.385]   0.115 [0.076 0.144]  0.004 [-0.004 0.014]   0.002 [0.000 0.007]      2603 [2408 3333]18.154 [16.518 19.403]   0.357 [0.121 0.426]
+  ii syllable own            2.332 [2.271 2.371]   7.003 [6.444 7.214]      2727 [2441 3173]  9.796 [9.598 10.318]   1.878 [1.792 1.947]   1.081 [1.021 1.153]   0.270 [0.247 0.308]   0.343 [0.288 0.370]   0.202 [0.138 0.250]  0.003 [-0.001 0.015]   0.002 [0.000 0.006]      2896 [2781 3430]18.449 [17.200 19.474]   0.252 [0.081 0.364]
+  N0 letter                  3.141 [3.123 3.200]   4.536 [4.003 4.747]      2125 [2012 2524]   9.587 [8.984 9.806]   1.818 [1.739 1.876]   1.408 [1.327 1.473]   0.395 [0.345 0.444]   0.331 [0.295 0.364]   0.138 [0.088 0.236]  0.018 [-0.005 0.034]   0.002 [0.000 0.007]      2656 [2386 3051]17.354 [15.624 18.127]   0.251 [0.112 0.344]
+  P+ letter + e              2.149 [2.113 2.157]   9.232 [7.899 9.460]      2566 [2161 3256]  9.658 [8.705 10.129]   2.221 [2.175 2.310]   1.185 [1.141 1.223]   0.226 [0.166 0.305]   0.374 [0.317 0.421]   0.002 [0.001 0.004]   0.012 [0.010 0.025]   0.004 [0.000 0.009]      2580 [2214 3273]22.016 [19.170 22.283]   0.463 [0.140 0.550]
+  K1 glue                    2.640 [2.595 2.655]   6.110 [5.494 6.321]      2081 [1974 2694]   9.343 [9.168 9.934]   1.968 [1.830 2.044]   1.299 [1.204 1.325]   0.403 [0.326 0.419]   0.366 [0.350 0.422]   0.144 [0.069 0.198]   0.015 [0.007 0.031]   0.002 [0.001 0.019]      2526 [2263 3067]18.595 [17.240 19.422]   0.239 [0.105 0.476]
+  K2 vowel e-run             2.395 [2.378 2.451]   5.563 [4.894 5.857]      2087 [1773 2760]   9.102 [8.420 9.771]   1.698 [1.648 1.777]   0.995 [0.947 1.042]   0.291 [0.247 0.330]   0.306 [0.261 0.344]   0.075 [0.056 0.110]   0.013 [0.002 0.029]   0.002 [0.000 0.006]      2232 [1884 3003]15.776 [14.014 16.680]   0.396 [0.103 0.515]
+  K3 syllable                3.563 [3.431 3.714]   2.189 [2.097 2.271]      2278 [1922 2526]  9.517 [9.379 10.068]   1.173 [1.133 1.244]   0.527 [0.402 0.699]   0.377 [0.324 0.462]   0.605 [0.529 0.662]   0.313 [0.244 0.370]  0.006 [-0.006 0.015]   0.000 [0.000 0.001]      2692 [2444 3166]11.374 [10.625 12.149]   0.008 [0.001 0.014]
+  K4 ending + e/o            2.967 [2.915 3.029]   4.334 [3.725 4.500]      2052 [1747 2523]   9.427 [8.542 9.578]   1.670 [1.613 1.707]   1.188 [1.108 1.229]   0.318 [0.285 0.395]   0.326 [0.315 0.410]   0.146 [0.059 0.240]   0.013 [0.005 0.021]   0.001 [0.001 0.007]      2542 [1962 2823]15.832 [13.776 16.246]   0.210 [0.116 0.325]
+  K5 ending + skeleton       3.113 [3.065 3.167]   2.756 [2.570 2.898]      1598 [1421 1890]   8.737 [8.539 9.117]   1.325 [1.280 1.354]   0.763 [0.675 0.828]   0.357 [0.322 0.379]   0.455 [0.410 0.485]   0.156 [0.075 0.231]   0.012 [0.002 0.026]   0.002 [0.001 0.003]      2016 [1953 2363]11.607 [11.020 12.345]   0.095 [0.054 0.124]
+  hands 1/2/3              2.214 / 2.060 / 2.219 4.324 / 4.489 / 4.488    2278 / 1678 / 2304 9.547 / 9.051 / 9.959 1.235 / 1.249 / 1.223 0.421 / 0.411 / 0.404 0.197 / 0.225 / 0.179 0.223 / 0.232 / 0.217 0.113 / 0.231 / 0.241 0.193 / 0.128 / 0.147 0.002 / 0.000 / 0.000    2470 / 2026 / 265811.788 / 11.306 / 12.176             - / - / -
+  [461 s]
+
+========================================================================================================================
+CHECKS
+  N0     columns N0 fails besides colour: H inside, length, types M1, H type, ratio, bits/tr  -> pass
+  RATIO  bits/tr of the words of the hands' unit bigram 0.434 against the hands 0.404 to 0.421 (within 0.1)  -> pass
+  GEOM   all table          A against B: same mark in 7/11 columns; medians A/B  H inside 2.797/2.925  bits/tr 0.334/0.457  s-e 0.099/0.118  c-e 0.243/0.344
+  GEOM   all own            A against B: same mark in 9/11 columns; medians A/B  H inside 2.835/2.883  bits/tr 0.360/0.465  s-e 0.093/0.113  c-e 0.221/0.326
+  GEOM   top 2000 table     A against B: same mark in 9/11 columns; medians A/B  H inside 2.836/2.859  bits/tr 0.344/0.396  s-e 0.110/0.164  c-e 0.236/0.335
+  GEOM   top 2000 own       A against B: same mark in 9/11 columns; medians A/B  H inside 2.856/2.825  bits/tr 0.363/0.376  s-e 0.100/0.147  c-e 0.219/0.342
+  GEOM   top 800 table      A against B: same mark in 10/11 columns; medians A/B  H inside 2.809/2.808  bits/tr 0.380/0.377  s-e 0.185/0.249  c-e 0.241/0.271
+  GEOM   top 800 own        A against B: same mark in 10/11 columns; medians A/B  H inside 2.846/2.752  bits/tr 0.373/0.327  s-e 0.160/0.211  c-e 0.262/0.335
+
+========================================================================================================================
+FIT: the range of the texts (min - max) overlaps the range of hands 1 to 3 (Y), or lies below (lo) / above (hi)
+
+  latin
+  point                    H inside   length types M1   H type    ratio  bits/tr      s-e      c-e     seam   colour       F1   all   besides colour
+  i A all table                  hi       lo        Y       hi       lo       lo       lo        Y        Y       lo        Y   4/11  4/10
+  i A all own                    hi       lo       hi       hi       lo        Y       lo        Y        Y       lo        Y   4/11  4/10
+  i A top 2000 table             hi       lo        Y        Y       lo        Y       lo        Y        Y       lo        Y   6/11  6/10
+  i A top 2000 own               hi       lo        Y        Y       lo        Y       lo        Y        Y       lo        Y   6/11  6/10
+  i A top 800 table              hi       lo       lo        Y       lo        Y        Y        Y        Y       lo        Y   6/11  6/10
+  i A top 800 own                hi       lo        Y        Y       lo        Y       lo       hi        Y       lo        Y   5/11  5/10
+  i B all table                  hi       lo       hi       hi        Y        Y       lo       hi        Y       lo        Y   4/11  4/10
+  i B all own                    hi       lo       hi       hi        Y        Y       lo       hi        Y       lo        Y   4/11  4/10
+  i B top 2000 table             hi       lo        Y        Y        Y        Y       lo       hi        Y       lo        Y   6/11  6/10
+  i B top 2000 own               hi       lo        Y       hi       lo        Y       lo       hi        Y       lo        Y   4/11  4/10
+  i B top 800 table              hi       lo       lo        Y        Y        Y        Y        Y        Y       lo        Y   7/11  7/10
+  i B top 800 own                hi       lo        Y        Y       lo        Y        Y       hi        Y       lo        Y   6/11  6/10
+  ii syllable table              hi       hi       hi       hi       hi       hi        Y        Y        Y       lo        Y   4/11  4/10
+  ii syllable own                hi       hi       hi       hi       hi       hi        Y        Y        Y       lo        Y   4/11  4/10
+  N0 letter                      hi       hi       hi       hi       hi       hi        Y        Y        Y       lo        Y   4/11  4/10
+  P+ letter + e                   Y       hi       hi       hi       hi       hi        Y        Y       lo       lo        Y   4/11  4/10
+  K1 glue                        hi       hi       hi       hi       hi       hi        Y        Y        Y       lo        Y   4/11  4/10
+  K2 vowel e-run                 hi       hi       hi        Y       hi       hi        Y        Y        Y       lo        Y   5/11  5/10
+  K3 syllable                    hi       lo       hi       hi        Y       hi        Y       hi        Y       lo       lo   3/11  3/10
+  K4 ending + e/o                hi       hi       hi        Y       hi       hi        Y        Y        Y       lo        Y   5/11  5/10
+  K5 ending + skeleton           hi       lo       hi        Y       hi       hi        Y        Y        Y       lo        Y   5/11  5/10
+
+  italianmed
+  point                    H inside   length types M1   H type    ratio  bits/tr      s-e      c-e     seam   colour       F1   all   besides colour
+  i A all table                  hi       lo        Y        Y       lo       lo       lo       hi        Y       lo        Y   4/11  4/10
+  i A all own                    hi       lo        Y        Y       lo       lo       lo       hi        Y       lo        Y   4/11  4/10
+  i A top 2000 table             hi       lo        Y        Y       lo       lo       lo       hi        Y       lo        Y   4/11  4/10
+  i A top 2000 own               hi       lo        Y        Y       lo       lo       lo       hi        Y       lo        Y   4/11  4/10
+  i A top 800 table              hi       lo       lo        Y       lo       lo        Y       hi        Y       lo        Y   4/11  4/10
+  i A top 800 own                hi       lo       lo        Y       lo       lo       lo       hi        Y       lo        Y   3/11  3/10
+  i B all table                  hi       lo        Y        Y       lo       lo        Y       hi        Y       lo        Y   5/11  5/10
+  i B all own                    hi       lo        Y        Y       lo       lo       lo       hi        Y       lo        Y   4/11  4/10
+  i B top 2000 table             hi       lo        Y        Y       lo       lo        Y       hi        Y       lo        Y   5/11  5/10
+  i B top 2000 own               hi       lo        Y        Y       lo       lo       lo       hi        Y       lo        Y   4/11  4/10
+  i B top 800 table              hi       lo       lo        Y       lo       lo        Y       hi        Y       lo        Y   4/11  4/10
+  i B top 800 own                hi       lo        Y        Y       lo       lo        Y       hi        Y       lo        Y   5/11  5/10
+  ii syllable table              hi       hi        Y        Y       hi       hi       hi       hi        Y       lo        Y   4/11  4/10
+  ii syllable own                hi       hi       hi        Y       hi       hi       hi       hi        Y       lo        Y   3/11  3/10
+  N0 letter                      hi        Y        Y        Y       hi       hi       hi       hi        Y       lo        Y   5/11  5/10
+  P+ letter + e                   Y       hi        Y        Y       hi       hi        Y       hi       lo       lo        Y   5/11  5/10
+  K1 glue                        hi       hi        Y        Y       hi       hi       hi       hi        Y       lo        Y   4/11  4/10
+  K2 vowel e-run                 hi       hi        Y        Y       hi       hi       hi       hi       lo       lo        Y   3/11  3/10
+  K3 syllable                    hi       lo        Y        Y        Y        Y       hi       hi       hi       lo        Y   5/11  5/10
+  K4 ending + e/o                hi        Y        Y        Y       hi       hi       hi       hi        Y       lo        Y   5/11  5/10
+  K5 ending + skeleton           hi       lo        Y        Y       hi       hi       hi       hi        Y       lo        Y   4/11  4/10
+
+========================================================================================================================
+BITS OVER H TYPE A TRANSITION (one table): median [min max] over the Latin texts; hands and checks as measured
+  row                                        bits/tr                 ratio                length                H type    italianmed bits/tr
+  hand 1                                       0.421                 1.235                 4.324                 9.547
+  hand 2                                       0.411                 1.249                 4.489                 9.051
+  hand 3                                       0.404                 1.223                 4.488                 9.959
+  hand 1, rs_hook                              0.424                 1.238                 4.324                 9.468
+  hand 2, rs_hook                              0.408                 1.249                 4.489                 8.996
+  hand 3, rs_hook                              0.402                 1.223                 4.488                 9.905
+  check: hands' unit bigram                    0.434                 1.239                 4.395                 9.790
+  i A all table                  0.334 [0.280 0.366]   1.134 [1.113 1.149]   3.312 [2.969 4.059]10.677 [10.137 11.959]   0.273 [0.252 0.317]
+  i A all own                    0.360 [0.322 0.412]   1.146 [1.128 1.176]   3.389 [3.083 4.205]10.813 [10.217 12.108]   0.325 [0.271 0.343]
+  i A top 2000 table             0.344 [0.304 0.426]   1.138 [1.122 1.174]   3.119 [2.872 3.486] 10.276 [9.622 11.009]   0.283 [0.268 0.349]
+  i A top 2000 own               0.363 [0.337 0.419]   1.146 [1.135 1.172]   3.194 [3.010 3.548] 10.457 [9.907 11.159]   0.308 [0.245 0.327]
+  i A top 800 table              0.380 [0.323 0.461]   1.156 [1.133 1.190]   2.833 [2.607 3.028]   9.341 [8.749 9.788]   0.285 [0.275 0.322]
+  i A top 800 own                0.373 [0.340 0.443]   1.152 [1.137 1.183]   2.924 [2.759 3.133]  9.691 [9.243 10.000]   0.303 [0.292 0.327]
+  i B all table                  0.457 [0.341 0.709]   1.183 [1.137 1.305]   3.356 [3.013 4.175]10.839 [10.138 12.051]   0.330 [0.313 0.361]
+  i B all own                    0.465 [0.303 0.674]   1.190 [1.123 1.293]   3.448 [3.135 4.279]10.806 [10.225 12.164]   0.308 [0.294 0.364]
+  i B top 2000 table             0.396 [0.270 0.588]   1.161 [1.110 1.242]   3.165 [3.015 3.521] 10.251 [9.840 10.964]   0.339 [0.312 0.349]
+  i B top 2000 own               0.376 [0.277 0.538]   1.152 [1.114 1.222]   3.269 [3.069 3.583] 10.443 [9.998 11.097]   0.312 [0.287 0.355]
+  i B top 800 table              0.377 [0.307 0.577]   1.153 [1.125 1.240]   2.875 [2.693 3.067]   9.347 [8.940 9.791]   0.304 [0.283 0.340]
+  i B top 800 own                0.327 [0.269 0.504]   1.135 [1.111 1.208]   2.965 [2.781 3.174]  9.654 [9.161 10.090]   0.282 [0.230 0.314]
+  ii syllable table              1.239 [1.181 1.313]   2.144 [2.012 2.295]  9.076 [8.379 10.501]10.916 [10.133 12.220]   1.106 [1.014 1.165]
+  ii syllable own                1.247 [1.188 1.330]   2.132 [2.008 2.264]  9.182 [8.537 10.641]11.157 [10.670 12.408]   1.081 [1.021 1.153]
+  N0 letter                      1.745 [1.655 1.828]   2.081 [1.967 2.215]   5.841 [5.437 6.753]10.880 [10.249 12.195]   1.408 [1.327 1.473]
+  P+ letter + e                  1.292 [1.226 1.361]   2.451 [2.313 2.684]11.534 [10.785 13.483]10.927 [10.355 12.289]   1.185 [1.141 1.223]
+  K1 glue                        1.436 [1.371 1.480]   2.213 [2.096 2.360]   8.356 [7.531 9.803]10.811 [10.456 12.114]   1.299 [1.204 1.325]
+  K2 vowel e-run                 1.192 [1.124 1.303]   1.893 [1.806 2.077]   7.122 [6.697 8.257] 10.639 [9.937 12.063]   0.995 [0.947 1.042]
+  K3 syllable                    0.863 [0.679 1.183]   1.275 [1.211 1.379]   2.580 [2.419 2.895]10.863 [10.322 12.145]   0.527 [0.402 0.699]
+  K4 ending + e/o                1.413 [1.365 1.523]   1.824 [1.762 1.998]   5.476 [5.048 6.378] 10.886 [9.803 12.132]   1.188 [1.108 1.229]
+  K5 ending + skeleton           0.945 [0.836 1.070]   1.412 [1.366 1.516]   3.623 [3.286 4.144] 10.377 [9.792 11.772]   0.763 [0.675 0.828]
+
+========================================================================================================================
+SAMPLES: the 10 commonest types of the first Latin text and their code words (no start, no errors), and the 10 commonest written words
+  i A all table           et=k  cum=f  in=t  contra=p  de=ok  si=taiin  ex=te  ad=rp  que=kr  non=lp
+                          written: k f ok t p taiin rp te kr pp
+  i A all own             et=t  cum=p  in=f  contra=k  de=kt  si=td  ex=fy  ad=fr  que=kaiin  non=pp
+                          written: t p f kt k td fy ot fr kaiin
+  i A top 2000 table      et=p  cum=f  in=t  contra=k  de=lf  si=pr  ex=fm  ad=lp  que=tm  non=pt
+                          written: p f t k lf pr lp fm dp tm
+  i A top 2000 own        et=p  cum=f  in=k  contra=t  de=lp  si=tk  ex=kd  ad=ty  que=pf  non=kk
+                          written: p f k lp t tk kd ty pf km
+  i A top 800 table       et=k  cum=t  in=p  contra=f  de=kaiin  si=fr  ex=kl  ad=fe  que=fm  non=kd
+                          written: k t p f kaiin fe kl fr ke dp
+  i A top 800 own         et=f  cum=k  in=p  contra=t  de=paiin  si=tt  ex=pk  ad=pd  que=tl  non=lp
+                          written: f k t p paiin pk pd lp tt df
+  i B all table           et=q  cum=f  in=a  contra=p  de=ala  si=fy  ex=sq  ad=pq  que=alq  non=qf
+                          written: q f a p ala fy sq pq alq pf
+  i B all own             et=a  cum=f  in=q  contra=p  de=pal  si=qal  ex=ar  ad=qr  que=qp  non=fy
+                          written: a f q pal p qal ar qr qp ra
+  i B top 2000 table      et=a  cum=f  in=q  contra=p  de=alo  si=sp  ex=qy  ad=ala  que=qf  non=alq
+                          written: a f q p alo sp qy ala qf alq
+  i B top 2000 own        et=a  cum=q  in=f  contra=p  de=sp  si=ql  ex=pl  ad=pal  que=rq  non=ap
+                          written: a q f p sp fa ql pl fq fp
+  i B top 800 table       et=f  cum=q  in=a  contra=p  de=rp  si=aal  ex=rf  ad=alo  que=qp  non=laiin
+                          written: f a q p rp rf aal alo laiin fal
+  i B top 800 own         et=f  cum=q  in=p  contra=a  de=aa  si=qal  ex=af  ad=daiin  que=sf  non=fp
+                          written: f p q a aa daiin af sf qal fp
+  ii syllable table       et=oel  cum=teeem  in=od  contra=teeeedxvee  de=fe  si=s  ex=oeay  ad=oeead  que=xse  non=xoeeeed
+                          written: oel teeem od fe teeeedxvee s oeay oeead xse xoeeeed
+  ii syllable own         et=oel  cum=teeem  in=od  contra=teeeedxvee  de=fe  si=s  ex=oeay  ad=oeead  que=xse  non=xoeeeed
+                          written: oel teeem od fe s teeeedxvee oeay oeead oeeeoear loel
+  hands 1-3               written: daiin ol eeedy deeedy aiin qokeey eeol qokeedy or eeey
+
+nearest to the hands (most columns fitting, then the distance of the medians): latin i B top 800 table, italianmed i B top 800 own
+
+[done in 461 s]
