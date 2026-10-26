@@ -1,0 +1,790 @@
+reading: remotefox (pages read by RemoteFox from the scan replace ZL: f49v, f66r; corpus.use_reading)
+Take out of the manuscript what the seam carries (the start of a word chosen by the end of the word before), merge
+such variants into one core word, and see whether the vocabulary of the cores looks like Latin words (a fixed
+substitution per word: a code book or nomenclator), like Latin syllables (a syllabic substitution), or like neither
+(the seam carries more than the frame).
+
+reading: corpus remotefox (f49v, f66r from his readings of the scan, ZL elsewhere), stack ('noise',), canon units, MDL reading per type; draws 50
+
+Prediction (written before the run):
+  derivation: on the hands qo, o, d and y pass (the start column of I145 has z 6 to 47 for them), s and q weaker; on
+      the five pages alone little or nothing passes (1237 tokens); in every shuffled null nothing passes.
+  checks: plant W merges its starts, after M1 / M2 it comes out "words" in most Latin texts (M0 less often, its types
+      inflated by the starts), types merged / source near 1, purity above 0.9; plant S comes out "syllables".
+  manuscript: the merge takes 10 to 25 % of the types away (M2) and raises the share of the 10 commonest. The cores
+      lie between Latin words and Latin syllables on the vocabulary: types and hapaxes per token below the band of
+      Latin words (the book's vocabulary is smaller and more repetitive than Latin at the same N), far above the
+      syllables; Zipf head steeper than the words; repetition in the window of a line and of a page above both bands;
+      length in units about 4 (below Latin words' 5 to 6 letters, above syllables' 2.5 to 3); entropy inside the word
+      below both. Verdict: neither, nearer the words than the syllables; what the start merge does not remove (the
+      repetition, the low entropy inside the word, the ends bound to the core) is carried by more than the start.
+Added after test runs of the tool that already showed the manuscript (not predictions): the seam test without the first
+  word of a line, the Latin bands with the plants' errors, the level M3, the clouds of plants after M2, the plants'
+  last units mapped to the book's rows by rank and no start outside the rule share (both fixes of the check).
+
+==============================================================================================================
+THE SEAM TABLE THE PLANTS USE (hands 1 to 3, start of the next word by the last unit of the word before)
+  last      tokens       -       o      qo       d       y       s       q
+  all        32542   0.424   0.204   0.150   0.148   0.041   0.028   0.005
+  -y         11612   0.354   0.187   0.274   0.130   0.025   0.022   0.007
+  -<          3890   0.322   0.133   0.127   0.181   0.130   0.102   0.005
+  -l          3241   0.497   0.178   0.080   0.206   0.019   0.017   0.003
+  -aiin       3088   0.428   0.295   0.078   0.138   0.045   0.012   0.004
+  -ar         2066   0.508   0.285   0.057   0.113   0.028   0.007   0.001
+  -r          2017   0.527   0.219   0.045   0.153   0.035   0.018   0.002
+  -al         1464   0.449   0.217   0.083   0.202   0.023   0.025   0.001
+  -ain        1409   0.473   0.275   0.072   0.145   0.023   0.009   0.003
+  -o          1012   0.673   0.070   0.073   0.141   0.021   0.019   0.003
+  -s           898   0.570   0.239   0.033   0.092   0.042   0.021   0.001
+  -d           438   0.441   0.180   0.194   0.110   0.062   0.011   0.002
+  -air         372   0.468   0.317   0.048   0.105   0.056   0.003   0.003
+  -n           226   0.398   0.283   0.044   0.208   0.040   0.027   0.000
+  -am          171   0.415   0.281   0.076   0.140   0.058   0.029   0.000
+
+==============================================================================================================
+REFERENCE BANDS (data/period, words and syllables)
+
+  size five (1237 tokens): latin words 25, latin syllables 25, latin words, errors 25, latin syllables, errors 25, other words 634, other syllables 565
+    measure                          latin words             latin syllables         latin words, errors     latin syllables, errors                 other words             other syllables
+    types                            550 663 903                 259 298 370                 574 680 910                 274 312 380                146 511 1078               91.00 301 522
+    heaps                      0.769 0.825 0.902           0.513 0.565 0.630           0.773 0.832 0.906           0.534 0.581 0.642           0.554 0.775 0.964           0.308 0.587 0.754
+    hapax types                0.664 0.742 0.876           0.363 0.411 0.465           0.687 0.752 0.881           0.394 0.440 0.479           0.356 0.679 0.934           0.149 0.465 0.667
+    hapax tokens               0.306 0.398 0.639           0.080 0.098 0.139           0.322 0.416 0.648           0.090 0.113 0.145           0.044 0.278 0.826           0.011 0.113 0.281
+    top10                      0.111 0.203 0.251           0.180 0.209 0.257           0.110 0.196 0.246           0.178 0.208 0.255           0.051 0.247 0.503           0.152 0.263 0.582
+    zipf                    -0.856 -0.701 -0.579        -0.583 -0.515 -0.406        -0.853 -0.702 -0.584        -0.584 -0.517 -0.412        -1.109 -0.737 -0.350        -1.129 -0.608 -0.453
+    H tokens                   8.038 8.512 9.318           7.037 7.356 7.739           8.121 8.593 9.349           7.095 7.405 7.753           5.706 7.940 9.898           5.293 7.212 8.207
+    repeat adjacent            0.000 0.000 0.002           0.001 0.002 0.006           0.000 0.000 0.002           0.001 0.002 0.006           0.000 0.001 0.013           0.000 0.003 0.043
+    repeat line                0.003 0.021 0.044           0.015 0.025 0.035           0.003 0.020 0.042           0.014 0.024 0.033           0.004 0.030 0.117           0.011 0.032 0.116
+    repeat page                0.137 0.280 0.378           0.366 0.438 0.513           0.132 0.267 0.361           0.357 0.428 0.498           0.082 0.366 0.661           0.305 0.470 0.746
+    length mean                4.998 5.713 6.474           2.285 2.344 2.483           4.987 5.697 6.464           2.269 2.334 2.466           3.175 4.362 16.26           1.816 2.355 3.217
+    length sd                  2.184 2.782 3.202           0.673 0.707 0.740           2.189 2.779 3.208           0.680 0.710 0.747           0.850 2.294 8.909           0.601 0.845 1.355
+    length 1                   0.002 0.006 0.011           0.052 0.076 0.105           0.003 0.008 0.015           0.059 0.082 0.115           0.000 0.036 0.259           0.019 0.101 0.289
+    length 7+                  0.255 0.361 0.502           0.000 0.000 0.000           0.255 0.361 0.502           0.000 0.000 0.000           0.000 0.174 0.888           0.000 0.000 0.018
+    H inside                   3.158 3.242 3.309           2.786 2.853 2.923           3.174 3.255 3.317           2.802 2.870 2.937           2.052 3.041 3.503           1.937 2.755 3.095
+
+  size half (4000 tokens): latin words 25, latin syllables 25, latin words, errors 25, latin syllables, errors 25, other words 584, other syllables 544
+    measure                          latin words             latin syllables         latin words, errors     latin syllables, errors                 other words             other syllables
+    types                         1232 1602 2474                 412 482 619              1306 1669 2516                 463 522 650               214 1185 3364                110 538 1069
+    heaps                      0.608 0.801 0.887           0.372 0.451 0.517           0.630 0.811 0.892           0.422 0.476 0.545           0.319 0.743 0.952           0.273 0.520 0.697
+    hapax types                0.485 0.675 0.822           0.305 0.325 0.385           0.520 0.694 0.830           0.340 0.380 0.437           0.258 0.636 0.902           0.152 0.396 0.574
+    hapax tokens               0.149 0.270 0.504           0.032 0.039 0.059           0.170 0.290 0.517           0.040 0.050 0.067           0.020 0.189 0.759           0.004 0.054 0.159
+    top10                      0.099 0.189 0.250           0.168 0.209 0.242           0.097 0.184 0.244           0.167 0.207 0.238           0.031 0.237 0.485           0.152 0.253 0.600
+    zipf                    -0.966 -0.765 -0.561        -0.610 -0.525 -0.433        -0.969 -0.771 -0.566        -0.613 -0.531 -0.441        -1.099 -0.765 -0.344        -1.213 -0.617 -0.462
+    H tokens                   8.735 9.286 10.54           7.357 7.623 8.063           8.841 9.371 10.58           7.452 7.687 8.101           5.859 8.574 11.53           5.269 7.530 8.680
+    repeat adjacent            0.000 0.000 0.002           0.002 0.003 0.005           0.000 0.000 0.002           0.002 0.003 0.005           0.000 0.001 0.010           0.000 0.003 0.040
+    repeat line                0.003 0.022 0.050           0.016 0.023 0.034           0.003 0.021 0.048           0.016 0.023 0.034           0.005 0.031 0.104           0.012 0.032 0.112
+    repeat page                0.132 0.280 0.385           0.377 0.454 0.515           0.128 0.272 0.371           0.371 0.446 0.504           0.083 0.377 0.677           0.303 0.480 0.775
+    length mean                4.923 5.708 6.702           2.283 2.352 2.475           4.909 5.697 6.691           2.272 2.342 2.463           3.087 4.374 11.52           1.834 2.352 3.148
+    length sd                  2.153 2.784 3.087           0.670 0.698 0.752           2.157 2.785 3.089           0.678 0.705 0.759           0.859 2.297 8.726           0.603 0.844 1.331
+    length 1                   0.001 0.006 0.016           0.049 0.077 0.113           0.003 0.007 0.017           0.056 0.085 0.119           0.000 0.034 0.268           0.019 0.103 0.285
+    length 7+                  0.237 0.355 0.531           0.000 0.000 0.000           0.234 0.353 0.530           0.000 0.000 0.000           0.000 0.173 0.899           0.000 0.000 0.013
+    H inside                   3.209 3.275 3.332           2.830 2.897 2.970           3.228 3.289 3.344           2.855 2.915 2.980           2.099 3.080 3.849           1.949 2.805 3.158
+
+  size hand (10000 tokens): latin words 20, latin syllables 25, latin words, errors 20, latin syllables, errors 25, other words 499, other syllables 478
+    measure                          latin words             latin syllables         latin words, errors     latin syllables, errors                 other words             other syllables
+    types                         2665 3322 5404                 538 668 868              2856 3496 5532                 634 767 960               289 2225 8103                130 796 1719
+    heaps                      0.720 0.758 0.876           0.315 0.387 0.458           0.735 0.772 0.875           0.358 0.434 0.482           0.285 0.713 0.970           0.179 0.465 0.646
+    hapax types                0.586 0.643 0.794           0.208 0.276 0.331           0.615 0.666 0.803           0.305 0.348 0.379           0.194 0.607 0.889           0.162 0.354 0.539
+    hapax tokens               0.158 0.212 0.429           0.012 0.018 0.027           0.178 0.231 0.444           0.020 0.028 0.035           0.011 0.137 0.720           0.002 0.028 0.088
+    top10                      0.106 0.180 0.249           0.165 0.208 0.244           0.103 0.175 0.243           0.164 0.205 0.240           0.015 0.231 0.483           0.150 0.251 0.547
+    zipf                    -1.000 -0.781 -0.654        -0.617 -0.532 -0.413        -1.003 -0.781 -0.649        -0.619 -0.539 -0.417        -1.090 -0.776 -0.278        -1.153 -0.621 -0.472
+    H tokens                   9.346 9.819 11.27           7.460 7.745 8.177           9.471 9.920 11.33           7.551 7.831 8.249           5.878 8.961 12.76           5.309 7.684 8.973
+    repeat adjacent            0.000 0.000 0.003           0.002 0.003 0.006           0.000 0.000 0.002           0.002 0.003 0.005           0.000 0.001 0.010           0.001 0.003 0.037
+    repeat line                0.007 0.022 0.048           0.016 0.024 0.036           0.007 0.021 0.045           0.016 0.023 0.035           0.005 0.030 0.087           0.011 0.032 0.112
+    repeat page                0.140 0.280 0.374           0.377 0.453 0.524           0.134 0.270 0.359           0.370 0.444 0.512           0.082 0.379 0.687           0.314 0.484 0.769
+    length mean                5.225 5.708 6.644           2.273 2.354 2.471           5.212 5.693 6.633           2.260 2.342 2.459           3.062 4.367 11.16           1.828 2.347 3.175
+    length sd                  2.228 2.759 3.100           0.677 0.700 0.758           2.229 2.762 3.101           0.683 0.706 0.766           0.874 2.285 8.475           0.597 0.844 1.325
+    length 1                   0.001 0.006 0.015           0.049 0.077 0.112           0.003 0.008 0.018           0.056 0.084 0.119           0.000 0.030 0.265           0.017 0.102 0.290
+    length 7+                  0.299 0.372 0.524           0.000 0.000 0.000           0.298 0.370 0.523           0.000 0.000 0.000           0.000 0.172 0.893           0.000 0.000 0.013
+    H inside                   3.230 3.294 3.341           2.848 2.909 2.981           3.249 3.309 3.355           2.872 2.932 2.997           2.100 3.096 3.967           1.959 2.816 3.195
+    (each cell: min median max over the texts)
+  [393 s]
+
+==============================================================================================================
+CHECKS: planted Latin (fixed substitution + start chosen by the seam table, local errors)
+  substitution targets: the 26 commonest units of hands 1 to 3: e o y d k l t q aiin r ar al s ain p am i air a f n m aiiin an aiir aiiir
+  the manuscript's start seam (I(last unit before; start) minus the in-line null): hand 2 0.036 bits (z +9.2), five pages -0.046 (z -2.7)
+
+  each plant: up to 10000 tokens of the source on the lines of hand 2; the merge derived on the whole plant; five = its first 1237 tokens, hand = its first 10000
+  verdicts against the Latin bands with errors, leaving the plant's own source text out (W words, S syllables, nw / ns neither, nearer words / syllables)
+    text                                        plant mode      size    seam bits        merged   null      types src/M0/M1/M2/M3  purity M2  compl M2   verdict M0 / M1 / M2 / M3
+    latin_aegidius_corboliensis_medicaminum     W     table     five        0.007             -      -      941/1078/1078/1078/965      0.998     0.856   nw / nw / nw / nw
+    latin_aegidius_corboliensis_medicaminum     W     table     hand        0.007             -      -     4833/6847/6847/6847/5135      0.999     0.686   nw / nw / nw / W
+    latin_aegidius_corboliensis_medicaminum     W     rule 0.25 five       -0.006             -      -      941/975/975/975/948      1.000     0.968   nw / nw / nw / nw
+    latin_aegidius_corboliensis_medicaminum     W     rule 0.25 hand       -0.006             -      -     4833/5474/5474/5474/5015      0.999     0.918   W / W / W / W
+    latin_aegidius_corboliensis_medicaminum     W     rule 0.5  five        0.155           o,y      -      941/969/948/948/947      0.998     0.993   nw / nw / nw / nw
+    latin_aegidius_corboliensis_medicaminum     W     rule 0.5  hand        0.155           o,y      -     4833/5334/4997/5001/4992      0.997     0.980   W / W / W / W
+    latin_aegidius_corboliensis_medicaminum     S     table     five        0.008             -      -      297/606/606/606/310      0.985     0.567   nw / nw / nw / S
+    latin_aegidius_corboliensis_medicaminum     S     table     hand        0.008             -      -      841/2280/2280/2280/941      0.968     0.476   nw / nw / nw / S
+    latin_aegidius_corboliensis_medicaminum     S     rule 0.25 five        0.147         d,y,s      -      297/423/374/374/297      0.925     0.861   nw / ns / ns / S
+    latin_aegidius_corboliensis_medicaminum     S     rule 0.25 hand        0.147         d,y,s      -      841/1487/1231/1232/900      0.918     0.847   nw / ns / ns / S
+    latin_aegidius_corboliensis_medicaminum     S     rule 0.5  five        0.236  qo,o,q,d,y,s      -      297/424/281/282/282      0.870     0.955   nw / ns / ns / ns
+    latin_aegidius_corboliensis_medicaminum     S     rule 0.5  hand        0.236  qo,o,q,d,y,s      -      841/1539/870/867/867      0.855     0.944   nw / ns / ns / ns
+    latin_alphita                               W     table     five        0.004             -      -      664/886/886/886/709      0.999     0.730   W / W / W / W
+    latin_alphita                               W     table     hand        0.004             -      -     3770/5343/5343/5343/4093      0.998     0.631   W / W / W / W
+    latin_alphita                               W     rule 0.25 five        0.171           o,s      -      664/780/728/728/689      0.997     0.930   W / W / W / W
+    latin_alphita                               W     rule 0.25 hand        0.171           o,s      -     3770/4606/4249/4253/3932      0.996     0.916   W / W / W / W
+    latin_alphita                               W     rule 0.5  five        0.342         o,d,y      -      664/806/711/714/683      0.998     0.953   W / W / W / W
+    latin_alphita                               W     rule 0.5  hand        0.342         o,d,y      -     3770/4768/4174/4182/3989      0.997     0.935   W / W / W / W
+    latin_alphita                               S     table     five        0.006             -      -      300/600/600/600/299      0.960     0.537   nw / nw / nw / ns
+    latin_alphita                               S     table     hand        0.006             -      -      705/1996/1996/1996/772      0.953     0.472   nw / nw / nw / ns
+    latin_alphita                               S     rule 0.25 five        0.148    qo,o,q,y,s      -      300/415/282/282/279      0.854     0.950   ns / ns / ns / ns
+    latin_alphita                               S     rule 0.25 hand        0.148    qo,o,q,y,s      -      705/1257/756/758/720      0.848     0.945   ns / ns / ns / ns
+    latin_alphita                               S     rule 0.5  five        0.375      qo,o,d,s      -      300/478/349/349/308      0.952     0.918   nw / ns / ns / S
+    latin_alphita                               S     rule 0.5  hand        0.375      qo,o,d,s      -      705/1563/979/978/772      0.951     0.906   nw / ns / ns / S
+    latin_bacon_secretum_secretorum             W     table     five        0.025             -      -      652/879/879/879/690      1.000     0.708   W / W / W / W
+    latin_bacon_secretum_secretorum             W     table     hand        0.025             -      -     3160/5047/5047/5047/3448      0.998     0.596   W / W / W / W
+    latin_bacon_secretum_secretorum             W     rule 0.25 five        0.098          qo,o      -      652/716/692/692/670      1.000     0.963   W / W / W / W
+    latin_bacon_secretum_secretorum             W     rule 0.25 hand        0.098          qo,o      -     3160/3798/3549/3554/3365      0.997     0.945   W / W / W / W
+    latin_bacon_secretum_secretorum             W     rule 0.5  five        0.353        qo,o,d      -      652/833/704/703/686      0.999     0.949   W / W / W / W
+    latin_bacon_secretum_secretorum             W     rule 0.5  hand        0.353        qo,o,d      -     3160/4542/3637/3615/3391      0.998     0.931   W / W / W / W
+    latin_bacon_secretum_secretorum             S     table     five        0.025             -      -      264/566/566/566/274      0.973     0.533   nw / nw / nw / S
+    latin_bacon_secretum_secretorum             S     table     hand        0.025             -      -      586/1828/1828/1828/674      0.966     0.466   nw / nw / nw / S
+    latin_bacon_secretum_secretorum             S     rule 0.25 five        0.156       o,q,d,y      -      264/394/312/313/274      0.937     0.910   ns / S / S / S
+    latin_bacon_secretum_secretorum             S     rule 0.25 hand        0.156       o,q,d,y      -      586/1157/868/870/670      0.927     0.908   ns / ns / ns / ns
+    latin_bacon_secretum_secretorum             S     rule 0.5  five        0.259         o,y,s      -      264/440/341/342/278      0.970     0.893   nw / S / S / S
+    latin_bacon_secretum_secretorum             S     rule 0.5  hand        0.259         o,y,s      -      586/1257/941/946/688      0.966     0.884   ns / S / ns / S
+    latin_baldo_novus_esopus                    W     table     five        0.015             -      -      833/1016/1016/1016/859      0.998     0.802   nw / nw / nw / W
+    latin_baldo_novus_esopus                    W     rule 0.25 five        0.109             o      -      833/895/872/872/838      0.994     0.960   nw / nw / nw / W
+    latin_baldo_novus_esopus                    W     rule 0.5  five        0.210           o,y      -      833/923/867/867/849      0.995     0.963   nw / nw / nw / W
+    latin_baldo_novus_esopus                    S     table     five        0.013             q      -      370/704/636/636/374      0.960     0.612   nw / W / W / ns
+    latin_baldo_novus_esopus                    S     table     hand        0.013             q      -      868/2346/2040/2040/935      0.960     0.491   nw / nw / nw / S
+    latin_baldo_novus_esopus                    S     rule 0.25 five        0.223         o,d,s      -      370/473/371/371/365      0.958     0.973   nw / S / S / S
+    latin_baldo_novus_esopus                    S     rule 0.25 hand        0.223         o,d,s      -      868/1464/969/971/926      0.954     0.960   nw / ns / ns / S
+    latin_baldo_novus_esopus                    S     rule 0.5  five        0.401    qo,o,q,d,y      -      370/562/396/396/345      0.864     0.897   nw / ns / ns / S
+    latin_baldo_novus_esopus                    S     rule 0.5  hand        0.401    qo,o,q,d,y      -      868/1816/1093/1097/882      0.849     0.889   nw / ns / ns / ns
+    latin_bernard_gordon_de_crisi               W     table     five       -0.025             -      -      609/853/853/853/632      1.000     0.707   W / W / W / W
+    latin_bernard_gordon_de_crisi               W     table     hand       -0.025             -      -     2580/4461/4461/4461/2822      0.999     0.568   W / W / W / nw
+    latin_bernard_gordon_de_crisi               W     rule 0.25 five        0.111           o,d      -      609/730/666/671/646      0.991     0.920   W / W / W / W
+    latin_bernard_gordon_de_crisi               W     rule 0.25 hand        0.111           o,d      -     2580/3452/3008/3047/2862      0.992     0.901   W / W / W / nw
+    latin_bernard_gordon_de_crisi               W     rule 0.5  five        0.334        qo,o,d      -      609/780/676/676/655      0.995     0.936   W / W / W / W
+    latin_bernard_gordon_de_crisi               W     rule 0.5  hand        0.334        qo,o,d      -     2580/3809/3121/3131/2882      0.997     0.909   W / nw / W / nw
+    latin_bernard_gordon_de_crisi               S     table     five        0.018             q      -      260/580/510/510/270      0.974     0.558   nw / nw / nw / ns
+    latin_bernard_gordon_de_crisi               S     table     hand        0.018             q      -      540/1741/1494/1494/640      0.961     0.472   nw / nw / nw / ns
+    latin_bernard_gordon_de_crisi               S     rule 0.25 five        0.036         o,d,y      -      260/345/302/302/263      0.953     0.921   S / S / S / ns
+    latin_bernard_gordon_de_crisi               S     rule 0.25 hand        0.036         o,d,y      -      540/1018/800/804/604      0.944     0.903   ns / S / S / ns
+    latin_bernard_gordon_de_crisi               S     rule 0.5  five        0.292    qo,o,q,d,y      -      260/455/306/310/279      0.918     0.899   nw / S / S / ns
+    latin_bernard_gordon_de_crisi               S     rule 0.5  hand        0.292    qo,o,q,d,y      -      540/1301/800/805/634      0.903     0.879   ns / ns / ns / ns
+    latin_carpini_historia_mongalorum           W     table     five        0.029             -      -      661/910/910/910/694      1.000     0.723   W / W / W / W
+    latin_carpini_historia_mongalorum           W     table     hand        0.029             -      -     3083/5001/5001/5001/3422      0.999     0.591   W / W / W / W
+    latin_carpini_historia_mongalorum           W     rule 0.25 five        0.075         o,d,s      -      661/725/676/677/676      0.999     0.984   W / W / W / W
+    latin_carpini_historia_mongalorum           W     rule 0.25 hand        0.075         o,d,s      -     3083/3677/3266/3288/3279      0.998     0.973   W / W / W / W
+    latin_carpini_historia_mongalorum           W     rule 0.5  five        0.128      qo,o,d,y      -      661/739/681/686/693      0.997     0.968   W / W / W / W
+    latin_carpini_historia_mongalorum           W     rule 0.5  hand        0.128      qo,o,d,y      -     3083/3786/3256/3279/3316      0.993     0.964   W / W / W / W
+    latin_carpini_historia_mongalorum           S     table     five        0.009             -      -      295/625/625/625/304      0.984     0.537   W / W / W / S
+    latin_carpini_historia_mongalorum           S     table     hand        0.009             -      -      712/2081/2081/2081/794      0.964     0.461   nw / nw / nw / S
+    latin_carpini_historia_mongalorum           S     rule 0.25 five        0.114     o,q,d,y,s      -      295/372/280/282/280      0.918     0.966   S / S / S / S
+    latin_carpini_historia_mongalorum           S     rule 0.25 hand        0.114     o,q,d,y,s      -      712/1176/763/771/743      0.911     0.962   ns / S / S / S
+    latin_carpini_historia_mongalorum           S     rule 0.5  five        0.271       o,q,d,s      -      295/449/302/306/302      0.918     0.936   nw / S / S / S
+    latin_carpini_historia_mongalorum           S     rule 0.5  hand        0.271       o,q,d,s      -      712/1407/807/809/786      0.890     0.922   nw / S / S / S
+    latin_de_bury_philobiblon                   W     table     five        0.016             -      -      903/1049/1049/1049/928      0.999     0.831   nw / nw / nw / nw
+    latin_de_bury_philobiblon                   W     table     hand        0.016             -      -     5413/6988/6988/6988/5775      0.999     0.718   nw / nw / nw / nw
+    latin_de_bury_philobiblon                   W     rule 0.25 five        0.156             y      -      903/981/975/975/915      0.999     0.920   nw / nw / nw / nw
+    latin_de_bury_philobiblon                   W     rule 0.25 hand        0.156             y      -     5413/6260/6204/6205/5603      0.999     0.881   nw / nw / nw / nw
+    latin_de_bury_philobiblon                   W     rule 0.5  five        0.300      qo,d,y,s      -      903/1008/950/956/921      0.998     0.939   nw / nw / nw / nw
+    latin_de_bury_philobiblon                   W     rule 0.5  hand        0.300      qo,d,y,s      -     5413/6628/5891/5936/5635      0.996     0.908   nw / nw / nw / nw
+    latin_de_bury_philobiblon                   S     table     five        0.015             -      -      341/664/664/664/353      0.987     0.558   nw / nw / nw / S
+    latin_de_bury_philobiblon                   S     table     hand        0.015             -      -      832/2309/2309/2309/934      0.974     0.466   nw / nw / nw / S
+    latin_de_bury_philobiblon                   S     rule 0.25 five        0.123         o,q,d      -      341/435/377/377/335      0.959     0.936   nw / S / S / S
+    latin_de_bury_philobiblon                   S     rule 0.25 hand        0.123         o,q,d      -      832/1350/1054/1053/862      0.953     0.938   nw / ns / ns / S
+    latin_de_bury_philobiblon                   S     rule 0.5  five        0.293    qo,q,d,y,s      -      341/497/350/350/346      0.904     0.934   nw / S / S / S
+    latin_de_bury_philobiblon                   S     rule 0.5  hand        0.293    qo,q,d,y,s      -      832/1574/907/904/871      0.890     0.929   nw / S / S / S
+    latin_de_mirabilibus_mundi                  W     table     five        0.019             -      -      583/867/867/867/624      1.000     0.670   W / W / W / W
+    latin_de_mirabilibus_mundi                  W     rule 0.25 five        0.096             o      -      583/716/700/700/615      0.998     0.880   W / W / W / W
+    latin_de_mirabilibus_mundi                  W     rule 0.5  five        0.327      qo,o,d,y      -      583/728/605/606/610      0.998     0.975   W / W / W / W
+    latin_de_mirabilibus_mundi                  S     table     five        0.043             -      -      282/609/609/609/293      0.994     0.538   nw / nw / nw / S
+    latin_de_mirabilibus_mundi                  S     table     hand        0.043             -      -      653/2008/2008/2008/747      0.986     0.470   nw / nw / nw / S
+    latin_de_mirabilibus_mundi                  S     rule 0.25 five        0.177    qo,q,d,y,s      -      282/400/344/343/289      0.940     0.905   ns / S / S / S
+    latin_de_mirabilibus_mundi                  S     rule 0.25 hand        0.177    qo,q,d,y,s      -      653/1223/930/931/731      0.923     0.890   ns / S / S / S
+    latin_de_mirabilibus_mundi                  S     rule 0.5  five        0.324    qo,o,q,d,s      -      282/438/300/301/300      0.947     0.954   nw / S / S / S
+    latin_de_mirabilibus_mundi                  S     rule 0.5  hand        0.324    qo,o,q,d,s      -      653/1252/754/755/747      0.939     0.953   ns / S / S / S
+    latin_gesta_romanorum                       W     table     five       -0.005             -      -      630/898/898/898/656      1.000     0.689   nw / nw / nw / W
+    latin_gesta_romanorum                       W     table     hand       -0.005             -      -     2856/4872/4872/4872/3111      0.998     0.573   nw / nw / nw / W
+    latin_gesta_romanorum                       W     rule 0.25 five        0.135          qo,s      -      630/739/678/678/660      0.994     0.953   W / W / W / W
+    latin_gesta_romanorum                       W     rule 0.25 hand        0.135          qo,s      -     2856/3642/3280/3296/3117      0.991     0.937   W / W / W / W
+    latin_gesta_romanorum                       W     rule 0.5  five        0.319      qo,o,d,s      -      630/746/646/651/651      0.995     0.972   W / W / W / W
+    latin_gesta_romanorum                       W     rule 0.5  hand        0.319      qo,o,d,s      -     2856/3777/3065/3077/3079      0.994     0.957   W / W / W / W
+    latin_gesta_romanorum                       S     table     five        0.049             -      -      248/572/572/572/267      0.993     0.522   nw / nw / nw / S
+    latin_gesta_romanorum                       S     table     hand        0.049             -      -      652/2018/2018/2018/761      0.985     0.462   nw / nw / nw / S
+    latin_gesta_romanorum                       S     rule 0.25 five        0.061      qo,q,d,s      -      248/366/322/322/254      0.856     0.827   S / ns / ns / ns
+    latin_gesta_romanorum                       S     rule 0.25 hand        0.061      qo,q,d,s      -      652/1211/998/1000/715      0.838     0.815   ns / ns / ns / ns
+    latin_gesta_romanorum                       S     rule 0.5  five        0.361     o,q,d,y,s      -      248/421/267/268/263      0.942     0.936   nw / ns / ns / ns
+    latin_gesta_romanorum                       S     rule 0.5  hand        0.361     o,q,d,y,s      -      652/1345/743/740/720      0.928     0.936   nw / S / S / S
+    latin_herbarium_egerton747                  W     table     five        0.006             -      -      653/891/891/891/692      0.998     0.699   W / W / W / W
+    latin_herbarium_egerton747                  W     table     hand        0.006             -      -     2935/4911/4911/4911/3286      0.998     0.582   W / W / W / W
+    latin_herbarium_egerton747                  W     rule 0.25 five        0.098       o,q,d,y      -      653/757/679/691/684      0.999     0.967   W / W / W / W
+    latin_herbarium_egerton747                  W     rule 0.25 hand        0.098       o,q,d,y      -     2935/3847/3165/3244/3196      0.996     0.956   W / W / W / W
+    latin_herbarium_egerton747                  W     rule 0.5  five        0.228           o,d      -      653/730/672/680/678      0.997     0.964   W / W / W / W
+    latin_herbarium_egerton747                  W     rule 0.5  hand        0.228           o,d      -     2935/3633/3130/3167/3162      0.997     0.968   W / W / W / W
+    latin_herbarium_egerton747                  S     table     five        0.004             -      -      279/580/580/580/289      0.981     0.542   nw / nw / nw / ns
+    latin_herbarium_egerton747                  S     table     hand        0.004             -      -      626/1915/1915/1915/709      0.973     0.464   nw / nw / nw / S
+    latin_herbarium_egerton747                  S     rule 0.25 five        0.154  qo,o,q,d,y,s      -      279/389/277/276/276      0.920     0.960   ns / ns / ns / ns
+    latin_herbarium_egerton747                  S     rule 0.25 hand        0.154  qo,o,q,d,y,s      -      626/1192/683/687/687      0.897     0.956   ns / ns / ns / ns
+    latin_herbarium_egerton747                  S     rule 0.5  five        0.304       o,d,y,s      -      279/418/292/293/287      0.923     0.941   nw / ns / ns / ns
+    latin_herbarium_egerton747                  S     rule 0.5  hand        0.304       o,d,y,s      -      626/1250/749/751/721      0.926     0.933   ns / S / S / S
+    latin_kalila_et_dimna                       W     table     five       -0.000             -      -      663/883/883/883/692      1.000     0.726   W / W / W / W
+    latin_kalila_et_dimna                       W     table     hand       -0.000             -      -     3222/5126/5126/5126/3513      0.998     0.603   W / W / W / W
+    latin_kalila_et_dimna                       W     rule 0.25 five        0.125        qo,o,d      -      663/756/685/687/689      0.999     0.976   W / W / W / W
+    latin_kalila_et_dimna                       W     rule 0.25 hand        0.125        qo,o,d      -     3222/3963/3390/3409/3437      0.996     0.973   W / W / W / W
+    latin_kalila_et_dimna                       W     rule 0.5  five        0.295           o,d      -      663/787/711/715/692      1.000     0.949   W / W / W / W
+    latin_kalila_et_dimna                       W     rule 0.5  hand        0.295           o,d      -     3222/4344/3702/3736/3516      0.997     0.913   W / W / W / W
+    latin_kalila_et_dimna                       S     table     five       -0.016             q      -      292/607/545/545/301      0.958     0.588   nw / nw / nw / S
+    latin_kalila_et_dimna                       S     table     hand       -0.016             q      -      627/1905/1632/1632/717      0.946     0.486   nw / nw / nw / S
+    latin_kalila_et_dimna                       S     rule 0.25 five        0.124         o,q,d      -      292/404/320/320/291      0.930     0.941   ns / ns / ns / S
+    latin_kalila_et_dimna                       S     rule 0.25 hand        0.124         o,q,d      -      627/1173/833/833/674      0.924     0.940   ns / S / S / S
+    latin_kalila_et_dimna                       S     rule 0.5  five        0.385     o,q,d,y,s      -      292/455/337/338/285      0.918     0.898   nw / ns / ns / ns
+    latin_kalila_et_dimna                       S     rule 0.5  hand        0.385     o,q,d,y,s      -      627/1399/914/915/685      0.915     0.884   nw / ns / ns / S
+    latin_kempis_imitatio_christi               W     table     five       -0.004             -      -      705/914/914/914/743      0.997     0.736   nw / nw / nw / W
+    latin_kempis_imitatio_christi               W     table     hand       -0.004             -      -     3488/5345/5345/5345/3839      0.998     0.615   nw / nw / nw / W
+    latin_kempis_imitatio_christi               W     rule 0.25 five        0.140        qo,o,d      -      705/789/719/720/727      0.997     0.984   W / W / W / W
+    latin_kempis_imitatio_christi               W     rule 0.25 hand        0.140        qo,o,d      -     3488/4231/3666/3690/3728      0.995     0.974   W / W / W / W
+    latin_kempis_imitatio_christi               W     rule 0.5  five        0.232        qo,o,y      -      705/864/768/777/741      0.996     0.913   W / W / W / W
+    latin_kempis_imitatio_christi               W     rule 0.5  hand        0.232        qo,o,y      -     3488/4819/4017/4061/3761      0.996     0.892   W / W / W / W
+    latin_kempis_imitatio_christi               S     table     five       -0.007             -      -      295/623/623/623/307      0.983     0.540   W / W / W / S
+    latin_kempis_imitatio_christi               S     table     hand       -0.007             -      -      631/1922/1922/1922/720      0.971     0.464   nw / nw / nw / S
+    latin_kempis_imitatio_christi               S     rule 0.25 five        0.085      qo,o,d,y      -      295/397/290/290/289      0.956     0.973   nw / S / S / S
+    latin_kempis_imitatio_christi               S     rule 0.25 hand        0.085      qo,o,d,y      -      631/1148/699/703/694      0.938     0.965   ns / S / S / S
+    latin_kempis_imitatio_christi               S     rule 0.5  five        0.214       o,d,y,s      -      295/394/352/352/293      0.943     0.906   ns / ns / ns / ns
+    latin_kempis_imitatio_christi               S     rule 0.5  hand        0.214       o,d,y,s      -      631/1151/950/949/707      0.935     0.885   ns / ns / ns / S
+    latin_legenda_aurea                         W     table     five        0.004             -      -      780/975/975/975/807      0.998     0.766   nw / nw / nw / W
+    latin_legenda_aurea                         W     table     hand        0.004             -      -     3947/5851/5851/5851/4282      0.996     0.631   nw / nw / nw / W
+    latin_legenda_aurea                         W     rule 0.25 five        0.061          qo,d      -      780/842/816/816/795      0.997     0.965   W / W / W / W
+    latin_legenda_aurea                         W     rule 0.25 hand        0.061          qo,d      -     3947/4546/4315/4316/4130      0.996     0.949   W / W / W / W
+    latin_legenda_aurea                         W     rule 0.5  five        0.369      qo,o,d,y      -      780/929/794/797/814      0.994     0.977   nw / W / W / W
+    latin_legenda_aurea                         W     rule 0.5  hand        0.369      qo,o,d,y      -     3947/5174/4143/4185/4258      0.994     0.961   W / W / W / W
+    latin_legenda_aurea                         S     table     five        0.032             q      -      340/669/601/601/343      0.944     0.590   nw / nw / nw / S
+    latin_legenda_aurea                         S     table     hand        0.032             q      -      731/2140/1824/1824/821      0.930     0.482   nw / nw / nw / S
+    latin_legenda_aurea                         S     rule 0.25 five        0.129         o,d,y      -      340/434/335/336/333      0.909     0.966   nw / S / S / S
+    latin_legenda_aurea                         S     rule 0.25 hand        0.129         o,d,y      -      731/1219/806/809/786      0.902     0.964   ns / S / S / S
+    latin_legenda_aurea                         S     rule 0.5  five        0.316         o,d,s      -      340/490/390/389/340      0.904     0.889   nw / S / S / S
+    latin_legenda_aurea                         S     rule 0.5  hand        0.316         o,d,s      -      731/1382/1025/1026/787      0.897     0.884   nw / S / S / S
+    latin_libellus_de_ingenio_bonae_nativitatis W     table     five       -0.000             -      -      560/842/842/842/606      1.000     0.665   nw / nw / nw / W
+    latin_libellus_de_ingenio_bonae_nativitatis W     table     hand       -0.000             -      -     2692/4588/4588/4588/3007      0.999     0.574   W / W / W / W
+    latin_libellus_de_ingenio_bonae_nativitatis W     rule 0.25 five        0.124        qo,o,d      -      560/660/579/584/586      0.998     0.971   W / W / W / W
+    latin_libellus_de_ingenio_bonae_nativitatis W     rule 0.25 hand        0.124        qo,o,d      -     2692/3426/2872/2897/2911      0.995     0.962   W / W / W / W
+    latin_libellus_de_ingenio_bonae_nativitatis W     rule 0.5  five        0.409         o,d,y      -      560/748/584/589/587      0.999     0.973   W / W / W / W
+    latin_libellus_de_ingenio_bonae_nativitatis W     rule 0.5  hand        0.409         o,d,y      -     2692/3878/2910/2932/2910      0.998     0.963   W / W / W / W
+    latin_libellus_de_ingenio_bonae_nativitatis S     table     five        0.002             q      -      275/581/521/521/283      0.954     0.571   nw / nw / nw / S
+    latin_libellus_de_ingenio_bonae_nativitatis S     table     hand        0.002             q      -      573/1829/1569/1569/670      0.939     0.479   nw / nw / nw / S
+    latin_libellus_de_ingenio_bonae_nativitatis S     rule 0.25 five        0.125       o,d,y,s      q      275/394/271/271/267      0.885     0.960   ns / ns / ns / ns
+    latin_libellus_de_ingenio_bonae_nativitatis S     rule 0.25 hand        0.125       o,d,y,s      q      573/1103/669/670/637      0.885     0.957   ns / ns / ns / S
+    latin_libellus_de_ingenio_bonae_nativitatis S     rule 0.5  five        0.317  qo,o,q,d,y,s      -      275/442/273/273/273      0.853     0.924   nw / ns / ns / ns
+    latin_libellus_de_ingenio_bonae_nativitatis S     rule 0.5  hand        0.317  qo,o,q,d,y,s      -      573/1239/647/640/640      0.832     0.919   ns / ns / ns / ns
+    latin_macer_floridus                        W     table     five        0.005             -      -      727/978/978/978/756      1.000     0.735   nw / nw / nw / W
+    latin_macer_floridus                        W     table     hand        0.005             -      -     3195/5391/5391/5391/3480      0.999     0.594   nw / nw / nw / W
+    latin_macer_floridus                        W     rule 0.25 five        0.082             o      -      727/804/801/802/763      0.998     0.926   W / W / W / W
+    latin_macer_floridus                        W     rule 0.25 hand        0.082             o      -     3195/4003/3952/3953/3506      0.995     0.885   W / W / W / W
+    latin_macer_floridus                        W     rule 0.5  five        0.239           o,d      -      727/887/749/759/768      0.998     0.968   W / W / W / W
+    latin_macer_floridus                        W     rule 0.5  hand        0.239           o,d      -     3195/4505/3448/3503/3591      0.995     0.953   nw / W / W / W
+    latin_macer_floridus                        S     table     five        0.021             q      -      341/688/632/632/355      0.966     0.573   W / W / W / S
+    latin_macer_floridus                        S     table     hand        0.021             q      -      779/2204/1909/1909/869      0.961     0.491   nw / nw / nw / S
+    latin_macer_floridus                        S     rule 0.25 five        0.169    qo,o,q,y,s      -      341/471/365/365/320      0.888     0.926   nw / S / S / ns
+    latin_macer_floridus                        S     rule 0.25 hand        0.169    qo,o,q,y,s      -      779/1461/996/996/815      0.866     0.920   nw / ns / ns / S
+    latin_macer_floridus                        S     rule 0.5  five        0.303    qo,o,q,y,s      -      341/565/421/423/336      0.925     0.829   nw / nw / nw / S
+    latin_macer_floridus                        S     rule 0.5  hand        0.303    qo,o,q,y,s      -      779/1763/1164/1170/847      0.906     0.780   nw / ns / ns / S
+    latin_michael_scot_liber_introductorius     W     table     five        0.008             -      -      686/899/899/899/718      0.999     0.723   W / W / W / W
+    latin_michael_scot_liber_introductorius     W     table     hand        0.008             -      -     3092/4921/4921/4921/3389      0.998     0.598   W / W / W / W
+    latin_michael_scot_liber_introductorius     W     rule 0.25 five        0.064           q,d      -      686/768/731/731/714      0.998     0.954   W / W / W / W
+    latin_michael_scot_liber_introductorius     W     rule 0.25 hand        0.064           q,d      -     3092/3795/3507/3516/3344      0.996     0.937   W / W / W / W
+    latin_michael_scot_liber_introductorius     W     rule 0.5  five        0.225           o,d      -      686/813/724/724/712      1.000     0.960   W / W / W / W
+    latin_michael_scot_liber_introductorius     W     rule 0.5  hand        0.225           o,d      -     3092/4241/3507/3510/3328      0.998     0.934   W / W / W / W
+    latin_michael_scot_liber_introductorius     S     table     five        0.011             -      -      341/669/669/669/348      0.988     0.568   nw / nw / nw / S
+    latin_michael_scot_liber_introductorius     S     table     hand        0.011             -      -      664/2029/2029/2029/763      0.981     0.461   nw / nw / nw / S
+    latin_michael_scot_liber_introductorius     S     rule 0.25 five        0.097       o,q,d,y      -      341/485/370/368/328      0.906     0.922   nw / S / S / S
+    latin_michael_scot_liber_introductorius     S     rule 0.25 hand        0.097       o,q,d,y      -      664/1336/910/916/725      0.893     0.891   ns / S / S / S
+    latin_michael_scot_liber_introductorius     S     rule 0.5  five        0.353         o,d,y      -      341/521/360/361/356      0.983     0.958   nw / S / S / S
+    latin_michael_scot_liber_introductorius     S     rule 0.5  hand        0.353         o,d,y      -      664/1373/797/796/749      0.973     0.940   nw / S / S / S
+    latin_oresme_de_monetis                     W     table     five        0.021             -      -      652/910/910/910/677      0.998     0.695   nw / nw / nw / W
+    latin_oresme_de_monetis                     W     rule 0.25 five        0.184           o,d      -      652/794/732/740/686      0.997     0.912   W / W / W / W
+    latin_oresme_de_monetis                     W     rule 0.5  five        0.169             o      -      652/794/711/719/691      0.998     0.935   W / W / W / W
+    latin_oresme_de_monetis                     S     table     five       -0.009             -      -      288/602/602/602/298      0.970     0.537   nw / nw / nw / S
+    latin_oresme_de_monetis                     S     table     hand       -0.009             -      -      589/1851/1851/1851/705      0.957     0.462   nw / nw / nw / S
+    latin_oresme_de_monetis                     S     rule 0.25 five        0.108      qo,o,q,s      -      288/441/346/348/289      0.880     0.881   nw / S / S / S
+    latin_oresme_de_monetis                     S     rule 0.25 hand        0.108      qo,o,q,s      -      589/1238/911/912/654      0.866     0.844   ns / S / S / ns
+    latin_oresme_de_monetis                     S     rule 0.5  five        0.241      qo,d,y,s      -      288/442/347/347/291      0.915     0.892   nw / S / S / S
+    latin_oresme_de_monetis                     S     rule 0.5  hand        0.241      qo,d,y,s      -      589/1254/896/895/660      0.901     0.864   ns / S / S / S
+    latin_petrarch_contra_medicum               W     table     five        0.006             -      -      789/977/977/977/816      0.998     0.787   nw / nw / nw / W
+    latin_petrarch_contra_medicum               W     table     hand        0.006             -      -     4125/5978/5978/5978/4381      0.998     0.641   nw / nw / nw / W
+    latin_petrarch_contra_medicum               W     rule 0.25 five        0.077            qo      -      789/841/810/810/801      1.000     0.983   W / W / W / W
+    latin_petrarch_contra_medicum               W     rule 0.25 hand        0.077            qo      -     4125/4608/4339/4339/4298      0.998     0.976   W / W / W / W
+    latin_petrarch_contra_medicum               W     rule 0.5  five        0.286           o,d      -      789/919/801/802/813      0.998     0.988   nw / W / W / W
+    latin_petrarch_contra_medicum               W     rule 0.5  hand        0.286           o,d      -     4125/5371/4349/4320/4367      0.998     0.977   nw / W / W / W
+    latin_petrarch_contra_medicum               S     table     five        0.035             -      -      334/658/658/658/353      0.977     0.572   W / W / W / S
+    latin_petrarch_contra_medicum               S     table     hand        0.035             -      -      728/2100/2100/2100/834      0.967     0.471   nw / nw / nw / S
+    latin_petrarch_contra_medicum               S     rule 0.25 five        0.088       o,d,y,s      -      334/450/339/338/332      0.934     0.968   nw / S / S / S
+    latin_petrarch_contra_medicum               S     rule 0.25 hand        0.088       o,d,y,s      -      728/1347/835/833/791      0.921     0.954   nw / S / S / S
+    latin_petrarch_contra_medicum               S     rule 0.5  five        0.251    qo,o,q,d,y      -      334/470/322/321/321      0.823     0.944   nw / ns / ns / ns
+    latin_petrarch_contra_medicum               S     rule 0.5  hand        0.251    qo,o,q,d,y      -      728/1422/765/767/761      0.806     0.934   nw / ns / ns / ns
+    latin_platearius_practica                   W     table     five       -0.010             -      -      655/893/893/893/680      1.000     0.711   W / W / W / W
+    latin_platearius_practica                   W     table     hand       -0.010             -      -     3004/5054/5054/5054/3313      0.999     0.594   W / W / W / W
+    latin_platearius_practica                   W     rule 0.25 five        0.026          qo,o      -      655/733/683/683/669      0.998     0.975   W / W / W / W
+    latin_platearius_practica                   W     rule 0.25 hand        0.026          qo,o      -     3004/3755/3355/3359/3219      0.997     0.952   W / W / W / W
+    latin_platearius_practica                   W     rule 0.5  five        0.308      qo,o,q,d      -      655/821/671/676/675      0.997     0.973   W / W / W / W
+    latin_platearius_practica                   W     rule 0.5  hand        0.308      qo,o,q,d      -     3004/4356/3229/3271/3258      0.996     0.954   W / W / W / W
+    latin_platearius_practica                   S     table     five        0.015             -      -      293/621/621/621/311      0.985     0.551   nw / nw / nw / S
+    latin_platearius_practica                   S     table     hand        0.015             -      -      573/1814/1814/1814/665      0.981     0.456   nw / nw / nw / S
+    latin_platearius_practica                   S     rule 0.25 five        0.067         o,q,d      -      293/386/294/294/293      0.952     0.975   ns / S / S / S
+    latin_platearius_practica                   S     rule 0.25 hand        0.067         o,q,d      -      573/1024/676/678/645      0.945     0.965   S / S / S / S
+    latin_platearius_practica                   S     rule 0.5  five        0.390       o,q,d,y      -      293/524/381/382/311      0.972     0.853   nw / ns / ns / S
+    latin_platearius_practica                   S     rule 0.5  hand        0.390       o,q,d,y      -      573/1457/919/930/668      0.956     0.829   nw / S / S / S
+    latin_poggio_facetiae                       W     table     five        0.012             -      -      828/1013/1013/1013/848      0.999     0.791   nw / nw / nw / W
+    latin_poggio_facetiae                       W     table     hand        0.012             -      -     4228/6110/6110/6110/4561      0.998     0.652   nw / nw / nw / W
+    latin_poggio_facetiae                       W     rule 0.25 five        0.070             o      -      828/885/858/859/842      0.995     0.970   W / W / W / W
+    latin_poggio_facetiae                       W     rule 0.25 hand        0.070             o      -     4228/4820/4591/4599/4414      0.995     0.952   W / W / W / W
+    latin_poggio_facetiae                       W     rule 0.5  five        0.362        qo,o,d      -      828/918/841/843/844      0.998     0.986   nw / W / W / W
+    latin_poggio_facetiae                       W     rule 0.5  hand        0.362        qo,o,d      -     4228/5236/4414/4427/4453      0.997     0.976   nw / W / W / W
+    latin_poggio_facetiae                       S     table     five        0.006             -      -      324/662/662/662/338      0.988     0.563   W / W / W / S
+    latin_poggio_facetiae                       S     table     hand        0.006             -      -      745/2195/2195/2195/853      0.970     0.470   nw / nw / nw / S
+    latin_poggio_facetiae                       S     rule 0.25 five        0.168      qo,o,q,d      -      324/471/352/353/326      0.943     0.943   nw / S / S / S
+    latin_poggio_facetiae                       S     rule 0.25 hand        0.168      qo,o,q,d      -      745/1523/958/963/810      0.934     0.934   nw / S / S / S
+    latin_poggio_facetiae                       S     rule 0.5  five        0.435    qo,o,q,d,y      -      324/559/337/337/336      0.949     0.945   nw / S / S / S
+    latin_poggio_facetiae                       S     rule 0.5  hand        0.435    qo,o,q,d,y      -      745/1802/846/838/833      0.944     0.935   nw / S / S / S
+    latin_septem_sapientum                      W     table     five       -0.002             -      -      622/869/869/869/658      0.998     0.688   W / W / W / W
+    latin_septem_sapientum                      W     rule 0.25 five        0.115         q,d,s      -      622/741/685/690/637      0.991     0.918   W / W / W / W
+    latin_septem_sapientum                      W     rule 0.5  five        0.265      qo,o,d,y      -      622/765/641/647/652      0.998     0.976   W / W / W / W
+    latin_septem_sapientum                      S     table     five        0.027             -      -      302/610/610/610/311      0.989     0.572   nw / nw / nw / S
+    latin_septem_sapientum                      S     table     hand        0.027             -      -      613/1909/1909/1909/707      0.980     0.473   nw / nw / nw / S
+    latin_septem_sapientum                      S     rule 0.25 five        0.119        qo,o,s      -      302/395/302/302/298      0.955     0.969   ns / S / S / S
+    latin_septem_sapientum                      S     rule 0.25 hand        0.119        qo,o,s      -      613/1135/731/732/683      0.948     0.963   ns / S / S / S
+    latin_septem_sapientum                      S     rule 0.5  five        0.208      qo,o,y,s      -      302/450/375/375/312      0.956     0.886   nw / S / S / S
+    latin_septem_sapientum                      S     rule 0.5  hand        0.208      qo,o,y,s      -      613/1233/934/938/694      0.938     0.866   ns / S / S / S
+    latin_torrella_imaginibus_astrologicis      W     table     five       -0.021             -      -      780/1008/1008/1008/825      1.000     0.762   nw / nw / nw / W
+    latin_torrella_imaginibus_astrologicis      W     table     hand       -0.021             -      -     3593/5668/5668/5668/3992      0.999     0.620   nw / nw / nw / W
+    latin_torrella_imaginibus_astrologicis      W     rule 0.25 five        0.177           o,y      -      780/903/857/859/816      0.998     0.922   W / W / W / W
+    latin_torrella_imaginibus_astrologicis      W     rule 0.25 hand        0.177           o,y      -     3593/4675/4252/4259/3838      0.996     0.905   W / W / W / W
+    latin_torrella_imaginibus_astrologicis      W     rule 0.5  five        0.232             o      -      780/906/825/825/805      1.000     0.960   nw / W / W / W
+    latin_torrella_imaginibus_astrologicis      W     rule 0.5  hand        0.232             o      -     3593/4719/4100/4100/3848      0.998     0.932   W / W / W / W
+    latin_torrella_imaginibus_astrologicis      S     table     five        0.013             q      -      296/605/552/552/310      0.970     0.601   nw / nw / nw / S
+    latin_torrella_imaginibus_astrologicis      S     table     hand        0.013             q      -      698/2105/1807/1807/815      0.954     0.479   nw / nw / nw / S
+    latin_torrella_imaginibus_astrologicis      S     rule 0.25 five        0.140       o,q,d,y      -      296/407/327/329/299      0.934     0.936   ns / S / S / S
+    latin_torrella_imaginibus_astrologicis      S     rule 0.25 hand        0.140       o,q,d,y      -      698/1322/952/962/776      0.927     0.927   ns / S / ns / S
+    latin_torrella_imaginibus_astrologicis      S     rule 0.5  five        0.356    qo,o,q,d,y      -      296/514/301/302/302      0.901     0.926   nw / S / S / S
+    latin_torrella_imaginibus_astrologicis      S     rule 0.5  hand        0.356    qo,o,q,d,y      -      698/1666/777/780/775      0.890     0.910   nw / S / S / S
+    latin_trotula                               W     table     five        0.008             -      -      684/918/918/918/718      0.999     0.722   W / W / W / W
+    latin_trotula                               W     table     hand        0.008             -      -     3265/5209/5209/5209/3536      0.998     0.601   W / W / W / W
+    latin_trotula                               W     rule 0.25 five        0.123        qo,o,d      -      684/749/700/705/704      0.998     0.980   W / W / W / W
+    latin_trotula                               W     rule 0.25 hand        0.123        qo,o,d      -     3265/3935/3429/3475/3482      0.995     0.971   W / W / W / W
+    latin_trotula                               W     rule 0.5  five        0.375        qo,o,d      -      684/837/704/714/729      0.998     0.966   W / W / W / W
+    latin_trotula                               W     rule 0.5  hand        0.375        qo,o,d      -     3265/4575/3463/3497/3612      0.997     0.955   W / W / W / W
+    latin_trotula                               S     table     five        0.027             -      s      301/623/623/623/308      0.975     0.538   nw / nw / nw / S
+    latin_trotula                               S     table     hand        0.027             -      s      672/1944/1944/1944/755      0.957     0.458   nw / nw / nw / S
+    latin_trotula                               S     rule 0.25 five        0.103      qo,o,q,d      -      301/432/339/339/305      0.923     0.930   nw / S / S / S
+    latin_trotula                               S     rule 0.25 hand        0.103      qo,o,q,d      -      672/1315/887/888/728      0.909     0.931   ns / ns / ns / S
+    latin_trotula                               S     rule 0.5  five        0.275       o,q,d,s      -      301/476/335/336/295      0.856     0.866   nw / ns / ns / ns
+    latin_trotula                               S     rule 0.5  hand        0.275       o,q,d,s      -      672/1499/920/922/716      0.841     0.834   nw / ns / ns / ns
+    latin_vita_caroli_iv                        W     table     five       -0.013             -      -      612/855/855/855/657      0.999     0.697   W / W / W / W
+    latin_vita_caroli_iv                        W     table     hand       -0.013             -      -     3511/5414/5414/5414/3813      0.999     0.616   nw / nw / nw / W
+    latin_vita_caroli_iv                        W     rule 0.25 five        0.056             o      -      612/714/695/695/634      0.995     0.892   W / W / W / W
+    latin_vita_caroli_iv                        W     rule 0.25 hand        0.056             o      -     3511/4306/4187/4190/3735      0.995     0.873   W / W / W / W
+    latin_vita_caroli_iv                        W     rule 0.5  five        0.279           o,d      -      612/735/635/641/641      0.999     0.971   W / W / W / W
+    latin_vita_caroli_iv                        W     rule 0.5  hand        0.279           o,d      -     3511/4418/3688/3706/3752      0.998     0.969   W / W / W / W
+    latin_vita_caroli_iv                        S     table     five       -0.008             q      -      253/593/528/528/273      0.979     0.555   nw / nw / nw / ns
+    latin_vita_caroli_iv                        S     table     hand       -0.008             q      -      693/2050/1784/1784/792      0.965     0.474   nw / nw / nw / S
+    latin_vita_caroli_iv                        S     rule 0.25 five        0.184      qo,o,d,y      -      253/387/293/295/267      0.949     0.942   S / ns / ns / ns
+    latin_vita_caroli_iv                        S     rule 0.25 hand        0.184      qo,o,d,y      -      693/1384/916/922/776      0.941     0.938   nw / S / S / S
+    latin_vita_caroli_iv                        S     rule 0.5  five        0.221       o,d,y,s      -      253/367/267/267/263      0.944     0.949   S / ns / ns / ns
+    latin_vita_caroli_iv                        S     rule 0.5  hand        0.221       o,d,y,s      -      693/1149/756/757/727      0.904     0.948   ns / S / S / S
+    latin_viterbo_de_balneis                    W     table     five        0.051             -      -      681/894/894/894/696      0.998     0.736   W / W / W / W
+    latin_viterbo_de_balneis                    W     rule 0.25 five        0.082             -      -      681/779/779/779/708      0.999     0.891   W / W / W / W
+    latin_viterbo_de_balneis                    W     rule 0.5  five        0.123        qo,q,d      -      681/767/712/710/712      0.994     0.971   W / W / W / W
+    latin_viterbo_de_balneis                    S     table     five        0.041             -      -      290/609/609/609/297      0.978     0.538   nw / nw / nw / S
+    latin_viterbo_de_balneis                    S     table     hand        0.041             -      -      562/1823/1823/1823/688      0.968     0.461   nw / nw / nw / S
+    latin_viterbo_de_balneis                    S     rule 0.25 five        0.095        qo,q,d      -      290/419/353/353/284      0.903     0.884   nw / ns / ns / S
+    latin_viterbo_de_balneis                    S     rule 0.25 hand        0.095        qo,q,d      -      562/1112/888/887/631      0.908     0.867   ns / S / S / ns
+    latin_viterbo_de_balneis                    S     rule 0.5  five        0.278      qo,o,d,y      -      290/445/297/298/297      0.961     0.962   nw / S / S / S
+    latin_viterbo_de_balneis                    S     rule 0.5  hand        0.278      qo,o,d,y      -      562/1233/667/664/655      0.947     0.943   ns / S / S / S
+
+  ##### did the checks pass? (per size, plant and mode: texts; a start merged in the plant; any start merged in its shuffled null; the target verdict per level; the target or nearer the target per level; types / source types per level; purity M2)
+  pass = merged in 80 % of the texts, merged in at most 10 % of the shuffled nulls, the target verdict at M1 or M2 in 80 %
+    five  W table      texts 25: merged 0.00, null merged 0.00; target 13/13/13/23, toward 25/25/25/25 of 25; types/source 1.34/1.34/1.34/1.04; purity 0.999  -> FAIL;  out of the target band at M2: H tokens 20, top10 15, repeat page 15, zipf 11
+    hand  W table      texts 20: merged 0.00, null merged 0.00; target 10/10/10/18, toward 20/20/20/20 of 20; types/source 1.59/1.59/1.59/1.09; purity 0.998  -> FAIL;  out of the target band at M2: top10 11, repeat line 11, repeat page 10, H tokens 9
+    five  W rule 0.25  texts 25: merged 0.92, null merged 0.00; target 22/22/22/23, toward 25/25/25/25 of 25; types/source 1.12/1.06/1.06/1.04; purity 0.998  -> pass;  out of the target band at M2: heaps 5, hapax tokens 3, top10 3, H tokens 3
+    hand  W rule 0.25  texts 20: merged 0.95, null merged 0.00; target 19/19/19/18, toward 20/20/20/20 of 20; types/source 1.22/1.12/1.12/1.07; purity 0.996  -> pass;  out of the target band at M2: repeat page 3, top10 2, H tokens 2, zipf 2
+    five  W rule 0.5   texts 25: merged 1.00, null merged 0.00; target 18/22/22/23, toward 25/25/25/25 of 25; types/source 1.19/1.04/1.04/1.04; purity 0.998  -> pass;  out of the target band at M2: heaps 5, hapax tokens 3, H tokens 3, repeat page 3
+    hand  W rule 0.5   texts 20: merged 1.00, null merged 0.00; target 16/18/19/18, toward 20/20/20/20 of 20; types/source 1.32/1.08/1.09/1.08; purity 0.997  -> pass;  out of the target band at M2: repeat page 3, heaps 3, top10 2, zipf 2
+    five  S table      texts 25: merged 0.32, null merged 0.04; target 0/0/0/20, toward 0/0/0/25 of 25; types/source 2.08/2.04/2.04/1.04; purity 0.978  -> FAIL;  out of the target band at M2: types 25, heaps 25, hapax types 25, hapax tokens 25
+    hand  S table      texts 25: merged 0.32, null merged 0.04; target 0/0/0/23, toward 0/0/0/25 of 25; types/source 3.04/2.89/2.89/1.14; purity 0.966  -> FAIL;  out of the target band at M2: types 25, heaps 25, hapax types 25, hapax tokens 25
+    five  S rule 0.25  texts 25: merged 1.00, null merged 0.04; target 4/17/17/18, toward 13/25/25/25 of 25; types/source 1.38/1.09/1.09/0.99; purity 0.930  -> FAIL;  out of the target band at M2: zipf 16, hapax types 14, top10 9, heaps 6
+    hand  S rule 0.25  texts 25: merged 1.00, null merged 0.04; target 1/15/14/18, toward 18/25/25/25 of 25; types/source 1.87/1.29/1.29/1.10; purity 0.921  -> FAIL;  out of the target band at M2: hapax types 17, top10 12, zipf 12, hapax tokens 11
+    five  S rule 0.5   texts 25: merged 1.00, null merged 0.00; target 1/12/12/15, toward 2/24/24/25 of 25; types/source 1.53/1.07/1.07/1.02; purity 0.923  -> FAIL;  out of the target band at M2: zipf 16, hapax types 16, top10 14, repeat line 8
+    hand  S rule 0.5   texts 25: merged 1.00, null merged 0.00; target 0/15/14/19, toward 10/25/25/25 of 25; types/source 2.09/1.20/1.20/1.11; purity 0.906  -> FAIL;  out of the target band at M2: zipf 14, hapax types 12, top10 12, repeat adjacent 9
+  [718 s]
+
+==============================================================================================================
+MANUSCRIPT
+
+  ##### which starts the seam chooses: hands 1-3 (32542 tokens); merged: qo,o,d,s; in its shuffled null: -
+    start   groups  tokens  p+R share  excess bits  z seam  z +line  pass   lift of p+R by the last unit before, < = line start (top 3 ... bottom 2)
+    qo         354   16613      0.277       0.0100    +5.6    +13.8  yes   -y:1.64  -d:1.28  -<:1.10  ...  -t:0.00  -a:0.00
+    o          546   19438      0.308       0.0420   +14.9    +27.8  yes   -aiir:1.77  -air:1.46  -aiin:1.44  ...  -a:0.52  -o:0.30
+    q           52    3838      0.030       0.0073    +2.5     +4.2  no    -e:3.15  -<:2.45  -y:2.27  ...  -k:0.00  -am:0.00
+    d          425   15039      0.304       0.0779   +28.7    +45.8  yes   -<:1.80  -al:1.16  -y:1.16  ...  -aiir:0.43  -s:0.40
+    y          306   14212      0.086      -0.0104    -3.9    +20.5  no    -<:3.25  -d:1.64  -am:1.49  ...  -l:0.34  -t:0.33
+    s          181   10688      0.080       0.0187    +7.8    +46.1  yes   -<:5.28  -m:1.70  -y:1.12  ...  -t:0.00  -aiir:0.00
+
+  ##### which starts the seam chooses: hand 1 (10240 tokens); merged: d; in its shuffled null: -
+    start   groups  tokens  p+R share  excess bits  z seam  z +line  pass   lift of p+R by the last unit before, < = line start (top 3 ... bottom 2)
+    qo         156    4692      0.181      -0.0180    -3.1     +2.4  no    -<:2.01  -y:1.31  -aiin:1.16  ...  -e:0.41  -s:0.17
+    o          239    5404      0.247       0.0071    +1.3     +9.4  no    -<:1.46  -am:1.42  -ar:1.35  ...  -o:0.35  -an:0.23
+    q           18     355      0.107       0.0122    +0.6     +0.9  no    -<:2.90  -aiin:2.02  -r:1.04  ...  -o:0.44  -l:0.24
+    d          207    5158      0.412       0.0591   +10.2    +14.5  yes   -<:1.47  -al:1.36  -y:1.11  ...  -s:0.43  -k:0.43
+    y          164    4730      0.102      -0.0320    -6.1    +13.0  no    -<:3.11  -air:2.36  -an:1.84  ...  -l:0.41  -t:0.00
+    s           81    2360      0.136       0.0187    +2.1     +9.5  no    -<:2.63  -al:1.87  -m:1.29  ...  -t:0.00  -air:0.00
+
+  ##### which starts the seam chooses: hand 2 (10711 tokens); merged: o,d,s; in its shuffled null: -
+    start   groups  tokens  p+R share  excess bits  z seam  z +line  pass   lift of p+R by the last unit before, < = line start (top 3 ... bottom 2)
+    qo         155    4883      0.393      -0.0085    -1.7     +2.5  no    -y:1.44  -d:1.17  -<:1.16  ...  -s:0.16  -air:0.12
+    o          207    5486      0.384       0.0293    +5.2    +11.1  yes   -aiin:1.59  -d:1.35  -n:1.34  ...  -e:0.49  -o:0.39
+    q           20     934      0.041       0.0173    +1.6     +2.8  no    -y:2.86  -d:1.54  -<:1.42  ...  -ar:0.00  -aiin:0.00
+    d          136    4015      0.348       0.1041   +17.0    +23.6  yes   -<:1.69  -al:1.32  -y:1.27  ...  -d:0.42  -s:0.18
+    y          105    3127      0.120      -0.0039    -0.6     +8.2  no    -<:2.45  -air:1.92  -d:1.76  ...  -l:0.28  -n:0.00
+    s           82    3084      0.107       0.0213    +3.8    +26.8  yes   -<:5.40  -y:1.36  -aiiin:1.25  ...  -o:0.00  -n:0.00
+
+  ##### which starts the seam chooses: hand 3 (11591 tokens); merged: qo,o,d; in its shuffled null: -
+    start   groups  tokens  p+R share  excess bits  z seam  z +line  pass   lift of p+R by the last unit before, < = line start (top 3 ... bottom 2)
+    qo         185    4871      0.339       0.0224    +4.0     +9.1  yes   -y:1.71  -d:1.25  -aiiin:0.98  ...  -r:0.30  -n:0.17
+    o          284    5982      0.368       0.0492    +8.4    +14.7  yes   -n:1.90  -aiir:1.81  -aiiin:1.55  ...  -l:0.59  -o:0.26
+    q           15     589      0.054       0.0091    +0.8     +1.2  no    -<:5.11  -y:2.67  -o:1.08  ...  -r:0.00  -al:0.00
+    d          140    3504      0.252       0.0702   +13.5    +28.7  yes   -<:2.50  -y:1.32  -al:1.29  ...  -r:0.41  -s:0.18
+    y          121    2750      0.108      -0.0338    -3.7    +12.1  no    -<:3.97  -d:1.42  -aiin:1.23  ...  -o:0.23  -l:0.06
+    s           62    2217      0.084      -0.0031    -0.5    +24.6  no    -<:6.67  -o:1.19  -y:1.08  ...  -air:0.00  -ain:0.00
+
+  ##### which starts the seam chooses: five pages (1237 tokens); merged: d; in its shuffled null: -
+    start   groups  tokens  p+R share  excess bits  z seam  z +line  pass   lift of p+R by the last unit before, < = line start (top 3 ... bottom 2)
+    qo          29     193      0.368      -0.1211    -3.2     -1.9  no    -<:1.28  -y:1.25  -l:0.68  ...  -y:1.25  -l:0.68
+    o           43     294      0.476      -0.0087    -0.3     +1.3  no    -aiin:1.51  -al:1.16  -ar:1.12  ...  -r:0.63  -l:0.54
+    q            1       2        nan          nan    +nan     +nan  no    
+    d           47     355      0.470       0.1554    +5.3     +5.6  yes   -<:1.51  -l:1.38  -y:1.35  ...  -ar:0.38  -s:0.13
+    y           17      94      0.255      -0.0039    -0.1     +1.1  no    -<:1.96  -y:0.38  ...  -<:1.96  -y:0.38
+    s           14     119      0.185       0.0430    +0.9     +3.1  no    -y:1.66  -r:0.60  -ar:0.00  ...  -r:0.60  -ar:0.00
+
+  ##### the cores against the bands (vocabulary inside the range of / mean robust z to: Latin words, Latin syllables, other words, other syllables)
+
+  == five pages, size five (1237 tokens), merged starts qo,o,d,s
+    measure                 M0        M1        M2        M3M2 units shuffled               latin words           latin syllables       latin words, errors   latin syllables, errors               other words           other syllables
+    types                  707       587       574       546       922         550 [606 727] 903         259 [283 307] 370         574 [623 742] 910         274 [295 323] 380        146 [447 589] 1078       91.00 [244 343] 522
+    heaps                0.857     0.816     0.805     0.787     0.918 0.769 [0.809 0.849] 0.902 0.513 [0.552 0.577] 0.630 0.773 [0.817 0.852] 0.906 0.534 [0.571 0.594] 0.642 0.554 [0.738 0.810] 0.964 0.308 [0.534 0.627] 0.754
+    hapax types          0.761     0.751     0.749     0.734     0.930 0.664 [0.717 0.793] 0.876 0.363 [0.389 0.435] 0.465 0.687 [0.732 0.802] 0.881 0.394 [0.422 0.461] 0.479 0.356 [0.637 0.718] 0.934 0.149 [0.404 0.509] 0.667
+    hapax tokens         0.435     0.357     0.348     0.324     0.693 0.306 [0.351 0.452] 0.639 0.080 [0.088 0.107] 0.139 0.322 [0.374 0.466] 0.648 0.090 [0.101 0.117] 0.145 0.044 [0.234 0.341] 0.826 0.011 [0.081 0.141] 0.281
+    top10                0.133     0.193     0.193     0.197     0.168 0.111 [0.159 0.215] 0.251 0.180 [0.202 0.236] 0.257 0.110 [0.155 0.210] 0.246 0.178 [0.202 0.234] 0.255 0.051 [0.209 0.280] 0.503 0.152 [0.236 0.288] 0.582
+    zipf                -0.529    -0.638    -0.618    -0.612    -0.934-0.856 [-0.765 -0.662] -0.579-0.583 [-0.560 -0.471] -0.406-0.853 [-0.756 -0.664] -0.584-0.584 [-0.559 -0.479] -0.412-1.109 [-0.802 -0.674] -0.350-1.129 [-0.658 -0.568] -0.453
+    H tokens             8.893     8.313     8.271     8.172     9.211 8.038 [8.392 8.857] 9.318 7.037 [7.327 7.457] 7.739 8.121 [8.442 8.911] 9.349 7.095 [7.375 7.546] 7.753 5.706 [7.645 8.297] 9.898 5.293 [6.911 7.454] 8.207
+    repeat adjacent      0.006     0.007     0.007     0.009     0.007 0.000 [0.000 0.000] 0.002 0.001 [0.002 0.003] 0.006 0.000 [0.000 0.000] 0.002 0.001 [0.002 0.002] 0.006 0.000 [0.000 0.001] 0.013 0.000 [0.002 0.004] 0.043
+    repeat line          0.021     0.033     0.034     0.037     0.020 0.003 [0.012 0.032] 0.044 0.015 [0.020 0.027] 0.035 0.003 [0.012 0.029] 0.042 0.014 [0.020 0.026] 0.033 0.004 [0.023 0.039] 0.117 0.011 [0.026 0.038] 0.116
+    repeat page          0.222     0.322     0.330     0.347     0.146 0.137 [0.218 0.313] 0.378 0.366 [0.420 0.454] 0.513 0.132 [0.209 0.302] 0.361 0.357 [0.411 0.446] 0.498 0.082 [0.311 0.413] 0.661 0.305 [0.435 0.515] 0.746
+    length mean          4.669     4.288     4.015     3.960     4.015 4.998 [5.448 5.791] 6.474 2.285 [2.334 2.390] 2.483 4.987 [5.437 5.774] 6.464 2.269 [2.322 2.379] 2.466 3.175 [4.141 4.633] 16.26 1.816 [2.265 2.637] 3.217
+    length sd            2.114     2.250     2.157     2.126     2.157 2.184 [2.665 2.885] 3.202 0.673 [0.688 0.715] 0.740 2.189 [2.670 2.888] 3.208 0.680 [0.697 0.721] 0.747 0.850 [2.075 2.505] 8.909 0.601 [0.729 0.944] 1.355
+    length 1             0.065     0.168     0.171     0.172     0.171 0.002 [0.004 0.006] 0.011 0.052 [0.068 0.086] 0.105 0.003 [0.006 0.009] 0.015 0.059 [0.075 0.094] 0.115 0.000 [0.005 0.103] 0.259 0.019 [0.070 0.129] 0.289
+    length 7+            0.205     0.169     0.130     0.121     0.130 0.255 [0.336 0.381] 0.502 0.000 [0.000 0.000] 0.000 0.255 [0.335 0.378] 0.502 0.000 [0.000 0.000] 0.000 0.000 [0.134 0.218] 0.888 0.000 [0.000 0.002] 0.018
+    H inside             2.294     2.331     2.257     2.198     3.158 3.158 [3.208 3.263] 3.309 2.786 [2.836 2.882] 2.923 3.174 [3.216 3.275] 3.317 2.802 [2.856 2.893] 2.937 2.052 [2.965 3.174] 3.503 1.937 [2.632 2.841] 3.095
+    (band cells: min [q1 q3] max)
+    real lines: repeat in the line M0 0.024  M1 0.040  M2 0.041  M3 0.044
+    M0                 latin words: 8/10 z 0.70 (spelling 0/5 z 2.83)  latin syllables: 3/10 z 7.32 (spelling 1/5 z 20.45)  latin words, errors: 8/10 z 0.61 (spelling 0/5 z 2.78)  latin syllables, errors: 3/10 z 7.45 (spelling 1/5 z 20.45)  other words: 10/10 z 0.82 (spelling 5/5 z 0.14)  other syllables: 3/10 z 2.27 (spelling 2/5 z 6.61)  plant W, M2: 8/10 z 0.36 (spelling 1/5 z 2.53)  plant S, M2: 3/10 z 4.75 (spelling 0/5 z 20.45)  -> words;  against the bands with errors: words;  nearer plant W (W 8/10 z 0.36, S 3/10 z 4.75)
+    M1                 latin words: 9/10 z 0.59 (spelling 1/5 z 3.86)  latin syllables: 2/10 z 4.31 (spelling 0/5 z 16.90)  latin words, errors: 9/10 z 0.77 (spelling 1/5 z 3.82)  latin syllables, errors: 2/10 z 4.27 (spelling 0/5 z 16.90)  other words: 10/10 z 0.40 (spelling 5/5 z 0.02)  other syllables: 5/10 z 1.43 (spelling 2/5 z 5.52)  plant W, M2: 7/10 z 0.87 (spelling 1/5 z 3.40)  plant S, M2: 5/10 z 2.79 (spelling 1/5 z 16.90)  -> words;  against the bands with errors: words;  nearer plant W (W 7/10 z 0.87, S 5/10 z 2.79)
+    M2                 latin words: 9/10 z 0.71 (spelling 0/5 z 4.60)  latin syllables: 2/10 z 4.08 (spelling 0/5 z 13.02)  latin words, errors: 9/10 z 0.88 (spelling 0/5 z 4.55)  latin syllables, errors: 1/10 z 4.03 (spelling 0/5 z 13.02)  other words: 10/10 z 0.34 (spelling 5/5 z 0.20)  other syllables: 5/10 z 1.36 (spelling 2/5 z 4.74)  plant W, M2: 6/10 z 1.05 (spelling 0/5 z 4.07)  plant S, M2: 5/10 z 2.63 (spelling 1/5 z 13.02)  -> words;  against the bands with errors: words;  nearer plant W (W 6/10 z 1.05, S 5/10 z 2.63)
+    M3                 latin words: 8/10 z 0.97 (spelling 0/5 z 4.75)  latin syllables: 1/10 z 3.56 (spelling 0/5 z 12.13)  latin words, errors: 8/10 z 1.19 (spelling 0/5 z 4.70)  latin syllables, errors: 1/10 z 3.49 (spelling 0/5 z 12.13)  other words: 10/10 z 0.25 (spelling 5/5 z 0.24)  other syllables: 6/10 z 1.22 (spelling 2/5 z 4.58)  plant W, M2: 5/10 z 1.23 (spelling 0/5 z 4.20)  plant S, M2: 5/10 z 2.28 (spelling 1/5 z 12.13)  -> words;  against the bands with errors: words;  nearer plant W (W 5/10 z 1.23, S 5/10 z 2.28)
+    M2 units shuffled  latin words: 4/10 z 2.41 (spelling 1/5 z 3.74)  latin syllables: 1/10 z 9.26 (spelling 0/5 z 13.02)  latin words, errors: 4/10 z 2.17 (spelling 0/5 z 3.74)  latin syllables, errors: 1/10 z 9.49 (spelling 0/5 z 13.02)  other words: 10/10 z 1.30 (spelling 5/5 z 0.20)  other syllables: 4/10 z 2.85 (spelling 1/5 z 4.74)  plant W, M2: 7/10 z 1.37 (spelling 0/5 z 3.72)  plant S, M2: 2/10 z 6.12 (spelling 1/5 z 13.02)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 7/10 z 1.37, S 2/10 z 6.12)
+    where M0 lies: types LW  heaps LW  hapax types LW  hapax tokens LW  top10 LW  zipf LS  H tokens LW  repeat adjacent LS  repeat line LW+LS  repeat page LW  length mean between  length sd between  length 1 LS  length 7+ between  H inside beyondLS
+    where M2 lies: types LW  heaps LW  hapax types LW  hapax tokens LW  top10 LW+LS  zipf LW  H tokens LW  repeat adjacent beyondLS  repeat line LW+LS  repeat page LW  length mean between  length sd between  length 1 beyondLS  length 7+ between  H inside beyondLS
+    half 1: 521 tokens, under the size half
+    half 2: 716 tokens, under the size half
+
+  == hand 1, size hand (10000 tokens), merged starts d
+    measure                 M0        M1        M2        M3M2 units shuffled               latin words           latin syllables       latin words, errors   latin syllables, errors               other words           other syllables
+    types                 2470      2278      2279      1705      6300     2665 [3001 3820] 5404         538 [615 724] 868     2856 [3182 3986] 5532         634 [713 831] 960      289 [1878 2759] 8103        130 [549 968] 1719
+    heaps                0.684     0.680     0.681     0.669     0.899 0.720 [0.747 0.808] 0.876 0.315 [0.363 0.401] 0.458 0.735 [0.758 0.817] 0.875 0.358 [0.408 0.444] 0.482 0.285 [0.678 0.754] 0.970 0.179 [0.403 0.512] 0.646
+    hapax types          0.659     0.654     0.653     0.647     0.882 0.586 [0.615 0.694] 0.794 0.208 [0.258 0.287] 0.331 0.615 [0.642 0.709] 0.803 0.305 [0.342 0.362] 0.379 0.194 [0.572 0.647] 0.889 0.162 [0.298 0.397] 0.539
+    hapax tokens         0.163     0.149     0.149     0.110     0.556 0.158 [0.186 0.271] 0.429 0.012 [0.015 0.020] 0.027 0.178 [0.206 0.290] 0.444 0.020 [0.024 0.030] 0.035 0.011 [0.109 0.177] 0.720 0.002 [0.016 0.038] 0.088
+    top10                0.178     0.240     0.240     0.277     0.154 0.106 [0.144 0.210] 0.249 0.165 [0.187 0.225] 0.244 0.103 [0.141 0.205] 0.243 0.164 [0.186 0.222] 0.240 0.015 [0.192 0.265] 0.483 0.150 [0.226 0.277] 0.547
+    zipf                -0.626    -0.772    -0.772    -0.717    -0.999-1.000 [-0.844 -0.739] -0.654-0.617 [-0.579 -0.489] -0.413-1.003 [-0.845 -0.738] -0.649-0.619 [-0.580 -0.495] -0.417-1.090 [-0.849 -0.711] -0.278-1.153 [-0.673 -0.575] -0.472
+    H tokens             9.270     8.915     8.915     8.124     11.35 9.346 [9.778 10.42] 11.27 7.460 [7.643 7.965] 8.177 9.471 [9.885 10.51] 11.33 7.551 [7.737 8.050] 8.249 5.878 [8.550 9.509] 12.76 5.309 [7.281 7.986] 8.973
+    repeat adjacent      0.010     0.014     0.014     0.019     0.005 0.000 [0.000 0.001] 0.003 0.002 [0.002 0.003] 0.006 0.000 [0.000 0.001] 0.002 0.002 [0.002 0.003] 0.005 0.000 [0.000 0.001] 0.010 0.001 [0.002 0.004] 0.037
+    repeat line          0.036     0.047     0.047     0.063     0.017 0.007 [0.014 0.032] 0.048 0.016 [0.022 0.027] 0.036 0.007 [0.013 0.030] 0.045 0.016 [0.022 0.026] 0.035 0.005 [0.023 0.038] 0.087 0.011 [0.026 0.037] 0.112
+    repeat page          0.309     0.355     0.354     0.447     0.136 0.140 [0.217 0.322] 0.374 0.377 [0.422 0.473] 0.524 0.134 [0.209 0.309] 0.359 0.370 [0.411 0.462] 0.512 0.082 [0.320 0.423] 0.687 0.314 [0.444 0.528] 0.769
+    length mean          4.324     4.114     4.092     3.659     4.092 5.225 [5.483 5.838] 6.644 2.273 [2.347 2.387] 2.471 5.212 [5.471 5.825] 6.633 2.260 [2.334 2.375] 2.459 3.062 [4.119 4.592] 11.16 1.828 [2.262 2.631] 3.175
+    length sd            1.892     2.016     2.003     1.925     2.003 2.228 [2.700 2.910] 3.100 0.677 [0.689 0.714] 0.758 2.229 [2.703 2.912] 3.101 0.683 [0.696 0.721] 0.766 0.874 [2.050 2.504] 8.475 0.597 [0.733 0.951] 1.325
+    length 1             0.060     0.159     0.160     0.203     0.160 0.001 [0.004 0.008] 0.015 0.049 [0.069 0.083] 0.112 0.003 [0.006 0.011] 0.018 0.056 [0.076 0.091] 0.119 0.000 [0.004 0.092] 0.265 0.017 [0.070 0.131] 0.290
+    length 7+            0.119     0.112     0.109     0.071     0.109 0.299 [0.331 0.383] 0.524 0.000 [0.000 0.000] 0.000 0.298 [0.330 0.381] 0.523 0.000 [0.000 0.000] 0.000 0.000 [0.130 0.213] 0.893 0.000 [0.000 0.001] 0.013
+    H inside             2.214     2.218     2.203     2.099     3.182 3.230 [3.271 3.311] 3.341 2.848 [2.891 2.933] 2.981 3.249 [3.286 3.331] 3.355 2.872 [2.909 2.956] 2.997 2.100 [3.026 3.248] 3.967 1.959 [2.681 2.909] 3.195
+    (band cells: min [q1 q3] max)
+    real lines: repeat in the line M0 0.038  M1 0.050  M2 0.050  M3 0.065
+    M0                 latin words: 5/10 z 1.02 (spelling 0/5 z 4.48)  latin syllables: 2/10 z 5.11 (spelling 1/5 z 11.95)  latin words, errors: 4/10 z 1.09 (spelling 0/5 z 4.45)  latin syllables, errors: 1/10 z 4.89 (spelling 1/5 z 12.24)  other words: 9/10 z 0.30 (spelling 5/5 z 0.23)  other syllables: 4/10 z 1.64 (spelling 2/5 z 5.76)  plant W, M2: 4/10 z 1.08 (spelling 1/5 z 3.69)  plant S, M2: 3/10 z 3.58 (spelling 0/5 z 12.02)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 4/10 z 1.08, S 3/10 z 3.58)
+    M1                 latin words: 5/10 z 1.27 (spelling 0/5 z 4.62)  latin syllables: 1/10 z 4.25 (spelling 0/5 z 11.88)  latin words, errors: 4/10 z 1.34 (spelling 0/5 z 4.59)  latin syllables, errors: 1/10 z 4.19 (spelling 0/5 z 12.17)  other words: 9/10 z 0.12 (spelling 5/5 z 0.27)  other syllables: 6/10 z 1.24 (spelling 2/5 z 5.25)  plant W, M2: 2/10 z 1.35 (spelling 0/5 z 4.18)  plant S, M2: 4/10 z 2.77 (spelling 1/5 z 11.96)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 1.35, S 4/10 z 2.77)
+    M2                 latin words: 5/10 z 1.27 (spelling 0/5 z 4.68)  latin syllables: 1/10 z 4.25 (spelling 0/5 z 12.13)  latin words, errors: 4/10 z 1.34 (spelling 0/5 z 4.64)  latin syllables, errors: 1/10 z 4.20 (spelling 0/5 z 12.43)  other words: 9/10 z 0.12 (spelling 5/5 z 0.28)  other syllables: 6/10 z 1.24 (spelling 2/5 z 5.18)  plant W, M2: 2/10 z 1.35 (spelling 0/5 z 4.23)  plant S, M2: 4/10 z 2.78 (spelling 1/5 z 12.22)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 1.35, S 4/10 z 2.78)
+    M3                 latin words: 2/10 z 1.97 (spelling 0/5 z 5.77)  latin syllables: 2/10 z 3.36 (spelling 0/5 z 13.93)  latin words, errors: 2/10 z 2.25 (spelling 0/5 z 5.73)  latin syllables, errors: 2/10 z 3.43 (spelling 0/5 z 14.21)  other words: 9/10 z 0.34 (spelling 4/5 z 0.45)  other syllables: 7/10 z 1.42 (spelling 2/5 z 3.90)  plant W, M2: 2/10 z 2.23 (spelling 0/5 z 4.86)  plant S, M2: 4/10 z 2.52 (spelling 1/5 z 14.01)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 2.23, S 4/10 z 2.52)
+    M2 units shuffled  latin words: 3/10 z 2.81 (spelling 0/5 z 4.55)  latin syllables: 2/10 z 11.34 (spelling 0/5 z 10.87)  latin words, errors: 4/10 z 2.68 (spelling 0/5 z 4.51)  latin syllables, errors: 1/10 z 11.59 (spelling 0/5 z 10.87)  other words: 10/10 z 1.24 (spelling 5/5 z 0.19)  other syllables: 4/10 z 3.39 (spelling 2/5 z 5.18)  plant W, M2: 5/10 z 2.32 (spelling 0/5 z 3.70)  plant S, M2: 2/10 z 7.55 (spelling 1/5 z 10.87)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 5/10 z 2.32, S 2/10 z 7.55)
+    where M0 lies: types between  heaps between  hapax types LW  hapax tokens LW  top10 LW+LS  zipf between  H tokens between  repeat adjacent beyondLS  repeat line LW+LS  repeat page LW  length mean between  length sd between  length 1 LS  length 7+ between  H inside beyondLS
+    where M2 lies: types between  heaps between  hapax types LW  hapax tokens between  top10 LW+LS  zipf LW  H tokens between  repeat adjacent beyondLS  repeat line LW  repeat page LW  length mean between  length sd between  length 1 beyondLS  length 7+ between  H inside beyondLS
+    half 1 (5306 tokens, size half): M0 words / words (types 1318, hapax types 0.682);  M1 neither (nearer words) / neither (nearer words) (types 1222, hapax types 0.682);  M2 neither (nearer words) / neither (nearer words) (types 1223, hapax types 0.681);  M3 neither (nearer words) / neither (nearer words) (types 907, hapax types 0.644)
+    half 2 (4934 tokens, size half): M0 words / words (types 1287, hapax types 0.686);  M1 neither (nearer words) / neither (nearer words) (types 1189, hapax types 0.677);  M2 neither (nearer words) / neither (nearer words) (types 1189, hapax types 0.677);  M3 neither (nearer words) / neither (nearer words) (types 900, hapax types 0.661)
+
+  == hand 2, size hand (10000 tokens), merged starts o,d,s
+    measure                 M0        M1        M2        M3M2 units shuffled               latin words           latin syllables       latin words, errors   latin syllables, errors               other words           other syllables
+    types                 2026      1678      1681      1412      6436     2665 [3001 3820] 5404         538 [615 724] 868     2856 [3182 3986] 5532         634 [713 831] 960      289 [1878 2759] 8103        130 [549 968] 1719
+    heaps                0.618     0.603     0.604     0.587     0.976 0.720 [0.747 0.808] 0.876 0.315 [0.363 0.401] 0.458 0.735 [0.758 0.817] 0.875 0.358 [0.408 0.444] 0.482 0.285 [0.678 0.754] 0.970 0.179 [0.403 0.512] 0.646
+    hapax types          0.654     0.642     0.642     0.642     0.908 0.586 [0.615 0.694] 0.794 0.208 [0.258 0.287] 0.331 0.615 [0.642 0.709] 0.803 0.305 [0.342 0.362] 0.379 0.194 [0.572 0.647] 0.889 0.162 [0.298 0.397] 0.539
+    hapax tokens         0.133     0.108     0.108     0.091     0.584 0.158 [0.186 0.271] 0.429 0.012 [0.015 0.020] 0.027 0.178 [0.206 0.290] 0.444 0.020 [0.024 0.030] 0.035 0.011 [0.109 0.177] 0.720 0.002 [0.016 0.038] 0.088
+    top10                0.196     0.262     0.262     0.309     0.170 0.106 [0.144 0.210] 0.249 0.165 [0.187 0.225] 0.244 0.103 [0.141 0.205] 0.243 0.164 [0.186 0.222] 0.240 0.015 [0.192 0.265] 0.483 0.150 [0.226 0.277] 0.547
+    zipf                -0.633    -0.722    -0.722    -0.815    -1.060-1.000 [-0.844 -0.739] -0.654-0.617 [-0.579 -0.489] -0.413-1.003 [-0.845 -0.738] -0.649-0.619 [-0.580 -0.495] -0.417-1.090 [-0.849 -0.711] -0.278-1.153 [-0.673 -0.575] -0.472
+    H tokens             8.836     8.239     8.240     7.717     11.30 9.346 [9.778 10.42] 11.27 7.460 [7.643 7.965] 8.177 9.471 [9.885 10.51] 11.33 7.551 [7.737 8.050] 8.249 5.878 [8.550 9.509] 12.76 5.309 [7.281 7.986] 8.973
+    repeat adjacent      0.010     0.014     0.014     0.020     0.007 0.000 [0.000 0.001] 0.003 0.002 [0.002 0.003] 0.006 0.000 [0.000 0.001] 0.002 0.002 [0.002 0.003] 0.005 0.000 [0.000 0.001] 0.010 0.001 [0.002 0.004] 0.037
+    repeat line          0.039     0.055     0.055     0.071     0.018 0.007 [0.014 0.032] 0.048 0.016 [0.022 0.027] 0.036 0.007 [0.013 0.030] 0.045 0.016 [0.022 0.026] 0.035 0.005 [0.023 0.038] 0.087 0.011 [0.026 0.037] 0.112
+    repeat page          0.363     0.433     0.433     0.497     0.147 0.140 [0.217 0.322] 0.374 0.377 [0.422 0.473] 0.524 0.134 [0.209 0.309] 0.359 0.370 [0.411 0.462] 0.512 0.082 [0.320 0.423] 0.687 0.314 [0.444 0.528] 0.769
+    length mean          4.489     4.127     4.091     3.662     4.091 5.225 [5.483 5.838] 6.644 2.273 [2.347 2.387] 2.471 5.212 [5.471 5.825] 6.633 2.260 [2.334 2.375] 2.459 3.062 [4.119 4.592] 11.16 1.828 [2.262 2.631] 3.175
+    length sd            1.993     2.143     2.116     2.032     2.116 2.228 [2.700 2.910] 3.100 0.677 [0.689 0.714] 0.758 2.229 [2.703 2.912] 3.101 0.683 [0.696 0.721] 0.766 0.874 [2.050 2.504] 8.475 0.597 [0.733 0.951] 1.325
+    length 1             0.059     0.174     0.174     0.190     0.174 0.001 [0.004 0.008] 0.015 0.049 [0.069 0.083] 0.112 0.003 [0.006 0.011] 0.018 0.056 [0.076 0.091] 0.119 0.000 [0.004 0.092] 0.265 0.017 [0.070 0.131] 0.290
+    length 7+            0.153     0.131     0.126     0.081     0.126 0.299 [0.331 0.383] 0.524 0.000 [0.000 0.000] 0.000 0.298 [0.330 0.381] 0.523 0.000 [0.000 0.000] 0.000 0.000 [0.130 0.213] 0.893 0.000 [0.000 0.001] 0.013
+    H inside             2.060     2.038     2.017     1.998     3.241 3.230 [3.271 3.311] 3.341 2.848 [2.891 2.933] 2.981 3.249 [3.286 3.331] 3.355 2.872 [2.909 2.956] 2.997 2.100 [3.026 3.248] 3.967 1.959 [2.681 2.909] 3.195
+    (band cells: min [q1 q3] max)
+    real lines: repeat in the line M0 0.048  M1 0.066  M2 0.066  M3 0.085
+    M0                 latin words: 4/10 z 1.20 (spelling 0/5 z 3.88)  latin syllables: 1/10 z 3.48 (spelling 1/5 z 15.33)  latin words, errors: 3/10 z 1.41 (spelling 0/5 z 3.85)  latin syllables, errors: 1/10 z 3.23 (spelling 1/5 z 15.33)  other words: 9/10 z 0.29 (spelling 4/5 z 0.15)  other syllables: 7/10 z 1.16 (spelling 2/5 z 6.31)  plant W, M2: 3/10 z 1.40 (spelling 1/5 z 3.29)  plant S, M2: 4/10 z 2.34 (spelling 0/5 z 15.33)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 3/10 z 1.40, S 4/10 z 2.34)
+    M1                 latin words: 2/10 z 1.82 (spelling 0/5 z 4.45)  latin syllables: 1/10 z 3.02 (spelling 0/5 z 14.97)  latin words, errors: 2/10 z 2.03 (spelling 0/5 z 4.41)  latin syllables, errors: 2/10 z 3.09 (spelling 0/5 z 15.24)  other words: 9/10 z 0.32 (spelling 4/5 z 0.18)  other syllables: 8/10 z 1.02 (spelling 2/5 z 5.29)  plant W, M2: 2/10 z 2.05 (spelling 0/5 z 3.86)  plant S, M2: 4/10 z 2.08 (spelling 1/5 z 15.05)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 2.05, S 4/10 z 2.08)
+    M2                 latin words: 2/10 z 1.82 (spelling 0/5 z 4.56)  latin syllables: 1/10 z 3.02 (spelling 0/5 z 15.33)  latin words, errors: 2/10 z 2.03 (spelling 0/5 z 4.51)  latin syllables, errors: 2/10 z 3.09 (spelling 0/5 z 15.60)  other words: 9/10 z 0.32 (spelling 4/5 z 0.21)  other syllables: 8/10 z 1.02 (spelling 2/5 z 5.18)  plant W, M2: 2/10 z 2.05 (spelling 0/5 z 3.95)  plant S, M2: 4/10 z 2.08 (spelling 1/5 z 15.41)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 2.05, S 4/10 z 2.08)
+    M3                 latin words: 2/10 z 2.71 (spelling 0/5 z 5.77)  latin syllables: 2/10 z 4.49 (spelling 0/5 z 15.66)  latin words, errors: 2/10 z 2.94 (spelling 0/5 z 5.72)  latin syllables, errors: 2/10 z 4.61 (spelling 0/5 z 15.93)  other words: 9/10 z 0.70 (spelling 4/5 z 0.41)  other syllables: 8/10 z 1.34 (spelling 2/5 z 3.90)  plant W, M2: 2/10 z 2.73 (spelling 0/5 z 4.73)  plant S, M2: 2/10 z 2.69 (spelling 1/5 z 14.56)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant S (W 2/10 z 2.73, S 2/10 z 2.69)
+    M2 units shuffled  latin words: 3/10 z 3.16 (spelling 1/5 z 4.38)  latin syllables: 2/10 z 11.49 (spelling 0/5 z 12.55)  latin words, errors: 4/10 z 3.06 (spelling 0/5 z 4.34)  latin syllables, errors: 2/10 z 11.62 (spelling 0/5 z 12.55)  other words: 8/10 z 1.46 (spelling 5/5 z 0.21)  other syllables: 4/10 z 3.45 (spelling 1/5 z 5.18)  plant W, M2: 4/10 z 2.59 (spelling 0/5 z 3.71)  plant S, M2: 2/10 z 8.52 (spelling 1/5 z 12.55)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 4/10 z 2.59, S 2/10 z 8.52)
+    where M0 lies: types between  heaps between  hapax types LW  hapax tokens between  top10 LW+LS  zipf between  H tokens between  repeat adjacent beyondLS  repeat line LW  repeat page LW  length mean between  length sd between  length 1 LS  length 7+ between  H inside beyondLS
+    where M2 lies: types between  heaps between  hapax types LW  hapax tokens between  top10 beyondLS  zipf LW  H tokens between  repeat adjacent beyondLS  repeat line beyondLS  repeat page LS  length mean between  length sd between  length 1 beyondLS  length 7+ between  H inside beyondLS
+    half 1 (5509 tokens, size half): M0 words / words (types 1089, hapax types 0.656);  M1 neither (nearer words) / neither (nearer words) (types 910, hapax types 0.647);  M2 neither (nearer words) / neither (nearer words) (types 910, hapax types 0.647);  M3 neither (nearer words) / neither (nearer words) (types 776, hapax types 0.653)
+    half 2 (5202 tokens, size half): M0 words / words (types 1099, hapax types 0.667);  M1 neither (nearer words) / neither (nearer words) (types 920, hapax types 0.659);  M2 neither (nearer words) / neither (nearer words) (types 922, hapax types 0.657);  M3 neither (nearer words) / neither (nearer words) (types 772, hapax types 0.641)
+
+  == hand 3, size hand (10000 tokens), merged starts qo,o,d
+    measure                 M0        M1        M2        M3M2 units shuffled               latin words           latin syllables       latin words, errors   latin syllables, errors               other words           other syllables
+    types                 2658      2141      2095      1940      5816     2665 [3001 3820] 5404         538 [615 724] 868     2856 [3182 3986] 5532         634 [713 831] 960      289 [1878 2759] 8103        130 [549 968] 1719
+    heaps                0.688     0.666     0.660     0.659     0.935 0.720 [0.747 0.808] 0.876 0.315 [0.363 0.401] 0.458 0.735 [0.758 0.817] 0.875 0.358 [0.408 0.444] 0.482 0.285 [0.678 0.754] 0.970 0.179 [0.403 0.512] 0.646
+    hapax types          0.661     0.665     0.652     0.646     0.881 0.586 [0.615 0.694] 0.794 0.208 [0.258 0.287] 0.331 0.615 [0.642 0.709] 0.803 0.305 [0.342 0.362] 0.379 0.194 [0.572 0.647] 0.889 0.162 [0.298 0.397] 0.539
+    hapax tokens         0.176     0.142     0.137     0.125     0.512 0.158 [0.186 0.271] 0.429 0.012 [0.015 0.020] 0.027 0.178 [0.206 0.290] 0.444 0.020 [0.024 0.030] 0.035 0.011 [0.109 0.177] 0.720 0.002 [0.016 0.038] 0.088
+    top10                0.141     0.229     0.229     0.240     0.161 0.106 [0.144 0.210] 0.249 0.165 [0.187 0.225] 0.244 0.103 [0.141 0.205] 0.243 0.164 [0.186 0.222] 0.240 0.015 [0.192 0.265] 0.483 0.150 [0.226 0.277] 0.547
+    zipf                -0.531    -0.707    -0.701    -0.701    -0.948-1.000 [-0.844 -0.739] -0.654-0.617 [-0.579 -0.489] -0.413-1.003 [-0.845 -0.738] -0.649-0.619 [-0.580 -0.495] -0.417-1.090 [-0.849 -0.711] -0.278-1.153 [-0.673 -0.575] -0.472
+    H tokens             9.590     8.772     8.751     8.554     11.06 9.346 [9.778 10.42] 11.27 7.460 [7.643 7.965] 8.177 9.471 [9.885 10.51] 11.33 7.551 [7.737 8.050] 8.249 5.878 [8.550 9.509] 12.76 5.309 [7.281 7.986] 8.973
+    repeat adjacent      0.008     0.015     0.016     0.017     0.007 0.000 [0.000 0.001] 0.003 0.002 [0.002 0.003] 0.006 0.000 [0.000 0.001] 0.002 0.002 [0.002 0.003] 0.005 0.000 [0.000 0.001] 0.010 0.001 [0.002 0.004] 0.037
+    repeat line          0.023     0.043     0.043     0.046     0.021 0.007 [0.014 0.032] 0.048 0.016 [0.022 0.027] 0.036 0.007 [0.013 0.030] 0.045 0.016 [0.022 0.026] 0.035 0.005 [0.023 0.038] 0.087 0.011 [0.026 0.037] 0.112
+    repeat page          0.271     0.372     0.373     0.396     0.155 0.140 [0.217 0.322] 0.374 0.377 [0.422 0.473] 0.524 0.134 [0.209 0.309] 0.359 0.370 [0.411 0.462] 0.512 0.082 [0.320 0.423] 0.687 0.314 [0.444 0.528] 0.769
+    length mean          4.488     3.938     3.850     3.797     3.850 5.225 [5.483 5.838] 6.644 2.273 [2.347 2.387] 2.471 5.212 [5.471 5.825] 6.633 2.260 [2.334 2.375] 2.459 3.062 [4.119 4.592] 11.16 1.828 [2.262 2.631] 3.175
+    length sd            2.017     2.052     2.001     1.996     2.001 2.228 [2.700 2.910] 3.100 0.677 [0.689 0.714] 0.758 2.229 [2.703 2.912] 3.101 0.683 [0.696 0.721] 0.766 0.874 [2.050 2.504] 8.475 0.597 [0.733 0.951] 1.325
+    length 1             0.086     0.142     0.143     0.154     0.143 0.001 [0.004 0.008] 0.015 0.049 [0.069 0.083] 0.112 0.003 [0.006 0.011] 0.018 0.056 [0.076 0.091] 0.119 0.000 [0.004 0.092] 0.265 0.017 [0.070 0.131] 0.290
+    length 7+            0.158     0.101     0.089     0.084     0.089 0.299 [0.331 0.383] 0.524 0.000 [0.000 0.000] 0.000 0.298 [0.330 0.381] 0.523 0.000 [0.000 0.000] 0.000 0.000 [0.130 0.213] 0.893 0.000 [0.000 0.001] 0.013
+    H inside             2.219     2.251     2.199     2.137     3.180 3.230 [3.271 3.311] 3.341 2.848 [2.891 2.933] 2.981 3.249 [3.286 3.331] 3.355 2.872 [2.909 2.956] 2.997 2.100 [3.026 3.248] 3.967 1.959 [2.681 2.909] 3.195
+    (band cells: min [q1 q3] max)
+    real lines: repeat in the line M0 0.032  M1 0.057  M2 0.057  M3 0.061
+    M0                 latin words: 6/10 z 0.66 (spelling 0/5 z 3.80)  latin syllables: 2/10 z 6.27 (spelling 1/5 z 15.79)  latin words, errors: 5/10 z 0.77 (spelling 0/5 z 3.77)  latin syllables, errors: 2/10 z 6.07 (spelling 1/5 z 15.79)  other words: 10/10 z 0.35 (spelling 5/5 z 0.14)  other syllables: 3/10 z 1.89 (spelling 2/5 z 6.36)  plant W, M2: 4/10 z 0.86 (spelling 1/5 z 3.37)  plant S, M2: 3/10 z 4.03 (spelling 0/5 z 15.79)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 4/10 z 0.86, S 3/10 z 4.03)
+    M1                 latin words: 5/10 z 1.35 (spelling 0/5 z 4.99)  latin syllables: 1/10 z 3.46 (spelling 0/5 z 11.31)  latin words, errors: 4/10 z 1.45 (spelling 0/5 z 4.94)  latin syllables, errors: 2/10 z 3.36 (spelling 0/5 z 11.61)  other words: 9/10 z 0.19 (spelling 5/5 z 0.32)  other syllables: 6/10 z 1.21 (spelling 2/5 z 4.73)  plant W, M2: 4/10 z 1.51 (spelling 0/5 z 4.37)  plant S, M2: 4/10 z 2.25 (spelling 1/5 z 11.39)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 4/10 z 1.51, S 4/10 z 2.25)
+    M2                 latin words: 5/10 z 1.36 (spelling 0/5 z 5.23)  latin syllables: 1/10 z 3.37 (spelling 0/5 z 12.20)  latin words, errors: 4/10 z 1.47 (spelling 0/5 z 5.19)  latin syllables, errors: 2/10 z 3.27 (spelling 0/5 z 12.50)  other words: 9/10 z 0.19 (spelling 5/5 z 0.37)  other syllables: 6/10 z 1.21 (spelling 2/5 z 4.47)  plant W, M2: 4/10 z 1.53 (spelling 0/5 z 4.55)  plant S, M2: 4/10 z 2.22 (spelling 1/5 z 12.29)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 4/10 z 1.53, S 4/10 z 2.22)
+    M3                 latin words: 4/10 z 1.58 (spelling 0/5 z 5.38)  latin syllables: 2/10 z 2.96 (spelling 0/5 z 13.27)  latin words, errors: 3/10 z 1.68 (spelling 0/5 z 5.34)  latin syllables, errors: 1/10 z 2.85 (spelling 0/5 z 13.55)  other words: 9/10 z 0.23 (spelling 5/5 z 0.40)  other syllables: 6/10 z 1.16 (spelling 2/5 z 4.31)  plant W, M2: 2/10 z 1.69 (spelling 0/5 z 4.65)  plant S, M2: 4/10 z 2.04 (spelling 1/5 z 13.35)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 1.69, S 4/10 z 2.04)
+    M2 units shuffled  latin words: 5/10 z 2.26 (spelling 0/5 z 5.02)  latin syllables: 1/10 z 10.88 (spelling 0/5 z 8.94)  latin words, errors: 5/10 z 2.17 (spelling 0/5 z 4.98)  latin syllables, errors: 1/10 z 10.77 (spelling 0/5 z 8.94)  other words: 10/10 z 1.26 (spelling 5/5 z 0.25)  other syllables: 4/10 z 3.29 (spelling 2/5 z 4.47)  plant W, M2: 7/10 z 1.79 (spelling 0/5 z 4.28)  plant S, M2: 2/10 z 7.76 (spelling 1/5 z 8.94)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 7/10 z 1.79, S 2/10 z 7.76)
+    where M0 lies: types between  heaps between  hapax types LW  hapax tokens LW  top10 LW  zipf LS  H tokens LW  repeat adjacent beyondLS  repeat line LW+LS  repeat page LW  length mean between  length sd between  length 1 LS  length 7+ between  H inside beyondLS
+    where M2 lies: types between  heaps between  hapax types LW  hapax tokens between  top10 LW+LS  zipf LW  H tokens between  repeat adjacent beyondLS  repeat line LW  repeat page LW  length mean between  length sd between  length 1 beyondLS  length 7+ between  H inside beyondLS
+    half 1 (5871 tokens, size half): M0 words / words (types 1414, hapax types 0.697);  M1 words / neither (nearer words) (types 1154, hapax types 0.692);  M2 words / neither (nearer words) (types 1131, hapax types 0.684);  M3 neither (nearer words) / neither (nearer words) (types 1056, hapax types 0.675)
+    half 2 (5720 tokens, size half): M0 words / words (types 1432, hapax types 0.683);  M1 words / neither (nearer words) (types 1170, hapax types 0.686);  M2 neither (nearer words) / neither (nearer words) (types 1143, hapax types 0.674);  M3 neither (nearer words) / neither (nearer words) (types 1058, hapax types 0.668)
+
+  ##### merged groups of the manuscript (canon units; core <- words merged into it with their counts; M1 on the left of |, what M2 adds on the right)
+
+  == hand 2: types M0 2154, M1 1787, M2 1788, M3 1499; groups of 2+ words at M2: 310
+    tokens merged at M2 by start: o 2360, d 834, d + bench (sh read d e e) 674, s 354
+    eeedy        <- deeedy 306  eeedy 274  seeedy 6  oeeedy 6
+    aiin         <- daiin 160  aiin 150  saiin 48  oaiin 2
+    l            <- ol 288  l 31  dl 8  sl 2
+    ar           <- dar 129  ar 111  sar 29  oar 2
+    eeey         <- deeey 115  eeey 115  oeeey 2  seeey 1
+    r            <- or 170  r 40
+    y            <- dy 93  y 78  sy 5
+    qokain       <- qokain 172  oqokain 2
+    al           <- dal 89  al 42  sal 19
+    ain          <- dain 57  ain 38  sain 31  oain 1
+    eedy         <- eedy 92  deedy 28  oeedy 2  seedy 2
+    keedy        <- okeedy 63  keedy 43
+    tedy         <- otedy 72  tedy 29
+    kedy         <- okedy 64  kedy 28  dkedy 2
+
+  == hand 3: types M0 2923, M1 2349, M2 2297, M3 2128; groups of 2+ words at M2: 452
+    tokens merged at M2 by start: o 2677, qo 1873, d 493, d + bench (sh read d e e) 468
+    aiin         <- aiin 217  daiin 133  qoaiin 8  oaiin 7
+    eeedy        <- eeedy 199  deeedy 130  oeeedy 3  qoeeedy 2
+    keey         <- qokeey 183  okeey 102  keey 23  dkeey 1
+    kaiin        <- qokaiin 131  okaiin 102  kaiin 36  dkaiin 1
+    l            <- ol 126  l 102  qol 23  dl 6
+    keedy        <- qokeedy 155  okeedy 58  keedy 36
+    ar           <- ar 164  dar 47  oar 5  qoar 4
+    eeey         <- eeey 126  deeey 83  qoeeey 7  oeeey 3
+    kain         <- qokain 100  okain 76  kain 22
+    al           <- al 141  dal 37  qoal 3  oal 1
+    taiin        <- otaiin 81  qotaiin 42  taiin 21
+    kar          <- qokar 54  okar 53  kar 24
+    r            <- or 85  r 38  qor 7
+    kal          <- okal 63  qokal 55  kal 12
+
+  == hand 1: types M0 2499, M1 2305, M2 2306, M3 1723; groups of 2+ words at M2: 193
+    tokens merged at M2 by start: d 1377, d + bench (sh read d e e) 974
+    aiin         <- daiin 489  aiin 73
+    eeol         <- eeol 265  deeol 128
+    eeor         <- eeor 173  deeor 92
+    y            <- dy 120  y 83
+    eey          <- eey 111  deey 90
+    s            <- s 189  ds 2
+    ol           <- ol 102  dol 62
+    eeo          <- deeo 106  eeo 54
+    eeey         <- eeey 89  deeey 69
+    or           <- or 97  dor 45
+    teey         <- teey 121  dteey 1
+    ar           <- dar 94  ar 27
+    ain          <- dain 99  ain 9
+    eeeol        <- eeeol 63  deeeol 37
+
+  == five pages: types M0 707, M1 587, M2 574, M3 546; groups of 2+ words at M2: 99
+    tokens merged at M2 by start: o 255, qo 141, d 133, d + bench (sh read d e e) 110, s 28
+    aiin         <- daiin 26  aiin 19  saiin 4  oaiin 3
+    ar           <- ar 21  dar 12  sar 2  qoar 1  oar 1
+    eeedy        <- deeedy 14  eeedy 10
+    eeol         <- eeol 12  deeol 10
+    r            <- or 17  r 3  qor 1
+    al           <- dal 15  al 6
+    l            <- ol 18  l 1  dl 1
+    y            <- dy 8  y 5  sy 1
+    kedy         <- okedy 7  qokedy 5  kedy 2
+    kar          <- qokar 6  okar 5  kar 2  dkar 1
+    kal          <- qokal 6  okal 5  kal 2
+    eeeol        <- deeeol 9  eeeol 4
+    air          <- dair 7  air 3  sair 3
+    eeey         <- deeey 7  eeey 5
+
+  ##### the nearest period texts to the cores (vocabulary measures, each standardised by its spread over all reference texts of the size; Euclidean)
+    five pages M0: oldczech_mastickar_muzejni (words) 1.43  hebrew_sefer_hasidim (words) 1.46  hebrew_bahya_ben_asher_kad_hakemach (words) 1.50  hebrew_ibn_ezra_torah (words) 1.57  turkish_dede_korkut_vatican (words) 1.66  judeoarabic_maimonides_guide (words) 1.70
+    five pages M2: oldczech_tkadlecek (words) 1.54  cuman_codex_cumanicus_texts (words) 1.64  castilian_celestina_1499 (words) 1.85  oldczech_stitny_stitensky_sbornik (words) 1.92  enhg_pater_noster_in_wlgari_expositum (words) 1.93  arabic_ibn_rushd_kulliyyat (words) 1.94
+    hand 1     M0: judeoarabic_maimonides_guide (words) 2.15  castilian_repertorio_tiempos_lunario (words) 2.34  turkish_dede_korkut_dresden (words) 2.58  turkish_dede_korkut_vatican (words) 2.64  enhg_laiendoktrinal_erhart_gross (words) 2.67  arabic_ibn_rushd_kulliyyat (words) 2.69
+    hand 1     M2: castilian_repertorio_tiempos_lunario (words) 2.63  malay_hikayat_seri_rama (words) 2.68  enhg_laiendoktrinal_erhart_gross (words) 2.95  mhg_berliner_evangelistar (words) 3.21  polish_biblia_krolowej_zofii (syllables) 3.43  oldczech_lekarstvi_neznameho_frantiska_pol_15st (words) 3.47
+    hand 2     M0: castilian_repertorio_tiempos_lunario (words) 1.87  malay_hikayat_seri_rama (words) 2.14  mhg_berliner_evangelistar (words) 2.44  enhg_laiendoktrinal_erhart_gross (words) 2.50  berber_tuareg_bible_portions (words) 2.67  enhg_laiendoktrinal_erhart_gross (syllables) 2.68
+    hand 2     M2: malay_hikayat_seri_rama (words) 2.29  sanskrit_vagbhata_astangahrdaya (syllables) 2.34  enhg_biblia_bibel_koln (syllables) 2.98  polish_biblia_krolowej_zofii (syllables) 3.00  hungarian_festetics_kodex (syllables) 3.07  castilian_repertorio_tiempos_lunario (words) 3.11
+    hand 3     M0: judeoarabic_maimonides_guide (words) 1.44  turkish_dede_korkut_dresden (words) 1.80  turkish_dede_korkut_vatican (words) 1.82  enhg_oswald_von_wolkenstein_lieder (words) 1.91  arabic_ibn_rushd_kulliyyat (words) 2.28  quechua_bible_nt_quichua (words) 2.51
+    hand 3     M2: malay_hikayat_seri_rama (words) 2.71  castilian_repertorio_tiempos_lunario (words) 3.09  enhg_laiendoktrinal_erhart_gross (words) 3.58  oldnorse_brennu_njals_saga (syllables) 3.61  mhg_berliner_evangelistar (words) 3.70  polish_biblia_krolowej_zofii (syllables) 3.74
+  [732 s]
+
+==============================================================================================================
+MANUSCRIPT WITH rs_hook (a bare r or s read as either; canon rule 6)
+
+  ##### which starts the seam chooses: hands 1-3 (32542 tokens); merged: qo,o,d,s; in its shuffled null: -
+    start   groups  tokens  p+R share  excess bits  z seam  z +line  pass   lift of p+R by the last unit before, < = line start (top 3 ... bottom 2)
+    qo         345   16734      0.275       0.0112    +4.5    +13.0  yes   -y:1.64  -d:1.27  -<:1.08  ...  -t:0.00  -a:0.00
+    o          501   18448      0.299       0.0385   +15.9    +30.2  yes   -aiir:1.80  -aiin:1.45  -am:1.41  ...  -a:0.58  -o:0.31
+    q           52    3897      0.030       0.0065    +2.0     +3.6  no    -e:3.20  -<:2.44  -y:2.25  ...  -k:0.00  -am:0.00
+    d          422   15177      0.307       0.0755   +24.2    +39.1  yes   -<:1.77  -n:1.16  -y:1.15  ...  -aiir:0.43  -s:0.41
+    y          299   14543      0.084      -0.0096    -3.8    +28.6  no    -<:3.31  -d:1.65  -am:1.51  ...  -l:0.35  -t:0.34
+    s          207   11100      0.087       0.0346   +13.3    +33.8  yes   -<:4.17  -a:2.29  -o:1.59  ...  -aiir:0.00  -aiiin:0.00
+
+  ##### which starts the seam chooses: hand 1 (10240 tokens); merged: d; in its shuffled null: -
+
+  ##### which starts the seam chooses: hand 2 (10711 tokens); merged: o,d,s; in its shuffled null: -
+
+  ##### which starts the seam chooses: hand 3 (11591 tokens); merged: qo,o,d,s; in its shuffled null: -
+
+  ##### which starts the seam chooses: five pages (1237 tokens); merged: d; in its shuffled null: -
+
+  ##### the cores against the bands (vocabulary inside the range of / mean robust z to: Latin words, Latin syllables, other words, other syllables)
+
+  == five pages, size five (1237 tokens), merged starts qo,o,d,s
+    measure                 M0        M1        M2        M3M2 units shuffled               latin words           latin syllables       latin words, errors   latin syllables, errors               other words           other syllables
+    types                  696       575       562       534       901         550 [606 727] 903         259 [283 307] 370         574 [623 742] 910         274 [295 323] 380        146 [447 589] 1078       91.00 [244 343] 522
+    heaps                0.857     0.815     0.804     0.785     0.909 0.769 [0.809 0.849] 0.902 0.513 [0.552 0.577] 0.630 0.773 [0.817 0.852] 0.906 0.534 [0.571 0.594] 0.642 0.554 [0.738 0.810] 0.964 0.308 [0.534 0.627] 0.754
+    hapax types          0.753     0.746     0.742     0.727     0.929 0.664 [0.717 0.793] 0.876 0.363 [0.389 0.435] 0.465 0.687 [0.732 0.802] 0.881 0.394 [0.422 0.461] 0.479 0.356 [0.637 0.718] 0.934 0.149 [0.404 0.509] 0.667
+    hapax tokens         0.424     0.347     0.337     0.314     0.677 0.306 [0.351 0.452] 0.639 0.080 [0.088 0.107] 0.139 0.322 [0.374 0.466] 0.648 0.090 [0.101 0.117] 0.145 0.044 [0.234 0.341] 0.826 0.011 [0.081 0.141] 0.281
+    top10                0.136     0.195     0.193     0.196     0.179 0.111 [0.159 0.215] 0.251 0.180 [0.202 0.236] 0.257 0.110 [0.155 0.210] 0.246 0.178 [0.202 0.234] 0.255 0.051 [0.209 0.280] 0.503 0.152 [0.236 0.288] 0.582
+    zipf                -0.521    -0.625    -0.608    -0.599    -0.924-0.856 [-0.765 -0.662] -0.579-0.583 [-0.560 -0.471] -0.406-0.853 [-0.756 -0.664] -0.584-0.584 [-0.559 -0.479] -0.412-1.109 [-0.802 -0.674] -0.350-1.129 [-0.658 -0.568] -0.453
+    H tokens             8.861     8.268     8.232     8.132     9.128 8.038 [8.392 8.857] 9.318 7.037 [7.327 7.457] 7.739 8.121 [8.442 8.911] 9.349 7.095 [7.375 7.546] 7.753 5.706 [7.645 8.297] 9.898 5.293 [6.911 7.454] 8.207
+    repeat adjacent      0.006     0.007     0.007     0.009     0.008 0.000 [0.000 0.000] 0.002 0.001 [0.002 0.003] 0.006 0.000 [0.000 0.000] 0.002 0.001 [0.002 0.002] 0.006 0.000 [0.000 0.001] 0.013 0.000 [0.002 0.004] 0.043
+    repeat line          0.021     0.034     0.035     0.038     0.020 0.003 [0.012 0.032] 0.044 0.015 [0.020 0.027] 0.035 0.003 [0.012 0.029] 0.042 0.014 [0.020 0.026] 0.033 0.004 [0.023 0.039] 0.117 0.011 [0.026 0.038] 0.116
+    repeat page          0.227     0.330     0.338     0.356     0.159 0.137 [0.218 0.313] 0.378 0.366 [0.420 0.454] 0.513 0.132 [0.209 0.302] 0.361 0.357 [0.411 0.446] 0.498 0.082 [0.311 0.413] 0.661 0.305 [0.435 0.515] 0.746
+    length mean          4.669     4.298     4.003     3.948     4.003 4.998 [5.448 5.791] 6.474 2.285 [2.334 2.390] 2.483 4.987 [5.437 5.774] 6.464 2.269 [2.322 2.379] 2.466 3.175 [4.141 4.633] 16.26 1.816 [2.265 2.637] 3.217
+    length sd            2.114     2.229     2.156     2.125     2.156 2.184 [2.665 2.885] 3.202 0.673 [0.688 0.715] 0.740 2.189 [2.670 2.888] 3.208 0.680 [0.697 0.721] 0.747 0.850 [2.075 2.505] 8.909 0.601 [0.729 0.944] 1.355
+    length 1             0.065     0.157     0.175     0.175     0.175 0.002 [0.004 0.006] 0.011 0.052 [0.068 0.086] 0.105 0.003 [0.006 0.009] 0.015 0.059 [0.075 0.094] 0.115 0.000 [0.005 0.103] 0.259 0.019 [0.070 0.129] 0.289
+    length 7+            0.205     0.167     0.129     0.120     0.129 0.255 [0.336 0.381] 0.502 0.000 [0.000 0.000] 0.000 0.255 [0.335 0.378] 0.502 0.000 [0.000 0.000] 0.000 0.000 [0.134 0.218] 0.888 0.000 [0.000 0.002] 0.018
+    H inside             2.288     2.310     2.247     2.188     3.158 3.158 [3.208 3.263] 3.309 2.786 [2.836 2.882] 2.923 3.174 [3.216 3.275] 3.317 2.802 [2.856 2.893] 2.937 2.052 [2.965 3.174] 3.503 1.937 [2.632 2.841] 3.095
+    (band cells: min [q1 q3] max)
+    real lines: repeat in the line M0 0.025  M1 0.043  M2 0.044  M3 0.047
+    M0                 latin words: 8/10 z 0.66 (spelling 0/5 z 2.83)  latin syllables: 3/10 z 7.15 (spelling 1/5 z 20.45)  latin words, errors: 8/10 z 0.57 (spelling 0/5 z 2.78)  latin syllables, errors: 3/10 z 7.27 (spelling 1/5 z 20.45)  other words: 10/10 z 0.80 (spelling 5/5 z 0.14)  other syllables: 3/10 z 2.22 (spelling 2/5 z 6.61)  plant W, M2: 8/10 z 0.37 (spelling 1/5 z 2.53)  plant S, M2: 3/10 z 4.70 (spelling 0/5 z 20.45)  -> words;  against the bands with errors: words;  nearer plant W (W 8/10 z 0.37, S 3/10 z 4.70)
+    M1                 latin words: 9/10 z 0.71 (spelling 1/5 z 3.83)  latin syllables: 2/10 z 4.07 (spelling 0/5 z 16.65)  latin words, errors: 9/10 z 0.88 (spelling 1/5 z 3.79)  latin syllables, errors: 1/10 z 4.02 (spelling 0/5 z 16.65)  other words: 10/10 z 0.37 (spelling 5/5 z 0.03)  other syllables: 5/10 z 1.36 (spelling 2/5 z 5.55)  plant W, M2: 6/10 z 1.02 (spelling 1/5 z 3.37)  plant S, M2: 5/10 z 2.63 (spelling 1/5 z 16.65)  -> words;  against the bands with errors: words;  nearer plant W (W 6/10 z 1.02, S 5/10 z 2.63)
+    M2                 latin words: 9/10 z 0.77 (spelling 0/5 z 4.63)  latin syllables: 2/10 z 3.85 (spelling 0/5 z 12.85)  latin words, errors: 8/10 z 1.00 (spelling 0/5 z 4.59)  latin syllables, errors: 1/10 z 3.79 (spelling 0/5 z 12.85)  other words: 10/10 z 0.29 (spelling 5/5 z 0.20)  other syllables: 5/10 z 1.30 (spelling 2/5 z 4.71)  plant W, M2: 6/10 z 1.15 (spelling 0/5 z 4.10)  plant S, M2: 5/10 z 2.48 (spelling 1/5 z 12.85)  -> words;  against the bands with errors: words;  nearer plant W (W 6/10 z 1.15, S 5/10 z 2.48)
+    M3                 latin words: 8/10 z 1.09 (spelling 0/5 z 4.78)  latin syllables: 1/10 z 3.33 (spelling 0/5 z 11.96)  latin words, errors: 7/10 z 1.31 (spelling 0/5 z 4.73)  latin syllables, errors: 1/10 z 3.24 (spelling 0/5 z 11.96)  other words: 10/10 z 0.23 (spelling 5/5 z 0.24)  other syllables: 6/10 z 1.15 (spelling 2/5 z 4.55)  plant W, M2: 5/10 z 1.39 (spelling 0/5 z 4.23)  plant S, M2: 5/10 z 2.12 (spelling 1/5 z 11.96)  -> words;  against the bands with errors: words;  nearer plant W (W 5/10 z 1.39, S 5/10 z 2.12)
+    M2 units shuffled  latin words: 5/10 z 2.17 (spelling 1/5 z 3.77)  latin syllables: 1/10 z 8.84 (spelling 0/5 z 12.85)  latin words, errors: 5/10 z 1.94 (spelling 0/5 z 3.76)  latin syllables, errors: 2/10 z 9.05 (spelling 0/5 z 12.85)  other words: 10/10 z 1.22 (spelling 5/5 z 0.20)  other syllables: 4/10 z 2.73 (spelling 1/5 z 4.71)  plant W, M2: 7/10 z 1.17 (spelling 0/5 z 3.74)  plant S, M2: 3/10 z 5.86 (spelling 1/5 z 12.85)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 7/10 z 1.17, S 3/10 z 5.86)
+    where M0 lies: types LW  heaps LW  hapax types LW  hapax tokens LW  top10 LW  zipf LS  H tokens LW  repeat adjacent LS  repeat line LW+LS  repeat page LW  length mean between  length sd between  length 1 LS  length 7+ between  H inside beyondLS
+    where M2 lies: types LW  heaps LW  hapax types LW  hapax tokens LW  top10 LW+LS  zipf LW  H tokens LW  repeat adjacent beyondLS  repeat line LW+LS  repeat page LW  length mean between  length sd between  length 1 beyondLS  length 7+ between  H inside beyondLS
+
+  == hand 1, size hand (10000 tokens), merged starts d
+    measure                 M0        M1        M2        M3M2 units shuffled               latin words           latin syllables       latin words, errors   latin syllables, errors               other words           other syllables
+    types                 2408      2216      2217      1676      6331     2665 [3001 3820] 5404         538 [615 724] 868     2856 [3182 3986] 5532         634 [713 831] 960      289 [1878 2759] 8103        130 [549 968] 1719
+    heaps                0.680     0.678     0.678     0.667     0.901 0.720 [0.747 0.808] 0.876 0.315 [0.363 0.401] 0.458 0.735 [0.758 0.817] 0.875 0.358 [0.408 0.444] 0.482 0.285 [0.678 0.754] 0.970 0.179 [0.403 0.512] 0.646
+    hapax types          0.658     0.653     0.653     0.644     0.885 0.586 [0.615 0.694] 0.794 0.208 [0.258 0.287] 0.331 0.615 [0.642 0.709] 0.803 0.305 [0.342 0.362] 0.379 0.194 [0.572 0.647] 0.889 0.162 [0.298 0.397] 0.539
+    hapax tokens         0.159     0.145     0.145     0.108     0.560 0.158 [0.186 0.271] 0.429 0.012 [0.015 0.020] 0.027 0.178 [0.206 0.290] 0.444 0.020 [0.024 0.030] 0.035 0.011 [0.109 0.177] 0.720 0.002 [0.016 0.038] 0.088
+    top10                0.186     0.249     0.249     0.285     0.148 0.106 [0.144 0.210] 0.249 0.165 [0.187 0.225] 0.244 0.103 [0.141 0.205] 0.243 0.164 [0.186 0.222] 0.240 0.015 [0.192 0.265] 0.483 0.150 [0.226 0.277] 0.547
+    zipf                -0.645    -0.788    -0.788    -0.717    -0.984-1.000 [-0.844 -0.739] -0.654-0.617 [-0.579 -0.489] -0.413-1.003 [-0.845 -0.738] -0.649-0.619 [-0.580 -0.495] -0.417-1.090 [-0.849 -0.711] -0.278-1.153 [-0.673 -0.575] -0.472
+    H tokens             9.191     8.830     8.831     8.072     11.38 9.346 [9.778 10.42] 11.27 7.460 [7.643 7.965] 8.177 9.471 [9.885 10.51] 11.33 7.551 [7.737 8.050] 8.249 5.878 [8.550 9.509] 12.76 5.309 [7.281 7.986] 8.973
+    repeat adjacent      0.010     0.014     0.014     0.019     0.007 0.000 [0.000 0.001] 0.003 0.002 [0.002 0.003] 0.006 0.000 [0.000 0.001] 0.002 0.002 [0.002 0.003] 0.005 0.000 [0.000 0.001] 0.010 0.001 [0.002 0.004] 0.037
+    repeat line          0.038     0.049     0.049     0.064     0.019 0.007 [0.014 0.032] 0.048 0.016 [0.022 0.027] 0.036 0.007 [0.013 0.030] 0.045 0.016 [0.022 0.026] 0.035 0.005 [0.023 0.038] 0.087 0.011 [0.026 0.037] 0.112
+    repeat page          0.317     0.364     0.364     0.453     0.133 0.140 [0.217 0.322] 0.374 0.377 [0.422 0.473] 0.524 0.134 [0.209 0.309] 0.359 0.370 [0.411 0.462] 0.512 0.082 [0.320 0.423] 0.687 0.314 [0.444 0.528] 0.769
+    length mean          4.324     4.111     4.090     3.657     4.090 5.225 [5.483 5.838] 6.644 2.273 [2.347 2.387] 2.471 5.212 [5.471 5.825] 6.633 2.260 [2.334 2.375] 2.459 3.062 [4.119 4.592] 11.16 1.828 [2.262 2.631] 3.175
+    length sd            1.892     2.014     2.002     1.925     2.002 2.228 [2.700 2.910] 3.100 0.677 [0.689 0.714] 0.758 2.229 [2.703 2.912] 3.101 0.683 [0.696 0.721] 0.766 0.874 [2.050 2.504] 8.475 0.597 [0.733 0.951] 1.325
+    length 1             0.060     0.159     0.160     0.204     0.160 0.001 [0.004 0.008] 0.015 0.049 [0.069 0.083] 0.112 0.003 [0.006 0.011] 0.018 0.056 [0.076 0.091] 0.119 0.000 [0.004 0.092] 0.265 0.017 [0.070 0.131] 0.290
+    length 7+            0.119     0.112     0.109     0.071     0.109 0.299 [0.331 0.383] 0.524 0.000 [0.000 0.000] 0.000 0.298 [0.330 0.381] 0.523 0.000 [0.000 0.000] 0.000 0.000 [0.130 0.213] 0.893 0.000 [0.000 0.001] 0.013
+    H inside             2.202     2.205     2.191     2.092     3.180 3.230 [3.271 3.311] 3.341 2.848 [2.891 2.933] 2.981 3.249 [3.286 3.331] 3.355 2.872 [2.909 2.956] 2.997 2.100 [3.026 3.248] 3.967 1.959 [2.681 2.909] 3.195
+    (band cells: min [q1 q3] max)
+    real lines: repeat in the line M0 0.040  M1 0.052  M2 0.052  M3 0.065
+    M0                 latin words: 5/10 z 1.08 (spelling 0/5 z 4.48)  latin syllables: 1/10 z 4.84 (spelling 1/5 z 12.15)  latin words, errors: 4/10 z 1.18 (spelling 0/5 z 4.45)  latin syllables, errors: 1/10 z 4.61 (spelling 1/5 z 12.44)  other words: 9/10 z 0.33 (spelling 5/5 z 0.23)  other syllables: 5/10 z 1.56 (spelling 2/5 z 5.76)  plant W, M2: 5/10 z 1.15 (spelling 1/5 z 3.69)  plant S, M2: 3/10 z 3.37 (spelling 0/5 z 12.23)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 5/10 z 1.15, S 3/10 z 3.37)
+    M1                 latin words: 4/10 z 1.38 (spelling 0/5 z 4.62)  latin syllables: 0/10 z 4.19 (spelling 0/5 z 12.10)  latin words, errors: 2/10 z 1.45 (spelling 0/5 z 4.59)  latin syllables, errors: 0/10 z 4.14 (spelling 0/5 z 12.39)  other words: 9/10 z 0.13 (spelling 5/5 z 0.27)  other syllables: 6/10 z 1.17 (spelling 2/5 z 5.24)  plant W, M2: 2/10 z 1.47 (spelling 0/5 z 4.18)  plant S, M2: 2/10 z 2.75 (spelling 1/5 z 12.18)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 1.47, S 2/10 z 2.75)
+    M2                 latin words: 4/10 z 1.38 (spelling 0/5 z 4.67)  latin syllables: 0/10 z 4.20 (spelling 0/5 z 12.35)  latin words, errors: 2/10 z 1.45 (spelling 0/5 z 4.64)  latin syllables, errors: 0/10 z 4.14 (spelling 0/5 z 12.64)  other words: 9/10 z 0.13 (spelling 5/5 z 0.28)  other syllables: 6/10 z 1.17 (spelling 2/5 z 5.18)  plant W, M2: 2/10 z 1.47 (spelling 0/5 z 4.23)  plant S, M2: 2/10 z 2.75 (spelling 1/5 z 12.43)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 1.47, S 2/10 z 2.75)
+    M3                 latin words: 2/10 z 2.08 (spelling 0/5 z 5.78)  latin syllables: 2/10 z 3.40 (spelling 0/5 z 14.05)  latin words, errors: 2/10 z 2.36 (spelling 0/5 z 5.73)  latin syllables, errors: 2/10 z 3.54 (spelling 0/5 z 14.33)  other words: 9/10 z 0.38 (spelling 4/5 z 0.45)  other syllables: 7/10 z 1.42 (spelling 2/5 z 3.89)  plant W, M2: 2/10 z 2.33 (spelling 0/5 z 4.86)  plant S, M2: 4/10 z 2.56 (spelling 1/5 z 14.13)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 2.33, S 4/10 z 2.56)
+    M2 units shuffled  latin words: 3/10 z 2.75 (spelling 0/5 z 4.56)  latin syllables: 1/10 z 11.41 (spelling 0/5 z 10.89)  latin words, errors: 3/10 z 2.62 (spelling 0/5 z 4.51)  latin syllables, errors: 1/10 z 11.66 (spelling 0/5 z 10.89)  other words: 10/10 z 1.25 (spelling 5/5 z 0.18)  other syllables: 3/10 z 3.41 (spelling 2/5 z 5.18)  plant W, M2: 5/10 z 2.28 (spelling 0/5 z 3.71)  plant S, M2: 2/10 z 7.60 (spelling 1/5 z 10.89)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 5/10 z 2.28, S 2/10 z 7.60)
+    where M0 lies: types between  heaps between  hapax types LW  hapax tokens LW  top10 LW+LS  zipf between  H tokens between  repeat adjacent beyondLS  repeat line LW  repeat page LW  length mean between  length sd between  length 1 LS  length 7+ between  H inside beyondLS
+    where M2 lies: types between  heaps between  hapax types LW  hapax tokens between  top10 LW  zipf LW  H tokens between  repeat adjacent beyondLS  repeat line beyondLS  repeat page LW  length mean between  length sd between  length 1 beyondLS  length 7+ between  H inside beyondLS
+
+  == hand 2, size hand (10000 tokens), merged starts o,d,s
+    measure                 M0        M1        M2        M3M2 units shuffled               latin words           latin syllables       latin words, errors   latin syllables, errors               other words           other syllables
+    types                 1980      1642      1646      1378      6364     2665 [3001 3820] 5404         538 [615 724] 868     2856 [3182 3986] 5532         634 [713 831] 960      289 [1878 2759] 8103        130 [549 968] 1719
+    heaps                0.610     0.599     0.599     0.585     0.965 0.720 [0.747 0.808] 0.876 0.315 [0.363 0.401] 0.458 0.735 [0.758 0.817] 0.875 0.358 [0.408 0.444] 0.482 0.285 [0.678 0.754] 0.970 0.179 [0.403 0.512] 0.646
+    hapax types          0.648     0.641     0.640     0.639     0.902 0.586 [0.615 0.694] 0.794 0.208 [0.258 0.287] 0.331 0.615 [0.642 0.709] 0.803 0.305 [0.342 0.362] 0.379 0.194 [0.572 0.647] 0.889 0.162 [0.298 0.397] 0.539
+    hapax tokens         0.128     0.105     0.105     0.088     0.574 0.158 [0.186 0.271] 0.429 0.012 [0.015 0.020] 0.027 0.178 [0.206 0.290] 0.444 0.020 [0.024 0.030] 0.035 0.011 [0.109 0.177] 0.720 0.002 [0.016 0.038] 0.088
+    top10                0.197     0.259     0.256     0.304     0.167 0.106 [0.144 0.210] 0.249 0.165 [0.187 0.225] 0.244 0.103 [0.141 0.205] 0.243 0.164 [0.186 0.222] 0.240 0.015 [0.192 0.265] 0.483 0.150 [0.226 0.277] 0.547
+    zipf                -0.626    -0.695    -0.691    -0.779    -1.049-1.000 [-0.844 -0.739] -0.654-0.617 [-0.579 -0.489] -0.413-1.003 [-0.845 -0.738] -0.649-0.619 [-0.580 -0.495] -0.417-1.090 [-0.849 -0.711] -0.278-1.153 [-0.673 -0.575] -0.472
+    H tokens             8.790     8.198     8.213     7.689     11.29 9.346 [9.778 10.42] 11.27 7.460 [7.643 7.965] 8.177 9.471 [9.885 10.51] 11.33 7.551 [7.737 8.050] 8.249 5.878 [8.550 9.509] 12.76 5.309 [7.281 7.986] 8.973
+    repeat adjacent      0.010     0.014     0.014     0.020     0.008 0.000 [0.000 0.001] 0.003 0.002 [0.002 0.003] 0.006 0.000 [0.000 0.001] 0.002 0.002 [0.002 0.003] 0.005 0.000 [0.000 0.001] 0.010 0.001 [0.002 0.004] 0.037
+    repeat line          0.039     0.056     0.056     0.071     0.020 0.007 [0.014 0.032] 0.048 0.016 [0.022 0.027] 0.036 0.007 [0.013 0.030] 0.045 0.016 [0.022 0.026] 0.035 0.005 [0.023 0.038] 0.087 0.011 [0.026 0.037] 0.112
+    repeat page          0.368     0.438     0.436     0.499     0.146 0.140 [0.217 0.322] 0.374 0.377 [0.422 0.473] 0.524 0.134 [0.209 0.309] 0.359 0.370 [0.411 0.462] 0.512 0.082 [0.320 0.423] 0.687 0.314 [0.444 0.528] 0.769
+    length mean          4.489     4.142     4.086     3.657     4.086 5.225 [5.483 5.838] 6.644 2.273 [2.347 2.387] 2.471 5.212 [5.471 5.825] 6.633 2.260 [2.334 2.375] 2.459 3.062 [4.119 4.592] 11.16 1.828 [2.262 2.631] 3.175
+    length sd            1.993     2.110     2.103     2.017     2.103 2.228 [2.700 2.910] 3.100 0.677 [0.689 0.714] 0.758 2.229 [2.703 2.912] 3.101 0.683 [0.696 0.721] 0.766 0.874 [2.050 2.504] 8.475 0.597 [0.733 0.951] 1.325
+    length 1             0.059     0.152     0.168     0.184     0.168 0.001 [0.004 0.008] 0.015 0.049 [0.069 0.083] 0.112 0.003 [0.006 0.011] 0.018 0.056 [0.076 0.091] 0.119 0.000 [0.004 0.092] 0.265 0.017 [0.070 0.131] 0.290
+    length 7+            0.153     0.131     0.125     0.080     0.125 0.299 [0.331 0.383] 0.524 0.000 [0.000 0.000] 0.000 0.298 [0.330 0.381] 0.523 0.000 [0.000 0.000] 0.000 0.000 [0.130 0.213] 0.893 0.000 [0.000 0.001] 0.013
+    H inside             2.047     2.027     2.008     1.987     3.241 3.230 [3.271 3.311] 3.341 2.848 [2.891 2.933] 2.981 3.249 [3.286 3.331] 3.355 2.872 [2.909 2.956] 2.997 2.100 [3.026 3.248] 3.967 1.959 [2.681 2.909] 3.195
+    (band cells: min [q1 q3] max)
+    real lines: repeat in the line M0 0.048  M1 0.067  M2 0.066  M3 0.085
+    M0                 latin words: 4/10 z 1.25 (spelling 0/5 z 3.88)  latin syllables: 1/10 z 3.32 (spelling 1/5 z 15.33)  latin words, errors: 3/10 z 1.46 (spelling 0/5 z 3.85)  latin syllables, errors: 1/10 z 3.07 (spelling 1/5 z 15.33)  other words: 9/10 z 0.27 (spelling 4/5 z 0.15)  other syllables: 7/10 z 1.12 (spelling 2/5 z 6.31)  plant W, M2: 3/10 z 1.46 (spelling 1/5 z 3.29)  plant S, M2: 4/10 z 2.22 (spelling 0/5 z 15.33)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 3/10 z 1.46, S 4/10 z 2.22)
+    M1                 latin words: 2/10 z 1.83 (spelling 0/5 z 4.41)  latin syllables: 1/10 z 2.84 (spelling 0/5 z 15.15)  latin words, errors: 2/10 z 2.08 (spelling 0/5 z 4.37)  latin syllables, errors: 2/10 z 2.90 (spelling 0/5 z 15.42)  other words: 9/10 z 0.40 (spelling 4/5 z 0.18)  other syllables: 8/10 z 1.05 (spelling 2/5 z 5.33)  plant W, M2: 2/10 z 2.05 (spelling 0/5 z 3.87)  plant S, M2: 4/10 z 1.94 (spelling 1/5 z 15.23)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant S (W 2/10 z 2.05, S 4/10 z 1.94)
+    M2                 latin words: 2/10 z 1.79 (spelling 0/5 z 4.57)  latin syllables: 1/10 z 2.79 (spelling 0/5 z 15.49)  latin words, errors: 2/10 z 2.07 (spelling 0/5 z 4.53)  latin syllables, errors: 2/10 z 2.84 (spelling 0/5 z 15.75)  other words: 9/10 z 0.40 (spelling 4/5 z 0.21)  other syllables: 8/10 z 1.03 (spelling 2/5 z 5.17)  plant W, M2: 2/10 z 2.04 (spelling 0/5 z 3.97)  plant S, M2: 4/10 z 1.94 (spelling 1/5 z 15.56)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant S (W 2/10 z 2.04, S 4/10 z 1.94)
+    M3                 latin words: 2/10 z 2.68 (spelling 0/5 z 5.78)  latin syllables: 2/10 z 4.23 (spelling 0/5 z 15.84)  latin words, errors: 2/10 z 2.91 (spelling 0/5 z 5.73)  latin syllables, errors: 2/10 z 4.33 (spelling 0/5 z 16.11)  other words: 9/10 z 0.68 (spelling 4/5 z 0.41)  other syllables: 8/10 z 1.25 (spelling 2/5 z 3.89)  plant W, M2: 2/10 z 2.70 (spelling 0/5 z 4.74)  plant S, M2: 3/10 z 2.42 (spelling 1/5 z 14.51)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant S (W 2/10 z 2.70, S 3/10 z 2.42)
+    M2 units shuffled  latin words: 3/10 z 3.08 (spelling 1/5 z 4.39)  latin syllables: 2/10 z 11.49 (spelling 0/5 z 12.47)  latin words, errors: 4/10 z 2.99 (spelling 0/5 z 4.36)  latin syllables, errors: 2/10 z 11.52 (spelling 0/5 z 12.47)  other words: 9/10 z 1.41 (spelling 5/5 z 0.21)  other syllables: 4/10 z 3.45 (spelling 1/5 z 5.17)  plant W, M2: 4/10 z 2.53 (spelling 0/5 z 3.72)  plant S, M2: 2/10 z 8.32 (spelling 1/5 z 12.47)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 4/10 z 2.53, S 2/10 z 8.32)
+    where M0 lies: types between  heaps between  hapax types LW  hapax tokens between  top10 LW+LS  zipf between  H tokens between  repeat adjacent beyondLS  repeat line LW  repeat page LW  length mean between  length sd between  length 1 LS  length 7+ between  H inside beyondLS
+    where M2 lies: types between  heaps between  hapax types LW  hapax tokens between  top10 beyondLS  zipf LW  H tokens between  repeat adjacent beyondLS  repeat line beyondLS  repeat page LS  length mean between  length sd between  length 1 beyondLS  length 7+ between  H inside beyondLS
+
+  == hand 3, size hand (10000 tokens), merged starts qo,o,d,s
+    measure                 M0        M1        M2        M3M2 units shuffled               latin words           latin syllables       latin words, errors   latin syllables, errors               other words           other syllables
+    types                 2596      2050      2007      1889      5722     2665 [3001 3820] 5404         538 [615 724] 868     2856 [3182 3986] 5532         634 [713 831] 960      289 [1878 2759] 8103        130 [549 968] 1719
+    heaps                0.681     0.661     0.656     0.656     0.935 0.720 [0.747 0.808] 0.876 0.315 [0.363 0.401] 0.458 0.735 [0.758 0.817] 0.875 0.358 [0.408 0.444] 0.482 0.285 [0.678 0.754] 0.970 0.179 [0.403 0.512] 0.646
+    hapax types          0.654     0.657     0.643     0.641     0.879 0.586 [0.615 0.694] 0.794 0.208 [0.258 0.287] 0.331 0.615 [0.642 0.709] 0.803 0.305 [0.342 0.362] 0.379 0.194 [0.572 0.647] 0.889 0.162 [0.298 0.397] 0.539
+    hapax tokens         0.170     0.135     0.129     0.121     0.503 0.158 [0.186 0.271] 0.429 0.012 [0.015 0.020] 0.027 0.178 [0.206 0.290] 0.444 0.020 [0.024 0.030] 0.035 0.011 [0.109 0.177] 0.720 0.002 [0.016 0.038] 0.088
+    top10                0.141     0.241     0.241     0.246     0.174 0.106 [0.144 0.210] 0.249 0.165 [0.187 0.225] 0.244 0.103 [0.141 0.205] 0.243 0.164 [0.186 0.222] 0.240 0.015 [0.192 0.265] 0.483 0.150 [0.226 0.277] 0.547
+    zipf                -0.513    -0.712    -0.706    -0.694    -0.959-1.000 [-0.844 -0.739] -0.654-0.617 [-0.579 -0.489] -0.413-1.003 [-0.845 -0.738] -0.649-0.619 [-0.580 -0.495] -0.417-1.090 [-0.849 -0.711] -0.278-1.153 [-0.673 -0.575] -0.472
+    H tokens             9.546     8.654     8.637     8.496     10.93 9.346 [9.778 10.42] 11.27 7.460 [7.643 7.965] 8.177 9.471 [9.885 10.51] 11.33 7.551 [7.737 8.050] 8.249 5.878 [8.550 9.509] 12.76 5.309 [7.281 7.986] 8.973
+    repeat adjacent      0.008     0.016     0.016     0.017     0.008 0.000 [0.000 0.001] 0.003 0.002 [0.002 0.003] 0.006 0.000 [0.000 0.001] 0.002 0.002 [0.002 0.003] 0.005 0.000 [0.000 0.001] 0.010 0.001 [0.002 0.004] 0.037
+    repeat line          0.024     0.044     0.045     0.046     0.023 0.007 [0.014 0.032] 0.048 0.016 [0.022 0.027] 0.036 0.007 [0.013 0.030] 0.045 0.016 [0.022 0.026] 0.035 0.005 [0.023 0.038] 0.087 0.011 [0.026 0.037] 0.112
+    repeat page          0.276     0.386     0.387     0.402     0.172 0.140 [0.217 0.322] 0.374 0.377 [0.422 0.473] 0.524 0.134 [0.209 0.309] 0.359 0.370 [0.411 0.462] 0.512 0.082 [0.320 0.423] 0.687 0.314 [0.444 0.528] 0.769
+    length mean          4.488     3.924     3.823     3.787     3.823 5.225 [5.483 5.838] 6.644 2.273 [2.347 2.387] 2.471 5.212 [5.471 5.825] 6.633 2.260 [2.334 2.375] 2.459 3.062 [4.119 4.592] 11.16 1.828 [2.262 2.631] 3.175
+    length sd            2.017     2.055     2.013     1.997     2.013 2.228 [2.700 2.910] 3.100 0.677 [0.689 0.714] 0.758 2.229 [2.703 2.912] 3.101 0.683 [0.696 0.721] 0.766 0.874 [2.050 2.504] 8.475 0.597 [0.733 0.951] 1.325
+    length 1             0.086     0.148     0.157     0.158     0.157 0.001 [0.004 0.008] 0.015 0.049 [0.069 0.083] 0.112 0.003 [0.006 0.011] 0.018 0.056 [0.076 0.091] 0.119 0.000 [0.004 0.092] 0.265 0.017 [0.070 0.131] 0.290
+    length 7+            0.158     0.101     0.088     0.083     0.088 0.299 [0.331 0.383] 0.524 0.000 [0.000 0.000] 0.000 0.298 [0.330 0.381] 0.523 0.000 [0.000 0.000] 0.000 0.000 [0.130 0.213] 0.893 0.000 [0.000 0.001] 0.013
+    H inside             2.207     2.221     2.175     2.123     3.162 3.230 [3.271 3.311] 3.341 2.848 [2.891 2.933] 2.981 3.249 [3.286 3.331] 3.355 2.872 [2.909 2.956] 2.997 2.100 [3.026 3.248] 3.967 1.959 [2.681 2.909] 3.195
+    (band cells: min [q1 q3] max)
+    real lines: repeat in the line M0 0.032  M1 0.060  M2 0.060  M3 0.062
+    M0                 latin words: 6/10 z 0.71 (spelling 0/5 z 3.80)  latin syllables: 2/10 z 6.12 (spelling 1/5 z 15.79)  latin words, errors: 5/10 z 0.81 (spelling 0/5 z 3.77)  latin syllables, errors: 2/10 z 5.92 (spelling 1/5 z 15.79)  other words: 10/10 z 0.33 (spelling 5/5 z 0.14)  other syllables: 3/10 z 1.84 (spelling 2/5 z 6.36)  plant W, M2: 4/10 z 0.90 (spelling 1/5 z 3.37)  plant S, M2: 3/10 z 3.91 (spelling 0/5 z 15.79)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 4/10 z 0.90, S 3/10 z 3.91)
+    M1                 latin words: 4/10 z 1.45 (spelling 0/5 z 5.03)  latin syllables: 2/10 z 3.25 (spelling 0/5 z 11.83)  latin words, errors: 4/10 z 1.56 (spelling 0/5 z 4.98)  latin syllables, errors: 1/10 z 3.15 (spelling 0/5 z 12.13)  other words: 9/10 z 0.23 (spelling 5/5 z 0.32)  other syllables: 6/10 z 1.16 (spelling 2/5 z 4.68)  plant W, M2: 2/10 z 1.58 (spelling 0/5 z 4.36)  plant S, M2: 4/10 z 2.12 (spelling 1/5 z 11.91)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 1.58, S 4/10 z 2.12)
+    M2                 latin words: 4/10 z 1.46 (spelling 0/5 z 5.31)  latin syllables: 2/10 z 3.17 (spelling 0/5 z 12.62)  latin words, errors: 4/10 z 1.56 (spelling 0/5 z 5.26)  latin syllables, errors: 1/10 z 3.07 (spelling 0/5 z 12.91)  other words: 9/10 z 0.20 (spelling 5/5 z 0.37)  other syllables: 6/10 z 1.16 (spelling 2/5 z 4.39)  plant W, M2: 2/10 z 1.59 (spelling 0/5 z 4.57)  plant S, M2: 4/10 z 2.10 (spelling 1/5 z 12.70)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 1.59, S 4/10 z 2.10)
+    M3                 latin words: 4/10 z 1.61 (spelling 0/5 z 5.41)  latin syllables: 1/10 z 2.78 (spelling 0/5 z 13.50)  latin words, errors: 2/10 z 1.72 (spelling 0/5 z 5.37)  latin syllables, errors: 1/10 z 2.67 (spelling 0/5 z 13.79)  other words: 9/10 z 0.23 (spelling 5/5 z 0.40)  other syllables: 6/10 z 1.13 (spelling 2/5 z 4.28)  plant W, M2: 2/10 z 1.69 (spelling 0/5 z 4.65)  plant S, M2: 5/10 z 1.95 (spelling 1/5 z 13.59)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 2/10 z 1.69, S 5/10 z 1.95)
+    M2 units shuffled  latin words: 5/10 z 2.19 (spelling 0/5 z 5.04)  latin syllables: 2/10 z 10.39 (spelling 0/5 z 8.84)  latin words, errors: 5/10 z 2.09 (spelling 0/5 z 5.00)  latin syllables, errors: 2/10 z 10.27 (spelling 0/5 z 8.84)  other words: 10/10 z 1.22 (spelling 5/5 z 0.27)  other syllables: 4/10 z 3.14 (spelling 2/5 z 4.39)  plant W, M2: 7/10 z 1.72 (spelling 0/5 z 4.34)  plant S, M2: 2/10 z 7.60 (spelling 1/5 z 8.84)  -> neither (nearer words);  against the bands with errors: neither (nearer words);  nearer plant W (W 7/10 z 1.72, S 2/10 z 7.60)
+    where M0 lies: types between  heaps between  hapax types LW  hapax tokens LW  top10 LW  zipf LS  H tokens LW  repeat adjacent beyondLS  repeat line LW+LS  repeat page LW  length mean between  length sd between  length 1 LS  length 7+ between  H inside beyondLS
+    where M2 lies: types between  heaps between  hapax types LW  hapax tokens between  top10 LW+LS  zipf LW  H tokens between  repeat adjacent beyondLS  repeat line LW  repeat page LS  length mean between  length sd between  length 1 beyondLS  length 7+ between  H inside beyondLS
+
+[done in 750 s]
