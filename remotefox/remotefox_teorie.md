@@ -2,7 +2,7 @@
 
 > !! **Text je šifra psaná jedním člověkem s jednou pomůckou: kolem z f57v rozřezaným na otočné disky. Nic jiného k tomu nebylo, žádná tabulka, kniha je samostatná. Co slovo znamená, záleží na tom, jak jsou disky zrovna nastavené; nastavení je napsané na stránce (znaky před řádky, f66r je návod naproti kolu) a mění se po stránkách. Šev mezi slovy i uvnitř slov je otisk poloh na kole, ne zbytek jazyka.**
 
-Tahle stránka říká teorii celou a tak, aby se podle ní dalo měřit: co RemoteFox tvrdí, co k tomu doplnili agenti jako osy hledání, co z dat sedí, co data opravdu vylučují a co ne, a jak se má teorie poctivě vyzkoušet, než ji kdokoli odloží. Přepsáno 26. 10. 2026 z rozhovoru toho dne; starší znění (6., 13. a 24. 10. s tehdejšími měřeními) je doslova v [archivu](../docs/archiv/remotefox_teorie_2026-10-26.md). Rozbor kola znak po znaku je na stránce [Analýza kola](remotefox_analyza_kola.md), zápisy pokusů v [pokusech](remotefox_analyza_kola_pokusy.md), stav každé teze v `docs/teorie/teorie.toml`.
+Tahle stránka říká teorii celou a tak, aby se podle ní dalo měřit: co RemoteFox tvrdí, co k tomu doplnili agenti jako osy hledání, co z dat sedí, co data opravdu vylučují a co ne, a jak se má teorie poctivě vyzkoušet, než ji kdokoli odloží. Přepsáno 26. 10. 2026 z rozhovoru toho dne; starší znění (6., 13. a 24. 10. s tehdejšími měřeními) je doslova v [archivu](../docs/archiv/remotefox_teorie_2026-10-26.md). Rozbor kola znak po znaku je na stránce [Analýza kola](remotefox_analyza_kola.md), zápisy pokusů v [pokusech](remotefox_analyza_kola_pokusy.md) a od 26. 10. v [pokusech v2](remotefox_analyza_kola_pokusy_v2.md), stav každé teze v `docs/teorie/teorie.toml`.
 
 ## Kolo na f57v
 

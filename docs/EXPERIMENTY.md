@@ -756,6 +756,26 @@ Předtesty 1 a 2 vlny 1 z [RemoteFoxovy teorie](remotefox/remotefox_teorie.md#ja
 **Meze:** znaky A23 jsou glyfy oddělené pravidlem `corpus`, ne vizuální sloupec; podmíněná míra I(znak; X | C) nahrazená permutačními nulami (plug-in nad 43 × 5 řídkými buňkami vyšel 9 sd pod nulou a ztratil i plant 0,20); nula (4) pohne jen 257 z 508 řádků (307 buněk); plant není kalibrovaný na mechanismus. Popisky bez plantu; srovnání se začátky řádků (0,327) je jiná veličina; ruka 2 má po `o` víc `k` (41 % proti 21 %), jen popisně. Oponentura Fable: popisky „nepodporuje, slabé“; rozhodující nula stránka × poslední jednotka doplněná (5e5d90c9).
 
 **Soubory:** `scripts/column_char_line_info.py`, `tests/test_column_char_line_info.py`, `data/column_char_line_info_run.txt`, FAKTA I210.
+
+### Výstupní prstenec jako skrytý stav a graf postav (I211, I212)
+
+RemoteFox 26. 10.: písař vybírá prstenec, ze kterého opisuje, někdy algoritmem (graf čtyř postav středu). HMM nad slovy řádku: stav = výstupní prstenec, čtvrtina, obojí, nebo vstupní → výstupní prstenec; emise = kusy položek té části kola; přechody volné nebo po grafu rukou či pohledů. Nuly: položky rozdané znovu mezi prstence, slova zamíchaná v řádku.
+
+**Výsledek:** emise **platí** (z +4,1 / +5,3 / +6,9, f66r +7,9; nejlíp vstupní → výstupní prstenec, výstup hlavně prstence 1 a 3, řada nikde); graf postav **ne** pro ruce (z +0,3 / +0,6 / −3,1, síla 1,00), f66r slabé (−2,3, síla 0,12).
+
+**Meze:** emisi projde i plant se stavem losovaným po slově (z 3,6 / 9,3), měří skladbu z jednoho prstence, ne sled stavů; bez otáčení disku. Zápis pro RemoteFoxe: [pokusy v2](../remotefox/remotefox_analyza_kola_pokusy_v2.md).
+
+**Soubory:** `scripts/wheel_ring_state.py`, `data/wheel_ring_state_run.txt`, FAKTA I211, I212.
+
+### Žvatlání jako krok na kole (I213)
+
+RemoteFox 26. 10.: „`qokeey qokey qokeed okedy` … hodně umělá slova“. Jsou malé změny mezi skoro stejnými sousedními slovy řádku sousední nebo protější položky kola víc, než dá kolo s položkami přeházenými? Vedle: slova přeházená ve stránce, Timmovy libovolné změny.
+
+**Výsledek:** **slabé**, kontrola neprošla (plant 2 z 5). Žvatlání je místní (blízké sousední dvojice 0,18 až 0,21, f66r 0,17, nad slovy přeházenými ve stránce z +3,4 až +11,1); geometrie kola v nich ne (z −0,7 až −1,5); záměna šibenic proti libovolným změnám z +19 až +30. „Naproti“ stojí jen na dvojici `okeey`/`okey`.
+
+**Meze:** kontroly obou pojmenovaných hypotéz neprošly (34 a 35 ze 40). Zápis pro RemoteFoxe: [pokusy v2](../remotefox/remotefox_analyza_kola_pokusy_v2.md).
+
+**Soubory:** `scripts/neighbour_wheel_steps.py`, `data/neighbour_wheel_steps_run.txt`, FAKTA I213.
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11

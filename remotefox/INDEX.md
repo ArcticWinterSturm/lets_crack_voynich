@@ -13,7 +13,8 @@ Agenti: do těchhle souborů píše jen relace, kterou vede RemoteFox, a jen na 
 | [`remotefox_sifra_zjisteni.md`](remotefox/remotefox_sifra_zjisteni.md) | pracovní obraz stroje a slovníček |
 | [`remotefox_abeceda.md`](remotefox/remotefox_abeceda.md) | **kanon abecedy**, znak po znaku |
 | [`remotefox_analyza_kola.md`](remotefox/remotefox_analyza_kola.md) | popis stroje: kolo f57v a list f66r, s obrázky (živý dokument) |
-| [`remotefox_analyza_kola_pokusy.md`](remotefox/remotefox_analyza_kola_pokusy.md) | zápisy pokusů o kole, sloupcích značek a teorii kola |
+| [`remotefox_analyza_kola_pokusy.md`](remotefox/remotefox_analyza_kola_pokusy.md) | zápisy pokusů o kole, sloupcích značek a teorii kola (do 25. 10.) |
+| [`remotefox_analyza_kola_pokusy_v2.md`](remotefox/remotefox_analyza_kola_pokusy_v2.md) | pokusy s kolem a f66r od 26. 10. 2026 |
 | [`remotefox_analyza_spojeni_dokumentu.md`](remotefox/remotefox_analyza_spojeni_dokumentu.md) | zápisy pokusů o spojení kola a listu f66r |
 | [`remotefox_f66r_alt_prepis.md`](remotefox/remotefox_f66r_alt_prepis.md) | list f66r, jak ho RemoteFox přečetl z papíru |
 | [`remotefox_bruteforcer.md`](remotefox/remotefox_bruteforcer.md) | lamač: co měří (síto, lamač kola, jádra), kontroly a co vyšlo |

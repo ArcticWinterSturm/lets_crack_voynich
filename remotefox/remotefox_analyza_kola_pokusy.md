@@ -1,5 +1,7 @@
 # Analýza kola: zápisy pokusů
 
+Nové pokusy od 26. 10. 2026: [v2](remotefox_analyza_kola_pokusy_v2.md).
+
 Zápisy jsou zkrácené na data (výsledek, čísla, meze, soubory). Plné znění každého zápisu je pod stejným nadpisem v [archivu](docs/archiv/remotefox_analyza_kola_pokusy_2026-10-13.md).
 
 Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech teorie kola. Co na kole stojí, je na stránce [Analýza kola](remotefox_analyza_kola.md). Zkratky: **K1** vnější kolo nastavené na stránku nebo arch, **K2** vnitřní kolo nastavené znakem **z₀** na začátku řádku a pak posledním znakem každého slova, **K3** kolo navíc, které se po každém slově pootočí o krok.
