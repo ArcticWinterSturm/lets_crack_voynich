@@ -1,6 +1,6 @@
-geo_readback checkpoints, registration cde0aa112d5e20dc586866b9a750233eee0b23e2ef95b186002b3c3e919ae44c, 24 files; machines 10368, readable 7776; floor margin 50.0 bits
+geo_readback checkpoints, registration cde0aa112d5e20dc586866b9a750233eee0b23e2ef95b186002b3c3e919ae44c, 55 files; machines 10368, readable 7776; floor margin 50.0 bits
 CONTROL box.control 0.1: geo_readback_floor
-registered 2026-10-26T15:39:44Z before any measurement; rule sha256 d57a5d3e7b06a798c0275469d542dfabfdf08b33ad59493215557ccf3f9d0bd4
+registered 2026-10-26T16:18:30Z before any measurement; rule sha256 d57a5d3e7b06a798c0275469d542dfabfdf08b33ad59493215557ccf3f9d0bd4
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -111,6 +111,18 @@ plantF5: G wheel 2127.612, null G max wheel 1366.216, G 2127.612, excess 761.397
     2115.9  letter thread after step none | line place lone next 12|34 cw  <- true
     2115.9  letter thread after step none | line place lone reset 12|34 cw
 
+manuscript: G signs 169.744, null G max signs 215.253, G wheel 830.239, null G max wheel 924.561, G lines 138.025, null G max lines 201.347, G 830.239, excess -94.322, above floor -147.194, rank 4, best letter ruler after step none | line place lone reset 12|34 ccw, margin share -0.114
+  excess over the mean of the dealt wheels, readable machines:
+      bits  machine
+     830.2  letter ruler after step none | line place lone reset 1|2|34 ccw
+     830.2  letter ruler after step none | line place lone reset 12|34 ccw
+     817.1  letter ruler after step none | line place lone next 12|34 ccw
+     817.1  letter ruler after step none | line place lone next 1|2|34 ccw
+     813.3  letter ruler after step none | block ring4 lone reset 12|34 ccw
+     813.3  letter ruler after step none | block ring4 lone reset 1|2|34 ccw
+     810.4  letter ruler after step cipherclass (agent) | line place lone reset 12|34 ccw
+     805.2  letter ruler after step none | block place lone next 1|2|34 cw
+
 ==============================================================================================================
 CONTROL TABLE (geo_readback_floor): candidates as median [min max] over their texts; manuscript rows as measured
   row                          texts                          G                     excess                above floor                       rank                       best                  true rank              first in unit              same but unit               margin share
@@ -118,6 +130,8 @@ CONTROL TABLE (geo_readback_floor): candidates as median [min max] over their te
   plant                            1                       3193                       1855                       1802                      1.000                          -                      1.000                      1.000                      1.000                     0.5809
   plant2                           1                       2344                       1395                       1342                      1.000                          -                      1.000                      1.000                      1.000                     0.5950
   plantF5                          1                       2128                        761                        709                      1.000                          -                      5.000                     0.0000                     0.0000                     0.3579
+  f66r                             1                        830                    -94.322                       -147                      4.000                          -                          -                          -                          -                    -0.1136
+  manuscript, unreadable machines (post hoc)     1                       1002                       -233                          -                          -                          -                          -                          -                          -                          -
   plant, unreadable machines (post hoc)     1                       2030                        786                          -                          -                          -                          -                          -                          -                          -
   plant2, unreadable machines (post hoc)     1                       1576                        744                          -                          -                          -                          -                          -                          -                          -
   plantF5, unreadable machines (post hoc)     1                       3009                       1049                          -                          -                          -                          -                          -                          -                          -
@@ -130,5 +144,6 @@ CHECKS (fixed in the registration)
   timm at the null margin share <= 0.01 over timm (every): worst +0.003102 of 1  -> pass
 
 VERDICT (rule: above floor > 0 per unit)
-  VERDICT: undecided
-  rule sha256 d57a5d3e7b06a798c0275469d542dfabfdf08b33ad59493215557ccf3f9d0bd4, registered 2026-10-26T15:39:44Z; 8 rows, 0 s
+  f66r                 value -147.2  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 d57a5d3e7b06a798c0275469d542dfabfdf08b33ad59493215557ccf3f9d0bd4, registered 2026-10-26T16:18:30Z; 10 rows, 0 s
