@@ -696,6 +696,32 @@ Audit 25. 10.: síto bralo podíl cizích kusů F jen do 0,5, rukopis jich má p
 
 **Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_grammar.py`, `scripts/sieve_axes.py`, `scripts/native_sieve.py`, `scripts/sieve_targets.py`, `scripts/sieve_pool_check_m4.json`, `data/sieve_pool_check_m4_run.txt`, `data/sieve_pool_negative_m4_run.txt`, `data/sieve_word_length_gate_run.txt`, FAKTA I205.
 
+### Kódová slova z poziční gramatiky: kódový plant (I206)
+
+Po I204: umí kód latiny, jehož kódová slova staví poziční gramatika, která z rukopisu nevychází, napsat text se stavbou rukopisu? (i) Latinský typ → kódové slovo z gramatiky rámů kola (vpředu `o l d r`, jádro `k t p f` + běh `e`, vzadu `d l r m y dy aiin`; RemoteFox `remotefox/remotefox_analyza_kola.md` ř. 305–345) proti náhodné gramatice stejné velikosti, × slovník (všechny typy, top 2000, top 800 + zbytek nejbližším) × začátek švu (tabulka švu rukopisu, vlastní přední volby gramatiky) = 12 bodů; (ii) slabika → strukturovaná jednotka (znak nástupu + běh `e` + znak kody) × šev = 2 body. Pevně PHI 0,25, 4 % chyb, přeházení v řádku, přiřazení Zipfem podle délky. Celý profil 11 sloupců proti rukám 1 až 3 týmž kódem, pravidlo úspěchu a mřížka zapsané předem: bod sedí, jen když se pásmo 25 latinských textů překryje s pásmem rukou v každém sloupci.
+
+**Výsledek: ne.** Žádný bod mřížky nesedí ve všech 11 sloupcích (barva stránky padá z konstrukce, zapsáno předem). Gramatičnost 0,33 až 0,47 bitu nad H typu na přechod jako ruce (0,40 až 0,42; záměny po písmenech 0,86 až 1,75) dá každá poziční gramatika: rámy kola a náhodná gramatika se shodují v 7 až 10 sloupcích z 11, takže geometrie kola nic nenese. Při přiřazení Zipfem podle délky vyjdou kódová slova krátká (2,8 až 3,4 jednotky proti 4,3 až 4,5), s H uvnitř 2,8 (ruce 2,06 až 2,22) a nezávislým rámem (s-e 0,09 až 0,11 proti 0,18 až 0,23); slabika bezztrátově 3 724 typů, H typu 10,9, 9 jednotek. Rozhoduje přiřazení (délka ↔ četnost) a rám jako pár, ne skladba z kola.
+
+**Oponentura (voynich-24):** ✖ drží. (1) Geometrie kola do stavby kódových slov nepřidává nic nad „nějaká poziční gramatika“: čtvrté „ne“ pro kolo jako materiál (I182, I188, šablony nad atlasem I197, kódová slova). (2) Planty padají tam, kde jsou častá slova rukopisu dlouhá s celým rámem; s-e 0,09 až 0,11 proti 0,18 až 0,23 znamená, že rukopis volí přední a zadní rám spolu (krok 4, omezení 2 z I190; RemoteFoxovo čtení rámu jako dvojice, `o d` → `o…od`): kódová slova by musela mít rám volený jako pár (poznámka, ne nový plant). (3) Další krok: zákon zkratky na rukopisu bez plantu (I207). Předpověď voynich-24 pro slabiku (typy a H typu nad latinou) sedí.
+
+**Meze:** jen přiřazení Zipfem podle délky; přiřazení jinak (častý typ → plný rám, rám podle jádra) je nová osa, předem. Lemmata vynechána (chybí lematizátor). Barva stránky nemůže vyjít z konstrukce. Italianmed vedle, ne ve verdiktu.
+
+**Soubory:** `scripts/codeword_grammar.py`, `data/codeword_grammar_run.txt`, FAKTA I206.
+
+### Zákon zkratky na rukopisu (I207)
+
+Po I206, bez plantu: kupuje si četnost slova v rukopisu krátkost? Kód s kódovými slovy pevného tvaru častým slovům kratší zápis nedá; jazyk a každá záměna po písmenech nebo slabikách ano. Spearman mezi log četnosti typu a jeho délkou (ruce 1 až 3 v jednotkách MDL čtení, latina 25 textů a italianmed 18 v písmenech a ve slabikách, prvních 10 000 slov), nula = délky permutované mezi typy; vedle sd / průměr délky a podíl předního, zadního a plného rámu (řez `lamac_ramstav`) po decilech tokenů podle četnosti typu.
+
+Předpověď voynich-24 (zapsaná před během): latina zřetelně záporná (ρ −0,3 až −0,5); ruce blízko 0 nebo slabě záporné; rozptyl délky užší; plný rám stejný ve všech decilech → „četnost si v rukopisu nekupuje krátkost“ (podpis kódu s pevným tvarem slova); opak mluví proti kódovému modelu.
+
+**Výsledek: platí, předpověď voynich-24 nesplněna.** Rukopis má zákon zkratky jako latina: ρ ruce −0,308 / −0,244 / −0,273 (z −16,1 / −10,7 / −13,6), latina v písmenech −0,277 [−0,366 −0,175], ve slabikách −0,256 [−0,337 −0,140], italianmed −0,257 / −0,244. Častá slova jsou krátká a bez zadního rámu (`daiin` a `ol` po 2 jednotkách, `aiin` 1), vzácná dlouhá s plným rámem (decil 1: 0,000 / 0,167 / 0,310; decil 10: 0,49 až 0,56). Bez hapaxů je zkratka slabší (ruce −0,18 až −0,20 proti latině −0,23 až −0,42); sd / průměr délky 0,44 až 0,45 proti latině 0,49 [0,38 0,55]. S rodinou `a` po glyfech (`--a-glyphs`, `aiin` = 4, `daiin` 5) ρ zesílí na −0,335 / −0,294 / −0,334, bez hapaxů −0,230 / −0,231 / −0,217 (na hraně latiny): zákon zkratky je vlastnost textu, ne kanonu.
+
+**Oponentura (voynich-24):** platí. Vylučuje kód s pevným tvarem slova; nevylučuje kód, který délku sleduje. Přiřazení není pevné ani optimální: délka šifrového slova sleduje délku otevřeného slova zhruba monotonně (zkratka latinská, bez hapaxů slabší). Hypotéza autorky: krátká funkční slova a slova s rámem stavěná zvlášť.
+
+**Meze:** latina 20 z 25 textů (≥ 10 000 slov), italianmed 6 z 18; decily po tokenech, ne po typech; nese to hrstka krátkých častých slov.
+
+**Soubory:** `scripts/abbreviation_law.py`, `data/abbreviation_law_run.txt`, `data/abbreviation_law_a_glyphs_run.txt`, FAKTA I207.
+
 ## 4. Mezera a oddělovače
 
 ### Je mezera daná okolními znaky?

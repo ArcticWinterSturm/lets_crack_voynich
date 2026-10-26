@@ -36,10 +36,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inrowring4sign_s18$'
 title = "hruba s3c · prevring · row+ring4_sign"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, ring 4's one-unit items for the rest (aiin, ar, s); every place an alternative), both senses of the row"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
 agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
-note = "Tag prevring_k0[_rev]_inrowring4sign_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag prevring_k0[_rev]_inrowring4sign_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
 [[family]]
@@ -48,10 +48,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inrowring4any_s18$'
 title = "hruba s3c · prevring · row+ring4_any"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, every unit of ring 4's items for the rest; every place an alternative), both senses of the row"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
 agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
-note = "Tag prevring_k0[_rev]_inrowring4any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag prevring_k0[_rev]_inrowring4any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
 [[family]]
@@ -60,10 +60,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inrowring3any_s18$'
 title = "hruba s3c · prevring · row+ring3_any"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, every unit of ring 3's items for the rest; every place an alternative), both senses of the row"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
 agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
-note = "Tag prevring_k0[_rev]_inrowring3any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag prevring_k0[_rev]_inrowring3any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
 [[family]]
@@ -72,10 +72,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inrowring1any_s18$'
 title = "hruba s3c · prevring · row+ring1_any"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (the row for its signs, every unit of ring 1's items for the rest; every place an alternative), both senses of the row"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
 agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
-note = "Tag prevring_k0[_rev]_inrowring1any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag prevring_k0[_rev]_inrowring1any_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
 [[family]]
@@ -84,10 +84,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inring4sign_s18$'
 title = "hruba s3c · prevring · ring4_sign"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (ring 4's one-unit items for every unit; every place an alternative), both senses of the row"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
 agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
-note = "Tag prevring_k0[_rev]_inring4sign_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag prevring_k0[_rev]_inring4sign_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
 [[family]]
@@ -96,10 +96,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_prevring_k0(_rev)?_inrowhook311_s18$'
 title = "hruba s3c · prevring · row_hook3+11"
 description = "brute force s3c, the last unit of the word before looked up on the input ring (the row, a bare s on the places of r (3 and 11; the hook r/s); every place an alternative), both senses of the row"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Vstup na prstenci 4, kde je s, výstup přes řadu (22. 10.); s a rodina a na kole stojí, takže kolem pohnout mají."
 agent = "Seznam vstupů (řada, prstence 1, 3, 4, háček r/s), každé místo jednotky jako alternativa, pevný krok k 0, skóre s3c: agent 22. 10. (89e9a408)."
-note = "Tag prevring_k0[_rev]_inrowhook311_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag prevring_k0[_rev]_inrowhook311_s18; input ring as lamac_hruba.input_places, output ring = the program's start; score s3c by gain, 18 pages, cap 1 (data/hruba_s3c_prevring_jobs.txt)."
 numbers = true
 
 [[family]]
@@ -108,10 +108,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k0_s18$'
 title = "hruba s3c · indicator · step 0"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, 0 clicks per word"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_k0_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_k0_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -120,10 +120,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k0_rev_s18$'
 title = "hruba s3c · indicator · step 0 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, 0 clicks per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_k0_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_k0_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -132,10 +132,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k1_s18$'
 title = "hruba s3c · indicator · step +1"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +1 clicks per word"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_k1_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_k1_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -144,10 +144,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k1_rev_s18$'
 title = "hruba s3c · indicator · step +1 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +1 clicks per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_k1_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_k1_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -156,10 +156,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km1_s18$'
 title = "hruba s3c · indicator · step −1"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −1 clicks per word"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_km1_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_km1_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -168,10 +168,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km1_rev_s18$'
 title = "hruba s3c · indicator · step −1 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −1 clicks per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_km1_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_km1_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -180,10 +180,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k2_s18$'
 title = "hruba s3c · indicator · step +2"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +2 clicks per word"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_k2_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_k2_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -192,10 +192,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k2_rev_s18$'
 title = "hruba s3c · indicator · step +2 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_k2_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_k2_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -204,10 +204,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km2_s18$'
 title = "hruba s3c · indicator · step −2"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −2 clicks per word"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_km2_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_km2_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -216,10 +216,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_km2_rev_s18$'
 title = "hruba s3c · indicator · step −2 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, −2 clicks per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_km2_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_km2_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -228,10 +228,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k3_s18$'
 title = "hruba s3c · indicator · step +3"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +3 clicks per word"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_k3_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_k3_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -240,10 +240,10 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_ind_k3_rev_s18$'
 title = "hruba s3c · indicator · step +3 · rev"
 description = "brute force s3c (exact null, mean of 5 draws), the line's first unit sets the turn, +3 clicks per word, row counted backwards"
 writeup = "hruba_sila"
-status = "reads"
+status = "old"
 remotefox = "Řada se nastaví podle prvního písmene řádku (6. 10.); směr indikátor + krok po kusu podpořil 20. 10."
 agent = "Indikátor = první jednotka řádku jen jako místo v řadě prstence 2, řádek bez ní se přeskočí, pevný krok k po každém kusu (slovu), směr ±1: agent 20. 10. 01:21 (21084aff), Albertiho indikátor."
-note = "Tag ind_k3_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag ind_k3_rev_s18; score s3c ranked by gain over the exact null (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -252,8 +252,8 @@ pattern = '^hruba_\d+of\d+_.*_s3c_cap1_s18_cov20to40$'
 title = "hruba s3c · page · cover 0.2 to 0.4"
 description = "brute force s3c (exact null, mean of 5 draws), turn per page, only the programs of cover 0.2 to 0.4 (the complement of the run at the floor 0.4)"
 writeup = "hruba_sila"
-status = "reads"
-note = "Tag shbench_open_s3c_cap1_s18_cov20to40; --min-cover 0.2 --max-cover 0.4, 500 shards, score s3c ranked by gain (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Tag shbench_open_s3c_cap1_s18_cov20to40; --min-cover 0.2 --max-cover 0.4, 500 shards, score s3c ranked by gain (no shuffled-words null since 21 Oct 2026), 18 pages, cap 1."
 numbers = true
 
 [[family]]
@@ -262,8 +262,8 @@ pattern = '^hruba_\d+of\d+_.*_s3c_'
 title = "hruba s3c · other"
 description = "brute force s3c (exact null, mean of 5 draws), rules and settings the rows above do not name"
 writeup = "hruba_sila"
-status = "reads"
-note = "Score s3c (gain per written piece over the regrouped null)."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199): in the manuscript's regime (82 to 89 % foreign pieces) a planted program does not anneal from F 0.4, so the family can return neither yes nor no. Score s3c (gain per written piece over the regrouped null)."
 numbers = true
 
 [[family]]
@@ -1362,8 +1362,8 @@ pattern = '^sieve_pool_l2xd_cut_'
 title = "sieve pool · l2xd · readback cut"
 description = "l2x cut with every rule-blind core (the turn cannot show in its text but through a state marker; 6 108 of 21 504 classes program x cell x automaton) run once per class and rule block, the seeing cores of the untaken l2x shards one by one (scripts/sieve_pool.py run --space l2xd --readback cut; jobs from sieve_pool.py l2xd-jobs)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Replaces the untaken jobs of sieve_pool_l2x_cut; the same cores under the same index, summary expands the class records into one record a core. Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo> = one rule block of a class, ...f<p>_<a>n<k> = k classes that fail floor 1."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Replaces the untaken jobs of sieve_pool_l2x_cut; the same cores under the same index, summary expands the class records into one record a core. Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo> = one rule block of a class, ...f<p>_<a>n<k> = k classes that fail floor 1."
 remotefox = "Optimalizaci udělej (23. 10.): slepá jádra počítat jednou za třídu."
 agent = "Slepota = Device.write a Device.options nezávisí na otočení (sieve_axes.rule_blind); pravidla jedné sieve_axes.text_group píšou se stejnou náhodou bit po bitu stejný text, stavová značka word_first/word_last dělá skupinu každému pravidlu; člen třídy bere seed třídy a vlastní proud náhody na ruku x písaře (výsledek skenu = funkce jeho textu), měření beze změny; bloky pravidel <= 47 v jedné skupině čtení zpět (agent 23. 10.)."
 
@@ -1373,8 +1373,8 @@ pattern = '^sieve_pool_l2xd_compl_'
 title = "sieve pool · l2xd · cut complement"
 description = "the complement of l2xd cut (floors 2+3 for the cores that do not read back), rule-blind classes once per rule block (scripts/sieve_pool.py run --space l2xd --readback complement)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Replaces the untaken jobs of sieve_pool_l2x_compl; runs after the cut family."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Replaces the untaken jobs of sieve_pool_l2x_compl; runs after the cut family."
 remotefox = "Doplněk za řezem čtením zpět (23. 10.); optimalizaci udělej (23. 10.)."
 agent = "Stejné jako sieve_pool_l2xd_cut; jednotlivá jádra po 1 shardu l2x complement (13 jader) na úlohu (agent 23. 10.)."
 
@@ -1384,8 +1384,8 @@ pattern = '^sieve_pool_l2xd2_cut_'
 title = "sieve pool · l2xd2 · readback cut"
 description = "l2xd cut under measure 2 (sieve_axes.MEASURE): the readback on letters (two letters of the key on one cell are ambiguous) and neutral nulls (pieces the wheel writes, never words of the manuscript); every l2x shard and class again, records carry mv 2 and never merge with measure 1 (scripts/sieve_pool.py l2xd-jobs --readback cut)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Replaces sieve_pool_l2xd_cut (measure 1: readback on cells read a lossy key back with 0.0, nulls copied the manuscript into the text). Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo>n<k> = k rule blocks of classes, ...f<p>_<a>n<k> = k classes that fail floor 1."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Replaces sieve_pool_l2xd_cut (measure 1: readback on cells read a lossy key back with 0.0, nulls copied the manuscript into the text). Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo>n<k> = k rule blocks of classes, ...f<p>_<a>n<k> = k classes that fail floor 1."
 remotefox = "Oprav obojí (24. 10.): čtení zpět na písmenech, jak by četl čtenář s klíčem; výplně nesmí přidávat hotová slova rukopisu, šev dělá šifra (osa seamword zůstává)."
 agent = "Výplň = kus, který píše buňka náhodného písmene za daného otočení a čtvrtiny; nulové slovo má tolik kusů, kolik písmen mělo slovo před ním; šev: první kus losovaný až 8× tak, aby začínal prvním znakem slova, které v rukopisu (ruce 2+3) následuje po posledním znaku slova; prázdné slovo = náhodná položka kola; písmena čtenáře = ta, která jeho text má (agent 24. 10.)."
 
@@ -1395,8 +1395,8 @@ pattern = '^sieve_pool_l2xd2_compl_'
 title = "sieve pool · l2xd2 · cut complement"
 description = "the complement of l2xd2 cut (floors 2+3 for the cores that do not read back on letters), measure 2 (scripts/sieve_pool.py l2xd-jobs --readback complement)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Replaces sieve_pool_l2xd_compl and sieve_pool_l2x_compl; runs after the cut family."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Replaces sieve_pool_l2xd_compl and sieve_pool_l2x_compl; runs after the cut family."
 remotefox = "Oprav obojí (24. 10.); doplněk za řezem čtením zpět (23. 10.)."
 agent = "Stejné jako sieve_pool_l2xd2_cut (agent 24. 10.)."
 
@@ -1406,8 +1406,8 @@ pattern = '^sieve_pool_l2xd3_cut_'
 title = "sieve pool · l2xd3 · language reader"
 description = "l2xd under measure 3: the readback by a reader who knows the key, the setting and the language (sieve_lmreader: every cut of a cipher word into codebook pieces read as letter strings, per line a beam scored by a letter trigram of the language; lmcer = share of letters read wrong <= 0.10), in C (native_sieve.c sn_lmcer); floors 2+3 only for the cores that read back; records carry mv 3, lm (least lmcer of the 3 keys), lmk (per key) and rb (amb2) and never merge with measure 2 (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Every job line says --measure 3 (a line without it is measure 2, so the queued jobs of measure 2 run as before after the deploy); check scripts/sieve_pool_check_m3.json (sieve_pool.py check --measure 3, data/sieve_pool_check_m3_run.txt). Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo>n<k> = k rule blocks of classes, ...f<p>_<a>n<k> = k classes that fail floor 1; summary --measure 3 [--lm-tau x]."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Every job line says --measure 3 (a line without it is measure 2, so the queued jobs of measure 2 run as before after the deploy); check scripts/sieve_pool_check_m3.json (sieve_pool.py check --measure 3, data/sieve_pool_check_m3_run.txt). Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo>n<k> = k rule blocks of classes, ...f<p>_<a>n<k> = k classes that fail floor 1; summary --measure 3 [--lm-tau x]."
 remotefox = "Čtenář s klíčem smí číst podle jazyka: řez čtením zpět = lmcer, hodnota lmcer do záznamu, aby šel práh později změnit bez přepočtu; patra 2+3 pro jádra, která novým čtením projdou (RemoteFox 24. 10. 2026, „asi to udělej“)."
 agent = "Práh 0,10 (jako amb2), trigram písmen s add-one, paprsek 12 přes řádek, nejvýš 400 řezů / řetězců na slovo (víc = slovo nepřečtené), editační vzdálenost po slovech, čtou se vždy všechny 3 klíče (ne první, který projde), výsledek = nejmenší lmcer; nula kontroly = týž text čtený se špatným klíčem (agent 24. 10., audit 9f1e2b8c)."
 
@@ -1418,7 +1418,7 @@ title = "sieve pool · l2xd4 · F to 0.89"
 description = "l2xd under measure 4: measure 3 (the language reader's readback as a cut) with the F grid of 25 Oct 2026 (0.14, 0.32, 0.5, 0.7, 0.82, 0.89; F = share of foreign pieces, the manuscript's 0.82 to 0.89 by I140), the cells inside nulls x F 0.82 / 0.89 left out (no word of the manuscript's length there), the manuscript's bands from RemoteFox's reading of his pages (ZL elsewhere), and the 4 scribe settings of a core one per unit C; records carry mv 4 and never merge with measure 3 (scripts/sieve_pool.py l2xd-jobs --measure 4 --readback cut)"
 writeup = "sito_stroju"
 status = "reads"
-note = "Every job line says --measure 4; check scripts/sieve_pool_check_m4.json (check --measure 4 + negative --measure 4: the planted machine passes, machines that plainly do not write the manuscript fail; data/sieve_pool_check_m4_run.txt, data/sieve_pool_negative_m4_run.txt); the json carries f_grid, skip and reading and a run refuses a mismatch with the code. Jobs as sieve_pool_l2xd3_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>, ...f<p>_<a>n<k>); summary --measure 4."
+note = "Check failed (FAKTA I205): the kept set is a sieve of the scribe, not of the mechanism; do not queue. Every job line says --measure 4; check scripts/sieve_pool_check_m4.json (check --measure 4 + negative --measure 4: the planted machine passes, machines that plainly do not write the manuscript fail; data/sieve_pool_check_m4_run.txt, data/sieve_pool_negative_m4_run.txt); the json carries f_grid, skip and reading and a run refuses a mismatch with the code. Jobs as sieve_pool_l2xd3_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>, ...f<p>_<a>n<k>); summary --measure 4."
 remotefox = "Částečná šifra F jako osa (z I140: kolo píše 0,11 až 0,18 kusů, tedy cizích 0,82 až 0,89; audit 25. 10. a jeho schválení); čtenář s jazykem (24. 10.)."
 agent = "Mřížka F (controller 25. 10., 743fdb6b); vyřazené buňky inside × F 0,82 a 0,89 (agent 26. 10.: M22 >= 1/(1-F) nad pásmem každé ruky, ve vzorku 2 z 960 v pásmu; F 0,7 zůstává, 39 z 480; brána M22 zkoušena a zahozena, planty ji drží jen v 70 až 85 % losů klíče); planty ve tvaru rukopisu (fit_plant: vlastní text má délku slova rukopisu, jinak plant vypadne); pásma z jeho čtení (controller 26. 10.); písaři jádra po jednom z každé jednotky C; negativní stroje garbled / blind / substitution / noise (agent 26. 10.)."
 
@@ -1428,8 +1428,8 @@ pattern = '^sieve_pool_l2xd3des_cut_'
 title = "sieve pool · l2xd3 · designed key"
 description = "l2xd3 cut with the designed key (sieve_lmreader.designed_key, Core.key): only inputs with at least as many cells as the 19 folded letters (in1item, in1unit, in3item, in4item), the other cores are na placeholders; records carry ky designed and never merge with the drawn key (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut --key designed)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Klíč navržený. Jobs as sieve_pool_l2xd3_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --measure 3 --key designed."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Klíč navržený. Jobs as sieve_pool_l2xd3_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --measure 3 --key designed."
 remotefox = "Klíč navržený / náhodný jako osa (RemoteFox 24. 10. 2026, „asi to udělej“)."
 agent = "Navržený klíč = heuristika auditu (agent 24. 10.): vyhazovat buňku s nejvíc sdílenými kusy (přes všechna otočení × čtvrtiny), dokud nezbyde tolik buněk, kolik je písmen; nejčastější písmena na nejčistší buňky; jen vstupy s >= počet písmen buněk; nelosuje (text jinak stejný proud jako s náhodným klíčem)."
 
@@ -1439,8 +1439,8 @@ pattern = '^sieve_pool_l2xd3merge_cut_'
 title = "sieve pool · l2xd3 · merge alphabet"
 description = "l2xd3 cut with the plain alphabet merged to the input's cells (as sieve_pool_l2xd2merge_cut, measure 3, drawn key): only inputs under 19 cells (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet merge)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet merge."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet merge."
 remotefox = "Osa abecedy zmenšené na počet buněk (24. 10. 2026) a čtenář s jazykem (24. 10. 2026, „asi to udělej“)."
 agent = "Sloučení a pořadí podle sieve_pool_l2xd2merge_cut (agent 24. 10.); měření 3 jako sieve_pool_l2xd3_cut."
 
@@ -1450,8 +1450,8 @@ pattern = '^sieve_pool_l2xd3mergedes_cut_'
 title = "sieve pool · l2xd3 · merge, designed"
 description = "l2xd3 cut with the merged alphabet and the designed key: inputs under 19 cells, the key fitted to as many cells as letters (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet merge --key designed)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet merge --key designed."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet merge --key designed."
 remotefox = "Osa abecedy (24. 10. 2026), klíč navržený / náhodný jako osa a čtenář s jazykem (24. 10. 2026, „asi to udělej“)."
 agent = "Jako sieve_pool_l2xd3merge_cut a sieve_pool_l2xd3des_cut (agent 24. 10.)."
 
@@ -1461,8 +1461,8 @@ pattern = '^sieve_pool_l2xd3drop_cut_'
 title = "sieve pool · l2xd3 · drop alphabet"
 description = "l2xd3 cut with the rarest letters dropped to the input's cells (as sieve_pool_l2xd2drop_cut, measure 3, drawn key): only inputs under 19 cells (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet drop)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet drop."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet drop."
 remotefox = "Osa abecedy zmenšené na počet buněk (24. 10. 2026) a čtenář s jazykem (24. 10. 2026, „asi to udělej“)."
 agent = "Vynechání podle sieve_pool_l2xd2drop_cut (agent 24. 10.); měření 3 jako sieve_pool_l2xd3_cut."
 
@@ -1472,8 +1472,8 @@ pattern = '^sieve_pool_l2xd3dropdes_cut_'
 title = "sieve pool · l2xd3 · drop, designed"
 description = "l2xd3 cut with the dropped alphabet and the designed key: inputs under 19 cells (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet drop --key designed)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet drop --key designed."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet drop --key designed."
 remotefox = "Osa abecedy (24. 10. 2026), klíč navržený / náhodný jako osa a čtenář s jazykem (24. 10. 2026, „asi to udělej“)."
 agent = "Jako sieve_pool_l2xd3drop_cut a sieve_pool_l2xd3des_cut (agent 24. 10.)."
 
@@ -1505,8 +1505,8 @@ pattern = '^sieve_pool_l2xd2merge_cut_'
 title = "sieve pool · l2xd2 · merge alphabet"
 description = "l2xd2 cut with the plain alphabet shrunk to the input's cells by merge (sieve_grammar Alphabet, sieve_axes Core.alphabet): only inputs with fewer cells than the 19 folded letters, records carry ab and never merge with fold (scripts/sieve_pool.py l2xd-jobs --readback cut --alphabet merge)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Abeceda zvukové slučování. Jobs as sieve_pool_l2xd2_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --alphabet merge. Check: data/sieve_alphabet_check_run.txt."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Abeceda zvukové slučování. Jobs as sieve_pool_l2xd2_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --alphabet merge. Check: data/sieve_alphabet_check_run.txt."
 remotefox = "Postavit osu „abeceda zmenšená na počet buněk“ (RemoteFox 24. 10. 2026, schválil osu): klíč s 19 písmeny na kole s méně buňkami vyřadí řadu sedmnácti a vstupy podle znaku z předpokladu, ne z rukopisu; historicky Alberti 20 písmen (I=J, U=V, bez H K Y W)."
 agent = "Konkrétní sloučení doplnil agent (24. 10.), je to osa, ne pevná volba: abeceda se zmenší přesně na počet buněk vstupu; merge = pořadí h pryč (Alberti nemá H), q>c, g>c, f>p (jedno místo řady), b>p, d>t, m>n, l>r, o>u; drop = písmena jazyka za n nejčastějšími z textu vypadnou; výchozí skládání FOLD (k>c, x z>s, y j>i, v w>u, 19 písmen) je taky agentovo; jen vstupy pod 19 buněk, jádra se vstupem s >= 19 buňkami nechá úloha jako zástupce na."
 
@@ -1516,8 +1516,8 @@ pattern = '^sieve_pool_l2xd2drop_cut_'
 title = "sieve pool · l2xd2 · drop alphabet"
 description = "l2xd2 cut with the plain alphabet shrunk to the input's cells by drop (sieve_grammar Alphabet, sieve_axes Core.alphabet): only inputs with fewer cells than the 19 folded letters, records carry ab and never merge with fold (scripts/sieve_pool.py l2xd-jobs --readback cut --alphabet drop)"
 writeup = "sito_stroju"
-status = "reads"
-note = "Abeceda vynechání nejvzácnějších písmen. Jobs as sieve_pool_l2xd2_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --alphabet drop. Check: data/sieve_alphabet_check_run.txt."
+status = "old"
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Abeceda vynechání nejvzácnějších písmen. Jobs as sieve_pool_l2xd2_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --alphabet drop. Check: data/sieve_alphabet_check_run.txt."
 remotefox = "Postavit osu „abeceda zmenšená na počet buněk“ (RemoteFox 24. 10. 2026, schválil osu): klíč s 19 písmeny na kole s méně buňkami vyřadí řadu sedmnácti a vstupy podle znaku z předpokladu, ne z rukopisu; historicky Alberti 20 písmen (I=J, U=V, bez H K Y W)."
 agent = "Konkrétní sloučení doplnil agent (24. 10.), je to osa, ne pevná volba: abeceda se zmenší přesně na počet buněk vstupu; merge = pořadí h pryč (Alberti nemá H), q>c, g>c, f>p (jedno místo řady), b>p, d>t, m>n, l>r, o>u; drop = písmena jazyka za n nejčastějšími z textu vypadnou; výchozí skládání FOLD (k>c, x z>s, y j>i, v w>u, 19 písmen) je taky agentovo; jen vstupy pod 19 buněk, jádra se vstupem s >= 19 buňkami nechá úloha jako zástupce na."
 
