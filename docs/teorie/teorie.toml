@@ -18,7 +18,7 @@ poznamka = "Stránka chce stav „zkoušeno zčásti“; rejstřík tu hodnotu n
 
 [[teorie]]
 id = "e_znacka_stavu"
-text = "`e`-materiál (`e`, `ee` = `ch`, lavice) není materiál kola, je to značka stavu psaná rukou podle nastavení stránky; rám z kola + jádro „znak plus značky stavu“."
+text = "Počet `e` (`e`, `ee` = `ch`, lavice) nese nastavení kola pro stránku: `e` jde z kola (řada místo 16, prstenec 4) přes algoritmus, ne z kusů položek. (Původní tvar „značka psaná rukou mimo kolo“ vyřazen axiomem RemoteFoxe.)"
 kdo = "oba"
 stav = "zkouseno_blbe"
 verdikt = "nerozhodnuto: počet e se mění se stránkou všude ve slově (I219), ale totéž dá e z kola (řada, prstenec 4) přes algoritmus a slovo otevřeného textu při kole nastaveném po stránce (RemoteFox 26. 10.); rozhodne čtení zpět"
@@ -26,7 +26,7 @@ fakta = "I202, I215, I218, I219"
 osa = "D, E, G"
 remotefox = "26. 10.: „ch je divné. je tam relativně často, ale na kole skoro není … chtělo by to vysvětlit, kde se v ciphertextu bere ch, když na kole je ho málo.“ Jeho I202: stránka nastavuje počet e u vysokého znaku. K I219: „stránka nic nenastavuje. kolo je možná nějak specificky nastaveno na stránku“; „kdyby ho psal z kola 2/4, tak závisí na použitém algoritmu a slově cleartextu“."
 agent = "Fable 26. 10.: tvar hypotézy (e jako značka stavu, ne materiál kola). Kolo: ch v 6 položkách, ee v 8, sh samostatně 2× (prstenec 1 55° nad řadovým d, prstenec 3 199° nad 171); text: ch ve 29 % slov. Test e_state_mark: počet e proti stránce pro všechna slova, ne jen u vysokého znaku."
-poznamka = "Předpověď hypotézy: po stránkách všude, bez vazby na sousedy; předpověď „materiál“: jen u vysokého znaku (kde to I202 našla)."
+poznamka = "Předpověď hypotézy: po stránkách všude, bez vazby na sousedy; předpověď „materiál“: jen u vysokého znaku (kde to I202 našla). Tvar „e psané rukou mimo kusy“ vyřazen axiomem RemoteFoxe 26. 10.: „písař rozhodně random nepřidává nic. ani i, ani e … rozhodně ne v ciphertextu.“ Zbývá e z kola (řada, prstenec 4) přes algoritmus, kolo nastavené po stránce."
 
 [[teorie]]
 id = "i_pocet_stav"
@@ -38,7 +38,7 @@ fakta = "I220"
 osa = "D, E, G"
 remotefox = "26. 10.: „u iin pozor, máme lehké podezření, že tohle je něco divného; ain se hrozně často píše dohromady, počet i může značit něco, skoky nebo něco takového; vezme se to z aiin, ze kterého utrhneš půlku.“ Předpověď: po stránkách."
 agent = "Fable: druhá osa k e_znacka_stavu; stroj I202 pro i (I(počet i; stránka | slovo bez počtu i), nula permutace uvnitř slova, plant 0,2 / 0,4, sousedé). Předpověď Fable: nevím, pro i nikdo neměřil."
-poznamka = "Test za e_state_mark, týmž strojem."
+poznamka = "Test za e_state_mark, týmž strojem. Axiom 26. 10.: písař nic nepřidává; počet i jde z kola (rodina a na prstenci 4 jen s i) přes algoritmus, kolo nastavené po stránce."
 
 [[teorie]]
 id = "lavice_prechod"
