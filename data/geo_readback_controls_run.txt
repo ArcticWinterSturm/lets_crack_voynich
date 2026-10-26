@@ -1,0 +1,197 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: geo_readback
+registered 2026-10-26T15:30:45Z before any measurement; rule sha256 cde0aa112d5e20dc586866b9a750233eee0b23e2ef95b186002b3c3e919ae44c
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "50853295c624015b2340f4ee575b5ecec8be29ab9e37050e302a29aa502eeb34",
+ "name": "geo_readback",
+ "plant": null,
+ "rule": {
+  "changes": "probes before this run, on the true machine's batch only (48 keys), the letter unit with half after,\n  plants in the manuscript's shape (6.2 units a word): F 0.1: its own key first with a step per letter\n  (one place: margin 3.7 bits; running key: 1.5; autokey by the letter: 0.6) and with no step (5.1),\n  third with one quarter; F 0.5: first with no step, 2nd / 3rd with quarter / autokey, 17th and 36th\n  with one place / running key. Glyph pieces read back at chance even clean (2.5 letters an output at one\n  position, ~3x more within the tolerance). Plants were 36.6 units a word before the manuscript's shape.\nchange after a look (smoke test, plant2, real wheel + 2 dealt wheels): the statistic is the excess in bits\n  over the mean of the draws, not z (the plant's machine was 1898th by z, 3rd by excess); the plant check\n  is: the best machine has the plant's key AND the plant's machine is within 1 bit of the best (machines\n  that read one-letter words alike score alike); true gap = best excess - the plant machine's excess.\nchange after a look (Fable, the smoke test's true gap 16.9 bits): a plant passes when the best machine is its\n  machine in everything but the unit (key, step, shape, piece), its machine is first among the machines of\n  its unit, and it reads back at least 0.15; true gap printed beside, without a threshold.",
+  "checks": [
+   {
+    "candidates": [
+     "plant",
+     "plant2"
+    ],
+    "condition": "excess > 0",
+    "name": "plants above the dealt wheels",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plant",
+     "plant2"
+    ],
+    "condition": "same but unit >= 1",
+    "name": "plant's best machine is its machine but the unit",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plant",
+     "plant2"
+    ],
+    "condition": "first in unit >= 1",
+    "name": "plant's machine first in its unit",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plant",
+     "plant2"
+    ],
+    "condition": "read back >= 0.15",
+    "name": "plants read back above chance",
+    "summary": "every"
+   },
+   {
+    "candidates": "timm",
+    "condition": "excess <= 0",
+    "name": "timm not found",
+    "summary": "every"
+   }
+  ],
+  "holds": "excess > 0",
+  "power": null,
+  "prediction": "plant (letter unit, no step, the manuscript's shape) and plant2 (verbose, autokey), F 0.1, 4 % slips: their\n  key first by the excess over 10 dealt wheels, G above them, read back 0.2-0.5 of the letters (the machines are\n  lossy: one output stands for 1.1-2.6 letters at one beak position, more within the tolerance);\nplantF5 (as plant, F 0.5, read with F 0.1; no check, where resolution ends): its machine not first;\ntimm: G inside the nulls of at least one family;\nthe letter unit with a step per letter at F 0.1: one place and the running key resolvable; the autokey by\n  the letter on the edge (margin 0.6 bits among 48 keys): 'undecided', not 'no'; a quarter third; at F 0.5\n  below resolution (17th / 36th for one place / running key): nothing above the nulls says nothing there;\nthe unit, letter against letter -> word, is not decided by the likelihood (nested models: the piece per letter\n  holds the word per letter, the freer one always scores higher on a text of the nested one); G against the\n  nulls stays over all machines, the best machine is reported without its unit, the unit as 'undecided';\nf66r: A23 (26 Oct): in the book the sign before a line pulls only the 2nd word (weakly the 3rd), so a\n  setting for the whole line has no support in the book; on f66r it is open (below the measure). Fable\n  13:02: the signs null will not tell f66r apart (few values, the column repeats): a limit of the page.\n  Fable on combinations: no step gives a word link like the manuscript only with tens of outputs a letter.\n  A23 (corrected): under the page x seam null only the first unit of the 2nd word is pulled (+3.2 sd); a\n  deterministic step keeps the sign's setting flat over the line, only a step driven by the text blurs it\n  after 2-3 words (RemoteFox: 'then something turns it, or you go on by some rules'); low weight, listed.\n  Below half of the words read: 'undecided', not 'no'. Mine: f66r inside the nulls.",
+  "show": [
+   "G",
+   "excess",
+   "rank",
+   "same but unit",
+   "first in unit",
+   "true gap",
+   "read back",
+   "read"
+  ]
+ },
+ "script": "geo_readback.py",
+ "script sha256": "b21ed487e6267ce2e5c5bb7a2ac4bc40068553fd00293802edd69fa001a6b1da",
+ "seed": 2610
+}
+END REGISTRATION
+prediction (written before the run):
+  plant (letter unit, no step, the manuscript's shape) and plant2 (verbose, autokey), F 0.1, 4 % slips: their
+    key first by the excess over 10 dealt wheels, G above them, read back 0.2-0.5 of the letters (the machines are
+    lossy: one output stands for 1.1-2.6 letters at one beak position, more within the tolerance);
+  plantF5 (as plant, F 0.5, read with F 0.1; no check, where resolution ends): its machine not first;
+  timm: G inside the nulls of at least one family;
+  the letter unit with a step per letter at F 0.1: one place and the running key resolvable; the autokey by
+    the letter on the edge (margin 0.6 bits among 48 keys): 'undecided', not 'no'; a quarter third; at F 0.5
+    below resolution (17th / 36th for one place / running key): nothing above the nulls says nothing there;
+  the unit, letter against letter -> word, is not decided by the likelihood (nested models: the piece per letter
+    holds the word per letter, the freer one always scores higher on a text of the nested one); G against the
+    nulls stays over all machines, the best machine is reported without its unit, the unit as 'undecided';
+  f66r: A23 (26 Oct): in the book the sign before a line pulls only the 2nd word (weakly the 3rd), so a
+    setting for the whole line has no support in the book; on f66r it is open (below the measure). Fable
+    13:02: the signs null will not tell f66r apart (few values, the column repeats): a limit of the page.
+    Fable on combinations: no step gives a word link like the manuscript only with tens of outputs a letter.
+    A23 (corrected): under the page x seam null only the first unit of the 2nd word is pulled (+3.2 sd); a
+    deterministic step keeps the sign's setting flat over the line, only a step driven by the text blurs it
+    after 2-3 words (RemoteFox: 'then something turns it, or you go on by some rules'); low weight, listed.
+    Below half of the words read: 'undecided', not 'no'. Mine: f66r inside the nulls.
+changes of the tool after an earlier look (known before this run):
+  probes before this run, on the true machine's batch only (48 keys), the letter unit with half after,
+    plants in the manuscript's shape (6.2 units a word): F 0.1: its own key first with a step per letter
+    (one place: margin 3.7 bits; running key: 1.5; autokey by the letter: 0.6) and with no step (5.1),
+    third with one quarter; F 0.5: first with no step, 2nd / 3rd with quarter / autokey, 17th and 36th
+    with one place / running key. Glyph pieces read back at chance even clean (2.5 letters an output at one
+    position, ~3x more within the tolerance). Plants were 36.6 units a word before the manuscript's shape.
+  change after a look (smoke test, plant2, real wheel + 2 dealt wheels): the statistic is the excess in bits
+    over the mean of the draws, not z (the plant's machine was 1898th by z, 3rd by excess); the plant check
+    is: the best machine has the plant's key AND the plant's machine is within 1 bit of the best (machines
+    that read one-letter words alike score alike); true gap = best excess - the plant machine's excess.
+  change after a look (Fable, the smoke test's true gap 16.9 bits): a plant passes when the best machine is its
+    machine in everything but the unit (key, step, shape, piece), its machine is first among the machines of
+    its unit, and it reads back at least 0.15; true gap printed beside, without a threshold.
+
+plant: G wheel 3193.173, null G max wheel 1338.406, G 3193.173, excess 1854.767, rank 1, best letter thread after step none | line place lone next 12|34 cw, read 0.986, key first 1, true rank 1, true raw rank 868, true read 0.986, read back 0.431, seconds 410.800, same but unit 1, first in unit 1, true gap 0.000
+  excess over the mean of the draws, bits:
+     wheel  read   log2 LR  machine
+    3193.2  0.99    3222.5  letter thread after step none | line place lone reset 12|34 cw
+    3193.2  0.99    3222.5  letter thread after step none | line place lone reset 1|2|34 cw
+    3193.2  0.99    3222.5  letter thread after step none | line place lone next 12|34 cw  <- true
+    3193.2  0.99    3222.5  letter thread after step none | line place lone next 1|2|34 cw
+    3157.8  0.99    3184.7  letter thread after step cipherclass (agent) | line place lone next 12|34 cw
+    3157.8  0.99    3184.7  letter thread after step cipherclass (agent) | line place lone reset 12|34 cw
+    3156.8  0.99    3186.9  letter thread after step cipherclass (agent) | line place lone next 1|2|34 cw
+    3156.8  0.99    3186.9  letter thread after step cipherclass (agent) | line place lone reset 1|2|34 cw
+    3149.2  0.99    3192.6  letter thread after step quarter | line place lone next 1|2|34 cw
+    3149.2  0.99    3192.6  letter thread after step quarter | line place lone reset 1|2|34 cw
+  best reads: u ma us tum a t m iste ma l tue raf e re cu s mcumn umecuen on et t ho e umeg ilo so egi cu on tec eth eton cumcu ium e c c erein an tedia
+  languages (gain of the best language over Latin, best of 10 machines): real tagalog +32.2 bits on letter ruler glyph step wordlast (agent) | line ring4 lone next 12|34 ccw
+    wheel: real above 2 of 10 draws; their largest gain +177.0 (pali)
+
+plantF5: G wheel 3009.185, null G max wheel 1960.408, G 3009.185, excess 1048.777, rank 1, best letter thread glyph step none | block order lone reset 1|2|34 ccw, read 1.000, key first 0, true rank 437, true raw rank 2107, true read 0.916, read back 0.167, seconds 1865.600, same but unit 0, first in unit 0, true gap 893.254
+  excess over the mean of the draws, bits:
+     wheel  read   log2 LR  machine
+    3009.2  1.00    4705.5  letter thread glyph step none | block order lone reset 1|2|34 ccw
+    2971.4  1.00    4722.9  letter thread glyph step none | line ring4 lone reset 1|2|34 cw
+    2971.4  1.00    4722.9  letter thread glyph step none | line ring4 lone next 1|2|34 cw
+    2971.4  1.00    4722.9  letter thread glyph step none | line ring4 lone reset 12|34 cw
+    2971.4  1.00    4722.9  letter thread glyph step none | line ring4 lone next 12|34 cw
+    2940.2  1.00    4654.9  letter thread glyph step none | block order lone next 1|2|34 ccw
+    2912.6  1.00    4662.7  letter thread glyph step none | block ring4 lone next 1|2|34 cw
+    2912.6  1.00    4662.7  letter thread glyph step none | block ring4 lone reset 1|2|34 cw
+    2912.6  1.00    4662.7  letter thread glyph step none | block ring4 lone reset 12|34 cw
+    2912.6  1.00    4662.7  letter thread glyph step none | block ring4 lone next 12|34 cw
+    2115.9  0.92    1538.9  letter thread after step none | line place lone next 12|34 cw  <- true
+  best reads: id tumfescumite dererintid iameridinisi cistedite idin tatetuetuit metetumfistete cumatu ime ester indiuitisi cist umi erice nteren onenedicum eretumadidera ticurendintetibuinterer aramatalatatu itontiantru efininte sfangicuiscu uibussentem orintueroratisc ederino tiniter sisc usisteraterbier umafecontussisis erindet cuacuere ntinisum tendestint cust micustist intintef tatumetust cusist alillin
+  languages (gain of the best language over Latin, best of 10 machines): real hawaiian +83.4 bits on letter ruler glyph step wordlast (agent) | line order lone next 12|34 ccw
+    wheel: real above 2 of 10 draws; their largest gain +546.4 (sanskrit)
+
+plant2: G wheel 2344.008, null G max wheel 949.259, G 2344.008, excess 1394.749, rank 1, best verbose thread after step letter (agent) | line ring4 lone reset 1|2|34 ccw, read 0.993, key first 1, true rank 1, true raw rank 1423, true read 0.993, read back 0.359, seconds 376.000, same but unit 1, first in unit 1, true gap 0.000
+  excess over the mean of the draws, bits:
+     wheel  read   log2 LR  machine
+    2344.0  0.99    2099.1  verbose thread after step letter (agent) | line ring4 lone reset 1|2|34 ccw  <- true
+    2340.0  0.99    2095.8  verbose thread after step letter (agent) | line ring4 lone next 1|2|34 ccw
+    2314.3  0.99    2234.3  letter thread after step letter (agent) | line ring4 lone reset 1|2|34 ccw
+    2312.6  0.99    2232.8  letter thread after step letter (agent) | line ring4 lone next 1|2|34 ccw
+    2295.9  0.99    2067.0  verbose thread after step letter (agent) | line order lone reset 1|2|34 ccw
+    2295.6  0.99    2178.8  letter thread after step quarter | line order lone next 12|34 cw
+    2295.0  0.99    2067.9  verbose thread after step letter (agent) | line order lone next 1|2|34 ccw
+    2291.4  0.99    2200.2  letter thread after step wordlast (agent) | line place lone reset 12|34 cw
+    2291.4  0.99    2200.2  letter thread after step wordlast (agent) | line place lone next 12|34 cw
+    2290.7  0.99    2188.9  letter thread after step running | block order lone next 12|34 ccw
+  best reads: r e l c e e e r a u i i s s e n a m t u e u a m e r e i t s i n i f e d u e d u
+  languages (gain of the best language over Latin, best of 10 machines): real pali +20.0 bits on letter ruler glyph step wordlast (agent) | line order lone next 12|34 ccw
+    wheel: real above 3 of 10 draws; their largest gain +83.8 (hungarian)
+
+timm: G wheel 1446.491, null G max wheel 1308.325, G 1446.491, excess 138.166, rank 1, best letter thread glyph step none | block place lone next 12|34 cw, read 0.906, seconds 325.500
+  excess over the mean of the draws, bits:
+     wheel  read   log2 LR  machine
+    1446.5  0.91    2509.2  letter thread glyph step none | block place lone next 12|34 cw
+    1446.5  0.91    2509.2  letter thread glyph step none | block place lone next 1|2|34 cw
+    1439.8  0.91    2506.8  letter thread glyph step none | block place lone reset 1|2|34 cw
+    1439.8  0.91    2506.8  letter thread glyph step none | block place lone reset 12|34 cw
+    1439.2  0.91    2493.0  letter thread glyph step cipherclass (agent) | block order lone next 12|34 ccw
+    1429.3  0.91    2463.7  letter thread glyph step none | line ring4 lone next 12|34 cw
+    1429.3  0.91    2463.7  letter thread glyph step none | line ring4 lone next 1|2|34 cw
+    1429.3  0.91    2467.3  letter thread glyph step none | line ring4 lone reset 1|2|34 cw
+    1429.3  0.91    2467.3  letter thread glyph step none | line ring4 lone reset 12|34 cw
+    1423.7  0.91    2446.8  letter thread glyph step cipherclass (agent) | line ring4 lone reset 1|2|34 cw
+  best reads: nt cuec umfe ? mende refe uende ? mafle ralle mende rafe ? tafle nt te ? cumcu mde rafle cuole refl iafle mene uene rec uende cumcu me rafl erende mfec uafle ende mcuole ende ende tum acu cu
+  languages (gain of the best language over Latin, best of 10 machines): real maltese +96.1 bits on letter ruler glyph step none | block place lone next 1|2|34 ccw
+    wheel: real above 4 of 10 draws; their largest gain +285.5 (pali)
+
+==============================================================================================================
+CONTROL TABLE (geo_readback): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          G                     excess                       rank              same but unit              first in unit                   true gap                  read back                       read
+  plant                            1                       3193                       1855                      1.000                      1.000                      1.000                     0.0000                     0.4313                     0.9861
+  plantF5                          1                       3009                       1049                      1.000                     0.0000                     0.0000                        893                     0.1673                      1.000
+  plant2                           1                       2344                       1395                      1.000                      1.000                      1.000                     0.0000                     0.3589                     0.9930
+  timm                             1                       1446                        138                      1.000                          -                          -                          -                          -                     0.9059
+
+CHECKS (fixed in the registration)
+  plants above the dealt wheels excess > 0 over plant, plant2 (every): worst +1395 of 2  -> pass
+  plant's best machine is its machine but the unit same but unit >= 1 over plant, plant2 (every): worst +1 of 2  -> pass
+  plant's machine first in its unit first in unit >= 1 over plant, plant2 (every): worst +1 of 2  -> pass
+  plants read back above chance read back >= 0.15 over plant, plant2 (every): worst +0.3589 of 2  -> pass
+  timm not found excess <= 0 over timm (every): worst +138.2 of 1  -> FAIL
+
+VERDICT (rule: excess > 0 per unit)
+  VERDICT: control failed (checks failed: timm not found; the units' words are not a verdict)
+  rule sha256 cde0aa112d5e20dc586866b9a750233eee0b23e2ef95b186002b3c3e919ae44c, registered 2026-10-26T15:30:45Z; 4 rows, 34 s
