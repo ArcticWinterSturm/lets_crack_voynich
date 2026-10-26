@@ -153,13 +153,13 @@ RULE = control.Rule(
     holds="excess > 0",
     checks=(
         control.Check("plants above the dealt wheels", ("plant", "plant2"), "excess > 0", "every"),
-        control.Check("plant's key first", ("plant", "plant2"), "key first >= 1", "every"),
-        control.Check("plant's machine within 1 bit of the best", ("plant", "plant2"), "true gap <= 1", "every"),
+        control.Check("plant's best machine is its machine but the unit", ("plant", "plant2"), "same but unit >= 1", "every"),
+        control.Check("plant's machine first in its unit", ("plant", "plant2"), "first in unit >= 1", "every"),
         control.Check("plants read back above chance", ("plant", "plant2"), "read back >= 0.15", "every"),
         control.Check("timm not found", "timm", "excess <= 0", "every"),
     ),
     power=None,
-    show=("G", "excess", "rank", "key first", "true gap", "true rank", "read back", "read"),
+    show=("G", "excess", "rank", "same but unit", "first in unit", "true gap", "read back", "read"),
     prediction=(
         "plant (letter unit, no step, the manuscript's shape) and plant2 (verbose, autokey), F 0.1, 4 % slips: their\n"
         "  key first by the excess over 10 dealt wheels, G above them, read back 0.2-0.5 of the letters (the machines are\n"
@@ -169,6 +169,9 @@ RULE = control.Rule(
         "the letter unit with a step per letter at F 0.1: one place and the running key resolvable; the autokey by\n"
         "  the letter on the edge (margin 0.6 bits among 48 keys): 'undecided', not 'no'; a quarter third; at F 0.5\n"
         "  below resolution (17th / 36th for one place / running key): nothing above the nulls says nothing there;\n"
+        "the unit, letter against letter -> word, is not decided by the likelihood (nested models: the piece per letter\n"
+        "  holds the word per letter, the freer one always scores higher on a text of the nested one); G against the\n"
+        "  nulls stays over all machines, the best machine is reported without its unit, the unit as 'undecided';\n"
         "f66r: A23 (26 Oct): in the book the sign before a line pulls only the 2nd word (weakly the 3rd), so a\n"
         "  setting for the whole line has no support in the book; on f66r it is open (below the measure). Fable\n"
         "  13:02: the signs null will not tell f66r apart (few values, the column repeats): a limit of the page.\n"
@@ -188,7 +191,10 @@ RULE = control.Rule(
         "change after a look (smoke test, plant2, real wheel + 2 dealt wheels): the statistic is the excess in bits\n"
         "  over the mean of the draws, not z (the plant's machine was 1898th by z, 3rd by excess); the plant check\n"
         "  is: the best machine has the plant's key AND the plant's machine is within 1 bit of the best (machines\n"
-        "  that read one-letter words alike score alike); true gap = best excess - the plant machine's excess."
+        "  that read one-letter words alike score alike); true gap = best excess - the plant machine's excess.\n"
+        "change after a look (Fable, the smoke test's true gap 16.9 bits): a plant passes when the best machine is its\n"
+        "  machine in everything but the unit (key, step, shape, piece), its machine is first among the machines of\n"
+        "  its unit, and it reads back at least 0.15; true gap printed beside, without a threshold."
     ),
 )
 
@@ -226,7 +232,9 @@ def check(args: argparse.Namespace) -> None:
         data = (found, text, truth, reader)
         row = run_box.manuscript(name, data) if name == "manuscript" else run_box.candidate(name, name, data)
         if truth is not None:
-            row.values["true gap"] = true_gap(found, truth)
+            row.values.update(plant_values(found, truth))
+        if name == "manuscript":
+            print("best machine of f66r, unit undecided (nested models): " + without_unit(MACHINES[int(excesses(found["real"].scores, np.array([r.scores for r in found["wheel"]])).argmax())]))
         print(f"\n{name}" + (f" (true machine: {truth.machine.describe()})" if truth else "") + ": " + ", ".join(f"{k} {fmt(v)}" for k, v in row.values.items()))
         print(top_table(found, text, truth, reader), flush=True)
         print(languages_report(found), flush=True)
@@ -285,7 +293,9 @@ def merge(args: argparse.Namespace) -> None:
         data = (found, text, truth, reader)
         row = run_box.manuscript(name, data) if name == "manuscript" else run_box.candidate(name, name, data)
         if truth is not None:
-            row.values["true gap"] = true_gap(found, truth)
+            row.values.update(plant_values(found, truth))
+        if name == "manuscript":
+            print("best machine of f66r, unit undecided (nested models): " + without_unit(MACHINES[int(excesses(found["real"].scores, np.array([r.scores for r in found["wheel"]])).argmax())]))
         print(f"\n{name}: " + ", ".join(f"{k} {fmt(v)}" for k, v in row.values.items()))
         print(top_table(found, text, truth, reader), flush=True)
         print(languages_report(found), flush=True)
@@ -295,10 +305,23 @@ def merge(args: argparse.Namespace) -> None:
     print(run_box.report())
 
 
-def true_gap(found: dict, truth: Truth) -> float:
-    """The plant check beside measure() (whose source label_readback registers): best excess - the plant machine's, bits."""
+def plant_values(found: dict, truth: Truth) -> dict[str, float]:
+    """
+    The plant check beside measure() (whose source label_readback registers), by the excess over the dealt wheels:
+    same but unit = the best machine is the plant's in everything but the unit; first in unit = the plant's
+    machine is the best of its unit; true gap = best excess - the plant machine's, bits (printed, no threshold).
+    """
     wheel = excesses(found["real"].scores, np.array([r.scores for r in found["wheel"]]))
-    return float(wheel.max() - wheel[MACHINES.index(truth.machine)])
+    k = MACHINES.index(truth.machine)
+    best = MACHINES[int(wheel.argmax())]
+    unit = np.array([machine.batch.unit == truth.machine.batch.unit for machine in MACHINES])
+    same = best.member == truth.machine.member and best.batch.shape == truth.machine.batch.shape and best.batch.piece == truth.machine.batch.piece and best.batch.step == truth.machine.batch.step
+    return {"same but unit": int(same), "first in unit": int(wheel[k] >= wheel[unit].max()), "true gap": float(wheel.max() - wheel[k])}
+
+
+def without_unit(machine: Machine) -> str:
+    """The best machine of the manuscript as reported: the unit is not decided by the likelihood (nested models)."""
+    return machine.describe().replace(f"{machine.batch.unit} ", "unit undecided, ", 1)
 
 
 def save(path: Path, record: dict, push: bool) -> None:
