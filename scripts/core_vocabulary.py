@@ -141,6 +141,17 @@ Added after test runs of the tool that already showed the manuscript (not predic
   word of a line, the Latin bands with the plants' errors, the level M3, the clouds of plants after M2, the plants'
   last units mapped to the book's rows by rank and no start outside the rule share (both fixes of the check)."""
 
+TOOL_CHANGES = """\
+Changes of the tool after test runs had shown the manuscript (the verdict is weak because of them):
+  1. the seam test leaves out the first word of a line (y- and most of s- turned out to be the line start, not the seam);
+  2. the Latin bands also with the plants' local errors (the syllable plant fell on hapaxes the errors make, not on the merge);
+  3. the plants fixed: their last units take the book's rows of the seam table by rank of frequency (the seam was lost on units
+     the book never ends a word with), and no start outside the rule share in "rule phi".
+  Added beside, not changing a verdict: the level M3, the clouds of plants, the nearest period texts; after the review
+  (voynich-24): the distance to the plant clouds as the main measure (M1 main, M2 upper bound, M3 ceiling), the manuscript
+  against the W cloud per measure, the one-unit cores as a diagnostic of merging too much, the d start apart.
+  Every plant of this output ran with the final tool, in this one run."""
+
 Units = tuple[str, ...]
 
 
@@ -152,6 +163,7 @@ def main() -> None:
     print(__doc__.split("\n\n")[0].strip())
     print(f"\nreading: corpus remotefox (f49v, f66r from his readings of the scan, ZL elsewhere), stack {cu.STACK}, canon units, MDL reading per type; draws {args.draws}\n")
     print(PREDICTION)
+    print(TOOL_CHANGES)
 
     texts = manuscript_texts(rs_hook=False)
     seam = SeamTable.of(texts["hands 1-3"])
@@ -515,11 +527,41 @@ def place(values: dict[str, float], bands_of_size: dict, without: str | None = N
     return out
 
 
-def nearer_plant(placement: dict[str, Placement]) -> str:
-    """Which cloud of plants after M2 (W words, S syllables, rule modes) the text is nearer, by the median robust z."""
-    if "plant W, M2" not in placement or "plant S, M2" not in placement:
+def report_against_plants(rows: dict[str, dict[str, float]], bands_of_size: dict) -> None:
+    """
+    The main measure (review voynich-24, 26 Oct): the distance to the clouds of the plants (rule modes, all Latin
+    texts) at the same merge level, M1 the main level, M2 the upper bound, M3 the ceiling; the measures inside a
+    range only as a description; per measure the manuscript at M1 against the W and S clouds at M1; the share of
+    cores of one unit per level against the W cloud as the diagnostic of merging too much.
+    """
+    if "plant W, M1" not in bands_of_size or len(bands_of_size["plant W, M1"]) < 3:
+        return
+
+    roles = {"M0": "nothing merged", "M1": "MAIN", "M2": "upper bound", "M3": "ceiling"}
+    print("    MAIN MEASURE, distance to the clouds of the plants (median robust z over the 10 vocabulary measures; inside the range only as description):")
+    for level in LEVELS:
+        placement = place(rows[level], bands_of_size)
+        w, s = placement[f"plant W, {level}"], placement[f"plant S, {level}"]
+        print(f"      {level} ({roles[level]:14}): to W z {w.vocabulary_z:5.2f} ({w.vocabulary_inside}/10 inside), to S z {s.vocabulary_z:5.2f} ({s.vocabulary_inside}/10 inside) -> nearer {'W' if w.vocabulary_z < s.vocabulary_z else 'S'}")
+    print(f"    the manuscript at M1 against the clouds at M1 (min - max over the plants):  {'measure':16}{'M1':>10}{'W cloud':>22}{'S cloud':>22}  vs W")
+    for m in MEASURES:
+        w = [v[m] for _, v in bands_of_size["plant W, M1"]]
+        s = [v[m] for _, v in bands_of_size["plant S, M1"]]
+        x = rows["M1"][m]
+        side = "inside W" if min(w) <= x <= max(w) else ("below W" if x < min(w) else "above W")
+        print(f"      {'':72}{m:16}{fmt(x):>10}{fmt(min(w)) + ' - ' + fmt(max(w)):>22}{fmt(min(s)) + ' - ' + fmt(max(s)):>22}  {side}")
+    cells = []
+    for level in LEVELS:
+        w = [v["length 1"] for _, v in bands_of_size[f"plant W, {level}"]]
+        cells.append(f"{level} {rows[level]['length 1']:.3f} (W {min(w):.3f} - {max(w):.3f})")
+    print("    merging too much? share of cores of one unit, manuscript (W cloud): " + "  ".join(cells))
+
+
+def nearer_plant(placement: dict[str, Placement], level: str = "M2") -> str:
+    """Which cloud of plants at the level (W words, S syllables, rule modes) the text is nearer, by the median robust z."""
+    if f"plant W, {level}" not in placement or f"plant S, {level}" not in placement:
         return "no plant bands at this size"
-    w, s = placement["plant W, M2"], placement["plant S, M2"]
+    w, s = placement[f"plant W, {level}"], placement[f"plant S, {level}"]
     return f"nearer plant {'W' if w.vocabulary_z < s.vocabulary_z else 'S'} (W {w.vocabulary_inside}/10 z {w.vocabulary_z:.2f}, S {s.vocabulary_inside}/10 z {s.vocabulary_z:.2f})"
 
 
@@ -683,7 +725,7 @@ def run_checks(bands: dict, seam: SeamTable, texts: dict[str, Lines], rng: rando
     print(f"  the manuscript's start seam (I(last unit before; start) minus the in-line null): hand 2 {bits:.3f} bits (z {z:+.1f}), five pages {bits_five:.3f} (z {z_five:+.1f})")
     shape = texts["hand 2"]
     summary: dict[tuple, list] = {}
-    plant_bands: dict[str, dict[str, list]] = {size: {"plant W, M2": [], "plant S, M2": []} for size in SIZES}
+    plant_bands: dict[str, dict[str, list]] = {size: {f"plant {kind}, {level}": [] for kind in "WS" for level in LEVELS} for size in SIZES}
     print(f"\n  each plant: up to {SIZES['hand']} tokens of the source on the lines of {shape.name}; the merge derived on the whole plant; five = its first {SIZES['five']} tokens, hand = its first {SIZES['hand']}")
     print(f"  verdicts against the Latin bands with errors, leaving the plant's own source text out (W words, S syllables, nw / ns neither, nearer words / syllables)")
     print(f"    {'text':44}{'plant':6}{'mode':10}{'size':6}{'seam bits':>11}{'merged':>14}{'null':>7}{'types src/' + '/'.join(LEVELS):>27}{'purity M2':>11}{'compl M2':>10}   verdict " + " / ".join(LEVELS))
@@ -712,10 +754,10 @@ def run_checks(bands: dict, seam: SeamTable, texts: dict[str, Lines], rng: rando
                         placement = place(values, bands[size], without=path.stem)
                         verdicts.append(verdict(placement, errors=True))
                         types.append(int(values["types"]))
+                        if mode != "table":
+                            plant_bands[size][f"plant {kind}, {level}"].append((f"{path.stem} {mode}", values))
                         if level == "M2":
                             outside = placement[f"latin {target}, errors"].outside
-                            if mode != "table":
-                                plant_bands[size][f"plant {kind}, M2"].append((f"{path.stem} {mode}", values))
                     purity, completeness = agreement(merge(text, found.passed, "M2")[0].tokens()[:n], truth[:n])
                     sources_types = len(set(source[:n]))
                     summary.setdefault((size, kind, mode), []).append((verdicts, bool(found.passed), bool(null.passed), [t / sources_types for t in types], purity, target, outside))
@@ -792,7 +834,9 @@ def run_manuscript(texts: dict[str, Lines], bands: dict, rng: random.Random, dra
         print(f"    real lines: repeat in the line " + "  ".join(f"{level} {repeat_in_real_lines(merge(text, starts, level)[0]):.3f}" for level in LEVELS))
         for level, values in rows.items():
             placement = place(values, bands[size])
-            print(f"    {level:18} " + "  ".join(f"{g}: {p.vocabulary_inside}/10 z {p.vocabulary_z:.2f} (spelling {p.spelling_inside}/5 z {p.spelling_z:.2f})" for g, p in placement.items()) + f"  -> {verdict(placement)};  against the bands with errors: {verdict(placement, errors=True)};  {nearer_plant(placement)}")
+            shown = {g: p for g, p in placement.items() if not g.startswith("plant ")}
+            print(f"    {level:18} " + "  ".join(f"{g}: {p.vocabulary_inside}/10 z {p.vocabulary_z:.2f} (spelling {p.spelling_inside}/5 z {p.spelling_z:.2f})" for g, p in shown.items()) + f"  -> {verdict(placement)};  against the bands with errors: {verdict(placement, errors=True)};  {nearer_plant(placement, level.split()[0])}")
+        report_against_plants(rows, bands[size])
         for level in ("M0", "M2"):
             print(f"    where {level} lies: " + "  ".join(f"{m} {position([v[m] for _, v in bands[size]['latin words']], [v[m] for _, v in bands[size]['latin syllables']], rows[level][m])}" for m in MEASURES))
         if full:
@@ -876,13 +920,25 @@ def show_groups(text: Lines, starts: tuple[Units, ...]) -> None:
     sized = sorted(((sum(c.values()), core) for core, c in m2.items() if len(c) > 1), reverse=True)
     types = {level: len(merge(text, starts, level)[1]) for level in LEVELS}
     merged_by = Counter()
+    by_d = Counter()
+    rest_of_d = Counter()
     for core, words in m2.items():
         for w, c in words.items():
-            if w != core:
-                bench = w[0] == "d" and core[:2] == ("e", "e")
-                merged_by["d + bench (sh read d e e)" if bench else cu.show(w[: len(w) - len(core)])] += c
+            if w == core:
+                continue
+
+            bench = w[0] == "d" and core[:2] == ("e", "e")
+            merged_by["d + bench (sh read d e e)" if bench else cu.show(w[: len(w) - len(core)])] += c
+            if w[: len(w) - len(core)] == ("d",):
+                kind = "sh/ch (core e e...)" if bench else "a family (core starts with one)" if cu.canon.A_FAMILY.fullmatch(core[0]) else "rest"
+                by_d[kind] += c
+                if kind == "rest":
+                    rest_of_d[w] += c
     print(f"\n  == {text.name}: types M0 {types['M0']}, M1 {types['M1']}, M2 {types['M2']}, M3 {types['M3']}; groups of 2+ words at M2: {len(sized)}")
     print(f"    tokens merged at M2 by start: " + ", ".join(f"{k} {c}" for k, c in merged_by.most_common()))
+    total_d = sum(by_d.values())
+    if total_d:
+        print(f"    the d start apart ({total_d} tokens): " + ", ".join(f"{k} {c} ({c / total_d:.0%})" for k, c in by_d.most_common()) + ";  commonest of the rest: " + "  ".join(f"{cu.show(w)} {c}" for w, c in rest_of_d.most_common(8)))
     for _, core in sized[:14]:
         kept = m1.get(core, Counter())
         left = "  ".join(f"{cu.show(w)} {c}" for w, c in kept.most_common(6))
