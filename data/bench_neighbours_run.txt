@@ -1,6 +1,6 @@
 box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
 CONTROL box.control 0.1: bench_neighbours
-registered 2026-10-26T13:44:48Z before any measurement; rule sha256 aab2b308ae8ffeca775b09132d0a329b706268eb4f1f5f3ed8e8b49e10a420cb
+registered 2026-10-26T14:49:34Z before any measurement; rule sha256 19f48becc1f7977c1018394cbd85ab2e53c3e1fa039ebf3a5ea4745515f97c50
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -9,7 +9,7 @@ BEGIN REGISTRATION
  "name": "bench_neighbours",
  "plant": null,
  "rule": {
-  "changes": "none",
+  "changes": "The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /\n          0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.\n          Re-registered with the canon's reading after that look; the plants and nulls unchanged.",
   "checks": [
    {
     "candidates": "plant 0.2",
@@ -32,7 +32,7 @@ BEGIN REGISTRATION
    "sd": "null sd",
    "share": 0.5
   },
-  "prediction": "from the probes of 26 Oct: pooled hands value 0.44, first strongly positive,\n          step4 nothing, plume 0.77 after sh against 0.16 / 0.08 / 0.58 after plain s / r / d): every hand value\n          >= 0.3 and z >= 3; first z >= 3; step4 z under 3 (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3;\n          plant 0.2 z >= 3, random |z| < 2.",
+  "prediction": "from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched\n          sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against\n          21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3\n          (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.",
   "show": [
    "value",
    "z",
@@ -48,41 +48,43 @@ BEGIN REGISTRATION
   ]
  },
  "script": "bench_neighbours.py",
- "script sha256": "430b66b471aae1a7c3e3d9c69484205eac6f3bcadf88afbd1f312fe744dcd7bd",
+ "script sha256": "ef341881ed277c2848c16f164514211635e19dc540e2509178f40aff3d6da258",
  "seed": 26102026
 }
 END REGISTRATION
 prediction (written before the run):
-  from the probes of 26 Oct: pooled hands value 0.44, first strongly positive,
-            step4 nothing, plume 0.77 after sh against 0.16 / 0.08 / 0.58 after plain s / r / d): every hand value
-            >= 0.3 and z >= 3; first z >= 3; step4 z under 3 (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3;
-            plant 0.2 z >= 3, random |z| < 2.
+  from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched
+            sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against
+            21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3
+            (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.
 changes of the tool after an earlier look (known before this run):
-  none
+  The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /
+            0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.
+            Re-registered with the canon's reading after that look; the plants and nulls unchanged.
 tokens per hand: hand 1 10000, hand 2 10000, hand 3 10000; null draws 20; the written EVA words of box.sources (his reading where he read the page)
 
 ==============================================================================================================
 CONTROL TABLE (bench_neighbours): candidates as median [min max] over their texts; manuscript rows as measured
   row                          texts                      value                          z                      first                    first z                      step4                    step4 z                      plume                    plume z                    benched                    after y                    after e
-  plant 0.2                        3     0.4704 [0.2596 0.5401]     17.040 [13.749 20.903]     0.4814 [0.2529 0.5289]     16.310 [16.237 18.752]  -0.0032 [-0.0059 -0.0024]   -0.3126 [-0.7779 0.0078]     0.2989 [0.2458 0.3373]      10.550 [1.648 15.885]              485 [319 951]     0.2061 [0.1881 0.2845]     0.5938 [0.2850 0.7241]
-  plant 0.4                        3     0.5357 [0.4471 0.5413]     20.633 [16.484 40.577]     0.5028 [0.4882 0.5256]     23.783 [19.229 38.130]   -0.0168 [-0.0199 0.0008]    -0.9314 [-1.858 0.3652]     0.5427 [0.4834 0.6176]     30.783 [16.248 32.956]              485 [319 951]     0.2680 [0.1348 0.2850]     0.6227 [0.3523 0.7806]
-  random                           3  -0.0248 [-0.0474 -0.0170]     -1.083 [-1.281 -1.030]  -0.0239 [-0.0659 -0.0032]     -1.492 [-3.600 0.0894]  -0.0094 [-0.0136 -0.0075]    -1.029 [-1.114 -0.7284]   -0.0129 [-0.0249 0.0030]    -5.636 [-12.080 -3.707]              484 [319 936]     0.1095 [0.0721 0.1538]     0.3009 [0.1976 0.3574]
-  hand 1                           1                     0.4124                     22.223                     0.3759                     17.449                     0.0735                      4.235                     0.5756                     23.478                        951                     0.3260                     0.2334
-  hand 2                           1                     0.4839                     22.069                     0.3696                     20.209                     0.0149                     0.9654                     0.3033                     28.962                        485                     0.5856                     0.2619
-  hand 3                           1                     0.5333                     18.346                     0.4259                     16.043                     0.0499                      3.181                     0.3185                     23.838                        319                     0.5298                     0.3009
+  plant 0.2                        3     0.3904 [0.2074 0.4576]     14.815 [14.018 16.528]     0.2716 [0.0902 0.3162]      11.989 [4.640 13.116]    0.0004 [-0.0037 0.0095]    -0.2144 [-1.005 0.6246]     0.3204 [0.3107 0.3576]       9.218 [4.677 11.229]              485 [319 951]     0.1756 [0.1473 0.2103]     0.4990 [0.2313 0.5705]
+  plant 0.4                        3     0.3904 [0.2669 0.4576]     17.791 [15.775 19.501]     0.2944 [0.1259 0.3062]      10.348 [8.750 16.154]   -0.0020 [-0.0038 0.0019]   -0.3099 [-0.5088 0.3818]     0.6188 [0.4774 0.6324]     28.472 [22.658 30.855]              485 [319 951]     0.1945 [0.1317 0.2021]     0.5134 [0.2419 0.5831]
+  random                           3    0.0048 [-0.0508 0.0092]     0.3828 [-1.184 0.5594]    0.0271 [-0.0227 0.0326]      1.218 [-0.7261 1.580]    0.0024 [-0.0030 0.0083]    0.2291 [-0.2596 0.4664]     0.0257 [0.0045 0.0345]    -4.981 [-15.959 -4.681]              444 [319 926]     0.1081 [0.0752 0.1490]     0.3480 [0.2225 0.4099]
+  hand 1                           1                     0.0990                      5.760                     0.3759                     20.667                     0.0571                      3.976                     0.5907                     27.402                        951                     0.3260                     0.2334
+  hand 2                           1                     0.3448                     15.052                     0.3696                     16.020                     0.0160                     0.6985                     0.3782                     32.470                        485                     0.5856                     0.2619
+  hand 3                           1                     0.3746                     10.814                     0.4259                     15.723                     0.0394                      3.654                     0.3813                     17.867                        319                     0.5298                     0.3009
 
 CHECKS (fixed in the registration)
-  K1 plant   z >= 3 over plant 0.2 (every): worst +13.75 of 3  -> pass
-  K2 random  |z| < 2 over random (every): worst +1.281 of 3  -> pass
+  K1 plant   z >= 3 over plant 0.2 (every): worst +14.02 of 3  -> pass
+  K2 random  |z| < 2 over random (every): worst +1.184 of 3  -> pass
 
 POWER: the effect to see = 0.5 x the median excess of 'plant 0.2', at power 0.8, against each unit's null sd (null sd)
 
 VERDICT (rule: z >= 3 per unit)
-  hand 1               value +22.22  power 1.00, effect seen at power 0.07486 = 0.16 of the reference  -> holds (z >= 3)
-  hand 2               value +22.07  power 1.00, effect seen at power 0.08446 = 0.19 of the reference  -> holds (z >= 3)
-  hand 3               value +18.35  power 1.00, effect seen at power 0.1119 = 0.25 of the reference  -> holds (z >= 3)
+  hand 1               value +5.76  power 1.00, effect seen at power 0.0722 = 0.19 of the reference  -> holds (z >= 3)
+  hand 2               value +15.05  power 1.00, effect seen at power 0.08827 = 0.23 of the reference  -> holds (z >= 3)
+  hand 3               value +10.81  power 1.00, effect seen at power 0.1313 = 0.34 of the reference  -> holds (z >= 3)
   VERDICT: holds
-  rule sha256 aab2b308ae8ffeca775b09132d0a329b706268eb4f1f5f3ed8e8b49e10a420cb, registered 2026-10-26T13:44:48Z; 12 rows, 15 s
+  rule sha256 19f48becc1f7977c1018394cbd85ab2e53c3e1fa039ebf3a5ea4745515f97c50, registered 2026-10-26T14:49:34Z; 12 rows, 18 s
   hand 1: after a benched high sign the first sign is y in 33%, e in 23%; benched high signs 951
   hand 2: after a benched high sign the first sign is y in 59%, e in 26%; benched high signs 485
   hand 3: after a benched high sign the first sign is y in 53%, e in 30%; benched high signs 319

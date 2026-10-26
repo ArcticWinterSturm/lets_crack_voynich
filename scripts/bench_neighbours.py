@@ -4,8 +4,9 @@ on its own from ring 2/4 I put into a bench to stress it"): does a benched high 
 from a copied piece to single signs of the row, and is the plume bench (sh) the same device?
 
 Question  For every high sign (k t p f) of the paragraph text: benched (ckh cth cph cfh in EVA) or plain, and what
-          follows it in the word: only signs of the row (o l d r v x k m f p t s y e) or a piece (a-family, q, ch,
-          sh, n, i); and which row place the first sign after it has. The same for the plume: sh against plain
+          follows it in the word, read as the canon reads (ch = ee, sh and a benched sign = e + sign + e): only
+          signs of the row (o l d r v x k m f p t s y e) or a piece (the a-family, q, n, i); and which row place
+          the first sign after it has. The same for the plume: sh against plain
           s r d. The written EVA form is needed (the canon reads the bench as e + sign + e), so the data are the
           written words of box.sources, hand by hand, the first 10 000 tokens.
 Measure   value   = share of benched high signs followed only by row signs minus the same share of plain ones
@@ -20,10 +21,13 @@ Plant     The hand's own text with the benches taken off the high signs and put 
           benched minus plain = d (d 0.2 and 0.4, the counts kept); the plume likewise on s r d. Negative: the same
           number of benches put back at random (d 0). The rule: plant 0.2 found in every hand (z >= 3), the random
           one under (|z| < 2).
-Prediction (written before the run, from the probes of 26 Oct: pooled hands value 0.44, first strongly positive,
-          step4 nothing, plume 0.77 after sh against 0.16 / 0.08 / 0.58 after plain s / r / d): every hand value
-          >= 0.3 and z >= 3; first z >= 3; step4 z under 3 (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3;
-          plant 0.2 z >= 3, random |z| < 2.
+Prediction (written before the run, from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched
+          sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against
+          21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3
+          (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.
+Changes   The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /
+          0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.
+          Re-registered with the canon's reading after that look; the plants and nulls unchanged.
 Not here  Whether the bench marks the transition or records the position (T1b, the page conditional on what
           follows); the angles of the pieces around the bench (T2).
 
@@ -53,6 +57,7 @@ PLACE.update({"p": 9, "s": 12})
 HIGH = "ktpf"
 PLUME = "srd"
 GALLOWS = re.compile(r"c([ktpf])h|(?<!c)([ktpf])(?!h)")
+GALLOWS_BENCH = re.compile(r"c([ktpf])h")
 PLUMES = re.compile(r"sh|s(?!h)|r|d")
 RULE = control.Rule(
     holds="z >= 3",
@@ -62,8 +67,8 @@ RULE = control.Rule(
     ),
     power=control.Power(effect="excess", sd="null sd", reference="plant 0.2", share=0.5),
     show=("value", "z", "first", "first z", "step4", "step4 z", "plume", "plume z", "benched", "after y", "after e"),
-    prediction=__doc__.split("Prediction (written before the run, ")[1].split("\nNot here")[0],
-    changes="none",
+    prediction=__doc__.split("Prediction (written before the run, ")[1].split("\nChanges")[0],
+    changes=__doc__.split("Changes   ")[1].split("\nNot here")[0],
 )
 
 
@@ -102,7 +107,9 @@ class Occurrence:
 
     @property
     def row_only(self) -> bool:
-        return self.after != "" and all(c in ROW for c in self.after)
+        """Only row signs follow, read as the canon reads: ch = ee, sh and a benched sign = e + sign + e."""
+        rest = canon(self.after)
+        return rest != "" and all(c in ROW for c in rest)
 
     @property
     def at_edge(self) -> bool:
@@ -114,6 +121,11 @@ class Occurrence:
             return []
         places = [PLACE[self.sign]] + [PLACE[c] for c in self.after if c in PLACE]
         return [(b - a) % 17 for a, b in zip(places, places[1:])]
+
+
+def canon(text: str) -> str:
+    """EVA to the signs of the canon for the row test: a benched sign e + sign + e, ch = ee, sh = e s e."""
+    return GALLOWS_BENCH.sub(r"e\1e", text).replace("ch", "ee").replace("sh", "ese")
 
 
 def occurrences(words: list[str]) -> tuple[list[Occurrence], list[Occurrence]]:
