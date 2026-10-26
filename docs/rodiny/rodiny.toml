@@ -1575,3 +1575,14 @@ status = "reads"
 note = "Output is which axis values survive per hand (sieve_pool.py summary); a lower bound, 4 of 672 scribe settings a core. Runs only after the planted-machine check passed (data/sieve_pool_check_run.txt)."
 remotefox = "Nevybírat jednu hypotézu, otestovat všechny jako rodinu v poolu (22. 10.); buňka klíče je znak s víc položkami (20. 10.); střed má čtvrtiny, postavy ukazují a dívají se, nápisy spojují čtvrtiny (12. 10.); chyby jen lokální, kniha se musí dát přečíst (22. 10.); každá ruka mohla mít jiné nastavení i algoritmus (22. 10.)."
 agent = "Následník v grafu čtvrtin = buňka písmene mod počet následníků, start ve čtvrtině 1 (od 309°), zobáček = v prstence 4, výstup arc jako mód výstupu, chyby 4 % napůl špatný kus a chyba opisu, 4 nastavení písaře na jádro (dolní mez), práh čtení zpět TAU 0,10 při výhledu 2 jednotky (agent 22. 10.)."
+
+[[family]]
+id = "geo_readback"
+pattern = '^geo_readback_'
+title = "geo readback · f66r · wave 1"
+description = "geometric search with reading back on f66r: the key read off the column of signs (one global rule), a piece of ring 3 per letter (or a word per letter), the beak moving after every letter; real wheel and page against three nulls (signs dealt among blocks, items dealt within rings, lines dealt), maximum over 10368 machines (each one setting, the page's)"
+writeup = ""
+status = "reads"
+note = "scripts/geo_readback.py; plant (piece per letter) and plant2 (word per letter) with their own column, F 0.5, 4 % local errors; Timm as the negative. Not queued: waits for the control, Fable's check, the cost seen by the controller and the runner that carries box/."
+remotefox = "Kolo 12|34 / 1|2|34, zobáček 4 na řadu, vstup latinkou na řadě v pořadí abecedy, výstup znak (prstenec 4) + položka nebo kus prstence 3 nad ním (o + daiin), nit / pravítko / bez čáry, kus na písmeno a jak přepisuješ slovo, jdeš do dalších kvadrantů, krok o znak nebo o čtvrtinu, znaky před řádky f66r jako nastavení, f66r v jeho čtení a jeho párování (26. 10.)."
+agent = "Pravidlo znak → nastavení (místo / položka prstence 4 / pořadí), znak mimo pravidlo nechá stav, osamělé o {nic / reset}, tři nuly a F 0,5 v plantu (Fable 26. 10.); kroky řízené textem jako podmnožina (po písmenu o pořadí písmene; po slově o délku napsaného slova, o místo posledního otevřeného písmene, o místo poslední šifrové jednotky, o 1 při o l r k t); kopie místa ve 17 místech po směru od zobáčku, abeceda od místa 1, mez přesnosti ±1 místo, kus řezaný na nejbližší hranici glyfu, prstenec 3 pro výstup, čtení s F 0,5 a 4 % chyb, bigram latiny, slovo rukopisu v prvním kanonickém čtení (agent 26. 10.)."
