@@ -830,6 +830,8 @@ RemoteFox 26. 10.: „ch je divné. je tam relativně často, ale na kole skoro 
 
 **Výsledek `i` (rodina `a` výslovně rozložená na počet `i`): věcně po stránkách v rukou 2 a 3, formálně nerozhodnuto.** Mezislovní korelace stránky z 3,1 / 31,8 / 49,1 (kontrola prošla); hlavní míra z 1,8 / 11,8 / 12,8, ale kontrola na plantu 0,2 neprošla (0,4 ano), proto pod rozlišením. Normovaný efekt `i` v rukou 2 a 3 0,137 / 0,119, u `e` 0,036 / 0,051: počet `i` jde po stránkách relativně silněji než `e`. Vazba na sousedy ne. `ain` / `aiin` / `aiiin` 229 / 1 235 / 24, 594 / 915 / 45, 774 / 1 384 / 41.
 
+**Přeběh `i` (K1 na 0,4 po pohledu):** platí u rukou 2 a 3 (z 11,8 / 12,8), ruka 1 slabé (1,84). **Přepis čárek:** ZL proti jeho čtení f49v a f66r 2 rozdíly z 415 kusů (0,5 %), v rodině `a` 0 z 41; obě stránky ale jsou ruka 1 a 5. **Jedno nastavení, nebo dva knoflíky (I222):** korelace posunu `e` (mimo rodinu `a`) a posunu `i` po stránkách ruce 2+3 r +0,16 (z 1,38, síla 0,61); plant jednoho stavu 0,4 dává r 0,64 až 0,86. Plně sdílený stav tam není, částečné sdílení test nevyloučí. `scripts/e_i_one_knob.py`, `scripts/minim_agreement.py`.
+
 **Meze:** kolo nastavené pro stránku od posunu v pořadí psaní neodliší (otevřené od I202); u `i` může stránkový efekt dělat i počítání minim při přepisu ZL nebo kvalita skenu. Agentka viděla čísla ruky 3 při časové sondě před registrací (předpověď byla zapsaná dřív), plant řádku kalibrovaný na rozdaném textu; v hlavičce.
 
 **Soubory:** `scripts/e_state_mark.py`, `scripts/i_state_mark.py`, `data/e_state_mark_run.txt`, `data/i_state_mark_run.txt`.

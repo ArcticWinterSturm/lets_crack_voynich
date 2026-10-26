@@ -13,6 +13,7 @@ Stav k 26. 10. 2026, 08:44.
 
 ## 26. 10. 2026
 
+- 17:05 · **Počet `i` po stránkách platí u rukou 2 a 3 (I220), ZL čárky počítá spolehlivě; `e` a `i` nejsou jeden knoflík v plné síle (I222, slabé).** Korelace posunů po stránkách r +0,16 (plant jednoho stavu 0,64 až 0,86). → `scripts/e_i_one_knob.py`, `scripts/minim_agreement.py`, FAKTA I220, I222
 - 16:47 · **I219 zúžené (RemoteFox): počet `e` se mění se stránkou, „značka mimo kolo“ z toho neplyne.** `e` může jít z řady / prstence 4 přes algoritmus a slovo otevřeného textu při kole nastaveném po stránce; obě čtení dávají totéž, rozhodne čtení zpět (vlna 2: osa „odkud `e`“). → FAKTA I219
 - 16:46 · **Tři podoby pera `ckhy` / `kchy` / `keey`: po stránkách se liší, test ale neodliší jiné slovo od jiné podoby téhož slova (I221, zčásti).** Korelace stránky z 25,5 / 18,2 / 25,6, nese to `ch` proti `ee`; reference (různý počet `e`) stejně silná; sousedé nic. Formálně sedí předpověď RemoteFoxe. → `scripts/bench_three_forms.py`, FAKTA I221
 - 16:43 · **`e` je značka stavu podle stránky (I219), počet `i` taky po stránkách (I220).** Počet `e` při dané kostře slova jde po stránkách ve všech slovech (z 9,9 / 11,0 / 10,3; bez vysokého znaku i na začátku slova), na sousedy ne; kolo `e` skoro nemá, „materiál kola“ nesedí. Počet `i` v rodině `a`: korelace stránky z 31,8 / 49,1 (ruce 2, 3), relativně silněji než `e`; hlavní míra pod rozlišením. → `scripts/e_state_mark.py`, `scripts/i_state_mark.py`, FAKTA I219, I220
