@@ -18,7 +18,11 @@ Rule      G = the best excess in bits over the dealt wheels among the readable m
 Beside    the unreadable (glyph) machines' own excess, per text, as post hoc rows.
 Changes   After a look (the merge of the 24 control checkpoints under the first registration): the glyph machines
           out of the maximum, Timm as a floor instead of 'timm excess <= 0'. Nothing else; the searches are the
-          same checkpoints.
+          same checkpoints. Second look (the labels of the map under his readings, fRos): the plant read back at
+          +711 but its machine sat third, 1.3 bits behind 'step one | block place'. Merging line and block into one
+          class under --one-word-lines was tried and rejected: the block carries the beak's place across the labels
+          of a block, the scores differ, so on labels it is a real axis; the failed check stands as the finding
+          that 137 labels do not resolve the machine within ~1.5 bits. The classes are as before.
 Prediction (written before this script ran on the manuscript) the controls pass as the masked recomputation says
           (plant +1855, plant2 +1395, Timm +3); the manuscript's excess inside the nulls, and if above, below the
           floor + MARGIN unless it is a reading.
