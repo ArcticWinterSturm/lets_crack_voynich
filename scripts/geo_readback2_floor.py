@@ -55,10 +55,8 @@ from geo_readback2 import machine_index
 from geo_readback2 import make_text
 from geo_readback2 import null_wheel
 from geo_readback2 import power_classes
-from geo_readback2 import shard_range
 from geo_readback2 import sieve_writers
 from geo_readback2 import space_batches
-from geo_readback2 import space_layout
 from geo_readback2 import space_size
 from geo_readback2 import used_size
 
@@ -114,7 +112,6 @@ def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
 def assemble(space: str, text: str, by_search: dict, limit: int) -> dict | None:
     """One text's searches as whole vectors (real, every family's draws), from its shards; None when one is missing."""
     size = used_size(space, limit)
-    layout = space_layout(space)
     found: dict = {}
     draws: dict[str, list] = {}
     languages: dict[str, list] = {}
@@ -127,12 +124,13 @@ def assemble(space: str, text: str, by_search: dict, limit: int) -> dict | None:
             if lim != limit:
                 continue
             got = files.setdefault(path, json.loads(Path(path).read_text()))["searches"][search]
-            lo, hi = shard_range(space, shard, shards_n, limit)
-            start = layout[lo][0]
+            machines = g2.shard_machines(space, tuple(files[path]["batches"]))
             values = decode_array(got["scores"])
-            vector[start : start + len(values)] = values
+            if len(values) != len(machines):
+                raise ValueError(f"{path}: {len(values)} scores for {len(machines)} machines")
+            vector[machines] = values
             if read is not None:
-                read[start : start + len(values)] = decode_array(got["read"], np.uint8) / 255
+                read[machines] = decode_array(got["read"], np.uint8) / 255
             top += got.get("languages") or []
         files.clear()
         if np.isnan(vector).any():
@@ -166,7 +164,7 @@ def merge(args: argparse.Namespace) -> None:
     for space in SPACES:
         print(f"\n{'=' * 30} SPACE {space}: {len(space_batches(space))} batches, {space_size(space)} machines {'=' * 30}")
         print(describe_space(space))
-        floor, null_max, timm = None, [], {}
+        floor, null_max, timm, plant_excess = None, [], {}, {}
         for name in TIMMS:
             found = assemble(space, name, searches.get((space, name), {}), args.limit)
             if found is None:
@@ -194,15 +192,17 @@ def merge(args: argparse.Namespace) -> None:
             back = gr.letters_back(decode(text, reader, real, machine), truth.plain)
             row = box.candidate(name, name, (found, machine, floor_used, space, back))
             null_max.append(row.values["null G max wheel"])
+            plant_excess[name] = (machine_index(space, machine), found["real"] - found["wheel"].mean(0) - floor_used)
             print(f"\n{space} {name} (true machine: {machine.describe()}): " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
             print(top_table(found, space, machine, floor_used))
         found = assemble(space, "manuscript", searches.get((space, "manuscript"), {}), args.limit)
-        manuscript_holds = None
+        manuscript_holds, winner = None, None
         if found is not None:
             row = box.manuscript(f"f66r {space}", (found, None, floor_used, space, None))
             verdict_rows[space] = row
             null_max += [row.values[f"null G max {f}"] for f in FAMILIES if f"null G max {f}" in row.values]
             manuscript_holds = row.values["candidate"] >= 1
+            winner = int(np.argmax(found["real"] - found["wheel"].mean(0) - floor_used))
             print(f"\n{space} f66r: " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
             print(top_table(found, space, None, floor_used))
             print(languages_report(found, space))
@@ -210,9 +210,9 @@ def merge(args: argparse.Namespace) -> None:
         print(power_report(space, power_records[space], threshold, manuscript_holds, floor_used))
         sieve_table = sieve_report(space, sieve_records[space], found)
         print(sieve_table)
+        if winner is not None:
+            print(structure_report(space, winner, plant_excess, threshold, manuscript_holds))
         if found is not None:
-            if manuscript_holds:
-                print(f"\n!! {space}: (a) a candidate reading: f66r decoded below; next the labels (the second witness)")
             print(reading_report(found, space, page, reader, real, {r["writer"]: r for r in sieve_records[space]}, floor_used))
     if beside_record is not None:
         for space, got in beside_record["spaces"].items():
@@ -220,6 +220,24 @@ def merge(args: argparse.Namespace) -> None:
             for line in got["machines"][:10]:
                 print(f"  {line}")
     print(box.report())
+
+
+def structure_report(space: str, winner: int, plant_excess: dict, threshold: float, holds: bool) -> str:
+    """
+    Fable's column: the winning machine's excess less its floor on the space's full plants it did not write. Above
+    T + 50 on any of them, it reads structure (any text of the wheel's pieces), not f66r: (a) falls to 'candidate,
+    the labels' second witness and a reading for the eyes needed'.
+    """
+    foreign = {name: float(vector[winner]) for name, (writer, vector) in plant_excess.items() if writer != winner and winner < len(vector)}
+    reader_of_structure = any(value > threshold for value in foreign.values())
+    lines = [f"\nwinner on f66r {space}: {machine_at(space, winner).describe()}", "  (e - F) on the full plants it did not write: " + (", ".join(f"{name} {value:+.1f}" for name, value in foreign.items()) or "none in") + f"; T + 50 = {threshold:.1f}"]
+    if holds and reader_of_structure:
+        lines.append(f"!! {space}: (a) falls to a candidate: the winner reads structure as well (above T + 50 on a plant it did not write); the labels' second witness and a reading for the eyes are needed")
+    elif holds:
+        lines.append(f"!! {space}: (a) a candidate reading: f66r decoded below; next the labels (the second witness)")
+    else:
+        lines.append(f"  {space}: not (a); a reader of structure: {'yes' if reader_of_structure else 'no'}")
+    return "\n".join(lines)
 
 
 def describe_space(space: str) -> str:

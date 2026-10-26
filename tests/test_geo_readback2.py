@@ -126,7 +126,8 @@ def test_every_job_line_runs_geo_readback2_under_its_own_name():
         assert names[-1] == job[job.index("--job") + 1]
     assert len(names) == len(set(names))
     runs = sum(1 for line in lines if " run " in line)
-    assert runs == sum(g2.SHARDS[space] * sum(1 + sum(n for _, n in g2.draws_of(text)) for text in g2.texts_of(space)) for space in g2.SPACES)
+    assert runs == sum(g2.parts_for(space, text) * (1 + sum(n for _, n in g2.draws_of(text))) for space in g2.SPACES for text in g2.texts_of(space))
+    assert all(name.startswith("geo_readback2b_") for name in names)
 
 
 def test_the_exact_reading_of_beside_finds_a_machine_that_wrote_the_words(world):
@@ -186,3 +187,13 @@ def test_a_reading_needs_the_best_machine_to_explain_some_of_the_page():
     out = g2.measure((found, None, 0.0, "2b", None), None)
     assert out["candidate"] == 1 and out["above floor"] > 0
     assert g2.RULE.holds == "candidate >= 1"
+
+
+def test_parts_are_dealt_by_work_and_cover_every_batch_once():
+    for space in g2.SPACES:
+        n = g2.parts_for(space, "manuscript") + 2
+        parts = g2.assignment(space, n)
+        assert sorted(k for part in parts for k in part) == list(range(len(g2.space_batches(space))))
+        loads = [sum(g2.batch_cost(space, g2.space_batches(space)[k]) for k in part) for part in parts]
+        assert max(loads) < 1.1 * min(loads)
+    assert "NONE" not in g2.SPACE_GEOMETRIES["2a"]
