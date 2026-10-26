@@ -38,10 +38,17 @@ Reading  manuscript: one loader, corpus.use_reading("remotefox") (his readings o
          hand 2 (word_order_operations.lay_out).
 Measures (core_vocabulary.measure on the first 10 000 tokens as written; the same code for hands and plants)
          H inside   H(next unit | unit) inside the word, word start and end marked; length = mean units a word;
-         bits/word  (length + 1) x H inside: what the bigram of units spends on a word;
+         spelling  (length + 1) x H inside: what the bigram of units spends spelling a word (a cost of spelling,
+                   not the information of the word);
+         H type    bits of the word type: unigram of whole words, every fifth token held out, Witten-Bell with an
+                   add-one unigram and an unknown type (information_budget.stream_bits, the estimate of I119), on the
+                   first 10 000 tokens as written;  ratio  spelling / H type (how much the spelling costs over what
+                   the vocabulary carries: near 1 when the words are what a positional grammar of units makes).
          types M0 / M1   types as written, and after core_vocabulary's merge M1 of the starts the seam chooses;
          seam      word_order_operations.seam_bits (I145);  s-e, c-e  word_order_operations.slot_links (step 4).
 What is merged  only in types M1 (the starts the seam chooses).
+Check of the ratio  words drawn from the bigram of units of hands 1-3 (word start and end marked), laid on
+         the lines of hand 2: a vocabulary made by a positional grammar; its ratio must lie near the hands'.
 Null     the negative check N0 (a fixed letter substitution must lie above the hands in H inside); the hands' rows
          are not compared with a null, only with the candidates.
 Fit      a candidate fits a measure when the range of its texts (min to max) overlaps the range of hands 1 to 3.
@@ -60,6 +67,7 @@ import random
 import argparse
 import numpy as np
 import cipher_units as cu
+import information_budget
 import core_vocabulary as cv
 import cipher_units_slots as cus
 import word_order_operations as woo
@@ -80,7 +88,8 @@ PERIOD = Path("period")
 GROUPS = {"latin": "latin_", "italianmed": "italianmed_"}
 CANDIDATES = ("N0 letter", "P+ letter + e", "K1 glue", "K2 vowel e-run", "K3 syllable", "K4 ending + e/o", "K5 ending + skeleton")
 TARGETS = ("H inside", "length", "types M1")
-MEASURES = ("H inside", "length", "types M1", "bits/word", "types M0", "seam", "s-e", "c-e")
+MEASURES = ("H inside", "length", "types M1", "spelling", "H type", "ratio", "types M0", "seam", "s-e", "c-e")
+RATIO_NEAR = 0.2
 SAMPLE_WORDS = 12
 PREDICTION = """\
 Prediction (written before the run; the hands' H inside, length and types M1 were known from earlier runs, the
@@ -106,10 +115,20 @@ orientation numbers below were looked at before the candidates were fixed, no ca
 Checks (pass rules, fixed before the run):
   NEG  every Latin text of N0 above the highest hand in H inside (else the measure or the plant is wrong).
   POS  median H inside of P+ at least 1.0 bit below the median of N0 (else the measure does not see a verbose code).
-  MOVE the medians of H inside over the candidates spread over at least 0.5 bits (else H inside changes with nothing)."""
+  MOVE the medians of H inside over the candidates spread over at least 0.5 bits (else H inside changes with nothing).
+Addendum, written before the second run (review of voynich-24 after the first run, 4cafdb4e): the first run read
+  (length + 1) x H as the bits of a word and concluded that half of them must be lost; that is the cost of spelling,
+  not the information of the word (I119: H of the word type 9.99 for hands 2 and 3, languages 9.5 to 12.0). Added
+  the columns H type and ratio = spelling / H type, and the check of the ratio. Prediction (voynich-24): hands 1.1
+  to 1.2; Latin, italianmed and every candidate letter by letter (N0, P+, K1 to K5) 1.8 or more; none comes near
+  the hands.
+  RATIO  the words drawn from the hands' bigram of units give a ratio within RATIO_NEAR (0.2) of the hands' range
+         (else the ratio does not see a vocabulary made by a positional grammar)."""
 TOOL_CHANGES = """\
 Changes of the tool after a look at the manuscript: none. The orientation above was read before the candidates
-were written and is listed there; a test run on every 9th text (which printed the hands too) changed nothing."""
+were written and is listed there; a test run on every 9th text (which printed the hands too) changed nothing.
+  Second run (after voynich-24's review): the columns H type and ratio and the check of the ratio added, and the column
+  bits/word renamed spelling; a test run on every 9th text before the full one changed nothing."""
 
 Units = tuple[str, ...]
 Encoder = Callable[[str], Units]
@@ -137,6 +156,7 @@ def main() -> None:
     manuscript = {name: measure_text(text, rng) for name, text in hands.items()}
     for name, text in manuscript_hands_rs_hook().items():
         manuscript[f"{name}, rs_hook"] = measure_text(text, rng)
+    manuscript["check: hands' unit bigram"] = measure_text(bigram_words(pooled, shape, rng), rng)
     print_rows(manuscript)
     hand_rows = [manuscript[f"hand {h}"] for h in cu.HANDS]
     print("  commonest words, hands 1-3: " + " ".join(cu.show(w) for w, _ in Counter(pooled.tokens()).most_common(30)))
@@ -167,6 +187,10 @@ def main() -> None:
 
     print("\n" + "=" * 110 + "\nCHECKS (Latin)")
     report_checks(results["latin"], hand_rows)
+    check = manuscript["check: hands' unit bigram"]["ratio"]
+    low, high = min(h["ratio"] for h in hand_rows), max(h["ratio"] for h in hand_rows)
+    near = low - RATIO_NEAR <= check <= high + RATIO_NEAR
+    print(f"  RATIO words of the hands' unit bigram: ratio {check:.3f} against the hands {low:.3f} to {high:.3f} (within {RATIO_NEAR})  -> {'pass' if near else 'FAIL'}")
     print("\n" + "=" * 110 + "\nFIT: the range of the texts (min - max) overlaps the range of hands 1 to 3")
     best = {group: report_fit(group, results[group], hand_rows) for group in results}
     print("\n" + "=" * 110 + f"\nSAMPLES: the first {SAMPLE_WORDS} words of the first Latin text, each candidate's core (no start, no errors)")
@@ -196,6 +220,33 @@ def manuscript_hands_rs_hook() -> dict[str, woo.Written]:
         lines = [[cut.best[key][0] for key in line] for line in doc.lines]
         out[doc.name] = woo.Written(doc.name, lines, [m.page for m in doc.meta], [m.page for m in doc.meta]).first(SIZE)
     return out
+
+
+def bigram_words(text: cv.Lines, shape: woo.Written, rng: random.Random) -> woo.Written:
+    """SIZE words drawn from the bigram of units of the text (start and end marked), on the lines of the shape: the check of the ratio."""
+    follow: dict[str, Counter] = {}
+    for w in text.tokens():
+        marked = (START, *w, ">")
+        for a, b in zip(marked, marked[1:]):
+            follow.setdefault(a, Counter())[b] += 1
+    table = {a: (list(c), list(c.values())) for a, c in follow.items()}
+    words = []
+    while len(words) < SIZE:
+        word, unit = [], START
+        while True:
+            options, weights = table[unit]
+            unit = rng.choices(options, weights)[0]
+            if unit == ">":
+                break
+
+            word.append(unit)
+        if word:
+            words.append(tuple(word))
+    lines = []
+    slots = woo.lay_out(SIZE, shape)
+    for slot in slots:
+        lines.append(words[slot.at : slot.at + slot.length])
+    return woo.Written("bigram words", lines, [s.page for s in slots], [s.paragraph for s in slots])
 
 
 def make_encoder(candidate: str, words: list[str], classes: UnitClasses, rng: random.Random) -> tuple[Encoder, int]:
@@ -303,11 +354,15 @@ def measure_text(text: woo.Written, rng: random.Random) -> dict[str, float]:
     passed = cv.derive(lines, rng, DRAWS).passed
     m1 = cv.measure(cv.merge(lines, passed, "M1")[0].tokens(), SIZE)
     s_e, c_e = woo.slot_links(tokens, rng)
+    spelling = (m0["length mean"] + 1) * m0["H inside"]
+    h_type = information_budget.stream_bits(tokens[:SIZE], 0)[0]
     return {
         "H inside": m0["H inside"],
         "length": m0["length mean"],
         "types M1": m1["types"],
-        "bits/word": (m0["length mean"] + 1) * m0["H inside"],
+        "spelling": spelling,
+        "H type": h_type,
+        "ratio": spelling / h_type,
         "types M0": m0["types"],
         "seam": woo.seam_bits(text, rng),
         "s-e": s_e,
