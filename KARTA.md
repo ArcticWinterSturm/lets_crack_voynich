@@ -2,6 +2,8 @@
 
 Stav k 23. 10. 2026. Vstupní stránka: co platí, jedním řádkem na fakt, s kódem řádku v `docs/FAKTA.md`. Plné znění starší karty: `docs/archiv/KARTA_2026-10-13.md`.
 
+Kam míříme (26. 10.): [docs/smer.md](docs/smer.md), jedna stránka, ze které vychází každé další zadání.
+
 ## Axiomy
 
 - Kolo na f57v je šifrovací pomůcka. Text nese obsah. Není to generátor. Otázka je jen „jak se tím šifruje“ a kde obsah sedí.
