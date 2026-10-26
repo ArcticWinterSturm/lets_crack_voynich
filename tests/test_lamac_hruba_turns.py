@@ -231,3 +231,67 @@ def test_the_foreign_share_needs_the_plant_and_its_own_tag_in_the_topic_hruba(mo
     inserted = line.replace("for40", "ins70").replace("0.4", "0.7 --plant-foreign-mode insert")
     assert lamac_api.topic_of(inserted) == "hruba"
     assert queue.job_name(inserted.split()).endswith("_ins70") and queue.topic_of_name(queue.job_name(inserted.split()), ()) == "hruba"
+
+
+def test_a_foreign_chunk_drawn_as_it_falls_may_be_written_by_the_program(wheel):
+    prog = sito.parse_program(PLANT_A)
+    nulls = hruba.ForeignPieces(wheel, prog, MS_LINES, 1.0, avoid=False)
+    written = 0
+    for turn in range(kolo.TURNS):
+        for _ in range(20):
+            chunk = nulls.write("ol", turn)
+            assert any(chunk in w for w in MANUSCRIPT)
+            written += any(p in nulls.device.by_turn[turn] for p in nulls.device.cut(hruba.word_readings(chunk, CANON)))
+    assert written > 0
+
+
+def test_the_copying_slip_swaps_one_unit_of_the_word():
+    word = "qokeedy"
+    units = canon.UNIT.findall(word)
+    for seed in range(20):
+        slipped = canon.UNIT.findall(hruba.copying_slip(word, ["o", "k", "aiin", "d"], random.Random(seed)))
+        assert len(slipped) == len(units) and sum(a != b for a, b in zip(units, slipped)) == 1
+
+
+def test_local_errors_never_leave_a_word_out(wheel):
+    prog = sito.parse_program(PLANT_A)
+    rule = hruba.TurnRule("indicator", 2)
+    _, _, mixed = hruba.planted_lines_manuscript(wheel, prog, MS_PAGES, MS_LINES, PLAIN, random.Random(3), "sign", rule, 0.5)
+    lines, _, local = hruba.planted_lines_manuscript(wheel, prog, MS_PAGES, MS_LINES, PLAIN, random.Random(3), "sign", rule, 0.5, None, "local")
+    assert any(w.startswith("[") for row in mixed for w in row)
+    assert not any(w.startswith("[") for row in local for w in row)
+    clean, _, _ = hruba.planted_lines_manuscript(wheel, prog, MS_PAGES, MS_LINES, PLAIN, random.Random(3), "sign", rule, 0.0)
+    assert [len(row) for row in lines] == [len(row) for row in clean]
+
+
+def test_the_foreign_draw_and_the_local_errors_need_their_options_and_tags(monkeypatch):
+    base = ["lamac_hruba.py", "--cap", "1", "--plant", PLANT, "--turns", "indicator", "--step", "2", "--plant-errors", "0.04", "--score", "s3c", "--plant-shape", "manuscript"]
+    tag = "shbench_open_s3c_cap1_ind_k2_s18_msh"
+    for argv in (
+        ["--plant-foreign-draw", "any", "--tag", f"{tag}_fany"],
+        ["--plant-foreign", "0.85", "--plant-foreign-draw", "any", "--tag", f"{tag}_for85"],
+        ["--plant-foreign", "0.85", "--tag", f"{tag}_for85_fany"],
+        ["--plant-error-kind", "local", "--tag", tag],
+    ):
+        monkeypatch.setattr(sys, "argv", [*base, *argv])
+        with pytest.raises(SystemExit):
+            hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", "--cap", "1", "--plant", PLANT, "--turns", "indicator", "--step", "2", "--plant-errors", "0.04", "--plant-error-kind", "local", "--tag", "shbench_open_s2_cap1_ind_k2_errloc"])
+    with pytest.raises(SystemExit):
+        hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", [*base, "--plant-foreign", "0.85", "--plant-foreign-draw", "any", "--plant-error-kind", "local", "--tag", f"{tag}_for85_fany_errloc"])
+    args = hruba.parse_args()
+    assert args.plant_foreign_draw == "any" and args.plant_error_kind == "local"
+    monkeypatch.setattr(sys, "argv", [*base, "--plant-foreign", "0.85", "--tag", f"{tag}_for85"])
+    args = hruba.parse_args()
+    assert args.plant_foreign_draw == "avoid" and args.plant_error_kind == "mixed"
+
+
+def test_the_unfiltered_plant_belongs_to_a_try_of_a_plant(monkeypatch, tmp_path):
+    tag = ["--cap", "1", "--tag", "shbench_open_s2_cap1"]
+    for argv in (["--plant-unfiltered"], ["--plant", PLANT, "--plant-unfiltered", "--checkpoint", str(tmp_path / "c.json")]):
+        monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", *tag, *argv])
+        with pytest.raises(SystemExit):
+            hruba.parse_args()
+    monkeypatch.setattr(sys, "argv", ["lamac_hruba.py", *tag, "--plant", PLANT, "--plant-unfiltered"])
+    assert hruba.parse_args().plant_unfiltered

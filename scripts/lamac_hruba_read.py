@@ -84,7 +84,7 @@ def main() -> None:
     plain_lines: list[list[str]] = []
     nulls = hruba.foreign_pieces_of(args, wheel, sito.parse_program(args.plant), written) if args.plant else None
     if args.plant and args.plant_shape == "manuscript":
-        written, planted_key, plain_lines = hruba.planted_lines_manuscript(wheel, sito.parse_program(args.plant), pages, written, lang, random.Random(1011), args.cells, rule, args.plant_errors, nulls)
+        written, planted_key, plain_lines = hruba.planted_lines_manuscript(wheel, sito.parse_program(args.plant), pages, written, lang, random.Random(1011), args.cells, rule, args.plant_errors, nulls, args.plant_error_kind)
     elif args.plant and rule:
         written, planted_key, plain_lines = hruba.planted_lines_by_rule(wheel, sito.parse_program(args.plant), written, lang, random.Random(1011), args.cells, rule, args.plant_errors, nulls)
     elif args.plant:

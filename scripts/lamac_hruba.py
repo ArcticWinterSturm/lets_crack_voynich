@@ -65,6 +65,14 @@ Plant        `--plant "k3 prev whole + next next proj_above"`: the control. The 
              it, and its slots take the next letters of one plain text running across the words; an insert null
              takes a slot of its own (share F, as many units as the manuscript's piece there), a replace null
              puts a letter's piece aside as above (planted_lines_manuscript).
+             --plant-foreign-draw any (tag segment fany; 26 Oct 2026, the audit of 25 Oct): a foreign chunk as it
+             falls out of the manuscript, not drawn again when the program writes a piece of it at the turn, so
+             the plant's foreign chunks are pieces of the table as often as the manuscript's own are.
+             --plant-error-kind local (tag segment errloc, --plant-shape manuscript): the scribe's errors only a
+             wrong letter or a copying slip of one unit, never a word left out nor a slipped click, which put the
+             rest of the line at the wrong turns (the canon: a slip stays local).
+             --plant-unfiltered (a try only): the planted program annealed even when --min-cover or the fewest
+             written pieces would skip it, the rivals filtered as in the run; its record lists past_filters.
 Turns        (s2) not annealed: per page the offset under which the program writes most of the page's pieces,
              a line's turn the offset plus its order on the page (coverage_turns; the null finds its own). The key
              alone is annealed on the pieces read as item signs (anneal_at_coverage_turns).
@@ -212,7 +220,7 @@ from lines import GLYPHS  # noqa: E402
 import word_link as wl  # noqa: E402
 from language_model import Language  # noqa: E402
 
-OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "prevring", "rev", "indword", "msh", "nsh"}
+OPTIONAL_TAG_PARTS = {"mergepf", "keepforeign", "cellitem", "ind", "prevword", "prevring", "rev", "indword", "msh", "nsh", "fany", "errloc"}
 FOREIGN_SEGMENT = re.compile(r"(?:for|ins)\d+")
 FOREIGN_MODE_SEGMENT = {"replace": "for", "insert": "ins"}
 FOREIGN_TRIES = 200
@@ -253,7 +261,7 @@ def main() -> None:
         nulls = foreign_pieces_of(args, wheel, planted, lines)
         plant_rule = dataclasses.replace(rule, in_ring=args.plant_in_ring) if args.plant_in_ring else rule
         if args.plant_shape == "manuscript":
-            lines, planted_key, _ = planted_lines_manuscript(wheel, planted, pages, lines, lang, random.Random(1011), args.cells, plant_rule, args.plant_errors, nulls)
+            lines, planted_key, _ = planted_lines_manuscript(wheel, planted, pages, lines, lang, random.Random(1011), args.cells, plant_rule, args.plant_errors, nulls, args.plant_error_kind)
         elif rule:
             lines, planted_key, _ = planted_lines_by_rule(wheel, planted, lines, lang, random.Random(1011), args.cells, plant_rule, args.plant_errors, nulls)
         else:
@@ -273,8 +281,9 @@ def main() -> None:
     n_readings = sum(len(w) for row in text for w in row)
     source = f"the language {args.lang} enciphered by {args.plant}" if args.plant else f"hand {args.hand}"
     turned = f"turn per {args.state}" if not rule else f"{describe_rule(rule)}, {sum(t for row in turned_words(rel) for t in row) / max(1, n_words):.0%} of the words with a turn"
-    errors = f", scribe's errors {args.plant_errors:.0%} of the chunks" if args.plant and args.plant_errors else ""
-    errors += f", {args.plant_foreign:.0%} of the pieces foreign ({args.plant_foreign_mode}: manuscript chunks the program does not write at the turn)" if args.plant_foreign else ""
+    errors = f", scribe's errors {args.plant_errors:.0%} of the chunks ({args.plant_error_kind})" if args.plant and args.plant_errors else ""
+    drawn = "manuscript chunks the program does not write at the turn" if args.plant_foreign_draw == "avoid" else "manuscript chunks as they fall, written by the program or not"
+    errors += f", {args.plant_foreign:.0%} of the pieces foreign ({args.plant_foreign_mode}: {drawn})" if args.plant_foreign else ""
     errors += ", in the manuscript's shape (its words' lengths in pieces, one plain text across them)" if args.plant and args.plant_shape == "manuscript" else ""
     print(f"{source}{errors}: {len(text)} lines on {len(set(pages))} pages, {n_words} words, {n_glyphs} glyphs, {n_readings / max(1, n_words):.2f} readings per word (sh {args.sh}, bench order {args.bench_order}, p and f {'merged' if args.merge_pf else 'apart'}); tables {n_tables} in all, {len(mine)} in this shard; language {args.lang}; {args.moves} moves per program, {turned}")
     sys.stdout.flush()
@@ -302,8 +311,11 @@ def main() -> None:
         n_pieces = sum(len(ps) for row in items for _, ps in row)
         covered = sum(1 for row in items for _, ps in row for p in ps if p in device.item_of)
         cover = covered / max(1, n_pieces)
+        unfiltered = args.plant_unfiltered and name == args.plant
         line = {"program": name, "start": prog.start, "turn_matters": device.turn_matters, "pieces": len(device.pieces), "cover": round(cover, 3), "sh": args.sh, "bench_order": args.bench_order, "merge_pf": args.merge_pf, "foreign": args.foreign, "cells": args.cells}
-        if cover < args.min_cover:
+        if cover < args.min_cover and unfiltered:
+            line.setdefault("past_filters", []).append("cover")
+        elif cover < args.min_cover:
             line["skipped"] = "málo kusů"
             record(args, records, line, started_at)
             continue
@@ -327,7 +339,9 @@ def main() -> None:
             word_turns = fixed_word_turns(device, cut, pages, args.state, rel)
             written = written_pieces(device, cut, word_turns)
             line["written"] = written
-            if written < min_written(args, cut, rel):
+            if written < min_written(args, cut, rel) and unfiltered:
+                line.setdefault("past_filters", []).append("written")
+            elif written < min_written(args, cut, rel):
                 line["skipped"] = "few written"
                 record(args, records, line, started_at)
                 continue
@@ -1095,7 +1109,7 @@ def planted_lines_by_rule(wheel: wp.Wheel, prog: wp.Program, lines: list[list[st
     return out, key, plain_out
 
 
-def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str], lines: list[list[str]], lang: Language, rng: random.Random, cells: str, rule: TurnRule | None, errors: float = 0.0, nulls: ForeignPieces | None = None) -> tuple[list[list[str]], dict[str, tuple[int, ...]], list[list[str]]]:
+def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str], lines: list[list[str]], lang: Language, rng: random.Random, cells: str, rule: TurnRule | None, errors: float = 0.0, nulls: ForeignPieces | None = None, error_kind: str = "mixed") -> tuple[list[list[str]], dict[str, tuple[int, ...]], list[list[str]]]:
     """
     The control text in the manuscript's shape (--plant-shape manuscript; 21 Oct 2026: a plain word a word put
     18.7 glyphs into a word, the manuscript has 4.5): every word of the sample keeps its length in pieces as the
@@ -1105,8 +1119,11 @@ def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str]
     in planted_lines. Turns: without a rule a page's random offset plus the line's order (planted_lines); with
     one as planted_lines_by_rule, the indicator glued to the first word, whose slots are those of the word
     without its first unit (with the indicator a word that word has none), the scribe's errors per word, the
-    turn of prevword after the last unit as written. Returns the lines, the key and the plain letters per word
-    (a word left out in brackets).
+    turn of prevword after the last unit as written. error_kind local (RemoteFox 22 Oct 2026: a scribe's slip
+    stays where it is, the stream goes on): `errors` per word split evenly between a wrong letter and a copying
+    slip, one unit of the word as written swapped for another unit of the manuscript; no word left out and no
+    slipped click, which put the rest of the line at the wrong turns. Returns the lines, the key and the plain
+    letters per word (a word left out in brackets).
     """
     device = ProgramDevice(wheel, prog, table_key(wheel, prog), Reading())
     shape = [[slot_units(device, w, rule if k == 0 else None) for k, w in enumerate(line)] for line in lines]
@@ -1114,6 +1131,7 @@ def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str]
     key = sito.keys_for(wheel, prog, plain, 0, rng)[0] if cells == "item" else cell_key(wheel, prog, plain)
     stream = [c for w in plain for c in w if c in key]
     letters_of_key = sorted(key)
+    units_of_text = [u for line in lines for w in line for u in canon.UNIT.findall(w)]
     places = row_places(wheel.rings)
     in_places = rule_places(wheel.rings, rule)
     offset = rng.randrange(kolo.TURNS) if rule else 0
@@ -1140,15 +1158,16 @@ def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str]
                     at += 1
             meant = "".join(str(x) for kind, x in slots if kind == "letter")
             draw = rng.random() if rule else 1.0
-            if draw < errors / 3:
+            local = error_kind == "local"
+            if not local and draw < errors / 3:
                 said.append(f"[{meant}]")
                 here += rule.step if rule.mode == "indicator" else 0
                 continue
 
-            if draw < 2 * errors / 3 and meant:
+            if draw < (errors / 2 if local else 2 * errors / 3) and meant:
                 pos = rng.choice([k for k, (kind, _) in enumerate(slots) if kind == "letter"])
                 slots[pos] = ("letter", rng.choice([x for x in letters_of_key if x != slots[pos][1]]))
-            elif draw < errors:
+            elif not local and draw < errors:
                 slip += rng.choice((-1, 1))
             turn = (offset + here + slip) % kolo.TURNS
             parts = []
@@ -1159,6 +1178,8 @@ def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str]
                 piece = enciphered(wheel, prog, key[str(x)], turn, rng)
                 parts.append(nulls.write(piece, turn) if nulls and nulls.mode == "replace" and piece else piece)
             word = "".join(parts)
+            if local and errors / 2 <= draw < errors and word:
+                word = copying_slip(word, units_of_text, rng)
             if rule and rule.mode in ("prevword", "prevring"):
                 slip = 0
             if not word:
@@ -1189,6 +1210,15 @@ def planted_lines_manuscript(wheel: wp.Wheel, prog: wp.Program, pages: list[str]
     return out, key, plain_out
 
 
+def copying_slip(word: str, units: list[str], rng: random.Random) -> str:
+    """The word as written with one of its units (canon_alphabet.UNIT) swapped for another unit drawn from the manuscript's units."""
+    parts = canon.UNIT.findall(word)
+    at = rng.randrange(len(parts))
+    other = [u for u in units if u != parts[at]]
+    parts[at] = rng.choice(other)
+    return "".join(parts)
+
+
 def slot_units(device: ProgramDevice, written: str, first_of_rule: TurnRule | None) -> list[int]:
     """
     The slots of a manuscript word in the plant's shape: the units of every piece the device cuts it into (a
@@ -1209,7 +1239,8 @@ def slot_units(device: ProgramDevice, written: str, first_of_rule: TurnRule | No
 
 def foreign_pieces_of(args: argparse.Namespace, wheel: wp.Wheel, prog: wp.Program, lines: list[list[str]]) -> ForeignPieces | None:
     """The plant's foreign pieces of the run (--plant-foreign, --plant-foreign-mode) drawn from the manuscript `lines`, or None."""
-    return ForeignPieces(wheel, prog, lines, args.plant_foreign, args.plant_foreign_mode) if args.plant_foreign else None
+    avoid = getattr(args, "plant_foreign_draw", "avoid") == "avoid"
+    return ForeignPieces(wheel, prog, lines, args.plant_foreign, args.plant_foreign_mode, avoid=avoid) if args.plant_foreign else None
 
 
 def item_cells(wheel: wp.Wheel | None, prog: wp.Program | None, cells: str) -> list[str]:
@@ -1270,7 +1301,8 @@ def plant_verdict(records: list[dict], plant: str) -> str:
     annealed = sorted((r for r in records if "skipped" not in r), key=ranking_score, reverse=True)
     rank = 1 + annealed.index(mine)
     word = "FOUND" if rank == 1 else ("close" if rank <= 3 else "MISSED")
-    return f"PLANT {plant}: {word}, rank {rank} of {len(annealed)} annealed ({len(records)} programs); gain {mine['gain']:+.3f}, vs single {mine['vs_single']:+.3f}, key letters back {mine.get('letters_right')}/{mine.get('letters_of')}"
+    past = f"; annealed past the filters {', '.join(mine['past_filters'])} (the run itself would skip it)" if mine.get("past_filters") else ""
+    return f"PLANT {plant}: {word}, rank {rank} of {len(annealed)} annealed ({len(records)} programs); gain {mine['gain']:+.3f}, vs single {mine['vs_single']:+.3f}, key letters back {mine.get('letters_right')}/{mine.get('letters_of')}{past}"
 
 
 def shard_programs(args: argparse.Namespace) -> tuple[list[tuple[wp.Program, tuple | None]], int]:
@@ -1343,6 +1375,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--foreign", choices=("drop", "keep"), default="drop", help="a piece no item writes at the line's turn: drop (no cell, the price of a drop; score s2) or keep (a cell of its own, the free substitution before 20 Oct; tag segment keepforeign)")
     p.add_argument("--cells", choices=("sign", "item"), default="sign", help="the key cell of a start item: its sign (the four copies of a row place one cell, one-sign items of a ring by their sign, a word item its own; score s2) or the item itself (before 20 Oct; tag segment cellitem)")
     p.add_argument("--plant", default=None, metavar="PROGRAM", help="the control: the text is the language enciphered by this program (e.g. 'k2 below proj_below'); it must come out on top")
+    p.add_argument("--plant-unfiltered", action="store_true", help="the planted program annealed even under --min-cover or the fewest written pieces (the rivals still filtered; past_filters in its record): would the score find it if the run annealed it? A try only, no --checkpoint")
     add_turn_arguments(p)
     add_score_arguments(p)
     args = p.parse_args()
@@ -1350,6 +1383,8 @@ def parse_args() -> argparse.Namespace:
         args.null_draws = S3C_DRAWS
     if args.sh == "glyph" and (args.bench_order != "open" or args.merge_pf):
         p.error("--bench-order and --merge-pf belong to the canon reading; --sh glyph reads the text as written")
+    if args.plant_unfiltered and (not args.plant or args.checkpoint):
+        p.error("--plant-unfiltered belongs to the plant in a try (no --checkpoint)")
     error = turn_error(args) or tag_error(args)
     if error:
         p.error(error)
@@ -1371,6 +1406,8 @@ def add_turn_arguments(p: argparse.ArgumentParser) -> None:
     p.add_argument("--plant-foreign", type=float, default=0.0, help="the plant written by the program only in part: this share of its pieces a chunk of the manuscript the program does not write at the turn, carrying no letter (tag segment for<F*100>)")
     p.add_argument("--plant-shape", choices=("word", "manuscript"), default="word", help="word: a plain word a manuscript word, a letter a piece (before 21 Oct); manuscript: every word of the sample keeps its length in pieces, filled from one plain text across the words (tag segment msh)")
     p.add_argument("--plant-foreign-mode", choices=("replace", "insert"), default="replace", help="replace: a foreign chunk instead of a letter's piece (tag for<F*100>); insert: foreign chunks between the letters' pieces, F of the output, the plain text whole (tag ins<F*100>)")
+    p.add_argument("--plant-foreign-draw", choices=("avoid", "any"), default="avoid", help="avoid: a foreign chunk drawn again while the program writes a piece of it at the turn (the controls before 26 Oct); any: a chunk of the manuscript as it falls, a piece of the table at the turn or not, as the manuscript's own chunks would be (tag segment fany)")
+    p.add_argument("--plant-error-kind", choices=("mixed", "local"), default="mixed", help="the plant's --plant-errors: mixed: a wrong letter, a chunk left out, a slipped click (before 26 Oct); local, --plant-shape manuscript only: a wrong letter or a copying slip of one unit, the turns untouched (tag segment errloc)")
 
 
 def add_score_arguments(p: argparse.ArgumentParser) -> None:
@@ -1401,6 +1438,10 @@ def turn_error(args: argparse.Namespace) -> str | None:
         return "--plant-foreign is a share from 0 to 1 in hundredths"
     if args.plant_foreign_mode == "insert" and not 0 < args.plant_foreign < 1:
         return "--plant-foreign-mode insert needs --plant-foreign above 0 and under 1"
+    if getattr(args, "plant_foreign_draw", "avoid") != "avoid" and not args.plant_foreign:
+        return "--plant-foreign-draw belongs to --plant-foreign"
+    if getattr(args, "plant_error_kind", "mixed") != "mixed" and (not args.plant_errors or getattr(args, "plant_shape", "word") != "manuscript"):
+        return "--plant-error-kind local belongs to --plant-errors with --plant-shape manuscript"
     if getattr(args, "score", "s2") == "s2" and getattr(args, "min_written", None) is not None:
         return "--min-written belongs to --score s3"
     if getattr(args, "max_cover", None) is not None and not getattr(args, "min_cover", 0) < args.max_cover <= 1:
@@ -1448,6 +1489,10 @@ def required_tag_parts(args: argparse.Namespace) -> set[str]:
         parts.add(f"{FOREIGN_MODE_SEGMENT[args.plant_foreign_mode]}{round(args.plant_foreign * 100)}")
     if getattr(args, "plant_shape", "word") == "manuscript":
         parts.add("msh")
+    if getattr(args, "plant_foreign_draw", "avoid") == "any":
+        parts.add("fany")
+    if getattr(args, "plant_error_kind", "mixed") == "local":
+        parts.add("errloc")
     if getattr(args, "max_cover", None) is not None:
         parts.add(f"cov{round(args.min_cover * 100)}to{round(args.max_cover * 100)}")
     if getattr(args, "null_text", "none") == "shuffled":
@@ -1579,12 +1624,14 @@ class ForeignPieces:
     piece out of a random word of the sample's manuscript lines that the program does not write at the piece's turn,
     a unit shorter while no such run turns up; with mode replace a share of the pieces put aside for one, with
     insert a geometric number after every piece (the next with probability `share`). Its own generator, so the
-    plant's draws stay those without it.
+    plant's draws stay those without it. avoid False (--plant-foreign-draw any): the first run drawn, whether the
+    program writes a piece of it at the turn or not.
     """
 
-    def __init__(self, wheel: wp.Wheel, prog: wp.Program, lines: list[list[str]], share: float, mode: str = "replace", seed: int = 1013):
+    def __init__(self, wheel: wp.Wheel, prog: wp.Program, lines: list[list[str]], share: float, mode: str = "replace", seed: int = 1013, avoid: bool = True):
         self.share = share
         self.mode = mode
+        self.avoid = avoid
         self.rng = random.Random(seed)
         self.device = ProgramDevice(wheel, prog, table_key(wheel, prog), Reading())
         self.words = [units for line in lines for w in line if (units := canon.UNIT.findall(w))]
@@ -1612,7 +1659,7 @@ class ForeignPieces:
                 word = self.rng.choice(long_enough)
                 at = self.rng.randrange(len(word) - n + 1)
                 chunk = "".join(word[at : at + n])
-                if not any(p in written for p in self.device.cut(word_readings(chunk, Reading()))):
+                if not self.avoid or not any(p in written for p in self.device.cut(word_readings(chunk, Reading()))):
                     return chunk
         raise ValueError(f"no chunk of the manuscript that {self.device.program} does not write at turn {turn % kolo.TURNS}")
 
