@@ -112,8 +112,15 @@ def measure(device: hruba.ProgramDevice, lines: list[list[str]], pages: list[str
 
 def print_summary(path: Path) -> None:
     """One try output: the header, the plant's line and verdict, the shard's gains, the null of the shuffled text."""
-    rows, header, verdict = [], None, None
+    rows, header, verdict, unmeasurable, unmeasurable_rivals, ended = [], None, None, None, 0, "finished"
     for line in path.read_text().splitlines():
+        if "UNMEASURABLE" in line:
+            if line.startswith(f"   {PLANT} "):
+                unmeasurable = line.split("UNMEASURABLE: ")[1]
+            else:
+                unmeasurable_rivals += 1
+        if line.startswith("timed out") or "stopped on request" in line:
+            ended = line.strip()
         if (m := HEADER.match(line)) is not None:
             header = m
         if (m := LINE.match(line)) is not None:
@@ -123,7 +130,9 @@ def print_summary(path: Path) -> None:
     print(f"== {path.name}")
     if header is not None:
         print(f"   {header['lang']}, F {int(header['share']) / 100:.2f} {header['mode']}, {header['draw']}")
-    print(f"   {verdict}")
+    print(f"   ended: {ended}; rivals unmeasurable {unmeasurable_rivals}")
+    if verdict is not None:
+        print(f"   {verdict}")
     if not rows:
         print("   no program annealed")
         return
@@ -138,7 +147,7 @@ def print_summary(path: Path) -> None:
     print(f"   annealed {len(rows)}; shard gain median {med:+.3f}, MAD {mad:.3f}; best rival {best_rival[0] if best_rival else '-'} {best_rival[2] if best_rival else 0:+.3f}")
     print(f"   null (words shuffled): best of the shard {best_shuffled[0]} {best_shuffled[4]:+.3f}")
     if mine is None:
-        print("   plant not annealed")
+        print(f"   plant UNMEASURABLE: {unmeasurable}" if unmeasurable else "   plant not annealed")
         return
 
     rank = 1 + sorted(gains, reverse=True).index(mine[2])

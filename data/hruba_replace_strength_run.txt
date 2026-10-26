@@ -1,0 +1,99 @@
+Strength of the brute force over the wheel's programs on a partial cipher (audit of 25 Oct 2026, point 3), scripts/hruba_replace_strength.py.
+Family shbench_open_s3c_cap1_ind_k2_rev_s18 (indicator, step 2, direction -1, s3c, cap 1, 18 pages of hands 2+3, ZL through lamac.page_lines), shard 1 of 75.
+Plant k3 prev whole + next next proj_above in the manuscript's shape, F of the letters' pieces replaced by manuscript chunks as they fall (replace, --plant-foreign-draw any), scribe's errors 4 % of the words, local only (--plant-error-kind local).
+
+PREDICTION (written 2026-10-26 04:15, before any number of this run)
+- Replace removes letters: at F the plain text keeps 1 - F of them, and of two kept letters only a share 1 - F were neighbours. The s3c null keeps every cell's count, so the unigram gives no gain; what is left is the neighbours. Foreign chunks the program writes at their turn (no redraw) add pieces read as letters at random.
+- F 0.5: plant gain about +0.15 to +0.30 (F 0 controls +0.72 to +0.82), rank 1 if annealed, key 10 to 16 of 19 letters.
+- F 0.7: plant gain about +0.03 to +0.10, at the edge of the rivals (best rival +0.04 to +0.07 in the earlier controls); close or missed, key 3 to 10 of 19.
+- F 0.85: plant gain within the rivals (under +0.05), missed, key 0 to 4 of 19; likely skipped already by the family's --min-cover 0.4.
+- The null (words shuffled): plant at most +0.03 at every F.
+- Expected verdict: "brute force over programs on a partial cipher is enough up to F 0.5", not at 0.85.
+
+ANATOMY (local, no anneal): PYTHONPATH=../scripts python ../scripts/hruba_replace_strength.py anatomy
+plant k3 prev whole + next next proj_above, turns by the indicator, step 2, direction -1, 18 pages of hands 2+3 (ZL through lamac.page_lines), 7851 words
+the manuscript itself under the plant's program: pieces 28329, cover 14% (min-cover 0.4 SKIPPED), best offset 16 turn cover 1%, written 216 (floor 1011)
+latin F 0.00: pieces 29148, cover 97% (min-cover 0.4 passes), best offset 8 turn cover 96%, written 27964 (floor 1457)
+latin F 0.30 as it falls: pieces 59401, cover 44% (min-cover 0.4 passes), best offset 8 turn cover 32%, written 19305 (floor 2970) | foreign chunks 8530 of 28329 letter pieces, written by the program at their turn 342 (4%)
+latin F 0.30 redraw: pieces 59664, cover 43% (min-cover 0.4 passes), best offset 8 turn cover 32%, written 19005 (floor 2983) | foreign chunks 8518 of 28329 letter pieces, written by the program at their turn 0 (0%)
+latin F 0.40 as it falls: pieces 69108, cover 37% (min-cover 0.4 SKIPPED), best offset 8 turn cover 24%, written 16547 (floor 3455) | foreign chunks 11461 of 28329 letter pieces, written by the program at their turn 557 (5%)
+latin F 0.40 redraw: pieces 69564, cover 36% (min-cover 0.4 SKIPPED), best offset 8 turn cover 23%, written 16081 (floor 3478) | foreign chunks 11418 of 28329 letter pieces, written by the program at their turn 0 (0%)
+latin F 0.50 as it falls: pieces 78180, cover 31% (min-cover 0.4 SKIPPED), best offset 8 turn cover 18%, written 14079 (floor 3909) | foreign chunks 14135 of 28329 letter pieces, written by the program at their turn 677 (5%)
+latin F 0.50 redraw: pieces 79114, cover 31% (min-cover 0.4 SKIPPED), best offset 8 turn cover 17%, written 13245 (floor 3956) | foreign chunks 14250 of 28329 letter pieces, written by the program at their turn 0 (0%)
+latin F 0.70 as it falls: pieces 96703, cover 24% (min-cover 0.4 SKIPPED), best offset 8 turn cover 9%, written 8883 (floor 4835) | foreign chunks 19722 of 28329 letter pieces, written by the program at their turn 909 (5%)
+latin F 0.70 redraw: pieces 97033, cover 23% (min-cover 0.4 SKIPPED), best offset 8 turn cover 8%, written 7931 (floor 4852) | foreign chunks 19780 of 28329 letter pieces, written by the program at their turn 0 (0%)
+latin F 0.85 as it falls: pieces 110663, cover 20% (min-cover 0.4 SKIPPED), best offset 8 turn cover 5%, written 5041 (floor 5533) | foreign chunks 24059 of 28329 letter pieces, written by the program at their turn 1097 (5%)
+latin F 0.85 redraw: pieces 110614, cover 20% (min-cover 0.4 SKIPPED), best offset 8 turn cover 4%, written 4041 (floor 5531) | foreign chunks 24002 of 28329 letter pieces, written by the program at their turn 0 (0%)
+oldczech F 0.00: pieces 29115, cover 97% (min-cover 0.4 passes), best offset 8 turn cover 96%, written 27959 (floor 1456)
+oldczech F 0.30 as it falls: pieces 59386, cover 44% (min-cover 0.4 passes), best offset 8 turn cover 33%, written 19417 (floor 2969) | foreign chunks 8487 of 28329 letter pieces, written by the program at their turn 394 (5%)
+oldczech F 0.30 redraw: pieces 59734, cover 43% (min-cover 0.4 passes), best offset 8 turn cover 32%, written 18976 (floor 2987) | foreign chunks 8543 of 28329 letter pieces, written by the program at their turn 0 (0%)
+oldczech F 0.40 as it falls: pieces 69512, cover 36% (min-cover 0.4 SKIPPED), best offset 8 turn cover 24%, written 16665 (floor 3476) | foreign chunks 11368 of 28329 letter pieces, written by the program at their turn 515 (5%)
+oldczech F 0.40 redraw: pieces 69581, cover 36% (min-cover 0.4 SKIPPED), best offset 8 turn cover 23%, written 16041 (floor 3479) | foreign chunks 11425 of 28329 letter pieces, written by the program at their turn 0 (0%)
+oldczech F 0.50 as it falls: pieces 78842, cover 31% (min-cover 0.4 SKIPPED), best offset 8 turn cover 18%, written 13947 (floor 3942) | foreign chunks 14196 of 28329 letter pieces, written by the program at their turn 650 (5%)
+oldczech F 0.50 redraw: pieces 79078, cover 31% (min-cover 0.4 SKIPPED), best offset 8 turn cover 17%, written 13413 (floor 3954) | foreign chunks 14144 of 28329 letter pieces, written by the program at their turn 0 (0%)
+oldczech F 0.70 as it falls: pieces 96945, cover 24% (min-cover 0.4 SKIPPED), best offset 8 turn cover 9%, written 8863 (floor 4847) | foreign chunks 19726 of 28329 letter pieces, written by the program at their turn 877 (4%)
+oldczech F 0.70 redraw: pieces 97632, cover 23% (min-cover 0.4 SKIPPED), best offset 8 turn cover 8%, written 7988 (floor 4882) | foreign chunks 19741 of 28329 letter pieces, written by the program at their turn 0 (0%)
+oldczech F 0.85 as it falls: pieces 110861, cover 20% (min-cover 0.4 SKIPPED), best offset 8 turn cover 5%, written 5215 (floor 5543) | foreign chunks 23998 of 28329 letter pieces, written by the program at their turn 1165 (5%)
+oldczech F 0.85 redraw: pieces 111809, cover 19% (min-cover 0.4 SKIPPED), best offset 8 turn cover 4%, written 3995 (floor 5590) | foreign chunks 24065 of 28329 letter pieces, written by the program at their turn 0 (0%)
+
+TRIES (pool, x86_64, 7 tries, each stopped by the try timeout of 3600 s after 1905 to 2356 s of anneals: the last program printed a two-branch k2 one, so by the list's order (single branches, then pairs sorted by name; inferred, the list is not here) the shard's two-branch k3 and k4 programs were not reached; rivals filtered as the pool's run, the plant through --plant-unfiltered, --null-text shuffled)
+PYTHONPATH=../scripts python ../scripts/hruba_replace_strength.py summary try/try_lamac-hruba_20261026T0319*.txt
+== try_lamac-hruba_20261026T031908_da8ce7.txt
+   latin, F 0.50 replace, manuscript chunks as they fall, written by the program or not
+   ended: stopped on request between programs, checkpoint saved; rivals unmeasurable 6
+   annealed 40; shard gain median +0.003, MAD 0.009; best rival k2 opposite opposite proj_below + facing facing whole +0.036
+   null (words shuffled): best of the shard k1 below opposite proj_below + prev quarter proj_below +0.066
+   plant gain +0.094 sd 0.009 (cover 31%), rank by gain 1 of 40, z +6.9, on the shuffled text +0.016
+== try_lamac-hruba_20261026T031908_6f5628.txt
+   latin, F 0.70 replace, manuscript chunks as they fall, written by the program or not
+   ended: stopped on request between programs, checkpoint saved; rivals unmeasurable 8
+   annealed 37; shard gain median +0.005, MAD 0.013; best rival k1 below opposite proj_below + prev quarter proj_below +0.044
+   null (words shuffled): best of the shard k2 quarter quarter proj_below + next twin whole +0.039
+   plant UNMEASURABLE: the exact null cannot leave the program's grouping (overlap 0.26 > 0.25), no score
+== try_lamac-hruba_20261026T031908_4014fe.txt
+   latin, F 0.85 replace, manuscript chunks as they fall, written by the program or not
+   ended: stopped on request between programs, checkpoint saved; rivals unmeasurable 10
+   annealed 34; shard gain median +0.006, MAD 0.008; best rival k2 facing next proj_below + next quarter proj_above +0.039
+   null (words shuffled): best of the shard k1 below opposite proj_below + prev quarter proj_below +0.028
+   plant UNMEASURABLE: the exact null cannot leave the program's grouping (overlap 0.37 > 0.25), no score
+== try_lamac-hruba_20261026T031909_9526d3.txt
+   oldczech, F 0.50 replace, manuscript chunks as they fall, written by the program or not
+   ended: timed out after 3600 s on rfoxplayground; rivals unmeasurable 5
+   annealed 39; shard gain median +0.006, MAD 0.012; best rival k1 below next proj_below + prev prev proj_below +0.047
+   null (words shuffled): best of the shard k1 below next proj_below + prev prev proj_below +0.038
+   plant gain +0.042 sd 0.006 (cover 31%), rank by gain 2 of 39, z +2.0, on the shuffled text -0.001
+== try_lamac-hruba_20261026T031909_801e96.txt
+   oldczech, F 0.70 replace, manuscript chunks as they fall, written by the program or not
+   ended: timed out after 3600 s on rfoxplayground; rivals unmeasurable 9
+   annealed 34; shard gain median +0.004, MAD 0.013; best rival k2 facing next proj_below + next quarter proj_above +0.034
+   null (words shuffled): best of the shard k2 facing next proj_below + next quarter proj_above +0.023
+   plant UNMEASURABLE: the exact null cannot leave the program's grouping (overlap 0.26 > 0.25), no score
+== try_lamac-hruba_20261026T031909_3ad551.txt
+   oldczech, F 0.85 replace, manuscript chunks as they fall, written by the program or not
+   ended: timed out after 3600 s on rfoxplayground; rivals unmeasurable 9
+   annealed 33; shard gain median +0.007, MAD 0.008; best rival k1 below next proj_below + prev prev proj_below +0.057
+   null (words shuffled): best of the shard k1 below next proj_below + prev prev proj_below +0.046
+   plant gain +0.015 sd 0.003 (cover 20%), rank by gain 8 of 33, z +0.7, on the shuffled text -0.042
+== try_lamac-hruba_20261026T031909_4ff0d7.txt
+   latin, F 0.85 replace, manuscript chunks the program does not write at the turn
+   ended: stopped on request between programs, checkpoint saved; rivals unmeasurable 11
+   annealed 35; shard gain median -0.000, MAD 0.010; best rival k2 opposite twin whole + quarter next proj_below +0.027
+   null (words shuffled): best of the shard k1 below opposite proj_below + prev quarter proj_below +0.065
+   plant UNMEASURABLE: the exact null cannot leave the program's grouping (overlap 0.35 > 0.25), no score
+
+KEY LETTERS BACK (local, the plant alone, --shard 1 --shards 29298 of wheel_programs_list_v1_nad_nulou.jsonl, else the same arguments; the anneals seed by the phase's name, the gains repeat the tries' to the third decimal)
+== latin F 0.5
+PLANT k3 prev whole + next next proj_above: FOUND, rank 1 of 2 annealed (2 programs); gain +0.094, vs single +0.030, key letters back 5/19; annealed past the filters cover (the run itself would skip it)
+== oldczech F 0.5
+PLANT k3 prev whole + next next proj_above: FOUND, rank 1 of 1 annealed (2 programs); gain +0.042, vs single +0.031, key letters back 3/19; annealed past the filters cover (the run itself would skip it)
+== oldczech F 0.85
+PLANT k3 prev whole + next next proj_above: FOUND, rank 1 of 2 annealed (2 programs); gain +0.015, vs single -0.005, key letters back 0/19; annealed past the filters cover, written (the run itself would skip it)
+
+RESULT
+- The pool's run as it stands is blind before any anneal: the family's --min-cover 0.4 skips the planted program from F 0.4 on (cover 44 % at F 0.3, 37 % at 0.4, 31 / 24 / 20 % at 0.5 / 0.7 / 0.85); at 0.85 the fewest written pieces skip it too (5041 against 5533). The manuscript itself under the plant's program: cover 14 %, written 216.
+- The redraw is not what makes the controls pass: without it the program writes 4 to 5 % of the foreign chunks at their turn (the redraw 0 %), written 5041 against 4041 at F 0.85.
+- Annealed past the filters: F 0.5 latin gain +0.094 sd 0.009, rank 1 of 40 by gain, z +6.9, best rival +0.036, key 5 of 19 letters; F 0.5 oldczech +0.042 sd 0.006, rank 2 of 39 (rival +0.047), key 3 of 19. F 0.7 both languages and F 0.85 latin (with and without the redraw): UNMEASURABLE, s3c's exact null overlaps the program 0.26 to 0.37 > 0.25, no score. F 0.85 oldczech: +0.015 sd 0.003, rank 8 of 33, z +0.7, key 0 of 19.
+- The null (words shuffled): the plant +0.016 / -0.001 / -0.042 where measured; the best program of the shard on the shuffled text +0.023 to +0.066, as high as the plant's gain at F 0.5 oldczech.
+- Prediction against the result: F 0.5 overestimated (predicted +0.15 to +0.30 and 10 to 16 letters; measured +0.094 / +0.042 and 5 / 3 letters); F 0.7 predicted at the rivals' edge, measured unmeasurable; F 0.85 as predicted (skipped by min-cover, lost when forced).
+VERDICT: brute force over the programs on a partial cipher is not enough: as run it never anneals the plant from F 0.4; forced through, at F 0.5 it picks out the program in latin only and gives back no key (5 of 19), and from F 0.7 s3c cannot score it.
+Limits: one shard (1 of 75), its two-branch k3 and k4 programs not reached; one plant text per language (no spread over plant draws; sd is over the 5 null draws); the s3c null's overlap cap and the min-cover filter both untouched for the rivals.
