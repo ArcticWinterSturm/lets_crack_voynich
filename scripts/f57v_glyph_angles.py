@@ -1,8 +1,8 @@
 """
 The angle of every glyph inside every item of the wheel of f57v, measured on the scan (RemoteFox 26 Oct 2026: "you
 need exact records of the angles of those words ... put a thread through the centre of the wheel, or a ruler, and
-copy what is on the other side, and half of the word"). Writes data/f57v_glyph_angles.tsv, which
-box.sources.wheel.glyphs() serves, and pictures of every measured item to check the cuts by eye.
+copy what is on the other side, and half of the word"). Writes the table box.sources.wheel.glyphs() serves
+(box.sources.paths.GLYPH_ANGLES, in the code bundle so that the pool has it), and pictures of every measured item to check the cuts by eye.
 
 Question  Where, in degrees, does every glyph of an item start and end?
 Items     Rings 1 to 4 as box.sources.wheel.rings() reads them (his reading: saly one item ...); their start and end

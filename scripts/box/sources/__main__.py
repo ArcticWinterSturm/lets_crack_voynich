@@ -15,6 +15,7 @@ working directory). scripts/ must be on sys.path, as for any script of the proje
                                                                 what a ruler (theta and theta + 180) or a thread
                                                                 crosses on every ring (box.wheel)
     f66r blocks [--by height] | f66r column | f66r forms       the leaf f66r; forms: the three forms of his reading
+    f66r copy                                                  renew the copy of papir_prepis.txt in the code bundle
     corpora list | corpora words LANGUAGE [--limit 50] [--tokenizer model]
     where                                                       every raw source: file, sha256, the door to it
 
@@ -74,7 +75,7 @@ def parse_args() -> argparse.Namespace:
     wheel.set_defaults(run=show_wheel)
 
     leaf = commands.add_parser("f66r", help="the leaf f66r")
-    leaf.add_argument("what", choices=("blocks", "column", "forms"))
+    leaf.add_argument("what", choices=("blocks", "column", "forms", "copy"))
     leaf.add_argument("--by", choices=("paper", "height"), default="paper")
     leaf.set_defaults(run=show_f66r)
 
@@ -182,6 +183,11 @@ def show_glyphs(args: argparse.Namespace) -> None:
 
 
 def show_f66r(args: argparse.Namespace) -> None:
+    if args.what == "copy":
+        copy = sources.f66r.write_paper_copy()
+        print(f"wrote {paths.relative(copy)}: {sources.f66r.paper_text()[1].describe()}")
+        return
+
     if args.what == "forms":
         found = sources.f66r.forms()
         print(sources.banner(file_source(paths.READINGS / "f66r.txt", "remotefox"), file_source(paths.PAPER, "remotefox-paper"), file_source(paths.PAPER_PAGE, "remotefox-paper")))
@@ -225,6 +231,7 @@ def show_where(args: argparse.Namespace) -> None:
         (paths.TOKENS, "zl", "box.sources.pages, page, lines, words"),
         (paths.READINGS_BUNDLE, "remotefox", "the same readings for the pool (page_readings bundle)"),
         (paths.PAPER, "remotefox-paper", "box.sources.f66r.lines(reading='paper'), blocks()"),
+        (paths.PAPER_COPY, "remotefox-paper", "box.sources.f66r where papir_prepis.txt is not (the pool); exact copy, same sha256 inside"),
         (paths.PAPER_PAGE, "remotefox-paper", "box.sources.f66r.forms() (a copy of the paper file)"),
         (paths.RINGS, "remotefox", "box.sources.wheel.rings, row, geometry, device"),
         (paths.F66R_COLUMNS, "scan", "box.sources.f66r.column, blocks"),

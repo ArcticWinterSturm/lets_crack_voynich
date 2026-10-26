@@ -5,8 +5,10 @@ measured on the scan, and the blocks (a word of the column of words with the sig
 Forms     "remotefox" (the default and the truth): remotefox/cteni/f66r.txt, the only file of the leaf he edits
           himself (23 Oct 2026). "paper": papir_prepis.txt in the root of the repo, his reading from paper of
           11 Oct 2026 in its own notation ((ch), (sh), (cth), {a/b}, |p|), read here into the notation of the
-          cteni files so that both load through page_readings. remotefox/remotefox_f66r_alt_prepis.md holds the
-          paper file word for word as a page; forms() checks that it does. "zl": the ZL transliteration.
+          cteni files so that both load through page_readings. Where the root of the repo is not (a machine of
+          the pool) it is read from its exact copy in the code bundle, box/sources/data/papir_prepis.json, and
+          the Source says so (paper_text). remotefox/remotefox_f66r_alt_prepis.md holds the paper file word for
+          word as a page; forms() checks that it does (only where the repo is). "zl": the ZL transliteration.
 Columns   data/f66r_sloupce.tsv: 15 words and 34 signs with their heights on the scan and the line nearest to
           each; the text of each is his (cteni loci f66r.1 to f66r.15 the words, f66r.16 to f66r.49 the signs, in
           the order of the table).
@@ -20,8 +22,11 @@ from __future__ import annotations
 
 import re
 import csv
+import json
 import difflib
+import hashlib
 import page_readings
+from pathlib import Path
 from typing import Literal
 from dataclasses import dataclass
 
@@ -36,6 +41,7 @@ from box.sources.provenance import file_source
 PAGE = "f66r"
 PAPER_SIGN = 8
 PAPER_TEXT = 14
+PAPER_NOTE = "11 Oct 2026, read into the notation of remotefox/cteni"
 WORD_LOCI = range(1, 16)
 SIGN_LOCI = range(16, 50)
 PAPER_BLOCK = re.compile(r"## Přepis\n\n```\n(.*?)\n```", re.DOTALL)
@@ -59,7 +65,7 @@ def paper_lines(alphabet: Alphabet = CANON) -> list[list[Word]]:
     Raises:
         ValueError: When the paper file has another number of lines than ZL.
     """
-    source = file_source(paths.PAPER, "remotefox-paper", "11 Oct 2026, read into the notation of remotefox/cteni")
+    _, source = paper_text()
     text = [row for row in paper_rows() if row.text]
     with paths.in_data():
         kinds = page_readings.zl_kinds(PAGE)
@@ -77,11 +83,39 @@ def paper_lines(alphabet: Alphabet = CANON) -> list[list[Word]]:
 def paper_rows() -> list[PaperRow]:
     """The rows of papir_prepis.txt that hold something: the word of the first column, the sign, the line."""
     out = []
-    for raw in paths.PAPER.read_text(encoding="utf-8").splitlines():
+    text, _ = paper_text()
+    for raw in text.splitlines():
         if not raw.strip() or raw.startswith("#"):
             continue
         out.append(PaperRow(raw[:PAPER_SIGN].strip(), raw[PAPER_SIGN:PAPER_TEXT].strip(), " ".join(raw[PAPER_TEXT:].split())))
     return out
+
+
+def paper_text() -> tuple[str, Source]:
+    """
+    The text of papir_prepis.txt and what it was read from: his file in the root of the repo where it is, its exact
+    copy in the code bundle (paths.PAPER_COPY) where it is not, as on a machine of the pool. Both carry the sha256
+    of the same bytes; the name of the Source says which file was read.
+
+    Raises:
+        ValueError: When the copy's text does not hash to the sha256 it carries.
+    """
+    if paths.PAPER.exists():
+        return paths.PAPER.read_text(encoding="utf-8"), file_source(paths.PAPER, "remotefox-paper", PAPER_NOTE)
+
+    copy = json.loads(paths.PAPER_COPY.read_text(encoding="utf-8"))
+    if hashlib.sha256(copy["text"].encode("utf-8")).hexdigest() != copy["sha256"]:
+        raise ValueError(f"{paths.relative(paths.PAPER_COPY)}: the text does not match its sha256")
+    note = f"exact copy of {copy['source']}, which is not on this machine; {PAPER_NOTE}"
+    return copy["text"], Source(paths.relative(paths.PAPER_COPY), copy["sha256"], "remotefox-paper", note)
+
+
+def write_paper_copy() -> Path:
+    """paths.PAPER_COPY from papir_prepis.txt: its bytes as text and their sha256 (needs the repo, not the pool)."""
+    raw = paths.PAPER.read_bytes()
+    copy = {"source": paths.relative(paths.PAPER), "sha256": hashlib.sha256(raw).hexdigest(), "text": raw.decode("utf-8")}
+    paths.PAPER_COPY.write_text(json.dumps(copy, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return paths.PAPER_COPY
 
 
 def as_cteni(paper: str) -> str:
@@ -194,13 +228,15 @@ def line_differences(locus: str, mine: list[tuple[str, ...]], theirs: list[tuple
 
 def label_differences() -> list[Difference]:
     """The label at the foot: on paper only as a note under the text (# ...), in cteni the last locus."""
-    note = [raw[1:].strip() for raw in paths.PAPER.read_text(encoding="utf-8").splitlines() if raw.startswith("#")][-1]
+    text, _ = paper_text()
+    note = [raw[1:].strip() for raw in text.splitlines() if raw.startswith("#")][-1]
     mine = manuscript.page(PAGE, kind="L").lines()[-1]
     return line_differences(mine[0].locus, [w.variants for w in mine], [(paper_eva(w),) for w in re.split(r"[\s,]+", note)])
 
 
 def page_differences() -> list[Difference]:
-    paper = [raw.rstrip() for raw in paths.PAPER.read_text(encoding="utf-8").splitlines()]
+    text, _ = paper_text()
+    paper = [raw.rstrip() for raw in text.splitlines()]
     block = PAPER_BLOCK.search(paths.PAPER_PAGE.read_text(encoding="utf-8"))
     if block is None:
         raise ValueError(f"{paths.relative(paths.PAPER_PAGE)}: no block under ## Přepis")

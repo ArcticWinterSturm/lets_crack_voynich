@@ -25,6 +25,7 @@ RAW = {
     "f57v_polozky": re.compile(r"f57v_polozky"),
     "f66r_sloupce": re.compile(r"f66r_sloupce"),
     "period": re.compile(r"Path\([\"']period[\"']\)|/\s*[\"']period[\"']|[\"']period/"),
+    "bundled data": re.compile(r"sources/data|glyph_angles\.tsv"),
 }
 HEADER = "# script<TAB>raw source it opens itself; may only shrink (tests/box/test_sources_only_door.py)"
 
@@ -69,11 +70,13 @@ def test_the_patterns_catch_the_ways_scripts_open_the_files():
         "tokens.tsv": 'TABLE = Path("corpus/tokens.tsv")',
         "f57v_prstence": 'RINGS_TABLE = Path("f57v_prstence.tsv")',
         "period": 'sorted(Path("period").glob("*.txt"))',
+        "bundled data": 'Path("../scripts/box/sources/data/f57v_glyph_angles.tsv")',
     }
     for name, line in caught.items():
         assert RAW[name].search(line), name
     assert RAW["period"].search('DATA / "period"') and RAW["period"].search('open(f"period/{name}.txt")')
     assert not RAW["period"].search('"a period of the text"')
+    assert RAW["papir_prepis"].search('BUNDLE / "papir_prepis.json"') and RAW["bundled data"].search('"f57v_glyph_angles.tsv"')
 
 
 if __name__ == "__main__":

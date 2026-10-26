@@ -13,8 +13,8 @@ Geometry  a click is a place of the row (360 / 68 degrees); the row is seventeen
 Centre    the words inside ring 4 as the drawings of the wheel have them (f57v_drawing.ALONG and RAYS: otodaram,
           not ZL's otodara[g:m]), with his readings of f57v_reading.CENTRE (ara?arar -> aralarar).
 Glyphs    glyphs(ring): every item with the angle of every glyph (an EVA letter or a numbered sign) and of every unit
-          of the canon over them, measured on the scan by scripts/f57v_glyph_angles.py (data/f57v_glyph_angles.tsv,
-          the method and its precision in its docstring). Rings 1 to 4 as rings() has them, ring 0 the inscriptions
+          of the canon over them, measured on the scan by scripts/f57v_glyph_angles.py (paths.GLYPH_ANGLES, in the
+          code bundle; the method and its precision in its docstring). Rings 1 to 4 as rings() has them, ring 0 the inscriptions
           of the centre (four along an arc, four along a ray), ring 5 the word dairal outside ring 1.
 """
 
@@ -188,7 +188,7 @@ def check_against_rings(found: dict[int, list[GlyphItem]]) -> None:
         measured = [(item.text, item.start, item.end) for item in found[ring]]
         today = [(item.text, item.start, item.end) for item in items_of_ring]
         if measured != today:
-            raise ValueError(f"data/f57v_glyph_angles.tsv was measured over other items of ring {ring} than rings() gives; rerun scripts/f57v_glyph_angles.py")
+            raise ValueError(f"{paths.relative(paths.GLYPH_ANGLES)} was measured over other items of ring {ring} than rings() gives; rerun scripts/f57v_glyph_angles.py")
 
 
 def pieces(text: str) -> tuple[str, ...]:
