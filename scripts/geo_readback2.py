@@ -25,7 +25,8 @@ Space 2a (new axes against wave 1):
            of box.wheel.LAYOUTS, independent or stacked (a disc turns the discs inside it), and which disc the scribe
            turns (the agent's: disc 0 with ring 1 stands, as box.wheel). What a machine can see of that is which
            of rings 1, 3, 4 turn against the row: seven geometries (GEOMETRIES: T34 = wave 1's 12|34, T2 = wave
-           1's 1|2|34, T3, T4, T23, T234, NONE = 1234 with no state); the pointer is ring 4's beak when ring 4
+           1's 1|2|34, T3, T4, T23, T234; NONE = 1234, no state, is out: a static code book shows in statistics,
+           RemoteFox 27 Oct); the pointer is ring 4's beak when ring 4
            turns, else ring 3's, else ring 1's; batches that cannot tell two geometries apart are merged
            (equivalents, listed in the output).
   output   ring 3 (wave 1), ring 1, alternation 1-3 or 3-1 (his: "the whole item of ring 1 or 3"; the graph of the
@@ -70,6 +71,12 @@ Sieve     never a cut, a listing for every writer (batch x direction, key line p
           settings, a page of SIEVE_WORDS words each, against hands 2 and 3 (band 0.5-2 x); the edge of I214
           (I(last unit; first unit of the next word), >= 0.15 bit); how many writers hit both bands, the edge, all.
           f76r.3 written exactly (`beside`, start free, against dealt wheels).
+Structure the winning machine's (e - F) on the full plants it did not write (Fable): above T + 50 on any = it reads
+          structure, (a) falls to a candidate needing the labels and a reading for the eyes.
+Parts     the batches grouped into blocks (shared tables) and dealt to parts by measured work (batch_cost: rows x
+          the seconds a row costs by unit, shape, output and step, one thread, x86; longest first to the lightest
+          part), so a part is ~30-45 min of one core; job names geo_readback2b_* (phase A Timm x 5 + power +
+          sieve, phase B full plants, phase C f66r + beside).
 Eyes      merge prints f66r line by line for the 20 machines furthest above the dealt wheels less their floor, and the best machine of
           every null family's best draw, in its best language of the 75 (sign | word = classes; ? a slip).
 Not built the glyph piece (unreadable); the beak shape where the output ring and the reading beak turn together
@@ -78,7 +85,7 @@ Not built the glyph piece (unreadable); the beak shape where the output ring and
           jump rules (wave 3); a second state for a third disc turned by the key (one turned disc a machine).
 
 Run from data/:
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py jobs   (geo_readback2_controls_jobs.txt first, merge them, then geo_readback2_manuscript_jobs.txt)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py jobs   (phase A, merge, phase B, merge, phase C)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py run --space 2a --text plantA1 --searches real --shard 0 --shards 12 --checkpoint x.json
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2_*.json > geo_readback2_run.txt   (the verdict: geo_readback2_floor.py)
 """
@@ -160,7 +167,7 @@ GEOMETRIES = {
     "T234": Geometry("T234", frozenset({1}), -1, 1, "1|234; stacked: 1|2|34, 1|23|4, 1|2|3|4 turning the disc of ring 2"),
     "NONE": Geometry("NONE", frozenset(), 0, 4, "1234: one disc, nothing turns (no state)"),
 }
-SPACE_GEOMETRIES = {"2a": tuple(GEOMETRIES), "2b": ("T34", "T2")}
+SPACE_GEOMETRIES = {"2a": tuple(g for g in GEOMETRIES if g != "NONE"), "2b": ("T34", "T2")}
 
 
 @dataclass(frozen=True)
@@ -1067,39 +1074,119 @@ def make_text(name: str, space: str, page: gr.Page, world: gr.World) -> tuple[gr
     return plant(page, world, PLANTS[space][name], random.Random(SEED + sum(map(ord, name))))
 
 
-def shard_range(space: str, shard: int, shards: int, limit: int = 0) -> tuple[int, int]:
-    """
-    The batches [lo, hi) of a shard: contiguous, so the steps of a block share their reading tables; `limit` keeps
-    the first batches only (a small run end to end: try, tests).
-    """
-    n = batch_limit(space, limit)
-    return n * shard // shards, n * (shard + 1) // shards
+def block_key(batch: Batch) -> tuple:
+    """What a block of batches shares: the reading tables (everything but the step)."""
+    return (batch.unit, batch.shape, batch.piece, batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue)
 
 
-def search(reader: Reader, page, wheel: Wheel, space: str, lo: int, hi: int, progress, label: str, scores: np.ndarray, read: np.ndarray, start: int = 0) -> None:
-    """The batches lo..hi of a space read on one page and wheel, into scores / read (indexed from batch lo's first machine)."""
+@functools.cache
+def blocks(space: str, limit: int = 0) -> tuple[tuple[int, ...], ...]:
+    """The batches of a space (the first `limit` only, for a small run end to end) grouped into blocks."""
+    out: dict[tuple, list[int]] = {}
+    for k, batch in enumerate(space_batches(space)[: batch_limit(space, limit)]):
+        out.setdefault(block_key(batch), []).append(k)
+    return tuple(tuple(v) for v in out.values())
+
+
+COST_STEP = {
+    "letter": {"none": 1.6, "one": 2.4, "quarter": 2.4, "running": 5.1, "letter": 3.6, "length": 1.2, "wordlast": 2.7, "cipherlast": 1.2, "cipherclass": 1.2},
+    "verbose": {"none": 0.8, "one": 0.8, "quarter": 0.9, "running": 1.4, "letter": 1.0, "length": 0.7, "wordlast": 2.3, "cipherlast": 0.8, "cipherclass": 0.8},
+}
+COST_SHAPE = {"letter": {"thread": 1.0, "ruler": 1.35, "beak": 1.4}, "verbose": {"thread": 1.0, "ruler": 1.1, "beak": 1.1}}
+COST_ALTERNATING = {"letter": 1.45, "verbose": 1.1}
+COST_MECHANISM = {"letter": 1.4, "verbose": 1.0}
+COST_BUILD = {"letter": 1.0, "verbose": 0.3}
+COST_ROWS = 216
+TEXT_COST = {"manuscript": 1.0, "plant": 1.5, "timm": 1.5}
+PART_SECONDS = 2100.0
+PART_OVERHEAD = 90.0
+
+
+def batch_cost(space: str, batch: Batch) -> float:
+    """
+    Seconds of one batch on f66r at one thread (x86), from blocks timed on 27 Oct (f66r and plantA1, every unit x
+    shape x output, the steps, the mechanisms of 2b): the step's seconds at 216 keys, scaled to the batch's keys
+    (0.06 + 0.94 x keys / 216: a pass has a fixed part), x shape, alternation and the arrow / pass mechanisms.
+    """
+    keys = len(space_members(space, batch.geometry))
+    seconds = COST_STEP[batch.unit][batch.step] * (0.06 + 0.94 * keys / COST_ROWS) * COST_SHAPE[batch.unit][batch.shape]
+    if batch.alternating:
+        seconds *= COST_ALTERNATING[batch.unit]
+    if batch.e16 == "arrow" or batch.trigger == "pass":
+        seconds *= COST_MECHANISM[batch.unit]
+    return seconds
+
+
+def block_cost(space: str, block: tuple[int, ...]) -> float:
+    """A block's batches and its reading tables, built once (twice when the output alternates)."""
+    batches = space_batches(space)
+    first = batches[block[0]]
+    return COST_BUILD[first.unit] * (2 if first.alternating else 1) + sum(batch_cost(space, batches[k]) for k in block)
+
+
+def search_cost(space: str, limit: int = 0) -> float:
+    """Seconds of one search (a text on one wheel) over the whole space on f66r at one thread."""
+    return sum(block_cost(space, block) for block in blocks(space, limit))
+
+
+def text_kind(text: str) -> str:
+    return "manuscript" if text == "manuscript" else "timm" if text in TIMMS else "plant"
+
+
+def parts_for(space: str, text: str) -> int:
+    """How many parts a search of this text is cut into: ~PART_SECONDS of one core each, its overhead included."""
+    seconds = search_cost(space) * TEXT_COST[text_kind(text)]
+    return max(1, math.ceil(seconds / (PART_SECONDS - PART_OVERHEAD)))
+
+
+@functools.cache
+def assignment(space: str, shards: int, limit: int = 0) -> tuple[tuple[int, ...], ...]:
+    """
+    The blocks dealt to `shards` parts by the longest-processing-time rule on their measured cost (the costliest
+    block first, always to the lightest part): parts of equal work, not of equal count. Every part: its batches.
+    """
+    loads = [0.0] * shards
+    parts: list[list[int]] = [[] for _ in range(shards)]
+    for block in sorted(blocks(space, limit), key=lambda b: (-block_cost(space, b), b)):
+        k = min(range(shards), key=lambda i: (loads[i], i))
+        loads[k] += block_cost(space, block)
+        parts[k] += block
+    return tuple(tuple(sorted(part)) for part in parts)
+
+
+def shard_batches(space: str, shard: int, shards: int, limit: int = 0) -> tuple[int, ...]:
+    return assignment(space, shards, limit)[shard]
+
+
+def shard_machines(space: str, batches: tuple[int, ...]) -> np.ndarray:
+    """The global machine index of every place of a part's score vector (its batches' machines in order)."""
     layout = space_layout(space)
-    base = layout[lo][0]
-    for k in range(lo + start, hi):
-        batch = space_batches(space)[k]
+    return np.concatenate([np.arange(layout[k][0], layout[k][0] + layout[k][1]) for k in batches]) if batches else np.zeros(0, dtype=np.int64)
+
+
+def search(reader: Reader, page, wheel: Wheel, space: str, batches: tuple[int, ...], progress, label: str, scores: np.ndarray, read: np.ndarray, start: int = 0, stop: int | None = None) -> None:
+    """The part's batches[start:stop] read on one page and wheel, into scores / read (the part's machines in order)."""
+    layout = space_layout(space)
+    at = sum(layout[k][1] for k in batches[:start])
+    for i in range(start, len(batches) if stop is None else stop):
+        batch = space_batches(space)[batches[i]]
         members = list(space_members(space, batch.geometry))
         total, explained = reader.run(page, wheel, batch, members)
-        at = layout[k][0] - base
         scores[at : at + len(members)] = total
         read[at : at + len(members)] = explained.mean(1)
-        progress.advance(1, f"{label} {k - lo + 1}/{hi - lo}")
+        at += len(members)
+        progress.advance(1, f"{label} {i + 1}/{len(batches)}")
 
 
-def language_top(reader: Reader, page, wheel: Wheel, space: str, lo: int, scores: np.ndarray, top: int = gr.LANG_TOP) -> list[list]:
-    """For the shard's machines with the best Latin score: [machine index, best language, its score, Latin score]."""
+def language_top(reader: Reader, page, wheel: Wheel, space: str, machines: np.ndarray, scores: np.ndarray, top: int = gr.LANG_TOP) -> list[list]:
+    """For the part's machines with the best Latin score: [machine index, best language, its score, Latin score]."""
     model, names = reader.languages()
-    base = space_layout(space)[lo][0]
     out = []
     for at in np.argsort(-scores)[:top]:
-        machine = machine_at(space, base + int(at))
+        machine = machine_at(space, int(machines[at]))
         values, _ = reader.run(page, wheel, machine.batch, [machine.member] * len(names), model)
         best = int(values.argmax())
-        out.append([base + int(at), names[best], round(float(values[best]), 2), round(float(scores[at]), 2)])
+        out.append([int(machines[at]), names[best], round(float(values[best]), 2), round(float(scores[at]), 2)])
     return out
 
 
@@ -1138,11 +1225,11 @@ def run(args: argparse.Namespace) -> None:
     print(box.header(sources.banner(*page.provenance)))
     world = gr.World.build()
     text, _ = make_text(args.text, args.space, page, world)
-    lo, hi = shard_range(args.space, args.shard, args.shards, args.limit)
-    layout = space_layout(args.space)
-    size = (layout[hi - 1][0] + layout[hi - 1][1]) - layout[lo][0]
+    batches = shard_batches(args.space, args.shard, args.shards, args.limit)
+    machines = shard_machines(args.space, batches)
+    size = len(machines)
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = load(path, box.sha) or {"space": args.space, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "registration": box.sha, "searches": {}}
+    record = load(path, box.sha) or {"space": args.space, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "searches": {}}
     state: dict[str, dict] = {}
     for name, got in record["searches"].items():
         state[name] = {"scores": decode_array(got["scores"]), "read": decode_array(got["read"], np.uint8) / 255, "done": got["done"], "seconds": got["seconds"], "languages": got.get("languages")}
@@ -1152,8 +1239,8 @@ def run(args: argparse.Namespace) -> None:
         if path is not None:
             gr.save(path, record, push=args.job is not None)
 
-    done = sum(s["done"] for s in state.values() if s["done"] <= hi - lo)
-    progress = report.Progress(report.job_name(path), total=len(args.searches) * (hi - lo), part=args.space, unit="batch", done=done, checkpoint=checkpoint)
+    done = sum(s["done"] for s in state.values())
+    progress = report.Progress(report.job_name(path), total=len(args.searches) * len(batches), part=args.space, unit="batch", done=done, checkpoint=checkpoint)
     reader = Reader(world, args.tol)
     real = Wheel(world.real)
     for search_name in args.searches:
@@ -1163,15 +1250,15 @@ def run(args: argparse.Namespace) -> None:
         family, _, draw = search_name.partition(":")
         unit, wheel = (text, real) if family == "real" else null_wheel(family, text, real, int(draw))
         started = time.time()
-        while s["done"] < hi - lo:
-            search(reader, unit, wheel, args.space, lo, lo + s["done"] + 1, progress, f"{args.text} {search_name}", s["scores"], s["read"], start=s["done"])
+        while s["done"] < len(batches):
+            search(reader, unit, wheel, args.space, batches, progress, f"{args.text} {search_name}", s["scores"], s["read"], start=s["done"], stop=s["done"] + 1)
             s["done"] += 1
             s["seconds"] += time.time() - started
             started = time.time()
-        s["languages"] = language_top(reader, unit, wheel, args.space, lo, s["scores"])
+        s["languages"] = language_top(reader, unit, wheel, args.space, machines, s["scores"])
         s["seconds"] += time.time() - started
         best = int(np.nanargmax(s["scores"]))
-        print(f"{search_name}: best {s['scores'][best]:.1f} ({machine_at(args.space, layout[lo][0] + best).describe()}), {s['seconds']:.0f} s", flush=True)
+        print(f"{search_name}: best {s['scores'][best]:.1f} ({machine_at(args.space, int(machines[best])).describe()}), {s['seconds']:.0f} s", flush=True)
         progress.put(f"{search_name} done", force=True)
     record["finished"] = True
     progress.finish()
@@ -1366,7 +1453,13 @@ before any pool run, after the local smoke look (the first 9 batches of each spa
   wheel family (the signs and lines families keep the real wheel on both sides and need none), for f66r, the
   plants and the power plants alike; no global floor; G raw beside. The floor is the largest of the five
   seeds, not the median (decided now). (a) also needs the best machine to explain >= 0.15 of f66r's words
-  (read): an excess without reading is no reading."""
+  (read): an excess without reading is no reading.
+after phase A was dropped (27 BLAS threads a job, unequal parts), still before any look at f66r in the pool:
+  NONE (1234, no state) out of the search and the verdict (RemoteFox: a static code book without state is seen by
+  statistics; the program must go through another ring depending on the turn). For a winning machine of (a) the
+  floor-corrected excess (e - F) on the space's full plants it did not write: above T + 50 on any of them = a
+  reader of structure, (a) falls to 'candidate, the labels' second witness and a reading for the eyes needed'
+  (Fable). Parts balanced by measured work and named geo_readback2b_* (the dropped phase A's names stay unused)."""
 
 MEANING = """\
 (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
@@ -1467,9 +1560,16 @@ def used_size(space: str, limit: int) -> int:
     return start + n
 
 
-SHARDS = {"2a": 6, "2b": 2}
-POWER_SHARDS = {"2a": 40, "2b": 48}
-SIEVE_SHARDS = {"2a": 10, "2b": 14}
+POWER_PLANT_SECONDS = 15.0
+SIEVE_WRITER_SECONDS = 1.2
+
+
+def power_parts(space: str) -> int:
+    return max(1, math.ceil(len(power_classes(space)) * POWER_REPLICATES * POWER_PLANT_SECONDS / (PART_SECONDS - PART_OVERHEAD)))
+
+
+def sieve_parts(space: str) -> int:
+    return max(1, math.ceil(len(sieve_writers(space)) * SIEVE_WRITER_SECONDS / (PART_SECONDS - PART_OVERHEAD)))
 
 
 def jobs(args: argparse.Namespace) -> None:
@@ -1483,18 +1583,19 @@ def jobs(args: argparse.Namespace) -> None:
         for text in texts_of(space):
             target = manuscript if text == "manuscript" else controls
             searches = ["real"] + [f"{family}:{k}" for family, draws in draws_of(text) for k in range(1, draws + 1)]
+            parts = parts_for(space, text)
             for search in searches:
-                for shard in range(SHARDS[space]):
+                for shard in range(parts):
                     tag = search.replace(":", "")
-                    target.append(f"geo_readback2: run --space {space} --text {text} --searches {search} --shard {shard} --shards {SHARDS[space]} --job geo_readback2_{space}_{text}_{tag}_{shard:02d}")
-        for shard in range(POWER_SHARDS[space]):
-            controls.append(f"geo_readback2: power --space {space} --shard {shard} --shards {POWER_SHARDS[space]} --job geo_readback2_{space}_power_{shard:02d}")
-        for shard in range(SIEVE_SHARDS[space]):
-            controls.append(f"geo_readback2: sieve --space {space} --shard {shard} --shards {SIEVE_SHARDS[space]} --job geo_readback2_{space}_sieve_{shard:02d}")
-    manuscript.append("geo_readback2: beside --job geo_readback2_beside")
+                    target.append(f"geo_readback2: run --space {space} --text {text} --searches {search} --shard {shard} --shards {parts} --job geo_readback2b_{space}_{text}_{tag}_{shard:02d}")
+        for shard in range(power_parts(space)):
+            controls.append(f"geo_readback2: power --space {space} --shard {shard} --shards {power_parts(space)} --job geo_readback2b_{space}_power_{shard:02d}")
+        for shard in range(sieve_parts(space)):
+            controls.append(f"geo_readback2: sieve --space {space} --shard {shard} --shards {sieve_parts(space)} --job geo_readback2b_{space}_sieve_{shard:02d}")
+    manuscript.append("geo_readback2: beside --job geo_readback2b_beside")
     phase_a = [line for line in controls if re.search(r"_timm|_power_|_sieve_", line)]
     phase_b = [line for line in controls if line not in phase_a]
-    for path, lines in ((args.out, controls), (args.out_manuscript, manuscript), ("geo_readback2_phaseA_jobs.txt", phase_a), ("geo_readback2_phaseB_jobs.txt", phase_b)):
+    for path, lines in ((args.out, controls), (args.out_manuscript, manuscript), ("geo_readback2_phaseA_jobs.txt", phase_a), ("geo_readback2_phaseB_jobs.txt", phase_b), ("geo_readback2_phaseC_jobs.txt", manuscript)):
         Path(path).write_text("\n".join(lines) + "\n")
         print(f"{len(lines)} jobs -> {path}")
 
