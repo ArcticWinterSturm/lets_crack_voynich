@@ -1,0 +1,540 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: bench_written_out (a) bench | word against the page, MI
+registered 2026-10-26T14:24:18Z before any measurement; rule sha256 d540d0a4f712eeca5fefaa7795b0591d6726a43f7dada900761ce9ec5459eaa7
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out (a) bench | word against the page, MI",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "page 0.2",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "page 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "cont 0.2",
+     "cont 0.4"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "page 0.2",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "Seen before the run (descriptive only, no measure, no null): per hand forms 1801 / 2237 / 2565 (benches 995 / 523 /\n  402); words with both forms on >= 2 pages 51 / 31 / 37 on 616 / 629 / 708 tokens; the prefix sorts the forms\n  (ckhy 26 against keey 21 in hand 1; chckhy 72 against chkeey 4 and qockhy 1 against qokeey 98 in hand 2).\nMine (the agent's, before the run):\n  (a) MI: the page plant 0.2 under z 3 (T1b' had z 0.34 at 0.2 on similar counts), so K1 fails; 0.4 near 3.\n  (a') cross: the plants found; hands 2 and 3 z >= 3, hand 1 under.\n  (b) continuation | word and page: z < 3 in at least two hands (inside one word on one page little is left).\n  (b-hand): the page plant leaks in (its K2 fails), and the manuscript z >= 3 in hands 2 and 3.\n  Reading: page, not continuation; the prefix (beside) carries most of the choice.\nRules (fixed before the run; box.control per measure, per hand by \"holds\"):\n  (a)  holds z >= 3; K1 \"page 0.2\" and K1 0.4 \"page 0.4\" median z >= 3; K2 \"0 dealt\", \"cont 0.2\", \"cont 0.4\"\n       z >= 3 in at most 0.1 of their texts; power 0.5 x the median excess of \"page 0.2\".\n  (a') the same on cross_z; power on the z scale (0.5 x the median cross_z of \"page 0.2\", sd 1).\n  (b)  holds z >= 3; K1 \"cont 0.2\", \"cont 0.4\" median z >= 3; K2 \"0 dealt\", \"page 0.2\", \"page 0.4\" z >= 3 in at\n       most 0.1; power 0.5 x the median excess of \"cont 0.2\".\n  (b-hand) as (b) without the page in the key.\n  Page reading: (a) or (a') with its checks passed holds in >= 2 hands. Continuation reading: (b) with its checks\n  passed holds in >= 2 hands. Winner: the one that holds alone; \"both\"; \"neither\" when both have passed checks and\n  neither holds; otherwise undecided. The word of the question (\"the choice goes with the page\"): \"holds\" if the\n  page reading holds, \"no\" if (a) or (a') says no in >= 2 hands with passed checks, \"weak\" if they pass but have\n  no power, \"undecided\" if every page check failed.",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "23fdbfaab2c090de7b038a35a88d08848b825f2af7705677cf871683fd617ddb",
+ "seed": 26102611
+}
+END REGISTRATION
+prediction (written before the run):
+  Seen before the run (descriptive only, no measure, no null): per hand forms 1801 / 2237 / 2565 (benches 995 / 523 /
+    402); words with both forms on >= 2 pages 51 / 31 / 37 on 616 / 629 / 708 tokens; the prefix sorts the forms
+    (ckhy 26 against keey 21 in hand 1; chckhy 72 against chkeey 4 and qockhy 1 against qokeey 98 in hand 2).
+  Mine (the agent's, before the run):
+    (a) MI: the page plant 0.2 under z 3 (T1b' had z 0.34 at 0.2 on similar counts), so K1 fails; 0.4 near 3.
+    (a') cross: the plants found; hands 2 and 3 z >= 3, hand 1 under.
+    (b) continuation | word and page: z < 3 in at least two hands (inside one word on one page little is left).
+    (b-hand): the page plant leaks in (its K2 fails), and the manuscript z >= 3 in hands 2 and 3.
+    Reading: page, not continuation; the prefix (beside) carries most of the choice.
+  Rules (fixed before the run; box.control per measure, per hand by "holds"):
+    (a)  holds z >= 3; K1 "page 0.2" and K1 0.4 "page 0.4" median z >= 3; K2 "0 dealt", "cont 0.2", "cont 0.4"
+         z >= 3 in at most 0.1 of their texts; power 0.5 x the median excess of "page 0.2".
+    (a') the same on cross_z; power on the z scale (0.5 x the median cross_z of "page 0.2", sd 1).
+    (b)  holds z >= 3; K1 "cont 0.2", "cont 0.4" median z >= 3; K2 "0 dealt", "page 0.2", "page 0.4" z >= 3 in at
+         most 0.1; power 0.5 x the median excess of "cont 0.2".
+    (b-hand) as (b) without the page in the key.
+    Page reading: (a) or (a') with its checks passed holds in >= 2 hands. Continuation reading: (b) with its checks
+    passed holds in >= 2 hands. Winner: the one that holds alone; "both"; "neither" when both have passed checks and
+    neither holds; otherwise undecided. The word of the question ("the choice goes with the page"): "holds" if the
+    page reading holds, "no" if (a) or (a') says no in >= 2 hands with passed checks, "weak" if they pass but have
+    no power, "undecided" if every page check failed.
+changes of the tool after an earlier look (known before this run):
+  none
+CONTROL box.control 0.1: bench_written_out (a') the same, cross-word correlation of the page
+registered 2026-10-26T14:24:18Z before any measurement; rule sha256 9d059363f4b21b4e1501d92faa3e22524383d1f3fb1b0dc9d7caae7e47c68708
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out (a') the same, cross-word correlation of the page",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "page 0.2",
+    "condition": "cross_z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "page 0.4",
+    "condition": "cross_z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "cont 0.2",
+     "cont 0.4"
+    ],
+    "condition": "cross_z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "cross_z >= 3",
+  "power": {
+   "effect": "cross_z",
+   "power": 0.8,
+   "reference": "page 0.2",
+   "sd": "one",
+   "share": 0.5
+  },
+  "prediction": "see (a)",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "23fdbfaab2c090de7b038a35a88d08848b825f2af7705677cf871683fd617ddb",
+ "seed": 26102612
+}
+END REGISTRATION
+prediction (written before the run):
+  see (a)
+changes of the tool after an earlier look (known before this run):
+  none
+CONTROL box.control 0.1: bench_written_out (b) bench | word without continuation, page against the continuation
+registered 2026-10-26T14:24:18Z before any measurement; rule sha256 7b26300f4ddaa6bac4eeca5ca5d87563526817b6d349268072e994c28a47c3c2
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out (b) bench | word without continuation, page against the continuation",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "cont 0.2",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "cont 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.2",
+     "page 0.4"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "cont 0.2",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see (a)",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "23fdbfaab2c090de7b038a35a88d08848b825f2af7705677cf871683fd617ddb",
+ "seed": 26102613
+}
+END REGISTRATION
+prediction (written before the run):
+  see (a)
+changes of the tool after an earlier look (known before this run):
+  none
+CONTROL box.control 0.1: bench_written_out (b-hand) the same without the page in the key
+registered 2026-10-26T14:24:18Z before any measurement; rule sha256 11bab8d1f69e8e442dccdb3c3e6b9d06c71d1a25ba99a07afac0b390eb97dcc4
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out (b-hand) the same without the page in the key",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "cont 0.2",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "cont 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.2",
+     "page 0.4"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "cont 0.2",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see (a)",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "23fdbfaab2c090de7b038a35a88d08848b825f2af7705677cf871683fd617ddb",
+ "seed": 26102614
+}
+END REGISTRATION
+prediction (written before the run):
+  see (a)
+changes of the tool after an earlier look (known before this run):
+  none
+
+==============================================================================================================
+THE FORMS IN THE MANUSCRIPT (high signs in a bench or bare with e after them)
+
+  hand 1: 1801 forms (995 benches, 806 written out) on 112 pages; 102 words with ? and 1107 bare signs with ch after them left out
+    words with both forms on >= 2 pages: 51, tokens 616
+    the brief's pairs (bench / written out, pages):
+      ckhy / keey: 26 / 21, 38 pages
+      qockhy / qokeey: 12 / 34, 31 pages
+      ockhy / okeey: 4 / 31, 17 pages
+      chckhy / chkeey: 15 / 7, 21 pages
+      shckhy / shkeey: 4 / 1, 5 pages
+      cthy / teey: 95 / 4, 52 pages
+      qocthy / qoteey: 6 / 9, 13 pages
+      octhy / oteey: 2 / 13, 14 pages
+      chcthy / chteey: 19 / 0, 18 pages
+      shcthy / shteey: 5 / 0, 5 pages
+    share of benches by the continuation class (forms with >= 2 e, where a bench is possible):
+      y      0.70 of 642
+      dy     0.33 of 6
+      other  0.77 of 709
+    share of benches by the prefix (>= 2 e, the commonest prefixes):
+      (none)   0.91 of 717
+      qo       0.41 of 144
+      o        0.24 of 124
+      ch       0.89 of 83
+      y        0.12 of 58
+      cho      0.76 of 55
+      sho      0.83 of 24
+      sh       0.91 of 22
+
+  hand 2: 2237 forms (523 benches, 1714 written out) on 46 pages; 41 words with ? and 585 bare signs with ch after them left out
+    words with both forms on >= 2 pages: 31, tokens 629
+    the brief's pairs (bench / written out, pages):
+      ckhy / keey: 4 / 6, 9 pages
+      qockhy / qokeey: 1 / 98, 27 pages
+      ockhy / okeey: 3 / 22, 15 pages
+      chckhy / chkeey: 72 / 4, 35 pages
+      shckhy / shkeey: 33 / 0, 15 pages
+      cthy / teey: 5 / 5, 8 pages
+      qocthy / qoteey: 1 / 10, 8 pages
+      octhy / oteey: 3 / 24, 16 pages
+      chcthy / chteey: 31 / 0, 18 pages
+      shcthy / shteey: 14 / 0, 7 pages
+    share of benches by the continuation class (forms with >= 2 e, where a bench is possible):
+      y      0.57 of 640
+      dy     0.17 of 500
+      other  0.41 of 177
+    share of benches by the prefix (>= 2 e, the commonest prefixes):
+      qo       0.05 of 373
+      ch       0.96 of 172
+      o        0.12 of 171
+      (none)   0.50 of 131
+      y        0.04 of 80
+      sh       1.00 of 72
+      che      0.97 of 64
+      ol       0.02 of 60
+
+  hand 3: 2565 forms (402 benches, 2163 written out) on 31 pages; 62 words with ? and 889 bare signs with ch after them left out
+    words with both forms on >= 2 pages: 37, tokens 708
+    the brief's pairs (bench / written out, pages):
+      ckhy / keey: 2 / 20, 14 pages
+      qockhy / qokeey: 4 / 167, 24 pages
+      ockhy / okeey: 2 / 97, 21 pages
+      chckhy / chkeey: 44 / 2, 20 pages
+      shckhy / shkeey: 22 / 1, 9 pages
+      cthy / teey: 1 / 8, 5 pages
+      qocthy / qoteey: 1 / 22, 15 pages
+      octhy / oteey: 4 / 67, 20 pages
+      chcthy / chteey: 28 / 1, 18 pages
+      shcthy / shteey: 10 / 0, 5 pages
+    share of benches by the continuation class (forms with >= 2 e, where a bench is possible):
+      y      0.32 of 824
+      dy     0.10 of 484
+      other  0.21 of 449
+    share of benches by the prefix (>= 2 e, the commonest prefixes):
+      qo       0.05 of 481
+      o        0.05 of 428
+      (none)   0.28 of 202
+      ch       0.98 of 139
+      l        0.00 of 107
+      y        0.00 of 78
+      ol       0.00 of 67
+      sh       0.96 of 46
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out (a) bench | word against the page, MI): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12           2237 [1801 2565]              728 [711 988]    0.0034 [-0.0182 0.0104]     0.3406 [-1.722 0.8295]    0.0077 [-0.0444 0.0254]   -0.0055 [-0.0193 0.0075]    -0.2645 [-1.412 0.6359]
+  page 0.2                        12           2237 [1801 2565]             816 [758 1050]    0.0194 [-0.0119 0.0407]      1.462 [-0.9581 3.253]    0.0287 [-0.0156 0.0606]     0.0397 [0.0106 0.0729]      4.788 [0.5936 13.916]
+  cont 0.2                        12           2237 [1801 2565]              776 [696 962]   -0.0019 [-0.0191 0.0124]     -0.1600 [-1.588 1.146]   -0.0030 [-0.0379 0.0209]   -0.0048 [-0.0388 0.0145]     -0.5664 [-2.273 1.687]
+  page 0.4                        12           2237 [1801 2565]             816 [758 1088]     0.0650 [0.0341 0.1194]        4.544 [2.583 8.234]     0.0790 [0.0398 0.1547]     0.1533 [0.0758 0.2014]      15.116 [6.163 33.665]
+  cont 0.4                        12           2237 [1801 2565]              763 [673 972]    0.0049 [-0.0158 0.0127]      0.3875 [-1.133 1.055]    0.0068 [-0.0287 0.0167]    0.0032 [-0.0230 0.0363]      0.4714 [-1.190 2.704]
+  hand 1                           1                       1801                        616                     0.0320                      2.477                     0.0508                     0.1107                      5.396
+  hand 2                           1                       2237                        629                     0.0245                      2.331                     0.0761                     0.0288                      2.622
+  hand 3                           1                       2565                        708                     0.0226                      2.711                     0.0662                     0.0366                      4.572
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over page 0.2 (median): median +1.462 of 12  -> FAIL
+  K1 0.4     z >= 3 over page 0.4 (median): median +4.544 of 12  -> pass
+  K2         z >= 3 over 0 dealt, cont 0.2, cont 0.4 (at most 0.1): 0 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'page 0.2', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +2.477  power 0.01, effect seen at power 0.04967 = 2.56 of the reference  -> weak (power 0.01 under 0.8)
+  hand 2               value +2.331  power 0.02, effect seen at power 0.04032 = 2.08 of the reference  -> weak (power 0.02 under 0.8)
+  hand 3               value +2.711  power 0.03, effect seen at power 0.03206 = 1.65 of the reference  -> weak (power 0.03 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 d540d0a4f712eeca5fefaa7795b0591d6726a43f7dada900761ce9ec5459eaa7, registered 2026-10-26T14:24:18Z; 63 rows, 117 s
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out (a') the same, cross-word correlation of the page): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12           2237 [1801 2565]              728 [711 988]    0.0025 [-0.0191 0.0141]      0.2287 [-1.639 1.343]    0.0056 [-0.0466 0.0345]   -0.0055 [-0.0193 0.0075]    -0.3971 [-1.407 0.5530]
+  page 0.2                        12           2237 [1801 2565]             816 [758 1050]    0.0187 [-0.0111 0.0427]      1.514 [-0.9168 3.500]    0.0287 [-0.0146 0.0627]     0.0397 [0.0106 0.0729]      4.212 [0.8000 13.354]
+  cont 0.2                        12           2237 [1801 2565]              776 [696 962]   -0.0012 [-0.0168 0.0121]     -0.0795 [-1.299 1.160]   -0.0021 [-0.0334 0.0204]   -0.0048 [-0.0388 0.0145]     -0.5616 [-2.008 1.672]
+  page 0.4                        12           2237 [1801 2565]             816 [758 1088]     0.0638 [0.0323 0.1186]        4.735 [2.540 7.723]     0.0775 [0.0377 0.1536]     0.1533 [0.0758 0.2014]      15.206 [5.774 33.582]
+  cont 0.4                        12           2237 [1801 2565]              763 [673 972]    0.0041 [-0.0149 0.0141]      0.3366 [-1.167 1.098]    0.0067 [-0.0271 0.0190]    0.0032 [-0.0230 0.0363]      0.5517 [-1.478 2.155]
+  hand 1                           1                       1801                        616                     0.0336                      2.600                     0.0534                     0.1107                      4.864
+  hand 2                           1                       2237                        629                     0.0234                      2.437                     0.0727                     0.0288                      2.462
+  hand 3                           1                       2565                        708                     0.0219                      2.425                     0.0641                     0.0366                      3.856
+
+CHECKS (fixed in the registration)
+  K1         cross_z >= 3 over page 0.2 (median): median +4.212 of 12  -> pass
+  K1 0.4     cross_z >= 3 over page 0.4 (median): median +15.21 of 12  -> pass
+  K2         cross_z >= 3 over 0 dealt, cont 0.2, cont 0.4 (at most 0.1): 0 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median cross_z of 'page 0.2', at power 0.8, against each unit's null sd (one)
+
+VERDICT (rule: cross_z >= 3 per unit)
+  hand 1               value +4.864  power 0.19, effect seen at power 3.842 = 0.91 of the reference  -> holds (cross_z >= 3)
+  hand 2               value +2.462  power 0.19, effect seen at power 3.842 = 0.91 of the reference  -> weak (power 0.19 under 0.8)
+  hand 3               value +3.856  power 0.19, effect seen at power 3.842 = 0.91 of the reference  -> holds (cross_z >= 3)
+  VERDICT: undecided
+  rule sha256 9d059363f4b21b4e1501d92faa3e22524383d1f3fb1b0dc9d7caae7e47c68708, registered 2026-10-26T14:24:18Z; 63 rows, 117 s
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out (b) bench | word without continuation, page against the continuation): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12           2237 [1801 2565]              212 [174 502]   -0.0090 [-0.0332 0.0299]     -0.4740 [-1.642 1.149]   -0.0157 [-0.0615 0.0462]   -0.0006 [-0.0054 0.0162]    -0.1430 [-0.7014 2.493]
+  page 0.2                        12           2237 [1801 2565]              332 [231 728]    0.0017 [-0.0362 0.0719]      0.0888 [-1.591 3.444]    0.0024 [-0.0518 0.0870]   -0.0029 [-0.0051 0.0080]     -0.6289 [-1.234 2.654]
+  cont 0.2                        12           2237 [1801 2565]              343 [289 761]    0.0343 [-0.0079 0.0621]      2.114 [-0.3473 4.991]    0.0558 [-0.0102 0.0984]     0.0852 [0.0548 0.1247]      23.148 [7.691 38.932]
+  page 0.4                        12           2237 [1801 2565]              328 [264 745]   -0.0052 [-0.0270 0.0486]     -0.2729 [-1.186 1.792]   -0.0063 [-0.0324 0.0546]   -0.0022 [-0.0050 0.0087]     -0.5770 [-1.110 1.670]
+  cont 0.4                        12           2237 [1801 2565]              386 [341 838]     0.0988 [0.0613 0.1445]       6.397 [2.999 12.169]     0.1388 [0.0686 0.2050]     0.2227 [0.2060 0.2646]        63.884 [36.467 114]
+  hand 1                           1                       1801                     91.000                     0.0758                      1.485                     0.0919                     0.0597                      3.553
+  hand 2                           1                       2237                     82.000                     0.0128                     0.3248                     0.0161                     0.0239                     0.7707
+  hand 3                           1                       2565                        148                    -0.0210                    -0.6681                    -0.0306                     0.0047                     0.2067
+  hand 1 prefix (beside)           1                       1801                        280                     0.0532                      2.428                     0.0611                     0.1669                     13.077
+  hand 2 prefix (beside)           1                       2237                        677                     0.2932                     15.805                     0.3793                     0.5485                        117
+  hand 3 prefix (beside)           1                       2565                        878                     0.3235                     22.137                     0.4170                     0.3929                        124
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over cont 0.2 (median): median +2.114 of 12  -> FAIL
+  K1 0.4     z >= 3 over cont 0.4 (median): median +6.397 of 12  -> pass
+  K2         z >= 3 over 0 dealt, page 0.2, page 0.4 (at most 0.1): 1 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'cont 0.2', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +1.485  power 0.00, effect seen at power 0.1962 = 5.72 of the reference  -> weak (power 0.00 under 0.8)
+  hand 2               value +0.3248  power 0.01, effect seen at power 0.151 = 4.40 of the reference  -> weak (power 0.01 under 0.8)
+  hand 3               value -0.6681  power 0.01, effect seen at power 0.1205 = 3.51 of the reference  -> weak (power 0.01 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 7b26300f4ddaa6bac4eeca5ca5d87563526817b6d349268072e994c28a47c3c2, registered 2026-10-26T14:24:18Z; 66 rows, 117 s
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out (b-hand) the same without the page in the key): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12           2237 [1801 2565]            1051 [858 1267]   -0.0020 [-0.0180 0.0127]     -0.3317 [-2.694 2.489]   -0.0044 [-0.0447 0.0311]   -0.0005 [-0.0014 0.0038]     -0.4186 [-1.113 3.016]
+  page 0.2                        12           2237 [1801 2565]            1052 [853 1267]   -0.0023 [-0.0094 0.0083]     -0.4046 [-1.317 1.675]   -0.0036 [-0.0155 0.0127]   -0.0006 [-0.0017 0.0019]    -0.3542 [-0.9160 1.303]
+  cont 0.2                        12           2237 [1801 2565]            1052 [853 1267]     0.0484 [0.0098 0.0614]       8.385 [1.498 13.043]     0.0818 [0.0178 0.1112]     0.0534 [0.0173 0.0723]      35.213 [6.177 54.862]
+  page 0.4                        12           2237 [1801 2565]            1052 [858 1267]   -0.0012 [-0.0039 0.0154]    -0.2041 [-0.5835 3.279]   -0.0014 [-0.0049 0.0171]   -0.0003 [-0.0019 0.0025]     -0.1719 [-1.415 1.058]
+  cont 0.4                        12           2237 [1801 2565]            1050 [850 1267]     0.1379 [0.1135 0.1698]     24.504 [16.262 31.097]     0.1935 [0.1336 0.2531]     0.1624 [0.1157 0.2066]           123 [48.502 154]
+  hand 1                           1                       1801                       1052                    -0.0000                    -0.0064                    -0.0001                    -0.0001                    -0.1824
+  hand 2                           1                       2237                        858                     0.0152                      2.370                     0.0455                     0.0139                      6.703
+  hand 3                           1                       2565                       1267                     0.0077                      1.614                     0.0282                     0.0046                      2.667
+  hand 1 sign only (beside)        1                       1801                       1656                     0.0184                     17.796                     0.0212                     0.0179                     18.550
+  hand 2 sign only (beside)        1                       2237                       2223                     0.1313                        155                     0.1772                     0.1946                        181
+  hand 3 sign only (beside)        1                       2565                       2565                     0.0499                     63.584                     0.0872                     0.0741                     74.565
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over cont 0.2 (median): median +8.385 of 12  -> pass
+  K1 0.4     z >= 3 over cont 0.4 (median): median +24.5 of 12  -> pass
+  K2         z >= 3 over 0 dealt, page 0.2, page 0.4 (at most 0.1): 1 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'cont 0.2', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value -0.006414  power 0.87, effect seen at power 0.02262 = 0.47 of the reference  -> no (not z >= 3, power 0.87)
+  hand 2               value +2.37  power 0.78, effect seen at power 0.0246 = 0.51 of the reference  -> weak (power 0.78 under 0.8)
+  hand 3               value +1.614  power 0.98, effect seen at power 0.01833 = 0.38 of the reference  -> no (not z >= 3, power 0.98)
+  VERDICT: undecided
+  rule sha256 11bab8d1f69e8e442dccdb3c3e6b9d06c71d1a25ba99a07afac0b390eb97dcc4, registered 2026-10-26T14:24:18Z; 66 rows, 117 s
+
+==============================================================================================================
+EXAMPLES: words with both forms, the page with the most benches against the page with the fewest
+
+  hand 1
+    ('', 't', 2, 'y'): 99 tokens, 27 pages with >= 2
+      f1r     bench 1.00: cthy x3
+      f29r    bench 0.50: teey x1  cthy x1
+    ('', 'k', 2, 'y'): 47 tokens, 8 pages with >= 2
+      f6v     bench 1.00: ckhy x2
+      f1r     bench 0.00: keey x2
+    ('qo', 'k', 2, 'y'): 46 tokens, 9 pages with >= 2
+      f89v1   bench 1.00: qockhy x2
+      f3r     bench 0.00: qokeey x2
+    ('o', 'k', 2, 'y'): 35 tokens, 6 pages with >= 2
+      f102r2  bench 0.50: okeey x2  ockhy x2
+      f99r    bench 0.00: okeey x5
+    ('', 'k', 2, 'ol'): 25 tokens, 4 pages with >= 2
+      f54r    bench 1.00: ckhol x3
+      f101v   bench 0.00: keeol x2
+    ('y', 'k', 2, 'y'): 22 tokens, 4 pages with >= 2
+      f99r    bench 0.50: yckhy x1  ykeey x1
+      f21r    bench 0.00: ykeey x2
+
+  hand 2
+    ('qo', 'k', 2, 'y'): 99 tokens, 21 pages with >= 2
+      f77v    bench 0.25: qokeey x3  qockhy x1
+      f31r    bench 0.00: qokeey x2
+    ('ch', 'k', 2, 'y'): 76 tokens, 19 pages with >= 2
+      f33v    bench 1.00: chckhy x3
+      f82r    bench 0.50: chckhy x1  chkeey x1
+    ('o', 't', 2, 'y'): 27 tokens, 8 pages with >= 2
+      f86v5   bench 0.50: oteey x1  octhy x1
+      f79v    bench 0.00: oteey x3
+    ('', 'k', 2, 'dy'): 27 tokens, 5 pages with >= 2
+      f33v    bench 0.50: ckhdy x1  keedy x1
+      f34v    bench 0.00: keedy x2
+    ('she', 'k', 2, 'y'): 25 tokens, 6 pages with >= 2
+      f75v    bench 1.00: sheckhy x4
+      f46r    bench 0.67: sheckhy x2  shekeey x1
+    ('o', 'k', 2, 'y'): 25 tokens, 8 pages with >= 2
+      f39v    bench 0.50: okeey x1  ockhy x1
+      f31v    bench 0.00: okeey x2
+
+  hand 3
+    ('qo', 'k', 2, 'y'): 171 tokens, 17 pages with >= 2
+      f107r   bench 0.50: qokeey x1  qockhy x1
+      f103r   bench 0.00: qokeey x27
+    ('o', 'k', 2, 'y'): 99 tokens, 18 pages with >= 2
+      f58v    bench 0.50: okeey x1  ockhy x1
+      f103r   bench 0.00: okeey x10
+    ('o', 't', 2, 'y'): 71 tokens, 18 pages with >= 2
+      f104r   bench 0.33: oteey x2  octhy x1
+      f94v    bench 0.00: oteey x3
+    ('o', 't', 2, 'dy'): 59 tokens, 15 pages with >= 2
+      f114r   bench 0.50: octhdy x1  oteedy x1
+      f103r   bench 0.00: oteedy x5
+    ('ch', 'k', 2, 'y'): 46 tokens, 11 pages with >= 2
+      f95r1   bench 1.00: chckhy x2
+      f111v   bench 0.83: chckhy x5  chkeey x1
+    ('ch', 't', 2, 'y'): 29 tokens, 8 pages with >= 2
+      f103r   bench 1.00: chcthy x2
+      f115v   bench 0.67: chcthy x2  chteey x1
+
+==============================================================================================================
+READING (the rule of the header)
+  (a): control failed (checks failed: K1); hands weak / weak / weak
+  (a'): undecided; hands holds / weak / holds
+  (b): control failed (checks failed: K1); hands weak / weak / weak
+  (b-hand): undecided; hands no / weak / no
+  page reading: holds; continuation reading: under resolution
+  WINNER: page (continuation under resolution)
+  THE CHOICE GOES WITH THE PAGE: holds
